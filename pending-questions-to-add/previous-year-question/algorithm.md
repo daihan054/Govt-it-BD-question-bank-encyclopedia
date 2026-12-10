@@ -1,41 +1,23 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 67 questions
+**Table of Contents** — 7 subtopics · 63 questions
 
 MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Sorting Algorithms (20)](#sorting-algorithms-20)
+- [Sorting Algorithms (18)](#sorting-algorithms-18)
 - [Searching Algorithms (11)](#searching-algorithms-11)
 - [Dynamic Programming & Greedy (10)](#dynamic-programming--greedy-10)
 - [Graph Algorithms (10)](#graph-algorithms-10)
 - [Algorithm Fundamentals & Definition (9)](#algorithm-fundamentals--definition-9)
-- [Complexity & Analysis (6)](#complexity--analysis-6)
+- [Complexity & Analysis (4)](#complexity--analysis-4)
 - [NP-Completeness & Computability (1)](#np-completeness--computability-1)
 
 <!-- TOC END -->
 
 ---
 
-## Sorting Algorithms (20)
+## Sorting Algorithms (18)
 
-1. **Linked lists are not suitable to for the implementation of?** *[nipu bhai mcq 731]*  
-   (a) Insertion sort  
-   (b) Radix sort  
-   (c) Polynomial manipulation  
-   (d) Binary search
-
-   answer: d — Binary search  
-   explanation: It cannot be implemented using linked lists.
-
-2. **Which sorting algorithm is a comparison-based sort and typically uses a divide-and-conquer approach?** *[nipu bhai mcq 735]*  
-   (a) Bubble Sort  
-   (b) Selection Sort  
-   (c) Insertion Sort  
-   (d) Quick Sort
-
-   answer: d — Quick Sort  
-   explanation: Quick Sort, like Merge Sort, is a divide-and-conquer algorithm.
-
-3. **In the worst case, the number of comparisons in the Insertion sort algorithm is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
+1. **In the worst case, the number of comparisons in the Insertion sort algorithm is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
    (a) n(n + 1)  
    (b) n loge n  
    (c) n(n - 1) / 2  
@@ -44,7 +26,7 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
    answer: c — n(n - 1) / 2  
    explanation: In the worst case (a reverse-sorted array) insertion sort compares the i-th element with every element before it, giving 1 + 2 + … + (n−1) = n(n−1)/2 comparisons, that is O(n²).
 
-4. **When sorting an array using randomized quicksort (pivot chosen randomly), what are its average-case and worst-case time complexities?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 877]*  
+2. **When sorting an array using randomized quicksort (pivot chosen randomly), what are its average-case and worst-case time complexities?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 877]*  
    (a) O(n log n), O(n)  
    (b) O(n log n), O(n)  
    (c) O(n log n), O(n)  
@@ -58,7 +40,7 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
 
    Randomization does not remove the O(n²) worst case; it only makes it very unlikely, whatever the input order (even already-sorted data).
 
-5. **Which of the following correctly describes the Bubble Sort algorithm?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 881]*  
+3. **Which of the following correctly describes the Bubble Sort algorithm?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 881]*  
    (a) It repeatedly selects the smallest element and swaps it with the first unsorted element.  
    (b) It divides the list into halves recursively and merges sorted halves.  
    (c) It repeatedly compares adjacent elements and swaps them if out of order.  
@@ -69,7 +51,7 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
 
    (a) is selection sort, (b) is merge sort, and (d) is insertion sort.
 
-6. **How many swaps are required in bubble sort when N elements are sorted in reverse order?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 882]*  
+4. **How many swaps are required in bubble sort when N elements are sorted in reverse order?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 882]*  
    (a) N(N-1)/2  
    (b) N²/2  
    (c) N(N-1)  
@@ -82,7 +64,7 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
 
    Example: N = 4, [4, 3, 2, 1] needs 3 + 2 + 1 = 6 = 4 × 3 / 2 swaps.
 
-7. **Which sorting algorithm guarantees O(n log n) time complexity in the worst case?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
+5. **Which sorting algorithm guarantees O(n log n) time complexity in the worst case?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
    (a) Quick Sort  
    (b) Bubble Sort  
    (c) Merge Sort  
@@ -91,7 +73,7 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
    answer: c — Merge Sort  
    explanation: **Merge Sort** uses **divide and conquer**: it always splits the array in half and spends O(n) to merge the halves. The split does not depend on how the data is arranged, so it **guarantees O(n log n)** in the best, average and worst case. Quick Sort can drop to O(n²) with bad pivots, and Bubble and Insertion Sort are O(n²) in the worst case.
 
-8. **Which of the following sorting algorithms can be used to sort a random linked list with minimum time complexity?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 901]*  
+6. **Which of the following sorting algorithms can be used to sort a random linked list with minimum time complexity?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 901]*  
    (a) Insertion sort  
    (b) Quick sort  
    (c) Heap sort  
@@ -100,7 +82,7 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
    answer: d — Merge sort  
    explanation: **Merge sort** is the best choice for a linked list. It runs in O(n log n) in every case, it only needs sequential access (splitting and merging by changing pointers), and it needs no extra array. Quick sort and heap sort depend on fast random access, which a linked list does not have, and insertion sort is O(n²).
 
-9. **Which of the following sorting algorithms is a divide and conquer algorithm?** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
+7. **Which of the following sorting algorithms is a divide and conquer algorithm?** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
    (a) Merge sort  
    (b) Bubble sort  
    (c) Insertion sort  
@@ -109,7 +91,7 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
    answer: a — Merge sort  
    explanation: **Merge sort** divides the array into two halves, sorts each half recursively, and then merges (combines) the two sorted halves — exactly the divide and conquer steps. Bubble sort and insertion sort are simple comparison sorts, and counting sort counts key values.
 
-10. **If we have a very small amount of additional memory but a large number of items to sort, which of the following sorting algorithms should we use?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
+8. **If we have a very small amount of additional memory but a large number of items to sort, which of the following sorting algorithms should we use?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
    (a) Merge sort  
    (b) Heap sort  
    (c) Bubble sort  
@@ -120,7 +102,7 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
 
    Merge sort is fast but needs O(n) extra space for merging. Bubble sort is in place but takes O(n²) time, which is too slow for a large number of items. Bogo sort is a joke algorithm with unbounded running time.
 
-11. **An inversion in an array A[] is a pair (A[i], A[j]) such that A[i] > A[j] and i < j. An array will have the maximum number of inversions if it is:** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*  
+9. **An inversion in an array A[] is a pair (A[i], A[j]) such that A[i] > A[j] and i < j. An array will have the maximum number of inversions if it is:** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*  
    (a) Sorted in increasing order  
    (b) Sorted in decreasing order  
    (c) Sorted in alternate fashion  
@@ -131,7 +113,7 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
 
    An array sorted in increasing order has **zero** inversions, and an alternating arrangement has only some.
 
-12. **Which of the following is not an in-place algorithm?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*  
+10. **Which of the following is not an in-place algorithm?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*  
    (a) Insertion sort  
    (b) Selection sort  
    (c) Merge sort  
@@ -142,7 +124,7 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
 
    Insertion sort, selection sort and heap sort are all in-place. Standard **merge sort** needs an extra array of size O(n) to merge the two sorted halves, so it is **not** in-place.
 
-13. **Given a sequence S = {1, 2, 3, 8, 15, 10}, which of the following algorithms will be the fastest to sort this sequence in ascending order?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967]*  
+11. **Given a sequence S = {1, 2, 3, 8, 15, 10}, which of the following algorithms will be the fastest to sort this sequence in ascending order?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967]*  
    (a) Bubble sort  
    (b) Merge sort  
    (c) Quick sort  
@@ -151,7 +133,7 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
    answer: a — Bubble sort  
    explanation: The sequence is almost sorted; only 15 and 10 are out of order. **Bubble sort** with a "swapped" flag swaps them in the first pass and stops after a second pass with no swaps, so it takes about O(n) time with very little overhead. Merge sort and heap sort always take O(n log n), and quick sort can even become slow (O(n²)) on nearly sorted input with a bad pivot.
 
-14. **Which of the following algorithm implementations is similar to that of an insertion sort?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
+12. **Which of the following algorithm implementations is similar to that of an insertion sort?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
    (a) Binary heap  
    (b) Quick sort  
    (c) Merge sort  
@@ -160,7 +142,7 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
    answer: a — Binary heap  
    explanation: The book marks (b), but the standard answer is (a). Inserting a new element into a **binary heap** works like insertion sort: the new item is placed at the end and then moved step by step (using a temporary variable to swap) until it reaches its correct position. Quick sort and merge sort are divide-and-conquer sorts, and radix sort sorts digit by digit, so they do not work like insertion sort.
 
-15. **Which of the following is not a stable sorting algorithm in its typical implementation?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013]*  
+13. **Which of the following is not a stable sorting algorithm in its typical implementation?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013]*  
    (a) Heap Sort  
    (b) Quick Sort  
    (c) Merge sort  
@@ -169,7 +151,7 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
    answer: b — Quick Sort  
    explanation: A stable sort keeps equal items in the same relative order as in the input. Efficient, in-place implementations of **Quick Sort** are not stable, because partitioning swaps elements over long distances. Merge sort and insertion sort are stable. Note that **Heap Sort** is also not stable, so option (a) is also technically correct; the book's intended answer is Quick Sort.
 
-16. **You have to sort 1 GB of data with only 100 MB of available main memory. Which sorting technique will be more appropriate?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013]*  
+14. **You have to sort 1 GB of data with only 100 MB of available main memory. Which sorting technique will be more appropriate?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013]*  
    (a) Heap sort  
    (b) Insertion sort  
    (c) Quick sort  
@@ -186,7 +168,7 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
 
    The last three steps are the merge step of **merge sort**. Heap sort, insertion sort and quick sort all need random access to the whole array in memory.
 
-17. **Randomized quicksort is an extension of quicksort where the pivot is chosen randomly. What is the worst-case complexity of sorting n numbers using randomized quicksort?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1014]*  
+15. **Randomized quicksort is an extension of quicksort where the pivot is chosen randomly. What is the worst-case complexity of sorting n numbers using randomized quicksort?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1014]*  
    (a) O(n)  
    (b) O(n²)  
    (c) O(n log n)  
@@ -195,7 +177,7 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
    answer: b — O(n²)  
    explanation: The book marks (c), but O(n log n) is only the *expected* (average) time of randomized quicksort. The worst case does not change: if the random function happens to pick the smallest or largest element as the pivot every time, each partition removes only one element, giving n + (n-1) + ... + 1 comparisons = **O(n²)**.
 
-18. **Quicksort can be categorized as:** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1022]*  
+16. **Quicksort can be categorized as:** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1022]*  
    (a) Brute force technique  
    (b) Divide and conquer  
    (c) Greedy algorithm  
@@ -204,7 +186,7 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
    answer: b — Divide and conquer  
    explanation: Quicksort is a **divide and conquer** algorithm: it picks a pivot, partitions the array into elements smaller and larger than the pivot, and then sorts the two parts recursively. No greedy choice or table of sub-results is used.
 
-19. **The complexity of the bubble sort algorithm is:** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024]*  
+17. **The complexity of the bubble sort algorithm is:** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024]*  
    (a) O(n)  
    (b) O(log n)  
    (c) O(n²)  
@@ -213,7 +195,7 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
    answer: c — O(n²)  
    explanation: Bubble sort compares neighbouring elements in up to n-1 passes, each with up to n-1 comparisons, so its average and worst-case time is **O(n²)**. Only the optimized version on an already sorted list finishes in O(n).
 
-20. **Which is the slowest algorithm?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1045]*  
+18. **Which is the slowest algorithm?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1045]*  
    (a) Bubble Sort  
    (b) Quicksort  
    (c) Heap sort  
@@ -659,27 +641,9 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
    answer: a — An algorithm  
    explanation: An **algorithm** is a finite, unambiguous, step-by-step set of instructions for solving a problem. Algorithms can perform calculation, data processing and automated reasoning tasks.
 
-## Complexity & Analysis (6)
+## Complexity & Analysis (4)
 
-1. **Which one in the following is false?** *[nipu bhai mcq 735]*  
-   (a) Merge Sort is often used in combination with Insertion Sort to form hybrid sorting algorithms  
-   (b) Worst case time complexity is T(N) = T(N-1) + O(N)  
-   (c) Counting Sort is efficient when the range of input values (k) is not significantly larger than N.  
-   (d) Space complexity of binary search is O(n).
-
-   answer: d — Space complexity of binary search is O(n).  
-   explanation: a) True — Merge Sort can be combined with Insertion Sort in hybrid sorting algorithms to improve performance for small subarrays. b) True — For algorithms such as Selection Sort, the recurrence can be expressed as T(N) = T(N-1) + O(N), giving O(N²). c) True — Counting Sort is efficient when the range k of input values is not much larger than N. d) False — Binary Search has O(log n) time complexity. Its auxiliary space is O(1) for the iterative version and O(log n) for the recursive version—not O(n).
-
-2. **Which of the following is true about NP-Complete and NP-Hard problems.** *[nipu bhai mcq 735]*  
-   (a) If we want to prove that a problem X is NP-Hard, we take a known NP-Hard problem Y and reduce Y to X  
-   (b) The first problem that was proved as NP-complete was the circuit satisfiability problem.  
-   (c) NP-complete is a subset of NP Hard  
-   (d) All of the above
-
-   answer: d — All of the above  
-   explanation: 23. Consider the following statements about sorting algorithms: 1. Merge Sort has O(n log n) worst-case time complexity. 2. Standard Quick Sort can have O(n²) worst-case time complexity.
-
-3. **Which sorting algorithm has an average time complexity of O(nlog n)?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
+1. **Which sorting algorithm has an average time complexity of O(nlog n)?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
    (a) Bubble sort  
    (b) Selection sort  
    (c) Merge sort  
@@ -688,7 +652,7 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
    answer: c — Merge sort  
    explanation: Merge Sort: Average time complexity = O(nlogn) Bubble Sort: Average time complexity = O(n²) Selection Sort: Average time complexity = O(n²) Linear Search: Average time complexity = O(n)
 
-4. **What will be the time complexity of the following algorithm?** *[49th Special BCS (Computer Science) nipu bhai mcq 829]*  
+2. **What will be the time complexity of the following algorithm?** *[49th Special BCS (Computer Science) nipu bhai mcq 829]*  
    ```c
    sum = 0;
    for(i = 1; i <= n; i = i*2) for(j = 1; j <= n; j + + ) sum + = i*j;
@@ -702,7 +666,7 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
    answer: d — O(n log n)  
    explanation: \*\*Step 1: Outer loop\*\* Starts at i=1, doubles each time (i=i\\\*2). Runs until i ≤ n. So outer loop complexity = O(log n). \*\*Step 2: Inner loop\*\* Runs from j=1 to n. Number of iterations = n. So inner loop complexity = O(n). \*\*Step 3: Total complexity\*\* Outer loop (O(log n)) × Inner loop (O(n)) = O(n log n).
 
-5. **Two main measures for the efficiency of an algorithm are** *[ICB Assistant Programmer 2017 nipu bhai mcq 1035]*  
+3. **Two main measures for the efficiency of an algorithm are** *[ICB Assistant Programmer 2017 nipu bhai mcq 1035]*  
    (a) processor and memory  
    (b) Complexity and Capacity  
    (c) Time and space  
@@ -716,7 +680,7 @@ MCQ **previous-year questions** for **Algorithm**, transcribed from the Nipu bha
    - **O(n) linear:** linear search, finding the minimum of an array.
    - **O(n²) quadratic:** bubble sort, selection sort, insertion sort.
 
-6. **K iterations of the Newton-Raphson method for finding the square root of a number increase the accuracy (in number of correct digits) by a factor of:** *[ICB Assistant Programmer 2017 nipu bhai mcq 1037]*  
+4. **K iterations of the Newton-Raphson method for finding the square root of a number increase the accuracy (in number of correct digits) by a factor of:** *[ICB Assistant Programmer 2017 nipu bhai mcq 1037]*  
    (a) K  
    (b) 2^K  
    (c) 3K  

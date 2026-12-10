@@ -1,15 +1,15 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 79 questions
+**Table of Contents** — 10 subtopics · 74 questions
 
 MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Memory Hierarchy (24)](#memory-hierarchy-24)
+- [Memory Hierarchy (23)](#memory-hierarchy-23)
 - [CPU & Registers (13)](#cpu--registers-13)
-- [RAID & Storage Architecture (10)](#raid--storage-architecture-10)
-- [Intel 8085 & 8086 Microprocessors (8)](#intel-8085--8086-microprocessors-8)
-- [Interrupts & I/O (8)](#interrupts--io-8)
+- [RAID & Storage Architecture (9)](#raid--storage-architecture-9)
+- [Intel 8085 & 8086 Microprocessors (7)](#intel-8085--8086-microprocessors-7)
+- [Interrupts & I/O (7)](#interrupts--io-7)
 - [Bus Architecture & Interfaces (6)](#bus-architecture--interfaces-6)
-- [Addressing Modes & Instruction Formats (4)](#addressing-modes--instruction-formats-4)
+- [Addressing Modes & Instruction Formats (3)](#addressing-modes--instruction-formats-3)
 - [Secondary Storage (HDD & Disk Organization) (3)](#secondary-storage-hdd--disk-organization-3)
 - [Parallel Processing & Pipelining (2)](#parallel-processing--pipelining-2)
 - [Assembly Language & Machine Code (1)](#assembly-language--machine-code-1)
@@ -18,7 +18,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
 
 ---
 
-## Memory Hierarchy (24)
+## Memory Hierarchy (23)
 
 1. **Which of the following is the technique that minimizes the number of write operations to main memory by updating data only in the cache memory and writing to main memory later?** *[Senior Officer (IT) 2025 nipu bhai mcq 581]*  
    (a) Overlay  
@@ -29,18 +29,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: b — Write back  
    explanation: Data is first updated in cache and written to main memory later.
 
-2. **Cache Memory** *[nipu bhai mcq 764]*  
-   Which mapping allows a memory block to be placed in any cache line? [nipu bhai mcq 764]
-
-   (a) Direct mapping  
-   (b) Fully associative mapping  
-   (c) Set-associative mapping  
-   (d) Sequential mapping
-
-   answer: b — Fully associative mapping  
-   explanation: Direct → Fixed line Fully Associative → Any line Set Associative → Any line within a set
-
-3. **Which cache mapping technique allows a main-memory block to be placed in any cache line?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 766]*  
+2. **Which cache mapping technique allows a main-memory block to be placed in any cache line?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 766]*  
    (a) Direct mapping  
    (b) Set-associative mapping  
    (c) Fully associative map  
@@ -49,7 +38,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: c — Fully associative map  
    explanation: In Fully Associative Mapping, any block of main memory can be placed in any available cache line. There are three main cache mapping techniques: i. Direct Mapping: Each memory block maps to only one specific cache line. ii. Fully Associative Mapping: A memory block can be placed in any cache line. iii. Set-Associative Mapping: A memory block can be placed in any cache line within a specific set.
 
-4. **Which of the following is NOT a feature of modern microprocessors?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 811]*  
+3. **Which of the following is NOT a feature of modern microprocessors?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 811]*  
    (a) Multi-core architecture  
    (b) Cache memory support  
    (c) Parallel processing capability  
@@ -58,7 +47,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: d — Mechanical storage of instructions  
    explanation: Modern microprocessors are purely electronic semiconductor devices. They rely on electronic storage (such as transistors and registers) rather than mechanical parts to store and process instructions. \*\*Here is why the other options are features of modern microprocessors:\*\* ▪ Multi-core architecture: Modern chips combine multiple processing units (cores) onto a single integrated circuit to handle more work. ▪ Cache memory support: High-speed internal memory (L1, L2, L3 cache) is built directly into the processor to give it ultra-fast access to frequently used data. ▪ Parallel processing capability: Microprocessors can execute multiple instructions or tasks simultaneously to boost overall performance.
 
-5. **Raspberry Pi is best described as a:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
+4. **Raspberry Pi is best described as a:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
    (a) Microprocessor only  
    (b) Network Switch  
    (c) Sensor Module  
@@ -67,7 +56,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: d — Single-Board Computer  
    explanation: Raspberry Pi হলো একটি Single-Board Computer (SBC)। একটি ছোট circuit board-এর মধ্যে থাকে: ▪ CPU ▪ RAM ▪ USB ports ▪ HDMI ▪ Network interface ▪ GPIO pins ▪ Storage interface এতে Linux-এর মতো operating system চালানো যায়।
 
-6. **Cache hit rate = 80%; cache access time = 5 ns; memory access time = 50 ns. Effective access time (ns) is:** *[49th Special BCS (Computer Science) nipu bhai mcq 829]*  
+5. **Cache hit rate = 80%; cache access time = 5 ns; memory access time = 50 ns. Effective access time (ns) is:** *[49th Special BCS (Computer Science) nipu bhai mcq 829]*  
    (a) 15  
    (b) 45  
    (c) 50  
@@ -76,7 +65,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: a — 15  
    explanation: Cache hit rate = 80% Cache access = 5 ns Memory access = 50 ns Effective access time = (hit × cache time) + (miss × memory time) = (0.8×5) + (0.2×50) = 4 + 10 = 14 ≈ 15 ns
 
-7. **The Principle of Locality in memory systems helps to:** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
+6. **The Principle of Locality in memory systems helps to:** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
    (a) reduce CPU clock cycles  
    (b) Improve cache performance  
    (c) increase instruction length  
@@ -85,7 +74,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: b — Improve cache performance  
    explanation: Principle of Locality states that programs tend to access: Temporal locality → the same memory locations repeatedly in a short time. Spatial locality → memory locations near recently accessed locations. \*\*Impact:\*\* Caches exploit this principle to store frequently accessed data, improving cache hit rates and overall memory performance.
 
-8. **Which of the following is a type of memory that retains its contents even when the power is turned off?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 867]*  
+7. **Which of the following is a type of memory that retains its contents even when the power is turned off?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 867]*  
    (a) RAM  
    (b) ROM  
    (c) Cache memory  
@@ -94,7 +83,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: b — ROM  
    explanation: ROM (Read Only Memory) is a type of non-volatile memory. This means that data is not lost even when the power is turned off. Rom is commonly used for storing - Firmware, BIOS/UEFI, Embedded system programs.
 
-9. **Which of the following is the technique that minimizes the number of write operations to main memory by updating data only in the cache memory and writing to main memory later?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 872]*  
+8. **Which of the following is the technique that minimizes the number of write operations to main memory by updating data only in the cache memory and writing to main memory later?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 872]*  
    (a) Overlay  
    (b) Write back  
    (c) Write protected  
@@ -105,7 +94,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
 
    **Write-through** is the opposite: every write goes to the cache *and* main memory at the same time.
 
-10. **Which of the following is an appropriate CPU operation associated with cache memory?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 873]*  
+9. **Which of the following is an appropriate CPU operation associated with cache memory?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 873]*  
    (a) When a cache hit occurs, the CPU fetches data from ROM.  
    (b) When a cache hit occurs, the CPU fetches data from main memory.  
    (c) When a cache miss occurs, the CPU fetches data from cache memory.  
@@ -119,7 +108,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
 
    Only option (d) matches these definitions.
 
-11. **Which of the following statements about SRAM and DRAM is correct?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 876]*  
+10. **Which of the following statements about SRAM and DRAM is correct?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 876]*  
    (a) SRAM consumes less power than DRAM while idle  
    (b) SRAM requires fewer transistors per bit than DRAM  
    (c) SRAM does not need refreshing while DRAM does  
@@ -138,7 +127,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
 
    Option (d) swaps the two technologies, and (b) is the reverse of the truth.
 
-12. **Which of the following statements about flash memory is correct?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 876]*  
+11. **Which of the following statements about flash memory is correct?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 876]*  
    (a) Its content can be erased electrically in blocks.  
    (b) It requires periodic rewriting of data.  
    (c) It can be rewritten at high speed and used as CPU cache.  
@@ -151,7 +140,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    - It is far too slow to be used as CPU cache.
    - Erasing with ultraviolet light is how the older EPROM works.
 
-13. **Considering computer memory speed, which one is the correct order from highest to lowest?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893]*  
+12. **Considering computer memory speed, which one is the correct order from highest to lowest?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893]*  
    (a) RAM > Cache > Register > SSD > HDD  
    (b) Cache > RAM > SSD > HDD > Register  
    (c) RAM > SSD > Cache > HDD > Register  
@@ -168,7 +157,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
 
    So the order from fastest to slowest is **Register > Cache > RAM > SSD > HDD**.
 
-14. **Out of all the following, which one isn't a form of memory?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895]*  
+13. **Out of all the following, which one isn't a form of memory?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895]*  
    (a) Translation Lookaside Buffer  
    (b) instruction opcode  
    (c) instruction register  
@@ -181,7 +170,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    - **Instruction register:** a CPU register that holds the instruction currently being executed.
    - **Instruction cache:** a cache that stores instructions that are about to be executed.
 
-15. **Which one of the following statements is true?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 931]*  
+14. **Which one of the following statements is true?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 931]*  
    (a) Cache memory is a small amount of memory that is a part of the Random-Access Memory  
    (b) Cache memory is used to temporarily hold instructions and data that the CPU is likely to reuse  
    (c) Cache memory is cheaper  
@@ -214,7 +203,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    +----------------+
    ```
 
-16. **In a two-level memory hierarchy, the access time of the cache memory is 12 nanoseconds, and the access time of the main memory is 1.5 microseconds. The hit ratio is 0.98. What is the average access time of the two-level memory system?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 937]*  
+15. **In a two-level memory hierarchy, the access time of the cache memory is 12 nanoseconds, and the access time of the main memory is 1.5 microseconds. The hit ratio is 0.98. What is the average access time of the two-level memory system?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 937]*  
    (a) 13.5 nsec  
    (b) 42 nsec  
    (c) 7.56 nsec  
@@ -229,7 +218,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
 
    (With simultaneous access, $T_{avg} = 0.98 \times 12 + 0.02 \times 1500$ = 41.76 ns, which also rounds to 42 ns.)
 
-17. **Which of the following memory devices is not reprogrammable?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972]*  
+16. **Which of the following memory devices is not reprogrammable?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972]*  
    (a) Flash memory  
    (b) ROM  
    (c) EPROM  
@@ -244,7 +233,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
 
    So only ROM is not reprogrammable.
 
-18. **Which of the following memory devices is not reprogrammable?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
+17. **Which of the following memory devices is not reprogrammable?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
    (a) Flash memory  
    (b) ROM  
    (c) EPROM  
@@ -253,7 +242,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: b — ROM  
    explanation: A (mask) **ROM** gets its data written in at the factory, and it can never be changed after that. EPROM can be erased with UV light and programmed again, and EEPROM and Flash memory can be erased and rewritten electrically. So ROM is the only one here that cannot be reprogrammed.
 
-19. **Which one is the faster memory?** *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
+18. **Which one is the faster memory?** *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
    (a) RAM  
    (b) Secondary Memory  
    (c) DRAM  
@@ -262,7 +251,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: d — Cache  
    explanation: Cache memory, also called CPU memory, is high-speed static RAM (SRAM) placed very close to (or inside) the processor. The CPU can access it more quickly than regular RAM (DRAM), and much more quickly than secondary memory like a hard disk. So **cache** is the fastest of the options.
 
-20. **Which of the following terms is the most closely related to main memory?** *[Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
+19. **Which of the following terms is the most closely related to main memory?** *[Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
    (a) Non-volatile  
    (b) Permanent  
    (c) Control unit  
@@ -273,7 +262,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
 
    Nothing permanent is kept in main memory: data may stay there for only a few seconds, as long as it is needed, and it is lost when power goes off. So main memory is **temporary** (volatile), not non-volatile or permanent.
 
-21. **Which of the following is internal memory?** *[Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+20. **Which of the following is internal memory?** *[Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
    (a) Disks  
    (b) Pen Drives  
    (c) RAM  
@@ -282,7 +271,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: c — RAM  
    explanation: **RAM** sits on the motherboard and is accessed directly by the CPU, so it is internal (primary) memory. Disks, pen drives and CDs are external/secondary storage.
 
-22. **Which of the following memories needs refreshing?** *[Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
+21. **Which of the following memories needs refreshing?** *[Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
    (a) SRAM  
    (b) DRAM  
    (c) ROM  
@@ -293,7 +282,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
 
    **SRAM** stores each bit in a flip-flop of four to six transistors, so it needs no refreshing, but it takes more chip area. ROM is non-volatile and also needs no refreshing.
 
-23. **Which type of ROM is used in pen drive?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+22. **Which type of ROM is used in pen drive?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
    (a) Mask ROM  
    (b) EPROM  
    (c) CD ROM  
@@ -302,7 +291,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: d — EEPROM  
    explanation: A pen drive (USB flash drive) uses **flash memory**. Flash memory is a fast, high-density type of **EEPROM** (Electrically Erasable Programmable Read-Only Memory), which can be erased and rewritten electrically in blocks. EPROM needs UV light to erase, and mask ROM cannot be changed at all.
 
-24. **A RAM chip is labeled as "2M x 16". What is the word size of the RAM?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+23. **A RAM chip is labeled as "2M x 16". What is the word size of the RAM?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
    (a) 2 Bytes  
    (b) 16 Bytes  
    (c) 2x16MB  
@@ -452,18 +441,9 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: d — None of the above  
    explanation: The book marks (c), but arithmetic and logic operations are done by the **ALU**, not the control unit. The **control unit** fetches and decodes instructions and sends control signals that direct the other parts of the computer. It does not store data in memory or accept keyboard input either, so the answer is **None of the above**.
 
-## RAID & Storage Architecture (10)
+## RAID & Storage Architecture (9)
 
-1. **Which RAID level uses mirroring?** *[nipu bhai mcq 765]*  
-   (a) RAID 0  
-   (b) RAID 1  
-   (c) RAID 5  
-   (d) RAID 10
-
-   answer: b — RAID 1  
-   explanation: RAID 1 = Mirroring একই data দুইটি disk-এ রাখা হয়। Disk 1 → Data A Disk 2 → Data A একটি disk fail করলেও data অন্য disk-এ থাকে।
-
-2. **Which RAID level uses block-level striping with distributed parity and can tolerate one disk failure?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 767]*  
+1. **Which RAID level uses block-level striping with distributed parity and can tolerate one disk failure?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 767]*  
    (a) RAID 0  
    (b) RAID 1  
    (c) RAID 5  
@@ -472,7 +452,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: c — RAID 5  
    explanation: RAID level 5 uses block-level striping with distributed parity. RAID 0: Stripped disk array without fault tolerance. RAID 1: Mirroring and Duplexing. RAID 10 (RAID 1+0): Combining Mirroring and Striping. RAID 5: Stripping with distributed parity. RAID 6: Stripping with double parity.
 
-3. **What are the physical security measures in a data center to prevent data hacking?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 818]*  
+2. **What are the physical security measures in a data center to prevent data hacking?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 818]*  
    (a) Encryption and Firewall  
    (b) Data backup and RAID configuration  
    (c) Antivirus and Password policy  
@@ -481,7 +461,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: d — Fingerprint-based access control and CCTV surveillance  
    explanation: ## Combined Bank — Senior Officer (IT)-(10225) — 22.05.2026
 
-4. **What is RAID 10?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*  
+3. **What is RAID 10?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*  
    (a) A combination of RAID 0 and RAID 1 (Striping + Mirroring)  
    (b) A combination of RAID I and RAID 5  
    (c) A single disk storage technology  
@@ -490,7 +470,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: a — A combination of RAID 0 and RAID 1 (Striping + Mirroring)  
    explanation: RAID 0: Stripped disk array without fault tolerance. RAID 1: Mirroring and Duplexing. RAID 10 (RAID 1+0): Combining Mirroring and Striping. RAID 5: Stripping with parity. RAID 6: Stripping with double parity.
 
-5. **Which of the following is the RAID configuration for achieving the highest-speed disk access at the cost of reliability?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 872]*  
+4. **Which of the following is the RAID configuration for achieving the highest-speed disk access at the cost of reliability?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 872]*  
    (a) RAID 0  
    (b) RAID 1  
    (c) RAID 5  
@@ -506,7 +486,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
 
    So RAID 0 = fastest, no redundancy.
 
-6. **Which of the following RAID levels allows data recovery if one disk fails?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 876]*  
+5. **Which of the following RAID levels allows data recovery if one disk fails?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 876]*  
    (a) RAID 0  
    (b) RAID 1  
    (c) RAID 5  
@@ -522,7 +502,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
 
    The book picks RAID 1, the classic mirroring answer. Strictly, RAID 5 and RAID 6 also survive a single disk failure, so the question only makes sense as "which is the mirroring level".
 
-7. **Which of the following correctly describes RAID 5?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 878]*  
+6. **Which of the following correctly describes RAID 5?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 878]*  
    (a) Bit-level striping with a dedicated parity disk  
    (b) Block-level striping with a dedicated parity disk  
    (c) Block-level striping with distributed parity disks  
@@ -537,7 +517,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
 
    Bit-level with dedicated parity is RAID 2/3-style, byte-level with dedicated parity is RAID 3, and block-level with a dedicated parity disk is RAID 4.
 
-8. **Why is RAID used in database storage?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953]*  
+7. **Why is RAID used in database storage?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953]*  
    (a) Improve performance  
    (b) Reduce cost  
    (c) Both a & b  
@@ -546,7 +526,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: c — Both a & b  
    explanation: RAID (originally *Redundant Array of Inexpensive Disks*, now *Independent Disks*) joins many cheap disks into one logical drive. Striping data across the disks lets them work in parallel, which improves performance, and using many low-cost disks instead of one big expensive disk reduces cost. Most RAID levels also add reliability through mirroring or parity.
 
-9. **What is the name of the RAID shown below?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*
+8. **What is the name of the RAID shown below?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*
    ```
                        RAID 0
              +----------+----------+
@@ -567,7 +547,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: b — RAID 1+0  
    explanation: Disk 0 and Disk 1 hold the same blocks (A1, A3, …), and so do Disk 2 and Disk 3 (A2, A4, …), so each pair is a **RAID 1 mirror**. The top level then **stripes** (RAID 0) the data across the two mirrors. A stripe of mirrors is **RAID 1+0**, also called RAID 10. RAID 0+1 (RAID 01) is the opposite: a mirror of two striped sets.
 
-10. **Why is RAID used in database storage?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 986]*  
+9. **Why is RAID used in database storage?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 986]*  
    (a) Improve performance  
    (b) Reduce Cost  
    (c) Both a & b  
@@ -576,7 +556,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: c — Both a & b  
    explanation: RAID (Redundant Array of Inexpensive/Independent Disks) combines several cheap disks into one logical unit. Striping across disks increases speed (performance), redundancy increases reliability, and using many inexpensive disks instead of one large expensive disk keeps the cost low. So it serves both (a) and (b).
 
-## Intel 8085 & 8086 Microprocessors (8)
+## Intel 8085 & 8086 Microprocessors (7)
 
 1. **Intel 8086 microprocessor এর বহিঃস্থ Address bus এর width কত bit হয়?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    (a) 8-bit  
@@ -587,16 +567,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: c — 20-bit  
    explanation: The 8086 has a 20-bit external address bus, which is why it can address 2^20 = 1 MB of memory. Its data bus is 16 bits wide.
 
-2. **8085 microprocessor has ______ hardware interrupts.** *[nipu bhai mcq 751]*  
-   (a) 2  
-   (b) 3  
-   (c) 4  
-   (d) 5
-
-   answer: d — 5  
-   explanation: The 8085 has five hardware interrupt pins: TRAP, RST 7.5, RST 6.5, RST 5.5 and INTR. (Its software interrupts, RST 0 to RST 7, are separate from these.)
-
-3. **The 8086 microprocessor is a:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 808]*  
+2. **The 8086 microprocessor is a:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 808]*  
    (a) 4-bit processor  
    (b) 8-bit processor  
    (c) 16-bit processor  
@@ -605,7 +576,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: c — 16-bit processor  
    explanation: The 8086 microprocessor developed by Intel is a 16-bit microprocessor. ▪ It has a 16-bit ALU (Arithmetic Logic Unit) ▪ It can process 16 bits of data at a time ▪ It has a 20-bit address bus ▪ It can address up to 1 MB (2²⁰ bytes) of memory.
 
-4. **Intel 8085 microprocessor is a ______ bit microprocessor.** *[49th Special BCS (Computer Science) nipu bhai mcq 840]*  
+3. **Intel 8085 microprocessor is a ______ bit microprocessor.** *[49th Special BCS (Computer Science) nipu bhai mcq 840]*  
    (a) 8  
    (b) 16  
    (c) 32  
@@ -614,7 +585,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: a — 8  
    explanation: The Intel 8085 is an 8-bit microprocessor because: It processes 8 bits of data at a time. Its data bus width is 8 bits.
 
-5. **Which of the following is used to transfer an instruction from 8086 to 8087?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 851]*  
+4. **Which of the following is used to transfer an instruction from 8086 to 8087?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 851]*  
    (a) INT 3  
    (b) JMP  
    (c) LOCK  
@@ -623,7 +594,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: d — ESC  
    explanation: • The 8087 is a Math Coprocessor (NPX) designed to work alongside the 8086 microprocessor. • The \*\*ESC (Escape)\*\* instruction is used by the 8086 to pass instructions and data operands to the 8087 coprocessor for floating-point calculations.
 
-6. **How many address lines are multiplexed with the data lines in Intel 8086?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 854]*  
+5. **How many address lines are multiplexed with the data lines in Intel 8086?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 854]*  
    (a) 8  
    (b) 32  
    (c) 64  
@@ -632,7 +603,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: a — 8  
    explanation: The book keys 8 address lines. NOTE: that figure belongs to the 8085, where AD0–AD7 are multiplexed with the data bus; in the 8086 the lower sixteen lines AD0–AD15 are the multiplexed ones, so the key should be checked against the original paper.
 
-7. **Calculate the physical address in 8086 with segment and offset addresses 2000H and 0020H, respectively:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
+6. **Calculate the physical address in 8086 with segment and offset addresses 2000H and 0020H, respectively:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
    (a) 200200H  
    (b) 20020H x 16  
    (c) 20020H  
@@ -641,7 +612,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: c — 20020H  
    explanation: The 8086 forms a physical address as segment × 16 + offset, that is 2000H × 10H + 0020H = 20000H + 0020H = 20020H.
 
-8. **After RESET, 8086 starts from memory location:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
+7. **After RESET, 8086 starts from memory location:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
    (a) FFFF0H  
    (b) 0FFFFH  
    (c) 00000H  
@@ -650,7 +621,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: a — FFFF0H  
    explanation: On reset the 8086 sets CS = FFFFH and IP = 0000H, so the first instruction is fetched from physical address FFFF0H — where the boot ROM places a jump to the startup code.
 
-## Interrupts & I/O (8)
+## Interrupts & I/O (7)
 
 1. **Which of the following is classified as an internal interrupt?** *[Senior Officer (IT) 2025 nipu bhai mcq 582]*  
    (a) Power failure  
@@ -661,16 +632,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: b — Division by zero  
    explanation: Division by zero is an internal interrupt (a trap) raised by the CPU while executing an instruction. Power failure, I/O completion and memory parity errors come from outside the processor.
 
-2. **The register that stores all interrupt requests is :** *[nipu bhai mcq 752]*  
-   (a) Interrupt mask register  
-   (b) Interrupt service register  
-   (c) Interrupt request register  
-   (d) Status register
-
-   answer: c — Interrupt request register  
-   explanation: The interrupt request register holds the pending interrupt requests as they arrive. The mask register decides which of them are allowed through, and the service register records which one is currently being served.
-
-3. **Direct Memory Access allows:** *[49th Special BCS (Computer Science) nipu bhai mcq 832]*  
+2. **Direct Memory Access allows:** *[49th Special BCS (Computer Science) nipu bhai mcq 832]*  
    (a) CPU to execute instructions while I/O transfers data directly to memory  
    (b) Only CPU controlled data transfer  
    (c) memory to execute instructions independently  
@@ -679,7 +641,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: a — CPU to execute instructions while I/O transfers data directly to memory  
    explanation: DMA improves the efficiency of data transfers, as the CPU is not involved in the data transfer process. DMA is particularly useful for high-speed data transfer between memory and peripherals such as disk drives, graphics cards, and network cards.
 
-4. **Interrupt-driven I/O is preferred over polling because it:** *[49th Special BCS (Computer Science) nipu bhai mcq 840]*  
+3. **Interrupt-driven I/O is preferred over polling because it:** *[49th Special BCS (Computer Science) nipu bhai mcq 840]*  
    (a) reduces CPU idle time  
    (b) is slower  
    (c) uses more memory  
@@ -688,7 +650,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: a — reduces CPU idle time  
    explanation: In interrupt-driven I/O, the CPU continues doing other tasks and the device interrupts the CPU only when it needs attention. In polling, the CPU repeatedly checks the device status, which wastes CPU time.
 
-5. **Which of the following is classified as an internal interrupt?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 872]*  
+4. **Which of the following is classified as an internal interrupt?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 872]*  
    (a) Interrupt caused by abnormal power condition  
    (b) Interrupt caused by performing a divide-by-zero operation  
    (c) Interrupt caused by completion of I/O  
@@ -702,7 +664,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
 
    So the divide-by-zero interrupt is the internal one.
 
-6. **A printer prints 400 characters per second. The printer uses interrupt-driven I/O and each character printed requires an interrupt that takes 50 microseconds. What percentage of the CPU is available to do other work during printing? (Other overheads may be ignored.)** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 873]*  
+5. **A printer prints 400 characters per second. The printer uses interrupt-driven I/O and each character printed requires an interrupt that takes 50 microseconds. What percentage of the CPU is available to do other work during printing? (Other overheads may be ignored.)** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 873]*  
    (a) 98%  
    (b) 96%  
    (c) 4%  
@@ -716,7 +678,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
 
    (2% is the time *used* by the interrupts, not the time left free.)
 
-7. **Which of the following is classified as an internal interrupt?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 875]*  
+6. **Which of the following is classified as an internal interrupt?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 875]*  
    (a) Power failure  
    (b) Division by zero  
    (c) I/O completion  
@@ -729,7 +691,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
 
    Power failure, I/O completion and memory parity error come from outside the running program, so they are external interrupts.
 
-8. **Which mode of memory access is the fastest?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+7. **Which mode of memory access is the fastest?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (a) Reference  
    (b) Pointer  
    (c) Double pointer  
@@ -796,18 +758,9 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: b — Small Computer System Interface  
    explanation: **SCSI** (pronounced "scuzzy") stands for **Small Computer System Interface**. It is a set of standards for connecting and transferring data between computers and devices such as hard disks, tape drives and scanners.
 
-## Addressing Modes & Instruction Formats (4)
+## Addressing Modes & Instruction Formats (3)
 
-1. **Which of the following is not a form of memory ?** *[nipu bhai mcq 750]*  
-   (a) Instruction cache  
-   (b) Instruction register  
-   (c) Instruction opcode  
-   (d) Both (a) and (b)
-
-   answer: c — Instruction opcode  
-   explanation: An instruction opcode is just the bit pattern that says which operation to perform — it is data, not a storage device. The instruction cache and the instruction register are both forms of memory.
-
-2. **Which one is not an addressing mode?** *[49th Special BCS (Computer Science) nipu bhai mcq 833]*  
+1. **Which one is not an addressing mode?** *[49th Special BCS (Computer Science) nipu bhai mcq 833]*  
    (a) Immediate  
    (b) Direct  
    (c) Indirect  
@@ -816,7 +769,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    answer: d — Sequential  
    explanation: An Addressing Mode defines the rules or methods used to determine the effective address of an operand (data) within an instruction. ▪ (a) Immediate: The actual value or data is included directly within the instruction itself, so no memory access is required. (MOV A, 5) ▪ (b) Direct: The exact memory address of the operand is specified directly in the instruction. ▪ (c) Indirect: The instruction contains an address that points to another memory location, which finally holds the actual data (acts like a pointer). \*\*Why option (d) is correct:\*\* ▪ Sequential is not a valid addressing mode in computer systems. Sequential execution simply means executing program lines one after another in order, but it does not represent a technique to fetch or locate data operands.
 
-3. **Which is the immediate addressing mode in 8086 microprocessor?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 954]*  
+2. **Which is the immediate addressing mode in 8086 microprocessor?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 954]*  
    (a) MOV AX, BX  
    (b) MOV AX, [BX]  
    (c) MOV AX, 1000  
@@ -830,7 +783,7 @@ MCQ **previous-year questions** for **Microprocessor & Computer Architecture**, 
    - `MOV AX, [BX]` is **register indirect addressing**, because the address of the data is in a register.
    - `MOV AX, [BX+1000]` is **based (register relative) addressing**, because it adds a displacement to a base register.
 
-4. **Which is the immediate addressing mode in an 8086 microprocessor?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 980], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 986]*  
+3. **Which is the immediate addressing mode in an 8086 microprocessor?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 980], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 986]*  
    (a) MOV AX, BX  
    (b) MOV AX, [BX]  
    (c) MOV AX, 1000  

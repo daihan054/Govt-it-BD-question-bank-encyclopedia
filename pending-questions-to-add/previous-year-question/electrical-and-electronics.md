@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 41 questions
+**Table of Contents** — 7 subtopics · 39 questions
 
 MCQ **previous-year questions** for **Electrical And Electronics**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Transistors, Op-Amps & Amplifier Circuits (10)](#transistors-op-amps--amplifier-circuits-10)
+- [Transistors, Op-Amps & Amplifier Circuits (9)](#transistors-op-amps--amplifier-circuits-9)
 - [Power Systems & Generation (8)](#power-systems--generation-8)
-- [Semiconductor Devices & Diodes (7)](#semiconductor-devices--diodes-7)
 - [Signals & Systems (7)](#signals--systems-7)
+- [Semiconductor Devices & Diodes (6)](#semiconductor-devices--diodes-6)
 - [Circuits & Components (5)](#circuits--components-5)
 - [Circuit Analysis & Network Theorems (3)](#circuit-analysis--network-theorems-3)
 - [Electromagnetic Fields (1)](#electromagnetic-fields-1)
@@ -15,18 +15,9 @@ MCQ **previous-year questions** for **Electrical And Electronics**, transcribed 
 
 ---
 
-## Transistors, Op-Amps & Amplifier Circuits (10)
+## Transistors, Op-Amps & Amplifier Circuits (9)
 
-1. **A dynamic RAM consists of** *[nipu bhai mcq 751]*  
-   (a) 6 transistors  
-   (b) 2 transistors and 2 capacitors  
-   (c) 1 transistor and 1 capacitor  
-   (d) None of these
-
-   answer: c — 1 transistor and 1 capacitor  
-   explanation: One DRAM cell is just a single transistor acting as a switch plus a single capacitor holding the charge that represents the bit. That tiny cell is why DRAM is so dense and cheap; an SRAM cell needs about six transistors.
-
-2. **What are the correct names of the three terminal connections over a Bipolar Junction Transistor?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 804]*  
+1. **What are the correct names of the three terminal connections over a Bipolar Junction Transistor?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 804]*  
    (a) Anode, Cathode, Gate  
    (b) Source, Drain, Gate  
    (c) Emitter, Base, Collector  
@@ -35,7 +26,7 @@ MCQ **previous-year questions** for **Electrical And Electronics**, transcribed 
    answer: c — Emitter, Base, Collector  
    explanation: A Bipolar Junction Transistor (BJT) has three terminals: ▪ Emitter: Supplies the charge carriers (electrons or holes). ▪ Base: Controls the flow of charge carriers. ▪ Collector: Collects the charge carriers.
 
-3. **The relation between a, B in the transistor is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 851]*  
+2. **The relation between a, B in the transistor is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 851]*  
    (a) $\beta = \alpha/(1 + \alpha)$  
    (b) $\beta = 1 - \alpha$  
    (c) $\alpha = \beta^2$  
@@ -44,7 +35,7 @@ MCQ **previous-year questions** for **Electrical And Electronics**, transcribed 
    answer: d — $\beta = a/(1 - \alpha)$  
    explanation: In a transistor the common-base gain α = I_C/I_E and the common-emitter gain β = I_C/I_B are linked by β = α/(1 − α) (and α = β/(1 + β)). So as α approaches 1, β becomes very large.
 
-4. **What gate voltage needs to be applied to Enhancement-type N-channel MOSFET?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 853]*  
+3. **What gate voltage needs to be applied to Enhancement-type N-channel MOSFET?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 853]*  
    (a) + VDD  
    (b) −VDD  
    (c) 0  
@@ -53,7 +44,7 @@ MCQ **previous-year questions** for **Electrical And Electronics**, transcribed 
    answer: a — + VDD  
    explanation: An enhancement-type N-channel MOSFET has no channel until one is induced, and that needs a positive gate-to-source voltage (towards +VDD). With 0 V or a negative gate voltage it stays off.
 
-5. **What is the value of maximum efficiency of a transformer coupled class-A power amplifier?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 853]*  
+4. **What is the value of maximum efficiency of a transformer coupled class-A power amplifier?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 853]*  
    (a) 25%  
    (b) 30%  
    (c) 50%  
@@ -62,7 +53,7 @@ MCQ **previous-year questions** for **Electrical And Electronics**, transcribed 
    answer: c — 50%  
    explanation: A transformer-coupled class-A amplifier has a theoretical maximum collector efficiency of 50%, against only 25% for the directly coupled class-A stage, because the transformer removes the DC loss in the load.
 
-6. **Which of the following amplifiers is used in a digital to analog converter circuit?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+5. **Which of the following amplifiers is used in a digital to analog converter circuit?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
    (a) Non-inverting amplifier  
    (b) Summer circuit  
    (c) Voltage follower circuit  
@@ -71,7 +62,7 @@ MCQ **previous-year questions** for **Electrical And Electronics**, transcribed 
    answer: b — Summer circuit  
    explanation: A DAC (for example the binary-weighted resistor DAC) uses an op-amp **summing amplifier (summer)**. Each digital bit drives a resistor whose value is weighted by the bit's place value, and the summer adds these weighted currents into one analog output voltage.
 
-7. **When a step signal input is applied to an op-amp integrator, the output will be:** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+6. **When a step signal input is applied to an op-amp integrator, the output will be:** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (a) A ramp  
    (b) A sinusoidal wave  
    (c) A rectangular wave  
@@ -82,7 +73,7 @@ MCQ **previous-year questions** for **Electrical And Electronics**, transcribed 
 
    A triangular wave would come from integrating a square wave, not a single step.
 
-8. **Generally, the gain of a transistor amplifier falls at high frequency due to the:** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+7. **Generally, the gain of a transistor amplifier falls at high frequency due to the:** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (a) Internal capacitance of the device  
    (b) coupling capacitor at the input  
    (c) Skin effect  
@@ -93,7 +84,7 @@ MCQ **previous-year questions** for **Electrical And Electronics**, transcribed 
 
    Coupling capacitors do the opposite: they reduce the gain at **low** frequency, where their reactance is high.
 
-9. **With zero volts on both inputs, what is the ideal output of an operational amplifier?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972]*  
+8. **With zero volts on both inputs, what is the ideal output of an operational amplifier?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972]*  
    (a) Equal to zero  
    (b) Same as positive input voltage  
    (c) None of the above  
@@ -106,7 +97,7 @@ MCQ **previous-year questions** for **Electrical And Electronics**, transcribed 
 
    So an ideal op-amp gives an output **equal to zero**. (A real op-amp may show a small output because of its offset voltage.)
 
-10. **With zero volts on both inputs, what is the ideal output of an Operational Amplifier?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
+9. **With zero volts on both inputs, what is the ideal output of an Operational Amplifier?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
    (a) Equal to Zero  
    (b) Same as positive input voltage  
    (c) None of the above  
@@ -206,73 +197,6 @@ MCQ **previous-year questions** for **Electrical And Electronics**, transcribed 
    answer: c — Generator  
    explanation: An electric **generator** turns mechanical energy (a spinning shaft) into electrical energy. A motor does the opposite (electrical to mechanical), a solar cell converts light to electricity, and a chemical cell converts chemical energy to electricity.
 
-## Semiconductor Devices & Diodes (7)
-
-1. **Memory consisting of electronic circuits attached into silicon chip is known as** *[nipu bhai mcq 751]*  
-   (a) Magnetic core memory  
-   (b) Semiconductor memory  
-   (c) Thin film memory  
-   (d) None of these
-
-   answer: b — Semiconductor memory  
-   explanation: Memory built as electronic circuits on a silicon chip is called semiconductor memory — RAM and ROM are both of this kind. Magnetic core and thin film were the older, pre-chip technologies.
-
-2. **Which semiconductor material is most commonly used in electronic devices?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 803]*  
-   (a) Copper  
-   (b) Silicon  
-   (c) Aluminum  
-   (d) Iron
-
-   answer: b — Silicon  
-   explanation: Silicon is the dominant semiconductor material used in modern integrated circuits and electronic devices. Why silicon? ▪ Abundant ▪ Relatively inexpensive ▪ Good thermal stability ▪ Electrical properties can be controlled through doping ▪ Forms high-quality silicon dioxide (SiO₂), important in semiconductor fabrication
-
-3. **Working principle of a Tunnel Diode:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
-   (a) Quantum mechanical tunneling  
-   (b) Zener breakdown  
-   (c) Avalanche breakdown  
-   (d) lonization tunneling
-
-   answer: a — Quantum mechanical tunneling  
-   explanation: A Tunnel Diode works based on the principle of quantum mechanical tunneling. It is a heavily doped p-n junction, which creates a very thin depletion region. Because the depletion layer is extremely thin, electrons can tunnel through the potential barrier even when they normally would not have enough energy to cross it.
-
-4. **What is the work of a rectifier?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 885]*  
-   (a) Converts DC to AC  
-   (b) Converts AC to DC  
-   (c) Stores Electrical Energy  
-   (d) Increases Voltage
-
-   answer: b — Converts AC to DC  
-   explanation: A **rectifier** (built from diodes) converts alternating current (AC) into direct current (DC).
-
-   Converting DC to AC is the job of an *inverter*; storing energy is a capacitor/battery; increasing voltage is a step-up transformer.
-
-5. **What should be true for a Zener diode?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 885]*  
-   (a) Reverse bias for amplifying  
-   (b) Operates in forward bias only  
-   (c) Works in reverse breakdown region  
-   (d) Used for rectification
-
-   answer: c — Works in reverse breakdown region  
-   explanation: A Zener diode is made to work in the **reverse breakdown region**. Once the reverse voltage reaches the Zener voltage, the voltage across it stays almost constant, which is why it is used as a voltage regulator. It is not an amplifier, it does not work in forward bias only, and rectification is the job of an ordinary PN diode.
-
-6. **A Zener diode is a ______ conducting device.** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 887]*  
-   (a) Unidirectional  
-   (b) Bidirectional  
-   (c) Multidirectional  
-   (d) Tri-directional
-
-   answer: b — Bidirectional  
-   explanation: A Zener diode conducts in the forward direction like a normal diode. It also conducts in the reverse direction once the Zener breakdown voltage is reached. This two-way conduction makes it **bidirectional**, unlike an ordinary unidirectional diode.
-
-7. **Which device is needed to convert AC to DC?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
-   (a) Transformer  
-   (b) Rectifier  
-   (c) Inverter  
-   (d) Amplifier
-
-   answer: b — Rectifier  
-   explanation: A **rectifier**, usually made of diodes, lets current flow in one direction only and so converts AC to DC. A transformer changes the AC voltage level, an inverter does the opposite job (DC to AC), and an amplifier increases signal strength.
-
 ## Signals & Systems (7)
 
 1. **Which of the following is an appropriate explanation of feedback control?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 880]*  
@@ -369,6 +293,64 @@ MCQ **previous-year questions** for **Electrical And Electronics**, transcribed 
    $\frac{1}{6} \times 360^\circ = 60^\circ$
 
    In radians: $60 \times \frac{2\pi}{360} = \frac{\pi}{3} \approx 1.046$ rad (more exactly 1.047 rad).
+
+## Semiconductor Devices & Diodes (6)
+
+1. **Which semiconductor material is most commonly used in electronic devices?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 803]*  
+   (a) Copper  
+   (b) Silicon  
+   (c) Aluminum  
+   (d) Iron
+
+   answer: b — Silicon  
+   explanation: Silicon is the dominant semiconductor material used in modern integrated circuits and electronic devices. Why silicon? ▪ Abundant ▪ Relatively inexpensive ▪ Good thermal stability ▪ Electrical properties can be controlled through doping ▪ Forms high-quality silicon dioxide (SiO₂), important in semiconductor fabrication
+
+2. **Working principle of a Tunnel Diode:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
+   (a) Quantum mechanical tunneling  
+   (b) Zener breakdown  
+   (c) Avalanche breakdown  
+   (d) lonization tunneling
+
+   answer: a — Quantum mechanical tunneling  
+   explanation: A Tunnel Diode works based on the principle of quantum mechanical tunneling. It is a heavily doped p-n junction, which creates a very thin depletion region. Because the depletion layer is extremely thin, electrons can tunnel through the potential barrier even when they normally would not have enough energy to cross it.
+
+3. **What is the work of a rectifier?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 885]*  
+   (a) Converts DC to AC  
+   (b) Converts AC to DC  
+   (c) Stores Electrical Energy  
+   (d) Increases Voltage
+
+   answer: b — Converts AC to DC  
+   explanation: A **rectifier** (built from diodes) converts alternating current (AC) into direct current (DC).
+
+   Converting DC to AC is the job of an *inverter*; storing energy is a capacitor/battery; increasing voltage is a step-up transformer.
+
+4. **What should be true for a Zener diode?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 885]*  
+   (a) Reverse bias for amplifying  
+   (b) Operates in forward bias only  
+   (c) Works in reverse breakdown region  
+   (d) Used for rectification
+
+   answer: c — Works in reverse breakdown region  
+   explanation: A Zener diode is made to work in the **reverse breakdown region**. Once the reverse voltage reaches the Zener voltage, the voltage across it stays almost constant, which is why it is used as a voltage regulator. It is not an amplifier, it does not work in forward bias only, and rectification is the job of an ordinary PN diode.
+
+5. **A Zener diode is a ______ conducting device.** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 887]*  
+   (a) Unidirectional  
+   (b) Bidirectional  
+   (c) Multidirectional  
+   (d) Tri-directional
+
+   answer: b — Bidirectional  
+   explanation: A Zener diode conducts in the forward direction like a normal diode. It also conducts in the reverse direction once the Zener breakdown voltage is reached. This two-way conduction makes it **bidirectional**, unlike an ordinary unidirectional diode.
+
+6. **Which device is needed to convert AC to DC?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
+   (a) Transformer  
+   (b) Rectifier  
+   (c) Inverter  
+   (d) Amplifier
+
+   answer: b — Rectifier  
+   explanation: A **rectifier**, usually made of diodes, lets current flow in one direction only and so converts AC to DC. A transformer changes the AC voltage level, an inverter does the opposite job (DC to AC), and an amplifier increases signal strength.
 
 ## Circuits & Components (5)
 

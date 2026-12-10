@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 146 questions
+**Table of Contents** — 7 subtopics · 157 questions
 
 MCQ **practice questions** for **Operating System**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [Virtual Memory & Paging (40)](#virtual-memory--paging-40)
+- [Virtual Memory & Paging (43)](#virtual-memory--paging-43)
 - [OS Concepts & Multiprogramming (31)](#os-concepts--multiprogramming-31)
-- [Process Management & Scheduling (28)](#process-management--scheduling-28)
-- [Deadlock (23)](#deadlock-23)
-- [File Systems & Disk Management (11)](#file-systems--disk-management-11)
+- [Process Management & Scheduling (30)](#process-management--scheduling-30)
+- [Deadlock (27)](#deadlock-27)
+- [File Systems & Disk Management (13)](#file-systems--disk-management-13)
 - [Process Synchronization (7)](#process-synchronization-7)
 - [Linux/UNIX Commands & Administration (6)](#linuxunix-commands--administration-6)
 
@@ -15,8 +15,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
 
 ---
 
-## Virtual Memory & Paging (40)
-
+## Virtual Memory & Paging (43)
 
 1. **Establishing a virtual "connection" is functionally equivalent to** *[nipu bhai mcq 471]*  
    (a) Placing a telephone call prior to a conversation  
@@ -409,8 +408,47 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: b — Unsupervised learning  
    explanation: Unsupervised learning finds patterns or clusters in data without predefined labels.
 
-## OS Concepts & Multiprogramming (31)
+41. **Which of the following is/are advantages of virtual memory ?** *[nipu bhai mcq 751]*  
+   (a) Faster access to memory on an average.  
+   (b) Processes can be given protected address spaces.  
+   (c) Programs larger than the physical memory size can be run  
+   (d) All
 
+   answer: c — Programs larger than the physical memory size can be run  
+   explanation: The big gain from virtual memory is that a program larger than the physical RAM can still run, because only the pages in use are kept in memory and the rest stay on disk. Average access actually becomes slower, not faster, because of page faults.
+
+42. **Segmentation is done in** *[nipu bhai mcq 757]*  
+   (a) Transport layer  
+   (b) Network layer  
+   (c) Data link layer  
+   (d) Physical layer
+
+   answer: a — Transport layer  
+   explanation: Transport layer is responsible for segmentation.
+
+43. **Match List-I with List-II** *[nipu bhai mcq 761]*  
+   | List-I | List-II |
+   |---|---|
+   | A. NAT | P. Logically separates a Layer-2 network |
+   | B. VLAN | Q. Translates private and public addresses |
+   | C. VPN | R. Provides secure communication over an untrusted network |
+   | D. Firewall | S. Controls traffic according to security rules |
+   | | A | B | C | D |
+   |---|---|---|---|---|
+   | a) | Q | P | R | S |
+   | b) | P | Q | S | R |
+   | c) | Q | R | P | S |
+   | d) | S | P | R | Q |
+
+   (a)   
+   (b)   
+   (c)   
+   (d) 
+
+   answer: a —   
+   explanation: NAT → Address Translation VLAN → Segmentation VPN → Secure Tunnel Firewall → Security/Filtering
+
+## OS Concepts & Multiprogramming (31)
 
 1. **What is the full form of OSI?** *[nipu bhai mcq 487]*  
    (a) optical service implementation  
@@ -695,8 +733,7 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: d — online real time systems first become popular  
    explanation: The third generation (1964 onwards, built with integrated circuits) was fast enough to answer a user while they waited, so online real-time systems became popular in this period. Operating systems and high level languages had already appeared in the second generation, and distributed processing came later.
 
-## Process Management & Scheduling (28)
-
+## Process Management & Scheduling (30)
 
 1. **Round robin scheduling falls under the category of ___** *[nipu bhai mcq 552]*  
    (a) Non-preemptive scheduling  
@@ -1010,8 +1047,33 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: d — Compiling  
    explanation: The common process states in an operating system include "New", "Ready", "Running", "Waiting", and "Terminated" (Exit). "Compiling" refers to an activity, not a state.
 
-## Deadlock (23)
+29. **Consider four processes P1, P2, P3, and P4 arriving at time t = 0 in the order P1, P2, P3, P4 . Their CPU burst times are given as follows:** *[nipu bhai mcq 763]*  
+   | Process | Burst Time (ms) |
+   |---|---|
+   | P1 | 6 |
+   | P2 | 2 |
+   | P3 | 8 |
+   | P4 | 3 |
+   Using the First-Come, First-Served (FCFS) scheduling algorithm, what is the average waiting time for these processes?
 
+   (a) 5.25ms  
+   (b) 6.00ms  
+   (c) 7.00ms  
+   (d) 8.50ms
+
+   answer: c — 7.00ms  
+   explanation: i. Execution Timeline (Gantt Chart): P1 executes from 0 to 6 P2 executes from 6 to 8 P3 executes from 8 to 16 P4 executes from 16 to 19 ii. Waiting Time Calculation: Waiting Time (Wi) = Start Time - Arrival Time W(P1) = 0 - 0 = 0 ms W(P2) = 6 - 0 = 6 ms W(P3) = 8 - 0 = 8 ms W(P4) = 16 - 0 = 16 ms iii. Average Waiting Time: Average Waiting Time = 0 + 6 + 8 + 16/4 =7.5 ms
+
+30. **Which algorithm replaces the page that has not been used for the longest time?** *[nipu bhai mcq 764]*  
+   (a) FIFO  
+   (b) LRU  
+   (c) FCFS  
+   (d) Round Robin
+
+   answer: b — LRU  
+   explanation: LRU = Least Recently Used যে page-টি সবচেয়ে দীর্ঘ সময় ধরে ব্যবহার করা হয়নি, সেটিকে replace করে।
+
+## Deadlock (27)
 
 1. **Banker's Algorithm is used for:** *[nipu bhai mcq 563]*  
    (a) Deadlock prevention  
@@ -1228,8 +1290,43 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: a — Banker's Algorithm  
    explanation: The Banker's Algorithm is a deadlock avoidance technique that ensures safe resource allocation.
 
-## File Systems & Disk Management (11)
+24. **With a single resource, deadlock occurs** *[nipu bhai mcq 753]*  
+   (a) if there are more than two processes competing for that resource  
+   (b) if there are only two processes competing for that resource  
+   (c) if there is a single process competing for that resource  
+   (d) none of these
 
+   answer: d — none of these  
+   explanation: Deadlock doesn't occurs with a single resource
+
+25. **A state is safe if the system can allocate resources to each process (up to its maximum) in some order and still avoid deadlock. Then** *[nipu bhai mcq 753]*  
+   (a) deadlocked state is unsafe  
+   (b) unsafe state may lead to a deadlock situation  
+   (c) deadlocked state is a subset of unsafe state  
+   (d) all of these
+
+   answer: d — all of these  
+   explanation: Safe State ▪ A system is in a safe state only if there exists a safe sequence of processes P1, P2, P3, Pn where: ▪ For each Pi, the resources that Pi can still request can be satisfied by the currently available resources plus the resources help by all Pj, j\<i. ▪ If a system is in safe state, there is no deadlock. ▪ If the system is deadlocked, it is in an unsafe state. ▪ If a system is in unsafe state, there is a possibility for a deadlock. ▪ Avoidance: making sure the system will not enter an unsafe state.
+
+26. **'m' processes share 'n' resources of the same type. The maximum need of each process doesn't exceed 'n' and the sum all the their maximum needs is always less than m + n. In this set up** *[nipu bhai mcq 754]*  
+   (a) deadlock can never occur  
+   (b) deadlock may occur  
+   (c) deadlock has to occur  
+   (d) none of these
+
+   answer: a — deadlock can never occur  
+   explanation: Using Banker's algorithm, one can show that one process has to acquire all its needed resources. This process, after completing its task, will release all its resources, thereby avoiding any possible deadlock.
+
+27. **A system has 3 processes sharing 4 resources. If each process needs a maximum of 2 units, then** *[nipu bhai mcq 754]*  
+   (a) deadlock can never occur  
+   (b) deadlock may occur  
+   (c) deadlock has to occur  
+   (d) none of these
+
+   answer: a — deadlock can never occur  
+   explanation: At Least one process will be holding 2 resources in case of a simultaneous demand from all the processes. That process will release the 2 resources, thereby avoiding any possible deadlock.
+
+## File Systems & Disk Management (13)
 
 1. **Which cryptography approach is most often used by today's internet businesses and users?** *[nipu bhai mcq 527]*  
    (a) Public key infrastructure  
@@ -1330,8 +1427,29 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    answer: b — It is necessary to retranslate the user's program deck every time it is run.  
    explanation: Compile and go systems is a programming language processor in which the compilation, assembly or link steps are not separated from program execution. The intermediate forms the program are generally kept in primary memory and not saved to the file system.
 
-## Process Synchronization (7)
+12. **Merge Sort follows the divide-and-conquer strategy.** *[nipu bhai mcq 736]*  
+   Which of the following is correct? [nipu bhai mcq 736]
 
+   (a) 1, 2 and 4 only  
+   (b) 1, 2, 4 and 5 only  
+   (c) 2, 3 and 5 only  
+   (d) 1, 2, 3, 4 and 5
+
+   answer: b — 1, 2, 4 and 5 only  
+   explanation: 1 → True: Binary Search works on sorted data. 2 → True: Each step approximately halves the search space. 3 → False: Insertion Sort on an already sorted array takes O(n). 4 → True: Counting Sort has O(n + k) complexity and is useful when k is not excessively large. 5 → True: Merge Sort divides the problem into smaller subproblems and combines their solutions. 25. \*\*Consider the following statements:\*\* 1. A file system may be preferable to a DBMS when only a single user needs to access relatively simple data.
+
+13. **Complex relationships among data are generally easier to manage using a DBMS than a conventional file system.** *[nipu bhai mcq 736]*  
+   Which of the following is correct? [nipu bhai mcq 736]
+
+   (a) 1 and 2 only  
+   (b) 2 and 3 only  
+   (c) 1, 2 and 4 only  
+   (d) 1, 2, 3 and 4
+
+   answer: d — 1, 2, 3 and 4  
+   explanation: 1 → True: For simple, single-user applications, a file system may be sufficient. 2 → True: DBMSs provide concurrency control and are designed for multiple users. 3 → True: A data dictionary stores metadata such as attribute names, data types, sizes, constraints, etc. 4 → True: DBMSs are designed to represent and manage complex relationships between data. 26. \*\*Consider the following statements about the three-schema architecture of a database:\*\* 1. The conceptual schema describes the overall logical structure of the entire database.
+
+## Process Synchronization (7)
 
 1. **----is a high level abstraction over semaphore.** *[nipu bhai mcq 560]*  
    (a) Shared memory  
@@ -1406,7 +1524,6 @@ MCQ **practice questions** for **Operating System**, transcribed from the Nipu b
    explanation: A semaphore is a synchronization tool used in operating systems to control access to shared resources by multiple processes or threads. Key points: It helps avoid race conditions and ensures mutual exclusion. Typically implemented as an integer variable with two atomic operations: Wait (P) – decrements the semaphore, may block the process. Signal (V) – increments the semaphore, may wake a waiting process.
 
 ## Linux/UNIX Commands & Administration (6)
-
 
 1. **Which of the following is not a network operating system?** *[nipu bhai mcq 544]*  
    (a) Mac OS X  

@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 8 questions
+**Table of Contents** — 4 subtopics · 7 questions
 
 MCQ **previous-year questions** for **MS Office**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
 - [MS Excel (4)](#ms-excel-4)
-- [MS Office & Shortcuts (2)](#ms-office--shortcuts-2)
+- [MS Office & Shortcuts (1)](#ms-office--shortcuts-1)
 - [MS Access (1)](#ms-access-1)
 - [MS Word (1)](#ms-word-1)
 
@@ -50,18 +50,9 @@ MCQ **previous-year questions** for **MS Office**, transcribed from the Nipu bha
    answer: b — labels  
    explanation: **Labels** are the text entries (titles, row and column headings) in a worksheet. They describe what the numbers mean, so they help you make sense of the sheet. Values are the raw numbers, formulas do calculations, and macros automate tasks.
 
-## MS Office & Shortcuts (2)
+## MS Office & Shortcuts (1)
 
-1. **Which of the following is an Open Source DBMS?** *[nipu bhai mcq 744]*  
-   (a) MySQL  
-   (b) Microsoft SQL Server  
-   (c) Microsoft Access  
-   (d) Oracle
-
-   answer: a — MySQL  
-   explanation: MySQL is open source (its source code is freely available and it is free to use). Microsoft SQL Server, Microsoft Access and Oracle are all commercial, licensed products.
-
-2. **Which of the following is an example of an Operating System (OS)?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 820]*  
+1. **Which of the following is an example of an Operating System (OS)?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 820]*  
    (a) Microsoft Word  
    (b) Windows  
    (c) Google Chrome  

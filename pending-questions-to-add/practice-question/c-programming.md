@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 17 questions
+**Table of Contents** — 7 subtopics · 27 questions
 
 MCQ **practice questions** for **C Programming**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [Storage Classes & Scope (5)](#storage-classes--scope-5)
-- [Pointers & Memory Allocation (4)](#pointers--memory-allocation-4)
+- [Storage Classes & Scope (13)](#storage-classes--scope-13)
+- [Pointers & Memory Allocation (6)](#pointers--memory-allocation-6)
 - [Output Tracing (3)](#output-tracing-3)
 - [Arrays & Functions (2)](#arrays--functions-2)
 - [Control Statements & Loops (1)](#control-statements--loops-1)
@@ -15,8 +15,7 @@ MCQ **practice questions** for **C Programming**, transcribed from the Nipu bhai
 
 ---
 
-## Storage Classes & Scope (5)
-
+## Storage Classes & Scope (13)
 
 1. **On which chip is the BIOS program permanently stored?** *[nipu bhai mcq 543]*  
    (a) RAM  
@@ -63,8 +62,79 @@ MCQ **practice questions** for **C Programming**, transcribed from the Nipu bhai
    answer: b — main  
    explanation: `main` is not a reserved keyword in C — it is just the name the runtime looks for to start the program, and you could legally use it as an identifier. `auto`, `case` and `register` are all C keywords.
 
-## Pointers & Memory Allocation (4)
+6. **What is correct about the static data member of a class?** *[nipu bhai mcq 747]*  
+   (a) A static member function can access only static data members of a class.  
+   (b) A static data member is shared among all the object of the class.  
+   (c) A static data member can be accessed directly from main().  
+   (d) Both A and B.
 
+   answer: d — Both A and B.  
+   explanation: A static data member belongs to the class, not to any object, so a single copy is shared by every object of the class. And a static member function can use only static members, since it has no object (no `this`) to work with — so both statements are correct.
+
+7. **Which memory is difficult to interface with processor ?** *[nipu bhai mcq 750]*  
+   (a) Static memory  
+   (b) Dynamic memory  
+   (c) ROM  
+   (d) None of these
+
+   answer: b — Dynamic memory  
+   explanation: Dynamic memory refreshes periodically so due to refreshment it is difficult to interface it. So answer is 'B'.
+
+8. **In comparison with static RAM memory, the dynamic RAM memory has** *[nipu bhai mcq 750]*  
+   (a) Lower bit density and higher power consumption  
+   (b) Higher bit density and low power consumption  
+   (c) Lower bit density and lower power consumption  
+   (d) None of these
+
+   answer: b — Higher bit density and low power consumption  
+   explanation: A DRAM cell is one transistor and one capacitor, while an SRAM cell needs about six transistors, so DRAM packs far more bits in the same area (higher bit density) and uses less power per bit. The price is that DRAM must be refreshed constantly.
+
+9. **Disadvantage of dynamic RAM over static RAM is** *[nipu bhai mcq 751]*  
+   (a) Higher power consumption  
+   (b) Variable speed  
+   (c) Need to refresh the capacitor charge every once in two milliseconds  
+   (d) Lower Packing density
+
+   answer: c — Need to refresh the capacitor charge every once in two milliseconds  
+   explanation: Each DRAM cell keeps its bit as a charge on a tiny capacitor, and that charge leaks away, so every cell has to be refreshed hundreds of times a second by extra circuitry. Static RAM uses flip-flops, which hold their state as long as the power is on and need no refresh.
+
+10. **Which of the following is the internal memory of the system (computer) ?** *[nipu bhai mcq 751]*  
+   (a) CPU register  
+   (b) Cache  
+   (c) Main memory  
+   (d) All of these
+
+   answer: d — All of these  
+   explanation: Internal memory means the storage inside the machine that the CPU can reach directly: the CPU registers, the cache and the main memory. Disks and other external media are secondary storage, not internal memory.
+
+11. **An advantage of memory interfacing is that** *[nipu bhai mcq 751]*  
+   (a) A large memory is obtained  
+   (b) Effective speed of the memory is increased  
+   (c) The cost of the memory is reduced  
+   (d) A volatile memory is obtained
+
+   answer: b — Effective speed of the memory is increased  
+   explanation: Memory interfacing arranges several memory chips (and levels such as cache) so that the processor is served without waiting, which raises the effective speed of the memory system as the CPU sees it.
+
+12. **Data warehouse is** *[nipu bhai mcq 754]*  
+   (a) The actual discovery phase of a knowledge discovery process  
+   (b) The stage of selecting the right data for a KDD process  
+   (c) A subject-oriented integrated time variant non-volatile collection of data in support of management  
+   (d) None of these
+
+   answer: c — A subject-oriented integrated time variant non-volatile collection of data in support of management  
+   explanation: A data warehouse is a subject-oriented, integrated, time-variant and non-volatile collection of data built to support management decisions — that is Inmon's classic definition.
+
+13. **Testing which performed first is ---** *[nipu bhai mcq 756]*  
+   (a) Dynamic testing  
+   (b) Black box testing  
+   (c) White box testing  
+   (d) Static testing
+
+   answer: d — Static testing  
+   explanation: Static testing — reviews, walkthroughs and inspections of the documents and the code — can be done before the program is even runnable, so it comes first. Dynamic testing needs working code to execute.
+
+## Pointers & Memory Allocation (6)
 
 1. **The number of tokens in the following C statement** *[nipu bhai mcq 618], [nipu bhai mcq 619], [nipu bhai mcq 629], [nipu bhai mcq 630]*  
    printf("%d, &i = %x", i,&i);
@@ -103,6 +173,24 @@ MCQ **practice questions** for **C Programming**, transcribed from the Nipu bhai
 
    answer: c — malloc() and calloc()  
    explanation: The two standard library functions for dynamic allocation are `malloc()`, which gives one uninitialised block, and `calloc()`, which gives a zero-filled block for a number of items. `memalloc()` and `faralloc()` are not standard C functions.
+
+5. **Which of the following statements is correct?** *[nipu bhai mcq 746]*  
+   (a) Base class pointer cannot point to derived class.  
+   (b) Derived class pointer cannot point to base class.  
+   (c) Pointers to derived classes cannot be created.  
+   (d) Pointer to base class cannot be created.
+
+   answer: b — Derived class pointer cannot point to base class.  
+   explanation: A base class pointer may legally point to a derived class object, since every derived object “is a” base object. The reverse is not allowed: a derived class pointer cannot point to a base class object, because the base object lacks the derived part.
+
+6. **Which of the following is correct about class and structure?** *[nipu bhai mcq 746]*  
+   (a) class can have member functions while structure cannot.  
+   (b) class data members are public by default while that of structure are private.  
+   (c) Pointer to structure or classes cannot be declared.  
+   (d) class data members are private by default while that of structure are public by default.
+
+   answer: d — class data members are private by default while that of structure are public by default.  
+   explanation: The only real difference between a class and a struct in C++ is the default access: members of a class are private by default, while members of a struct are public by default. Both can have member functions and both can be pointed to.
 
 ## Output Tracing (3)
 
@@ -169,7 +257,6 @@ MCQ **practice questions** for **C Programming**, transcribed from the Nipu bhai
    explanation: Because, In fgets() we can specify the size of the buffer into which the string supplied will be stored.
 
 ## Control Statements & Loops (1)
-
 
 1. **How many tokens are contained in the following FORRTAN statement:** *[nipu bhai mcq 615], [nipu bhai mcq 627]*  
    IF(NUMB EQ MAX) GOTO 500

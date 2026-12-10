@@ -1,31 +1,30 @@
 <!-- TOC START -->
-**Table of Contents** — 16 subtopics · 193 questions
+**Table of Contents** — 16 subtopics · 210 questions
 
 MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [OSI & TCP-IP Model (37)](#osi--tcp-ip-model-37)
-- [Network Devices & Configuration (25)](#network-devices--configuration-25)
-- [Networking Fundamentals & Terminology (25)](#networking-fundamentals--terminology-25)
-- [LAN Technologies & Media Access (20)](#lan-technologies--media-access-20)
-- [Application Layer Protocols (14)](#application-layer-protocols-14)
-- [Multiplexing & Data Rate (12)](#multiplexing--data-rate-12)
+- [OSI & TCP-IP Model (38)](#osi--tcp-ip-model-38)
+- [Network Devices & Configuration (30)](#network-devices--configuration-30)
+- [Networking Fundamentals & Terminology (26)](#networking-fundamentals--terminology-26)
+- [LAN Technologies & Media Access (22)](#lan-technologies--media-access-22)
+- [Application Layer Protocols (15)](#application-layer-protocols-15)
+- [Multiplexing & Data Rate (15)](#multiplexing--data-rate-15)
 - [Data Link Layer & Flow Control (9)](#data-link-layer--flow-control-9)
+- [Network Types & Topology (9)](#network-types--topology-9)
 - [Routing Protocols (8)](#routing-protocols-8)
-- [Network Types & Topology (8)](#network-types--topology-8)
 - [Wireless & Mobile Communication (8)](#wireless--mobile-communication-8)
-- [Subnetting & IP Addressing (7)](#subnetting--ip-addressing-7)
-- [Error Detection & Correction (6)](#error-detection--correction-6)
+- [Subnetting & IP Addressing (8)](#subnetting--ip-addressing-8)
+- [Error Detection & Correction (7)](#error-detection--correction-7)
 - [Switching Techniques (5)](#switching-techniques-5)
 - [Data Transmission & Modes (5)](#data-transmission--modes-5)
-- [Physical Layer & Transmission Media (3)](#physical-layer--transmission-media-3)
+- [Physical Layer & Transmission Media (4)](#physical-layer--transmission-media-4)
 - [Network Topologies (1)](#network-topologies-1)
 
 <!-- TOC END -->
 
 ---
 
-## OSI & TCP-IP Model (37)
-
+## OSI & TCP-IP Model (38)
 
 1. **Match List-I with List-II and select the correct answer using the codes given below the lists:** *[nipu bhai mcq 446]*  
    | List-I | List-II |
@@ -381,8 +380,16 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: d — Network layer  
    explanation: In the network layer, which is the third layer of the OSI (Open Systems Interconnection) model, packet filtering firewalls are implemented.
 
-## Network Devices & Configuration (25)
+38. **Which of the following OSI Layer performs error checking of data?** *[nipu bhai mcq 757]*  
+   (a) Network  
+   (b) Transport  
+   (c) Data link  
+   (d) Phvsical
 
+   answer: c — Data link  
+   explanation: Data link layer is responsible for error checking.
+
+## Network Devices & Configuration (30)
 
 1. **A bridge can—** *[nipu bhai mcq 443]*  
    (a) Filter a frame  
@@ -624,8 +631,69 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: a — error  
    explanation: `continue` may only be used inside a loop. Here it appears inside a switch with no surrounding loop, so the program does not compile — the answer is an error. (Inside a switch you end a case with `break`, not `continue`.)
 
-## Networking Fundamentals & Terminology (25)
+26. **Which one is the reputed testing standard?** *[nipu bhai mcq 756]*  
+   (a) QAI  
+   (b) M Bridge awards  
+   (c) ISO  
+   (d) Microsoft
 
+   answer: c — ISO  
+   explanation: ISO is the recognised international standards body, and its standards (such as ISO/IEC 29119 for software testing) are the reputed testing standards. QAI is an institute and the others are not standards bodies.
+
+27. **A PC is connected to a LAN through a switch and router. It wants to communicate with a server located on another network. Which sequence is most appropriate?** *[nipu bhai mcq 757]*  
+   (a) PC → Router → Switch → Server  
+   (b) PC → Switch → Default Gateway → Remote Network  
+   (c) PC → DNS → Switch → Router  
+   (d) PC → Hub → DNS → Server
+
+   answer: b — PC → Switch → Default Gateway → Remote Network  
+   explanation: For a remote destination: PC ↓ Switch ↓ Default Gateway/Router ↓ Other Networks ↓ Remote Server The default gateway is used when the destination is outside the local subnet.
+
+28. **Four computers are connected using a traditional Ethernet hub. Later, the hub is replaced with an Ethernet switch. Which statement is generally TRUE?** *[nipu bhai mcq 758]*  
+   (a) The number of broadcast domains necessarily increases  
+   (b) Each switch port can form a separate collision domain  
+   (c) CSMA/CD becomes mandatory  
+   (d) MAC addresses are no longer required
+
+   answer: b — Each switch port can form a separate collision domain  
+   explanation: a switch does not necessarily create separate broadcast domains. VLANs or routers are typically used for broadcast-domain separation.
+
+29. **Match List-I with List-II** *[nipu bhai mcq 759], [nipu bhai mcq 760], [nipu bhai mcq 761], [nipu bhai mcq 762]*  
+   | List-I | List-II |
+   |---|---|
+   | A. Hub | P. Network Layer |
+   | B. Switch | Q. Physical Layer |
+   | C. Router | R. Data Link Layer |
+   | D. Gateway | S. Protocol conversion / higher-layer operation |
+   | | A | B | C | D |
+   |---|---|---|---|---|
+   | a) | Q | R | P | S |
+   | b) | R | Q | P | S |
+   | c) | Q | P | R | S |
+   | d) | P | R | Q | S |
+
+   (a)   
+   (b)   
+   (c)   
+   (d) 
+
+   answer: a —   
+   explanation: Hub → L1 | Switch → L2 | Router → L3 | Gateway → Higher layers
+
+30. **Networking** *[nipu bhai mcq 764]*  
+   PC: 192.168.10.25/24
+   Server: 192.168.20.10
+   Which device forwards packets between these networks? [nipu bhai mcq 764]
+
+   (a) Hub  
+   (b) Switch  
+   (c) Router  
+   (d) Repeater
+
+   answer: c — Router  
+   explanation: দুটি আলাদা network: 192.168.10.0/24 192.168.20.0/24 এক network থেকে অন্য network-এ packet পাঠাতে Router প্রয়োজন।
+
+## Networking Fundamentals & Terminology (26)
 
 1. **What is a computer network?** *[nipu bhai mcq 440]*  
    (a) A device used to display information on a computer screen  
@@ -852,8 +920,16 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: b — which is assigned one and only task  
    explanation: Dedicated computer is which is assigned one and only one task. A dedicated server is a single computer in a network reserved for serving the needs of the network. For example, some networks require that one computer be set aside to manage communications between all the other computers. A dedicated server could also be a computer that manages printer resources.
 
-## LAN Technologies & Media Access (20)
+26. **For a memory system, the cycle time is** *[nipu bhai mcq 750]*  
+   (a) Same as the access time  
+   (b) Longer than the access time  
+   (c) Shorter than the access time  
+   (d) multiple of the access time
 
+   answer: b — Longer than the access time  
+   explanation: For Memory Access Cycle time=Latency time + Transfer Time Latency time is overhead of finding the right memory location and preparing to access it Transfer Time = Time required to transfer the data. Hence cycle time is longer than access time .
+
+## LAN Technologies & Media Access (22)
 
 1. **Which one of the following is not a class of LAN** *[nipu bhai mcq 442]*  
    (a) Broadband  
@@ -1035,8 +1111,37 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: c — line vty 0 4  
    explanation: "line vty 0 4" is used to configure telnet for remote access, "0 4" specifies the number of simultaneous users in this case 5. "login" command is used to specify when the password is to be asked, "enable" is used to access privileged mode and "interface fastEthernet 0/1" is used to access the interface for ethernet port 0/1.
 
-## Application Layer Protocols (14)
+21. **Consider the following network:** *[nipu bhai mcq 758]*  
+   ```
+   PC1
+   |
+   Hub
+   / | \
+   PC2  PC3  PC4
+   ```
+   All four PCs share the same Ethernet segment. PC1 and PC3 transmit simultaneously.
+   **Which sequence is most appropriate?**
 
+   (a) Hub detects the collision and selects a winner  
+   (b) PC1 and PC3 detect collision and use binary exponential back off  
+   (c) PC1 waits for a token from PC3  
+   (d) Switch creates separate collision domains
+
+   answer: b — PC1 and PC3 detect collision and use binary exponential back off  
+   explanation: A hub operates at the physical layer and forwards signals to all connected ports. Since all PCs share the same collision domain: ``` PC1 ─┐ PC2 ─┤ PC3 ─┼── Same collision domain PC4 ─┘ ``` PC1 and PC3 can detect the collision and use CSMA/CD with binary exponential backoff.
+
+22. **A token-ring network has 20 stations. Only the station holding the token is allowed to transmit.** *[nipu bhai mcq 759]*  
+   Which statement is TRUE? [nipu bhai mcq 759]
+
+   (a) Two stations can transmit simultaneously  
+   (b) Collision probability is high  
+   (c) Access is controlled by possession of the token  
+   (d) CSMA/CD is required
+
+   answer: c — Access is controlled by possession of the token  
+   explanation: In token-passing networks, a special frame called a token circulates. A station must possess the token before transmitting.
+
+## Application Layer Protocols (15)
 
 1. **Which of the following protocol is used for transferring electronic mail messages from one machine to another?** *[nipu bhai mcq 448]*  
    (a) FTP  
@@ -1164,8 +1269,16 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: a — TCP/IP protocol  
    explanation: SNMP is a management protocol in which a few manager stations control a set of agents using the TCP/IP protocol suite. SNMP stands for Simple Network Management Protocol.
 
-## Multiplexing & Data Rate (12)
+15. **Which protocol resolves domain name into IP address?** *[nipu bhai mcq 765]*  
+   (a) ARP  
+   (b) DHCP  
+   (c) DNS  
+   (d) ICMP
 
+   answer: c — DNS  
+   explanation: DNS: Domain Name → IP Address \*\*Example:\*\* google.com → 142.250.x.x \*\*মনে রাখুন:\*\* DNS → Name → IP ARP → IP → MAC DHCP → IP configuration ICMP → Error/diagnostic
+
+## Multiplexing & Data Rate (15)
 
 1. **FDM devices can operate** *[nipu bhai mcq 455]*  
    (a) On multipoint analog data channels  
@@ -1275,8 +1388,34 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: b — Higher security and capacity  
    explanation: Digital modulation allows encryption for secure communication. Compression and multiplexing increase the number of simultaneous users.
 
-## Data Link Layer & Flow Control (9)
+13. **If link transmits 4000 frames per second and each slot has 8 bits, the transmission rate of circuit of this TDM is ______.** *[nipu bhai mcq 752]*  
+   (a) 64 Kbps  
+   (b) 32 Mbps  
+   (c) 32 Kbps  
+   (d) 64 Mbps
 
+   answer: c — 32 Kbps  
+   explanation: 15. Given the following statements : i) Frequency Division Multiplexing is a technique that can be applied when the bandwidth of a link is greater than combined bandwidth of signals to be transmitted. ii) Wavelength Division Multiplexing (WDM) is an analog multiplexing Technique to combine optical signals. iii) WDM is a Digital Multiplexing Technique. iv) TDM is a Digital Multiplexing Technique. [nipu bhai mcq 752] a) i, ii, iii, iv are true b) i, ii, iii, iv are false c) i, ii, iv true and iii false d) none Ans: c
+
+14. **A pure ALOHA Network transmits 200 bit frames using a shared channel with 200 Kbps bandwidth. If the system (all stations put together) produces 500 frames per second, then the throughput of the system is ______.** *[nipu bhai mcq 752]*  
+   (a) 0.384  
+   (b) 0.184  
+   (c) 0.286  
+   (d) 0.586
+
+   answer: b — 0.184  
+   explanation: A 200-bit frame on a 200 kbps channel takes 200/200000 = 1 ms, so with 500 frames per second the offered load is G = 500 × 0.001 = 0.5. For pure ALOHA the throughput is S = G × e^(−2G) = 0.5 × e^(−1) = 0.184.
+
+15. **Which mode is being used?** *[nipu bhai mcq 756]*  
+   (a) Simplex  
+   (b) Full-duplex  
+   (c) Half-duplex  
+   (d) Multiplex
+
+   answer: c — Half-duplex  
+   explanation: | Mode | Communication | |---|---| | Simplex | One direction only | | Half-duplex | Both directions, one at a time | | Full-duplex | Both directions simultaneously | Example of half-duplex: Walkie-talkie.
+
+## Data Link Layer & Flow Control (9)
 
 1. **Which of the following tasks is not done by data link layer?** *[nipu bhai mcq 453]*  
    (a) framing  
@@ -1359,83 +1498,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: b — 125  
    explanation: In sliding window protocol (stop and wait): Average number of transmission of single packet = (1 / (1 – P)) (where P = probability of packet error) So for 100 packets = 100 × (1 / (1 – 0.2)) = 100 × (1 / 0.8) = 125
 
-## Routing Protocols (8)
-
-
-1. **Adaptive or dynamic directory used in packet routing changes** *[nipu bhai mcq 457]*  
-   (a) Within each user session  
-   (b) With each user session  
-   (c) At system generation time only  
-   (d) None of these
-
-   answer: a — Within each user session  
-   explanation: Dynamic directory used in packet routing changes within each user session.
-
-2. **The main characteristic of routing algorithm is the following:** *[nipu bhai mcq 467]*  
-   (a) The algorithm should produce results in a stable manner in varying traffic conditions.  
-   (b) The algorithm must be fair in selecting routes.  
-   (c) The algorithm must be able to cope with changes in topology.  
-   (d) All of these
-
-   answer: d — All of these  
-   explanation: Routing algorithm: (i) Produce results in a stable manner in varying traffic conditions. (ii) It is fair in selecting routes for communication. (iii) The changes in the topology are well adjusged (iv) Correctness and Simplicity: The algorithm must produce valid and loop-free routes
-
-3. **RIP is** *[nipu bhai mcq 468]*  
-   (a) Protocol used for transmission of IP datagram across a serial line  
-   (b) Resource information protocol  
-   (c) Protocol used to exchange information between the routers  
-   (d) Protocol used to exchanger information between the layers
-
-   answer: c — Protocol used to exchange information between the routers  
-   explanation: Routing Information Protocol (RIP) is a routing protocol based on the distance vector algorithm. In this each router periodically shares its knowledge about the entire network with its neighbors.
-
-4. **Count to infinity is a problem associated with** *[nipu bhai mcq 473]*  
-   (a) link state routing protocol  
-   (b) distance vector routing protocol  
-   (c) DNS while resolving host name  
-   (d) TCP for congestion control
-
-   answer: b — distance vector routing protocol  
-   explanation: In distance vector routing the count-to-infinity problem happens when a router is unable to reach an adjoining network. A second router hop away from the first router, thinks that the unreachable network is 2 hops away. Meanwhile, the first router then updates records to say it is 3 hops away from the unreachable network based on the fact it is hop from the second router, which says it is hops from the unreachable network. The routers continue incrementing their hop count until the maximum (15), "infinity" is reached
-
-5. **Which OSPF show command describes a list of OSPF adjacencies?** *[nipu bhai mcq 490]*  
-   (a) Show ip ospf interface  
-   (b) Show ip ospf  
-   (c) Show ip route  
-   (d) Show ip ospf neighbor
-
-   answer: d — Show ip ospf neighbor  
-   explanation: The "Show ip ospf neighbor" command is the OSPF show command that can describe a list of OSPF adjacencies i.e. the list of adjacent nodes or neighbors. The router will only communicate with its neighbors directly.
-
-6. **The outcome of Dijkstra's calculation is used to populate the ________** *[nipu bhai mcq 493]*  
-   (a) Topology table  
-   (b) Routing table  
-   (c) Neighbor table  
-   (d) Adjacency table
-
-   answer: b — Routing table  
-   explanation: The outcome of Djikstra's calculation is the main source of entries in the routing table as it is the algorithm that is used to find the shortest path in OSPF. The calculations are done after receiving every new LSU.
-
-7. **Which protocol gives a full route table update every 30 seconds?** *[nipu bhai mcq 493]*  
-   (a) IEGRP  
-   (b) RIP  
-   (c) ICMP  
-   (d) IP
-
-   answer: b — RIP  
-   explanation: RIP gives a full route table update every 30 seconds. The broadcasted routing table can be used by other routers to find the shortest path among the network devices.
-
-8. **Which of the following is an advantage of the link state routing?** *[nipu bhai mcq 494]*  
-   (a) Uses more memory  
-   (b) Flood of advertisements  
-   (c) Less routing loops  
-   (d) Need for administrator
-
-   answer: c — Less routing loops  
-   explanation: Link state routing causes less loops when compared to distance vector routing. It is because, complete topology information will be there at each router and this information prevents misunderstandings which leads to loops.
-
-## Network Types & Topology (8)
-
+## Network Types & Topology (9)
 
 1. **A network that requires human intervention to route signals is called a** *[nipu bhai mcq 475]*  
    (a) Bus network  
@@ -1509,8 +1572,90 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: a — Man Made  
    explanation: Computer viruses are man made: somebody writes the code deliberately. Nothing about them arises on its own.
 
-## Wireless & Mobile Communication (8)
+9. **A full-mesh network contains 10 computers. How many point-to-point links are required?** *[nipu bhai mcq 757]*  
+   (a) 10  
+   (b) 20  
+   (c) 45  
+   (d) 90
 
+   answer: c — 45  
+   explanation: Links = n(n−1)/2 = 10(9)/2 = 45
+
+## Routing Protocols (8)
+
+1. **Adaptive or dynamic directory used in packet routing changes** *[nipu bhai mcq 457]*  
+   (a) Within each user session  
+   (b) With each user session  
+   (c) At system generation time only  
+   (d) None of these
+
+   answer: a — Within each user session  
+   explanation: Dynamic directory used in packet routing changes within each user session.
+
+2. **The main characteristic of routing algorithm is the following:** *[nipu bhai mcq 467]*  
+   (a) The algorithm should produce results in a stable manner in varying traffic conditions.  
+   (b) The algorithm must be fair in selecting routes.  
+   (c) The algorithm must be able to cope with changes in topology.  
+   (d) All of these
+
+   answer: d — All of these  
+   explanation: Routing algorithm: (i) Produce results in a stable manner in varying traffic conditions. (ii) It is fair in selecting routes for communication. (iii) The changes in the topology are well adjusged (iv) Correctness and Simplicity: The algorithm must produce valid and loop-free routes
+
+3. **RIP is** *[nipu bhai mcq 468]*  
+   (a) Protocol used for transmission of IP datagram across a serial line  
+   (b) Resource information protocol  
+   (c) Protocol used to exchange information between the routers  
+   (d) Protocol used to exchanger information between the layers
+
+   answer: c — Protocol used to exchange information between the routers  
+   explanation: Routing Information Protocol (RIP) is a routing protocol based on the distance vector algorithm. In this each router periodically shares its knowledge about the entire network with its neighbors.
+
+4. **Count to infinity is a problem associated with** *[nipu bhai mcq 473]*  
+   (a) link state routing protocol  
+   (b) distance vector routing protocol  
+   (c) DNS while resolving host name  
+   (d) TCP for congestion control
+
+   answer: b — distance vector routing protocol  
+   explanation: In distance vector routing the count-to-infinity problem happens when a router is unable to reach an adjoining network. A second router hop away from the first router, thinks that the unreachable network is 2 hops away. Meanwhile, the first router then updates records to say it is 3 hops away from the unreachable network based on the fact it is hop from the second router, which says it is hops from the unreachable network. The routers continue incrementing their hop count until the maximum (15), "infinity" is reached
+
+5. **Which OSPF show command describes a list of OSPF adjacencies?** *[nipu bhai mcq 490]*  
+   (a) Show ip ospf interface  
+   (b) Show ip ospf  
+   (c) Show ip route  
+   (d) Show ip ospf neighbor
+
+   answer: d — Show ip ospf neighbor  
+   explanation: The "Show ip ospf neighbor" command is the OSPF show command that can describe a list of OSPF adjacencies i.e. the list of adjacent nodes or neighbors. The router will only communicate with its neighbors directly.
+
+6. **The outcome of Dijkstra's calculation is used to populate the ________** *[nipu bhai mcq 493]*  
+   (a) Topology table  
+   (b) Routing table  
+   (c) Neighbor table  
+   (d) Adjacency table
+
+   answer: b — Routing table  
+   explanation: The outcome of Djikstra's calculation is the main source of entries in the routing table as it is the algorithm that is used to find the shortest path in OSPF. The calculations are done after receiving every new LSU.
+
+7. **Which protocol gives a full route table update every 30 seconds?** *[nipu bhai mcq 493]*  
+   (a) IEGRP  
+   (b) RIP  
+   (c) ICMP  
+   (d) IP
+
+   answer: b — RIP  
+   explanation: RIP gives a full route table update every 30 seconds. The broadcasted routing table can be used by other routers to find the shortest path among the network devices.
+
+8. **Which of the following is an advantage of the link state routing?** *[nipu bhai mcq 494]*  
+   (a) Uses more memory  
+   (b) Flood of advertisements  
+   (c) Less routing loops  
+   (d) Need for administrator
+
+   answer: c — Less routing loops  
+   explanation: Link state routing causes less loops when compared to distance vector routing. It is because, complete topology information will be there at each router and this information prevents misunderstandings which leads to loops.
+
+## Wireless & Mobile Communication (8)
 
 1. **What frequency range is used for microwave communications, satellite and radar?** *[nipu bhai mcq 476]*  
    (a) Low Frequency: 30 kHz to 300 kHz  
@@ -1584,8 +1729,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: c — Aircrack-ng  
    explanation: Aircrack-ng is the toolkit used to attack Wi-Fi, capturing frames and cracking WEP and WPA keys. Wireshark only captures traffic, while Nessus scans for vulnerabilities and Snort is an intrusion detection system.
 
-## Subnetting & IP Addressing (7)
-
+## Subnetting & IP Addressing (8)
 
 1. **IP address can be used to specify a broadcast and map to hardware broadcast if available. By conversion broadcast address has hosted all bits** *[nipu bhai mcq 466]*  
    (a) 0  
@@ -1650,8 +1794,16 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: c — websites  
    explanation: Enumeration by cyber-attackers is also feasible via websites since attackers target websites in order to obtain the victim's or target user's IP address.
 
-## Error Detection & Correction (6)
+8. **Which Windows command performs a DNS query?** *[nipu bhai mcq 765]*  
+   (a) ipconfig  
+   (b) nslookup  
+   (c) netstat  
+   (d) tracert
 
+   answer: b — nslookup  
+   explanation: nslookup google.com এটি DNS server-কে query করে domain-এর IP address জানতে পারে। \*\*Example:\*\* google.com → IP address
+
+## Error Detection & Correction (7)
 
 1. **In CRC if the data unit is 100111001 and the divisor is 1011 then what is dividend at the receiver?** *[nipu bhai mcq 452]*  
    (a) 100111001101  
@@ -1707,8 +1859,16 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: a — Syntactic errors  
    explanation: Minimum harming distance method is used to connects the syntactic errors.
 
-## Switching Techniques (5)
+7. **A sender uses CRC for error detection. Which statement is correct?** *[nipu bhai mcq 758]*  
+   (a) CRC can always correct any number of errors  
+   (b) CRC is primarily an error-detection technique  
+   (c) CRC is used only at the physical layer  
+   (d) CRC eliminates the need for retransmission
 
+   answer: b — CRC is primarily an error-detection technique  
+   explanation: CRC (Cyclic Redundancy Check) is primarily used for error detection. If an error is detected, the receiver can request retransmission depending on the protocol.
+
+## Switching Techniques (5)
 
 1. **Communication via circuit switching involves three phases which are:** *[nipu bhai mcq 454]*  
    (a) Circuit establishment, data transfer, circuit disconnect.  
@@ -1757,7 +1917,6 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
 
 ## Data Transmission & Modes (5)
 
-
 1. **Which of the following isn't a type of transmission mode?** *[nipu bhai mcq 442]*  
    (a) physical  
    (b) simplex  
@@ -1803,8 +1962,7 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: b — Synchronization  
    explanation: Start and stop bits used in serial communication to achieve synchronization. These are not a part of data.
 
-## Physical Layer & Transmission Media (3)
-
+## Physical Layer & Transmission Media (4)
 
 1. **Manchester code is a** *[nipu bhai mcq 456]*  
    (a) Non-return to zero code  
@@ -1833,8 +1991,16 @@ MCQ **practice questions** for **Computer Networks**, transcribed from the Nipu 
    answer: a — 10^6 to 10^8 Hz  
    explanation: The frequency range of coaxial cable = 10^6 Hz to 10^8 Hz
 
-## Network Topologies (1)
+4. **A company wants to connect desktop computers to an Ethernet switch using inexpensive twisted-pair cables without shielding. Which cable is most appropriate?** *[nipu bhai mcq 757]*  
+   (a) STP  
+   (b) UTP  
+   (c) Coaxial cable only  
+   (d) Fiber only
 
+   answer: b — UTP  
+   explanation: UTP = Unshielded Twisted Pair; It is widely used in Ethernet LANs. UTP → Unshielded Twisted Pair STP → Shielded Twisted Pair The twisting helps reduce electromagnetic interference and crosstalk.
+
+## Network Topologies (1)
 
 1. **The topology with highest reliability is** *[nipu bhai mcq 441]*  
    (a) Bus topology  

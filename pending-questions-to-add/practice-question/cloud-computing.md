@@ -1,9 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 1 subtopics · 2 questions
+**Table of Contents** — 2 subtopics · 3 questions
 
 MCQ **practice questions** for **Cloud Computing**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
 - [General (2)](#general-2)
+- [Containers & Virtualization (1)](#containers--virtualization-1)
 
 <!-- TOC END -->
 
@@ -28,3 +29,14 @@ MCQ **practice questions** for **Cloud Computing**, transcribed from the Nipu bh
 
    answer: d — Manages and creates virtual machines  
    explanation: A hypervisor is software, firmware, or hardware that creates and manages virtual machines (VMs) on a physical host. Key functions: Allocates CPU, memory, and storage to VMs Ensures isolation between VMs Allows multiple VMs to run concurrently on a single physical machine Other options: (a) Acts as a physical server → Incorrect, it sits on the physical server but is not the server itself (b) Manages network traffic exclusively → Incorrect, that's done by network components (c) Enables direct communication → Hypervisor manages resources, but communication is done via network or inter-VM mechanisms
+
+## Containers & Virtualization (1)
+
+1. **Which of the following is a container?** *[nipu bhai mcq 753]*  
+   (a) \<SELECT>  
+   (b) \<BODY>  
+   (c) \<INPUT>  
+   (d) Both (a) and (b)
+
+   answer: d — Both (a) and (b)  
+   explanation: Container tags require opening and closing command eg\<body>....\</body>, \<html>......\</html>

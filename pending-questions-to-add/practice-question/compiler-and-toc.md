@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 79 questions
+**Table of Contents** — 3 subtopics · 80 questions
 
 MCQ **practice questions** for **Compiler & Theory of Computation**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [Compiler Design (56)](#compiler-design-56)
+- [Compiler Design (57)](#compiler-design-57)
 - [Automata & Formal Languages (18)](#automata--formal-languages-18)
 - [General (5)](#general-5)
 
@@ -11,8 +11,7 @@ MCQ **practice questions** for **Compiler & Theory of Computation**, transcribed
 
 ---
 
-## Compiler Design (56)
-
+## Compiler Design (57)
 
 1. **Lexical analysis is also known as:** *[nipu bhai mcq 610], [nipu bhai mcq 624]*  
    (a) Parsing  
@@ -545,8 +544,16 @@ MCQ **practice questions** for **Compiler & Theory of Computation**, transcribed
    answer: d — Nothing is printed  
    explanation: main() ```c main() { struct { int i; }xyz; (\*xyz)->i=10; printf(“%d”,xyz.i); } ```
 
-## Automata & Formal Languages (18)
+57. **Which of the following concept of oops allows compiler to insert arguments in a function call if it is not specified?** *[nipu bhai mcq 746]*  
+   (a) Call by value  
+   (b) Call by reference  
+   (c) Default arguments  
+   (d) Call by pointer
 
+   answer: c — Default arguments  
+   explanation: Default arguments let you give a parameter a value in the declaration, and the compiler fills that value in whenever the call leaves the argument out — for example `void show(int x = 10);` called as `show()`.
+
+## Automata & Formal Languages (18)
 
 1. **A lexical analyzer uses which of the following techniques to recognize tokens?** *[nipu bhai mcq 610], [nipu bhai mcq 624]*  
    (a) Context-free grammar  
@@ -717,7 +724,6 @@ MCQ **practice questions** for **Compiler & Theory of Computation**, transcribed
    explanation: It gives any number of a's.
 
 ## General (5)
-
 
 1. **Identify one of the following which need not be part of operating system?** *[nipu bhai mcq 551]*  
    (a) CPU scheduling  

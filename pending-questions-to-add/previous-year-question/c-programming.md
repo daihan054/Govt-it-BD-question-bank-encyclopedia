@@ -1,14 +1,14 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 111 questions
+**Table of Contents** — 10 subtopics · 101 questions
 
 MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
 - [Operators & Expressions (21)](#operators--expressions-21)
 - [Data Types & Variables (17)](#data-types--variables-17)
 - [Control Statements & Loops (17)](#control-statements--loops-17)
-- [Storage Classes & Scope (15)](#storage-classes--scope-15)
-- [Pointers & Memory Allocation (13)](#pointers--memory-allocation-13)
 - [Programming Concepts (13)](#programming-concepts-13)
+- [Pointers & Memory Allocation (11)](#pointers--memory-allocation-11)
+- [Storage Classes & Scope (7)](#storage-classes--scope-7)
 - [Arrays & Functions (6)](#arrays--functions-6)
 - [Recursion (6)](#recursion-6)
 - [Flowcharts & Algorithms (2)](#flowcharts--algorithms-2)
@@ -869,379 +869,6 @@ MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu
    answer: c — Float  
    explanation: A `case` label in C must be an integer constant expression; `char` works because characters are stored as integers. A `float` is not allowed, because floating-point values are not exact (2.3 may be stored as 2.2999999), so matching an exact case would be unreliable.
 
-## Storage Classes & Scope (15)
-
-1. **Virtually memory হিসেবে RAM এর পাশাপাশি কোনটি ব্যবহার হয়?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 570]*  
-   (a) Cache  
-   (b) CPU Register  
-   (c) CD-ROM  
-   (d) Hard Disk
-
-   answer: d — Hard Disk  
-   explanation: Virtual memory extends RAM with space on the hard disk, where pages are swapped out and back in as needed. Cache and CPU registers are smaller and faster than RAM, not extensions of it.
-
-2. **What is correct about the static data member of a class?** *[nipu bhai mcq 747]*  
-   (a) A static member function can access only static data members of a class.  
-   (b) A static data member is shared among all the object of the class.  
-   (c) A static data member can be accessed directly from main().  
-   (d) Both A and B.
-
-   answer: d — Both A and B.  
-   explanation: A static data member belongs to the class, not to any object, so a single copy is shared by every object of the class. And a static member function can use only static members, since it has no object (no `this`) to work with — so both statements are correct.
-
-3. **Which memory is difficult to interface with processor ?** *[nipu bhai mcq 750]*  
-   (a) Static memory  
-   (b) Dynamic memory  
-   (c) ROM  
-   (d) None of these
-
-   answer: b — Dynamic memory  
-   explanation: Dynamic memory refreshes periodically so due to refreshment it is difficult to interface it. So answer is 'B'.
-
-4. **In comparison with static RAM memory, the dynamic RAM memory has** *[nipu bhai mcq 750]*  
-   (a) Lower bit density and higher power consumption  
-   (b) Higher bit density and low power consumption  
-   (c) Lower bit density and lower power consumption  
-   (d) None of these
-
-   answer: b — Higher bit density and low power consumption  
-   explanation: A DRAM cell is one transistor and one capacitor, while an SRAM cell needs about six transistors, so DRAM packs far more bits in the same area (higher bit density) and uses less power per bit. The price is that DRAM must be refreshed constantly.
-
-5. **Disadvantage of dynamic RAM over static RAM is** *[nipu bhai mcq 751]*  
-   (a) Higher power consumption  
-   (b) Variable speed  
-   (c) Need to refresh the capacitor charge every once in two milliseconds  
-   (d) Lower Packing density
-
-   answer: c — Need to refresh the capacitor charge every once in two milliseconds  
-   explanation: Each DRAM cell keeps its bit as a charge on a tiny capacitor, and that charge leaks away, so every cell has to be refreshed hundreds of times a second by extra circuitry. Static RAM uses flip-flops, which hold their state as long as the power is on and need no refresh.
-
-6. **Which of the following is the internal memory of the system (computer) ?** *[nipu bhai mcq 751]*  
-   (a) CPU register  
-   (b) Cache  
-   (c) Main memory  
-   (d) All of these
-
-   answer: d — All of these  
-   explanation: Internal memory means the storage inside the machine that the CPU can reach directly: the CPU registers, the cache and the main memory. Disks and other external media are secondary storage, not internal memory.
-
-7. **An advantage of memory interfacing is that** *[nipu bhai mcq 751]*  
-   (a) A large memory is obtained  
-   (b) Effective speed of the memory is increased  
-   (c) The cost of the memory is reduced  
-   (d) A volatile memory is obtained
-
-   answer: b — Effective speed of the memory is increased  
-   explanation: Memory interfacing arranges several memory chips (and levels such as cache) so that the processor is served without waiting, which raises the effective speed of the memory system as the CPU sees it.
-
-8. **Data warehouse is** *[nipu bhai mcq 754]*  
-   (a) The actual discovery phase of a knowledge discovery process  
-   (b) The stage of selecting the right data for a KDD process  
-   (c) A subject-oriented integrated time variant non-volatile collection of data in support of management  
-   (d) None of these
-
-   answer: c — A subject-oriented integrated time variant non-volatile collection of data in support of management  
-   explanation: A data warehouse is a subject-oriented, integrated, time-variant and non-volatile collection of data built to support management decisions — that is Inmon's classic definition.
-
-9. **Testing which performed first is ---** *[nipu bhai mcq 756]*  
-   (a) Dynamic testing  
-   (b) Black box testing  
-   (c) White box testing  
-   (d) Static testing
-
-   answer: d — Static testing  
-   explanation: Static testing — reviews, walkthroughs and inspections of the documents and the code — can be done before the program is even runnable, so it comes first. Dynamic testing needs working code to execute.
-
-10. **Which of the following is the fastest storage location?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 769]*  
-   (a) L2 cache  
-   (b) CPU register  
-   (c) RAM  
-   (d) Hard disk
-
-   answer: b — CPU register  
-   explanation: CPU registers are the fastest because they are built directly inside the CPU core, allowing the processor to access data almost instantaneously. The complete speed hierarchy from fastest to slowest is exactly as follows: Registers > L1 Cache > L2 Cache > L3 Cache > RAM (Main Memory) > Secondary Storage (Hard disk/SSD).
-
-11. **Which type of memory is commonly used to store firmware such as the BIOS?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 808]*  
-   (a) RAM  
-   (b) Cache  
-   (c) ROM  
-   (d) Register
-
-   answer: c — ROM  
-   explanation: (a) RAM → Temporary data/program running অবস্থায় store করে; power off হলে data হারায়। (b) Cache → CPU-এর frequently used data/instructions দ্রুত access করার জন্য রাখে। (c) ROM → Firmware যেমন BIOS traditionally store করার জন্য ব্যবহৃত হয়। (d) Register → CPU-এর ভিতরে খুব অল্প পরিমাণে temporary data/instruction store করে।
-
-12. **Which of the following memories is the fastest?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 808]*  
-   (a) Hard Disk  
-   (b) RAM  
-   (c) Register  
-   (d) Cache
-
-   answer: c — Register  
-   explanation: a Hard Disk – স্থায়ীভাবে Data/Files সংরক্ষণ করে; সবচেয়ে ধীর। (b) RAM – বর্তমানে চলমান Program ও Data সাময়িকভাবে রাখে। (c) Register – CPU-এর ভিতরে থাকে এবং সবচেয়ে দ্রুতগতির Memory। (d) Cache – CPU-এর কাছাকাছি থাকা দ্রুতগতির Memory; Register-এর চেয়ে ধীর।
-
-13. **_____ acts as an active component in a circuit.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 860]*  
-   (a) Register  
-   (b) Transistor  
-   (c) Inductor  
-   (d) Capacitor
-
-   answer: b — Transistor  
-   explanation: A transistor acts as an active component in a circuit because it can amplify signals and control current. ▪ Transistor → Active component ▪ Inductor → Passive component ▪ Capacitor → Passive component ▪ Register → Digital storage component ## Officer IT-2026 Preliminary Exam Marks:100
-
-14. **The memory that is allocated for any object is** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 866]*  
-   (a) Cache  
-   (b) HDD  
-   (c) ROM  
-   (d) RAM
-
-   answer: d — RAM  
-   explanation: Cache: Fast memory used by CPU, not for object storage. HDD: Permanent storage, not directly used for object allocation. ROM: Read-only memory, cannot be used for object storage. RAM: Volatile memory where objects are allocated during program execution.
-
-15. **A variable which uses the same name in the whole program and in all its routines is best classified as** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
-   (a) middle variable  
-   (b) default variable  
-   (c) local variable  
-   (d) global variable
-
-   answer: d — global variable  
-   explanation: In programming, a **global variable** has global scope: it is visible (and can be used) everywhere in the program, in every function, unless a local variable with the same name hides it. The set of all global variables is called the global state. A **local variable**, in contrast, exists only inside the function or block where it is declared.
-
-   **Example:**
-
-   ```c
-   int a = 4;
-   int b = 5;
-
-   int add() {
-       return a + b;
-   }
-   ```
-
-   Here `a` and `b` are global, so `add()` can use them without receiving them as parameters.
-
-## Pointers & Memory Allocation (13)
-
-1. **Which of the following statements is correct?** *[nipu bhai mcq 746]*  
-   (a) Base class pointer cannot point to derived class.  
-   (b) Derived class pointer cannot point to base class.  
-   (c) Pointers to derived classes cannot be created.  
-   (d) Pointer to base class cannot be created.
-
-   answer: b — Derived class pointer cannot point to base class.  
-   explanation: A base class pointer may legally point to a derived class object, since every derived object “is a” base object. The reverse is not allowed: a derived class pointer cannot point to a base class object, because the base object lacks the derived part.
-
-2. **Which of the following is correct about class and structure?** *[nipu bhai mcq 746]*  
-   (a) class can have member functions while structure cannot.  
-   (b) class data members are public by default while that of structure are private.  
-   (c) Pointer to structure or classes cannot be declared.  
-   (d) class data members are private by default while that of structure are public by default.
-
-   answer: d — class data members are private by default while that of structure are public by default.  
-   explanation: The only real difference between a class and a struct in C++ is the default access: members of a class are private by default, while members of a struct are public by default. Both can have member functions and both can be pointed to.
-
-3. **Which C function releases dynamically allocated memory?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
-   (a) malloc()  
-   (b) calloc()  
-   (c) realloc()  
-   (d) free()
-
-   answer: d — free()  
-   explanation: free(): Releases dynamically allocated memory. malloc(): Allocates a block of memory dynamically. calloc(): Allocates memory for multiple elements and initializes it to zero. realloc(): Changes the size of a previously allocated memory block.
-
-4. **Which Java keyword is used to allocate memory and create a new object?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*  
-   (a) class  
-   (b) new  
-   (c) delete  
-   (d) malloc
-
-   answer: b — new  
-   explanation: a class → একটি class declare/define করতে ব্যবহৃত হয়। (b) new → নতুন object তৈরি করে এবং memory allocate করে। (c) delete → Java-তে object delete করার জন্য delete keyword নেই। (d) malloc → C/C++-এ dynamic memory allocation-এর জন্য ব্যবহৃত হয়; Java-তে নয়।
-
-5. **Find the output of the following program:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 884]*
-   ```cpp
-   int fun(int *p) {
-       *p = *p + 10;
-       return *p;
-   }
-
-   int main() {
-       int x = 5;
-       cout << fun(&x);
-       return 0;
-   }
-   ```
-
-   (a) 15  
-   (b) 10  
-   (c) 25  
-   (d) 5
-
-   answer: a — 15  
-   explanation:
-
-   - x = 5.
-   - `&x` passes the **address of** x to `fun()`, so `p` points to x.
-   - `*p` is the **value stored at that address**, so `*p` = 5.
-   - `*p = *p + 10` → 5 + 10 = 15 (this also changes x to 15).
-   - `fun()` returns 15.
-
-   So the output is **15**.
-
-6. **The address stored in a pointer variable is of type -----** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
-   (a) Integer  
-   (b) Float  
-   (c) Character  
-   (d) Double
-
-   answer: a — Integer  
-   explanation: A memory address is just a whole number that identifies a memory location, so the address held by a pointer is an (unsigned) **integer** value, whatever type the pointer points to. That is why `int *`, `float *` and `char *` pointers all have the same size on a given system.
-
-7. **Which of the following pairs of statements are not treated as identical by the compiler?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
-   (a) int foo(int *i); int foo(int i[]);  
-   (b) a[i] = 5; i[a] = 5;  
-   (c) char c[10]; char *c;  
-   (d) void bar(int x);
-
-   answer: c — char c[10]; char *c;  
-   explanation: The book marks (b), but the correct answer is (c).
-
-   - **(a)** In a function parameter, `int i[]` is adjusted to `int *i`, so the two declarations are identical.
-   - **(b)** `a[i]` means `*(a + i)` and `i[a]` means `*(i + a)`; addition is commutative, so both store 5 in the same element — identical.
-   - **(c)** `char c[10];` creates an array of 10 chars (10 bytes of storage), while `char *c;` creates only a pointer with no storage for characters. They are **different**.
-
-8. **What is the correct output of the following C program?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 945]*
-   ```c
-   int array[] = {6, 7, 8, 9, 0, 1, 2, 3, 4, 5, 6};
-   int *p = array + 5;
-   printf("%d\n", p[1]);
-   ```
-
-   (a) 1  
-   (b) 2  
-   (c) 3  
-   (d) Compile Error
-
-   answer: b — 2  
-   explanation: `array + 5` is the address of `array[5]`, whose value is **1** (the elements are 6, 7, 8, 9, 0, **1**, 2, 3, …). So `p` points to `array[5]`.
-
-   `p[1]` means `*(p + 1)`, which is `array[6]` = **2**.
-
-   Trace: p[0] = 1, p[1] = 2, p[2] = 3.
-
-9. **What is the output of the following program?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 921], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 947]*
-   ```c
-   struct Testnode {
-       char x, y, z;
-   };
-
-   int main() {
-       struct Testnode node1 = {'1', '0', 'c' + 3};
-       struct Testnode *node2 = &node1;
-       printf("%c, %c", *((char*)node2 + 1), *((char*)node2 + 2));
-       return 0;
-   }
-   ```
-
-   (a) 0, f  
-   (b) 0, c+3  
-   (c) '0', 'c+3'  
-   (d) '0', 'f'
-
-   answer: a — 0, f  
-   explanation: The three `char` members x, y, z are stored one after another, so `(char*)node2` points to x, `(char*)node2 + 1` points to y and `(char*)node2 + 2` points to z.
-
-   - y = `'0'`, so the first `%c` prints **0**.
-   - z = `'c' + 3` = `'f'` (c → d → e → f), so the second `%c` prints **f**.
-
-   `%c` prints the character itself without quotes, so the output is **0, f**.
-
-10. **What is the output of the following program?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974]*
-   ```c
-   #include <stdio.h>
-   struct Testnode {
-       char x, y, z;
-   };
-   int main() {
-       struct Testnode node1 = {'1', '0', 'c' + 3};
-       struct Testnode *node2 = &node1;
-       printf("%c, %c", *((char*)node2 + 1), *((char*)node2 + 2));
-       return 0;
-   }
-   ```
-
-   (a) 0, f  
-   (b) 0, c+3  
-   (c) '0', 'c+3'  
-   (d) '0', 'f'
-
-   answer: a — 0, f  
-   explanation:
-
-   - `node1` stores three chars one after another: `x = '1'`, `y = '0'`, `z = 'c' + 3`.
-   - `'c' + 3` is the character three places after `'c'`, i.e. `'f'`.
-   - `(char*)node2` points to the first byte of the struct (x), so `+1` is the address of `y` and `+2` is the address of `z`.
-   - `%c` prints the characters themselves, without quotes: `0` and `f`.
-
-   Output: **0, f**. Options with quotes are wrong because `%c` does not print quotes, and `c+3` is never printed as text because it is evaluated to `'f'`.
-
-11. **What is the output of the following C program statements?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 994]*
-   ```c
-   int array[] = {6, 7, 8, 9, 0, 1, 2, 4, 5, 6}, *p = array + 5;
-   printf("%d\n", p[1]);
-   ```
-
-   (a) 1  
-   (b) 2  
-   (c) 3  
-   (d) compile error
-
-   answer: b — 2  
-   explanation: `p = array + 5` points to `array[5]`, which is 1. Then `p[1]` means `*(p + 1)` = `array[6]` = **2**.
-
-12. **What is the output of the following program?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*
-   ```c
-   #include <stdio.h>
-
-   struct Testnode {
-       char x, y, z;
-   };
-
-   int main() {
-       struct Testnode node1 = {'1', '0', 'c' + 3};
-       struct Testnode *node2 = &node1;
-       printf("%c, %c", *((char*)node2 + 1), *((char*)node2 + 2));
-       return 0;
-   }
-   ```
-
-   (a) 0, f  
-   (b) 0, c+3  
-   (c) '0', 'c+3'  
-   (d) '0', 'f'
-
-   answer: a — 0, f  
-   explanation: `node2` points to `node1`. Casting it to `char*` lets us step through the struct one byte (one `char`) at a time:
-
-   - `(char*)node2 + 0` is `x` = `'1'`
-   - `(char*)node2 + 1` is `y` = `'0'`
-   - `(char*)node2 + 2` is `z` = `'c' + 3` = `'f'` (c, d, e, f)
-
-   `%c` prints the characters without quotes, so the output is **0, f**. The text "c+3" is never printed because `'c' + 3` is worked out to the character `'f'`.
-
-13. **What is printed by the code below (the length of the string the character pointer points to)?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1035]*
-   ```c
-   char *str = "Hello";
-   printf("%d", strlen(str));
-   ```
-
-   (a) 4  
-   (b) 5  
-   (c) 2  
-   (d) undefined
-
-   answer: b — 5  
-   explanation: `strlen()` counts the characters of the string up to, but not including, the terminating `'\0'`. "Hello" has 5 characters (H, e, l, l, o), so it prints `5`. (`sizeof(str)` would instead give the size of the pointer itself.)
-
 ## Programming Concepts (13)
 
 1. **_______is used in C to write a single character to a file.** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
@@ -1379,6 +1006,289 @@ MCQ **previous-year questions** for **C Programming**, transcribed from the Nipu
        return 0;
    }
    ```
+
+## Pointers & Memory Allocation (11)
+
+1. **Which C function releases dynamically allocated memory?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
+   (a) malloc()  
+   (b) calloc()  
+   (c) realloc()  
+   (d) free()
+
+   answer: d — free()  
+   explanation: free(): Releases dynamically allocated memory. malloc(): Allocates a block of memory dynamically. calloc(): Allocates memory for multiple elements and initializes it to zero. realloc(): Changes the size of a previously allocated memory block.
+
+2. **Which Java keyword is used to allocate memory and create a new object?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*  
+   (a) class  
+   (b) new  
+   (c) delete  
+   (d) malloc
+
+   answer: b — new  
+   explanation: a class → একটি class declare/define করতে ব্যবহৃত হয়। (b) new → নতুন object তৈরি করে এবং memory allocate করে। (c) delete → Java-তে object delete করার জন্য delete keyword নেই। (d) malloc → C/C++-এ dynamic memory allocation-এর জন্য ব্যবহৃত হয়; Java-তে নয়।
+
+3. **Find the output of the following program:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 884]*
+   ```cpp
+   int fun(int *p) {
+       *p = *p + 10;
+       return *p;
+   }
+
+   int main() {
+       int x = 5;
+       cout << fun(&x);
+       return 0;
+   }
+   ```
+
+   (a) 15  
+   (b) 10  
+   (c) 25  
+   (d) 5
+
+   answer: a — 15  
+   explanation:
+
+   - x = 5.
+   - `&x` passes the **address of** x to `fun()`, so `p` points to x.
+   - `*p` is the **value stored at that address**, so `*p` = 5.
+   - `*p = *p + 10` → 5 + 10 = 15 (this also changes x to 15).
+   - `fun()` returns 15.
+
+   So the output is **15**.
+
+4. **The address stored in a pointer variable is of type -----** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
+   (a) Integer  
+   (b) Float  
+   (c) Character  
+   (d) Double
+
+   answer: a — Integer  
+   explanation: A memory address is just a whole number that identifies a memory location, so the address held by a pointer is an (unsigned) **integer** value, whatever type the pointer points to. That is why `int *`, `float *` and `char *` pointers all have the same size on a given system.
+
+5. **Which of the following pairs of statements are not treated as identical by the compiler?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
+   (a) int foo(int *i); int foo(int i[]);  
+   (b) a[i] = 5; i[a] = 5;  
+   (c) char c[10]; char *c;  
+   (d) void bar(int x);
+
+   answer: c — char c[10]; char *c;  
+   explanation: The book marks (b), but the correct answer is (c).
+
+   - **(a)** In a function parameter, `int i[]` is adjusted to `int *i`, so the two declarations are identical.
+   - **(b)** `a[i]` means `*(a + i)` and `i[a]` means `*(i + a)`; addition is commutative, so both store 5 in the same element — identical.
+   - **(c)** `char c[10];` creates an array of 10 chars (10 bytes of storage), while `char *c;` creates only a pointer with no storage for characters. They are **different**.
+
+6. **What is the correct output of the following C program?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 945]*
+   ```c
+   int array[] = {6, 7, 8, 9, 0, 1, 2, 3, 4, 5, 6};
+   int *p = array + 5;
+   printf("%d\n", p[1]);
+   ```
+
+   (a) 1  
+   (b) 2  
+   (c) 3  
+   (d) Compile Error
+
+   answer: b — 2  
+   explanation: `array + 5` is the address of `array[5]`, whose value is **1** (the elements are 6, 7, 8, 9, 0, **1**, 2, 3, …). So `p` points to `array[5]`.
+
+   `p[1]` means `*(p + 1)`, which is `array[6]` = **2**.
+
+   Trace: p[0] = 1, p[1] = 2, p[2] = 3.
+
+7. **What is the output of the following program?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 921], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 947]*
+   ```c
+   struct Testnode {
+       char x, y, z;
+   };
+
+   int main() {
+       struct Testnode node1 = {'1', '0', 'c' + 3};
+       struct Testnode *node2 = &node1;
+       printf("%c, %c", *((char*)node2 + 1), *((char*)node2 + 2));
+       return 0;
+   }
+   ```
+
+   (a) 0, f  
+   (b) 0, c+3  
+   (c) '0', 'c+3'  
+   (d) '0', 'f'
+
+   answer: a — 0, f  
+   explanation: The three `char` members x, y, z are stored one after another, so `(char*)node2` points to x, `(char*)node2 + 1` points to y and `(char*)node2 + 2` points to z.
+
+   - y = `'0'`, so the first `%c` prints **0**.
+   - z = `'c' + 3` = `'f'` (c → d → e → f), so the second `%c` prints **f**.
+
+   `%c` prints the character itself without quotes, so the output is **0, f**.
+
+8. **What is the output of the following program?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974]*
+   ```c
+   #include <stdio.h>
+   struct Testnode {
+       char x, y, z;
+   };
+   int main() {
+       struct Testnode node1 = {'1', '0', 'c' + 3};
+       struct Testnode *node2 = &node1;
+       printf("%c, %c", *((char*)node2 + 1), *((char*)node2 + 2));
+       return 0;
+   }
+   ```
+
+   (a) 0, f  
+   (b) 0, c+3  
+   (c) '0', 'c+3'  
+   (d) '0', 'f'
+
+   answer: a — 0, f  
+   explanation:
+
+   - `node1` stores three chars one after another: `x = '1'`, `y = '0'`, `z = 'c' + 3`.
+   - `'c' + 3` is the character three places after `'c'`, i.e. `'f'`.
+   - `(char*)node2` points to the first byte of the struct (x), so `+1` is the address of `y` and `+2` is the address of `z`.
+   - `%c` prints the characters themselves, without quotes: `0` and `f`.
+
+   Output: **0, f**. Options with quotes are wrong because `%c` does not print quotes, and `c+3` is never printed as text because it is evaluated to `'f'`.
+
+9. **What is the output of the following C program statements?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 994]*
+   ```c
+   int array[] = {6, 7, 8, 9, 0, 1, 2, 4, 5, 6}, *p = array + 5;
+   printf("%d\n", p[1]);
+   ```
+
+   (a) 1  
+   (b) 2  
+   (c) 3  
+   (d) compile error
+
+   answer: b — 2  
+   explanation: `p = array + 5` points to `array[5]`, which is 1. Then `p[1]` means `*(p + 1)` = `array[6]` = **2**.
+
+10. **What is the output of the following program?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*
+   ```c
+   #include <stdio.h>
+
+   struct Testnode {
+       char x, y, z;
+   };
+
+   int main() {
+       struct Testnode node1 = {'1', '0', 'c' + 3};
+       struct Testnode *node2 = &node1;
+       printf("%c, %c", *((char*)node2 + 1), *((char*)node2 + 2));
+       return 0;
+   }
+   ```
+
+   (a) 0, f  
+   (b) 0, c+3  
+   (c) '0', 'c+3'  
+   (d) '0', 'f'
+
+   answer: a — 0, f  
+   explanation: `node2` points to `node1`. Casting it to `char*` lets us step through the struct one byte (one `char`) at a time:
+
+   - `(char*)node2 + 0` is `x` = `'1'`
+   - `(char*)node2 + 1` is `y` = `'0'`
+   - `(char*)node2 + 2` is `z` = `'c' + 3` = `'f'` (c, d, e, f)
+
+   `%c` prints the characters without quotes, so the output is **0, f**. The text "c+3" is never printed because `'c' + 3` is worked out to the character `'f'`.
+
+11. **What is printed by the code below (the length of the string the character pointer points to)?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1035]*
+   ```c
+   char *str = "Hello";
+   printf("%d", strlen(str));
+   ```
+
+   (a) 4  
+   (b) 5  
+   (c) 2  
+   (d) undefined
+
+   answer: b — 5  
+   explanation: `strlen()` counts the characters of the string up to, but not including, the terminating `'\0'`. "Hello" has 5 characters (H, e, l, l, o), so it prints `5`. (`sizeof(str)` would instead give the size of the pointer itself.)
+
+## Storage Classes & Scope (7)
+
+1. **Virtually memory হিসেবে RAM এর পাশাপাশি কোনটি ব্যবহার হয়?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 570]*  
+   (a) Cache  
+   (b) CPU Register  
+   (c) CD-ROM  
+   (d) Hard Disk
+
+   answer: d — Hard Disk  
+   explanation: Virtual memory extends RAM with space on the hard disk, where pages are swapped out and back in as needed. Cache and CPU registers are smaller and faster than RAM, not extensions of it.
+
+2. **Which of the following is the fastest storage location?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 769]*  
+   (a) L2 cache  
+   (b) CPU register  
+   (c) RAM  
+   (d) Hard disk
+
+   answer: b — CPU register  
+   explanation: CPU registers are the fastest because they are built directly inside the CPU core, allowing the processor to access data almost instantaneously. The complete speed hierarchy from fastest to slowest is exactly as follows: Registers > L1 Cache > L2 Cache > L3 Cache > RAM (Main Memory) > Secondary Storage (Hard disk/SSD).
+
+3. **Which type of memory is commonly used to store firmware such as the BIOS?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 808]*  
+   (a) RAM  
+   (b) Cache  
+   (c) ROM  
+   (d) Register
+
+   answer: c — ROM  
+   explanation: (a) RAM → Temporary data/program running অবস্থায় store করে; power off হলে data হারায়। (b) Cache → CPU-এর frequently used data/instructions দ্রুত access করার জন্য রাখে। (c) ROM → Firmware যেমন BIOS traditionally store করার জন্য ব্যবহৃত হয়। (d) Register → CPU-এর ভিতরে খুব অল্প পরিমাণে temporary data/instruction store করে।
+
+4. **Which of the following memories is the fastest?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 808]*  
+   (a) Hard Disk  
+   (b) RAM  
+   (c) Register  
+   (d) Cache
+
+   answer: c — Register  
+   explanation: a Hard Disk – স্থায়ীভাবে Data/Files সংরক্ষণ করে; সবচেয়ে ধীর। (b) RAM – বর্তমানে চলমান Program ও Data সাময়িকভাবে রাখে। (c) Register – CPU-এর ভিতরে থাকে এবং সবচেয়ে দ্রুতগতির Memory। (d) Cache – CPU-এর কাছাকাছি থাকা দ্রুতগতির Memory; Register-এর চেয়ে ধীর।
+
+5. **_____ acts as an active component in a circuit.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 860]*  
+   (a) Register  
+   (b) Transistor  
+   (c) Inductor  
+   (d) Capacitor
+
+   answer: b — Transistor  
+   explanation: A transistor acts as an active component in a circuit because it can amplify signals and control current. ▪ Transistor → Active component ▪ Inductor → Passive component ▪ Capacitor → Passive component ▪ Register → Digital storage component ## Officer IT-2026 Preliminary Exam Marks:100
+
+6. **The memory that is allocated for any object is** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 866]*  
+   (a) Cache  
+   (b) HDD  
+   (c) ROM  
+   (d) RAM
+
+   answer: d — RAM  
+   explanation: Cache: Fast memory used by CPU, not for object storage. HDD: Permanent storage, not directly used for object allocation. ROM: Read-only memory, cannot be used for object storage. RAM: Volatile memory where objects are allocated during program execution.
+
+7. **A variable which uses the same name in the whole program and in all its routines is best classified as** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
+   (a) middle variable  
+   (b) default variable  
+   (c) local variable  
+   (d) global variable
+
+   answer: d — global variable  
+   explanation: In programming, a **global variable** has global scope: it is visible (and can be used) everywhere in the program, in every function, unless a local variable with the same name hides it. The set of all global variables is called the global state. A **local variable**, in contrast, exists only inside the function or block where it is declared.
+
+   **Example:**
+
+   ```c
+   int a = 4;
+   int b = 5;
+
+   int add() {
+       return a + b;
+   }
+   ```
+
+   Here `a` and `b` are global, so `add()` can use them without receiving them as parameters.
 
 ## Arrays & Functions (6)
 

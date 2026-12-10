@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 105 questions
+**Table of Contents** — 8 subtopics · 106 questions
 
 MCQ **practice questions** for **Computer Network Security**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [Cryptography (39)](#cryptography-39)
+- [Cryptography (40)](#cryptography-40)
 - [Cyber Attacks & Threats (24)](#cyber-attacks--threats-24)
 - [Security Principles (CIA Triad) (22)](#security-principles-cia-triad-22)
 - [Security Devices & Firewalls (8)](#security-devices--firewalls-8)
@@ -16,7 +16,7 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
 
 ---
 
-## Cryptography (39)
+## Cryptography (40)
 
 1. **The private key in public key encryption is used for** *[nipu bhai mcq 473]*  
    (a) Encryption  
@@ -373,6 +373,28 @@ MCQ **practice questions** for **Computer Network Security**, transcribed from t
 
    answer: d — AES  
    explanation: Denial of Service, Man in the Middle, and Malware exploit the system causing a threat to security, hence they are considered as cybercrime. AES (Advanced Encryption Standard provides security by encrypting the data.
+
+40. **A hash table of length 10 uses open addressing with hash function h(k)=k mod 10, and linear probing. After inserting 6 values into an empty hash table, the table is as shown below.** *[nipu bhai mcq 733]*  
+   | 0 | |
+   |---|---|
+   | 1 | |
+   | 2 | 42 |
+   | 3 | 23 |
+   | 4 | 34 |
+   | 5 | 52 |
+   | 6 | 46 |
+   | 7 | 33 |
+   | 8 | |
+   | 9 | |
+   Which one of the following choices gives a possible order in which the key values could have been inserted in the table?
+
+   (a) 46, 42, 34, 52, 23, 33  
+   (b) 34, 42, 23, 52, 33, 46  
+   (c) 46, 34, 42, 23, 52, 33  
+   (d) 42, 46, 33, 23, 34, 52
+
+   answer: c — 46, 34, 42, 23, 52, 33  
+   explanation: Explanation Here linear probing is used with the hash function h(k)=k mod 10. Let's analyze all the options carefully: | Key | A | B | C | D | |---|---|---|---|---| | 0 | | | | | | 1 | | | | | | 2 | 42 | 42 | 42 | 42 | | 3 | 52 | 23 | 23 | 33 | | 4 | 34 | 34 | 34 | 23 | | 5 | 23 | 52 | 52 | 34 | | 6 | 46 | 33 | 46 | 46 | | 7 | 33 | 46 | 33 | 52 | | 8 | | | | | | 9 | | | | | After analyzing all the options (c) is the correct possible order in which the key values could have been inserted in the table (a) doesn’t create the hash table as the element 52 appears before 23 in this sequence. (b) doesn't create the hash table as the element 33 appears before 46 in this sequence. (c) create the hash table as the element 42, 23 and 34 appear before 52 and 33, and 46 appears before 33. (d) doesn't create the hash table as element 33 appears before 23 in this sequence.
 
 ## Cyber Attacks & Threats (24)
 

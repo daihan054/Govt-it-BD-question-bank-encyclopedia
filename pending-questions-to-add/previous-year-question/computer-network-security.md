@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 94 questions
+**Table of Contents** — 8 subtopics · 93 questions
 
 MCQ **previous-year questions** for **Computer Network Security**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Cryptography (21)](#cryptography-21)
+- [Cryptography (20)](#cryptography-20)
 - [Malware & Security Threats (19)](#malware--security-threats-19)
 - [Security Principles (CIA Triad) (15)](#security-principles-cia-triad-15)
 - [Security Devices & Firewalls (13)](#security-devices--firewalls-13)
@@ -16,7 +16,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
 
 ---
 
-## Cryptography (21)
+## Cryptography (20)
 
 1. **Which one of the following is false for cryptography?** *[Senior Officer (IT) 2021 nipu bhai mcq 478]*  
    (a) Asymmetric key system uses only the private key  
@@ -72,29 +72,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: a — Direct text data  
    explanation: The book keys this to 'Direct text data'. Note that Linux actually stores a salted hash of the password in /etc/shadow, which matches option (b), so this key is worth re-checking before the question is merged.
 
-7. **A hash table of length 10 uses open addressing with hash function h(k)=k mod 10, and linear probing. After inserting 6 values into an empty hash table, the table is as shown below.** *[nipu bhai mcq 733]*  
-   | 0 | |
-   |---|---|
-   | 1 | |
-   | 2 | 42 |
-   | 3 | 23 |
-   | 4 | 34 |
-   | 5 | 52 |
-   | 6 | 46 |
-   | 7 | 33 |
-   | 8 | |
-   | 9 | |
-   Which one of the following choices gives a possible order in which the key values could have been inserted in the table?
-
-   (a) 46, 42, 34, 52, 23, 33  
-   (b) 34, 42, 23, 52, 33, 46  
-   (c) 46, 34, 42, 23, 52, 33  
-   (d) 42, 46, 33, 23, 34, 52
-
-   answer: c — 46, 34, 42, 23, 52, 33  
-   explanation: Explanation Here linear probing is used with the hash function h(k)=k mod 10. Let's analyze all the options carefully: | Key | A | B | C | D | |---|---|---|---|---| | 0 | | | | | | 1 | | | | | | 2 | 42 | 42 | 42 | 42 | | 3 | 52 | 23 | 23 | 33 | | 4 | 34 | 34 | 34 | 23 | | 5 | 23 | 52 | 52 | 34 | | 6 | 46 | 33 | 46 | 46 | | 7 | 33 | 46 | 33 | 52 | | 8 | | | | | | 9 | | | | | After analyzing all the options (c) is the correct possible order in which the key values could have been inserted in the table (a) doesn’t create the hash table as the element 52 appears before 23 in this sequence. (b) doesn't create the hash table as the element 33 appears before 46 in this sequence. (c) create the hash table as the element 42, 23 and 34 appear before 52 and 33, and 46 appears before 33. (d) doesn't create the hash table as element 33 appears before 23 in this sequence.
-
-8. **Which technique is commonly used to protect stored passwords against offline guessing attacks?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 785]*  
+7. **Which technique is commonly used to protect stored passwords against offline guessing attacks?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 785]*  
    (a) Store passwords in plaintext  
    (b) Use reversible encryption alone  
    (c) Use a unique salt and a password-hashing  
@@ -103,7 +81,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: c — Use a unique salt and a password-hashing  
    explanation: A unique salt adds a random string of characters to the plaintext password before it is hashed. This ensures that even if two users share the same password, they will have completely different hashes. This technique specifically protects against offline guessing attacks, dictionary attacks, and precomputed rainbow table attacks. Passwords should be stored using a strong, salted password-hashing algorithm, such as Argon2id, bcrypt, or scrypt, with a unique salt for each password. This makes offline guessing attacks more difficult.
 
-9. **Which algorithm is a cryptographic hash function?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 786]*  
+8. **Which algorithm is a cryptographic hash function?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 786]*  
    (a) AES  
    (b) RSA  
    (c) SHA-256  
@@ -112,7 +90,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: c — SHA-256  
    explanation: SHA-256 (Secure Hash Algorithm 256-bit) → is a cryptographic hash function that converts any input into a unique, fixed-size 256-bit (32-byte) string, primarily used for data integrity. AES (Advanced Encryption Standard) → is a symmetric encryption algorithm. RSA (Rivest-Shamir-Adleman) → is an asymmetric public-key encryption and digital signature algorithm. Diffie-Hellman → a key exchange protocol, not a hash function.
 
-10. **Which algorithm does a digital signature use?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 886]*  
+9. **Which algorithm does a digital signature use?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 886]*  
    (a) AES  
    (b) RSA  
    (c) DES  
@@ -121,7 +99,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: b — RSA  
    explanation: Digital signatures combine public-key cryptography with a hash function. The most common signature algorithms are **RSA**, DSA and ECDSA. AES and DES are symmetric ciphers, so they cannot prove who signed something. Diffie-Hellman is used for key exchange, not for signing.
 
-11. **Which algorithm is used in email security?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+10. **Which algorithm is used in email security?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
    (a) AES  
    (b) RSA  
    (c) SHA  
@@ -134,7 +112,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    - **RSA (Rivest-Shamir-Adleman):** an asymmetric algorithm for secure key exchange and digital signatures that prove who sent the message.
    - **SHA (Secure Hash Algorithm):** a hash function used with RSA to check that the email was not changed in transit.
 
-12. **A digital signature uses which algorithm for encryption?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
+11. **A digital signature uses which algorithm for encryption?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
    (a) Symmetric Key Algorithm  
    (b) Asymmetric Key Algorithm  
    (c) Hashing Algorithm only  
@@ -143,7 +121,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: b — Asymmetric Key Algorithm  
    explanation: A digital signature uses an **asymmetric key** (public-key) algorithm such as RSA or ECDSA. The sender signs the message hash with the **private key**, and anyone can verify it with the sender's **public key**. Symmetric keys are shared, so they cannot prove who signed. Hashing is used too, but not alone.
 
-13. **Which one of the following is false for cryptography?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 926]*  
+12. **Which one of the following is false for cryptography?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 926]*  
    (a) Asymmetric key system uses only the private key  
    (b) An asymmetric key system makes use of both the public key and the private key  
    (c) An asymmetric key system is used as a Public Key Infrastructure or PKI for short  
@@ -161,7 +139,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    | Examples | 3DES, AES, DES, RC4 | Diffie-Hellman, ECC, ElGamal, DSA, RSA |
    | Resource use | Low | High |
 
-14. **In the _____ protocol, the symmetric key is K = $G^{xy}$ mod N, where G and N are public numbers.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 930]*  
+13. **In the _____ protocol, the symmetric key is K = $G^{xy}$ mod N, where G and N are public numbers.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 930]*  
    (a) Needham-Schroeder  
    (b) Otway-Rees  
    (c) Diffie-Hellman  
@@ -177,7 +155,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
 
    Needham-Schroeder, Otway-Rees and Kerberos are key-distribution protocols that use a trusted key distribution center instead.
 
-15. **Which of the following is not a data encryption algorithm?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
+14. **Which of the following is not a data encryption algorithm?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
    (a) MD5  
    (b) SHA1  
    (c) RSA  
@@ -186,7 +164,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: b — SHA1  
    explanation: **SHA-1** is a hashing algorithm: it makes a fixed-size digest and cannot be decrypted back. RSA (asymmetric) and AES (symmetric) are real encryption algorithms. Note that **MD5** is also a hash function, not encryption, so strictly both (a) and (b) fit; the book's key is (b).
 
-16. **In a Vigenère cipher the plaintext is "mypassword" and the key is "stream". What is the ciphertext?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
+15. **In a Vigenère cipher the plaintext is "mypassword" and the key is "stream". What is the ciphertext?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
    (a) dqedrdnfgf  
    (b) ergeseohih  
    (c) pmgpkpizoz  
@@ -203,7 +181,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
 
    So the ciphertext is **ergeseohih**.
 
-17. **Digital signature is a cryptographic method that ensures** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
+16. **Digital signature is a cryptographic method that ensures** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
    (a) Data confidentiality, integrity, availability  
    (b) Data integrity, authentication, non-repudiation  
    (c) Data privacy, integrity, accessibility  
@@ -212,7 +190,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: b — Data integrity, authentication, non-repudiation  
    explanation: A digital signature is made with the sender's private key and checked with the public key. It proves who sent the message (**authentication**), shows that the message was not changed (**integrity**), and the sender cannot deny sending it (**non-repudiation**). It does not hide the data, so it does not give confidentiality.
 
-18. **Which of the following is the role of a Certification Authority (CA) in electronic commerce using public key encryption?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972]*  
+17. **Which of the following is the role of a Certification Authority (CA) in electronic commerce using public key encryption?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972]*  
    (a) To manage a private key shared among the parties to the transaction  
    (b) To manage digital signatures of the parties to the transaction  
    (c) To manage the passwords of the parties to the transaction  
@@ -223,7 +201,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
 
    In public key encryption private keys are never shared, and the CA does not manage the parties' passwords or create their signatures.
 
-19. **______ is the technique of hiding secret data within an ordinary, non-secret file or message in order to avoid detection; the secret data is then extracted at its destination.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976]*  
+18. **______ is the technique of hiding secret data within an ordinary, non-secret file or message in order to avoid detection; the secret data is then extracted at its destination.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976]*  
    (a) Cryptography Proper  
    (b) Overt Writing  
    (c) Steganography  
@@ -232,7 +210,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: c — Steganography  
    explanation: **Steganography** hides secret data inside an ordinary, non-secret file or message (for example, inside an image or audio file) so that nobody notices a secret is there; the data is extracted at the destination. Cryptography, in contrast, does not hide that a message exists; it only makes the message unreadable.
 
-20. **Which of the following is the role of a Certification Authority (CA) in electronic commerce using public key encryption?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1003]*  
+19. **Which of the following is the role of a Certification Authority (CA) in electronic commerce using public key encryption?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1003]*  
    (a) To manage a private key shared among the parties to the transaction  
    (b) To manage digital signatures of the parties to the transaction  
    (c) To manage the passwords of the parties to the transaction  
@@ -241,7 +219,7 @@ MCQ **previous-year questions** for **Computer Network Security**, transcribed f
    answer: d — To issue a digital certificate for the public key of the parties to the transaction  
    explanation: The book marks (a), but the answer is (d). A **Certification Authority** is a trusted third party. It checks who a person or company is and then **issues a digital certificate** that binds that party's identity to its **public key**, so others can trust the key. A CA never manages anyone's private key (a private key must stay secret with its owner), and it does not manage passwords or create signatures for the parties.
 
-21. **______ is the technique of hiding secret data within an ordinary, non-secret file or message in order to avoid detection; the secret data is then extracted at its destination.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
+20. **______ is the technique of hiding secret data within an ordinary, non-secret file or message in order to avoid detection; the secret data is then extracted at its destination.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
    (a) Cryptography Proper  
    (b) Overt Writing  
    (c) Steganography  

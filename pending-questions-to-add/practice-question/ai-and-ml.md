@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 83 questions
+**Table of Contents** — 7 subtopics · 86 questions
 
 MCQ **practice questions** for **AI & Machine Learning**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [Machine Learning Concepts (21)](#machine-learning-concepts-21)
+- [Machine Learning Concepts (22)](#machine-learning-concepts-22)
 - [AI Fundamentals & Languages (19)](#ai-fundamentals--languages-19)
 - [Intelligent Agents & Environments (11)](#intelligent-agents--environments-11)
 - [NLP, Vision & Robotics (11)](#nlp-vision--robotics-11)
-- [Neural Networks & Deep Learning (8)](#neural-networks--deep-learning-8)
+- [Neural Networks & Deep Learning (10)](#neural-networks--deep-learning-10)
 - [Expert Systems & Knowledge Representation (7)](#expert-systems--knowledge-representation-7)
 - [Search & Problem Solving (6)](#search--problem-solving-6)
 
@@ -15,8 +15,7 @@ MCQ **practice questions** for **AI & Machine Learning**, transcribed from the N
 
 ---
 
-## Machine Learning Concepts (21)
-
+## Machine Learning Concepts (22)
 
 1. **Which of the following are valid Machine Learning algorithms?** *[nipu bhai mcq 692], [nipu bhai mcq 698]*  
    (a) Linear Regression  
@@ -207,8 +206,16 @@ MCQ **practice questions** for **AI & Machine Learning**, transcribed from the N
    answer: b — ILP  
    explanation: ILP (Inductive logic programming) is a subfield of artificial intelligence. Because ILP can participate in the scientific cycle of experimentation So that it can produce a flexible structure.
 
-## AI Fundamentals & Languages (19)
+22. **Which ML type uses labeled training data?** *[nipu bhai mcq 765]*  
+   (a) Unsupervised learning  
+   (b) Reinforcement learning  
+   (c) Supervised learning  
+   (d) Semi-random learning
 
+   answer: c — Supervised learning  
+   explanation: Supervised Learning-এ input-এর সাথে correct output/label দেওয়া থাকে। \*\*Example:\*\* Input: House features Label: House price Model শেখে: Input → Expected Output ## Combined Bank — Assistant Programmer- 25106 — Date: 31.10.2026 (Time: 1 Hour, Marks: 100)
+
+## AI Fundamentals & Languages (19)
 
 1. **The main goal of numerical analysis is:** *[nipu bhai mcq 676]*  
    (a) Exact solution  
@@ -383,7 +390,6 @@ MCQ **practice questions** for **AI & Machine Learning**, transcribed from the N
 
 ## Intelligent Agents & Environments (11)
 
-
 1. **In case a machine is capable of changing its course of action based on the external environment without any external help then the machine is called ____.** *[nipu bhai mcq 689], [nipu bhai mcq 697]*  
    (a) Intelligent  
    (b) Mobile  
@@ -485,7 +491,6 @@ MCQ **practice questions** for **AI & Machine Learning**, transcribed from the N
 
 ## NLP, Vision & Robotics (11)
 
-
 1. **On which approach the face recognition system is based?** *[nipu bhai mcq 690], [nipu bhai mcq 698]*  
    (a) Weak AI Approach  
    (b) Cognitive AI Approach  
@@ -585,8 +590,7 @@ MCQ **practice questions** for **AI & Machine Learning**, transcribed from the N
    answer: d — All of the mentioned  
    explanation: There is even bigger list of tasks of NLP.
 
-## Neural Networks & Deep Learning (8)
-
+## Neural Networks & Deep Learning (10)
 
 1. **Transfer learning in deep learning:** *[nipu bhai mcq 694], [nipu bhai mcq 700]*  
    (a) Trains a model from scratch  
@@ -660,8 +664,25 @@ MCQ **practice questions** for **AI & Machine Learning**, transcribed from the N
    answer: a — a single layer feed-forward neural network with pre-processing  
    explanation: The perceptron is a single layer feed-forward neural network. It is not an auto-associative network because it has no feedback and is not a multiple layer neural network because the pre-processing stage is not made of neurons.
 
-## Expert Systems & Knowledge Representation (7)
+9. **AI systems that use neuron structures to, recognize patterns in data, is** *[nipu bhai mcq 755]*  
+   (a) neural network  
+   (b) fuzzy logic  
+   (c) intelligent agent  
+   (d) genetic algorithms
 
+   answer: a — neural network  
+   explanation: A neural network is the AI technique that mimics the structure of neurons: layers of simple units whose connection weights are trained, which makes it good at recognising patterns in data.
+
+10. **AI systems that use approximate reasoning to process ambiguous data, is** *[nipu bhai mcq 755]*  
+   (a) neural network  
+   (b) fuzzy logic  
+   (c) intelligent agent  
+   (d) genetic algorithms
+
+   answer: b — fuzzy logic  
+   explanation: Fuzzy logic handles vague or ambiguous information by allowing degrees of truth between 0 and 1, instead of a plain yes or no, so it can reason approximately — as in “the water is fairly hot”.
+
+## Expert Systems & Knowledge Representation (7)
 
 1. **Procedural Domain Knowledge in a rule-based system is classified in the form of ____.** *[nipu bhai mcq 691], [nipu bhai mcq 698]*  
    (a) Control Rules  
@@ -727,7 +748,6 @@ MCQ **practice questions** for **AI & Machine Learning**, transcribed from the N
    explanation: The AND, OR, and NOT operators of Boolean logic exist in fuzzy logic, usually defined as the minimum, maximum, and complement;
 
 ## Search & Problem Solving (6)
-
 
 1. **Blind Search is used for which of the mentioned situations?** *[nipu bhai mcq 689], [nipu bhai mcq 697]*  
    (a) Advanced Game Theory  

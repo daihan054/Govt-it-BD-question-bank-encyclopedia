@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 15 subtopics · 105 questions
+**Table of Contents** — 15 subtopics · 102 questions
 
 MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Percentage, Profit & Loss (18)](#percentage-profit--loss-18)
+- [Percentage, Profit & Loss (17)](#percentage-profit--loss-17)
 - [Basic Arithmetic (16)](#basic-arithmetic-16)
-- [Geometry (13)](#geometry-13)
+- [Geometry (12)](#geometry-12)
 - [Algebra (11)](#algebra-11)
-- [Permutation, Combination & Probability (9)](#permutation-combination--probability-9)
+- [Permutation, Combination & Probability (8)](#permutation-combination--probability-8)
 - [Average & Age Problems (7)](#average--age-problems-7)
 - [Speed, Time & Distance (5)](#speed-time--distance-5)
 - [Ratio & Proportion (5)](#ratio--proportion-5)
@@ -23,18 +23,9 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
 
 ---
 
-## Percentage, Profit & Loss (18)
+## Percentage, Profit & Loss (17)
 
-1. **The time required for a pulse to change from 10 to 90 percent of its maximum value is called** *[nipu bhai mcq 748]*  
-   (a) Rise time  
-   (b) Decay time  
-   (c) Propagation time  
-   (d) Operating speed
-
-   answer: a — Rise time  
-   explanation: Rise time is the time a pulse takes to climb from 10% to 90% of its maximum value. The reverse journey, 90% down to 10%, is the fall or decay time.
-
-2. **Each time a new discount type is added, developers edit an existing if-else chain in Pricing Service. Which principle is mainly violated?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  
+1. **Each time a new discount type is added, developers edit an existing if-else chain in Pricing Service. Which principle is mainly violated?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  
    (a) Liskov Substitution  
    (b) Interface Segregation  
    (c) DRY  
@@ -43,7 +34,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
    answer: d — Open/Closed  
    explanation: Open/Closed Principle (OCP): Software should be open for extension but closed for modification. New features should be added without changing existing code. Liskov Substitution Principle (LSP): Child classes should be replaceable by their parent classes without breaking the program. Interface Segregation Principle (ISP): A class should not be forced to implement methods it does not need. Use smaller, specific interfaces. DRY (Don't Repeat Yourself): Avoid writing the same code or logic repeatedly. Use reusable methods or components.
 
-3. **At simple interest, a sum becomes 9 times itself in 32 years many years will it become 13 times itself?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
+2. **At simple interest, a sum becomes 9 times itself in 32 years many years will it become 13 times itself?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
    (a) 40 years  
    (b) 44 years  
    (c) 48 years  
@@ -52,7 +43,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
    answer: c — 48 years  
    explanation: With simple interest, 9 times means the interest earned equals 8 times the principal in 32 years, so the yearly interest is 8P/32 = P/4. To become 13 times, the interest needed is 12P, which takes 12P ÷ (P/4) = 48 years.
 
-4. **A trader at New Market prices a saree 50% above its cost and then gives a 20% discount on that marked price. Find the profit percentage?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
+3. **A trader at New Market prices a saree 50% above its cost and then gives a 20% discount on that marked price. Find the profit percentage?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
    (a) 25%  
    (b) 10%  
    (c) 30%  
@@ -61,7 +52,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
    answer: d — 20%  
    explanation: Take the cost as 100. Marked 50% above cost gives 150, and a 20% discount on 150 gives 150 − 30 = 120. So the selling price is 120 against a cost of 100 — a profit of 20%.
 
-5. **Mr. Hasan kept some money in a Bank for 2 years at 8% per annum. The compound interest, compounded annually, exceeds the simple interest by 192 taka. How much did he deposit?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
+4. **Mr. Hasan kept some money in a Bank for 2 years at 8% per annum. The compound interest, compounded annually, exceeds the simple interest by 192 taka. How much did he deposit?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
    (a) 30,000 taka  
    (b) 25,000 taka  
    (c) 32,000 taka  
@@ -70,7 +61,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
    answer: a — 30,000 taka  
    explanation: For two years, CI − SI = P × r² where r is the rate as a fraction. So 192 = P × (0.08)² = 0.0064P, giving P = 192 / 0.0064 = 30,000 taka.
 
-6. **The difference between compound interest and simple interest on a sum for 2 years at 10% per annum is 100 taka. If compound interest is calculated annually, what is the principal?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
+5. **The difference between compound interest and simple interest on a sum for 2 years at 10% per annum is 100 taka. If compound interest is calculated annually, what is the principal?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
    (a) 5,000 taka  
    (b) 8,000 taka  
    (c) 10,000 taka  
@@ -79,7 +70,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
    answer: c — 10,000 taka  
    explanation: For two years the gap is CI − SI = P × r², with r as a fraction. So 100 = P × (0.10)² = 0.01P, giving P = 10,000 taka.
 
-7. **Which chart is most suitable for showing the percentage distribution of data?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 802]*  
+6. **Which chart is most suitable for showing the percentage distribution of data?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 802]*  
    (a) Line Chart  
    (b) Bar Chart  
    (c) Pie Chart  
@@ -88,7 +79,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
    answer: c — Pie Chart  
    explanation: A Pie Chart is most suitable for showing the percentage distribution or proportional composition of a whole. The entire circle represents 100%, and each slice represents a category's share of that total. (a) Line Chart – Best for showing trends or changes over time. (b) Bar Chart – Best for comparing values among different categories. (d) Scatter Chart – Best for showing the relationship or correlation between two numerical variables.
 
-8. **If a sum of money doubles itself in 8 years at simple interest, what is the rate of interest?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+7. **If a sum of money doubles itself in 8 years at simple interest, what is the rate of interest?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
    (a) 10%  
    (b) 12.5%  
    (c) 15%  
@@ -97,7 +88,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
    answer: b — 12.5%  
    explanation: I = RPN/100 P = RPN/100 [since P = I] R = 100/8 = 12.5%
 
-9. **Mr. X uses 30% of his salary for one expense, 20% for another, and 10% for another. His remaining amount is 12,000 Taka. What is his total salary?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+8. **Mr. X uses 30% of his salary for one expense, 20% for another, and 10% for another. His remaining amount is 12,000 Taka. What is his total salary?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
    (a) 25,000 TK  
    (b) 30,000 TK  
    (c) 35,000 TK  
@@ -106,7 +97,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
    answer: b — 30,000 TK  
    explanation: He spends 30% + 20% + 10% = 60%, so 40% is left. 40% of salary = 12,000, so salary = 12,000 × 100 / 40 = **30,000 Taka**.
 
-10. **A man borrowed some money for 120 days. The banker charged Tk. 360 interest at 6% per annum. What was the amount he borrowed?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+9. **A man borrowed some money for 120 days. The banker charged Tk. 360 interest at 6% per annum. What was the amount he borrowed?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    (a) Tk. 18,000  
    (b) Tk. 16,000  
    (c) Tk. 15,000  
@@ -115,7 +106,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
    answer: a — Tk. 18,000  
    explanation: Banks traditionally count a year as 360 days, so 120 days = 1/3 year. Simple interest: I = P × r × t → 360 = P × 0.06 × 1/3 = 0.02P → P = **Tk. 18,000**. With a 365-day year, P would be about Tk. 18,250, which is not an option, so the 360-day convention is intended.
 
-11. **A man bought some eggs of which 10% are rotten. He gives 80% of the remainder to his neighbors. Now he is left with 36 eggs. How many eggs did he buy?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+10. **A man bought some eggs of which 10% are rotten. He gives 80% of the remainder to his neighbors. Now he is left with 36 eggs. How many eggs did he buy?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    (a) 40  
    (b) 100  
    (c) 200  
@@ -124,7 +115,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
    answer: c — 200  
    explanation: Let him buy x eggs. Good eggs = 0.9x. He gives away 80%, so he keeps 20%: 0.2 × 0.9x = 0.18x = 36 → x = **200**. Check: 200 → 180 good → keeps 36.
 
-12. **The selling price of an article is Tk 39. If its cost price is numerically equal to its profit percent, then the cost price is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+11. **The selling price of an article is Tk 39. If its cost price is numerically equal to its profit percent, then the cost price is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
    (a) 13  
    (b) 17  
    (c) 30  
@@ -137,7 +128,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
 
    Check: CP 30, profit 30% = 9, SP = 39.
 
-13. **A man spends 75% of his income. His income increases by 20% and his expenditure increases by 15%. His savings are then increased by-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+12. **A man spends 75% of his income. His income increases by 20% and his expenditure increases by 15%. His savings are then increased by-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) 5%  
    (b) 10%  
    (c) 23%  
@@ -150,7 +141,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
 
    Increase = 8.75 out of 25 = 35%.
 
-14. **A shopkeeper lost 7.5% by selling an article. If he had bought it at 10% less and sold it for Tk 31 more, he would have gained 20%. Find the cost price of the article.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+13. **A shopkeeper lost 7.5% by selling an article. If he had bought it at 10% less and sold it for Tk 31 more, he would have gained 20%. Find the cost price of the article.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) 50 TK  
    (b) 125 TK  
    (c) 200 TK  
@@ -163,7 +154,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
 
    1.08C − 0.925C = 31 → 0.155C = 31 → C = 200.
 
-15. **একটি পেনড্রাইভ বিক্রয়ে দোকানদার ৫% ডিসকাউন্ট দেয়। ৭% ডিসকাউন্টে তার ১৫ টাকা কম লাভ হত। পেনড্রাইভটির তালিকা মূল্য কত টাকা?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+14. **একটি পেনড্রাইভ বিক্রয়ে দোকানদার ৫% ডিসকাউন্ট দেয়। ৭% ডিসকাউন্টে তার ১৫ টাকা কম লাভ হত। পেনড্রাইভটির তালিকা মূল্য কত টাকা?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) ৬১৭  
    (b) ৭১২  
    (c) ৭৮৩  
@@ -178,7 +169,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
 
    Check: 5% of 750 = 37.5 and 7% of 750 = 52.5; the difference is 15 ✓.
 
-16. **300 মিলিলিটারের মিশ্রণে 12% লবণ আছে, যদি এর সাথে 200 মিলিলিটার পানি মিলানো হয় নতুন মিশ্রণে লবণের পরিমাণ কত শতাংশ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+15. **300 মিলিলিটারের মিশ্রণে 12% লবণ আছে, যদি এর সাথে 200 মিলিলিটার পানি মিলানো হয় নতুন মিশ্রণে লবণের পরিমাণ কত শতাংশ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) ৭.২%  
    (b) ৭.৫%  
    (c) ৬.৯%  
@@ -191,7 +182,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
 
    Salt percentage = 36 / 500 × 100 = **7.2% (৭.২%)**.
 
-17. **The price of a pen is 25% more than the price of a book. The price of a pen holder is 50% more than the price of the book. By what percentage is the price of the pen holder more than the price of the pen?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+16. **The price of a pen is 25% more than the price of a book. The price of a pen holder is 50% more than the price of the book. By what percentage is the price of the pen holder more than the price of the pen?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) 20%  
    (b) 25%  
    (c) 35%  
@@ -206,7 +197,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
 
    25% is a trap: the difference must be compared with the pen's price, not the book's.
 
-18. **The difference of two numbers is 20% of the larger number. If the smaller number is 20, then the larger number is-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+17. **The difference of two numbers is 20% of the larger number. If the smaller number is 20, then the larger number is-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) 25  
    (b) 65  
    (c) 40  
@@ -403,18 +394,9 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
 
    So LCM = $2^2 \times 3^1 \times 5^1$ = 60. (a = 12 and b = 30, and LCM(12, 30) = 60.)
 
-## Geometry (13)
+## Geometry (12)
 
-1. **In E-R diagram generalization is represented by** *[nipu bhai mcq 740]*  
-   (a) Ellipse  
-   (b) Dashed ellipse  
-   (c) Rectangle  
-   (d) Triangle
-
-   answer: d — Triangle  
-   explanation: In an E-R diagram generalization (and specialization) is drawn as a triangle joining the subclasses to their superclass, usually labelled ISA. Ellipses are attributes and rectangles are entity sets.
-
-2. **What is the smaller angle between the hour hand and the minute hand at 8:25?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
+1. **What is the smaller angle between the hour hand and the minute hand at 8:25?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
    (a) 97.5°  
    (b) 100°  
    (c) 102.5°  
@@ -423,7 +405,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
    answer: c — 102.5°  
    explanation: At 8:25 the minute hand is at 25 × 6 = 150° and the hour hand at 8 × 30 + 25 × 0.5 = 252.5° (it creeps half a degree per minute). The difference is 252.5 − 150 = 102.5°, which is already the smaller angle.
 
-3. **A square is inscribed in a circle, and the circle is inscribed in another square. What percentage of the larger square’s area is by the smaller square?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
+2. **A square is inscribed in a circle, and the circle is inscribed in another square. What percentage of the larger square’s area is by the smaller square?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
    (a) 40%  
    (b) 50%  
    (c) 60%  
@@ -432,7 +414,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
    answer: b — 50%  
    explanation: Let the big square's side be d, so its area is d². The inscribed circle has diameter d, and the square inscribed in that circle has diagonal d, so its side is d/√2 and its area is d²/2 — exactly 50% of the larger square.
 
-4. **Which camera is most commonly installed inside banks and offices?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 811]*  
+3. **Which camera is most commonly installed inside banks and offices?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 811]*  
    (a) Bullet Camera  
    (b) Action Camera  
    (c) Thermal Camera  
@@ -441,7 +423,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
    answer: d — Dome Camera  
    explanation: Dome cameras are most commonly installed inside banks, offices, shops, and other indoor areas because: ▪ They have a compact and discreet design. ▪ Their direction is harder to identify from a distance. ▪ They provide wide-angle coverage. ▪ They can be mounted easily on ceilings or walls. ▪ They are suitable for monitoring lobbies, corridors, teller areas, offices, and entrances.
 
-5. **The perimeter of a rectangle is 40 cm and its length is 12 cm. What is its area?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+4. **The perimeter of a rectangle is 40 cm and its length is 12 cm. What is its area?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
    (a) 120 sq cm  
    (b) 144 sq cm  
    (c) 100 sq cm  
@@ -450,7 +432,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
    answer: d — 96 sq cm  
    explanation: Perimeter of rectangle = 2(length + breadth) ⇒ 40 = 2(12 + breadth) ⇒ breadth = 8 cm Area of rectangle = length \\\* breadth ⇒ (12 cm \\\* 8 cm) = 96 sq cm
 
-6. **A went 5 meters to the north, then 3 meters to the east, and then 2 meters to the south. What is the distance from A's starting point to his final position?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+5. **A went 5 meters to the north, then 3 meters to the east, and then 2 meters to the south. What is the distance from A's starting point to his final position?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
    (a) 4.24 meters  
    (b) 5.24 meters  
    (c) 3.24 meters  
@@ -459,7 +441,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
    answer: a — 4.24 meters  
    explanation: Net movement north = 5 − 2 = 3 m, and east = 3 m. By Pythagoras, distance = $\sqrt{3^2 + 3^2} = \sqrt{18} \approx$ **4.24 m**.
 
-7. **Two small circular parks of diameter 16 meters and 12 meters are to be replaced by a bigger circular park. What would be the radius of the new park, if it has to occupy the same space as the two small parks?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+6. **Two small circular parks of diameter 16 meters and 12 meters are to be replaced by a bigger circular park. What would be the radius of the new park, if it has to occupy the same space as the two small parks?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
    (a) 20 meter  
    (b) 15 meter  
    (c) 10 meter  
@@ -468,7 +450,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
    answer: c — 10 meter  
    explanation: Radii are 8 m and 6 m. Equal area: $\pi R^2 = \pi(8^2 + 6^2) = 100\pi$, so $R^2 = 100$ and R = **10 m**. Option (d) 100 is $R^2$, not R, and 20 is the diameter.
 
-8. **The area of a rectangle R with width 4 feet is equal to the area of a square S, which has a perimeter of 24 feet. The perimeter of the rectangle R is —** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+7. **The area of a rectangle R with width 4 feet is equal to the area of a square S, which has a perimeter of 24 feet. The perimeter of the rectangle R is —** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
    (a) 9 ft  
    (b) 16 ft  
    (c) 24 ft  
@@ -477,7 +459,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
    answer: d — 26 ft  
    explanation: Square side = 24 / 4 = 6 ft, so its area = 36 sq ft. Rectangle length = 36 / 4 = 9 ft. Perimeter of R = 2(9 + 4) = **26 ft**. Option (a) 9 ft is only the length.
 
-9. **In a triangle the lengths of the sides are 5, 9 and x. Which statement is always true?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+8. **In a triangle the lengths of the sides are 5, 9 and x. Which statement is always true?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
    (a) x > 5  
    (b) x < 9  
    (c) 5 < x < 9  
@@ -486,7 +468,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
    answer: d — 4 < x < 14  
    explanation: By the triangle inequality, any side must be greater than the difference of the other two and less than their sum. So 9 − 5 < x < 9 + 5, that is 4 < x < 14. The other options are not always true (for example x = 4.5 or x = 12 make a valid triangle).
 
-10. **xy লেখচিত্রে সমীকরণ $y = -\frac{1}{2}x - 3$ এর রেখা যদি (c, −c) বিন্দুর মধ্য দিয়ে যায়, তবে c এর মান কত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+9. **xy লেখচিত্রে সমীকরণ $y = -\frac{1}{2}x - 3$ এর রেখা যদি (c, −c) বিন্দুর মধ্য দিয়ে যায়, তবে c এর মান কত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
 
    explanation: **Answer: c = 6**
 
@@ -498,7 +480,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
 
    Check: at x = 6, y = −3 − 3 = −6 = −c ✓.
 
-11. **If the radius of a circle is decreased by 20%, then the area is decreased by:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+10. **If the radius of a circle is decreased by 20%, then the area is decreased by:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) 20%  
    (b) 30%  
    (c) 36%  
@@ -511,7 +493,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
 
    Decrease = 100% − 64% = **36%**. (20% would be the answer only if area grew in direct proportion to the radius.)
 
-12. **If the volume of a cube is 27 cubic meters, find the surface area of the cube.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+11. **If the volume of a cube is 27 cubic meters, find the surface area of the cube.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) 9 square meters  
    (b) 18 square meters  
    (c) 54 square meters  
@@ -522,7 +504,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
 
    9 m² is the area of only one face.
 
-13. **A polygon with 25 sides can be triangulated into how many triangles?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
+12. **A polygon with 25 sides can be triangulated into how many triangles?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
    (a) 23  
    (b) 20  
    (c) 22  
@@ -658,18 +640,9 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
    answer: b — (x+5)/3  
    explanation: f(x) = 3x - 5 is one-to-one and onto from R to R, so its inverse exists. Let y = 3x - 5. Solve for x: 3x = y + 5, so x = (y + 5)/3. Hence $f^{-1}(x)$ = **(x + 5)/3**. Option (a), 1/(3x - 5), is the reciprocal, not the inverse function.
 
-## Permutation, Combination & Probability (9)
+## Permutation, Combination & Probability (8)
 
-1. **Two unbiased coins are tossed. Probability of getting at least one Head?** *[nipu bhai mcq 764]*  
-   (a) 1/4  
-   (b) 1/2  
-   (c) 3/4  
-   (d) 1
-
-   answer: c — 3/4  
-   explanation: Possible outcomes: HH, HT, TH, TT At least one Head: HH, HT, TH = 3 Total = 4 P = 3/4
-
-2. **Two fair coins are tossed simultaneously. What is the probability of getting exactly one head?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 799]*  
+1. **Two fair coins are tossed simultaneously. What is the probability of getting exactly one head?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 799]*  
    (a) 1/4  
    (b) 1/3  
    (c) 1/2  
@@ -678,7 +651,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
    answer: c — 1/2  
    explanation: When two coins are tossed, the possible outcomes are: HH, HT, TH, TT So, the total number of possible outcomes = 4 Exactly one head occurs in: HT, TH Favourable outcomes = 2 Therefore, Probability = Favourable outcomes ÷ Total outcomes Probability = 2 ÷ 4 = $\frac{1}{2}$ \*\*Shortcut Method:\*\* For 2 fair coins, the probability of getting exactly one head can be calculated directly: P(exactly 1 head) = ²C₁ × (1/2)¹ × (1/2)¹ = 2 × 1/2 × 1/2 = 1/2
 
-3. **What is the probability that at least three coins land heads up when four unbiased coins are tossed simultaneously?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 871]*  
+2. **What is the probability that at least three coins land heads up when four unbiased coins are tossed simultaneously?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 871]*  
    (a) $\frac{1}{4}$  
    (b) $\frac{5}{16}$  
    (c) $\frac{3}{8}$  
@@ -694,7 +667,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
 
    The 5 cases are HHHH, HHHT, HHTH, HTHH and THHH.
 
-4. **Random(n) is a function that returns an integer ≥ 0 and < n with uniform probability. When the following procedure is run on integer variables A, B and C, what is the probability that C will be 0?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 871]*
+3. **Random(n) is a function that returns an integer ≥ 0 and < n with uniform probability. When the following procedure is run on integer variables A, B and C, what is the probability that C will be 0?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 871]*
    ```
    A = Random(10)
    B = Random(10)
@@ -714,7 +687,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
 
    Probability = 10/100 = **1/10**. The answer 1/100 would be the chance of one *specific* pair, such as A = 3 and B = 3.
 
-5. **In a single roll of a fair six-sided die, how many outcomes are favorable for getting an even number?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 874]*  
+4. **In a single roll of a fair six-sided die, how many outcomes are favorable for getting an even number?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 874]*  
    (a) 2  
    (b) 3  
    (c) 4  
@@ -723,7 +696,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
    answer: b — 3  
    explanation: The even outcomes are 2, 4 and 6, so there are **3** favourable outcomes (out of 6).
 
-6. **How many positive integers less than 500 can be formed using the digits 1, 2, 3 and 5 (digits may repeat)?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
+5. **How many positive integers less than 500 can be formed using the digits 1, 2, 3 and 5 (digits may repeat)?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
    (a) 48  
    (b) 56  
    (c) 62  
@@ -738,7 +711,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
 
    Total = 4 + 16 + 48 = **68**.
 
-7. **There is a group of 100 people sitting in a hall room. Among the following choices, what is the minimum number of people that must be selected to guarantee that at least 4 of the selected persons were born in the same month?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 978]*  
+6. **There is a group of 100 people sitting in a hall room. Among the following choices, what is the minimum number of people that must be selected to guarantee that at least 4 of the selected persons were born in the same month?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 978]*  
    (a) 38  
    (b) 48  
    (c) 5  
@@ -749,7 +722,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
 
    37 is not among the choices; the smallest choice that still guarantees it is 38. 5 and 13 are far too small (they could all be spread over different months).
 
-8. **There is a group of 100 people sitting in a hall room. Among the following choices, what is the minimum number of people that must be selected to guarantee that at least 4 of the selected persons were born in the same month?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1008]*  
+7. **There is a group of 100 people sitting in a hall room. Among the following choices, what is the minimum number of people that must be selected to guarantee that at least 4 of the selected persons were born in the same month?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1008]*  
    (a) 38  
    (b) 48  
    (c) 5  
@@ -760,7 +733,7 @@ MCQ **previous-year questions** for **Math**, transcribed from the Nipu bhai boo
 
    One more person forces some month to have 4, so 36 + 1 = **37** people guarantee it. 37 is not offered; among the choices, 5 and 13 are too few, and the smallest choice that guarantees it is **38**.
 
-9. **How many bit strings of length 4 are possible such that they contain two 1s and two 0s?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
+8. **How many bit strings of length 4 are possible such that they contain two 1s and two 0s?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
    (a) 4  
    (b) 2  
    (c) 5  

@@ -1,17 +1,17 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 72 questions
+**Table of Contents** — 9 subtopics · 75 questions
 
 MCQ **practice questions** for **Math**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
 - [Numerical Methods (47)](#numerical-methods-47)
-- [Permutation, Combination & Probability (9)](#permutation-combination--probability-9)
+- [Permutation, Combination & Probability (10)](#permutation-combination--probability-10)
 - [Mathematical Logic (7)](#mathematical-logic-7)
 - [Set Theory (3)](#set-theory-3)
 - [Ratio & Proportion (2)](#ratio--proportion-2)
-- [Geometry (1)](#geometry-1)
+- [Geometry (2)](#geometry-2)
+- [Percentage, Profit & Loss (2)](#percentage-profit--loss-2)
 - [Algebra (1)](#algebra-1)
 - [Basic Arithmetic (1)](#basic-arithmetic-1)
-- [Percentage, Profit & Loss (1)](#percentage-profit--loss-1)
 
 <!-- TOC END -->
 
@@ -442,11 +442,7 @@ MCQ **practice questions** for **Math**, transcribed from the Nipu bhai book - w
    answer: c — Sum of squared error  
    explanation: Criterion of least squares = minimize Σ(residual²).
 
-## Permutation, Combination & Probability (9)
-
-
-
-
+## Permutation, Combination & Probability (10)
 
 1. **The —— measures the number of lost or garbled messages as a fraction of the total sent in the sampling period.** *[nipu bhai mcq 475]*  
    (a) Residual error rate  
@@ -534,6 +530,15 @@ MCQ **practice questions** for **Math**, transcribed from the Nipu bhai book - w
    answer: c — 7  
    explanation: Strings can be {1001, 1010, 0101, 1000, 0100, 0010, 0001}. ## Numerical Analysis — Unit 15.1 Unit Exercise
 
+10. **Two unbiased coins are tossed. Probability of getting at least one Head?** *[nipu bhai mcq 764]*  
+   (a) 1/4  
+   (b) 1/2  
+   (c) 3/4  
+   (d) 1
+
+   answer: c — 3/4  
+   explanation: Possible outcomes: HH, HT, TH, TT At least one Head: HH, HT, TH = 3 Total = 4 P = 3/4
+
 ## Mathematical Logic (7)
 
 1. **Let P: We should be honest., Q: We should be dedicated., R: We should be overconfident. Then ‘We should be honest or dedicated but not overconfident.’ is best represented by?** *[nipu bhai mcq 661]*  
@@ -601,7 +606,6 @@ MCQ **practice questions** for **Math**, transcribed from the Nipu bhai book - w
 
 ## Set Theory (3)
 
-
 1. **What is the cardinality of the set of integers X defined below? X = |n| 1 ≤ n ≤ 123, n is not divisible by 2, 3 or 51** *[nipu bhai mcq 658]*  
    (a) 28  
    (b) 33  
@@ -631,8 +635,6 @@ MCQ **practice questions** for **Math**, transcribed from the Nipu bhai book - w
 
 ## Ratio & Proportion (2)
 
-
-
 1. **Consider a system with 80% hit ratio, 50 ns time search the associative registers, 750 ns to access memory. Find the effective access time.** *[nipu bhai mcq 575]*  
    (a) 640 ns  
    (b) 950 ns  
@@ -651,8 +653,7 @@ MCQ **practice questions** for **Math**, transcribed from the Nipu bhai book - w
    answer: b — 20 ns  
    explanation: Page hit ratio = 1 Ma = 20 ns Since page hit ratio = 1 Memory access time for one page = 20 ns.
 
-## Geometry (1)
-
+## Geometry (2)
 
 1. **The number of different nxn symmetric matrices with each element being either 0 or 1 is:** *[nipu bhai mcq 657]*  
    [Note: power (2,x) is same as 2*]
@@ -665,8 +666,36 @@ MCQ **practice questions** for **Math**, transcribed from the Nipu bhai book - w
    answer: c — power(2, (n² + n)/2)  
    explanation: In a symmetric matrix, the lower triangle must be the mirror image of upper triangle using the diagonal as mirror. Diagonal elements may be anything. Therefore, when we are counting symmetric matrices we count how many ways are there to fill the upper triangle and diagonal elements. Since the first row has n elements, second (n – 1) elements, third row (n – 2) elements and so on upto last row, one element. So, n(n + 1)/2, i.e, n(n + 1)/2 = power(2, (n² + n)/2)
 
-## Algebra (1)
+2. **In E-R diagram generalization is represented by** *[nipu bhai mcq 740]*  
+   (a) Ellipse  
+   (b) Dashed ellipse  
+   (c) Rectangle  
+   (d) Triangle
 
+   answer: d — Triangle  
+   explanation: In an E-R diagram generalization (and specialization) is drawn as a triangle joining the subclasses to their superclass, usually labelled ISA. Ellipses are attributes and rectangles are entity sets.
+
+## Percentage, Profit & Loss (2)
+
+1. **Truncation error arises due to:** *[nipu bhai mcq 675]*  
+   (a) Approximating infinite series  
+   (b) Limited storage  
+   (c) Data loss  
+   (d) None
+
+   answer: a — Approximating infinite series  
+   explanation: Truncation error occurs when infinite process (e.g., Taylor series) is cut short.
+
+2. **The time required for a pulse to change from 10 to 90 percent of its maximum value is called** *[nipu bhai mcq 748]*  
+   (a) Rise time  
+   (b) Decay time  
+   (c) Propagation time  
+   (d) Operating speed
+
+   answer: a — Rise time  
+   explanation: Rise time is the time a pulse takes to climb from 10% to 90% of its maximum value. The reverse journey, 90% down to 10%, is the fall or decay time.
+
+## Algebra (1)
 
 1. **The set (1, 2, 3, 5, 7, 8, 9) under multiplication modulo 10 is not a group. Given below are four possible reasons. Which one of them is false?** *[nipu bhai mcq 657]*  
    (a) It is not closed  
@@ -679,7 +708,6 @@ MCQ **practice questions** for **Math**, transcribed from the Nipu bhai book - w
 
 ## Basic Arithmetic (1)
 
-
 1. **What is the greatest common divisor (GCD) of 12 and 18?** *[nipu bhai mcq 660]*  
    (a) 6  
    (b) 12  
@@ -688,14 +716,3 @@ MCQ **practice questions** for **Math**, transcribed from the Nipu bhai book - w
 
    answer: a — 6  
    explanation: The divisors of 12: 1, 2, 3, 4, 6, 12 The divisors of 18: 1, 2, 3, 6, 9, 18 The largest common divisor is 6.
-
-## Percentage, Profit & Loss (1)
-
-1. **Truncation error arises due to:** *[nipu bhai mcq 675]*  
-   (a) Approximating infinite series  
-   (b) Limited storage  
-   (c) Data loss  
-   (d) None
-
-   answer: a — Approximating infinite series  
-   explanation: Truncation error occurs when infinite process (e.g., Taylor series) is cut short.

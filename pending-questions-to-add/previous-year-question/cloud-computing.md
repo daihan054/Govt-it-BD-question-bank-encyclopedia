@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 3 subtopics · 21 questions
+**Table of Contents** — 3 subtopics · 20 questions
 
 MCQ **previous-year questions** for **Cloud Computing**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
 - [Cloud Service Models (8)](#cloud-service-models-8)
-- [Containers & Virtualization (7)](#containers--virtualization-7)
+- [Containers & Virtualization (6)](#containers--virtualization-6)
 - [Cloud Computing Fundamentals (6)](#cloud-computing-fundamentals-6)
 
 <!-- TOC END -->
@@ -100,18 +100,9 @@ MCQ **previous-year questions** for **Cloud Computing**, transcribed from the Ni
 
    All three are cloud service models, so the answer is **All of these**.
 
-## Containers & Virtualization (7)
+## Containers & Virtualization (6)
 
-1. **Which of the following is a container?** *[nipu bhai mcq 753]*  
-   (a) \<SELECT>  
-   (b) \<BODY>  
-   (c) \<INPUT>  
-   (d) Both (a) and (b)
-
-   answer: d — Both (a) and (b)  
-   explanation: Container tags require opening and closing command eg\<body>....\</body>, \<html>......\</html>
-
-2. **What is a hypervisor?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 789]*  
+1. **What is a hypervisor?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 789]*  
    (a) Database engine  
    (b) Virtual machine manager  
    (c) Web browser  
@@ -120,7 +111,7 @@ MCQ **previous-year questions** for **Cloud Computing**, transcribed from the Ni
    answer: b — Virtual machine manager  
    explanation: A \*\*hypervisor\*\* is a type of software, firmware, or hardware that creates and runs virtual machines (VMs). It allows a single host computer to share its resources (like CPU, memory, and storage) to support multiple isolated guest operating systems at the same time. A hypervisor (also known as a \*\*Virtual Machine Monitor\*\* or VMM) is a specialized software layer that allows multiple independent operating systems to run simultaneously on a single piece of physical hardware. \*\*Types of Hypervisors:\*\* Type 1 (Bare-metal): Runs directly on physical hardware. Example: VMware ESXi, Microsoft Hyper-V. Type 2 (Hosted): Runs on top of a host operating system. Example: Oracle VirtualBox, VMware Workstation.
 
-3. **Which of the following tools is primarily used for version control?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 808]*  
+2. **Which of the following tools is primarily used for version control?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 808]*  
    (a) Docker  
    (b) Git  
    (c) Jenkins  
@@ -129,7 +120,7 @@ MCQ **previous-year questions** for **Cloud Computing**, transcribed from the Ni
    answer: b — Git  
    explanation: a Docker → Application-কে containerize ও run করতে ব্যবহৃত হয়। (b) Git → Source code-এর version control ও change tracking করতে ব্যবহৃত হয়। (c) Jenkins → CI/CD automation এবং build/deployment-এর জন্য ব্যবহৃত হয়। (d) Eclipse → IDE, মূলত programming/code development-এর জন্য ব্যবহৃত হয়।
 
-4. **Which tool is used for version control?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 862]*  
+3. **Which tool is used for version control?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 862]*  
    (a) Git  
    (b) Jenkins  
    (c) Docker  
@@ -138,7 +129,7 @@ MCQ **previous-year questions** for **Cloud Computing**, transcribed from the Ni
    answer: a — Git  
    explanation: Git : Tool used to track changes in source code and manage versions. Jenkins: Used for continuous integration and automation. Docker: Used to create and run applications in containers. Maven: Used for project build and dependency management
 
-5. **What are Docker and Docker Hub?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
+4. **What are Docker and Docker Hub?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
    (a) Docker is a container platform, and Docker Hub is a cloud repository for Docker images  
    (b) Docker is a virtual machine software, and Docker Hub is a database  
    (c) Docker is a programming language, and Docker Hub is a code editor  
@@ -147,7 +138,7 @@ MCQ **previous-year questions** for **Cloud Computing**, transcribed from the Ni
    answer: a — Docker is a container platform, and Docker Hub is a cloud repository for Docker images  
    explanation: **Docker** is an open-source platform to package, deploy and run applications inside lightweight, isolated environments called **containers**. **Docker Hub** is a cloud-based registry where developers push (upload) and pull (download) Docker images over the internet.
 
-6. **Which software is mostly used for virtualization?** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024]*  
+5. **Which software is mostly used for virtualization?** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024]*  
    (a) VMware  
    (b) Oracle DBMS  
    (c) Windows XP  
@@ -156,7 +147,7 @@ MCQ **previous-year questions** for **Cloud Computing**, transcribed from the Ni
    answer: a — VMware  
    explanation: **VMware** makes virtualization and cloud software (for example VMware Workstation and the ESXi hypervisor) that lets many virtual machines run on one physical machine. It was one of the first companies to virtualize the x86 architecture commercially. It was part of Dell Technologies and was acquired by Broadcom in 2023. Oracle DBMS is a database, and Windows XP and Linux are operating systems.
 
-7. **Which software is mostly used for virtualization?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
+6. **Which software is mostly used for virtualization?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
    (a) VMware  
    (b) Oracle DBMS  
    (c) Windows XP  

@@ -1,246 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 105 questions
+**Table of Contents** — 8 subtopics · 84 questions
 
 MCQ **previous-year questions** for **Object Oriented Programming**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Inheritance (22)](#inheritance-22)
 - [Java Programming (22)](#java-programming-22)
-- [Polymorphism & Overloading (20)](#polymorphism--overloading-20)
-- [Constructors & Destructors (14)](#constructors--destructors-14)
-- [OOP Concepts & Principles (12)](#oop-concepts--principles-12)
-- [Encapsulation & Access Modifiers (7)](#encapsulation--access-modifiers-7)
-- [Abstract Classes (5)](#abstract-classes-5)
+- [Polymorphism & Overloading (16)](#polymorphism--overloading-16)
+- [Inheritance (14)](#inheritance-14)
+- [OOP Concepts & Principles (11)](#oop-concepts--principles-11)
+- [Constructors & Destructors (9)](#constructors--destructors-9)
+- [Encapsulation & Access Modifiers (5)](#encapsulation--access-modifiers-5)
+- [Abstract Classes (4)](#abstract-classes-4)
 - [Exception Handling (3)](#exception-handling-3)
 
 <!-- TOC END -->
 
 ---
-
-## Inheritance (22)
-
-1. **Which of following is shared structure of a set of similar objects** *[nipu bhai mcq 744]*  
-   (a)   
-   (b) A Class  
-   (c) Inheritance  
-   (d) None of Above
-
-   answer: b — A Class  
-   explanation: A class is the shared structure, or blueprint, of a set of similar objects: it defines the data members and the methods that every object of that kind will have. Each object is one instance built from it.
-
-2. **A private member of a class is visible to** *[nipu bhai mcq 744]*  
-   (a) every where  
-   (b) in sub class  
-   (c) members to same package  
-   (d) only members of same class
-
-   answer: d — only members of same class  
-   explanation: A private member is visible only inside the class in which it is declared — not to subclasses, not to other classes in the same package, and not from outside. Access from elsewhere has to go through public methods.
-
-3. **We cannot create instance of** *[nipu bhai mcq 744]*  
-   (a) Anonymous class  
-   (b) Nested class  
-   (c) Parent class  
-   (d) Abstract class
-
-   answer: d — Abstract class  
-   explanation: You cannot create an object of an abstract class, because it is incomplete — it may contain methods with no body. You must first derive a concrete subclass that supplies the missing implementations.
-
-4. **Consider:** *[nipu bhai mcq 744], [nipu bhai mcq 745], [nipu bhai mcq 747]*  
-   ```cpp
-   class A {
-   private:
-   int x;
-   };
-   ```
-   Who can directly access x?
-
-   (a) Any class  
-   (b) Derived classes  
-   (c) Any object of class A  
-   (d) Member functions/friends with permitted access of class A
-
-   answer: d — Member functions/friends with permitted access of class A  
-   explanation: A private member is accessible directly from within its class (and permitted friends). It is not directly accessible from derived classes or outside code.
-
-5. **Which Feature of OOP encourages the code reusability?** *[nipu bhai mcq 745]*  
-   (a) Polymorphism  
-   (b) Inheritance  
-   (c) Abstraction  
-   (d) Encapsulation
-
-   answer: b — Inheritance  
-   explanation: Inheritance is the feature that encourages reuse: a derived class automatically gets the data and the methods of its base class, so the same code serves many classes instead of being written again.
-
-6. **Which language doesn't support single level inheritance?** *[nipu bhai mcq 745]*  
-   (a) C language  
-   (b) Java  
-   (c) Kotlin  
-   (d) C++
-
-   answer: a — C language  
-   explanation: C is not an object-oriented language — it has no classes, so it supports no form of inheritance at all. Java, Kotlin and C++ all support single level inheritance.
-
-7. **Which of the following is not a type of inheritance?** *[nipu bhai mcq 747]*  
-   (a) Multiple  
-   (b) Multilevel  
-   (c) Distributive  
-   (d) Hierarchical
-
-   answer: c — Distributive  
-   explanation: The recognised kinds of inheritance are single, multiple, multilevel, hierarchical and hybrid. “Distributive” inheritance does not exist.
-
-8. **Which inheritance type is used in the class given below?** *[nipu bhai mcq 747]*  
-   ```cpp
-   class A : public X, public Y
-   {}
-   ```
-
-   (a) Multilevel inheritance  
-   (b) Multiple inheritance  
-   (c) Hybrid inheritance  
-   (d) Hierarchical Inheritance
-
-   answer: b — Multiple inheritance  
-   explanation: The class in the listing derives from more than one base class at the same time, which is multiple inheritance. Multilevel would be a chain (A → B → C), and hierarchical would be several classes deriving from one base.
-
-9. **Which of the following is NOT an object-oriented programming principle?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
-   (a) Encapsulation  
-   (b) Inheritance generally  
-   (c) Polymorphism  
-   (d) Compilation
-
-   answer: d — Compilation  
-   explanation: The four main OOP principles are: Encapsulation, Inheritance, Polymorphism, and Abstraction.
-
-10. **Which OOP concept allows a subclass to provide its own implementation of a method inherited from a superclass?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
-   (a) Encapsulation  
-   (b) Method overriding  
-   (c) Method overloading  
-   (d) Data abstraction
-
-   answer: b — Method overriding  
-   explanation: Method Overriding is an OOP concept in which a subclass (child class) provides its own implementation of a method that is already defined in its superclass (parent class). \*\*Example:\*\* ```java class Animal { void sound() { System.out.println("Animal makes sound"); } } class Dog extends Animal { @Override void sound() { System.out.println("Dog barks"); } } ``` Here: - Animal is the superclass. - Dog is the subclass. - Both classes have a method named sound(). - The Dog class overrides the inherited sound() method. Overloading: Same method name but different parameters.
-
-11. **OOP stands for** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 861]*  
-   (a) Object Oriented Programming  
-   (b) Open office Protocol  
-   (c) Object Operating Program  
-   (d) Output Oriented Process
-
-   answer: a — Object Oriented Programming  
-   explanation: OOP = Object Oriented Programming. Four common features are: Encapsulation, Inheritance, Polymorphism and Abstraction.
-
-12. **Which type of members of a base class cannot be accessed in its derived classes?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
-
-   explanation: **Answer: Private members**
-
-   Private members are visible only inside the class that declares them. A derived class inherits them but cannot access them directly. Public and protected members, in contrast, can be accessed in the derived class.
-
-13. **When a class serves as the base class for many derived classes, the situation is called:** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
-   (a) Polymorphism  
-   (b) hierarchical inheritance  
-   (c) hybrid inheritance  
-   (d) multipath inheritance
-
-   answer: b — hierarchical inheritance  
-   explanation: In **hierarchical inheritance** one base class is inherited by several derived classes (e.g. `Shape` → `Circle`, `Square`, `Triangle`). Hybrid inheritance mixes two or more types of inheritance, and multipath inheritance is when a class gets the same base class through two different paths.
-
-14. **Which of the following is correct?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 941]*  
-   (a) "X extends Y" is correct if and only if X is a class and Y is an interface.  
-   (b) "X extends Y" is correct if and only if X is an interface and Y is a class.  
-   (c) "X extends Y" is correct if X and Y are either both classes or both interfaces.  
-   (d) "X extends Y" is correct for all combinations of X and Y being classes and/or interfaces.
-
-   answer: c — "X extends Y" is correct if X and Y are either both classes or both interfaces.  
-   explanation: In Java, a class can **extend** another class, and an interface can **extend** another interface. So "X extends Y" is correct when X and Y are both classes or both interfaces.
-
-   - (a) is wrong: a class **implements** an interface; it does not extend it.
-   - (b) is wrong: an interface can only inherit from other interfaces, never from a class.
-   - (d) is wrong because of the two rules above.
-
-15. **Which of the following statements is/are true about inheritance in Java?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 968]*
-   - (1) Private methods are final.
-   - (2) Protected methods are final.
-   - (3) Private methods cannot be overridden.
-   - (4) Protected members of a class are accessible by inherited classes of another package.
-
-   (a) 1, 3, 4  
-   (b) 1, 3  
-   (c) 2, 3, 4  
-   (d) 2, 4
-
-   answer: a — 1, 3, 4  
-   explanation:
-
-   - **1 is true:** a private method is not visible to subclasses, so it can never be overridden; it behaves as if it were final.
-   - **2 is false:** protected methods are not final; a subclass can override them.
-   - **3 is true:** private methods cannot be overridden (a subclass method with the same name is a new method, not an override).
-   - **4 is true:** protected members are accessible to subclasses even when the subclass is in another package.
-
-   So the true statements are **1, 3 and 4**.
-
-16. **Which is not a feature of Java OOP?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*  
-   (a) Multiple inheritance  
-   (b) Multi-Level inheritance  
-   (c) Compile time Polymorphism  
-   (d) Runtime Polymorphism
-
-   answer: a — Multiple inheritance  
-   explanation: Java does not support multiple inheritance of classes (a class cannot extend two classes), to avoid the diamond problem; it allows a similar effect only through interfaces. Multi-level inheritance, compile-time polymorphism (method overloading) and runtime polymorphism (method overriding) are all supported.
-
-17. **Which of the following keywords can be used in a subclass to call the constructor of the superclass?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
-   (a) Extent  
-   (b) Extends  
-   (c) Super  
-   (d) This
-
-   answer: c — Super  
-   explanation: In Java, `super` refers to the immediate parent class. `super()` calls the parent class constructor (it must be the first statement in the child constructor); `super.method()` and `super.field` reach the parent's members. `extends` only declares inheritance, and `this` refers to the current object (and `this()` calls another constructor of the same class).
-
-18. **A derived class inherits attributes from a ______.** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
-   (a) Super class  
-   (b) Sub class  
-   (c) Inner class  
-   (d) Upper class
-
-   answer: a — Super class  
-   explanation: A derived class (subclass) inherits attributes and methods from its base class, called the **super class** (parent class). The derived class itself is the sub class.
-
-19. **Multiple inheritance in Java can be implemented using which of the following?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
-   (a) Interfaces  
-   (b) Multithreading  
-   (c) Protected methods  
-   (d) Private methods
-
-   answer: a — Interfaces  
-   explanation: Java does not allow a class to extend more than one class, but a class can implement **multiple interfaces**. So multiple inheritance (of type) in Java is achieved with interfaces, e.g. `class C implements A, B`.
-
-20. **How can the overridden method of the base class be accessed from the derived class?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
-   (a) Using arrow operator  
-   (b) Using dot operator  
-   (c) Using scope resolution operator  
-   (d) Can't be accessed once overridden
-
-   answer: c — Using scope resolution operator  
-   explanation: The book marks (b), but calling a method with the dot operator on a derived object runs the **derived** (overriding) version. To reach the base-class version in C++ you write the base class name followed by the scope resolution operator, e.g. `Base::show();`. (In Java the same job is done with `super.show()`.)
-
-21. **Which keyword must be used to inherit a class in Java?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
-   (a) extends  
-   (b) super  
-   (c) this  
-   (d) extent
-
-   answer: a — extends  
-   explanation: A Java class inherits another class with the keyword `extends`, e.g. `class C extends B { ... }`. `super` is used to refer to the parent class from inside the child, and `this` refers to the current object.
-
-22. **A class that is inherited in Java is called a** *[ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
-   (a) Subclass  
-   (b) super class  
-   (c) static class  
-   (d) implement class
-
-   answer: b — super class  
-   explanation: Inheriting in Java is also called extending a class. The class being inherited from (extended) is the **super class**, and the class that extends it is the subclass. In `class Car extends Vehicle`, `Vehicle` is the super class.
 
 ## Java Programming (22)
 
@@ -602,7 +376,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
 
    `String.equalsIgnoreCase()` compares the **content** of the two strings and ignores upper/lower case. It returns `true` if every character matches and `false` otherwise. (`equals()` does the same but is case-sensitive.)
 
-## Polymorphism & Overloading (20)
+## Polymorphism & Overloading (16)
 
 1. **Which protocol can cause overload on a managed device?** *[ICB Assistant Programmer 2017 nipu bhai mcq 486]*  
    (a) Netflow  
@@ -613,43 +387,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: d — SNMP  
    explanation: SNMP can overload a managed device: every poll makes the agent gather and send statistics, so a short polling interval across many objects eats the device's CPU. NetFlow, WCCP and IP SLA are lighter in this respect.
 
-2. **Which of the following is not the member of class?** *[nipu bhai mcq 745]*  
-   (a) Static function  
-   (b) Friend function  
-   (c) Const function  
-   (d) Virtual function
-
-   answer: a — Static function  
-   explanation: A friend function is not a member of the class; it is an outside function that the class merely grants access to its private parts. Static, const and virtual functions are all member functions.
-
-3. **Which OOP feature allows the same interface/method call to behave differently for different objects?** *[nipu bhai mcq 746]*  
-   (a) Encapsulation  
-   (b) Inheritance  
-   (c) Polymorphism  
-   (d) Constructor
-
-   answer: c — Polymorphism  
-   explanation: One interface ↓ Multiple behaviors ↓ Polymorphism For example, draw() may behave differently for Circle, Rectangle, and Triangle.
-
-4. **Which of the following concepts means waiting until runtime to determine which function to call?** *[nipu bhai mcq 747]*  
-   (a) Data hiding  
-   (b) Dynamic casting  
-   (c) Dynamic binding  
-   (d) Dynamic loading
-
-   answer: c — Dynamic binding  
-   explanation: Dynamic binding (late binding) means the decision about which function body to run is postponed to run time and made from the actual type of the object — in C++ this is what virtual functions give you.
-
-5. **Which of the following is a mechanism of static polymorphism?** *[nipu bhai mcq 747]*  
-   (a) Operator overloading  
-   (b) Function overloading  
-   (c) Templates  
-   (d) All of the above
-
-   answer: d — All of the above  
-   explanation: Static (compile-time) polymorphism is resolved by the compiler, and operator overloading, function overloading and templates are all resolved at compile time, so all of them are mechanisms of static polymorphism. Virtual functions, by contrast, give dynamic polymorphism.
-
-6. **Which OOP concept allows the same interface or method call to exhibit different behavior depending on the actual object?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 789]*  
+2. **Which OOP concept allows the same interface or method call to exhibit different behavior depending on the actual object?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 789]*  
    (a) Encapsulation only  
    (b) Serialization  
    (c) Polymorphism  
@@ -658,7 +396,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: c — Polymorphism  
    explanation: Polymorphism allows the same interface or method call to exhibit different behaviors depending on the actual object. It is a key concept in Object-Oriented Programming (OOP).
 
-7. **Defining multiple methods within the same class containing identical names but different parameter structures is a validation of:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 806]*  
+3. **Defining multiple methods within the same class containing identical names but different parameter structures is a validation of:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 806]*  
    (a) Method Overriding  
    (b) Dynamic Binding / Polymorphism  
    (c) Method Overloading  
@@ -667,7 +405,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: c — Method Overloading  
    explanation: a Method Overriding → Child class, parent class-এর একই method-কে নতুনভাবে define করে। (b) Dynamic Binding / Polymorphism → Runtime-এ কোন overridden method চলবে তা নির্ধারিত হয়। (c) Method Overloading → একই class-এ একই নামের method, কিন্তু different parameters রাখা হয়। (d) Encapsulation Hiding → Data/method-কে access restriction দিয়ে বাইরের সরাসরি access থেকে hide করে।
 
-8. **Which one is a compile-time polymorphism?** *[49th Special BCS (Computer Science) nipu bhai mcq 829]*  
+4. **Which one is a compile-time polymorphism?** *[49th Special BCS (Computer Science) nipu bhai mcq 829]*  
    (a) Virtual function  
    (b) Operator overloading  
    (c) Function overriding  
@@ -676,7 +414,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: b — Operator overloading  
    explanation: Polymorphism in Object-Oriented Programming (OOP) means "one name, many forms." It allows functions or operators to behave differently depending on the context. There are two types of polymorphism: | Type | When it is resolved | Example | |---|---|---| | Compile-time polymorphism | During compilation | Function overloading, Operator overloading | | Run-time polymorphism | Duringprogram execution | Virtual functions, Function overriding, Dynamic binding | \*\*Compile-time Polymorphism\*\* It is determined by the compiler before the program runs. Examples: Function Overloading Operator Overloading \*\*Why other options are incorrect\*\* (a) Virtual function → Run-time polymorphism (b) Function overriding → Run-time polymorphism (c) Dynamic binding → Run-time polymorphism (d) These are resolved during program execution, not compilation.
 
-9. **In Java, which keyword prevents a method from being overridden?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*  
+5. **In Java, which keyword prevents a method from being overridden?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*  
    (a) const  
    (b) final  
    (c) static  
@@ -685,7 +423,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: b — final  
    explanation: \*\*final method:\*\* cannot be overridden by a subclass.Attempting to override it causes a compile-time error. \*\*final method can be overloaded:\*\* A final method can be overloaded because overloading uses different parameters. \*\*final constructor:\*\* A constructor cannot be declared final. ▪ final variable → can't reassign ▪ final method → Can inherited but can't override ▪ final class → can't extend
 
-10. **Which of the following offers a higher slope-overload and granular noise?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
+6. **Which of the following offers a higher slope-overload and granular noise?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
    (a) DPCM  
    (b) DM  
    (c) APM  
@@ -694,7 +432,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: b — DM  
    explanation: Delta modulation sends only one bit per sample, so a fast-changing signal outruns the step size (slope overload) and a slowly changing one makes the output hunt around the true value (granular noise). PCM and DPCM, with more bits per sample, suffer far less.
 
-11. **Wrapping data and its related functionality into a single entity is known as** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 868]*  
+7. **Wrapping data and its related functionality into a single entity is known as** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 868]*  
    (a) Abstraction  
    (b) Encapsulation  
    (c) Polymorphism  
@@ -703,7 +441,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: b — Encapsulation  
    explanation: Abstraction: Hides implementation details, not wrapping data and functions. Encapsulation : Combines data and methods into a single unit (class/object). Polymorphism: Allows objects to take many forms, not wrapping. Modularity: Divides program into separate modules, not about wrapping data.
 
-12. **Which of the following operators should preferably be overloaded as a global (non-member) function rather than as a member method?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+8. **Which of the following operators should preferably be overloaded as a global (non-member) function rather than as a member method?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
    (a) Postfix ++  
    (b) Comparison Operator  
    (c) Insertion Operator <<  
@@ -712,13 +450,13 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: c — Insertion Operator <<  
    explanation: In `cout << obj`, the left operand is an `ostream`, not our class. A member operator function always takes its own class object as the left operand, so `<<` cannot be a member of our class. It is written as a global (often `friend`) function: `ostream& operator<<(ostream&, const MyClass&)`. Prefix and postfix `++` work on the object itself, so they are naturally member functions, and comparison operators can be either.
 
-13. **A feature of object-oriented programming languages that allows a specific routine to use variables of different types at different times is called ____ in OOP.** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
+9. **A feature of object-oriented programming languages that allows a specific routine to use variables of different types at different times is called ____ in OOP.** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
 
    explanation: **Answer: Polymorphism**
 
    Polymorphism means "many forms". It lets the same routine (function or method name) work with different data types at different times, for example through function overloading, templates/generics, or method overriding.
 
-14. **The feature in object-oriented programming that allows the same operation to be carried out differently, depending on the object, is:** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 942]*  
+10. **The feature in object-oriented programming that allows the same operation to be carried out differently, depending on the object, is:** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 942]*  
    (a) Inheritance  
    (b) Polymorphism  
    (c) Over functioning  
@@ -729,7 +467,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
 
    Inheritance is about reusing a parent class's members. Overriding is one *technique* used to achieve runtime polymorphism, but the general feature is called polymorphism.
 
-15. **The operator that cannot be overloaded in C++ is** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
+11. **The operator that cannot be overloaded in C++ is** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
    (a) ++  
    (b) ()  
    (c) ~  
@@ -738,7 +476,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: d — ::  
    explanation: In C++, the scope resolution operator **`::`** cannot be overloaded (nor can `.`, `.*`, `?:` and `sizeof`). The operators `++`, `()` (function call) and `~` (bitwise NOT) can all be overloaded.
 
-16. **Which of the following operator functions cannot be global, i.e., must be a member function?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
+12. **Which of the following operator functions cannot be global, i.e., must be a member function?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
    (a) Conversion operator  
    (b) new  
    (c) delete  
@@ -747,7 +485,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: a — Conversion operator  
    explanation: In C++, a **conversion operator** (such as `operator int()`) must be a non-static member function of the class. `new` and `delete` can be overloaded either as class members or as global functions, so they do not have to be members.
 
-17. **What is the process of defining two or more methods within the same class that have the same name but different parameter declarations?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1021]*  
+13. **What is the process of defining two or more methods within the same class that have the same name but different parameter declarations?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1021]*  
    (a) Method overriding  
    (b) Method overloading  
    (c) Method hiding  
@@ -763,7 +501,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
 
    Overriding is different: a subclass redefines a parent method with the same signature.
 
-18. **What type of reference should be used in vector arithmetic in C++?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
+14. **What type of reference should be used in vector arithmetic in C++?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
    (a) Dynamic  
    (b) const  
    (c) Both a and b  
@@ -772,7 +510,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: b — const  
    explanation: When overloading arithmetic operators for a vector class, operands should be passed by **const reference** (for example `Vector operator+(const Vector& v) const`). The reference avoids copying the whole vector, and `const` guarantees the operands are not changed, which gives correct results.
 
-19. **If the same message is passed to objects of several different classes and all of those can respond in a different way, what is this feature called?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
+15. **If the same message is passed to objects of several different classes and all of those can respond in a different way, what is this feature called?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
    (a) Inheritance  
    (b) Overloading  
    (c) Polymorphism  
@@ -781,7 +519,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: c — Polymorphism  
    explanation: This is **polymorphism** ("many forms"): different objects respond to the same message in their own way. Overriding is one technique used to achieve it, and inheritance only lets a class reuse another class's members.
 
-20. **Which of the following operators can be overloaded?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1034]*  
+16. **Which of the following operators can be overloaded?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1034]*  
    (a) ++  
    (b) ::  
    (c) ~  
@@ -801,54 +539,243 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
 
    **Operators that cannot be overloaded:** `::`, `.`, `.*`, `?:`, `sizeof`, `typeid`.
 
-## Constructors & Destructors (14)
+## Inheritance (14)
 
-1. **Which of the following is not related to OOPS?** *[nipu bhai mcq 744]*  
-   (a) Class and Object  
-   (b) Constructor and Destructor  
-   (c) Structure and Union  
-   (d) Inheritance and Polymorphism
+1. **Which of the following is NOT an object-oriented programming principle?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
+   (a) Encapsulation  
+   (b) Inheritance generally  
+   (c) Polymorphism  
+   (d) Compilation
 
-   answer: c — Structure and Union  
-   explanation: Structure and union come from C and are plain data groupings with no inheritance, no methods and no access control, so they are not OOP concepts. Classes and objects, constructors and destructors, inheritance and polymorphism all are.
+   answer: d — Compilation  
+   explanation: The four main OOP principles are: Encapsulation, Inheritance, Polymorphism, and Abstraction.
 
-2. **Which of the following is correct for copy constructor?** *[nipu bhai mcq 745]*  
-   (a) The argument object is passed by reference  
-   (b) It can be defined with zero arguments  
-   (c) Used when an object is passed by value to a function  
-   (d) Used when a function returns an object
+2. **Which OOP concept allows a subclass to provide its own implementation of a method inherited from a superclass?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
+   (a) Encapsulation  
+   (b) Method overriding  
+   (c) Method overloading  
+   (d) Data abstraction
 
-   answer: b — It can be defined with zero arguments  
-   explanation: A copy constructor builds a new object as a copy of an existing one, so it takes the other object as a reference parameter: `Point(const Point &p)`. It is called when an object is passed or returned by value as well. NOTE: the book keys “it can be defined with zero arguments”, which is wrong — a zero-argument constructor is the default constructor, not a copy constructor.
+   answer: b — Method overriding  
+   explanation: Method Overriding is an OOP concept in which a subclass (child class) provides its own implementation of a method that is already defined in its superclass (parent class). \*\*Example:\*\* ```java class Animal { void sound() { System.out.println("Animal makes sound"); } } class Dog extends Animal { @Override void sound() { System.out.println("Dog barks"); } } ``` Here: - Animal is the superclass. - Dog is the subclass. - Both classes have a method named sound(). - The Dog class overrides the inherited sound() method. Overloading: Same method name but different parameters.
 
-3. **Which statement about a constructor is TRUE?** *[nipu bhai mcq 746]*  
-   (a) It is used to initialize an object  
-   (b) It must always return an integer  
-   (c) It is inherited exactly like normal methods  
-   (d) It must be declared static
+3. **OOP stands for** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 861]*  
+   (a) Object Oriented Programming  
+   (b) Open office Protocol  
+   (c) Object Operating Program  
+   (d) Output Oriented Process
 
-   answer: a — It is used to initialize an object  
-   explanation: A constructor is invoked when an object is created and is primarily used for object initialization.
+   answer: a — Object Oriented Programming  
+   explanation: OOP = Object Oriented Programming. Four common features are: Encapsulation, Inheritance, Polymorphism and Abstraction.
 
-4. **Which of the following is not a type of constructor?** *[nipu bhai mcq 746]*  
-   (a) Copy constructor  
-   (b) Friend constructor  
-   (c) Default constructor  
-   (d) Parameterized constructor
+4. **Which type of members of a base class cannot be accessed in its derived classes?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
 
-   answer: b — Friend constructor  
-   explanation: There is no such thing as a friend constructor. The real kinds are the default (no-argument) constructor, the parameterized constructor and the copy constructor.
+   explanation: **Answer: Private members**
 
-5. **Which statement is TRUE about a destructor in C++?** *[nipu bhai mcq 748]*  
-   (a) It initializes an object  
-   (b) It is called when an object is destroyed  
-   (c) It must return int  
-   (d) It can have multiple parameters
+   Private members are visible only inside the class that declares them. A derived class inherits them but cannot access them directly. Public and protected members, in contrast, can be accessed in the derived class.
 
-   answer: b — It is called when an object is destroyed  
-   explanation: A destructor is used for cleanup when an object is destroyed.
+5. **When a class serves as the base class for many derived classes, the situation is called:** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
+   (a) Polymorphism  
+   (b) hierarchical inheritance  
+   (c) hybrid inheritance  
+   (d) multipath inheritance
 
-6. **The client in socket programming must know which information?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 792]*  
+   answer: b — hierarchical inheritance  
+   explanation: In **hierarchical inheritance** one base class is inherited by several derived classes (e.g. `Shape` → `Circle`, `Square`, `Triangle`). Hybrid inheritance mixes two or more types of inheritance, and multipath inheritance is when a class gets the same base class through two different paths.
+
+6. **Which of the following is correct?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 941]*  
+   (a) "X extends Y" is correct if and only if X is a class and Y is an interface.  
+   (b) "X extends Y" is correct if and only if X is an interface and Y is a class.  
+   (c) "X extends Y" is correct if X and Y are either both classes or both interfaces.  
+   (d) "X extends Y" is correct for all combinations of X and Y being classes and/or interfaces.
+
+   answer: c — "X extends Y" is correct if X and Y are either both classes or both interfaces.  
+   explanation: In Java, a class can **extend** another class, and an interface can **extend** another interface. So "X extends Y" is correct when X and Y are both classes or both interfaces.
+
+   - (a) is wrong: a class **implements** an interface; it does not extend it.
+   - (b) is wrong: an interface can only inherit from other interfaces, never from a class.
+   - (d) is wrong because of the two rules above.
+
+7. **Which of the following statements is/are true about inheritance in Java?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 968]*
+   - (1) Private methods are final.
+   - (2) Protected methods are final.
+   - (3) Private methods cannot be overridden.
+   - (4) Protected members of a class are accessible by inherited classes of another package.
+
+   (a) 1, 3, 4  
+   (b) 1, 3  
+   (c) 2, 3, 4  
+   (d) 2, 4
+
+   answer: a — 1, 3, 4  
+   explanation:
+
+   - **1 is true:** a private method is not visible to subclasses, so it can never be overridden; it behaves as if it were final.
+   - **2 is false:** protected methods are not final; a subclass can override them.
+   - **3 is true:** private methods cannot be overridden (a subclass method with the same name is a new method, not an override).
+   - **4 is true:** protected members are accessible to subclasses even when the subclass is in another package.
+
+   So the true statements are **1, 3 and 4**.
+
+8. **Which is not a feature of Java OOP?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*  
+   (a) Multiple inheritance  
+   (b) Multi-Level inheritance  
+   (c) Compile time Polymorphism  
+   (d) Runtime Polymorphism
+
+   answer: a — Multiple inheritance  
+   explanation: Java does not support multiple inheritance of classes (a class cannot extend two classes), to avoid the diamond problem; it allows a similar effect only through interfaces. Multi-level inheritance, compile-time polymorphism (method overloading) and runtime polymorphism (method overriding) are all supported.
+
+9. **Which of the following keywords can be used in a subclass to call the constructor of the superclass?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
+   (a) Extent  
+   (b) Extends  
+   (c) Super  
+   (d) This
+
+   answer: c — Super  
+   explanation: In Java, `super` refers to the immediate parent class. `super()` calls the parent class constructor (it must be the first statement in the child constructor); `super.method()` and `super.field` reach the parent's members. `extends` only declares inheritance, and `this` refers to the current object (and `this()` calls another constructor of the same class).
+
+10. **A derived class inherits attributes from a ______.** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
+   (a) Super class  
+   (b) Sub class  
+   (c) Inner class  
+   (d) Upper class
+
+   answer: a — Super class  
+   explanation: A derived class (subclass) inherits attributes and methods from its base class, called the **super class** (parent class). The derived class itself is the sub class.
+
+11. **Multiple inheritance in Java can be implemented using which of the following?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
+   (a) Interfaces  
+   (b) Multithreading  
+   (c) Protected methods  
+   (d) Private methods
+
+   answer: a — Interfaces  
+   explanation: Java does not allow a class to extend more than one class, but a class can implement **multiple interfaces**. So multiple inheritance (of type) in Java is achieved with interfaces, e.g. `class C implements A, B`.
+
+12. **How can the overridden method of the base class be accessed from the derived class?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
+   (a) Using arrow operator  
+   (b) Using dot operator  
+   (c) Using scope resolution operator  
+   (d) Can't be accessed once overridden
+
+   answer: c — Using scope resolution operator  
+   explanation: The book marks (b), but calling a method with the dot operator on a derived object runs the **derived** (overriding) version. To reach the base-class version in C++ you write the base class name followed by the scope resolution operator, e.g. `Base::show();`. (In Java the same job is done with `super.show()`.)
+
+13. **Which keyword must be used to inherit a class in Java?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
+   (a) extends  
+   (b) super  
+   (c) this  
+   (d) extent
+
+   answer: a — extends  
+   explanation: A Java class inherits another class with the keyword `extends`, e.g. `class C extends B { ... }`. `super` is used to refer to the parent class from inside the child, and `this` refers to the current object.
+
+14. **A class that is inherited in Java is called a** *[ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
+   (a) Subclass  
+   (b) super class  
+   (c) static class  
+   (d) implement class
+
+   answer: b — super class  
+   explanation: Inheriting in Java is also called extending a class. The class being inherited from (extended) is the **super class**, and the class that extends it is the subclass. In `class Car extends Vehicle`, `Vehicle` is the super class.
+
+## OOP Concepts & Principles (11)
+
+1. **Object-Oriented Programming (OOP) is based on:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 806]*  
+   (a) Functions only  
+   (b) Objects and Classes  
+   (c) Variables only  
+   (d) Database Tables
+
+   answer: b — Objects and Classes  
+   explanation: Object-oriented programming is built on objects and the classes that define them, together with the four pillars — encapsulation, inheritance, polymorphism and abstraction. Functions alone describe procedural programming.
+
+2. **The class in C + + contains:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
+   (a) data only  
+   (b) function only  
+   (c) data and function both  
+   (d) None of the above
+
+   answer: c — data and function both  
+   explanation: In Object-Oriented Programming, a class serves as a blueprint for objects. It binds together data members (variables holding the state) and member functions (methods defining the behaviors) into a single unit.
+
+3. **What type of variable should be used to store data that is important throughout an object's lifespan?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 899]*  
+   (a) A reference variable  
+   (b) A method variable  
+   (c) An instance variable  
+   (d) A parameter variable
+
+   answer: c — An instance variable  
+   explanation: An **instance variable** belongs to an object and lives as long as the object lives, so it holds the object's state. Method (local) variables and parameter variables exist only while their method runs, and a reference variable is just a variable that points to an object.
+
+4. **A collection of objects that share a common structure and a common behavior is known as —** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 904]*  
+   (a) Object  
+   (b) Entity  
+   (c) Instance  
+   (d) Class
+
+   answer: d — Class  
+   explanation: A **class** defines the structure (variables/attributes) and behavior (methods) shared by a group of objects. Each object is an instance of the class. For example, a `Car` class can define attributes like seats and brakes, and every car object created from it has them.
+
+5. **What are inbuilt classes?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
+
+   explanation: **Inbuilt (built-in) classes are predefined classes that are already provided by a programming language or its standard library**, so the programmer can use them without writing them. Examples in Java are `String`, `Math`, `Scanner` and `ArrayList`.
+
+6. **What is the syntax for calling a static method of a class?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
+
+   explanation: **Answer: `ClassName.methodName()`**
+
+   A static method belongs to the class, not to an object, so it is called with the class name followed by a dot and the method name, for example `Math.max(3, 5)` in Java. In C++ the scope operator is used instead: `ClassName::methodName()`.
+
+7. **Which of the following is not a property of the Object Oriented Programming concept?** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
+   (a) Encapsulation  
+   (b) Inheritance  
+   (c) Exception  
+   (d) Abstraction
+
+   answer: c — Exception  
+   explanation: The main OOP properties are encapsulation, inheritance, polymorphism and abstraction. An **exception** is a run-time error-handling mechanism; it is used in OOP languages but is not one of the OOP principles.
+
+8. **Which of the following provides a programmer with the facility of using an object of a class inside other classes?** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009]*  
+   (a) Inheritance  
+   (b) Abstraction  
+   (c) Encapsulation  
+   (d) Composition
+
+   answer: d — Composition  
+   explanation: **Composition** means a class holds objects of other classes as its member (instance) variables, modelling a **has-a** relationship, e.g. a `Car` has an `Engine`. Inheritance models an **is-a** relationship, and abstraction and encapsulation are about hiding details.
+
+9. **Which of the following is a valid declaration of an object of class Box?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1021]*  
+   (a) Box obj = new Box();  
+   (b) Box obj = newBox;  
+   (c) obj = new Box();  
+   (d) new Box obj;
+
+   answer: a — Box obj = new Box();  
+   explanation: In Java an object is created as `ClassName objectName = new ClassName();`, so `Box obj = new Box();` is valid. Option (b) misses the space and the brackets, (c) does not declare the type of `obj`, and (d) has the wrong order.
+
+10. **Which is not a feature of object-oriented programming?** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
+   (a) Inheritance  
+   (b) Recursion  
+   (c) Encapsulation  
+   (d) Abstraction
+
+   answer: b — Recursion  
+   explanation: The main OOP features are encapsulation, abstraction, inheritance and polymorphism. **Recursion** (a function calling itself) is a general programming technique found in procedural languages too, so it is not an OOP feature.
+
+11. **Which one of the following is the core property of Object Oriented Programming?** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
+   (a) Encapsulation, Object  
+   (b) Encapsulation, inheritance  
+   (c) Polymorphism, overloading  
+   (d) Encapsulation, polymorphism, and inheritance
+
+   answer: d — Encapsulation, polymorphism, and inheritance  
+   explanation: The core pillars of OOP are **encapsulation, inheritance and polymorphism** (often with abstraction as a fourth). Options a, b and c list only part of these, and overloading is just one form of polymorphism.
+
+## Constructors & Destructors (9)
+
+1. **The client in socket programming must know which information?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 792]*  
    (a) IP address of Server  
    (b) Port number  
    (c) Both IP address of Server & Port number  
@@ -857,7 +784,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: c — Both IP address of Server & Port number  
    explanation: The client in socket programming must know IP address of Server as it has to use that IP address in order to initialize the socket class constructor. That is how the client requests a connection to the server.
 
-7. **Which of the following is true regarding a constructor in Object Oriented Programming?** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
+2. **Which of the following is true regarding a constructor in Object Oriented Programming?** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
    (a) May consist of a return type  
    (b) Does not consist of any return type  
    (c) has some return type  
@@ -866,7 +793,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: b — Does not consist of any return type  
    explanation: A constructor has the same name as the class and **no return type**, not even `void`. Its only job is to initialise a new object, and it is called automatically when the object is created.
 
-8. **Which information is not correct for any constructor of a Java class?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 954]*  
+3. **Which information is not correct for any constructor of a Java class?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 954]*  
    (a) Constructor is not inherited  
    (b) Constructor has no return type  
    (c) Constructor can be final  
@@ -883,7 +810,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
 
    So "Constructor can be final" is the wrong statement. Writing `final` before a constructor gives a compile error, because a constructor is never inherited and so can never be overridden anyway.
 
-9. **Which statement is not correct for any constructor of a Java class?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 981], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 987]*  
+4. **Which statement is not correct for any constructor of a Java class?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 981], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 987]*  
    (a) Constructor is not inherited  
    (b) Constructor has no return type  
    (c) Constructor can be final  
@@ -894,7 +821,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
 
    The other statements are true: constructors are not inherited, have no return type, and can be overloaded.
 
-10. **Which of the following is the destructor of class Vehicle?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
+5. **Which of the following is the destructor of class Vehicle?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
    (a) *Vehicle()  
    (b) ~Vehicle()  
    (c) ~Vehicle(int value)  
@@ -903,7 +830,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: b — ~Vehicle()  
    explanation: A destructor has the same name as the class, starts with a tilde `~`, takes **no parameters** and has no return type. So `~Vehicle()` is correct. `~Vehicle(int value)` is wrong because a destructor cannot take arguments, and `*` is not used to name a destructor.
 
-11. **Which operator is used to declare the destructor in C++?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
+6. **Which operator is used to declare the destructor in C++?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
    (a) #  
    (b) ~  
    (c) @  
@@ -912,7 +839,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: b — ~  
    explanation: A C++ destructor has the same name as the class with a **tilde (`~`)** in front, for example `~Box();`. It runs automatically when the object is destroyed.
 
-12. **An object being passed to a copy constructor** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
+7. **An object being passed to a copy constructor** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
    (a) Must be passed by reference  
    (b) Must be passed by value  
    (c) Must be passed with integer type  
@@ -921,7 +848,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: a — Must be passed by reference  
    explanation: A copy constructor takes its argument by reference, e.g. `ClassName(const ClassName &obj)`. If it were passed by value, making that copy would call the copy constructor again, which would call it again, and so on forever (infinite recursion).
 
-13. **Does constructor overloading include different return types for constructors to be overloaded?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
+8. **Does constructor overloading include different return types for constructors to be overloaded?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
    (a) Yes, if return types are different, signature becomes different  
    (b) Yes, because return types can differentiate two functions  
    (c) No, return type can't differentiate two functions  
@@ -930,7 +857,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: d — No, constructors doesn't have any return type  
    explanation: Constructors do not have any return type at all. Since a constructor cannot have a return type, overloading based on return type is impossible; overloaded constructors can differ only in their parameter lists.
 
-14. **Which of the following is the destructor for the class `Vehicle`?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
+9. **Which of the following is the destructor for the class `Vehicle`?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
    (a) *Vehicle()  
    (b) *Vehicle(int value)  
    (c) ~Vehicle()  
@@ -939,131 +866,9 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: c — ~Vehicle()  
    explanation: In C++ a destructor has the same name as the class with a tilde in front, `~ClassName()`. It is called automatically when the object is destroyed, and it cannot take any parameters, so `~Vehicle(int value)` is invalid.
 
-## OOP Concepts & Principles (12)
+## Encapsulation & Access Modifiers (5)
 
-1. **Which of the following is not a database model** *[nipu bhai mcq 737]*  
-   (a) Network Database Model  
-   (b) Relational Database Model  
-   (c) Object Oriented Database Model  
-   (d) None
-
-   answer: d — None  
-   explanation: 35. A relational database contains a relation EMPLOYEE(Emp_ID, Name, Dept, Salary) having 500 tuples and 4 attributes. Consider the following statements: 1. The cardinality of the relation is 500.
-
-2. **Object-Oriented Programming (OOP) is based on:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 806]*  
-   (a) Functions only  
-   (b) Objects and Classes  
-   (c) Variables only  
-   (d) Database Tables
-
-   answer: b — Objects and Classes  
-   explanation: Object-oriented programming is built on objects and the classes that define them, together with the four pillars — encapsulation, inheritance, polymorphism and abstraction. Functions alone describe procedural programming.
-
-3. **The class in C + + contains:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
-   (a) data only  
-   (b) function only  
-   (c) data and function both  
-   (d) None of the above
-
-   answer: c — data and function both  
-   explanation: In Object-Oriented Programming, a class serves as a blueprint for objects. It binds together data members (variables holding the state) and member functions (methods defining the behaviors) into a single unit.
-
-4. **What type of variable should be used to store data that is important throughout an object's lifespan?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 899]*  
-   (a) A reference variable  
-   (b) A method variable  
-   (c) An instance variable  
-   (d) A parameter variable
-
-   answer: c — An instance variable  
-   explanation: An **instance variable** belongs to an object and lives as long as the object lives, so it holds the object's state. Method (local) variables and parameter variables exist only while their method runs, and a reference variable is just a variable that points to an object.
-
-5. **A collection of objects that share a common structure and a common behavior is known as —** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 904]*  
-   (a) Object  
-   (b) Entity  
-   (c) Instance  
-   (d) Class
-
-   answer: d — Class  
-   explanation: A **class** defines the structure (variables/attributes) and behavior (methods) shared by a group of objects. Each object is an instance of the class. For example, a `Car` class can define attributes like seats and brakes, and every car object created from it has them.
-
-6. **What are inbuilt classes?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
-
-   explanation: **Inbuilt (built-in) classes are predefined classes that are already provided by a programming language or its standard library**, so the programmer can use them without writing them. Examples in Java are `String`, `Math`, `Scanner` and `ArrayList`.
-
-7. **What is the syntax for calling a static method of a class?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
-
-   explanation: **Answer: `ClassName.methodName()`**
-
-   A static method belongs to the class, not to an object, so it is called with the class name followed by a dot and the method name, for example `Math.max(3, 5)` in Java. In C++ the scope operator is used instead: `ClassName::methodName()`.
-
-8. **Which of the following is not a property of the Object Oriented Programming concept?** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
-   (a) Encapsulation  
-   (b) Inheritance  
-   (c) Exception  
-   (d) Abstraction
-
-   answer: c — Exception  
-   explanation: The main OOP properties are encapsulation, inheritance, polymorphism and abstraction. An **exception** is a run-time error-handling mechanism; it is used in OOP languages but is not one of the OOP principles.
-
-9. **Which of the following provides a programmer with the facility of using an object of a class inside other classes?** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009]*  
-   (a) Inheritance  
-   (b) Abstraction  
-   (c) Encapsulation  
-   (d) Composition
-
-   answer: d — Composition  
-   explanation: **Composition** means a class holds objects of other classes as its member (instance) variables, modelling a **has-a** relationship, e.g. a `Car` has an `Engine`. Inheritance models an **is-a** relationship, and abstraction and encapsulation are about hiding details.
-
-10. **Which of the following is a valid declaration of an object of class Box?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1021]*  
-   (a) Box obj = new Box();  
-   (b) Box obj = newBox;  
-   (c) obj = new Box();  
-   (d) new Box obj;
-
-   answer: a — Box obj = new Box();  
-   explanation: In Java an object is created as `ClassName objectName = new ClassName();`, so `Box obj = new Box();` is valid. Option (b) misses the space and the brackets, (c) does not declare the type of `obj`, and (d) has the wrong order.
-
-11. **Which is not a feature of object-oriented programming?** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
-   (a) Inheritance  
-   (b) Recursion  
-   (c) Encapsulation  
-   (d) Abstraction
-
-   answer: b — Recursion  
-   explanation: The main OOP features are encapsulation, abstraction, inheritance and polymorphism. **Recursion** (a function calling itself) is a general programming technique found in procedural languages too, so it is not an OOP feature.
-
-12. **Which one of the following is the core property of Object Oriented Programming?** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
-   (a) Encapsulation, Object  
-   (b) Encapsulation, inheritance  
-   (c) Polymorphism, overloading  
-   (d) Encapsulation, polymorphism, and inheritance
-
-   answer: d — Encapsulation, polymorphism, and inheritance  
-   explanation: The core pillars of OOP are **encapsulation, inheritance and polymorphism** (often with abstraction as a fourth). Options a, b and c list only part of these, and overloading is just one form of polymorphism.
-
-## Encapsulation & Access Modifiers (7)
-
-1. **Suppose B is derived from A. A has a private member x.** *[nipu bhai mcq 747]*  
-   Can B directly access x? [nipu bhai mcq 747]
-
-   (a) Yes, always  
-   (b) No  
-   (c) Yes, if B is in the same package  
-   (d) Yes, if x is static
-
-   answer: b — No  
-   explanation: Private members are not directly accessible by derived classes. This is a common exam trap: private → NOT directly accessible in child protected → directly accessible in child public → accessible according to visibility rules
-
-2. **Which statement best distinguishes abstraction from encapsulation?** *[nipu bhai mcq 747]*  
-   (a) Abstraction hides implementation details; encapsulation controls access to data  
-   (b) Abstraction means inheritance; encapsulation means polymorphism  
-   (c) Both are exactly the same  
-   (d) Encapsulation hides only methods
-
-   answer: a — Abstraction hides implementation details; encapsulation controls access to data  
-   explanation: Abstraction → WHAT to expose Encapsulation → HOW to protect/bundle data Example: You use an ATM without knowing its internal implementation (abstraction), while your account data is protected inside the system (encapsulation).
-
-3. **In OOP, _____ is used to restrict access to certain details of an object.** *[49th Special BCS (Computer Science) nipu bhai mcq 839]*  
+1. **In OOP, _____ is used to restrict access to certain details of an object.** *[49th Special BCS (Computer Science) nipu bhai mcq 839]*  
    (a) Inheritance  
    (b) Polymorphism  
    (c) Abstraction  
@@ -1072,7 +877,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: d — Encapsulation  
    explanation: Encapsulation is a core Object-Oriented Programming (OOP) principle that bundles data (attributes) and the methods (functions) that operate on that data into a single unit, known as a class. It restricts direct access to an object's internal state to prevent unauthorized modification, using access modifiers (private, protected, public) and getter/setter methods to ensure data integrity \*\*Inheritance:\*\* Enables a class to derive properties from another class. Polymorphism: Allows objects to take many forms. \*\*Abstraction:\*\* Hides implementation details but shows essential features. Encapsulation (Correct): Restricts access to object’s data using access modifiers.
 
-4. **Which one corresponds to binding data and code together?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 851]*  
+2. **Which one corresponds to binding data and code together?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 851]*  
    (a) Polymorphism  
    (b) Abstraction  
    (c) Encapsulation  
@@ -1081,7 +886,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: c — Encapsulation  
    explanation: \*\*Encapsulation\*\* is the Object-Oriented Programming (OOP) mechanism of wrapping data (variables) and code (methods) together as a single unit (like within a class) and protecting them from outside interference. \*\*Encapsulation\*\* → Data + Code together \*\*Polymorphism\*\* → One interface, many forms \*\*Abstraction\*\* → Hiding unnecessary details \*\*Inheritance\*\* → Acquiring properties of another class
 
-5. **Which of the following does NOT achieve encapsulation?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 887]*  
+3. **Which of the following does NOT achieve encapsulation?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 887]*  
    (a) Using private access specifier  
    (b) Using classes in object-oriented programming  
    (c) Using getter and setter methods  
@@ -1096,13 +901,13 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
 
    **Global variables** can be read and changed from anywhere in the program. They bypass data hiding and let any function change the value without checks, which directly **violates encapsulation**.
 
-6. **Which variable violates the principle of encapsulation?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
+4. **Which variable violates the principle of encapsulation?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
 
    explanation: **Answer: Global variable**
 
    Encapsulation means keeping data hidden inside a class and allowing access only through its methods. A global variable can be read and changed by any part of the program, so it breaks this data hiding.
 
-7. **In Object Oriented Programming a property can be accessed from---** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
+5. **In Object Oriented Programming a property can be accessed from---** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
    (a) anywhere in the project  
    (b) only from its own class  
    (c) parent class  
@@ -1111,18 +916,9 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: c — parent class  
    explanation: A property can always be used inside its own class, and through inheritance a class can also use the public/protected properties that come from its **parent class**. "Anywhere in the project" is true only for public properties, and "only from its own class" is true only for private ones, so neither is true in general.
 
-## Abstract Classes (5)
+## Abstract Classes (4)
 
-1. **Which of following does not have a body** *[nipu bhai mcq 744]*  
-   (a) An Interface  
-   (b) A Class  
-   (c) An Abstract Method  
-   (d) none of above
-
-   answer: c — An Abstract Method  
-   explanation: An abstract method is declared with a signature but no body — the body must be supplied by a subclass that overrides it. A class always has a body, and an interface is a container rather than a single method.
-
-2. **Which one describes a pure virtual function in C++ ?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*  
+1. **Which one describes a pure virtual function in C++ ?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*  
    (a) virtual void f() = 0;  
    (b) virtual void f();  
    (c) void f() = 0 ;  
@@ -1131,7 +927,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    answer: a — virtual void f() = 0;  
    explanation: A pure virtual function in C + + is declared using the virtual keyword and ends with = 0 (e.g., virtual void myFunction() = 0;). a class containing at least one pure virtual function becomes an abstract class, so you cannot create its objects directly. It is used to define an interface or contract that derived classes must implement, enabling runtime polymorphism.
 
-3. **Which of the following statements is correct regarding abstract classes?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 942]*  
+2. **Which of the following statements is correct regarding abstract classes?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 942]*  
    (a) An abstract class cannot be extended  
    (b) A subclass of a non-abstract superclass cannot be abstract  
    (c) A subclass can override a concrete method in the superclass to declare it abstract.  
@@ -1151,7 +947,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    - Abstract classes can have constructors.
    - A class can be made abstract even without any abstract method.
 
-4. **Interfaces in Java are meant to be** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
+3. **Interfaces in Java are meant to be** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
    (a) Extended  
    (b) Implemented  
    (c) Overridden  
@@ -1174,7 +970,7 @@ MCQ **previous-year questions** for **Object Oriented Programming**, transcribed
    +-------+     +-----------+     +-----------+
    ```
 
-5. **How many instances of an abstract class can be created?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1037]*  
+4. **How many instances of an abstract class can be created?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1037]*  
    (a) 1  
    (b) 2  
    (c) 0  

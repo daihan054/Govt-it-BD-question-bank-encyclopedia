@@ -1,13 +1,13 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 128 questions
+**Table of Contents** — 7 subtopics · 117 questions
 
 MCQ **previous-year questions** for **Operating System**, transcribed from the Nipu bhai book - with answers and explanations. Each one names a real exam, so it is a previous-year question under RULE 1c and belongs in `all-previous-year-question/mcq/` once reviewed.
 
-- [Process Management & Scheduling (38)](#process-management--scheduling-38)
-- [Virtual Memory & Paging (29)](#virtual-memory--paging-29)
-- [Deadlock (18)](#deadlock-18)
+- [Process Management & Scheduling (36)](#process-management--scheduling-36)
+- [Virtual Memory & Paging (26)](#virtual-memory--paging-26)
 - [OS Concepts & Multiprogramming (15)](#os-concepts--multiprogramming-15)
-- [File Systems & Disk Management (12)](#file-systems--disk-management-12)
+- [Deadlock (14)](#deadlock-14)
+- [File Systems & Disk Management (10)](#file-systems--disk-management-10)
 - [Linux/UNIX Commands & Administration (10)](#linuxunix-commands--administration-10)
 - [Process Synchronization (6)](#process-synchronization-6)
 
@@ -15,7 +15,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
 ---
 
-## Process Management & Scheduling (38)
+## Process Management & Scheduling (36)
 
 1. **------ is a non-preemptive algorithm.** *[49th Special BCS nipu bhai mcq 551], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 837]*  
    (a) FCFS  
@@ -98,33 +98,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — Zombie processes  
    explanation: In UNIX a process that has finished but whose exit status has not been collected is a zombie process.
 
-10. **Consider four processes P1, P2, P3, and P4 arriving at time t = 0 in the order P1, P2, P3, P4 . Their CPU burst times are given as follows:** *[nipu bhai mcq 763]*  
-   | Process | Burst Time (ms) |
-   |---|---|
-   | P1 | 6 |
-   | P2 | 2 |
-   | P3 | 8 |
-   | P4 | 3 |
-   Using the First-Come, First-Served (FCFS) scheduling algorithm, what is the average waiting time for these processes?
-
-   (a) 5.25ms  
-   (b) 6.00ms  
-   (c) 7.00ms  
-   (d) 8.50ms
-
-   answer: c — 7.00ms  
-   explanation: i. Execution Timeline (Gantt Chart): P1 executes from 0 to 6 P2 executes from 6 to 8 P3 executes from 8 to 16 P4 executes from 16 to 19 ii. Waiting Time Calculation: Waiting Time (Wi) = Start Time - Arrival Time W(P1) = 0 - 0 = 0 ms W(P2) = 6 - 0 = 6 ms W(P3) = 8 - 0 = 8 ms W(P4) = 16 - 0 = 16 ms iii. Average Waiting Time: Average Waiting Time = 0 + 6 + 8 + 16/4 =7.5 ms
-
-11. **Which algorithm replaces the page that has not been used for the longest time?** *[nipu bhai mcq 764]*  
-   (a) FIFO  
-   (b) LRU  
-   (c) FCFS  
-   (d) Round Robin
-
-   answer: b — LRU  
-   explanation: LRU = Least Recently Used যে page-টি সবচেয়ে দীর্ঘ সময় ধরে ব্যবহার করা হয়নি, সেটিকে replace করে।
-
-12. **Which CPU scheduling algorithm may Cause starvation of low-priority processes?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 766]*  
+10. **Which CPU scheduling algorithm may Cause starvation of low-priority processes?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 766]*  
    (a) First-Come, First-Served (FCFS)  
    (b) Round Robin  
    (c) Shortest Remaining Time First with aging  
@@ -133,7 +107,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: d — Priority Scheduling  
    explanation: In Priority Scheduling, the CPU is assigned to the process with the highest priority. High-priority processes may continuously execute before low-priority processes. As a result, low-priority processes may wait indefinitely. This is called starvation (Indefinite Blocking). Priority Scheduling can cause starvation. Aging is used to prevent starvation by gradually increasing the priority of waiting processes.
 
-13. **Which of the following is private to each thread within a process?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 771]*  
+11. **Which of the following is private to each thread within a process?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 771]*  
    (a) Heap  
    (b) Global variables  
    (c) Code segment  
@@ -142,7 +116,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: d — Stack  
    explanation: Threads of one process share the code segment, the heap and the global data, but each thread gets its own stack, because every thread runs its own chain of function calls and needs its own local variables and return addresses (it also has its own registers and program counter).
 
-14. **Processes P1, P2 and P3 arrive at time 0 with burst times 6, 8, and 3 ms and run in FCFS order. The average waiting time is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 771]*  
+12. **Processes P1, P2 and P3 arrive at time 0 with burst times 6, 8, and 3 ms and run in FCFS order. The average waiting time is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 771]*  
    (a) 14/3 ms  
    (b) 23/3 ms  
    (c) 17/3 ms  
@@ -151,7 +125,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: d — 20/3 ms  
    explanation: In FCFS, processes execute in arrival order. | Process | Burst Time | Waiting Time | |---|---|---| | P1 | 6 ms | 0 ms | | P2 | 8 ms | 6 ms | | P3 | 3 ms | 14 ms | Average waiting time =( 0+6+14)/3 = 20/3
 
-15. **Which scheduling algorithm assigns each process a fixed time slice in a cyclic manner?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
+13. **Which scheduling algorithm assigns each process a fixed time slice in a cyclic manner?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
    (a) First Come First Served  
    (b) Shortest Job First  
    (c) Priority Scheduling  
@@ -160,7 +134,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: d — Round Robin  
    explanation: Round Robin = Fixed time slice. FCFS = First Come, First Served. SJF = Shortest Job First. Priority Scheduling = Highest priority first.
 
-16. **Which scheduling algorithm always executes a fixed time slice?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 811]*  
+14. **Which scheduling algorithm always executes a fixed time slice?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 811]*  
    (a) FCFS  
    (b) Round Robin  
    (c) SJF  
@@ -169,7 +143,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: b — Round Robin  
    explanation: The \*\*Round Robin (RR)\*\* scheduling algorithm always executes a fixed time slice, known as a time quantum or time slice.
 
-17. **Which scheduling algorithm may cause starvation?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+15. **Which scheduling algorithm may cause starvation?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
    (a) Round Robin  
    (b) FCFS  
    (c) Priority  
@@ -178,7 +152,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — Priority  
    explanation: Priority Scheduling and Shortest Job First (SJF) (including Shortest Remaining Time First) are the main CPU scheduling algorithms that may cause starvation.
 
-18. **Hyper-threading:** *[49th Special BCS (Computer Science) nipu bhai mcq 831]*  
+16. **Hyper-threading:** *[49th Special BCS (Computer Science) nipu bhai mcq 831]*  
    (a) creates multiple physical cores  
    (b) Allows a single physical core to execute multiple threads simultaneously  
    (c) reduces cache size  
@@ -187,7 +161,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: b — Allows a single physical core to execute multiple threads simultaneously  
    explanation: Hyper-threading is a technology (introduced by Intel) that allows one physical CPU core to behave like two logical cores. The processor can run multiple threads at the same time. It improves CPU utilization because when one thread is waiting (e.g., memory access), another thread can use the core. \*\*Example\*\* If a CPU has: 4 physical cores, Hyper-threading enabled Then the operating system may see 8 logical processors (threads).
 
-19. **Assuming P1, P2, P3 have burst time (ms) 6, 8, 3 respectively, which statement is true about SJF?** *[49th Special BCS (Computer Science) nipu bhai mcq 833]*  
+17. **Assuming P1, P2, P3 have burst time (ms) 6, 8, 3 respectively, which statement is true about SJF?** *[49th Special BCS (Computer Science) nipu bhai mcq 833]*  
    (a) Waiting time of P1 is 3 ms  
    (b) Turnaround time of P3 is 9 ms  
    (c) Waiting time of P2 is 6 ms  
@@ -196,7 +170,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: a — Waiting time of P1 is 3 ms  
    explanation: | Process | Burst Time | Completion Time | TAT | Waiting Time | Response Time | |---|---|---|---|---|---| | P1 | 6 | 9 | 9 | 3 | 3 | | P2 | 8 | 17 | 17 | 9 | 9 | | P3 | 3 | 3 | 3 | 0 | 0 | In SJF, lowest burst time will count first. | P3 | P1 | P2 | |---|---|---| | 0 | 3 | 17 | Turn Around Time = Completion time - Arrival Time Waiting Time = Turn Around Time - Burst Time Response Time = The first time process CPU - Arrival Time Here, Completion Time and Turn Around Time are the same, because arrival time is not given. So, Waiting time of P1: 9 - 6 = 3.
 
-20. **A real-time OS performs pre-emptive priority scheduling for tasks A and B, with A having higher priority. Which of the following is the action that the OS takes?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 879]*  
+18. **A real-time OS performs pre-emptive priority scheduling for tasks A and B, with A having higher priority. Which of the following is the action that the OS takes?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 879]*  
    (a) When A is launched during B's execution, B is put into a ready state and A executes.  
    (b) When A is launched during B's execution, B is put into a waiting state and A executes.  
    (c) When B is launched during A's execution, A is put into a ready state and B executes.  
@@ -207,7 +181,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
    A lower-priority task (B) can never pre-empt A, so (c) and (d) are wrong.
 
-21. **In a First-Come-First-Serve (FCFS) scheduling algorithm, which of the following is the correct combination of waiting times (in ms) for four processes P1–P4 having arrival and burst times as given?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 879]*  
+19. **In a First-Come-First-Serve (FCFS) scheduling algorithm, which of the following is the correct combination of waiting times (in ms) for four processes P1–P4 having arrival and burst times as given?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 879]*  
    (a) 0, 2, 4, 5  
    (b) 0, 4, 6, 14  
    (c) 0, 6, 8, 9  
@@ -221,7 +195,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
    The first process always starts at once, so its waiting time is 0. Applying this to the table given in the exam gives the book's answer **0, 2, 4, 5**.
 
-22. **Which of the following is an appropriate description of throughput in a computer system?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 881]*  
+20. **Which of the following is an appropriate description of throughput in a computer system?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 881]*  
    (a) The time required to complete one process.  
    (b) The number of processes completed in a unit of time.  
    (c) The total CPU time spent per process.  
@@ -232,7 +206,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
    The time to complete one process (a) is *turnaround time*.
 
-23. **When a process needs an I/O operation, it switches to which state?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 885]*  
+21. **When a process needs an I/O operation, it switches to which state?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 885]*  
    (a) Ready  
    (b) Running  
    (c) Waiting (Blocked)  
@@ -249,7 +223,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
    A process that requests I/O cannot continue until the I/O finishes, so it moves from Running to **Waiting (Blocked)**.
 
-24. **Consider the following processes (all arriving at time 0) with their burst times and priorities. Using non-preemptive priority scheduling (lower number = higher priority), what is the average turnaround time (TAT)?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 887]*
+22. **Consider the following processes (all arriving at time 0) with their burst times and priorities. Using non-preemptive priority scheduling (lower number = higher priority), what is the average turnaround time (TAT)?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 887]*
    | Process | Burst Time (BT) | Priority |
    |---|---|---|
    | P1 | 10 | 3 |
@@ -276,7 +250,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
    Total TAT = 1 + 6 + 16 + 18 + 19 = 60, so average TAT = 60 / 5 = **12**.
 
-25. **Which of the following scheduling algorithms is non-preemptive?** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
+23. **Which of the following scheduling algorithms is non-preemptive?** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
    (a) Shortest Job First  
    (b) FCFS  
    (c) Round Robin  
@@ -287,7 +261,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
    **FCFS (First Come First Served)** is always non-preemptive: once a process gets the CPU, it keeps it until it finishes or blocks. Round Robin is always preemptive (time quantum). Shortest Job First and Priority Scheduling can be implemented either way (SRTF and preemptive priority are their preemptive forms), so only FCFS is non-preemptive by definition.
 
-26. **Which of the following process scheduling algorithms is highly improbable / impossible to implement?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 938]*  
+24. **Which of the following process scheduling algorithms is highly improbable / impossible to implement?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 938]*  
    (a) FCFS Scheduling  
    (b) Priority Scheduling  
    (c) Shortest Job First Scheduling  
@@ -296,7 +270,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — Shortest Job First Scheduling  
    explanation: **Shortest Job First (SJF)** gives the CPU to the process with the shortest next CPU burst time. But the OS cannot know in advance how long a process's next burst will be; it can only estimate it (e.g. by exponential averaging of past bursts). So exact SJF is practically impossible to implement, while FCFS and priority scheduling need only information that is already known.
 
-27. **What is the disadvantage of multithreading?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 956]*  
+25. **What is the disadvantage of multithreading?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 956]*  
    (a) Share the same address space  
    (b) Low cost communication  
    (c) Simultaneous access to multiple applications  
@@ -307,7 +281,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
    The **disadvantage** is that many threads touching the same shared data at the same time can cause race conditions and deadlocks. Writing, testing and debugging such code is hard, so **managing concurrency is difficult**.
 
-28. **The time needed from the arrival of a process to the completion of the process is called -** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 956]*  
+26. **The time needed from the arrival of a process to the completion of the process is called -** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 956]*  
    (a) Waiting time  
    (b) Response time  
    (c) Turnaround time  
@@ -320,7 +294,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    - **Response time** = time from arrival until the process first gets the CPU.
    - **Throughput** = number of processes completed per unit of time.
 
-29. **Which is not a state of a process in an operating system?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 957]*  
+27. **Which is not a state of a process in an operating system?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 957]*  
    (a) New  
    (b) Sleep  
    (c) Terminated  
@@ -337,7 +311,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
    "Sleep" is not one of the standard process states.
 
-30. **What is the disadvantage of multithreading?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 981], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 987]*  
+28. **What is the disadvantage of multithreading?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 981], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 987]*  
    (a) Share the same address space  
    (b) Low cost communication  
    (c) Simultaneous access to multiple applications  
@@ -352,7 +326,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    - Difficulty of testing
    - Difficulty of porting existing code
 
-31. **The time needed from the arrival of a process to the completion of that process is called-** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 982], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*  
+29. **The time needed from the arrival of a process to the completion of that process is called-** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 982], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*  
    (a) Waiting time  
    (b) Response time  
    (c) Turnaround Time  
@@ -361,7 +335,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — Turnaround Time  
    explanation: Turnaround time = completion time − arrival time, i.e. the total time a process spends in the system from arrival to completion. Waiting time is only the time spent in the ready queue, response time is the time until the first response, and throughput is the number of processes finished per unit time.
 
-32. **Which is not a state of a process in an Operating System?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 982], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*  
+30. **Which is not a state of a process in an Operating System?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 982], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*  
    (a) New  
    (b) Sleep  
    (c) Terminated  
@@ -378,7 +352,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
    "Sleep" is not one of the standard states.
 
-33. **The maximum number of processes that can be in the ready state in a computer system with n CPUs is** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013]*  
+31. **The maximum number of processes that can be in the ready state in a computer system with n CPUs is** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013]*  
    (a) n  
    (b) n²  
    (c) $2^n$  
@@ -387,7 +361,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: d — independent of n  
    explanation: The number of CPUs limits how many processes can be in the **running** state at one time (at most n). The **ready** queue, however, can hold any number of processes waiting for a CPU. Even a single-processor system can have a large number of processes in the ready queue, so the maximum is independent of n.
 
-34. **In UNIX, processes that have finished execution but have not yet had their status collected are known as** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1014]*  
+32. **In UNIX, processes that have finished execution but have not yet had their status collected are known as** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1014]*  
    (a) Sleeping processes  
    (b) Stopped processes  
    (c) Zombie processes  
@@ -398,7 +372,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
    **Orphan process:** the opposite case, where the parent ends before its child. UNIX then makes `init` the new parent of the child.
 
-35. **Which of the following process scheduling algorithms may lead to starvation?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1017]*  
+33. **Which of the following process scheduling algorithms may lead to starvation?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1017]*  
    (a) FIFO  
    (b) Round Robin  
    (c) Shortest Job Next  
@@ -407,7 +381,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — Shortest Job Next  
    explanation: **Shortest Job Next** always picks the process with the smallest burst time. If short processes keep arriving, a long process may wait forever, which is starvation. FIFO serves processes in arrival order and Round Robin gives every process a time slice in turn, so neither starves any process.
 
-36. **What is long-term scheduling?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
+34. **What is long-term scheduling?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
    (a) It selects which process has to be brought into the ready queue  
    (b) It selects which process has to be executed next and allocates CPU  
    (c) It selects which process to remove from memory by swapping  
@@ -416,7 +390,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: a — It selects which process has to be brought into the ready queue  
    explanation: The **long-term scheduler** (job scheduler) decides which programs are admitted into the system. It picks jobs from the job pool and loads them into memory, i.e. into the **ready queue**. Choosing the next process for the CPU (option b) is the short-term scheduler's job, and swapping processes out of memory (option c) is the medium-term scheduler's job.
 
-37. **The interval from the time of submission of a process to the time of its completion is termed as ----** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
+35. **The interval from the time of submission of a process to the time of its completion is termed as ----** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
    (a) waiting time  
    (b) processing time  
    (c) turnaround time  
@@ -425,7 +399,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — turnaround time  
    explanation: **Turnaround time** = completion time − arrival (submission) time. It includes waiting in the ready queue, executing on the CPU and doing I/O. Waiting time is only the time spent waiting in the ready queue, and throughput is the number of processes finished per unit time.
 
-38. **Which of the following is not the state of a process in Process Control Block (PCB)?** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
+36. **Which of the following is not the state of a process in Process Control Block (PCB)?** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
    (a) Old  
    (b) New  
    (c) Waiting  
@@ -434,7 +408,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: a — Old  
    explanation: The process states stored in the PCB are **New, Ready, Running, Waiting (Blocked) and Terminated**. There is no state called **Old**.
 
-## Virtual Memory & Paging (29)
+## Virtual Memory & Paging (26)
 
 1. **________ uses disk space as an extension of RAM.** *[49th Special BCS nipu bhai mcq 569], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 831]*  
    (a) Caching  
@@ -499,47 +473,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: d — Fewer page faults occur  
    explanation: More RAM means more page frames per process, so the working set fits and fewer page faults occur. RAM is not faster just because it is larger.
 
-8. **Which of the following is/are advantages of virtual memory ?** *[nipu bhai mcq 751]*  
-   (a) Faster access to memory on an average.  
-   (b) Processes can be given protected address spaces.  
-   (c) Programs larger than the physical memory size can be run  
-   (d) All
-
-   answer: c — Programs larger than the physical memory size can be run  
-   explanation: The big gain from virtual memory is that a program larger than the physical RAM can still run, because only the pages in use are kept in memory and the rest stay on disk. Average access actually becomes slower, not faster, because of page faults.
-
-9. **Segmentation is done in** *[nipu bhai mcq 757]*  
-   (a) Transport layer  
-   (b) Network layer  
-   (c) Data link layer  
-   (d) Physical layer
-
-   answer: a — Transport layer  
-   explanation: Transport layer is responsible for segmentation.
-
-10. **Match List-I with List-II** *[nipu bhai mcq 761]*  
-   | List-I | List-II |
-   |---|---|
-   | A. NAT | P. Logically separates a Layer-2 network |
-   | B. VLAN | Q. Translates private and public addresses |
-   | C. VPN | R. Provides secure communication over an untrusted network |
-   | D. Firewall | S. Controls traffic according to security rules |
-   | | A | B | C | D |
-   |---|---|---|---|---|
-   | a) | Q | P | R | S |
-   | b) | P | Q | S | R |
-   | c) | Q | R | P | S |
-   | d) | S | P | R | Q |
-
-   (a)   
-   (b)   
-   (c)   
-   (d) 
-
-   answer: a —   
-   explanation: NAT → Address Translation VLAN → Segmentation VPN → Secure Tunnel Firewall → Security/Filtering
-
-11. **Which page replacement algorithm can exhibit Belady's anomaly?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 766]*  
+8. **Which page replacement algorithm can exhibit Belady's anomaly?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 766]*  
    (a) LRU  
    (b) Optimal  
    (c) FIFO  
@@ -548,7 +482,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — FIFO  
    explanation: Belady's Anomaly is a phenomenon in which increasing the number of page frames results in an increase in the number of page faults instead of decreasing them. The page replacement policy that sometime leads to more page faults when the size of the memory is increased is FIFO. FIFO suffers from Belady’s Anomaly. Stack algorithms like LRU and Optimal do not suffer from this anomaly.
 
-12. **A computer system uses a 32-bit virtual address and a page size 4 KB. How many bits are required for the page offset?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 766]*  
+9. **A computer system uses a 32-bit virtual address and a page size 4 KB. How many bits are required for the page offset?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 766]*  
    (a) 10 bits  
    (b) 12 bits  
    (c) 16 bits  
@@ -557,7 +491,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: b — 12 bits  
    explanation: Page offset bits = log₂ (Page size in bytes) = 4 × 1024 = 4096 = 2¹² Page offset = 12 bits
 
-13. **During a packet analysis using Wireshark, a sequence shows an ICMP packet with Type 3, Code 3. What does this message represent?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 782]*  
+10. **During a packet analysis using Wireshark, a sequence shows an ICMP packet with Type 3, Code 3. What does this message represent?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 782]*  
    (a) Echo Request  
    (b) Echo Reply  
    (c) Time Exceeded: TIL expired in transit  
@@ -566,7 +500,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: d — Destination Unreachable: Port Unreachable  
    explanation: Wireshark is a free, open-source network protocol analyzer used to capture, inspect, and troubleshoot network traffic in real time. ICMP Type 3 indicates Destination Unreachable, and Code 3 specifies Port Unreachable. \*\*ICMP Type 3 Message Codes:\*\* | Code Value | Meaning | |---|---| | 0 | Net Unreachable | | 1 | Host Unreachable | | 2 | Protocol Unreachable | | 3 | Port Unreachable | | 4 | Fragmentation Needed and Don't Fragment was Set | | 5 | Source Route Failed |
 
-14. **Which attack creates a fake wireless access point?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 787]*  
+11. **Which attack creates a fake wireless access point?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 787]*  
    (a) MAC filtering  
    (b) Evil twin  
    (c) Port scanning  
@@ -575,7 +509,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: b — Evil twin  
    explanation: Evil Twin - occurs when an attacker creates a fake Wi-Fi access point that imitates a legitimate network to intercept user traffic and steal sensitive information, such as login credentials. MAC filtering - A security method that allows or blocks network access based on hardware addresses, not a fake access point attack. Port scanning - A technique used to probe a server or host for open ports and services. Packet fragmentation - A method of breaking down IP datagrams into smaller pieces for transmission across networks.
 
-15. **Virtual memory allows:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
+12. **Virtual memory allows:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
    (a) Faster Internet access  
    (b) Execution of programs larger than physical RAM  
    (c) Permanent storage of files  
@@ -584,7 +518,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: b — Execution of programs larger than physical RAM  
    explanation: Virtual memory keeps only the pages a program is actually using in RAM and leaves the rest on disk, so a program bigger than the physical memory can still run. It does not speed up the Internet, store files permanently or remove the need for a disk — in fact it depends on the disk.
 
-16. **Thrashing in memory management occurs when:** *[49th Special BCS (Computer Science) nipu bhai mcq 826]*  
+13. **Thrashing in memory management occurs when:** *[49th Special BCS (Computer Science) nipu bhai mcq 826]*  
    (a) Page size is too small  
    (b) CPU utilization is very high  
    (c) The system spends more time swapping pages than executing processes  
@@ -593,7 +527,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — The system spends more time swapping pages than executing processes  
    explanation: When RAM is small size but large program run than CPU data sends disk and return RAM this processing is called Thrashing. Thrashing occurs when the OS spends more time swapping pages between memory and disk than executing processes. This leads to frequent page faults, low CPU utilization, and poor performance. \*\*Causes:\*\* High multiprogramming – Too many processes are loaded into memory. Insufficient frames – Each process gets fewer frames than it needs. Frequent page replacement – High page faults cause continuous swapping. /\\\* Thrashing happens when the operating system spends more time swapping pages between RAM and disk instead of executing processes. \*\*Simple example:\*\* Imagine our computer has 4 GB of RAM, but we are running many programs that need 8 GB of memory. The OS continuously moves pages between RAM and the hard disk to make space for different programs. \*\*As a result:\*\* ▪ CPU spends less time executing programs. ▪ Disk activity becomes very high. ▪ The computer becomes extremely slow. This condition is called Thrashing.
 
-17. **In virtual memory, TLB is used to:** *[49th Special BCS (Computer Science) nipu bhai mcq 827]*  
+14. **In virtual memory, TLB is used to:** *[49th Special BCS (Computer Science) nipu bhai mcq 827]*  
    (a) store instructions  
    (b) control data transfers  
    (c) handle cache misses  
@@ -602,7 +536,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: d — translate virtual address to physical address quickly  
    explanation: TLB stands for Translation Lookaside Buffer. It is a small, fast cache that stores recently used mappings of: Virtual address → Physical address \*\*Purpose:\*\* Speeds up address translation in Virtual Memory systems. Prevents the CPU from repeatedly accessing the slower page table.
 
-18. **OSI —— Layer establishes, manages & terminates logical connections between applications.** *[49th Special BCS (Computer Science) nipu bhai mcq 837]*  
+15. **OSI —— Layer establishes, manages & terminates logical connections between applications.** *[49th Special BCS (Computer Science) nipu bhai mcq 837]*  
    (a) Transport  
    (b) Network  
    (c) Session  
@@ -611,7 +545,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — Session  
    explanation: \*\*Transport Layer:\*\* Ensures reliable delivery of data (error checking, flow control, segmentation). \*\*Network Layer:\*\* Handles routing and addressing of packets. \*\*Data Link Layer:\*\* Deals with framing, physical addressing, and error detection at the link level. \*\*Session Layer:\*\* Specifically responsible for establishing, managing, and terminating logical connections (sessions) between applications. So the OSI Session Layer is the one that establishes, manages, and terminates logical connections between applications.
 
-19. **__________replaces the page that has not been used for the longest time:** *[49th Special BCS (Computer Science) nipu bhai mcq 846]*  
+16. **__________replaces the page that has not been used for the longest time:** *[49th Special BCS (Computer Science) nipu bhai mcq 846]*  
    (a) MRU  
    (b) LRU  
    (c) FIFO  
@@ -620,7 +554,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: b — LRU  
    explanation: LRU (Least Recently Used) is a page replacement algorithm used in operating systems for memory management. It replaces the page that has not been used for the longest period of time. The idea is based on temporal locality: pages used recently are likely to be used again soon. Therefore, the page that hasn't been used for the longest time is selected for replacement. MRU (Most Recently Used) → removes the most recently used page. FIFO (First In First Out) → removes the oldest loaded page. LIFO (Last In First Out) → removes the last loaded page.
 
-20. **Which of the following correctly describes thrashing in virtual memory?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 876]*  
+17. **Which of the following correctly describes thrashing in virtual memory?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 876]*  
    (a) Fragmentation of files on disk  
    (b) Paging activity so frequent that CPU utilization drops  
    (c) Buffer overflow caused by memory leak  
@@ -629,7 +563,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: b — Paging activity so frequent that CPU utilization drops  
    explanation: **Thrashing** = excessive paging. It happens when the system spends most of its time swapping pages between RAM and disk instead of executing programs, so CPU utilization drops sharply.
 
-21. **There are minor and major page faults in an operating system (OS). Which of the following is an appropriate action of the OS when a major page fault occurs?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 878]*  
+18. **There are minor and major page faults in an operating system (OS). Which of the following is an appropriate action of the OS when a major page fault occurs?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 878]*  
    (a) Asking the user to input the instruction corresponding to the page  
    (b) Looking for a page in CPU cache  
    (c) Looking for a page in virtual memory on the hard disk  
@@ -641,7 +575,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    - **Minor page fault:** the page is already in RAM, but the process's page table does not point to it yet. The OS only updates the page table; no disk access is needed.
    - **Major page fault:** the page is not in RAM at all. The OS must find it in secondary storage (the hard disk / swap space) and load it into memory.
 
-22. **To keep track of how many frames have been allocated, how many there are, and how many are available, the operating system maintains a —** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 894]*  
+19. **To keep track of how many frames have been allocated, how many there are, and how many are available, the operating system maintains a —** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 894]*  
    (a) memory table  
    (b) page table  
    (c) mapping table  
@@ -650,7 +584,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: d — frame table  
    explanation: A **frame table** has one entry for each physical frame of main memory. It records whether the frame is free or allocated and, if allocated, to which page of which process. A page table is different: it is kept per process and maps that process's pages to frames.
 
-23. **An increase in a computer's RAM typically improves performance because:** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895]*  
+20. **An increase in a computer's RAM typically improves performance because:** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895]*  
    (a) Virtual memory increases  
    (b) Fewer segmentation faults occur  
    (c) A larger RAM is faster  
@@ -659,7 +593,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: d — Fewer page faults occur  
    explanation: A page fault happens when a program needs a page that is not in RAM, so the OS must fetch it from the much slower disk. With more RAM, more pages fit in memory at once, so **fewer page faults** occur and the system spends less time waiting for the disk. A bigger RAM is not itself faster, and segmentation faults are program errors, not a speed issue.
 
-24. **Logical memory is broken into blocks of the same size called ---------** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
+21. **Logical memory is broken into blocks of the same size called ---------** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
    (a) Frames  
    (b) Pages  
    (c) Raids  
@@ -668,7 +602,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: b — Pages  
    explanation: In paging, **logical** (virtual) memory is divided into fixed-size blocks called **pages**, and **physical** memory is divided into blocks of the same size called **frames**. Each page is loaded into any free frame, so frames are the physical side, not the logical side.
 
-25. **What is the relationship between paging and virtual memory?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+22. **What is the relationship between paging and virtual memory?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
    (a) Virtual memory came before paging  
    (b) When pages are created in disks, it is called a virtual memory  
    (c) Virtual memory can never be implemented without paging  
@@ -679,7 +613,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
    The other options are wrong: virtual memory can also be implemented with **segmentation**, so paging is not compulsory; virtual memory (an abstraction giving each process a large address space) and paging (a way of dividing memory into fixed-size blocks) are different concepts; and pages stored on disk are only the backing store, not the definition of virtual memory.
 
-26. **Consider a virtual memory system where three page frames are allocated in real memory. If the page replacement algorithm used is FIFO, how many page replacements take place for the access sequence 1, 3, 2, 1, 4, 5, 2, 3, 4, 5?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 947]*  
+23. **Consider a virtual memory system where three page frames are allocated in real memory. If the page replacement algorithm used is FIFO, how many page replacements take place for the access sequence 1, 3, 2, 1, 4, 5, 2, 3, 4, 5?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 947]*  
    (a) 2  
    (b) 3  
    (c) 4  
@@ -705,7 +639,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
    Total page faults = 6. The first 3 faults only fill empty frames and replace nothing, so the number of **replacements = 6 − 3 = 3**.
 
-27. **When there is a large logical address space, the best way of paging would be:** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1020]*  
+24. **When there is a large logical address space, the best way of paging would be:** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1020]*  
    (a) Not to page  
    (b) A two-level paging algorithm  
    (c) not all prone to deadlock  
@@ -714,7 +648,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: b — A two-level paging algorithm  
    explanation: With a large logical address space (for example 32 or 64 bits), a single page table becomes huge and cannot be kept in one contiguous block of memory. A **two-level (hierarchical) paging** scheme pages the page table itself: an outer table points to smaller inner page tables, so only the parts that are needed are kept in memory. Not paging at all would waste memory, so (b) is the best choice.
 
-28. **The memory management scheme by which a computer stores and retrieves data from secondary storage for use in main memory is** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
+25. **The memory management scheme by which a computer stores and retrieves data from secondary storage for use in main memory is** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
    (a) Paging  
    (b) Scheduling  
    (c) Batch processing  
@@ -723,7 +657,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: a — Paging  
    explanation: **Paging** splits memory into fixed-size pages; pages are stored in secondary storage (disk) and brought into main memory frames when needed. Scheduling decides which process runs on the CPU, and batch processing is a way of running jobs, not a memory scheme.
 
-29. **Swap space exists in---** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
+26. **Swap space exists in---** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
    (a) CPU  
    (b) random memory  
    (c) primary memory  
@@ -731,186 +665,6 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
    answer: d — secondary memory  
    explanation: **Swap space** is an area on the hard disk/SSD (**secondary memory**) that the OS uses as an extension of RAM. When RAM is full, inactive pages are moved (swapped out) to this disk area and brought back when needed.
-
-## Deadlock (18)
-
-1. **A system has 6 identical resources and N processes competing for them. Each process can request at most 2 resources. Which one of the following values of N could lead to a deadlock?** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 583]*  
-   (a) 1  
-   (b) 2  
-   (c) 3  
-   (d) 4
-
-   answer: d — 4  
-   explanation: With 6 identical resources and each process able to request at most 2, deadlock is impossible as long as the number of processes is small enough that one can always be satisfied; the book's key puts the maximum safe N at 4.
-
-2. **With a single resource, deadlock occurs** *[nipu bhai mcq 753]*  
-   (a) if there are more than two processes competing for that resource  
-   (b) if there are only two processes competing for that resource  
-   (c) if there is a single process competing for that resource  
-   (d) none of these
-
-   answer: d — none of these  
-   explanation: Deadlock doesn't occurs with a single resource
-
-3. **A state is safe if the system can allocate resources to each process (up to its maximum) in some order and still avoid deadlock. Then** *[nipu bhai mcq 753]*  
-   (a) deadlocked state is unsafe  
-   (b) unsafe state may lead to a deadlock situation  
-   (c) deadlocked state is a subset of unsafe state  
-   (d) all of these
-
-   answer: d — all of these  
-   explanation: Safe State ▪ A system is in a safe state only if there exists a safe sequence of processes P1, P2, P3, Pn where: ▪ For each Pi, the resources that Pi can still request can be satisfied by the currently available resources plus the resources help by all Pj, j\<i. ▪ If a system is in safe state, there is no deadlock. ▪ If the system is deadlocked, it is in an unsafe state. ▪ If a system is in unsafe state, there is a possibility for a deadlock. ▪ Avoidance: making sure the system will not enter an unsafe state.
-
-4. **'m' processes share 'n' resources of the same type. The maximum need of each process doesn't exceed 'n' and the sum all the their maximum needs is always less than m + n. In this set up** *[nipu bhai mcq 754]*  
-   (a) deadlock can never occur  
-   (b) deadlock may occur  
-   (c) deadlock has to occur  
-   (d) none of these
-
-   answer: a — deadlock can never occur  
-   explanation: Using Banker's algorithm, one can show that one process has to acquire all its needed resources. This process, after completing its task, will release all its resources, thereby avoiding any possible deadlock.
-
-5. **A system has 3 processes sharing 4 resources. If each process needs a maximum of 2 units, then** *[nipu bhai mcq 754]*  
-   (a) deadlock can never occur  
-   (b) deadlock may occur  
-   (c) deadlock has to occur  
-   (d) none of these
-
-   answer: a — deadlock can never occur  
-   explanation: At Least one process will be holding 2 resources in case of a simultaneous demand from all the processes. That process will release the 2 resources, thereby avoiding any possible deadlock.
-
-6. **Which of the following is NOT one of the four necessary conditions for deadlock?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 766]*  
-   (a) Mutual exclusion  
-   (b) Hold and wait  
-   (c) Circular wait  
-   (d) Preemption is allowed
-
-   answer: d — Preemption is allowed  
-   explanation: Option (d) Preemption is allowed is not one of the four necessary conditions for deadlock. The four necessary conditions for a deadlock to occur are Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait.
-
-7. **Requiring a process to request execution begins prevents which once before all its resources deadlock condition" -** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 772]*  
-   (a) Mutual Exclusion  
-   (b) No preemption  
-   (c) Hold and wait  
-   (d) Circular wait
-
-   answer: c — Hold and wait  
-   explanation: Requesting all resources at once prevents Hold and Wait.
-
-8. **Two transactions execute concurrently. One transaction updates an account balance, while another reads the balance before the first transaction commits. Which anomaly may occur if the second transaction reads the uncommitted value?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 777]*  
-   (a) Lost update  
-   (b) Dirty read  
-   (c) Phantom read  
-   (d) Deadlock
-
-   answer: b — Dirty read  
-   explanation: A Dirty Read occurs when one transaction reads data that has been modified by another transaction but has not yet been committed.
-
-9. **A deadlock avoidance algorithm dynamically examines ____ to ensure that a circular wait condition can never exist.** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
-   (a) Operating system  
-   (b) Resource allocation  
-   (c) System storage state  
-   (d) CPU resources
-
-   answer: b — Resource allocation  
-   explanation: A deadlock avoidance algorithm dynamically examines the \*\*resource-allocation state\*\* to ensure that a circular wait condition can never exist.
-
-10. **Consider 3 processes (P1, P2, P3) and 2 resources (R1, R2). If P1 holds R1 & requests R2, P2 holds R2 & requests R1, what is the minimum number of additional resource units of R1 or R2 needed to avoid deadlock assuming no preemption?** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
-   (a) 0 unit  
-   (b) 1 unit of R1 or 1 unit of R2  
-   (c) 2 units (1 of R1 & 1 of R2)  
-   (d) Not enough information
-
-   answer: b — 1 unit of R1 or 1 unit of R2  
-   explanation: P1 holds R1, requests R2 P2 holds R2, requests R1 This creates a circular wait, which is a deadlock. To avoid deadlock: Add just one more unit of either R1 or R2. Example: If 1 extra R1 is added, P2 can get R1 → finish → release resources → P1 can proceed. Similarly, if 1 extra R2 is added, P1 can get R2 → finish → release resources → P2 can proceed.
-
-11. **_____ algorithm is the most prominent method to avoid deadlock.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
-   (a) Banker's  
-   (b) Elevator  
-   (c) Karin's  
-   (d) None of the above
-
-   answer: a — Banker's  
-   explanation: Banker's Algorithm is a \*\*deadlock avoidance algorithm\*\* used in Operating Systems. It checks whether granting a resource request will leave the system in a \*\*safe state\*\*. If the system remains safe, the resource is allocated; otherwise, the request is delayed.
-
-12. **A system has 4 processes and 3 resources. To avoid deadlock, the maximum number of processes that can be simultaneously executed is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
-   (a) 3  
-   (b) 2  
-   (c) 1  
-   (d) 4
-
-   answer: a — 3  
-   explanation: With 3 resource instances and each process needing 2 of them, running all 4 processes could leave every one holding one unit and waiting — a deadlock. Keeping it to 3 simultaneous processes guarantees at least one of them can get both units and finish, so the system stays safe.
-
-13. **A system has 6 identical resources and N processes competing for them. Each process can request at most 2 resources. Which one of the following values of N could lead to a deadlock?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 894]*  
-   (a) 1  
-   (b) 2  
-   (c) 3  
-   (d) 4
-
-   answer: d — 4  
-   explanation: **Rule:** with R identical resources and N processes that each need at most m of them, deadlock is impossible when $N(m-1) + 1 \le R$. In the worst case every process holds $m-1$ resources and waits for one more; if at least one resource is still free, some process can finish and release its resources.
-
-   Here m = 2, so the worst case is that each process holds 1 resource:
-
-   - N = 1, 2, 3: at most 3 resources are held and at least 3 are free, so no deadlock.
-   - N = 4: 4 resources are held and 2 are still free, so a waiting process can get its second resource, finish, and free both. Strictly, no deadlock either.
-   - Deadlock first becomes possible at N = 6 (6 held, 0 free, every process waiting).
-
-   So, strictly, none of the listed values can deadlock. The exam's expected answer is **(d) 4**, the largest value offered and the one closest to the deadlock point.
-
-14. **Which one of the following is a deadlock avoidance algorithm?** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
-   (a) banker's algorithm  
-   (b) round-robin algorithm  
-   (c) elevator algorithm  
-   (d) karn's algorithm
-
-   answer: a — banker's algorithm  
-   explanation: The **Banker's algorithm** avoids deadlock by granting a resource request only if the system stays in a *safe state* afterwards. Round-robin is a CPU scheduling algorithm, the elevator (SCAN) algorithm is for disk scheduling, and Karn's algorithm estimates TCP round-trip time.
-
-15. **Which of the following is not a deadlock handling strategy?** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
-   (a) Deadlock prevention  
-   (b) Timeout  
-   (c) Deadlock detection and recovery  
-   (d) Deadlock annihilation
-
-   answer: d — Deadlock annihilation  
-   explanation: Real deadlock handling methods are prevention, avoidance, detection and recovery, and ignoring the problem. **Timeout** is also used (especially in databases): a transaction that waits too long is rolled back. "Deadlock annihilation" is not a real strategy.
-
-16. **A computer system has 6 tape drives and each process may need 3 tape drives. What is the maximum number of processes that is guaranteed to be deadlock free?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 954]*  
-   (a) 4  
-   (b) 3  
-   (c) 2  
-   (d) none
-
-   answer: c — 2  
-   explanation: Deadlock is impossible if, even when every process holds one less than it needs, one drive is still free: n × (3 − 1) + 1 ≤ 6 → 2n ≤ 5 → n ≤ 2.5, so n = 2.
-
-   With 3 processes, each could grab 2 drives (6 in total) and all would wait forever for a third — a deadlock.
-
-17. **A computer system has 6 tape drives with n processes competing for them. Each process may need 3 tape drives. What is the maximum value of n for which the system is guaranteed to be deadlock free?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 980], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 986]*  
-   (a) 4  
-   (b) 3  
-   (c) 2  
-   (d) None
-
-   answer: c — 2  
-   explanation: The system is deadlock free if, in the worst case, every process holds one less than it needs and there is still one drive left:
-
-   n × (3 − 1) + 1 ≤ 6
-
-   2n + 1 ≤ 6, so n ≤ 2.5, and the maximum whole n is 2.
-
-   Check n = 3: each process can hold 2 drives (3 × 2 = 6), all drives are used and every process waits for one more, so deadlock is possible.
-
-18. **Multithreaded programs are** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
-   (a) less prone to deadlocks  
-   (b) more prone to deadlocks  
-   (c) not at all prone to deadlocks  
-   (d) always result in deadlocks
-
-   answer: b — more prone to deadlocks  
-   explanation: A multithreaded program has two or more threads running at the same time and sharing resources such as locks and data. Because several threads can each hold one resource while waiting for another, the chance of circular waiting increases, so multithreaded programs are **more prone to deadlocks**. They do not *always* deadlock; careful lock ordering can prevent it.
 
 ## OS Concepts & Multiprogramming (15)
 
@@ -1049,31 +803,153 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: d — None of them  
    explanation: Real-time systems need a **real-time operating system (RTOS)** that guarantees a response within a fixed time, such as VxWorks, QNX, FreeRTOS or RTLinux. Ordinary Windows and Unix are general-purpose OSs, and Oracle is a database. So the answer is **None of them**.
 
-## File Systems & Disk Management (12)
+## Deadlock (14)
 
-1. **Merge Sort follows the divide-and-conquer strategy.** *[nipu bhai mcq 736]*  
-   Which of the following is correct? [nipu bhai mcq 736]
+1. **A system has 6 identical resources and N processes competing for them. Each process can request at most 2 resources. Which one of the following values of N could lead to a deadlock?** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 583]*  
+   (a) 1  
+   (b) 2  
+   (c) 3  
+   (d) 4
 
-   (a) 1, 2 and 4 only  
-   (b) 1, 2, 4 and 5 only  
-   (c) 2, 3 and 5 only  
-   (d) 1, 2, 3, 4 and 5
+   answer: d — 4  
+   explanation: With 6 identical resources and each process able to request at most 2, deadlock is impossible as long as the number of processes is small enough that one can always be satisfied; the book's key puts the maximum safe N at 4.
 
-   answer: b — 1, 2, 4 and 5 only  
-   explanation: 1 → True: Binary Search works on sorted data. 2 → True: Each step approximately halves the search space. 3 → False: Insertion Sort on an already sorted array takes O(n). 4 → True: Counting Sort has O(n + k) complexity and is useful when k is not excessively large. 5 → True: Merge Sort divides the problem into smaller subproblems and combines their solutions. 25. \*\*Consider the following statements:\*\* 1. A file system may be preferable to a DBMS when only a single user needs to access relatively simple data.
+2. **Which of the following is NOT one of the four necessary conditions for deadlock?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 766]*  
+   (a) Mutual exclusion  
+   (b) Hold and wait  
+   (c) Circular wait  
+   (d) Preemption is allowed
 
-2. **Complex relationships among data are generally easier to manage using a DBMS than a conventional file system.** *[nipu bhai mcq 736]*  
-   Which of the following is correct? [nipu bhai mcq 736]
+   answer: d — Preemption is allowed  
+   explanation: Option (d) Preemption is allowed is not one of the four necessary conditions for deadlock. The four necessary conditions for a deadlock to occur are Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait.
 
-   (a) 1 and 2 only  
-   (b) 2 and 3 only  
-   (c) 1, 2 and 4 only  
-   (d) 1, 2, 3 and 4
+3. **Requiring a process to request execution begins prevents which once before all its resources deadlock condition" -** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 772]*  
+   (a) Mutual Exclusion  
+   (b) No preemption  
+   (c) Hold and wait  
+   (d) Circular wait
 
-   answer: d — 1, 2, 3 and 4  
-   explanation: 1 → True: For simple, single-user applications, a file system may be sufficient. 2 → True: DBMSs provide concurrency control and are designed for multiple users. 3 → True: A data dictionary stores metadata such as attribute names, data types, sizes, constraints, etc. 4 → True: DBMSs are designed to represent and manage complex relationships between data. 26. \*\*Consider the following statements about the three-schema architecture of a database:\*\* 1. The conceptual schema describes the overall logical structure of the entire database.
+   answer: c — Hold and wait  
+   explanation: Requesting all resources at once prevents Hold and Wait.
 
-3. **Which data structure is most suitable for representing a hierarchical file system?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 768]*  
+4. **Two transactions execute concurrently. One transaction updates an account balance, while another reads the balance before the first transaction commits. Which anomaly may occur if the second transaction reads the uncommitted value?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 777]*  
+   (a) Lost update  
+   (b) Dirty read  
+   (c) Phantom read  
+   (d) Deadlock
+
+   answer: b — Dirty read  
+   explanation: A Dirty Read occurs when one transaction reads data that has been modified by another transaction but has not yet been committed.
+
+5. **A deadlock avoidance algorithm dynamically examines ____ to ensure that a circular wait condition can never exist.** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+   (a) Operating system  
+   (b) Resource allocation  
+   (c) System storage state  
+   (d) CPU resources
+
+   answer: b — Resource allocation  
+   explanation: A deadlock avoidance algorithm dynamically examines the \*\*resource-allocation state\*\* to ensure that a circular wait condition can never exist.
+
+6. **Consider 3 processes (P1, P2, P3) and 2 resources (R1, R2). If P1 holds R1 & requests R2, P2 holds R2 & requests R1, what is the minimum number of additional resource units of R1 or R2 needed to avoid deadlock assuming no preemption?** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
+   (a) 0 unit  
+   (b) 1 unit of R1 or 1 unit of R2  
+   (c) 2 units (1 of R1 & 1 of R2)  
+   (d) Not enough information
+
+   answer: b — 1 unit of R1 or 1 unit of R2  
+   explanation: P1 holds R1, requests R2 P2 holds R2, requests R1 This creates a circular wait, which is a deadlock. To avoid deadlock: Add just one more unit of either R1 or R2. Example: If 1 extra R1 is added, P2 can get R1 → finish → release resources → P1 can proceed. Similarly, if 1 extra R2 is added, P1 can get R2 → finish → release resources → P2 can proceed.
+
+7. **_____ algorithm is the most prominent method to avoid deadlock.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
+   (a) Banker's  
+   (b) Elevator  
+   (c) Karin's  
+   (d) None of the above
+
+   answer: a — Banker's  
+   explanation: Banker's Algorithm is a \*\*deadlock avoidance algorithm\*\* used in Operating Systems. It checks whether granting a resource request will leave the system in a \*\*safe state\*\*. If the system remains safe, the resource is allocated; otherwise, the request is delayed.
+
+8. **A system has 4 processes and 3 resources. To avoid deadlock, the maximum number of processes that can be simultaneously executed is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
+   (a) 3  
+   (b) 2  
+   (c) 1  
+   (d) 4
+
+   answer: a — 3  
+   explanation: With 3 resource instances and each process needing 2 of them, running all 4 processes could leave every one holding one unit and waiting — a deadlock. Keeping it to 3 simultaneous processes guarantees at least one of them can get both units and finish, so the system stays safe.
+
+9. **A system has 6 identical resources and N processes competing for them. Each process can request at most 2 resources. Which one of the following values of N could lead to a deadlock?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 894]*  
+   (a) 1  
+   (b) 2  
+   (c) 3  
+   (d) 4
+
+   answer: d — 4  
+   explanation: **Rule:** with R identical resources and N processes that each need at most m of them, deadlock is impossible when $N(m-1) + 1 \le R$. In the worst case every process holds $m-1$ resources and waits for one more; if at least one resource is still free, some process can finish and release its resources.
+
+   Here m = 2, so the worst case is that each process holds 1 resource:
+
+   - N = 1, 2, 3: at most 3 resources are held and at least 3 are free, so no deadlock.
+   - N = 4: 4 resources are held and 2 are still free, so a waiting process can get its second resource, finish, and free both. Strictly, no deadlock either.
+   - Deadlock first becomes possible at N = 6 (6 held, 0 free, every process waiting).
+
+   So, strictly, none of the listed values can deadlock. The exam's expected answer is **(d) 4**, the largest value offered and the one closest to the deadlock point.
+
+10. **Which one of the following is a deadlock avoidance algorithm?** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
+   (a) banker's algorithm  
+   (b) round-robin algorithm  
+   (c) elevator algorithm  
+   (d) karn's algorithm
+
+   answer: a — banker's algorithm  
+   explanation: The **Banker's algorithm** avoids deadlock by granting a resource request only if the system stays in a *safe state* afterwards. Round-robin is a CPU scheduling algorithm, the elevator (SCAN) algorithm is for disk scheduling, and Karn's algorithm estimates TCP round-trip time.
+
+11. **Which of the following is not a deadlock handling strategy?** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
+   (a) Deadlock prevention  
+   (b) Timeout  
+   (c) Deadlock detection and recovery  
+   (d) Deadlock annihilation
+
+   answer: d — Deadlock annihilation  
+   explanation: Real deadlock handling methods are prevention, avoidance, detection and recovery, and ignoring the problem. **Timeout** is also used (especially in databases): a transaction that waits too long is rolled back. "Deadlock annihilation" is not a real strategy.
+
+12. **A computer system has 6 tape drives and each process may need 3 tape drives. What is the maximum number of processes that is guaranteed to be deadlock free?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 954]*  
+   (a) 4  
+   (b) 3  
+   (c) 2  
+   (d) none
+
+   answer: c — 2  
+   explanation: Deadlock is impossible if, even when every process holds one less than it needs, one drive is still free: n × (3 − 1) + 1 ≤ 6 → 2n ≤ 5 → n ≤ 2.5, so n = 2.
+
+   With 3 processes, each could grab 2 drives (6 in total) and all would wait forever for a third — a deadlock.
+
+13. **A computer system has 6 tape drives with n processes competing for them. Each process may need 3 tape drives. What is the maximum value of n for which the system is guaranteed to be deadlock free?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 980], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 986]*  
+   (a) 4  
+   (b) 3  
+   (c) 2  
+   (d) None
+
+   answer: c — 2  
+   explanation: The system is deadlock free if, in the worst case, every process holds one less than it needs and there is still one drive left:
+
+   n × (3 − 1) + 1 ≤ 6
+
+   2n + 1 ≤ 6, so n ≤ 2.5, and the maximum whole n is 2.
+
+   Check n = 3: each process can hold 2 drives (3 × 2 = 6), all drives are used and every process waits for one more, so deadlock is possible.
+
+14. **Multithreaded programs are** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
+   (a) less prone to deadlocks  
+   (b) more prone to deadlocks  
+   (c) not at all prone to deadlocks  
+   (d) always result in deadlocks
+
+   answer: b — more prone to deadlocks  
+   explanation: A multithreaded program has two or more threads running at the same time and sharing resources such as locks and data. Because several threads can each hold one resource while waiting for another, the chance of circular waiting increases, so multithreaded programs are **more prone to deadlocks**. They do not *always* deadlock; careful lock ordering can prevent it.
+
+## File Systems & Disk Management (10)
+
+1. **Which data structure is most suitable for representing a hierarchical file system?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 768]*  
    (a) Stack  
    (b) Queue  
    (c) Tree  
@@ -1082,7 +958,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — Tree  
    explanation: A Tree is the most suitable data structure for representing a hierarchical file system because it organizes data in a parent-child relationship. For example, a file system contains: ▪ Root directory: The top-level directory. ▪ Directories (folders): Can contain subdirectories and files. ▪ Files: Stored inside directories.
 
-4. **Which Git command is used in file local repository?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 817]*  
+2. **Which Git command is used in file local repository?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 817]*  
    (a) git clone  
    (b) git init  
    (c) git push  
@@ -1091,7 +967,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: b — git init  
    explanation: git init is used to initialize a brand new, empty \*\*local Git repository\*\* directly within an existing project or directory on your local file system. It sets up the hidden .git folder required to track your project files locally.
 
-5. **Among different types of backup methods, which of the following describes incremental backup? In the first backup, all files are backed up and the information indicating file updates is reset.** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 873]*  
+3. **Among different types of backup methods, which of the following describes incremental backup? In the first backup, all files are backed up and the information indicating file updates is reset.** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 873]*  
    (a) All files are backed up regardless of update information, and that information is left unchanged  
    (b) All files are backed up regardless of update information, and that information is reset  
    (c) Only files marked as updated are backed up, and the update information is left unchanged  
@@ -1105,7 +981,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
    Option (c) — back up updated files but leave the flag unchanged — is a **differential** backup. Options (a) and (b) back up everything, which is a full backup.
 
-6. **A Unix-style i-node has 10 direct pointers and one single, one double, and one triple indirect pointer. Disk block size is 1 Kbyte, the disk block address is 32 bits, and 48-bit integers are used. What is the maximum possible file size?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 937]*  
+4. **A Unix-style i-node has 10 direct pointers and one single, one double, and one triple indirect pointer. Disk block size is 1 Kbyte, the disk block address is 32 bits, and 48-bit integers are used. What is the maximum possible file size?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 937]*  
    (a) $2^{24}$ bytes  
    (b) $2^{32}$ bytes  
    (c) $2^{34}$ bytes  
@@ -1121,7 +997,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
 
    The 48-bit integers only tell us that file sizes and offsets are stored in 48 bits, which is large enough to hold $2^{34}$, so they do not limit the size further.
 
-7. **In Windows, creating a folder with which of the following names is denied?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 963]*  
+5. **In Windows, creating a folder with which of the following names is denied?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 963]*  
    (a) con  
    (b) com  
    (c) mak  
@@ -1130,7 +1006,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: a — con  
    explanation: Windows does not allow a file or folder named **con**, because CON is a reserved device name (the console). Other reserved names are PRN, AUX, NUL, COM1–COM9 and LPT1–LPT9. Plain "com", "mak" and "make" are allowed.
 
-8. **Which of the following files contains the configuration information of a Windows program?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 964]*  
+6. **Which of the following files contains the configuration information of a Windows program?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 964]*  
    (a) .exe  
    (b) .ini  
    (c) .dll  
@@ -1139,7 +1015,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: b — .ini  
    explanation: An **.ini** (initialization) file is a plain-text file holding configuration settings of Windows and its programs, in `[section]` and `key=value` form. .exe is an executable, .dll is a shared code library, and .chm is a compiled HTML help file.
 
-9. **In a computer, folder operation is defined by which of the following names?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
+7. **In a computer, folder operation is defined by which of the following names?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
    (a) can  
    (b) com  
    (c) mark  
@@ -1148,7 +1024,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — mark  
    explanation: The book marks (c) "mark". The question and options are garbled in the source, so the original wording cannot be recovered with certainty; the answer follows the book.
 
-10. **Which of the following files contains configuration information in Windows?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
+8. **Which of the following files contains configuration information in Windows?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
    (a) .exe  
    (b) .ini  
    (c) .dll  
@@ -1157,7 +1033,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: b — .ini  
    explanation: An **.ini** (initialization) file stores configuration settings for Windows and its programs as plain text. An .exe file is a program and a .dll is a library of code shared by programs.
 
-11. **What is mounting of a file system?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1020]*  
+9. **What is mounting of a file system?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1020]*  
    (a) Creating a file system  
    (b) Deleting a file system  
    (c) Attaching a portion of the file system into a directory structure  
@@ -1166,7 +1042,7 @@ MCQ **previous-year questions** for **Operating System**, transcribed from the N
    answer: c — Attaching a portion of the file system into a directory structure  
    explanation: **Mounting** means attaching a file system (for example a disk partition or a USB drive) to a directory of the existing directory tree, called the *mount point*. After mounting, its files can be reached through that directory. Creating a file system is formatting, and detaching it is unmounting.
 
-12. **Before a disk can be used to store data, it must be** *[Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
+10. **Before a disk can be used to store data, it must be** *[Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
    (a) Formatted  
    (b) Reformatted  
    (c) Addressed  

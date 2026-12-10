@@ -1,16 +1,17 @@
 <!-- TOC START -->
-**Table of Contents** — 2 subtopics · 15 questions
+**Table of Contents** — 3 subtopics · 19 questions
 
 MCQ **practice questions** for **Algorithm**, transcribed from the Nipu bhai book - with answers and explanations. These came from no real exam, so under RULE 1c they belong in `practice mcq questions/` once reviewed and are never counted in the previous-year count reports.
 
-- [Complexity & Analysis (9)](#complexity--analysis-9)
+- [Complexity & Analysis (11)](#complexity--analysis-11)
 - [Algorithm Fundamentals & Definition (6)](#algorithm-fundamentals--definition-6)
+- [Sorting Algorithms (2)](#sorting-algorithms-2)
 
 <!-- TOC END -->
 
 ---
 
-## Complexity & Analysis (9)
+## Complexity & Analysis (11)
 
 1. **How is time complexity measured?** *[nipu bhai mcq 726]*  
    (a) By counting the number of statements in an algorithm  
@@ -105,10 +106,25 @@ MCQ **practice questions** for **Algorithm**, transcribed from the Nipu bhai boo
    answer: d — none of the mentioned  
    explanation: It is O(log₂n), therefore complexity will be logarithmic.
 
+10. **Which one in the following is false?** *[nipu bhai mcq 735]*  
+   (a) Merge Sort is often used in combination with Insertion Sort to form hybrid sorting algorithms  
+   (b) Worst case time complexity is T(N) = T(N-1) + O(N)  
+   (c) Counting Sort is efficient when the range of input values (k) is not significantly larger than N.  
+   (d) Space complexity of binary search is O(n).
+
+   answer: d — Space complexity of binary search is O(n).  
+   explanation: a) True — Merge Sort can be combined with Insertion Sort in hybrid sorting algorithms to improve performance for small subarrays. b) True — For algorithms such as Selection Sort, the recurrence can be expressed as T(N) = T(N-1) + O(N), giving O(N²). c) True — Counting Sort is efficient when the range k of input values is not much larger than N. d) False — Binary Search has O(log n) time complexity. Its auxiliary space is O(1) for the iterative version and O(log n) for the recursive version—not O(n).
+
+11. **Which of the following is true about NP-Complete and NP-Hard problems.** *[nipu bhai mcq 735]*  
+   (a) If we want to prove that a problem X is NP-Hard, we take a known NP-Hard problem Y and reduce Y to X  
+   (b) The first problem that was proved as NP-complete was the circuit satisfiability problem.  
+   (c) NP-complete is a subset of NP Hard  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: 23. Consider the following statements about sorting algorithms: 1. Merge Sort has O(n log n) worst-case time complexity. 2. Standard Quick Sort can have O(n²) worst-case time complexity.
+
 ## Algorithm Fundamentals & Definition (6)
-
-
-
 
 1. **What is the number of round computation steps in the SHA-256 algorithm?** *[nipu bhai mcq 530]*  
    (a) 80  
@@ -163,3 +179,23 @@ MCQ **practice questions** for **Algorithm**, transcribed from the Nipu bhai boo
 
    answer: a — Counting the maximum memory needed by the algorithm  
    explanation: Space efficiency is judged by the maximum amount of memory the algorithm needs at any moment while it runs — the peak requirement — because that is what the machine must actually provide.
+
+## Sorting Algorithms (2)
+
+1. **Linked lists are not suitable to for the implementation of?** *[nipu bhai mcq 731]*  
+   (a) Insertion sort  
+   (b) Radix sort  
+   (c) Polynomial manipulation  
+   (d) Binary search
+
+   answer: d — Binary search  
+   explanation: It cannot be implemented using linked lists.
+
+2. **Which sorting algorithm is a comparison-based sort and typically uses a divide-and-conquer approach?** *[nipu bhai mcq 735]*  
+   (a) Bubble Sort  
+   (b) Selection Sort  
+   (c) Insertion Sort  
+   (d) Quick Sort
+
+   answer: d — Quick Sort  
+   explanation: Quick Sort, like Merge Sort, is a divide-and-conquer algorithm.
