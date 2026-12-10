@@ -1,16 +1,16 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 41 questions
+**Table of Contents** — 9 subtopics · 45 questions
 
-- [Electrical Circuits & Protection Devices (14)](#electrical-circuits--protection-devices-14)
-  - [Circuit Analysis & Theorems (R, I, Norton calculations) (5)](#circuit-analysis--theorems-r-i-norton-calculations-5)
-  - [AC-DC Conversion & Transformers (3)](#ac-dc-conversion--transformers-3)
+- [Electrical Circuits & Protection Devices (16)](#electrical-circuits--protection-devices-16)
+  - [Circuit Analysis & Theorems (R, I, Norton calculations) (6)](#circuit-analysis--theorems-r-i-norton-calculations-6)
+  - [AC-DC Conversion & Transformers (4)](#ac-dc-conversion--transformers-4)
   - [Power Systems & Frequency (3)](#power-systems--frequency-3)
   - [Protection Devices (Fuse, MCB, Relay, Breaker) (2)](#protection-devices-fuse-mcb-relay-breaker-2)
   - [Component Comparison (Battery vs Capacitor) (1)](#component-comparison-battery-vs-capacitor-1)
 - [Transistors (BJT & FET) (9)](#transistors-bjt--fet-9)
-- [Semiconductor Devices & Diodes (5)](#semiconductor-devices--diodes-5)
+- [Semiconductor Devices & Diodes (6)](#semiconductor-devices--diodes-6)
 - [Digital-to-Analog & Analog-to-Digital Converters (DAC/ADC) (4)](#digital-to-analog--analog-to-digital-converters-dacadc-4)
-- [AC Circuits & Power Analysis (2)](#ac-circuits--power-analysis-2)
+- [AC Circuits & Power Analysis (3)](#ac-circuits--power-analysis-3)
 - [Operational Amplifiers (Op-Amp) (2)](#operational-amplifiers-op-amp-2)
 - [Sensor Circuits & Automated Control Systems (2)](#sensor-circuits--automated-control-systems-2)
 - [Circuit Theorems (Thevenin, Norton, Superposition) (2)](#circuit-theorems-thevenin-norton-superposition-2)
@@ -20,9 +20,9 @@
 
 ---
 
-## Electrical Circuits & Protection Devices (14)
+## Electrical Circuits & Protection Devices (16)
 
-### Circuit Analysis & Theorems (R, I, Norton calculations) (5)
+### Circuit Analysis & Theorems (R, I, Norton calculations) (6)
 
 1. **Consider the given multi-loop DC resistive circuit containing a 15 V source and six resistors.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 (i) Calculate the branch current I5. (ii) If the branch current I5 is measured to be 7 A, calculate the corresponding source current I0.
@@ -294,7 +294,71 @@ Answer: (Answered in English, as required for IT topics.) The question is `incom
 
     - General procedure for any such network: redraw and mark every node, reduce the innermost series and parallel groups first working outward to a single resistance, find the total current from Ohm's law, then expand back outward using the voltage divider for series sections and the current divider for parallel ones — and verify with KCL, KVL and the power balance.
 
-### AC-DC Conversion & Transformers (3)
+6. **Find R_{ab}?** *[BTCL Assistant Manager (Technical) 2021]*
+
+    ![Resistive network between terminals a and b: a 25 ohm resistor in series from terminal a, then a 30 ohm resistor in one branch and a 10 ohm resistor in another, with 5 ohm, 20 ohm and 15 ohm resistors connecting down to terminal b](images/btcl-2021-find-rab-resistive-network.jpg)
+
+    *The 25 ohm resistor is in series with a bridge made of 10, 30, 20, 5 and 15 ohm resistors.*
+
+Answer: `R_ab = 36.25 ohm`.
+
+    This looks hard at first, but the 20 ohm resistor sits in a `balanced bridge`, so it carries no current at all and can simply be removed. After that the circuit is plain series-parallel.
+
+    Step 1 — redraw and name the nodes
+    ```
+       a --[25]-- X ----[10]---- M ----[20]---- N
+                  |              |              |
+                  +----[30]------|--------------+
+                                [5]            [15]
+                                 |              |
+       b ----------------------- + ------------ +
+    ```
+    - `X` is the node just after the 25 ohm resistor.
+    - From `X` there are two ways down to `b`: through `10 + 5`, and through `30 + 15`.
+    - The 20 ohm resistor bridges the midpoints `M` and `N` of those two paths.
+
+    Step 2 — test whether the bridge is balanced
+    ```
+       A Wheatstone bridge is balanced when the two arm ratios are equal:
+
+            10 / 5  =  2
+            30 / 15 =  2        equal  ->  BALANCED
+    ```
+    - When the ratios match, `M` and `N` sit at exactly the same voltage. No voltage difference means no current, so the 20 ohm bridge resistor can be deleted (or short-circuited — either choice gives the same answer).
+
+    Step 3 — reduce the remaining network
+    ```
+       Left path  : 10 + 5  = 15 ohm
+       Right path : 30 + 15 = 45 ohm
+
+       The two paths are in parallel between X and b:
+
+            15 x 45       675
+            --------  =  -----  =  11.25 ohm
+            15 + 45        60
+    ```
+
+    Step 4 — add the series 25 ohm
+    ```
+       R_ab = 25 + 11.25 = 36.25 ohm
+    ```
+
+    Proof that the bridge really is balanced (optional check)
+    ```
+       Put 1 V across X and b, with the 20 ohm still in place.
+
+       Left  divider : V_M = 1 x 5/(10+5)   = 0.3333 V
+       Right divider : V_N = 1 x 15/(30+15) = 0.3333 V
+
+       V_M - V_N = 0  ->  current through the 20 ohm = 0/20 = 0 A
+    ```
+
+    Points to note
+    - Always check for a balanced bridge **before** starting delta-star (Y-\Delta) conversion — it turns a long problem into a two-line one.
+    - If the ratios had **not** matched, the 20 ohm would carry current and you would need `delta-to-star conversion` or node analysis instead.
+    - The 25 ohm is in series with everything else, so it is simply added at the end; a common mistake is to include it inside the parallel combination.
+
+### AC-DC Conversion & Transformers (4)
 
 1. **Which Transformer is used in computer?** *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 404 (ET: N/A)]*
 
@@ -435,6 +499,68 @@ Answer: AC is converted to DC by `rectification`. A complete supply has four sta
    ![A full-wave bridge rectifier in which four diodes conduct in alternate pairs so that both halves of the AC input appear as a positive output](images/full-wave-rectifier-gfg.png)
 
    *Four steps turn mains AC into usable DC: a **transformer** steps the voltage down, a **rectifier** (this bridge of four diodes) flips the negative half-cycles up, a **filter capacitor** smooths the ripple, and a **regulator** holds the output steady under load. (Diagram: GeeksforGeeks, "Full Wave Rectifier".)*
+
+4. **The measured equivalent DC Resistance between two line for the HT winding of a 11/0.415kv 200kva, 3\phi, \Delta-Y Conductor distribution Transformer is 6 ohm at 20^0 C. Calculate the DC Resistance of each phase winding in the HT Side of Transformer for 75^0C. Where temperature co efficient \alpha = 0.00393/^0C** *[BTCL Assistant Manager (Technical) 2021]*
+
+   ![Delta connected HT winding of the distribution transformer: three equal phase resistances Ra joined in a triangle, with 6 ohm measured across the two outgoing lines](images/btcl-2021-delta-connected-ht-winding.jpg)
+
+   *Looking into any two line terminals of a delta you see one winding in parallel with the other two in series.*
+
+Answer: Each HT phase winding is `9 ohm at 20 degree C`, and `10.95 ohm at 75 degree C`.
+
+   The problem has two separate steps: first undo the delta connection to get one phase winding, then correct that value for temperature.
+
+   Given
+   ```
+      Transformer   : 11 / 0.415 kV , 200 kVA , 3-phase , Delta-Y
+      HT side       : DELTA connected (11 kV side)
+      Measured R between two LINES , at 20 C   : R_L = 6 ohm
+      Temperature coefficient (copper, at 20 C): alpha = 0.00393 / C
+      Wanted : resistance of ONE phase winding at 75 C
+   ```
+
+   Step 1 — line resistance to phase resistance in a delta
+   - Call the resistance of one phase winding `Ra`. When you put the test meter on two line terminals, current has two ways to go:
+   ```
+      Path 1 : straight through ONE winding            ->  Ra
+      Path 2 : through the OTHER TWO windings in series ->  Ra + Ra = 2 Ra
+
+      These two paths are in PARALLEL :
+
+                 Ra x 2Ra     2 Ra^2     2
+         R_L =  ----------- = ------ =  --- Ra
+                 Ra + 2Ra      3 Ra      3
+   ```
+   ```
+      2
+      - Ra = 6        ->      Ra = 6 x 3/2 = 9 ohm   at 20 C
+      3
+   ```
+
+   Step 2 — correct the resistance from 20 C to 75 C
+   - Copper resistance rises almost linearly with temperature:
+   ```
+      R2 = R1 [ 1 + alpha (T2 - T1) ]
+   ```
+   ```
+      R75 = 9 [ 1 + 0.00393 x (75 - 20) ]
+          = 9 [ 1 + 0.00393 x 55 ]
+          = 9 [ 1 + 0.21615 ]
+          = 9 x 1.21615
+          = 10.945 ohm
+   ```
+
+   Answer summary
+   ```
+      Phase winding resistance at 20 C  :  9.00 ohm
+      Phase winding resistance at 75 C  : 10.95 ohm   (about 21.6 % higher)
+   ```
+
+   Points to note
+   - The 11/0.415 kV, 200 kVA and Y (star) ratings are **not needed** for this calculation — they only tell you which side is the HT side and that it is delta connected. Exam papers often add such extra data on purpose.
+   - For a **star** connected winding the line-to-line reading would be `2 Ra` instead, so `Ra = R_L / 2`. Mixing up the two is the most common mistake in this question.
+   - 75 degree C is the standard reference temperature for oil-filled transformers, which is why the question asks for it.
+   - The same answer comes out of the equivalent copper formula `R75 = R20 x (234.5 + 75)/(234.5 + 20) = 9 x 1.2161 = 10.95 ohm`, because `alpha = 1/254.5 = 0.00393` is exactly that constant written another way.
 
 ### Power Systems & Frequency (3)
 
@@ -1057,7 +1183,7 @@ Answer: (Answered in English, as required for IT topics.) For a transistor, Kirc
    - Points worth noting: the base current is always the `smallest` of the three, typically 1 to 5 per cent of the emitter current, because the base is very thin and lightly doped so most carriers pass straight through to the collector.
    - `alpha` is always just under 1 (0.95 to 0.995), while `beta` is large (here 19, and 50 to 300 in a modern transistor). A low beta of 19 means this device is a power transistor rather than a small-signal one.
 
-## Semiconductor Devices & Diodes (5)
+## Semiconductor Devices & Diodes (6)
 
 1. **Consider a circuit consisting of a 12 V DC source, a 330 Ohm resistor, and two parallel-connected diodes, as shown in the circuit diagram.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 (i) If the current through the diode branch is I0 = 20 mA, calculate the output voltage V0. (ii) Explain why two diodes are connected in parallel in this circuit.
@@ -1277,6 +1403,81 @@ Answer: Both an `LED` and a `laser diode` are forward-biased PN junctions that e
    ![A p-n junction diode under forward and reverse bias, with the depletion region marked](images/pn-junction-diode-gfg.webp)
 
    *An **LED** is a forward-biased junction in which recombination releases photons — light that is incoherent and spreads out. A **laser diode** adds an optical cavity so the light is **coherent, monochromatic and tightly focused**, which is what makes it usable in fibre optics and optical drives. The diode's own functions: rectification, clipping, clamping, voltage regulation (Zener) and switching. (Diagram: GeeksforGeeks, "P-N Junction Diode".)*
+
+6. **Sketch the time Variation of output voltage (V_o Vs t) for given input voltage V_i. Assume V_z = 3.** *[BTCL Assistant Manager (Technical) 2021]*
+
+   ![Triangular input waveform Vin swinging between +5 V and -5 V, feeding a circuit with a 5K series resistor, a 10K resistor, a Zener diode and a 10K load across which the output Vo is taken](images/btcl-2021-zener-clipper-circuit-and-input-waveform.jpg)
+
+   *A 5K series resistor feeds three parallel branches: 10K, the Zener, and the 10K across which Vo is measured.*
+
+Answer: The output is a triangular wave that rises to `+2.5 V` on the positive half and is clipped flat at about `-0.7 V` on the negative half. The Zener never reaches its 3 V breakdown, so the positive peaks are **not** clipped.
+
+   Step 1 — what the resistors do when the Zener is OFF
+   - The two 10K resistors are both connected between the output node and ground, so they are in parallel:
+   ```
+      10K || 10K = 5K
+   ```
+   - Now it is a simple voltage divider: 5K in series, 5K to ground.
+   ```
+                  5K              1
+      Vo = Vi x --------- = Vi x ---  = 0.5 Vi
+                 5K + 5K          2
+   ```
+   ```
+      Vi = +5 V  ->  Vo = +2.5 V
+      Vi = -5 V  ->  Vo = -2.5 V        (if the Zener stayed off)
+   ```
+
+   Step 2 — check the Zener on the positive half cycle
+   - On the positive half the cathode (the bar) is positive, so the Zener is `reverse biased`. A Zener stays off in reverse until the voltage across it reaches its breakdown value `Vz`.
+   ```
+      Highest value the divider can produce : 2.5 V
+      Zener breakdown voltage               : 3.0 V
+
+      2.5 V < 3.0 V   ->   the Zener NEVER breaks down
+   ```
+   - So on the positive half the Zener is an open circuit and the output simply follows `0.5 Vi`, peaking at `+2.5 V`. No clipping happens here.
+
+   Step 3 — check the Zener on the negative half cycle
+   - On the negative half the anode is positive with respect to the cathode, so the Zener is `forward biased` and behaves like an ordinary silicon diode. It starts to conduct at about `0.7 V`.
+   - Once it conducts it is almost a short circuit, so it holds the output at about `-0.7 V` no matter how negative the input goes. The extra voltage is dropped across the 5K series resistor.
+   ```
+      Vi more negative than about -1.4 V  ->  Vo clamped at about -0.7 V
+   ```
+
+   Step 4 — the sketch
+   ```
+      Vi (input, triangular)
+
+       +5 |    /\          /\
+          |   /  \        /  \
+        0 |--/----\------/----\----  t
+          | /      \    /      \
+       -5 |/        \  /        \
+                     \/          \/
+
+      Vo (output)
+
+     +2.5 |    /\          /\          positive half: follows 0.5 Vi
+          |   /  \        /  \         (Zener off, 2.5 V < Vz = 3 V)
+        0 |--/----\------/----\----  t
+     -0.7 |________\____/______\___    negative half: clipped flat
+          |         \__/        \__    (Zener forward biased, ~0.7 V)
+    ```
+    - The positive half keeps its triangular shape; the negative half is a flat line at about `-0.7 V`.
+
+   Peak values at a glance
+   ```
+      Input peak        Output
+      -----------       ------------------------------------------
+        +5 V            +2.5 V   (clean triangle, no clipping)
+        -5 V            -0.7 V   (clipped by forward-biased Zener)
+   ```
+
+   Points to note
+   - A Zener used as a clipper works **two ways**: at `Vz` in reverse, and at about `0.7 V` in forward. Students usually remember only the reverse side and miss the forward clamp — that is exactly what this question tests.
+   - If the divider had produced more than 3 V (for example, with no second 10K resistor the output would be `5 x 10/15 = 3.33 V`), the positive half would also be clipped, flat at `+3 V`.
+   - The 5K series resistor is essential: it limits the Zener current and absorbs the difference between the input and the clipped output. Without it the Zener would be destroyed.
 
 ## Digital-to-Analog & Analog-to-Digital Converters (DAC/ADC) (4)
 
@@ -1576,7 +1777,7 @@ Answer: (Answered in English, as required for IT topics.) An `A/D converter` tur
 
    - Points worth noting: `sampling rate` decides which frequencies survive, and `number of bits` decides how accurately each sample is represented. The reverse device is the `DAC`, which reconstructs the analogue waveform, and the two together form the basis of every digital audio, video and instrumentation system.
 
-## AC Circuits & Power Analysis (2)
+## AC Circuits & Power Analysis (3)
 
 1. **A two-element series circuit has an average power of 940\text{W} and a power factor of 0.707 (leading). Determine the circuit elements if the applied voltage is V = 99\cos(600t + 30^\circ)\text{V}.** *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 compact it 1439 (ET: BUET)]*
 
@@ -1656,83 +1857,170 @@ Answer: (Answered in English, as required for IT topics.) RLC circuit
 
    *বৈদ্যুতিক সার্কিটে ট্রানজিস্টরের দুটি প্রধান ভূমিকা — **সুইচ** (cut-off ও saturation অঞ্চলে কাজ করে, যা সব ডিজিটাল সার্কিটের ভিত্তি) এবং **অ্যামপ্লিফায়ার** (active অঞ্চলে কাজ করে, ছোট সংকেতকে বড় করে)। **RLC সার্কিট** হলো রোধ, আবেশক ও ধারক নিয়ে গঠিত বর্তনী, যা একটি নির্দিষ্ট কম্পাঙ্কে **অনুনাদ (resonance)** দেখায় — তাই একে টিউনিং ও ফিল্টারে ব্যবহার করা হয়। (Diagram: GeeksforGeeks, "Bipolar Junction Transistor".)*
 
+3. **Determine the load impedance Z_L that maximizes the average power drawn from the circuit of Figure.(2). What is the maximum average power?** *[BTCL Assistant Manager (Technical) 2021]*
+
+   ![AC circuit driven by a 10 angle 0 degree volt source with a 4 ohm resistor in series, then a j5 ohm inductor in series with the load Z_L, and an 8 ohm resistor in series with a -j6 ohm capacitor forming a shunt branch](images/btcl-2021-max-power-transfer-ac-circuit.jpg)
+
+   *The load Z_L is removed, the Thevenin equivalent is found at its terminals, and Z_L is then set to the conjugate of that impedance.*
+
+Answer: `Z_L = 2.933 - j4.467 ohm` and the maximum average power is `P_max = 2.368 W`.
+
+   The rule for AC
+   - In a DC circuit maximum power is delivered when `R_L = R_Th`. In an AC circuit the load must also cancel the source reactance, so the rule becomes the `complex conjugate` match:
+   ```
+      Z_L = Z_Th*          i.e.   R_L = R_Th   and   X_L = -X_Th
+   ```
+   - The reason is simple: making `X_L = -X_Th` kills the total reactance, so the circuit becomes purely resistive and no power is wasted bouncing back and forth in the reactive elements. Then the familiar resistive rule `R_L = R_Th` applies.
+
+   Step 1 — find Z_Th at the load terminals
+   - Remove `Z_L` and short the voltage source. Looking back in, the `4 ohm` and the `(8 - j6) ohm` branch are in parallel, and the `j5 ohm` inductor is in series with that combination.
+   ```
+      4 x (8 - j6)      32 - j24
+      ------------  =  ----------
+      4 + 8 - j6        12 - j6
+   ```
+   ```
+      Multiply top and bottom by the conjugate (12 + j6):
+
+        (32 - j24)(12 + j6)     384 + j192 - j288 + 144      528 - j96
+        -------------------- =  ----------------------- =   -----------
+             12^2 + 6^2                   180                   180
+
+                             =  2.933 - j0.533 ohm
+   ```
+   ```
+      Z_Th = j5 + (2.933 - j0.533) = 2.933 + j4.467 ohm
+   ```
+
+   Step 2 — the load is the conjugate
+   ```
+      Z_L = Z_Th* = 2.933 - j4.467 ohm
+   ```
+   - In plain components: a `2.933 ohm` resistor in series with a capacitor whose reactance is `4.467 ohm` at the supply frequency.
+
+   Step 3 — find V_Th
+   - With `Z_L` removed no current can flow through the `j5 ohm` branch, so there is no voltage drop across it. The open-circuit voltage is therefore just the voltage across the `(8 - j6)` branch, found by the voltage divider:
+   ```
+                     8 - j6            10 (8 - j6)(12 + j6)
+      V_Th = 10 x -------------  =  -----------------------
+                   4 + 8 - j6                180
+
+           = 10 x (0.7333 - j0.1333)
+
+           = 7.333 - j1.333 V
+   ```
+   ```
+      |V_Th| = sqrt(7.333^2 + 1.333^2) = sqrt(53.78 + 1.78) = 7.454 V
+   ```
+
+   Step 4 — maximum average power
+   - With the conjugate match the total impedance is `R_Th + R_L = 2 R_Th`, which is purely resistive. Using amplitude (peak) phasors:
+   ```
+             |V_Th|^2        7.454^2        55.56
+      Pmax = ---------  =  ------------  = -------  = 2.368 W
+             8 x R_Th      8 x 2.933        23.47
+   ```
+
+   Answer summary
+   ```
+      Z_Th  = 2.933 + j4.467 ohm
+      Z_L   = 2.933 - j4.467 ohm
+      Pmax  = 2.368 W
+   ```
+
+   Points to note
+   - Use `|V_Th|^2 / (8 R_Th)` when the source is given as an **amplitude (peak)** phasor like `10 angle 0 V`, and `|V_Th|^2 / (4 R_Th)` when it is given as an **RMS** phasor. Choosing the wrong one doubles or halves the answer — this is the single most common error here.
+   - Maximum power transfer is **not** maximum efficiency. At the conjugate match exactly half the power is lost inside the source, so efficiency is only 50 %. It is used in communication and instrumentation circuits, never in power distribution.
+   - If the load were restricted to a **pure resistance**, the correct choice would instead be `R_L = |Z_Th| = sqrt(2.933^2 + 4.467^2) = 5.34 ohm`.
+
 ## Operational Amplifiers (Op-Amp) (2)
 
 1. **Assuming Ideal Op Amps, Find The Voltage Gain V_o/V_i of the following circuit.** *[BTCL Assistant Manager (Technical) 2021 compact it 764 (ET: BUET)]*
 
-Answer: The question is `incomplete` — the op-amp circuit diagram is not present. The gain of every standard ideal op-amp configuration is derived below, so the right formula can be applied to whichever circuit was printed.
+   ![Operational amplifier circuit: Vin feeds the op-amp input through a 10K series resistor, a 10K resistor runs from that node to ground, a 100K feedback resistor runs from the output back to the same node, the other op-amp terminal is grounded, and the output Vo is taken at the right](images/btcl-2021-op-amp-voltage-gain-circuit.jpg)
 
-   Two golden rules for an ideal op-amp: (1) no current flows into either input (infinite input impedance); (2) with negative feedback, the two inputs sit at the same voltage (a `virtual short`). Every gain formula below follows from these two rules alone.
+   *Vin reaches the op-amp through a 10K resistor, 10K goes to ground from the same node, and 100K feeds the output back to that node.*
 
-   Inverting amplifier
-   ```
-           Rf
-      +---/\/\/\---+
-      |            |
-      |   Rin      |
-      Vi--/\/\/\---+---|-\
-                       |  \
-                       |   >--- Vo
-                       |  /
-                GND ---|+/
-   ```
-   ```
-      The '-' input is a virtual earth, so it sits at 0 V.
-      Current through Rin = Vi/Rin , and it must all flow through Rf.
+Answer: `V_o / V_i = -100K / 10K = -10`. The gain magnitude is `10` and the minus sign means the output is inverted (180 degree phase shift). The 10K resistor to ground carries no current, so it does not affect the gain.
 
-           Vi/Rin = -Vo/Rf
+   Two golden rules for an ideal op-amp
+   ```
+      Rule 1 : no current flows into either input   (input impedance is infinite)
+      Rule 2 : with negative feedback the two inputs sit at the SAME voltage
+               (this is called a VIRTUAL SHORT)
+   ```
+   - Every gain formula below comes from these two rules alone.
 
-      Av = Vo/Vi = -Rf / Rin
-   ```
-   - The minus sign is a `180 degree phase inversion`.
+   Reading the circuit
+   - One op-amp terminal is tied straight to `ground`, so it sits at `0 V`.
+   - By Rule 2 the other terminal must also sit at `0 V`. It is not physically joined to ground, so it is called a `virtual earth`.
+   - `Vi` reaches that node through the `10K` input resistor, and the `100K` resistor feeds the output back to the same node. That is the standard `inverting amplifier`.
 
-   Non-inverting amplifier
+   Step 1 — why the 10K to ground does nothing
    ```
-      Vi ---|+\
-            |  \
-            |   >--- Vo
-            |  /
-         +--|-/
-         |      Rf
-         +----/\/\/\---+--- Vo
-         |             |
-        Rin            |
-         |             |
-        GND ----------+
-   ```
-   ```
-      The '-' input equals Vi (virtual short), and it is the tap of a
-      divider from Vo :
+      That resistor is connected between the virtual earth node and real ground.
 
-           Vi = Vo x Rin/(Rin + Rf)
+           Voltage at the node   = 0 V
+           Voltage at ground     = 0 V
+           Voltage ACROSS it     = 0 V
 
-      Av = Vo/Vi = 1 + Rf / Rin
+           Current through it    = 0 / 10K = 0 A
    ```
-   - Always `positive` and always `at least 1`.
+   - It is a deliberate distractor in the question. Mark it as a zero-current branch and ignore it.
 
-   Other standard configurations, from the same two rules
+   Step 2 — write the node equation
    ```
-      Voltage follower (buffer)   : Rf=0, Rin=inf  ->  Av = 1                (impedance conversion only)
-      Summing amplifier           : Vo = -Rf (V1/R1 + V2/R2 + V3/R3)
-      Difference amplifier        : Vo = (Rf/R1)(V2 - V1)   when R1=R3, R2=Rf
-      Integrator (C in feedback)  : Vo = -(1/(Rin C)) integral of Vi dt
-      Differentiator (C at input) : Vo = -(Rf C) dVi/dt
-      Cascaded stages             : Av(total) = Av1 x Av2 x Av3 ...   (product of individual gains)
+      Current in through the 10K input resistor :
+
+           I_in = (Vi - 0) / 10K = Vi / 10K
+
+      By Rule 1 none of it enters the op-amp, and by Step 1 none of it
+      goes down the 10K to ground, so ALL of it flows through the 100K :
+
+           I_f = (0 - Vo) / 100K = -Vo / 100K
+   ```
+   ```
+      I_in = I_f
+
+           Vi        -Vo
+         -----  =  -------
+          10K       100K
+
+           Vo        100K
+         -----  =  -  ----  =  -10
+           Vi         10K
    ```
 
-   How to identify which formula applies
+   Worked numbers
    ```
-      Input fed to the '-' terminal only     -> INVERTING , -Rf/Rin
-      Input fed to the '+' terminal only     -> NON-INVERTING , 1+Rf/Rin
-      Output tied straight back to '-'       -> FOLLOWER , gain 1
-      Several inputs joined at '-'           -> SUMMING
-      Inputs at BOTH terminals               -> DIFFERENTIAL
-      Capacitor in the feedback path         -> INTEGRATOR
-      Capacitor at the input                 -> DIFFERENTIATOR
-      Several op-amps in a chain             -> MULTIPLY the gains
+      Vi = +0.5 V   ->   Vo = -5.0 V
+      Vi = -0.2 V   ->   Vo = +2.0 V
+      Vi = 1.0 V sine ->  Vo = 10 V sine, upside down
    ```
 
-   - Ideal characteristics to state alongside the answer: infinite open-loop gain, infinite input impedance, zero output impedance, infinite bandwidth and infinite CMRR — real devices approach this closely enough that these formulas stay accurate to a fraction of a per cent.
+   The two formulas you must know
+   ```
+      Inverting amplifier      :  Av = - Rf / Rin        (input goes to the '-' terminal)
+      Non-inverting amplifier  :  Av = 1 + Rf / Rin      (input goes to the '+' terminal)
+   ```
+   ```
+      Inverting                        Non-inverting
+
+              Rf                             Rf
+        +---/\/\/\---+               +---/\/\/\---+
+        |            |               |            |
+        |    Rin     |          +----+            |
+      Vi---/\/\/\---+---|-\         |             |
+                        |  \       Rin            |
+                        |   >--Vo   |     Vi---|+\ |
+                        |  /       GND          |  >--Vo
+                 GND ---|+/                +----|-/
+   ```
+
+   Points to note
+   - As printed, the scanned figure shows the feedback returning to the terminal marked `+`. An ideal op-amp with feedback to the `+` terminal has **positive feedback** and simply latches at one supply rail — it is a comparator, not an amplifier, and no finite `Vo/Vi` exists. For a gain question the intended circuit is the inverting one above, so the expected answer is `-10`.
+   - If instead `Vi` really went to the `+` terminal and the `10K/100K` pair formed the divider on the `-` side, the answer would be the non-inverting gain `1 + 100/10 = 11`. Write down which terminal you assumed — examiners accept a clearly stated assumption.
+   - Ideal characteristics worth stating alongside the answer: infinite open-loop gain, infinite input impedance, zero output impedance, infinite bandwidth and infinite CMRR. Real devices come close enough that these formulas stay accurate to a fraction of a per cent.
 
 2. **একটি Operational Amplifier এর প্রধান বৈশিষ্ট কী কী? AC Power কিভাবে DC পাওয়ারে রূপান্তরিত হয়?** *[BTRC Sub-Assistant Director (Technical) 2021 compact it 809 (ET: IBA)]*
 
