@@ -1,21 +1,22 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 107 questions
+**Table of Contents** — 8 subtopics · 139 questions
 
 MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with answers and explanations. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [OOP Concepts & Principles (29)](#oop-concepts--principles-29)
+- [OOP Concepts & Principles (39)](#oop-concepts--principles-39)
 - [Java Programming (19)](#java-programming-19)
-- [Polymorphism & Overloading (16)](#polymorphism--overloading-16)
-- [Constructors & Destructors (14)](#constructors--destructors-14)
-- [Inheritance (13)](#inheritance-13)
-- [Encapsulation & Access Modifiers (9)](#encapsulation--access-modifiers-9)
-- [Exception Handling (7)](#exception-handling-7)
+- [Polymorphism & Overloading (19)](#polymorphism--overloading-19)
+- [Constructors & Destructors (17)](#constructors--destructors-17)
+- [Inheritance (17)](#inheritance-17)
+- [Encapsulation & Access Modifiers (15)](#encapsulation--access-modifiers-15)
+- [Exception Handling (11)](#exception-handling-11)
+- [Abstract Classes (2)](#abstract-classes-2)
 
 <!-- TOC END -->
 
 ---
 
-## OOP Concepts & Principles (29)
+## OOP Concepts & Principles (39)
 
 1. **When is the memory allocated for an object gets free?** *[nipu bhai mcq 76], [nipu bhai mcq 320]*  
    (a) At termination of program  
@@ -293,6 +294,96 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    answer: c — abstract a;  
    explanation: The abstract keyword in the declaration of data members is not allowed. This is because the abstract keyword features can't be used with the data members of the class. We can have all other syntax given, but not abstract.
 
+30. **What is correct about the static data member of a class?** *[nipu bhai mcq 747]*  
+   (a) A static member function can access only static data members of a class.  
+   (b) A static data member is shared among all the object of the class.  
+   (c) A static data member can be accessed directly from main().  
+   (d) Both A and B.
+
+   answer: d — Both A and B.  
+   explanation: A static data member belongs to the class, not to any object, so a single copy is shared by every object of the class. And a static member function can use only static members, since it has no object (no `this`) to work with — so both statements are correct.
+
+31. **Which of the following is correct about class and structure?** *[nipu bhai mcq 746]*  
+   (a) class can have member functions while structure cannot.  
+   (b) class data members are public by default while that of structure are private.  
+   (c) Pointer to structure or classes cannot be declared.  
+   (d) class data members are private by default while that of structure are public by default.
+
+   answer: d — class data members are private by default while that of structure are public by default.  
+   explanation: The only real difference between a class and a struct in C++ is the default access: members of a class are private by default, while members of a struct are public by default. Both can have member functions and both can be pointed to.
+
+32. **Which of the following concept of oops allows compiler to insert arguments in a function call if it is not specified?** *[nipu bhai mcq 746]*  
+   (a) Call by value  
+   (b) Call by reference  
+   (c) Default arguments  
+   (d) Call by pointer
+
+   answer: c — Default arguments  
+   explanation: Default arguments let you give a parameter a value in the declaration, and the compiler fills that value in whenever the call leaves the argument out — for example `void show(int x = 10);` called as `show()`.
+
+33. **OOPs is invented by ______** *[nipu bhai mcq 744]*  
+   (a) Andrea Ferro  
+   (b) Dennis Ritchie  
+   (c) Adele Goldberg  
+   (d) Alan Kay
+
+   answer: d — Alan Kay  
+   explanation: Alan Kay is credited with the object-oriented idea — he coined the term “object-oriented programming” and led the Smalltalk work at Xerox PARC.
+
+34. **Which of the following is an abstract data type?** *[nipu bhai mcq 744]*  
+   (a) Double  
+   (b) String  
+   (c) Int  
+   (d) Class
+
+   answer: d — Class  
+   explanation: A class is an abstract data type: it bundles data with the operations allowed on that data and hides how the data is stored, so the user works through its interface. int, double and String are built-in (primitive or library) types.
+
+35. **Which of the following term is used for a function defined inside a class?** *[nipu bhai mcq 746]*  
+   (a) Member Variable  
+   (b) Member function  
+   (c) Class function  
+   (d) Classic function
+
+   answer: b — Member function  
+   explanation: A function defined inside a class is called a member function (a method in Java terminology). Data declared inside the class is a member variable.
+
+36. **Which of the following statements is correct?** *[nipu bhai mcq 747]*  
+   (a) Class is an instance of an object.  
+   (b) Object is an instance of a class.  
+   (c) Class is an instance of data type.  
+   (d) None
+
+   answer: b — Object is an instance of a class.  
+   explanation: A class is the blueprint and an object is one instance created from it. So “object is an instance of a class” is the correct statement.
+
+37. **Which of following is shared structure of a set of similar objects** *[nipu bhai mcq 744]*  
+   (a)   
+   (b) A Class  
+   (c) Inheritance  
+   (d) None of Above
+
+   answer: b — A Class  
+   explanation: A class is the shared structure, or blueprint, of a set of similar objects: it defines the data members and the methods that every object of that kind will have. Each object is one instance built from it.
+
+38. **Which of the following is not related to OOPS?** *[nipu bhai mcq 744]*  
+   (a) Class and Object  
+   (b) Constructor and Destructor  
+   (c) Structure and Union  
+   (d) Inheritance and Polymorphism
+
+   answer: c — Structure and Union  
+   explanation: Structure and union come from C and are plain data groupings with no inheritance, no methods and no access control, so they are not OOP concepts. Classes and objects, constructors and destructors, inheritance and polymorphism all are.
+
+39. **Which of the following is not the member of class?** *[nipu bhai mcq 745]*  
+   (a) Static function  
+   (b) Friend function  
+   (c) Const function  
+   (d) Virtual function
+
+   answer: a — Static function  
+   explanation: A friend function is not a member of the class; it is an outside function that the class merely grants access to its private parts. Static, const and virtual functions are all member functions.
+
 ## Java Programming (19)
 
 1. **In java, _______ takes care of managing memory for objects dynamically.** *[nipu bhai mcq 76]*  
@@ -466,7 +557,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    answer: d — long
    explanation: long has the largest integer capacity among listed types.
 
-## Polymorphism & Overloading (16)
+## Polymorphism & Overloading (19)
 
 1. **Use of pointers or reference to an abstract class gives rise to which among the following feature?** *[nipu bhai mcq 76]*  
    (a) Static Polymorphism  
@@ -612,7 +703,34 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    answer: d — Polymorphism  
    explanation: Polymorphism means many forms of one operation.
 
-## Constructors & Destructors (14)
+17. **Which OOP feature allows the same interface/method call to behave differently for different objects?** *[nipu bhai mcq 746]*  
+   (a) Encapsulation  
+   (b) Inheritance  
+   (c) Polymorphism  
+   (d) Constructor
+
+   answer: c — Polymorphism  
+   explanation: One interface ↓ Multiple behaviors ↓ Polymorphism For example, draw() may behave differently for Circle, Rectangle, and Triangle.
+
+18. **Which of the following concepts means waiting until runtime to determine which function to call?** *[nipu bhai mcq 747]*  
+   (a) Data hiding  
+   (b) Dynamic casting  
+   (c) Dynamic binding  
+   (d) Dynamic loading
+
+   answer: c — Dynamic binding  
+   explanation: Dynamic binding (late binding) means the decision about which function body to run is postponed to run time and made from the actual type of the object — in C++ this is what virtual functions give you.
+
+19. **Which of the following is a mechanism of static polymorphism?** *[nipu bhai mcq 747]*  
+   (a) Operator overloading  
+   (b) Function overloading  
+   (c) Templates  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: Static (compile-time) polymorphism is resolved by the compiler, and operator overloading, function overloading and templates are all resolved at compile time, so all of them are mechanisms of static polymorphism. Virtual functions, by contrast, give dynamic polymorphism.
+
+## Constructors & Destructors (17)
 
 1. **If in multiple inheritance, class C inherits class B, and Class B inherits class A. In which sequence are their destructors called if an object of class C was declared?** *[nipu bhai mcq 84]*  
    (a) \~C() then \~B() then \~A()  
@@ -729,7 +847,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    answer: b — Yes
    explanation: An abstract class can have a constructor, which runs when a subclass object is created.
 
-12. **Which among the following is not true for copy constructor?** *[nipu bhai mcq 319]*  
+12. **Which among the following is not true for copy constructor?** *[nipu bhai mcq 319], [nipu bhai mcq 745]*  
    (a) The argument object is passed by reference  
    (b) It can be defined with zero arguments  
    (c) Used when an object is passed by value to a function  
@@ -765,7 +883,34 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    answer: a — Base class constructor  
    explanation: First the base class constructor is invoked. When we create a derived class object, the system tries to invoke its constructor but the class is derived so first the base class must be initialized, hence in turn the base class constructor is invoked before the derived class constructor.
 
-## Inheritance (13)
+15. **Which statement about a constructor is TRUE?** *[nipu bhai mcq 746]*  
+   (a) It is used to initialize an object  
+   (b) It must always return an integer  
+   (c) It is inherited exactly like normal methods  
+   (d) It must be declared static
+
+   answer: a — It is used to initialize an object  
+   explanation: A constructor is invoked when an object is created and is primarily used for object initialization.
+
+16. **Which of the following is not a type of constructor?** *[nipu bhai mcq 746]*  
+   (a) Copy constructor  
+   (b) Friend constructor  
+   (c) Default constructor  
+   (d) Parameterized constructor
+
+   answer: b — Friend constructor  
+   explanation: There is no such thing as a friend constructor. The real kinds are the default (no-argument) constructor, the parameterized constructor and the copy constructor.
+
+17. **Which statement is TRUE about a destructor in C++?** *[nipu bhai mcq 748]*  
+   (a) It initializes an object  
+   (b) It is called when an object is destroyed  
+   (c) It must return int  
+   (d) It can have multiple parameters
+
+   answer: b — It is called when an object is destroyed  
+   explanation: A destructor is used for cleanup when an object is destroyed.
+
+## Inheritance (17)
 
 1. **In OOP, the mechanism of deriving a new class from an existing one is called:** *[nipu bhai mcq 84]*  
    (a) Polymorphism  
@@ -857,7 +1002,7 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    answer: c — implements
    explanation: The implements keyword is used to implement an interface.
 
-11. **Which Feature of OOP illustrated the code reusability?** *[nipu bhai mcq 319]*  
+11. **Which Feature of OOP illustrated the code reusability?** *[nipu bhai mcq 319], [nipu bhai mcq 745]*  
    (a) Polymorphism  
    (b) Abstraction  
    (c) Encapsulation  
@@ -884,7 +1029,48 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    answer: a — Private  
    explanation: It is a rule, that when a derived class inherits the base class in private access mode, all the members of base class gets derived as private members of the derived class.
 
-## Encapsulation & Access Modifiers (9)
+14. **Which of the following statements is correct?** *[nipu bhai mcq 746]*  
+   (a) Base class pointer cannot point to derived class.  
+   (b) Derived class pointer cannot point to base class.  
+   (c) Pointers to derived classes cannot be created.  
+   (d) Pointer to base class cannot be created.
+
+   answer: b — Derived class pointer cannot point to base class.  
+   explanation: A base class pointer may legally point to a derived class object, since every derived object “is a” base object. The reverse is not allowed: a derived class pointer cannot point to a base class object, because the base object lacks the derived part.
+
+15. **Which language doesn't support single level inheritance?** *[nipu bhai mcq 745]*  
+   (a) C language  
+   (b) Java  
+   (c) Kotlin  
+   (d) C++
+
+   answer: a — C language  
+   explanation: C is not an object-oriented language — it has no classes, so it supports no form of inheritance at all. Java, Kotlin and C++ all support single level inheritance.
+
+16. **Which of the following is not a type of inheritance?** *[nipu bhai mcq 747]*  
+   (a) Multiple  
+   (b) Multilevel  
+   (c) Distributive  
+   (d) Hierarchical
+
+   answer: c — Distributive  
+   explanation: The recognised kinds of inheritance are single, multiple, multilevel, hierarchical and hybrid. “Distributive” inheritance does not exist.
+
+17. **Which inheritance type is used in the class given below?** *[nipu bhai mcq 747]*  
+   ```cpp
+   class A : public X, public Y
+   {}
+   ```
+
+   (a) Multilevel inheritance  
+   (b) Multiple inheritance  
+   (c) Hybrid inheritance  
+   (d) Hierarchical Inheritance
+
+   answer: b — Multiple inheritance  
+   explanation: The class in the listing derives from more than one base class at the same time, which is multiple inheritance. Multilevel would be a chain (A → B → C), and hierarchical would be several classes deriving from one base.
+
+## Encapsulation & Access Modifiers (15)
 
 1. **Data hiding in OOP is achieved using:** *[nipu bhai mcq 83]*  
    (a) Inheritance  
@@ -967,7 +1153,71 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
    answer: b — Encapsulation  
    explanation: Encapsulation wraps data and the methods that work on it into a class.
 
-## Exception Handling (7)
+10. **In oops public, private & protected are** *[nipu bhai mcq 744]*  
+   (a) Classes  
+   (b) Access Modifiers  
+   (c) Interfaces  
+   (d) Method signature
+
+   answer: b — Access Modifiers  
+   explanation: public, private and protected are access modifiers (access specifiers). They control from where a member can be used: everywhere, only inside its own class, or inside the class and its subclasses.
+
+11. **Which statement is TRUE regarding protected members?** *[nipu bhai mcq 745]*  
+   (a) They can be accessed from anywhere  
+   (b) They can be accessed directly by derived classes  
+   (c) They can only be accessed inside the same class  
+   (d) They cannot be inherited
+
+   answer: b — They can be accessed directly by derived classes  
+   explanation: private → class itself/friends protected → class + derived classes/friends public → accessible according to language/object interface rules
+
+12. **A private member of a class is visible to** *[nipu bhai mcq 744]*  
+   (a) every where  
+   (b) in sub class  
+   (c) members to same package  
+   (d) only members of same class
+
+   answer: d — only members of same class  
+   explanation: A private member is visible only inside the class in which it is declared — not to subclasses, not to other classes in the same package, and not from outside. Access from elsewhere has to go through public methods.
+
+13. **Consider:** *[nipu bhai mcq 744], [nipu bhai mcq 745], [nipu bhai mcq 747]*  
+   ```cpp
+   class A {
+   private:
+   int x;
+   };
+   ```
+   Who can directly access x?
+
+   (a) Any class  
+   (b) Derived classes  
+   (c) Any object of class A  
+   (d) Member functions/friends with permitted access of class A
+
+   answer: d — Member functions/friends with permitted access of class A  
+   explanation: A private member is accessible directly from within its class (and permitted friends). It is not directly accessible from derived classes or outside code.
+
+14. **Suppose B is derived from A. A has a private member x.** *[nipu bhai mcq 747]*  
+   Can B directly access x? [nipu bhai mcq 747]
+
+   (a) Yes, always  
+   (b) No  
+   (c) Yes, if B is in the same package  
+   (d) Yes, if x is static
+
+   answer: b — No  
+   explanation: Private members are not directly accessible by derived classes. This is a common exam trap: private → NOT directly accessible in child protected → directly accessible in child public → accessible according to visibility rules
+
+15. **Which statement best distinguishes abstraction from encapsulation?** *[nipu bhai mcq 747]*  
+   (a) Abstraction hides implementation details; encapsulation controls access to data  
+   (b) Abstraction means inheritance; encapsulation means polymorphism  
+   (c) Both are exactly the same  
+   (d) Encapsulation hides only methods
+
+   answer: a — Abstraction hides implementation details; encapsulation controls access to data  
+   explanation: Abstraction → WHAT to expose Encapsulation → HOW to protect/bundle data Example: You use an ATM without knowing its internal implementation (abstraction), while your account data is protected inside the system (encapsulation).
+
+## Exception Handling (11)
 
 1. **The catching of base class exception _______ in java.** *[nipu bhai mcq 84]*  
    (a) After derived class is not allowed by compiler  
@@ -1031,3 +1281,59 @@ MCQ **practice questions** for **Object-Oriented Programming (OOP)** — with an
 
    answer: c — thrown  
    explanation: Exceptional handling is managed via 5 keywords – try, catch, throws, throw and finally.
+
+8. **Which of the following is a universal class for exception handling?** *[nipu bhai mcq 745]*  
+   (a) Object  
+   (b) Errors  
+   (c) Exceptions  
+   (d) Maths
+
+   answer: c — Exceptions  
+   explanation: The Exception class is the universal base class used for exception handling — every exception you normally catch is an Exception or one of its subclasses, so `catch(Exception e)` catches them all.
+
+9. **Which among the following handles the undefined class exception in the program?** *[nipu bhai mcq 745]*  
+   (a) ClassNotFound  
+   (b) NoClassException  
+   (c) ClassFoundException  
+   (d) ClassNotFoundException handles the undefined class exception in program
+
+   answer: c — ClassFoundException  
+   explanation: The exception raised when a class cannot be found at runtime is ClassNotFoundException. NOTE: the book keys “ClassFoundException”, which is not a real class — the correct answer is the ClassNotFoundException option.
+
+10. **How many catch blocks can you use with a single Try block?** *[nipu bhai mcq 746]*  
+   (a) Only 2  
+   (b) Only 1  
+   (c) Maximum 256  
+   (d) As many as required
+
+   answer: d — As many as required  
+   explanation: A single try block may be followed by as many catch blocks as you need, one per exception type, and the first matching one runs. There is no fixed limit.
+
+11. **When does the Array Index Out Of Bounds Exception occur?** *[nipu bhai mcq 728]*  
+   (a) Compile-time  
+   (b) Run-time  
+   (c) Not an error  
+   (d) Not an exception at all
+
+   answer: b — Run-time  
+   explanation: array index out of bounds exception is a run-time exception and the compilation is error-free.
+
+## Abstract Classes (2)
+
+1. **We cannot create instance of** *[nipu bhai mcq 744]*  
+   (a) Anonymous class  
+   (b) Nested class  
+   (c) Parent class  
+   (d) Abstract class
+
+   answer: d — Abstract class  
+   explanation: You cannot create an object of an abstract class, because it is incomplete — it may contain methods with no body. You must first derive a concrete subclass that supplies the missing implementations.
+
+2. **Which of following does not have a body** *[nipu bhai mcq 744]*  
+   (a) An Interface  
+   (b) A Class  
+   (c) An Abstract Method  
+   (d) none of above
+
+   answer: c — An Abstract Method  
+   explanation: An abstract method is declared with a signature but no body — the body must be supplied by a subclass that overrides it. A class always has a body, and an interface is a container rather than a single method.

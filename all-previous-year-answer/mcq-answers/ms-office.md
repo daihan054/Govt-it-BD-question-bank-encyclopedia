@@ -1,21 +1,30 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 23 questions
+**Table of Contents** — 5 subtopics · 25 questions
 
-- [MS Excel (10)](#ms-excel-10)
+- [MS Excel (11)](#ms-excel-11)
 - [MS Word (5)](#ms-word-5)
 - [MS Office & Shortcuts (4)](#ms-office--shortcuts-4)
   - [General Computer & OS Knowledge (2)](#general-computer--os-knowledge-2)
   - [English Language & Literature (2)](#english-language--literature-2)
 - [MS PowerPoint (3)](#ms-powerpoint-3)
-- [MS Access (1)](#ms-access-1)
+- [MS Access (2)](#ms-access-2)
 
 <!-- TOC END -->
 
 ---
 
-## MS Excel (10)
+## MS Excel (11)
 
-1. **Which is the correct Addition formula in MS Excel?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
+1. **In Microsoft Excel, every formula must begin with which of the following symbols?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+   (a) #  
+   (b) @  
+   (c) +  
+   (d) =
+
+   answer: d — =  
+   explanation: In Microsoft Excel, a formula normally begins with an equal sign (=). It tells Excel that the content entered in the cell is a formula or calculation rather than ordinary text. Example: =A1+B1 → adds the values in cells A1 and B1. (a) #— Used in Excel for certain error values, such as #VALUE! or #DIV/0!. (b) @—Used for certain Excel features, including implicit intersection and structured references. (c) +— Can historically be used to start a calculation in Excel, but the standard and expected symbol for beginning a formula is =.
+
+2. **Which is the correct Addition formula in MS Excel?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) sum(C9:C12)  
    (b) = sum(C9:C12)  
    (c) sum=(C9:C12)  
@@ -23,15 +32,6 @@
 
    answer: b — = sum(C9:C12)  
    explanation: Every Excel formula must begin with =, and SUM(range) adds the cells in that range.
-
-2. **In a spreadsheet, ________ can help you make sense of a worksheet contents.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)]*  
-   A) value  
-   B) Labels  
-   C) formula  
-   D) macros
-
-   answer: B — Labels  
-   explanation: Labels are the text headings that name rows and columns, so the numbers below them make sense.
 
 3. **Multiple calculation can be made in a single formula using.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*  
    a) Standard Formula  
@@ -51,7 +51,16 @@
    answer: c — Formula bar  
    explanation: The formula bar sits above the grid and is where the contents of the active cell are typed and edited.
 
-5. **পরিসংখ্যানের বিভিন্ন পরিমাপ নির্ণয়ের জন্য নিচের কোনটি ব্যবহৃত হয়?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 198 (ET: IBA)]*  
+5. **In a spreadsheet, ________ can help you make sense of a worksheet contents.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
+   A) value  
+   B) Labels  
+   C) formula  
+   D) macros
+
+   answer: B — Labels  
+   explanation: Labels are the text headings that name rows and columns, so the numbers below them make sense.
+
+6. **পরিসংখ্যানের বিভিন্ন পরিমাপ নির্ণয়ের জন্য নিচের কোনটি ব্যবহৃত হয়?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 198 (ET: IBA)]*  
    A. MS Word  
    B. MS Access  
    C. MS Excel  
@@ -60,7 +69,7 @@
    answer: C — MS Excel  
    explanation: Excel has built-in statistical functions such as AVERAGE, MEDIAN, STDEV and VAR.
 
-6. **কপি ফরমেট করার শর্টকাট কোনটি?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
+7. **কপি ফরমেট করার শর্টকাট কোনটি?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
    A. Clt+C  
    B. Shift+C  
    C. Clt+Shift+C  
@@ -69,7 +78,7 @@
    answer: C — Clt+Shift+C  
    explanation: Ctrl+Shift+C copies formatting only, and Ctrl+Shift+V pastes it onto the target.
 
-7. **Which of the following is spreadsheet software?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*  
+8. **Which of the following is spreadsheet software?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*  
    A) Adobe Acrobat  
    B) MS Excel  
    C) Fax Pro  
@@ -78,7 +87,7 @@
    answer: B — MS Excel  
    explanation: Excel is the spreadsheet program of the Microsoft Office suite.
 
-8. **What is entered by the function = today()?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
+9. **What is entered by the function = today()?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
    a. The date value for the day according to system clock  
    b. The time value according to system clock  
    c. Today's date as text format  
@@ -87,7 +96,7 @@
    answer: a — The date value for the day according to system clock  
    explanation: TODAY() returns the current date as a serial date value taken from the system clock, and it updates itself.
 
-9. **What happens when you press Ctrl+X after selecting some cells in Excel?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
+10. **What happens when you press Ctrl+X after selecting some cells in Excel?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
    a. The cell content of selected cells disappears from cell and stored in clipboard  
    b. The cells selected are marked for cutting  
    c. The selected cells are deleted and shifted left  
@@ -96,7 +105,7 @@
    answer: b — The cells selected are marked for cutting  
    explanation: Ctrl+X puts a marching-ants border round the range and marks it for moving; the contents only disappear once you paste.
 
-10. **What program do you use to create a spreadsheet?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
+11. **What program do you use to create a spreadsheet?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
    a. Word  
    b. Excel  
    c. Access  
@@ -125,7 +134,7 @@
    answer: C — All Pages  
    explanation: A footer is a section-level element, so by default it repeats on every page.
 
-3. **The feature in MS word automatically connects correct spelling, typing, capitalization on grammar errors ---** *[BREB Assistant General Manager (IT) 2016 compact it 256 (ET: N/A)]*  
+3. **The feature in MS word automatically connects correct spelling, typing, capitalization on grammar errors ---** *[BREB Assistant General Manager (IT) 2016 compact it 256 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1041]*  
    A) Auto fix  
    B) Auto spell  
    C) Auto mark  
@@ -219,9 +228,18 @@
    answer: b — Dragging  
    explanation: Holding the left mouse button while moving the pointer is called dragging.
 
-## MS Access (1)
+## MS Access (2)
 
-1. **Which of the following is not a type of Microsoft Access Database object?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
+1. **What kind of data is a name?** *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1039]*  
+   (a) Logical  
+   (b) Number  
+   (c) Text  
+   (d) Currency
+
+   answer: c — Text  
+   explanation: The book marks (a), but a person's name (for example "Rahim") is made of letters, so it is stored as **Text** data. Logical data holds only Yes/No (True/False) values, Number holds numeric values for calculations, and Currency holds money amounts.
+
+2. **Which of the following is not a type of Microsoft Access Database object?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
    a. Table  
    b. Form  
    c. Worksheets  

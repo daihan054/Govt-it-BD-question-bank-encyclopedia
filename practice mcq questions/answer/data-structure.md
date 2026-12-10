@@ -1,22 +1,21 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 283 questions
+**Table of Contents** — 7 subtopics · 315 questions
 
 MCQ **practice questions** for **Data Structure** — with answers and explanations. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Tree & Binary Search Tree (92)](#tree--binary-search-tree-92)
-- [Stack & Queue (64)](#stack--queue-64)
-- [Graphs & Graph Theory (32)](#graphs--graph-theory-32)
-- [Data Structure Basics (28)](#data-structure-basics-28)
-- [Hashing & Hash Tables (28)](#hashing--hash-tables-28)
-- [Linked List (22)](#linked-list-22)
+- [Tree & Binary Search Tree (96)](#tree--binary-search-tree-96)
+- [Stack & Queue (76)](#stack--queue-76)
+- [Graphs & Graph Theory (37)](#graphs--graph-theory-37)
+- [Data Structure Basics (35)](#data-structure-basics-35)
+- [Hashing & Hash Tables (29)](#hashing--hash-tables-29)
+- [Linked List (25)](#linked-list-25)
 - [Priority Queue & Heap (17)](#priority-queue--heap-17)
 
 <!-- TOC END -->
 
 ---
 
-## Tree & Binary Search Tree (92)
-
+## Tree & Binary Search Tree (96)
 
 1. **Which of the following is not an advantage of trees?** *[nipu bhai mcq 111]*  
    (a) Hierarchical structure  
@@ -168,7 +167,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    answer: b — A balanced binary search tree can be used but not a heap
    explanation: Checking whether the element is already present needs a search, which takes O(log n) in a balanced BST but O(n) in a heap.
 
-17. **The following numbers are inserted into an empty binary search tree in the given order: 10, 1, 3, 5, 15, 12, 16. What is the height of the binary search tree (the height is the maximum distance of a leaf node from the root)?** *[nipu bhai mcq 119], [nipu bhai mcq clouditorg exam]*  
+17. **The following numbers are inserted into an empty binary search tree in the given order: 10, 1, 3, 5, 15, 12, 16. What is the height of the binary search tree (the height is the maximum distance of a leaf node from the root)?** *[nipu bhai mcq 119], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 732]*  
    (a) 2  
    (b) 3  
    (c) 4  
@@ -852,8 +851,50 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    answer: b — 1, 5, 3, 8, 9, 7  
    explanation: Root 7; left subtree {3,1,5}; right subtree {9,8}. Postorder: 1 5 3, then 8 9, then 7.
 
-## Stack & Queue (64)
+93. **In a binary tree with n nodes, every node has an odd number of descendants. Every node is considered to be its own descendant. What is the number of nodes in the tree that have exactly one child?** *[nipu bhai mcq 658]*  
+   (a) 0  
+   (b) 1  
+   (c) (n – 1)/2  
+   (d) n – 1
 
+   answer: a — 0  
+   explanation: Suppose some node had exactly one child. Its descendant count would be 1 (itself) plus the descendant count of that one child, and the child's count is odd, so the node's count would be even — which breaks the given condition that every node has an odd number of descendants. Hence no such node can exist and the answer is 0.
+
+94. **To represent hierarchical relationships between elements, which data structure is suitable?** *[nipu bhai mcq 731]*  
+   (a) Graph  
+   (b) Tree  
+   (c) Dequeue  
+   (d) Priority
+
+   answer: b — Tree  
+   explanation: A tree stores data as a root with branches of children, which is exactly the shape of a hierarchy — like a company's organisation chart or a file system's folders. A graph is more general and has no single root, while a queue and a priority queue are linear.
+
+95. **Tree is more suitable for represent hierarchical relationships. Its store data hierarchically in memory.** *[nipu bhai mcq 731]*  
+   Evaluate the following and choose the correct answer.
+   a/b+c\*d where a=4, b=2, c=2, d=1. [nipu bhai mcq 731]
+
+   (a) 1  
+   (b) 4  
+   (c) 5  
+   (d) 2
+
+   answer: b — 4  
+   explanation: \\* and / have higher priority. Hence, they are evaluated first. Then, + is evaluated. Hence, 2+2=4.
+
+96. **A binary search tree (BST) is constructed by inserting the following sequence of keys one by one into an initially empty BST:** *[nipu bhai mcq 762]*  
+   15, 10, 20, 8, 12, 18, 25
+   **What is the post-order traversal sequence of the resulting binary search tree?**
+   **Options:** [nipu bhai mcq 762]
+
+   (a) 8, 12, 10, 18, 25, 20, 15  
+   (b) 8, 10, 12, 15, 18, 20, 25  
+   (c) 15, 10, 8, 12, 20, 18, 25  
+   (d) 8, 12, 18, 25, 10, 20, 15
+
+   answer: a — 8, 12, 10, 18, 25, 20, 15  
+   explanation: i. Tree Construction: Insert 15 (Root) Insert 10 (Left child of 15), 20 (Right child of 15) Insert 8 (Left child of 10), 12 (Right child of 10) Insert 18 (Left child of 20), 25 (Right child of 20) ii. Structure: Root: 15 Left subtree root: 10 (Children: Left 8 , Right 12 ) Right subtree root: 20 (Children: Left 18 , Right 25 ) iii. Post-order Traversal (Left, Right, Root): Left Subtree of 15 → Left (8), Right (12), Root (10) → [8, 12, 10] Right Subtree of 15 →Left (18), Right (25), Root (20) → [18, 25, 20] Root → [15] Combined Post-order: 8, 12, 10, 18, 25, 20, 15
+
+## Stack & Queue (76)
 
 1. **Consider the implementation of the stack using partially filled array. What goes wrong, if we try to store the top of the stack at location [0] and the bottom of the stack at the last position of the array:** *[nipu bhai mcq 106]*  
    (a) Both push and pop would require non-linear time  
@@ -1443,8 +1484,115 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    answer: c — 4  
    explanation: Count = (rear - front + size) mod size + 1 = (1 - 4 + 6) mod 6 + 1 = 4.
 
-## Graphs & Graph Theory (32)
+65. **How many stacks are required for evaluation of prefix expression?** *[nipu bhai mcq 732]*  
+   (a) one  
+   (b) two  
+   (c) three  
+   (d) four
 
+   answer: b — two  
+   explanation: 2 stacks are required for evaluation of prefix expression, one for integers and one for characters.
+
+66. **While evaluating a prefix expression, the string is read from?** *[nipu bhai mcq 732]*  
+   (a) left to right  
+   (b) right to left  
+   (c) center to right  
+   (d) center to left to right
+
+   answer: b — right to left  
+   explanation: The string is read from right to left because a prefix string has operands to its right side.
+
+67. **Which of the following data structures is linear type?** *[nipu bhai mcq 728]*  
+   (a) Stack  
+   (b) Graph  
+   (c) Trees  
+   (d) Binary tree
+
+   answer: a — Stack  
+   explanation: Examples of linear data structures are List, Queue, Stack, Array etc. Examples of non linear data structure are Graph, Map, Tree.
+
+68. **Process of inserting an element in stack is called ______** *[nipu bhai mcq 728]*  
+   (a) Create  
+   (b) Push  
+   (c) Evaluation  
+   (d) Pop
+
+   answer: b — Push  
+   explanation: Push operation allows users to insert elements in stack. If stack is filled completely and trying to perform push operation stack – overflow can happen.
+
+69. **In a stack, if a user tries to remove an element from empty stack it is called ______** *[nipu bhai mcq 728]*  
+   (a) Underflow  
+   (b) Empty collection  
+   (c) Overflow  
+   (d) Garbage Collection
+
+   answer: a — Underflow  
+   explanation: Underflow occurs when the user performs a pop operation on an empty stack. Overflow occurs when the stack is full and the user performs a push operation. Garbage Collection is used to recover the memory occupied by objects that are no longer used.
+
+70. **What is the value of the postfix expression 6 3 2 4 + – \\*:** *[nipu bhai mcq 729]*  
+   (a) 1  
+   (b) 40  
+   (c) 74  
+   (d) -18
+
+   answer: d — -18  
+   explanation: Postfix Expression is (6+(3-(2\\*4))) which results -18 as output.
+
+71. **Stack A has the entries a, b, c (with a on top). Stack B is empty. An entry popped out of stack A can be printed immediately or pushed to stack B. An entry popped out of the stack B can be only be printed. In this arrangement, which of the following permutations of a, b, c are not possible?** *[nipu bhai mcq 729]*  
+   (a) b a c  
+   (b) b c a  
+   (c) c a b  
+   (d) a b c
+
+   answer: c — c a b  
+   explanation: \*\*Solution:\*\* Pop a from stack A Push a to stack B Pop b from stack A Push b to stack B Print c from stack A Now, printing a will not be possible. 143. Consider the following sequence of operations on an empty stack. Push(54); push(52); pop(); push(55); push(62); s=pop(); Consider the following sequence of operations on an empty queue. enqueue(21);enqueue(24);dequeue();enqueue(28);enqueue(32);q=dequeue(); The value of s+q is ______. [nipu bhai mcq 729] a) 86 b) 68 c) 24 d) 94 Ans: a Stack Push(54) → [54] Push(52) → [54, 52] Pop() → removes 52 Push(55) → [54, 55] Push(62) → [54, 55, 62] s = Pop() → s = 62 Queue Enqueue(21) → [21] Enqueue(24) → [21, 24] Dequeue() → removes 21 Enqueue(28) → [24, 28] Enqueue(32) → [24, 28, 32] q = Dequeue() → q = 24 Therefore, s + q = 62 + 24 = 86 144. Consider the following operation performed on a stack of size 5. Push(1); Pop(); Push(2); Push(3); Pop(); Push(4); Pop(); Pop(); Push(5); After the completion of all operation, the number of elements present in stack are [nipu bhai mcq 730] a) 1 b) 2 c) 3 d) 4 Ans: a
+
+72. **A linear list of elements in which deletion can be done from one end (front) and insertion can take place only at the other end (rear) is known as a ?** *[nipu bhai mcq 730]*  
+   (a) Queue  
+   (b) Stack  
+   (c) Tree  
+   (d) Linked list
+
+   answer: a — Queue  
+   explanation: Linear list of elements in which deletion is done at front side and insertion at rear side is called Queue. In stack we will delete the last entered element first.
+
+73. **Circular Queue is also known as ______** *[nipu bhai mcq 731]*  
+   (a) Ring Buffer  
+   (b) Square Buffer  
+   (c) Rectangle Buffer  
+   (d) Curve Buffer
+
+   answer: a — Ring Buffer  
+   explanation: The another name of the circular queue is Ring buffer.
+
+74. **If the elements “A”, “B”, “C” and “D” are placed in a queue and are deleted one at a time, in what order will they be removed?** *[nipu bhai mcq 731]*  
+   (a) ABCD  
+   (b) DCBA  
+   (c) DCAB  
+   (d) ABDC
+
+   answer: a — ABCD  
+   explanation: Queue follows FIFO approach. i.e. First in First Out Approach. So, the order of removal elements are ABCD.
+
+75. **The infix expression A + (B - C)\\* D is correctly represented in prefix notation as** *[nipu bhai mcq 732]*  
+   (a) A + B − C \\* D  
+   (b) + A \\* − B C D  
+   (c) A B C − D \\* +  
+   (d) A + B C − D \\*
+
+   answer: b — + A \\* − B C D  
+   explanation: Given Expression = A + (B - C)\\* D \*\*Prefix Notation:\*\* A + (- B C) \\* D A + (\\* - B C D) + A \\* - B C D Option(B) is correct.
+
+76. **Which of the following statements is true ?** *[nipu bhai mcq 751]*  
+   (a) ROM is a Read / Write memory  
+   (b) PC points to the last instruction that was executed  
+   (c) Stack works on the principle of LIFO  
+   (d) All of above
+
+   answer: c — Stack works on the principle of LIFO  
+   explanation: A stack is last-in-first-out: the item pushed most recently is the first one popped. The other two statements are wrong — ROM is read-only, and the program counter points to the next instruction, not the last one executed.
+
+## Graphs & Graph Theory (37)
 
 1. **What is the maximum number of edges in a simple graph with 5 vertices?** *[nipu bhai mcq 121], [nipu bhai mcq clouditorg exam]*  
    (a) 5  
@@ -1583,7 +1731,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    answer: d — nd/2
    explanation: n vertices each of degree d give total degree nd, and each edge counts twice, so nd/2 edges.
 
-16. **The maximum number of edges in n-nodes undirected graph without self loops is** *[nipu bhai mcq 169]*  
+16. **The maximum number of edges in n-nodes undirected graph without self loops is** *[nipu bhai mcq 169], [nipu bhai mcq 658]*  
    (a) n$^2$  
    (b) $\frac{n(n-1)}{2}$  
    (c) n – 1  
@@ -1736,8 +1884,57 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    answer: a — Queue  
    explanation: BFS visits vertices level by level using a queue.
 
-## Data Structure Basics (28)
+33. **A non-planar graph with minimum number of vertices has** *[nipu bhai mcq 658]*  
+   (a) 9 edges, 6 vertices  
+   (b) 6 edges, 4 vertices  
+   (c) 10 edges, 5 vertices  
+   (d) 9 edges, 5 vertices
 
+   answer: c — 10 edges, 5 vertices  
+   explanation: The smallest non-planar graph is K5, the complete graph on 5 vertices, which has 5 × 4 / 2 = 10 edges. By Kuratowski's theorem every non-planar graph contains a K5 or a K3,3; K3,3 needs 6 vertices, so K5 with its 5 vertices and 10 edges is the minimum.
+
+34. **The degree sequence of a simple graph is the sequence of the degrees of the nodes in the graph in decreasing order. Which of the following sequences can not be the degree sequence of any graph?** *[nipu bhai mcq 658]*  
+   I. 7.6.5.4.4.3.2.1
+   II. 6.6.6.6.3.3.2.2
+   III. 7, 6, 6, 4, 4, 3, 2, 2
+   IV 8.7.7.6, 4.2.1.1
+
+   (a) I and II  
+   (b) III and IV  
+   (c) IV only  
+   (d) II and IV
+
+   answer: d — II and IV  
+   explanation: Sequence IV (8, 7, 7, 6, 4, 2, 1, 1) is impossible because it lists 8 vertices while claiming a vertex of degree 8 — in a simple graph on 8 vertices no degree can exceed 7. Sequence II (6, 6, 6, 6, 3, 3, 2, 2) also fails: each of the four degree-6 vertices can use at most 3 edges inside that group of four, so each still needs 3 edges going to the other four vertices, demanding 12 edge-ends there, while those four vertices offer only 3 + 3 + 2 + 2 = 10. Sequences I and III are both realisable, so the answer is II and IV.
+
+35. **In the ....... traversal we process all of a vertex’s descendants before we move to an adjacent vertex.** *[nipu bhai mcq 732]*  
+   (a) Depth Limited  
+   (b) With First  
+   (c) Breadth First  
+   (d) Depth First
+
+   answer: d — Depth First  
+   explanation: Depth-first search is an algorithm for traversing or searching tree or graph data structures. The algorithm starts at the root node and explores as far as possible along each branch before backtracking.
+
+36. **The data structure required for Breadth First Traversal on a graph is?** *[nipu bhai mcq 730]*  
+   (a) Stack  
+   (b) Array  
+   (c) Queue  
+   (d) Tree
+
+   answer: c — Queue  
+   explanation: In Breadth First Search Traversal, BFS, starting vertex is first taken and adjacent vertices which are unvisited are also taken. Again, the first vertex which was added as an unvisited adjacent vertex list will be considered to add further unvisited vertices of the graph. To get first unvisited vertex we need to follows First In First Out principle. Queue uses FIFO principle. 147. \*\*Consider the following statements:\*\* i. First-in-first out types of computations are efficiently supported by STACKS. ii. Implementing LISTS on linked lists is more efficient than implementing LISTS on an array for almost all the basic LIST operations. iii. Implementing QUEUES on a circular array is more efficient than implementing QUEUES on a linear array with two indices. iv. Last-in-first-out type of computations are efficiently supported by QUEUES. Which of the following is correct? [nipu bhai mcq 730] a) (ii) is true b) (i) and (ii) are true c) (iii) is true d) (ii) and (iv) are true Ans: c \*\*The correct statement is: iii.\*\* Implementing QUEUES on a circular array is more efficient than implementing QUEUES on a linear array with two indices. i. STACKS are used to implement Last-in-First-Out (LIFO) operations, not First-in-First-out (FIFO) operations. Therefore, statement i is incorrect. ii. Implementing LISTS on a linked list is more efficient for some operations, such as adding or removing elements in the middle of the list, but it is less efficient for other operations, such as accessing elements by index. Therefore, the statement is incorrect. iii. Implementing QUEUES on a circular array is more efficient than implementing QUEUES on a linear array with two indices. This is because with a circular array, the front and rear indices wrap around when they reach the end of the array, making it more efficient to enqueue and dequeue elements. Therefore, the statement is correct. iv. QUEUES are used to implement First-in-First-out (FIFO) operations, not Last-in-First-out (LIFO) operations. Therefore, statement iv is incorrect. Hence Option (C) is the correct answer.
+
+37. **Which one of the following is TRUE for any smole connected undirected graph with more mar 2 vertices** *[nipu bhai mcq 658]*  
+   (a) No two vertices have the same degree  
+   (b) At least two vertices have the same degree  
+   (c) At least three vertices have the same degree  
+   (d) All vertices have the same degree
+
+   answer: b — At least two vertices have the same degree  
+   explanation: In a connected simple graph on n > 2 vertices every degree lies between 1 and n − 1 (no vertex can be isolated, since the graph is connected). That gives n vertices but only n − 1 possible degree values, so by the pigeonhole principle at least two vertices must share the same degree.
+
+## Data Structure Basics (35)
 
 1. **An array of similar data types which themselves are a collection of dissimilar data type are ----** *[nipu bhai mcq 125]*  
    (a) Stack  
@@ -2017,8 +2214,70 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    answer: c — Spatial locality
    explanation: Array elements are contiguous in memory, which matches spatial locality.
 
-## Hashing & Hash Tables (28)
+29. **What is an array?** *[nipu bhai mcq 720]*  
+   (a) An array is a collection of variables that are of the dissimilar data type.  
+   (b) An array is a collection of variables that are of the same data type.  
+   (c) An array is not a collection of variables that are of the same data type.  
+   (d) None of the above.
 
+   answer: b — An array is a collection of variables that are of the same data type.  
+   explanation: An array is a group of variables of the same data type stored one after another under a single name, each reached by its index. Mixing different types in one array is not allowed — for that you use a structure.
+
+30. **An array elements are always stored in ________ memory locations.** *[nipu bhai mcq 720]*  
+   (a) Sequential  
+   (b) Random  
+   (c) Sequential and Random  
+   (d) None of the above
+
+   answer: a — Sequential  
+   explanation: The elements of an array are always placed in consecutive (sequential) memory locations. That is exactly why the address of any element can be worked out from the base address and the index, which makes indexing so fast.
+
+31. **Which of the following best distinguishes a subarray from a subsequence of a 1-D array?** *[nipu bhai mcq 722]*  
+   (a) Subarrays preserve the original order, subsequences need not.  
+   (b) Subarrays are contiguous slices, subsequences can skip elements.  
+   (c) All subarrays are subsequences, but not all subsequences are subarrays.  
+   (d) Both b and c.
+
+   answer: d — Both b and c.  
+   explanation: A subarray is always contiguous — it includes elements in a continuous block. A subsequence allows skipping elements but still preserves order. Every subarray is also a subsequence, but not every subsequence is a subarray.
+
+32. **Which of the following data structure can’t store the nonhomogeneous data elements?** *[nipu bhai mcq 728]*  
+   (a) Arrays  
+   (b) Stacks  
+   (c) Records  
+   (d) None of the above
+
+   answer: a — Arrays  
+   explanation: An array stores elements of one single data type, so it cannot hold non-homogeneous (mixed-type) data. A record (structure) is built exactly for mixed types, and a stack can be implemented over any element type.
+
+33. **Elements in an array are accessed ______** *[nipu bhai mcq 728]*  
+   (a) randomly  
+   (b) sequentially  
+   (c) exponentially  
+   (d) logarithmically
+
+   answer: a — randomly  
+   explanation: Elements in an array are accessed randomly. In Linked lists, elements are accessed sequentially.
+
+34. **Which in-place procedure deletes the element at index k from a 1D array of length n (shifting remaining)?** *[nipu bhai mcq 722]*  
+   (a) Swap A[k] with A[n−1], then reduce length by 1  
+   (b) For i from k to n−2, set A[i] = A[i+1]  
+   (c) Mark A[k] as null  
+   (d) Reverse subarray [k..n−1]
+
+   answer: b — For i from k to n−2, set A[i] = A[i+1]  
+   explanation: Shifts all elements after index k one position left to fill the gap, effectively deleting the element at k in-place.
+
+35. **What are the advantages of arrays?** *[nipu bhai mcq 728]*  
+   (a) Objects of mixed data types can be stored  
+   (b) Elements in an array cannot be sorted  
+   (c) Index of first element of an array is 1  
+   (d) Easier to store elements of same data type
+
+   answer: d — Easier to store elements of same data type  
+   explanation: Arrays stores elements of same data type and present in continuous memory locations. Arrays are of fixed size. If we insert elements less than the allocated size, unoccupied positions can’t be used again. Wastage will occur in memory.
+
+## Hashing & Hash Tables (29)
 
 1. **Which of the following statement(s) is TRUE?** *[nipu bhai mcq 129]*  
    I. A hash function takes a message of arbitrary length and generates a fixed length code.
@@ -2286,8 +2545,29 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    answer: c — 5  
    explanation: 15→1, 22→2, 8→3, 29→4, and 1 probes 1,2,3,4 and lands at 5.
 
-## Linked List (22)
+29. **A hash table of length 10 uses open addressing with hash function h(k)=k mod 10, and linear probing. After inserting 6 values into an empty hash table, the table is as shown below.** *[nipu bhai mcq 733]*  
+   | 0 | |
+   |---|---|
+   | 1 | |
+   | 2 | 42 |
+   | 3 | 23 |
+   | 4 | 34 |
+   | 5 | 52 |
+   | 6 | 46 |
+   | 7 | 33 |
+   | 8 | |
+   | 9 | |
+   Which one of the following choices gives a possible order in which the key values could have been inserted in the table?
 
+   (a) 46, 42, 34, 52, 23, 33  
+   (b) 34, 42, 23, 52, 33, 46  
+   (c) 46, 34, 42, 23, 52, 33  
+   (d) 42, 46, 33, 23, 34, 52
+
+   answer: c — 46, 34, 42, 23, 52, 33  
+   explanation: Explanation Here linear probing is used with the hash function h(k)=k mod 10. Let's analyze all the options carefully: | Key | A | B | C | D | |---|---|---|---|---| | 0 | | | | | | 1 | | | | | | 2 | 42 | 42 | 42 | 42 | | 3 | 52 | 23 | 23 | 33 | | 4 | 34 | 34 | 34 | 23 | | 5 | 23 | 52 | 52 | 34 | | 6 | 46 | 33 | 46 | 46 | | 7 | 33 | 46 | 33 | 52 | | 8 | | | | | | 9 | | | | | After analyzing all the options (c) is the correct possible order in which the key values could have been inserted in the table (a) doesn’t create the hash table as the element 52 appears before 23 in this sequence. (b) doesn't create the hash table as the element 33 appears before 46 in this sequence. (c) create the hash table as the element 42, 23 and 34 appear before 52 and 33, and 46 appears before 33. (d) doesn't create the hash table as element 33 appears before 23 in this sequence.
+
+## Linked List (25)
 
 1. **In the worst case, the number of comparisons needed to search singly linked list of length n for a given element is** *[nipu bhai mcq 104]*  
    (a) log₂n  
@@ -2461,7 +2741,7 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    answer: a — Beginning
    explanation: The new node points to the old first node and *q (the head) is set to the new node, so it is inserted at the beginning.
 
-14. **The concatenation of two lists is to be performed in O(1) time. Which of the following implementations of a list could be used?** *[nipu bhai mcq 101]*  
+14. **The concatenation of two lists is to be performed in O(1) time. Which of the following implementations of a list could be used?** *[nipu bhai mcq 101], [nipu bhai mcq 731]*  
    (a) Singly linked list  
    (b) Doubly linked list  
    (c) Circular doubly linked list  
@@ -2551,8 +2831,34 @@ MCQ **practice questions** for **Data Structure** — with answers and explanati
    answer: a — O(1)
    explanation: Because it is a doubly linked list, you have direct access to the previous node. Thus, you can update the pointers of the surrounding nodes in O(1) constant time without traversing.
 
-## Priority Queue & Heap (17)
+23. **Linked lists are not suitable to for the implementation of?** *[nipu bhai mcq 731]*  
+   (a) Insertion sort  
+   (b) Radix sort  
+   (c) Polynomial manipulation  
+   (d) Binary search
 
+   answer: d — Binary search  
+   explanation: It cannot be implemented using linked lists.
+
+24. **Linked list is considered as an example of ___________ type of memory allocation.** *[nipu bhai mcq 731]*  
+   (a) Dynamic  
+   (b) Static  
+   (c) Compile time  
+   (d) Heap
+
+   answer: a — Dynamic  
+   explanation: As memory is allocated at the run time.
+
+25. **What differentiates a circular linked list from a normal linked list?** *[nipu bhai mcq 731]*  
+   (a) You cannot have the ‘next’ pointer point to null in a circular linked list  
+   (b) It is faster to traverse the circular linked list  
+   (c) You may or may not have the ‘next’ pointer point to null in a circular linked list  
+   (d) Head node is known in circular linked list
+
+   answer: c — You may or may not have the ‘next’ pointer point to null in a circular linked list  
+   explanation: The ‘next’ pointer points to null only when the list is empty, otherwise it points to the head of the list. Every node in circular linked list can be a starting point(head).
+
+## Priority Queue & Heap (17)
 
 1. **What is the prototype of a priority queue?** *[nipu bhai mcq 111], [nipu bhai mcq clouditorg exam]*  
    (a) Time sharing system  

@@ -1,15 +1,15 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 240 questions
+**Table of Contents** — 9 subtopics · 262 questions
 
 MCQ **practice questions** for **Algorithm** — with answers and explanations. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Sorting Algorithms (62)](#sorting-algorithms-62)
+- [Sorting Algorithms (68)](#sorting-algorithms-68)
+- [Complexity & Analysis (52)](#complexity--analysis-52)
 - [Graph Algorithms (46)](#graph-algorithms-46)
-- [Complexity & Analysis (39)](#complexity--analysis-39)
 - [Dynamic Programming & Greedy (39)](#dynamic-programming--greedy-39)
 - [Algorithm Design Paradigms (29)](#algorithm-design-paradigms-29)
-- [Searching Algorithms (13)](#searching-algorithms-13)
-- [NP-Completeness & Computability (5)](#np-completeness--computability-5)
+- [Searching Algorithms (15)](#searching-algorithms-15)
+- [NP-Completeness & Computability (6)](#np-completeness--computability-6)
 - [String Matching & Computational Geometry (4)](#string-matching--computational-geometry-4)
 - [Parallel Algorithms & Speedup (3)](#parallel-algorithms--speedup-3)
 
@@ -17,8 +17,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
 
 ---
 
-## Sorting Algorithms (62)
-
+## Sorting Algorithms (68)
 
 1. **The binary tree sort implemented using a self–balancing binary search tree takes ____ time is worst case.** *[nipu bhai mcq 132]*  
    (a) O(nlogn)  
@@ -305,7 +304,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    answer: c — Insertion sort
    explanation: Shell sort is a generalisation of insertion sort that first compares elements far apart.
 
-32. **Which of the following is not true about comparison-based sorting algorithms?** *[nipu bhai mcq 174]*  
+32. **Which of the following is not true about comparison-based sorting algorithms?** *[nipu bhai mcq 174], [nipu bhai mcq 734]*  
    (a) The minimum possible time complexity of a comparison-based sorting algorithm is O(n(log(n)) for a random input array  
    (b) Any comparison based sorting algorithm can be made stable by using position as a criteria when two elements are compared  
    (c) Counting Sort is not a comparison based sorting algorithm  
@@ -584,8 +583,616 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    answer: a — 24  
    explanation: m + n - 1 = 14 + 11 - 1 = 24.
 
-## Graph Algorithms (46)
+63. **Which sorting algorithm is a comparison-based sort and typically uses a divide-and-conquer approach?** *[nipu bhai mcq 735]*  
+   (a) Bubble Sort  
+   (b) Selection Sort  
+   (c) Insertion Sort  
+   (d) Quick Sort
 
+   answer: d — Quick Sort  
+   explanation: Quick Sort, like Merge Sort, is a divide-and-conquer algorithm.
+
+64. **Merge Sort is generally stable, while standard Quick Sort is generally not stable.** *[nipu bhai mcq 735]*  
+   Which of the following options is correct? [nipu bhai mcq 735]
+
+   (a) 1, 2 and 3 only  
+   (b) 1, 2, 3 and 5 only  
+   (c) 2, 3 and 4 only  
+   (d) 1, 2, 3, 4 and 5
+
+   answer: b — 1, 2, 3 and 5 only  
+   explanation: 1 → True: Merge Sort = O(n log n) worst case. 2 → True: Poor pivot selection can make Quick Sort O(n²). 3 → True: Already sorted input gives Insertion Sort O(n). 4 → False: Selection Sort is O(n²), not O(n log n). 5 → True: Merge Sort is stable; standard Quick Sort is generally unstable. 24. An array contains n elements. Consider the following statements: 1. Binary Search requires the array to be sorted. 2. The worst-case time complexity of Binary Search is O(log n).
+
+65. **Which of the following sorting algorithms is typically NOT considered 'in-place'?** *[nipu bhai mcq 734]*  
+   (a) Selection Sort  
+   (b) Heap Sort  
+   (c) Merge Sort  
+   (d) Insertion Sort
+
+   answer: c — Merge Sort  
+   explanation: Merge Sort generally requires O(N) auxiliary space for merging, making it not truly in-place.
+
+66. **Which of the following sorting algorithms is considered 'stable'?** *[nipu bhai mcq 735]*  
+   (a) Quick Sort  
+   (b) Heap Sort  
+   (c) Insertion Sort  
+   (d) Selection Sort
+
+   answer: c — Insertion Sort  
+   explanation: A stable sorting algorithm preserves the relative order of equal elements. Insertion Sort is stable.
+
+67. **Assume that we use Bubble Sort to sort n distinct elements in ascending order. When does the best case of Bubble Sort occur?** *[nipu bhai mcq 734]*  
+   (a) When elements are sorted in ascending order  
+   (b) When elements are sorted in descending order  
+   (c) When elements are not sorted by any order  
+   (d) There is no best case for Bubble Sort. It always takes O(n\\*n) time
+
+   answer: a — When elements are sorted in ascending order  
+   explanation: In the best-case scenario, the array is already sorted, but just in case, bubble sort performs O(n) comparisons. As a result, the time complexity of bubble sort in the best-case scenario is O(n). Hence Option(a) is the correct answer.
+
+68. **Merge Sort follows the divide-and-conquer strategy.** *[nipu bhai mcq 736]*  
+   Which of the following is correct? [nipu bhai mcq 736]
+
+   (a) 1, 2 and 4 only  
+   (b) 1, 2, 4 and 5 only  
+   (c) 2, 3 and 5 only  
+   (d) 1, 2, 3, 4 and 5
+
+   answer: b — 1, 2, 4 and 5 only  
+   explanation: 1 → True: Binary Search works on sorted data. 2 → True: Each step approximately halves the search space. 3 → False: Insertion Sort on an already sorted array takes O(n). 4 → True: Counting Sort has O(n + k) complexity and is useful when k is not excessively large. 5 → True: Merge Sort divides the problem into smaller subproblems and combines their solutions. 25. \*\*Consider the following statements:\*\* 1. A file system may be preferable to a DBMS when only a single user needs to access relatively simple data.
+
+## Complexity & Analysis (52)
+
+1. **The Complexity of an algorithm depends upon ________** *[nipu bhai mcq 143]*  
+   (a) Time only  
+   (b) Space only  
+   (c) Both Time and Space  
+   (d) None of the mentioned
+
+   answer: c — Both Time and Space
+   explanation: Complexity is measured both as time (running time) and as space (memory used).
+
+2. **Which of the following best describes time complexity?** *[nipu bhai mcq 144], [nipu bhai mcq clouditorg exam]*  
+   (a) The amount of memory an algorithm uses.  
+   (b) The number of lines of code in an algorithm.  
+   (c) The rate at which the runtime of an algorithm grows as the input size increases.  
+   (d) The actual execution time of an algorithm on a specific machine.
+
+   answer: c — The rate at which the runtime of an algorithm grows as the input size increases.
+   explanation: Time complexity describes how the running time grows as the input size n grows, independent of a particular machine.
+
+3. **Which of the following case does not exist in complexity theory?** *[nipu bhai mcq 144], [nipu bhai mcq 726]*  
+   (a) Best case  
+   (b) Worst case  
+   (c) Average case  
+   (d) Null case
+
+   answer: d — Null case
+   explanation: Complexity analysis uses best, worst and average cases; there is no "null case".
+
+4. **The order of an algorithm that finds whether a given Boolean function of 'n' variables, produces a 1 is** *[nipu bhai mcq 145]*  
+   (a) Constant  
+   (b) Logarithmic  
+   (c) Linear  
+   (d) Exponential
+
+   answer: d — Exponential
+   explanation: In the worst case all 2ⁿ input combinations must be tried, which is exponential.
+
+5. **The concept of order (Big O) is important because-** *[nipu bhai mcq 145]*  
+   (a) It can be used to decide the best algorithm that solves a given problem  
+   (b) It determines the maximum size of a problem that can be solved in a given amount of time  
+   (c) it is the lower bound of the growth rate of algorithm  
+   (d) Both (a) and (b) above
+
+   answer: d — Both (a) and (b) above
+   explanation: Big O lets us compare algorithms and estimate the largest input size solvable in a given time; it is an upper bound, not a lower bound.
+
+6. **Consider the following two functions:** *[nipu bhai mcq 145]*  
+   $$f(n) = \begin{cases} n^3, & \text{if } 0 \le n < 10{,}000 \\ n^2, & \text{otherwise} \end{cases}$$
+
+   $$g(n) = \begin{cases} n, & \text{if } 0 \le n < 100 \\ n^2 + 5n, & \text{otherwise} \end{cases}$$
+
+   Which of the following is/are true?
+
+   1. f(n) is O(n³)
+
+   2. g(n) is O(n³)
+
+   3. O(f(n)) is same as O(g(n))
+
+   4. g(n) is O(n²)
+
+   (a) 3 and 4  
+   (b) 1, 2 and 3  
+   (c) 1, 2 and 4  
+   (d) All of these
+
+   answer: d — All of these
+   explanation: For large n, f(n) = n² and g(n) = n² + 5n, so both are O(n²) and O(n³), and O(f(n)) = O(g(n)); all four statements hold.
+
+7. **Suppose f, g, h, k: N→ N. If f= O(h) and g = O(k), then** *[nipu bhai mcq 145]*  
+   (a) f+g= O(h+ k)  
+   (b) fg = O(hk)  
+   (c) Both (a) and (b) above  
+   (d) None of the above
+
+   answer: c — Both (a) and (b) above
+   explanation: If f ≤ c₁h and g ≤ c₂k for large n, then f + g ≤ max(c₁, c₂)(h + k) and fg ≤ c₁c₂hk, so both hold.
+
+8. **Each of the function $2^{\sqrt{n}}$ and $n^{\log n}$ has a growth rate....than that of any polynomial.** *[nipu bhai mcq 146]*  
+   (a) Greater  
+   (b) Less  
+   (c) Equal to  
+   (d) Uncertain
+
+   answer: a — Greater
+   explanation: Both 2^√n and n^(log n) grow faster than any nᶜ, because their exponents (√n and log² n in base 2) grow faster than c log n.
+
+9. **Time complexity of an algorithm T(n), where n is the input size is given by** *[nipu bhai mcq 146]*  
+   $$T(n) = T(n-1) + 1/n, \quad \text{if } n > 1$$
+
+   $$= 1, \quad \text{otherwise}$$
+
+   The order of this algorithm is
+
+   (a) log n  
+   (b) n  
+   (c) n²  
+   (d) nⁿ
+
+   answer: a — log n
+   explanation: Unrolling gives T(n) = 1 + 1/2 + 1/3 + … + 1/n, the harmonic series, which is Θ(log n).
+
+10. **The recurrence relation:** *[nipu bhai mcq 146]*  
+   T(1) = 2
+
+   $T(n) = 3T\left(\frac{n}{4}\right) + n$, has the solution T(n) equal to
+
+   (a) O(n)  
+   (b) O(log n)  
+   (c) O(n²)  
+   (d) None of these
+
+   answer: a — O(n)
+   explanation: By the Master theorem a = 3, b = 4: n^(log₄3) ≈ n^0.79 is smaller than f(n) = n, so T(n) = Θ(n).
+
+11. **Solve the recurrence relation to find:** *[nipu bhai mcq 147]*  
+   T(n), $T(n) = 4T\left(\frac{n}{2}\right) + n$
+
+   (a) Θ(log₂n)  
+   (b) Θ(n²)  
+   (c) Θ(n² log₂n)  
+   (d) None of these
+
+   answer: b — Θ(n²)
+   explanation: By the Master theorem a = 4, b = 2: n^(log₂4) = n² dominates f(n) = n, so T(n) = Θ(n²).
+
+12. **Let T(n) be the function defined by T(1) = 1,** *[nipu bhai mcq 147]*  
+   $T(n) = T\left(\frac{n}{2}\right) + \sqrt{n}$ for n≥2
+
+   Which of the following statements is true?
+
+   (a) T(n) = O(√n)  
+   (b) T(n) = O(n)  
+   (c) T(n) = O(log n)  
+   (d) None of these
+
+   answer: a — T(n) = O(√n)
+   explanation: The sum √n + √(n/2) + √(n/4) + … is a geometric series with sum about 3.4√n, so T(n) = O(√n).
+
+13. **Solve $T(n) = 4T\left(\frac{n}{2}\right) + n^2$** *[nipu bhai mcq 147]*  
+   (a) Θ(n²)  
+   (b) (n²log₂n)  
+   (c) Θ(n²log₂n)  
+   (d) None of these
+
+   answer: b — (n²log₂n)
+   explanation: By the Master theorem a = 4, b = 2: n^(log₂4) = n² equals f(n), so T(n) = Θ(n² log n) (options b and c state the same bound).
+
+14. **Solve $T(n) = 2T\left(\frac{n}{2}\right) + n^3$** *[nipu bhai mcq 148]*  
+   (a) Θ(n³)  
+   (b) Θ (n³log₂n)  
+   (c) Θ(nlogn₂n)  
+   (d) None of these
+
+   answer: a — Θ(n³)
+   explanation: By the Master theorem a = 2, b = 2: n^(log₂2) = n is smaller than f(n) = n³, so T(n) = Θ(n³).
+
+15. **Consider the following functions:** *[nipu bhai mcq 148]*  
+   $f(n) = 3n^{\sqrt{n}}$
+
+   $g(n) = 2^{\sqrt{n}\log_2 n}$
+
+   h(n)= n!
+
+   Which of the following is true?
+
+   (a) h(n) is O(F(n))  
+   (b) h(n) is O(F(n))  
+   (c) g(n) is not O(F(n))  
+   (d) f(n) is O(g(n))
+
+   answer: d — f(n) is O(g(n))
+   explanation: f(n) = 3n^√n = 3 · 2^(√n log₂ n) = 3g(n), so f(n) is O(g(n)).
+
+16. **f(n) = 3n² + 4n+ 2 which will be the exact value for f(n)?** *[nipu bhai mcq 148]*  
+   (a) θ(n²)  
+   (b) O(n)  
+   (c) O(n³)  
+   (d) O(n4)
+
+   answer: a — θ(n²)
+   explanation: The highest-order term 3n² decides the growth, so f(n) = Θ(n²).
+
+17. **Consider the following two functions:** *[nipu bhai mcq 148]*  
+   $$g_1(n) = \begin{cases} n^3 & \text{for } 0 \le n \le 10{,}000 \\ n^2 & \text{for } n \ge 10{,}000 \end{cases}$$
+
+   $$g_2(n) = \begin{cases} n & \text{for } 0 \le n \le 100 \\ n^3 & \text{for } n > 100 \end{cases}$$
+
+   Which of the following is true?
+
+   (a) g₁(n) is O(g₂ (n))  
+   (b) g₁(n) is O(n³)  
+   (c) g₂(n) is O(g₁ (n))  
+   (d) g₂(n) is O(n)
+
+   answer: a — g₁(n) is O(g₂ (n))
+   explanation: For large n, g₁(n) = n² and g₂(n) = n³, and n² ≤ n³, so g₁(n) is O(g₂(n)).
+
+18. **Which one of the following is true?** *[nipu bhai mcq 149]*  
+   1. a.n = O(n²) (small oh) a≥0
+
+   2. a.n²=O(n²) (big oh) a > 0
+
+   3. a.n²≠ O(n²) (small oh) a > 0
+
+   (a) Only 1 and 2 are correct  
+   (b) Only 1 is correct  
+   (c) 1 and 3 are correct only  
+   (d) All are correct
+
+   answer: d — All are correct
+   explanation: a·n grows strictly slower than n², so a·n = o(n²); a·n² = O(n²) is true for any a > 0; and a·n² is not o(n²) because the ratio stays a. All three statements are correct.
+
+19. **1. $\frac{1}{2}n^2 = \omega(n)$, 2. $\frac{1}{2}n^2 = \omega(n^2)$** *[nipu bhai mcq 149]*  
+   Which of the following is true?
+
+   (a) 1 is correct  
+   (b) 2 is correct  
+   (c) 1 and 2 both are correct  
+   (d) None of these
+
+   answer: a — 1 is correct
+   explanation: n²/2 grows strictly faster than n, so it is ω(n); but n²/2 is not ω(n²) because the ratio stays 1/2.
+
+20. **f(n) = O(g(n)) If and only if** *[nipu bhai mcq 149]*  
+   (a) g(n) = O(f(n))  
+   (b) g(n) = ω(f(n))  
+   (c) g(n) = Ω(f(n))  
+   (d) None of these
+
+   answer: c — g(n) = Ω(f(n))
+   explanation: f ≤ c·g for large n is the same as g ≥ (1/c)·f, so f = O(g) exactly when g = Ω(f).
+
+21. **Let T(n) be the function defined by T(1)= 1, $T(n) = 2T\left(\left\lfloor\frac{n}{2}\right\rfloor\right) + \sqrt{n}$ for n≥2. Which of the following statements is true?** *[nipu bhai mcq 158]*  
+   (a) T(n) = O(√n)  
+   (b) T(n) = O(n)  
+   (c) T(n) = O(log n)  
+   (d) None of these
+
+   answer: b — T(n) = O(n)
+   explanation: By the Master theorem a = 2, b = 2: n^(log₂2) = n dominates f(n) = √n, so T(n) = Θ(n) = O(n).
+
+22. **Consider the polynominal p(x) = a₀ + a₁x+a₂x²+a₃x³, where aᵢ≠ 0, ∀ᵢ. The minimum number of multiplications needed to evaluate p on an input x is** *[nipu bhai mcq 163]*  
+   (a) 3  
+   (b) 4  
+   (c) 6  
+   (d) 9
+
+   answer: a — 3
+   explanation: Horner's rule writes p(x) = a₀ + x(a₁ + x(a₂ + x·a₃)), which needs only 3 multiplications.
+
+23. **Consider the following recurrence:** *[nipu bhai mcq 169]*  
+   T(n) = 2T (√n)+1,T(1)=1
+
+   Which one of the following is true?
+
+   (a) T(n) Θ(log log n)  
+   (b) T(n) = Θ(log n)  
+   (c) T(n)=Θ(√n)  
+   (d) T(n) = Θ(n)
+
+   answer: b — T(n) = Θ(log n)
+   explanation: Put n = 2^m: S(m) = 2S(m/2) + 1, which is Θ(m). Since m = log n, T(n) = Θ(log n).
+
+24. **The time complexity of the following C function is (assume n > 0)** *[nipu bhai mcq 170]*  
+   ```c
+   int recursive (int n)
+   {
+       if (n == 1) return (1);
+       else
+       return (recursive (n – 1)+ recursive (n – 1));
+   }
+   ```
+
+   (a) O(n)  
+   (b) O(n logn)  
+   (c) O(n$^2$)  
+   (d) O(2$^n$)
+
+   answer: d — O(2$^n$)
+   explanation: Each call makes two calls on n − 1, so T(n) = 2T(n − 1) + 1, which gives O(2ⁿ).
+
+25. **Consider the following algorithm for calculating the nth Fibonacci number: function fib(n): if n <= 1 return n else return fib(n-1) + fib(n-2). What is the time complexity of this algorithm?** *[nipu bhai mcq 174]*  
+   (a) O(n)  
+   (b) O(log n)  
+   (c) O(n$^2$)  
+   (d) O(2$^n$)
+
+   answer: d — O(2$^n$)
+   explanation: Naive recursive Fibonacci recomputes the same values again and again; the call tree grows like 2ⁿ (more precisely about 1.618ⁿ).
+
+26. **In Big O notation, what does O(log n) typically represent?** *[nipu bhai mcq 174]*  
+   (a) The time complexity of binary search  
+   (b) The time complexity of linear search  
+   (c) The space complexity of sorting algorithms  
+   (d) The space complexity of hashing
+
+   answer: a — The time complexity of binary search
+   explanation: Binary search halves the search range each step, so it needs about log n steps.
+
+27. **The time complexity of f(n) = 3n² + 10n + 5 is** *[nipu bhai mcq clouditorg exam]*  
+   (a) Θ(n³)  
+   (b) Θ(n²)  
+   (c) Θ(10n)  
+   (d) Θ(n)
+
+   answer: b — Θ(n²)
+   explanation: The dominant term is n²; constants are ignored.
+
+28. **The time complexity of: for (i = 1; i \< n; i \*= 2) { ... } is** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(n)  
+   (b) O(√n)  
+   (c) O(log n)  
+   (d) O(n log n)
+
+   answer: c — O(log n)
+   explanation: i doubles every iteration, so the loop runs about log₂ n times.
+
+29. **The time complexity of: for (i = 1; i \<= n; i++) for (j = 1; j \<= n; j += i) { ... } is** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(n log n)  
+   (b) O(log n)  
+   (c) O(n²)  
+   (d) O(n)
+
+   answer: a — O(n log n)
+   explanation: The inner loop runs n/i times, and n(1 + 1/2 + ... + 1/n) = O(n log n).
+
+30. **Solve T(n) = 2T(n/2) + n².** *[nipu bhai mcq clouditorg exam]*  
+   (a) Θ(n²)  
+   (b) Θ(n³)  
+   (c) Θ(n² log n)  
+   (d) Θ(n log n)
+
+   answer: a — Θ(n²)
+   explanation: n^(log₂ 2) = n grows slower than f(n) = n², so f(n) dominates.
+
+31. **Solve T(n) = 4T(n/2) + n log n.** *[nipu bhai mcq clouditorg exam]*  
+   (a) Θ(n³)  
+   (b) Θ(n² log n)  
+   (c) Θ(n²)  
+   (d) Θ(n log n)
+
+   answer: c — Θ(n²)
+   explanation: n log n is polynomially smaller than n^(log₂ 4) = n², so Θ(n²).
+
+32. **Solve T(n) = 9T(n/3) + n^2.** *[nipu bhai mcq clouditorg exam]*  
+   (a) Θ(n²)  
+   (b) Θ(n log n)  
+   (c) Θ(n² log n)  
+   (d) Θ(n³)
+
+   answer: c — Θ(n² log n)
+   explanation: Here n^(log_3 9) = n² matches f(n) = n², so the Master theorem gives Θ(n² log n).
+
+33. **Solve T(n) = 3T(n/2) + n³.** *[nipu bhai mcq clouditorg exam]*  
+   (a) Θ(n³ log n)  
+   (b) Θ(n²)  
+   (c) Θ(n^1.58)  
+   (d) Θ(n³)
+
+   answer: d — Θ(n³)
+   explanation: n^(log_2 3) ≈ n^1.58 is smaller than n³, so f(n) dominates: Θ(n³).
+
+34. **Solve T(n) = 8T(n/2) + n².** *[nipu bhai mcq clouditorg exam]*  
+   (a) Θ(n²)  
+   (b) Θ(n³)  
+   (c) Θ(n⁴)  
+   (d) Θ(n² log n)
+
+   answer: b — Θ(n³)
+   explanation: n^(log_2 8) = n³ is larger than n², so T(n) = Θ(n³).
+
+35. **An element of an array X is called a leader if it is greater than all elements to its right. The best algorithm to find all leaders** *[nipu bhai mcq clouditorg exam]*  
+   (a) Solves it in linear time using a left-to-right pass  
+   (b) Solves it in linear time using a right-to-left pass  
+   (c) Solves it using divide and conquer in Θ(n log n) time  
+   (d) Solves it in Θ(n²) time
+
+   answer: b — Solves it in linear time using a right-to-left pass
+   explanation: Scan from the right end while keeping the largest value seen so far. Any element greater than that maximum is a leader, and the maximum is then updated. One pass gives O(n).
+
+36. **Consider this C fragment, where i, j and n are integers:** *[nipu bhai mcq clouditorg exam]*  
+   ```c
+   for (i = n, j = 0; i > 0; i /= 2, j += i);
+   Let val(j) be the value of j after the loop ends. Which is true?
+   ```
+   (a) val(j) = Θ(log n)  
+   (b) val(j) = Θ(√n)  
+   (c) val(j) = Θ(n)  
+   (d) val(j) = Θ(n log n)
+
+   answer: c — val(j) = Θ(n)
+   explanation: Each iteration halves i and then adds it to j, so j = n/2 + n/4 + n/8 + ... + 1, a geometric series just under n. The loop runs about log n times, but j sums the values of i, so val(j) = Θ(n).
+
+37. **What is the time complexity of the nested for-loop code?** *[nipu bhai mcq clouditorg exam]*  
+   (a) O(n)  
+   (b) O(n log n)  
+   (c) O(n²)  
+   (d) O(log n)
+
+   answer: c — O(n²)
+   explanation: The two nested loops each run n times, so the time complexity is O(n²).
+
+38. **Solve T(n) = 2T(n/2) + n.** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) Θ(n log n)  
+   (b) Θ(n²)  
+   (c) Θ(log n)  
+   (d) Θ(n)
+
+   answer: a — Θ(n log n)  
+   explanation: n^(log₂2) = n matches f(n) = n, so the Master theorem gives Θ(n log n).
+
+39. **Solve T(n) = 4T(n/2) + n².** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) Θ(n²)  
+   (b) Θ(n³)  
+   (c) Θ(n log n)  
+   (d) Θ(n² log n)
+
+   answer: d — Θ(n² log n)  
+   explanation: n^(log₂ 4) = n² matches f(n) = n², so T(n) = Θ(n² log n).
+
+40. **How is time complexity measured?** *[nipu bhai mcq 726]*  
+   (a) By counting the number of statements in an algorithm  
+   (b) By counting the number of primitive operations performed by the algorithm on a given input size  
+   (c) By counting the size of data input to the algorithm  
+   (d) None of the above
+
+   answer: b — By counting the number of primitive operations performed by the algorithm on a given input size  
+   explanation: Time complexity is measured by counting the primitive operations — comparisons, assignments, arithmetic steps — that the algorithm performs for an input of size n, not by counting the lines of code. That count is then expressed in Big-O form.
+
+41. **What is the Big O time complexity of the following?** *[nipu bhai mcq 726]*  
+   ```c
+   for(var i=0;i<n;i++)
+   for(var j=0;j<m;j++)
+   ```
+
+   (a) O(n)  
+   (b) O(m)  
+   (c) O(nm)  
+   (d) O(n+m)
+
+   answer: c — O(nm)  
+   explanation: The outer loop runs n times and, for each of those, the inner loop runs m times, so the body is reached n × m times. Nested loops multiply, which gives O(nm); loops placed one after another would add, giving O(n + m).
+
+42. **Algorithm A and B have a worst-case running time of O(n)O(n)O(n) and O(logn)O(log n)O(logn), respectively. Therefore, algorithm B always runs faster than the algorithm A.** *[nipu bhai mcq 726]*  
+   (a) True  
+   (b) False
+
+   answer: b — False  
+   explanation: First, this is a worst-case characterization. In the best case, algorithm A might run faster than B. Secondly, due to the leading multiplicative constants that are omitted in the asymptotic analysis might mean that algorithm A runs faster than B for small input sizes
+
+43. **What is the time complexity of following code:** *[nipu bhai mcq 727]*  
+   ```c
+   int i, j, k = 0;
+   for (i = n / 2; i<= n; i++) {
+   for (j = 2; j <= n; j = j * 2) {
+   k = k + n / 2;
+   }
+   }
+   ```
+
+   (a) O(n)  
+   (b) O(nLogn)  
+   (c) O(n^2)  
+   (d) O(n^2Logn)
+
+   answer: b — O(nLogn)  
+   explanation: If you notice, j keeps doubling till it is less than or equal to n. Number of times, we can double a number till it is less than n would be log(n). Let’s take the examples here. for n = 16, j = 2, 4, 8, 16 for n = 32, j = 2, 4, 8, 16, 32 So, j would run for O(log n) steps. i runs for n/2 steps. So, total steps = O(n/ 2 \\* log (n)) = O(n\\*logn)
+
+44. **Which is used to measure the Time complexity of an algorithm Big O notation?** *[nipu bhai mcq 727]*  
+   (a) describes limiting behaviour of the function  
+   (b) characterises a function based on growth of function  
+   (c) upper bound on growth rate of the function  
+   (d) all of the mentioned
+
+   answer: d — all of the mentioned  
+   explanation: Big O notation describes limiting behaviour, and also gives upper bound on growth rate of a function.
+
+45. **If for an algorithm time complexity is given by O(n) then the complexity of it is** *[nipu bhai mcq 727]*  
+   (a) constant  
+   (b) linear  
+   (c) exponential  
+   (d) none of the mentioned
+
+   answer: b — linear  
+   explanation: The growth rate of that function will be linear.
+
+46. **If for an algorithm time complexity is given by O((³⁄₂)ⁿ) then complexity will be** *[nipu bhai mcq 727]*  
+   (a) constant  
+   (b) quardratic  
+   (c) exponential  
+   (d) none of the mentioned
+
+   answer: c — exponential  
+   explanation: The growth rate of that function will be exponential therefore complexity will be exponential.
+
+47. **The time complexity of binary search is given by ______** *[nipu bhai mcq 728]*  
+   (a) constant  
+   (b) quardratic  
+   (c) exponential  
+   (d) none of the mentioned
+
+   answer: d — none of the mentioned  
+   explanation: It is O(log₂n), therefore complexity will be logarithmic.
+
+48. **Which one in the following is false?** *[nipu bhai mcq 735]*  
+   (a) Merge Sort is often used in combination with Insertion Sort to form hybrid sorting algorithms  
+   (b) Worst case time complexity is T(N) = T(N-1) + O(N)  
+   (c) Counting Sort is efficient when the range of input values (k) is not significantly larger than N.  
+   (d) Space complexity of binary search is O(n).
+
+   answer: d — Space complexity of binary search is O(n).  
+   explanation: a) True — Merge Sort can be combined with Insertion Sort in hybrid sorting algorithms to improve performance for small subarrays. b) True — For algorithms such as Selection Sort, the recurrence can be expressed as T(N) = T(N-1) + O(N), giving O(N²). c) True — Counting Sort is efficient when the range k of input values is not much larger than N. d) False — Binary Search has O(log n) time complexity. Its auxiliary space is O(1) for the iterative version and O(log n) for the recursive version—not O(n).
+
+49. **The space factor when determining the efficiency of algorithm is measured by** *[nipu bhai mcq 728]*  
+   (a) Counting the maximum memory needed by the algorithm  
+   (b) Counting the minimum memory needed by the algorithm  
+   (c) Counting the average memory needed by the algorithm  
+   (d) Counting the maximum disk space needed by the algorithm
+
+   answer: a — Counting the maximum memory needed by the algorithm  
+   explanation: Space efficiency is judged by the maximum amount of memory the algorithm needs at any moment while it runs — the peak requirement — because that is what the machine must actually provide.
+
+50. **Which of the following best describes the useful criterion for comparing the efficiency of algorithms?** *[nipu bhai mcq 726]*  
+   (a) Time  
+   (b) Memory  
+   (c) Both of the above  
+   (d) None of the above
+
+   answer: c — Both of the above  
+   explanation: Efficiency is judged on two resources: the time an algorithm takes and the memory (space) it needs. A fast algorithm that needs huge memory may be useless, so both criteria matter.
+
+51. **Which of the following does NOT belong to the family of notations?** *[nipu bhai mcq 726]*  
+   (a) Big (O)  
+   (b) Big (Ω)  
+   (c) Big (θ)  
+   (d) Big (⋈)
+
+   answer: d — Big (⋈)  
+   explanation: The asymptotic notation family is Big-O (upper bound), Big-Omega (lower bound) and Big-Theta (tight bound), along with small-o and small-omega. “Big ⋈” is not a notation at all.
+
+52. **Which of the following covers the ‘worst’ case scenario?** *[nipu bhai mcq 726]*  
+   (a) Big (O)  
+   (b) Big (Ω)  
+   (c) Big (θ)  
+   (d) All of the above
+
+   answer: d — All of the above  
+   explanation: One can use any of the notations to represent the worst-case scenario.
+
+## Graph Algorithms (46)
 
 1. **Which traversal method uses a queue?** *[nipu bhai mcq 122]*  
    (a) DFS  
@@ -1025,431 +1632,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    answer: d — 33  
    explanation: Kruskal picks CF(2), DE(6), AB(7), EF(9), AC(9) = 33.
 
-## Complexity & Analysis (39)
-
-
-1. **The Complexity of an algorithm depends upon ________** *[nipu bhai mcq 143]*  
-   (a) Time only  
-   (b) Space only  
-   (c) Both Time and Space  
-   (d) None of the mentioned
-
-   answer: c — Both Time and Space
-   explanation: Complexity is measured both as time (running time) and as space (memory used).
-
-2. **Which of the following best describes time complexity?** *[nipu bhai mcq 144], [nipu bhai mcq clouditorg exam]*  
-   (a) The amount of memory an algorithm uses.  
-   (b) The number of lines of code in an algorithm.  
-   (c) The rate at which the runtime of an algorithm grows as the input size increases.  
-   (d) The actual execution time of an algorithm on a specific machine.
-
-   answer: c — The rate at which the runtime of an algorithm grows as the input size increases.
-   explanation: Time complexity describes how the running time grows as the input size n grows, independent of a particular machine.
-
-3. **Which of the following case does not exist in complexity theory?** *[nipu bhai mcq 144]*  
-   (a) Best case  
-   (b) Worst case  
-   (c) Average case  
-   (d) Null case
-
-   answer: d — Null case
-   explanation: Complexity analysis uses best, worst and average cases; there is no "null case".
-
-4. **The order of an algorithm that finds whether a given Boolean function of 'n' variables, produces a 1 is** *[nipu bhai mcq 145]*  
-   (a) Constant  
-   (b) Logarithmic  
-   (c) Linear  
-   (d) Exponential
-
-   answer: d — Exponential
-   explanation: In the worst case all 2ⁿ input combinations must be tried, which is exponential.
-
-5. **The concept of order (Big O) is important because-** *[nipu bhai mcq 145]*  
-   (a) It can be used to decide the best algorithm that solves a given problem  
-   (b) It determines the maximum size of a problem that can be solved in a given amount of time  
-   (c) it is the lower bound of the growth rate of algorithm  
-   (d) Both (a) and (b) above
-
-   answer: d — Both (a) and (b) above
-   explanation: Big O lets us compare algorithms and estimate the largest input size solvable in a given time; it is an upper bound, not a lower bound.
-
-6. **Consider the following two functions:** *[nipu bhai mcq 145]*  
-   $$f(n) = \begin{cases} n^3, & \text{if } 0 \le n < 10{,}000 \\ n^2, & \text{otherwise} \end{cases}$$
-
-   $$g(n) = \begin{cases} n, & \text{if } 0 \le n < 100 \\ n^2 + 5n, & \text{otherwise} \end{cases}$$
-
-   Which of the following is/are true?
-
-   1. f(n) is O(n³)
-
-   2. g(n) is O(n³)
-
-   3. O(f(n)) is same as O(g(n))
-
-   4. g(n) is O(n²)
-
-   (a) 3 and 4  
-   (b) 1, 2 and 3  
-   (c) 1, 2 and 4  
-   (d) All of these
-
-   answer: d — All of these
-   explanation: For large n, f(n) = n² and g(n) = n² + 5n, so both are O(n²) and O(n³), and O(f(n)) = O(g(n)); all four statements hold.
-
-7. **Suppose f, g, h, k: N→ N. If f= O(h) and g = O(k), then** *[nipu bhai mcq 145]*  
-   (a) f+g= O(h+ k)  
-   (b) fg = O(hk)  
-   (c) Both (a) and (b) above  
-   (d) None of the above
-
-   answer: c — Both (a) and (b) above
-   explanation: If f ≤ c₁h and g ≤ c₂k for large n, then f + g ≤ max(c₁, c₂)(h + k) and fg ≤ c₁c₂hk, so both hold.
-
-8. **Each of the function $2^{\sqrt{n}}$ and $n^{\log n}$ has a growth rate....than that of any polynomial.** *[nipu bhai mcq 146]*  
-   (a) Greater  
-   (b) Less  
-   (c) Equal to  
-   (d) Uncertain
-
-   answer: a — Greater
-   explanation: Both 2^√n and n^(log n) grow faster than any nᶜ, because their exponents (√n and log² n in base 2) grow faster than c log n.
-
-9. **Time complexity of an algorithm T(n), where n is the input size is given by** *[nipu bhai mcq 146]*  
-   $$T(n) = T(n-1) + 1/n, \quad \text{if } n > 1$$
-
-   $$= 1, \quad \text{otherwise}$$
-
-   The order of this algorithm is
-
-   (a) log n  
-   (b) n  
-   (c) n²  
-   (d) nⁿ
-
-   answer: a — log n
-   explanation: Unrolling gives T(n) = 1 + 1/2 + 1/3 + … + 1/n, the harmonic series, which is Θ(log n).
-
-10. **The recurrence relation:** *[nipu bhai mcq 146]*  
-   T(1) = 2
-
-   $T(n) = 3T\left(\frac{n}{4}\right) + n$, has the solution T(n) equal to
-
-   (a) O(n)  
-   (b) O(log n)  
-   (c) O(n²)  
-   (d) None of these
-
-   answer: a — O(n)
-   explanation: By the Master theorem a = 3, b = 4: n^(log₄3) ≈ n^0.79 is smaller than f(n) = n, so T(n) = Θ(n).
-
-11. **Solve the recurrence relation to find:** *[nipu bhai mcq 147]*  
-   T(n), $T(n) = 4T\left(\frac{n}{2}\right) + n$
-
-   (a) Θ(log₂n)  
-   (b) Θ(n²)  
-   (c) Θ(n² log₂n)  
-   (d) None of these
-
-   answer: b — Θ(n²)
-   explanation: By the Master theorem a = 4, b = 2: n^(log₂4) = n² dominates f(n) = n, so T(n) = Θ(n²).
-
-12. **Let T(n) be the function defined by T(1) = 1,** *[nipu bhai mcq 147]*  
-   $T(n) = T\left(\frac{n}{2}\right) + \sqrt{n}$ for n≥2
-
-   Which of the following statements is true?
-
-   (a) T(n) = O(√n)  
-   (b) T(n) = O(n)  
-   (c) T(n) = O(log n)  
-   (d) None of these
-
-   answer: a — T(n) = O(√n)
-   explanation: The sum √n + √(n/2) + √(n/4) + … is a geometric series with sum about 3.4√n, so T(n) = O(√n).
-
-13. **Solve $T(n) = 4T\left(\frac{n}{2}\right) + n^2$** *[nipu bhai mcq 147]*  
-   (a) Θ(n²)  
-   (b) (n²log₂n)  
-   (c) Θ(n²log₂n)  
-   (d) None of these
-
-   answer: b — (n²log₂n)
-   explanation: By the Master theorem a = 4, b = 2: n^(log₂4) = n² equals f(n), so T(n) = Θ(n² log n) (options b and c state the same bound).
-
-14. **Solve $T(n) = 2T\left(\frac{n}{2}\right) + n^3$** *[nipu bhai mcq 148]*  
-   (a) Θ(n³)  
-   (b) Θ (n³log₂n)  
-   (c) Θ(nlogn₂n)  
-   (d) None of these
-
-   answer: a — Θ(n³)
-   explanation: By the Master theorem a = 2, b = 2: n^(log₂2) = n is smaller than f(n) = n³, so T(n) = Θ(n³).
-
-15. **Consider the following functions:** *[nipu bhai mcq 148]*  
-   $f(n) = 3n^{\sqrt{n}}$
-
-   $g(n) = 2^{\sqrt{n}\log_2 n}$
-
-   h(n)= n!
-
-   Which of the following is true?
-
-   (a) h(n) is O(F(n))  
-   (b) h(n) is O(F(n))  
-   (c) g(n) is not O(F(n))  
-   (d) f(n) is O(g(n))
-
-   answer: d — f(n) is O(g(n))
-   explanation: f(n) = 3n^√n = 3 · 2^(√n log₂ n) = 3g(n), so f(n) is O(g(n)).
-
-16. **f(n) = 3n² + 4n+ 2 which will be the exact value for f(n)?** *[nipu bhai mcq 148]*  
-   (a) θ(n²)  
-   (b) O(n)  
-   (c) O(n³)  
-   (d) O(n4)
-
-   answer: a — θ(n²)
-   explanation: The highest-order term 3n² decides the growth, so f(n) = Θ(n²).
-
-17. **Consider the following two functions:** *[nipu bhai mcq 148]*  
-   $$g_1(n) = \begin{cases} n^3 & \text{for } 0 \le n \le 10{,}000 \\ n^2 & \text{for } n \ge 10{,}000 \end{cases}$$
-
-   $$g_2(n) = \begin{cases} n & \text{for } 0 \le n \le 100 \\ n^3 & \text{for } n > 100 \end{cases}$$
-
-   Which of the following is true?
-
-   (a) g₁(n) is O(g₂ (n))  
-   (b) g₁(n) is O(n³)  
-   (c) g₂(n) is O(g₁ (n))  
-   (d) g₂(n) is O(n)
-
-   answer: a — g₁(n) is O(g₂ (n))
-   explanation: For large n, g₁(n) = n² and g₂(n) = n³, and n² ≤ n³, so g₁(n) is O(g₂(n)).
-
-18. **Which one of the following is true?** *[nipu bhai mcq 149]*  
-   1. a.n = O(n²) (small oh) a≥0
-
-   2. a.n²=O(n²) (big oh) a > 0
-
-   3. a.n²≠ O(n²) (small oh) a > 0
-
-   (a) Only 1 and 2 are correct  
-   (b) Only 1 is correct  
-   (c) 1 and 3 are correct only  
-   (d) All are correct
-
-   answer: d — All are correct
-   explanation: a·n grows strictly slower than n², so a·n = o(n²); a·n² = O(n²) is true for any a > 0; and a·n² is not o(n²) because the ratio stays a. All three statements are correct.
-
-19. **1. $\frac{1}{2}n^2 = \omega(n)$, 2. $\frac{1}{2}n^2 = \omega(n^2)$** *[nipu bhai mcq 149]*  
-   Which of the following is true?
-
-   (a) 1 is correct  
-   (b) 2 is correct  
-   (c) 1 and 2 both are correct  
-   (d) None of these
-
-   answer: a — 1 is correct
-   explanation: n²/2 grows strictly faster than n, so it is ω(n); but n²/2 is not ω(n²) because the ratio stays 1/2.
-
-20. **f(n) = O(g(n)) If and only if** *[nipu bhai mcq 149]*  
-   (a) g(n) = O(f(n))  
-   (b) g(n) = ω(f(n))  
-   (c) g(n) = Ω(f(n))  
-   (d) None of these
-
-   answer: c — g(n) = Ω(f(n))
-   explanation: f ≤ c·g for large n is the same as g ≥ (1/c)·f, so f = O(g) exactly when g = Ω(f).
-
-21. **Let T(n) be the function defined by T(1)= 1, $T(n) = 2T\left(\left\lfloor\frac{n}{2}\right\rfloor\right) + \sqrt{n}$ for n≥2. Which of the following statements is true?** *[nipu bhai mcq 158]*  
-   (a) T(n) = O(√n)  
-   (b) T(n) = O(n)  
-   (c) T(n) = O(log n)  
-   (d) None of these
-
-   answer: b — T(n) = O(n)
-   explanation: By the Master theorem a = 2, b = 2: n^(log₂2) = n dominates f(n) = √n, so T(n) = Θ(n) = O(n).
-
-22. **Consider the polynominal p(x) = a₀ + a₁x+a₂x²+a₃x³, where aᵢ≠ 0, ∀ᵢ. The minimum number of multiplications needed to evaluate p on an input x is** *[nipu bhai mcq 163]*  
-   (a) 3  
-   (b) 4  
-   (c) 6  
-   (d) 9
-
-   answer: a — 3
-   explanation: Horner's rule writes p(x) = a₀ + x(a₁ + x(a₂ + x·a₃)), which needs only 3 multiplications.
-
-23. **Consider the following recurrence:** *[nipu bhai mcq 169]*  
-   T(n) = 2T (√n)+1,T(1)=1
-
-   Which one of the following is true?
-
-   (a) T(n) Θ(log log n)  
-   (b) T(n) = Θ(log n)  
-   (c) T(n)=Θ(√n)  
-   (d) T(n) = Θ(n)
-
-   answer: b — T(n) = Θ(log n)
-   explanation: Put n = 2^m: S(m) = 2S(m/2) + 1, which is Θ(m). Since m = log n, T(n) = Θ(log n).
-
-24. **The time complexity of the following C function is (assume n > 0)** *[nipu bhai mcq 170]*  
-   ```c
-   int recursive (int n)
-   {
-       if (n == 1) return (1);
-       else
-       return (recursive (n – 1)+ recursive (n – 1));
-   }
-   ```
-
-   (a) O(n)  
-   (b) O(n logn)  
-   (c) O(n$^2$)  
-   (d) O(2$^n$)
-
-   answer: d — O(2$^n$)
-   explanation: Each call makes two calls on n − 1, so T(n) = 2T(n − 1) + 1, which gives O(2ⁿ).
-
-25. **Consider the following algorithm for calculating the nth Fibonacci number: function fib(n): if n <= 1 return n else return fib(n-1) + fib(n-2). What is the time complexity of this algorithm?** *[nipu bhai mcq 174]*  
-   (a) O(n)  
-   (b) O(log n)  
-   (c) O(n$^2$)  
-   (d) O(2$^n$)
-
-   answer: d — O(2$^n$)
-   explanation: Naive recursive Fibonacci recomputes the same values again and again; the call tree grows like 2ⁿ (more precisely about 1.618ⁿ).
-
-26. **In Big O notation, what does O(log n) typically represent?** *[nipu bhai mcq 174]*  
-   (a) The time complexity of binary search  
-   (b) The time complexity of linear search  
-   (c) The space complexity of sorting algorithms  
-   (d) The space complexity of hashing
-
-   answer: a — The time complexity of binary search
-   explanation: Binary search halves the search range each step, so it needs about log n steps.
-
-27. **The time complexity of f(n) = 3n² + 10n + 5 is** *[nipu bhai mcq clouditorg exam]*  
-   (a) Θ(n³)  
-   (b) Θ(n²)  
-   (c) Θ(10n)  
-   (d) Θ(n)
-
-   answer: b — Θ(n²)
-   explanation: The dominant term is n²; constants are ignored.
-
-28. **The time complexity of: for (i = 1; i \< n; i \*= 2) { ... } is** *[nipu bhai mcq clouditorg exam]*  
-   (a) O(n)  
-   (b) O(√n)  
-   (c) O(log n)  
-   (d) O(n log n)
-
-   answer: c — O(log n)
-   explanation: i doubles every iteration, so the loop runs about log₂ n times.
-
-29. **The time complexity of: for (i = 1; i \<= n; i++) for (j = 1; j \<= n; j += i) { ... } is** *[nipu bhai mcq clouditorg exam]*  
-   (a) O(n log n)  
-   (b) O(log n)  
-   (c) O(n²)  
-   (d) O(n)
-
-   answer: a — O(n log n)
-   explanation: The inner loop runs n/i times, and n(1 + 1/2 + ... + 1/n) = O(n log n).
-
-30. **Solve T(n) = 2T(n/2) + n².** *[nipu bhai mcq clouditorg exam]*  
-   (a) Θ(n²)  
-   (b) Θ(n³)  
-   (c) Θ(n² log n)  
-   (d) Θ(n log n)
-
-   answer: a — Θ(n²)
-   explanation: n^(log₂ 2) = n grows slower than f(n) = n², so f(n) dominates.
-
-31. **Solve T(n) = 4T(n/2) + n log n.** *[nipu bhai mcq clouditorg exam]*  
-   (a) Θ(n³)  
-   (b) Θ(n² log n)  
-   (c) Θ(n²)  
-   (d) Θ(n log n)
-
-   answer: c — Θ(n²)
-   explanation: n log n is polynomially smaller than n^(log₂ 4) = n², so Θ(n²).
-
-32. **Solve T(n) = 9T(n/3) + n^2.** *[nipu bhai mcq clouditorg exam]*  
-   (a) Θ(n²)  
-   (b) Θ(n log n)  
-   (c) Θ(n² log n)  
-   (d) Θ(n³)
-
-   answer: c — Θ(n² log n)
-   explanation: Here n^(log_3 9) = n² matches f(n) = n², so the Master theorem gives Θ(n² log n).
-
-33. **Solve T(n) = 3T(n/2) + n³.** *[nipu bhai mcq clouditorg exam]*  
-   (a) Θ(n³ log n)  
-   (b) Θ(n²)  
-   (c) Θ(n^1.58)  
-   (d) Θ(n³)
-
-   answer: d — Θ(n³)
-   explanation: n^(log_2 3) ≈ n^1.58 is smaller than n³, so f(n) dominates: Θ(n³).
-
-34. **Solve T(n) = 8T(n/2) + n².** *[nipu bhai mcq clouditorg exam]*  
-   (a) Θ(n²)  
-   (b) Θ(n³)  
-   (c) Θ(n⁴)  
-   (d) Θ(n² log n)
-
-   answer: b — Θ(n³)
-   explanation: n^(log_2 8) = n³ is larger than n², so T(n) = Θ(n³).
-
-35. **An element of an array X is called a leader if it is greater than all elements to its right. The best algorithm to find all leaders** *[nipu bhai mcq clouditorg exam]*  
-   (a) Solves it in linear time using a left-to-right pass  
-   (b) Solves it in linear time using a right-to-left pass  
-   (c) Solves it using divide and conquer in Θ(n log n) time  
-   (d) Solves it in Θ(n²) time
-
-   answer: b — Solves it in linear time using a right-to-left pass
-   explanation: Scan from the right end while keeping the largest value seen so far. Any element greater than that maximum is a leader, and the maximum is then updated. One pass gives O(n).
-
-36. **Consider this C fragment, where i, j and n are integers:** *[nipu bhai mcq clouditorg exam]*  
-   ```c
-   for (i = n, j = 0; i > 0; i /= 2, j += i);
-   Let val(j) be the value of j after the loop ends. Which is true?
-   ```
-   (a) val(j) = Θ(log n)  
-   (b) val(j) = Θ(√n)  
-   (c) val(j) = Θ(n)  
-   (d) val(j) = Θ(n log n)
-
-   answer: c — val(j) = Θ(n)
-   explanation: Each iteration halves i and then adds it to j, so j = n/2 + n/4 + n/8 + ... + 1, a geometric series just under n. The loop runs about log n times, but j sums the values of i, so val(j) = Θ(n).
-
-37. **What is the time complexity of the nested for-loop code?** *[nipu bhai mcq clouditorg exam]*  
-   (a) O(n)  
-   (b) O(n log n)  
-   (c) O(n²)  
-   (d) O(log n)
-
-   answer: c — O(n²)
-   explanation: The two nested loops each run n times, so the time complexity is O(n²).
-
-38. **Solve T(n) = 2T(n/2) + n.** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
-   (a) Θ(n log n)  
-   (b) Θ(n²)  
-   (c) Θ(log n)  
-   (d) Θ(n)
-
-   answer: a — Θ(n log n)  
-   explanation: n^(log₂2) = n matches f(n) = n, so the Master theorem gives Θ(n log n).
-
-39. **Solve T(n) = 4T(n/2) + n².** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
-   (a) Θ(n²)  
-   (b) Θ(n³)  
-   (c) Θ(n log n)  
-   (d) Θ(n² log n)
-
-   answer: d — Θ(n² log n)  
-   explanation: n^(log₂ 4) = n² matches f(n) = n², so T(n) = Θ(n² log n).
-
 ## Dynamic Programming & Greedy (39)
-
 
 1. **An algorithm which uses the past results and uses them to find the new results is ____** *[nipu bhai mcq 143]*  
    (a) Brute Force  
@@ -1804,7 +1987,6 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
 
 ## Algorithm Design Paradigms (29)
 
-
 1. **An algorithm in which we divide the problem into subproblems and then we combine the subsolutions to form a solution to is known as ____________** *[nipu bhai mcq 142]*  
    (a) Brute Force  
    (b) Divide and Conquer  
@@ -2114,8 +2296,7 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    answer: c — Merge sort  
    explanation: Merge sort splits the list, sorts the parts and merges them.
 
-## Searching Algorithms (13)
-
+## Searching Algorithms (15)
 
 1. **Where is linear searching used?** *[nipu bhai mcq 150]*  
    (a) Used all the time  
@@ -2234,8 +2415,38 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    answer: b — Linear Search
    explanation: Binary search is inefficient due to no random access; linear search is practical.
 
-## NP-Completeness & Computability (5)
+14. **The Worst case occur in linear search algorithm when ______** *[nipu bhai mcq 727]*  
+   (a) Item is somewhere in the middle of the array  
+   (b) Item is not in the array at all  
+   (c) Item is the last element in the array  
+   (d) Item is the last element in the array or is not there at all
 
+   answer: d — Item is the last element in the array or is not there at all  
+   explanation: The Worst case occur in linear search algorithm when Item is the last element in the array or is not there at all.
+
+15. **Match the following:** *[nipu bhai mcq 734]*  
+   | List - I | List - II |
+   |---|---|
+   | (a) Sequential Search | (i) Dynamic programming principle |
+   | (b)Branch - and - bound | (ii) repeatedly double index |
+   | (c) Exponential Search | (iii) O(LogN) |
+   | (d) Binary Search | (iv)O(N) |
+   | | (a) | (b) | (c) | (d) |
+   |---|---|---|---|---|
+   | (1) | (i) | (iv) | (iii) | (ii) |
+   | (2) | (iv) | (i) | (ii) | (iii) |
+   | (3) | (i) | (iv) | (ii) | (iii) |
+   | (4) | (iv) | (ii) | (i) | (iii) |
+
+   (a) (1)  
+   (b) (2)  
+   (c) (3)  
+   (d) (4)
+
+   answer: b — (2)  
+   explanation: Sequential Search takes O(N) time complexity for doing the search operation. For branch and bound search Dynamic programming principle can be used to discard redundant partial paths. In Exponential Search, we repeatedly double the index until either i is greater than or equal to the length of the array or the value at index i is greater than or equal to the target value x. Binary Search takes O(LogN) time complexity for doing the search operation. So, option (B) is correct.
+
+## NP-Completeness & Computability (6)
 
 1. **A problem in NP is NP-complete if** *[nipu bhai mcq 164]*  
    (a) It can be reduced to the 3-SAT problem in polynomial time.  
@@ -2282,8 +2493,16 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    answer: b — A is in P
    explanation: Solve A by reducing it to B and calling B's polynomial algorithm.
 
-## String Matching & Computational Geometry (4)
+6. **Which of the following is true about NP-Complete and NP-Hard problems.** *[nipu bhai mcq 735]*  
+   (a) If we want to prove that a problem X is NP-Hard, we take a known NP-Hard problem Y and reduce Y to X  
+   (b) The first problem that was proved as NP-complete was the circuit satisfiability problem.  
+   (c) NP-complete is a subset of NP Hard  
+   (d) All of the above
 
+   answer: d — All of the above  
+   explanation: 23. Consider the following statements about sorting algorithms: 1. Merge Sort has O(n log n) worst-case time complexity. 2. Standard Quick Sort can have O(n²) worst-case time complexity.
+
+## String Matching & Computational Geometry (4)
 
 1. **Which of the following is NOT a string matching algorithm?** *[nipu bhai mcq 178]*  
    (a) Rabin-Karp  
@@ -2322,7 +2541,6 @@ MCQ **practice questions** for **Algorithm** — with answers and explanations. 
    explanation: Graham's scan first sorts the points by angle in O(n log n), then builds the hull in O(n).
 
 ## Parallel Algorithms & Speedup (3)
-
 
 1. **Which of the following problems is often solved using parallel algorithms?** *[nipu bhai mcq 178]*  
    (a) Matrix Multiplication  

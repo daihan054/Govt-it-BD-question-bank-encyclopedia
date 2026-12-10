@@ -1,15 +1,15 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 263 questions
+**Table of Contents** — 9 subtopics · 299 questions
 
 MCQ **practice questions** for **C Programming** — with answers and explanations. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [Output Tracing (46)](#output-tracing-46)
-- [Arrays & Functions (41)](#arrays--functions-41)
-- [Operators & Expressions (40)](#operators--expressions-40)
-- [Data Types & Variables (37)](#data-types--variables-37)
-- [Programming Concepts (31)](#programming-concepts-31)
-- [Pointers & Memory Allocation (30)](#pointers--memory-allocation-30)
-- [Control Statements & Loops (21)](#control-statements--loops-21)
+- [Output Tracing (55)](#output-tracing-55)
+- [Arrays & Functions (50)](#arrays--functions-50)
+- [Operators & Expressions (43)](#operators--expressions-43)
+- [Data Types & Variables (43)](#data-types--variables-43)
+- [Programming Concepts (36)](#programming-concepts-36)
+- [Pointers & Memory Allocation (33)](#pointers--memory-allocation-33)
+- [Control Statements & Loops (22)](#control-statements--loops-22)
 - [Storage Classes & Scope (12)](#storage-classes--scope-12)
 - [Recursion (5)](#recursion-5)
 
@@ -17,8 +17,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
 
 ---
 
-## Output Tracing (46)
-
+## Output Tracing (55)
 
 1. **The following program:** *[nipu bhai mcq 34]*  
    ```c
@@ -37,7 +36,7 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — Printing of starting address of the function main
    explanation: A function name used without () gives the function's address, so %u prints the starting address of main.
 
-2. **The statement printf("%d", 10? 0? 5: 11: 12); prints** *[nipu bhai mcq 42], [nipu bhai mcq clouditorg exam]*  
+2. **The statement printf("%d", 10? 0? 5: 11: 12); prints** *[nipu bhai mcq 42], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 719]*  
    (a) 10  
    (b) 0  
    (c) 12  
@@ -714,8 +713,154 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — ab7  
    explanation: printf("ab") prints ab and returns 2. Since 2 > 1 is true, i = 7, so the output is ab7.
 
-## Arrays & Functions (41)
+47. **The statement printf(“%c”, 100); will print?** *[nipu bhai mcq 719]*  
+   (a) prints 100  
+   (b) print garbage  
+   (c) prints ASCII equivalent of 100  
+   (d) None of the above
 
+   answer: c — prints ASCII equivalent of 100  
+   explanation: `%c` tells printf to treat the value as a character code, so 100 is printed as the character whose ASCII code is 100 — the letter d. The number itself is not printed.
+
+48. **What will be the output of the following statements ?** *[nipu bhai mcq 720]*  
+   ```c
+   int a = 5, b = 2, c = 10, i = a>b
+   void main()
+   { printf(“hello”); main(); }
+   ```
+
+   (a) 1  
+   (b) 2  
+   (c) infinite number of times  
+   (d) none of these
+
+   answer: c — infinite number of times  
+   explanation: `main()` calls itself at the end of its own body, and there is no condition to stop it, so the recursion never ends and “hello” is printed again and again — an infinite number of times — until the stack overflows.
+
+49. **What will be the output of the following program ?** *[nipu bhai mcq 721]*  
+   ```c
+   #include
+   void main()
+   {
+   int a = 36, b = 9;
+   printf(“%d”, a >> a / b-2);
+   }
+   ```
+
+   (a) 9  
+   (b) 7  
+   (c) 5  
+   (d) none of these
+
+   answer: a — 9  
+   explanation: `>>` has lower precedence than `/` and `-`, so `a >> a / b - 2` means `a >> ((a / b) - 2)`. With a = 36 and b = 9 that is 36 >> (4 − 2) = 36 >> 2 = 9, since shifting right by 2 divides by 4.
+
+50. **Find the output of the following program. void main() { int i=01289; printf("%d", i); }** *[nipu bhai mcq 720]*  
+   (a) 0289  
+   (b) Syntax error  
+   (c) 713  
+   (d) 0713
+
+   answer: b — Syntax error  
+   explanation: The prefix 0 in an integer value indicates octal value. In octal value use of 8 and 9 is not allowed and hence the error.
+
+51. **What is the output?** *[nipu bhai mcq 724]*  
+   ```c
+   void main()
+   {
+   int a=10,b=20;
+   char x=1,y=0;
+   if(a,b,x,y)
+   {
+   printf(“EXAM”);
+   }
+   }
+   ```
+
+   (a) XAM is printed  
+   (b) exam is printed  
+   (c) Compiler Error  
+   (d) Nothing is printed
+
+   answer: d — Nothing is printed  
+   explanation: main() ```c main() { struct { int i; }xyz; (\*xyz)->i=10; printf(“%d”,xyz.i); } ```
+
+52. **What is the output of this program?** *[nipu bhai mcq 725]*  
+   (a) program will not compile  
+   (b) 10  
+   (c) god only knows  
+   (d) address of I
+
+   answer: b — 10  
+   explanation: The keyed answer is (b) 10. NOTE: the book printed this question without the program listing it refers to, so as printed the question cannot be worked out — the code must be restored before this question is used.
+
+53. **What will be the output of the following program ?** *[nipu bhai mcq 721]*  
+   ```c
+   #include
+   void main()
+   { int a = 2;
+   switch(a)
+   { case 1:
+   printf(“goodbye”); break;
+   case 2:
+   continue;
+   case 3:
+   printf(“bye”);
+   }
+   }
+   ```
+
+   (a) error  
+   (b) goodbye  
+   (c) bye  
+   (d) byegoodbye
+
+   answer: a — error  
+   explanation: `continue` may only be used inside a loop. Here it appears inside a switch with no surrounding loop, so the program does not compile — the answer is an error. (Inside a switch you end a case with `break`, not `continue`.)
+
+54. **What is the output of the following code?** *[nipu bhai mcq 724]*  
+   ```c
+   #include <stdio.h>
+   int main() {
+   int a[2][3] = {
+   {1, 2, 3},
+   {4, 5, 6}
+   };
+   int (*p)[3] = a;
+   printf("%d %d %d", **p, *(*(p + 1) + 2), *(*p + 1));
+   return 0;
+   }
+   ```
+
+   (a) 1 5 21 5 2  
+   (b) 1 6 21 6 2  
+   (c) 4 6 24 6 2  
+   (d) 1 6 31 6 3
+
+   answer: b — 1 6 21 6 2  
+   explanation: Here, int (\\*p)[3] = a; means p is a pointer to an array of 3 integers. So, p points to the first row of the 2D array. The array is: a[0][0] = 1, a[0][1] = 2, a[0][2] = 3 a[1][0] = 4, a[1][1] = 5, a[1][2] = 6 Now, \\*\\*p means first row, first element. So, \\*\\*p = a[0][0] = 1 Next, ((p + 1) + 2) Here, p + 1 moves to the second row. So, \\*(p + 1) represents row 1. Then, \\*(p + 1) + 2\\* points to a[1][2] So, ((p + 1) + 2) = a[1][2] = 6 Next, \\*(\\*p + 1) Here, \\*p represents the first row. So, \\*p + 1 points to a[0][1] Therefore, \\*(\\*p + 1) = a[0][1] = 2 \*\*Output : 1 6 2\*\*
+
+55. **What is the output of the following code?** *[nipu bhai mcq 722]*  
+   ```c
+   #include <stdio.h>
+   int main() {
+   int a[10] = {10, 11, 12, 13, 14, 15, 16, 17, 18, 19};
+   int *b = a + 4;
+   int *c = &(a[4]);
+   printf("%d %d %d", *b, *c, b == c);
+   return 0;
+   }
+   ```
+
+   (a) 14 14 1  
+   (b) 14 14 0  
+   (c) 4 4 1  
+   (d) Compilation error
+
+   answer: a — 14 14 1  
+   explanation: \*\*Solution :\*\* \*\*Array a[10]\*\* | Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | |---|---|---|---|---|---|---|---|---|---|---| | Value | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | | Address | 1000 | 1004 | 1008 | 1012 | 1016 | 1020 | 1024 | 1028 | 1032 | 1036 | | Pointer b | | Pointer c | |---|---|---| | Stores Address: 1016<br>Points to: a[4]<br>Reason: b = a + 4 | Both b and c hold the same address (1016) and point to a[4]. | Stores Address: 1016<br>Points to: a[4]<br>Reason: c = &(a[4]) | \*\*Note:\*\* a + 4 and &a[4] both represent the address of a[4], not the value 4. Here, a + 4 means address of a[4] So, b = a + 4 means b points to a[4] . Also, c = &(a[4]) directly means c points to a[4]. So both b and c point to the same array element. Now, a[4] = 14 Therefore, \\*b = 14 and \\*c = 14 Since both pointers store the same address, b == c is true. In C, true is printed as 11. ∴ Output : 14 14 1
+
+## Arrays & Functions (50)
 
 1. **Choose the false statements** *[nipu bhai mcq 52]*  
    (a) Array stores data of the same type  
@@ -1183,8 +1328,90 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — int
    explanation: main() typically returns int in standard C
 
-## Operators & Expressions (40)
+42. **Which of the following function is more appropriate for reading in a multi-word string?** *[nipu bhai mcq 725]*  
+   (a) printf()  
+   (b) scanf()  
+   (c) gets()  
+   (d) puts()
 
+   answer: c — gets()  
+   explanation: gets(); collects a string of characters terminated by a new line from the standard input stream stdin
+
+43. **Out of fgets() and gets() which function is safe to use?** *[nipu bhai mcq 726]*  
+   (a) gets()  
+   (b) fgets()  
+   (c) ==  
+   (d) None of the above
+
+   answer: b — fgets()  
+   explanation: Because, In fgets() we can specify the size of the buffer into which the string supplied will be stored.
+
+44. **If the two strings are identical, then strcmp() function returns** *[nipu bhai mcq 725]*  
+   (a) -1  
+   (b) 1  
+   (c) 0  
+   (d) Yes
+
+   answer: c — 0  
+   explanation: Declaration: strcmp(const char \\*s1, const char\\*s2); The strcmp return an int value that is if s1 < s2 returns a value < 0 if s1 == s2 returns 0 if s1 > s2 returns a value > 0
+
+45. **What will happen if in a C program you assign a value to an array element whose subscript exceeds the size of array?** *[nipu bhai mcq 722]*  
+   (a) The element will be set to 0.  
+   (b) The compiler would report an error.  
+   (c) The program may crash if some important data gets overwritten.  
+   (d) The array size would appropriately grow.
+
+   answer: c — The program may crash if some important data gets overwritten.  
+   explanation: If the index of the array size is exceeded, the program will crash. Hence "option c" is the correct answer. But the modern compilers will take care of this kind of errors. \*\*Example:\*\* Run the below program, it will crash in Windows (TurboC Compiler)
+
+46. **What is function?** *[nipu bhai mcq 721]*  
+   (a) Function is a block of statements that perform some specific task.  
+   (b) Function is the fundamental modular unit. A function is usually designed to perform a specific task.  
+   (c) Function is a block of code that performs a specific task. It has a name and it is reusable  
+   (d) All the above
+
+   answer: d — All the above  
+   explanation: A function is a named, reusable block of code written to perform one specific task, and it is the basic modular unit of a C program. All three statements describe it, so the answer is all of the above.
+
+47. **The Default Parameter Passing Mechanism is called as** *[nipu bhai mcq 721]*  
+   (a) Call by Value  
+   (b) Call by Reference  
+   (c) Call by Address  
+   (d) Call by Name
+
+   answer: a — Call by Value  
+   explanation: C passes arguments by value by default: the function receives a copy of each argument, so changing the parameter inside the function does not change the caller's variable. To change the original you must pass its address (pass a pointer).
+
+48. **int testarray[3][2][2] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12};** *[nipu bhai mcq 722]*  
+   What value does testarray[2][1][0] in the sample code above contain? [nipu bhai mcq 722]
+
+   (a) 11  
+   (b) 7  
+   (c) 5  
+   (d) 9
+
+   answer: a — 11  
+   explanation: The initializer fills the array in row-major order, so testarray[i][j][k] holds the value at position i×4 + j×2 + k (counting from 0). For [2][1][0] that is 2×4 + 1×2 + 0 = 10, so it holds the eleventh value, 11.
+
+49. **Prototype of a function means ______** *[nipu bhai mcq 725]*  
+   (a) Name of Function  
+   (b) Output of Function  
+   (c) Declaration of Function  
+   (d) Input of a Function
+
+   answer: c — Declaration of Function  
+   explanation: A prototype is the declaration of a function: it states the function's name, its return type and the types of its parameters, so the compiler can check every call even before the function's body appears.
+
+50. **What is right way to Initialization array?** *[nipu bhai mcq 720]*  
+   (a) int num[6] = { 2, 4, 12, 5, 45, 5 } ;  
+   (b) int n{} = { 2, 4, 12, 5, 45, 5 } ;  
+   (c) int n{6} = { 2, 4, 12 } ;  
+   (d) int n(6) = { 2, 4, 12, 5, 45, 5 } ;
+
+   answer: a — int num[6] = { 2, 4, 12, 5, 45, 5 } ;  
+   explanation: `int num[6] = { 2, 4, 12, 5, 45, 5 };` is the valid form: square brackets give the size and a brace-enclosed list gives the initial values. Braces or round brackets in place of `[ ]` are not legal C.
+
+## Operators & Expressions (43)
 
 1. **a << 1 is equivalent to** *[nipu bhai mcq 34]*  
    (a) Multiplying a by 2  
@@ -1618,8 +1845,34 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — 11  
    explanation: & has higher precedence than |: (12 & 10) = 8, and 8 | 3 = 11.
 
-## Data Types & Variables (37)
+41. **Which of the following is allowed in a C Arithmetic instruction** *[nipu bhai mcq 719]*  
+   (a) []  
+   (b) {}  
+   (c) ()  
+   (d) None of the above
 
+   answer: c — ()  
+   explanation: C uses only ordinary parentheses ( ) to group parts of an arithmetic expression. Square brackets belong to arrays and braces mark a block of statements, so neither can be used for grouping in an arithmetic instruction.
+
+42. **Which of the following shows the correct hierarchy of arithmetic operations in C** *[nipu bhai mcq 720]*  
+   (a) / + \\* –  
+   (b) \\* – / +  
+   (c) + – / \\*  
+   (d) \\* / + –
+
+   answer: d — \\* / + –  
+   explanation: In C, multiplication and division are evaluated first (they have the same, higher precedence and run left to right), and addition and subtraction come after them. So the order is \* / then + −.
+
+43. **Bitwise operators can operate upon?** *[nipu bhai mcq 721]*  
+   (a) double and chars  
+   (b) floats and doubles  
+   (c) int and floats  
+   (d) ints and chars
+
+   answer: d — ints and chars  
+   explanation: Bitwise operators work on the individual bits of an integer value, so their operands must be integral types — int (and its short/long/unsigned variants) and char. They cannot be applied to float or double.
+
+## Data Types & Variables (43)
 
 1. **Which of the following is true for variable names in C?** *[nipu bhai mcq 32]*  
    (a) They can contain alphanumeric characters as well as special characters  
@@ -1988,8 +2241,61 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: d — 24 bytes  
    explanation: a(4) + b(1) + 3 padding = 8, c(8) = 16, d(1) + 7 padding = 24.
 
-## Programming Concepts (31)
+38. **Which one is not a reserve keyword in C Language?** *[nipu bhai mcq 725]*  
+   (a) auto  
+   (b) main  
+   (c) case  
+   (d) register
 
+   answer: b — main  
+   explanation: `main` is not a reserved keyword in C — it is just the name the runtime looks for to start the program, and you could legally use it as an identifier. `auto`, `case` and `register` are all C keywords.
+
+39. **A C variable cannot start with** *[nipu bhai mcq 719], [nipu bhai mcq 720]*  
+   (a) An alphabet  
+   (b) A number  
+   (c) A special symbol other than underscore  
+   (d) both (b) and (c)
+
+   answer: d — both (b) and (c)  
+   explanation: A C identifier must begin with a letter or an underscore. So it cannot start with a digit, and it cannot start with any special symbol other than the underscore — both (b) and (c) are forbidden.
+
+40. **Which is the right way to declare constant in C?** *[nipu bhai mcq 719]*  
+   (a) int constant var =10;  
+   (b) int const var = 10;  
+   (c) const int var = 10;  
+   (d) B & C Both
+
+   answer: d — B & C Both  
+   explanation: The const qualifier may be written before or after the type, so both `int const var = 10;` and `const int var = 10;` are valid and mean the same thing. `int constant var = 10;` is wrong because `constant` is not a C keyword.
+
+41. **Which one of the following is not a valid identifier?** *[nipu bhai mcq 720]*  
+   (a) \_examveda  
+   (b) 1examveda  
+   (c) exam\_veda  
+   (d) examveda1
+
+   answer: b — 1examveda  
+   explanation: `1examveda` is invalid because an identifier may not begin with a digit. The other three begin with an underscore or a letter and contain only letters, digits and underscores, so they are legal.
+
+42. **Which of the following is not a correct variable type?** *[nipu bhai mcq 720]*  
+   (a) float  
+   (b) real  
+   (c) int  
+   (d) double
+
+   answer: b — real  
+   explanation: C has float, int and double, but there is no type called `real`. (Pascal uses `real`; in C you use float or double for real numbers.)
+
+43. **What is the difference between a declaration and a definition of a variable?** *[nipu bhai mcq 720]*  
+   (a) Both can occur multiple times, but a declaration must occur first.  
+   (b) A definition occurs once, but a declaration may occur many times.  
+   (c) Both can occur multiple times, but a definition must occur first.  
+   (d) A declaration occurs once, but a definition may occur many times.
+
+   answer: d — A declaration occurs once, but a definition may occur many times.  
+   explanation: A declaration only tells the compiler the name and type of a variable, so it may appear in many files or many times; a definition actually sets aside storage for it, so it must appear exactly once. NOTE: that is option (b); the book keys option (d), which states it the other way round, so this answer key should be reviewed.
+
+## Programming Concepts (36)
 
 1. **Who developed the C programming language?** *[nipu bhai mcq 24], [nipu bhai mcq clouditorg exam]*  
    (a) Bjarne Stroustrup  
@@ -2322,8 +2628,59 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: d — none of the above
    explanation: Machine and assembly language are low-level; 'Japan language' is not a programming language, so none of the options is a high-level language.
 
-## Pointers & Memory Allocation (30)
+32. **The number of tokens in the following C statement** *[nipu bhai mcq 618], [nipu bhai mcq 619], [nipu bhai mcq 629], [nipu bhai mcq 630]*  
+   printf("%d, &i = %x", i,&i);
 
+   (a) 3  
+   (b) 26  
+   (c) 10  
+   (d) 21
+
+   answer: c — 10  
+   explanation: Number of tokens in C statement is 10 Printf("%d, & /=%x i, & i)
+
+33. **Which of the following operations can be performed on the file "NOTES.TXT" using the below code?** *[nipu bhai mcq 726]*  
+   ```c
+   FILE *fp;
+   fp = fopen("NOTES.TXT", "r+");
+   ```
+
+   (a) Reading  
+   (b) Writing  
+   (c) Appending  
+   (d) Read and Write
+
+   answer: d — Read and Write  
+   explanation: r+ Open an existing file for update (reading and writing).
+
+34. **What is C Tokens?** *[nipu bhai mcq 721]*  
+   (a) The smallest individual units of c program  
+   (b) The basic element recognized by the compiler  
+   (c) The largest individual units of program  
+   (d) a & b Both
+
+   answer: d — a & b Both  
+   explanation: Tokens are the smallest individual units of a C program — keywords, identifiers, constants, strings, operators and punctuation — and they are exactly the elements the compiler recognises while scanning the source. Both descriptions say the same thing, so the answer is both.
+
+35. **Standard ANSI C recognizes ______ number of keywords?** *[nipu bhai mcq 720]*  
+   (a) 30  
+   (b) 32  
+   (c) 24  
+   (d) 36
+
+   answer: b — 32  
+   explanation: Standard ANSI C (C89/C90) defines 32 reserved keywords, such as int, for, while, return and struct. Later standards added a few more, but 32 is the number asked for in exams.
+
+36. **C was primarily developed as** *[nipu bhai mcq 719]*  
+   (a) System programming language  
+   (b) General purpose language  
+   (c) Data processing language  
+   (d) None of the above.
+
+   answer: a — System programming language  
+   explanation: Dennis Ritchie created C at Bell Labs to write the UNIX operating system, so it was primarily a system programming language. It gives direct access to memory and hardware, which is exactly what system software needs. (C is used for general purpose work today, but that was not its original purpose.)
+
+## Pointers & Memory Allocation (33)
 
 1. **Which of the following is false?** *[nipu bhai mcq 34]*  
    (a) Address is the numeric value associated with a memory location.  
@@ -2680,8 +3037,34 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: c — 9  
    explanation: p points to a[1]. \*(p+2) = a[3] = 12 and p[-1] = a[0] = 3, so 12 - 3 = 9.
 
-## Control Statements & Loops (21)
+31. **The ________ memory allocation function modifies the previous allocated space.** *[nipu bhai mcq 721]*  
+   (a) calloc  
+   (b) free  
+   (c) malloc  
+   (d) realloc
 
+   answer: d — realloc  
+   explanation: `realloc()` changes the size of a block that was already allocated by `malloc()` or `calloc()`, keeping the existing data and returning a pointer to the resized block. `free()` releases memory, and malloc/calloc allocate fresh blocks.
+
+32. **A pointer is** *[nipu bhai mcq 725]*  
+   (a) A keyword used to create variables  
+   (b) A variable that stores address of an instruction  
+   (c) A variable that stores address of other variable  
+   (d) All of the above
+
+   answer: c — A variable that stores address of other variable  
+   explanation: A pointer is a variable whose value is the memory address of another variable. Through that address the pointer can read or change the variable it points to, which is how C handles arrays, strings and dynamic memory.
+
+33. **Specify the 2 library functions to dynamically allocate memory?** *[nipu bhai mcq 726]*  
+   (a) malloc() and memalloc()  
+   (b) malloc() and memalloc()  
+   (c) malloc() and calloc()  
+   (d) memalloc() and faralloc()
+
+   answer: c — malloc() and calloc()  
+   explanation: The two standard library functions for dynamic allocation are `malloc()`, which gives one uninitialised block, and `calloc()`, which gives a zero-filled block for a number of items. `memalloc()` and `faralloc()` are not standard C functions.
+
+## Control Statements & Loops (22)
 
 1. **Unrestricted use of goto is harmful, because it** *[nipu bhai mcq 173]*  
    (a) Makes debugging difficult  
@@ -2935,8 +3318,16 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    answer: a — 5  
    explanation: i takes the values 1, 3, 9, 27, 81; the next value 243 is greater than 100.
 
-## Storage Classes & Scope (12)
+22. **Which one of the following sentences is true ?** *[nipu bhai mcq 719]*  
+   (a) The body of a while loop is executed at least once.  
+   (b) The body of a do … while loop is executed at least once.  
+   (c) The body of a do … while loop is executed zero or more times.  
+   (d) A for loop can never be used in place of a while loop.
 
+   answer: b — The body of a do … while loop is executed at least once.  
+   explanation: A do … while loop tests its condition after running the body, so the body always runs at least once. A while loop tests first, so its body may run zero times.
+
+## Storage Classes & Scope (12)
 
 1. **The value of an automatic variable that is declared but not initialized will be** *[nipu bhai mcq 43]*  
    (a) 0  
@@ -3062,7 +3453,6 @@ MCQ **practice questions** for **C Programming** — with answers and explanatio
    explanation: extern tells compiler variable is defined in another file, implies global scope and external linkage.
 
 ## Recursion (5)
-
 
 1. **FORTRAN implementation do not permit recursion because** *[nipu bhai mcq 44]*  
    (a) They use static allocation for variables.  

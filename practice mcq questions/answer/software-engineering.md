@@ -1,22 +1,21 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 257 questions
+**Table of Contents** — 7 subtopics · 275 questions
 
 MCQ **practice questions** for **Software Engineering** — with answers and explanations. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
-- [SDLC Models (61)](#sdlc-models-61)
-- [Software Engineering Fundamentals (56)](#software-engineering-fundamentals-56)
+- [SDLC Models (65)](#sdlc-models-65)
+- [Software Engineering Fundamentals (57)](#software-engineering-fundamentals-57)
 - [Cost Estimation & COCOMO (34)](#cost-estimation--cocomo-34)
 - [Software Requirements Engineering (32)](#software-requirements-engineering-32)
-- [Software Design & Metrics (30)](#software-design--metrics-30)
-- [Software Quality & Reliability (25)](#software-quality--reliability-25)
-- [Software Testing (19)](#software-testing-19)
+- [Software Testing (31)](#software-testing-31)
+- [Software Design & Metrics (29)](#software-design--metrics-29)
+- [Software Quality & Reliability (27)](#software-quality--reliability-27)
 
 <!-- TOC END -->
 
 ---
 
-## SDLC Models (61)
-
+## SDLC Models (65)
 
 1. **Spiral Model was developed by** *[nipu bhai mcq 397]*  
    (a) Bev Little wood  
@@ -609,8 +608,43 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: b — Design
    explanation: The usual order is requirements, design, implementation, testing, maintenance.
 
-## Software Engineering Fundamentals (56)
+62. **The first step of the implementation phase is** *[nipu bhai mcq 755]*  
+   (a) select the computer  
+   (b) announce the implementation project  
+   (c) implementation planning  
+   (d) prepare physical facilities
 
+   answer: c — implementation planning  
+   explanation: The implementation phase begins with implementation planning — deciding the tasks, the schedule, the people and the resources. Announcing the project, choosing the computer and preparing the site all follow that plan.
+
+63. **Includes acquisition testing, training and conversion to a new system** *[nipu bhai mcq 755]*  
+   (a) computer industry  
+   (b) implementation process  
+   (c) Hardware  
+   (d) software
+
+   answer: c — Hardware  
+   explanation: Acquiring the equipment, testing it, training the users and converting over to the new system are the activities of the implementation process. NOTE: the book keys “Hardware”, which does not fit the description — the implementation process option is the right one.
+
+64. **Modifying an operational system by adding Internet Web site access would be an example of** *[nipu bhai mcq 755]*  
+   (a) Documentation  
+   (b) systems maintenance  
+   (c) system developments  
+   (d) none of these
+
+   answer: b — systems maintenance  
+   explanation: Adding a web front end to a system that is already running is a change to an existing system, which is systems maintenance. New development means building a system that did not exist before.
+
+65. **A business can prosper in rapidly changing markets while offering its customers individualized solutions to their needs through** *[nipu bhai mcq 755]*  
+   (a) strategic business use of internet technologies  
+   (b) virtual company  
+   (c) agile competitor  
+   (d) total quality mangement
+
+   answer: c — agile competitor  
+   explanation: An agile competitor is a company that can keep prospering in fast-changing markets because it can reconfigure quickly and still offer each customer an individualised solution.
+
+## Software Engineering Fundamentals (57)
 
 1. **Software is** *[nipu bhai mcq 395]*  
    (a) Superset of programs  
@@ -1038,16 +1072,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: d — All of the mentioned  
    explanation: Lack of software ethics and knowledge, as well as corporate management difficulties, are all aspects of Software Development, therefore this is a possibility. Both are due to a lack of sufficient training.
 
-47. **What does ACT stands for in In Boehm model for software maintenance?** *[nipu bhai mcq 424]*  
-   (a) Actual change track  
-   (b) Annual change track  
-   (c) Annual change traffic  
-   (d) Actual change traffic
-
-   answer: c — Annual change traffic
-   explanation: In Boehm's maintenance model, ACT = Annual Change Traffic, the fraction of code changed in a year.
-
-48. **The incorrect activity among the following for the configuration management of a software system is ________** *[nipu bhai mcq 424]*  
+47. **The incorrect activity among the following for the configuration management of a software system is ________** *[nipu bhai mcq 424]*  
    (a) Version management  
    (b) System management  
    (c) Change management  
@@ -1056,7 +1081,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: d — Internship management  
    explanation: The policies and methods for configuration management describe how to track and process proposed system changes, as well as how to select which system components to modify, how to manage various versions of the system and its components, and how to disseminate changes to customers.
 
-49. **________ & ________ are two kinds of software products.** *[nipu bhai mcq 426]*  
+48. **________ & ________ are two kinds of software products.** *[nipu bhai mcq 426]*  
    (a) CAD, CAM  
    (b) Firmware, Embedded  
    (c) Generic, Customised  
@@ -1065,7 +1090,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: c — Generic, Customised  
    explanation: rest all are sub categories/applications of option c.
 
-50. **The work associated with software engineering can be categorized into three generic phases, regardless of application area, project size, or complexity namely the ________ phase which focuses on what, the ________ phase which focuses on how and the ________ phase which focuses on change.** *[nipu bhai mcq 426]*  
+49. **The work associated with software engineering can be categorized into three generic phases, regardless of application area, project size, or complexity namely the ________ phase which focuses on what, the ________ phase which focuses on how and the ________ phase which focuses on change.** *[nipu bhai mcq 426]*  
    i. support
    ii. development
    iii. definition
@@ -1078,7 +1103,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: c — 3, 2, 1
    explanation: The three generic phases are Definition → Development → Support, i.e. iii, ii, i.
 
-51. **Which one of the following is not a fundamental activity for software processes in software engineering ?** *[nipu bhai mcq 426]*  
+50. **Which one of the following is not a fundamental activity for software processes in software engineering ?** *[nipu bhai mcq 426]*  
    (a) Software Verification  
    (b) Software Validation  
    (c) Software design and implementation  
@@ -1087,7 +1112,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: a — Software Verification  
    explanation: Software Verification is accounted for in implementation & testing activity.
 
-52. **________ is not among the eight principles followed by the Software Code of Ethics and Professional Practice.** *[nipu bhai mcq 428]*  
+51. **________ is not among the eight principles followed by the Software Code of Ethics and Professional Practice.** *[nipu bhai mcq 428]*  
    (a) PRODUCT  
    (b) ENVIRONMENT  
    (c) PUBLIC  
@@ -1104,7 +1129,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    7. COLLEAGUES  
    8. SELF
 
-53. **Which of the following are CASE tools?** *[nipu bhai mcq 428]*  
+52. **Which of the following are CASE tools?** *[nipu bhai mcq 428]*  
    (a) Central Repository  
    (b) Integrated Case Tools  
    (c) Upper Case Tools  
@@ -1113,7 +1138,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: d — All of the mentioned  
    explanation: CASE tools can be divided into Central Repository, Integrated Case Tools, Upper Case Tools, and Lower Case Tools based on their use at a particular SDLC stage.
 
-54. **Which of the following is not a part of Software evolution?** *[nipu bhai mcq 428]*  
+53. **Which of the following is not a part of Software evolution?** *[nipu bhai mcq 428]*  
    (a) Re-engineering activities  
    (b) Maintenance activities  
    (c) Development activities  
@@ -1122,7 +1147,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: d — Negotiating with client  
    explanation: The study and management of the process of making changes to software through time is referred to as software evolution. As a result, the remaining three alternatives are available.
 
-55. **Which of the following manuals is a user documentation?** *[nipu bhai mcq 428]*  
+54. **Which of the following manuals is a user documentation?** *[nipu bhai mcq 428]*  
    (a) SRS Software Requirement Specification  
    (b) SDD Software Design Document  
    (c) System Overview  
@@ -1131,7 +1156,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: c — System Overview  
    explanation: System overview provides general description of the system's functions.
 
-56. **Which tools are used to modify online database systems?** *[nipu bhai mcq 428]*  
+55. **Which tools are used to modify online database systems?** *[nipu bhai mcq 428]*  
    (a) Reverse engineering specification tools  
    (b) Code restructuring and analysis tools  
    (c) Test management tools  
@@ -1140,8 +1165,25 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: d — online system re-engineering tools  
    explanation: For example these tools convert IDMS or DB2 files into entity-relationship format.
 
-## Cost Estimation & COCOMO (34)
+56. **Planning and controlling data centre operations, is** *[nipu bhai mcq 755]*  
+   (a) operations management  
+   (b) data center  
+   (c) development center  
+   (d) information center
 
+   answer: a — operations management  
+   explanation: Planning and controlling the day-to-day running of a data centre — scheduling jobs, staffing shifts, monitoring hardware — is operations management.
+
+57. **Maintenance, conversion, training and business position are examples. Select one answer** *[nipu bhai mcq 755]*  
+   (a) IS service  
+   (b) end user resistance  
+   (c) conversion methods  
+   (d) system testing
+
+   answer: a — IS service  
+   explanation: Maintenance, conversion, training and business positioning are all services an information systems department provides to the organisation, so they are examples of IS services.
+
+## Cost Estimation & COCOMO (34)
 
 1. **Effort is measured in terms of:** *[nipu bhai mcq 396]*  
    (a) Person-months  
@@ -1483,7 +1525,6 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
 
 ## Software Requirements Engineering (32)
 
-
 1. **Which one is not a step of requirement engineering?** *[nipu bhai mcq 399]*  
    (a) Requirements elicitation  
    (b) Requirements analysis  
@@ -1772,8 +1813,323 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: c — Performance
    explanation: Response-time targets describe performance.
 
-## Software Design & Metrics (30)
+## Software Testing (31)
 
+1. **Software testing is** *[nipu bhai mcq 404]*  
+   (a) The process of demonstrating that errors are not present  
+   (b) The process of establishing confidence that a program does what it is supposed to do.  
+   (c) The process of executing a program to show it is working as per specifications.  
+   (d) The process of executing a program with the intent of finding errors.
+
+   answer: d — The process of executing a program with the intent of finding errors.
+   explanation: Testing (Myers) is running a program to find errors.
+
+2. **Software mistakes during coding are known as:** *[nipu bhai mcq 409], [nipu bhai mcq 756]*  
+   (a) Failures  
+   (b) Defects  
+   (c) Bugs  
+   (d) Errors
+
+   answer: c — Bugs
+   explanation: Mistakes made in code are commonly called bugs.
+
+3. **Functional testing is known as:** *[nipu bhai mcq 409]*  
+   (a) Structural testing  
+   (b) Behavior testing  
+   (c) Regression testing  
+   (d) None of the above
+
+   answer: b — Behavior testing
+   explanation: Functional (black-box) testing checks the system's behaviour, so it is also called behaviour testing.
+
+4. **Regression testing is primarily related to:** *[nipu bhai mcq 409]*  
+   (a) Functional testing  
+   (b) Data flow testing  
+   (c) Development testing  
+   (d) Maintenance testing
+
+   answer: d — Maintenance testing
+   explanation: Regression testing is done during maintenance after a change, to check that old features still work.
+
+5. **Match the following:** *[nipu bhai mcq 413]*  
+
+   | List-I | List-II |
+   |---|---|
+   | A. Unit test | 1. Requirements |
+   | B. System test | 2. Design |
+   | C. Validation test | 3. Code |
+   | D. Integration test | 4. System Engineering |
+
+   Which of the following is true?
+
+   (a) A-2, B-3, C-4, D-1  
+   (b) A-1, B-2, C-4, D-3  
+   (c) A-3, B-4, C-1, D-2  
+   (d) None of the above
+
+   answer: c — A-3, B-4, C-1, D-2  
+   explanation: A. Unit test – 3. Code: Unit tests are performed on individual units of the source code.
+   B. System test – 4. System Engineering: System testing is a comprehensive activity that verifies the entire software system.  
+   C. Validation test – 1. Requirements: Validation testing's main purpose is to confirm that the software meets the specified user requirements and that the correct product has been built.  
+   D. Integration test – 2. Design: Integration testing focuses on verifying the interactions and interfaces between different modules or components, which are defined by the architectural design of the system.
+
+6. **Black Box testing is done** *[nipu bhai mcq 414]*  
+   (a) To show that software is operational at its interfaces i.e. input and output  
+   (b) To examine internal details of code  
+   (c) At client side  
+   (d) None of above
+
+   answer: a — To show that software is operational at its interfaces i.e. input and output  
+   explanation: Black box testing, also known as functional testing, is a software testing method in which the internal structure, design, and implementation details of the system under test are completely unknown to the tester.
+
+7. **Which of the following is used for test data generation?** *[nipu bhai mcq 415]*  
+   (a) White Box  
+   (b) Black Box  
+   (c) Boundary-value analysis.  
+   (d) All of the above
+
+   answer: d — All of the above
+   explanation: White-box, black-box and boundary-value analysis are all used to generate test data.
+
+8. **Following is used to demonstrate that the new release of software still performs the old one did by rerunning the old tests:** *[nipu bhai mcq 416]*  
+   (a) Functional testing  
+   (b) Path testing  
+   (c) Stress testing  
+   (d) Regression testing
+
+   answer: d — Regression testing
+   explanation: Rerunning old tests to show a new release still works is regression testing.
+
+9. **To carry out white box testing of a program, its flow chart representation is obtained as shown in the figure below:** *[nipu bhai mcq 416]*  
+   For basis path based testing of this program, its cyclomatic complexity is
+
+   (a) 5  
+   (b) 4  
+   (c) 3  
+   (d) 2
+
+   answer: c — 3  
+   explanation: Number of Nodes(N) = 9
+   Number of Edges(E) = 10  
+   Cyclomatic Complexity = E – N + 2P  
+   = 10 – 9 + 2 × 1  
+   = 3
+
+10. **What is Software Testing?** *[nipu bhai mcq 418]*  
+   (a) Analyzing documentation  
+   (b) Writing code  
+   (c) Executing a system to identify bugs and errors  
+   (d) Compiling source code
+
+   answer: c — Executing a system to identify bugs and errors  
+   explanation: Software testing is the process of running a system or application to find bugs, errors, and defects. The main goal is to ensure that the software meets all functional and technical requirements and performs as expected in different scenarios.
+
+11. **What is User Acceptance Testing (UAT)?** *[nipu bhai mcq 418]*  
+   (a) Debugging system errors  
+   (b) Running automated test execution  
+   (c) Validating business requirements with end-users  
+   (d) Testing system architecture
+
+   answer: c — Validating business requirements with end-users  
+   explanation: User Acceptance Testing (UAT) involves end-users testing the system to confirm it meets their business requirements and expectations. This step ensures that the software delivers the intended value and user experience before deployment and release.
+
+12. **Which of the following tools is primarily used for automating web application testing?** *[nipu bhai mcq 418]*  
+   (a) JMeter  
+   (b) SonarQube  
+   (c) Selenium  
+   (d) Bugzilla
+
+   answer: c — Selenium
+   explanation: Selenium automates web browsers for testing; JMeter is for load testing, SonarQube for code quality and Bugzilla for bug tracking.
+
+13. **Which of the following is not a part of bug report?** *[nipu bhai mcq 421]*  
+   (a) Test case  
+   (b) Output  
+   (c) Software Version  
+   (d) LOC
+
+   answer: d — LOC  
+   explanation: Line of code(LOC) is immaterial during testing, as it is an exhaustive process.
+
+14. **Software Debugging is known as ________________** *[nipu bhai mcq 424]*  
+   (a) identifying the task to be computerized  
+   (b) creating program code  
+   (c) creating the algorithm  
+   (d) finding and correcting errors in the program code
+
+   answer: d — finding and correcting errors in the program code  
+   explanation: Software Debugging is the systematic process of identifying and decreasing the number of bugs or faults in a computer program or a piece of electrical gear so that it behaves as intended.
+
+15. **What is the primary objective of software testing?** *[nipu bhai mcq 427]*  
+   (a) To fix bugs in the software  
+   (b) To develop new features for the software  
+   (c) To identify and ensure the software is free of defects and meets the specified requirements  
+   (d) To improve the speed of the software
+
+   answer: c — To identify and ensure the software is free of defects and meets the specified requirements  
+   explanation: The primary objective of software testing is to:
+   Detect defects or bugs in the software.  
+   Ensure that the software meets functional and non-functional requirements.  
+   Validate that the software works correctly under different conditions.  
+   Other options:  
+   (a) Fixing bugs → This is the role of developers, not testing itself.  
+   (b) Developing new features → Part of software development, not testing.  
+   (d) Improving speed → Could be a side effect, but not the main goal of testing.
+
+16. **Which of the following is a key consideration for Mobile Application Testing?** *[nipu bhai mcq 428]*  
+   (a) Screen size variations  
+   (b) Fast internet  
+   (c) High device storage  
+   (d) Desktop resolution
+
+   answer: a — Screen size variations  
+   explanation: Mobile Application Testing must account for different device types, screen sizes, and resolutions to ensure the app displays correctly on all devices.
+   Other considerations in mobile testing include:  
+   - Battery usage  
+   - Network conditions (2G, 3G, 4G, Wi-Fi)  
+   - Operating system versions  
+   - Touch gestures and sensors  
+   Other options are incorrect:  
+   - (b) Fast internet → Helpful but not a primary testing consideration.  
+   - (c) High device storage → Not critical for testing app functionality.  
+   - (d) Desktop resolution → Relevant for desktop apps, not mobile.
+
+17. **Testing done by real users in the real environment with actual data is** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
+   (a) alpha testing  
+   (b) beta testing  
+   (c) unit testing  
+   (d) smoke testing
+
+   answer: b — beta testing
+   explanation: Alpha is done internally; beta by real users.
+
+18. **Black-box testing checks:** *[nipu bhai mcq clouditorg exam]*  
+   (a) Functionality without knowledge of the internal code  
+   (b) Only the compiler output  
+   (c) Only memory usage  
+   (d) Internal code structure
+
+   answer: a — Functionality without knowledge of the internal code
+   explanation: Black-box testers focus on inputs and expected outputs.
+
+19. **Which testing technique uses knowledge of the internal code structure?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) Black-box testing  
+   (b) Acceptance testing  
+   (c) Beta testing  
+   (d) White-box testing
+
+   answer: d — White-box testing  
+   explanation: White-box tests are designed from the internal logic of the code.
+
+20. **Testing which performed first is ---** *[nipu bhai mcq 756]*  
+   (a) Dynamic testing  
+   (b) Black box testing  
+   (c) White box testing  
+   (d) Static testing
+
+   answer: d — Static testing  
+   explanation: Static testing — reviews, walkthroughs and inspections of the documents and the code — can be done before the program is even runnable, so it comes first. Dynamic testing needs working code to execute.
+
+21. **the testing have been stopped When ______** *[nipu bhai mcq 755]*  
+   (a) the faults have been fixed  
+   (b) all the tests run  
+   (c) the time completed  
+   (d) the risk are resolved
+
+   answer: d — the risk are resolved  
+   explanation: In practice testing stops when the project's risks have been resolved to an acceptable level — no amount of testing can prove a program has no faults, so the decision is a risk decision rather than “all the tests have run”.
+
+22. **______ is not Structural Testing?** *[nipu bhai mcq 756]*  
+   (a) Parallel  
+   (b) Acceptance  
+   (c) Stress  
+   (d) Regression
+
+   answer: b — Acceptance  
+   explanation: Structural testing looks inside the system — parallel, stress and regression testing all exercise its internal behaviour. Acceptance testing is done from the user's point of view against the requirements, so it is not structural.
+
+23. **Verification is ______** *[nipu bhai mcq 756]*  
+   (a) Making sure that it is what the user really wants  
+   (b) Checking that we are building the right system  
+   (c) Checking that we are building the system right  
+   (d) Performed by an independent test team
+
+   answer: c — Checking that we are building the system right  
+   explanation: Verification asks “are we building the system right?” — that is, does the work match the specification at each stage. Validation is the other question, “are we building the right system?”, which checks it against what the user actually needs.
+
+24. **Which one of the following techniques is applied for usability testing?** *[nipu bhai mcq 755]*  
+   (a) White box  
+   (b) Black box  
+   (c) Grey box  
+   (d) All of the mentioned above
+
+   answer: b — Black box  
+   explanation: Usability testing looks at the system from the user's side — how easy the screens, messages and flows are — without looking at the code, so it is a black box technique.
+
+25. **Testing of individual components by the developers are comes under ______** *[nipu bhai mcq 755]*  
+   (a) Integration testing  
+   (b) Validation testing  
+   (c) Unit testing  
+   (d) None of mentioned
+
+   answer: c — Unit testing  
+   explanation: Testing a single module or component, usually written and run by the developer who wrote it, is unit testing. Integration testing comes later, when the units are combined.
+
+26. **Which one is the main focus of acceptance testing.** *[nipu bhai mcq 756]*  
+   (a) testing the system with other systems  
+   (b) testing for a business perspective  
+   (c) finding faults in the system  
+   (d) testing the system with other systems
+
+   answer: b — testing for a business perspective  
+   explanation: Acceptance testing is run for the customer, to confirm the system does what the business needs and can be accepted — so its focus is the business perspective rather than hunting for faults.
+
+27. **Full form of ITG.** *[nipu bhai mcq 756]*  
+   (a) individual testing group  
+   (b) integration testing group  
+   (c) instantaneous test group  
+   (d) independent test group
+
+   answer: d — independent test group  
+   explanation: ITG stands for Independent Test Group: a test team separate from the developers, so that the testing is not biased by the people who wrote the code.
+
+28. **Which of the following is/are White box technique?\** *[nipu bhai mcq 756]*  
+   (a) Statement Testing  
+   (b) Decision Testing  
+   (c) Condition Coverage  
+   (d) All of the mentioned
+
+   answer: d — All of the mentioned  
+   explanation: Statement testing, decision testing, condition coverage all of them uses white box technique.
+
+29. **Alpha testing is done at** *[nipu bhai mcq 756]*  
+   (a) Developer’s end  
+   (b) User’s end  
+   (c) Developer’s & User’s end  
+   (d) None of the mentioned
+
+   answer: a — Developer’s end  
+   explanation: Alpha testing takes place at the developer’s end. Developers observe the users and note problems. Alpha testing is testing of an application when development is about to complete. Minor design changes can still be made as a result of alpha testing.
+
+30. **Boundary value analysis belongs to?** *[nipu bhai mcq 756]*  
+   (a) White Box Testing  
+   (b) Black Box Testing  
+   (c) White Box & Black Box Testing  
+   (d) None of the mentioned
+
+   answer: b — Black Box Testing  
+   explanation: Boundary value analysis is based on testing at the boundaries between partitions and checks the output with expected output.
+
+31. **Which testing checks whether different modules work correctly when integrated?** *[nipu bhai mcq 765]*  
+   (a) Unit Testing  
+   (b) Integration Testing  
+   (c) Acceptance Testing  
+   (d) Regression Testing
+
+   answer: b — Integration Testing  
+   explanation: Integration Testing বিভিন্ন module একসাথে কাজ করছে কি না পরীক্ষা করে। Module A + Module B + Module C Integration Test
+
+## Software Design & Metrics (29)
 
 1. **Which is not a product metric?** *[nipu bhai mcq 396]*  
    (a) Size  
@@ -2036,16 +2392,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: a — Classification
    explanation: Abstraction, coupling (with cohesion — functional independence) and separation of concerns are basic design concepts; classification is not one of them (the source key said Separation of concern, which is wrong).
 
-29. **A good software design should have:** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
-   (a) High cohesion and low coupling  
-   (b) Low cohesion and low coupling  
-   (c) High cohesion and high coupling  
-   (d) Low cohesion and high coupling
-
-   answer: a — High cohesion and low coupling
-   explanation: Modules should be internally focused and minimally dependent on each other.
-
-30. **A control-flow graph has 14 edges and 11 nodes (one connected component). The cyclomatic complexity is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+29. **A control-flow graph has 14 edges and 11 nodes (one connected component). The cyclomatic complexity is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 25  
    (b) 5  
    (c) 4  
@@ -2054,8 +2401,7 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: b — 5  
    explanation: V(G) = E - N + 2P = 14 - 11 + 2 = 5.
 
-## Software Quality & Reliability (25)
-
+## Software Quality & Reliability (27)
 
 1. **Which one is a quality attribute?** *[nipu bhai mcq 401]*  
    (a) Reliability  
@@ -2306,211 +2652,20 @@ MCQ **practice questions** for **Software Engineering** — with answers and exp
    answer: d — High availability usually results in low performance
    explanation: Making a system highly available needs redundancy, replication and health checks, which add overhead and usually lower performance; portability also tends to cost performance (the source key said C, which is doubtful).
 
-## Software Testing (19)
+26. **Which one is the reputed testing standard?** *[nipu bhai mcq 756]*  
+   (a) QAI  
+   (b) M Bridge awards  
+   (c) ISO  
+   (d) Microsoft
 
+   answer: c — ISO  
+   explanation: ISO is the recognised international standards body, and its standards (such as ISO/IEC 29119 for software testing) are the reputed testing standards. QAI is an institute and the others are not standards bodies.
 
-1. **Software testing is** *[nipu bhai mcq 404]*  
-   (a) The process of demonstrating that errors are not present  
-   (b) The process of establishing confidence that a program does what it is supposed to do.  
-   (c) The process of executing a program to show it is working as per specifications.  
-   (d) The process of executing a program with the intent of finding errors.
+27. **______ is not a software quality model.** *[nipu bhai mcq 755]*  
+   (a) McCall model  
+   (b) Boehm model  
+   (c) ISO 9000  
+   (d) ISO 9126
 
-   answer: d — The process of executing a program with the intent of finding errors.
-   explanation: Testing (Myers) is running a program to find errors.
-
-2. **Software mistakes during coding are known as:** *[nipu bhai mcq 409]*  
-   (a) Failures  
-   (b) Defects  
-   (c) Bugs  
-   (d) Errors
-
-   answer: c — Bugs
-   explanation: Mistakes made in code are commonly called bugs.
-
-3. **Functional testing is known as:** *[nipu bhai mcq 409]*  
-   (a) Structural testing  
-   (b) Behavior testing  
-   (c) Regression testing  
-   (d) None of the above
-
-   answer: b — Behavior testing
-   explanation: Functional (black-box) testing checks the system's behaviour, so it is also called behaviour testing.
-
-4. **Regression testing is primarily related to:** *[nipu bhai mcq 409]*  
-   (a) Functional testing  
-   (b) Data flow testing  
-   (c) Development testing  
-   (d) Maintenance testing
-
-   answer: d — Maintenance testing
-   explanation: Regression testing is done during maintenance after a change, to check that old features still work.
-
-5. **Match the following:** *[nipu bhai mcq 413]*  
-
-   | List-I | List-II |
-   |---|---|
-   | A. Unit test | 1. Requirements |
-   | B. System test | 2. Design |
-   | C. Validation test | 3. Code |
-   | D. Integration test | 4. System Engineering |
-
-   Which of the following is true?
-
-   (a) A-2, B-3, C-4, D-1  
-   (b) A-1, B-2, C-4, D-3  
-   (c) A-3, B-4, C-1, D-2  
-   (d) None of the above
-
-   answer: c — A-3, B-4, C-1, D-2  
-   explanation: A. Unit test – 3. Code: Unit tests are performed on individual units of the source code.
-   B. System test – 4. System Engineering: System testing is a comprehensive activity that verifies the entire software system.  
-   C. Validation test – 1. Requirements: Validation testing's main purpose is to confirm that the software meets the specified user requirements and that the correct product has been built.  
-   D. Integration test – 2. Design: Integration testing focuses on verifying the interactions and interfaces between different modules or components, which are defined by the architectural design of the system.
-
-6. **Black Box testing is done** *[nipu bhai mcq 414]*  
-   (a) To show that software is operational at its interfaces i.e. input and output  
-   (b) To examine internal details of code  
-   (c) At client side  
-   (d) None of above
-
-   answer: a — To show that software is operational at its interfaces i.e. input and output  
-   explanation: Black box testing, also known as functional testing, is a software testing method in which the internal structure, design, and implementation details of the system under test are completely unknown to the tester.
-
-7. **Which of the following is used for test data generation?** *[nipu bhai mcq 415]*  
-   (a) White Box  
-   (b) Black Box  
-   (c) Boundary-value analysis.  
-   (d) All of the above
-
-   answer: d — All of the above
-   explanation: White-box, black-box and boundary-value analysis are all used to generate test data.
-
-8. **Following is used to demonstrate that the new release of software still performs the old one did by rerunning the old tests:** *[nipu bhai mcq 416]*  
-   (a) Functional testing  
-   (b) Path testing  
-   (c) Stress testing  
-   (d) Regression testing
-
-   answer: d — Regression testing
-   explanation: Rerunning old tests to show a new release still works is regression testing.
-
-9. **To carry out white box testing of a program, its flow chart representation is obtained as shown in the figure below:** *[nipu bhai mcq 416]*  
-   For basis path based testing of this program, its cyclomatic complexity is
-
-   (a) 5  
-   (b) 4  
-   (c) 3  
-   (d) 2
-
-   answer: c — 3  
-   explanation: Number of Nodes(N) = 9
-   Number of Edges(E) = 10  
-   Cyclomatic Complexity = E – N + 2P  
-   = 10 – 9 + 2 × 1  
-   = 3
-
-10. **What is Software Testing?** *[nipu bhai mcq 418]*  
-   (a) Analyzing documentation  
-   (b) Writing code  
-   (c) Executing a system to identify bugs and errors  
-   (d) Compiling source code
-
-   answer: c — Executing a system to identify bugs and errors  
-   explanation: Software testing is the process of running a system or application to find bugs, errors, and defects. The main goal is to ensure that the software meets all functional and technical requirements and performs as expected in different scenarios.
-
-11. **What is User Acceptance Testing (UAT)?** *[nipu bhai mcq 418]*  
-   (a) Debugging system errors  
-   (b) Running automated test execution  
-   (c) Validating business requirements with end-users  
-   (d) Testing system architecture
-
-   answer: c — Validating business requirements with end-users  
-   explanation: User Acceptance Testing (UAT) involves end-users testing the system to confirm it meets their business requirements and expectations. This step ensures that the software delivers the intended value and user experience before deployment and release.
-
-12. **Which of the following tools is primarily used for automating web application testing?** *[nipu bhai mcq 418]*  
-   (a) JMeter  
-   (b) SonarQube  
-   (c) Selenium  
-   (d) Bugzilla
-
-   answer: c — Selenium
-   explanation: Selenium automates web browsers for testing; JMeter is for load testing, SonarQube for code quality and Bugzilla for bug tracking.
-
-13. **Which of the following is not a part of bug report?** *[nipu bhai mcq 421]*  
-   (a) Test case  
-   (b) Output  
-   (c) Software Version  
-   (d) LOC
-
-   answer: d — LOC  
-   explanation: Line of code(LOC) is immaterial during testing, as it is an exhaustive process.
-
-14. **Software Debugging is known as ________________** *[nipu bhai mcq 424]*  
-   (a) identifying the task to be computerized  
-   (b) creating program code  
-   (c) creating the algorithm  
-   (d) finding and correcting errors in the program code
-
-   answer: d — finding and correcting errors in the program code  
-   explanation: Software Debugging is the systematic process of identifying and decreasing the number of bugs or faults in a computer program or a piece of electrical gear so that it behaves as intended.
-
-15. **What is the primary objective of software testing?** *[nipu bhai mcq 427]*  
-   (a) To fix bugs in the software  
-   (b) To develop new features for the software  
-   (c) To identify and ensure the software is free of defects and meets the specified requirements  
-   (d) To improve the speed of the software
-
-   answer: c — To identify and ensure the software is free of defects and meets the specified requirements  
-   explanation: The primary objective of software testing is to:
-   Detect defects or bugs in the software.  
-   Ensure that the software meets functional and non-functional requirements.  
-   Validate that the software works correctly under different conditions.  
-   Other options:  
-   (a) Fixing bugs → This is the role of developers, not testing itself.  
-   (b) Developing new features → Part of software development, not testing.  
-   (d) Improving speed → Could be a side effect, but not the main goal of testing.
-
-16. **Which of the following is a key consideration for Mobile Application Testing?** *[nipu bhai mcq 428]*  
-   (a) Screen size variations  
-   (b) Fast internet  
-   (c) High device storage  
-   (d) Desktop resolution
-
-   answer: a — Screen size variations  
-   explanation: Mobile Application Testing must account for different device types, screen sizes, and resolutions to ensure the app displays correctly on all devices.
-   Other considerations in mobile testing include:  
-   - Battery usage  
-   - Network conditions (2G, 3G, 4G, Wi-Fi)  
-   - Operating system versions  
-   - Touch gestures and sensors  
-   Other options are incorrect:  
-   - (b) Fast internet → Helpful but not a primary testing consideration.  
-   - (c) High device storage → Not critical for testing app functionality.  
-   - (d) Desktop resolution → Relevant for desktop apps, not mobile.
-
-17. **Testing done by real users in the real environment with actual data is** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
-   (a) alpha testing  
-   (b) beta testing  
-   (c) unit testing  
-   (d) smoke testing
-
-   answer: b — beta testing
-   explanation: Alpha is done internally; beta by real users.
-
-18. **Black-box testing checks:** *[nipu bhai mcq clouditorg exam]*  
-   (a) Functionality without knowledge of the internal code  
-   (b) Only the compiler output  
-   (c) Only memory usage  
-   (d) Internal code structure
-
-   answer: a — Functionality without knowledge of the internal code
-   explanation: Black-box testers focus on inputs and expected outputs.
-
-19. **Which testing technique uses knowledge of the internal code structure?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
-   (a) Black-box testing  
-   (b) Acceptance testing  
-   (c) Beta testing  
-   (d) White-box testing
-
-   answer: d — White-box testing  
-   explanation: White-box tests are designed from the internal logic of the code.
+   answer: c — ISO 9000  
+   explanation: ISO 9000 is a family of quality management system standards for organisations, not a software product quality model. McCall, Boehm and ISO 9126 are all software quality models.

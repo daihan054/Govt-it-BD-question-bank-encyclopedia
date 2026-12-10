@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 20 questions
+**Table of Contents** — 5 subtopics · 21 questions
 
 MCQ **practice questions** for **English** — with answers and explanations. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [English Grammar (10)](#english-grammar-10)
-- [Vocabulary, Synonyms & Antonyms (5)](#vocabulary-synonyms--antonyms-5)
+- [Vocabulary, Synonyms & Antonyms (6)](#vocabulary-synonyms--antonyms-6)
 - [English Literature (3)](#english-literature-3)
 - [Idioms & Phrases (1)](#idioms--phrases-1)
 - [Spelling (1)](#spelling-1)
@@ -105,7 +105,7 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
    answer: b — He said that he had been working for two hours.
    explanation: In indirect speech, the present perfect continuous tense changes to past perfect continuous when the reporting verb is in the past tense.
 
-## Vocabulary, Synonyms & Antonyms (5)
+## Vocabulary, Synonyms & Antonyms (6)
 
 1. **What is the synonym of 'Candid'?** *[nipu bhai mcq clouditorg exam]*  
    (a) Deceptive  
@@ -151,6 +151,15 @@ MCQ **practice questions** for **English** — with answers and explanations. Th
 
    answer: b — Clear
    explanation: Lucid means expressed clearly or easy to understand.
+
+6. **An error in software or hardware is called a bug. What is the alternative computer jargon for it?** *[nipu bhai mcq 713]*  
+   (a) leech  
+   (b) sued  
+   (c) slug  
+   (d) glitch
+
+   answer: d — glitch  
+   explanation: Glitch means a malfunction. Glitch is sometimes used as a synonym for bug, but more often it refers to a hardware problem
 
 ## English Literature (3)
 

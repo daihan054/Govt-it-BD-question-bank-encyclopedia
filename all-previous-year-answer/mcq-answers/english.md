@@ -1,30 +1,30 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 334 questions
+**Table of Contents** — 5 subtopics · 380 questions
 
-- [English Grammar (197)](#english-grammar-197)
-  - [Prepositions (34)](#prepositions-34)
-  - [Tenses, Verb Forms & Conditionals (29)](#tenses-verb-forms--conditionals-29)
-  - [Sentence Correction, Transformation & Structure (29)](#sentence-correction-transformation--structure-29)
-  - [Parts of Speech & Sentence Elements (23)](#parts-of-speech--sentence-elements-23)
-  - [Idioms, Phrasal Verbs & Vocabulary Usage (22)](#idioms-phrasal-verbs--vocabulary-usage-22)
-  - [Number, Plural & Gender (14)](#number-plural--gender-14)
+- [English Grammar (222)](#english-grammar-222)
+  - [Prepositions (38)](#prepositions-38)
+  - [Sentence Correction, Transformation & Structure (37)](#sentence-correction-transformation--structure-37)
+  - [Tenses, Verb Forms & Conditionals (33)](#tenses-verb-forms--conditionals-33)
+  - [Parts of Speech & Sentence Elements (24)](#parts-of-speech--sentence-elements-24)
+  - [Idioms, Phrasal Verbs & Vocabulary Usage (23)](#idioms-phrasal-verbs--vocabulary-usage-23)
+  - [Active & Passive Voice (16)](#active--passive-voice-16)
+  - [Number, Plural & Gender (15)](#number-plural--gender-15)
   - [Articles & Determiners (13)](#articles--determiners-13)
-  - [Active & Passive Voice (13)](#active--passive-voice-13)
-  - [Narration (Direct & Indirect Speech) (10)](#narration-direct--indirect-speech-10)
-  - [Word Formation (Noun, Verb & Adjective Derivatives) (7)](#word-formation-noun-verb--adjective-derivatives-7)
+  - [Narration (Direct & Indirect Speech) (11)](#narration-direct--indirect-speech-11)
+  - [Word Formation (Noun, Verb & Adjective Derivatives) (9)](#word-formation-noun-verb--adjective-derivatives-9)
   - [Off-topic / Misplaced (3)](#off-topic--misplaced-3)
-- [Vocabulary, Synonyms & Antonyms (68)](#vocabulary-synonyms--antonyms-68)
-- [Idioms & Phrases (29)](#idioms--phrases-29)
-- [English Literature (21)](#english-literature-21)
-- [Spelling (19)](#spelling-19)
+- [Vocabulary, Synonyms & Antonyms (79)](#vocabulary-synonyms--antonyms-79)
+- [Idioms & Phrases (33)](#idioms--phrases-33)
+- [English Literature (23)](#english-literature-23)
+- [Spelling (23)](#spelling-23)
 
 <!-- TOC END -->
 
 ---
 
-## English Grammar (197)
+## English Grammar (222)
 
-### Prepositions (34)
+### Prepositions (38)
 
 1. **He turned ______ my proposal.** *[CAAB Assistant Programmer 03-12-26]*  
    ক) down  
@@ -89,12 +89,39 @@
    answer: ক — commensurate with  
    explanation: The appropriate prepositional phrase 'commensurate with' means in proportion to or corresponding in degree; compensation for a role should match the associated level of responsibility.
 
-8. **Fill in the blank: The scientist looked _____ the microscope.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
+8. **Fill in the blank: "I prefer tea ____ coffee."** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+   (a) than  
+   (b) to  
+   (c) over  
+   (d) for
+
+   answer: b — to  
+   explanation: The verb “prefer” takes “to”, not “than”: “I prefer tea to coffee.” (With a verb you would say “prefer to drink tea rather than coffee”.)
+
+9. **Choose the appropriate preposition: æHe parted ____ his friends in tears.”** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
+   (a) with  
+   (b) from  
+   (c) by  
+   (d) of
+
+   answer: b — from  
+   explanation: “Part from” means to separate from somebody, so “He parted from his friends in tears.” (“Part with” is used for giving up a thing, as in “she parted with her jewellery”.)
+
+10. **He was accused ___ sealing.** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
+   (a) of  
+   (b) by  
+   (c) for  
+   (d) with
+
+   answer: a — of  
+   explanation: “Accuse” takes the preposition “of”: he was accused of stealing. (“Charge” is the verb that takes “with”.)
+
+11. **Fill in the blank: The scientist looked _____ the microscope.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
 
    answer: through  
    explanation: You look through a lens or an instrument, so "The scientist looked through the microscope."
 
-9. **The concert was cancelled _____ the heavy rain.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+12. **The concert was cancelled _____ the heavy rain.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) owing to  
    b) because  
    c) because of  
@@ -103,25 +130,7 @@
    answer: c — because of  
    explanation: "because of" is a two-word preposition taking a noun phrase; plain "because" needs a full clause after it (owing to and due to would also fit).
 
-10. **Pick appropriate preposition and complete: 'The man is absorbed _____ meditation.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*  
-   (a) in  
-   (b) by  
-   (c) of  
-   (d) for
-
-   answer: a — in  
-   explanation: The fixed collocation is "absorbed in" something.
-
-11. **Fill in the blank with right option: 'I am looking forward ___ you.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*  
-   (a) to seeing  
-   (b) seeing  
-   (c) to see  
-   (d) to have seen
-
-   answer: a — to seeing  
-   explanation: In "look forward to", the "to" is a preposition, so it is followed by the -ing form.
-
-12. **Pick appropriate preposition and complete: [ উপযুক্ত preposition বসিয়ে বাক্যটি সম্পূর্ণ করো— ] ‘The man is absorbed ___ meditation.’** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
+13. **Pick appropriate preposition and complete: [ উপযুক্ত preposition বসিয়ে বাক্যটি সম্পূর্ণ করো— ] ‘The man is absorbed ___ meditation.’** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
    (a) in  
    (b) on  
    (c) by  
@@ -130,7 +139,25 @@
    answer: a — in  
    explanation: The fixed collocation is "absorbed in" something.
 
-13. **They went _____ the rain.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+14. **Fill in the blank with right option: 'I am looking forward ___ you.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+   (a) to seeing  
+   (b) seeing  
+   (c) to see  
+   (d) to have seen
+
+   answer: a — to seeing  
+   explanation: In "look forward to", the "to" is a preposition, so it is followed by the -ing form.
+
+15. **Pick appropriate preposition and complete: 'The man is absorbed _____ meditation.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+   (a) in  
+   (b) by  
+   (c) of  
+   (d) for
+
+   answer: a — in  
+   explanation: The fixed collocation is "absorbed in" something.
+
+16. **They went _____ the rain.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Despite  
    খ. in spite  
    গ. under  
@@ -139,7 +166,7 @@
    answer: ক — Despite  
    explanation: "Despite" is a preposition taking a noun directly; "in spite" always needs "of".
 
-14. **Credit Tk. 6000 _____ my account.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+17. **Credit Tk. 6000 _____ my account.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. in  
    খ. with  
    গ. to  
@@ -148,7 +175,7 @@
    answer: গ — to  
    explanation: Money is credited to an account.
 
-15. **Put appropriate preposition for the sentence below:- Some writer sink ______ oblivion in course of time.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+18. **Put appropriate preposition for the sentence below:- Some writer sink ______ oblivion in course of time.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) on  
    (b) from  
    (c) under  
@@ -157,13 +184,13 @@
    answer: d — into  
    explanation: One sinks into oblivion — the preposition marks movement into a state.
 
-16. **BPDB look ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
+19. **BPDB look ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
    **Ans:** some young and energetic engineer
 
    answer: for some young and energetic engineers  
    explanation: "Look for" means to search for, so BPDB is advertising to recruit engineers.
 
-17. **Choose the appropriate preposition: Average price of food decreased ______ 13%** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+20. **Choose the appropriate preposition: Average price of food decreased ______ 13%** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) by  
    (খ) at  
    (গ) to  
@@ -173,7 +200,7 @@
    answer: ক — by  
    explanation: A change in amount takes "by" — prices decreased by 13% (the printed key marks ঘ). 
 
-18. **Choose the right preposition: Rice sells ______ 50 TK a kg.** *[BPSC Instructor 31.10.2022 compact it 70 (ET: N/A)]*  
+21. **Choose the right preposition: Rice sells ______ 50 TK a kg.** *[BPSC Instructor 31.10.2022 compact it 70 (ET: N/A)]*  
    (ক) over  
    (খ) in  
    (গ) at  
@@ -183,7 +210,7 @@
    answer: গ — at  
    explanation: A price or rate is expressed with "at" — rice sells at 50 taka a kg.
 
-19. **Choose the right option: ‘The engineer insists on ______ good materials.’** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+22. **Choose the right option: ‘The engineer insists on ______ good materials.’** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) use  
    (খ) using  
    (গ) to use  
@@ -192,7 +219,7 @@
    answer: খ — using  
    explanation: "Insist on" is followed by a gerund.
 
-20. **Fill in the blank with appropriate preposition: ‘Don't worry ______ me. i'll be alright.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+23. **Fill in the blank with appropriate preposition: ‘Don't worry ______ me. i'll be alright.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) to  
    (খ) with  
    (গ) about  
@@ -201,13 +228,13 @@
    answer: গ — about  
    explanation: The collocation is "worry about" someone or something.
 
-21. **He complied ______ my request.** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+24. **He complied ______ my request.** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: with
 
    answer: with  
    explanation: The fixed collocation is "comply with" a request or rule.
 
-22. **I haven't seen you ______ a week.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+25. **I haven't seen you ______ a week.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) Within  
    b) Since  
    c) for  
@@ -216,7 +243,7 @@
    answer: c — for  
    explanation: "For" is used with a length of time; "since" would need a starting point.
 
-23. **Her proposal ______ the new ICT policy seems more suitable than any of the others.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+26. **Her proposal ______ the new ICT policy seems more suitable than any of the others.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) Irrelevant to  
    b) regarding  
    c) regardless  
@@ -225,7 +252,7 @@
    answer: b — regarding  
    explanation: "Regarding" means "concerning" and correctly links the proposal to the ICT policy.
 
-24. **______ the forthcoming training, we able to find the skilled engineers.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+27. **______ the forthcoming training, we able to find the skilled engineers.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) Through/were  
    b) By cannot be  
    c) Through/will be  
@@ -234,16 +261,7 @@
    answer: c — Through/will be  
    explanation: "Through the training" gives the means, and the future "will be able" matches "forthcoming".
 
-25. **Swimming is conducive ______ health.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
-   (ক) for  
-   (খ) in  
-   (গ) at  
-   (ঘ) to
-
-   answer: ঘ — to  
-   explanation: The collocation is "conducive to" something.
-
-26. **He was guilty ______ contempt of court.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+28. **He was guilty ______ contempt of court.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) off  
    (খ) of  
    (গ) for  
@@ -252,7 +270,7 @@
    answer: খ — of  
    explanation: One is guilty of an offence.
 
-27. **The police were informed ______ the matter.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+29. **The police were informed ______ the matter.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) of  
    (খ) about  
    (গ) by  
@@ -261,7 +279,16 @@
    answer: ক — of  
    explanation: The usual pattern is "inform someone of something".
 
-28. **I differ ____ you ____ this question.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+30. **Swimming is conducive ______ health.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+   (ক) for  
+   (খ) in  
+   (গ) at  
+   (ঘ) to
+
+   answer: ঘ — to  
+   explanation: The collocation is "conducive to" something.
+
+31. **I differ ____ you ____ this question.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) against, about  
    b) from, on  
    c) to, for  
@@ -270,7 +297,7 @@
    answer: d — with, on  
    explanation: The idiom is "differ with somebody on a point" when it means to disagree.
 
-29. **________ opportunity comes responsibility.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+32. **________ opportunity comes responsibility.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. From  
    b. Before  
    c. without  
@@ -279,7 +306,7 @@
    answer: d — With  
    explanation: "With opportunity comes responsibility" — the two arrive together.
 
-30. **________ the year 2014 and 2019, I was a student of University of Dhaka.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+33. **________ the year 2014 and 2019, I was a student of University of Dhaka.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. From  
    b. Except  
    c. Between  
@@ -288,7 +315,7 @@
    answer: c — Between  
    explanation: "Between" is used with two named points in time.
 
-31. **Fill in the blank with correct preposition. He is devoid ______ Commonsense.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+34. **Fill in the blank with correct preposition. He is devoid ______ Commonsense.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
    a) Of  
    b) From  
    c) Introduction  
@@ -297,7 +324,7 @@
    answer: a — Of  
    explanation: The collocation is "devoid of" something.
 
-32. **Choose the correct preposition for the sentence: I reminded him ________ his appointment.** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+35. **Choose the correct preposition for the sentence: I reminded him ________ his appointment.** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (a) Of  
    (b) to  
    (c) on  
@@ -306,7 +333,7 @@
    answer: a — Of  
    explanation: The pattern is "remind someone of something".
 
-33. **Choose the correct preposition: Be aware ________ lies.** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+36. **Choose the correct preposition: Be aware ________ lies.** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (a) at  
    (b) of  
    (c) about  
@@ -315,7 +342,7 @@
    answer: b — of  
    explanation: The collocation is "be aware of" something.
 
-34. **Reading is very good ________ children’s intellectual development** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
+37. **Reading is very good ________ children’s intellectual development** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) at  
    (b) on  
    (c) for  
@@ -324,7 +351,358 @@
    answer: c — for  
    explanation: "Good for" is used when something benefits someone or something.
 
-### Tenses, Verb Forms & Conditionals (29)
+38. **Knowledge can be compared ______ light.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+   (a) with  
+   (b) to  
+   (c) of  
+   (d) by
+
+   answer: b — to  
+   explanation: "Compare **to**" is used when we liken one thing to another to show they are similar (often a figurative comparison): *Knowledge can be compared to light.*
+
+   "Compare with" is used when we examine two things side by side to find similarities and differences.
+
+### Sentence Correction, Transformation & Structure (37)
+
+1. **Which sentence is incorrect?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) I feel unwell.  
+   খ) I have a headache.  
+   গ) Open page 50.  
+   ঘ) I wish I could fly.
+
+   answer: গ — Open page 50.  
+   explanation: নির্দেশটি স্বাভাবিক ইংরেজিতে হবে “Open your book at page 50” অথবা “Turn to page 50.”
+
+2. **Translate in English: “শোঁ শোঁ করে বাতাস বইছে।”** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) The wind is blowing.  
+   খ) The wind is making sound.  
+   গ) It is windy.  
+   ঘ) The wind is howling.
+
+   answer: ঘ — The wind is howling.  
+   explanation: “Howling” শব্দটি বাতাসের শোঁ শোঁ/হু হু শব্দ করে প্রবাহিত হওয়া বোঝায়।
+
+3. **Which one is the correct transformation: “Move and die” (Simple)?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) If you move, you will die.  
+   খ) By moving you will die.  
+   গ) Without moving you will die.  
+   ঘ) If you do not move, you will die.
+
+   answer: খ — By moving you will die.  
+   explanation: Imperative + and গঠনের simple transformation-এ “By + V-ing” ব্যবহার করা যায়। “If you move, you will die” complex sentence।
+
+4. **The proposal was too good to ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) away  
+    খ) down  
+    গ) in  
+    ঘ) off
+
+    answer: খ — down  
+    explanation: প্রস্তাব প্রত্যাখ্যান করা অর্থে `turn down` ব্যবহৃত হয় (The proposal was too good to turn down — প্রশ্নে 'turn' শব্দটি বাদ পড়েছে, অপশন অনুযায়ী `down` সঠিক)।
+
+5. **Identify the correct sentence:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) She prefers dancing to singing.  
+    খ) She prefers dancing than singing.  
+    গ) She prefers dancing than singing.  
+    ঘ) She prefer dance than singing.
+
+    answer: ক — She prefers dancing to singing.  
+    explanation: `prefer`-এর পর তুলনার ক্ষেত্রে `than` নয় বরং `to` বসে এবং দুটি কাজ তুলনা করলে উভয়ই gerund (`V-ing`) হয়: `She prefers dancing to singing.`।
+
+6. **Choose the correct question tag: Let's go for a walk by the river, ___?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
+   (a) will you  
+   (b) shall we  
+   (c) don't we  
+   (d) do us
+
+   answer: b — shall we  
+   explanation: A sentence beginning with “Let's” takes the tag “shall we?”, because it is a suggestion that includes the speaker. (“Let us …” meaning “allow us” would take “will you?”)
+
+7. **Bread and butter ___ my favorite breakfast.** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
+   (a) are  
+   (b) is  
+   (c) were  
+   (d) have been
+
+   answer: b — is  
+   explanation: “Bread and butter” is one single idea (a single dish), so it takes a singular verb: “Bread and butter is my favourite breakfast.” Two joined nouns that name one thing always behave like this.
+
+8. **Identify the correct sentence:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
+   (a) He is senior than me.  
+   (b) He is senior to me.  
+   (c) He is more senior than me.  
+   (d) He is senior from me.
+
+   answer: b — He is senior to me.  
+   explanation: Latin comparatives such as senior, junior, superior, inferior and prior are followed by “to”, never by “than” — so “He is senior to me” is correct.
+
+9. **Choose the correct question tag: He hardly ever speaks to anyone, ___?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
+   (a) does he  
+   (b) doesn't he  
+   (c) did he  
+   (d) didn't he
+
+   answer: a — does he  
+   explanation: “Hardly ever” already carries a negative sense, so the sentence counts as negative and takes a positive tag in the same tense: “He hardly ever speaks to anyone, does he?”
+
+10. **Which one is a correct sentence?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+   (a) One of my friend is going.  
+   (b) One of my friends are going.  
+   (c) One of my friend are going.  
+   (d) One of my friends is going.
+
+   answer: d — One of my friends is going.  
+   explanation: “One of” is followed by a plural noun, but the verb agrees with the singular “one”: “One of my friends is going.”
+
+11. **Fill in the blank: æFifty miles ____ a long distance.”** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
+   (a) are  
+   (b) is  
+   (c) has  
+   (d) have
+
+   answer: b — is  
+   explanation: A measurement of distance taken as one amount is treated as singular, so “Fifty miles is a long distance.” The same happens with sums of money and periods of time.
+
+12. **Choose the correct one.** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
+   (a) Let he, you and I go their  
+   (b) Let you, me and him go there  
+   (c) Let you, him and me go their  
+   (d) Let I, you and he go there
+
+   answer: b — Let you, me and him go there  
+   explanation: The polite order of pronouns after “let” is second person, first person, third person, all in the objective case, and the place word is “there” (not “their”): “Let you, me and him go there.”
+
+13. **Which underlined part of the following sentence is incorrect?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+   I will always remember you standing by me and offering me encouragement.  
+   (a) (b) (c) (d)
+
+   answer: [None/Missing]
+   explanation: অসম্পূর্ণ প্রশ্ন (প্রয়োজনীয় চিত্র, কোড বা ডেটা দেওয়া নেই), তাই সঠিক উত্তর দেওয়া সম্ভব নয়।
+
+14. **Select the correct sentence from the following options.** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+   (a) The man was tall who stole my bag  
+   (b) The man stole my bag who was tall  
+   (c) The man who stole my bag was tall  
+   (d) The man was tall who is stealing my bag
+
+   answer: c — The man who stole my bag was tall  
+   explanation: The relative clause must sit immediately after the noun it modifies, "the man".
+
+15. **Choose the correct sentence:** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
+   (a) Rahim is as tall as mine  
+   (b) Rahim is tall as mine  
+   (c) Rahim is as tall as I  
+   (c) Rahim is as tall as me  
+   **Ans: c**
+
+   answer: c — Rahim is as tall as I  
+   explanation: After "as ... as" the comparison is with the subject form, i.e. "as tall as I (am)".
+
+16. **Fill in the blank. His brother is – he looks.** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+   (ক) Younger than  
+   (খ) as young  
+   (গ) Younger  
+   (ঘ) Very young  
+   **উত্তর: খ**
+
+   answer: ক — Younger than  
+   explanation: The comparison needs "younger than he looks"; the printed key marks খ, which would need a second "as". 
+
+17. **Fill the blank: No Sooner had I reached the station ______ the train left** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+   (ক) then  
+   (খ) than  
+   (গ) before  
+   (ঘ) after
+
+   answer: খ — than  
+   explanation: The fixed pattern is "no sooner ... than".
+
+18. **Add correct question tag to it: 'He excelled in sports ______?'** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+   (ক) won't he  
+   (খ) don't he  
+   (গ) doesn't he  
+   (ঘ) didn't he
+
+   answer: ঘ — didn't he  
+   explanation: The statement is positive past simple, so the tag is the negative auxiliary "didn't he".
+
+19. **Choose the correct sentence:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
+   (ক) Tell me what is your name  
+   (খ) Tell me what the name you dear  
+   (গ) Tell me what your name  
+   (ঘ) Tell me what your name is.
+
+   answer: ঘ — Tell me what your name is  
+   explanation: An embedded question keeps statement word order, so the verb follows the subject.
+
+20. **Alice is one of the tallest girls (make it comparative)** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+   (ক) Alice is taller than any other girl  
+   (খ) Alice is taller girl  
+   (গ) Alice is taller than most other girls  
+   (ঘ) Alice is taller than rest of the girls
+
+   answer: গ — Alice is taller than most other girls  
+   explanation: "One of the tallest" is a superlative of the many, whose comparative form is "taller than most other girls".
+
+21. **The complex form of 'A rolling stone gathers no moss' is** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
+   a) Though a stone roll, it gathers no moss  
+   b) A stone what rolls gathers no moss  
+   c) Since a stone is rolling it gathers no moss  
+   d) A stone that rolls gathers no moss
+
+   answer: d — A stone that rolls gathers no moss  
+   explanation: The complex form replaces the participle "rolling" with the relative clause "that rolls".
+
+22. **Which statement is correct?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+   a) Mumbai is the seaport near to Europe  
+   b) Mumbai is the seaport next to Europe  
+   c) Mumbai is the seaport nearest to Europe  
+   d) Mumbai is the seaport nearer to Europe
+
+   answer: c — Mumbai is the seaport nearest to Europe  
+   explanation: Comparing one place with all others needs the superlative "nearest".
+
+23. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+   a. She disguised herself lest she be recognized  
+   b. She was disguised lest she should be recognized  
+   c. She disguised lest she be recognized  
+   d. She disguised herself lest the can be recognized
+
+   answer: a — She disguised herself lest she be recognized  
+   explanation: "Disguise" needs the reflexive object here, and after "lest" the subjunctive base form is used.
+
+24. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+   a. No sooner he graduated he got a job  
+   b. No sooner had he graduated than he got a job  
+   c. No sooner had he graduated then he had got a job  
+   d. No sooner he had graduated he got a job
+
+   answer: b — No sooner had he graduated than he got a job  
+   explanation: "No sooner" at the front inverts the auxiliary and subject, and the clause that follows takes "than".
+
+25. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+   a. The kid likes to watch cartoons and eating chocolates  
+   b. The kid likes watching cartoons and to eat chocolates  
+   c. The kid likes watching cartoons and eating chocolates  
+   d. The kid like watching cartoons and eating chocolates
+
+   answer: c — The kid likes watching cartoons and eating chocolates  
+   explanation: Parallel structure requires both objects in the same form, so two gerunds are used.
+
+26. **“A rolling stone gathers no moss” The complex form of the sentence is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+   (a) Since a stone is rolling, it gathers no moss  
+   (b) Though a stone roll, it gathers no moss.  
+   (c) A stone what rolls gathers no moss.  
+   (d) A stone that rolls gathers no moss.
+
+   answer: d — A stone that rolls gathers no moss  
+   explanation: The complex form turns the participle "rolling" into the relative clause "that rolls".
+
+27. **Which is the correct sentence?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+   (a) He insisted on seeing her  
+   (b) He insisted for seeing her  
+   (c) He insisted in seeing her  
+   (d) He insisted to be seeing her
+
+   answer: a — He insisted on seeing her  
+   explanation: "Insist" takes the preposition "on" followed by a gerund.
+
+28. **He never thought what might come out of it, ____?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+   (a) does he  
+   (b) hasn't he  
+   (c) didn't he  
+   (d) did he
+
+   answer: d — did he  
+   explanation: The statement is negative past ("never thought"), so the tag is the positive "did he".
+
+29. **Choose the right sentence.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
+   a) More he gets, more he wants  
+   b) The more he gets, more he wants  
+   c) More he gets, the more he wants  
+   d) The more he gets, the more he wants
+
+   answer: d — The more he gets, the more he wants  
+   explanation: The double comparative structure needs "the" before both comparatives.
+
+30. **Fill in the blank of, A seventeen years old is not ________ to vote in an electron.** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+   ক. as old enough  
+   খ. enough old  
+   গ. old enough  
+   ঘ. enough older
+
+   answer: গ — old enough  
+   explanation: "Enough" follows the adjective it modifies, giving "old enough to vote".
+
+31. **Which of the following is a compound sentence?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+   (a) Look before you leap  
+   (b) Do or die  
+   (c) All's well that ends well  
+   (d) A drowning man catches at a straw
+
+   answer: b — Do or die  
+   explanation: Two independent clauses joined by the coordinating conjunction "or" make a compound sentence.
+
+32. **Choose the correct option: You will help me ________ you?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+   (a) will  
+   (b) not will  
+   (c) won't  
+   (d) don't
+
+   answer: c — won't  
+   explanation: A positive statement with "will" takes the negative tag "won't you".
+
+33. **Which one of the following in an incorrect sentence?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+   (a) I owed it to him be honest  
+   (b) I know that he is an honest man  
+   (c) They know that he was honest  
+   (d) He know him to be honest
+
+   answer: d — He know him to be honest  
+   explanation: The third person singular subject needs "knows", so the verb form is wrong.
+
+34. **Choose the correct Option: ________ are present at the metting.** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+   (a) He, I and you  
+   (b) You, he and I  
+   (c) I, you and he  
+   (d) He, you and I
+
+   answer: b — You, he and I  
+   explanation: English courtesy order for persons is second, third and then first — you, he and I.
+
+35. **The person with ________ you should ________ registering your complaint is the manager but he’s unavailable ________ the moment.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) which, be, for  
+   (b) who, at, for  
+   (c) which, who,  
+   (d) whom, be, at
+
+   answer: d — whom, be, at  
+   explanation: "With" needs the object form "whom", "should be registering" is the continuous modal form, and the fixed phrase is "at the moment".
+
+36. **He really can’t work out, ________ he has to go to get ________ information he needs** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) what, the  
+   (b) which, to  
+   (c) what, to  
+   (d) for, which
+
+   answer: a — what, the  
+   explanation: "What" introduces the noun clause as the object, and "the information he needs" is a specific, defined item.
+
+37. **Choose the correct sentence-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+   (a) This is an unique case  
+   (b) This is a very unique case  
+   (c) This is a unique case  
+   (d) This is the most unique case
+
+   answer: c — This is a unique case  
+   explanation:
+
+   - "Unique" starts with a "yoo" sound (a consonant sound), so it takes **"a"**, not "an".
+   - "Unique" means "the only one of its kind", so it is an absolute adjective and should not be used with "very" or "most".
+
+   So the correct sentence is **This is a unique case**.
+
+### Tenses, Verb Forms & Conditionals (33)
 
 1. **It is high time he (change) his behaviour.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) change  
@@ -380,7 +758,25 @@
    answer: খ — noticed  
    explanation: This clause uses third conditional inversion where 'If the engineers had noticed' is inverted to 'Had the engineers noticed'; the auxiliary 'had' has already moved before the subject, requiring the past participle (V3: noticed) for the main verb.
 
-7. **You should not _____ back with your teachers.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+7. **Complete the conditional sentence: If I had known you were in the hospital, I ___ to visit you.** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
+   (a) would go  
+   (b) will go  
+   (c) would have gone  
+   (d) had gone
+
+   answer: c — would have gone  
+   explanation: This is a third conditional, about an unreal situation in the past: if + had + past participle in the if-clause, and would have + past participle in the main clause. So “If I had known …, I would have gone to visit you.”
+
+8. **Right form of verbs: By the time you arrive, we ___ the work.** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
+   (a) will finish  
+   (b) finished  
+   (c) will have finished  
+   (d) finish
+
+   answer: c — will have finished  
+   explanation: The work will be complete before the other action happens, so this needs the future perfect: “By the time you arrive, we will have finished the work.”
+
+9. **You should not _____ back with your teachers.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) talk  
    b) talks  
    c) had talked  
@@ -389,12 +785,12 @@
    answer: a — talk  
    explanation: After the modal "should not" the bare infinitive is used, so "should not talk back".
 
-8. **I would ______ left the job than** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*
+10. **I would ______ left the job than** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*
 
    answer: rather  
    explanation: The idiom is "would rather ... than", so the sentence reads "I would rather have left the job than ...".
 
-9. **Choose the correct form of verb: I (watch) an English movie last night.** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+11. **Choose the correct form of verb: I (watch) an English movie last night.** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) have watch  
    (খ) had watched  
    (গ) watched  
@@ -404,13 +800,13 @@
    answer: গ — watched  
    explanation: "Last night" is a finished past time, so the past simple is used.
 
-10. **My doctor knew that I would eventually recover and to kind of work ______ before.** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+12. **My doctor knew that I would eventually recover and to kind of work ______ before.** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** had been doing
 
    answer: had been doing  
    explanation: The past perfect continuous shows the work that had been going on over a period before that past moment.
 
-11. **It ______ I would not lose temper.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+13. **It ______ I would not lose temper.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) I were you  
    b) I was you  
    c) I am not you  
@@ -419,7 +815,7 @@
    answer: a — I were you  
    explanation: The unreal conditional uses the subjunctive "were": "If I were you, I would not lose temper."
 
-12. **The price of gold as well as silver ______ risen.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+14. **The price of gold as well as silver ______ risen.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) is  
    b) has  
    c) have  
@@ -428,7 +824,7 @@
    answer: b — has  
    explanation: "As well as" does not change the number of the subject, so the singular "the price" takes "has risen".
 
-13. **Shariful ______ overtime for the last two weeks.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+15. **Shariful ______ overtime for the last two weeks.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) is working  
    b) has been working  
    c) is being working  
@@ -437,7 +833,7 @@
    answer: b — has been working  
    explanation: The present perfect continuous shows an action that began in the past and is still going on.
 
-14. **Big Ship Ltd. set up a cold storage in Rajshahi for preserving agricultural products, but so far the company ______ the clearance from the Agriculture Ministry.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+16. **Big Ship Ltd. set up a cold storage in Rajshahi for preserving agricultural products, but so far the company ______ the clearance from the Agriculture Ministry.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) will take  
    b) never takes  
    c) has not taken  
@@ -446,7 +842,7 @@
    answer: c — has not taken  
    explanation: "So far" links the past to the present, which calls for the present perfect.
 
-15. **We hope that, by the end of this month, the cost of the maintenance of the tower ______.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+17. **We hope that, by the end of this month, the cost of the maintenance of the tower ______.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) would have been estimated  
    b) would estimate  
    c) has been estimated  
@@ -455,7 +851,7 @@
    answer: d — will be estimated  
    explanation: "By the end of this month" points to a future completion, and the cost is estimated by someone else, so the future passive is used.
 
-16. **Would you mind ______ a folk song?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+18. **Would you mind ______ a folk song?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) for  
    (খ) singing  
    (গ) to sing  
@@ -464,7 +860,7 @@
    answer: খ — singing  
    explanation: "Would you mind" is followed by a gerund.
 
-17. **If I had another pen, I ______ you.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+19. **If I had another pen, I ______ you.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) would have helped you  
    (খ) might have helped  
    (গ) could help  
@@ -473,7 +869,7 @@
    answer: গ — could help  
    explanation: The second conditional pairs a past simple if-clause with would/could plus the base verb.
 
-18. **Are you sure that you ________ the killer before?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+20. **Are you sure that you ________ the killer before?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. will have seen  
    b. had seen  
    c. would have seen  
@@ -482,7 +878,7 @@
    answer: b — had seen  
    explanation: "Before" points to an action completed earlier than another past reference, which takes the past perfect.
 
-19. **The Children were too flabbergasted ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+21. **The Children were too flabbergasted ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. so they could not speak  
    b. that they started speaking  
    c. to speak  
@@ -491,7 +887,7 @@
    answer: c — to speak  
    explanation: The "too + adjective + to + verb" pattern shows the result was impossible — they were too astonished to speak.
 
-20. **Good morning, ________ see the manager, please.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+22. **Good morning, ________ see the manager, please.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. am interested to  
    b. wish I can  
    c. like to  
@@ -500,7 +896,7 @@
    answer: d — would like to  
    explanation: "I would like to" is the polite way of stating a request.
 
-21. **You have been working since morning ________. (You have) your lunch yet?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+23. **You have been working since morning ________. (You have) your lunch yet?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. do you have  
    b. have you  
    c. have you had  
@@ -509,7 +905,7 @@
    answer: c — have you had  
    explanation: The present perfect question about a meal not yet taken is "Have you had your lunch yet?"
 
-22. **I would have made sure Rana was here ______ were coming.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+24. **I would have made sure Rana was here ______ were coming.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. if I have known you  
    b. if I knew you  
    c. if I had known you  
@@ -518,7 +914,7 @@
    answer: c — if I had known you  
    explanation: The main clause "would have made sure" needs a past perfect if-clause in the third conditional.
 
-23. **Complete the following sentence ‘Had I known you were waiting outside, I ______** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+25. **Complete the following sentence ‘Had I known you were waiting outside, I ______** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
    a) Had invited you to come in  
    b) Would invite you to come in  
    c) Would be inviting you to come in  
@@ -527,7 +923,7 @@
    answer: d — Would have invited you to come in  
    explanation: The third conditional pairs "had known" with "would have invited" for an unreal past situation.
 
-24. **I wish you ________ the problem.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
+26. **I wish you ________ the problem.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
    a) Can Solve  
    b) Could Solve  
    c) Would  
@@ -536,7 +932,7 @@
    answer: b — Could Solve  
    explanation: After "I wish", an unreal present wish takes the past form, so "could solve".
 
-25. **He speaks as if he ________ a leader.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
+27. **He speaks as if he ________ a leader.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
    a) as  
    b) was  
    c) were  
@@ -545,7 +941,7 @@
    answer: c — were  
    explanation: "As if" introducing an unreal comparison takes the subjunctive "were" for all persons.
 
-26. **Use the right form of verb is the following sentence: I wish I ________ a car.** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+28. **Use the right form of verb is the following sentence: I wish I ________ a car.** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (a) have  
    (b) shall have  
    (c) have had  
@@ -554,7 +950,7 @@
    answer: d — had  
    explanation: A present wish that is contrary to fact takes the past form after "I wish".
 
-27. **Fill in the blank with the right option: The poor ________ born to suffer.** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+29. **Fill in the blank with the right option: The poor ________ born to suffer.** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (a) are  
    (b) is  
    (c) were  
@@ -563,7 +959,7 @@
    answer: a — are  
    explanation: "The poor" means poor people as a class, a plural notion, so it takes a plural verb.
 
-28. **Choose the correct option: Would you mind ________ the door?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+30. **Choose the correct option: Would you mind ________ the door?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (a) open  
    (b) to open  
    (c) opening.  
@@ -572,7 +968,7 @@
    answer: c — opening  
    explanation: "Would you mind" is followed by a gerund.
 
-29. **If you had come earlier, you would ________ found a good seat** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)]*  
+31. **If you had come earlier, you would ________ found a good seat** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) have  
    (b) had  
    (c) can  
@@ -581,270 +977,29 @@
    answer: a — have  
    explanation: The third conditional pairs "had come" with "would have found".
 
-### Sentence Correction, Transformation & Structure (29)
+32. **When ______ to her?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+   (a) did you talked  
+   (b) you talked  
+   (c) talked you  
+   (d) did you talk
 
-1. **Which sentence is incorrect?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) I feel unwell.  
-   খ) I have a headache.  
-   গ) Open page 50.  
-   ঘ) I wish I could fly.
+   answer: d — did you talk  
+   explanation: In a past-tense question with a question word, we use **did + subject + base verb**: *When did you talk to her?*
 
-   answer: গ — Open page 50.  
-   explanation: নির্দেশটি স্বাভাবিক ইংরেজিতে হবে “Open your book at page 50” অথবা “Turn to page 50.”
+   "did you talked" is wrong because after "did" the verb must be in its base form, and "you talked" / "talked you" do not form a proper question.
 
-2. **Translate in English: “শোঁ শোঁ করে বাতাস বইছে।”** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) The wind is blowing.  
-   খ) The wind is making sound.  
-   গ) It is windy.  
-   ঘ) The wind is howling.
+33. **______ better, the team would have been able to defeat the opponent.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+   (a) Had it prepared  
+   (b) Would it prepare  
+   (c) It appears  
+   (d) It it appears
 
-   answer: ঘ — The wind is howling.  
-   explanation: “Howling” শব্দটি বাতাসের শোঁ শোঁ/হু হু শব্দ করে প্রবাহিত হওয়া বোঝায়।
+   answer: a — Had it prepared  
+   explanation: This is a **third conditional** (an unreal past situation). "If it had prepared better" can be written with inversion by dropping "if": **Had it prepared better**, the team would have been able to defeat the opponent.
 
-3. **Which one is the correct transformation: “Move and die” (Simple)?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) If you move, you will die.  
-   খ) By moving you will die.  
-   গ) Without moving you will die.  
-   ঘ) If you do not move, you will die.
+   The other options do not match "would have been able" in the main clause.
 
-   answer: খ — By moving you will die.  
-   explanation: Imperative + and গঠনের simple transformation-এ “By + V-ing” ব্যবহার করা যায়। “If you move, you will die” complex sentence।
-
-4. **The proposal was too good to ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) away  
-    খ) down  
-    গ) in  
-    ঘ) off
-
-    answer: খ — down  
-    explanation: প্রস্তাব প্রত্যাখ্যান করা অর্থে `turn down` ব্যবহৃত হয় (The proposal was too good to turn down — প্রশ্নে 'turn' শব্দটি বাদ পড়েছে, অপশন অনুযায়ী `down` সঠিক)।
-
-5. **Identify the correct sentence:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) She prefers dancing to singing.  
-    খ) She prefers dancing than singing.  
-    গ) She prefers dancing than singing.  
-    ঘ) She prefer dance than singing.
-
-    answer: ক — She prefers dancing to singing.  
-    explanation: `prefer`-এর পর তুলনার ক্ষেত্রে `than` নয় বরং `to` বসে এবং দুটি কাজ তুলনা করলে উভয়ই gerund (`V-ing`) হয়: `She prefers dancing to singing.`।
-
-6. **Which underlined part of the following sentence is incorrect?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*  
-   I will always remember you standing by me and offering me encouragement.  
-   (a) (b) (c) (d)
-
-   answer: [None/Missing]
-   explanation: অসম্পূর্ণ প্রশ্ন (প্রয়োজনীয় চিত্র, কোড বা ডেটা দেওয়া নেই), তাই সঠিক উত্তর দেওয়া সম্ভব নয়।
-
-7. **Select the correct sentence from the following options.** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*  
-   (a) The man was tall who stole my bag  
-   (b) The man stole my bag who was tall  
-   (c) The man who stole my bag was tall  
-   (d) The man was tall who is stealing my bag
-
-   answer: c — The man who stole my bag was tall  
-   explanation: The relative clause must sit immediately after the noun it modifies, "the man".
-
-8. **Choose the correct sentence:** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
-   (a) Rahim is as tall as mine  
-   (b) Rahim is tall as mine  
-   (c) Rahim is as tall as I  
-   (c) Rahim is as tall as me  
-   **Ans: c**
-
-   answer: c — Rahim is as tall as I  
-   explanation: After "as ... as" the comparison is with the subject form, i.e. "as tall as I (am)".
-
-9. **Fill in the blank. His brother is – he looks.** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
-   (ক) Younger than  
-   (খ) as young  
-   (গ) Younger  
-   (ঘ) Very young  
-   **উত্তর: খ**
-
-   answer: ক — Younger than  
-   explanation: The comparison needs "younger than he looks"; the printed key marks খ, which would need a second "as". 
-
-10. **Fill the blank: No Sooner had I reached the station ______ the train left** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
-   (ক) then  
-   (খ) than  
-   (গ) before  
-   (ঘ) after
-
-   answer: খ — than  
-   explanation: The fixed pattern is "no sooner ... than".
-
-11. **Add correct question tag to it: 'He excelled in sports ______?'** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
-   (ক) won't he  
-   (খ) don't he  
-   (গ) doesn't he  
-   (ঘ) didn't he
-
-   answer: ঘ — didn't he  
-   explanation: The statement is positive past simple, so the tag is the negative auxiliary "didn't he".
-
-12. **Choose the correct sentence:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
-   (ক) Tell me what is your name  
-   (খ) Tell me what the name you dear  
-   (গ) Tell me what your name  
-   (ঘ) Tell me what your name is.
-
-   answer: ঘ — Tell me what your name is  
-   explanation: An embedded question keeps statement word order, so the verb follows the subject.
-
-13. **Alice is one of the tallest girls (make it comparative)** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
-   (ক) Alice is taller than any other girl  
-   (খ) Alice is taller girl  
-   (গ) Alice is taller than most other girls  
-   (ঘ) Alice is taller than rest of the girls
-
-   answer: গ — Alice is taller than most other girls  
-   explanation: "One of the tallest" is a superlative of the many, whose comparative form is "taller than most other girls".
-
-14. **The complex form of 'A rolling stone gathers no moss' is** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
-   a) Though a stone roll, it gathers no moss  
-   b) A stone what rolls gathers no moss  
-   c) Since a stone is rolling it gathers no moss  
-   d) A stone that rolls gathers no moss
-
-   answer: d — A stone that rolls gathers no moss  
-   explanation: The complex form replaces the participle "rolling" with the relative clause "that rolls".
-
-15. **Which statement is correct?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
-   a) Mumbai is the seaport near to Europe  
-   b) Mumbai is the seaport next to Europe  
-   c) Mumbai is the seaport nearest to Europe  
-   d) Mumbai is the seaport nearer to Europe
-
-   answer: c — Mumbai is the seaport nearest to Europe  
-   explanation: Comparing one place with all others needs the superlative "nearest".
-
-16. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
-   a. She disguised herself lest she be recognized  
-   b. She was disguised lest she should be recognized  
-   c. She disguised lest she be recognized  
-   d. She disguised herself lest the can be recognized
-
-   answer: a — She disguised herself lest she be recognized  
-   explanation: "Disguise" needs the reflexive object here, and after "lest" the subjunctive base form is used.
-
-17. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
-   a. No sooner he graduated he got a job  
-   b. No sooner had he graduated than he got a job  
-   c. No sooner had he graduated then he had got a job  
-   d. No sooner he had graduated he got a job
-
-   answer: b — No sooner had he graduated than he got a job  
-   explanation: "No sooner" at the front inverts the auxiliary and subject, and the clause that follows takes "than".
-
-18. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
-   a. The kid likes to watch cartoons and eating chocolates  
-   b. The kid likes watching cartoons and to eat chocolates  
-   c. The kid likes watching cartoons and eating chocolates  
-   d. The kid like watching cartoons and eating chocolates
-
-   answer: c — The kid likes watching cartoons and eating chocolates  
-   explanation: Parallel structure requires both objects in the same form, so two gerunds are used.
-
-19. **“A rolling stone gathers no moss” The complex form of the sentence is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
-   (a) Since a stone is rolling, it gathers no moss  
-   (b) Though a stone roll, it gathers no moss.  
-   (c) A stone what rolls gathers no moss.  
-   (d) A stone that rolls gathers no moss.
-
-   answer: d — A stone that rolls gathers no moss  
-   explanation: The complex form turns the participle "rolling" into the relative clause "that rolls".
-
-20. **Which is the correct sentence?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
-   (a) He insisted on seeing her  
-   (b) He insisted for seeing her  
-   (c) He insisted in seeing her  
-   (d) He insisted to be seeing her
-
-   answer: a — He insisted on seeing her  
-   explanation: "Insist" takes the preposition "on" followed by a gerund.
-
-21. **He never thought what might come out of it, ____?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)]*  
-   (a) does he  
-   (b) hasn't he  
-   (c) didn't he  
-   (d) did he
-
-   answer: d — did he  
-   explanation: The statement is negative past ("never thought"), so the tag is the positive "did he".
-
-22. **Choose the right sentence.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
-   a) More he gets, more he wants  
-   b) The more he gets, more he wants  
-   c) More he gets, the more he wants  
-   d) The more he gets, the more he wants
-
-   answer: d — The more he gets, the more he wants  
-   explanation: The double comparative structure needs "the" before both comparatives.
-
-23. **Fill in the blank of, A seventeen years old is not ________ to vote in an electron.** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
-   ক. as old enough  
-   খ. enough old  
-   গ. old enough  
-   ঘ. enough older
-
-   answer: গ — old enough  
-   explanation: "Enough" follows the adjective it modifies, giving "old enough to vote".
-
-24. **Which of the following is a compound sentence?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
-   (a) Look before you leap  
-   (b) Do or die  
-   (c) All's well that ends well  
-   (d) A drowning man catches at a straw
-
-   answer: b — Do or die  
-   explanation: Two independent clauses joined by the coordinating conjunction "or" make a compound sentence.
-
-25. **Choose the correct option: You will help me ________ you?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
-   (a) will  
-   (b) not will  
-   (c) won't  
-   (d) don't
-
-   answer: c — won't  
-   explanation: A positive statement with "will" takes the negative tag "won't you".
-
-26. **Which one of the following in an incorrect sentence?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
-   (a) I owed it to him be honest  
-   (b) I know that he is an honest man  
-   (c) They know that he was honest  
-   (d) He know him to be honest
-
-   answer: d — He know him to be honest  
-   explanation: The third person singular subject needs "knows", so the verb form is wrong.
-
-27. **Choose the correct Option: ________ are present at the metting.** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
-   (a) He, I and you  
-   (b) You, he and I  
-   (c) I, you and he  
-   (d) He, you and I
-
-   answer: b — You, he and I  
-   explanation: English courtesy order for persons is second, third and then first — you, he and I.
-
-28. **The person with ________ you should ________ registering your complaint is the manager but he’s unavailable ________ the moment.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)]*  
-   (a) which, be, for  
-   (b) who, at, for  
-   (c) which, who,  
-   (d) whom, be, at
-
-   answer: d — whom, be, at  
-   explanation: "With" needs the object form "whom", "should be registering" is the continuous modal form, and the fixed phrase is "at the moment".
-
-29. **He really can’t work out, ________ he has to go to get ________ information he needs** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
-   (a) what, the  
-   (b) which, to  
-   (c) what, to  
-   (d) for, which
-
-   answer: a — what, the  
-   explanation: "What" introduces the noun clause as the object, and "the information he needs" is a specific, defined item.
-
-### Parts of Speech & Sentence Elements (23)
+### Parts of Speech & Sentence Elements (24)
 
 1. **“Children have no respect for their elders nowadays.” Here “elders” is used as a/an–** *[CAAB Assistant Programmer 03-12-26]*  
    ক) verb  
@@ -873,7 +1028,16 @@
     answer: ঘ — adverb  
     explanation: প্রচলিত PSC/BCS প্রশ্নে `rather` শব্দটি underlined থাকে; এখানে `rather` একটি `adverb` যা `disagreeable` (adjective)-কে modify করছে। (আর `disagreeable` হলো adjective)।
 
-4. **The word 'Friendly' is-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+4. **Fill in the blank with the correct pronoun: Between you and ___, I don't think he is the right person for the job.** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
+   (a) I  
+   (b) me  
+   (c) mine  
+   (d) myself
+
+   answer: b — me  
+   explanation: “Between” is a preposition, and a pronoun after a preposition must be in the objective case — so it is “between you and me”. “I” is subjective and “myself” is reflexive, so neither fits here.
+
+5. **The word 'Friendly' is-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
    ক. adverb
    খ. adjective
    গ. noun
@@ -882,7 +1046,7 @@
    answer: খ — adjective  
    explanation: Though it ends in '-ly', 'friendly' modifies nouns (e.g., 'a friendly person') and is therefore an adjective.
 
-5. **A clause must have.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+6. **A clause must have.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. A subject  
    খ. A verb  
    গ. Subject & predicate  
@@ -891,7 +1055,7 @@
    answer: গ — Subject & predicate  
    explanation: A clause is a group of words containing a subject and a predicate (a finite verb with its complements).
 
-6. **It makes me nostalgic. Here nostalgic is a/an-** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+7. **It makes me nostalgic. Here nostalgic is a/an-** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) Verb  
    (খ) Noun  
    (গ) Adjective  
@@ -901,7 +1065,7 @@
    answer: গ — Adjective  
    explanation: "Nostalgic" describes the state the object is put into, so it works as an adjective complement.
 
-7. **‘Look before you leap.’ Here, before ‘ is used as a/an —** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+8. **‘Look before you leap.’ Here, before ‘ is used as a/an —** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) adverb  
    (খ) preposition  
    (গ) conjunction  
@@ -910,7 +1074,7 @@
    answer: গ — conjunction  
    explanation: Here "before" joins two clauses ("look" and "you leap"), so it works as a conjunction.
 
-8. **‘The door opened automatically.’ The verb in this sentence is –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+9. **‘The door opened automatically.’ The verb in this sentence is –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) transitive  
    (খ) intransitive  
    (গ) linking  
@@ -919,7 +1083,7 @@
    answer: খ — intransitive  
    explanation: "Opened" has no object in this sentence, so the verb is intransitive.
 
-9. **'Do you enjoy teaching?' Here 'teaching' is a/an-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+10. **'Do you enjoy teaching?' Here 'teaching' is a/an-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) gerund  
    (খ) adjective  
    (গ) infinitive  
@@ -928,7 +1092,7 @@
    answer: ক — gerund  
    explanation: "Teaching" is the object of "enjoy", so it is a verbal noun — a gerund.
 
-10. **Survival is a/an ______.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+11. **Survival is a/an ______.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) noun  
    (খ) verb  
    (গ) adjective  
@@ -937,7 +1101,7 @@
    answer: ক — noun  
    explanation: "Survival" names a thing or state, so it is a noun; the verb form is "survive".
 
-11. **We are waiting for the bus The underlined part is ______.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+12. **We are waiting for the bus The underlined part is ______.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
    a) A noun phrase  
    b) An infinitive phrase  
    c) A prepositional phrase  
@@ -946,7 +1110,7 @@
    answer: c — A prepositional phrase  
    explanation: "For the bus" begins with the preposition "for" and ends with its object, so it is a prepositional phrase.
 
-12. **The warning of the authority falls on deaf ears. Here warning does the function of-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+13. **The warning of the authority falls on deaf ears. Here warning does the function of-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) adverb  
    (b) adjective  
    (c) verb  
@@ -955,7 +1119,7 @@
    answer: d — noun  
    explanation: "The warning" is the subject of the verb "falls", so it works as a noun.
 
-13. **Education is enlightening. Here 'enlightening' is:** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+14. **Education is enlightening. Here 'enlightening' is:** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) A gerund  
    (b) A participle  
    (c) An infinitive  
@@ -964,7 +1128,7 @@
    answer: b — A participle  
    explanation: "Enlightening" describes what education is like, working as a present participle used adjectivally after the linking verb.
 
-14. **Please come in. Here 'in' is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)]*  
+15. **Please come in. Here 'in' is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
    (a) Preposition  
    (b) Adverb  
    (c) Verb  
@@ -973,7 +1137,7 @@
    answer: b — Adverb  
    explanation: "In" here modifies the verb "come" and has no object, so it works as an adverb.
 
-15. **The word “beautiful” is ________?** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
+16. **The word “beautiful” is ________?** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
    a) a noun  
    b) a verb  
    c) a verb  
@@ -982,7 +1146,7 @@
    answer: d — an adjective  
    explanation: "Beautiful" describes a noun, so it is an adjective; the noun form is "beauty".
 
-16. **Girl কোন ধরনের noun?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+17. **Girl কোন ধরনের noun?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) Collective Noun  
    b) Proper Noun  
    c) Common Noun  
@@ -991,7 +1155,7 @@
    answer: c — Common Noun  
    explanation: "Girl" names any member of a class rather than one particular person, so it is a common noun.
 
-17. **What type of noun is 'Kindness'?** *[BREB Assistant Enforcement Coordinator 2021 compact it 142 (ET: N/A)]*  
+18. **What type of noun is 'Kindness'?** *[BREB Assistant Enforcement Coordinator 2021 compact it 142 (ET: N/A)]*  
    ক. Abstract  
    খ. Proper  
    গ. Common  
@@ -1000,7 +1164,7 @@
    answer: ক — Abstract  
    explanation: Kindness names a quality that cannot be touched, so it is an abstract noun.
 
-18. **A barking dog seldom bites. In the sentence, 'barking' is ________** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+19. **A barking dog seldom bites. In the sentence, 'barking' is ________** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (a) a gerund  
    (b) an adverb  
    (c) a verb  
@@ -1009,7 +1173,7 @@
    answer: d — an adjective  
    explanation: "Barking" describes the noun "dog", so the participle is doing an adjective's work.
 
-19. **Choose the verb phrase:** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+20. **Choose the verb phrase:** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (a) Ought to obey  
    (b) what a pity  
    (c) at the point of  
@@ -1018,7 +1182,7 @@
    answer: a — Ought to obey  
    explanation: A verb phrase is a main verb with its auxiliaries — here the modal "ought to" plus "obey".
 
-20. **Fill in the blank with the right option: River is a/an ________ noun.** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+21. **Fill in the blank with the right option: River is a/an ________ noun.** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (a) Proper  
    (b) abstract  
    (c) collective  
@@ -1027,25 +1191,7 @@
    answer: d — common  
    explanation: "River" names any member of a class of things, so it is a common noun.
 
-21. **They while their evenings with books and games. Here while is-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)]*  
-   (a) Noun  
-   (b) Verb  
-   (c) Adjective  
-   (d) Adverb
-
-   answer: b — Verb  
-   explanation: "While" here means to pass the time away, so it is being used as a verb.
-
-22. **People who pay their debts are trusted. Here who pay their debts is** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)]*  
-   (a) Phrase  
-   (b) Clause  
-   (c) Idioms  
-   (d) Gerund
-
-   answer: b — Clause  
-   explanation: "Who pay their debts" has its own subject and verb, so it is a relative clause.
-
-23. **I’ve got a week to finish this, ________ is just about long enough** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
+22. **I’ve got a week to finish this, ________ is just about long enough** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) what  
    (b) which  
    (c) whether  
@@ -1054,7 +1200,25 @@
    answer: b — which  
    explanation: A non-defining relative clause referring back to the whole idea takes "which" after the comma.
 
-### Idioms, Phrasal Verbs & Vocabulary Usage (22)
+23. **They while their evenings with books and games. Here while is-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) Noun  
+   (b) Verb  
+   (c) Adjective  
+   (d) Adverb
+
+   answer: b — Verb  
+   explanation: "While" here means to pass the time away, so it is being used as a verb.
+
+24. **People who pay their debts are trusted. Here who pay their debts is** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) Phrase  
+   (b) Clause  
+   (c) Idioms  
+   (d) Gerund
+
+   answer: b — Clause  
+   explanation: "Who pay their debts" has its own subject and verb, so it is a relative clause.
+
+### Idioms, Phrasal Verbs & Vocabulary Usage (23)
 
 1. **পাখি আকাশে ওড়ে- Correct translation of this sentence is :** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) Bird fly in the sky.  
@@ -1240,7 +1404,18 @@
    answer: b — up  
    explanation: "Look up" means to search for a word in a dictionary.
 
-22. **A misconception frequently held by novice writers is that sentence structure mirrors thought: the more convoluted the structure, the more ________ the ideas** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
+22. **Cutting back on benefits has been used as a ______ of increasing profit margin.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+   (a) means  
+   (b) policy  
+   (c) method  
+   (d) program
+
+   answer: a — means  
+   explanation: The book marks (d), but "program of increasing profit margin" is not natural English. The fixed expression is **"a means of doing something"** (a way to achieve a goal): *Cutting back on benefits has been used as a means of increasing profit margin.*
+
+   "Means" takes the singular article "a" here and is followed by "of + -ing", which fits the sentence exactly.
+
+23. **A misconception frequently held by novice writers is that sentence structure mirrors thought: the more convoluted the structure, the more ________ the ideas** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) complicated  
    (b) engaged  
    (c) essential  
@@ -1249,7 +1424,156 @@
    answer: a — complicated  
    explanation: The sentence sets up a parallel — the more convoluted the structure, the more complicated the ideas are assumed to be.
 
-### Number, Plural & Gender (14)
+### Active & Passive Voice (16)
+
+1. **“We shall be taking tea” বাক্যটির passive form হবে–** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) Tea shall have been taken by us.  
+   খ) Tea should be taken by us.  
+   গ) Tea will be being taken by us.  
+   ঘ) Tea should be being taken by us.
+
+   answer: গ — Tea will be being taken by us.  
+   explanation: Future Continuous-এর passive গঠন: Object + will/shall + be + being + V3। তাই “Tea will be being taken by us.”
+
+2. **Change the voice: "Open the window."** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
+   (a) Let the window be opened.  
+   (b) Let the window open.  
+   (c) The window should be opened.  
+   (d) Let the window opened.
+
+   answer: a — Let the window be opened.  
+   explanation: ## Combined bank — Senior Officer(IT) — 25/07/2026 (Total Marks: 100)
+
+3. **Change the voice: æShut the door.”** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
+   (a) Let the door be shut.  
+   (b) The door should be shut.  
+   (c) Let the door shut.  
+   (d) Shut the door.
+
+   answer: a — Let the door be shut.  
+   explanation: An imperative sentence becomes passive with “Let … be …”, so “Shut the door” turns into “Let the door be shut.”
+
+4. **Identify the correct passive form of the sentence "Open the door".** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
+   (a) Let the door is opened  
+   (b) Let the door be opened  
+   (c) Let the door be open  
+   (d) The door should be opened
+
+   answer: b — Let the door be opened  
+   explanation: An imperative becomes passive with “Let … be …”, so “Open the door” becomes “Let the door be opened.”
+
+5. **The correct passive form of 'Someone has stolen his pen'.** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
+   ক. His pen was stolen.
+   খ. His pen has been stolen.
+   গ. His pen was being stolen.
+   ঘ. None of above.
+
+   answer: খ — His pen has been stolen.  
+   explanation: The active sentence uses the present perfect ('has stolen'), so the passive uses 'has been' + past participle ('has been stolen').
+
+6. **Who taught her such things? [ (Passive Voice) ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 343]]*  
+   (a) She was taught such things by boy.  
+   (b) She was taught such things by who.  
+   (c) By whom she was taught such things?  
+   (d) By whom was she taught such things?
+
+   answer: d — By whom was she taught such things?  
+   explanation: In a passive question the auxiliary comes before the subject, and the agent takes the object form "whom".
+
+7. **We hope that we shall win the match. (Passive Voice)** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 343]]*  
+   (a) It is hoped to be won by us.  
+   (b) It is hoped that the match will be won by us.  
+   (c) Winning the match is hoped by us.  
+   (d) Match winning is our hope.
+
+   answer: b — It is hoped that the match will be won by us  
+   explanation: Both clauses go passive — "we hope" becomes "it is hoped" and "we shall win" becomes "will be won by us".
+
+8. **Who taught her such things?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
+   (a) Who was she taught such things by?  
+   (b) She was taught such things by who?  
+   (c) By whom she was taught such things?  
+   (d) By whom was she taught such things?
+
+   answer: d — By whom was she taught such things?  
+   explanation: In an interrogative passive the auxiliary comes before the subject, and "by whom" opens the question.
+
+9. **We hope that we shall win the match.** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
+   (a) The match is hoped to be won.  
+   (b) Match winning is our hope.  
+   (c) It is hoped that the match will be won by us.  
+   (d) Winning the match is hoped by us.  
+   *In each of the following questions, a sentence has been given in Direct Speech. Out of the four alternatives suggested select the one which best expresses the same sentence in Indirect Speech.*
+
+   answer: c — It is hoped that the match will be won by us  
+   explanation: Both clauses turn passive: "we hope" becomes "it is hoped" and "we shall win" becomes "will be won by us".
+
+10. **The passive form of the sentence ‘He wrote a letter to me’-is-** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+   (ক) A letter was written to me by him.  
+   (খ) A letter is written to my by him.  
+   (গ) A letter had written to me by him.  
+   (ঘ) A letter had written by me to him.  
+   **উত্তর: ক**
+
+   answer: ক — A letter was written to me by him  
+   explanation: The active past simple "wrote" becomes "was written" in the passive, with the doer in a by-phrase.
+
+11. **I know you- the correct passive form is –** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+   (ক) you are known by me  
+   (খ) you are known to me  
+   (গ) you are knowing to me  
+   (ঘ) you are known at me  
+   **উত্তর: খ**
+
+   answer: খ — you are known to me  
+   explanation: With the verb "know" the passive takes "to" rather than "by".
+
+12. **Which one is the correct passive form of "He has done a great job?"** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+   (ক) A great job have been done by him.  
+   (খ) A great job have been doing by him.  
+   (গ) A great job has been done by him.  
+   (ঘ) A great job has been doing by him.
+
+   answer: গ — A great job has been done by him  
+   explanation: The present perfect active "has done" becomes "has been done" in the passive, agreeing with the singular subject.
+
+13. **It is time to shut up the shop. (Passive)** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+   a) It is time to the shop the be shuted up  
+   b) It is time for the shop to shut up  
+   c) It is time for the shop to be shut up  
+   d) It is time for the shop to be shuted up
+
+   answer: c — It is time for the shop to be shut up  
+   explanation: The infinitive becomes passive as "to be shut up", and "shut" is already the past participle.
+
+14. **There was somebody waling behind us. I thought we ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+   a. were following  
+   b. were being followed  
+   c. were followed  
+   d. have been followed by somebody
+
+   answer: b — were being followed  
+   explanation: The speaker is the one being followed, so the past continuous passive is used.
+
+15. **What is the Active voice of – "What she thinks was known to us"** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
+   (a) We knew what she thinks  
+   (b) We have known about her thinking  
+   (c) We knew what she is thinks  
+   (d) We know what she thinks
+
+   answer: a — We knew what she thinks  
+   explanation: The passive "was known to us" turns into the active past "we knew", with the noun clause unchanged.
+
+16. **Change the voice of, who is calling me?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+   ক. By whom am I called?  
+   খ. By whom I am called?  
+   গ. By whom I was called?  
+   ঘ. By Whom am I being called?
+
+   answer: ঘ — By Whom am I being called?  
+   explanation: The present continuous active "is calling" becomes "am being called" in the passive, and the question word takes "by whom".
+
+### Number, Plural & Gender (15)
 
 1. **Identify the correct plural form.** *[CAAB Assistant Programmer 03-12-26]*  
    ক) Phenomenous  
@@ -1260,7 +1584,16 @@
    answer: ঘ — Phenomena  
    explanation: Phenomenon একবচন; এর বহুবচন Phenomena। একইভাবে criterion-এর বহুবচন criteria।
 
-2. **What is the plural of the word 'index'?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+2. **What is the plural form of "Datum"?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+   (a) Datums  
+   (b) Data  
+   (c) Datae  
+   (d) Dati
+
+   answer: b — Data  
+   explanation: “Datum” is Latin, and its plural is “data” — one piece of information is a datum, many are data.
+
+3. **What is the plural of the word 'index'?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
    ক. indices
    খ. Indexes
    গ. Index
@@ -1269,7 +1602,7 @@
    answer: ক — indices  
    explanation: The formal plural of 'index' is 'indices' (though 'indexes' is also sometimes used in publishing).
 
-3. **What is the plural number of 'Ovum'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+4. **What is the plural number of 'Ovum'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Ovams  
    খ. Ovames  
    গ. Ova  
@@ -1278,7 +1611,7 @@
    answer: গ — Ova  
    explanation: Latin nouns ending in -um form the plural in -a, so ovum becomes ova.
 
-4. **Masculine gender of 'deer'.....** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+5. **Masculine gender of 'deer'.....** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. Buck  
    খ. Doe  
    গ. Mate  
@@ -1287,7 +1620,7 @@
    answer: ক — Buck  
    explanation: The male deer is a buck and the female is a doe.
 
-5. **Which of the following has no plural form?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+6. **Which of the following has no plural form?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) analysis  
    (খ) crisis  
    (গ) louse  
@@ -1296,7 +1629,7 @@
    answer: ঘ — soap  
    explanation: Soap is an uncountable substance noun, so it has no ordinary plural; the others form analyses, crises and lice.
 
-6. **Identify the feminine gender.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+7. **Identify the feminine gender.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) peer  
    (খ) parent  
    (গ) spinster  
@@ -1305,7 +1638,7 @@
    answer: গ — spinster  
    explanation: A spinster is an unmarried woman; peer and parent are common gender and a boar is male.
 
-7. **Which is not plural?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+8. **Which is not plural?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) Analysis  
    (খ) Flora  
    (গ) Seraphim  
@@ -1314,7 +1647,7 @@
    answer: ক — Analysis  
    explanation: Analysis is singular (plural analyses); flora, seraphim and oxen are all plural forms.
 
-8. **Which one of the following words is masculine?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+9. **Which one of the following words is masculine?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) Mare  
    b) Lad  
    c) pillow  
@@ -1323,7 +1656,7 @@
    answer: b — Lad  
    explanation: A lad is a boy, so it is masculine; mare is a female horse and pony and pillow are not gendered.
 
-9. **The plural form of index is?** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
+10. **The plural form of index is?** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
    a) Indices  
    b) Indexes  
    c) Indexis  
@@ -1332,7 +1665,7 @@
    answer: a — Indices  
    explanation: The Latin plural of index is indices, though "indexes" is accepted for books.
 
-10. **Which is plural –** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+11. **Which is plural –** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) Formula  
    b) Memoranda  
    c) Vertex  
@@ -1341,7 +1674,7 @@
    answer: b — Memoranda  
    explanation: Memoranda is the plural of memorandum; formula and vertex are singular.
 
-11. **Which one is masculine word?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+12. **Which one is masculine word?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Marc  
    খ. Lad  
    গ. Pillow  
@@ -1350,7 +1683,7 @@
    answer: খ — Lad  
    explanation: A lad is a young boy, so the word is masculine.
 
-12. **Which word remains same in plural form?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+13. **Which word remains same in plural form?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Aircraft  
    খ. Intention  
    গ. Mouse  
@@ -1359,7 +1692,7 @@
    answer: ক — Aircraft  
    explanation: Aircraft has the same form in singular and plural; mouse becomes mice.
 
-13. **'Alumni' is the plural of:** *[BREB Assistant Enforcement Coordinator 2021 compact it 142 (ET: N/A)]*  
+14. **'Alumni' is the plural of:** *[BREB Assistant Enforcement Coordinator 2021 compact it 142 (ET: N/A)]*  
    ক. Aluminus  
    খ. Alumnous  
    গ. Alumnus  
@@ -1368,7 +1701,7 @@
    answer: গ — Alumnus  
    explanation: Alumnus is the masculine singular whose plural is alumni; alumna gives alumnae.
 
-14. **Which one of the following is singular number?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
+15. **Which one of the following is singular number?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
    (a) Phenomenon  
    (b) lice  
    (c) mice  
@@ -1479,16 +1812,7 @@
    answer: c — much  
    explanation: "Much" comes before the noun "time" to indicate quantity, which is what a determiner does.
 
-12. **____ sun came out right after ____ rain and there was ____ beautiful rainbow in ____ sky.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)]*  
-   (a) The/the/the/a  
-   (b) The/a/the/the  
-   (c) A/a/the/a  
-   (d) The/the/a/the
-
-   answer: d — The/the/a/the  
-   explanation: Sun and sky are unique so they take "the", the rain is a specific one just mentioned, and "a beautiful rainbow" is introduced for the first time.
-
-13. **"Why do you always buy five loaves, no ____ and ____?"** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)]*  
+12. **"Why do you always buy five loaves, no ____ and ____?"** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922]*  
    (a) more/less  
    (b) less/fewer  
    (c) more/much  
@@ -1497,129 +1821,16 @@
    answer: a — more/less  
    explanation: The idiom is "no more and no less", meaning exactly that number.
 
-### Active & Passive Voice (13)
+13. **____ sun came out right after ____ rain and there was ____ beautiful rainbow in ____ sky.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
+   (a) The/the/the/a  
+   (b) The/a/the/the  
+   (c) A/a/the/a  
+   (d) The/the/a/the
 
-1. **“We shall be taking tea” বাক্যটির passive form হবে–** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) Tea shall have been taken by us.  
-   খ) Tea should be taken by us.  
-   গ) Tea will be being taken by us.  
-   ঘ) Tea should be being taken by us.
+   answer: d — The/the/a/the  
+   explanation: Sun and sky are unique so they take "the", the rain is a specific one just mentioned, and "a beautiful rainbow" is introduced for the first time.
 
-   answer: গ — Tea will be being taken by us.  
-   explanation: Future Continuous-এর passive গঠন: Object + will/shall + be + being + V3। তাই “Tea will be being taken by us.”
-
-2. **The correct passive form of 'Someone has stolen his pen'.** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
-   ক. His pen was stolen.
-   খ. His pen has been stolen.
-   গ. His pen was being stolen.
-   ঘ. None of above.
-
-   answer: খ — His pen has been stolen.  
-   explanation: The active sentence uses the present perfect ('has stolen'), so the passive uses 'has been' + past participle ('has been stolen').
-
-3. **Who taught her such things? [ (Passive Voice) ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 343]]*  
-   (a) She was taught such things by boy.  
-   (b) She was taught such things by who.  
-   (c) By whom she was taught such things?  
-   (d) By whom was she taught such things?
-
-   answer: d — By whom was she taught such things?  
-   explanation: In a passive question the auxiliary comes before the subject, and the agent takes the object form "whom".
-
-4. **We hope that we shall win the match. (Passive Voice)** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 343]]*  
-   (a) It is hoped to be won by us.  
-   (b) It is hoped that the match will be won by us.  
-   (c) Winning the match is hoped by us.  
-   (d) Match winning is our hope.
-
-   answer: b — It is hoped that the match will be won by us  
-   explanation: Both clauses go passive — "we hope" becomes "it is hoped" and "we shall win" becomes "will be won by us".
-
-5. **Who taught her such things?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
-   (a) Who was she taught such things by?  
-   (b) She was taught such things by who?  
-   (c) By whom she was taught such things?  
-   (d) By whom was she taught such things?
-
-   answer: d — By whom was she taught such things?  
-   explanation: In an interrogative passive the auxiliary comes before the subject, and "by whom" opens the question.
-
-6. **We hope that we shall win the match.** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
-   (a) The match is hoped to be won.  
-   (b) Match winning is our hope.  
-   (c) It is hoped that the match will be won by us.  
-   (d) Winning the match is hoped by us.  
-   *In each of the following questions, a sentence has been given in Direct Speech. Out of the four alternatives suggested select the one which best expresses the same sentence in Indirect Speech.*
-
-   answer: c — It is hoped that the match will be won by us  
-   explanation: Both clauses turn passive: "we hope" becomes "it is hoped" and "we shall win" becomes "will be won by us".
-
-7. **The passive form of the sentence ‘He wrote a letter to me’-is-** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
-   (ক) A letter was written to me by him.  
-   (খ) A letter is written to my by him.  
-   (গ) A letter had written to me by him.  
-   (ঘ) A letter had written by me to him.  
-   **উত্তর: ক**
-
-   answer: ক — A letter was written to me by him  
-   explanation: The active past simple "wrote" becomes "was written" in the passive, with the doer in a by-phrase.
-
-8. **I know you- the correct passive form is –** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
-   (ক) you are known by me  
-   (খ) you are known to me  
-   (গ) you are knowing to me  
-   (ঘ) you are known at me  
-   **উত্তর: খ**
-
-   answer: খ — you are known to me  
-   explanation: With the verb "know" the passive takes "to" rather than "by".
-
-9. **Which one is the correct passive form of "He has done a great job?"** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
-   (ক) A great job have been done by him.  
-   (খ) A great job have been doing by him.  
-   (গ) A great job has been done by him.  
-   (ঘ) A great job has been doing by him.
-
-   answer: গ — A great job has been done by him  
-   explanation: The present perfect active "has done" becomes "has been done" in the passive, agreeing with the singular subject.
-
-10. **It is time to shut up the shop. (Passive)** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
-   a) It is time to the shop the be shuted up  
-   b) It is time for the shop to shut up  
-   c) It is time for the shop to be shut up  
-   d) It is time for the shop to be shuted up
-
-   answer: c — It is time for the shop to be shut up  
-   explanation: The infinitive becomes passive as "to be shut up", and "shut" is already the past participle.
-
-11. **There was somebody waling behind us. I thought we ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
-   a. were following  
-   b. were being followed  
-   c. were followed  
-   d. have been followed by somebody
-
-   answer: b — were being followed  
-   explanation: The speaker is the one being followed, so the past continuous passive is used.
-
-12. **What is the Active voice of – "What she thinks was known to us"** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)]*  
-   (a) We knew what she thinks  
-   (b) We have known about her thinking  
-   (c) We knew what she is thinks  
-   (d) We know what she thinks
-
-   answer: a — We knew what she thinks  
-   explanation: The passive "was known to us" turns into the active past "we knew", with the noun clause unchanged.
-
-13. **Change the voice of, who is calling me?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
-   ক. By whom am I called?  
-   খ. By whom I am called?  
-   গ. By whom I was called?  
-   ঘ. By Whom am I being called?
-
-   answer: ঘ — By Whom am I being called?  
-   explanation: The present continuous active "is calling" becomes "am being called" in the passive, and the question word takes "by whom".
-
-### Narration (Direct & Indirect Speech) (10)
+### Narration (Direct & Indirect Speech) (11)
 
 1. **Which is the correct indirect speech? The man said, “No, I refused to confer guilt.”** *[CAAB Assistant Programmer 03-12-26]*  
    ক) The man emphatically refused to confer guilt.  
@@ -1630,7 +1841,7 @@
    answer: ক — The man emphatically refused to confer guilt. (প্রশ্নপত্রের প্রদত্ত উত্তর)  
    explanation: Direct speech-এ “No” দিয়ে জোরালো অস্বীকৃতি বোঝানো হয়েছে; তাই emphatically refused ব্যবহার করা হয়েছে।
 
-2. **Pick appropriate word and complete the sentence: 'We asked him why he telephoned earlier.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*  
+2. **Pick appropriate word and complete the sentence: 'We asked him why he telephoned earlier.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    (a) did not  
    (b) has not  
    (c) had not  
@@ -1703,7 +1914,7 @@
    answer: c — had finished  
    explanation: After the past reporting verb "told", the earlier completed action takes the past perfect.
 
-10. **I said "If I were you, I wouldn't go". The indirect speech should be ____?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)]*  
+10. **I said "If I were you, I wouldn't go". The indirect speech should be ____?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
    (a) I told him not to go  
    (b) I said him do not go  
    (c) I advised him not to go  
@@ -1712,7 +1923,16 @@
    answer: c — I advised him not to go  
    explanation: "If I were you, I wouldn't ..." is a piece of advice, so it is reported with "advised".
 
-### Word Formation (Noun, Verb & Adjective Derivatives) (7)
+11. **Father said, "The earth moves round the sun." Make it indirect speech.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+   (a) Father said that the earth had moved round the sun  
+   (b) Father said that the earth has moved round the sun  
+   (c) Father said that the earth moved round the sun  
+   (d) Father said that the earth moves round the sun
+
+   answer: d — Father said that the earth moves round the sun  
+   explanation: Normally a past reporting verb ("said") changes the tense of the reported speech. But when the reported speech is a **universal truth**, its tense does not change. That the earth moves round the sun is always true, so: *Father said that the earth moves round the sun.*
+
+### Word Formation (Noun, Verb & Adjective Derivatives) (9)
 
 1. **Which of the following words has been formed with a prefix?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) Amoral  
@@ -1732,7 +1952,25 @@
     answer: খ — variful  
     explanation: `vary` শব্দের গ্রহণযোগ্য adjective রূপগুলো হলো `various`, `variable` ও `varied`। `variful` বলে কোনো বৈধ ইংরেজি শব্দ নেই।
 
-3. **Which is the noun form of ‘Waste’?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+3. **The adjective form of "Sun" is:** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+   (a) Sunny  
+   (b) Solat  
+   (c) Sol  
+   (d) Sunday
+
+   answer: a — Sunny  
+   explanation: The adjective formed from the noun “sun” is “sunny”, as in a sunny day. Sunday is a noun and “sol” is the Latin word for sun.
+
+4. **What is the abstract noun form of 'Hero'?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
+   (a) Heroism  
+   (b) Heroine  
+   (c) Heroic  
+   (d) Hero-like
+
+   answer: a — Heroism  
+   explanation: The abstract noun from “hero” is “heroism”, the quality of being a hero. “Heroine” is the feminine noun and “heroic” is the adjective.
+
+5. **Which is the noun form of ‘Waste’?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    (a) Waste  
    (b) Wasting  
    (c) Wastage  
@@ -1741,7 +1979,7 @@
    answer: c — Wastage  
    explanation: "Wastage" is the noun form; wasteful is the adjective and wasting the participle.
 
-4. **Which is the Verb form of ‘Short’?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+6. **Which is the Verb form of ‘Short’?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    (a) Short  
    (b) Shorten  
    (c) enshort  
@@ -1750,7 +1988,7 @@
    answer: b — Shorten  
    explanation: The suffix -en turns the adjective "short" into the verb "shorten".
 
-5. **The verb form of the word 'deep' is-** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+7. **The verb form of the word 'deep' is-** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) depth  
    (খ) endeep  
    (গ) deepen  
@@ -1760,7 +1998,7 @@
    answer: গ — deepen  
    explanation: The suffix -en turns the adjective "deep" into the verb "deepen".
 
-6. **What is the noun form the word “defer”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+8. **What is the noun form the word “defer”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. defer  
    b. deferment  
    c. deference  
@@ -1769,7 +2007,7 @@
    answer: b — deferment  
    explanation: The noun for postponing is "deferment"; "deference" means respectful submission.
 
-7. **What is the verb form of the word “Acquisition”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+9. **What is the verb form of the word “Acquisition”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. acquiesce  
    b. acquisition  
    c. acquire  
@@ -1807,7 +2045,7 @@
    answer: a — 16th December  
    explanation: Bangladesh observes 16 December as Victory Day, marking the 1971 surrender.
 
-## Vocabulary, Synonyms & Antonyms (68)
+## Vocabulary, Synonyms & Antonyms (79)
 
 1. **The word “obligatory” means–** *[CAAB Assistant Programmer 03-12-26]*  
    ক) preference  
@@ -1890,7 +2128,34 @@
    answer: খ — mitigate  
    explanation: The verb 'mitigate' means to make something less severe, harsh, or painful (to alleviate or lessen a risk); regulations are introduced to minimize accident hazards rather than amplify or provoke them.
 
-10. **Make sentences with meaning: (03)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*  
+10. **One-word substitution: A person who writes or compiles a dictionary is called a ___.** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
+   (a) Calligrapher  
+   (b) Lexicographer  
+   (c) Cartographer  
+   (d) Choreographer
+
+   answer: b — Lexicographer  
+   explanation: A person who writes or compiles a dictionary is a lexicographer. A calligrapher writes beautifully by hand, a cartographer draws maps and a choreographer arranges dance.
+
+11. **Identify the correct synonym for "Resilient":** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
+   (a) Vulnerable  
+   (b) Elastic  
+   (c) Rigid  
+   (d) Lazy
+
+   answer: b — Elastic  
+   explanation: “Resilient” means able to spring back after being bent or after a setback, so among the options “elastic” is the closest synonym. Vulnerable and rigid are near opposites.
+
+12. **What is the antonym of 'Honorary"?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
+   (a) Official  
+   (b) Literary  
+   (c) Honorable  
+   (d) Salaried
+
+   answer: d — Salaried  
+   explanation: An honorary post is held without pay, so its opposite is a salaried post. “Honourable” is about respect, which is a different idea.
+
+13. **Make sentences with meaning: (03)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*  
    (a) Look up from  
    (b) In the face of  
    (c) Barking on
@@ -1898,7 +2163,7 @@
    answer: (a) He did not look up from his book when I entered. (b) In the face of strong opposition, she stood firm. (c) They are embarking on a new project next month.  
    explanation: "Look up from" means to raise one's eyes from something, "in the face of" means despite or when confronted with, and "embark on" means to begin an undertaking.
 
-11. **The synonym of 'Mutiny'** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+14. **The synonym of 'Mutiny'** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
    ক. Malignity
    খ. Revolt
    গ. Moron
@@ -1907,7 +2172,7 @@
    answer: খ — Revolt
    explanation: Mutiny means an open rebellion against the proper authorities, which is a revolt.
 
-12. **Which of the following resembles OATH: PROMISE?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*  
+15. **Which of the following resembles OATH: PROMISE?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
    (a) Contract: Agreement  
    (b) Deed: Attorney  
    (c) Title: Estate  
@@ -1916,7 +2181,7 @@
    answer: a — Contract: Agreement  
    explanation: An oath is a formal kind of promise, just as a contract is a formal kind of agreement.
 
-13. **Which of the following is the opposite of the word INGENIOUS?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*  
+16. **Which of the following is the opposite of the word INGENIOUS?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
    (a) Crafty  
    (b) Inane  
    (c) Incompetent  
@@ -1925,7 +2190,7 @@
    answer: c — Incompetent  
    explanation: Ingenious means clever and inventive, so incompetent is its opposite.
 
-14. **The synonym of ENIGMA is** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*  
+17. **The synonym of ENIGMA is** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
    (a) Obstruction  
    (b) Nonsense  
    (c) Flaw  
@@ -1934,7 +2199,7 @@
    answer: d — Puzzle  
    explanation: An enigma is something mysterious and hard to understand — a puzzle.
 
-15. **What does "Epistemology" mean?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
+18. **What does "Epistemology" mean?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
    a) Epistemology is the branch of philosophy concerned with knowledge  
    b) The study of the nature and scope of knowledge.  
    c) The study of human behavior and cognition.  
@@ -1943,7 +2208,7 @@
    answer: a — Epistemology is the branch of philosophy concerned with knowledge  
    explanation: Epistemology asks what knowledge is, how it is acquired and how far it extends (option b states the same idea).
 
-16. **What is the antonym of 'transparent'?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
+19. **What is the antonym of 'transparent'?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
    a) Transform  
    b) Lubricant  
    c) Pure  
@@ -1952,7 +2217,7 @@
    answer: d — Hazy  
    explanation: Transparent means clear enough to see through, so "hazy" is its opposite.
 
-17. **What is the antonym of 'famous '?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+20. **What is the antonym of 'famous '?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Opeque  
    খ. illiterate  
    গ. Obscure  
@@ -1961,7 +2226,7 @@
    answer: গ — Obscure  
    explanation: "Obscure" means little known, the opposite of famous.
 
-18. **What is the synonym of 'bona fide'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+21. **What is the synonym of 'bona fide'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Cheat  
    খ. Authentic  
    গ. Contaminate  
@@ -1970,7 +2235,7 @@
    answer: খ — Authentic  
    explanation: "Bona fide" is Latin for "in good faith", meaning genuine or authentic.
 
-19. **The word 'precedence' means.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+22. **The word 'precedence' means.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. example  
    খ. priority  
    গ. importance  
@@ -1979,7 +2244,7 @@
    answer: খ — priority  
    explanation: Precedence means the right to come before others in order or importance.
 
-20. **Antonym of word ‘Stiff’** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+23. **Antonym of word ‘Stiff’** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
    (a) rigid  
    (b) hard  
    (c) flexible  
@@ -1988,7 +2253,7 @@
    answer: c — flexible  
    explanation: Stiff means rigid and unbending, so flexible is the opposite.
 
-21. **The abbreviation of a.m is –** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+24. **The abbreviation of a.m is –** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) Anno meridiem  
    (খ) After morning  
    (গ) Ante meridiem  
@@ -1998,7 +2263,7 @@
    answer: গ — Ante meridiem  
    explanation: a.m. is Latin for "ante meridiem", before midday.
 
-22. **I could not read the words because they were too blurry. Here ‘blurry’ means :** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+25. **I could not read the words because they were too blurry. Here ‘blurry’ means :** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) small  
    (খ) unclear  
    (গ) unknown  
@@ -2008,7 +2273,7 @@
    answer: খ — unclear  
    explanation: Blurry means indistinct or out of focus, therefore unclear.
 
-23. **What is the meaning of the word "lately"?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+26. **What is the meaning of the word "lately"?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) in the past  
    (খ) at this moment  
    (গ) in the recent time  
@@ -2018,7 +2283,7 @@
    answer: গ — in the recent time  
    explanation: "Lately" means recently, in the period just past.
 
-24. **Which is the correct synonym of the word INDISPENSABLE?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+27. **Which is the correct synonym of the word INDISPENSABLE?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) Trivial  
    (খ) Essential  
    (গ) Negligible  
@@ -2028,7 +2293,7 @@
    answer: খ — Essential  
    explanation: Indispensable means absolutely necessary, so essential is its synonym.
 
-25. **What is the opposite word of facilitate?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+28. **What is the opposite word of facilitate?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) encourage  
    (খ) impede  
    (গ) increase  
@@ -2038,7 +2303,7 @@
    answer: খ — impede  
    explanation: Facilitate means to make easier; impede means to obstruct.
 
-26. **IELTS stands for-** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+29. **IELTS stands for-** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) International English Language Teaching System  
    (খ) International English Language Testing Skill  
    (গ) International English Language Testing System  
@@ -2048,7 +2313,7 @@
    answer: গ — International English Language Testing System  
    explanation: IELTS is the International English Language Testing System.
 
-27. **The antonym of the word copious’ is ______** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+30. **The antonym of the word copious’ is ______** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) plenty  
    (খ) abundant  
    (গ) brave  
@@ -2057,7 +2322,7 @@
    answer: ঘ — scanty  
    explanation: Copious means abundant, so its opposite is scanty or meagre.
 
-28. **The Synonym of the word 'docile' is-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+31. **The Synonym of the word 'docile' is-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) obedient  
    (খ) disobedient  
    (গ) hostile  
@@ -2066,7 +2331,7 @@
    answer: ক — obedient  
    explanation: Docile means easy to manage and willing to obey.
 
-29. **A large building in which aircraft are kept is called –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+32. **A large building in which aircraft are kept is called –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) terminal  
    (খ) harbour  
    (গ) hanger  
@@ -2075,7 +2340,7 @@
    answer: ঘ — hangar  
    explanation: A hangar is the large shed where aircraft are housed; a "hanger" holds clothes.
 
-30. **A doctor who treats kidney patients is known as a/an ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+33. **A doctor who treats kidney patients is known as a/an ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) oncologist  
    (খ) pathologist  
    (গ) urologist  
@@ -2084,35 +2349,35 @@
    answer: গ — urologist  
    explanation: A urologist treats the kidneys and urinary tract; an oncologist treats cancer.
 
-31. **Write is related to reader in the same way as producer is related to ______** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+34. **Write is related to reader in the same way as producer is related to ______** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** Consumer
 
    answer: Consumer  
    explanation: A writer produces for a reader just as a producer produces for a consumer.
 
-32. **Nearest meaning of ‘AUGUST’** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+35. **Nearest meaning of ‘AUGUST’** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** Dignified
 
    answer: Dignified  
    explanation: As an adjective, "august" means majestic, imposing and worthy of respect.
 
-33. **Synonym of ‘EXTRANEOUS’** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+36. **Synonym of ‘EXTRANEOUS’** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** Irrelevant
 
    answer: Irrelevant  
    explanation: Extraneous means coming from outside and not belonging to the matter in hand.
 
-34. **Plagiarism means- **Ans: Theft of Idea**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+37. **Plagiarism means- **Ans: Theft of Idea**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    answer: Theft of ideas  
    explanation: Plagiarism is presenting someone else's work or ideas as one's own without acknowledgement.
 
-35. **Cloud: Rain :: Vapour : **Ans: Moisture**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+38. **Cloud: Rain :: Vapour : **Ans: Moisture**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    answer: Moisture  
    explanation: A cloud brings rain just as vapour brings moisture.
 
-36. **Select the pair which has the same relationship. ORTHOPEDIC: BONE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+39. **Select the pair which has the same relationship. ORTHOPEDIC: BONE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) Psychiatry: Mind  
    b) Skin: Allergy  
    c) Antibiotics: Fever  
@@ -2121,7 +2386,7 @@
    answer: a — Psychiatry: Mind  
    explanation: An orthopaedic specialist treats bones as a psychiatrist treats the mind — speciality to its subject.
 
-37. **Choose the word which is most opposite in meaning to the word EMBRACE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+40. **Choose the word which is most opposite in meaning to the word EMBRACE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) Disobey  
    b) Contradict  
    c) Reject  
@@ -2130,7 +2395,7 @@
    answer: c — Reject  
    explanation: To embrace an idea is to accept it warmly, so its opposite is to reject.
 
-38. **The suitable synonym of the word honest is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+41. **The suitable synonym of the word honest is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) kind  
    b) ample  
    c) Magnificent  
@@ -2139,7 +2404,7 @@
    answer: d — candid  
    explanation: Candid means frank and truthful, which is closest to honest.
 
-39. **The suitable antonym of the word feasible is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+42. **The suitable antonym of the word feasible is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) weak  
    b) bad  
    c) Small  
@@ -2148,7 +2413,7 @@
    answer: d — unattainable  
    explanation: Feasible means possible to do, so unattainable is its opposite.
 
-40. **'Quarterly' শব্দের অর্থ কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+43. **'Quarterly' শব্দের অর্থ কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) সাপ্তাহিক  
    (খ) পাক্ষিক  
    (গ) মাসিক  
@@ -2157,7 +2422,7 @@
    answer: ঘ — ত্রৈমাসিক  
    explanation: Quarterly means occurring once every three months.
 
-41. **What is the correct antonym of 'Panic'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+44. **What is the correct antonym of 'Panic'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) laugh  
    (খ) relaxed  
    (গ) sit  
@@ -2166,7 +2431,7 @@
    answer: খ — relaxed  
    explanation: Panic is sudden uncontrollable fear, so being relaxed and calm is the opposite.
 
-42. **A song expressing grief is called ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+45. **A song expressing grief is called ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) Balled  
    (খ) Elegy  
    (গ) Hymn  
@@ -2175,7 +2440,7 @@
    answer: ঘ — Dirge  
    explanation: A dirge is a mournful song sung at a funeral; an elegy is the poem form of a lament.
 
-43. **The word ‘Imbibe’ means-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+46. **The word ‘Imbibe’ means-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (a) to learn  
    (b) to cry  
    (c) to drink  
@@ -2185,7 +2450,7 @@
    answer: c — to drink  
    explanation: Imbibe means to drink, and figuratively to absorb ideas.
 
-44. **Synonym of "Reverently" is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+47. **Synonym of "Reverently" is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Adversely  
    (খ) Negatively  
    (গ) Disapprovingly  
@@ -2194,7 +2459,7 @@
    answer: ঘ — Respectfully  
    explanation: Reverently means with deep respect.
 
-45. **"Proportion" means ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+48. **"Proportion" means ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Aggregate  
    (খ) ensemble  
    (গ) bulk  
@@ -2203,7 +2468,7 @@
    answer: ঘ — ratio  
    explanation: Proportion is the comparative relation or ratio between parts.
 
-46. **Which one word is closest in meaning to 'Franchise'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
+49. **Which one word is closest in meaning to 'Franchise'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) privilege  
    b) superficial  
    c) frankness  
@@ -2212,7 +2477,7 @@
    answer: a — privilege  
    explanation: A franchise is a special right or privilege granted to someone.
 
-47. **The people who carry a coffin at a funeral are called ________** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
+50. **The people who carry a coffin at a funeral are called ________** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) undertakers  
    b) supporters  
    c) pallbearers  
@@ -2221,7 +2486,7 @@
    answer: c — pallbearers  
    explanation: Pallbearers carry the coffin; mourners simply attend and undertakers arrange the funeral.
 
-48. **Which phrase contains words opposed to each other in meaning?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+51. **Which phrase contains words opposed to each other in meaning?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) heat and dust  
    b) reproduction and death  
    c) hopes and aspirations  
@@ -2230,7 +2495,7 @@
    answer: b — reproduction and death  
    explanation: Reproduction brings life into being while death ends it, so the two are opposed.
 
-49. **The ________ of the forest will result in the ________ of many animal species.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+52. **The ________ of the forest will result in the ________ of many animal species.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) destruction / disappear  
    b) destruction / disappearance  
    c) destructing / disappear  
@@ -2239,7 +2504,7 @@
    answer: b — destruction / disappearance  
    explanation: Both blanks follow determiners and prepositions, so both need noun forms.
 
-50. **What is the antonym of “Segregate”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+53. **What is the antonym of “Segregate”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. isolate  
    b. combine  
    c. divide  
@@ -2248,7 +2513,7 @@
    answer: b — combine  
    explanation: Segregate means to separate or set apart, so combining is the opposite.
 
-51. **What is the synonym of the word “Erudite”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+54. **What is the synonym of the word “Erudite”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. knowledgeable  
    b. angry  
    c. illiterate  
@@ -2257,7 +2522,7 @@
    answer: a — knowledgeable  
    explanation: Erudite means having or showing great learning.
 
-52. **Love for the whole world is called ______ .** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+55. **Love for the whole world is called ______ .** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) Philanthropy  
    b) Misogyny  
    c) Benevolence  
@@ -2266,7 +2531,7 @@
    answer: a — Philanthropy  
    explanation: Philanthropy is love of humankind expressed through generosity; misanthropy is its opposite.
 
-53. **Misanthropist means-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+56. **Misanthropist means-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) One who flirts with ladies  
    b) A person of narrow views  
    c) A hater of mankind  
@@ -2275,7 +2540,7 @@
    answer: c — A hater of mankind  
    explanation: A misanthropist dislikes and distrusts humanity in general.
 
-54. **Choose the pair of words that expresses a relationship similar to that of “Harm:Damage”=** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+57. **Choose the pair of words that expresses a relationship similar to that of “Harm:Damage”=** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) Sweet:Sour  
    (b) Injure:Incapacitate  
    (c) Stout:Weak  
@@ -2284,7 +2549,7 @@
    answer: b — Injure:Incapacitate  
    explanation: Harm and damage are near-synonyms describing hurt, just as injure and incapacitate are.
 
-55. **Give the antonym of the word 'transitory'.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+58. **Give the antonym of the word 'transitory'.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) temporary  
    (b) permanent  
    (c) transparent  
@@ -2293,7 +2558,7 @@
    answer: b — permanent  
    explanation: Transitory means lasting only a short time, so permanent is its opposite.
 
-56. **Synonym of "Bargain" is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)]*  
+59. **Synonym of "Bargain" is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
    (a) Dissent  
    (b) Quarrel  
    (c) Stipulation  
@@ -2302,7 +2567,7 @@
    answer: c — Stipulation  
    explanation: A bargain is an agreement with agreed terms, and a stipulation is such an agreed condition.
 
-57. **Our Fates Seemed Intertwined. Which one is similar to the underlined word?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+60. **Our Fates Seemed Intertwined. Which one is similar to the underlined word?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Complicated  
    B. Destined  
    C. Linked  
@@ -2311,7 +2576,7 @@
    answer: C — Linked  
    explanation: Intertwined means twisted together, so the fates were closely linked.
 
-58. **Find the synonym of the word Morose.** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+61. **Find the synonym of the word Morose.** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Annoyed  
    B. Gloomy  
    C. Moody  
@@ -2320,7 +2585,7 @@
    answer: B — Gloomy  
    explanation: Morose means sullen and ill-tempered in a gloomy way.
 
-59. **The antonym of the word Terrible is:** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+62. **The antonym of the word Terrible is:** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Soothing  
    B. Frightening  
    C. Scaring  
@@ -2329,7 +2594,7 @@
    answer: A — Soothing  
    explanation: Terrible means frightening or dreadful, so soothing is its opposite.
 
-60. **A legal authorization of debtors to postpone payment is known as:** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+63. **A legal authorization of debtors to postpone payment is known as:** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Moratorium  
    B. Deferment  
    C. Preemption  
@@ -2338,7 +2603,7 @@
    answer: A — Moratorium  
    explanation: A moratorium is a legally authorised delay in paying a debt.
 
-61. **Initiative এর বিপরীত শব্দ কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+64. **Initiative এর বিপরীত শব্দ কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) Non Initiative  
    b) Iminitiative  
    c) Uninitiative  
@@ -2347,7 +2612,7 @@
    answer: d — None of these  
    explanation: None of the printed forms is a real English word; the actual opposite of initiative is inaction or passivity.
 
-62. **Obligate এর adjective form কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+65. **Obligate এর adjective form কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) Obligatory  
    b) Obligative  
    c) Obligator  
@@ -2356,7 +2621,7 @@
    answer: a — Obligatory  
    explanation: The adjective of the verb "obligate" is "obligatory", meaning compulsory.
 
-63. **To do away with meaning.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+66. **To do away with meaning.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) To get rid of something or stop using something  
    b) To do pass away  
    c) To remove it completely or put an end to it  
@@ -2365,7 +2630,7 @@
    answer: d — all of these  
    explanation: "Do away with" means to get rid of, to stop using, or to abolish something completely.
 
-64. **Spring এর past form.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+67. **Spring এর past form.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Sprang  
    b) Springed  
    c) Spring  
@@ -2374,7 +2639,7 @@
    answer: a — Sprang  
    explanation: Spring is an irregular verb: spring — sprang — sprung.
 
-65. **Brochure means;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+68. **Brochure means;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Opening  
    খ. Bureau  
    গ. Consor  
@@ -2383,7 +2648,7 @@
    answer: ঘ — Pamphlet  
    explanation: A brochure is a small booklet or pamphlet containing information or advertising.
 
-66. **What is the synonym of 'Incite'?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+69. **What is the synonym of 'Incite'?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Urge  
    খ. Permit  
    গ. Instigate  
@@ -2392,7 +2657,7 @@
    answer: গ — Instigate  
    explanation: Incite means to stir someone up to act, which is exactly to instigate.
 
-67. **What is the antonym of 'noble'?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+70. **What is the antonym of 'noble'?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (a) Grand  
    (b) dignified  
    (c) elevated  
@@ -2401,7 +2666,7 @@
    answer: d — mean  
    explanation: Noble means high-minded and generous, so "mean" (petty and ungenerous) is the opposite.
 
-68. **What is the synonym of 'pardon'?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
+71. **What is the synonym of 'pardon'?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
    (a) Condemne  
    (b) accuse  
    (c) forgive  
@@ -2410,7 +2675,95 @@
    answer: c — forgive  
    explanation: To pardon is to forgive an offence.
 
-## Idioms & Phrases (29)
+72. **She exhibited remarkable \*\*sangfroid\*\* during the crisis. The word in bold means:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+   (a) temper  
+   (b) imitation  
+   (c) composure  
+   (d) anger
+
+   answer: c — composure  
+   explanation: **Sangfroid** (from French, literally "cold blood") means calmness and self-control in a difficult or dangerous situation - i.e. **composure**.
+
+   'Temper' and 'anger' are close to the opposite, and 'imitation' is unrelated.
+
+73. **Although he never learned to read, his exceptional memory and inquiring mind eventually made him a very ______ man.** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+   (a) dedicated  
+   (b) erudite  
+   (c) pragmatic  
+   (d) benevolent
+
+   answer: b — erudite  
+   explanation: **Erudite** means having or showing great knowledge or learning.
+
+   The sentence contrasts "never learned to read" with "exceptional memory and inquiring mind", so the blank needs a word about **knowledge** - erudite. 'Dedicated', 'pragmatic' (practical) and 'benevolent' (kind) do not fit the contrast.
+
+74. **A person habitually silent or talking little is called:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+   (a) Taciturn  
+   (b) Servile  
+   (c) Unequivocal  
+   (d) Synoptic
+
+   answer: a — Taciturn  
+   explanation: **Taciturn** means habitually silent, saying very little.
+
+   - Servile = too eager to serve or please others.
+   - Unequivocal = clear, leaving no doubt.
+   - Synoptic = giving a brief summary.
+
+75. **Synonym of Exonerate is:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+   (a) Consume  
+   (b) Absolve  
+   (c) Mitigate  
+   (d) Engage
+
+   answer: b — Absolve  
+   explanation: **Exonerate** means to officially free someone from blame or guilt. Its synonym is **absolve**.
+
+   'Mitigate' means to make something less severe, 'consume' means to use up and 'engage' means to occupy or involve.
+
+76. **Antonym of 'Vilify' is** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+   (a) Commend  
+   (b) Absolve  
+   (c) Admonish  
+   (d) Worship
+
+   answer: a — Commend  
+   explanation: **Vilify** means to speak or write about someone in a very abusive, insulting way. Its opposite is **commend** (to praise).
+
+   'Admonish' (to scold) is close in meaning to vilify, 'absolve' means to free from blame, and 'worship' goes beyond simple praise.
+
+77. **Which one of the following words is odd to the others?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+   (a) Joey  
+   (b) Filly  
+   (c) Vixen  
+   (d) Calf
+
+   answer: c — Vixen  
+   explanation: Joey (young kangaroo), filly (young female horse) and calf (young cow) are all names of **young animals**.
+
+   **Vixen** is an adult **female fox**, not a young animal, so it is the odd one out.
+
+78. **The synonym of "autography" is-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+   (a) Graphical thing  
+   (b) Writing about  
+   (c) Graph sheet  
+   (d) Painting on graph
+
+   answer: b — Writing about  
+   explanation: "Autography" (auto = self, graphy = writing) means something written in a person's own hand, i.e. **writing** done by oneself. Among the options, only "writing about" refers to writing; the others are about graphs or pictures, which have nothing to do with the word.
+
+79. **A person with the same name as another (one-word substitution)-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+   (a) Anonymous  
+   (b) Pseudonym  
+   (c) Nickname  
+   (d) Namesake
+
+   answer: d — Namesake  
+   explanation: A **namesake** is a person who has the same name as another person.
+
+   "Anonymous" means without a known name, a "pseudonym" is a false name used by a writer, and a "nickname" is an informal name.
+
+## Idioms & Phrases (33)
 
 1. **The phrase “To embrace a habit” means–** *[CAAB Assistant Programmer 03-12-26]*  
    ক) to reject it  
@@ -2439,16 +2792,25 @@
     answer: গ — in all circumstances  
     explanation: “Through thick and thin” বাগধারাটির অর্থ হলো সুখে-দুঃখে বা যেকোনো পরিস্থিতিতে (`in all circumstances`)।
 
-4. **The phrase 'Prima facie' means-** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*  
-   (a) Primal face  
-   (b) At first sight  
-   (c) Main facilities  
-   (d) Primitive man
+4. **"A piece of cake" means-** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+   (a) A difficult task  
+   (b) A sweet dessert  
+   (c) An easy task  
+   (d) A small portion
 
-   answer: b — At first sight  
-   explanation: "Prima facie" is Latin for "on first appearance" — what seems true at first sight.
+   answer: c — An easy task  
+   explanation: “A piece of cake” is an idiom for something very easy to do — it has nothing to do with actual cake.
 
-5. **The phrase ‘Prima facie’ means— [ ‘Prima facie’ বাক্যাংশটির অর্থ কী? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
+5. **What is the meaning of 'French leave'?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
+   (a) Leave on holidays  
+   (b) Spending time in French  
+   (c) Leave without permission  
+   (d) Emergency leave
+
+   answer: c — Leave without permission  
+   explanation: “French leave” means taking leave without permission — going away without telling anyone.
+
+6. **The phrase ‘Prima facie’ means— [ ‘Prima facie’ বাক্যাংশটির অর্থ কী? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
    (a) Primal face  
    (b) At first sight  
    (c) Main facilities  
@@ -2457,7 +2819,16 @@
    answer: b — At first sight  
    explanation: "Prima facie" is Latin for "at first appearance" — what seems to be true before closer examination.
 
-6. **'Cut and dry' means:** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+7. **The phrase 'Prima facie' means-** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+   (a) Primal face  
+   (b) At first sight  
+   (c) Main facilities  
+   (d) Primitive man
+
+   answer: b — At first sight  
+   explanation: "Prima facie" is Latin for "on first appearance" — what seems true at first sight.
+
+8. **'Cut and dry' means:** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Humorous  
    খ. Fixed  
    গ. Breif  
@@ -2466,7 +2837,7 @@
    answer: খ — Fixed  
    explanation: "Cut and dried" means already settled and unlikely to change.
 
-7. **'Come to light' means?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+9. **'Come to light' means?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Lighting  
    খ. To shine  
    গ. To flourish  
@@ -2475,7 +2846,7 @@
    answer: ঘ — To publish  
    explanation: "Come to light" means to become known or be made public.
 
-8. **Phrase and idioms:** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 376]]*  
+10. **Phrase and idioms:** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 376]]*  
    a) Black Sheep  
    b) Ins and Outs  
    c) Fresh Blood
@@ -2483,7 +2854,7 @@
    answer: a) Black sheep — a disgrace to the family; b) Ins and outs — all the details; c) Fresh blood — new members bringing new energy  
    explanation: A black sheep stands out from the flock as the odd, disreputable one; "ins and outs" covers every twist of a matter; and fresh blood is used of newcomers who revive an organisation.
 
-9. **Prima facie ______ means.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+11. **Prima facie ______ means.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) Primal face  
    (b) Primitive man  
    (c) Main facilities  
@@ -2492,13 +2863,13 @@
    answer: d — At first sight  
    explanation: Prima facie means on the face of it, judged from first appearance.
 
-10. **The blow off some steam means ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
+12. **The blow off some steam means ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
    **Ans:** to make angry or excited
 
    answer: to release pent-up anger or tension  
    explanation: "Blow off steam" means to let out strong feelings so they do not build up further.
 
-11. **Select the correct English translation of: The boy takes after his father.** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
+13. **Select the correct English translation of: The boy takes after his father.** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
    a) ছেলেটি তার পিতার দেখাশুনা করে  
    b) ছেলেটি তার পিতার অনুকরণ করে  
    c) ছেলেটি তার পিতার পদাঙ্ক অনুসরণ করে  
@@ -2507,7 +2878,7 @@
    answer: d — ছেলেটি দেখতে তার পিতার মত  
    explanation: "Take after" means to resemble an older relative in looks or nature.
 
-12. **What is the meaning of the phrase ‘sine die’?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+14. **What is the meaning of the phrase ‘sine die’?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) for a certain period  
    (খ) for an uncertain period  
    (গ) for a short time  
@@ -2516,7 +2887,7 @@
    answer: খ — for an uncertain period  
    explanation: "Sine die" means adjourned without fixing a day to resume.
 
-13. **What is the meaning of 'to bell the cat'?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+15. **What is the meaning of 'to bell the cat'?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
    (a) Do the difficult  
    (b) Do the unpleasant  
    (c) To take lead in danger  
@@ -2526,19 +2897,19 @@
    answer: d — Take the initiative  
    explanation: "Bell the cat" means to be the one who takes on a dangerous task for the good of others.
 
-14. **‘End in smoke’ means-** *[RPGCL Assistant Engineer 2022 compact it 36 (ET: MIST)]*  
+16. **‘End in smoke’ means-** *[RPGCL Assistant Engineer 2022 compact it 36 (ET: MIST)]*  
    **Ans:** end in nothing
 
    answer: end in nothing  
    explanation: "End in smoke" means to come to nothing after all the effort.
 
-15. **To bring of - অর্থ কি?** *[BTRC Assistant Director (Technical) 2022 compact it 65 (ET: MIST)]*  
+17. **To bring of - অর্থ কি?** *[BTRC Assistant Director (Technical) 2022 compact it 65 (ET: MIST)]*  
    উত্তর: Look after a child until it an adult
 
    answer: Look after a child until it is an adult  
    explanation: The idiom is "bring up", meaning to raise and rear a child.
 
-16. **'A cock and bull story' means —** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+18. **'A cock and bull story' means —** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) An animal story  
    (খ) A comedy  
    (গ) A story about birds  
@@ -2547,7 +2918,7 @@
    answer: ঘ — A false story  
    explanation: A cock and bull story is an absurd, unbelievable tale.
 
-17. **The phrase 'an apple of discord' means ______.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+19. **The phrase 'an apple of discord' means ______.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) a sour apple  
    (খ) and important matter  
    (গ) an unexpected gift  
@@ -2556,7 +2927,7 @@
    answer: ঘ — an object of quarrel  
    explanation: The phrase comes from the golden apple of Greek myth that set off a dispute among goddesses.
 
-18. **The visit his mother off and on. Here "off and on" means?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+20. **The visit his mother off and on. Here "off and on" means?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) Regularly  
    (খ) Hourly  
    (গ) Occasionally  
@@ -2565,7 +2936,7 @@
    answer: গ — Occasionally  
    explanation: "Off and on" means now and then, not regularly.
 
-19. **Leaders should not only make speeches they should also be prepared to bell the cat.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+21. **Leaders should not only make speeches they should also be prepared to bell the cat.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) To take lead in danger  
    (খ) To tie bell to a cat's neck  
    (গ) To be alert of the enemy  
@@ -2574,7 +2945,7 @@
    answer: ক — To take lead in danger  
    explanation: To bell the cat is to take the risky lead that others avoid.
 
-20. **Which Idiom means 'try every possible course of action in order to achieve something'?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+22. **Which Idiom means 'try every possible course of action in order to achieve something'?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Leave no stone unturned  
    (খ) Take one to task  
    (গ) Ride the high horse  
@@ -2583,7 +2954,7 @@
    answer: ক — Leave no stone unturned  
    explanation: The idiom means to try every possible means to achieve something.
 
-21. **I am feeling under the water. What does the underlined phrase mean?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+23. **I am feeling under the water. What does the underlined phrase mean?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. Felling very cold  
    b. Traumatized  
    c. Showing sign of torture  
@@ -2592,7 +2963,7 @@
    answer: d — Feeling slightly ill  
    explanation: The idiom is "under the weather", meaning slightly unwell.
 
-22. **What is the meaning of “White Elephant”?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+24. **What is the meaning of “White Elephant”?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
    a) An elephant of white color  
    b) A hoarder  
    c) A black Marketer.  
@@ -2601,7 +2972,7 @@
    answer: d — A very costly or troublesome possession  
    explanation: A white elephant is something expensive to keep but of little use.
 
-23. **Choose the appropriate meaning of the idiom ‘swan song’** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+25. **Choose the appropriate meaning of the idiom ‘swan song’** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) First Work  
    b) Last Work  
    c) Middle Work  
@@ -2610,7 +2981,7 @@
    answer: b — Last Work  
    explanation: A swan song is an artist's final performance or work before retirement or death.
 
-24. **'Every now and then' means-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)]*  
+26. **'Every now and then' means-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 921], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
    (a) Rarely  
    (b) Occasionally  
    (c) Frequently  
@@ -2619,7 +2990,7 @@
    answer: b — Occasionally  
    explanation: "Every now and then" means from time to time, not constantly.
 
-25. **'Enough is enough' is used to mean;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+27. **'Enough is enough' is used to mean;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Continue  
    খ. Stop  
    গ. Continue until it is enough  
@@ -2628,7 +2999,7 @@
    answer: খ — Stop  
    explanation: "Enough is enough" is said to declare that a situation must not continue.
 
-26. **"Once in a blue moon" means:** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+28. **"Once in a blue moon" means:** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Always  
    খ. Rarely  
    গ. Very rarely  
@@ -2637,7 +3008,7 @@
    answer: গ — Very rarely  
    explanation: A blue moon is a rare event, so the idiom means hardly ever.
 
-27. **The phrase ‘Baker’s dozen’ means ________** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+29. **The phrase ‘Baker’s dozen’ means ________** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (a) 13  
    (b) 12  
    (c) 11  
@@ -2646,7 +3017,7 @@
    answer: a — 13  
    explanation: A baker's dozen is thirteen — bakers once added an extra loaf to avoid penalties for short weight.
 
-28. **What is the meaning of the phrase, 'of late'?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+30. **What is the meaning of the phrase, 'of late'?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (a) long ago  
    (b) occasionally  
    (c) long since  
@@ -2655,7 +3026,7 @@
    answer: d — recently  
    explanation: "Of late" means in the recent past.
 
-29. **His evidence bears out, the evidence of the first witness. Here bears out means** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)]*  
+31. **His evidence bears out, the evidence of the first witness. Here bears out means** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) confirms  
    (b) wcount  
    (c) attacks  
@@ -2664,7 +3035,29 @@
    answer: a — confirms  
    explanation: "Bear out" means to support or confirm a statement.
 
-## English Literature (21)
+32. **What is the meaning of the idiom 'in the doldrums'?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+   (a) bright  
+   (b) distinct  
+   (c) delighted  
+   (d) gloomy
+
+   answer: d — gloomy  
+   explanation: To be **in the doldrums** means to be in a state of low spirits, sadness or inactivity - i.e. **gloomy**. (The doldrums are calm ocean regions near the equator where sailing ships used to get stuck without wind.)
+
+   Example: *After losing the match, the team was in the doldrums for weeks.*
+
+   'Bright' and 'delighted' are opposites of the idiom's meaning.
+
+33. **"Toot one's own horn" means-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+   (a) Boast  
+   (b) Talk a lot  
+   (c) Possessive  
+   (d) Self-destruction
+
+   answer: a — Boast  
+   explanation: To **toot (or blow) one's own horn** means to praise yourself and your own achievements, i.e. to **boast**. It is not about talking a lot in general.
+
+## English Literature (23)
 
 1. **What is an epic?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) A heroic depiction  
@@ -2808,7 +3201,18 @@
    answer: খ — William Wordsworth  
    explanation: "The Solitary Reaper" is Wordsworth's poem about a Highland girl singing as she works.
 
-17. **Who did write first English dictionary?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+17. **Who wrote 'Arms and the Man'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+   (a) Ben Jonson  
+   (b) T.S. Eliot  
+   (c) G.B. Shaw  
+   (d) Joseph Conrad
+
+   answer: c — G.B. Shaw  
+   explanation: *Arms and the Man* (1894) is a comedy by the Irish playwright **George Bernard Shaw (G.B. Shaw)**. Its title comes from the opening words of Virgil's *Aeneid*.
+
+   Ben Jonson was an Elizabethan playwright, T.S. Eliot a modernist poet, and Joseph Conrad a novelist (*Heart of Darkness*).
+
+18. **Who did write first English dictionary?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) Boswell  
    b) Ben Jonson  
    c) Samuel Johnson  
@@ -2817,7 +3221,7 @@
    answer: c — Samuel Johnson  
    explanation: Samuel Johnson compiled the first comprehensive English dictionary in 1755.
 
-18. **The famous quote "It matters not what someone is born but what they grow to be" was written in novel by the author-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)]*  
+19. **The famous quote "It matters not what someone is born but what they grow to be" was written in novel by the author-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
    (a) J.K Rowling  
    (b) J.R.R Tolkein  
    (c) Dr. Seus  
@@ -2826,7 +3230,7 @@
    answer: a — J.K Rowling  
    explanation: The line is Dumbledore's in J. K. Rowling's Harry Potter and the Chamber of Secrets.
 
-19. **'Playing It My Way' is written by-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)]*  
+20. **'Playing It My Way' is written by-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) Sohaib Akhter  
    (b) Sachin Tendulkar  
    (c) Sir Don Bradman  
@@ -2835,7 +3239,7 @@
    answer: b — Sachin Tendulkar  
    explanation: "Playing It My Way" is Sachin Tendulkar's autobiography.
 
-20. **"Glimpses of world history " was written by** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
+21. **"Glimpses of world history " was written by** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
    a) leo Tolstoy  
    b) Jawaharlal Nehru  
    c) A.P.J abdul kalam  
@@ -2844,7 +3248,7 @@
    answer: b — Jawaharlal Nehru  
    explanation: Nehru wrote "Glimpses of World History" as letters to his daughter from prison.
 
-21. **The quote “All the glitters is not gold” is from which play of Shakespeare?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
+22. **The quote “All the glitters is not gold” is from which play of Shakespeare?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) The Merchant of Venice  
    (b) Othello  
    (c) Romeo and Juliet  
@@ -2853,7 +3257,18 @@
    answer: a — The Merchant of Venice  
    explanation: "All that glisters is not gold" appears on the golden casket in The Merchant of Venice.
 
-## Spelling (19)
+23. **Who is the author of the novel "Heart of Darkness"?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+   (a) Ralph Ellison  
+   (b) Ernest Hemingway  
+   (c) Joseph Conrad  
+   (d) Peter Carey
+
+   answer: c — Joseph Conrad  
+   explanation: **Heart of Darkness** (1899) is a novella by **Joseph Conrad**, the Polish-British writer. It follows Marlow's journey up the Congo River to find Kurtz.
+
+   Ralph Ellison wrote *Invisible Man*, Ernest Hemingway wrote *The Old Man and the Sea*, and Peter Carey wrote *Oscar and Lucinda*.
+
+## Spelling (23)
 
 1. **Which of the following is correctly spelt?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) maintinance  
@@ -2873,7 +3288,25 @@
    answer: গ — Miscellaneous  
    explanation: সঠিক বানান Miscellaneous; অর্থ বিবিধ বা নানা ধরনের।
 
-3. **Choose the word that is correctly spelt:** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+3. **Identify the correct spelling:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
+   (a) Comittee  
+   (b) Committee  
+   (c) Committeee  
+   (d) Comitee
+
+   answer: b — Committee  
+   explanation: The correct spelling is “Committee” — double m, double t, double e. The usual mistakes are dropping one of the doubled letters or adding a third e.
+
+4. **Choose the correctly spelled word:** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
+   (a) Bureaucracy  
+   (b) Bureaucracy  
+   (c) Bureaucracy  
+   (d) Bureaucracy
+
+   answer: b — Bureaucracy  
+   explanation: The correct spelling is “bureaucracy”. NOTE: all four options were printed identically in the book, so the distractors were lost in the source and must be restored from the original paper.
+
+5. **Choose the word that is correctly spelt:** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) ridiculous  
    b) rediculous  
    c) ridiculus  
@@ -2882,7 +3315,7 @@
    answer: a — ridiculous  
    explanation: The word comes from "ridicule" and keeps the i, ending in -ous.
 
-4. **Identify the word with correct spelling from the following options.** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)]*  
+6. **Identify the word with correct spelling from the following options.** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    (a) Counterfet  
    (b) Counterfit  
    (c) Counterfiet  
@@ -2891,7 +3324,7 @@
    answer: d — Counterfeit  
    explanation: The spelling is counter + feit, with e before i in this word.
 
-5. **Which one is correct?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+7. **Which one is correct?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. Messile  
    খ. Misile  
    গ. Missile  
@@ -2900,7 +3333,7 @@
    answer: গ — Missile  
    explanation: The correct spelling has double s and ends in -ile.
 
-6. **Which is the correct spelling?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+8. **Which is the correct spelling?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) Extraterrestrial  
    (b) extraterrestrial  
    (c) Extraterastrial  
@@ -2909,7 +3342,7 @@
    answer: a — Extraterrestrial  
    explanation: The word is extra + terrestrial, with double r in the middle.
 
-7. **Choose the correct spelling** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)]*  
+9. **Choose the correct spelling** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
    a) Query  
    b) Quelry  
    c) Qeiry  
@@ -2918,7 +3351,7 @@
    answer: a — Query  
    explanation: Query is spelt q-u-e-r-y.
 
-8. **Select correct spelling?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
+10. **Select correct spelling?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
    (a) Psychology  
    (b) Sychology  
    (c) Sycholagy  
@@ -2928,7 +3361,7 @@
    answer: a — Psychology  
    explanation: The word begins with the silent p in "psycho-".
 
-9. **Which one is correct?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
+11. **Which one is correct?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
    (a) Tit for tat  
    (b) Tect for tat  
    (c) Teat for tet  
@@ -2938,7 +3371,7 @@
    answer: a — Tit for tat  
    explanation: The idiom is spelt "tit for tat", meaning a blow returned for a blow.
 
-10. **Find out the correct spelling.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+12. **Find out the correct spelling.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) adolescence  
    (খ) adolessence  
    (গ) addoleseence  
@@ -2947,7 +3380,7 @@
    answer: ক — adolescence  
    explanation: The correct spelling is a-d-o-l-e-s-c-e-n-c-e (option ঘ prints the same word).
 
-11. **Which spell is correct word (s)?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+13. **Which spell is correct word (s)?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Encyclopedia Britannica  
    (খ) Encyclopedia Britannica  
    (গ) Enciclopadia Britannica  
@@ -2956,7 +3389,7 @@
    answer: ক — Encyclopedia Britannica  
    explanation: The spelling is encyclopedia (or encyclopaedia) with a c, not an s (option খ prints the same).
 
-12. **Which word is spelt correctly?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
+14. **Which word is spelt correctly?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) concensus  
    b) hierarchy  
    c) madieval  
@@ -2965,7 +3398,7 @@
    answer: b — hierarchy  
    explanation: Hierarchy is correct; the others should be consensus, medieval and possession.
 
-13. **Which of the following has the similar sound of the word “won”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+15. **Which of the following has the similar sound of the word “won”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. own  
    b. one  
    c. on  
@@ -2974,7 +3407,7 @@
    answer: b — one  
    explanation: "Won" and "one" are homophones, both pronounced /wʌn/.
 
-14. **Choose the correct spelling.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+16. **Choose the correct spelling.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. Onomatopoeia  
    b. Onamatopoeia  
    c. Onamotopoeia  
@@ -2983,7 +3416,7 @@
    answer: a — Onomatopoeia  
    explanation: The true spelling is "onomatopoeia".
 
-15. **Choose the correct spelling-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+17. **Choose the correct spelling-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) Ascertain  
    b) Ascertain  
    c) Ascertain  
@@ -2992,7 +3425,7 @@
    answer: a — Ascertain  
    explanation: Ascertain is spelt a-s-c-e-r-t-a-i-n (options b and c print the same word).
 
-16. **The correct spelling is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)]*  
+18. **The correct spelling is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 921], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
    (a) Innagurate  
    (b) Inaugurate  
    (c) Inagorate  
@@ -3001,7 +3434,7 @@
    answer: b — Inaugurate  
    explanation: The word is spelt i-n-a-u-g-u-r-a-t-e, with "au" after the single n.
 
-17. **Find the correctly spelt word.** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+19. **Find the correctly spelt word.** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Abeyence  
    B. Abayance  
    C. Abeyence  
@@ -3010,7 +3443,7 @@
    answer: D — Abeyance  
    explanation: Abeyance, meaning temporary suspension, is spelt a-b-e-y-a-n-c-e.
 
-18. **Which of the following is correct spelt?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+20. **Which of the following is correct spelt?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (a) Maintenance  
    (b) maintainence  
    (c) maintinance  
@@ -3019,7 +3452,7 @@
    answer: a — Maintenance  
    explanation: The noun of "maintain" drops the i and is spelt maintenance.
 
-19. **Which one is the correct spelling?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+21. **Which one is the correct spelling?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (a) desiase  
    (b) disease  
    (c) desease  
@@ -3027,3 +3460,21 @@
 
    answer: b — disease  
    explanation: Disease is dis + ease.
+
+22. **Find the correctly spelt word-** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+   (a) Sacrlegeous  
+   (b) Sacriligious  
+   (c) Sacrilegious  
+   (d) Sacreligious
+
+   answer: c — Sacrilegious  
+   explanation: The correct spelling is **Sacrilegious** (disrespectful towards something sacred). It comes from *sacrilege* (sacri + lege), so it is spelt *sacri-legious* - not *sacre-ligious*, even though people often mix it up with the word "religious".
+
+23. **Identify the correct spelling.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+   (a) Voluptous  
+   (b) Volaptuos  
+   (c) Voleptious  
+   (d) Voluptuous
+
+   answer: d — Voluptuous  
+   explanation: The correct spelling is **voluptuous** (vo-lup-tu-ous), meaning full and attractive in shape or giving sensual pleasure. Note the "u" before "-ous".

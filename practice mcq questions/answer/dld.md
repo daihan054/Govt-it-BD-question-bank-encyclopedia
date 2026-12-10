@@ -1,17 +1,17 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 181 questions
+**Table of Contents** — 10 subtopics · 204 questions
 
 MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers and explanations. These came from no real exam, so they are kept out of `all-previous-year-question/mcq/` and are never counted in the previous-year count reports.
 
 - [Boolean Algebra & Simplification (37)](#boolean-algebra--simplification-37)
+- [Number Systems & Binary Arithmetic (32)](#number-systems--binary-arithmetic-32)
 - [Sequential Circuits (Flip-Flops) (30)](#sequential-circuits-flip-flops-30)
-- [Number Systems & Binary Arithmetic (29)](#number-systems--binary-arithmetic-29)
+- [Logic Gates & Universal Gates (24)](#logic-gates--universal-gates-24)
 - [Counters & Shift Registers (19)](#counters--shift-registers-19)
-- [Logic Gates & Universal Gates (19)](#logic-gates--universal-gates-19)
-- [Binary Codes (BCD, Gray, Excess-3) (12)](#binary-codes-bcd-gray-excess-3-12)
-- [Logic Families & Digital ICs (12)](#logic-families--digital-ics-12)
-- [Adders & Arithmetic Circuits (9)](#adders--arithmetic-circuits-9)
-- [Combinational Circuits (MUX, Decoder) (8)](#combinational-circuits-mux-decoder-8)
+- [Logic Families & Digital ICs (16)](#logic-families--digital-ics-16)
+- [Binary Codes (BCD, Gray, Excess-3) (14)](#binary-codes-bcd-gray-excess-3-14)
+- [Combinational Circuits (MUX, Decoder) (14)](#combinational-circuits-mux-decoder-14)
+- [Adders & Arithmetic Circuits (12)](#adders--arithmetic-circuits-12)
 - [Digital Logic & Number Systems (6)](#digital-logic--number-systems-6)
 
 <!-- TOC END -->
@@ -19,7 +19,6 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
 ---
 
 ## Boolean Algebra & Simplification (37)
-
 
 1. **The boolean expression A + BC equals** *[nipu bhai mcq 203]*  
    (a) (A.B)(A + C)  
@@ -111,7 +110,7 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    answer: c — A + B = B + A
    explanation: The commutative law says the order does not matter: A + B = B + A.
 
-9. **Which of the following logic expression is incorrect?** *[nipu bhai mcq 205]*  
+9. **Which of the following logic expression is incorrect?** *[nipu bhai mcq 205], [nipu bhai mcq 750]*  
    (a) 1⊕0 = 1  
    (b) 1⊕1⊕0 = 1  
    (c) 1⊕1⊕1 = 1  
@@ -135,7 +134,7 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    answer: a — 1 and 4
    explanation: Ā + AB = 0 gives A = 1, B = 0; AB = AC gives C = 0; then the third equation gives CD = 0, true for D = 0 or 1. So options 1 and 4.
 
-11. **Which of the following expressions is not equivalent to x?** *[nipu bhai mcq 211]*  
+11. **Which of the following expressions is not equivalent to x?** *[nipu bhai mcq 211], [nipu bhai mcq 749]*  
    (a) x NAND x  
    (b) x NOR x  
    (c) x NAND 1  
@@ -396,8 +395,297 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    answer: c — C  
    explanation: Minterms 1, 3, 5, 7 are exactly those with C = 1.
 
-## Sequential Circuits (Flip-Flops) (30)
+## Number Systems & Binary Arithmetic (32)
 
+1. **The 2's complement representation of -17 is** *[nipu bhai mcq 193]*  
+   (a) 101110  
+   (b) 111110  
+   (c) 101111  
+   (d) 110001
+
+   answer: c — 101111
+   explanation: +17 in 6 bits is 010001; inverting gives 101110 and adding 1 gives 101111.
+
+2. **The number of 1s in the binary representation of (3× 4096 + 15×256 + 5× 16 + 3) are** *[nipu bhai mcq 194]*  
+   (a) 8  
+   (b) 9  
+   (c) 10  
+   (d) 12
+
+   answer: c — 10
+   explanation: The number is 3F53 in hex = 0011 1111 0101 0011, which has 2 + 4 + 2 + 2 = 10 ones.
+
+3. **Zero has two representation in** *[nipu bhai mcq 194]*  
+   (a) Sign magnitude  
+   (b) 1's complement  
+   (c) 2's complement  
+   (d) Both (a) and (b)
+
+   answer: d — Both (a) and (b)
+   explanation: Sign-magnitude and 1's complement both have +0 and −0; 2's complement has only one zero.
+
+4. **The 2's complement representation of (539)$_{10}$ in hexadecimal is** *[nipu bhai mcq 195]*  
+   (a) ABE  
+   (b) DBC  
+   (c) DE5  
+   (d) 9E7
+
+   answer: c — DE5
+   explanation: 539 = 21B (hex); its 12-bit 2's complement is 1000 − 21B = DE5 (hex).
+
+5. **The decimal value 0.25** *[nipu bhai mcq 195]*  
+   (a) Is equivalent to the binary value 0.1  
+   (b) is equivalent to the binary value 0.01  
+   (c) is equivalent to the binary value 0.00111  
+   (d) Cannot be represented precisely in binary
+
+   answer: b — is equivalent to the binary value 0.01
+   explanation: 0.25 = 1/4 = 2⁻², which is 0.01 in binary.
+
+6. **A half byte is known as** *[nipu bhai mcq 195]*  
+   (a) Bug  
+   (b) Nibble  
+   (c) Data  
+   (d) Bit
+
+   answer: b — Nibble
+   explanation: Four bits (half a byte) are called a nibble.
+
+7. **The square 23 (answer in octol).** *[nipu bhai mcq 195]*  
+   (a) 529  
+   (b) 539  
+   (c) 551  
+   (d) 650
+
+   answer: c — 551
+   explanation: (23)₈ = 19, and 19² = 361 = (551)₈.
+
+8. **If (123)$_5$ = (X3)$_Y$ then the number of possible values of x is** *[nipu bhai mcq 196]*  
+   (a) 4  
+   (b) 3  
+   (c) 2  
+   (d) 1
+
+   answer: c — 2
+   explanation: (123)₅ = 38, so x·y + 3 = 38 and x·y = 35 with x < y: (1, 35) and (5, 7) give 2 values.
+
+9. **The binary equivalent of the decimal number 0.4375 is** *[nipu bhai mcq 196]*  
+   (a) 0.0111  
+   (b) 0.1011  
+   (c) 0.1100  
+   (d) 0.1010
+
+   answer: a — 0.0111
+   explanation: 0.4375 = 0.25 + 0.125 + 0.0625 = 2⁻² + 2⁻³ + 2⁻⁴ = 0.0111.
+
+10. **Negative numbers can't be represented in** *[nipu bhai mcq 196]*  
+   (a) Signed magnitude form  
+   (b) 1's complement form  
+   (c) 2's complement form  
+   (d) None of these
+
+   answer: d — None of these
+   explanation: Sign-magnitude, 1's complement and 2's complement can all represent negative numbers.
+
+11. **(10110011100011110000)$_2$ in base 32 is** *[nipu bhai mcq 196]*  
+   (a) 2214716  
+   (b) 1192331  
+   (c) 119716  
+   (d) 11142316
+
+   answer: a — 2214716
+   explanation: Grouping the bits in fives from the right: 10110 01110 00111 10000 = 22, 14, 7, 16 in base 32.
+
+12. **(1101101.1011)$_2$ = ( )$_{10}$** *[nipu bhai mcq 197]*  
+   (a) 109.6875  
+   (b) 109.7865  
+   (c) 109.6880  
+   (d) 119.08
+
+   answer: a — 109.6875
+   explanation: 1101101 = 109 and .1011 = 0.5 + 0.125 + 0.0625 = 0.6875.
+
+13. **The decimal number + 122 is expressed in 2's complement form as** *[nipu bhai mcq 197]*  
+   (a) 01111010  
+   (b) 10000101  
+   (c) 01001011  
+   (d) 01110010
+
+   answer: a — 01111010
+   explanation: A positive number in 2's complement is just its binary form: 122 = 01111010.
+
+14. **The 9's complement of 33 is** *[nipu bhai mcq 197]*  
+   (a) 33  
+   (b) 44  
+   (c) 39  
+   (d) 66
+
+   answer: d — 66
+   explanation: The 9's complement subtracts each digit from 9: 99 − 33 = 66.
+
+15. **The 10's complement of 15 is** *[nipu bhai mcq 197]*  
+   (a) 85  
+   (b) 65  
+   (c) 45  
+   (d) 25
+
+   answer: a — 85
+   explanation: The 10's complement is 100 − 15 = 85.
+
+16. **The binary equivalent of (33)$_{10}$** *[nipu bhai mcq 197]*  
+   (a) 100001  
+   (b) 0010001  
+   (c) 100011  
+   (d) None of these
+
+   answer: a — 100001
+   explanation: 33 = 32 + 1 = 100001 in binary.
+
+17. **1101 – 0011 = ?** *[nipu bhai mcq 198]*  
+   (a) 0110  
+   (b) 0101  
+   (c) 1010  
+   (d) 0111
+
+   answer: c — 1010
+   explanation: 13 − 3 = 10, which is 1010 in binary.
+
+18. **The result of the addition of the binary numbers 1101.111 and 1100.010 is** *[nipu bhai mcq 198]*  
+   (a) 11011.111  
+   (b) 11010.111  
+   (c) 11010.001  
+   (d) 11011.010
+
+   answer: c — 11010.001
+   explanation: 13.875 + 12.25 = 26.125 = 11010.001 in binary.
+
+19. **With 2's complement representation, the range of values that can be represented on the data bus of 8-bit microprocessor is given by** *[nipu bhai mcq 199]*  
+   (a) –128 to +127  
+   (b) –127 to +128  
+   (c) –127 to +127  
+   (d) –256 to +256
+
+   answer: a — –128 to +127
+   explanation: An n-bit 2's complement number ranges from −2ⁿ⁻¹ to 2ⁿ⁻¹ − 1: −128 to +127 for 8 bits.
+
+20. **Determine the value of x if (211)$_x$ = (152)$_8$** *[nipu bhai mcq 225]*  
+   (a) –7.5  
+   (b) – 6.5  
+   (c) 7  
+   (d) 0
+
+   answer: c — 7
+   explanation: (152)₈ = 106, so 2x² + x + 1 = 106, i.e. 2x² + x − 105 = 0, giving x = 7 or −7.5; a base must be a positive integer, so x = 7.
+
+21. **Multiplication of (296)$_{12}$ and (57)$_{12}$ is** *[nipu bhai mcq 225]*  
+   (a) 11706  
+   (b) 13706  
+   (c) 12706  
+   (d) None of these
+
+   answer: b — 13706
+   explanation: (296)₁₂ = 402 and (57)₁₂ = 67; 402 × 67 = 26934 = (13706)₁₂.
+
+22. **(11)$_2$ + (22)$_3$ + (44)$_5$ + (66)$_7$ is** *[nipu bhai mcq 225]*  
+   (a) (55)$_6$  
+   (b) (155)$_6$  
+   (c) (555)$_6$  
+   (d) None of these
+
+   answer: d — None of these
+   explanation: 3 + 8 + 24 + 48 = 83 = (215)₆, which is none of the given options.
+
+23. **10th element of base-3 number system is** *[nipu bhai mcq 225]*  
+   (a) 22  
+   (b) 12  
+   (c) 100  
+   (d) None of these
+
+   answer: c — 100
+   explanation: Counting in base 3 from 0: 0, 1, 2, 10, 11, 12, 20, 21, 22, 100 — the 10th is 100.
+
+24. **What is the Hexadecimal form of (2016) $_{10}$?** *[nipu bhai mcq 228]*  
+   (a) 5A0  
+   (b) 7A0  
+   (c) 5E0  
+   (d) 7E0
+
+   answer: d — 7E0
+   explanation: 2016 = 7 × 256 + 14 × 16 + 0 = (7E0)₁₆.
+
+25. **When we subtract 3 from 2, the answer is------** *[nipu bhai mcq 228]*  
+   (a) 0001  
+   (b) 1101  
+   (c) 0101  
+   (d) 1111
+
+   answer: d — 1111
+   explanation: 2 − 3 = −1, which is 1111 in 4-bit 2's complement.
+
+26. **Any signed negative binary number is recognized by its ______** *[nipu bhai mcq 231]*  
+   (a) MSB  
+   (b) LSB  
+   (c) Byte  
+   (d) Nibble
+
+   answer: a — MSB
+   explanation: In signed binary the most significant bit is the sign bit; 1 means negative.
+
+27. **What is the binary equivalent of decimal 25?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 10101  
+   (b) 11010  
+   (c) 10011  
+   (d) 11001
+
+   answer: d — 11001
+   explanation: 25 = 16 + 8 + 1 = 11001.
+
+28. **The IEEE 754 single-precision hexadecimal representation of 10.25 is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 41A40000  
+   (b) 41240000  
+   (c) 40A40000  
+   (d) 41200000
+
+   answer: b — 41240000  
+   explanation: 10.25 = 1010.01b = 1.01001 x 2³; sign 0, exponent 130 (10000010), mantissa 01001... → 0x41240000.
+
+29. **The 8-bit two's complement representation of -58 is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
+   (a) 11000101  
+   (b) 11000110  
+   (c) 00111010  
+   (d) 10111010
+
+   answer: b — 11000110  
+   explanation: 58 = 00111010; invert → 11000101; add 1 → 11000110.
+
+30. **Which of the following is the representation of a number in base-2 (binary)?** *[nipu bhai mcq 660]*  
+   (a) 1011  
+   (b) 347  
+   (c) 89A  
+   (d) 912
+
+   answer: a — 1011  
+   explanation: Binary numbers only use 0 and 1. So, 1011 is a valid binary number.
+
+31. **The hexadecimal number 3A7 is equal to which decimal number?** *[nipu bhai mcq 763]*  
+   (a) 839  
+   (b) 935  
+   (c) 947  
+   (d) 967
+
+   answer: b — 935  
+   explanation: Hexadecimal → Decimal: 3A7 = 3 × 16² + A × 16¹ + 7 A = 10 = 3 × 256 + 10 × 16 + 7 = 768 + 160 + 7 = 935
+
+32. **The accuracy of the floating-point number representable in two 16-bit words of a computer is approximately** *[nipu bhai mcq 716]*  
+   (a) 16 digits  
+   (b) 6 digits  
+   (c) 9 digits  
+   (d) all of them
+
+   answer: a — 16 digits  
+   explanation: The accuracy of the floating-point numbers representable in two 16-bit words of a computer is approximately 16 digits. Floating Point Numbers, Scientific Notation: has a single digit to the left of the decimal point. Computer arithmetic that supports such numbers is called Floating Point. A Single-Precision floating-point number occupies 32-bits, so there is a compromise between the size of the mantissa and the size of the exponent.
+
+## Sequential Circuits (Flip-Flops) (30)
 
 1. **Match List-I with List-II and select the correct answer using the codes given below the lists:** *[nipu bhai mcq 218]*  
    | List-I | List-II |
@@ -697,448 +985,7 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    answer: d — J.Q'
    explanation: For the conversion S = J·Q' and R = K·Q.
 
-## Number Systems & Binary Arithmetic (29)
-
-
-1. **The 2's complement representation of -17 is** *[nipu bhai mcq 193]*  
-   (a) 101110  
-   (b) 111110  
-   (c) 101111  
-   (d) 110001
-
-   answer: c — 101111
-   explanation: +17 in 6 bits is 010001; inverting gives 101110 and adding 1 gives 101111.
-
-2. **The number of 1s in the binary representation of (3× 4096 + 15×256 + 5× 16 + 3) are** *[nipu bhai mcq 194]*  
-   (a) 8  
-   (b) 9  
-   (c) 10  
-   (d) 12
-
-   answer: c — 10
-   explanation: The number is 3F53 in hex = 0011 1111 0101 0011, which has 2 + 4 + 2 + 2 = 10 ones.
-
-3. **Zero has two representation in** *[nipu bhai mcq 194]*  
-   (a) Sign magnitude  
-   (b) 1's complement  
-   (c) 2's complement  
-   (d) Both (a) and (b)
-
-   answer: d — Both (a) and (b)
-   explanation: Sign-magnitude and 1's complement both have +0 and −0; 2's complement has only one zero.
-
-4. **The 2's complement representation of (539)$_{10}$ in hexadecimal is** *[nipu bhai mcq 195]*  
-   (a) ABE  
-   (b) DBC  
-   (c) DE5  
-   (d) 9E7
-
-   answer: c — DE5
-   explanation: 539 = 21B (hex); its 12-bit 2's complement is 1000 − 21B = DE5 (hex).
-
-5. **The decimal value 0.25** *[nipu bhai mcq 195]*  
-   (a) Is equivalent to the binary value 0.1  
-   (b) is equivalent to the binary value 0.01  
-   (c) is equivalent to the binary value 0.00111  
-   (d) Cannot be represented precisely in binary
-
-   answer: b — is equivalent to the binary value 0.01
-   explanation: 0.25 = 1/4 = 2⁻², which is 0.01 in binary.
-
-6. **A half byte is known as** *[nipu bhai mcq 195]*  
-   (a) Bug  
-   (b) Nibble  
-   (c) Data  
-   (d) Bit
-
-   answer: b — Nibble
-   explanation: Four bits (half a byte) are called a nibble.
-
-7. **The square 23 (answer in octol).** *[nipu bhai mcq 195]*  
-   (a) 529  
-   (b) 539  
-   (c) 551  
-   (d) 650
-
-   answer: c — 551
-   explanation: (23)₈ = 19, and 19² = 361 = (551)₈.
-
-8. **If (123)$_5$ = (X3)$_Y$ then the number of possible values of x is** *[nipu bhai mcq 196]*  
-   (a) 4  
-   (b) 3  
-   (c) 2  
-   (d) 1
-
-   answer: c — 2
-   explanation: (123)₅ = 38, so x·y + 3 = 38 and x·y = 35 with x < y: (1, 35) and (5, 7) give 2 values.
-
-9. **The binary equivalent of the decimal number 0.4375 is** *[nipu bhai mcq 196]*  
-   (a) 0.0111  
-   (b) 0.1011  
-   (c) 0.1100  
-   (d) 0.1010
-
-   answer: a — 0.0111
-   explanation: 0.4375 = 0.25 + 0.125 + 0.0625 = 2⁻² + 2⁻³ + 2⁻⁴ = 0.0111.
-
-10. **Negative numbers can't be represented in** *[nipu bhai mcq 196]*  
-   (a) Signed magnitude form  
-   (b) 1's complement form  
-   (c) 2's complement form  
-   (d) None of these
-
-   answer: d — None of these
-   explanation: Sign-magnitude, 1's complement and 2's complement can all represent negative numbers.
-
-11. **(10110011100011110000)$_2$ in base 32 is** *[nipu bhai mcq 196]*  
-   (a) 2214716  
-   (b) 1192331  
-   (c) 119716  
-   (d) 11142316
-
-   answer: a — 2214716
-   explanation: Grouping the bits in fives from the right: 10110 01110 00111 10000 = 22, 14, 7, 16 in base 32.
-
-12. **(1101101.1011)$_2$ = ( )$_{10}$** *[nipu bhai mcq 197]*  
-   (a) 109.6875  
-   (b) 109.7865  
-   (c) 109.6880  
-   (d) 119.08
-
-   answer: a — 109.6875
-   explanation: 1101101 = 109 and .1011 = 0.5 + 0.125 + 0.0625 = 0.6875.
-
-13. **The decimal number + 122 is expressed in 2's complement form as** *[nipu bhai mcq 197]*  
-   (a) 01111010  
-   (b) 10000101  
-   (c) 01001011  
-   (d) 01110010
-
-   answer: a — 01111010
-   explanation: A positive number in 2's complement is just its binary form: 122 = 01111010.
-
-14. **The 9's complement of 33 is** *[nipu bhai mcq 197]*  
-   (a) 33  
-   (b) 44  
-   (c) 39  
-   (d) 66
-
-   answer: d — 66
-   explanation: The 9's complement subtracts each digit from 9: 99 − 33 = 66.
-
-15. **The 10's complement of 15 is** *[nipu bhai mcq 197]*  
-   (a) 85  
-   (b) 65  
-   (c) 45  
-   (d) 25
-
-   answer: a — 85
-   explanation: The 10's complement is 100 − 15 = 85.
-
-16. **The binary equivalent of (33)$_{10}$** *[nipu bhai mcq 197]*  
-   (a) 100001  
-   (b) 0010001  
-   (c) 100011  
-   (d) None of these
-
-   answer: a — 100001
-   explanation: 33 = 32 + 1 = 100001 in binary.
-
-17. **1101 – 0011 = ?** *[nipu bhai mcq 198]*  
-   (a) 0110  
-   (b) 0101  
-   (c) 1010  
-   (d) 0111
-
-   answer: c — 1010
-   explanation: 13 − 3 = 10, which is 1010 in binary.
-
-18. **The result of the addition of the binary numbers 1101.111 and 1100.010 is** *[nipu bhai mcq 198]*  
-   (a) 11011.111  
-   (b) 11010.111  
-   (c) 11010.001  
-   (d) 11011.010
-
-   answer: c — 11010.001
-   explanation: 13.875 + 12.25 = 26.125 = 11010.001 in binary.
-
-19. **With 2's complement representation, the range of values that can be represented on the data bus of 8-bit microprocessor is given by** *[nipu bhai mcq 199]*  
-   (a) –128 to +127  
-   (b) –127 to +128  
-   (c) –127 to +127  
-   (d) –256 to +256
-
-   answer: a — –128 to +127
-   explanation: An n-bit 2's complement number ranges from −2ⁿ⁻¹ to 2ⁿ⁻¹ − 1: −128 to +127 for 8 bits.
-
-20. **Determine the value of x if (211)$_x$ = (152)$_8$** *[nipu bhai mcq 225]*  
-   (a) –7.5  
-   (b) – 6.5  
-   (c) 7  
-   (d) 0
-
-   answer: c — 7
-   explanation: (152)₈ = 106, so 2x² + x + 1 = 106, i.e. 2x² + x − 105 = 0, giving x = 7 or −7.5; a base must be a positive integer, so x = 7.
-
-21. **Multiplication of (296)$_{12}$ and (57)$_{12}$ is** *[nipu bhai mcq 225]*  
-   (a) 11706  
-   (b) 13706  
-   (c) 12706  
-   (d) None of these
-
-   answer: b — 13706
-   explanation: (296)₁₂ = 402 and (57)₁₂ = 67; 402 × 67 = 26934 = (13706)₁₂.
-
-22. **(11)$_2$ + (22)$_3$ + (44)$_5$ + (66)$_7$ is** *[nipu bhai mcq 225]*  
-   (a) (55)$_6$  
-   (b) (155)$_6$  
-   (c) (555)$_6$  
-   (d) None of these
-
-   answer: d — None of these
-   explanation: 3 + 8 + 24 + 48 = 83 = (215)₆, which is none of the given options.
-
-23. **10th element of base-3 number system is** *[nipu bhai mcq 225]*  
-   (a) 22  
-   (b) 12  
-   (c) 100  
-   (d) None of these
-
-   answer: c — 100
-   explanation: Counting in base 3 from 0: 0, 1, 2, 10, 11, 12, 20, 21, 22, 100 — the 10th is 100.
-
-24. **What is the Hexadecimal form of (2016) $_{10}$?** *[nipu bhai mcq 228]*  
-   (a) 5A0  
-   (b) 7A0  
-   (c) 5E0  
-   (d) 7E0
-
-   answer: d — 7E0
-   explanation: 2016 = 7 × 256 + 14 × 16 + 0 = (7E0)₁₆.
-
-25. **When we subtract 3 from 2, the answer is------** *[nipu bhai mcq 228]*  
-   (a) 0001  
-   (b) 1101  
-   (c) 0101  
-   (d) 1111
-
-   answer: d — 1111
-   explanation: 2 − 3 = −1, which is 1111 in 4-bit 2's complement.
-
-26. **Any signed negative binary number is recognized by its ______** *[nipu bhai mcq 231]*  
-   (a) MSB  
-   (b) LSB  
-   (c) Byte  
-   (d) Nibble
-
-   answer: a — MSB
-   explanation: In signed binary the most significant bit is the sign bit; 1 means negative.
-
-27. **What is the binary equivalent of decimal 25?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 10101  
-   (b) 11010  
-   (c) 10011  
-   (d) 11001
-
-   answer: d — 11001
-   explanation: 25 = 16 + 8 + 1 = 11001.
-
-28. **The IEEE 754 single-precision hexadecimal representation of 10.25 is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
-   (a) 41A40000  
-   (b) 41240000  
-   (c) 40A40000  
-   (d) 41200000
-
-   answer: b — 41240000  
-   explanation: 10.25 = 1010.01b = 1.01001 x 2³; sign 0, exponent 130 (10000010), mantissa 01001... → 0x41240000.
-
-29. **The 8-bit two's complement representation of -58 is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
-   (a) 11000101  
-   (b) 11000110  
-   (c) 00111010  
-   (d) 10111010
-
-   answer: b — 11000110  
-   explanation: 58 = 00111010; invert → 11000101; add 1 → 11000110.
-
-## Counters & Shift Registers (19)
-
-
-1. **A n stage ripple counter can count up to** *[nipu bhai mcq 221]*  
-   (a) 2$^n$  
-   (b) 2$^n$ – 1  
-   (c) n  
-   (d) 2$^{n-1}$
-
-   answer: b — 2$^n$ – 1
-   explanation: n flip-flops give 2ⁿ states, counting from 0 up to 2ⁿ − 1.
-
-2. **Register is a** *[nipu bhai mcq 221]*  
-   (a) Set of capacitor used to register input instructions in a digital computer.  
-   (b) Set to paper tapes and cards put in a file.  
-   (c) Temporary storage unit within the CPU having dedicated or general purpose use.  
-   (d) Part of the auxiliary memory.
-
-   answer: c — Temporary storage unit within the CPU having dedicated or general purpose use.
-   explanation: A register is a small, fast storage unit inside the CPU, used for general or dedicated purposes.
-
-3. **If in a shift resistor Q, is fed back to input the resulting counter is** *[nipu bhai mcq 221]*  
-   (a) Twisted ring with N 1 scale  
-   (b) Ring counter with N1 scale  
-   (c) Twisted ring with 2 N 1 scale  
-   (d) Ring counter with 2 N 1 scale
-
-   answer: c — Twisted ring with 2 N 1 scale
-   explanation: Feeding Q̄ of the last stage back to the input makes a twisted-ring (Johnson) counter with 2N states.
-
-4. **A switch-tail ring counter is made by using asingle DFF. The resulting circuit is** *[nipu bhai mcq 222]*  
-   (a) SR flip-flop  
-   (b) JK flip-flop  
-   (c) D-flip-flop  
-   (d) T-flip-flop
-
-   answer: d — T-flip-flop
-   explanation: A single D flip-flop with Q̄ fed back to D toggles on each clock, which is how a T flip-flop works.
-
-5. **A pulse train can be delayed by a finite number periods using of clock** *[nipu bhai mcq 222]*  
-   (a) A serial - in serial-out shift register  
-   (b) A serial - in parallel-out shift register  
-   (c) A parallel-in serial-out shift register  
-   (d) A serial in parallel-out shift register
-
-   answer: a — A serial - in serial-out shift register
-   explanation: A SISO shift register delays the data by n clock periods, where n is the number of stages.
-
-6. **For the initial state of 000, the function performed by the arrangement of the J-K flip-flop in the given figure is** *[nipu bhai mcq 222]*  
-   ![Three J-K flip-flops connected in a ring with a common clock](images/dld-p222-q4-jk-flip-flop-ring-arrangement.jpg)
-
-   (a) Shift Register  
-   (b) Mod-3 Counter  
-   (c) Mod-6 Counter  
-   (d) Mod-2 Counter
-
-   answer: c — Mod-6 Counter
-   explanation: Tracing the J-K ring in the figure from 000 goes through six distinct states before repeating, so it is a mod-6 counter.
-
-7. **A register is** *[nipu bhai mcq 223]*  
-   (a) Individual memory unit  
-   (b) Storage device  
-   (c) Composed of flip-flop  
-   (d) Used to store 1-bit value
-
-   answer: c — Composed of flip-flop
-   explanation: A register is a group of flip-flops, each storing one bit.
-
-8. **The data entered in serial form is called** *[nipu bhai mcq 223]*  
-   (a) Serial data  
-   (b) Sequential data  
-   (c) Spatial code  
-   (d) Temporal code
-
-   answer: d — Temporal code
-   explanation: Data sent one bit at a time over time is called temporal code.
-
-9. **The data entered in parallel form to registers is called** *[nipu bhai mcq 223]*  
-   (a) Spatial code  
-   (b) Temporal code  
-   (c) Parallel code  
-   (d) None of these
-
-   answer: a — Spatial code
-   explanation: Data loaded in parallel, with all bits at once in space, is called spatial code.
-
-10. **Which one is not a type of shift register?** *[nipu bhai mcq 224]*  
-   (a) Bidirectional  
-   (b) Unidirectional  
-   (c) Left shift  
-   (d) Right shift
-
-   answer: b — Unidirectional
-   explanation: Shift registers are classed as left shift, right shift and bidirectional; this book does not list "unidirectional" as a type.
-
-11. **In a ripple counter using edge-triggered JK flip- flops, the pulse input is applied to the** *[nipu bhai mcq 224]*  
-   (a) Clock input of all flip-flops  
-   (b) Clock input of one flip-flops  
-   (c) J and K input of one flip-flop  
-   (d) J and K input of all flip-flops
-
-   answer: b — Clock input of one flip-flops
-   explanation: In a ripple counter only the first flip-flop gets the external clock; each later stage is clocked by the previous output.
-
-12. **Ring shift and Johnson counters are ______** *[nipu bhai mcq 230]*  
-   (a) Synchronous counters  
-   (b) Asynchronous counters  
-   (c) True binary counters  
-   (d) Synchronous and true binary counters
-
-   answer: a — Synchronous counters
-   explanation: Ring and Johnson counters share one clock across all flip-flops, so they are synchronous (but not true binary counters).
-
-13. **Ripple counters are also called ______** *[nipu bhai mcq 230]*  
-   (a) SSI counters  
-   (b) Asynchronous counters  
-   (c) Synchronous counters  
-   (d) VLSI counters
-
-   answer: b — Asynchronous counters
-   explanation: In a ripple counter the clock ripples from stage to stage, so it is asynchronous.
-
-14. **The main difference between a register and a counter is ______** *[nipu bhai mcq 230]*  
-   (a) A register has no specific sequence of states  
-   (b) A counter has no specific sequence of states  
-   (c) A register has capability to store one bit of information but counter has n-bit  
-   (d) A register counts data
-
-   answer: a — A register has no specific sequence of states
-   explanation: A counter moves through a fixed sequence of states; a register only stores data, with no set sequence.
-
-15. **A register that is used to store binary information is called ______** *[nipu bhai mcq 230]*  
-   (a) Data register  
-   (b) Binary register  
-   (c) Shift register  
-   (d) D Register
-
-   answer: b — Binary register
-   explanation: A group of flip-flops that stores 0s and 1s is called a binary register.
-
-16. **In serial shifting method, data shifting occurs ______** *[nipu bhai mcq 230]*  
-   (a) One bit at a time  
-   (b) simultaneously  
-   (c) Two bit at a time  
-   (d) Four bit at a time
-
-   answer: a — One bit at a time
-   explanation: In serial shifting, data moves one bit per clock pulse.
-
-17. **MOD-16 counter requires ______ no. of states.** *[nipu bhai mcq 231]*  
-   (a) 8  
-   (b) 4  
-   (c) 16  
-   (d) 32
-
-   answer: c — 16
-   explanation: A MOD-N counter has N states, so MOD-16 has 16.
-
-18. **High speed counter is ______** *[nipu bhai mcq 231]*  
-   (a) Ring counter  
-   (b) Ripple counter  
-   (c) Synchronous counter  
-   (d) Asynchronous counter
-
-   answer: c — Synchronous counter
-   explanation: In a synchronous counter all flip-flops clock together with no ripple delay, so it is faster.
-
-19. **How many flip-flops are needed to build a mod-16 counter?** *[nipu bhai mcq clouditorg exam]*  
-   (a) 5  
-   (b) 3  
-   (c) 16  
-   (d) 4
-
-   answer: d — 4
-   explanation: 2^4 = 16, so 4 flip-flops are required.
-
-## Logic Gates & Universal Gates (19)
-
+## Logic Gates & Universal Gates (24)
 
 1. **Which of the following sets of components is/are sufficient to implement any arbitrary boolean function:** *[nipu bhai mcq 194]*  
    1. XOR gates, NOT gates
@@ -1316,8 +1163,373 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    answer: b — NAND  
    explanation: Any logic function can be built using only NAND gates.
 
-## Binary Codes (BCD, Gray, Excess-3) (12)
+20. **In which of the following gates, the output is 1, if and only if at least one input is 1?** *[nipu bhai mcq 748]*  
+   (a) NOR  
+   (b) AND  
+   (c) OR  
+   (d) NAND
 
+   answer: c — OR  
+   explanation: The OR gate outputs 1 when at least one input is 1, and 0 only when every input is 0. AND needs all inputs to be 1, while NOR and NAND are the inverted forms.
+
+21. **What is the minimum number of two-input NAND gates used to perform the function of two input OR gate ?** *[nipu bhai mcq 748]*  
+   (a) One  
+   (b) Two  
+   (c) Three  
+   (d) four
+
+   answer: c — Three  
+   explanation: Y = A + B. This is the equation of OR gate. We require 3 NAND gates to create OR gate. We can also write After 1st NAND operation Y = (A AND B)' Y = A' + B' (Demorgan's Law) After 2nd NAND operation Y = ( A' + B')' Y = A . B (Demorgan's Law) After 3rd NAND operation Y = ( A . B )' Y = A'+ B ' (Demorgan's Law) So we need 3 NAND gates.
+
+22. **Which of the following gates are added to the inputs of the OR gate to convert it to the NAND gate ?** *[nipu bhai mcq 749]*  
+   (a) NOT  
+   (b) AND  
+   (c) OR  
+   (d) XOR
+
+   answer: a — NOT  
+   explanation: Putting a NOT gate (an inverter) on each input of an OR gate gives ¬A + ¬B, which by De Morgan's law equals ¬(A·B) — the NAND function. So inverting the inputs of OR turns it into NAND.
+
+23. **Which table shows the logical state of a digital circuit output for every possible combination of logical states in the inputs ?** *[nipu bhai mcq 749]*  
+   (a) Function table  
+   (b) Truth table  
+   (c) Routing table  
+   (d) ASCII table
+
+   answer: b — Truth table  
+   explanation: A truth table lists every possible combination of input logic levels together with the resulting output, so it fully describes the behaviour of a digital circuit.
+
+24. **The output of NOR gate is** *[nipu bhai mcq 749]*  
+   (a) High if all of its inputs are high  
+   (b) Low if all of its inputs are low  
+   (c) High if all of its inputs are low  
+   (d) High if only of its inputs is low
+
+   answer: c — High if all of its inputs are low  
+   explanation: A NOR gate is an OR followed by an inverter, so its output is high only when every input is low. If any input is high, the output is low.
+
+## Counters & Shift Registers (19)
+
+1. **A n stage ripple counter can count up to** *[nipu bhai mcq 221]*  
+   (a) 2$^n$  
+   (b) 2$^n$ – 1  
+   (c) n  
+   (d) 2$^{n-1}$
+
+   answer: b — 2$^n$ – 1
+   explanation: n flip-flops give 2ⁿ states, counting from 0 up to 2ⁿ − 1.
+
+2. **Register is a** *[nipu bhai mcq 221]*  
+   (a) Set of capacitor used to register input instructions in a digital computer.  
+   (b) Set to paper tapes and cards put in a file.  
+   (c) Temporary storage unit within the CPU having dedicated or general purpose use.  
+   (d) Part of the auxiliary memory.
+
+   answer: c — Temporary storage unit within the CPU having dedicated or general purpose use.
+   explanation: A register is a small, fast storage unit inside the CPU, used for general or dedicated purposes.
+
+3. **If in a shift resistor Q, is fed back to input the resulting counter is** *[nipu bhai mcq 221]*  
+   (a) Twisted ring with N 1 scale  
+   (b) Ring counter with N1 scale  
+   (c) Twisted ring with 2 N 1 scale  
+   (d) Ring counter with 2 N 1 scale
+
+   answer: c — Twisted ring with 2 N 1 scale
+   explanation: Feeding Q̄ of the last stage back to the input makes a twisted-ring (Johnson) counter with 2N states.
+
+4. **A switch-tail ring counter is made by using asingle DFF. The resulting circuit is** *[nipu bhai mcq 222]*  
+   (a) SR flip-flop  
+   (b) JK flip-flop  
+   (c) D-flip-flop  
+   (d) T-flip-flop
+
+   answer: d — T-flip-flop
+   explanation: A single D flip-flop with Q̄ fed back to D toggles on each clock, which is how a T flip-flop works.
+
+5. **A pulse train can be delayed by a finite number periods using of clock** *[nipu bhai mcq 222]*  
+   (a) A serial - in serial-out shift register  
+   (b) A serial - in parallel-out shift register  
+   (c) A parallel-in serial-out shift register  
+   (d) A serial in parallel-out shift register
+
+   answer: a — A serial - in serial-out shift register
+   explanation: A SISO shift register delays the data by n clock periods, where n is the number of stages.
+
+6. **For the initial state of 000, the function performed by the arrangement of the J-K flip-flop in the given figure is** *[nipu bhai mcq 222]*  
+   ![Three J-K flip-flops connected in a ring with a common clock](images/dld-p222-q4-jk-flip-flop-ring-arrangement.jpg)
+
+   (a) Shift Register  
+   (b) Mod-3 Counter  
+   (c) Mod-6 Counter  
+   (d) Mod-2 Counter
+
+   answer: c — Mod-6 Counter
+   explanation: Tracing the J-K ring in the figure from 000 goes through six distinct states before repeating, so it is a mod-6 counter.
+
+7. **A register is** *[nipu bhai mcq 223]*  
+   (a) Individual memory unit  
+   (b) Storage device  
+   (c) Composed of flip-flop  
+   (d) Used to store 1-bit value
+
+   answer: c — Composed of flip-flop
+   explanation: A register is a group of flip-flops, each storing one bit.
+
+8. **The data entered in serial form is called** *[nipu bhai mcq 223]*  
+   (a) Serial data  
+   (b) Sequential data  
+   (c) Spatial code  
+   (d) Temporal code
+
+   answer: d — Temporal code
+   explanation: Data sent one bit at a time over time is called temporal code.
+
+9. **The data entered in parallel form to registers is called** *[nipu bhai mcq 223]*  
+   (a) Spatial code  
+   (b) Temporal code  
+   (c) Parallel code  
+   (d) None of these
+
+   answer: a — Spatial code
+   explanation: Data loaded in parallel, with all bits at once in space, is called spatial code.
+
+10. **Which one is not a type of shift register?** *[nipu bhai mcq 224]*  
+   (a) Bidirectional  
+   (b) Unidirectional  
+   (c) Left shift  
+   (d) Right shift
+
+   answer: b — Unidirectional
+   explanation: Shift registers are classed as left shift, right shift and bidirectional; this book does not list "unidirectional" as a type.
+
+11. **In a ripple counter using edge-triggered JK flip- flops, the pulse input is applied to the** *[nipu bhai mcq 224]*  
+   (a) Clock input of all flip-flops  
+   (b) Clock input of one flip-flops  
+   (c) J and K input of one flip-flop  
+   (d) J and K input of all flip-flops
+
+   answer: b — Clock input of one flip-flops
+   explanation: In a ripple counter only the first flip-flop gets the external clock; each later stage is clocked by the previous output.
+
+12. **Ring shift and Johnson counters are ______** *[nipu bhai mcq 230]*  
+   (a) Synchronous counters  
+   (b) Asynchronous counters  
+   (c) True binary counters  
+   (d) Synchronous and true binary counters
+
+   answer: a — Synchronous counters
+   explanation: Ring and Johnson counters share one clock across all flip-flops, so they are synchronous (but not true binary counters).
+
+13. **Ripple counters are also called ______** *[nipu bhai mcq 230]*  
+   (a) SSI counters  
+   (b) Asynchronous counters  
+   (c) Synchronous counters  
+   (d) VLSI counters
+
+   answer: b — Asynchronous counters
+   explanation: In a ripple counter the clock ripples from stage to stage, so it is asynchronous.
+
+14. **The main difference between a register and a counter is ______** *[nipu bhai mcq 230]*  
+   (a) A register has no specific sequence of states  
+   (b) A counter has no specific sequence of states  
+   (c) A register has capability to store one bit of information but counter has n-bit  
+   (d) A register counts data
+
+   answer: a — A register has no specific sequence of states
+   explanation: A counter moves through a fixed sequence of states; a register only stores data, with no set sequence.
+
+15. **A register that is used to store binary information is called ______** *[nipu bhai mcq 230]*  
+   (a) Data register  
+   (b) Binary register  
+   (c) Shift register  
+   (d) D Register
+
+   answer: b — Binary register
+   explanation: A group of flip-flops that stores 0s and 1s is called a binary register.
+
+16. **In serial shifting method, data shifting occurs ______** *[nipu bhai mcq 230]*  
+   (a) One bit at a time  
+   (b) simultaneously  
+   (c) Two bit at a time  
+   (d) Four bit at a time
+
+   answer: a — One bit at a time
+   explanation: In serial shifting, data moves one bit per clock pulse.
+
+17. **MOD-16 counter requires ______ no. of states.** *[nipu bhai mcq 231]*  
+   (a) 8  
+   (b) 4  
+   (c) 16  
+   (d) 32
+
+   answer: c — 16
+   explanation: A MOD-N counter has N states, so MOD-16 has 16.
+
+18. **High speed counter is ______** *[nipu bhai mcq 231]*  
+   (a) Ring counter  
+   (b) Ripple counter  
+   (c) Synchronous counter  
+   (d) Asynchronous counter
+
+   answer: c — Synchronous counter
+   explanation: In a synchronous counter all flip-flops clock together with no ripple delay, so it is faster.
+
+19. **How many flip-flops are needed to build a mod-16 counter?** *[nipu bhai mcq clouditorg exam]*  
+   (a) 5  
+   (b) 3  
+   (c) 16  
+   (d) 4
+
+   answer: d — 4
+   explanation: 2^4 = 16, so 4 flip-flops are required.
+
+## Logic Families & Digital ICs (16)
+
+1. **The time required for a pulse to change from 10% to 99% percent of its maximum value is defined as** *[nipu bhai mcq 221], [nipu bhai mcq 748]*  
+   (a) Rise time  
+   (b) Decay time  
+   (c) Propagation time  
+   (d) Operating speed
+
+   answer: a — Rise time
+   explanation: The time to rise from a low percentage to a high percentage of the maximum (usually 10%–90%) is the rise time.
+
+2. **The time required for a gate or inverter to change its state is defined as** *[nipu bhai mcq 224]*  
+   (a) Rise time  
+   (b) Decay time  
+   (c) Propagation time  
+   (d) Charging time
+
+   answer: c — Propagation time
+   explanation: The delay between an input change and the resulting output change of a gate is the propagation delay.
+
+3. **Which of the following is the first integrated logic family?** *[nipu bhai mcq 224]*  
+   (a) RTL  
+   (b) DTL  
+   (c) TTL  
+   (d) MOS
+
+   answer: a — RTL
+   explanation: RTL (Resistor-Transistor Logic) was the first integrated logic family.
+
+4. **The main advantages of CMOS as compared to TTL are** *[nipu bhai mcq 224]*  
+   (a) Lower power consumption and better noise margins.  
+   (b) Lower power consumption with low fan-out.  
+   (c) Higher speed operation with low power consumption.  
+   (d) Higher power consumption with high fan-out.
+
+   answer: a — Lower power consumption and better noise margins.
+   explanation: CMOS uses very little static power and has better noise margins than TTL.
+
+5. **Standard TTL has a multiple emitter input transistor and a...output** *[nipu bhai mcq 224]*  
+   (a) Totem-pole  
+   (b) Chip  
+   (c) Bipolar  
+   (d) Loading-point
+
+   answer: a — Totem-pole
+   explanation: Standard TTL has a multi-emitter input transistor and a totem-pole output.
+
+6. **In standard TTL, the 'totem pole' stage refers to** *[nipu bhai mcq 225]*  
+   (a) The multi-emitter input stage  
+   (b) The phase splitter  
+   (c) The output buffer  
+   (d) Open collector output stage
+
+   answer: c — The output buffer
+   explanation: The totem-pole is the output stage (output buffer) of TTL.
+
+7. **What is a transceiver circuit?** *[nipu bhai mcq 230]*  
+   (a) A buffer that transfers data from input to output  
+   (b) A buffer that transfers data from output to input  
+   (c) A buffer that can operate in both directions  
+   (d) A buffer that can operate in one direction
+
+   answer: c — A buffer that can operate in both directions
+   explanation: A transceiver is a bidirectional buffer that transfers data in both directions.
+
+8. **What is the function of a buffer circuit?** *[nipu bhai mcq 230]*  
+   (a) To provide an output that is inverted from that on the input  
+   (b) To provide an output that is equal to its input  
+   (c) To clean up the input  
+   (d) To clean up the output
+
+   answer: b — To provide an output that is equal to its input
+   explanation: A buffer passes its input unchanged (non-inverting) and provides drive current or isolation.
+
+9. **A multivibrator is an electronic circuit used to implement ______** *[nipu bhai mcq 230]*  
+   (a) Oscillator  
+   (b) Timer  
+   (c) Flip-flop  
+   (d) All of the Mentioned
+
+   answer: d — All of the Mentioned
+   explanation: Multivibrators are used to build oscillators (astable), timers (monostable) and flip-flops (bistable).
+
+10. **In an astable multivibrator, the amplifying elements are ______** *[nipu bhai mcq 230]*  
+   (a) FET  
+   (b) JFET  
+   (c) OP-AMP  
+   (d) All of the Mentioned
+
+   answer: d — All of the Mentioned
+   explanation: An astable multivibrator can be built with BJTs, FETs, JFETs or op-amps as the amplifying elements.
+
+11. **Which of the following logic families has the highest maximum clock frequency?** *[nipu bhai mcq 230]*  
+   (a) S-TTL  
+   (b) AS-TTL  
+   (c) HS-TTL  
+   (d) HCMOS
+
+   answer: b — AS-TTL
+   explanation: Advanced Schottky TTL (AS-TTL) has the highest maximum clock frequency among these (about 200 MHz).
+
+12. **The time required for a gate or inverter to change its state is called ______** *[nipu bhai mcq 231], [nipu bhai mcq 748]*  
+   (a) Rise time  
+   (b) Decay time  
+   (c) Propagation time  
+   (d) Charging time
+
+   answer: c — Propagation time
+   explanation: The time a gate takes to change state after an input change is the propagation time.
+
+13. **MSI stands for** *[nipu bhai mcq 716]*  
+   (a) Medium Scale Integrated Circuits  
+   (b) Medium System Integrated Circuits  
+   (c) Medium Scale Intelligent Circuit  
+   (d) Medium System Intelligent Circuit
+
+   answer: b — Medium System Integrated Circuits  
+   explanation: Medium-scale integration is the process of embedding hundreds of transistors in one integrated circuit or microchip.
+
+14. **Which of the following statements is wrong ?** *[nipu bhai mcq 748]*  
+   (a) Propagation delay is the time required for a gate to change its state  
+   (b) Noise immunity is the amount of noise which can be applied to the input of a gate without causing the gate to change state  
+   (c) Fan-in of a gate is always equal to fan-out of the same gate  
+   (d) Operating speed is the maximum frequency at which digital data can be applied to a gate
+
+   answer: c — Fan-in of a gate is always equal to fan-out of the same gate  
+   explanation: Fan-in and fan-out are different things — fan-in is the number of inputs a gate accepts, fan-out is the number of gate inputs its output can drive — so saying they are always equal is wrong. The other three statements are correct definitions.
+
+15. **Extremely low power dissipation and low cost per gate can be achieved in:** *[nipu bhai mcq 750]*  
+   (a) MOS ICs  
+   (b) C MOS ICs  
+   (c) TTL ICs  
+   (d) ECL ICs
+
+   answer: b — C MOS ICs  
+   explanation: CMOS ICs draw almost no current when they are not switching, so their power dissipation is extremely low, and they pack densely, which keeps the cost per gate low. TTL and especially ECL consume far more power.
+
+16. **As integrated circuit is** *[nipu bhai mcq 713], [nipu bhai mcq 718]*  
+   (a) a complicated circuit  
+   (b) an integrating device  
+   (c) much costlier than a single transistor  
+   (d) fabricated on a tiny silicon chip
+
+   answer: d — fabricated on a tiny silicon chip  
+   explanation: An integrated circuit or monolithic integrated circuit (also referred to as an IC, a chip, or a microchip) is a set of electronic circuits on one small flat piece (or "chip") of semiconductor material that is normally silicon. ICs have two main advantages over discrete circuits: cost and performance.
+
+## Binary Codes (BCD, Gray, Excess-3) (14)
 
 1. **Which of the following code is a weighted code?** *[nipu bhai mcq 195]*  
    (a) Gray  
@@ -1442,119 +1654,153 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    answer: a — BCD adder
    explanation: A BCD adder adds two BCD digits and corrects the result (adds 6 when it exceeds 9).
 
-## Logic Families & Digital ICs (12)
+13. **Which of the following code used in present day computing was developed by IBM Corporation?** *[nipu bhai mcq 714]*  
+   (a) ASCII  
+   (b) Hollerith Code  
+   (c) Baudot Code  
+   (d) EBCDIC Code
 
+   answer: d — EBCDIC Code  
+   explanation: Extended binary coded decimal interchange code (EBCDIC) is an 8-bit binary code for numeric and alphanumeric characters. It was developed and used by IBM. It is a coding representation in which symbols, letters and numbers are presented in binary language.
 
-1. **The time required for a pulse to change from 10% to 99% percent of its maximum value is defined as** *[nipu bhai mcq 221]*  
-   (a) Rise time  
-   (b) Decay time  
-   (c) Propagation time  
-   (d) Operating speed
+14. **EBCDIC stands for** *[nipu bhai mcq 717]*  
+   (a) Extended Binary Coded Decimal Interchange Code  
+   (b) Extended Bit Code Decimal Interchange Code  
+   (c) Extended Bit Case Decimal Interchange Code  
+   (d) Extended Binary Case Decimal Interchange Code
 
-   answer: a — Rise time
-   explanation: The time to rise from a low percentage to a high percentage of the maximum (usually 10%–90%) is the rise time.
+   answer: a — Extended Binary Coded Decimal Interchange Code  
+   explanation: EBCDIC stands for Extended Binary Coded Decimal Interchange Code. It is the 8-bit character code IBM developed for its mainframes, an alternative to ASCII.
 
-2. **The time required for a gate or inverter to change its state is defined as** *[nipu bhai mcq 224]*  
-   (a) Rise time  
-   (b) Decay time  
-   (c) Propagation time  
-   (d) Charging time
+## Combinational Circuits (MUX, Decoder) (14)
 
-   answer: c — Propagation time
-   explanation: The delay between an input change and the resulting output change of a gate is the propagation delay.
+1. **A multiplexer is also known as** *[nipu bhai mcq 216]*  
+   (a) Coder  
+   (b) Decoder  
+   (c) Data selector  
+   (d) Multivibrator
 
-3. **Which of the following is the first integrated logic family?** *[nipu bhai mcq 224]*  
-   (a) RTL  
-   (b) DTL  
-   (c) TTL  
-   (d) MOS
+   answer: c — Data selector
+   explanation: A multiplexer selects one of several inputs, so it is called a data selector.
 
-   answer: a — RTL
-   explanation: RTL (Resistor-Transistor Logic) was the first integrated logic family.
+2. **For a n -to -m line decoder which is true?** *[nipu bhai mcq 217]*  
+   (a) m < 2$^n$  
+   (b) m > 2$^n$  
+   (c) m ≤ 2$^n$  
+   (d) m ≥ 2$^n$
 
-4. **The main advantages of CMOS as compared to TTL are** *[nipu bhai mcq 224]*  
-   (a) Lower power consumption and better noise margins.  
-   (b) Lower power consumption with low fan-out.  
-   (c) Higher speed operation with low power consumption.  
-   (d) Higher power consumption with high fan-out.
+   answer: c — m ≤ 2$^n$
+   explanation: An n-input decoder can have at most 2ⁿ outputs, so m ≤ 2ⁿ.
 
-   answer: a — Lower power consumption and better noise margins.
-   explanation: CMOS uses very little static power and has better noise margins than TTL.
+3. **In a n-to-m line decoder, the m and n represent the number of** *[nipu bhai mcq 217]*  
+   (a) Input lines and output lines respectively  
+   (b) Output lines and input lines respectively  
+   (c) Number of gates and output lines respectively  
+   (d) None of these
 
-5. **Standard TTL has a multiple emitter input transistor and a...output** *[nipu bhai mcq 224]*  
-   (a) Totem-pole  
-   (b) Chip  
-   (c) Bipolar  
-   (d) Loading-point
+   answer: b — Output lines and input lines respectively
+   explanation: In an n-to-m line decoder, n is the number of input lines and m the number of output lines.
 
-   answer: a — Totem-pole
-   explanation: Standard TTL has a multi-emitter input transistor and a totem-pole output.
+4. **The reverse operation of decoder is** *[nipu bhai mcq 217]*  
+   (a) Demultiplexer  
+   (b) Encoder  
+   (c) Converter  
+   (d) None of these
 
-6. **In standard TTL, the 'totem pole' stage refers to** *[nipu bhai mcq 225]*  
-   (a) The multi-emitter input stage  
-   (b) The phase splitter  
-   (c) The output buffer  
-   (d) Open collector output stage
+   answer: b — Encoder
+   explanation: An encoder does the reverse of a decoder.
 
-   answer: c — The output buffer
-   explanation: The totem-pole is the output stage (output buffer) of TTL.
+5. **Which statement is true for multiplexer?** *[nipu bhai mcq 217]*  
+   (a) Number of input lines equals to number of outputs lines.  
+   (b) Number of input lines less than number of output lines.  
+   (c) Number of input lines greater than the number of output lines.  
+   (d) Any number of input and output lines.
 
-7. **What is a transceiver circuit?** *[nipu bhai mcq 230]*  
-   (a) A buffer that transfers data from input to output  
-   (b) A buffer that transfers data from output to input  
-   (c) A buffer that can operate in both directions  
-   (d) A buffer that can operate in one direction
+   answer: c — Number of input lines greater than the number of output lines.
+   explanation: A MUX has 2ⁿ inputs and 1 output, so it has more inputs than outputs.
 
-   answer: c — A buffer that can operate in both directions
-   explanation: A transceiver is a bidirectional buffer that transfers data in both directions.
+6. **In multiplexer, the number of input lines depends on** *[nipu bhai mcq 217]*  
+   (a) The number of output lines  
+   (b) The number of selector lines  
+   (c) The number of gates  
+   (d) None of these
 
-8. **What is the function of a buffer circuit?** *[nipu bhai mcq 230]*  
-   (a) To provide an output that is inverted from that on the input  
-   (b) To provide an output that is equal to its input  
-   (c) To clean up the input  
-   (d) To clean up the output
+   answer: b — The number of selector lines
+   explanation: n selector lines can select 2ⁿ inputs, so the number of inputs depends on the selector lines.
 
-   answer: b — To provide an output that is equal to its input
-   explanation: A buffer passes its input unchanged (non-inverting) and provides drive current or isolation.
+7. **The dynamic hazard problem occurs in** *[nipu bhai mcq 222]*  
+   (a) Combinational circuit alone  
+   (b) Sequential circuit only  
+   (c) Both (a) and (b)  
+   (d) None of these
 
-9. **A multivibrator is an electronic circuit used to implement ______** *[nipu bhai mcq 230]*  
-   (a) Oscillator  
-   (b) Timer  
-   (c) Flip-flop  
-   (d) All of the Mentioned
+   answer: a — Combinational circuit alone
+   explanation: In this book, hazards (static or dynamic) are discussed as a problem of combinational circuits caused by unequal path delays.
 
-   answer: d — All of the Mentioned
-   explanation: Multivibrators are used to build oscillators (astable), timers (monostable) and flip-flops (bistable).
+8. **A PLA can be used** *[nipu bhai mcq 225]*  
+   (a) As a microprocessor  
+   (b) As a dynamic memory  
+   (c) To realise a sequential logic  
+   (d) To realise a combinational logic
 
-10. **In an astable multivibrator, the amplifying elements are ______** *[nipu bhai mcq 230]*  
-   (a) FET  
-   (b) JFET  
-   (c) OP-AMP  
-   (d) All of the Mentioned
+   answer: d — To realise a combinational logic
+   explanation: A PLA (programmable AND-OR array) realizes combinational logic in SOP form.
 
-   answer: d — All of the Mentioned
-   explanation: An astable multivibrator can be built with BJTs, FETs, JFETs or op-amps as the amplifying elements.
+9. **A demultiplexer is used to** *[nipu bhai mcq 749]*  
+   (a) Route the data from single input to one of many outputs  
+   (b) Perform serial to parallel conversion  
+   (c) Both (a) & (b)  
+   (d) Select data from several inputs and route it to single output
 
-11. **Which of the following logic families has the highest maximum clock frequency?** *[nipu bhai mcq 230]*  
-   (a) S-TTL  
-   (b) AS-TTL  
-   (c) HS-TTL  
-   (d) HCMOS
+   answer: c — Both (a) & (b)  
+   explanation: In the demultiplexer, inputs are inserted serially and then it gives multiple outputs which are in parallel form.
 
-   answer: b — AS-TTL
-   explanation: Advanced Schottky TTL (AS-TTL) has the highest maximum clock frequency among these (about 200 MHz).
+10. **The digital multiplexer is basically a combination logic circuit to perform the operation** *[nipu bhai mcq 749]*  
+   (a) AND-AND  
+   (b) OR-OR  
+   (c) AND-OR  
+   (d) OR-AND
 
-12. **The time required for a gate or inverter to change its state is called ______** *[nipu bhai mcq 231]*  
-   (a) Rise time  
-   (b) Decay time  
-   (c) Propagation time  
-   (d) Charging time
+   answer: c — AND-OR  
+   explanation: The equation for digital multiplexer includes AND and OR operations . For example AB+CD. So here firstly we have to solve AND operation then OR operation. Option is 'C'.
 
-   answer: c — Propagation time
-   explanation: The time a gate takes to change state after an input change is the propagation time.
+11. **The function of a multiplexer is** *[nipu bhai mcq 749]*  
+   (a) to decode information  
+   (b) to select 1 out of N input data sources and to transmit it to single channel  
+   (c) to transit data on N lines  
+   (d) to perform serial to parallel conversion
 
-## Adders & Arithmetic Circuits (9)
+   answer: b — to select 1 out of N input data sources and to transmit it to single channel  
+   explanation: A multiplexer selects one of N input data lines, chosen by its select lines, and passes it to the single output — it is a data selector. The reverse operation, one input to N outputs, is a demultiplexer.
 
+12. **A combinational logic circuit which generates a particular binary word or number is** *[nipu bhai mcq 750]*  
+   (a) Decoder  
+   (b) Multiplexer  
+   (c) Encoder  
+   (d) Demultiplexer
+
+   answer: a — Decoder  
+   explanation: A decoder takes a coded input and activates the one output line that corresponds to it, so it generates a particular binary word or number. An encoder works the other way, turning an active line into a code.
+
+13. **If four 4 input multiplexers drive a 4 input multiplexer, we get a:** *[nipu bhai mcq 750]*  
+   (a) 16 input MUX  
+   (b) 8 input MUX  
+   (c) 4 input MUX  
+   (d) 2 input MUX
+
+   answer: a — 16 input MUX  
+   explanation: Each of the four 4-input multiplexers selects one of 4 inputs, giving 4 × 4 = 16 data inputs in all, and the final 4-input multiplexer picks which of those four outputs is passed on. Together they behave as one 16-input multiplexer.
+
+14. **A combinational circuit is one in which the output depends on the** *[nipu bhai mcq 749]*  
+   (a) input combination at the time  
+   (b) input combination and the previous output  
+   (c) input combination at that time and the previous input combination  
+   (d) present output and the previous output
+
+   answer: a — input combination at the time  
+   explanation: In a combinational circuit the output at any moment is decided entirely by the input combination present at that moment — there is no memory of earlier inputs or outputs. Circuits that remember are sequential.
+
+## Adders & Arithmetic Circuits (12)
 
 1. **Half-adder is also known as** *[nipu bhai mcq 216]*  
    (a) AND gate  
@@ -1637,83 +1883,34 @@ MCQ **practice questions** for **Digital Logic Design (DLD)** — with answers a
    answer: d — XOR of the two inputs
    explanation: Sum = A ⊕ B and Carry = A · B.
 
-## Combinational Circuits (MUX, Decoder) (8)
-
-
-1. **A multiplexer is also known as** *[nipu bhai mcq 216]*  
-   (a) Coder  
-   (b) Decoder  
-   (c) Data selector  
-   (d) Multivibrator
-
-   answer: c — Data selector
-   explanation: A multiplexer selects one of several inputs, so it is called a data selector.
-
-2. **For a n -to -m line decoder which is true?** *[nipu bhai mcq 217]*  
-   (a) m < 2$^n$  
-   (b) m > 2$^n$  
-   (c) m ≤ 2$^n$  
-   (d) m ≥ 2$^n$
-
-   answer: c — m ≤ 2$^n$
-   explanation: An n-input decoder can have at most 2ⁿ outputs, so m ≤ 2ⁿ.
-
-3. **In a n-to-m line decoder, the m and n represent the number of** *[nipu bhai mcq 217]*  
-   (a) Input lines and output lines respectively  
-   (b) Output lines and input lines respectively  
-   (c) Number of gates and output lines respectively  
+10. **Parallel adders are** *[nipu bhai mcq 749]*  
+   (a) combinational logic circuits  
+   (b) sequential logic circuits  
+   (c) both (a) and (b)  
    (d) None of these
 
-   answer: b — Output lines and input lines respectively
-   explanation: In an n-to-m line decoder, n is the number of input lines and m the number of output lines.
+   answer: a — combinational logic circuits  
+   explanation: A parallel adder is built only from full adders whose outputs depend on the current inputs, with no memory elements, so it is a combinational logic circuit. Sequential circuits are the ones that use flip-flops and remember past inputs.
 
-4. **The reverse operation of decoder is** *[nipu bhai mcq 217]*  
-   (a) Demultiplexer  
-   (b) Encoder  
-   (c) Converter  
-   (d) None of these
+11. **The number of full and half-adders required to add 16-bit numbers is** *[nipu bhai mcq 748]*  
+   (a) 8 half-adders, 8 full-adders  
+   (b) 1 half-adder, 15 full-adders  
+   (c) 16 half-adders, 0 full-adders  
+   (d) 4 half-adders, 12 full-adders
 
-   answer: b — Encoder
-   explanation: An encoder does the reverse of a decoder.
+   answer: b — 1 half-adder, 15 full-adders  
+   explanation: The one half-adder can add the least significant bit of the two numbers. Full adders are required to add the remaining 15 bits as they all involve adding carries.
 
-5. **Which statement is true for multiplexer?** *[nipu bhai mcq 217]*  
-   (a) Number of input lines equals to number of outputs lines.  
-   (b) Number of input lines less than number of output lines.  
-   (c) Number of input lines greater than the number of output lines.  
-   (d) Any number of input and output lines.
+12. **Adders** *[nipu bhai mcq 750]*  
+   (a) adds 2 bits  
+   (b) is called so because a full adder involves two half-adders  
+   (c) needs two input and generates two output  
+   (d) All
 
-   answer: c — Number of input lines greater than the number of output lines.
-   explanation: A MUX has 2ⁿ inputs and 1 output, so it has more inputs than outputs.
-
-6. **In multiplexer, the number of input lines depends on** *[nipu bhai mcq 217]*  
-   (a) The number of output lines  
-   (b) The number of selector lines  
-   (c) The number of gates  
-   (d) None of these
-
-   answer: b — The number of selector lines
-   explanation: n selector lines can select 2ⁿ inputs, so the number of inputs depends on the selector lines.
-
-7. **The dynamic hazard problem occurs in** *[nipu bhai mcq 222]*  
-   (a) Combinational circuit alone  
-   (b) Sequential circuit only  
-   (c) Both (a) and (b)  
-   (d) None of these
-
-   answer: a — Combinational circuit alone
-   explanation: In this book, hazards (static or dynamic) are discussed as a problem of combinational circuits caused by unequal path delays.
-
-8. **A PLA can be used** *[nipu bhai mcq 225]*  
-   (a) As a microprocessor  
-   (b) As a dynamic memory  
-   (c) To realise a sequential logic  
-   (d) To realise a combinational logic
-
-   answer: d — To realise a combinational logic
-   explanation: A PLA (programmable AND-OR array) realizes combinational logic in SOP form.
+   answer: d — All  
+   explanation: All the statements fit adders: a half adder adds two bits, a full adder adds three bits (including the carry in) and produces two outputs, sum and carry. Hence “all” is the keyed answer.
 
 ## Digital Logic & Number Systems (6)
-
 
 1. **Digital systems are the systems which** *[nipu bhai mcq 193]*  
    (a) Deal with digital information in the external world  

@@ -1,30 +1,1963 @@
 <!-- TOC START -->
-**Table of Contents** — 6 subtopics · 622 questions
+**Table of Contents** — 7 subtopics · 686 questions
 
-- [Everyday Science (207)](#everyday-science-207)
-  - [Everyday Science (Physics, Chemistry, Biology & Astronomy) (89)](#everyday-science-physics-chemistry-biology--astronomy-89)
+- [Bangladesh Affairs (220)](#bangladesh-affairs-220)
+  - [Bangladesh Affairs (218)](#bangladesh-affairs-218)
+  - [Off-topic / Misplaced (2)](#off-topic--misplaced-2)
+- [Everyday Science (214)](#everyday-science-214)
+  - [Everyday Science (Physics, Chemistry, Biology & Astronomy) (96)](#everyday-science-physics-chemistry-biology--astronomy-96)
   - [Off-topic / Misplaced — Computer Science & IT Questions (72)](#off-topic--misplaced--computer-science--it-questions-72)
   - [Off-topic / Misplaced — Bangla Language & Literature (14)](#off-topic--misplaced--bangla-language--literature-14)
   - [Off-topic / Misplaced — General Knowledge & Current Affairs (12)](#off-topic--misplaced--general-knowledge--current-affairs-12)
   - [Off-topic / Misplaced — Mathematics & Aptitude (10)](#off-topic--misplaced--mathematics--aptitude-10)
   - [Off-topic / Misplaced — English Language & Grammar (10)](#off-topic--misplaced--english-language--grammar-10)
-- [Bangladesh Affairs (191)](#bangladesh-affairs-191)
-  - [Bangladesh Affairs (189)](#bangladesh-affairs-189)
-  - [Off-topic / Misplaced (2)](#off-topic--misplaced-2)
-- [International Affairs (145)](#international-affairs-145)
-  - [International Affairs (138)](#international-affairs-138)
+- [International Affairs (163)](#international-affairs-163)
+  - [International Affairs (156)](#international-affairs-156)
   - [Off-topic / Misplaced (7)](#off-topic--misplaced-7)
-- [Geography & Environment (31)](#geography--environment-31)
+- [Geography & Environment (33)](#geography--environment-33)
 - [Power Sector & Energy (Bangladesh) (28)](#power-sector--energy-bangladesh-28)
-- [Sports (20)](#sports-20)
+- [Sports (27)](#sports-27)
+- [Economics & Banking (1)](#economics--banking-1)
 
 <!-- TOC END -->
 
 ---
 
-## Everyday Science (207)
+## Bangladesh Affairs (220)
 
-### Everyday Science (Physics, Chemistry, Biology & Astronomy) (89)
+### Bangladesh Affairs (218)
+
+1. **বাংলাদেশ ও ভারতের মধ্যে সম্পাদিত গঙ্গার পানি বণ্টন চুক্তি কখন শেষ হবে?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ২০২৬  
+   খ) ২০২৮  
+   গ) ২০৩০  
+   ঘ) ২০৪০
+
+   answer: ক — ২০২৬  
+   explanation: ৩০ বছর মেয়াদি গঙ্গার পানি বণ্টন চুক্তি ১২ ডিসেম্বর ১৯৯৬ সালে স্বাক্ষরিত হয়; মেয়াদ ২০২৬ সালে শেষ হওয়ার কথা।
+
+2. **বাংলা একাডেমি কত সালে প্রতিষ্ঠিত হয়?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ১৯৫৫  
+   খ) ১৯৫৬  
+   গ) ১৯৫৭  
+   ঘ) ১৯৫৮
+
+   answer: ক — ১৯৫৫  
+   explanation: ৩ ডিসেম্বর ১৯৫৫ সালে ঢাকার বর্ধমান হাউসে বাংলা একাডেমি প্রতিষ্ঠিত হয়।
+
+3. **অতুলপ্রসাদ সেন কী জন্য বিখ্যাত ছিলেন?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) কবিতা  
+   খ) প্রবন্ধ  
+   গ) গান  
+   ঘ) নাটক
+
+   answer: গ — গান  
+   explanation: অতুলপ্রসাদ সেন ছিলেন গীতিকার ও সুরকার। তাঁর উল্লেখযোগ্য গান “মোদের গরব, মোদের আশা”।
+
+4. **“আমার সন্তান যেন থাকে দুধে ভাতে”—এটি কার রচনা?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ভারতচন্দ্র রায় গুণাকর  
+   খ) ঈশ্বরচন্দ্র বিদ্যাসাগর  
+   গ) হরিপদ দাস  
+   ঘ) কালিদাস
+
+   answer: ক — ভারতচন্দ্র রায় গুণাকর  
+   explanation: ভারতচন্দ্র রায় গুণাকরের “অন্নদামঙ্গল” কাব্যে ঈশ্বরী পাটনীর উক্তি হিসেবে পঙ্‌ক্তিটি পাওয়া যায়।
+
+5. **মুক্তিযুদ্ধের সর্বোচ্চ সম্মাননা কোনটি?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) বীর উত্তম  
+   খ) বীরশ্রেষ্ঠ  
+   গ) বীরপ্রতীক  
+   ঘ) বীরবিক্রম
+
+   answer: খ — বীরশ্রেষ্ঠ  
+   explanation: বাংলাদেশের বীরত্বসূচক খেতাবের মধ্যে সর্বোচ্চ হলো বীরশ্রেষ্ঠ। মোট ৭ জন বীরশ্রেষ্ঠ খেতাবপ্রাপ্ত।
+
+6. **বাংলা ভাষাকে কোন দেশ তাদের অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছে?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) মালি  
+   খ) লাইবেরিয়া  
+   গ) আইভরিকোস্ট  
+   ঘ) সিয়েরালিওন
+
+   answer: ঘ — সিয়েরালিওন  
+   explanation: প্রশ্নপত্রের ব্যাখ্যা অনুযায়ী, ২০০২ সালে সিয়েরালিওন বাংলাদেশি শান্তিরক্ষীদের অবদানের স্বীকৃতিস্বরূপ বাংলাকে সম্মানসূচক দাপ্তরিক ভাষার মর্যাদা দেয়।
+
+7. **বাংলাদেশের রণসংগীতের রচয়িতা কে?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) জসীম উদ্দীন  
+   খ) রবীন্দ্রনাথ ঠাকুর  
+   গ) কাজী নজরুল ইসলাম  
+   ঘ) আহসান হাবীব
+
+   answer: গ — কাজী নজরুল ইসলাম  
+   explanation: বাংলাদেশের রণসংগীত “চল্ চল্ চল্” কাজী নজরুল ইসলামের রচনা।
+
+8. **পদ্মা ব্যারেজ নির্মাণ করার পরিকল্পনা কোন জেলায়?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) কুষ্টিয়া  
+   খ) রাজবাড়ী  
+   গ) ফরিদপুর  
+   ঘ) পাবনা
+
+   answer: খ — রাজবাড়ী  
+   explanation: প্রশ্নপত্রের ব্যাখ্যা অনুযায়ী, প্রস্তাবিত গঙ্গা/পদ্মা ব্যারেজ রাজবাড়ী জেলার পাংশায় নির্মাণের পরিকল্পনা রয়েছে।
+
+9. **ঐতিহাসিক কাগমারী সম্মেলনে নেতৃত্ব দেন কে?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) শেরে বাংলা এ কে ফজলুল হক  
+   খ) শহীদ সোহরাওয়ার্দী  
+   গ) শেখ মুজিবুর রহমান  
+   ঘ) মাওলানা ভাসানী
+
+   answer: ঘ — মাওলানা ভাসানী  
+   explanation: ১৯৫৭ সালে টাঙ্গাইলের কাগমারীতে মাওলানা আবদুল হামিদ খান ভাসানী সম্মেলন আহ্বান করেন।
+
+10. **ঐতিহাসিক লাহোর প্রস্তাব গৃহীত হয় কোন সালে?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ১৯৪৭  
+   খ) ১৯৫২  
+   গ) ১৯৪০  
+   ঘ) ১৯৩৬
+
+   answer: গ — ১৯৪০  
+   explanation: ২৩ মার্চ ১৯৪০ সালে শেরে বাংলা এ কে ফজলুল হক লাহোরে ঐতিহাসিক প্রস্তাব উত্থাপন করেন।
+
+11. **Where is the Ethnic Cultural Academy at Birisiri situated?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) Rangamati  
+   B) Netrokona (Durgapur/Birisiri)  
+   C) Mymensingh  
+   D) Khulna
+
+   answer: B — Netrokona (Durgapur/Birisiri)  
+   explanation: Birisiri is in Durgapur Upazila of Netrokona District, Bangladesh.
+
+12. **From which two countries does Bangladesh import most of its soybean oil?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) Malaysia and Indonesia  
+   B) India and China  
+   C) Argentina and Brazil  
+   D) Germany and Vietnam
+
+   answer: C — Argentina and Brazil  
+   explanation: Trade shares vary by year and by whether the question means crude soybean oil or soybeans. The copied options/text are corrupted; check the relevant year's Bangladesh import statistics before treating this as a fixed fact.
+
+13. **Which scientist led the work on sequencing the jute genome?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) Dr Abul Husain  
+   B) Professor Maqsudul Alam  
+   C) Dr Jamal Nazrul Islam  
+   D) Siddiqullah
+
+   answer: B — Professor Maqsudul Alam  
+   explanation: Bangladeshi scientist Professor Maqsudul Alam led the research team that decoded the jute genome.
+
+14. **Which of the following is a plainland Indigenous community in Bangladesh?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) Chakma  
+   B) Tripura  
+   C) Santal  
+   D) Marma
+
+   answer: C — Santal  
+   explanation: Santals are among the Indigenous communities living in the plains of Bangladesh; Chakma and Tripura are commonly associated with the Chittagong Hill Tracts.
+
+15. **The Teesta River water-sharing dispute between India and Bangladesh primarily concerns what?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) Navigation rights for cargo ships  
+   B) Equitable allocation of dry-season water  
+   C) Flood-control embankment maintenance  
+   D) Hydropower generation projects
+
+   answer: B — Equitable allocation of dry-season water  
+   explanation: The central issue is equitable sharing of Teesta water, especially during the dry season. The original options are corrupted.
+
+16. **What principle did the Fifteenth Amendment (2011) to the Constitution of Bangladesh restore?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) Caretaker government system  
+   B) Secularism as a state principle  
+   C) Military rule in politics  
+   D) Parliamentary system
+
+   answer: B — Secularism as a state principle  
+   explanation: The Fifteenth Amendment restored secularism among the fundamental principles of state policy.
+
+17. **The previous name of Bangladesh Bank was—** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+   (a) Federal Bank of Pakistan  
+   (b) Reserve Bank of Pakistan  
+   (c) State Bank of Pakistan  
+   (d) National Bank of Pakistan
+
+   answer: c — State Bank of Pakistan  
+   explanation: Before independence the central banking functions in this region were carried out by the State Bank of Pakistan; its Dhaka office became Bangladesh Bank in 1971.
+
+18. **Tumbru Rohingya Camp of Bangladesh is located in —** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+   (a) Cox's Bazar  
+   (b) Rangamati  
+   (c) Khagrachori  
+   (d) Bandarban
+
+   answer: a — Cox's Bazar  
+   explanation: The book keys Cox's Bazar for the Tumbru Rohingya camp. NOTE: Tumbru (the Konarpara “zero line” camp) actually lies in Ghumdhum union of Naikhongchhari upazila, which belongs to Bandarban district, right next to the Cox's Bazar camps — so this answer key is worth a second look.
+
+19. **Which is the largest single source of revenue for the Government of Bangladesh?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+   (a) Land revenue  
+   (b) Value Added Tax  
+   (c) Export Duty  
+   (d) Income Tax
+
+   answer: b — Value Added Tax  
+   explanation: ## Combined Bank — Senior Officer (ANE/ANSE)- 25109 — Date: 16.10.2026 (Time: 1 Hour, Marks: 100)
+
+20. **During the Liberation War in 1971, the Bangladesh Citizens' Committee (BCC) in the USA was established by-** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
+   (a) Fazle Hasan Abed  
+   (b) Rehman Sobhan  
+   (c) Abu Sayeed Chowdhury  
+   (d) Dr. Muhammad Yunus
+
+   answer: c — Abu Sayeed Chowdhury  
+   explanation: The book credits Abu Sayeed Chowdhury, who led Bangladesh's campaign abroad during the 1971 Liberation War and organised support committees in the West, with establishing the Bangladesh Citizens' Committee in the USA.
+
+21. **Who serves as the Chairperson of Bangladesh's Executive Committee of the National Economic Council (ECNEC)?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+   (a) President  
+   (b) Prime Minister  
+   (c) Finance Minister  
+   (d) Bangladesh Bank Governor
+
+   answer: b — Prime Minister  
+   explanation: ECNEC, the Executive Committee of the National Economic Council, approves large public investment projects, and the Prime Minister serves as its chairperson.
+
+22. **স্বাধীনতার পরে বাংলাদেশের প্রথম পার্লামেন্ট নির্বাচন কোন সালে অনুষ্ঠিত হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) ১৯৭১  
+    খ) ১৯৭২  
+    গ) ১৯৭৩  
+    ঘ) ১৯৭৪
+
+    answer: গ — ১৯৭৩  
+    explanation: স্বাধীনতার পর বাংলাদেশের প্রথম জাতীয় সংসদ (পার্লামেন্ট) নির্বাচন অনুষ্ঠিত হয় ১৯৭৩ সালের ৭ মার্চ।
+
+23. **বাংলাদেশের দ্বিতীয় বৃহত্তম সমুদ্রবন্দর কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) পায়রা বন্দর  
+    খ) মোংলা বন্দর  
+    গ) চট্টগ্রাম বন্দর  
+    ঘ) মাতারবাড়ী বন্দর
+
+    answer: খ — মোংলা বন্দর  
+    explanation: বাংলাদেশের বৃহত্তম সমুদ্রবন্দর চট্টগ্রাম এবং দ্বিতীয় বৃহত্তম সমুদ্রবন্দর হলো মোংলা বন্দর (বাগেরহাট)।
+
+24. **বাংলাদেশে কোন নদীটি সবচেয়ে বেশি জেলা দিয়ে প্রবাহিত হয়েছে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) পদ্মা  
+    খ) যমুনা  
+    গ) মেঘনা  
+    ঘ) মহানন্দা
+
+    answer: ক — পদ্মা  
+    explanation: বাংলাদেশের নদীগুলোর মধ্যে `পদ্মা` নদী সবচেয়ে বেশি সংখ্যক (প্রায় ১২টি) জেলার ওপর দিয়ে প্রবাহিত হয়েছে।
+
+25. **In which year was the Tk 1000 bank note introduced in Bangladesh?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+   (a) 2006  
+   (b) 2007  
+   (c) 2008  
+   (d) 2009
+
+   answer: c — 2008  
+   explanation: Bangladesh introduced the Tk 1000 bank note in 2008; it is still the highest denomination note in circulation.
+
+26. **Which district of Bangladesh is Char Jongli located in?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+   (a) Patuakhali  
+   (b) Bhola  
+   (c) Barguna  
+   (d) Noakhali
+
+   answer: b — Bhola  
+   explanation: Char Jongli is a river island (char) in Bhola district, in the Meghna estuary.
+
+27. **Which numbered General Election was held in Bangladesh in 2026?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+   (a) 11ᵗʰ  
+   (b) 12ᵗʰ  
+   (c) 13ᵗʰ  
+   (d) 14ᵗʰ
+
+   answer: c — 13ᵗʰ  
+   explanation: The general election held in Bangladesh in 2026 was the 13th parliamentary general election.
+
+28. **ইরিটম কী?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. একটি বাদ্যযন্ত্র  
+   খ. একটি প্রাচীন মুদ্রা  
+   গ. একটি নৃত্যশৈলী  
+   ঘ. একটি লোকজ উৎসব
+
+   answer: ক — একটি বাদ্যযন্ত্র  
+   explanation: বিকল্পগুলোর প্রেক্ষাপটে এটি ঐতিহ্যবাহী বাদ্যযন্ত্র নির্দেশ করে; তবে কৃষিবিজ্ঞানের দৃষ্টিতে বাংলাদেশ পরমাণু কৃষি গবেষণা ইনস্টিটিউট (বিনা) কর্তৃক তেজস্ক্রিয় মিউটেশন পদ্ধতিতে উদ্ভাবিত জনপ্রিয় উচ্চফলনশীল বোরো ধানের জাতকে 'ইরাটম-২৪' (বা ইরিটম) বলা হয়।
+
+29. **Which is the first private commercial bank established in Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+   (a) National Bank Limited  
+   (b) The City Bank Limited  
+   (c) Islami Bank Bangladesh Limited  
+   (d) AB Bank Limited
+
+   answer: d — AB Bank Limited  
+   explanation: AB Bank Limited, founded in 1982 as Arab Bangladesh Bank, was the first private commercial bank in Bangladesh.
+
+30. **What is the official fiscal year (financial year) of Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+   (a) January to December  
+   (b) April to March  
+   (c) July to June  
+   (d) October to September
+
+   answer: c — July to June  
+   explanation: Bangladesh's fiscal year runs from 1 July to 30 June, so the national budget is presented in June each year.
+
+31. **Which institution acts as the "Clearing House" for all scheduled banks in Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+   (a) Sonali Bank  
+   (b) Ministry of Finance  
+   (c) Bangladesh Bank  
+   (d) Agrani Bank
+
+   answer: c — Bangladesh Bank  
+   explanation: Bangladesh Bank, the central bank, runs the clearing house through which the cheques and payments of all scheduled banks are settled.
+
+32. **Which is the only coral island in Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+   (a) Maheshkhali  
+   (b) Saint Martin's  
+   (c) Kutubdia  
+   (d) Nijhum Dwip
+
+   answer: b — Saint Martin's  
+   explanation: Saint Martin's Island, off Cox's Bazar, is Bangladesh's only coral island.
+
+33. **During the Liberation War of 1971, the city of Dhaka was under which sector?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+   (a) Sector 2  
+   (b) Sector 4  
+   (c) Sector 7  
+   (d) Sector 11
+
+   answer: a — Sector 2  
+   explanation: During the 1971 Liberation War the capital Dhaka fell under Sector 2, which covered Dhaka, Comilla and Faridpur.
+
+34. **Which country is the largest trading partner of Bangladesh?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+   (a) India  
+   (b) USA  
+   (c) China  
+   (d) Japan
+
+   answer: c — China  
+   explanation: The book keys China, which is the largest source of Bangladesh's imports and therefore its biggest trading partner by total trade volume. (The United States remains the largest single destination for Bangladesh's exports.)
+
+35. **Which of the following countries is NOT a neighbor of Bangladesh?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+   (a) Afghanistan  
+   (b) Nepal  
+   (c) Myanmar  
+   (d) Bhutan
+
+   answer: a — Afghanistan  
+   explanation: Bangladesh borders only India and Myanmar on land, and Nepal and Bhutan are very close neighbours in the region, but Afghanistan is far away and shares no border with it.
+
+36. **Which river separates Bangladesh from Myanmar?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+   (a) Naf  
+   (b) Karnaphuli  
+   (c) Teesta  
+   (d) Halda
+
+   answer: a — Naf  
+   explanation: The Naf river forms the border between Bangladesh (Teknaf, Cox's Bazar) and Myanmar.
+
+37. **Which organization regulates the stock market in Bangladesh?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+   (a) Bangladesh Bank  
+   (b) BSEC  
+   (c) NBR  
+   (d) DSE
+
+   answer: b — BSEC  
+   explanation: The Bangladesh Securities and Exchange Commission (BSEC) is the regulator of the capital market. DSE is a stock exchange, Bangladesh Bank regulates banks and the NBR collects taxes.
+
+38. **The Padma Multipurpose Bridge is how many kilometers long?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+   (a) 4.8 km  
+   (b) 5.8 km  
+   (c) 6.15 km  
+   (d) 7.15 km
+
+   answer: c — 6.15 km  
+   explanation: The Padma Multipurpose Bridge is 6.15 km long (and 18.10 m wide), making it the longest bridge in Bangladesh.
+
+39. **Which year did Bangladesh become a member of the United Nations?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+   (a) 1972  
+   (b) 1973  
+   (c) 1974  
+   (d) 1975
+
+   answer: c — 1974  
+   explanation: Bangladesh became the 136th member of the United Nations on 17 September 1974.
+
+40. **বাংলাদেশের মোট উপজেলা কতটি?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+   a) 492  
+   b) 595  
+   c) 495  
+   d) 498
+
+   answer: c — 495  
+   explanation: বাংলাদেশে বর্তমানে ৪৯৫টি উপজেলা রয়েছে।
+
+41. **বাংলাদেশের সবচেয়ে বড় জেলা কোনটি (আয়তনের দিক থেকে)?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+   a) চট্টগ্রাম  
+   b) কক্সবাজার  
+   c) খুলনা  
+   d) রাঙ্গামাটি
+
+   answer: d — রাঙ্গামাটি  
+   explanation: আয়তনে রাঙামাটি বাংলাদেশের বৃহত্তম জেলা (প্রায় ৬,১১৬ বর্গকিমি)।
+
+42. **বাংলাদেশের মোট সাক্ষরতার হার (শিক্ষিতের হার) কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+   a) ৬০%  
+   b) ৭০%  
+   c) ৭৫%  
+   d) ৮০%
+
+   answer: c — ৭৫%  
+   explanation: ২০২২ সালের আদমশুমারি অনুযায়ী সাক্ষরতার হার প্রায় ৭৪.৭%, অর্থাৎ প্রায় ৭৫%।
+
+43. **বীরশ্রেষ্ঠ মতিউর রহমান কোথায় জন্মগ্রহণ করেন?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+   a) ঢাকা  
+   b) গাজীপুরে  
+   c) ব্রাহ্মণবাড়িয়া  
+   d) কিশোরগঞ্জ
+
+   answer: a — ঢাকা  
+   explanation: বীরশ্রেষ্ঠ মতিউর রহমান ১৯৪১ সালে ঢাকায় জন্মগ্রহণ করেন; তাঁর পৈতৃক নিবাস নরসিংদী।
+
+44. **The highest peak in Bangladesh is-** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+   (a) Saka Haphong  
+   (b) Bijoy Tajingdong  
+   (c) Dumlong  
+   (d) Keokradong
+
+   answer: a — Saka Haphong  
+   explanation: Saka Haphong in Bandarban, at about 1,064 m, is the highest measured peak in Bangladesh.
+
+45. **When will Bangladesh exit from the LDC category?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+   (a) 2024  
+   (b) 2025  
+   (c) 2026  
+   (d) 2027
+
+   answer: c — 2026  
+   explanation: The UN General Assembly set November 2026 as Bangladesh's graduation date from the LDC category.
+
+46. **The documentary film, based on the liberation war, 'Rupali Shoikot' was directed by** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+   (a) Alamgir Kabir  
+   (b) Tanvir Mokammel  
+   (c) Tanvir Kabir  
+   (d) Tarek Masood
+
+   answer: a — Alamgir Kabir  
+   explanation: "Rupali Shoikote" is a liberation-war film directed by Alamgir Kabir.
+
+47. **In 1997, UNESCO declared the 'Sundarbans' as the-** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+   (a) 798th World Heritage Site  
+   (b) 997th World Heritage Site  
+   (c) 879th World Heritage Site  
+   (d) 789th World Heritage Site
+
+   answer: a — 798th World Heritage Site  
+   explanation: UNESCO inscribed the Sundarbans as the 798th World Heritage Site in 1997.
+
+48. **Which one of the following is not a part of the local government in Bangladesh?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+   a) Union Parishad  
+   b) Upazila Parishad  
+   c) Zila Parishad  
+   d) National Parliament
+
+   answer: d — National Parliament  
+   explanation: Union, Upazila and Zila Parishads are tiers of local government; the National Parliament is the central legislature.
+
+49. **What is the highest temperature ever recorded in Bangladesh?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+   a) 42.3°C  
+   b) 43.2°C  
+   c) 44.5°C  
+   d) 45.1°C
+
+   answer: d — 45.1°C  
+   explanation: The highest temperature on record in Bangladesh, 45.1°C, was measured at Rajshahi in May 1972.
+
+50. **Who received the Ekushey Padak 2024 in Social Service in Bangladesh?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+   a) Md Ziaul Haque and Rafique Ahmed  
+   b) Jalal Uddin Khan and Kalyani Ghosh  
+   c) Muhammad Samad and Lutfor Rahman Riton  
+   d) Shibli Mohammad and Dolly Johur
+
+   answer: a — Md Ziaul Haque and Rafique Ahmed  
+   explanation: They received the Ekushey Padak 2024 in the social service category.
+
+51. **What is Bangladesh's ranking as a remittance recipient globally?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+   a) 5^{th}  
+   b) 7^{th}  
+   c) 8^{th}  
+   d) 10^{th}
+
+   answer: b — 7th  
+   explanation: World Bank figures place Bangladesh seventh among the world's largest remittance-receiving countries.
+
+52. **বাংলাদেশের ২৯তম গ্যাসক্ষেত্র কোথায় অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+   ক. ভোলা, সদর  
+   খ. ছাতক, সুনামগঞ্জ  
+   গ. রশীদপুর, হবিগঞ্জ  
+   ঘ. জকিগঞ্জ, সিলেট
+
+   answer: ঘ — জকিগঞ্জ, সিলেট  
+   explanation: ২০২১ সালে সিলেটের জকিগঞ্জে বাংলাদেশের ২৯তম গ্যাসক্ষেত্র আবিষ্কৃত হয়।
+
+53. **বীরশ্রেষ্ঠ হামিদুর রহমানের পদবী কি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+   ক. ল্যান্স নায়েক  
+   খ. সিপাহী  
+   গ. ক্যাপ্টেন  
+   ঘ. হাবিলদার
+
+   answer: খ — সিপাহী  
+   explanation: বীরশ্রেষ্ঠ মোহাম্মদ হামিদুর রহমান ছিলেন সিপাহী পদমর্যাদার সৈনিক।
+
+54. **বাংলাদেশের জিডিপিতে কোন খাতের অবদান সবচেয়ে বেশি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+   ক. কৃষি  
+   খ. শিল্প  
+   গ. বাণিজ্য  
+   ঘ. সেবা
+
+   answer: ঘ — সেবা  
+   explanation: বাংলাদেশের জিডিপিতে সেবা খাতের অবদান সবচেয়ে বেশি, প্রায় ৫১ শতাংশ।
+
+55. **বাংলাদেশে বিশেষ ক্ষমতা আইন কত সালে প্রণীত হয়েছিল?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+   ক. ১৯৭৯  
+   খ. ১৯৭৪  
+   গ. ১৯৭৫  
+   ঘ. ১৯৭৭
+
+   answer: খ — ১৯৭৪  
+   explanation: বিশেষ ক্ষমতা আইন ১৯৭৪ সালে প্রণীত হয়।
+
+56. **বাংলাদেশের জাতীয় প্রতীকে কয়টি তারকা আছে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+   ক. ২ টি  
+   খ. ৩ টি  
+   গ. ৪ টি  
+   ঘ. ৫ টি
+
+   answer: গ — ৪ টি  
+   explanation: জাতীয় প্রতীকে শাপলার দুই পাশে ধানের শীষ এবং উপরে পাটপাতার সঙ্গে চারটি তারকা রয়েছে।
+
+57. **ইক্ষু গবেষণা ইনস্টিটিউট কোথায় অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+   ক. ঈশ্বরদী  
+   খ. দিনাজপুর  
+   গ. পাকশী  
+   ঘ. গোপালগঞ্জ
+
+   answer: ক — ঈশ্বরদী  
+   explanation: বাংলাদেশ ইক্ষু গবেষণা ইনস্টিটিউট পাবনার ঈশ্বরদীতে অবস্থিত।
+
+58. **বাংলাদেশের বৃহত্তম গ্রাম কোন জেলায় অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+   ক. নোয়াখালী  
+   খ. কুষ্টিয়া  
+   গ. চাঁদপুর  
+   ঘ. হবিগঞ্জ
+
+   answer: ঘ — হবিগঞ্জ  
+   explanation: হবিগঞ্জের বানিয়াচং বাংলাদেশের তথা এশিয়ার অন্যতম বৃহত্তম গ্রাম।
+
+59. **শহীদ আসাদ দিবস কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+   ক. ১৯ জানুয়ারি  
+   খ. ২০ জানুয়ারি  
+   গ. ২৫ জানুয়ারি  
+   ঘ. ৩০ জানুয়ারি
+
+   answer: খ — ২০ জানুয়ারি  
+   explanation: ১৯৬৯ সালের ২০ জানুয়ারি ছাত্রনেতা আসাদুজ্জামান শহীদ হন, দিনটি শহীদ আসাদ দিবস।
+
+60. **বাংলাদেশে কোন ধরনের জ্বালানি থেকে বেশি বিদ্যুৎ উৎপাদিত হয়?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+   ক. কয়লা  
+   খ. গ্যাস  
+   গ. তেল  
+   ঘ. হাইড্রো
+
+   answer: খ — গ্যাস  
+   explanation: বাংলাদেশের বিদ্যুতের সবচেয়ে বড় অংশ প্রাকৃতিক গ্যাসভিত্তিক কেন্দ্র থেকে আসে।
+
+61. **ওআইসি'র কততম শীর্ষ সম্মেলনে বঙ্গবন্ধু শেখ মুজিবুর রহমান অংশগ্রহণ করেন?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+   ক. ২য়  
+   খ. ৩য়  
+   গ. ৪র্থ  
+   ঘ. ৫ম
+
+   answer: ক — ২য়  
+   explanation: বঙ্গবন্ধু ১৯৭৪ সালে লাহোরে অনুষ্ঠিত ওআইসির ২য় শীর্ষ সম্মেলনে যোগ দেন।
+
+62. **বঙ্গভঙ্গের কারণে সৃষ্ট প্রদেশ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+   ক. পূর্ববঙ্গ ও বিহার  
+   খ. পূর্ববঙ্গ ও আসাম  
+   গ. পূর্ববঙ্গ ও উড়িষ্যা  
+   ঘ. পূর্ববঙ্গ ও পশ্চিমবঙ্গ
+
+   answer: খ — পূর্ববঙ্গ ও আসাম  
+   explanation: ১৯০৫ সালের বঙ্গভঙ্গে ঢাকা রাজধানী করে 'পূর্ববঙ্গ ও আসাম' নামের নতুন প্রদেশ গঠিত হয়।
+
+63. **Which one of the following is true?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
+   (a) Bangladesh is a lower middle-income country.  
+   (b) Bangladesh is an upper middle-income country.  
+   (c) Bangladesh is a low-income country.  
+   (d) Bangladesh is a high-income country.
+
+   answer: a — Bangladesh is a lower middle-income country  
+   explanation: The World Bank has classified Bangladesh as a lower-middle-income economy since 2015.
+
+64. **Biggest district in Bangladesh ______.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+   (a) Dhaka  
+   (b) Chittagong  
+   (c) Rangamati  
+   (d) Mymensingh
+
+   answer: c — Rangamati  
+   explanation: Rangamati is the largest district of Bangladesh by area.
+
+65. **Which located in largest Coal Mine of Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+   (a) Barapukuria in the Dinajpur  
+   (b) Sylhet  
+   (c) Gazipur  
+   (d) Rajshai
+
+   answer: a — Barapukuria in the Dinajpur  
+   explanation: Barapukuria in Dinajpur is the country's largest and only operating coal mine.
+
+66. **Name of the first Prime Minister of Bangladesh ______.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+   (a) Sheikh Mujibur Rahman  
+   (b) Abu Sayeed Chowdhury  
+   (c) Tajuddin Ahmad  
+   (d) Humayun Rashid Choudhury
+
+   answer: c — Tajuddin Ahmad  
+   explanation: Tajuddin Ahmad was the first Prime Minister, heading the Mujibnagar government in 1971.
+
+67. **Who is the famous artist in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+   (a) Zainul Abedin  
+   (b) Kamrul  
+   (c) Shabuddin  
+   (d) Monirul Islam
+
+   answer: a — Zainul Abedin  
+   explanation: Zainul Abedin, famous for his 1943 famine sketches, is called the founding artist (Shilpacharya) of Bangladesh.
+
+68. **ECNEC under which ministry?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+   (a) Ministry of Education  
+   (b) Health  
+   (c) Planning  
+   (d) Foreign
+
+   answer: c — Planning  
+   explanation: ECNEC, the Executive Committee of the National Economic Council, works under the Ministry of Planning.
+
+69. **Full meaning of GDP ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+   (a) Gross Domestic Product  
+   (b) Gross Development Product  
+   (c) Goal Domestic Product  
+   (d) Great Domestic Product
+
+   answer: a — Gross Domestic Product  
+   explanation: GDP is the total market value of all goods and services produced within a country in a year.
+
+70. **Three connecting point name of padma bridge of Bangladesh.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+   Louhajang Upazila of Munshiganj and Zazira Upazila of Shariatpur and a small part of Shibchar Upazila of Madaripur
+
+   answer: Louhajang (Munshiganj), Zajira (Shariatpur) and part of Shibchar (Madaripur)  
+   explanation: The Padma Bridge links Louhajang on the north bank with Zajira and Shibchar on the south bank.
+
+71. **How many sector liberation war in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+   (a) 10  
+   (b) 11  
+   (c) 7  
+   (d) 9
+
+   answer: b — 11  
+   explanation: The 1971 Liberation War was fought under eleven sectors, each with its own commander.
+
+72. **তিন বিঘা করিডোর কোথায় অবস্থিত?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
+   **Ans:** লালমনিরহাট
+
+   answer: লালমনিরহাট  
+   explanation: তিন বিঘা করিডোর লালমনিরহাট জেলার পাটগ্রাম উপজেলায় অবস্থিত।
+
+73. **When was International Mother Language Day Declaration by UNESCO?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
+   (a) November, 1999  
+   (b) February, 2000  
+   (c) February, 1999  
+   (d) November, 2000
+
+   answer: a — November, 1999  
+   explanation: UNESCO adopted the resolution in November 1999, and 21 February was first observed as International Mother Language Day in 2000.
+
+74. **কুতুবদিয়া বাতিঘর নির্মাণ করা হয় কত সালে?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
+   (a) ১৮৫৫ সালে  
+   (b) ১৮৪০ সালে  
+   (c) ১৮৪৬ সালে  
+   (d) ১৮৪৮ সালে
+
+   answer: c — ১৮৪৬ সালে  
+   explanation: কুতুবদিয়া বাতিঘর ১৮৪৬ সালে নির্মিত হয়।
+
+75. **বাংলাদেশের একমাত্র পাহাড়ী দ্বীপ কোনটি?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
+   (a) সেন্ট মার্টিন  
+   (b) মহেশখালি  
+   (c) ছেড়াদ্বীপ  
+   (d) নিঝুম দ্বীপ
+
+   answer: b — মহেশখালি  
+   explanation: মহেশখালী বাংলাদেশের একমাত্র পাহাড়ি দ্বীপ, যেখানে আদিনাথ পাহাড় রয়েছে।
+
+76. **তামাবিল সীমান্তের সাথে ভারতের কোন শহরটি অবস্থিত?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
+   (a) করিমগঞ্জ  
+   (b) খোয়াই  
+   (c) পেট্রাপোল  
+   (d) ডাউকি
+
+   answer: d — ডাউকি  
+   explanation: সিলেটের তামাবিল স্থলবন্দরের ওপারে ভারতের মেঘালয় রাজ্যের ডাউকি অবস্থিত।
+
+77. **দক্ষিণ তালপট্টি কোন নদীর মোহনায় অবস্থিত?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
+   (a) নাফ  
+   (b) তেতুলিয়া  
+   (c) আড়িয়াল খাঁ  
+   (d) হাঁড়িয়াভাঙ্গা
+
+   answer: d — হাঁড়িয়াভাঙ্গা  
+   explanation: দক্ষিণ তালপট্টি দ্বীপ হাড়িয়াভাঙ্গা নদীর মোহনায় জেগে উঠেছিল।
+
+78. **বাংলা একাডেমি প্রতিষ্ঠা হয় কবে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+   **Ans:** ১৯৫৫
+
+   answer: ১৯৫৫  
+   explanation: বাংলা একাডেমি ১৯৫৫ সালের ৩ ডিসেম্বর প্রতিষ্ঠিত হয়।
+
+79. **স্বাধীন বাংলাদেশের পতাকা প্রথম উত্তোলিত হয়েছিল ১৯৭১ সালের-** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+   **Ans:** ২ মার্চ
+
+   answer: ২ মার্চ  
+   explanation: ১৯৭১ সালের ২ মার্চ ঢাকা বিশ্ববিদ্যালয়ের বটতলায় প্রথম স্বাধীন বাংলার পতাকা উত্তোলিত হয়।
+
+80. **চন্দ্রদ্বীপ অঞ্চলের পূর্বনাম কি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+   **Ans:** বরিশাল
+
+   answer: বরিশাল  
+   explanation: প্রাচীনকালে বরিশাল অঞ্চল চন্দ্রদ্বীপ নামে পরিচিত ছিল।
+
+81. **সর্ব কনিষ্ঠ খেতাবপ্রাপ্ত মুক্তিযোদ্ধা হলেন–** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+   (ক) শহীদুল ইসলাম লালু  
+   (খ) হামিদুর রহমান  
+   (গ) নূর মোহাম্মদ শেখ  
+   (ঘ) মোস্তফা কামাল  
+   **উত্তর: ক**
+
+   answer: ক — শহীদুল ইসলাম লালু  
+   explanation: মাত্র ১৩ বছর বয়সে বীর প্রতীক খেতাব পাওয়া শহীদুল ইসলাম লালুই সর্বকনিষ্ঠ খেতাবপ্রাপ্ত মুক্তিযোদ্ধা (ছাপা উত্তরে গ দেওয়া আছে)। 
+
+82. **পার্বত্য চট্টগ্রাম শান্তি চুক্তি কবে সম্পাদিত হয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+   (ক) ১২ নভেম্বর ১৯৯৭  
+   (খ) ২ ডিসেম্বর ১৯৯৭  
+   (গ) ১৬ ডিসেম্বর ১৯৯৮  
+   (ঘ) ২৫ ডিসেম্বর ১৯৯৭  
+   **উত্তর: খ**
+
+   answer: খ — ২ ডিসেম্বর ১৯৯৭  
+   explanation: ১৯৯৭ সালের ২ ডিসেম্বর সরকার ও পার্বত্য চট্টগ্রাম জনসংহতি সমিতির মধ্যে শান্তিচুক্তি স্বাক্ষরিত হয়।
+
+83. **কোন আরব দেশ বাংলাদেশকে প্রথম স্বীকৃতি দেয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+   (ক) সেনেগাল  
+   (খ) সৌদি আরব  
+   (গ) ইরাক  
+   (ঘ) মিসর  
+   **উত্তর: গ**
+
+   answer: গ — ইরাক  
+   explanation: ইরাক ১৯৭২ সালে প্রথম আরব রাষ্ট্র হিসেবে বাংলাদেশকে স্বীকৃতি দেয়।
+
+84. **বাংলাদেশের সংবিধানে কয়টি অনুচ্ছেদ আছে?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+   (ক) ১৫০  
+   (খ) ১৪০  
+   (গ) ১৫৩  
+   (ঘ) ১৫১  
+   **উত্তর: গ**
+
+   answer: গ — ১৫৩  
+   explanation: বাংলাদেশের সংবিধানে ১১টি ভাগ, ১৫৩টি অনুচ্ছেদ ও ৭টি তফসিল রয়েছে।
+
+85. **মুক্তিযুদ্ধা তারামন বিবি যুদ্ধ করেছেন কোন সেক্টরে?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+   (ক) ৯ নং  
+   (খ) ৪ নং  
+   (গ) ৮ নং  
+   (ঘ) ১১ নং  
+   **উত্তর: ঘ**
+
+   answer: ঘ — ১১ নং  
+   explanation: তারামন বিবি ১১ নম্বর সেক্টরে যুদ্ধ করে বীর প্রতীক খেতাব পান।
+
+86. **বাংলাদেশের জাতীয় সংসদের অধিবেশন কে আহ্বান করেন?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+   (ক) স্পীকার  
+   (খ) প্রধানমন্ত্রী  
+   (গ) রাষ্ট্রপতি  
+   (ঘ) প্রধান বিচারপতি  
+   **উত্তর: গ**
+
+   answer: গ — রাষ্ট্রপতি  
+   explanation: সংবিধান অনুযায়ী রাষ্ট্রপতি সংসদের অধিবেশন আহ্বান, স্থগিত ও ভেঙে দেওয়ার ক্ষমতা রাখেন।
+
+87. **দহগ্রাম ছিটমহল কোন জেলায় অবস্থিত?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+   (ক) নীলফামারী  
+   (খ) কুড়িগ্রাম  
+   (গ) লালমনিরহাট  
+   (ঘ) দিনাজপুর  
+   **উত্তর: গ**
+
+   answer: গ — লালমনিরহাট  
+   explanation: দহগ্রাম-আঙ্গরপোতা ছিটমহল লালমনিরহাটের পাটগ্রাম উপজেলায় অবস্থিত।
+
+88. **বাংলাদেশের প্রথম জাতীয় সংসদ নির্বাচন হয় কোন তারিখে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+   (ক) ৭ মার্চ ১৯৭৩  
+   (খ) ৮ মার্চ ১৯৭৩  
+   (গ) ৬ এপ্রিল ১৯৭৩  
+   (ঘ) ১১ এপ্রিল ১৯৭৩
+
+   answer: ক — ৭ মার্চ ১৯৭৩  
+   explanation: স্বাধীন বাংলাদেশের প্রথম জাতীয় সংসদ নির্বাচন ১৯৭৩ সালের ৭ মার্চ অনুষ্ঠিত হয়।
+
+89. **খাদ্য নিরাপত্তার ক্ষেত্রে যে সকল বিষয় বিবেচনা করতে হয়-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+   (ক) খাদ্যের মূল্য  
+   (খ) খাদ্যের ক্রয়ক্ষমতা  
+   (গ) খাদ্যের সহজলভ্যতা  
+   (ঘ) উপরের তিনটি বিষয়
+
+   answer: ঘ — উপরের তিনটি বিষয়  
+   explanation: খাদ্য নিরাপত্তা মানে পর্যাপ্ত খাদ্যের প্রাপ্যতা, তা কেনার সামর্থ্য এবং সহজলভ্যতা — তিনটিই একসঙ্গে দরকার।
+
+90. **ভারতের সাথে বাংলাদেশের সীমানা কত কিলোমিটার?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+   (ক) ৩৭১৫ কি.মি  
+   (খ) ২০১৫ কি.মি  
+   (গ) ৪৫০০ কি.মি  
+   (ঘ) ৪১০০ কি.মি
+
+   answer: ক — ৩৭১৫ কি.মি  
+   explanation: প্রচলিত পাঠ্যবইয়ে ভারত-বাংলাদেশ সীমান্তের দৈর্ঘ্য ৩,৭১৫ কিমি বলা হয়; সাম্প্রতিক হিসাবে তা প্রায় ৪,১৫৬ কিমি। 
+
+91. **প্রতিদিন বাংলাদেশে গড়ে কি পরিমাণ খাদ্যশস্য Consume হয়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+   (ক) ২ লক্ষ টন  
+   (খ) ৫০ লক্ষ টন  
+   (গ) ১ লক্ষ টন  
+   (ঘ) ৩ লক্ষ টন
+
+   answer: গ — ১ লক্ষ টন  
+   explanation: বছরে প্রায় সাড়ে তিন কোটি টন খাদ্যশস্য ব্যবহৃত হয়, যা দৈনিক প্রায় এক লক্ষ টন। 
+
+92. **কম্পট্রোলার এন্ড অডিটর জেনারেল পদটি-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+   (ক) একটি সরকারি পদ  
+   (খ) স্বায়ত্তশাসিত পদ  
+   (গ) সাংবিধানিক পদ  
+   (ঘ) আধাসরকারি পদ
+
+   answer: গ — সাংবিধানিক পদ  
+   explanation: সংবিধানের ১২৭ অনুচ্ছেদে মহা হিসাব-নিরীক্ষক ও নিয়ন্ত্রকের পদটি সৃষ্টি করা হয়েছে।
+
+93. **বঙ্গবন্ধুর ঐতিহাসিক ৭ই মার্চ ভাষণে অ্যাসেম্বলিতে বসার জন্য তৎকালীন সরকারকে কয়টি শর্ত দিয়েছিলেন?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+   (ক) ৬টি  
+   (খ) ৪টি  
+   (গ) ৩টি  
+   (ঘ) ৮টি
+
+   answer: খ — ৪টি  
+   explanation: ৭ মার্চের ভাষণে বঙ্গবন্ধু সামরিক আইন প্রত্যাহার, সেনাবাহিনীকে ব্যারাকে ফেরত, হত্যার তদন্ত ও নির্বাচিত প্রতিনিধিদের হাতে ক্ষমতা হস্তান্তর — এই চার শর্ত দেন।
+
+94. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান এ যাবৎ কতটি সংশোধনী হয়েছে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+   (ক) ১৪টি  
+   (খ) ১৩টি  
+   (গ) ১৬টি  
+   (ঘ) ১৭টি
+
+   answer: ঘ — ১৭টি  
+   explanation: বাংলাদেশের সংবিধানে এ পর্যন্ত ১৭টি সংশোধনী আনা হয়েছে।
+
+95. **বঙ্গবন্ধু কোথায় ঐতিহাসিক ছয় দফা পেশ করেন?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+   (ক) ঢাকা  
+   (খ) লাহোর  
+   (গ) চট্টগ্রাম  
+   (ঘ) রাজশাহী
+
+   answer: খ — লাহোর  
+   explanation: ১৯৬৬ সালের ফেব্রুয়ারিতে লাহোরে বিরোধী দলের সম্মেলনে বঙ্গবন্ধু ছয় দফা পেশ করেন।
+
+96. **Who was the commander in chief of the mukti bahini?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+   (a) M.A. Rab  
+   (b) M.A.G Osmani  
+   (c) K.M Shafiullah  
+   (d) A.K Khander  
+   **Ans: b**
+
+   answer: b — M.A.G Osmani  
+   explanation: General M. A. G. Osmani was the Commander-in-Chief of the Mukti Bahini in 1971.
+
+97. **Total amount of budget of Bangladesh for FY 2022-2023 was-** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+   (a) 6,78,064 Cr, TK  
+   (b) 5,23,190 Cr, TK  
+   (c) 6,80,473 Cr, TK  
+   (d) 7,80,064 Cr, TK  
+   **Ans: a**
+
+   answer: a — 6,78,064 Cr, TK  
+   explanation: The national budget for FY 2022-23 was set at Tk 6,78,064 crore.
+
+98. **What is the current rank of Bangladesh of SDG?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+   (a) 109  
+   (b) 104  
+   (c) 136  
+   (d) 129  
+   **Ans: b**
+
+   answer: b — 104  
+   explanation: Bangladesh ranked 104th in the SDG Index in that year's report.
+
+99. **The span of the Padma bridge are-** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+   (a) 40  
+   (b) 41  
+   (c) 42  
+   (d) 43  
+   **Ans: b**
+
+   answer: b — 41  
+   explanation: The Padma Bridge has 41 spans resting on 42 pillars, giving its 6.15 km length.
+
+100. **Install capacity of payra-** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+   (a) 1320 MW  
+   (b) 1200 MW  
+   (c) 600 MW  
+   (d) 2400 MW  
+   **Ans: a**
+
+   answer: a — 1320 MW  
+   explanation: The Payra thermal power plant has two 660 MW units, a total installed capacity of 1320 MW.
+
+101. **When china did recognized Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
+   (a) 1974  
+   (b) 1972  
+   (c) 1973  
+   (d) 1975  
+   **Ans: d**
+
+   answer: d — 1975  
+   explanation: China recognised Bangladesh in 1975, after the change of government that August.
+
+102. **What is the length and width of the National Flag of Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
+   (a) 5:3  
+   (b) 5:2  
+   (c) 6:3  
+   (d) 10:3  
+   **Ans: a**
+
+   answer: a — 5:3  
+   explanation: The national flag's length-to-width ratio is 10:6, that is 5:3, with the red disc slightly left of centre.
+
+103. **The cabinet of Mujibnagar Government was sworn in-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)], [BCPCL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+   (a) Meherpur  
+   (b) Dhaka  
+   (c) Chattagram  
+   (d) Kolkata  
+   **Ans: a**
+
+   answer: a — Meherpur  
+   explanation: The Mujibnagar government took oath on 17 April 1971 at Baidyanathtala in Meherpur.
+
+104. **During the liberation war of Bangladesh, Dhaka was under which sector?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
+   (a) 2  
+   (b) 4  
+   (c) 5  
+   (d) 7  
+   **Ans: a**
+
+   answer: a — 2  
+   explanation: Dhaka city fell under Sector 2 during the Liberation War, commanded by Major Khaled Mosharraf.
+
+105. **The first gas field of Bangladesh was discovered in-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
+   (a) 1956  
+   (b) 1957  
+   (c) 1986  
+   (d) 1955  
+   **Ans: d**
+
+   answer: d — 1955  
+   explanation: Bangladesh's first gas field, at Haripur in Sylhet, was discovered in 1955.
+
+106. **The only foreigner to be awarded the title “Bir Protic” is-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
+   (a) W.A.S Ouderland  
+   (b) Simon Dring  
+   (c) Sam manekshaw  
+   (d) Mark Tully  
+   **Ans: a**
+
+   answer: a — W.A.S Ouderland  
+   explanation: Dutch-Australian W. A. S. Ouderland is the only foreigner awarded the Bir Protik for his role in the Liberation War.
+
+107. **What is the length and width of the National Flag of Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
+   (a) 5:3  
+   (b) 5:2  
+   (c) 6:3  
+   (d) 10:3  
+   **Ans:**  
+   **(a) 5:3**
+
+   answer: a — 5:3  
+   explanation: The flag's length-to-width ratio is 10:6, that is 5:3.
+
+108. **When established Bangladesh Rapid Action Battalion (RAB)?** *[RPGCL Assistant Engineer 2022 compact it 36 (ET: MIST)]*  
+   **Ans:** 2004
+
+   answer: 2004  
+   explanation: The Rapid Action Battalion was formed in 2004 as an elite force of the Bangladesh Police.
+
+109. **যুক্তরাষ্ট্রের নিউইয়র্কে কনসার্ট ফর বাংলাদেশ কে এরেঞ্জ করেন?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+   **Ans:** পন্ডিত রবি শংকর
+
+   answer: পন্ডিত রবি শংকর  
+   explanation: পণ্ডিত রবিশঙ্করের উদ্যোগে ও জর্জ হ্যারিসনের আয়োজনে ১৯৭১ সালের ১ আগস্ট নিউইয়র্কে কনসার্ট ফর বাংলাদেশ অনুষ্ঠিত হয়।
+
+110. **একুশে ফেব্রুয়ারিকে কখন আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে ঘোষণা করা হয়? **Ans: ১৯৯৯ সারে**** *[EGCB Assistant Engineer (ICT) 2022 compact it 71 (ET: BUET)]*
+
+   answer: ১৯৯৯ সালে  
+   explanation: ইউনেস্কো ১৯৯৯ সালের ১৭ নভেম্বর ২১ ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস ঘোষণা করে, পালন শুরু হয় ২০০০ সাল থেকে।
+
+111. **বাংলাদেশের ও মায়ানমার পৃথককারী নদী কোনটি? **Ans: নাফ**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+
+   answer: নাফ নদী  
+   explanation: নাফ নদী টেকনাফের পাশ দিয়ে বয়ে গিয়ে বাংলাদেশ ও মিয়ানমারের সীমানা নির্ধারণ করেছে।
+
+112. **বীরশ্রেষ্ঠ মতিউর রহমানের দেহাবশেষ কখন পাকিস্তান থেকে বাংলাদেশ ফিরিয়ে আনা হয়? **Ans: ২০০৬ সালে**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+
+   answer: ২০০৬ সালে  
+   explanation: ২০০৬ সালের ২৪ জুন বীরশ্রেষ্ঠ মতিউর রহমানের দেহাবশেষ পাকিস্তান থেকে এনে জুরাইন কবরস্থানে সমাহিত করা হয়।
+
+113. **বাংলাদেশকে কোন আরব দেশ প্রথম স্বীকৃতি দেয়? **Ans: ইরাক**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+
+   answer: ইরাক  
+   explanation: ১৯৭২ সালের ৮ জুলাই ইরাক প্রথম আরব দেশ হিসেবে বাংলাদেশকে স্বীকৃতি দেয়।
+
+114. **২০২১ সালে GDP প্রবৃদ্ধির হার কত? **Ans: ৬.৯৪%**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+
+   answer: ৬.৯৪%  
+   explanation: ২০২১ অর্থবছরে বাংলাদেশের জিডিপি প্রবৃদ্ধি ছিল ৬.৯৪ শতাংশ।
+
+115. **বাংলাদেশের সর্বোচ্চ বেসামরিক পুরস্কার কোনটি? **Ans: স্বাধীনতা পুরস্কার**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+
+   answer: স্বাধীনতা পুরস্কার  
+   explanation: স্বাধীনতা পুরস্কার বাংলাদেশের সর্বোচ্চ রাষ্ট্রীয় বেসামরিক সম্মাননা; একুশে পদক এর পরের স্থানে।
+
+116. **বাংলাদেশের প্রথম ন্যানো স্যাটেলাইটের নাম কি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+   উত্তর: ব্র্যাক অন্বেষা
+
+   answer: ব্র্যাক অন্বেষা  
+   explanation: ২০১৭ সালে উৎক্ষেপিত 'ব্র্যাক অন্বেষা' বাংলাদেশের প্রথম ন্যানো স্যাটেলাইট।
+
+117. **তারামন বিবি কোন সেক্টরে যুদ্ধ করেছে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+   উত্তর: ১১ নং সেক্টর
+
+   answer: ১১ নং সেক্টর  
+   explanation: বীর প্রতীক তারামন বিবি ১১ নম্বর সেক্টরে মুক্তিযুদ্ধে অংশ নেন।
+
+118. **পাকিস্তান কবে শেখ মুজিবুর রহমানকে কারাগার থেকে মুক্তি দেয়?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+   উত্তর: ৮জানুয়ারি, ১৯৭২
+
+   answer: ৮ জানুয়ারি, ১৯৭২  
+   explanation: ৮ জানুয়ারি ১৯৭২ পাকিস্তান বঙ্গবন্ধুকে মুক্তি দেয় এবং তিনি লন্ডন হয়ে ১০ জানুয়ারি দেশে ফেরেন।
+
+119. **বঙ্গবন্ধু স্যাটেলাইট-১ কত তারিখে উৎক্ষেপন করা হয়?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+   উত্তর: ১২ই মে, ২০১৮
+
+   answer: ১২ মে, ২০১৮  
+   explanation: যুক্তরাষ্ট্রের কেপ ক্যানাভেরাল থেকে স্পেসএক্সের ফ্যালকন-৯ রকেটে বঙ্গবন্ধু স্যাটেলাইট-১ উৎক্ষেপণ করা হয়।
+
+120. **বঙ্গবন্ধু স্যাটেলাইট এর ট্রান্সপন্ডার সংখ্যা কতটি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+   উত্তর: ৪০ টি
+
+   answer: ৪০টি  
+   explanation: বঙ্গবন্ধু-১ স্যাটেলাইটে ২৬টি কেইউ-ব্যান্ড ও ১৪টি সি-ব্যান্ড, মোট ৪০টি ট্রান্সপন্ডার আছে।
+
+121. **MNP সার্ভিস BTRC কবে প্রণয়ন করে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+   উত্তর: ২০১৭
+
+   answer: ২০১৭  
+   explanation: বিটিআরসি ২০১৭ সালে মোবাইল নম্বর পোর্টেবিলিটি (MNP) সেবার নীতিমালা প্রণয়ন করে।
+
+122. **বাংলাদেশ কবে SAE-ME-WE এর সদস্য হয়?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+   উত্তর: ২১ মে, ২০০৬
+
+   answer: ২১ মে, ২০০৬  
+   explanation: এদিন বাংলাদেশ SEA-ME-WE-4 সাবমেরিন কেবলের সঙ্গে যুক্ত হয়।
+
+123. **বাংলাদেশে প্রধান নির্বাচন কমিশনার নিয়োগ দেন কে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+   a) প্রধানমন্ত্রী  
+   b) সার্চ কমিটি  
+   c) রাষ্ট্রপতি  
+   d) প্রধান বিচারপতি
+
+   answer: c — রাষ্ট্রপতি  
+   explanation: সার্চ কমিটির সুপারিশের ভিত্তিতে রাষ্ট্রপতি প্রধান নির্বাচন কমিশনার নিয়োগ দেন।
+
+124. **বঙ্গবন্ধু শেখ মুজিবুর রহমানকে কবে জাতির জনক ঘোষণা করা হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+   a) ০৩ ই জানুয়ারি ১৯৭২  
+   b) ১৬ই ডিসেম্বর ১৯৭১  
+   c) ২৬ শে মার্চ ১৯৭২  
+   d) ০৩ই মার্চ ১৯৭১
+
+   answer: d — ০৩ই মার্চ ১৯৭১  
+   explanation: ১৯৭১ সালের ৩ মার্চ পল্টন ময়দানে স্বাধীন বাংলা ছাত্রসংগ্রাম পরিষদ বঙ্গবন্ধুকে জাতির জনক ঘোষণা করে।
+
+125. **কোনটি মায়ানমার-বাংলাদেশের অভিন্ন নদী নয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+   a) সাঙ্গু  
+   b) মাতামুহুরী  
+   c) নাফ  
+   d) কর্ণফুলী
+
+   answer: d — কর্ণফুলী  
+   explanation: নাফ, সাঙ্গু ও মাতামুহুরী মিয়ানমার-বাংলাদেশ সংশ্লিষ্ট নদী; কর্ণফুলীর উৎস ভারতের মিজোরামে।
+
+126. **কত তারিখে বাংলাদেশের সংবিধান কার্যকর হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+   a) ১৬ ডিসেম্বর ১৯৭১  
+   b) ১৬ ডিসেম্বর ১৯৭২  
+   c) ২৬ মার্চ ১৯৭২  
+   d) ২৬ মার্চ ১৯৭৩
+
+   answer: b — ১৬ ডিসেম্বর ১৯৭২  
+   explanation: ৪ নভেম্বর ১৯৭২ সংবিধান গৃহীত হয় এবং ১৬ ডিসেম্বর ১৯৭২ থেকে তা কার্যকর হয়।
+
+127. **বীরশ্রেষ্ঠ ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীর এর কবর কোন জেলায়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+   (ক) নওগাঁ  
+   (খ) নাটোর  
+   (গ) জয়পুরহাট  
+   (ঘ) চাঁপাইনবাবগঞ্জ
+
+   answer: ঘ — চাঁপাইনবাবগঞ্জ  
+   explanation: বীরশ্রেষ্ঠ ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীরের কবর চাঁপাইনবাবগঞ্জের সোনামসজিদ প্রাঙ্গণে।
+
+128. **স্বাধীনতার সুবর্ণজয়ন্তীর লোগোর নকশা করেন কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+   (ক) রামেন্দু মজুমদার  
+   (খ) প্রদীপ চক্রবর্তী  
+   (গ) সব্যসাচী হাজরা  
+   (ঘ) ক এবং খ উভয়টি
+
+   answer: গ — সব্যসাচী হাজরা  
+   explanation: স্বাধীনতার সুবর্ণজয়ন্তীর লোগোটির নকশা করেন শিল্পী সব্যসাচী হাজরা।
+
+129. **বাংলাদেশের সর্বাধিক বৈদেশিক মুদ্রা অর্জনকারী শিল্প কোনটি?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+   (ক) তৈরী পোশাক  
+   (খ) পাট  
+   (গ) মাছ  
+   (ঘ) চা
+
+   answer: ক — তৈরী পোশাক  
+   explanation: তৈরি পোশাক খাত বাংলাদেশের মোট রপ্তানি আয়ের প্রায় ৮৪ শতাংশ জোগায়।
+
+130. **২০২০-২০২১ অর্থবছরে বাংলাদেশের মাথাপিছু আয় মার্কিন ডলারে কত?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+   (ক) ২১২৭  
+   (খ) ২২০৭  
+   (গ) ২২২৭  
+   (ঘ) ২০২৭
+
+   answer: ক — ২১২৭  
+   explanation: ২০২০-২১ অর্থবছরে বাংলাদেশের মাথাপিছু আয় দাঁড়ায় ২,১২৭ মার্কিন ডলার।
+
+131. **কাপাসিয়া মডেল কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+   (ক) শিশু শ্রম নিরসন মডেল  
+   (খ) বাল্য বিবাহ রোধ মডেল  
+   (গ) মাতৃত্বমৃত্যু কমানোর সফল মডেল  
+   (ঘ) গৃহকর্মী সুরক্ষা মডেল
+
+   answer: গ — মাতৃত্বমৃত্যু কমানোর সফল মডেল  
+   explanation: গাজীপুরের কাপাসিয়ায় প্রসূতি সেবা জোরদার করে মাতৃমৃত্যু কমানোর সাফল্যকে 'কাপাসিয়া মডেল' বলা হয়।
+
+132. **বাংলাদেশে বর্তমানে বিদ্যুৎ উৎপাদন ক্ষমতা কত?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+   (ক) ৩০ হাজার মেগাওয়াট  
+   (খ) ২২ হাজার মেগাওয়াট  
+   (গ) ১০ হাজার মেগাওয়াট  
+   (ঘ) ৮ হাজার মেগাওয়াট
+
+   answer: খ — ২২ হাজার মেগাওয়াট  
+   explanation: প্রশ্নের সময়কালে দেশের মোট বিদ্যুৎ উৎপাদন ক্ষমতা ছিল প্রায় ২২ হাজার মেগাওয়াট।
+
+133. **বেসরকারি বিল কাকে বলে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+   (ক) সংসদ সদস্যদের উত্থাপিত বিল  
+   (খ) রাষ্ট্রপতি কর্তৃক ঘোষিত কোন বিল  
+   (গ) বিরোধী দলের সদস্যদের উত্থাপিত বিল  
+   (ঘ) স্পীকার যে বিলকে বেসরকারি বিল বলে ঘোষণা দেন
+
+   answer: ক — সংসদ সদস্যদের উত্থাপিত বিল  
+   explanation: মন্ত্রী ছাড়া অন্য কোনো সংসদ সদস্য যে বিল উত্থাপন করেন তাকেই বেসরকারি বিল বলে।
+
+134. **২০২১ সাল থেকে বাংলাদেশ সরকার নতুন কোন পদক প্রদান করে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+   (ক) বঙ্গবন্ধু আন্তর্জাতিক কৃষি পুরস্কার  
+   (খ) বঙ্গমাতা বেগম ফজিলাতুন্নেছা মুজিব পুরস্কার  
+   (গ) শেখ হাসিনা আন্তর্জাতিক শান্তি পুরস্কার  
+   (ঘ) শেখ রাসেল আইসিটি পুরস্কার
+
+   answer: খ — বঙ্গমাতা বেগম ফজিলাতুন্নেছা মুজিব পুরস্কার  
+   explanation: ২০২১ সাল থেকে নারীর ক্ষমতায়নে অবদানের জন্য এই পদক দেওয়া শুরু হয়।
+
+135. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান দিবস কত তারিখ?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+   (ক) ৪ নভেম্বর  
+   (খ) ৮ অক্টোবর  
+   (গ) ৪ ডিসেম্বর  
+   (ঘ) ৪ জানুয়ারী  
+   **Ans: ক**
+
+   answer: ক — ৪ নভেম্বর  
+   explanation: ১৯৭২ সালের ৪ নভেম্বর গণপরিষদে সংবিধান গৃহীত হয়, তাই দিনটি সংবিধান দিবস।
+
+136. **বাংলাদেশ সুগারক্রপ গবেষণা ইনস্টিটিউট কোথায় অবস্থিত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+   (ক) গাজীপুর  
+   (খ) পাবনা  
+   (গ) ময়মনসিংহ  
+   (ঘ) রাজশাহী  
+   **Ans: খ**
+
+   answer: খ — পাবনা  
+   explanation: বাংলাদেশ সুগারক্রপ গবেষণা ইনস্টিটিউট পাবনার ঈশ্বরদীতে অবস্থিত।
+
+137. **স্বাধীন বাংলাদেশের জাতীয় সংসদের প্রথম স্পিকার কে ছিলেন?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+   (ক) আব্দুল খালেক উকিল  
+   (খ) আব্দুল হাকিম  
+   (গ) সাহাবুদ্দিন আহমদ  
+   (ঘ) মোহাম্মদ উল্লাহ  
+   **Ans: ঘ**
+
+   answer: ঘ — মোহাম্মদ উল্লাহ  
+   explanation: ১৯৭৩ সালে গঠিত প্রথম জাতীয় সংসদের স্পিকার ছিলেন মোহাম্মদ উল্লাহ।
+
+138. **তেভাগা আন্দোলনের নেত্রী?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+   (ক) ইলা মিত্র  
+   (খ) তারামন বিবি  
+   (গ) প্রীতিলতা  
+   (ঘ) জাহানারা  
+   **Ans: ক**
+
+   answer: ক — ইলা মিত্র  
+   explanation: নাচোলের তেভাগা আন্দোলনে কৃষকদের নেতৃত্ব দেন ইলা মিত্র।
+
+139. **স্বাধীন বাংলাদেশের জাতীয় সংসদের প্রথম স্পিকার কে ছিলেন?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+   (ক) আবদুল খালেক উকিল  
+   (খ) আবদুল হাকিম  
+   (গ) সাহাবুদ্দিন আহমদ  
+   (ঘ) মোহাম্মদ উল্লাহ
+
+   answer: ঘ — মোহাম্মদ উল্লাহ  
+   explanation: স্বাধীন বাংলাদেশের প্রথম জাতীয় সংসদের স্পিকার মোহাম্মদ উল্লাহ।
+
+140. **রাতারগুল কোন ধরণের বন?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+   (ক) ম্যানগ্রোভ  
+   (খ) জলাবন  
+   (গ) হাওর  
+   (ঘ) হ্রদ
+
+   answer: খ — জলাবন  
+   explanation: সিলেটের রাতারগুল বাংলাদেশের একমাত্র মিঠাপানির জলাবন (freshwater swamp forest)।
+
+141. **ছয়দফা কতসালে প্রস্তাব করা হয়?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+   (ক) ১৯৬৯  
+   (খ) ১৯৭২  
+   (গ) ১৯৫৪  
+   (ঘ) ১৯৬৬
+
+   answer: ঘ — ১৯৬৬  
+   explanation: বঙ্গবন্ধু ১৯৬৬ সালের ফেব্রুয়ারিতে লাহোরে ছয় দফা দাবি পেশ করেন।
+
+142. **বাংলাদেশের দীর্ঘতম নদী কোনটি?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+   (ক) যমুনা  
+   (খ) ব্রহ্মপুত্র  
+   (গ) মেঘনা  
+   (ঘ) পদ্মা
+
+   answer: গ — মেঘনা  
+   explanation: প্রচলিত পাঠ্যবই অনুযায়ী মেঘনা বাংলাদেশের দীর্ঘতম ও প্রশস্ততম নদী। 
+
+143. **Who is the Chairman of BCIC?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+   (ক) Shah Md. Imdadul Haque  
+   (খ) Mrs. Jasmin Nahar  
+   (গ) Kazi Mohammad Saiful Islam  
+   (ঘ) Mr. Mohammada Shaheen Kamal
+
+   answer: ক — Shah Md. Imdadul Haque  
+   explanation: BCIC's chairmanship changes with government postings, so this reflects the holder at the time of the exam. 
+
+144. **Bangladesh Chemical Industries Corporation (BCIC), fully owned by the Gob, was established in ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+   (ক) 1st January, 1973  
+   (খ) 1st January, 1976  
+   (গ) 1st july, 1976  
+   (ঘ) 1st July, 1973
+
+   answer: ঘ — 1st July, 1973  
+   explanation: BCIC was created by presidential order shortly after independence to run the state-owned chemical and fertiliser industries. 
+
+145. **How many enterprise under BCIC?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+   (ক) 11  
+   (খ) 17  
+   (গ) 23  
+   (ঘ) none of a, b and c
+
+   answer: ঘ — none of a, b and c  
+   explanation: BCIC currently runs about 13 enterprises, which is none of the three printed figures. 
+
+146. **How much number of enterprise of BCIC at founded period?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+   (ক) 100  
+   ((খ) 92  
+   (গ) 88  
+   (ঘ) 8
+
+   answer: খ — 92  
+   explanation: At its founding BCIC took over a very large number of nationalised units, later consolidated into a handful of enterprises. 
+
+147. **Number of fertilize enterprise of BCIC is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+   (ক) 3  
+   (খ) 8  
+   (গ) 5  
+   (ঘ) 10
+
+   answer: গ — 5  
+   explanation: BCIC's core business is urea, run through its cluster of fertiliser factories. 
+
+148. **The number of board of director of BCIC is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+   (ক) 5  
+   (খ) 6  
+   (গ) 8  
+   (ঘ) 7
+
+   answer: ঘ — 7  
+   explanation: The corporation is governed by a board of directors headed by the chairman. 
+
+149. **The Most Loss making enterprise of BCIC in 2020–2021 is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+   (ক) Shahjalal Fertilizer Project  
+   (খ) Ashugonj Fertilizer & Chemical Co.  
+   (গ) Karnophuli Paper Mills Ltd.  
+   (ঘ) Chittagong Urea Fertilizer Project
+
+   answer: গ — Karnophuli Paper Mills Ltd.  
+   explanation: Karnaphuli Paper Mills has been BCIC's biggest loss-making unit for years because of ageing plant and raw-material shortage. 
+
+150. **When did Bangabandhu declared historic six point programme?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+   a) February 4, 1966  
+   b) February 5, 1966  
+   c) February 6, 1966  
+   d) February 7, 1966
+
+   answer: b — February 5, 1966  
+   explanation: Bangabandhu placed the six-point demand before the opposition conference at Lahore on 5 February 1966.
+
+151. **The length of Dhaka Metro Rail will be–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+   a) 19.10 km  
+   b) 20.10 km  
+   c) 21.10 km  
+   d) 20.50 km
+
+   answer: b — 20.10 km  
+   explanation: Dhaka Metro Rail Line-6, from Uttara to Motijheel, runs 20.10 km.
+
+152. **As per the latest changes in Bengali Calendar, leap year is calculated in which month?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+   a) Boishakh  
+   b) Bhadro  
+   c) Ashwin  
+   d) Falgun
+
+   answer: d — Falgun  
+   explanation: Under the revised Bangla calendar the leap day is added to Falgun, which then has 30 days instead of 29.
+
+153. **Who is the builder of the 'Sat Gumbad' (Seven-domed) mosque?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+   a) Shaesta Khan  
+   b) Khan Jahan Ali  
+   c) Isha Khan  
+   d) Islam Khan
+
+   answer: a — Shaesta Khan  
+   explanation: The Sat Gumbad Mosque in Mohammadpur, Dhaka was built during Shaista Khan's governorship in the seventeenth century.
+
+154. **Free Market Economy started in Bangladesh in–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   a) 1989  
+   b) 1990  
+   c) 1991  
+   d) 1992
+
+   answer: c — 1991  
+   explanation: Bangladesh moved decisively to a liberalised, market-based economy with the reform programme of the early 1990s. 
+
+155. **Who was the first English translator of Bangladesh national anthem?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+   a. Syed Ahsan Kabir  
+   b. Kamrul Hasan  
+   c. Syed Ali Ahsan  
+   d. Rabindranath Tagore
+
+   answer: c — Syed Ali Ahsan  
+   explanation: Syed Ali Ahsan made the first English translation of "Amar Sonar Bangla".
+
+156. **Which one was the Naval Sector in the liberation war of Bangladesh?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+   a. 8  
+   b. 9  
+   c. 10  
+   d. 11
+
+   answer: c — 10  
+   explanation: Sector 10 was the naval sector, made up of the naval commandos who operated along the coast and rivers.
+
+157. **Which project of Bangladesh is related to the concept of “One city Two Towns”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+   a. Padma Bridge  
+   b. Metro Rail  
+   c. Kuril Flyover  
+   d. Karnaphuli River tunnel
+
+   answer: d — Karnaphuli River tunnel  
+   explanation: The Bangabandhu Tunnel links the two banks of the Karnaphuli, turning Chattogram into "one city, two towns" on the Shanghai model.
+
+158. **Recently HPM record award at UN for ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+   a. SDG  
+   b. Climate Change  
+   c. MDG  
+   d. Women Empowerment
+
+   answer: a — SDG  
+   explanation: The Prime Minister received the UN's SDG Progress Award for Bangladesh's performance on the Sustainable Development Goals.
+
+159. **In which district the ‘Tin Bigha Corridor’ is located?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
+
+   answer: Lalmonirhat  
+   explanation: The Tin Bigha Corridor lies in Patgram upazila of Lalmonirhat district and gives access to the Dahagram-Angarpota enclave.
+
+160. **Which Bangladeshi has been awarded the ‘Padma Bhushan 2020’ by the government of India?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
+
+   answer: Syed Muazzem Ali  
+   explanation: Bangladesh's former High Commissioner to India, Syed Muazzem Ali, received the Padma Bhushan 2020 posthumously.
+
+161. **According to WEF’s (World Economic forum) Global Gender Gap Report. what is the ranking of Bangladesh in South Asia?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
+
+   answer: First (1st) in South Asia  
+   explanation: Bangladesh has topped the South Asian countries in the World Economic Forum's Global Gender Gap Index for several consecutive years.
+
+162. **বাংলাদেশে প্রথম জাতীয় সংসদের নির্বাচন কখন হয়?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+   a) ৭ ফেব্রুয়ারী ১৯৭৩  
+   b) ৭ জানুয়ারি ১৯৭৩  
+   c) ৭ মার্চ ১৯৭৩  
+   d) ৭ এপ্রিল ১৯৭৩
+
+   answer: c — ৭ মার্চ ১৯৭৩  
+   explanation: স্বাধীন বাংলাদেশের প্রথম জাতীয় সংসদ নির্বাচন ১৯৭৩ সালের ৭ মার্চ হয়।
+
+163. **কত সালে আওয়ামী লীগের ৬দফা পেশ করা হয়েছিল?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+   a) ১৯৬৬ সালে  
+   b) ১৯৬৭ সালে  
+   c) ১৯৬৮ সালে  
+   d) ১৯৬৯ সালে
+
+   answer: a — ১৯৬৬ সালে  
+   explanation: ১৯৬৬ সালের ফেব্রুয়ারিতে লাহোরে ছয় দফা পেশ করা হয়।
+
+164. **নির্বাহী বিভাগ থেকে বিচার বিভাগ পৃথক করার বিষয়টি সংবিধানের কোন অনুচ্ছেদে উল্লেখ রয়েছে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+   a) অনুচ্ছেদ ২৩  
+   b) অনুচ্ছেদ ২৪  
+   c) অনুচ্ছেদ ২১  
+   d) অনুচ্ছেদ ২২
+
+   answer: d — অনুচ্ছেদ ২২  
+   explanation: সংবিধানের ২২ অনুচ্ছেদে নির্বাহী বিভাগ থেকে বিচার বিভাগ পৃথকীকরণের কথা বলা হয়েছে।
+
+165. **১৯৫৪ সালে পূর্ব পাকিস্তান প্রাদেশিক পরিষদ নির্বাচনে যুক্তফ্রন্টের কি প্রতীক ছিল?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+   a) ধানের শীষ  
+   b) নৌকা  
+   c) লাঙ্গল  
+   d) বাইসাইকেল
+
+   answer: b — নৌকা  
+   explanation: ১৯৫৪ সালের নির্বাচনে যুক্তফ্রন্টের নির্বাচনী প্রতীক ছিল নৌকা।
+
+166. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান প্রবর্তিত হয়-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+   (a) ১৭ এপ্রিল ১৯৭১  
+   (b) ১৬ ডিসেম্বর ১৯৭২  
+   (c) ৭ মার্চ ১৯৭২  
+   (d) ২৬ মার্চ ১৯৭৩
+
+   answer: b — ১৬ ডিসেম্বর ১৯৭২  
+   explanation: ৪ নভেম্বর ১৯৭২ সংবিধান গৃহীত হয় এবং ১৬ ডিসেম্বর ১৯৭২ থেকে কার্যকর হয়।
+
+167. **বঙ্গবন্ধু আগরতলা ষড়যন্ত্র মামলায় মোট আসামি সংখ্যা ছিল কতজন?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+   (a) ৩৪ জন  
+   (b) ৩৫ জন  
+   (c) ৩৬ জন  
+   (d) ৩২ জন
+
+   answer: b — ৩৫ জন  
+   explanation: আগরতলা ষড়যন্ত্র মামলায় বঙ্গবন্ধুসহ মোট ৩৫ জনকে আসামি করা হয়েছিল।
+
+168. **আইন প্রণয়নের ক্ষমতা-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+   (a) আইন মন্ত্রণালয়ের  
+   (b) রাষ্ট্রপতির  
+   (c) স্পিকারের  
+   (d) জাতীয় সংসদের
+
+   answer: d — জাতীয় সংসদের  
+   explanation: সংবিধান অনুযায়ী আইন প্রণয়নের ক্ষমতা জাতীয় সংসদের উপর ন্যস্ত।
+
+169. **পার্বত্য চট্টগ্রাম শান্তিচুক্তি কত সালে স্বাক্ষরিত হয়?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+   (a) ১৯৯৬  
+   (b) ১৯৯৭  
+   (c) ১৯৯৯  
+   (d) ২০০১
+
+   answer: b — ১৯৯৭  
+   explanation: ১৯৯৭ সালের ২ ডিসেম্বর পার্বত্য চট্টগ্রাম শান্তিচুক্তি স্বাক্ষরিত হয়।
+
+170. **বাংলাদেশের প্রথম স্বাধীন নবাব কে?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+   (a) নবাব সিরাজউদ্দৌলা  
+   (b) মুর্শিদ কুলী খান  
+   (c) ইলিয়াস শাহ  
+   (d) আলাউদ্দিন হোসেন শাহ
+
+   answer: b — মুর্শিদ কুলী খান  
+   explanation: মুর্শিদকুলী খান কার্যত মুঘল কেন্দ্র থেকে স্বাধীনভাবে বাংলা শাসন শুরু করেন, তাই তাঁকে প্রথম স্বাধীন নবাব ধরা হয়।
+
+171. **Which article of the constitution of Bangladesh establishes the fundamental right of education for all?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+   (a) 13  
+   (b) 17  
+   (c) 21  
+   (d) 27
+
+   answer: b — 17  
+   explanation: Article 17 of the constitution directs the state to provide free and compulsory education for all children.
+
+172. **The mosque of Binot Bibi is located at -** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+   (a) Rajshahi  
+   (b) Cumilla  
+   (c) Dhaka  
+   (d) Bandarban
+
+   answer: c — Dhaka  
+   explanation: Binot Bibi Mosque stands at Narinda in Old Dhaka. It was built in 1457 (Sultanate period) and is considered the oldest surviving brick mosque in Dhaka city.
+
+173. **The total border district of Bangladesh is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) 29  
+   (b) 32  
+   (c) 45  
+   (d) 53
+
+   answer: b — 32  
+   explanation: Thirty-two districts of Bangladesh touch an international border.
+
+174. **Who has designed the logo of Mujib Year?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+   (a) Qamrul Hasan  
+   (b) Hashem Khan  
+   (c) Sabyasachi Hazra  
+   (d) Nithun Kundu
+
+   answer: c — Sabyasachi Hazra  
+   explanation: Artist Sabyasachi Hazra designed the official Mujib Borsho logo.
+
+175. **Name of the bank established under Bangladesh Police Welfare Trust-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+   (a) Mitual Trust Bank  
+   (b) Community Bangladesh Bank Limited  
+   (c) IFIC Bank  
+   (d) Trust Bank Bangladesh Limited
+
+   answer: b — Community Bangladesh Bank Limited  
+   explanation: Community Bank Bangladesh Limited was set up under the Bangladesh Police Welfare Trust and began operating in 2019.
+
+176. **Which sector has the largest contribution in GDP of Bangladesh** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
+   a) Garments  
+   b) Man export  
+   c) Agriculture  
+   d) industry
+
+   answer: d — industry  
+   explanation: Of the options given, industry contributes the most to GDP (about 35%); the service sector, not listed here, is the largest overall. 
+
+177. **Dhaka was the under the sector in liberation war.** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
+   a) 2  
+   b) 4  
+   c) 11  
+   d) 8
+
+   answer: a — 2  
+   explanation: Dhaka city fell under Sector 2 in the 1971 Liberation War.
+
+178. **বাংলাদেশে কোন তারিখ হতে আনুষ্ঠানিকভাবে কোভিড-১৯ এর টিকাদার কর্মসূচী চালু হয়?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+   A. জানুয়ারী ৭, ২০২১  
+   B. জানুয়ারী ১৭, ২০২১  
+   C. জানুয়ারী ২৭, ২০২১  
+   D. জানুয়ারী ২৯, ২০২১
+
+   answer: C — জানুয়ারী ২৭, ২০২১  
+   explanation: ২০২১ সালের ২৭ জানুয়ারি কুর্মিটোলা জেনারেল হাসপাতালে আনুষ্ঠানিকভাবে কোভিড-১৯ টিকাদান শুরু হয়।
+
+179. **ডিজিটাল বাংলাদেশ দিবস কবে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
+   a) ১২ নভেম্বর  
+   b) ১২ ডিসেম্বর  
+   c) ৬ ডিসেম্বর  
+   d) ৬ জুলাই
+
+   answer: b — ১২ ডিসেম্বর  
+   explanation: ২০০৮ সালের ১২ ডিসেম্বর ডিজিটাল বাংলাদেশের রূপকল্প ঘোষণা করা হয়, তাই দিনটি ডিজিটাল বাংলাদেশ দিবস।
+
+180. **বঙ্গবন্ধু উপাধি পান কত সালে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
+   a) ১৯৭১  
+   b) ১৯৫২  
+   c) ১৯৭২  
+   d) ১৯৬৯
+
+   answer: d — ১৯৬৯  
+   explanation: ১৯৬৯ সালের ২৩ ফেব্রুয়ারি রেসকোর্স ময়দানে ছাত্রসংগ্রাম পরিষদ শেখ মুজিবুর রহমানকে 'বঙ্গবন্ধু' উপাধি দেয়।
+
+181. **How many accused were in ‘Agartala Conspiracy Case’ including Bangabandhu?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+   ক. 36  
+   খ. 35  
+   গ. 34  
+   ঘ. 32
+
+   answer: খ — 35  
+   explanation: The Agartala Conspiracy Case named 35 accused in all, with Bangabandhu as accused number one.
+
+182. **Under which sector Dhaka was during our Liberation War in 1971?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+   ক. 3  
+   খ. 2  
+   গ. 4  
+   ঘ. 1
+
+   answer: খ — 2  
+   explanation: Dhaka was placed in Sector 2 during the 1971 war.
+
+183. **Who appoints the Chief Justice in Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+   ক. Prime Minister  
+   খ. Parliament  
+   গ. President  
+   ঘ. None
+
+   answer: গ — President  
+   explanation: Under the constitution the President appoints the Chief Justice of Bangladesh.
+
+184. **Who was F.R Khan?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+   ক. Cancer Specialist  
+   খ. Nuclear Scientist  
+   গ. Computer Engineer  
+   ঘ. Architect
+
+   answer: ঘ — Architect  
+   explanation: Fazlur Rahman Khan was the Bangladeshi-American structural engineer and architect behind the Sears Tower and John Hancock Center.
+
+185. **Architect of national monument of Bangladesh is;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+   ক. Hamidur Rahman  
+   খ. Quamrul Hassan  
+   গ. Sayed Mainul Hossian  
+   ঘ. F.R Khan
+
+   answer: গ — Sayed Mainul Hossian  
+   explanation: Syed Mainul Hossain designed the National Martyrs' Memorial (Jatiya Smriti Soudho) at Savar.
+
+186. **What is the per capita income ($US) of Bangladesh in 2021?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+   ক. 2254  
+   খ. 2454  
+   গ. 2554  
+   ঘ. 3054
+
+   answer: গ — 2554  
+   explanation: বিবিএসের সংশোধিত হিসাবে ২০২১ সালে বাংলাদেশের মাথাপিছু আয় দাঁড়ায় ২,৫৫৪ মার্কিন ডলার। 
+
+187. **How may freedom fighters have received gallantry awards for contributions in our Liberation War-1971?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+   ক. 712  
+   খ. 512  
+   গ. 175  
+   ঘ. 676
+
+   answer: ঘ — 676  
+   explanation: ৭ জন বীরশ্রেষ্ঠ, ৬৮ জন বীর উত্তম, ১৭৫ জন বীর বিক্রম ও ৪২৬ জন বীর প্রতীক — মোট ৬৭৬ জন খেতাব পান।
+
+188. **Who is the Head of the State of Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+   ক. President  
+   খ. Prime Minister  
+   গ. Speaker  
+   ঘ. None
+
+   answer: ক — President  
+   explanation: Bangladesh has a parliamentary system in which the President is Head of State and the Prime Minister is Head of Government.
+
+189. **বাংলাদেশ কোন সালে আনুষ্ঠানিকভাবে উন্নয়নশীল দেশ হিসাবে স্বীকৃতি লাভ করবে?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+   (ক) ২০২৪  
+   (খ) ২০২৮  
+   (গ) ২০২৬  
+   (ঘ) ২০৩০
+
+   answer: গ — ২০২৬  
+   explanation: জাতিসংঘের সিদ্ধান্ত অনুযায়ী ২০২৬ সালের নভেম্বরে বাংলাদেশ আনুষ্ঠানিকভাবে উন্নয়নশীল দেশে উত্তীর্ণ হবে।
+
+190. **রাতারগুল কোন জেলায় অবস্থিত?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+   (ক) রাঙ্গামাটি  
+   (খ) সাতক্ষীরা  
+   (গ) সিলেট  
+   (ঘ) কক্সবাজার
+
+   answer: গ — সিলেট  
+   explanation: রাতারগুল জলাবন সিলেটের গোয়াইনঘাট উপজেলায় অবস্থিত।
+
+191. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধানে কয়টি অনুচ্ছেদ আছে?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+   (ক) ১৩৩টি  
+   (খ) ১৪৩টি  
+   (গ) ১৫৩টি  
+   (ঘ) ১৭৩টি
+
+   answer: গ — ১৫৩টি  
+   explanation: বাংলাদেশের সংবিধানে ১৫৩টি অনুচ্ছেদ, ১১টি ভাগ ও ৭টি তফসিল রয়েছে।
+
+192. **নির্মাণাধীন পদ্মা সেতুর স্প্যান সংখ্যা কতটি?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+   (ক) ৩৯ টি  
+   (খ) ৪০টি  
+   (গ) ৪১টি  
+   (ঘ) ৪২টি
+
+   answer: গ — ৪১টি  
+   explanation: পদ্মা সেতুতে ৪২টি পিলারের উপর ৪১টি স্প্যান বসানো হয়েছে।
+
+193. **দুই টাকার নোটে কার স্বাক্ষর থাকে?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+   (ক) অর্থ সচিব  
+   (খ) বাংলাদেশ ব্যাংকের গভর্নর  
+   (গ) অর্থমন্ত্রী  
+   (ঘ) প্রধানমন্ত্রী
+
+   answer: ক — অর্থ সচিব  
+   explanation: ১, ২ ও ৫ টাকার নোট সরকারি মুদ্রা, তাই এতে অর্থ সচিবের স্বাক্ষর থাকে; বাকিগুলোতে গভর্নরের।
+
+194. **বাংলাদেশে কোভিড ১৯ এর ভ্যাকসিন প্রথম ব্যবহৃত হয়েছে–** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+   (ক) অক্সফোর্ড অ্যাস্ট্রাজেনেকা-কোভিশিল্ড  
+   (খ) সিনোভ্যাক্স এর করোনাভ্যাক  
+   (গ) ফাইজারের বায়োএনটেক  
+   (ঘ) জনসন এন্ড জনসন-জনসেন
+
+   answer: ক — অক্সফোর্ড অ্যাস্ট্রাজেনেকা-কোভিশিল্ড  
+   explanation: ভারতের সেরাম ইনস্টিটিউটে তৈরি কোভিশিল্ড দিয়েই বাংলাদেশে টিকাদান শুরু হয়।
+
+195. **নাচোল বিদ্রোহের নেত্রির নাম কি?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+   (ক) প্রীতিলতা  
+   (খ) লক্ষ্মীরাণী  
+   (গ) কাদম্বিনী  
+   (ঘ) ইলা মিত্র
+
+   answer: ঘ — ইলা মিত্র  
+   explanation: চাঁপাইনবাবগঞ্জের নাচোলে সাঁওতাল কৃষকদের তেভাগা আন্দোলনে নেতৃত্ব দেন ইলা মিত্র।
+
+196. **বাংলাদেশের মহান মুক্তিযুদ্ধে বীর প্রতীক খেতাব প্রাপ্ত একমাত্র বিদেশি উইলিয়াম এ এস ওডারল্যান্ড কোন দেশের নাগরিক?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+   (ক) ভারত  
+   (খ) যুক্তরাজ্য  
+   (গ) অস্ট্রেলিয়া  
+   (ঘ) জাপান
+
+   answer: গ — অস্ট্রেলিয়া  
+   explanation: ডাচ বংশোদ্ভূত ডব্লিউ এ এস ওডারল্যান্ড অস্ট্রেলিয়ার নাগরিক ছিলেন।
+
+197. **বাংলাদেশের সর্বপ্রথম জাদুঘর কোথায় প্রতিষ্ঠিত হয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+   (ক) ঢাকা  
+   (খ) বরেন্দ্র  
+   (গ) সিলেট  
+   (ঘ) চট্টগ্রাম
+
+   answer: খ — বরেন্দ্র  
+   explanation: রাজশাহীর বরেন্দ্র গবেষণা জাদুঘর ১৯১০ সালে প্রতিষ্ঠিত, এটিই দেশের প্রথম জাদুঘর।
+
+198. **ভাসানচর কোন জেলায় অবস্থিত?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+   (ক) চট্টগ্রাম  
+   (খ) ভোলা  
+   (গ) নোয়াখালী  
+   (ঘ) কক্সবাজার
+
+   answer: গ — নোয়াখালী  
+   explanation: ভাসানচর নোয়াখালীর হাতিয়া উপজেলার অন্তর্গত একটি চর।
+
+199. **Exclusive Economic Zone (EEZ)- এর দৈর্ঘ্য কত?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+   (ক) ১০০ নটিকেল মাইল  
+   (খ) ২০০ নটিকেল মাইল  
+   (গ) ৪০০ নটিকেল মাইল  
+   (ঘ) ৩০০ নটিকেল মাইল
+
+   answer: খ — ২০০ নটিকেল মাইল  
+   explanation: আন্তর্জাতিক সমুদ্র আইন অনুযায়ী উপকূল থেকে ২০০ নটিক্যাল মাইল পর্যন্ত একচেটিয়া অর্থনৈতিক অঞ্চল।
+
+200. **বঙ্গবন্ধু ঐতিহাসিক ছয়দফা কর্মসূচি কোথায় ঘোষণা করেছিলেন?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+   (ক) ইসলামাবাদ  
+   (খ) ঢাকা  
+   (গ) লাহোর  
+   (ঘ) করাচী
+
+   answer: গ — লাহোর  
+   explanation: ১৯৬৬ সালের ফেব্রুয়ারিতে লাহোরের বিরোধী দলীয় সম্মেলনে ছয় দফা ঘোষণা করা হয়।
+
+201. **হালদা নদী কিসের জন্য বিখ্যাত?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+   (ক) মাত্র মৎস্য ভান্ডার  
+   (খ) পর্যটক  
+   (গ) রামসা সাইট  
+   (ঘ) নদী বন্দর
+
+   answer: ক — মাত্র মৎস্য ভান্ডার  
+   explanation: হালদা দক্ষিণ এশিয়ার একমাত্র প্রাকৃতিক মিঠাপানির কার্প মাছের প্রজননক্ষেত্র।
+
+202. **মুক্তিযুদ্ধে “ক্র্যাক প্লাটুন” কোন শহরে সক্রিয় ছিল?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
+   (ক) চট্টগ্রাম  
+   (খ) খুলনা  
+   (গ) ঢাকা  
+   (ঘ) বরিশাল
+
+   answer: গ — ঢাকা  
+   explanation: ক্র্যাক প্লাটুন ছিল ২ নম্বর সেক্টরের গেরিলা দল, যারা ঢাকা শহরে অপারেশন চালাত।
+
+203. **কোভিড ১৯ ভাইরাস বাংলাদেশে প্রথম কবে সনাক্ত হয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
+   (ক) ২০ ডিসেম্বর, ২০১৯  
+   (খ) ১৮ ফেব্রুয়ারি, ২০২০  
+   (গ) ৮ মার্চ, ২০২০  
+   (ঘ) ০১ এপ্রিল, ২০২০
+
+   answer: গ — ৮ মার্চ, ২০২০  
+   explanation: ২০২০ সালের ৮ মার্চ আইইডিসিআর বাংলাদেশে প্রথম তিনজন কোভিড-১৯ রোগী শনাক্তের কথা জানায়।
+
+204. **What is the position of Bangladesh in the financial Privacy Index 2020?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
+   (a) 29^{\text{th}}  
+   (b) 37^{\text{th}}  
+   (c) 43^{\text{th}}  
+   (d) 54^{\text{th}}
+
+   answer: b — 37th  
+   explanation: This was Bangladesh's placement in that year's Financial Privacy Index. 
+
+205. **The river Padma enters into Bangladesh through-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) Sylhet  
+   (b) Rajshahi  
+   (c) Mymensingh  
+   (d) Pabna
+
+   answer: b — Rajshahi  
+   explanation: The Ganges enters Bangladesh as the Padma at Chapainawabganj in Rajshahi division.
+
+206. **The Constitution Drafting Committee of Bangladesh formed in 1972 had-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) 21 members  
+   (b) 24 members  
+   (c) 31 members  
+   (d) 34 members
+
+   answer: d — 34 members  
+   explanation: The Constitution Drafting Committee formed in 1972 under Dr. Kamal Hossain had 34 members.
+
+207. **Which bank was the first to Introduce dual-currency debit card system in Bangladesh?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) Mutual Trust Bank  
+   (b) City Bank  
+   (c) Dutch Bangla Bank  
+   (d) AB Bank
+
+   answer: d — AB Bank  
+   explanation: A dual-currency debit card lets one card spend both taka (at home) and US dollars (abroad) from two linked accounts. The book's answer is AB Bank, which was given credit for launching it.
+
+208. **The number of tribes lives in the Chattogram Hill Tracts is-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
+   (a) 7  
+   (b) 9  
+   (c) 11  
+   (d) 15
+
+   answer: c — 11  
+   explanation: Eleven ethnic groups, including the Chakma, Marma and Tripura, live in the Chattogram Hill Tracts.
+
+209. **প্রধানমন্ত্রী শেখ হাসিনা কোন সনে জাতিসংঘের পরিবেশ বিষয়ে সর্বোচ্চ সম্মাননা 'চ্যাম্পিয়ন অব দ্য আর্থ' খেতাবে ভূষিত হন?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+   (a) 2017  
+   (b) 2015  
+   (c) 2018  
+   (d) 2019
+
+   answer: b — 2015  
+   explanation: In **2015** the UN Environment Programme (UNEP) gave Sheikh Hasina the **'Champions of the Earth'** award in the *Policy Leadership* category, for Bangladesh's work on adapting to climate change. It is the UN's highest environmental honour.
+
+210. **২০২০-২০২১ অর্থবছরের বাজেট বাংলাদেশের কততম বাজেট?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+   (a) ৪৭তম  
+   (b) ৪৬তম  
+   (c) ৪৯তম  
+   (d) ৪৮তম
+
+   answer: c — ৪৯তম  
+   explanation: The 2020-21 budget, placed by Finance Minister A H M Mustafa Kamal on 11 June 2020 (size about 5,68,000 crore taka), was Bangladesh's **49th budget (৪৯তম)**. The first budget (1972-73) was placed by Tajuddin Ahmad.
+
+211. **বঙ্গবন্ধুর গ্রামটি কোন নদীর তীরে অবস্থিত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+   (a) মধুমতি  
+   (b) কুমার  
+   (c) ভৈরব  
+   (d) বাইগার
+
+   answer: d — বাইগার  
+   explanation: Bangabandhu Sheikh Mujibur Rahman's village, **Tungipara** (Gopalganj), lies on the bank of the **Baigar (বাইগার)** river, a small river that flows into the Madhumati.
+
+212. **বাংলাদেশে প্রথম করোনা রোগী সনাক্ত হয় কবে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+   (a) ৬ মার্চ, ২০২০  
+   (b) ৭ মার্চ, ২০২০  
+   (c) ৮ মার্চ, ২০২০  
+   (d) ১৭ মার্চ, ২০২০
+
+   answer: c — ৮ মার্চ, ২০২০  
+   explanation: IEDCR announced the first three confirmed COVID-19 (coronavirus) patients in Bangladesh on **8 March 2020** ("৮ মার্চ, ২০২০"). The first death was reported later, on 18 March 2020.
+
+213. **বাংলাদেশের মুক্তিযুদ্ধে অংশগ্রহণকারী নারী মুক্তিযোদ্ধা কতজন?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+   (a) ৫৭০ জন  
+   (b) ৪৫০ জন  
+   (c) ৩০৭ জন  
+   (d) ২০৩ জন
+
+   answer: d — ২০৩ জন  
+   explanation: According to the gazetted list of the Ministry of Liberation War Affairs (as reported in 2020), **203** women ("২০৩ জন") are officially listed as freedom fighters of the 1971 Liberation War. War-affected women honoured as "বীরাঙ্গনা" are listed separately.
+
+214. **SLR stands for-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) Self Leading Restriction  
+   (b) Statutory Liquidity Ratio  
+   (c) Strict Liquid Ratio  
+   (d) Statutory Level of Reserve
+
+   answer: b — Statutory Liquidity Ratio  
+   explanation: **SLR = Statutory Liquidity Ratio**: the share of its deposits that a commercial bank must keep in liquid assets such as cash, gold or approved government securities. In Bangladesh it is set by Bangladesh Bank. It is different from CRR (Cash Reserve Ratio), which must be kept as cash with the central bank.
+
+215. **When did Bangladesh become a member of the OIC?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) 1970  
+   (b) 1975  
+   (c) 1973  
+   (d) 1974
+
+   answer: d — 1974  
+   explanation: Bangladesh joined the **OIC** (Organisation of Islamic Cooperation) in **February 1974**, at the second OIC summit in Lahore, Pakistan, attended by Bangabandhu Sheikh Mujibur Rahman.
+
+216. **Bangladesh Bank introduced its e-library on-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) 13 May 2012  
+   (b) 14 May 2012  
+   (c) 14 May 2013  
+   (d) 14 June 2014
+
+   answer: a — 13 May 2012  
+   explanation: The book marks (d), but news reports (e.g. Daily Sun, 14 May 2012) say Governor Atiur Rahman inaugurated Bangladesh Bank's online library and e-news clipping software at the head office in Dhaka on **Sunday, 13 May 2012**. No e-library launch on 14 June 2014 is reported.
+
+217. **কোন সালে Bangladesh এ স্বয়ংক্রিয় Digital IT-Ex service শুরু করে?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
+   A. 1972  
+   B. 1975  
+   C. 1981  
+   D. 1983
+
+   answer: D — 1983  
+   explanation: বাংলাদেশে স্বয়ংক্রিয় ডিজিটাল টেলেক্স সেবা ১৯৮৩ সালে চালু হয়। 
+
+218. **Pundranagar is the previous name of:** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
+   (a) Comilla  
+   (b) Barishal  
+   (c) Bogura  
+   (d) Dhaka
+
+   answer: c — Bogura  
+   explanation: Pundranagar was the ancient city that is now **Mahasthangarh**, the oldest known city site in Bangladesh. Mahasthangarh is located in **Bogura** district.
+
+### Off-topic / Misplaced (2)
+
+1. **Which one is not correct?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+   ক. A+0=A  
+   খ. A.1=A  
+   গ. A+A'=1  
+   ঘ. A.A'=1
+
+   answer: ঘ — A.A'=1  
+   explanation: A variable ANDed with its complement is always 0, not 1; the correct identity is A·A' = 0.
+
+2. **DNA ম্যাপিং করার জন্য কোন প্রযুক্তি ব্যবহার করা হয়?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
+   A. বায়োমেট্রি  
+   B. বায়োইনফরমেটিক্স  
+   C. রোবটি  
+   D. জেনেটিক্স
+
+   answer: B — বায়োইনফরমেটিক্স  
+   explanation: বায়োইনফরমেটিক্স কম্পিউটার ও পরিসংখ্যান ব্যবহার করে DNA সিকোয়েন্স বিশ্লেষণ ও ম্যাপিং করে।
+
+## Everyday Science (214)
+
+### Everyday Science (Physics, Chemistry, Biology & Astronomy) (96)
 
 1. **কোন গ্রহকে লাল গ্রহ বলা হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) মঙ্গল  
@@ -35,7 +1968,34 @@
     answer: ক — মঙ্গল  
     explanation: আয়রন অক্সাইডের আধিক্যের কারণে `মঙ্গল` (Mars) গ্রহকে লাল গ্রহ (Red Planet) বলা হয়।
 
-2. **তরল পদার্থে তাপ স্থানান্তর প্রক্রিয়ার নাম কী?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
+2. **Which vitamin is naturally produced in the human body when exposed to sunlight?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+   (a) Vitamin A  
+   (b) Vitamin B  
+   (c) Vitamin C  
+   (d) Vitamin D
+
+   answer: d — Vitamin D  
+   explanation: Vitamin D is made in the skin when it is exposed to the ultraviolet rays in sunlight, which is why it is called the sunshine vitamin. The others must come from food.
+
+3. **For velocity (V) frequency (f), and wavelength (λ), we have:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 852]*  
+   (a) v = f / λ  
+   (b) v=λ/f  
+   (c) v = f\\* λ  
+   (d) v = f + λ
+
+   answer: c — v = f\\* λ  
+   explanation: The velocity (v) of a wave is the distance traveled per unit time. Since wavelength (λ) represents distance per cycle and frequency (f) represents cycles per second, multiplying them gives velocity: v = f\\* λ
+
+4. **____ equation describes the wave nature of particles.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
+   (a) Schrödinger  
+   (b) Maxwell's  
+   (c) Newton's wave  
+   (d) Gauss-Jordan
+
+   answer: a — Schrödinger  
+   explanation: The Schrödinger equation describes the wave nature of particles: its solution, the wave function, gives the probability of finding a particle at each point. Maxwell's equations describe electromagnetic waves instead.
+
+5. **তরল পদার্থে তাপ স্থানান্তর প্রক্রিয়ার নাম কী?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
    ক. পরিচালন
    খ. পরিবহন
    গ. বিকিরণ
@@ -44,7 +2004,7 @@
    answer: ক — পরিচালন
    explanation: তরল ও বায়বীয় পদার্থে তাপ প্রধানত পরিচলন প্রক্রিয়ায় এক স্থান থেকে অন্য স্থানে যায়।
 
-3. **পরম শূন্য তাপমাত্রা কোনটি?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+6. **পরম শূন্য তাপমাত্রা কোনটি?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
    ক. ২৭৩± সেন্টিগ্রেড
    খ. -২৭৩± ফারেনহাইট
    গ. ০± সেন্টিগ্রেড
@@ -53,7 +2013,7 @@
    answer: ঘ — ০± কেলভিন
    explanation: পরম শূন্য তাপমাত্রা হলো ০ কেলভিন বা -২৭৩.১৫ ডিগ্রি সেলসিয়াস।
 
-4. **বাতাসের আর্দ্রতা মাপার যন্ত্রের নাম কী?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+7. **বাতাসের আর্দ্রতা মাপার যন্ত্রের নাম কী?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
    ক. মাইক্রোমিটার
    খ. জেনারেটর
    গ. আর্দ্রতামিটার
@@ -62,7 +2022,7 @@
    answer: ঘ — হাইগ্রোমিটার
    explanation: হাইগ্রোমিটার দিয়ে বায়ুর আর্দ্রতা পরিমাপ করা হয়।
 
-5. **আকাশে রংধনু সৃষ্টির কারণ-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+8. **আকাশে রংধনু সৃষ্টির কারণ-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
    ক. ধূলিকণা
    খ. বৃষ্টির কণা
    গ. বায়োস্তর
@@ -71,7 +2031,7 @@
    answer: খ — বৃষ্টির কণা
    explanation: বাতাসে ভাসমান বৃষ্টির কণা প্রিজমের মতো কাজ করে আলোর বিচ্ছুরণ ঘটালে রংধনু সৃষ্টি হয়।
 
-6. **কোনটি মৌলিক পদার্থ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+9. **কোনটি মৌলিক পদার্থ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
    ক. লোহা
    খ. ব্রোঞ্জ
    গ. পানি
@@ -80,7 +2040,7 @@
    answer: ক — লোহা
    explanation: লোহা একটি মৌলিক পদার্থ; পানি যৌগিক পদার্থ এবং ব্রোঞ্জ ও ইস্পাত সংকর ধাতু।
 
-7. **কোনটি চুম্বক পদার্থ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+10. **কোনটি চুম্বক পদার্থ?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
    ক. পারদ
    খ. কোবাল্ট
    গ. বিসমাথ
@@ -89,7 +2049,7 @@
    answer: খ — কোবাল্ট
    explanation: লোহা, নিকেল ও কোবাল্ট হলো ফেরোম্যাগনেটিক বা চৌম্বক পদার্থ।
 
-8. **কোন ঋতুতে শব্দ বায়ু মাধ্যমে দ্রুততম চলে?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
+11. **কোন ঋতুতে শব্দ বায়ু মাধ্যমে দ্রুততম চলে?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
    ক. শীতকালে
    খ. গ্রীষ্মকালে
    গ. বর্ষাকালে
@@ -98,16 +2058,7 @@
    answer: গ — বর্ষাকালে
    explanation: বাতাসে জলীয় বাষ্প বেশি থাকলে বায়ুর ঘনত্ব কমে যায় এবং শব্দের বেগ বৃদ্ধি পায়, যা বর্ষাকালে বেশি দেখা যায়।
 
-9. **'Thalassemia' is a hereditary disease affecting-** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)]*  
-   (a) Lungs  
-   (b) Blood  
-   (c) Heart  
-   (d) Kidney
-
-   answer: b — Blood  
-   explanation: Thalassaemia is an inherited disorder in which the body makes abnormal haemoglobin, so it affects the blood.
-
-10. **Thalassemia is a hereditary disease affecting— [ থ্যালাসেমিয়া কোন রোগকে প্রভাবিত করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
+12. **Thalassemia is a hereditary disease affecting— [ থ্যালাসেমিয়া কোন রোগকে প্রভাবিত করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
    (a) Blood  
    (b) Heart  
    (c) Kidney  
@@ -116,7 +2067,16 @@
    answer: a — Blood  
    explanation: Thalassaemia is an inherited disorder of haemoglobin production, so it affects the blood.
 
-11. **ওজোন স্তর বায়ুমণ্ডলের কোন স্তরে অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*, *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+13. **'Thalassemia' is a hereditary disease affecting-** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+   (a) Lungs  
+   (b) Blood  
+   (c) Heart  
+   (d) Kidney
+
+   answer: b — Blood  
+   explanation: Thalassaemia is an inherited disorder in which the body makes abnormal haemoglobin, so it affects the blood.
+
+14. **ওজোন স্তর বায়ুমণ্ডলের কোন স্তরে অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*, *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
    ক. ট্রপোমণ্ডল  
    খ. স্ট্র্যাটোমণ্ডল  
    গ. মেসোমণ্ডল  
@@ -125,7 +2085,7 @@
    answer: খ — স্ট্র্যাটোমণ্ডল  
    explanation: ওজোন স্তর স্ট্র্যাটোস্ফিয়ারে (ভূপৃষ্ঠ থেকে প্রায় ১৫-৩৫ কিমি উঁচুতে) থাকে এবং অতিবেগুনি রশ্মি শোষণ করে।
 
-12. **কাঁদুনে গ্যাসের অপর নাম কী?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+15. **কাঁদুনে গ্যাসের অপর নাম কী?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
    ক. মিথেন  
    খ. ইথেন  
    গ. নাইট্রোজেন  
@@ -134,7 +2094,7 @@
    answer: ঘ — ক্লোরোপিক্রিন  
    explanation: কাঁদানে গ্যাসের রাসায়নিক নাম ক্লোরোপিক্রিন, যা চোখে তীব্র জ্বালা তৈরি করে।
 
-13. **কোন যৌগটি ক্যালসিয়াম দাত গঠনে সাহায্য করে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+16. **কোন যৌগটি ক্যালসিয়াম দাত গঠনে সাহায্য করে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
    ক. সোডিয়াম কার্বোনেট  
    খ. সোডিয়াম বাই কার্বোনেট  
    গ. ক্যালসিয়াম বাই কার্বোনেট  
@@ -143,7 +2103,7 @@
    answer: গ — ক্যালসিয়াম বাই কার্বোনেট  
    explanation: দাঁত ও হাড়ের প্রধান উপাদান ক্যালসিয়াম যৌগ; ছাপা বিকল্পের মধ্যে ক্যালসিয়ামভিত্তিক কার্বনেট যৌগটিই উদ্দিষ্ট। 
 
-14. **নিউক্লিয়াসে কি থাকে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+17. **নিউক্লিয়াসে কি থাকে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
    ক. নিউট্রন  
    খ. ইলেকট্রন  
    গ. প্রোটন ও নিউট্রন  
@@ -152,7 +2112,7 @@
    answer: গ — প্রোটন ও নিউট্রন  
    explanation: পরমাণুর নিউক্লিয়াসে ধনাত্মক প্রোটন ও নিরপেক্ষ নিউট্রন থাকে; ইলেকট্রন থাকে কক্ষপথে।
 
-15. **রক্তের টিস্যুতে যাকে রক্তকণিকা বলে তা'র নাম?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+18. **রক্তের টিস্যুতে যাকে রক্তকণিকা বলে তা'র নাম?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
    ক. লোহিত রক্তকণিকা  
    খ. শ্বেত রক্তকণিকা  
    গ. রক্তরস  
@@ -161,7 +2121,7 @@
    answer: ক — লোহিত রক্তকণিকা  
    explanation: রক্ত একটি তরল যোজক কলা, যার কোষীয় উপাদানের বেশির ভাগই লোহিত রক্তকণিকা; রক্তরস ও প্লাজমা তরল অংশ।
 
-16. **ফটোগ্রাফিক প্লেটে আবরণ থাকে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+19. **ফটোগ্রাফিক প্লেটে আবরণ থাকে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. সিলভার ব্রোমাইড  
    খ. সিলভার ফ্লোরাইড  
    গ. সিলভার ক্লোরাইড  
@@ -170,7 +2130,7 @@
    answer: ক — সিলভার ব্রোমাইড  
    explanation: ফটোগ্রাফিক প্লেটে আলোক-সংবেদী সিলভার ব্রোমাইডের প্রলেপ থাকে, আলো পড়লে যা বিয়োজিত হয়ে ছবি তৈরি করে।
 
-17. **কোন রঙের কাপে চা তাড়াতাড়ি ঠান্ডা হয়?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+20. **কোন রঙের কাপে চা তাড়াতাড়ি ঠান্ডা হয়?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. সাদা  
    খ. কালো  
    গ. লাল  
@@ -179,7 +2139,7 @@
    answer: খ — কালো  
    explanation: কালো তল সবচেয়ে ভালো বিকিরক, তাই কালো কাপ দ্রুত তাপ ছেড়ে দেয় এবং চা তাড়াতাড়ি ঠান্ডা হয়।
 
-18. **কাঁদানে গ্যাসের অপর নাম কী?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+21. **কাঁদানে গ্যাসের অপর নাম কী?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. মিথেন  
    খ. ইথেন  
    গ. নাইট্রোজেন  
@@ -188,7 +2148,7 @@
    answer: ঘ — ক্লোরোপিকরিন  
    explanation: কাঁদানে গ্যাসের রাসায়নিক নাম ক্লোরোপিকরিন, যা চোখে তীব্র জ্বালা সৃষ্টি করে।
 
-19. **বিশ্বব্রহ্মাণ্ডে সবচেয়ে বেশি প্রাপ্ত গ্যাস কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+22. **বিশ্বব্রহ্মাণ্ডে সবচেয়ে বেশি প্রাপ্ত গ্যাস কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. নাইট্রোজেন  
    খ. অক্সিজেন  
    গ. হাইড্রোজেন  
@@ -197,7 +2157,7 @@
    answer: গ — হাইড্রোজেন  
    explanation: মহাবিশ্বের প্রায় ৭৫% ভরই হাইড্রোজেন, যা সবচেয়ে হালকা ও প্রাচুর্যময় মৌল।
 
-20. **কোন যৌগটি কাপড়ের দাগ তুলতে সাহায্য করে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
+23. **কোন যৌগটি কাপড়ের দাগ তুলতে সাহায্য করে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. সোডিয়াম কার্বনেট  
    খ. সোডিয়াম বাই কার্বনেট  
    গ. ক্যালসিয়াম কার্বনেট  
@@ -206,7 +2166,7 @@
    answer: ক — সোডিয়াম কার্বনেট  
    explanation: সোডিয়াম কার্বনেট (ওয়াশিং সোডা) ক্ষারীয় হওয়ায় তেল-চর্বির দাগ ভেঙে কাপড় পরিষ্কার করে।
 
-21. **রঙিন টেলিভিশন থেকে যে ক্ষতিকর রশি বের হয় তার নাম?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
+24. **রঙিন টেলিভিশন থেকে যে ক্ষতিকর রশি বের হয় তার নাম?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. গামা রশি  
    খ. রঞ্জন রশ্মি  
    গ. বিটা রশ্মি  
@@ -215,7 +2175,7 @@
    answer: খ — রঞ্জন রশ্মি  
    explanation: রঙিন টিভির ক্যাথোড রে টিউব থেকে অল্প মাত্রায় এক্স-রে (রঞ্জন রশ্মি) নির্গত হয়।
 
-22. **কোন বোমায় মানুষ মরে, কিন্তু কোনো স্থাপনার ক্ষতি হয় না?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
+25. **কোন বোমায় মানুষ মরে, কিন্তু কোনো স্থাপনার ক্ষতি হয় না?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. নাপাম  
    খ. নিউট্রন  
    গ. হাইড্রোজেন  
@@ -224,19 +2184,19 @@
    answer: খ — নিউট্রন  
    explanation: নিউট্রন বোমা প্রচণ্ড নিউট্রন বিকিরণ ছড়ায় যা প্রাণ নেয়, কিন্তু বিস্ফোরণ-শক্তি কম বলে স্থাপনা প্রায় অক্ষত থাকে।
 
-23. **কোন রংগুলিকে মৌলিক রং বলা হয়?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+26. **কোন রংগুলিকে মৌলিক রং বলা হয়?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** লাল, নীল, হলুদ
 
    answer: লাল, নীল, হলুদ  
    explanation: রং মেশানোর ক্ষেত্রে লাল, নীল ও হলুদকে মৌলিক রং ধরা হয়; আলোর ক্ষেত্রে মৌলিক রং লাল, সবুজ ও নীল।
 
-24. **যে সর্বোচ্চ শ্রুতি সীমার উপরে মানুষ বধির হতে পারে তা হচ্ছে-** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+27. **যে সর্বোচ্চ শ্রুতি সীমার উপরে মানুষ বধির হতে পারে তা হচ্ছে-** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** ১০৫ ডিবি
 
    answer: ১০৫ ডেসিবেল  
    explanation: দীর্ঘ সময় এই মাত্রার উপরে শব্দ শুনলে কানের সংবেদী কোষ নষ্ট হয়ে স্থায়ী বধিরতা আসতে পারে।
 
-25. **মহাবিশ্বে মৌলিক বল কয়টি?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+28. **মহাবিশ্বে মৌলিক বল কয়টি?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) ৩ টি  
    (খ) ৪ টি  
    (গ) ৫ টি  
@@ -246,7 +2206,7 @@
    answer: খ — ৪ টি  
    explanation: মৌলিক বল চারটি — মহাকর্ষ, তড়িৎচুম্বকীয়, সবল নিউক্লিয় ও দুর্বল নিউক্লিয় বল (ছাপা উত্তরে ক দেওয়া আছে)। 
 
-26. **কোন রশ্মির ভেদন ক্ষমতা বেশি?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+29. **কোন রশ্মির ভেদন ক্ষমতা বেশি?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) আলফা  
    (খ) বিটা  
    (গ) গামা  
@@ -256,7 +2216,7 @@
    answer: গ — গামা  
    explanation: গামা রশ্মি আধানহীন ও অতি উচ্চ শক্তির, তাই এর ভেদনক্ষমতা আলফা ও বিটার চেয়ে অনেক বেশি।
 
-27. **পৃথিবীর কেন্দ্রে অভিকর্ষক ত্বরনের মান কত?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+30. **পৃথিবীর কেন্দ্রে অভিকর্ষক ত্বরনের মান কত?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) শূন্য  
    (খ) 9.8\text{ m/s}^2  
    (গ) 4.9\text{ m/s}^2  
@@ -266,7 +2226,7 @@
    answer: ক — শূন্য  
    explanation: কেন্দ্রে চারদিকের ভরের আকর্ষণ পরস্পরকে কাটাকাটি করে, তাই g শূন্য হয়।
 
-28. **কোনটি গ্রীন হাউজ গ্যাস নয়?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+31. **কোনটি গ্রীন হাউজ গ্যাস নয়?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) \text{O}_2  
    (খ) \text{O}_3  
    (গ) \text{CO}_2  
@@ -276,7 +2236,7 @@
    answer: ক — O₂  
    explanation: অক্সিজেন অবলোহিত বিকিরণ শোষণ করে না বলে এটি গ্রিনহাউস গ্যাস নয়; ওজোন ও জলীয় বাষ্প গ্রিনহাউস গ্যাস (ছাপা উত্তরে গ দেওয়া আছে)। 
 
-29. **লেন্সের ক্ষমতার একক কী?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+32. **লেন্সের ক্ষমতার একক কী?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) ডায়াপটার  
    (খ) ডেসিবেল  
    (গ) ওয়াট  
@@ -286,7 +2246,7 @@
    answer: ক — ডায়াপটার  
    explanation: লেন্সের ক্ষমতা = ১/ফোকাস দূরত্ব (মিটারে), যার একক ডায়প্টার।
 
-30. **কোন বস্তুকে ভূ-পৃষ্ঠ হতে 19.6\text{m} উপর থেকে ছেড়ে পৌঁছাতে বস্তুটি কত সময় লাগবে?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+33. **কোন বস্তুকে ভূ-পৃষ্ঠ হতে 19.6\text{m} উপর থেকে ছেড়ে পৌঁছাতে বস্তুটি কত সময় লাগবে?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) 2\text{ sec}  
    (খ) 1\text{ sec}  
    (গ) \frac{1}{2}\text{ sec}  
@@ -296,7 +2256,7 @@
    answer: ক — 2 sec  
    explanation: h = ½gt² থেকে 19.6 = ½ × 9.8 × t², তাই t² = 4 এবং t = 2 সেকেন্ড।
 
-31. **কোনটি মুদ্রা ধাতু নয়?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+34. **কোনটি মুদ্রা ধাতু নয়?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) কপার  
    (খ) সিলভার  
    (গ) গোল্ড  
@@ -306,7 +2266,7 @@
    answer: ঘ — রন্টজেনিয়াম  
    explanation: তামা, রুপা ও সোনা মুদ্রা ধাতু; রন্টজেনিয়াম কৃত্রিম তেজস্ক্রিয় মৌল।
 
-32. **CNG এর মূল উপাদান কী?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+35. **CNG এর মূল উপাদান কী?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) অক্সিজেন  
    (খ) মিথেন  
    (গ) ইথেন  
@@ -316,7 +2276,7 @@
    answer: খ — মিথেন  
    explanation: CNG বা কমপ্রেসড ন্যাচারাল গ্যাসের প্রধান উপাদান মিথেন।
 
-33. **তাপমাত্রা বাড়লে পরিবাহীর রোধ ---** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+36. **তাপমাত্রা বাড়লে পরিবাহীর রোধ ---** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) বাড়ে  
    (খ) কমে  
    (গ) অপরিবর্তিত থাকে  
@@ -326,7 +2286,7 @@
    answer: ক — বাড়ে  
    explanation: তাপ বাড়লে ধাতব পরিবাহীর পরমাণুর কম্পন বাড়ে, ইলেকট্রন বেশি বাধা পায়, তাই রোধ বাড়ে (ছাপা উত্তরে খ দেওয়া আছে; অর্ধপরিবাহীতে অবশ্য রোধ কমে)। 
 
-34. **কোন ধাতু কক্ষ তাপমাত্রার তরল থাকে?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+37. **কোন ধাতু কক্ষ তাপমাত্রার তরল থাকে?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) রেডিয়াম  
    (খ) জিং  
    (গ) প্রোটনিয়াম  
@@ -336,7 +2296,7 @@
    answer: ঘ — মারকারী  
    explanation: পারদই একমাত্র ধাতু যা কক্ষ তাপমাত্রায় তরল থাকে।
 
-35. **পাকস্থলীতে কোন এসিড উৎপন্ন হয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+38. **পাকস্থলীতে কোন এসিড উৎপন্ন হয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) \text{HClO}  
    (খ) \text{HClO}_4  
    (গ) \text{HCl}  
@@ -346,7 +2306,7 @@
    answer: গ — HCl  
    explanation: পাকস্থলীর প্যারাইটাল কোষ হাইড্রোক্লোরিক অ্যাসিড ক্ষরণ করে, যা পেপসিনকে সক্রিয় করে।
 
-36. **কোন পদার্থ আন্তকণা আকর্ষণ বেশি?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+39. **কোন পদার্থ আন্তকণা আকর্ষণ বেশি?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) চিনি  
    (খ) পানি  
    (গ) তেল  
@@ -356,7 +2316,7 @@
    answer: ক — চিনি  
    explanation: চিনি কঠিন পদার্থ, আর কঠিনে অণুগুলো কাছাকাছি থাকায় আন্তঃকণা আকর্ষণ সবচেয়ে বেশি।
 
-37. **কোনটির তরঙ্গ দৈর্ঘ্য বেশি?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+40. **কোনটির তরঙ্গ দৈর্ঘ্য বেশি?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) লাল আলো  
    (খ) নীল আলো  
    (গ) মাইক্রোওয়েভ  
@@ -366,7 +2326,7 @@
    answer: ঘ — রেডিও ওয়েভ  
    explanation: তড়িৎচুম্বকীয় বর্ণালিতে রেডিও তরঙ্গের তরঙ্গদৈর্ঘ্য সবচেয়ে বড়, মাইক্রোওয়েভ তার পরে (ছাপা উত্তরে ক দেওয়া আছে)। 
 
-38. **শুষ্ক বাতাসের তুলনায় আর্দ্র বাতাসের ঘনত্ব :** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+41. **শুষ্ক বাতাসের তুলনায় আর্দ্র বাতাসের ঘনত্ব :** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) বেশি  
    (খ) কম  
    (গ) সমান  
@@ -376,7 +2336,7 @@
    answer: খ — কম  
    explanation: আর্দ্র বাতাসের ঘনত্ব শুষ্ক বাতাসের চেয়ে কম হয়, কারণ জলীয় বাষ্প নাইট্রোজেন-অক্সিজেনের চেয়ে হালকা। 
 
-39. **স্থিতি শক্তি আছে কোন পদার্থের?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+42. **স্থিতি শক্তি আছে কোন পদার্থের?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) তরল  
    (খ) বায়বীয়  
    (গ) অষ্ট্রীয়  
@@ -386,7 +2346,7 @@
    answer: ঘ — কঠিন  
    explanation: কঠিন পদার্থের অণুগুলো নির্দিষ্ট অবস্থানে আবদ্ধ থাকায় এতে স্থিতিশক্তি সবচেয়ে বেশি।
 
-40. **নীচের কোনটি মৃদু তড়িৎ বিশ্লেষ্য?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+43. **নীচের কোনটি মৃদু তড়িৎ বিশ্লেষ্য?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) \text{NaCl}  
    (খ) \text{H}_2\text{O}  
    (গ) \text{CaSO}_4  
@@ -396,7 +2356,7 @@
    answer: খ — H₂O  
    explanation: পানি সামান্য মাত্রায় বিয়োজিত হয় বলে মৃদু তড়িৎবিশ্লেষ্য; NaCl ও H₂SO₄ তীব্র তড়িৎবিশ্লেষ্য (ছাপা উত্তরে ক দেওয়া আছে)। 
 
-41. **২২ ক্যারেট স্বর্ণে কতভাগ স্বর্ণ থাকে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+44. **২২ ক্যারেট স্বর্ণে কতভাগ স্বর্ণ থাকে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) 100%  
    (খ) 95.37%  
    (গ) 91.67%  
@@ -406,7 +2366,7 @@
    answer: গ — 91.67%  
    explanation: ২২ ক্যারেট মানে ২২/২৪ ভাগ খাঁটি সোনা, অর্থাৎ ৯১.৬৭%।
 
-42. **\text{H}_2\text{SO}_4-এ সালফারের জারণ সংখ্যা কত?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+45. **\text{H}_2\text{SO}_4-এ সালফারের জারণ সংখ্যা কত?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) +2  
    (খ) +4  
    (গ) +6  
@@ -416,7 +2376,7 @@
    answer: গ — +6  
    explanation: H₂SO₄-এ ২(+১) + x + ৪(-২) = ০, তাই x = +৬।
 
-43. **কোনটি শব্দের তীব্রতা লেভেল পরিমাপের একক?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+46. **কোনটি শব্দের তীব্রতা লেভেল পরিমাপের একক?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) হার্টজ  
    (খ) ডেসিবেল  
    (গ) প্যাসকেল  
@@ -426,7 +2386,7 @@
    answer: খ — ডেসিবেল  
    explanation: শব্দের তীব্রতা লেভেল লগারিদমিক স্কেলে ডেসিবেলে মাপা হয়; হার্টজ কম্পাঙ্কের একক।
 
-44. **ক্রোমোসমের গঠন কি?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+47. **ক্রোমোসমের গঠন কি?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) DNA  
    (খ) প্রোটিন  
    (গ) RAN  
@@ -436,7 +2396,7 @@
    answer: ঘ — DNA এবং প্রোটিন  
    explanation: ক্রোমোজোম গঠিত হয় DNA ও হিস্টোন প্রোটিন মিলে তৈরি ক্রোমাটিন দিয়ে।
 
-45. **Knot কিসের একক?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+48. **Knot কিসের একক?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) গতিবেগ  
    (খ) দূরত্ব  
    (গ) গভীর  
@@ -446,7 +2406,7 @@
    answer: ক — গতিবেগ  
    explanation: নট হলো নৌ ও বিমান চলাচলে ব্যবহৃত গতির একক — ঘণ্টায় এক নটিক্যাল মাইল।
 
-46. **পরম শূন্য তাপমাত্রায় অর্ধপরিবাহী কিসের মত আচরণ করে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+49. **পরম শূন্য তাপমাত্রায় অর্ধপরিবাহী কিসের মত আচরণ করে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) পরিবাহী  
    (খ) অপরিবাহী  
    (গ) অর্ধপরিবাহী  
@@ -456,7 +2416,7 @@
    answer: খ — অপরিবাহী  
    explanation: পরম শূন্য তাপমাত্রায় কোনো ইলেকট্রন পরিবহন ব্যান্ডে যেতে পারে না, তাই অর্ধপরিবাহী অন্তরকের মতো আচরণ করে (ছাপা উত্তরে গ দেওয়া আছে)। 
 
-47. **রক্ত কোষের ক্যান্সারকে কি বলে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+50. **রক্ত কোষের ক্যান্সারকে কি বলে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) লিওকেমিয়া  
    (খ) এনিমিয়া  
    (গ) Blood Clotting  
@@ -466,7 +2426,7 @@
    answer: ক — লিউকেমিয়া  
    explanation: শ্বেত রক্তকণিকার অনিয়ন্ত্রিত বৃদ্ধিজনিত রক্তের ক্যান্সারকে লিউকেমিয়া বলে।
 
-48. **কোন কারণে শব্দের প্রতিধ্বনি সৃষ্টি হয়?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+51. **কোন কারণে শব্দের প্রতিধ্বনি সৃষ্টি হয়?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) প্রতিফলন  
    (খ) প্রতিসরণ  
    (গ) উপরিপাতন  
@@ -476,7 +2436,7 @@
    answer: ক — প্রতিফলন  
    explanation: শব্দ কোনো তলে বাধা পেয়ে ফিরে এলে প্রতিধ্বনি হয়, যা শব্দের প্রতিফলনের ফল।
 
-49. **সমতল দর্পণ ব্যবহৃত হয় কোন যন্ত্র তৈরিতে?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+52. **সমতল দর্পণ ব্যবহৃত হয় কোন যন্ত্র তৈরিতে?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) পেরিস্কোপ  
    (খ) টেলিস্কোপ  
    (গ) ক্যামেরা  
@@ -486,7 +2446,7 @@
    answer: ক — পেরিস্কোপ  
    explanation: পেরিস্কোপে দুটি সমতল দর্পণ ৪৫° কোণে বসিয়ে আলোকরশ্মিকে বাঁকিয়ে দেখা হয়।
 
-50. **ব্রোঞ্জ কোন দুটি ধাতুর সংকর?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+53. **ব্রোঞ্জ কোন দুটি ধাতুর সংকর?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) অ্যালুমিনিয়াম ও টিন  
    (খ) কপার ও টিন  
    (গ) কপার ও গোল্ড  
@@ -496,7 +2456,7 @@
    answer: খ — কপার ও টিন  
    explanation: ব্রোঞ্জ তামা ও টিনের সংকর ধাতু; তামা ও দস্তার সংকর হলো পিতল।
 
-51. **কোনটি পদার্থের জড়তা পরিমাপকের একক?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+54. **কোনটি পদার্থের জড়তা পরিমাপকের একক?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) ভর  
    (খ) গতিবেগ  
    (গ) তাপমাত্রা  
@@ -506,7 +2466,7 @@
    answer: ক — ভর  
    explanation: জড়তা মানে গতির পরিবর্তনে বাধা দেওয়ার প্রবণতা, আর ভরই তার পরিমাপ।
 
-52. **১ লিটার বিশুদ্ধ পানিতে H এর পরিমাণ কত?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+55. **১ লিটার বিশুদ্ধ পানিতে H এর পরিমাণ কত?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) 10^{-7}\text{ মোল}  
    (খ) 10^7\text{ মোল}  
    (গ) 10^{-6}\text{ মোল}  
@@ -516,7 +2476,7 @@
    answer: ক — 10⁻⁷ মোল  
    explanation: বিশুদ্ধ পানির pH ৭, অর্থাৎ [H⁺] = 10⁻⁷ মোল/লিটার।
 
-53. **কোনটি ক্ষার?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+56. **কোনটি ক্ষার?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) \text{NH}_3  
    (খ) \text{Na}_2\text{SO}_4  
    (গ) \text{NaCl}  
@@ -526,7 +2486,7 @@
    answer: ক — NH₃
    explanation: অ্যামোনিয়া জলীয় দ্রবণে ক্ষারীয় ধর্ম প্রদর্শন করে।
 
-54. **কোন গ্যাসের ব্যাপন হার বেশি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
+57. **কোন গ্যাসের ব্যাপন হার বেশি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
    (ক) \text{N}_2
    (খ) \text{O}_2
    (গ) \text{CO}_2
@@ -536,7 +2496,7 @@
    answer: ঘ — H₂
    explanation: গ্রাহামের সূত্র অনুযায়ী গ্যাসের ব্যাপন হার তার ঘনত্বের বর্গমূলের ব্যস্তানুপাতিক। হাইড্রোজেন সবচেয়ে হালকা গ্যাস, তাই এর ব্যাপন হার সবচেয়ে বেশি।
 
-55. **কোনটি ভেক্টর রাশি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
+58. **কোনটি ভেক্টর রাশি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
    (ক) চাপ
    (খ) ভরবেগ
    (গ) কাজ
@@ -546,7 +2506,7 @@
    answer: খ — ভরবেগ
    explanation: ভরবেগের মান ও দিক দুটোই আছে, তাই এটি ভেক্টর রাশি। চাপ ও কাজ স্কেলার রাশি।
 
-56. **কোন পদার্থের আপেক্ষিক তাপ সর্বাধিক?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
+59. **কোন পদার্থের আপেক্ষিক তাপ সর্বাধিক?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
    (ক) বায়ু
    (খ) পানি
    (গ) লোহা
@@ -556,7 +2516,7 @@
    answer: খ — পানি
    explanation: পানির আপেক্ষিক তাপ প্রায় 4200 J kg⁻¹ K⁻¹, যা বায়ু, লোহা ও তামার চেয়ে অনেক বেশি।
 
-57. **প্রকৃতিতে প্রাপ্ত হাইড্রোজেনের আইসোটোপ কয়টি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
+60. **প্রকৃতিতে প্রাপ্ত হাইড্রোজেনের আইসোটোপ কয়টি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
    (ক) ২টি
    (খ) ৩টি
    (গ) ৪টি
@@ -566,7 +2526,7 @@
    answer: খ — ৩টি
    explanation: হাইড্রোজেনের তিনটি আইসোটোপ: প্রোটিয়াম, ডিউটেরিয়াম ও ট্রিটিয়াম।
 
-58. **কত তাপমাত্রায় পানির ঘনত্ব বেশি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
+61. **কত তাপমাত্রায় পানির ঘনত্ব বেশি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*
    (ক) 10^\circ\text{C}
    (খ) 4^\circ\text{C}
    (গ) 85^\circ\text{C}
@@ -576,7 +2536,7 @@
    answer: খ — 4°C
    explanation: 4°C তাপমাত্রায় পানির ঘনত্ব সর্বাধিক (প্রায় 1000 kg/m³)।
 
-59. **ব্লিচিং পাউডারের সংকেত কোনটি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+62. **ব্লিচিং পাউডারের সংকেত কোনটি?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) \text{Ca(OCl)Cl}  
    (খ) \text{C}_6\text{H}_6\text{O}  
    (গ) \text{CaCO}_3  
@@ -586,7 +2546,7 @@
    answer: ক — Ca(OCl)Cl  
    explanation: ব্লিচিং পাউডার হলো ক্যালসিয়াম অক্সিক্লোরাইড, সংকেত Ca(OCl)Cl।
 
-60. **কোন আলোতে সালোক সংশ্লেষণ ভালো হয় না?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+63. **কোন আলোতে সালোক সংশ্লেষণ ভালো হয় না?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) লাল  
    (খ) নীল  
    (গ) কমলা  
@@ -596,7 +2556,7 @@
    answer: ঘ — হলুদ  
    explanation: ক্লোরোফিল লাল ও নীল আলো সবচেয়ে বেশি শোষণ করে, আর হলুদ-সবুজ আলো প্রায় প্রতিফলিত করে বলে সালোকসংশ্লেষণ কম হয়।
 
-61. **সূর্যের আলো পৃথিবীতে আসতে সময় লাগে প্রায়—** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+64. **সূর্যের আলো পৃথিবীতে আসতে সময় লাগে প্রায়—** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) ১০ মিনিট  
    (খ) ৮ মিনিট  
    (গ) ১২ মিনিট  
@@ -605,7 +2565,7 @@
    answer: খ — ৮ মিনিট  
    explanation: সূর্য থেকে পৃথিবীর দূরত্ব প্রায় ১৫ কোটি কিমি, আলোর বেগে যেতে সময় লাগে প্রায় ৮ মিনিট ২০ সেকেন্ড।
 
-62. **প্রকৃতিতে সবচেয়ে শক্ত পদার্থ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+65. **প্রকৃতিতে সবচেয়ে শক্ত পদার্থ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) পিতল  
    (খ) ইস্পাত  
    (গ) গ্রানাইট  
@@ -614,7 +2574,7 @@
    answer: ঘ — হীরা  
    explanation: হীরার প্রতিটি কার্বন পরমাণু চারটি সমযোজী বন্ধনে আবদ্ধ, তাই মোহস স্কেলে এর কাঠিন্য ১০।
 
-63. **সূর্য গ্রহণের সময় কোনটি হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+66. **সূর্য গ্রহণের সময় কোনটি হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) পৃথিবী সূর্য ও চাঁদের মাঝে থাকে  
    b) পূর্ণিমা তিথি  
    c) চাঁদ পৃথিবী ও সূর্যের মাঝে থাকে  
@@ -623,7 +2583,7 @@
    answer: c — চাঁদ পৃথিবী ও সূর্যের মাঝে থাকে  
    explanation: সূর্যগ্রহণে চাঁদ সূর্য ও পৃথিবীর মাঝখানে এসে সূর্যের আলো আটকে দেয়, আর তা ঘটে অমাবস্যায়।
 
-64. **ইদানিং সুপার ফুড বলে পরিচিত খাদ্য কি বৈশিষ্ট্য বহন করে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+67. **ইদানিং সুপার ফুড বলে পরিচিত খাদ্য কি বৈশিষ্ট্য বহন করে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) অনিদ্রা দূর করে  
    b) মানসিক চাপ দূর করে  
    c) উচ্চ রক্তচাপ নিয়ন্ত্রণ করে  
@@ -632,7 +2592,7 @@
    answer: d — এটি একটি প্রাকৃতিক প্রতিবিধান  
    explanation: সুপারফুড হলো প্রাকৃতিক খাদ্য যাতে পুষ্টি ও অ্যান্টিঅক্সিডেন্টের ঘনত্ব অস্বাভাবিক বেশি।
 
-65. **পৃথিবী পৃষ্ঠের গড় তাপমাত্রা কত ডিগ্রী সেলসিয়াস?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+68. **পৃথিবী পৃষ্ঠের গড় তাপমাত্রা কত ডিগ্রী সেলসিয়াস?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) ১৪  
    b) ২৪  
    c) ১৮  
@@ -641,7 +2601,7 @@
    answer: d — ১৫  
    explanation: পৃথিবীপৃষ্ঠের গড় তাপমাত্রা প্রায় ১৪-১৫ ডিগ্রি সেলসিয়াস।
 
-66. **গ্রিন হাউজ ইফেক্টের পরিপ্রেক্ষিতে বাংলাদেশের সবচেয়ে গুরুতর প্রত্যক্ষ ক্ষতি কী হবে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+69. **গ্রিন হাউজ ইফেক্টের পরিপ্রেক্ষিতে বাংলাদেশের সবচেয়ে গুরুতর প্রত্যক্ষ ক্ষতি কী হবে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) বৃষ্টিপাত কমে যাবে  
    (খ) সাইক্লোনের প্রবণতা বাড়বে  
    (গ) উত্তাপ অনেক বেড়ে যাবে  
@@ -650,7 +2610,7 @@
    answer: ঘ — নিম্নভূমি নিমজ্জিত হবে  
    explanation: বাংলাদেশ নিচু ব-দ্বীপ, তাই সমুদ্রপৃষ্ঠের উচ্চতা বাড়লে উপকূলীয় বিশাল এলাকা তলিয়ে যাবে।
 
-67. **আল্ট্রাভায়োলেট রশ্মি নিম্নের কোন রোগ সৃষ্টি করে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+70. **আল্ট্রাভায়োলেট রশ্মি নিম্নের কোন রোগ সৃষ্টি করে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) এইডস  
    (খ) ব্রেন ক্যান্সার  
    (গ) ব্লাড ক্যান্সার  
@@ -659,7 +2619,7 @@
    answer: ঘ — চর্ম ক্যান্সার  
    explanation: অতিবেগুনি রশ্মি ত্বকের কোষের DNA নষ্ট করে, যা থেকে ত্বকের ক্যান্সার হয়।
 
-68. **কোন পাখিকে 'অন্যপুষ্ট' বলা হয়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+71. **কোন পাখিকে 'অন্যপুষ্ট' বলা হয়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) কাক  
    (খ) কোকিল  
    (গ) কবুতর  
@@ -668,7 +2628,7 @@
    answer: খ — কোকিল  
    explanation: কোকিল নিজে বাসা বাঁধে না, কাকের বাসায় ডিম পাড়ে ও কাক তার ছানা পালন করে, তাই একে অন্যপুষ্ট বলে।
 
-69. **কোলাজেন কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+72. **কোলাজেন কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) একটি কার্বোহাইড্রেট  
    (খ) একটি প্রোটিন  
    (গ) একটি লিপিড  
@@ -677,7 +2637,7 @@
    answer: খ — একটি প্রোটিন  
    explanation: কোলাজেন হলো তন্তুময় গঠনগত প্রোটিন, যা ত্বক, হাড় ও যোজক কলার প্রধান উপাদান।
 
-70. **তেজস্ক্রিয়তার একক কি?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+73. **তেজস্ক্রিয়তার একক কি?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
    (ক) রন্টজেন  
    (খ) কুরি  
    (গ) হেনরি  
@@ -687,17 +2647,17 @@
    answer: খ — কুরি  
    explanation: তেজস্ক্রিয়তার পুরোনো একক কুরি, আর SI একক বেকেরেল।
 
-71. **নিউক্লিয়ার রিয়েক্টর ব্যবহৃত কন্ট্রোল রড কি দিয়ে তৈরি? ক্যাডমিয়াম** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
+74. **নিউক্লিয়ার রিয়েক্টর ব্যবহৃত কন্ট্রোল রড কি দিয়ে তৈরি? ক্যাডমিয়াম** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
 
    answer: ক্যাডমিয়াম  
    explanation: ক্যাডমিয়াম নিউট্রন শোষণ করে, তাই কন্ট্রোল রড ঢুকিয়ে-বের করে চেইন বিক্রিয়ার হার নিয়ন্ত্রণ করা হয়।
 
-72. **পূর্ণ অভ্যন্তরীণ প্রতিফলন ঘটে যখন আলো-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*
+75. **পূর্ণ অভ্যন্তরীণ প্রতিফলন ঘটে যখন আলো-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*
 
    answer: ঘন মাধ্যম থেকে লঘু মাধ্যমে যায় এবং আপতন কোণ ক্রান্তি কোণের চেয়ে বড় হয়  
    explanation: এই দুই শর্ত একসঙ্গে পূরণ হলে আলো আর প্রতিসৃত হয় না, পুরোটাই একই মাধ্যমে ফিরে আসে — যার উপর অপটিক্যাল ফাইবার কাজ করে।
 
-73. **তেজস্ক্রিয়তার একক কি?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+76. **তেজস্ক্রিয়তার একক কি?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    (ক) রনজেন  
    (খ) কুরি  
    (গ) হেনরি  
@@ -706,7 +2666,7 @@
    answer: খ — কুরি  
    explanation: কুরি তেজস্ক্রিয়তার প্রচলিত একক; SI একক বেকেরেল।
 
-74. **Oncology কিসের সাথে জড়িত?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
+77. **Oncology কিসের সাথে জড়িত?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
    (ক) চোখের গবেষণায়  
    (খ) ক্যান্সার গবেষণায়  
    (গ) হাড়ের সাথে জড়িত  
@@ -715,7 +2675,7 @@
    answer: খ — ক্যান্সার গবেষণায়  
    explanation: অনকোলজি হলো ক্যান্সারের কারণ, নির্ণয় ও চিকিৎসাবিষয়ক শাখা।
 
-75. **What is the noun of the extent Rover sent by NASA to the man?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+78. **What is the noun of the extent Rover sent by NASA to the man?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. Superior  
    b. Opporunity  
    c. Perseverance  
@@ -724,16 +2684,7 @@
    answer: c — Perseverance  
    explanation: NASA's Perseverance rover landed in Jezero Crater on Mars in February 2021.
 
-76. **When a beam of light travels through media of two different densities, if the angle of incidence is greater than the critical angle, ____ occurs.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)]*  
-   (a) Refraction  
-   (b) Reflection  
-   (c) Incidence  
-   (d) Criticism
-
-   answer: b — Reflection  
-   explanation: Beyond the critical angle the light cannot refract out, so it is entirely reflected back — total internal reflection.
-
-77. **বায়ুমণ্ডলের যে স্তরে বেতার তরঙ্গ প্রতিফলিত হয়-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+79. **বায়ুমণ্ডলের যে স্তরে বেতার তরঙ্গ প্রতিফলিত হয়-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) স্ট্র্যাটোস্ফিয়ার  
    (b) ট্রপোস্ফিয়ার  
    (c) আয়নোস্ফিয়ার  
@@ -742,7 +2693,16 @@
    answer: c — আয়নোস্ফিয়ার  
    explanation: আয়নোস্ফিয়ারের আয়নিত স্তর বেতার তরঙ্গ প্রতিফলিত করে বলে দূরে সংকেত পাঠানো যায়।
 
-78. **What is the brightest planet seen from Earth?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
+80. **When a beam of light travels through media of two different densities, if the angle of incidence is greater than the critical angle, ____ occurs.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 930]*  
+   (a) Refraction  
+   (b) Reflection  
+   (c) Incidence  
+   (d) Criticism
+
+   answer: b — Reflection  
+   explanation: Beyond the critical angle the light cannot refract out, so it is entirely reflected back — total internal reflection.
+
+81. **What is the brightest planet seen from Earth?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
    a) Venus  
    b) Mars  
    c) Mercury  
@@ -751,7 +2711,7 @@
    answer: a — Venus  
    explanation: Venus is closest to Earth and its thick cloud cover reflects sunlight strongly, making it the brightest planet in our sky.
 
-79. **3\text{N} ও 4\text{N} মানের দুটি বল লম্বভাবে ক্রিয়া করলে লব্ধির মান কত?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+82. **3\text{N} ও 4\text{N} মানের দুটি বল লম্বভাবে ক্রিয়া করলে লব্ধির মান কত?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. 2\text{N}  
    B. 3\text{N}  
    C. 5\text{N}  
@@ -760,7 +2720,7 @@
    answer: C — 5N  
    explanation: লম্বভাবে ক্রিয়াশীল বলের লব্ধি √(3² + 4²) = 5 N।
 
-80. **একটি তেজস্ক্রিয় মৌলের অর্ধায়ু ২০০ বছর। মৌলটির ৭৫% ক্ষয় হতে কত বছর লাগবে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+83. **একটি তেজস্ক্রিয় মৌলের অর্ধায়ু ২০০ বছর। মৌলটির ৭৫% ক্ষয় হতে কত বছর লাগবে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. 150  
    B. 300  
    C. 400  
@@ -769,7 +2729,7 @@
    answer: C — 400  
    explanation: ৭৫% ক্ষয় মানে ২৫% অবশিষ্ট, যা দুটি অর্ধায়ু — ২ × ২০০ = ৪০০ বছর।
 
-81. **If an atom loses an e- it will be turned into?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+84. **If an atom loses an e- it will be turned into?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Neutral  
    b) Anion  
    c) Proton  
@@ -778,7 +2738,7 @@
    answer: d — Cation  
    explanation: Losing a negatively charged electron leaves the atom with a net positive charge, which is a cation.
 
-82. **'Dry Ice' is produced from;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+85. **'Dry Ice' is produced from;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. Oxygen  
    খ. Sulphur di oxide  
    গ. Nitrogen  
@@ -787,7 +2747,7 @@
    answer: ঘ — Carbon di oxide  
    explanation: Dry ice is solid carbon dioxide, which sublimes straight from solid to gas without melting.
 
-83. **DNA is found in;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+86. **DNA is found in;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Chromosome  
    খ. Lissomes  
    গ. Ribosome  
@@ -796,7 +2756,7 @@
    answer: ক — Chromosome  
    explanation: DNA is packaged with histone proteins into chromosomes inside the nucleus.
 
-84. **কোনটি এন্টিবায়োটিক?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+87. **কোনটি এন্টিবায়োটিক?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. ইনসুলিন  
    খ. পেপসিন  
    গ. ইথিলিন  
@@ -805,7 +2765,45 @@
    answer: ঘ — পেনিসিলিন  
    explanation: পেনিসিলিন ছত্রাক থেকে পাওয়া প্রথম অ্যান্টিবায়োটিক; ইনসুলিন হরমোন ও পেপসিন এনজাইম।
 
-85. **What is the power required by a pump to draw 10 liters of water to a height of 10 meters, every second?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+88. **Which word does NOT match with the other words?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+   (a) Pharynx  
+   (b) Bronchiole  
+   (c) Auricle  
+   (d) Alveoli
+
+   answer: c — Auricle  
+   explanation: Pharynx, bronchiole and alveoli are all parts of the **respiratory system** (the air path to the lungs and the tiny air sacs where gas exchange happens).
+
+   **Auricle** is a chamber of the **heart** (atrium) - or the outer ear - so it does not belong to the group.
+
+89. **How many feet are equal to 1 nautical mile?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) 5220  
+   (b) 7080  
+   (c) 6250  
+   (d) 6076
+
+   answer: d — 6076  
+   explanation: 1 nautical mile = 1852 metres. Since 1 foot = 0.3048 m, 1852 ÷ 0.3048 ≈ **6076 feet** (about 1.15 ordinary miles; an ordinary mile is 5280 feet).
+
+90. **Contact lenses are made from-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) Teflon  
+   (b) Polyvinyl chloride  
+   (c) Perspex  
+   (d) None of them
+
+   answer: c — Perspex  
+   explanation: Hard contact lenses were traditionally made of **Perspex** (polymethyl methacrylate, PMMA), a clear, light and strong plastic. Teflon is used for non-stick coatings and PVC for pipes and cable insulation.
+
+91. **Which virus causes swine flu?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) H1N5  
+   (b) H5N1  
+   (c) H5N5  
+   (d) H1N1
+
+   answer: d — H1N1  
+   explanation: Swine flu is caused by the **H1N1** influenza A virus (it caused the 2009 pandemic). H5N1 is the bird flu (avian influenza) virus.
+
+92. **What is the power required by a pump to draw 10 liters of water to a height of 10 meters, every second?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. 980J  
    B. 100 kw  
    C. 900 w  
@@ -814,7 +2812,7 @@
    answer: A — 980J  
    explanation: P = mgh/t = 10 × 9.8 × 10 ÷ 1 = 980 watts (the option prints the number 980 with the wrong unit).
 
-86. **What kind of energy is stored in a stressed spring?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+93. **What kind of energy is stored in a stressed spring?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. Potential energy  
    B. Kinetic energy  
    C. Chemical Energy  
@@ -823,7 +2821,7 @@
    answer: A — Potential energy  
    explanation: A stretched or compressed spring stores elastic potential energy from the work done on it.
 
-87. **Which time of the following properties of a body cannot be changed with an applied force?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
+94. **Which time of the following properties of a body cannot be changed with an applied force?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
    A. length  
    B. mass  
    C. shape  
@@ -832,7 +2830,7 @@
    answer: B — mass  
    explanation: Force can change a body's length, shape, volume, speed or direction, but its mass stays the same.
 
-88. **How much force should be exerted on a steel wire of cross-sectional area 0.1\text{cm}^2 in order to double its length? (Y = 2 \times 10^{11}\text{ N/m}^2)** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
+95. **How much force should be exerted on a steel wire of cross-sectional area 0.1\text{cm}^2 in order to double its length? (Y = 2 \times 10^{11}\text{ N/m}^2)** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
    A. 2 \times 10^6\text{ N}  
    B. 2 \times 10^7\text{ N}  
    C. 2 \times 10^8\text{ N}  
@@ -841,7 +2839,7 @@
    answer: A — 2 × 10⁶ N  
    explanation: Doubling the length means strain = 1, so F = Y × A × strain = 2×10¹¹ × 1×10⁻⁵ × 1 = 2×10⁶ N.
 
-89. **What is the angular momentum of the election in the lowest orbit of hydrogen atom?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
+96. **What is the angular momentum of the election in the lowest orbit of hydrogen atom?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
    A. h  
    B. h/2  
    C. \text{h}/2\pi  
@@ -1991,1680 +3989,9 @@ int main() \{
    answer: c — He asked them whether they would listen to such a man  
    explanation: "Will" backshifts to "would" and the question becomes a "whether" clause in statement order.
 
-## Bangladesh Affairs (191)
+## International Affairs (163)
 
-### Bangladesh Affairs (189)
-
-1. **বাংলাদেশ ও ভারতের মধ্যে সম্পাদিত গঙ্গার পানি বণ্টন চুক্তি কখন শেষ হবে?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ২০২৬  
-   খ) ২০২৮  
-   গ) ২০৩০  
-   ঘ) ২০৪০
-
-   answer: ক — ২০২৬  
-   explanation: ৩০ বছর মেয়াদি গঙ্গার পানি বণ্টন চুক্তি ১২ ডিসেম্বর ১৯৯৬ সালে স্বাক্ষরিত হয়; মেয়াদ ২০২৬ সালে শেষ হওয়ার কথা।
-
-2. **বাংলা একাডেমি কত সালে প্রতিষ্ঠিত হয়?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ১৯৫৫  
-   খ) ১৯৫৬  
-   গ) ১৯৫৭  
-   ঘ) ১৯৫৮
-
-   answer: ক — ১৯৫৫  
-   explanation: ৩ ডিসেম্বর ১৯৫৫ সালে ঢাকার বর্ধমান হাউসে বাংলা একাডেমি প্রতিষ্ঠিত হয়।
-
-3. **অতুলপ্রসাদ সেন কী জন্য বিখ্যাত ছিলেন?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) কবিতা  
-   খ) প্রবন্ধ  
-   গ) গান  
-   ঘ) নাটক
-
-   answer: গ — গান  
-   explanation: অতুলপ্রসাদ সেন ছিলেন গীতিকার ও সুরকার। তাঁর উল্লেখযোগ্য গান “মোদের গরব, মোদের আশা”।
-
-4. **“আমার সন্তান যেন থাকে দুধে ভাতে”—এটি কার রচনা?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ভারতচন্দ্র রায় গুণাকর  
-   খ) ঈশ্বরচন্দ্র বিদ্যাসাগর  
-   গ) হরিপদ দাস  
-   ঘ) কালিদাস
-
-   answer: ক — ভারতচন্দ্র রায় গুণাকর  
-   explanation: ভারতচন্দ্র রায় গুণাকরের “অন্নদামঙ্গল” কাব্যে ঈশ্বরী পাটনীর উক্তি হিসেবে পঙ্‌ক্তিটি পাওয়া যায়।
-
-5. **মুক্তিযুদ্ধের সর্বোচ্চ সম্মাননা কোনটি?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) বীর উত্তম  
-   খ) বীরশ্রেষ্ঠ  
-   গ) বীরপ্রতীক  
-   ঘ) বীরবিক্রম
-
-   answer: খ — বীরশ্রেষ্ঠ  
-   explanation: বাংলাদেশের বীরত্বসূচক খেতাবের মধ্যে সর্বোচ্চ হলো বীরশ্রেষ্ঠ। মোট ৭ জন বীরশ্রেষ্ঠ খেতাবপ্রাপ্ত।
-
-6. **বাংলা ভাষাকে কোন দেশ তাদের অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছে?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) মালি  
-   খ) লাইবেরিয়া  
-   গ) আইভরিকোস্ট  
-   ঘ) সিয়েরালিওন
-
-   answer: ঘ — সিয়েরালিওন  
-   explanation: প্রশ্নপত্রের ব্যাখ্যা অনুযায়ী, ২০০২ সালে সিয়েরালিওন বাংলাদেশি শান্তিরক্ষীদের অবদানের স্বীকৃতিস্বরূপ বাংলাকে সম্মানসূচক দাপ্তরিক ভাষার মর্যাদা দেয়।
-
-7. **বাংলাদেশের রণসংগীতের রচয়িতা কে?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) জসীম উদ্দীন  
-   খ) রবীন্দ্রনাথ ঠাকুর  
-   গ) কাজী নজরুল ইসলাম  
-   ঘ) আহসান হাবীব
-
-   answer: গ — কাজী নজরুল ইসলাম  
-   explanation: বাংলাদেশের রণসংগীত “চল্ চল্ চল্” কাজী নজরুল ইসলামের রচনা।
-
-8. **পদ্মা ব্যারেজ নির্মাণ করার পরিকল্পনা কোন জেলায়?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) কুষ্টিয়া  
-   খ) রাজবাড়ী  
-   গ) ফরিদপুর  
-   ঘ) পাবনা
-
-   answer: খ — রাজবাড়ী  
-   explanation: প্রশ্নপত্রের ব্যাখ্যা অনুযায়ী, প্রস্তাবিত গঙ্গা/পদ্মা ব্যারেজ রাজবাড়ী জেলার পাংশায় নির্মাণের পরিকল্পনা রয়েছে।
-
-9. **ঐতিহাসিক কাগমারী সম্মেলনে নেতৃত্ব দেন কে?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) শেরে বাংলা এ কে ফজলুল হক  
-   খ) শহীদ সোহরাওয়ার্দী  
-   গ) শেখ মুজিবুর রহমান  
-   ঘ) মাওলানা ভাসানী
-
-   answer: ঘ — মাওলানা ভাসানী  
-   explanation: ১৯৫৭ সালে টাঙ্গাইলের কাগমারীতে মাওলানা আবদুল হামিদ খান ভাসানী সম্মেলন আহ্বান করেন।
-
-10. **ঐতিহাসিক লাহোর প্রস্তাব গৃহীত হয় কোন সালে?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ১৯৪৭  
-   খ) ১৯৫২  
-   গ) ১৯৪০  
-   ঘ) ১৯৩৬
-
-   answer: গ — ১৯৪০  
-   explanation: ২৩ মার্চ ১৯৪০ সালে শেরে বাংলা এ কে ফজলুল হক লাহোরে ঐতিহাসিক প্রস্তাব উত্থাপন করেন।
-
-11. **Where is the Ethnic Cultural Academy at Birisiri situated?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) Rangamati  
-   B) Netrokona (Durgapur/Birisiri)  
-   C) Mymensingh  
-   D) Khulna
-
-   answer: B — Netrokona (Durgapur/Birisiri)  
-   explanation: Birisiri is in Durgapur Upazila of Netrokona District, Bangladesh.
-
-12. **From which two countries does Bangladesh import most of its soybean oil?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) Malaysia and Indonesia  
-   B) India and China  
-   C) Argentina and Brazil  
-   D) Germany and Vietnam
-
-   answer: C — Argentina and Brazil  
-   explanation: Trade shares vary by year and by whether the question means crude soybean oil or soybeans. The copied options/text are corrupted; check the relevant year's Bangladesh import statistics before treating this as a fixed fact.
-
-13. **Which scientist led the work on sequencing the jute genome?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) Dr Abul Husain  
-   B) Professor Maqsudul Alam  
-   C) Dr Jamal Nazrul Islam  
-   D) Siddiqullah
-
-   answer: B — Professor Maqsudul Alam  
-   explanation: Bangladeshi scientist Professor Maqsudul Alam led the research team that decoded the jute genome.
-
-14. **Which of the following is a plainland Indigenous community in Bangladesh?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) Chakma  
-   B) Tripura  
-   C) Santal  
-   D) Marma
-
-   answer: C — Santal  
-   explanation: Santals are among the Indigenous communities living in the plains of Bangladesh; Chakma and Tripura are commonly associated with the Chittagong Hill Tracts.
-
-15. **The Teesta River water-sharing dispute between India and Bangladesh primarily concerns what?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) Navigation rights for cargo ships  
-   B) Equitable allocation of dry-season water  
-   C) Flood-control embankment maintenance  
-   D) Hydropower generation projects
-
-   answer: B — Equitable allocation of dry-season water  
-   explanation: The central issue is equitable sharing of Teesta water, especially during the dry season. The original options are corrupted.
-
-16. **What principle did the Fifteenth Amendment (2011) to the Constitution of Bangladesh restore?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) Caretaker government system  
-   B) Secularism as a state principle  
-   C) Military rule in politics  
-   D) Parliamentary system
-
-   answer: B — Secularism as a state principle  
-   explanation: The Fifteenth Amendment restored secularism among the fundamental principles of state policy.
-
-17. **স্বাধীনতার পরে বাংলাদেশের প্রথম পার্লামেন্ট নির্বাচন কোন সালে অনুষ্ঠিত হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) ১৯৭১  
-    খ) ১৯৭২  
-    গ) ১৯৭৩  
-    ঘ) ১৯৭৪
-
-    answer: গ — ১৯৭৩  
-    explanation: স্বাধীনতার পর বাংলাদেশের প্রথম জাতীয় সংসদ (পার্লামেন্ট) নির্বাচন অনুষ্ঠিত হয় ১৯৭৩ সালের ৭ মার্চ।
-
-18. **বাংলাদেশের দ্বিতীয় বৃহত্তম সমুদ্রবন্দর কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) পায়রা বন্দর  
-    খ) মোংলা বন্দর  
-    গ) চট্টগ্রাম বন্দর  
-    ঘ) মাতারবাড়ী বন্দর
-
-    answer: খ — মোংলা বন্দর  
-    explanation: বাংলাদেশের বৃহত্তম সমুদ্রবন্দর চট্টগ্রাম এবং দ্বিতীয় বৃহত্তম সমুদ্রবন্দর হলো মোংলা বন্দর (বাগেরহাট)।
-
-19. **বাংলাদেশে কোন নদীটি সবচেয়ে বেশি জেলা দিয়ে প্রবাহিত হয়েছে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) পদ্মা  
-    খ) যমুনা  
-    গ) মেঘনা  
-    ঘ) মহানন্দা
-
-    answer: ক — পদ্মা  
-    explanation: বাংলাদেশের নদীগুলোর মধ্যে `পদ্মা` নদী সবচেয়ে বেশি সংখ্যক (প্রায় ১২টি) জেলার ওপর দিয়ে প্রবাহিত হয়েছে।
-
-20. **ইরিটম কী?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. একটি বাদ্যযন্ত্র  
-   খ. একটি প্রাচীন মুদ্রা  
-   গ. একটি নৃত্যশৈলী  
-   ঘ. একটি লোকজ উৎসব
-
-   answer: ক — একটি বাদ্যযন্ত্র  
-   explanation: বিকল্পগুলোর প্রেক্ষাপটে এটি ঐতিহ্যবাহী বাদ্যযন্ত্র নির্দেশ করে; তবে কৃষিবিজ্ঞানের দৃষ্টিতে বাংলাদেশ পরমাণু কৃষি গবেষণা ইনস্টিটিউট (বিনা) কর্তৃক তেজস্ক্রিয় মিউটেশন পদ্ধতিতে উদ্ভাবিত জনপ্রিয় উচ্চফলনশীল বোরো ধানের জাতকে 'ইরাটম-২৪' (বা ইরিটম) বলা হয়।
-
-21. **বাংলাদেশের মোট উপজেলা কতটি?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
-   a) 492  
-   b) 595  
-   c) 495  
-   d) 498
-
-   answer: c — 495  
-   explanation: বাংলাদেশে বর্তমানে ৪৯৫টি উপজেলা রয়েছে।
-
-22. **বাংলাদেশের সবচেয়ে বড় জেলা কোনটি (আয়তনের দিক থেকে)?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
-   a) চট্টগ্রাম  
-   b) কক্সবাজার  
-   c) খুলনা  
-   d) রাঙ্গামাটি
-
-   answer: d — রাঙ্গামাটি  
-   explanation: আয়তনে রাঙামাটি বাংলাদেশের বৃহত্তম জেলা (প্রায় ৬,১১৬ বর্গকিমি)।
-
-23. **বাংলাদেশের মোট সাক্ষরতার হার (শিক্ষিতের হার) কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
-   a) ৬০%  
-   b) ৭০%  
-   c) ৭৫%  
-   d) ৮০%
-
-   answer: c — ৭৫%  
-   explanation: ২০২২ সালের আদমশুমারি অনুযায়ী সাক্ষরতার হার প্রায় ৭৪.৭%, অর্থাৎ প্রায় ৭৫%।
-
-24. **বীরশ্রেষ্ঠ মতিউর রহমান কোথায় জন্মগ্রহণ করেন?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
-   a) ঢাকা  
-   b) গাজীপুরে  
-   c) ব্রাহ্মণবাড়িয়া  
-   d) কিশোরগঞ্জ
-
-   answer: a — ঢাকা  
-   explanation: বীরশ্রেষ্ঠ মতিউর রহমান ১৯৪১ সালে ঢাকায় জন্মগ্রহণ করেন; তাঁর পৈতৃক নিবাস নরসিংদী।
-
-25. **The highest peak in Bangladesh is-** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
-   (a) Saka Haphong  
-   (b) Bijoy Tajingdong  
-   (c) Dumlong  
-   (d) Keokradong
-
-   answer: a — Saka Haphong  
-   explanation: Saka Haphong in Bandarban, at about 1,064 m, is the highest measured peak in Bangladesh.
-
-26. **When will Bangladesh exit from the LDC category?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)]*  
-   (a) 2024  
-   (b) 2025  
-   (c) 2026  
-   (d) 2027
-
-   answer: c — 2026  
-   explanation: The UN General Assembly set November 2026 as Bangladesh's graduation date from the LDC category.
-
-27. **The documentary film, based on the liberation war, 'Rupali Shoikot' was directed by** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)]*  
-   (a) Alamgir Kabir  
-   (b) Tanvir Mokammel  
-   (c) Tanvir Kabir  
-   (d) Tarek Masood
-
-   answer: a — Alamgir Kabir  
-   explanation: "Rupali Shoikote" is a liberation-war film directed by Alamgir Kabir.
-
-28. **In 1997, UNESCO declared the 'Sundarbans' as the-** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)]*  
-   (a) 798th World Heritage Site  
-   (b) 997th World Heritage Site  
-   (c) 879th World Heritage Site  
-   (d) 789th World Heritage Site
-
-   answer: a — 798th World Heritage Site  
-   explanation: UNESCO inscribed the Sundarbans as the 798th World Heritage Site in 1997.
-
-29. **Which one of the following is not a part of the local government in Bangladesh?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
-   a) Union Parishad  
-   b) Upazila Parishad  
-   c) Zila Parishad  
-   d) National Parliament
-
-   answer: d — National Parliament  
-   explanation: Union, Upazila and Zila Parishads are tiers of local government; the National Parliament is the central legislature.
-
-30. **What is the highest temperature ever recorded in Bangladesh?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
-   a) 42.3°C  
-   b) 43.2°C  
-   c) 44.5°C  
-   d) 45.1°C
-
-   answer: d — 45.1°C  
-   explanation: The highest temperature on record in Bangladesh, 45.1°C, was measured at Rajshahi in May 1972.
-
-31. **Who received the Ekushey Padak 2024 in Social Service in Bangladesh?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
-   a) Md Ziaul Haque and Rafique Ahmed  
-   b) Jalal Uddin Khan and Kalyani Ghosh  
-   c) Muhammad Samad and Lutfor Rahman Riton  
-   d) Shibli Mohammad and Dolly Johur
-
-   answer: a — Md Ziaul Haque and Rafique Ahmed  
-   explanation: They received the Ekushey Padak 2024 in the social service category.
-
-32. **What is Bangladesh's ranking as a remittance recipient globally?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
-   a) 5^{th}  
-   b) 7^{th}  
-   c) 8^{th}  
-   d) 10^{th}
-
-   answer: b — 7th  
-   explanation: World Bank figures place Bangladesh seventh among the world's largest remittance-receiving countries.
-
-33. **বাংলাদেশের ২৯তম গ্যাসক্ষেত্র কোথায় অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
-   ক. ভোলা, সদর  
-   খ. ছাতক, সুনামগঞ্জ  
-   গ. রশীদপুর, হবিগঞ্জ  
-   ঘ. জকিগঞ্জ, সিলেট
-
-   answer: ঘ — জকিগঞ্জ, সিলেট  
-   explanation: ২০২১ সালে সিলেটের জকিগঞ্জে বাংলাদেশের ২৯তম গ্যাসক্ষেত্র আবিষ্কৃত হয়।
-
-34. **বীরশ্রেষ্ঠ হামিদুর রহমানের পদবী কি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
-   ক. ল্যান্স নায়েক  
-   খ. সিপাহী  
-   গ. ক্যাপ্টেন  
-   ঘ. হাবিলদার
-
-   answer: খ — সিপাহী  
-   explanation: বীরশ্রেষ্ঠ মোহাম্মদ হামিদুর রহমান ছিলেন সিপাহী পদমর্যাদার সৈনিক।
-
-35. **বাংলাদেশের জিডিপিতে কোন খাতের অবদান সবচেয়ে বেশি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
-   ক. কৃষি  
-   খ. শিল্প  
-   গ. বাণিজ্য  
-   ঘ. সেবা
-
-   answer: ঘ — সেবা  
-   explanation: বাংলাদেশের জিডিপিতে সেবা খাতের অবদান সবচেয়ে বেশি, প্রায় ৫১ শতাংশ।
-
-36. **বাংলাদেশে বিশেষ ক্ষমতা আইন কত সালে প্রণীত হয়েছিল?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
-   ক. ১৯৭৯  
-   খ. ১৯৭৪  
-   গ. ১৯৭৫  
-   ঘ. ১৯৭৭
-
-   answer: খ — ১৯৭৪  
-   explanation: বিশেষ ক্ষমতা আইন ১৯৭৪ সালে প্রণীত হয়।
-
-37. **বাংলাদেশের জাতীয় প্রতীকে কয়টি তারকা আছে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
-   ক. ২ টি  
-   খ. ৩ টি  
-   গ. ৪ টি  
-   ঘ. ৫ টি
-
-   answer: গ — ৪ টি  
-   explanation: জাতীয় প্রতীকে শাপলার দুই পাশে ধানের শীষ এবং উপরে পাটপাতার সঙ্গে চারটি তারকা রয়েছে।
-
-38. **ইক্ষু গবেষণা ইনস্টিটিউট কোথায় অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
-   ক. ঈশ্বরদী  
-   খ. দিনাজপুর  
-   গ. পাকশী  
-   ঘ. গোপালগঞ্জ
-
-   answer: ক — ঈশ্বরদী  
-   explanation: বাংলাদেশ ইক্ষু গবেষণা ইনস্টিটিউট পাবনার ঈশ্বরদীতে অবস্থিত।
-
-39. **বাংলাদেশের বৃহত্তম গ্রাম কোন জেলায় অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
-   ক. নোয়াখালী  
-   খ. কুষ্টিয়া  
-   গ. চাঁদপুর  
-   ঘ. হবিগঞ্জ
-
-   answer: ঘ — হবিগঞ্জ  
-   explanation: হবিগঞ্জের বানিয়াচং বাংলাদেশের তথা এশিয়ার অন্যতম বৃহত্তম গ্রাম।
-
-40. **শহীদ আসাদ দিবস কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
-   ক. ১৯ জানুয়ারি  
-   খ. ২০ জানুয়ারি  
-   গ. ২৫ জানুয়ারি  
-   ঘ. ৩০ জানুয়ারি
-
-   answer: খ — ২০ জানুয়ারি  
-   explanation: ১৯৬৯ সালের ২০ জানুয়ারি ছাত্রনেতা আসাদুজ্জামান শহীদ হন, দিনটি শহীদ আসাদ দিবস।
-
-41. **বাংলাদেশে কোন ধরনের জ্বালানি থেকে বেশি বিদ্যুৎ উৎপাদিত হয়?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
-   ক. কয়লা  
-   খ. গ্যাস  
-   গ. তেল  
-   ঘ. হাইড্রো
-
-   answer: খ — গ্যাস  
-   explanation: বাংলাদেশের বিদ্যুতের সবচেয়ে বড় অংশ প্রাকৃতিক গ্যাসভিত্তিক কেন্দ্র থেকে আসে।
-
-42. **ওআইসি'র কততম শীর্ষ সম্মেলনে বঙ্গবন্ধু শেখ মুজিবুর রহমান অংশগ্রহণ করেন?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
-   ক. ২য়  
-   খ. ৩য়  
-   গ. ৪র্থ  
-   ঘ. ৫ম
-
-   answer: ক — ২য়  
-   explanation: বঙ্গবন্ধু ১৯৭৪ সালে লাহোরে অনুষ্ঠিত ওআইসির ২য় শীর্ষ সম্মেলনে যোগ দেন।
-
-43. **বঙ্গভঙ্গের কারণে সৃষ্ট প্রদেশ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
-   ক. পূর্ববঙ্গ ও বিহার  
-   খ. পূর্ববঙ্গ ও আসাম  
-   গ. পূর্ববঙ্গ ও উড়িষ্যা  
-   ঘ. পূর্ববঙ্গ ও পশ্চিমবঙ্গ
-
-   answer: খ — পূর্ববঙ্গ ও আসাম  
-   explanation: ১৯০৫ সালের বঙ্গভঙ্গে ঢাকা রাজধানী করে 'পূর্ববঙ্গ ও আসাম' নামের নতুন প্রদেশ গঠিত হয়।
-
-44. **Which one of the following is true?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
-   (a) Bangladesh is a lower middle-income country.  
-   (b) Bangladesh is an upper middle-income country.  
-   (c) Bangladesh is a low-income country.  
-   (d) Bangladesh is a high-income country.
-
-   answer: a — Bangladesh is a lower middle-income country  
-   explanation: The World Bank has classified Bangladesh as a lower-middle-income economy since 2015.
-
-45. **Biggest district in Bangladesh ______.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
-   (a) Dhaka  
-   (b) Chittagong  
-   (c) Rangamati  
-   (d) Mymensingh
-
-   answer: c — Rangamati  
-   explanation: Rangamati is the largest district of Bangladesh by area.
-
-46. **Which located in largest Coal Mine of Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
-   (a) Barapukuria in the Dinajpur  
-   (b) Sylhet  
-   (c) Gazipur  
-   (d) Rajshai
-
-   answer: a — Barapukuria in the Dinajpur  
-   explanation: Barapukuria in Dinajpur is the country's largest and only operating coal mine.
-
-47. **Name of the first Prime Minister of Bangladesh ______.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
-   (a) Sheikh Mujibur Rahman  
-   (b) Abu Sayeed Chowdhury  
-   (c) Tajuddin Ahmad  
-   (d) Humayun Rashid Choudhury
-
-   answer: c — Tajuddin Ahmad  
-   explanation: Tajuddin Ahmad was the first Prime Minister, heading the Mujibnagar government in 1971.
-
-48. **Who is the famous artist in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
-   (a) Zainul Abedin  
-   (b) Kamrul  
-   (c) Shabuddin  
-   (d) Monirul Islam
-
-   answer: a — Zainul Abedin  
-   explanation: Zainul Abedin, famous for his 1943 famine sketches, is called the founding artist (Shilpacharya) of Bangladesh.
-
-49. **ECNEC under which ministry?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
-   (a) Ministry of Education  
-   (b) Health  
-   (c) Planning  
-   (d) Foreign
-
-   answer: c — Planning  
-   explanation: ECNEC, the Executive Committee of the National Economic Council, works under the Ministry of Planning.
-
-50. **Full meaning of GDP ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
-   (a) Gross Domestic Product  
-   (b) Gross Development Product  
-   (c) Goal Domestic Product  
-   (d) Great Domestic Product
-
-   answer: a — Gross Domestic Product  
-   explanation: GDP is the total market value of all goods and services produced within a country in a year.
-
-51. **Three connecting point name of padma bridge of Bangladesh.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
-   Louhajang Upazila of Munshiganj and Zazira Upazila of Shariatpur and a small part of Shibchar Upazila of Madaripur
-
-   answer: Louhajang (Munshiganj), Zajira (Shariatpur) and part of Shibchar (Madaripur)  
-   explanation: The Padma Bridge links Louhajang on the north bank with Zajira and Shibchar on the south bank.
-
-52. **How many sector liberation war in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
-   (a) 10  
-   (b) 11  
-   (c) 7  
-   (d) 9
-
-   answer: b — 11  
-   explanation: The 1971 Liberation War was fought under eleven sectors, each with its own commander.
-
-53. **তিন বিঘা করিডোর কোথায় অবস্থিত?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
-   **Ans:** লালমনিরহাট
-
-   answer: লালমনিরহাট  
-   explanation: তিন বিঘা করিডোর লালমনিরহাট জেলার পাটগ্রাম উপজেলায় অবস্থিত।
-
-54. **When was International Mother Language Day Declaration by UNESCO?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
-   (a) November, 1999  
-   (b) February, 2000  
-   (c) February, 1999  
-   (d) November, 2000
-
-   answer: a — November, 1999  
-   explanation: UNESCO adopted the resolution in November 1999, and 21 February was first observed as International Mother Language Day in 2000.
-
-55. **কুতুবদিয়া বাতিঘর নির্মাণ করা হয় কত সালে?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
-   (a) ১৮৫৫ সালে  
-   (b) ১৮৪০ সালে  
-   (c) ১৮৪৬ সালে  
-   (d) ১৮৪৮ সালে
-
-   answer: c — ১৮৪৬ সালে  
-   explanation: কুতুবদিয়া বাতিঘর ১৮৪৬ সালে নির্মিত হয়।
-
-56. **বাংলাদেশের একমাত্র পাহাড়ী দ্বীপ কোনটি?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
-   (a) সেন্ট মার্টিন  
-   (b) মহেশখালি  
-   (c) ছেড়াদ্বীপ  
-   (d) নিঝুম দ্বীপ
-
-   answer: b — মহেশখালি  
-   explanation: মহেশখালী বাংলাদেশের একমাত্র পাহাড়ি দ্বীপ, যেখানে আদিনাথ পাহাড় রয়েছে।
-
-57. **তামাবিল সীমান্তের সাথে ভারতের কোন শহরটি অবস্থিত?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
-   (a) করিমগঞ্জ  
-   (b) খোয়াই  
-   (c) পেট্রাপোল  
-   (d) ডাউকি
-
-   answer: d — ডাউকি  
-   explanation: সিলেটের তামাবিল স্থলবন্দরের ওপারে ভারতের মেঘালয় রাজ্যের ডাউকি অবস্থিত।
-
-58. **দক্ষিণ তালপট্টি কোন নদীর মোহনায় অবস্থিত?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
-   (a) নাফ  
-   (b) তেতুলিয়া  
-   (c) আড়িয়াল খাঁ  
-   (d) হাঁড়িয়াভাঙ্গা
-
-   answer: d — হাঁড়িয়াভাঙ্গা  
-   explanation: দক্ষিণ তালপট্টি দ্বীপ হাড়িয়াভাঙ্গা নদীর মোহনায় জেগে উঠেছিল।
-
-59. **বাংলা একাডেমি প্রতিষ্ঠা হয় কবে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
-   **Ans:** ১৯৫৫
-
-   answer: ১৯৫৫  
-   explanation: বাংলা একাডেমি ১৯৫৫ সালের ৩ ডিসেম্বর প্রতিষ্ঠিত হয়।
-
-60. **স্বাধীন বাংলাদেশের পতাকা প্রথম উত্তোলিত হয়েছিল ১৯৭১ সালের-** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
-   **Ans:** ২ মার্চ
-
-   answer: ২ মার্চ  
-   explanation: ১৯৭১ সালের ২ মার্চ ঢাকা বিশ্ববিদ্যালয়ের বটতলায় প্রথম স্বাধীন বাংলার পতাকা উত্তোলিত হয়।
-
-61. **চন্দ্রদ্বীপ অঞ্চলের পূর্বনাম কি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
-   **Ans:** বরিশাল
-
-   answer: বরিশাল  
-   explanation: প্রাচীনকালে বরিশাল অঞ্চল চন্দ্রদ্বীপ নামে পরিচিত ছিল।
-
-62. **সর্ব কনিষ্ঠ খেতাবপ্রাপ্ত মুক্তিযোদ্ধা হলেন–** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
-   (ক) শহীদুল ইসলাম লালু  
-   (খ) হামিদুর রহমান  
-   (গ) নূর মোহাম্মদ শেখ  
-   (ঘ) মোস্তফা কামাল  
-   **উত্তর: ক**
-
-   answer: ক — শহীদুল ইসলাম লালু  
-   explanation: মাত্র ১৩ বছর বয়সে বীর প্রতীক খেতাব পাওয়া শহীদুল ইসলাম লালুই সর্বকনিষ্ঠ খেতাবপ্রাপ্ত মুক্তিযোদ্ধা (ছাপা উত্তরে গ দেওয়া আছে)। 
-
-63. **পার্বত্য চট্টগ্রাম শান্তি চুক্তি কবে সম্পাদিত হয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
-   (ক) ১২ নভেম্বর ১৯৯৭  
-   (খ) ২ ডিসেম্বর ১৯৯৭  
-   (গ) ১৬ ডিসেম্বর ১৯৯৮  
-   (ঘ) ২৫ ডিসেম্বর ১৯৯৭  
-   **উত্তর: খ**
-
-   answer: খ — ২ ডিসেম্বর ১৯৯৭  
-   explanation: ১৯৯৭ সালের ২ ডিসেম্বর সরকার ও পার্বত্য চট্টগ্রাম জনসংহতি সমিতির মধ্যে শান্তিচুক্তি স্বাক্ষরিত হয়।
-
-64. **কোন আরব দেশ বাংলাদেশকে প্রথম স্বীকৃতি দেয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
-   (ক) সেনেগাল  
-   (খ) সৌদি আরব  
-   (গ) ইরাক  
-   (ঘ) মিসর  
-   **উত্তর: গ**
-
-   answer: গ — ইরাক  
-   explanation: ইরাক ১৯৭২ সালে প্রথম আরব রাষ্ট্র হিসেবে বাংলাদেশকে স্বীকৃতি দেয়।
-
-65. **বাংলাদেশের সংবিধানে কয়টি অনুচ্ছেদ আছে?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
-   (ক) ১৫০  
-   (খ) ১৪০  
-   (গ) ১৫৩  
-   (ঘ) ১৫১  
-   **উত্তর: গ**
-
-   answer: গ — ১৫৩  
-   explanation: বাংলাদেশের সংবিধানে ১১টি ভাগ, ১৫৩টি অনুচ্ছেদ ও ৭টি তফসিল রয়েছে।
-
-66. **মুক্তিযুদ্ধা তারামন বিবি যুদ্ধ করেছেন কোন সেক্টরে?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
-   (ক) ৯ নং  
-   (খ) ৪ নং  
-   (গ) ৮ নং  
-   (ঘ) ১১ নং  
-   **উত্তর: ঘ**
-
-   answer: ঘ — ১১ নং  
-   explanation: তারামন বিবি ১১ নম্বর সেক্টরে যুদ্ধ করে বীর প্রতীক খেতাব পান।
-
-67. **বাংলাদেশের জাতীয় সংসদের অধিবেশন কে আহ্বান করেন?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
-   (ক) স্পীকার  
-   (খ) প্রধানমন্ত্রী  
-   (গ) রাষ্ট্রপতি  
-   (ঘ) প্রধান বিচারপতি  
-   **উত্তর: গ**
-
-   answer: গ — রাষ্ট্রপতি  
-   explanation: সংবিধান অনুযায়ী রাষ্ট্রপতি সংসদের অধিবেশন আহ্বান, স্থগিত ও ভেঙে দেওয়ার ক্ষমতা রাখেন।
-
-68. **দহগ্রাম ছিটমহল কোন জেলায় অবস্থিত?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
-   (ক) নীলফামারী  
-   (খ) কুড়িগ্রাম  
-   (গ) লালমনিরহাট  
-   (ঘ) দিনাজপুর  
-   **উত্তর: গ**
-
-   answer: গ — লালমনিরহাট  
-   explanation: দহগ্রাম-আঙ্গরপোতা ছিটমহল লালমনিরহাটের পাটগ্রাম উপজেলায় অবস্থিত।
-
-69. **বাংলাদেশের প্রথম জাতীয় সংসদ নির্বাচন হয় কোন তারিখে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
-   (ক) ৭ মার্চ ১৯৭৩  
-   (খ) ৮ মার্চ ১৯৭৩  
-   (গ) ৬ এপ্রিল ১৯৭৩  
-   (ঘ) ১১ এপ্রিল ১৯৭৩
-
-   answer: ক — ৭ মার্চ ১৯৭৩  
-   explanation: স্বাধীন বাংলাদেশের প্রথম জাতীয় সংসদ নির্বাচন ১৯৭৩ সালের ৭ মার্চ অনুষ্ঠিত হয়।
-
-70. **খাদ্য নিরাপত্তার ক্ষেত্রে যে সকল বিষয় বিবেচনা করতে হয়-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
-   (ক) খাদ্যের মূল্য  
-   (খ) খাদ্যের ক্রয়ক্ষমতা  
-   (গ) খাদ্যের সহজলভ্যতা  
-   (ঘ) উপরের তিনটি বিষয়
-
-   answer: ঘ — উপরের তিনটি বিষয়  
-   explanation: খাদ্য নিরাপত্তা মানে পর্যাপ্ত খাদ্যের প্রাপ্যতা, তা কেনার সামর্থ্য এবং সহজলভ্যতা — তিনটিই একসঙ্গে দরকার।
-
-71. **ভারতের সাথে বাংলাদেশের সীমানা কত কিলোমিটার?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
-   (ক) ৩৭১৫ কি.মি  
-   (খ) ২০১৫ কি.মি  
-   (গ) ৪৫০০ কি.মি  
-   (ঘ) ৪১০০ কি.মি
-
-   answer: ক — ৩৭১৫ কি.মি  
-   explanation: প্রচলিত পাঠ্যবইয়ে ভারত-বাংলাদেশ সীমান্তের দৈর্ঘ্য ৩,৭১৫ কিমি বলা হয়; সাম্প্রতিক হিসাবে তা প্রায় ৪,১৫৬ কিমি। 
-
-72. **প্রতিদিন বাংলাদেশে গড়ে কি পরিমাণ খাদ্যশস্য Consume হয়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
-   (ক) ২ লক্ষ টন  
-   (খ) ৫০ লক্ষ টন  
-   (গ) ১ লক্ষ টন  
-   (ঘ) ৩ লক্ষ টন
-
-   answer: গ — ১ লক্ষ টন  
-   explanation: বছরে প্রায় সাড়ে তিন কোটি টন খাদ্যশস্য ব্যবহৃত হয়, যা দৈনিক প্রায় এক লক্ষ টন। 
-
-73. **কম্পট্রোলার এন্ড অডিটর জেনারেল পদটি-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
-   (ক) একটি সরকারি পদ  
-   (খ) স্বায়ত্তশাসিত পদ  
-   (গ) সাংবিধানিক পদ  
-   (ঘ) আধাসরকারি পদ
-
-   answer: গ — সাংবিধানিক পদ  
-   explanation: সংবিধানের ১২৭ অনুচ্ছেদে মহা হিসাব-নিরীক্ষক ও নিয়ন্ত্রকের পদটি সৃষ্টি করা হয়েছে।
-
-74. **বঙ্গবন্ধুর ঐতিহাসিক ৭ই মার্চ ভাষণে অ্যাসেম্বলিতে বসার জন্য তৎকালীন সরকারকে কয়টি শর্ত দিয়েছিলেন?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
-   (ক) ৬টি  
-   (খ) ৪টি  
-   (গ) ৩টি  
-   (ঘ) ৮টি
-
-   answer: খ — ৪টি  
-   explanation: ৭ মার্চের ভাষণে বঙ্গবন্ধু সামরিক আইন প্রত্যাহার, সেনাবাহিনীকে ব্যারাকে ফেরত, হত্যার তদন্ত ও নির্বাচিত প্রতিনিধিদের হাতে ক্ষমতা হস্তান্তর — এই চার শর্ত দেন।
-
-75. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান এ যাবৎ কতটি সংশোধনী হয়েছে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
-   (ক) ১৪টি  
-   (খ) ১৩টি  
-   (গ) ১৬টি  
-   (ঘ) ১৭টি
-
-   answer: ঘ — ১৭টি  
-   explanation: বাংলাদেশের সংবিধানে এ পর্যন্ত ১৭টি সংশোধনী আনা হয়েছে।
-
-76. **বঙ্গবন্ধু কোথায় ঐতিহাসিক ছয় দফা পেশ করেন?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
-   (ক) ঢাকা  
-   (খ) লাহোর  
-   (গ) চট্টগ্রাম  
-   (ঘ) রাজশাহী
-
-   answer: খ — লাহোর  
-   explanation: ১৯৬৬ সালের ফেব্রুয়ারিতে লাহোরে বিরোধী দলের সম্মেলনে বঙ্গবন্ধু ছয় দফা পেশ করেন।
-
-77. **Who was the commander in chief of the mukti bahini?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
-   (a) M.A. Rab  
-   (b) M.A.G Osmani  
-   (c) K.M Shafiullah  
-   (d) A.K Khander  
-   **Ans: b**
-
-   answer: b — M.A.G Osmani  
-   explanation: General M. A. G. Osmani was the Commander-in-Chief of the Mukti Bahini in 1971.
-
-78. **Total amount of budget of Bangladesh for FY 2022-2023 was-** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
-   (a) 6,78,064 Cr, TK  
-   (b) 5,23,190 Cr, TK  
-   (c) 6,80,473 Cr, TK  
-   (d) 7,80,064 Cr, TK  
-   **Ans: a**
-
-   answer: a — 6,78,064 Cr, TK  
-   explanation: The national budget for FY 2022-23 was set at Tk 6,78,064 crore.
-
-79. **What is the current rank of Bangladesh of SDG?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
-   (a) 109  
-   (b) 104  
-   (c) 136  
-   (d) 129  
-   **Ans: b**
-
-   answer: b — 104  
-   explanation: Bangladesh ranked 104th in the SDG Index in that year's report.
-
-80. **The span of the Padma bridge are-** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
-   (a) 40  
-   (b) 41  
-   (c) 42  
-   (d) 43  
-   **Ans: b**
-
-   answer: b — 41  
-   explanation: The Padma Bridge has 41 spans resting on 42 pillars, giving its 6.15 km length.
-
-81. **Install capacity of payra-** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
-   (a) 1320 MW  
-   (b) 1200 MW  
-   (c) 600 MW  
-   (d) 2400 MW  
-   **Ans: a**
-
-   answer: a — 1320 MW  
-   explanation: The Payra thermal power plant has two 660 MW units, a total installed capacity of 1320 MW.
-
-82. **When china did recognized Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
-   (a) 1974  
-   (b) 1972  
-   (c) 1973  
-   (d) 1975  
-   **Ans: d**
-
-   answer: d — 1975  
-   explanation: China recognised Bangladesh in 1975, after the change of government that August.
-
-83. **What is the length and width of the National Flag of Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
-   (a) 5:3  
-   (b) 5:2  
-   (c) 6:3  
-   (d) 10:3  
-   **Ans: a**
-
-   answer: a — 5:3  
-   explanation: The national flag's length-to-width ratio is 10:6, that is 5:3, with the red disc slightly left of centre.
-
-84. **The cabinet of Mujibnagar Government was sworn in-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)], [BCPCL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
-   (a) Meherpur  
-   (b) Dhaka  
-   (c) Chattagram  
-   (d) Kolkata  
-   **Ans: a**
-
-   answer: a — Meherpur  
-   explanation: The Mujibnagar government took oath on 17 April 1971 at Baidyanathtala in Meherpur.
-
-85. **During the liberation war of Bangladesh, Dhaka was under which sector?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
-   (a) 2  
-   (b) 4  
-   (c) 5  
-   (d) 7  
-   **Ans: a**
-
-   answer: a — 2  
-   explanation: Dhaka city fell under Sector 2 during the Liberation War, commanded by Major Khaled Mosharraf.
-
-86. **The first gas field of Bangladesh was discovered in-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
-   (a) 1956  
-   (b) 1957  
-   (c) 1986  
-   (d) 1955  
-   **Ans: d**
-
-   answer: d — 1955  
-   explanation: Bangladesh's first gas field, at Haripur in Sylhet, was discovered in 1955.
-
-87. **The only foreigner to be awarded the title “Bir Protic” is-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
-   (a) W.A.S Ouderland  
-   (b) Simon Dring  
-   (c) Sam manekshaw  
-   (d) Mark Tully  
-   **Ans: a**
-
-   answer: a — W.A.S Ouderland  
-   explanation: Dutch-Australian W. A. S. Ouderland is the only foreigner awarded the Bir Protik for his role in the Liberation War.
-
-88. **What is the length and width of the National Flag of Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
-   (a) 5:3  
-   (b) 5:2  
-   (c) 6:3  
-   (d) 10:3  
-   **Ans:**  
-   **(a) 5:3**
-
-   answer: a — 5:3  
-   explanation: The flag's length-to-width ratio is 10:6, that is 5:3.
-
-89. **When established Bangladesh Rapid Action Battalion (RAB)?** *[RPGCL Assistant Engineer 2022 compact it 36 (ET: MIST)]*  
-   **Ans:** 2004
-
-   answer: 2004  
-   explanation: The Rapid Action Battalion was formed in 2004 as an elite force of the Bangladesh Police.
-
-90. **যুক্তরাষ্ট্রের নিউইয়র্কে কনসার্ট ফর বাংলাদেশ কে এরেঞ্জ করেন?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
-   **Ans:** পন্ডিত রবি শংকর
-
-   answer: পন্ডিত রবি শংকর  
-   explanation: পণ্ডিত রবিশঙ্করের উদ্যোগে ও জর্জ হ্যারিসনের আয়োজনে ১৯৭১ সালের ১ আগস্ট নিউইয়র্কে কনসার্ট ফর বাংলাদেশ অনুষ্ঠিত হয়।
-
-91. **একুশে ফেব্রুয়ারিকে কখন আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে ঘোষণা করা হয়? **Ans: ১৯৯৯ সারে**** *[EGCB Assistant Engineer (ICT) 2022 compact it 71 (ET: BUET)]*
-
-   answer: ১৯৯৯ সালে  
-   explanation: ইউনেস্কো ১৯৯৯ সালের ১৭ নভেম্বর ২১ ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস ঘোষণা করে, পালন শুরু হয় ২০০০ সাল থেকে।
-
-92. **বাংলাদেশের ও মায়ানমার পৃথককারী নদী কোনটি? **Ans: নাফ**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
-
-   answer: নাফ নদী  
-   explanation: নাফ নদী টেকনাফের পাশ দিয়ে বয়ে গিয়ে বাংলাদেশ ও মিয়ানমারের সীমানা নির্ধারণ করেছে।
-
-93. **বীরশ্রেষ্ঠ মতিউর রহমানের দেহাবশেষ কখন পাকিস্তান থেকে বাংলাদেশ ফিরিয়ে আনা হয়? **Ans: ২০০৬ সালে**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
-
-   answer: ২০০৬ সালে  
-   explanation: ২০০৬ সালের ২৪ জুন বীরশ্রেষ্ঠ মতিউর রহমানের দেহাবশেষ পাকিস্তান থেকে এনে জুরাইন কবরস্থানে সমাহিত করা হয়।
-
-94. **বাংলাদেশকে কোন আরব দেশ প্রথম স্বীকৃতি দেয়? **Ans: ইরাক**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
-
-   answer: ইরাক  
-   explanation: ১৯৭২ সালের ৮ জুলাই ইরাক প্রথম আরব দেশ হিসেবে বাংলাদেশকে স্বীকৃতি দেয়।
-
-95. **২০২১ সালে GDP প্রবৃদ্ধির হার কত? **Ans: ৬.৯৪%**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
-
-   answer: ৬.৯৪%  
-   explanation: ২০২১ অর্থবছরে বাংলাদেশের জিডিপি প্রবৃদ্ধি ছিল ৬.৯৪ শতাংশ।
-
-96. **বাংলাদেশের সর্বোচ্চ বেসামরিক পুরস্কার কোনটি? **Ans: স্বাধীনতা পুরস্কার**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
-
-   answer: স্বাধীনতা পুরস্কার  
-   explanation: স্বাধীনতা পুরস্কার বাংলাদেশের সর্বোচ্চ রাষ্ট্রীয় বেসামরিক সম্মাননা; একুশে পদক এর পরের স্থানে।
-
-97. **বাংলাদেশের প্রথম ন্যানো স্যাটেলাইটের নাম কি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
-   উত্তর: ব্র্যাক অন্বেষা
-
-   answer: ব্র্যাক অন্বেষা  
-   explanation: ২০১৭ সালে উৎক্ষেপিত 'ব্র্যাক অন্বেষা' বাংলাদেশের প্রথম ন্যানো স্যাটেলাইট।
-
-98. **তারামন বিবি কোন সেক্টরে যুদ্ধ করেছে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
-   উত্তর: ১১ নং সেক্টর
-
-   answer: ১১ নং সেক্টর  
-   explanation: বীর প্রতীক তারামন বিবি ১১ নম্বর সেক্টরে মুক্তিযুদ্ধে অংশ নেন।
-
-99. **পাকিস্তান কবে শেখ মুজিবুর রহমানকে কারাগার থেকে মুক্তি দেয়?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
-   উত্তর: ৮জানুয়ারি, ১৯৭২
-
-   answer: ৮ জানুয়ারি, ১৯৭২  
-   explanation: ৮ জানুয়ারি ১৯৭২ পাকিস্তান বঙ্গবন্ধুকে মুক্তি দেয় এবং তিনি লন্ডন হয়ে ১০ জানুয়ারি দেশে ফেরেন।
-
-100. **বঙ্গবন্ধু স্যাটেলাইট-১ কত তারিখে উৎক্ষেপন করা হয়?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
-   উত্তর: ১২ই মে, ২০১৮
-
-   answer: ১২ মে, ২০১৮  
-   explanation: যুক্তরাষ্ট্রের কেপ ক্যানাভেরাল থেকে স্পেসএক্সের ফ্যালকন-৯ রকেটে বঙ্গবন্ধু স্যাটেলাইট-১ উৎক্ষেপণ করা হয়।
-
-101. **বঙ্গবন্ধু স্যাটেলাইট এর ট্রান্সপন্ডার সংখ্যা কতটি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
-   উত্তর: ৪০ টি
-
-   answer: ৪০টি  
-   explanation: বঙ্গবন্ধু-১ স্যাটেলাইটে ২৬টি কেইউ-ব্যান্ড ও ১৪টি সি-ব্যান্ড, মোট ৪০টি ট্রান্সপন্ডার আছে।
-
-102. **MNP সার্ভিস BTRC কবে প্রণয়ন করে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
-   উত্তর: ২০১৭
-
-   answer: ২০১৭  
-   explanation: বিটিআরসি ২০১৭ সালে মোবাইল নম্বর পোর্টেবিলিটি (MNP) সেবার নীতিমালা প্রণয়ন করে।
-
-103. **বাংলাদেশ কবে SAE-ME-WE এর সদস্য হয়?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
-   উত্তর: ২১ মে, ২০০৬
-
-   answer: ২১ মে, ২০০৬  
-   explanation: এদিন বাংলাদেশ SEA-ME-WE-4 সাবমেরিন কেবলের সঙ্গে যুক্ত হয়।
-
-104. **বাংলাদেশে প্রধান নির্বাচন কমিশনার নিয়োগ দেন কে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
-   a) প্রধানমন্ত্রী  
-   b) সার্চ কমিটি  
-   c) রাষ্ট্রপতি  
-   d) প্রধান বিচারপতি
-
-   answer: c — রাষ্ট্রপতি  
-   explanation: সার্চ কমিটির সুপারিশের ভিত্তিতে রাষ্ট্রপতি প্রধান নির্বাচন কমিশনার নিয়োগ দেন।
-
-105. **বঙ্গবন্ধু শেখ মুজিবুর রহমানকে কবে জাতির জনক ঘোষণা করা হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
-   a) ০৩ ই জানুয়ারি ১৯৭২  
-   b) ১৬ই ডিসেম্বর ১৯৭১  
-   c) ২৬ শে মার্চ ১৯৭২  
-   d) ০৩ই মার্চ ১৯৭১
-
-   answer: d — ০৩ই মার্চ ১৯৭১  
-   explanation: ১৯৭১ সালের ৩ মার্চ পল্টন ময়দানে স্বাধীন বাংলা ছাত্রসংগ্রাম পরিষদ বঙ্গবন্ধুকে জাতির জনক ঘোষণা করে।
-
-106. **কোনটি মায়ানমার-বাংলাদেশের অভিন্ন নদী নয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
-   a) সাঙ্গু  
-   b) মাতামুহুরী  
-   c) নাফ  
-   d) কর্ণফুলী
-
-   answer: d — কর্ণফুলী  
-   explanation: নাফ, সাঙ্গু ও মাতামুহুরী মিয়ানমার-বাংলাদেশ সংশ্লিষ্ট নদী; কর্ণফুলীর উৎস ভারতের মিজোরামে।
-
-107. **কত তারিখে বাংলাদেশের সংবিধান কার্যকর হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
-   a) ১৬ ডিসেম্বর ১৯৭১  
-   b) ১৬ ডিসেম্বর ১৯৭২  
-   c) ২৬ মার্চ ১৯৭২  
-   d) ২৬ মার্চ ১৯৭৩
-
-   answer: b — ১৬ ডিসেম্বর ১৯৭২  
-   explanation: ৪ নভেম্বর ১৯৭২ সংবিধান গৃহীত হয় এবং ১৬ ডিসেম্বর ১৯৭২ থেকে তা কার্যকর হয়।
-
-108. **বীরশ্রেষ্ঠ ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীর এর কবর কোন জেলায়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
-   (ক) নওগাঁ  
-   (খ) নাটোর  
-   (গ) জয়পুরহাট  
-   (ঘ) চাঁপাইনবাবগঞ্জ
-
-   answer: ঘ — চাঁপাইনবাবগঞ্জ  
-   explanation: বীরশ্রেষ্ঠ ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীরের কবর চাঁপাইনবাবগঞ্জের সোনামসজিদ প্রাঙ্গণে।
-
-109. **স্বাধীনতার সুবর্ণজয়ন্তীর লোগোর নকশা করেন কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
-   (ক) রামেন্দু মজুমদার  
-   (খ) প্রদীপ চক্রবর্তী  
-   (গ) সব্যসাচী হাজরা  
-   (ঘ) ক এবং খ উভয়টি
-
-   answer: গ — সব্যসাচী হাজরা  
-   explanation: স্বাধীনতার সুবর্ণজয়ন্তীর লোগোটির নকশা করেন শিল্পী সব্যসাচী হাজরা।
-
-110. **বাংলাদেশের সর্বাধিক বৈদেশিক মুদ্রা অর্জনকারী শিল্প কোনটি?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
-   (ক) তৈরী পোশাক  
-   (খ) পাট  
-   (গ) মাছ  
-   (ঘ) চা
-
-   answer: ক — তৈরী পোশাক  
-   explanation: তৈরি পোশাক খাত বাংলাদেশের মোট রপ্তানি আয়ের প্রায় ৮৪ শতাংশ জোগায়।
-
-111. **২০২০-২০২১ অর্থবছরে বাংলাদেশের মাথাপিছু আয় মার্কিন ডলারে কত?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
-   (ক) ২১২৭  
-   (খ) ২২০৭  
-   (গ) ২২২৭  
-   (ঘ) ২০২৭
-
-   answer: ক — ২১২৭  
-   explanation: ২০২০-২১ অর্থবছরে বাংলাদেশের মাথাপিছু আয় দাঁড়ায় ২,১২৭ মার্কিন ডলার।
-
-112. **কাপাসিয়া মডেল কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
-   (ক) শিশু শ্রম নিরসন মডেল  
-   (খ) বাল্য বিবাহ রোধ মডেল  
-   (গ) মাতৃত্বমৃত্যু কমানোর সফল মডেল  
-   (ঘ) গৃহকর্মী সুরক্ষা মডেল
-
-   answer: গ — মাতৃত্বমৃত্যু কমানোর সফল মডেল  
-   explanation: গাজীপুরের কাপাসিয়ায় প্রসূতি সেবা জোরদার করে মাতৃমৃত্যু কমানোর সাফল্যকে 'কাপাসিয়া মডেল' বলা হয়।
-
-113. **বাংলাদেশে বর্তমানে বিদ্যুৎ উৎপাদন ক্ষমতা কত?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
-   (ক) ৩০ হাজার মেগাওয়াট  
-   (খ) ২২ হাজার মেগাওয়াট  
-   (গ) ১০ হাজার মেগাওয়াট  
-   (ঘ) ৮ হাজার মেগাওয়াট
-
-   answer: খ — ২২ হাজার মেগাওয়াট  
-   explanation: প্রশ্নের সময়কালে দেশের মোট বিদ্যুৎ উৎপাদন ক্ষমতা ছিল প্রায় ২২ হাজার মেগাওয়াট।
-
-114. **বেসরকারি বিল কাকে বলে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
-   (ক) সংসদ সদস্যদের উত্থাপিত বিল  
-   (খ) রাষ্ট্রপতি কর্তৃক ঘোষিত কোন বিল  
-   (গ) বিরোধী দলের সদস্যদের উত্থাপিত বিল  
-   (ঘ) স্পীকার যে বিলকে বেসরকারি বিল বলে ঘোষণা দেন
-
-   answer: ক — সংসদ সদস্যদের উত্থাপিত বিল  
-   explanation: মন্ত্রী ছাড়া অন্য কোনো সংসদ সদস্য যে বিল উত্থাপন করেন তাকেই বেসরকারি বিল বলে।
-
-115. **২০২১ সাল থেকে বাংলাদেশ সরকার নতুন কোন পদক প্রদান করে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
-   (ক) বঙ্গবন্ধু আন্তর্জাতিক কৃষি পুরস্কার  
-   (খ) বঙ্গমাতা বেগম ফজিলাতুন্নেছা মুজিব পুরস্কার  
-   (গ) শেখ হাসিনা আন্তর্জাতিক শান্তি পুরস্কার  
-   (ঘ) শেখ রাসেল আইসিটি পুরস্কার
-
-   answer: খ — বঙ্গমাতা বেগম ফজিলাতুন্নেছা মুজিব পুরস্কার  
-   explanation: ২০২১ সাল থেকে নারীর ক্ষমতায়নে অবদানের জন্য এই পদক দেওয়া শুরু হয়।
-
-116. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান দিবস কত তারিখ?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
-   (ক) ৪ নভেম্বর  
-   (খ) ৮ অক্টোবর  
-   (গ) ৪ ডিসেম্বর  
-   (ঘ) ৪ জানুয়ারী  
-   **Ans: ক**
-
-   answer: ক — ৪ নভেম্বর  
-   explanation: ১৯৭২ সালের ৪ নভেম্বর গণপরিষদে সংবিধান গৃহীত হয়, তাই দিনটি সংবিধান দিবস।
-
-117. **বাংলাদেশ সুগারক্রপ গবেষণা ইনস্টিটিউট কোথায় অবস্থিত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
-   (ক) গাজীপুর  
-   (খ) পাবনা  
-   (গ) ময়মনসিংহ  
-   (ঘ) রাজশাহী  
-   **Ans: খ**
-
-   answer: খ — পাবনা  
-   explanation: বাংলাদেশ সুগারক্রপ গবেষণা ইনস্টিটিউট পাবনার ঈশ্বরদীতে অবস্থিত।
-
-118. **স্বাধীন বাংলাদেশের জাতীয় সংসদের প্রথম স্পিকার কে ছিলেন?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
-   (ক) আব্দুল খালেক উকিল  
-   (খ) আব্দুল হাকিম  
-   (গ) সাহাবুদ্দিন আহমদ  
-   (ঘ) মোহাম্মদ উল্লাহ  
-   **Ans: ঘ**
-
-   answer: ঘ — মোহাম্মদ উল্লাহ  
-   explanation: ১৯৭৩ সালে গঠিত প্রথম জাতীয় সংসদের স্পিকার ছিলেন মোহাম্মদ উল্লাহ।
-
-119. **তেভাগা আন্দোলনের নেত্রী?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
-   (ক) ইলা মিত্র  
-   (খ) তারামন বিবি  
-   (গ) প্রীতিলতা  
-   (ঘ) জাহানারা  
-   **Ans: ক**
-
-   answer: ক — ইলা মিত্র  
-   explanation: নাচোলের তেভাগা আন্দোলনে কৃষকদের নেতৃত্ব দেন ইলা মিত্র।
-
-120. **স্বাধীন বাংলাদেশের জাতীয় সংসদের প্রথম স্পিকার কে ছিলেন?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
-   (ক) আবদুল খালেক উকিল  
-   (খ) আবদুল হাকিম  
-   (গ) সাহাবুদ্দিন আহমদ  
-   (ঘ) মোহাম্মদ উল্লাহ
-
-   answer: ঘ — মোহাম্মদ উল্লাহ  
-   explanation: স্বাধীন বাংলাদেশের প্রথম জাতীয় সংসদের স্পিকার মোহাম্মদ উল্লাহ।
-
-121. **রাতারগুল কোন ধরণের বন?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
-   (ক) ম্যানগ্রোভ  
-   (খ) জলাবন  
-   (গ) হাওর  
-   (ঘ) হ্রদ
-
-   answer: খ — জলাবন  
-   explanation: সিলেটের রাতারগুল বাংলাদেশের একমাত্র মিঠাপানির জলাবন (freshwater swamp forest)।
-
-122. **ছয়দফা কতসালে প্রস্তাব করা হয়?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
-   (ক) ১৯৬৯  
-   (খ) ১৯৭২  
-   (গ) ১৯৫৪  
-   (ঘ) ১৯৬৬
-
-   answer: ঘ — ১৯৬৬  
-   explanation: বঙ্গবন্ধু ১৯৬৬ সালের ফেব্রুয়ারিতে লাহোরে ছয় দফা দাবি পেশ করেন।
-
-123. **বাংলাদেশের দীর্ঘতম নদী কোনটি?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
-   (ক) যমুনা  
-   (খ) ব্রহ্মপুত্র  
-   (গ) মেঘনা  
-   (ঘ) পদ্মা
-
-   answer: গ — মেঘনা  
-   explanation: প্রচলিত পাঠ্যবই অনুযায়ী মেঘনা বাংলাদেশের দীর্ঘতম ও প্রশস্ততম নদী। 
-
-124. **Who is the Chairman of BCIC?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
-   (ক) Shah Md. Imdadul Haque  
-   (খ) Mrs. Jasmin Nahar  
-   (গ) Kazi Mohammad Saiful Islam  
-   (ঘ) Mr. Mohammada Shaheen Kamal
-
-   answer: ক — Shah Md. Imdadul Haque  
-   explanation: BCIC's chairmanship changes with government postings, so this reflects the holder at the time of the exam. 
-
-125. **Bangladesh Chemical Industries Corporation (BCIC), fully owned by the Gob, was established in ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
-   (ক) 1st January, 1973  
-   (খ) 1st January, 1976  
-   (গ) 1st july, 1976  
-   (ঘ) 1st July, 1973
-
-   answer: ঘ — 1st July, 1973  
-   explanation: BCIC was created by presidential order shortly after independence to run the state-owned chemical and fertiliser industries. 
-
-126. **How many enterprise under BCIC?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
-   (ক) 11  
-   (খ) 17  
-   (গ) 23  
-   (ঘ) none of a, b and c
-
-   answer: ঘ — none of a, b and c  
-   explanation: BCIC currently runs about 13 enterprises, which is none of the three printed figures. 
-
-127. **How much number of enterprise of BCIC at founded period?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
-   (ক) 100  
-   ((খ) 92  
-   (গ) 88  
-   (ঘ) 8
-
-   answer: খ — 92  
-   explanation: At its founding BCIC took over a very large number of nationalised units, later consolidated into a handful of enterprises. 
-
-128. **Number of fertilize enterprise of BCIC is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
-   (ক) 3  
-   (খ) 8  
-   (গ) 5  
-   (ঘ) 10
-
-   answer: গ — 5  
-   explanation: BCIC's core business is urea, run through its cluster of fertiliser factories. 
-
-129. **The number of board of director of BCIC is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
-   (ক) 5  
-   (খ) 6  
-   (গ) 8  
-   (ঘ) 7
-
-   answer: ঘ — 7  
-   explanation: The corporation is governed by a board of directors headed by the chairman. 
-
-130. **The Most Loss making enterprise of BCIC in 2020–2021 is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
-   (ক) Shahjalal Fertilizer Project  
-   (খ) Ashugonj Fertilizer & Chemical Co.  
-   (গ) Karnophuli Paper Mills Ltd.  
-   (ঘ) Chittagong Urea Fertilizer Project
-
-   answer: গ — Karnophuli Paper Mills Ltd.  
-   explanation: Karnaphuli Paper Mills has been BCIC's biggest loss-making unit for years because of ageing plant and raw-material shortage. 
-
-131. **When did Bangabandhu declared historic six point programme?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
-   a) February 4, 1966  
-   b) February 5, 1966  
-   c) February 6, 1966  
-   d) February 7, 1966
-
-   answer: b — February 5, 1966  
-   explanation: Bangabandhu placed the six-point demand before the opposition conference at Lahore on 5 February 1966.
-
-132. **The length of Dhaka Metro Rail will be–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
-   a) 19.10 km  
-   b) 20.10 km  
-   c) 21.10 km  
-   d) 20.50 km
-
-   answer: b — 20.10 km  
-   explanation: Dhaka Metro Rail Line-6, from Uttara to Motijheel, runs 20.10 km.
-
-133. **As per the latest changes in Bengali Calendar, leap year is calculated in which month?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
-   a) Boishakh  
-   b) Bhadro  
-   c) Ashwin  
-   d) Falgun
-
-   answer: d — Falgun  
-   explanation: Under the revised Bangla calendar the leap day is added to Falgun, which then has 30 days instead of 29.
-
-134. **Who is the builder of the 'Sat Gumbad' (Seven-domed) mosque?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
-   a) Shaesta Khan  
-   b) Khan Jahan Ali  
-   c) Isha Khan  
-   d) Islam Khan
-
-   answer: a — Shaesta Khan  
-   explanation: The Sat Gumbad Mosque in Mohammadpur, Dhaka was built during Shaista Khan's governorship in the seventeenth century.
-
-135. **Free Market Economy started in Bangladesh in–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
-   a) 1989  
-   b) 1990  
-   c) 1991  
-   d) 1992
-
-   answer: c — 1991  
-   explanation: Bangladesh moved decisively to a liberalised, market-based economy with the reform programme of the early 1990s. 
-
-136. **Who was the first English translator of Bangladesh national anthem?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
-   a. Syed Ahsan Kabir  
-   b. Kamrul Hasan  
-   c. Syed Ali Ahsan  
-   d. Rabindranath Tagore
-
-   answer: c — Syed Ali Ahsan  
-   explanation: Syed Ali Ahsan made the first English translation of "Amar Sonar Bangla".
-
-137. **Which one was the Naval Sector in the liberation war of Bangladesh?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
-   a. 8  
-   b. 9  
-   c. 10  
-   d. 11
-
-   answer: c — 10  
-   explanation: Sector 10 was the naval sector, made up of the naval commandos who operated along the coast and rivers.
-
-138. **Which project of Bangladesh is related to the concept of “One city Two Towns”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
-   a. Padma Bridge  
-   b. Metro Rail  
-   c. Kuril Flyover  
-   d. Karnaphuli River tunnel
-
-   answer: d — Karnaphuli River tunnel  
-   explanation: The Bangabandhu Tunnel links the two banks of the Karnaphuli, turning Chattogram into "one city, two towns" on the Shanghai model.
-
-139. **Recently HPM record award at UN for ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
-   a. SDG  
-   b. Climate Change  
-   c. MDG  
-   d. Women Empowerment
-
-   answer: a — SDG  
-   explanation: The Prime Minister received the UN's SDG Progress Award for Bangladesh's performance on the Sustainable Development Goals.
-
-140. **In which district the ‘Tin Bigha Corridor’ is located?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
-
-   answer: Lalmonirhat  
-   explanation: The Tin Bigha Corridor lies in Patgram upazila of Lalmonirhat district and gives access to the Dahagram-Angarpota enclave.
-
-141. **Which Bangladeshi has been awarded the ‘Padma Bhushan 2020’ by the government of India?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
-
-   answer: Syed Muazzem Ali  
-   explanation: Bangladesh's former High Commissioner to India, Syed Muazzem Ali, received the Padma Bhushan 2020 posthumously.
-
-142. **According to WEF’s (World Economic forum) Global Gender Gap Report. what is the ranking of Bangladesh in South Asia?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
-
-   answer: First (1st) in South Asia  
-   explanation: Bangladesh has topped the South Asian countries in the World Economic Forum's Global Gender Gap Index for several consecutive years.
-
-143. **বাংলাদেশে প্রথম জাতীয় সংসদের নির্বাচন কখন হয়?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
-   a) ৭ ফেব্রুয়ারী ১৯৭৩  
-   b) ৭ জানুয়ারি ১৯৭৩  
-   c) ৭ মার্চ ১৯৭৩  
-   d) ৭ এপ্রিল ১৯৭৩
-
-   answer: c — ৭ মার্চ ১৯৭৩  
-   explanation: স্বাধীন বাংলাদেশের প্রথম জাতীয় সংসদ নির্বাচন ১৯৭৩ সালের ৭ মার্চ হয়।
-
-144. **কত সালে আওয়ামী লীগের ৬দফা পেশ করা হয়েছিল?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
-   a) ১৯৬৬ সালে  
-   b) ১৯৬৭ সালে  
-   c) ১৯৬৮ সালে  
-   d) ১৯৬৯ সালে
-
-   answer: a — ১৯৬৬ সালে  
-   explanation: ১৯৬৬ সালের ফেব্রুয়ারিতে লাহোরে ছয় দফা পেশ করা হয়।
-
-145. **নির্বাহী বিভাগ থেকে বিচার বিভাগ পৃথক করার বিষয়টি সংবিধানের কোন অনুচ্ছেদে উল্লেখ রয়েছে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
-   a) অনুচ্ছেদ ২৩  
-   b) অনুচ্ছেদ ২৪  
-   c) অনুচ্ছেদ ২১  
-   d) অনুচ্ছেদ ২২
-
-   answer: d — অনুচ্ছেদ ২২  
-   explanation: সংবিধানের ২২ অনুচ্ছেদে নির্বাহী বিভাগ থেকে বিচার বিভাগ পৃথকীকরণের কথা বলা হয়েছে।
-
-146. **১৯৫৪ সালে পূর্ব পাকিস্তান প্রাদেশিক পরিষদ নির্বাচনে যুক্তফ্রন্টের কি প্রতীক ছিল?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
-   a) ধানের শীষ  
-   b) নৌকা  
-   c) লাঙ্গল  
-   d) বাইসাইকেল
-
-   answer: b — নৌকা  
-   explanation: ১৯৫৪ সালের নির্বাচনে যুক্তফ্রন্টের নির্বাচনী প্রতীক ছিল নৌকা।
-
-147. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান প্রবর্তিত হয়-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
-   (a) ১৭ এপ্রিল ১৯৭১  
-   (b) ১৬ ডিসেম্বর ১৯৭২  
-   (c) ৭ মার্চ ১৯৭২  
-   (d) ২৬ মার্চ ১৯৭৩
-
-   answer: b — ১৬ ডিসেম্বর ১৯৭২  
-   explanation: ৪ নভেম্বর ১৯৭২ সংবিধান গৃহীত হয় এবং ১৬ ডিসেম্বর ১৯৭২ থেকে কার্যকর হয়।
-
-148. **বঙ্গবন্ধু আগরতলা ষড়যন্ত্র মামলায় মোট আসামি সংখ্যা ছিল কতজন?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
-   (a) ৩৪ জন  
-   (b) ৩৫ জন  
-   (c) ৩৬ জন  
-   (d) ৩২ জন
-
-   answer: b — ৩৫ জন  
-   explanation: আগরতলা ষড়যন্ত্র মামলায় বঙ্গবন্ধুসহ মোট ৩৫ জনকে আসামি করা হয়েছিল।
-
-149. **আইন প্রণয়নের ক্ষমতা-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
-   (a) আইন মন্ত্রণালয়ের  
-   (b) রাষ্ট্রপতির  
-   (c) স্পিকারের  
-   (d) জাতীয় সংসদের
-
-   answer: d — জাতীয় সংসদের  
-   explanation: সংবিধান অনুযায়ী আইন প্রণয়নের ক্ষমতা জাতীয় সংসদের উপর ন্যস্ত।
-
-150. **পার্বত্য চট্টগ্রাম শান্তিচুক্তি কত সালে স্বাক্ষরিত হয়?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
-   (a) ১৯৯৬  
-   (b) ১৯৯৭  
-   (c) ১৯৯৯  
-   (d) ২০০১
-
-   answer: b — ১৯৯৭  
-   explanation: ১৯৯৭ সালের ২ ডিসেম্বর পার্বত্য চট্টগ্রাম শান্তিচুক্তি স্বাক্ষরিত হয়।
-
-151. **বাংলাদেশের প্রথম স্বাধীন নবাব কে?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
-   (a) নবাব সিরাজউদ্দৌলা  
-   (b) মুর্শিদ কুলী খান  
-   (c) ইলিয়াস শাহ  
-   (d) আলাউদ্দিন হোসেন শাহ
-
-   answer: b — মুর্শিদ কুলী খান  
-   explanation: মুর্শিদকুলী খান কার্যত মুঘল কেন্দ্র থেকে স্বাধীনভাবে বাংলা শাসন শুরু করেন, তাই তাঁকে প্রথম স্বাধীন নবাব ধরা হয়।
-
-152. **Which article of the constitution of Bangladesh establishes the fundamental right of education for all?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)]*  
-   (a) 13  
-   (b) 17  
-   (c) 21  
-   (d) 27
-
-   answer: b — 17  
-   explanation: Article 17 of the constitution directs the state to provide free and compulsory education for all children.
-
-153. **The total border district of Bangladesh is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
-   (a) 29  
-   (b) 32  
-   (c) 45  
-   (d) 53
-
-   answer: b — 32  
-   explanation: Thirty-two districts of Bangladesh touch an international border.
-
-154. **Who has designed the logo of Mujib Year?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)]*  
-   (a) Qamrul Hasan  
-   (b) Hashem Khan  
-   (c) Sabyasachi Hazra  
-   (d) Nithun Kundu
-
-   answer: c — Sabyasachi Hazra  
-   explanation: Artist Sabyasachi Hazra designed the official Mujib Borsho logo.
-
-155. **Name of the bank established under Bangladesh Police Welfare Trust-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)]*  
-   (a) Mitual Trust Bank  
-   (b) Community Bangladesh Bank Limited  
-   (c) IFIC Bank  
-   (d) Trust Bank Bangladesh Limited
-
-   answer: b — Community Bangladesh Bank Limited  
-   explanation: Community Bank Bangladesh Limited was set up under the Bangladesh Police Welfare Trust and began operating in 2019.
-
-156. **Which sector has the largest contribution in GDP of Bangladesh** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
-   a) Garments  
-   b) Man export  
-   c) Agriculture  
-   d) industry
-
-   answer: d — industry  
-   explanation: Of the options given, industry contributes the most to GDP (about 35%); the service sector, not listed here, is the largest overall. 
-
-157. **Dhaka was the under the sector in liberation war.** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
-   a) 2  
-   b) 4  
-   c) 11  
-   d) 8
-
-   answer: a — 2  
-   explanation: Dhaka city fell under Sector 2 in the 1971 Liberation War.
-
-158. **বাংলাদেশে কোন তারিখ হতে আনুষ্ঠানিকভাবে কোভিড-১৯ এর টিকাদার কর্মসূচী চালু হয়?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
-   A. জানুয়ারী ৭, ২০২১  
-   B. জানুয়ারী ১৭, ২০২১  
-   C. জানুয়ারী ২৭, ২০২১  
-   D. জানুয়ারী ২৯, ২০২১
-
-   answer: C — জানুয়ারী ২৭, ২০২১  
-   explanation: ২০২১ সালের ২৭ জানুয়ারি কুর্মিটোলা জেনারেল হাসপাতালে আনুষ্ঠানিকভাবে কোভিড-১৯ টিকাদান শুরু হয়।
-
-159. **ডিজিটাল বাংলাদেশ দিবস কবে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
-   a) ১২ নভেম্বর  
-   b) ১২ ডিসেম্বর  
-   c) ৬ ডিসেম্বর  
-   d) ৬ জুলাই
-
-   answer: b — ১২ ডিসেম্বর  
-   explanation: ২০০৮ সালের ১২ ডিসেম্বর ডিজিটাল বাংলাদেশের রূপকল্প ঘোষণা করা হয়, তাই দিনটি ডিজিটাল বাংলাদেশ দিবস।
-
-160. **বঙ্গবন্ধু উপাধি পান কত সালে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
-   a) ১৯৭১  
-   b) ১৯৫২  
-   c) ১৯৭২  
-   d) ১৯৬৯
-
-   answer: d — ১৯৬৯  
-   explanation: ১৯৬৯ সালের ২৩ ফেব্রুয়ারি রেসকোর্স ময়দানে ছাত্রসংগ্রাম পরিষদ শেখ মুজিবুর রহমানকে 'বঙ্গবন্ধু' উপাধি দেয়।
-
-161. **How many accused were in ‘Agartala Conspiracy Case’ including Bangabandhu?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
-   ক. 36  
-   খ. 35  
-   গ. 34  
-   ঘ. 32
-
-   answer: খ — 35  
-   explanation: The Agartala Conspiracy Case named 35 accused in all, with Bangabandhu as accused number one.
-
-162. **Under which sector Dhaka was during our Liberation War in 1971?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
-   ক. 3  
-   খ. 2  
-   গ. 4  
-   ঘ. 1
-
-   answer: খ — 2  
-   explanation: Dhaka was placed in Sector 2 during the 1971 war.
-
-163. **Who appoints the Chief Justice in Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
-   ক. Prime Minister  
-   খ. Parliament  
-   গ. President  
-   ঘ. None
-
-   answer: গ — President  
-   explanation: Under the constitution the President appoints the Chief Justice of Bangladesh.
-
-164. **Who was F.R Khan?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
-   ক. Cancer Specialist  
-   খ. Nuclear Scientist  
-   গ. Computer Engineer  
-   ঘ. Architect
-
-   answer: ঘ — Architect  
-   explanation: Fazlur Rahman Khan was the Bangladeshi-American structural engineer and architect behind the Sears Tower and John Hancock Center.
-
-165. **Architect of national monument of Bangladesh is;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
-   ক. Hamidur Rahman  
-   খ. Quamrul Hassan  
-   গ. Sayed Mainul Hossian  
-   ঘ. F.R Khan
-
-   answer: গ — Sayed Mainul Hossian  
-   explanation: Syed Mainul Hossain designed the National Martyrs' Memorial (Jatiya Smriti Soudho) at Savar.
-
-166. **What is the per capita income ($US) of Bangladesh in 2021?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
-   ক. 2254  
-   খ. 2454  
-   গ. 2554  
-   ঘ. 3054
-
-   answer: গ — 2554  
-   explanation: বিবিএসের সংশোধিত হিসাবে ২০২১ সালে বাংলাদেশের মাথাপিছু আয় দাঁড়ায় ২,৫৫৪ মার্কিন ডলার। 
-
-167. **How may freedom fighters have received gallantry awards for contributions in our Liberation War-1971?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
-   ক. 712  
-   খ. 512  
-   গ. 175  
-   ঘ. 676
-
-   answer: ঘ — 676  
-   explanation: ৭ জন বীরশ্রেষ্ঠ, ৬৮ জন বীর উত্তম, ১৭৫ জন বীর বিক্রম ও ৪২৬ জন বীর প্রতীক — মোট ৬৭৬ জন খেতাব পান।
-
-168. **Who is the Head of the State of Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
-   ক. President  
-   খ. Prime Minister  
-   গ. Speaker  
-   ঘ. None
-
-   answer: ক — President  
-   explanation: Bangladesh has a parliamentary system in which the President is Head of State and the Prime Minister is Head of Government.
-
-169. **বাংলাদেশ কোন সালে আনুষ্ঠানিকভাবে উন্নয়নশীল দেশ হিসাবে স্বীকৃতি লাভ করবে?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
-   (ক) ২০২৪  
-   (খ) ২০২৮  
-   (গ) ২০২৬  
-   (ঘ) ২০৩০
-
-   answer: গ — ২০২৬  
-   explanation: জাতিসংঘের সিদ্ধান্ত অনুযায়ী ২০২৬ সালের নভেম্বরে বাংলাদেশ আনুষ্ঠানিকভাবে উন্নয়নশীল দেশে উত্তীর্ণ হবে।
-
-170. **রাতারগুল কোন জেলায় অবস্থিত?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
-   (ক) রাঙ্গামাটি  
-   (খ) সাতক্ষীরা  
-   (গ) সিলেট  
-   (ঘ) কক্সবাজার
-
-   answer: গ — সিলেট  
-   explanation: রাতারগুল জলাবন সিলেটের গোয়াইনঘাট উপজেলায় অবস্থিত।
-
-171. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধানে কয়টি অনুচ্ছেদ আছে?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
-   (ক) ১৩৩টি  
-   (খ) ১৪৩টি  
-   (গ) ১৫৩টি  
-   (ঘ) ১৭৩টি
-
-   answer: গ — ১৫৩টি  
-   explanation: বাংলাদেশের সংবিধানে ১৫৩টি অনুচ্ছেদ, ১১টি ভাগ ও ৭টি তফসিল রয়েছে।
-
-172. **নির্মাণাধীন পদ্মা সেতুর স্প্যান সংখ্যা কতটি?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
-   (ক) ৩৯ টি  
-   (খ) ৪০টি  
-   (গ) ৪১টি  
-   (ঘ) ৪২টি
-
-   answer: গ — ৪১টি  
-   explanation: পদ্মা সেতুতে ৪২টি পিলারের উপর ৪১টি স্প্যান বসানো হয়েছে।
-
-173. **দুই টাকার নোটে কার স্বাক্ষর থাকে?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
-   (ক) অর্থ সচিব  
-   (খ) বাংলাদেশ ব্যাংকের গভর্নর  
-   (গ) অর্থমন্ত্রী  
-   (ঘ) প্রধানমন্ত্রী
-
-   answer: ক — অর্থ সচিব  
-   explanation: ১, ২ ও ৫ টাকার নোট সরকারি মুদ্রা, তাই এতে অর্থ সচিবের স্বাক্ষর থাকে; বাকিগুলোতে গভর্নরের।
-
-174. **বাংলাদেশে কোভিড ১৯ এর ভ্যাকসিন প্রথম ব্যবহৃত হয়েছে–** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
-   (ক) অক্সফোর্ড অ্যাস্ট্রাজেনেকা-কোভিশিল্ড  
-   (খ) সিনোভ্যাক্স এর করোনাভ্যাক  
-   (গ) ফাইজারের বায়োএনটেক  
-   (ঘ) জনসন এন্ড জনসন-জনসেন
-
-   answer: ক — অক্সফোর্ড অ্যাস্ট্রাজেনেকা-কোভিশিল্ড  
-   explanation: ভারতের সেরাম ইনস্টিটিউটে তৈরি কোভিশিল্ড দিয়েই বাংলাদেশে টিকাদান শুরু হয়।
-
-175. **নাচোল বিদ্রোহের নেত্রির নাম কি?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
-   (ক) প্রীতিলতা  
-   (খ) লক্ষ্মীরাণী  
-   (গ) কাদম্বিনী  
-   (ঘ) ইলা মিত্র
-
-   answer: ঘ — ইলা মিত্র  
-   explanation: চাঁপাইনবাবগঞ্জের নাচোলে সাঁওতাল কৃষকদের তেভাগা আন্দোলনে নেতৃত্ব দেন ইলা মিত্র।
-
-176. **বাংলাদেশের মহান মুক্তিযুদ্ধে বীর প্রতীক খেতাব প্রাপ্ত একমাত্র বিদেশি উইলিয়াম এ এস ওডারল্যান্ড কোন দেশের নাগরিক?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
-   (ক) ভারত  
-   (খ) যুক্তরাজ্য  
-   (গ) অস্ট্রেলিয়া  
-   (ঘ) জাপান
-
-   answer: গ — অস্ট্রেলিয়া  
-   explanation: ডাচ বংশোদ্ভূত ডব্লিউ এ এস ওডারল্যান্ড অস্ট্রেলিয়ার নাগরিক ছিলেন।
-
-177. **বাংলাদেশের সর্বপ্রথম জাদুঘর কোথায় প্রতিষ্ঠিত হয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
-   (ক) ঢাকা  
-   (খ) বরেন্দ্র  
-   (গ) সিলেট  
-   (ঘ) চট্টগ্রাম
-
-   answer: খ — বরেন্দ্র  
-   explanation: রাজশাহীর বরেন্দ্র গবেষণা জাদুঘর ১৯১০ সালে প্রতিষ্ঠিত, এটিই দেশের প্রথম জাদুঘর।
-
-178. **ভাসানচর কোন জেলায় অবস্থিত?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
-   (ক) চট্টগ্রাম  
-   (খ) ভোলা  
-   (গ) নোয়াখালী  
-   (ঘ) কক্সবাজার
-
-   answer: গ — নোয়াখালী  
-   explanation: ভাসানচর নোয়াখালীর হাতিয়া উপজেলার অন্তর্গত একটি চর।
-
-179. **Exclusive Economic Zone (EEZ)- এর দৈর্ঘ্য কত?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
-   (ক) ১০০ নটিকেল মাইল  
-   (খ) ২০০ নটিকেল মাইল  
-   (গ) ৪০০ নটিকেল মাইল  
-   (ঘ) ৩০০ নটিকেল মাইল
-
-   answer: খ — ২০০ নটিকেল মাইল  
-   explanation: আন্তর্জাতিক সমুদ্র আইন অনুযায়ী উপকূল থেকে ২০০ নটিক্যাল মাইল পর্যন্ত একচেটিয়া অর্থনৈতিক অঞ্চল।
-
-180. **বঙ্গবন্ধু ঐতিহাসিক ছয়দফা কর্মসূচি কোথায় ঘোষণা করেছিলেন?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
-   (ক) ইসলামাবাদ  
-   (খ) ঢাকা  
-   (গ) লাহোর  
-   (ঘ) করাচী
-
-   answer: গ — লাহোর  
-   explanation: ১৯৬৬ সালের ফেব্রুয়ারিতে লাহোরের বিরোধী দলীয় সম্মেলনে ছয় দফা ঘোষণা করা হয়।
-
-181. **হালদা নদী কিসের জন্য বিখ্যাত?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
-   (ক) মাত্র মৎস্য ভান্ডার  
-   (খ) পর্যটক  
-   (গ) রামসা সাইট  
-   (ঘ) নদী বন্দর
-
-   answer: ক — মাত্র মৎস্য ভান্ডার  
-   explanation: হালদা দক্ষিণ এশিয়ার একমাত্র প্রাকৃতিক মিঠাপানির কার্প মাছের প্রজননক্ষেত্র।
-
-182. **মুক্তিযুদ্ধে “ক্র্যাক প্লাটুন” কোন শহরে সক্রিয় ছিল?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
-   (ক) চট্টগ্রাম  
-   (খ) খুলনা  
-   (গ) ঢাকা  
-   (ঘ) বরিশাল
-
-   answer: গ — ঢাকা  
-   explanation: ক্র্যাক প্লাটুন ছিল ২ নম্বর সেক্টরের গেরিলা দল, যারা ঢাকা শহরে অপারেশন চালাত।
-
-183. **কোভিড ১৯ ভাইরাস বাংলাদেশে প্রথম কবে সনাক্ত হয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
-   (ক) ২০ ডিসেম্বর, ২০১৯  
-   (খ) ১৮ ফেব্রুয়ারি, ২০২০  
-   (গ) ৮ মার্চ, ২০২০  
-   (ঘ) ০১ এপ্রিল, ২০২০
-
-   answer: গ — ৮ মার্চ, ২০২০  
-   explanation: ২০২০ সালের ৮ মার্চ আইইডিসিআর বাংলাদেশে প্রথম তিনজন কোভিড-১৯ রোগী শনাক্তের কথা জানায়।
-
-184. **What is the position of Bangladesh in the financial Privacy Index 2020?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
-   (a) 29^{\text{th}}  
-   (b) 37^{\text{th}}  
-   (c) 43^{\text{th}}  
-   (d) 54^{\text{th}}
-
-   answer: b — 37th  
-   explanation: This was Bangladesh's placement in that year's Financial Privacy Index. 
-
-185. **The river Padma enters into Bangladesh through-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
-   (a) Sylhet  
-   (b) Rajshahi  
-   (c) Mymensingh  
-   (d) Pabna
-
-   answer: b — Rajshahi  
-   explanation: The Ganges enters Bangladesh as the Padma at Chapainawabganj in Rajshahi division.
-
-186. **The Constitution Drafting Committee of Bangladesh formed in 1972 had-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
-   (a) 21 members  
-   (b) 24 members  
-   (c) 31 members  
-   (d) 34 members
-
-   answer: d — 34 members  
-   explanation: The Constitution Drafting Committee formed in 1972 under Dr. Kamal Hossain had 34 members.
-
-187. **Which bank was the first to Introduce dual-currency debit card system in Bangladesh?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
-   (a) Mutual Trust Bank  
-   (b) City Bank  
-   (c) Dutch Bangla Bank  
-   (d) AB Bank
-
-   answer: b — City Bank  
-   explanation: City Bank was the first in Bangladesh to offer a dual-currency card usable in both taka and foreign currency. 
-
-188. **The number of tribes lives in the Chattogram Hill Tracts is-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
-   (a) 7  
-   (b) 9  
-   (c) 11  
-   (d) 15
-
-   answer: c — 11  
-   explanation: Eleven ethnic groups, including the Chakma, Marma and Tripura, live in the Chattogram Hill Tracts.
-
-189. **কোন সালে Bangladesh এ স্বয়ংক্রিয় Digital IT-Ex service শুরু করে?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
-   A. 1972  
-   B. 1975  
-   C. 1981  
-   D. 1983
-
-   answer: D — 1983  
-   explanation: বাংলাদেশে স্বয়ংক্রিয় ডিজিটাল টেলেক্স সেবা ১৯৮৩ সালে চালু হয়। 
-
-### Off-topic / Misplaced (2)
-
-1. **Which one is not correct?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
-   ক. A+0=A  
-   খ. A.1=A  
-   গ. A+A'=1  
-   ঘ. A.A'=1
-
-   answer: ঘ — A.A'=1  
-   explanation: A variable ANDed with its complement is always 0, not 1; the correct identity is A·A' = 0.
-
-2. **DNA ম্যাপিং করার জন্য কোন প্রযুক্তি ব্যবহার করা হয়?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
-   A. বায়োমেট্রি  
-   B. বায়োইনফরমেটিক্স  
-   C. রোবটি  
-   D. জেনেটিক্স
-
-   answer: B — বায়োইনফরমেটিক্স  
-   explanation: বায়োইনফরমেটিক্স কম্পিউটার ও পরিসংখ্যান ব্যবহার করে DNA সিকোয়েন্স বিশ্লেষণ ও ম্যাপিং করে।
-
-## International Affairs (145)
-
-### International Affairs (138)
+### International Affairs (156)
 
 1. **১৯৪৭ সালে প্যালেস্টাইনকে বিভাজনের পরিকল্পনা জাতিসংঘের কোন প্রস্তাবের মাধ্যমে গৃহীত হয়?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ১৮০ নং প্রস্তাব  
@@ -3774,7 +4101,34 @@ int main() \{
    answer: C — Sovereignty of states  
    explanation: The settlement is commonly associated with the development of state sovereignty and the principle of non-interference.
 
-13. **দ্বিতীয় বিশ্বযুদ্ধ কালকালীন যুক্তরাজ্যের প্রধানমন্ত্রী কে ছিলেন?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+13. **Which one of the following policies was formulated by the European Union?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+   (a) The New Deal  
+   (b) The Belt and Road Initia  
+   (c) The Marshall Plan  
+   (d) The Green Deal
+
+   answer: d — The Green Deal  
+   explanation: The European Green Deal is the EU's policy package for cutting net greenhouse gas emissions to zero by 2050. The New Deal was American, the Marshall Plan was American aid to Europe, and the Belt and Road Initiative is China's.
+
+14. **Which of the following is a Japanese multinational conglomerate investment company?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+   (a) Samsung  
+   (b) Alibaba  
+   (c) Oracle  
+   (d) SoftBank
+
+   answer: d — SoftBank  
+   explanation: SoftBank Group is the Japanese multinational conglomerate best known as an investment holding company (its Vision Fund invests worldwide). Samsung is South Korean, Alibaba Chinese and Oracle American.
+
+15. **Which country has no official capital city?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+   (a) Tuvalu  
+   (b) The Marshall Island  
+   (c) Monaco  
+   (d) Nauru
+
+   answer: d — Nauru  
+   explanation: Nauru has no official capital city; government offices sit in the district of Yaren, which is treated as the de facto capital but has never been declared the official one.
+
+16. **দ্বিতীয় বিশ্বযুদ্ধ কালকালীন যুক্তরাজ্যের প্রধানমন্ত্রী কে ছিলেন?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) উইনস্টন চার্চিল  
     খ) হ্যারল্ড ম্যাকমিলান  
     গ) অ্যান্ডি ইডেন  
@@ -3783,7 +4137,7 @@ int main() \{
     answer: ক — উইনস্টন চার্চিল  
     explanation: দ্বিতীয় বিশ্বযুদ্ধকালীন (১৯৪০–১৯৪৫) যুক্তরাজ্যের প্রধানমন্ত্রী ছিলেন স্যার উইনস্টন চার্চিল।
 
-14. **BIMSTEC এর বর্তমান চেয়ারম্যান কোন দেশের?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+17. **BIMSTEC এর বর্তমান চেয়ারম্যান কোন দেশের?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) আইসল্যান্ড  
     খ) ভারত  
     গ) নেপাল  
@@ -3792,7 +4146,7 @@ int main() \{
     answer: ঘ — বাংলাদেশ  
     explanation: ২০২৫ সালের এপ্রিলে থাইল্যান্ডে অনুষ্ঠিত ৬ষ্ঠ BIMSTEC শীর্ষ সম্মেলনের পর বাংলাদেশ ২০২৫–২০২৭ মেয়াদের জন্য BIMSTEC-এর চেয়ারম্যানের দায়িত্ব গ্রহণ করে।
 
-15. **CEDAW সনদ্দটিতে কাদের অধিকারের কথা বলা হয়েছে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+18. **CEDAW সনদ্দটিতে কাদের অধিকারের কথা বলা হয়েছে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) শিশু  
     খ) উপজাতি  
     গ) আদিবাসী  
@@ -3801,7 +4155,7 @@ int main() \{
     answer: ঘ — নারী  
     explanation: CEDAW (Convention on the Elimination of All Forms of Discrimination Against Women) সনদটি নারীদের অধিকার ও নারীর প্রতি সকল প্রকার বৈষম্য বিলোপ সংক্রান্ত আন্তর্জাতিক সনদ।
 
-16. **আয়তনে কোনটি জাতিসংঘের ক্ষুদ্রতম সদস্য রাষ্ট্র?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+19. **আয়তনে কোনটি জাতিসংঘের ক্ষুদ্রতম সদস্য রাষ্ট্র?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) টুভালু  
     খ) হাইতি  
     গ) ভ্যাটিকান সিটি  
@@ -3810,7 +4164,7 @@ int main() \{
     answer: ঘ — নাউরু  
     explanation: প্রদত্ত অপশনগুলোর মধ্যে আয়তনে জাতিসংঘের ক্ষুদ্রতম সদস্য রাষ্ট্র হলো `নাউরু` (আয়তন প্রায় ২১ বর্গকিলোমিটার)। উল্লেখ্য, ভ্যাটিকান সিটি জাতিসংঘের পূর্ণ সদস্য নয় (পর্যবেক্ষক রাষ্ট্র), এবং জাতিসংঘের ক্ষুদ্রতম সদস্য মোনাকো, তারপরে নাউরু।
 
-17. **Persona-non-grata-এর অর্থ কী?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+20. **Persona-non-grata-এর অর্থ কী?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) সম্মানিত ব্যক্তি  
     খ) রাষ্ট্রদূতের পদমর্যাদাহীন ব্যক্তি  
     গ) অগ্রহণযোগ্য ব্যক্তি  
@@ -3819,7 +4173,7 @@ int main() \{
     answer: গ — অগ্রহণযোগ্য ব্যক্তি  
     explanation: লাতিন শব্দ `Persona non grata`-এর অর্থ হলো অগ্রহণযোগ্য বা অবাঞ্ছিত ব্যক্তি (সাধারণত কোনো কূটনীতিককে স্বাগতিক দেশ অবাঞ্ছিত ঘোষণা করলে এ পরিভাষা ব্যবহৃত হয়)।
 
-18. **Kyoto Protocol-এর বিষয়বস্তু কী?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+21. **Kyoto Protocol-এর বিষয়বস্তু কী?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) জলবায়ু পরিবর্তন  
     খ) পারমাণবিক অস্ত্র নিয়োগ  
     গ) মরুকরণ রোধ  
@@ -3828,7 +4182,7 @@ int main() \{
     answer: ক — জলবায়ু পরিবর্তন  
     explanation: `Kyoto Protocol` (১৯৯৭) হলো গ্রিনহাউস গ্যাস নিঃসরণ হ্রাস ও `জলবায়ু পরিবর্তন` মোকাবেলা সংক্রান্ত একটি আন্তর্জাতিক চুক্তি।
 
-19. **চ্যান্সেলর (Chancellor) কোন দেশের সরকার প্রধানের পদ?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+22. **চ্যান্সেলর (Chancellor) কোন দেশের সরকার প্রধানের পদ?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) কানাডা  
     খ) ফ্রান্স  
     গ) পোল্যান্ড  
@@ -3837,7 +4191,7 @@ int main() \{
     answer: ঘ — জার্মানি  
     explanation: `জার্মানি` (এবং অস্ট্রিয়া)-এর সরকার প্রধানের পদ হলো চ্যান্সেলর (Chancellor)।
 
-20. **COP-31 কোথায় অনুষ্ঠিত হবে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+23. **COP-31 কোথায় অনুষ্ঠিত হবে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) তুরস্ক  
     খ) মেক্সিকো  
     গ) সিউল  
@@ -3846,7 +4200,7 @@ int main() \{
     answer: ক — তুরস্ক  
     explanation: জাতিসংঘের জলবায়ু পরিবর্তন সম্মেলন `COP-31` (নভেম্বর ২০২৬) `তুরস্ক`-এর আনতালিয়ায় অনুষ্ঠিত হয় (অস্ট্রেলিয়ার সাথে যৌথ প্রেসিডেন্সি চুক্তির মাধ্যমে)।
 
-21. **২০৩৪ সালে ফিফা (FIFA) ফুটবল বিশ্বকাপ-এর আয়োজক দেশ কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+24. **২০৩৪ সালে ফিফা (FIFA) ফুটবল বিশ্বকাপ-এর আয়োজক দেশ কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) রাশিয়া  
     খ) সৌদি আরব  
     গ) মরক্কো  
@@ -3855,7 +4209,7 @@ int main() \{
     answer: খ — সৌদি আরব  
     explanation: ২০৩৪ সালের ফিফা (FIFA) পুরুষ ফুটবল বিশ্বকাপের একক আয়োজক দেশ হলো `সৌদি আরব`।
 
-22. **UNICEF-এর সদর দপ্তর কোথায় অবস্থিত?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+25. **UNICEF-এর সদর দপ্তর কোথায় অবস্থিত?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) নিউইয়র্ক  
     খ) লন্ডন  
     গ) জেনেভা  
@@ -3864,7 +4218,7 @@ int main() \{
     answer: ক — নিউইয়র্ক  
     explanation: `UNICEF` (United Nations Children's Fund)-এর সদর দপ্তর যুক্তরাষ্ট্রের `নিউইয়র্ক` শহরে অবস্থিত।
 
-23. **জাতিসংঘ সংস্থা UNDP-এর সদরদপ্তর কোথায়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+26. **জাতিসংঘ সংস্থা UNDP-এর সদরদপ্তর কোথায়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) টরন্টো, কানাডা  
     খ) আমস্টারডাম, নেদারল্যান্ড  
     গ) লন্ডন, যুক্তরাজ্য  
@@ -3873,7 +4227,7 @@ int main() \{
     answer: ঘ — নিউইয়র্ক, যুক্তরাষ্ট্র  
     explanation: `UNDP` (United Nations Development Programme)-এর সদর দপ্তর `নিউইয়র্ক, যুক্তরাষ্ট্র`-এ অবস্থিত।
 
-24. **জাতিসংঘ সনদ কোন তারিখ থেকে কার্যকর হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+27. **জাতিসংঘ সনদ কোন তারিখ থেকে কার্যকর হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) ২৬ জুন ১৯৪৫  
     খ) ২৪ অক্টোবর ১৯৪৫  
     গ) ১০ ডিসেম্বর ১৯৪৫  
@@ -3882,7 +4236,16 @@ int main() \{
     answer: খ — ২৪ অক্টোবর ১৯৪৫  
     explanation: জাতিসংঘ সনদ (UN Charter) আনুষ্ঠানিকভাবে কার্যকর হয় `২৪ অক্টোবর ১৯৪৫` তারিখে (এজন্য ২৪ অক্টোবর জাতিসংঘ দিবস পালিত হয়)।
 
-25. **The Republic গ্রন্থটি কার লেখা?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+28. **The President of the 81st Session of the United Nations General Assembly was from which country?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+   (a) South Africa  
+   (b) Portugal  
+   (c) South Korea  
+   (d) Bangladesh
+
+   answer: a — South Africa  
+   explanation: The book keys South Africa — the presidency of the General Assembly rotates among the regional groups, and the 81st session's turn falls to the African Group.
+
+29. **The Republic গ্রন্থটি কার লেখা?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
    ক. Aristotle  
    খ. Plato  
    গ. Socrates  
@@ -3891,7 +4254,7 @@ int main() \{
    answer: খ — Plato  
    explanation: 'The Republic' প্রাচীন গ্রিক দার্শনিক প্লেটোর (Plato) লেখা সুবিখ্যাত কালজয়ী রাষ্ট্রদর্শনমূলক গ্রন্থ (সংলাপ), যেখানে তিনি ন্যায়বিচার (Justice), আদর্শ রাষ্ট্রের স্বরূপ ও 'দার্শনিক রাজা'র (Philosopher King) শাসনতত্ত্ব তুলে ধরেন।
 
-26. **The Last Supper চিত্রকর্মটির শিল্পী কে?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+30. **The Last Supper চিত্রকর্মটির শিল্পী কে?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
    ক. Pablo Picasso  
    খ. Michelangelo  
    গ. Leonardo da Vinci  
@@ -3900,7 +4263,43 @@ int main() \{
    answer: গ — Leonardo da Vinci  
    explanation: 'The Last Supper' (শেষ নৈশভোজ) পঞ্চদশ শতাব্দীর শেষভাগে (১৪৯৫-১৪৯৮) ইতালির মিলানের সান্তা মারিয়া দেল্লে গ্রাৎসি গির্জার দেওয়ালে অঙ্কিত বিশ্ববিখ্যাত ম্যুরাল চিত্রকর্ম, যার চিত্রশিল্পী ইতালীয় রেনেসাঁসের মহান পুরোধা লিওনার্দো দা ভিঞ্চি।
 
-27. **Who won Nobel Peace prize in 2024?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
+31. **What is the capital city of Australia?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+   (a) Sydney  
+   (b) Melbourne  
+   (c) Canberra  
+   (d) Perth
+
+   answer: c — Canberra  
+   explanation: Canberra is the capital of Australia. Sydney and Melbourne are larger cities, which is why they are often mistaken for the capital.
+
+32. **Where is the headquarters of SAARC (South Asian Association for Regional Cooperation) located?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+   (a) Dhaka  
+   (b) New Delhi  
+   (c) Kathmandu  
+   (d) Colombo
+
+   answer: c — Kathmandu  
+   explanation: The SAARC Secretariat is in Kathmandu, Nepal, where it has been since the body was set up in 1985.
+
+33. **Where is the headquarters of the World Bank located?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+   (a) New York  
+   (b) Washington D.C.  
+   (c) Geneva  
+   (d) London
+
+   answer: b — Washington D.C.  
+   explanation: The World Bank has its headquarters in Washington, D.C., USA — as does the IMF. The UN is in New York and the WTO in Geneva.
+
+34. **Which index is primarily used to measure the inflation rate in a country?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+   (a) GDP  
+   (b) CPI  
+   (c) FDI  
+   (d) HDI
+
+   answer: b — CPI  
+   explanation: Inflation is measured with the Consumer Price Index (CPI), which tracks the price of a fixed basket of goods and services bought by households. GDP measures output, FDI foreign investment and HDI human development.
+
+35. **Who won Nobel Peace prize in 2024?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
    (a) David Baker  
    (b) John Jumper  
    (c) Nihon Hidankyo  
@@ -3909,7 +4308,7 @@ int main() \{
    answer: c — Nihon Hidankyo  
    explanation: The 2024 Nobel Peace Prize went to Nihon Hidankyo, the Japanese atomic-bomb survivors' organisation.
 
-28. **Strasbourg belongs to which country?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
+36. **Strasbourg belongs to which country?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
    (a) France  
    (b) Germany  
    (c) Canada  
@@ -3918,34 +4317,7 @@ int main() \{
    answer: a — France  
    explanation: Strasbourg is in eastern France and hosts the European Parliament.
 
-29. **Who is the founder of 'SpaceX'?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)]*  
-   (a) Elon Musk  
-   (b) Eric Yuan  
-   (c) Ray Tomlinson  
-   (d) Larry Page
-
-   answer: a — Elon Musk  
-   explanation: Elon Musk founded SpaceX in 2002.
-
-30. **Martin Cooper is known for his invention of—** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)]*  
-   (a) Digital Camera  
-   (b) X-ray  
-   (c) Solar Energy  
-   (d) Mobile Phone
-
-   answer: d — Mobile Phone  
-   explanation: Martin Cooper of Motorola made the first handheld mobile phone call in 1973.
-
-31. **What is the name of the data center that EU unveils to probe crimes in Ukraine?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)]*  
-   (a) Tulip  
-   (b) Metro  
-   (c) Game Changer  
-   (d) None of these
-
-   answer: a — Tulip  
-   explanation: The EU set up this data centre to collect and analyse evidence of crimes committed in Ukraine. 
-
-32. **When will Bangladesh exit from the LDC category?[ বাংলাদেশ কখন LDC ক্যাটাগরি থেকে বের হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
+37. **When will Bangladesh exit from the LDC category?[ বাংলাদেশ কখন LDC ক্যাটাগরি থেকে বের হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
    (a) 2024  
    (b) 2025  
    (c) 2026  
@@ -3954,7 +4326,7 @@ int main() \{
    answer: c — 2026  
    explanation: The UN set November 2026 as Bangladesh's graduation date from the least developed country category.
 
-33. **The documentary film based on the liberation war, ‘Rupali Shoikot’ was directed by— [ মুক্তিযুদ্ধভিত্তিক ডকুমেন্টারি ‘রুপালি সৈকত’ পরিচালনা করেছিলেন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
+38. **The documentary film based on the liberation war, ‘Rupali Shoikot’ was directed by— [ মুক্তিযুদ্ধভিত্তিক ডকুমেন্টারি ‘রুপালি সৈকত’ পরিচালনা করেছিলেন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
    (a) Alamgir Kabir  
    (b) Tanvir Mokammel  
    (c) Zahir Raihan  
@@ -3963,7 +4335,7 @@ int main() \{
    answer: a — Alamgir Kabir  
    explanation: "Rupali Shoikote" was directed by Alamgir Kabir.
 
-34. **The highest densely populated country of the world is— [ বিশ্বের সবচেয়ে ঘনবসতি দেশ কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
+39. **The highest densely populated country of the world is— [ বিশ্বের সবচেয়ে ঘনবসতি দেশ কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
    (a) Bangladesh  
    (b) China  
    (c) Monaco  
@@ -3972,7 +4344,7 @@ int main() \{
    answer: c — Monaco  
    explanation: Monaco has by far the highest population density of any country, over 19,000 people per square kilometre.
 
-35. **In 2024 Summer Olympics will be hosted in— [ 2024 সালের গ্রীষ্মকালীন অলিম্পিক কোথায় অনুষ্ঠিত হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
+40. **In 2024 Summer Olympics will be hosted in— [ 2024 সালের গ্রীষ্মকালীন অলিম্পিক কোথায় অনুষ্ঠিত হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 498]]*  
    (a) Japan  
    (b) France  
    (c) United Kingdom  
@@ -3981,7 +4353,34 @@ int main() \{
    answer: b — France  
    explanation: The 2024 Summer Olympics were held in Paris, France, a century after the city last hosted the Games.
 
-36. **সাধারণ জ্ঞানঃ** *[Bangladesh Institute of Development Studies Programmer; Date: 06 July, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [bitbox it book 486]]*  
+41. **Martin Cooper is known for his invention of—** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893]*  
+   (a) Digital Camera  
+   (b) X-ray  
+   (c) Solar Energy  
+   (d) Mobile Phone
+
+   answer: d — Mobile Phone  
+   explanation: Martin Cooper of Motorola made the first handheld mobile phone call in 1973.
+
+42. **Who is the founder of 'SpaceX'?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+   (a) Elon Musk  
+   (b) Eric Yuan  
+   (c) Ray Tomlinson  
+   (d) Larry Page
+
+   answer: a — Elon Musk  
+   explanation: Elon Musk founded SpaceX in 2002.
+
+43. **What is the name of the data center that EU unveils to probe crimes in Ukraine?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893]*  
+   (a) Tulip  
+   (b) Metro  
+   (c) Game Changer  
+   (d) None of these
+
+   answer: a — Tulip  
+   explanation: The EU set up this data centre to collect and analyse evidence of crimes committed in Ukraine. 
+
+44. **সাধারণ জ্ঞানঃ** *[Bangladesh Institute of Development Studies Programmer; Date: 06 July, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [bitbox it book 486]]*  
    i. ওজোন দিবস কত তারিখ?  
    ii. বিশ্ব সাক্ষরতা দিবস কত তারিখ?  
    iii. জার্মানির বর্তমান চ্যান্সেলর এর নাম কি?  
@@ -3991,7 +4390,7 @@ int main() \{
    answer: i. ১৬ সেপ্টেম্বর ii. ৮ সেপ্টেম্বর iii. ওলাফ শলৎস iv. সেনেগাল v. প্রায় ৭৪.৭%  
    explanation: ১৯৮৭ সালের মন্ট্রিল প্রোটোকল স্মরণে ১৬ সেপ্টেম্বর ওজোন দিবস; ইউনেস্কো ৮ সেপ্টেম্বর সাক্ষরতা দিবস পালন করে; সেনেগাল প্রথম আফ্রিকান দেশ হিসেবে বাংলাদেশকে স্বীকৃতি দেয়।
 
-37. **জাতিসংঘ এর নিরাপত্তা পরিষদের স্থায়ী সদস্য কত?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
+45. **জাতিসংঘ এর নিরাপত্তা পরিষদের স্থায়ী সদস্য কত?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
    ক) ৫  
    খ) ৭  
    গ) ৯  
@@ -4000,7 +4399,7 @@ int main() \{
    answer: ক — ৫  
    explanation: নিরাপত্তা পরিষদের স্থায়ী সদস্য পাঁচটি — যুক্তরাষ্ট্র, যুক্তরাজ্য, রাশিয়া, ফ্রান্স ও চীন।
 
-38. **উপমহাদেশের কোন বাঙালি প্রথম অস্কার লাভ করে?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
+46. **উপমহাদেশের কোন বাঙালি প্রথম অস্কার লাভ করে?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
    ক) সত্যজিত রায়  
    খ) জহির রায়হান  
    গ) সুকুমার সেন  
@@ -4009,7 +4408,7 @@ int main() \{
    answer: ক — সত্যজিত রায়  
    explanation: সত্যজিৎ রায় ১৯৯২ সালে আজীবন সম্মাননায় অস্কার পান, উপমহাদেশের প্রথম বাঙালি হিসেবে।
 
-39. **মুক্তিযুদ্ধ কত জন নারী মুক্তিযোদ্ধা বীর প্রতীক খেতাব পায়?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
+47. **মুক্তিযুদ্ধ কত জন নারী মুক্তিযোদ্ধা বীর প্রতীক খেতাব পায়?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 448]]*  
    ক) ১  
    খ) ২  
    গ) ৩  
@@ -4018,7 +4417,7 @@ int main() \{
    answer: খ — ২  
    explanation: তারামন বিবি ও ডা. সিতারা বেগম — এই দুই নারী মুক্তিযোদ্ধা বীর প্রতীক খেতাব পান।
 
-40. **Who are the Permanent members of the United Nations Security Council?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+48. **Who are the Permanent members of the United Nations Security Council?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) China, Germany, Russia, United Kingdom, and United States  
    b) China, France, Japan, United Kingdom, and United States  
    c) China, France, Russia, United Kingdom, and United States  
@@ -4027,7 +4426,7 @@ int main() \{
    answer: c — China, France, Russia, United Kingdom, and United States  
    explanation: These five victorious powers of World War II hold permanent seats with veto power on the Security Council.
 
-41. **Who is the writer of "On Liberty"?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+49. **Who is the writer of "On Liberty"?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) Thomas Hobbes  
    b) John Stuart Mill  
    c) Jean-Jacques Rousseau  
@@ -4036,7 +4435,7 @@ int main() \{
    answer: b — John Stuart Mill  
    explanation: "On Liberty" (1859) is John Stuart Mill's essay on individual freedom against state and social control.
 
-42. **How many members of NATO?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+50. **How many members of NATO?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) 40  
    b) 32  
    c) 30  
@@ -4045,7 +4444,7 @@ int main() \{
    answer: b — 32  
    explanation: NATO grew to 32 members when Sweden joined in March 2024.
 
-43. **বাংলা ভাষাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছেন -** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+51. **বাংলা ভাষাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছেন -** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
    ক. লাইবেরিয়া  
    খ. নামিবিয়া  
    গ. ভুটান  
@@ -4054,7 +4453,7 @@ int main() \{
    answer: ঘ — সিয়েরা লিওন  
    explanation: ২০০২ সালে সিয়েরা লিওন বাংলাকে অন্যতম দাপ্তরিক ভাষার মর্যাদা দেয়।
 
-44. **বাংলা ভাষাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
+52. **বাংলা ভাষাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. লাইবেরিয়া  
    খ. নামিবিয়া  
    গ. ভূটান  
@@ -4063,7 +4462,7 @@ int main() \{
    answer: ঘ — সিয়েরা লিওন  
    explanation: ২০০২ সালে সিয়েরা লিওন বাংলাদেশি শান্তিরক্ষীদের অবদানের স্বীকৃতিতে বাংলাকে অন্যতম দাপ্তরিক ভাষা ঘোষণা করে।
 
-45. **ভূমধ্যসাগরকে লোহিত সাগরের সাথে যুক্ত করেছে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+53. **ভূমধ্যসাগরকে লোহিত সাগরের সাথে যুক্ত করেছে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. পানামা খাল  
    খ. সুয়েজ খাল  
    গ. বেরিং প্রণালি  
@@ -4072,7 +4471,7 @@ int main() \{
    answer: খ — সুয়েজ খাল  
    explanation: মিসরের সুয়েজ খাল ভূমধ্যসাগর ও লোহিত সাগরকে যুক্ত করেছে।
 
-46. **জাতিসংঘের দাপ্তরিক ভাষা নয় কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+54. **জাতিসংঘের দাপ্তরিক ভাষা নয় কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. রুশ  
    খ. ফরাসি  
    গ. পর্তুগিজ  
@@ -4081,7 +4480,7 @@ int main() \{
    answer: গ — পর্তুগিজ  
    explanation: জাতিসংঘের ছয়টি দাপ্তরিক ভাষা — ইংরেজি, ফরাসি, রুশ, চীনা, স্প্যানিশ ও আরবি; পর্তুগিজ এর মধ্যে নেই।
 
-47. **সর্বশেষ বিশ্বশান্তি সূচকে শীর্ষ দেশ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+55. **সর্বশেষ বিশ্বশান্তি সূচকে শীর্ষ দেশ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. ডেনমার্ক  
    খ. ফিনল্যান্ড  
    গ. নরওয়ে  
@@ -4090,7 +4489,7 @@ int main() \{
    answer: ঘ — আইসল্যান্ড  
    explanation: গ্লোবাল পিস ইনডেক্সে আইসল্যান্ড টানা বহু বছর ধরে বিশ্বের সবচেয়ে শান্তিপূর্ণ দেশ।
 
-48. **মার্কিন যুক্তরাষ্ট্রের কোন প্রেসিডেন্ট ১২ বছর ক্ষমতায় ছিলেন?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 6 (ET: BUET)]*  
+56. **মার্কিন যুক্তরাষ্ট্রের কোন প্রেসিডেন্ট ১২ বছর ক্ষমতায় ছিলেন?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 6 (ET: BUET)]*  
    ক. ফ্রাঙ্কলিন ডি রুজভেল্ট  
    খ. থিওডোর রুজভেল্ট  
    গ. উড্রো উইলসন  
@@ -4099,7 +4498,7 @@ int main() \{
    answer: ক — ফ্রাঙ্কলিন ডি রুজভেল্ট  
    explanation: রুজভেল্ট ১৯৩৩ থেকে ১৯৪৫ সাল পর্যন্ত চারবার নির্বাচিত হয়ে প্রায় ১২ বছর প্রেসিডেন্ট ছিলেন।
 
-49. **The Mona Lisa portrait was painted by Leonardo da Vinci in the-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
+57. **The Mona Lisa portrait was painted by Leonardo da Vinci in the-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
    (a) 15th century  
    (b) 14th century  
    (c) 16th century  
@@ -4108,7 +4507,7 @@ int main() \{
    answer: c — 16th century  
    explanation: Leonardo painted the Mona Lisa between about 1503 and 1519.
 
-50. **Who wrote the book 'Politics'?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
+58. **Who wrote the book 'Politics'?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
    a) Aristotle  
    (b) Socrates  
    (c) Plato  
@@ -4117,7 +4516,7 @@ int main() \{
    answer: a — Aristotle  
    explanation: "Politics" is Aristotle's treatise on the state and its forms of government.
 
-51. **Pythagoras was a Greek-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
+59. **Pythagoras was a Greek-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
    (a) Philosopher  
    (b) Mathematician  
    (c) Accountant  
@@ -4126,7 +4525,7 @@ int main() \{
    answer: d — a & b  
    explanation: Pythagoras was both a philosopher who founded a school and the mathematician of the famous theorem.
 
-52. **What is the name of American built spacecraft landed in the lunar's southern polar region of February 22, 2024?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
+60. **What is the name of American built spacecraft landed in the lunar's southern polar region of February 22, 2024?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
    (a) Apollo-17  
    (b) Odysseus  
    (c) Chandrayaan-3  
@@ -4135,7 +4534,7 @@ int main() \{
    answer: b — Odysseus  
    explanation: Intuitive Machines' Odysseus (IM-1) landed near the Moon's south pole on 22 February 2024.
 
-53. **Who is the name current China President?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 28 (ET: BUET)]*  
+61. **Who is the name current China President?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 28 (ET: BUET)]*  
    (a) Xi Jinping  
    (b) Moon Jae-in  
    (c) Yoshihide Suga  
@@ -4144,7 +4543,7 @@ int main() \{
    answer: a — Xi Jinping  
    explanation: Xi Jinping has been President of the People's Republic of China since 2013.
 
-54. **What is the name of capital city of Ukraine?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 28 (ET: BUET)]*  
+62. **What is the name of capital city of Ukraine?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 28 (ET: BUET)]*  
    (a) Kyiv  
    (b) Moscow  
    (c) Paris  
@@ -4153,7 +4552,7 @@ int main() \{
    answer: a — Kyiv  
    explanation: Kyiv is the capital of Ukraine.
 
-55. **Which is the name of Sri Lanka currency?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 28 (ET: BUET)]*  
+63. **Which is the name of Sri Lanka currency?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 28 (ET: BUET)]*  
    (a) Rufiyaa  
    (b) Sri Lankan rupee  
    (c) Rupee  
@@ -4162,7 +4561,7 @@ int main() \{
    answer: b — Sri Lankan rupee  
    explanation: Sri Lanka's currency is the Sri Lankan rupee; the Maldives uses the rufiyaa.
 
-56. **Who is the CEO of Tesla company?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+64. **Who is the CEO of Tesla company?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
    (a) Tim Cook  
    (b) Elon Musk  
    (c) Sundar Pichai  
@@ -4171,7 +4570,7 @@ int main() \{
    answer: b — Elon Musk  
    explanation: Elon Musk is the CEO of Tesla.
 
-57. **Who is not space Agency?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+65. **Who is not space Agency?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) JAXA  
    (b) SPACE  
    (c) CSA  
@@ -4180,7 +4579,7 @@ int main() \{
    answer: b — SPACE  
    explanation: JAXA is Japan's, CSA is Canada's and Roscosmos is Russia's space agency; "SPACE" is not one.
 
-58. **The Summer Olympic 2024 held on ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+66. **The Summer Olympic 2024 held on ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) Paris  
    (b) Los Angeles  
    (c) Rio de Janeiro  
@@ -4189,7 +4588,7 @@ int main() \{
    answer: a — Paris  
    explanation: Paris hosted the Summer Olympic Games in 2024.
 
-59. **What's was the central place of recent Egyptian Protest?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
+67. **What's was the central place of recent Egyptian Protest?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
    (a) Azadi Square  
    (b) Tahrir Square  
    (c) Taqdeer Square  
@@ -4198,13 +4597,13 @@ int main() \{
    answer: b — Tahrir Square  
    explanation: Tahrir Square in Cairo was the focal point of the Egyptian protests.
 
-60. **তুরস্ক ও সিরিয়ায় ভূমিকম্পের মাত্রা কত?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
+68. **তুরস্ক ও সিরিয়ায় ভূমিকম্পের মাত্রা কত?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
    **Ans:** ৭.৮
 
    answer: ৭.৮ মাত্রা  
    explanation: ২০২৩ সালের ৬ ফেব্রুয়ারি তুরস্ক ও সিরিয়ায় ৭.৮ মাত্রার ভূমিকম্প আঘাত হানে।
 
-61. **Which country is known as the 'Rainbow nation'?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
+69. **Which country is known as the 'Rainbow nation'?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
    (a) Chaina  
    (b) South Korea  
    (c) Japan  
@@ -4213,7 +4612,7 @@ int main() \{
    answer: d — South Africa  
    explanation: Archbishop Desmond Tutu called post-apartheid South Africa the "Rainbow Nation" for its many communities.
 
-62. **Which is the third largest economic country?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
+70. **Which is the third largest economic country?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
    (a) United States  
    (b) Japan  
    (c) Chaina  
@@ -4222,7 +4621,7 @@ int main() \{
    answer: b — Japan  
    explanation: At the time of the exam Japan was the world's third largest economy by nominal GDP, after the United States and China.
 
-63. **The lead character in the film 'The Bandit Queen' has been played by –** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
+71. **The lead character in the film 'The Bandit Queen' has been played by –** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
    (a) Rupa Ganguly  
    (b) Seema Biswas  
    (c) Pratiba Sinha  
@@ -4231,7 +4630,7 @@ int main() \{
    answer: b — Seema Biswas  
    explanation: Seema Biswas played Phoolan Devi in Shekhar Kapur's "Bandit Queen".
 
-64. **World environment day is celebrated on ______ of every year.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
+72. **World environment day is celebrated on ______ of every year.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
    (a) 5^{\text{th}} June  
    (b) 6^{\text{th}} June  
    (c) 2^{\text{nd}} June  
@@ -4240,7 +4639,7 @@ int main() \{
    answer: a — 5th June  
    explanation: World Environment Day is observed on 5 June every year.
 
-65. **OPEC থেকে কোন দেশ নিজেকে প্রত্যাহার করে নেয়?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
+73. **OPEC থেকে কোন দেশ নিজেকে প্রত্যাহার করে নেয়?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
    a) নাইজেরিয়া  
    b) লিবিয়া  
    c) ভেনিজুয়েলা  
@@ -4249,25 +4648,25 @@ int main() \{
    answer: d — কাতার  
    explanation: কাতার ২০১৯ সালের ১ জানুয়ারি ওপেক থেকে বেরিয়ে যায় এবং এলএনজি উৎপাদনে মনোযোগ দেয়।
 
-66. **ইসলামি সংস্থা ওআইসি এর সদর দপ্তর কোথায়?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+74. **ইসলামি সংস্থা ওআইসি এর সদর দপ্তর কোথায়?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** জেদ্দায়
 
    answer: জেদ্দা, সৌদি আরব  
    explanation: ওআইসির সদর দপ্তর সৌদি আরবের জেদ্দায় অবস্থিত।
 
-67. **পারস্য উপসাগরের আঞ্চলিক জোটের নাম কি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+75. **পারস্য উপসাগরের আঞ্চলিক জোটের নাম কি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** জিসিসি
 
    answer: জিসিসি (Gulf Cooperation Council)  
    explanation: উপসাগরীয় সহযোগিতা পরিষদের সদস্য ছয়টি আরব দেশ — সৌদি আরব, সংযুক্ত আরব আমিরাত, কুয়েত, কাতার, বাহরাইন ও ওমান।
 
-68. **ট্রাফালগার স্কয়ার কোথায় অবস্থিত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+76. **ট্রাফালগার স্কয়ার কোথায় অবস্থিত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** লন্ডন
 
    answer: লন্ডন  
    explanation: ট্রাফালগার স্কয়ার লন্ডনের কেন্দ্রস্থলে, নেলসনের বিজয়ের স্মরণে নির্মিত।
 
-69. **What is the name of Russian foreign minister?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
+77. **What is the name of Russian foreign minister?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
    (a) Sergey Lavrov  
    (b) Ivar Igor  
    (c) Sergei Shoigu  
@@ -4277,7 +4676,7 @@ int main() \{
    answer: a — Sergey Lavrov  
    explanation: Sergey Lavrov has served as Russia's Foreign Minister since 2004.
 
-70. **NATO কোন বছর প্রতিষ্ঠিত হয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+78. **NATO কোন বছর প্রতিষ্ঠিত হয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) ১৯৪৯  
    (খ) ১৯৫৪  
    (গ) ১৯৫৫  
@@ -4287,7 +4686,7 @@ int main() \{
    answer: ক — ১৯৪৯  
    explanation: ন্যাটো ১৯৪৯ সালের ৪ এপ্রিল ওয়াশিংটন চুক্তির মাধ্যমে প্রতিষ্ঠিত হয়।
 
-71. **কোন দেশটির ভেটো ক্ষমতা নেই?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+79. **কোন দেশটির ভেটো ক্ষমতা নেই?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) যুক্তরাষ্ট্র  
    (খ) যুক্তরাজ্য  
    (গ) রাশিয়া  
@@ -4297,7 +4696,7 @@ int main() \{
    answer: ঘ — জার্মানি  
    explanation: ভেটো ক্ষমতা কেবল নিরাপত্তা পরিষদের পাঁচ স্থায়ী সদস্যের — যুক্তরাষ্ট্র, যুক্তরাজ্য, রাশিয়া, ফ্রান্স ও চীন।
 
-72. **কোন দেশটি Group of Seven (G-7) এর সদস্য নয়?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+80. **কোন দেশটি Group of Seven (G-7) এর সদস্য নয়?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) কানাডা  
    (খ) ইতালি  
    (গ) সুইডেন  
@@ -4307,7 +4706,7 @@ int main() \{
    answer: গ — সুইডেন  
    explanation: জি-৭ এর সদস্য যুক্তরাষ্ট্র, যুক্তরাজ্য, ফ্রান্স, জার্মানি, ইতালি, কানাডা ও জাপান।
 
-73. **এশীয় উন্নয়ন ব্যাংক এর সদর দপ্তর কোথায়?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+81. **এশীয় উন্নয়ন ব্যাংক এর সদর দপ্তর কোথায়?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) হংকং  
    (খ) সিঙ্গাপুর  
    (গ) ম্যানিলা  
@@ -4317,7 +4716,7 @@ int main() \{
    answer: গ — ম্যানিলা  
    explanation: এশীয় উন্নয়ন ব্যাংকের সদর দপ্তর ফিলিপাইনের ম্যানিলায়।
 
-74. **জনসংখ্যার ভিত্তিতে সবচেয়ে বড় মুসলিম দেশ কোনটি?** *[BPSC Instructor 31.10.2022 compact it 70 (ET: N/A)]*  
+82. **জনসংখ্যার ভিত্তিতে সবচেয়ে বড় মুসলিম দেশ কোনটি?** *[BPSC Instructor 31.10.2022 compact it 70 (ET: N/A)]*  
    (ক) বাংলাদেশ  
    (খ) ইন্দোনেশিয়া  
    (গ) মালয়েশিয়া  
@@ -4327,7 +4726,7 @@ int main() \{
    answer: খ — ইন্দোনেশিয়া  
    explanation: প্রায় ২৪ কোটি মুসলিম নিয়ে ইন্দোনেশিয়া বিশ্বের সবচেয়ে বেশি মুসলিম-অধ্যুষিত দেশ।
 
-75. **ভারতের কোন রাজ্য Seven Sisters এর অন্তর্ভুক্ত নয়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+83. **ভারতের কোন রাজ্য Seven Sisters এর অন্তর্ভুক্ত নয়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) হিমাচল  
    (খ) অরুণাচল  
    (গ) নাগাল্যান্ড  
@@ -4336,7 +4735,7 @@ int main() \{
    answer: ক — হিমাচল  
    explanation: সেভেন সিস্টার্স হলো অরুণাচল, আসাম, মণিপুর, মেঘালয়, মিজোরাম, নাগাল্যান্ড ও ত্রিপুরা; হিমাচল উত্তর ভারতের রাজ্য (সিকিমও এর অন্তর্ভুক্ত নয়)।
 
-76. **CIRDAP এর সদর দপ্তর কোথায় অবস্থিত?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+84. **CIRDAP এর সদর দপ্তর কোথায় অবস্থিত?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) ব্যাংকক  
    (খ) রাওয়ালপিন্ডি  
    (গ) ঢাকা  
@@ -4345,7 +4744,7 @@ int main() \{
    answer: গ — ঢাকা  
    explanation: CIRDAP-এর সদর দপ্তর ঢাকার চামেলীবাগে অবস্থিত।
 
-77. **মানব উন্নয়ন সূচক (HDI) কোন সংস্থা প্রকাশ করে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+85. **মানব উন্নয়ন সূচক (HDI) কোন সংস্থা প্রকাশ করে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) UNDP  
    (খ) ILO  
    (গ) UNEPA  
@@ -4354,7 +4753,7 @@ int main() \{
    answer: ক — UNDP  
    explanation: জাতিসংঘ উন্নয়ন কর্মসূচি (UNDP) প্রতিবছর মানব উন্নয়ন প্রতিবেদনে HDI প্রকাশ করে।
 
-78. **পৃথিবীর সর্বাপেক্ষা জ্বালানি তেল উৎপাদনকারী দেশ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+86. **পৃথিবীর সর্বাপেক্ষা জ্বালানি তেল উৎপাদনকারী দেশ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) সৌদি আরব  
    (খ) যুক্তরাষ্ট্র  
    (গ) সংযুক্ত আরব আমিরাত  
@@ -4363,7 +4762,7 @@ int main() \{
    answer: খ — যুক্তরাষ্ট্র  
    explanation: শেল তেল উত্তোলনের কারণে ২০১৮ সাল থেকে যুক্তরাষ্ট্রই বিশ্বের বৃহত্তম অপরিশোধিত তেল উৎপাদক।
 
-79. **জাতিসংঘের কোন অঙ্গ সংস্থা কোনো দেশের LDC থেকে Developing Country এবং Developing Country থেকে Developed Country এর বিষয়টি নির্ধারণ করে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+87. **জাতিসংঘের কোন অঙ্গ সংস্থা কোনো দেশের LDC থেকে Developing Country এবং Developing Country থেকে Developed Country এর বিষয়টি নির্ধারণ করে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) সাধারণ পরিষদ  
    (খ) নিরাপত্তা পরিষদ  
    (গ) জাতিসংঘ  
@@ -4372,7 +4771,7 @@ int main() \{
    answer: ঘ — অর্থনৈতিক ও সামাজিক পরিষদ  
    explanation: ইকোসকের অধীন Committee for Development Policy এলডিসি তালিকা পর্যালোচনা ও উত্তরণের সুপারিশ করে।
 
-80. **ফ্রান্সের সম্রাট নেপোলিয়ান মারা যান কোথায়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+88. **ফ্রান্সের সম্রাট নেপোলিয়ান মারা যান কোথায়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) ওয়াটার লু-তে  
    (খ) ভার্সাইন নগরীতে  
    (গ) সেন্ট হেলেনা দ্বীপে  
@@ -4381,7 +4780,7 @@ int main() \{
    answer: গ — সেন্ট হেলেনা দ্বীপে  
    explanation: ওয়াটারলুতে পরাজয়ের পর নেপোলিয়নকে দক্ষিণ আটলান্টিকের সেন্ট হেলেনা দ্বীপে নির্বাসিত করা হয়, সেখানেই ১৮২১ সালে তিনি মারা যান।
 
-81. **গুড ফ্রাইডে চুক্তি কোন দেশের শান্তির জন্য হয়েছিল?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
+89. **গুড ফ্রাইডে চুক্তি কোন দেশের শান্তির জন্য হয়েছিল?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
    (ক) ডেনমার্ক  
    (খ) নরওয়ে  
    (গ) আয়ারল্যান্ড  
@@ -4390,7 +4789,7 @@ int main() \{
    answer: গ — আয়ারল্যান্ড  
    explanation: ১৯৯৮ সালের গুড ফ্রাইডে চুক্তি উত্তর আয়ারল্যান্ডের দীর্ঘ সংঘাতের অবসান ঘটায়।
 
-82. **গ্রীনল্যান্ড কোন দেশ দ্বারা শাসিত অথবা নিয়ন্ত্রিত?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
+90. **গ্রীনল্যান্ড কোন দেশ দ্বারা শাসিত অথবা নিয়ন্ত্রিত?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
    (ক) যুক্তরাষ্ট্র  
    (খ) যুক্তরাজ্য  
    (গ) ডেনমার্ক  
@@ -4399,7 +4798,7 @@ int main() \{
    answer: গ — ডেনমার্ক  
    explanation: গ্রিনল্যান্ড ডেনমার্ক রাজ্যের অধীন একটি স্বায়ত্তশাসিত অঞ্চল।
 
-83. **Which country has Bengali as official language in Africa?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)], [BCPCL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+91. **Which country has Bengali as official language in Africa?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)], [BCPCL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
    (a) South Africa  
    (b) Sierra leone  
    (c) Ghana  
@@ -4409,51 +4808,51 @@ int main() \{
    answer: b — Sierra leone  
    explanation: Sierra Leone declared Bangla an honorary official language in 2002 in recognition of Bangladeshi peacekeepers.
 
-84. **ন্যাশনাল কংগ্রেস কত সালে গঠিত হয়?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+92. **ন্যাশনাল কংগ্রেস কত সালে গঠিত হয়?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** ১৮৮৫ সালে
 
    answer: ১৮৮৫ সালে  
    explanation: ভারতীয় জাতীয় কংগ্রেস ১৮৮৫ সালে বোম্বেতে প্রতিষ্ঠিত হয়।
 
-85. **World Trade Organization (WTO)- এর সদর দপ্তর কোথায় অবস্থিত?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+93. **World Trade Organization (WTO)- এর সদর দপ্তর কোথায় অবস্থিত?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** জেনেভা
 
    answer: জেনেভা, সুইজারল্যান্ড  
    explanation: বিশ্ব বাণিজ্য সংস্থার সদর দপ্তর জেনেভায়।
 
-86. **দক্ষিণ এশিয়ার দীর্ঘতম টাওয়ার কোথায় অবস্থিত? **Ans: কলম্বো**** *[EGCB Assistant Engineer (ICT) 2022 compact it 71 (ET: BUET)]*
+94. **দক্ষিণ এশিয়ার দীর্ঘতম টাওয়ার কোথায় অবস্থিত? **Ans: কলম্বো**** *[EGCB Assistant Engineer (ICT) 2022 compact it 71 (ET: BUET)]*
 
    answer: কলম্বো  
    explanation: শ্রীলঙ্কার কলম্বোর লোটাস টাওয়ার দক্ষিণ এশিয়ার সবচেয়ে উঁচু টাওয়ার।
 
-87. **International Day for Total Elimination of Nuclear Weapons 2022? **Ans: ২৬ সেপ্টেম্বর**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+95. **International Day for Total Elimination of Nuclear Weapons 2022? **Ans: ২৬ সেপ্টেম্বর**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    answer: ২৬ সেপ্টেম্বর  
    explanation: পারমাণবিক অস্ত্র সম্পূর্ণ বিলোপের আন্তর্জাতিক দিবস প্রতিবছর ২৬ সেপ্টেম্বর পালিত হয়।
 
-88. **আন্তর্জাতিক ট্রান্সলেশন দিবসের থিম কি? **Ans: A world without Barriers**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+96. **আন্তর্জাতিক ট্রান্সলেশন দিবসের থিম কি? **Ans: A world without Barriers**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    answer: A World Without Barriers  
    explanation: ২০২২ সালের আন্তর্জাতিক অনুবাদ দিবসের প্রতিপাদ্য ছিল এটি।
 
-89. **নোবেল পুরস্কার ২০২২, সাহিত্যে নোবেল কে পেয়েছেন **Ans: এনি আরনেল**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+97. **নোবেল পুরস্কার ২০২২, সাহিত্যে নোবেল কে পেয়েছেন **Ans: এনি আরনেল**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    answer: আনি এরনো (Annie Ernaux)  
    explanation: ফরাসি লেখিকা আনি এরনো ২০২২ সালে সাহিত্যে নোবেল পুরস্কার পান।
 
-90. **MoTiV কোন দেশের প্রতিষ্ঠান?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+98. **MoTiV কোন দেশের প্রতিষ্ঠান?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: উগান্ডা
 
    answer: উগান্ডা  
    explanation: MoTiV উগান্ডাভিত্তিক একটি উদ্ভাবন ও উদ্যোক্তা কেন্দ্র।
 
-91. **SDG এর Goal কয়টি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+99. **SDG এর Goal কয়টি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: ১৭ টি
 
    answer: ১৭টি  
    explanation: টেকসই উন্নয়ন অভীষ্টে ১৭টি গোল ও ১৬৯টি টার্গেট রয়েছে।
 
-92. **প্লেগ মহামারী/ব্ল্যাক ডেথ শুরু হয় কোথায়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+100. **প্লেগ মহামারী/ব্ল্যাক ডেথ শুরু হয় কোথায়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) স্পেন  
    (খ) ফ্রান্স  
    (গ) ইতালী  
@@ -4462,7 +4861,7 @@ int main() \{
    answer: গ — ইতালী  
    explanation: ১৩৪৭ সালে জেনোয়ার জাহাজে করে প্লেগ সিসিলির মেসিনায় পৌঁছে ইউরোপে ছড়িয়ে পড়ে।
 
-93. **বর্তমান বিশ্বের কোন দেশটির সংবিধানকে "শান্তি সংবিধান" বলা হয়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+101. **বর্তমান বিশ্বের কোন দেশটির সংবিধানকে "শান্তি সংবিধান" বলা হয়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
    (ক) সুইজারল্যান্ড  
    (খ) সুইডেন  
    (গ) জার্মান  
@@ -4471,7 +4870,7 @@ int main() \{
    answer: ঘ — জাপান  
    explanation: জাপানের সংবিধানের ৯ অনুচ্ছেদে যুদ্ধ পরিত্যাগের ঘোষণা থাকায় একে 'শান্তি সংবিধান' বলা হয়।
 
-94. **বিশ্বে প্রথম দেশ হিসেবে করোনা গণটিকা প্রদান কার্যক্রম শুরু করে কোন দেশ?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+102. **বিশ্বে প্রথম দেশ হিসেবে করোনা গণটিকা প্রদান কার্যক্রম শুরু করে কোন দেশ?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
    (ক) যুক্তরাজ্য  
    (খ) যুক্তরাষ্ট্র  
    (গ) জার্মানী  
@@ -4480,7 +4879,7 @@ int main() \{
    answer: ক — যুক্তরাজ্য  
    explanation: ২০২০ সালের ৮ ডিসেম্বর যুক্তরাজ্যই প্রথম দেশ হিসেবে গণহারে কোভিড-১৯ টিকা দেওয়া শুরু করে।
 
-95. **জনসংখ্যা বৃদ্ধির হার সর্বনিম্ন কোন দেশ?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+103. **জনসংখ্যা বৃদ্ধির হার সর্বনিম্ন কোন দেশ?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
    (ক) বুলগেরিয়া  
    (খ) সোমালিয়া  
    (গ) লাটভিয়া  
@@ -4489,7 +4888,7 @@ int main() \{
    answer: ক — বুলগেরিয়া  
    explanation: নিম্ন জন্মহার ও ব্যাপক অভিবাসনের কারণে বুলগেরিয়ার জনসংখ্যা সবচেয়ে দ্রুত কমছে। 
 
-96. **এলিসি প্রাসাদ কোন দেশের প্রেসিডেন্টের বাসভবন?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+104. **এলিসি প্রাসাদ কোন দেশের প্রেসিডেন্টের বাসভবন?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
    (ক) রাশিয়া  
    (খ) ফ্রান্স  
    (গ) বলিভিয়া  
@@ -4498,7 +4897,7 @@ int main() \{
    answer: খ — ফ্রান্স  
    explanation: প্যারিসের এলিসি প্রাসাদ ফরাসি প্রেসিডেন্টের সরকারি বাসভবন।
 
-97. **ওয়াটার লু কোথায় অবস্থিত?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+105. **ওয়াটার লু কোথায় অবস্থিত?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) বেলজিয়াম  
    (খ) ইংল্যান্ড  
    (গ) ইতালী  
@@ -4507,7 +4906,7 @@ int main() \{
    answer: ক — বেলজিয়াম  
    explanation: ১৮১৫ সালের ওয়াটারলুর যুদ্ধক্ষেত্র বর্তমান বেলজিয়ামে অবস্থিত।
 
-98. **জাপান ও রাশিয়ার মধ্যকার বিরোধপূর্ণ দ্বীপটির নাম কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+106. **জাপান ও রাশিয়ার মধ্যকার বিরোধপূর্ণ দ্বীপটির নাম কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) কুরিল দ্বীপপুঞ্জ  
    (খ) গ্রেট বেরিয়ার দ্বীপ  
    (গ) মার্শাল দ্বীপ  
@@ -4516,7 +4915,7 @@ int main() \{
    answer: ক — কুরিল দ্বীপপুঞ্জ  
    explanation: দ্বিতীয় বিশ্বযুদ্ধের পর থেকে কুরিল দ্বীপপুঞ্জ নিয়ে জাপান ও রাশিয়ার বিরোধ চলছে।
 
-99. **"Impossible is a word to be found in a fools dictionary" উক্তিটি কার?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+107. **"Impossible is a word to be found in a fools dictionary" উক্তিটি কার?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) Plato  
    (খ) Nepoleon  
    (গ) Che Guevara  
@@ -4525,7 +4924,7 @@ int main() \{
    answer: খ — Nepoleon  
    explanation: উক্তিটি নেপোলিয়ন বোনাপার্টের।
 
-100. **মহেঞ্জোদারো কোন সভ্যতার অন্তর্ভুক্ত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)]*  
+108. **মহেঞ্জোদারো কোন সভ্যতার অন্তর্ভুক্ত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)]*  
    (ক) রোমান  
    (খ) সিন্ধু  
    (গ) গ্রিক  
@@ -4535,7 +4934,7 @@ int main() \{
    answer: খ — সিন্ধু  
    explanation: মহেঞ্জোদারো সিন্ধু সভ্যতার অন্যতম প্রধান নগরকেন্দ্র।
 
-101. **হরপ্পা মহেনজোদারো কোন সভ্যতার অন্তর্ভুক্ত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+109. **হরপ্পা মহেনজোদারো কোন সভ্যতার অন্তর্ভুক্ত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) রোমান  
    (খ) সিন্ধু  
    (গ) গ্রিক  
@@ -4544,7 +4943,7 @@ int main() \{
    answer: খ — সিন্ধু  
    explanation: হরপ্পা ও মহেঞ্জোদারো — দুটিই সিন্ধু সভ্যতার নগর।
 
-102. **ISO কিসের সাথে সম্পর্কিত?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+110. **ISO কিসের সাথে সম্পর্কিত?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) অ্যাপল  
    (খ) এনড্রয়েড  
    (গ) নোকিয়া  
@@ -4553,7 +4952,7 @@ int main() \{
    answer: ক — অ্যাপল  
    explanation: প্রশ্নে উদ্দিষ্ট iOS হলো অ্যাপলের মোবাইল অপারেটিং সিস্টেম।
 
-103. **জাতিসংঘের কোন সংস্থাটি রিফিউজি নিয়ে কাজ করে?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+111. **জাতিসংঘের কোন সংস্থাটি রিফিউজি নিয়ে কাজ করে?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) WHO  
    (খ) UNDP  
    (গ) UNHCR  
@@ -4562,7 +4961,7 @@ int main() \{
    answer: গ — UNHCR  
    explanation: জাতিসংঘ শরণার্থী বিষয়ক হাইকমিশনার (UNHCR) শরণার্থীদের সুরক্ষা ও সহায়তা দেয়।
 
-104. **Nassau is the capital city of–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+112. **Nassau is the capital city of–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) The Bahamas  
    b) The Nicobar Islands  
    c) Madagascar  
@@ -4571,7 +4970,7 @@ int main() \{
    answer: a — The Bahamas  
    explanation: Nassau, on New Providence Island, is the capital of the Bahamas.
 
-105. **Which country gave the 'Statue of Liberty to the United States of America as a gift?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+113. **Which country gave the 'Statue of Liberty to the United States of America as a gift?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) France  
    b) Great Britain  
    c) Germany  
@@ -4580,7 +4979,7 @@ int main() \{
    answer: a — France  
    explanation: France gave the Statue of Liberty to the United States in 1886 to mark a century of independence.
 
-106. **When is the ‘International Day of the Victims of Enforced Disappearances’ observed?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+114. **When is the ‘International Day of the Victims of Enforced Disappearances’ observed?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) August 15  
    b) August 30  
    c) September 15  
@@ -4589,7 +4988,7 @@ int main() \{
    answer: b — August 30  
    explanation: The International Day of the Victims of Enforced Disappearances is observed on 30 August.
 
-107. **Which countries are jointly called the 'Golden Crescent'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+115. **Which countries are jointly called the 'Golden Crescent'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) Afghanistan, Iran and Pakistan  
    b) Afghanistan, India and Pakistan  
    c) Iraq, Lebanon and Syria  
@@ -4598,7 +4997,7 @@ int main() \{
    answer: a — Afghanistan, Iran and Pakistan  
    explanation: The Golden Crescent is the opium-producing region where these three countries meet; the Golden Triangle is Thailand, Laos and Myanmar.
 
-108. **Who is the new secretary General of BIMSTEC?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+116. **Who is the new secretary General of BIMSTEC?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. Saroj Chavanaviraj (Thailand)  
    b. Summit Nakandala (Sri Lanka)  
    c. M. Shohidul Islam (Bangladesh)  
@@ -4607,7 +5006,7 @@ int main() \{
    answer: d — Tenzin Lekphel (Bhutan)  
    explanation: Tenzin Lekphell of Bhutan took over as BIMSTEC Secretary General in 2020.
 
-109. **Who is the writer of the book named A Promise Land?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+117. **Who is the writer of the book named A Promise Land?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. Joe Biden  
    b. Donald Trump  
    c. Bill Clinton  
@@ -4616,7 +5015,7 @@ int main() \{
    answer: d — Barack Obama  
    explanation: "A Promised Land" (2020) is the first volume of Barack Obama's presidential memoirs.
 
-110. **According to the ‘Sustainable Development goals (SFG) Index 2020’ Bangladesh has been ranked ________** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+118. **According to the ‘Sustainable Development goals (SFG) Index 2020’ Bangladesh has been ranked ________** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. 153th  
    b. 109th  
    c. 104th  
@@ -4625,7 +5024,7 @@ int main() \{
    answer: c — 104th  
    explanation: Bangladesh ranked 104th in the SDG Index 2020.
 
-111. **Which word is named as “Word of the year 2020” in Cambridge Dictionary?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+119. **Which word is named as “Word of the year 2020” in Cambridge Dictionary?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. Lockdown  
    b. Quaranitine  
    c. Pandemic  
@@ -4634,7 +5033,7 @@ int main() \{
    answer: a — Lockdown  
    explanation: Cambridge Dictionary chose "lockdown" as its Word of the Year 2020.
 
-112. **Which of the following is the Scandinavian Country?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+120. **Which of the following is the Scandinavian Country?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. Norway  
    b. Sweden  
    c. Netherland  
@@ -4643,7 +5042,7 @@ int main() \{
    answer: a — Norway  
    explanation: Scandinavia comprises Norway, Sweden and Denmark; the Netherlands is not part of it, so options (b) and (d) are equally valid.
 
-113. **Where did Leandso dis Vind draw his farmers from “The Last Supper”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+121. **Where did Leandso dis Vind draw his farmers from “The Last Supper”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. Rome  
    b. Milan  
    c. Venice  
@@ -4652,7 +5051,7 @@ int main() \{
    answer: b — Milan  
    explanation: Leonardo painted The Last Supper on the refectory wall of Santa Maria delle Grazie in Milan.
 
-114. **Which of the SDG google speaks about women empowerment?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+122. **Which of the SDG google speaks about women empowerment?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. SDG 5  
    b. SDG 3  
    c. SDG 9  
@@ -4661,12 +5060,12 @@ int main() \{
    answer: a — SDG 5  
    explanation: Goal 5 is "Achieve gender equality and empower all women and girls".
 
-115. **What was the theme for the 6th BRICS-Youth summit 2020?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
+123. **What was the theme for the 6th BRICS-Youth summit 2020?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
 
    answer: BRICS partnership for global stability, shared security and innovative growth  
    explanation: The 6th BRICS Youth Summit was held under Russia's 2020 chairmanship, which used this overall theme for the BRICS year. 
 
-116. **স্টিফেন হকিং একজন-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+124. **স্টিফেন হকিং একজন-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) দার্শনিক  
    b) পদার্থবিদ  
    c) কবি  
@@ -4675,7 +5074,7 @@ int main() \{
    answer: b — পদার্থবিদ  
    explanation: স্টিফেন হকিং ছিলেন তাত্ত্বিক পদার্থবিদ ও মহাবিশ্বতত্ত্ববিদ, ব্ল্যাকহোল গবেষণার জন্য বিখ্যাত।
 
-117. **চীনের জিনজিয়াং প্রদেশে বসবাসকারী প্রধান মুসলিম সম্প্রদায়ের নাম কি?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+125. **চীনের জিনজিয়াং প্রদেশে বসবাসকারী প্রধান মুসলিম সম্প্রদায়ের নাম কি?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) তুর্কমেন  
    b) উইঘুর  
    c) কাজখ  
@@ -4684,7 +5083,7 @@ int main() \{
    answer: b — উইঘুর  
    explanation: চীনের জিনজিয়াং প্রদেশের প্রধান মুসলিম জনগোষ্ঠী তুর্কিভাষী উইঘুর সম্প্রদায়।
 
-118. **বিশ্বব্যাংক সংশ্লিষ্ট কোন সংস্থাটি স্বল্প আয়ের উন্নয়নশীল দেশে বেসরকারি খাতে আর্থিক সহায়তা ও উপদেশ দিয়ে থাকে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+126. **বিশ্বব্যাংক সংশ্লিষ্ট কোন সংস্থাটি স্বল্প আয়ের উন্নয়নশীল দেশে বেসরকারি খাতে আর্থিক সহায়তা ও উপদেশ দিয়ে থাকে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) IBRD  
    b) MIGA  
    c) IFC  
@@ -4693,7 +5092,7 @@ int main() \{
    answer: c — IFC  
    explanation: আন্তর্জাতিক অর্থ কর্পোরেশন (IFC) বিশ্বব্যাংক গোষ্ঠীর সেই সংস্থা যা উন্নয়নশীল দেশে বেসরকারি খাতে বিনিয়োগ ও পরামর্শ দেয়।
 
-119. **সামন্তবাদ কোন ইউরোপীয় দেশে প্রথম সূত্রপাত হয়?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+127. **সামন্তবাদ কোন ইউরোপীয় দেশে প্রথম সূত্রপাত হয়?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
    (a) ইতালি  
    (b) ইংল্যান্ড  
    (c) ফ্রান্স  
@@ -4702,7 +5101,7 @@ int main() \{
    answer: c — ফ্রান্স  
    explanation: নবম শতকে ফ্রান্সেই প্রথম সামন্ততান্ত্রিক ভূমি ও আনুগত্যভিত্তিক ব্যবস্থা গড়ে ওঠে।
 
-120. **ধরিত্রী সম্মেলন কোথায় অনুষ্ঠিত হয়?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+128. **ধরিত্রী সম্মেলন কোথায় অনুষ্ঠিত হয়?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
    (a) আফ্রিকার জোহানেসবার্গ  
    (b) ব্রাজিলের রিওডিজেনিরোতে  
    (c) ইতালির রোমে  
@@ -4711,7 +5110,7 @@ int main() \{
    answer: b — ব্রাজিলের রিওডিজেনিরোতে  
    explanation: ১৯৯২ সালে রিও ডি জেনিরোতে প্রথম ধরিত্রী সম্মেলন (Earth Summit) অনুষ্ঠিত হয়।
 
-121. **'কালাপানি' কোন দুই রাষ্ট্রের মধ্যে অমীমাংসিত ভূখণ্ড?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+129. **'কালাপানি' কোন দুই রাষ্ট্রের মধ্যে অমীমাংসিত ভূখণ্ড?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) ভারত ও নেপাল  
    (b) পাকিস্তান ও চীন  
    (c) ভূটান ও ভারত  
@@ -4720,7 +5119,25 @@ int main() \{
    answer: a — ভারত ও নেপাল  
    explanation: কালাপানি অঞ্চলটি নিয়ে ভারত ও নেপালের মধ্যে সীমান্ত বিরোধ চলছে।
 
-122. **Which country is called "Thunderbolt of Asia"?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)]*  
+130. **Black Monday is related to -** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+   (a) Stock market  
+   (b) Bank  
+   (c) Income tax  
+   (d) Finance
+
+   answer: a — Stock market  
+   explanation: ‘Black Monday’ is the name of 19 October 1987, when stock markets around the world crashed and the US Dow Jones index fell about 22% in a single day. So it is linked with the stock market.
+
+131. **Which of the following countries is the latest member of the United Nations?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+   (a) Ethiopia  
+   (b) Sierra Leone  
+   (c) Andorra  
+   (d) South Sudan
+
+   answer: d — South Sudan  
+   explanation: South Sudan became independent and joined the UN on 14 July 2011 as the 193rd member — the newest one. Ethiopia was a founding member (1945), Sierra Leone joined in 1961 and Andorra in 1993.
+
+132. **Which country is called "Thunderbolt of Asia"?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) Nepal  
    (b) Sri Lanka  
    (c) Bhutan  
@@ -4729,7 +5146,7 @@ int main() \{
    answer: c — Bhutan  
    explanation: Bhutan is called the Land of the Thunder Dragon, or "Thunderbolt of Asia", from its Dzongkha name Druk Yul.
 
-123. **The name of the parliament of USA is?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
+133. **The name of the parliament of USA is?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
    a) Congress  
    b) House of Commons  
    c) White House  
@@ -4738,7 +5155,7 @@ int main() \{
    answer: a — Congress  
    explanation: The US legislature is the Congress, made up of the Senate and the House of Representatives.
 
-124. **Which of the following organization is concerned for the climate change?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
+134. **Which of the following organization is concerned for the climate change?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
    a) OIC  
    b) MIGA  
    c) IPCC  
@@ -4747,7 +5164,7 @@ int main() \{
    answer: c — IPCC  
    explanation: The Intergovernmental Panel on Climate Change assesses the science of climate change for policymakers.
 
-125. **The owner of the Greenland is?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
+135. **The owner of the Greenland is?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
    a) Denmark  
    b) Netherlands  
    c) Japan  
@@ -4756,7 +5173,7 @@ int main() \{
    answer: a — Denmark  
    explanation: Greenland is an autonomous territory within the Kingdom of Denmark.
 
-126. **Theme of AIDS day of 2021 is?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
+136. **Theme of AIDS day of 2021 is?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
    a) "End Inequalities, End AIDS"  
    b) "Global solidarity, resilient HIV services."  
    c) Communities Make the Difference  
@@ -4765,7 +5182,7 @@ int main() \{
    answer: a — "End Inequalities, End AIDS"  
    explanation: This was the UNAIDS theme for World AIDS Day 2021.
 
-127. **Who was the director of the film “Let there be Light”?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+137. **Who was the director of the film “Let there be Light”?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. Zahir Raihan  
    খ. Amjad Hossain  
    গ. Khan Ataur Rohman  
@@ -4774,7 +5191,7 @@ int main() \{
    answer: ক — Zahir Raihan  
    explanation: 'Let There Be Light' ছিল জহির রায়হানের অসমাপ্ত চলচ্চিত্র; ১৯৭১ সালে নিখোঁজ হওয়ায় কাজটি শেষ হয়নি।
 
-128. **Which country first gave recognition to Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+138. **Which country first gave recognition to Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. India  
    খ. Russia  
    গ. Bhutan  
@@ -4783,7 +5200,7 @@ int main() \{
    answer: গ — Bhutan  
    explanation: Bhutan was the first country to recognise Bangladesh, on 6 December 1971, hours before India did the same day.
 
-129. **Omicron, the new variant of COVID-19 is originated from;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+139. **Omicron, the new variant of COVID-19 is originated from;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. China  
    খ. UK  
    গ. America  
@@ -4792,7 +5209,7 @@ int main() \{
    answer: ঘ — South Africa  
    explanation: The Omicron variant was first identified and reported by scientists in South Africa in November 2021.
 
-130. **Country participated as "Observer"in "Victory Day Parade 2021";** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+140. **Country participated as "Observer"in "Victory Day Parade 2021";** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. USA  
    খ. Russia  
    গ. India  
@@ -4801,7 +5218,7 @@ int main() \{
    answer: গ — India  
    explanation: India took part as the invited guest country at the Victory Day Parade marking the golden jubilee of independence. 
 
-131. **The Nobel Laureate Adbulrazak Gurnah is from;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+141. **The Nobel Laureate Adbulrazak Gurnah is from;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Turkey  
    খ. Malaysia  
    গ. Indonesia  
@@ -4810,7 +5227,7 @@ int main() \{
    answer: ঘ — Tanzania  
    explanation: Abdulrazak Gurnah, the 2021 Nobel laureate in Literature, was born in Zanzibar, Tanzania.
 
-132. **২০২০ সালে শান্তিতে নোবেল পুরস্কার লাভ করে?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+142. **২০২০ সালে শান্তিতে নোবেল পুরস্কার লাভ করে?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
    (ক) ইউনেস্কো  
    (খ) বিশ্ব খাদ্য কর্মসূচি  
    (গ) ইউনিসেফ  
@@ -4819,7 +5236,7 @@ int main() \{
    answer: খ — বিশ্ব খাদ্য কর্মসূচি  
    explanation: ২০২০ সালে ক্ষুধা মোকাবিলায় অবদানের জন্য জাতিসংঘের World Food Programme শান্তিতে নোবেল পায়।
 
-133. **বিশ্বস্বাস্থ্য সংস্থার (WHO) সদর দপ্তর কোথায়?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+143. **বিশ্বস্বাস্থ্য সংস্থার (WHO) সদর দপ্তর কোথায়?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (ক) রোম  
    (খ) প্যারিস  
    (গ) হেগ  
@@ -4828,7 +5245,7 @@ int main() \{
    answer: ঘ — জেনেভা  
    explanation: বিশ্ব স্বাস্থ্য সংস্থার সদর দপ্তর সুইজারল্যান্ডের জেনেভায়।
 
-134. **রাখাইনের পূর্ব নাম কী?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+144. **রাখাইনের পূর্ব নাম কী?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (ক) রেঙ্গুন  
    (খ) আরাকান  
    (গ) কাচিন  
@@ -4837,34 +5254,7 @@ int main() \{
    answer: খ — আরাকান  
    explanation: মিয়ানমারের রাখাইন রাজ্যের পূর্ব নাম আরাকান।
 
-135. **How many countries are members of Commonwealth?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
-   (a) 47  
-   (b) 51  
-   (c) 54  
-   (d) 61
-
-   answer: c — 54  
-   explanation: The Commonwealth of Nations has 54 member countries.
-
-136. **The headquarter of World Economic Forum is situated in-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
-   (a) Cologny  
-   (b) Geneva  
-   (c) Davos  
-   (d) San Francisco
-
-   answer: a — Cologny  
-   explanation: The World Economic Forum is headquartered at Cologny, a suburb of Geneva; Davos only hosts the annual meeting.
-
-137. **The term of a non-permanent member of the UN security council is-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
-   (a) 2 years  
-   (b) 3 years  
-   (c) 5 years  
-   (d) 7 years
-
-   answer: a — 2 years  
-   explanation: The ten non-permanent members of the Security Council are elected for two-year terms.
-
-138. **Which one of the following is not an official language of United Nations?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
+145. **Which one of the following is not an official language of United Nations?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
    (a) Arabic  
    (b) Chinese  
    (c) Portuguese  
@@ -4981,6 +5371,109 @@ int main() \{
    answer: c — Portuguese  
    explanation: The six official UN languages are Arabic, Chinese, English, French, Russian and Spanish.
 
+146. **How many countries are members of Commonwealth?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) 47  
+   (b) 51  
+   (c) 54  
+   (d) 61
+
+   answer: c — 54  
+   explanation: The Commonwealth of Nations has 54 member countries.
+
+147. **What is the position of Bangladesh in the Financial Privacy Index 2020?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) $29^{th}$  
+   (b) $37^{th}$  
+   (c) $43^{rd}$  
+   (d) $54^{th}$
+
+   answer: d — $54^{th}$  
+   explanation: The index meant here is the Tax Justice Network's **Financial Secrecy Index (FSI) 2020**, which ranks countries by how much they help hide money. Bangladesh was ranked 54th in it.
+
+148. **The headquarter of World Economic Forum is situated in-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) Cologny  
+   (b) Geneva  
+   (c) Davos  
+   (d) San Francisco
+
+   answer: a — Cologny  
+   explanation: The World Economic Forum is headquartered at Cologny, a suburb of Geneva; Davos only hosts the annual meeting.
+
+149. **The term of a non-permanent member of the UN security council is-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) 2 years  
+   (b) 3 years  
+   (c) 5 years  
+   (d) 7 years
+
+   answer: a — 2 years  
+   explanation: The ten non-permanent members of the Security Council are elected for two-year terms.
+
+150. **Which one of the following is not an official language of the United Nations?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
+   (a) Arabic  
+   (b) Chinese  
+   (c) Portuguese  
+   (d) Spanish
+
+   answer: c — Portuguese  
+   explanation: The UN has six official languages: Arabic, Chinese, English, French, Russian and Spanish. Portuguese is not one of them.
+
+151. **প্রতিবছর বিশ্ব তামাকমুক্ত দিবস পালিত হয় কোন তারিখে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+   (a) ৩০ এপ্রিল  
+   (b) ৩০ জুন  
+   (c) ৩১ মে  
+   (d) ৩১ জুলাই
+
+   answer: c — ৩১ মে  
+   explanation: **World No Tobacco Day** ('বিশ্ব তামাকমুক্ত দিবস') is observed every year on **31 May (৩১ মে)**. It was started by the World Health Organization (WHO) in 1987 to make people aware of the harm caused by tobacco.
+
+152. **'জোংখা' কোন দেশের ভাষা?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+   (a) ভুটান  
+   (b) সুদান  
+   (c) কেনিয়া  
+   (d) গিনিবিসাউ
+
+   answer: a — ভুটান  
+   explanation: **Dzongkha** ('জোংখা') is the national and official language of **Bhutan (ভুটান)**. It is a Tibetan-family language written in the Tibetan script.
+
+   Sudan's official languages are Arabic and English, Kenya uses Swahili and English, and Guinea-Bissau uses Portuguese.
+
+153. **করোনা ভাইরাস নিয়ে তথ্য গোপন করার অভিযোগ এনে যুক্তরাষ্ট্রের কোন অঙ্গরাজ্য চীনের বিরুদ্ধে মামলা করেছে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+   (a) মিসৌরি  
+   (b) নিউইয়র্ক  
+   (c) ক্যালিফোর্নিয়া  
+   (d) আলাস্কা
+
+   answer: a — মিসৌরি  
+   explanation: In April 2020 the US state of **Missouri** ("মিসৌরি") filed a lawsuit against the Chinese government, accusing it of hiding information about the coronavirus outbreak. It was the first US state to sue China over COVID-19.
+
+154. **'লিটল বাংলাদেশ' এর অবস্থান কোথায়?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+   (a) লস এঞ্জেলস  
+   (b) পূর্ব লন্ডন  
+   (c) জাঞ্জিবার  
+   (d) ইয়োকোহামা
+
+   answer: a — লস এঞ্জেলস  
+   explanation: "Little Bangladesh" ("লিটল বাংলাদেশ") is an officially named neighbourhood in **Los Angeles**, California, USA, recognised by the city in 2010. East London's Bangladeshi area is called "Banglatown" (Brick Lane), not Little Bangladesh.
+
+155. **Which one is not a part of the World Bank Group?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
+   (a) IFC  
+   (b) IDA  
+   (c) IMF  
+   (d) IBRD
+
+   answer: c — IMF  
+   explanation: The World Bank Group has five members: **IBRD**, **IDA**, **IFC**, **MIGA** and **ICSID**.
+
+   The **IMF** (International Monetary Fund) is a separate Bretton Woods institution, so it is not part of the World Bank Group.
+
+156. **World Literacy Day is observed on-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) September 18  
+   (b) September 8  
+   (c) October 8  
+   (d) August 8
+
+   answer: b — September 8  
+   explanation: **International (World) Literacy Day** is observed every year on **8 September**. UNESCO declared it in 1966 and it was first observed in 1967.
+
 ### Off-topic / Misplaced (7)
 
 1. **গ) কোনো বিক্রেতাকে ৩.২৫ টাকা, ৪.৭৫ টাকা এবং ১১.৫০ টাকা একই ধরনের মুদ্রা দ্বারা পরিশোধ করতে গেলে সবচেয়ে বড় কত পয়সার মুদ্রার প্রয়োজন?** *[BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks: 40 [bitbox it book 162]]*  
@@ -5088,7 +5581,7 @@ int main() \{
    answer: b — Implemented  
    explanation: A class implements an interface and supplies bodies for its abstract methods.
 
-## Geography & Environment (31)
+## Geography & Environment (33)
 
 1. **চট্টগ্রামের হালদা নদী কিসের জন্য বিখ্যাত?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) নদীবন্দর  
@@ -5135,7 +5628,7 @@ int main() \{
    answer: খ — Strait of Gibraltar  
    explanation: The Strait of Gibraltar (জিব্রাল্টার প্রণালী) connects the Atlantic Ocean to the Mediterranean Sea and separates the southern tip of Europe (Spain/Gibraltar) from northwestern Africa (Morocco), spanning roughly 14.3 km at its narrowest point.
 
-6. **Which connect the two Sea in Suez Canal?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
+6. **Which connect the two Sea in Suez Canal?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
    (a) Arabian Sea and Mediterranean Sea  
    (b) Mediterranean Sea and Red Sea  
    (c) Persian Gulf and Black Sea  
@@ -5144,16 +5637,7 @@ int main() \{
    answer: b — Mediterranean Sea and Red Sea  
    explanation: The Suez Canal in Egypt links the Mediterranean with the Red Sea, cutting out the voyage round Africa.
 
-7. **The highest densely populated country of the world is –** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)]*  
-   (a) Bangladesh  
-   (b) China  
-   (c) Monaco  
-   (d) Indonesia
-
-   answer: c — Monaco  
-   explanation: Monaco packs over 19,000 people into each square kilometre, the highest density of any country.
-
-8. **Which of the following ecosystem covers the largest area of the earth's surface?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)]*  
+7. **Which of the following ecosystem covers the largest area of the earth's surface?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
    (a) Desert Ecosystem  
    (b) Grassland Ecosystem  
    (c) Mountain Ecosystem  
@@ -5161,6 +5645,15 @@ int main() \{
 
    answer: d — Marine Ecosystem  
    explanation: Oceans cover about 71% of the earth's surface, far more than any land ecosystem.
+
+8. **The highest densely populated country of the world is –** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+   (a) Bangladesh  
+   (b) China  
+   (c) Monaco  
+   (d) Indonesia
+
+   answer: c — Monaco  
+   explanation: Monaco packs over 19,000 people into each square kilometre, the highest density of any country.
 
 9. **দুই নদীর মধ্যবর্তী ভূমিকে কি বলে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. মোহনা  
@@ -5334,7 +5827,7 @@ int main() \{
    answer: b — প্রশান্ত মহাসাগর  
    explanation: সলোমন দ্বীপপুঞ্জ দক্ষিণ-পশ্চিম প্রশান্ত মহাসাগরে অবস্থিত।
 
-28. **In the which sea would you find the Great Barrier Reef?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)]*  
+28. **In the which sea would you find the Great Barrier Reef?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) Coral Sea  
    (b) Black Sea  
    (c) Aral Sea  
@@ -5369,6 +5862,24 @@ int main() \{
 
    answer: b — Paris  
    explanation: Paris, with its museums, art and architecture, is widely called the city of culture (and of light). 
+
+32. **পৃথিবীতে কোন তারিখে সর্বত্র দিনরাতের দৈর্ঘ্য সমান হয়?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+   (a) ২১ ডিসেম্বর  
+   (b) ২২ মার্চ  
+   (c) ২৩ জুন  
+   (d) ২৩ সেপ্টেম্বর
+
+   answer: d — ২৩ সেপ্টেম্বর  
+   explanation: Day and night are equal everywhere on Earth on the two **equinoxes**, when the Sun is straight above the equator: **21 March** and **23 September** ("২৩ সেপ্টেম্বর"). 21 December and 21/23 June are solstices (shortest/longest days), so they are wrong.
+
+33. **Which city is called the city of the Golden Gate?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) San Francisco  
+   (b) London  
+   (c) Paris  
+   (d) New York
+
+   answer: a — San Francisco  
+   explanation: **San Francisco** (USA) is called the City of the Golden Gate after the Golden Gate strait and the famous Golden Gate Bridge that spans it.
 
 ## Power Sector & Energy (Bangladesh) (28)
 
@@ -5605,9 +6116,54 @@ int main() \{
    answer: খ — 80%  
    explanation: BREB serves the bulk of the country's electricity consumers through its rural cooperative network. 
 
-## Sports (20)
+## Sports (27)
 
-1. **Who is first ICC ODI men's world Cup winner captain?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
+1. **The first Bangladeshi to play 100 Tests is-** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+   (a) Tamim Iqbal  
+   (b) Shakib Al Hasan  
+   (c) Mushfiqur Rahim  
+   (d) Mahmudullah Riyad
+
+   answer: c — Mushfiqur Rahim  
+   explanation: Mushfiqur Rahim is the first Bangladeshi cricketer to play 100 Test matches, reaching the mark in 2024.
+
+2. **The 2026 AFC Women's Asian Cup is being held in —** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+   (a) Japan  
+   (b) China  
+   (c) Australia  
+   (d) South Africa
+
+   answer: c — Australia  
+   explanation: The 2026 AFC Women's Asian Cup is being hosted by Australia.
+
+3. **Usain Bolt is from which country?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+   (a) Bahamas  
+   (b) Jamaica  
+   (c) Grenada  
+   (d) Barbados
+
+   answer: b — Jamaica  
+   explanation: Usain Bolt, the world record holder in the 100 m and 200 m, is from Jamaica.
+
+4. **Ety Khatun is a Bangladeshi sportsperson associated with which sports?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+   (a) Archery  
+   (b) Athletics  
+   (c) Shooting  
+   (d) Boxing
+
+   answer: a — Archery  
+   explanation: Ety Khatun is a Bangladeshi archer, known from the national archery team.
+
+5. **Which two country is hosting FIFA ASEAN Cup 2026?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+   (a) Indonesia and Hongkong  
+   (b) Philippines and Hongkong  
+   (c) Malaysia and Indonesia  
+   (d) Philippines and Indonesia
+
+   answer: a — Indonesia and Hongkong  
+   explanation: The book keys Indonesia and Hong Kong as the hosts of the FIFA ASEAN Cup 2026. NOTE: this is a very recent event, so confirm the hosts from the original paper or a current source before relying on the key.
+
+6. **Who is first ICC ODI men's world Cup winner captain?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)]*  
    (a) Clive Lloyd  
    (b) Kapil Dev  
    (c) Alan Border  
@@ -5616,7 +6172,16 @@ int main() \{
    answer: a — Clive Lloyd  
    explanation: Clive Lloyd captained the West Indies to victory in the first Cricket World Cup in 1975.
 
-2. **The 2024 Summer Olympics will be hosted in –** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)]*  
+7. **Who was the captain of the team that won the first ICC Men's ODI Cricket World Cup?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+   (a) Clive Lloyd  
+   (b) Kapil Dev  
+   (c) Alan Border  
+   (d) Steve Waugh
+
+   answer: a — Clive Lloyd  
+   explanation: The first Cricket World Cup was held in England in 1975, and the West Indies won it under captain **Clive Lloyd**. Kapil Dev led India to the 1983 title, Allan Border led Australia in 1987 and Steve Waugh in 1999.
+
+8. **The 2024 Summer Olympics will be hosted in –** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
    (a) China  
    (b) France  
    (c) United Kingdom  
@@ -5625,7 +6190,7 @@ int main() \{
    answer: b — France  
    explanation: Paris hosted the 2024 Summer Olympics.
 
-3. **Who has won the most gold medals at a single Olympics-** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+9. **Who has won the most gold medals at a single Olympics-** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) Michael Phelps  
    b) Usain Bolt  
    c) Simone Biles  
@@ -5634,7 +6199,7 @@ int main() \{
    answer: a — Michael Phelps  
    explanation: Michael Phelps won eight gold medals at the 2008 Beijing Olympics, the most at a single Games.
 
-4. **Who is the fastest woman after winning 100 metre sprint titles of the 44th National Athletics Championship held in January, 2024?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
+10. **Who is the fastest woman after winning 100 metre sprint titles of the 44th National Athletics Championship held in January, 2024?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
    (a) Tahmina Rahman  
    (b) Sonia Akhtar  
    (c) Sharifa Khatun  
@@ -5643,7 +6208,7 @@ int main() \{
    answer: d — Shirin Akhtar  
    explanation: Shirin Akhtar again won the women's 100 m sprint at the 44th National Athletics Championship in 2024.
 
-5. **Who get Balon d'Or cup 2022?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
+11. **Who get Balon d'Or cup 2022?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
    (a) Lionell Messi  
    (b) Kylian Mbappe  
    (c) Karim Benzema  
@@ -5652,7 +6217,7 @@ int main() \{
    answer: c — Karim Benzema  
    explanation: Karim Benzema won the 2022 Ballon d'Or after his season with Real Madrid.
 
-6. **Who is the most wicket taker in T20?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+12. **Who is the most wicket taker in T20?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
    (a) Rashid khan  
    (b) TG southee  
    (c) Shakib al hasan  
@@ -5662,29 +6227,29 @@ int main() \{
    answer: c — Shakib al hasan  
    explanation: Shakib Al Hasan is the leading wicket-taker in men's T20 internationals.
 
-7. **রজার ফেদেরার মোট কয়টি উইম্বলডন জয়লাভ করেন? **Ans: ৮টি**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+13. **রজার ফেদেরার মোট কয়টি উইম্বলডন জয়লাভ করেন? **Ans: ৮টি**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    answer: ৮টি  
    explanation: রজার ফেদেরার রেকর্ড ৮ বার উইম্বলডন একক শিরোপা জেতেন।
 
-8. **টি-২০ বিশ্বকাপ ২০২২ কোথায় অনুষ্ঠিত হয়েছে? **Ans: অস্ট্রেলিয়া**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+14. **টি-২০ বিশ্বকাপ ২০২২ কোথায় অনুষ্ঠিত হয়েছে? **Ans: অস্ট্রেলিয়া**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    answer: অস্ট্রেলিয়া  
    explanation: ২০২২ সালের টি-টোয়েন্টি বিশ্বকাপ অস্ট্রেলিয়ায় অনুষ্ঠিত হয় এবং ইংল্যান্ড চ্যাম্পিয়ন হয়।
 
-9. **T-20 বিশ্বকাপ ২০২১ এ ম্যান অব দ্যা সিরিজ হন কে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+15. **T-20 বিশ্বকাপ ২০২১ এ ম্যান অব দ্যা সিরিজ হন কে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: ডেভিড ওয়ার্নার
 
    answer: ডেভিড ওয়ার্নার  
    explanation: ২০২১ টি-টোয়েন্টি বিশ্বকাপে অস্ট্রেলিয়ার ডেভিড ওয়ার্নার প্লেয়ার অব দ্য টুর্নামেন্ট হন।
 
-10. **বাংলাদেশ কবে টেস্ট ক্রিকেটের মর্যাদা লাভ করে?** *[BTRC Assistant Director (Technical) 2022 compact it 65 (ET: MIST)]*  
+16. **বাংলাদেশ কবে টেস্ট ক্রিকেটের মর্যাদা লাভ করে?** *[BTRC Assistant Director (Technical) 2022 compact it 65 (ET: MIST)]*  
    উত্তর: ২৬ জুন, ২০০০
 
    answer: ২৬ জুন, ২০০০  
    explanation: এদিন আইসিসি বাংলাদেশকে দশম টেস্ট খেলুড়ে দেশের মর্যাদা দেয়।
 
-11. **কিংবদন্তি মোহাম্মদ আলি কিসের জন্য বিখ্যাত?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+17. **কিংবদন্তি মোহাম্মদ আলি কিসের জন্য বিখ্যাত?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) অভিনয়  
    b) বক্সিং  
    c) মার্শাল আর্টস  
@@ -5693,7 +6258,7 @@ int main() \{
    answer: b — বক্সিং  
    explanation: মোহাম্মদ আলী তিনবারের বিশ্ব হেভিওয়েট বক্সিং চ্যাম্পিয়ন ছিলেন।
 
-12. **What are the small indentations on a golf ball called?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+18. **What are the small indentations on a golf ball called?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) Birdie  
    b) Albatross  
    c) Mulligan  
@@ -5702,7 +6267,7 @@ int main() \{
    answer: d — Dimples  
    explanation: The small hollows on a golf ball are called dimples; they reduce drag and let the ball fly further.
 
-13. **টেস্ট ক্রিকেটে বাংলাদেশের পক্ষে কে প্রথম ডাবল সেঞ্চুরি করেন?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+19. **টেস্ট ক্রিকেটে বাংলাদেশের পক্ষে কে প্রথম ডাবল সেঞ্চুরি করেন?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) মুশফিক  
    b) তামিম  
    c) সাব্বির  
@@ -5711,7 +6276,7 @@ int main() \{
    answer: a — মুশফিক  
    explanation: মুশফিকুর রহিম ২০১৩ সালে শ্রীলঙ্কার বিপক্ষে ২০০ রান করে বাংলাদেশের প্রথম টেস্ট ডাবল সেঞ্চুরিয়ান হন।
 
-14. **টেস্ট ক্রিকেট বাংলাদেশের দ্রুততম উইকেটের সেঞ্চুরিয়ান বোলার কে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+20. **টেস্ট ক্রিকেট বাংলাদেশের দ্রুততম উইকেটের সেঞ্চুরিয়ান বোলার কে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. সাকিব আল হাসান  
    B. মোস্তাফিজুর রহমান  
    C. মেহেদি হাসান মিরাজ  
@@ -5720,7 +6285,7 @@ int main() \{
    answer: D — তাইজুল ইসলাম  
    explanation: তাইজুল ইসলাম সবচেয়ে কম টেস্ট (২৫টি) খেলে ১০০ উইকেটের মাইলফলকে পৌঁছান (সাকিব আল হাসান নিয়েছিলেন ২৮টি টেস্ট)।
 
-15. **২০২২ ফুটবল বিশ্বকাপ কোথায় হবে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
+21. **২০২২ ফুটবল বিশ্বকাপ কোথায় হবে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
    a) কাতার  
    b) ব্রাজিল  
    c) মেক্সিকো  
@@ -5729,7 +6294,7 @@ int main() \{
    answer: a — কাতার  
    explanation: ২০২২ ফিফা বিশ্বকাপ কাতারে অনুষ্ঠিত হয় এবং আর্জেন্টিনা চ্যাম্পিয়ন হয়।
 
-16. **বাংলাদেশ অস্ট্রেলিয়া সিরিজের ফলাফল কি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
+22. **বাংলাদেশ অস্ট্রেলিয়া সিরিজের ফলাফল কি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
    a) ৩-২  
    b) ৪-১  
    c) ১-৪  
@@ -5738,7 +6303,7 @@ int main() \{
    answer: b — ৪-১  
    explanation: ২০২১ সালের ঘরের মাঠের টি-টোয়েন্টি সিরিজে বাংলাদেশ অস্ট্রেলিয়াকে ৪-১ ব্যবধানে হারায়।
 
-17. **অলিম্পিক ২০২০ এ সবচেয়ে বেশি পদকপ্রাপ্ত দেশ কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
+23. **অলিম্পিক ২০২০ এ সবচেয়ে বেশি পদকপ্রাপ্ত দেশ কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
    a) চীন  
    b) জাপান  
    c) যুক্তরাষ্ট্র  
@@ -5747,7 +6312,7 @@ int main() \{
    answer: c — যুক্তরাষ্ট্র  
    explanation: টোকিও ২০২০ অলিম্পিকে যুক্তরাষ্ট্র সবচেয়ে বেশি মোট পদক ও সোনা জেতে।
 
-18. **Who scored the only goal in the final match of 2021 SAFF U-19 Women's Championship?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+24. **Who scored the only goal in the final match of 2021 SAFF U-19 Women's Championship?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. Shaheda Akter Ripa  
    খ. Anai Mogini  
    গ. Maria Mauda  
@@ -5756,7 +6321,7 @@ int main() \{
    answer: খ — Anai Mogini  
    explanation: Anai Mogini scored the lone goal in the 2021 SAFF U-19 Women's Championship final against India.
 
-19. **Ping Pong means;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+25. **Ping Pong means;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. Volleyball  
    খ. Table Tennis  
    গ. Basketball  
@@ -5765,7 +6330,7 @@ int main() \{
    answer: খ — Table Tennis  
    explanation: "Ping pong" is the popular name for table tennis, from the sound of the ball on the bat.
 
-20. **বঙ্গবন্ধু টি-২০ কাপ ২০২০ মোট কয়টি দল অংশ নিয়েছিল?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+26. **বঙ্গবন্ধু টি-২০ কাপ ২০২০ মোট কয়টি দল অংশ নিয়েছিল?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
    (ক) ৬টি  
    (খ) ৭টি  
    (গ) ৪টি  
@@ -5773,3 +6338,23 @@ int main() \{
 
    answer: ঘ — ৫টি  
    explanation: বঙ্গবন্ধু টি-২০ কাপ ২০২০-এ পাঁচটি দল অংশ নেয়।
+
+27. **In which of the following countries did the game of chess originate?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+   (a) India  
+   (b) China  
+   (c) Japan  
+   (d) Russia
+
+   answer: a — India  
+   explanation: Chess began in **India** around the 6th century as **chaturanga**. It then spread to Persia (as shatranj) and from there to Europe.
+
+## Economics & Banking (1)
+
+1. **What is Dem.and Money?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
+   (a) Money kept only for investment purposes  
+   (b) Money that people want to hold for transactions and daily needs  
+   (c) Money stored in a bank for a fixed period  
+   (d) Money used only for international trade
+
+   answer: b — Money that people want to hold for transactions and daily needs  
+   explanation: The demand for money is the desired holding of financial assets in the form of money: that is, cash or bank deposits rather than investments.
