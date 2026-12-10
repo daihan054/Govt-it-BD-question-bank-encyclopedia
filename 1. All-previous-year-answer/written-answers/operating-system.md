@@ -3876,7 +3876,7 @@ Answer: (Answered in English, as required for IT topics.) Several commands creat
 
     - The habit worth showing an examiner: translate each condition into the `r w x` bits for `owner / group / others` first, then convert to octal. Writing the octal number straight from memory is where mistakes happen.
 
-53. **Linux Command:** *[BTCL Assistant Manager (Technical) 2017 compact it 1255-1256 (ET: N/A)]*
+53. **Linux Command:** *[BTCL Assistant Manager (Technical) 2017 compact it 1255-1256 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
    i) passwd
    ii) cat>file.txt
    iii) telnet
