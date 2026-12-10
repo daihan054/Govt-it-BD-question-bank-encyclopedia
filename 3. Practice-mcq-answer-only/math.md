@@ -31,7 +31,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: b — Approximate solution  
-   explanation: **Correct answer: (b) Approximate solution.** Numerical analysis builds step-by-step methods (algorithms) that give a close, usable *approximate* answer when an exact formula answer is too hard or does not exist.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Approximate solution.** Numerical analysis builds step-by-step methods (algorithms) that give a close, usable *approximate* answer when an exact formula answer is too hard or does not exist.
 
    **Why it is right.** Many real problems cannot be solved exactly with algebra. For example, there is no general formula for the roots of a polynomial of degree 5 or more, and integrals like $\int e^{-x^2}dx$ have no simple closed form. Numerical analysis is the study of algorithms for such problems of continuous mathematics. A computer runs these algorithms and gives a number that is "close enough", together with an idea of how big the error is.
 
@@ -53,6 +57,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
    - Main topics: root finding (bisection, Newton-Raphson, secant), interpolation (Lagrange, Newton), numerical integration (trapezoidal, Simpson), linear systems (Gauss elimination), ODEs (Euler, Runge-Kutta).
 
+   </details>
+
 2. **Round-off error occurs due to:** *[nipu bhai mcq 675]*  
    (a) Approximations in number storage  
    (b) Formula  
@@ -60,7 +66,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: a — Approximations in number storage  
-   explanation: **Correct answer: (a) Approximations in number storage.** Round-off error happens because a computer keeps only a limited number of digits for each real number, so the stored value is slightly different from the true value.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Approximations in number storage.** Round-off error happens because a computer keeps only a limited number of digits for each real number, so the stored value is slightly different from the true value.
 
    **Why it is right.** Memory is finite, so a computer cannot store every real number exactly. Numbers like $1/3$, $\pi$ or even $0.1$ (in binary) have infinitely many digits. The machine keeps only a fixed number of them (about 16 decimal digits in a 64-bit `double`) and rounds or chops the rest. A small check in Python shows it: `0.1 + 0.2` gives `0.30000000000000004`, not `0.3`. Each tiny rounding is small, but after millions of operations these errors can add up.
 
@@ -77,6 +87,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Subtracting two nearly equal numbers loses many correct digits (*loss of significance*).
    - Pivoting in Gaussian elimination is used to keep round-off error small.
 
+   </details>
+
 3. **Gaussian elimination is used to:** *[nipu bhai mcq 672]*  
    (a) Solve linear equations  
    (b) Differentiate functions  
@@ -84,7 +96,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) Interpolation
 
    answer: a — Solve linear equations  
-   explanation: **Correct answer: (a) Solve linear equations.** Gaussian elimination solves a system of linear equations $Ax = b$ by turning the coefficient matrix into an upper triangular form and then solving it by back substitution.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Solve linear equations.** Gaussian elimination solves a system of linear equations $Ax = b$ by turning the coefficient matrix into an upper triangular form and then solving it by back substitution.
 
    **Why it is right.** The method has two phases:
    - *Forward elimination*: use row operations (swap two rows, multiply a row by a non-zero number, add a multiple of one row to another) to make every entry below the main diagonal zero. The result is an *upper triangular* (row echelon) matrix.
@@ -109,6 +125,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Cost of Gaussian elimination: $O(n^3)$; back substitution alone: $O(n^2)$.
    - Pivoting (choosing a large pivot) avoids division by zero and reduces round-off error.
 
+   </details>
+
 4. **Pivoting in Gaussian elimination helps to:** *[nipu bhai mcq 672]*  
    (a) Reduce speed  
    (b) Avoid division by zero  
@@ -116,7 +134,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: b — Avoid division by zero  
-   explanation: **Correct answer: (b) Avoid division by zero.** Pivoting swaps rows so that the pivot (the diagonal element you divide by) is not zero and, ideally, is the largest available number in that column.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Avoid division by zero.** Pivoting swaps rows so that the pivot (the diagonal element you divide by) is not zero and, ideally, is the largest available number in that column.
 
    **Why it is right.** In Gaussian elimination each step divides by the current diagonal element, called the *pivot*. If the pivot is zero, the method simply breaks. If the pivot is very small, dividing by it creates huge multipliers, and round-off errors grow badly. Pivoting fixes both problems:
    - **Partial pivoting**: in the current column, find the row with the largest absolute value and swap it into the pivot position.
@@ -136,6 +158,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Gaussian elimination is stable even without pivoting for *diagonally dominant* or *symmetric positive-definite* matrices.
    - Main benefit: avoids zero/small pivots → less round-off error.
 
+   </details>
+
 5. **Gauss-Jordan method reduces the matrix to:** *[nipu bhai mcq 672]*  
    (a) Upper triangular  
    (b) Row echelon form  
@@ -143,7 +167,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) Diagonal only
 
    answer: c — Identity matrix  
-   explanation: **Correct answer: (c) Identity matrix.** Gauss-Jordan elimination keeps doing row operations until the coefficient matrix becomes the identity matrix $I$, so the last column directly shows the solution.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Identity matrix.** Gauss-Jordan elimination keeps doing row operations until the coefficient matrix becomes the identity matrix $I$, so the last column directly shows the solution.
 
    **Why it is right.** Gauss-Jordan is an extended version of Gaussian elimination. It makes zeros both *below and above* each pivot, and it scales every pivot to 1. The final form is called *reduced row echelon form*; for a square system with a unique solution, this is exactly the identity matrix:
 
@@ -166,6 +194,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    | Work (approx.) | $n^3/3$ multiplications | $n^3/2$ multiplications |
    | Typical use | Solving $Ax=b$ | Finding $A^{-1}$ |
 
+   </details>
+
 6. **Complexity of Gaussian elimination is:** *[nipu bhai mcq 672]*  
    (a) O(n²)  
    (b) O(n³)  
@@ -173,7 +203,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) O(n)
 
    answer: b — O(n³)  
-   explanation: **Correct answer: (b) O(n³).** For $n$ equations, Gaussian elimination needs roughly $\frac{2}{3}n^3$ arithmetic operations, so its time grows with the cube of $n$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) O(n³).** For $n$ equations, Gaussian elimination needs roughly $\frac{2}{3}n^3$ arithmetic operations, so its time grows with the cube of $n$.
 
    **Why it is right.** Count the work:
    - To clear column $k$, every row below the pivot (about $n-k$ rows) is updated, and each update touches about $n-k$ entries. That is about $(n-k)^2$ operations for column $k$.
@@ -197,6 +231,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    | LU factorization | $O(n^3)$ once, then $O(n^2)$ per new right side |
    | Cramer's rule (with cofactor determinants) | Grows like $n!$ — impractical |
 
+   </details>
+
 7. **Gauss-Jordan elimination is:** *[nipu bhai mcq 672]*  
    (a) Faster than Gaussian  
    (b) Slower but more stable  
@@ -204,7 +240,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) Never used
 
    answer: b — Slower but more stable  
-   explanation: **Correct answer: (b) Slower but more stable.** The reliable part is "slower": Gauss-Jordan needs about 50% more arithmetic than Gaussian elimination with back substitution. The "more stable" part is the book's claim; standard references treat both methods as about equally stable, but (b) is still the only acceptable option here.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Slower but more stable.** The reliable part is "slower": Gauss-Jordan needs about 50% more arithmetic than Gaussian elimination with back substitution. The "more stable" part is the book's claim; standard references treat both methods as about equally stable, but (b) is still the only acceptable option here.
 
    **Why it is right.** Gauss-Jordan clears entries both below *and above* each pivot. This extra work removes the need for back substitution, but it costs more:
    - Gaussian elimination + back substitution: about $n^3/3$ multiplications.
@@ -224,6 +264,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - For finding the inverse, row-reduce $[A \mid I] \rightarrow [I \mid A^{-1}]$ with Gauss-Jordan.
    - Stability in both comes from **pivoting**, not from the choice between the two methods.
 
+   </details>
+
 8. **Lagrange interpolation is based on:** *[nipu bhai mcq 672]*  
    (a) Difference tables  
    (b) Polynomial basis functions  
@@ -231,7 +273,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) Differential equations
 
    answer: b — Polynomial basis functions  
-   explanation: **Correct answer: (b) Polynomial basis functions.** Lagrange interpolation writes the answer as a sum of special polynomials $L_i(x)$, called *Lagrange basis polynomials*, each multiplied by a data value $y_i$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Polynomial basis functions.** Lagrange interpolation writes the answer as a sum of special polynomials $L_i(x)$, called *Lagrange basis polynomials*, each multiplied by a data value $y_i$.
 
    **Why it is right.** *Interpolation* means finding a curve that passes exactly through given data points, so that you can estimate values between them. For points $(x_0,y_0), \dots, (x_n,y_n)$, Lagrange's formula is
 
@@ -256,6 +302,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - $n+1$ points → polynomial of degree at most $n$ (the interpolating polynomial is unique).
    - Drawback of Lagrange: adding one new point means recomputing every term.
 
+   </details>
+
 9. **Degree of polynomial for n points is:** *[nipu bhai mcq 672]*  
    (a) n  
    (b) n−1  
@@ -263,7 +311,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) Infinite
 
    answer: b — n−1  
-   explanation: **Correct answer: (b) n−1.** Through $n$ data points (with different $x$ values) there is exactly one polynomial of degree at most $n-1$ that passes through all of them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) n−1.** Through $n$ data points (with different $x$ values) there is exactly one polynomial of degree at most $n-1$ that passes through all of them.
 
    **Why it is right.** A polynomial of degree $n-1$, like $a_0 + a_1x + \dots + a_{n-1}x^{n-1}$, has $n$ unknown coefficients. Each data point gives one equation. So $n$ points give $n$ equations for $n$ unknowns, which has exactly one solution.
 
@@ -284,6 +336,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Linear interpolation = 2 points; quadratic = 3 points; cubic = 4 points.
    - Very high-degree interpolation on equally spaced points can wiggle badly near the ends (*Runge's phenomenon*).
 
+   </details>
+
 10. **Newton’s divided difference method works for:** *[nipu bhai mcq 672]*  
    (a) Equally spaced points  
    (b) Unequally spaced points  
@@ -291,7 +345,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: b — Unequally spaced points  
-   explanation: **Correct answer: (b) Unequally spaced points.** Newton's divided difference formula divides each difference by the actual gap in $x$, so it works even when the $x$ values are not evenly spaced.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Unequally spaced points.** Newton's divided difference formula divides each difference by the actual gap in $x$, so it works even when the $x$ values are not evenly spaced.
 
    **Why it is right.** A *divided difference* is a difference of function values divided by the difference of the matching $x$ values:
 
@@ -315,6 +373,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - For equal spacing, Newton forward (start of table), Newton backward (end of table), and central formulas such as Stirling/Bessel (middle) are also available.
    - The $n$-th divided difference of a degree-$n$ polynomial is constant.
 
+   </details>
+
 11. **Newton forward difference is best for:** *[nipu bhai mcq 672]*  
    (a) Middle values  
    (b) First values  
@@ -322,7 +382,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: b — First values  
-   explanation: **Correct answer: (b) First values.** Newton's forward difference formula is most accurate when the value you want lies near the **beginning** of an equally spaced table.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) First values.** Newton's forward difference formula is most accurate when the value you want lies near the **beginning** of an equally spaced table.
 
    **Why it is right.** The formula starts from the first table value $y_0$ and adds forward differences ($\Delta y_0, \Delta^2 y_0, \dots$) taken from the top of the table:
 
@@ -348,6 +412,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Forward difference: $\Delta y_i = y_{i+1} - y_i$; backward difference: $\nabla y_i = y_i - y_{i-1}$.
    - Backward formula uses $u = (x - x_n)/h$.
 
+   </details>
+
 12. **Central difference formula is:** *[nipu bhai mcq 672]*  
    (a) Less accurate  
    (b) More accurate  
@@ -355,7 +421,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) Only for last point
 
    answer: b — More accurate  
-   explanation: **Correct answer: (b) More accurate.** A central difference uses points on both sides of $x$, so the first error terms cancel; its error is $O(h^2)$, while forward and backward differences have error $O(h)$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) More accurate.** A central difference uses points on both sides of $x$, so the first error terms cancel; its error is $O(h^2)$, while forward and backward differences have error $O(h)$.
 
    **Why it is right.** Write the Taylor series for $f(x+h)$ and $f(x-h)$. When you subtract them, the $h^2$ terms cancel:
 
@@ -384,6 +454,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Second derivative (central): $(f(x+h) - 2f(x) + f(x-h))/h^2$ → $O(h^2)$.
    - Too small $h$ increases round-off error, so $h$ cannot be made tiny without limit.
 
+   </details>
+
 13. **Numerical differentiation is obtained from:** *[nipu bhai mcq 672]*  
    (a) Interpolation polynomial  
    (b) Integration rules  
@@ -391,7 +463,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) Newton-Raphson
 
    answer: a — Interpolation polynomial  
-   explanation: **Correct answer: (a) Interpolation polynomial.** Numerical differentiation formulas are obtained by first fitting an interpolation polynomial to the table and then differentiating that polynomial.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Interpolation polynomial.** Numerical differentiation formulas are obtained by first fitting an interpolation polynomial to the table and then differentiating that polynomial.
 
    **Why it is right.** When a function is known only as a table of values, we cannot differentiate it with calculus rules. So we:
    - fit an interpolating polynomial $P(x)$ (Newton forward, backward, Stirling, Lagrange, ...) through the data,
@@ -415,6 +491,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Numerical differentiation is *sensitive to errors*: small errors in data become large in the derivative, unlike integration, which smooths errors.
    - Numerical integration formulas are also derived from interpolation polynomials (by integrating them).
 
+   </details>
+
 14. **Forward difference formula is suitable near:** *[nipu bhai mcq 673]*  
    (a) Middle values  
    (b) End values  
@@ -422,7 +500,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: c — Starting values  
-   explanation: **Correct answer: (c) Starting values.** Forward difference formulas look ahead from $x$ to $x+h, x+2h, \dots$, so they are natural near the **start** of a table, where points exist only on the right side.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Starting values.** Forward difference formulas look ahead from $x$ to $x+h, x+2h, \dots$, so they are natural near the **start** of a table, where points exist only on the right side.
 
    **Why it is right.** At the first point $x_0$ of a table there are no values before it. A *forward difference* needs only values after the point:
 
@@ -442,6 +524,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Shift operator: $E f(x) = f(x+h)$, so $\Delta = E - 1$ and $\nabla = 1 - E^{-1}$.
    - One-sided (forward/backward) first-derivative formulas have $O(h)$ error; the central one has $O(h^2)$.
 
+   </details>
+
 15. **Backward difference formula is suitable near:** *[nipu bhai mcq 673]*  
    (a) Beginning  
    (b) End  
@@ -449,7 +533,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) All
 
    answer: b — End  
-   explanation: **Correct answer: (b) End.** A backward difference uses the current point and the points *before* it, so it is the right choice near the **end** of a table, where no points exist after $x$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) End.** A backward difference uses the current point and the points *before* it, so it is the right choice near the **end** of a table, where no points exist after $x$.
 
    **Why it is right.** At the last table point $x_n$ you cannot look forward. The *backward difference* looks back:
 
@@ -473,6 +561,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Typical use of backward formulas: *extrapolating* a little beyond the last value (e.g. next year's population).
    - All these require equally spaced $x$ values.
 
+   </details>
+
 16. **Central difference formula for first derivative is:** *[nipu bhai mcq 673]*  
    (a) (f(x+h) − f(x))/h  
    (b) (f(x+h) − f(x−h))/(2h)  
@@ -480,7 +570,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: b — (f(x+h) − f(x−h))/(2h)  
-   explanation: **Correct answer: (b) (f(x+h) − f(x−h))/(2h).** The central difference takes the slope of the line joining the point just left of $x$ and the point just right of $x$; the gap between them is $2h$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) (f(x+h) − f(x−h))/(2h).** The central difference takes the slope of the line joining the point just left of $x$ and the point just right of $x$; the gap between them is $2h$.
 
    **Why it is right.** The derivative $f'(x)$ is the slope of the curve at $x$. The central difference estimates it with a symmetric pair of points:
 
@@ -504,6 +598,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    | $(f(x+h)-f(x-h))/(2h)$ | Central, 1st derivative | $O(h^2)$ |
    | $(f(x+h)-2f(x)+f(x-h))/h^2$ | Central, 2nd derivative | $O(h^2)$ |
 
+   </details>
+
 17. **Error in forward difference is proportional to:** *[nipu bhai mcq 673]*  
    (a) h  
    (b) h²  
@@ -511,7 +607,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 1/h
 
    answer: a — h  
-   explanation: **Correct answer: (a) h.** The forward difference $\frac{f(x+h) - f(x)}{h}$ has a truncation error of about $\frac{h}{2} f''(x)$, so the error is proportional to $h$ — it is a *first-order* method, $O(h)$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) h.** The forward difference $\frac{f(x+h) - f(x)}{h}$ has a truncation error of about $\frac{h}{2} f''(x)$, so the error is proportional to $h$ — it is a *first-order* method, $O(h)$.
 
    **Why it is right.** *Truncation error* is the error from cutting off a Taylor series. Write
 
@@ -536,6 +636,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Total error = truncation ($\propto h$) + round-off ($\propto 1/h$), so the best $h$ is neither too big nor too small.
    - "Order $p$" means: halving $h$ divides the error by about $2^p$.
 
+   </details>
+
 18. **Trapezoidal rule approximates function by:** *[nipu bhai mcq 673]*  
    (a) Straight line  
    (b) Quadratic curve  
@@ -543,7 +645,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: a — Straight line  
-   explanation: **Correct answer: (a) Straight line.** The trapezoidal rule joins the two end points of each strip with a straight line, so the area under the curve becomes the area of a trapezium (trapezoid).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Straight line.** The trapezoidal rule joins the two end points of each strip with a straight line, so the area under the curve becomes the area of a trapezium (trapezoid).
 
    **Why it is right.** To estimate $\int_a^b f(x)\,dx$, the rule replaces the curve by the straight line through $(a, f(a))$ and $(b, f(b))$ — a polynomial of degree 1. The area under that line is a trapezoid:
 
@@ -572,6 +678,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - All three are *Newton-Cotes* formulas (equally spaced points).
    - Composite trapezoidal error is $O(h^2)$.
 
+   </details>
+
 19. **Simpson’s 1/3 rule uses:** *[nipu bhai mcq 673]*  
    (a) 2 intervals  
    (b) 3 intervals  
@@ -579,7 +687,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 4 intervals
 
    answer: a — 2 intervals  
-   explanation: **Correct answer: (a) 2 intervals.** One application of Simpson's 1/3 rule covers **two** equal sub-intervals (three points $a$, $m$, $b$) and fits a parabola through those three points.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 2 intervals.** One application of Simpson's 1/3 rule covers **two** equal sub-intervals (three points $a$, $m$, $b$) and fits a parabola through those three points.
 
    **Why it is right.** A parabola (degree-2 polynomial) needs three points. With equal step $h$, the points $x_0, x_1, x_2$ make two sub-intervals. Integrating the parabola gives
 
@@ -603,6 +715,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Both rules give the **exact** answer for polynomials up to degree 3 (Python check: $\int_0^2 x^3dx = 4$ is reproduced exactly).
    - Python test on $\int_0^1 e^x dx$ with $n = 12$: trapezoidal error ≈ $10^{-3}$, Simpson's 1/3 error ≈ $4.6 \times 10^{-7}$.
 
+   </details>
+
 20. **Simpson’s 3/8 rule uses:** *[nipu bhai mcq 673]*  
    (a) 2 points  
    (b) 3 points  
@@ -610,7 +724,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 5 points
 
    answer: c — 4 points  
-   explanation: **Correct answer: (c) 4 points.** One application of Simpson's 3/8 rule fits a cubic polynomial through **four** equally spaced points, which make three sub-intervals.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 4 points.** One application of Simpson's 3/8 rule fits a cubic polynomial through **four** equally spaced points, which make three sub-intervals.
 
    **Why it is right.** A cubic (degree 3) needs four points to be fixed. With points $x_0, x_1, x_2, x_3$ and step $h$, integrating that cubic gives
 
@@ -637,6 +755,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Simpson's 1/3 needs an even $n$; Simpson's 3/8 needs $n$ divisible by 3; for other odd $n$, combine both.
    - Both Simpson rules have the same order ($O(h^4)$ globally); the 3/8 rule has a slightly larger error constant (3/80 vs 1/90 for one panel).
 
+   </details>
+
 21. **Error in trapezoidal rule is proportional to:** *[nipu bhai mcq 673]*  
    (a) h²  
    (b) h³  
@@ -644,7 +764,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) h
 
    answer: a — h²  
-   explanation: **Correct answer: (a) h².** For the composite trapezoidal rule the total error is $E = -\frac{(b-a)}{12}\,h^2 f''(\xi)$, so it is proportional to $h^2$. (The error on just *one* strip is proportional to $h^3$; if a question says "local" or "single interval", pick $h^3$.)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) h².** For the composite trapezoidal rule the total error is $E = -\frac{(b-a)}{12}\,h^2 f''(\xi)$, so it is proportional to $h^2$. (The error on just *one* strip is proportional to $h^3$; if a question says "local" or "single interval", pick $h^3$.)
 
    **Why it is right.** On one strip of width $h$, replacing the curve by a straight line causes an error of $-\frac{h^3}{12} f''(\xi)$ — this is the *local* error. Over $[a, b]$ there are $n = (b-a)/h$ strips. Adding $n$ local errors:
 
@@ -669,6 +793,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    | Euler (ODE) | $O(h^2)$ | $O(h)$ |
    | RK4 (ODE) | $O(h^5)$ | $O(h^4)$ |
 
+   </details>
+
 22. **Romberg integration is based on:** *[nipu bhai mcq 673]*  
    (a) Newton forward difference  
    (b) Richardson extrapolation  
@@ -676,7 +802,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) Gaussian elimination
 
    answer: b — Richardson extrapolation  
-   explanation: **Correct answer: (b) Richardson extrapolation.** Romberg integration takes trapezoidal-rule results for step sizes $h, h/2, h/4, \dots$ and combines them again and again with Richardson extrapolation to cancel the error terms.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Richardson extrapolation.** Romberg integration takes trapezoidal-rule results for step sizes $h, h/2, h/4, \dots$ and combines them again and again with Richardson extrapolation to cancel the error terms.
 
    **Why it is right.** *Richardson extrapolation* is a trick to remove the leading error term. If a method has error $\approx Ch^2$, then using steps $h$ and $h/2$:
 
@@ -696,6 +826,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Richardson extrapolation can be used with any method whose error has a known power of $h$ (also for numerical derivatives).
    - Gaussian quadrature chooses unequal "best" points; Newton-Cotes rules (trapezoidal, Simpson) use equal spacing.
 
+   </details>
+
 23. **Bisection method is:** *[nipu bhai mcq 673]*  
    (a) Iterative  
    (b) Direct  
@@ -703,7 +835,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: a — Iterative  
-   explanation: **Correct answer: (a) Iterative.** The bisection method repeats the same step — halve the interval and keep the half that still holds the root — until the interval is small enough, so it is an *iterative* method.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Iterative.** The bisection method repeats the same step — halve the interval and keep the half that still holds the root — until the interval is small enough, so it is an *iterative* method.
 
    **Why it is right.** An *iterative method* starts from a guess and improves it step by step; a *direct method* reaches the answer in a fixed, finite number of steps (like Gaussian elimination). Bisection:
    - start with $[a, b]$ where $f(a)$ and $f(b)$ have opposite signs,
@@ -725,6 +861,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Other names: *interval halving*, *Bolzano's method*.
    - Regula falsi (false position) is also bracketing; Newton-Raphson and secant are open methods (may fail to converge).
 
+   </details>
+
 24. **Condition for applying bisection method is:** *[nipu bhai mcq 673]*  
    (a) f(a)f(b) > 0  
    (b) f(a)f(b) < 0  
@@ -732,7 +870,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: b — f(a)f(b) < 0  
-   explanation: **Correct answer: (b) f(a)f(b) < 0.** Bisection needs $f(a)$ and $f(b)$ to have opposite signs; then, for a continuous $f$, the curve must cross zero somewhere between $a$ and $b$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) f(a)f(b) < 0.** Bisection needs $f(a)$ and $f(b)$ to have opposite signs; then, for a continuous $f$, the curve must cross zero somewhere between $a$ and $b$.
 
    **Why it is right.** The rule comes from the *Intermediate Value Theorem*: if $f$ is continuous on $[a, b]$ and $f(a)$ and $f(b)$ have opposite signs, then there is at least one $c$ in $(a, b)$ with $f(c) = 0$. "Opposite signs" is written compactly as $f(a) \cdot f(b) < 0$ (a positive times a negative is negative). At every step, bisection checks the same test on the two halves and keeps the half where the product is still negative.
 
@@ -751,6 +893,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Bisection cannot find a "touching" root like $x^2 = 0$, where the sign does not change.
    - Error after $n$ steps $\le (b-a)/2^n$.
 
+   </details>
+
 25. **Newton-Raphson method formula is:** *[nipu bhai mcq 673]*  
    (a) $x_{n+1} = x_n - f(x_n)/f'(x_n)$  
    (b) $x_{n+1} = (a+b)/2$  
@@ -758,7 +902,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: a — $x_{n+1} = x_n - f(x_n)/f'(x_n)$  
-   explanation: **Correct answer: (a) $x_{n+1} = x_n - f(x_n)/f'(x_n)$.** Newton-Raphson draws the tangent line at the current guess and takes the point where that tangent cuts the x-axis as the next guess.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) $x_{n+1} = x_n - f(x_n)/f'(x_n)$.** Newton-Raphson draws the tangent line at the current guess and takes the point where that tangent cuts the x-axis as the next guess.
 
    **Why it is right.** At the guess $x_n$, the tangent line is $y = f(x_n) + f'(x_n)(x - x_n)$. Setting $y = 0$ and solving for $x$ gives
 
@@ -781,6 +929,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Square root of $N$: $x_{n+1} = \frac{1}{2}\left(x_n + \frac{N}{x_n}\right)$.
    - Secant method replaces $f'(x_n)$ with the slope through the last two points.
 
+   </details>
+
 26. **Convergence of Newton-Raphson method is:** *[nipu bhai mcq 674]*  
    (a) Linear  
    (b) Quadratic  
@@ -788,7 +938,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: b — Quadratic  
-   explanation: **Correct answer: (b) Quadratic.** Near a simple root, Newton-Raphson's new error is about a constant times the *square* of the old error ($e_{n+1} \approx C e_n^2$), so its order of convergence is 2.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Quadratic.** Near a simple root, Newton-Raphson's new error is about a constant times the *square* of the old error ($e_{n+1} \approx C e_n^2$), so its order of convergence is 2.
 
    **Why it is right.** *Order of convergence* $p$ means $e_{n+1} \approx C\,e_n^{\,p}$, where $e_n$ is the error at step $n$. For Newton-Raphson, a Taylor expansion around the root $r$ gives
 
@@ -813,6 +967,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    | Secant | ≈ 1.618 (superlinear) | No | No |
    | Newton-Raphson | 2 (quadratic) | Yes | No |
 
+   </details>
+
 27. **Secant method does not require:** *[nipu bhai mcq 674]*  
    (a) Initial guess  
    (b) Derivative  
@@ -820,7 +976,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) Iteration
 
    answer: b — Derivative  
-   explanation: **Correct answer: (b) Derivative.** The secant method replaces the derivative $f'(x_n)$ in Newton's formula with the slope of the line through the last two points, so you never need to compute $f'(x)$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Derivative.** The secant method replaces the derivative $f'(x_n)$ in Newton's formula with the slope of the line through the last two points, so you never need to compute $f'(x)$.
 
    **Why it is right.** A *secant* is a straight line through two points of a curve. Using the two latest guesses $x_{n-1}$ and $x_n$:
 
@@ -842,6 +1002,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Newton-Raphson: 1 starting point, needs $f'$, order 2.
    - Per step, secant needs 1 new function value; Newton needs $f$ and $f'$.
 
+   </details>
+
 28. **Euler’s method is:** *[nipu bhai mcq 674]*  
    (a) First-order method  
    (b) Second-order method  
@@ -849,7 +1011,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: a — First-order method  
-   explanation: **Correct answer: (a) First-order method.** Euler's method has a global error proportional to the step size $h$ ($O(h)$), so it is a first-order method.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) First-order method.** Euler's method has a global error proportional to the step size $h$ ($O(h)$), so it is a first-order method.
 
    **Why it is right.** Euler's method solves an initial value problem $y' = f(x, y)$, $y(x_0) = y_0$. From the current point, it walks a small step $h$ along the tangent line:
 
@@ -878,6 +1044,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Euler = Runge-Kutta method of order 1.
    - Simple but needs a very small $h$ for good accuracy.
 
+   </details>
+
 29. **Modified Euler’s method is also called:** *[nipu bhai mcq 674]*  
    (a) Runge-Kutta 2nd order  
    (b) Runge-Kutta 4th order  
@@ -885,7 +1053,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) Gauss method
 
    answer: a — Runge-Kutta 2nd order  
-   explanation: **Correct answer: (a) Runge-Kutta 2nd order.** Modified Euler's method (also called *Heun's method*) uses two slope evaluations per step and has global error $O(h^2)$, so it is a second-order Runge-Kutta method (RK2).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Runge-Kutta 2nd order.** Modified Euler's method (also called *Heun's method*) uses two slope evaluations per step and has global error $O(h^2)$, so it is a second-order Runge-Kutta method (RK2).
 
    **Why it is right.** Plain Euler uses only the slope at the start of the step. Modified Euler improves this:
    - *Predictor*: take an Euler step to guess the end value, $\tilde{y} = y_n + h f(x_n, y_n)$.
@@ -906,6 +1078,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Some books call the *midpoint method* "modified Euler" too; it is also RK2.
    - Local error of RK2: $O(h^3)$; global error: $O(h^2)$.
 
+   </details>
+
 30. **Runge-Kutta 4th order is popular because:** *[nipu bhai mcq 674]*  
    (a) High accuracy  
    (b) Low cost  
@@ -913,7 +1087,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: c — Both  
-   explanation: **Correct answer: (c) Both.** Classical Runge-Kutta (RK4) gives fourth-order accuracy using only four simple function evaluations per step and no derivatives, so it balances high accuracy with a reasonable computing cost. (Some books stress only "high accuracy"; "low cost" here means cheap compared with other methods of the same accuracy, such as Taylor-series methods.)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Both.** Classical Runge-Kutta (RK4) gives fourth-order accuracy using only four simple function evaluations per step and no derivatives, so it balances high accuracy with a reasonable computing cost. (Some books stress only "high accuracy"; "low cost" here means cheap compared with other methods of the same accuracy, such as Taylor-series methods.)
 
    **Why it is right.** RK4 takes four slope samples inside each step and combines them with weights 1, 2, 2, 1:
 
@@ -934,6 +1112,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - RK methods are *single-step* methods: they need only the previous point, so they are *self-starting*.
    - Multi-step methods (Adams-Bashforth, Milne) often use RK4 to compute their first few starting values.
 
+   </details>
+
 31. **Local truncation error in Euler’s method is:** *[nipu bhai mcq 674]*  
    (a) O(h²)  
    (b) O(h)  
@@ -941,7 +1121,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) O(h⁴)
 
    answer: a — O(h²)  
-   explanation: **Correct answer: (a) O(h²).** In one step, Euler's method drops every Taylor-series term after the first derivative, and the first dropped term has $h^2$ in it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) O(h²).** In one step, Euler's method drops every Taylor-series term after the first derivative, and the first dropped term has $h^2$ in it.
 
    Euler's method solves an ordinary differential equation (ODE) $y' = f(x, y)$ step by step. From a known point it walks along the tangent line for a small distance $h$ (the *step size*):
 
@@ -970,6 +1154,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Rule: global order = local order − 1.
    - Euler is the simplest one-step method, but the least accurate.
 
+   </details>
+
 32. **Runge-Kutta 4th order local error is:** *[nipu bhai mcq 674]*  
    (a) O(h²)  
    (b) O(h³)  
@@ -977,7 +1163,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) O(h⁵)
 
    answer: d — O(h⁵)  
-   explanation: **Correct answer: (d) O(h⁵).** RK4 matches the Taylor series of the true solution up to the $h^4$ term, so the error in one step starts at $h^5$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) O(h⁵).** RK4 matches the Taylor series of the true solution up to the $h^4$ term, so the error in one step starts at $h^5$.
 
    The *Runge-Kutta 4th order method* (RK4) is a popular way to solve an ODE $y' = f(x, y)$. In every step it computes four slopes and takes a weighted average:
 
@@ -1002,6 +1192,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Euler = RK1, Heun / modified Euler = RK2, classical RK = RK4.
    - RK methods are *single-step* (self-starting); Adams and Milne methods are *multistep*.
 
+   </details>
+
 33. **Least square method is used to:** *[nipu bhai mcq 674]*  
    (a) Differentiate  
    (b) Integrate  
@@ -1009,7 +1201,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) Solve ODE
 
    answer: c — Curve fitting  
-   explanation: **Correct answer: (c) Curve fitting.** The least squares method finds the curve that best follows a set of data points.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Curve fitting.** The least squares method finds the curve that best follows a set of data points.
 
    Real data from experiments are noisy, so the points never lie exactly on one line or curve. *Curve fitting* means choosing a simple formula (a straight line, a parabola, an exponential) that passes as close as possible to all the points.
 
@@ -1028,6 +1224,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - *Interpolation* passes exactly through every point; *curve fitting* only passes close to them.
    - The method was given by Gauss and Legendre.
 
+   </details>
+
 34. **The normal equation in least square comes from:** *[nipu bhai mcq 674]*  
    (a) Minimizing sum of residuals  
    (b) Minimizing sum of squared residuals  
@@ -1035,7 +1233,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: b — Minimizing sum of squared residuals  
-   explanation: **Correct answer: (b) Minimizing sum of squared residuals.** The normal equations are what you get when you set the derivatives of $S = \sum e_i^2$ equal to zero.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Minimizing sum of squared residuals.** The normal equations are what you get when you set the derivatives of $S = \sum e_i^2$ equal to zero.
 
    Suppose we fit a straight line $y = a + bx$ to $n$ points. The *residual* of point $i$ is $e_i = y_i - (a + bx_i)$. The least squares method wants the smallest possible value of
 
@@ -1066,6 +1268,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - The least squares line always passes through the mean point $(\bar{x}, \bar{y})$.
    - In matrix form the normal equations are $A^T A\,x = A^T b$.
 
+   </details>
+
 35. **Least square fitting of straight line is:** *[nipu bhai mcq 674]*  
    (a) y = ax+b  
    (b) y = ax²+bx+c  
@@ -1073,7 +1277,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: a — y = ax+b  
-   explanation: **Correct answer: (a) y = ax + b.** A straight line is a polynomial of degree 1, and $y = ax + b$ is its general form.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) y = ax + b.** A straight line is a polynomial of degree 1, and $y = ax + b$ is its general form.
 
    In *least squares fitting of a straight line* (also called *linear regression*) we look for the slope $a$ and the intercept $b$ that make the sum of squared vertical gaps between the points and the line as small as possible. Because the line has only two unknown constants, we get two normal equations:
 
@@ -1103,6 +1311,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - The fitted line passes through $(\bar{x}, \bar{y})$.
    - The slope $a$ is the *regression coefficient of y on x*.
 
+   </details>
+
 36. **Least square fitting of exponential y=ae^bx is converted into:** *[nipu bhai mcq 674]*  
    (a) Linear form  
    (b) Quadratic form  
@@ -1110,7 +1320,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: a — Linear form  
-   explanation: **Correct answer: (a) Linear form.** Taking the natural log of both sides turns $y = ae^{bx}$ into a straight-line equation.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Linear form.** Taking the natural log of both sides turns $y = ae^{bx}$ into a straight-line equation.
 
    The curve $y = ae^{bx}$ is not a straight line, so the normal equations for a line cannot be used directly. The trick is to take $\ln$ (natural logarithm) of both sides:
 
@@ -1143,6 +1357,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
    - This trick fits the logs, so it minimises errors in $\ln y$, not in $y$ itself. It is a good, simple approximation.
 
+   </details>
+
 37. **Advantage of least squares is:** *[nipu bhai mcq 674]*  
    (a) Reduces random error effect  
    (b) Increases error  
@@ -1150,7 +1366,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: a — Reduces random error effect  
-   explanation: **Correct answer: (a) Reduces random error effect.** Least squares uses all the data points together, so random ups and downs in single measurements tend to cancel out.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Reduces random error effect.** Least squares uses all the data points together, so random ups and downs in single measurements tend to cancel out.
 
    Every measurement has *random error*: small, unpredictable mistakes that push a value a little too high or too low. If you draw a line through only two chosen points, any error in those two points goes straight into your answer. The least squares method instead balances **all** points at once by making the sum of squared residuals as small as possible. Points that are too high and points that are too low pull the line in opposite directions, so the noise is averaged out and the best overall trend remains.
 
@@ -1170,6 +1390,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - It cannot remove *systematic error* (a constant bias, such as a badly calibrated meter).
    - Least squares fitting ≠ interpolation: the fitted curve need not pass through any data point.
 
+   </details>
+
 38. **Which method always converges?** *[nipu bhai mcq 675]*  
    (a) Bisection  
    (b) Newton-Raphson  
@@ -1177,7 +1399,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: a — Bisection  
-   explanation: **Correct answer: (a) Bisection.** If the function is continuous and changes sign on the starting interval, bisection is guaranteed to converge to a root.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Bisection.** If the function is continuous and changes sign on the starting interval, bisection is guaranteed to converge to a root.
 
    The *bisection method* finds a root of $f(x) = 0$. You start with an interval $[a, b]$ where $f(a)$ and $f(b)$ have opposite signs. By the *Intermediate Value Theorem*, a continuous function must cross zero somewhere between them. Then:
 
@@ -1206,6 +1432,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
    - Bisection is the **slowest** but the **safest**.
 
+   </details>
+
 39. **Condition for stability in numerical ODE:** *[nipu bhai mcq 675]*  
    (a) Step size is very large  
    (b) Step size small  
@@ -1213,7 +1441,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: b — Step size small  
-   explanation: **Correct answer: (b) Step size small.** For ordinary explicit methods such as Euler's method, the step size $h$ must be small enough, or the numerical answer blows up.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Step size small.** For ordinary explicit methods such as Euler's method, the step size $h$ must be small enough, or the numerical answer blows up.
 
    *Stability* means that small errors (from rounding or from earlier steps) do not grow as the method marches forward. The standard test uses the equation $y' = \lambda y$ with $\lambda < 0$, whose true solution decays to zero. Euler's method gives
 
@@ -1236,6 +1468,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - A *stiff* equation has a very fast-decaying part that forces explicit methods to use tiny steps; implicit methods are used for stiff problems.
    - Small $h$ also reduces truncation error, but too small an $h$ increases round-off error.
 
+   </details>
+
 40. **Condition number of a matrix measures:** *[nipu bhai mcq 675]*  
    (a) Accuracy  
    (b) Stability  
@@ -1243,7 +1477,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: c — Sensitivity of solution  
-   explanation: **Correct answer: (c) Sensitivity of solution.** The condition number tells how much the solution $x$ of $Ax = b$ can change when the data $A$ or $b$ change a little.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Sensitivity of solution.** The condition number tells how much the solution $x$ of $Ax = b$ can change when the data $A$ or $b$ change a little.
 
    For a square, invertible matrix $A$, the *condition number* is
 
@@ -1269,6 +1507,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - In the 2-norm, κ = largest singular value ÷ smallest singular value.
    - Rule of thumb: you may lose about $\log_{10}\kappa$ correct digits.
 
+   </details>
+
 41. **Ill-conditioned system means:** *[nipu bhai mcq 675]*  
    (a) Large condition number  
    (b) Small condition number  
@@ -1276,7 +1516,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: a — Large condition number  
-   explanation: **Correct answer: (a) Large condition number.** A system is called ill-conditioned when its matrix has a large condition number, so tiny changes in the data cause big changes in the solution.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Large condition number.** A system is called ill-conditioned when its matrix has a large condition number, so tiny changes in the data cause big changes in the solution.
 
    The *condition number* $\kappa(A) = \|A\|\,\|A^{-1}\|$ measures how sensitive the solution of $Ax = b$ is to small changes in $A$ or $b$.
 
@@ -1296,6 +1540,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - The *Hilbert matrix* is the classic ill-conditioned example.
    - Singular matrix → κ = ∞.
 
+   </details>
+
 42. **Numerical method is said to be consistent if:** *[nipu bhai mcq 675]*  
    (a) Error → 0 when h → 0  
    (b) Error grows  
@@ -1303,7 +1549,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: a — Error → 0 when h → 0  
-   explanation: **Correct answer: (a) Error → 0 when h → 0.** A method is *consistent* when its truncation error disappears as the step size becomes smaller and smaller.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Error → 0 when h → 0.** A method is *consistent* when its truncation error disappears as the step size becomes smaller and smaller.
 
    A numerical method replaces an exact equation (such as an ODE or PDE) with a discrete formula that uses a step size $h$. The *local truncation error* is what is left over when you put the exact solution into that formula. The method is **consistent** if this error goes to zero as $h \to 0$ (for ODE methods: the error per step divided by $h$ tends to zero). In simple words, as the grid gets finer, the formula really becomes the original equation.
 
@@ -1325,6 +1575,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - **Lax equivalence theorem:** for a well-posed linear problem, consistency + stability ⇔ convergence.
    - Consistency alone is not enough; an unstable consistent method still fails.
 
+   </details>
+
 43. **Numerical method is stable if:** *[nipu bhai mcq 675]*  
    (a) Error grows rapidly  
    (b) Error does not grow  
@@ -1332,7 +1584,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: b — Error does not grow  
-   explanation: **Correct answer: (b) Error does not grow.** A numerical method is *stable* when small errors made at one step stay small (bounded) in later steps instead of being amplified.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Error does not grow.** A numerical method is *stable* when small errors made at one step stay small (bounded) in later steps instead of being amplified.
 
    Every computer calculation brings tiny errors: *round-off error* from limited digits, and *truncation error* from the method itself. A method repeats its formula many times, so an error made early is carried into every later step. If each step multiplies the old error by a number bigger than 1 in size, the error grows like $1.5, 2.25, 3.4, \dots$ and soon swamps the answer. That method is **unstable**. If the multiplier stays at most 1 in size, the error stays bounded, and the method is **stable**.
 
@@ -1349,6 +1605,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - *Unconditionally stable*: stable for any step size (implicit Euler, Crank–Nicolson).
    - Stability is about the **method**; conditioning is about the **problem**.
 
+   </details>
+
 44. **Order of accuracy of trapezoidal rule is:** *[nipu bhai mcq 675]*  
    (a) First order  
    (b) Second order  
@@ -1356,7 +1614,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) Fourth order
 
    answer: b — Second order  
-   explanation: **Correct answer: (b) Second order.** The composite trapezoidal rule has error proportional to $h^2$, so it is second-order accurate.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Second order.** The composite trapezoidal rule has error proportional to $h^2$, so it is second-order accurate.
 
    The *trapezoidal rule* estimates $\int_a^b f(x)\,dx$ by joining the end points of each strip with a straight line and adding the areas of the trapezoids:
 
@@ -1382,6 +1644,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    | Simpson's 1/3 | parabola (n even) | O(h⁴) | degree ≤ 3 |
    | Simpson's 3/8 | cubic (n multiple of 3) | O(h⁴) | degree ≤ 3 |
 
+   </details>
+
 45. **Order of accuracy of Simpson’s 1/3 rule is:** *[nipu bhai mcq 675]*  
    (a) O(h²)  
    (b) O(h³)  
@@ -1389,7 +1653,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) O(h)
 
    answer: c — O(h⁴)  
-   explanation: **Correct answer: (c) O(h⁴).** The composite Simpson's 1/3 rule has error proportional to $h^4$, so it is fourth-order accurate.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) O(h⁴).** The composite Simpson's 1/3 rule has error proportional to $h^4$, so it is fourth-order accurate.
 
    *Simpson's 1/3 rule* estimates an integral by fitting a **parabola** through every three neighbouring points (so the number of strips $n$ must be even):
 
@@ -1410,6 +1678,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Trapezoidal: any $n$; O(h²).
    - Halving $h$ divides the error by 4 (trapezoidal) or by 16 (Simpson).
 
+   </details>
+
 46. **Advantage of bisection method:** *[nipu bhai mcq 675]*  
    (a) Very fast  
    (b) Guaranteed convergence  
@@ -1417,7 +1687,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: b — Guaranteed convergence  
-   explanation: **Correct answer: (b) Guaranteed convergence.** As long as $f$ is continuous and $f(a)$, $f(b)$ have opposite signs, bisection always reaches a root.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Guaranteed convergence.** As long as $f$ is continuous and $f(a)$, $f(b)$ have opposite signs, bisection always reaches a root.
 
    The *bisection method* keeps a bracket $[a, b]$ that contains a root (the sign of $f$ changes across it). Each step it checks the midpoint and keeps the half where the sign change remains. The root can never escape the bracket, and the bracket width halves every step. So after $n$ steps:
 
@@ -1436,6 +1710,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Disadvantages: slow; needs a starting bracket with a sign change; cannot find a double root such as $x^2 = 0$ (no sign change); finds only one root if the interval has several.
    - Bisection and Regula Falsi are *bracketing* methods; Newton-Raphson and Secant are *open* methods.
 
+   </details>
+
 47. **Newton-Raphson may fail if:** *[nipu bhai mcq 675]*  
    (a) Initial guess is poor  
    (b) Derivative is zero  
@@ -1443,7 +1719,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) All above
 
    answer: d — All above  
-   explanation: **Correct answer: (d) All above.** Newton-Raphson can fail with a poor starting guess, with a zero derivative, and when the function is not continuous (or not smooth) near the root.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All above.** Newton-Raphson can fail with a poor starting guess, with a zero derivative, and when the function is not continuous (or not smooth) near the root.
 
    The *Newton-Raphson method* draws the tangent line at the current guess and takes the point where the tangent cuts the x-axis as the next guess:
 
@@ -1466,6 +1746,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - It needs $f'(x)$ every step; the Secant method avoids this (order ≈ 1.618).
    - Newton's square-root formula: $x_{n+1} = \frac{1}{2}\left(x_n + \frac{N}{x_n}\right)$.
 
+   </details>
+
 48. **Iterative methods are preferred for:** *[nipu bhai mcq 676]*  
    (a) Small systems  
    (b) Large systems  
@@ -1473,7 +1755,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: b — Large systems  
-   explanation: **Correct answer: (b) Large systems.** Iterative methods such as Jacobi and Gauss-Seidel are preferred for large systems, especially large *sparse* ones (where most matrix entries are zero).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Large systems.** Iterative methods such as Jacobi and Gauss-Seidel are preferred for large systems, especially large *sparse* ones (where most matrix entries are zero).
 
    There are two families of methods for solving $Ax = b$:
 
@@ -1494,6 +1780,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Gauss-Seidel also converges for symmetric positive definite matrices.
    - SOR (successive over-relaxation) speeds up Gauss-Seidel.
 
+   </details>
+
 49. **Least square method minimizes:** *[nipu bhai mcq 676]*  
    (a) Absolute error  
    (b) Maximum error  
@@ -1501,7 +1789,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: c — Sum of squared error  
-   explanation: **Correct answer: (c) Sum of squared error.** The least squares criterion picks the curve that makes $\sum e_i^2$, the sum of the squared residuals, as small as possible.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Sum of squared error.** The least squares criterion picks the curve that makes $\sum e_i^2$, the sum of the squared residuals, as small as possible.
 
    For each data point, the *residual* (error) is $e_i = y_i - f(x_i)$, the vertical gap between the observed value and the fitted curve. The least squares method chooses the constants of $f$ to minimise
 
@@ -1530,6 +1822,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
    - Least squares is sensitive to outliers because squaring enlarges big errors.
 
+   </details>
+
 50. **Truncation error arises due to:** *[nipu bhai mcq 675]*  
    (a) Approximating infinite series  
    (b) Limited storage  
@@ -1537,7 +1831,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None
 
    answer: a — Approximating infinite series  
-   explanation: **Correct answer: (a) Approximating infinite series.** Truncation error appears when an infinite (or very long) mathematical process is cut off after a finite number of steps.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Approximating infinite series.** Truncation error appears when an infinite (or very long) mathematical process is cut off after a finite number of steps.
 
    Many formulas in mathematics are exact only if you go on forever. For example,
 
@@ -1562,6 +1860,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Smaller step size $h$ → less truncation error but more steps → more round-off error. The total error is smallest at a medium $h$.
    - Absolute error = |true − approx|; relative error = absolute error ÷ |true|.
 
+   </details>
+
 ## Mathematical Logic (26)
 
 1. **Which of the following is/are tautology:** *[nipu bhai mcq 650]*  
@@ -1571,7 +1871,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) (a → b) → (b → c)
 
    answer: b — (a ∧ b) → (b ∨ c)  
-   explanation: **Correct answer: (b) (a ∧ b) → (b ∨ c).** Whenever the left side "a and b" is true, b is true, so the right side "b or c" is also true. The implication can never be false.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) (a ∧ b) → (b ∨ c).** Whenever the left side "a and b" is true, b is true, so the right side "b or c" is also true. The implication can never be false.
 
    A *tautology* is a formula that is true for **every** assignment of truth values. An implication $P \to Q$ is false only in one case: $P$ true and $Q$ false. So to test an implication, ask: "Can the left side be true while the right side is false?" If not, it is a tautology.
 
@@ -1596,6 +1900,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - $P \to Q \equiv \lnot P \lor Q$; it is false only for T → F.
    - Quick tautology pattern: $(P \land Q) \to P$ and $P \to (P \lor Q)$ are always true.
 
+   </details>
+
 2. **Let a. b. c. d be propositions. Assume that the equivalence a ↔ (b∨ ¬ b) and b ↔ c hold. Then the truth-value of the formula (a ∧ b) → (a ∧ c) ∨ d is always** *[nipu bhai mcq 651]*  
    (a) True  
    (b) Faise  
@@ -1603,7 +1909,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) Same as the truth-value of d
 
    answer: a — True  
-   explanation: **Correct answer: (a) True.** The first condition forces $a$ to be true, the second makes $b$ and $c$ equal, and then the formula reduces to $\lnot b \lor b \lor d$, which is always true.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) True.** The first condition forces $a$ to be true, the second makes $b$ and $c$ equal, and then the formula reduces to $\lnot b \lor b \lor d$, which is always true.
 
    This is GATE CS 2000. Use $P \to Q \equiv \lnot P \lor Q$.
 
@@ -1625,6 +1935,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - $P \to Q$ is false only when $P$ = T and $Q$ = F.
    - Precedence: $\lnot$, then $\land$, then $\lor$, then $\to$, then $\leftrightarrow$.
 
+   </details>
+
 3. **The following propositional statement is (P → (Q ∨ R)) ((P ∧ Q) → R)** *[nipu bhai mcq 651]*  
    (a) Satisfiable but not valid  
    (b) Valid  
@@ -1632,7 +1944,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None of the above
 
    answer: a — Satisfiable but not valid  
-   explanation: **Correct answer: (a) Satisfiable but not valid.** The statement $(P \to (Q \lor R)) \to ((P \land Q) \to R)$ is true for most assignments but false for $P$ = T, $Q$ = T, $R$ = F.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Satisfiable but not valid.** The statement $(P \to (Q \lor R)) \to ((P \land Q) \to R)$ is true for most assignments but false for $P$ = T, $Q$ = T, $R$ = F.
 
    This is GATE CS 2004. The printed question has lost the main "→" between the two brackets; the intended statement is $(P \to (Q \lor R)) \to ((P \land Q) \to R)$.
 
@@ -1660,6 +1976,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - $F$ is valid ⇔ $\lnot F$ is unsatisfiable.
    - To prove "not valid", one falsifying row is enough.
 
+   </details>
+
 4. **Consider the following well-formed formulae:** *[nipu bhai mcq 653]*  
    I. ∀x (P(x))
    II. ¬∃x (P(x))
@@ -1673,7 +1991,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) II and IV
 
    answer: a — I and III  
-   explanation: **Correct answer: (a) I and III.** As printed, formula I is $\forall x\,P(x)$, and formula III, $\lnot\exists x\,\lnot P(x)$, means exactly the same thing: "there is no x for which P fails" = "P holds for every x".
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) I and III.** As printed, formula I is $\forall x\,P(x)$, and formula III, $\lnot\exists x\,\lnot P(x)$, means exactly the same thing: "there is no x for which P fails" = "P holds for every x".
 
    The key tool is the pair of *De Morgan laws for quantifiers*. Pushing a NOT ($\lnot$) through a quantifier flips the quantifier:
 
@@ -1702,6 +2024,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - $\forall x\,P(x) \equiv \lnot\exists x\,\lnot P(x)$ and $\exists x\,P(x) \equiv \lnot\forall x\,\lnot P(x)$.
    - "Not all are P" = "some are not P".
 
+   </details>
+
 5. **Which one of the following is NOT logically equivalent to ¬∃x(∀y(α) ∀z(β))** *[nipu bhai mcq 654]*  
    (a) ∀x(∃z(¬β) → ∀y(α))  
    (b) ∀x(∃z(β) → ∃y(¬α))  
@@ -1709,7 +2033,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) ∀x(∃y(¬α) → ∃z(¬β))
 
    answer: a — ∀x(∃z(¬β) → ∀y(α))  
-   explanation: **Correct answer: (a) ∀x(∃z(¬β) → ∀y(α)).** This is the answer in the usual key for GATE CS 2013. Option (a) simplifies to "P or Q", while the given formula means "not both P and Q".
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) ∀x(∃z(¬β) → ∀y(α)).** This is the answer in the usual key for GATE CS 2013. Option (a) simplifies to "P or Q", while the given formula means "not both P and Q".
 
    The given formula is $\lnot\exists x\,(\forall y(\alpha) \land \forall z(\beta))$ (the printed question has lost the ∧). Let $P = \forall y(\alpha)$ and $Q = \forall z(\beta)$. Then $\lnot P = \exists y(\lnot\alpha)$ and $\lnot Q = \exists z(\lnot\beta)$.
 
@@ -1728,6 +2056,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - $\lnot(P \land Q) \equiv \lnot P \lor \lnot Q \equiv P \to \lnot Q \equiv Q \to \lnot P$.
    - $\lnot P \to Q \equiv P \lor Q$ (not the same as $\lnot P \lor \lnot Q$).
 
+   </details>
+
 6. **The CORRECT formula for the sentence, "not all rainy days are cold" is** *[nipu bhai mcq 654]*  
    (a) ∃d(Rainy (d)∧~Cold (d))  
    (b) ∀d(~Rainy (d)→Cold (d))  
@@ -1735,7 +2065,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) ∃d(Rainy (d)∧ Cold (d))
 
    answer: a — ∃d(Rainy (d)∧~Cold (d))  
-   explanation: **Correct answer: (a) ∃d(Rainy(d) ∧ ~Cold(d)).** "Not all rainy days are cold" means "there is at least one rainy day that is not cold".
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) ∃d(Rainy(d) ∧ ~Cold(d)).** "Not all rainy days are cold" means "there is at least one rainy day that is not cold".
 
    This is GATE CS 2014 (Set 3). Translate step by step:
 
@@ -1762,6 +2096,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
    - Rule: ∀ goes with →, ∃ goes with ∧.
 
+   </details>
+
 7. **Which one of the following is Not equivalent to p ↔ q?** *[nipu bhai mcq 654]*  
    (a) (¬p ∨ q) ∧ (p∨ ¬q)  
    (b) (¬p ∨ q) ∧ (p → q)  
@@ -1769,7 +2105,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) (¬p ∧ ¬q) ∨ (p ∧ q)
 
    answer: c — (¬p ∧ q) ∨ (p∧ ¬q)  
-   explanation: **Correct answer: (c) (¬p ∧ q) ∨ (p ∧ ¬q).** This is the exclusive-OR of p and q ($p \oplus q$), which is true exactly when p and q are **different** — the opposite of $p \leftrightarrow q$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) (¬p ∧ q) ∨ (p ∧ ¬q).** This is the exclusive-OR of p and q ($p \oplus q$), which is true exactly when p and q are **different** — the opposite of $p \leftrightarrow q$.
 
    $p \leftrightarrow q$ (the *biconditional*, "if and only if") is true when p and q have the **same** value. Compare every option with a truth table:
 
@@ -1791,6 +2131,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - $p \oplus q \equiv (p \land \lnot q) \lor (\lnot p \land q) \equiv \lnot(p \leftrightarrow q)$ — this is XOR.
    - $p \to q \equiv \lnot p \lor q \equiv \lnot q \to \lnot p$ (contrapositive).
 
+   </details>
+
 8. **Consider the first-order logic sentence F: ∀x(∃y R(x, y)). Assuming non-empty logical domains, which of the sentences below are implied by F?** *[nipu bhai mcq 655]*  
    I. ∃y(∃x R(x, y))
    II. ∃y(∀x R(x, y))
@@ -1803,7 +2145,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) II and III only
 
    answer: b — I and IV only  
-   explanation: **Correct answer: (b) I and IV only.** "Every x has some y with R(x, y)" implies that some pair is related (I), and it is exactly the same as "no x is related to nothing" (IV).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) I and IV only.** "Every x has some y with R(x, y)" implies that some pair is related (I), and it is exactly the same as "no x is related to nothing" (IV).
 
    F is $\forall x\,\exists y\,R(x, y)$: for every x you can find at least one y with R(x, y). (This is GATE CS 2017 Set 1; GATE also states that domains are non-empty.)
 
@@ -1820,6 +2166,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Mixed quantifiers ($\forall\exists$ vs $\exists\forall$) cannot be swapped.
    - Example: "everyone loves someone" ($\forall x\exists y$) is weaker than "someone is loved by everyone" ($\exists y\forall x$).
 
+   </details>
+
 9. **Let p, q and r be propositions and the expression (p → q) → r be a contradiction. Then, the expression (r → p) → g is** *[nipu bhai mcq 655]*  
    (a) A tautology  
    (b) A contradiction  
@@ -1827,7 +2175,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) Always TRUE when a is TRUE
 
    answer: d — Always TRUE when a is TRUE  
-   explanation: **Correct answer: (d) Always TRUE when q is TRUE.** (The printed "g" and "a" are typos for q.) Since $r$ must be false, $(r \to p) \to q$ reduces to just $q$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Always TRUE when q is TRUE.** (The printed "g" and "a" are typos for q.) Since $r$ must be false, $(r \to p) \to q$ reduces to just $q$.
 
    This is GATE CS 2017 (Set 1). Use the rule: $X \to Y$ is false **only** when $X$ = T and $Y$ = F.
 
@@ -1857,6 +2209,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - T → Y = Y.
    - $X \to Y \equiv \lnot X \lor Y$.
 
+   </details>
+
 10. **Which of the following propositions is tautology?** *[nipu bhai mcq 752]*  
    (a) (p v q)→q  
    (b) p v (q→p)  
@@ -1864,7 +2218,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) Both (b) & (c)
 
    answer: c — p v (p→q)  
-   explanation: **Correct answer: (c) p ∨ (p → q).** If p is true, the first part is true. If p is false, then $p \to q$ is true. Either way the whole formula is true.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) p ∨ (p → q).** If p is true, the first part is true. If p is false, then $p \to q$ is true. Either way the whole formula is true.
 
    A *tautology* is a formula that is true for every assignment of truth values. Use $p \to q \equiv \lnot p \lor q$:
 
@@ -1894,6 +2252,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - *Contrapositive*: $(p \to q) \leftrightarrow (\lnot q \to \lnot p)$ is a tautology.
    - Quick test: try to make the formula false; if you cannot, it is a tautology.
 
+   </details>
+
 11. **Which of the proposition is p^ (~ p v q) is** *[nipu bhai mcq 752]*  
    (a) A tautology  
    (b) A contradiction  
@@ -1901,7 +2261,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) All of above
 
    answer: c — Logically equivalent to p ^ q  
-   explanation: **Correct answer: (c) Logically equivalent to p ∧ q.** Using the distributive law, p ∧ (¬p ∨ q) simplifies to p ∧ q.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Logically equivalent to p ∧ q.** Using the distributive law, p ∧ (¬p ∨ q) simplifies to p ∧ q.
 
    **Why it is right**
 
@@ -1933,6 +2297,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Absorption-style results: p ∧ (¬p ∨ q) ≡ p ∧ q and p ∨ (¬p ∧ q) ≡ p ∨ q.
    - Absorption laws: p ∧ (p ∨ q) ≡ p and p ∨ (p ∧ q) ≡ p.
 
+   </details>
+
 12. **Which of the following is/are tautology?** *[nipu bhai mcq 752]*  
    (a) a v b → b ^ c  
    (b) a ^ b → b v c  
@@ -1940,7 +2306,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None of these
 
    answer: b — a ^ b → b v c  
-   explanation: **Correct answer: (b) a ∧ b → b ∨ c.** If a ∧ b is true, then b is true, so b ∨ c is also true. The implication can never be false, so it is a tautology.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) a ∧ b → b ∨ c.** If a ∧ b is true, then b is true, so b ∨ c is also true. The implication can never be false, so it is a tautology.
 
    **Why it is right**
 
@@ -1960,6 +2330,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Standard tautologies: p ∧ q → p (simplification), p → p ∨ q (addition), (p ∧ (p → q)) → q (modus ponens).
    - p → q ≡ ¬p ∨ q, so (a ∧ b) → (b ∨ c) ≡ ¬a ∨ ¬b ∨ b ∨ c, which contains ¬b ∨ b and is therefore always true.
 
+   </details>
+
 13. **What can we correctly say about proposition P1:** *[nipu bhai mcq 752]*  
    P1 : (p v ˥q) ^ (q →r) v (r v p) [nipu bhai mcq 752]
 
@@ -1969,7 +2341,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) If p as true and q is true and r is false, then P1 is true
 
    answer: c — If p is true and q is false and r is false, the P1 is true  
-   explanation: **Correct answer (book key): (c) If p is true, q is false and r is false, then P1 is true.** Putting p = T, q = F, r = F makes P1 true. (Note: options (b) and (d) are also true statements, so this question has more than one correct option; the key marks (c).)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer (book key): (c) If p is true, q is false and r is false, then P1 is true.** Putting p = T, q = F, r = F makes P1 true. (Note: options (b) and (d) are also true statements, so this question has more than one correct option; the key marks (c).)
 
    **Why it is right**
 
@@ -2003,6 +2379,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Every tautology is satisfiable, but not every satisfiable formula is a tautology.
    - F is valid exactly when ¬F is unsatisfiable.
 
+   </details>
+
 14. **˥(P → Q) is equivalent to** *[nipu bhai mcq 752]*  
    (a) P ^ ˥Q  
    (b) P ^ Q  
@@ -2010,7 +2388,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None of these
 
    answer: a — P ^ ˥Q  
-   explanation: **Correct answer: (a) P ∧ ¬Q.** P → Q is false only when P is true and Q is false, so its negation says exactly "P is true and Q is false".
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) P ∧ ¬Q.** P → Q is false only when P is true and Q is false, so its negation says exactly "P is true and Q is false".
 
    **Why it is right**
 
@@ -2040,6 +2422,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - ¬(P ∧ Q) ≡ ¬P ∨ ¬Q and ¬(P ∨ Q) ≡ ¬P ∧ ¬Q (De Morgan).
    - Example: the negation of "If it rains, I stay home" is "It rains and I do not stay home".
 
+   </details>
+
 15. **In propositional logic , which of the following is equivalent to p → q?** *[nipu bhai mcq 752]*  
    (a) ~p → q  
    (b) ~p v q  
@@ -2047,7 +2431,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) p →q
 
    answer: b — ~p v q  
-   explanation: **Correct answer: (b) ¬p ∨ q.** p → q is false only when p is true and q is false, and ¬p ∨ q has exactly the same truth table.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) ¬p ∨ q.** p → q is false only when p is true and q is false, and ¬p ∨ q has exactly the same truth table.
 
    **Why it is right**
 
@@ -2080,6 +2468,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - The converse and the inverse are equivalent to each other.
    - p ↔ q ≡ (p → q) ∧ (q → p).
 
+   </details>
+
 16. **Which of the following is TRUE about formulae in Conjunctive Normal Form?** *[nipu bhai mcq 652]*  
    (a) For any formula, there is a truth assignment for which at least half the clauses evaluate to true.  
    (b) For any formula, there is a truth assignment for a which all the clauses evaluate to true.  
@@ -2087,7 +2477,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None of the above
 
    answer: a — For any formula, there is a truth assignment for which at least half the clauses evaluate to true.  
-   explanation: **Correct answer: (a) For any formula, there is a truth assignment for which at least half the clauses evaluate to true.** Any assignment or its exact opposite always satisfies at least half of the clauses.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) For any formula, there is a truth assignment for which at least half the clauses evaluate to true.** Any assignment or its exact opposite always satisfies at least half of the clauses.
 
    **Why it is right**
 
@@ -2114,6 +2508,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - SAT (is a CNF satisfiable?) is NP-complete; 2-SAT is solvable in polynomial time.
    - A clause is true if at least one of its literals is true; the whole CNF is true only if every clause is true.
 
+   </details>
+
 17. **If the proposition ¬p ⇒ q is true, then the truth value of the proposition ¬ p ∨ (p ⇒ q), where ¬ is negation, '∨' is inclusive or and '⇒' is implication, is** *[nipu bhai mcq 650]*  
    (a) True  
    (b) Multiple valued  
@@ -2121,7 +2517,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) Cannot be determined
 
    answer: d — Cannot be determined  
-   explanation: **Correct answer: (d) Cannot be determined.** Knowing ¬p → q is true leaves three possible rows, and ¬p ∨ (p → q) is true in two of them but false in one.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Cannot be determined.** Knowing ¬p → q is true leaves three possible rows, and ¬p ∨ (p → q) is true in two of them but false in one.
 
    **Why it is right**
 
@@ -2151,6 +2551,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Method for "if X is true, find the value of Y": keep only the rows where X is T, then check Y in those rows. All T → True; all F → False; mixed → cannot be determined.
    - The same idea works for any "given X, find Y" question: it is a mini truth-table search.
 
+   </details>
+
 18. **A logical binary relation, is defined as follows:** *[nipu bhai mcq 652]*  
    | A | B | A ⊕ B |
    |---|---|---|
@@ -2166,7 +2568,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) ~ (~A ⊙ B)
 
    answer: d — ~ (~A ⊙ B)  
-   explanation: **Correct answer: (d) ~(~A ⊙ B).** From the table, A ⊙ B ≡ A ∨ ¬B, so ~(~A ⊙ B) ≡ ~(¬A ∨ ¬B) ≡ A ∧ B.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) ~(~A ⊙ B).** From the table, A ⊙ B ≡ A ∨ ¬B, so ~(~A ⊙ B) ≡ ~(¬A ∨ ¬B) ≡ A ∧ B.
 
    (The table header prints the operator as ⊕ and the question text drops the symbol, but it is the same operator ⊙ used in the options.)
 
@@ -2199,6 +2605,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - NOT has higher precedence than any binary operator.
    - This is GATE CS 2006, Question 28.
 
+   </details>
+
 19. **The binary operation is defined as follows:** *[nipu bhai mcq 653]*  
    | P | Q | P → B |
    |---|---|---|
@@ -2214,7 +2622,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) ¬ P → ¬ Q
 
    answer: b — P → ¬Q  
-   explanation: **Correct answer: (b) P → ¬Q** (with "→" meaning the custom operator from the table). From the table, P → Q here means P ∨ ¬Q, so P → ¬Q ≡ P ∨ ¬¬Q ≡ P ∨ Q.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) P → ¬Q** (with "→" meaning the custom operator from the table). From the table, P → Q here means P ∨ ¬Q, so P → ¬Q ≡ P ∨ ¬¬Q ≡ P ∨ Q.
 
    **Why it is right**
 
@@ -2241,6 +2653,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - For the usual implication, P → Q ≡ ¬P ∨ Q and ¬P → Q ≡ P ∨ Q.
    - This is GATE CS 2009, Question 24 (answer B).
 
+   </details>
+
 20. **Let P: We should be honest., Q: We should be dedicated., R: We should be overconfident. Then ‘We should be honest or dedicated but not overconfident.’ is best represented by?** *[nipu bhai mcq 661]*  
    (a) ~P V ~Q V R  
    (b) P ∧ ~Q ∧ R  
@@ -2248,7 +2662,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) P V Q ∧ ~R
 
    answer: d — P V Q ∧ ~R  
-   explanation: **Correct answer: (d) P ∨ Q ∧ ¬R**, read as (P ∨ Q) ∧ ¬R. "Honest or dedicated" is P ∨ Q, "but" means AND, and "not overconfident" is ¬R.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) P ∨ Q ∧ ¬R**, read as (P ∨ Q) ∧ ¬R. "Honest or dedicated" is P ∨ Q, "but" means AND, and "not overconfident" is ¬R.
 
    **Why it is right**
 
@@ -2283,6 +2701,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - "but" always becomes AND in logic.
    - "q is necessary for p" means p → q; "p is sufficient for q" also means p → q.
 
+   </details>
+
 21. **Which of the following is De-Morgan’s law?** *[nipu bhai mcq 661]*  
    (a) P ∧ (Q v R) Ξ (P ∧ Q) v (P ∧ R)  
    (b) ~(P ∧ R) Ξ ~P v ~R, ~(P v R) Ξ ~P ∧ ~R  
@@ -2290,7 +2710,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None of the mentioned
 
    answer: b — ~(P ∧ R) Ξ ~P v ~R, ~(P v R) Ξ ~P ∧ ~R  
-   explanation: **Correct answer: (b) ¬(P ∧ R) ≡ ¬P ∨ ¬R, ¬(P ∨ R) ≡ ¬P ∧ ¬R.** De Morgan's laws tell us how a NOT moves inside a bracket: it flips AND into OR (and OR into AND) and negates each part.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) ¬(P ∧ R) ≡ ¬P ∨ ¬R, ¬(P ∨ R) ≡ ¬P ∧ ¬R.** De Morgan's laws tell us how a NOT moves inside a bracket: it flips AND into OR (and OR into AND) and negates each part.
 
    **Why it is right**
 
@@ -2326,6 +2750,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Double negation: ¬¬P ≡ P.
    - In Boolean algebra: (AB)' = A' + B' and (A + B)' = A'B'.
 
+   </details>
+
 22. **If P is always against the testimony of Q, then the compound statement P→(P v ~Q) is a ______** *[nipu bhai mcq 661]*  
    (a) Tautology  
    (b) Contradiction  
@@ -2333,7 +2759,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None of the mentioned
 
    answer: a — Tautology  
-   explanation: **Correct answer: (a) Tautology.** P → (P ∨ ¬Q) is true in every row, whatever the relation between P and Q.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Tautology.** P → (P ∨ ¬Q) is true in every row, whatever the relation between P and Q.
 
    **Why it is right**
 
@@ -2365,6 +2795,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - (p ∧ q) → p is the *simplification* rule; also a tautology.
    - Negation of a tautology is a contradiction, and vice versa.
 
+   </details>
+
 23. **Which of the following satisfies commutative law?** *[nipu bhai mcq 661]*  
    (a) ∧  
    (b) v  
@@ -2372,7 +2804,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) All of the entioned
 
    answer: d — All of the entioned  
-   explanation: **Correct answer: (d) All of the mentioned.** AND (∧), OR (∨) and the biconditional (↔) all give the same result when their two operands are swapped.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the mentioned.** AND (∧), OR (∨) and the biconditional (↔) all give the same result when their two operands are swapped.
 
    **Why it is right**
 
@@ -2401,6 +2837,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
    - Q → P is the *converse* of P → Q; they are not equivalent.
 
+   </details>
+
 24. **The statement,” Every comedian is funny” where C(x) is “x is a comedian” and F (x) is “x is funny” and the domain consists of all people.** *[nipu bhai mcq 661]*  
    (a) ∃ x(C(x) ∧ F (x))  
    (b) ∀ x(C(x) ∧ F (x))  
@@ -2408,7 +2846,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) ∀ x(C(x) → F (x))
 
    answer: d — ∀ x(C(x) → F (x))  
-   explanation: **Correct answer: (d) ∀x (C(x) → F(x)).** "Every comedian is funny" means: for every person x, **if** x is a comedian, **then** x is funny.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) ∀x (C(x) → F(x)).** "Every comedian is funny" means: for every person x, **if** x is a comedian, **then** x is funny.
 
    **Why it is right**
 
@@ -2434,6 +2876,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - ∀ pairs with →; ∃ pairs with ∧.
    - ¬∀x P(x) ≡ ∃x ¬P(x) and ¬∃x P(x) ≡ ∀x ¬P(x) (De Morgan for quantifiers).
 
+   </details>
+
 25. **“Everyone wants to learn cosmology.” This argument may be true for which domains?** *[nipu bhai mcq 661]*  
    (a) All students in your cosmology class  
    (b) All the cosmology learning students in the world  
@@ -2441,7 +2885,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None of the mentioned
 
    answer: c — Both of the mentioned  
-   explanation: **Correct answer: (c) Both of the mentioned.** The statement ∀x W(x) ("everyone wants to learn cosmology") is true in any domain where every member wants to learn cosmology, and both listed domains fit that description.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Both of the mentioned.** The statement ∀x W(x) ("everyone wants to learn cosmology") is true in any domain where every member wants to learn cosmology, and both listed domains fit that description.
 
    **Why it is right**
 
@@ -2466,6 +2914,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Changing the domain can change the truth value: ∀x (x > 0) is true when the domain is the positive integers, but false when the domain is all integers (x = −1 is a counterexample).
    - If the domain is empty, ∀x P(x) is true and ∃x P(x) is false.
 
+   </details>
+
 26. **(A V ¬(A) V (q V T) is a __________** *[nipu bhai mcq 661]*  
    (a) Tautology  
    (b) Contradiction  
@@ -2473,7 +2923,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None of the mentioned
 
    answer: a — Tautology  
-   explanation: **Correct answer: (a) Tautology.** A ∨ ¬A is always true, and q ∨ T is also always true, so their OR is always true.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Tautology.** A ∨ ¬A is always true, and q ∨ T is also always true, so their OR is always true.
 
    **Why it is right**
 
@@ -2500,6 +2954,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Complement laws: P ∨ ¬P ≡ T and P ∧ ¬P ≡ F.
    - An OR is a tautology if any one part is a tautology; an AND is a contradiction if any one part is a contradiction.
 
+   </details>
+
 ## Set Theory (11)
 
 1. **Let S be an infinite set and S₁, S₂, ..... Sₙ be sets such that S₁ ∪ S₂ ∪ ..... ∪Sₙ = S. Then** *[nipu bhai mcq 656]*  
@@ -2509,7 +2965,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) Not more than one the sets S₁ is an infinite set.
 
    answer: c — At least one of sets S₁ is infinite.  
-   explanation: **Correct answer: (c) At least one of the sets Sᵢ is infinite.** A union of finitely many finite sets is always finite, so if S is infinite, at least one piece must be infinite.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) At least one of the sets Sᵢ is infinite.** A union of finitely many finite sets is always finite, so if S is infinite, at least one piece must be infinite.
 
    **Why it is right**
 
@@ -2530,6 +2990,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - A countable union of countable sets is countable (e.g. ℚ is countable).
    - ℕ, ℤ and ℚ are countably infinite; ℝ is uncountable.
 
+   </details>
+
 2. **Let A be a finite set of size n. The number of elements in the power set of A × A is** *[nipu bhai mcq 656]*  
    (a) 2^(2^n)  
    (b) 2^(n²)  
@@ -2537,7 +2999,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 2ⁿ
 
    answer: b — 2^(n²)  
-   explanation: **Correct answer: (b) 2^(n²).** A × A has n × n = n² ordered pairs, and a set with n² elements has 2^(n²) subsets.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 2^(n²).** A × A has n × n = n² ordered pairs, and a set with n² elements has 2^(n²) subsets.
 
    **Why it is right**
 
@@ -2566,6 +3032,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    | Symmetric relations | 2^(n(n+1)/2) |
    | Elements of P(P(A)) | 2^(2ⁿ) |
 
+   </details>
+
 3. **The number of elements in the power set P(S) of the set S {(ϕ), 1, (2, 3)} is:** *[nipu bhai mcq 656]*  
    (a) 2  
    (b) 4  
@@ -2573,7 +3041,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None of these
 
    answer: c — 8  
-   explanation: **Correct answer: (c) 8.** S = {ϕ, 1, {2, 3}} has 3 elements, so its power set has 2³ = 8 elements.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 8.** S = {ϕ, 1, {2, 3}} has 3 elements, so its power set has 2³ = 8 elements.
 
    **Why it is right**
 
@@ -2606,6 +3078,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - A set written inside a set counts as a single element.
    - This is GATE CS 1995 (Q1.20).
 
+   </details>
+
 4. **Suppose X and Yare sets and |X| and |Y| are their respective cardinalities. It is given that there are exactly 97 functions from X to Y. From this one can conclude that** *[nipu bhai mcq 656]*  
    (a) |X| = 1, |Y| = 97  
    (b) |X| = 97, |Y| = 1  
@@ -2613,7 +3087,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None of the above
 
    answer: a — |X| = 1, |Y| = 97  
-   explanation: **Correct answer: (a) |X| = 1, |Y| = 97.** The number of functions from X to Y is |Y|^|X|. Since 97 is prime, |Y|^|X| = 97 is possible only with |Y| = 97 and |X| = 1.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) |X| = 1, |Y| = 97.** The number of functions from X to Y is |Y|^|X|. Since 97 is prime, |Y|^|X| = 97 is possible only with |Y| = 97 and |X| = 1.
 
    **Why it is right**
 
@@ -2643,6 +3121,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
    - This is GATE CS 1996, Question 1.3.
 
+   </details>
+
 5. **Suppose A is a finite set with n elements. The number of elements in the Largest equivalence relation of A is** *[nipu bhai mcq 657]*  
    (a) n  
    (b) n²  
@@ -2650,7 +3130,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) n + 1
 
    answer: b — n²  
-   explanation: **Correct answer: (b) n².** The largest equivalence relation on A is A × A itself, which contains all n × n = n² ordered pairs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) n².** The largest equivalence relation on A is A × A itself, which contains all n × n = n² ordered pairs.
 
    **Why it is right**
 
@@ -2680,6 +3164,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
    - Equivalence relations correspond one-to-one with partitions of A. The number of equivalence relations on n elements is the Bell number Bₙ (B₃ = 5, B₄ = 15).
 
+   </details>
+
 6. **The number of functions from an m element set to an n element set is** *[nipu bhai mcq 657]*  
    (a) m + n  
    (b) mⁿ  
@@ -2687,7 +3173,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) m \* n
 
    answer: c — nᵐ  
-   explanation: **Correct answer: (c) nᵐ.** Each of the m elements of the first set can be sent to any of the n elements of the second set, independently, so there are n × n × … × n (m times) = nᵐ functions.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) nᵐ.** Each of the m elements of the first set can be sent to any of the n elements of the second set, independently, so there are n × n × … × n (m times) = nᵐ functions.
 
    **Why it is right**
 
@@ -2713,6 +3203,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Relations from A to B: 2^(mn).
    - Count the functions from a 3-element set to a 2-element set: 2³ = 8; from a 2-element set to a 3-element set: 3² = 9.
 
+   </details>
+
 7. **The number of binary relations on a set with n elements is** *[nipu bhai mcq 657]*  
    (a) n²  
    (b) 2n  
@@ -2720,7 +3212,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) None of these
 
    answer: d — None of these  
-   explanation: **Correct answer: (d) None of these.** The number of binary relations on an n-element set is 2^(n²). That value is not among the printed options — option (c) is printed as 2^(2^n), which is a different number.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) None of these.** The number of binary relations on an n-element set is 2^(n²). That value is not among the printed options — option (c) is printed as 2^(2^n), which is a different number.
 
    **Why it is right**
 
@@ -2754,6 +3250,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    | Reflexive and symmetric | 2^(n(n−1)/2) |
    | Asymmetric | 3^(n(n−1)/2) |
 
+   </details>
+
 8. **The binary relation S = f(empty set) on set A = {1, 2, 3} is** *[nipu bhai mcq 657]*  
    (a) Neither reflexive nor symmetric  
    (b) Symmetric and reflexive  
@@ -2761,7 +3259,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) Transitive and symmetric
 
    answer: d — Transitive and symmetric  
-   explanation: **Correct answer: (d) Transitive and symmetric.** The empty relation has no pairs, so the "if" part of the symmetric and transitive rules never happens — both hold *vacuously*. It is not reflexive because (1,1), (2,2), (3,3) are missing.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Transitive and symmetric.** The empty relation has no pairs, so the "if" part of the symmetric and transitive rules never happens — both hold *vacuously*. It is not reflexive because (1,1), (2,2), (3,3) are missing.
 
    **Why it is right**
 
@@ -2793,6 +3295,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - The empty relation on the empty set is reflexive too (nothing to check), so it is an equivalence relation.
    - This is GATE CS 2002, Question 42 (answer D).
 
+   </details>
+
 9. **What is the cardinality of the set of integers X defined below? X = |n| 1 ≤ n ≤ 123, n is not divisible by 2, 3 or 51** *[nipu bhai mcq 658]*  
    (a) 28  
    (b) 33  
@@ -2800,7 +3304,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 44
 
    answer: b — 33  
-   explanation: **Correct answer: (b) 33.** Out of 1 to 123, the numbers divisible by 2, 3 or 5 number 90 (by inclusion–exclusion), so 123 − 90 = 33 numbers are divisible by none of them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 33.** Out of 1 to 123, the numbers divisible by 2, 3 or 5 number 90 (by inclusion–exclusion), so 123 − 90 = 33 numbers are divisible by none of them.
 
    (The printed "51" at the end is a misprint of "5}". The set is X = {n : 1 ≤ n ≤ 123, n not divisible by 2, 3 or 5}.)
 
@@ -2842,6 +3350,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Euler's totient uses the same idea: φ(30) = 30 × (1 − 1/2)(1 − 1/3)(1 − 1/5) = 8.
    - Quick check: 8 of every 30 consecutive numbers are coprime to 30, so 1…120 gives 4 × 8 = 32, and 121 adds one more (121 = 11²) — total 33.
 
+   </details>
+
 10. **Let S be a set of n elements. The number of ordered pairs in the largest and the smallest equivalence relations on Sare** *[nipu bhai mcq 658]*  
    (a) n and n  
    (b) n² and n  
@@ -2849,7 +3359,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) n and 1
 
    answer: b — n² and n  
-   explanation: **Correct answer: (b) n² and n.** The largest equivalence relation is S × S with n² ordered pairs; the smallest is the identity relation {(a, a)} with n ordered pairs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) n² and n.** The largest equivalence relation is S × S with n² ordered pairs; the smallest is the identity relation {(a, a)} with n ordered pairs.
 
    **Why it is right**
 
@@ -2873,6 +3387,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Equivalence classes are disjoint and their union is S.
    - This is ISRO CS 2017, Question 1.
 
+   </details>
+
 11. **If set A and B have 3 and 4 elements respectively then the number of subsets of set (A X B) is?** *[nipu bhai mcq 661]*  
    (a) 1024  
    (b) 2048  
@@ -2880,7 +3396,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 4096
 
    answer: d — 4096  
-   explanation: **Correct answer: (d) 4096.** A × B has 3 × 4 = 12 ordered pairs, and a set with 12 elements has 2¹² = 4096 subsets.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 4096.** A × B has 3 × 4 = 12 ordered pairs, and a set with 12 elements has 2¹² = 4096 subsets.
 
    **Why it is right**
 
@@ -2904,6 +3424,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Number of functions from A to B = |B|^|A| = 4³ = 64.
    - Powers of 2 to know: 2⁸ = 256, 2⁹ = 512, 2¹⁰ = 1024, 2¹¹ = 2048, 2¹² = 4096.
 
+   </details>
+
 ## Permutation, Combination & Probability (11)
 
 1. **If a task can be done in m ways and another independent task can be done in n ways, how many total ways can both tasks be done?** *[nipu bhai mcq 660]*  
@@ -2913,7 +3435,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) m ÷ n
 
    answer: b — m × n  
-   explanation: **Correct answer: (b) m × n.** By the *multiplication principle*, when one task has m ways and a second independent task has n ways, doing both (one after the other) can be done in m × n ways.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) m × n.** By the *multiplication principle*, when one task has m ways and a second independent task has n ways, doing both (one after the other) can be done in m × n ways.
 
    **Why it is right**
 
@@ -2936,6 +3462,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    | Combination (order does not matter) | choose r of n | ⁿCᵣ = n!/(r!(n − r)!) |
    | With repetition (order matters) | r positions, n choices each | nʳ |
 
+   </details>
+
 2. **How many 3-letter words (no meaning needed) can be formed from the letters A, B, C if repetition is allowed?** *[nipu bhai mcq 660]*  
    (a) 6  
    (b) 9  
@@ -2943,7 +3471,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 3
 
    answer: c — 27  
-   explanation: **Correct answer: (c) 27.** Each of the 3 positions can be filled with any of the 3 letters (repetition allowed), so there are 3 × 3 × 3 = 3³ = 27 words.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 27.** Each of the 3 positions can be filled with any of the 3 letters (repetition allowed), so there are 3 × 3 × 3 = 3³ = 27 words.
 
    **Why it is right**
 
@@ -2974,6 +3506,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - 3-letter words from A, B, C: 27 with repetition, 6 without.
    - 4-digit PINs from 0–9 with repetition: 10⁴ = 10,000.
 
+   </details>
+
 3. **How many 3-digit numbers can be formed using digits 1 to 5 without repetition?** *[nipu bhai mcq 660]*  
    (a) 60  
    (b) 125  
@@ -2981,7 +3515,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 10
 
    answer: a — 60  
-   explanation: **Correct answer: (a) 60.** The hundreds place has 5 choices, the tens place 4 (one digit is used), the units place 3, so 5 × 4 × 3 = 60.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 60.** The hundreds place has 5 choices, the tens place 4 (one digit is used), the units place 3, so 5 × 4 × 3 = 60.
 
    **Why it is right**
 
@@ -3006,6 +3544,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - With repetition from 1–5: 5³ = 125.
    - How many of the 60 are even? The units digit must be 2 or 4 (2 choices), then 4 × 3 for the rest: 2 × 4 × 3 = 24.
 
+   </details>
+
 4. **Let A and B be any two arbitrary events, then, which one of the following is true?** *[nipu bhai mcq 659]*  
    (a) P(A ∩ B) = P(A) P(B)  
    (b) P(A ∪ B) = P(A) + P(B)  
@@ -3013,7 +3553,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) P(A ∪ B) < RP(A) + P(B)
 
    answer: c — P(A|B) = P(A ∩n B)/P(B)  
-   explanation: **Correct answer: (c) P(A|B) = P(A ∩ B)/P(B).** This is the definition of *conditional probability*, so it is true for any two events A and B, as long as P(B) > 0. (The "∩n" in the printed option is a typo for ∩.)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) P(A|B) = P(A ∩ B)/P(B).** This is the definition of *conditional probability*, so it is true for any two events A and B, as long as P(B) > 0. (The "∩n" in the printed option is a typo for ∩.)
 
    **Why it is right**
 
@@ -3039,6 +3583,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - If A and B are independent, then P(A|B) = P(A).
    - In general P(A|B) ≠ P(B|A).
 
+   </details>
+
 5. **A bag contains 10 white balls and 15 black balls. Two balls are drawn in succession. The probability that one of them is black and the other is white is** *[nipu bhai mcq 659]*  
    (a) 2/3  
    (b) 4/5  
@@ -3046,7 +3592,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 1/3
 
    answer: c — 1/2  
-   explanation: **Correct answer: (c) 1/2.** Two balls drawn one after another (without putting the first back) are the same as choosing 2 balls out of 25. Favourable picks are 10 × 15 = 150 out of C(25, 2) = 300, so the probability is 150/300 = 1/2.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 1/2.** Two balls drawn one after another (without putting the first back) are the same as choosing 2 balls out of 25. Favourable picks are 10 × 15 = 150 out of C(25, 2) = 300, so the probability is 150/300 = 1/2.
 
    **Step-by-step**
 
@@ -3078,6 +3628,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Check: 3/20 + 7/20 + 1/2 = 1. The three cases (WW, BB, one of each) cover everything.
    - With replacement, each draw is independent: multiply the single-draw probabilities.
 
+   </details>
+
 6. **Two dice are thrown simultaneously. The probability that at least one of them will have 6 facing up is** *[nipu bhai mcq 659]*  
    (a) 1/36  
    (b) 1/3  
@@ -3085,7 +3637,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 11/36
 
    answer: d — 11/36  
-   explanation: **Correct answer: (d) 11/36.** Use the complement: P(at least one 6) = 1 − P(no 6 at all) = 1 − (5/6 × 5/6) = 1 − 25/36 = 11/36.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 11/36.** Use the complement: P(at least one 6) = 1 − P(no 6 at all) = 1 − (5/6 × 5/6) = 1 − 25/36 = 11/36.
 
    **Why it is right**
 
@@ -3117,6 +3673,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
    - "At least one" questions are almost always fastest with 1 − P(none).
 
+   </details>
+
 7. **The probability that top and bottom cards of a randomly shuffled deck are both aces is** *[nipu bhai mcq 659]*  
    (a) 4/52 × 4/52  
    (b) 4/52 × 3/52  
@@ -3124,7 +3682,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 4/52 × 4/51
 
    answer: c — 4/52 × 3/51  
-   explanation: **Correct answer: (c) 4/52 × 3/51.** The top card is an ace with probability 4/52. After that, only 3 aces remain among the other 51 cards, so the bottom card is an ace with probability 3/51.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 4/52 × 3/51.** The top card is an ace with probability 4/52. After that, only 3 aces remain among the other 51 cards, so the bottom card is an ace with probability 3/51.
 
    **Why it is right**
 
@@ -3149,6 +3711,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - P(a face card) = 12/52 = 3/13.
    - Without replacement, reduce both the "good" count and the total by one each time.
 
+   </details>
+
 8. **E, and E, are events in a probability space satisfying the following constraints:** *[nipu bhai mcq 659]*  
    - Pr(E₁) = Pr(E₂)
    - Pr(E₁ ∪ E₂) = 1
@@ -3161,7 +3725,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 1
 
    answer: d — 1  
-   explanation: **Correct answer: (d) 1.** Let Pr(E₁) = Pr(E₂) = p. Independence gives Pr(E₁ ∩ E₂) = p², so p + p − p² = 1, which means (p − 1)² = 0 and p = 1. (This is GATE CSE 2000; the "E," in the question is a typo for E₁, E₂.)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 1.** Let Pr(E₁) = Pr(E₂) = p. Independence gives Pr(E₁ ∩ E₂) = p², so p + p − p² = 1, which means (p − 1)² = 0 and p = 1. (This is GATE CSE 2000; the "E," in the question is a typo for E₁, E₂.)
 
    **Step-by-step**
 
@@ -3189,6 +3757,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - If A and B are independent, then A and B′ (complement of B), A′ and B, and A′ and B′ are also independent.
    - For independent events: Pr(A ∪ B) = 1 − Pr(A′)·Pr(B′). Here that is 1 − (1 − p)² = 1, which again forces p = 1.
 
+   </details>
+
 9. **In how many ways can you choose 2 shirts from 5 shirts?** *[nipu bhai mcq 660]*  
    (a) 10  
    (b) 25  
@@ -3196,7 +3766,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 20
 
    answer: a — 10  
-   explanation: **Correct answer: (a) 10.** Picking 2 shirts is a selection, so order does not matter. Use a combination: C(5, 2) = 10.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 10.** Picking 2 shirts is a selection, so order does not matter. Use a combination: C(5, 2) = 10.
 
    **Why it is right**
 
@@ -3224,6 +3798,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - C(n, 0) = C(n, n) = 1, and C(n, 1) = n.
    - Key words: "arrange", "order", "rank" → permutation; "choose", "select", "committee", "team" → combination.
 
+   </details>
+
 10. **If in a bits string of {0,1}, of length 4, such that no two ones are together. Then the total number of such possible strings are?** *[nipu bhai mcq 661]*  
    (a) 1  
    (b) 5  
@@ -3231,7 +3807,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 4
 
    answer: none of the printed options is correct — see the explanation  
-   explanation: **Correct answer: none of the options — the true count is 8.** The book's answer (c) 7 forgets the string 0000, which has no 1s at all and so certainly has "no two ones together".
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: none of the options — the true count is 8.** The book's answer (c) 7 forgets the string 0000, which has no 1s at all and so certainly has "no two ones together".
 
    **Step-by-step (list them all)**
 
@@ -3265,6 +3845,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Strings of length n with exactly k ones = C(n, k).
    - Exactly k ones with no two adjacent = C(n − k + 1, k). For n = 4, k = 2: C(3, 2) = 3.
 
+   </details>
+
 11. **Two unbiased coins are tossed. Probability of getting at least one Head?** *[nipu bhai mcq 764]*  
    (a) 1/4  
    (b) 1/2  
@@ -3272,7 +3854,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 1
 
    answer: c — 3/4  
-   explanation: **Correct answer: (c) 3/4.** Two coins give 4 equally likely outcomes: HH, HT, TH, TT. Three of them (HH, HT, TH) have at least one Head, so P = 3/4.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 3/4.** Two coins give 4 equally likely outcomes: HH, HT, TH, TT. Three of them (HH, HT, TH) have at least one Head, so P = 3/4.
 
    **Why it is right**
 
@@ -3298,6 +3884,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
    - P(exactly k heads in n tosses) = C(n, k)/2ⁿ.
 
+   </details>
+
 ## Basic Arithmetic (9)
 
 1. **Find the value of (0.2 \* 0.2 \* 0.2).** *[nipu bhai mcq clouditorg exam]*  
@@ -3307,7 +3895,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 0.0008
 
    answer: c — 0.008  
-   explanation: **Correct answer: (c) 0.008.** 0.2 × 0.2 × 0.2 = 0.008, because 2 × 2 × 2 = 8 and the three factors have 1 + 1 + 1 = 3 decimal places in total.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 0.008.** 0.2 × 0.2 × 0.2 = 0.008, because 2 × 2 × 2 = 8 and the three factors have 1 + 1 + 1 = 3 decimal places in total.
 
    **Why it is right**
 
@@ -3332,6 +3924,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - (0.5)² = 0.25, (0.5)³ = 0.125.
    - Squaring a decimal doubles its decimal places; cubing triples them.
 
+   </details>
+
 2. **What is the LCM of 12, 18, and 24?** *[nipu bhai mcq clouditorg exam]*  
    (a) 36  
    (b) 48  
@@ -3339,7 +3933,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 96
 
    answer: c — 72  
-   explanation: **Correct answer: (c) 72.** 72 is the smallest number that 12, 18 and 24 all divide exactly: 72 ÷ 12 = 6, 72 ÷ 18 = 4, 72 ÷ 24 = 3.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 72.** 72 is the smallest number that 12, 18 and 24 all divide exactly: 72 ÷ 12 = 6, 72 ÷ 18 = 4, 72 ÷ 24 = 3.
 
    **Why it is right (prime factor method)**
 
@@ -3364,6 +3962,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - The LCM is always a multiple of the largest number; the HCF always divides the smallest number.
    - LCM of fractions = LCM of numerators / HCF of denominators.
 
+   </details>
+
 3. **Which of the following is a prime number?** *[nipu bhai mcq clouditorg exam]*  
    (a) 51  
    (b) 87  
@@ -3371,7 +3971,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 97
 
    answer: d — 97  
-   explanation: **Correct answer: (d) 97.** 97 has no divisor other than 1 and itself. The other three numbers are composite: 51 = 3 × 17, 87 = 3 × 29, 91 = 7 × 13.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 97.** 97 has no divisor other than 1 and itself. The other three numbers are composite: 51 = 3 × 17, 87 = 3 × 29, 91 = 7 × 13.
 
    **Why it is right**
 
@@ -3397,6 +4001,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Common "fake primes": 51, 57 (3 × 19), 87, 91, 119 (7 × 17), 133 (7 × 19).
    - Divisible by 3 if the digit sum is divisible by 3.
 
+   </details>
+
 4. **Solve: 5 + 5 / 5 \* 5 - 5** *[nipu bhai mcq clouditorg exam]*  
    (a) 0  
    (b) 5  
@@ -3404,7 +4010,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 10
 
    answer: b — 5  
-   explanation: **Correct answer: (b) 5.** By BODMAS, division and multiplication come before addition and subtraction: 5 + (5 ÷ 5) × 5 − 5 = 5 + 1 × 5 − 5 = 5 + 5 − 5 = 5.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 5.** By BODMAS, division and multiplication come before addition and subtraction: 5 + (5 ÷ 5) × 5 − 5 = 5 + 1 × 5 − 5 = 5 + 5 − 5 = 5.
 
    **Step-by-step**
 
@@ -3428,6 +4038,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - "Division before multiplication" is a myth: they have equal priority and go left to right. Example: 8 ÷ 2 × 4 = 4 × 4 = 16, not 1.
    - Most programming languages (C, Java, Python) follow the same precedence: `*`, `/`, `%` before `+`, `-`, left to right.
 
+   </details>
+
 5. **What is the square root of 0.0016?** *[nipu bhai mcq clouditorg exam]*  
    (a) 0.4  
    (b) 0.04  
@@ -3435,7 +4047,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 4
 
    answer: b — 0.04  
-   explanation: **Correct answer: (b) 0.04.** 0.04 × 0.04 = 0.0016, so √0.0016 = 0.04.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 0.04.** 0.04 × 0.04 = 0.0016, so √0.0016 = 0.04.
 
    **Why it is right**
 
@@ -3458,6 +4074,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - √0.16 = 0.4, √1.44 = 1.2, √0.000144 = 0.012.
    - Quick check: always square your answer to see if you get back the original number.
 
+   </details>
+
 6. **How many minutes are there in 2/5 of an hour?** *[nipu bhai mcq clouditorg exam]*  
    (a) 12  
    (b) 20  
@@ -3465,7 +4083,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 30
 
    answer: c — 24  
-   explanation: **Correct answer: (c) 24.** 1 hour = 60 minutes, and 2/5 of 60 = (60 ÷ 5) × 2 = 12 × 2 = 24 minutes.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 24.** 1 hour = 60 minutes, and 2/5 of 60 = (60 ÷ 5) × 2 = 12 × 2 = 24 minutes.
 
    **Why it is right**
 
@@ -3490,6 +4112,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - 1 hour = 60 minutes = 3600 seconds; 1 day = 1440 minutes = 86400 seconds.
    - To change minutes to hours, divide by 60: 24 min = 24/60 = 2/5 hour.
 
+   </details>
+
 7. **Which of the following is a prime number?** *[nipu bhai mcq 659]*  
    (a) 4  
    (b) 6  
@@ -3497,7 +4121,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 7
 
    answer: d — 7  
-   explanation: **Correct answer: (d) 7.** 7 has exactly two divisors, 1 and 7, so it is prime. 4, 6 and 9 all have more divisors.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 7.** 7 has exactly two divisors, 1 and 7, so it is prime. 4, 6 and 9 all have more divisors.
 
    **Why it is right**
 
@@ -3517,6 +4145,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - *Twin primes* differ by 2: (3, 5), (5, 7), (11, 13), (17, 19).
    - There are 25 primes below 100.
 
+   </details>
+
 8. **What is Euler's Totient Function φ(9)?** *[nipu bhai mcq 660]*  
    (φ(n) = count of numbers < n that are relatively prime to n)
 
@@ -3526,7 +4156,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 5
 
    answer: b — 6  
-   explanation: **Correct answer: (b) 6.** The numbers below 9 that share no common factor with 9 are 1, 2, 4, 5, 7, 8 — six numbers. So φ(9) = 6.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 6.** The numbers below 9 that share no common factor with 9 are 1, 2, 4, 5, 7, 8 — six numbers. So φ(9) = 6.
 
    **Why it is right**
 
@@ -3557,6 +4191,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - In RSA, φ(n) = (p − 1)(q − 1) for n = p × q.
    - Euler's theorem: if gcd(a, n) = 1, then a^φ(n) ≡ 1 (mod n).
 
+   </details>
+
 9. **What is the greatest common divisor (GCD) of 12 and 18?** *[nipu bhai mcq 660]*  
    (a) 6  
    (b) 12  
@@ -3564,7 +4200,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 2
 
    answer: a — 6  
-   explanation: **Correct answer: (a) 6.** The divisors of 12 are 1, 2, 3, 4, 6, 12 and those of 18 are 1, 2, 3, 6, 9, 18. The largest one in both lists is 6.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 6.** The divisors of 12 are 1, 2, 3, 4, 6, 12 and those of 18 are 1, 2, 3, 6, 9, 18. The largest one in both lists is 6.
 
    **Why it is right**
 
@@ -3586,6 +4226,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - If GCD(a, b) = 1, a and b are *co-prime*.
    - GCD of fractions = GCD of numerators / LCM of denominators.
 
+   </details>
+
 ## Analytical Reasoning (7)
 
 1. **Book : Cover :: Painting : ?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
@@ -3595,7 +4237,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) Frame
 
    answer: d — Frame  
-   explanation: **Correct answer: (d) Frame.** A cover goes around and protects a book; in the same way, a frame goes around and protects a painting.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Frame.** A cover goes around and protects a book; in the same way, a frame goes around and protects a painting.
 
    **Why it is right**
 
@@ -3619,6 +4265,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
    - Always state the relationship in a short sentence ("A is the cover of B") and test every option with that exact sentence.
 
+   </details>
+
 2. **12 : 144 :: 15 : ?** *[nipu bhai mcq clouditorg exam]*  
    (a) 215  
    (b) 250  
@@ -3626,7 +4274,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 225
 
    answer: d — 225  
-   explanation: **Correct answer: (d) 225.** The second number is the square of the first: 12² = 144, so 15² = 225.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 225.** The second number is the square of the first: 12² = 144, so 15² = 225.
 
    **Why it is right**
 
@@ -3648,6 +4300,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Common rules in number analogies: square (n²), cube (n³), n² ± 1, n(n + 1), n² + n.
    - Cubes worth knowing: 2³ = 8, 3³ = 27, 4³ = 64, 5³ = 125, 6³ = 216, 7³ = 343.
 
+   </details>
+
 3. **13 : 169 :: 17 : ?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) 259  
    (b) 279  
@@ -3655,7 +4309,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 289
 
    answer: d — 289  
-   explanation: **Correct answer: (d) 289.** The second number is the square of the first: 13² = 169, so 17² = 289.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 289.** The second number is the square of the first: 13² = 169, so 17² = 289.
 
    **Why it is right**
 
@@ -3678,6 +4336,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - A perfect square never ends in 2, 3, 7 or 8.
    - Shortcut: (a + b)² = a² + 2ab + b². Example: 17² = (10 + 7)² = 100 + 140 + 49 = 289.
 
+   </details>
+
 4. **What comes next in the series 2, 6, 12, 20, 30, ?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) 44  
    (b) 36  
@@ -3685,7 +4345,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 40
 
    answer: c — 42  
-   explanation: **Correct answer: (c) 42.** The differences between terms are 4, 6, 8, 10, so the next difference is 12 and the next term is 30 + 12 = 42.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 42.** The differences between terms are 4, 6, 8, 10, so the next difference is 12 and the next term is 30 + 12 = 42.
 
    **Why it is right**
 
@@ -3715,6 +4379,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
    - First try the differences; if the differences form a simple pattern, extend them.
 
+   </details>
+
 5. **Pen : Write :: Knife : ?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) Sharp  
    (b) Steel  
@@ -3722,7 +4388,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) Kitchen
 
    answer: c — Cut  
-   explanation: **Correct answer: (c) Cut.** A pen is the tool used to write; a knife is the tool used to cut. The relationship is "tool : its main function".
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Cut.** A pen is the tool used to write; a knife is the tool used to cut. The relationship is "tool : its main function".
 
    **Why it is right**
 
@@ -3748,6 +4418,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
    - Keep the same *type* of relation: a function-word answer for a function-word pair, not a quality, material or place.
 
+   </details>
+
 6. **What comes next in the series 3, 8, 15, 24, 35, ?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 46  
    (b) 50  
@@ -3755,7 +4427,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 48
 
    answer: d — 48  
-   explanation: **Correct answer: (d) 48.** Each term is one less than a perfect square: 2² − 1, 3² − 1, …, 6² − 1 = 35, so the next term is 7² − 1 = 48.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 48.** Each term is one less than a perfect square: 2² − 1, 3² − 1, …, 6² − 1 = 35, so the next term is 7² − 1 = 48.
 
    **Why it is right**
 
@@ -3780,6 +4456,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - n² + 1: 2, 5, 10, 17, 26, 37, 50.
    - n(n + 1): 2, 6, 12, 20, 30, 42, 56.
 
+   </details>
+
 7. **What comes next in the series B, E, H, K, ?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) O  
    (b) L  
@@ -3787,7 +4465,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) M
 
    answer: c — N  
-   explanation: **Correct answer: (c) N.** Each letter is 3 places after the previous one: B(2) → E(5) → H(8) → K(11) → N(14).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) N.** Each letter is 3 places after the previous one: B(2) → E(5) → H(8) → K(11) → N(14).
 
    **Why it is right**
 
@@ -3811,6 +4493,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Reverse position (Z = 1, A = 26) = 27 − normal position.
    - Common letter-series gaps: +1, +2, +3, alternating gaps (+1, +2, +1, +2), or two series mixed together (1st, 3rd, 5th letters form one series).
 
+   </details>
+
 ## Algebra (5)
 
 1. **The Newton-Raphson iteration formula is:** *[nipu bhai mcq clouditorg exam]*  
@@ -3820,7 +4504,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) x1 = x0 - f'(x0)/f(x0)
 
    answer: b — x1 = x0 - f(x0)/f'(x0)  
-   explanation: **Correct answer: (b) x₁ = x₀ − f(x₀)/f′(x₀).** Newton-Raphson draws the tangent line at x₀ and takes the point where that tangent crosses the x-axis as the next, better guess x₁.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) x₁ = x₀ − f(x₀)/f′(x₀).** Newton-Raphson draws the tangent line at x₀ and takes the point where that tangent crosses the x-axis as the next, better guess x₁.
 
    **Why it is right**
 
@@ -3853,6 +4541,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Newton-Raphson fails or struggles when f′(x₀) = 0 (tangent is flat).
    - For √N, Newton-Raphson gives xₙ₊₁ = (xₙ + N/xₙ)/2.
 
+   </details>
+
 2. **The bisection method requires that f(a) and f(b):** *[nipu bhai mcq clouditorg exam]*  
    (a) Are equal  
    (b) Are both positive  
@@ -3860,7 +4550,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) Are both zero
 
    answer: c — Have opposite signs  
-   explanation: **Correct answer: (c) Have opposite signs.** If f is continuous and f(a) and f(b) have opposite signs (f(a)·f(b) < 0), the curve must cross the x-axis between a and b, so a root lies inside [a, b].
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Have opposite signs.** If f is continuous and f(a) and f(b) have opposite signs (f(a)·f(b) < 0), the curve must cross the x-axis between a and b, so a root lies inside [a, b].
 
    **Why it is right**
 
@@ -3889,6 +4583,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - No derivative is needed (unlike Newton-Raphson).
    - Regula falsi uses the same sign condition but cuts at the chord's x-intercept instead of the midpoint.
 
+   </details>
+
 3. **Simpson's 1/3 rule requires the number of sub-intervals to be:** *[nipu bhai mcq clouditorg exam]*  
    (a) Odd  
    (b) A multiple of 3  
@@ -3896,7 +4592,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) Prime
 
    answer: c — Even  
-   explanation: **Correct answer: (c) Even.** Simpson's 1/3 rule fits one parabola over every **two** sub-intervals (three points), so the sub-intervals must pair up — their number n must be even.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Even.** Simpson's 1/3 rule fits one parabola over every **two** sub-intervals (three points), so the sub-intervals must pair up — their number n must be even.
 
    **Why it is right**
 
@@ -3926,6 +4626,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Simpson's 1/3 rule is exact for polynomials up to degree 3.
    - Weights pattern in 1/3 rule: 1, 4, 2, 4, 2, …, 4, 1.
 
+   </details>
+
 4. **If x + y = 12 and x - y = 2, what is the value of xy?** *[nipu bhai mcq clouditorg exam]*  
    (a) 35  
    (b) 30  
@@ -3933,7 +4635,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 20
 
    answer: a — 35  
-   explanation: **Correct answer: (a) 35.** Adding the two equations gives 2x = 14, so x = 7 and y = 5. Then xy = 7 × 5 = 35.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 35.** Adding the two equations gives 2x = 14, so x = 7 and y = 5. Then xy = 7 × 5 = 35.
 
    **Step-by-step**
 
@@ -3959,6 +4665,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - (x + y)² + (x − y)² = 2(x² + y²). Here: 144 + 4 = 148, so x² + y² = 74.
    - x² − y² = (x + y)(x − y) = 12 × 2 = 24.
 
+   </details>
+
 5. **The set (1, 2, 3, 5, 7, 8, 9) under multiplication modulo 10 is not a group. Given below are four possible reasons. Which one of them is false?** *[nipu bhai mcq 657]*  
    (a) It is not closed  
    (b) 2 does not have an inverse  
@@ -3966,7 +4674,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 8 does not have an inverse
 
    answer: c — 3 does not have an inverse  
-   explanation: **Correct answer: (c) "3 does not have an inverse" is the false reason.** 3 × 7 = 21 ≡ 1 (mod 10), so 7 is the inverse of 3. The other three reasons are genuinely true. (This is GATE CSE 2006.)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) "3 does not have an inverse" is the false reason.** 3 × 7 = 21 ≡ 1 (mod 10), so 7 is the inverse of 3. The other three reasons are genuinely true. (This is GATE CSE 2006.)
 
    **Why it is right**
 
@@ -3997,6 +4709,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - {1, 3, 7, 9} under multiplication mod 10 **is** a group (all co-prime to 10). Its size is φ(10) = 4.
    - Integers mod n under multiplication form a group only for the elements co-prime to n.
 
+   </details>
+
 ## Geometry (4)
 
 1. **If the radius of a circle is doubled, its area becomes how many times?** *[nipu bhai mcq clouditorg exam]*  
@@ -4006,7 +4720,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 8 times
 
    answer: c — 4 times  
-   explanation: **Correct answer: (c) 4 times.** Area = πr². If r becomes 2r, the new area is π(2r)² = 4πr², which is 4 times the old area.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 4 times.** Area = πr². If r becomes 2r, the new area is π(2r)² = 4πr², which is 4 times the old area.
 
    **Why it is right**
 
@@ -4030,6 +4748,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - If the radius increases by 10%, the area increases by 21% (1.1² = 1.21).
    - If the radius is halved, the area becomes 1/4.
 
+   </details>
+
 2. **The sum of the interior angles of a triangle is:** *[nipu bhai mcq clouditorg exam]*  
    (a) 90°  
    (b) 180°  
@@ -4037,7 +4757,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 360°
 
    answer: b — 180°  
-   explanation: **Correct answer: (b) 180°.** In every triangle, the three inside (interior) angles always add up to exactly 180°.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 180°.** In every triangle, the three inside (interior) angles always add up to exactly 180°.
 
    **Why it is right**
 
@@ -4060,6 +4784,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    | Exterior angle of a triangle | equals the sum of the two opposite interior angles |
    | Each interior angle of a regular $n$-gon | $\frac{(n-2)\times180°}{n}$ |
 
+   </details>
+
 3. **A rectangle has a length of 10cm and width of 5cm. What is its perimeter?** *[nipu bhai mcq clouditorg exam]*  
    (a) 15cm  
    (b) 30cm  
@@ -4067,7 +4793,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 25cm
 
    answer: b — 30cm  
-   explanation: **Correct answer: (b) 30cm.** The perimeter of a rectangle is $2 \times (\text{length} + \text{width}) = 2 \times (10 + 5) = 30$ cm.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 30cm.** The perimeter of a rectangle is $2 \times (\text{length} + \text{width}) = 2 \times (10 + 5) = 30$ cm.
 
    **Why it is right**
 
@@ -4093,6 +4823,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
    - If the perimeter is fixed, the square gives the largest area among rectangles.
 
+   </details>
+
 4. **The base and height of a triangle are 12cm and 8cm respectively. Find the area.** *[nipu bhai mcq clouditorg exam]*  
    (a) 96 sq cm  
    (b) 48 sq cm  
@@ -4100,7 +4832,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 20 sq cm
 
    answer: b — 48 sq cm  
-   explanation: **Correct answer: (b) 48 sq cm.** Area of a triangle $= \frac{1}{2} \times \text{base} \times \text{height} = \frac{1}{2} \times 12 \times 8 = 48$ sq cm.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 48 sq cm.** Area of a triangle $= \frac{1}{2} \times \text{base} \times \text{height} = \frac{1}{2} \times 12 \times 8 = 48$ sq cm.
 
    **Why it is right**
 
@@ -4124,6 +4860,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    | Equilateral triangle (side $a$) | $\frac{\sqrt{3}}{4} a^2$ |
    | Three sides known (Heron's formula) | $\sqrt{s(s-a)(s-b)(s-c)}$, where $s = \frac{a+b+c}{2}$ |
 
+   </details>
+
 ## Percentage, Profit & Loss (3)
 
 1. **A person buys a product for 500 TK and sells it for 600 TK. What is the percentage of profit?** *[nipu bhai mcq clouditorg exam]*  
@@ -4133,7 +4871,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 25%
 
    answer: c — 20%  
-   explanation: **Correct answer: (c) 20%.** Profit is 600 − 500 = 100 TK, and profit percent is always measured on the cost price: $\frac{100}{500} \times 100 = 20\%$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 20%.** Profit is 600 − 500 = 100 TK, and profit percent is always measured on the cost price: $\frac{100}{500} \times 100 = 20\%$.
 
    **Why it is right**
 
@@ -4158,6 +4900,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    | CP from SP and profit $x\%$ | $SP \times \frac{100}{100 + x}$ |
    | Discount % | on the marked price, not on CP |
 
+   </details>
+
 2. **What is 25% of 25% of 400?** *[nipu bhai mcq clouditorg exam]*  
    (a) 25  
    (b) 50  
@@ -4165,7 +4909,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 100
 
    answer: a — 25  
-   explanation: **Correct answer: (a) 25.** Take 25% twice: 25% of 400 is 100, and 25% of 100 is 25.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 25.** Take 25% twice: 25% of 400 is 100, and 25% of 100 is 25.
 
    **Why it is right**
 
@@ -4188,6 +4936,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - $x\%$ of $y$ equals $y\%$ of $x$ (for example, 8% of 50 = 50% of 8 = 4).
    - An increase of $a\%$ followed by $b\%$ gives a net change of $a + b + \frac{ab}{100}$ percent.
 
+   </details>
+
 3. **Convert 3/4 into percentage.** *[nipu bhai mcq clouditorg exam]*  
    (a) 30%  
    (b) 40%  
@@ -4195,7 +4945,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 80%
 
    answer: c — 75%  
-   explanation: **Correct answer: (c) 75%.** To turn a fraction into a percentage, multiply it by 100: $\frac{3}{4} \times 100 = 75\%$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 75%.** To turn a fraction into a percentage, multiply it by 100: $\frac{3}{4} \times 100 = 75\%$.
 
    **Why it is right**
 
@@ -4220,6 +4974,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
 
    - Fraction to percent: multiply by 100. Percent to fraction: divide by 100 and simplify (75% = 75/100 = 3/4).
 
+   </details>
+
 ## Ratio & Proportion (2)
 
 1. **The ratio of two numbers is 5:8 and their difference is 69. What is the value of the smaller number?** *[nipu bhai mcq clouditorg exam]*  
@@ -4229,7 +4985,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 135
 
    answer: b — 115  
-   explanation: **Correct answer: (b) 115.** Write the numbers as $5x$ and $8x$. Their difference is $3x = 69$, so $x = 23$ and the smaller number is $5 \times 23 = 115$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 115.** Write the numbers as $5x$ and $8x$. Their difference is $3x = 69$, so $x = 23$ and the smaller number is $5 \times 23 = 115$.
 
    **Why it is right**
 
@@ -4252,6 +5012,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Ratio $a:b$ with sum $S$: one part $= \frac{S}{a + b}$.
    - Always check your answer by putting the numbers back into both conditions.
 
+   </details>
+
 2. **If a:b = 2:3 and b:c = 4:5, then a:c = ?** *[nipu bhai mcq clouditorg exam]*  
    (a) 8:15  
    (b) 2:5  
@@ -4259,7 +5021,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 10:12
 
    answer: a — 8:15  
-   explanation: **Correct answer: (a) 8:15.** Multiply the two ratios through the common term $b$: $\frac{a}{c} = \frac{a}{b} \times \frac{b}{c} = \frac{2}{3} \times \frac{4}{5} = \frac{8}{15}$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 8:15.** Multiply the two ratios through the common term $b$: $\frac{a}{c} = \frac{a}{b} \times \frac{b}{c} = \frac{2}{3} \times \frac{4}{5} = \frac{8}{15}$.
 
    **Why it is right**
 
@@ -4282,6 +5048,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - Compound ratio of $a:b$ and $c:d$ is $ac : bd$.
    - Duplicate ratio of $a:b$ is $a^2 : b^2$; sub-duplicate ratio is $\sqrt{a} : \sqrt{b}$.
 
+   </details>
+
 ## Time & Work (1)
 
 1. **If 15 men can complete a work in 20 days, how many days will it take for 10 men to complete the same work?** *[nipu bhai mcq clouditorg exam]*  
@@ -4291,7 +5059,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 40
 
    answer: b — 30  
-   explanation: **Correct answer: (b) 30.** The total work is fixed, so men × days stays the same: $15 \times 20 = 10 \times D_2$, which gives $D_2 = 30$ days.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 30.** The total work is fixed, so men × days stays the same: $15 \times 20 = 10 \times D_2$, which gives $D_2 = 30$ days.
 
    **Why it is right**
 
@@ -4314,6 +5086,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - With different amounts of work: $\frac{M_1 D_1}{W_1} = \frac{M_2 D_2}{W_2}$.
    - If A finishes a job in $a$ days and B in $b$ days, together they need $\frac{ab}{a + b}$ days.
 
+   </details>
+
 ## Average & Age Problems (1)
 
 1. **The average age of 3 boys is 15 years. If their ages are in the ratio 3:5:7, what is the age of the youngest boy?** *[nipu bhai mcq clouditorg exam]*  
@@ -4323,7 +5097,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 10
 
    answer: c — 9  
-   explanation: **Correct answer: (c) 9.** Total age = 15 × 3 = 45 years. Split 45 in the ratio 3:5:7 (15 parts), so one part is 3 years and the youngest is $3 \times 3 = 9$ years.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 9.** Total age = 15 × 3 = 45 years. Split 45 in the ratio 3:5:7 (15 parts), so one part is 3 years and the youngest is $3 \times 3 = 9$ years.
 
    **Why it is right**
 
@@ -4347,6 +5125,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - When every person's age goes up by $k$ years, the average also goes up by $k$.
    - New average after adding a person: $\frac{\text{old total} + \text{new value}}{n + 1}$.
 
+   </details>
+
 ## Speed, Time & Distance (1)
 
 1. **A train 150m long is running at 54 km/hr. How much time will it take to pass a pole?** *[nipu bhai mcq clouditorg exam]*  
@@ -4356,7 +5136,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) 15 sec
 
    answer: b — 10 sec  
-   explanation: **Correct answer: (b) 10 sec.** Change the speed to m/s: $54 \times \frac{5}{18} = 15$ m/s. To pass a pole the train covers its own length, so time $= \frac{150}{15} = 10$ seconds.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 10 sec.** Change the speed to m/s: $54 \times \frac{5}{18} = 15$ m/s. To pass a pole the train covers its own length, so time $= \frac{150}{15} = 10$ seconds.
 
    **Why it is right**
 
@@ -4382,6 +5166,8 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    - km/hr → m/s: multiply by 5/18. m/s → km/hr: multiply by 18/5.
    - Relative speed: opposite directions → add speeds; same direction → subtract speeds.
 
+   </details>
+
 ## Matrix & Determinant (1)
 
 1. **The number of different nxn symmetric matrices with each element being either 0 or 1 is:** *[nipu bhai mcq 657]*  
@@ -4393,7 +5179,11 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    (d) power (2, (n² – n)/2)
 
    answer: c — power(2, (n² + n)/2)  
-   explanation: **Correct answer: (c) power(2, (n² + n)/2).** A symmetric matrix is decided completely by its diagonal and the entries above it. There are $\frac{n(n+1)}{2}$ such places, each can be 0 or 1, so there are $2^{n(n+1)/2}$ matrices.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) power(2, (n² + n)/2).** A symmetric matrix is decided completely by its diagonal and the entries above it. There are $\frac{n(n+1)}{2}$ such places, each can be 0 or 1, so there are $2^{n(n+1)/2}$ matrices.
 
    **Why it is right**
 
@@ -4423,3 +5213,5 @@ MCQ **practice questions** for **Math** — with answers and explanations. These
    | Diagonal matrices | $2^n$ |
 
    - The same idea counts relations on a set of $n$ elements: reflexive $2^{n^2 - n}$, symmetric $2^{n(n+1)/2}$.
+
+   </details>
