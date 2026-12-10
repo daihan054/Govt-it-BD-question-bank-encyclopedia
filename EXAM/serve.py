@@ -1,10 +1,15 @@
 #!/usr/bin/env python3
 """Local Live MCQ style app.  Run:  python serve.py [port]   (Python 3, nothing to install)
 
-  GET  /api/bank             all questions, read from the repo's Markdown at start-up
+  GET  /api/bank             MCQ questions, read from the repo's Markdown at start-up
+  GET  /api/written          written questions without their answers
+  GET  /api/written/<id>     one written model answer
   GET  /api/state            results, practice log, bookmarks, settings
   POST /api/results          save an exam attempt   -> tracker/results/
   POST /api/practice         log practice answers   -> tracker/practice/<date>.json
+  POST /api/written-grade    log written self-grades -> tracker/written/<date>.json
+  POST /api/written-results  save a written exam     -> tracker/written-results/
+  POST /api/drafts           save written drafts    -> tracker/written-drafts.json
   POST /api/bookmarks        save favourite ids     -> tracker/bookmarks.json
   POST /api/settings         save settings          -> tracker/settings.json
   GET  /repo/<path>          question images
@@ -20,10 +25,12 @@ import bank
 ROOT = Path(__file__).resolve().parent
 TRACK = ROOT / "tracker"
 RESULTS, PRACTICE = TRACK / "results", TRACK / "practice"
+WRITTEN, WRITTEN_RESULTS = TRACK / "written", TRACK / "written-results"
 PUBLIC = {"index.html", "app.js", "app.css"}
 IMAGES = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg"}
 LOCK = threading.Lock()
-BANK = b""
+BANK = WRITTEN_LIST = b""
+ANSWERS = {}
 
 
 def read_json(path, default):
@@ -74,7 +81,18 @@ def state():
     practice = []
     for p in sorted(PRACTICE.glob("*.json")):
         practice += read_json(p, [])
-    return {"exams": saved_exams(), "results": results, "practice": practice,
+    written = []
+    for p in sorted(WRITTEN.glob("*.json")):
+        written += read_json(p, [])
+    written_results = []
+    for p in sorted(WRITTEN_RESULTS.glob("*.json")):
+        data = read_json(p, None)
+        if data:
+            data["file"] = p.name
+            written_results.append(data)
+    return {"exams": saved_exams(), "results": results,
+            "written": written, "writtenResults": written_results,
+            "drafts": read_json(TRACK / "written-drafts.json", {}), "practice": practice,
             "bookmarks": read_json(TRACK / "bookmarks.json", []),
             "settings": read_json(TRACK / "settings.json", {})}
 
@@ -108,6 +126,11 @@ class Handler(SimpleHTTPRequestHandler):
         path = unquote(self.path.split("?")[0])
         if path == "/api/bank":
             return self.send_bytes(BANK, "application/json; charset=utf-8")
+        if path == "/api/written":
+            return self.send_bytes(WRITTEN_LIST, "application/json; charset=utf-8")
+        if path.startswith("/api/written/"):
+            answer = ANSWERS.get(path[13:])
+            return self.send_obj({"answer": answer}) if answer is not None else self.send_error(404)
         if path == "/api/state":
             return self.send_obj(state())
         if path.startswith("/repo/"):
@@ -135,7 +158,16 @@ class Handler(SimpleHTTPRequestHandler):
                     name = "%s_%s.json" % (exam, datetime.now().strftime("%Y-%m-%dT%H%M%S%f"))
                     write_json(RESULTS / name, data)
                     return self.send_obj({"saved": name})
-                if self.path == "/api/practice":
+                if self.path == "/api/written-results":
+                    name = "written_%s.json" % datetime.now().strftime("%Y-%m-%dT%H%M%S%f")
+                    write_json(WRITTEN_RESULTS / name, data)
+                    return self.send_obj({"saved": name})
+                if self.path == "/api/written-grade":
+                    path = WRITTEN / (datetime.now().strftime("%Y-%m-%d") + ".json")
+                    write_json(path, read_json(path, []) + list(data))
+                elif self.path == "/api/drafts":
+                    write_json(TRACK / "written-drafts.json", dict(data))
+                elif self.path == "/api/practice":
                     path = PRACTICE / (datetime.now().strftime("%Y-%m-%d") + ".json")
                     write_json(path, read_json(path, []) + list(data))
                 elif self.path == "/api/bookmarks":
@@ -153,10 +185,14 @@ class Handler(SimpleHTTPRequestHandler):
 
 
 def main():
-    global BANK
+    global BANK, WRITTEN_LIST, ANSWERS
     print("Reading questions from the repo ...")
     questions = bank.load()
     BANK = json.dumps(questions, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    written = bank.load_written()
+    ANSWERS = {w["id"]: w["answer"] for w in written}
+    WRITTEN_LIST = json.dumps([{k: v for k, v in w.items() if k != "answer"} for w in written],
+                              ensure_ascii=False, separators=(",", ":")).encode("utf-8")
     port = next((int(a) for a in sys.argv[1:] if a.isdigit()), 8000)
     for p in range(port, port + 10):
         try:
@@ -169,7 +205,7 @@ def main():
     else:
         sys.exit("No free port between %d and %d." % (port, port + 9))
     url = "http://localhost:%d" % server.server_address[1]
-    print("%d questions loaded. Open %s   (Ctrl+C to stop)" % (len(questions), url))
+    print("%d MCQ and %d written questions loaded. Open %s   (Ctrl+C to stop)" % (len(questions), len(written), url))
     if "--no-browser" not in sys.argv:
         threading.Timer(0.8, lambda: webbrowser.open(url)).start()
     try:

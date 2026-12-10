@@ -275,10 +275,11 @@ function home() {
   const examsToday = STATE.results.filter(r => ymd(new Date(r.submitted_at)) === today).length;
   const left = s.examDate ? days(today, s.examDate) : null;
   const plan = routine(), now = plan && plan.find(p => p.date === today);
-  const due = dueToday().length;
-  app.innerHTML = `${running() ? '<div class="card row between"><b>একটি পরীক্ষা চলছে</b><a class="btn primary" href="#/exam">ফিরে যান</a></div>' : ''}
+  const due = dueToday().length, wdue = writtenDue().length;
+  app.innerHTML = `${wRunning() ? '<div class="card row between"><b>একটি written পরীক্ষা চলছে</b><a class="btn primary" href="#/wrunning">ফিরে যান</a></div>' : ''}
+    ${running() ? '<div class="card row between"><b>একটি পরীক্ষা চলছে</b><a class="btn primary" href="#/exam">ফিরে যান</a></div>' : ''}
     <div class="card"><div class="row between"><div><h1>আজকের কাজ</h1>
-      <p class="mut">পরীক্ষা দিয়েছেন ${examsToday} টি · practice ${practised} টি · revision বাকি ${due} টি${left !== null && left >= 0 ? ` · পরীক্ষার বাকি <b>${left}</b> দিন` : ''}</p></div>
+      <p class="mut">পরীক্ষা দিয়েছেন ${examsToday} টি · practice ${practised} টি · MCQ revision ${due} টি · written revision ${wdue} টি${left !== null && left >= 0 ? ` · পরীক্ষার বাকি <b>${left}</b> দিন` : ''}</p></div>
       ${now ? `<a class="btn primary" href="#/topic/${now.topic}">আজকের topic: ${esc(tn(now.topic))}</a>` : '<a class="btn" href="#/routine">রুটিন বানান</a>'}</div></div>
     <div class="band">Exam Section</div><div class="grid">
       ${tile('#/preset/daily', 'আজকের IT Model Test' + (done.has('daily-' + today) ? ' ✓' : ''), '৫০ প্রশ্ন · ৪০ মিনিট')}
@@ -297,6 +298,12 @@ function home() {
       ${tile('#/search', 'স্মার্ট সার্চ', `${BANK.length} টি প্রশ্নে খুঁজুন`)}
       ${tile('#/results', 'রেজাল্ট ও অগ্রগতি', `${STATE.results.length} টি পরীক্ষা`)}
       ${tile('#/settings', 'সেটিংস', 'নম্বর, target, পরীক্ষার তারিখ')}
+    </div>
+    <div class="band">Written Section</div><div class="grid">
+      ${tile('#/wexam/daily', 'দৈনিক Written পরীক্ষা', '৫টি IT প্রশ্ন · ৪৫ মিনিট · খাতায় লিখে নিজে নম্বর')}
+      ${now ? tile('#/w/' + now.topic + '/', 'আজকের written practice', esc(tn(now.topic))) : tile('#/wsubjects', 'Written practice', 'topic ধরে')}
+      ${tile('#/wdue', 'Written revision', wdue + ' টি আজ')}
+      ${tile('#/written', 'সব Written', WRITTEN.length + ' টি প্রশ্ন ও মডেল উত্তর')}
     </div>`;
 }
 
@@ -367,16 +374,29 @@ function wrongScreen(kind) {
     <div class="grid" style="margin-top:12px">${tile('#/wrong/due', 'আজকের revision', due.length + ' টি')}${tile('#/wrong/all', 'সব মিলিয়ে', all.length + ' টি')}</div>`;
 }
 function search() {
-  app.innerHTML = `<h1>স্মার্ট সার্চ</h1><input id="find" placeholder="যেমন: subnet mask, normalization, মুক্তিযুদ্ধ" style="width:100%;margin:10px 0"><button class="primary" id="go">খুঁজুন</button><div id="out"></div>`;
+  app.innerHTML = `<h1>স্মার্ট সার্চ</h1><input id="find" placeholder="যেমন: subnet mask, normalization, মুক্তিযুদ্ধ" style="width:100%;margin:10px 0"><select id="kind"><option value="mcq">MCQ</option><option value="written">Written</option></select>
+    <button class="primary" id="go">খুঁজুন</button><p class="mut" style="margin-top:8px">${BANK.length} টি MCQ ও ${WRITTEN.length} টি written প্রশ্নে খোঁজা হবে।</p>`;
   const run = () => {
     const words = $('#find').value.toLowerCase().split(/\s+/).filter(Boolean);
     if (!words.length) return;
     const hits = BANK.filter(q => { const t = (q.q + ' ' + q.options.join(' ')).toLowerCase(); return words.every(w => t.includes(w)); });
-    practice('সার্চ: ' + words.join(' '), hits);
+    const wHits = WRITTEN.filter(q => { const t = q.q.toLowerCase(); return words.every(w => t.includes(w)); });
+    if ($('#kind').value === 'written') return writtenPractice('Written সার্চ: ' + words.join(' '), wHits, 0);
+    practice(`সার্চ: ${words.join(' ')} — MCQ ${hits.length} টি, written ${wHits.length} টি`, hits);
   };
   $('#go').onclick = run;
   $('#find').onkeydown = e => { if (e.key === 'Enter') run(); };
   $('#find').focus();
+}
+
+function favorites() {
+  const mcq = STATE.bookmarks.map(id => BY_ID.get(id)).filter(Boolean);
+  const written = STATE.bookmarks.map(id => W_BY_ID.get(id)).filter(Boolean);
+  const which = location.hash.split('/')[2];
+  if (which === 'mcq' || !written.length) return practice('পছন্দের MCQ', mcq);
+  if (which === 'written') return writtenPractice('পছন্দের written প্রশ্ন', written, 0);
+  app.innerHTML = `<h1>পছন্দের প্রশ্ন</h1><div class="grid" style="margin-top:12px">
+    ${tile('#/favorites/mcq', 'MCQ', mcq.length + ' টি')}${tile('#/favorites/written', 'Written', written.length + ' টি')}</div>`;
 }
 
 /* ---------- routine ---------- */
@@ -402,9 +422,11 @@ function routine() {
 function routineScreen() {
   const s = settings(), plan = routine();
   app.innerHTML = `<h1>রুটিন</h1><div class="card row"><label>পরীক্ষার তারিখ <input type="date" id="date" value="${esc(s.examDate)}"></label><button class="primary" id="make">আজ থেকে রুটিন বানান</button></div>
-    ${plan ? `<div class="card"><p class="mut">প্রতিদিন: আগে revision, তারপর IT topic, তারপর একটু general, শেষে আজকের test। বেশি আসা topic বেশি দিন পায়${plan.length < 20 ? '। দিন কম, তাই কিছু topic বাদ পড়তে পারে' : ''}।</p>
-      <table class="t"><tr><th>তারিখ</th><th>IT topic</th><th>General</th></tr>${plan.map(p => `<tr class="${p.date === ymd() ? 'today' : ''}"><td>${p.date}</td>
-        <td>${p.topic ? `<a href="#/topic/${p.topic}">${esc(tn(p.topic))}</a>` : 'Revision + Full Model Test'}</td>
+    ${plan ? `<div class="card"><p class="mut">প্রতিদিন: আগে revision, তারপর IT topic (video → MCQ → written), তারপর একটু general, শেষে আজকের test। বেশি আসা topic বেশি দিন পায়${plan.length < 20 ? '। দিন কম, তাই কিছু topic বাদ পড়তে পারে' : ''}।</p>
+      <table class="t"><tr><th>তারিখ</th><th>IT topic</th><th>MCQ</th><th>Written</th><th>General</th></tr>${plan.map(p => `<tr class="${p.date === ymd() ? 'today' : ''}"><td>${p.date}</td>
+        <td>${p.topic ? esc(tn(p.topic)) : 'Revision + Full Model Test'}</td>
+        <td>${p.topic ? `<a href="#/topic/${p.topic}">MCQ</a>` : `<a href="#/preset/bbad">Model Test</a>`}</td>
+        <td>${p.topic ? `<a href="#/w/${p.topic}">Written</a>` : `<a href="#/wexam/full">Full Written</a>`}</td>
         <td>${p.general ? `<a href="#/topic/${p.general}">${esc(tn(p.general))}</a>` : ''}</td></tr>`).join('')}</table></div>`
       : '<p class="mut">পরীক্ষার তারিখ দিন (আজকের পরের কোনো দিন)।</p>'}`;
   $('#make').onclick = () => {
@@ -436,21 +458,360 @@ function results() {
   }
   const weak = [...by].map(([t, v]) => [t, Math.round((1 - v.wrong / v.seen) * 100), v.seen]).sort((a, b) => a[1] - b[1]);
   app.innerHTML = `<h1>রেজাল্ট ও অগ্রগতি</h1>
-    <div class="card"><h2>সব পরীক্ষা</h2><table class="t">${list.map(r => `<tr><td><a href="#/result/${encodeURIComponent(r.file)}">${esc(r.exam_title)}</a></td>
+    <div class="card"><h2>MCQ পরীক্ষা</h2><table class="t">${list.map(r => `<tr><td><a href="#/result/${encodeURIComponent(r.file)}">${esc(r.exam_title)}</a></td>
       <td>${ymd(new Date(r.submitted_at))}</td><td><b>${r.score}</b>/${r.max_score}</td></tr>`).join('') || '<tr><td class="mut">এখনো কোনো পরীক্ষা দেননি।</td></tr>'}</table></div>
-    <div class="card"><h2>Topic অনুযায়ী সঠিকের হার (দুর্বলটা আগে)</h2><table class="t">${weak.map(([t, p, n]) =>
+    <div class="card"><h2>Written পরীক্ষা</h2><table class="t">${(STATE.writtenResults || []).slice().sort((x, y) => x.submitted_at < y.submitted_at ? 1 : -1)
+      .map(r => `<tr><td><a href="#/wresult/${encodeURIComponent(r.file)}">${esc(r.exam_title)}</a></td><td>${ymd(new Date(r.submitted_at))}</td>
+        <td><b>${r.score}</b>/${r.max_score}</td></tr>`).join('') || '<tr><td class="mut">এখনো কোনো written পরীক্ষা দেননি।</td></tr>'}</table></div>
+    <div class="card"><h2>MCQ topic অনুযায়ী সঠিকের হার (দুর্বলটা আগে)</h2><table class="t">${weak.map(([t, p, n]) =>
       `<tr><td><a href="#/topic/${t}">${esc(tn(t))}</a></td><td>${p}%</td><td class="mut">${n} বার</td><td><div class="meter"><i style="width:${p}%"></i></div></td></tr>`).join('') || '<tr><td class="mut">তথ্য নেই।</td></tr>'}</table></div>`;
+}
+
+/* ================================ written ================================ */
+let WRITTEN = [], W_BY_ID = new Map();
+const WGAPS = [1, 3, 7, 21];
+const GRADES = { no: 'পারিনি', part: 'আংশিক', ok: 'ভালো পেরেছি' };
+const answerCache = new Map();
+
+async function writtenAnswer(id) {
+  if (!answerCache.has(id)) {
+    const r = await fetch('/api/written/' + encodeURIComponent(id));
+    answerCache.set(id, r.ok ? (await r.json()).answer : '(উত্তরটি পাওয়া যায়নি)');
+  }
+  return answerCache.get(id);
+}
+/* self-grade drives the revision date: পারিনি 1 দিন, আংশিক 3, ভালো 7 তারপর 21, তারপর শেষ */
+function writtenProgress() {
+  const map = new Map();
+  for (const e of (STATE.written || []).slice().sort((a, b) => a.at < b.at ? -1 : 1)) {
+    const h = map.get(e.id) || { step: -1, seen: 0, bad: 0, due: null, grade: null };
+    h.seen++; h.grade = e.grade; h.at = e.at;
+    if (e.grade !== 'ok') h.bad++;
+    h.step = e.grade === 'no' ? 0 : e.grade === 'part' ? 1 : Math.max(2, h.step + 1);
+    h.due = h.step < WGAPS.length ? addDays(ymd(new Date(e.at)), WGAPS[h.step]) : null;
+    map.set(e.id, h);
+  }
+  return map;
+}
+const writtenDue = () => [...writtenProgress()].filter(([id, h]) => h.due && h.due <= ymd() && W_BY_ID.has(id)).map(([id]) => W_BY_ID.get(id));
+const wTopics = () => {
+  const m = new Map();
+  WRITTEN.forEach(q => m.set(q.topic, (m.get(q.topic) || 0) + 1));
+  return [...m].sort((a, b) => b[1] - a[1]);
+};
+function gradeWritten(q, grade, examId) {
+  const e = { id: q.id, grade, at: new Date().toISOString() };
+  if (examId) e.exam = examId;
+  STATE.written.push(e);
+  post('/api/written-grade', [e]).catch(failed);
+}
+let draftTimer = null;
+function saveDraft(id, text) {
+  STATE.drafts = STATE.drafts || {};
+  if (text.trim()) STATE.drafts[id] = text; else delete STATE.drafts[id];
+  clearTimeout(draftTimer);
+  draftTimer = setTimeout(() => post('/api/drafts', STATE.drafts).catch(failed), 600);
+}
+const askedPill = q => q.asked > 1 ? `<span class="pill ok">${q.asked} টি পরীক্ষায় এসেছে</span>` : '';
+
+/* ---------- written practice: one question, attempt first, then self-grade ---------- */
+function writtenPractice(title, list, i) {
+  i = Math.max(0, Math.min(+i || 0, list.length - 1));
+  if (!list.length) { app.innerHTML = `<h1>${esc(title)}</h1><p class="mut">এখানে কোনো প্রশ্ন নেই।</p>`; return; }
+  const q = list[i], h = writtenProgress().get(q.id), draft = (STATE.drafts || {})[q.id] || '';
+  app.innerHTML = `<div class="row between"><h1>${esc(title)}</h1><span class="mut">${i + 1} / ${list.length}</span></div>
+    <div class="meter" style="margin:8px 0"><i style="width:${(i + 1) / list.length * 100}%"></i></div>
+    <div class="q" data-id="${q.id}">
+      <div class="qhead"><div class="row"><span class="pill">${esc(tn(q.topic))}</span>${q.sub ? `<span class="pill">${esc(q.sub)}</span>` : ''}
+        ${askedPill(q)}${h ? `<span class="pill ${h.grade === 'ok' ? 'ok' : 'warn'}">গতবার: ${GRADES[h.grade]}</span>` : ''}</div>
+        <button class="star ${STATE.bookmarks.includes(q.id) ? 'on' : ''}" title="পছন্দের তালিকা">★</button></div>
+      ${md(q.q)}
+      <p class="mut" style="margin-top:10px">আগে নিজে উত্তরটা লেখার চেষ্টা করুন — খাতায়, অথবা মূল পয়েন্টগুলো এখানে টুকে রাখুন।</p>
+      <textarea id="draft" rows="5" placeholder="আপনার উত্তর বা মূল পয়েন্ট (না লিখলেও চলবে)">${esc(draft)}</textarea>
+      <div class="row" style="margin-top:10px"><button class="primary" id="show">উত্তর দেখুন</button>
+        <button id="skip">এটা বাদ, পরেরটা →</button></div>
+      <div id="model"></div>
+    </div>
+    <div class="row between"><button id="prev" ${i ? '' : 'disabled'}>← আগের</button>
+      <button id="next" ${i + 1 < list.length ? '' : 'disabled'}>পরের →</button></div>`;
+  window.scrollTo(0, 0);
+  const goTo = k => writtenPractice(title, list, k);
+  $('#prev').onclick = () => goTo(i - 1);
+  $('#next').onclick = () => goTo(i + 1);
+  $('#skip').onclick = () => goTo(i + 1);
+  $('#draft').oninput = e => saveDraft(q.id, e.target.value);
+  $('#show').onclick = async () => {
+    $('#show').disabled = true; $('#show').textContent = 'আসছে…';
+    const answer = await writtenAnswer(q.id);
+    $('#model').innerHTML = `<div class="expl"><b>মডেল উত্তর</b>${md(answer)}
+      <div class="row">${(q.exams || []).map(e => `<span class="pill">${esc(e)}</span>`).join(' ')}</div></div>
+      <div class="card" style="margin-top:10px"><b>নিজেকে সৎভাবে নম্বর দিন</b>
+        <p class="mut">এটাই ঠিক করে প্রশ্নটা কবে আবার ফিরে আসবে।</p>
+        <div class="row">${Object.entries(GRADES).map(([k, n]) => `<button data-g="${k}">${n}</button>`).join('')}</div></div>`;
+    $('#show').remove();
+    $('#model').querySelectorAll('[data-g]').forEach(b => b.onclick = () => {
+      gradeWritten(q, b.dataset.g);
+      if (i + 1 < list.length) goTo(i + 1);
+      else { app.innerHTML = '<div class="card"><h1>এই তালিকা শেষ 🎉</h1><p>যেগুলো পারেননি সেগুলো নির্দিষ্ট দিনে revision-এ ফিরে আসবে।</p><a class="btn primary" href="#/written">Written হোম</a></div>'; }
+    });
+  };
+}
+
+/* ---------- reading mode: question and answer together, like a book ---------- */
+async function writtenRead(title, list, page) {
+  page = Math.max(0, +page || 0);
+  const size = 5, pages = Math.max(1, Math.ceil(list.length / size)), part = list.slice(page * size, page * size + size);
+  app.innerHTML = `<h1>${esc(title)}</h1><p class="mut">পড়ার মোড — প্রশ্ন ও উত্তর একসাথে। অনুশীলনের জন্য "প্র্যাকটিস" ব্যবহার করুন।</p>
+    <div id="qs"><p class="loading">আসছে…</p></div>
+    <div class="row between"><button id="prev" ${page ? '' : 'disabled'}>← আগের</button><span>${page + 1} / ${pages}</span>
+      <button id="next" ${page + 1 < pages ? '' : 'disabled'}>পরের →</button></div>`;
+  window.scrollTo(0, 0);
+  $('#prev').onclick = () => writtenRead(title, list, page - 1);
+  $('#next').onclick = () => writtenRead(title, list, page + 1);
+  const answers = await Promise.all(part.map(q => writtenAnswer(q.id)));
+  $('#qs').innerHTML = part.map((q, k) => `<div class="q" data-id="${q.id}">
+      <div class="qhead"><div class="row"><b>${page * size + k + 1}</b><span class="pill">${esc(q.sub || tn(q.topic))}</span>${askedPill(q)}</div>
+      <button class="star ${STATE.bookmarks.includes(q.id) ? 'on' : ''}">★</button></div>
+      ${md(q.q)}<div class="expl">${md(answers[k])}</div></div>`).join('');
+}
+
+/* ---------- written exam: write on paper, then grade yourself ---------- */
+const WSAVED = 'livemcq-written-running';
+const wRunning = () => { try { return JSON.parse(localStorage.getItem(WSAVED)); } catch (e) { return null; } };
+const wKeep = s => { try { localStorage.setItem(WSAVED, JSON.stringify(s)); } catch (e) { /* ignore */ } };
+const wDrop = () => { try { localStorage.removeItem(WSAVED); } catch (e) { /* ignore */ } };
+
+const WPRESETS = {
+  daily: { title: 'দৈনিক Written', count: 5, minutes: 45, marks: 10, general: 0 },
+  half: { title: 'Half Written Test', count: 8, minutes: 90, marks: 10, general: 1 },
+  full: { title: 'Full Written Test', count: 10, minutes: 180, marks: 10, general: 2 }
+};
+const itTopics = () => wTopics().map(t => t[0]).filter(t => !GENERAL.includes(t));
+function presetWritten(key) {
+  const p = WPRESETS[key];
+  return shuffle(pickWritten(p.count - p.general, itTopics()).concat(p.general ? pickWritten(p.general, GENERAL) : []));
+}
+/* One question per subject per round, so a paper covers several subjects rather than
+   the biggest one. A subject with more past questions comes up more often; inside a
+   subject, questions not seen yet come first, then the ones asked in several exams. */
+function pickWritten(count, topics) {
+  const prog = writtenProgress();
+  const names = topics && topics.length ? topics : wTopics().map(t => t[0]);
+  const buckets = new Map();
+  for (const t of names) {
+    const list = shuffle(WRITTEN.filter(q => q.topic === t))
+      .sort((x, y) => (prog.has(x.id) ? 1 : 0) - (prog.has(y.id) ? 1 : 0) || y.asked - x.asked);
+    if (list.length) buckets.set(t, list);
+  }
+  const draw = [];
+  buckets.forEach((list, t) => { for (let i = Math.ceil(Math.sqrt(list.length)); i > 0; i--) draw.push(t); });
+  const order = [];
+  for (const t of shuffle(draw)) if (!order.includes(t)) order.push(t);
+  const out = [];
+  for (let round = 0; out.length < count; round++) {
+    const before = out.length;
+    for (const t of order) {
+      const q = buckets.get(t)[round];
+      if (q && out.length < count) out.push(q);
+    }
+    if (out.length === before) break;
+  }
+  return out;
+}
+function startWritten(exam) {
+  if (!exam.questions.length) return alert('এই বাছাইয়ে কোনো প্রশ্ন নেই।');
+  if (wRunning() && !confirm('আরেকটি written পরীক্ষা চলছে। সেটা বাতিল করে নতুনটা শুরু করবেন?')) { location.hash = '#/wrunning'; return; }
+  wKeep({ id: exam.id, title: exam.title, minutes: exam.minutes, marks: exam.marks,
+          ids: exam.questions.map(q => q.id), startedAt: Date.now() });
+  if (location.hash === '#/wrunning') route(); else location.hash = '#/wrunning';
+}
+function writtenPaper() {
+  const S = wRunning();
+  if (!S) { location.hash = '#/written'; return; }
+  const qs = S.ids.map(id => W_BY_ID.get(id)).filter(Boolean);
+  app.innerHTML = `<div class="paper"><div class="center">
+      <h1>${esc(S.title)}</h1>
+      <p class="mut">পূর্ণমান ${qs.length * S.marks} · সময় ${S.minutes} মিনিট · প্রতিটি প্রশ্ন ${S.marks} নম্বর</p>
+      <p class="mut noprint">খাতায় উত্তর লিখুন। সময় শেষে নিজের খাতা দেখে নম্বর দেবেন।</p></div>
+    ${qs.map((q, i) => `<div class="q" data-id="${q.id}"><div class="qhead"><b>${i + 1}.</b><span class="pill">${S.marks}</span></div>${md(q.q)}</div>`).join('')}</div>`;
+  bar.innerHTML = `<span id="timer"></span><span class="mut">${qs.length} প্রশ্ন</span>
+    <button class="primary" id="submit">খাতা জমা ও নিজে নম্বর দিন</button>
+    <button id="print">প্রিন্ট</button><button id="cancel">বাতিল</button>`;
+  const tick = () => {
+    const left = S.minutes * 60 - (Date.now() - S.startedAt) / 1000;
+    $('#timer').textContent = fmtTime(left);
+    $('#timer').classList.toggle('low', left < 300);
+    if (left <= 0) { clearInterval(timer); location.hash = '#/wgrade'; }
+  };
+  $('#print').onclick = () => window.print();
+  $('#submit').onclick = () => { location.hash = '#/wgrade'; };
+  $('#cancel').onclick = () => { if (confirm('পরীক্ষাটা বাতিল করবেন? কিছুই সেভ হবে না।')) { wDrop(); location.hash = '#/written'; } };
+  window.scrollTo(0, 0);
+  timer = setInterval(tick, 500); tick();
+}
+async function writtenGrade() {
+  const S = wRunning();
+  if (!S) { location.hash = '#/written'; return; }
+  const qs = S.ids.map(id => W_BY_ID.get(id)).filter(Boolean);
+  const used = Math.round(Math.min(S.minutes * 60, (Date.now() - S.startedAt) / 1000));
+  app.innerHTML = `<h1>নিজের খাতা দেখুন</h1>
+    <p class="mut">প্রতিটি প্রশ্নে মডেল উত্তরের সাথে নিজের লেখা মিলিয়ে সৎভাবে নম্বর দিন। সময় লেগেছে ${fmtTime(used)}।</p>
+    <div id="qs"><p class="loading">মডেল উত্তর আসছে…</p></div>
+    <div class="card"><div class="row between"><b id="tot"></b><button class="primary" id="done">শেষ করে রেজাল্ট দেখুন</button></div></div>`;
+  const answers = await Promise.all(qs.map(q => writtenAnswer(q.id)));
+  const got = qs.map(() => null);
+  $('#qs').innerHTML = qs.map((q, i) => `<div class="q"><div class="qhead"><div class="row"><b>${i + 1}.</b>
+      <span class="pill">${esc(tn(q.topic))}</span><span class="pill">${S.marks} নম্বর</span></div></div>
+      ${md(q.q)}
+      ${(STATE.drafts || {})[q.id] ? `<details><summary>আপনার লেখা পয়েন্ট</summary><pre class="draft">${esc(STATE.drafts[q.id])}</pre></details>` : ''}
+      <details open><summary>মডেল উত্তর</summary><div class="expl">${md(answers[i])}</div></details>
+      <div class="row" style="margin-top:10px">নম্বর:
+        ${Object.entries(GRADES).map(([k, n], j) => `<button data-i="${i}" data-g="${k}" data-m="${[0, S.marks / 2, S.marks][j]}">${n} (${[0, S.marks / 2, S.marks][j]})</button>`).join('')}
+        <input type="number" min="0" max="${S.marks}" step="0.5" data-n="${i}" placeholder="নিজে"></div></div>`).join('');
+  const grades = qs.map(() => null);
+  const total = () => {
+    const done = got.filter(x => x !== null).length;
+    $('#tot').textContent = `মোট ${r2(got.reduce((a, b) => a + (b || 0), 0))} / ${qs.length * S.marks} · নম্বর দেওয়া হয়েছে ${done} / ${qs.length}`;
+  };
+  $('#qs').onclick = e => {
+    const b = e.target.closest('[data-g]'); if (!b) return;
+    const i = +b.dataset.i;
+    got[i] = +b.dataset.m; grades[i] = b.dataset.g;
+    b.parentElement.querySelectorAll('[data-g]').forEach(x => x.classList.toggle('primary', x === b));
+    b.parentElement.querySelector('input').value = '';
+    total();
+  };
+  $('#qs').addEventListener('input', e => {
+    if (!e.target.matches('[data-n]')) return;
+    const i = +e.target.dataset.n, v = Math.max(0, Math.min(S.marks, +e.target.value || 0));
+    got[i] = v; grades[i] = v >= S.marks * 0.8 ? 'ok' : v > 0 ? 'part' : 'no';
+    e.target.parentElement.querySelectorAll('[data-g]').forEach(x => x.classList.remove('primary'));
+    total();
+  });
+  total();
+  $('#done').onclick = async () => {
+    if (got.some(x => x === null) && !confirm('কিছু প্রশ্নে নম্বর দেওয়া হয়নি। সেগুলো ০ ধরা হবে। শেষ করবেন?')) return;
+    const res = {
+      exam_id: S.id, exam_title: S.title, submitted_at: new Date().toISOString(),
+      time_used_sec: used, time_limit_sec: S.minutes * 60, per_question: S.marks,
+      max_score: qs.length * S.marks, score: r2(got.reduce((a, b) => a + (b || 0), 0)),
+      answers: qs.map((q, i) => ({ id: q.id, n: i + 1, topic: q.topic, q: q.q, marks: S.marks,
+                                   got: got[i] || 0, grade: grades[i] || 'no' }))
+    };
+    qs.forEach((q, i) => gradeWritten(q, grades[i] || 'no', S.id));
+    STATE.writtenResults.push(res);
+    try { res.file = (await post('/api/written-results', res)).saved; }
+    catch (e) { failed(); STATE.writtenResults.pop(); return; }
+    wDrop();
+    location.hash = '#/wresult/' + encodeURIComponent(res.file);
+  };
+  window.scrollTo(0, 0);
+}
+function writtenResult(file) {
+  const res = (STATE.writtenResults || []).find(r => r.file === file);
+  if (!res) { location.hash = '#/written'; return; }
+  const pct = res.max_score ? Math.round(res.score / res.max_score * 100) : 0, cut = +settings().cut;
+  const topics = {};
+  res.answers.forEach(a => { const t = topics[a.topic] || (topics[a.topic] = { got: 0, max: 0 }); t.got += a.got; t.max += a.marks; });
+  app.innerHTML = `<div class="card"><h1>${esc(res.exam_title)}</h1>
+      <p class="mut">${new Date(res.submitted_at).toLocaleString()}</p>
+      <div class="tiles"><div><b>${res.score}/${res.max_score}</b>নম্বর</div><div><b>${pct}%</b>হার</div>
+        <div><b>${res.answers.filter(a => a.grade === 'ok').length}</b>ভালো</div>
+        <div><b>${res.answers.filter(a => a.grade === 'part').length}</b>আংশিক</div>
+        <div><b>${res.answers.filter(a => a.grade === 'no').length}</b>পারিনি</div>
+        <div><b>${fmtTime(res.time_used_sec)}</b>সময়</div></div>
+      <p><b>${pct >= cut ? '✅ Target পূরণ হয়েছে' : '❌ Target থেকে পিছিয়ে'}</b> — target ${cut}%</p></div>
+    <div class="card"><h2>Topic অনুযায়ী</h2><table class="t">${Object.entries(topics).sort((a, b) => a[1].got / a[1].max - b[1].got / b[1].max)
+      .map(([t, v]) => `<tr><td><a href="#/w/${t}">${esc(tn(t))}</a></td><td>${v.got}/${v.max}</td>
+        <td><div class="meter"><i style="width:${v.got / v.max * 100}%"></i></div></td></tr>`).join('')}</table></div>
+    <div class="card"><h2>প্রশ্নভিত্তিক</h2><table class="t">${res.answers.map(a =>
+      `<tr><td>${a.n}. ${esc((a.q || '').split('\n')[0].slice(0, 70))}</td><td>${esc(GRADES[a.grade])}</td><td>${a.got}/${a.marks}</td></tr>`).join('')}</table></div>
+    <p><a class="btn" href="#/written">Written হোম</a></p>`;
+  window.scrollTo(0, 0);
+}
+
+/* ---------- written home and topic screens ---------- */
+function writtenHome() {
+  const due = writtenDue(), prog = writtenProgress();
+  const seen = [...prog].filter(([id]) => W_BY_ID.has(id)).length;
+  const weak = [...prog].filter(([id, h]) => h.grade !== 'ok' && W_BY_ID.has(id)).length;
+  app.innerHTML = `${wRunning() ? '<div class="card row between"><b>একটি written পরীক্ষা চলছে</b><a class="btn primary" href="#/wrunning">ফিরে যান</a></div>' : ''}
+    <div class="card"><h1>Written</h1><p class="mut">${WRITTEN.length} টি বিগত বছরের written প্রশ্ন, প্রতিটিতে মডেল উত্তর।
+      দেখেছেন ${seen} টি · এখনো দুর্বল ${weak} টি · আজ revision ${due.length} টি</p></div>
+    <div class="band">Written Exam</div><div class="grid">
+      ${tile('#/wexam/daily', 'দৈনিক Written', '৫টি IT প্রশ্ন · ৪৫ মিনিট · ৫০ নম্বর')}
+      ${tile('#/wexam/half', 'Half Written Test', '৮ প্রশ্ন · ৯০ মিনিট · ৮০ নম্বর')}
+      ${tile('#/wexam/full', 'Full Written Test', '১০ প্রশ্ন · ৩ ঘণ্টা · ১০০ নম্বর · ২টি general')}
+      ${tile('#/wcustom', 'Custom Written Exam', 'নিজের topic, প্রশ্ন সংখ্যা ও সময়')}
+    </div>
+    <div class="band">Written Study</div><div class="grid">
+      ${tile('#/wsubjects', 'সাবজেক্ট কেয়ার', 'topic ধরে practice ও পড়া')}
+      ${tile('#/wdue', 'আজকের revision', due.length + ' টি প্রশ্ন')}
+      ${tile('#/wweak', 'দুর্বল প্রশ্ন', weak + ' টি, যেগুলো এখনো পারেননি')}
+      ${tile('#/wrepeat', 'বারবার আসা প্রশ্ন', WRITTEN.filter(q => q.asked > 1).length + ' টি একাধিক পরীক্ষায় এসেছে')}
+      ${tile('#/wnew', 'এখনো দেখিনি', (WRITTEN.length - seen) + ' টি')}
+    </div>`;
+}
+function writtenSubjects() {
+  const it = wTopics().filter(([t]) => !GENERAL.includes(t)), gen = wTopics().filter(([t]) => GENERAL.includes(t));
+  const block = (title, list) => `<div class="band">${title}</div><div class="grid">${list.map(([t, n]) => tile('#/w/' + t, esc(tn(t)), n + ' টি প্রশ্ন')).join('')}</div>`;
+  app.innerHTML = block('IT বিষয়', it) + block('General', gen);
+}
+function writtenTopic(topic, sub) {
+  const list = WRITTEN.filter(q => q.topic === topic);
+  if (sub !== undefined) {
+    const chosen = sub ? list.filter(q => q.sub === sub) : list;
+    return writtenPractice(`${tn(topic)} — ${sub || 'সব প্রশ্ন'}`, chosen, 0);
+  }
+  const subs = new Map();
+  list.forEach(q => subs.set(q.sub, (subs.get(q.sub) || 0) + 1));
+  const prog = writtenProgress();
+  const rows = [...subs].sort((a, b) => b[1] - a[1]).map(([s, n], i) => {
+    const ids = list.filter(q => q.sub === s), done = ids.filter(q => prog.has(q.id)).length;
+    return `<tr><td>${i < 3 ? '<span class="pill ok">বেশি আসে</span> ' : ''}<a href="#/w/${topic}/${encodeURIComponent(s)}">${esc(s || 'অন্যান্য')}</a></td>
+      <td>${n}</td><td><div class="meter"><i style="width:${done / n * 100}%"></i></div></td>
+      <td class="mut">${done}/${n}</td><td><a href="#/wread/${topic}/${encodeURIComponent(s)}">পড়ুন</a></td></tr>`;
+  }).join('');
+  app.innerHTML = `<h1>${esc(tn(topic))} — Written</h1>
+    <p class="mut">${list.length} টি প্রশ্ন। যে subtopic-এ প্রশ্ন বেশি, পরীক্ষায় সেখান থেকেই বেশি আসে — উপরেরগুলো আগে করুন।</p>
+    <div class="row" style="margin:10px 0"><a class="btn primary" href="#/w/${topic}/">সব প্রশ্ন practice</a>
+      <a class="btn" href="#/wread/${topic}/">বই-এর মতো পড়ুন</a>
+      <a class="btn" href="#/wcustom/${topic}">এই topic-এ পরীক্ষা</a></div>
+    <div class="card"><table class="t"><tr><th>Subtopic</th><th>প্রশ্ন</th><th>অগ্রগতি</th><th></th><th></th></tr>${rows}</table></div>`;
+}
+function writtenCustom(topic) {
+  const list = wTopics();
+  app.innerHTML = `<h1>Custom Written Exam</h1><div class="card">
+    <div class="row" style="margin-bottom:10px">
+      <label>প্রশ্ন <input type="number" id="n" value="5" min="1" max="30"></label>
+      <label>মিনিট <input type="number" id="min" value="45" min="5" max="300"></label>
+      <label>প্রতি প্রশ্নে নম্বর <input type="number" id="mk" value="10" min="1" max="50"></label></div>
+    <div class="grid">${list.map(([t, c]) => `<label><input type="checkbox" value="${t}" ${t === topic ? 'checked' : ''}> ${esc(tn(t))} <span class="mut">(${c})</span></label>`).join('')}</div>
+    <p style="margin-top:12px"><button class="primary" id="go">শুরু করুন</button></p></div>`;
+  $('#go').onclick = () => {
+    const chosen = [...app.querySelectorAll('input[type=checkbox]:checked')].map(x => x.value);
+    if (!chosen.length) return alert('অন্তত একটি topic বাছুন।');
+    const n = Math.max(1, +$('#n').value || 5);
+    startWritten({ id: 'w-custom', title: 'Written: ' + chosen.map(tn).join(', '),
+                   minutes: Math.max(5, +$('#min').value || 45), marks: Math.max(1, +$('#mk').value || 10),
+                   questions: pickWritten(n, chosen) });
+  };
 }
 
 /* ---------- router ---------- */
 function route() {
   clearInterval(timer); bar.innerHTML = '';
-  const [page = '', a, b] = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
+  const [page = '', a, b, c] = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
   window.scrollTo(0, 0);
   if (page === 'preset' && PRESETS[a]) {
     const exam = presetExam(a);
     replaceHash('#/');
     return startExam(exam);
+  }
+  if (page === 'wexam' && WPRESETS[a]) {
+    const p = WPRESETS[a];
+    replaceHash('#/written');
+    return startWritten({ id: 'w-' + a, title: p.title, minutes: p.minutes, marks: p.marks, questions: presetWritten(a) });
   }
   if (page === 'saved') {
     const e = (STATE.exams || []).find(x => x.id === a);
@@ -460,8 +821,16 @@ function route() {
   const screens = {
     '': home, subjects, custom, search, results, exam: examScreen, routine: routineScreen, settings: settingsScreen,
     topic: () => topicScreen(a, b), jobs: () => jobs(), job: () => jobs(a), wrong: () => wrongScreen(a),
-    favorites: () => practice('পছন্দের প্রশ্ন', STATE.bookmarks.map(id => BY_ID.get(id)).filter(Boolean)),
-    result: () => resultScreen(a)
+    favorites: favorites,
+    result: () => resultScreen(a),
+    written: writtenHome, wsubjects: writtenSubjects, wrunning: writtenPaper, wgrade: writtenGrade,
+    w: () => writtenTopic(a, b), wread: () => writtenRead(`${tn(a)} — ${b || 'সব প্রশ্ন'} (পড়ার মোড)`,
+      WRITTEN.filter(q => q.topic === a && (!b || q.sub === b)), c),
+    wcustom: () => writtenCustom(a), wresult: () => writtenResult(a),
+    wdue: () => writtenPractice('আজকের written revision', writtenDue(), 0),
+    wweak: () => writtenPractice('দুর্বল written প্রশ্ন', [...writtenProgress()].filter(([id, h]) => h.grade !== 'ok' && W_BY_ID.has(id)).map(([id]) => W_BY_ID.get(id)), 0),
+    wrepeat: () => writtenPractice('বারবার আসা written প্রশ্ন', WRITTEN.filter(q => q.asked > 1), 0),
+    wnew: () => { const p = writtenProgress(); return writtenPractice('এখনো দেখিনি', WRITTEN.filter(q => !p.has(q.id)), 0); }
   };
   (screens[page] || home)();
 }
@@ -475,12 +844,15 @@ try { if (localStorage.getItem('livemcq-dark')) document.body.classList.add('dar
 
 (async function init() {
   try {
-    [BANK, STATE] = await Promise.all(['/api/bank', '/api/state'].map(u => fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })));
+    [BANK, WRITTEN, STATE] = await Promise.all(['/api/bank', '/api/written', '/api/state']
+      .map(u => fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })));
   } catch (e) {
     app.innerHTML = '<div class="card"><h2>Server চালু নেই</h2><p>EXAM ফোল্ডারের <code>start-exam.bat</code> double-click করুন।</p></div>';
     return;
   }
   BY_ID = new Map(BANK.map(q => [q.id, q]));
+  W_BY_ID = new Map(WRITTEN.map(q => [q.id, q]));
+  STATE.written = STATE.written || []; STATE.writtenResults = STATE.writtenResults || []; STATE.drafts = STATE.drafts || {};
   window.addEventListener('hashchange', route);
   route();
 })();

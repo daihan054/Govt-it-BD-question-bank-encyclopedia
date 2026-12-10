@@ -47,3 +47,17 @@ table.t{width:100%;border-collapse:collapse}table.t td,table.t th{border-bottom:
 .meter{height:7px;background:var(--line);border-radius:9px;min-width:80px;overflow:hidden}.meter i{display:block;height:100%;background:var(--blue)}
 tr.today td{background:var(--soft);font-weight:600}
 details summary{cursor:pointer;font-weight:600}
+textarea{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px;width:100%;resize:vertical}
+.pill.ok{background:var(--okbg);color:var(--ok)}
+.center{text-align:center}
+.expl .md pre{background:var(--card)}
+.draft{white-space:pre-wrap;background:var(--soft);border-radius:8px;padding:10px;overflow-x:auto}
+details{margin-top:10px}details summary{padding:4px 0}
+label{display:inline-flex;gap:6px;align-items:center}
+.paper .q{break-inside:avoid}
+@media print{
+  .top,#bar,.noprint,.star,nav{display:none!important}
+  body{padding:0;background:#fff}
+  main{max-width:none}
+  .q{border:0;border-bottom:1px solid #ccc;border-radius:0;page-break-inside:avoid}
+}

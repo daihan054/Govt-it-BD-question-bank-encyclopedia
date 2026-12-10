@@ -214,3 +214,87 @@ if __name__ == "__main__":
         part = [q for q in qs if q["source"] == source]
         print(source, "read:", len(part), " gradable:", sum(q["answer"] is not None for q in part),
               " 4 options:", sum(len(q["options"]) == 4 for q in part))
+
+
+# ---------------------------------------------------------------- written ----
+WRITTEN = [("answer", REPO / "1. All-previous-year-answer" / "written-answers"),
+           ("question", REPO / "2. All-previous-year-question" / "written")]
+ANSWER_MARK = re.compile(r"^\s*\**\s*(?:উত্তর|Answer|Ans)\b[^:]{0,40}:", re.I)
+
+
+def parse_written_file(path):
+    topic, folder = path.stem, path.parent
+    out, current, fence, sub, theory = [], None, False, "", ""
+
+    def flush():
+        if not current:
+            return
+        first, body = current["first"], current["body"]
+        tag = ""
+        m = TAG.search(first)
+        if m:
+            tag, first = m.group(1), first[:m.start()]
+        first = first.strip()
+        if first.startswith("**"):
+            first = first[2:].replace("**", "", 1) if first.count("**") % 2 == 0 else first[2:]
+        inside, split_at = False, None
+        for i, line in enumerate(body):
+            if line.lstrip().startswith("```"):
+                inside = not inside
+            elif not inside and ANSWER_MARK.match(line):
+                split_at = i
+                break
+        head = body if split_at is None else body[:split_at]
+        tail = [] if split_at is None else body[split_at:]
+        while head and not head[-1].strip():
+            head.pop()
+        question = clean([first] + [strip_indent(l) for l in head])
+        answer = clean([strip_indent(l) for l in tail])
+        names = exam_names(tag)
+        out.append({
+            "id": hashlib.sha1(("w|" + topic + "|" + norm(question)).encode("utf-8")).hexdigest()[:12],
+            "topic": topic, "sub": current["sub"], "theory": current["theory"],
+            "q": fix_images(question, folder), "answer": fix_images(answer, folder),
+            "tag": tag, "exams": names, "asked": len(names),
+        })
+
+    for line in path.read_text(encoding="utf-8-sig").split("\n"):
+        if line.startswith("```"):
+            fence = not fence
+        if not fence:
+            if line.startswith("## "):
+                flush(); current = None
+                sub, theory = re.sub(r"\s*\(\d+\)$", "", line[3:].strip()), ""
+                continue
+            if line.startswith("### "):
+                flush(); current = None
+                theory = re.sub(r"\s*\(\d+\)$", "", line[4:].strip())
+                continue
+            m = START.match(line)
+            if m:
+                flush()
+                current = {"first": m.group(1), "body": [], "sub": sub, "theory": theory}
+                fence = fence or m.group(1).count("```") % 2 == 1
+                continue
+        if current is not None:
+            current["body"].append(line)
+    flush()
+    return out
+
+
+def load_written():
+    """Written questions with their model answers; repeats merged, most-asked first."""
+    by_id = {}
+    for kind, folder in WRITTEN:
+        for path in sorted(folder.glob("*.md")):
+            for q in parse_written_file(path):
+                first = by_id.get(q["id"])
+                if first is None:
+                    if kind == "answer" or q["answer"]:
+                        by_id[q["id"]] = q
+                    continue
+                first["exams"] = first["exams"] + [e for e in q["exams"] if e not in first["exams"]]
+                first["asked"] = len(first["exams"])
+                if len(q["answer"]) > len(first["answer"]):
+                    first["answer"] = q["answer"]
+    return sorted(by_id.values(), key=lambda q: -q["asked"])
