@@ -17,8 +17,8 @@ written/                  22 topic files — written exam questions
 mcq/                      24 topic files — MCQ exam questions
   suggestion/
     mcq-question-count.md          count report for mcq/
-3. Practice-mcq-answer-only/     practice MCQs — NOT from any real exam — 24 topic files, + answer + explanation
-4. Practice-mcq-question-only/   the same practice MCQs — 24 topic files, question + options only
+3. Practice-mcq-answer-only/     practice MCQs — NOT from any real exam — 21 topic files, + answer + explanation
+4. Practice-mcq-question-only/   the same practice MCQs — 21 topic files, question + options only
 Suggestion/               exam-specific suggestion sheets
 prompts/                  the original task prompts
 ```
@@ -403,11 +403,11 @@ The book printed these with the post missing, garbled or ambiguous, so they were
 `2. All-previous-year-question/{mcq,written}/*.md` and `1. All-previous-year-answer/{mcq-answers,written-answers}/*.md` contain **previous-year questions only**. Everything RULE 1c classifies as non-exam lives at the repo root:
 
 ```
-4. Practice-mcq-question-only/<topic>.md    3,368 questions in 24 topic files — question + options only
-3. Practice-mcq-answer-only/<topic>.md      3,368 questions in 24 topic files — + answer + explanation
+4. Practice-mcq-question-only/<topic>.md    3,368 questions in 21 topic files — question + options only
+3. Practice-mcq-answer-only/<topic>.md      3,368 questions in 21 topic files — + answer + explanation
 ```
 
-**One file per topic, not one big file**, and the file names are the bank's own topic names — `database.md`, `dld.md`, `oop.md` … — so `4. Practice-mcq-question-only/database.md` is the practice counterpart of `2. All-previous-year-question/mcq/database.md`. A topic file exists only if that topic actually has practice questions; all 24 topics have some now.
+**One file per topic, not one big file**, and the file names are the bank's own topic names — `database.md`, `dld.md`, `oop.md` … — so `4. Practice-mcq-question-only/database.md` is the practice counterpart of `2. All-previous-year-question/mcq/database.md`. A topic file exists only if that topic actually has practice questions, which is why there are 21 and not 24 (electrical-and-electronics, mechanical-engineering and ms-office have none).
 
 Each practice topic file has exactly the shape of a bank topic file: a `<!-- TOC START -->` block, then `## Subtopic (N)` sections sorted by count descending — same counts-in-the-heading, same anchors, same rules as RULE 1 and RULE 1b. `4. Practice-mcq-question-only/<topic>.md` and `3. Practice-mcq-answer-only/<topic>.md` hold the same questions in the same order; only the answer and explanation differ, so a change to one is a change to both.
 
