@@ -712,113 +712,113 @@ Answer: (Answered in English, as required for IT topics.) Difference between sta
 10. **অথবা, (ক) উদাহরণসহ HTML webpage এর গঠন ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 608 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Structure of an HTML web page
-    - Every HTML page has the same skeleton: a `doctype`, a root `<html>` element, and inside it exactly two children — `<head>` for information `about` the page, and `<body>` for the content that is `displayed`.
-    ```
-       +--------------------------------------------------+
-       | <!DOCTYPE html>       declares HTML5             |
-       +--------------------------------------------------+
-       | <html>                the ROOT element           |
-       |  +--------------------------------------------+  |
-       |  | <head>   information ABOUT the page        |  |
-       |  |   <meta charset>  , <title> , <link> ,     |  |
-       |  |   <style> , <script>                       |  |
-       |  |   NOT DISPLAYED on the page                |  |
-       |  +--------------------------------------------+  |
-       |  +--------------------------------------------+  |
-       |  | <body>   everything the visitor SEES       |  |
-       |  |   headings , paragraphs , images , links , |  |
-       |  |   tables , forms                           |  |
-       |  +--------------------------------------------+  |
-       | </html>                                          |
-       +--------------------------------------------------+
-    ```
+  - Every HTML page has the same skeleton: a `doctype`, a root `<html>` element, and inside it exactly two children — `<head>` for information `about` the page, and `<body>` for the content that is `displayed`.
+  ```
+     +--------------------------------------------------+
+     | <!DOCTYPE html>       declares HTML5             |
+     +--------------------------------------------------+
+     | <html>                the ROOT element           |
+     |  +--------------------------------------------+  |
+     |  | <head>   information ABOUT the page        |  |
+     |  |   <meta charset>  , <title> , <link> ,     |  |
+     |  |   <style> , <script>                       |  |
+     |  |   NOT DISPLAYED on the page                |  |
+     |  +--------------------------------------------+  |
+     |  +--------------------------------------------+  |
+     |  | <body>   everything the visitor SEES       |  |
+     |  |   headings , paragraphs , images , links , |  |
+     |  |   tables , forms                           |  |
+     |  +--------------------------------------------+  |
+     | </html>                                          |
+     +--------------------------------------------------+
+  ```
 
-    The example
-    ```html
-    <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport"
-              content="width=device-width, initial-scale=1.0">
-        <title>My First Page</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
+   The example
+   ```html
+   <!DOCTYPE html>
+   <html lang="en">
+   <head>
+       <meta charset="UTF-8">
+       <meta name="viewport"
+             content="width=device-width, initial-scale=1.0">
+       <title>My First Page</title>
+       <link rel="stylesheet" href="style.css">
+   </head>
+   <body>
 
-        <header>
-            <h1>Welcome to My Site</h1>
-        </header>
+       <header>
+           <h1>Welcome to My Site</h1>
+       </header>
 
-        <nav>
-            <a href="index.html">Home</a> |
-            <a href="about.html">About</a> |
-            <a href="contact.html">Contact</a>
-        </nav>
+       <nav>
+           <a href="index.html">Home</a> |
+           <a href="about.html">About</a> |
+           <a href="contact.html">Contact</a>
+       </nav>
 
-        <main>
-            <h2>About this page</h2>
-            <p>This is a <strong>paragraph</strong> with a
-               <a href="https://example.com">link</a>.</p>
+       <main>
+           <h2>About this page</h2>
+           <p>This is a <strong>paragraph</strong> with a
+              <a href="https://example.com">link</a>.</p>
 
-            <img src="photo.jpg" alt="A photograph" width="300">
+           <img src="photo.jpg" alt="A photograph" width="300">
 
-            <ul>
-                <li>First item</li>
-                <li>Second item</li>
-            </ul>
-        </main>
+           <ul>
+               <li>First item</li>
+               <li>Second item</li>
+           </ul>
+       </main>
 
-        <footer>
-            <p>&copy; 2026 My Site</p>
-        </footer>
+       <footer>
+           <p>&copy; 2026 My Site</p>
+       </footer>
 
-    </body>
-    </html>
-    ```
+   </body>
+   </html>
+   ```
 
-    What each part does
-    ```
-       <!DOCTYPE html>
-            Tells the browser this is HTML5. Without it the browser
-            falls into QUIRKS MODE and renders the page by old,
-            inconsistent rules.
+   What each part does
+   ```
+      <!DOCTYPE html>
+           Tells the browser this is HTML5. Without it the browser
+           falls into QUIRKS MODE and renders the page by old,
+           inconsistent rules.
 
-       <html lang="en">
-            The ROOT element. Everything else sits inside it. The
-            lang attribute helps screen readers pronounce the text
-            and helps search engines.
+      <html lang="en">
+           The ROOT element. Everything else sits inside it. The
+           lang attribute helps screen readers pronounce the text
+           and helps search engines.
 
-       <head>
-            <meta charset="UTF-8">   the CHARACTER ENCODING. Without
-                 it, Bangla and other non-ASCII text appears as
-                 garbage. It must be the FIRST thing in the head.
-            <meta name="viewport">   makes the page RESPONSIVE on a
-                 phone. Without it a mobile browser renders a
-                 desktop-width page and shrinks it.
-            <title>                  the text in the browser TAB,
-                 and the heading a search engine shows.
-            <link rel="stylesheet">  attaches the CSS file.
+      <head>
+           <meta charset="UTF-8">   the CHARACTER ENCODING. Without
+                it, Bangla and other non-ASCII text appears as
+                garbage. It must be the FIRST thing in the head.
+           <meta name="viewport">   makes the page RESPONSIVE on a
+                phone. Without it a mobile browser renders a
+                desktop-width page and shrinks it.
+           <title>                  the text in the browser TAB,
+                and the heading a search engine shows.
+           <link rel="stylesheet">  attaches the CSS file.
 
-       <body>
-            Everything visible. The HTML5 SEMANTIC elements give it
-            structure :
-                 <header>  the top - logo and site title
-                 <nav>     the navigation menu
-                 <main>    the main content ; ONE per page
-                 <footer>  copyright and links
-    ```
+      <body>
+           Everything visible. The HTML5 SEMANTIC elements give it
+           structure :
+                <header>  the top - logo and site title
+                <nav>     the navigation menu
+                <main>    the main content ; ONE per page
+                <footer>  copyright and links
+   ```
 
-    The minimum valid page
-    ```html
-    <!DOCTYPE html>
-    <html>
-    <head><title>Page</title></head>
-    <body>Hello</body>
-    </html>
-    ```
-    - The four required elements are `<html>`, `<head>`, `<title>` and `<body>`. `<title>` is the only one the HTML specification actually makes mandatory inside the head.
-    - The tree structure this creates is exactly what the browser builds as the `DOM`: `<html>` is the root, `<head>` and `<body>` are its children and each other's siblings, and every nested element becomes a child node. JavaScript then manipulates that same tree.
+   The minimum valid page
+   ```html
+   <!DOCTYPE html>
+   <html>
+   <head><title>Page</title></head>
+   <body>Hello</body>
+   </html>
+   ```
+   - The four required elements are `<html>`, `<head>`, `<title>` and `<body>`. `<title>` is the only one the HTML specification actually makes mandatory inside the head.
+   - The tree structure this creates is exactly what the browser builds as the `DOM`: `<html>` is the root, `<head>` and `<body>` are its children and each other's siblings, and every nested element becomes a child node. JavaScript then manipulates that same tree.
 
    একটি HTML পেজের গঠন
    ![An HTML document with its root html element enclosing a head containing the title and a body containing a div with a heading, a paragraph and a list, with arrows marking the root element, the container elements and the child elements](images/html-page-structure-gfg.webp)
@@ -836,240 +836,240 @@ Answer: (Answered in English, as required for IT topics.) Structure of an HTML w
 
 Answer: The list requires an ordered list (`<ol>`) at the outer level, with a nested ordered list using lower-case letters under "Fruits" and a nested unordered list (`<ul>`) under "Vegetables".
 
-    ```html
-    <ol type="1">
-        <li>Fruits
-            <ol type="a">
-                <li>Mango</li>
-                <li>Orange</li>
-            </ol>
-        </li>
-        <li>Vegetables
-            <ul>
-                <li>Green Capsicum</li>
-                <li>Yellow Capsicum</li>
-                <li>Red Capsicum</li>
-            </ul>
-        </li>
-    </ol>
-    ```
+   ```html
+   <ol type="1">
+       <li>Fruits
+           <ol type="a">
+               <li>Mango</li>
+               <li>Orange</li>
+           </ol>
+       </li>
+       <li>Vegetables
+           <ul>
+               <li>Green Capsicum</li>
+               <li>Yellow Capsicum</li>
+               <li>Red Capsicum</li>
+           </ul>
+       </li>
+   </ol>
+   ```
 
-    The output
-    ```
-       1. Fruits
-            a. Mango
-            b. Orange
-       2. Vegetables
-            - Green Capsicum
-            - Yellow Capsicum
-            - Red Capsicum
-    ```
-    - The `(a)` and `(b)` with brackets cannot be produced by the `type` attribute alone, which gives `a.` and `b.`. To get the exact brackets, CSS counters are needed:
-    ```html
-    <style>
-        ol.bracket { list-style: none; counter-reset: item; }
-        ol.bracket li { counter-increment: item; }
-        ol.bracket li::before { content: "(" counter(item, lower-alpha) ") "; }
-    </style>
+   The output
+   ```
+      1. Fruits
+           a. Mango
+           b. Orange
+      2. Vegetables
+           - Green Capsicum
+           - Yellow Capsicum
+           - Red Capsicum
+   ```
+   - The `(a)` and `(b)` with brackets cannot be produced by the `type` attribute alone, which gives `a.` and `b.`. To get the exact brackets, CSS counters are needed:
+   ```html
+   <style>
+       ol.bracket { list-style: none; counter-reset: item; }
+       ol.bracket li { counter-increment: item; }
+       ol.bracket li::before { content: "(" counter(item, lower-alpha) ") "; }
+   </style>
 
-    <ol>
-        <li>Fruits
-            <ol class="bracket">
-                <li>Mango</li>
-                <li>Orange</li>
-            </ol>
-        </li>
-        ...
-    </ol>
-    ```
+   <ol>
+       <li>Fruits
+           <ol class="bracket">
+               <li>Mango</li>
+               <li>Orange</li>
+           </ol>
+       </li>
+       ...
+   </ol>
+   ```
 
-    The list tags
-    ```
-       <ol>   ORDERED list - numbered
-       <ul>   UNORDERED list - bulleted
-       <li>   LIST ITEM - used inside both
-       <dl>   DESCRIPTION list , with <dt> term and <dd> description
-    ```
-    ```
-       THE type ATTRIBUTE OF <ol>
+   The list tags
+   ```
+      <ol>   ORDERED list - numbered
+      <ul>   UNORDERED list - bulleted
+      <li>   LIST ITEM - used inside both
+      <dl>   DESCRIPTION list , with <dt> term and <dd> description
+   ```
+   ```
+      THE type ATTRIBUTE OF <ol>
 
-            type="1"   1 , 2 , 3      (the default)
-            type="A"   A , B , C
-            type="a"   a , b , c
-            type="I"   I , II , III
-            type="i"   i , ii , iii
+           type="1"   1 , 2 , 3      (the default)
+           type="A"   A , B , C
+           type="a"   a , b , c
+           type="I"   I , II , III
+           type="i"   i , ii , iii
 
-       Other useful attributes :
-            start="5"     begin numbering at 5
-            reversed      count downwards
-    ```
-    ```
-       THE list-style-type PROPERTY OF <ul>
+      Other useful attributes :
+           start="5"     begin numbering at 5
+           reversed      count downwards
+   ```
+   ```
+      THE list-style-type PROPERTY OF <ul>
 
-            disc    a filled circle  (the default)
-            circle  a hollow circle
-            square  a filled square
-            none    no marker at all
-    ```
+           disc    a filled circle  (the default)
+           circle  a hollow circle
+           square  a filled square
+           none    no marker at all
+   ```
 
-    The nesting rule — the point the question tests
-    ```
-       The nested list goes INSIDE the <li> of its parent, BEFORE
-       that </li> :
+   The nesting rule — the point the question tests
+   ```
+      The nested list goes INSIDE the <li> of its parent, BEFORE
+      that </li> :
 
-            CORRECT
-            <li>Fruits
-                <ol><li>Mango</li></ol>
-            </li>
+           CORRECT
+           <li>Fruits
+               <ol><li>Mango</li></ol>
+           </li>
 
-            WRONG - the nested list is placed BETWEEN two <li>
-            elements, outside any of them :
-            <li>Fruits</li>
-            <ol><li>Mango</li></ol>
+           WRONG - the nested list is placed BETWEEN two <li>
+           elements, outside any of them :
+           <li>Fruits</li>
+           <ol><li>Mango</li></ol>
 
-       A list may only contain <li> elements as its direct children.
-       Placing an <ol> or <ul> directly inside another <ol> or <ul>,
-       rather than inside an <li>, is invalid HTML.
-    ```
-    - The modern practice: use `CSS` for the marker style — `list-style-type: lower-alpha` — rather than the `type` attribute, which is a presentational hold-over. The `type` attribute still works in every browser, so either answer is acceptable in an exam.
+      A list may only contain <li> elements as its direct children.
+      Placing an <ol> or <ul> directly inside another <ol> or <ul>,
+      rather than inside an <li>, is invalid HTML.
+   ```
+   - The modern practice: use `CSS` for the marker style — `list-style-type: lower-alpha` — rather than the `type` attribute, which is a presentational hold-over. The `type` attribute still works in every browser, so either answer is acceptable in an exam.
 
 12. **অথবা, নিম্নোক্ত উপাদানগুলোসহ একটি HTML page লিখুন। Hyperlink, Ordered list, Unordered list, Form (Tent box, Check box, Option Button).** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 623 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The page below contains a `hyperlink`, an `ordered list`, an `unordered list`, and a `form` with a text box, check boxes and radio (option) buttons.
 
-    ```html
-    <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <title>Student Registration</title>
-    </head>
-    <body>
+   ```html
+   <!DOCTYPE html>
+   <html lang="en">
+   <head>
+       <meta charset="UTF-8">
+       <title>Student Registration</title>
+   </head>
+   <body>
 
-        <h1>Student Registration Page</h1>
+       <h1>Student Registration Page</h1>
 
-        <!-- 1. HYPERLINK -->
-        <p>
-            Visit our
-            <a href="https://www.example.com" target="_blank"
-               rel="noopener noreferrer">official website</a>
-            for more information.
-        </p>
-        <p><a href="index.html">Back to Home</a></p>
+       <!-- 1. HYPERLINK -->
+       <p>
+           Visit our
+           <a href="https://www.example.com" target="_blank"
+              rel="noopener noreferrer">official website</a>
+           for more information.
+       </p>
+       <p><a href="index.html">Back to Home</a></p>
 
-        <!-- 2. ORDERED LIST -->
-        <h2>Admission Steps</h2>
-        <ol>
-            <li>Collect the application form</li>
-            <li>Fill in your personal details</li>
-            <li>Attach the required documents</li>
-            <li>Pay the admission fee</li>
-            <li>Submit the form</li>
-        </ol>
+       <!-- 2. ORDERED LIST -->
+       <h2>Admission Steps</h2>
+       <ol>
+           <li>Collect the application form</li>
+           <li>Fill in your personal details</li>
+           <li>Attach the required documents</li>
+           <li>Pay the admission fee</li>
+           <li>Submit the form</li>
+       </ol>
 
-        <!-- 3. UNORDERED LIST -->
-        <h2>Required Documents</h2>
-        <ul>
-            <li>SSC certificate</li>
-            <li>HSC certificate</li>
-            <li>National ID card copy</li>
-            <li>Two passport-size photographs</li>
-        </ul>
+       <!-- 3. UNORDERED LIST -->
+       <h2>Required Documents</h2>
+       <ul>
+           <li>SSC certificate</li>
+           <li>HSC certificate</li>
+           <li>National ID card copy</li>
+           <li>Two passport-size photographs</li>
+       </ul>
 
-        <!-- 4. FORM -->
-        <h2>Registration Form</h2>
-        <form action="/register" method="post">
+       <!-- 4. FORM -->
+       <h2>Registration Form</h2>
+       <form action="/register" method="post">
 
-            <!-- TEXT BOX -->
-            <p>
-                <label for="name">Full Name :</label>
-                <input type="text" id="name" name="name"
-                       placeholder="Enter your full name" required>
-            </p>
+           <!-- TEXT BOX -->
+           <p>
+               <label for="name">Full Name :</label>
+               <input type="text" id="name" name="name"
+                      placeholder="Enter your full name" required>
+           </p>
 
-            <p>
-                <label for="email">Email :</label>
-                <input type="email" id="email" name="email" required>
-            </p>
+           <p>
+               <label for="email">Email :</label>
+               <input type="email" id="email" name="email" required>
+           </p>
 
-            <!-- CHECK BOX - many may be chosen -->
-            <p>Subjects (choose any) :</p>
-            <p>
-                <input type="checkbox" id="bangla" name="subject[]"
-                       value="Bangla">
-                <label for="bangla">Bangla</label>
+           <!-- CHECK BOX - many may be chosen -->
+           <p>Subjects (choose any) :</p>
+           <p>
+               <input type="checkbox" id="bangla" name="subject[]"
+                      value="Bangla">
+               <label for="bangla">Bangla</label>
 
-                <input type="checkbox" id="english" name="subject[]"
-                       value="English">
-                <label for="english">English</label>
+               <input type="checkbox" id="english" name="subject[]"
+                      value="English">
+               <label for="english">English</label>
 
-                <input type="checkbox" id="ict" name="subject[]"
-                       value="ICT" checked>
-                <label for="ict">ICT</label>
-            </p>
+               <input type="checkbox" id="ict" name="subject[]"
+                      value="ICT" checked>
+               <label for="ict">ICT</label>
+           </p>
 
-            <!-- RADIO / OPTION BUTTON - only ONE may be chosen -->
-            <p>Gender :</p>
-            <p>
-                <input type="radio" id="male" name="gender"
-                       value="Male" checked>
-                <label for="male">Male</label>
+           <!-- RADIO / OPTION BUTTON - only ONE may be chosen -->
+           <p>Gender :</p>
+           <p>
+               <input type="radio" id="male" name="gender"
+                      value="Male" checked>
+               <label for="male">Male</label>
 
-                <input type="radio" id="female" name="gender"
-                       value="Female">
-                <label for="female">Female</label>
-            </p>
+               <input type="radio" id="female" name="gender"
+                      value="Female">
+               <label for="female">Female</label>
+           </p>
 
-            <p>
-                <button type="submit">Submit</button>
-                <button type="reset">Clear</button>
-            </p>
+           <p>
+               <button type="submit">Submit</button>
+               <button type="reset">Clear</button>
+           </p>
 
-        </form>
+       </form>
 
-    </body>
-    </html>
-    ```
+   </body>
+   </html>
+   ```
 
-    The points the question is testing
-    ```
-       HYPERLINK
-            <a href="...">text</a>
-            With target="_blank" always add rel="noopener noreferrer" -
-            without it the new page can reach back and control the
-            original page.
+   The points the question is testing
+   ```
+      HYPERLINK
+           <a href="...">text</a>
+           With target="_blank" always add rel="noopener noreferrer" -
+           without it the new page can reach back and control the
+           original page.
 
-       ORDERED LIST     <ol> - numbered ; use it when the ORDER
-            matters, as it does for admission steps.
-       UNORDERED LIST   <ul> - bulleted ; use it when the order does
-            NOT matter.
+      ORDERED LIST     <ol> - numbered ; use it when the ORDER
+           matters, as it does for admission steps.
+      UNORDERED LIST   <ul> - bulleted ; use it when the order does
+           NOT matter.
 
-       TEXT BOX         <input type="text">
+      TEXT BOX         <input type="text">
 
-       CHECK BOX        <input type="checkbox">
-            MANY may be selected. Each needs its own value. To submit
-            several under one name, use  name="subject[]".
+      CHECK BOX        <input type="checkbox">
+           MANY may be selected. Each needs its own value. To submit
+           several under one name, use  name="subject[]".
 
-       RADIO BUTTON     <input type="radio">
-            Only ONE may be selected within a group, and the GROUP IS
-            DEFINED BY A SHARED name ATTRIBUTE. This is the single
-            most important detail :
+      RADIO BUTTON     <input type="radio">
+           Only ONE may be selected within a group, and the GROUP IS
+           DEFINED BY A SHARED name ATTRIBUTE. This is the single
+           most important detail :
 
-                 SAME name  -> mutually exclusive , as intended
-                 DIFFERENT name -> each becomes its own group and all
-                      of them can be selected at once - the classic
-                      bug.
-    ```
-    ```
-       CHECKBOX vs RADIO , stated plainly
+                SAME name  -> mutually exclusive , as intended
+                DIFFERENT name -> each becomes its own group and all
+                     of them can be selected at once - the classic
+                     bug.
+   ```
+   ```
+      CHECKBOX vs RADIO , stated plainly
 
-            CHECKBOX : many choices allowed , independent of each
-                 other , and it can be UNCHECKED again.
-            RADIO    : one choice only , grouped by name , and once
-                 one is chosen the group CANNOT be cleared by
-                 clicking - only by choosing another.
-    ```
-    - Two details that carry marks. Every input needs a `name`, because the `name` is what is sent to the server — an input without one submits nothing. And every input should have a `<label for="id">`: clicking the label then selects the control, and a screen reader reads the label with the field, which is what makes the form accessible.
+           CHECKBOX : many choices allowed , independent of each
+                other , and it can be UNCHECKED again.
+           RADIO    : one choice only , grouped by name , and once
+                one is chosen the group CANNOT be cleared by
+                clicking - only by choosing another.
+   ```
+   - Two details that carry marks. Every input needs a `name`, because the `name` is what is sent to the server — an input without one submits nothing. And every input should have a `<label for="id">`: clicking the label then selects the control, and a screen reader reads the label with the field, which is what makes the form accessible.
 
    The page skeleton to build on
    ![An HTML document structure with the root element, head and body, and nested container and child elements](images/html-page-structure-gfg.webp)
@@ -1079,752 +1079,752 @@ Answer: (Answered in English, as required for IT topics.) The page below contain
 13. **(ক) HTML এবং CSS কী? সংক্ষেপে ব্যাখ্যা করুন। শুধুমাত্র HTML এবং CSS ব্যবহার করে Web Site তৈরির ক্ষেত্রে সীমাবদ্ধতা আলোচনা করুন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 705 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What HTML is
-    - `HTML` stands for `HyperText Markup Language`. It provides the `structure and content` of a web page — headings, paragraphs, images, links, tables and forms. It is a `markup` language, not a programming language: it has no variables, no conditions and no loops.
-    ```html
-       <h1>Welcome</h1>
-       <p>This is a <strong>paragraph</strong>.</p>
-       <img src="photo.jpg" alt="A photograph">
-       <a href="about.html">About us</a>
-    ```
+  - `HTML` stands for `HyperText Markup Language`. It provides the `structure and content` of a web page — headings, paragraphs, images, links, tables and forms. It is a `markup` language, not a programming language: it has no variables, no conditions and no loops.
+  ```html
+     <h1>Welcome</h1>
+     <p>This is a <strong>paragraph</strong>.</p>
+     <img src="photo.jpg" alt="A photograph">
+     <a href="about.html">About us</a>
+  ```
 
-    What CSS is
-    - `CSS` stands for `Cascading Style Sheets`. It controls the `presentation` — colours, fonts, spacing, borders and layout. It separates how a page `looks` from what it `contains`.
-    ```css
-       h1     { color: navy; font-size: 32px; text-align: center; }
-       p      { line-height: 1.6; margin-bottom: 15px; }
-       .card  { border: 1px solid #ccc; padding: 20px;
-                border-radius: 8px; }
-    ```
-    ```
-       THE DIVISION OF LABOUR
+   What CSS is
+   - `CSS` stands for `Cascading Style Sheets`. It controls the `presentation` — colours, fonts, spacing, borders and layout. It separates how a page `looks` from what it `contains`.
+   ```css
+      h1     { color: navy; font-size: 32px; text-align: center; }
+      p      { line-height: 1.6; margin-bottom: 15px; }
+      .card  { border: 1px solid #ccc; padding: 20px;
+               border-radius: 8px; }
+   ```
+   ```
+      THE DIVISION OF LABOUR
 
-            HTML  =  STRUCTURE and CONTENT   -> WHAT it is
-            CSS   =  PRESENTATION            -> HOW it looks
-            JavaScript = BEHAVIOUR           -> WHAT IT DOES
-    ```
-    - Why the separation matters: one CSS file restyles a thousand pages at once, the HTML stays readable, and the same content can be presented differently on a phone, a desktop and a printer.
+           HTML  =  STRUCTURE and CONTENT   -> WHAT it is
+           CSS   =  PRESENTATION            -> HOW it looks
+           JavaScript = BEHAVIOUR           -> WHAT IT DOES
+   ```
+   - Why the separation matters: one CSS file restyles a thousand pages at once, the HTML stays readable, and the same content can be presented differently on a phone, a desktop and a printer.
 
-    Limitations of building a website with HTML and CSS only
+   Limitations of building a website with HTML and CSS only
 
-    1. No server-side processing or database
-    - HTML and CSS run entirely in the `browser`; nothing can be computed, stored or decided server-side, so content cannot be saved or retrieved — every page is a separate hand-written file.
+   1. No server-side processing or database
+   - HTML and CSS run entirely in the `browser`; nothing can be computed, stored or decided server-side, so content cannot be saved or retrieved — every page is a separate hand-written file.
 
-    2. Static only, no personalization
-    - The page sent is the page stored — `the same for every visitor` — and it cannot show one user their own data.
+   2. Static only, no personalization
+   - The page sent is the page stored — `the same for every visitor` — and it cannot show one user their own data.
 
-    3. No authentication, sessions or form handling
-    - Login and registration are impossible without server-side code, and a `<form>` can be displayed but nothing can `receive` the submitted data.
+   3. No authentication, sessions or form handling
+   - Login and registration are impossible without server-side code, and a `<form>` can be displayed but nothing can `receive` the submitted data.
 
-    4. No real search/filter/sort, no CMS
-    - These need a database query; a non-technical person cannot update the site without editing HTML directly, since there's no admin panel.
+   4. No real search/filter/sort, no CMS
+   - These need a database query; a non-technical person cannot update the site without editing HTML directly, since there's no admin panel.
 
-    5. No dynamic interactivity or business logic
-    - CSS gives hover effects and animations, but `no logic` — no calculations, validation, or reacting to data.
+   5. No dynamic interactivity or business logic
+   - CSS gives hover effects and animations, but `no logic` — no calculations, validation, or reacting to data.
 
-    6. No e-commerce, poor scalability
-    - A cart, payment gateway and order record all need server-side code and a database; a navigation change must be repeated in every file, with no templates or includes.
+   6. No e-commerce, poor scalability
+   - A cart, payment gateway and order record all need server-side code and a database; a navigation change must be repeated in every file, with no templates or includes.
 
-    What can still be built with HTML and CSS alone
-    ```
-       a personal PORTFOLIO
-       a company BROCHURE site - a few pages that rarely change
-       a landing page for a campaign
-       DOCUMENTATION or a manual
-       a resume or CV page
-    ```
+   What can still be built with HTML and CSS alone
+   ```
+      a personal PORTFOLIO
+      a company BROCHURE site - a few pages that rarely change
+      a landing page for a campaign
+      DOCUMENTATION or a manual
+      a resume or CV page
+   ```
 
-    What is needed to remove each limitation
-    ```
-       JAVASCRIPT              client-side interactivity, validation,
-            fetching data from an API
-       A SERVER-SIDE LANGUAGE  PHP , Python , Java , Node.js - logic,
-            authentication, form handling
-       A DATABASE              MySQL , PostgreSQL , MongoDB - storing
-            and querying content
-       A CMS or FRAMEWORK      WordPress , Laravel , Django - content
-            management and templates
-    ```
+   What is needed to remove each limitation
+   ```
+      JAVASCRIPT              client-side interactivity, validation,
+           fetching data from an API
+      A SERVER-SIDE LANGUAGE  PHP , Python , Java , Node.js - logic,
+           authentication, form handling
+      A DATABASE              MySQL , PostgreSQL , MongoDB - storing
+           and querying content
+      A CMS or FRAMEWORK      WordPress , Laravel , Django - content
+           management and templates
+   ```
 
 14. **(খ) Static Web Page এবং Dynamic Web Page এর মধ্যে পার্থক্য আলোচনা করুন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 705 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Difference between a static web page and a dynamic web page
 
-    | Point | Static web page | Dynamic web page |
-    |---|---|---|
-    | Content | `Fixed` — the same for every visitor | `Generated` at request time; may differ per user |
-    | Built with | `HTML`, `CSS`, JavaScript only | Adds a `server-side language` — PHP, Python, Java, Node.js |
-    | Database | `None` | `Required` — MySQL, PostgreSQL, MongoDB |
-    | How it is served | The stored `.html` file is sent unchanged | The server `runs code` and builds the page |
-    | File extension | `.html`, `.htm` | `.php`, `.jsp`, `.aspx` |
-    | To change content | Edit the `HTML file` and re-upload | Update the `database`, via an admin panel |
-    | Speed | `Faster` — nothing to compute | Slower — code runs, database is queried |
-    | Hosting | `Cheap`, any web space | Needs a server able to run code |
-    | Security | `Very secure` — no database, no server code | Exposed to `SQL injection`, session attacks |
-    | Interactivity | Very limited | `High` — login, search, cart, comments |
-    | Content scalability | Poor — 100 pages means 100 files | `Excellent` — one template serves thousands |
-    | Who can update it | Someone who can edit HTML | `Any trained user` |
-    | Examples | Portfolio, brochure site, documentation | Facebook, Amazon, internet banking, WordPress |
+   | Point | Static web page | Dynamic web page |
+   |---|---|---|
+   | Content | `Fixed` — the same for every visitor | `Generated` at request time; may differ per user |
+   | Built with | `HTML`, `CSS`, JavaScript only | Adds a `server-side language` — PHP, Python, Java, Node.js |
+   | Database | `None` | `Required` — MySQL, PostgreSQL, MongoDB |
+   | How it is served | The stored `.html` file is sent unchanged | The server `runs code` and builds the page |
+   | File extension | `.html`, `.htm` | `.php`, `.jsp`, `.aspx` |
+   | To change content | Edit the `HTML file` and re-upload | Update the `database`, via an admin panel |
+   | Speed | `Faster` — nothing to compute | Slower — code runs, database is queried |
+   | Hosting | `Cheap`, any web space | Needs a server able to run code |
+   | Security | `Very secure` — no database, no server code | Exposed to `SQL injection`, session attacks |
+   | Interactivity | Very limited | `High` — login, search, cart, comments |
+   | Content scalability | Poor — 100 pages means 100 files | `Excellent` — one template serves thousands |
+   | Who can update it | Someone who can edit HTML | `Any trained user` |
+   | Examples | Portfolio, brochure site, documentation | Facebook, Amazon, internet banking, WordPress |
 
-    How each is served
-    ```
-       STATIC
-            browser --request--> web server --> sends the stored
-                                                index.html
-            NO processing. The file stored is the file sent.
+   How each is served
+   ```
+      STATIC
+           browser --request--> web server --> sends the stored
+                                               index.html
+           NO processing. The file stored is the file sent.
 
-       DYNAMIC
-            browser --request--> web server --> runs PHP / JSP code
-                                            --> QUERIES THE DATABASE
-                                            --> builds the HTML
-                                            --> sends it back
-            The HTML did not exist until the request arrived.
-    ```
-    ```
-    STATIC WEB PAGE                        DYNAMIC WEB PAGE
+      DYNAMIC
+           browser --request--> web server --> runs PHP / JSP code
+                                           --> QUERIES THE DATABASE
+                                           --> builds the HTML
+                                           --> sends it back
+           The HTML did not exist until the request arrived.
+   ```
+   ```
+   STATIC WEB PAGE                        DYNAMIC WEB PAGE
 
-    Browser --request--> Web server        Browser --request--> Web server
-                             |                                       |
-                   the stored .html file               server-side code runs
-                   is returned unchanged               (PHP, JSP, ASP.NET)
-                             |                                       |
-    Browser <----------------+                              +-----------------+
-                                                            |    DATABASE     |
-    - same content for everyone                             +-----------------+
-    - fast, cheap, easy to host                                      |
-    - must be edited by hand to change                  HTML generated per request
-                                                                     |
-                                              Browser <--------------+
+   Browser --request--> Web server        Browser --request--> Web server
+                            |                                       |
+                  the stored .html file               server-side code runs
+                  is returned unchanged               (PHP, JSP, ASP.NET)
+                            |                                       |
+   Browser <----------------+                              +-----------------+
+                                                           |    DATABASE     |
+   - same content for everyone                             +-----------------+
+   - fast, cheap, easy to host                                      |
+   - must be edited by hand to change                  HTML generated per request
+                                                                    |
+                                             Browser <--------------+
 
-                                            - content differs per user/time
-                                            - needs a server runtime + database
-                                            - slower, but updatable without editing code
-    ```
+                                           - content differs per user/time
+                                           - needs a server runtime + database
+                                           - slower, but updatable without editing code
+   ```
 
-    The two kinds of "dynamic", which are often confused
-    ```
-       SERVER-SIDE DYNAMIC
-            The server builds different HTML for each request, from a
-            database. This is what "dynamic web page" normally means.
-            Technologies : PHP , JSP , ASP.NET , Node.js
+   The two kinds of "dynamic", which are often confused
+   ```
+      SERVER-SIDE DYNAMIC
+           The server builds different HTML for each request, from a
+           database. This is what "dynamic web page" normally means.
+           Technologies : PHP , JSP , ASP.NET , Node.js
 
-       CLIENT-SIDE DYNAMIC
-            The HTML file is fixed, but JAVASCRIPT changes the page
-            in the browser after it loads - an image slider, a
-            dropdown menu, a form validated as you type.
-            The FILE is static ; the PAGE behaves dynamically.
-    ```
-    - Which to choose: a `static` page is right when the content rarely changes, there is no login, and speed and security matter most. A `dynamic` page becomes necessary the moment users must log in, content changes often, or the same page must show different data to different visitors.
-    - Two modern qualifications: a `static site generator` such as Jekyll or Hugo compiles templates and content into plain HTML, giving a static page the maintainability of a dynamic one; and a `single-page application` serves one static HTML file that then fetches data from an `API` and rewrites itself — a static file producing a fully dynamic page.
+      CLIENT-SIDE DYNAMIC
+           The HTML file is fixed, but JAVASCRIPT changes the page
+           in the browser after it loads - an image slider, a
+           dropdown menu, a form validated as you type.
+           The FILE is static ; the PAGE behaves dynamically.
+   ```
+   - Which to choose: a `static` page is right when the content rarely changes, there is no login, and speed and security matter most. A `dynamic` page becomes necessary the moment users must log in, content changes often, or the same page must show different data to different visitors.
+   - Two modern qualifications: a `static site generator` such as Jekyll or Hugo compiles templates and content into plain HTML, giving a static page the maintainability of a dynamic one; and a `single-page application` serves one static HTML file that then fetches data from an `API` and rewrites itself — a static file producing a fully dynamic page.
 
 15. **(ক) কোন প্রতিষ্ঠানের Web page development এ HTML এবং CSS এর ভূমিকা কি? শুধুমাত্র HTML এবং CSS ব্যবহার করে কোন ধরনের Web Page Development করা যেতে পারে?** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 771 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The role of HTML and CSS in an organisation's web page development
 
-    HTML — structure and content
-    - `HTML (HyperText Markup Language)` provides the `skeleton` of every page. It defines what each piece of content `is` — a heading, a paragraph, a table, a form field, a link.
-    ```
-       ITS ROLE IN AN ORGANISATION'S SITE
+   HTML — structure and content
+   - `HTML (HyperText Markup Language)` provides the `skeleton` of every page. It defines what each piece of content `is` — a heading, a paragraph, a table, a form field, a link.
+   ```
+      ITS ROLE IN AN ORGANISATION'S SITE
 
-         marks up the CONTENT the organisation wants to publish -
-              notices, circulars, product details, contact
-              information
-         builds the FORMS through which visitors submit data
-         builds the TABLES for price lists, tender notices, results
-         creates the NAVIGATION linking every page
-         supplies the SEMANTIC structure - <header> , <nav> ,
-              <main> , <article> , <footer> - which is what search
-              engines and screen readers rely on
-         holds the META information : <title> , description ,
-              charset. <meta charset="UTF-8"> is what makes BANGLA
-              text display correctly
-         embeds images, audio and video
-    ```
+        marks up the CONTENT the organisation wants to publish -
+             notices, circulars, product details, contact
+             information
+        builds the FORMS through which visitors submit data
+        builds the TABLES for price lists, tender notices, results
+        creates the NAVIGATION linking every page
+        supplies the SEMANTIC structure - <header> , <nav> ,
+             <main> , <article> , <footer> - which is what search
+             engines and screen readers rely on
+        holds the META information : <title> , description ,
+             charset. <meta charset="UTF-8"> is what makes BANGLA
+             text display correctly
+        embeds images, audio and video
+   ```
 
-    CSS — presentation and identity
-    - `CSS (Cascading Style Sheets)` controls how the page `looks`. It is where the organisation's visual identity lives.
-    ```
-       ITS ROLE IN AN ORGANISATION'S SITE
+   CSS — presentation and identity
+   - `CSS (Cascading Style Sheets)` controls how the page `looks`. It is where the organisation's visual identity lives.
+   ```
+      ITS ROLE IN AN ORGANISATION'S SITE
 
-         enforces the BRAND - the official colours, logo placement
-              and typography, applied consistently across every page
-         controls the LAYOUT - header, sidebar, content, footer -
-              using Flexbox and Grid
-         makes the site RESPONSIVE, so it works on the phone most
-              visitors actually use
-         provides a PRINT STYLESHEET, so a notice or a form prints
-              cleanly without the navigation
-         supports ACCESSIBILITY - adequate contrast, readable font
-              sizes, visible focus outlines
-         gives ONE-POINT MAINTENANCE : changing one CSS file
-              restyles the entire site. Without it, a change of the
-              official colour would mean editing every page.
-    ```
-    ```
-       THE DIVISION
+        enforces the BRAND - the official colours, logo placement
+             and typography, applied consistently across every page
+        controls the LAYOUT - header, sidebar, content, footer -
+             using Flexbox and Grid
+        makes the site RESPONSIVE, so it works on the phone most
+             visitors actually use
+        provides a PRINT STYLESHEET, so a notice or a form prints
+             cleanly without the navigation
+        supports ACCESSIBILITY - adequate contrast, readable font
+             sizes, visible focus outlines
+        gives ONE-POINT MAINTENANCE : changing one CSS file
+             restyles the entire site. Without it, a change of the
+             official colour would mean editing every page.
+   ```
+   ```
+      THE DIVISION
 
-            HTML  =  STRUCTURE and CONTENT   -> WHAT it is
-            CSS   =  PRESENTATION            -> HOW it looks
-    ```
+           HTML  =  STRUCTURE and CONTENT   -> WHAT it is
+           CSS   =  PRESENTATION            -> HOW it looks
+   ```
 
-    What kind of web pages can be developed with HTML and CSS alone
-    ```
-       STATIC WEB PAGES - the content is fixed and the same for
-       every visitor.
+   What kind of web pages can be developed with HTML and CSS alone
+   ```
+      STATIC WEB PAGES - the content is fixed and the same for
+      every visitor.
 
-       SUITABLE FOR
-         an INFORMATION or BROCHURE site - about us, mission,
-              history, organogram, contact
-         a NOTICE BOARD or circular page, updated occasionally by
-              hand
-         a DEPARTMENT or officer DIRECTORY
-         a portfolio or product CATALOGUE with a fixed range
-         DOCUMENTATION , a manual , a citizen's charter
-         a LANDING PAGE for a campaign
-         a printable FORM to download
-         a tender notice list
-       All of these can be built, styled, made responsive and made
-       accessible with HTML and CSS only.
-    ```
+      SUITABLE FOR
+        an INFORMATION or BROCHURE site - about us, mission,
+             history, organogram, contact
+        a NOTICE BOARD or circular page, updated occasionally by
+             hand
+        a DEPARTMENT or officer DIRECTORY
+        a portfolio or product CATALOGUE with a fixed range
+        DOCUMENTATION , a manual , a citizen's charter
+        a LANDING PAGE for a campaign
+        a printable FORM to download
+        a tender notice list
+      All of these can be built, styled, made responsive and made
+      accessible with HTML and CSS only.
+   ```
 
-    What cannot be built, and why
-    ```
-       NOT POSSIBLE with HTML and CSS alone :
+   What cannot be built, and why
+   ```
+      NOT POSSIBLE with HTML and CSS alone :
 
-         LOGIN and user accounts - no server-side code to check a
-              password, no session
-         FORM PROCESSING - a form can be DISPLAYED but nothing can
-              RECEIVE the submitted data
-         DATABASE-driven content - no search, no filtering, no
-              sorting of real data
-         a CONTENT MANAGEMENT panel - every update needs an HTML
-              editor
-         e-COMMERCE - cart, payment, order records
-         any CALCULATION or business logic
+        LOGIN and user accounts - no server-side code to check a
+             password, no session
+        FORM PROCESSING - a form can be DISPLAYED but nothing can
+             RECEIVE the submitted data
+        DATABASE-driven content - no search, no filtering, no
+             sorting of real data
+        a CONTENT MANAGEMENT panel - every update needs an HTML
+             editor
+        e-COMMERCE - cart, payment, order records
+        any CALCULATION or business logic
 
-       WHAT IS NEEDED TO ADD THEM
-         JAVASCRIPT              client-side interactivity and
-              validation, fetching data from an API
-         a SERVER-SIDE LANGUAGE  PHP , Python , Java , Node.js
-         a DATABASE              MySQL , PostgreSQL
-         a CMS                   WordPress , Drupal - so non-
-              technical staff can publish notices themselves
-    ```
-    - The practical judgement for an organisation: `HTML and CSS are enough for a site that publishes information`, and such a site is fast, cheap, secure and easy to host. The moment the organisation needs `citizens to submit applications`, `staff to log in`, or `non-technical officers to publish notices themselves`, a server-side language, a database and usually a `CMS` become necessary.
+      WHAT IS NEEDED TO ADD THEM
+        JAVASCRIPT              client-side interactivity and
+             validation, fetching data from an API
+        a SERVER-SIDE LANGUAGE  PHP , Python , Java , Node.js
+        a DATABASE              MySQL , PostgreSQL
+        a CMS                   WordPress , Drupal - so non-
+             technical staff can publish notices themselves
+   ```
+   - The practical judgement for an organisation: `HTML and CSS are enough for a site that publishes information`, and such a site is fast, cheap, secure and easy to host. The moment the organisation needs `citizens to submit applications`, `staff to log in`, or `non-technical officers to publish notices themselves`, a server-side language, a database and usually a `CMS` become necessary.
 
 16. **(ii) HTML ও CSS কী?** *[BPSC Assistant Network Engineer 2020 compact it 950-951 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) HTML
-    - `HTML` stands for `HyperText Markup Language`. It is the standard language used to create the `structure and content` of a web page — headings, paragraphs, images, links, lists, tables and forms.
-    ```html
-       <h1>Welcome</h1>
-       <p>This is a <strong>paragraph</strong>.</p>
-       <img src="photo.jpg" alt="A photograph">
-       <a href="about.html">About us</a>
-    ```
-    ```
-       POINTS TO NOTE
-         It is a MARKUP language, NOT a programming language - it
-              has no variables, no conditions and no loops.
-         "HYPERTEXT" means text containing LINKS to other documents ;
-              that is what makes the web a web.
-         It uses TAGS written in angle brackets. Most come in pairs :
-              <p> ... </p>
-         Some are EMPTY tags with no closing tag : <br> , <hr> ,
-              <img> , <input>
-         The current version is HTML5.
-         A page has two parts : <head> for information ABOUT the
-              page, and <body> for what is DISPLAYED.
-    ```
+  - `HTML` stands for `HyperText Markup Language`. It is the standard language used to create the `structure and content` of a web page — headings, paragraphs, images, links, lists, tables and forms.
+  ```html
+     <h1>Welcome</h1>
+     <p>This is a <strong>paragraph</strong>.</p>
+     <img src="photo.jpg" alt="A photograph">
+     <a href="about.html">About us</a>
+  ```
+  ```
+     POINTS TO NOTE
+       It is a MARKUP language, NOT a programming language - it
+            has no variables, no conditions and no loops.
+       "HYPERTEXT" means text containing LINKS to other documents ;
+            that is what makes the web a web.
+       It uses TAGS written in angle brackets. Most come in pairs :
+            <p> ... </p>
+       Some are EMPTY tags with no closing tag : <br> , <hr> ,
+            <img> , <input>
+       The current version is HTML5.
+       A page has two parts : <head> for information ABOUT the
+            page, and <body> for what is DISPLAYED.
+  ```
 
-    CSS
-    - `CSS` stands for `Cascading Style Sheets`. It controls the `presentation` of an HTML document — colours, fonts, spacing, borders, backgrounds and layout.
-    ```css
-       h1    { color: navy; font-size: 32px; text-align: center; }
-       p     { line-height: 1.6; margin-bottom: 15px; }
-       .card { border: 1px solid #ccc; padding: 20px;
-               border-radius: 8px; }
-    ```
-    ```
-       THE SYNTAX
+   CSS
+   - `CSS` stands for `Cascading Style Sheets`. It controls the `presentation` of an HTML document — colours, fonts, spacing, borders, backgrounds and layout.
+   ```css
+      h1    { color: navy; font-size: 32px; text-align: center; }
+      p     { line-height: 1.6; margin-bottom: 15px; }
+      .card { border: 1px solid #ccc; padding: 20px;
+              border-radius: 8px; }
+   ```
+   ```
+      THE SYNTAX
 
-            selector  {  property : value ;  }
-              h1      {  color    : navy ;  }
+           selector  {  property : value ;  }
+             h1      {  color    : navy ;  }
 
-       THREE WAYS TO APPLY IT
-         INLINE     inside the tag :
-                    <p style="color:red">text</p>
-         INTERNAL   in a <style> block in the <head>
-         EXTERNAL   in a separate .css file, linked with
-                    <link rel="stylesheet" href="style.css">
-                    THE BEST METHOD - one file styles the whole site.
+      THREE WAYS TO APPLY IT
+        INLINE     inside the tag :
+                   <p style="color:red">text</p>
+        INTERNAL   in a <style> block in the <head>
+        EXTERNAL   in a separate .css file, linked with
+                   <link rel="stylesheet" href="style.css">
+                   THE BEST METHOD - one file styles the whole site.
 
-       "CASCADING" means the rules are applied in a defined ORDER OF
-       PRIORITY when several rules target the same element :
+      "CASCADING" means the rules are applied in a defined ORDER OF
+      PRIORITY when several rules target the same element :
 
-            inline style  >  ID (#id)  >  class (.class)  >
-            element (p)
+           inline style  >  ID (#id)  >  class (.class)  >
+           element (p)
 
-       The more SPECIFIC rule wins ; between rules of equal
-       specificity, the LAST one written wins.
-    ```
+      The more SPECIFIC rule wins ; between rules of equal
+      specificity, the LAST one written wins.
+   ```
 
-    The relationship between them
-    ```
-            HTML  =  STRUCTURE and CONTENT   ->  WHAT it is
-            CSS   =  PRESENTATION            ->  HOW it looks
-            JavaScript = BEHAVIOUR           ->  WHAT IT DOES
+   The relationship between them
+   ```
+           HTML  =  STRUCTURE and CONTENT   ->  WHAT it is
+           CSS   =  PRESENTATION            ->  HOW it looks
+           JavaScript = BEHAVIOUR           ->  WHAT IT DOES
 
-       The analogy usually given, a house :
-            HTML  =  the walls and rooms
-            CSS   =  the paint, tiles and furniture
-            JS    =  the electricity and plumbing
-    ```
-    - Why the separation matters: one external CSS file restyles a thousand pages at once; the HTML stays readable; the same content can be presented differently on a phone, a desktop and a printer; and the stylesheet is `cached` by the browser, so pages after the first load faster.
+      The analogy usually given, a house :
+           HTML  =  the walls and rooms
+           CSS   =  the paint, tiles and furniture
+           JS    =  the electricity and plumbing
+   ```
+   - Why the separation matters: one external CSS file restyles a thousand pages at once; the HTML stays readable; the same content can be presented differently on a phone, a desktop and a printer; and the stylesheet is `cached` by the browser, so pages after the first load faster.
 
 17. **একটি Image ও একটি Web site URL HTML প্রদর্শন করার জন্য প্রয়োজনীয় code লিখুন?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1022 (ET: N/A)]*
 
 Answer: The code needed to display an image and a website URL (a hyperlink).
-    ```html
-    <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <title>Image and Link</title>
-    </head>
-    <body>
+  ```html
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+      <meta charset="UTF-8">
+      <title>Image and Link</title>
+  </head>
+  <body>
 
-        <!-- 1. DISPLAY AN IMAGE -->
-        <img src="photo.jpg" alt="A photograph" width="300"
-             height="200">
+       <!-- 1. DISPLAY AN IMAGE -->
+       <img src="photo.jpg" alt="A photograph" width="300"
+            height="200">
 
-        <!-- 2. DISPLAY A WEBSITE URL as a clickable link -->
-        <a href="https://www.example.com">Visit Example.com</a>
-
-    </body>
-    </html>
-    ```
-
-    The image tag
-    ```html
-       <img src="photo.jpg" alt="A photograph" width="300">
-    ```
-    ```
-       <img> is an EMPTY tag - there is NO closing </img>.
-
-       src     REQUIRED - the path or URL of the image
-            relative :  src="images/photo.jpg"
-            absolute :  src="https://example.com/photo.jpg"
-       alt     the alternative text. Shown if the image fails to
-            load, and READ ALOUD by a screen reader. Never omit it.
-       width , height   the size in pixels. Setting both stops the
-            page jumping about while the image loads.
-    ```
-
-    The hyperlink tag
-    ```html
+       <!-- 2. DISPLAY A WEBSITE URL as a clickable link -->
        <a href="https://www.example.com">Visit Example.com</a>
-    ```
-    ```
-       <a> is the ANCHOR tag , and href is the destination.
 
-       The TEXT BETWEEN THE TAGS is what the visitor clicks.
-       To show the URL itself as the visible text :
+   </body>
+   </html>
+  ```
 
-            <a href="https://www.example.com">https://www.example.com</a>
+   The image tag
+   ```html
+      <img src="photo.jpg" alt="A photograph" width="300">
+   ```
+   ```
+      <img> is an EMPTY tag - there is NO closing </img>.
 
-       target="_blank"  opens it in a NEW TAB. With it, always add
-            rel="noopener noreferrer" - otherwise the new page can
-            reach back and control the original page.
-    ```
+      src     REQUIRED - the path or URL of the image
+           relative :  src="images/photo.jpg"
+           absolute :  src="https://example.com/photo.jpg"
+      alt     the alternative text. Shown if the image fails to
+           load, and READ ALOUD by a screen reader. Never omit it.
+      width , height   the size in pixels. Setting both stops the
+           page jumping about while the image loads.
+   ```
 
-    An image used as a link — both together
-    ```html
-       <a href="https://www.example.com" target="_blank"
-          rel="noopener noreferrer">
-           <img src="logo.png" alt="Visit Example.com" width="150">
-       </a>
-    ```
-    - Here the `<img>` sits `inside` the `<a>`, so clicking the picture follows the link. The `alt` text should then describe the `destination`, not the picture, because that is what a screen reader announces.
+   The hyperlink tag
+   ```html
+      <a href="https://www.example.com">Visit Example.com</a>
+   ```
+   ```
+      <a> is the ANCHOR tag , and href is the destination.
 
-    A fuller version, with a caption
-    ```html
-       <figure>
-           <img src="photo.jpg" alt="Head office building"
-                width="300">
-           <figcaption>
-               Our head office -
-               <a href="https://www.example.com/contact">see
-               directions</a>
-           </figcaption>
-       </figure>
-    ```
-    - Note the difference between the two tags: `<img>` is an `empty` element with no closing tag, while `<a>` is a `container` element whose content is the clickable text or image. Both are `inline` elements, so they sit within a line of text rather than starting a new one.
+      The TEXT BETWEEN THE TAGS is what the visitor clicks.
+      To show the URL itself as the visible text :
+
+           <a href="https://www.example.com">https://www.example.com</a>
+
+      target="_blank"  opens it in a NEW TAB. With it, always add
+           rel="noopener noreferrer" - otherwise the new page can
+           reach back and control the original page.
+   ```
+
+   An image used as a link — both together
+   ```html
+      <a href="https://www.example.com" target="_blank"
+         rel="noopener noreferrer">
+          <img src="logo.png" alt="Visit Example.com" width="150">
+      </a>
+   ```
+   - Here the `<img>` sits `inside` the `<a>`, so clicking the picture follows the link. The `alt` text should then describe the `destination`, not the picture, because that is what a screen reader announces.
+
+   A fuller version, with a caption
+   ```html
+      <figure>
+          <img src="photo.jpg" alt="Head office building"
+               width="300">
+          <figcaption>
+              Our head office -
+              <a href="https://www.example.com/contact">see
+              directions</a>
+          </figcaption>
+      </figure>
+   ```
+   - Note the difference between the two tags: `<img>` is an `empty` element with no closing tag, while `<a>` is a `container` element whose content is the clickable text or image. Both are `inline` elements, so they sit within a line of text rather than starting a new one.
 
 18. **Write down the description of `<header>`, `<footer>`, `<section>` and `<article>` tag of new HTML5.** *[Combined 5 Banks Assistant Maintenance Engineer 2019 compact it 1057 (ET: AUST)]*
 
 Answer: These are four of the `semantic` elements introduced in HTML5. They replace anonymous `<div>` containers with tags that state `what the content is`.
 
-    `<header>`
-    - Introductory content for the page or for a section — typically a logo, a site title, a heading, and often the navigation.
-    ```html
-       <header>
-           <img src="logo.png" alt="Company logo">
-           <h1>My Company</h1>
-           <nav>
-               <a href="index.html">Home</a>
-               <a href="about.html">About</a>
-           </nav>
-       </header>
-    ```
-    ```
-       A page may contain MORE THAN ONE <header> - one for the page
-       and one inside each <article> or <section>.
-       It must NOT be placed inside a <footer> or another <header>.
-    ```
+   `<header>`
+   - Introductory content for the page or for a section — typically a logo, a site title, a heading, and often the navigation.
+   ```html
+      <header>
+          <img src="logo.png" alt="Company logo">
+          <h1>My Company</h1>
+          <nav>
+              <a href="index.html">Home</a>
+              <a href="about.html">About</a>
+          </nav>
+      </header>
+   ```
+   ```
+      A page may contain MORE THAN ONE <header> - one for the page
+      and one inside each <article> or <section>.
+      It must NOT be placed inside a <footer> or another <header>.
+   ```
 
-    `<footer>`
-    - Closing content for the page or a section — copyright, contact details, author information, related links, a privacy policy.
-    ```html
-       <footer>
-           <p>&copy; 2026 My Company. All rights reserved.</p>
-           <p>Contact : info@example.com</p>
-           <nav><a href="privacy.html">Privacy policy</a></nav>
-       </footer>
-    ```
-    ```
-       As with <header>, a page may have SEVERAL <footer> elements -
-       the page footer plus one inside each article, giving the
-       author and date of that article.
-    ```
+   `<footer>`
+   - Closing content for the page or a section — copyright, contact details, author information, related links, a privacy policy.
+   ```html
+      <footer>
+          <p>&copy; 2026 My Company. All rights reserved.</p>
+          <p>Contact : info@example.com</p>
+          <nav><a href="privacy.html">Privacy policy</a></nav>
+      </footer>
+   ```
+   ```
+      As with <header>, a page may have SEVERAL <footer> elements -
+      the page footer plus one inside each article, giving the
+      author and date of that article.
+   ```
 
-    `<section>`
-    - A `thematic grouping` of content — a distinct part of a document that would normally carry a heading. It is used to divide a page into logical chapters.
-    ```html
-       <section>
-           <h2>Our Services</h2>
-           <p>We provide web development and hosting.</p>
-       </section>
+   `<section>`
+   - A `thematic grouping` of content — a distinct part of a document that would normally carry a heading. It is used to divide a page into logical chapters.
+   ```html
+      <section>
+          <h2>Our Services</h2>
+          <p>We provide web development and hosting.</p>
+      </section>
 
-       <section>
-           <h2>Our Clients</h2>
-           <p>We work with banks and government agencies.</p>
-       </section>
-    ```
-    ```
-       RULE OF THUMB : a <section> should have a HEADING. If it does
-       not, it is probably a plain <div>.
-       <section> is NOT a styling container - use <div> for that.
-    ```
+      <section>
+          <h2>Our Clients</h2>
+          <p>We work with banks and government agencies.</p>
+      </section>
+   ```
+   ```
+      RULE OF THUMB : a <section> should have a HEADING. If it does
+      not, it is probably a plain <div>.
+      <section> is NOT a styling container - use <div> for that.
+   ```
 
-    `<article>`
-    - Content that is `self-contained` and would make sense on its own if taken out of the page and republished elsewhere.
-    ```html
-       <article>
-           <header>
-               <h2>Understanding HTML5</h2>
-               <p>By Rahim, 12 March 2026</p>
-           </header>
-           <p>HTML5 introduced semantic elements ...</p>
-           <footer><p>Filed under : Web Development</p></footer>
-       </article>
-    ```
-    ```
-       Examples of an <article> : a blog post , a news story , a
-       forum post , a product card , a user comment.
+   `<article>`
+   - Content that is `self-contained` and would make sense on its own if taken out of the page and republished elsewhere.
+   ```html
+      <article>
+          <header>
+              <h2>Understanding HTML5</h2>
+              <p>By Rahim, 12 March 2026</p>
+          </header>
+          <p>HTML5 introduced semantic elements ...</p>
+          <footer><p>Filed under : Web Development</p></footer>
+      </article>
+   ```
+   ```
+      Examples of an <article> : a blog post , a news story , a
+      forum post , a product card , a user comment.
 
-       THE TEST : could this content be taken out and published in
-       an RSS feed on its own and still make sense ? If yes, it is an
-       <article> ; if no, it is a <section>.
-    ```
+      THE TEST : could this content be taken out and published in
+      an RSS feed on its own and still make sense ? If yes, it is an
+      <article> ; if no, it is a <section>.
+   ```
 
-    `<section>` against `<article>` — the distinction examiners test
-    ```
-       <ARTICLE>  is SELF-CONTAINED and independently distributable.
-       <SECTION>  is a THEMATIC PART of a larger whole and depends on
-                  its surroundings.
+   `<section>` against `<article>` — the distinction examiners test
+   ```
+      <ARTICLE>  is SELF-CONTAINED and independently distributable.
+      <SECTION>  is a THEMATIC PART of a larger whole and depends on
+                 its surroundings.
 
-       They can be nested EITHER WAY :
+      They can be nested EITHER WAY :
 
-            an ARTICLE divided into SECTIONS
-                 <article>
-                     <section><h3>Introduction</h3>...</section>
-                     <section><h3>Method</h3>...</section>
-                 </article>
+           an ARTICLE divided into SECTIONS
+                <article>
+                    <section><h3>Introduction</h3>...</section>
+                    <section><h3>Method</h3>...</section>
+                </article>
 
-            a SECTION containing several ARTICLES
-                 <section>
-                     <h2>Latest News</h2>
-                     <article>...</article>
-                     <article>...</article>
-                 </section>
-    ```
+           a SECTION containing several ARTICLES
+                <section>
+                    <h2>Latest News</h2>
+                    <article>...</article>
+                    <article>...</article>
+                </section>
+   ```
 
-    How they fit together
-    ```html
-    <body>
-        <header>  ... site logo and title ...  </header>
-        <nav>     ... the menu ...             </nav>
-        <main>
-            <section>
-                <h2>Blog</h2>
-                <article> ... first post ...  </article>
-                <article> ... second post ... </article>
-            </section>
-            <aside>   ... sidebar ...          </aside>
-        </main>
-        <footer>  ... copyright ...            </footer>
-    </body>
-    ```
-    ```
-       THE OTHER HTML5 SEMANTIC ELEMENTS
-            <nav>      navigation links
-            <main>     the main content ; ONE per page
-            <aside>    tangentially related content - a sidebar
-            <figure> , <figcaption>   an image with a caption
-            <time>     a machine-readable date
-            <mark>     highlighted text
-            <details> , <summary>     a collapsible block
-    ```
-    - Why semantic tags matter rather than plain `<div>`s: a `screen reader` can jump straight to `<main>` or list the page's sections, which a page of anonymous divs cannot offer; `search engines` use the structure to understand what the page is about; and the markup is far easier for a person to read and maintain. Visually, `<header>` and `<div>` render identically — the whole benefit is in the `meaning`.
+   How they fit together
+   ```html
+   <body>
+       <header>  ... site logo and title ...  </header>
+       <nav>     ... the menu ...             </nav>
+       <main>
+           <section>
+               <h2>Blog</h2>
+               <article> ... first post ...  </article>
+               <article> ... second post ... </article>
+           </section>
+           <aside>   ... sidebar ...          </aside>
+       </main>
+       <footer>  ... copyright ...            </footer>
+   </body>
+   ```
+   ```
+      THE OTHER HTML5 SEMANTIC ELEMENTS
+           <nav>      navigation links
+           <main>     the main content ; ONE per page
+           <aside>    tangentially related content - a sidebar
+           <figure> , <figcaption>   an image with a caption
+           <time>     a machine-readable date
+           <mark>     highlighted text
+           <details> , <summary>     a collapsible block
+   ```
+   - Why semantic tags matter rather than plain `<div>`s: a `screen reader` can jump straight to `<main>` or list the page's sections, which a page of anonymous divs cannot offer; `search engines` use the structure to understand what the page is about; and the markup is far easier for a person to read and maintain. Visually, `<header>` and `<div>` render identically — the whole benefit is in the `meaning`.
 
 19. **(ক) Web portal ও Web hosting কী? Web hosting এর প্রয়োজনীয়তা ব্যাখ্যা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1089-1090 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What a web portal is
-    - A `web portal` is a website that acts as a `single gateway` to many different services, applications and sources of information, usually personalised for the logged-in user.
-    ```
-       A WEBSITE presents information ; a PORTAL gives ACCESS to
-       SERVICES, usually after a LOGIN, and shows each user their own
-       data.
+  - A `web portal` is a website that acts as a `single gateway` to many different services, applications and sources of information, usually personalised for the logged-in user.
+  ```
+     A WEBSITE presents information ; a PORTAL gives ACCESS to
+     SERVICES, usually after a LOGIN, and shows each user their own
+     data.
 
-       +----------------------------------------------------+
-       |                    WEB PORTAL                      |
-       |   single login  ->  personalised dashboard         |
-       +----------------------------------------------------+
-          |          |           |          |           |
-       +------+  +-------+  +--------+  +-------+  +--------+
-       | Mail |  | News  |  | Search |  | Forms |  | Reports|
-       +------+  +-------+  +--------+  +-------+  +--------+
+      +----------------------------------------------------+
+      |                    WEB PORTAL                      |
+      |   single login  ->  personalised dashboard         |
+      +----------------------------------------------------+
+         |          |           |          |           |
+      +------+  +-------+  +--------+  +-------+  +--------+
+      | Mail |  | News  |  | Search |  | Forms |  | Reports|
+      +------+  +-------+  +--------+  +-------+  +--------+
 
-       EXAMPLES
-         GOVERNMENT : bangladesh.gov.bd , the National Portal ,
-              a university student portal, a tax e-filing portal
-         BANKING    : an internet banking portal - accounts, cards,
-              transfers, statements in one place
-         CORPORATE  : an employee self-service portal - payslip,
-              leave, attendance
-    ```
-    ```
-       FEATURES OF A PORTAL
-         single sign-on for many services
-         a PERSONALISED dashboard - each user sees their own data
-         ROLE-BASED access - a student, a teacher and an
-              administrator see different things
-         integration with several back-end systems
-         search across all the content
-         notifications and messaging
-    ```
+      EXAMPLES
+        GOVERNMENT : bangladesh.gov.bd , the National Portal ,
+             a university student portal, a tax e-filing portal
+        BANKING    : an internet banking portal - accounts, cards,
+             transfers, statements in one place
+        CORPORATE  : an employee self-service portal - payslip,
+             leave, attendance
+  ```
+   ```
+      FEATURES OF A PORTAL
+        single sign-on for many services
+        a PERSONALISED dashboard - each user sees their own data
+        ROLE-BASED access - a student, a teacher and an
+             administrator see different things
+        integration with several back-end systems
+        search across all the content
+        notifications and messaging
+   ```
 
-    What web hosting is
-    - `Web hosting` is the service of `storing a website's files on a server that is permanently connected to the internet`, so that anyone can reach them at any time.
-    ```
-       Website files  --uploaded-->  HOSTING SERVER  --served-->
-                                     (always on)          visitors
+   What web hosting is
+   - `Web hosting` is the service of `storing a website's files on a server that is permanently connected to the internet`, so that anyone can reach them at any time.
+   ```
+      Website files  --uploaded-->  HOSTING SERVER  --served-->
+                                    (always on)          visitors
 
-       The hosting provider supplies : disk space , bandwidth , a web
-       server (Apache or Nginx) , a database , email accounts , an
-       SSL certificate , and backups.
-    ```
+      The hosting provider supplies : disk space , bandwidth , a web
+      server (Apache or Nginx) , a database , email accounts , an
+      SSL certificate , and backups.
+   ```
 
-    Why web hosting is necessary
-    ```
-       1. THE SITE MUST BE AVAILABLE 24 HOURS A DAY
-            A personal computer would have to stay switched on, on a
-            fixed IP, with an uninterrupted connection, forever. A
-            hosting provider has redundant power, generators and
-            multiple internet links - which in Bangladesh matters
-            very directly.
+   Why web hosting is necessary
+   ```
+      1. THE SITE MUST BE AVAILABLE 24 HOURS A DAY
+           A personal computer would have to stay switched on, on a
+           fixed IP, with an uninterrupted connection, forever. A
+           hosting provider has redundant power, generators and
+           multiple internet links - which in Bangladesh matters
+           very directly.
 
-       2. A PUBLIC, STATIC ADDRESS IS NEEDED
-            A home connection gets a CHANGING private IP address, so
-            the site could not be found. Hosting gives a fixed public
-            IP that the DOMAIN NAME can point to.
+      2. A PUBLIC, STATIC ADDRESS IS NEEDED
+           A home connection gets a CHANGING private IP address, so
+           the site could not be found. Hosting gives a fixed public
+           IP that the DOMAIN NAME can point to.
 
-       3. BANDWIDTH AND SPEED
-            A data centre has far more upload bandwidth than any
-            home or office line, so many visitors can be served at
-            once.
+      3. BANDWIDTH AND SPEED
+           A data centre has far more upload bandwidth than any
+           home or office line, so many visitors can be served at
+           once.
 
-       4. THE SERVER SOFTWARE IS PROVIDED AND MAINTAINED
-            Apache or Nginx, PHP, MySQL, mail - installed, patched
-            and configured by the provider.
+      4. THE SERVER SOFTWARE IS PROVIDED AND MAINTAINED
+           Apache or Nginx, PHP, MySQL, mail - installed, patched
+           and configured by the provider.
 
-       5. SECURITY
-            Firewall, DDoS protection, SSL certificates, malware
-            scanning, and prompt patching - beyond what most
-            organisations can do themselves.
+      5. SECURITY
+           Firewall, DDoS protection, SSL certificates, malware
+           scanning, and prompt patching - beyond what most
+           organisations can do themselves.
 
-       6. BACKUP AND RECOVERY
-            Automated daily backups, and the ability to restore after
-            a failure or an attack.
+      6. BACKUP AND RECOVERY
+           Automated daily backups, and the ability to restore after
+           a failure or an attack.
 
-       7. SCALABILITY
-            More disk, more bandwidth or a bigger plan can be added
-            as traffic grows, without buying hardware.
+      7. SCALABILITY
+           More disk, more bandwidth or a bigger plan can be added
+           as traffic grows, without buying hardware.
 
-       8. COST
-            Buying, housing, powering, cooling and administering a
-            server is far more expensive than renting space, for all
-            but the largest organisations.
+      8. COST
+           Buying, housing, powering, cooling and administering a
+           server is far more expensive than renting space, for all
+           but the largest organisations.
 
-       9. TECHNICAL SUPPORT
-            Someone is responsible when it stops working - which is
-            the real value of a support contract.
-    ```
+      9. TECHNICAL SUPPORT
+           Someone is responsible when it stops working - which is
+           the real value of a support contract.
+   ```
 
-    Types of hosting
-    ```
-       SHARED         many sites on one server. Cheapest ; limited
-            resources ; a busy neighbour slows you down.
-       VPS            a virtual private server - a guaranteed slice
-            of a machine, with root access.
-       DEDICATED      a whole physical server. Expensive, maximum
-            control.
-       CLOUD          resources scale on demand and are billed by
-            use - AWS , Azure , Google Cloud.
-       MANAGED        the provider handles updates, security and
-            backups - e.g. managed WordPress hosting.
-       COLOCATION     you own the server ; the provider supplies the
-            rack, power and connectivity.
-    ```
-    - The two things that must go together: `hosting` provides the space, and a `domain name` provides the address. Hosting without a domain is reachable only by IP address; a domain without hosting points at nothing. Both are rented, and both must be `renewed` — a site that vanishes is very often a domain nobody renewed.
+   Types of hosting
+   ```
+      SHARED         many sites on one server. Cheapest ; limited
+           resources ; a busy neighbour slows you down.
+      VPS            a virtual private server - a guaranteed slice
+           of a machine, with root access.
+      DEDICATED      a whole physical server. Expensive, maximum
+           control.
+      CLOUD          resources scale on demand and are billed by
+           use - AWS , Azure , Google Cloud.
+      MANAGED        the provider handles updates, security and
+           backups - e.g. managed WordPress hosting.
+      COLOCATION     you own the server ; the provider supplies the
+           rack, power and connectivity.
+   ```
+   - The two things that must go together: `hosting` provides the space, and a `domain name` provides the address. Hosting without a domain is reachable only by IP address; a domain without hosting points at nothing. Both are rented, and both must be `renewed` — a site that vanishes is very often a domain nobody renewed.
 
 20. **(ক) Web site কি? Linear/Sequential structure and Tree/Hierarchical structure সচিত্র বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1091 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What a website is
-    - A `website` is a collection of `related web pages`, stored on a web server under one `domain name`, and reachable over the internet. The entry page is called the `home page`.
-    ```
-       A website is made of three things :
-            DOMAIN NAME   the address - www.example.com
-            WEB HOSTING   the server space where the files live
-            THE FILES     HTML , CSS , JavaScript , images , and for
-                          a dynamic site the server-side code and a
-                          DATABASE
-    ```
-    - Kinds of website: `static` (fixed content, HTML and CSS only) and `dynamic` (generated per request from a database). By purpose they may be informational, e-commerce, portal, blog, educational or government.
+  - A `website` is a collection of `related web pages`, stored on a web server under one `domain name`, and reachable over the internet. The entry page is called the `home page`.
+  ```
+     A website is made of three things :
+          DOMAIN NAME   the address - www.example.com
+          WEB HOSTING   the server space where the files live
+          THE FILES     HTML , CSS , JavaScript , images , and for
+                        a dynamic site the server-side code and a
+                        DATABASE
+  ```
+  - Kinds of website: `static` (fixed content, HTML and CSS only) and `dynamic` (generated per request from a database). By purpose they may be informational, e-commerce, portal, blog, educational or government.
 
-    Linear / sequential structure
-    ```
-       The pages are arranged in ONE FIXED ORDER. Each page links
-       only to the NEXT and the PREVIOUS one, so the visitor is led
-       through the content step by step.
+   Linear / sequential structure
+   ```
+      The pages are arranged in ONE FIXED ORDER. Each page links
+      only to the NEXT and the PREVIOUS one, so the visitor is led
+      through the content step by step.
 
-       +--------+     +--------+     +--------+     +--------+
-       | Page 1 |---->| Page 2 |---->| Page 3 |---->| Page 4 |
-       |  Intro |<----| Step 1 |<----| Step 2 |<----| Finish |
-       +--------+     +--------+     +--------+     +--------+
-    ```
-    ```
-    LINEAR / SEQUENTIAL STRUCTURE
-    - pages are visited one after another, in a fixed order
+      +--------+     +--------+     +--------+     +--------+
+      | Page 1 |---->| Page 2 |---->| Page 3 |---->| Page 4 |
+      |  Intro |<----| Step 1 |<----| Step 2 |<----| Finish |
+      +--------+     +--------+     +--------+     +--------+
+   ```
+   ```
+   LINEAR / SEQUENTIAL STRUCTURE
+   - pages are visited one after another, in a fixed order
 
-    +-------------+    +-------------+    +-------------+    +-------------+
-    |  Page 1     |--->|  Page 2     |--->|  Page 3     |--->|  Page 4     |
-    |  Intro      |<---|  Step 1     |<---|  Step 2     |<---|  Finish     |
-    +-------------+    +-------------+    +-------------+    +-------------+
-         Next / Back at each step; no jumping ahead
+   +-------------+    +-------------+    +-------------+    +-------------+
+   |  Page 1     |--->|  Page 2     |--->|  Page 3     |--->|  Page 4     |
+   |  Intro      |<---|  Step 1     |<---|  Step 2     |<---|  Finish     |
+   +-------------+    +-------------+    +-------------+    +-------------+
+        Next / Back at each step; no jumping ahead
 
-    Used for : a tutorial, a registration wizard, a checkout flow,
-               an online exam - anywhere ORDER matters.
-    ```
-    ```
-       USED FOR
-         a TUTORIAL or lesson that must be read in order
-         a multi-step FORM or registration WIZARD
-         an online test taken question by question
-         a slide presentation or e-book
+   Used for : a tutorial, a registration wizard, a checkout flow,
+              an online exam - anywhere ORDER matters.
+   ```
+   ```
+      USED FOR
+        a TUTORIAL or lesson that must be read in order
+        a multi-step FORM or registration WIZARD
+        an online test taken question by question
+        a slide presentation or e-book
 
-       ADVANTAGES     simple ; the visitor cannot get lost ; the
-            order of the content is guaranteed.
-       DISADVANTAGES  RIGID - to reach page 4 the visitor must pass
-            through 2 and 3. Useless for a site whose pages are
-            independent.
-    ```
+      ADVANTAGES     simple ; the visitor cannot get lost ; the
+           order of the content is guaranteed.
+      DISADVANTAGES  RIGID - to reach page 4 the visitor must pass
+           through 2 and 3. Useless for a site whose pages are
+           independent.
+   ```
 
-    Tree / hierarchical structure
-    ```
-       The pages are arranged in LEVELS, branching out from the home
-       page. This is the usual structure for a website.
+   Tree / hierarchical structure
+   ```
+      The pages are arranged in LEVELS, branching out from the home
+      page. This is the usual structure for a website.
 
-                            +-----------+
-                            | HOME PAGE |
-                            +-----------+
-                           /      |      \
-                  +--------+  +--------+  +---------+
-                  |Products|  | About  |  | Contact |
-                  +--------+  +--------+  +---------+
-                   /      \        |
-           +---------+ +---------+ +---------+
-           | Laptops | | Printers| | History |
-           +---------+ +---------+ +---------+
-              /    \
-       +--------+ +--------+
-       | HP     | | Dell   |
-       +--------+ +--------+
-    ```
-    ```
-    TREE / HIERARCHICAL STRUCTURE
-    - one home page branching into sections and sub-sections
-
-                            +-----------+
-                            | HOME PAGE |
-                            +-----------+
-                           /      |      \
-                          /       |       \
-                 +----------+ +-------+ +---------+
-                 | Products | | About | | Contact |
-                 +----------+ +-------+ +---------+
-                   /      \        |
-                  /        \       |
-          +---------+ +----------+ +---------+
-          | Laptops | | Printers | | History |
-          +---------+ +----------+ +---------+
+                           +-----------+
+                           | HOME PAGE |
+                           +-----------+
+                          /      |      \
+                 +--------+  +--------+  +---------+
+                 |Products|  | About  |  | Contact |
+                 +--------+  +--------+  +---------+
+                  /      \        |
+          +---------+ +---------+ +---------+
+          | Laptops | | Printers| | History |
+          +---------+ +---------+ +---------+
              /    \
-            /      \
-      +------+  +------+
-      |  HP  |  | Dell |
-      +------+  +------+
+      +--------+ +--------+
+      | HP     | | Dell   |
+      +--------+ +--------+
+   ```
+   ```
+   TREE / HIERARCHICAL STRUCTURE
+   - one home page branching into sections and sub-sections
 
-    Used for : almost every real website - the structure most visitors
-               already expect, and the easiest to navigate.
-    ```
-    ```
-       USED FOR
-         almost every ordinary website - company, government,
-         educational, e-commerce
+                           +-----------+
+                           | HOME PAGE |
+                           +-----------+
+                          /      |      \
+                         /       |       \
+                +----------+ +-------+ +---------+
+                | Products | | About | | Contact |
+                +----------+ +-------+ +---------+
+                  /      \        |
+                 /        \       |
+         +---------+ +----------+ +---------+
+         | Laptops | | Printers | | History |
+         +---------+ +----------+ +---------+
+            /    \
+           /      \
+     +------+  +------+
+     |  HP  |  | Dell |
+     +------+  +------+
 
-       ADVANTAGES     ORGANISED and easy to navigate ; the visitor
-            always knows where they are ; it SCALES to thousands of
-            pages ; a menu can be built directly from the tree.
-       DISADVANTAGES  a DEEP tree means many clicks to reach a page.
-            The usual rule is a MAXIMUM OF THREE LEVELS, and the
-            "three-click rule" - any page reachable within three
-            clicks of the home page.
-    ```
+   Used for : almost every real website - the structure most visitors
+              already expect, and the easiest to navigate.
+   ```
+   ```
+      USED FOR
+        almost every ordinary website - company, government,
+        educational, e-commerce
 
-    Comparison
-    ```
-       +----------------+---------------------+---------------------+
-       | Point          | LINEAR              | TREE                |
-       +----------------+---------------------+---------------------+
-       | Order          | FIXED               | free                |
-       | Navigation     | next / previous     | menu , breadcrumb   |
-       | Visitor choice | none                | full                |
-       | Scales to many | NO                  | YES                 |
-       |   pages        |                     |                     |
-       | Best for       | tutorial , wizard   | ordinary website    |
-       +----------------+---------------------+---------------------+
-    ```
-    - The two other structures worth naming in one line: the `webbed` or `network` structure, where every page links to many others, as Wikipedia does — flexible, but the visitor can easily get lost; and the `hybrid`, which most real sites actually use — a tree for the overall site with a linear sequence inside a checkout or registration flow.
+      ADVANTAGES     ORGANISED and easy to navigate ; the visitor
+           always knows where they are ; it SCALES to thousands of
+           pages ; a menu can be built directly from the tree.
+      DISADVANTAGES  a DEEP tree means many clicks to reach a page.
+           The usual rule is a MAXIMUM OF THREE LEVELS, and the
+           "three-click rule" - any page reachable within three
+           clicks of the home page.
+   ```
+
+   Comparison
+   ```
+      +----------------+---------------------+---------------------+
+      | Point          | LINEAR              | TREE                |
+      +----------------+---------------------+---------------------+
+      | Order          | FIXED               | free                |
+      | Navigation     | next / previous     | menu , breadcrumb   |
+      | Visitor choice | none                | full                |
+      | Scales to many | NO                  | YES                 |
+      |   pages        |                     |                     |
+      | Best for       | tutorial , wizard   | ordinary website    |
+      +----------------+---------------------+---------------------+
+   ```
+   - The two other structures worth naming in one line: the `webbed` or `network` structure, where every page links to many others, as Wikipedia does — flexible, but the visitor can easily get lost; and the `hybrid`, which most real sites actually use — a tree for the overall site with a linear sequence inside a checkout or registration flow.
 
 21. **(খ) নিচের টেবিলটি তৈরি করার জন্য HTML কোড লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1091 (ET: N/A)]*
 
@@ -1834,968 +1834,968 @@ Answer: (Answered in English, as required for IT topics.) What a website is
 |  |  |  |  | HP |
 |  |  |  |  | ASUS |
 
-    Answer: (Answered in English, as required for IT topics.) The table has `5 columns`. `Product Name` spans three of them in the header, and in the body the customer name and the three product cells span all three data rows, while the manufacturer column has a separate value in each row. So both `colspan` and `rowspan` are needed.
+   Answer: (Answered in English, as required for IT topics.) The table has `5 columns`. `Product Name` spans three of them in the header, and in the body the customer name and the three product cells span all three data rows, while the manufacturer column has a separate value in each row. So both `colspan` and `rowspan` are needed.
 
-    The HTML code
-    ```html
-    <table border="1" cellpadding="5" cellspacing="0">
-        <tr>
-            <th rowspan="2">Customer Name</th>
-            <th colspan="3">Product Name</th>
-            <th rowspan="2">Product Manufacturer</th>
-        </tr>
-        <tr>
-            <th>1</th>
-            <th>2</th>
-            <th>3</th>
-        </tr>
-        <tr>
-            <td rowspan="3">Mr. Jhon</td>
-            <td rowspan="3">Computer</td>
-            <td rowspan="3">Printer</td>
-            <td rowspan="3">Modem</td>
-            <td>HP</td>
-        </tr>
-        <tr>
-            <td>HP</td>
-        </tr>
-        <tr>
-            <td>ASUS</td>
-        </tr>
-    </table>
-    ```
+   The HTML code
+   ```html
+   <table border="1" cellpadding="5" cellspacing="0">
+       <tr>
+           <th rowspan="2">Customer Name</th>
+           <th colspan="3">Product Name</th>
+           <th rowspan="2">Product Manufacturer</th>
+       </tr>
+       <tr>
+           <th>1</th>
+           <th>2</th>
+           <th>3</th>
+       </tr>
+       <tr>
+           <td rowspan="3">Mr. Jhon</td>
+           <td rowspan="3">Computer</td>
+           <td rowspan="3">Printer</td>
+           <td rowspan="3">Modem</td>
+           <td>HP</td>
+       </tr>
+       <tr>
+           <td>HP</td>
+       </tr>
+       <tr>
+           <td>ASUS</td>
+       </tr>
+   </table>
+   ```
 
-    The output
-    ```
-       +---------------+----------------------------+--------------+
-       | Customer Name |        Product Name        | Product      |
-       |               +----------+--------+--------+ Manufacturer |
-       |               |    1     |   2    |   3    |              |
-       +---------------+----------+--------+--------+--------------+
-       |               |          |        |        |     HP       |
-       |               |          |        |        +--------------+
-       |   Mr. Jhon    | Computer | Printer| Modem  |     HP       |
-       |               |          |        |        +--------------+
-       |               |          |        |        |    ASUS      |
-       +---------------+----------+--------+--------+--------------+
-    ```
-    - The simpler version, if the sub-header row of `1 2 3` is not wanted:
-    ```html
-    <table border="1" cellpadding="5" cellspacing="0">
-        <tr>
-            <th>Customer Name</th>
-            <th colspan="3">Product Name</th>
-            <th>Product Manufacturer</th>
-        </tr>
-        <tr>
-            <td rowspan="3">Mr. Jhon</td>
-            <td rowspan="3">Computer</td>
-            <td rowspan="3">Printer</td>
-            <td rowspan="3">Modem</td>
-            <td>HP</td>
-        </tr>
-        <tr><td>HP</td></tr>
-        <tr><td>ASUS</td></tr>
-    </table>
-    ```
+   The output
+   ```
+      +---------------+----------------------------+--------------+
+      | Customer Name |        Product Name        | Product      |
+      |               +----------+--------+--------+ Manufacturer |
+      |               |    1     |   2    |   3    |              |
+      +---------------+----------+--------+--------+--------------+
+      |               |          |        |        |     HP       |
+      |               |          |        |        +--------------+
+      |   Mr. Jhon    | Computer | Printer| Modem  |     HP       |
+      |               |          |        |        +--------------+
+      |               |          |        |        |    ASUS      |
+      +---------------+----------+--------+--------+--------------+
+   ```
+   - The simpler version, if the sub-header row of `1 2 3` is not wanted:
+   ```html
+   <table border="1" cellpadding="5" cellspacing="0">
+       <tr>
+           <th>Customer Name</th>
+           <th colspan="3">Product Name</th>
+           <th>Product Manufacturer</th>
+       </tr>
+       <tr>
+           <td rowspan="3">Mr. Jhon</td>
+           <td rowspan="3">Computer</td>
+           <td rowspan="3">Printer</td>
+           <td rowspan="3">Modem</td>
+           <td>HP</td>
+       </tr>
+       <tr><td>HP</td></tr>
+       <tr><td>ASUS</td></tr>
+   </table>
+   ```
 
-    The more natural layout for the same data
-    ```html
-    <!-- each product paired with its own manufacturer -->
-    <table border="1" cellpadding="5" cellspacing="0">
-        <tr>
-            <th>Customer Name</th>
-            <th>Product Name</th>
-            <th>Product Manufacturer</th>
-        </tr>
-        <tr>
-            <td rowspan="3">Mr. Jhon</td>
-            <td>Computer</td><td>HP</td>
-        </tr>
-        <tr><td>Printer</td><td>HP</td></tr>
-        <tr><td>Modem</td><td>ASUS</td></tr>
-    </table>
-    ```
-    ```
-       +---------------+--------------+----------------------+
-       | Customer Name | Product Name | Product Manufacturer |
-       +---------------+--------------+----------------------+
-       |               | Computer     |         HP           |
-       |               +--------------+----------------------+
-       |   Mr. Jhon    | Printer      |         HP           |
-       |               +--------------+----------------------+
-       |               | Modem        |        ASUS          |
-       +---------------+--------------+----------------------+
-    ```
+   The more natural layout for the same data
+   ```html
+   <!-- each product paired with its own manufacturer -->
+   <table border="1" cellpadding="5" cellspacing="0">
+       <tr>
+           <th>Customer Name</th>
+           <th>Product Name</th>
+           <th>Product Manufacturer</th>
+       </tr>
+       <tr>
+           <td rowspan="3">Mr. Jhon</td>
+           <td>Computer</td><td>HP</td>
+       </tr>
+       <tr><td>Printer</td><td>HP</td></tr>
+       <tr><td>Modem</td><td>ASUS</td></tr>
+   </table>
+   ```
+   ```
+      +---------------+--------------+----------------------+
+      | Customer Name | Product Name | Product Manufacturer |
+      +---------------+--------------+----------------------+
+      |               | Computer     |         HP           |
+      |               +--------------+----------------------+
+      |   Mr. Jhon    | Printer      |         HP           |
+      |               +--------------+----------------------+
+      |               | Modem        |        ASUS          |
+      +---------------+--------------+----------------------+
+   ```
 
-    The rule for checking any spanned table
-    ```
-       colspan   how many COLUMNS the cell spans - ACROSS
-       rowspan   how many ROWS the cell spans - DOWN
+   The rule for checking any spanned table
+   ```
+      colspan   how many COLUMNS the cell spans - ACROSS
+      rowspan   how many ROWS the cell spans - DOWN
 
-       A cell covered by a span from above must be OMITTED from that
-       row's HTML - it is NOT written as an empty <td>.
+      A cell covered by a span from above must be OMITTED from that
+      row's HTML - it is NOT written as an empty <td>.
 
-       COUNT THE COLUMNS IN EVERY ROW, including cells spanned in
-       from above :
+      COUNT THE COLUMNS IN EVERY ROW, including cells spanned in
+      from above :
 
-            row 1 :  1 + 3 + 1                        = 5
-            row 2 :  (2 spanned in) + 1 + 1 + 1       = 5
-            row 3 :  1 + 1 + 1 + 1 + 1                = 5
-            row 4 :  (4 spanned in) + 1               = 5
-            row 5 :  (4 spanned in) + 1               = 5
+           row 1 :  1 + 3 + 1                        = 5
+           row 2 :  (2 spanned in) + 1 + 1 + 1       = 5
+           row 3 :  1 + 1 + 1 + 1 + 1                = 5
+           row 4 :  (4 spanned in) + 1               = 5
+           row 5 :  (4 spanned in) + 1               = 5
 
-       If the totals differ, the table renders ragged. Writing an
-       extra empty <td> in a row that already has a cell spanned into
-       it is the single commonest mistake with rowspan.
-    ```
+      If the totals differ, the table renders ragged. Writing an
+      extra empty <td> in a row that already has a cell spanned into
+      it is the single commonest mistake with rowspan.
+   ```
 
 22. **(b) Explain `<div>`.............`</div>` tag of HTML with an example.** *[BPSC Assistant Programmer (ICT) 2019 compact it 1143-1144 (ET: N/A)]*
 
 Answer: What `<div>` is
-    - `<div>` is a `block-level container` with no meaning of its own. It groups other elements so they can be styled or positioned together, or manipulated as a unit by JavaScript. The name is short for `division`.
-    ```
-       It has NO visual effect by itself - it adds no border, no
-       colour, no spacing. It is a plain box.
+  - `<div>` is a `block-level container` with no meaning of its own. It groups other elements so they can be styled or positioned together, or manipulated as a unit by JavaScript. The name is short for `division`.
+  ```
+     It has NO visual effect by itself - it adds no border, no
+     colour, no spacing. It is a plain box.
 
-       Being BLOCK-LEVEL, it :
-            starts on a NEW LINE
-            takes the FULL WIDTH available
-            can contain both block and inline elements
-    ```
+      Being BLOCK-LEVEL, it :
+           starts on a NEW LINE
+           takes the FULL WIDTH available
+           can contain both block and inline elements
+  ```
 
-    Example
-    ```html
-    <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <title>div example</title>
-        <style>
-            .card {
-                border: 1px solid #ccc;
-                border-radius: 8px;
-                padding: 20px;
-                margin-bottom: 15px;
-                background-color: #f9f9f9;
-                width: 300px;
-            }
-            .card h3 { color: navy; margin-top: 0; }
-            #main    { max-width: 900px; margin: 0 auto; }
-        </style>
-    </head>
-    <body>
+   Example
+   ```html
+   <!DOCTYPE html>
+   <html lang="en">
+   <head>
+       <meta charset="UTF-8">
+       <title>div example</title>
+       <style>
+           .card {
+               border: 1px solid #ccc;
+               border-radius: 8px;
+               padding: 20px;
+               margin-bottom: 15px;
+               background-color: #f9f9f9;
+               width: 300px;
+           }
+           .card h3 { color: navy; margin-top: 0; }
+           #main    { max-width: 900px; margin: 0 auto; }
+       </style>
+   </head>
+   <body>
 
-        <div id="main">
+       <div id="main">
 
-            <div class="card">
-                <h3>Laptop</h3>
-                <p>Price : 60,000 Tk</p>
-                <p>Manufacturer : HP</p>
-            </div>
+           <div class="card">
+               <h3>Laptop</h3>
+               <p>Price : 60,000 Tk</p>
+               <p>Manufacturer : HP</p>
+           </div>
 
-            <div class="card">
-                <h3>Printer</h3>
-                <p>Price : 12,000 Tk</p>
-                <p>Manufacturer : Canon</p>
-            </div>
+           <div class="card">
+               <h3>Printer</h3>
+               <p>Price : 12,000 Tk</p>
+               <p>Manufacturer : Canon</p>
+           </div>
 
-        </div>
-
-    </body>
-    </html>
-    ```
-    ```
-       WHAT THIS SHOWS
-
-       1. GROUPING - each product's heading and paragraphs are
-          wrapped in ONE div, so they move and style together.
-       2. class="card"  applies the SAME style to MANY divs.
-       3. id="main"     identifies ONE div - an id must be UNIQUE on
-          the page.
-       4. Nesting - divs inside divs is normal and is how page
-          layout is built.
-    ```
-
-    Using `<div>` for layout
-    ```html
-       <div id="wrapper">
-           <div id="header">   ... logo ...     </div>
-           <div id="nav">      ... menu ...     </div>
-           <div id="content">  ... main text ... </div>
-           <div id="sidebar">  ... links ...    </div>
-           <div id="footer">   ... copyright ... </div>
        </div>
-    ```
-    ```
-       This was the standard way to build a page before HTML5. It
-       still works, but the SEMANTIC elements are now preferred :
 
-            <div id="header">  ->  <header>
-            <div id="nav">     ->  <nav>
-            <div id="content"> ->  <main>
-            <div id="sidebar"> ->  <aside>
-            <div id="footer">  ->  <footer>
+   </body>
+   </html>
+   ```
+   ```
+      WHAT THIS SHOWS
 
-       They render IDENTICALLY - the benefit is MEANING. A screen
-       reader can jump to <main> ; it cannot know what
-       <div id="content"> is for.
-    ```
+      1. GROUPING - each product's heading and paragraphs are
+         wrapped in ONE div, so they move and style together.
+      2. class="card"  applies the SAME style to MANY divs.
+      3. id="main"     identifies ONE div - an id must be UNIQUE on
+         the page.
+      4. Nesting - divs inside divs is normal and is how page
+         layout is built.
+   ```
 
-    `<div>` against `<span>`
+   Using `<div>` for layout
+   ```html
+      <div id="wrapper">
+          <div id="header">   ... logo ...     </div>
+          <div id="nav">      ... menu ...     </div>
+          <div id="content">  ... main text ... </div>
+          <div id="sidebar">  ... links ...    </div>
+          <div id="footer">   ... copyright ... </div>
+      </div>
+   ```
+   ```
+      This was the standard way to build a page before HTML5. It
+      still works, but the SEMANTIC elements are now preferred :
 
-    | Point | `<div>` | `<span>` |
-    |---|---|---|
-    | Display | `Block-level` | `Inline` |
-    | New line | `Yes` | `No` |
-    | Width | Full width available | Only what the content needs |
-    | May contain | Block and inline elements | `Inline` elements only |
-    | Used for | Grouping `sections` | Styling `part of a line` |
-    ```html
-       <div>This starts on a new line.</div>
-       <p>This word is <span style="color:red">red</span> only.</p>
-    ```
-    - When `<div>` is still the right choice: purely for `styling or layout`, where no semantic element fits — a flexbox wrapper, a grid cell, a modal container. When it is the wrong choice: where a semantic element exists. Using `<div>` for a page header, a navigation menu or a button is worse markup for no benefit.
-    - One accessibility warning: a `<div>` styled to look like a button is `not` a button. A real `<button>` is reachable by `Tab`, activates on `Enter` and `Space`, and is announced as a button. A styled `<div>` does none of those unless each is added by hand.
+           <div id="header">  ->  <header>
+           <div id="nav">     ->  <nav>
+           <div id="content"> ->  <main>
+           <div id="sidebar"> ->  <aside>
+           <div id="footer">  ->  <footer>
+
+      They render IDENTICALLY - the benefit is MEANING. A screen
+      reader can jump to <main> ; it cannot know what
+      <div id="content"> is for.
+   ```
+
+   `<div>` against `<span>`
+
+   | Point | `<div>` | `<span>` |
+   |---|---|---|
+   | Display | `Block-level` | `Inline` |
+   | New line | `Yes` | `No` |
+   | Width | Full width available | Only what the content needs |
+   | May contain | Block and inline elements | `Inline` elements only |
+   | Used for | Grouping `sections` | Styling `part of a line` |
+   ```html
+      <div>This starts on a new line.</div>
+      <p>This word is <span style="color:red">red</span> only.</p>
+   ```
+   - When `<div>` is still the right choice: purely for `styling or layout`, where no semantic element fits — a flexbox wrapper, a grid cell, a modal container. When it is the wrong choice: where a semantic element exists. Using `<div>` for a page header, a navigation menu or a button is worse markup for no benefit.
+   - One accessibility warning: a `<div>` styled to look like a button is `not` a button. A real `<button>` is reachable by `Tab`, activates on `Enter` and `Space`, and is announced as a button. A styled `<div>` does none of those unless each is added by hand.
 
 23. **Write HTML5 media tags name.** *[Probashi Kallyan Bank Programmer 2019 compact it 1158 (ET: AUST)]*
 
 Answer: The HTML5 media tags are:
-    ```
-       <audio>    plays sound - music, a recording
-       <video>    plays video
-       <source>   specifies ALTERNATIVE media files, so the browser
-                  can pick a format it supports
-       <track>    adds subtitles, captions or chapters to a video
-       <embed>    embeds external content or a plug-in
-       <object>   embeds an external resource - PDF, Flash, applet
-       <param>    passes parameters to an <object>
-    ```
-    - Of these, `<audio>` and `<video>` are the two genuinely new in HTML5, and they are the answer if only the main ones are asked for. Before HTML5, playing media needed a plug-in such as Flash; these tags made it native to the browser.
+  ```
+     <audio>    plays sound - music, a recording
+     <video>    plays video
+     <source>   specifies ALTERNATIVE media files, so the browser
+                can pick a format it supports
+     <track>    adds subtitles, captions or chapters to a video
+     <embed>    embeds external content or a plug-in
+     <object>   embeds an external resource - PDF, Flash, applet
+     <param>    passes parameters to an <object>
+  ```
+  - Of these, `<audio>` and `<video>` are the two genuinely new in HTML5, and they are the answer if only the main ones are asked for. Before HTML5, playing media needed a plug-in such as Flash; these tags made it native to the browser.
 
-    `<audio>`
-    ```html
-       <audio controls>
-           <source src="song.mp3" type="audio/mpeg">
-           <source src="song.ogg" type="audio/ogg">
-           Your browser does not support the audio element.
-       </audio>
-    ```
-    ```
-       ATTRIBUTES
-            controls   show the play, pause and volume controls -
-                 without it the player is INVISIBLE
-            autoplay   start automatically (most browsers now BLOCK
-                 this unless muted)
-            loop       repeat when it ends
-            muted      start silent
-            preload    none | metadata | auto
-            src        the file, if only one format is used
+   `<audio>`
+   ```html
+      <audio controls>
+          <source src="song.mp3" type="audio/mpeg">
+          <source src="song.ogg" type="audio/ogg">
+          Your browser does not support the audio element.
+      </audio>
+   ```
+   ```
+      ATTRIBUTES
+           controls   show the play, pause and volume controls -
+                without it the player is INVISIBLE
+           autoplay   start automatically (most browsers now BLOCK
+                this unless muted)
+           loop       repeat when it ends
+           muted      start silent
+           preload    none | metadata | auto
+           src        the file, if only one format is used
 
-       FORMATS : MP3 , OGG , WAV
-    ```
+      FORMATS : MP3 , OGG , WAV
+   ```
 
-    `<video>`
-    ```html
-       <video width="640" height="360" controls poster="thumb.jpg">
-           <source src="movie.mp4" type="video/mp4">
-           <source src="movie.webm" type="video/webm">
-           <track src="subtitles_en.vtt" kind="subtitles"
-                  srclang="en" label="English">
-           Your browser does not support the video tag.
-       </video>
-    ```
-    ```
-       ATTRIBUTES
-            controls , autoplay , loop , muted , preload
-            width , height   the display size
-            poster           the still image shown before playing
+   `<video>`
+   ```html
+      <video width="640" height="360" controls poster="thumb.jpg">
+          <source src="movie.mp4" type="video/mp4">
+          <source src="movie.webm" type="video/webm">
+          <track src="subtitles_en.vtt" kind="subtitles"
+                 srclang="en" label="English">
+          Your browser does not support the video tag.
+      </video>
+   ```
+   ```
+      ATTRIBUTES
+           controls , autoplay , loop , muted , preload
+           width , height   the display size
+           poster           the still image shown before playing
 
-       FORMATS : MP4 (H.264) , WebM , Ogg
-            MP4 is the most widely supported - if only one format is
-            provided, use MP4.
-    ```
+      FORMATS : MP4 (H.264) , WebM , Ogg
+           MP4 is the most widely supported - if only one format is
+           provided, use MP4.
+   ```
 
-    Why `<source>` is used rather than a single `src`
-    ```
-       No single format is supported by every browser. Listing
-       several <source> elements lets the browser take the FIRST one
-       it can play :
+   Why `<source>` is used rather than a single `src`
+   ```
+      No single format is supported by every browser. Listing
+      several <source> elements lets the browser take the FIRST one
+      it can play :
 
-            <video controls>
-                <source src="movie.mp4"  type="video/mp4">
-                <source src="movie.webm" type="video/webm">
-                Fallback text for a very old browser.
-            </video>
+           <video controls>
+               <source src="movie.mp4"  type="video/mp4">
+               <source src="movie.webm" type="video/webm">
+               Fallback text for a very old browser.
+           </video>
 
-       The TEXT between the tags is the FALLBACK, shown only by a
-       browser that supports neither the tag nor any source.
-    ```
+      The TEXT between the tags is the FALLBACK, shown only by a
+      browser that supports neither the tag nor any source.
+   ```
 
-    `<track>` — subtitles and captions
-    ```html
-       <track src="captions_bn.vtt" kind="captions" srclang="bn"
-              label="Bangla" default>
-    ```
-    ```
-       kind can be : subtitles , captions , descriptions , chapters ,
-       metadata.
-       The file is in WebVTT format. Captions are what make video
-       content ACCESSIBLE to deaf users, and they also let search
-       engines index what is said.
-    ```
-    - Two practical points. `autoplay` with sound is blocked by every modern browser, so an autoplaying video must also be `muted`. And the media tags come with a full `JavaScript API` — `play()`, `pause()`, `currentTime`, `volume`, and events such as `ended` and `timeupdate` — which is what allows a custom player to be built without any plug-in.
+   `<track>` — subtitles and captions
+   ```html
+      <track src="captions_bn.vtt" kind="captions" srclang="bn"
+             label="Bangla" default>
+   ```
+   ```
+      kind can be : subtitles , captions , descriptions , chapters ,
+      metadata.
+      The file is in WebVTT format. Captions are what make video
+      content ACCESSIBLE to deaf users, and they also let search
+      engines index what is said.
+   ```
+   - Two practical points. `autoplay` with sound is blocked by every modern browser, so an autoplaying video must also be `muted`. And the media tags come with a full `JavaScript API` — `play()`, `pause()`, `currentTime`, `volume`, and events such as `ended` and `timeupdate` — which is what allows a custom player to be built without any plug-in.
 
 24. **Write down the proper use of these semantics in HTML-`<header>`, `<footer>`, `<article>` and `<section>`.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1162 (ET: N/A)]*, *[Agrani Bank Ltd. Officer (ICT) 2017 compact it 1224 (ET: N/A)]*
 
 Answer: These four `semantic` elements from HTML5 replace anonymous `<div>` containers with tags that state what the content `is`.
 
-    `<header>`
-    ```
-       PROPER USE : introductory content for the page OR for a
-       section - a logo, a site title, a heading, and often the
-       navigation.
-    ```
-    ```html
-       <header>
-           <img src="logo.png" alt="Company logo">
-           <h1>My Company</h1>
-           <nav>
-               <a href="index.html">Home</a>
-               <a href="about.html">About</a>
-           </nav>
-       </header>
-    ```
-    ```
-       A page may have SEVERAL <header> elements - one for the page,
-       and one inside each <article> or <section>.
-       It must NOT be nested inside a <footer> or another <header>.
-    ```
+   `<header>`
+   ```
+      PROPER USE : introductory content for the page OR for a
+      section - a logo, a site title, a heading, and often the
+      navigation.
+   ```
+   ```html
+      <header>
+          <img src="logo.png" alt="Company logo">
+          <h1>My Company</h1>
+          <nav>
+              <a href="index.html">Home</a>
+              <a href="about.html">About</a>
+          </nav>
+      </header>
+   ```
+   ```
+      A page may have SEVERAL <header> elements - one for the page,
+      and one inside each <article> or <section>.
+      It must NOT be nested inside a <footer> or another <header>.
+   ```
 
-    `<section>`
-    ```
-       PROPER USE : a THEMATIC GROUPING of content - a distinct part
-       of a document that would normally carry a heading.
-    ```
-    ```html
-       <section>
-           <h2>Our Services</h2>
-           <p>We provide web development and hosting.</p>
-       </section>
-    ```
-    ```
-       RULE OF THUMB : a <section> should HAVE A HEADING. If it does
-       not, it is probably a plain <div>.
-       <section> is NOT a styling wrapper - use <div> for that.
-    ```
+   `<section>`
+   ```
+      PROPER USE : a THEMATIC GROUPING of content - a distinct part
+      of a document that would normally carry a heading.
+   ```
+   ```html
+      <section>
+          <h2>Our Services</h2>
+          <p>We provide web development and hosting.</p>
+      </section>
+   ```
+   ```
+      RULE OF THUMB : a <section> should HAVE A HEADING. If it does
+      not, it is probably a plain <div>.
+      <section> is NOT a styling wrapper - use <div> for that.
+   ```
 
-    `<article>`
-    ```
-       PROPER USE : content that is SELF-CONTAINED and would still
-       make sense if taken out of the page and republished
-       elsewhere.
-    ```
-    ```html
-       <article>
-           <header>
-               <h2>Understanding HTML5</h2>
-               <p>By Rahim, 12 March 2026</p>
-           </header>
-           <p>HTML5 introduced semantic elements ...</p>
-           <footer><p>Filed under : Web Development</p></footer>
-       </article>
-    ```
-    ```
-       Examples : a blog post , a news story , a forum post , a
-       product card , a user comment.
+   `<article>`
+   ```
+      PROPER USE : content that is SELF-CONTAINED and would still
+      make sense if taken out of the page and republished
+      elsewhere.
+   ```
+   ```html
+      <article>
+          <header>
+              <h2>Understanding HTML5</h2>
+              <p>By Rahim, 12 March 2026</p>
+          </header>
+          <p>HTML5 introduced semantic elements ...</p>
+          <footer><p>Filed under : Web Development</p></footer>
+      </article>
+   ```
+   ```
+      Examples : a blog post , a news story , a forum post , a
+      product card , a user comment.
 
-       THE TEST : could it appear in an RSS feed on its own and still
-       make sense ? If yes, it is an <article>.
-    ```
+      THE TEST : could it appear in an RSS feed on its own and still
+      make sense ? If yes, it is an <article>.
+   ```
 
-    `<footer>`
-    ```
-       PROPER USE : closing content for the page or a section -
-       copyright, contact details, author information, related
-       links, a privacy policy.
-    ```
-    ```html
-       <footer>
-           <p>&copy; 2026 My Company. All rights reserved.</p>
-           <nav><a href="privacy.html">Privacy policy</a></nav>
-       </footer>
-    ```
+   `<footer>`
+   ```
+      PROPER USE : closing content for the page or a section -
+      copyright, contact details, author information, related
+      links, a privacy policy.
+   ```
+   ```html
+      <footer>
+          <p>&copy; 2026 My Company. All rights reserved.</p>
+          <nav><a href="privacy.html">Privacy policy</a></nav>
+      </footer>
+   ```
 
-    `<section>` against `<article>` — the point examiners test
-    ```
-       <ARTICLE>  SELF-CONTAINED , independently distributable.
-       <SECTION>  a THEMATIC PART of a larger whole ; it depends on
-                  its surroundings.
+   `<section>` against `<article>` — the point examiners test
+   ```
+      <ARTICLE>  SELF-CONTAINED , independently distributable.
+      <SECTION>  a THEMATIC PART of a larger whole ; it depends on
+                 its surroundings.
 
-       They nest EITHER WAY :
+      They nest EITHER WAY :
 
-            an ARTICLE divided into SECTIONS
-                 <article>
-                     <section><h3>Introduction</h3>...</section>
-                     <section><h3>Method</h3>...</section>
-                 </article>
+           an ARTICLE divided into SECTIONS
+                <article>
+                    <section><h3>Introduction</h3>...</section>
+                    <section><h3>Method</h3>...</section>
+                </article>
 
-            a SECTION containing several ARTICLES
-                 <section>
-                     <h2>Latest News</h2>
-                     <article>...</article>
-                     <article>...</article>
-                 </section>
-    ```
+           a SECTION containing several ARTICLES
+                <section>
+                    <h2>Latest News</h2>
+                    <article>...</article>
+                    <article>...</article>
+                </section>
+   ```
 
-    The whole page together
-    ```html
-    <body>
-        <header>  ... logo and site title ...  </header>
-        <nav>     ... the menu ...             </nav>
-        <main>
-            <section>
-                <h2>Blog</h2>
-                <article> ... first post ...  </article>
-                <article> ... second post ... </article>
-            </section>
-            <aside>   ... sidebar ...          </aside>
-        </main>
-        <footer>  ... copyright ...            </footer>
-    </body>
-    ```
-    - Common misuses to avoid: using `<section>` merely to wrap something for styling, when a `<div>` is meant; using `<article>` for a page fragment that could not stand alone; and putting a page's only `<h1>` inside an `<article>` rather than in the page `<header>`.
-    - Why the semantic tags matter at all: they render `identically` to a `<div>`. The benefit is entirely in the `meaning` — a screen reader can jump straight to `<main>` or list the page's sections, and a search engine can tell an article's content from the navigation around it. Neither is possible with a page of anonymous divs.
+   The whole page together
+   ```html
+   <body>
+       <header>  ... logo and site title ...  </header>
+       <nav>     ... the menu ...             </nav>
+       <main>
+           <section>
+               <h2>Blog</h2>
+               <article> ... first post ...  </article>
+               <article> ... second post ... </article>
+           </section>
+           <aside>   ... sidebar ...          </aside>
+       </main>
+       <footer>  ... copyright ...            </footer>
+   </body>
+   ```
+   - Common misuses to avoid: using `<section>` merely to wrap something for styling, when a `<div>` is meant; using `<article>` for a page fragment that could not stand alone; and putting a page's only `<h1>` inside an `<article>` rather than in the page `<header>`.
+   - Why the semantic tags matter at all: they render `identically` to a `<div>`. The benefit is entirely in the `meaning` — a screen reader can jump straight to `<main>` or list the page's sections, and a search engine can tell an article's content from the navigation around it. Neither is possible with a page of anonymous divs.
 
 25. **Write down the name of some HTML5 media tag.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1162 (ET: N/A)]*
 
 Answer: The HTML5 media tags are:
-    ```
-       <audio>    plays sound - music, a recording
-       <video>    plays video
-       <source>   lists ALTERNATIVE media files, so the browser can
-                  choose a format it supports
-       <track>    adds subtitles, captions or chapters to a video
-       <embed>    embeds external content or a plug-in
-       <object>   embeds an external resource - PDF, applet
-       <param>    passes parameters to an <object>
-    ```
-    - `<audio>` and `<video>` are the two genuinely new in HTML5, and they are the answer if only the main ones are wanted. Before HTML5, playing media in a browser required a plug-in such as Flash.
+  ```
+     <audio>    plays sound - music, a recording
+     <video>    plays video
+     <source>   lists ALTERNATIVE media files, so the browser can
+                choose a format it supports
+     <track>    adds subtitles, captions or chapters to a video
+     <embed>    embeds external content or a plug-in
+     <object>   embeds an external resource - PDF, applet
+     <param>    passes parameters to an <object>
+  ```
+  - `<audio>` and `<video>` are the two genuinely new in HTML5, and they are the answer if only the main ones are wanted. Before HTML5, playing media in a browser required a plug-in such as Flash.
 
-    `<audio>`
-    ```html
-       <audio controls>
-           <source src="song.mp3" type="audio/mpeg">
-           <source src="song.ogg" type="audio/ogg">
-           Your browser does not support the audio element.
-       </audio>
-    ```
-    ```
-       Attributes : controls , autoplay , loop , muted , preload , src
-       Formats    : MP3 , OGG , WAV
+   `<audio>`
+   ```html
+      <audio controls>
+          <source src="song.mp3" type="audio/mpeg">
+          <source src="song.ogg" type="audio/ogg">
+          Your browser does not support the audio element.
+      </audio>
+   ```
+   ```
+      Attributes : controls , autoplay , loop , muted , preload , src
+      Formats    : MP3 , OGG , WAV
 
-       Without  controls  the player is INVISIBLE - the commonest
-       mistake.
-    ```
+      Without  controls  the player is INVISIBLE - the commonest
+      mistake.
+   ```
 
-    `<video>`
-    ```html
-       <video width="640" height="360" controls poster="thumb.jpg">
-           <source src="movie.mp4" type="video/mp4">
-           <source src="movie.webm" type="video/webm">
-           <track src="subtitles_en.vtt" kind="subtitles"
-                  srclang="en" label="English">
-           Your browser does not support the video tag.
-       </video>
-    ```
-    ```
-       Attributes : controls , autoplay , loop , muted , preload ,
-                    width , height , poster
-       Formats    : MP4 (H.264) , WebM , Ogg
+   `<video>`
+   ```html
+      <video width="640" height="360" controls poster="thumb.jpg">
+          <source src="movie.mp4" type="video/mp4">
+          <source src="movie.webm" type="video/webm">
+          <track src="subtitles_en.vtt" kind="subtitles"
+                 srclang="en" label="English">
+          Your browser does not support the video tag.
+      </video>
+   ```
+   ```
+      Attributes : controls , autoplay , loop , muted , preload ,
+                   width , height , poster
+      Formats    : MP4 (H.264) , WebM , Ogg
 
-       MP4 is the most widely supported ; if only one format is
-       provided, use MP4.
-    ```
+      MP4 is the most widely supported ; if only one format is
+      provided, use MP4.
+   ```
 
-    Why `<source>` and the fallback text are used
-    ```
-       No single format plays in every browser, so several <source>
-       elements are listed and the browser takes the FIRST it can
-       play.
+   Why `<source>` and the fallback text are used
+   ```
+      No single format plays in every browser, so several <source>
+      elements are listed and the browser takes the FIRST it can
+      play.
 
-       The TEXT between the tags is the FALLBACK - shown only by a
-       browser that supports neither the tag nor any of the sources.
-    ```
-    - Two practical points: `autoplay` with sound is blocked by every modern browser, so an autoplaying video must also be `muted`; and both tags come with a full `JavaScript API` — `play()`, `pause()`, `currentTime`, `volume`, and events such as `ended` and `timeupdate` — which is how a custom player is built with no plug-in at all.
+      The TEXT between the tags is the FALLBACK - shown only by a
+      browser that supports neither the tag nor any of the sources.
+   ```
+   - Two practical points: `autoplay` with sound is blocked by every modern browser, so an autoplaying video must also be `muted`; and both tags come with a full `JavaScript API` — `play()`, `pause()`, `currentTime`, `volume`, and events such as `ended` and `timeupdate` — which is how a custom player is built with no plug-in at all.
 
 26. **What is canvas HTML? What is difference between HTML canvas and SVG?** *[Investment Corporation Bangladesh Assistant Programmer 2017 compact it 1216 (ET: N/A)]*
 
 Answer: What HTML canvas is
-    - `<canvas>` is an HTML5 element that provides a `blank rectangular drawing area` on which graphics are drawn `with JavaScript`. The tag itself draws nothing — it only reserves the space.
-    ```html
-       <canvas id="myCanvas" width="400" height="200"
-               style="border:1px solid #000">
-           Your browser does not support canvas.
-       </canvas>
+  - `<canvas>` is an HTML5 element that provides a `blank rectangular drawing area` on which graphics are drawn `with JavaScript`. The tag itself draws nothing — it only reserves the space.
+  ```html
+     <canvas id="myCanvas" width="400" height="200"
+             style="border:1px solid #000">
+         Your browser does not support canvas.
+     </canvas>
 
-       <script>
-           const c   = document.getElementById("myCanvas");
-           const ctx = c.getContext("2d");
+      <script>
+          const c   = document.getElementById("myCanvas");
+          const ctx = c.getContext("2d");
 
-           ctx.fillStyle = "blue";
-           ctx.fillRect(20, 20, 150, 80);        // a filled rectangle
+          ctx.fillStyle = "blue";
+          ctx.fillRect(20, 20, 150, 80);        // a filled rectangle
 
-           ctx.beginPath();
-           ctx.arc(280, 60, 40, 0, 2 * Math.PI); // a circle
-           ctx.strokeStyle = "red";
-           ctx.stroke();
+          ctx.beginPath();
+          ctx.arc(280, 60, 40, 0, 2 * Math.PI); // a circle
+          ctx.strokeStyle = "red";
+          ctx.stroke();
 
-           ctx.font = "16px Arial";
-           ctx.fillText("Hello Canvas", 20, 140);
-       </script>
-    ```
-    ```
-       POINTS TO NOTE
-         width and height must be set as ATTRIBUTES, not only in
-              CSS. Setting them in CSS STRETCHES the bitmap and
-              blurs the drawing - a very common mistake.
-         getContext("2d") gives the drawing context ; "webgl" gives
-              3D.
-         Canvas is PIXEL-BASED. Once a shape is drawn, the canvas
-              "forgets" it - only the pixels remain.
-    ```
+          ctx.font = "16px Arial";
+          ctx.fillText("Hello Canvas", 20, 140);
+      </script>
+  ```
+   ```
+      POINTS TO NOTE
+        width and height must be set as ATTRIBUTES, not only in
+             CSS. Setting them in CSS STRETCHES the bitmap and
+             blurs the drawing - a very common mistake.
+        getContext("2d") gives the drawing context ; "webgl" gives
+             3D.
+        Canvas is PIXEL-BASED. Once a shape is drawn, the canvas
+             "forgets" it - only the pixels remain.
+   ```
 
-    Difference between canvas and SVG
+   Difference between canvas and SVG
 
-    | Point | Canvas | SVG |
-    |---|---|---|
-    | Graphics type | `Raster` — pixel-based | `Vector` — shape-based |
-    | Resolution | `Dependent` — pixelates when scaled | `Independent` — sharp at any zoom |
-    | DOM | `No` — shapes are not objects | `Yes` — every shape is a DOM node |
-    | Drawn with | `JavaScript` only | `Markup`, plus optional CSS and JS |
-    | Event handling | On the whole canvas; the shape must be worked out by hand | `Per shape` — attach a click to a circle directly |
-    | Styling with CSS | `No` | `Yes` |
-    | Best with | `Many` objects on a `small` area | `Few` objects on a `large` area |
-    | Performance | Fast with thousands of objects | Degrades beyond a few thousand elements |
-    | Animation | Redraw the whole frame | Change an attribute; CSS or SMIL animation |
-    | Text | Rendered as pixels — `not selectable or searchable` | Real text — `selectable, searchable, indexed` |
-    | Accessibility | `Poor` — a screen reader sees one image | `Good` — shapes carry markup and titles |
-    | Saving | `.png` via `toDataURL()` | `.svg` — an editable text file |
-    | Typical use | Games, charts with huge data, image editing, video filters | Logos, icons, maps, diagrams, ordinary charts |
+   | Point | Canvas | SVG |
+   |---|---|---|
+   | Graphics type | `Raster` — pixel-based | `Vector` — shape-based |
+   | Resolution | `Dependent` — pixelates when scaled | `Independent` — sharp at any zoom |
+   | DOM | `No` — shapes are not objects | `Yes` — every shape is a DOM node |
+   | Drawn with | `JavaScript` only | `Markup`, plus optional CSS and JS |
+   | Event handling | On the whole canvas; the shape must be worked out by hand | `Per shape` — attach a click to a circle directly |
+   | Styling with CSS | `No` | `Yes` |
+   | Best with | `Many` objects on a `small` area | `Few` objects on a `large` area |
+   | Performance | Fast with thousands of objects | Degrades beyond a few thousand elements |
+   | Animation | Redraw the whole frame | Change an attribute; CSS or SMIL animation |
+   | Text | Rendered as pixels — `not selectable or searchable` | Real text — `selectable, searchable, indexed` |
+   | Accessibility | `Poor` — a screen reader sees one image | `Good` — shapes carry markup and titles |
+   | Saving | `.png` via `toDataURL()` | `.svg` — an editable text file |
+   | Typical use | Games, charts with huge data, image editing, video filters | Logos, icons, maps, diagrams, ordinary charts |
 
-    The same circle in each
-    ```html
-       <!-- CANVAS - drawn by script, no DOM node for the circle -->
-       <canvas id="c" width="200" height="200"></canvas>
-       <script>
-           const ctx = document.getElementById("c").getContext("2d");
-           ctx.beginPath();
-           ctx.arc(100, 100, 50, 0, 2 * Math.PI);
-           ctx.fillStyle = "green";
-           ctx.fill();
-       </script>
+   The same circle in each
+   ```html
+      <!-- CANVAS - drawn by script, no DOM node for the circle -->
+      <canvas id="c" width="200" height="200"></canvas>
+      <script>
+          const ctx = document.getElementById("c").getContext("2d");
+          ctx.beginPath();
+          ctx.arc(100, 100, 50, 0, 2 * Math.PI);
+          ctx.fillStyle = "green";
+          ctx.fill();
+      </script>
 
-       <!-- SVG - the circle IS an element in the DOM -->
-       <svg width="200" height="200">
-           <circle cx="100" cy="100" r="50" fill="green"
-                   onclick="alert('clicked')" />
-       </svg>
-    ```
-    ```
-       THE FUNDAMENTAL DIFFERENCE
+      <!-- SVG - the circle IS an element in the DOM -->
+      <svg width="200" height="200">
+          <circle cx="100" cy="100" r="50" fill="green"
+                  onclick="alert('clicked')" />
+      </svg>
+   ```
+   ```
+      THE FUNDAMENTAL DIFFERENCE
 
-       SVG   remembers every shape as an OBJECT. It can be selected,
-             styled with CSS, given an event handler, and changed
-             later. The cost is memory and slowdown once there are
-             thousands of shapes.
+      SVG   remembers every shape as an OBJECT. It can be selected,
+            styled with CSS, given an event handler, and changed
+            later. The cost is memory and slowdown once there are
+            thousands of shapes.
 
-       CANVAS  draws pixels and FORGETS them. There is nothing to
-             remember, so it stays fast with a hundred thousand
-             particles - but to make one shape clickable you must
-             track its coordinates yourself and test the mouse
-             position against them.
-    ```
-    - How to choose: `SVG` for anything that must scale, be styled, be clicked, be searched or be printed — logos, icons, maps, dashboards and ordinary charts. `Canvas` for games, real-time visualisation of very large data sets, image manipulation and video processing.
-    - The related third option worth naming: `WebGL`, obtained with `getContext("webgl")`, which uses the GPU for hardware-accelerated 3D on the same `<canvas>` element.
+      CANVAS  draws pixels and FORGETS them. There is nothing to
+            remember, so it stays fast with a hundred thousand
+            particles - but to make one shape clickable you must
+            track its coordinates yourself and test the mouse
+            position against them.
+   ```
+   - How to choose: `SVG` for anything that must scale, be styled, be clicked, be searched or be printed — logos, icons, maps, dashboards and ordinary charts. `Canvas` for games, real-time visualisation of very large data sets, image manipulation and video processing.
+   - The related third option worth naming: `WebGL`, obtained with `getContext("webgl")`, which uses the GPU for hardware-accelerated 3D on the same `<canvas>` element.
 
 27. **What are the uses of `<header>`, `<article>`, `<section>` and `<footer>` in html?** *[Bangladesh Development Bank Senior Officer (IT) 2017 compact it 1217 (ET: N/A)]*
 
 Answer: These are four `semantic` elements from HTML5. They render exactly like a `<div>` — their value is that they state `what the content is`.
 
-    `<header>` — introductory content
-    ```
-       USE : the top of the page or of a section - logo, site title,
-       heading, and often the navigation.
-    ```
-    ```html
-       <header>
-           <img src="logo.png" alt="Company logo">
-           <h1>My Company</h1>
-           <nav><a href="index.html">Home</a></nav>
-       </header>
-    ```
-    - A page may have `several` headers — one for the page and one inside each article or section. It must not be nested inside a `<footer>` or another `<header>`.
+   `<header>` — introductory content
+   ```
+      USE : the top of the page or of a section - logo, site title,
+      heading, and often the navigation.
+   ```
+   ```html
+      <header>
+          <img src="logo.png" alt="Company logo">
+          <h1>My Company</h1>
+          <nav><a href="index.html">Home</a></nav>
+      </header>
+   ```
+   - A page may have `several` headers — one for the page and one inside each article or section. It must not be nested inside a `<footer>` or another `<header>`.
 
-    `<article>` — self-contained content
-    ```
-       USE : content that would still make sense if taken out of the
-       page and republished on its own.
-    ```
-    ```html
-       <article>
-           <header>
-               <h2>Understanding HTML5</h2>
-               <p>By Rahim, 12 March 2026</p>
-           </header>
-           <p>HTML5 introduced semantic elements ...</p>
-           <footer><p>Filed under : Web Development</p></footer>
-       </article>
-    ```
-    - Examples: a blog post, a news story, a forum post, a product card, a user comment. The test is whether it could appear in an `RSS feed` alone and still make sense.
+   `<article>` — self-contained content
+   ```
+      USE : content that would still make sense if taken out of the
+      page and republished on its own.
+   ```
+   ```html
+      <article>
+          <header>
+              <h2>Understanding HTML5</h2>
+              <p>By Rahim, 12 March 2026</p>
+          </header>
+          <p>HTML5 introduced semantic elements ...</p>
+          <footer><p>Filed under : Web Development</p></footer>
+      </article>
+   ```
+   - Examples: a blog post, a news story, a forum post, a product card, a user comment. The test is whether it could appear in an `RSS feed` alone and still make sense.
 
-    `<section>` — a thematic grouping
-    ```
-       USE : a distinct part of a document that would normally carry
-       a heading.
-    ```
-    ```html
-       <section>
-           <h2>Our Services</h2>
-           <p>We provide web development and hosting.</p>
-       </section>
-    ```
-    - Rule of thumb: a `<section>` should `have a heading`. If it does not, a `<div>` is what is wanted. `<section>` is not a styling wrapper.
+   `<section>` — a thematic grouping
+   ```
+      USE : a distinct part of a document that would normally carry
+      a heading.
+   ```
+   ```html
+      <section>
+          <h2>Our Services</h2>
+          <p>We provide web development and hosting.</p>
+      </section>
+   ```
+   - Rule of thumb: a `<section>` should `have a heading`. If it does not, a `<div>` is what is wanted. `<section>` is not a styling wrapper.
 
-    `<footer>` — closing content
-    ```
-       USE : the bottom of the page or of a section - copyright,
-       contact details, author information, related links, privacy
-       policy.
-    ```
-    ```html
-       <footer>
-           <p>&copy; 2026 My Company. All rights reserved.</p>
-           <p>Contact : info@example.com</p>
-       </footer>
-    ```
+   `<footer>` — closing content
+   ```
+      USE : the bottom of the page or of a section - copyright,
+      contact details, author information, related links, privacy
+      policy.
+   ```
+   ```html
+      <footer>
+          <p>&copy; 2026 My Company. All rights reserved.</p>
+          <p>Contact : info@example.com</p>
+      </footer>
+   ```
 
-    `<article>` against `<section>` — what the question is really testing
-    ```
-       <ARTICLE>  SELF-CONTAINED and independently distributable.
-       <SECTION>  a THEMATIC PART of a larger whole ; it depends on
-                  its surroundings.
+   `<article>` against `<section>` — what the question is really testing
+   ```
+      <ARTICLE>  SELF-CONTAINED and independently distributable.
+      <SECTION>  a THEMATIC PART of a larger whole ; it depends on
+                 its surroundings.
 
-       Either may contain the other :
+      Either may contain the other :
 
-            an ARTICLE split into SECTIONS
-                 <article>
-                     <section><h3>Introduction</h3>...</section>
-                     <section><h3>Method</h3>...</section>
-                 </article>
+           an ARTICLE split into SECTIONS
+                <article>
+                    <section><h3>Introduction</h3>...</section>
+                    <section><h3>Method</h3>...</section>
+                </article>
 
-            a SECTION holding several ARTICLES
-                 <section>
-                     <h2>Latest News</h2>
-                     <article>...</article>
-                     <article>...</article>
-                 </section>
-    ```
+           a SECTION holding several ARTICLES
+                <section>
+                    <h2>Latest News</h2>
+                    <article>...</article>
+                    <article>...</article>
+                </section>
+   ```
 
-    The whole page
-    ```html
-    <body>
-        <header>  ... logo and site title ...  </header>
-        <nav>     ... the menu ...             </nav>
-        <main>
-            <section>
-                <h2>Blog</h2>
-                <article> ... first post ...  </article>
-                <article> ... second post ... </article>
-            </section>
-            <aside>   ... sidebar ...          </aside>
-        </main>
-        <footer>  ... copyright ...            </footer>
-    </body>
-    ```
-    - Why they are used instead of `<div>`: a `screen reader` can jump straight to `<main>` or list the page's sections, which anonymous divs cannot offer; `search engines` use the structure to tell an article's content from the navigation around it; and the markup is far easier for a person to read. Visually nothing changes — the entire benefit is `meaning`.
+   The whole page
+   ```html
+   <body>
+       <header>  ... logo and site title ...  </header>
+       <nav>     ... the menu ...             </nav>
+       <main>
+           <section>
+               <h2>Blog</h2>
+               <article> ... first post ...  </article>
+               <article> ... second post ... </article>
+           </section>
+           <aside>   ... sidebar ...          </aside>
+       </main>
+       <footer>  ... copyright ...            </footer>
+   </body>
+   ```
+   - Why they are used instead of `<div>`: a `screen reader` can jump straight to `<main>` or list the page's sections, which anonymous divs cannot offer; `search engines` use the structure to tell an article's content from the navigation around it; and the markup is far easier for a person to read. Visually nothing changes — the entire benefit is `meaning`.
 
 28. **What is HTML Canvas? Differentiate between canvas and SVG.** *[Bangladesh Development Bank Senior Officer (IT) 2017 compact it 1219 (ET: N/A)]*
 
 Answer: What HTML Canvas is
-    - `<canvas>` is an HTML5 element that provides a `blank rectangular drawing area` on which graphics are drawn `with JavaScript`. The tag itself draws nothing — it only reserves the space.
-    ```html
-       <canvas id="myCanvas" width="400" height="200"
-               style="border:1px solid #000">
-           Your browser does not support canvas.
-       </canvas>
+  - `<canvas>` is an HTML5 element that provides a `blank rectangular drawing area` on which graphics are drawn `with JavaScript`. The tag itself draws nothing — it only reserves the space.
+  ```html
+     <canvas id="myCanvas" width="400" height="200"
+             style="border:1px solid #000">
+         Your browser does not support canvas.
+     </canvas>
 
-       <script>
-           const c   = document.getElementById("myCanvas");
-           const ctx = c.getContext("2d");
+      <script>
+          const c   = document.getElementById("myCanvas");
+          const ctx = c.getContext("2d");
 
-           ctx.fillStyle = "blue";
-           ctx.fillRect(20, 20, 150, 80);         // rectangle
+          ctx.fillStyle = "blue";
+          ctx.fillRect(20, 20, 150, 80);         // rectangle
 
-           ctx.beginPath();
-           ctx.arc(280, 60, 40, 0, 2 * Math.PI);  // circle
-           ctx.strokeStyle = "red";
-           ctx.stroke();
+          ctx.beginPath();
+          ctx.arc(280, 60, 40, 0, 2 * Math.PI);  // circle
+          ctx.strokeStyle = "red";
+          ctx.stroke();
 
-           ctx.font = "16px Arial";
-           ctx.fillText("Hello Canvas", 20, 140); // text
-       </script>
-    ```
-    ```
-       POINTS TO NOTE
-         width and height must be set as ATTRIBUTES, not only in
-              CSS. Setting them in CSS STRETCHES the bitmap and
-              blurs the drawing.
-         getContext("2d") gives the 2D drawing context ;
-              getContext("webgl") gives hardware-accelerated 3D.
-         Canvas is PIXEL-BASED. Once a shape is drawn the canvas
-              keeps only the pixels - the shape itself is forgotten.
-    ```
+          ctx.font = "16px Arial";
+          ctx.fillText("Hello Canvas", 20, 140); // text
+      </script>
+  ```
+   ```
+      POINTS TO NOTE
+        width and height must be set as ATTRIBUTES, not only in
+             CSS. Setting them in CSS STRETCHES the bitmap and
+             blurs the drawing.
+        getContext("2d") gives the 2D drawing context ;
+             getContext("webgl") gives hardware-accelerated 3D.
+        Canvas is PIXEL-BASED. Once a shape is drawn the canvas
+             keeps only the pixels - the shape itself is forgotten.
+   ```
 
-    Difference between canvas and SVG
+   Difference between canvas and SVG
 
-    | Point | Canvas | SVG |
-    |---|---|---|
-    | Graphics type | `Raster` — pixel-based | `Vector` — shape-based |
-    | Resolution | `Dependent` — pixelates when scaled | `Independent` — sharp at any zoom |
-    | DOM | `No` — shapes are not objects | `Yes` — every shape is a DOM node |
-    | Created with | `JavaScript` only | `Markup`, plus optional CSS and JS |
-    | Events | Only on the whole canvas | `Per shape` |
-    | CSS styling | `No` | `Yes` |
-    | Best with | `Many` objects, `small` area | `Few` objects, `large` area |
-    | Performance | Fast with thousands of objects | Degrades past a few thousand elements |
-    | Animation | Redraw the whole frame | Change an attribute; CSS animation |
-    | Text | Pixels — `not selectable or searchable` | Real text — `selectable, searchable` |
-    | Accessibility | `Poor` — one opaque image | `Good` — markup with titles |
-    | Saving | `.png` via `toDataURL()` | `.svg` — an editable text file |
-    | Typical use | Games, huge-data charts, image editing | Logos, icons, maps, diagrams, charts |
+   | Point | Canvas | SVG |
+   |---|---|---|
+   | Graphics type | `Raster` — pixel-based | `Vector` — shape-based |
+   | Resolution | `Dependent` — pixelates when scaled | `Independent` — sharp at any zoom |
+   | DOM | `No` — shapes are not objects | `Yes` — every shape is a DOM node |
+   | Created with | `JavaScript` only | `Markup`, plus optional CSS and JS |
+   | Events | Only on the whole canvas | `Per shape` |
+   | CSS styling | `No` | `Yes` |
+   | Best with | `Many` objects, `small` area | `Few` objects, `large` area |
+   | Performance | Fast with thousands of objects | Degrades past a few thousand elements |
+   | Animation | Redraw the whole frame | Change an attribute; CSS animation |
+   | Text | Pixels — `not selectable or searchable` | Real text — `selectable, searchable` |
+   | Accessibility | `Poor` — one opaque image | `Good` — markup with titles |
+   | Saving | `.png` via `toDataURL()` | `.svg` — an editable text file |
+   | Typical use | Games, huge-data charts, image editing | Logos, icons, maps, diagrams, charts |
 
-    The same circle in each
-    ```html
-       <!-- CANVAS - drawn by script ; no DOM node for the circle -->
-       <canvas id="c" width="200" height="200"></canvas>
-       <script>
-           const ctx = document.getElementById("c").getContext("2d");
-           ctx.beginPath();
-           ctx.arc(100, 100, 50, 0, 2 * Math.PI);
-           ctx.fillStyle = "green";
-           ctx.fill();
-       </script>
+   The same circle in each
+   ```html
+      <!-- CANVAS - drawn by script ; no DOM node for the circle -->
+      <canvas id="c" width="200" height="200"></canvas>
+      <script>
+          const ctx = document.getElementById("c").getContext("2d");
+          ctx.beginPath();
+          ctx.arc(100, 100, 50, 0, 2 * Math.PI);
+          ctx.fillStyle = "green";
+          ctx.fill();
+      </script>
 
-       <!-- SVG - the circle IS an element in the DOM -->
-       <svg width="200" height="200">
-           <circle cx="100" cy="100" r="50" fill="green"
-                   onclick="alert('clicked')" />
-       </svg>
-    ```
-    ```
-       THE FUNDAMENTAL DIFFERENCE
+      <!-- SVG - the circle IS an element in the DOM -->
+      <svg width="200" height="200">
+          <circle cx="100" cy="100" r="50" fill="green"
+                  onclick="alert('clicked')" />
+      </svg>
+   ```
+   ```
+      THE FUNDAMENTAL DIFFERENCE
 
-       SVG   REMEMBERS each shape as an object. It can be selected,
-             styled with CSS, given an event handler and changed
-             later. The cost is memory, and slowdown once there are
-             thousands of shapes.
+      SVG   REMEMBERS each shape as an object. It can be selected,
+            styled with CSS, given an event handler and changed
+            later. The cost is memory, and slowdown once there are
+            thousands of shapes.
 
-       CANVAS  draws pixels and FORGETS them. Nothing is remembered,
-             so it stays fast with a hundred thousand particles -
-             but to make one shape clickable you must track its
-             coordinates yourself and test the mouse position
-             against them.
-    ```
-    - How to choose: `SVG` for anything that must scale, be styled, be clicked, be searched or be printed — logos, icons, maps, dashboards and ordinary charts. `Canvas` for games, real-time visualisation of very large data sets, image manipulation and video processing.
-    - One point worth adding: they can be `combined`. A common pattern is a canvas for the heavy pixel work with an SVG or HTML layer above it for the labels, buttons and tooltips — which gives canvas's speed together with SVG's interactivity and accessibility.
+      CANVAS  draws pixels and FORGETS them. Nothing is remembered,
+            so it stays fast with a hundred thousand particles -
+            but to make one shape clickable you must track its
+            coordinates yourself and test the mouse position
+            against them.
+   ```
+   - How to choose: `SVG` for anything that must scale, be styled, be clicked, be searched or be printed — logos, icons, maps, dashboards and ordinary charts. `Canvas` for games, real-time visualisation of very large data sets, image manipulation and video processing.
+   - One point worth adding: they can be `combined`. A common pattern is a canvas for the heavy pixel work with an SVG or HTML layer above it for the labels, buttons and tooltips — which gives canvas's speed together with SVG's interactivity and accessibility.
 
 29. **What is local Storage and session Storage in HTML5?** *[Agrani Bank Ltd. Officer (ICT) 2017 compact it 1224 (ET: N/A)]*
 
 Answer: `localStorage` and `sessionStorage` are the two parts of the HTML5 `Web Storage API`. Both store data as `key–value pairs` in the browser, on the client side, with no server involvement.
 
-    localStorage
-    - Stores data with `no expiry`. It survives closing the tab, closing the browser and restarting the computer, and it is `shared across all tabs` of the same origin.
-    ```javascript
-       localStorage.setItem("theme", "dark");        // save
-       let t = localStorage.getItem("theme");        // read -> "dark"
-       localStorage.removeItem("theme");             // delete one
-       localStorage.clear();                         // delete all
-       localStorage.length                           // how many keys
+   localStorage
+   - Stores data with `no expiry`. It survives closing the tab, closing the browser and restarting the computer, and it is `shared across all tabs` of the same origin.
+   ```javascript
+      localStorage.setItem("theme", "dark");        // save
+      let t = localStorage.getItem("theme");        // read -> "dark"
+      localStorage.removeItem("theme");             // delete one
+      localStorage.clear();                         // delete all
+      localStorage.length                           // how many keys
 
-       // objects must be converted - only STRINGS can be stored
-       localStorage.setItem("user",
-           JSON.stringify({ name: "Rahim", id: 5 }));
-       let u = JSON.parse(localStorage.getItem("user"));
-    ```
-    - Used for: a remembered theme or language, user preferences, a saved draft, a cached list, an offline shopping cart.
+      // objects must be converted - only STRINGS can be stored
+      localStorage.setItem("user",
+          JSON.stringify({ name: "Rahim", id: 5 }));
+      let u = JSON.parse(localStorage.getItem("user"));
+   ```
+   - Used for: a remembered theme or language, user preferences, a saved draft, a cached list, an offline shopping cart.
 
-    sessionStorage
-    - Stores data only for the `current tab's session`. It is cleared when that tab or window is closed, and it is `not shared with other tabs` — each tab has its own isolated copy.
-    ```javascript
-       sessionStorage.setItem("step", "3");
-       let s = sessionStorage.getItem("step");
-       sessionStorage.removeItem("step");
-       sessionStorage.clear();
-    ```
-    - Used for: the current position in a multi-step form, a one-time token, temporary state that must not leak between tabs — such as two tabs each filling in a different application form.
+   sessionStorage
+   - Stores data only for the `current tab's session`. It is cleared when that tab or window is closed, and it is `not shared with other tabs` — each tab has its own isolated copy.
+   ```javascript
+      sessionStorage.setItem("step", "3");
+      let s = sessionStorage.getItem("step");
+      sessionStorage.removeItem("step");
+      sessionStorage.clear();
+   ```
+   - Used for: the current position in a multi-step form, a one-time token, temporary state that must not leak between tabs — such as two tabs each filling in a different application form.
 
-    The difference
+   The difference
 
-    | Point | localStorage | sessionStorage |
-    |---|---|---|
-    | Lifetime | `Permanent` until deleted by code or the user | Until the `tab is closed` |
-    | Survives browser restart | `Yes` | `No` |
-    | Shared between tabs | `Yes`, same origin | `No` — each tab is isolated |
-    | Capacity | About `5–10 MB` per origin | About `5–10 MB` per origin |
-    | Sent to the server | `No` | `No` |
-    | API | Identical | Identical |
+   | Point | localStorage | sessionStorage |
+   |---|---|---|
+   | Lifetime | `Permanent` until deleted by code or the user | Until the `tab is closed` |
+   | Survives browser restart | `Yes` | `No` |
+   | Shared between tabs | `Yes`, same origin | `No` — each tab is isolated |
+   | Capacity | About `5–10 MB` per origin | About `5–10 MB` per origin |
+   | Sent to the server | `No` | `No` |
+   | API | Identical | Identical |
 
-    - Compared with cookies: Web Storage holds far more (`5–10 MB` vs `~4 KB`) and is never sent to the server, whereas a cookie is sent with every request and can be marked `HttpOnly` — which is why session authentication still relies on cookies, not Web Storage.
+   - Compared with cookies: Web Storage holds far more (`5–10 MB` vs `~4 KB`) and is never sent to the server, whereas a cookie is sent with every request and can be marked `HttpOnly` — which is why session authentication still relies on cookies, not Web Storage.
 
-    The important warnings
-    ```
-       1. NEVER STORE SENSITIVE DATA
-            Web Storage is readable by ANY JavaScript on the page. A
-            single XSS flaw exposes everything in it. So no
-            passwords, no card numbers, and preferably no
-            authentication tokens - a token belongs in an HttpOnly
-            cookie.
+   The important warnings
+   ```
+      1. NEVER STORE SENSITIVE DATA
+           Web Storage is readable by ANY JavaScript on the page. A
+           single XSS flaw exposes everything in it. So no
+           passwords, no card numbers, and preferably no
+           authentication tokens - a token belongs in an HttpOnly
+           cookie.
 
-       2. ONLY STRINGS CAN BE STORED
-            Everything else must go through JSON.stringify() and
-            JSON.parse(). Storing an object directly saves the text
-            "[object Object]".
+      2. ONLY STRINGS CAN BE STORED
+           Everything else must go through JSON.stringify() and
+           JSON.parse(). Storing an object directly saves the text
+           "[object Object]".
 
-       3. IT IS SYNCHRONOUS
-            A large read or write BLOCKS the page. It is unsuitable
-            for large data - use IndexedDB for that.
+      3. IT IS SYNCHRONOUS
+           A large read or write BLOCKS the page. It is unsuitable
+           for large data - use IndexedDB for that.
 
-       4. IT IS PER ORIGIN
-            Scheme, host and port together. http and https on the
-            same domain are DIFFERENT origins with separate storage.
+      4. IT IS PER ORIGIN
+           Scheme, host and port together. http and https on the
+           same domain are DIFFERENT origins with separate storage.
 
-       5. IT MAY THROW
-            In private browsing mode, or when the quota is exceeded,
-            setItem() raises an exception - so it should be wrapped
-            in try/catch.
-    ```
-    - The third member of the family, worth naming: `IndexedDB`, a full asynchronous client-side database for large structured data, used where Web Storage's 5 MB and synchronous API are inadequate.
+      5. IT MAY THROW
+           In private browsing mode, or when the quota is exceeded,
+           setItem() raises an exception - so it should be wrapped
+           in try/catch.
+   ```
+   - The third member of the family, worth naming: `IndexedDB`, a full asynchronous client-side database for large structured data, used where Web Storage's 5 MB and synchronous API are inadequate.
 
 30. **What are the minimum HTML Tags is used web pages? How can your comments at web pages so that browser not read this?** *[Bangladesh Bank Assistant Programmer 2016 compact it 1266 (ET: N/A)]*
 
 Answer: The minimum HTML tags used in a web page
-    ```html
-    <!DOCTYPE html>
-    <html>
-    <head>
-        <title>My Page</title>
-    </head>
-    <body>
-        Hello
-    </body>
-    </html>
-    ```
-    ```
-       THE FOUR ESSENTIAL TAGS
+  ```html
+  <!DOCTYPE html>
+  <html>
+  <head>
+      <title>My Page</title>
+  </head>
+  <body>
+      Hello
+  </body>
+  </html>
+  ```
+  ```
+     THE FOUR ESSENTIAL TAGS
 
-       <html>    the ROOT element. Everything else goes inside it.
-       <head>    information ABOUT the page - not displayed.
-       <title>   the text in the browser TAB. This is the ONLY
-                 element the HTML specification makes MANDATORY
-                 inside the head.
-       <body>    everything the visitor SEES.
+      <html>    the ROOT element. Everything else goes inside it.
+      <head>    information ABOUT the page - not displayed.
+      <title>   the text in the browser TAB. This is the ONLY
+                element the HTML specification makes MANDATORY
+                inside the head.
+      <body>    everything the visitor SEES.
 
-       Plus <!DOCTYPE html> - not a tag but a DECLARATION. It tells
-       the browser to use HTML5 rules. Without it the browser falls
-       into QUIRKS MODE and renders by old, inconsistent rules.
-    ```
+      Plus <!DOCTYPE html> - not a tag but a DECLARATION. It tells
+      the browser to use HTML5 rules. Without it the browser falls
+      into QUIRKS MODE and renders by old, inconsistent rules.
+  ```
 
-    The practical minimum, which should also include
-    ```html
-    <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport"
-              content="width=device-width, initial-scale=1.0">
-        <title>My Page</title>
-    </head>
-    <body>
-        <h1>Hello</h1>
-    </body>
-    </html>
-    ```
-    ```
+   The practical minimum, which should also include
+   ```html
+   <!DOCTYPE html>
+   <html lang="en">
+   <head>
        <meta charset="UTF-8">
-            The CHARACTER ENCODING. Without it, Bangla and other
-            non-ASCII text appears as garbage. It must be the FIRST
-            thing in the head.
+       <meta name="viewport"
+             content="width=device-width, initial-scale=1.0">
+       <title>My Page</title>
+   </head>
+   <body>
+       <h1>Hello</h1>
+   </body>
+   </html>
+   ```
+   ```
+      <meta charset="UTF-8">
+           The CHARACTER ENCODING. Without it, Bangla and other
+           non-ASCII text appears as garbage. It must be the FIRST
+           thing in the head.
 
-       <meta name="viewport" ...>
-            Makes the page RESPONSIVE. Without it a mobile browser
-            renders a desktop-width page and shrinks it.
+      <meta name="viewport" ...>
+           Makes the page RESPONSIVE. Without it a mobile browser
+           renders a desktop-width page and shrinks it.
 
-       lang="en"
-            Helps screen readers pronounce the text correctly, and
-            helps search engines.
-    ```
+      lang="en"
+           Helps screen readers pronounce the text correctly, and
+           helps search engines.
+   ```
 
-    How to write comments that the browser does not display
-    ```html
-       <!-- This is an HTML comment. The browser IGNORES it. -->
+   How to write comments that the browser does not display
+   ```html
+      <!-- This is an HTML comment. The browser IGNORES it. -->
 
-       <!--
-            A comment may span
-            several lines.
-       -->
+      <!--
+           A comment may span
+           several lines.
+      -->
 
-       <p>Visible text</p>
-       <!-- <p>This paragraph is commented out and will not
-            appear.</p> -->
-    ```
-    ```
-       SYNTAX :   <!--   the comment   -->
+      <p>Visible text</p>
+      <!-- <p>This paragraph is commented out and will not
+           appear.</p> -->
+   ```
+   ```
+      SYNTAX :   <!--   the comment   -->
 
-       Opening marker : <!--        (exclamation , two hyphens)
-       Closing marker : -->         (two hyphens , greater-than)
-    ```
+      Opening marker : <!--        (exclamation , two hyphens)
+      Closing marker : -->         (two hyphens , greater-than)
+   ```
 
-    What comments are used for
-    ```
-       - to explain the markup to another developer
-       - to label the start and end of a large block
-            <!-- START of the navigation menu -->
-            ...
-            <!-- END of the navigation menu -->
-       - to disable code temporarily during debugging
-       - to record the author, date or version
-    ```
+   What comments are used for
+   ```
+      - to explain the markup to another developer
+      - to label the start and end of a large block
+           <!-- START of the navigation menu -->
+           ...
+           <!-- END of the navigation menu -->
+      - to disable code temporarily during debugging
+      - to record the author, date or version
+   ```
 
-    The rules and warnings
-    ```
-       1. COMMENTS MUST NOT BE NESTED.
-            <!-- outer <!-- inner --> still outer -->
-            This BREAKS - the first --> closes the comment, and the
-            rest becomes visible text.
+   The rules and warnings
+   ```
+      1. COMMENTS MUST NOT BE NESTED.
+           <!-- outer <!-- inner --> still outer -->
+           This BREAKS - the first --> closes the comment, and the
+           rest becomes visible text.
 
-       2. DO NOT PUT TWO HYPHENS INSIDE A COMMENT.
-            <!-- a -- b -->  is invalid.
+      2. DO NOT PUT TWO HYPHENS INSIDE A COMMENT.
+           <!-- a -- b -->  is invalid.
 
-       3. THE COMMENT IS NOT DISPLAYED, BUT IT IS SENT TO THE
-          BROWSER.
-            Anyone can read it with "View Source". So NEVER put a
-            password, an internal URL, an API key or a note about a
-            security weakness in an HTML comment. This is a real and
-            common source of information leakage.
+      3. THE COMMENT IS NOT DISPLAYED, BUT IT IS SENT TO THE
+         BROWSER.
+           Anyone can read it with "View Source". So NEVER put a
+           password, an internal URL, an API key or a note about a
+           security weakness in an HTML comment. This is a real and
+           common source of information leakage.
 
-       4. COMMENTS IN OTHER LANGUAGES ARE DIFFERENT.
-            CSS         : /* comment */
-            JavaScript  : // line   or   /* block */
-            PHP         : // or #  or  /* */    - and a PHP comment
-                 is removed on the SERVER, so it never reaches the
-                 browser at all.
-    ```
-    - The point worth stating at the end: an HTML comment hides text from the `display`, not from the `visitor`. Anything that must genuinely be hidden has to be kept on the server — in a server-side comment or outside the delivered file entirely.
+      4. COMMENTS IN OTHER LANGUAGES ARE DIFFERENT.
+           CSS         : /* comment */
+           JavaScript  : // line   or   /* block */
+           PHP         : // or #  or  /* */    - and a PHP comment
+                is removed on the SERVER, so it never reaches the
+                browser at all.
+   ```
+   - The point worth stating at the end: an HTML comment hides text from the `display`, not from the `visitor`. Anything that must genuinely be hidden has to be kept on the server — in a server-side comment or outside the delivered file entirely.
 
    The minimum skeleton
    ![An HTML page with the html root element containing a head with the title and a body with the visible content, each level of nesting marked](images/html-page-structure-gfg.webp)
@@ -2810,17 +2810,17 @@ Answer:
     - SOAP (Simple Object Access Protocol): A standardized, contract-based XML communication protocol that strictly relies on WSDL (Web Services Description Language) definitions and WS-Security specifications.
     - RESTful API (Representational State Transfer): An architectural design style that utilizes standard stateless HTTP methods (GET, POST, PUT, DELETE) to manipulate resources identified by URIs.
 
-    Comparison between SOAP and REST:
+   Comparison between SOAP and REST:
 
-    | Feature | SOAP API | RESTful API |
-    |---|---|---|
-    | Underlying Nature | Formal Protocol with strict specifications and standards | Architectural Style with flexible design principles |
-    | Data Format | Strictly XML only | Supports JSON (standard), XML, HTML, and Plain Text |
-    | Transport Protocols | Protocol independent (HTTP, HTTPS, SMTP, TCP, JMS) | Strictly bound to HTTP and HTTPS |
-    | Bandwidth & Speed | Heavier payload; slower parsing due to verbose XML envelopes | Lightweight; faster execution and minimal bandwidth consumption |
-    | State Management | Can be configured as stateful or stateless | Strictly Stateless (every request carries complete context) |
-    | Security Standard | Built-in WS-Security, ACID transaction compliance | Relies on transport-layer TLS/HTTPS, OAuth 2.0, and JWT tokens |
-    | Best Suited For | Enterprise banking, payment gateways, legacy telecommunications | Modern web apps, mobile backends, cloud microservices |
+   | Feature | SOAP API | RESTful API |
+   |---|---|---|
+   | Underlying Nature | Formal Protocol with strict specifications and standards | Architectural Style with flexible design principles |
+   | Data Format | Strictly XML only | Supports JSON (standard), XML, HTML, and Plain Text |
+   | Transport Protocols | Protocol independent (HTTP, HTTPS, SMTP, TCP, JMS) | Strictly bound to HTTP and HTTPS |
+   | Bandwidth & Speed | Heavier payload; slower parsing due to verbose XML envelopes | Lightweight; faster execution and minimal bandwidth consumption |
+   | State Management | Can be configured as stateful or stateless | Strictly Stateless (every request carries complete context) |
+   | Security Standard | Built-in WS-Security, ACID transaction compliance | Relies on transport-layer TLS/HTTPS, OAuth 2.0, and JWT tokens |
+   | Best Suited For | Enterprise banking, payment gateways, legacy telecommunications | Modern web apps, mobile backends, cloud microservices |
 
    REST over plain HTTP
    ![A client issuing an HTTP request to a REST endpoint and receiving a JSON response](images/rest-api-gfg.webp)
@@ -3912,128 +3912,128 @@ Answer: All three are jQuery AJAX methods, but they differ in `flexibility` and 
 10. **How do you change the value of a HTML element using HTML DOM?** *[Combined 5 Banks Assistant Maintenance Engineer 2019 compact it 1058 (ET: AUST)]*
 
 Answer: The value of an HTML element is changed through the DOM by selecting the element and then assigning to the appropriate property. `Which` property depends on the kind of element.
-    ```javascript
-       // 1. the CONTENT of an ordinary element
-       document.getElementById("demo").innerHTML = "New text";
+  ```javascript
+     // 1. the CONTENT of an ordinary element
+     document.getElementById("demo").innerHTML = "New text";
 
-       // 2. the VALUE of a form field
-       document.getElementById("nameBox").value = "Rahim";
+      // 2. the VALUE of a form field
+      document.getElementById("nameBox").value = "Rahim";
 
-       // 3. an ATTRIBUTE
-       document.getElementById("pic").src = "new.jpg";
-    ```
+      // 3. an ATTRIBUTE
+      document.getElementById("pic").src = "new.jpg";
+  ```
 
-    The three properties for content
-    ```javascript
-       var el = document.getElementById("demo");
+   The three properties for content
+   ```javascript
+      var el = document.getElementById("demo");
 
-       el.innerHTML   = "<b>Bold</b>";   // parsed as HTML - shows
-                                         // BOLD text
-       el.textContent = "<b>Bold</b>";   // plain text - shows the
-                                         // TAGS literally
-       el.innerText   = "Visible only";  // like textContent, but
-                                         // respects CSS visibility
-    ```
-    ```
-       innerHTML vs textContent - the security point
+      el.innerHTML   = "<b>Bold</b>";   // parsed as HTML - shows
+                                        // BOLD text
+      el.textContent = "<b>Bold</b>";   // plain text - shows the
+                                        // TAGS literally
+      el.innerText   = "Visible only";  // like textContent, but
+                                        // respects CSS visibility
+   ```
+   ```
+      innerHTML vs textContent - the security point
 
-       innerHTML PARSES the string as HTML. Assigning user input to
-       it creates an XSS vulnerability :
+      innerHTML PARSES the string as HTML. Assigning user input to
+      it creates an XSS vulnerability :
 
-            el.innerHTML = userInput;    // DANGEROUS
-            // a user could submit  <img src=x onerror="steal()">
+           el.innerHTML = userInput;    // DANGEROUS
+           // a user could submit  <img src=x onerror="steal()">
 
-       ALWAYS use textContent for data that came from a user.
-       Use innerHTML only for markup you generated yourself.
-    ```
+      ALWAYS use textContent for data that came from a user.
+      Use innerHTML only for markup you generated yourself.
+   ```
 
-    Form elements use `.value`, not `.innerHTML`
-    ```javascript
-       document.getElementById("txt").value    = "Rahim";   // text box
-       document.getElementById("chk").checked  = true;      // checkbox
-       document.getElementById("sel").value    = "Dhaka";   // dropdown
-       document.getElementById("area").value   = "Notes";   // textarea
-    ```
-    ```
-       An <input> has NO inner HTML - it is an empty element. Setting
-       innerHTML on it does nothing at all, and this is the
-       commonest DOM mistake.
-    ```
+   Form elements use `.value`, not `.innerHTML`
+   ```javascript
+      document.getElementById("txt").value    = "Rahim";   // text box
+      document.getElementById("chk").checked  = true;      // checkbox
+      document.getElementById("sel").value    = "Dhaka";   // dropdown
+      document.getElementById("area").value   = "Notes";   // textarea
+   ```
+   ```
+      An <input> has NO inner HTML - it is an empty element. Setting
+      innerHTML on it does nothing at all, and this is the
+      commonest DOM mistake.
+   ```
 
-    A complete example
-    ```html
-    <!DOCTYPE html>
-    <html>
-    <head><meta charset="UTF-8"><title>Change value</title></head>
-    <body>
+   A complete example
+   ```html
+   <!DOCTYPE html>
+   <html>
+   <head><meta charset="UTF-8"><title>Change value</title></head>
+   <body>
 
-        <p id="demo">Original text</p>
-        <input type="text" id="nameBox" value="old name">
-        <img id="pic" src="old.jpg" alt="Picture" width="150">
-        <br><br>
-        <button onclick="changeAll()">Change everything</button>
+       <p id="demo">Original text</p>
+       <input type="text" id="nameBox" value="old name">
+       <img id="pic" src="old.jpg" alt="Picture" width="150">
+       <br><br>
+       <button onclick="changeAll()">Change everything</button>
 
-    <script>
-        function changeAll() {
-            // content of a paragraph
-            document.getElementById("demo").textContent =
-                "The text has been changed";
+   <script>
+       function changeAll() {
+           // content of a paragraph
+           document.getElementById("demo").textContent =
+               "The text has been changed";
 
-            // value of an input
-            document.getElementById("nameBox").value = "Rahim";
+           // value of an input
+           document.getElementById("nameBox").value = "Rahim";
 
-            // attribute of an image
-            document.getElementById("pic").src = "new.jpg";
-            document.getElementById("pic").alt = "New picture";
+           // attribute of an image
+           document.getElementById("pic").src = "new.jpg";
+           document.getElementById("pic").alt = "New picture";
 
-            // a style
-            document.getElementById("demo").style.color = "green";
+           // a style
+           document.getElementById("demo").style.color = "green";
 
-            // a class - the better way to change appearance
-            document.getElementById("demo").classList.add("highlight");
-        }
-    </script>
+           // a class - the better way to change appearance
+           document.getElementById("demo").classList.add("highlight");
+       }
+   </script>
 
-    </body>
-    </html>
-    ```
+   </body>
+   </html>
+   ```
 
-    Selecting the element
-    ```javascript
-       document.getElementById("demo")          // ONE element or null
-       document.querySelector(".card")          // FIRST CSS match
-       document.querySelectorAll(".card")       // ALL matches
-       document.getElementsByClassName("card")  // a LIVE collection
-       document.getElementsByTagName("p")       // a live collection
-    ```
-    ```
-       To change MANY elements, loop over the collection :
+   Selecting the element
+   ```javascript
+      document.getElementById("demo")          // ONE element or null
+      document.querySelector(".card")          // FIRST CSS match
+      document.querySelectorAll(".card")       // ALL matches
+      document.getElementsByClassName("card")  // a LIVE collection
+      document.getElementsByTagName("p")       // a live collection
+   ```
+   ```
+      To change MANY elements, loop over the collection :
 
-            document.querySelectorAll(".price").forEach(function (el) {
-                el.textContent = "100 Tk";
-            });
-    ```
+           document.querySelectorAll(".price").forEach(function (el) {
+               el.textContent = "100 Tk";
+           });
+   ```
 
-    The mistake that breaks most scripts
-    ```
-       THE SCRIPT RUNS BEFORE THE ELEMENT EXISTS
+   The mistake that breaks most scripts
+   ```
+      THE SCRIPT RUNS BEFORE THE ELEMENT EXISTS
 
-            <head>
-                <script>
-                    document.getElementById("demo").innerHTML = "Hi";
-                    // TypeError : Cannot set property of null
-                </script>
-            </head>
-            <body><p id="demo"></p></body>
+           <head>
+               <script>
+                   document.getElementById("demo").innerHTML = "Hi";
+                   // TypeError : Cannot set property of null
+               </script>
+           </head>
+           <body><p id="demo"></p></body>
 
-       THE FIX - any one of :
-            put the <script> at the END of <body>
-            use  <script src="app.js" defer></script>
-            wrap the code in
-                 document.addEventListener("DOMContentLoaded",
-                     function () { ... });
-    ```
-    - The jQuery equivalents, for comparison: `$("#demo").html("New text")`, `$("#demo").text("New text")` and `$("#nameBox").val("Rahim")`. The distinction between `.html()` and `.text()` is exactly the `innerHTML` and `textContent` distinction, with the same security implication.
+      THE FIX - any one of :
+           put the <script> at the END of <body>
+           use  <script src="app.js" defer></script>
+           wrap the code in
+                document.addEventListener("DOMContentLoaded",
+                    function () { ... });
+   ```
+   - The jQuery equivalents, for comparison: `$("#demo").html("New text")`, `$("#demo").text("New text")` and `$("#nameBox").val("Rahim")`. The distinction between `.html()` and `.text()` is exactly the `innerHTML` and `textContent` distinction, with the same security implication.
 
    What the DOM actually is
    ![An HTML document on the left and the DOM tree it produces on the right, with Document at the root, then HTML, then Head and Body, and their child elements beneath](images/dom-tree-gfg.webp)
@@ -4044,93 +4044,93 @@ Answer: The value of an HTML element is changed through the DOM by selecting the
 
 Answer: The three are all jQuery AJAX methods, differing in `flexibility` and in `what they do with the response`.
 
-    | Point | `$.ajax()` | `$.get()` | `$.load()` |
-    |---|---|---|---|
-    | Type | The `low-level` general method | `Shorthand` for GET | A method on a `selected element` |
-    | HTTP method | `Any` — GET, POST, PUT, DELETE | `GET` only | GET, or POST if data is passed |
-    | Called on | `$` | `$` | `$("#selector")` |
-    | Response handling | Given to `your callback` | Given to `your callback` | `Inserted into the element` automatically |
-    | Options | `All` | Few | Few |
-    | Error handling | `Full` — error, complete, statusCode | Chain `.fail()` | A status argument in the callback |
-    | Loads part of a page | No | No | `Yes` — with a fragment selector |
+   | Point | `$.ajax()` | `$.get()` | `$.load()` |
+   |---|---|---|---|
+   | Type | The `low-level` general method | `Shorthand` for GET | A method on a `selected element` |
+   | HTTP method | `Any` — GET, POST, PUT, DELETE | `GET` only | GET, or POST if data is passed |
+   | Called on | `$` | `$` | `$("#selector")` |
+   | Response handling | Given to `your callback` | Given to `your callback` | `Inserted into the element` automatically |
+   | Options | `All` | Few | Few |
+   | Error handling | `Full` — error, complete, statusCode | Chain `.fail()` | A status argument in the callback |
+   | Loads part of a page | No | No | `Yes` — with a fragment selector |
 
-    `$.ajax()`
-    ```javascript
-       $.ajax({
-           url:      "getUser.php",
-           type:     "POST",
-           data:     { id: 5 },
-           dataType: "json",
-           timeout:  5000,
-           beforeSend: function () { $("#loader").show(); },
-           success:  function (r)  { $("#result").html(r.name); },
-           error:    function (xhr, status, err) {
-                         console.log("Failed : " + err);
-                     },
-           complete: function ()   { $("#loader").hide(); }
-       });
-    ```
-    - The only method giving access to `type`, `timeout`, `headers`, `beforeSend` and `contentType`. Every other jQuery AJAX method is a wrapper around it.
+   `$.ajax()`
+   ```javascript
+      $.ajax({
+          url:      "getUser.php",
+          type:     "POST",
+          data:     { id: 5 },
+          dataType: "json",
+          timeout:  5000,
+          beforeSend: function () { $("#loader").show(); },
+          success:  function (r)  { $("#result").html(r.name); },
+          error:    function (xhr, status, err) {
+                        console.log("Failed : " + err);
+                    },
+          complete: function ()   { $("#loader").hide(); }
+      });
+   ```
+   - The only method giving access to `type`, `timeout`, `headers`, `beforeSend` and `contentType`. Every other jQuery AJAX method is a wrapper around it.
 
-    `$.get()`
-    ```javascript
-       $.get("getUser.php", { id: 5 }, function (data) {
-           $("#result").html(data);
-       });
+   `$.get()`
+   ```javascript
+      $.get("getUser.php", { id: 5 }, function (data) {
+          $("#result").html(data);
+      });
 
-       // it returns a promise
-       $.get("data.json")
-        .done(function (d) { console.log(d); })
-        .fail(function ()  { console.log("error"); });
-    ```
-    ```
-       Equivalent to :
-            $.ajax({ url: "getUser.php", type: "GET",
-                     data: { id: 5 }, success: function (d) {...} });
+      // it returns a promise
+      $.get("data.json")
+       .done(function (d) { console.log(d); })
+       .fail(function ()  { console.log("error"); });
+   ```
+   ```
+      Equivalent to :
+           $.ajax({ url: "getUser.php", type: "GET",
+                    data: { id: 5 }, success: function (d) {...} });
 
-       Companions : $.post() , $.getJSON() , $.getScript()
-    ```
+      Companions : $.post() , $.getJSON() , $.getScript()
+   ```
 
-    `$.load()`
-    ```javascript
-       // load a page fragment into a div
-       $("#content").load("page.html");
+   `$.load()`
+   ```javascript
+      // load a page fragment into a div
+      $("#content").load("page.html");
 
-       // load ONLY PART of another page
-       $("#content").load("page.html #section2");
+      // load ONLY PART of another page
+      $("#content").load("page.html #section2");
 
-       // with a callback
-       $("#content").load("page.html", function (resp, status) {
-           if (status === "error")
-               $("#content").html("Could not load the content.");
-       });
-    ```
-    ```
-       THE TWO DISTINCTIVE FEATURES
+      // with a callback
+      $("#content").load("page.html", function (resp, status) {
+          if (status === "error")
+              $("#content").html("Could not load the content.");
+      });
+   ```
+   ```
+      THE TWO DISTINCTIVE FEATURES
 
-       1. It is called on an ELEMENT and INSERTS the response into
-          that element automatically - no success callback is needed
-          simply to display the result.
+      1. It is called on an ELEMENT and INSERTS the response into
+         that element automatically - no success callback is needed
+         simply to display the result.
 
-       2. It can fetch a FRAGMENT of another page. jQuery downloads
-          the WHOLE page and then keeps only the part matching the
-          selector - convenient, but the entire page still crosses
-          the network.
-    ```
+      2. It can fetch a FRAGMENT of another page. jQuery downloads
+         the WHOLE page and then keeps only the part matching the
+         selector - convenient, but the entire page still crosses
+         the network.
+   ```
 
-    The relationship
-    ```
-       $.ajax()   -  the engine
-          |
-          +--- $.get()      GET , callback
-          +--- $.post()     POST , callback
-          +--- $.getJSON()  GET , parsed as JSON
-          +--- .load()      GET , inserted into the element
+   The relationship
+   ```
+      $.ajax()   -  the engine
+         |
+         +--- $.get()      GET , callback
+         +--- $.post()     POST , callback
+         +--- $.getJSON()  GET , parsed as JSON
+         +--- .load()      GET , inserted into the element
 
-       All of them ultimately call $.ajax().
-    ```
-    - Which to use: `$.ajax()` when a POST, a timeout, custom headers or real error handling is needed; `$.get()` or `$.getJSON()` for a quick data fetch; `.load()` to drop a block of HTML into a container.
-    - The modern alternative: the browser's own `fetch()` with `async/await` needs no library at all. One difference to remember — `fetch()` does `not` treat a `404` or `500` as an error, so `res.ok` must be checked explicitly, whereas `$.ajax()` calls its `error` handler automatically.
+      All of them ultimately call $.ajax().
+   ```
+   - Which to use: `$.ajax()` when a POST, a timeout, custom headers or real error handling is needed; `$.get()` or `$.getJSON()` for a quick data fetch; `.load()` to drop a block of HTML into a container.
+   - The modern alternative: the browser's own `fetch()` with `async/await` needs no library at all. One difference to remember — `fetch()` does `not` treat a `404` or `500` as an error, so `res.ok` must be checked explicitly, whereas `$.ajax()` calls its `error` handler automatically.
 
    The common engine
    ![An asynchronous JavaScript request to the server and a partial page update when the response arrives](images/ajax-working-gfg.webp)
@@ -4140,135 +4140,135 @@ Answer: The three are all jQuery AJAX methods, differing in `flexibility` and in
 12. **How to change html attribute through html DOM?** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1163 (ET: N/A)]*, *[Investment Corporation Bangladesh Assistant Programmer 2017 compact it 1216 (ET: N/A)]*
 
 Answer: An attribute is changed through the DOM either by assigning to the matching `property` or by calling `setAttribute()`.
-    ```javascript
-       var img = document.getElementById("pic");
+  ```javascript
+     var img = document.getElementById("pic");
 
-       // 1. as a PROPERTY - shorter, and works for standard
-       //    attributes
-       img.src = "new.jpg";
-       img.alt = "New picture";
+      // 1. as a PROPERTY - shorter, and works for standard
+      //    attributes
+      img.src = "new.jpg";
+      img.alt = "New picture";
 
-       // 2. with setAttribute() - works for ANY attribute
-       img.setAttribute("src", "new.jpg");
-       img.setAttribute("data-id", "42");
-    ```
+      // 2. with setAttribute() - works for ANY attribute
+      img.setAttribute("src", "new.jpg");
+      img.setAttribute("data-id", "42");
+  ```
 
-    The methods
-    ```javascript
-       el.setAttribute("name", "value")   // set or replace
-       el.getAttribute("name")            // read - returns a STRING
-                                          // or null
-       el.removeAttribute("name")         // delete
-       el.hasAttribute("name")            // true / false
-    ```
+   The methods
+   ```javascript
+      el.setAttribute("name", "value")   // set or replace
+      el.getAttribute("name")            // read - returns a STRING
+                                         // or null
+      el.removeAttribute("name")         // delete
+      el.hasAttribute("name")            // true / false
+   ```
 
-    A complete example
-    ```html
-    <!DOCTYPE html>
-    <html>
-    <head><meta charset="UTF-8"><title>Change attribute</title></head>
-    <body>
+   A complete example
+   ```html
+   <!DOCTYPE html>
+   <html>
+   <head><meta charset="UTF-8"><title>Change attribute</title></head>
+   <body>
 
-        <img id="pic" src="old.jpg" alt="Old picture" width="150">
-        <a  id="link" href="old.html">Click here</a>
-        <input id="box" type="text" value="text">
-        <br><br>
-        <button onclick="changeAttributes()">Change</button>
+       <img id="pic" src="old.jpg" alt="Old picture" width="150">
+       <a  id="link" href="old.html">Click here</a>
+       <input id="box" type="text" value="text">
+       <br><br>
+       <button onclick="changeAttributes()">Change</button>
 
-    <script>
-        function changeAttributes() {
+   <script>
+       function changeAttributes() {
 
-            // an image
-            var img = document.getElementById("pic");
-            img.src = "new.jpg";
-            img.setAttribute("alt", "New picture");
-            img.setAttribute("width", "300");
+           // an image
+           var img = document.getElementById("pic");
+           img.src = "new.jpg";
+           img.setAttribute("alt", "New picture");
+           img.setAttribute("width", "300");
 
-            // a link
-            var link = document.getElementById("link");
-            link.href   = "https://example.com";
-            link.target = "_blank";
-            link.setAttribute("rel", "noopener noreferrer");
+           // a link
+           var link = document.getElementById("link");
+           link.href   = "https://example.com";
+           link.target = "_blank";
+           link.setAttribute("rel", "noopener noreferrer");
 
-            // a form field
-            var box = document.getElementById("box");
-            box.setAttribute("placeholder", "Enter your name");
-            box.disabled = true;             // a BOOLEAN attribute
+           // a form field
+           var box = document.getElementById("box");
+           box.setAttribute("placeholder", "Enter your name");
+           box.disabled = true;             // a BOOLEAN attribute
 
-            // remove one
-            img.removeAttribute("width");
-        }
-    </script>
+           // remove one
+           img.removeAttribute("width");
+       }
+   </script>
 
-    </body>
-    </html>
-    ```
+   </body>
+   </html>
+   ```
 
-    Property against `setAttribute()` — where they differ
-    ```
-       For most attributes they are interchangeable. Three cases
-       where they are NOT :
+   Property against `setAttribute()` — where they differ
+   ```
+      For most attributes they are interchangeable. Three cases
+      where they are NOT :
 
-       1. BOOLEAN ATTRIBUTES - checked , disabled , selected ,
-          readonly
+      1. BOOLEAN ATTRIBUTES - checked , disabled , selected ,
+         readonly
 
-            el.checked = true;                    // CORRECT
-            el.setAttribute("checked", "false");  // WRONG - the
-                 attribute's PRESENCE is what counts, so this
-                 actually CHECKS the box.
-            To uncheck : el.removeAttribute("checked") , or better
-                 el.checked = false;
+           el.checked = true;                    // CORRECT
+           el.setAttribute("checked", "false");  // WRONG - the
+                attribute's PRESENCE is what counts, so this
+                actually CHECKS the box.
+           To uncheck : el.removeAttribute("checked") , or better
+                el.checked = false;
 
-       2. value ON AN INPUT
+      2. value ON AN INPUT
 
-            el.value                  the CURRENT value, including
-                                      whatever the user typed
-            el.getAttribute("value")  the value written in the HTML -
-                                      the DEFAULT, which does not
-                                      change as the user types
+           el.value                  the CURRENT value, including
+                                     whatever the user typed
+           el.getAttribute("value")  the value written in the HTML -
+                                     the DEFAULT, which does not
+                                     change as the user types
 
-       3. class - the attribute is "class" but the property is
-          "className"
+      3. class - the attribute is "class" but the property is
+         "className"
 
-            el.className = "card active";
-            el.setAttribute("class", "card active");
-            el.classList.add("active");        // the BEST way
-            el.classList.remove("active");
-            el.classList.toggle("active");
-    ```
-    ```
-       AND href :
-            link.href                  returns the ABSOLUTE URL,
-                                       e.g. "https://site.com/a.html"
-            link.getAttribute("href")  returns exactly what was
-                                       written, e.g. "a.html"
-    ```
+           el.className = "card active";
+           el.setAttribute("class", "card active");
+           el.classList.add("active");        // the BEST way
+           el.classList.remove("active");
+           el.classList.toggle("active");
+   ```
+   ```
+      AND href :
+           link.href                  returns the ABSOLUTE URL,
+                                      e.g. "https://site.com/a.html"
+           link.getAttribute("href")  returns exactly what was
+                                      written, e.g. "a.html"
+   ```
 
-    Changing style — attribute or class
-    ```javascript
-       // one style at a time
-       el.style.color           = "red";
-       el.style.backgroundColor = "yellow";   // camelCase , NOT
-                                              // background-color
+   Changing style — attribute or class
+   ```javascript
+      // one style at a time
+      el.style.color           = "red";
+      el.style.backgroundColor = "yellow";   // camelCase , NOT
+                                             // background-color
 
-       // BETTER - change a class and keep the styling in CSS
-       el.classList.add("highlight");
-    ```
-    - Why the class approach is preferred: styling stays in the `stylesheet` where it belongs, one class can carry a dozen properties, and the change is easy to reverse with `classList.remove()`.
+      // BETTER - change a class and keep the styling in CSS
+      el.classList.add("highlight");
+   ```
+   - Why the class approach is preferred: styling stays in the `stylesheet` where it belongs, one class can carry a dozen properties, and the change is easy to reverse with `classList.remove()`.
 
-    Custom data attributes
-    ```html
-       <div id="prod" data-id="42" data-price="1500"></div>
-    ```
-    ```javascript
-       var d = document.getElementById("prod");
+   Custom data attributes
+   ```html
+      <div id="prod" data-id="42" data-price="1500"></div>
+   ```
+   ```javascript
+      var d = document.getElementById("prod");
 
-       d.dataset.id     // "42"    - the dataset API
-       d.dataset.price  // "1500"
-       d.dataset.stock = "10";     // adds data-stock="10"
-    ```
-    - Note that every attribute value is a `string`. `d.dataset.price` gives `"1500"`, so `Number()` or `parseInt()` is needed before arithmetic — otherwise `d.dataset.price + 1` produces `"15001"`.
-    - The jQuery equivalents: `$("#pic").attr("src", "new.jpg")`, `$("#pic").removeAttr("width")`, `$("#box").prop("disabled", true)` and `$("#prod").data("id")`. jQuery draws the same distinction — `attr()` for attributes, `prop()` for boolean properties.
+      d.dataset.id     // "42"    - the dataset API
+      d.dataset.price  // "1500"
+      d.dataset.stock = "10";     // adds data-stock="10"
+   ```
+   - Note that every attribute value is a `string`. `d.dataset.price` gives `"1500"`, so `Number()` or `parseInt()` is needed before arithmetic — otherwise `d.dataset.price + 1` produces `"15001"`.
+   - The jQuery equivalents: `$("#pic").attr("src", "new.jpg")`, `$("#pic").removeAttr("width")`, `$("#box").prop("disabled", true)` and `$("#prod").data("id")`. jQuery draws the same distinction — `attr()` for attributes, `prop()` for boolean properties.
 
    The tree you are changing
    ![An HTML page and its corresponding DOM tree, showing Document, HTML, Head and Body nodes with their children](images/dom-tree-gfg.webp)
@@ -4278,524 +4278,524 @@ Answer: An attribute is changed through the DOM either by assigning to the match
 13. **Suppose you've a javaScript code name as “bankScript” write the code for loading in HTML using JS.** *[Pubali Bank Ltd. Senior Officer (SD) 2018 compact it 1173 (ET: N/A)]*
 
 Answer: An external JavaScript file named `bankScript` is loaded with the `<script>` tag and its `src` attribute.
-    ```html
-       <script src="bankScript.js"></script>
-    ```
+  ```html
+     <script src="bankScript.js"></script>
+  ```
 
-    The complete page
-    ```html
-    <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <title>Bank Application</title>
+   The complete page
+   ```html
+   <!DOCTYPE html>
+   <html lang="en">
+   <head>
+       <meta charset="UTF-8">
+       <title>Bank Application</title>
 
-        <!-- external CSS -->
-        <link rel="stylesheet" href="style.css">
+       <!-- external CSS -->
+       <link rel="stylesheet" href="style.css">
 
-        <!-- external JavaScript , loaded with defer -->
-        <script src="bankScript.js" defer></script>
-    </head>
-    <body>
+       <!-- external JavaScript , loaded with defer -->
+       <script src="bankScript.js" defer></script>
+   </head>
+   <body>
 
-        <h1>Bank Application</h1>
-        <input type="text" id="amount" placeholder="Enter amount">
-        <button id="btn">Calculate Interest</button>
-        <p id="result"></p>
+       <h1>Bank Application</h1>
+       <input type="text" id="amount" placeholder="Enter amount">
+       <button id="btn">Calculate Interest</button>
+       <p id="result"></p>
 
-    </body>
-    </html>
-    ```
+   </body>
+   </html>
+   ```
 
-    `bankScript.js`
-    ```javascript
-       function calculateInterest(principal, rate, years) {
-           return (principal * rate * years) / 100;
-       }
+   `bankScript.js`
+   ```javascript
+      function calculateInterest(principal, rate, years) {
+          return (principal * rate * years) / 100;
+      }
 
-       document.addEventListener("DOMContentLoaded", function () {
+      document.addEventListener("DOMContentLoaded", function () {
 
-           document.getElementById("btn").addEventListener("click",
-               function () {
-                   var p = Number(document.getElementById("amount").value);
+          document.getElementById("btn").addEventListener("click",
+              function () {
+                  var p = Number(document.getElementById("amount").value);
 
-                   if (!p || p <= 0) {
-                       document.getElementById("result").textContent =
-                           "Please enter a valid amount";
-                       return;
-                   }
+                  if (!p || p <= 0) {
+                      document.getElementById("result").textContent =
+                          "Please enter a valid amount";
+                      return;
+                  }
 
-                   var interest = calculateInterest(p, 8, 1);
-                   document.getElementById("result").textContent =
-                       "Interest for 1 year : " + interest + " Tk";
-               });
-       });
-    ```
+                  var interest = calculateInterest(p, 8, 1);
+                  document.getElementById("result").textContent =
+                      "Interest for 1 year : " + interest + " Tk";
+              });
+      });
+   ```
 
-    Where the tag may be placed
-    ```
-       1. AT THE END OF <body>  - the traditional recommendation
-            <body>
-                ... all the HTML ...
-                <script src="bankScript.js"></script>
-            </body>
-          The HTML is parsed first, so every element already exists.
+   Where the tag may be placed
+   ```
+      1. AT THE END OF <body>  - the traditional recommendation
+           <body>
+               ... all the HTML ...
+               <script src="bankScript.js"></script>
+           </body>
+         The HTML is parsed first, so every element already exists.
 
-       2. IN <head> WITH defer  - the modern best practice
-            <script src="bankScript.js" defer></script>
-          The file downloads in PARALLEL with parsing and runs after
-          the HTML is complete. Fastest, and the DOM is ready.
+      2. IN <head> WITH defer  - the modern best practice
+           <script src="bankScript.js" defer></script>
+         The file downloads in PARALLEL with parsing and runs after
+         the HTML is complete. Fastest, and the DOM is ready.
 
-       3. IN <head> WITHOUT defer  - AVOID
-            Parsing STOPS while the file downloads and runs, so the
-            page appears later ; and getElementById returns NULL,
-            because the elements do not exist yet.
-    ```
-    ```
-       THE THREE LOADING MODES
+      3. IN <head> WITHOUT defer  - AVOID
+           Parsing STOPS while the file downloads and runs, so the
+           page appears later ; and getElementById returns NULL,
+           because the elements do not exist yet.
+   ```
+   ```
+      THE THREE LOADING MODES
 
-       <script src="a.js">          fetch and run IMMEDIATELY ;
-            parsing BLOCKS
-       <script src="a.js" async>    fetch in parallel , run AS SOON
-            AS IT ARRIVES - order between files NOT guaranteed
-       <script src="a.js" defer>    fetch in parallel , run after
-            parsing , IN ORDER
+      <script src="a.js">          fetch and run IMMEDIATELY ;
+           parsing BLOCKS
+      <script src="a.js" async>    fetch in parallel , run AS SOON
+           AS IT ARRIVES - order between files NOT guaranteed
+      <script src="a.js" defer>    fetch in parallel , run after
+           parsing , IN ORDER
 
-       Use  defer  for your own scripts that depend on the DOM ; use
-       async only for independent scripts such as analytics.
-    ```
+      Use  defer  for your own scripts that depend on the DOM ; use
+      async only for independent scripts such as analytics.
+   ```
 
-    Loading several files, and the order rule
-    ```html
-       <!-- a LIBRARY must come BEFORE the code that uses it -->
-       <script src="jquery-3.7.1.min.js"></script>
-       <script src="bankScript.js"></script>
-    ```
-    - With plain `src` or with `defer`, files execute in the order written. With `async` they do not, so a library and the code that depends on it must never both use `async`.
+   Loading several files, and the order rule
+   ```html
+      <!-- a LIBRARY must come BEFORE the code that uses it -->
+      <script src="jquery-3.7.1.min.js"></script>
+      <script src="bankScript.js"></script>
+   ```
+   - With plain `src` or with `defer`, files execute in the order written. With `async` they do not, so a library and the code that depends on it must never both use `async`.
 
-    Loading a script dynamically, from JavaScript
-    ```javascript
-       var s = document.createElement("script");
-       s.src = "bankScript.js";
-       s.onload  = function () { console.log("loaded"); };
-       s.onerror = function () { console.log("failed to load"); };
-       document.head.appendChild(s);
-    ```
+   Loading a script dynamically, from JavaScript
+   ```javascript
+      var s = document.createElement("script");
+      s.src = "bankScript.js";
+      s.onload  = function () { console.log("loaded"); };
+      s.onerror = function () { console.log("failed to load"); };
+      document.head.appendChild(s);
+   ```
 
-    As an ES6 module
-    ```html
-       <script type="module" src="bankScript.js"></script>
-    ```
-    ```javascript
-       // bankScript.js
-       export function calculateInterest(p, r, y) {
-           return (p * r * y) / 100;
-       }
+   As an ES6 module
+   ```html
+      <script type="module" src="bankScript.js"></script>
+   ```
+   ```javascript
+      // bankScript.js
+      export function calculateInterest(p, r, y) {
+          return (p * r * y) / 100;
+      }
 
-       // another file
-       import { calculateInterest } from "./bankScript.js";
-    ```
-    - Modules are `deferred by default` and have their own scope, so nothing leaks into the global namespace. They must be served over `http` or `https`, not opened as a `file://` page.
-    - Why external files are preferred to inline script: the browser `caches` the file, so it is downloaded once and reused on every page; one file serves the whole site; the HTML stays readable; and behaviour is separated from structure — the same argument that puts CSS in its own file.
+      // another file
+      import { calculateInterest } from "./bankScript.js";
+   ```
+   - Modules are `deferred by default` and have their own scope, so nothing leaks into the global namespace. They must be served over `http` or `https`, not opened as a `file://` page.
+   - Why external files are preferred to inline script: the browser `caches` the file, so it is downloaded once and reused on every page; one file serves the whole site; the HTML stays readable; and behaviour is separated from structure — the same argument that puts CSS in its own file.
 
 14. **What is closure in JavaScript? Explain with an example?** *[Bangladesh Development Bank Senior Officer (IT) 2017 compact it 1217 (ET: N/A)]*
 
 Answer: What a closure is
-    - A `closure` is a function that `remembers the variables of the scope in which it was created`, and can still use them even after that outer function has finished executing.
-    ```
-       A closure is formed whenever a function is defined INSIDE
-       another function and then used OUTSIDE it. The inner function
-       keeps a live reference to the outer function's variables -
-       they are NOT copied, and they are NOT destroyed when the
-       outer function returns.
-    ```
+  - A `closure` is a function that `remembers the variables of the scope in which it was created`, and can still use them even after that outer function has finished executing.
+  ```
+     A closure is formed whenever a function is defined INSIDE
+     another function and then used OUTSIDE it. The inner function
+     keeps a live reference to the outer function's variables -
+     they are NOT copied, and they are NOT destroyed when the
+     outer function returns.
+  ```
 
-    Example — a counter
-    ```javascript
-       function makeCounter() {
-           let count = 0;                    // a LOCAL variable
+   Example — a counter
+   ```javascript
+      function makeCounter() {
+          let count = 0;                    // a LOCAL variable
 
-           return function () {              // the inner function
-               count++;                      // it USES count
-               return count;
-           };
-       }
+          return function () {              // the inner function
+              count++;                      // it USES count
+              return count;
+          };
+      }
 
-       const c1 = makeCounter();
-       const c2 = makeCounter();
+      const c1 = makeCounter();
+      const c2 = makeCounter();
 
-       console.log(c1());     // 1
-       console.log(c1());     // 2
-       console.log(c1());     // 3
-       console.log(c2());     // 1   - a SEPARATE closure
-    ```
-    ```
-       TESTED OUTPUT :  1  2  3  1
+      console.log(c1());     // 1
+      console.log(c1());     // 2
+      console.log(c1());     // 3
+      console.log(c2());     // 1   - a SEPARATE closure
+   ```
+   ```
+      TESTED OUTPUT :  1  2  3  1
 
-       Two things this proves :
+      Two things this proves :
 
-       1. count SURVIVES after makeCounter() has returned. Normally
-          a local variable is destroyed when its function ends -
-          here it is kept alive because the returned function still
-          refers to it.
+      1. count SURVIVES after makeCounter() has returned. Normally
+         a local variable is destroyed when its function ends -
+         here it is kept alive because the returned function still
+         refers to it.
 
-       2. c1 and c2 have THEIR OWN count. Each call to makeCounter()
-          creates a NEW scope and therefore a NEW closure. This is
-          why c2() returns 1 and not 4.
-    ```
+      2. c1 and c2 have THEIR OWN count. Each call to makeCounter()
+         creates a NEW scope and therefore a NEW closure. This is
+         why c2() returns 1 and not 4.
+   ```
 
-    Example — data privacy, the main practical use
-    ```javascript
-       function createAccount(initialBalance) {
-           let balance = initialBalance;     // PRIVATE - unreachable
-                                             // from outside
+   Example — data privacy, the main practical use
+   ```javascript
+      function createAccount(initialBalance) {
+          let balance = initialBalance;     // PRIVATE - unreachable
+                                            // from outside
 
-           return {
-               deposit: function (amount) {
-                   balance += amount;
-                   return balance;
-               },
-               withdraw: function (amount) {
-                   if (amount > balance) return "Insufficient balance";
-                   balance -= amount;
-                   return balance;
-               },
-               getBalance: function () {
-                   return balance;
-               }
-           };
-       }
+          return {
+              deposit: function (amount) {
+                  balance += amount;
+                  return balance;
+              },
+              withdraw: function (amount) {
+                  if (amount > balance) return "Insufficient balance";
+                  balance -= amount;
+                  return balance;
+              },
+              getBalance: function () {
+                  return balance;
+              }
+          };
+      }
 
-       const acc = createAccount(1000);
+      const acc = createAccount(1000);
 
-       console.log(acc.deposit(500));    // 1500
-       console.log(acc.withdraw(200));   // 1300
-       console.log(acc.getBalance());    // 1300
-       console.log(acc.withdraw(5000));  // "Insufficient balance"
-       console.log(acc.balance);         // undefined  <- PRIVATE
-    ```
-    ```
-       TESTED OUTPUT : 1500 , 1300 , 1300 , "Insufficient balance" ,
-                       undefined
+      console.log(acc.deposit(500));    // 1500
+      console.log(acc.withdraw(200));   // 1300
+      console.log(acc.getBalance());    // 1300
+      console.log(acc.withdraw(5000));  // "Insufficient balance"
+      console.log(acc.balance);         // undefined  <- PRIVATE
+   ```
+   ```
+      TESTED OUTPUT : 1500 , 1300 , 1300 , "Insufficient balance" ,
+                      undefined
 
-       The last line is the point. balance CANNOT be read or written
-       directly - only the three returned functions can touch it.
-       JavaScript had no  private  keyword, and closures are how
-       ENCAPSULATION was achieved.
-    ```
+      The last line is the point. balance CANNOT be read or written
+      directly - only the three returned functions can touch it.
+      JavaScript had no  private  keyword, and closures are how
+      ENCAPSULATION was achieved.
+   ```
 
-    The classic interview trap
-    ```javascript
-       // WITH var - the wrong output
-       for (var i = 1; i <= 3; i++) {
-           setTimeout(function () { console.log(i); }, 0);
-       }
-       // prints  4  4  4
+   The classic interview trap
+   ```javascript
+      // WITH var - the wrong output
+      for (var i = 1; i <= 3; i++) {
+          setTimeout(function () { console.log(i); }, 0);
+      }
+      // prints  4  4  4
 
-       // WITH let - correct
-       for (let j = 1; j <= 3; j++) {
-           setTimeout(function () { console.log(j); }, 0);
-       }
-       // prints  1  2  3
-    ```
-    ```
-       TESTED : var gives "4 4 4" , let gives "1 2 3"
+      // WITH let - correct
+      for (let j = 1; j <= 3; j++) {
+          setTimeout(function () { console.log(j); }, 0);
+      }
+      // prints  1  2  3
+   ```
+   ```
+      TESTED : var gives "4 4 4" , let gives "1 2 3"
 
-       WHY :  var is FUNCTION-scoped, so all three callbacks close
-       over the SAME i. By the time they run, the loop has finished
-       and i is 4.
+      WHY :  var is FUNCTION-scoped, so all three callbacks close
+      over the SAME i. By the time they run, the loop has finished
+      and i is 4.
 
-       let is BLOCK-scoped, so each iteration creates a NEW binding
-       of j - three separate closures, holding 1, 2 and 3.
+      let is BLOCK-scoped, so each iteration creates a NEW binding
+      of j - three separate closures, holding 1, 2 and 3.
 
-       The pre-ES6 fix was an IIFE, which created a new scope by
-       hand :
-            for (var i = 1; i <= 3; i++) {
-                (function (n) {
-                    setTimeout(function () { console.log(n); }, 0);
-                })(i);
-            }
-    ```
+      The pre-ES6 fix was an IIFE, which created a new scope by
+      hand :
+           for (var i = 1; i <= 3; i++) {
+               (function (n) {
+                   setTimeout(function () { console.log(n); }, 0);
+               })(i);
+           }
+   ```
 
-    Where closures are used in real code
-    ```
-       PRIVATE DATA         as in createAccount above
-       FUNCTION FACTORIES   function multiplier(n) {
-                                return x => x * n;
-                            }
-                            const double = multiplier(2);
-       CALLBACKS and EVENT HANDLERS - they close over the variables
-            they need
-       THE MODULE PATTERN   an IIFE returning only a public API
-       MEMOISATION and CACHING - the cache lives in the closure
-       setTimeout , setInterval , and every asynchronous callback
-       PARTIAL APPLICATION and currying
-    ```
+   Where closures are used in real code
+   ```
+      PRIVATE DATA         as in createAccount above
+      FUNCTION FACTORIES   function multiplier(n) {
+                               return x => x * n;
+                           }
+                           const double = multiplier(2);
+      CALLBACKS and EVENT HANDLERS - they close over the variables
+           they need
+      THE MODULE PATTERN   an IIFE returning only a public API
+      MEMOISATION and CACHING - the cache lives in the closure
+      setTimeout , setInterval , and every asynchronous callback
+      PARTIAL APPLICATION and currying
+   ```
 
-    The caution
-    ```
-       A closure keeps its outer variables ALIVE, so they cannot be
-       garbage collected while the closure exists. Holding a
-       closure over a large object - a big array, a DOM node - keeps
-       that object in memory, which is a real source of MEMORY LEAKS
-       in long-running pages.
-    ```
-    - The definition to give in one sentence: `a closure is the combination of a function and the lexical environment in which it was declared`. Every JavaScript function is technically a closure; the term is used when the surrounding variables actually outlive the call that created them.
+   The caution
+   ```
+      A closure keeps its outer variables ALIVE, so they cannot be
+      garbage collected while the closure exists. Holding a
+      closure over a large object - a big array, a DOM node - keeps
+      that object in memory, which is a real source of MEMORY LEAKS
+      in long-running pages.
+   ```
+   - The definition to give in one sentence: `a closure is the combination of a function and the lexical environment in which it was declared`. Every JavaScript function is technically a closure; the term is used when the surrounding variables actually outlive the call that created them.
 
 15. **Difference among $.ajax(), $.load(), $.get().** *[Bangladesh Development Bank Senior Officer (IT) 2017 compact it 1217 (ET: N/A)]*
 
 Answer: The three are jQuery AJAX methods, differing in `flexibility` and in `what they do with the response`.
 
-    | Point | `$.ajax()` | `$.get()` | `$.load()` |
-    |---|---|---|---|
-    | Type | The `low-level` general method | `Shorthand` for GET | A method on a `selected element` |
-    | HTTP method | `Any` — GET, POST, PUT, DELETE | `GET` only | GET, or POST if data is passed |
-    | Called on | `$` | `$` | `$("#selector")` |
-    | Response | Given to `your callback` | Given to `your callback` | `Inserted into the element` automatically |
-    | Options | `All` | Few | Few |
-    | Error handling | `Full` — error, complete, statusCode | Chain `.fail()` | A status argument in the callback |
-    | Loads part of a page | No | No | `Yes` — with a fragment selector |
-    | Returns | A jqXHR promise | A jqXHR promise | The `jQuery object`, for chaining |
+   | Point | `$.ajax()` | `$.get()` | `$.load()` |
+   |---|---|---|---|
+   | Type | The `low-level` general method | `Shorthand` for GET | A method on a `selected element` |
+   | HTTP method | `Any` — GET, POST, PUT, DELETE | `GET` only | GET, or POST if data is passed |
+   | Called on | `$` | `$` | `$("#selector")` |
+   | Response | Given to `your callback` | Given to `your callback` | `Inserted into the element` automatically |
+   | Options | `All` | Few | Few |
+   | Error handling | `Full` — error, complete, statusCode | Chain `.fail()` | A status argument in the callback |
+   | Loads part of a page | No | No | `Yes` — with a fragment selector |
+   | Returns | A jqXHR promise | A jqXHR promise | The `jQuery object`, for chaining |
 
-    `$.ajax()` — the general method
-    ```javascript
-       $.ajax({
-           url:      "getUser.php",
-           type:     "POST",
-           data:     { id: 5 },
-           dataType: "json",
-           timeout:  5000,
-           beforeSend: function () { $("#loader").show(); },
-           success:  function (r) { $("#result").html(r.name); },
-           error:    function (xhr, status, err) {
-                         console.log("Failed : " + err);
-                     },
-           complete: function () { $("#loader").hide(); }
-       });
-    ```
-    - The only one of the three that exposes `type`, `timeout`, `headers`, `contentType`, `beforeSend` and `async`. Every other jQuery AJAX method is a wrapper around it.
+   `$.ajax()` — the general method
+   ```javascript
+      $.ajax({
+          url:      "getUser.php",
+          type:     "POST",
+          data:     { id: 5 },
+          dataType: "json",
+          timeout:  5000,
+          beforeSend: function () { $("#loader").show(); },
+          success:  function (r) { $("#result").html(r.name); },
+          error:    function (xhr, status, err) {
+                        console.log("Failed : " + err);
+                    },
+          complete: function () { $("#loader").hide(); }
+      });
+   ```
+   - The only one of the three that exposes `type`, `timeout`, `headers`, `contentType`, `beforeSend` and `async`. Every other jQuery AJAX method is a wrapper around it.
 
-    `$.get()` — a GET request
-    ```javascript
-       $.get("getUser.php", { id: 5 }, function (data) {
-           $("#result").html(data);
-       });
+   `$.get()` — a GET request
+   ```javascript
+      $.get("getUser.php", { id: 5 }, function (data) {
+          $("#result").html(data);
+      });
 
-       // it returns a promise
-       $.get("data.json")
-        .done(function (d) { console.log(d); })
-        .fail(function ()  { console.log("error"); })
-        .always(function () { console.log("finished"); });
-    ```
-    ```
-       Exactly equivalent to :
-            $.ajax({ url: "getUser.php", type: "GET",
-                     data: { id: 5 }, success: function (d) {...} });
+      // it returns a promise
+      $.get("data.json")
+       .done(function (d) { console.log(d); })
+       .fail(function ()  { console.log("error"); })
+       .always(function () { console.log("finished"); });
+   ```
+   ```
+      Exactly equivalent to :
+           $.ajax({ url: "getUser.php", type: "GET",
+                    data: { id: 5 }, success: function (d) {...} });
 
-       Its companions : $.post() , $.getJSON() , $.getScript()
-    ```
+      Its companions : $.post() , $.getJSON() , $.getScript()
+   ```
 
-    `$.load()` — load HTML into an element
-    ```javascript
-       $("#content").load("page.html");
+   `$.load()` — load HTML into an element
+   ```javascript
+      $("#content").load("page.html");
 
-       // load ONLY PART of another page
-       $("#content").load("page.html #section2");
+      // load ONLY PART of another page
+      $("#content").load("page.html #section2");
 
-       // with a callback
-       $("#content").load("page.html", function (resp, status) {
-           if (status === "error")
-               $("#content").html("Could not load the content.");
-       });
+      // with a callback
+      $("#content").load("page.html", function (resp, status) {
+          if (status === "error")
+              $("#content").html("Could not load the content.");
+      });
 
-       // passing data makes it a POST
-       $("#content").load("search.php", { q: "laptop" });
-    ```
-    ```
-       THE TWO THINGS THAT SET IT APART
+      // passing data makes it a POST
+      $("#content").load("search.php", { q: "laptop" });
+   ```
+   ```
+      THE TWO THINGS THAT SET IT APART
 
-       1. It is called on an ELEMENT and INSERTS the response into
-          that element automatically. No callback is needed simply
-          to display the result.
+      1. It is called on an ELEMENT and INSERTS the response into
+         that element automatically. No callback is needed simply
+         to display the result.
 
-       2. It can fetch a FRAGMENT. jQuery downloads the WHOLE page
-          and then keeps only the part matching the selector -
-          convenient, but the entire page still crosses the network.
-    ```
+      2. It can fetch a FRAGMENT. jQuery downloads the WHOLE page
+         and then keeps only the part matching the selector -
+         convenient, but the entire page still crosses the network.
+   ```
 
-    The relationship
-    ```
-       $.ajax()   -  the engine
-          |
-          +--- $.get()      GET , callback
-          +--- $.post()     POST , callback
-          +--- $.getJSON()  GET , parsed as JSON
-          +--- .load()      GET , inserted into the element
+   The relationship
+   ```
+      $.ajax()   -  the engine
+         |
+         +--- $.get()      GET , callback
+         +--- $.post()     POST , callback
+         +--- $.getJSON()  GET , parsed as JSON
+         +--- .load()      GET , inserted into the element
 
-       All three ultimately call $.ajax().
-    ```
-    - Which to use: `$.ajax()` for a POST, a timeout, custom headers or real error handling; `$.get()` or `$.getJSON()` for a quick data fetch; `.load()` to drop a block of HTML into a container.
-    - The modern replacement: the browser's own `fetch()` with `async/await` needs no library. One difference to note — `fetch()` does `not` treat a `404` or `500` as an error, so `res.ok` must be checked by hand, whereas `$.ajax()` calls its `error` handler automatically.
+      All three ultimately call $.ajax().
+   ```
+   - Which to use: `$.ajax()` for a POST, a timeout, custom headers or real error handling; `$.get()` or `$.getJSON()` for a quick data fetch; `.load()` to drop a block of HTML into a container.
+   - The modern replacement: the browser's own `fetch()` with `async/await` needs no library. One difference to note — `fetch()` does `not` treat a `404` or `500` as an error, so `res.ok` must be checked by hand, whereas `$.ajax()` calls its `error` handler automatically.
 
 16. **What is the working procedure of AJAX?** *[Agrani Bank Ltd. Senior Officer (IT) 2017 compact it 1221-1222 (ET: N/A)]*
 
 Answer: What AJAX is
-    - `AJAX` stands for `Asynchronous JavaScript and XML`. It is a technique that lets a web page `exchange data with the server and update part of itself, without reloading the whole page`.
-    ```
-       WITHOUT AJAX
-            click -> the whole page is requested -> the whole page
-            reloads -> the screen flickers and scroll position is
-            lost
+  - `AJAX` stands for `Asynchronous JavaScript and XML`. It is a technique that lets a web page `exchange data with the server and update part of itself, without reloading the whole page`.
+  ```
+     WITHOUT AJAX
+          click -> the whole page is requested -> the whole page
+          reloads -> the screen flickers and scroll position is
+          lost
 
-       WITH AJAX
-            click -> JavaScript sends a background request -> only
-            the reply data comes back -> only the relevant part of
-            the page is updated
-    ```
-    - Despite the name, `XML` is rarely used now — `JSON` replaced it — and AJAX requests need not be asynchronous, though they almost always are.
+      WITH AJAX
+           click -> JavaScript sends a background request -> only
+           the reply data comes back -> only the relevant part of
+           the page is updated
+  ```
+   - Despite the name, `XML` is rarely used now — `JSON` replaced it — and AJAX requests need not be asynchronous, though they almost always are.
 
-    The working procedure
-    ```
-    How AJAX works
+   The working procedure
+   ```
+   How AJAX works
 
-    User        Browser (JS)      XMLHttpRequest      Server        Database
-     |               |                  |                |              |
-     |-- clicks ---->|                  |                |              |
-     |               |-- create ------->|                |              |
-     |               |   open(), send() |                |              |
-     |               |                  |--- HTTP ------>|              |
-     |               |                  |   request      |-- query ---->|
-     |   THE PAGE STAYS INTERACTIVE     |                |<-- rows -----|
-     |   - the user can keep working    |                |              |
-     |               |                  |<-- JSON / XML -|              |
-     |               |<-- readyState 4 -|                |              |
-     |               |    status 200    |                |              |
-     |               |                                                  |
-     |               |-- JS updates ONLY the part of the DOM that changed
-     |<-- sees the new content, with NO full page reload ---------------|
+   User        Browser (JS)      XMLHttpRequest      Server        Database
+    |               |                  |                |              |
+    |-- clicks ---->|                  |                |              |
+    |               |-- create ------->|                |              |
+    |               |   open(), send() |                |              |
+    |               |                  |--- HTTP ------>|              |
+    |               |                  |   request      |-- query ---->|
+    |   THE PAGE STAYS INTERACTIVE     |                |<-- rows -----|
+    |   - the user can keep working    |                |              |
+    |               |                  |<-- JSON / XML -|              |
+    |               |<-- readyState 4 -|                |              |
+    |               |    status 200    |                |              |
+    |               |                                                  |
+    |               |-- JS updates ONLY the part of the DOM that changed
+    |<-- sees the new content, with NO full page reload ---------------|
 
-    The whole point: the request is ASYNCHRONOUS, so the browser never
-    blocks and the page is never reloaded.
-    ```
-    ```
-       STEP BY STEP
+   The whole point: the request is ASYNCHRONOUS, so the browser never
+   blocks and the page is never reloaded.
+   ```
+   ```
+      STEP BY STEP
 
-       1. An EVENT occurs - a click, a keystroke, a page load.
+      1. An EVENT occurs - a click, a keystroke, a page load.
 
-       2. JavaScript creates an XMLHttpRequest object (or calls
-          fetch()).
-                 var xhr = new XMLHttpRequest();
+      2. JavaScript creates an XMLHttpRequest object (or calls
+         fetch()).
+                var xhr = new XMLHttpRequest();
 
-       3. It CONFIGURES the request - the method, the URL, and
-          whether it is asynchronous.
-                 xhr.open("GET", "getData.php?id=5", true);
+      3. It CONFIGURES the request - the method, the URL, and
+         whether it is asynchronous.
+                xhr.open("GET", "getData.php?id=5", true);
 
-       4. It registers a CALLBACK to run when the state changes.
-                 xhr.onreadystatechange = function () { ... };
+      4. It registers a CALLBACK to run when the state changes.
+                xhr.onreadystatechange = function () { ... };
 
-       5. It SENDS the request. Control returns IMMEDIATELY - this
-          is what "asynchronous" means. The page stays responsive
-          and the user can carry on.
-                 xhr.send();
+      5. It SENDS the request. Control returns IMMEDIATELY - this
+         is what "asynchronous" means. The page stays responsive
+         and the user can carry on.
+                xhr.send();
 
-       6. The SERVER receives the request, runs its code, queries
-          the database, and sends back only the DATA - as JSON,
-          HTML, XML or plain text. It does NOT send a whole page.
+      6. The SERVER receives the request, runs its code, queries
+         the database, and sends back only the DATA - as JSON,
+         HTML, XML or plain text. It does NOT send a whole page.
 
-       7. When the response arrives the CALLBACK fires. It checks
-          readyState === 4 (done) and status === 200 (OK).
+      7. When the response arrives the CALLBACK fires. It checks
+         readyState === 4 (done) and status === 200 (OK).
 
-       8. JavaScript UPDATES THE DOM with the data - only the part
-          of the page that changed.
-    ```
+      8. JavaScript UPDATES THE DOM with the data - only the part
+         of the page that changed.
+   ```
 
-    The code — plain XMLHttpRequest
-    ```javascript
-       function loadData() {
-           var xhr = new XMLHttpRequest();
+   The code — plain XMLHttpRequest
+   ```javascript
+      function loadData() {
+          var xhr = new XMLHttpRequest();
 
-           xhr.onreadystatechange = function () {
-               if (xhr.readyState === 4) {          // 4 = DONE
-                   if (xhr.status === 200) {        // 200 = OK
-                       var data = JSON.parse(xhr.responseText);
-                       document.getElementById("result").textContent =
-                           data.name;
-                   } else {
-                       document.getElementById("result").textContent =
-                           "Error : " + xhr.status;
-                   }
-               }
-           };
+          xhr.onreadystatechange = function () {
+              if (xhr.readyState === 4) {          // 4 = DONE
+                  if (xhr.status === 200) {        // 200 = OK
+                      var data = JSON.parse(xhr.responseText);
+                      document.getElementById("result").textContent =
+                          data.name;
+                  } else {
+                      document.getElementById("result").textContent =
+                          "Error : " + xhr.status;
+                  }
+              }
+          };
 
-           xhr.open("GET", "getUser.php?id=5", true);
-           xhr.send();
-       }
-    ```
-    ```
-       THE FIVE readyState VALUES
+          xhr.open("GET", "getUser.php?id=5", true);
+          xhr.send();
+      }
+   ```
+   ```
+      THE FIVE readyState VALUES
 
-            0  UNSENT           open() not yet called
-            1  OPENED           open() called
-            2  HEADERS_RECEIVED
-            3  LOADING          the response is arriving
-            4  DONE             the response is complete
+           0  UNSENT           open() not yet called
+           1  OPENED           open() called
+           2  HEADERS_RECEIVED
+           3  LOADING          the response is arriving
+           4  DONE             the response is complete
 
-       Only state 4 matters in practice, and status must ALSO be
-       checked - state 4 with status 404 means the request finished
-       and FAILED.
-    ```
+      Only state 4 matters in practice, and status must ALSO be
+      checked - state 4 with status 404 means the request finished
+      and FAILED.
+   ```
 
-    The same thing with `fetch()` — the modern way
-    ```javascript
-       async function loadData() {
-           try {
-               const res = await fetch("getUser.php?id=5");
+   The same thing with `fetch()` — the modern way
+   ```javascript
+      async function loadData() {
+          try {
+              const res = await fetch("getUser.php?id=5");
 
-               if (!res.ok)                      // MUST be checked
-                   throw new Error("HTTP " + res.status);
+              if (!res.ok)                      // MUST be checked
+                  throw new Error("HTTP " + res.status);
 
-               const data = await res.json();
-               document.getElementById("result").textContent = data.name;
+              const data = await res.json();
+              document.getElementById("result").textContent = data.name;
 
-           } catch (err) {
-               document.getElementById("result").textContent =
-                   "Error : " + err.message;
-           }
-       }
-    ```
-    - The trap in `fetch()`: it does `not` reject on a `404` or `500`. The promise resolves normally, so `res.ok` must be tested explicitly — otherwise an error page is parsed as if it were data.
+          } catch (err) {
+              document.getElementById("result").textContent =
+                  "Error : " + err.message;
+          }
+      }
+   ```
+   - The trap in `fetch()`: it does `not` reject on a `404` or `500`. The promise resolves normally, so `res.ok` must be tested explicitly — otherwise an error page is parsed as if it were data.
 
-    Where AJAX is used
-    ```
-       live SEARCH SUGGESTIONS as the user types
-       FORM VALIDATION against the server - "is this username taken ?"
-       INFINITE SCROLL and "load more"
-       a chat application
-       auto-saving a draft
-       updating a cart total without leaving the page
-       dependent DROPDOWNS - choosing a district fills the thana list
-    ```
+   Where AJAX is used
+   ```
+      live SEARCH SUGGESTIONS as the user types
+      FORM VALIDATION against the server - "is this username taken ?"
+      INFINITE SCROLL and "load more"
+      a chat application
+      auto-saving a draft
+      updating a cart total without leaving the page
+      dependent DROPDOWNS - choosing a district fills the thana list
+   ```
 
-    Advantages and limitations
-    ```
-       ADVANTAGES
-         FASTER and smoother - only data crosses the network, not a
-              whole page
-         LESS BANDWIDTH and less server load
-         the page does not FLICKER and the scroll position is kept
-         a desktop-like experience
+   Advantages and limitations
+   ```
+      ADVANTAGES
+        FASTER and smoother - only data crosses the network, not a
+             whole page
+        LESS BANDWIDTH and less server load
+        the page does not FLICKER and the scroll position is kept
+        a desktop-like experience
 
-       LIMITATIONS
-         it needs JAVASCRIPT ENABLED
-         the BACK BUTTON and BOOKMARKING break unless the History
-              API is used
-         SEARCH ENGINES may not see content loaded by AJAX
-         SAME-ORIGIN POLICY blocks requests to another domain unless
-              the server sends CORS headers
-         debugging is harder, because the request is invisible in
-              the address bar
-    ```
-    - The security point that must be stated: an AJAX endpoint is a `public URL`. Anyone can call it directly with `curl`, without the page. So `authentication, authorisation and input validation must all be enforced on the server` — the fact that the only caller is your own JavaScript proves nothing.
+      LIMITATIONS
+        it needs JAVASCRIPT ENABLED
+        the BACK BUTTON and BOOKMARKING break unless the History
+             API is used
+        SEARCH ENGINES may not see content loaded by AJAX
+        SAME-ORIGIN POLICY blocks requests to another domain unless
+             the server sends CORS headers
+        debugging is harder, because the request is invisible in
+             the address bar
+   ```
+   - The security point that must be stated: an AJAX endpoint is a `public URL`. Anyone can call it directly with `curl`, without the page. So `authentication, authorisation and input validation must all be enforced on the server` — the fact that the only caller is your own JavaScript proves nothing.
 
    How AJAX works
    ![An AJAX exchange: the browser's JavaScript sends an XMLHttpRequest to the server in the background, the server returns data such as JSON, and JavaScript updates part of the page without reloading it](images/ajax-working-gfg.webp)
@@ -5780,85 +5780,85 @@ Answer: Difference between an HTTP session and HTTP cookies
 11. **It is a small price of data stored on a user's computer by the web browser while browsing a website. What we are talking about?** *[Sadharan Bima Corporation Programmer/ Assistant Programmer/Assistant Maintenance Engineer 2020 compact it 1002 (ET: DU)], [BSEC Assistant Director (MIS) 2021 compact it 938 (ET: IBA)]*
 
 Answer: The answer is a `cookie` — more precisely an `HTTP cookie`, also called a web cookie or browser cookie.
-    ```
-       DEFINITION
-       A cookie is a small piece of data - typically under 4 KB -
-       that a website sends to the browser, and that the browser
-       STORES ON THE USER'S COMPUTER and sends back with every
-       subsequent request to that site.
-    ```
+  ```
+     DEFINITION
+     A cookie is a small piece of data - typically under 4 KB -
+     that a website sends to the browser, and that the browser
+     STORES ON THE USER'S COMPUTER and sends back with every
+     subsequent request to that site.
+  ```
 
-    How it works
-    ```
-       1. The server sends it in a response header :
-            Set-Cookie: sessionId=abc123; Path=/; HttpOnly; Secure
+   How it works
+   ```
+      1. The server sends it in a response header :
+           Set-Cookie: sessionId=abc123; Path=/; HttpOnly; Secure
 
-       2. The BROWSER STORES IT on the user's machine.
+      2. The BROWSER STORES IT on the user's machine.
 
-       3. On every later request to that site the browser returns it
-          AUTOMATICALLY :
-            Cookie: sessionId=abc123
+      3. On every later request to that site the browser returns it
+         AUTOMATICALLY :
+           Cookie: sessionId=abc123
 
-       Step 3 needs no code at all - the browser attaches it by
-       itself. That automatic behaviour is the point of a cookie,
-       and it is also why CSRF attacks are possible.
-    ```
+      Step 3 needs no code at all - the browser attaches it by
+      itself. That automatic behaviour is the point of a cookie,
+      and it is also why CSRF attacks are possible.
+   ```
 
-    What cookies are used for
-    ```
-       SESSION MANAGEMENT   the main purpose. HTTP is STATELESS, so
-            a cookie carrying a SESSION ID is what lets the server
-            recognise the same user across requests - which is what
-            keeps a login alive from page to page.
-       PERSONALISATION      language , theme , currency , font size
-       TRACKING and ANALYTICS   visitor counts , time on site ;
-            THIRD-PARTY cookies follow a user across different sites
-            for advertising
-       SHOPPING CART        for a visitor who has not logged in
-       "REMEMBER ME"        a long-lived cookie so the user need not
-            log in again
-    ```
+   What cookies are used for
+   ```
+      SESSION MANAGEMENT   the main purpose. HTTP is STATELESS, so
+           a cookie carrying a SESSION ID is what lets the server
+           recognise the same user across requests - which is what
+           keeps a login alive from page to page.
+      PERSONALISATION      language , theme , currency , font size
+      TRACKING and ANALYTICS   visitor counts , time on site ;
+           THIRD-PARTY cookies follow a user across different sites
+           for advertising
+      SHOPPING CART        for a visitor who has not logged in
+      "REMEMBER ME"        a long-lived cookie so the user need not
+           log in again
+   ```
 
-    Types
-    ```
-       BY LIFETIME
-         SESSION cookie     no expiry date ; deleted when the
-              browser closes
-         PERSISTENT cookie  has Expires or Max-Age ; survives a
-              restart
+   Types
+   ```
+      BY LIFETIME
+        SESSION cookie     no expiry date ; deleted when the
+             browser closes
+        PERSISTENT cookie  has Expires or Max-Age ; survives a
+             restart
 
-       BY ORIGIN
-         FIRST-PARTY   set by the site being visited
-         THIRD-PARTY   set by another domain included in the page -
-              an advertiser. Now blocked by default in most browsers
-    ```
+      BY ORIGIN
+        FIRST-PARTY   set by the site being visited
+        THIRD-PARTY   set by another domain included in the page -
+             an advertiser. Now blocked by default in most browsers
+   ```
 
-    The security attributes
-    ```
-       Set-Cookie: sessionId=abc123; HttpOnly; Secure;
-                   SameSite=Strict; Max-Age=3600
+   The security attributes
+   ```
+      Set-Cookie: sessionId=abc123; HttpOnly; Secure;
+                  SameSite=Strict; Max-Age=3600
 
-       HttpOnly   JavaScript CANNOT read it - this limits the damage
-            of an XSS flaw
-       Secure     sent only over HTTPS
-       SameSite   controls whether it is sent on a request from
-            another site - the main CSRF defence
-    ```
+      HttpOnly   JavaScript CANNOT read it - this limits the damage
+           of an XSS flaw
+      Secure     sent only over HTTPS
+      SameSite   controls whether it is sent on a request from
+           another site - the main CSRF defence
+   ```
 
-    The related terms, so the answer is not confused with them
-    ```
-       COOKIE          up to ~4 KB , SENT TO THE SERVER with every
-            request , has an expiry date
-       localStorage    5-10 MB , NEVER sent to the server ,
-            no expiry
-       sessionStorage  5-10 MB , never sent , cleared when the TAB
-            closes
-       CACHE           stored copies of FILES - images, CSS - not
-            key-value data
-       SESSION         the data itself, stored ON THE SERVER ; the
-            cookie only carries its ID
-    ```
-    - If the question's wording — "stored on a user's computer by the web browser while browsing a website" — is matched term by term: `stored on the user's computer` and `by the browser` rule out a session, which lives on the server; `small piece of data` rules out the cache, which holds whole files. The answer is a `cookie`.
+   The related terms, so the answer is not confused with them
+   ```
+      COOKIE          up to ~4 KB , SENT TO THE SERVER with every
+           request , has an expiry date
+      localStorage    5-10 MB , NEVER sent to the server ,
+           no expiry
+      sessionStorage  5-10 MB , never sent , cleared when the TAB
+           closes
+      CACHE           stored copies of FILES - images, CSS - not
+           key-value data
+      SESSION         the data itself, stored ON THE SERVER ; the
+           cookie only carries its ID
+   ```
+   - If the question's wording — "stored on a user's computer by the web browser while browsing a website" — is matched term by term: `stored on the user's computer` and `by the browser` rule out a session, which lives on the server; `small piece of data` rules out the cache, which holds whole files. The answer is a `cookie`.
 
 ## Web Services & APIs (SOAP vs REST) (8)
 

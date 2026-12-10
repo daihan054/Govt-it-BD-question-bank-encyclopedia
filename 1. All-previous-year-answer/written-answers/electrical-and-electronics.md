@@ -28,42 +28,42 @@
 (i) Calculate the branch current I5. (ii) If the branch current I5 is measured to be 7 A, calculate the corresponding source current I0.
 
    ```
-         6 Ohm         2 Ohm         2 Ohm
-   +----/\/\/\----+---/\/\/\----+---/\/\/\----+
-   |              |             |             |
- (15 V) ^ I0   [3 Ohm]       [6 Ohm]       [4 Ohm]  v I5
-   |              |             |             |
-   +--------------+-------------+-------------+--- GND
+           6 Ohm         2 Ohm         2 Ohm
+     +----/\/\/\----+---/\/\/\----+---/\/\/\----+
+     |              |             |             |
+   (15 V) ^ I0   [3 Ohm]       [6 Ohm]       [4 Ohm]  v I5
+     |              |             |             |
+     +--------------+-------------+-------------+--- GND
    ```
 
    Answer (i): This is a ladder network, so the quickest exam method is the assumed-current (ladder) method: assume I5 = 1 A, work backwards to the source, then scale the answer for the real 15 V source.
 
    Step 1 - assume I5 = 1 A in the 4 Ohm branch
    ```
-      V across 4 Ohm          = 1 A x 4 Ohm = 4 V
-      V across the last 2 Ohm = 1 A x 2 Ohm = 2 V
-      Node voltage at 6 Ohm   = 4 + 2 = 6 V
-      Current in 6 Ohm        = 6 V / 6 Ohm = 1 A
-      Current in middle 2 Ohm = 1 + 1 = 2 A
-      V across middle 2 Ohm   = 2 A x 2 Ohm = 4 V
-      Node voltage at 3 Ohm   = 6 + 4 = 10 V
-      Current in 3 Ohm        = 10 V / 3 Ohm = 3.33 A
-      Source current I0       = 2 + 3.33 = 5.33 A      (= 16/3 A)
-      V across the 6 Ohm      = 5.33 A x 6 Ohm = 32 V
-      Source needed           = 32 + 10 = 42 V
+   V across 4 Ohm          = 1 A x 4 Ohm = 4 V
+   V across the last 2 Ohm = 1 A x 2 Ohm = 2 V
+   Node voltage at 6 Ohm   = 4 + 2 = 6 V
+   Current in 6 Ohm        = 6 V / 6 Ohm = 1 A
+   Current in middle 2 Ohm = 1 + 1 = 2 A
+   V across middle 2 Ohm   = 2 A x 2 Ohm = 4 V
+   Node voltage at 3 Ohm   = 6 + 4 = 10 V
+   Current in 3 Ohm        = 10 V / 3 Ohm = 3.33 A
+   Source current I0       = 2 + 3.33 = 5.33 A      (= 16/3 A)
+   V across the 6 Ohm      = 5.33 A x 6 Ohm = 32 V
+   Source needed           = 32 + 10 = 42 V
    ```
 
    Step 2 - scale down for the actual 15 V source
    ```
-      Scaling factor k = 15 / 42 = 0.357
-      I5 = 1 A x 0.357    = 0.357 A   (about 357 mA)
-      I0 = 5.33 A x 0.357 = 1.90 A
+   Scaling factor k = 15 / 42 = 0.357
+   I5 = 1 A x 0.357    = 0.357 A   (about 357 mA)
+   I0 = 5.33 A x 0.357 = 1.90 A
    ```
 
    Answer (ii): The network is linear, so every branch current is proportional to the source current. From Step 1 the ratio is fixed:
    ```
-      I0 / I5 = 5.33 / 1 = 16 / 3
-      I0 = (16 / 3) x I5 = (16 / 3) x 7 A = 37.33 A
+   I0 / I5 = 5.33 / 1 = 16 / 3
+   I0 = (16 / 3) x I5 = (16 / 3) x 7 A = 37.33 A
    ```
    So a branch current of I5 = 7 A needs a source current of I0 = 37.33 A (which would require a source of about 294 V).
 
@@ -235,64 +235,64 @@ Answer: The question is `incomplete` — the circuit diagram is not present. The
 5. **নিচের সার্কিটের মোট রেজিস্ট্যান্স বের করে, I_3 এর কারেন্ট বের কর।** *[BREB Junior Assistant Manager (ICT) 2021 compact it 949 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The question is `incomplete` — the circuit diagram is not present. The method for finding the total resistance and a branch current is set out below with a worked example.
-    ```
-       SERIES   : R(eq) = R1+R2+...            same current through each
-       PARALLEL : 1/R(eq) = 1/R1+1/R2+...      same voltage across each ; two resistors: R1R2/(R1+R2)
-       I(total) = V / R(total)
-       Current divider : I(R1) = I x R2/(R1+R2)
-    ```
+  ```
+     SERIES   : R(eq) = R1+R2+...            same current through each
+     PARALLEL : 1/R(eq) = 1/R1+1/R2+...      same voltage across each ; two resistors: R1R2/(R1+R2)
+     I(total) = V / R(total)
+     Current divider : I(R1) = I x R2/(R1+R2)
+  ```
 
-    Worked example
-    ```
-                     I1        R1 = 6 ohm
-            +--------/\/\/\-----------+
-            |                         |
-            |        I2   R2 = 12 ohm |
-          (+) 24 V --/\/\/\-----------+
-            |                         |
-            |        I3   R3 = 4 ohm  |
-            +--------/\/\/\-----------+
-            |                         |
-            +-------------------------+
+   Worked example
+   ```
+                    I1        R1 = 6 ohm
+           +--------/\/\/\-----------+
+           |                         |
+           |        I2   R2 = 12 ohm |
+         (+) 24 V --/\/\/\-----------+
+           |                         |
+           |        I3   R3 = 4 ohm  |
+           +--------/\/\/\-----------+
+           |                         |
+           +-------------------------+
 
-       Three resistors in PARALLEL across a 24 V source.
-       Find the total resistance and I3.
-    ```
-    Total resistance
-    ```
-       1/R(total) = 1/6 + 1/12 + 1/4
-                 = 2/12 + 1/12 + 3/12
-                 = 6/12
-       R(total)  = 12/6 = 2 ohms
-    ```
-    Total current
-    ```
-       I(total) = V/R(total) = 24/2 = 12 A
-    ```
-    The branch currents
-    ```
-       In a PARALLEL circuit every branch has the FULL 24 V across it, so
-       each branch current is found directly :
+      Three resistors in PARALLEL across a 24 V source.
+      Find the total resistance and I3.
+   ```
+   Total resistance
+   ```
+      1/R(total) = 1/6 + 1/12 + 1/4
+                = 2/12 + 1/12 + 3/12
+                = 6/12
+      R(total)  = 12/6 = 2 ohms
+   ```
+   Total current
+   ```
+      I(total) = V/R(total) = 24/2 = 12 A
+   ```
+   The branch currents
+   ```
+      In a PARALLEL circuit every branch has the FULL 24 V across it, so
+      each branch current is found directly :
 
-            I1 = 24/6  = 4 A
-            I2 = 24/12 = 2 A
-            I3 = 24/4  = 6 A
+           I1 = 24/6  = 4 A
+           I2 = 24/12 = 2 A
+           I3 = 24/4  = 6 A
 
-       Check (KCL) : 4 + 2 + 6 = 12 A = I(total)      correct
-    ```
-    Answer
-    ```
-       Total resistance R(total) = 2 ohms
-       Current I3                = 6 A
-    ```
-    Power check
-    ```
-       Delivered   : P = V I = 24 x 12 = 288 W
-       Dissipated  : 4^2 x 6 + 2^2 x 12 + 6^2 x 4
-                   = 96 + 48 + 144 = 288 W           correct
-    ```
+      Check (KCL) : 4 + 2 + 6 = 12 A = I(total)      correct
+   ```
+   Answer
+   ```
+      Total resistance R(total) = 2 ohms
+      Current I3                = 6 A
+   ```
+   Power check
+   ```
+      Delivered   : P = V I = 24 x 12 = 288 W
+      Dissipated  : 4^2 x 6 + 2^2 x 12 + 6^2 x 4
+                  = 96 + 48 + 144 = 288 W           correct
+   ```
 
-    - General procedure for any such network: redraw and mark every node, reduce the innermost series and parallel groups first working outward to a single resistance, find the total current from Ohm's law, then expand back outward using the voltage divider for series sections and the current divider for parallel ones — and verify with KCL, KVL and the power balance.
+   - General procedure for any such network: redraw and mark every node, reduce the innermost series and parallel groups first working outward to a single resistance, find the total current from Ohm's law, then expand back outward using the voltage divider for series sections and the current divider for parallel ones — and verify with KCL, KVL and the power balance.
 
 6. **Find R_{ab}?** *[BTCL Assistant Manager (Technical) 2021]*
 
@@ -302,61 +302,61 @@ Answer: (Answered in English, as required for IT topics.) The question is `incom
 
 Answer: `R_ab = 36.25 ohm`.
 
-    This looks hard at first, but the 20 ohm resistor sits in a `balanced bridge`, so it carries no current at all and can simply be removed. After that the circuit is plain series-parallel.
+   This looks hard at first, but the 20 ohm resistor sits in a `balanced bridge`, so it carries no current at all and can simply be removed. After that the circuit is plain series-parallel.
 
-    Step 1 — redraw and name the nodes
-    ```
-       a --[25]-- X ----[10]---- M ----[20]---- N
-                  |              |              |
-                  +----[30]------|--------------+
-                                [5]            [15]
-                                 |              |
-       b ----------------------- + ------------ +
-    ```
-    - `X` is the node just after the 25 ohm resistor.
-    - From `X` there are two ways down to `b`: through `10 + 5`, and through `30 + 15`.
-    - The 20 ohm resistor bridges the midpoints `M` and `N` of those two paths.
+   Step 1 — redraw and name the nodes
+   ```
+      a --[25]-- X ----[10]---- M ----[20]---- N
+                 |              |              |
+                 +----[30]------|--------------+
+                               [5]            [15]
+                                |              |
+      b ----------------------- + ------------ +
+   ```
+   - `X` is the node just after the 25 ohm resistor.
+   - From `X` there are two ways down to `b`: through `10 + 5`, and through `30 + 15`.
+   - The 20 ohm resistor bridges the midpoints `M` and `N` of those two paths.
 
-    Step 2 — test whether the bridge is balanced
-    ```
-       A Wheatstone bridge is balanced when the two arm ratios are equal:
+   Step 2 — test whether the bridge is balanced
+   ```
+      A Wheatstone bridge is balanced when the two arm ratios are equal:
 
-            10 / 5  =  2
-            30 / 15 =  2        equal  ->  BALANCED
-    ```
-    - When the ratios match, `M` and `N` sit at exactly the same voltage. No voltage difference means no current, so the 20 ohm bridge resistor can be deleted (or short-circuited — either choice gives the same answer).
+           10 / 5  =  2
+           30 / 15 =  2        equal  ->  BALANCED
+   ```
+   - When the ratios match, `M` and `N` sit at exactly the same voltage. No voltage difference means no current, so the 20 ohm bridge resistor can be deleted (or short-circuited — either choice gives the same answer).
 
-    Step 3 — reduce the remaining network
-    ```
-       Left path  : 10 + 5  = 15 ohm
-       Right path : 30 + 15 = 45 ohm
+   Step 3 — reduce the remaining network
+   ```
+      Left path  : 10 + 5  = 15 ohm
+      Right path : 30 + 15 = 45 ohm
 
-       The two paths are in parallel between X and b:
+      The two paths are in parallel between X and b:
 
-            15 x 45       675
-            --------  =  -----  =  11.25 ohm
-            15 + 45        60
-    ```
+           15 x 45       675
+           --------  =  -----  =  11.25 ohm
+           15 + 45        60
+   ```
 
-    Step 4 — add the series 25 ohm
-    ```
-       R_ab = 25 + 11.25 = 36.25 ohm
-    ```
+   Step 4 — add the series 25 ohm
+   ```
+      R_ab = 25 + 11.25 = 36.25 ohm
+   ```
 
-    Proof that the bridge really is balanced (optional check)
-    ```
-       Put 1 V across X and b, with the 20 ohm still in place.
+   Proof that the bridge really is balanced (optional check)
+   ```
+      Put 1 V across X and b, with the 20 ohm still in place.
 
-       Left  divider : V_M = 1 x 5/(10+5)   = 0.3333 V
-       Right divider : V_N = 1 x 15/(30+15) = 0.3333 V
+      Left  divider : V_M = 1 x 5/(10+5)   = 0.3333 V
+      Right divider : V_N = 1 x 15/(30+15) = 0.3333 V
 
-       V_M - V_N = 0  ->  current through the 20 ohm = 0/20 = 0 A
-    ```
+      V_M - V_N = 0  ->  current through the 20 ohm = 0/20 = 0 A
+   ```
 
-    Points to note
-    - Always check for a balanced bridge **before** starting delta-star (Y-\Delta) conversion — it turns a long problem into a two-line one.
-    - If the ratios had **not** matched, the 20 ohm would carry current and you would need `delta-to-star conversion` or node analysis instead.
-    - The 25 ohm is in series with everything else, so it is simply added at the end; a common mistake is to include it inside the parallel combination.
+   Points to note
+   - Always check for a balanced bridge **before** starting delta-star (Y-\Delta) conversion — it turns a long problem into a two-line one.
+   - If the ratios had **not** matched, the 20 ohm would carry current and you would need `delta-to-star conversion` or node analysis instead.
+   - The 25 ohm is in series with everything else, so it is simply added at the end; a common mistake is to include it inside the parallel combination.
 
 ### AC-DC Conversion & Transformers (4)
 
@@ -596,84 +596,84 @@ Answer: (Answered in English, as required for IT topics.) Part 1 — Audio frequ
 
 Answer: The question is `incomplete` — only the topic "BREB power transmission interrupt related" was recorded, not the question itself. `BREB` is the Bangladesh Rural Electrification Board, so the subject is `interruptions in power transmission and distribution`, which is covered below.
 
-    ```
-       Types   : MOMENTARY (<5 min, cleared by a RECLOSER) , SUSTAINED (>5 min, needs a crew) ,
-                 PLANNED (announced) , UNPLANNED (fault/storm/failure) ,
-                 LOAD SHEDDING (deliberate, generation less than demand)
+   ```
+      Types   : MOMENTARY (<5 min, cleared by a RECLOSER) , SUSTAINED (>5 min, needs a crew) ,
+                PLANNED (announced) , UNPLANNED (fault/storm/failure) ,
+                LOAD SHEDDING (deliberate, generation less than demand)
 
-       Causes  : NATURAL (storm, lightning, flood, fallen tree, pollution) ,
-                 EQUIPMENT (transformer/insulator/conductor/breaker failure, ageing) ,
-                 ELECTRICAL (short circuit, overload, over/under-voltage) ,
-                 OPERATIONAL (switching error, maintenance) ,
-                 EXTERNAL (vehicle hit, cable damage, theft) ,
-                 SYSTEM (generation shortfall, cascading trip / grid collapse)
+      Causes  : NATURAL (storm, lightning, flood, fallen tree, pollution) ,
+                EQUIPMENT (transformer/insulator/conductor/breaker failure, ageing) ,
+                ELECTRICAL (short circuit, overload, over/under-voltage) ,
+                OPERATIONAL (switching error, maintenance) ,
+                EXTERNAL (vehicle hit, cable damage, theft) ,
+                SYSTEM (generation shortfall, cascading trip / grid collapse)
 
-       Faults  : SYMMETRICAL (3-phase, ~5%, most severe but simplest) ;
-                 UNSYMMETRICAL (~95%) - L-G commonest (~70%), L-L (~15%), L-L-G (~10%)
-    ```
+      Faults  : SYMMETRICAL (3-phase, ~5%, most severe but simplest) ;
+                UNSYMMETRICAL (~95%) - L-G commonest (~70%), L-L (~15%), L-L-G (~10%)
+   ```
 
-    Protection that clears a fault
-    ```
-       RELAY (over-current, differential, distance, earth-fault) detects the fault and commands the breaker
-       CIRCUIT BREAKER (oil, air-blast, SF6, vacuum) interrupts the fault current
-       RECLOSER re-closes automatically after a transient fault (tries about 3 times)
-       ISOLATOR gives visible off-load disconnection ; LIGHTNING ARRESTER diverts surges ; EARTH WIRE shields phase conductors
-    ```
+   Protection that clears a fault
+   ```
+      RELAY (over-current, differential, distance, earth-fault) detects the fault and commands the breaker
+      CIRCUIT BREAKER (oil, air-blast, SF6, vacuum) interrupts the fault current
+      RECLOSER re-closes automatically after a transient fault (tries about 3 times)
+      ISOLATOR gives visible off-load disconnection ; LIGHTNING ARRESTER diverts surges ; EARTH WIRE shields phase conductors
+   ```
 
-    Reliability indices
-    ```
-       SAIFI = interruptions / customers served      -> how OFTEN supply is lost
-       SAIDI = customer-minutes lost / customers     -> how LONG it is lost
-       CAIDI = SAIDI / SAIFI                          -> average length of one interruption
-       ASAI  = available hours / demanded hours x 100 %
-    ```
+   Reliability indices
+   ```
+      SAIFI = interruptions / customers served      -> how OFTEN supply is lost
+      SAIDI = customer-minutes lost / customers     -> how LONG it is lost
+      CAIDI = SAIDI / SAIFI                          -> average length of one interruption
+      ASAI  = available hours / demanded hours x 100 %
+   ```
 
-    - Reducing interruptions: `prevention` (tree trimming, insulator cleaning, replacing ageing conductor), `design` (ring-main/mesh instead of radial feeders, underground cable in storm-prone areas), `protection` (graded relay settings, auto-reclosers), `automation` (SCADA, smart meters), and `management` (outage management system, stocked spares, trained crews).
+   - Reducing interruptions: `prevention` (tree trimming, insulator cleaning, replacing ageing conductor), `design` (ring-main/mesh instead of radial feeders, underground cable in storm-prone areas), `protection` (graded relay settings, auto-reclosers), `automation` (SCADA, smart meters), and `management` (outage management system, stocked spares, trained crews).
 
-    - For BREB specifically, the network is `largely rural and radial`, with long 11 kV/33 kV feeders, so one fault far from the substation can black out a wide area — which is why rural electrification concentrates on `auto-reclosers, feeder sectionalising and right-of-way clearance` rather than costly undergrounding.
+   - For BREB specifically, the network is `largely rural and radial`, with long 11 kV/33 kV feeders, so one fault far from the substation can black out a wide area — which is why rural electrification concentrates on `auto-reclosers, feeder sectionalising and right-of-way clearance` rather than costly undergrounding.
 
 3. **EEE related 3 math question.** *[BREB Assistant General Manager (IT) 2021 compact it 935 (ET: N/A)]*
 
 Answer: The question is `incomplete` — only "EEE related 3 math question" was recorded, not the three problems. The three topics such a paper usually draws from are worked below.
 
-    Problem 1 — DC network: find the total resistance and branch currents
-    ```
-            +---[ 4 ohm ]---+---[ 6 ohm ]---+
-            |               |               |
-          (+) 24 V      [ 12 ohm ]          |
-            |               |               |
-            +---------------+---------------+
+   Problem 1 — DC network: find the total resistance and branch currents
+   ```
+           +---[ 4 ohm ]---+---[ 6 ohm ]---+
+           |               |               |
+         (+) 24 V      [ 12 ohm ]          |
+           |               |               |
+           +---------------+---------------+
 
-       R(p) = (12 x 6)/(12 + 6) = 4 ohms          R(total) = 4 + 4 = 8 ohms
-       I = V/R = 24/8 = 3 A                       V(p) = 3 x 4 = 12 V
-       I(12) = 12/12 = 1 A ,  I(6) = 12/6 = 2 A   Check (KCL) : 1 + 2 = 3 A
-       P = V I = 24 x 3 = 72 W                    Check : 3^2x4 + 1^2x12 + 2^2x6 = 72 W
-    ```
+      R(p) = (12 x 6)/(12 + 6) = 4 ohms          R(total) = 4 + 4 = 8 ohms
+      I = V/R = 24/8 = 3 A                       V(p) = 3 x 4 = 12 V
+      I(12) = 12/12 = 1 A ,  I(6) = 12/6 = 2 A   Check (KCL) : 1 + 2 = 3 A
+      P = V I = 24 x 3 = 72 W                    Check : 3^2x4 + 1^2x12 + 2^2x6 = 72 W
+   ```
 
-    Problem 2 — AC series RLC: R = 30 ohm, L = 0.1 H, C = 100 uF, V = 230 V at 50 Hz. Find Z, I, pf.
-    ```
-       X(L) = 2 pi f L = 31.42 ohms            X(C) = 1/(2 pi f C) = 31.83 ohms
-       X = X(L) - X(C) = -0.41 ohms (slightly capacitive)
-       Z = sqrt(R^2 + X^2) = 30.003 ohms       I = V/Z = 230/30.003 = 7.666 A
-       pf = R/Z = 0.9999 leading ,  theta = arctan(X/R) = -0.78 deg
-       P = VI cos(theta) = 1763 W ,  S = VI = 1763 VA ,  Q = VI sin(theta) = -24 VAR
-       f(r) = 1/(2 pi sqrt(LC)) = 50.33 Hz  -> supply is almost at resonance, hence pf near 1
-    ```
+   Problem 2 — AC series RLC: R = 30 ohm, L = 0.1 H, C = 100 uF, V = 230 V at 50 Hz. Find Z, I, pf.
+   ```
+      X(L) = 2 pi f L = 31.42 ohms            X(C) = 1/(2 pi f C) = 31.83 ohms
+      X = X(L) - X(C) = -0.41 ohms (slightly capacitive)
+      Z = sqrt(R^2 + X^2) = 30.003 ohms       I = V/Z = 230/30.003 = 7.666 A
+      pf = R/Z = 0.9999 leading ,  theta = arctan(X/R) = -0.78 deg
+      P = VI cos(theta) = 1763 W ,  S = VI = 1763 VA ,  Q = VI sin(theta) = -24 VAR
+      f(r) = 1/(2 pi sqrt(LC)) = 50.33 Hz  -> supply is almost at resonance, hence pf near 1
+   ```
 
-    Problem 3 — transformer: 2200/220 V, 50 Hz, 10 kVA. Find turns ratio and rated currents.
-    ```
-       a = V1/V2 = 2200/220 = 10 : 1
-       I1 = S/V1 = 10000/2200 = 4.545 A       I2 = S/V2 = 10000/220 = 45.45 A
-       Check : I1/I2 = 1/10 = 1/a       correct
-    ```
+   Problem 3 — transformer: 2200/220 V, 50 Hz, 10 kVA. Find turns ratio and rated currents.
+   ```
+      a = V1/V2 = 2200/220 = 10 : 1
+      I1 = S/V1 = 10000/2200 = 4.545 A       I2 = S/V2 = 10000/220 = 45.45 A
+      Check : I1/I2 = 1/10 = 1/a       correct
+   ```
 
-    Formulas these rest on
-    ```
-       DC       : V=IR , P=VI=I^2R=V^2/R , series R=R1+R2 , parallel 1/R=1/R1+1/R2 , KCL/KVL
-       AC       : X(L)=2 pi f L , X(C)=1/(2 pi f C) , Z=sqrt(R^2+X^2) , pf=R/Z , P=VIcos(theta) , f(r)=1/(2 pi sqrt(LC))
-       Machines : f=PN/120 , Ns=120f/P , s=(Ns-N)/Ns , a=V1/V2=N1/N2=I2/I1
-    ```
-    - The habit that earns marks: write the formula, substitute with units, compute, then verify — KCL/power balance for DC, P=I^2R for AC, ratio check for machines.
+   Formulas these rest on
+   ```
+      DC       : V=IR , P=VI=I^2R=V^2/R , series R=R1+R2 , parallel 1/R=1/R1+1/R2 , KCL/KVL
+      AC       : X(L)=2 pi f L , X(C)=1/(2 pi f C) , Z=sqrt(R^2+X^2) , pf=R/Z , P=VIcos(theta) , f(r)=1/(2 pi sqrt(LC))
+      Machines : f=PN/120 , Ns=120f/P , s=(Ns-N)/Ns , a=V1/V2=N1/N2=I2/I1
+   ```
+   - The habit that earns marks: write the formula, substitute with units, compute, then verify — KCL/power balance for DC, P=I^2R for AC, ratio check for machines.
 
 ### Protection Devices (Fuse, MCB, Relay, Breaker) (2)
 
@@ -743,29 +743,29 @@ Answer: All three are protection or control devices, but each does a different j
 
 Answer: Both store electrical energy, but in different ways — a `battery` stores it chemically, a `capacitor` stores it in an electric field.
 
-    `Battery` — two electrodes and an electrolyte; energy is stored as `chemical` energy, released by a reaction that drives electrons round the circuit. Supplies a nearly `steady voltage` for a long time; charges and discharges slowly; the chemistry wears out after a few hundred to a few thousand cycles.
-    ```
-       Energy stored = capacity (Ah) x voltage (V)
-    ```
+   `Battery` — two electrodes and an electrolyte; energy is stored as `chemical` energy, released by a reaction that drives electrons round the circuit. Supplies a nearly `steady voltage` for a long time; charges and discharges slowly; the chemistry wears out after a few hundred to a few thousand cycles.
+   ```
+      Energy stored = capacity (Ah) x voltage (V)
+   ```
 
-    `Capacitor` — two conducting plates separated by a dielectric; energy is stored `physically` as separated charge in an electric field, with no chemical reaction. Charges/discharges in `microseconds`, so it can deliver very high power briefly; voltage falls exponentially as it discharges; survives millions of cycles.
-    ```
-       Q = C . V              Energy = (1/2) C V^2
-    ```
+   `Capacitor` — two conducting plates separated by a dielectric; energy is stored `physically` as separated charge in an electric field, with no chemical reaction. Charges/discharges in `microseconds`, so it can deliver very high power briefly; voltage falls exponentially as it discharges; survives millions of cycles.
+   ```
+      Q = C . V              Energy = (1/2) C V^2
+   ```
 
-    | Point | Battery | Capacitor |
-    |---|---|---|
-    | Form of storage | Chemical energy | Electric field (separated charge) |
-    | Energy density | High | Very low |
-    | Power density | Low — releases slowly | Very high — releases instantly |
-    | Charge / discharge time | Minutes to hours | Microseconds to seconds |
-    | Output voltage | Nearly constant until exhausted | Falls exponentially at once |
-    | Cycle life | Hundreds to a few thousand | Millions; essentially unlimited |
-    | Self-discharge | Slow, weeks or months | Fast, minutes to hours |
-    | Used in | Powering a device for hours | Smoothing, filtering, timing, coupling, camera flash |
+   | Point | Battery | Capacitor |
+   |---|---|---|
+   | Form of storage | Chemical energy | Electric field (separated charge) |
+   | Energy density | High | Very low |
+   | Power density | Low — releases slowly | Very high — releases instantly |
+   | Charge / discharge time | Minutes to hours | Microseconds to seconds |
+   | Output voltage | Nearly constant until exhausted | Falls exponentially at once |
+   | Cycle life | Hundreds to a few thousand | Millions; essentially unlimited |
+   | Self-discharge | Slow, weeks or months | Fast, minutes to hours |
+   | Used in | Powering a device for hours | Smoothing, filtering, timing, coupling, camera flash |
 
-    - `Battery` powers phones, laptops, UPS and vehicle starting; `capacitor` smooths ripple, couples/decouples amplifier stages, times a 555 circuit, tunes a radio and fires a camera flash.
-    - A `supercapacitor` sits between the two: energy density well above an ordinary capacitor but still below a battery, with the capacitor's fast charging and near-unlimited cycle life — used for regenerative braking and short-term backup, where a battery would wear out too quickly.
+   - `Battery` powers phones, laptops, UPS and vehicle starting; `capacitor` smooths ripple, couples/decouples amplifier stages, times a 555 circuit, tunes a radio and fires a camera flash.
+   - A `supercapacitor` sits between the two: energy density well above an ordinary capacitor but still below a battery, with the capacitor's fast charging and near-unlimited cycle life — used for regenerative braking and short-term backup, where a battery would wear out too quickly.
 
 ## Transistors (BJT & FET) (9)
 
@@ -1189,22 +1189,22 @@ Answer: (Answered in English, as required for IT topics.) For a transistor, Kirc
 (i) If the current through the diode branch is I0 = 20 mA, calculate the output voltage V0. (ii) Explain why two diodes are connected in parallel in this circuit.
 
    ```
-       R = 330 Ohm     I0 = 20 mA
-                         ----->
-   +----/\/\/\-------+---------+---------o
-   |                 |         |
- (12 V)             D1        D2        V0
-   |                 |         |
-   +-----------------+---------+---------o
+         R = 330 Ohm     I0 = 20 mA
+                           ----->
+     +----/\/\/\-------+---------+---------o
+     |                 |         |
+   (12 V)             D1        D2        V0
+     |                 |         |
+     +-----------------+---------+---------o
    ```
 
    Answer (i): The source, the resistor and the parallel diode branch form one series loop, so apply KVL around that loop.
    ```
-      E  = I0 x R + V0
-      V0 = E - I0 x R
-         = 12 V - (20 x 10^-3 A x 330 Ohm)
-         = 12 V - 6.6 V
-      V0 = 5.4 V
+   E  = I0 x R + V0
+   V0 = E - I0 x R
+      = 12 V - (20 x 10^-3 A x 330 Ohm)
+      = 12 V - 6.6 V
+   V0 = 5.4 V
    ```
    The drop across the resistor is 6.6 V, so 5.4 V appears across the parallel diode branch as the output voltage.  <!-- verify -->
 
@@ -1463,15 +1463,15 @@ Answer: The output is a triangular wave that rises to `+2.5 V` on the positive h
         0 |--/----\------/----\----  t
      -0.7 |________\____/______\___    negative half: clipped flat
           |         \__/        \__    (Zener forward biased, ~0.7 V)
-    ```
-    - The positive half keeps its triangular shape; the negative half is a flat line at about `-0.7 V`.
+   ```
+   - The positive half keeps its triangular shape; the negative half is a flat line at about `-0.7 V`.
 
    Peak values at a glance
    ```
-      Input peak        Output
-      -----------       ------------------------------------------
-        +5 V            +2.5 V   (clean triangle, no clipping)
-        -5 V            -0.7 V   (clipped by forward-biased Zener)
+   Input peak        Output
+   -----------       ------------------------------------------
+   +5 V            +2.5 V   (clean triangle, no clipping)
+   -5 V            -0.7 V   (clipped by forward-biased Zener)
    ```
 
    Points to note

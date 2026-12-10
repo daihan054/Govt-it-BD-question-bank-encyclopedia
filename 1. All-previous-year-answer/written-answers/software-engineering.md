@@ -366,43 +366,43 @@ Answer: `SDLC` — the `Software Development Life Cycle` — is the structured p
 Answer: (Answered in English, as required for IT topics.) What the Spiral model is
     - The `Spiral model`, proposed by Barry Boehm in 1986, combines the ordered phases of the Waterfall model with the repetition of iterative development, and adds one thing neither of them has: `explicit risk analysis in every cycle`. The project spirals outward, each loop producing a more complete product.
 
-    Diagram
-    ```
-            cost / progress increases OUTWARD ->
+   Diagram
+   ```
+           cost / progress increases OUTWARD ->
 
-                  +---------------------------+
-                  |   Quadrant 1  |  Quadrant 2|
-                  |  OBJECTIVES   |    RISK    |
-                  |               |  ANALYSIS  |
-                  +---------------+------------+
-                  |   Quadrant 4  |  Quadrant 3|
-                  |     PLAN      | DEVELOP &  |
-                  |  next cycle   |    TEST    |
-                  +---------------------------+
+                 +---------------------------+
+                 |   Quadrant 1  |  Quadrant 2|
+                 |  OBJECTIVES   |    RISK    |
+                 |               |  ANALYSIS  |
+                 +---------------+------------+
+                 |   Quadrant 4  |  Quadrant 3|
+                 |     PLAN      | DEVELOP &  |
+                 |  next cycle   |    TEST    |
+                 +---------------------------+
 
-       Loop 1 : concept          -> prototype 1
-       Loop 2 : requirements     -> prototype 2
-       Loop 3 : design           -> prototype 3
-       Loop 4 : build and test   -> the release
-    ```
-    ![The spiral model drawn as a spiral through four quadrants: determine objectives and alternatives, identify and resolve risks by building a prototype, develop and verify the next level product, and plan the next iteration](images/spiral-model.webp)
+      Loop 1 : concept          -> prototype 1
+      Loop 2 : requirements     -> prototype 2
+      Loop 3 : design           -> prototype 3
+      Loop 4 : build and test   -> the release
+   ```
+   ![The spiral model drawn as a spiral through four quadrants: determine objectives and alternatives, identify and resolve risks by building a prototype, develop and verify the next level product, and plan the next iteration](images/spiral-model.webp)
 
-    *The spiral grows outward: each loop costs more than the last but also removes more risk, and the project only continues to the next loop if the risk analysis says it should. (Diagram: GeeksforGeeks, "Software Engineering — Spiral Model".)*
+   *The spiral grows outward: each loop costs more than the last but also removes more risk, and the project only continues to the next loop if the risk analysis says it should. (Diagram: GeeksforGeeks, "Software Engineering — Spiral Model".)*
 
-    The four quadrants of every loop
-    - `Determine objectives` — fix goals, alternatives and constraints for this cycle (cost, schedule, interfaces).
-    - `Identify and resolve risks` — the defining step. List risks (unclear requirements, unproven technology, a performance target); build a prototype or benchmark to settle each. A risk that cannot be resolved can stop the project here, before more money is spent.
-    - `Develop and verify` — build and test this level: a prototype in early loops, real code later.
-    - `Plan the next iteration` — the customer reviews the result and the next cycle is planned.
+   The four quadrants of every loop
+   - `Determine objectives` — fix goals, alternatives and constraints for this cycle (cost, schedule, interfaces).
+   - `Identify and resolve risks` — the defining step. List risks (unclear requirements, unproven technology, a performance target); build a prototype or benchmark to settle each. A risk that cannot be resolved can stop the project here, before more money is spent.
+   - `Develop and verify` — build and test this level: a prototype in early loops, real code later.
+   - `Plan the next iteration` — the customer reviews the result and the next cycle is planned.
 
-    Advantages
-    - `Risk is handled explicitly` — the only classical model that does; suited to large, expensive, uncertain projects.
-    - Requirements can be `refined at every loop`; the customer reviews after every cycle; a doomed project can be `stopped early`, before full expenditure.
+   Advantages
+   - `Risk is handled explicitly` — the only classical model that does; suited to large, expensive, uncertain projects.
+   - Requirements can be `refined at every loop`; the customer reviews after every cycle; a doomed project can be `stopped early`, before full expenditure.
 
-    Disadvantages
-    - `Expensive` and `complex to manage`, so unsuitable for small projects; depends on `expert risk assessors`; the number of loops is not fixed, so cost/schedule are hard to predict.
+   Disadvantages
+   - `Expensive` and `complex to manage`, so unsuitable for small projects; depends on `expert risk assessors`; the number of loops is not fixed, so cost/schedule are hard to predict.
 
-    - Distinguishing feature: Spiral is `risk-driven` (Waterfall is document-driven, Agile is customer-driven) — it decides what to do next by asking `which risk is largest`. Used for large, high-cost systems — defence, aerospace, core banking.
+   - Distinguishing feature: Spiral is `risk-driven` (Waterfall is document-driven, Agile is customer-driven) — it decides what to do next by asking `which risk is largest`. Used for large, high-cost systems — defence, aerospace, core banking.
 
 10. **Which software development model is more suitable when a company has only a few months to complete a project: Agile or Waterfall? Justify your answer.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 437]]*
 
@@ -471,47 +471,47 @@ Answer: Chosen approach: the `Incremental approach` — the requirement is to "d
 Answer: The steps of `SDLC` — the Software Development Life Cycle.
     ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
 
-    *Each phase hands a finished deliverable to the next one, so the life cycle is a chain and not a loop. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+   *Each phase hands a finished deliverable to the next one, so the life cycle is a chain and not a loop. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
 
-    1. Planning and feasibility study
-    - Fix the scope, budget, schedule and team. Check `technical`, `economic`, `operational`, `schedule` and `legal` feasibility.
-    - Output: project plan, feasibility report.
+   1. Planning and feasibility study
+   - Fix the scope, budget, schedule and team. Check `technical`, `economic`, `operational`, `schedule` and `legal` feasibility.
+   - Output: project plan, feasibility report.
 
-    2. Requirement analysis
-    - Collect what the users need — interviews, questionnaires, observation, study of existing documents. Separate `functional` from `non-functional` requirements.
-    - Output: `SRS`, signed off by the customer.
+   2. Requirement analysis
+   - Collect what the users need — interviews, questionnaires, observation, study of existing documents. Separate `functional` from `non-functional` requirements.
+   - Output: `SRS`, signed off by the customer.
 
-    3. Design
-    - Decide how it will be built. `High-level design` fixes the architecture, modules and database schema; `low-level design` fixes algorithms, interfaces and screens.
-    - Output: design document, ER diagram, DFD, UML diagrams.
+   3. Design
+   - Decide how it will be built. `High-level design` fixes the architecture, modules and database schema; `low-level design` fixes algorithms, interfaces and screens.
+   - Output: design document, ER diagram, DFD, UML diagrams.
 
-    4. Coding — implementation
-    - Write the code module by module against the design, following coding standards, under version control.
-    - Output: source code, unit-tested modules.
+   4. Coding — implementation
+   - Write the code module by module against the design, following coding standards, under version control.
+   - Output: source code, unit-tested modules.
 
-    5. Testing
-    ```
-       UNIT         each module alone         by developers
-       INTEGRATION  modules working together  by developers
-       SYSTEM       whole product vs the SRS  by the QA team
-       ACCEPTANCE   business fitness          by the CUSTOMER
-    ```
-    - Output: test reports and a stable build.
+   5. Testing
+   ```
+      UNIT         each module alone         by developers
+      INTEGRATION  modules working together  by developers
+      SYSTEM       whole product vs the SRS  by the QA team
+      ACCEPTANCE   business fitness          by the CUSTOMER
+   ```
+   - Output: test reports and a stable build.
 
-    6. Deployment
-    - Install in the live environment, migrate data, train users, go live. The release may be `direct`, `parallel`, `pilot` or `phased`.
-    - Output: the running system.
+   6. Deployment
+   - Install in the live environment, migrate data, train users, go live. The release may be `direct`, `parallel`, `pilot` or `phased`.
+   - Output: the running system.
 
-    7. Maintenance
-    ```
-       CORRECTIVE  fix defects found in use
-       ADAPTIVE    adjust to a new OS , database or law
-       PERFECTIVE  add features , improve performance
-       PREVENTIVE  restructure to avoid future trouble
-    ```
-    - Maintenance takes `60 to 80 per cent` of the total lifetime cost.
+   7. Maintenance
+   ```
+      CORRECTIVE  fix defects found in use
+      ADAPTIVE    adjust to a new OS , database or law
+      PERFECTIVE  add features , improve performance
+      PREVENTIVE  restructure to avoid future trouble
+   ```
+   - Maintenance takes `60 to 80 per cent` of the total lifetime cost.
 
-    - Two facts worth adding. The `number of phases` quoted varies between books — 5, 6 or 7 — because planning and feasibility are sometimes merged, and deployment is sometimes folded into maintenance. And the same phases are arranged differently by different `models`: Waterfall runs them once in strict order, Incremental repeats them per release, Spiral adds risk analysis each loop, and Agile compresses the whole cycle into a 1–4 week sprint.
+   - Two facts worth adding. The `number of phases` quoted varies between books — 5, 6 or 7 — because planning and feasibility are sometimes merged, and deployment is sometimes folded into maintenance. And the same phases are arranged differently by different `models`: Waterfall runs them once in strict order, Incremental repeats them per release, Spiral adds risk analysis each loop, and Agile compresses the whole cycle into a 1–4 week sprint.
 
 13. **(d) Compare Agile model and Waterfall model of software development. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 337]]*
 
@@ -533,19 +533,19 @@ Answer: The steps of `SDLC` — the Software Development Life Cycle.
 | **Best when** | requirements are stable and well understood; regulated or safety-critical work | requirements are unclear or changing; the market moves fast |
 | **Worst when** | the customer cannot specify everything in advance | the contract demands a fixed scope and full documentation up front |
 
-    The underlying trade-off
-    ```
-    WATERFALL : plan everything -> build once -> deliver once
-                predictable and auditable, but blind until the end
+   The underlying trade-off
+   ```
+   WATERFALL : plan everything -> build once -> deliver once
+               predictable and auditable, but blind until the end
 
-    AGILE     : plan a little -> build a little -> show it -> repeat
-                adaptable and visible, but harder to fix a price in advance
-    ```
+   AGILE     : plan a little -> build a little -> show it -> repeat
+               adaptable and visible, but harder to fix a price in advance
+   ```
 
-    Points to note
-    - Agile is not "no planning" and Waterfall is not "no feedback". The real difference is **how often** the plan is revised.
-    - Most large organisations use a **hybrid**: a Waterfall-style contract and phase gates on the outside, with agile sprints inside each phase.
-    - One-line answer: **Waterfall is one long pass with the scope fixed; Agile is many short loops with the scope flexible.**
+   Points to note
+   - Agile is not "no planning" and Waterfall is not "no feedback". The real difference is **how often** the plan is revised.
+   - Most large organisations use a **hybrid**: a Waterfall-style contract and phase gates on the outside, with agile sprints inside each phase.
+   - One-line answer: **Waterfall is one long pass with the scope fixed; Agile is many short loops with the scope flexible.**
 
    The comparison, drawn
    ![Agile development as a repeating cycle of short delivery iterations](images/agile-model-gfg.webp)
@@ -576,72 +576,72 @@ Answer: The steps of `SDLC` — the Software Development Life Cycle.
 | 6 | **Deployment** | release into the production environment, usually through a CI/CD pipeline; data migration, user training | the live system, user manuals |
 | 7 | **Maintenance and support** | monitor in production; corrective, adaptive, perfective and preventive maintenance | patches, upgrades, new releases |
 
-    Points to note
-    - The four kinds of maintenance are worth naming: **corrective** (fix faults), **adaptive** (keep up with a new OS or law), **perfective** (improve features), **preventive** (restructure before trouble starts).
-    - **Maintenance is the longest phase** and often costs more than all the earlier phases together.
-    - The SDLC is the common skeleton; **Waterfall, Spiral, Incremental and Agile** are different routes through these same phases.
+   Points to note
+   - The four kinds of maintenance are worth naming: **corrective** (fix faults), **adaptive** (keep up with a new OS or law), **perfective** (improve features), **preventive** (restructure before trouble starts).
+   - **Maintenance is the longest phase** and often costs more than all the earlier phases together.
+   - The SDLC is the common skeleton; **Waterfall, Spiral, Incremental and Agile** are different routes through these same phases.
 
 15. **Which SDLC do you prefer between Agile and waterfall model explain with example.** *[Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 522 (ET: MIST)]*
 
 Answer: Preferred model: `Agile`, for most modern projects — with the exception noted at the end. It delivers working software every 1-4 weeks instead of once at the end, treats requirements as a backlog that can change instead of freezing them, finds defects early when they are cheap, keeps the customer present throughout, and surfaces risk at each sprint review.
 
-    Example — an online food-delivery application
+   Example — an online food-delivery application
 
-    Under Waterfall
-    ```
-       Month 1-2   gather every requirement , freeze the SRS
-       Month 3-4   design the whole system
-       Month 5-8   code everything
-       Month 9     test everything
-       Month 10    deliver
+   Under Waterfall
+   ```
+      Month 1-2   gather every requirement , freeze the SRS
+      Month 3-4   design the whole system
+      Month 5-8   code everything
+      Month 9     test everything
+      Month 10    deliver
 
-       Now the customer says : "customers want LIVE TRACKING of the
-       rider, and we must add bKash payment."
+      Now the customer says : "customers want LIVE TRACKING of the
+      rider, and we must add bKash payment."
 
-       Neither was in the frozen SRS. Adding them means reopening the
-       design, so it is a formal change request costing months. And the
-       customer sees the product for the FIRST TIME in month 10.
-    ```
+      Neither was in the frozen SRS. Adding them means reopening the
+      design, so it is a formal change request costing months. And the
+      customer sees the product for the FIRST TIME in month 10.
+   ```
 
-    Under Agile
-    ```
-       Sprint 1 (2 wks) : browse restaurants and menu      -> DELIVERED
-       Sprint 2         : cart and order placement         -> DELIVERED
-       Sprint 3         : payment - and bKash is added here, because
-                          by now the need is known
-       Sprint 4         : live rider tracking - added to the backlog
-                          the moment the customer asks
-       Sprint 5         : ratings and reviews
+   Under Agile
+   ```
+      Sprint 1 (2 wks) : browse restaurants and menu      -> DELIVERED
+      Sprint 2         : cart and order placement         -> DELIVERED
+      Sprint 3         : payment - and bKash is added here, because
+                         by now the need is known
+      Sprint 4         : live rider tracking - added to the backlog
+                         the moment the customer asks
+      Sprint 5         : ratings and reviews
 
-       The customer uses the app from week 2 and steers the product.
-       The two new requirements cost ONE SPRINT EACH, not a contract
-       amendment.
-    ```
+      The customer uses the app from week 2 and steers the product.
+      The two new requirements cost ONE SPRINT EACH, not a contract
+      amendment.
+   ```
 
-    Comparison
+   Comparison
 
-    | Point | Waterfall | Agile |
-    |---|---|---|
-    | Delivery | Once, at the end | Every `1–4 weeks` |
-    | Requirements | `Frozen` | Evolve each sprint |
-    | Cost of change | `Very high` | Low |
-    | Customer contact | Start and end | `Continuous` |
-    | Testing | One phase at the end | Every sprint |
-    | Documentation | Heavy | Light |
+   | Point | Waterfall | Agile |
+   |---|---|---|
+   | Delivery | Once, at the end | Every `1–4 weeks` |
+   | Requirements | `Frozen` | Evolve each sprint |
+   | Cost of change | `Very high` | Low |
+   | Customer contact | Start and end | `Continuous` |
+   | Testing | One phase at the end | Every sprint |
+   | Documentation | Heavy | Light |
 
-    Where I would choose Waterfall instead
-    ```
-       A GOVERNMENT PAYROLL SYSTEM implementing a published pay scale :
+   Where I would choose Waterfall instead
+   ```
+      A GOVERNMENT PAYROLL SYSTEM implementing a published pay scale :
 
-         the rules are FIXED and published in a gazette
-         the tender demands a complete specification and a firm price
-         full documentation is required for audit
-         the requirement will not change during the project
+        the rules are FIXED and published in a gazette
+        the tender demands a complete specification and a firm price
+        full documentation is required for audit
+        the requirement will not change during the project
 
-       Here Waterfall is genuinely BETTER - Agile's evolving scope
-       cannot be priced in a fixed-price public tender.
-    ```
-    - The practical middle path most large organisations use is a `hybrid`: Waterfall-style planning, architecture and contract up front, then Agile sprints for the build. Banks and government projects in Bangladesh usually work this way rather than adopting either model in its pure form.
+      Here Waterfall is genuinely BETTER - Agile's evolving scope
+      cannot be priced in a fixed-price public tender.
+   ```
+   - The practical middle path most large organisations use is a `hybrid`: Waterfall-style planning, architecture and contract up front, then Agile sprints for the build. Banks and government projects in Bangladesh usually work this way rather than adopting either model in its pure form.
 
    The choice, drawn
    ![The agile model as repeated short iterations delivering working software each time](images/agile-model-gfg.webp)
@@ -652,67 +652,67 @@ Answer: Preferred model: `Agile`, for most modern projects — with the exceptio
 
 Answer: The `Waterfall model` is the classical `linear sequential` model of software development. Each phase must be finished and approved before the next begins, and the output of one phase is the input to the next — so progress flows steadily downward, like a waterfall.
 
-    The steps
-    ![The waterfall model: requirement gathering and analysis, system design, implementation, integration and testing, deployment and maintenance, flowing downward like a waterfall with no return path](images/waterfall-model-gfg.webp)
+   The steps
+   ![The waterfall model: requirement gathering and analysis, system design, implementation, integration and testing, deployment and maintenance, flowing downward like a waterfall with no return path](images/waterfall-model-gfg.webp)
 
-    *The arrows only point downward — that is the whole idea of the waterfall, and also its biggest weakness. (Diagram: GeeksforGeeks, "Waterfall Model — Software Engineering".)*
-    1. `Requirement gathering and analysis` — collect every requirement from the customer; the `SRS` is produced and formally signed off, then frozen.
-    2. `System design` — `high-level design` fixes the architecture, modules and database schema; `low-level design` fixes each module's algorithms, interfaces and screens.
-    3. `Implementation` — coding — the design is translated into code, module by module, each unit tested by its developer.
-    4. `Integration and testing` — modules are combined and tested against the SRS — integration, system, then acceptance testing by the customer.
-    5. `Deployment` — installed in the customer's environment, data migrated, users trained.
-    6. `Maintenance` — defects found in use are corrected, and the system is adapted or enhanced over its working life.
+   *The arrows only point downward — that is the whole idea of the waterfall, and also its biggest weakness. (Diagram: GeeksforGeeks, "Waterfall Model — Software Engineering".)*
+   1. `Requirement gathering and analysis` — collect every requirement from the customer; the `SRS` is produced and formally signed off, then frozen.
+   2. `System design` — `high-level design` fixes the architecture, modules and database schema; `low-level design` fixes each module's algorithms, interfaces and screens.
+   3. `Implementation` — coding — the design is translated into code, module by module, each unit tested by its developer.
+   4. `Integration and testing` — modules are combined and tested against the SRS — integration, system, then acceptance testing by the customer.
+   5. `Deployment` — installed in the customer's environment, data migrated, users trained.
+   6. `Maintenance` — defects found in use are corrected, and the system is adapted or enhanced over its working life.
 
-    - Works best when requirements are `fixed and fully understood` (simple to manage, well documented, easy to cost); its weakness is that requirements are `frozen` early and the customer sees nothing until testing, so risk and change surface too late.
+   - Works best when requirements are `fixed and fully understood` (simple to manage, well documented, easy to cost); its weakness is that requirements are `frozen` early and the customer sees nothing until testing, so risk and change surface too late.
 
 17. **(a) What do you understand by Agile? Mention its four values.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 486 (ET: N/A)]*
 
 Answer: What Agile is
-    - `Agile` is an approach to software development in which the product is built in short, repeated cycles called `iterations` or `sprints`, each producing `working software`, with the customer involved throughout. It is not a single method but a `philosophy`, set out in the `Agile Manifesto` of 2001 by 17 practitioners.
-    ```
-       Instead of one long sequence :
+  - `Agile` is an approach to software development in which the product is built in short, repeated cycles called `iterations` or `sprints`, each producing `working software`, with the customer involved throughout. It is not a single method but a `philosophy`, set out in the `Agile Manifesto` of 2001 by 17 practitioners.
+  ```
+     Instead of one long sequence :
 
-            Backlog -> Sprint (1-4 weeks) -> Working increment
-                 ^                                  |
-                 +--- review + retrospective -------+
+           Backlog -> Sprint (1-4 weeks) -> Working increment
+                ^                                  |
+                +--- review + retrospective -------+
 
-       Every sprint contains ANALYSIS, DESIGN, CODING and TESTING - a
-       complete mini life cycle.
-    ```
+      Every sprint contains ANALYSIS, DESIGN, CODING and TESTING - a
+      complete mini life cycle.
+  ```
 
-    Its four values
-    ```
-       1. INDIVIDUALS AND INTERACTIONS  over  processes and tools
-            A motivated team that talks to each other beats a rigid
-            process. A five-minute conversation settles what a week of
-            emails would not.
+   Its four values
+   ```
+      1. INDIVIDUALS AND INTERACTIONS  over  processes and tools
+           A motivated team that talks to each other beats a rigid
+           process. A five-minute conversation settles what a week of
+           emails would not.
 
-       2. WORKING SOFTWARE  over  comprehensive documentation
-            Progress is measured by software that runs, not by the
-            number of documents produced. Document what is genuinely
-            needed, no more.
+      2. WORKING SOFTWARE  over  comprehensive documentation
+           Progress is measured by software that runs, not by the
+           number of documents produced. Document what is genuinely
+           needed, no more.
 
-       3. CUSTOMER COLLABORATION  over  contract negotiation
-            Work WITH the customer continuously rather than arguing
-            about what the signed contract says. A Product Owner sits
-            with the team.
+      3. CUSTOMER COLLABORATION  over  contract negotiation
+           Work WITH the customer continuously rather than arguing
+           about what the signed contract says. A Product Owner sits
+           with the team.
 
-       4. RESPONDING TO CHANGE  over  following a plan
-            A changed requirement is useful information, not a failure
-            of planning. The backlog is re-prioritised each sprint.
-    ```
-    ```
-       THE CRUCIAL QUALIFICATION, and the one candidates miss :
+      4. RESPONDING TO CHANGE  over  following a plan
+           A changed requirement is useful information, not a failure
+           of planning. The backlog is re-prioritised each sprint.
+   ```
+   ```
+      THE CRUCIAL QUALIFICATION, and the one candidates miss :
 
-       "That is, while there is value in the items on the RIGHT, we
-        value the items on the LEFT MORE."
+      "That is, while there is value in the items on the RIGHT, we
+       value the items on the LEFT MORE."
 
-       Agile does NOT say documentation, plans, tools or contracts are
-       worthless. It says that when the two conflict, the left-hand
-       item wins.
-    ```
+      Agile does NOT say documentation, plans, tools or contracts are
+      worthless. It says that when the two conflict, the left-hand
+      item wins.
+   ```
 
-    - Frameworks that implement Agile: `Scrum`, `Kanban`, `Extreme Programming` and `SAFe` (for large organisations). Agile is the philosophy; these are the methods that put it into practice.
+   - Frameworks that implement Agile: `Scrum`, `Kanban`, `Extreme Programming` and `SAFe` (for large organisations). Agile is the philosophy; these are the methods that put it into practice.
 
    Agile at a glance
    ![Agile development drawn as repeated short cycles, each producing a working increment](images/agile-model-gfg.webp)
@@ -722,164 +722,164 @@ Answer: What Agile is
 18. **Define SDLC? Write the steps of SDLC?** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 507 (ET: N/A)]*
 
 Answer: Definition
-    - `SDLC` — the `Software Development Life Cycle` — is the structured process a software product goes through from the first idea to final retirement. The work is divided into ordered phases, each with a defined input, output and review, so that cost, schedule and quality stay controllable.
-    - Why it is defined at all: without a life cycle, requirements are missed and defects surface late, when they cost the most.
-    ```
-       Cost of fixing an error, by the phase where it is FOUND :
+  - `SDLC` — the `Software Development Life Cycle` — is the structured process a software product goes through from the first idea to final retirement. The work is divided into ordered phases, each with a defined input, output and review, so that cost, schedule and quality stay controllable.
+  - Why it is defined at all: without a life cycle, requirements are missed and defects surface late, when they cost the most.
+  ```
+     Cost of fixing an error, by the phase where it is FOUND :
 
-         Requirements   1        Testing        50
-         Design         5        After release  100+
-         Coding        10
-    ```
+        Requirements   1        Testing        50
+        Design         5        After release  100+
+        Coding        10
+  ```
 
-    The steps
-    ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
+   The steps
+   ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
 
-    *The life cycle gives every project the same checkpoints, so progress can be measured and reviewed at the end of each phase. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
-    ```
-       1. PLANNING AND FEASIBILITY
-            Scope, budget, schedule, team. Technical, economic,
-            operational, schedule and legal feasibility are checked.
-            Output : project plan , feasibility report.
+   *The life cycle gives every project the same checkpoints, so progress can be measured and reviewed at the end of each phase. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+   ```
+      1. PLANNING AND FEASIBILITY
+           Scope, budget, schedule, team. Technical, economic,
+           operational, schedule and legal feasibility are checked.
+           Output : project plan , feasibility report.
 
-       2. REQUIREMENT ANALYSIS
-            Interviews, questionnaires, observation. FUNCTIONAL
-            requirements (what it must do) are separated from
-            NON-FUNCTIONAL ones (speed, security, availability).
-            Output : SRS , signed off by the customer.
+      2. REQUIREMENT ANALYSIS
+           Interviews, questionnaires, observation. FUNCTIONAL
+           requirements (what it must do) are separated from
+           NON-FUNCTIONAL ones (speed, security, availability).
+           Output : SRS , signed off by the customer.
 
-       3. DESIGN
-            HIGH-LEVEL : architecture, modules, database schema.
-            LOW-LEVEL  : algorithms, interfaces, screen layouts.
-            Output : design document , ER diagram , DFD , UML.
+      3. DESIGN
+           HIGH-LEVEL : architecture, modules, database schema.
+           LOW-LEVEL  : algorithms, interfaces, screen layouts.
+           Output : design document , ER diagram , DFD , UML.
 
-       4. CODING
-            Modules written against the design, following coding
-            standards, under version control, with code review.
-            Output : source code , unit-tested modules.
+      4. CODING
+           Modules written against the design, following coding
+           standards, under version control, with code review.
+           Output : source code , unit-tested modules.
 
-       5. TESTING
-            UNIT -> INTEGRATION -> SYSTEM -> ACCEPTANCE.
-            Acceptance testing is done by the CUSTOMER and is the
-            formal sign-off before release.
-            Output : test reports , a stable build.
+      5. TESTING
+           UNIT -> INTEGRATION -> SYSTEM -> ACCEPTANCE.
+           Acceptance testing is done by the CUSTOMER and is the
+           formal sign-off before release.
+           Output : test reports , a stable build.
 
-       6. DEPLOYMENT
-            Install, migrate data, train users, go live. Release may be
-            DIRECT , PARALLEL , PILOT or PHASED.
-            Output : the running system.
+      6. DEPLOYMENT
+           Install, migrate data, train users, go live. Release may be
+           DIRECT , PARALLEL , PILOT or PHASED.
+           Output : the running system.
 
-       7. MAINTENANCE
-            CORRECTIVE (fix defects) , ADAPTIVE (new OS or law) ,
-            PERFECTIVE (new features) , PREVENTIVE (restructure).
-            Takes 60-80 per cent of total lifetime cost.
-    ```
-    - The same seven phases are arranged differently by different `models`: `Waterfall` runs them once in strict sequence, `Incremental` repeats them per release, `Spiral` adds risk analysis to each loop, and `Agile` compresses the whole cycle into a 1–4 week sprint that repeats continuously.
+      7. MAINTENANCE
+           CORRECTIVE (fix defects) , ADAPTIVE (new OS or law) ,
+           PERFECTIVE (new features) , PREVENTIVE (restructure).
+           Takes 60-80 per cent of total lifetime cost.
+   ```
+   - The same seven phases are arranged differently by different `models`: `Waterfall` runs them once in strict sequence, `Incremental` repeats them per release, `Spiral` adds risk analysis to each loop, and `Agile` compresses the whole cycle into a 1–4 week sprint that repeats continuously.
 
 19. **What is SDLC? Write the name of 7 phase of SDLC?** *[DESCO Assistant Engineer 20.05.2023 compact it 581 (ET: DESCO)]*
 
 Answer: What SDLC is
     - `SDLC` stands for `Software Development Life Cycle`. It is the structured process a software product follows from the first idea to final retirement, divided into ordered phases so that cost, schedule and quality stay under control.
 
-    The 7 phases
-    ```
-       1. PLANNING and feasibility study
-       2. REQUIREMENT ANALYSIS
-       3. DESIGN
-       4. IMPLEMENTATION  (coding)
-       5. TESTING
-       6. DEPLOYMENT
-       7. MAINTENANCE
-    ```
-    ![The six phases of the software development life cycle: planning, requirement analysis, design, implementation, testing and deployment](images/sdlc-phases.webp)
+   The 7 phases
+   ```
+      1. PLANNING and feasibility study
+      2. REQUIREMENT ANALYSIS
+      3. DESIGN
+      4. IMPLEMENTATION  (coding)
+      5. TESTING
+      6. DEPLOYMENT
+      7. MAINTENANCE
+   ```
+   ![The six phases of the software development life cycle: planning, requirement analysis, design, implementation, testing and deployment](images/sdlc-phases.webp)
 
-    *Maintenance follows deployment and is usually the longest and most expensive phase of all, because the software keeps living long after it is released. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+   *Maintenance follows deployment and is usually the longest and most expensive phase of all, because the software keeps living long after it is released. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
 
-    One line on each
-    ```
-       PLANNING       fix scope, budget, schedule, team ; check
-                      technical, economic, operational and legal
-                      feasibility.
-       ANALYSIS       gather user needs ; produce the SRS.
-       DESIGN         decide HOW - architecture, modules, database,
-                      screens.
-       IMPLEMENTATION write the code, module by module.
-       TESTING        unit -> integration -> system -> acceptance.
-       DEPLOYMENT     install, migrate data, train users, go live.
-       MAINTENANCE    corrective, adaptive, perfective, preventive
-                      changes after release.
-    ```
-    - Note that the phase count differs between books — some show `5` or `6` phases by merging planning with feasibility, or folding deployment into maintenance. The `7-phase` list above is the one usually expected when the question asks for seven.
-    - Also worth one line: `maintenance` is the longest and costliest phase, taking `60 to 80 per cent` of the product's total lifetime cost — more than all six earlier phases together.
+   One line on each
+   ```
+      PLANNING       fix scope, budget, schedule, team ; check
+                     technical, economic, operational and legal
+                     feasibility.
+      ANALYSIS       gather user needs ; produce the SRS.
+      DESIGN         decide HOW - architecture, modules, database,
+                     screens.
+      IMPLEMENTATION write the code, module by module.
+      TESTING        unit -> integration -> system -> acceptance.
+      DEPLOYMENT     install, migrate data, train users, go live.
+      MAINTENANCE    corrective, adaptive, perfective, preventive
+                     changes after release.
+   ```
+   - Note that the phase count differs between books — some show `5` or `6` phases by merging planning with feasibility, or folding deployment into maintenance. The `7-phase` list above is the one usually expected when the question asks for seven.
+   - Also worth one line: `maintenance` is the longest and costliest phase, taking `60 to 80 per cent` of the product's total lifetime cost — more than all six earlier phases together.
 
 20. **(খ) Software Engineering এর ক্ষেত্রে Waterfall Model বর্ণনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 603 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What the Waterfall model is
     - The `Waterfall model` is the classical `linear sequential` model of software development, proposed by Winston Royce in 1970. Each phase must be completed and approved before the next begins, and the output of one phase becomes the input to the next — progress flows downward like a waterfall, with no formal way back.
 
-    The phases
-    ![The waterfall model: requirement analysis, system design, implementation, testing, deployment and maintenance arranged as a one-way cascade](images/waterfall-model-gfg.webp)
+   The phases
+   ![The waterfall model: requirement analysis, system design, implementation, testing, deployment and maintenance arranged as a one-way cascade](images/waterfall-model-gfg.webp)
 
-    *A phase begins only when the one above it is completely finished and signed off, which is why the model needs stable requirements. (Diagram: GeeksforGeeks, "Waterfall Model — Software Engineering".)*
-    1. `Requirement gathering and analysis` — every requirement is collected and recorded; the SRS is signed off and then frozen.
-    2. `System design` — high-level: architecture, modules, database schema; low-level: algorithms, interfaces, screen layouts.
-    3. `Implementation` — the design is turned into code, module by module, each unit tested by its developer.
-    4. `Integration and testing` — modules combined and tested against the SRS: integration, system, then acceptance testing by the customer.
-    5. `Deployment` — installed at the customer's site, data migrated, users trained.
-    6. `Maintenance` — defects corrected, and the system adapted or enhanced over its working life.
+   *A phase begins only when the one above it is completely finished and signed off, which is why the model needs stable requirements. (Diagram: GeeksforGeeks, "Waterfall Model — Software Engineering".)*
+   1. `Requirement gathering and analysis` — every requirement is collected and recorded; the SRS is signed off and then frozen.
+   2. `System design` — high-level: architecture, modules, database schema; low-level: algorithms, interfaces, screen layouts.
+   3. `Implementation` — the design is turned into code, module by module, each unit tested by its developer.
+   4. `Integration and testing` — modules combined and tested against the SRS: integration, system, then acceptance testing by the customer.
+   5. `Deployment` — installed at the customer's site, data migrated, users trained.
+   6. `Maintenance` — defects corrected, and the system adapted or enhanced over its working life.
 
-    Advantages: `simple to understand and manage`, `thoroughly documented` (suits contracts and audits), `easy to estimate and cost`, and works well when requirements are `fixed and completely understood`.
+   Advantages: `simple to understand and manage`, `thoroughly documented` (suits contracts and audits), `easy to estimate and cost`, and works well when requirements are `fixed and completely understood`.
 
-    Limitations: requirements must be `frozen` after analysis, though real customers only discover what they want once they see something working; `no working software until the end`; `change is extremely expensive` with no path back to an earlier phase; and `risk surfaces late`, in testing, when it is most costly to fix.
+   Limitations: requirements must be `frozen` after analysis, though real customers only discover what they want once they see something working; `no working software until the end`; `change is extremely expensive` with no path back to an earlier phase; and `risk surfaces late`, in testing, when it is most costly to fix.
 
-    - Where it is still correct to use: fixed, published rules such as a government pay scale; tenders demanding a complete specification and a firm price; safety-critical systems; and small, short projects. Elsewhere, `Incremental`, `Spiral` or `Agile` address Waterfall's central weakness — `feedback that arrives too late to act on`.
+   - Where it is still correct to use: fixed, published rules such as a government pay scale; tenders demanding a complete specification and a firm price; safety-critical systems; and small, short projects. Elsewhere, `Incremental`, `Spiral` or `Agile` address Waterfall's central weakness — `feedback that arrives too late to act on`.
 
 21. **(খ) Software maintenance এর সাথে কী কী বিষয় জড়িত, তা আলোচনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 603 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What software maintenance is
     - `Software maintenance` is all the work done on a software product `after it has been delivered` — correcting faults, adapting it to a changed environment, improving it, and keeping it fit to run. It is not an afterthought: it consumes `60 to 80 per cent` of a product's total lifetime cost, more than all the development phases combined.
 
-    What maintenance involves — the four types
-    ```
-       1. CORRECTIVE MAINTENANCE   (about 20 %)
-            Fixing defects found once the system is in use - a wrong
-            calculation, a crash, a report that prints the wrong total.
-            REACTIVE : it responds to a reported fault.
+   What maintenance involves — the four types
+   ```
+      1. CORRECTIVE MAINTENANCE   (about 20 %)
+           Fixing defects found once the system is in use - a wrong
+           calculation, a crash, a report that prints the wrong total.
+           REACTIVE : it responds to a reported fault.
 
-       2. ADAPTIVE MAINTENANCE     (about 25 %)
-            Changing the software because its ENVIRONMENT changed, not
-            because it is faulty :
-              a new operating system or browser version
-              a database upgrade
-              a change in tax law or a new VAT rate
-              a new hardware platform
+      2. ADAPTIVE MAINTENANCE     (about 25 %)
+           Changing the software because its ENVIRONMENT changed, not
+           because it is faulty :
+             a new operating system or browser version
+             a database upgrade
+             a change in tax law or a new VAT rate
+             a new hardware platform
 
-       3. PERFECTIVE MAINTENANCE   (about 50 %)
-            Adding features and improving performance or usability at
-            the users' request. THE LARGEST SHARE - because a system in
-            use keeps attracting new demands.
+      3. PERFECTIVE MAINTENANCE   (about 50 %)
+           Adding features and improving performance or usability at
+           the users' request. THE LARGEST SHARE - because a system in
+           use keeps attracting new demands.
 
-       4. PREVENTIVE MAINTENANCE   (about  5 %)
-            Restructuring the code to stop future problems -
-            refactoring, removing duplication, updating documentation,
-            replacing an obsolete library. It fixes nothing visible
-            today ; it lowers tomorrow's cost.
-    ```
+      4. PREVENTIVE MAINTENANCE   (about  5 %)
+           Restructuring the code to stop future problems -
+           refactoring, removing duplication, updating documentation,
+           replacing an obsolete library. It fixes nothing visible
+           today ; it lowers tomorrow's cost.
+   ```
 
-    The activities involved
-    ```
-       - understanding the existing code, often written by others
-       - impact analysis - what else breaks if this is changed
-       - modifying the code and the design ; REGRESSION TESTING to
-         prove nothing else broke
-       - updating the SRS, design document and user manual
-       - a CHANGE CONTROL process : request -> analyse -> approve ->
-         implement -> test -> release
-    ```
+   The activities involved
+   ```
+      - understanding the existing code, often written by others
+      - impact analysis - what else breaks if this is changed
+      - modifying the code and the design ; REGRESSION TESTING to
+        prove nothing else broke
+      - updating the SRS, design document and user manual
+      - a CHANGE CONTROL process : request -> analyse -> approve ->
+        implement -> test -> release
+   ```
 
-    Why it is difficult and costly: the original developers have usually `left` with the knowledge; documentation is often out of date; years of patches degrade the structure (`software ageing`); a change in one module can break another unpredictably.
+   Why it is difficult and costly: the original developers have usually `left` with the knowledge; documentation is often out of date; years of patches degrade the structure (`software ageing`); a change in one module can break another unpredictably.
 
-    Cost is reduced by building `high cohesion, low coupling` and an automated test suite during development, and by `refactoring` regularly and using version control and a formal change process during maintenance. Related terms: `re-engineering` (rebuilding an old system's structure while keeping its function) and `reverse engineering` (recovering the design from code when documentation is lost).
+   Cost is reduced by building `high cohesion, low coupling` and an automated test suite during development, and by `refactoring` regularly and using version control and a formal change process during maintenance. Related terms: `re-engineering` (rebuilding an old system's structure while keeping its function) and `reverse engineering` (recovering the design from code when documentation is lost).
 
    রক্ষণাবেক্ষণের ধরনগুলো
    ![The categories of software maintenance — corrective, adaptive, perfective and preventive — with their relative share of maintenance effort](images/software-maintenance-gfg.webp)
@@ -891,81 +891,81 @@ Answer: (Answered in English, as required for IT topics.) What software maintena
 Answer: (Answered in English, as required for IT topics.) The Waterfall model in detail
     - The `Waterfall model` is the classical `linear sequential` model, proposed by Winston Royce in 1970. Every phase is completed and formally approved before the next begins, and the output of one phase is the input to the next. Progress flows downward only — hence the name.
 
-    The phases
-    ![The waterfall model: requirement gathering and analysis, system design, implementation, integration and testing, deployment and maintenance, in a strict one-way sequence](images/waterfall-model-gfg.webp)
+   The phases
+   ![The waterfall model: requirement gathering and analysis, system design, implementation, integration and testing, deployment and maintenance, in a strict one-way sequence](images/waterfall-model-gfg.webp)
 
-    *Working software appears only near the very end, so a misunderstood requirement stays hidden for months. (Diagram: GeeksforGeeks, "Waterfall Model — Software Engineering".)*
-    1. `Requirement gathering and analysis` — requirements collected via interviews, questionnaires and existing documents; `functional` separated from `non-functional`. Output: SRS, signed off and then frozen.
-    2. `System design` — high-level (architecture, modules, database, technology) and low-level (algorithms, data structures, interfaces, screens). Output: design document, ER/DFD/UML diagrams.
-    3. `Implementation` — code translated module by module, each unit tested by its developer.
-    4. `Integration and testing` — modules combined, then integration, system and acceptance testing (by the customer).
-    5. `Deployment` — installed at the customer's site, data migrated, users trained, goes live.
-    6. `Maintenance` — corrective, adaptive, perfective and preventive changes over the system's working life.
+   *Working software appears only near the very end, so a misunderstood requirement stays hidden for months. (Diagram: GeeksforGeeks, "Waterfall Model — Software Engineering".)*
+   1. `Requirement gathering and analysis` — requirements collected via interviews, questionnaires and existing documents; `functional` separated from `non-functional`. Output: SRS, signed off and then frozen.
+   2. `System design` — high-level (architecture, modules, database, technology) and low-level (algorithms, data structures, interfaces, screens). Output: design document, ER/DFD/UML diagrams.
+   3. `Implementation` — code translated module by module, each unit tested by its developer.
+   4. `Integration and testing` — modules combined, then integration, system and acceptance testing (by the customer).
+   5. `Deployment` — installed at the customer's site, data migrated, users trained, goes live.
+   6. `Maintenance` — corrective, adaptive, perfective and preventive changes over the system's working life.
 
-    Advantages: `simple to understand and manage` (clear deliverables, a review gate at each boundary); `well documented`, suiting contracts and audits; `easy to estimate and price`, since scope is fixed at the start — why public tenders often demand it; and it works well when requirements are `fixed and completely understood`.
+   Advantages: `simple to understand and manage` (clear deliverables, a review gate at each boundary); `well documented`, suiting contracts and audits; `easy to estimate and price`, since scope is fixed at the start — why public tenders often demand it; and it works well when requirements are `fixed and completely understood`.
 
-    Limitations: requirements must be `frozen` after analysis, though customers only discover what they want once they see something working; `no working software until very late`; `change is extremely expensive`, with no route back to a finished phase; `risk surfaces late`, in testing, the most expensive point to find an error; and it is `unsuitable for long projects`, where the business changes while the project runs.
+   Limitations: requirements must be `frozen` after analysis, though customers only discover what they want once they see something working; `no working software until very late`; `change is extremely expensive`, with no route back to a finished phase; `risk surfaces late`, in testing, the most expensive point to find an error; and it is `unsuitable for long projects`, where the business changes while the project runs.
 
-    - Where it remains the right choice: fixed, published rules such as a gazetted pay scale; contracts or regulators demanding a complete specification and firm price; safety-critical systems; and small, short projects. Elsewhere, `Incremental`, `Spiral` and `Agile` exist precisely to fix Waterfall's central defect — `feedback that arrives too late to act on`.
+   - Where it remains the right choice: fixed, published rules such as a gazetted pay scale; contracts or regulators demanding a complete specification and firm price; safety-critical systems; and small, short projects. Elsewhere, `Incremental`, `Spiral` and `Agile` exist precisely to fix Waterfall's central defect — `feedback that arrives too late to act on`.
 
 23. **(ক) Software development এর Agile পদ্ধতির মূলনীতিগুলো লিখুন।** *[Software Assistant Programmer 13.10.2022 compact it 706 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The `Agile Manifesto` (2001) states four `values` and twelve `principles`. The principles are the working rules that follow from the values.
 
-    The four values
-    ```
-       Individuals and interactions  over  processes and tools
-       Working software              over  comprehensive documentation
-       Customer collaboration        over  contract negotiation
-       Responding to change          over  following a plan
+   The four values
+   ```
+      Individuals and interactions  over  processes and tools
+      Working software              over  comprehensive documentation
+      Customer collaboration        over  contract negotiation
+      Responding to change          over  following a plan
 
-       The right-hand items still have value ; the left-hand ones have
-       MORE. Agile does not discard documentation, plans or contracts.
-    ```
+      The right-hand items still have value ; the left-hand ones have
+      MORE. Agile does not discard documentation, plans or contracts.
+   ```
 
-    The twelve principles
-    ```
-        1. Satisfy the customer through EARLY, CONTINUOUS DELIVERY.
-        2. WELCOME CHANGING REQUIREMENTS, even late.
-        3. DELIVER WORKING SOFTWARE FREQUENTLY (weeks, not months).
-        4. Business people and developers WORK TOGETHER DAILY.
-        5. Build around MOTIVATED INDIVIDUALS ; TRUST them.
-        6. FACE-TO-FACE CONVERSATION is most efficient.
-        7. WORKING SOFTWARE is the primary measure of progress.
-        8. SUSTAINABLE DEVELOPMENT - a pace the team can keep up forever.
-        9. Continuous attention to TECHNICAL EXCELLENCE and good design.
-       10. SIMPLICITY - maximise the work NOT done.
-       11. Best designs emerge from SELF-ORGANISING TEAMS.
-       12. The team REFLECTS and ADJUSTS regularly - the RETROSPECTIVE.
-    ```
-    ![The Scrum cycle: product backlog, sprint planning, sprint backlog, a one to four week sprint with daily stand-ups, a shippable increment, sprint review and retrospective, looping back to the backlog](images/scrum-cycle-gfg.webp)
+   The twelve principles
+   ```
+       1. Satisfy the customer through EARLY, CONTINUOUS DELIVERY.
+       2. WELCOME CHANGING REQUIREMENTS, even late.
+       3. DELIVER WORKING SOFTWARE FREQUENTLY (weeks, not months).
+       4. Business people and developers WORK TOGETHER DAILY.
+       5. Build around MOTIVATED INDIVIDUALS ; TRUST them.
+       6. FACE-TO-FACE CONVERSATION is most efficient.
+       7. WORKING SOFTWARE is the primary measure of progress.
+       8. SUSTAINABLE DEVELOPMENT - a pace the team can keep up forever.
+       9. Continuous attention to TECHNICAL EXCELLENCE and good design.
+      10. SIMPLICITY - maximise the work NOT done.
+      11. Best designs emerge from SELF-ORGANISING TEAMS.
+      12. The team REFLECTS and ADJUSTS regularly - the RETROSPECTIVE.
+   ```
+   ![The Scrum cycle: product backlog, sprint planning, sprint backlog, a one to four week sprint with daily stand-ups, a shippable increment, sprint review and retrospective, looping back to the backlog](images/scrum-cycle-gfg.webp)
 
-    *The sprint length is fixed. If the work does not fit, the work is cut — never the sprint. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
-    - These are put into practice by frameworks such as `Scrum`, `Kanban` and `Extreme Programming`.
+   *The sprint length is fixed. If the work does not fit, the work is cut — never the sprint. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
+   - These are put into practice by frameworks such as `Scrum`, `Kanban` and `Extreme Programming`.
 
 24. **(খ) Software development এর Waterfall model এর অসুবিধাগুলো কী কী?** *[Software Assistant Programmer 13.10.2022 compact it 706 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Disadvantages of the Waterfall model
-    1. `Requirements frozen at the start` — customers really discover what they want only once they `see` something working.
-    2. `No working software until very late` — the customer sees nothing until testing, often months later.
-    3. `Change is extremely expensive`
-    ```
-       Cost of fixing an error, by the phase where it is FOUND :
+  1. `Requirements frozen at the start` — customers really discover what they want only once they `see` something working.
+  2. `No working software until very late` — the customer sees nothing until testing, often months later.
+  3. `Change is extremely expensive`
+  ```
+     Cost of fixing an error, by the phase where it is FOUND :
 
-         Requirements   1        Testing        50
-         Design         5        After release  100+
-         Coding        10
-    ```
-    4. `No way back to an earlier phase` — an error in analysis is carried through the entire project.
-    5. `Risk discovered late` — an integration failure or missed performance target surfaces only in testing.
-    6. `Testing happens only at the end` — defects accumulate and arrive in one crushing batch.
-    7. `Poor for long projects` — the business changes underneath a long project.
-    8. `Customer idle in the middle` — no involvement between SRS sign-off and acceptance testing.
-    9. `Progress measured by documents` — can look healthy while the product is in trouble.
-    10. `Not suited to unclear or research-type work` — the first phase cannot complete if requirements are not known.
+        Requirements   1        Testing        50
+        Design         5        After release  100+
+        Coding        10
+  ```
+   4. `No way back to an earlier phase` — an error in analysis is carried through the entire project.
+   5. `Risk discovered late` — an integration failure or missed performance target surfaces only in testing.
+   6. `Testing happens only at the end` — defects accumulate and arrive in one crushing batch.
+   7. `Poor for long projects` — the business changes underneath a long project.
+   8. `Customer idle in the middle` — no involvement between SRS sign-off and acceptance testing.
+   9. `Progress measured by documents` — can look healthy while the product is in trouble.
+   10. `Not suited to unclear or research-type work` — the first phase cannot complete if requirements are not known.
 
-    Waterfall is still correct for requirements fixed and published (a gazetted pay scale), a tender demanding a full specification, safety-critical systems, or small/short projects.
-    - `Incremental`/`Agile` deliver working software early so feedback is cheap; `Spiral` adds risk analysis each loop; the `V-model` pairs each phase with its test level from the start.
+   Waterfall is still correct for requirements fixed and published (a gazetted pay scale), a tender demanding a full specification, safety-critical systems, or small/short projects.
+   - `Incremental`/`Agile` deliver working software early so feedback is cheap; `Spiral` adds risk analysis each loop; the `V-model` pairs each phase with its test level from the start.
 
    Where waterfall breaks
    ![The waterfall model as a strict top-down sequence of phases, each completed before the next starts](images/waterfall-model-gfg.webp)
@@ -978,98 +978,98 @@ Answer: (Answered in English, as required for IT topics.) What a prototype is
     - A `prototype` is a working but incomplete model of a system, built quickly so users can `see and use` it before the real system is developed. Its purpose is to settle unclear requirements — users can rarely describe what they want, but they can always react to something in front of them.
     ![The prototyping model: requirement gathering, quick design, build prototype, customer evaluation and refinement looping until the customer is satisfied, then engineer the final product](images/prototyping-model-gfg.webp)
 
-    *The loop between "build prototype" and "customer evaluates" is the heart of the model — it is repeated until the customer finally says "yes, this is what I meant". (Diagram: GeeksforGeeks, "Software Engineering — Prototyping Model".)*
-    ```
-       The cycle : build -> show -> get feedback -> refine -> repeat
-       until the requirements are clear, THEN build the real product.
-    ```
+   *The loop between "build prototype" and "customer evaluates" is the heart of the model — it is repeated until the customer finally says "yes, this is what I meant". (Diagram: GeeksforGeeks, "Software Engineering — Prototyping Model".)*
+   ```
+      The cycle : build -> show -> get feedback -> refine -> repeat
+      until the requirements are clear, THEN build the real product.
+   ```
 
-    Types of prototype
-    ```
-       THROWAWAY (rapid) prototype
-            Built only to clarify requirements, then DISCARDED. The
-            real system is built properly from scratch.
+   Types of prototype
+   ```
+      THROWAWAY (rapid) prototype
+           Built only to clarify requirements, then DISCARDED. The
+           real system is built properly from scratch.
 
-       EVOLUTIONARY prototype
-            Refined again and again until it BECOMES the final product.
+      EVOLUTIONARY prototype
+           Refined again and again until it BECOMES the final product.
 
-       INCREMENTAL prototype
-            Separate prototypes for separate modules, later combined.
+      INCREMENTAL prototype
+           Separate prototypes for separate modules, later combined.
 
-       EXTREME prototype - for web work : a static UI first, then the
-            services behind it, then the real logic.
-    ```
-    - Advantages: misunderstandings are caught `early`, the user is involved from the start, and missing requirements are discovered before coding begins.
-    - Disadvantages: users may mistake the prototype for a finished product; the quick-and-dirty code invites poor structure if it is kept; and the cycle can run on indefinitely if nobody stops it.
+      EXTREME prototype - for web work : a static UI first, then the
+           services behind it, then the real logic.
+   ```
+   - Advantages: misunderstandings are caught `early`, the user is involved from the start, and missing requirements are discovered before coding begins.
+   - Disadvantages: users may mistake the prototype for a finished product; the quick-and-dirty code invites poor structure if it is kept; and the cycle can run on indefinitely if nobody stops it.
 
-    The relation between product and process
-    ```
-       PROCESS  =  HOW the software is built - the activities, their
-                   order and standards (SDLC, Waterfall, Agile, reviews).
-       PRODUCT  =  WHAT is produced - the software plus its SRS, design
-                   docs, source code, test reports and user manual.
+   The relation between product and process
+   ```
+      PROCESS  =  HOW the software is built - the activities, their
+                  order and standards (SDLC, Waterfall, Agile, reviews).
+      PRODUCT  =  WHAT is produced - the software plus its SRS, design
+                  docs, source code, test reports and user manual.
 
-       PROCESS  ------ produces ------>  PRODUCT
-          ^                                 |
-          +------- feedback improves -------+
-    ```
-    - `Product quality depends on process quality` — a disciplined process (reviews, standards, testing) produces a better product than a chaotic one, however skilled the individuals.
-    - `The product measures the process` — defect density, rework and delay are the evidence used to judge it.
-    - `Feedback runs both ways` — defects found lead to process improvement, exactly what an Agile `retrospective` does.
-    - `The process must suit the product` — a safety-critical product needs a heavy, formal process; a small web app does not.
-    - This is the idea behind `CMM`/`CMMI`, rating process maturity level 1 (chaotic) to 5 (continuously improving) — a mature process makes a good product `likely`, not certain.
+      PROCESS  ------ produces ------>  PRODUCT
+         ^                                 |
+         +------- feedback improves -------+
+   ```
+   - `Product quality depends on process quality` — a disciplined process (reviews, standards, testing) produces a better product than a chaotic one, however skilled the individuals.
+   - `The product measures the process` — defect density, rework and delay are the evidence used to judge it.
+   - `Feedback runs both ways` — defects found lead to process improvement, exactly what an Agile `retrospective` does.
+   - `The process must suit the product` — a safety-critical product needs a heavy, formal process; a small web app does not.
+   - This is the idea behind `CMM`/`CMMI`, rating process maturity level 1 (chaotic) to 5 (continuously improving) — a mature process makes a good product `likely`, not certain.
 
 26. **(b) What is SDLC? Define the activities of the design phase in SDLC.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 690 (ET: N/A)]*
 
 Answer: What SDLC is
-    - `SDLC` — the `Software Development Life Cycle` — is the structured process a software product follows from the first idea to final retirement, divided into ordered phases so that cost, schedule and quality stay under control.
-    ```
-       Planning -> Requirement analysis -> DESIGN -> Coding -> Testing
-                -> Deployment -> Maintenance
-    ```
+  - `SDLC` — the `Software Development Life Cycle` — is the structured process a software product follows from the first idea to final retirement, divided into ordered phases so that cost, schedule and quality stay under control.
+  ```
+     Planning -> Requirement analysis -> DESIGN -> Coding -> Testing
+              -> Deployment -> Maintenance
+  ```
 
-    Activities of the design phase
-    - The design phase answers `how` the system will be built, using the `SRS` from the analysis phase as its input. It is split into two levels.
+   Activities of the design phase
+   - The design phase answers `how` the system will be built, using the `SRS` from the analysis phase as its input. It is split into two levels.
 
-    (a) High-level design — architectural design
-    ```
-       - choose the overall ARCHITECTURE : layered , client-server ,
-         MVC , microservices
-       - decompose the system into MODULES and fix what each one does
-       - define the INTERFACES between modules, and design the DATABASE
-         (entities, relationships, keys -> ER DIAGRAM) and data flow
-         (-> DFD)
-       - choose the technology stack, and decide how NON-FUNCTIONAL
-         requirements are met - performance, security, availability
-    ```
+   (a) High-level design — architectural design
+   ```
+      - choose the overall ARCHITECTURE : layered , client-server ,
+        MVC , microservices
+      - decompose the system into MODULES and fix what each one does
+      - define the INTERFACES between modules, and design the DATABASE
+        (entities, relationships, keys -> ER DIAGRAM) and data flow
+        (-> DFD)
+      - choose the technology stack, and decide how NON-FUNCTIONAL
+        requirements are met - performance, security, availability
+   ```
 
-    (b) Low-level design — detailed design
-    ```
-       - design the ALGORITHM and logic inside each module, and the
-         DATA STRUCTURES and exact function signatures
-       - design the SCREENS/reports and INPUT VALIDATION/error handling
-    ```
+   (b) Low-level design — detailed design
+   ```
+      - design the ALGORITHM and logic inside each module, and the
+        DATA STRUCTURES and exact function signatures
+      - design the SCREENS/reports and INPUT VALIDATION/error handling
+   ```
 
-    Also part of the phase: a `design review` with the team/customer, a `traceability matrix` linking SRS requirements to design elements, and the `SDD` (Software Design Document) as output.
+   Also part of the phase: a `design review` with the team/customer, a `traceability matrix` linking SRS requirements to design elements, and the `SDD` (Software Design Document) as output.
 
-    The design must follow: `modularity` (independent pieces), `abstraction` (hide detail behind an interface), `high cohesion` (one job per module), `low coupling` (minimal inter-module dependence), `information hiding` and `reusability`.
-    ```
-    SRS (from the analysis phase)
-             |
-    HIGH-LEVEL DESIGN (HLD)         "what are the pieces?"
-      - overall architecture
-      - list of modules and how they talk to each other
-      - database tables and relationships
-      - technology choices
-             |
-    LOW-LEVEL DESIGN (LLD)          "how does each piece work?"
-      - algorithm and logic inside each module
-      - interface of each function
-      - screen layouts and report formats
-             |
-    Software Design Document (SDD)  -> handed to the coding phase
-    ```
-    - Why this phase carries such weight: a design error is `five times` costlier to fix than a requirement error and `ten times` costlier once coded. `Low coupling and high cohesion`, decided here, determine how expensive the system will be to maintain for life.
+   The design must follow: `modularity` (independent pieces), `abstraction` (hide detail behind an interface), `high cohesion` (one job per module), `low coupling` (minimal inter-module dependence), `information hiding` and `reusability`.
+   ```
+   SRS (from the analysis phase)
+            |
+   HIGH-LEVEL DESIGN (HLD)         "what are the pieces?"
+     - overall architecture
+     - list of modules and how they talk to each other
+     - database tables and relationships
+     - technology choices
+            |
+   LOW-LEVEL DESIGN (LLD)          "how does each piece work?"
+     - algorithm and logic inside each module
+     - interface of each function
+     - screen layouts and report formats
+            |
+   Software Design Document (SDD)  -> handed to the coding phase
+   ```
+   - Why this phase carries such weight: a design error is `five times` costlier to fix than a requirement error and `ten times` costlier once coded. `Low coupling and high cohesion`, decided here, determine how expensive the system will be to maintain for life.
 
    The life cycle in full
    ![The phases of the software development life cycle — planning, requirement analysis, design, implementation, testing, deployment and maintenance — shown in order as a cycle](images/sdlc-phases.webp)
@@ -1080,99 +1080,99 @@ Answer: What SDLC is
 
 Answer: The `Software Development Life Cycle (SDLC)` is the structured process a software product follows from the first idea to final retirement. The work is divided into ordered phases, each with a defined input, output and review, so that cost, schedule and quality remain controllable.
 
-    Why it exists
-    ```
-       Cost of fixing an error, by the phase where it is FOUND :
+   Why it exists
+   ```
+      Cost of fixing an error, by the phase where it is FOUND :
 
-         Requirements   1        Testing        50
-         Design         5        After release  100+
-         Coding        10
+        Requirements   1        Testing        50
+        Design         5        After release  100+
+        Coding        10
 
-       A defined life cycle catches errors at the CHEAP end. That is
-       its entire justification.
-    ```
+      A defined life cycle catches errors at the CHEAP end. That is
+      its entire justification.
+   ```
 
-    The phases
-    ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
+   The phases
+   ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
 
-    *The feasibility study sits inside the first phase: it answers "should we build this at all?" before any money is spent on design. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
-    1. `Planning and feasibility` — scope, budget, schedule, team; technical/economic/operational/schedule/legal feasibility tested; project can still be stopped here, cheaply.
-    2. `Requirement analysis` — functional vs non-functional requirements gathered; output the `SRS`, signed off by the customer.
-    3. `Design` — high-level (architecture, modules, database) and low-level (algorithms, interfaces, screens).
-    4. `Coding` — modules written against the design, under version control and code review.
-    5. `Testing` — unit -> integration -> system -> acceptance (by the customer, the formal sign-off).
-    6. `Deployment` — install, migrate data, train users, go live (`direct`/`parallel`/`pilot`/`phased`).
-    7. `Maintenance` — corrective, adaptive, perfective, preventive changes; `60-80%` of total lifetime cost.
+   *The feasibility study sits inside the first phase: it answers "should we build this at all?" before any money is spent on design. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+   1. `Planning and feasibility` — scope, budget, schedule, team; technical/economic/operational/schedule/legal feasibility tested; project can still be stopped here, cheaply.
+   2. `Requirement analysis` — functional vs non-functional requirements gathered; output the `SRS`, signed off by the customer.
+   3. `Design` — high-level (architecture, modules, database) and low-level (algorithms, interfaces, screens).
+   4. `Coding` — modules written against the design, under version control and code review.
+   5. `Testing` — unit -> integration -> system -> acceptance (by the customer, the formal sign-off).
+   6. `Deployment` — install, migrate data, train users, go live (`direct`/`parallel`/`pilot`/`phased`).
+   7. `Maintenance` — corrective, adaptive, perfective, preventive changes; `60-80%` of total lifetime cost.
 
-    - The same phases are arranged differently by different models: `Waterfall` runs them once, in order; `Iterative/Incremental` repeats the cycle per release; `Spiral` adds risk analysis each loop; `Prototype` builds a throwaway model first; `V-Model` pairs each phase with a test level; `Agile` compresses the cycle into a 1-4 week sprint. The choice depends on `how well requirements are known`: fixed — Waterfall; unclear/changing — Agile/Incremental; large and risky — Spiral.
+   - The same phases are arranged differently by different models: `Waterfall` runs them once, in order; `Iterative/Incremental` repeats the cycle per release; `Spiral` adds risk analysis each loop; `Prototype` builds a throwaway model first; `V-Model` pairs each phase with a test level; `Agile` compresses the cycle into a 1-4 week sprint. The choice depends on `how well requirements are known`: fixed — Waterfall; unclear/changing — Agile/Incremental; large and risky — Spiral.
 
 28. **How does agile methodology used in software development differ from that of waterfall methodology? Explain in brief.** *[BICIC Assistant Programmer 2022 compact it 632 (ET: BUET)]*
 
 Answer: How Agile differs from Waterfall
 
-    | Point | Waterfall | Agile |
-    |---|---|---|
-    | Approach | `Sequential` — one phase after another | `Iterative` and incremental |
-    | Requirements | `Frozen` after analysis | A `living backlog`, re-prioritised each sprint |
-    | Delivery | `Once`, at the very end | Working software every `1–4 weeks` |
-    | Customer involvement | Start and end only | `Continuous` — a Product Owner in the team |
-    | Testing | A single phase `at the end` | `Inside every sprint` |
-    | Cost of change | `Very high` | `Low` |
-    | Documentation | Heavy and formal | Light — "just enough" |
-    | Team | Specialised, hierarchical | `Cross-functional`, self-organising |
-    | Risk discovery | `Late`, in testing | `Early`, at each sprint review |
-    | Progress measured by | Documents and phases completed | `Working software` |
+   | Point | Waterfall | Agile |
+   |---|---|---|
+   | Approach | `Sequential` — one phase after another | `Iterative` and incremental |
+   | Requirements | `Frozen` after analysis | A `living backlog`, re-prioritised each sprint |
+   | Delivery | `Once`, at the very end | Working software every `1–4 weeks` |
+   | Customer involvement | Start and end only | `Continuous` — a Product Owner in the team |
+   | Testing | A single phase `at the end` | `Inside every sprint` |
+   | Cost of change | `Very high` | `Low` |
+   | Documentation | Heavy and formal | Light — "just enough" |
+   | Team | Specialised, hierarchical | `Cross-functional`, self-organising |
+   | Risk discovery | `Late`, in testing | `Early`, at each sprint review |
+   | Progress measured by | Documents and phases completed | `Working software` |
 
-    The structural difference
-    ```
-    WATERFALL                                    AGILE
-    ---------------------------------            ---------------------------------
-    Requirements -> Design -> Code ->            Backlog
-    Test -> Deploy    (one pass)                    |
-                                                 +-> Sprint (1-4 weeks)
-    requirements frozen at the start             |     |
-    customer sees it once, at the end            |  working increment
-    change is expensive                          |     |
-    heavy documentation                          +-- review + feedback
-                                                       (repeat)
-                                                 requirements may change
-                                                 customer sees it every sprint
-                                                 change is welcomed
-                                                 working software over documents
-    ```
-    ```
-       WATERFALL does each phase ONCE, for the WHOLE product.
-       AGILE does ALL the phases EVERY SPRINT, for a SMALL SLICE of
-       the product.
+   The structural difference
+   ```
+   WATERFALL                                    AGILE
+   ---------------------------------            ---------------------------------
+   Requirements -> Design -> Code ->            Backlog
+   Test -> Deploy    (one pass)                    |
+                                                +-> Sprint (1-4 weeks)
+   requirements frozen at the start             |     |
+   customer sees it once, at the end            |  working increment
+   change is expensive                          |     |
+   heavy documentation                          +-- review + feedback
+                                                      (repeat)
+                                                requirements may change
+                                                customer sees it every sprint
+                                                change is welcomed
+                                                working software over documents
+   ```
+   ```
+      WATERFALL does each phase ONCE, for the WHOLE product.
+      AGILE does ALL the phases EVERY SPRINT, for a SMALL SLICE of
+      the product.
 
-       That single structural change is the source of every other
-       difference between them.
-    ```
+      That single structural change is the source of every other
+      difference between them.
+   ```
 
-    Why it matters in practice
-    ```
-       Cost of fixing an error, by the phase where it is FOUND :
+   Why it matters in practice
+   ```
+      Cost of fixing an error, by the phase where it is FOUND :
 
-         Requirements   1        Testing        50
-         Design         5        After release  100+
-         Coding        10
+        Requirements   1        Testing        50
+        Design         5        After release  100+
+        Coding        10
 
-       Waterfall tests ONCE, at the end - the most expensive point.
-       Agile tests CONTINUOUSLY, so errors are caught while cheap.
-    ```
+      Waterfall tests ONCE, at the end - the most expensive point.
+      Agile tests CONTINUOUSLY, so errors are caught while cheap.
+   ```
 
-    The Agile values that drive it
-    ```
-       Individuals and interactions  over  processes and tools
-       Working software              over  comprehensive documentation
-       Customer collaboration        over  contract negotiation
-       Responding to change          over  following a plan
+   The Agile values that drive it
+   ```
+      Individuals and interactions  over  processes and tools
+      Working software              over  comprehensive documentation
+      Customer collaboration        over  contract negotiation
+      Responding to change          over  following a plan
 
-       The right-hand items still have value ; the left-hand ones have
-       MORE. Agile does not discard documentation or planning.
-    ```
+      The right-hand items still have value ; the left-hand ones have
+      MORE. Agile does not discard documentation or planning.
+   ```
 
-    - Where each one wins: `Waterfall` for fixed, published requirements, fixed-price tenders, and safety-critical or heavily regulated systems. `Agile` where requirements are unclear or changing, the customer can stay involved, and early delivery matters. Large organisations usually run a `hybrid` — Waterfall planning and contract up front, Agile sprints for the build.
+   - Where each one wins: `Waterfall` for fixed, published requirements, fixed-price tenders, and safety-critical or heavily regulated systems. `Agile` where requirements are unclear or changing, the customer can stay involved, and early delivery matters. Large organisations usually run a `hybrid` — Waterfall planning and contract up front, Agile sprints for the build.
 
    How the two differ
    ![Short repeated agile iterations, each one a complete cycle of plan, build and test](images/agile-model-gfg.webp)
@@ -1183,29 +1183,29 @@ Answer: How Agile differs from Waterfall
 
 Answer: (Answered in English, as required for IT topics.) A `feasibility study` decides whether a proposed software project is `worth doing` before any money is committed to it. It is carried out in the planning phase and ends in a recommendation: proceed, revise the scope, or abandon.
 
-    The seven steps
-    ```
-    1. Information assessment   - what does the existing system do, what is wanted
-             |
-    2. Information collection   - interviews, documents, observation, site visits
-             |
-    3. Preliminary report       - first rough picture of the problem and the options
-             |
-    4. Formulate alternatives   - two or three different ways of solving it
-             |
-    5. Feasibility analysis     - TELOS: Technical, Economic, Legal,
-             |                           Operational, Schedule
-    6. Final report             - the recommended option, with cost and benefit
-    ```
-    1. `Information assessment` — understand the problem: what is wrong with the present system, what the new one should do, and the constraints of budget, time and law.
-    2. `Information collection` — gather facts through interviews, questionnaires, observation, and study of existing documents and similar systems.
-    3. `Preliminary report` — write down the problem statement, objectives, scope and alternatives being considered.
-    4. `Proposal formulation` — draw up two or three alternatives (build in-house, buy, outsource, upgrade), each with technology, cost and timeline.
-    5. `Feasibility analysis` — test each alternative against five kinds of feasibility: `technical`, `economic` (cost-benefit, ROI), `operational`, `schedule` and `legal`.
-    6. `Evaluation and comparison` — score alternatives against these criteria and choose the best one.
-    7. `Final report and recommendation` — the feasibility report, with a clear `go` / `revise` / `no go` recommendation.
+   The seven steps
+   ```
+   1. Information assessment   - what does the existing system do, what is wanted
+            |
+   2. Information collection   - interviews, documents, observation, site visits
+            |
+   3. Preliminary report       - first rough picture of the problem and the options
+            |
+   4. Formulate alternatives   - two or three different ways of solving it
+            |
+   5. Feasibility analysis     - TELOS: Technical, Economic, Legal,
+            |                           Operational, Schedule
+   6. Final report             - the recommended option, with cost and benefit
+   ```
+   1. `Information assessment` — understand the problem: what is wrong with the present system, what the new one should do, and the constraints of budget, time and law.
+   2. `Information collection` — gather facts through interviews, questionnaires, observation, and study of existing documents and similar systems.
+   3. `Preliminary report` — write down the problem statement, objectives, scope and alternatives being considered.
+   4. `Proposal formulation` — draw up two or three alternatives (build in-house, buy, outsource, upgrade), each with technology, cost and timeline.
+   5. `Feasibility analysis` — test each alternative against five kinds of feasibility: `technical`, `economic` (cost-benefit, ROI), `operational`, `schedule` and `legal`.
+   6. `Evaluation and comparison` — score alternatives against these criteria and choose the best one.
+   7. `Final report and recommendation` — the feasibility report, with a clear `go` / `revise` / `no go` recommendation.
 
-    - Why it matters: this is the cheapest point at which a bad project can be stopped — cancelling here costs weeks; discovering the same problem after deployment costs the whole project budget. (Textbooks vary on the count — five to eight steps — but the five kinds of feasibility are standard.)
+   - Why it matters: this is the cheapest point at which a bad project can be stopped — cancelling here costs weeks; discovering the same problem after deployment costs the whole project budget. (Textbooks vary on the count — five to eight steps — but the five kinds of feasibility are standard.)
 
    কোথায় ফিজিবিলিটি স্টাডি বসে
    ![The SDLC phases in order, beginning with planning and feasibility study before requirement analysis](images/sdlc-phases.webp)
@@ -1242,10 +1242,10 @@ Answer: (Answered in English, as required for IT topics.) A `feasibility study` 
 | Deployment | the running system, user manuals, training |
 | Maintenance | patches, upgrades, change requests |
 
-    Points to note
-    - The SDLC is the **skeleton**; Waterfall, Spiral, Incremental and Agile are different ways of **walking through** it. The phases are the same; what changes is how many times you repeat them and in what order.
-    - **Maintenance is the longest and most expensive phase**, usually taking more than half of the total lifetime cost — a fact most students underestimate.
-    - The cost of fixing a defect rises sharply with each phase it survives.
+   Points to note
+   - The SDLC is the **skeleton**; Waterfall, Spiral, Incremental and Agile are different ways of **walking through** it. The phases are the same; what changes is how many times you repeat them and in what order.
+   - **Maintenance is the longest and most expensive phase**, usually taking more than half of the total lifetime cost — a fact most students underestimate.
+   - The cost of fixing a defect rises sharply with each phase it survives.
 
    The seven phases
    ![The SDLC phases in sequence: planning, requirement analysis, design, coding, testing, deployment and maintenance](images/sdlc-phases.webp)
@@ -1256,186 +1256,186 @@ Answer: (Answered in English, as required for IT topics.) A `feasibility study` 
 
 Answer: Difference between the Waterfall model and the Spiral model
 
-    | Point | Waterfall model | Spiral model |
-    |---|---|---|
-    | Approach | `Linear sequential` — each phase once | `Iterative` — the cycle repeats in loops |
-    | Risk handling | `None` explicitly | `Risk analysis in every loop` — its defining feature |
-    | Requirements | `Frozen` after analysis | Refined at each loop |
-    | Customer involvement | Start and end only | `After every loop`, at the review |
-    | Prototypes | Not used | `Built in each loop` to resolve risk |
-    | Cost | `Low` overhead | `High` — repeated analysis and prototyping |
-    | Suited to | Small projects, fixed requirements | `Large, costly, high-risk` projects |
-    | Documentation | Heavy and formal | Heavy, plus risk reports |
-    | Change | Very expensive | Absorbed in the next loop |
-    | Number of phases | Fixed | `Not fixed` — loops continue until done |
-    | Proposed by | Winston Royce, 1970 | Barry Boehm, 1986 |
+   | Point | Waterfall model | Spiral model |
+   |---|---|---|
+   | Approach | `Linear sequential` — each phase once | `Iterative` — the cycle repeats in loops |
+   | Risk handling | `None` explicitly | `Risk analysis in every loop` — its defining feature |
+   | Requirements | `Frozen` after analysis | Refined at each loop |
+   | Customer involvement | Start and end only | `After every loop`, at the review |
+   | Prototypes | Not used | `Built in each loop` to resolve risk |
+   | Cost | `Low` overhead | `High` — repeated analysis and prototyping |
+   | Suited to | Small projects, fixed requirements | `Large, costly, high-risk` projects |
+   | Documentation | Heavy and formal | Heavy, plus risk reports |
+   | Change | Very expensive | Absorbed in the next loop |
+   | Number of phases | Fixed | `Not fixed` — loops continue until done |
+   | Proposed by | Winston Royce, 1970 | Barry Boehm, 1986 |
 
-    Waterfall
-    ![The waterfall model: requirements, design, coding, testing, deployment and maintenance arranged as a one-way cascade](images/waterfall-model-gfg.webp)
+   Waterfall
+   ![The waterfall model: requirements, design, coding, testing, deployment and maintenance arranged as a one-way cascade](images/waterfall-model-gfg.webp)
 
-    *Six phases, each one finished and signed off before the next begins. (Diagram: GeeksforGeeks, "Waterfall Model — Software Engineering".)*
+   *Six phases, each one finished and signed off before the next begins. (Diagram: GeeksforGeeks, "Waterfall Model — Software Engineering".)*
 
-    Spiral — four quadrants per loop
-    ```
-       +---------------+------------------+
-       |  1. DETERMINE |  2. IDENTIFY AND |
-       |   OBJECTIVES  |   RESOLVE RISKS  |
-       |               |   (prototype)    |
-       +---------------+------------------+
-       |  4. PLAN the  |  3. DEVELOP AND  |
-       |  next loop    |     VERIFY       |
-       +---------------+------------------+
+   Spiral — four quadrants per loop
+   ```
+      +---------------+------------------+
+      |  1. DETERMINE |  2. IDENTIFY AND |
+      |   OBJECTIVES  |   RESOLVE RISKS  |
+      |               |   (prototype)    |
+      +---------------+------------------+
+      |  4. PLAN the  |  3. DEVELOP AND  |
+      |  next loop    |     VERIFY       |
+      +---------------+------------------+
 
-       cost and progress increase OUTWARD with each loop :
-         loop 1 concept -> loop 2 requirements -> loop 3 design
-         -> loop 4 build and test
-    ```
+      cost and progress increase OUTWARD with each loop :
+        loop 1 concept -> loop 2 requirements -> loop 3 design
+        -> loop 4 build and test
+   ```
 
-    - Essential difference: `Waterfall` is `document-driven` — the next phase begins when the previous document is approved, so risk is not addressed and appears in testing, the most expensive place. `Spiral` is `risk-driven` — what to do next is decided by asking which risk is largest, and a doomed project can be stopped at a loop review.
-    - Where each is used: `Waterfall` for small projects with fixed, published requirements and a fixed-price contract; `Spiral` for large, long, expensive systems where the risk of failure is itself the main problem — defence, aerospace, core banking.
+   - Essential difference: `Waterfall` is `document-driven` — the next phase begins when the previous document is approved, so risk is not addressed and appears in testing, the most expensive place. `Spiral` is `risk-driven` — what to do next is decided by asking which risk is largest, and a doomed project can be stopped at a loop review.
+   - Where each is used: `Waterfall` for small projects with fixed, published requirements and a fixed-price contract; `Spiral` for large, long, expensive systems where the risk of failure is itself the main problem — defence, aerospace, core banking.
 
 32. **What is the principles of agile method?** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 compact it 757 (ET: N/A)]*
 
 Answer: The `Agile Manifesto` (2001) lists twelve principles, which follow from its four values.
 
-    The twelve principles
-    ```
-       1. Satisfy the customer through EARLY and CONTINUOUS DELIVERY of
-          valuable software.
+   The twelve principles
+   ```
+      1. Satisfy the customer through EARLY and CONTINUOUS DELIVERY of
+         valuable software.
 
-       2. WELCOME CHANGING REQUIREMENTS, even late in development.
-          Change is a competitive advantage, not a planning failure.
+      2. WELCOME CHANGING REQUIREMENTS, even late in development.
+         Change is a competitive advantage, not a planning failure.
 
-       3. DELIVER WORKING SOFTWARE FREQUENTLY - every couple of weeks
-          to a couple of months, preferring the shorter interval.
+      3. DELIVER WORKING SOFTWARE FREQUENTLY - every couple of weeks
+         to a couple of months, preferring the shorter interval.
 
-       4. Business people and developers must WORK TOGETHER DAILY.
+      4. Business people and developers must WORK TOGETHER DAILY.
 
-       5. Build projects around MOTIVATED INDIVIDUALS. Give them the
-          environment and support they need, and TRUST them.
+      5. Build projects around MOTIVATED INDIVIDUALS. Give them the
+         environment and support they need, and TRUST them.
 
-       6. FACE-TO-FACE CONVERSATION is the most efficient way to convey
-          information within a team.
+      6. FACE-TO-FACE CONVERSATION is the most efficient way to convey
+         information within a team.
 
-       7. WORKING SOFTWARE is the primary measure of progress - not
-          documents written or phases completed.
+      7. WORKING SOFTWARE is the primary measure of progress - not
+         documents written or phases completed.
 
-       8. Promote SUSTAINABLE DEVELOPMENT - a pace the team can keep up
-          indefinitely. No crunch, no burnout.
+      8. Promote SUSTAINABLE DEVELOPMENT - a pace the team can keep up
+         indefinitely. No crunch, no burnout.
 
-       9. Continuous attention to TECHNICAL EXCELLENCE and good design
-          enhances agility. Poor code slows every future sprint.
+      9. Continuous attention to TECHNICAL EXCELLENCE and good design
+         enhances agility. Poor code slows every future sprint.
 
-      10. SIMPLICITY - maximising the work NOT done - is essential.
+     10. SIMPLICITY - maximising the work NOT done - is essential.
 
-      11. The best architectures, requirements and designs emerge from
-          SELF-ORGANISING TEAMS.
+     11. The best architectures, requirements and designs emerge from
+         SELF-ORGANISING TEAMS.
 
-      12. At regular intervals the team REFLECTS on how to become more
-          effective and ADJUSTS accordingly - the RETROSPECTIVE.
-    ```
+     12. At regular intervals the team REFLECTS on how to become more
+         effective and ADJUSTS accordingly - the RETROSPECTIVE.
+   ```
 
-    The four values they rest on
-    ```
-       Individuals and interactions  over  processes and tools
-       Working software              over  comprehensive documentation
-       Customer collaboration        over  contract negotiation
-       Responding to change          over  following a plan
+   The four values they rest on
+   ```
+      Individuals and interactions  over  processes and tools
+      Working software              over  comprehensive documentation
+      Customer collaboration        over  contract negotiation
+      Responding to change          over  following a plan
 
-       The right-hand items still have value ; the left-hand ones have
-       MORE.
-    ```
+      The right-hand items still have value ; the left-hand ones have
+      MORE.
+   ```
 
-    How they appear in practice
-    ![The Scrum cycle: product backlog feeding sprint planning, a one to four week sprint, a working increment, then review and retrospective looping back](images/scrum-cycle-gfg.webp)
+   How they appear in practice
+   ![The Scrum cycle: product backlog feeding sprint planning, a one to four week sprint, a working increment, then review and retrospective looping back](images/scrum-cycle-gfg.webp)
 
-    *Scrum delivers a potentially shippable increment at the end of every sprint, not only at the end of the project. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
-    ```
-       Principles 1 and 3 -> an increment delivered every sprint
-       Principle  2       -> the backlog is re-prioritised each sprint
-       Principles 4 and 6 -> the daily stand-up ; a Product Owner
-                             sitting with the team
-       Principle  7       -> the sprint review demonstrates RUNNING
-                             SOFTWARE, not slides
-       Principle  9       -> TDD , code review , continuous integration
-       Principle 12       -> the retrospective at the end of each sprint
-    ```
-    - The frameworks that implement these principles are `Scrum`, `Kanban`, `Extreme Programming (XP)` and `SAFe`. Agile is the philosophy; those are the methods.
+   *Scrum delivers a potentially shippable increment at the end of every sprint, not only at the end of the project. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
+   ```
+      Principles 1 and 3 -> an increment delivered every sprint
+      Principle  2       -> the backlog is re-prioritised each sprint
+      Principles 4 and 6 -> the daily stand-up ; a Product Owner
+                            sitting with the team
+      Principle  7       -> the sprint review demonstrates RUNNING
+                            SOFTWARE, not slides
+      Principle  9       -> TDD , code review , continuous integration
+      Principle 12       -> the retrospective at the end of each sprint
+   ```
+   - The frameworks that implement these principles are `Scrum`, `Kanban`, `Extreme Programming (XP)` and `SAFe`. Agile is the philosophy; those are the methods.
 
 33. **From the diagram write down the process of prototype development.** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 compact it 758 (ET: N/A)]*
 
 Answer: The question refers to a diagram that was not captured with it, so the standard `prototype model` process is described. Any diagram of this model shows the same cycle.
 
-    The process
-    ![The prototyping model: requirement gathering, quick design, build the prototype, customer evaluation, refine, and finally engineer and maintain the product](images/prototyping-model-gfg.webp)
+   The process
+   ![The prototyping model: requirement gathering, quick design, build the prototype, customer evaluation, refine, and finally engineer and maintain the product](images/prototyping-model-gfg.webp)
 
-    *Use it when the customer cannot describe what they want but will recognise it when they see it. (Diagram: GeeksforGeeks, "Software Engineering — Prototyping Model".)*
-    1. `Requirement gathering` (rough) — agree broad objectives; details are deliberately left open.
-    2. `Quick design` — a fast design covering only what the user will `see`; internal structure is ignored.
-    3. `Build the prototype` — a working but incomplete model, built rapidly, not necessarily efficient.
-    4. `Customer evaluation` — users actually use it and say what is wrong, missing or unnecessary.
-    5. `Refine` — feedback sharpens the requirements; steps 2-5 repeat until satisfied.
-    6. `Engineer the product` — once requirements are clear, the real system is built properly.
-    7. `Test and deliver` — unit, integration, system, acceptance testing, then deployment.
-    8. `Maintenance` — corrective, adaptive, perfective, preventive changes.
+   *Use it when the customer cannot describe what they want but will recognise it when they see it. (Diagram: GeeksforGeeks, "Software Engineering — Prototyping Model".)*
+   1. `Requirement gathering` (rough) — agree broad objectives; details are deliberately left open.
+   2. `Quick design` — a fast design covering only what the user will `see`; internal structure is ignored.
+   3. `Build the prototype` — a working but incomplete model, built rapidly, not necessarily efficient.
+   4. `Customer evaluation` — users actually use it and say what is wrong, missing or unnecessary.
+   5. `Refine` — feedback sharpens the requirements; steps 2-5 repeat until satisfied.
+   6. `Engineer the product` — once requirements are clear, the real system is built properly.
+   7. `Test and deliver` — unit, integration, system, acceptance testing, then deployment.
+   8. `Maintenance` — corrective, adaptive, perfective, preventive changes.
 
-    Types: `throwaway` (discarded once requirements are clear), `evolutionary` (refined into the final product), `incremental` (separate prototypes per module) and `extreme` (for web: UI, then services, then logic).
+   Types: `throwaway` (discarded once requirements are clear), `evolutionary` (refined into the final product), `incremental` (separate prototypes per module) and `extreme` (for web: UI, then services, then logic).
 
-    - Advantages: misunderstandings caught early, the user involved from the start, missing requirements found before coding. Disadvantages: the customer may mistake it for the finished product; quick-and-dirty code, if kept, gives a poorly structured system; the cycle can run on indefinitely.
-    - Use it when requirements are unclear or the UI is heavily interactive; avoid it when requirements are already fixed, or the project is too small to justify the extra work.
+   - Advantages: misunderstandings caught early, the user involved from the start, missing requirements found before coding. Disadvantages: the customer may mistake it for the finished product; quick-and-dirty code, if kept, gives a poorly structured system; the cycle can run on indefinitely.
+   - Use it when requirements are unclear or the UI is heavily interactive; avoid it when requirements are already fixed, or the project is too small to justify the extra work.
 
 34. **From the diagram write down the software evolution.** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 compact it 760 (ET: N/A)]*
 
 Answer: The question refers to a diagram that was not captured with it, so the standard `software evolution` process is described. Any textbook diagram of software evolution shows the same cycle.
 
-    What software evolution is
-    - `Software evolution` is the continual process of developing a software product and then `changing it repeatedly` over its working life to keep it useful. A useful system is never finished — it must change or it becomes obsolete.
+   What software evolution is
+   - `Software evolution` is the continual process of developing a software product and then `changing it repeatedly` over its working life to keep it useful. A useful system is never finished — it must change or it becomes obsolete.
 
-    The process
-    ```
-    Existing system in use
-             |
-    Change requests          (bug reports, new rules, new hardware)
-             |
-    Impact analysis          which modules are affected, how much will it cost
-             |
-    Release planning         group the changes into one planned release
-             |
-    Implement the changes    code, review, regression-test
-             |
-    Release the new version  -> and the cycle starts again
-    ```
-    1. `Change requests` arrive from users, management, changed law, or defects found in operation.
-    2. `Impact analysis` — what modules are affected, what it will cost, what it might break; poor-value requests are rejected here.
-    3. `Release planning` — accepted requests are grouped into a release and prioritised against the budget.
-    4. `System implementation` — changes are designed, coded, and `regression tested` to prove nothing else broke.
-    5. `Release` — deployed, documentation updated, users informed — then the cycle begins again.
+   The process
+   ```
+   Existing system in use
+            |
+   Change requests          (bug reports, new rules, new hardware)
+            |
+   Impact analysis          which modules are affected, how much will it cost
+            |
+   Release planning         group the changes into one planned release
+            |
+   Implement the changes    code, review, regression-test
+            |
+   Release the new version  -> and the cycle starts again
+   ```
+   1. `Change requests` arrive from users, management, changed law, or defects found in operation.
+   2. `Impact analysis` — what modules are affected, what it will cost, what it might break; poor-value requests are rejected here.
+   3. `Release planning` — accepted requests are grouped into a release and prioritised against the budget.
+   4. `System implementation` — changes are designed, coded, and `regression tested` to prove nothing else broke.
+   5. `Release` — deployed, documentation updated, users informed — then the cycle begins again.
 
-    Types of change: `corrective` (~20%, fix defects), `adaptive` (~25%, new OS/law), `perfective` (~50%, the largest share — new features/performance), `preventive` (~5%, restructuring).
+   Types of change: `corrective` (~20%, fix defects), `adaptive` (~25%, new OS/law), `perfective` (~50%, the largest share — new features/performance), `preventive` (~5%, restructuring).
 
-    Lehman's laws: `continuing change` — a program in real use must change or become less useful; `increasing complexity` — its structure degrades unless deliberately maintained; `conservation of familiarity` — the amount of change per release stays roughly constant.
+   Lehman's laws: `continuing change` — a program in real use must change or become less useful; `increasing complexity` — its structure degrades unless deliberately maintained; `conservation of familiarity` — the amount of change per release stays roughly constant.
 
-    Stages of a system's life: `development` (initial build) -> `evolution` (regular releases, team still understands it) -> `servicing` (only essential fixes, understanding fading) -> `phase-out` (run until replaced). `Low coupling/high cohesion`, a maintained test suite and regular `refactoring` keep a system in `evolution` longer; neglecting them makes `re-engineering` eventually cheaper than continued patching.
+   Stages of a system's life: `development` (initial build) -> `evolution` (regular releases, team still understands it) -> `servicing` (only essential fixes, understanding fading) -> `phase-out` (run until replaced). `Low coupling/high cohesion`, a maintained test suite and regular `refactoring` keep a system in `evolution` longer; neglecting them makes `re-engineering` eventually cheaper than continued patching.
 
 35. **(খ) SDLC diagram সহ বর্ণনা করুন। SDLC এর মেজর phases গুলি কী?** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 779 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What SDLC is
     - `SDLC` — the `Software Development Life Cycle` — is the structured process a software product follows from the first idea to final retirement, divided into ordered phases so that cost, schedule and quality remain controllable.
 
-    Diagram
-    ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
+   Diagram
+   ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
 
-    *The same six phases appear in every model; what changes between models is how many times you go round them. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
-    The major phases
-    1. `Planning and feasibility` — fix scope, budget, schedule, team; test technical/economic/operational/schedule/legal feasibility.
-    2. `Requirement analysis` — gather user needs; separate `functional` from `non-functional`. Output: `SRS`, signed off by the customer.
-    3. `Design` — high-level (architecture, modules, database) and low-level (algorithms, interfaces, screens). Output: SDD, ER/DFD/UML diagrams.
-    4. `Coding` — design turned into source code, module by module, under version control.
-    5. `Testing` — unit -> integration -> system -> acceptance (by the customer, the formal sign-off).
-    6. `Deployment` — install live, migrate data, train users (`direct`/`parallel`/`pilot`/`phased`).
-    7. `Maintenance` — corrective, adaptive, perfective, preventive change; `60-80%` of total lifetime cost.
+   *The same six phases appear in every model; what changes between models is how many times you go round them. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+   The major phases
+   1. `Planning and feasibility` — fix scope, budget, schedule, team; test technical/economic/operational/schedule/legal feasibility.
+   2. `Requirement analysis` — gather user needs; separate `functional` from `non-functional`. Output: `SRS`, signed off by the customer.
+   3. `Design` — high-level (architecture, modules, database) and low-level (algorithms, interfaces, screens). Output: SDD, ER/DFD/UML diagrams.
+   4. `Coding` — design turned into source code, module by module, under version control.
+   5. `Testing` — unit -> integration -> system -> acceptance (by the customer, the formal sign-off).
+   6. `Deployment` — install live, migrate data, train users (`direct`/`parallel`/`pilot`/`phased`).
+   7. `Maintenance` — corrective, adaptive, perfective, preventive change; `60-80%` of total lifetime cost.
 
-    - Why the order matters: the cost of correcting an error rises steeply with the phase where it is found — `1` in requirements, `10` in coding, `100+` after release. A defined life cycle exists to catch errors at the cheap end.
+   - Why the order matters: the cost of correcting an error rises steeply with the phase where it is found — `1` in requirements, `10` in coding, `100+` after release. A defined life cycle exists to catch errors at the cheap end.
 
 36. **(ii) Software development এর Agile Method সম্পর্কে আলোচনা করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 784 (ET: N/A)]*
 
@@ -1443,35 +1443,35 @@ Answer: (Answered in English, as required for IT topics.) What the Agile method 
     - `Agile` is an approach in which software is built in short, repeated cycles called `sprints`, each producing `working software`, with the customer involved throughout. It was set out in the `Agile Manifesto` of 2001. It is a philosophy rather than a single method.
     ![The Scrum cycle: product backlog, sprint planning, a one to four week sprint, a working increment, review and retrospective, looping back to the backlog](images/scrum-cycle-gfg.webp)
 
-    *Everything the team will ever build sits in one ordered list, the product backlog; a sprint simply takes the top few items. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
-    ```
-       Every sprint contains ANALYSIS, DESIGN, CODING and TESTING - a
-       complete mini life cycle, for a small slice of the product.
-       That single structural change is what separates Agile from
-       Waterfall.
-    ```
+   *Everything the team will ever build sits in one ordered list, the product backlog; a sprint simply takes the top few items. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
+   ```
+      Every sprint contains ANALYSIS, DESIGN, CODING and TESTING - a
+      complete mini life cycle, for a small slice of the product.
+      That single structural change is what separates Agile from
+      Waterfall.
+   ```
 
-    Its four values
-    ```
-       Individuals and interactions  over  processes and tools
-       Working software              over  comprehensive documentation
-       Customer collaboration        over  contract negotiation
-       Responding to change          over  following a plan
+   Its four values
+   ```
+      Individuals and interactions  over  processes and tools
+      Working software              over  comprehensive documentation
+      Customer collaboration        over  contract negotiation
+      Responding to change          over  following a plan
 
-       The right-hand items still have value ; the left-hand ones have
-       MORE. Agile does not discard documentation or planning.
-    ```
+      The right-hand items still have value ; the left-hand ones have
+      MORE. Agile does not discard documentation or planning.
+   ```
 
-    How a sprint runs — Scrum, the commonest framework
-    - Roles: `Product Owner` (owns/prioritises the backlog), `Scrum Master` (removes obstacles), `Development Team` (self-organising).
-    - Events: `sprint planning`, `daily stand-up`, `sprint review` (demo working software), `retrospective`.
-    - Artefacts: `product backlog`, `sprint backlog`, the `increment`, and a `burndown chart`.
+   How a sprint runs — Scrum, the commonest framework
+   - Roles: `Product Owner` (owns/prioritises the backlog), `Scrum Master` (removes obstacles), `Development Team` (self-organising).
+   - Events: `sprint planning`, `daily stand-up`, `sprint review` (demo working software), `retrospective`.
+   - Artefacts: `product backlog`, `sprint backlog`, the `increment`, and a `burndown chart`.
 
-    Advantages: working software every `1-4 weeks`; change is welcomed via backlog re-prioritisation; defects found early and cheap; risk surfaces at each sprint review; high customer satisfaction.
+   Advantages: working software every `1-4 weeks`; change is welcomed via backlog re-prioritisation; defects found early and cheap; risk surfaces at each sprint review; high customer satisfaction.
 
-    Disadvantages: `light documentation` hurts later maintenance; `cost/scope cannot be fixed in advance` — a problem for fixed-price tenders; `scope creep` without a disciplined Product Owner; needs a continuously available customer and a skilled team.
+   Disadvantages: `light documentation` hurts later maintenance; `cost/scope cannot be fixed in advance` — a problem for fixed-price tenders; `scope creep` without a disciplined Product Owner; needs a continuously available customer and a skilled team.
 
-    - Frameworks built on Agile: `Scrum`, `Kanban`, `Extreme Programming`, `SAFe`. Large institutions typically run a `hybrid` — Waterfall planning up front, Agile sprints for the build.
+   - Frameworks built on Agile: `Scrum`, `Kanban`, `Extreme Programming`, `SAFe`. Large institutions typically run a `hybrid` — Waterfall planning up front, Agile sprints for the build.
 
 37. **(a) What is Agile? Mentionits four values.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 796 (ET: N/A)]*
 
@@ -1479,119 +1479,119 @@ Answer: What Agile is
     - `Agile` is an approach to software development in which the product is built in short, repeated cycles called `sprints`, each producing `working software`, with the customer involved throughout. It was defined in the `Agile Manifesto` of 2001 by 17 practitioners. It is a philosophy, not a single method.
     ![The Scrum cycle: product backlog, a one to four week sprint, a working increment, then review and retrospective feeding back into the backlog](images/scrum-cycle-gfg.webp)
 
-    *The retrospective is about the team's own way of working — it is what makes the next sprint better than this one. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
-    ```
-       Every sprint contains ANALYSIS, DESIGN, CODING and TESTING for a
-       small slice of the product - a complete mini life cycle.
-    ```
+   *The retrospective is about the team's own way of working — it is what makes the next sprint better than this one. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
+   ```
+      Every sprint contains ANALYSIS, DESIGN, CODING and TESTING for a
+      small slice of the product - a complete mini life cycle.
+   ```
 
-    Its four values
-    ```
-       1. INDIVIDUALS AND INTERACTIONS  over  processes and tools
-            A motivated team that talks to each other beats a rigid
-            process. A five-minute conversation settles what a week of
-            emails will not.
+   Its four values
+   ```
+      1. INDIVIDUALS AND INTERACTIONS  over  processes and tools
+           A motivated team that talks to each other beats a rigid
+           process. A five-minute conversation settles what a week of
+           emails will not.
 
-       2. WORKING SOFTWARE  over  comprehensive documentation
-            Progress is measured by software that RUNS, not by the
-            number of documents produced. Document what is genuinely
-            needed, no more.
+      2. WORKING SOFTWARE  over  comprehensive documentation
+           Progress is measured by software that RUNS, not by the
+           number of documents produced. Document what is genuinely
+           needed, no more.
 
-       3. CUSTOMER COLLABORATION  over  contract negotiation
-            Work WITH the customer continuously rather than arguing
-            about what the signed contract says. A Product Owner sits
-            with the team.
+      3. CUSTOMER COLLABORATION  over  contract negotiation
+           Work WITH the customer continuously rather than arguing
+           about what the signed contract says. A Product Owner sits
+           with the team.
 
-       4. RESPONDING TO CHANGE  over  following a plan
-            A changed requirement is useful information, not a failure
-            of planning. The backlog is re-prioritised every sprint.
-    ```
-    ```
-       THE QUALIFICATION THAT IS OFTEN MISSED :
+      4. RESPONDING TO CHANGE  over  following a plan
+           A changed requirement is useful information, not a failure
+           of planning. The backlog is re-prioritised every sprint.
+   ```
+   ```
+      THE QUALIFICATION THAT IS OFTEN MISSED :
 
-       "While there is value in the items on the RIGHT, we value the
-        items on the LEFT MORE."
+      "While there is value in the items on the RIGHT, we value the
+       items on the LEFT MORE."
 
-       Agile does NOT say documentation, tools, contracts or plans are
-       worthless. It says that when the two conflict, the left-hand
-       item wins.
-    ```
+      Agile does NOT say documentation, tools, contracts or plans are
+      worthless. It says that when the two conflict, the left-hand
+      item wins.
+   ```
 
-    - The twelve principles that follow from these values include: satisfy the customer through `early and continuous delivery`; `welcome changing requirements` even late; deliver `frequently`; business and developers work together `daily`; `working software` is the primary measure of progress; maintain a `sustainable pace`; and the team `reflects and adjusts` at regular intervals.
-    - The frameworks that implement Agile: `Scrum` (sprints, Product Owner, Scrum Master, daily stand-up), `Kanban` (visualise the work, limit work in progress), `Extreme Programming` (pair programming, TDD, continuous integration) and `SAFe` for large organisations.
+   - The twelve principles that follow from these values include: satisfy the customer through `early and continuous delivery`; `welcome changing requirements` even late; deliver `frequently`; business and developers work together `daily`; `working software` is the primary measure of progress; maintain a `sustainable pace`; and the team `reflects and adjusts` at regular intervals.
+   - The frameworks that implement Agile: `Scrum` (sprints, Product Owner, Scrum Master, daily stand-up), `Kanban` (visualise the work, limit work in progress), `Extreme Programming` (pair programming, TDD, continuous integration) and `SAFe` for large organisations.
 
 38. **What is SDLC? List the stages involed in the SDLC process. Which stages ensures the user acceptance of the system?** *[BTRC Sub-Assistant Director (Technical) 2021 compact it 811 (ET: IBA)]*
 
 Answer: What SDLC is
     - `SDLC` stands for `Software Development Life Cycle`. It is the structured process a software product goes through from the first idea to final retirement, divided into ordered phases so that cost, schedule and quality remain controllable.
 
-    The stages
-    ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
+   The stages
+   ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
 
-    *Each phase has a clear entry condition and a clear deliverable, which is what makes progress measurable. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
-    1. `Planning and feasibility` — scope, budget, schedule, team; technical/economic/operational/schedule/legal feasibility tested.
-    2. `Requirement analysis` — functional and non-functional requirements gathered. Output: `SRS`, signed off by the customer.
-    3. `Design` — high-level (architecture, modules, database) and low-level (algorithms, interfaces, screens).
-    4. `Coding` — the design turned into source code, module by module.
-    5. `Testing` — unit -> integration -> system -> acceptance.
-    6. `Deployment` — install, migrate data, train users, go live.
-    7. `Maintenance` — corrective, adaptive, perfective and preventive change.
+   *Each phase has a clear entry condition and a clear deliverable, which is what makes progress measurable. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+   1. `Planning and feasibility` — scope, budget, schedule, team; technical/economic/operational/schedule/legal feasibility tested.
+   2. `Requirement analysis` — functional and non-functional requirements gathered. Output: `SRS`, signed off by the customer.
+   3. `Design` — high-level (architecture, modules, database) and low-level (algorithms, interfaces, screens).
+   4. `Coding` — the design turned into source code, module by module.
+   5. `Testing` — unit -> integration -> system -> acceptance.
+   6. `Deployment` — install, migrate data, train users, go live.
+   7. `Maintenance` — corrective, adaptive, perfective and preventive change.
 
-    Which stage ensures user acceptance? The `testing` stage — specifically `User Acceptance Testing (UAT)`, the last level before deployment.
-    ```
-       UNIT         each module           by developers
-       INTEGRATION  modules together      by developers
-       SYSTEM       whole product vs SRS  by the QA team
-       ACCEPTANCE   business fitness      by the CUSTOMER  <- sign-off
-    ```
-    - Earlier levels prove the software works `as built`; UAT is run by `actual users`, with real business data, proving it does what the `business needs` — the customer's formal sign-off that authorises deployment. Related forms: `alpha testing` (users, at the developer's site) and `beta testing` (real users, their own environment). Note the acceptance criteria come from the `SRS`, so a wrong SRS makes UAT fail however good the code is.
+   Which stage ensures user acceptance? The `testing` stage — specifically `User Acceptance Testing (UAT)`, the last level before deployment.
+   ```
+      UNIT         each module           by developers
+      INTEGRATION  modules together      by developers
+      SYSTEM       whole product vs SRS  by the QA team
+      ACCEPTANCE   business fitness      by the CUSTOMER  <- sign-off
+   ```
+   - Earlier levels prove the software works `as built`; UAT is run by `actual users`, with real business data, proving it does what the `business needs` — the customer's formal sign-off that authorises deployment. Related forms: `alpha testing` (users, at the developer's site) and `beta testing` (real users, their own environment). Note the acceptance criteria come from the `SRS`, so a wrong SRS makes UAT fail however good the code is.
 
 39. **(ii) Software development এর ধাপসমূহ সংক্ষেপে বর্ণনা করুন।** *[BPSC Assistant Network Engineer 2020 compact it 960 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The steps of software development — the `SDLC`.
     ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
 
-    *Cost of fixing a defect rises sharply the further down this chain it is found — a requirement error caught in testing can cost a hundred times more than one caught in analysis. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+   *Cost of fixing a defect rises sharply the further down this chain it is found — a requirement error caught in testing can cost a hundred times more than one caught in analysis. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
 
-    1. Planning and feasibility study
-    - Fix the scope, budget, schedule and team. Check `technical`, `economic`, `operational`, `schedule` and `legal` feasibility. A doomed project can still be stopped here, cheaply.
-    - Output: project plan, feasibility report.
+   1. Planning and feasibility study
+   - Fix the scope, budget, schedule and team. Check `technical`, `economic`, `operational`, `schedule` and `legal` feasibility. A doomed project can still be stopped here, cheaply.
+   - Output: project plan, feasibility report.
 
-    2. Requirement analysis
-    - Gather what users actually need — interviews, questionnaires, observation, study of existing documents. Separate `functional` requirements (what it must do) from `non-functional` ones (speed, security, availability).
-    - Output: `SRS`, signed off by the customer.
+   2. Requirement analysis
+   - Gather what users actually need — interviews, questionnaires, observation, study of existing documents. Separate `functional` requirements (what it must do) from `non-functional` ones (speed, security, availability).
+   - Output: `SRS`, signed off by the customer.
 
-    3. Design
-    - Decide `how` it will be built. `High-level design` fixes the architecture, modules and database schema; `low-level design` fixes algorithms, interfaces and screens.
-    - Output: design document, ER diagram, DFD, UML diagrams.
+   3. Design
+   - Decide `how` it will be built. `High-level design` fixes the architecture, modules and database schema; `low-level design` fixes algorithms, interfaces and screens.
+   - Output: design document, ER diagram, DFD, UML diagrams.
 
-    4. Coding — implementation
-    - Write the code module by module against the design, following coding standards, under version control, with code review.
-    - Output: source code, unit-tested modules.
+   4. Coding — implementation
+   - Write the code module by module against the design, following coding standards, under version control, with code review.
+   - Output: source code, unit-tested modules.
 
-    5. Testing
-    ```
-       UNIT         each module alone         by developers
-       INTEGRATION  modules working together  by developers
-       SYSTEM       whole product vs the SRS  by the QA team
-       ACCEPTANCE   business fitness          by the CUSTOMER
-    ```
-    - Output: test reports and a stable build.
+   5. Testing
+   ```
+      UNIT         each module alone         by developers
+      INTEGRATION  modules working together  by developers
+      SYSTEM       whole product vs the SRS  by the QA team
+      ACCEPTANCE   business fitness          by the CUSTOMER
+   ```
+   - Output: test reports and a stable build.
 
-    6. Deployment
-    - Install in the live environment, migrate the data, train the users and go live. The release may be `direct`, `parallel`, `pilot` or `phased`.
-    - Output: the running system.
+   6. Deployment
+   - Install in the live environment, migrate the data, train the users and go live. The release may be `direct`, `parallel`, `pilot` or `phased`.
+   - Output: the running system.
 
-    7. Maintenance
-    ```
-       CORRECTIVE  fix defects found in use
-       ADAPTIVE    adjust to a new OS , database or law
-       PERFECTIVE  add features , improve performance
-       PREVENTIVE  restructure to avoid future trouble
-    ```
-    - Maintenance takes `60 to 80 per cent` of the total lifetime cost.
+   7. Maintenance
+   ```
+      CORRECTIVE  fix defects found in use
+      ADAPTIVE    adjust to a new OS , database or law
+      PERFECTIVE  add features , improve performance
+      PREVENTIVE  restructure to avoid future trouble
+   ```
+   - Maintenance takes `60 to 80 per cent` of the total lifetime cost.
 
-    - Why the sequence matters: the cost of fixing an error rises steeply with the phase in which it is found — `1` in requirements, `10` in coding, `100 or more` after release. Catching problems early is the whole purpose of a defined life cycle.
+   - Why the sequence matters: the cost of fixing an error rises steeply with the phase in which it is found — `1` in requirements, `10` in coding, `100 or more` after release. Catching problems early is the whole purpose of a defined life cycle.
 
 40. **What is Agile Methodology? Difference between Agile Model and Waterfall Model.** *[Combined 4 Banks Assistant Programmer 2020 compact it 1003-1004 (ET: DU)]*
 
@@ -1599,118 +1599,118 @@ Answer: What Agile methodology is
     - `Agile` is an approach in which software is built in short, repeated cycles called `sprints`, each producing `working software`, with the customer involved throughout. It was set out in the `Agile Manifesto` of 2001.
     ![The Scrum cycle: product backlog, a one to four week sprint, a working increment, then review and retrospective looping back to the backlog](images/scrum-cycle-gfg.webp)
 
-    *A sprint is time-boxed: it ends on its date whether or not everything planned is finished. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
-    Every sprint contains analysis, design, coding and testing for a small slice of the product — a complete mini life cycle. Its four values: `individuals and interactions` over processes and tools, `working software` over comprehensive documentation, `customer collaboration` over contract negotiation, `responding to change` over following a plan.
+   *A sprint is time-boxed: it ends on its date whether or not everything planned is finished. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
+   Every sprint contains analysis, design, coding and testing for a small slice of the product — a complete mini life cycle. Its four values: `individuals and interactions` over processes and tools, `working software` over comprehensive documentation, `customer collaboration` over contract negotiation, `responding to change` over following a plan.
 
-    Difference between the Agile model and the Waterfall model
+   Difference between the Agile model and the Waterfall model
 
-    | Point | Waterfall | Agile |
-    |---|---|---|
-    | Approach | `Sequential` — one phase after another | `Iterative` and incremental |
-    | Requirements | `Frozen` after analysis | A `living backlog`, re-prioritised each sprint |
-    | Delivery | `Once`, at the very end | Working software every `1–4 weeks` |
-    | Customer involvement | Start and end only | `Continuous` — a Product Owner in the team |
-    | Testing | One phase `at the end` | `Inside every sprint` |
-    | Cost of change | `Very high` | `Low` |
-    | Documentation | Heavy and formal | Light — "just enough" |
-    | Team | Specialised, hierarchical | `Cross-functional`, self-organising |
-    | Risk discovery | `Late`, in testing | `Early`, at each review |
-    | Progress measured by | Documents and phases completed | `Working software` |
-    | Best for | Fixed, well-understood requirements | Unclear or changing requirements |
+   | Point | Waterfall | Agile |
+   |---|---|---|
+   | Approach | `Sequential` — one phase after another | `Iterative` and incremental |
+   | Requirements | `Frozen` after analysis | A `living backlog`, re-prioritised each sprint |
+   | Delivery | `Once`, at the very end | Working software every `1–4 weeks` |
+   | Customer involvement | Start and end only | `Continuous` — a Product Owner in the team |
+   | Testing | One phase `at the end` | `Inside every sprint` |
+   | Cost of change | `Very high` | `Low` |
+   | Documentation | Heavy and formal | Light — "just enough" |
+   | Team | Specialised, hierarchical | `Cross-functional`, self-organising |
+   | Risk discovery | `Late`, in testing | `Early`, at each review |
+   | Progress measured by | Documents and phases completed | `Working software` |
+   | Best for | Fixed, well-understood requirements | Unclear or changing requirements |
 
-    The structural difference
-    ```
-    WATERFALL                                    AGILE
-    ---------------------------------            ---------------------------------
-    Requirements                                 Backlog
-         |                                          |
-       Design                                  +-> Sprint (1-4 weeks)
-         |                                      |     |
-        Code                                    |  working increment
-         |                                      |     |
-        Test                                    +-- review + feedback
-         |                                            (repeat)
-       Deploy
+   The structural difference
+   ```
+   WATERFALL                                    AGILE
+   ---------------------------------            ---------------------------------
+   Requirements                                 Backlog
+        |                                          |
+      Design                                  +-> Sprint (1-4 weeks)
+        |                                      |     |
+       Code                                    |  working increment
+        |                                      |     |
+       Test                                    +-- review + feedback
+        |                                            (repeat)
+      Deploy
 
-    one long pass, fixed scope                   many short loops, flexible scope
-    customer sees it at the end                  customer sees it every sprint
-    ```
-    - The structural difference above (Waterfall runs each phase once for the whole product, Agile runs all phases every sprint for a small slice) explains why Agile finds errors while cheap and Waterfall finds them late, in testing, the expensive point.
-    - Where each wins: `Waterfall` for fixed, published requirements, fixed-price tenders and safety-critical systems; `Agile` where requirements are unclear or changing and early delivery matters. Most large organisations run a `hybrid` — Waterfall planning up front, Agile sprints for the build.
+   one long pass, fixed scope                   many short loops, flexible scope
+   customer sees it at the end                  customer sees it every sprint
+   ```
+   - The structural difference above (Waterfall runs each phase once for the whole product, Agile runs all phases every sprint for a small slice) explains why Agile finds errors while cheap and Waterfall finds them late, in testing, the expensive point.
+   - Where each wins: `Waterfall` for fixed, published requirements, fixed-price tenders and safety-critical systems; `Agile` where requirements are unclear or changing and early delivery matters. Most large organisations run a `hybrid` — Waterfall planning up front, Agile sprints for the build.
 
 41. **What is SDLC? Write down the step of SDLC.** *[Bangladesh Television Assistant Programmer 2019 compact it 1066 (ET: N/A)]*
 
 Answer: What SDLC is
     - `SDLC` stands for `Software Development Life Cycle`. It is the structured process a software product follows from the first idea to final retirement, divided into ordered phases so that cost, schedule and quality remain controllable.
 
-    The steps
-    ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
+   The steps
+   ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
 
-    *The life cycle is the common skeleton; waterfall, spiral and agile are just different ways of walking through it. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
-    ```
-       1. PLANNING AND FEASIBILITY
-            Fix the scope, budget, schedule and team. Test technical,
-            economic, operational, schedule and legal feasibility.
-            Output : project plan , feasibility report.
+   *The life cycle is the common skeleton; waterfall, spiral and agile are just different ways of walking through it. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+   ```
+      1. PLANNING AND FEASIBILITY
+           Fix the scope, budget, schedule and team. Test technical,
+           economic, operational, schedule and legal feasibility.
+           Output : project plan , feasibility report.
 
-       2. REQUIREMENT ANALYSIS
-            Gather user needs through interviews, questionnaires and
-            observation. Separate FUNCTIONAL requirements from
-            NON-FUNCTIONAL ones - speed, security, availability.
-            Output : SRS , signed off by the customer.
+      2. REQUIREMENT ANALYSIS
+           Gather user needs through interviews, questionnaires and
+           observation. Separate FUNCTIONAL requirements from
+           NON-FUNCTIONAL ones - speed, security, availability.
+           Output : SRS , signed off by the customer.
 
-       3. DESIGN
-            HIGH-LEVEL : architecture, modules, database schema.
-            LOW-LEVEL  : algorithms, interfaces, screen layouts.
-            Output : SDD , ER diagram , DFD , UML diagrams.
+      3. DESIGN
+           HIGH-LEVEL : architecture, modules, database schema.
+           LOW-LEVEL  : algorithms, interfaces, screen layouts.
+           Output : SDD , ER diagram , DFD , UML diagrams.
 
-       4. CODING (IMPLEMENTATION)
-            The design is turned into source code, module by module,
-            following coding standards, under version control.
-            Output : source code , unit-tested modules.
+      4. CODING (IMPLEMENTATION)
+           The design is turned into source code, module by module,
+           following coding standards, under version control.
+           Output : source code , unit-tested modules.
 
-       5. TESTING
-            UNIT -> INTEGRATION -> SYSTEM -> ACCEPTANCE.
-            Acceptance testing is done by the CUSTOMER and is the
-            formal sign-off before release.
-            Output : test reports , a stable build.
+      5. TESTING
+           UNIT -> INTEGRATION -> SYSTEM -> ACCEPTANCE.
+           Acceptance testing is done by the CUSTOMER and is the
+           formal sign-off before release.
+           Output : test reports , a stable build.
 
-       6. DEPLOYMENT
-            Install in the live environment, migrate the data, train
-            the users, go live. Release may be DIRECT , PARALLEL ,
-            PILOT or PHASED.
-            Output : the running system.
+      6. DEPLOYMENT
+           Install in the live environment, migrate the data, train
+           the users, go live. Release may be DIRECT , PARALLEL ,
+           PILOT or PHASED.
+           Output : the running system.
 
-       7. MAINTENANCE
-            CORRECTIVE (fix defects) , ADAPTIVE (new OS or law) ,
-            PERFECTIVE (new features) , PREVENTIVE (restructure).
-            Takes 60-80 per cent of total lifetime cost.
-    ```
-    - The models that arrange these steps differently: `Waterfall` runs them once in strict order; `Incremental` repeats them per release; `Spiral` adds explicit risk analysis to each loop; `V-model` pairs each development phase with its test level; and `Agile` compresses the whole cycle into a 1–4 week sprint repeated continuously.
-    - Why the order matters: an error costs about `1` unit to fix in requirements, `10` in coding and `100 or more` after release. Catching problems early is the entire purpose of a defined life cycle.
+      7. MAINTENANCE
+           CORRECTIVE (fix defects) , ADAPTIVE (new OS or law) ,
+           PERFECTIVE (new features) , PREVENTIVE (restructure).
+           Takes 60-80 per cent of total lifetime cost.
+   ```
+   - The models that arrange these steps differently: `Waterfall` runs them once in strict order; `Incremental` repeats them per release; `Spiral` adds explicit risk analysis to each loop; `V-model` pairs each development phase with its test level; and `Agile` compresses the whole cycle into a 1–4 week sprint repeated continuously.
+   - Why the order matters: an error costs about `1` unit to fix in requirements, `10` in coding and `100 or more` after release. Catching problems early is the entire purpose of a defined life cycle.
 
 42. **(ক) Software Development Life Cycle (SDLC) এর বিভিন্ন ধাপগুলো উল্লেখ করুন ও সংক্ষেপে বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1086 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The phases of the `Software Development Life Cycle (SDLC)`.
     ![The six phases of the software development life cycle: planning and feasibility, requirement analysis, design, coding, testing and deployment](images/sdlc-phases.webp)
 
-    *Deployment is not the end — maintenance follows and usually consumes more than half of the total lifetime cost. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
+   *Deployment is not the end — maintenance follows and usually consumes more than half of the total lifetime cost. (Diagram: GeeksforGeeks, "Software Development Life Cycle (SDLC)".)*
 
-    1. `Planning and feasibility` — fix scope, budget, schedule, team; test `technical`, `economic`, `operational`, `schedule` and `legal` feasibility. Output: project plan, feasibility report.
-    2. `Requirement analysis` — gather user needs; separate `functional` from `non-functional`. Output: `SRS`, signed off by the customer.
-    3. `Design` — high-level (architecture, modules, database schema) and low-level (algorithms, interfaces, screens). Output: SDD, ER/DFD/UML diagrams.
-    4. `Coding` — design turned into source code, module by module, under version control, each module unit tested.
-    5. `Testing`
-    ```
-       UNIT         each module alone         by developers
-       INTEGRATION  modules working together  by developers
-       SYSTEM       whole product vs the SRS  by the QA team
-       ACCEPTANCE   business fitness          by the CUSTOMER
-    ```
-    6. `Deployment` — install, migrate data, train users, go live (`direct`/`parallel`/`pilot`/`phased`).
-    7. `Maintenance` — `corrective`, `adaptive`, `perfective`, `preventive` change; `60-80%` of total lifetime cost.
+   1. `Planning and feasibility` — fix scope, budget, schedule, team; test `technical`, `economic`, `operational`, `schedule` and `legal` feasibility. Output: project plan, feasibility report.
+   2. `Requirement analysis` — gather user needs; separate `functional` from `non-functional`. Output: `SRS`, signed off by the customer.
+   3. `Design` — high-level (architecture, modules, database schema) and low-level (algorithms, interfaces, screens). Output: SDD, ER/DFD/UML diagrams.
+   4. `Coding` — design turned into source code, module by module, under version control, each module unit tested.
+   5. `Testing`
+   ```
+      UNIT         each module alone         by developers
+      INTEGRATION  modules working together  by developers
+      SYSTEM       whole product vs the SRS  by the QA team
+      ACCEPTANCE   business fitness          by the CUSTOMER
+   ```
+   6. `Deployment` — install, migrate data, train users, go live (`direct`/`parallel`/`pilot`/`phased`).
+   7. `Maintenance` — `corrective`, `adaptive`, `perfective`, `preventive` change; `60-80%` of total lifetime cost.
 
-    - Why the sequence matters: the cost of correcting an error rises steeply with the phase where it is found — `1` unit in requirements, `10` in coding, `100+` after release. Catching problems early is the whole purpose of a defined life cycle.
+   - Why the sequence matters: the cost of correcting an error rises steeply with the phase where it is found — `1` unit in requirements, `10` in coding, `100+` after release. Catching problems early is the whole purpose of a defined life cycle.
 
 43. **(খ) Software Development এর ক্ষেত্রে Agile মডেল সম্পর্কে লিখুন। অন্যান্য মডেলের তুলনায় এ মডেলের সুবিধা কি?** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1086 (ET: N/A)]*
 
@@ -1718,29 +1718,29 @@ Answer: (Answered in English, as required for IT topics.) The Agile model
     - `Agile` is an approach in which software is built in short, repeated cycles called `sprints`, each producing `working software`, with the customer involved throughout. It was defined in the `Agile Manifesto` of 2001.
     ![The Scrum cycle: product backlog, sprint planning, a one to four week sprint, a working increment, review and retrospective, returning to the backlog](images/scrum-cycle-gfg.webp)
 
-    *Three roles keep the loop turning: the Product Owner orders the backlog, the Scrum Master removes obstacles, and the Development Team builds the increment. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
-    ```
-       Every sprint contains ANALYSIS, DESIGN, CODING and TESTING for
-       a small slice of the product - a complete mini life cycle.
+   *Three roles keep the loop turning: the Product Owner orders the backlog, the Scrum Master removes obstacles, and the Development Team builds the increment. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
+   ```
+      Every sprint contains ANALYSIS, DESIGN, CODING and TESTING for
+      a small slice of the product - a complete mini life cycle.
 
-       THE FOUR VALUES
-         Individuals and interactions over processes and tools
-         Working software            over comprehensive documentation
-         Customer collaboration      over contract negotiation
-         Responding to change        over following a plan
-    ```
-    - Scrum (the commonest framework): roles `Product Owner`/`Scrum Master`/`Development Team`; events `sprint planning`/`daily stand-up`/`sprint review`/`retrospective`; artefacts `product backlog`/`sprint backlog`/`increment`.
+      THE FOUR VALUES
+        Individuals and interactions over processes and tools
+        Working software            over comprehensive documentation
+        Customer collaboration      over contract negotiation
+        Responding to change        over following a plan
+   ```
+   - Scrum (the commonest framework): roles `Product Owner`/`Scrum Master`/`Development Team`; events `sprint planning`/`daily stand-up`/`sprint review`/`retrospective`; artefacts `product backlog`/`sprint backlog`/`increment`.
 
-    Advantages over the other models
-    - `Working software arrives early` — every `1-4 weeks`, unlike Waterfall/Spiral/V-model which deliver only near the end.
-    - `Change is welcomed` — the backlog is re-prioritised each sprint, instead of a costly formal amendment.
-    - `Defects are caught while cheap` — tested every sprint, instead of once at the end (cost: 1 in requirements vs 100+ after release).
-    - `Risk is exposed early`, at each sprint review — Spiral also handles risk, but at far higher cost.
-    - `The customer steers the product` — a Product Owner sits with the team.
-    - `Real progress is visible`, measured by working software rather than documents delivered.
-    - `The team improves itself` — the retrospective at the end of every sprint, a built-in improvement loop no other classical model has.
+   Advantages over the other models
+   - `Working software arrives early` — every `1-4 weeks`, unlike Waterfall/Spiral/V-model which deliver only near the end.
+   - `Change is welcomed` — the backlog is re-prioritised each sprint, instead of a costly formal amendment.
+   - `Defects are caught while cheap` — tested every sprint, instead of once at the end (cost: 1 in requirements vs 100+ after release).
+   - `Risk is exposed early`, at each sprint review — Spiral also handles risk, but at far higher cost.
+   - `The customer steers the product` — a Product Owner sits with the team.
+   - `Real progress is visible`, measured by working software rather than documents delivered.
+   - `The team improves itself` — the retrospective at the end of every sprint, a built-in improvement loop no other classical model has.
 
-    - Fair qualification: these advantages come with costs — light documentation, scope that cannot be fixed in advance, and a need for a committed customer and skilled team. For a fixed-price tender or safety-critical system, `Waterfall` remains better, and large organisations commonly use a `hybrid`.
+   - Fair qualification: these advantages come with costs — light documentation, scope that cannot be fixed in advance, and a need for a committed customer and skilled team. For a fixed-price tender or safety-critical system, `Waterfall` remains better, and large organisations commonly use a `hybrid`.
 
 44. **What is the SCRUM method in software development?** *[DESCO Assistant Engineer (CSE) 2019 compact it 1116 (ET: BUET)]*
 
@@ -1748,215 +1748,215 @@ Answer: What Scrum is
     - `Scrum` is the most widely used `Agile` framework. Work is done in fixed-length cycles called `sprints`, usually 2 to 4 weeks long, each one producing a `potentially shippable increment` of working software.
     ![The Scrum cycle: the product backlog feeds sprint planning, which fills the sprint backlog; a two to four week sprint with a daily stand-up produces an increment, followed by a sprint review and a retrospective](images/scrum-cycle-gfg.webp)
 
-    *Note the two backlogs: the product backlog holds everything that might ever be built, and the sprint backlog holds only what this sprint has committed to. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
+   *Note the two backlogs: the product backlog holds everything that might ever be built, and the sprint backlog holds only what this sprint has committed to. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
 
-    The three roles
-    ```
-       PRODUCT OWNER
-            Owns the PRODUCT BACKLOG and decides its priority.
-            Represents the customer and the business. Says WHAT is
-            built and in what order - never HOW.
+   The three roles
+   ```
+      PRODUCT OWNER
+           Owns the PRODUCT BACKLOG and decides its priority.
+           Represents the customer and the business. Says WHAT is
+           built and in what order - never HOW.
 
-       SCRUM MASTER
-            Protects the process and REMOVES OBSTACLES for the team.
-            A facilitator and coach, NOT a manager.
+      SCRUM MASTER
+           Protects the process and REMOVES OBSTACLES for the team.
+           A facilitator and coach, NOT a manager.
 
-       DEVELOPMENT TEAM
-            5 to 9 people, CROSS-FUNCTIONAL and SELF-ORGANISING - it
-            decides HOW the work is done.
-    ```
+      DEVELOPMENT TEAM
+           5 to 9 people, CROSS-FUNCTIONAL and SELF-ORGANISING - it
+           decides HOW the work is done.
+   ```
 
-    The five events: `sprint` (the fixed 2-4 week cycle itself); `sprint planning` (pull items from the backlog into the sprint backlog, agree a goal); `daily scrum` (15-minute stand-up — done, doing, blocked); `sprint review` (demonstrate working software to stakeholders); `sprint retrospective` (agree improvements for next sprint).
+   The five events: `sprint` (the fixed 2-4 week cycle itself); `sprint planning` (pull items from the backlog into the sprint backlog, agree a goal); `daily scrum` (15-minute stand-up — done, doing, blocked); `sprint review` (demonstrate working software to stakeholders); `sprint retrospective` (agree improvements for next sprint).
 
-    The three artefacts: `product backlog` (prioritised user stories); `sprint backlog` (items chosen for this sprint); `increment` (the working software produced, meeting the `Definition of Done`).
-    ```
-       BURNDOWN CHART - work remaining against days left ; if the
-       actual line stays above the ideal line, the sprint is in trouble.
-    ```
-    - Key rules often broken in practice: `sprint scope is not changed` once begun, `sprint length is fixed`, and the Scrum Master is a facilitator, `not a project manager`.
+   The three artefacts: `product backlog` (prioritised user stories); `sprint backlog` (items chosen for this sprint); `increment` (the working software produced, meeting the `Definition of Done`).
+   ```
+      BURNDOWN CHART - work remaining against days left ; if the
+      actual line stays above the ideal line, the sprint is in trouble.
+   ```
+   - Key rules often broken in practice: `sprint scope is not changed` once begun, `sprint length is fixed`, and the Scrum Master is a facilitator, `not a project manager`.
 
 45. **Show the structure model in software engineering. Phase of water fall life cycle.** *[Probashi Kallyan Bank Programmer 2019 compact it 1157 (ET: AUST)]*
 
 Answer: Structured model in software engineering
-    - `Structured analysis and design` is the classical top-down approach: the system is broken into smaller and smaller functional modules until each one is simple enough to code. It is `process-oriented` — it asks what the system `does`, not what objects it is made of.
-    ```
-       TOP-DOWN DECOMPOSITION - the STRUCTURE CHART
+  - `Structured analysis and design` is the classical top-down approach: the system is broken into smaller and smaller functional modules until each one is simple enough to code. It is `process-oriented` — it asks what the system `does`, not what objects it is made of.
+  ```
+     TOP-DOWN DECOMPOSITION - the STRUCTURE CHART
 
-                      +---------------------+
-                      |   Payroll System    |
-                      +---------------------+
-                         /       |        \
-                +--------+  +---------+  +----------+
-                | Input  |  | Process |  |  Output  |
-                | data   |  | salary  |  |  report  |
-                +--------+  +---------+  +----------+
-                     |          /   \          |
-                +--------+ +------+ +------+ +--------+
-                |Validate| |Basic | |Deduct| | Print  |
-                +--------+ +------+ +------+ +--------+
+                     +---------------------+
+                     |   Payroll System    |
+                     +---------------------+
+                        /       |        \
+               +--------+  +---------+  +----------+
+               | Input  |  | Process |  |  Output  |
+               | data   |  | salary  |  |  report  |
+               +--------+  +---------+  +----------+
+                    |          /   \          |
+               +--------+ +------+ +------+ +--------+
+               |Validate| |Basic | |Deduct| | Print  |
+               +--------+ +------+ +------+ +--------+
 
-       Each box is a MODULE. An arrow shows a CALL, and the data
-       passed between modules is labelled on it.
-    ```
-    - Its other tools: `DFD` (data flow between processes, stores and external entities), `ER diagram` (entities and relationships), `data dictionary` (definition of every data item), and `decision tables/trees` for complex business rules.
-    - Design goal: `high cohesion` (each module does one job) and `low coupling` (minimal inter-module dependence), since these decide how expensive the system is to change later.
+      Each box is a MODULE. An arrow shows a CALL, and the data
+      passed between modules is labelled on it.
+  ```
+   - Its other tools: `DFD` (data flow between processes, stores and external entities), `ER diagram` (entities and relationships), `data dictionary` (definition of every data item), and `decision tables/trees` for complex business rules.
+   - Design goal: `high cohesion` (each module does one job) and `low coupling` (minimal inter-module dependence), since these decide how expensive the system is to change later.
 
-    Phases of the Waterfall life cycle
-    ![The waterfall model: requirement gathering and analysis, system design, implementation, integration and testing, deployment and maintenance, in a strict downward sequence](images/waterfall-model-gfg.webp)
+   Phases of the Waterfall life cycle
+   ![The waterfall model: requirement gathering and analysis, system design, implementation, integration and testing, deployment and maintenance, in a strict downward sequence](images/waterfall-model-gfg.webp)
 
-    *Because each phase is signed off before the next starts, the model produces a thorough paper trail — useful where the law or a regulator demands it. (Diagram: GeeksforGeeks, "Waterfall Model — Software Engineering".)*
-    1. `Requirement gathering and analysis` — collected, recorded; the SRS is signed off and frozen.
-    2. `System design` — high-level (architecture, modules, database) and low-level (algorithms, interfaces, screens).
-    3. `Implementation` — code written module by module, each unit tested.
-    4. `Integration and testing` — combined and tested against the SRS: integration, system, acceptance.
-    5. `Deployment` — installed at the customer's site, data migrated, users trained.
-    6. `Maintenance` — corrective, adaptive, perfective and preventive change.
+   *Because each phase is signed off before the next starts, the model produces a thorough paper trail — useful where the law or a regulator demands it. (Diagram: GeeksforGeeks, "Waterfall Model — Software Engineering".)*
+   1. `Requirement gathering and analysis` — collected, recorded; the SRS is signed off and frozen.
+   2. `System design` — high-level (architecture, modules, database) and low-level (algorithms, interfaces, screens).
+   3. `Implementation` — code written module by module, each unit tested.
+   4. `Integration and testing` — combined and tested against the SRS: integration, system, acceptance.
+   5. `Deployment` — installed at the customer's site, data migrated, users trained.
+   6. `Maintenance` — corrective, adaptive, perfective and preventive change.
 
-    - The two fit together: `structured analysis and design` is the technique used inside the requirement/design phases of a Waterfall project — both are top-down and document-driven. The modern alternative is `object-oriented analysis and design` with `UML`, modelling the system as interacting objects rather than a hierarchy of functions.
+   - The two fit together: `structured analysis and design` is the technique used inside the requirement/design phases of a Waterfall project — both are top-down and document-driven. The modern alternative is `object-oriented analysis and design` with `UML`, modelling the system as interacting objects rather than a hierarchy of functions.
 
 46. **Write the agile method components for Software development.** *[Pubali Bank Ltd. Senior Officer (SD) 2018 compact it 1174 (ET: N/A)]*
 
 Answer: The components of the Agile method for software development.
 
-    1. The four values — the foundation
-    ```
-       Individuals and interactions  over  processes and tools
-       Working software              over  comprehensive documentation
-       Customer collaboration        over  contract negotiation
-       Responding to change          over  following a plan
+   1. The four values — the foundation
+   ```
+      Individuals and interactions  over  processes and tools
+      Working software              over  comprehensive documentation
+      Customer collaboration        over  contract negotiation
+      Responding to change          over  following a plan
 
-       The right-hand items have value ; the left-hand ones have MORE.
-    ```
+      The right-hand items have value ; the left-hand ones have MORE.
+   ```
 
-    2. The twelve principles
-    - Early and continuous delivery; welcome changing requirements; deliver frequently; business and developers work together daily; build around motivated individuals; face-to-face conversation; working software is the measure of progress; a sustainable pace; technical excellence; simplicity; self-organising teams; and regular reflection.
+   2. The twelve principles
+   - Early and continuous delivery; welcome changing requirements; deliver frequently; business and developers work together daily; build around motivated individuals; face-to-face conversation; working software is the measure of progress; a sustainable pace; technical excellence; simplicity; self-organising teams; and regular reflection.
 
-    3. The roles: `Product Owner` (owns/prioritises the backlog, decides `what`), `Scrum Master` (facilitator, removes obstacles, not a manager), `Development Team` (5-9 people, cross-functional, self-organising, decides `how`), `stakeholders` (give feedback at each review).
+   3. The roles: `Product Owner` (owns/prioritises the backlog, decides `what`), `Scrum Master` (facilitator, removes obstacles, not a manager), `Development Team` (5-9 people, cross-functional, self-organising, decides `how`), `stakeholders` (give feedback at each review).
 
-    4. The artefacts: `product backlog` (prioritised user stories), `sprint backlog` (items chosen for this sprint), `increment` (working software meeting the `Definition of Done`), `burndown chart` (work remaining vs days left).
+   4. The artefacts: `product backlog` (prioritised user stories), `sprint backlog` (items chosen for this sprint), `increment` (working software meeting the `Definition of Done`), `burndown chart` (work remaining vs days left).
 
-    5. The events — the sprint cycle
-    ![The Scrum cycle: product backlog, sprint planning, a one to four week sprint with a daily stand-up, an increment, a sprint review and a retrospective looping back](images/scrum-cycle-gfg.webp)
+   5. The events — the sprint cycle
+   ![The Scrum cycle: product backlog, sprint planning, a one to four week sprint with a daily stand-up, an increment, a sprint review and a retrospective looping back](images/scrum-cycle-gfg.webp)
 
-    *The daily stand-up is 15 minutes and answers only three questions: what I did, what I will do, and what is blocking me. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
+   *The daily stand-up is 15 minutes and answers only three questions: what I did, what I will do, and what is blocking me. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
 
-    6. The engineering practices: `TDD` (test before code), `continuous integration` (build several times a day), `refactoring`, `pair programming`, `collective code ownership`, `automated testing`.
+   6. The engineering practices: `TDD` (test before code), `continuous integration` (build several times a day), `refactoring`, `pair programming`, `collective code ownership`, `automated testing`.
 
-    7. Estimation/tracking: `story points` (relative size), `planning poker`, `velocity` (points per sprint, for forecasting), `Definition of Done`.
+   7. Estimation/tracking: `story points` (relative size), `planning poker`, `velocity` (points per sprint, for forecasting), `Definition of Done`.
 
-    - Frameworks that package these: `Scrum` (roles/events/artefacts), `Kanban` (visualise work, limit WIP, no fixed sprints), `Extreme Programming` (the engineering practices), `SAFe` for large organisations.
+   - Frameworks that package these: `Scrum` (roles/events/artefacts), `Kanban` (visualise work, limit WIP, no fixed sprints), `Extreme Programming` (the engineering practices), `SAFe` for large organisations.
 
 47. **Explain extreme programming.** *[NESCO Manager (Software) 2018 compact it 1208 (ET: N/A)]*
 
 Answer: What Extreme Programming is
-    - `Extreme Programming (XP)` is an Agile method created by Kent Beck in the late 1990s. Its idea is to take the practices known to be good — code review, testing, design, integration — and apply them at an `extreme` level, continuously rather than occasionally.
-    ```
-       Code review is good      -> review ALL the time (PAIR PROGRAMMING)
-       Testing is good          -> test BEFORE writing code (TDD)
-       Integration is good      -> integrate SEVERAL TIMES A DAY (CI)
-       Short iterations are good-> make them 1-2 WEEKS
-       Simple design is good    -> design only for TODAY
-    ```
+  - `Extreme Programming (XP)` is an Agile method created by Kent Beck in the late 1990s. Its idea is to take the practices known to be good — code review, testing, design, integration — and apply them at an `extreme` level, continuously rather than occasionally.
+  ```
+     Code review is good      -> review ALL the time (PAIR PROGRAMMING)
+     Testing is good          -> test BEFORE writing code (TDD)
+     Integration is good      -> integrate SEVERAL TIMES A DAY (CI)
+     Short iterations are good-> make them 1-2 WEEKS
+     Simple design is good    -> design only for TODAY
+  ```
 
-    The five values: `communication` (face to face, daily), `simplicity` (build the simplest thing that works), `feedback` (from tests in seconds, the pair in minutes, the customer in days), `courage` (throw away bad code, tell the customer the truth), `respect`.
+   The five values: `communication` (face to face, daily), `simplicity` (build the simplest thing that works), `feedback` (from tests in seconds, the pair in minutes, the customer in days), `courage` (throw away bad code, tell the customer the truth), `respect`.
 
-    The core practices
-    ```
-       PAIR PROGRAMMING     two developers, one keyboard - continuous
-                            code review
-       TDD                  failing test first, then code, then
-                            refactor - RED -> GREEN -> REFACTOR
-       CONTINUOUS INTEGRATION   build several times a day
-       REFACTORING          improve structure without changing behaviour
-       SIMPLE DESIGN        for the requirement in hand ; YAGNI
-       COLLECTIVE OWNERSHIP anyone may change any code
-       ON-SITE CUSTOMER     a representative sits WITH the team full time
-       SMALL RELEASES       a working version every 1-2 weeks
-       CODING STANDARDS     one agreed style
-       SUSTAINABLE PACE     40-hour week, no systematic overtime
-       PLANNING GAME        customer writes user stories and sets
-                            priority ; developers estimate
-    ```
-    ![The Extreme Programming life cycle: user stories lead to a planning game and release planning, then short iterations of test-first development, pair programming, refactoring and continuous integration, ending in small frequent releases](images/xp-lifecycle.webp)
+   The core practices
+   ```
+      PAIR PROGRAMMING     two developers, one keyboard - continuous
+                           code review
+      TDD                  failing test first, then code, then
+                           refactor - RED -> GREEN -> REFACTOR
+      CONTINUOUS INTEGRATION   build several times a day
+      REFACTORING          improve structure without changing behaviour
+      SIMPLE DESIGN        for the requirement in hand ; YAGNI
+      COLLECTIVE OWNERSHIP anyone may change any code
+      ON-SITE CUSTOMER     a representative sits WITH the team full time
+      SMALL RELEASES       a working version every 1-2 weeks
+      CODING STANDARDS     one agreed style
+      SUSTAINABLE PACE     40-hour week, no systematic overtime
+      PLANNING GAME        customer writes user stories and sets
+                           priority ; developers estimate
+   ```
+   ![The Extreme Programming life cycle: user stories lead to a planning game and release planning, then short iterations of test-first development, pair programming, refactoring and continuous integration, ending in small frequent releases](images/xp-lifecycle.webp)
 
-    *XP's loops are the shortest of all the agile methods — an iteration can be a single week, and integration happens many times a day. (Diagram: GeeksforGeeks, "Extreme Programming (XP)".)*
+   *XP's loops are the shortest of all the agile methods — an iteration can be a single week, and integration happens many times a day. (Diagram: GeeksforGeeks, "Extreme Programming (XP)".)*
 
-    - Strengths: very high code quality (TDD plus continuous review), defects found while cheap, a design that stays clean, a customer who gets what they actually want.
-    - Weaknesses: pair programming looks expensive and needs compatible developers; needs an on-site customer, which many organisations cannot supply; little documentation; needs a co-located, disciplined team.
-    - The practices are `a system, not a menu`: simple design is safe only because refactoring is constant, refactoring is safe only because TDD gives a regression suite. Adopting one or two in isolation usually gets the cost without the benefit.
+   - Strengths: very high code quality (TDD plus continuous review), defects found while cheap, a design that stays clean, a customer who gets what they actually want.
+   - Weaknesses: pair programming looks expensive and needs compatible developers; needs an on-site customer, which many organisations cannot supply; little documentation; needs a co-located, disciplined team.
+   - The practices are `a system, not a menu`: simple design is safe only because refactoring is constant, refactoring is safe only because TDD gives a regression suite. Adopting one or two in isolation usually gets the cost without the benefit.
 
 48. **Define software engineering according to IEEE. What is SDLC? Describe any two SDLC.** *[ICT Ministry Assistant Programmer 2017 compact it 1242 (ET: N/A)]*
 
 **What methodology would you use for software engineering?** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 41]]*
 
 Answer: Software engineering according to IEEE
-    ```
-       IEEE Standard 610.12-1990 defines software engineering as :
+  ```
+     IEEE Standard 610.12-1990 defines software engineering as :
 
-       "The application of a SYSTEMATIC, DISCIPLINED, QUANTIFIABLE
-        approach to the development, operation and maintenance of
-        software ; that is, the application of ENGINEERING to
-        software."
-    ```
-    - The three words carry the definition: `systematic` — a defined process, not ad-hoc coding; `disciplined` — standards, reviews and documentation are followed; `quantifiable` — progress and quality are measured, not guessed. And note that it covers `operation and maintenance`, not development alone.
+      "The application of a SYSTEMATIC, DISCIPLINED, QUANTIFIABLE
+       approach to the development, operation and maintenance of
+       software ; that is, the application of ENGINEERING to
+       software."
+  ```
+   - The three words carry the definition: `systematic` — a defined process, not ad-hoc coding; `disciplined` — standards, reviews and documentation are followed; `quantifiable` — progress and quality are measured, not guessed. And note that it covers `operation and maintenance`, not development alone.
 
-    What SDLC is
-    - `SDLC` — the `Software Development Life Cycle` — is the structured process a software product follows from the first idea to final retirement, split into ordered phases so that cost, schedule and quality stay controllable.
-    ```
-       1. Planning and feasibility    5. Testing
-       2. Requirement analysis        6. Deployment
-       3. Design                      7. Maintenance
-       4. Coding
-    ```
+   What SDLC is
+   - `SDLC` — the `Software Development Life Cycle` — is the structured process a software product follows from the first idea to final retirement, split into ordered phases so that cost, schedule and quality stay controllable.
+   ```
+      1. Planning and feasibility    5. Testing
+      2. Requirement analysis        6. Deployment
+      3. Design                      7. Maintenance
+      4. Coding
+   ```
 
-    Two SDLC models described
+   Two SDLC models described
 
-    1. The Waterfall model
-    ![The waterfall model: requirements, design, coding, testing, deployment and maintenance flowing downward with no return path](images/waterfall-model-gfg.webp)
+   1. The Waterfall model
+   ![The waterfall model: requirements, design, coding, testing, deployment and maintenance flowing downward with no return path](images/waterfall-model-gfg.webp)
 
-    *The classic sequential model — simple to plan and to measure, but unable to absorb a change of mind. (Diagram: GeeksforGeeks, "Waterfall Model — Software Engineering".)*
-    - A `linear sequential` model, proposed by Winston Royce in 1970. Each phase is completed and formally approved before the next begins, and the output of one phase is the input to the next. There is no formal route back.
-    ```
-       ADVANTAGES
-         simple to understand and manage ; clear deliverables
-         heavily documented - suits contracts and audits
-         easy to estimate and price, since the scope is fixed
-         works well when requirements are FIXED and understood
+   *The classic sequential model — simple to plan and to measure, but unable to absorb a change of mind. (Diagram: GeeksforGeeks, "Waterfall Model — Software Engineering".)*
+   - A `linear sequential` model, proposed by Winston Royce in 1970. Each phase is completed and formally approved before the next begins, and the output of one phase is the input to the next. There is no formal route back.
+   ```
+      ADVANTAGES
+        simple to understand and manage ; clear deliverables
+        heavily documented - suits contracts and audits
+        easy to estimate and price, since the scope is fixed
+        works well when requirements are FIXED and understood
 
-       DISADVANTAGES
-         requirements must be FROZEN after analysis
-         NO working software until very late
-         change is extremely expensive - no way back
-         risk surfaces only in testing, the costliest point
-         poor for long projects, where the business changes
-    ```
+      DISADVANTAGES
+        requirements must be FROZEN after analysis
+        NO working software until very late
+        change is extremely expensive - no way back
+        risk surfaces only in testing, the costliest point
+        poor for long projects, where the business changes
+   ```
 
-    2. The Agile model
-    ![The Scrum cycle: the product backlog feeds a one to four week sprint that produces a working increment, which is reviewed and feeds back into the backlog](images/scrum-cycle-gfg.webp)
+   2. The Agile model
+   ![The Scrum cycle: the product backlog feeds a one to four week sprint that produces a working increment, which is reviewed and feeds back into the backlog](images/scrum-cycle-gfg.webp)
 
-    *The same loop runs again and again until the product owner decides there is enough value to stop. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
-    - An `iterative and incremental` model set out in the Agile Manifesto of 2001. The product is built in short sprints, each producing working software, with the customer present throughout.
-    ```
-       FOUR VALUES
-         Individuals and interactions over processes and tools
-         Working software            over comprehensive documentation
-         Customer collaboration      over contract negotiation
-         Responding to change        over following a plan
+   *The same loop runs again and again until the product owner decides there is enough value to stop. (Diagram: GeeksforGeeks, "Scrum (software development)".)*
+   - An `iterative and incremental` model set out in the Agile Manifesto of 2001. The product is built in short sprints, each producing working software, with the customer present throughout.
+   ```
+      FOUR VALUES
+        Individuals and interactions over processes and tools
+        Working software            over comprehensive documentation
+        Customer collaboration      over contract negotiation
+        Responding to change        over following a plan
 
-       ADVANTAGES
-         working software every 1-4 weeks
-         requirements may change without wrecking the plan
-         defects found early, where they are cheap
-         the customer steers the product continuously
+      ADVANTAGES
+        working software every 1-4 weeks
+        requirements may change without wrecking the plan
+        defects found early, where they are cheap
+        the customer steers the product continuously
 
-       DISADVANTAGES
-         light documentation hurts long-term maintenance
-         cost and scope cannot be fixed in advance - a problem for
-           fixed-price tenders
-         needs a committed customer and a skilled, co-located team
-    ```
+      DISADVANTAGES
+        light documentation hurts long-term maintenance
+        cost and scope cannot be fixed in advance - a problem for
+          fixed-price tenders
+        needs a committed customer and a skilled, co-located team
+   ```
 
-    - Other models worth naming in one line: `Spiral` adds explicit `risk analysis` to every loop, for large/costly/uncertain systems; the `V-model` pairs each development phase with its test level; `Prototype` builds a throwaway model first to settle unclear requirements.
+   - Other models worth naming in one line: `Spiral` adds explicit `risk analysis` to every loop, for large/costly/uncertain systems; the `V-model` pairs each development phase with its test level; `Prototype` builds a throwaway model first to settle unclear requirements.
 
 ## Software Testing & Evaluation (42)
 
@@ -2418,15 +2418,15 @@ Answer: What SQA is
 | 4 | **Maintaining access** | see whether a foothold can be kept, and how far it can be extended |
 | 5 | **Analysis and reporting** | document every finding with its severity, the evidence, and a recommended fix |
 
-    Types, by how much the tester is told
-    - **Black box** — no prior knowledge; simulates an outside attacker.
-    - **White box** — full knowledge of the architecture, configuration and source; finds the most, fastest.
-    - **Grey box** — partial knowledge; simulates an attacker who has already gained a normal user's access.
+   Types, by how much the tester is told
+   - **Black box** — no prior knowledge; simulates an outside attacker.
+   - **White box** — full knowledge of the architecture, configuration and source; finds the most, fastest.
+   - **Grey box** — partial knowledge; simulates an attacker who has already gained a normal user's access.
 
-    Points to note
-    - The deliverable is the **report**, not the break-in: each finding with its severity, its business impact, and the fix.
-    - Common tools: `nmap` (port and service scanning), `Nessus`/`OpenVAS` (vulnerability scanning), `Metasploit` (exploitation), `Wireshark` (traffic analysis).
-    - A pen test is a **point-in-time** check. It must be repeated after major changes, because a network that was clean last quarter may not be clean today.
+   Points to note
+   - The deliverable is the **report**, not the break-in: each finding with its severity, its business impact, and the fix.
+   - Common tools: `nmap` (port and service scanning), `Nessus`/`OpenVAS` (vulnerability scanning), `Metasploit` (exploitation), `Wireshark` (traffic analysis).
+   - A pen test is a **point-in-time** check. It must be repeated after major changes, because a network that was clean last quarter may not be clean today.
 
 11. **6.5 Explain the difference between Unit Testing and Integration Testing.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
 
@@ -2493,55 +2493,55 @@ Answer: Difference between unit testing and integration testing
 12. **(d) What is the main difference between black box and white box testing?** *[BARC Programmer 04.08.2023 compact it 598 (ET: N/A)], [Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 compact it 718 (ET: N/A)], [BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1019 (ET: N/A)], [Teletalk Assistant Manager (IT) 2023 compact it 466 (ET: N/A)], [SGFL Assistant General Engineer 2021 compact it 936 (ET: BUET)]*
 
 Answer: The main difference is `knowledge of the internal code`.
-    ```
-       BLACK BOX  the tester CANNOT see the code. Testing is done
-            purely through INPUTS and OUTPUTS, working from the SRS.
-            It asks : does it do the RIGHT THING ?
+  ```
+     BLACK BOX  the tester CANNOT see the code. Testing is done
+          purely through INPUTS and OUTPUTS, working from the SRS.
+          It asks : does it do the RIGHT THING ?
 
-       WHITE BOX  the tester CAN see the code. Test cases are designed
-            to exercise the program's statements, branches and paths.
-            It asks : does it do it the RIGHT WAY ?
-    ```
+      WHITE BOX  the tester CAN see the code. Test cases are designed
+           to exercise the program's statements, branches and paths.
+           It asks : does it do it the RIGHT WAY ?
+  ```
 
-    | Point | Black box | White box |
-    |---|---|---|
-    | Knowledge of code | `None` | `Full` |
-    | Based on | The `SRS` / requirements | The `source code` |
-    | Also called | Functional, behavioural, closed box | `Structural`, glass box, clear box |
-    | Who does it | `Testers` | `Developers` |
-    | Applied at | System, acceptance testing | `Unit`, integration testing |
-    | Programming skill | Not needed | `Required` |
-    | Finds | Wrong or missing functionality | Logic errors, dead code, untested branches |
-    | Cannot find | Untested paths, dead code | `Missing requirements` |
-    | Test design | Equivalence partitioning, boundary values | Statement, branch, path coverage |
+   | Point | Black box | White box |
+   |---|---|---|
+   | Knowledge of code | `None` | `Full` |
+   | Based on | The `SRS` / requirements | The `source code` |
+   | Also called | Functional, behavioural, closed box | `Structural`, glass box, clear box |
+   | Who does it | `Testers` | `Developers` |
+   | Applied at | System, acceptance testing | `Unit`, integration testing |
+   | Programming skill | Not needed | `Required` |
+   | Finds | Wrong or missing functionality | Logic errors, dead code, untested branches |
+   | Cannot find | Untested paths, dead code | `Missing requirements` |
+   | Test design | Equivalence partitioning, boundary values | Statement, branch, path coverage |
 
-    Black box
-    ```
-            input ---->  [ ??? ]  ----> output
-                       the box is CLOSED
+   Black box
+   ```
+           input ---->  [ ??? ]  ----> output
+                      the box is CLOSED
 
-       Techniques : equivalence partitioning , boundary value
-            analysis , decision tables , state transition , error
-            guessing.
+      Techniques : equivalence partitioning , boundary value
+           analysis , decision tables , state transition , error
+           guessing.
 
-       Example : a password field accepting 8 to 16 characters
-            CLASSES  : < 8 invalid , 8-16 valid , > 16 invalid
-            BOUNDARY : 7 , 8 , 9 , 15 , 16 , 17
-    ```
+      Example : a password field accepting 8 to 16 characters
+           CLASSES  : < 8 invalid , 8-16 valid , > 16 invalid
+           BOUNDARY : 7 , 8 , 9 , 15 , 16 , 17
+   ```
 
-    White box
-    ```
-       The tester READS the code :
+   White box
+   ```
+      The tester READS the code :
 
-            if (a > 0 && b > 0)  x = 1;
-            else                 x = 2;
+           if (a > 0 && b > 0)  x = 1;
+           else                 x = 2;
 
-       STATEMENT coverage : 1 test  (a=1 , b=1)
-       BRANCH    coverage : 2 tests (1,1) and (1,-1)
-       CONDITION coverage : cases making a>0 both T and F, and b>0
-                            both T and F
-    ```
-    - The point that decides most exam answers: `white box testing cannot detect a missing requirement`. A feature that was never coded has no code to cover, so 100 per cent coverage proves nothing about it. `Black box testing cannot detect dead code` or an untested branch. The two are complements, and `grey box` testing — partial knowledge of the internals — sits between them and is used heavily in security testing.
+      STATEMENT coverage : 1 test  (a=1 , b=1)
+      BRANCH    coverage : 2 tests (1,1) and (1,-1)
+      CONDITION coverage : cases making a>0 both T and F, and b>0
+                           both T and F
+   ```
+   - The point that decides most exam answers: `white box testing cannot detect a missing requirement`. A feature that was never coded has no code to cover, so 100 per cent coverage proves nothing about it. `Black box testing cannot detect dead code` or an untested branch. The two are complements, and `grey box` testing — partial knowledge of the internals — sits between them and is used heavily in security testing.
 
    The one-line difference
    ![A black-box test treating the program as a closed box with only inputs and outputs visible](images/black-box-testing-gfg.webp)
@@ -2551,66 +2551,66 @@ Answer: The main difference is `knowledge of the internal code`.
 13. **What is Software testing? Difference between Black box testing and White box testing.** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 507 (ET: N/A)]*
 
 Answer: What software testing is
-    - `Software testing` is the process of running a program with the intention of `finding defects` — proving that what the software actually does differs from what it should do. It also measures quality and gives the confidence needed to release.
-    ```
-       Two facts that define the discipline :
+  - `Software testing` is the process of running a program with the intention of `finding defects` — proving that what the software actually does differs from what it should do. It also measures quality and gives the confidence needed to release.
+  ```
+     Two facts that define the discipline :
 
-       1. Testing can show the PRESENCE of defects, never their
-          ABSENCE  (Dijkstra).
-       2. EXHAUSTIVE testing is IMPOSSIBLE. A program with 10 inputs of
-          32 bits each has more input combinations than there are atoms
-          in the observable universe.
+      1. Testing can show the PRESENCE of defects, never their
+         ABSENCE  (Dijkstra).
+      2. EXHAUSTIVE testing is IMPOSSIBLE. A program with 10 inputs of
+         32 bits each has more input combinations than there are atoms
+         in the observable universe.
 
-       So testing is about choosing the FEW cases most likely to find
-       defects - which is exactly what the techniques below do.
-    ```
+      So testing is about choosing the FEW cases most likely to find
+      defects - which is exactly what the techniques below do.
+  ```
 
-    Difference between black box and white box testing
+   Difference between black box and white box testing
 
-    | Point | Black box testing | White box testing |
-    |---|---|---|
-    | Knowledge of code | `None` — the box is closed | `Full` — the source is read |
-    | Based on | The `SRS` / requirements | The `code` structure |
-    | Also called | Functional, behavioural, closed box | `Structural`, glass box, clear box |
-    | Who does it | `Testers` | `Developers` |
-    | Level applied | System, acceptance | `Unit`, integration |
-    | Finds | Wrong or missing functionality | Logic errors, dead code, untested branches |
-    | Cannot find | Untested internal paths, dead code | `Missing requirements` |
-    | Programming knowledge | Not needed | `Required` |
-    | Test design | Equivalence partitioning, boundary value analysis | Statement, branch, path coverage |
+   | Point | Black box testing | White box testing |
+   |---|---|---|
+   | Knowledge of code | `None` — the box is closed | `Full` — the source is read |
+   | Based on | The `SRS` / requirements | The `code` structure |
+   | Also called | Functional, behavioural, closed box | `Structural`, glass box, clear box |
+   | Who does it | `Testers` | `Developers` |
+   | Level applied | System, acceptance | `Unit`, integration |
+   | Finds | Wrong or missing functionality | Logic errors, dead code, untested branches |
+   | Cannot find | Untested internal paths, dead code | `Missing requirements` |
+   | Programming knowledge | Not needed | `Required` |
+   | Test design | Equivalence partitioning, boundary value analysis | Statement, branch, path coverage |
 
-    Black box techniques
-    ```
-            input ---->  [ ??? ]  ----> output
-                       the box is CLOSED
+   Black box techniques
+   ```
+           input ---->  [ ??? ]  ----> output
+                      the box is CLOSED
 
-       EQUIVALENCE PARTITIONING  divide the input into classes that
-            should behave alike ; test ONE value from each.
-       BOUNDARY VALUE ANALYSIS   test at and around the edges, where
-            most defects live.
-       DECISION TABLE            all combinations of business rules.
-       STATE TRANSITION          legal and illegal state changes.
-       ERROR GUESSING            experience-based guesses.
+      EQUIVALENCE PARTITIONING  divide the input into classes that
+           should behave alike ; test ONE value from each.
+      BOUNDARY VALUE ANALYSIS   test at and around the edges, where
+           most defects live.
+      DECISION TABLE            all combinations of business rules.
+      STATE TRANSITION          legal and illegal state changes.
+      ERROR GUESSING            experience-based guesses.
 
-       Example : a password field accepting 8 to 16 characters.
-            CLASSES  : <8 invalid , 8-16 valid , >16 invalid
-            BOUNDARY : 7 , 8 , 9 , 15 , 16 , 17
-    ```
+      Example : a password field accepting 8 to 16 characters.
+           CLASSES  : <8 invalid , 8-16 valid , >16 invalid
+           BOUNDARY : 7 , 8 , 9 , 15 , 16 , 17
+   ```
 
-    White box techniques
-    ```
-       STATEMENT COVERAGE  every line executed at least once
-       BRANCH COVERAGE     every if takes both the true and false path
-       PATH COVERAGE       every route through the code
-       CONDITION COVERAGE  every sub-condition evaluated both ways
-       LOOP COVERAGE       0 iterations , 1 , and many
+   White box techniques
+   ```
+      STATEMENT COVERAGE  every line executed at least once
+      BRANCH COVERAGE     every if takes both the true and false path
+      PATH COVERAGE       every route through the code
+      CONDITION COVERAGE  every sub-condition evaluated both ways
+      LOOP COVERAGE       0 iterations , 1 , and many
 
-       Example :  if (a > 0 && b > 0)  x = 1;  else  x = 2;
-            STATEMENT : 1 test  (a=1 , b=1)
-            BRANCH    : 2 tests (1,1) and (1,-1)
-    ```
+      Example :  if (a > 0 && b > 0)  x = 1;  else  x = 2;
+           STATEMENT : 1 test  (a=1 , b=1)
+           BRANCH    : 2 tests (1,1) and (1,-1)
+   ```
 
-    - Why both are needed, stated plainly: `white box testing cannot find a missing requirement` — if a required feature was never coded, there is no code to cover, so no amount of coverage will reveal its absence. `Black box testing cannot find dead code` or an untested branch. The two are complements, and `grey box` testing, with partial knowledge of the internals, sits between them and is used heavily in security work.
+   - Why both are needed, stated plainly: `white box testing cannot find a missing requirement` — if a required feature was never coded, there is no code to cover, so no amount of coverage will reveal its absence. `Black box testing cannot find dead code` or an untested branch. The two are complements, and `grey box` testing, with partial knowledge of the internals, sits between them and is used heavily in security work.
 
    Testing from outside and from inside
    ![Black-box testing: the tester feeds inputs to the system and checks the outputs without seeing the internal structure](images/black-box-testing-gfg.webp)
@@ -2620,166 +2620,166 @@ Answer: What software testing is
 14. **Define test plan and Test case.** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 567 (ET: N/A)]*
 
 Answer: Test plan
-    - A `test plan` is the document that describes the `whole testing effort` for a project — its scope, approach, resources and schedule. It answers `what will be tested, how, by whom and when`. It is written before testing begins, usually by the test manager.
-    ```
-       IEEE 829 contents of a test plan :
+  - A `test plan` is the document that describes the `whole testing effort` for a project — its scope, approach, resources and schedule. It answers `what will be tested, how, by whom and when`. It is written before testing begins, usually by the test manager.
+  ```
+     IEEE 829 contents of a test plan :
 
-         1. Test plan identifier
-         2. Introduction and objectives
-         3. Test items - what software and which version
-         4. FEATURES TO BE TESTED
-         5. FEATURES NOT TO BE TESTED , and why
-         6. APPROACH - the strategy : levels, techniques, tools
-         7. Item PASS / FAIL criteria
-         8. SUSPENSION criteria and resumption requirements
-         9. Test DELIVERABLES - cases, scripts, reports
-        10. Testing TASKS
-        11. ENVIRONMENT - hardware, software, data, network
-        12. Responsibilities - who does what
-        13. Staffing and TRAINING needs
-        14. SCHEDULE and milestones
-        15. RISKS and contingencies
-        16. Approvals
-    ```
+        1. Test plan identifier
+        2. Introduction and objectives
+        3. Test items - what software and which version
+        4. FEATURES TO BE TESTED
+        5. FEATURES NOT TO BE TESTED , and why
+        6. APPROACH - the strategy : levels, techniques, tools
+        7. Item PASS / FAIL criteria
+        8. SUSPENSION criteria and resumption requirements
+        9. Test DELIVERABLES - cases, scripts, reports
+       10. Testing TASKS
+       11. ENVIRONMENT - hardware, software, data, network
+       12. Responsibilities - who does what
+       13. Staffing and TRAINING needs
+       14. SCHEDULE and milestones
+       15. RISKS and contingencies
+       16. Approvals
+  ```
 
-    Test case
-    - A `test case` is a single, specific check: one set of inputs, the steps to perform, and the `expected result`. It answers `exactly what to do and what should happen`.
-    ```
-       Fields of a test case :
+   Test case
+   - A `test case` is a single, specific check: one set of inputs, the steps to perform, and the `expected result`. It answers `exactly what to do and what should happen`.
+   ```
+      Fields of a test case :
 
-         Test case ID          TC_LOGIN_002
-         Module / feature      Login
-         Test case title       Login with a wrong password
-         PRECONDITION          The user account exists and is active
-         TEST DATA             username : rahim
-                               password : wrongpass123
-         STEPS                 1. Open the login page
-                               2. Enter the username
-                               3. Enter the wrong password
-                               4. Click Login
-         EXPECTED RESULT       Error message "Invalid credentials" is
-                               shown ; the user stays on the login page
-         ACTUAL RESULT         (filled in during execution)
-         STATUS                Pass / Fail
-         Priority              High
-         Written by / date
-    ```
+        Test case ID          TC_LOGIN_002
+        Module / feature      Login
+        Test case title       Login with a wrong password
+        PRECONDITION          The user account exists and is active
+        TEST DATA             username : rahim
+                              password : wrongpass123
+        STEPS                 1. Open the login page
+                              2. Enter the username
+                              3. Enter the wrong password
+                              4. Click Login
+        EXPECTED RESULT       Error message "Invalid credentials" is
+                              shown ; the user stays on the login page
+        ACTUAL RESULT         (filled in during execution)
+        STATUS                Pass / Fail
+        Priority              High
+        Written by / date
+   ```
 
-    The difference
+   The difference
 
-    | Point | Test plan | Test case |
-    |---|---|---|
-    | Scope | The `whole project` | `One specific check` |
-    | Level | Strategic — what and how | Operational — exact steps |
-    | Written by | `Test manager` / lead | `Test engineer` |
-    | Quantity | `One` per project | `Hundreds or thousands` |
-    | Written when | Before testing starts | During test design |
-    | Answers | Scope, approach, schedule, resources | Input, steps, `expected result` |
-    ```
-       ONE test plan  ->  many TEST SUITES  ->  many TEST CASES
-    ```
-    - The single most important field of a test case is the `expected result`, and it must be written `before` the test is run. A test case without a pre-stated expected result is not a test — the tester will simply accept whatever the software produces.
-    - Related term: a `test scenario` is a broader statement of what to verify ("verify the login functionality"), from which several concrete `test cases` are derived — valid login, wrong password, blank field, locked account.
+   | Point | Test plan | Test case |
+   |---|---|---|
+   | Scope | The `whole project` | `One specific check` |
+   | Level | Strategic — what and how | Operational — exact steps |
+   | Written by | `Test manager` / lead | `Test engineer` |
+   | Quantity | `One` per project | `Hundreds or thousands` |
+   | Written when | Before testing starts | During test design |
+   | Answers | Scope, approach, schedule, resources | Input, steps, `expected result` |
+   ```
+      ONE test plan  ->  many TEST SUITES  ->  many TEST CASES
+   ```
+   - The single most important field of a test case is the `expected result`, and it must be written `before` the test is run. A test case without a pre-stated expected result is not a test — the tester will simply accept whatever the software produces.
+   - Related term: a `test scenario` is a broader statement of what to verify ("verify the login functionality"), from which several concrete `test cases` are derived — valid login, wrong password, blank field, locked account.
 
 15. **Verification and validation are two process areas at CMMI level 3. For both of these areas (a) provide a definition (b) a description of how you can fulfill these areas in your software testing activities.** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 444 (ET: BIBM)]*
 
 Answer: (a) Definitions
 
-    Verification (VER)
-    ```
-       CMMI : "to ensure that selected WORK PRODUCTS meet their
-               SPECIFIED REQUIREMENTS."
+   Verification (VER)
+   ```
+      CMMI : "to ensure that selected WORK PRODUCTS meet their
+              SPECIFIED REQUIREMENTS."
 
-       In plain terms : "Are we building the product RIGHT ?"
-       It compares the work product against its SPECIFICATION.
-    ```
+      In plain terms : "Are we building the product RIGHT ?"
+      It compares the work product against its SPECIFICATION.
+   ```
 
-    Validation (VAL)
-    ```
-       CMMI : "to demonstrate that a product or product component
-               FULFILS ITS INTENDED USE when placed in its INTENDED
-               ENVIRONMENT."
+   Validation (VAL)
+   ```
+      CMMI : "to demonstrate that a product or product component
+              FULFILS ITS INTENDED USE when placed in its INTENDED
+              ENVIRONMENT."
 
-       In plain terms : "Are we building the RIGHT product ?"
-       It compares the product against the USER'S ACTUAL NEED.
-    ```
+      In plain terms : "Are we building the RIGHT product ?"
+      It compares the product against the USER'S ACTUAL NEED.
+   ```
 
-    | Point | Verification | Validation |
-    |---|---|---|
-    | Question | Building the product `right`? | Building the `right` product? |
-    | Compared with | The `specification` — SRS, design | The `user's real need` |
-    | When | `Throughout` development | Mainly at the `end`, in the real environment |
-    | Method | Reviews, walkthroughs, `peer reviews`, static analysis | Actual `execution` — testing, demonstration, pilot |
-    | Code executed? | `No` — static | `Yes` — dynamic |
-    | Performed by | Peers and the QA team | Testers and the `customer` |
+   | Point | Verification | Validation |
+   |---|---|---|
+   | Question | Building the product `right`? | Building the `right` product? |
+   | Compared with | The `specification` — SRS, design | The `user's real need` |
+   | When | `Throughout` development | Mainly at the `end`, in the real environment |
+   | Method | Reviews, walkthroughs, `peer reviews`, static analysis | Actual `execution` — testing, demonstration, pilot |
+   | Code executed? | `No` — static | `Yes` — dynamic |
+   | Performed by | Peers and the QA team | Testers and the `customer` |
 
-    (b) How each is fulfilled in software testing activities
+   (b) How each is fulfilled in software testing activities
 
-    Verification — the three CMMI specific goals
-    ```
-       SG 1  PREPARE FOR VERIFICATION
-            - select the work products to verify : SRS , design
-              document , source code , test cases themselves
-            - establish the verification ENVIRONMENT
-            - define the verification PROCEDURES and CRITERIA -
-              checklists, entry and exit criteria
+   Verification — the three CMMI specific goals
+   ```
+      SG 1  PREPARE FOR VERIFICATION
+           - select the work products to verify : SRS , design
+             document , source code , test cases themselves
+           - establish the verification ENVIRONMENT
+           - define the verification PROCEDURES and CRITERIA -
+             checklists, entry and exit criteria
 
-       SG 2  PERFORM PEER REVIEWS
-            - prepare and schedule the reviews
-            - conduct INSPECTIONS and WALKTHROUGHS of the SRS, design
-              and code
-            - record and ANALYSE the defect data - defect density,
-              where defects originate, which review type finds most
+      SG 2  PERFORM PEER REVIEWS
+           - prepare and schedule the reviews
+           - conduct INSPECTIONS and WALKTHROUGHS of the SRS, design
+             and code
+           - record and ANALYSE the defect data - defect density,
+             where defects originate, which review type finds most
 
-       SG 3  VERIFY SELECTED WORK PRODUCTS
-            - execute the procedures , record results
-            - identify CORRECTIVE ACTION and track it to closure
-    ```
-    ```
-       In practice, our verification activities are :
+      SG 3  VERIFY SELECTED WORK PRODUCTS
+           - execute the procedures , record results
+           - identify CORRECTIVE ACTION and track it to closure
+   ```
+   ```
+      In practice, our verification activities are :
 
-         REQUIREMENT REVIEW  - is the SRS complete, consistent,
-              testable, unambiguous ?
-         DESIGN REVIEW       - does the design cover every SRS item ?
-         CODE REVIEW and STATIC ANALYSIS - does the code follow the
-              design and the coding standards ?
-         TRACEABILITY MATRIX - every requirement maps to a design
-              element, to code, and to at least one test case.
-         UNIT and INTEGRATION TESTING - the code behaves as the
-              design specifies.
-    ```
+        REQUIREMENT REVIEW  - is the SRS complete, consistent,
+             testable, unambiguous ?
+        DESIGN REVIEW       - does the design cover every SRS item ?
+        CODE REVIEW and STATIC ANALYSIS - does the code follow the
+             design and the coding standards ?
+        TRACEABILITY MATRIX - every requirement maps to a design
+             element, to code, and to at least one test case.
+        UNIT and INTEGRATION TESTING - the code behaves as the
+             design specifies.
+   ```
 
-    Validation — the two CMMI specific goals
-    ```
-       SG 1  PREPARE FOR VALIDATION
-            - select the products to validate and the METHODS -
-              user acceptance testing, demonstration, pilot run
-            - establish the validation ENVIRONMENT : it must
-              RESEMBLE PRODUCTION - real data volumes, real network,
-              real hardware
-            - define the validation procedures and ACCEPTANCE
-              CRITERIA, agreed with the customer
+   Validation — the two CMMI specific goals
+   ```
+      SG 1  PREPARE FOR VALIDATION
+           - select the products to validate and the METHODS -
+             user acceptance testing, demonstration, pilot run
+           - establish the validation ENVIRONMENT : it must
+             RESEMBLE PRODUCTION - real data volumes, real network,
+             real hardware
+           - define the validation procedures and ACCEPTANCE
+             CRITERIA, agreed with the customer
 
-       SG 2  VALIDATE PRODUCT OR PRODUCT COMPONENTS
-            - perform validation and ANALYSE the results
-            - record issues and feed them back
-    ```
-    ```
-       In practice, our validation activities are :
+      SG 2  VALIDATE PRODUCT OR PRODUCT COMPONENTS
+           - perform validation and ANALYSE the results
+           - record issues and feed them back
+   ```
+   ```
+      In practice, our validation activities are :
 
-         USER ACCEPTANCE TESTING (UAT) - real users, real business
-              scenarios, real data ; the customer signs off.
-         ALPHA TESTING - at our site, with internal users watching.
-         BETA TESTING  - at the customer's site, real environment, no
-              developer present.
-         PILOT RUN     - one branch or department goes live first.
-         PROTOTYPE DEMONSTRATIONS during development, so mismatches
-              are found before the whole product is built.
-         NON-FUNCTIONAL validation - load, performance and security
-              testing under production-like conditions.
-    ```
+        USER ACCEPTANCE TESTING (UAT) - real users, real business
+             scenarios, real data ; the customer signs off.
+        ALPHA TESTING - at our site, with internal users watching.
+        BETA TESTING  - at the customer's site, real environment, no
+             developer present.
+        PILOT RUN     - one branch or department goes live first.
+        PROTOTYPE DEMONSTRATIONS during development, so mismatches
+             are found before the whole product is built.
+        NON-FUNCTIONAL validation - load, performance and security
+             testing under production-like conditions.
+   ```
 
-    - Why both are needed, and why CMMI treats them as separate process areas: a product can pass `verification` completely and fail `validation`. If the SRS captured the wrong requirement, the code will match the specification perfectly and still be useless to the user. Verification checks `conformance`; validation checks `usefulness`. At CMMI maturity level 3 both must be defined, planned and measured — not left to whatever the testers happen to do.
+   - Why both are needed, and why CMMI treats them as separate process areas: a product can pass `verification` completely and fail `validation`. If the SRS captured the wrong requirement, the code will match the specification perfectly and still be useless to the user. Verification checks `conformance`; validation checks `usefulness`. At CMMI maturity level 3 both must be defined, planned and measured — not left to whatever the testers happen to do.
 
    Where each sits
    ![The V-model pairing each development phase on the left with its corresponding test level on the right](images/v-model-gfg.webp)
@@ -2789,62 +2789,62 @@ Answer: (a) Definitions
 16. **অথবা, (ক) Software testing কী? উহার গুরুত্ব আলোচনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 603 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What software testing is
-    - `Software testing` is the process of running a program with the intention of `finding defects` — proving that what the software actually does differs from what it should do. It also measures quality and provides the confidence needed to release.
-    ```
-       Two facts that define the discipline :
+  - `Software testing` is the process of running a program with the intention of `finding defects` — proving that what the software actually does differs from what it should do. It also measures quality and provides the confidence needed to release.
+  ```
+     Two facts that define the discipline :
 
-       1. Testing can show the PRESENCE of defects, never their
-          ABSENCE (Dijkstra).
-       2. EXHAUSTIVE testing is IMPOSSIBLE - the input space of even a
-          small program is astronomically large.
+      1. Testing can show the PRESENCE of defects, never their
+         ABSENCE (Dijkstra).
+      2. EXHAUSTIVE testing is IMPOSSIBLE - the input space of even a
+         small program is astronomically large.
 
-       So testing is the art of choosing the FEW cases most likely to
-       expose defects.
-    ```
+      So testing is the art of choosing the FEW cases most likely to
+      expose defects.
+  ```
 
-    Its importance
+   Its importance
 
-    1. Defects are cheapest to fix when found early
-    ```
-       Cost of fixing a defect, by the phase where it is FOUND :
+   1. Defects are cheapest to fix when found early
+   ```
+      Cost of fixing a defect, by the phase where it is FOUND :
 
-         Requirements   1        Testing        50
-         Design         5        After release  100+
-         Coding        10
+        Requirements   1        Testing        50
+        Design         5        After release  100+
+        Coding        10
 
-       Testing at every level, not only at the end, keeps the cost at
-       the left of this table.
-    ```
+      Testing at every level, not only at the end, keeps the cost at
+      the left of this table.
+   ```
 
-    2. It protects money and reputation
-    - A defect in a banking system can post a wrong balance, duplicate a transaction or expose customer data. The financial and legal cost of one such failure dwarfs the entire testing budget.
+   2. It protects money and reputation
+   - A defect in a banking system can post a wrong balance, duplicate a transaction or expose customer data. The financial and legal cost of one such failure dwarfs the entire testing budget.
 
-    3. It protects safety
-    - In medical, aviation and industrial control software, an untested path can cost lives. This is why such systems are tested to `branch` or even `path` coverage, not merely to statement coverage.
+   3. It protects safety
+   - In medical, aviation and industrial control software, an untested path can cost lives. This is why such systems are tested to `branch` or even `path` coverage, not merely to statement coverage.
 
-    4. It verifies that the requirements are actually met
-    - `Acceptance testing` is the customer's formal confirmation that the product does what the contract said. Without it there is no objective basis for accepting delivery.
+   4. It verifies that the requirements are actually met
+   - `Acceptance testing` is the customer's formal confirmation that the product does what the contract said. Without it there is no objective basis for accepting delivery.
 
-    5. It gives confidence to release
-    - A passing regression suite is the evidence on which a release decision is made. Without it, every release is a guess.
+   5. It gives confidence to release
+   - A passing regression suite is the evidence on which a release decision is made. Without it, every release is a guess.
 
-    6. It enables change
-    - With an automated test suite, a developer can `refactor` freely, because a broken assumption shows up in minutes. Without one, every change is risky, and the system ossifies.
+   6. It enables change
+   - With an automated test suite, a developer can `refactor` freely, because a broken assumption shows up in minutes. Without one, every change is risky, and the system ossifies.
 
-    7. It improves the product and the process
-    - Defect data shows `where` defects arise — which module, which phase, which type — and that feeds process improvement. This is one of the main inputs to `SQA`.
+   7. It improves the product and the process
+   - Defect data shows `where` defects arise — which module, which phase, which type — and that feeds process improvement. This is one of the main inputs to `SQA`.
 
-    8. It is required for compliance
-    - Standards such as `ISO 9001`, `CMMI` and banking regulations require documented testing with recorded results.
+   8. It is required for compliance
+   - Standards such as `ISO 9001`, `CMMI` and banking regulations require documented testing with recorded results.
 
-    The levels at which it is done
-    ```
-       UNIT         each module alone         by developers
-       INTEGRATION  modules working together  by developers
-       SYSTEM       the whole product vs SRS  by the QA team
-       ACCEPTANCE   business fitness          by the CUSTOMER
-    ```
-    - The conclusion to state plainly: testing does not `create` quality — quality comes from good requirements, good design and good coding. Testing `measures` quality and prevents defective work from reaching the user. That is why `SQA` (preventive, process-oriented) and `testing` (detective, product-oriented) are both needed, and neither replaces the other.
+   The levels at which it is done
+   ```
+      UNIT         each module alone         by developers
+      INTEGRATION  modules working together  by developers
+      SYSTEM       the whole product vs SRS  by the QA team
+      ACCEPTANCE   business fitness          by the CUSTOMER
+   ```
+   - The conclusion to state plainly: testing does not `create` quality — quality comes from good requirements, good design and good coding. Testing `measures` quality and prevents defective work from reaching the user. That is why `SQA` (preventive, process-oriented) and `testing` (detective, product-oriented) are both needed, and neither replaces the other.
 
    টেস্টিং-এর বিস্তার
    ![The main categories of software testing, functional and non-functional, with their sub-types](images/testing-types-gfg.webp)
@@ -2855,58 +2855,58 @@ Answer: (Answered in English, as required for IT topics.) What software testing 
 
 Answer: (Answered in English, as required for IT topics.) Differences between black-box and white-box testing
 
-    | Point | Black box testing | White box testing |
-    |---|---|---|
-    | Knowledge of code | `None` — the box is closed | `Full` — the source is read |
-    | Based on | The `SRS` / requirements | The `code` structure |
-    | Also called | Functional, behavioural, closed box | `Structural`, glass box, clear box |
-    | Who does it | `Testers` | `Developers` |
-    | Applied at | System and acceptance testing | `Unit` and integration testing |
-    | Programming skill | Not needed | `Required` |
-    | Finds | Wrong or missing functionality | Logic errors, dead code, untested branches |
-    | Cannot find | Untested internal paths, dead code | `Missing requirements` |
-    | Test design | Equivalence partitioning, boundary values | Statement, branch, path coverage |
-    | Time to design | Less | More — the code must be studied |
-    | Automation | UI and API test tools | Coverage tools and unit-test frameworks |
+   | Point | Black box testing | White box testing |
+   |---|---|---|
+   | Knowledge of code | `None` — the box is closed | `Full` — the source is read |
+   | Based on | The `SRS` / requirements | The `code` structure |
+   | Also called | Functional, behavioural, closed box | `Structural`, glass box, clear box |
+   | Who does it | `Testers` | `Developers` |
+   | Applied at | System and acceptance testing | `Unit` and integration testing |
+   | Programming skill | Not needed | `Required` |
+   | Finds | Wrong or missing functionality | Logic errors, dead code, untested branches |
+   | Cannot find | Untested internal paths, dead code | `Missing requirements` |
+   | Test design | Equivalence partitioning, boundary values | Statement, branch, path coverage |
+   | Time to design | Less | More — the code must be studied |
+   | Automation | UI and API test tools | Coverage tools and unit-test frameworks |
 
-    Black box
-    ```
-            input ---->  [ ??? ]  ----> output
-                       the box is CLOSED
+   Black box
+   ```
+           input ---->  [ ??? ]  ----> output
+                      the box is CLOSED
 
-       TECHNIQUES
-         EQUIVALENCE PARTITIONING  divide input into classes that
-              behave alike ; test ONE value from each
-         BOUNDARY VALUE ANALYSIS   test at and around the edges
-         DECISION TABLE            all combinations of business rules
-         STATE TRANSITION          legal and illegal state changes
-         ERROR GUESSING            experience-based
+      TECHNIQUES
+        EQUIVALENCE PARTITIONING  divide input into classes that
+             behave alike ; test ONE value from each
+        BOUNDARY VALUE ANALYSIS   test at and around the edges
+        DECISION TABLE            all combinations of business rules
+        STATE TRANSITION          legal and illegal state changes
+        ERROR GUESSING            experience-based
 
-       Example : a password field accepting 8 to 16 characters
-            CLASSES  : < 8 invalid , 8-16 valid , > 16 invalid
-            BOUNDARY : 7 , 8 , 9 , 15 , 16 , 17
-    ```
+      Example : a password field accepting 8 to 16 characters
+           CLASSES  : < 8 invalid , 8-16 valid , > 16 invalid
+           BOUNDARY : 7 , 8 , 9 , 15 , 16 , 17
+   ```
 
-    White box
-    ```
-       The tester READS the code and designs cases to cover it :
+   White box
+   ```
+      The tester READS the code and designs cases to cover it :
 
-            if (a > 0 && b > 0)  x = 1;
-            else                 x = 2;
+           if (a > 0 && b > 0)  x = 1;
+           else                 x = 2;
 
-       STATEMENT coverage : 1 test  (a=1 , b=1)
-       BRANCH    coverage : 2 tests (1,1) and (1,-1)
-       CONDITION coverage : cases making a>0 both T and F, and b>0
-                            both T and F
+      STATEMENT coverage : 1 test  (a=1 , b=1)
+      BRANCH    coverage : 2 tests (1,1) and (1,-1)
+      CONDITION coverage : cases making a>0 both T and F, and b>0
+                           both T and F
 
-       COVERAGE CRITERIA
-         STATEMENT  every line executed once
-         BRANCH     every if takes both paths
-         PATH       every route through the code
-         LOOP       0 iterations , 1 , and many
-    ```
+      COVERAGE CRITERIA
+        STATEMENT  every line executed once
+        BRANCH     every if takes both paths
+        PATH       every route through the code
+        LOOP       0 iterations , 1 , and many
+   ```
 
-    - The point that settles most answers: `white box testing cannot detect a missing requirement`, because a feature that was never coded has no code to cover — 100 per cent coverage proves nothing about it. `Black box testing cannot detect dead code` or an untested branch. They are complements, not alternatives, and `grey box` testing — with partial knowledge of the internals — sits between them and is used heavily in security testing.
+   - The point that settles most answers: `white box testing cannot detect a missing requirement`, because a feature that was never coded has no code to cover — 100 per cent coverage proves nothing about it. `Black box testing cannot detect dead code` or an untested branch. They are complements, not alternatives, and `grey box` testing — with partial knowledge of the internals — sits between them and is used heavily in security testing.
 
    দুই ধরনের টেস্টিং
    ![Black-box testing, where inputs go in and outputs are checked with no view of the code inside](images/black-box-testing-gfg.webp)
@@ -2918,100 +2918,100 @@ Answer: (Answered in English, as required for IT topics.) Differences between bl
 Answer: What integration testing is
     - `Integration testing` checks that two or more modules `work together correctly` after each has passed its own unit tests. It finds `interface` defects — wrong data format, mismatched parameters, wrong units, bad timing — which unit testing cannot detect by definition.
 
-    Pharmaceutical automation software — what the modules are
-    ```
-       +----------------+   +------------------+   +----------------+
-       | Recipe / Batch |-->| Process Control  |-->|  PLC / Device  |
-       | Management     |   | (weighing,mixing)|   |  Interface     |
-       +----------------+   +------------------+   +----------------+
-               |                     |                     |
-               v                     v                     v
-       +----------------+   +------------------+   +----------------+
-       | Inventory      |   | Quality Control  |   | Audit Trail /  |
-       | Management     |   | (QC) Module      |   | Reporting      |
-       +----------------+   +------------------+   +----------------+
-    ```
+   Pharmaceutical automation software — what the modules are
+   ```
+      +----------------+   +------------------+   +----------------+
+      | Recipe / Batch |-->| Process Control  |-->|  PLC / Device  |
+      | Management     |   | (weighing,mixing)|   |  Interface     |
+      +----------------+   +------------------+   +----------------+
+              |                     |                     |
+              v                     v                     v
+      +----------------+   +------------------+   +----------------+
+      | Inventory      |   | Quality Control  |   | Audit Trail /  |
+      | Management     |   | (QC) Module      |   | Reporting      |
+      +----------------+   +------------------+   +----------------+
+   ```
 
-    The integration test cases that matter
-    ```
-       1. RECIPE -> PROCESS CONTROL
-            Does a recipe of 250.00 mg per tablet reach the control
-            module as 250.00 mg and NOT 250 g or 0.25 g ?
-            UNIT MISMATCH is the classic interface defect, and in a
-            pharmaceutical plant it is a patient-safety defect.
+   The integration test cases that matter
+   ```
+      1. RECIPE -> PROCESS CONTROL
+           Does a recipe of 250.00 mg per tablet reach the control
+           module as 250.00 mg and NOT 250 g or 0.25 g ?
+           UNIT MISMATCH is the classic interface defect, and in a
+           pharmaceutical plant it is a patient-safety defect.
 
-       2. PROCESS CONTROL -> PLC / DEVICE
-            Is the mixing time, temperature and speed transmitted
-            correctly ? Does the device ACKNOWLEDGE ? What happens if
-            the acknowledgement never arrives ?
+      2. PROCESS CONTROL -> PLC / DEVICE
+           Is the mixing time, temperature and speed transmitted
+           correctly ? Does the device ACKNOWLEDGE ? What happens if
+           the acknowledgement never arrives ?
 
-       3. SENSOR -> CONTROL MODULE
-            Are temperature and weight readings received at the right
-            frequency, with the right precision and the right sign ?
-            Does an out-of-range reading raise an ALARM and stop the
-            batch ?
+      3. SENSOR -> CONTROL MODULE
+           Are temperature and weight readings received at the right
+           frequency, with the right precision and the right sign ?
+           Does an out-of-range reading raise an ALARM and stop the
+           batch ?
 
-       4. PROCESS -> INVENTORY
-            Is raw material deducted exactly ONCE per batch ? A double
-            deduction or a missed one corrupts stock records.
+      4. PROCESS -> INVENTORY
+           Is raw material deducted exactly ONCE per batch ? A double
+           deduction or a missed one corrupts stock records.
 
-       5. QC MODULE -> BATCH RELEASE
-            A batch that FAILS quality control must be BLOCKED from
-            release. Test the negative path explicitly.
+      5. QC MODULE -> BATCH RELEASE
+           A batch that FAILS quality control must be BLOCKED from
+           release. Test the negative path explicitly.
 
-       6. ALL MODULES -> AUDIT TRAIL
-            Every action must be logged with user, timestamp and old
-            and new values. This is a REGULATORY requirement, not a
-            convenience.
+      6. ALL MODULES -> AUDIT TRAIL
+           Every action must be logged with user, timestamp and old
+           and new values. This is a REGULATORY requirement, not a
+           convenience.
 
-       7. ERROR AND RECOVERY PATHS
-            Power failure mid-batch , network loss to the PLC ,
-            database unavailable. Does the system fail SAFE - stop the
-            equipment, preserve the batch record, and recover to a
-            consistent state ?
-    ```
+      7. ERROR AND RECOVERY PATHS
+           Power failure mid-batch , network loss to the PLC ,
+           database unavailable. Does the system fail SAFE - stop the
+           equipment, preserve the batch record, and recover to a
+           consistent state ?
+   ```
 
-    The approach
-    ```
-       BOTTOM-UP is usually chosen for plant automation :
+   The approach
+   ```
+      BOTTOM-UP is usually chosen for plant automation :
 
-            Test device drivers and the PLC interface FIRST, with
-            DRIVERS standing in for the callers, because these are the
-            components that touch real equipment and carry the
-            greatest risk.
-            Then integrate the control layer, then the management
-            layer.
+           Test device drivers and the PLC interface FIRST, with
+           DRIVERS standing in for the callers, because these are the
+           components that touch real equipment and carry the
+           greatest risk.
+           Then integrate the control layer, then the management
+           layer.
 
-       Alternatives :
-         TOP-DOWN  - start at recipe management, use STUBS for the
-              devices. Finds control-flow flaws early.
-         SANDWICH  - both at once ; used on large systems.
-         BIG BANG  - unsuitable here : when it fails, nobody can tell
-              which interface caused it, and the cost of a wrong
-              command reaching real equipment is unacceptable.
+      Alternatives :
+        TOP-DOWN  - start at recipe management, use STUBS for the
+             devices. Finds control-flow flaws early.
+        SANDWICH  - both at once ; used on large systems.
+        BIG BANG  - unsuitable here : when it fails, nobody can tell
+             which interface caused it, and the cost of a wrong
+             command reaching real equipment is unacceptable.
 
-       SIMULATORS are essential - the PLC and the equipment are
-       replaced by a simulator so that a wrong command cannot damage
-       machinery or waste material during testing.
-    ```
+      SIMULATORS are essential - the PLC and the equipment are
+      replaced by a simulator so that a wrong command cannot damage
+      machinery or waste material during testing.
+   ```
 
-    The regulatory dimension
-    ```
-       Pharmaceutical software falls under GxP and 21 CFR Part 11.
-       Integration testing must therefore be part of a documented
-       VALIDATION exercise :
+   The regulatory dimension
+   ```
+      Pharmaceutical software falls under GxP and 21 CFR Part 11.
+      Integration testing must therefore be part of a documented
+      VALIDATION exercise :
 
-            IQ - Installation Qualification : installed correctly
-            OQ - Operational Qualification  : operates per
-                 specification, in the intended range
-            PQ - Performance Qualification  : performs consistently in
-                 actual production
+           IQ - Installation Qualification : installed correctly
+           OQ - Operational Qualification  : operates per
+                specification, in the intended range
+           PQ - Performance Qualification  : performs consistently in
+                actual production
 
-       Every test case, its expected result, its actual result and
-       its approval must be RECORDED and RETAINED. An undocumented
-       test does not exist as far as an auditor is concerned.
-    ```
-    - The point that distinguishes this domain: in ordinary business software an integration defect produces a wrong report; here it can produce a wrong `dose`. So the test design concentrates on `units of measurement`, `alarm and interlock paths`, `audit trail completeness` and `safe failure`, and every one of those is tested with negative cases, not merely happy paths.
+      Every test case, its expected result, its actual result and
+      its approval must be RECORDED and RETAINED. An undocumented
+      test does not exist as far as an auditor is concerned.
+   ```
+   - The point that distinguishes this domain: in ordinary business software an integration defect produces a wrong report; here it can produce a wrong `dose`. So the test design concentrates on `units of measurement`, `alarm and interlock paths`, `audit trail completeness` and `safe failure`, and every one of those is tested with negative cases, not merely happy paths.
 
    The level being asked about
    ![Unit, integration, system and acceptance testing shown as successive levels](images/testing-levels.webp)
@@ -3022,105 +3022,105 @@ Answer: What integration testing is
 
 Answer: (Answered in English, as required for IT topics.) Types of software testing
 
-    By technique
-    ```
-       BLACK BOX  - no knowledge of the code ; tested through inputs
-                    and outputs, from the SRS
-       WHITE BOX  - full knowledge of the code ; statements, branches
-                    and paths are exercised
-       GREY BOX   - partial knowledge ; used heavily in security work
-    ```
+   By technique
+   ```
+      BLACK BOX  - no knowledge of the code ; tested through inputs
+                   and outputs, from the SRS
+      WHITE BOX  - full knowledge of the code ; statements, branches
+                   and paths are exercised
+      GREY BOX   - partial knowledge ; used heavily in security work
+   ```
 
-    By level
-    ```
-       UNIT         one module alone            by developers
-       INTEGRATION  modules working together    by developers
-       SYSTEM       the whole product vs SRS    by the QA team
-       ACCEPTANCE   business fitness            by the CUSTOMER
-                    (alpha , beta)
-    ```
+   By level
+   ```
+      UNIT         one module alone            by developers
+      INTEGRATION  modules working together    by developers
+      SYSTEM       the whole product vs SRS    by the QA team
+      ACCEPTANCE   business fitness            by the CUSTOMER
+                   (alpha , beta)
+   ```
 
-    By execution
-    ```
-       STATIC   - the code is NOT run : reviews, walkthroughs,
-                  inspections, static analysis
-       DYNAMIC  - the code IS run : all the levels above
-    ```
+   By execution
+   ```
+      STATIC   - the code is NOT run : reviews, walkthroughs,
+                 inspections, static analysis
+      DYNAMIC  - the code IS run : all the levels above
+   ```
 
-    By purpose
-    ```
-       FUNCTIONAL      does it do the RIGHT THING ?
-            smoke , sanity , regression , unit , integration , system ,
-            acceptance
+   By purpose
+   ```
+      FUNCTIONAL      does it do the RIGHT THING ?
+           smoke , sanity , regression , unit , integration , system ,
+           acceptance
 
-       NON-FUNCTIONAL  does it do it WELL ENOUGH ?
-            performance , LOAD (expected load) , STRESS (beyond the
-            limit) , security , usability , compatibility ,
-            reliability , recovery , scalability
+      NON-FUNCTIONAL  does it do it WELL ENOUGH ?
+           performance , LOAD (expected load) , STRESS (beyond the
+           limit) , security , usability , compatibility ,
+           reliability , recovery , scalability
 
-       MAINTENANCE
-            regression testing after a change ; confirmation testing
-            that a specific fix works
-    ```
+      MAINTENANCE
+           regression testing after a change ; confirmation testing
+           that a specific fix works
+   ```
 
-    By method
-    ```
-       MANUAL     - a human executes the cases
-       AUTOMATED  - a tool executes them ; essential for regression
-    ```
+   By method
+   ```
+      MANUAL     - a human executes the cases
+      AUTOMATED  - a tool executes them ; essential for regression
+   ```
 
-    Boundary Value Analysis
-    - `Boundary Value Analysis (BVA)` tests at and just around the `edges` of an input range, because that is where most defects live — off-by-one errors, and `<` written where `<=` was meant.
-    ```
-       For a valid range  MIN  to  MAX , test :
+   Boundary Value Analysis
+   - `Boundary Value Analysis (BVA)` tests at and just around the `edges` of an input range, because that is where most defects live — off-by-one errors, and `<` written where `<=` was meant.
+   ```
+      For a valid range  MIN  to  MAX , test :
 
-            MIN - 1     just below      (invalid)
-            MIN         the boundary    (valid)
-            MIN + 1     just inside     (valid)
-            MAX - 1     just inside     (valid)
-            MAX         the boundary    (valid)
-            MAX + 1     just above      (invalid)
-    ```
-    ```
-       Example : a field accepting an age of 18 to 60
+           MIN - 1     just below      (invalid)
+           MIN         the boundary    (valid)
+           MIN + 1     just inside     (valid)
+           MAX - 1     just inside     (valid)
+           MAX         the boundary    (valid)
+           MAX + 1     just above      (invalid)
+   ```
+   ```
+      Example : a field accepting an age of 18 to 60
 
-            17  18  19  ............  59  60  61
-             ^   ^   ^                 ^   ^   ^
-          invalid valid              valid   invalid
+           17  18  19  ............  59  60  61
+            ^   ^   ^                 ^   ^   ^
+         invalid valid              valid   invalid
 
-       6 test cases replace 44 - and they are the 6 most likely to
-       fail.
-    ```
+      6 test cases replace 44 - and they are the 6 most likely to
+      fail.
+   ```
 
-    Equivalence Partitioning
-    - `Equivalence Partitioning` divides the input into `classes whose members should all behave the same way`, and tests only `one value` from each class. If one member of a class works, the others are assumed to work too.
-    ```
-       Example : the same age field, 18 to 60
+   Equivalence Partitioning
+   - `Equivalence Partitioning` divides the input into `classes whose members should all behave the same way`, and tests only `one value` from each class. If one member of a class works, the others are assumed to work too.
+   ```
+      Example : the same age field, 18 to 60
 
-            CLASS 1 : age < 18          INVALID   -> test 10
-            CLASS 2 : 18 <= age <= 60   VALID     -> test 35
-            CLASS 3 : age > 60          INVALID   -> test 75
-            CLASS 4 : non-numeric       INVALID   -> test "abc"
-            CLASS 5 : empty             INVALID   -> test ""
+           CLASS 1 : age < 18          INVALID   -> test 10
+           CLASS 2 : 18 <= age <= 60   VALID     -> test 35
+           CLASS 3 : age > 60          INVALID   -> test 75
+           CLASS 4 : non-numeric       INVALID   -> test "abc"
+           CLASS 5 : empty             INVALID   -> test ""
 
-       5 test cases instead of thousands.
-    ```
+      5 test cases instead of thousands.
+   ```
 
-    How they work together
-    ```
-       EQUIVALENCE PARTITIONING reduces the NUMBER of cases by
-            grouping inputs that behave alike.
-       BOUNDARY VALUE ANALYSIS chooses WHICH values to take - the
-            ones at the edges of those classes, where defects
-            concentrate.
+   How they work together
+   ```
+      EQUIVALENCE PARTITIONING reduces the NUMBER of cases by
+           grouping inputs that behave alike.
+      BOUNDARY VALUE ANALYSIS chooses WHICH values to take - the
+           ones at the edges of those classes, where defects
+           concentrate.
 
-       Used together they give small, high-yield test suites :
+      Used together they give small, high-yield test suites :
 
-            Classes  : <18 , 18-60 , >60
-            Boundaries : 17 , 18 , 19 , 59 , 60 , 61
-            Plus one typical value from the middle : 35
-    ```
-    - The reason both exist: `exhaustive testing is impossible`, so the whole craft is choosing a small sample most likely to expose defects. Equivalence partitioning cuts the sample size; boundary value analysis makes the remaining cases the most productive ones.
+           Classes  : <18 , 18-60 , >60
+           Boundaries : 17 , 18 , 19 , 59 , 60 , 61
+           Plus one typical value from the middle : 35
+   ```
+   - The reason both exist: `exhaustive testing is impossible`, so the whole craft is choosing a small sample most likely to expose defects. Equivalence partitioning cuts the sample size; boundary value analysis makes the remaining cases the most productive ones.
 
    কত প্রকার টেস্টিং
    ![The types of software testing, divided into functional and non-functional testing with their sub-types](images/testing-types-gfg.webp)
@@ -3130,264 +3130,264 @@ Answer: (Answered in English, as required for IT topics.) Types of software test
 20. **(খ) Quality Control কাকে বলে? Quality review process কীভাবে কাজ করে?** *[Software Assistant Programmer 13.10.2022 compact it 710 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What Quality Control is
-    - `Quality Control (QC)` is the set of activities that `inspect and test the finished work product` to find defects and confirm that it meets the required standards. It is `product-oriented` and `detective` — it finds defects that already exist.
-    ```
-       SQA      PROCESS oriented , PREVENTIVE
-                standards, audits, training, process improvement.
-                Aim : stop defects being INTRODUCED.
+  - `Quality Control (QC)` is the set of activities that `inspect and test the finished work product` to find defects and confirm that it meets the required standards. It is `product-oriented` and `detective` — it finds defects that already exist.
+  ```
+     SQA      PROCESS oriented , PREVENTIVE
+              standards, audits, training, process improvement.
+              Aim : stop defects being INTRODUCED.
 
-       QC       PRODUCT oriented , DETECTIVE
-                inspection, review, testing of the work product.
-                Aim : FIND defects that are already there.
+      QC       PRODUCT oriented , DETECTIVE
+               inspection, review, testing of the work product.
+               Aim : FIND defects that are already there.
 
-       TESTING  a SUBSET of QC - executing the software to find
-                failures.
-    ```
-    - QC activities: code review and inspection, walkthroughs, all levels of testing (unit, integration, system, acceptance), defect logging and tracking, and checking documents against standards.
+      TESTING  a SUBSET of QC - executing the software to find
+               failures.
+  ```
+   - QC activities: code review and inspection, walkthroughs, all levels of testing (unit, integration, system, acceptance), defect logging and tracking, and checking documents against standards.
 
-    How the quality review process works
-    ```
-    1. PLANNING        pick the document, choose the reviewers, set the entry criteria
-            |
-    2. PREPARATION     each reviewer reads the document alone and lists defects
-            |
-    3. REVIEW MEETING  the team walks the document, the recorder logs every defect
-            |          (defects are only LOGGED here, never fixed here)
-    4. REWORK          the author fixes every logged defect
-            |
-    5. FOLLOW-UP       the moderator checks every fix
-            |
-        exit criteria met?  --- no ---> back to step 2
-            |
-           yes -> document approved
-    ```
-    ```
-       1. PLANNING
-            Choose the work product - SRS , design document , code ,
-            test cases. Appoint the roles :
-                 MODERATOR - runs the review, keeps it on track
-                 AUTHOR    - wrote the work product ; does NOT defend it
-                 REVIEWERS - the peers who examine it
-                 SCRIBE    - records every defect found
-            Fix the entry criteria, the checklist and the schedule.
+   How the quality review process works
+   ```
+   1. PLANNING        pick the document, choose the reviewers, set the entry criteria
+           |
+   2. PREPARATION     each reviewer reads the document alone and lists defects
+           |
+   3. REVIEW MEETING  the team walks the document, the recorder logs every defect
+           |          (defects are only LOGGED here, never fixed here)
+   4. REWORK          the author fixes every logged defect
+           |
+   5. FOLLOW-UP       the moderator checks every fix
+           |
+       exit criteria met?  --- no ---> back to step 2
+           |
+          yes -> document approved
+   ```
+   ```
+      1. PLANNING
+           Choose the work product - SRS , design document , code ,
+           test cases. Appoint the roles :
+                MODERATOR - runs the review, keeps it on track
+                AUTHOR    - wrote the work product ; does NOT defend it
+                REVIEWERS - the peers who examine it
+                SCRIBE    - records every defect found
+           Fix the entry criteria, the checklist and the schedule.
 
-       2. KICK-OFF
-            Distribute the document and the checklist ; explain the
-            objectives.
+      2. KICK-OFF
+           Distribute the document and the checklist ; explain the
+           objectives.
 
-       3. INDIVIDUAL PREPARATION
-            Each reviewer studies the document ALONE and lists the
-            defects found. THIS IS WHERE MOST DEFECTS ARE ACTUALLY
-            FOUND - not in the meeting.
+      3. INDIVIDUAL PREPARATION
+           Each reviewer studies the document ALONE and lists the
+           defects found. THIS IS WHERE MOST DEFECTS ARE ACTUALLY
+           FOUND - not in the meeting.
 
-       4. REVIEW MEETING
-            The findings are pooled, discussed and logged.
-            THE GOLDEN RULE : the meeting FINDS defects, it does NOT
-            FIX them, and it examines the PRODUCT, never the PERSON.
-            A meeting that drifts into solving problems, or into
-            criticising the author, has failed.
+      4. REVIEW MEETING
+           The findings are pooled, discussed and logged.
+           THE GOLDEN RULE : the meeting FINDS defects, it does NOT
+           FIX them, and it examines the PRODUCT, never the PERSON.
+           A meeting that drifts into solving problems, or into
+           criticising the author, has failed.
 
-       5. REWORK
-            The AUTHOR corrects the defects.
+      5. REWORK
+           The AUTHOR corrects the defects.
 
-       6. FOLLOW-UP
-            The moderator verifies that every logged defect has been
-            addressed. If the exit criteria are not met, the review is
-            repeated.
-    ```
+      6. FOLLOW-UP
+           The moderator verifies that every logged defect has been
+           addressed. If the exit criteria are not met, the review is
+           repeated.
+   ```
 
-    Types of review
-    ```
-       INFORMAL REVIEW  a colleague reads it. Cheap, undocumented.
-       WALKTHROUGH      the AUTHOR leads and explains the document to
-                        the reviewers. Good for education and for
-                        getting a shared understanding.
-       TECHNICAL REVIEW peers with technical expertise assess it,
-                        often for a design decision.
-       INSPECTION       the MOST FORMAL. A trained moderator, defined
-                        roles, entry and exit criteria, checklists and
-                        METRICS. It finds the most defects, and is the
-                        most expensive.
-    ```
+   Types of review
+   ```
+      INFORMAL REVIEW  a colleague reads it. Cheap, undocumented.
+      WALKTHROUGH      the AUTHOR leads and explains the document to
+                       the reviewers. Good for education and for
+                       getting a shared understanding.
+      TECHNICAL REVIEW peers with technical expertise assess it,
+                       often for a design decision.
+      INSPECTION       the MOST FORMAL. A trained moderator, defined
+                       roles, entry and exit criteria, checklists and
+                       METRICS. It finds the most defects, and is the
+                       most expensive.
+   ```
 
-    Why reviews matter
-    ```
-       Cost of fixing a defect, by the phase where it is FOUND :
+   Why reviews matter
+   ```
+      Cost of fixing a defect, by the phase where it is FOUND :
 
-         Requirements   1        Testing        50
-         Design         5        After release  100+
-         Coding        10
+        Requirements   1        Testing        50
+        Design         5        After release  100+
+        Coding        10
 
-       A review of the SRS acts at the FAR LEFT of this table. This is
-       why reviewing a requirements document is the single most
-       cost-effective quality activity available.
-    ```
-    - The metrics collected from reviews — defects found per page, defects per hour of preparation, and where in the life cycle each defect originated — feed back into `SQA` and drive process improvement. That is the link between `QC` (finding this defect) and `SQA` (stopping the next one).
+      A review of the SRS acts at the FAR LEFT of this table. This is
+      why reviewing a requirements document is the single most
+      cost-effective quality activity available.
+   ```
+   - The metrics collected from reviews — defects found per page, defects per hour of preparation, and where in the life cycle each defect originated — feed back into `SQA` and drive process improvement. That is the link between `QC` (finding this defect) and `SQA` (stopping the next one).
 
 21. **What is black box testing? Consider a program which computes the square root of an input integer between 0 and 5000. Determine the equivalence class test cases. Determine the test cases using boundary value analysis also.** *[Petrobangla Assistant Manager (IT) 16.09.2022 compact it 713 (ET: BUET)]*
 
 Answer: What black box testing is
-    - `Black box testing` examines the software `only through its inputs and outputs`, with no knowledge of the internal code. The tester works from the `SRS` and asks whether the system does the right thing.
-    ```
-            input ---->  [ ??? ]  ----> output
-                       the box is CLOSED
+  - `Black box testing` examines the software `only through its inputs and outputs`, with no knowledge of the internal code. The tester works from the `SRS` and asks whether the system does the right thing.
+  ```
+          input ---->  [ ??? ]  ----> output
+                     the box is CLOSED
 
-       Also called FUNCTIONAL , BEHAVIOURAL or CLOSED BOX testing.
-       Done by TESTERS ; no programming knowledge needed.
-       Techniques : equivalence partitioning , boundary value
-            analysis , decision tables , state transition , error
-            guessing.
-    ```
+      Also called FUNCTIONAL , BEHAVIOURAL or CLOSED BOX testing.
+      Done by TESTERS ; no programming knowledge needed.
+      Techniques : equivalence partitioning , boundary value
+           analysis , decision tables , state transition , error
+           guessing.
+  ```
 
-    The program
-    ```
-       Computes the SQUARE ROOT of an input INTEGER between 0 and 5000.
+   The program
+   ```
+      Computes the SQUARE ROOT of an input INTEGER between 0 and 5000.
 
-            VALID input range :  0 <= n <= 5000
-    ```
+           VALID input range :  0 <= n <= 5000
+   ```
 
-    Equivalence class test cases
-    ```
-       The input is divided into classes whose members should all
-       behave the same way. ONE value is tested from each class.
+   Equivalence class test cases
+   ```
+      The input is divided into classes whose members should all
+      behave the same way. ONE value is tested from each class.
 
-       +-------+---------------------------+----------+-------------+
-       | Class | Description               | Valid?   | Test value  |
-       +-------+---------------------------+----------+-------------+
-       |  EC1  | n < 0                     | INVALID  |   -25       |
-       |  EC2  | 0 <= n <= 5000            | VALID    |  2500       |
-       |  EC3  | n > 5000                  | INVALID  |  6000       |
-       |  EC4  | non-integer (real number) | INVALID  |    12.7     |
-       |  EC5  | non-numeric / character   | INVALID  |  "abc"      |
-       |  EC6  | empty input               | INVALID  |   ""        |
-       +-------+---------------------------+----------+-------------+
-    ```
-    ```
-       EXPECTED RESULTS
+      +-------+---------------------------+----------+-------------+
+      | Class | Description               | Valid?   | Test value  |
+      +-------+---------------------------+----------+-------------+
+      |  EC1  | n < 0                     | INVALID  |   -25       |
+      |  EC2  | 0 <= n <= 5000            | VALID    |  2500       |
+      |  EC3  | n > 5000                  | INVALID  |  6000       |
+      |  EC4  | non-integer (real number) | INVALID  |    12.7     |
+      |  EC5  | non-numeric / character   | INVALID  |  "abc"      |
+      |  EC6  | empty input               | INVALID  |   ""        |
+      +-------+---------------------------+----------+-------------+
+   ```
+   ```
+      EXPECTED RESULTS
 
-         n = -25   -> error : "input must not be negative"
-         n = 2500  -> 50           (sqrt of 2500)
-         n = 6000  -> error : "input must not exceed 5000"
-         n = 12.7  -> error : "input must be an integer"
-         n = "abc" -> error : "input must be numeric"
-         n = ""    -> error : "input required"
+        n = -25   -> error : "input must not be negative"
+        n = 2500  -> 50           (sqrt of 2500)
+        n = 6000  -> error : "input must not exceed 5000"
+        n = 12.7  -> error : "input must be an integer"
+        n = "abc" -> error : "input must be numeric"
+        n = ""    -> error : "input required"
 
-       6 test cases replace 5001 valid inputs plus every invalid one.
-    ```
+      6 test cases replace 5001 valid inputs plus every invalid one.
+   ```
 
-    Boundary value test cases
-    ```
-       Test at and just around the edges of the valid range, because
-       that is where off-by-one errors and wrong < versus <= live.
+   Boundary value test cases
+   ```
+      Test at and just around the edges of the valid range, because
+      that is where off-by-one errors and wrong < versus <= live.
 
-       Valid range : MIN = 0 , MAX = 5000
+      Valid range : MIN = 0 , MAX = 5000
 
-       +--------+---------------+----------+---------------------+
-       | Value  | Position      | Valid?   | Expected result     |
-       +--------+---------------+----------+---------------------+
-       |   -1   | MIN - 1       | INVALID  | error message       |
-       |    0   | MIN           | VALID    | 0                   |
-       |    1   | MIN + 1       | VALID    | 1                   |
-       | 2500   | typical value | VALID    | 50                  |
-       | 4999   | MAX - 1       | VALID    | 70.7036...          |
-       | 5000   | MAX           | VALID    | 70.7107...          |
-       | 5001   | MAX + 1       | INVALID  | error message       |
-       +--------+---------------+----------+---------------------+
-    ```
-    ```
-       VERIFICATION of the expected values :
+      +--------+---------------+----------+---------------------+
+      | Value  | Position      | Valid?   | Expected result     |
+      +--------+---------------+----------+---------------------+
+      |   -1   | MIN - 1       | INVALID  | error message       |
+      |    0   | MIN           | VALID    | 0                   |
+      |    1   | MIN + 1       | VALID    | 1                   |
+      | 2500   | typical value | VALID    | 50                  |
+      | 4999   | MAX - 1       | VALID    | 70.7036...          |
+      | 5000   | MAX           | VALID    | 70.7107...          |
+      | 5001   | MAX + 1       | INVALID  | error message       |
+      +--------+---------------+----------+---------------------+
+   ```
+   ```
+      VERIFICATION of the expected values :
 
-            sqrt(0)    = 0
-            sqrt(1)    = 1
-            sqrt(2500) = 50            since 50 * 50 = 2500
-            sqrt(4999) = 70.70360...
-            sqrt(5000) = 70.71068...   since 70.71068^2 = 5000.0
-    ```
+           sqrt(0)    = 0
+           sqrt(1)    = 1
+           sqrt(2500) = 50            since 50 * 50 = 2500
+           sqrt(4999) = 70.70360...
+           sqrt(5000) = 70.71068...   since 70.71068^2 = 5000.0
+   ```
 
-    The two together
-    ```
-       EQUIVALENCE PARTITIONING reduces the NUMBER of cases by
-            grouping inputs that behave alike.
-       BOUNDARY VALUE ANALYSIS chooses WHICH values to use - the ones
-            at the edges, where defects concentrate.
+   The two together
+   ```
+      EQUIVALENCE PARTITIONING reduces the NUMBER of cases by
+           grouping inputs that behave alike.
+      BOUNDARY VALUE ANALYSIS chooses WHICH values to use - the ones
+           at the edges, where defects concentrate.
 
-       COMBINED MINIMUM SUITE :
-            -1 , 0 , 1 , 2500 , 4999 , 5000 , 5001 , 12.7 , "abc" , ""
-            -> 10 test cases for a program with 5001 valid inputs.
-    ```
-    - The defect these cases are hunting: a programmer who wrote `if (n < 5000)` instead of `if (n <= 5000)`. The value `5000` — and only that value — exposes it. That single example is the whole argument for boundary value analysis.
+      COMBINED MINIMUM SUITE :
+           -1 , 0 , 1 , 2500 , 4999 , 5000 , 5001 , 12.7 , "abc" , ""
+           -> 10 test cases for a program with 5001 valid inputs.
+   ```
+   - The defect these cases are hunting: a programmer who wrote `if (n < 5000)` instead of `if (n <= 5000)`. The value `5000` — and only that value — exposes it. That single example is the whole argument for boundary value analysis.
 
 22. **(b) Explain block box testing and white box testing.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 692 (ET: N/A)]*
 
 Answer: Black box testing
-    - `Black box testing` examines the software `only through its inputs and outputs`, with no knowledge of the internal code. The tester works from the `SRS` and asks whether the system does the right thing.
-    ```
-            input ---->  [ ??? ]  ----> output
-                       the box is CLOSED
+  - `Black box testing` examines the software `only through its inputs and outputs`, with no knowledge of the internal code. The tester works from the `SRS` and asks whether the system does the right thing.
+  ```
+          input ---->  [ ??? ]  ----> output
+                     the box is CLOSED
 
-       Also called FUNCTIONAL , BEHAVIOURAL or CLOSED BOX testing.
-       Done by TESTERS , at SYSTEM and ACCEPTANCE level.
-       No programming knowledge is needed.
-    ```
-    ```
-       TECHNIQUES
+      Also called FUNCTIONAL , BEHAVIOURAL or CLOSED BOX testing.
+      Done by TESTERS , at SYSTEM and ACCEPTANCE level.
+      No programming knowledge is needed.
+  ```
+   ```
+      TECHNIQUES
 
-       EQUIVALENCE PARTITIONING
-            Divide the input into classes that should behave alike,
-            and test ONE value from each. Testing 5 and 6 adds nothing
-            if both fall in the same class.
+      EQUIVALENCE PARTITIONING
+           Divide the input into classes that should behave alike,
+           and test ONE value from each. Testing 5 and 6 adds nothing
+           if both fall in the same class.
 
-       BOUNDARY VALUE ANALYSIS
-            Test at and around the edges, where off-by-one errors and
-            wrong < versus <= live.
+      BOUNDARY VALUE ANALYSIS
+           Test at and around the edges, where off-by-one errors and
+           wrong < versus <= live.
 
-       DECISION TABLE   all combinations of business rules
-       STATE TRANSITION legal and illegal state changes
-       ERROR GUESSING   experience-based cases : empty input, zero,
-                        a very long string, special characters
-    ```
-    ```
-       Example : a field accepting an age between 18 and 60
+      DECISION TABLE   all combinations of business rules
+      STATE TRANSITION legal and illegal state changes
+      ERROR GUESSING   experience-based cases : empty input, zero,
+                       a very long string, special characters
+   ```
+   ```
+      Example : a field accepting an age between 18 and 60
 
-         CLASSES  : < 18 invalid , 18-60 valid , > 60 invalid ,
-                    non-numeric invalid
-         BOUNDARY : 17 , 18 , 19 , 59 , 60 , 61
-    ```
-    - Strength: it finds `wrong or missing functionality`, and it tests the product the way a user experiences it. Weakness: it cannot tell which parts of the code were never exercised, so `dead code` and untested branches go unnoticed.
+        CLASSES  : < 18 invalid , 18-60 valid , > 60 invalid ,
+                   non-numeric invalid
+        BOUNDARY : 17 , 18 , 19 , 59 , 60 , 61
+   ```
+   - Strength: it finds `wrong or missing functionality`, and it tests the product the way a user experiences it. Weakness: it cannot tell which parts of the code were never exercised, so `dead code` and untested branches go unnoticed.
 
-    White box testing
-    - `White box testing` tests with `full knowledge of the internal code and logic`. The tester reads the source and designs cases to exercise its statements, branches and paths. It is done by `developers`, at `unit` and `integration` level. Also called `structural`, `glass box` or `clear box` testing.
-    ```
-       COVERAGE CRITERIA
+   White box testing
+   - `White box testing` tests with `full knowledge of the internal code and logic`. The tester reads the source and designs cases to exercise its statements, branches and paths. It is done by `developers`, at `unit` and `integration` level. Also called `structural`, `glass box` or `clear box` testing.
+   ```
+      COVERAGE CRITERIA
 
-         STATEMENT  every line executed at least once
-         BRANCH     every if takes both the true and false path
-         PATH       every route through the code
-         CONDITION  every sub-condition evaluated both ways
-         LOOP       0 iterations , 1 iteration , many
-    ```
-    ```
-       Example :  if (a > 0 && b > 0)  x = 1;  else  x = 2;
+        STATEMENT  every line executed at least once
+        BRANCH     every if takes both the true and false path
+        PATH       every route through the code
+        CONDITION  every sub-condition evaluated both ways
+        LOOP       0 iterations , 1 iteration , many
+   ```
+   ```
+      Example :  if (a > 0 && b > 0)  x = 1;  else  x = 2;
 
-         STATEMENT coverage : 1 test  (a=1 , b=1)
-         BRANCH    coverage : 2 tests (1,1) and (1,-1)
-         CONDITION coverage : cases making a>0 both T and F, and
-                              b>0 both T and F
-    ```
-    - Strength: it finds `logic errors`, dead code, wrong loop boundaries and untested branches, and it can be measured objectively by a coverage tool. Weakness: it `cannot find a missing requirement` — a feature that was never coded has no code to cover, so 100 per cent coverage proves nothing about it.
+        STATEMENT coverage : 1 test  (a=1 , b=1)
+        BRANCH    coverage : 2 tests (1,1) and (1,-1)
+        CONDITION coverage : cases making a>0 both T and F, and
+                             b>0 both T and F
+   ```
+   - Strength: it finds `logic errors`, dead code, wrong loop boundaries and untested branches, and it can be measured objectively by a coverage tool. Weakness: it `cannot find a missing requirement` — a feature that was never coded has no code to cover, so 100 per cent coverage proves nothing about it.
 
-    Comparison
+   Comparison
 
-    | Point | Black box | White box |
-    |---|---|---|
-    | Knowledge of code | `None` | `Full` |
-    | Based on | `SRS` | `Source code` |
-    | Done by | Testers | `Developers` |
-    | Level | System, acceptance | `Unit`, integration |
-    | Finds | Missing or wrong function | Logic errors, dead code |
-    | Cannot find | Untested paths | `Missing requirements` |
+   | Point | Black box | White box |
+   |---|---|---|
+   | Knowledge of code | `None` | `Full` |
+   | Based on | `SRS` | `Source code` |
+   | Done by | Testers | `Developers` |
+   | Level | System, acceptance | `Unit`, integration |
+   | Finds | Missing or wrong function | Logic errors, dead code |
+   | Cannot find | Untested paths | `Missing requirements` |
 
-    - They are complements, not alternatives. `Grey box` testing, with partial knowledge of the internals, sits between them and is used heavily in security testing.
+   - They are complements, not alternatives. `Grey box` testing, with partial knowledge of the internals, sits between them and is used heavily in security testing.
 
    Both, drawn
    ![Black-box testing with the internal structure hidden, inputs supplied and outputs verified](images/black-box-testing-gfg.webp)
@@ -3397,88 +3397,88 @@ Answer: Black box testing
 23. **(a) Explain software validation, Verification and Modularity.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 696 (ET: N/A)]*
 
 Answer: Verification
-    ```
-       "Are we building the product RIGHT ?"
+  ```
+     "Are we building the product RIGHT ?"
 
-       Verification checks that a WORK PRODUCT matches its
-       SPECIFICATION. It is STATIC - the code need not be executed.
+      Verification checks that a WORK PRODUCT matches its
+      SPECIFICATION. It is STATIC - the code need not be executed.
 
-       Methods : reviews , walkthroughs , inspections , peer review ,
-                 static analysis , desk checking.
-       Applied  : at EVERY phase - the SRS is verified against the
-                 user's stated needs, the design against the SRS, the
-                 code against the design.
-       Done by  : peers and the QA team.
-       Finds    : defects in documents and code structure, at the
-                 LOWEST cost.
-    ```
+      Methods : reviews , walkthroughs , inspections , peer review ,
+                static analysis , desk checking.
+      Applied  : at EVERY phase - the SRS is verified against the
+                user's stated needs, the design against the SRS, the
+                code against the design.
+      Done by  : peers and the QA team.
+      Finds    : defects in documents and code structure, at the
+                LOWEST cost.
+  ```
 
-    Validation
-    ```
-       "Are we building the RIGHT product ?"
+   Validation
+   ```
+      "Are we building the RIGHT product ?"
 
-       Validation checks that the finished product meets the USER'S
-       ACTUAL NEED, in the real environment. It is DYNAMIC - the code
-       is EXECUTED.
+      Validation checks that the finished product meets the USER'S
+      ACTUAL NEED, in the real environment. It is DYNAMIC - the code
+      is EXECUTED.
 
-       Methods : black box testing , system testing , user acceptance
-                 testing , alpha and beta testing , pilot runs.
-       Applied  : mainly at the END, once the product runs.
-       Done by  : the testing team and the CUSTOMER.
-       Finds    : defects in behaviour and in fitness for purpose.
-    ```
+      Methods : black box testing , system testing , user acceptance
+                testing , alpha and beta testing , pilot runs.
+      Applied  : mainly at the END, once the product runs.
+      Done by  : the testing team and the CUSTOMER.
+      Finds    : defects in behaviour and in fitness for purpose.
+   ```
 
-    | Point | Verification | Validation |
-    |---|---|---|
-    | Question | Building the product `right`? | Building the `right` product? |
-    | Compared with | The `specification` | The `user's real need` |
-    | Code executed? | `No` — static | `Yes` — dynamic |
-    | When | Throughout development | At the end |
-    | By whom | Peers, QA | Testers, `customer` |
+   | Point | Verification | Validation |
+   |---|---|---|
+   | Question | Building the product `right`? | Building the `right` product? |
+   | Compared with | The `specification` | The `user's real need` |
+   | Code executed? | `No` — static | `Yes` — dynamic |
+   | When | Throughout development | At the end |
+   | By whom | Peers, QA | Testers, `customer` |
 
-    - Why both are needed: a product can pass verification completely and still fail validation. If the SRS captured the wrong requirement, the code matches the specification perfectly and is still useless. `Verification checks conformance; validation checks usefulness.`
+   - Why both are needed: a product can pass verification completely and still fail validation. If the SRS captured the wrong requirement, the code matches the specification perfectly and is still useless. `Verification checks conformance; validation checks usefulness.`
 
-    Modularity
-    - `Modularity` is the design principle of dividing a system into `separate, independent modules`, each with a single well-defined job and a clear interface. Each can be developed, tested and changed on its own.
-    ```
-                      +---------------------+
-                      |   Banking System    |
-                      +---------------------+
-                         /       |        \
-                +--------+  +---------+  +----------+
-                |Account |  |Transact-|  | Report   |
-                |Module  |  |ion Mod. |  | Module   |
-                +--------+  +---------+  +----------+
+   Modularity
+   - `Modularity` is the design principle of dividing a system into `separate, independent modules`, each with a single well-defined job and a clear interface. Each can be developed, tested and changed on its own.
+   ```
+                     +---------------------+
+                     |   Banking System    |
+                     +---------------------+
+                        /       |        \
+               +--------+  +---------+  +----------+
+               |Account |  |Transact-|  | Report   |
+               |Module  |  |ion Mod. |  | Module   |
+               +--------+  +---------+  +----------+
 
-       Each module hides its internal working and exposes only an
-       INTERFACE. Another module needs to know WHAT it does, not HOW.
-    ```
+      Each module hides its internal working and exposes only an
+      INTERFACE. Another module needs to know WHAT it does, not HOW.
+   ```
 
-    The two measures of good modularity
-    ```
-       COHESION - HIGH is good
-            How closely the things INSIDE one module belong together.
-            A module that only validates a PIN has high cohesion. A
-            "utility" module that validates PINs, prints reports and
-            sends email has LOW cohesion.
+   The two measures of good modularity
+   ```
+      COHESION - HIGH is good
+           How closely the things INSIDE one module belong together.
+           A module that only validates a PIN has high cohesion. A
+           "utility" module that validates PINs, prints reports and
+           sends email has LOW cohesion.
 
-       COUPLING - LOW is good
-            How much one module depends on another. Modules that talk
-            only through a small, well-defined interface are loosely
-            coupled ; modules that share global variables are tightly
-            coupled.
+      COUPLING - LOW is good
+           How much one module depends on another. Modules that talk
+           only through a small, well-defined interface are loosely
+           coupled ; modules that share global variables are tightly
+           coupled.
 
-       THE RULE : HIGH COHESION , LOW COUPLING.
-    ```
+      THE RULE : HIGH COHESION , LOW COUPLING.
+   ```
 
-    Why modularity matters
-    - `Maintainability` — a change stays inside one module instead of rippling through the system.
-    - `Testability` — each module can be unit tested alone, with stubs and drivers standing in for its neighbours.
-    - `Parallel development` — different people can build different modules at the same time.
-    - `Reusability` — a well-defined module can be used in another system.
-    - `Comprehensibility` — a person can understand one module without holding the whole system in mind.
+   Why modularity matters
+   - `Maintainability` — a change stays inside one module instead of rippling through the system.
+   - `Testability` — each module can be unit tested alone, with stubs and drivers standing in for its neighbours.
+   - `Parallel development` — different people can build different modules at the same time.
+   - `Reusability` — a well-defined module can be used in another system.
+   - `Comprehensibility` — a person can understand one module without holding the whole system in mind.
 
-    - How the three connect: `modularity` makes `verification` practical, because a small module can actually be reviewed and unit tested. And `validation` remains necessary however good the modules are, because correct modules assembled to the wrong specification still give the wrong product.
+   - How the three connect: `modularity` makes `verification` practical, because a small module can actually be reviewed and unit tested. And `validation` remains necessary however good the modules are, because correct modules assembled to the wrong specification still give the wrong product.
 
    The V-model answer
    ![The V-model showing verification activities down the left arm and validation activities up the right arm](images/v-model-gfg.webp)
@@ -3489,58 +3489,58 @@ Answer: Verification
 
 Answer: Difference between black-box and white-box testing
 
-    | Point | Black box testing | White box testing |
-    |---|---|---|
-    | Knowledge of code | `None` — the box is closed | `Full` — the source is read |
-    | Based on | The `SRS` / requirements | The `code` structure |
-    | Also called | Functional, behavioural, closed box | `Structural`, glass box, clear box |
-    | Who does it | `Testers` | `Developers` |
-    | Applied at | System, acceptance testing | `Unit`, integration testing |
-    | Programming skill | Not needed | `Required` |
-    | Finds | Wrong or missing functionality | Logic errors, dead code, untested branches |
-    | Cannot find | Untested internal paths, dead code | `Missing requirements` |
-    | Test design | Equivalence partitioning, boundary values | Statement, branch, path coverage |
-    | Effort to design | Lower | Higher — the code must be studied |
-    | Basis of "done" | All requirements exercised | A `coverage` percentage |
+   | Point | Black box testing | White box testing |
+   |---|---|---|
+   | Knowledge of code | `None` — the box is closed | `Full` — the source is read |
+   | Based on | The `SRS` / requirements | The `code` structure |
+   | Also called | Functional, behavioural, closed box | `Structural`, glass box, clear box |
+   | Who does it | `Testers` | `Developers` |
+   | Applied at | System, acceptance testing | `Unit`, integration testing |
+   | Programming skill | Not needed | `Required` |
+   | Finds | Wrong or missing functionality | Logic errors, dead code, untested branches |
+   | Cannot find | Untested internal paths, dead code | `Missing requirements` |
+   | Test design | Equivalence partitioning, boundary values | Statement, branch, path coverage |
+   | Effort to design | Lower | Higher — the code must be studied |
+   | Basis of "done" | All requirements exercised | A `coverage` percentage |
 
-    Black box
-    ```
-            input ---->  [ ??? ]  ----> output
-                       the box is CLOSED
+   Black box
+   ```
+           input ---->  [ ??? ]  ----> output
+                      the box is CLOSED
 
-       TECHNIQUES
-         EQUIVALENCE PARTITIONING - divide the input into classes
-              that behave alike ; test ONE value from each
-         BOUNDARY VALUE ANALYSIS  - test at and around the edges
-         DECISION TABLE   - all combinations of business rules
-         STATE TRANSITION - legal and illegal state changes
-         ERROR GUESSING   - experience-based cases
+      TECHNIQUES
+        EQUIVALENCE PARTITIONING - divide the input into classes
+             that behave alike ; test ONE value from each
+        BOUNDARY VALUE ANALYSIS  - test at and around the edges
+        DECISION TABLE   - all combinations of business rules
+        STATE TRANSITION - legal and illegal state changes
+        ERROR GUESSING   - experience-based cases
 
-       Example : a field accepting an age between 18 and 60
-         CLASSES  : < 18 invalid , 18-60 valid , > 60 invalid
-         BOUNDARY : 17 , 18 , 19 , 59 , 60 , 61
-    ```
+      Example : a field accepting an age between 18 and 60
+        CLASSES  : < 18 invalid , 18-60 valid , > 60 invalid
+        BOUNDARY : 17 , 18 , 19 , 59 , 60 , 61
+   ```
 
-    White box
-    ```
-       The tester READS the code :
+   White box
+   ```
+      The tester READS the code :
 
-            if (a > 0 && b > 0)  x = 1;
-            else                 x = 2;
+           if (a > 0 && b > 0)  x = 1;
+           else                 x = 2;
 
-       STATEMENT coverage : 1 test  (a=1 , b=1)
-       BRANCH    coverage : 2 tests (1,1) and (1,-1)
-       CONDITION coverage : cases making a>0 both T and F, and
-                            b>0 both T and F
+      STATEMENT coverage : 1 test  (a=1 , b=1)
+      BRANCH    coverage : 2 tests (1,1) and (1,-1)
+      CONDITION coverage : cases making a>0 both T and F, and
+                           b>0 both T and F
 
-       COVERAGE CRITERIA
-         STATEMENT  every line executed once
-         BRANCH     every if takes both paths
-         PATH       every route through the code
-         LOOP       0 iterations , 1 iteration , many
-    ```
+      COVERAGE CRITERIA
+        STATEMENT  every line executed once
+        BRANCH     every if takes both paths
+        PATH       every route through the code
+        LOOP       0 iterations , 1 iteration , many
+   ```
 
-    - The decisive point: `white box testing cannot detect a missing requirement`, because a feature that was never coded has no code to cover — even 100 per cent coverage proves nothing about it. `Black box testing cannot detect dead code` or an untested branch. The two are complements; `grey box` testing, with partial knowledge of the internals, sits between them and is used heavily in security testing.
+   - The decisive point: `white box testing cannot detect a missing requirement`, because a feature that was never coded has no code to cover — even 100 per cent coverage proves nothing about it. `Black box testing cannot detect dead code` or an untested branch. The two are complements; `grey box` testing, with partial knowledge of the internals, sits between them and is used heavily in security testing.
 
    The difference in one picture
    ![A program tested as a black box: only its inputs and outputs are visible to the tester](images/black-box-testing-gfg.webp)
@@ -3550,84 +3550,84 @@ Answer: Difference between black-box and white-box testing
 25. **What is software testing? Discuss effective and exhaustive testing.** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 637 (ET: N/A)]*
 
 Answer: What software testing is
-    - `Software testing` is the process of running a program with the intention of `finding defects` — proving that what the software actually does differs from what it should do. It also measures quality and gives the confidence needed to release.
-    ```
-       Dijkstra's principle :
-       "Testing can show the PRESENCE of defects, but never their
-        ABSENCE."
-    ```
+  - `Software testing` is the process of running a program with the intention of `finding defects` — proving that what the software actually does differs from what it should do. It also measures quality and gives the confidence needed to release.
+  ```
+     Dijkstra's principle :
+     "Testing can show the PRESENCE of defects, but never their
+      ABSENCE."
+  ```
 
-    Exhaustive testing
-    - `Exhaustive testing` means testing `every possible input and every possible path` through the program. It would prove the program correct — and it is `impossible` in practice.
-    ```
-       WHY IT IS IMPOSSIBLE
+   Exhaustive testing
+   - `Exhaustive testing` means testing `every possible input and every possible path` through the program. It would prove the program correct — and it is `impossible` in practice.
+   ```
+      WHY IT IS IMPOSSIBLE
 
-       Input space :
-            a single 32-bit integer input has 2^32 = 4,294,967,296
-            possible values.
-            TWO such inputs give 2^64 = 1.8 * 10^19 combinations.
-            At a million tests per second, that takes over
-            500,000 YEARS.
+      Input space :
+           a single 32-bit integer input has 2^32 = 4,294,967,296
+           possible values.
+           TWO such inputs give 2^64 = 1.8 * 10^19 combinations.
+           At a million tests per second, that takes over
+           500,000 YEARS.
 
-       Path space :
-            a loop that may run 1 to 20 times, containing a 5-way
-            branch, has about 5^20 = 10^14 paths.
-            At 1 ms per path : about 3,170 YEARS.
+      Path space :
+           a loop that may run 1 to 20 times, containing a 5-way
+           branch, has about 5^20 = 10^14 paths.
+           At 1 ms per path : about 3,170 YEARS.
 
-       And even exhaustive INPUT testing would not cover every
-       internal STATE, timing and concurrency combination.
-    ```
-    - The consequence: testing must always be a `sample`. The entire craft lies in choosing the sample that is most likely to find defects.
+      And even exhaustive INPUT testing would not cover every
+      internal STATE, timing and concurrency combination.
+   ```
+   - The consequence: testing must always be a `sample`. The entire craft lies in choosing the sample that is most likely to find defects.
 
-    Effective testing
-    - `Effective testing` means finding the `most defects with the fewest test cases`, by choosing cases intelligently rather than exhaustively.
-    ```
-       HOW EFFECTIVENESS IS ACHIEVED
+   Effective testing
+   - `Effective testing` means finding the `most defects with the fewest test cases`, by choosing cases intelligently rather than exhaustively.
+   ```
+      HOW EFFECTIVENESS IS ACHIEVED
 
-       EQUIVALENCE PARTITIONING
-            Inputs that should behave the same are grouped ; ONE value
-            from each class is tested. Testing 5 and 6 adds nothing if
-            both fall in the same class.
+      EQUIVALENCE PARTITIONING
+           Inputs that should behave the same are grouped ; ONE value
+           from each class is tested. Testing 5 and 6 adds nothing if
+           both fall in the same class.
 
-       BOUNDARY VALUE ANALYSIS
-            Most defects live at the EDGES - off-by-one errors, wrong
-            <= versus <. For a valid range 1 to 100, test
-            0 , 1 , 2 , 99 , 100 , 101.
+      BOUNDARY VALUE ANALYSIS
+           Most defects live at the EDGES - off-by-one errors, wrong
+           <= versus <. For a valid range 1 to 100, test
+           0 , 1 , 2 , 99 , 100 , 101.
 
-       RISK-BASED PRIORITY
-            Test the modules that are most COMPLEX, most CHANGED, most
-            USED, or most COSTLY to fail. In a bank, the interest
-            calculation is tested harder than the help screen.
+      RISK-BASED PRIORITY
+           Test the modules that are most COMPLEX, most CHANGED, most
+           USED, or most COSTLY to fail. In a bank, the interest
+           calculation is tested harder than the help screen.
 
-       DEFECT CLUSTERING (the PARETO principle)
-            About 80 per cent of defects are found in about 20 per
-            cent of the modules. Concentrate effort there.
+      DEFECT CLUSTERING (the PARETO principle)
+           About 80 per cent of defects are found in about 20 per
+           cent of the modules. Concentrate effort there.
 
-       CODE COVERAGE as a check
-            Measure statement and branch coverage to find what has NOT
-            been exercised - but note that coverage is a MINIMUM, not
-            a proof of correctness.
+      CODE COVERAGE as a check
+           Measure statement and branch coverage to find what has NOT
+           been exercised - but note that coverage is a MINIMUM, not
+           a proof of correctness.
 
-       REGRESSION AUTOMATION
-            Automate the repeated checks so human effort goes into
-            designing NEW tests rather than re-running old ones.
-    ```
+      REGRESSION AUTOMATION
+           Automate the repeated checks so human effort goes into
+           designing NEW tests rather than re-running old ones.
+   ```
 
-    Comparison
-    ```
-       +---------------+---------------------+---------------------+
-       |               | EXHAUSTIVE          | EFFECTIVE           |
-       +---------------+---------------------+---------------------+
-       | Coverage      | every input, every  | selected classes    |
-       |               | path               | and boundaries      |
-       | Test cases    | astronomically many | manageable          |
-       | Time and cost | infinite            | affordable          |
-       | Feasible ?    | NO                  | YES                 |
-       | Result        | proof of            | high confidence,    |
-       |               | correctness         | not proof           |
-       +---------------+---------------------+---------------------+
-    ```
-    - The conclusion to state: since exhaustive testing is impossible, the aim is never "test everything" but "`test the right things`". `Equivalence partitioning` reduces the number of cases; `boundary value analysis` chooses the ones most likely to fail; and `risk-based prioritisation` decides where to spend the remaining effort.
+   Comparison
+   ```
+      +---------------+---------------------+---------------------+
+      |               | EXHAUSTIVE          | EFFECTIVE           |
+      +---------------+---------------------+---------------------+
+      | Coverage      | every input, every  | selected classes    |
+      |               | path               | and boundaries      |
+      | Test cases    | astronomically many | manageable          |
+      | Time and cost | infinite            | affordable          |
+      | Feasible ?    | NO                  | YES                 |
+      | Result        | proof of            | high confidence,    |
+      |               | correctness         | not proof           |
+      +---------------+---------------------+---------------------+
+   ```
+   - The conclusion to state: since exhaustive testing is impossible, the aim is never "test everything" but "`test the right things`". `Equivalence partitioning` reduces the number of cases; `boundary value analysis` chooses the ones most likely to fail; and `risk-based prioritisation` decides where to spend the remaining effort.
 
    What can and cannot be tested
    ![The categories of software testing, functional and non-functional, and their sub-types](images/testing-types-gfg.webp)
@@ -3639,128 +3639,128 @@ Answer: What software testing is
 Answer: What alpha testing is
     - `Alpha testing` is the first stage of `acceptance testing`. It is carried out at the `developer's own site`, in a controlled environment, by internal staff and sometimes by selected customers, with the developers `present and watching`.
 
-    How it is performed
-    ```
-       1. ENTRY CRITERIA
-            System testing is complete, the build is stable, and the
-            product is FEATURE COMPLETE. A smoke test passes.
+   How it is performed
+   ```
+      1. ENTRY CRITERIA
+           System testing is complete, the build is stable, and the
+           product is FEATURE COMPLETE. A smoke test passes.
 
-       2. PLAN THE ALPHA TEST
-            Decide the scope, the environment, the participants and
-            the exit criteria. Prepare REAL BUSINESS SCENARIOS, not
-            just isolated function checks.
+      2. PLAN THE ALPHA TEST
+           Decide the scope, the environment, the participants and
+           the exit criteria. Prepare REAL BUSINESS SCENARIOS, not
+           just isolated function checks.
 
-       3. SET UP THE ENVIRONMENT
-            Configure a test environment at the developer's site that
-            resembles production - similar hardware, similar data
-            volumes, realistic test data.
+      3. SET UP THE ENVIRONMENT
+           Configure a test environment at the developer's site that
+           resembles production - similar hardware, similar data
+           volumes, realistic test data.
 
-       4. SELECT THE TESTERS
-            The internal QA team, plus people from other departments
-            who did NOT build the product, and sometimes a few
-            friendly customers invited in.
+      4. SELECT THE TESTERS
+           The internal QA team, plus people from other departments
+           who did NOT build the product, and sometimes a few
+           friendly customers invited in.
 
-       5. EXECUTE IN TWO CYCLES - the usual practice
-            CYCLE 1 : the in-house QA team runs the full scenarios,
-                 using BOTH white box and black box techniques,
-                 because the code is available to them.
-            Defects are logged, prioritised and FIXED.
-            CYCLE 2 : after the fixes, the product is tested again,
-                 this time with more emphasis on business users
-                 exercising it as they actually would.
+      5. EXECUTE IN TWO CYCLES - the usual practice
+           CYCLE 1 : the in-house QA team runs the full scenarios,
+                using BOTH white box and black box techniques,
+                because the code is available to them.
+           Defects are logged, prioritised and FIXED.
+           CYCLE 2 : after the fixes, the product is tested again,
+                this time with more emphasis on business users
+                exercising it as they actually would.
 
-       6. LOG AND TRIAGE DEFECTS
-            Every defect is recorded with severity and priority. The
-            DEVELOPERS ARE PRESENT, so many are diagnosed and fixed
-            immediately - this is the main advantage of alpha testing.
+      6. LOG AND TRIAGE DEFECTS
+           Every defect is recorded with severity and priority. The
+           DEVELOPERS ARE PRESENT, so many are diagnosed and fixed
+           immediately - this is the main advantage of alpha testing.
 
-       7. NON-FUNCTIONAL CHECKS
-            Performance, load, security and usability are exercised
-            under production-like conditions.
+      7. NON-FUNCTIONAL CHECKS
+           Performance, load, security and usability are exercised
+           under production-like conditions.
 
-       8. EXIT CRITERIA
-            No open critical or high-severity defects ; all planned
-            scenarios executed ; the product is judged fit to expose
-            to outside users.
+      8. EXIT CRITERIA
+           No open critical or high-severity defects ; all planned
+           scenarios executed ; the product is judged fit to expose
+           to outside users.
 
-       9. SIGN OFF and move to BETA testing.
-    ```
+      9. SIGN OFF and move to BETA testing.
+   ```
 
-    ![The alpha testing process: the build enters alpha after system testing, an internal QA cycle finds and fixes defects, a second cycle is run with business users, and the build exits alpha only when the exit criteria are met](images/alpha-testing-process-gfg.webp)
+   ![The alpha testing process: the build enters alpha after system testing, an internal QA cycle finds and fixes defects, a second cycle is run with business users, and the build exits alpha only when the exit criteria are met](images/alpha-testing-process-gfg.webp)
 
-    *Alpha testing normally runs in two cycles — first the QA team, then internal business users — and the product moves to beta only after the alpha exit criteria are met. (Diagram: GeeksforGeeks, "Alpha Testing — Software Testing".)*
+   *Alpha testing normally runs in two cycles — first the QA team, then internal business users — and the product moves to beta only after the alpha exit criteria are met. (Diagram: GeeksforGeeks, "Alpha Testing — Software Testing".)*
 
-    Alpha against beta
-    ```
-       ALPHA                          BETA
-       -----------------------        -----------------------
-       at the DEVELOPER'S site        at the USER'S site
-       internal staff and invited     REAL external users
-            customers
-       CONTROLLED environment         REAL, uncontrolled
-       developers PRESENT             developers ABSENT
-       white box + black box          black box only
-       many defects fixed on the      feedback collected and fixed
-            spot                           in a later release
-    ```
-    - What alpha testing is `for`: to catch the defects that would embarrass the organisation if an outsider found them, while fixing is still cheap and the developers are on hand. What it `cannot` do is reproduce the conditions of real use — slow networks, unusual data, users behaving unexpectedly. That is exactly why `beta testing` follows it.
+   Alpha against beta
+   ```
+      ALPHA                          BETA
+      -----------------------        -----------------------
+      at the DEVELOPER'S site        at the USER'S site
+      internal staff and invited     REAL external users
+           customers
+      CONTROLLED environment         REAL, uncontrolled
+      developers PRESENT             developers ABSENT
+      white box + black box          black box only
+      many defects fixed on the      feedback collected and fixed
+           spot                           in a later release
+   ```
+   - What alpha testing is `for`: to catch the defects that would embarrass the organisation if an outsider found them, while fixing is still cheap and the developers are on hand. What it `cannot` do is reproduce the conditions of real use — slow networks, unusual data, users behaving unexpectedly. That is exactly why `beta testing` follows it.
 
 27. **Definition of Gray-box testing and Unit testing.** *[EGCB Assistant Engineer (CSE) 2022 compact it 715 (ET: BUET)]*
 
 Answer: Grey-box testing
-    - `Grey-box testing` is testing with `partial knowledge` of the internal structure. The tester knows the architecture, the database schema and the interfaces, but not the full source code. It sits between black box and white box.
-    ```
-       BLACK BOX : sees NOTHING inside      - tests from the SRS
-       GREY BOX  : sees SOME of the inside  - architecture, database
-                   schema, API contracts
-       WHITE BOX : sees EVERYTHING          - tests from the code
-    ```
-    ```
-       Example : testing a web login.
+  - `Grey-box testing` is testing with `partial knowledge` of the internal structure. The tester knows the architecture, the database schema and the interfaces, but not the full source code. It sits between black box and white box.
+  ```
+     BLACK BOX : sees NOTHING inside      - tests from the SRS
+     GREY BOX  : sees SOME of the inside  - architecture, database
+                 schema, API contracts
+     WHITE BOX : sees EVERYTHING          - tests from the code
+  ```
+  ```
+     Example : testing a web login.
 
-         BLACK BOX - type a wrong password , check the error message.
-         GREY BOX  - knowing the users table has a "failed_attempts"
-                     column, type a wrong password THREE times, then
-                     CHECK THE DATABASE that the counter incremented
-                     and the account locked.
-         WHITE BOX - read the authentication function and design cases
-                     to cover every branch in it.
-    ```
-    - Where it is used: `integration testing`, `API testing`, `database testing`, `web application testing` and above all `security testing` — a penetration tester who has been given the architecture but not the source is doing grey-box work.
-    - Advantages: it combines the user's viewpoint with enough inside knowledge to design far sharper cases, and it verifies effects the user cannot see, such as database state. Disadvantage: with only partial visibility, full path coverage is impossible, so some internal paths still go untested.
+        BLACK BOX - type a wrong password , check the error message.
+        GREY BOX  - knowing the users table has a "failed_attempts"
+                    column, type a wrong password THREE times, then
+                    CHECK THE DATABASE that the counter incremented
+                    and the account locked.
+        WHITE BOX - read the authentication function and design cases
+                    to cover every branch in it.
+  ```
+   - Where it is used: `integration testing`, `API testing`, `database testing`, `web application testing` and above all `security testing` — a penetration tester who has been given the architecture but not the source is doing grey-box work.
+   - Advantages: it combines the user's viewpoint with enough inside knowledge to design far sharper cases, and it verifies effects the user cannot see, such as database state. Disadvantage: with only partial visibility, full path coverage is impossible, so some internal paths still go untested.
 
-    Unit testing
-    - `Unit testing` tests the `smallest testable piece` of software — one function, method or class — `in isolation`, to prove it works by itself.
-    ```
-       Who   : the DEVELOPER who wrote it
-       When  : as soon as the unit is coded, BEFORE integration
-       Type  : WHITE BOX - the code is visible
-       Aim   : find logic errors, wrong calculations and bad boundary
-               handling at the cheapest possible point
-    ```
-    ```
-       A unit rarely stands alone, so its neighbours are FAKED :
+   Unit testing
+   - `Unit testing` tests the `smallest testable piece` of software — one function, method or class — `in isolation`, to prove it works by itself.
+   ```
+      Who   : the DEVELOPER who wrote it
+      When  : as soon as the unit is coded, BEFORE integration
+      Type  : WHITE BOX - the code is visible
+      Aim   : find logic errors, wrong calculations and bad boundary
+              handling at the cheapest possible point
+   ```
+   ```
+      A unit rarely stands alone, so its neighbours are FAKED :
 
-            DRIVER - a dummy CALLER that invokes the unit with test
-                     data. Needed to test a LOWER-level unit.
-            STUB   - a dummy CALLEE returning a fixed value. Needed to
-                     test an UPPER-level unit.
+           DRIVER - a dummy CALLER that invokes the unit with test
+                    data. Needed to test a LOWER-level unit.
+           STUB   - a dummy CALLEE returning a fixed value. Needed to
+                    test an UPPER-level unit.
 
-            +--------+        +----------+        +--------+
-            | DRIVER | -----> |   UNIT   | -----> |  STUB  |
-            +--------+        |UNDER TEST|        +--------+
-                              +----------+
-    ```
-    ```
-       Example : calculateInterest(principal, rate, time)
+           +--------+        +----------+        +--------+
+           | DRIVER | -----> |   UNIT   | -----> |  STUB  |
+           +--------+        |UNDER TEST|        +--------+
+                             +----------+
+   ```
+   ```
+      Example : calculateInterest(principal, rate, time)
 
-            (1000 , 5 , 1)  -> expect 50
-            (1000 , 0 , 1)  -> expect 0          zero rate
-            (0 , 5 , 1)     -> expect 0          zero principal
-            (-1000 , 5 , 1) -> expect an error   negative principal
-    ```
-    - Frameworks: `JUnit` for Java, `NUnit` for .NET, `pytest` for Python, `Google Test` for C++. These make the tests automatic, so the whole suite is re-run on every build as a `regression` check.
-    - Why it matters most: a defect found in unit testing costs about a tenth of what the same defect costs in system testing, and a hundredth of what it costs after release. A maintained unit-test suite is also what makes `refactoring` safe — without it, developers stop improving the code and the system ossifies.
+           (1000 , 5 , 1)  -> expect 50
+           (1000 , 0 , 1)  -> expect 0          zero rate
+           (0 , 5 , 1)     -> expect 0          zero principal
+           (-1000 , 5 , 1) -> expect an error   negative principal
+   ```
+   - Frameworks: `JUnit` for Java, `NUnit` for .NET, `pytest` for Python, `Google Test` for C++. These make the tests automatic, so the whole suite is re-run on every build as a `regression` check.
+   - Why it matters most: a defect found in unit testing costs about a tenth of what the same defect costs in system testing, and a hundredth of what it costs after release. A maintained unit-test suite is also what makes `refactoring` safe — without it, developers stop improving the code and the system ossifies.
 
    The level this belongs to
    ![The four levels of software testing from unit through integration and system to acceptance](images/testing-levels.webp)
@@ -3770,66 +3770,66 @@ Answer: Grey-box testing
 28. **Software development এ Black Box Testing বলতে কি বুঝায়?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 compact it 866 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) What black box testing is
-    - `Black box testing` examines the software `only through its inputs and outputs`, with no knowledge of the internal code. The tester works from the `SRS` and asks one question: does the system do the `right thing`?
-    ```
-            input ---->  [ ??? ]  ----> output
-                       the box is CLOSED
+  - `Black box testing` examines the software `only through its inputs and outputs`, with no knowledge of the internal code. The tester works from the `SRS` and asks one question: does the system do the `right thing`?
+  ```
+          input ---->  [ ??? ]  ----> output
+                     the box is CLOSED
 
-       Also called FUNCTIONAL , BEHAVIOURAL or CLOSED BOX testing.
-       Done by TESTERS , at SYSTEM and ACCEPTANCE level.
-       No programming knowledge is needed.
-    ```
+      Also called FUNCTIONAL , BEHAVIOURAL or CLOSED BOX testing.
+      Done by TESTERS , at SYSTEM and ACCEPTANCE level.
+      No programming knowledge is needed.
+  ```
 
-    Techniques
-    ```
-       EQUIVALENCE PARTITIONING
-            Divide the input into classes that should behave alike ;
-            test ONE value from each. Testing 5 and 6 adds nothing if
-            both fall in the same class.
+   Techniques
+   ```
+      EQUIVALENCE PARTITIONING
+           Divide the input into classes that should behave alike ;
+           test ONE value from each. Testing 5 and 6 adds nothing if
+           both fall in the same class.
 
-       BOUNDARY VALUE ANALYSIS
-            Test at and around the edges, where off-by-one errors and
-            wrong < versus <= live.
+      BOUNDARY VALUE ANALYSIS
+           Test at and around the edges, where off-by-one errors and
+           wrong < versus <= live.
 
-       DECISION TABLE      all combinations of business rules
-       STATE TRANSITION    legal and illegal state changes
-       ERROR GUESSING      experience-based : empty input, zero, a
-                           very long string, special characters
-       USE CASE TESTING    end-to-end business scenarios
-    ```
+      DECISION TABLE      all combinations of business rules
+      STATE TRANSITION    legal and illegal state changes
+      ERROR GUESSING      experience-based : empty input, zero, a
+                          very long string, special characters
+      USE CASE TESTING    end-to-end business scenarios
+   ```
 
-    Example
-    ```
-       A field accepting an age between 18 and 60.
+   Example
+   ```
+      A field accepting an age between 18 and 60.
 
-       EQUIVALENCE CLASSES
-            < 18        invalid  -> test 10
-            18 to 60    valid    -> test 35
-            > 60        invalid  -> test 75
-            non-numeric invalid  -> test "abc"
-            empty       invalid  -> test ""
+      EQUIVALENCE CLASSES
+           < 18        invalid  -> test 10
+           18 to 60    valid    -> test 35
+           > 60        invalid  -> test 75
+           non-numeric invalid  -> test "abc"
+           empty       invalid  -> test ""
 
-       BOUNDARY VALUES
-            17 , 18 , 19 , 59 , 60 , 61
+      BOUNDARY VALUES
+           17 , 18 , 19 , 59 , 60 , 61
 
-       The value 18 is what exposes  if (age > 18)  written where
-       if (age >= 18)  was intended.
-    ```
+      The value 18 is what exposes  if (age > 18)  written where
+      if (age >= 18)  was intended.
+   ```
 
-    Advantages
-    - The tester needs `no programming knowledge`, so business users can take part.
-    - It tests the product `as the user experiences it`.
-    - It is independent of the implementation, so tests survive a rewrite of the code.
-    - It can be designed as soon as the `SRS` exists, in parallel with coding.
-    - It finds `wrong or missing functionality` — which white box testing cannot.
+   Advantages
+   - The tester needs `no programming knowledge`, so business users can take part.
+   - It tests the product `as the user experiences it`.
+   - It is independent of the implementation, so tests survive a rewrite of the code.
+   - It can be designed as soon as the `SRS` exists, in parallel with coding.
+   - It finds `wrong or missing functionality` — which white box testing cannot.
 
-    Disadvantages
-    - It cannot tell which parts of the code were `never exercised`, so dead code and untested branches go unnoticed.
-    - Without visibility, some cases are `redundant` while others are missed.
-    - `Exhaustive` input testing is impossible, so the choice of cases decides how effective it is.
-    - It cannot locate the cause of a failure, only its symptom.
+   Disadvantages
+   - It cannot tell which parts of the code were `never exercised`, so dead code and untested branches go unnoticed.
+   - Without visibility, some cases are `redundant` while others are missed.
+   - `Exhaustive` input testing is impossible, so the choice of cases decides how effective it is.
+   - It cannot locate the cause of a failure, only its symptom.
 
-    - The contrast to state: `white box` testing works from the code and measures `coverage`, finding logic errors and dead code but never a missing requirement. `Grey box` testing sits between the two, with partial knowledge of the architecture and database, and is used heavily in security and API testing. Black box and white box are complements, not alternatives.
+   - The contrast to state: `white box` testing works from the code and measures `coverage`, finding logic errors and dead code but never a missing requirement. `Grey box` testing sits between the two, with partial knowledge of the architecture and database, and is used heavily in security and API testing. Black box and white box are complements, not alternatives.
 
    ব্ল্যাক বক্স টেস্টিং
    ![Black-box testing: the tester supplies input and checks output without seeing the code](images/black-box-testing-gfg.webp)
@@ -3839,61 +3839,61 @@ Answer: (Answered in English, as required for IT topics.) What black box testing
 29. **(ক) Software এর \alpha-version ও \beta-version কি?** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 767 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Alpha version
-    - The `alpha version` is the first reasonably complete build of the software, tested `inside the developer's own organisation`. It is feature-complete but still contains many known defects.
-    ```
-       Where    : at the DEVELOPER'S site , controlled environment
-       Who      : internal QA staff, other departments, sometimes a
-                  few invited customers
-       Present  : the DEVELOPERS watch and fix defects on the spot
-       Testing  : BOTH white box and black box, since the code is
-                  available
-       State    : unstable ; crashes and missing pieces are expected
-       Purpose  : catch the defects that would embarrass the company
-                  if an outsider found them
-    ```
+  - The `alpha version` is the first reasonably complete build of the software, tested `inside the developer's own organisation`. It is feature-complete but still contains many known defects.
+  ```
+     Where    : at the DEVELOPER'S site , controlled environment
+     Who      : internal QA staff, other departments, sometimes a
+                few invited customers
+     Present  : the DEVELOPERS watch and fix defects on the spot
+     Testing  : BOTH white box and black box, since the code is
+                available
+     State    : unstable ; crashes and missing pieces are expected
+     Purpose  : catch the defects that would embarrass the company
+                if an outsider found them
+  ```
 
-    Beta version
-    - The `beta version` is the near-final build released to a limited number of `real users outside the organisation`, who use it in their own environment and report problems back.
-    ```
-       Where    : at the USER'S site , the REAL environment
-       Who      : REAL external users - a public or closed beta
-       Present  : NO developer is present
-       Testing  : BLACK BOX only - users cannot see the code
-       State    : fairly stable ; most major defects already fixed
-       Purpose  : find the defects that only real conditions produce,
-                  and gather feedback before general release
-    ```
+   Beta version
+   - The `beta version` is the near-final build released to a limited number of `real users outside the organisation`, who use it in their own environment and report problems back.
+   ```
+      Where    : at the USER'S site , the REAL environment
+      Who      : REAL external users - a public or closed beta
+      Present  : NO developer is present
+      Testing  : BLACK BOX only - users cannot see the code
+      State    : fairly stable ; most major defects already fixed
+      Purpose  : find the defects that only real conditions produce,
+                 and gather feedback before general release
+   ```
 
-    Comparison
+   Comparison
 
-    | Point | Alpha version | Beta version |
-    |---|---|---|
-    | Where tested | `Developer's` site | `User's` own site |
-    | Who tests | Internal staff, invited customers | `Real external users` |
-    | Environment | Controlled, lab-like | `Real`, uncontrolled |
-    | Developer present | `Yes` | `No` |
-    | Stability | Unstable, many defects | Fairly stable |
-    | Testing type | White box + black box | `Black box` only |
-    | Order | `First` | After alpha |
-    | Defect fixing | Immediate, on the spot | Collected, fixed in a later build |
-    | Also called | In-house acceptance testing | Field testing, pre-release |
+   | Point | Alpha version | Beta version |
+   |---|---|---|
+   | Where tested | `Developer's` site | `User's` own site |
+   | Who tests | Internal staff, invited customers | `Real external users` |
+   | Environment | Controlled, lab-like | `Real`, uncontrolled |
+   | Developer present | `Yes` | `No` |
+   | Stability | Unstable, many defects | Fairly stable |
+   | Testing type | White box + black box | `Black box` only |
+   | Order | `First` | After alpha |
+   | Defect fixing | Immediate, on the spot | Collected, fixed in a later build |
+   | Also called | In-house acceptance testing | Field testing, pre-release |
 
-    The sequence
-    ```
-    System testing finished
-            |
-    ALPHA version  - internal: developers, QA and in-house staff
-            |        at the developer's site, controlled environment
-      fix the defects found
-            |
-    BETA version   - external: a selected group of real users
-            |        at their own sites, real data and real conditions
-      fix and finalise
-            |
-    FINAL RELEASE
-    ```
-    - The essential contrast: `alpha testing is controlled and observed; beta testing is uncontrolled and unobserved`. That is exactly why both are needed. Alpha finds what careful testing reveals; beta finds what only real users on real networks with real data can produce — slow connections, old browsers, unexpected input, and people using the product in ways nobody anticipated.
-    - Some organisations add a `gamma version` — a final release-candidate check in which no new features are added and only critical defects are fixed.
+   The sequence
+   ```
+   System testing finished
+           |
+   ALPHA version  - internal: developers, QA and in-house staff
+           |        at the developer's site, controlled environment
+     fix the defects found
+           |
+   BETA version   - external: a selected group of real users
+           |        at their own sites, real data and real conditions
+     fix and finalise
+           |
+   FINAL RELEASE
+   ```
+   - The essential contrast: `alpha testing is controlled and observed; beta testing is uncontrolled and unobserved`. That is exactly why both are needed. Alpha finds what careful testing reveals; beta finds what only real users on real networks with real data can produce — slow connections, old browsers, unexpected input, and people using the product in ways nobody anticipated.
+   - Some organisations add a `gamma version` — a final release-candidate check in which no new features are added and only critical defects are fixed.
 
    দুই সংস্করণের অর্থ
    ![In-house alpha testing performed before the software goes out for beta testing](images/alpha-testing-process-gfg.webp)
@@ -3903,120 +3903,120 @@ Answer: (Answered in English, as required for IT topics.) Alpha version
 30. **(গ) Unit testing, Integration testing এবং Beta testing বলতে কি বুঝায়?** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 768 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Unit testing
-    - `Unit testing` tests the `smallest testable piece` of software — one function, method or class — `in isolation`, to prove it works on its own.
-    ```
-       Who   : the DEVELOPER who wrote it
-       When  : as soon as the unit is coded, BEFORE integration
-       Type  : WHITE BOX - the code is visible
-       Aim   : find logic errors, wrong calculations and bad boundary
-               handling at the cheapest possible point
-    ```
-    ```
-       Neighbours are FAKED so the unit stands alone :
-            DRIVER - a dummy CALLER that invokes the unit
-            STUB   - a dummy CALLEE returning a fixed value
+  - `Unit testing` tests the `smallest testable piece` of software — one function, method or class — `in isolation`, to prove it works on its own.
+  ```
+     Who   : the DEVELOPER who wrote it
+     When  : as soon as the unit is coded, BEFORE integration
+     Type  : WHITE BOX - the code is visible
+     Aim   : find logic errors, wrong calculations and bad boundary
+             handling at the cheapest possible point
+  ```
+  ```
+     Neighbours are FAKED so the unit stands alone :
+          DRIVER - a dummy CALLER that invokes the unit
+          STUB   - a dummy CALLEE returning a fixed value
 
-       Example : calculateInterest(principal, rate, time)
-            (1000 , 5 , 1)  -> expect 50
-            (1000 , 0 , 1)  -> expect 0
-            (-1000 , 5 , 1) -> expect an error
-    ```
-    - Frameworks: `JUnit`, `NUnit`, `pytest`, `Google Test`. Automated unit tests become the `regression suite` re-run on every build.
+      Example : calculateInterest(principal, rate, time)
+           (1000 , 5 , 1)  -> expect 50
+           (1000 , 0 , 1)  -> expect 0
+           (-1000 , 5 , 1) -> expect an error
+  ```
+   - Frameworks: `JUnit`, `NUnit`, `pytest`, `Google Test`. Automated unit tests become the `regression suite` re-run on every build.
 
-    Integration testing
-    - `Integration testing` checks that two or more modules `work together correctly` after each has passed its own unit tests. It finds `interface` defects — wrong data format, mismatched parameters, wrong units — which unit testing cannot detect by definition.
-    ```
-       APPROACHES
-         BIG BANG   everything at once. Simple, but a failure gives no
-              clue which interface caused it.
-         TOP-DOWN   start at the top module, add lower ones ; needs
-              STUBS. Control-flow flaws found early.
-         BOTTOM-UP  start at the lowest modules ; needs DRIVERS.
-              Utilities proved first.
-         SANDWICH   both directions at once, meeting in the middle.
-    ```
-    ```
-       Example : calculateInterest() is called by AccountModule, which
-       writes to DatabaseModule. Does the amount arrive with the right
-       number of DECIMAL PLACES, in the right CURRENCY field, in the
-       right FORMAT ?
-    ```
+   Integration testing
+   - `Integration testing` checks that two or more modules `work together correctly` after each has passed its own unit tests. It finds `interface` defects — wrong data format, mismatched parameters, wrong units — which unit testing cannot detect by definition.
+   ```
+      APPROACHES
+        BIG BANG   everything at once. Simple, but a failure gives no
+             clue which interface caused it.
+        TOP-DOWN   start at the top module, add lower ones ; needs
+             STUBS. Control-flow flaws found early.
+        BOTTOM-UP  start at the lowest modules ; needs DRIVERS.
+             Utilities proved first.
+        SANDWICH   both directions at once, meeting in the middle.
+   ```
+   ```
+      Example : calculateInterest() is called by AccountModule, which
+      writes to DatabaseModule. Does the amount arrive with the right
+      number of DECIMAL PLACES, in the right CURRENCY field, in the
+      right FORMAT ?
+   ```
 
-    Beta testing
-    - `Beta testing` is the second stage of acceptance testing. A near-final build is given to a limited number of `real users outside the organisation`, who use it in their `own environment` with `no developer present` and report problems back.
-    ```
-       Where   : at the USER'S site , the REAL environment
-       Who     : REAL external users - a public or closed beta
-       Type    : BLACK BOX only - users cannot see the code
-       Purpose : find the defects that only real conditions produce -
-                 slow networks, old browsers, unusual data, and users
-                 behaving in ways nobody anticipated
-       Follows : ALPHA testing, which is done at the developer's site
-                 with the developers watching
-    ```
+   Beta testing
+   - `Beta testing` is the second stage of acceptance testing. A near-final build is given to a limited number of `real users outside the organisation`, who use it in their `own environment` with `no developer present` and report problems back.
+   ```
+      Where   : at the USER'S site , the REAL environment
+      Who     : REAL external users - a public or closed beta
+      Type    : BLACK BOX only - users cannot see the code
+      Purpose : find the defects that only real conditions produce -
+                slow networks, old browsers, unusual data, and users
+                behaving in ways nobody anticipated
+      Follows : ALPHA testing, which is done at the developer's site
+                with the developers watching
+   ```
 
-    Where they sit in the sequence
-    ![The four levels of software testing shown as a stack: unit testing of one module, integration testing of modules together, system testing of the whole product against the SRS, and acceptance testing by the customer](images/testing-levels.webp)
+   Where they sit in the sequence
+   ![The four levels of software testing shown as a stack: unit testing of one module, integration testing of modules together, system testing of the whole product against the SRS, and acceptance testing by the customer](images/testing-levels.webp)
 
-    *Testing moves from the smallest piece to the whole product and finally to the customer's own judgement. A defect is cheapest to fix at the level where it is introduced. (Diagram: GeeksforGeeks, "Levels of Software Testing".)*
-    - The reason all three are needed: unit testing proves each module is right `alone`; integration testing proves the assumptions modules make about `each other` are right; and beta testing proves the finished product survives `the real world`, which no controlled test environment can reproduce.
+   *Testing moves from the smallest piece to the whole product and finally to the customer's own judgement. A defect is cheapest to fix at the level where it is introduced. (Diagram: GeeksforGeeks, "Levels of Software Testing".)*
+   - The reason all three are needed: unit testing proves each module is right `alone`; integration testing proves the assumptions modules make about `each other` are right; and beta testing proves the finished product survives `the real world`, which no controlled test environment can reproduce.
 
 31. **(i) Black Box testing and White Box testing এর মধ্যে পার্থক্য লিখুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 784 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Difference between Black Box testing and White Box testing
 
-    | Point | Black box testing | White box testing |
-    |---|---|---|
-    | Knowledge of code | `None` — the box is closed | `Full` — the source is read |
-    | Based on | The `SRS` / requirements | The `code` structure |
-    | Also called | Functional, behavioural, closed box | `Structural`, glass box, clear box |
-    | Who does it | `Testers` | `Developers` |
-    | Applied at | System, acceptance testing | `Unit`, integration testing |
-    | Programming skill | Not needed | `Required` |
-    | Finds | Wrong or missing functionality | Logic errors, dead code, untested branches |
-    | Cannot find | Untested internal paths, dead code | `Missing requirements` |
-    | Test design | Equivalence partitioning, boundary values | Statement, branch, path coverage |
-    | Design effort | Lower | Higher — the code must be studied |
-    | "Done" measured by | All requirements exercised | A `coverage` percentage |
+   | Point | Black box testing | White box testing |
+   |---|---|---|
+   | Knowledge of code | `None` — the box is closed | `Full` — the source is read |
+   | Based on | The `SRS` / requirements | The `code` structure |
+   | Also called | Functional, behavioural, closed box | `Structural`, glass box, clear box |
+   | Who does it | `Testers` | `Developers` |
+   | Applied at | System, acceptance testing | `Unit`, integration testing |
+   | Programming skill | Not needed | `Required` |
+   | Finds | Wrong or missing functionality | Logic errors, dead code, untested branches |
+   | Cannot find | Untested internal paths, dead code | `Missing requirements` |
+   | Test design | Equivalence partitioning, boundary values | Statement, branch, path coverage |
+   | Design effort | Lower | Higher — the code must be studied |
+   | "Done" measured by | All requirements exercised | A `coverage` percentage |
 
-    Black box
-    ```
-            input ---->  [ ??? ]  ----> output
-                       the box is CLOSED
+   Black box
+   ```
+           input ---->  [ ??? ]  ----> output
+                      the box is CLOSED
 
-       TECHNIQUES
-         EQUIVALENCE PARTITIONING - group inputs that behave alike ;
-              test ONE value from each class
-         BOUNDARY VALUE ANALYSIS  - test at and around the edges
-         DECISION TABLE   - all combinations of business rules
-         STATE TRANSITION - legal and illegal state changes
-         ERROR GUESSING   - experience-based cases
+      TECHNIQUES
+        EQUIVALENCE PARTITIONING - group inputs that behave alike ;
+             test ONE value from each class
+        BOUNDARY VALUE ANALYSIS  - test at and around the edges
+        DECISION TABLE   - all combinations of business rules
+        STATE TRANSITION - legal and illegal state changes
+        ERROR GUESSING   - experience-based cases
 
-       Example : a field accepting an age of 18 to 60
-            CLASSES  : < 18 invalid , 18-60 valid , > 60 invalid
-            BOUNDARY : 17 , 18 , 19 , 59 , 60 , 61
-    ```
+      Example : a field accepting an age of 18 to 60
+           CLASSES  : < 18 invalid , 18-60 valid , > 60 invalid
+           BOUNDARY : 17 , 18 , 19 , 59 , 60 , 61
+   ```
 
-    White box
-    ```
-       The tester READS the code :
+   White box
+   ```
+      The tester READS the code :
 
-            if (a > 0 && b > 0)  x = 1;
-            else                 x = 2;
+           if (a > 0 && b > 0)  x = 1;
+           else                 x = 2;
 
-       STATEMENT coverage : 1 test  (a=1 , b=1)
-       BRANCH    coverage : 2 tests (1,1) and (1,-1)
-       CONDITION coverage : cases making a>0 both T and F, and
-                            b>0 both T and F
+      STATEMENT coverage : 1 test  (a=1 , b=1)
+      BRANCH    coverage : 2 tests (1,1) and (1,-1)
+      CONDITION coverage : cases making a>0 both T and F, and
+                           b>0 both T and F
 
-       COVERAGE CRITERIA
-         STATEMENT  every line executed once
-         BRANCH     every if takes both paths
-         PATH       every route through the code
-         LOOP       0 iterations , 1 , and many
-    ```
+      COVERAGE CRITERIA
+        STATEMENT  every line executed once
+        BRANCH     every if takes both paths
+        PATH       every route through the code
+        LOOP       0 iterations , 1 , and many
+   ```
 
-    - The decisive point: `white box testing cannot detect a missing requirement` — a feature never coded has no code to cover, so even 100 per cent coverage says nothing about it. `Black box testing cannot detect dead code` or an unexercised branch. They are complements; `grey box` testing, with partial knowledge of the internals, sits between them and is used heavily in security testing.
+   - The decisive point: `white box testing cannot detect a missing requirement` — a feature never coded has no code to cover, so even 100 per cent coverage says nothing about it. `Black box testing cannot detect dead code` or an unexercised branch. They are complements; `grey box` testing, with partial knowledge of the internals, sits between them and is used heavily in security testing.
 
    পার্থক্যটি এক নজরে
    ![Black-box testing, where the program's internals are hidden and only input and output matter](images/black-box-testing-gfg.webp)
@@ -4027,85 +4027,85 @@ Answer: (Answered in English, as required for IT topics.) Difference between Bla
 
 Answer: Distinction between black box and white box testing
 
-    | Point | Black box testing | White box testing |
-    |---|---|---|
-    | Knowledge of code | `None` | `Full` |
-    | Based on | The `SRS` / requirements | The `source code` |
-    | Also called | Functional, behavioural, closed box | `Structural`, glass box, clear box |
-    | Who does it | `Testers` | `Developers` |
-    | Applied at | System, acceptance | `Unit`, integration |
-    | Programming skill | Not needed | `Required` |
-    | Finds | Wrong or missing functionality | Logic errors, dead code, untested branches |
-    | Cannot find | Untested paths, dead code | `Missing requirements` |
-    | Basis of "done" | All requirements exercised | A `coverage` percentage |
+   | Point | Black box testing | White box testing |
+   |---|---|---|
+   | Knowledge of code | `None` | `Full` |
+   | Based on | The `SRS` / requirements | The `source code` |
+   | Also called | Functional, behavioural, closed box | `Structural`, glass box, clear box |
+   | Who does it | `Testers` | `Developers` |
+   | Applied at | System, acceptance | `Unit`, integration |
+   | Programming skill | Not needed | `Required` |
+   | Finds | Wrong or missing functionality | Logic errors, dead code, untested branches |
+   | Cannot find | Untested paths, dead code | `Missing requirements` |
+   | Basis of "done" | All requirements exercised | A `coverage` percentage |
 
-    Examples of black box testing
-    ```
-       1. LOGIN FORM
-            Enter a valid username and password  -> expect the home
-                 page.
-            Enter a valid username and a wrong password -> expect
-                 "Invalid credentials".
-            Leave both blank -> expect "Field required".
-            The tester never looks at the authentication code.
+   Examples of black box testing
+   ```
+      1. LOGIN FORM
+           Enter a valid username and password  -> expect the home
+                page.
+           Enter a valid username and a wrong password -> expect
+                "Invalid credentials".
+           Leave both blank -> expect "Field required".
+           The tester never looks at the authentication code.
 
-       2. AGE FIELD accepting 18 to 60 - EQUIVALENCE PARTITIONING
-            CLASS 1 : age < 18        invalid  -> test 10
-            CLASS 2 : 18 to 60        valid    -> test 35
-            CLASS 3 : age > 60        invalid  -> test 75
-            CLASS 4 : non-numeric     invalid  -> test "abc"
+      2. AGE FIELD accepting 18 to 60 - EQUIVALENCE PARTITIONING
+           CLASS 1 : age < 18        invalid  -> test 10
+           CLASS 2 : 18 to 60        valid    -> test 35
+           CLASS 3 : age > 60        invalid  -> test 75
+           CLASS 4 : non-numeric     invalid  -> test "abc"
 
-       3. THE SAME FIELD - BOUNDARY VALUE ANALYSIS
-            17 , 18 , 19 , 59 , 60 , 61
-            The value 18 exposes  if (age > 18)  written where
-            if (age >= 18)  was meant.
+      3. THE SAME FIELD - BOUNDARY VALUE ANALYSIS
+           17 , 18 , 19 , 59 , 60 , 61
+           The value 18 exposes  if (age > 18)  written where
+           if (age >= 18)  was meant.
 
-       4. ATM WITHDRAWAL
-            Withdraw 500 from a balance of 1000 -> expect success,
-                 balance 500.
-            Withdraw 2000 from 1000 -> expect "Insufficient balance".
-            Withdraw 0 , withdraw a negative amount , withdraw an
-                 amount that is not a multiple of 500.
-    ```
+      4. ATM WITHDRAWAL
+           Withdraw 500 from a balance of 1000 -> expect success,
+                balance 500.
+           Withdraw 2000 from 1000 -> expect "Insufficient balance".
+           Withdraw 0 , withdraw a negative amount , withdraw an
+                amount that is not a multiple of 500.
+   ```
 
-    Examples of white box testing
-    ```
-       1. STATEMENT AND BRANCH COVERAGE
+   Examples of white box testing
+   ```
+      1. STATEMENT AND BRANCH COVERAGE
 
-            int grade(int m) {
-                if (m >= 80)      return 1;   // A
-                else if (m >= 60) return 2;   // B
-                else              return 3;   // C
-            }
+           int grade(int m) {
+               if (m >= 80)      return 1;   // A
+               else if (m >= 60) return 2;   // B
+               else              return 3;   // C
+           }
 
-            STATEMENT coverage needs 3 tests : m = 90 , 70 , 40
-            BRANCH    coverage needs the same 3 - every if takes both
-                 its true and false path across those cases.
+           STATEMENT coverage needs 3 tests : m = 90 , 70 , 40
+           BRANCH    coverage needs the same 3 - every if takes both
+                its true and false path across those cases.
 
-       2. CONDITION COVERAGE
+      2. CONDITION COVERAGE
 
-            if (a > 0 && b > 0)  x = 1;  else  x = 2;
+           if (a > 0 && b > 0)  x = 1;  else  x = 2;
 
-            Cases must make  a > 0  both TRUE and FALSE, and
-                             b > 0  both TRUE and FALSE :
-                 (1 , 1)   (1 , -1)   (-1 , 1)
+           Cases must make  a > 0  both TRUE and FALSE, and
+                            b > 0  both TRUE and FALSE :
+                (1 , 1)   (1 , -1)   (-1 , 1)
 
-       3. LOOP COVERAGE
+      3. LOOP COVERAGE
 
-            for (i = 0; i < n; i++)  sum += a[i];
+           for (i = 0; i < n; i++)  sum += a[i];
 
-            Test n = 0 (loop never runs) , n = 1 (runs once) ,
-                 n = 100 (runs many times).
-            n = 0 is the case that exposes an uninitialised sum.
+           Test n = 0 (loop never runs) , n = 1 (runs once) ,
+                n = 100 (runs many times).
+           n = 0 is the case that exposes an uninitialised sum.
 
-       4. DEAD CODE DETECTION
-            A coverage tool reports that the else branch of a
-            particular if was NEVER executed by any test - either the
-            test suite is incomplete, or that branch is unreachable
-            and should be deleted.
-    ```
+      4. DEAD CODE DETECTION
+           A coverage tool reports that the else branch of a
+           particular if was NEVER executed by any test - either the
+           test suite is incomplete, or that branch is unreachable
+           and should be deleted.
+   ```
 
-    - Why both are required: white box testing `cannot find a missing requirement`, because a feature that was never coded has no code to cover. Black box testing `cannot find dead code` or an untested branch. `Grey box` testing sits between them — partial knowledge of the architecture and database, used heavily in security and API testing.
+   - Why both are required: white box testing `cannot find a missing requirement`, because a feature that was never coded has no code to cover. Black box testing `cannot find dead code` or an untested branch. `Grey box` testing sits between them — partial knowledge of the architecture and database, used heavily in security and API testing.
 
    The distinction, with examples
    ![The black-box view of a program: inputs in, outputs checked, internals invisible](images/black-box-testing-gfg.webp)
@@ -4115,81 +4115,81 @@ Answer: Distinction between black box and white box testing
 33. **Briefly describe Unit testing, Smoke testing and Stress testing in software engineering.** *[BPSC Assistant Programmer (Ministry of Health) 2021 compact it 914 (ET: N/A)]*
 
 Answer: Unit testing
-    - `Unit testing` tests the `smallest testable piece` of software — one function, method or class — `in isolation`.
-    ```
-       Who   : the DEVELOPER who wrote it
-       When  : as soon as the unit is coded, BEFORE integration
-       Type  : WHITE BOX - the code is visible
-       Aim   : find logic errors, wrong calculations and bad boundary
-               handling at the cheapest possible point
-    ```
-    ```
-       Neighbours are FAKED so the unit stands alone :
-            DRIVER - a dummy CALLER that invokes the unit
-            STUB   - a dummy CALLEE returning a fixed value
+  - `Unit testing` tests the `smallest testable piece` of software — one function, method or class — `in isolation`.
+  ```
+     Who   : the DEVELOPER who wrote it
+     When  : as soon as the unit is coded, BEFORE integration
+     Type  : WHITE BOX - the code is visible
+     Aim   : find logic errors, wrong calculations and bad boundary
+             handling at the cheapest possible point
+  ```
+  ```
+     Neighbours are FAKED so the unit stands alone :
+          DRIVER - a dummy CALLER that invokes the unit
+          STUB   - a dummy CALLEE returning a fixed value
 
-       Example : calculateInterest(1000 , 5 , 1) -> expect 50
-                 calculateInterest(1000 , 0 , 1) -> expect 0
-                 calculateInterest(-1000 , 5 , 1) -> expect an error
-    ```
-    - Frameworks: `JUnit`, `NUnit`, `pytest`, `Google Test`. The automated suite becomes the `regression` check re-run on every build, and it is what makes `refactoring` safe.
+      Example : calculateInterest(1000 , 5 , 1) -> expect 50
+                calculateInterest(1000 , 0 , 1) -> expect 0
+                calculateInterest(-1000 , 5 , 1) -> expect an error
+  ```
+   - Frameworks: `JUnit`, `NUnit`, `pytest`, `Google Test`. The automated suite becomes the `regression` check re-run on every build, and it is what makes `refactoring` safe.
 
-    Smoke testing
-    - `Smoke testing` is a quick, shallow check that a new build is `stable enough to be worth testing at all`. It runs only the few most critical paths.
-    ```
-       Also called BUILD VERIFICATION TESTING.
+   Smoke testing
+   - `Smoke testing` is a quick, shallow check that a new build is `stable enough to be worth testing at all`. It runs only the few most critical paths.
+   ```
+      Also called BUILD VERIFICATION TESTING.
 
-       Characteristics : WIDE but SHALLOW - it touches many features,
-            each only superficially. It takes minutes, not hours.
-       Run on          : EVERY new build, before detailed testing.
-       If it FAILS     : the build is REJECTED and sent back to the
-            developers. No further testing is attempted, because
-            detailed testing of a broken build wastes the whole team's
-            day.
+      Characteristics : WIDE but SHALLOW - it touches many features,
+           each only superficially. It takes minutes, not hours.
+      Run on          : EVERY new build, before detailed testing.
+      If it FAILS     : the build is REJECTED and sent back to the
+           developers. No further testing is attempted, because
+           detailed testing of a broken build wastes the whole team's
+           day.
 
-       Example, for a banking application :
-            does the application start ?
-            can a user log in ?
-            does the account list load ?
-            can one transaction be posted ?
-    ```
-    ```
-       SMOKE vs SANITY - the pair examiners test
+      Example, for a banking application :
+           does the application start ?
+           can a user log in ?
+           does the account list load ?
+           can one transaction be posted ?
+   ```
+   ```
+      SMOKE vs SANITY - the pair examiners test
 
-         SMOKE  : WIDE and SHALLOW. Does the whole build work at all ?
-                  Run on EVERY build.
-         SANITY : NARROW and DEEP. Does this ONE fixed defect actually
-                  work now ? Run after a small change.
-    ```
-    - The name comes from hardware: switch the board on and see whether smoke comes out. If it does, there is no point measuring anything else.
+        SMOKE  : WIDE and SHALLOW. Does the whole build work at all ?
+                 Run on EVERY build.
+        SANITY : NARROW and DEEP. Does this ONE fixed defect actually
+                 work now ? Run after a small change.
+   ```
+   - The name comes from hardware: switch the board on and see whether smoke comes out. If it does, there is no point measuring anything else.
 
-    Stress testing
-    - `Stress testing` pushes the system `beyond its specified limits` to find its breaking point and to check that it fails `safely` and `recovers`.
-    ```
-       It answers three questions :
-            WHERE does it break ?
-            HOW does it break - gracefully, or with data corruption ?
-            Does it RECOVER when the load is removed ?
+   Stress testing
+   - `Stress testing` pushes the system `beyond its specified limits` to find its breaking point and to check that it fails `safely` and `recovers`.
+   ```
+      It answers three questions :
+           WHERE does it break ?
+           HOW does it break - gracefully, or with data corruption ?
+           Does it RECOVER when the load is removed ?
 
-       Methods : far more concurrent users than specified ; huge data
-            volumes ; starving it of memory or disk ; cutting the
-            network or the database mid-transaction.
+      Methods : far more concurrent users than specified ; huge data
+           volumes ; starving it of memory or disk ; cutting the
+           network or the database mid-transaction.
 
-       Example : a system specified for 1000 concurrent users is
-            driven to 2000 , 5000 , 10000. The findings wanted are
-            that it degrades gradually, shows a clear error rather
-            than corrupting data, and returns to normal once the load
-            drops.
-    ```
-    ```
-       LOAD vs STRESS - the other pair examiners test
+      Example : a system specified for 1000 concurrent users is
+           driven to 2000 , 5000 , 10000. The findings wanted are
+           that it degrades gradually, shows a clear error rather
+           than corrupting data, and returns to normal once the load
+           drops.
+   ```
+   ```
+      LOAD vs STRESS - the other pair examiners test
 
-         LOAD   : the EXPECTED load. Does it MEET the target ?
-         STRESS : BEYOND the limit. Does it FAIL GRACEFULLY ?
+        LOAD   : the EXPECTED load. Does it MEET the target ?
+        STRESS : BEYOND the limit. Does it FAIL GRACEFULLY ?
 
-       Both are NON-FUNCTIONAL tests.
-    ```
-    - How the three relate in a project's flow: `unit tests` run on every commit, a `smoke test` gates every build, and `stress testing` is done once the system is functionally stable — there is no value in stress testing a build that cannot pass its smoke test.
+      Both are NON-FUNCTIONAL tests.
+   ```
+   - How the three relate in a project's flow: `unit tests` run on every commit, a `smoke test` gates every build, and `stress testing` is done once the system is functionally stable — there is no value in stress testing a build that cannot pass its smoke test.
 
    Placing the three
    ![The levels of software testing: unit, integration, system and acceptance](images/testing-levels.webp)
@@ -4200,65 +4200,65 @@ Answer: Unit testing
 
 Answer: Difference between alpha and beta testing
 
-    | Point | Alpha testing | Beta testing |
-    |---|---|---|
-    | Where | At the `developer's` site | At the `user's` own site |
-    | Who tests | Internal QA staff, other departments, a few invited customers | `Real external users` |
-    | Environment | `Controlled`, lab-like | `Real`, uncontrolled |
-    | Developer present | `Yes`, watching | `No` |
-    | Order | `First` | `After` alpha |
-    | Testing type | White box + black box | `Black box` only |
-    | Stability of the build | Unstable, many known defects | Fairly stable |
-    | Defect fixing | Often `immediate`, on the spot | Collected and fixed in a later build |
-    | Purpose | Catch defects before outsiders see the product | Find defects that only `real use` produces |
-    | Reliability and usability | Not the main focus | `Checked in depth` |
-    | Duration | Longer, several cycles | A few weeks of real use |
-    | Also called | In-house acceptance testing | Field testing, pre-release testing |
+   | Point | Alpha testing | Beta testing |
+   |---|---|---|
+   | Where | At the `developer's` site | At the `user's` own site |
+   | Who tests | Internal QA staff, other departments, a few invited customers | `Real external users` |
+   | Environment | `Controlled`, lab-like | `Real`, uncontrolled |
+   | Developer present | `Yes`, watching | `No` |
+   | Order | `First` | `After` alpha |
+   | Testing type | White box + black box | `Black box` only |
+   | Stability of the build | Unstable, many known defects | Fairly stable |
+   | Defect fixing | Often `immediate`, on the spot | Collected and fixed in a later build |
+   | Purpose | Catch defects before outsiders see the product | Find defects that only `real use` produces |
+   | Reliability and usability | Not the main focus | `Checked in depth` |
+   | Duration | Longer, several cycles | A few weeks of real use |
+   | Also called | In-house acceptance testing | Field testing, pre-release testing |
 
-    Alpha testing
-    ```
-       Done at the DEVELOPER'S site, in a controlled environment, by
-       internal staff and sometimes selected customers. The developers
-       WATCH, so a defect can be diagnosed and fixed at once.
+   Alpha testing
+   ```
+      Done at the DEVELOPER'S site, in a controlled environment, by
+      internal staff and sometimes selected customers. The developers
+      WATCH, so a defect can be diagnosed and fixed at once.
 
-       BOTH white box and black box techniques are used, because the
-       testers have access to the code.
+      BOTH white box and black box techniques are used, because the
+      testers have access to the code.
 
-       Usually run in TWO CYCLES :
-            cycle 1 - the QA team runs the full scenarios
-            cycle 2 - after fixes, business users exercise it as they
-                 actually would
-    ```
+      Usually run in TWO CYCLES :
+           cycle 1 - the QA team runs the full scenarios
+           cycle 2 - after fixes, business users exercise it as they
+                actually would
+   ```
 
-    Beta testing
-    ```
-       Done at the USER'S site, by REAL users, in the REAL
-       environment, with NO developer present. Users report problems
-       back through a feedback channel.
+   Beta testing
+   ```
+      Done at the USER'S site, by REAL users, in the REAL
+      environment, with NO developer present. Users report problems
+      back through a feedback channel.
 
-       Only BLACK BOX testing is possible.
+      Only BLACK BOX testing is possible.
 
-       This is where the product meets conditions the developers could
-       never reproduce : slow networks, old browsers, unusual data,
-       and users who do things nobody anticipated.
-    ```
+      This is where the product meets conditions the developers could
+      never reproduce : slow networks, old browsers, unusual data,
+      and users who do things nobody anticipated.
+   ```
 
-    The sequence
-    ```
-    System testing finished
-            |
-    ALPHA  - developer's site, internal testers, controlled environment
-            |   goal: catch the major functional and stability bugs
-      fix the defects
-            |
-    BETA   - user's site, real external users, real conditions
-            |   goal: usability, compatibility and real-world feedback
-      fix and finalise
-            |
-    RELEASE
-    ```
-    - The essential contrast: `alpha testing is controlled and observed; beta testing is uncontrolled and unobserved`. That is precisely why both are needed — alpha finds the defects that careful, systematic testing reveals, and beta finds the ones that only real users in real conditions can produce.
-    - Both are forms of `acceptance testing`, the last level before release. Some organisations add a `gamma` stage — a final check on the release candidate in which no new features are added and only critical defects are fixed.
+   The sequence
+   ```
+   System testing finished
+           |
+   ALPHA  - developer's site, internal testers, controlled environment
+           |   goal: catch the major functional and stability bugs
+     fix the defects
+           |
+   BETA   - user's site, real external users, real conditions
+           |   goal: usability, compatibility and real-world feedback
+     fix and finalise
+           |
+   RELEASE
+   ```
+   - The essential contrast: `alpha testing is controlled and observed; beta testing is uncontrolled and unobserved`. That is precisely why both are needed — alpha finds the defects that careful, systematic testing reveals, and beta finds the ones that only real users in real conditions can produce.
+   - Both are forms of `acceptance testing`, the last level before release. Some organisations add a `gamma` stage — a final check on the release candidate in which no new features are added and only critical defects are fixed.
 
    Inside or outside
    ![Alpha testing performed in-house by the developing organisation before the software is released to users](images/alpha-testing-process-gfg.webp)
@@ -4269,90 +4269,90 @@ Answer: Difference between alpha and beta testing
 
 Answer: The `implementation stage` is where code is written, so the tests conducted there are the ones a developer runs on code as it is produced — before the system as a whole exists.
 
-    The tests conducted in the implementation stage
+   The tests conducted in the implementation stage
 
-    1. Unit testing
-    ```
-       Tests the smallest testable piece - one function, method or
-       class - IN ISOLATION.
+   1. Unit testing
+   ```
+      Tests the smallest testable piece - one function, method or
+      class - IN ISOLATION.
 
-       Who  : the DEVELOPER who wrote it
-       Type : WHITE BOX - the code is visible
-       Aim  : logic errors, wrong calculations, bad boundaries
+      Who  : the DEVELOPER who wrote it
+      Type : WHITE BOX - the code is visible
+      Aim  : logic errors, wrong calculations, bad boundaries
 
-       Neighbours are FAKED :
-            DRIVER - a dummy CALLER that invokes the unit
-            STUB   - a dummy CALLEE returning a fixed value
+      Neighbours are FAKED :
+           DRIVER - a dummy CALLER that invokes the unit
+           STUB   - a dummy CALLEE returning a fixed value
 
-       Example : calculateInterest(1000 , 5 , 1) -> expect 50
-                 also rate = 0 , negative principal , boundary values
-    ```
+      Example : calculateInterest(1000 , 5 , 1) -> expect 50
+                also rate = 0 , negative principal , boundary values
+   ```
 
-    2. Static testing — reviews and inspections
-    ```
-       The code is NOT executed ; it is READ.
+   2. Static testing — reviews and inspections
+   ```
+      The code is NOT executed ; it is READ.
 
-         DESK CHECKING   the author re-reads their own code
-         PEER REVIEW     a colleague reads it
-         WALKTHROUGH     the author explains it to reviewers
-         INSPECTION      the most formal - moderator, checklist,
-                         recorded defects and metrics
-         STATIC ANALYSIS a tool detects uninitialised variables,
-                         unreachable code, type mismatches, memory
-                         leaks
+        DESK CHECKING   the author re-reads their own code
+        PEER REVIEW     a colleague reads it
+        WALKTHROUGH     the author explains it to reviewers
+        INSPECTION      the most formal - moderator, checklist,
+                        recorded defects and metrics
+        STATIC ANALYSIS a tool detects uninitialised variables,
+                        unreachable code, type mismatches, memory
+                        leaks
 
-       Reviews find defects at the LOWEST cost of any technique,
-       because nothing has to be built or run first.
-    ```
+      Reviews find defects at the LOWEST cost of any technique,
+      because nothing has to be built or run first.
+   ```
 
-    3. Integration testing
-    ```
-       Once several modules are coded, they are combined and the
-       INTERFACES between them are tested - wrong data format,
-       mismatched parameters, wrong units.
+   3. Integration testing
+   ```
+      Once several modules are coded, they are combined and the
+      INTERFACES between them are tested - wrong data format,
+      mismatched parameters, wrong units.
 
-       APPROACHES
-         BIG BANG   everything at once ; a failure gives no clue where
-         TOP-DOWN   start at the top ; needs STUBS
-         BOTTOM-UP  start at the bottom ; needs DRIVERS
-         SANDWICH   both directions at once
-    ```
+      APPROACHES
+        BIG BANG   everything at once ; a failure gives no clue where
+        TOP-DOWN   start at the top ; needs STUBS
+        BOTTOM-UP  start at the bottom ; needs DRIVERS
+        SANDWICH   both directions at once
+   ```
 
-    4. Regression testing
-    ```
-       Every time a module is changed or a defect fixed, the EXISTING
-       tests are re-run to prove nothing else broke. This is the test
-       that makes continuous change safe, and it is the reason unit
-       tests are automated.
-    ```
+   4. Regression testing
+   ```
+      Every time a module is changed or a defect fixed, the EXISTING
+      tests are re-run to prove nothing else broke. This is the test
+      that makes continuous change safe, and it is the reason unit
+      tests are automated.
+   ```
 
-    5. Smoke testing
-    ```
-       A quick, shallow check that each new build is stable enough to
-       be worth testing at all - WIDE but SHALLOW. If it fails the
-       build is rejected and no detailed testing is attempted.
-    ```
+   5. Smoke testing
+   ```
+      A quick, shallow check that each new build is stable enough to
+      be worth testing at all - WIDE but SHALLOW. If it fails the
+      build is rejected and no detailed testing is attempted.
+   ```
 
-    6. Debugging — the related activity
-    ```
-       TESTING finds that a failure exists.
-       DEBUGGING locates its CAUSE in the code and corrects it.
-       They are different activities : testing is planned and
-       systematic, debugging is investigative.
-    ```
+   6. Debugging — the related activity
+   ```
+      TESTING finds that a failure exists.
+      DEBUGGING locates its CAUSE in the code and corrects it.
+      They are different activities : testing is planned and
+      systematic, debugging is investigative.
+   ```
 
-    Where these sit relative to the later stages
-    ![The levels of software testing: unit testing during implementation, then integration, then system testing of the whole product against the SRS, then acceptance testing including alpha and beta](images/testing-levels.webp)
+   Where these sit relative to the later stages
+   ![The levels of software testing: unit testing during implementation, then integration, then system testing of the whole product against the SRS, then acceptance testing including alpha and beta](images/testing-levels.webp)
 
-    *The lower levels are done by developers and testers; the top level is done by, or on behalf of, the customer. (Diagram: GeeksforGeeks, "Levels of Software Testing".)*
-    ```
-       IMPLEMENTATION stage : UNIT , STATIC , INTEGRATION , REGRESSION ,
-            SMOKE - all by DEVELOPERS, all WHITE or GREY box.
-       TESTING stage        : SYSTEM and NON-FUNCTIONAL testing - by
-            the QA team, BLACK box.
-       ACCEPTANCE stage     : ALPHA , BETA , UAT - by the CUSTOMER.
-    ```
-    - Why the implementation stage carries so much of the testing burden: a defect found by a unit test costs about a tenth of what the same defect costs in system testing and a hundredth of what it costs after release. Testing at the point of writing is not an extra activity — it is the cheapest place the work can possibly be done.
+   *The lower levels are done by developers and testers; the top level is done by, or on behalf of, the customer. (Diagram: GeeksforGeeks, "Levels of Software Testing".)*
+   ```
+      IMPLEMENTATION stage : UNIT , STATIC , INTEGRATION , REGRESSION ,
+           SMOKE - all by DEVELOPERS, all WHITE or GREY box.
+      TESTING stage        : SYSTEM and NON-FUNCTIONAL testing - by
+           the QA team, BLACK box.
+      ACCEPTANCE stage     : ALPHA , BETA , UAT - by the CUSTOMER.
+   ```
+   - Why the implementation stage carries so much of the testing burden: a defect found by a unit test costs about a tenth of what the same defect costs in system testing and a hundredth of what it costs after release. Testing at the point of writing is not an extra activity — it is the cheapest place the work can possibly be done.
 
 36. **How would you test an ATM in a banking system?** *[Bangladesh Bank Assistant Maintenance Engineer 2019 compact it 1052 (ET: BUET)]*
    a) Withdrawing money less than the account balance
@@ -4483,299 +4483,299 @@ Answer: The `implementation stage` is where code is written, so the tests conduc
 
 Answer: The test program below drives a sorting function and checks `two properties` on every case: the output is in order, and it is a permutation of the input. Checking only the order is not enough — a function that returns all zeros is "sorted" but wrong.
 
-    ```c
-    #include <stdio.h>
-    #include <stdlib.h>
-    #include <string.h>
+   ```c
+   #include <stdio.h>
+   #include <stdlib.h>
+   #include <string.h>
 
-    /* the function under test */
-    void bubbleSort(int a[], int n) {
-        for (int i = 0; i < n - 1; i++)
-            for (int j = 0; j < n - 1 - i; j++)
-                if (a[j] > a[j + 1]) {
-                    int t = a[j]; a[j] = a[j + 1]; a[j + 1] = t;
-                }
-    }
+   /* the function under test */
+   void bubbleSort(int a[], int n) {
+       for (int i = 0; i < n - 1; i++)
+           for (int j = 0; j < n - 1 - i; j++)
+               if (a[j] > a[j + 1]) {
+                   int t = a[j]; a[j] = a[j + 1]; a[j + 1] = t;
+               }
+   }
 
-    /* check 1 : is the array in non-decreasing order ? */
-    int isSorted(int a[], int n) {
-        for (int i = 0; i < n - 1; i++)
-            if (a[i] > a[i + 1]) return 0;
-        return 1;
-    }
+   /* check 1 : is the array in non-decreasing order ? */
+   int isSorted(int a[], int n) {
+       for (int i = 0; i < n - 1; i++)
+           if (a[i] > a[i + 1]) return 0;
+       return 1;
+   }
 
-    int cmp(const void *x, const void *y) {
-        int a = *(int *)x, b = *(int *)y;
-        return (a > b) - (a < b);        /* no subtraction : avoids overflow */
-    }
+   int cmp(const void *x, const void *y) {
+       int a = *(int *)x, b = *(int *)y;
+       return (a > b) - (a < b);        /* no subtraction : avoids overflow */
+   }
 
-    /* check 2 : are the same elements still present ? */
-    int isPermutation(int a[], int b[], int n) {
-        int *p = malloc(n * sizeof(int)), *q = malloc(n * sizeof(int));
-        memcpy(p, a, n * sizeof(int));
-        memcpy(q, b, n * sizeof(int));
-        qsort(p, n, sizeof(int), cmp);
-        qsort(q, n, sizeof(int), cmp);
-        int ok = memcmp(p, q, n * sizeof(int)) == 0;
-        free(p); free(q);
-        return ok;
-    }
+   /* check 2 : are the same elements still present ? */
+   int isPermutation(int a[], int b[], int n) {
+       int *p = malloc(n * sizeof(int)), *q = malloc(n * sizeof(int));
+       memcpy(p, a, n * sizeof(int));
+       memcpy(q, b, n * sizeof(int));
+       qsort(p, n, sizeof(int), cmp);
+       qsort(q, n, sizeof(int), cmp);
+       int ok = memcmp(p, q, n * sizeof(int)) == 0;
+       free(p); free(q);
+       return ok;
+   }
 
-    int runTest(char *name, int in[], int n) {
-        int *copy = malloc(n * sizeof(int) + 1);
-        memcpy(copy, in, n * sizeof(int));
-        bubbleSort(copy, n);
-        int pass = isSorted(copy, n) && isPermutation(in, copy, n);
-        printf("%-22s : %s\n", name, pass ? "PASS" : "FAIL");
-        free(copy);
-        return pass;
-    }
+   int runTest(char *name, int in[], int n) {
+       int *copy = malloc(n * sizeof(int) + 1);
+       memcpy(copy, in, n * sizeof(int));
+       bubbleSort(copy, n);
+       int pass = isSorted(copy, n) && isPermutation(in, copy, n);
+       printf("%-22s : %s\n", name, pass ? "PASS" : "FAIL");
+       free(copy);
+       return pass;
+   }
 
-    int main(void) {
-        int t1[] = {5, 2, 9, 1, 7};
-        int t2[] = {1, 2, 3, 4, 5};
-        int t3[] = {5, 4, 3, 2, 1};
-        int t4[] = {4, 4, 4, 4};
-        int t5[] = {42};
-        int t6[] = {-3, 0, -7, 5};
-        int t7[] = {2147483647, -2147483648, 0};
-        int total = 0, pass = 0;
+   int main(void) {
+       int t1[] = {5, 2, 9, 1, 7};
+       int t2[] = {1, 2, 3, 4, 5};
+       int t3[] = {5, 4, 3, 2, 1};
+       int t4[] = {4, 4, 4, 4};
+       int t5[] = {42};
+       int t6[] = {-3, 0, -7, 5};
+       int t7[] = {2147483647, -2147483648, 0};
+       int total = 0, pass = 0;
 
-        pass += runTest("random order",      t1, 5); total++;
-        pass += runTest("already sorted",    t2, 5); total++;
-        pass += runTest("reverse sorted",    t3, 5); total++;
-        pass += runTest("all duplicates",    t4, 4); total++;
-        pass += runTest("single element",    t5, 1); total++;
-        pass += runTest("negative numbers",  t6, 4); total++;
-        pass += runTest("INT_MIN / INT_MAX", t7, 3); total++;
-        pass += runTest("empty array",       t1, 0); total++;
+       pass += runTest("random order",      t1, 5); total++;
+       pass += runTest("already sorted",    t2, 5); total++;
+       pass += runTest("reverse sorted",    t3, 5); total++;
+       pass += runTest("all duplicates",    t4, 4); total++;
+       pass += runTest("single element",    t5, 1); total++;
+       pass += runTest("negative numbers",  t6, 4); total++;
+       pass += runTest("INT_MIN / INT_MAX", t7, 3); total++;
+       pass += runTest("empty array",       t1, 0); total++;
 
-        printf("\n%d of %d tests passed\n", pass, total);
-        return pass == total ? 0 : 1;
-    }
-    ```
+       printf("\n%d of %d tests passed\n", pass, total);
+       return pass == total ? 0 : 1;
+   }
+   ```
 
-    Output when run
-    ```
-       random order           : PASS
-       already sorted         : PASS
-       reverse sorted         : PASS
-       all duplicates         : PASS
-       single element         : PASS
-       negative numbers       : PASS
-       INT_MIN / INT_MAX      : PASS
-       empty array            : PASS
+   Output when run
+   ```
+      random order           : PASS
+      already sorted         : PASS
+      reverse sorted         : PASS
+      all duplicates         : PASS
+      single element         : PASS
+      negative numbers       : PASS
+      INT_MIN / INT_MAX      : PASS
+      empty array            : PASS
 
-       8 of 8 tests passed
-    ```
+      8 of 8 tests passed
+   ```
 
-    Why these particular test cases
-    ```
-       random order      the ordinary case
-       already sorted    a badly written loop can UNDO a sorted array ;
-                         it is also the best case for detecting an
-                         infinite loop
-       reverse sorted    the WORST case - every element must move
-       all duplicates    exposes  a[j] >= a[j+1]  written where
-                         a[j] > a[j+1]  was meant (breaks stability,
-                         and can loop forever)
-       single element    n = 1 : the loop must not run at all
-       empty array       n = 0 : the commonest crash, because
-                         n - 1 becomes -1
-       negative numbers  exposes code that assumes non-negative values
-       INT_MIN / INT_MAX exposes any comparator written as  a - b ,
-                         which OVERFLOWS
-    ```
-    - The two properties checked are what make this a real test rather than an eyeball check. `isSorted` alone would pass a function that returns `{0,0,0,0,0}`; `isPermutation` alone would pass a function that does nothing. Both together are necessary and sufficient.
-    - One further check worth adding for a `stable` sort: sort an array of records by one key and verify that records with equal keys keep their original relative order. Bubble sort with a strict `>` comparison is stable; changing it to `>=` silently breaks that, and only such a test would catch it.
+   Why these particular test cases
+   ```
+      random order      the ordinary case
+      already sorted    a badly written loop can UNDO a sorted array ;
+                        it is also the best case for detecting an
+                        infinite loop
+      reverse sorted    the WORST case - every element must move
+      all duplicates    exposes  a[j] >= a[j+1]  written where
+                        a[j] > a[j+1]  was meant (breaks stability,
+                        and can loop forever)
+      single element    n = 1 : the loop must not run at all
+      empty array       n = 0 : the commonest crash, because
+                        n - 1 becomes -1
+      negative numbers  exposes code that assumes non-negative values
+      INT_MIN / INT_MAX exposes any comparator written as  a - b ,
+                        which OVERFLOWS
+   ```
+   - The two properties checked are what make this a real test rather than an eyeball check. `isSorted` alone would pass a function that returns `{0,0,0,0,0}`; `isPermutation` alone would pass a function that does nothing. Both together are necessary and sufficient.
+   - One further check worth adding for a `stable` sort: sort an array of records by one key and verify that records with equal keys keep their original relative order. Bubble sort with a strict `>` comparison is stable; changing it to `>=` silently breaks that, and only such a test would catch it.
 
 38. **How would you test an ATM in a distributed system?** *[Combined 5 Banks Assistant Maintenance Engineer 2019 compact it 1058 (ET: AUST)]*
 
 Answer: A distributed ATM system has one extra problem an isolated ATM does not: `many ATMs, one shared account balance, across an unreliable network`. So the testing has all the layers of ordinary ATM testing plus a set of distributed-system concerns.
 
-    The architecture being tested
-    ```
-       +--------+  +--------+  +--------+
-       | ATM 1  |  | ATM 2  |  | ATM 3  |   (different branches / cities)
-       +--------+  +--------+  +--------+
-            \          |           /
-             \         |          /
-              +---- NETWORK -----+
-                      |
-              +----------------+
-              |  BANK SWITCH   |   (routes, and talks to VISA / NPSB)
-              +----------------+
-                      |
-              +----------------+
-              | CORE BANKING   |   (the authoritative balance)
-              |   DATABASE     |
-              +----------------+
-    ```
+   The architecture being tested
+   ```
+      +--------+  +--------+  +--------+
+      | ATM 1  |  | ATM 2  |  | ATM 3  |   (different branches / cities)
+      +--------+  +--------+  +--------+
+           \          |           /
+            \         |          /
+             +---- NETWORK -----+
+                     |
+             +----------------+
+             |  BANK SWITCH   |   (routes, and talks to VISA / NPSB)
+             +----------------+
+                     |
+             +----------------+
+             | CORE BANKING   |   (the authoritative balance)
+             |   DATABASE     |
+             +----------------+
+   ```
 
-    1. Standard ATM functional testing
-    ```
-       Card handling : valid , expired , blocked , damaged stripe ,
-            foreign bank card
-       PIN           : correct , wrong three times -> BLOCKED , timeout
-       Withdrawal    : within balance , above balance , above daily
-            limit , not a multiple of 500 , zero , negative , ATM out
-            of cash
-       Others        : balance enquiry , mini statement , transfer ,
-            deposit , PIN change , cancel at every step
-       BOUNDARY      : 499 / 500 / 501 , 19,999 / 20,000 / 20,001 ,
-            49,500 / 50,000 / 50,500
-    ```
+   1. Standard ATM functional testing
+   ```
+      Card handling : valid , expired , blocked , damaged stripe ,
+           foreign bank card
+      PIN           : correct , wrong three times -> BLOCKED , timeout
+      Withdrawal    : within balance , above balance , above daily
+           limit , not a multiple of 500 , zero , negative , ATM out
+           of cash
+      Others        : balance enquiry , mini statement , transfer ,
+           deposit , PIN change , cancel at every step
+      BOUNDARY      : 499 / 500 / 501 , 19,999 / 20,000 / 20,001 ,
+           49,500 / 50,000 / 50,500
+   ```
 
-    2. Concurrency — the central distributed test
-    ```
-       THE CRITICAL CASE
+   2. Concurrency — the central distributed test
+   ```
+      THE CRITICAL CASE
 
-       Balance 1000. Two withdrawals of 800 each, from TWO DIFFERENT
-       ATMs, at the SAME INSTANT.
+      Balance 1000. Two withdrawals of 800 each, from TWO DIFFERENT
+      ATMs, at the SAME INSTANT.
 
-         WRONG behaviour : both read 1000 , both succeed , balance
-              becomes -600. The bank has lost 600.
-         CORRECT behaviour : the core banking database SERIALISES
-              them - one succeeds, the other gets "Insufficient
-              balance".
+        WRONG behaviour : both read 1000 , both succeed , balance
+             becomes -600. The bank has lost 600.
+        CORRECT behaviour : the core banking database SERIALISES
+             them - one succeeds, the other gets "Insufficient
+             balance".
 
-       This must be tested with a script that fires both requests
-       simultaneously, not one after the other. It is a RACE
-       CONDITION, and it is exactly what row-level LOCKING and ACID
-       TRANSACTIONS exist to prevent.
-    ```
-    - Related cases: the same card used at two ATMs at once; a withdrawal at one ATM while a transfer from the same account is in flight; and the `daily limit` enforced correctly when withdrawals happen at several ATMs on the same day.
+      This must be tested with a script that fires both requests
+      simultaneously, not one after the other. It is a RACE
+      CONDITION, and it is exactly what row-level LOCKING and ACID
+      TRANSACTIONS exist to prevent.
+   ```
+   - Related cases: the same card used at two ATMs at once; a withdrawal at one ATM while a transfer from the same account is in flight; and the `daily limit` enforced correctly when withdrawals happen at several ATMs on the same day.
 
-    3. Network failure and partition testing
-    ```
-       NETWORK LOST after the debit but BEFORE the dispense
-            -> the transaction must be REVERSED automatically. Test
-               that the reversal actually arrives and is applied ONCE.
+   3. Network failure and partition testing
+   ```
+      NETWORK LOST after the debit but BEFORE the dispense
+           -> the transaction must be REVERSED automatically. Test
+              that the reversal actually arrives and is applied ONCE.
 
-       NETWORK LOST after the dispense but before the confirmation
-            -> the debit must NOT be reversed. Money left the machine.
+      NETWORK LOST after the dispense but before the confirmation
+           -> the debit must NOT be reversed. Money left the machine.
 
-       TIMEOUT of the switch response
-            -> the ATM must not guess. It must either wait for a
-               definite answer or fail closed.
+      TIMEOUT of the switch response
+           -> the ATM must not guess. It must either wait for a
+              definite answer or fail closed.
 
-       DUPLICATE MESSAGE - the switch retries a request the core
-            already processed
-            -> IDEMPOTENCY test. The same transaction reference must
-               debit the account ONCE, however many times it arrives.
+      DUPLICATE MESSAGE - the switch retries a request the core
+           already processed
+           -> IDEMPOTENCY test. The same transaction reference must
+              debit the account ONCE, however many times it arrives.
 
-       NETWORK PARTITION - a branch is cut off from the core
-            -> does the ATM go OFFLINE and refuse service, or does it
-               serve from stale local data ? Serving from stale data
-               is how double-spending happens.
-    ```
-    - These reversal, idempotency and partition cases are the ones that distinguish distributed ATM testing from single-ATM testing, and they are where real money is lost.
+      NETWORK PARTITION - a branch is cut off from the core
+           -> does the ATM go OFFLINE and refuse service, or does it
+              serve from stale local data ? Serving from stale data
+              is how double-spending happens.
+   ```
+   - These reversal, idempotency and partition cases are the ones that distinguish distributed ATM testing from single-ATM testing, and they are where real money is lost.
 
-    4. Consistency and reconciliation
-    ```
-       END-OF-DAY RECONCILIATION
-            cash dispensed by the machine = sum of debits in the core
-            banking database = the ATM journal total.
-            Any mismatch is a defect, however small.
+   4. Consistency and reconciliation
+   ```
+      END-OF-DAY RECONCILIATION
+           cash dispensed by the machine = sum of debits in the core
+           banking database = the ATM journal total.
+           Any mismatch is a defect, however small.
 
-       Test with deliberately injected failures - power cuts, jams,
-       network drops - and then verify the three totals still agree.
-    ```
+      Test with deliberately injected failures - power cuts, jams,
+      network drops - and then verify the three totals still agree.
+   ```
 
-    5. Non-functional testing
-    ```
-       LOAD        many ATMs hitting the switch at once - salary day,
-                   Eid, month end
-       STRESS      beyond the specified transaction rate
-       FAILOVER    kill the primary switch or database - does the
-                   standby take over, and is any transaction lost ?
-       LATENCY     response under 5 seconds even from a remote branch
-                   on a slow link
-       RECOVERY    restart after power loss ; is the journal intact ?
-       SCALABILITY add more ATMs - does throughput scale ?
-    ```
+   5. Non-functional testing
+   ```
+      LOAD        many ATMs hitting the switch at once - salary day,
+                  Eid, month end
+      STRESS      beyond the specified transaction rate
+      FAILOVER    kill the primary switch or database - does the
+                  standby take over, and is any transaction lost ?
+      LATENCY     response under 5 seconds even from a remote branch
+                  on a slow link
+      RECOVERY    restart after power loss ; is the journal intact ?
+      SCALABILITY add more ATMs - does throughput scale ?
+   ```
 
-    6. Security testing
-    ```
-       PIN ENCRYPTED end to end ; never in a log, never on the receipt
-       card number MASKED on the receipt
-       the ATM-to-switch link ENCRYPTED - test for a man-in-the-middle
-       brute-force PIN attempts blocked
-       card skimming and cloning detection
-       AUDIT TRAIL : every transaction logged with time, ATM ID,
-            masked card number and amount
-    ```
+   6. Security testing
+   ```
+      PIN ENCRYPTED end to end ; never in a log, never on the receipt
+      card number MASKED on the receipt
+      the ATM-to-switch link ENCRYPTED - test for a man-in-the-middle
+      brute-force PIN attempts blocked
+      card skimming and cloning detection
+      AUDIT TRAIL : every transaction logged with time, ATM ID,
+           masked card number and amount
+   ```
 
-    7. Test environment
-    ```
-       ATM SIMULATORS are essential. Real ATMs cannot be used to test
-       1000 concurrent withdrawals, and cannot safely be power-cut
-       repeatedly. Simulators reproduce the card reader, dispenser and
-       network so the failure cases can be driven deliberately.
+   7. Test environment
+   ```
+      ATM SIMULATORS are essential. Real ATMs cannot be used to test
+      1000 concurrent withdrawals, and cannot safely be power-cut
+      repeatedly. Simulators reproduce the card reader, dispenser and
+      network so the failure cases can be driven deliberately.
 
-       A LIVE-LIKE test core banking database with realistic data
-       volumes is equally necessary - concurrency defects do not
-       appear on a database with ten rows.
-    ```
-    - The principle that governs all of it: in a distributed system the interesting question is never "does a withdrawal work" but "`what state is everything left in when the network fails halfway through`". Every important test case therefore injects a failure at a specific point and then verifies that the account, the cash drawer and the journal still agree.
+      A LIVE-LIKE test core banking database with realistic data
+      volumes is equally necessary - concurrency defects do not
+      appear on a database with ten rows.
+   ```
+   - The principle that governs all of it: in a distributed system the interesting question is never "does a withdrawal work" but "`what state is everything left in when the network fails halfway through`". Every important test case therefore injects a failure at a specific point and then verifies that the account, the cash drawer and the journal still agree.
 
 39. **What is Alpha and Beta testing?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 1123 (ET: BREB)]*
 
 Answer: Alpha testing
-    - `Alpha testing` is the first stage of `acceptance testing`, carried out at the `developer's own site` by internal staff and sometimes a few invited customers, with the developers `present and watching`.
-    ```
-       Where   : at the DEVELOPER'S site , a controlled environment
-       Who     : internal QA staff, other departments, selected
-                 customers
-       Present : the DEVELOPERS watch and can fix defects on the spot
-       Type    : BOTH white box and black box, since the code is
-                 available
-       State   : the build is feature-complete but still unstable
-       Purpose : catch the defects that would embarrass the company if
-                 an outsider found them
-    ```
-    - It is usually run in `two cycles`: the QA team tests the build, defects are fixed, and then business users exercise it as they actually would.
+  - `Alpha testing` is the first stage of `acceptance testing`, carried out at the `developer's own site` by internal staff and sometimes a few invited customers, with the developers `present and watching`.
+  ```
+     Where   : at the DEVELOPER'S site , a controlled environment
+     Who     : internal QA staff, other departments, selected
+               customers
+     Present : the DEVELOPERS watch and can fix defects on the spot
+     Type    : BOTH white box and black box, since the code is
+               available
+     State   : the build is feature-complete but still unstable
+     Purpose : catch the defects that would embarrass the company if
+               an outsider found them
+  ```
+  - It is usually run in `two cycles`: the QA team tests the build, defects are fixed, and then business users exercise it as they actually would.
 
-    Beta testing
-    - `Beta testing` is the second stage. A near-final build is released to a limited number of `real users outside the organisation`, who use it in their `own environment` with `no developer present`.
-    ```
-       Where   : at the USER'S site , the REAL environment
-       Who     : REAL external users - a public or closed beta
-       Present : NO developer
-       Type    : BLACK BOX only - users cannot see the code
-       State   : fairly stable ; most major defects already fixed
-       Purpose : find the defects that only real conditions produce,
-                 and collect feedback before general release
-    ```
+   Beta testing
+   - `Beta testing` is the second stage. A near-final build is released to a limited number of `real users outside the organisation`, who use it in their `own environment` with `no developer present`.
+   ```
+      Where   : at the USER'S site , the REAL environment
+      Who     : REAL external users - a public or closed beta
+      Present : NO developer
+      Type    : BLACK BOX only - users cannot see the code
+      State   : fairly stable ; most major defects already fixed
+      Purpose : find the defects that only real conditions produce,
+                and collect feedback before general release
+   ```
 
-    Comparison
+   Comparison
 
-    | Point | Alpha testing | Beta testing |
-    |---|---|---|
-    | Where | `Developer's` site | `User's` own site |
-    | Who tests | Internal staff, invited customers | `Real external users` |
-    | Environment | `Controlled` | `Real`, uncontrolled |
-    | Developer present | `Yes` | `No` |
-    | Order | `First` | After alpha |
-    | Testing type | White box + black box | `Black box` only |
-    | Defect fixing | Often immediate | In a later build |
-    | Also called | In-house acceptance testing | Field testing, pre-release |
+   | Point | Alpha testing | Beta testing |
+   |---|---|---|
+   | Where | `Developer's` site | `User's` own site |
+   | Who tests | Internal staff, invited customers | `Real external users` |
+   | Environment | `Controlled` | `Real`, uncontrolled |
+   | Developer present | `Yes` | `No` |
+   | Order | `First` | After alpha |
+   | Testing type | White box + black box | `Black box` only |
+   | Defect fixing | Often immediate | In a later build |
+   | Also called | In-house acceptance testing | Field testing, pre-release |
 
-    The sequence
-    ```
-    System testing finished
-            |
-    ALPHA  - internal, at the developer's site
-            |   simulated or controlled environment
-      fix the defects
-            |
-    BETA   - real users, at their own site
-            |   live environment, real data
-      fix and finalise
-            |
-    RELEASE
-    ```
-    - The essential contrast: `alpha testing is controlled and observed; beta testing is uncontrolled and unobserved`. That is why both are needed — alpha finds what systematic testing reveals, and beta finds what only real users, on real networks, with real data, and behaving unpredictably, can produce.
+   The sequence
+   ```
+   System testing finished
+           |
+   ALPHA  - internal, at the developer's site
+           |   simulated or controlled environment
+     fix the defects
+           |
+   BETA   - real users, at their own site
+           |   live environment, real data
+     fix and finalise
+           |
+   RELEASE
+   ```
+   - The essential contrast: `alpha testing is controlled and observed; beta testing is uncontrolled and unobserved`. That is why both are needed — alpha finds what systematic testing reveals, and beta finds what only real users, on real networks, with real data, and behaving unpredictably, can produce.
 
    The last two stages before release
    ![The alpha testing process carried out in-house before beta release](images/alpha-testing-process-gfg.webp)
@@ -4786,162 +4786,162 @@ Answer: Alpha testing
 
 Answer: The test program below drives the sorting function and checks `two properties` on every case: the output is in order, and it contains exactly the same elements as the input. Checking the order alone is not enough — a function returning all zeros is "sorted" but wrong.
 
-    ```c
-    #include <stdio.h>
-    #include <stdlib.h>
-    #include <string.h>
+   ```c
+   #include <stdio.h>
+   #include <stdlib.h>
+   #include <string.h>
 
-    /* the function under test */
-    void sortArray(int a[], int n) {
-        for (int i = 0; i < n - 1; i++)
-            for (int j = 0; j < n - 1 - i; j++)
-                if (a[j] > a[j + 1]) {
-                    int t = a[j]; a[j] = a[j + 1]; a[j + 1] = t;
-                }
-    }
+   /* the function under test */
+   void sortArray(int a[], int n) {
+       for (int i = 0; i < n - 1; i++)
+           for (int j = 0; j < n - 1 - i; j++)
+               if (a[j] > a[j + 1]) {
+                   int t = a[j]; a[j] = a[j + 1]; a[j + 1] = t;
+               }
+   }
 
-    /* property 1 : non-decreasing order */
-    int isSorted(int a[], int n) {
-        for (int i = 0; i < n - 1; i++)
-            if (a[i] > a[i + 1]) return 0;
-        return 1;
-    }
+   /* property 1 : non-decreasing order */
+   int isSorted(int a[], int n) {
+       for (int i = 0; i < n - 1; i++)
+           if (a[i] > a[i + 1]) return 0;
+       return 1;
+   }
 
-    int cmp(const void *x, const void *y) {
-        int a = *(int *)x, b = *(int *)y;
-        return (a > b) - (a < b);      /* not a - b : that overflows */
-    }
+   int cmp(const void *x, const void *y) {
+       int a = *(int *)x, b = *(int *)y;
+       return (a > b) - (a < b);      /* not a - b : that overflows */
+   }
 
-    /* property 2 : same elements, same multiplicities */
-    int isPermutation(int in[], int out[], int n) {
-        int *p = malloc(n * sizeof(int)), *q = malloc(n * sizeof(int));
-        memcpy(p, in,  n * sizeof(int));
-        memcpy(q, out, n * sizeof(int));
-        qsort(p, n, sizeof(int), cmp);
-        qsort(q, n, sizeof(int), cmp);
-        int ok = memcmp(p, q, n * sizeof(int)) == 0;
-        free(p); free(q);
-        return ok;
-    }
+   /* property 2 : same elements, same multiplicities */
+   int isPermutation(int in[], int out[], int n) {
+       int *p = malloc(n * sizeof(int)), *q = malloc(n * sizeof(int));
+       memcpy(p, in,  n * sizeof(int));
+       memcpy(q, out, n * sizeof(int));
+       qsort(p, n, sizeof(int), cmp);
+       qsort(q, n, sizeof(int), cmp);
+       int ok = memcmp(p, q, n * sizeof(int)) == 0;
+       free(p); free(q);
+       return ok;
+   }
 
-    int runTest(char *name, int in[], int n) {
-        int *copy = malloc(n * sizeof(int) + 1);
-        memcpy(copy, in, n * sizeof(int));
-        sortArray(copy, n);
-        int pass = isSorted(copy, n) && isPermutation(in, copy, n);
-        printf("%-22s : %s\n", name, pass ? "PASS" : "FAIL");
-        free(copy);
-        return pass;
-    }
+   int runTest(char *name, int in[], int n) {
+       int *copy = malloc(n * sizeof(int) + 1);
+       memcpy(copy, in, n * sizeof(int));
+       sortArray(copy, n);
+       int pass = isSorted(copy, n) && isPermutation(in, copy, n);
+       printf("%-22s : %s\n", name, pass ? "PASS" : "FAIL");
+       free(copy);
+       return pass;
+   }
 
-    int main(void) {
-        int t1[] = {8, 3, 5, 1, 9, 2};
-        int t2[] = {1, 2, 3, 4, 5};
-        int t3[] = {9, 7, 5, 3, 1};
-        int t4[] = {6, 6, 6, 6};
-        int t5[] = {42};
-        int t6[] = {-4, 0, -9, 3};
-        int t7[] = {2147483647, -2147483648, 0};
-        int total = 0, pass = 0;
+   int main(void) {
+       int t1[] = {8, 3, 5, 1, 9, 2};
+       int t2[] = {1, 2, 3, 4, 5};
+       int t3[] = {9, 7, 5, 3, 1};
+       int t4[] = {6, 6, 6, 6};
+       int t5[] = {42};
+       int t6[] = {-4, 0, -9, 3};
+       int t7[] = {2147483647, -2147483648, 0};
+       int total = 0, pass = 0;
 
-        pass += runTest("random order",      t1, 6); total++;
-        pass += runTest("already sorted",    t2, 5); total++;
-        pass += runTest("reverse sorted",    t3, 5); total++;
-        pass += runTest("all duplicates",    t4, 4); total++;
-        pass += runTest("single element",    t5, 1); total++;
-        pass += runTest("negative numbers",  t6, 4); total++;
-        pass += runTest("INT_MIN / INT_MAX", t7, 3); total++;
-        pass += runTest("empty array",       t1, 0); total++;
+       pass += runTest("random order",      t1, 6); total++;
+       pass += runTest("already sorted",    t2, 5); total++;
+       pass += runTest("reverse sorted",    t3, 5); total++;
+       pass += runTest("all duplicates",    t4, 4); total++;
+       pass += runTest("single element",    t5, 1); total++;
+       pass += runTest("negative numbers",  t6, 4); total++;
+       pass += runTest("INT_MIN / INT_MAX", t7, 3); total++;
+       pass += runTest("empty array",       t1, 0); total++;
 
-        printf("\n%d of %d tests passed\n", pass, total);
-        return pass == total ? 0 : 1;
-    }
-    ```
+       printf("\n%d of %d tests passed\n", pass, total);
+       return pass == total ? 0 : 1;
+   }
+   ```
 
-    Output when run
-    ```
-       random order           : PASS
-       already sorted         : PASS
-       reverse sorted         : PASS
-       all duplicates         : PASS
-       single element         : PASS
-       negative numbers       : PASS
-       INT_MIN / INT_MAX      : PASS
-       empty array            : PASS
+   Output when run
+   ```
+      random order           : PASS
+      already sorted         : PASS
+      reverse sorted         : PASS
+      all duplicates         : PASS
+      single element         : PASS
+      negative numbers       : PASS
+      INT_MIN / INT_MAX      : PASS
+      empty array            : PASS
 
-       8 of 8 tests passed
-    ```
+      8 of 8 tests passed
+   ```
 
-    Why each test case is there
-    ```
-       random order      the ordinary case
-       already sorted    a badly written loop can UNDO a sorted array
-       reverse sorted    the WORST case - every element must move
-       all duplicates    exposes  >=  written where  >  was meant
-       single element    n = 1 : the loop must not execute
-       empty array       n = 0 : the commonest crash, because n-1 = -1
-       negative numbers  exposes code assuming non-negative values
-       INT_MIN / INT_MAX exposes a comparator written as  a - b
-    ```
-    - Both properties are needed and together they are sufficient: `isSorted` alone would accept a function that returns all zeros, and `isPermutation` alone would accept a function that does nothing. Neither check on its own is a test.
-    - For a `stable` sort, add one more case: sort records by a single key and verify that records with equal keys keep their original relative order. Changing the comparison from `>` to `>=` silently breaks stability, and only such a test detects it.
+   Why each test case is there
+   ```
+      random order      the ordinary case
+      already sorted    a badly written loop can UNDO a sorted array
+      reverse sorted    the WORST case - every element must move
+      all duplicates    exposes  >=  written where  >  was meant
+      single element    n = 1 : the loop must not execute
+      empty array       n = 0 : the commonest crash, because n-1 = -1
+      negative numbers  exposes code assuming non-negative values
+      INT_MIN / INT_MAX exposes a comparator written as  a - b
+   ```
+   - Both properties are needed and together they are sufficient: `isSorted` alone would accept a function that returns all zeros, and `isPermutation` alone would accept a function that does nothing. Neither check on its own is a test.
+   - For a `stable` sort, add one more case: sort records by a single key and verify that records with equal keys keep their original relative order. Changing the comparison from `>` to `>=` silently breaks stability, and only such a test detects it.
 
 41. **Difference between black box and white box testing.** *[Palli Sanchay Bank Programmer 2018 compact it 1172 (ET: N/A)]*, *[Investment Corporation Bangladesh Assistant Programmer 2017 compact it 1216 (ET: N/A)]*
 
 Answer: Difference between black box and white box testing
 
-    | Point | Black box testing | White box testing |
-    |---|---|---|
-    | Knowledge of code | `None` — the box is closed | `Full` — the source is read |
-    | Based on | The `SRS` / requirements | The `code` structure |
-    | Also called | Functional, behavioural, closed box | `Structural`, glass box, clear box |
-    | Who does it | `Testers` | `Developers` |
-    | Applied at | System, acceptance testing | `Unit`, integration testing |
-    | Programming skill | Not needed | `Required` |
-    | Finds | Wrong or missing functionality | Logic errors, dead code, untested branches |
-    | Cannot find | Untested internal paths, dead code | `Missing requirements` |
-    | Test design | Equivalence partitioning, boundary values | Statement, branch, path coverage |
-    | Design effort | Lower | Higher — the code must be studied |
-    | "Done" measured by | All requirements exercised | A `coverage` percentage |
+   | Point | Black box testing | White box testing |
+   |---|---|---|
+   | Knowledge of code | `None` — the box is closed | `Full` — the source is read |
+   | Based on | The `SRS` / requirements | The `code` structure |
+   | Also called | Functional, behavioural, closed box | `Structural`, glass box, clear box |
+   | Who does it | `Testers` | `Developers` |
+   | Applied at | System, acceptance testing | `Unit`, integration testing |
+   | Programming skill | Not needed | `Required` |
+   | Finds | Wrong or missing functionality | Logic errors, dead code, untested branches |
+   | Cannot find | Untested internal paths, dead code | `Missing requirements` |
+   | Test design | Equivalence partitioning, boundary values | Statement, branch, path coverage |
+   | Design effort | Lower | Higher — the code must be studied |
+   | "Done" measured by | All requirements exercised | A `coverage` percentage |
 
-    Black box
-    ```
-            input ---->  [ ??? ]  ----> output
-                       the box is CLOSED
+   Black box
+   ```
+           input ---->  [ ??? ]  ----> output
+                      the box is CLOSED
 
-       TECHNIQUES
-         EQUIVALENCE PARTITIONING - group inputs that behave alike ;
-              test ONE value from each class
-         BOUNDARY VALUE ANALYSIS  - test at and around the edges
-         DECISION TABLE   - all combinations of business rules
-         STATE TRANSITION - legal and illegal state changes
-         ERROR GUESSING   - experience-based cases
+      TECHNIQUES
+        EQUIVALENCE PARTITIONING - group inputs that behave alike ;
+             test ONE value from each class
+        BOUNDARY VALUE ANALYSIS  - test at and around the edges
+        DECISION TABLE   - all combinations of business rules
+        STATE TRANSITION - legal and illegal state changes
+        ERROR GUESSING   - experience-based cases
 
-       Example : a field accepting an age of 18 to 60
-            CLASSES  : < 18 invalid , 18-60 valid , > 60 invalid
-            BOUNDARY : 17 , 18 , 19 , 59 , 60 , 61
-    ```
+      Example : a field accepting an age of 18 to 60
+           CLASSES  : < 18 invalid , 18-60 valid , > 60 invalid
+           BOUNDARY : 17 , 18 , 19 , 59 , 60 , 61
+   ```
 
-    White box
-    ```
-       The tester READS the code :
+   White box
+   ```
+      The tester READS the code :
 
-            if (a > 0 && b > 0)  x = 1;
-            else                 x = 2;
+           if (a > 0 && b > 0)  x = 1;
+           else                 x = 2;
 
-       STATEMENT coverage : 1 test  (a=1 , b=1)
-       BRANCH    coverage : 2 tests (1,1) and (1,-1)
-       CONDITION coverage : cases making a>0 both T and F, and
-                            b>0 both T and F
+      STATEMENT coverage : 1 test  (a=1 , b=1)
+      BRANCH    coverage : 2 tests (1,1) and (1,-1)
+      CONDITION coverage : cases making a>0 both T and F, and
+                           b>0 both T and F
 
-       COVERAGE CRITERIA
-         STATEMENT  every line executed once
-         BRANCH     every if takes both paths
-         PATH       every route through the code
-         LOOP       0 iterations , 1 , and many
-    ```
+      COVERAGE CRITERIA
+        STATEMENT  every line executed once
+        BRANCH     every if takes both paths
+        PATH       every route through the code
+        LOOP       0 iterations , 1 , and many
+   ```
 
-    - The decisive point: `white box testing cannot detect a missing requirement` — a feature never coded has no code to cover, so even full coverage says nothing about it. `Black box testing cannot detect dead code` or an unexercised branch. They are complements, not alternatives; `grey box` testing, with partial knowledge of the architecture and database, sits between them and is used heavily in security and API testing.
+   - The decisive point: `white box testing cannot detect a missing requirement` — a feature never coded has no code to cover, so even full coverage says nothing about it. `Black box testing cannot detect dead code` or an unexercised branch. They are complements, not alternatives; `grey box` testing, with partial knowledge of the architecture and database, sits between them and is used heavily in security and API testing.
 
    Visible code or not
    ![A program under black-box test, its internal structure hidden from the tester](images/black-box-testing-gfg.webp)
@@ -4952,105 +4952,105 @@ Answer: Difference between black box and white box testing
 
 Answer: The test program below drives the sorting function and checks `two properties` on every case: the result is in order, and it contains exactly the same elements as the input. Order alone is not enough — a function that returns all zeros is "sorted" but wrong.
 
-    ```c
-    #include <stdio.h>
-    #include <stdlib.h>
-    #include <string.h>
+   ```c
+   #include <stdio.h>
+   #include <stdlib.h>
+   #include <string.h>
 
-    /* the function under test */
-    void sortArray(int a[], int n) {
-        for (int i = 0; i < n - 1; i++)
-            for (int j = 0; j < n - 1 - i; j++)
-                if (a[j] > a[j + 1]) {
-                    int t = a[j]; a[j] = a[j + 1]; a[j + 1] = t;
-                }
-    }
+   /* the function under test */
+   void sortArray(int a[], int n) {
+       for (int i = 0; i < n - 1; i++)
+           for (int j = 0; j < n - 1 - i; j++)
+               if (a[j] > a[j + 1]) {
+                   int t = a[j]; a[j] = a[j + 1]; a[j + 1] = t;
+               }
+   }
 
-    /* property 1 : non-decreasing order */
-    int isSorted(int a[], int n) {
-        for (int i = 0; i < n - 1; i++)
-            if (a[i] > a[i + 1]) return 0;
-        return 1;
-    }
+   /* property 1 : non-decreasing order */
+   int isSorted(int a[], int n) {
+       for (int i = 0; i < n - 1; i++)
+           if (a[i] > a[i + 1]) return 0;
+       return 1;
+   }
 
-    int cmp(const void *x, const void *y) {
-        int a = *(int *)x, b = *(int *)y;
-        return (a > b) - (a < b);      /* not a - b : that overflows */
-    }
+   int cmp(const void *x, const void *y) {
+       int a = *(int *)x, b = *(int *)y;
+       return (a > b) - (a < b);      /* not a - b : that overflows */
+   }
 
-    /* property 2 : same elements, same multiplicities */
-    int isPermutation(int in[], int out[], int n) {
-        int *p = malloc(n * sizeof(int)), *q = malloc(n * sizeof(int));
-        memcpy(p, in,  n * sizeof(int));
-        memcpy(q, out, n * sizeof(int));
-        qsort(p, n, sizeof(int), cmp);
-        qsort(q, n, sizeof(int), cmp);
-        int ok = memcmp(p, q, n * sizeof(int)) == 0;
-        free(p); free(q);
-        return ok;
-    }
+   /* property 2 : same elements, same multiplicities */
+   int isPermutation(int in[], int out[], int n) {
+       int *p = malloc(n * sizeof(int)), *q = malloc(n * sizeof(int));
+       memcpy(p, in,  n * sizeof(int));
+       memcpy(q, out, n * sizeof(int));
+       qsort(p, n, sizeof(int), cmp);
+       qsort(q, n, sizeof(int), cmp);
+       int ok = memcmp(p, q, n * sizeof(int)) == 0;
+       free(p); free(q);
+       return ok;
+   }
 
-    int runTest(char *name, int in[], int n) {
-        int *copy = malloc(n * sizeof(int) + 1);
-        memcpy(copy, in, n * sizeof(int));
-        sortArray(copy, n);
-        int pass = isSorted(copy, n) && isPermutation(in, copy, n);
-        printf("%-22s : %s\n", name, pass ? "PASS" : "FAIL");
-        free(copy);
-        return pass;
-    }
+   int runTest(char *name, int in[], int n) {
+       int *copy = malloc(n * sizeof(int) + 1);
+       memcpy(copy, in, n * sizeof(int));
+       sortArray(copy, n);
+       int pass = isSorted(copy, n) && isPermutation(in, copy, n);
+       printf("%-22s : %s\n", name, pass ? "PASS" : "FAIL");
+       free(copy);
+       return pass;
+   }
 
-    int main(void) {
-        int t1[] = {7, 2, 8, 1, 4};
-        int t2[] = {1, 2, 3, 4, 5};
-        int t3[] = {5, 4, 3, 2, 1};
-        int t4[] = {3, 3, 3, 3};
-        int t5[] = {99};
-        int t6[] = {-5, 0, -1, 8};
-        int t7[] = {2147483647, -2147483648, 0};
-        int total = 0, pass = 0;
+   int main(void) {
+       int t1[] = {7, 2, 8, 1, 4};
+       int t2[] = {1, 2, 3, 4, 5};
+       int t3[] = {5, 4, 3, 2, 1};
+       int t4[] = {3, 3, 3, 3};
+       int t5[] = {99};
+       int t6[] = {-5, 0, -1, 8};
+       int t7[] = {2147483647, -2147483648, 0};
+       int total = 0, pass = 0;
 
-        pass += runTest("random order",      t1, 5); total++;
-        pass += runTest("already sorted",    t2, 5); total++;
-        pass += runTest("reverse sorted",    t3, 5); total++;
-        pass += runTest("all duplicates",    t4, 4); total++;
-        pass += runTest("single element",    t5, 1); total++;
-        pass += runTest("negative numbers",  t6, 4); total++;
-        pass += runTest("INT_MIN / INT_MAX", t7, 3); total++;
-        pass += runTest("empty array",       t1, 0); total++;
+       pass += runTest("random order",      t1, 5); total++;
+       pass += runTest("already sorted",    t2, 5); total++;
+       pass += runTest("reverse sorted",    t3, 5); total++;
+       pass += runTest("all duplicates",    t4, 4); total++;
+       pass += runTest("single element",    t5, 1); total++;
+       pass += runTest("negative numbers",  t6, 4); total++;
+       pass += runTest("INT_MIN / INT_MAX", t7, 3); total++;
+       pass += runTest("empty array",       t1, 0); total++;
 
-        printf("\n%d of %d tests passed\n", pass, total);
-        return pass == total ? 0 : 1;
-    }
-    ```
+       printf("\n%d of %d tests passed\n", pass, total);
+       return pass == total ? 0 : 1;
+   }
+   ```
 
-    Output when run
-    ```
-       random order           : PASS
-       already sorted         : PASS
-       reverse sorted         : PASS
-       all duplicates         : PASS
-       single element         : PASS
-       negative numbers       : PASS
-       INT_MIN / INT_MAX      : PASS
-       empty array            : PASS
+   Output when run
+   ```
+      random order           : PASS
+      already sorted         : PASS
+      reverse sorted         : PASS
+      all duplicates         : PASS
+      single element         : PASS
+      negative numbers       : PASS
+      INT_MIN / INT_MAX      : PASS
+      empty array            : PASS
 
-       8 of 8 tests passed
-    ```
+      8 of 8 tests passed
+   ```
 
-    Why these test cases
-    ```
-       random order      the ordinary case
-       already sorted    a badly written loop can UNDO a sorted array
-       reverse sorted    the WORST case - every element must move
-       all duplicates    exposes  >=  written where  >  was meant
-       single element    n = 1 : the loop must not execute
-       empty array       n = 0 : the commonest crash, since n-1 = -1
-       negative numbers  exposes code assuming non-negative values
-       INT_MIN / INT_MAX exposes a comparator written as  a - b
-    ```
-    - The two checks are jointly necessary: `isSorted` alone accepts a function returning all zeros, and `isPermutation` alone accepts a function that does nothing. Either one on its own is not a test.
-    - The boundary cases `n = 0` and `n = 1` are the ones that actually find defects in real sorting code, because `n - 1` in the loop bound becomes `-1` when `n` is zero. Any test suite for a sorting routine that omits the empty array is incomplete.
+   Why these test cases
+   ```
+      random order      the ordinary case
+      already sorted    a badly written loop can UNDO a sorted array
+      reverse sorted    the WORST case - every element must move
+      all duplicates    exposes  >=  written where  >  was meant
+      single element    n = 1 : the loop must not execute
+      empty array       n = 0 : the commonest crash, since n-1 = -1
+      negative numbers  exposes code assuming non-negative values
+      INT_MIN / INT_MAX exposes a comparator written as  a - b
+   ```
+   - The two checks are jointly necessary: `isSorted` alone accepts a function returning all zeros, and `isPermutation` alone accepts a function that does nothing. Either one on its own is not a test.
+   - The boundary cases `n = 0` and `n = 1` are the ones that actually find defects in real sorting code, because `n - 1` in the loop bound becomes `-1` when `n` is zero. Any test suite for a sorting routine that omits the empty array is incomplete.
 
 ## UML Diagrams (Class, Use Case, Sequence) (14)
 
@@ -5123,21 +5123,21 @@ Answer:
 Answer:
 
    ```
-                   ONLINE BANKING SYSTEM
-        +--------------------------------------------+
-        |                                            |
-        |         (        Login        )            |
-   O    |                                            |    O
-  /|\---+-------> (   View Balance   )               |   /|\
-  / \   |                                            +----+----
- Customer        (  Transfer Funds  )                |   / \
-        |                                            | Bank Admin
-        |         ( Manage Accounts ) <--------------+
-        |                                            |
-        +--------------------------------------------+
+                     ONLINE BANKING SYSTEM
+          +--------------------------------------------+
+          |                                            |
+          |         (        Login        )            |
+     O    |                                            |    O
+    /|\---+-------> (   View Balance   )               |   /|\
+    / \   |                                            +----+----
+   Customer        (  Transfer Funds  )                |   / \
+          |                                            | Bank Admin
+          |         ( Manage Accounts ) <--------------+
+          |                                            |
+          +--------------------------------------------+
 
-   Customer    -> Login, View Balance, Transfer Funds
-   Bank Admin  -> Login, Manage Accounts
+     Customer    -> Login, View Balance, Transfer Funds
+     Bank Admin  -> Login, Manage Accounts
    ```
 
    *The stick figures are actors (outside the system), the ovals are use cases (what the system does for them), and the rectangle is the system boundary.*
@@ -5180,21 +5180,21 @@ Answer:
 Answer:
 
    ```
-                      ONLINE SHOPPING SYSTEM
-        +-------------------------------------------------+
-        |                                                 |
-        |   ( Browse Catalog )                            |
-   O    |                                                 |
-  /|\---+-> (   Check Out   )                             |
-  / \   |          :                                      |
- Customer |        : <<include>>                          |
-        |          +--> ( Enter Shipping Info )           |
-        |          +--> ( View Pricing )                  |
-        |          +--> ( Enter Payment Info )            |
-        |                        |                        |
-        |                        v                        |
-        |              ( Authorize Purchase )             |
-        +-------------------------------------------------+
+                        ONLINE SHOPPING SYSTEM
+          +-------------------------------------------------+
+          |                                                 |
+          |   ( Browse Catalog )                            |
+     O    |                                                 |
+    /|\---+-> (   Check Out   )                             |
+    / \   |          :                                      |
+   Customer |        : <<include>>                          |
+          |          +--> ( Enter Shipping Info )           |
+          |          +--> ( View Pricing )                  |
+          |          +--> ( Enter Payment Info )            |
+          |                        |                        |
+          |                        v                        |
+          |              ( Authorize Purchase )             |
+          +-------------------------------------------------+
    ```
 
    *`<<include>>` means the base use case **always** runs the included one — checking out is not possible without shipping details, pricing and payment details. A dotted arrow is used for include and extend; a solid line joins an actor to a use case.*
@@ -5418,21 +5418,21 @@ Answer:
 Answer: (Answered in English, as required for IT topics.)
 
    ```
-                  LIBRARY MANAGEMENT SYSTEM
-        +---------------------------------------------+
-        |                                             |
-        |        (   Search Book   )                  |
-   O    |                                             |    O
-  /|\---+------> (   Borrow Book  ) <-----------------+---/|\
-  / \   |                                             |   / \
- Member |        (   Return Book  )                   | Librarian
-        |                                             |
-        |        ( Add / Remove Book ) <--------------+
-        |                                             |
-        +---------------------------------------------+
+                    LIBRARY MANAGEMENT SYSTEM
+          +---------------------------------------------+
+          |                                             |
+          |        (   Search Book   )                  |
+     O    |                                             |    O
+    /|\---+------> (   Borrow Book  ) <-----------------+---/|\
+    / \   |                                             |   / \
+   Member |        (   Return Book  )                   | Librarian
+          |                                             |
+          |        ( Add / Remove Book ) <--------------+
+          |                                             |
+          +---------------------------------------------+
 
-   Member     -> Search Book, Borrow Book, Return Book
-   Librarian  -> Borrow Book (issues it), Add / Remove Book
+     Member     -> Search Book, Borrow Book, Return Book
+     Librarian  -> Borrow Book (issues it), Add / Remove Book
    ```
 
    *Both actors are joined to "Borrow Book" because the member requests it and the librarian performs it — one use case may have more than one actor.*
@@ -5661,28 +5661,28 @@ Answer: (Answered in English, as required for IT topics.)
     Answer:
 
     ```
-                          ATM SYSTEM
-         +---------------------------------------------+
-         |                                             |
-         |   ( Insert Card & Enter PIN )               |
-    O    |                                             |
-   /|\---+-> (    Withdraw Cash    ) -----------+      |
-   / \   |                                      |      |
- Customer|   (    Check Balance    ) -----------+----> [ Bank System ]
-         |                                      |      |
-         |   (    Deposit Cash     ) -----------+      |
-         |                                             |
-         |   (  Print Mini Statement )                 |
-         +---------------------------------------------+
+                             ATM SYSTEM
+            +---------------------------------------------+
+            |                                             |
+            |   ( Insert Card & Enter PIN )               |
+       O    |                                             |
+      /|\---+-> (    Withdraw Cash    ) -----------+      |
+      / \   |                                      |      |
+    Customer|   (    Check Balance    ) -----------+----> [ Bank System ]
+            |                                      |      |
+            |   (    Deposit Cash     ) -----------+      |
+            |                                             |
+            |   (  Print Mini Statement )                 |
+            +---------------------------------------------+
 
-    Customer    -> all five use cases
-    Bank System -> Withdraw Cash, Check Balance, Deposit Cash
-                   (a secondary actor: it must authorise the money movement)
+      Customer    -> all five use cases
+      Bank System -> Withdraw Cash, Check Balance, Deposit Cash
+                     (a secondary actor: it must authorise the money movement)
     ```
 
-    *The Bank System is drawn on the right because it is a **secondary actor** — the ATM calls it, not the other way round. "Insert Card & Enter PIN" is usually `<<include>>`d by every other transaction.*
+   *The Bank System is drawn on the right because it is a **secondary actor** — the ATM calls it, not the other way round. "Insert Card & Enter PIN" is usually `<<include>>`d by every other transaction.*
 
-    The actors
+   The actors
 
 | Actor | Type | Why |
 |---|---|---|
@@ -5690,7 +5690,7 @@ Answer: (Answered in English, as required for IT topics.)
 | **Bank System** | secondary | the ATM calls it to authenticate and to move money; it never starts anything |
 | **Bank technician** | primary (optional) | refills cash, collects deposits, runs diagnostics |
 
-    The use cases
+   The use cases
 
 | Use case | What happens |
 |---|---|
@@ -5702,15 +5702,15 @@ Answer: (Answered in English, as required for IT topics.)
 | **Change PIN** | set a new PIN after verifying the old one |
 | **Transfer Funds** | move money to another account in the same bank |
 
-    Relationships worth drawing
-    - **`<<include>>`** — Withdraw Cash, Check Balance, Deposit Cash and Print Mini Statement all `<<include>>` **Authenticate (Insert Card & Enter PIN)**. None of them can run without it, which is the test for *include*.
-    - **`<<extend>>`** — **Print Receipt** `<<extend>>`s Withdraw Cash: it happens only if the customer asks for one.
-    - Every money use case is associated with the **Bank System**, because the ATM cannot authorise a debit on its own.
+   Relationships worth drawing
+   - **`<<include>>`** — Withdraw Cash, Check Balance, Deposit Cash and Print Mini Statement all `<<include>>` **Authenticate (Insert Card & Enter PIN)**. None of them can run without it, which is the test for *include*.
+   - **`<<extend>>`** — **Print Receipt** `<<extend>>`s Withdraw Cash: it happens only if the customer asks for one.
+   - Every money use case is associated with the **Bank System**, because the ATM cannot authorise a debit on its own.
 
-    Points to note
-    - Drawing **Authenticate** as a separate `<<include>>`d use case instead of repeating it in every transaction is exactly the kind of reuse the notation is for.
-    - Actors stay **outside** the boundary rectangle; use cases stay **inside**.
-    - Exception paths — wrong PIN three times, insufficient balance, machine out of cash — belong in the **written** use case description, not as extra ovals.
+   Points to note
+   - Drawing **Authenticate** as a separate `<<include>>`d use case instead of repeating it in every transaction is exactly the kind of reuse the notation is for.
+   - Actors stay **outside** the boundary rectangle; use cases stay **inside**.
+   - Exception paths — wrong PIN three times, insufficient balance, machine out of cash — belong in the **written** use case description, not as extra ovals.
 
    The symbols to use
    ![Use case diagram notation — actors, use cases, system boundary, and include and extend relationships](images/use-case-notations-gfg.webp)
@@ -5752,37 +5752,37 @@ Answer: (Answered in English, as required for IT topics.)
 | **Composite** | an object that **holds a list of Components** and implements `operation()` by calling `operation()` on each child |
 | **Client** | talks only to `Component`, and never needs to know which kind it is holding |
 
-    The two relationships to notice
-    - `Leaf` and `Composite` both **realise** `Component` — dashed line with a hollow triangle.
-    - `Composite` **aggregates** `Component` — a hollow diamond, because the children are themselves `Component`s. **This loop back to the interface is what creates the tree.**
+   The two relationships to notice
+   - `Leaf` and `Composite` both **realise** `Component` — dashed line with a hollow triangle.
+   - `Composite` **aggregates** `Component` — a hollow diamond, because the children are themselves `Component`s. **This loop back to the interface is what creates the tree.**
 
-    Code sketch
-    ```java
-    interface Component { void operation(); }
+   Code sketch
+   ```java
+   interface Component { void operation(); }
 
-    class Leaf implements Component {
-        private String name;
-        Leaf(String name) { this.name = name; }
-        public void operation() { System.out.println("Leaf: " + name); }
-    }
+   class Leaf implements Component {
+       private String name;
+       Leaf(String name) { this.name = name; }
+       public void operation() { System.out.println("Leaf: " + name); }
+   }
 
-    class Composite implements Component {
-        private List<Component> children = new ArrayList<>();
-        public void add(Component c)    { children.add(c); }
-        public void remove(Component c) { children.remove(c); }
-        public void operation() {
-            for (Component c : children) c.operation();   // same call on every child
-        }
-    }
-    ```
+   class Composite implements Component {
+       private List<Component> children = new ArrayList<>();
+       public void add(Component c)    { children.add(c); }
+       public void remove(Component c) { children.remove(c); }
+       public void operation() {
+           for (Component c : children) c.operation();   // same call on every child
+       }
+   }
+   ```
 
-    The classic example — a file system
-    - `File` is the **Leaf**, `Folder` is the **Composite**, and `getSize()` is the `operation()`. Asking a folder for its size makes it ask each child for its size; a child that is a file answers directly, a child that is a folder recurses. The client writes **one** line of code for both.
+   The classic example — a file system
+   - `File` is the **Leaf**, `Folder` is the **Composite**, and `getSize()` is the `operation()`. Asking a folder for its size makes it ask each child for its size; a child that is a file answers directly, a child that is a folder recurses. The client writes **one** line of code for both.
 
-    Points to note
-    - The whole benefit is **uniformity**: the client has no `if (isFolder)` test anywhere.
-    - Other real uses: GUI containers holding widgets and other containers, and an organisation chart of managers and employees.
-    - `add()` and `remove()` can be declared in `Component` for full transparency (but then `Leaf` must refuse them), or only in `Composite` for full type safety. Both designs appear in textbooks.
+   Points to note
+   - The whole benefit is **uniformity**: the client has no `if (isFolder)` test anywhere.
+   - Other real uses: GUI containers holding widgets and other containers, and an organisation chart of managers and employees.
+   - `add()` and `remove()` can be declared in `Component` for full transparency (but then `Leaf` must refuse them), or only in `Composite` for full type safety. Both designs appear in textbooks.
 
 13. **Write the use cases of withdrawing money for ATM card.** *[Agrani Bank Ltd. Officer (ICT) 2017 compact it 1223-1224 (ET: N/A)]*
 
@@ -5798,25 +5798,25 @@ Answer: (Answered in English, as required for IT topics.)
 | **Post-condition (success)** | cash dispensed, account debited by the same amount, transaction recorded, card returned |
 | **Trigger** | the customer inserts the card |
 
-    Main success scenario
-    ```
-    1. The customer inserts the ATM card.
-    2. The system reads the card and asks for the PIN.
-    3. The customer enters the PIN.
-    4. The system sends card and PIN to the Bank System, which authenticates them.
-    5. The system displays the transaction menu.
-    6. The customer selects "Withdraw Cash".
-    7. The system asks for the amount.
-    8. The customer enters the amount.
-    9. The system checks the amount against the account balance, the daily
-       withdrawal limit, and the cash available in the machine.
+   Main success scenario
+   ```
+   1. The customer inserts the ATM card.
+   2. The system reads the card and asks for the PIN.
+   3. The customer enters the PIN.
+   4. The system sends card and PIN to the Bank System, which authenticates them.
+   5. The system displays the transaction menu.
+   6. The customer selects "Withdraw Cash".
+   7. The system asks for the amount.
+   8. The customer enters the amount.
+   9. The system checks the amount against the account balance, the daily
+      withdrawal limit, and the cash available in the machine.
    10. The Bank System authorises the debit.
    11. The system dispenses the cash and debits the account.
    12. The system asks whether a receipt is wanted, and prints it if so.
    13. The system ejects the card and returns to the idle screen.
-    ```
+   ```
 
-    Alternative and exception flows
+   Alternative and exception flows
 
 | # | Condition | What the system does |
 |---|---|---|
@@ -5830,38 +5830,38 @@ Answer: (Answered in English, as required for IT topics.)
 | — | Customer presses Cancel at any step | return the card and end the transaction with no debit |
 | — | Customer does not take the cash or the card | the machine retracts it after a timeout and logs it |
 
-    Related use cases
-    - `<<include>>` **Authenticate Card and PIN** — every ATM transaction needs it.
-    - `<<extend>>` **Print Receipt** — optional, only if the customer asks.
+   Related use cases
+   - `<<include>>` **Authenticate Card and PIN** — every ATM transaction needs it.
+   - `<<extend>>` **Print Receipt** — optional, only if the customer asks.
 
-    Points to note
-    - The rule that matters most: **debit and dispense must be one atomic transaction.** If either half fails, the other must be reversed — step 11a above.
-    - A use case must cover its **exception paths**. Listing only the happy path (steps 1–13) loses most of the marks.
-    - The use case describes **what** the system does, never how the screens or database tables are built.
+   Points to note
+   - The rule that matters most: **debit and dispense must be one atomic transaction.** If either half fails, the other must be reversed — step 11a above.
+   - A use case must cover its **exception paths**. Listing only the happy path (steps 1–13) loses most of the marks.
+   - The use case describes **what** the system does, never how the screens or database tables are built.
 
 14. **Draw a high level use case diagram: Use case diagram for a visitor who want to login a page by using username password.** *[DESCO Assistant Engineer (CSE) 2016 compact it 1268 (ET: N/A)]*
 
     Answer:
 
     ```
-                        LOGIN SYSTEM
-         +------------------------------------------------+
-         |                                                |
-    O    |   ( Enter Username & Password )                |
-   /|\---+------------> |                                 |
-   / \   |              v                                 |
- Visitor |   (    Validate Credentials    )               |
-         |         /              \                       |
-         |   valid/                \invalid               |
-         |       v                  v                     |
-         |  ( Access Granted )  ( Access Denied )         |
-         |                                                |
-         +------------------------------------------------+
+                            LOGIN SYSTEM
+             +------------------------------------------------+
+             |                                                |
+        O    |   ( Enter Username & Password )                |
+     /|\---+------------> |                                 |
+     / \   |              v                                 |
+    Visitor |   (    Validate Credentials    )               |
+           |         /              \                       |
+           |   valid/                \invalid               |
+           |       v                  v                     |
+           |  ( Access Granted )  ( Access Denied )         |
+           |                                                |
+           +------------------------------------------------+
     ```
 
-    *At a "high level" the diagram shows only what the visitor can do and the two possible outcomes — no screens, no database tables and no error codes.*
+   *At a "high level" the diagram shows only what the visitor can do and the two possible outcomes — no screens, no database tables and no error codes.*
 
-    The elements
+   The elements
 
 | Element | In this diagram |
 |---|---|
@@ -5870,22 +5870,22 @@ Answer: (Answered in English, as required for IT topics.)
 | **Use cases** | Enter Username & Password, Validate Credentials, Access Granted, Access Denied |
 | **Association** | the solid line from Visitor to "Enter Username & Password" |
 
-    What "high level" means here
-    - A **high-level** use case diagram shows only the actor, the system boundary and the main goals. It deliberately leaves out screens, field names, database tables, error codes and the order of steps.
-    - So the whole login is **one goal** — "log in" — with two possible outcomes. Showing session tokens, password hashing or a lockout counter would be a **low-level** diagram and would be wrong for this question.
+   What "high level" means here
+   - A **high-level** use case diagram shows only the actor, the system boundary and the main goals. It deliberately leaves out screens, field names, database tables, error codes and the order of steps.
+   - So the whole login is **one goal** — "log in" — with two possible outcomes. Showing session tokens, password hashing or a lockout counter would be a **low-level** diagram and would be wrong for this question.
 
-    The flow in words
-    - The visitor enters a username and password → the system validates them against the stored (hashed) credentials → **valid**: access is granted and the visitor reaches the protected page; **invalid**: access is denied and the visitor is asked to try again.
+   The flow in words
+   - The visitor enters a username and password → the system validates them against the stored (hashed) credentials → **valid**: access is granted and the visitor reaches the protected page; **invalid**: access is denied and the visitor is asked to try again.
 
-    Extensions a fuller diagram would add
-    - `<<extend>>` **Forgot Password** — only when the visitor clicks that link.
-    - `<<extend>>` **Lock Account** — only after a set number of failed attempts.
-    - `<<include>>` **Log the attempt** — performed on every login, successful or not.
+   Extensions a fuller diagram would add
+   - `<<extend>>` **Forgot Password** — only when the visitor clicks that link.
+   - `<<extend>>` **Lock Account** — only after a set number of failed attempts.
+   - `<<include>>` **Log the attempt** — performed on every login, successful or not.
 
-    Points to note
-    - Keep actors **outside** the boundary and use cases **inside**.
-    - A use case diagram shows **no sequence and no decision logic**. The valid/invalid split above is a readability aid; strictly, the two outcomes belong in the written use case description or in an **activity diagram**.
-    - Name each use case with a **verb phrase** stating a goal.
+   Points to note
+   - Keep actors **outside** the boundary and use cases **inside**.
+   - A use case diagram shows **no sequence and no decision logic**. The valid/invalid split above is a readability aid; strictly, the two outcomes belong in the written use case description or in an **activity diagram**.
+   - Name each use case with a **verb phrase** stating a goal.
 
 ## Software Architecture & Design Patterns (MVC) (13)
 
@@ -6389,12 +6389,12 @@ Answer: (Answered in English, as required for IT topics.)
 | 9 | **Easier onboarding** | the folder structure is standard, so a new developer knows where to look |
 | 10 | **SEO-friendly URLs** | MVC frameworks route clean URLs by default |
 
-    Disadvantages, in one line
-    - Too heavy for a very small application, needs planning up front, and has a learning curve.
+   Disadvantages, in one line
+   - Too heavy for a very small application, needs planning up front, and has a learning curve.
 
-    Points to note
-    - Frameworks built on it: **Laravel, CodeIgniter** (PHP), **Django** (Python, called MVT), **Spring MVC** (Java), **ASP.NET MVC**, **Ruby on Rails**.
-    - The rule that holds it together: the **View never talks to the Model directly**.
+   Points to note
+   - Frameworks built on it: **Laravel, CodeIgniter** (PHP), **Django** (Python, called MVT), **Spring MVC** (Java), **ASP.NET MVC**, **Ruby on Rails**.
+   - The rule that holds it together: the **View never talks to the Model directly**.
 
    MVC কাঠামো
    ![The MVC pattern with model, view and controller and the flow of a request between them](images/mvc-architecture.webp)
@@ -6414,33 +6414,33 @@ Answer: (Answered in English, as required for IT topics.)
 | **View** | the user interface; display only | the balance page, the transfer form, the statement template |
 | **Controller** | receives input, decides what to do, picks the View | `transfer()`, `login()`, `showStatement()` |
 
-    How one request travels
-    ```
-    1. user acts on the VIEW
-    2. the VIEW hands the input to the CONTROLLER
-    3. the CONTROLLER updates or queries the MODEL
-    4. the MODEL applies the business rules and returns the result
-    5. the CONTROLLER chooses a VIEW and gives it the data
-    6. the VIEW renders the page back to the user
-    ```
+   How one request travels
+   ```
+   1. user acts on the VIEW
+   2. the VIEW hands the input to the CONTROLLER
+   3. the CONTROLLER updates or queries the MODEL
+   4. the MODEL applies the business rules and returns the result
+   5. the CONTROLLER chooses a VIEW and gives it the data
+   6. the VIEW renders the page back to the user
+   ```
 
-    Advantages
-    - **Separation of concerns** — the single biggest benefit. Each part has one job, so a change to the page design does not touch the interest calculation.
-    - **Cleaner, more maintainable code**, with a predictable place for everything.
-    - **Faster parallel development** — the UI team and the logic team work at the same time.
-    - **Reusability** — the same Model can drive a web page, a mobile app and a public API.
-    - **Easier testing** — the business logic in the Model is unit-testable without any UI.
-    - **Multiple views of one Model** — table, chart and PDF from the same data.
-    - **Better security** — input validation and authorisation sit in one layer, so a check cannot be forgotten on one page.
-    - **Framework support** — routing, ORM, validation and templating all come ready-made.
-    - **Easier onboarding**, because the structure is a standard one every developer recognises.
+   Advantages
+   - **Separation of concerns** — the single biggest benefit. Each part has one job, so a change to the page design does not touch the interest calculation.
+   - **Cleaner, more maintainable code**, with a predictable place for everything.
+   - **Faster parallel development** — the UI team and the logic team work at the same time.
+   - **Reusability** — the same Model can drive a web page, a mobile app and a public API.
+   - **Easier testing** — the business logic in the Model is unit-testable without any UI.
+   - **Multiple views of one Model** — table, chart and PDF from the same data.
+   - **Better security** — input validation and authorisation sit in one layer, so a check cannot be forgotten on one page.
+   - **Framework support** — routing, ORM, validation and templating all come ready-made.
+   - **Easier onboarding**, because the structure is a standard one every developer recognises.
 
-    Disadvantages, briefly
-    - Unnecessary complexity for a very small site; more files to navigate; a learning curve for beginners.
+   Disadvantages, briefly
+   - Unnecessary complexity for a very small site; more files to navigate; a learning curve for beginners.
 
-    Points to note
-    - Examples of MVC frameworks: **Laravel, CodeIgniter, Django, Spring MVC, ASP.NET MVC, Ruby on Rails**.
-    - Keep the controller **thin**. Once a controller starts holding business rules, the separation is already broken.
+   Points to note
+   - Examples of MVC frameworks: **Laravel, CodeIgniter, Django, Spring MVC, ASP.NET MVC, Ruby on Rails**.
+   - Keep the controller **thin**. Once a controller starts holding business rules, the separation is already broken.
 
    কাঠামোটি দেখে নিন
    ![Model, view and controller with the request flowing from the user through the controller to the model and back out through the view](images/mvc-architecture.webp)
@@ -6463,28 +6463,28 @@ Answer: (Answered in English, as required for IT topics.)
 | **View** | displays the Model's data and passes the user's input onward; it is **passive** | change data or hold business rules |
 | **Controller** | interprets the input, updates the Model, selects the View to render | hold business rules or format output |
 
-    The pattern, step by step
-    ```
-    1. the user acts on the VIEW
-    2. the VIEW sends the input to the CONTROLLER
-    3. the CONTROLLER updates the MODEL
-    4. the MODEL notifies the VIEW that the data changed
-    5. the VIEW asks the MODEL for the data it needs
-    6. the VIEW renders the updated page to the user
-    ```
+   The pattern, step by step
+   ```
+   1. the user acts on the VIEW
+   2. the VIEW sends the input to the CONTROLLER
+   3. the CONTROLLER updates the MODEL
+   4. the MODEL notifies the VIEW that the data changed
+   5. the VIEW asks the MODEL for the data it needs
+   6. the VIEW renders the updated page to the user
+   ```
 
-    Why it is used
-    - **Separation of concerns** → maintainable code.
-    - **Parallel development** → UI and logic teams work at the same time.
-    - **Testability** → the Model is unit-testable without a UI.
-    - **Reusability** → one Model serves a web page, a mobile app and an API.
+   Why it is used
+   - **Separation of concerns** → maintainable code.
+   - **Parallel development** → UI and logic teams work at the same time.
+   - **Testability** → the Model is unit-testable without a UI.
+   - **Reusability** → one Model serves a web page, a mobile app and an API.
 
-    Limitations
-    - Too much structure for a tiny application; needs design effort up front; a learning curve.
+   Limitations
+   - Too much structure for a tiny application; needs design effort up front; a learning curve.
 
-    Points to note
-    - Used by **Laravel, CodeIgniter, Django, Spring MVC, ASP.NET MVC** and **Ruby on Rails**.
-    - Related patterns: **MVP**, where a Presenter does all the work and the View is completely passive, and **MVVM**, which adds two-way data binding through a ViewModel.
+   Points to note
+   - Used by **Laravel, CodeIgniter, Django, Spring MVC, ASP.NET MVC** and **Ruby on Rails**.
+   - Related patterns: **MVP**, where a Presenter does all the work and the View is completely passive, and **MVVM**, which adds two-way data binding through a ViewModel.
 
 13. **Explain desin pattern MVC with appropriate figure.** *[NESCO Manager (Software) 2018 compact it 1209 (ET: N/A)]*
 
@@ -6523,16 +6523,16 @@ Answer: (Answered in English, as required for IT topics.)
 | **View** | templates, layout, formatting | business rules, database queries |
 | **Controller** | routing, input validation, session handling, choosing a View | business rules, output formatting |
 
-    Why this separation is valuable
-    - A redesign of the page touches only the **View**.
-    - A change to a business rule touches only the **Model**.
-    - The Model can be **unit-tested** with no browser.
-    - **One Model, many Views** — web, mobile and API share the same rules.
-    - UI and logic developers can work **in parallel**.
+   Why this separation is valuable
+   - A redesign of the page touches only the **View**.
+   - A change to a business rule touches only the **Model**.
+   - The Model can be **unit-tested** with no browser.
+   - **One Model, many Views** — web, mobile and API share the same rules.
+   - UI and logic developers can work **in parallel**.
 
-    Points to note
-    - The invariant that makes it work: **the View never changes the Model, and the Model never knows the View.**
-    - Implemented by **Laravel, Django, Spring MVC, ASP.NET MVC** and **Ruby on Rails**.
+   Points to note
+   - The invariant that makes it work: **the View never changes the Model, and the Model never knows the View.**
+   - Implemented by **Laravel, Django, Spring MVC, ASP.NET MVC** and **Ruby on Rails**.
 
    MVC with its figure
    ![MVC with the controller handling user requests, the model managing data, and the view rendering the response](images/mvc-architecture.webp)
@@ -8430,6 +8430,6 @@ Answer:
 | **Structural** | composition of classes and objects | Adapter, Decorator, Facade, Composite, Proxy |
 | **Behavioural** | communication between objects | Observer, Strategy, Command, Template Method, Iterator |
 
-    Points to note
-    - Advantages of using patterns: proven solutions, a **shared vocabulary** across the team, faster development, and code that is easier to extend and maintain.
-    - A pattern used where it is not needed only adds classes and indirection. Use one when the problem it solves is actually present.
+   Points to note
+   - Advantages of using patterns: proven solutions, a **shared vocabulary** across the team, faster development, and code that is easier to extend and maintain.
+   - A pattern used where it is not needed only adds classes and indirection. Use one when the problem it solves is actually present.

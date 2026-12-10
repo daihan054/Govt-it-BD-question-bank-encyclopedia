@@ -605,20 +605,20 @@ Answer: A register is a very small, very fast storage location inside the CPU. I
 
 Answer: A computer generation means a stage of development in computer technology, marked by a major change in the ELECTRONIC COMPONENT used to build the processor. Each generation is faster, smaller, cheaper and more reliable than the one before it.
 
-    | Generation | Period | Main component | Language | Example |
-    |---|---|---|---|---|
-    | First | 1940-1956 | Vacuum tube | Machine language | ENIAC, UNIVAC, EDVAC |
-    | Second | 1956-1963 | Transistor | Assembly, COBOL, FORTRAN | IBM 1401, IBM 7094 |
-    | Third | 1964-1971 | Integrated Circuit (IC) | High-level languages, OS appears | IBM 360, PDP-8 |
-    | Fourth | 1971-1980 | Microprocessor (VLSI) | C, C++, GUI, networks | IBM PC, Apple II |
-    | Fifth | 1980-present | ULSI, AI | LISP, PROLOG, parallel processing | Modern PCs, IBM Watson |
+   | Generation | Period | Main component | Language | Example |
+   |---|---|---|---|---|
+   | First | 1940-1956 | Vacuum tube | Machine language | ENIAC, UNIVAC, EDVAC |
+   | Second | 1956-1963 | Transistor | Assembly, COBOL, FORTRAN | IBM 1401, IBM 7094 |
+   | Third | 1964-1971 | Integrated Circuit (IC) | High-level languages, OS appears | IBM 360, PDP-8 |
+   | Fourth | 1971-1980 | Microprocessor (VLSI) | C, C++, GUI, networks | IBM PC, Apple II |
+   | Fifth | 1980-present | ULSI, AI | LISP, PROLOG, parallel processing | Modern PCs, IBM Watson |
 
-    Key characteristics by generation
-    - First — huge machines filling a room, very high power use and heat, punch-card input, magnetic drum memory, extremely unreliable.
-    - Second — transistors replaced vacuum tubes, so machines became smaller, faster and far more reliable. Magnetic core memory appeared.
-    - Third — ICs packed many transistors on one chip. Keyboard and monitor replaced punch cards, and operating systems allowed multiprogramming.
-    - Fourth — the whole CPU fitted on one microprocessor chip. Personal computers, GUI, mouse and networking became normal.
-    - Fifth — focus shifted from raw speed to intelligence: AI, natural language, parallel processing and quantum research.
+   Key characteristics by generation
+   - First — huge machines filling a room, very high power use and heat, punch-card input, magnetic drum memory, extremely unreliable.
+   - Second — transistors replaced vacuum tubes, so machines became smaller, faster and far more reliable. Magnetic core memory appeared.
+   - Third — ICs packed many transistors on one chip. Keyboard and monitor replaced punch cards, and operating systems allowed multiprogramming.
+   - Fourth — the whole CPU fitted on one microprocessor chip. Personal computers, GUI, mouse and networking became normal.
+   - Fifth — focus shifted from raw speed to intelligence: AI, natural language, parallel processing and quantum research.
 
 15. **Question: Matching with Definition** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 437]]*
 
@@ -1248,22 +1248,22 @@ Answer:
 
 Answer:
 
-    | Point | Computer | Computer System |
-    |---|---|---|
-    | Meaning | The physical machine that processes data | The complete arrangement of hardware, software, data, people and procedures working together |
-    | Scope | Narrow — the device itself | Broad — the device plus everything needed to use it |
-    | Components | CPU, memory, input and output devices | Hardware + Software + Data + People (liveware) + Procedures |
-    | Can it work alone | No — hardware without software does nothing | Yes — it is a complete working unit |
-    | Example | A desktop CPU box | The whole banking system: servers, banking software, database, operators and operating rules |
+   | Point | Computer | Computer System |
+   |---|---|---|
+   | Meaning | The physical machine that processes data | The complete arrangement of hardware, software, data, people and procedures working together |
+   | Scope | Narrow — the device itself | Broad — the device plus everything needed to use it |
+   | Components | CPU, memory, input and output devices | Hardware + Software + Data + People (liveware) + Procedures |
+   | Can it work alone | No — hardware without software does nothing | Yes — it is a complete working unit |
+   | Example | A desktop CPU box | The whole banking system: servers, banking software, database, operators and operating rules |
 
-    The five elements of a computer system
-    - Hardware — the physical parts.
-    - Software — system and application programs.
-    - Data — the raw facts the system processes.
-    - People (liveware) — users, operators, programmers.
-    - Procedures — the documented rules for operating it.
+   The five elements of a computer system
+   - Hardware — the physical parts.
+   - Software — system and application programs.
+   - Data — the raw facts the system processes.
+   - People (liveware) — users, operators, programmers.
+   - Procedures — the documented rules for operating it.
 
-    - In short: a computer is a component; a computer system is the whole working solution.
+   - In short: a computer is a component; a computer system is the whole working solution.
 
 32. **Write down the full meaning of SMTP?** *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
 
@@ -1361,18 +1361,18 @@ Answer:
 
 Answer: OCR (Optical Character Recognition) is the technology that reads printed or handwritten TEXT from a scanned image and converts it into editable, machine-readable text.
 
-    | Point | OCR | OMR |
-    |---|---|---|
-    | Full form | Optical Character Recognition | Optical Mark Recognition |
-    | What it reads | Characters — letters, digits, words | Marks — filled bubbles, ticks in fixed positions |
-    | Output | Editable text | Position of the mark, mapped to an answer |
-    | Complexity | Complex, needs pattern recognition and often AI | Simple, only detects light and dark areas |
-    | Accuracy | Lower, affected by font and handwriting | Very high, since only presence of a mark matters |
-    | Speed | Slower | Very fast |
-    | Special paper | Not required | Requires a pre-printed form with fixed mark positions |
-    | Use | Scanning books, passport reading, number-plate recognition, cheque processing | MCQ answer sheets, ballot papers, surveys, attendance sheets |
+   | Point | OCR | OMR |
+   |---|---|---|
+   | Full form | Optical Character Recognition | Optical Mark Recognition |
+   | What it reads | Characters — letters, digits, words | Marks — filled bubbles, ticks in fixed positions |
+   | Output | Editable text | Position of the mark, mapped to an answer |
+   | Complexity | Complex, needs pattern recognition and often AI | Simple, only detects light and dark areas |
+   | Accuracy | Lower, affected by font and handwriting | Very high, since only presence of a mark matters |
+   | Speed | Slower | Very fast |
+   | Special paper | Not required | Requires a pre-printed form with fixed mark positions |
+   | Use | Scanning books, passport reading, number-plate recognition, cheque processing | MCQ answer sheets, ballot papers, surveys, attendance sheets |
 
-    - A third related technology is MICR (Magnetic Ink Character Recognition), used on bank cheques, which reads characters printed in magnetic ink.
+   - A third related technology is MICR (Magnetic Ink Character Recognition), used on bank cheques, which reads characters printed in magnetic ink.
 
 36. **১৬. পূর্ণরূপ লিখুন: HTTP, POP, ATM, PROM** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 670 (ET: N/A)]*
 
@@ -1398,43 +1398,43 @@ Answer: OCR (Optical Character Recognition) is the technology that reads printed
 
 Answer:
 
-    (i) RAM — Random Access Memory
-    - The main working memory of a computer. The CPU reads programs and data from it while running.
-    - Volatile — everything is lost when power is switched off.
-    - Two types: SRAM (fast, used for cache) and DRAM (slower, cheaper, used as main memory).
+   (i) RAM — Random Access Memory
+   - The main working memory of a computer. The CPU reads programs and data from it while running.
+   - Volatile — everything is lost when power is switched off.
+   - Two types: SRAM (fast, used for cache) and DRAM (slower, cheaper, used as main memory).
 
-    (ii) ROM — Read Only Memory
-    - Non-volatile memory whose contents survive power loss.
-    - Holds firmware such as the BIOS that starts the machine.
-    - Types: PROM (write once), EPROM (erased by UV light), EEPROM and flash (erased electrically).
+   (ii) ROM — Read Only Memory
+   - Non-volatile memory whose contents survive power loss.
+   - Holds firmware such as the BIOS that starts the machine.
+   - Types: PROM (write once), EPROM (erased by UV light), EEPROM and flash (erased electrically).
 
-    (iii) Primary key
-    - A column, or set of columns, that uniquely identifies each row of a table.
-    - Cannot be NULL and cannot repeat. A table has exactly one primary key.
-    - Example: `student_id` in a Student table.
+   (iii) Primary key
+   - A column, or set of columns, that uniquely identifies each row of a table.
+   - Cannot be NULL and cannot repeat. A table has exactly one primary key.
+   - Example: `student_id` in a Student table.
 
-    (iv) Foreign key
-    - A column in one table that refers to the primary key of another table, creating a link between them.
-    - Enforces referential integrity — a value must exist in the parent table.
-    - May be NULL and may repeat. Example: `dept_id` in an Employee table pointing to Department.
+   (iv) Foreign key
+   - A column in one table that refers to the primary key of another table, creating a link between them.
+   - Enforces referential integrity — a value must exist in the parent table.
+   - May be NULL and may repeat. Example: `dept_id` in an Employee table pointing to Department.
 
-    (v) Data
-    - Raw, unprocessed facts and figures with no meaning on their own, such as `45`, `Rahim`, `2024`.
-    - When data is processed and given context it becomes information — "Rahim scored 45 marks in 2024".
+   (v) Data
+   - Raw, unprocessed facts and figures with no meaning on their own, such as `45`, `Rahim`, `2024`.
+   - When data is processed and given context it becomes information — "Rahim scored 45 marks in 2024".
 
 38. **Write short answer on the following: (a) Plaintext (b) HTTP (c) Gateway used in \underline{\phantom{\text{Network}}} layer. (d) VIRUS full form (e) Who is the father of Computer? (f) What is Cyber security? (g) What is Malware? (h) Write the IEEE standards WiFi and WiMax. (i) Write two HTML empty tag.** *[CAAB Assistant Maintenance Engineer (AME) 2022 compact it 724 (ET: N/A)]*
 
 Answer:
 
-    - (a) Plaintext — the original readable message before encryption. After encryption it becomes ciphertext.
-    - (b) HTTP — HyperText Transfer Protocol; the application-layer protocol that transfers web pages, port 80. It is stateless and request-response based.
-    - (c) Gateway — operates at the Application layer (layer 7), the highest layer. It connects two networks that use completely different protocols and can translate between them. (A router works at layer 3, a switch at layer 2, a repeater at layer 1.)
-    - (d) VIRUS — Vital Information Resources Under Seize.
-    - (e) Father of Computer — Charles Babbage, for designing the Analytical Engine. (Alan Turing is called the father of modern computing and AI; John von Neumann gave the stored-program architecture.)
-    - (f) Cyber security — the practice of protecting computers, networks, programs and data from unauthorised access, attack and damage. Its three goals are the CIA triad: Confidentiality, Integrity and Availability.
-    - (g) Malware — malicious software written to damage or gain unauthorised access to a system. Types: virus, worm, trojan horse, ransomware, spyware, adware, rootkit.
-    - (h) IEEE standards — Wi-Fi is IEEE 802.11 (802.11a/b/g/n/ac/ax); WiMAX is IEEE 802.16.
-    - (i) Two HTML empty tags — `<br>` (line break) and `<img>` (image). Others: `<hr>`, `<input>`, `<meta>`, `<link>`. An empty tag has no closing tag and no content.
+   - (a) Plaintext — the original readable message before encryption. After encryption it becomes ciphertext.
+   - (b) HTTP — HyperText Transfer Protocol; the application-layer protocol that transfers web pages, port 80. It is stateless and request-response based.
+   - (c) Gateway — operates at the Application layer (layer 7), the highest layer. It connects two networks that use completely different protocols and can translate between them. (A router works at layer 3, a switch at layer 2, a repeater at layer 1.)
+   - (d) VIRUS — Vital Information Resources Under Seize.
+   - (e) Father of Computer — Charles Babbage, for designing the Analytical Engine. (Alan Turing is called the father of modern computing and AI; John von Neumann gave the stored-program architecture.)
+   - (f) Cyber security — the practice of protecting computers, networks, programs and data from unauthorised access, attack and damage. Its three goals are the CIA triad: Confidentiality, Integrity and Availability.
+   - (g) Malware — malicious software written to damage or gain unauthorised access to a system. Types: virus, worm, trojan horse, ransomware, spyware, adware, rootkit.
+   - (h) IEEE standards — Wi-Fi is IEEE 802.11 (802.11a/b/g/n/ac/ax); WiMAX is IEEE 802.16.
+   - (i) Two HTML empty tags — `<br>` (line break) and `<img>` (image). Others: `<hr>`, `<input>`, `<meta>`, `<link>`. An empty tag has no closing tag and no content.
 
 39. **Write full form: DHCP, POP3, VSAT and LCD.** *[IDRA Assistant Network Administrator 2022 compact it 728 (ET: N/A)]*
 
@@ -1460,20 +1460,20 @@ Answer:
 
 Answer: As of the TOP500 list of June 2026, the world's most powerful supercomputer is LineShine, installed at the National Supercomputing Centre in Shenzhen, China.
 
-    - Performance: 2.198 Exaflop/s on the High Performance Linpack (HPL) benchmark.
-    - It is built on a custom Chinese processor and the "LingKun" platform.
-    - It displaced El Capitan (Lawrence Livermore National Laboratory, USA, 1.809 Exaflop/s), which is now second.
-    - This is the first China-based system to lead the list since Sunway TaihuLight in 2017.
+   - Performance: 2.198 Exaflop/s on the High Performance Linpack (HPL) benchmark.
+   - It is built on a custom Chinese processor and the "LingKun" platform.
+   - It displaced El Capitan (Lawrence Livermore National Laboratory, USA, 1.809 Exaflop/s), which is now second.
+   - This is the first China-based system to lead the list since Sunway TaihuLight in 2017.
 
-    Recent order of the TOP500
+   Recent order of the TOP500
 
-    | Rank | System | Country | Performance |
-    |---|---|---|---|
-    | 1 | LineShine | China | 2.198 EFlop/s |
-    | 2 | El Capitan | USA | 1.809 EFlop/s |
-    | 3 | Frontier | USA | about 1.35 EFlop/s |
+   | Rank | System | Country | Performance |
+   |---|---|---|---|
+   | 1 | LineShine | China | 2.198 EFlop/s |
+   | 2 | El Capitan | USA | 1.809 EFlop/s |
+   | 3 | Frontier | USA | about 1.35 EFlop/s |
 
-    - Note: this ranking changes twice a year, at the ISC conference in June and SC in November, so the answer must be checked against the current TOP500 list.
+   - Note: this ranking changes twice a year, at the ISC conference in June and SC in November, so the answer must be checked against the current TOP500 list.
 
 41. **“Copy and Paste” এর উদ্ভাবক কে?** *[BWMRI Assistant Maintenance Engineer 2022 compact it 736 (ET: N/A)]*
 
@@ -1824,40 +1824,40 @@ Answer: As of the TOP500 list of June 2026, the world's most powerful supercompu
 
 Answer:
 
-    (i) x = −1
-    - Precedence: `*`, `%` and `/` bind tighter than `+` and `−`, and they are evaluated left to right.
-    - `3 * 7 = 21`
-    - `21 % 4 = 1`
-    - `1 / 2 = 0` (integer division truncates)
-    - `x = 2 + 0 − 3 = −1`
+   (i) x = −1
+   - Precedence: `*`, `%` and `/` bind tighter than `+` and `−`, and they are evaluated left to right.
+   - `3 * 7 = 21`
+   - `21 % 4 = 1`
+   - `1 / 2 = 0` (integer division truncates)
+   - `x = 2 + 0 − 3 = −1`
 
-    (ii) Merge sort, Quick sort and Binary search are based on divide and conquer.
-    - Also: Strassen's matrix multiplication, closest pair of points, and the Fast Fourier Transform.
+   (ii) Merge sort, Quick sort and Binary search are based on divide and conquer.
+   - Also: Strassen's matrix multiplication, closest pair of points, and the Fast Fourier Transform.
 
-    (iii) IP (Internet Protocol)
-    - IP is the internetworking protocol — it routes packets between different networks and provides the logical addressing that makes internetworking possible.
+   (iii) IP (Internet Protocol)
+   - IP is the internetworking protocol — it routes packets between different networks and provides the logical addressing that makes internetworking possible.
 
-    (iv) Concurrency control
-    - Locking protocols such as Two-Phase Locking (2PL) prevent concurrent transactions from interfering, preserving the isolation property of ACID and avoiding lost updates and dirty reads.
+   (iv) Concurrency control
+   - Locking protocols such as Two-Phase Locking (2PL) prevent concurrent transactions from interfering, preserving the isolation property of ACID and avoiding lost updates and dirty reads.
 
-    (v) rwx-----x
-    - `chmod 701` sets the three octal digits: owner = 7 = `rwx`, group = 0 = `---`, others = 1 = `--x`.
-    - The previous permission `rwxrw---x` is completely replaced, not merged.
+   (v) rwx-----x
+   - `chmod 701` sets the three octal digits: owner = 7 = `rwx`, group = 0 = `---`, others = 1 = `--x`.
+   - The previous permission `rwxrw---x` is completely replaced, not merged.
 
-    (vi) Adjacency matrix is better for a DENSE graph — so option (a), read as "adjacency matrix is better [for a] dense graph".
-    - A matrix costs `O(V²)` space regardless of edge count, which is only justified when `E` approaches `V²`. For a sparse graph the adjacency list at `O(V + E)` is far better.
+   (vi) Adjacency matrix is better for a DENSE graph — so option (a), read as "adjacency matrix is better [for a] dense graph".
+   - A matrix costs `O(V²)` space regardless of edge count, which is only justified when `E` approaches `V²`. For a sparse graph the adjacency list at `O(V + E)` is far better.
 
-    (vii) Starvation (also called indefinite blocking).
-    - If resources are always taken away from the same process, that process never completes. Aging — gradually raising the priority of a waiting process — is the standard solution.
+   (vii) Starvation (also called indefinite blocking).
+   - If resources are always taken away from the same process, that process never completes. Aging — gradually raising the priority of a waiting process — is the standard solution.
 
-    (viii) The constructor, invoked by the `new` keyword.
-    - `Student s = new Student();` — `new` allocates memory and the constructor initialises the object.
+   (viii) The constructor, invoked by the `new` keyword.
+   - `Student s = new Student();` — `new` allocates memory and the constructor initialises the object.
 
-    (ix) The view level — the user's individual view of the database.
-    - The three-schema architecture is: external level (individual user views), conceptual level (the whole logical structure) and internal level (physical storage).
+   (ix) The view level — the user's individual view of the database.
+   - The three-schema architecture is: external level (individual user views), conceptual level (the whole logical structure) and internal level (physical storage).
 
-    (x) Error detection — the checksum detects errors but cannot correct them.
-    - The sender adds the data words and sends the complement of the sum. The receiver adds everything including the checksum; a result of all 1s means no error was detected.
+   (x) Error detection — the checksum detects errors but cannot correct them.
+   - The sender adds the data words and sends the complement of the sum. The receiver adds everything including the checksum; a result of all 1s means no error was detected.
 
 54. **Facebook এর জনক কে?** *[DMLC Assistant Teacher (ICT) 2021 compact it 826 (ET: N/A)]*
 
@@ -2229,32 +2229,32 @@ Answer:
 
 Answer: By size, capacity and processing power, digital computers are divided into four types.
 
-    | Type | Size | Users | Speed / capacity | Example use |
-    |---|---|---|---|---|
-    | Supercomputer | Fills a large room | Many, through jobs | Fastest — petaflops to exaflops | Weather forecasting, nuclear simulation, genome research |
-    | Mainframe | Large cabinets | Thousands simultaneously | Very high throughput, huge storage | Bank core systems, airline reservation, census |
-    | Minicomputer | Cabinet or rack size | Tens to hundreds | Medium | Departmental servers, process control in factories |
-    | Microcomputer | Desktop or smaller | One at a time | Lowest, but sufficient for personal work | PC, laptop, tablet, smartphone |
+   | Type | Size | Users | Speed / capacity | Example use |
+   |---|---|---|---|---|
+   | Supercomputer | Fills a large room | Many, through jobs | Fastest — petaflops to exaflops | Weather forecasting, nuclear simulation, genome research |
+   | Mainframe | Large cabinets | Thousands simultaneously | Very high throughput, huge storage | Bank core systems, airline reservation, census |
+   | Minicomputer | Cabinet or rack size | Tens to hundreds | Medium | Departmental servers, process control in factories |
+   | Microcomputer | Desktop or smaller | One at a time | Lowest, but sufficient for personal work | PC, laptop, tablet, smartphone |
 
-    (a) Supercomputer
-    - The most powerful class, used for problems needing enormous calculation.
-    - Measured in FLOPS. The current leader, LineShine in China, runs at about 2.2 exaflops.
-    - Bangladesh's BMD supercomputer is used for weather prediction.
+   (a) Supercomputer
+   - The most powerful class, used for problems needing enormous calculation.
+   - Measured in FLOPS. The current leader, LineShine in China, runs at about 2.2 exaflops.
+   - Bangladesh's BMD supercomputer is used for weather prediction.
 
-    (b) Mainframe computer
-    - Built for very high RELIABILITY and TRANSACTION VOLUME rather than raw calculation speed.
-    - Supports thousands of simultaneous users through terminals.
-    - Used by banks, insurance companies, railways and government record systems. Example: IBM Z series.
+   (b) Mainframe computer
+   - Built for very high RELIABILITY and TRANSACTION VOLUME rather than raw calculation speed.
+   - Supports thousands of simultaneous users through terminals.
+   - Used by banks, insurance companies, railways and government record systems. Example: IBM Z series.
 
-    (c) Minicomputer (midrange)
-    - Sits between mainframe and microcomputer. Serves a department rather than a whole organisation.
-    - Largely replaced today by powerful servers.
+   (c) Minicomputer (midrange)
+   - Sits between mainframe and microcomputer. Serves a department rather than a whole organisation.
+   - Largely replaced today by powerful servers.
 
-    (d) Microcomputer
-    - Built around a single microprocessor. Includes desktop, laptop, tablet, smartphone and embedded systems.
-    - The most widely used class by far.
+   (d) Microcomputer
+   - Built around a single microprocessor. Includes desktop, laptop, tablet, smartphone and embedded systems.
+   - The most widely used class by far.
 
-    - A workstation is a high-end microcomputer built for engineering, CAD and graphics work.
+   - A workstation is a high-end microcomputer built for engineering, CAD and graphics work.
 
 66. **Answer the following question** *[NWPGCL Assistant Engineer (CSE) 2019 compact it 1154 (ET: RUET)]*
    a) Write the abbreviation of the following terms: HTTP, GUI and ALU.
@@ -2363,62 +2363,62 @@ Answer: By size, capacity and processing power, digital computers are divided in
 
 Answer:
 
-    URL — Uniform Resource Locator
-    - The complete address of a resource on the internet.
-    - Structure: `protocol://domain:port/path?query#fragment`
-    - Example: `https://www.example.com:443/products/item?id=25#top`
-    - Parts: `https` is the protocol, `www.example.com` the domain, `/products/item` the path, `id=25` the query string.
+   URL — Uniform Resource Locator
+   - The complete address of a resource on the internet.
+   - Structure: `protocol://domain:port/path?query#fragment`
+   - Example: `https://www.example.com:443/products/item?id=25#top`
+   - Parts: `https` is the protocol, `www.example.com` the domain, `/products/item` the path, `id=25` the query string.
 
-    FTP — File Transfer Protocol
-    - An application-layer protocol for transferring files between a client and a server.
-    - Uses two connections: port 21 for control commands and port 20 for the data.
-    - Two modes: active and passive. Passive mode is used when the client sits behind a firewall or NAT.
-    - FTP sends credentials in plain text, so SFTP or FTPS should be used instead.
+   FTP — File Transfer Protocol
+   - An application-layer protocol for transferring files between a client and a server.
+   - Uses two connections: port 21 for control commands and port 20 for the data.
+   - Two modes: active and passive. Passive mode is used when the client sits behind a firewall or NAT.
+   - FTP sends credentials in plain text, so SFTP or FTPS should be used instead.
 
-    ASCII — American Standard Code for Information Interchange
-    - A 7-bit character encoding standard defining 128 characters: digits, uppercase and lowercase letters, punctuation and control codes.
-    - Key values: `'A'` = 65, `'a'` = 97, `'0'` = 48, space = 32.
-    - Extended ASCII uses 8 bits for 256 characters. Unicode has since superseded it for multilingual text.
+   ASCII — American Standard Code for Information Interchange
+   - A 7-bit character encoding standard defining 128 characters: digits, uppercase and lowercase letters, punctuation and control codes.
+   - Key values: `'A'` = 65, `'a'` = 97, `'0'` = 48, space = 32.
+   - Extended ASCII uses 8 bits for 256 characters. Unicode has since superseded it for multilingual text.
 
-    BIOS — Basic Input Output System
-    - Firmware stored in ROM on the motherboard, the first code that runs when the machine is powered on.
-    - Tasks: run POST (Power-On Self-Test) to check hardware, initialise devices, then load the bootloader from the boot device and hand control to the operating system.
-    - Settings are stored in CMOS memory, kept alive by a small battery.
-    - Modern machines use UEFI instead, which supports disks larger than 2 TB, faster boot and Secure Boot.
+   BIOS — Basic Input Output System
+   - Firmware stored in ROM on the motherboard, the first code that runs when the machine is powered on.
+   - Tasks: run POST (Power-On Self-Test) to check hardware, initialise devices, then load the bootloader from the boot device and hand control to the operating system.
+   - Settings are stored in CMOS memory, kept alive by a small battery.
+   - Modern machines use UEFI instead, which supports disks larger than 2 TB, faster boot and Secure Boot.
 
 70. **Describe about Firewalls, Microcontroller, COCOMO, Query Optimization, Genetic algorithm and UML.** *[ICT Ministry Assistant Programmer 2017 compact it 1241 (ET: N/A)]*
 
 Answer:
 
-    Firewall
-    - A security barrier between a trusted internal network and an untrusted external one, filtering traffic against a rule set.
-    - Types: packet filtering (checks IP and port), stateful inspection (tracks connection state), proxy/application gateway, and next-generation firewalls with deep packet inspection.
+   Firewall
+   - A security barrier between a trusted internal network and an untrusted external one, filtering traffic against a rule set.
+   - Types: packet filtering (checks IP and port), stateful inspection (tracks connection state), proxy/application gateway, and next-generation firewalls with deep packet inspection.
 
-    Microcontroller
-    - A complete small computer on a single chip: CPU, RAM, ROM, I/O ports and timers together.
-    - Designed for one dedicated embedded task, with very low power use and low cost.
-    - Examples: 8051, Atmel AVR, PIC, Arduino. Used in washing machines, microwave ovens, cars and IoT devices.
+   Microcontroller
+   - A complete small computer on a single chip: CPU, RAM, ROM, I/O ports and timers together.
+   - Designed for one dedicated embedded task, with very low power use and low cost.
+   - Examples: 8051, Atmel AVR, PIC, Arduino. Used in washing machines, microwave ovens, cars and IoT devices.
 
-    COCOMO — Constructive Cost Model
-    - A software cost-estimation model by Barry Boehm (1981) that predicts effort and schedule from the estimated lines of code.
-    - Basic formula: `Effort = a × (KLOC)^b` person-months.
-    - Three project modes: Organic (small, familiar), Semi-detached (medium), Embedded (large, tightly constrained). Each has its own `a` and `b` constants.
+   COCOMO — Constructive Cost Model
+   - A software cost-estimation model by Barry Boehm (1981) that predicts effort and schedule from the estimated lines of code.
+   - Basic formula: `Effort = a × (KLOC)^b` person-months.
+   - Three project modes: Organic (small, familiar), Semi-detached (medium), Embedded (large, tightly constrained). Each has its own `a` and `b` constants.
 
-    Query Optimization
-    - The DBMS process of choosing the cheapest execution plan for a SQL query.
-    - Steps: parse the query, generate alternative plans, estimate the cost of each using table statistics, and pick the cheapest.
-    - Techniques: choosing between index scan and full table scan, reordering joins, selecting a join algorithm (nested loop, hash join, merge join), and pushing selections down so fewer rows flow upward.
+   Query Optimization
+   - The DBMS process of choosing the cheapest execution plan for a SQL query.
+   - Steps: parse the query, generate alternative plans, estimate the cost of each using table statistics, and pick the cheapest.
+   - Techniques: choosing between index scan and full table scan, reordering joins, selecting a join algorithm (nested loop, hash join, merge join), and pushing selections down so fewer rows flow upward.
 
-    Genetic Algorithm
-    - A search and optimization technique inspired by natural evolution.
-    - Steps: start with a random population of candidate solutions, evaluate each with a fitness function, select the fittest, apply crossover and mutation to produce a new generation, and repeat until the solution is good enough.
-    - Used for scheduling, routing, machine learning tuning and other problems where the search space is too large for exhaustive search.
+   Genetic Algorithm
+   - A search and optimization technique inspired by natural evolution.
+   - Steps: start with a random population of candidate solutions, evaluate each with a fitness function, select the fittest, apply crossover and mutation to produce a new generation, and repeat until the solution is good enough.
+   - Used for scheduling, routing, machine learning tuning and other problems where the search space is too large for exhaustive search.
 
-    UML — Unified Modeling Language
-    - A standard visual notation for designing and documenting software systems.
-    - Structural diagrams: class, object, component, deployment, package.
-    - Behavioural diagrams: use case, sequence, activity, state, collaboration.
-    - Class diagrams and use case diagrams are the two most used in practice.
+   UML — Unified Modeling Language
+   - A standard visual notation for designing and documenting software systems.
+   - Structural diagrams: class, object, component, deployment, package.
+   - Behavioural diagrams: use case, sequence, activity, state, collaboration.
+   - Class diagrams and use case diagrams are the two most used in practice.
 
 71. **You have created a file containing 1 million characters. Suppose you want to save the file in ASCII format. How much memory space in MB in needed to store the file?** *[Bangladesh Bank Assistant Maintenance Engineer 2016 compact it 1264 (ET: N/A)]*
 
@@ -2474,22 +2474,22 @@ Answer:
 
 Answer:
 
-    URL — Uniform Resource Locator
-    - The address that identifies a resource on the web and tells the browser how to fetch it.
-    - Format: `protocol://domain/path?query`
-    - Example: `https://www.bb.org.bd/econdata/index.php`
+   URL — Uniform Resource Locator
+   - The address that identifies a resource on the web and tells the browser how to fetch it.
+   - Format: `protocol://domain/path?query`
+   - Example: `https://www.bb.org.bd/econdata/index.php`
 
-    VoIP — Voice over Internet Protocol
-    - Technology that carries voice calls over an IP network instead of the traditional telephone circuit.
-    - How it works: the analogue voice is digitised, compressed by a codec, split into IP packets and sent over the internet, then reassembled at the other end.
-    - Advantages: far cheaper for long distance, works with video and messaging, needs no separate phone line.
-    - Drawbacks: quality depends on bandwidth, jitter and packet loss; it fails during a power or internet outage.
-    - Examples: WhatsApp calls, Skype, Zoom, Google Meet, IP-PBX systems in offices.
+   VoIP — Voice over Internet Protocol
+   - Technology that carries voice calls over an IP network instead of the traditional telephone circuit.
+   - How it works: the analogue voice is digitised, compressed by a codec, split into IP packets and sent over the internet, then reassembled at the other end.
+   - Advantages: far cheaper for long distance, works with video and messaging, needs no separate phone line.
+   - Drawbacks: quality depends on bandwidth, jitter and packet loss; it fails during a power or internet outage.
+   - Examples: WhatsApp calls, Skype, Zoom, Google Meet, IP-PBX systems in offices.
 
-    Broadband
-    - A high-speed, always-on internet connection with a data rate well above dial-up. It carries several signals on different frequencies at once, which is where the name comes from.
-    - Types: DSL/ADSL over telephone lines, cable over TV coaxial, fibre optic (FTTH), wireless broadband (Wi-Fi, WiMAX) and mobile broadband (4G LTE, 5G) and satellite.
-    - Key advantage over dial-up: always connected, far higher speed, and the telephone line stays usable.
+   Broadband
+   - A high-speed, always-on internet connection with a data rate well above dial-up. It carries several signals on different frequencies at once, which is where the name comes from.
+   - Types: DSL/ADSL over telephone lines, cable over TV coaxial, fibre optic (FTTH), wireless broadband (Wi-Fi, WiMAX) and mobile broadband (4G LTE, 5G) and satellite.
+   - Key advantage over dial-up: always connected, far higher speed, and the telephone line stays usable.
 
 73. **A CPU has 512 pages of each size 2 KB, and total frames = 128. Determine the length of logical address and physical address.** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 92]]*
 
@@ -4427,31 +4427,31 @@ Answer:
 
 Answer: A computer system has five elements: hardware, software, data, people and procedures.
 
-    (a) Hardware — the physical parts
-    - Input unit — keyboard, mouse, scanner; accepts data and converts it to machine form.
-    - CPU — the brain, containing the ALU (calculations and comparisons) and the Control Unit (fetches, decodes and directs instructions).
-    - Memory unit — RAM (fast, volatile working memory) and ROM (permanent firmware).
-    - Storage unit — hard disk, SSD, USB drive; keeps data permanently.
-    - Output unit — monitor, printer, speaker; presents the result.
+   (a) Hardware — the physical parts
+   - Input unit — keyboard, mouse, scanner; accepts data and converts it to machine form.
+   - CPU — the brain, containing the ALU (calculations and comparisons) and the Control Unit (fetches, decodes and directs instructions).
+   - Memory unit — RAM (fast, volatile working memory) and ROM (permanent firmware).
+   - Storage unit — hard disk, SSD, USB drive; keeps data permanently.
+   - Output unit — monitor, printer, speaker; presents the result.
 
-    (b) Software — the programs
-    - System software — operating system, device drivers, utilities, compilers.
-    - Application software — word processor, browser, banking application.
+   (b) Software — the programs
+   - System software — operating system, device drivers, utilities, compilers.
+   - Application software — word processor, browser, banking application.
 
-    (c) Data
-    - The raw facts the system processes, and the information produced from them.
+   (c) Data
+   - The raw facts the system processes, and the information produced from them.
 
-    (d) People (liveware)
-    - Users, operators, programmers, system analysts and administrators. Without people the system has no purpose.
+   (d) People (liveware)
+   - Users, operators, programmers, system analysts and administrators. Without people the system has no purpose.
 
-    (e) Procedures
-    - The documented rules for operating the system: how to enter data, take backups, handle errors and recover from failure.
+   (e) Procedures
+   - The documented rules for operating the system: how to enter data, take backups, handle errors and recover from failure.
 
-    ![Block diagram of a computer system showing the input unit feeding the CPU, the CPU made up of the arithmetic logic unit and the control unit, the memory unit exchanging data with the CPU in both directions, and the CPU passing results to the output unit](images/computer-components-gfg.webp)
+   ![Block diagram of a computer system showing the input unit feeding the CPU, the CPU made up of the arithmetic logic unit and the control unit, the memory unit exchanging data with the CPU in both directions, and the CPU passing results to the output unit](images/computer-components-gfg.webp)
 
-    *ইনপুট ইউনিট থেকে তথ্য CPU-তে যায়, CPU মেমরির সাথে দুই দিকেই তথ্য আদান-প্রদান করে, এবং ফলাফল আউটপুট ইউনিটে পাঠায়। কন্ট্রোল ইউনিটের সংকেত প্রতিটি ব্লকে পৌঁছায়। (Diagram: GeeksforGeeks, "Functional Units of a Computer".)*
+   *ইনপুট ইউনিট থেকে তথ্য CPU-তে যায়, CPU মেমরির সাথে দুই দিকেই তথ্য আদান-প্রদান করে, এবং ফলাফল আউটপুট ইউনিটে পাঠায়। কন্ট্রোল ইউনিটের সংকেত প্রতিটি ব্লকে পৌঁছায়। (Diagram: GeeksforGeeks, "Functional Units of a Computer".)*
 
-    - All five must work together. Hardware without software does nothing, and software without trained people and clear procedures fails in practice.
+   - All five must work together. Hardware without software does nothing, and software without trained people and clear procedures fails in practice.
 
    কম্পিউটার সিস্টেমের অংশগুলো
    ![A block diagram of a computer with input unit, memory unit, control unit, arithmetic logic unit and output unit connected together](images/computer-components-gfg.webp)
@@ -4462,23 +4462,23 @@ Answer: A computer system has five elements: hardware, software, data, people an
 
 Answer: Three components with the greatest effect on system performance:
 
-    (a) Processor (CPU)
-    - Decides how many instructions can be executed per second.
-    - Key factors: clock speed in GHz, number of cores and threads, cache size (L1, L2, L3), and instruction set architecture.
-    - A faster CPU with more cores handles multitasking and heavy computation far better. Cache size matters greatly, because a cache miss costs hundreds of CPU cycles waiting for RAM.
+   (a) Processor (CPU)
+   - Decides how many instructions can be executed per second.
+   - Key factors: clock speed in GHz, number of cores and threads, cache size (L1, L2, L3), and instruction set architecture.
+   - A faster CPU with more cores handles multitasking and heavy computation far better. Cache size matters greatly, because a cache miss costs hundreds of CPU cycles waiting for RAM.
 
-    (b) Primary memory (RAM)
-    - Decides how much data and how many programs can be held in fast memory at once.
-    - Key factors: capacity in GB, speed in MHz, and generation (DDR4, DDR5).
-    - Insufficient RAM forces the OS to swap pages to disk, which is thousands of times slower — this is usually the single biggest cause of a "slow computer".
+   (b) Primary memory (RAM)
+   - Decides how much data and how many programs can be held in fast memory at once.
+   - Key factors: capacity in GB, speed in MHz, and generation (DDR4, DDR5).
+   - Insufficient RAM forces the OS to swap pages to disk, which is thousands of times slower — this is usually the single biggest cause of a "slow computer".
 
-    (c) Secondary storage (HDD vs SSD)
-    - Decides how fast programs load and files are read or written.
-    - An SSD reads at 500 MB/s to 7 GB/s with near-zero seek time; a mechanical HDD manages about 100 MB/s with several milliseconds of seek delay.
-    - Replacing an HDD with an SSD gives the most visible speed improvement on an older machine, often more than a CPU upgrade.
+   (c) Secondary storage (HDD vs SSD)
+   - Decides how fast programs load and files are read or written.
+   - An SSD reads at 500 MB/s to 7 GB/s with near-zero seek time; a mechanical HDD manages about 100 MB/s with several milliseconds of seek delay.
+   - Replacing an HDD with an SSD gives the most visible speed improvement on an older machine, often more than a CPU upgrade.
 
-    Other components that also matter
-    - GPU for graphics, video and AI workloads; motherboard chipset and bus speed; cooling, since an overheating CPU throttles its own clock speed; and power supply quality.
+   Other components that also matter
+   - GPU for graphics, video and AI workloads; motherboard chipset and bus speed; cooling, since an overheating CPU throttles its own clock speed; and power supply quality.
 
 9. **What is BIOS?** *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
 
@@ -4521,17 +4521,17 @@ Answer: Three components with the greatest effect on system performance:
 
 Answer: The question as printed is incomplete — a single number cannot give a resolution, because resolution is always expressed as width × height.
 
-    Two possible readings
+   Two possible readings
 
-    (a) If 130 means 130 PPI (pixels per inch) — that is pixel DENSITY, not resolution.
-    - `PPI = √(horizontal pixels² + vertical pixels²) / diagonal size in inches`
-    - Example: a 15.6-inch laptop at 1920 × 1080 gives `√(1920² + 1080²) / 15.6 = 2202 / 15.6 ≈ 141 PPI`.
-    - A density of about 130 PPI corresponds roughly to a 1920 × 1080 display on a 17-inch screen, or 1366 × 768 on a 12-inch screen.
+   (a) If 130 means 130 PPI (pixels per inch) — that is pixel DENSITY, not resolution.
+   - `PPI = √(horizontal pixels² + vertical pixels²) / diagonal size in inches`
+   - Example: a 15.6-inch laptop at 1920 × 1080 gives `√(1920² + 1080²) / 15.6 = 2202 / 15.6 ≈ 141 PPI`.
+   - A density of about 130 PPI corresponds roughly to a 1920 × 1080 display on a 17-inch screen, or 1366 × 768 on a 12-inch screen.
 
-    (b) If 130 means pixels along ONE side
-    - The resolution would be written as `130 × (the other dimension)`, and the second number must be given. For a square display it would be `130 × 130 = 16,900` pixels.
+   (b) If 130 means pixels along ONE side
+   - The resolution would be written as `130 × (the other dimension)`, and the second number must be given. For a square display it would be `130 × 130 = 16,900` pixels.
 
-    - Standard answer to give: resolution is stated as width × height in pixels (such as 1920 × 1080), while a single number like 130 describes pixel density in PPI. The question needs both dimensions or the screen size before a numeric answer is possible.  <!-- verify -->
+   - Standard answer to give: resolution is stated as width × height in pixels (such as 1920 × 1080), while a single number like 130 describes pixel density in PPI. The question needs both dimensions or the screen size before a numeric answer is possible.  <!-- verify -->
 
 11. **What do understand by the resolution of computer screen?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 676 (ET: N/A)]*
 
@@ -4616,25 +4616,25 @@ Answer: A microcomputer is a computer built around a single microprocessor — a
 
 Answer:
 
-    | Point | BIOS (Legacy) | UEFI |
-    |---|---|---|
-    | Full form | Basic Input Output System | Unified Extensible Firmware Interface |
-    | Operating mode | 16-bit — can address only about 1 MB of memory at boot | 32-bit or 64-bit — can use all system memory |
-    | Boot speed | Slower, initialises devices one at a time | Faster, parallel initialisation |
-    | Partition scheme | MBR — maximum 4 primary partitions | GPT — up to 128 partitions |
-    | Maximum disk size | 2 TB | 9.4 ZB (effectively unlimited) |
-    | Boot file location | Master Boot Record, sector 0 | An `.efi` file on the EFI System Partition |
-    | Interface | Text only, keyboard driven | Graphical, mouse supported |
-    | Security | None built in | Secure Boot — verifies digital signatures of the bootloader |
-    | Network capability | None | Built-in network stack, can boot and update over network |
-    | Modularity | Monolithic firmware | Modular, drivers can be added |
+   | Point | BIOS (Legacy) | UEFI |
+   |---|---|---|
+   | Full form | Basic Input Output System | Unified Extensible Firmware Interface |
+   | Operating mode | 16-bit — can address only about 1 MB of memory at boot | 32-bit or 64-bit — can use all system memory |
+   | Boot speed | Slower, initialises devices one at a time | Faster, parallel initialisation |
+   | Partition scheme | MBR — maximum 4 primary partitions | GPT — up to 128 partitions |
+   | Maximum disk size | 2 TB | 9.4 ZB (effectively unlimited) |
+   | Boot file location | Master Boot Record, sector 0 | An `.efi` file on the EFI System Partition |
+   | Interface | Text only, keyboard driven | Graphical, mouse supported |
+   | Security | None built in | Secure Boot — verifies digital signatures of the bootloader |
+   | Network capability | None | Built-in network stack, can boot and update over network |
+   | Modularity | Monolithic firmware | Modular, drivers can be added |
 
-    Why UEFI replaced BIOS
-    - The 2 TB disk limit of MBR became a hard blocker as drives grew.
-    - Secure Boot prevents bootkits and rootkits from loading before the OS.
-    - Faster boot matters on servers and laptops with SSDs.
+   Why UEFI replaced BIOS
+   - The 2 TB disk limit of MBR became a hard blocker as drives grew.
+   - Secure Boot prevents bootkits and rootkits from loading before the OS.
+   - Faster boot matters on servers and laptops with SSDs.
 
-    - Important practical note: switching between Legacy BIOS and UEFI mode makes an existing installation unbootable, because MBR and GPT partitioning are not interchangeable. The OS must be reinstalled or the disk converted.
+   - Important practical note: switching between Legacy BIOS and UEFI mode makes an existing installation unbootable, because MBR and GPT partitioning are not interchangeable. The OS must be reinstalled or the disk converted.
 
    The firmware that replaced BIOS
    ![The boot process from power-on self test through boot device selection to the operating system kernel](images/boot-process-gfg.webp)
@@ -4645,21 +4645,21 @@ Answer:
 
 Answer: A plotter is an output device — specifically a hard-copy output device.
 
-    - It draws continuous LINES using one or more pens moving across the paper, rather than printing dots like a normal printer.
-    - Because it draws vectors, it produces very accurate large-format line drawings.
-    - Uses: engineering and architectural drawings, CAD output, maps, circuit layouts, banners and large posters.
+   - It draws continuous LINES using one or more pens moving across the paper, rather than printing dots like a normal printer.
+   - Because it draws vectors, it produces very accurate large-format line drawings.
+   - Uses: engineering and architectural drawings, CAD output, maps, circuit layouts, banners and large posters.
 
-    Types of plotter
-    - Drum plotter — the paper moves over a rotating drum while the pen moves sideways.
-    - Flatbed plotter — the paper stays flat and still while the pen moves in both directions.
-    - Inkjet plotter — modern large-format plotters use inkjet heads instead of pens.
+   Types of plotter
+   - Drum plotter — the paper moves over a rotating drum while the pen moves sideways.
+   - Flatbed plotter — the paper stays flat and still while the pen moves in both directions.
+   - Inkjet plotter — modern large-format plotters use inkjet heads instead of pens.
 
-    | Point | Plotter | Printer |
-    |---|---|---|
-    | Output method | Draws continuous lines with a pen | Prints dots |
-    | Best for | Line drawings, CAD, maps | Text and photographs |
-    | Paper size | Very large, A0 and above | Usually A4 or A3 |
-    | Speed | Slow | Fast |
+   | Point | Plotter | Printer |
+   |---|---|---|
+   | Output method | Draws continuous lines with a pen | Prints dots |
+   | Best for | Line drawings, CAD, maps | Text and photographs |
+   | Paper size | Very large, A0 and above | Usually A4 or A3 |
+   | Speed | Slow | Fast |
 
    Where a plotter belongs
    ![A chart of input devices such as keyboard, mouse and scanner beside output devices such as monitor, printer and plotter](images/io-devices-gfg.webp)
@@ -4670,50 +4670,50 @@ Answer: A plotter is an output device — specifically a hard-copy output device
 
 Answer:
 
-    Pixel
-    - Short for "picture element", the smallest addressable unit of a digital image or display.
-    - Every image is a grid of pixels, and each pixel holds one colour value.
-    - In colour displays each pixel is made of three sub-pixels — red, green and blue — whose brightness combines to produce the final colour.
-    - Colour depth decides how many colours a pixel can show: 8-bit gives 256 colours, 24-bit gives about 16.7 million.
+   Pixel
+   - Short for "picture element", the smallest addressable unit of a digital image or display.
+   - Every image is a grid of pixels, and each pixel holds one colour value.
+   - In colour displays each pixel is made of three sub-pixels — red, green and blue — whose brightness combines to produce the final colour.
+   - Colour depth decides how many colours a pixel can show: 8-bit gives 256 colours, 24-bit gives about 16.7 million.
 
-    Resolution
-    - The total number of pixels in a display or image, written as width × height.
-    - Example: 1920 × 1080 means 1920 pixels horizontally and 1080 vertically, that is 2,073,600 pixels in total.
-    - More pixels in the same physical area means a sharper, more detailed picture.
+   Resolution
+   - The total number of pixels in a display or image, written as width × height.
+   - Example: 1920 × 1080 means 1920 pixels horizontally and 1080 vertically, that is 2,073,600 pixels in total.
+   - More pixels in the same physical area means a sharper, more detailed picture.
 
-    Relationship between the two
-    - Pixels are the building blocks; resolution is the count of those blocks.
-    - Pixel density (PPI) links them to physical size: `PPI = √(width² + height²) / diagonal inches`. The same resolution looks sharp on a small screen and coarse on a large one.
+   Relationship between the two
+   - Pixels are the building blocks; resolution is the count of those blocks.
+   - Pixel density (PPI) links them to physical size: `PPI = √(width² + height²) / diagonal inches`. The same resolution looks sharp on a small screen and coarse on a large one.
 
-    | Standard | Resolution | Also called |
-    |---|---|---|
-    | VGA | 640 × 480 | — |
-    | HD | 1280 × 720 | 720p |
-    | Full HD | 1920 × 1080 | 1080p |
-    | QHD | 2560 × 1440 | 2K |
-    | UHD | 3840 × 2160 | 4K |
+   | Standard | Resolution | Also called |
+   |---|---|---|
+   | VGA | 640 × 480 | — |
+   | HD | 1280 × 720 | 720p |
+   | Full HD | 1920 × 1080 | 1080p |
+   | QHD | 2560 × 1440 | 2K |
+   | UHD | 3840 × 2160 | 4K |
 
-    - Related term: DPI (dots per inch) is the printing equivalent of PPI, describing how many ink dots a printer places per inch.
+   - Related term: DPI (dots per inch) is the printing equivalent of PPI, describing how many ink dots a printer places per inch.
 
 17. **Write the difference between BIOS and CMOS?** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 922 (ET: N/A)]*
 
 Answer: BIOS is the PROGRAM; CMOS is the MEMORY that stores the BIOS settings. They are two different chips that work together.
 
-    | Point | BIOS | CMOS |
-    |---|---|---|
-    | Full form | Basic Input Output System | Complementary Metal Oxide Semiconductor |
-    | What it is | Firmware — a program | A memory chip |
-    | Function | Runs POST, initialises hardware, loads the OS | Stores the BIOS configuration settings and the real-time clock |
-    | Stored in | ROM / flash chip | A small volatile RAM chip |
-    | Volatility | Non-volatile — survives power loss on its own | Volatile — needs constant power |
-    | Power source | None needed | The CMOS coin-cell battery (CR2032) |
-    | Contents | Boot code and I/O routines | Date, time, boot order, hardware settings, BIOS password |
-    | Can it be changed | Only by flashing a firmware update | Changed every time the user saves BIOS setup |
+   | Point | BIOS | CMOS |
+   |---|---|---|
+   | Full form | Basic Input Output System | Complementary Metal Oxide Semiconductor |
+   | What it is | Firmware — a program | A memory chip |
+   | Function | Runs POST, initialises hardware, loads the OS | Stores the BIOS configuration settings and the real-time clock |
+   | Stored in | ROM / flash chip | A small volatile RAM chip |
+   | Volatility | Non-volatile — survives power loss on its own | Volatile — needs constant power |
+   | Power source | None needed | The CMOS coin-cell battery (CR2032) |
+   | Contents | Boot code and I/O routines | Date, time, boot order, hardware settings, BIOS password |
+   | Can it be changed | Only by flashing a firmware update | Changed every time the user saves BIOS setup |
 
-    How they work together
-    - BIOS is the code that runs; on startup it READS its configuration from CMOS.
-    - When the user changes a setting in the BIOS setup screen and saves it, the value is written into CMOS.
-    - When the CMOS battery dies, the settings and clock are lost, and the machine boots with factory defaults — but BIOS itself is unaffected, because it lives in non-volatile ROM.
+   How they work together
+   - BIOS is the code that runs; on startup it READS its configuration from CMOS.
+   - When the user changes a setting in the BIOS setup screen and saves it, the value is written into CMOS.
+   - When the CMOS battery dies, the settings and clock are lost, and the machine boots with factory defaults — but BIOS itself is unaffected, because it lives in non-volatile ROM.
 
    BIOS and CMOS are not the same thing
    ![The boot sequence showing the BIOS firmware running the power-on self test and then loading the operating system](images/boot-process-gfg.webp)
@@ -4724,57 +4724,57 @@ Answer: BIOS is the PROGRAM; CMOS is the MEMORY that stores the BIOS settings. T
 
 Answer: A graphics card (also called a video card, display adapter or GPU card) is an expansion card that generates the image sent to the monitor. It takes over all graphics computation from the CPU.
 
-    Main parts
-    - GPU (Graphics Processing Unit) — the processor, containing thousands of small cores designed for parallel work.
-    - VRAM (Video RAM) — dedicated high-speed memory holding textures and frame buffers, typically GDDR6.
-    - Cooling — heatsink and fans, since GPUs generate a lot of heat.
-    - Output ports — HDMI, DisplayPort, DVI, VGA.
-    - Interface — connects to the motherboard through a PCIe slot.
+   Main parts
+   - GPU (Graphics Processing Unit) — the processor, containing thousands of small cores designed for parallel work.
+   - VRAM (Video RAM) — dedicated high-speed memory holding textures and frame buffers, typically GDDR6.
+   - Cooling — heatsink and fans, since GPUs generate a lot of heat.
+   - Output ports — HDMI, DisplayPort, DVI, VGA.
+   - Interface — connects to the motherboard through a PCIe slot.
 
-    Two types
-    - Integrated graphics — the GPU is built into the CPU or chipset and shares system RAM. Cheap and power-efficient, adequate for office work and video.
-    - Dedicated (discrete) graphics — a separate card with its own VRAM. Far more powerful. Examples: NVIDIA GeForce/RTX, AMD Radeon.
+   Two types
+   - Integrated graphics — the GPU is built into the CPU or chipset and shares system RAM. Cheap and power-efficient, adequate for office work and video.
+   - Dedicated (discrete) graphics — a separate card with its own VRAM. Far more powerful. Examples: NVIDIA GeForce/RTX, AMD Radeon.
 
-    Uses
-    - Gaming, video editing and 3D rendering, CAD, animation.
-    - Beyond graphics: because a GPU has thousands of cores, it is now the standard hardware for machine learning training, scientific simulation and cryptocurrency mining. This general-purpose use is called GPGPU.
+   Uses
+   - Gaming, video editing and 3D rendering, CAD, animation.
+   - Beyond graphics: because a GPU has thousands of cores, it is now the standard hardware for machine learning training, scientific simulation and cryptocurrency mining. This general-purpose use is called GPGPU.
 
 19. **ডট মেট্রিক্স প্রিন্টারের মূল উপাদান কি?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
 
 Answer: The main component of a dot matrix printer is the print head containing a matrix of pins (needles).
 
-    How it works
-    - The print head holds a vertical column of tiny pins, usually 9 or 24.
-    - Electromagnets fire selected pins forward, striking an inked ribbon against the paper.
-    - Each strike leaves a dot, and characters are formed from patterns of these dots — hence the name "dot matrix".
-    - The head moves across the line while the paper advances, building the page dot by dot.
+   How it works
+   - The print head holds a vertical column of tiny pins, usually 9 or 24.
+   - Electromagnets fire selected pins forward, striking an inked ribbon against the paper.
+   - Each strike leaves a dot, and characters are formed from patterns of these dots — hence the name "dot matrix".
+   - The head moves across the line while the paper advances, building the page dot by dot.
 
-    Essential components
-    - Print head with pins — the core element.
-    - Inked ribbon — supplies the ink.
-    - Platen — the roller behind the paper that the pins strike against.
-    - Carriage and stepper motors — move the head horizontally and the paper vertically.
-    - Tractor feed — sprockets that pull continuous perforated paper.
+   Essential components
+   - Print head with pins — the core element.
+   - Inked ribbon — supplies the ink.
+   - Platen — the roller behind the paper that the pins strike against.
+   - Carriage and stepper motors — move the head horizontally and the paper vertically.
+   - Tractor feed — sprockets that pull continuous perforated paper.
 
-    Why it is still used
-    - It is an impact printer, so it can print through carbon paper and produce multiple copies in one pass. This is why banks, utility billing counters and railway ticket offices still use it.
-    - Very low running cost and extremely durable.
-    - Drawbacks: noisy, slow and poor print quality compared with inkjet or laser.
+   Why it is still used
+   - It is an impact printer, so it can print through carbon paper and produce multiple copies in one pass. This is why banks, utility billing counters and railway ticket offices still use it.
+   - Very low running cost and extremely durable.
+   - Drawbacks: noisy, slow and poor print quality compared with inkjet or laser.
 
 20. **Touch Screen কি জাতীয় ডিভাইস?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
 
 Answer: A touch screen is both an input and an output device, so it is classified as an input-output (I/O) device.
 
-    - As an output device, it is a display that shows the image.
-    - As an input device, it senses the position of a finger or stylus touching the surface and passes those coordinates to the computer as input.
+   - As an output device, it is a display that shows the image.
+   - As an input device, it senses the position of a finger or stylus touching the surface and passes those coordinates to the computer as input.
 
-    Types of touch screen
-    - Resistive — two conductive layers press together at the touch point. Works with any object including a gloved finger or stylus, but is less clear and does not support multi-touch well. Used in older ATMs and POS terminals.
-    - Capacitive — senses the change in an electric field caused by a finger. Sharper display, supports multi-touch, but needs a conductive object (a bare finger). Used in all modern smartphones.
-    - Infrared — an IR grid across the surface is broken by the touch. Used in large interactive displays.
-    - Surface Acoustic Wave (SAW) — ultrasonic waves are absorbed at the touch point.
+   Types of touch screen
+   - Resistive — two conductive layers press together at the touch point. Works with any object including a gloved finger or stylus, but is less clear and does not support multi-touch well. Used in older ATMs and POS terminals.
+   - Capacitive — senses the change in an electric field caused by a finger. Sharper display, supports multi-touch, but needs a conductive object (a bare finger). Used in all modern smartphones.
+   - Infrared — an IR grid across the surface is broken by the touch. Used in large interactive displays.
+   - Surface Acoustic Wave (SAW) — ultrasonic waves are absorbed at the touch point.
 
-    - Other examples of I/O devices: modem, network interface card, hard disk, USB flash drive, headset with microphone.
+   - Other examples of I/O devices: modem, network interface card, hard disk, USB flash drive, headset with microphone.
 
    টাচ স্ক্রিন কোন শ্রেণির
    ![Input devices and output devices shown side by side, including touch-sensitive displays](images/io-devices-gfg.webp)
@@ -4785,87 +4785,87 @@ Answer: A touch screen is both an input and an output device, so it is classifie
 
 Answer: Several hardware and software factors together decide how fast a computer runs.
 
-    (a) CPU clock speed
-    - Measured in GHz, it is the number of cycles per second. A 3.5 GHz processor executes more cycles than a 2.0 GHz one, all else being equal.
+   (a) CPU clock speed
+   - Measured in GHz, it is the number of cycles per second. A 3.5 GHz processor executes more cycles than a 2.0 GHz one, all else being equal.
 
-    (b) Number of cores and threads
-    - A quad-core CPU can genuinely run four tasks at once. Multi-threading (Hyper-Threading) lets each core handle two threads, improving multitasking.
+   (b) Number of cores and threads
+   - A quad-core CPU can genuinely run four tasks at once. Multi-threading (Hyper-Threading) lets each core handle two threads, improving multitasking.
 
-    (c) Cache memory
-    - Small very fast memory (L1, L2, L3) between CPU and RAM. A larger cache means fewer trips to slow main memory. A cache miss can cost hundreds of CPU cycles.
+   (c) Cache memory
+   - Small very fast memory (L1, L2, L3) between CPU and RAM. A larger cache means fewer trips to slow main memory. A cache miss can cost hundreds of CPU cycles.
 
-    (d) RAM size and speed
-    - If RAM is insufficient, the OS swaps pages to disk, which is thousands of times slower. This is the most common cause of a machine feeling slow. RAM speed (DDR4 vs DDR5) also matters.
+   (d) RAM size and speed
+   - If RAM is insufficient, the OS swaps pages to disk, which is thousands of times slower. This is the most common cause of a machine feeling slow. RAM speed (DDR4 vs DDR5) also matters.
 
-    (e) Storage type
-    - SSD versus HDD makes the largest visible difference on an older machine. An SSD has near-zero seek time and reads at 500 MB/s to 7 GB/s; an HDD manages about 100 MB/s with millisecond seek delays.
+   (e) Storage type
+   - SSD versus HDD makes the largest visible difference on an older machine. An SSD has near-zero seek time and reads at 500 MB/s to 7 GB/s; an HDD manages about 100 MB/s with millisecond seek delays.
 
-    (f) Bus speed and bandwidth
-    - The system bus and PCIe generation limit how fast data moves between CPU, RAM and devices. A slow bus starves a fast CPU.
+   (f) Bus speed and bandwidth
+   - The system bus and PCIe generation limit how fast data moves between CPU, RAM and devices. A slow bus starves a fast CPU.
 
-    (g) GPU
-    - For graphics, video and machine learning work, the GPU rather than the CPU determines the speed.
+   (g) GPU
+   - For graphics, video and machine learning work, the GPU rather than the CPU determines the speed.
 
-    (h) Cooling and thermal throttling
-    - An overheating CPU deliberately reduces its own clock speed to protect itself. A dusty heatsink or dried thermal paste can halve effective performance.
+   (h) Cooling and thermal throttling
+   - An overheating CPU deliberately reduces its own clock speed to protect itself. A dusty heatsink or dried thermal paste can halve effective performance.
 
-    (i) Software factors
-    - Operating system efficiency, number of background processes and startup programs, malware, disk fragmentation on HDDs, and driver quality.
+   (i) Software factors
+   - Operating system efficiency, number of background processes and startup programs, malware, disk fragmentation on HDDs, and driver quality.
 
-    - Practical priority for upgrading an old machine: SSD first, then more RAM, then CPU. The first two usually give far more improvement per taka than the third.
+   - Practical priority for upgrading an old machine: SSD first, then more RAM, then CPU. The first two usually give far more improvement per taka than the third.
 
 22. **How to solve laptop overheating problem?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1034 (ET: BUET)]*
 
 Answer: Overheating is caused by heat being generated faster than it can be removed. The fix is either to improve heat removal or to reduce heat generation.
 
-    (a) Hardware and physical solutions
-    - Clean the vents and fan — dust blocking the exhaust is the single most common cause. Blow out with compressed air every few months.
-    - Replace the thermal paste — the paste between CPU/GPU and heatsink dries out after 2-3 years and stops conducting heat. Reapplying it often drops temperatures by 10-20 °C.
-    - Use a hard, flat surface — placing the laptop on a bed, pillow or lap blocks the intake vents underneath.
-    - Use a cooling pad — an external fan base improves airflow.
-    - Check the fan is spinning — a failed fan must be replaced.
-    - Improve room ventilation — avoid direct sunlight and hot enclosed spaces.
+   (a) Hardware and physical solutions
+   - Clean the vents and fan — dust blocking the exhaust is the single most common cause. Blow out with compressed air every few months.
+   - Replace the thermal paste — the paste between CPU/GPU and heatsink dries out after 2-3 years and stops conducting heat. Reapplying it often drops temperatures by 10-20 °C.
+   - Use a hard, flat surface — placing the laptop on a bed, pillow or lap blocks the intake vents underneath.
+   - Use a cooling pad — an external fan base improves airflow.
+   - Check the fan is spinning — a failed fan must be replaced.
+   - Improve room ventilation — avoid direct sunlight and hot enclosed spaces.
 
-    (b) Software and usage solutions
-    - Close unnecessary background programs — check Task Manager for processes using high CPU.
-    - Scan for malware — crypto-mining malware pins the CPU at 100%.
-    - Update BIOS and drivers — fan curve and power management fixes often come through firmware updates.
-    - Change the power plan — use Balanced or Power Saver instead of High Performance.
-    - Undervolting — reducing CPU voltage lowers heat with almost no performance loss.
-    - Limit heavy multitasking — avoid running games, video rendering and many browser tabs together.
+   (b) Software and usage solutions
+   - Close unnecessary background programs — check Task Manager for processes using high CPU.
+   - Scan for malware — crypto-mining malware pins the CPU at 100%.
+   - Update BIOS and drivers — fan curve and power management fixes often come through firmware updates.
+   - Change the power plan — use Balanced or Power Saver instead of High Performance.
+   - Undervolting — reducing CPU voltage lowers heat with almost no performance loss.
+   - Limit heavy multitasking — avoid running games, video rendering and many browser tabs together.
 
-    - Warning signs to act on: fan constantly at full speed, machine hot to touch, sudden shutdowns, or performance dropping after a few minutes of use (this is thermal throttling).
+   - Warning signs to act on: fan constantly at full speed, machine hot to touch, sudden shutdowns, or performance dropping after a few minutes of use (this is thermal throttling).
 
 23. **Difference between BIOS and EFI also BOOT loader and firmware.** *[DESCO Sub-Assistant Engineer (CSE) 2019 compact it 1120 (ET: BUET)]*
 
 Answer:
 
-    (a) BIOS vs EFI/UEFI
+   (a) BIOS vs EFI/UEFI
 
-    | Point | BIOS | EFI / UEFI |
-    |---|---|---|
-    | Mode | 16-bit | 32-bit or 64-bit |
-    | Disk limit | 2 TB (MBR) | 9.4 ZB (GPT) |
-    | Partitions | 4 primary | up to 128 |
-    | Boot method | Reads the MBR at sector 0 | Runs an `.efi` file from the EFI System Partition |
-    | Boot speed | Slower | Faster |
-    | Interface | Text only | Graphical, mouse supported |
-    | Security | None | Secure Boot with signature verification |
-    | Network | None | Built-in network stack |
+   | Point | BIOS | EFI / UEFI |
+   |---|---|---|
+   | Mode | 16-bit | 32-bit or 64-bit |
+   | Disk limit | 2 TB (MBR) | 9.4 ZB (GPT) |
+   | Partitions | 4 primary | up to 128 |
+   | Boot method | Reads the MBR at sector 0 | Runs an `.efi` file from the EFI System Partition |
+   | Boot speed | Slower | Faster |
+   | Interface | Text only | Graphical, mouse supported |
+   | Security | None | Secure Boot with signature verification |
+   | Network | None | Built-in network stack |
 
-    (b) Firmware vs Bootloader
+   (b) Firmware vs Bootloader
 
-    | Point | Firmware | Bootloader |
-    |---|---|---|
-    | Definition | Permanent software embedded in hardware | A program that loads the operating system into memory |
-    | Stored in | ROM or flash chip on the device | The boot sector or boot partition of a disk |
-    | Runs when | Immediately on power-on, before anything else | After firmware, as the second stage |
-    | Purpose | Initialise and control the hardware itself | Find, load and start the OS kernel |
-    | Changed by | Flashing a firmware update | Reinstalling or reconfiguring |
-    | Examples | BIOS, UEFI, router firmware, printer firmware, embedded device firmware | GRUB, LILO, Windows Boot Manager, U-Boot |
+   | Point | Firmware | Bootloader |
+   |---|---|---|
+   | Definition | Permanent software embedded in hardware | A program that loads the operating system into memory |
+   | Stored in | ROM or flash chip on the device | The boot sector or boot partition of a disk |
+   | Runs when | Immediately on power-on, before anything else | After firmware, as the second stage |
+   | Purpose | Initialise and control the hardware itself | Find, load and start the OS kernel |
+   | Changed by | Flashing a firmware update | Reinstalling or reconfiguring |
+   | Examples | BIOS, UEFI, router firmware, printer firmware, embedded device firmware | GRUB, LILO, Windows Boot Manager, U-Boot |
 
-    - Relationship in the boot chain: Firmware (BIOS/UEFI) → Bootloader (GRUB / Windows Boot Manager) → OS kernel → Operating system.
-    - BIOS and UEFI are themselves types of firmware; the bootloader is ordinary software stored on the disk, not in a chip.
+   - Relationship in the boot chain: Firmware (BIOS/UEFI) → Bootloader (GRUB / Windows Boot Manager) → OS kernel → Operating system.
+   - BIOS and UEFI are themselves types of firmware; the bootloader is ordinary software stored on the disk, not in a chip.
 
    Firmware, BIOS and boot loader
    ![The boot chain: firmware and POST, then the boot loader, then the kernel and operating system](images/boot-process-gfg.webp)
@@ -4876,53 +4876,53 @@ Answer:
 
 Answer: For a data-entry workstation, eye comfort and text clarity matter more than gaming specifications.
 
-    (a) Display quality
-    - Resolution — Full HD (1920 × 1080) minimum; text is noticeably sharper than at 1366 × 768.
-    - Screen size — 22 to 24 inches suits data entry; larger than 27 inches at 1080p makes text look coarse.
-    - Panel type — IPS gives the best colour accuracy and viewing angles; TN is cheaper and faster but colours shift off-axis; VA sits between them.
-    - Pixel density (PPI) — decides how sharp text actually looks, not resolution alone.
+   (a) Display quality
+   - Resolution — Full HD (1920 × 1080) minimum; text is noticeably sharper than at 1366 × 768.
+   - Screen size — 22 to 24 inches suits data entry; larger than 27 inches at 1080p makes text look coarse.
+   - Panel type — IPS gives the best colour accuracy and viewing angles; TN is cheaper and faster but colours shift off-axis; VA sits between them.
+   - Pixel density (PPI) — decides how sharp text actually looks, not resolution alone.
 
-    (b) Eye comfort — the critical factor for long data-entry sessions
-    - Flicker-free technology and a blue light filter reduce eye strain and headaches.
-    - Anti-glare (matte) coating rather than glossy, especially under office tube lights.
-    - Adjustable brightness and contrast.
-    - Ergonomic stand with height, tilt and swivel adjustment, so the top of the screen sits at eye level.
+   (b) Eye comfort — the critical factor for long data-entry sessions
+   - Flicker-free technology and a blue light filter reduce eye strain and headaches.
+   - Anti-glare (matte) coating rather than glossy, especially under office tube lights.
+   - Adjustable brightness and contrast.
+   - Ergonomic stand with height, tilt and swivel adjustment, so the top of the screen sits at eye level.
 
-    (c) Technical compatibility
-    - Ports — HDMI, DisplayPort or VGA, matching the computer's output.
-    - Refresh rate — 60 Hz is sufficient for data entry; higher rates only matter for gaming.
-    - Response time — not important for office work.
+   (c) Technical compatibility
+   - Ports — HDMI, DisplayPort or VGA, matching the computer's output.
+   - Refresh rate — 60 Hz is sufficient for data entry; higher rates only matter for gaming.
+   - Response time — not important for office work.
 
-    (d) Practical factors
-    - Power consumption — LED-backlit monitors use far less than old CCFL or CRT.
-    - Warranty and after-sales service in the local market.
-    - Price and brand reliability.
-    - VESA mount support if a wall or arm mount is planned.
+   (d) Practical factors
+   - Power consumption — LED-backlit monitors use far less than old CCFL or CRT.
+   - Warranty and after-sales service in the local market.
+   - Price and brand reliability.
+   - VESA mount support if a wall or arm mount is planned.
 
-    - Summary priority for data entry: IPS panel, Full HD at 22-24 inches, flicker-free with a blue light filter, matte finish, and a height-adjustable stand.
+   - Summary priority for data entry: IPS panel, Full HD at 22-24 inches, flicker-free with a blue light filter, matte finish, and a height-adjustable stand.
 
 25. **Distinguish between OMR and MICR.** *[Bangladesh Bank Assistant Maintenance Engineer 2016 compact it 1263 (ET: N/A)]*
 
 Answer:
 
-    | Point | OMR | MICR |
-    |---|---|---|
-    | Full form | Optical Mark Recognition | Magnetic Ink Character Recognition |
-    | Technology used | Optical — reflected light detects dark marks | Magnetic — magnetised ink is read by a magnetic head |
-    | What it reads | Filled marks or bubbles at fixed positions | Characters printed in special magnetic ink |
-    | Ink required | Ordinary pencil or pen | Special magnetic ink containing iron oxide |
-    | Character set | None — only mark position matters | A fixed font: E-13B (14 characters) or CMC-7 |
-    | Accuracy | Very high | Extremely high, close to 100% |
-    | Effect of dirt or folding | Can cause misreading | Reads correctly even through stamps, folds and signatures |
-    | Security | Low — a mark is easy to forge | High — magnetic ink is hard to counterfeit |
-    | Speed | Very fast | Very fast |
-    | Main use | MCQ answer sheets, ballot papers, surveys, attendance | Bank cheque processing |
+   | Point | OMR | MICR |
+   |---|---|---|
+   | Full form | Optical Mark Recognition | Magnetic Ink Character Recognition |
+   | Technology used | Optical — reflected light detects dark marks | Magnetic — magnetised ink is read by a magnetic head |
+   | What it reads | Filled marks or bubbles at fixed positions | Characters printed in special magnetic ink |
+   | Ink required | Ordinary pencil or pen | Special magnetic ink containing iron oxide |
+   | Character set | None — only mark position matters | A fixed font: E-13B (14 characters) or CMC-7 |
+   | Accuracy | Very high | Extremely high, close to 100% |
+   | Effect of dirt or folding | Can cause misreading | Reads correctly even through stamps, folds and signatures |
+   | Security | Low — a mark is easy to forge | High — magnetic ink is hard to counterfeit |
+   | Speed | Very fast | Very fast |
+   | Main use | MCQ answer sheets, ballot papers, surveys, attendance | Bank cheque processing |
 
-    Why banks chose MICR
-    - A cheque passes through many hands and gets stamped, folded and written over. Optical reading would fail; magnetic reading still works because the magnetic signal is unaffected by ink marks on top.
-    - The MICR line at the bottom of a cheque carries the cheque number, routing number, account number and transaction code.
+   Why banks chose MICR
+   - A cheque passes through many hands and gets stamped, folded and written over. Optical reading would fail; magnetic reading still works because the magnetic signal is unaffected by ink marks on top.
+   - The MICR line at the bottom of a cheque carries the cheque number, routing number, account number and transaction code.
 
-    - The third related technology is OCR (Optical Character Recognition), which reads ordinary printed or handwritten TEXT — more flexible than both, but less accurate.
+   - The third related technology is OCR (Optical Character Recognition), which reads ordinary printed or handwritten TEXT — more flexible than both, but less accurate.
 
    Reading marks and reading ink
    ![Input and output devices including scanners and specialised readers alongside monitors and printers](images/io-devices-gfg.webp)
@@ -5235,165 +5235,165 @@ Answer:
 
 Answer: ERP (Enterprise Resource Planning) is integrated software that runs all the core business functions of an organisation — finance, HR, procurement, inventory, production, sales and customer service — on a SINGLE shared database, so every department sees the same data in real time.
 
-    - Popular systems: SAP, Oracle ERP Cloud, Microsoft Dynamics 365, Odoo, ERPNext.
-    - Main benefit: it removes data silos. Without ERP, finance, stores and production each keep their own numbers and they never agree.
+   - Popular systems: SAP, Oracle ERP Cloud, Microsoft Dynamics 365, Odoo, ERPNext.
+   - Main benefit: it removes data silos. Without ERP, finance, stores and production each keep their own numbers and they never agree.
 
-    Implementation challenges
-    - High cost — licence, hardware, consultants, customisation and training often run into crores, and the total is usually underestimated.
-    - Long implementation time — a full ERP rollout typically takes one to three years.
-    - Resistance to change — staff accustomed to old manual processes resist a system that makes their work visible and auditable.
-    - Business process re-engineering — the organisation usually has to change its processes to fit the software, which is politically difficult.
-    - Data migration — cleaning and transferring years of inconsistent legacy data is the most underestimated task in any ERP project.
-    - Over-customisation — heavy modification breaks the upgrade path and multiplies cost.
-    - Inadequate training — a good system fails if users cannot operate it.
-    - Lack of top-management commitment — ERP is an organisational change project, not an IT project. Without executive sponsorship it stalls.
-    - Integration with existing systems — legacy applications and third-party tools must be connected.
-    - Choosing the wrong vendor or product — a mismatch between business size and system complexity.
+   Implementation challenges
+   - High cost — licence, hardware, consultants, customisation and training often run into crores, and the total is usually underestimated.
+   - Long implementation time — a full ERP rollout typically takes one to three years.
+   - Resistance to change — staff accustomed to old manual processes resist a system that makes their work visible and auditable.
+   - Business process re-engineering — the organisation usually has to change its processes to fit the software, which is politically difficult.
+   - Data migration — cleaning and transferring years of inconsistent legacy data is the most underestimated task in any ERP project.
+   - Over-customisation — heavy modification breaks the upgrade path and multiplies cost.
+   - Inadequate training — a good system fails if users cannot operate it.
+   - Lack of top-management commitment — ERP is an organisational change project, not an IT project. Without executive sponsorship it stalls.
+   - Integration with existing systems — legacy applications and third-party tools must be connected.
+   - Choosing the wrong vendor or product — a mismatch between business size and system complexity.
 
-    - Success factors: strong executive sponsorship, a realistic phased rollout, minimum customisation, thorough data cleansing before migration, and continuous user training.
+   - Success factors: strong executive sponsorship, a realistic phased rollout, minimum customisation, thorough data cleansing before migration, and continuous user training.
 
 13. **বর্তমান যুগ চতুর্থ শিল্প বিপ্লবের যুগ। BREB ও সেই যুগের সাথে তালমিলিয়ে চলছে, মানুষের দ্বারপ্রান্তে বিদ্যুৎ সেবা পৌছে দেওয়ার জন্য। BREB এর এমন ৫টি পরিকল্পনা বা উদ্যোগ লিখুন।** *[BREB Junior Assistant Manager (ICT) 2021 compact it 949 (ET: N/A)]*
 
 Answer: BREB (Bangladesh Rural Electrification Board) has taken several IR 4.0 aligned initiatives to bring electricity service to people's doorsteps.
 
-    - Prepaid and smart metering — replacing manual meter reading with prepaid and smart meters, so consumers recharge like a mobile phone and the utility gets accurate, real-time consumption data with no meter-reader visit.
-    - Online billing and digital payment — bills paid through bKash, Nagad, Rocket, internet banking and agent points, removing the need to travel to a Palli Bidyut office.
-    - Online new-connection application — the whole application, document upload, fee payment and tracking done through a web portal, cutting middlemen and delay.
-    - Complaint management through a hotline and app — a call centre and mobile app to report outages, with automatic ticket routing to the nearest crew, replacing the old practice of visiting the office.
-    - SCADA and automated distribution monitoring — remote monitoring of substations and feeders, so faults are detected and isolated quickly instead of waiting for consumer complaints.
+   - Prepaid and smart metering — replacing manual meter reading with prepaid and smart meters, so consumers recharge like a mobile phone and the utility gets accurate, real-time consumption data with no meter-reader visit.
+   - Online billing and digital payment — bills paid through bKash, Nagad, Rocket, internet banking and agent points, removing the need to travel to a Palli Bidyut office.
+   - Online new-connection application — the whole application, document upload, fee payment and tracking done through a web portal, cutting middlemen and delay.
+   - Complaint management through a hotline and app — a call centre and mobile app to report outages, with automatic ticket routing to the nearest crew, replacing the old practice of visiting the office.
+   - SCADA and automated distribution monitoring — remote monitoring of substations and feeders, so faults are detected and isolated quickly instead of waiting for consumer complaints.
 
-    Other initiatives worth mentioning
-    - GIS-based network mapping — every pole, transformer and line recorded on a digital map for faster fault location and planning.
-    - ERP for internal operations — integrated billing, inventory, HR and accounts across all Palli Bidyut Samities.
-    - Solar and renewable integration, including net metering for rooftop solar consumers.
-    - 100% electrification achievement and continuing work on reducing system loss through digital monitoring.
+   Other initiatives worth mentioning
+   - GIS-based network mapping — every pole, transformer and line recorded on a digital map for faster fault location and planning.
+   - ERP for internal operations — integrated billing, inventory, HR and accounts across all Palli Bidyut Samities.
+   - Solar and renewable integration, including net metering for rooftop solar consumers.
+   - 100% electrification achievement and continuing work on reducing system loss through digital monitoring.
 
-    - Common thread: all of these replace a manual, physically-present process with a data-driven remote one — which is exactly what IR 4.0 means for a utility.
+   - Common thread: all of these replace a manual, physically-present process with a data-driven remote one — which is exactly what IR 4.0 means for a utility.
 
 14. **(ii) E-Commerce কী? E-Commerce-এর প্রকারভেদ উল্লেখ করুন। Search engine কী? এর কয়েকটি উদাহরণ দিন।** *[BPSC Assistant Network Engineer 2020 compact it 956, 958 (ET: N/A)]*
 
 Answer:
 
-    (a) E-Commerce
-    - Electronic commerce means buying and selling goods and services over the internet, including the associated payment, marketing and delivery arrangements.
+   (a) E-Commerce
+   - Electronic commerce means buying and selling goods and services over the internet, including the associated payment, marketing and delivery arrangements.
 
-    (b) Types of e-commerce
+   (b) Types of e-commerce
 
-    | Type | Meaning | Example |
-    |---|---|---|
-    | B2B (Business to Business) | One business sells to another | Alibaba, a wholesaler supplying retailers |
-    | B2C (Business to Consumer) | A business sells directly to the end customer | Daraz, Amazon, Chaldal |
-    | C2C (Consumer to Consumer) | Individuals sell to each other through a platform | Bikroy, eBay, Facebook Marketplace |
-    | C2B (Consumer to Business) | An individual offers a service to a business | Upwork, Fiverr freelancers |
-    | B2G / G2B | Business and government transactions | e-GP (electronic Government Procurement) |
-    | G2C | Government services to citizens | e-passport, NID services, tax payment |
+   | Type | Meaning | Example |
+   |---|---|---|
+   | B2B (Business to Business) | One business sells to another | Alibaba, a wholesaler supplying retailers |
+   | B2C (Business to Consumer) | A business sells directly to the end customer | Daraz, Amazon, Chaldal |
+   | C2C (Consumer to Consumer) | Individuals sell to each other through a platform | Bikroy, eBay, Facebook Marketplace |
+   | C2B (Consumer to Business) | An individual offers a service to a business | Upwork, Fiverr freelancers |
+   | B2G / G2B | Business and government transactions | e-GP (electronic Government Procurement) |
+   | G2C | Government services to citizens | e-passport, NID services, tax payment |
 
-    (c) Search engine
-    - A software system that searches the web for pages matching a user's keywords and ranks the results by relevance.
-    - It works in three stages: crawling (bots follow links to discover pages), indexing (page content is stored in a searchable index) and ranking (results ordered by an algorithm such as PageRank).
+   (c) Search engine
+   - A software system that searches the web for pages matching a user's keywords and ranks the results by relevance.
+   - It works in three stages: crawling (bots follow links to discover pages), indexing (page content is stored in a searchable index) and ranking (results ordered by an algorithm such as PageRank).
 
-    (d) Examples of search engines
-    - Google, Bing, Yahoo, DuckDuckGo, Baidu (China), Yandex (Russia), Ask.com.
+   (d) Examples of search engines
+   - Google, Bing, Yahoo, DuckDuckGo, Baidu (China), Yandex (Russia), Ask.com.
 
 15. **Make a list of banking software used in Bangladesh. List the essential features for successful Banking Software and Apps.** *[Sonali & Janata Bank Officer (IT) 2020 compact it 986-987 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
 Answer:
 
-    (a) Core banking software used in Bangladesh
+   (a) Core banking software used in Bangladesh
 
-    | Software | Vendor | Used by |
-    |---|---|---|
-    | Temenos T24 / Transact | Temenos, Switzerland | Many private commercial banks |
-    | Flexcube | Oracle | Several private and foreign banks |
-    | Finacle | Infosys, India | Some private banks |
-    | Ababil | Millennium Information Solution, Bangladesh | Islamic banks |
-    | BankUltimus | Leads Corporation, Bangladesh | Several local banks |
-    | Stelar / eIBS | Local vendors | Smaller banks and NBFIs |
+   | Software | Vendor | Used by |
+   |---|---|---|
+   | Temenos T24 / Transact | Temenos, Switzerland | Many private commercial banks |
+   | Flexcube | Oracle | Several private and foreign banks |
+   | Finacle | Infosys, India | Some private banks |
+   | Ababil | Millennium Information Solution, Bangladesh | Islamic banks |
+   | BankUltimus | Leads Corporation, Bangladesh | Several local banks |
+   | Stelar / eIBS | Local vendors | Smaller banks and NBFIs |
 
-    - Payment and settlement systems: BEFTN, RTGS, NPSB and BACH, all operated by Bangladesh Bank.
-    - MFS platforms: bKash, Nagad, Rocket, Upay.
+   - Payment and settlement systems: BEFTN, RTGS, NPSB and BACH, all operated by Bangladesh Bank.
+   - MFS platforms: bKash, Nagad, Rocket, Upay.
 
-    (b) Essential features of successful banking software and apps
-    - Security — end-to-end encryption, two-factor authentication, biometric login, session timeout and device binding. This is non-negotiable.
-    - Reliability and uptime — 24/7 availability with failover and disaster recovery; a bank app that is down at month end loses customers.
-    - Real-time transaction processing — instant balance update and instant fund transfer.
-    - Simple, clear user interface — usable by customers with limited digital literacy, with Bangla language support.
-    - Regulatory compliance — meets Bangladesh Bank guidelines, AML/CFT rules, KYC and e-KYC requirements, and audit trail retention.
-    - Scalability — handles peak load at salary day and festival periods.
-    - Integration — connects to NPSB, BEFTN, RTGS, MFS wallets, card networks and utility billers.
-    - Comprehensive audit logging — every transaction traceable to a user, device and time.
-    - Notification system — SMS and push alerts for every debit and credit, which is itself a fraud control.
-    - Offline and low-bandwidth support — USSD banking for feature phones and poor network areas.
-    - Customer support inside the app — chat, complaint tracking and card block.
+   (b) Essential features of successful banking software and apps
+   - Security — end-to-end encryption, two-factor authentication, biometric login, session timeout and device binding. This is non-negotiable.
+   - Reliability and uptime — 24/7 availability with failover and disaster recovery; a bank app that is down at month end loses customers.
+   - Real-time transaction processing — instant balance update and instant fund transfer.
+   - Simple, clear user interface — usable by customers with limited digital literacy, with Bangla language support.
+   - Regulatory compliance — meets Bangladesh Bank guidelines, AML/CFT rules, KYC and e-KYC requirements, and audit trail retention.
+   - Scalability — handles peak load at salary day and festival periods.
+   - Integration — connects to NPSB, BEFTN, RTGS, MFS wallets, card networks and utility billers.
+   - Comprehensive audit logging — every transaction traceable to a user, device and time.
+   - Notification system — SMS and push alerts for every debit and credit, which is itself a fraud control.
+   - Offline and low-bandwidth support — USSD banking for feature phones and poor network areas.
+   - Customer support inside the app — chat, complaint tracking and card block.
 
 16. **RFID has huge applications in business, especially in supply chain management and toll collection system. Show the basic working principle of RFID in brief.** *[Sonali & Janata Bank Officer (IT) 2020 compact it 987-988 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
 Answer: RFID (Radio Frequency Identification) identifies and tracks objects automatically using radio waves, without contact and without line of sight.
 
-    Three components
-    - Tag (transponder) — attached to the object. Contains a microchip storing a unique ID and an antenna.
-    - Reader (interrogator) — sends out radio waves and receives the tag's reply.
-    - Backend system — a database and software that turns the ID into meaningful information.
+   Three components
+   - Tag (transponder) — attached to the object. Contains a microchip storing a unique ID and an antenna.
+   - Reader (interrogator) — sends out radio waves and receives the tag's reply.
+   - Backend system — a database and software that turns the ID into meaningful information.
 
-    Working principle
-    ```
-       step 1              step 2                 step 3           step 4
-     +-----------+      radio wave           +-----------+     +-------------+
-     |   RFID    | ===================>      |   RFID    |     |  Backend    |
-     |  READER   |   (energises the tag)     |    TAG    |     |  DATABASE   |
-     |           | <=================        | chip +    |     |             |
-     | antenna + |   tag reflects back       | antenna   |     | ID -> item  |
-     | transceiver|  its unique ID           +-----------+     |  details    |
-     +-----------+                                             +-------------+
-           |                                                         ^
-           |  3. reader sends the ID to the backend                  |
-           +---------------------------------------------------------+
-           |
-           |  4. backend returns the item's details
-           v
-     +-------------+
-     | APPLICATION |   (inventory system, toll gate, library counter)
-     +-------------+
-    ```
+   Working principle
+   ```
+      step 1              step 2                 step 3           step 4
+    +-----------+      radio wave           +-----------+     +-------------+
+    |   RFID    | ===================>      |   RFID    |     |  Backend    |
+    |  READER   |   (energises the tag)     |    TAG    |     |  DATABASE   |
+    |           | <=================        | chip +    |     |             |
+    | antenna + |   tag reflects back       | antenna   |     | ID -> item  |
+    | transceiver|  its unique ID           +-----------+     |  details    |
+    +-----------+                                             +-------------+
+          |                                                         ^
+          |  3. reader sends the ID to the backend                  |
+          +---------------------------------------------------------+
+          |
+          |  4. backend returns the item's details
+          v
+    +-------------+
+    | APPLICATION |   (inventory system, toll gate, library counter)
+    +-------------+
+   ```
 
-    How each step works
-    - **1. The reader transmits.** The reader's antenna sends out a radio signal continuously.
-    - **2. The tag answers.** A `passive` tag has no battery at all — the incoming radio wave itself induces enough current in the tag's antenna to power the chip, which then reflects back its stored ID. An `active` tag has its own battery and broadcasts further.
-    - **3. The reader forwards the ID** to the backend system.
-    - **4. The backend looks the ID up** and returns what that object actually is, and the application acts on it.
+   How each step works
+   - **1. The reader transmits.** The reader's antenna sends out a radio signal continuously.
+   - **2. The tag answers.** A `passive` tag has no battery at all — the incoming radio wave itself induces enough current in the tag's antenna to power the chip, which then reflects back its stored ID. An `active` tag has its own battery and broadcasts further.
+   - **3. The reader forwards the ID** to the backend system.
+   - **4. The backend looks the ID up** and returns what that object actually is, and the application acts on it.
 
-    Why RFID beats barcodes
+   Why RFID beats barcodes
 
-    | Point | Barcode | RFID |
-    |---|---|---|
-    | Line of sight | **Required** — the scanner must see it | **Not required** — works through boxes |
-    | Reading many at once | One at a time | **Hundreds at once** (bulk reading) |
-    | Range | A few centimetres | Centimetres to many metres |
-    | Data | Fixed, printed | Can be **rewritten** |
-    | Durability | Damaged by dirt or tearing | Sealed inside plastic, survives rough handling |
-    | Cost | Almost free | More expensive per tag |
+   | Point | Barcode | RFID |
+   |---|---|---|
+   | Line of sight | **Required** — the scanner must see it | **Not required** — works through boxes |
+   | Reading many at once | One at a time | **Hundreds at once** (bulk reading) |
+   | Range | A few centimetres | Centimetres to many metres |
+   | Data | Fixed, printed | Can be **rewritten** |
+   | Durability | Damaged by dirt or tearing | Sealed inside plastic, survives rough handling |
+   | Cost | Almost free | More expensive per tag |
 
-    Where it is used
-    - **Supply chain:** a whole pallet is read as the truck drives through the gate, instead of unloading and scanning each carton.
-    - **Toll collection:** the car's tag is read at speed, the toll is deducted automatically, and the barrier opens without stopping.
-    - Also: library books, access-control cards, livestock tags, passports, and shop anti-theft gates.
+   Where it is used
+   - **Supply chain:** a whole pallet is read as the truck drives through the gate, instead of unloading and scanning each carton.
+   - **Toll collection:** the car's tag is read at speed, the toll is deducted automatically, and the barrier opens without stopping.
+   - Also: library books, access-control cards, livestock tags, passports, and shop anti-theft gates.
 
-    - Step 1 — the reader continuously transmits a radio signal through its antenna.
-    - Step 2 — when a tag enters the field, its antenna picks up the signal. A PASSIVE tag has no battery; it draws power from the reader's radio energy itself.
-    - Step 3 — the powered chip transmits its stored unique ID back to the reader.
-    - Step 4 — the reader passes the ID to the backend, which looks it up and returns the product, vehicle or person details.
+   - Step 1 — the reader continuously transmits a radio signal through its antenna.
+   - Step 2 — when a tag enters the field, its antenna picks up the signal. A PASSIVE tag has no battery; it draws power from the reader's radio energy itself.
+   - Step 3 — the powered chip transmits its stored unique ID back to the reader.
+   - Step 4 — the reader passes the ID to the backend, which looks it up and returns the product, vehicle or person details.
 
-    Types of tag
-    - Passive — no battery, powered by the reader, range up to a few metres, cheap. Used on retail items and library books.
-    - Active — has its own battery, range up to 100 m, more expensive. Used for vehicle and container tracking.
-    - Semi-passive — battery powers the chip but not the transmission.
+   Types of tag
+   - Passive — no battery, powered by the reader, range up to a few metres, cheap. Used on retail items and library books.
+   - Active — has its own battery, range up to 100 m, more expensive. Used for vehicle and container tracking.
+   - Semi-passive — battery powers the chip but not the transmission.
 
-    Applications
-    - Supply chain — pallets and cartons are read in bulk as a truck passes a gate, without unloading. Inventory count that took hours takes minutes.
-    - Toll collection — a tag on the windscreen is read while the vehicle moves, and the toll is deducted automatically.
-    - Also: access control cards, library book management, animal tracking, passport chips, and hospital asset tracking.
+   Applications
+   - Supply chain — pallets and cartons are read in bulk as a truck passes a gate, without unloading. Inventory count that took hours takes minutes.
+   - Toll collection — a tag on the windscreen is read while the vehicle moves, and the toll is deducted automatically.
+   - Also: access control cards, library book management, animal tracking, passport chips, and hospital asset tracking.
 
-    - Advantage over barcode: no line of sight needed, many tags read simultaneously, the tag is rewritable, and it survives dirt and rough handling. Disadvantage: higher cost per tag and possible radio interference near metal or liquid.
+   - Advantage over barcode: no line of sight needed, many tags read simultaneously, the tag is rewritable, and it survives dirt and rough handling. Disadvantage: higher cost per tag and possible radio interference near metal or liquid.
 
    Where RFID fits
    ![An IoT architecture with the sensing and identification layer at the bottom feeding data upward through the network to processing and applications](images/iot-architecture.webp)
@@ -5404,191 +5404,191 @@ Answer: RFID (Radio Frequency Identification) identifies and tracks objects auto
 
 Answer:
 
-    (a) E-Government
-    - The use of ICT by government to deliver public services, share information and interact with citizens, businesses and other government offices efficiently and transparently.
+   (a) E-Government
+   - The use of ICT by government to deliver public services, share information and interact with citizens, businesses and other government offices efficiently and transparently.
 
-    Four interaction models
-    - G2C (Government to Citizen) — services to the public: NID, e-passport, birth registration, tax payment.
-    - G2B (Government to Business) — trade licence, e-GP procurement, VAT registration.
-    - G2G (Government to Government) — data sharing between ministries and departments.
-    - G2E (Government to Employee) — payroll, HR and training systems for civil servants.
+   Four interaction models
+   - G2C (Government to Citizen) — services to the public: NID, e-passport, birth registration, tax payment.
+   - G2B (Government to Business) — trade licence, e-GP procurement, VAT registration.
+   - G2G (Government to Government) — data sharing between ministries and departments.
+   - G2E (Government to Employee) — payroll, HR and training systems for civil servants.
 
-    (b) Implementation through the Digital Bangladesh vision
-    - Infrastructure first — the Info-Sarkar project laid optical fibre to union level, and Union Digital Centres (about 5,000 of them) put a service point within reach of every village.
-    - National Portal — a single web gateway linking all ministry and district websites.
-    - e-Service delivery — e-passport, e-TIN, online birth and death registration, land record digitisation (e-Porcha) and e-mutation.
-    - e-GP (electronic Government Procurement) — all public tenders online, which cut collusion and tender manipulation sharply.
-    - e-Nothi (Digital File System) — files move electronically between officers instead of on paper, with full tracking.
-    - e-Payment — government fees paid through MFS and cards.
-    - Digital literacy and capacity — training of civil servants and citizens, without which the systems go unused.
-    - Legal framework — ICT Act, Digital Security Act, Right to Information Act, and a data protection framework.
-    - Interoperability — a shared national data architecture so ministries can exchange data instead of each rebuilding the same database.
+   (b) Implementation through the Digital Bangladesh vision
+   - Infrastructure first — the Info-Sarkar project laid optical fibre to union level, and Union Digital Centres (about 5,000 of them) put a service point within reach of every village.
+   - National Portal — a single web gateway linking all ministry and district websites.
+   - e-Service delivery — e-passport, e-TIN, online birth and death registration, land record digitisation (e-Porcha) and e-mutation.
+   - e-GP (electronic Government Procurement) — all public tenders online, which cut collusion and tender manipulation sharply.
+   - e-Nothi (Digital File System) — files move electronically between officers instead of on paper, with full tracking.
+   - e-Payment — government fees paid through MFS and cards.
+   - Digital literacy and capacity — training of civil servants and citizens, without which the systems go unused.
+   - Legal framework — ICT Act, Digital Security Act, Right to Information Act, and a data protection framework.
+   - Interoperability — a shared national data architecture so ministries can exchange data instead of each rebuilding the same database.
 
-    - The four pillars of Digital Bangladesh (declared 2009, target 2021): human resource development, connecting citizens, digital government, and promoting the ICT industry.
+   - The four pillars of Digital Bangladesh (declared 2009, target 2021): human resource development, connecting citizens, digital government, and promoting the ICT industry.
 
 18. **b) List some factors that are needed to implement Digital Bangladesh.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1031 (ET: N/A)]*
 
 Answer: Successful implementation depends on several factors working together.
 
-    - ICT infrastructure — nationwide broadband and optical fibre, reliable electricity, data centres and submarine cable capacity.
-    - Affordable internet and devices — low-cost data packages and smartphones, otherwise services reach only the well-off.
-    - Digital literacy — training for citizens and for government officers; a service nobody can use is not a service.
-    - Skilled human resources — programmers, network engineers, cybersecurity specialists and data analysts, produced through education reform.
-    - Political commitment and continuity — sustained funding and priority across governments.
-    - Legal and regulatory framework — ICT Act, digital security law, data protection law and e-signature recognition.
-    - Cybersecurity — protection of national data centres, financial systems and citizen data; a single major breach destroys public trust.
-    - Interoperability and standards — common data formats so ministries can share data.
-    - e-Payment ecosystem — MFS, cards and internet banking integrated with government services.
-    - Private sector participation — local software industry, startups and public-private partnership.
-    - Content in Bangla — services and information in the local language.
-    - Rural focus — Union Digital Centres and agent networks so services reach beyond the cities.
-    - Change management — many officials resist systems that make their work transparent; this is a bigger obstacle than technology.
+   - ICT infrastructure — nationwide broadband and optical fibre, reliable electricity, data centres and submarine cable capacity.
+   - Affordable internet and devices — low-cost data packages and smartphones, otherwise services reach only the well-off.
+   - Digital literacy — training for citizens and for government officers; a service nobody can use is not a service.
+   - Skilled human resources — programmers, network engineers, cybersecurity specialists and data analysts, produced through education reform.
+   - Political commitment and continuity — sustained funding and priority across governments.
+   - Legal and regulatory framework — ICT Act, digital security law, data protection law and e-signature recognition.
+   - Cybersecurity — protection of national data centres, financial systems and citizen data; a single major breach destroys public trust.
+   - Interoperability and standards — common data formats so ministries can share data.
+   - e-Payment ecosystem — MFS, cards and internet banking integrated with government services.
+   - Private sector participation — local software industry, startups and public-private partnership.
+   - Content in Bangla — services and information in the local language.
+   - Rural focus — Union Digital Centres and agent networks so services reach beyond the cities.
+   - Change management — many officials resist systems that make their work transparent; this is a bigger obstacle than technology.
 
 19. **c) Mention some government entities that have taken E-Government initiatives. What initiatives are taken by the Bangladesh Public Service Commission?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1031 (ET: N/A)]*
 
 Answer:
 
-    (a) Government entities with e-Government initiatives
-    - a2i (Aspire to Innovate) — the ICT Division programme that drives most digital service innovation, including Union Digital Centres and the National Portal.
-    - NID Wing, Election Commission — national ID card, voter database and online NID services.
-    - Department of Immigration and Passports — e-passport and online application system.
-    - National Board of Revenue (NBR) — e-TIN registration, online return submission, VAT online.
-    - CPTU, Ministry of Planning — e-GP electronic tendering platform.
-    - Ministry of Land — e-Porcha, e-mutation and online land development tax.
-    - Registrar General's office — online birth and death registration (BDRIS).
-    - Bangladesh Bank — BEFTN, RTGS, NPSB, online CIB.
-    - Directorate General of Health Services — Shastho Batayon 16263, Surokkha vaccine platform.
-    - BTRC, Bangladesh Police (online GD), BRTA (online licence and fitness).
+   (a) Government entities with e-Government initiatives
+   - a2i (Aspire to Innovate) — the ICT Division programme that drives most digital service innovation, including Union Digital Centres and the National Portal.
+   - NID Wing, Election Commission — national ID card, voter database and online NID services.
+   - Department of Immigration and Passports — e-passport and online application system.
+   - National Board of Revenue (NBR) — e-TIN registration, online return submission, VAT online.
+   - CPTU, Ministry of Planning — e-GP electronic tendering platform.
+   - Ministry of Land — e-Porcha, e-mutation and online land development tax.
+   - Registrar General's office — online birth and death registration (BDRIS).
+   - Bangladesh Bank — BEFTN, RTGS, NPSB, online CIB.
+   - Directorate General of Health Services — Shastho Batayon 16263, Surokkha vaccine platform.
+   - BTRC, Bangladesh Police (online GD), BRTA (online licence and fitness).
 
-    (b) BPSC initiatives
-    - Online application system — BCS and non-cadre applications submitted through the BPSC website with online fee payment through Teletalk.
-    - Online admit card download and result publication on the website.
-    - SMS notification — exam date, admit card and result alerts.
-    - Digital question bank and OMR-based MCQ evaluation — automated marking of preliminary examinations.
-    - Online viva scheduling and applicant tracking.
-    - BPSC website and mobile app for circulars, syllabus and notices.
-    - Digital archive of records for cadre and non-cadre recruitment.
+   (b) BPSC initiatives
+   - Online application system — BCS and non-cadre applications submitted through the BPSC website with online fee payment through Teletalk.
+   - Online admit card download and result publication on the website.
+   - SMS notification — exam date, admit card and result alerts.
+   - Digital question bank and OMR-based MCQ evaluation — automated marking of preliminary examinations.
+   - Online viva scheduling and applicant tracking.
+   - BPSC website and mobile app for circulars, syllabus and notices.
+   - Digital archive of records for cadre and non-cadre recruitment.
 
 20. **d) State the E-Government initiatives taken in health and education sectors of Bangladesh?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1031 (ET: N/A)]*
 
 Answer:
 
-    (a) Health sector initiatives
-    - Shastho Batayon 16263 — a 24-hour national health call centre giving medical advice by phone.
-    - Surokkha platform — online COVID-19 vaccine registration and certificate download.
-    - Telemedicine services — upazila health complexes connected to specialist doctors in district and medical college hospitals.
-    - DHIS2 health information system — nationwide reporting of health data from every facility.
-    - Online doctor and hospital directory and appointment booking.
-    - e-Health records and MIS under the Directorate General of Health Services.
-    - Mobile health (mHealth) — SMS-based maternal health advice such as the Aponjon service.
-    - Online medicine and blood donor platforms (Sandhani, Badhan digital registries).
+   (a) Health sector initiatives
+   - Shastho Batayon 16263 — a 24-hour national health call centre giving medical advice by phone.
+   - Surokkha platform — online COVID-19 vaccine registration and certificate download.
+   - Telemedicine services — upazila health complexes connected to specialist doctors in district and medical college hospitals.
+   - DHIS2 health information system — nationwide reporting of health data from every facility.
+   - Online doctor and hospital directory and appointment booking.
+   - e-Health records and MIS under the Directorate General of Health Services.
+   - Mobile health (mHealth) — SMS-based maternal health advice such as the Aponjon service.
+   - Online medicine and blood donor platforms (Sandhani, Badhan digital registries).
 
-    (b) Education sector initiatives
-    - Shikkhok Batayon — a national portal where teachers share and download digital lesson content.
-    - Muktopaath — a free e-learning platform for teachers and skills training.
-    - Multimedia classrooms — laptops and projectors supplied to schools nationwide.
-    - "Ghore Boshe Shikhi" — televised lessons on Sangsad TV during COVID-19 school closure.
-    - Online textbook distribution — all NCTB textbooks freely downloadable.
-    - Online admission — school, college and university admission applications and results online.
-    - Online result publication — SSC, HSC and board results by web and SMS.
-    - e-Primary school census and EMIS — digital record of every institution, teacher and student.
-    - Digital content for the disabled — audio and sign-language learning material.
-    - BANBEIS database and the education MIS for planning and monitoring.
+   (b) Education sector initiatives
+   - Shikkhok Batayon — a national portal where teachers share and download digital lesson content.
+   - Muktopaath — a free e-learning platform for teachers and skills training.
+   - Multimedia classrooms — laptops and projectors supplied to schools nationwide.
+   - "Ghore Boshe Shikhi" — televised lessons on Sangsad TV during COVID-19 school closure.
+   - Online textbook distribution — all NCTB textbooks freely downloadable.
+   - Online admission — school, college and university admission applications and results online.
+   - Online result publication — SSC, HSC and board results by web and SMS.
+   - e-Primary school census and EMIS — digital record of every institution, teacher and student.
+   - Digital content for the disabled — audio and sign-language learning material.
+   - BANBEIS database and the education MIS for planning and monitoring.
 
 21. **(a) Differentiate between e-commerce and e-business. How does e-commerce exploit self-serviced strategy to increase the market share?** *[BPSC Assistant Programmer (CSE) 2019 compact it 1127-1129 (ET: N/A)]*
 
 Answer:
 
-    (a) E-commerce vs e-business
+   (a) E-commerce vs e-business
 
-    | Point | E-commerce | E-business |
-    |---|---|---|
-    | Scope | Narrow — buying and selling only | Broad — ALL business activities done electronically |
-    | Includes | Online transactions, payment, delivery | E-commerce PLUS supply chain, CRM, ERP, HR, e-learning, internal processes |
-    | Focus | External, customer facing | Both internal and external |
-    | Network used | Mainly the internet | Internet, intranet and extranet |
-    | Money involved | A monetary transaction is essential | Not necessarily — internal processes involve no sale |
-    | Relationship | E-commerce is a SUBSET of e-business | E-business is the superset |
-    | Example | Buying a phone on Daraz | Daraz's whole operation — supplier portal, warehouse system, HR, analytics, plus the storefront |
+   | Point | E-commerce | E-business |
+   |---|---|---|
+   | Scope | Narrow — buying and selling only | Broad — ALL business activities done electronically |
+   | Includes | Online transactions, payment, delivery | E-commerce PLUS supply chain, CRM, ERP, HR, e-learning, internal processes |
+   | Focus | External, customer facing | Both internal and external |
+   | Network used | Mainly the internet | Internet, intranet and extranet |
+   | Money involved | A monetary transaction is essential | Not necessarily — internal processes involve no sale |
+   | Relationship | E-commerce is a SUBSET of e-business | E-business is the superset |
+   | Example | Buying a phone on Daraz | Daraz's whole operation — supplier portal, warehouse system, HR, analytics, plus the storefront |
 
-    (b) How e-commerce uses the self-service strategy to increase market share
-    - Self-service means the customer performs the work the seller's staff used to do — browsing, comparing, ordering, paying and tracking — through the platform itself.
-    - Lower operating cost — no salespeople, no shop rent. Savings are passed on as lower prices, which attracts price-sensitive customers and grows share.
-    - 24/7 availability — the store never closes, so sales are captured outside business hours and across time zones.
-    - Unlimited shelf space — a physical shop stocks hundreds of items; an online store lists millions. This "long tail" captures demand no physical retailer can serve.
-    - Personalisation at scale — recommendation engines show each customer relevant products automatically, raising basket size without any human effort.
-    - Customer self-management — order tracking, returns, invoice download and account settings handled by the customer, cutting support cost and improving satisfaction because there is no waiting.
-    - Reviews and ratings — customers generate the trust content themselves, which is more persuasive than advertising and costs nothing.
-    - Frictionless checkout — saved addresses, saved cards and one-click ordering reduce cart abandonment.
-    - Geographic reach — one platform serves the whole country without opening a single branch.
+   (b) How e-commerce uses the self-service strategy to increase market share
+   - Self-service means the customer performs the work the seller's staff used to do — browsing, comparing, ordering, paying and tracking — through the platform itself.
+   - Lower operating cost — no salespeople, no shop rent. Savings are passed on as lower prices, which attracts price-sensitive customers and grows share.
+   - 24/7 availability — the store never closes, so sales are captured outside business hours and across time zones.
+   - Unlimited shelf space — a physical shop stocks hundreds of items; an online store lists millions. This "long tail" captures demand no physical retailer can serve.
+   - Personalisation at scale — recommendation engines show each customer relevant products automatically, raising basket size without any human effort.
+   - Customer self-management — order tracking, returns, invoice download and account settings handled by the customer, cutting support cost and improving satisfaction because there is no waiting.
+   - Reviews and ratings — customers generate the trust content themselves, which is more persuasive than advertising and costs nothing.
+   - Frictionless checkout — saved addresses, saved cards and one-click ordering reduce cart abandonment.
+   - Geographic reach — one platform serves the whole country without opening a single branch.
 
-    - Net effect: cost per transaction falls as volume rises, allowing lower prices and wider reach — a self-reinforcing loop that steadily takes market share from traditional retail.
+   - Net effect: cost per transaction falls as volume rises, allowing lower prices and wider reach — a self-reinforcing loop that steadily takes market share from traditional retail.
 
 22. **(b) Distinguish between traditional business planning assumption and today’s sense and response strategy.** *[BPSC Assistant Programmer (CSE) 2019 compact it 1127-1129 (ET: N/A)]*
 
 Answer:
 
-    | Point | Traditional planning ("make and sell") | Sense and response strategy |
-    |---|---|---|
-    | Core assumption | The future is predictable | The future is uncertain and changes fast |
-    | Approach | Forecast demand, then plan and produce | Sense actual demand signals, then respond |
-    | Planning cycle | Long — annual or multi-year plans | Continuous, short cycles |
-    | Inventory | Build to stock, based on forecast | Build to order, minimal stock |
-    | Customer role | Passive receiver of what is produced | Active source of the signal that drives production |
-    | Data use | Historical data, periodic reports | Real-time data from sales, sensors and social media |
-    | Structure | Rigid hierarchy, fixed processes | Flexible, cross-functional, adaptive |
-    | Risk | Large loss if the forecast is wrong — unsold stock or missed demand | Lower forecast risk, but needs constant sensing capability |
-    | Example | A garment factory producing a full season's stock on last year's numbers | Zara-style fast fashion, restocking weekly from live sales data |
+   | Point | Traditional planning ("make and sell") | Sense and response strategy |
+   |---|---|---|
+   | Core assumption | The future is predictable | The future is uncertain and changes fast |
+   | Approach | Forecast demand, then plan and produce | Sense actual demand signals, then respond |
+   | Planning cycle | Long — annual or multi-year plans | Continuous, short cycles |
+   | Inventory | Build to stock, based on forecast | Build to order, minimal stock |
+   | Customer role | Passive receiver of what is produced | Active source of the signal that drives production |
+   | Data use | Historical data, periodic reports | Real-time data from sales, sensors and social media |
+   | Structure | Rigid hierarchy, fixed processes | Flexible, cross-functional, adaptive |
+   | Risk | Large loss if the forecast is wrong — unsold stock or missed demand | Lower forecast risk, but needs constant sensing capability |
+   | Example | A garment factory producing a full season's stock on last year's numbers | Zara-style fast fashion, restocking weekly from live sales data |
 
-    Why the shift happened
-    - Market change accelerated, product life cycles shortened and customer preferences became volatile, so long-horizon forecasts stopped being reliable.
-    - ICT made sensing cheap — POS data, e-commerce analytics, IoT sensors and social media listening give near-real-time demand signals that did not exist before.
+   Why the shift happened
+   - Market change accelerated, product life cycles shortened and customer preferences became volatile, so long-horizon forecasts stopped being reliable.
+   - ICT made sensing cheap — POS data, e-commerce analytics, IoT sensors and social media listening give near-real-time demand signals that did not exist before.
 
-    - In practice most firms combine both: long-term strategic direction is planned, while operational decisions such as production quantity and pricing are sense-and-respond.
+   - In practice most firms combine both: long-term strategic direction is planned, while operational decisions such as production quantity and pricing are sense-and-respond.
 
 23. **(c) Write down the advantages of using internet in business organization. How is legacy system included in intranet of an organization?** *[BPSC Assistant Programmer (CSE) 2019 compact it 1127-1129 (ET: N/A)]*
 
 Answer:
 
-    (a) Advantages of the internet in a business organisation
-    - Global market reach at low cost — email/VoIP replace travel, and the online storefront runs 24/7.
-    - Faster access to market research, competitor and supplier data.
-    - Cheaper marketing (search/social/email) and improved customer service (chat, tickets, self-service).
-    - Supply-chain efficiency via extranets/EDI, and remote work/collaboration through cloud documents.
-    - Cloud services rented on demand, and analytics-driven pricing/stocking decisions.
+   (a) Advantages of the internet in a business organisation
+   - Global market reach at low cost — email/VoIP replace travel, and the online storefront runs 24/7.
+   - Faster access to market research, competitor and supplier data.
+   - Cheaper marketing (search/social/email) and improved customer service (chat, tickets, self-service).
+   - Supply-chain efficiency via extranets/EDI, and remote work/collaboration through cloud documents.
+   - Cloud services rented on demand, and analytics-driven pricing/stocking decisions.
 
-    (b) How a legacy system is included in the intranet
-    - A legacy system is an old but business-critical application (e.g. a mainframe) that cannot simply be discarded since it holds essential data/logic.
-    - Integration methods: a web front-end (screen scraping) placed in front of it; a middleware/ESB layer translating protocols; an API wrapper exposing its functions as REST/SOAP; a database gateway (ODBC/JDBC); or ETL replication into a modern data warehouse.
-    - Long term, a gradual "strangler pattern" migration builds new intranet modules that take over legacy functions one at a time until the old system is retired.
-    - This matters because replacing a working legacy system outright is expensive and risky — wrapping it gives a modern interface while the proven core keeps running.
+   (b) How a legacy system is included in the intranet
+   - A legacy system is an old but business-critical application (e.g. a mainframe) that cannot simply be discarded since it holds essential data/logic.
+   - Integration methods: a web front-end (screen scraping) placed in front of it; a middleware/ESB layer translating protocols; an API wrapper exposing its functions as REST/SOAP; a database gateway (ODBC/JDBC); or ETL replication into a modern data warehouse.
+   - Long term, a gradual "strangler pattern" migration builds new intranet modules that take over legacy functions one at a time until the old system is retired.
+   - This matters because replacing a working legacy system outright is expensive and risky — wrapping it gives a modern interface while the proven core keeps running.
 
 24. **What is E-Commerce? What are the types of E-commerce?** *[NESCO Assistant Manager (MIS & ICT) 2018 compact it 1177 (ET: N/A)]*
 
 Answer: E-commerce (electronic commerce) is the buying and selling of goods and services over the internet, together with the electronic payment, marketing and delivery arrangements that support it.
 
-    Components of an e-commerce system
-    - An online catalogue, a shopping cart, a payment gateway, a delivery mechanism and a customer account system.
+   Components of an e-commerce system
+   - An online catalogue, a shopping cart, a payment gateway, a delivery mechanism and a customer account system.
 
-    Types of e-commerce
+   Types of e-commerce
 
-    | Type | Meaning | Example |
-    |---|---|---|
-    | B2B — Business to Business | A business sells to another business, usually in bulk with negotiated pricing | Alibaba, a wholesaler supplying retail shops |
-    | B2C — Business to Consumer | A business sells directly to the end consumer | Daraz, Amazon, Chaldal, Rokomari |
-    | C2C — Consumer to Consumer | Individuals sell to each other through a platform that takes a fee | Bikroy, eBay, Facebook Marketplace |
-    | C2B — Consumer to Business | An individual offers a product or service to a business | Upwork and Fiverr freelancers, stock photo sellers |
-    | B2G / G2B — Business and Government | Business transactions with government | e-GP electronic tendering |
-    | G2C — Government to Citizen | Government delivers paid services to citizens online | e-passport fee, online tax payment |
+   | Type | Meaning | Example |
+   |---|---|---|
+   | B2B — Business to Business | A business sells to another business, usually in bulk with negotiated pricing | Alibaba, a wholesaler supplying retail shops |
+   | B2C — Business to Consumer | A business sells directly to the end consumer | Daraz, Amazon, Chaldal, Rokomari |
+   | C2C — Consumer to Consumer | Individuals sell to each other through a platform that takes a fee | Bikroy, eBay, Facebook Marketplace |
+   | C2B — Consumer to Business | An individual offers a product or service to a business | Upwork and Fiverr freelancers, stock photo sellers |
+   | B2G / G2B — Business and Government | Business transactions with government | e-GP electronic tendering |
+   | G2C — Government to Citizen | Government delivers paid services to citizens online | e-passport fee, online tax payment |
 
-    Other models sometimes listed
-    - B2B2C — a business sells through another business to the consumer, as marketplaces do.
-    - D2C (Direct to Consumer) — a manufacturer sells straight to the customer, bypassing retailers.
-    - F-commerce — selling through a Facebook page; a subset of B2C very common in Bangladesh.
+   Other models sometimes listed
+   - B2B2C — a business sells through another business to the consumer, as marketplaces do.
+   - D2C (Direct to Consumer) — a manufacturer sells straight to the customer, bypassing retailers.
+   - F-commerce — selling through a Facebook page; a subset of B2C very common in Bangladesh.
 
-    Advantages and limitations
-    - Advantages: wider reach, lower cost, 24/7 availability, easy price comparison, personalisation.
-    - Limitations: no physical inspection before buying, delivery delay, payment fraud risk, return difficulties, and dependence on internet access and digital literacy.
+   Advantages and limitations
+   - Advantages: wider reach, lower cost, 24/7 availability, easy price comparison, personalisation.
+   - Limitations: no physical inspection before buying, delivery delay, payment fraud risk, return difficulties, and dependence on internet access and digital literacy.
 
 ## Software Types & Classification (17)
 
@@ -5981,85 +5981,85 @@ Answer: Software is the set of programs, instructions and associated data that t
 
 Answer:
 
-    | Part | Answer |
-    |---|---|
-    | (i) | `winword` — type it in the Run dialog (`Win + R`) and press Enter |
-    | (ii) | Automation — to automate repetitive tasks |
-    | (iii) | Cell |
-    | (iv) | Root folder (root directory) |
-    | (v) | Data dictionary (also called the system catalogue) |
+   | Part | Answer |
+   |---|---|
+   | (i) | `winword` — type it in the Run dialog (`Win + R`) and press Enter |
+   | (ii) | Automation — to automate repetitive tasks |
+   | (iii) | Cell |
+   | (iv) | Root folder (root directory) |
+   | (v) | Data dictionary (also called the system catalogue) |
 
-    Explanations
-    - (i) Other Run commands: `excel` for Excel, `powerpnt` for PowerPoint, `notepad`, `calc`, `cmd`, `mspaint`.
-    - (ii) A macro records a sequence of actions so it can be replayed with one click or keystroke. In Office it is written in VBA (Visual Basic for Applications). It saves time on repetitive formatting, calculation and report generation.
-    - (iii) A cell is the box formed where a row meets a column, addressed as `A1`, `B5`.
-    - (iv) The root folder is the topmost directory of a storage device, written as `C:\` in Windows and `/` in Linux. Every other folder lies inside it.
-    - (v) The data dictionary stores metadata — the definitions of tables, columns, data types, indexes, constraints and users. It is the database's description of itself.
+   Explanations
+   - (i) Other Run commands: `excel` for Excel, `powerpnt` for PowerPoint, `notepad`, `calc`, `cmd`, `mspaint`.
+   - (ii) A macro records a sequence of actions so it can be replayed with one click or keystroke. In Office it is written in VBA (Visual Basic for Applications). It saves time on repetitive formatting, calculation and report generation.
+   - (iii) A cell is the box formed where a row meets a column, addressed as `A1`, `B5`.
+   - (iv) The root folder is the topmost directory of a storage device, written as `C:\` in Windows and `/` in Linux. Every other folder lies inside it.
+   - (v) The data dictionary stores metadata — the definitions of tables, columns, data types, indexes, constraints and users. It is the database's description of itself.
 
 13. **What is DSS? Write the difference between MIS and DSS.** *[NWPGCL Assistant Engineer (CSE) 2019 compact it 1152 (ET: RUET)]*
 
 Answer: DSS (Decision Support System) is a computer-based information system that helps managers make SEMI-STRUCTURED and UNSTRUCTURED decisions by providing analytical models, simulation and what-if analysis on both internal and external data.
 
-    Components of a DSS
-    - Database — internal and external data.
-    - Model base — statistical, financial and optimisation models.
-    - User interface — interactive, so the manager drives the analysis directly.
+   Components of a DSS
+   - Database — internal and external data.
+   - Model base — statistical, financial and optimisation models.
+   - User interface — interactive, so the manager drives the analysis directly.
 
-    MIS vs DSS
+   MIS vs DSS
 
-    | Point | MIS | DSS |
-    |---|---|---|
-    | Purpose | Reports on routine operations | Supports complex, non-routine decisions |
-    | Decision type | Structured, repetitive | Semi-structured and unstructured |
-    | Users | Middle management | Middle and top management, analysts |
-    | Output | Fixed periodic reports | Interactive analysis, forecasts, what-if results |
-    | Data source | Mainly internal transaction data | Internal plus external data |
-    | Flexibility | Low — fixed formats | High — user-driven |
-    | Analysis | Summarising and comparing | Modelling, simulation, optimisation |
-    | Question answered | "What happened?" | "What if?" and "What should we do?" |
-    | Example | Monthly branch performance report | Should we open a new branch in this upazila? |
+   | Point | MIS | DSS |
+   |---|---|---|
+   | Purpose | Reports on routine operations | Supports complex, non-routine decisions |
+   | Decision type | Structured, repetitive | Semi-structured and unstructured |
+   | Users | Middle management | Middle and top management, analysts |
+   | Output | Fixed periodic reports | Interactive analysis, forecasts, what-if results |
+   | Data source | Mainly internal transaction data | Internal plus external data |
+   | Flexibility | Low — fixed formats | High — user-driven |
+   | Analysis | Summarising and comparing | Modelling, simulation, optimisation |
+   | Question answered | "What happened?" | "What if?" and "What should we do?" |
+   | Example | Monthly branch performance report | Should we open a new branch in this upazila? |
 
-    - Relationship: a DSS often consumes the data produced by the MIS, which in turn is built on TPS transaction data.
+   - Relationship: a DSS often consumes the data produced by the MIS, which in turn is built on TPS transaction data.
 
 14. **Compare between TPS and DSS.** *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 compact it 1165-1166 (ET: N/A)]*
 
 Answer:
 
-    | Point | TPS (Transaction Processing System) | DSS (Decision Support System) |
-    |---|---|---|
-    | Purpose | Records and processes day-to-day business transactions | Supports managers in making complex decisions |
-    | Level of management | Operational — the lowest level | Tactical and strategic — middle and top level |
-    | Users | Clerks, cashiers, operational staff | Managers, analysts, executives |
-    | Data volume | Very high — thousands of transactions per day | Lower volume, but wider variety |
-    | Data type | Detailed, current, internal | Summarised, historical plus external |
-    | Processing | Repetitive, routine, real-time or batch | Interactive, ad hoc, analytical |
-    | Output | Transaction records, receipts, confirmations | Reports, forecasts, what-if scenarios, recommendations |
-    | Decision type | Structured, pre-defined rules | Semi-structured and unstructured |
-    | Response requirement | Must be fast and always available | Can take longer; accuracy matters more than speed |
-    | Banking example | Recording a cash deposit or ATM withdrawal | Deciding the interest rate for a new deposit product |
+   | Point | TPS (Transaction Processing System) | DSS (Decision Support System) |
+   |---|---|---|
+   | Purpose | Records and processes day-to-day business transactions | Supports managers in making complex decisions |
+   | Level of management | Operational — the lowest level | Tactical and strategic — middle and top level |
+   | Users | Clerks, cashiers, operational staff | Managers, analysts, executives |
+   | Data volume | Very high — thousands of transactions per day | Lower volume, but wider variety |
+   | Data type | Detailed, current, internal | Summarised, historical plus external |
+   | Processing | Repetitive, routine, real-time or batch | Interactive, ad hoc, analytical |
+   | Output | Transaction records, receipts, confirmations | Reports, forecasts, what-if scenarios, recommendations |
+   | Decision type | Structured, pre-defined rules | Semi-structured and unstructured |
+   | Response requirement | Must be fast and always available | Can take longer; accuracy matters more than speed |
+   | Banking example | Recording a cash deposit or ATM withdrawal | Deciding the interest rate for a new deposit product |
 
-    Relationship between them
-    - TPS is the FOUNDATION of the information system hierarchy. It captures the raw data.
-    - That data flows upward: TPS → MIS → DSS → ESS.
-    - A DSS cannot work without the transaction data a TPS collects. The layers serve different management levels, from operational at the bottom to strategic at the top.
+   Relationship between them
+   - TPS is the FOUNDATION of the information system hierarchy. It captures the raw data.
+   - That data flows upward: TPS → MIS → DSS → ESS.
+   - A DSS cannot work without the transaction data a TPS collects. The layers serve different management levels, from operational at the bottom to strategic at the top.
 
 15. **Differentiate between system software and application software.** *[Multiple Ministry Assistant Programmer 2017 compact it 1228-1229 (ET: N/A)]*
 
 Answer:
 
-    | Point | System Software | Application Software |
-    |---|---|---|
-    | Definition | Manages and controls the hardware, and provides a platform for other software | Performs a specific task for the end user |
-    | Serves | The computer system | The user |
-    | Essential? | Yes — without it the machine cannot function | No — the machine still runs without it |
-    | When it runs | Starts with the computer and runs continuously in the background | Runs only when the user opens it |
-    | Dependence | Runs independently | Depends entirely on system software |
-    | Written in | Assembly and low-level languages, C | High-level languages |
-    | User interaction | Little direct interaction | Constant direct interaction |
-    | Installation | Installed first, often pre-loaded | Installed later by the user |
-    | Examples | Windows, Linux, device drivers, compilers, BIOS, antivirus | MS Word, Excel, Chrome, VLC, banking software, games |
+   | Point | System Software | Application Software |
+   |---|---|---|
+   | Definition | Manages and controls the hardware, and provides a platform for other software | Performs a specific task for the end user |
+   | Serves | The computer system | The user |
+   | Essential? | Yes — without it the machine cannot function | No — the machine still runs without it |
+   | When it runs | Starts with the computer and runs continuously in the background | Runs only when the user opens it |
+   | Dependence | Runs independently | Depends entirely on system software |
+   | Written in | Assembly and low-level languages, C | High-level languages |
+   | User interaction | Little direct interaction | Constant direct interaction |
+   | Installation | Installed first, often pre-loaded | Installed later by the user |
+   | Examples | Windows, Linux, device drivers, compilers, BIOS, antivirus | MS Word, Excel, Chrome, VLC, banking software, games |
 
-    - Layered view: Hardware → System software → Application software → User. Each layer talks only to the one below it.
+   - Layered view: Hardware → System software → Application software → User. Each layer talks only to the one below it.
 
    Which layer each sits in
    ![The functional units of a computer, managed by system software and used through application software](images/computer-components-gfg.webp)
@@ -6123,26 +6123,26 @@ Answer:
 
 Answer:
 
-    | Point | Hardware | Software |
-    |---|---|---|
-    | Nature | Physical — can be touched | Logical — a set of instructions, cannot be touched |
-    | Manufacture | Manufactured in a factory | Developed by programmers |
-    | Wear and tear | Wears out and degrades physically over time | Never wears out, but becomes outdated |
-    | Failure mode | Fails gradually, warning signs appear | Fails suddenly, from a bug already present |
-    | Repair | Faulty parts are replaced | Faulty code is corrected and reissued |
-    | Copying | Cannot be copied; each unit must be made | Copied instantly and at almost no cost |
-    | Virus | Not affected directly | Can be infected |
-    | Transfer | Moved physically | Transferred over a network in seconds |
-    | Dependence | Useless without software | Cannot run without hardware |
-    | Examples | CPU, RAM, hard disk, keyboard, monitor, printer | Windows, MS Word, Chrome, Android, banking application |
+   | Point | Hardware | Software |
+   |---|---|---|
+   | Nature | Physical — can be touched | Logical — a set of instructions, cannot be touched |
+   | Manufacture | Manufactured in a factory | Developed by programmers |
+   | Wear and tear | Wears out and degrades physically over time | Never wears out, but becomes outdated |
+   | Failure mode | Fails gradually, warning signs appear | Fails suddenly, from a bug already present |
+   | Repair | Faulty parts are replaced | Faulty code is corrected and reissued |
+   | Copying | Cannot be copied; each unit must be made | Copied instantly and at almost no cost |
+   | Virus | Not affected directly | Can be infected |
+   | Transfer | Moved physically | Transferred over a network in seconds |
+   | Dependence | Useless without software | Cannot run without hardware |
+   | Examples | CPU, RAM, hard disk, keyboard, monitor, printer | Windows, MS Word, Chrome, Android, banking application |
 
-    Relationship
-    - Hardware is the body, software is the mind. Neither is useful alone.
-    - Hardware without software is inert metal; software without hardware is just a file that cannot execute.
-    - Firmware sits between them — software permanently stored inside a hardware chip, such as BIOS or router firmware.
+   Relationship
+   - Hardware is the body, software is the mind. Neither is useful alone.
+   - Hardware without software is inert metal; software without hardware is just a file that cannot execute.
+   - Firmware sits between them — software permanently stored inside a hardware chip, such as BIOS or router firmware.
 
-    Example illustrating both
-    - Printing a document: MS Word (software) sends the print command, the operating system and printer driver (software) translate it, and the printer (hardware) physically puts ink on paper. Remove any part and nothing prints.
+   Example illustrating both
+   - Printing a document: MS Word (software) sends the print command, the operating system and printer driver (software) translate it, and the printer (hardware) physically puts ink on paper. Remove any part and nothing prints.
 
    Hardware and software
    ![A computer's physical functional units — input, memory, ALU, control unit and output — connected by buses](images/computer-components-gfg.webp)
@@ -6407,50 +6407,50 @@ Answer: The difference is whether the load is ALWAYS fed through the inverter, o
 
 Answer: A data centre has five component groups, each essential.
 
-    ```
-                            +----------------------+
-                            |     DATA CENTER      |
-                            +----------------------+
-                                       |
-          +-------------+--------------+--------------+-------------+
-          |             |              |              |             |
-          v             v              v              v             v
-    +-----------+ +-----------+ +-----------+ +-------------+ +-----------+
-    |    IT     | |   POWER   | |  COOLING  |  | SECURITY &  | |MANAGEMENT |
-    |INFRASTRUC-| |           | |           |  |   SAFETY    | |           |
-    |   TURE    | | UPS       | | CRAC/CRAH |  | access      | | DCIM      |
-    |           | | generator | | hot/cold  |  |  control    | | NOC       |
-    | servers   | | PDU       | |  aisle    |  | CCTV        | | monitoring|
-    | storage   | | ATS       | | chillers  |  | fire        | | ticketing |
-    | network   | | batteries | | humidity  |  |  suppression| | capacity  |
-    | cabling   | |           | |  sensors  |  | biometrics  | |  planning |
-    +-----------+ +-----------+ +-----------+  +-------------+ +-----------+
-    ```
+   ```
+                           +----------------------+
+                           |     DATA CENTER      |
+                           +----------------------+
+                                      |
+         +-------------+--------------+--------------+-------------+
+         |             |              |              |             |
+         v             v              v              v             v
+   +-----------+ +-----------+ +-----------+ +-------------+ +-----------+
+   |    IT     | |   POWER   | |  COOLING  |  | SECURITY &  | |MANAGEMENT |
+   |INFRASTRUC-| |           | |           |  |   SAFETY    | |           |
+   |   TURE    | | UPS       | | CRAC/CRAH |  | access      | | DCIM      |
+   |           | | generator | | hot/cold  |  |  control    | | NOC       |
+   | servers   | | PDU       | |  aisle    |  | CCTV        | | monitoring|
+   | storage   | | ATS       | | chillers  |  | fire        | | ticketing |
+   | network   | | batteries | | humidity  |  |  suppression| | capacity  |
+   | cabling   | |           | |  sensors  |  | biometrics  | |  planning |
+   +-----------+ +-----------+ +-----------+  +-------------+ +-----------+
+   ```
 
-    (a) IT infrastructure
-    - Servers — rack-mounted or blade servers running applications and databases.
-    - Storage systems — SAN and NAS arrays, backup tape libraries.
-    - Network equipment — core switches, access switches, routers, firewalls, load balancers.
-    - Structured cabling — fibre and copper, organised in trays and patch panels.
-    - Racks — standard 42U cabinets with cable management and blanking panels.
+   (a) IT infrastructure
+   - Servers — rack-mounted or blade servers running applications and databases.
+   - Storage systems — SAN and NAS arrays, backup tape libraries.
+   - Network equipment — core switches, access switches, routers, firewalls, load balancers.
+   - Structured cabling — fibre and copper, organised in trays and patch panels.
+   - Racks — standard 42U cabinets with cable management and blanking panels.
 
-    (b) Power infrastructure
-    - Dual utility feeds where available, UPS for instantaneous backup, diesel generator for extended outage, ATS for automatic changeover, and PDUs distributing power to each rack. Plus earthing and surge protection.
+   (b) Power infrastructure
+   - Dual utility feeds where available, UPS for instantaneous backup, diesel generator for extended outage, ATS for automatic changeover, and PDUs distributing power to each rack. Plus earthing and surge protection.
 
-    (c) Cooling and environmental control
-    - Precision air conditioning (CRAC/CRAH) maintaining about 18-27 °C and 40-60% relative humidity.
-    - Hot-aisle / cold-aisle arrangement with containment to stop hot and cold air mixing.
-    - Raised floor or overhead distribution, temperature and humidity sensors, leak detection.
+   (c) Cooling and environmental control
+   - Precision air conditioning (CRAC/CRAH) maintaining about 18-27 °C and 40-60% relative humidity.
+   - Hot-aisle / cold-aisle arrangement with containment to stop hot and cold air mixing.
+   - Raised floor or overhead distribution, temperature and humidity sensors, leak detection.
 
-    (d) Physical security and fire safety
-    - Biometric access control, mantrap entry, CCTV, 24/7 guards, visitor logging.
-    - VESDA early smoke detection with clean-agent suppression (FM-200 / NOVEC), which extinguishes fire without damaging electronics.
+   (d) Physical security and fire safety
+   - Biometric access control, mantrap entry, CCTV, 24/7 guards, visitor logging.
+   - VESDA early smoke detection with clean-agent suppression (FM-200 / NOVEC), which extinguishes fire without damaging electronics.
 
-    (e) Management and monitoring
-    - DCIM software tracking power, cooling, space and assets.
-    - NOC staffed round the clock, alerting systems, documented SOPs, and a Disaster Recovery site in a separate geographic zone.
+   (e) Management and monitoring
+   - DCIM software tracking power, cooling, space and assets.
+   - NOC staffed round the clock, alerting systems, documented SOPs, and a Disaster Recovery site in a separate geographic zone.
 
-    - All five must be designed together. A data centre with excellent servers but single-path power is still a Tier I facility, and its availability is set by its weakest component.
+   - All five must be designed together. A data centre with excellent servers but single-path power is still a Tier I facility, and its availability is set by its weakest component.
 
 ## Blockchain & Emerging Technologies (8)
 

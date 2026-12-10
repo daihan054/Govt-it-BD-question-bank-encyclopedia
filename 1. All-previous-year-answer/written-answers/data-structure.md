@@ -622,208 +622,208 @@ Answer: A binary tree can be stored in a simple array by fixing each node's inde
 
 Answer:
 
-    Example tree used throughout
-    ```
-                    A          <- root, level 0
-                  /   \
-                B       C      <- level 1
-              /   \       \
-            D       E       F  <- level 2
-           / \
-          G   H                <- level 3
-    ```
+   Example tree used throughout
+   ```
+                   A          <- root, level 0
+                 /   \
+               B       C      <- level 1
+             /   \       \
+           D       E       F  <- level 2
+          / \
+         G   H                <- level 3
+   ```
 
-    (i) Tree
-    - A `non-linear hierarchical` data structure of nodes joined by edges, with a single designated `root`, in which every other node has exactly one parent and there are no cycles.
-    - A tree of `n` nodes has exactly `n − 1` edges.
-    - Example: the whole structure above, with A as its root.
+   (i) Tree
+   - A `non-linear hierarchical` data structure of nodes joined by edges, with a single designated `root`, in which every other node has exactly one parent and there are no cycles.
+   - A tree of `n` nodes has exactly `n − 1` edges.
+   - Example: the whole structure above, with A as its root.
 
-    (ii) Leaf node
-    - A node with `no children` — degree 0. Also called an external or terminal node.
-    - Example: `G, H, E, F`.
+   (ii) Leaf node
+   - A node with `no children` — degree 0. Also called an external or terminal node.
+   - Example: `G, H, E, F`.
 
-    (iii) Internal node
-    - A node with `at least one child` — degree 1 or more. Also called a non-terminal node.
-    - Example: `A, B, C, D`.
-    - Note: in a proper (full) binary tree, the number of leaves is always one more than the number of internal nodes, L = I + 1.
+   (iii) Internal node
+   - A node with `at least one child` — degree 1 or more. Also called a non-terminal node.
+   - Example: `A, B, C, D`.
+   - Note: in a proper (full) binary tree, the number of leaves is always one more than the number of internal nodes, L = I + 1.
 
-    (iv) Height of a tree
-    - The number of edges on the `longest downward path from the root to a leaf`.
-    - Example: the path A → B → D → G has 3 edges, so the height is `3`.
-    - Convention warning: some texts count nodes rather than edges, which would give 4. State the convention being used.
-    - Related: the `depth` of a node is the number of edges from the root down to it, so G has depth 3. For any tree, height of the root = depth of the deepest leaf.
+   (iv) Height of a tree
+   - The number of edges on the `longest downward path from the root to a leaf`.
+   - Example: the path A → B → D → G has 3 edges, so the height is `3`.
+   - Convention warning: some texts count nodes rather than edges, which would give 4. State the convention being used.
+   - Related: the `depth` of a node is the number of edges from the root down to it, so G has depth 3. For any tree, height of the root = depth of the deepest leaf.
 
-    Supporting definitions
+   Supporting definitions
 
-    | Term | Meaning | Example |
-    |---|---|---|
-    | Root | The node with no parent | A |
-    | Parent / child | Directly above / below | B is parent of D |
-    | Sibling | Same parent | D and E |
-    | Degree of a node | Number of children | Degree of B is 2 |
-    | Degree of a tree | Maximum degree of any node | 2 (binary) |
-    | Level | Depth, with the root at level 0 | D is at level 2 |
-    | Subtree | A node with all its descendants | B, D, E, G, H |
-    | Ancestor / descendant | On the path to the root / below a node | A is an ancestor of G |
+   | Term | Meaning | Example |
+   |---|---|---|
+   | Root | The node with no parent | A |
+   | Parent / child | Directly above / below | B is parent of D |
+   | Sibling | Same parent | D and E |
+   | Degree of a node | Number of children | Degree of B is 2 |
+   | Degree of a tree | Maximum degree of any node | 2 (binary) |
+   | Level | Depth, with the root at level 0 | D is at level 2 |
+   | Subtree | A node with all its descendants | B, D, E, G, H |
+   | Ancestor / descendant | On the path to the root / below a node | A is an ancestor of G |
 
 12. **What is the minimum number of nodes in a binary tree?** *[BCC Assistant Programmer 11.11.2023 compact it 544 (ET: N/A)]*
 
 Answer: The answer depends on which "minimum" is being asked, so both readings are given.
 
-    Reading 1 — minimum nodes in a binary tree of height h
+   Reading 1 — minimum nodes in a binary tree of height h
 
-    - To make the height as large as possible with as few nodes as possible, put exactly `one node at every level` — a skewed tree.
+   - To make the height as large as possible with as few nodes as possible, put exactly `one node at every level` — a skewed tree.
 
-    | Convention | Minimum number of nodes |
-    |---|---|
-    | Height counted in `edges` (root at height 0) | `h + 1` |
-    | Height counted in `nodes` (root at height 1) | `h` |
+   | Convention | Minimum number of nodes |
+   |---|---|
+   | Height counted in `edges` (root at height 0) | `h + 1` |
+   | Height counted in `nodes` (root at height 1) | `h` |
 
-    ```
-    Height 3 (edges), minimum 4 nodes:
+   ```
+   Height 3 (edges), minimum 4 nodes:
 
-         A
-          \
-           B
-            \
-             C
-              \
-               D
-    ```
-    - Contrast with the `maximum`, which is `2^(h+1) − 1` for a perfect tree — 15 nodes for height 3.
+        A
+         \
+          B
+           \
+            C
+             \
+              D
+   ```
+   - Contrast with the `maximum`, which is `2^(h+1) − 1` for a perfect tree — 15 nodes for height 3.
 
-    Reading 2 — minimum nodes in a binary tree, in general
-    - `Zero`, if an empty tree is allowed. Most definitions permit an empty binary tree.
-    - `One`, if a tree must contain at least a root. That single node is both the root and a leaf.
+   Reading 2 — minimum nodes in a binary tree, in general
+   - `Zero`, if an empty tree is allowed. Most definitions permit an empty binary tree.
+   - `One`, if a tree must contain at least a root. That single node is both the root and a leaf.
 
-    Related standard results
+   Related standard results
 
-    | Quantity | Formula |
-    |---|---|
-    | Minimum nodes for height h (edges) | h + 1 |
-    | Maximum nodes for height h (edges) | 2^(h+1) − 1 |
-    | Minimum height for n nodes (edges) | ⌈log2(n + 1)⌉ − 1 |
-    | Maximum height for n nodes (edges) | n − 1 |
-    | Maximum nodes at level l | 2^l |
-    | Leaves in a proper binary tree | internal nodes + 1 |
+   | Quantity | Formula |
+   |---|---|
+   | Minimum nodes for height h (edges) | h + 1 |
+   | Maximum nodes for height h (edges) | 2^(h+1) − 1 |
+   | Minimum height for n nodes (edges) | ⌈log2(n + 1)⌉ − 1 |
+   | Maximum height for n nodes (edges) | n − 1 |
+   | Maximum nodes at level l | 2^l |
+   | Leaves in a proper binary tree | internal nodes + 1 |
 
-    - The practical significance: because the minimum-node case is a skewed tree of height n − 1, a binary search tree can degrade to `O(n)` search time. That is exactly why self-balancing trees — AVL and Red-Black — exist, since they force the height to stay at O(log n).
+   - The practical significance: because the minimum-node case is a skewed tree of height n − 1, a binary search tree can degrade to `O(n)` search time. That is exactly why self-balancing trees — AVL and Red-Black — exist, since they force the height to stay at O(log n).
 
 13. **(b) Draw a binary tree of 15 elements in (a) Preorder (b) In-order (c) Post order traversals.** *[BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023 compact it 485 (ET: N/A)]*
 
 Answer: A binary tree of 15 elements is drawn, and then listed in all three traversals.
 
-    The tree — a `perfect` binary tree of 15 nodes (height 3)
-    ```
-                              1
-                        /            \
-                      2                3
-                   /     \          /     \
-                  4       5        6       7
-                 / \     / \      / \     / \
-                8   9  10   11  12   13  14  15
-    ```
-    - 15 nodes fills exactly 4 levels, since 2^4 − 1 = 15. Every internal node has 2 children and all leaves are at the same level, so this is a perfect binary tree.
+   The tree — a `perfect` binary tree of 15 nodes (height 3)
+   ```
+                             1
+                       /            \
+                     2                3
+                  /     \          /     \
+                 4       5        6       7
+                / \     / \      / \     / \
+               8   9  10   11  12   13  14  15
+   ```
+   - 15 nodes fills exactly 4 levels, since 2^4 − 1 = 15. Every internal node has 2 children and all leaves are at the same level, so this is a perfect binary tree.
 
-    (a) Preorder — `Root, Left, Right`
-    ```
-    Visit root, then the whole left subtree, then the whole right subtree.
+   (a) Preorder — `Root, Left, Right`
+   ```
+   Visit root, then the whole left subtree, then the whole right subtree.
 
-    1 -> 2 -> 4 -> 8 -> 9 -> 5 -> 10 -> 11 -> 3 -> 6 -> 12 -> 13 -> 7 -> 14 -> 15
-    ```
-    ```
-    Preorder: 1, 2, 4, 8, 9, 5, 10, 11, 3, 6, 12, 13, 7, 14, 15
-    ```
+   1 -> 2 -> 4 -> 8 -> 9 -> 5 -> 10 -> 11 -> 3 -> 6 -> 12 -> 13 -> 7 -> 14 -> 15
+   ```
+   ```
+   Preorder: 1, 2, 4, 8, 9, 5, 10, 11, 3, 6, 12, 13, 7, 14, 15
+   ```
 
-    (b) Inorder — `Left, Root, Right`
-    ```
-    Go as far left as possible, visit, then the parent, then the right subtree.
+   (b) Inorder — `Left, Root, Right`
+   ```
+   Go as far left as possible, visit, then the parent, then the right subtree.
 
-    8 -> 4 -> 9 -> 2 -> 10 -> 5 -> 11 -> 1 -> 12 -> 6 -> 13 -> 3 -> 14 -> 7 -> 15
-    ```
-    ```
-    Inorder: 8, 4, 9, 2, 10, 5, 11, 1, 12, 6, 13, 3, 14, 7, 15
-    ```
+   8 -> 4 -> 9 -> 2 -> 10 -> 5 -> 11 -> 1 -> 12 -> 6 -> 13 -> 3 -> 14 -> 7 -> 15
+   ```
+   ```
+   Inorder: 8, 4, 9, 2, 10, 5, 11, 1, 12, 6, 13, 3, 14, 7, 15
+   ```
 
-    (c) Postorder — `Left, Right, Root`
-    ```
-    Both subtrees before the root, at every node.
+   (c) Postorder — `Left, Right, Root`
+   ```
+   Both subtrees before the root, at every node.
 
-    8 -> 9 -> 4 -> 10 -> 11 -> 5 -> 2 -> 12 -> 13 -> 6 -> 14 -> 15 -> 7 -> 3 -> 1
-    ```
-    ```
-    Postorder: 8, 9, 4, 10, 11, 5, 2, 12, 13, 6, 14, 15, 7, 3, 1
-    ```
+   8 -> 9 -> 4 -> 10 -> 11 -> 5 -> 2 -> 12 -> 13 -> 6 -> 14 -> 15 -> 7 -> 3 -> 1
+   ```
+   ```
+   Postorder: 8, 9, 4, 10, 11, 5, 2, 12, 13, 6, 14, 15, 7, 3, 1
+   ```
 
-    Checks that confirm the answers
-    - In `preorder` the root always comes `first` — and 1 is first ✓
-    - In `postorder` the root always comes `last` — and 1 is last ✓
-    - In `inorder` the root sits exactly in the `middle` for a perfect tree — 1 is the 8th of 15 ✓
-    - All three lists contain all 15 elements exactly once ✓
+   Checks that confirm the answers
+   - In `preorder` the root always comes `first` — and 1 is first ✓
+   - In `postorder` the root always comes `last` — and 1 is last ✓
+   - In `inorder` the root sits exactly in the `middle` for a perfect tree — 1 is the 8th of 15 ✓
+   - All three lists contain all 15 elements exactly once ✓
 
-    Level order, for completeness
-    ```
-    Level order (BFS): 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15
-    ```
-    - For a perfect tree numbered this way, level order is simply 1 to 15 in sequence — which is also exactly its array representation.
+   Level order, for completeness
+   ```
+   Level order (BFS): 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15
+   ```
+   - For a perfect tree numbered this way, level order is simply 1 to 15 in sequence — which is also exactly its array representation.
 
 14. **Explain binary tree with example.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 compact it 501 (ET: N/A)]*
 
 Answer:
 
-    What is a binary tree
-    - A binary tree is a hierarchical data structure in which each node has `at most two` children, referred to as the left child and the right child.
-    - Each node holds three things: the data, a pointer to the left child, and a pointer to the right child.
-    ```c
-    struct Node {
-        int data;
-        struct Node *left;
-        struct Node *right;
-    };
-    ```
+   What is a binary tree
+   - A binary tree is a hierarchical data structure in which each node has `at most two` children, referred to as the left child and the right child.
+   - Each node holds three things: the data, a pointer to the left child, and a pointer to the right child.
+   ```c
+   struct Node {
+       int data;
+       struct Node *left;
+       struct Node *right;
+   };
+   ```
 
-    Example
-    ```
-                     50
-                   /    \
-                 30      70
-                /  \    /  \
-              20   40  60   80
-    ```
-    - Root: 50. Internal nodes: 50, 30, 70. Leaves: 20, 40, 60, 80.
-    - Height: 2 (counting edges). Number of nodes n = 7, edges = 6.
+   Example
+   ```
+                    50
+                  /    \
+                30      70
+               /  \    /  \
+             20   40  60   80
+   ```
+   - Root: 50. Internal nodes: 50, 30, 70. Leaves: 20, 40, 60, 80.
+   - Height: 2 (counting edges). Number of nodes n = 7, edges = 6.
 
-    Key properties
-    - Maximum nodes at level `l` = `2^l`.
-    - Maximum nodes in a tree of height `h` = `2^(h+1) − 1`.
-    - Minimum height for n nodes = `⌈log2(n + 1)⌉ − 1`; maximum height = `n − 1` (a skewed tree).
-    - In a proper binary tree, leaves = internal nodes + 1.
+   Key properties
+   - Maximum nodes at level `l` = `2^l`.
+   - Maximum nodes in a tree of height `h` = `2^(h+1) − 1`.
+   - Minimum height for n nodes = `⌈log2(n + 1)⌉ − 1`; maximum height = `n − 1` (a skewed tree).
+   - In a proper binary tree, leaves = internal nodes + 1.
 
-    Types
+   Types
 
-    | Type | Definition |
-    |---|---|
-    | Full / proper | Every node has 0 or 2 children |
-    | Complete | All levels filled except possibly the last, filled left to right |
-    | Perfect | All internal nodes have 2 children and all leaves are on the same level |
-    | Skewed | Every node has only one child — degenerates to a linked list |
-    | Balanced | Height difference of the two subtrees is at most 1 at every node |
-    | Binary Search Tree | Left subtree smaller, right subtree larger, at every node |
+   | Type | Definition |
+   |---|---|
+   | Full / proper | Every node has 0 or 2 children |
+   | Complete | All levels filled except possibly the last, filled left to right |
+   | Perfect | All internal nodes have 2 children and all leaves are on the same level |
+   | Skewed | Every node has only one child — degenerates to a linked list |
+   | Balanced | Height difference of the two subtrees is at most 1 at every node |
+   | Binary Search Tree | Left subtree smaller, right subtree larger, at every node |
 
-    Traversals of the example tree
-    ```
-    Preorder  (Root, Left, Right):  50, 30, 20, 40, 70, 60, 80
-    Inorder   (Left, Root, Right):  20, 30, 40, 50, 60, 70, 80   <- sorted, because it is a BST
-    Postorder (Left, Right, Root):  20, 40, 30, 60, 80, 70, 50
-    Level order:                    50, 30, 70, 20, 40, 60, 80
-    ```
+   Traversals of the example tree
+   ```
+   Preorder  (Root, Left, Right):  50, 30, 20, 40, 70, 60, 80
+   Inorder   (Left, Root, Right):  20, 30, 40, 50, 60, 70, 80   <- sorted, because it is a BST
+   Postorder (Left, Right, Root):  20, 40, 30, 60, 80, 70, 50
+   Level order:                    50, 30, 70, 20, 40, 60, 80
+   ```
 
-    Applications
-    - `Binary Search Trees` for fast search, insert and delete in O(log n).
-    - `Heaps` for priority queues and heap sort.
-    - `Expression trees` for compilers and calculators.
-    - `Huffman trees` for data compression.
-    - Decision trees in machine learning; syntax trees in parsers; B-trees and B+ trees (a generalisation) for database indexes and file systems.
+   Applications
+   - `Binary Search Trees` for fast search, insert and delete in O(log n).
+   - `Heaps` for priority queues and heap sort.
+   - `Expression trees` for compilers and calculators.
+   - `Huffman trees` for data compression.
+   - Decision trees in machine learning; syntax trees in parsers; B-trees and B+ trees (a generalisation) for database indexes and file systems.
 
    A binary tree
    ![A binary tree in which every node has at most two children, drawn with its root, internal nodes and leaves](images/tree-terminology-gfg.webp)
@@ -834,57 +834,57 @@ Answer:
 
 Answer: Preorder and postorder are two of the three depth-first ways of visiting every node in a binary tree. They differ only in `when the root is visited`.
 
-    Example tree used for both
-    ```
-                    A
-                  /   \
-                B       C
-               / \     / \
-              D   E   F   G
-    ```
+   Example tree used for both
+   ```
+                   A
+                 /   \
+               B       C
+              / \     / \
+             D   E   F   G
+   ```
 
-    Preorder traversal — `Root, Left, Right`
-    - The root is visited `first`, before either subtree.
-    ```
-    function preorder(node):
-        if node == NULL: return
-        visit(node)            // root first
-        preorder(node.left)
-        preorder(node.right)
-    ```
-    - Trace: visit A, go left to B, visit B, go left to D, visit D (leaf), back to B, go right to E, visit E, back to A, go right to C, visit C, then F, then G.
-    ```
-    Result: A, B, D, E, C, F, G
-    ```
-    - Uses: making a `copy` of a tree (the root must exist before its children can be attached); producing `prefix` (Polish) notation from an expression tree; serialising a tree for storage or transmission; and exploring a directory structure top-down.
+   Preorder traversal — `Root, Left, Right`
+   - The root is visited `first`, before either subtree.
+   ```
+   function preorder(node):
+       if node == NULL: return
+       visit(node)            // root first
+       preorder(node.left)
+       preorder(node.right)
+   ```
+   - Trace: visit A, go left to B, visit B, go left to D, visit D (leaf), back to B, go right to E, visit E, back to A, go right to C, visit C, then F, then G.
+   ```
+   Result: A, B, D, E, C, F, G
+   ```
+   - Uses: making a `copy` of a tree (the root must exist before its children can be attached); producing `prefix` (Polish) notation from an expression tree; serialising a tree for storage or transmission; and exploring a directory structure top-down.
 
-    Postorder traversal — `Left, Right, Root`
-    - The root is visited `last`, after both subtrees.
-    ```
-    function postorder(node):
-        if node == NULL: return
-        postorder(node.left)
-        postorder(node.right)
-        visit(node)            // root last
-    ```
-    - Trace: go all the way down to D, visit D, then E, then their parent B; then F, then G, then their parent C; finally A.
-    ```
-    Result: D, E, B, F, G, C, A
-    ```
-    - Uses: `deleting or freeing` a tree, since a node's memory can only be released after its children's; `evaluating` an expression tree, since both operands must be computed before the operator is applied; producing `postfix` (Reverse Polish) notation; and calculating the size of a directory, where the sizes of subdirectories must be known first.
+   Postorder traversal — `Left, Right, Root`
+   - The root is visited `last`, after both subtrees.
+   ```
+   function postorder(node):
+       if node == NULL: return
+       postorder(node.left)
+       postorder(node.right)
+       visit(node)            // root last
+   ```
+   - Trace: go all the way down to D, visit D, then E, then their parent B; then F, then G, then their parent C; finally A.
+   ```
+   Result: D, E, B, F, G, C, A
+   ```
+   - Uses: `deleting or freeing` a tree, since a node's memory can only be released after its children's; `evaluating` an expression tree, since both operands must be computed before the operator is applied; producing `postfix` (Reverse Polish) notation; and calculating the size of a directory, where the sizes of subdirectories must be known first.
 
-    Comparison
+   Comparison
 
-    | Point | Preorder | Postorder |
-    |---|---|---|
-    | Order | Root, Left, Right | Left, Right, Root |
-    | Root visited | First | Last |
-    | Result for the example | A, B, D, E, C, F, G | D, E, B, F, G, C, A |
-    | Expression notation | Prefix | Postfix |
-    | Main use | Copy, serialise | Delete, evaluate |
+   | Point | Preorder | Postorder |
+   |---|---|---|
+   | Order | Root, Left, Right | Left, Right, Root |
+   | Root visited | First | Last |
+   | Result for the example | A, B, D, E, C, F, G | D, E, B, F, G, C, A |
+   | Expression notation | Prefix | Postfix |
+   | Main use | Copy, serialise | Delete, evaluate |
 
-    - The third order, `inorder` (Left, Root, Right), gives D, B, E, A, F, C, G, and on a binary search tree it produces the values in sorted order.
-    - All three are O(n) in time and O(h) in stack space, where h is the height.
+   - The third order, `inorder` (Left, Root, Right), gives D, B, E, A, F, C, G, and on a binary search tree it produces the values in sorted order.
+   - All three are O(n) in time and O(h) in stack space, where h is the height.
 
    Where the node is visited
    ![A binary tree annotated with the inorder traversal sequence, showing the left subtree visited first, then the root, then the right subtree](images/inorder-traversal-gfg.webp)
@@ -895,65 +895,65 @@ Answer: Preorder and postorder are two of the three depth-first ways of visiting
 
 Answer: Postorder traversal visits the nodes in the order `Left subtree, Right subtree, Root` — the root is always visited last.
 
-    Algorithm
-    ```
-    function postorder(node):
-        if node == NULL:
-            return
-        postorder(node.left)     // 1. traverse the left subtree
-        postorder(node.right)    // 2. traverse the right subtree
-        visit(node)              // 3. visit the root, last
-    ```
+   Algorithm
+   ```
+   function postorder(node):
+       if node == NULL:
+           return
+       postorder(node.left)     // 1. traverse the left subtree
+       postorder(node.right)    // 2. traverse the right subtree
+       visit(node)              // 3. visit the root, last
+   ```
 
-    Worked example
-    ```
-                     50
-                   /    \
-                 30      70
-                /  \    /  \
-              20   40  60   80
-    ```
+   Worked example
+   ```
+                    50
+                  /    \
+                30      70
+               /  \    /  \
+             20   40  60   80
+   ```
 
-    Step-by-step trace
-    - Start at 50. Before visiting 50, its whole left subtree must be done.
-    - Go to 30. Before visiting 30, its left subtree must be done.
-    - Go to 20 — it is a leaf, so both its subtrees are empty. `Visit 20`.
-    - Back at 30, go right to 40 — a leaf. `Visit 40`.
-    - Both subtrees of 30 are complete. `Visit 30`.
-    - Back at 50, go right to 70. Go to its left child 60 — a leaf. `Visit 60`.
-    - Go to 80 — a leaf. `Visit 80`.
-    - Both subtrees of 70 are complete. `Visit 70`.
-    - Both subtrees of 50 are complete. `Visit 50`.
+   Step-by-step trace
+   - Start at 50. Before visiting 50, its whole left subtree must be done.
+   - Go to 30. Before visiting 30, its left subtree must be done.
+   - Go to 20 — it is a leaf, so both its subtrees are empty. `Visit 20`.
+   - Back at 30, go right to 40 — a leaf. `Visit 40`.
+   - Both subtrees of 30 are complete. `Visit 30`.
+   - Back at 50, go right to 70. Go to its left child 60 — a leaf. `Visit 60`.
+   - Go to 80 — a leaf. `Visit 80`.
+   - Both subtrees of 70 are complete. `Visit 70`.
+   - Both subtrees of 50 are complete. `Visit 50`.
 
-    ```
-    Postorder = 20, 40, 30, 60, 80, 70, 50
-    ```
+   ```
+   Postorder = 20, 40, 30, 60, 80, 70, 50
+   ```
 
-    C code
-    ```c
-    void postorder(struct Node *root) {
-        if (root == NULL) return;
-        postorder(root->left);
-        postorder(root->right);
-        printf("%d ", root->data);
-    }
-    ```
+   C code
+   ```c
+   void postorder(struct Node *root) {
+       if (root == NULL) return;
+       postorder(root->left);
+       postorder(root->right);
+       printf("%d ", root->data);
+   }
+   ```
 
-    Applications
-    - `Deleting a tree` — a node's memory can only be freed after its children's, so postorder is the only safe order.
-    - `Evaluating an expression tree` — both operands must be computed before the operator is applied.
-    ```
-                 *
-               /   \
-              +     -
-             / \   / \
-            3   4 9   5
+   Applications
+   - `Deleting a tree` — a node's memory can only be freed after its children's, so postorder is the only safe order.
+   - `Evaluating an expression tree` — both operands must be computed before the operator is applied.
+   ```
+                *
+              /   \
+             +     -
+            / \   / \
+           3   4 9   5
 
-    Postorder: 3 4 + 9 5 - *  ->  (3+4) * (9-5) = 7 * 4 = 28
-    ```
-    - `Postfix (Reverse Polish) notation` is exactly the postorder of an expression tree.
-    - Calculating directory sizes, where subdirectory sizes are needed first.
-    - Complexity: `O(n)` time, `O(h)` space for the recursion stack.
+   Postorder: 3 4 + 9 5 - *  ->  (3+4) * (9-5) = 7 * 4 = 28
+   ```
+   - `Postfix (Reverse Polish) notation` is exactly the postorder of an expression tree.
+   - Calculating directory sizes, where subdirectory sizes are needed first.
+   - Complexity: `O(n)` time, `O(h)` space for the recursion stack.
 
    Traversal order
    ![A binary tree with its traversal path marked, visiting the left subtree first, then the right subtree, and the node itself last](images/inorder-traversal-gfg.webp)
@@ -964,36 +964,36 @@ Answer: Postorder traversal visits the nodes in the order `Left subtree, Right s
 
 Answer: (Answered in English, as required for IT topics.)
 
-    What is a B-tree
-    - A B-tree is a `self-balancing, multi-way search tree` designed for storage systems where data is read in large blocks from disk. Unlike a binary tree, each node can hold `many keys` and have `many children`.
-    - Invented by Bayer and McCreight in 1972 specifically for database and file system indexes.
+   What is a B-tree
+   - A B-tree is a `self-balancing, multi-way search tree` designed for storage systems where data is read in large blocks from disk. Unlike a binary tree, each node can hold `many keys` and have `many children`.
+   - Invented by Bayer and McCreight in 1972 specifically for database and file system indexes.
 
-    Properties of a B-tree of order `m`
-    - Every node holds at most `m − 1` keys and at most `m` children.
-    - Every node except the root holds at least `⌈m/2⌉ − 1` keys, so nodes are never less than half full.
-    - The keys within a node are kept in `sorted` order.
-    - A node with k keys has exactly k + 1 children.
-    - `All leaves are at the same level`, so the tree is perfectly height-balanced at all times.
-    - It grows and shrinks from the root: a full node `splits` on insertion, and underfull nodes `merge` or borrow on deletion.
+   Properties of a B-tree of order `m`
+   - Every node holds at most `m − 1` keys and at most `m` children.
+   - Every node except the root holds at least `⌈m/2⌉ − 1` keys, so nodes are never less than half full.
+   - The keys within a node are kept in `sorted` order.
+   - A node with k keys has exactly k + 1 children.
+   - `All leaves are at the same level`, so the tree is perfectly height-balanced at all times.
+   - It grows and shrinks from the root: a full node `splits` on insertion, and underfull nodes `merge` or borrow on deletion.
 
-    Example — a B-tree of order 5 (up to 4 keys per node)
-    ```
-                        [ 30 | 60 ]
-                      /      |      \
-            [10|20]      [40|50]      [70|80|90]
-    ```
-    - Searching for 50: compare with 30 and 60 → take the middle child → find 50 in [40|50]. Two node reads only.
+   Example — a B-tree of order 5 (up to 4 keys per node)
+   ```
+                       [ 30 | 60 ]
+                     /      |      \
+           [10|20]      [40|50]      [70|80|90]
+   ```
+   - Searching for 50: compare with 30 and 60 → take the middle child → find 50 in [40|50]. Two node reads only.
 
-    Why it is shaped this way — the key insight
-    - A disk read fetches an entire `block`, and the cost is dominated by the seek, not the bytes read — so one block of 200 keys beats 8 blocks of 1 key each. With a branching factor of a few hundred, a B-tree holding a million records has height only about 3 (`3 disk reads`), vs ~20 for a binary search tree.
+   Why it is shaped this way — the key insight
+   - A disk read fetches an entire `block`, and the cost is dominated by the seek, not the bytes read — so one block of 200 keys beats 8 blocks of 1 key each. With a branching factor of a few hundred, a B-tree holding a million records has height only about 3 (`3 disk reads`), vs ~20 for a binary search tree.
 
-    Complexity
-    - Search, insert and delete are all `O(log n)`, and crucially the number of `disk accesses` is O(log_m n), which is very small.
+   Complexity
+   - Search, insert and delete are all `O(log n)`, and crucially the number of `disk accesses` is O(log_m n), which is very small.
 
-    Applications
-    - `Database indexes` — MySQL InnoDB, PostgreSQL, Oracle and SQL Server all use B-trees or B+ trees for their primary and secondary indexes.
-    - `File systems` — NTFS, HFS+, ext4 (HTree), XFS, Btrfs.
-    - Key-value stores and any large sorted index that does not fit in memory; multilevel indexing and range queries in a DBMS.
+   Applications
+   - `Database indexes` — MySQL InnoDB, PostgreSQL, Oracle and SQL Server all use B-trees or B+ trees for their primary and secondary indexes.
+   - `File systems` — NTFS, HFS+, ext4 (HTree), XFS, Btrfs.
+   - Key-value stores and any large sorted index that does not fit in memory; multilevel indexing and range queries in a DBMS.
 
    B-tree-এর গঠন
    ![A B-tree in which each node holds several keys in sorted order and has one more child pointer than it has keys, keeping all leaves at the same depth](images/btree-example-gfg.webp)
@@ -1004,370 +1004,370 @@ Answer: (Answered in English, as required for IT topics.)
 
 Answer: (Answered in English, as required for IT topics.) The figure was not printed with the question, so a standard tree is used and the method shown in full, so that any tree can be read the same way.
 
-    The tree
-    ```
-                    A
-                  /   \
-                B       C
-               / \     / \
-              D   E   F   G
-             /         \
-            H           I
-    ```
+   The tree
+   ```
+                   A
+                 /   \
+               B       C
+              / \     / \
+             D   E   F   G
+            /         \
+           H           I
+   ```
 
-    Inorder — `Left, Root, Right`
-    - Go as far left as possible, visit the node, then go right.
-    ```
-    Trace: H -> D -> B -> E -> A -> F -> I -> C -> G
+   Inorder — `Left, Root, Right`
+   - Go as far left as possible, visit the node, then go right.
+   ```
+   Trace: H -> D -> B -> E -> A -> F -> I -> C -> G
 
-    Inorder: H, D, B, E, A, F, I, C, G
-    ```
-    - Key property: on a `binary search tree`, inorder always produces the values in `sorted order`. That is the standard way to check whether a BST is valid.
+   Inorder: H, D, B, E, A, F, I, C, G
+   ```
+   - Key property: on a `binary search tree`, inorder always produces the values in `sorted order`. That is the standard way to check whether a BST is valid.
 
-    Preorder — `Root, Left, Right`
-    - Visit the node first, then its left subtree, then its right subtree.
-    ```
-    Trace: A -> B -> D -> H -> E -> C -> F -> I -> G
+   Preorder — `Root, Left, Right`
+   - Visit the node first, then its left subtree, then its right subtree.
+   ```
+   Trace: A -> B -> D -> H -> E -> C -> F -> I -> G
 
-    Preorder: A, B, D, H, E, C, F, I, G
-    ```
-    - Key property: the `root always comes first`. Preorder is used to copy a tree and to produce prefix notation.
+   Preorder: A, B, D, H, E, C, F, I, G
+   ```
+   - Key property: the `root always comes first`. Preorder is used to copy a tree and to produce prefix notation.
 
-    Postorder — `Left, Right, Root`
-    - Both subtrees first, the node last.
-    ```
-    Trace: H -> D -> E -> B -> I -> F -> G -> C -> A
+   Postorder — `Left, Right, Root`
+   - Both subtrees first, the node last.
+   ```
+   Trace: H -> D -> E -> B -> I -> F -> G -> C -> A
 
-    Postorder: H, D, E, B, I, F, G, C, A
-    ```
-    - Key property: the `root always comes last`. Postorder is used to delete a tree and to evaluate an expression tree.
+   Postorder: H, D, E, B, I, F, G, C, A
+   ```
+   - Key property: the `root always comes last`. Postorder is used to delete a tree and to evaluate an expression tree.
 
-    Quick method for reading a traversal off a drawing
-    ```
-    Preorder  : trace around the tree anticlockwise and record each node
-                the FIRST time you pass it, on its LEFT side.
-    Inorder   : record each node when you pass UNDERNEATH it.
-    Postorder : record each node the LAST time you pass it, on its RIGHT side.
-    ```
+   Quick method for reading a traversal off a drawing
+   ```
+   Preorder  : trace around the tree anticlockwise and record each node
+               the FIRST time you pass it, on its LEFT side.
+   Inorder   : record each node when you pass UNDERNEATH it.
+   Postorder : record each node the LAST time you pass it, on its RIGHT side.
+   ```
 
-    Verification
-    - All three lists must contain every node exactly once — 9 nodes in each ✓
-    - Root A is first in preorder and last in postorder ✓
-    - Every leaf (H, E, I, G) appears in the same relative left-to-right order in all three ✓
+   Verification
+   - All three lists must contain every node exactly once — 9 nodes in each ✓
+   - Root A is first in preorder and last in postorder ✓
+   - Every leaf (H, E, I, G) appears in the same relative left-to-right order in all three ✓
 
-    Level order, for completeness
-    ```
-    Level order (BFS, using a queue): A, B, C, D, E, F, G, H, I
-    ```
+   Level order, for completeness
+   ```
+   Level order (BFS, using a queue): A, B, C, D, E, F, G, H, I
+   ```
 
 19. **Write a Pseudocode of postorder by recursion and generate postorder, preorder inorder from the tree.** *[BIWTA; Assistant Programmer 25.11.2022 compact it 762 (ET: N/A)]*
 
 Answer:
 
-    Pseudocode of postorder by recursion
-    ```
-    ALGORITHM postorder(node)
-    INPUT : node — the root of a (sub)tree
-    OUTPUT: the nodes in Left, Right, Root order
+   Pseudocode of postorder by recursion
+   ```
+   ALGORITHM postorder(node)
+   INPUT : node — the root of a (sub)tree
+   OUTPUT: the nodes in Left, Right, Root order
 
-    BEGIN
-        IF node = NULL THEN
-            RETURN                          // base case: empty subtree
-        END IF
+   BEGIN
+       IF node = NULL THEN
+           RETURN                          // base case: empty subtree
+       END IF
 
-        postorder(node.left)                // 1. traverse the left subtree
-        postorder(node.right)               // 2. traverse the right subtree
-        PRINT node.data                     // 3. visit the root, last
-    END
-    ```
+       postorder(node.left)                // 1. traverse the left subtree
+       postorder(node.right)               // 2. traverse the right subtree
+       PRINT node.data                     // 3. visit the root, last
+   END
+   ```
 
-    In C, for reference
-    ```c
-    void postorder(struct Node *root) {
-        if (root == NULL) return;
-        postorder(root->left);
-        postorder(root->right);
-        printf("%d ", root->data);
-    }
-    ```
+   In C, for reference
+   ```c
+   void postorder(struct Node *root) {
+       if (root == NULL) return;
+       postorder(root->left);
+       postorder(root->right);
+       printf("%d ", root->data);
+   }
+   ```
 
-    The tree used to generate all three traversals
-    ```
-                     A
-                  /     \
-                B         C
-              /   \      /  \
-            D       E   F     G
-           / \
-          H   I
-    ```
+   The tree used to generate all three traversals
+   ```
+                    A
+                 /     \
+               B         C
+             /   \      /  \
+           D       E   F     G
+          / \
+         H   I
+   ```
 
-    Preorder — `Root, Left, Right`
-    ```
-    preorder(node):
-        if node = NULL: return
-        PRINT node.data
-        preorder(node.left)
-        preorder(node.right)
+   Preorder — `Root, Left, Right`
+   ```
+   preorder(node):
+       if node = NULL: return
+       PRINT node.data
+       preorder(node.left)
+       preorder(node.right)
 
-    Result: A, B, D, H, I, E, C, F, G
-    ```
+   Result: A, B, D, H, I, E, C, F, G
+   ```
 
-    Inorder — `Left, Root, Right`
-    ```
-    inorder(node):
-        if node = NULL: return
-        inorder(node.left)
-        PRINT node.data
-        inorder(node.right)
+   Inorder — `Left, Root, Right`
+   ```
+   inorder(node):
+       if node = NULL: return
+       inorder(node.left)
+       PRINT node.data
+       inorder(node.right)
 
-    Result: H, D, I, B, E, A, F, C, G
-    ```
+   Result: H, D, I, B, E, A, F, C, G
+   ```
 
-    Postorder — `Left, Right, Root`
-    ```
-    Result: H, I, D, E, B, F, G, C, A
-    ```
+   Postorder — `Left, Right, Root`
+   ```
+   Result: H, I, D, E, B, F, G, C, A
+   ```
 
-    Summary table
+   Summary table
 
-    | Traversal | Order | Result for the tree above |
-    |---|---|---|
-    | Preorder | Root, Left, Right | A, B, D, H, I, E, C, F, G |
-    | Inorder | Left, Root, Right | H, D, I, B, E, A, F, C, G |
-    | Postorder | Left, Right, Root | H, I, D, E, B, F, G, C, A |
+   | Traversal | Order | Result for the tree above |
+   |---|---|---|
+   | Preorder | Root, Left, Right | A, B, D, H, I, E, C, F, G |
+   | Inorder | Left, Root, Right | H, D, I, B, E, A, F, C, G |
+   | Postorder | Left, Right, Root | H, I, D, E, B, F, G, C, A |
 
-    Checks
-    - Root A is `first` in preorder and `last` in postorder ✓
-    - Each list contains all 9 nodes exactly once ✓
-    - Leaves H, I, E, F, G appear in the same left-to-right relative order in every list ✓
+   Checks
+   - Root A is `first` in preorder and `last` in postorder ✓
+   - Each list contains all 9 nodes exactly once ✓
+   - Leaves H, I, E, F, G appear in the same left-to-right relative order in every list ✓
 
-    Complexity
-    - All three are `O(n)` in time, since every node is visited exactly once, and `O(h)` in space for the recursion stack — O(log n) for a balanced tree, O(n) for a skewed one.
+   Complexity
+   - All three are `O(n)` in time, since every node is visited exactly once, and `O(h)` in space for the recursion stack — O(log n) for a balanced tree, O(n) for a skewed one.
 
 20. **X = (a^2 - 5b).(7a + b^5) এক্সপ্রেশনটিকে tree stracture-এ অঙ্কন করুন?** *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 compact it 698 (ET: DPI)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
-    The expression
-    ```
-    X = (a^2 − 5b) · (7a + b^5)
-    ```
+   The expression
+   ```
+   X = (a^2 − 5b) · (7a + b^5)
+   ```
 
-    Building the expression tree
-    - In an expression tree, `operators are internal nodes` and `operands are leaves`. The operator that is applied `last` becomes the root.
-    - Here the outermost operation is the multiplication of the two bracketed groups, so `*` is the root.
+   Building the expression tree
+   - In an expression tree, `operators are internal nodes` and `operands are leaves`. The operator that is applied `last` becomes the root.
+   - Here the outermost operation is the multiplication of the two bracketed groups, so `*` is the root.
 
-    Step 1 — identify the structure
-    ```
-    X = ( a^2 − 5*b )  *  ( 7*a + b^5 )
-           left group        right group
-    ```
+   Step 1 — identify the structure
+   ```
+   X = ( a^2 − 5*b )  *  ( 7*a + b^5 )
+          left group        right group
+   ```
 
-    Step 2 — the complete expression tree
-    ```
-                              *
-                       /             \
-                      /               \
-                     -                 +
-                  /     \           /      \
-                 ^       *         *        ^
-                / \     / \       / \      / \
-               a   2   5   b     7   a    b   5
-    ```
+   Step 2 — the complete expression tree
+   ```
+                             *
+                      /             \
+                     /               \
+                    -                 +
+                 /     \           /      \
+                ^       *         *        ^
+               / \     / \       / \      / \
+              a   2   5   b     7   a    b   5
+   ```
 
-    Reading the tree
-    - Root `*` — multiplies the two bracketed groups.
-    - Left child `-` — computes a^2 − 5b.
-      - Its left child `^` computes a^2, with leaves a and 2.
-      - Its right child `*` computes 5·b, with leaves 5 and b.
-    - Right child `+` — computes 7a + b^5.
-      - Its left child `*` computes 7·a.
-      - Its right child `^` computes b^5.
+   Reading the tree
+   - Root `*` — multiplies the two bracketed groups.
+   - Left child `-` — computes a^2 − 5b.
+     - Its left child `^` computes a^2, with leaves a and 2.
+     - Its right child `*` computes 5·b, with leaves 5 and b.
+   - Right child `+` — computes 7a + b^5.
+     - Its left child `*` computes 7·a.
+     - Its right child `^` computes b^5.
 
-    Traversals of this tree
-    ```
-    Inorder   (infix)  : a ^ 2 − 5 * b * 7 * a + b ^ 5     (brackets needed to be exact)
-    Preorder  (prefix) : * − ^ a 2 * 5 b + * 7 a ^ b 5
-    Postorder (postfix): a 2 ^ 5 b * − 7 a * b 5 ^ + *
-    ```
+   Traversals of this tree
+   ```
+   Inorder   (infix)  : a ^ 2 − 5 * b * 7 * a + b ^ 5     (brackets needed to be exact)
+   Preorder  (prefix) : * − ^ a 2 * 5 b + * 7 a ^ b 5
+   Postorder (postfix): a 2 ^ 5 b * − 7 a * b 5 ^ + *
+   ```
 
-    Verification of the postfix form
-    ```
-    a 2 ^        -> a^2
-    5 b *        -> 5b
-    -            -> a^2 - 5b
-    7 a *        -> 7a
-    b 5 ^        -> b^5
-    +            -> 7a + b^5
-    *            -> (a^2 - 5b)(7a + b^5)   ✓ matches X
-    ```
+   Verification of the postfix form
+   ```
+   a 2 ^        -> a^2
+   5 b *        -> 5b
+   -            -> a^2 - 5b
+   7 a *        -> 7a
+   b 5 ^        -> b^5
+   +            -> 7a + b^5
+   *            -> (a^2 - 5b)(7a + b^5)   ✓ matches X
+   ```
 
-    Why expression trees matter
-    - `Postorder` gives postfix notation, which a stack machine evaluates directly — this is how compilers and calculators work.
-    - `Preorder` gives prefix (Polish) notation.
-    - `Inorder` gives infix, but brackets must be reinserted, because the tree encodes precedence that infix has to state explicitly.
-    - Evaluating the tree by postorder recursion computes the value: both children first, then apply the operator.
+   Why expression trees matter
+   - `Postorder` gives postfix notation, which a stack machine evaluates directly — this is how compilers and calculators work.
+   - `Preorder` gives prefix (Polish) notation.
+   - `Inorder` gives infix, but brackets must be reinserted, because the tree encodes precedence that infix has to state explicitly.
+   - Evaluating the tree by postorder recursion computes the value: both children first, then apply the operator.
 
 21. **Write C++ function that will invert mirror a binary tree.** *[BICIC Assistant Programmer 2022 compact it 630 (ET: BUET)]*
 
 Answer: Inverting (mirroring) a binary tree means swapping the left and right child of every node, so the tree becomes its mirror image.
 
-    ```
-          Original                  Inverted
-              1                         1
-            /   \                     /   \
-           2     3        ->         3     2
-          / \   / \                 / \   / \
-         4   5 6   7               7   6 5   4
-    ```
+   ```
+         Original                  Inverted
+             1                         1
+           /   \                     /   \
+          2     3        ->         3     2
+         / \   / \                 / \   / \
+        4   5 6   7               7   6 5   4
+   ```
 
-    Recursive C++ function — the standard solution
-    ```cpp
-    struct Node {
-        int data;
-        Node *left;
-        Node *right;
-        Node(int v) : data(v), left(nullptr), right(nullptr) {}
-    };
+   Recursive C++ function — the standard solution
+   ```cpp
+   struct Node {
+       int data;
+       Node *left;
+       Node *right;
+       Node(int v) : data(v), left(nullptr), right(nullptr) {}
+   };
 
-    // Inverts the tree in place and returns the root
-    Node* invertTree(Node* root) {
-        if (root == nullptr)          // base case: empty subtree
-            return nullptr;
+   // Inverts the tree in place and returns the root
+   Node* invertTree(Node* root) {
+       if (root == nullptr)          // base case: empty subtree
+           return nullptr;
 
-        invertTree(root->left);       // invert the left subtree
-        invertTree(root->right);      // invert the right subtree
+       invertTree(root->left);       // invert the left subtree
+       invertTree(root->right);      // invert the right subtree
 
-        std::swap(root->left, root->right);   // swap the two children
+       std::swap(root->left, root->right);   // swap the two children
 
-        return root;
-    }
-    ```
-    - How it works: the recursion inverts each subtree completely, and then the single swap at each node exchanges those two already-inverted subtrees. The order of the three statements does not matter — swapping first and then recursing works equally well.
+       return root;
+   }
+   ```
+   - How it works: the recursion inverts each subtree completely, and then the single swap at each node exchanges those two already-inverted subtrees. The order of the three statements does not matter — swapping first and then recursing works equally well.
 
-    Iterative version using a queue (level-order)
-    ```cpp
-    #include <queue>
+   Iterative version using a queue (level-order)
+   ```cpp
+   #include <queue>
 
-    Node* invertTreeIterative(Node* root) {
-        if (root == nullptr) return nullptr;
+   Node* invertTreeIterative(Node* root) {
+       if (root == nullptr) return nullptr;
 
-        std::queue<Node*> q;
-        q.push(root);
+       std::queue<Node*> q;
+       q.push(root);
 
-        while (!q.empty()) {
-            Node* node = q.front();
-            q.pop();
+       while (!q.empty()) {
+           Node* node = q.front();
+           q.pop();
 
-            std::swap(node->left, node->right);
+           std::swap(node->left, node->right);
 
-            if (node->left)  q.push(node->left);
-            if (node->right) q.push(node->right);
-        }
-        return root;
-    }
-    ```
-    - Useful when the tree is very deep, since it avoids any risk of stack overflow.
+           if (node->left)  q.push(node->left);
+           if (node->right) q.push(node->right);
+       }
+       return root;
+   }
+   ```
+   - Useful when the tree is very deep, since it avoids any risk of stack overflow.
 
-    Driver to test it
-    ```cpp
-    void inorder(Node* root) {
-        if (!root) return;
-        inorder(root->left);
-        std::cout << root->data << " ";
-        inorder(root->right);
-    }
+   Driver to test it
+   ```cpp
+   void inorder(Node* root) {
+       if (!root) return;
+       inorder(root->left);
+       std::cout << root->data << " ";
+       inorder(root->right);
+   }
 
-    int main() {
-        Node* root = new Node(1);
-        root->left  = new Node(2);
-        root->right = new Node(3);
-        root->left->left  = new Node(4);
-        root->left->right = new Node(5);
-        root->right->left  = new Node(6);
-        root->right->right = new Node(7);
+   int main() {
+       Node* root = new Node(1);
+       root->left  = new Node(2);
+       root->right = new Node(3);
+       root->left->left  = new Node(4);
+       root->left->right = new Node(5);
+       root->right->left  = new Node(6);
+       root->right->right = new Node(7);
 
-        inorder(root);  std::cout << "\n";   // 4 2 5 1 6 3 7
-        invertTree(root);
-        inorder(root);  std::cout << "\n";   // 7 3 6 1 5 2 4
-        return 0;
-    }
-    ```
-    - The inorder traversal of the inverted tree is exactly the reverse of the original's — a neat way to verify correctness.
+       inorder(root);  std::cout << "\n";   // 4 2 5 1 6 3 7
+       invertTree(root);
+       inorder(root);  std::cout << "\n";   // 7 3 6 1 5 2 4
+       return 0;
+   }
+   ```
+   - The inorder traversal of the inverted tree is exactly the reverse of the original's — a neat way to verify correctness.
 
-    Complexity
-    - `Time: O(n)` — every node is visited once.
-    - `Space: O(h)` for the recursion stack, which is O(log n) for a balanced tree and O(n) for a skewed one. The iterative version uses O(w) for the queue, where w is the maximum width.
+   Complexity
+   - `Time: O(n)` — every node is visited once.
+   - `Space: O(h)` for the recursion stack, which is O(log n) for a balanced tree and O(n) for a skewed one. The iterative version uses O(w) for the queue, where w is the maximum width.
 
 22. **Mathematically derive the maximum and minimum height of a binary tree consisting of n nodes. Note that the height of a tree with a single node is considered as 1.** *[RAKUB Programmer (PO) 12.10.2021 compact it 849-850 (ET: N/A)]*
 
 Answer: The convention stated is that a tree with a single node has height `1`, so the height is being counted in `nodes`, not edges.
 
-    Maximum height of a binary tree with n nodes
+   Maximum height of a binary tree with n nodes
 
-    - To make the tree as tall as possible, put as few nodes as possible on each level — that is, `exactly one node per level`. This is a `skewed` tree, which degenerates into a linked list.
-    ```
-            A          level 1
-             \
-              B        level 2
-               \
-                C      level 3
-                 \
-                  D    level 4
-    ```
-    - With n nodes arranged one per level, there are exactly n levels.
-    ```
-    Maximum height h_max = n
-    ```
-    - Derivation: each level must contain at least 1 node, so if the height is h then n >= h. The equality is achieved by the skewed tree, so h_max = n.
+   - To make the tree as tall as possible, put as few nodes as possible on each level — that is, `exactly one node per level`. This is a `skewed` tree, which degenerates into a linked list.
+   ```
+           A          level 1
+            \
+             B        level 2
+              \
+               C      level 3
+                \
+                 D    level 4
+   ```
+   - With n nodes arranged one per level, there are exactly n levels.
+   ```
+   Maximum height h_max = n
+   ```
+   - Derivation: each level must contain at least 1 node, so if the height is h then n >= h. The equality is achieved by the skewed tree, so h_max = n.
 
-    Minimum height of a binary tree with n nodes
+   Minimum height of a binary tree with n nodes
 
-    - To make the tree as short as possible, pack as many nodes as possible onto each level — that is, fill every level completely. This is a `perfect` (or complete) binary tree.
-    - Level 1 holds at most 1 node, level 2 at most 2, level 3 at most 4, and level i at most `2^(i−1)`.
-    - Total capacity of a tree of height h:
-    ```
-    n_max = 1 + 2 + 4 + ... + 2^(h−1)
-          = 2^h − 1                (geometric series)
-    ```
-    - For the tree actually to hold n nodes, its capacity must be at least n:
-    ```
-    2^h − 1  >=  n
-    2^h      >=  n + 1
-    h        >=  log2(n + 1)
-    ```
-    - Since h must be a whole number:
-    ```
-    Minimum height h_min = ⌈ log2(n + 1) ⌉
-    ```
+   - To make the tree as short as possible, pack as many nodes as possible onto each level — that is, fill every level completely. This is a `perfect` (or complete) binary tree.
+   - Level 1 holds at most 1 node, level 2 at most 2, level 3 at most 4, and level i at most `2^(i−1)`.
+   - Total capacity of a tree of height h:
+   ```
+   n_max = 1 + 2 + 4 + ... + 2^(h−1)
+         = 2^h − 1                (geometric series)
+   ```
+   - For the tree actually to hold n nodes, its capacity must be at least n:
+   ```
+   2^h − 1  >=  n
+   2^h      >=  n + 1
+   h        >=  log2(n + 1)
+   ```
+   - Since h must be a whole number:
+   ```
+   Minimum height h_min = ⌈ log2(n + 1) ⌉
+   ```
 
-    Summary
+   Summary
 
-    | Quantity | Formula (height in nodes, single node = height 1) |
-    |---|---|
-    | `Maximum height` | `n` |
-    | `Minimum height` | `⌈ log2(n + 1) ⌉` |
+   | Quantity | Formula (height in nodes, single node = height 1) |
+   |---|---|
+   | `Maximum height` | `n` |
+   | `Minimum height` | `⌈ log2(n + 1) ⌉` |
 
-    Worked values
+   Worked values
 
-    | n | Minimum height | Maximum height |
-    |---|---|---|
-    | 1 | 1 | 1 |
-    | 3 | 2 | 3 |
-    | 7 | 3 | 7 |
-    | 15 | 4 | 15 |
-    | 100 | 7 | 100 |
-    | 1,000,000 | 20 | 1,000,000 |
+   | n | Minimum height | Maximum height |
+   |---|---|---|
+   | 1 | 1 | 1 |
+   | 3 | 2 | 3 |
+   | 7 | 3 | 7 |
+   | 15 | 4 | 15 |
+   | 100 | 7 | 100 |
+   | 1,000,000 | 20 | 1,000,000 |
 
-    The equivalent formulas for the edge-counting convention
-    ```
-    h_max = n − 1
-    h_min = ⌈ log2(n + 1) ⌉ − 1
-    ```
+   The equivalent formulas for the edge-counting convention
+   ```
+   h_max = n − 1
+   h_min = ⌈ log2(n + 1) ⌉ − 1
+   ```
 
-    Why this matters
-    - BST search/insert/delete cost `O(h)` — `O(log n)` at minimum height, but `O(n)` (no better than a linked list) at maximum height, exactly the skewed case produced by inserting already-sorted data. This is why `self-balancing` trees (AVL, Red-Black) exist.
+   Why this matters
+   - BST search/insert/delete cost `O(h)` — `O(log n)` at minimum height, but `O(n)` (no better than a linked list) at maximum height, exactly the skewed case produced by inserting already-sorted data. This is why `self-balancing` trees (AVL, Red-Black) exist.
 
    Height against the number of nodes
    ![A binary tree labelled with its levels, showing that level i can hold at most 2^i nodes and that the tree's height determines how many nodes it can contain](images/tree-terminology-gfg.webp)
@@ -1378,114 +1378,114 @@ Answer: The convention stated is that a tree with a single node has height `1`, 
 
 Answer: A binary tree of 5 elements is drawn, then listed in all three traversals.
 
-    The tree
-    ```
-                     A
-                  /     \
-                B         C
-              /   \
-            D       E
-    ```
-    - 5 nodes: A is the root; B and C are its children; D and E are the children of B; C, D and E are leaves.
+   The tree
+   ```
+                    A
+                 /     \
+               B         C
+             /   \
+           D       E
+   ```
+   - 5 nodes: A is the root; B and C are its children; D and E are the children of B; C, D and E are leaves.
 
-    (i) Preorder — `Root, Left, Right`
-    - Visit the node first, then the entire left subtree, then the entire right subtree.
-    ```
-    Trace: A -> B -> D -> E -> C
+   (i) Preorder — `Root, Left, Right`
+   - Visit the node first, then the entire left subtree, then the entire right subtree.
+   ```
+   Trace: A -> B -> D -> E -> C
 
-    Preorder: A, B, D, E, C
-    ```
+   Preorder: A, B, D, E, C
+   ```
 
-    (ii) Postorder — `Left, Right, Root`
-    - Both subtrees first, the node last.
-    ```
-    Trace: D -> E -> B -> C -> A
+   (ii) Postorder — `Left, Right, Root`
+   - Both subtrees first, the node last.
+   ```
+   Trace: D -> E -> B -> C -> A
 
-    Postorder: D, E, B, C, A
-    ```
+   Postorder: D, E, B, C, A
+   ```
 
-    (iii) Inorder — `Left, Root, Right`
-    - Go as far left as possible, visit the node, then go right.
-    ```
-    Trace: D -> B -> E -> A -> C
+   (iii) Inorder — `Left, Root, Right`
+   - Go as far left as possible, visit the node, then go right.
+   ```
+   Trace: D -> B -> E -> A -> C
 
-    Inorder: D, B, E, A, C
-    ```
+   Inorder: D, B, E, A, C
+   ```
 
-    Summary
+   Summary
 
-    | Traversal | Order of visiting | Result |
-    |---|---|---|
-    | Preorder | Root, Left, Right | A, B, D, E, C |
-    | Inorder | Left, Root, Right | D, B, E, A, C |
-    | Postorder | Left, Right, Root | D, E, B, C, A |
-    | Level order | Breadth first, using a queue | A, B, C, D, E |
+   | Traversal | Order of visiting | Result |
+   |---|---|---|
+   | Preorder | Root, Left, Right | A, B, D, E, C |
+   | Inorder | Left, Root, Right | D, B, E, A, C |
+   | Postorder | Left, Right, Root | D, E, B, C, A |
+   | Level order | Breadth first, using a queue | A, B, C, D, E |
 
-    Checks
-    - Root A appears `first` in preorder and `last` in postorder ✓
-    - All three lists contain the 5 nodes exactly once ✓
-    - The leaves D, E, C keep the same relative left-to-right order in every list ✓
+   Checks
+   - Root A appears `first` in preorder and `last` in postorder ✓
+   - All three lists contain the 5 nodes exactly once ✓
+   - The leaves D, E, C keep the same relative left-to-right order in every list ✓
 
-    Reconstruction note
-    - From the preorder `A, B, D, E, C` together with the inorder `D, B, E, A, C`, this exact tree can be rebuilt uniquely — which is the standard exam follow-up to this question.
+   Reconstruction note
+   - From the preorder `A, B, D, E, C` together with the inorder `D, B, E, A, C`, this exact tree can be rebuilt uniquely — which is the standard exam follow-up to this question.
 
 24. **(iii) Maximum and Minimum no of Nodes for a binary tree of height 7 where the root is considered as height 0.** *[NESCO Assistant Manager (ICT) 2021 compact it 908 (ET: BUET)]*
 
 Answer: The convention stated is that the `root is at height 0`, so height is counted in `edges` and a tree of height 7 has `8 levels` (levels 0 through 7).
 
-    Maximum number of nodes
+   Maximum number of nodes
 
-    - To hold as many nodes as possible, every level must be completely filled — a `perfect` binary tree.
-    - Level `l` holds at most `2^l` nodes: 1, 2, 4, 8, 16, 32, 64, 128 for levels 0 to 7.
-    ```
-    Total = 2^0 + 2^1 + 2^2 + ... + 2^7
-          = 1 + 2 + 4 + 8 + 16 + 32 + 64 + 128
-          = 2^8 − 1
-          = 255
-    ```
-    - General formula: `Maximum nodes = 2^(h+1) − 1`. For h = 7 this gives 2^8 − 1 = `255`.
+   - To hold as many nodes as possible, every level must be completely filled — a `perfect` binary tree.
+   - Level `l` holds at most `2^l` nodes: 1, 2, 4, 8, 16, 32, 64, 128 for levels 0 to 7.
+   ```
+   Total = 2^0 + 2^1 + 2^2 + ... + 2^7
+         = 1 + 2 + 4 + 8 + 16 + 32 + 64 + 128
+         = 2^8 − 1
+         = 255
+   ```
+   - General formula: `Maximum nodes = 2^(h+1) − 1`. For h = 7 this gives 2^8 − 1 = `255`.
 
-    Minimum number of nodes
+   Minimum number of nodes
 
-    - To reach height 7 with as few nodes as possible, put `exactly one node on each level` — a skewed tree.
-    ```
-            A     level 0
-             \
-              B   level 1
-               \
-                C level 2
-                 \
-                  ...
-                   \
-                    H   level 7
-    ```
-    - Levels 0 to 7 is 8 levels, one node each.
-    ```
-    Minimum nodes = h + 1 = 7 + 1 = 8
-    ```
+   - To reach height 7 with as few nodes as possible, put `exactly one node on each level` — a skewed tree.
+   ```
+           A     level 0
+            \
+             B   level 1
+              \
+               C level 2
+                \
+                 ...
+                  \
+                   H   level 7
+   ```
+   - Levels 0 to 7 is 8 levels, one node each.
+   ```
+   Minimum nodes = h + 1 = 7 + 1 = 8
+   ```
 
-    Answer
+   Answer
 
-    | Quantity | Formula | Value for h = 7 |
-    |---|---|---|
-    | `Maximum nodes` | 2^(h+1) − 1 | `255` |
-    | `Minimum nodes` | h + 1 | `8` |
+   | Quantity | Formula | Value for h = 7 |
+   |---|---|---|
+   | `Maximum nodes` | 2^(h+1) − 1 | `255` |
+   | `Minimum nodes` | h + 1 | `8` |
 
-    Level-by-level table for the maximum case
+   Level-by-level table for the maximum case
 
-    | Level | Nodes at that level | Running total |
-    |---|---|---|
-    | 0 | 1 | 1 |
-    | 1 | 2 | 3 |
-    | 2 | 4 | 7 |
-    | 3 | 8 | 15 |
-    | 4 | 16 | 31 |
-    | 5 | 32 | 63 |
-    | 6 | 64 | 127 |
-    | 7 | 128 | `255` |
+   | Level | Nodes at that level | Running total |
+   |---|---|---|
+   | 0 | 1 | 1 |
+   | 1 | 2 | 3 |
+   | 2 | 4 | 7 |
+   | 3 | 8 | 15 |
+   | 4 | 16 | 31 |
+   | 5 | 32 | 63 |
+   | 6 | 64 | 127 |
+   | 7 | 128 | `255` |
 
-    Caution about the convention
-    - If the root were counted as height 1 instead, a "height 7" tree would have only 7 levels, giving a maximum of 2^7 − 1 = 127 and a minimum of 7. Always state which convention is in use; the question here fixes the root at height 0, so 255 and 8 are the answers.
+   Caution about the convention
+   - If the root were counted as height 1 instead, a "height 7" tree would have only 7 levels, giving a maximum of 2^7 − 1 = 127 and a minimum of 7. Always state which convention is in use; the question here fixes the root at height 0, so 255 and 8 are the answers.
 
 25. **Construct a full binary tree from the given inorder and preorder traversal as follows:** *[BAUST Assistant Programmer 2021 compact it 917 (ET: N/A)]*
    Inorder: B A D C F E J H K G I
@@ -1621,152 +1621,152 @@ Answer: The convention stated is that the `root is at height 0`, so height is co
 
 Answer:
 
-    The expression
-    ```
-    3 + ((5 + 9) * 2)
-    ```
+   The expression
+   ```
+   3 + ((5 + 9) * 2)
+   ```
 
-    Building the tree
-    - In an expression tree, `operators are internal nodes` and `operands are leaves`. The operator applied `last` becomes the root.
-    - Here the brackets force `5 + 9` first, then the multiplication by 2, and the addition of 3 last. So `+` (the outer one) is the root.
+   Building the tree
+   - In an expression tree, `operators are internal nodes` and `operands are leaves`. The operator applied `last` becomes the root.
+   - Here the brackets force `5 + 9` first, then the multiplication by 2, and the addition of 3 last. So `+` (the outer one) is the root.
 
-    The binary expression tree
-    ```
-                        +
-                     /     \
-                    3       *
-                          /   \
-                         +     2
-                       /   \
-                      5     9
-    ```
+   The binary expression tree
+   ```
+                       +
+                    /     \
+                   3       *
+                         /   \
+                        +     2
+                      /   \
+                     5     9
+   ```
 
-    Reading it
-    - Root `+` adds 3 to the result of the right subtree.
-    - Right child `*` multiplies the result of `5 + 9` by 2.
-    - Its left child `+` adds 5 and 9.
+   Reading it
+   - Root `+` adds 3 to the result of the right subtree.
+   - Right child `*` multiplies the result of `5 + 9` by 2.
+   - Its left child `+` adds 5 and 9.
 
-    Evaluation, by postorder
-    ```
-    5 and 9      -> +  gives 14
-    14 and 2     -> *  gives 28
-    3 and 28     -> +  gives 31
+   Evaluation, by postorder
+   ```
+   5 and 9      -> +  gives 14
+   14 and 2     -> *  gives 28
+   3 and 28     -> +  gives 31
 
-    Final value = 31
-    ```
+   Final value = 31
+   ```
 
-    Traversals of this tree
-    ```
-    Inorder   (infix)  : 3 + 5 + 9 * 2      (brackets must be reinserted to be exact)
-    Preorder  (prefix) : + 3 * + 5 9 2
-    Postorder (postfix): 3 5 9 + 2 * +
-    ```
+   Traversals of this tree
+   ```
+   Inorder   (infix)  : 3 + 5 + 9 * 2      (brackets must be reinserted to be exact)
+   Preorder  (prefix) : + 3 * + 5 9 2
+   Postorder (postfix): 3 5 9 + 2 * +
+   ```
 
-    Verifying the postfix form with a stack
-    ```
-    Token   Stack
-      3     [3]
-      5     [3, 5]
-      9     [3, 5, 9]
-      +     [3, 14]          pop 9 and 5, push 5+9
-      2     [3, 14, 2]
-      *     [3, 28]          pop 2 and 14, push 14*2
-      +     [31]             pop 28 and 3, push 3+28
+   Verifying the postfix form with a stack
+   ```
+   Token   Stack
+     3     [3]
+     5     [3, 5]
+     9     [3, 5, 9]
+     +     [3, 14]          pop 9 and 5, push 5+9
+     2     [3, 14, 2]
+     *     [3, 28]          pop 2 and 14, push 14*2
+     +     [31]             pop 28 and 3, push 3+28
 
-    Result = 31   ✓
-    ```
+   Result = 31   ✓
+   ```
 
-    Why the tree encodes the brackets
-    - The infix form needs brackets because operator precedence alone would give 3 + 5 + (9*2) = 26, not 31. The tree removes that ambiguity entirely: the shape itself records the order of evaluation, which is why prefix and postfix forms need no brackets at all.
+   Why the tree encodes the brackets
+   - The infix form needs brackets because operator precedence alone would give 3 + 5 + (9*2) = 26, not 31. The tree removes that ambiguity entirely: the shape itself records the order of evaluation, which is why prefix and postfix forms need no brackets at all.
 
 28. **Evaluate the prefix and postfix notation with binary tree evaluation and find out its final value.** *[DESCO Assistant Engineer (CSE) 2019 compact it 1119 (ET: BUET)]*
 
 Answer: An expression tree is evaluated by `postorder` recursion: compute both operands, then apply the operator. Prefix and postfix notations are simply the preorder and postorder traversals of that same tree.
 
-    Example expression
-    ```
-    ((A + B) * C) − ((D − E) ^ F)
-    with A=3, B=4, C=2, D=9, E=5, F=2
-    ```
+   Example expression
+   ```
+   ((A + B) * C) − ((D − E) ^ F)
+   with A=3, B=4, C=2, D=9, E=5, F=2
+   ```
 
-    The expression tree
-    ```
-                            −
-                        /       \
-                       *         ^
-                     /   \      /   \
-                    +     C    −      F
-                  /   \       /  \
-                 A     B     D    E
-    ```
+   The expression tree
+   ```
+                           −
+                       /       \
+                      *         ^
+                    /   \      /   \
+                   +     C    −      F
+                 /   \       /  \
+                A     B     D    E
+   ```
 
-    The three notations, read from the tree
+   The three notations, read from the tree
 
-    | Notation | Traversal | Result |
-    |---|---|---|
-    | Infix | Inorder (Left, Root, Right) | `((A + B) * C) − ((D − E) ^ F)` |
-    | `Prefix` (Polish) | `Preorder` (Root, Left, Right) | `− * + A B C ^ − D E F` |
-    | `Postfix` (Reverse Polish) | `Postorder` (Left, Right, Root) | `A B + C * D E − F ^ −` |
+   | Notation | Traversal | Result |
+   |---|---|---|
+   | Infix | Inorder (Left, Root, Right) | `((A + B) * C) − ((D − E) ^ F)` |
+   | `Prefix` (Polish) | `Preorder` (Root, Left, Right) | `− * + A B C ^ − D E F` |
+   | `Postfix` (Reverse Polish) | `Postorder` (Left, Right, Root) | `A B + C * D E − F ^ −` |
 
-    Evaluating the `postfix` form with a stack
-    - Rule: push operands; on an operator, pop two, apply, push the result. The `second` value popped is the left operand.
-    ```
-    Token   Action                          Stack
-      3     push                            [3]
-      4     push                            [3, 4]
-      +     pop 4, 3 -> 3+4 = 7             [7]
-      2     push                            [7, 2]
-      *     pop 2, 7 -> 7*2 = 14            [14]
-      9     push                            [14, 9]
-      5     push                            [14, 9, 5]
-      −     pop 5, 9 -> 9−5 = 4             [14, 4]
-      2     push                            [14, 4, 2]
-      ^     pop 2, 4 -> 4^2 = 16            [14, 16]
-      −     pop 16, 14 -> 14−16 = −2        [−2]
+   Evaluating the `postfix` form with a stack
+   - Rule: push operands; on an operator, pop two, apply, push the result. The `second` value popped is the left operand.
+   ```
+   Token   Action                          Stack
+     3     push                            [3]
+     4     push                            [3, 4]
+     +     pop 4, 3 -> 3+4 = 7             [7]
+     2     push                            [7, 2]
+     *     pop 2, 7 -> 7*2 = 14            [14]
+     9     push                            [14, 9]
+     5     push                            [14, 9, 5]
+     −     pop 5, 9 -> 9−5 = 4             [14, 4]
+     2     push                            [14, 4, 2]
+     ^     pop 2, 4 -> 4^2 = 16            [14, 16]
+     −     pop 16, 14 -> 14−16 = −2        [−2]
 
-    Final value = −2
-    ```
+   Final value = −2
+   ```
 
-    Evaluating the `prefix` form with a stack
-    - Rule: scan from `right to left`; push operands; on an operator, pop two, apply, push. Here the `first` value popped is the left operand.
-    ```
-    Prefix: − * + A B C ^ − D E F
-          = − * + 3 4 2 ^ − 9 5 2
+   Evaluating the `prefix` form with a stack
+   - Rule: scan from `right to left`; push operands; on an operator, pop two, apply, push. Here the `first` value popped is the left operand.
+   ```
+   Prefix: − * + A B C ^ − D E F
+         = − * + 3 4 2 ^ − 9 5 2
 
-    Scanning right to left:
-      2   push                              [2]
-      5   push                              [2, 5]
-      9   push                              [2, 5, 9]
-      −   pop 9, 5 -> 9−5 = 4               [2, 4]
-      ^   pop 4, 2 -> 4^2 = 16              [16]
-      2   push                              [16, 2]
-      4   push                              [16, 2, 4]
-      3   push                              [16, 2, 4, 3]
-      +   pop 3, 4 -> 3+4 = 7               [16, 2, 7]
-      *   pop 7, 2 -> 7*2 = 14              [16, 14]
-      −   pop 14, 16 -> 14−16 = −2          [−2]
+   Scanning right to left:
+     2   push                              [2]
+     5   push                              [2, 5]
+     9   push                              [2, 5, 9]
+     −   pop 9, 5 -> 9−5 = 4               [2, 4]
+     ^   pop 4, 2 -> 4^2 = 16              [16]
+     2   push                              [16, 2]
+     4   push                              [16, 2, 4]
+     3   push                              [16, 2, 4, 3]
+     +   pop 3, 4 -> 3+4 = 7               [16, 2, 7]
+     *   pop 7, 2 -> 7*2 = 14              [16, 14]
+     −   pop 14, 16 -> 14−16 = −2          [−2]
 
-    Final value = −2   ✓ same answer
-    ```
+   Final value = −2   ✓ same answer
+   ```
 
-    Evaluating the `tree` directly, by postorder recursion
-    ```
-    evaluate(node):
-        if node is a leaf: return node.value
-        left  = evaluate(node.left)
-        right = evaluate(node.right)
-        return apply(node.operator, left, right)
-    ```
-    ```
-    (A + B)   -> 3 + 4  = 7
-    7 * C     -> 7 * 2  = 14
-    (D − E)   -> 9 − 5  = 4
-    4 ^ F     -> 4 ^ 2  = 16
-    14 − 16   = −2
-    ```
+   Evaluating the `tree` directly, by postorder recursion
+   ```
+   evaluate(node):
+       if node is a leaf: return node.value
+       left  = evaluate(node.left)
+       right = evaluate(node.right)
+       return apply(node.operator, left, right)
+   ```
+   ```
+   (A + B)   -> 3 + 4  = 7
+   7 * C     -> 7 * 2  = 14
+   (D − E)   -> 9 − 5  = 4
+   4 ^ F     -> 4 ^ 2  = 16
+   14 − 16   = −2
+   ```
 
-    Why prefix and postfix are used
-    - Neither needs brackets or precedence rules — the notation itself fixes the order, which is why compilers convert infix to postfix. Postfix is the postorder traversal (evaluated left to right); prefix is the preorder traversal (evaluated right to left).
+   Why prefix and postfix are used
+   - Neither needs brackets or precedence rules — the notation itself fixes the order, which is why compilers convert infix to postfix. Postfix is the postorder traversal (evaluated left to right); prefix is the preorder traversal (evaluated right to left).
 
 ## Stack (20)
 
@@ -2233,51 +2233,51 @@ Answer: A stack works on the `LIFO` principle — the element pushed most recent
 
 Answer: These are the three ways of writing an arithmetic expression, differing only in `where the operator is placed` relative to its operands.
 
-    Infix notation
-    - The operator sits `between` its operands — the normal human way of writing arithmetic — but needs `precedence`, `associativity` and `brackets` rules, making it harder for a machine to parse directly.
-    ```
-    A + B          (a + b) * c          A + B * C
-    ```
+   Infix notation
+   - The operator sits `between` its operands — the normal human way of writing arithmetic — but needs `precedence`, `associativity` and `brackets` rules, making it harder for a machine to parse directly.
+   ```
+   A + B          (a + b) * c          A + B * C
+   ```
 
-    Prefix notation (Polish notation)
-    - The operator comes `before` its operands (Jan Łukasiewicz); no brackets or precedence are ever needed. Evaluated `right to left` with a stack: push operands, and on an operator pop two, apply, push the result. It is the `preorder` traversal of the expression tree.
-    ```
-    + A B         * + a b c            + A * B C
-    ```
+   Prefix notation (Polish notation)
+   - The operator comes `before` its operands (Jan Łukasiewicz); no brackets or precedence are ever needed. Evaluated `right to left` with a stack: push operands, and on an operator pop two, apply, push the result. It is the `preorder` traversal of the expression tree.
+   ```
+   + A B         * + a b c            + A * B C
+   ```
 
-    Postfix notation (Reverse Polish notation, RPN)
-    - The operator comes `after` its operands; again no brackets or precedence needed. Evaluated `left to right` with a stack — the natural input direction, which is why compilers and calculators use it. It is the `postorder` traversal of the expression tree.
-    ```
-    A B +         a b + c *            A B C * +
-    ```
+   Postfix notation (Reverse Polish notation, RPN)
+   - The operator comes `after` its operands; again no brackets or precedence needed. Evaluated `left to right` with a stack — the natural input direction, which is why compilers and calculators use it. It is the `postorder` traversal of the expression tree.
+   ```
+   A B +         a b + c *            A B C * +
+   ```
 
-    Comparison
+   Comparison
 
-    | Expression (infix) | Prefix | Postfix |
-    |---|---|---|
-    | A + B | + A B | A B + |
-    | A + B * C | + A * B C | A B C * + |
-    | (A + B) * C | * + A B C | A B + C * |
-    | A + B * C + D | + + A * B C D | A B C * + D + |
-    | ((A+B)*C − (D−E)^F) | − * + A B C ^ − D E F | A B + C * D E − F ^ − |
+   | Expression (infix) | Prefix | Postfix |
+   |---|---|---|
+   | A + B | + A B | A B + |
+   | A + B * C | + A * B C | A B C * + |
+   | (A + B) * C | * + A B C | A B + C * |
+   | A + B * C + D | + + A * B C D | A B C * + D + |
+   | ((A+B)*C − (D−E)^F) | − * + A B C ^ − D E F | A B + C * D E − F ^ − |
 
-    The expression tree that unifies them
-    ```
-    Expression: (A + B) * C
+   The expression tree that unifies them
+   ```
+   Expression: (A + B) * C
 
-                    *
-                 /     \
-                +       C
-              /   \
-             A     B
+                   *
+                /     \
+               +       C
+             /   \
+            A     B
 
-    Preorder  (Root, Left, Right) = * + A B C   -> PREFIX
-    Inorder   (Left, Root, Right) = A + B * C   -> INFIX (needs brackets)
-    Postorder (Left, Right, Root) = A B + C *   -> POSTFIX
-    ```
+   Preorder  (Root, Left, Right) = * + A B C   -> PREFIX
+   Inorder   (Left, Root, Right) = A + B * C   -> INFIX (needs brackets)
+   Postorder (Left, Right, Root) = A B + C *   -> POSTFIX
+   ```
 
-    Why the machine forms are used
-    - Both need no brackets or precedence table, so evaluation is a single stack pass; postfix is preferred since it scans left to right, the direction input arrives. Conversion from infix uses a stack — the Shunting-Yard algorithm.
+   Why the machine forms are used
+   - Both need no brackets or precedence table, so evaluation is a single stack pass; postfix is preferred since it scans left to right, the direction input arrives. Conversion from infix uses a stack — the Shunting-Yard algorithm.
 
 8. **Write a programme in C/C++/Java to check whether an expression balanced parenthesis or not. Sample input/output:** *[RAKUB Programmer (PO) 12.10.2021 compact it 845-846 (ET: N/A)]*
 ```text
@@ -2287,161 +2287,161 @@ Input: [())
 Output: Not Balanced
 ```
 
-    Answer:
+   Answer:
 
-    C++ program
-    ```cpp
-    #include <iostream>
-    #include <stack>
-    #include <string>
-    using namespace std;
+   C++ program
+   ```cpp
+   #include <iostream>
+   #include <stack>
+   #include <string>
+   using namespace std;
 
-    bool isBalanced(const string &exp) {
-        stack<char> st;
+   bool isBalanced(const string &exp) {
+       stack<char> st;
 
-        for (char c : exp) {
-            if (c == '(' || c == '{' || c == '[') {
-                st.push(c);                       // opening bracket -> push
-            }
-            else if (c == ')' || c == '}' || c == ']') {
-                if (st.empty()) return false;     // closing with nothing open
+       for (char c : exp) {
+           if (c == '(' || c == '{' || c == '[') {
+               st.push(c);                       // opening bracket -> push
+           }
+           else if (c == ')' || c == '}' || c == ']') {
+               if (st.empty()) return false;     // closing with nothing open
 
-                char open = st.top();
-                st.pop();
+               char open = st.top();
+               st.pop();
 
-                if ((c == ')' && open != '(') ||  // wrong type of bracket
-                    (c == '}' && open != '{') ||
-                    (c == ']' && open != '['))
-                    return false;
-            }
-            // digits, letters and operators are ignored
-        }
-        return st.empty();                        // nothing left unclosed
-    }
+               if ((c == ')' && open != '(') ||  // wrong type of bracket
+                   (c == '}' && open != '{') ||
+                   (c == ']' && open != '['))
+                   return false;
+           }
+           // digits, letters and operators are ignored
+       }
+       return st.empty();                        // nothing left unclosed
+   }
 
-    int main() {
-        string exp;
-        while (cin >> exp) {
-            cout << (isBalanced(exp) ? "Balanced" : "Not Balanced") << endl;
-        }
-        return 0;
-    }
-    ```
+   int main() {
+       string exp;
+       while (cin >> exp) {
+           cout << (isBalanced(exp) ? "Balanced" : "Not Balanced") << endl;
+       }
+       return 0;
+   }
+   ```
 
-    Sample input and output, matching the question
-    ```
-    Input:  [0]{[00]0}
-    Output: Balanced
+   Sample input and output, matching the question
+   ```
+   Input:  [0]{[00]0}
+   Output: Balanced
 
-    Input:  [())
-    Output: Not Balanced
-    ```
+   Input:  [())
+   Output: Not Balanced
+   ```
 
-    Trace of `[0]{[00]0}`
-    ```
-    Char   Action                       Stack
-     [     push                         [ [ ]
-     0     ignored                      [ [ ]
-     ]     pop '[' — matches            [ ]
-     {     push                         [ { ]
-     [     push                         [ {, [ ]
-     0     ignored                      [ {, [ ]
-     0     ignored                      [ {, [ ]
-     ]     pop '[' — matches            [ { ]
-     0     ignored                      [ { ]
-     }     pop '{' — matches            [ ]
-    End    stack empty -> BALANCED
-    ```
+   Trace of `[0]{[00]0}`
+   ```
+   Char   Action                       Stack
+    [     push                         [ [ ]
+    0     ignored                      [ [ ]
+    ]     pop '[' — matches            [ ]
+    {     push                         [ { ]
+    [     push                         [ {, [ ]
+    0     ignored                      [ {, [ ]
+    0     ignored                      [ {, [ ]
+    ]     pop '[' — matches            [ { ]
+    0     ignored                      [ { ]
+    }     pop '{' — matches            [ ]
+   End    stack empty -> BALANCED
+   ```
 
-    Trace of `[())`
-    ```
-    Char   Action                       Stack
-     [     push                         [ [ ]
-     (     push                         [ [, ( ]
-     )     pop '(' — matches            [ [ ]
-     )     pop '[' — MISMATCH           -> NOT BALANCED
-    ```
+   Trace of `[())`
+   ```
+   Char   Action                       Stack
+    [     push                         [ [ ]
+    (     push                         [ [, ( ]
+    )     pop '(' — matches            [ [ ]
+    )     pop '[' — MISMATCH           -> NOT BALANCED
+   ```
 
-    (In Java, `Deque<Character>` used as a stack via `push`/`pop` gives the identical logic.)
+   (In Java, `Deque<Character>` used as a stack via `push`/`pop` gives the identical logic.)
 
-    Key points
-    - A stack is the right structure because the bracket opened `most recently` must be closed first — exactly LIFO.
-    - Three failure cases: a closing bracket with an empty stack, a mismatched type, and a non-empty stack at the end.
-    - `Time O(n)`, `Space O(n)`.
+   Key points
+   - A stack is the right structure because the bracket opened `most recently` must be closed first — exactly LIFO.
+   - Three failure cases: a closing bracket with an empty stack, a mismatched type, and a non-empty stack at the end.
+   - `Time O(n)`, `Space O(n)`.
 
 9. **(খ) Stack এর operation গুলি সংক্ষেপে বর্ণনা করুন।** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 772 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A stack is a LIFO structure in which all operations take place at one end, the `top`.
 
-    1. PUSH — insert an element
-    - Places a new element on the top of the stack.
-    ```
-    PUSH(item)
-        IF top = MAX − 1 THEN print "Stack Overflow"; return
-        top = top + 1
-        stack[top] = item
-    ```
-    - Error: `Stack Overflow` when the stack is already full. Complexity `O(1)`.
+   1. PUSH — insert an element
+   - Places a new element on the top of the stack.
+   ```
+   PUSH(item)
+       IF top = MAX − 1 THEN print "Stack Overflow"; return
+       top = top + 1
+       stack[top] = item
+   ```
+   - Error: `Stack Overflow` when the stack is already full. Complexity `O(1)`.
 
-    2. POP — remove an element
-    - Removes and returns the top element.
-    ```
-    POP()
-        IF top = −1 THEN print "Stack Underflow"; return
-        item = stack[top]
-        top = top − 1
-        RETURN item
-    ```
-    - Error: `Stack Underflow` when the stack is empty. Complexity `O(1)`.
+   2. POP — remove an element
+   - Removes and returns the top element.
+   ```
+   POP()
+       IF top = −1 THEN print "Stack Underflow"; return
+       item = stack[top]
+       top = top − 1
+       RETURN item
+   ```
+   - Error: `Stack Underflow` when the stack is empty. Complexity `O(1)`.
 
-    3. PEEK (or TOP) — read without removing
-    - Returns the top element but leaves the stack unchanged.
-    ```
-    PEEK()
-        IF top = −1 THEN print "Stack is empty"; return
-        RETURN stack[top]
-    ```
-    - Complexity `O(1)`.
+   3. PEEK (or TOP) — read without removing
+   - Returns the top element but leaves the stack unchanged.
+   ```
+   PEEK()
+       IF top = −1 THEN print "Stack is empty"; return
+       RETURN stack[top]
+   ```
+   - Complexity `O(1)`.
 
-    4. isEmpty — test for an empty stack
-    ```
-    isEmpty()
-        RETURN (top = −1)
-    ```
+   4. isEmpty — test for an empty stack
+   ```
+   isEmpty()
+       RETURN (top = −1)
+   ```
 
-    5. isFull — test for a full stack
-    ```
-    isFull()
-        RETURN (top = MAX − 1)
-    ```
+   5. isFull — test for a full stack
+   ```
+   isFull()
+       RETURN (top = MAX − 1)
+   ```
 
-    6. SIZE — number of elements currently held
-    ```
-    SIZE()
-        RETURN top + 1
-    ```
+   6. SIZE — number of elements currently held
+   ```
+   SIZE()
+       RETURN top + 1
+   ```
 
-    7. DISPLAY — show all elements from top to bottom
-    ```
-    DISPLAY()
-        FOR i = top DOWNTO 0:
-            print stack[i]
-    ```
+   7. DISPLAY — show all elements from top to bottom
+   ```
+   DISPLAY()
+       FOR i = top DOWNTO 0:
+           print stack[i]
+   ```
 
-    Worked example
-    ```
-    Initially top = −1
+   Worked example
+   ```
+   Initially top = −1
 
-    PUSH(10)  -> [10]              top = 0
-    PUSH(20)  -> [10, 20]          top = 1
-    PUSH(30)  -> [10, 20, 30]      top = 2
-    PEEK()    -> returns 30, stack unchanged
-    POP()     -> returns 30, stack [10, 20]   top = 1
-    SIZE()    -> 2
-    isEmpty() -> false
-    ```
+   PUSH(10)  -> [10]              top = 0
+   PUSH(20)  -> [10, 20]          top = 1
+   PUSH(30)  -> [10, 20, 30]      top = 2
+   PEEK()    -> returns 30, stack unchanged
+   POP()     -> returns 30, stack [10, 20]   top = 1
+   SIZE()    -> 2
+   isEmpty() -> false
+   ```
 
-    - All stack operations are `O(1)` in both array and linked-list implementations, which is why the stack is used wherever constant-time insertion and removal at one end are required: the function call stack, expression evaluation, undo/redo and backtracking.
+   - All stack operations are `O(1)` in both array and linked-list implementations, which is why the stack is used wherever constant-time insertion and removal at one end are required: the function call stack, expression evaluation, undo/redo and backtracking.
 
    স্ট্যাকের দুটি মূল অপারেশন
    ![An element being pushed onto the top of a stack, with the top pointer moving up](images/stack-push.webp)
@@ -2456,326 +2456,326 @@ Answer: (Answered in English, as required for IT topics.) A stack is a LIFO stru
 
 Answer: (Answered in English, as required for IT topics.) This is a postfix expression, evaluated with a stack.
 
-    Given
-    ```
-    3  2  *  2  ↑  5  3  −  8  4  /  *  −
-    ```
-    - `↑` denotes exponentiation.
+   Given
+   ```
+   3  2  *  2  ↑  5  3  −  8  4  /  *  −
+   ```
+   - `↑` denotes exponentiation.
 
-    Rule
-    - Scan left to right. Push every operand. On an operator, pop `two` values, apply the operator, and push the result. The `second` value popped is the left operand.
+   Rule
+   - Scan left to right. Push every operand. On an operator, pop `two` values, apply the operator, and push the result. The `second` value popped is the left operand.
 
-    Step-by-step evaluation
+   Step-by-step evaluation
 
-    | Step | Token | Action | Stack (top on the right) |
-    |---|---|---|---|
-    | 1 | 3 | push | [3] |
-    | 2 | 2 | push | [3, 2] |
-    | 3 | `*` | pop 2 and 3 → 3 × 2 = 6 | [6] |
-    | 4 | 2 | push | [6, 2] |
-    | 5 | `↑` | pop 2 and 6 → 6² = 36 | [36] |
-    | 6 | 5 | push | [36, 5] |
-    | 7 | 3 | push | [36, 5, 3] |
-    | 8 | `−` | pop 3 and 5 → 5 − 3 = 2 | [36, 2] |
-    | 9 | 8 | push | [36, 2, 8] |
-    | 10 | 4 | push | [36, 2, 8, 4] |
-    | 11 | `/` | pop 4 and 8 → 8 ÷ 4 = 2 | [36, 2, 2] |
-    | 12 | `*` | pop 2 and 2 → 2 × 2 = 4 | [36, 4] |
-    | 13 | `−` | pop 4 and 36 → 36 − 4 = 32 | [32] |
+   | Step | Token | Action | Stack (top on the right) |
+   |---|---|---|---|
+   | 1 | 3 | push | [3] |
+   | 2 | 2 | push | [3, 2] |
+   | 3 | `*` | pop 2 and 3 → 3 × 2 = 6 | [6] |
+   | 4 | 2 | push | [6, 2] |
+   | 5 | `↑` | pop 2 and 6 → 6² = 36 | [36] |
+   | 6 | 5 | push | [36, 5] |
+   | 7 | 3 | push | [36, 5, 3] |
+   | 8 | `−` | pop 3 and 5 → 5 − 3 = 2 | [36, 2] |
+   | 9 | 8 | push | [36, 2, 8] |
+   | 10 | 4 | push | [36, 2, 8, 4] |
+   | 11 | `/` | pop 4 and 8 → 8 ÷ 4 = 2 | [36, 2, 2] |
+   | 12 | `*` | pop 2 and 2 → 2 × 2 = 4 | [36, 4] |
+   | 13 | `−` | pop 4 and 36 → 36 − 4 = 32 | [32] |
 
-    ```
-    Final value = 32
-    ```
+   ```
+   Final value = 32
+   ```
 
-    Check against the equivalent infix expression
-    ```
-    (3 * 2) ↑ 2  −  ((5 − 3) * (8 / 4))
-    = 6 ↑ 2 − (2 * 2)
-    = 36 − 4
-    = 32     ✓
-    ```
+   Check against the equivalent infix expression
+   ```
+   (3 * 2) ↑ 2  −  ((5 − 3) * (8 / 4))
+   = 6 ↑ 2 − (2 * 2)
+   = 36 − 4
+   = 32     ✓
+   ```
 
-    Points to be careful about
-    - Operand order matters for `−`, `/`, `↑`: the value popped `second` is the left operand (`8 4 /` = 8÷4 = 2, not 4÷8). The stack must hold `exactly one` value at the end, or the expression was malformed. Complexity: `O(n)` time and space.
+   Points to be careful about
+   - Operand order matters for `−`, `/`, `↑`: the value popped `second` is the left operand (`8 4 /` = 8÷4 = 2, not 4÷8). The stack must hold `exactly one` value at the end, or the expression was malformed. Complexity: `O(n)` time and space.
 
 11. **Write a C/C++ program to check Balanced parentheses in an Expression.** *[6 Banks & Financial Institutions Assistant Programmer 2021 compact it 830-831 (ET: N/A)]*
 
 Answer:
 
-    C program to check balanced parentheses
-    ```c
-    #include <stdio.h>
-    #include <string.h>
-    #define MAX 100
+   C program to check balanced parentheses
+   ```c
+   #include <stdio.h>
+   #include <string.h>
+   #define MAX 100
 
-    char stack[MAX];
-    int top = -1;
+   char stack[MAX];
+   int top = -1;
 
-    void push(char c) { stack[++top] = c; }
-    char pop(void)    { return stack[top--]; }
-    int  isEmpty(void){ return top == -1; }
+   void push(char c) { stack[++top] = c; }
+   char pop(void)    { return stack[top--]; }
+   int  isEmpty(void){ return top == -1; }
 
-    int matches(char open, char close) {
-        return (open == '(' && close == ')') ||
-               (open == '{' && close == '}') ||
-               (open == '[' && close == ']');
-    }
+   int matches(char open, char close) {
+       return (open == '(' && close == ')') ||
+              (open == '{' && close == '}') ||
+              (open == '[' && close == ']');
+   }
 
-    int isBalanced(char *exp) {
-        top = -1;                                  // reset for each call
-        for (int i = 0; exp[i] != '\0'; i++) {
-            char c = exp[i];
+   int isBalanced(char *exp) {
+       top = -1;                                  // reset for each call
+       for (int i = 0; exp[i] != '\0'; i++) {
+           char c = exp[i];
 
-            if (c == '(' || c == '{' || c == '[') {
-                push(c);                           // opening bracket
-            }
-            else if (c == ')' || c == '}' || c == ']') {
-                if (isEmpty()) return 0;           // closing with nothing open
-                if (!matches(pop(), c)) return 0;  // wrong type
-            }
-            // any other character is ignored
-        }
-        return isEmpty();                          // nothing left unclosed
-    }
+           if (c == '(' || c == '{' || c == '[') {
+               push(c);                           // opening bracket
+           }
+           else if (c == ')' || c == '}' || c == ']') {
+               if (isEmpty()) return 0;           // closing with nothing open
+               if (!matches(pop(), c)) return 0;  // wrong type
+           }
+           // any other character is ignored
+       }
+       return isEmpty();                          // nothing left unclosed
+   }
 
-    int main(void) {
-        char exp[MAX];
-        printf("Enter an expression: ");
-        scanf("%s", exp);
-        printf("%s\n", isBalanced(exp) ? "Balanced" : "Not Balanced");
-        return 0;
-    }
-    ```
+   int main(void) {
+       char exp[MAX];
+       printf("Enter an expression: ");
+       scanf("%s", exp);
+       printf("%s\n", isBalanced(exp) ? "Balanced" : "Not Balanced");
+       return 0;
+   }
+   ```
 
-    Sample runs
-    ```
-    Enter an expression: {[()]}
-    Balanced
+   Sample runs
+   ```
+   Enter an expression: {[()]}
+   Balanced
 
-    Enter an expression: ((a+b)*c)
-    Balanced
+   Enter an expression: ((a+b)*c)
+   Balanced
 
-    Enter an expression: [())
-    Not Balanced
+   Enter an expression: [())
+   Not Balanced
 
-    Enter an expression: {[}]
-    Not Balanced
+   Enter an expression: {[}]
+   Not Balanced
 
-    Enter an expression: (()
-    Not Balanced
-    ```
+   Enter an expression: (()
+   Not Balanced
+   ```
 
-    (In C++, `std::stack<char>` with `push`/`top`/`pop` replaces the manual array — the same logic otherwise.)
+   (In C++, `std::stack<char>` with `push`/`top`/`pop` replaces the manual array — the same logic otherwise.)
 
-    Why a stack is the right structure
-    - The bracket opened most recently must be the first one closed — exactly `LIFO` behaviour. No other data structure captures that nesting requirement so directly.
+   Why a stack is the right structure
+   - The bracket opened most recently must be the first one closed — exactly `LIFO` behaviour. No other data structure captures that nesting requirement so directly.
 
-    The three ways an expression can fail
-    - A closing bracket arrives when the stack is `empty` — e.g. `)(`
-    - The popped bracket is of the `wrong type` — e.g. `{]`
-    - The stack is `not empty` when the input ends — e.g. `((`
+   The three ways an expression can fail
+   - A closing bracket arrives when the stack is `empty` — e.g. `)(`
+   - The popped bracket is of the `wrong type` — e.g. `{]`
+   - The stack is `not empty` when the input ends — e.g. `((`
 
-    Complexity
-    - `Time O(n)`, one pass over the string. `Space O(n)` in the worst case, when every character is an opening bracket.
+   Complexity
+   - `Time O(n)`, one pass over the string. `Space O(n)` in the worst case, when every character is an opening bracket.
 
 12. **১০. কোনটি ক্ষেত্রে আইটেম সংযোজন ও বিয়োজন একই প্রান্তে হয়।** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 941 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The structure in which insertion and deletion both take place at the `same end` is the `Stack`.
 
-    Why
-    - A stack is a LIFO (Last In, First Out) structure. Both `push` (insertion) and `pop` (deletion) operate at one end only, called the `top`. Only a single pointer, `top`, is therefore needed.
-    ```
-                top ->  [ C ]      push adds here
-                        [ B ]      pop removes from here
-                        [ A ]
-                  both operations at the SAME end
-    ```
+   Why
+   - A stack is a LIFO (Last In, First Out) structure. Both `push` (insertion) and `pop` (deletion) operate at one end only, called the `top`. Only a single pointer, `top`, is therefore needed.
+   ```
+               top ->  [ C ]      push adds here
+                       [ B ]      pop removes from here
+                       [ A ]
+                 both operations at the SAME end
+   ```
 
-    Contrast with a queue
-    - In a queue, insertion (`enqueue`) is at the `rear` and deletion (`dequeue`) is at the `front` — two `different` ends, requiring two pointers.
-    ```
-       enqueue -->  [ A | B | C ]  --> dequeue
-                    rear       front
-    ```
+   Contrast with a queue
+   - In a queue, insertion (`enqueue`) is at the `rear` and deletion (`dequeue`) is at the `front` — two `different` ends, requiring two pointers.
+   ```
+      enqueue -->  [ A | B | C ]  --> dequeue
+                   rear       front
+   ```
 
-    Summary
+   Summary
 
-    | Structure | Insertion | Deletion | Same end? |
-    |---|---|---|---|
-    | `Stack` | Top | Top | `Yes` |
-    | Queue | Rear | Front | No |
-    | Deque | Both ends | Both ends | Either end |
-    | Linked list | Anywhere | Anywhere | Not restricted |
+   | Structure | Insertion | Deletion | Same end? |
+   |---|---|---|---|
+   | `Stack` | Top | Top | `Yes` |
+   | Queue | Rear | Front | No |
+   | Deque | Both ends | Both ends | Either end |
+   | Linked list | Anywhere | Anywhere | Not restricted |
 
-    - The special case worth noting is the `deque` (double-ended queue), which allows insertion and deletion at both ends, so it can behave as either a stack or a queue.
+   - The special case worth noting is the `deque` (double-ended queue), which allows insertion and deletion at both ends, so it can behave as either a stack or a queue.
 
 13. **Write a Program to check for balanced parenthesis in an expression.** *[Janata Bank Ltd Senior Officer ( Assistant Network Engineer) 2020 compact it 1011 (ET: N/A)]*
 
 Answer:
 
-    C program
-    ```c
-    #include <stdio.h>
-    #include <string.h>
-    #define MAX 100
+   C program
+   ```c
+   #include <stdio.h>
+   #include <string.h>
+   #define MAX 100
 
-    char stack[MAX];
-    int top = -1;
+   char stack[MAX];
+   int top = -1;
 
-    void push(char c) { stack[++top] = c; }
-    char pop(void)    { return stack[top--]; }
-    int  isEmpty(void){ return top == -1; }
+   void push(char c) { stack[++top] = c; }
+   char pop(void)    { return stack[top--]; }
+   int  isEmpty(void){ return top == -1; }
 
-    int matches(char open, char close) {
-        return (open == '(' && close == ')') ||
-               (open == '{' && close == '}') ||
-               (open == '[' && close == ']');
-    }
+   int matches(char open, char close) {
+       return (open == '(' && close == ')') ||
+              (open == '{' && close == '}') ||
+              (open == '[' && close == ']');
+   }
 
-    int isBalanced(char *exp) {
-        top = -1;
-        for (int i = 0; exp[i] != '\0'; i++) {
-            char c = exp[i];
+   int isBalanced(char *exp) {
+       top = -1;
+       for (int i = 0; exp[i] != '\0'; i++) {
+           char c = exp[i];
 
-            if (c == '(' || c == '{' || c == '[')
-                push(c);                            // opening bracket
-            else if (c == ')' || c == '}' || c == ']') {
-                if (isEmpty())            return 0;  // closing, nothing open
-                if (!matches(pop(), c))   return 0;  // wrong type
-            }
-        }
-        return isEmpty();                            // nothing left unclosed
-    }
+           if (c == '(' || c == '{' || c == '[')
+               push(c);                            // opening bracket
+           else if (c == ')' || c == '}' || c == ']') {
+               if (isEmpty())            return 0;  // closing, nothing open
+               if (!matches(pop(), c))   return 0;  // wrong type
+           }
+       }
+       return isEmpty();                            // nothing left unclosed
+   }
 
-    int main(void) {
-        char exp[MAX];
-        printf("Enter expression: ");
-        scanf("%s", exp);
-        printf("%s\n", isBalanced(exp) ? "Balanced" : "Not Balanced");
-        return 0;
-    }
-    ```
+   int main(void) {
+       char exp[MAX];
+       printf("Enter expression: ");
+       scanf("%s", exp);
+       printf("%s\n", isBalanced(exp) ? "Balanced" : "Not Balanced");
+       return 0;
+   }
+   ```
 
-    Output for several inputs
-    ```
-    {[()]}        -> Balanced
-    ((a+b)*c)     -> Balanced
-    [0]{[00]0}    -> Balanced
-    [())          -> Not Balanced
-    {[}]          -> Not Balanced
-    (()           -> Not Balanced
-    )(            -> Not Balanced
-    ```
+   Output for several inputs
+   ```
+   {[()]}        -> Balanced
+   ((a+b)*c)     -> Balanced
+   [0]{[00]0}    -> Balanced
+   [())          -> Not Balanced
+   {[}]          -> Not Balanced
+   (()           -> Not Balanced
+   )(            -> Not Balanced
+   ```
 
-    Algorithm in words
-    ```
-    create an empty stack
-    for each character:
-        if it is ( { [        -> push it
-        if it is ) } ]        -> if the stack is empty, fail
-                                 pop; if the popped bracket does not
-                                 match the type, fail
-    at the end: balanced only if the stack is empty
-    ```
+   Algorithm in words
+   ```
+   create an empty stack
+   for each character:
+       if it is ( { [        -> push it
+       if it is ) } ]        -> if the stack is empty, fail
+                                pop; if the popped bracket does not
+                                match the type, fail
+   at the end: balanced only if the stack is empty
+   ```
 
-    Trace of `{[()]}`
-    ```
-    Char   Action                Stack
-     {     push                  [ { ]
-     [     push                  [ {, [ ]
-     (     push                  [ {, [, ( ]
-     )     pop '(' — match       [ {, [ ]
-     ]     pop '[' — match       [ { ]
-     }     pop '{' — match       [ ]
-    End    empty -> BALANCED
-    ```
+   Trace of `{[()]}`
+   ```
+   Char   Action                Stack
+    {     push                  [ { ]
+    [     push                  [ {, [ ]
+    (     push                  [ {, [, ( ]
+    )     pop '(' — match       [ {, [ ]
+    ]     pop '[' — match       [ { ]
+    }     pop '{' — match       [ ]
+   End    empty -> BALANCED
+   ```
 
-    Why a stack
-    - The most recently opened bracket must be the first one closed, which is precisely the LIFO property. No other structure expresses nesting so directly.
+   Why a stack
+   - The most recently opened bracket must be the first one closed, which is precisely the LIFO property. No other structure expresses nesting so directly.
 
-    The three failure cases
-    - Closing bracket with an `empty stack` — e.g. `)(`
-    - Popped bracket of the `wrong type` — e.g. `{]`
-    - Stack `not empty` at the end — e.g. `((`
+   The three failure cases
+   - Closing bracket with an `empty stack` — e.g. `)(`
+   - Popped bracket of the `wrong type` — e.g. `{]`
+   - Stack `not empty` at the end — e.g. `((`
 
-    Complexity: `Time O(n)`, `Space O(n)`.
+   Complexity: `Time O(n)`, `Space O(n)`.
 
 14. **Stack এর ক্ষেত্রে Data PUSH করার Procedure লিখুন।** *[NWPGCL Assistant Manager(ICT) 2020 compact it 1038 (ET: DPI)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
-    PUSH procedure — inserting data into a stack
-    ```
-    ALGORITHM PUSH(stack, top, MAX, item)
-    INPUT : the stack array, the current top index, the capacity MAX, and the item
-    OUTPUT: the item placed on top of the stack
+   PUSH procedure — inserting data into a stack
+   ```
+   ALGORITHM PUSH(stack, top, MAX, item)
+   INPUT : the stack array, the current top index, the capacity MAX, and the item
+   OUTPUT: the item placed on top of the stack
 
-    BEGIN
-        // Step 1: check for overflow
-        IF top = MAX − 1 THEN
-            PRINT "Stack Overflow — cannot insert"
-            RETURN
-        END IF
+   BEGIN
+       // Step 1: check for overflow
+       IF top = MAX − 1 THEN
+           PRINT "Stack Overflow — cannot insert"
+           RETURN
+       END IF
 
-        // Step 2: move the top pointer up
-        top = top + 1
+       // Step 2: move the top pointer up
+       top = top + 1
 
-        // Step 3: place the item at the new top
-        stack[top] = item
+       // Step 3: place the item at the new top
+       stack[top] = item
 
-        PRINT item, " pushed successfully"
-    END
-    ```
+       PRINT item, " pushed successfully"
+   END
+   ```
 
-    C implementation
-    ```c
-    #define MAX 100
-    int stack[MAX];
-    int top = -1;                       // -1 means the stack is empty
+   C implementation
+   ```c
+   #define MAX 100
+   int stack[MAX];
+   int top = -1;                       // -1 means the stack is empty
 
-    void push(int item) {
-        if (top == MAX - 1) {           // overflow check FIRST
-            printf("Stack Overflow\n");
-            return;
-        }
-        top = top + 1;
-        stack[top] = item;
-        printf("%d pushed\n", item);
-    }
-    ```
+   void push(int item) {
+       if (top == MAX - 1) {           // overflow check FIRST
+           printf("Stack Overflow\n");
+           return;
+       }
+       top = top + 1;
+       stack[top] = item;
+       printf("%d pushed\n", item);
+   }
+   ```
 
-    Linked-list version, which has no fixed capacity
-    ```c
-    struct Node { int data; struct Node *next; };
-    struct Node *top = NULL;
+   Linked-list version, which has no fixed capacity
+   ```c
+   struct Node { int data; struct Node *next; };
+   struct Node *top = NULL;
 
-    void push(int item) {
-        struct Node *newNode = malloc(sizeof(struct Node));
-        if (newNode == NULL) { printf("Heap Overflow\n"); return; }
-        newNode->data = item;
-        newNode->next = top;            // new node points to the old top
-        top = newNode;                  // new node becomes the top
-    }
-    ```
+   void push(int item) {
+       struct Node *newNode = malloc(sizeof(struct Node));
+       if (newNode == NULL) { printf("Heap Overflow\n"); return; }
+       newNode->data = item;
+       newNode->next = top;            // new node points to the old top
+       top = newNode;                  // new node becomes the top
+   }
+   ```
 
-    Worked example
-    ```
-    Initially: top = −1, stack empty
+   Worked example
+   ```
+   Initially: top = −1, stack empty
 
-    PUSH(10)  ->  top = 0,  stack[0] = 10   ->  [10]
-    PUSH(20)  ->  top = 1,  stack[1] = 20   ->  [10, 20]
-    PUSH(30)  ->  top = 2,  stack[2] = 30   ->  [10, 20, 30]
+   PUSH(10)  ->  top = 0,  stack[0] = 10   ->  [10]
+   PUSH(20)  ->  top = 1,  stack[1] = 20   ->  [10, 20]
+   PUSH(30)  ->  top = 2,  stack[2] = 30   ->  [10, 20, 30]
 
-          top ->  30
-                  20
-                  10
-    ```
+         top ->  30
+                 20
+                 10
+   ```
 
-    Points to note
-    - The `overflow check must come first`. Incrementing top before checking would write past the end of the array.
-    - `top` is initialised to −1 for a 0-based array, so the first push stores at index 0.
-    - Complexity: `O(1)` time and `O(1)` extra space.
-    - The counterpart operation is `POP`, which reads stack[top] and then decrements top, after checking for `Stack Underflow` when top = −1.
+   Points to note
+   - The `overflow check must come first`. Incrementing top before checking would write past the end of the array.
+   - `top` is initialised to −1 for a 0-based array, so the first push stores at index 0.
+   - Complexity: `O(1)` time and `O(1)` extra space.
+   - The counterpart operation is `POP`, which reads stack[top] and then decrements top, after checking for `Stack Underflow` when top = −1.
 
    PUSH অপারেশন
    ![A new element being placed on the top of a stack while the top pointer is incremented](images/stack-push.webp)
@@ -2786,87 +2786,87 @@ Answer: (Answered in English, as required for IT topics.)
 
 Answer:
 
-    Given
-    ```
-    ((A + B) * C − (D − E) ^ F)
-    ```
+   Given
+   ```
+   ((A + B) * C − (D − E) ^ F)
+   ```
 
-    Step 1 — establish the order of operations
-    - Precedence: `^` highest, then `* /`, then `+ −`. The brackets already group A+B and D−E.
-    ```
-    ((A + B) * C)  −  ((D − E) ^ F)
-    ```
-    - The operator applied `last` is the outer `−`, so it becomes the root of the expression tree.
+   Step 1 — establish the order of operations
+   - Precedence: `^` highest, then `* /`, then `+ −`. The brackets already group A+B and D−E.
+   ```
+   ((A + B) * C)  −  ((D − E) ^ F)
+   ```
+   - The operator applied `last` is the outer `−`, so it becomes the root of the expression tree.
 
-    Step 2 — the expression tree
-    ```
-                            −
-                        /       \
-                       *         ^
-                     /   \      /   \
-                    +     C    −      F
-                  /   \       /  \
-                 A     B     D    E
-    ```
+   Step 2 — the expression tree
+   ```
+                           −
+                       /       \
+                      *         ^
+                    /   \      /   \
+                   +     C    −      F
+                 /   \       /  \
+                A     B     D    E
+   ```
 
-    Step 3 — prefix notation (preorder: Root, Left, Right)
-    ```
-    −            root
-      *          left subtree root
-        +
-          A
-          B
-        C
-      ^          right subtree root
-        −
-          D
-          E
-        F
-    ```
-    ```
-    Prefix = − * + A B C ^ − D E F
-    ```
+   Step 3 — prefix notation (preorder: Root, Left, Right)
+   ```
+   −            root
+     *          left subtree root
+       +
+         A
+         B
+       C
+     ^          right subtree root
+       −
+         D
+         E
+       F
+   ```
+   ```
+   Prefix = − * + A B C ^ − D E F
+   ```
 
-    Step 4 — postfix notation (postorder: Left, Right, Root)
-    ```
-    A  B  +      -> (A+B)
-    C  *         -> (A+B)*C
-    D  E  −      -> (D−E)
-    F  ^         -> (D−E)^F
-    −            -> the whole expression
-    ```
-    ```
-    Postfix = A B + C * D E − F ^ −
-    ```
+   Step 4 — postfix notation (postorder: Left, Right, Root)
+   ```
+   A  B  +      -> (A+B)
+   C  *         -> (A+B)*C
+   D  E  −      -> (D−E)
+   F  ^         -> (D−E)^F
+   −            -> the whole expression
+   ```
+   ```
+   Postfix = A B + C * D E − F ^ −
+   ```
 
-    Answers
+   Answers
 
-    | Notation | Result |
-    |---|---|
-    | Infix | ((A + B) * C − (D − E) ^ F) |
-    | `Prefix` | `− * + A B C ^ − D E F` |
-    | `Postfix` | `A B + C * D E − F ^ −` |
+   | Notation | Result |
+   |---|---|
+   | Infix | ((A + B) * C − (D − E) ^ F) |
+   | `Prefix` | `− * + A B C ^ − D E F` |
+   | `Postfix` | `A B + C * D E − F ^ −` |
 
-    Verification with numbers — A=3, B=4, C=2, D=9, E=5, F=2
-    ```
-    Infix : ((3+4)*2) − ((9−5)^2) = 14 − 16 = −2
+   Verification with numbers — A=3, B=4, C=2, D=9, E=5, F=2
+   ```
+   Infix : ((3+4)*2) − ((9−5)^2) = 14 − 16 = −2
 
-    Postfix: 3 4 + 2 * 9 5 − 2 ^ −
-      3 4 +   -> 7
-      2 *     -> 14
-      9 5 −   -> 4
-      2 ^     -> 16
-      −       -> 14 − 16 = −2      ✓
+   Postfix: 3 4 + 2 * 9 5 − 2 ^ −
+     3 4 +   -> 7
+     2 *     -> 14
+     9 5 −   -> 4
+     2 ^     -> 16
+     −       -> 14 − 16 = −2      ✓
 
-    Prefix (scan right to left): − * + 3 4 2 ^ − 9 5 2
-      push 2, 5, 9 ; − -> 9−5 = 4
-      ^ -> 4^2 = 16
-      push 2, 4, 3 ; + -> 3+4 = 7
-      * -> 7*2 = 14
-      − -> 14−16 = −2              ✓
-    ```
+   Prefix (scan right to left): − * + 3 4 2 ^ − 9 5 2
+     push 2, 5, 9 ; − -> 9−5 = 4
+     ^ -> 4^2 = 16
+     push 2, 4, 3 ; + -> 3+4 = 7
+     * -> 7*2 = 14
+     − -> 14−16 = −2              ✓
+   ```
 
-    - Both machine notations match the infix value and need no brackets — why compilers convert to them.
+   - Both machine notations match the infix value and need no brackets — why compilers convert to them.
 
 ### Stack vs Queue / LIFO vs FIFO Comparison (5)
 
@@ -3012,81 +3012,81 @@ Answer:
 
 Answer: (Answered in English, as required for IT topics.)
 
-    Stack
-    - A linear data structure following `LIFO` — Last In, First Out. Insertion and deletion both take place at the same end, called the `top`.
-    - Operations: `push` (insert), `pop` (delete), `peek/top` (read the top), `isEmpty`, `isFull`. All are O(1).
-    - One pointer, `top`, is enough. Empty when top = −1; full when top = MAX − 1.
-    - Errors: Stack Overflow on pushing to a full stack; Stack Underflow on popping an empty one.
+   Stack
+   - A linear data structure following `LIFO` — Last In, First Out. Insertion and deletion both take place at the same end, called the `top`.
+   - Operations: `push` (insert), `pop` (delete), `peek/top` (read the top), `isEmpty`, `isFull`. All are O(1).
+   - One pointer, `top`, is enough. Empty when top = −1; full when top = MAX − 1.
+   - Errors: Stack Overflow on pushing to a full stack; Stack Underflow on popping an empty one.
 
-    Queue
-    - A linear data structure following `FIFO` — First In, First Out. Insertion happens at the `rear` and deletion at the `front`.
-    - Operations: `enqueue` (insert at rear), `dequeue` (delete from front), `front`, `isEmpty`, `isFull`. All O(1).
-    - Two pointers are needed, `front` and `rear`.
-    - Variants: circular queue (reuses freed space at the start of the array), priority queue (served by priority rather than arrival), and deque (insertion and deletion at both ends).
+   Queue
+   - A linear data structure following `FIFO` — First In, First Out. Insertion happens at the `rear` and deletion at the `front`.
+   - Operations: `enqueue` (insert at rear), `dequeue` (delete from front), `front`, `isEmpty`, `isFull`. All O(1).
+   - Two pointers are needed, `front` and `rear`.
+   - Variants: circular queue (reuses freed space at the start of the array), priority queue (served by priority rather than arrival), and deque (insertion and deletion at both ends).
 
-    Comparative discussion
+   Comparative discussion
 
-    | Point | Stack | Queue |
-    |---|---|---|
-    | Principle | LIFO | FIFO |
-    | Insertion | Top (push) | Rear (enqueue) |
-    | Deletion | Top (pop) | Front (dequeue) |
-    | Ends used | One | Two |
-    | Pointers | One (top) | Two (front, rear) |
-    | Output order | Reversed | Preserved |
-    | Types | One | Simple, circular, priority, deque |
-    | Recursion | Supports it directly | Does not |
-    | Errors | Overflow, Underflow | Queue Full, Queue Empty |
-    | Implementation | Array or linked list | Array (usually circular) or linked list |
-    | Applications | Expression evaluation, parentheses matching, undo/redo, backtracking, DFS, function calls | CPU and printer scheduling, BFS, buffering, message queues |
+   | Point | Stack | Queue |
+   |---|---|---|
+   | Principle | LIFO | FIFO |
+   | Insertion | Top (push) | Rear (enqueue) |
+   | Deletion | Top (pop) | Front (dequeue) |
+   | Ends used | One | Two |
+   | Pointers | One (top) | Two (front, rear) |
+   | Output order | Reversed | Preserved |
+   | Types | One | Simple, circular, priority, deque |
+   | Recursion | Supports it directly | Does not |
+   | Errors | Overflow, Underflow | Queue Full, Queue Empty |
+   | Implementation | Array or linked list | Array (usually circular) or linked list |
+   | Applications | Expression evaluation, parentheses matching, undo/redo, backtracking, DFS, function calls | CPU and printer scheduling, BFS, buffering, message queues |
 
-    ```
-    STACK                                QUEUE
+   ```
+   STACK                                QUEUE
 
-      push -> [ C ] -> pop               enqueue -> [ A | B | C ] -> dequeue
-              [ B ]                                 rear       front
-              [ A ]
-       one end for both                     one end each
-    ```
+     push -> [ C ] -> pop               enqueue -> [ A | B | C ] -> dequeue
+             [ B ]                                 rear       front
+             [ A ]
+      one end for both                     one end each
+   ```
 
-    - The essential difference: a stack `reverses` the order of the data passing through it, while a queue `preserves` it. That single property decides which one a problem needs — parentheses matching needs reversal, and printer scheduling needs preservation.
+   - The essential difference: a stack `reverses` the order of the data passing through it, while a queue `preserves` it. That single property decides which one a problem needs — parentheses matching needs reversal, and printer scheduling needs preservation.
 
 5. **Difference between LIFO and FIFO in data structure.** *[SPCB Sub-Assistant Programmer 2022 compact it 740 (ET: N/A)]*
 
 Answer:
 
-    LIFO — Last In, First Out
-    - The `most recently` inserted element is removed first. Implemented by the `stack`: push/pop at the same `top` end, one pointer. Analogy: a stack of plates.
+   LIFO — Last In, First Out
+   - The `most recently` inserted element is removed first. Implemented by the `stack`: push/pop at the same `top` end, one pointer. Analogy: a stack of plates.
 
-    FIFO — First In, First Out
-    - The `first` inserted element is removed first. Implemented by the `queue`: enqueue at `rear`, dequeue at `front`, two pointers. Analogy: a ticket counter line.
+   FIFO — First In, First Out
+   - The `first` inserted element is removed first. Implemented by the `queue`: enqueue at `rear`, dequeue at `front`, two pointers. Analogy: a ticket counter line.
 
-    Comparison
+   Comparison
 
-    | Point | LIFO (Stack) | FIFO (Queue) |
-    |---|---|---|
-    | Order of removal | Last inserted, first out | First inserted, first out |
-    | Data structure | Stack | Queue |
-    | Insertion end | Top | Rear |
-    | Deletion end | Top (same end) | Front (opposite end) |
-    | Pointers | 1 (top) | 2 (front, rear) |
-    | Output order | Reversed | Preserved |
-    | Fairness | Unfair — an early element may wait forever | Fair — every element is served in turn |
-    | Errors | Overflow, Underflow | Queue Full, Queue Empty |
-    | Applications | Function calls and recursion, expression evaluation, undo/redo, backtracking, DFS | CPU and disk scheduling, printer spooling, BFS, buffering, message queues |
+   | Point | LIFO (Stack) | FIFO (Queue) |
+   |---|---|---|
+   | Order of removal | Last inserted, first out | First inserted, first out |
+   | Data structure | Stack | Queue |
+   | Insertion end | Top | Rear |
+   | Deletion end | Top (same end) | Front (opposite end) |
+   | Pointers | 1 (top) | 2 (front, rear) |
+   | Output order | Reversed | Preserved |
+   | Fairness | Unfair — an early element may wait forever | Fair — every element is served in turn |
+   | Errors | Overflow, Underflow | Queue Full, Queue Empty |
+   | Applications | Function calls and recursion, expression evaluation, undo/redo, backtracking, DFS | CPU and disk scheduling, printer spooling, BFS, buffering, message queues |
 
-    ```
-    LIFO                                FIFO
+   ```
+   LIFO                                FIFO
 
-      in -> [ 3 ] -> out                in -> [ 1 | 2 | 3 ] -> out
-            [ 2 ]                             rear      front
-            [ 1 ]
-      3 arrives last, leaves first       1 arrives first, leaves first
-    ```
+     in -> [ 3 ] -> out                in -> [ 1 | 2 | 3 ] -> out
+           [ 2 ]                             rear      front
+           [ 1 ]
+     3 arrives last, leaves first       1 arrives first, leaves first
+   ```
 
-    Where each is the right choice
-    - Use `LIFO` when the most recent item must be handled first: undo, function returns, bracket matching.
-    - Use `FIFO` when fairness and order matter: serving customers, printing, packet transmission, level-by-level graph traversal.
+   Where each is the right choice
+   - Use `LIFO` when the most recent item must be handled first: undo, function returns, bracket matching.
+   - Use `FIFO` when fairness and order matter: serving customers, printing, packet transmission, level-by-level graph traversal.
 
    LIFO and FIFO
    ![A stack showing last-in-first-out behaviour, with both operations at the top](images/stack-push.webp)
@@ -3530,160 +3530,160 @@ Answer:
 
 Answer:
 
-    C program — recursive reverse printing
-    ```c
-    #include <stdio.h>
-    #include <stdlib.h>
+   C program — recursive reverse printing
+   ```c
+   #include <stdio.h>
+   #include <stdlib.h>
 
-    struct Node {
-        int data;
-        struct Node *next;
-    };
+   struct Node {
+       int data;
+       struct Node *next;
+   };
 
-    // Recursively prints the list in reverse order
-    void printReverse(struct Node *head) {
-        if (head == NULL)            // base case: end of the list
-            return;
+   // Recursively prints the list in reverse order
+   void printReverse(struct Node *head) {
+       if (head == NULL)            // base case: end of the list
+           return;
 
-        printReverse(head->next);    // 1. first go all the way to the end
-        printf("%d", head->data);    // 2. print on the way back
-        if (head->next != NULL) printf(" > ");   // separator, not after the last
-    }
+       printReverse(head->next);    // 1. first go all the way to the end
+       printf("%d", head->data);    // 2. print on the way back
+       if (head->next != NULL) printf(" > ");   // separator, not after the last
+   }
 
-    struct Node* newNode(int v) {
-        struct Node *n = malloc(sizeof(struct Node));
-        n->data = v;
-        n->next = NULL;
-        return n;
-    }
+   struct Node* newNode(int v) {
+       struct Node *n = malloc(sizeof(struct Node));
+       n->data = v;
+       n->next = NULL;
+       return n;
+   }
 
-    int main(void) {
-        struct Node *head = newNode(1);
-        head->next = newNode(2);
-        head->next->next = newNode(3);
-        head->next->next->next = newNode(4);
+   int main(void) {
+       struct Node *head = newNode(1);
+       head->next = newNode(2);
+       head->next->next = newNode(3);
+       head->next->next->next = newNode(4);
 
-        printReverse(head);          // 4 > 3 > 2 > 1
-        printf("\n");
-        return 0;
-    }
-    ```
+       printReverse(head);          // 4 > 3 > 2 > 1
+       printf("\n");
+       return 0;
+   }
+   ```
 
-    Output
-    ```
-    Input : 1 > 2 > 3 > 4
-    Output: 4 > 3 > 2 > 1
-    ```
+   Output
+   ```
+   Input : 1 > 2 > 3 > 4
+   Output: 4 > 3 > 2 > 1
+   ```
 
-    How the recursion works
-    - The key idea is that the `print statement comes after the recursive call`. The function dives all the way to the end of the list first, and only prints as the calls unwind — which produces reverse order.
-    ```
-    printReverse(1) -> calls printReverse(2)
-                         -> calls printReverse(3)
-                              -> calls printReverse(4)
-                                   -> calls printReverse(NULL) -> returns
-                                   prints 4
-                              prints 3
-                         prints 2
-                    prints 1
+   How the recursion works
+   - The key idea is that the `print statement comes after the recursive call`. The function dives all the way to the end of the list first, and only prints as the calls unwind — which produces reverse order.
+   ```
+   printReverse(1) -> calls printReverse(2)
+                        -> calls printReverse(3)
+                             -> calls printReverse(4)
+                                  -> calls printReverse(NULL) -> returns
+                                  prints 4
+                             prints 3
+                        prints 2
+                   prints 1
 
-    Output: 4 3 2 1
-    ```
-    - Placing `printf` `before` the recursive call would print 1 2 3 4 — the normal forward order. That single line's position is the whole trick. (The same logic ports directly to C++, Java or Python — only the syntax changes.)
+   Output: 4 3 2 1
+   ```
+   - Placing `printf` `before` the recursive call would print 1 2 3 4 — the normal forward order. That single line's position is the whole trick. (The same logic ports directly to C++, Java or Python — only the syntax changes.)
 
-    Complexity
-    - `Time O(n)` — every node is visited once.
-    - `Space O(n)` for the recursion stack. For a very long list this risks stack overflow, so an iterative alternative would push the values onto an explicit stack and then pop them.
-    - Note the difference between `printing` in reverse, which does not change the list, and actually `reversing` the list, which requires relinking every pointer and can be done iteratively in O(1) extra space.
+   Complexity
+   - `Time O(n)` — every node is visited once.
+   - `Space O(n)` for the recursion stack. For a very long list this risks stack overflow, so an iterative alternative would push the values onto an explicit stack and then pop them.
+   - Note the difference between `printing` in reverse, which does not change the list, and actually `reversing` the list, which requires relinking every pointer and can be done iteratively in O(1) extra space.
 
 7. **Linked list, doubly linked list and circular linked list explains with diagram.** *[Combined 4 Banks Assistant Programmer 2020 compact it 1004-1005 (ET: DU)]*
 
 Answer:
 
-    1. Singly linked list
-    - Each node has one pointer, `next`, holding the address of the following node. The last node's `next` is `NULL`.
-    - Traversal is `forward only`, starting from the head.
-    ```
-    head
-     |
-     v
-    +------+----+     +------+----+     +------+------+
-    |  10  | *--|---->|  20  | *--|---->|  30  | NULL |
-    +------+----+     +------+----+     +------+------+
-     data  next
-    ```
-    ```c
-    struct Node {
-        int data;
-        struct Node *next;
-    };
-    ```
-    - Advantages: least memory per node, simplest to implement.
-    - Disadvantages: no backward traversal; deleting a node requires finding its predecessor, which is O(n).
-    - Uses: stacks, queues, chaining in hash tables, adjacency lists.
+   1. Singly linked list
+   - Each node has one pointer, `next`, holding the address of the following node. The last node's `next` is `NULL`.
+   - Traversal is `forward only`, starting from the head.
+   ```
+   head
+    |
+    v
+   +------+----+     +------+----+     +------+------+
+   |  10  | *--|---->|  20  | *--|---->|  30  | NULL |
+   +------+----+     +------+----+     +------+------+
+    data  next
+   ```
+   ```c
+   struct Node {
+       int data;
+       struct Node *next;
+   };
+   ```
+   - Advantages: least memory per node, simplest to implement.
+   - Disadvantages: no backward traversal; deleting a node requires finding its predecessor, which is O(n).
+   - Uses: stacks, queues, chaining in hash tables, adjacency lists.
 
-    2. Doubly linked list
-    - Each node has two pointers, `prev` and `next`, so traversal is possible in `both directions`. The head's `prev` and the tail's `next` are NULL.
-    ```
-            head                                          tail
-             |                                             |
-             v                                             v
-    +------+------+----+   +----+------+----+   +----+------+------+
-    | NULL |  10  | *--|<->| *  |  20  | *--|<->| *  |  30  | NULL |
-    +------+------+----+   +----+------+----+   +----+------+------+
-      prev  data  next
-    ```
-    ```c
-    struct DNode {
-        int data;
-        struct DNode *prev;
-        struct DNode *next;
-    };
-    ```
-    - Advantages: traversal in either direction; deleting a node whose address is known is `O(1)`; insertion before a node is easy.
-    - Disadvantages: one extra pointer per node; two pointers to maintain on every operation, so more chance of error.
-    - Uses: browser history (back and forward), undo/redo, LRU cache, text editors, music playlists.
+   2. Doubly linked list
+   - Each node has two pointers, `prev` and `next`, so traversal is possible in `both directions`. The head's `prev` and the tail's `next` are NULL.
+   ```
+           head                                          tail
+            |                                             |
+            v                                             v
+   +------+------+----+   +----+------+----+   +----+------+------+
+   | NULL |  10  | *--|<->| *  |  20  | *--|<->| *  |  30  | NULL |
+   +------+------+----+   +----+------+----+   +----+------+------+
+     prev  data  next
+   ```
+   ```c
+   struct DNode {
+       int data;
+       struct DNode *prev;
+       struct DNode *next;
+   };
+   ```
+   - Advantages: traversal in either direction; deleting a node whose address is known is `O(1)`; insertion before a node is easy.
+   - Disadvantages: one extra pointer per node; two pointers to maintain on every operation, so more chance of error.
+   - Uses: browser history (back and forward), undo/redo, LRU cache, text editors, music playlists.
 
-    3. Circular linked list
-    - The last node points back to the `first` node instead of NULL, so the list has no end. It exists in singly and doubly forms.
+   3. Circular linked list
+   - The last node points back to the `first` node instead of NULL, so the list has no end. It exists in singly and doubly forms.
 
-    Circular singly linked list
-    ```
-    head
-     |
-     v
-    +------+----+     +------+----+     +------+----+
-    |  10  | *--|---->|  20  | *--|---->|  30  | *--|--+
-    +------+----+     +------+----+     +------+----+  |
-       ^                                                |
-       +------------------------------------------------+
-    ```
+   Circular singly linked list
+   ```
+   head
+    |
+    v
+   +------+----+     +------+----+     +------+----+
+   |  10  | *--|---->|  20  | *--|---->|  30  | *--|--+
+   +------+----+     +------+----+     +------+----+  |
+      ^                                                |
+      +------------------------------------------------+
+   ```
 
-    Circular doubly linked list
-    ```
-       +--------------------------------------------------+
-       |                                                  |
-       v                                                  |
-    +----+------+----+   +----+------+----+   +----+------+----+
-    | *  |  10  | *--|<->| *  |  20  | *--|<->| *  |  30  | *--|--+
-    +----+------+----+   +----+------+----+   +----+------+----+  |
-       ^                                                          |
-       +----------------------------------------------------------+
-    ```
-    - Advantages: traversal can begin at any node and continue indefinitely; ideal for anything cyclic. Disadvantages: must stop deliberately by comparing against the start node, or it loops forever.
-    - Uses: round-robin CPU scheduling, playlists on repeat, buffering.
+   Circular doubly linked list
+   ```
+      +--------------------------------------------------+
+      |                                                  |
+      v                                                  |
+   +----+------+----+   +----+------+----+   +----+------+----+
+   | *  |  10  | *--|<->| *  |  20  | *--|<->| *  |  30  | *--|--+
+   +----+------+----+   +----+------+----+   +----+------+----+  |
+      ^                                                          |
+      +----------------------------------------------------------+
+   ```
+   - Advantages: traversal can begin at any node and continue indefinitely; ideal for anything cyclic. Disadvantages: must stop deliberately by comparing against the start node, or it loops forever.
+   - Uses: round-robin CPU scheduling, playlists on repeat, buffering.
 
-    Comparison
+   Comparison
 
-    | Point | Singly | Doubly | Circular |
-    |---|---|---|---|
-    | Pointers per node | 1 | 2 | 1 or 2 |
-    | Traversal | Forward only | Both directions | Endless, in one or both directions |
-    | Last node points to | NULL | NULL | The head |
-    | Memory per node | Least | Most | Same as its base type |
-    | Delete a known node | O(n) | O(1) | Depends on the base type |
-    | Reaching the tail from the head | O(n) | O(n), or O(1) with a tail pointer | O(n) |
-    | Typical use | Stacks, queues | Undo/redo, LRU | Round-robin scheduling, playlists |
+   | Point | Singly | Doubly | Circular |
+   |---|---|---|---|
+   | Pointers per node | 1 | 2 | 1 or 2 |
+   | Traversal | Forward only | Both directions | Endless, in one or both directions |
+   | Last node points to | NULL | NULL | The head |
+   | Memory per node | Least | Most | Same as its base type |
+   | Delete a known node | O(n) | O(1) | Depends on the base type |
+   | Reaching the tail from the head | O(n) | O(n), or O(1) with a tail pointer | O(n) |
+   | Typical use | Stacks, queues | Undo/redo, LRU | Round-robin scheduling, playlists |
 
    The three kinds
    ![A singly linked list, a chain of nodes each pointing to the next with NULL at the end](images/linked-list-singly.webp)
@@ -3702,146 +3702,146 @@ Answer:
 
 Answer: Traversing a doubly linked list from the tail is possible because every node stores a `prev` pointer holding the address of its predecessor. This is the operation a singly linked list cannot perform at all.
 
-    Node structure
-    ```c
-    struct Node {
-        int data;
-        struct Node *prev;
-        struct Node *next;
-    };
-    ```
+   Node structure
+   ```c
+   struct Node {
+       int data;
+       struct Node *prev;
+       struct Node *next;
+   };
+   ```
 
-    Function — traversing backward from the tail
-    ```c
-    void traverseFromTail(struct Node *tail) {
-        struct Node *current = tail;
+   Function — traversing backward from the tail
+   ```c
+   void traverseFromTail(struct Node *tail) {
+       struct Node *current = tail;
 
-        if (current == NULL) {
-            printf("List is empty\n");
-            return;
-        }
+       if (current == NULL) {
+           printf("List is empty\n");
+           return;
+       }
 
-        printf("Backward traversal: ");
-        while (current != NULL) {
-            printf("%d ", current->data);
-            current = current->prev;      // move towards the head
-        }
-        printf("\n");
-    }
-    ```
+       printf("Backward traversal: ");
+       while (current != NULL) {
+           printf("%d ", current->data);
+           current = current->prev;      // move towards the head
+       }
+       printf("\n");
+   }
+   ```
 
-    If only the head pointer is available
-    ```c
-    void traverseFromTail(struct Node *head) {
-        if (head == NULL) { printf("List is empty\n"); return; }
+   If only the head pointer is available
+   ```c
+   void traverseFromTail(struct Node *head) {
+       if (head == NULL) { printf("List is empty\n"); return; }
 
-        struct Node *current = head;
+       struct Node *current = head;
 
-        // Step 1: walk to the last node
-        while (current->next != NULL)
-            current = current->next;
+       // Step 1: walk to the last node
+       while (current->next != NULL)
+           current = current->next;
 
-        // Step 2: now walk back using prev
-        printf("Backward traversal: ");
-        while (current != NULL) {
-            printf("%d ", current->data);
-            current = current->prev;
-        }
-        printf("\n");
-    }
-    ```
+       // Step 2: now walk back using prev
+       printf("Backward traversal: ");
+       while (current != NULL) {
+           printf("%d ", current->data);
+           current = current->prev;
+       }
+       printf("\n");
+   }
+   ```
 
-    Illustration
-    ```
-            head                                          tail
-             |                                             |
-             v                                             v
-    +------+----+----+   +----+----+----+   +----+----+------+
-    | NULL | 10 | *--|<->| *  | 20 | *--|<->| *  | 30 | NULL |
-    +------+----+----+   +----+----+----+   +----+----+------+
+   Illustration
+   ```
+           head                                          tail
+            |                                             |
+            v                                             v
+   +------+----+----+   +----+----+----+   +----+----+------+
+   | NULL | 10 | *--|<->| *  | 20 | *--|<->| *  | 30 | NULL |
+   +------+----+----+   +----+----+----+   +----+----+------+
 
-    Start at tail (30), print 30, follow prev
-       -> 20, print 20, follow prev
-       -> 10, print 10, follow prev
-       -> NULL, stop
+   Start at tail (30), print 30, follow prev
+      -> 20, print 20, follow prev
+      -> 10, print 10, follow prev
+      -> NULL, stop
 
-    Output: 30 20 10
-    ```
+   Output: 30 20 10
+   ```
 
-    Pseudocode
-    ```
-    ALGORITHM traverseFromTail(tail)
-    BEGIN
-        current = tail
-        IF current = NULL THEN
-            PRINT "List is empty"
-            RETURN
-        END IF
+   Pseudocode
+   ```
+   ALGORITHM traverseFromTail(tail)
+   BEGIN
+       current = tail
+       IF current = NULL THEN
+           PRINT "List is empty"
+           RETURN
+       END IF
 
-        WHILE current ≠ NULL DO
-            PRINT current.data
-            current = current.prev
-        END WHILE
-    END
-    ```
+       WHILE current ≠ NULL DO
+           PRINT current.data
+           current = current.prev
+       END WHILE
+   END
+   ```
 
-    Complexity
-    - `O(n)` time if the tail pointer is already stored, `O(n)` for the walk plus `O(n)` to find the tail if it is not — still O(n) overall.
-    - `O(1)` extra space, since only one pointer variable is used.
+   Complexity
+   - `O(n)` time if the tail pointer is already stored, `O(n)` for the walk plus `O(n)` to find the tail if it is not — still O(n) overall.
+   - `O(1)` extra space, since only one pointer variable is used.
 
-    Why this matters
-    - Keeping an explicit `tail` pointer makes backward traversal, and insertion at the end, immediate. Without it the list must be walked from the head first.
-    - In a `circular doubly` linked list the loop condition changes: traversal continues `until the starting node is reached again`, rather than until NULL.
+   Why this matters
+   - Keeping an explicit `tail` pointer makes backward traversal, and insertion at the end, immediate. Without it the list must be walked from the head first.
+   - In a `circular doubly` linked list the loop condition changes: traversal continues `until the starting node is reached again`, rather than until NULL.
 
 9. **(খ) Linked list কী?** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1076 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
-    A linked list is a `linear data structure` in which the elements, called `nodes`, are stored at scattered memory locations and joined together by `pointers`. Each node contains two parts: the data, and the address of the next node.
+   A linked list is a `linear data structure` in which the elements, called `nodes`, are stored at scattered memory locations and joined together by `pointers`. Each node contains two parts: the data, and the address of the next node.
 
-    Structure
-    ```c
-    struct Node {
-        int data;             // the value stored
-        struct Node *next;    // address of the next node
-    };
-    ```
+   Structure
+   ```c
+   struct Node {
+       int data;             // the value stored
+       struct Node *next;    // address of the next node
+   };
+   ```
 
-    Diagram
-    ```
-    head
-     |
-     v
-    +------+----+     +------+----+     +------+------+
-    |  10  | *--|---->|  20  | *--|---->|  30  | NULL |
-    +------+----+     +------+----+     +------+------+
-     data  next
-    ```
-    - The `head` pointer holds the address of the first node.
-    - The last node's pointer is `NULL`, marking the end of the list.
+   Diagram
+   ```
+   head
+    |
+    v
+   +------+----+     +------+----+     +------+------+
+   |  10  | *--|---->|  20  | *--|---->|  30  | NULL |
+   +------+----+     +------+----+     +------+------+
+    data  next
+   ```
+   - The `head` pointer holds the address of the first node.
+   - The last node's pointer is `NULL`, marking the end of the list.
 
-    Key characteristics
-    - The memory is `not contiguous` — nodes may be anywhere in the heap.
-    - The size is `dynamic`: nodes are allocated and freed at run time, so no maximum has to be fixed in advance.
-    - Elements are reached only by following the chain from the head, so there is no random access.
+   Key characteristics
+   - The memory is `not contiguous` — nodes may be anywhere in the heap.
+   - The size is `dynamic`: nodes are allocated and freed at run time, so no maximum has to be fixed in advance.
+   - Elements are reached only by following the chain from the head, so there is no random access.
 
-    Types
-    - `Singly linked list` — one pointer per node, forward traversal only.
-    - `Doubly linked list` — `prev` and `next` pointers, traversal in both directions.
-    - `Circular linked list` — the last node points back to the first, so there is no end.
+   Types
+   - `Singly linked list` — one pointer per node, forward traversal only.
+   - `Doubly linked list` — `prev` and `next` pointers, traversal in both directions.
+   - `Circular linked list` — the last node points back to the first, so there is no end.
 
-    Advantages
-    - Dynamic size with no wasted memory.
-    - Insertion and deletion at the beginning are `O(1)`, with no shifting of elements.
-    - Works even when memory is fragmented, since no contiguous block is needed.
+   Advantages
+   - Dynamic size with no wasted memory.
+   - Insertion and deletion at the beginning are `O(1)`, with no shifting of elements.
+   - Works even when memory is fragmented, since no contiguous block is needed.
 
-    Disadvantages
-    - No random access: reaching the nth element takes `O(n)`, and binary search is impossible.
-    - Extra memory for a pointer in every node.
-    - Poor cache performance, because the nodes are scattered.
+   Disadvantages
+   - No random access: reaching the nth element takes `O(n)`, and binary search is impossible.
+   - Extra memory for a pointer in every node.
+   - Poor cache performance, because the nodes are scattered.
 
-    Applications
-    - Implementing stacks and queues, chaining in hash tables, adjacency lists for graphs, undo/redo, browser history, music playlists, and the free-list used by dynamic memory allocators.
+   Applications
+   - Implementing stacks and queues, chaining in hash tables, adjacency lists for graphs, undo/redo, browser history, music playlists, and the free-list used by dynamic memory allocators.
 
 ### Array vs Linked List Comparison (6)
 
@@ -4031,41 +4031,41 @@ Answer:
 
 Answer:
 
-    | Point | Array | Linked list |
-    |---|---|---|
-    | Memory allocation | `Contiguous` — one continuous block | `Non-contiguous` — scattered nodes joined by pointers |
-    | Size | Static; fixed when declared | Dynamic; grows and shrinks at run time |
-    | Allocation time | Compile time (static arrays) | Run time, using malloc or new |
-    | Access to element i | `O(1)` — base address + i × size | `O(n)` — walk from the head |
-    | Insert or delete at the front | O(n) — every element shifts | `O(1)` |
-    | Insert or delete in the middle | O(n) — shifting | O(1) once the position is known |
-    | Insert or delete at the end | O(1) if space remains | O(1) with a tail pointer, else O(n) |
-    | Search, unsorted | O(n) | O(n) |
-    | Search, sorted | `O(log n)` binary search | O(n); binary search impossible |
-    | Extra memory per element | None | 1 pointer (singly), 2 (doubly) |
-    | Memory wastage | Unused declared slots are wasted | None — exactly what is used |
-    | Cache performance | `Excellent`; neighbours share cache lines | Poor; every hop may be a cache miss |
-    | Resizing | Reallocate and copy the whole array | Not needed |
-    | Merging two structures | O(n), copying | O(1), relinking one pointer |
-    | Implementation | Simple | More complex; leaks and dangling pointers possible |
-    | Best suited to | Fixed size, frequent random access, matrices, lookup tables | Unknown size, frequent insertion and deletion, stacks, queues, hash chaining |
+   | Point | Array | Linked list |
+   |---|---|---|
+   | Memory allocation | `Contiguous` — one continuous block | `Non-contiguous` — scattered nodes joined by pointers |
+   | Size | Static; fixed when declared | Dynamic; grows and shrinks at run time |
+   | Allocation time | Compile time (static arrays) | Run time, using malloc or new |
+   | Access to element i | `O(1)` — base address + i × size | `O(n)` — walk from the head |
+   | Insert or delete at the front | O(n) — every element shifts | `O(1)` |
+   | Insert or delete in the middle | O(n) — shifting | O(1) once the position is known |
+   | Insert or delete at the end | O(1) if space remains | O(1) with a tail pointer, else O(n) |
+   | Search, unsorted | O(n) | O(n) |
+   | Search, sorted | `O(log n)` binary search | O(n); binary search impossible |
+   | Extra memory per element | None | 1 pointer (singly), 2 (doubly) |
+   | Memory wastage | Unused declared slots are wasted | None — exactly what is used |
+   | Cache performance | `Excellent`; neighbours share cache lines | Poor; every hop may be a cache miss |
+   | Resizing | Reallocate and copy the whole array | Not needed |
+   | Merging two structures | O(n), copying | O(1), relinking one pointer |
+   | Implementation | Simple | More complex; leaks and dangling pointers possible |
+   | Best suited to | Fixed size, frequent random access, matrices, lookup tables | Unknown size, frequent insertion and deletion, stacks, queues, hash chaining |
 
-    Illustration
-    ```
-    ARRAY                            LINKED LIST
+   Illustration
+   ```
+   ARRAY                            LINKED LIST
 
-      0    1    2    3               head
-    +----+----+----+----+             |
-    | 10 | 20 | 30 | 40 |             v
-    +----+----+----+----+     +----+---+  +----+---+  +----+------+
-     1000 1004 1008 1012      | 10 | *-|->| 20 | *-|->| 30 | NULL |
-                              +----+---+  +----+---+  +----+------+
-    index arithmetic gives      must follow the chain from the head
-    instant access
-    ```
+     0    1    2    3               head
+   +----+----+----+----+             |
+   | 10 | 20 | 30 | 40 |             v
+   +----+----+----+----+     +----+---+  +----+---+  +----+------+
+    1000 1004 1008 1012      | 10 | *-|->| 20 | *-|->| 30 | NULL |
+                             +----+---+  +----+---+  +----+------+
+   index arithmetic gives      must follow the chain from the head
+   instant access
+   ```
 
-    The trade-off in one sentence
-    - An array buys `fast access` at the cost of `expensive insertion`; a linked list buys `fast insertion` at the cost of `slow access`. Which is better depends entirely on which operation the program performs more often.
+   The trade-off in one sentence
+   - An array buys `fast access` at the cost of `expensive insertion`; a linked list buys `fast insertion` at the cost of `slow access`. Which is better depends entirely on which operation the program performs more often.
 
    Memory layout is the whole difference
    ![Contiguous array cells addressed by index](images/c-array-access-gfg.webp)
@@ -4134,32 +4134,32 @@ Answer:
 
 Answer: A linked list is better than an array for `Insert` and `Delete`, but `not` for `Search`.
 
-    Insert / Delete — `linked list is better`
-    - Inserting or deleting at the front is `O(1)` in a linked list (just re-point `head`) vs `O(n)` in an array (every element shifts). Inserting in the middle is O(1) once the position is known, vs O(n) for an array. A linked list also never needs `resizing`; a full array must reallocate and copy everything.
-    ```
-    Insert 5 at the front of [10, 20, 30, 40]
+   Insert / Delete — `linked list is better`
+   - Inserting or deleting at the front is `O(1)` in a linked list (just re-point `head`) vs `O(n)` in an array (every element shifts). Inserting in the middle is O(1) once the position is known, vs O(n) for an array. A linked list also never needs `resizing`; a full array must reallocate and copy everything.
+   ```
+   Insert 5 at the front of [10, 20, 30, 40]
 
-    ARRAY:       shift 40, 30, 20, 10 right, then write 5   -> 4 moves,  O(n)
-    LINKED LIST: new->next = head ; head = new              -> 2 steps,  O(1)
-    ```
-    - In a `doubly` linked list, deleting any node whose address is already known is also O(1).
+   ARRAY:       shift 40, 30, 20, 10 right, then write 5   -> 4 moves,  O(n)
+   LINKED LIST: new->next = head ; head = new              -> 2 steps,  O(1)
+   ```
+   - In a `doubly` linked list, deleting any node whose address is already known is also O(1).
 
-    Search — `array is better`
-    - An array's `O(1)` random access lets a `sorted` array use binary search, `O(log n)`. A linked list has no random access, so search stays `O(n)` even when sorted, and an array's better `cache locality` makes even a linear scan faster in practice.
+   Search — `array is better`
+   - An array's `O(1)` random access lets a `sorted` array use binary search, `O(log n)`. A linked list has no random access, so search stays `O(n)` even when sorted, and an array's better `cache locality` makes even a linear scan faster in practice.
 
-    Summary
+   Summary
 
-    | Operation | Array | Linked list | Better |
-    |---|---|---|---|
-    | Insert at beginning | O(n) | O(1) | `Linked list` |
-    | Insert in middle (position known) | O(n) | O(1) | `Linked list` |
-    | Delete from beginning | O(n) | O(1) | `Linked list` |
-    | Delete a known node | O(n) | O(1) (doubly) | `Linked list` |
-    | Access element i | O(1) | O(n) | `Array` |
-    | Search, unsorted | O(n) | O(n) | Array (cache) |
-    | Search, sorted | O(log n) | O(n) | `Array` |
+   | Operation | Array | Linked list | Better |
+   |---|---|---|---|
+   | Insert at beginning | O(n) | O(1) | `Linked list` |
+   | Insert in middle (position known) | O(n) | O(1) | `Linked list` |
+   | Delete from beginning | O(n) | O(1) | `Linked list` |
+   | Delete a known node | O(n) | O(1) (doubly) | `Linked list` |
+   | Access element i | O(1) | O(n) | `Array` |
+   | Search, unsorted | O(n) | O(n) | Array (cache) |
+   | Search, sorted | O(log n) | O(n) | `Array` |
 
-    - Answer in one line: `Insert` and `Delete` favour the linked list; `Search` favours the array.
+   - Answer in one line: `Insert` and `Delete` favour the linked list; `Search` favours the array.
 
 ## Binary Search Tree (BST) (10)
 
@@ -5516,18 +5516,18 @@ Answer: A heap with 11 nodes has 4 levels: levels 0, 1 and 2 are full (1 + 2 + 4
 
 Answer:
 
-    What a hash table is
-    - A **hash table** (hash map) is a data structure that stores **key–value pairs** and finds any of them in **constant time on average**.
-    - It works by running the key through a **hash function**, which turns it into an **array index**: `index = h(key) % table_size`. The value is stored in the array slot (the **bucket**) at that index.
-    - Because the index is **computed** rather than searched for, lookup does not depend on how many items are stored. That is the whole idea.
-    ```
-    key "Rahim"  --[ hash function ]-->  7429  --[ % 10 ]-->  index 9
+   What a hash table is
+   - A **hash table** (hash map) is a data structure that stores **key–value pairs** and finds any of them in **constant time on average**.
+   - It works by running the key through a **hash function**, which turns it into an **array index**: `index = h(key) % table_size`. The value is stored in the array slot (the **bucket**) at that index.
+   - Because the index is **computed** rather than searched for, lookup does not depend on how many items are stored. That is the whole idea.
+   ```
+   key "Rahim"  --[ hash function ]-->  7429  --[ % 10 ]-->  index 9
 
-      0    1    2    3    4    5    6    7    8      9
-    [    ][    ][    ][    ][    ][    ][    ][    ][    ][ Rahim: 85 ]
-    ```
+     0    1    2    3    4    5    6    7    8      9
+   [    ][    ][    ][    ][    ][    ][    ][    ][    ][ Rahim: 85 ]
+   ```
 
-    Advantages of using a hash table
+   Advantages of using a hash table
 
 | # | Advantage | Detail |
 |---|---|---|
@@ -5538,29 +5538,29 @@ Answer:
 | 5 | **Flexible capacity** | the table **resizes and rehashes** when the load factor gets too high |
 | 6 | **Well-understood collision handling** | chaining or open addressing keeps performance predictable |
 
-    The load factor — why `O(1)` holds
-    $$\alpha = \frac{\text{number of stored items}}{\text{number of buckets}}$$
-    - Performance stays `O(1)` only while `α` is small. Most implementations **resize and rehash** once `α` passes about **0.75**, doubling the table. Without that, every bucket fills with a long chain and lookup degrades toward `O(n)`.
+   The load factor — why `O(1)` holds
+   $$\alpha = \frac{\text{number of stored items}}{\text{number of buckets}}$$
+   - Performance stays `O(1)` only while `α` is small. Most implementations **resize and rehash** once `α` passes about **0.75**, doubling the table. Without that, every bucket fills with a long chain and lookup degrades toward `O(n)`.
 
-    Collision resolution — two families
-    - A **collision** is two different keys hashing to the same index. It is unavoidable, because there are far more possible keys than buckets.
+   Collision resolution — two families
+   - A **collision** is two different keys hashing to the same index. It is unavoidable, because there are far more possible keys than buckets.
 
 | Method | How it works |
 |---|---|
 | **Chaining** | each bucket holds a **linked list** (or a balanced tree, as Java does past 8 entries) of all the keys that landed there |
 | **Open addressing** | the item is placed in **another slot** in the same array: **linear probing** (try `i+1, i+2, …`), **quadratic probing** (`i+1², i+2², …`), or **double hashing** (step size from a second hash function) |
 
-    Disadvantages, worth one line each
-    - **No order** — a hash table cannot answer "give me the keys in sorted order" or "all values between 10 and 20". A balanced BST can.
-    - **Worst case `O(n)`** if every key collides, which is also the basis of a hash-flooding denial-of-service attack.
-    - **Extra memory** — buckets must be kept partly empty for `O(1)` to hold.
+   Disadvantages, worth one line each
+   - **No order** — a hash table cannot answer "give me the keys in sorted order" or "all values between 10 and 20". A balanced BST can.
+   - **Worst case `O(n)`** if every key collides, which is also the basis of a hash-flooding denial-of-service attack.
+   - **Extra memory** — buckets must be kept partly empty for `O(1)` to hold.
 
-    Applications
-    - **Database indexing**, **compiler symbol tables**, **browser and DNS caches**, **password storage**, de-duplication, and the `dict` / `HashMap` / `unordered_map` types in Python, Java and C++.
+   Applications
+   - **Database indexing**, **compiler symbol tables**, **browser and DNS caches**, **password storage**, de-duplication, and the `dict` / `HashMap` / `unordered_map` types in Python, Java and C++.
 
-    Points to note
-    - The honest statement is **`O(1)` *average*, `O(n)` worst case.** Writing just `O(1)` loses the mark.
-    - A **good** hash function spreads keys **uniformly** over the buckets and is **cheap** to compute. A poor one makes everything collide and the table becomes a linked list.
+   Points to note
+   - The honest statement is **`O(1)` *average*, `O(n)` worst case.** Writing just `O(1)` loses the mark.
+   - A **good** hash function spreads keys **uniformly** over the buckets and is **cheap** to compute. A poor one makes everything collide and the table becomes a linked list.
 
    The idea in one picture
    ![Keys being converted by a hash function into table indexes where their values are stored](images/hash-function-gfg.webp)
@@ -6523,115 +6523,115 @@ Answer: (This is an object-oriented programming question that appears inside the
 | **Performance** | marginally faster | marginally slower (extra indirection) — rarely significant |
 | **When to use** | related classes that **share code** as well as a contract | unrelated classes that share only a **behaviour**; loose coupling; multiple inheritance of type |
 
-    The decisive difference, in one line
-    - **An abstract class says what a thing *is*; an interface says what a thing *can do*.** A `Dog` **is an** `Animal` (abstract class) and **can be** `Serializable` and `Comparable` (interfaces).
+   The decisive difference, in one line
+   - **An abstract class says what a thing *is*; an interface says what a thing *can do*.** A `Dog` **is an** `Animal` (abstract class) and **can be** `Serializable` and `Comparable` (interfaces).
 
-    Example
-    ```java
-    abstract class Animal {                  // IS-A : shared identity and code
-        String name;
-        Animal(String name) { this.name = name; }     // constructor - holds state
-        abstract void makeSound();                    // each animal differs
-        void sleep() { System.out.println(name + " is sleeping."); }  // shared code
-    }
+   Example
+   ```java
+   abstract class Animal {                  // IS-A : shared identity and code
+       String name;
+       Animal(String name) { this.name = name; }     // constructor - holds state
+       abstract void makeSound();                    // each animal differs
+       void sleep() { System.out.println(name + " is sleeping."); }  // shared code
+   }
 
-    interface Swimmable { void swim(); }     // CAN-DO : a capability
-    interface Trainable { void train(); }    // another capability
+   interface Swimmable { void swim(); }     // CAN-DO : a capability
+   interface Trainable { void train(); }    // another capability
 
-    class Dog extends Animal implements Swimmable, Trainable {
-        Dog(String name) { super(name); }
-        void makeSound() { System.out.println(name + " says: Woof"); }
-        public void swim()  { System.out.println(name + " is swimming."); }
-        public void train() { System.out.println(name + " is being trained."); }
-    }
-    ```
-    - `Dog` extends **one** abstract class but implements **two** interfaces. That is the multiple-inheritance point made concrete.
+   class Dog extends Animal implements Swimmable, Trainable {
+       Dog(String name) { super(name); }
+       void makeSound() { System.out.println(name + " says: Woof"); }
+       public void swim()  { System.out.println(name + " is swimming."); }
+       public void train() { System.out.println(name + " is being trained."); }
+   }
+   ```
+   - `Dog` extends **one** abstract class but implements **two** interfaces. That is the multiple-inheritance point made concrete.
 
-    Points to note
-    - Java forbids multiple **class** inheritance to avoid the **diamond problem**, but allows multiple **interface** inheritance, because an interface traditionally carried no state and no implementation.
-    - Since **Java 8**, `default` methods let interfaces carry implementation, which narrows the gap — but the two hard differences remain: **an interface still has no constructor and no instance state.**
-    - A practical rule: **start with an interface.** Move to an abstract class only when you find real code the implementations genuinely share.
+   Points to note
+   - Java forbids multiple **class** inheritance to avoid the **diamond problem**, but allows multiple **interface** inheritance, because an interface traditionally carried no state and no implementation.
+   - Since **Java 8**, `default` methods let interfaces carry implementation, which narrows the gap — but the two hard differences remain: **an interface still has no constructor and no instance state.**
+   - A practical rule: **start with an interface.** Move to an abstract class only when you find real code the implementations genuinely share.
 
 2. **Explain Abstraction with a simple code example.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 228-229]]*
 
 Answer: (This is an object-oriented programming question that appears inside the data-structures file.)
 
-    What abstraction is
-    - **Abstraction** is the OOP principle of **showing only what the user needs and hiding how it is done**. The user is given a clean interface — *what* an object can do — and the complicated internal logic stays out of sight.
-    - The everyday example: you drive a car with a **steering wheel, accelerator and brake**. You never touch the fuel injection or the gearbox internals. The controls are the **abstraction**; the engine is the **implementation**.
+   What abstraction is
+   - **Abstraction** is the OOP principle of **showing only what the user needs and hiding how it is done**. The user is given a clean interface — *what* an object can do — and the complicated internal logic stays out of sight.
+   - The everyday example: you drive a car with a **steering wheel, accelerator and brake**. You never touch the fuel injection or the gearbox internals. The controls are the **abstraction**; the engine is the **implementation**.
 
-    Abstraction versus encapsulation — the pair always confused
-    - **Abstraction** hides **complexity** — it decides *what to show*. It is about **design**.
-    - **Encapsulation** hides **data** — it decides *how to protect it*, using `private` fields and public methods. It is about **implementation**.
-    - In short: **abstraction is hiding the mechanism; encapsulation is hiding the data.**
+   Abstraction versus encapsulation — the pair always confused
+   - **Abstraction** hides **complexity** — it decides *what to show*. It is about **design**.
+   - **Encapsulation** hides **data** — it decides *how to protect it*, using `private` fields and public methods. It is about **implementation**.
+   - In short: **abstraction is hiding the mechanism; encapsulation is hiding the data.**
 
-    How Java provides it
+   How Java provides it
 
 | Tool | Abstraction level | Note |
 |---|---|---|
 | **Abstract class** | partial — can mix abstract and concrete methods | extended with `extends`; only one allowed |
 | **Interface** | complete — a pure contract | implemented with `implements`; many allowed |
 
-    Code example (Java)
-    ```java
-    // Abstract class - defines WHAT every vehicle must do
-    abstract class Vehicle {
-        abstract void startEngine();        // abstract: no body, each vehicle differs
+   Code example (Java)
+   ```java
+   // Abstract class - defines WHAT every vehicle must do
+   abstract class Vehicle {
+       abstract void startEngine();        // abstract: no body, each vehicle differs
 
-        void fuelStatus() {                 // concrete: shared by all vehicles
-            System.out.println("Fuel level is normal.");
-        }
-    }
+       void fuelStatus() {                 // concrete: shared by all vehicles
+           System.out.println("Fuel level is normal.");
+       }
+   }
 
-    // Concrete subclass - defines HOW a car does it
-    class Car extends Vehicle {
-        @Override
-        void startEngine() {
-            System.out.println("Car engine started via push-button ignition.");
-        }
-    }
+   // Concrete subclass - defines HOW a car does it
+   class Car extends Vehicle {
+       @Override
+       void startEngine() {
+           System.out.println("Car engine started via push-button ignition.");
+       }
+   }
 
-    // Another subclass - a different HOW, the same WHAT
-    class Motorcycle extends Vehicle {
-        @Override
-        void startEngine() {
-            System.out.println("Motorcycle engine started via kick start.");
-        }
-    }
+   // Another subclass - a different HOW, the same WHAT
+   class Motorcycle extends Vehicle {
+       @Override
+       void startEngine() {
+           System.out.println("Motorcycle engine started via kick start.");
+       }
+   }
 
-    public class Main {
-        public static void main(String[] args) {
-            Vehicle myCar = new Car();          // the TYPE is the abstraction
-            myCar.startEngine();
-            myCar.fuelStatus();
+   public class Main {
+       public static void main(String[] args) {
+           Vehicle myCar = new Car();          // the TYPE is the abstraction
+           myCar.startEngine();
+           myCar.fuelStatus();
 
-            Vehicle myBike = new Motorcycle();
-            myBike.startEngine();
-        }
-    }
-    ```
+           Vehicle myBike = new Motorcycle();
+           myBike.startEngine();
+       }
+   }
+   ```
 
-    Output
-    ```
-    Car engine started via push-button ignition.
-    Fuel level is normal.
-    Motorcycle engine started via kick start.
-    ```
+   Output
+   ```
+   Car engine started via push-button ignition.
+   Fuel level is normal.
+   Motorcycle engine started via kick start.
+   ```
 
-    What the example demonstrates
-    - `Vehicle` declares `startEngine()` **without a body** — it says *what*, not *how*.
-    - `Main` holds a variable of the **abstract type** `Vehicle` and calls `startEngine()` **without knowing or caring** which concrete class is behind it.
-    - Adding a `Truck` class needs **no change to `Main`** at all. That is the practical payoff.
+   What the example demonstrates
+   - `Vehicle` declares `startEngine()` **without a body** — it says *what*, not *how*.
+   - `Main` holds a variable of the **abstract type** `Vehicle` and calls `startEngine()` **without knowing or caring** which concrete class is behind it.
+   - Adding a `Truck` class needs **no change to `Main`** at all. That is the practical payoff.
 
-    Key benefits
-    - **Reduces complexity** — the user learns a small interface instead of the whole implementation.
-    - **Improves maintainability** — the internals can be rewritten without touching any client code.
-    - **Improves security** — implementation details that should not be touched are simply not exposed.
-    - **Enables polymorphism** — one reference type, many behaviours.
+   Key benefits
+   - **Reduces complexity** — the user learns a small interface instead of the whole implementation.
+   - **Improves maintainability** — the internals can be rewritten without touching any client code.
+   - **Improves security** — implementation details that should not be touched are simply not exposed.
+   - **Enables polymorphism** — one reference type, many behaviours.
 
-    Points to note
-    - A class with **even one** abstract method **must** be declared `abstract`, and an abstract class **cannot be instantiated** — `new Vehicle()` is a compile error.
-    - Use an **abstract class** for closely related classes that share code; use an **interface** for unrelated classes that share only a behaviour.
+   Points to note
+   - A class with **even one** abstract method **must** be declared `abstract`, and an abstract class **cannot be instantiated** — `new Vehicle()` is a compile error.
+   - Use an **abstract class** for closely related classes that share code; use an **interface** for unrelated classes that share only a behaviour.
 
 ## Linear Data Structures (Arrays, Stacks, Queues, Linked Lists) (2)
 
@@ -6642,11 +6642,11 @@ Answer:
     - Stack handles data in a Last-In, First-Out (LIFO) order. Both insertion and removal occur at a single designated end called `Top`. The most recently added item is always processed first.
     - Queue handles data in a First-In, First-Out (FIFO) order. Insertion occurs at the `Rear` while extraction occurs at the `Front`, preserving the exact arrival sequence.
 
-    Real-Life Scenarios:
-    - 1. Stack Scenario — Web Browser History & Text Editor Undo:
-      - When a user navigates from Page A $\to$ Page B $\to$ Page C, each URL is pushed onto a navigation stack. When the user clicks the "Back" button, the browser pops the most recently visited URL (Page C) to return to Page B. A stack is essential because the most recent operation must be reversed first.
-    - 2. Queue Scenario — Shared Printer Spooling & Customer Service Ticket System:
-      - In an office network where 20 employees submit print jobs to a shared printer simultaneously, the print requests are placed in a FIFO print queue. The document submitted first is printed first. A queue ensures fairness and prevents job starvation.
+   Real-Life Scenarios:
+   - 1. Stack Scenario — Web Browser History & Text Editor Undo:
+     - When a user navigates from Page A $\to$ Page B $\to$ Page C, each URL is pushed onto a navigation stack. When the user clicks the "Back" button, the browser pops the most recently visited URL (Page C) to return to Page B. A stack is essential because the most recent operation must be reversed first.
+   - 2. Queue Scenario — Shared Printer Spooling & Customer Service Ticket System:
+     - In an office network where 20 employees submit print jobs to a shared printer simultaneously, the print requests are placed in a FIFO print queue. The document submitted first is printed first. A queue ensures fairness and prevents job starvation.
 
    Choosing by access pattern
    ![A classification of data structures into linear and non-linear families](images/ds-classification-gfg.jpg)
@@ -6671,33 +6671,33 @@ Answer: Both are **linear** structures and both are **abstract data types**. The
 | Variants | — | circular queue, deque, priority queue |
 | **Applications** | function **call stack**, **recursion**, expression evaluation and infix→postfix conversion, **undo/redo**, browser back button, **DFS** graph traversal, bracket matching | **CPU scheduling** (round robin), **printer spooling**, **BFS** graph traversal, I/O and keyboard buffers, message queues, call centre lines |
 
-    The difference in a picture
-    ```
-    STACK  (LIFO)                       QUEUE  (FIFO)
+   The difference in a picture
+   ```
+   STACK  (LIFO)                       QUEUE  (FIFO)
 
-        push     pop                    dequeue <-- [10][20][30] <-- enqueue
-          |       ^                               front        rear
-          v       |
-        +-------------+                  10 went in first, so 10 leaves first
-        |     30      |  <- top
-        |     20      |
-        |     10      |
-        +-------------+
-     30 went in last, so 30 leaves first
-    ```
+       push     pop                    dequeue <-- [10][20][30] <-- enqueue
+         |       ^                               front        rear
+         v       |
+       +-------------+                  10 went in first, so 10 leaves first
+       |     30      |  <- top
+       |     20      |
+       |     10      |
+       +-------------+
+    30 went in last, so 30 leaves first
+   ```
 
-    The everyday pictures
-    - **Stack** — a pile of plates. You add to the top and you take from the top; the bottom plate leaves last.
-    - **Queue** — a ticket counter line. The person who arrives first is served first.
+   The everyday pictures
+   - **Stack** — a pile of plates. You add to the top and you take from the top; the bottom plate leaves last.
+   - **Queue** — a ticket counter line. The person who arrives first is served first.
 
-    Why each is used where it is
-    - A **stack** suits anything that must be **undone in reverse order**: nested function calls return in the opposite order from the calls, so the **call stack** is a stack; undo reverses the most recent action first; `(` must be closed by the most recent unmatched `)`.
-    - A **queue** suits anything that must be **served fairly, in arrival order**: print jobs, processes waiting for the CPU, packets waiting on a link.
-    - That is also exactly why **DFS uses a stack** (go deepest first, then backtrack) and **BFS uses a queue** (finish the nearest level first).
+   Why each is used where it is
+   - A **stack** suits anything that must be **undone in reverse order**: nested function calls return in the opposite order from the calls, so the **call stack** is a stack; undo reverses the most recent action first; `(` must be closed by the most recent unmatched `)`.
+   - A **queue** suits anything that must be **served fairly, in arrival order**: print jobs, processes waiting for the CPU, packets waiting on a link.
+   - That is also exactly why **DFS uses a stack** (go deepest first, then backtrack) and **BFS uses a queue** (finish the nearest level first).
 
-    Points to note
-    - Both can be built on an **array** (fixed size, `O(1)`) or a **linked list** (grows as needed, `O(1)`, but one pointer of extra memory per node).
-    - A **deque** (double-ended queue) generalises both: it allows insertion and removal at **both** ends, so it can act as a stack or a queue.
+   Points to note
+   - Both can be built on an **array** (fixed size, `O(1)`) or a **linked list** (grows as needed, `O(1)`, but one pointer of extra memory per node).
+   - A **deque** (double-ended queue) generalises both: it allows insertion and removal at **both** ends, so it can act as a stack or a queue.
 
    Stack against queue
    ![A stack where elements are pushed and popped at the same end](images/stack-push.webp)

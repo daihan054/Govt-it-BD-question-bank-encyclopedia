@@ -205,62 +205,62 @@ Answer: A `universal gate` is one that can build every other logic gate by itsel
 4. **মৌলিক গেইট কী? NAND এবং NOR গেইটকে কেন সার্বজনীন গেইট বলা হয় ব্যাখ্যা করুন।** *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 406 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Basic gates
-    - A `basic gate` is one of the three gates that correspond directly to the three fundamental operations of Boolean algebra. Every other gate is built from them.
-    ```
-    AND : Y = A.B     output 1 only when ALL inputs are 1
-    OR  : Y = A+B     output 1 when ANY input is 1
-    NOT : Y = A'      output is the opposite of the input
-    ```
-    ```
-    A  B | AND | OR |   A | NOT
-    -----+-----+----+   ---+----
-    0  0 |  0  | 0  |   0 |  1
-    0  1 |  0  | 1  |   1 |  0
-    1  0 |  0  | 1  |
-    1  1 |  1  | 1  |
-    ```
+  - A `basic gate` is one of the three gates that correspond directly to the three fundamental operations of Boolean algebra. Every other gate is built from them.
+  ```
+  AND : Y = A.B     output 1 only when ALL inputs are 1
+  OR  : Y = A+B     output 1 when ANY input is 1
+  NOT : Y = A'      output is the opposite of the input
+  ```
+  ```
+  A  B | AND | OR |   A | NOT
+  -----+-----+----+   ---+----
+  0  0 |  0  | 0  |   0 |  1
+  0  1 |  0  | 1  |   1 |  0
+  1  0 |  0  | 1  |
+  1  1 |  1  | 1  |
+  ```
 
-    Why NAND and NOR are called universal gates
-    - A gate is `universal` if it can build every other gate by itself. Since any Boolean function can be written using only NOT, AND and OR, a gate that produces those three can produce any function. NAND and NOR both can.
+   Why NAND and NOR are called universal gates
+   - A gate is `universal` if it can build every other gate by itself. Since any Boolean function can be written using only NOT, AND and OR, a gate that produces those three can produce any function. NAND and NOR both can.
 
-    NAND builds all three
-    ```
-    NOT :  A' = (A . A)'                        -> 1 gate
-    AND :  A.B = ((A.B)')'                       -> 2 gates
-    OR  :  A+B = (A' . B')'   [De Morgan]        -> 3 gates
-    ```
-    ```
-       A --+--|\
-           +--| )o-- A' --|\
-                          | )o--- A + B
-       B --+--|\     B' --|/
-           +--| )o--
-    ```
-    ```
-    A  B | A' | B' | (A'.B')'
-    -----+----+----+---------
-    0  0 |  1 |  1 |    0
-    0  1 |  1 |  0 |    1
-    1  0 |  0 |  1 |    1
-    1  1 |  0 |  0 |    1      -> the OR table
-    ```
+   NAND builds all three
+   ```
+   NOT :  A' = (A . A)'                        -> 1 gate
+   AND :  A.B = ((A.B)')'                       -> 2 gates
+   OR  :  A+B = (A' . B')'   [De Morgan]        -> 3 gates
+   ```
+   ```
+      A --+--|\
+          +--| )o-- A' --|\
+                         | )o--- A + B
+      B --+--|\     B' --|/
+          +--| )o--
+   ```
+   ```
+   A  B | A' | B' | (A'.B')'
+   -----+----+----+---------
+   0  0 |  1 |  1 |    0
+   0  1 |  1 |  0 |    1
+   1  0 |  0 |  1 |    1
+   1  1 |  0 |  0 |    1      -> the OR table
+   ```
 
-    NOR builds all three
-    ```
-    NOT :  A' = (A + A)'                        -> 1 gate
-    OR  :  A+B = ((A+B)')'                       -> 2 gates
-    AND :  A.B = (A' + B')'   [De Morgan]        -> 3 gates
-    ```
+   NOR builds all three
+   ```
+   NOT :  A' = (A + A)'                        -> 1 gate
+   OR  :  A+B = ((A+B)')'                       -> 2 gates
+   AND :  A.B = (A' + B')'   [De Morgan]        -> 3 gates
+   ```
 
-    The underlying reason
-    - De Morgan's theorem, `(A.B)' = A' + B'` and `(A+B)' = A'.B'`, lets a NAND be redrawn as an OR with inverted inputs and a NOR as an AND with inverted inputs. So each gate already contains both an AND-type and an OR-type behaviour, plus the inversion.
-    - A two-level `AND-OR` circuit converts to a `NAND-NAND` circuit with no structural change:
-    ```
-    F = AB + CD = ((AB)' . (CD)')'
-    ```
+   The underlying reason
+   - De Morgan's theorem, `(A.B)' = A' + B'` and `(A+B)' = A'.B'`, lets a NAND be redrawn as an OR with inverted inputs and a NOR as an AND with inverted inputs. So each gate already contains both an AND-type and an OR-type behaviour, plus the inversion.
+   - A two-level `AND-OR` circuit converts to a `NAND-NAND` circuit with no structural change:
+   ```
+   F = AB + CD = ((AB)' . (CD)')'
+   ```
 
-    Practical advantage
-    - Only one type of gate is manufactured, lowering cost. In CMOS, NAND (4 transistors) is cheaper than AND (6 transistors), so NAND-only design saves silicon area as well.
+   Practical advantage
+   - Only one type of gate is manufactured, lowering cost. In CMOS, NAND (4 transistors) is cheaper than AND (6 transistors), so NAND-only design saves silicon area as well.
 
    গেইটের প্রতীক ও আচরণ
    ![Symbols and truth tables of the basic and universal logic gates: AND, OR, NOT, NAND, NOR, XOR, XNOR](images/logic-gates-gfg.webp)
@@ -270,86 +270,86 @@ Answer: (Answered in English, as required for IT topics.) Basic gates
 5. **X = \bar{A}BC + A\bar{B}C + AB\bar{C} + ABC সমীকরণটির সরলীকৃত মান NAND এবং NOR গেইট দ্বারা বাস্তবায়ন করুন।** *[18th NTRCA Assistant Teacher (ICT) 12.07.2024 compact it 407 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The expression is
-    ```
-    X = A'BC + AB'C + ABC' + ABC
-    ```
+  ```
+  X = A'BC + AB'C + ABC' + ABC
+  ```
 
-    Step 1 — simplify with a K-map
-    ```
-       AB\C    0     1
-        00     0     0
-        01     0     1      <- A'BC
-        11     1     1      <- ABC' , ABC
-        10     0     1      <- AB'C
+   Step 1 — simplify with a K-map
+   ```
+      AB\C    0     1
+       00     0     0
+       01     0     1      <- A'BC
+       11     1     1      <- ABC' , ABC
+       10     0     1      <- AB'C
 
-    Groups of two:
-       ABC + ABC'  -> AB       (C is eliminated)
-       ABC + A'BC  -> BC       (A is eliminated)
-       ABC + AB'C  -> AC       (B is eliminated)
+   Groups of two:
+      ABC + ABC'  -> AB       (C is eliminated)
+      ABC + A'BC  -> BC       (A is eliminated)
+      ABC + AB'C  -> AC       (B is eliminated)
 
-    X = AB + BC + AC
-    ```
-    - This is the `majority function`: the output is 1 when two or more inputs are 1.
+   X = AB + BC + AC
+   ```
+   - This is the `majority function`: the output is 1 when two or more inputs are 1.
 
-    Verification
-    ```
-    A  B  C | original | AB+BC+AC
-    --------+----------+---------
-    0  0  0 |    0     |    0
-    0  0  1 |    0     |    0
-    0  1  0 |    0     |    0
-    0  1  1 |    1     |    1
-    1  0  0 |    0     |    0
-    1  0  1 |    1     |    1
-    1  1  0 |    1     |    1
-    1  1  1 |    1     |    1        -> identical
-    ```
+   Verification
+   ```
+   A  B  C | original | AB+BC+AC
+   --------+----------+---------
+   0  0  0 |    0     |    0
+   0  0  1 |    0     |    0
+   0  1  0 |    0     |    0
+   0  1  1 |    1     |    1
+   1  0  0 |    0     |    0
+   1  0  1 |    1     |    1
+   1  1  0 |    1     |    1
+   1  1  1 |    1     |    1        -> identical
+   ```
 
-    Step 2 — implementation with NAND gates only
-    ```
-    X = AB + BC + AC
-      = ((AB + BC + AC)')'
-      = ((AB)' . (BC)' . (AC)')'          De Morgan
-    ```
-    ```
-       A ---|\
-            | )o---(AB)'---+
-       B ---|/             |
-                           |
-       B ---|\             |    +---|\
-            | )o---(BC)'---+----| 3 | )o--- X
-       C ---|/             |    |NAND|/
-                           |
-       A ---|\             |
-            | )o---(AC)'---+
-       C ---|/
-    ```
-    - 4 NAND gates: three 2-input NANDs and one 3-input NAND. The AND-OR form became NAND-NAND with no change of structure.
+   Step 2 — implementation with NAND gates only
+   ```
+   X = AB + BC + AC
+     = ((AB + BC + AC)')'
+     = ((AB)' . (BC)' . (AC)')'          De Morgan
+   ```
+   ```
+      A ---|\
+           | )o---(AB)'---+
+      B ---|/             |
+                          |
+      B ---|\             |    +---|\
+           | )o---(BC)'---+----| 3 | )o--- X
+      C ---|/             |    |NAND|/
+                          |
+      A ---|\             |
+           | )o---(AC)'---+
+      C ---|/
+   ```
+   - 4 NAND gates: three 2-input NANDs and one 3-input NAND. The AND-OR form became NAND-NAND with no change of structure.
 
-    Step 3 — implementation with NOR gates only
-    ```
-    Convert to product of sums first. From the truth table, X = 0 for
-    A B C = 000, 001, 010, 100, so
+   Step 3 — implementation with NOR gates only
+   ```
+   Convert to product of sums first. From the truth table, X = 0 for
+   A B C = 000, 001, 010, 100, so
 
-    X = (A + B) . (B + C) . (A + C)
+   X = (A + B) . (B + C) . (A + C)
 
-    X = ((A+B) . (B+C) . (A+C))''
-      = ((A+B)' + (B+C)' + (A+C)')'         De Morgan
-    ```
-    ```
-       A ---|\
-            | )o---(A+B)'--+
-       B ---|/             |
-                           |
-       B ---|\             |    +---|\
-            | )o---(B+C)'--+----| 3 | )o--- X
-       C ---|/             |    |NOR |/
-                           |
-       A ---|\             |
-            | )o---(A+C)'--+
-       C ---|/
-    ```
-    - 4 NOR gates: three 2-input NORs and one 3-input NOR. An OR-AND form becomes NOR-NOR the same way an AND-OR form becomes NAND-NAND.
+   X = ((A+B) . (B+C) . (A+C))''
+     = ((A+B)' + (B+C)' + (A+C)')'         De Morgan
+   ```
+   ```
+      A ---|\
+           | )o---(A+B)'--+
+      B ---|/             |
+                          |
+      B ---|\             |    +---|\
+           | )o---(B+C)'--+----| 3 | )o--- X
+      C ---|/             |    |NOR |/
+                          |
+      A ---|\             |
+           | )o---(A+C)'--+
+      C ---|/
+   ```
+   - 4 NOR gates: three 2-input NORs and one 3-input NOR. An OR-AND form becomes NOR-NOR the same way an AND-OR form becomes NAND-NAND.
 
 6. **Implement OR gate and AND gate using minimum number of NAND and NOR gate.** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 399 (ET: BUET)]*
 
@@ -425,320 +425,320 @@ Answer: The idea in both cases is De Morgan's theorem, plus the fact that a NAND
 
 Answer: A `universal gate` is a gate that can build every other logic gate on its own. `NAND` and `NOR` are the two universal gates.
 
-    - The reason: every Boolean function can be written in `sum of products` form, which needs only `NOT`, `AND` and `OR`. A gate that can produce those three can produce anything.
+   - The reason: every Boolean function can be written in `sum of products` form, which needs only `NOT`, `AND` and `OR`. A gate that can produce those three can produce anything.
 
-    Construction from NAND
-    ```
-    NOT :  A' = (A . A)'                                    -> 1 gate
+   Construction from NAND
+   ```
+   NOT :  A' = (A . A)'                                    -> 1 gate
 
-       A ---+---|\
-            |   | )o--- A'
-            +---|/
+      A ---+---|\
+           |   | )o--- A'
+           +---|/
 
-    AND :  A.B = ((A.B)')'                                  -> 2 gates
+   AND :  A.B = ((A.B)')'                                  -> 2 gates
 
-       A ---|\                 +---|\
-            | )o--- (A.B)' ----+   | )o--- A.B
-       B ---|/                 +---|/
+      A ---|\                 +---|\
+           | )o--- (A.B)' ----+   | )o--- A.B
+      B ---|/                 +---|/
 
-    OR  :  A+B = (A' . B')'    [De Morgan]                  -> 3 gates
+   OR  :  A+B = (A' . B')'    [De Morgan]                  -> 3 gates
 
-       A --+--|\
-           +--| )o-- A' --|\
-                          | )o--- A + B
-       B --+--|\     B' --|/
-           +--| )o--
-    ```
+      A --+--|\
+          +--| )o-- A' --|\
+                         | )o--- A + B
+      B --+--|\     B' --|/
+          +--| )o--
+   ```
 
-    Construction from NOR
-    ```
-    NOT :  A' = (A + A)'                                    -> 1 gate
-    OR  :  A+B = ((A+B)')'                                  -> 2 gates
-    AND :  A.B = (A' + B')'    [De Morgan]                  -> 3 gates
-    ```
+   Construction from NOR
+   ```
+   NOT :  A' = (A + A)'                                    -> 1 gate
+   OR  :  A+B = ((A+B)')'                                  -> 2 gates
+   AND :  A.B = (A' + B')'    [De Morgan]                  -> 3 gates
+   ```
 
-    Verification of OR from NAND
-    ```
-    A  B | A' | B' | (A'.B')'
-    -----+----+----+---------
-    0  0 |  1 |  1 |    0
-    0  1 |  1 |  0 |    1
-    1  0 |  0 |  1 |    1
-    1  1 |  0 |  0 |    1      -> exactly the OR truth table
-    ```
+   Verification of OR from NAND
+   ```
+   A  B | A' | B' | (A'.B')'
+   -----+----+----+---------
+   0  0 |  1 |  1 |    0
+   0  1 |  1 |  0 |    1
+   1  0 |  0 |  1 |    1
+   1  1 |  0 |  0 |    1      -> exactly the OR truth table
+   ```
 
-    How any function is built
-    ```
-    1. Write the function in sum of products form
-    2. Simplify with a K-map
-    3. The SOP form is a two-level AND-OR circuit
-    4. Replace every AND and OR with a NAND -> a NAND-NAND circuit
-       because  F = AB + CD = ((AB)'.(CD)')'
-    5. Use NAND inverters for any complemented input
-    ```
+   How any function is built
+   ```
+   1. Write the function in sum of products form
+   2. Simplify with a K-map
+   3. The SOP form is a two-level AND-OR circuit
+   4. Replace every AND and OR with a NAND -> a NAND-NAND circuit
+      because  F = AB + CD = ((AB)'.(CD)')'
+   5. Use NAND inverters for any complemented input
+   ```
 
-    Advantages
-    - Only one gate type has to be manufactured, so ICs are cheaper and stock is simpler.
-    - In CMOS a NAND uses 4 transistors while an AND uses 6, so a NAND-only design is smaller.
-    - Spare gates on an IC can be reused anywhere in the circuit.
-    - Design and testing are uniform, because every gate behaves the same way.
+   Advantages
+   - Only one gate type has to be manufactured, so ICs are cheaper and stock is simpler.
+   - In CMOS a NAND uses 4 transistors while an AND uses 6, so a NAND-only design is smaller.
+   - Spare gates on an IC can be reused anywhere in the circuit.
+   - Design and testing are uniform, because every gate behaves the same way.
 
 8. **NAND gate ব্যবহার করে OR gate তৈরি করার logic diagram অঙ্কন করুন?** *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 compact it 697 (ET: DPI)]*
 
 Answer: (Answered in English, as required for IT topics.) An OR gate needs `3 NAND gates`. The basis is De Morgan's theorem:
-    ```
-    A + B = (A' . B')'
-    ```
-    - Take the complement of each input, NAND them, and the result is the OR of the originals.
+  ```
+  A + B = (A' . B')'
+  ```
+  - Take the complement of each input, NAND them, and the result is the OR of the originals.
 
-    Logic diagram
-    ```
-            +----------+
-       A ---+---|\      |
-            |   | )o----+--- A' ----|\
-            +---|/  G1                | )o--- Y = A + B
-                                      |
-            +---|\                    |
-       B ---+---| )o------- B' -------|/
-            |   |/  G2                (G3)
-            +---+
-    ```
-    - Written as a level list:
-    ```
-    G1 : A' = (A . A)'          NAND with both inputs tied to A
-    G2 : B' = (B . B)'          NAND with both inputs tied to B
-    G3 : Y  = (A' . B')' = A + B
-    ```
+   Logic diagram
+   ```
+           +----------+
+      A ---+---|\      |
+           |   | )o----+--- A' ----|\
+           +---|/  G1                | )o--- Y = A + B
+                                     |
+           +---|\                    |
+      B ---+---| )o------- B' -------|/
+           |   |/  G2                (G3)
+           +---+
+   ```
+   - Written as a level list:
+   ```
+   G1 : A' = (A . A)'          NAND with both inputs tied to A
+   G2 : B' = (B . B)'          NAND with both inputs tied to B
+   G3 : Y  = (A' . B')' = A + B
+   ```
 
-    Proof
-    ```
-    Y = (A' . B')'
-      = A'' + B''               De Morgan
-      = A + B                   double complement
-    ```
+   Proof
+   ```
+   Y = (A' . B')'
+     = A'' + B''               De Morgan
+     = A + B                   double complement
+   ```
 
-    Truth table
-    ```
-    A  B | A' | B' | A'.B' | Y = (A'.B')'
-    -----+----+----+-------+-------------
-    0  0 |  1 |  1 |   1   |      0
-    0  1 |  1 |  0 |   0   |      1
-    1  0 |  0 |  1 |   0   |      1
-    1  1 |  0 |  0 |   0   |      1
-    ```
-    - The output column matches the OR gate exactly.
+   Truth table
+   ```
+   A  B | A' | B' | A'.B' | Y = (A'.B')'
+   -----+----+----+-------+-------------
+   0  0 |  1 |  1 |   1   |      0
+   0  1 |  1 |  0 |   0   |      1
+   1  0 |  0 |  1 |   0   |      1
+   1  1 |  0 |  0 |   0   |      1
+   ```
+   - The output column matches the OR gate exactly.
 
-    Points to note
-    - A NAND gate with both inputs tied together works as an inverter, because `(A.A)' = A'`.
-    - Three gates is the minimum for OR from NAND. By contrast AND needs only 2 and NOT only 1 — NAND makes AND cheaply and OR expensively, while NOR does the opposite.
+   Points to note
+   - A NAND gate with both inputs tied together works as an inverter, because `(A.A)' = A'`.
+   - Three gates is the minimum for OR from NAND. By contrast AND needs only 2 and NOT only 1 — NAND makes AND cheaply and OR expensively, while NOR does the opposite.
 
 9. **(a) Implement the following expression using NAND gates only: F = AB\bar{C} + ABC + \bar{A}BC** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 687 (ET: N/A)]*
 
 Answer: The function is
-    ```
-    F = ABC' + ABC + A'BC
-    ```
+  ```
+  F = ABC' + ABC + A'BC
+  ```
 
-    Step 1 — simplify with a K-map
-    ```
-       AB\C    0     1
-        00     0     0
-        01     0     1      <- A'BC
-        11     1     1      <- ABC' , ABC
-        10     0     0
+   Step 1 — simplify with a K-map
+   ```
+      AB\C    0     1
+       00     0     0
+       01     0     1      <- A'BC
+       11     1     1      <- ABC' , ABC
+       10     0     0
 
-    Groups of two:
-       ABC' + ABC  -> AB    (C eliminated)
-       ABC  + A'BC -> BC    (A eliminated)
+   Groups of two:
+      ABC' + ABC  -> AB    (C eliminated)
+      ABC  + A'BC -> BC    (A eliminated)
 
-    F = AB + BC
-      = B(A + C)            further factored, but AB + BC is the SOP form
-    ```
+   F = AB + BC
+     = B(A + C)            further factored, but AB + BC is the SOP form
+   ```
 
-    Verification
-    ```
-    A  B  C | original | AB + BC
-    --------+----------+--------
-    0  0  0 |    0     |   0
-    0  0  1 |    0     |   0
-    0  1  0 |    0     |   0
-    0  1  1 |    1     |   1
-    1  0  0 |    0     |   0
-    1  0  1 |    0     |   0
-    1  1  0 |    1     |   1
-    1  1  1 |    1     |   1     -> identical
-    ```
+   Verification
+   ```
+   A  B  C | original | AB + BC
+   --------+----------+--------
+   0  0  0 |    0     |   0
+   0  0  1 |    0     |   0
+   0  1  0 |    0     |   0
+   0  1  1 |    1     |   1
+   1  0  0 |    0     |   0
+   1  0  1 |    0     |   0
+   1  1  0 |    1     |   1
+   1  1  1 |    1     |   1     -> identical
+   ```
 
-    Step 2 — convert to NAND only
-    ```
-    F = AB + BC
-      = ((AB + BC)')'
-      = ((AB)' . (BC)')'          De Morgan
-      = NAND( NAND(A,B) , NAND(B,C) )
-    ```
+   Step 2 — convert to NAND only
+   ```
+   F = AB + BC
+     = ((AB + BC)')'
+     = ((AB)' . (BC)')'          De Morgan
+     = NAND( NAND(A,B) , NAND(B,C) )
+   ```
 
-    Circuit — 3 NAND gates
-    ```
-       A ---|\
-            | )o--- G1 = (A.B)' ---+
-       B ---|/                     |
-                                   |---|\
-                                       | )o--- F = AB + BC
-       B ---|\                     |---|/
-            | )o--- G2 = (B.C)' ---+   (G3)
-       C ---|/
-    ```
+   Circuit — 3 NAND gates
+   ```
+      A ---|\
+           | )o--- G1 = (A.B)' ---+
+      B ---|/                     |
+                                  |---|\
+                                      | )o--- F = AB + BC
+      B ---|\                     |---|/
+           | )o--- G2 = (B.C)' ---+   (G3)
+      C ---|/
+   ```
 
-    Check
-    ```
-    G3 = (G1 . G2)' = G1' + G2' = AB + BC        correct
-    ```
-    ```
-    A  B  C | G1=(AB)' | G2=(BC)' | F=(G1.G2)'
-    --------+----------+----------+-----------
-    0  0  0 |    1     |    1     |     0
-    0  1  1 |    1     |    0     |     1
-    1  1  0 |    0     |    1     |     1
-    1  1  1 |    0     |    0     |     1
-    ```
+   Check
+   ```
+   G3 = (G1 . G2)' = G1' + G2' = AB + BC        correct
+   ```
+   ```
+   A  B  C | G1=(AB)' | G2=(BC)' | F=(G1.G2)'
+   --------+----------+----------+-----------
+   0  0  0 |    1     |    1     |     0
+   0  1  1 |    1     |    0     |     1
+   1  1  0 |    0     |    1     |     1
+   1  1  1 |    0     |    0     |     1
+   ```
 
-    - Only 3 NAND gates are needed. No inverters are required, because the simplified form contains no complemented variable — this is why the K-map step must come first.
-    - If the unsimplified form were implemented directly, it would need 3 inverters plus four NAND gates, so simplification saves four gates.
+   - Only 3 NAND gates are needed. No inverters are required, because the simplified form contains no complemented variable — this is why the K-map step must come first.
+   - If the unsimplified form were implemented directly, it would need 3 inverters plus four NAND gates, so simplification saves four gates.
 
 10. **Explain: NOR and NAND is a Universal gate.** *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 643 (ET: BUET)]*
 
 Answer: A `universal gate` can build every other logic gate by itself. Both NAND and NOR are universal, because both can produce `NOT`, `AND` and `OR` — and every Boolean function can be written using only those three operations.
 
-    NAND is universal
-    ```
-    NOT :  A' = (A . A)'                      -> 1 gate
+   NAND is universal
+   ```
+   NOT :  A' = (A . A)'                      -> 1 gate
 
-       A ---+---|\
-            |   | )o--- A'
-            +---|/
+      A ---+---|\
+           |   | )o--- A'
+           +---|/
 
-    AND :  A.B = ((A.B)')'                     -> 2 gates
+   AND :  A.B = ((A.B)')'                     -> 2 gates
 
-       A ---|\                +---|\
-            | )o--- (A.B)' ---+   | )o--- A.B
-       B ---|/                +---|/
+      A ---|\                +---|\
+           | )o--- (A.B)' ---+   | )o--- A.B
+      B ---|/                +---|/
 
-    OR  :  A+B = (A' . B')'    [De Morgan]     -> 3 gates
+   OR  :  A+B = (A' . B')'    [De Morgan]     -> 3 gates
 
-       A --+--|\
-           +--| )o-- A' --|\
-                          | )o--- A + B
-       B --+--|\     B' --|/
-           +--| )o--
-    ```
-    ```
-    A  B | A' | B' | (A'.B')'
-    -----+----+----+---------
-    0  0 |  1 |  1 |    0
-    0  1 |  1 |  0 |    1
-    1  0 |  0 |  1 |    1
-    1  1 |  0 |  0 |    1      -> the OR truth table
-    ```
+      A --+--|\
+          +--| )o-- A' --|\
+                         | )o--- A + B
+      B --+--|\     B' --|/
+          +--| )o--
+   ```
+   ```
+   A  B | A' | B' | (A'.B')'
+   -----+----+----+---------
+   0  0 |  1 |  1 |    0
+   0  1 |  1 |  0 |    1
+   1  0 |  0 |  1 |    1
+   1  1 |  0 |  0 |    1      -> the OR truth table
+   ```
 
-    NOR is universal
-    ```
-    NOT :  A' = (A + A)'                      -> 1 gate
+   NOR is universal
+   ```
+   NOT :  A' = (A + A)'                      -> 1 gate
 
-    OR  :  A+B = ((A+B)')'                     -> 2 gates
+   OR  :  A+B = ((A+B)')'                     -> 2 gates
 
-    AND :  A.B = (A' + B')'    [De Morgan]     -> 3 gates
+   AND :  A.B = (A' + B')'    [De Morgan]     -> 3 gates
 
-       A --+--|\
-           +--| )o-- A' --|\
-                          | )o--- A . B
-       B --+--|\     B' --|/
-           +--| )o--
-    ```
-    ```
-    A  B | A' | B' | (A'+B')'
-    -----+----+----+---------
-    0  0 |  1 |  1 |    0
-    0  1 |  1 |  0 |    0
-    1  0 |  0 |  1 |    0
-    1  1 |  0 |  0 |    1      -> the AND truth table
-    ```
+      A --+--|\
+          +--| )o-- A' --|\
+                         | )o--- A . B
+      B --+--|\     B' --|/
+          +--| )o--
+   ```
+   ```
+   A  B | A' | B' | (A'+B')'
+   -----+----+----+---------
+   0  0 |  1 |  1 |    0
+   0  1 |  1 |  0 |    0
+   1  0 |  0 |  1 |    0
+   1  1 |  0 |  0 |    1      -> the AND truth table
+   ```
 
-    Why this is enough
-    - Any Boolean function has a `sum of products` form, which is a two-level AND-OR circuit using only NOT, AND and OR.
-    - An AND-OR circuit converts to NAND-NAND directly:
-    ```
-    F = AB + CD = ((AB)' . (CD)')'
-    ```
-    - By duality, an OR-AND circuit converts to NOR-NOR the same way. So both gates alone are enough for any function.
+   Why this is enough
+   - Any Boolean function has a `sum of products` form, which is a two-level AND-OR circuit using only NOT, AND and OR.
+   - An AND-OR circuit converts to NAND-NAND directly:
+   ```
+   F = AB + CD = ((AB)' . (CD)')'
+   ```
+   - By duality, an OR-AND circuit converts to NOR-NOR the same way. So both gates alone are enough for any function.
 
-    Practical note
-    - NAND is preferred in CMOS design, because a CMOS NAND puts the fast n-channel transistors in series, making it quicker than a CMOS NOR of the same size.
+   Practical note
+   - NAND is preferred in CMOS design, because a CMOS NAND puts the fast n-channel transistors in series, making it quicker than a CMOS NOR of the same size.
 
 11. **What is Logic gate? Prove that NAND and NOR gate is Universal gate.** *[CAAB Assistant Maintenance Engineer (AME) 2022 compact it 724 (ET: N/A)]*
 
 Answer: A `logic gate` is an electronic circuit that takes one or more binary inputs and produces one binary output according to a rule of Boolean algebra. It is the basic building block of every digital circuit.
-    ```
-    Basic gates    : AND, OR, NOT
-    Universal gates: NAND, NOR
-    Derived gates  : XOR, XNOR
-    ```
+  ```
+  Basic gates    : AND, OR, NOT
+  Universal gates: NAND, NOR
+  Derived gates  : XOR, XNOR
+  ```
 
-    A gate is `universal` if it alone can build every other gate. Since any Boolean function can be written in sum of products form using only NOT, AND and OR, proving that a gate produces those three proves universality.
+   A gate is `universal` if it alone can build every other gate. Since any Boolean function can be written in sum of products form using only NOT, AND and OR, proving that a gate produces those three proves universality.
 
-    Proof for NAND
-    ```
-    NOT :  A' = (A . A)'                       -> 1 gate
+   Proof for NAND
+   ```
+   NOT :  A' = (A . A)'                       -> 1 gate
 
-       A ---+---|\
-            |   | )o--- A'
-            +---|/
+      A ---+---|\
+           |   | )o--- A'
+           +---|/
 
-    AND :  A.B = ((A.B)')'                      -> 2 gates
+   AND :  A.B = ((A.B)')'                      -> 2 gates
 
-       A ---|\                +---|\
-            | )o--- (A.B)' ---+   | )o--- A.B
-       B ---|/                +---|/
+      A ---|\                +---|\
+           | )o--- (A.B)' ---+   | )o--- A.B
+      B ---|/                +---|/
 
-    OR  :  A+B = (A' . B')'    [De Morgan]      -> 3 gates
+   OR  :  A+B = (A' . B')'    [De Morgan]      -> 3 gates
 
-       A --+--|\
-           +--| )o-- A' --|\
-                          | )o--- A + B
-       B --+--|\     B' --|/
-           +--| )o--
-    ```
-    ```
-    A  B | A' | B' | (A'.B')'
-    -----+----+----+---------
-    0  0 |  1 |  1 |    0
-    0  1 |  1 |  0 |    1
-    1  0 |  0 |  1 |    1
-    1  1 |  0 |  0 |    1     -> the OR truth table, so NAND is universal
-    ```
+      A --+--|\
+          +--| )o-- A' --|\
+                         | )o--- A + B
+      B --+--|\     B' --|/
+          +--| )o--
+   ```
+   ```
+   A  B | A' | B' | (A'.B')'
+   -----+----+----+---------
+   0  0 |  1 |  1 |    0
+   0  1 |  1 |  0 |    1
+   1  0 |  0 |  1 |    1
+   1  1 |  0 |  0 |    1     -> the OR truth table, so NAND is universal
+   ```
 
-    Proof for NOR
-    ```
-    NOT :  A' = (A + A)'                       -> 1 gate
-    OR  :  A+B = ((A+B)')'                      -> 2 gates
-    AND :  A.B = (A' + B')'    [De Morgan]      -> 3 gates
-    ```
-    ```
-    A  B | A' | B' | (A'+B')'
-    -----+----+----+---------
-    0  0 |  1 |  1 |    0
-    0  1 |  1 |  0 |    0
-    1  0 |  0 |  1 |    0
-    1  1 |  0 |  0 |    1     -> the AND truth table, so NOR is universal
-    ```
+   Proof for NOR
+   ```
+   NOT :  A' = (A + A)'                       -> 1 gate
+   OR  :  A+B = ((A+B)')'                      -> 2 gates
+   AND :  A.B = (A' + B')'    [De Morgan]      -> 3 gates
+   ```
+   ```
+   A  B | A' | B' | (A'+B')'
+   -----+----+----+---------
+   0  0 |  1 |  1 |    0
+   0  1 |  1 |  0 |    0
+   1  0 |  0 |  1 |    0
+   1  1 |  0 |  0 |    1     -> the AND truth table, so NOR is universal
+   ```
 
-    Why the proof is enough
-    ```
-    Any function -> sum of products -> two-level AND-OR circuit
-    F = AB + CD = ((AB)' . (CD)')'      -> pure NAND-NAND, no extra gates
-    ```
-    - By duality, a product of sums (OR-AND) circuit converts to NOR-NOR the same way.
+   Why the proof is enough
+   ```
+   Any function -> sum of products -> two-level AND-OR circuit
+   F = AB + CD = ((AB)' . (CD)')'      -> pure NAND-NAND, no extra gates
+   ```
+   - By duality, a product of sums (OR-AND) circuit converts to NOR-NOR the same way.
 
-    - Practical value: only one gate type has to be manufactured, and in CMOS a NAND (4 transistors) is smaller than an AND (6 transistors), so universal-gate design is cheaper as well as simpler.
+   - Practical value: only one gate type has to be manufactured, and in CMOS a NAND (4 transistors) is smaller than an AND (6 transistors), so universal-gate design is cheaper as well as simpler.
 
    The gates to start from
    ![A reference chart of logic gate symbols, Boolean expressions and truth tables for AND, OR, NOT, NAND, NOR, XOR and XNOR](images/logic-gates-gfg.webp)
@@ -749,648 +749,648 @@ Answer: A `logic gate` is an electronic circuit that takes one or more binary in
 
 Answer: The rule used throughout: an `AND` becomes a NAND, an `OR` becomes a NAND with inverted inputs, and a NAND with its inputs tied together is an inverter.
 
-    (a) F = A + (B' + C)(D' + BE')
+   (a) F = A + (B' + C)(D' + BE')
 
-    Step 1 — rewrite each block with De Morgan so that only NAND appears
-    ```
-    C'         = (C . C)'                       G1
-    (B' + C)   = (B . C')'                      G2   [ since B'+C = (B.C')' ]
-    E'         = (E . E)'                       G3
-    (B . E')'  = (B . E')'                      G4
-    (D' + BE') = (D . (BE')')'                  G5   [ D'+X = (D.X')' , X'=G4 ]
-    P'         = ((B'+C) . (D'+BE'))'           G6
-    A'         = (A . A)'                       G7
-    F = A + P  = (A' . P')'                     G8
-    ```
+   Step 1 — rewrite each block with De Morgan so that only NAND appears
+   ```
+   C'         = (C . C)'                       G1
+   (B' + C)   = (B . C')'                      G2   [ since B'+C = (B.C')' ]
+   E'         = (E . E)'                       G3
+   (B . E')'  = (B . E')'                      G4
+   (D' + BE') = (D . (BE')')'                  G5   [ D'+X = (D.X')' , X'=G4 ]
+   P'         = ((B'+C) . (D'+BE'))'           G6
+   A'         = (A . A)'                       G7
+   F = A + P  = (A' . P')'                     G8
+   ```
 
-    Step 2 — circuit, 8 NAND gates
-    ```
-       C --+--|\
-           +--| )o--- C' ---------|\
-              G1                  | )o--- G2 = B' + C ------+
-       B ---------------------- --|/                        |
-                                  G2                        |
-                                                            |---|\
-       E --+--|\                                                | )o--- G6 = P'
-           +--| )o--- E' ---|\                              |---|/
-              G3            | )o--- G4 = (B.E')' ---|\      |   (G6)
-       B ------------------ |/                      | )o----+
-                            G4                D ----|/
-                                                   G5 = D' + BE'
+   Step 2 — circuit, 8 NAND gates
+   ```
+      C --+--|\
+          +--| )o--- C' ---------|\
+             G1                  | )o--- G2 = B' + C ------+
+      B ---------------------- --|/                        |
+                                 G2                        |
+                                                           |---|\
+      E --+--|\                                                | )o--- G6 = P'
+          +--| )o--- E' ---|\                              |---|/
+             G3            | )o--- G4 = (B.E')' ---|\      |   (G6)
+      B ------------------ |/                      | )o----+
+                           G4                D ----|/
+                                                  G5 = D' + BE'
 
-       A --+--|\
-           +--| )o--- A' = G7 ---|\
-              G7                 | )o--- F = A + (B'+C)(D'+BE')
-                 G6 -------------|/
-                                (G8)
-    ```
+      A --+--|\
+          +--| )o--- A' = G7 ---|\
+             G7                 | )o--- F = A + (B'+C)(D'+BE')
+                G6 -------------|/
+                               (G8)
+   ```
 
-    Check at A=0, B=1, C=0, D=0, E=1
-    ```
-    B'+C   = 0 + 0 = 0
-    BE'    = 1 . 0 = 0
-    D'+BE' = 1 + 0 = 1
-    P      = 0 . 1 = 0
-    F      = 0 + 0 = 0
-    ```
+   Check at A=0, B=1, C=0, D=0, E=1
+   ```
+   B'+C   = 0 + 0 = 0
+   BE'    = 1 . 0 = 0
+   D'+BE' = 1 + 0 = 1
+   P      = 0 . 1 = 0
+   F      = 0 + 0 = 0
+   ```
 
-    (b) F = ((A + B) + CD) . E
+   (b) F = ((A + B) + CD) . E
 
-    Step 1 — rewrite
-    ```
-    (C.D)'          = (C . D)'                      G1
-    A'              = (A . A)'                      G2
-    B'              = (B . B)'                      G3
-    A + B + CD      = (A' . B' . (CD)')'            G4   (3-input NAND)
-    (Q . E)'        = (G4 . E)'                     G5
-    F = Q . E       = ((Q.E)')'                     G6
-    ```
+   Step 1 — rewrite
+   ```
+   (C.D)'          = (C . D)'                      G1
+   A'              = (A . A)'                      G2
+   B'              = (B . B)'                      G3
+   A + B + CD      = (A' . B' . (CD)')'            G4   (3-input NAND)
+   (Q . E)'        = (G4 . E)'                     G5
+   F = Q . E       = ((Q.E)')'                     G6
+   ```
 
-    Step 2 — circuit, 6 NAND gates
-    ```
-       C ---|\
-            | )o--- (CD)' -------------+
-       D ---|/  G1                     |
-                                       |
-       A --+--|\                       |
-           +--| )o--- A' --------------+---|\
-              G2                       |   | 3 | )o--- G4 = A + B + CD
-       B --+--|\                       +---|NAND|
-           +--| )o--- B' --------------+
-              G3
+   Step 2 — circuit, 6 NAND gates
+   ```
+      C ---|\
+           | )o--- (CD)' -------------+
+      D ---|/  G1                     |
+                                      |
+      A --+--|\                       |
+          +--| )o--- A' --------------+---|\
+             G2                       |   | 3 | )o--- G4 = A + B + CD
+      B --+--|\                       +---|NAND|
+          +--| )o--- B' --------------+
+             G3
 
-       G4 ---|\                         +---|\
-             | )o--- G5 = (G4 . E)' ----+   | )o--- F = (A+B+CD).E
-       E ----|/  (G5)                   +---|/  (G6)
-    ```
+      G4 ---|\                         +---|\
+            | )o--- G5 = (G4 . E)' ----+   | )o--- F = (A+B+CD).E
+      E ----|/  (G5)                   +---|/  (G6)
+   ```
 
-    Check at A=0, B=0, C=1, D=1, E=1
-    ```
-    A+B+CD = 0 + 0 + 1 = 1
-    F = 1 . 1 = 1
-    ```
+   Check at A=0, B=0, C=1, D=1, E=1
+   ```
+   A+B+CD = 0 + 0 + 1 = 1
+   F = 1 . 1 = 1
+   ```
 
-    - Gate count: (a) 8 NAND gates, (b) 6 NAND gates. In both cases the trick is the identity `X + Y = (X' . Y')'`, which turns every OR into a NAND whose inputs are already available in complemented form.
+   - Gate count: (a) 8 NAND gates, (b) 6 NAND gates. In both cases the trick is the identity `X + Y = (X' . Y')'`, which turns every OR into a NAND whose inputs are already available in complemented form.
 
 13. **What is basic Logic gate? Which gate are called Universal gate and write down advantages of Universal gate?** *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 873-874 (ET: N/A)]*
 
 Answer: Basic logic gate
-    - A `basic logic gate` is one of the three gates that match the three fundamental operations of Boolean algebra. Every other gate is built from them.
-    ```
-    AND : Y = A.B     output 1 only when ALL inputs are 1
-    OR  : Y = A+B     output 1 when ANY input is 1
-    NOT : Y = A'      output is the opposite of the input
-    ```
-    ```
-    A  B | AND | OR |     A | NOT
-    -----+-----+----+     --+----
-    0  0 |  0  | 0  |     0 |  1
-    0  1 |  0  | 1  |     1 |  0
-    1  0 |  0  | 1  |
-    1  1 |  1  | 1  |
-    ```
+  - A `basic logic gate` is one of the three gates that match the three fundamental operations of Boolean algebra. Every other gate is built from them.
+  ```
+  AND : Y = A.B     output 1 only when ALL inputs are 1
+  OR  : Y = A+B     output 1 when ANY input is 1
+  NOT : Y = A'      output is the opposite of the input
+  ```
+  ```
+  A  B | AND | OR |     A | NOT
+  -----+-----+----+     --+----
+  0  0 |  0  | 0  |     0 |  1
+  0  1 |  0  | 1  |     1 |  0
+  1  0 |  0  | 1  |
+  1  1 |  1  | 1  |
+  ```
 
-    Universal gates
-    - `NAND` and `NOR` are called universal gates, because each one alone can build NOT, AND and OR — and any Boolean function can be written with only those three.
-    ```
-    From NAND :  A' = (A.A)'          1 gate
-                 A.B = ((A.B)')'       2 gates
-                 A+B = (A'.B')'        3 gates
+   Universal gates
+   - `NAND` and `NOR` are called universal gates, because each one alone can build NOT, AND and OR — and any Boolean function can be written with only those three.
+   ```
+   From NAND :  A' = (A.A)'          1 gate
+                A.B = ((A.B)')'       2 gates
+                A+B = (A'.B')'        3 gates
 
-    From NOR  :  A' = (A+A)'          1 gate
-                 A+B = ((A+B)')'       2 gates
-                 A.B = (A'+B')'        3 gates
-    ```
-    ```
-       A --+--|\
-           +--| )o-- A' --|\
-                          | )o--- A + B      (OR from three NAND gates)
-       B --+--|\     B' --|/
-           +--| )o--
-    ```
+   From NOR  :  A' = (A+A)'          1 gate
+                A+B = ((A+B)')'       2 gates
+                A.B = (A'+B')'        3 gates
+   ```
+   ```
+      A --+--|\
+          +--| )o-- A' --|\
+                         | )o--- A + B      (OR from three NAND gates)
+      B --+--|\     B' --|/
+          +--| )o--
+   ```
 
-    Advantages of universal gates
-    - `One gate type only.` A whole circuit can be built from a single kind of IC, so purchasing, stocking and replacement are simpler and cheaper.
-    - `Lower transistor count in CMOS.` A CMOS NAND uses 4 transistors; an AND needs 6, because it is a NAND plus an inverter. Building everything from NAND therefore saves silicon area.
-    - `Uniform propagation delay.` Every gate in the circuit has the same timing characteristics, which makes timing analysis and race-condition checking far easier.
-    - `Direct conversion from a K-map.` A simplified sum-of-products expression converts to a NAND-NAND circuit with no structural change:
-    ```
-    F = AB + CD = ((AB)'.(CD)')'
-    ```
-    - `Spare gates are reusable.` A quad NAND IC leaves unused gates that can serve as inverters anywhere in the design.
-    - `Simpler fabrication and testing`, since only one cell has to be characterised and verified.
-    - `Faster switching` for NAND in CMOS, because the series transistors are the faster n-channel type.
+   Advantages of universal gates
+   - `One gate type only.` A whole circuit can be built from a single kind of IC, so purchasing, stocking and replacement are simpler and cheaper.
+   - `Lower transistor count in CMOS.` A CMOS NAND uses 4 transistors; an AND needs 6, because it is a NAND plus an inverter. Building everything from NAND therefore saves silicon area.
+   - `Uniform propagation delay.` Every gate in the circuit has the same timing characteristics, which makes timing analysis and race-condition checking far easier.
+   - `Direct conversion from a K-map.` A simplified sum-of-products expression converts to a NAND-NAND circuit with no structural change:
+   ```
+   F = AB + CD = ((AB)'.(CD)')'
+   ```
+   - `Spare gates are reusable.` A quad NAND IC leaves unused gates that can serve as inverters anywhere in the design.
+   - `Simpler fabrication and testing`, since only one cell has to be characterised and verified.
+   - `Faster switching` for NAND in CMOS, because the series transistors are the faster n-channel type.
 
-    - The one cost: a function that needs many OR operations uses more NAND gates than a mixed design would. In modern VLSI this is outweighed by the manufacturing advantage.
+   - The one cost: a function that needs many OR operations uses more NAND gates than a mixed design would. In modern VLSI this is outweighed by the manufacturing advantage.
 
 14. **Implement X-OR gate using NAND gate. Maximum 4 NAND gate are using.** *[PGCB Assistant Engineer (CSE) 30.09.2021 compact it 862 (ET: BUET)]*
 
 Answer: XOR is 1 only when the inputs differ.
-    ```
-    Y = A (+) B = A'B + AB'
-    ```
+  ```
+  Y = A (+) B = A'B + AB'
+  ```
 
-    Circuit with exactly 4 NAND gates
-    ```
-       A ---+-------------------------|\
-            |                         | )o--- G2 = (A . G1)'
-            |          +--------------|/          |
-            |          |             (G2)         |
-            +---|\     |                          |---|\
-                | )o---+--- G1 = (A.B)'           |   | )o--- Y = A (+) B
-            +---|/     |                          |---|/
-            |  (G1)    |                         (G4)
-       B ---+----------+--------------|\          |
-                                      | )o--- G3 = (B . G1)'
-       B ------------------------------|/
-                                      (G3)
-    ```
-    - As a level list:
-    ```
-    G1 : X  = (A . B)'
-    G2 : Y1 = (A . X)'
-    G3 : Y2 = (B . X)'
-    G4 : Y  = (Y1 . Y2)'
-    ```
+   Circuit with exactly 4 NAND gates
+   ```
+      A ---+-------------------------|\
+           |                         | )o--- G2 = (A . G1)'
+           |          +--------------|/          |
+           |          |             (G2)         |
+           +---|\     |                          |---|\
+               | )o---+--- G1 = (A.B)'           |   | )o--- Y = A (+) B
+           +---|/     |                          |---|/
+           |  (G1)    |                         (G4)
+      B ---+----------+--------------|\          |
+                                     | )o--- G3 = (B . G1)'
+      B ------------------------------|/
+                                     (G3)
+   ```
+   - As a level list:
+   ```
+   G1 : X  = (A . B)'
+   G2 : Y1 = (A . X)'
+   G3 : Y2 = (B . X)'
+   G4 : Y  = (Y1 . Y2)'
+   ```
 
-    Proof
-    ```
-    X  = (AB)'
-    Y1 = (A.X)'  ->  Y1' = A.X = A(AB)' = A(A'+B') = AB'
-    Y2 = (B.X)'  ->  Y2' = B.X = B(AB)' = B(A'+B') = A'B
+   Proof
+   ```
+   X  = (AB)'
+   Y1 = (A.X)'  ->  Y1' = A.X = A(AB)' = A(A'+B') = AB'
+   Y2 = (B.X)'  ->  Y2' = B.X = B(AB)' = B(A'+B') = A'B
 
-    Y  = (Y1.Y2)' = Y1' + Y2' = AB' + A'B = A (+) B
-    ```
+   Y  = (Y1.Y2)' = Y1' + Y2' = AB' + A'B = A (+) B
+   ```
 
-    Truth table
-    ```
-    A  B | X=(AB)' | Y1=(A.X)' | Y2=(B.X)' | Y=(Y1.Y2)'
-    -----+---------+-----------+-----------+-----------
-    0  0 |    1    |     1     |     1     |     0
-    0  1 |    1    |     1     |     0     |     1
-    1  0 |    1    |     0     |     1     |     1
-    1  1 |    0    |     1     |     1     |     0
-    ```
-    - The output column is exactly the XOR truth table.
+   Truth table
+   ```
+   A  B | X=(AB)' | Y1=(A.X)' | Y2=(B.X)' | Y=(Y1.Y2)'
+   -----+---------+-----------+-----------+-----------
+   0  0 |    1    |     1     |     1     |     0
+   0  1 |    1    |     1     |     0     |     1
+   1  0 |    1    |     0     |     1     |     1
+   1  1 |    0    |     1     |     1     |     0
+   ```
+   - The output column is exactly the XOR truth table.
 
-    Points to note
-    - Four is the `minimum` number of NAND gates for XOR. Building it the obvious way — two inverters, two ANDs and one OR, all from NAND — takes 9 gates.
-    - Adding one more NAND as an inverter at the output turns the circuit into `XNOR`, using 5 gates.
-    - The same four-gate structure is used inside a half adder, where the XOR gives the sum bit and one extra NAND gives the carry.
+   Points to note
+   - Four is the `minimum` number of NAND gates for XOR. Building it the obvious way — two inverters, two ANDs and one OR, all from NAND — takes 9 gates.
+   - Adding one more NAND as an inverter at the output turns the circuit into `XNOR`, using 5 gates.
+   - The same four-gate structure is used inside a half adder, where the XOR gives the sum bit and one extra NAND gives the carry.
 
 15. **(গ) Universal logic gate কি? 3-input এর একটি Universal logic gate এর Logic symbol এবং Truth Table দেখান।** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 770 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A `universal logic gate` is a gate that can build every other logic gate by itself. `NAND` and `NOR` are the two universal gates, because each can produce `NOT`, `AND` and `OR` — and any Boolean function can be written using only those three.
 
-    3-input NAND gate
+   3-input NAND gate
 
-    Logic symbol
-    ```
-       A ---|‾‾‾\
-            |    \
-       B ---|     )o--- Y = (A . B . C)'
-            |    /
-       C ---|___/
-    ```
-    - Boolean expression: `Y = (A . B . C)'`
-    - The output is 0 only when `all three` inputs are 1; in every other case it is 1.
+   Logic symbol
+   ```
+      A ---|‾‾‾\
+           |    \
+      B ---|     )o--- Y = (A . B . C)'
+           |    /
+      C ---|___/
+   ```
+   - Boolean expression: `Y = (A . B . C)'`
+   - The output is 0 only when `all three` inputs are 1; in every other case it is 1.
 
-    Truth table
-    ```
-    A  B  C | A.B.C | Y = (A.B.C)'
-    --------+-------+-------------
-    0  0  0 |   0   |      1
-    0  0  1 |   0   |      1
-    0  1  0 |   0   |      1
-    0  1  1 |   0   |      1
-    1  0  0 |   0   |      1
-    1  0  1 |   0   |      1
-    1  1  0 |   0   |      1
-    1  1  1 |   1   |      0
-    ```
+   Truth table
+   ```
+   A  B  C | A.B.C | Y = (A.B.C)'
+   --------+-------+-------------
+   0  0  0 |   0   |      1
+   0  0  1 |   0   |      1
+   0  1  0 |   0   |      1
+   0  1  1 |   0   |      1
+   1  0  0 |   0   |      1
+   1  0  1 |   0   |      1
+   1  1  0 |   0   |      1
+   1  1  1 |   1   |      0
+   ```
 
-    3-input NOR gate, for comparison
-    ```
-       A ---|\
-       B ---| )o--- Y = (A + B + C)'
-       C ---|/
-    ```
-    ```
-    A  B  C | Y = (A+B+C)'
-    --------+-------------
-    0  0  0 |      1
-    0  0  1 |      0
-    0  1  0 |      0
-    0  1  1 |      0
-    1  0  0 |      0
-    1  0  1 |      0
-    1  1  0 |      0
-    1  1  1 |      0
-    ```
-    - The NOR output is 1 only when `all` inputs are 0.
+   3-input NOR gate, for comparison
+   ```
+      A ---|\
+      B ---| )o--- Y = (A + B + C)'
+      C ---|/
+   ```
+   ```
+   A  B  C | Y = (A+B+C)'
+   --------+-------------
+   0  0  0 |      1
+   0  0  1 |      0
+   0  1  0 |      0
+   0  1  1 |      0
+   1  0  0 |      0
+   1  0  1 |      0
+   1  1  0 |      0
+   1  1  1 |      0
+   ```
+   - The NOR output is 1 only when `all` inputs are 0.
 
-    Building a 3-input NAND from 2-input NAND gates
-    ```
-       A ---|\
-            | )o--- (A.B)' --+---|\
-       B ---|/                +--| )o--- A.B ---|\
-                                 |/              | )o--- (A.B.C)'
-                                          C -----|/
-    ```
-    ```
-    G1 = (A.B)' ,  G2 = (G1.G1)' = A.B ,  G3 = (G2.C)' = (A.B.C)'
-    ```
-    - Three 2-input NAND gates give one 3-input NAND.
+   Building a 3-input NAND from 2-input NAND gates
+   ```
+      A ---|\
+           | )o--- (A.B)' --+---|\
+      B ---|/                +--| )o--- A.B ---|\
+                                |/              | )o--- (A.B.C)'
+                                         C -----|/
+   ```
+   ```
+   G1 = (A.B)' ,  G2 = (G1.G1)' = A.B ,  G3 = (G2.C)' = (A.B.C)'
+   ```
+   - Three 2-input NAND gates give one 3-input NAND.
 
 16. **What is Universal gate? NAND and NOR gate কে Universal gate বলা হয় কেন?** *[DMLC Assistant Teacher (ICT) 2021 compact it 827-828 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A `universal gate` is a gate that can build every other logic gate on its own. NAND and NOR are the two universal gates.
 
-    Why they are called universal
-    - Every Boolean function can be written in `sum of products` form, which uses only three operations: `NOT`, `AND` and `OR`.
-    - So a gate that can produce NOT, AND and OR can produce any function at all. NAND and NOR both can, which is exactly what "universal" means.
-    - The reason lies in De Morgan's theorem: `(A.B)' = A' + B'` and `(A+B)' = A'.B'`. Each of these gates therefore contains both an AND-type and an OR-type behaviour together with inversion — the three ingredients needed.
+   Why they are called universal
+   - Every Boolean function can be written in `sum of products` form, which uses only three operations: `NOT`, `AND` and `OR`.
+   - So a gate that can produce NOT, AND and OR can produce any function at all. NAND and NOR both can, which is exactly what "universal" means.
+   - The reason lies in De Morgan's theorem: `(A.B)' = A' + B'` and `(A+B)' = A'.B'`. Each of these gates therefore contains both an AND-type and an OR-type behaviour together with inversion — the three ingredients needed.
 
-    NAND builds all three
-    ```
-    NOT :  A' = (A . A)'                       -> 1 gate
+   NAND builds all three
+   ```
+   NOT :  A' = (A . A)'                       -> 1 gate
 
-       A ---+---|\
-            |   | )o--- A'
-            +---|/
+      A ---+---|\
+           |   | )o--- A'
+           +---|/
 
-    AND :  A.B = ((A.B)')'                      -> 2 gates
+   AND :  A.B = ((A.B)')'                      -> 2 gates
 
-       A ---|\                +---|\
-            | )o--- (A.B)' ---+   | )o--- A.B
-       B ---|/                +---|/
+      A ---|\                +---|\
+           | )o--- (A.B)' ---+   | )o--- A.B
+      B ---|/                +---|/
 
-    OR  :  A+B = (A' . B')'                     -> 3 gates
+   OR  :  A+B = (A' . B')'                     -> 3 gates
 
-       A --+--|\
-           +--| )o-- A' --|\
-                          | )o--- A + B
-       B --+--|\     B' --|/
-           +--| )o--
-    ```
-    ```
-    A  B | A' | B' | (A'.B')'
-    -----+----+----+---------
-    0  0 |  1 |  1 |    0
-    0  1 |  1 |  0 |    1
-    1  0 |  0 |  1 |    1
-    1  1 |  0 |  0 |    1      -> the OR truth table
-    ```
+      A --+--|\
+          +--| )o-- A' --|\
+                         | )o--- A + B
+      B --+--|\     B' --|/
+          +--| )o--
+   ```
+   ```
+   A  B | A' | B' | (A'.B')'
+   -----+----+----+---------
+   0  0 |  1 |  1 |    0
+   0  1 |  1 |  0 |    1
+   1  0 |  0 |  1 |    1
+   1  1 |  0 |  0 |    1      -> the OR truth table
+   ```
 
-    NOR builds all three
-    ```
-    NOT :  A' = (A + A)'                       -> 1 gate
-    OR  :  A+B = ((A+B)')'                      -> 2 gates
-    AND :  A.B = (A' + B')'                     -> 3 gates
-    ```
+   NOR builds all three
+   ```
+   NOT :  A' = (A + A)'                       -> 1 gate
+   OR  :  A+B = ((A+B)')'                      -> 2 gates
+   AND :  A.B = (A' + B')'                     -> 3 gates
+   ```
 
-    A two-level circuit converts with no change
-    ```
-    F = AB + CD = ((AB)' . (CD)')'       AND-OR becomes NAND-NAND
-    ```
+   A two-level circuit converts with no change
+   ```
+   F = AB + CD = ((AB)' . (CD)')'       AND-OR becomes NAND-NAND
+   ```
 
-    Advantages
-    - Only one type of gate needs to be manufactured, so the IC is cheaper and stock control is simpler.
-    - In CMOS a NAND uses 4 transistors while an AND uses 6, so a NAND-only design uses less silicon.
-    - Uniform propagation delay across the circuit, which makes timing easier to analyse.
-    - Spare gates on an IC package can be reused anywhere.
+   Advantages
+   - Only one type of gate needs to be manufactured, so the IC is cheaper and stock control is simpler.
+   - In CMOS a NAND uses 4 transistors while an AND uses 6, so a NAND-only design uses less silicon.
+   - Uniform propagation delay across the circuit, which makes timing easier to analyse.
+   - Spare gates on an IC package can be reused anywhere.
 
 17. **How can you Implement AND, OR and NOT gates using only NAND and NOR gates? What is the main difference between Latch and Flip-flop?** *[BPSC Assistant Programmer (Ministry of Health) 2021 compact it 915 (ET: N/A)]*
 
 Answer: Part 1 — building AND, OR and NOT
 
-    From NAND gates
-    ```
-    NOT :  A' = (A . A)'                        -> 1 gate
+   From NAND gates
+   ```
+   NOT :  A' = (A . A)'                        -> 1 gate
 
-       A ---+---|\
-            |   | )o--- A'
-            +---|/
+      A ---+---|\
+           |   | )o--- A'
+           +---|/
 
-    AND :  A.B = ((A.B)')'                       -> 2 gates
+   AND :  A.B = ((A.B)')'                       -> 2 gates
 
-       A ---|\                +---|\
-            | )o--- (A.B)' ---+   | )o--- A.B
-       B ---|/                +---|/
+      A ---|\                +---|\
+           | )o--- (A.B)' ---+   | )o--- A.B
+      B ---|/                +---|/
 
-    OR  :  A+B = (A' . B')'    [De Morgan]       -> 3 gates
+   OR  :  A+B = (A' . B')'    [De Morgan]       -> 3 gates
 
-       A --+--|\
-           +--| )o-- A' --|\
-                          | )o--- A + B
-       B --+--|\     B' --|/
-           +--| )o--
-    ```
+      A --+--|\
+          +--| )o-- A' --|\
+                         | )o--- A + B
+      B --+--|\     B' --|/
+          +--| )o--
+   ```
 
-    From NOR gates
-    ```
-    NOT :  A' = (A + A)'                        -> 1 gate
-    OR  :  A+B = ((A+B)')'                       -> 2 gates
-    AND :  A.B = (A' + B')'    [De Morgan]       -> 3 gates
-    ```
+   From NOR gates
+   ```
+   NOT :  A' = (A + A)'                        -> 1 gate
+   OR  :  A+B = ((A+B)')'                       -> 2 gates
+   AND :  A.B = (A' + B')'    [De Morgan]       -> 3 gates
+   ```
 
-    | Gate to build | With NAND | With NOR |
-    |---|---|---|
-    | NOT | 1 | 1 |
-    | AND | 2 | 3 |
-    | OR | 3 | 2 |
+   | Gate to build | With NAND | With NOR |
+   |---|---|---|
+   | NOT | 1 | 1 |
+   | AND | 2 | 3 |
+   | OR | 3 | 2 |
 
-    Part 2 — Latch versus Flip-flop
+   Part 2 — Latch versus Flip-flop
 
-    - Both store one bit. The difference is `when` they respond to their inputs.
-    - A `latch` is `level-triggered`: it follows its inputs for as long as the enable line is high. It is transparent during that whole period.
-    - A `flip-flop` is `edge-triggered`: it looks at its inputs only at the instant the clock goes from 0 to 1 (or 1 to 0), and ignores them at every other moment.
+   - Both store one bit. The difference is `when` they respond to their inputs.
+   - A `latch` is `level-triggered`: it follows its inputs for as long as the enable line is high. It is transparent during that whole period.
+   - A `flip-flop` is `edge-triggered`: it looks at its inputs only at the instant the clock goes from 0 to 1 (or 1 to 0), and ignores them at every other moment.
 
-    ```
-       CLK    __|‾‾‾‾‾‾|______|‾‾‾‾‾‾|____
+   ```
+      CLK    __|‾‾‾‾‾‾|______|‾‾‾‾‾‾|____
 
-       Latch  responds during the whole HIGH period  (level)
-                    |<---->|
+      Latch  responds during the whole HIGH period  (level)
+                   |<---->|
 
-       Flip-flop responds only at this instant       (edge)
-                 ^
-    ```
+      Flip-flop responds only at this instant       (edge)
+                ^
+   ```
 
-    | Point | Latch | Flip-flop |
-    |---|---|---|
-    | Triggering | Level (enable high) | Clock edge |
-    | Transparency | Transparent while enabled | Never transparent |
-    | Clock needed | Not necessarily | Yes |
-    | Built from | Cross-coupled gates | Two latches (master-slave) |
-    | Speed and area | Faster, fewer gates | Slower, more gates |
-    | Timing control | Poor — output can change any time | Precise, changes only on the edge |
-    | Used in | Asynchronous circuits, simple storage | Registers, counters, shift registers |
-    | Examples | SR latch, D latch | D, JK, T flip-flop |
+   | Point | Latch | Flip-flop |
+   |---|---|---|
+   | Triggering | Level (enable high) | Clock edge |
+   | Transparency | Transparent while enabled | Never transparent |
+   | Clock needed | Not necessarily | Yes |
+   | Built from | Cross-coupled gates | Two latches (master-slave) |
+   | Speed and area | Faster, fewer gates | Slower, more gates |
+   | Timing control | Poor — output can change any time | Precise, changes only on the edge |
+   | Used in | Asynchronous circuits, simple storage | Registers, counters, shift registers |
+   | Examples | SR latch, D latch | D, JK, T flip-flop |
 
-    - The main practical difference: a flip-flop's output changes at one predictable instant, so many of them can be clocked together in a synchronous system. A latch's output can change at any time while enabled, which causes race conditions in a large design.
+   - The main practical difference: a flip-flop's output changes at one predictable instant, so many of them can be clocked together in a synchronous system. A latch's output can change at any time while enabled, which causes race conditions in a large design.
 
 18. **Make NAND gate using NOR gate.** *[BMA Signal Assistant Engineer (Computer) 2021 compact it 933 (ET: BUET)]*
 
 Answer: A NAND gate needs `4 NOR gates`. The route is De Morgan's theorem.
-    ```
-    NAND :  Y = (A . B)'
-            A . B = (A' + B')'          De Morgan
-       so   Y = ((A' + B')')'
-    ```
-    - The plan: invert both inputs with NOR, NOR them together to get `A.B`, then invert once more.
+  ```
+  NAND :  Y = (A . B)'
+          A . B = (A' + B')'          De Morgan
+     so   Y = ((A' + B')')'
+  ```
+  - The plan: invert both inputs with NOR, NOR them together to get `A.B`, then invert once more.
 
-    Circuit
-    ```
-       A --+--|\
-           +--| )o--- A' -----|\
-              G1              | )o--- G3 = (A' + B')' = A . B ---+
-       B --+--|\         B' --|/                                 |
-           +--| )o---         G3                                 |
-              G2                                                 |
-                                                +----------------+
-                                                |
-                                                +---|\
-                                                |   | )o--- Y = (A.B)'
-                                                +---|/
-                                                   G4
-    ```
-    - As a level list:
-    ```
-    G1 : A' = (A + A)'
-    G2 : B' = (B + B)'
-    G3 : X  = (A' + B')' = A . B
-    G4 : Y  = (X + X)'   = (A.B)'
-    ```
+   Circuit
+   ```
+      A --+--|\
+          +--| )o--- A' -----|\
+             G1              | )o--- G3 = (A' + B')' = A . B ---+
+      B --+--|\         B' --|/                                 |
+          +--| )o---         G3                                 |
+             G2                                                 |
+                                               +----------------+
+                                               |
+                                               +---|\
+                                               |   | )o--- Y = (A.B)'
+                                               +---|/
+                                                  G4
+   ```
+   - As a level list:
+   ```
+   G1 : A' = (A + A)'
+   G2 : B' = (B + B)'
+   G3 : X  = (A' + B')' = A . B
+   G4 : Y  = (X + X)'   = (A.B)'
+   ```
 
-    Truth table
-    ```
-    A  B | A' | B' | G3 = (A'+B')' | Y = G3'
-    -----+----+----+---------------+--------
-    0  0 |  1 |  1 |       0       |    1
-    0  1 |  1 |  0 |       0       |    1
-    1  0 |  0 |  1 |       0       |    1
-    1  1 |  0 |  0 |       1       |    0
-    ```
-    - The output column is exactly the NAND truth table.
+   Truth table
+   ```
+   A  B | A' | B' | G3 = (A'+B')' | Y = G3'
+   -----+----+----+---------------+--------
+   0  0 |  1 |  1 |       0       |    1
+   0  1 |  1 |  0 |       0       |    1
+   1  0 |  0 |  1 |       0       |    1
+   1  1 |  0 |  0 |       1       |    0
+   ```
+   - The output column is exactly the NAND truth table.
 
-    Points to note
-    - A NOR gate with both inputs tied together works as an inverter, since `(A + A)' = A'`.
-    - Four gates is the minimum. The dual result also holds: a NOR gate needs 4 NAND gates, by the same argument.
-    - This construction is the standard proof that NOR is a `universal gate` — if NOR can build NAND, and NAND can build everything, then so can NOR.
+   Points to note
+   - A NOR gate with both inputs tied together works as an inverter, since `(A + A)' = A'`.
+   - Four gates is the minimum. The dual result also holds: a NOR gate needs 4 NAND gates, by the same argument.
+   - This construction is the standard proof that NOR is a `universal gate` — if NOR can build NAND, and NAND can build everything, then so can NOR.
 
 19. **Design 3 input NAND gate and 2 input XOR gate using 2 input NAND gate.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1034 (ET: BUET)]*
 
 Answer: Part 1 — 3-input NAND from 2-input NAND gates
 
-    ```
-    Required : Y = (A . B . C)'
+   ```
+   Required : Y = (A . B . C)'
 
-    Step 1 : G1 = (A . B)'
-    Step 2 : G2 = (G1 . G1)' = G1' = A . B        (NAND used as an inverter)
-    Step 3 : Y  = (G2 . C)'  = (A . B . C)'
-    ```
-    ```
-       A ---|\
-            | )o--- G1 = (A.B)' --+---|\
-       B ---|/                    +---| )o--- G2 = A.B ---|\
-           (G1)                       |/                   | )o--- Y = (A.B.C)'
-                                     (G2)             C ---|/
-                                                          (G3)
-    ```
-    ```
-    A  B  C | G1=(AB)' | G2=AB | Y=(G2.C)'
-    --------+----------+-------+----------
-    0  0  0 |    1     |   0   |    1
-    0  1  1 |    1     |   0   |    1
-    1  1  0 |    0     |   1   |    1
-    1  1  1 |    0     |   1   |    0      -> only this row is 0, correct
-    ```
-    - `3 gates` are needed.
+   Step 1 : G1 = (A . B)'
+   Step 2 : G2 = (G1 . G1)' = G1' = A . B        (NAND used as an inverter)
+   Step 3 : Y  = (G2 . C)'  = (A . B . C)'
+   ```
+   ```
+      A ---|\
+           | )o--- G1 = (A.B)' --+---|\
+      B ---|/                    +---| )o--- G2 = A.B ---|\
+          (G1)                       |/                   | )o--- Y = (A.B.C)'
+                                    (G2)             C ---|/
+                                                         (G3)
+   ```
+   ```
+   A  B  C | G1=(AB)' | G2=AB | Y=(G2.C)'
+   --------+----------+-------+----------
+   0  0  0 |    1     |   0   |    1
+   0  1  1 |    1     |   0   |    1
+   1  1  0 |    0     |   1   |    1
+   1  1  1 |    0     |   1   |    0      -> only this row is 0, correct
+   ```
+   - `3 gates` are needed.
 
-    Part 2 — 2-input XOR from 2-input NAND gates
+   Part 2 — 2-input XOR from 2-input NAND gates
 
-    ```
-    Y = A (+) B = A'B + AB'
+   ```
+   Y = A (+) B = A'B + AB'
 
-    G1 : X  = (A . B)'
-    G2 : Y1 = (A . X)'
-    G3 : Y2 = (B . X)'
-    G4 : Y  = (Y1 . Y2)'
-    ```
-    ```
-       A ---+-------------------|\
-            |                   | )o--- Y1 = (A.X)' --+
-            |         +---------|/                    |
-            |         |        (G2)                   |---|\
-            +---|\    |                                   | )o--- Y = A(+)B
-                | )o--+--- X = (A.B)'                 |---|/
-            +---|/    |                               |  (G4)
-            |  (G1)   |                               |
-       B ---+---------+--------|\                     |
-                               | )o--- Y2 = (B.X)' ---+
-       B -----------------------|/
-                               (G3)
-    ```
+   G1 : X  = (A . B)'
+   G2 : Y1 = (A . X)'
+   G3 : Y2 = (B . X)'
+   G4 : Y  = (Y1 . Y2)'
+   ```
+   ```
+      A ---+-------------------|\
+           |                   | )o--- Y1 = (A.X)' --+
+           |         +---------|/                    |
+           |         |        (G2)                   |---|\
+           +---|\    |                                   | )o--- Y = A(+)B
+               | )o--+--- X = (A.B)'                 |---|/
+           +---|/    |                               |  (G4)
+           |  (G1)   |                               |
+      B ---+---------+--------|\                     |
+                              | )o--- Y2 = (B.X)' ---+
+      B -----------------------|/
+                              (G3)
+   ```
 
-    Proof
-    ```
-    Y1' = A.X = A(AB)' = A(A'+B') = AB'
-    Y2' = B.X = B(AB)' = B(A'+B') = A'B
-    Y   = (Y1.Y2)' = Y1' + Y2' = AB' + A'B = A (+) B
-    ```
-    ```
-    A  B | X=(AB)' | Y1 | Y2 | Y
-    -----+---------+----+----+---
-    0  0 |    1    |  1 |  1 | 0
-    0  1 |    1    |  1 |  0 | 1
-    1  0 |    1    |  0 |  1 | 1
-    1  1 |    0    |  1 |  1 | 0
-    ```
-    - `4 gates` are needed, and four is the minimum for XOR.
+   Proof
+   ```
+   Y1' = A.X = A(AB)' = A(A'+B') = AB'
+   Y2' = B.X = B(AB)' = B(A'+B') = A'B
+   Y   = (Y1.Y2)' = Y1' + Y2' = AB' + A'B = A (+) B
+   ```
+   ```
+   A  B | X=(AB)' | Y1 | Y2 | Y
+   -----+---------+----+----+---
+   0  0 |    1    |  1 |  1 | 0
+   0  1 |    1    |  1 |  0 | 1
+   1  0 |    1    |  0 |  1 | 1
+   1  1 |    0    |  1 |  1 | 0
+   ```
+   - `4 gates` are needed, and four is the minimum for XOR.
 
-    - Total for the whole question: 3 NAND gates for the 3-input NAND and 4 NAND gates for the XOR.
+   - Total for the whole question: 3 NAND gates for the 3-input NAND and 4 NAND gates for the XOR.
 
 20. **How will realize a AND gate and OR gate using CMOS NAND and NOR gate?** *[Bangladesh Bank Assistant Maintenance Engineer 2019 compact it 1051-1052 (ET: BUET)]*
 
 Answer: In CMOS the natural gates are the `inverting` ones — NAND and NOR — because a CMOS gate is built as a pull-up network of PMOS transistors and a pull-down network of NMOS transistors, and that structure always inverts. AND and OR are therefore made by adding an `inverter` at the output.
 
-    AND gate from a CMOS NAND — 2 stages
-    ```
-       A ---|\                   +---|\
-            | )o--- (A.B)' ------+   | )o--- Y = A . B
-       B ---|/                   +---|/
-          CMOS NAND                CMOS inverter
-          (4 transistors)          (2 transistors)
-    ```
-    ```
-    Y = ((A . B)')' = A . B
-    ```
-    - The inverter can be a separate CMOS inverter, or a NAND gate with both inputs tied together, since `(X.X)' = X'`.
-    - Transistor count: 4 + 2 = `6 transistors`.
+   AND gate from a CMOS NAND — 2 stages
+   ```
+      A ---|\                   +---|\
+           | )o--- (A.B)' ------+   | )o--- Y = A . B
+      B ---|/                   +---|/
+         CMOS NAND                CMOS inverter
+         (4 transistors)          (2 transistors)
+   ```
+   ```
+   Y = ((A . B)')' = A . B
+   ```
+   - The inverter can be a separate CMOS inverter, or a NAND gate with both inputs tied together, since `(X.X)' = X'`.
+   - Transistor count: 4 + 2 = `6 transistors`.
 
-    OR gate from a CMOS NOR — 2 stages
-    ```
-       A ---|\                   +---|\
-            | )o--- (A+B)' ------+   | )o--- Y = A + B
-       B ---|/                   +---|/
-          CMOS NOR                 CMOS inverter
-          (4 transistors)          (2 transistors)
-    ```
-    ```
-    Y = ((A + B)')' = A + B
-    ```
-    - Transistor count: 4 + 2 = `6 transistors`.
+   OR gate from a CMOS NOR — 2 stages
+   ```
+      A ---|\                   +---|\
+           | )o--- (A+B)' ------+   | )o--- Y = A + B
+      B ---|/                   +---|/
+         CMOS NOR                 CMOS inverter
+         (4 transistors)          (2 transistors)
+   ```
+   ```
+   Y = ((A + B)')' = A + B
+   ```
+   - Transistor count: 4 + 2 = `6 transistors`.
 
-    Why CMOS has no direct AND or OR gate
-    ```
-    CMOS NAND (2-input)                CMOS NOR (2-input)
+   Why CMOS has no direct AND or OR gate
+   ```
+   CMOS NAND (2-input)                CMOS NOR (2-input)
 
-          Vdd                                Vdd
-           |                                  |
-       +---+---+                              A---| PMOS
-       |       |                              |
-       A       B   (PMOS in PARALLEL)         B---| PMOS   (PMOS in SERIES)
-       |       |                              |
-       +---+---+                              +--- Y
-           |                                  |
-           Y                              +---+---+
-           |                              |       |
-           A  (NMOS in SERIES)            A       B  (NMOS in PARALLEL)
-           |                              |       |
-           B                              +---+---+
-           |                                  |
-          GND                                GND
-    ```
-    - The PMOS pull-up network conducts when the input is LOW, and the NMOS pull-down network conducts when the input is HIGH. This arrangement can only produce an inverted output, which is why NAND and NOR are the primitive CMOS gates.
+         Vdd                                Vdd
+          |                                  |
+      +---+---+                              A---| PMOS
+      |       |                              |
+      A       B   (PMOS in PARALLEL)         B---| PMOS   (PMOS in SERIES)
+      |       |                              |
+      +---+---+                              +--- Y
+          |                                  |
+          Y                              +---+---+
+          |                              |       |
+          A  (NMOS in SERIES)            A       B  (NMOS in PARALLEL)
+          |                              |       |
+          B                              +---+---+
+          |                                  |
+         GND                                GND
+   ```
+   - The PMOS pull-up network conducts when the input is LOW, and the NMOS pull-down network conducts when the input is HIGH. This arrangement can only produce an inverted output, which is why NAND and NOR are the primitive CMOS gates.
 
-    Truth tables
-    ```
-    A  B | (A.B)' | AND   |  (A+B)' | OR
-    -----+--------+-----  +---------+----
-    0  0 |   1    |  0    |    1    | 0
-    0  1 |   1    |  0    |    0    | 1
-    1  0 |   1    |  0    |    0    | 1
-    1  1 |   0    |  1    |    0    | 1
-    ```
+   Truth tables
+   ```
+   A  B | (A.B)' | AND   |  (A+B)' | OR
+   -----+--------+-----  +---------+----
+   0  0 |   1    |  0    |    1    | 0
+   0  1 |   1    |  0    |    0    | 1
+   1  0 |   1    |  0    |    0    | 1
+   1  1 |   0    |  1    |    0    | 1
+   ```
 
-    - Practical point: because AND and OR each cost an extra inverter stage, CMOS designers keep circuits in NAND/NOR form wherever possible. NAND is usually preferred over NOR, since its series transistors are the faster n-channel type, while a NOR puts the slower p-channel transistors in series.
+   - Practical point: because AND and OR each cost an extra inverter stage, CMOS designers keep circuits in NAND/NOR form wherever possible. NAND is usually preferred over NOR, since its series transistors are the faster n-channel type, while a NOR puts the slower p-channel transistors in series.
 
 21. **(খ) Universal Gate কাকে বলে? Universal Gate-এর সার্বজনীনতা প্রমাণ করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1074 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A `universal gate` is a gate that can build every other logic gate by itself. `NAND` and `NOR` are the two universal gates.
 
-    - The reason: any Boolean function can be written in `sum of products` form, which uses only `NOT`, `AND` and `OR`. A gate that produces those three can therefore produce any function.
+   - The reason: any Boolean function can be written in `sum of products` form, which uses only `NOT`, `AND` and `OR`. A gate that produces those three can therefore produce any function.
 
-    Proof of universality — NAND
+   Proof of universality — NAND
 
-    (a) NOT — 1 gate
-    ```
-       A ---+---|\
-            |   | )o--- A'                  A' = (A . A)'
-            +---|/
-    ```
-    ```
-    A | (A.A)'
-    --+-------
-    0 |   1
-    1 |   0        -> the NOT truth table
-    ```
+   (a) NOT — 1 gate
+   ```
+      A ---+---|\
+           |   | )o--- A'                  A' = (A . A)'
+           +---|/
+   ```
+   ```
+   A | (A.A)'
+   --+-------
+   0 |   1
+   1 |   0        -> the NOT truth table
+   ```
 
-    (b) AND — 2 gates
-    ```
-       A ---|\                +---|\
-            | )o--- (A.B)' ---+   | )o--- A.B      A.B = ((A.B)')'
-       B ---|/                +---|/
-    ```
-    ```
-    A  B | (A.B)' | ((A.B)')'
-    -----+--------+----------
-    0  0 |   1    |    0
-    0  1 |   1    |    0
-    1  0 |   1    |    0
-    1  1 |   0    |    1       -> the AND truth table
-    ```
+   (b) AND — 2 gates
+   ```
+      A ---|\                +---|\
+           | )o--- (A.B)' ---+   | )o--- A.B      A.B = ((A.B)')'
+      B ---|/                +---|/
+   ```
+   ```
+   A  B | (A.B)' | ((A.B)')'
+   -----+--------+----------
+   0  0 |   1    |    0
+   0  1 |   1    |    0
+   1  0 |   1    |    0
+   1  1 |   0    |    1       -> the AND truth table
+   ```
 
-    (c) OR — 3 gates
-    ```
-       A --+--|\
-           +--| )o-- A' --|\
-                          | )o--- A + B      A+B = (A'.B')'   [De Morgan]
-       B --+--|\     B' --|/
-           +--| )o--
-    ```
-    ```
-    A  B | A' | B' | (A'.B')'
-    -----+----+----+---------
-    0  0 |  1 |  1 |    0
-    0  1 |  1 |  0 |    1
-    1  0 |  0 |  1 |    1
-    1  1 |  0 |  0 |    1      -> the OR truth table
-    ```
-    - NAND produces NOT, AND and OR, so NAND is universal.
+   (c) OR — 3 gates
+   ```
+      A --+--|\
+          +--| )o-- A' --|\
+                         | )o--- A + B      A+B = (A'.B')'   [De Morgan]
+      B --+--|\     B' --|/
+          +--| )o--
+   ```
+   ```
+   A  B | A' | B' | (A'.B')'
+   -----+----+----+---------
+   0  0 |  1 |  1 |    0
+   0  1 |  1 |  0 |    1
+   1  0 |  0 |  1 |    1
+   1  1 |  0 |  0 |    1      -> the OR truth table
+   ```
+   - NAND produces NOT, AND and OR, so NAND is universal.
 
-    Proof of universality — NOR
-    ```
-    NOT :  A' = (A + A)'                    -> 1 gate
-    OR  :  A+B = ((A+B)')'                   -> 2 gates
-    AND :  A.B = (A' + B')'  [De Morgan]     -> 3 gates
-    ```
-    ```
-    A  B | A' | B' | (A'+B')'
-    -----+----+----+---------
-    0  0 |  1 |  1 |    0
-    0  1 |  1 |  0 |    0
-    1  0 |  0 |  1 |    0
-    1  1 |  0 |  0 |    1      -> the AND truth table
-    ```
-    - NOR produces all three as well, so NOR is universal.
+   Proof of universality — NOR
+   ```
+   NOT :  A' = (A + A)'                    -> 1 gate
+   OR  :  A+B = ((A+B)')'                   -> 2 gates
+   AND :  A.B = (A' + B')'  [De Morgan]     -> 3 gates
+   ```
+   ```
+   A  B | A' | B' | (A'+B')'
+   -----+----+----+---------
+   0  0 |  1 |  1 |    0
+   0  1 |  1 |  0 |    0
+   1  0 |  0 |  1 |    0
+   1  1 |  0 |  0 |    1      -> the AND truth table
+   ```
+   - NOR produces all three as well, so NOR is universal.
 
-    The general conversion
-    ```
-    Any function -> SOP -> two-level AND-OR circuit
-    F = AB + CD = ((AB)' . (CD)')'      -> a pure NAND-NAND circuit
-    ```
-    - By duality, a product-of-sums (OR-AND) circuit becomes NOR-NOR the same way, with no extra gates.
+   The general conversion
+   ```
+   Any function -> SOP -> two-level AND-OR circuit
+   F = AB + CD = ((AB)' . (CD)')'      -> a pure NAND-NAND circuit
+   ```
+   - By duality, a product-of-sums (OR-AND) circuit becomes NOR-NOR the same way, with no extra gates.
 
 22. **What do you understand by universality of logic gate? Prove universality of NOR logic gate.** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1280 (ET: N/A)]*
 
@@ -1401,63 +1401,63 @@ Answer: Universality of a logic gate
     - The reason it is possible: every Boolean function can be written in `sum of products` form, which uses only three operations — `NOT`, `AND` and `OR`. If one gate can produce those three, it can produce anything.
     - Only `NAND` and `NOR` have this property. AND, OR and XOR do not — none of them can produce inversion on its own.
 
-    Proof of universality for NOR
+   Proof of universality for NOR
 
-    (a) NOT from NOR — 1 gate
-    ```
-       A ---+---|\
-            |   | )o--- A'                A' = (A + A)'
-            +---|/
-    ```
-    ```
-    A | (A + A)'
-    --+---------
-    0 |    1
-    1 |    0        -> the NOT truth table
-    ```
+   (a) NOT from NOR — 1 gate
+   ```
+      A ---+---|\
+           |   | )o--- A'                A' = (A + A)'
+           +---|/
+   ```
+   ```
+   A | (A + A)'
+   --+---------
+   0 |    1
+   1 |    0        -> the NOT truth table
+   ```
 
-    (b) OR from NOR — 2 gates
-    ```
-       A ---|\                +---|\
-            | )o--- (A+B)' ---+   | )o--- A + B      A+B = ((A+B)')'
-       B ---|/                +---|/
-    ```
-    ```
-    A  B | (A+B)' | ((A+B)')'
-    -----+--------+----------
-    0  0 |   1    |     0
-    0  1 |   0    |     1
-    1  0 |   0    |     1
-    1  1 |   0    |     1      -> the OR truth table
-    ```
+   (b) OR from NOR — 2 gates
+   ```
+      A ---|\                +---|\
+           | )o--- (A+B)' ---+   | )o--- A + B      A+B = ((A+B)')'
+      B ---|/                +---|/
+   ```
+   ```
+   A  B | (A+B)' | ((A+B)')'
+   -----+--------+----------
+   0  0 |   1    |     0
+   0  1 |   0    |     1
+   1  0 |   0    |     1
+   1  1 |   0    |     1      -> the OR truth table
+   ```
 
-    (c) AND from NOR — 3 gates
-    ```
-       A --+--|\
-           +--| )o-- A' --|\
-                          | )o--- A . B      A.B = (A' + B')'  [De Morgan]
-       B --+--|\     B' --|/
-           +--| )o--
-    ```
-    ```
-    A  B | A' | B' | A'+B' | (A'+B')'
-    -----+----+----+-------+---------
-    0  0 |  1 |  1 |   1   |    0
-    0  1 |  1 |  0 |   1   |    0
-    1  0 |  0 |  1 |   1   |    0
-    1  1 |  0 |  0 |   0   |    1      -> the AND truth table
-    ```
+   (c) AND from NOR — 3 gates
+   ```
+      A --+--|\
+          +--| )o-- A' --|\
+                         | )o--- A . B      A.B = (A' + B')'  [De Morgan]
+      B --+--|\     B' --|/
+          +--| )o--
+   ```
+   ```
+   A  B | A' | B' | A'+B' | (A'+B')'
+   -----+----+----+-------+---------
+   0  0 |  1 |  1 |   1   |    0
+   0  1 |  1 |  0 |   1   |    0
+   1  0 |  0 |  1 |   1   |    0
+   1  1 |  0 |  0 |   0   |    1      -> the AND truth table
+   ```
 
-    - NOR produces NOT, OR and AND, so NOR alone is `functionally complete` — it is a universal gate.
+   - NOR produces NOT, OR and AND, so NOR alone is `functionally complete` — it is a universal gate.
 
-    The general conversion
-    ```
-    Any function -> product of sums -> two-level OR-AND circuit
-    F = (A+B)(C+D) = ((A+B)' + (C+D)')'      -> a pure NOR-NOR circuit
-    ```
-    - The structure does not change: every OR becomes a NOR and the final AND becomes a NOR. The same argument with De Morgan's other form turns an AND-OR circuit into NAND-NAND.
+   The general conversion
+   ```
+   Any function -> product of sums -> two-level OR-AND circuit
+   F = (A+B)(C+D) = ((A+B)' + (C+D)')'      -> a pure NOR-NOR circuit
+   ```
+   - The structure does not change: every OR becomes a NOR and the final AND becomes a NOR. The same argument with De Morgan's other form turns an AND-OR circuit into NAND-NAND.
 
-    - Practical value: a whole chip can be fabricated from one repeated cell. NOR was the gate of choice in early RTL logic; CMOS designs prefer NAND, because its series transistors are the faster n-channel type.
+   - Practical value: a whole chip can be fabricated from one repeated cell. NOR was the gate of choice in early RTL logic; CMOS designs prefer NAND, because its series transistors are the faster n-channel type.
 
 ### Basic Logic Gates, Boolean Circuits & Digital Fundamentals (12)
 
@@ -1826,115 +1826,115 @@ Answer: The expression is
 7. **$Y = A \cdot B + \overline{(A \cdot B)}$** *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 compact it 563 (ET: BUET)]*
 
 Answer: The expression is
-    ```
-    Y = A.B + (A.B)'
-    ```
+  ```
+  Y = A.B + (A.B)'
+  ```
 
-    Simplification
-    ```
-    Let X = A.B
+   Simplification
+   ```
+   Let X = A.B
 
-    Y = X + X'
-    Y = 1                    complement law :  X + X' = 1  for any X
-    ```
-    - The output is `always 1`, no matter what A and B are. Such a function is called a `tautology`, and the circuit is a `constant 1` generator.
+   Y = X + X'
+   Y = 1                    complement law :  X + X' = 1  for any X
+   ```
+   - The output is `always 1`, no matter what A and B are. Such a function is called a `tautology`, and the circuit is a `constant 1` generator.
 
-    Truth table
-    ```
-    A  B | A.B | (A.B)' | Y = A.B + (A.B)'
-    -----+-----+--------+-----------------
-    0  0 |  0  |   1    |        1
-    0  1 |  0  |   1    |        1
-    1  0 |  0  |   1    |        1
-    1  1 |  1  |   0    |        1
-    ```
+   Truth table
+   ```
+   A  B | A.B | (A.B)' | Y = A.B + (A.B)'
+   -----+-----+--------+-----------------
+   0  0 |  0  |   1    |        1
+   0  1 |  0  |   1    |        1
+   1  0 |  0  |   1    |        1
+   1  1 |  1  |   0    |        1
+   ```
 
-    Logic circuit as written
-    ```
-       A ---+---|\
-            |   | )--- A.B -------------|\
-       B ---+---|/                      | )--- Y = 1
-            |                           |/
-            +---|\                     (OR)
-            |   | )o--- (A.B)' ---------+
-            +---|/
-    ```
+   Logic circuit as written
+   ```
+      A ---+---|\
+           |   | )--- A.B -------------|\
+      B ---+---|/                      | )--- Y = 1
+           |                           |/
+           +---|\                     (OR)
+           |   | )o--- (A.B)' ---------+
+           +---|/
+   ```
 
-    Simplified circuit
-    ```
-       Y = 1        (tie the output line to logic HIGH / Vcc)
-    ```
+   Simplified circuit
+   ```
+      Y = 1        (tie the output line to logic HIGH / Vcc)
+   ```
 
-    Points to note
-    - The whole circuit can be removed and replaced by a permanent connection to logic 1. This is the practical value of Boolean simplification: two gates and an inverter reduce to a wire.
-    - The same law in its dual form gives `X . X' = 0`, a constant 0 circuit.
-    - A common exam trap is to read the expression as `A.B + A'.B'`, which is `XNOR`, not a constant. Note carefully whether the bar covers the whole product `(A.B)'` or each variable separately.
+   Points to note
+   - The whole circuit can be removed and replaced by a permanent connection to logic 1. This is the practical value of Boolean simplification: two gates and an inverter reduce to a wire.
+   - The same law in its dual form gives `X . X' = 0`, a constant 0 circuit.
+   - A common exam trap is to read the expression as `A.B + A'.B'`, which is `XNOR`, not a constant. Note carefully whether the bar covers the whole product `(A.B)'` or each variable separately.
 
 8. **Define basic logical operations with examples. (AND, OR, NOT)** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 667 (ET: N/A)]*
 
 Answer: A `logic gate` is an electronic circuit that takes one or more binary inputs and gives one binary output, following a rule of Boolean algebra. `AND`, `OR` and `NOT` are the three basic operations; every other gate is built from them.
 
-    AND — logical multiplication
-    - Output is 1 only when `all` inputs are 1.
-    ```
-    Y = A . B      (also written AB or A AND B)
+   AND — logical multiplication
+   - Output is 1 only when `all` inputs are 1.
+   ```
+   Y = A . B      (also written AB or A AND B)
 
-       A ---|‾‾\
-            |   )--- Y
-       B ---|__/
-    ```
-    ```
-    A  B | Y = A.B
-    -----+--------
-    0  0 |   0
-    0  1 |   0
-    1  0 |   0
-    1  1 |   1
-    ```
-    - Example: a car buzzer sounds only when the key is in `AND` the door is open. In a circuit, two switches in `series`.
+      A ---|‾‾\
+           |   )--- Y
+      B ---|__/
+   ```
+   ```
+   A  B | Y = A.B
+   -----+--------
+   0  0 |   0
+   0  1 |   0
+   1  0 |   0
+   1  1 |   1
+   ```
+   - Example: a car buzzer sounds only when the key is in `AND` the door is open. In a circuit, two switches in `series`.
 
-    OR — logical addition
-    - Output is 1 when `any` input is 1.
-    ```
-    Y = A + B      (also written A OR B)
+   OR — logical addition
+   - Output is 1 when `any` input is 1.
+   ```
+   Y = A + B      (also written A OR B)
 
-       A ---|\
-            | )--- Y
-       B ---|/
-    ```
-    ```
-    A  B | Y = A+B
-    -----+--------
-    0  0 |   0
-    0  1 |   1
-    1  0 |   1
-    1  1 |   1
-    ```
-    - Example: a room light controlled from two switches — either one turns it on. In a circuit, two switches in `parallel`.
+      A ---|\
+           | )--- Y
+      B ---|/
+   ```
+   ```
+   A  B | Y = A+B
+   -----+--------
+   0  0 |   0
+   0  1 |   1
+   1  0 |   1
+   1  1 |   1
+   ```
+   - Example: a room light controlled from two switches — either one turns it on. In a circuit, two switches in `parallel`.
 
-    NOT — logical complement (inverter)
-    - Output is the opposite of the input. It has exactly one input.
-    ```
-    Y = A'        (also written Ā or NOT A)
+   NOT — logical complement (inverter)
+   - Output is the opposite of the input. It has exactly one input.
+   ```
+   Y = A'        (also written Ā or NOT A)
 
-       A ---|>o--- Y
-    ```
-    ```
-    A | Y = A'
-    --+--------
-    0 |   1
-    1 |   0
-    ```
-    - Example: an alarm that sounds when a sensor is `not` detecting.
+      A ---|>o--- Y
+   ```
+   ```
+   A | Y = A'
+   --+--------
+   0 |   1
+   1 |   0
+   ```
+   - Example: an alarm that sounds when a sensor is `not` detecting.
 
-    Laws worth quoting
-    ```
-    AND : A.0 = 0    A.1 = A    A.A = A    A.A' = 0
-    OR  : A+0 = A    A+1 = 1    A+A = A    A+A' = 1
-    NOT : (A')' = A
-    ```
+   Laws worth quoting
+   ```
+   AND : A.0 = 0    A.1 = A    A.A = A    A.A' = 0
+   OR  : A+0 = A    A+1 = 1    A+A = A    A+A' = 1
+   NOT : (A')' = A
+   ```
 
-    - These three are `functionally complete`: any Boolean function can be written with them alone. That is why NAND and NOR are called universal — each can produce all three by itself.
+   - These three are `functionally complete`: any Boolean function can be written with them alone. That is why NAND and NOR are called universal — each can produce all three by itself.
 
    The gates and what they do
    ![The standard logic gate symbols — AND, OR, NOT, NAND, NOR, XOR and XNOR — each drawn with its Boolean expression and its truth table beside it](images/logic-gates-gfg.webp)
@@ -1945,78 +1945,78 @@ Answer: A `logic gate` is an electronic circuit that takes one or more binary in
 
 Answer: (Answered in English, as required for IT topics.) A `logic gate` is an electronic circuit that takes one or more binary inputs (0 or 1) and gives one binary output, following a rule of Boolean algebra. Gates are the basic building blocks of every digital circuit — adders, registers, memories and processors are all made of them.
 
-    - 0 and 1 are represented by two voltage levels, typically 0 V and +5 V (or +3.3 V), so a gate is really a switching circuit built from transistors.
+   - 0 and 1 are represented by two voltage levels, typically 0 V and +5 V (or +3.3 V), so a gate is really a switching circuit built from transistors.
 
-    Basic logic gates — there are `three`
-    ```
-    AND, OR, NOT
-    ```
-    - They are called basic because they match the three fundamental operations of Boolean algebra, and every other gate is built from them.
+   Basic logic gates — there are `three`
+   ```
+   AND, OR, NOT
+   ```
+   - They are called basic because they match the three fundamental operations of Boolean algebra, and every other gate is built from them.
 
-    AND gate
-    ```
-    Y = A . B          output 1 only when ALL inputs are 1
+   AND gate
+   ```
+   Y = A . B          output 1 only when ALL inputs are 1
 
-       A ---|‾‾\
-            |   )--- Y            like two switches in SERIES
-       B ---|__/
-    ```
-    ```
-    A  B | Y
-    -----+---
-    0  0 | 0
-    0  1 | 0
-    1  0 | 0
-    1  1 | 1
-    ```
+      A ---|‾‾\
+           |   )--- Y            like two switches in SERIES
+      B ---|__/
+   ```
+   ```
+   A  B | Y
+   -----+---
+   0  0 | 0
+   0  1 | 0
+   1  0 | 0
+   1  1 | 1
+   ```
 
-    OR gate
-    ```
-    Y = A + B          output 1 when ANY input is 1
+   OR gate
+   ```
+   Y = A + B          output 1 when ANY input is 1
 
-       A ---|\
-            | )--- Y              like two switches in PARALLEL
-       B ---|/
-    ```
-    ```
-    A  B | Y
-    -----+---
-    0  0 | 0
-    0  1 | 1
-    1  0 | 1
-    1  1 | 1
-    ```
+      A ---|\
+           | )--- Y              like two switches in PARALLEL
+      B ---|/
+   ```
+   ```
+   A  B | Y
+   -----+---
+   0  0 | 0
+   0  1 | 1
+   1  0 | 1
+   1  1 | 1
+   ```
 
-    NOT gate (inverter)
-    ```
-    Y = A'             output is the opposite of the input; one input only
+   NOT gate (inverter)
+   ```
+   Y = A'             output is the opposite of the input; one input only
 
-       A ---|>o--- Y
-    ```
-    ```
-    A | Y
-    --+---
-    0 | 1
-    1 | 0
-    ```
+      A ---|>o--- Y
+   ```
+   ```
+   A | Y
+   --+---
+   0 | 1
+   1 | 0
+   ```
 
-    The other gates, built from these
-    ```
-    NAND : Y = (A.B)'      AND followed by NOT      universal gate
-    NOR  : Y = (A+B)'      OR followed by NOT       universal gate
-    XOR  : Y = A'B + AB'   output 1 when inputs DIFFER
-    XNOR : Y = (A(+)B)'    output 1 when inputs are the SAME
-    ```
-    ```
-    A  B | AND | OR | NAND | NOR | XOR | XNOR
-    -----+-----+----+------+-----+-----+-----
-    0  0 |  0  | 0  |  1   |  1  |  0  |  1
-    0  1 |  0  | 1  |  1   |  0  |  1  |  0
-    1  0 |  0  | 1  |  1   |  0  |  1  |  0
-    1  1 |  1  | 1  |  0   |  0  |  0  |  1
-    ```
+   The other gates, built from these
+   ```
+   NAND : Y = (A.B)'      AND followed by NOT      universal gate
+   NOR  : Y = (A+B)'      OR followed by NOT       universal gate
+   XOR  : Y = A'B + AB'   output 1 when inputs DIFFER
+   XNOR : Y = (A(+)B)'    output 1 when inputs are the SAME
+   ```
+   ```
+   A  B | AND | OR | NAND | NOR | XOR | XNOR
+   -----+-----+----+------+-----+-----+-----
+   0  0 |  0  | 0  |  1   |  1  |  0  |  1
+   0  1 |  0  | 1  |  1   |  0  |  1  |  0
+   1  0 |  0  | 1  |  1   |  0  |  1  |  0
+   1  1 |  1  | 1  |  0   |  0  |  0  |  1
+   ```
 
-    - The three basic gates are `functionally complete`: any Boolean function can be built from them alone. NAND and NOR are called `universal` because each one by itself can produce all three.
+   - The three basic gates are `functionally complete`: any Boolean function can be built from them alone. NAND and NOR are called `universal` because each one by itself can produce all three.
 
    গেইটগুলোর প্রতীক ও সত্যক সারণি
    ![Logic gate symbols for AND, OR, NOT, NAND, NOR, XOR and XNOR together with their Boolean expressions and truth tables](images/logic-gates-gfg.webp)
@@ -2026,149 +2026,149 @@ Answer: (Answered in English, as required for IT topics.) A `logic gate` is an e
 10. **Draw a circuit to relaise the following expression using AND, OR gates and inverter: $F = \bar{A}BC + A\bar{B}C + AB\bar{C}$** *[Sonali & Janata Bank Officer (IT/ICT) 2019 compact it 1104 (ET: AUST)]*
 
 Answer: The function is
-    ```
-    F = A'BC + AB'C + ABC'
-    ```
-    - Three product terms, each with three variables. The output is 1 when `exactly two` of the three inputs are 1.
+  ```
+  F = A'BC + AB'C + ABC'
+  ```
+  - Three product terms, each with three variables. The output is 1 when `exactly two` of the three inputs are 1.
 
-    Truth table
-    ```
-    A  B  C | F
-    --------+---
-    0  0  0 | 0
-    0  0  1 | 0
-    0  1  0 | 0
-    0  1  1 | 1     <- A'BC
-    1  0  0 | 0
-    1  0  1 | 1     <- AB'C
-    1  1  0 | 1     <- ABC'
-    1  1  1 | 0
-    ```
-    - The K-map has no adjacent 1s that can be grouped, so the expression is `already minimal`. It must be built as it stands.
+   Truth table
+   ```
+   A  B  C | F
+   --------+---
+   0  0  0 | 0
+   0  0  1 | 0
+   0  1  0 | 0
+   0  1  1 | 1     <- A'BC
+   1  0  0 | 0
+   1  0  1 | 1     <- AB'C
+   1  1  0 | 1     <- ABC'
+   1  1  1 | 0
+   ```
+   - The K-map has no adjacent 1s that can be grouped, so the expression is `already minimal`. It must be built as it stands.
 
-    Circuit using AND, OR and inverters
-    ```
-       A ---+--|>o--- A' ---|‾‾\
-            |               |   )--- A'BC ---+
-       B ---+---------------|   |            |
-            |          C ---|__/             |
-            |                                |
-            |               |‾‾\             |
-            +---------------|   |            |---|\
-       B ---+--|>o--- B' ---|   )--- AB'C ---+   | )--- F
-            |          C ---|__/             |   |/
-            |                                |  (3-input OR)
-            |               |‾‾\             |
-            +---------------|   |            |
-       B ---+---------------|   )--- ABC' ---+
-                            |__/
-       C ------|>o--- C' ---+
-    ```
+   Circuit using AND, OR and inverters
+   ```
+      A ---+--|>o--- A' ---|‾‾\
+           |               |   )--- A'BC ---+
+      B ---+---------------|   |            |
+           |          C ---|__/             |
+           |                                |
+           |               |‾‾\             |
+           +---------------|   |            |---|\
+      B ---+--|>o--- B' ---|   )--- AB'C ---+   | )--- F
+           |          C ---|__/             |   |/
+           |                                |  (3-input OR)
+           |               |‾‾\             |
+           +---------------|   |            |
+      B ---+---------------|   )--- ABC' ---+
+                           |__/
+      C ------|>o--- C' ---+
+   ```
 
-    Gate count
-    ```
-    3 inverters      : A' , B' , C'
-    3 AND gates      : 3-input, one per product term
-    1 OR gate        : 3-input, to sum the three terms
-    -----------------------------------------------
-    7 gates in total
-    ```
+   Gate count
+   ```
+   3 inverters      : A' , B' , C'
+   3 AND gates      : 3-input, one per product term
+   1 OR gate        : 3-input, to sum the three terms
+   -----------------------------------------------
+   7 gates in total
+   ```
 
-    Signal path, term by term
-    ```
-    Term 1 : A' , B , C  ---> AND ---> A'BC
-    Term 2 : A , B' , C  ---> AND ---> AB'C
-    Term 3 : A , B , C'  ---> AND ---> ABC'
-    All three ------------> OR -----> F
-    ```
+   Signal path, term by term
+   ```
+   Term 1 : A' , B , C  ---> AND ---> A'BC
+   Term 2 : A , B' , C  ---> AND ---> AB'C
+   Term 3 : A , B , C'  ---> AND ---> ABC'
+   All three ------------> OR -----> F
+   ```
 
-    - Points to note: this is the standard `two-level AND-OR` (SOP) realisation — inverters first, then one AND per product term, then a single OR. Because the expression cannot be simplified, seven gates is the minimum for this form. If NAND-only implementation were asked, the same structure would be used with every AND and the OR replaced by NAND.
+   - Points to note: this is the standard `two-level AND-OR` (SOP) realisation — inverters first, then one AND per product term, then a single OR. Because the expression cannot be simplified, seven gates is the minimum for this form. If NAND-only implementation were asked, the same structure would be used with every AND and the OR replaced by NAND.
 
 11. **Describe the seven basic logic gates and show their truth table.** *[Combined Bank Senior Officer (IT/ICT) 2019 compact it 1113 (ET: DU)]*
 
 Answer: A `logic gate` takes one or more binary inputs and gives one binary output following a Boolean rule. There are seven commonly used gates: three basic, two universal and two derived.
 
-    1. AND gate
-    ```
-    Y = A.B        output 1 only when ALL inputs are 1
+   1. AND gate
+   ```
+   Y = A.B        output 1 only when ALL inputs are 1
 
-       A ---|‾‾\
-            |   )--- Y
-       B ---|__/
-    ```
+      A ---|‾‾\
+           |   )--- Y
+      B ---|__/
+   ```
 
-    2. OR gate
-    ```
-    Y = A+B        output 1 when ANY input is 1
+   2. OR gate
+   ```
+   Y = A+B        output 1 when ANY input is 1
 
-       A ---|\
-            | )--- Y
-       B ---|/
-    ```
+      A ---|\
+           | )--- Y
+      B ---|/
+   ```
 
-    3. NOT gate (inverter)
-    ```
-    Y = A'         output is the opposite of the input; single input
+   3. NOT gate (inverter)
+   ```
+   Y = A'         output is the opposite of the input; single input
 
-       A ---|>o--- Y
-    ```
-    ```
-    A | Y = A'
-    --+--------
-    0 |   1
-    1 |   0
-    ```
+      A ---|>o--- Y
+   ```
+   ```
+   A | Y = A'
+   --+--------
+   0 |   1
+   1 |   0
+   ```
 
-    4. NAND gate — universal
-    ```
-    Y = (A.B)'     AND followed by NOT; output 0 only when all inputs are 1
+   4. NAND gate — universal
+   ```
+   Y = (A.B)'     AND followed by NOT; output 0 only when all inputs are 1
 
-       A ---|‾‾\
-            |   )o--- Y
-       B ---|__/
-    ```
+      A ---|‾‾\
+           |   )o--- Y
+      B ---|__/
+   ```
 
-    5. NOR gate — universal
-    ```
-    Y = (A+B)'     OR followed by NOT; output 1 only when all inputs are 0
+   5. NOR gate — universal
+   ```
+   Y = (A+B)'     OR followed by NOT; output 1 only when all inputs are 0
 
-       A ---|\
-            | )o--- Y
-       B ---|/
-    ```
+      A ---|\
+           | )o--- Y
+      B ---|/
+   ```
 
-    6. XOR gate (Exclusive-OR)
-    ```
-    Y = A'B + AB'  output 1 when the inputs DIFFER
+   6. XOR gate (Exclusive-OR)
+   ```
+   Y = A'B + AB'  output 1 when the inputs DIFFER
 
-       A ---|\
-            | ))--- Y
-       B ---|/
-    ```
+      A ---|\
+           | ))--- Y
+      B ---|/
+   ```
 
-    7. XNOR gate (Exclusive-NOR)
-    ```
-    Y = (A(+)B)'   output 1 when the inputs are the SAME
+   7. XNOR gate (Exclusive-NOR)
+   ```
+   Y = (A(+)B)'   output 1 when the inputs are the SAME
 
-       A ---|\
-            | ))o-- Y
-       B ---|/
-    ```
+      A ---|\
+           | ))o-- Y
+      B ---|/
+   ```
 
-    Combined truth table
-    ```
-    A  B | AND | OR | NOT A | NAND | NOR | XOR | XNOR
-    -----+-----+----+-------+------+-----+-----+-----
-    0  0 |  0  | 0  |   1   |  1   |  1  |  0  |  1
-    0  1 |  0  | 1  |   1   |  1   |  0  |  1  |  0
-    1  0 |  0  | 1  |   0   |  1   |  0  |  1  |  0
-    1  1 |  1  | 1  |   0   |  0   |  0  |  0  |  1
-    ```
+   Combined truth table
+   ```
+   A  B | AND | OR | NOT A | NAND | NOR | XOR | XNOR
+   -----+-----+----+-------+------+-----+-----+-----
+   0  0 |  0  | 0  |   1   |  1   |  1  |  0  |  1
+   0  1 |  0  | 1  |   1   |  1   |  0  |  1  |  0
+   1  0 |  0  | 1  |   0   |  1   |  0  |  1  |  0
+   1  1 |  1  | 1  |   0   |  0   |  0  |  0  |  1
+   ```
 
-    Where each is used
-    - `AND` — enabling a signal, masking bits. `OR` — combining alarm conditions, setting bits.
-    - `NOT` — complementing a signal. `NAND` and `NOR` — universal, so whole circuits are built from one of them.
-    - `XOR` — the sum bit of an adder, parity generation, bit comparison. `XNOR` — equality comparison, so it forms a digital comparator.
+   Where each is used
+   - `AND` — enabling a signal, masking bits. `OR` — combining alarm conditions, setting bits.
+   - `NOT` — complementing a signal. `NAND` and `NOR` — universal, so whole circuits are built from one of them.
+   - `XOR` — the sum bit of an adder, parity generation, bit comparison. `XNOR` — equality comparison, so it forms a digital comparator.
 
    All seven gates together
    ![A chart of the seven logic gates with symbol, Boolean expression and truth table for AND, OR, NOT, NAND, NOR, XOR and XNOR](images/logic-gates-gfg.webp)
@@ -2179,17 +2179,17 @@ Answer: A `logic gate` takes one or more binary inputs and gives one binary outp
 
 Answer: `Binary logic` uses only two values, 0 and 1, represented by two voltage levels (e.g. 0V=LOW, +5V=HIGH). Digital systems use it because:
 
-    1. `Simple hardware` — a transistor has two clean natural states (fully off/on); holding ten distinct levels would need precise analog control and far more power. Switches, relays and magnetic spots are also naturally two-state.
-    2. `High noise immunity` — any voltage below/above a threshold reads as 0/1, so a wide forbidden band absorbs noise, temperature drift and voltage sag; a ten-level system would need 0.5V precision and be easily corrupted.
-    ```
-       +5V --- logic 1     +0.8V-2.0V forbidden band     0V --- logic 0
-    ```
-    3. `Reliable regeneration` — with only two levels, every gate restores a clean 0/1, so a signal survives thousands of gates without degrading (impossible for analog).
-    4. `Boolean algebra applies directly` — circuits can be designed, simplified and proved with truth tables/K-maps before any hardware is built.
-    5. `Easy storage/transmission and error correction` — two states are trivial to store (charge, magnetisation, pit/land) and send, and parity/CRC/Hamming codes are simple to compute with XOR gates.
-    6. `Universal representation` — numbers, text, images, audio and instructions all reduce to bits, so one circuit style handles every kind of data, and billions of identical two-state transistors can be mass-produced cheaply.
+   1. `Simple hardware` — a transistor has two clean natural states (fully off/on); holding ten distinct levels would need precise analog control and far more power. Switches, relays and magnetic spots are also naturally two-state.
+   2. `High noise immunity` — any voltage below/above a threshold reads as 0/1, so a wide forbidden band absorbs noise, temperature drift and voltage sag; a ten-level system would need 0.5V precision and be easily corrupted.
+   ```
+      +5V --- logic 1     +0.8V-2.0V forbidden band     0V --- logic 0
+   ```
+   3. `Reliable regeneration` — with only two levels, every gate restores a clean 0/1, so a signal survives thousands of gates without degrading (impossible for analog).
+   4. `Boolean algebra applies directly` — circuits can be designed, simplified and proved with truth tables/K-maps before any hardware is built.
+   5. `Easy storage/transmission and error correction` — two states are trivial to store (charge, magnetisation, pit/land) and send, and parity/CRC/Hamming codes are simple to compute with XOR gates.
+   6. `Universal representation` — numbers, text, images, audio and instructions all reduce to bits, so one circuit style handles every kind of data, and billions of identical two-state transistors can be mass-produced cheaply.
 
-    - Summary: binary gives `maximum reliability for minimum hardware` — the cost (more digits needed, e.g. 255 needs 8 bits vs 3 decimal digits) is trivial next to the gain in accuracy and simplicity.
+   - Summary: binary gives `maximum reliability for minimum hardware` — the cost (more digits needed, e.g. 255 needs 8 bits vs 3 decimal digits) is trivial next to the gain in accuracy and simplicity.
 
 ## Number Systems & Base Conversions (26)
 
@@ -2679,750 +2679,750 @@ Answer: Binary digits
 10. **Number Conversion: (i) (4673)_8 = (?)_{16} (ii) (7491)_{10} = (?)_{16}** *[CAAB Assistant Programmer (AP) 2022 compact it 725 (ET: N/A)]*
 
 Answer: (i) (4673)8 = (?)16
-    - Octal and hex both map onto binary, so go through binary. Never through decimal.
-    ```
-    Step 1 : each octal digit -> 3 bits
-       4 = 100    6 = 110    7 = 111    3 = 011
+  - Octal and hex both map onto binary, so go through binary. Never through decimal.
+  ```
+  Step 1 : each octal digit -> 3 bits
+     4 = 100    6 = 110    7 = 111    3 = 011
 
-       (4673)8 = (100 110 111 011)2 = (100110111011)2
+      (4673)8 = (100 110 111 011)2 = (100110111011)2
 
-    Step 2 : regroup the same bits in fours, from the RIGHT
-       1001 1011 1011
+   Step 2 : regroup the same bits in fours, from the RIGHT
+      1001 1011 1011
 
-    Step 3 : each group of 4 bits -> one hex digit
-       1001 = 9      1011 = B      1011 = B
-    ```
-    ```
-       (4673)8 = (9BB)16
-    ```
-    Check through decimal
-    ```
-       (4673)8 = 4×512 + 6×64 + 7×8 + 3 = 2048 + 384 + 56 + 3 = 2491
-       (9BB)16 = 9×256 + 11×16 + 11     = 2304 + 176 + 11     = 2491    correct
-    ```
+   Step 3 : each group of 4 bits -> one hex digit
+      1001 = 9      1011 = B      1011 = B
+  ```
+   ```
+      (4673)8 = (9BB)16
+   ```
+   Check through decimal
+   ```
+      (4673)8 = 4×512 + 6×64 + 7×8 + 3 = 2048 + 384 + 56 + 3 = 2491
+      (9BB)16 = 9×256 + 11×16 + 11     = 2304 + 176 + 11     = 2491    correct
+   ```
 
-    (ii) (7491)10 = (?)16
-    - Divide repeatedly by 16 and read the remainders upward.
-    ```
-       7491 / 16 = 468   remainder  3        (LSD)
-        468 / 16 =  29   remainder  4
-         29 / 16 =   1   remainder 13 = D
-          1 / 16 =   0   remainder  1        (MSD)
-    ```
-    ```
-       (7491)10 = (1D43)16
-    ```
-    Check
-    ```
-       (1D43)16 = 1×4096 + 13×256 + 4×16 + 3
-                = 4096 + 3328 + 64 + 3
-                = 7491        correct
-    ```
+   (ii) (7491)10 = (?)16
+   - Divide repeatedly by 16 and read the remainders upward.
+   ```
+      7491 / 16 = 468   remainder  3        (LSD)
+       468 / 16 =  29   remainder  4
+        29 / 16 =   1   remainder 13 = D
+         1 / 16 =   0   remainder  1        (MSD)
+   ```
+   ```
+      (7491)10 = (1D43)16
+   ```
+   Check
+   ```
+      (1D43)16 = 1×4096 + 13×256 + 4×16 + 3
+               = 4096 + 3328 + 64 + 3
+               = 7491        correct
+   ```
 
-    Hex digit reference
-    ```
-       10 = A    11 = B    12 = C    13 = D    14 = E    15 = F
-    ```
+   Hex digit reference
+   ```
+      10 = A    11 = B    12 = C    13 = D    14 = E    15 = F
+   ```
 
-    - Points to note: octal-to-hex and hex-to-octal always go through binary — 3 bits per octal digit, 4 bits per hex digit — and the grouping is always done from the right, padding zeros on the left.
+   - Points to note: octal-to-hex and hex-to-octal always go through binary — 3 bits per octal digit, 4 bits per hex digit — and the grouping is always done from the right, padding zeros on the left.
 
 11. **(b) Convert the following Octal number into Decimal and Hexadecimal: (651)_8** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 compact it 891 (ET: N/A)]*
 
 Answer: Octal to decimal — multiply each digit by its place value
-    ```
-       (651)8 = 6×8^2 + 5×8^1 + 1×8^0
-              = 6×64  + 5×8   + 1×1
-              = 384   + 40    + 1
-              = 425
-    ```
-    ```
-       (651)8 = (425)10
-    ```
+  ```
+     (651)8 = 6×8^2 + 5×8^1 + 1×8^0
+            = 6×64  + 5×8   + 1×1
+            = 384   + 40    + 1
+            = 425
+  ```
+  ```
+     (651)8 = (425)10
+  ```
 
-    Octal to hexadecimal — go through binary, never through decimal
-    ```
-    Step 1 : each octal digit -> 3 bits
-       6 = 110    5 = 101    1 = 001
+   Octal to hexadecimal — go through binary, never through decimal
+   ```
+   Step 1 : each octal digit -> 3 bits
+      6 = 110    5 = 101    1 = 001
 
-       (651)8 = (110 101 001)2 = (110101001)2
+      (651)8 = (110 101 001)2 = (110101001)2
 
-    Step 2 : regroup the same bits in fours, from the RIGHT
-       1 1010 1001
-       pad the left group :  0001 1010 1001
+   Step 2 : regroup the same bits in fours, from the RIGHT
+      1 1010 1001
+      pad the left group :  0001 1010 1001
 
-    Step 3 : each group of 4 bits -> one hex digit
-       0001 = 1     1010 = A     1001 = 9
-    ```
-    ```
-       (651)8 = (1A9)16
-    ```
+   Step 3 : each group of 4 bits -> one hex digit
+      0001 = 1     1010 = A     1001 = 9
+   ```
+   ```
+      (651)8 = (1A9)16
+   ```
 
-    Verification
-    ```
-       (1A9)16 = 1×256 + 10×16 + 9
-               = 256 + 160 + 9
-               = 425        matches the decimal answer
-    ```
+   Verification
+   ```
+      (1A9)16 = 1×256 + 10×16 + 9
+              = 256 + 160 + 9
+              = 425        matches the decimal answer
+   ```
 
-    Alternative check — decimal to hex by division
-    ```
-       425 / 16 = 26   remainder  9        (LSD)
-        26 / 16 =  1   remainder 10 = A
-         1 / 16 =  0   remainder  1        (MSD)
+   Alternative check — decimal to hex by division
+   ```
+      425 / 16 = 26   remainder  9        (LSD)
+       26 / 16 =  1   remainder 10 = A
+        1 / 16 =  0   remainder  1        (MSD)
 
-       -> (1A9)16     correct
-    ```
+      -> (1A9)16     correct
+   ```
 
-    - Points to note: `3 bits per octal digit`, `4 bits per hex digit`, and grouping is always done from the right with zero padding on the left.
+   - Points to note: `3 bits per octal digit`, `4 bits per hex digit`, and grouping is always done from the right with zero padding on the left.
 
 12. **Computer এর Binary পদ্ধতি কোন সংখ্যার উপর প্রতিষ্ঠিত?** *[BPSC Computer Operator 2021 compact it 781 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The binary system of a computer is based on the number `2`.
 
-    - `Base (radix) = 2`, so only two digits exist: `0 and 1`. Each digit is called a `bit`.
-    - The place value of each position is a power of 2:
-    ```
-       Place :  2^5  2^4  2^3  2^2  2^1  2^0
-       Value :   32   16    8    4    2    1
+   - `Base (radix) = 2`, so only two digits exist: `0 and 1`. Each digit is called a `bit`.
+   - The place value of each position is a power of 2:
+   ```
+      Place :  2^5  2^4  2^3  2^2  2^1  2^0
+      Value :   32   16    8    4    2    1
 
-       (110101)2 = 32 + 16 + 0 + 4 + 0 + 1 = 53
-    ```
+      (110101)2 = 32 + 16 + 0 + 4 + 0 + 1 = 53
+   ```
 
-    Why 2 and not some other base
-    - A transistor has two clean natural states — fully `off` (0 V) and fully `on` (+5 V or +3.3 V). Representing exactly two values therefore needs no extra circuitry.
-    - The wide gap between the two voltage ranges gives strong `noise immunity`; a small disturbance cannot change a 0 into a 1.
-    - `Boolean algebra`, which works on exactly two values, applies directly, so circuits can be designed and simplified mathematically with truth tables and K-maps.
-    - Storage devices are naturally two-state: charge present or absent, magnetised north or south, pit or land.
+   Why 2 and not some other base
+   - A transistor has two clean natural states — fully `off` (0 V) and fully `on` (+5 V or +3.3 V). Representing exactly two values therefore needs no extra circuitry.
+   - The wide gap between the two voltage ranges gives strong `noise immunity`; a small disturbance cannot change a 0 into a 1.
+   - `Boolean algebra`, which works on exactly two values, applies directly, so circuits can be designed and simplified mathematically with truth tables and K-maps.
+   - Storage devices are naturally two-state: charge present or absent, magnetised north or south, pit or land.
 
-    - Related bases: `octal` is base 8 and `hexadecimal` is base 16. Both are used as a short way of writing binary, since 8 = 2^3 and 16 = 2^4, so each octal digit is 3 bits and each hex digit is 4 bits.
+   - Related bases: `octal` is base 8 and `hexadecimal` is base 16. Both are used as a short way of writing binary, since 8 = 2^3 and 16 = 2^4, so each octal digit is 3 bits and each hex digit is 4 bits.
 
 13. **BCD code – এ কতগুলি বিট থাকে?** *[DMLC Assistant Teacher (ICT) 2021 compact it 826 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A BCD code uses `4 bits` for each decimal digit.
 
-    - `BCD` stands for Binary Coded Decimal. Each decimal digit from 0 to 9 is written separately as a 4-bit group. Four bits are needed because 3 bits give only 8 combinations, while 10 digits must be represented.
-    ```
-       0 = 0000     5 = 0101
-       1 = 0001     6 = 0110
-       2 = 0010     7 = 0111
-       3 = 0011     8 = 1000
-       4 = 0100     9 = 1001
-    ```
-    - The place values inside each group are 8, 4, 2, 1, which is why BCD is also called the `8421 code`.
+   - `BCD` stands for Binary Coded Decimal. Each decimal digit from 0 to 9 is written separately as a 4-bit group. Four bits are needed because 3 bits give only 8 combinations, while 10 digits must be represented.
+   ```
+      0 = 0000     5 = 0101
+      1 = 0001     6 = 0110
+      2 = 0010     7 = 0111
+      3 = 0011     8 = 1000
+      4 = 0100     9 = 1001
+   ```
+   - The place values inside each group are 8, 4, 2, 1, which is why BCD is also called the `8421 code`.
 
-    Example
-    ```
-       (25)10  ->  2 = 0010 ,  5 = 0101
-                     ->  (0010 0101)BCD
-    ```
+   Example
+   ```
+      (25)10  ->  2 = 0010 ,  5 = 0101
+                    ->  (0010 0101)BCD
+   ```
 
-    Points to note
-    - Only `0000 to 1001` are valid. The six patterns `1010 to 1111` are `invalid` in BCD, so 6 of the 16 combinations are wasted — BCD is less efficient than pure binary.
-    - Pure binary would write 25 as `11001`, using 5 bits, while BCD needs 8.
-    - BCD is used where the number has to be `displayed` as decimal — calculators, digital clocks, electricity meters and seven-segment displays — because each 4-bit group drives one digit directly with no conversion.
-    - BCD addition needs a correction: if a group's sum exceeds 9, `0110` (decimal 6) is added to it.
+   Points to note
+   - Only `0000 to 1001` are valid. The six patterns `1010 to 1111` are `invalid` in BCD, so 6 of the 16 combinations are wasted — BCD is less efficient than pure binary.
+   - Pure binary would write 25 as `11001`, using 5 bits, while BCD needs 8.
+   - BCD is used where the number has to be `displayed` as decimal — calculators, digital clocks, electricity meters and seven-segment displays — because each 4-bit group drives one digit directly with no conversion.
+   - BCD addition needs a correction: if a group's sum exceeds 9, `0110` (decimal 6) is added to it.
 
 14. **Binary Number system এর Base কত?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 943 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The base (radix) of the binary number system is `2`.
 
-    - Because the base is 2, only two digits exist: `0 and 1`. Each digit is called a `bit`.
-    - Each position carries a place value that is a power of 2:
-    ```
-       Place :  2^5  2^4  2^3  2^2  2^1  2^0
-       Value :   32   16    8    4    2    1
+   - Because the base is 2, only two digits exist: `0 and 1`. Each digit is called a `bit`.
+   - Each position carries a place value that is a power of 2:
+   ```
+      Place :  2^5  2^4  2^3  2^2  2^1  2^0
+      Value :   32   16    8    4    2    1
 
-       (110101)2 = 32 + 16 + 0 + 4 + 0 + 1 = (53)10
-    ```
+      (110101)2 = 32 + 16 + 0 + 4 + 0 + 1 = (53)10
+   ```
 
-    Bases of the four common number systems
-    ```
-       Binary       : base 2      digits 0-1
-       Octal        : base 8      digits 0-7
-       Decimal      : base 10     digits 0-9
-       Hexadecimal  : base 16     digits 0-9, A-F
-    ```
+   Bases of the four common number systems
+   ```
+      Binary       : base 2      digits 0-1
+      Octal        : base 8      digits 0-7
+      Decimal      : base 10     digits 0-9
+      Hexadecimal  : base 16     digits 0-9, A-F
+   ```
 
-    - Binary is used in computers because a transistor has two clean natural states, off and on, which gives simple circuits and strong noise immunity.
-    - Octal and hexadecimal are shorthand for binary, since 8 = 2^3 and 16 = 2^4 — one octal digit is exactly 3 bits and one hex digit exactly 4 bits.
+   - Binary is used in computers because a transistor has two clean natural states, off and on, which gives simple circuits and strong noise immunity.
+   - Octal and hexadecimal are shorthand for binary, since 8 = 2^3 and 16 = 2^4 — one octal digit is exactly 3 bits and one hex digit exactly 4 bits.
 
 15. **(i) (1\text{AC})_{16} = (?)_{2}\text{ and }(?)_{10}** *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 974 (ET: BUET)]*
 
 Answer: Part 1 — (1AC)16 to binary
-    - Each hexadecimal digit becomes exactly 4 bits.
-    ```
-       1 = 0001      A = 1010      C = 1100
+  - Each hexadecimal digit becomes exactly 4 bits.
+  ```
+     1 = 0001      A = 1010      C = 1100
 
-       (1AC)16 = (0001 1010 1100)2
-    ```
-    ```
-       (1AC)16 = (110101100)2        (leading zeros dropped)
-    ```
+      (1AC)16 = (0001 1010 1100)2
+  ```
+   ```
+      (1AC)16 = (110101100)2        (leading zeros dropped)
+   ```
 
-    Part 2 — (1AC)16 to decimal
-    ```
-       (1AC)16 = 1×16^2 + 10×16^1 + 12×16^0
-               = 1×256  + 10×16   + 12×1
-               = 256    + 160     + 12
-               = 428
-    ```
-    ```
-       (1AC)16 = (428)10
-    ```
+   Part 2 — (1AC)16 to decimal
+   ```
+      (1AC)16 = 1×16^2 + 10×16^1 + 12×16^0
+              = 1×256  + 10×16   + 12×1
+              = 256    + 160     + 12
+              = 428
+   ```
+   ```
+      (1AC)16 = (428)10
+   ```
 
-    Hex digit reference
-    ```
-       10 = A    11 = B    12 = C    13 = D    14 = E    15 = F
-    ```
+   Hex digit reference
+   ```
+      10 = A    11 = B    12 = C    13 = D    14 = E    15 = F
+   ```
 
-    Verification of the binary answer
-    ```
-       1 1 0 1 0 1 1 0 0
-       256 + 128 + 0 + 32 + 0 + 8 + 4 + 0 + 0 = 428      correct
-    ```
+   Verification of the binary answer
+   ```
+      1 1 0 1 0 1 1 0 0
+      256 + 128 + 0 + 32 + 0 + 8 + 4 + 0 + 0 = 428      correct
+   ```
 
-    Bonus — the same value in octal
-    ```
-       Regroup the bits in threes from the right :  110 101 100
-                                                  =  6   5   4
+   Bonus — the same value in octal
+   ```
+      Regroup the bits in threes from the right :  110 101 100
+                                                 =  6   5   4
 
-       (1AC)16 = (654)8
-       check : 6×64 + 5×8 + 4 = 384 + 40 + 4 = 428      correct
-    ```
+      (1AC)16 = (654)8
+      check : 6×64 + 5×8 + 4 = 384 + 40 + 4 = 428      correct
+   ```
 
-    - Points to note: hex to binary is a direct digit-by-digit substitution of 4 bits, which is why hexadecimal is used as a compact way of writing long binary strings — one hex digit replaces four bits with no arithmetic at all.
+   - Points to note: hex to binary is a direct digit-by-digit substitution of 4 bits, which is why hexadecimal is used as a compact way of writing long binary strings — one hex digit replaces four bits with no arithmetic at all.
 
 16. **(ii) What is the Excess-3 code of 1010?** *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 974 (ET: BUET)]*
 
 Answer: `Excess-3` code, also written XS-3, is a code in which the value `3` is added before the number is written in binary. It is a self-complementing code, which is why it was used in early decimal arithmetic circuits.
-    ```
-       Excess-3 = Binary value + 3
-    ```
+  ```
+     Excess-3 = Binary value + 3
+  ```
 
-    Applying it to 1010
-    ```
-    Step 1 : find the value of 1010
-       (1010)2 = 8 + 0 + 2 + 0 = (10)10
+   Applying it to 1010
+   ```
+   Step 1 : find the value of 1010
+      (1010)2 = 8 + 0 + 2 + 0 = (10)10
 
-    Step 2 : add 3
-       10 + 3 = 13
+   Step 2 : add 3
+      10 + 3 = 13
 
-    Step 3 : write 13 in binary
-       (13)10 = (1101)2
-    ```
-    ```
-       Excess-3 of 1010 = (1101)2
-    ```
+   Step 3 : write 13 in binary
+      (13)10 = (1101)2
+   ```
+   ```
+      Excess-3 of 1010 = (1101)2
+   ```
 
-    Direct binary addition — the same result
-    ```
-         1 0 1 0        (the given number)
-       + 0 0 1 1        (add 3)
-       -----------
-         1 1 0 1
-    ```
+   Direct binary addition — the same result
+   ```
+        1 0 1 0        (the given number)
+      + 0 0 1 1        (add 3)
+      -----------
+        1 1 0 1
+   ```
 
-    If 1010 is read as two decimal digits 1 and 0
-    - Excess-3 is normally defined per decimal digit, so this reading is also worth showing:
-    ```
-       digit 1 :  1 + 3 = 4  = 0100
-       digit 0 :  0 + 3 = 3  = 0011
+   If 1010 is read as two decimal digits 1 and 0
+   - Excess-3 is normally defined per decimal digit, so this reading is also worth showing:
+   ```
+      digit 1 :  1 + 3 = 4  = 0100
+      digit 0 :  0 + 3 = 3  = 0011
 
-       -> (0100 0011)XS-3
-    ```
-    - Note that `1010` is not a valid `BCD` group, because BCD allows only 0000 to 1001. So the first reading — treat 1010 as the binary value 10 and add 3 — is the one the question expects.
+      -> (0100 0011)XS-3
+   ```
+   - Note that `1010` is not a valid `BCD` group, because BCD allows only 0000 to 1001. So the first reading — treat 1010 as the binary value 10 and add 3 — is the one the question expects.
 
-    Excess-3 table for the decimal digits
-    ```
-       Decimal  BCD     Excess-3
-          0     0000     0011
-          1     0001     0100
-          2     0010     0101
-          3     0011     0110
-          4     0100     0111
-          5     0101     1000
-          6     0110     1001
-          7     0111     1010
-          8     1000     1011
-          9     1001     1100
-    ```
+   Excess-3 table for the decimal digits
+   ```
+      Decimal  BCD     Excess-3
+         0     0000     0011
+         1     0001     0100
+         2     0010     0101
+         3     0011     0110
+         4     0100     0111
+         5     0101     1000
+         6     0110     1001
+         7     0111     1010
+         8     1000     1011
+         9     1001     1100
+   ```
 
-    - Why it is called self-complementing: the 1's complement of the Excess-3 code of a digit is the Excess-3 code of its 9's complement. For example 4 is 0111; inverting gives 1000, which is Excess-3 for 5, and 9 - 4 = 5. This makes subtraction by complement very easy in hardware.
+   - Why it is called self-complementing: the 1's complement of the Excess-3 code of a digit is the Excess-3 code of its 9's complement. For example 4 is 0111; inverting gives 1000, which is Excess-3 for 5, and 9 - 4 = 5. This makes subtraction by complement very easy in hardware.
 
 17. **There are different number systems. i. Convert (10010.101)_2 = (?)_{10} ii. (543)_{10} = (?)_{16}** *[Sonali & Janata Bank Officer (IT) 2020 compact it 989 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
 Answer: i. (10010.101)2 = (?)10
-    - Multiply each bit by its place value. Places to the left of the point are 2^0, 2^1, 2^2 …; to the right they are 2^-1, 2^-2, 2^-3 …
-    ```
-       Bit    :   1     0     0     1     0  .   1      0      1
-       Place  :  2^4   2^3   2^2   2^1   2^0 .  2^-1   2^-2   2^-3
-       Value  :  16     8     4     2     1  .  0.5    0.25   0.125
+  - Multiply each bit by its place value. Places to the left of the point are 2^0, 2^1, 2^2 …; to the right they are 2^-1, 2^-2, 2^-3 …
+  ```
+     Bit    :   1     0     0     1     0  .   1      0      1
+     Place  :  2^4   2^3   2^2   2^1   2^0 .  2^-1   2^-2   2^-3
+     Value  :  16     8     4     2     1  .  0.5    0.25   0.125
 
-    Integer part  : 16 + 0 + 0 + 2 + 0        = 18
-    Fraction part : 0.5 + 0 + 0.125           = 0.625
-    ```
-    ```
-       (10010.101)2 = (18.625)10
-    ```
+   Integer part  : 16 + 0 + 0 + 2 + 0        = 18
+   Fraction part : 0.5 + 0 + 0.125           = 0.625
+  ```
+   ```
+      (10010.101)2 = (18.625)10
+   ```
 
-    ii. (543)10 = (?)16
-    - Divide repeatedly by 16 and read the remainders upward.
-    ```
-       543 / 16 = 33   remainder 15 = F     (LSD)
-        33 / 16 =  2   remainder  1
-         2 / 16 =  0   remainder  2         (MSD)
-    ```
-    ```
-       (543)10 = (21F)16
-    ```
-    Check
-    ```
-       (21F)16 = 2×256 + 1×16 + 15
-               = 512 + 16 + 15
-               = 543        correct
-    ```
+   ii. (543)10 = (?)16
+   - Divide repeatedly by 16 and read the remainders upward.
+   ```
+      543 / 16 = 33   remainder 15 = F     (LSD)
+       33 / 16 =  2   remainder  1
+        2 / 16 =  0   remainder  2         (MSD)
+   ```
+   ```
+      (543)10 = (21F)16
+   ```
+   Check
+   ```
+      (21F)16 = 2×256 + 1×16 + 15
+              = 512 + 16 + 15
+              = 543        correct
+   ```
 
-    Hex digit reference
-    ```
-       10 = A    11 = B    12 = C    13 = D    14 = E    15 = F
-    ```
+   Hex digit reference
+   ```
+      10 = A    11 = B    12 = C    13 = D    14 = E    15 = F
+   ```
 
-    Cross-check of (543)10 through binary
-    ```
-       (543)10 = (10 0001 1111)2
+   Cross-check of (543)10 through binary
+   ```
+      (543)10 = (10 0001 1111)2
 
-       regroup in fours from the right : 0010 0001 1111
-                                       =   2    1    F        correct
-    ```
+      regroup in fours from the right : 0010 0001 1111
+                                      =   2    1    F        correct
+   ```
 
-    - Points to note: for the `integer` part of a decimal number, divide by the base and read the remainders `upward`. For the `fraction` part, multiply by the base and read the carries `downward` — the two halves use opposite methods, which is the most common source of error.
+   - Points to note: for the `integer` part of a decimal number, divide by the base and read the remainders `upward`. For the `fraction` part, multiply by the base and read the carries `downward` — the two halves use opposite methods, which is the most common source of error.
 
 18. **Convert (343)_{10} to binary and Hexadecimal.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1034 (ET: BUET)]*
 
 Answer: Part 1 — (343)10 to binary
-    - Divide repeatedly by 2 and read the remainders from bottom to top.
-    ```
-       343 / 2 = 171   remainder 1     (LSB)
-       171 / 2 =  85   remainder 1
-        85 / 2 =  42   remainder 1
-        42 / 2 =  21   remainder 0
-        21 / 2 =  10   remainder 1
-        10 / 2 =   5   remainder 0
-         5 / 2 =   2   remainder 1
-         2 / 2 =   1   remainder 0
-         1 / 2 =   0   remainder 1     (MSB)
-    ```
-    ```
-       (343)10 = (101010111)2
-    ```
-    Check: 256 + 0 + 64 + 0 + 16 + 0 + 4 + 2 + 1 = 343
+  - Divide repeatedly by 2 and read the remainders from bottom to top.
+  ```
+     343 / 2 = 171   remainder 1     (LSB)
+     171 / 2 =  85   remainder 1
+      85 / 2 =  42   remainder 1
+      42 / 2 =  21   remainder 0
+      21 / 2 =  10   remainder 1
+      10 / 2 =   5   remainder 0
+       5 / 2 =   2   remainder 1
+       2 / 2 =   1   remainder 0
+       1 / 2 =   0   remainder 1     (MSB)
+  ```
+  ```
+     (343)10 = (101010111)2
+  ```
+  Check: 256 + 0 + 64 + 0 + 16 + 0 + 4 + 2 + 1 = 343
 
-    Part 2 — (343)10 to hexadecimal
-    - Method A: divide repeatedly by 16.
-    ```
-       343 / 16 = 21   remainder  7        (LSD)
-        21 / 16 =  1   remainder  5
-         1 / 16 =  0   remainder  1        (MSD)
-    ```
-    ```
-       (343)10 = (157)16
-    ```
-    - Method B (faster, from the binary answer): group the bits in fours from the right.
-    ```
-       101010111  ->  1 0101 0111  ->  0001 0101 0111
-                                         1    5    7
+   Part 2 — (343)10 to hexadecimal
+   - Method A: divide repeatedly by 16.
+   ```
+      343 / 16 = 21   remainder  7        (LSD)
+       21 / 16 =  1   remainder  5
+        1 / 16 =  0   remainder  1        (MSD)
+   ```
+   ```
+      (343)10 = (157)16
+   ```
+   - Method B (faster, from the binary answer): group the bits in fours from the right.
+   ```
+      101010111  ->  1 0101 0111  ->  0001 0101 0111
+                                        1    5    7
 
-       -> (157)16        same answer
-    ```
-    Check
-    ```
-       (157)16 = 1×256 + 5×16 + 7 = 256 + 80 + 7 = 343      correct
-    ```
+      -> (157)16        same answer
+   ```
+   Check
+   ```
+      (157)16 = 1×256 + 5×16 + 7 = 256 + 80 + 7 = 343      correct
+   ```
 
-    - Points to note: once the binary form is known, the hexadecimal form needs no further arithmetic — just regroup the bits in fours from the right, padding zeros on the left. The same bits regrouped in threes give the octal form, `(527)8`.
+   - Points to note: once the binary form is known, the hexadecimal form needs no further arithmetic — just regroup the bits in fours from the right, padding zeros on the left. The same bits regrouped in threes give the octal form, `(527)8`.
 
 19. **(1111001101011)_2 কে অক্টাল ও হেক্সাডেসিম্যালে রূপান্তর করুন।** *[NWPGCL Assistant Manager(ICT) 2020 compact it 1038 (ET: DPI)]*
 
 Answer: (Answered in English, as required for IT topics.) Binary converts to octal and hexadecimal by simple grouping — no arithmetic is needed.
 
-    Part 1 — binary to octal (group the bits in `threes` from the right)
-    ```
-       1111001101011
+   Part 1 — binary to octal (group the bits in `threes` from the right)
+   ```
+      1111001101011
 
-       split from the right :  1 111 001 101 011
-       pad the left group   :  001 111 001 101 011
+      split from the right :  1 111 001 101 011
+      pad the left group   :  001 111 001 101 011
 
-       001 = 1
-       111 = 7
-       001 = 1
-       101 = 5
-       011 = 3
-    ```
-    ```
-       (1111001101011)2 = (17153)8
-    ```
+      001 = 1
+      111 = 7
+      001 = 1
+      101 = 5
+      011 = 3
+   ```
+   ```
+      (1111001101011)2 = (17153)8
+   ```
 
-    Part 2 — binary to hexadecimal (group the same bits in `fours` from the right)
-    ```
-       1111001101011
+   Part 2 — binary to hexadecimal (group the same bits in `fours` from the right)
+   ```
+      1111001101011
 
-       split from the right :  1 1110 0110 1011
-       pad the left group   :  0001 1110 0110 1011
+      split from the right :  1 1110 0110 1011
+      pad the left group   :  0001 1110 0110 1011
 
-       0001 = 1
-       1110 = E
-       0110 = 6
-       1011 = B
-    ```
-    ```
-       (1111001101011)2 = (1E6B)16
-    ```
+      0001 = 1
+      1110 = E
+      0110 = 6
+      1011 = B
+   ```
+   ```
+      (1111001101011)2 = (1E6B)16
+   ```
 
-    Verification through decimal
-    ```
-    Binary  : 4096 + 2048 + 1024 + 512 + 0 + 0 + 32 + 16 + 0 + 8 + 0 + 2 + 1 = 7787
+   Verification through decimal
+   ```
+   Binary  : 4096 + 2048 + 1024 + 512 + 0 + 0 + 32 + 16 + 0 + 8 + 0 + 2 + 1 = 7787
 
-    Octal   : (17153)8 = 1×4096 + 7×512 + 1×64 + 5×8 + 3
-                       = 4096 + 3584 + 64 + 40 + 3 = 7787        correct
+   Octal   : (17153)8 = 1×4096 + 7×512 + 1×64 + 5×8 + 3
+                      = 4096 + 3584 + 64 + 40 + 3 = 7787        correct
 
-    Hex     : (1E6B)16 = 1×4096 + 14×256 + 6×16 + 11
-                       = 4096 + 3584 + 96 + 11 = 7787            correct
-    ```
+   Hex     : (1E6B)16 = 1×4096 + 14×256 + 6×16 + 11
+                      = 4096 + 3584 + 96 + 11 = 7787            correct
+   ```
 
-    - Points to note: grouping is always done `from the right`, and any short group on the left is padded with zeros. Padding on the wrong side is the commonest mistake in this conversion.
+   - Points to note: grouping is always done `from the right`, and any short group on the left is padded with zeros. Padding on the wrong side is the commonest mistake in this conversion.
 
 20. **(ক) Parity bit কী? $(17.625)_{10}$ কে বাইনারি এবং $(\text{AB.C})_{16}$ কে দশমিক সংখ্যায় প্রকাশ করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1071 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Parity bit
-    - A `parity bit` is one extra bit added to a group of data bits so that the total number of 1s becomes even or odd. It is the simplest form of error detection.
-    ```
-    Even parity : the parity bit makes the total number of 1s EVEN
-    Odd  parity : the parity bit makes the total number of 1s ODD
-    ```
-    ```
-    Data 1011001  has four 1s
+  - A `parity bit` is one extra bit added to a group of data bits so that the total number of 1s becomes even or odd. It is the simplest form of error detection.
+  ```
+  Even parity : the parity bit makes the total number of 1s EVEN
+  Odd  parity : the parity bit makes the total number of 1s ODD
+  ```
+  ```
+  Data 1011001  has four 1s
 
-       Even parity ->  parity bit 0  ->  transmitted as 1011001 0
-       Odd  parity ->  parity bit 1  ->  transmitted as 1011001 1
-    ```
-    - The receiver counts the 1s. If the count does not match the agreed scheme, an error has occurred.
-    - It is generated by XOR-ing all the data bits, so the hardware is only a chain of XOR gates.
-    - Limitation: it detects any `odd` number of bit errors but misses an `even` number, and it cannot correct anything. For stronger protection, CRC or Hamming code is used.
+      Even parity ->  parity bit 0  ->  transmitted as 1011001 0
+      Odd  parity ->  parity bit 1  ->  transmitted as 1011001 1
+  ```
+   - The receiver counts the 1s. If the count does not match the agreed scheme, an error has occurred.
+   - It is generated by XOR-ing all the data bits, so the hardware is only a chain of XOR gates.
+   - Limitation: it detects any `odd` number of bit errors but misses an `even` number, and it cannot correct anything. For stronger protection, CRC or Hamming code is used.
 
-    Part 2 — (17.625)10 to binary
+   Part 2 — (17.625)10 to binary
 
-    Integer part 17, by repeated division by 2
-    ```
-       17 / 2 = 8   remainder 1     (LSB)
-        8 / 2 = 4   remainder 0
-        4 / 2 = 2   remainder 0
-        2 / 2 = 1   remainder 0
-        1 / 2 = 0   remainder 1     (MSB)
+   Integer part 17, by repeated division by 2
+   ```
+      17 / 2 = 8   remainder 1     (LSB)
+       8 / 2 = 4   remainder 0
+       4 / 2 = 2   remainder 0
+       2 / 2 = 1   remainder 0
+       1 / 2 = 0   remainder 1     (MSB)
 
-       (17)10 = (10001)2
-    ```
+      (17)10 = (10001)2
+   ```
 
-    Fraction part 0.625, by repeated multiplication by 2
-    ```
-       0.625 × 2 = 1.25   -> 1   (keep 0.25)
-       0.25  × 2 = 0.5    -> 0   (keep 0.5)
-       0.5   × 2 = 1.0    -> 1   (remainder 0, stop)
+   Fraction part 0.625, by repeated multiplication by 2
+   ```
+      0.625 × 2 = 1.25   -> 1   (keep 0.25)
+      0.25  × 2 = 0.5    -> 0   (keep 0.5)
+      0.5   × 2 = 1.0    -> 1   (remainder 0, stop)
 
-       0.625 = (0.101)2
-    ```
-    ```
-       (17.625)10 = (10001.101)2
-    ```
+      0.625 = (0.101)2
+   ```
+   ```
+      (17.625)10 = (10001.101)2
+   ```
 
-    Part 3 — (AB.C)16 to decimal
-    ```
-    Integer part :  A×16 + B×1
-                 = 10×16 + 11×1
-                 = 160 + 11 = 171
+   Part 3 — (AB.C)16 to decimal
+   ```
+   Integer part :  A×16 + B×1
+                = 10×16 + 11×1
+                = 160 + 11 = 171
 
-    Fraction part:  C/16 = 12/16 = 0.75
-    ```
-    ```
-       (AB.C)16 = (171.75)10
-    ```
+   Fraction part:  C/16 = 12/16 = 0.75
+   ```
+   ```
+      (AB.C)16 = (171.75)10
+   ```
 
-    - Points to note: the `integer` part is converted by dividing and reading the remainders `upward`; the `fraction` part by multiplying and reading the carries `downward`. Mixing the two directions is the usual mistake.
+   - Points to note: the `integer` part is converted by dividing and reading the remainders `upward`; the `fraction` part by multiplying and reading the carries `downward`. Mixing the two directions is the usual mistake.
 
 21. **(খ) $(3\text{D}.4\text{C})_{16}$ এবং $(514.6)_8$ কে বাইনারি সংখ্যায় পরিবর্তন করে যোগ এবং যোগফল হেক্সাডেসিমালে প্রকাশ করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1071-1072 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Step 1 — (3D.4C)16 to binary
-    - Each hex digit becomes 4 bits, on both sides of the point.
-    ```
-       3 = 0011    D = 1101    .    4 = 0100    C = 1100
+  - Each hex digit becomes 4 bits, on both sides of the point.
+  ```
+     3 = 0011    D = 1101    .    4 = 0100    C = 1100
 
-       (3D.4C)16 = (00111101 . 01001100)2
-                 = (111101.010011)2        (drop leading and trailing zeros)
-    ```
+      (3D.4C)16 = (00111101 . 01001100)2
+                = (111101.010011)2        (drop leading and trailing zeros)
+  ```
 
-    Step 2 — (514.6)8 to binary
-    - Each octal digit becomes 3 bits.
-    ```
-       5 = 101    1 = 001    4 = 100    .    6 = 110
+   Step 2 — (514.6)8 to binary
+   - Each octal digit becomes 3 bits.
+   ```
+      5 = 101    1 = 001    4 = 100    .    6 = 110
 
-       (514.6)8 = (101001100 . 110)2
-    ```
+      (514.6)8 = (101001100 . 110)2
+   ```
 
-    Step 3 — add the two binary numbers
-    - Align the binary points first.
-    ```
-           101001100.110000
-       +      111101.010011
-       ----------------------
-           110001010.000011
-    ```
-    - Column by column, using 1+1 = 0 carry 1:
-    ```
-       fraction : .110000 + .010011 = .000011  with a carry of 1 into the integer part
-       integer  : 101001100 + 111101 + 1 = 110001010
-    ```
+   Step 3 — add the two binary numbers
+   - Align the binary points first.
+   ```
+          101001100.110000
+      +      111101.010011
+      ----------------------
+          110001010.000011
+   ```
+   - Column by column, using 1+1 = 0 carry 1:
+   ```
+      fraction : .110000 + .010011 = .000011  with a carry of 1 into the integer part
+      integer  : 101001100 + 111101 + 1 = 110001010
+   ```
 
-    Step 4 — express the sum in hexadecimal
-    ```
-    Integer part, group in fours from the point going LEFT:
-       1 1000 1010  ->  0001 1000 1010  ->  1  8  A
+   Step 4 — express the sum in hexadecimal
+   ```
+   Integer part, group in fours from the point going LEFT:
+      1 1000 1010  ->  0001 1000 1010  ->  1  8  A
 
-    Fraction part, group in fours from the point going RIGHT:
-       0000 11      ->  0000 1100        ->  0  C
-    ```
-    ```
-       Sum = (110001010.000011)2 = (18A.0C)16
-    ```
+   Fraction part, group in fours from the point going RIGHT:
+      0000 11      ->  0000 1100        ->  0  C
+   ```
+   ```
+      Sum = (110001010.000011)2 = (18A.0C)16
+   ```
 
-    Verification through decimal
-    ```
-       (3D.4C)16  = 61 + 4/16 + 12/256 = 61 + 0.25 + 0.046875 = 61.296875
-       (514.6)8   = 332 + 6/8          = 332.75
-       ---------------------------------------------------------------
-       Sum        = 394.046875
+   Verification through decimal
+   ```
+      (3D.4C)16  = 61 + 4/16 + 12/256 = 61 + 0.25 + 0.046875 = 61.296875
+      (514.6)8   = 332 + 6/8          = 332.75
+      ---------------------------------------------------------------
+      Sum        = 394.046875
 
-       (18A.0C)16 = 1×256 + 8×16 + 10 + 0/16 + 12/256
-                  = 256 + 128 + 10 + 0.046875
-                  = 394.046875        correct
-    ```
+      (18A.0C)16 = 1×256 + 8×16 + 10 + 0/16 + 12/256
+                 = 256 + 128 + 10 + 0.046875
+                 = 394.046875        correct
+   ```
 
-    - Points to note: on the `fraction` side, grouping starts at the binary point and moves `right`, padding zeros on the right. On the integer side it moves `left`, padding on the left. Getting the padding direction wrong is the usual error in fractional conversions.
+   - Points to note: on the `fraction` side, grouping starts at the binary point and moves `right`, padding zeros on the right. On the integer side it moves `left`, padding on the left. Getting the padding direction wrong is the usual error in fractional conversions.
 
 22. **(b) Solve the problem: $3.5_{10} + 2.4_8 + 1A.7_{16} = (?)_{16}$** *[BPSC Assistant Programmer (CSE) 2019 compact it 1132-1134 (ET: N/A)]*
 
 Answer: Convert every term to decimal, add, then convert the total to hexadecimal.
 
-    Step 1 — convert each term to decimal
-    ```
-    (a) 3.5 is already decimal
-           3.5(10) = 3.5
+   Step 1 — convert each term to decimal
+   ```
+   (a) 3.5 is already decimal
+          3.5(10) = 3.5
 
-    (b) (2.4)8 = 2×8^0 + 4×8^-1
-               = 2 + 4/8
-               = 2 + 0.5
-               = 2.5
+   (b) (2.4)8 = 2×8^0 + 4×8^-1
+              = 2 + 4/8
+              = 2 + 0.5
+              = 2.5
 
-    (c) (1A.7)16 = 1×16^1 + 10×16^0 + 7×16^-1
-                 = 16 + 10 + 7/16
-                 = 26 + 0.4375
-                 = 26.4375
-    ```
+   (c) (1A.7)16 = 1×16^1 + 10×16^0 + 7×16^-1
+                = 16 + 10 + 7/16
+                = 26 + 0.4375
+                = 26.4375
+   ```
 
-    Step 2 — add
-    ```
-          3.5000
-          2.5000
-       + 26.4375
-       ----------
-         32.4375
-    ```
+   Step 2 — add
+   ```
+         3.5000
+         2.5000
+      + 26.4375
+      ----------
+        32.4375
+   ```
 
-    Step 3 — convert 32.4375 to hexadecimal
+   Step 3 — convert 32.4375 to hexadecimal
 
-    Integer part 32, by repeated division by 16
-    ```
-       32 / 16 = 2   remainder 0     (LSD)
-        2 / 16 = 0   remainder 2     (MSD)
+   Integer part 32, by repeated division by 16
+   ```
+      32 / 16 = 2   remainder 0     (LSD)
+       2 / 16 = 0   remainder 2     (MSD)
 
-       (32)10 = (20)16
-    ```
+      (32)10 = (20)16
+   ```
 
-    Fraction part 0.4375, by repeated multiplication by 16
-    ```
-       0.4375 × 16 = 7.0   ->  digit 7 , remainder 0 , stop
+   Fraction part 0.4375, by repeated multiplication by 16
+   ```
+      0.4375 × 16 = 7.0   ->  digit 7 , remainder 0 , stop
 
-       0.4375 = (0.7)16
-    ```
+      0.4375 = (0.7)16
+   ```
 
-    Answer
-    ```
-       3.5(10) + 2.4(8) + 1A.7(16) = (20.7)16
-    ```
+   Answer
+   ```
+      3.5(10) + 2.4(8) + 1A.7(16) = (20.7)16
+   ```
 
-    Verification
-    ```
-       (20.7)16 = 2×16 + 0 + 7/16
-                = 32 + 0.4375
-                = 32.4375        correct
-    ```
+   Verification
+   ```
+      (20.7)16 = 2×16 + 0 + 7/16
+               = 32 + 0.4375
+               = 32.4375        correct
+   ```
 
-    - Points to note: when bases are mixed, always convert everything to a `common base` first — decimal is the easiest for hand calculation. For the fraction, multiply by the target base and read the `integer carries downward`; for the integer part, divide and read the `remainders upward`.
+   - Points to note: when bases are mixed, always convert everything to a `common base` first — decimal is the easiest for hand calculation. For the fraction, multiply by the target base and read the `integer carries downward`; for the integer part, divide and read the `remainders upward`.
 
 23. **$(12345)_{10} = (?)_8$** *[Bangladesh Bank Assistant Programmer 2019 compact it 1156 (ET: DU)]*
 
 Answer: Divide the decimal number repeatedly by 8 and read the remainders from bottom to top.
-    ```
-       12345 / 8 = 1543   remainder 1     (LSD)
-        1543 / 8 =  192   remainder 7
-         192 / 8 =   24   remainder 0
-          24 / 8 =    3   remainder 0
-           3 / 8 =    0   remainder 3     (MSD)
+  ```
+     12345 / 8 = 1543   remainder 1     (LSD)
+      1543 / 8 =  192   remainder 7
+       192 / 8 =   24   remainder 0
+        24 / 8 =    3   remainder 0
+         3 / 8 =    0   remainder 3     (MSD)
 
-    Reading the remainders upward:
-    ```
-    ```
-       (12345)10 = (30071)8
-    ```
+   Reading the remainders upward:
+  ```
+   ```
+      (12345)10 = (30071)8
+   ```
 
-    Verification by place value
-    ```
-       (30071)8 = 3×8^4 + 0×8^3 + 0×8^2 + 7×8^1 + 1×8^0
-                = 3×4096 + 0 + 0 + 7×8 + 1
-                = 12288 + 56 + 1
-                = 12345        correct
-    ```
+   Verification by place value
+   ```
+      (30071)8 = 3×8^4 + 0×8^3 + 0×8^2 + 7×8^1 + 1×8^0
+               = 3×4096 + 0 + 0 + 7×8 + 1
+               = 12288 + 56 + 1
+               = 12345        correct
+   ```
 
-    Cross-check through binary
-    ```
-       3 = 011    0 = 000    0 = 000    7 = 111    1 = 001
+   Cross-check through binary
+   ```
+      3 = 011    0 = 000    0 = 000    7 = 111    1 = 001
 
-       (30071)8 = (011 000 000 111 001)2 = (11000000111001)2
+      (30071)8 = (011 000 000 111 001)2 = (11000000111001)2
 
-       regroup in fours from the right : 0011 0000 0011 1001
-                                       =   3    0    3    9
+      regroup in fours from the right : 0011 0000 0011 1001
+                                      =   3    0    3    9
 
-       so (12345)10 = (3039)16
-       check : 3×4096 + 0 + 3×16 + 9 = 12288 + 48 + 9 = 12345      correct
-    ```
+      so (12345)10 = (3039)16
+      check : 3×4096 + 0 + 3×16 + 9 = 12288 + 48 + 9 = 12345      correct
+   ```
 
-    - Points to note: the last remainder is always the most significant digit, so the remainders must be read `upward`. The same divide-and-remainder method works for any target base — divide by 2 for binary, 8 for octal, 16 for hexadecimal.
+   - Points to note: the last remainder is always the most significant digit, so the remainders must be read `upward`. The same divide-and-remainder method works for any target base — divide by 2 for binary, 8 for octal, 16 for hexadecimal.
 
 24. **Convert $(2345)_{10}$ to Hexadecimal and $(\text{ABCD})_{16}$ to octal number.** *[ICT Ministry Assistant Programmer 2017 compact it 1240 (ET: N/A)]*
 
 Answer: Part 1 — (2345)10 to hexadecimal
-    - Divide repeatedly by 16 and read the remainders upward.
-    ```
-       2345 / 16 = 146   remainder  9        (LSD)
-        146 / 16 =   9   remainder  2
-          9 / 16 =   0   remainder  9        (MSD)
-    ```
-    ```
-       (2345)10 = (929)16
-    ```
-    Check
-    ```
-       (929)16 = 9×256 + 2×16 + 9
-               = 2304 + 32 + 9
-               = 2345        correct
-    ```
+  - Divide repeatedly by 16 and read the remainders upward.
+  ```
+     2345 / 16 = 146   remainder  9        (LSD)
+      146 / 16 =   9   remainder  2
+        9 / 16 =   0   remainder  9        (MSD)
+  ```
+  ```
+     (2345)10 = (929)16
+  ```
+  Check
+  ```
+     (929)16 = 9×256 + 2×16 + 9
+             = 2304 + 32 + 9
+             = 2345        correct
+  ```
 
-    Part 2 — (ABCD)16 to octal
-    - Go through binary: 4 bits per hex digit, then regroup in threes.
-    ```
-    Step 1 : each hex digit -> 4 bits
-       A = 1010    B = 1011    C = 1100    D = 1101
+   Part 2 — (ABCD)16 to octal
+   - Go through binary: 4 bits per hex digit, then regroup in threes.
+   ```
+   Step 1 : each hex digit -> 4 bits
+      A = 1010    B = 1011    C = 1100    D = 1101
 
-       (ABCD)16 = (1010 1011 1100 1101)2 = (1010101111001101)2
+      (ABCD)16 = (1010 1011 1100 1101)2 = (1010101111001101)2
 
-    Step 2 : regroup the same bits in THREES, from the RIGHT
-       1 010 101 111 001 101
-       pad the left group :  001 010 101 111 001 101
+   Step 2 : regroup the same bits in THREES, from the RIGHT
+      1 010 101 111 001 101
+      pad the left group :  001 010 101 111 001 101
 
-    Step 3 : each group of 3 bits -> one octal digit
-       001 = 1
-       010 = 2
-       101 = 5
-       111 = 7
-       001 = 1
-       101 = 5
-    ```
-    ```
-       (ABCD)16 = (125715)8
-    ```
+   Step 3 : each group of 3 bits -> one octal digit
+      001 = 1
+      010 = 2
+      101 = 5
+      111 = 7
+      001 = 1
+      101 = 5
+   ```
+   ```
+      (ABCD)16 = (125715)8
+   ```
 
-    Verification through decimal
-    ```
-       (ABCD)16  = 10×4096 + 11×256 + 12×16 + 13
-                 = 40960 + 2816 + 192 + 13 = 43981
+   Verification through decimal
+   ```
+      (ABCD)16  = 10×4096 + 11×256 + 12×16 + 13
+                = 40960 + 2816 + 192 + 13 = 43981
 
-       (125715)8 = 1×32768 + 2×4096 + 5×512 + 7×64 + 1×8 + 5
-                 = 32768 + 8192 + 2560 + 448 + 8 + 5 = 43981      correct
-    ```
+      (125715)8 = 1×32768 + 2×4096 + 5×512 + 7×64 + 1×8 + 5
+                = 32768 + 8192 + 2560 + 448 + 8 + 5 = 43981      correct
+   ```
 
-    Hex digit reference
-    ```
-       10 = A    11 = B    12 = C    13 = D    14 = E    15 = F
-    ```
+   Hex digit reference
+   ```
+      10 = A    11 = B    12 = C    13 = D    14 = E    15 = F
+   ```
 
-    - Points to note: decimal conversions need division; hex-octal conversions need only regrouping of bits. Always group from the right and pad zeros on the left.
+   - Points to note: decimal conversions need division; hex-octal conversions need only regrouping of bits. Always group from the right and pad zeros on the left.
 
 25. **a) Describe the binary and hexadecimal numbering methods with numerical examples.** *[Ministry of Finance Programmer 2013 compact it 1269 (ET: N/A)]*
 
 Answer: Binary number system
-    - `Base 2`, using only the digits `0 and 1`. Each digit is called a `bit`.
-    - Each position carries a place value that is a power of 2.
-    ```
-       Place :  2^7  2^6  2^5  2^4  2^3  2^2  2^1  2^0
-       Value :  128   64   32   16    8    4    2    1
-    ```
-    - Example — binary to decimal:
-    ```
-       (110101)2 = 32 + 16 + 0 + 4 + 0 + 1 = (53)10
-    ```
-    - Example — decimal to binary, by repeated division by 2:
-    ```
-       53 / 2 = 26  r 1   (LSB)
-       26 / 2 = 13  r 0
-       13 / 2 =  6  r 1
-        6 / 2 =  3  r 0
-        3 / 2 =  1  r 1
-        1 / 2 =  0  r 1   (MSB)
+  - `Base 2`, using only the digits `0 and 1`. Each digit is called a `bit`.
+  - Each position carries a place value that is a power of 2.
+  ```
+     Place :  2^7  2^6  2^5  2^4  2^3  2^2  2^1  2^0
+     Value :  128   64   32   16    8    4    2    1
+  ```
+  - Example — binary to decimal:
+  ```
+     (110101)2 = 32 + 16 + 0 + 4 + 0 + 1 = (53)10
+  ```
+  - Example — decimal to binary, by repeated division by 2:
+  ```
+     53 / 2 = 26  r 1   (LSB)
+     26 / 2 = 13  r 0
+     13 / 2 =  6  r 1
+      6 / 2 =  3  r 0
+      3 / 2 =  1  r 1
+      1 / 2 =  0  r 1   (MSB)
 
-       (53)10 = (110101)2
-    ```
-    - Fractions use negative powers: `(0.101)2 = 0.5 + 0.125 = 0.625`.
-    - Why it is used: a transistor has two clean states, off and on, so binary circuits are simple and highly noise-immune, and Boolean algebra applies directly.
+      (53)10 = (110101)2
+  ```
+   - Fractions use negative powers: `(0.101)2 = 0.5 + 0.125 = 0.625`.
+   - Why it is used: a transistor has two clean states, off and on, so binary circuits are simple and highly noise-immune, and Boolean algebra applies directly.
 
-    Hexadecimal number system
-    - `Base 16`, using sixteen digits: `0-9` and then `A-F` for the values 10 to 15.
-    ```
-       A = 10    B = 11    C = 12    D = 13    E = 14    F = 15
+   Hexadecimal number system
+   - `Base 16`, using sixteen digits: `0-9` and then `A-F` for the values 10 to 15.
+   ```
+      A = 10    B = 11    C = 12    D = 13    E = 14    F = 15
 
-       Place :  16^3   16^2   16^1   16^0
-       Value :  4096    256     16      1
-    ```
-    - Example — hex to decimal:
-    ```
-       (2A9)16 = 2×256 + 10×16 + 9 = 512 + 160 + 9 = (681)10
-    ```
-    - Example — decimal to hex, by repeated division by 16:
-    ```
-       681 / 16 = 42  r  9        (LSD)
-        42 / 16 =  2  r 10 = A
-         2 / 16 =  0  r  2        (MSD)
+      Place :  16^3   16^2   16^1   16^0
+      Value :  4096    256     16      1
+   ```
+   - Example — hex to decimal:
+   ```
+      (2A9)16 = 2×256 + 10×16 + 9 = 512 + 160 + 9 = (681)10
+   ```
+   - Example — decimal to hex, by repeated division by 16:
+   ```
+      681 / 16 = 42  r  9        (LSD)
+       42 / 16 =  2  r 10 = A
+        2 / 16 =  0  r  2        (MSD)
 
-       (681)10 = (2A9)16
-    ```
-    - The important property: `16 = 2^4`, so `one hex digit is exactly four bits`. Conversion to and from binary is pure substitution, with no arithmetic.
-    ```
-       2 = 0010    A = 1010    9 = 1001
+      (681)10 = (2A9)16
+   ```
+   - The important property: `16 = 2^4`, so `one hex digit is exactly four bits`. Conversion to and from binary is pure substitution, with no arithmetic.
+   ```
+      2 = 0010    A = 1010    9 = 1001
 
-       (2A9)16 = (0010 1010 1001)2
-    ```
+      (2A9)16 = (0010 1010 1001)2
+   ```
 
-    Why hexadecimal is used
-    - It is a `compact shorthand for binary`. A 32-bit address takes 32 binary digits but only 8 hex digits, so it is far easier to read, write and check by eye.
-    - Memory addresses, colour codes (`#FF8000`), MAC addresses, error codes and machine-code dumps are all written in hex for this reason.
-    - Unlike decimal, no calculation is needed to move between hex and binary — which is exactly why base 16 was chosen rather than base 10.
+   Why hexadecimal is used
+   - It is a `compact shorthand for binary`. A 32-bit address takes 32 binary digits but only 8 hex digits, so it is far easier to read, write and check by eye.
+   - Memory addresses, colour codes (`#FF8000`), MAC addresses, error codes and machine-code dumps are all written in hex for this reason.
+   - Unlike decimal, no calculation is needed to move between hex and binary — which is exactly why base 16 was chosen rather than base 10.
 
    The four number systems
    ![A comparison of the binary, octal, decimal and hexadecimal number systems, showing the base, the digits each one uses and the equivalent values side by side](images/number-system-gfg.webp)
@@ -3804,25 +3804,25 @@ Answer: f(A,B,C) = A'B'C' + A'B'C + A'BC + A'BC' + ABC' + ABC
 | **2** (quad) | 1, 5, 9, 13 | **C = 0, D = 1** | **`C'D`** |
 | **3** (pair) | 12, 14 | **A = 1, B = 1, D = 0** | **`ABD'`** |
 
-    - **Group 1** uses the wrap-around between rows `AB = 00` and `AB = 10` — they differ only in `A`, so `A` drops out.
-    - **Group 2** is the whole `CD = 01` column, which spans all four rows, so both `A` and `B` drop out.
-    - **Group 3:** minterms 12 (`1100`) and 14 (`1110`) are the only way to cover 12 and 14. They differ only in `C`, so `C` drops out.
+   - **Group 1** uses the wrap-around between rows `AB = 00` and `AB = 10` — they differ only in `A`, so `A` drops out.
+   - **Group 2** is the whole `CD = 01` column, which spans all four rows, so both `A` and `B` drop out.
+   - **Group 3:** minterms 12 (`1100`) and 14 (`1110`) are the only way to cover 12 and 14. They differ only in `C`, so `C` drops out.
 
-    Step 3 — check the cover
-    ```
-    B'D   -> {1, 3, 9, 11}
-    C'D   -> {1, 5, 9, 13}
-    ABD'  -> {12, 14}
-    union -> {1, 3, 5, 9, 11, 12, 13, 14}   = exactly the 8 given minterms
-    ```
+   Step 3 — check the cover
+   ```
+   B'D   -> {1, 3, 9, 11}
+   C'D   -> {1, 5, 9, 13}
+   ABD'  -> {12, 14}
+   union -> {1, 3, 5, 9, 11, 12, 13, 14}   = exactly the 8 given minterms
+   ```
 
-    **Minimal SOP:**
-    $$F(A,B,C,D) = \bar{B}D + \bar{C}D + AB\bar{D}$$
+   **Minimal SOP:**
+   $$F(A,B,C,D) = \bar{B}D + \bar{C}D + AB\bar{D}$$
 
-    Points to note
-    - **m13 does not need its own term.** It is already inside Group 2 (`C'D`). A common error here is to add the pair `(12, 13) = ABC'`, which makes a **fourth, redundant** term — a correct cover, but not a minimal one. Always check whether a cell is already covered before adding a group for it.
-    - **m12 and m14 cannot be grouped any larger.** Their other neighbours — m8, m4, m15, m10 — are all 0, so a pair is the biggest group possible there.
-    - Minterms 1 and 9 are covered **twice**, by both quads. Overlap is allowed and is usually what makes the groups as large as they can be.
+   Points to note
+   - **m13 does not need its own term.** It is already inside Group 2 (`C'D`). A common error here is to add the pair `(12, 13) = ABC'`, which makes a **fourth, redundant** term — a correct cover, but not a minimal one. Always check whether a cell is already covered before adding a group for it.
+   - **m12 and m14 cannot be grouped any larger.** Their other neighbours — m8, m4, m15, m10 — are all 0, so a pair is the biggest group possible there.
+   - Minterms 1 and 9 are covered **twice**, by both quads. Overlap is allowed and is usually what makes the groups as large as they can be.
 
 6. **Show minimal function using K-Map: F(A, B, C, D) = \sum(2, 8, 9, 11, 13, 15).** *[BPDB Assistant Engineer (CSE) 10.05.2024 compact it 391 (ET: BUET)], [BICIC Assistant Programmer 2022 compact it 632 (ET: BUET)]*
 
@@ -3918,24 +3918,24 @@ Answer: F(A,B,C,D) = Sigma(2, 8, 9, 11, 13, 15)
 | **2** | column `CD = 00, 01` in rows `AB = 00, 10` (wraps top to bottom) | 0, 1, 8, 9 | **B = 0, C = 0** | **`B'C'`** |
 | **3** | the **four corners** | 0, 2, 8, 10 | **B = 0, D = 0** | **`B'D'`** |
 
-    - Group 2 and Group 3 both use the **wrap-around** property: rows `AB = 00` and `AB = 10` are adjacent (they differ only in `A`), and columns `CD = 00` and `CD = 10` are adjacent (they differ only in `C`). The four-corner group is the classic example.
-    - How a term is read: look at which variables stay **constant** across the group. In Group 1, `B` is 1 everywhere and `D` is 1 everywhere, while `A` and `C` take both values — so `A` and `C` drop out and the term is `BD`.
+   - Group 2 and Group 3 both use the **wrap-around** property: rows `AB = 00` and `AB = 10` are adjacent (they differ only in `A`), and columns `CD = 00` and `CD = 10` are adjacent (they differ only in `C`). The four-corner group is the classic example.
+   - How a term is read: look at which variables stay **constant** across the group. In Group 1, `B` is 1 everywhere and `D` is 1 everywhere, while `A` and `C` take both values — so `A` and `C` drop out and the term is `BD`.
 
-    Step 3 — check the cover
-    ```
-    BD    -> {5, 7, 13, 15}
-    B'C'  -> {0, 1, 8, 9}
-    B'D'  -> {0, 2, 8, 10}
-    union -> {0, 1, 2, 5, 7, 8, 9, 10, 13, 15}   = exactly the 10 given minterms
-    ```
+   Step 3 — check the cover
+   ```
+   BD    -> {5, 7, 13, 15}
+   B'C'  -> {0, 1, 8, 9}
+   B'D'  -> {0, 2, 8, 10}
+   union -> {0, 1, 2, 5, 7, 8, 9, 10, 13, 15}   = exactly the 10 given minterms
+   ```
 
-    **Minimal SOP:**
-    $$F(A,B,C,D) = BD + \bar{B}\bar{C} + \bar{B}\bar{D}$$
+   **Minimal SOP:**
+   $$F(A,B,C,D) = BD + \bar{B}\bar{C} + \bar{B}\bar{D}$$
 
-    Points to note
-    - **Three 2-literal terms, 6 literals in all.** If the quad `B'C'` were missed, minterms 1 and 9 would need the 3-literal term `B'C'D`, giving 7 literals — worse. Always take the **largest** group available.
-    - `A` disappears from the answer entirely. That is a real result, not an oversight: the map's top and bottom halves are identical, so the output does not depend on `A` at all.
-    - Groups **may overlap** — minterms 0 and 8 appear in two groups here, which is perfectly allowed and often necessary.
+   Points to note
+   - **Three 2-literal terms, 6 literals in all.** If the quad `B'C'` were missed, minterms 1 and 9 would need the 3-literal term `B'C'D`, giving 7 literals — worse. Always take the **largest** group available.
+   - `A` disappears from the answer entirely. That is a real result, not an oversight: the map's top and bottom halves are identical, so the output does not depend on `A` at all.
+   - Groups **may overlap** — minterms 0 and 8 appear in two groups here, which is perfectly allowed and often necessary.
 
 8. **6.8 Simplify the following boolean expression using 4 variable K-map: F(A,B,C,D)= \sum m(0,3,5,7,8,10,11,12,13,14,15). Draw the K-map grid, clearly show your groupings (loops), and write the final simplified Sum-of-Products (SOP) expression.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
 
@@ -4173,92 +4173,92 @@ Answer: The question is `incomplete` — the function to be minimised is not pre
 
 Answer: The question is `incomplete` — the function to be simplified is not present. The method, from expression to K-map to circuit, is set out below with a worked example.
 
-    Worked example
-    ```
-       F(A,B,C) = A'B'C + A'BC' + A'BC + ABC' + ABC
-                = Sigma m(1, 2, 3, 6, 7)
-    ```
+   Worked example
+   ```
+      F(A,B,C) = A'B'C + A'BC' + A'BC + ABC' + ABC
+               = Sigma m(1, 2, 3, 6, 7)
+   ```
 
-    Step 1 — plot the K-map
-    ```
-       A\BC   00   01   11   10
-        0      0    1    1    1
-        1      0    0    1    1
-    ```
+   Step 1 — plot the K-map
+   ```
+      A\BC   00   01   11   10
+       0      0    1    1    1
+       1      0    0    1    1
+   ```
 
-    Step 2 — group
-    ```
-       Group 1 : B    -> m2, m3, m6, m7
-                 columns BC = 11 and 10 , both rows
-                 B = 1 throughout , A and C change   ->  B
+   Step 2 — group
+   ```
+      Group 1 : B    -> m2, m3, m6, m7
+                columns BC = 11 and 10 , both rows
+                B = 1 throughout , A and C change   ->  B
 
-       Group 2 : A'C  -> m1, m3
-                 row A = 0 , columns BC = 01 and 11
-                 A = 0 and C = 1                     ->  A'C
-    ```
+      Group 2 : A'C  -> m1, m3
+                row A = 0 , columns BC = 01 and 11
+                A = 0 and C = 1                     ->  A'C
+   ```
 
-    Step 3 — the simplified expression
-    ```
-       F = B + A'C
-    ```
-    - Ten literals have become three.
+   Step 3 — the simplified expression
+   ```
+      F = B + A'C
+   ```
+   - Ten literals have become three.
 
-    Step 4 — verification
-    ```
-       A B C | original | B + A'C
-       0 0 0 |    0     |    0
-       0 0 1 |    1     |    1
-       0 1 0 |    1     |    1
-       0 1 1 |    1     |    1
-       1 0 0 |    0     |    0
-       1 0 1 |    0     |    0
-       1 1 0 |    1     |    1
-       1 1 1 |    1     |    1        identical
-    ```
+   Step 4 — verification
+   ```
+      A B C | original | B + A'C
+      0 0 0 |    0     |    0
+      0 0 1 |    1     |    1
+      0 1 0 |    1     |    1
+      0 1 1 |    1     |    1
+      1 0 0 |    0     |    0
+      1 0 1 |    0     |    0
+      1 1 0 |    1     |    1
+      1 1 1 |    1     |    1        identical
+   ```
 
-    Step 5 — the logic circuit
-    ```
-       A ---|>o--- A' ---|‾‾\
-                         |    )--- A'C ---|\
-       C ----------------|__/             | )--- F = B + A'C
-                                          |/
-       B ---------------------------------+
-    ```
-    ```
-       Components : 1 inverter , 1 two-input AND gate , 1 two-input OR gate
-    ```
-    - Implementing the original expression directly would need 3 inverters, five 3-input AND gates and one 5-input OR gate — nine gates instead of three. That saving is the whole purpose of simplification.
+   Step 5 — the logic circuit
+   ```
+      A ---|>o--- A' ---|‾‾\
+                        |    )--- A'C ---|\
+      C ----------------|__/             | )--- F = B + A'C
+                                         |/
+      B ---------------------------------+
+   ```
+   ```
+      Components : 1 inverter , 1 two-input AND gate , 1 two-input OR gate
+   ```
+   - Implementing the original expression directly would need 3 inverters, five 3-input AND gates and one 5-input OR gate — nine gates instead of three. That saving is the whole purpose of simplification.
 
-    The NAND-only version, which examiners often ask for next
-    ```
-       F = B + A'C
-         = ((B + A'C)')'
-         = (B' . (A'C)')'          De Morgan
+   The NAND-only version, which examiners often ask for next
+   ```
+      F = B + A'C
+        = ((B + A'C)')'
+        = (B' . (A'C)')'          De Morgan
 
-       A ---+--|\
-            +--| )o--- A' ---|\
-                              | )o--- (A'C)' ---+
-       C ---------------------|/                |---|\
-                                                |   | )o--- F
-       B ---+--|\                               |---|/
-            +--| )o--- B' ----------------------+
-    ```
-    ```
-       4 NAND gates : two used as inverters, one for A'C, one for the OR
-    ```
+      A ---+--|\
+           +--| )o--- A' ---|\
+                             | )o--- (A'C)' ---+
+      C ---------------------|/                |---|\
+                                               |   | )o--- F
+      B ---+--|\                               |---|/
+           +--| )o--- B' ----------------------+
+   ```
+   ```
+      4 NAND gates : two used as inverters, one for A'C, one for the OR
+   ```
 
-    The general procedure to state
-    ```
-       1. Expand the function into minterms.
-       2. Plot them on a Gray-coded K-map.
-       3. Group adjacent 1s into the largest possible blocks of 2^n,
-          overlapping and wrapping round the edges as needed.
-       4. Read each group : keep the constant variables, drop the changing ones.
-       5. Sum the terms - that is the minimal SOP.
-       6. Verify against the truth table.
-       7. Draw the circuit : one AND gate per product term, feeding one OR gate,
-          with inverters for the complemented inputs.
-    ```
+   The general procedure to state
+   ```
+      1. Expand the function into minterms.
+      2. Plot them on a Gray-coded K-map.
+      3. Group adjacent 1s into the largest possible blocks of 2^n,
+         overlapping and wrapping round the edges as needed.
+      4. Read each group : keep the constant variables, drop the changing ones.
+      5. Sum the terms - that is the minimal SOP.
+      6. Verify against the truth table.
+      7. Draw the circuit : one AND gate per product term, feeding one OR gate,
+         with inverters for the complemented inputs.
+   ```
 
 12. **Simplify F(A, B, C, D) = ACD + AB + \overline{D} + AC\overline{D} using K-map and draw the logic circuits.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 667 (ET: N/A)]*
 
@@ -4340,199 +4340,199 @@ Answer: F(A, B, C, D) = ACD + AB + D' + ACD'
 
 Answer: The question is `incomplete` — the two K-maps, which were printed as filled grids, are not present. The method for reading a completed K-map is set out below with worked examples.
 
-    How to read a K-map that is already filled in
-    ```
-       1. Confirm the labelling is in GRAY CODE : 00 , 01 , 11 , 10.
-          If it is not, the adjacency property does not hold and no
-          grouping is valid.
+   How to read a K-map that is already filled in
+   ```
+      1. Confirm the labelling is in GRAY CODE : 00 , 01 , 11 , 10.
+         If it is not, the adjacency property does not hold and no
+         grouping is valid.
 
-       2. Group the 1s into blocks of 1, 2, 4, 8 or 16 - as LARGE as
-          possible, overlapping freely, and wrapping round every edge.
+      2. Group the 1s into blocks of 1, 2, 4, 8 or 16 - as LARGE as
+         possible, overlapping freely, and wrapping round every edge.
 
-       3. Read each group : keep the variables that stay CONSTANT across
-          it, and drop those that change. A constant 1 gives the variable
-          itself ; a constant 0 gives its complement.
+      3. Read each group : keep the variables that stay CONSTANT across
+         it, and drop those that change. A constant 1 gives the variable
+         itself ; a constant 0 gives its complement.
 
-       4. Sum the group terms to get the minimal SOP.
-    ```
+      4. Sum the group terms to get the minimal SOP.
+   ```
 
-    Example (i) — a 4-variable map
-    ```
-       AB\CD   00   01   11   10
-        00      1    1    0    0
-        01      1    1    0    0
-        11      1    1    1    1
-        10      1    1    1    1
-    ```
-    Groups
-    ```
-       Group 1 : C'   -> the two whole columns CD = 00 and 01 (8 cells)
-                         C = 0 throughout  ->  C'
+   Example (i) — a 4-variable map
+   ```
+      AB\CD   00   01   11   10
+       00      1    1    0    0
+       01      1    1    0    0
+       11      1    1    1    1
+       10      1    1    1    1
+   ```
+   Groups
+   ```
+      Group 1 : C'   -> the two whole columns CD = 00 and 01 (8 cells)
+                        C = 0 throughout  ->  C'
 
-       Group 2 : A    -> the two whole rows AB = 11 and 10 (8 cells)
-                         A = 1 throughout  ->  A
+      Group 2 : A    -> the two whole rows AB = 11 and 10 (8 cells)
+                        A = 1 throughout  ->  A
 
-       F = A + C'
-    ```
+      F = A + C'
+   ```
 
-    Example (ii) — a map with a wrap-around group
-    ```
-       AB\CD   00   01   11   10
-        00      1    0    0    1
-        01      0    0    0    0
-        11      0    0    0    0
-        10      1    0    0    1
-    ```
-    Group
-    ```
-       The FOUR CORNERS are all adjacent, because the map wraps in both
-       directions. They form one group of four.
+   Example (ii) — a map with a wrap-around group
+   ```
+      AB\CD   00   01   11   10
+       00      1    0    0    1
+       01      0    0    0    0
+       11      0    0    0    0
+       10      1    0    0    1
+   ```
+   Group
+   ```
+      The FOUR CORNERS are all adjacent, because the map wraps in both
+      directions. They form one group of four.
 
-       B = 0 and D = 0 throughout ; A and C change.
+      B = 0 and D = 0 throughout ; A and C change.
 
-       F = B'D'
-    ```
-    - The four-corner group is the single most commonly missed pattern in K-map questions.
+      F = B'D'
+   ```
+   - The four-corner group is the single most commonly missed pattern in K-map questions.
 
-    - Common errors to avoid: binary instead of Gray-code labelling, missing wrap-around groups (especially the four corners), a group smaller than it could be, grouping a non-power-of-two number of cells, or leaving a 1 uncovered.
+   - Common errors to avoid: binary instead of Gray-code labelling, missing wrap-around groups (especially the four corners), a group smaller than it could be, grouping a non-power-of-two number of cells, or leaving a 1 uncovered.
 
 14. **Simplify \bar{A}\,\bar{B}\,\bar{C} + ABC + A\bar{B}\,\bar{C} using K-map.** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 compact it 859 (ET: N/A)]*
 
 Answer: F = A'B'C' + ABC + AB'C'
 
-    Step 1 — list the minterms
-    ```
-       A'B'C' = 000 = m0
-       ABC    = 111 = m7
-       AB'C'  = 100 = m4
+   Step 1 — list the minterms
+   ```
+      A'B'C' = 000 = m0
+      ABC    = 111 = m7
+      AB'C'  = 100 = m4
 
-       F(A,B,C) = Sigma m(0, 4, 7)
-    ```
+      F(A,B,C) = Sigma m(0, 4, 7)
+   ```
 
-    Step 2 — K-map (rows A, columns BC in Gray code)
-    ```
-       A\BC   00    01    11    10
-        0     1     0     0     0        m0  m1  m3  m2
-        1     1     0     1     0        m4  m5  m7  m6
-    ```
+   Step 2 — K-map (rows A, columns BC in Gray code)
+   ```
+      A\BC   00    01    11    10
+       0     1     0     0     0        m0  m1  m3  m2
+       1     1     0     1     0        m4  m5  m7  m6
+   ```
 
-    Step 3 — groupings
-    ```
-    Loop 1 : B'C'   -> m0, m4
-             column BC = 00 , both rows
-             B = 0 and C = 0 ; only A changes  ->  B'C'
+   Step 3 — groupings
+   ```
+   Loop 1 : B'C'   -> m0, m4
+            column BC = 00 , both rows
+            B = 0 and C = 0 ; only A changes  ->  B'C'
 
-       A\BC   00    01    11    10
-        0    [1]    .     .     .
-        1    [1]    .     .     .
+      A\BC   00    01    11    10
+       0    [1]    .     .     .
+       1    [1]    .     .     .
 
-    Loop 2 : ABC    -> m7 alone
-             no adjacent 1 (its neighbours m3, m5, m6 are all 0),
-             so it stays a single cell with all three literals
-    ```
+   Loop 2 : ABC    -> m7 alone
+            no adjacent 1 (its neighbours m3, m5, m6 are all 0),
+            so it stays a single cell with all three literals
+   ```
 
-    Final simplified expression
-    ```
-    F = B'C' + ABC
-    ```
+   Final simplified expression
+   ```
+   F = B'C' + ABC
+   ```
 
-    Verification
-    ```
-    A  B  C | original | B'C' + ABC
-    --------+----------+-----------
-    0  0  0 |    1     |     1
-    0  0  1 |    0     |     0
-    0  1  0 |    0     |     0
-    0  1  1 |    0     |     0
-    1  0  0 |    1     |     1
-    1  0  1 |    0     |     0
-    1  1  0 |    0     |     0
-    1  1  1 |    1     |     1        identical
-    ```
+   Verification
+   ```
+   A  B  C | original | B'C' + ABC
+   --------+----------+-----------
+   0  0  0 |    1     |     1
+   0  0  1 |    0     |     0
+   0  1  0 |    0     |     0
+   0  1  1 |    0     |     0
+   1  0  0 |    1     |     1
+   1  0  1 |    0     |     0
+   1  1  0 |    0     |     0
+   1  1  1 |    1     |     1        identical
+   ```
 
-    Circuit
-    ```
-       B ---|>o--- B' ---|‾‾\
-                         |    )--- B'C' ---+
-       C ---|>o--- C' ---|___/             |---|\
-                                           |   | )--- F
-       A ---|‾‾\                           |   |/
-       B ---|    )--- ABC ------------ ----+  (OR)
-       C ---|___/
-    ```
+   Circuit
+   ```
+      B ---|>o--- B' ---|‾‾\
+                        |    )--- B'C' ---+
+      C ---|>o--- C' ---|___/             |---|\
+                                          |   | )--- F
+      A ---|‾‾\                           |   |/
+      B ---|    )--- ABC ------------ ----+  (OR)
+      C ---|___/
+   ```
 
-    - Nine literals have reduced to five. `m7 could not be grouped`, because none of its three neighbours on the map is a 1 — an isolated cell always costs the full n literals, which is a useful thing to state in the exam.
+   - Nine literals have reduced to five. `m7 could not be grouped`, because none of its three neighbours on the map is a 1 — an isolated cell always costs the full n literals, which is a useful thing to state in the exam.
 
 15. **(a) A comparator has two inputs A = A_1 A_0 and B = B_1 B_0 and one output F. Output becomes one whenever the value of A > B (i) Show the truth table for F. (ii) Simplify the function using K-Map.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 798 (ET: N/A)]*
 
 Answer: (i) Truth table
 
-    - A = A1A0 and B = B1B0 are 2-bit numbers, so each takes the values 0, 1, 2, 3. Output F = 1 whenever A > B.
-    ```
-    A1 A0 | A | B1 B0 | B | F        A1 A0 | A | B1 B0 | B | F
-    ------+---+-------+---+---       ------+---+-------+---+---
-     0  0 | 0 |  0  0 | 0 | 0         1  0 | 2 |  0  0 | 0 | 1
-     0  0 | 0 |  0  1 | 1 | 0         1  0 | 2 |  0  1 | 1 | 1
-     0  0 | 0 |  1  1 | 3 | 0         1  0 | 2 |  1  1 | 3 | 0
-     0  0 | 0 |  1  0 | 2 | 0         1  0 | 2 |  1  0 | 2 | 0
-     0  1 | 1 |  0  0 | 0 | 1         1  1 | 3 |  0  0 | 0 | 1
-     0  1 | 1 |  0  1 | 1 | 0         1  1 | 3 |  0  1 | 1 | 1
-     0  1 | 1 |  1  1 | 3 | 0         1  1 | 3 |  1  1 | 3 | 0
-     0  1 | 1 |  1  0 | 2 | 0         1  1 | 3 |  1  0 | 2 | 1
-    ```
-    ```
-    F = 1 for the input combinations  0100, 1000, 1001, 1100, 1101, 1110
-      = Sigma m(4, 8, 9, 12, 13, 14)      with the order A1 A0 B1 B0
-    ```
+   - A = A1A0 and B = B1B0 are 2-bit numbers, so each takes the values 0, 1, 2, 3. Output F = 1 whenever A > B.
+   ```
+   A1 A0 | A | B1 B0 | B | F        A1 A0 | A | B1 B0 | B | F
+   ------+---+-------+---+---       ------+---+-------+---+---
+    0  0 | 0 |  0  0 | 0 | 0         1  0 | 2 |  0  0 | 0 | 1
+    0  0 | 0 |  0  1 | 1 | 0         1  0 | 2 |  0  1 | 1 | 1
+    0  0 | 0 |  1  1 | 3 | 0         1  0 | 2 |  1  1 | 3 | 0
+    0  0 | 0 |  1  0 | 2 | 0         1  0 | 2 |  1  0 | 2 | 0
+    0  1 | 1 |  0  0 | 0 | 1         1  1 | 3 |  0  0 | 0 | 1
+    0  1 | 1 |  0  1 | 1 | 0         1  1 | 3 |  0  1 | 1 | 1
+    0  1 | 1 |  1  1 | 3 | 0         1  1 | 3 |  1  1 | 3 | 0
+    0  1 | 1 |  1  0 | 2 | 0         1  1 | 3 |  1  0 | 2 | 1
+   ```
+   ```
+   F = 1 for the input combinations  0100, 1000, 1001, 1100, 1101, 1110
+     = Sigma m(4, 8, 9, 12, 13, 14)      with the order A1 A0 B1 B0
+   ```
 
-    (ii) K-map (rows A1A0, columns B1B0, both in Gray code order)
-    ```
-       A1A0\B1B0   00    01    11    10
-          00        0     0     0     0
-          01        1     0     0     0
-          11        1     1     0     1
-          10        1     1     0     0
-    ```
+   (ii) K-map (rows A1A0, columns B1B0, both in Gray code order)
+   ```
+      A1A0\B1B0   00    01    11    10
+         00        0     0     0     0
+         01        1     0     0     0
+         11        1     1     0     1
+         10        1     1     0     0
+   ```
 
-    Groupings
-    ```
-    Loop 1 : A1 B1'          -> the four cells in rows 11, 10 and columns 00, 01
-             A1 = 1 and B1 = 0 in all four
-             meaning : A's high bit is 1 and B's high bit is 0, so A > B
+   Groupings
+   ```
+   Loop 1 : A1 B1'          -> the four cells in rows 11, 10 and columns 00, 01
+            A1 = 1 and B1 = 0 in all four
+            meaning : A's high bit is 1 and B's high bit is 0, so A > B
 
-       A1A0\B1B0  00    01    11    10
-          11     [1]   [1]    .     .
-          10     [1]   [1]    .     .
+      A1A0\B1B0  00    01    11    10
+         11     [1]   [1]    .     .
+         10     [1]   [1]    .     .
 
-    Loop 2 : A0 B1' B0'      -> rows 01 and 11 , column 00
-             A0 = 1, B1 = 0, B0 = 0
-             meaning : B is 0 and A is odd, so A >= 1 > 0
+   Loop 2 : A0 B1' B0'      -> rows 01 and 11 , column 00
+            A0 = 1, B1 = 0, B0 = 0
+            meaning : B is 0 and A is odd, so A >= 1 > 0
 
-    Loop 3 : A1 A0 B0'       -> row 11 , columns 00 and 10
-             A1 = 1, A0 = 1, B0 = 0
-             meaning : A is 3 and B is even (0 or 2), so A > B
-    ```
+   Loop 3 : A1 A0 B0'       -> row 11 , columns 00 and 10
+            A1 = 1, A0 = 1, B0 = 0
+            meaning : A is 3 and B is even (0 or 2), so A > B
+   ```
 
-    Simplified expression
-    ```
-    F = A1 B1' + A0 B1' B0' + A1 A0 B0'
-    ```
+   Simplified expression
+   ```
+   F = A1 B1' + A0 B1' B0' + A1 A0 B0'
+   ```
 
-    Circuit
-    ```
-       A1 --|‾‾\
-       B1'--|    )--- A1B1' --------+
-            |___/                   |
-       A0 --|‾‾\                    |---|\
-       B1'--|    )--- A0B1'B0' -----+   | )--- F  (A > B)
-       B0'--|___/                   |   |/
-                                    |  (3-input OR)
-       A1 --|‾‾\                    |
-       A0 --|    )--- A1A0B0' ------+
-       B0'--|___/
-    ```
+   Circuit
+   ```
+      A1 --|‾‾\
+      B1'--|    )--- A1B1' --------+
+           |___/                   |
+      A0 --|‾‾\                    |---|\
+      B1'--|    )--- A0B1'B0' -----+   | )--- F  (A > B)
+      B0'--|___/                   |   |/
+                                   |  (3-input OR)
+      A1 --|‾‾\                    |
+      A0 --|    )--- A1A0B0' ------+
+      B0'--|___/
+   ```
 
-    - This is the standard 2-bit magnitude comparator "greater than" output. The `A < B` output is the mirror image, `A1'B1 + A0'B1B0 + A1'A0'B0`, and `A = B` is `(A1 XNOR B1)(A0 XNOR B0)`.
+   - This is the standard 2-bit magnitude comparator "greater than" output. The `A < B` output is the mirror image, `A1'B1 + A0'B1B0 + A1'A0'B0`, and `A = B` is `(A1 XNOR B1)(A0 XNOR B0)`.
 
 16. **Draw the k-map for the equation:** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 922 (ET: N/A)]*
    F = A'B'C'D' + A'B'CD' + A'BCD' + A'BCD + AB'C'D' + AB'CD' + ABCD' + ABCD
@@ -4627,230 +4627,230 @@ Answer: (i) Truth table
 
 Answer: F = A'B'C' + AB'C' + A'B'C + A'BC + ABC
 
-    Step 1 — list the minterms
-    ```
-       A'B'C' = 000 = m0
-       AB'C'  = 100 = m4
-       A'B'C  = 001 = m1
-       A'BC   = 011 = m3
-       ABC    = 111 = m7
+   Step 1 — list the minterms
+   ```
+      A'B'C' = 000 = m0
+      AB'C'  = 100 = m4
+      A'B'C  = 001 = m1
+      A'BC   = 011 = m3
+      ABC    = 111 = m7
 
-       F(A,B,C) = Sigma m(0, 1, 3, 4, 7)
-    ```
+      F(A,B,C) = Sigma m(0, 1, 3, 4, 7)
+   ```
 
-    Step 2 — K-map (rows A, columns BC in Gray code order)
-    ```
-       A\BC   00    01    11    10
-        0     1     1     1     0        m0  m1  m3  m2
-        1     1     0     1     0        m4  m5  m7  m6
-    ```
+   Step 2 — K-map (rows A, columns BC in Gray code order)
+   ```
+      A\BC   00    01    11    10
+       0     1     1     1     0        m0  m1  m3  m2
+       1     1     0     1     0        m4  m5  m7  m6
+   ```
 
-    Step 3 — groupings
-    ```
-    Loop 1 : A'B'   -> m0, m1
-             row A = 0 , columns BC = 00 and 01
-             A = 0, B = 0 ; only C changes
+   Step 3 — groupings
+   ```
+   Loop 1 : A'B'   -> m0, m1
+            row A = 0 , columns BC = 00 and 01
+            A = 0, B = 0 ; only C changes
 
-    Loop 2 : B'C'   -> m0, m4
-             column BC = 00 , both rows
-             B = 0, C = 0 ; only A changes
+   Loop 2 : B'C'   -> m0, m4
+            column BC = 00 , both rows
+            B = 0, C = 0 ; only A changes
 
-    Loop 3 : BC     -> m3, m7
-             column BC = 11 , both rows
-             B = 1, C = 1 ; only A changes
+   Loop 3 : BC     -> m3, m7
+            column BC = 11 , both rows
+            B = 1, C = 1 ; only A changes
 
-       A\BC   00    01    11    10
-        0    [1]   [1]   [1]    0
-        1    [1]    0    [1]    0
-    ```
+      A\BC   00    01    11    10
+       0    [1]   [1]   [1]    0
+       1    [1]    0    [1]    0
+   ```
 
-    Final simplified expression
-    ```
-    F = A'B' + B'C' + BC
-    ```
+   Final simplified expression
+   ```
+   F = A'B' + B'C' + BC
+   ```
 
-    Verification
-    ```
-    A  B  C | original | A'B' + B'C' + BC
-    --------+----------+-----------------
-    0  0  0 |    1     |   1 + 1 + 0 = 1
-    0  0  1 |    1     |   1 + 0 + 0 = 1
-    0  1  0 |    0     |   0 + 0 + 0 = 0
-    0  1  1 |    1     |   0 + 0 + 1 = 1
-    1  0  0 |    1     |   0 + 1 + 0 = 1
-    1  0  1 |    0     |   0 + 0 + 0 = 0
-    1  1  0 |    0     |   0 + 0 + 0 = 0
-    1  1  1 |    1     |   0 + 0 + 1 = 1        identical
-    ```
+   Verification
+   ```
+   A  B  C | original | A'B' + B'C' + BC
+   --------+----------+-----------------
+   0  0  0 |    1     |   1 + 1 + 0 = 1
+   0  0  1 |    1     |   1 + 0 + 0 = 1
+   0  1  0 |    0     |   0 + 0 + 0 = 0
+   0  1  1 |    1     |   0 + 0 + 1 = 1
+   1  0  0 |    1     |   0 + 1 + 0 = 1
+   1  0  1 |    0     |   0 + 0 + 0 = 0
+   1  1  0 |    0     |   0 + 0 + 0 = 0
+   1  1  1 |    1     |   0 + 0 + 1 = 1        identical
+   ```
 
-    Logic circuit
-    ```
-       A ---|>o--- A' ---|‾‾\
-                         |    )--- A'B' ---+
-       B ---|>o--- B' ---|___/             |
-                  |                        |
-                  +------|‾‾\              |---|\
-                         |    )--- B'C' ---+   | )--- F
-       C ---|>o--- C' ---|___/             |   |/
-                                           |  (3-input OR)
-       B ---|‾‾\                           |
-            |    )--- BC --------- --------+
-       C ---|__/
-    ```
+   Logic circuit
+   ```
+      A ---|>o--- A' ---|‾‾\
+                        |    )--- A'B' ---+
+      B ---|>o--- B' ---|___/             |
+                 |                        |
+                 +------|‾‾\              |---|\
+                        |    )--- B'C' ---+   | )--- F
+      C ---|>o--- C' ---|___/             |   |/
+                                          |  (3-input OR)
+      B ---|‾‾\                           |
+           |    )--- BC --------- --------+
+      C ---|__/
+   ```
 
-    - Fifteen literals have reduced to six. Note that `m0 is used twice`, in Loop 1 and Loop 2 — overlapping loops are allowed and often give a smaller result.
+   - Fifteen literals have reduced to six. Note that `m0 is used twice`, in Loop 1 and Loop 2 — overlapping loops are allowed and often give a smaller result.
 
 18. **f(a, b, c, d) = \bar{a}b\bar{c}\bar{d} + \bar{a}\bar{b}\bar{c}d + \bar{a}b\bar{c}d + ab\bar{c}\bar{d} কে K-map এর সাহায্যে Simplify করুন।** *[NWPGCL Assistant Manager(ICT) 2020 compact it 1038-1039 (ET: DPI)]*
 
 Answer: (Answered in English, as required for IT topics.) f(a,b,c,d) = a'bc'd' + a'b'c'd + a'bc'd + abc'd'
 
-    Step 1 — list the minterms
-    ```
-       a'bc'd' = 0100 = m4
-       a'b'c'd = 0001 = m1
-       a'bc'd  = 0101 = m5
-       abc'd'  = 1100 = m12
+   Step 1 — list the minterms
+   ```
+      a'bc'd' = 0100 = m4
+      a'b'c'd = 0001 = m1
+      a'bc'd  = 0101 = m5
+      abc'd'  = 1100 = m12
 
-       f(a,b,c,d) = Sigma m(1, 4, 5, 12)
-    ```
+      f(a,b,c,d) = Sigma m(1, 4, 5, 12)
+   ```
 
-    Step 2 — K-map (rows ab, columns cd, both in Gray code order)
-    ```
-       ab\cd   00    01    11    10
-        00     0     1     0     0        m0  m1  m3  m2
-        01     1     1     0     0        m4  m5  m7  m6
-        11     1     0     0     0        m12 m13 m15 m14
-        10     0     0     0     0        m8  m9  m11 m10
-    ```
+   Step 2 — K-map (rows ab, columns cd, both in Gray code order)
+   ```
+      ab\cd   00    01    11    10
+       00     0     1     0     0        m0  m1  m3  m2
+       01     1     1     0     0        m4  m5  m7  m6
+       11     1     0     0     0        m12 m13 m15 m14
+       10     0     0     0     0        m8  m9  m11 m10
+   ```
 
-    Step 3 — groupings
-    ```
-    Loop 1 : a'c'd   -> m1, m5
-             rows ab = 00 and 01 , column cd = 01
-             a = 0, c = 0, d = 1 ; only b changes
+   Step 3 — groupings
+   ```
+   Loop 1 : a'c'd   -> m1, m5
+            rows ab = 00 and 01 , column cd = 01
+            a = 0, c = 0, d = 1 ; only b changes
 
-       ab\cd   00    01    11    10
-        00     .    [1]    .     .
-        01     .    [1]    .     .
+      ab\cd   00    01    11    10
+       00     .    [1]    .     .
+       01     .    [1]    .     .
 
-    Loop 2 : bc'd'   -> m4, m12
-             rows ab = 01 and 11 , column cd = 00
-             b = 1, c = 0, d = 0 ; only a changes
+   Loop 2 : bc'd'   -> m4, m12
+            rows ab = 01 and 11 , column cd = 00
+            b = 1, c = 0, d = 0 ; only a changes
 
-       ab\cd   00    01    11    10
-        01    [1]    .     .     .
-        11    [1]    .     .     .
-    ```
+      ab\cd   00    01    11    10
+       01    [1]    .     .     .
+       11    [1]    .     .     .
+   ```
 
-    Final simplified expression
-    ```
-    f(a, b, c, d) = a'c'd + bc'd'
-                  = c'(a'd + bd')
-    ```
+   Final simplified expression
+   ```
+   f(a, b, c, d) = a'c'd + bc'd'
+                 = c'(a'd + bd')
+   ```
 
-    Verification
-    ```
-    m1  = 0001 : a'c'd  = 1.1.1 = 1                covered
-    m4  = 0100 : bc'd'  = 1.1.1 = 1                covered
-    m5  = 0101 : a'c'd  = 1.1.1 = 1                covered
-    m12 = 1100 : bc'd'  = 1.1.1 = 1                covered
+   Verification
+   ```
+   m1  = 0001 : a'c'd  = 1.1.1 = 1                covered
+   m4  = 0100 : bc'd'  = 1.1.1 = 1                covered
+   m5  = 0101 : a'c'd  = 1.1.1 = 1                covered
+   m12 = 1100 : bc'd'  = 1.1.1 = 1                covered
 
-    m0  = 0000 : a'c'd = 0 (d=0) , bc'd' = 0 (b=0)  ->  f = 0   correct
-    m13 = 1101 : a'c'd = 0 (a=1) , bc'd' = 0 (d=1)  ->  f = 0   correct
-    ```
+   m0  = 0000 : a'c'd = 0 (d=0) , bc'd' = 0 (b=0)  ->  f = 0   correct
+   m13 = 1101 : a'c'd = 0 (a=1) , bc'd' = 0 (d=1)  ->  f = 0   correct
+   ```
 
-    Circuit
-    ```
-       a' --|‾‾\
-       c' --|    )--- a'c'd ---+
-       d ---|___/              |---|\
-                               |   | )--- f
-       b ---|‾‾\               |   |/
-       c' --|    )--- bc'd' ---+  (OR)
-       d' --|___/
-    ```
+   Circuit
+   ```
+      a' --|‾‾\
+      c' --|    )--- a'c'd ---+
+      d ---|___/              |---|\
+                              |   | )--- f
+      b ---|‾‾\               |   |/
+      c' --|    )--- bc'd' ---+  (OR)
+      d' --|___/
+   ```
 
-    - Sixteen literals have reduced to six. Note that `c' appears in both terms`, so the factored form `c'(a'd + bd')` saves one more gate input, though it adds a level of delay.
+   - Sixteen literals have reduced to six. Note that `c' appears in both terms`, so the factored form `c'(a'd + bd')` saves one more gate input, though it adds a level of delay.
 
 19. **(গ) Min term কী? K-map-এর সাহায্যে সরল করুন: $\bar{A}\bar{B}\bar{C} + \bar{A}B + AB\bar{C} + AC$** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1074 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Minterm
-    - A `minterm` is a product (AND) term that contains `every variable of the function exactly once`, either in true or in complemented form.
-    - For n variables there are 2^n minterms, and each one is `1 for exactly one row` of the truth table and 0 for all the others.
-    ```
-    For three variables A, B, C :
+  - A `minterm` is a product (AND) term that contains `every variable of the function exactly once`, either in true or in complemented form.
+  - For n variables there are 2^n minterms, and each one is `1 for exactly one row` of the truth table and 0 for all the others.
+  ```
+  For three variables A, B, C :
 
-       Row  A B C | minterm  | symbol
-       -----------+----------+-------
-        0   0 0 0 | A'B'C'   | m0
-        1   0 0 1 | A'B'C    | m1
-        2   0 1 0 | A'BC'    | m2
-        3   0 1 1 | A'BC     | m3
-        4   1 0 0 | AB'C'    | m4
-        5   1 0 1 | AB'C     | m5
-        6   1 1 0 | ABC'     | m6
-        7   1 1 1 | ABC      | m7
-    ```
-    - Rule: a variable appears `complemented` where its bit is 0 and `uncomplemented` where its bit is 1.
-    - Any function can be written as the `sum of the minterms` of the rows where it is 1 — this is the canonical SOP form. The opposite is the `maxterm`, a sum term used for the canonical POS form.
+      Row  A B C | minterm  | symbol
+      -----------+----------+-------
+       0   0 0 0 | A'B'C'   | m0
+       1   0 0 1 | A'B'C    | m1
+       2   0 1 0 | A'BC'    | m2
+       3   0 1 1 | A'BC     | m3
+       4   1 0 0 | AB'C'    | m4
+       5   1 0 1 | AB'C     | m5
+       6   1 1 0 | ABC'     | m6
+       7   1 1 1 | ABC      | m7
+  ```
+   - Rule: a variable appears `complemented` where its bit is 0 and `uncomplemented` where its bit is 1.
+   - Any function can be written as the `sum of the minterms` of the rows where it is 1 — this is the canonical SOP form. The opposite is the `maxterm`, a sum term used for the canonical POS form.
 
-    Simplification of F = A'B'C' + A'B + ABC' + AC
+   Simplification of F = A'B'C' + A'B + ABC' + AC
 
-    Step 1 — expand every term to minterms
-    ```
-       A'B'C' = 000                  -> m0
-       A'B    = 010 , 011            -> m2 , m3
-       ABC'   = 110                  -> m6
-       AC     = 101 , 111            -> m5 , m7
+   Step 1 — expand every term to minterms
+   ```
+      A'B'C' = 000                  -> m0
+      A'B    = 010 , 011            -> m2 , m3
+      ABC'   = 110                  -> m6
+      AC     = 101 , 111            -> m5 , m7
 
-       F = Sigma m(0, 2, 3, 5, 6, 7)
-    ```
+      F = Sigma m(0, 2, 3, 5, 6, 7)
+   ```
 
-    Step 2 — K-map (rows A, columns BC in Gray code order)
-    ```
-       A\BC   00    01    11    10
-        0     1     0     1     1        m0  m1  m3  m2
-        1     0     1     1     1        m4  m5  m7  m6
-    ```
+   Step 2 — K-map (rows A, columns BC in Gray code order)
+   ```
+      A\BC   00    01    11    10
+       0     1     0     1     1        m0  m1  m3  m2
+       1     0     1     1     1        m4  m5  m7  m6
+   ```
 
-    Step 3 — groupings
-    ```
-    Loop 1 : B      -> m2, m3, m6, m7
-             columns BC = 11 and 10 , both rows ; B = 1 in all four
+   Step 3 — groupings
+   ```
+   Loop 1 : B      -> m2, m3, m6, m7
+            columns BC = 11 and 10 , both rows ; B = 1 in all four
 
-       A\BC   00    01    11    10
-        0     .     .    [1]   [1]
-        1     .     .    [1]   [1]
+      A\BC   00    01    11    10
+       0     .     .    [1]   [1]
+       1     .     .    [1]   [1]
 
-    Loop 2 : A'C'   -> m0, m2
-             row A = 0 , columns BC = 00 and 10 (they wrap around)
-             A = 0 and C = 0
+   Loop 2 : A'C'   -> m0, m2
+            row A = 0 , columns BC = 00 and 10 (they wrap around)
+            A = 0 and C = 0
 
-    Loop 3 : AC     -> m5, m7
-             row A = 1 , columns BC = 01 and 11 ; A = 1 and C = 1
-    ```
+   Loop 3 : AC     -> m5, m7
+            row A = 1 , columns BC = 01 and 11 ; A = 1 and C = 1
+   ```
 
-    Final simplified expression
-    ```
-    F = B + A'C' + AC
-      = B + (A XNOR C)
-    ```
+   Final simplified expression
+   ```
+   F = B + A'C' + AC
+     = B + (A XNOR C)
+   ```
 
-    Verification
-    ```
-    A  B  C | original | B + A'C' + AC
-    --------+----------+--------------
-    0  0  0 |    1     |  0 + 1 + 0 = 1
-    0  0  1 |    0     |  0 + 0 + 0 = 0
-    0  1  0 |    1     |  1 + 1 + 0 = 1
-    0  1  1 |    1     |  1 + 0 + 0 = 1
-    1  0  0 |    0     |  0 + 0 + 0 = 0
-    1  0  1 |    1     |  0 + 0 + 1 = 1
-    1  1  0 |    1     |  1 + 0 + 0 = 1
-    1  1  1 |    1     |  1 + 0 + 1 = 1        identical
-    ```
+   Verification
+   ```
+   A  B  C | original | B + A'C' + AC
+   --------+----------+--------------
+   0  0  0 |    1     |  0 + 1 + 0 = 1
+   0  0  1 |    0     |  0 + 0 + 0 = 0
+   0  1  0 |    1     |  1 + 1 + 0 = 1
+   0  1  1 |    1     |  1 + 0 + 0 = 1
+   1  0  0 |    0     |  0 + 0 + 0 = 0
+   1  0  1 |    1     |  0 + 0 + 1 = 1
+   1  1  0 |    1     |  1 + 0 + 0 = 1
+   1  1  1 |    1     |  1 + 0 + 1 = 1        identical
+   ```
 
-    - The map `wraps around` horizontally, which is what allows m0 and m2 to be grouped even though they sit at opposite ends of the row. Forgetting this wrap-around is the commonest K-map mistake.
+   - The map `wraps around` horizontally, which is what allows m0 and m2 to be grouped even though they sit at opposite ends of the row. Forgetting this wrap-around is the commonest K-map mistake.
 
    What a K-map is
    ![A Karnaugh map drawn as a grid of cells labelled in Gray code, with adjacent cells differing in only one variable and groups of ones circled to form simplified product terms](images/kmap-gfg.webp)
@@ -4861,147 +4861,147 @@ Answer: (Answered in English, as required for IT topics.) Minterm
 
 Answer: F(A,B,C) = A'B'C' + A'B + ABC' + AC
 
-    Step 1 — expand every term to minterms
-    ```
-       A'B'C' = 000                  -> m0
-       A'B    = 010 , 011            -> m2 , m3
-       ABC'   = 110                  -> m6
-       AC     = 101 , 111            -> m5 , m7
+   Step 1 — expand every term to minterms
+   ```
+      A'B'C' = 000                  -> m0
+      A'B    = 010 , 011            -> m2 , m3
+      ABC'   = 110                  -> m6
+      AC     = 101 , 111            -> m5 , m7
 
-       F = Sigma m(0, 2, 3, 5, 6, 7)
-    ```
+      F = Sigma m(0, 2, 3, 5, 6, 7)
+   ```
 
-    Step 2 — K-map (rows A, columns BC in Gray code order)
-    ```
-       A\BC   00    01    11    10
-        0     1     0     1     1        m0  m1  m3  m2
-        1     0     1     1     1        m4  m5  m7  m6
-    ```
+   Step 2 — K-map (rows A, columns BC in Gray code order)
+   ```
+      A\BC   00    01    11    10
+       0     1     0     1     1        m0  m1  m3  m2
+       1     0     1     1     1        m4  m5  m7  m6
+   ```
 
-    Step 3 — groupings
-    ```
-    Loop 1 : B      -> m2, m3, m6, m7
-             the two columns BC = 11 and 10 , both rows
+   Step 3 — groupings
+   ```
+   Loop 1 : B      -> m2, m3, m6, m7
+            the two columns BC = 11 and 10 , both rows
 
-       A\BC   00    01    11    10
-        0     .     .    [1]   [1]
-        1     .     .    [1]   [1]
+      A\BC   00    01    11    10
+       0     .     .    [1]   [1]
+       1     .     .    [1]   [1]
 
-    Loop 2 : A'C'   -> m0, m2
-             row A = 0 , columns BC = 00 and 10 , wrapping round the edge
+   Loop 2 : A'C'   -> m0, m2
+            row A = 0 , columns BC = 00 and 10 , wrapping round the edge
 
-       A\BC   00    01    11    10
-        0    [1]    .     .    [1]
-        1     .     .     .     .
+      A\BC   00    01    11    10
+       0    [1]    .     .    [1]
+       1     .     .     .     .
 
-    Loop 3 : AC     -> m5, m7
-             row A = 1 , columns BC = 01 and 11
+   Loop 3 : AC     -> m5, m7
+            row A = 1 , columns BC = 01 and 11
 
-       A\BC   00    01    11    10
-        0     .     .     .     .
-        1     .    [1]   [1]    .
-    ```
+      A\BC   00    01    11    10
+       0     .     .     .     .
+       1     .    [1]   [1]    .
+   ```
 
-    Final simplified expression
-    ```
-    F = B + A'C' + AC
-    ```
-    - The last two terms are the XNOR of A and C, so the answer can also be written `F = B + (A XNOR C)`.
+   Final simplified expression
+   ```
+   F = B + A'C' + AC
+   ```
+   - The last two terms are the XNOR of A and C, so the answer can also be written `F = B + (A XNOR C)`.
 
-    Verification
-    ```
-    A  B  C | original | B + A'C' + AC
-    --------+----------+--------------
-    0  0  0 |    1     |       1
-    0  0  1 |    0     |       0
-    0  1  0 |    1     |       1
-    0  1  1 |    1     |       1
-    1  0  0 |    0     |       0
-    1  0  1 |    1     |       1
-    1  1  0 |    1     |       1
-    1  1  1 |    1     |       1        identical
-    ```
+   Verification
+   ```
+   A  B  C | original | B + A'C' + AC
+   --------+----------+--------------
+   0  0  0 |    1     |       1
+   0  0  1 |    0     |       0
+   0  1  0 |    1     |       1
+   0  1  1 |    1     |       1
+   1  0  0 |    0     |       0
+   1  0  1 |    1     |       1
+   1  1  0 |    1     |       1
+   1  1  1 |    1     |       1        identical
+   ```
 
-    Circuit
-    ```
-       A ---|>o--- A' ---|‾‾\
-                         |    )--- A'C' ---+
-       C ---|>o--- C' ---|___/             |
-                                           |---|\
-       B ---------------------------------+   | )--- F
-                                           |   |/
-       A ---|‾‾\                           |  (3-input OR)
-            |    )--- AC ------------------+
-       C ---|__/
-    ```
+   Circuit
+   ```
+      A ---|>o--- A' ---|‾‾\
+                        |    )--- A'C' ---+
+      C ---|>o--- C' ---|___/             |
+                                          |---|\
+      B ---------------------------------+   | )--- F
+                                          |   |/
+      A ---|‾‾\                           |  (3-input OR)
+           |    )--- AC ------------------+
+      C ---|__/
+   ```
 
-    - Nine literals have reduced to five. Remember that the K-map `wraps around` at the left and right edges, which is what makes the m0-m2 pair legal.
+   - Nine literals have reduced to five. Remember that the K-map `wraps around` at the left and right edges, which is what makes the m0-m2 pair legal.
 
 21. **(a) Simplify $F(A,B,C,D) = ACD+AB+\bar{D}+A\bar{C}D$ using K-map and draw the simplified circuit diagram.** *[BPSC Assistant Programmer (CSE) 2019 compact it 1132-1134 (ET: N/A)]*
 
 Answer: F(A, B, C, D) = ACD + AB + D' + AC'D
 
-    Step 1 — expand each term into minterms
-    ```
-       ACD  = A=1, C=1, D=1     -> m11 , m15
-       AB   = A=1, B=1          -> m12 , m13 , m14 , m15
-       D'   = D=0               -> m0, m2, m4, m6, m8, m10, m12, m14
-       AC'D = A=1, C=0, D=1     -> m9 , m13
+   Step 1 — expand each term into minterms
+   ```
+      ACD  = A=1, C=1, D=1     -> m11 , m15
+      AB   = A=1, B=1          -> m12 , m13 , m14 , m15
+      D'   = D=0               -> m0, m2, m4, m6, m8, m10, m12, m14
+      AC'D = A=1, C=0, D=1     -> m9 , m13
 
-       F = Sigma m(0, 2, 4, 6, 8, 9, 10, 11, 12, 13, 14, 15)
-    ```
+      F = Sigma m(0, 2, 4, 6, 8, 9, 10, 11, 12, 13, 14, 15)
+   ```
 
-    Step 2 — K-map (rows AB, columns CD in Gray code order)
-    ```
-       AB\CD   00    01    11    10
-        00     1     0     0     1        m0  m1  m3  m2
-        01     1     0     0     1        m4  m5  m7  m6
-        11     1     1     1     1        m12 m13 m15 m14
-        10     1     1     1     1        m8  m9  m11 m10
-    ```
+   Step 2 — K-map (rows AB, columns CD in Gray code order)
+   ```
+      AB\CD   00    01    11    10
+       00     1     0     0     1        m0  m1  m3  m2
+       01     1     0     0     1        m4  m5  m7  m6
+       11     1     1     1     1        m12 m13 m15 m14
+       10     1     1     1     1        m8  m9  m11 m10
+   ```
 
-    Step 3 — groupings
-    ```
-    Loop 1 : A    -> m8 to m15 , the two whole rows AB = 11 and 10 (8 cells)
-             A = 1 everywhere in them
+   Step 3 — groupings
+   ```
+   Loop 1 : A    -> m8 to m15 , the two whole rows AB = 11 and 10 (8 cells)
+            A = 1 everywhere in them
 
-       AB\CD   00    01    11    10
-        00     .     .     .     .
-        01     .     .     .     .
-        11    [1]   [1]   [1]   [1]
-        10    [1]   [1]   [1]   [1]
+      AB\CD   00    01    11    10
+       00     .     .     .     .
+       01     .     .     .     .
+       11    [1]   [1]   [1]   [1]
+       10    [1]   [1]   [1]   [1]
 
-    Loop 2 : D'   -> the two whole columns CD = 00 and CD = 10 (8 cells)
-             D = 0 everywhere in them
+   Loop 2 : D'   -> the two whole columns CD = 00 and CD = 10 (8 cells)
+            D = 0 everywhere in them
 
-       AB\CD   00    01    11    10
-        00    [1]    .     .    [1]
-        01    [1]    .     .    [1]
-        11    [1]    .     .    [1]
-        10    [1]    .     .    [1]
-    ```
+      AB\CD   00    01    11    10
+       00    [1]    .     .    [1]
+       01    [1]    .     .    [1]
+       11    [1]    .     .    [1]
+       10    [1]    .     .    [1]
+   ```
 
-    Final answer
-    ```
-    F = A + D'
-    ```
+   Final answer
+   ```
+   F = A + D'
+   ```
 
-    Verification of the 0 cells
-    ```
-       m1 = 0001 : A = 0 , D' = 0   ->  F = 0    correct
-       m3 = 0011 : A = 0 , D' = 0   ->  F = 0    correct
-       m5 = 0101 : A = 0 , D' = 0   ->  F = 0    correct
-       m7 = 0111 : A = 0 , D' = 0   ->  F = 0    correct
-    ```
-    - The only 0s are the four cells with A = 0 and D = 1, which is exactly `(A + D')' = A'D`.
+   Verification of the 0 cells
+   ```
+      m1 = 0001 : A = 0 , D' = 0   ->  F = 0    correct
+      m3 = 0011 : A = 0 , D' = 0   ->  F = 0    correct
+      m5 = 0101 : A = 0 , D' = 0   ->  F = 0    correct
+      m7 = 0111 : A = 0 , D' = 0   ->  F = 0    correct
+   ```
+   - The only 0s are the four cells with A = 0 and D = 1, which is exactly `(A + D')' = A'D`.
 
-    Simplified circuit
-    ```
-       A --------------|\
-                       | )--- F = A + D'
-       D ---|>o--- D' -|/
-    ```
-    - The whole expression reduces to `one inverter and one OR gate`. B and C disappear completely — the output does not depend on them at all.
+   Simplified circuit
+   ```
+      A --------------|\
+                      | )--- F = A + D'
+      D ---|>o--- D' -|/
+   ```
+   - The whole expression reduces to `one inverter and one OR gate`. B and C disappear completely — the output does not depend on them at all.
 
 ### Miscellaneous Off-Topic Content (3)
 
@@ -5018,22 +5018,22 @@ Answer:
     - 4. Incorrect: Neither of them were present. -> Correct: Neither of them was present.
     - 5. Incorrect: He died from malaria. -> Correct: He died of malaria.
 
-    ক) প্রমাণ:
-    - বামপক্ষ (LHS) $= (a+b)^4 - (a-b)^4 = [(a+b)^2]^2 - [(a-b)^2]^2$
-    - $A^2 - B^2 = (A + B)(A - B)$ সূত্র প্রয়োগ করে:
-      $$= [(a+b)^2 + (a-b)^2] \times [(a+b)^2 - (a-b)^2]$$
-    - আমরা জানি: $(a+b)^2 + (a-b)^2 = 2(a^2+b^2)$ এবং $(a+b)^2 - (a-b)^2 = 4ab$
-      $$= [2(a^2 + b^2)] \times [4ab] = 8ab(a^2 + b^2) = \text{RHS (প্রমাণিত)}$$
+   ক) প্রমাণ:
+   - বামপক্ষ (LHS) $= (a+b)^4 - (a-b)^4 = [(a+b)^2]^2 - [(a-b)^2]^2$
+   - $A^2 - B^2 = (A + B)(A - B)$ সূত্র প্রয়োগ করে:
+     $$= [(a+b)^2 + (a-b)^2] \times [(a+b)^2 - (a-b)^2]$$
+   - আমরা জানি: $(a+b)^2 + (a-b)^2 = 2(a^2+b^2)$ এবং $(a+b)^2 - (a-b)^2 = 4ab$
+     $$= [2(a^2 + b^2)] \times [4ab] = 8ab(a^2 + b^2) = \text{RHS (প্রমাণিত)}$$
 
-    খ) সমাধান:
-    - ধরি, দ্রব্যটির মূল ক্রয়মূল্য $= 100$ টাকা।
-    - $7\frac{1}{2}\% = 7.5\%$ ক্ষতিতে প্রথম বিক্রয়মূল্য $= 100 - 7.5 = 92.5$ টাকা।
-    - ক্রয়মূল্য $10\%$ কম হলে নতুন ক্রয়মূল্য $= 100 - 10 = 90$ টাকা।
-    - এই মূল্যের ওপর $20\%$ লাভে নতুন বিক্রয়মূল্য $= 90 + (90 \times 0.20) = 90 + 18 = 108$ টাকা।
-    - বিক্রয়মূল্যের পার্থক্য $= 108 - 92.5 = 15.5$ টাকা।
-    - বিক্রয়মূল্য $15.5$ টাকা বেশি হলে ক্রয়মূল্য $= 100$ টাকা।
-    - বিক্রয়মূল্য $31$ টাকা বেশি হলে ক্রয়মূল্য $= \frac{100 \times 31}{15.5} = \frac{100 \times 310}{155} = 200$ টাকা।
-    - উত্তর: দ্রব্যটির ক্রয়মূল্য ২০০ টাকা।
+   খ) সমাধান:
+   - ধরি, দ্রব্যটির মূল ক্রয়মূল্য $= 100$ টাকা।
+   - $7\frac{1}{2}\% = 7.5\%$ ক্ষতিতে প্রথম বিক্রয়মূল্য $= 100 - 7.5 = 92.5$ টাকা।
+   - ক্রয়মূল্য $10\%$ কম হলে নতুন ক্রয়মূল্য $= 100 - 10 = 90$ টাকা।
+   - এই মূল্যের ওপর $20\%$ লাভে নতুন বিক্রয়মূল্য $= 90 + (90 \times 0.20) = 90 + 18 = 108$ টাকা।
+   - বিক্রয়মূল্যের পার্থক্য $= 108 - 92.5 = 15.5$ টাকা।
+   - বিক্রয়মূল্য $15.5$ টাকা বেশি হলে ক্রয়মূল্য $= 100$ টাকা।
+   - বিক্রয়মূল্য $31$ টাকা বেশি হলে ক্রয়মূল্য $= \frac{100 \times 31}{15.5} = \frac{100 \times 310}{155} = 200$ টাকা।
+   - উত্তর: দ্রব্যটির ক্রয়মূল্য ২০০ টাকা।
 
 2. **Traversing the tree and calculate Pre-order and post-order from below Tree.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 397]]*
 
@@ -5048,61 +5048,61 @@ Answer:
 | **In-order** | Left → **Root** → Right | root **in the middle** |
 | **Post-order** | Left → Right → **Root** | root **last** |
 
-    Worked example
-    ```
-              A
-            /   \
-           B     C
-          / \   / \
-         D   E F   G
-    ```
+   Worked example
+   ```
+             A
+           /   \
+          B     C
+         / \   / \
+        D   E F   G
+   ```
 
-    **Pre-order (Root, Left, Right)**
-    ```
-    visit A                       -> A
-      go left to B: visit B       -> A B
-        go left to D: visit D     -> A B D
-        go right to E: visit E    -> A B D E
-      go right to C: visit C      -> A B D E C
-        go left to F: visit F     -> A B D E C F
-        go right to G: visit G    -> A B D E C F G
-    ```
-    - **Pre-order = `A, B, D, E, C, F, G`**
+   **Pre-order (Root, Left, Right)**
+   ```
+   visit A                       -> A
+     go left to B: visit B       -> A B
+       go left to D: visit D     -> A B D
+       go right to E: visit E    -> A B D E
+     go right to C: visit C      -> A B D E C
+       go left to F: visit F     -> A B D E C F
+       go right to G: visit G    -> A B D E C F G
+   ```
+   - **Pre-order = `A, B, D, E, C, F, G`**
 
-    **Post-order (Left, Right, Root)**
-    ```
-    go left to B
-      go left to D: D has no children, visit D   -> D
-      go right to E: visit E                     -> D E
-      now visit B                                -> D E B
-    go right to C
-      go left to F: visit F                      -> D E B F
-      go right to G: visit G                     -> D E B F G
-      now visit C                                -> D E B F G C
-    finally visit the root A                     -> D E B F G C A
-    ```
-    - **Post-order = `D, E, B, F, G, C, A`**
+   **Post-order (Left, Right, Root)**
+   ```
+   go left to B
+     go left to D: D has no children, visit D   -> D
+     go right to E: visit E                     -> D E
+     now visit B                                -> D E B
+   go right to C
+     go left to F: visit F                      -> D E B F
+     go right to G: visit G                     -> D E B F G
+     now visit C                                -> D E B F G C
+   finally visit the root A                     -> D E B F G C A
+   ```
+   - **Post-order = `D, E, B, F, G, C, A`**
 
-    - For completeness, **In-order = `D, B, E, A, F, C, G`** — and on a **binary search tree** this gives the keys in **sorted order**, which is the most useful property of the three.
+   - For completeness, **In-order = `D, B, E, A, F, C, G`** — and on a **binary search tree** this gives the keys in **sorted order**, which is the most useful property of the three.
 
-    The recursive algorithms
-    ```
-    PreOrder(node):                InOrder(node):               PostOrder(node):
-      if node == NULL: return        if node == NULL: return      if node == NULL: return
-      visit(node)                    InOrder(node.left)           PostOrder(node.left)
-      PreOrder(node.left)            visit(node)                  PostOrder(node.right)
-      PreOrder(node.right)           InOrder(node.right)          visit(node)
-    ```
-    - Notice that only **one line moves**. That is the whole difference between the three.
+   The recursive algorithms
+   ```
+   PreOrder(node):                InOrder(node):               PostOrder(node):
+     if node == NULL: return        if node == NULL: return      if node == NULL: return
+     visit(node)                    InOrder(node.left)           PostOrder(node.left)
+     PreOrder(node.left)            visit(node)                  PostOrder(node.right)
+     PreOrder(node.right)           InOrder(node.right)          visit(node)
+   ```
+   - Notice that only **one line moves**. That is the whole difference between the three.
 
-    Complexity
-    - **Time `O(n)`** — every node is visited once.
-    - **Space `O(h)`** for the recursion stack, where `h` is the height: `O(log n)` for a balanced tree, `O(n)` for a skewed one.
+   Complexity
+   - **Time `O(n)`** — every node is visited once.
+   - **Space `O(h)`** for the recursion stack, where `h` is the height: `O(log n)` for a balanced tree, `O(n)` for a skewed one.
 
-    Points to note
-    - **Pre-order** is used to **copy** a tree and to write a prefix expression; **post-order** is used to **delete** a tree (children must go before their parent) and to evaluate a postfix expression; **in-order** gives sorted output on a BST.
-    - A fourth traversal, **level order**, is breadth-first and uses a **queue**: here it would be `A, B, C, D, E, F, G`.
-    - Given any **two** of pre-order, in-order and post-order you can rebuild the tree uniquely — but pre-order and post-order **alone** are not enough.
+   Points to note
+   - **Pre-order** is used to **copy** a tree and to write a prefix expression; **post-order** is used to **delete** a tree (children must go before their parent) and to evaluate a postfix expression; **in-order** gives sorted output on a BST.
+   - A fourth traversal, **level order**, is breadth-first and uses a **queue**: here it would be `A, B, C, D, E, F, G`.
+   - Given any **two** of pre-order, in-order and post-order you can rebuild the tree uniquely — but pre-order and post-order **alone** are not enough.
 
 3. **If you are CEO of a software company. You need a software from following three options:** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 372]]*
 (a) Buy: Buy a software with cost 50 Lakh. (b) Building: Developed by developer cost 30 lakhs, possibility is 30% to develop complete software. (c) Modification: Buy and small modifications cost 30 lakh, for large modifications cost 80% increase.
@@ -5117,19 +5117,19 @@ Answer:
 | **(b) Build** | develop in house | **30 lakh**, but only a **30%** chance of completing successfully | **70% chance of failure** |
 | **(c) Buy and modify** | buy, then customise | **30 lakh** for small modifications; **+80%** for large ones → **30 × 1.80 = 54 lakh** | moderate — the size of the modification is not known in advance |
 
-    Expected-cost analysis of option (b)
-    ```
-    With probability 0.30 : the project succeeds           -> 30 lakh
-    With probability 0.70 : the project fails, and the
-                            software must still be bought  -> 30 + 50 = 80 lakh
+   Expected-cost analysis of option (b)
+   ```
+   With probability 0.30 : the project succeeds           -> 30 lakh
+   With probability 0.70 : the project fails, and the
+                           software must still be bought  -> 30 + 50 = 80 lakh
 
-    Expected cost = (0.30 x 30) + (0.70 x 80)
-                  = 9 + 56
-                  = 65 lakh
-    ```
-    - **This is the key figure.** The 30 lakh price tag on option (b) is misleading: a failed project does not make the requirement disappear, so the money is spent **and** the product still has to be bought. On expected cost, building is the **most** expensive of the three, not the cheapest.
+   Expected cost = (0.30 x 30) + (0.70 x 80)
+                 = 9 + 56
+                 = 65 lakh
+   ```
+   - **This is the key figure.** The 30 lakh price tag on option (b) is misleading: a failed project does not make the requirement disappear, so the money is spent **and** the product still has to be bought. On expected cost, building is the **most** expensive of the three, not the cheapest.
 
-    Comparing all three on expected cost
+   Comparing all three on expected cost
 
 | Option | Expected cost | Certainty |
 |---|---|---|
@@ -5138,22 +5138,22 @@ Answer:
 | **(a) Buy** | **50 lakh** | **total** |
 | **(b) Build** | **65 lakh** | poor — 70% failure risk |
 
-    Recommendation
-    - **Choose (c), buy and modify**, provided the required customisation can be fixed as **"small"** in the contract. At 30 lakh it is cheaper than buying outright, and even its worst case (54 lakh) is only slightly above option (a).
-    - If the modification cannot be bounded — if "large" is likely — **choose (a), buy**. At a certain 50 lakh it beats (c)'s worst case of 54 lakh and avoids all project risk.
-    - **Reject (b), build.** A 70% failure probability makes its expected cost the highest of the three, and the schedule risk is on top of that.
+   Recommendation
+   - **Choose (c), buy and modify**, provided the required customisation can be fixed as **"small"** in the contract. At 30 lakh it is cheaper than buying outright, and even its worst case (54 lakh) is only slightly above option (a).
+   - If the modification cannot be bounded — if "large" is likely — **choose (a), buy**. At a certain 50 lakh it beats (c)'s worst case of 54 lakh and avoids all project risk.
+   - **Reject (b), build.** A 70% failure probability makes its expected cost the highest of the three, and the schedule risk is on top of that.
 
-    What a CEO would weigh beyond the arithmetic
-    - **Time to delivery** — buy is immediate, build is slowest.
-    - **Fit to requirements** — build gives an exact fit, buy gives the vendor's design.
-    - **Source code and intellectual property** — who owns it, and can it be maintained in ten years?
-    - **Vendor lock-in** and the vendor's own survival.
-    - **In-house capability** — the 30% success rate is itself a statement about the team, and it should be improved before the next such decision.
-    - **Total cost of ownership** — licences, support, training and future changes, not just the purchase price.
+   What a CEO would weigh beyond the arithmetic
+   - **Time to delivery** — buy is immediate, build is slowest.
+   - **Fit to requirements** — build gives an exact fit, buy gives the vendor's design.
+   - **Source code and intellectual property** — who owns it, and can it be maintained in ten years?
+   - **Vendor lock-in** and the vendor's own survival.
+   - **In-house capability** — the 30% success rate is itself a statement about the team, and it should be improved before the next such decision.
+   - **Total cost of ownership** — licences, support, training and future changes, not just the purchase price.
 
-    Points to note
-    - The decisive technique is **expected monetary value**: `Σ (probability × cost)` for each branch, then choose the smallest. Quoting the headline 30 lakh for option (b) without weighting it by the 70% failure risk is the trap this question sets.
-    - Expected value is the right criterion only when the amounts are **survivable**. For a one-off decision that could bankrupt the company, the **worst case** matters more than the average.
+   Points to note
+   - The decisive technique is **expected monetary value**: `Σ (probability × cost)` for each branch, then choose the smallest. Quoting the headline 30 lakh for option (b) without weighting it by the 70% failure risk is the trap this question sets.
+   - Expected value is the right criterion only when the amounts are **survivable**. For a one-off decision that could bankrupt the company, the **worst case** matters more than the average.
 
 ## Combinational Circuits (Adders, Encoders, MUX) (24)
 
@@ -5530,298 +5530,298 @@ Answer: A `full adder` adds three one-bit inputs — A, B and the carry from the
 
 Answer: A `half adder` is a combinational circuit that adds two one-bit binary numbers A and B, producing a `Sum` bit and a `Carry` bit.
 
-    - It is called "half" because it has no input for a carry coming from the previous stage. Two half adders plus an OR gate make a `full adder`, which does have one.
+   - It is called "half" because it has no input for a carry coming from the previous stage. Two half adders plus an OR gate make a `full adder`, which does have one.
 
-    Truth table
-    ```
-    A  B | Sum | Carry
-    -----+-----+------
-    0  0 |  0  |  0
-    0  1 |  1  |  0
-    1  0 |  1  |  0
-    1  1 |  0  |  1        1 + 1 = 10 in binary
-    ```
+   Truth table
+   ```
+   A  B | Sum | Carry
+   -----+-----+------
+   0  0 |  0  |  0
+   0  1 |  1  |  0
+   1  0 |  1  |  0
+   1  1 |  0  |  1        1 + 1 = 10 in binary
+   ```
 
-    Boolean expressions
-    ```
-    Sum   = A'B + AB' = A (+) B          XOR gate
-    Carry = A . B                         AND gate
-    ```
+   Boolean expressions
+   ```
+   Sum   = A'B + AB' = A (+) B          XOR gate
+   Carry = A . B                         AND gate
+   ```
 
-    Block diagram
-    ```
-            +-------------------+
-       A ---|                   |--- Sum   = A (+) B
-            |    Half Adder     |
-       B ---|                   |--- Carry = A . B
-            +-------------------+
-    ```
+   Block diagram
+   ```
+           +-------------------+
+      A ---|                   |--- Sum   = A (+) B
+           |    Half Adder     |
+      B ---|                   |--- Carry = A . B
+           +-------------------+
+   ```
 
-    Logic circuit
-    ```
-       A ---+-----|\
-            |     | ))--- Sum = A (+) B
-       B ---+--+--|/
-            |  |
-            +--+--|‾‾\
-                  |    )--- Carry = A . B
-                  |___/
-    ```
+   Logic circuit
+   ```
+      A ---+-----|\
+           |     | ))--- Sum = A (+) B
+      B ---+--+--|/
+           |  |
+           +--+--|‾‾\
+                 |    )--- Carry = A . B
+                 |___/
+   ```
 
-    Implementation with basic gates only (no XOR available)
-    ```
-       A ---|>o--- A' ---|‾‾\
-                         |    )--- A'B ---|\
-       B ---------------|__/               | )--- Sum
-                                           |/
-       A ---------------|‾‾\               |
-                        |    )--- AB' -----+
-       B ---|>o--- B' --|__/
+   Implementation with basic gates only (no XOR available)
+   ```
+      A ---|>o--- A' ---|‾‾\
+                        |    )--- A'B ---|\
+      B ---------------|__/               | )--- Sum
+                                          |/
+      A ---------------|‾‾\               |
+                       |    )--- AB' -----+
+      B ---|>o--- B' --|__/
 
-       A ---|‾‾\
-            |    )--- Carry
-       B ---|__/
-    ```
+      A ---|‾‾\
+           |    )--- Carry
+      B ---|__/
+   ```
 
-    Points to note
-    - Only `two gates` are needed with XOR available: one XOR and one AND. From NAND gates alone it takes 5.
-    - Limitation: no carry-in, so half adders cannot be chained to add multi-bit numbers.
-    - Uses: the least significant stage of an adder, binary incrementers, and inside the ALU of a processor.
+   Points to note
+   - Only `two gates` are needed with XOR available: one XOR and one AND. From NAND gates alone it takes 5.
+   - Limitation: no carry-in, so half adders cannot be chained to add multi-bit numbers.
+   - Uses: the least significant stage of an adder, binary incrementers, and inside the ALU of a processor.
 
 8. **Desugn a logic circuit that counts the number of 1s in 3 inputs (A, B, C) and outputs a two-bit binary number representing that count of 1s?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 683 (ET: N/A)]*
 
 Answer: The circuit counts how many of A, B, C are 1 and writes that count as a 2-bit number `Y1 Y0`. The count can be 0, 1, 2 or 3, which needs exactly two output bits.
 
-    Truth table
-    ```
-    A  B  C | count | Y1 | Y0
-    --------+-------+----+----
-    0  0  0 |   0   | 0  | 0
-    0  0  1 |   1   | 0  | 1
-    0  1  0 |   1   | 0  | 1
-    0  1  1 |   2   | 1  | 0
-    1  0  0 |   1   | 0  | 1
-    1  0  1 |   2   | 1  | 0
-    1  1  0 |   2   | 1  | 0
-    1  1  1 |   3   | 1  | 1
-    ```
+   Truth table
+   ```
+   A  B  C | count | Y1 | Y0
+   --------+-------+----+----
+   0  0  0 |   0   | 0  | 0
+   0  0  1 |   1   | 0  | 1
+   0  1  0 |   1   | 0  | 1
+   0  1  1 |   2   | 1  | 0
+   1  0  0 |   1   | 0  | 1
+   1  0  1 |   2   | 1  | 0
+   1  1  0 |   2   | 1  | 0
+   1  1  1 |   3   | 1  | 1
+   ```
 
-    Boolean expressions
-    ```
-    Y0 = Sigma m(1, 2, 4, 7)
-    Y1 = Sigma m(3, 5, 6, 7)
-    ```
+   Boolean expressions
+   ```
+   Y0 = Sigma m(1, 2, 4, 7)
+   Y1 = Sigma m(3, 5, 6, 7)
+   ```
 
-    Simplify Y0
-    ```
-    Y0 = A'B'C + A'BC' + AB'C' + ABC
-       = C'(A'B + AB') + C(A'B' + AB)
-       = C'(A (+) B) + C(A (+) B)'
-       = A (+) B (+) C                  three-input XOR
-    ```
-    - Y0 is 1 when an `odd` number of inputs are 1 — which is exactly the parity of the count.
+   Simplify Y0
+   ```
+   Y0 = A'B'C + A'BC' + AB'C' + ABC
+      = C'(A'B + AB') + C(A'B' + AB)
+      = C'(A (+) B) + C(A (+) B)'
+      = A (+) B (+) C                  three-input XOR
+   ```
+   - Y0 is 1 when an `odd` number of inputs are 1 — which is exactly the parity of the count.
 
-    Simplify Y1 with a K-map
-    ```
-       AB\C    0     1
-        00     0     0
-        01     0     1
-        11     1     1
-        10     0     1
+   Simplify Y1 with a K-map
+   ```
+      AB\C    0     1
+       00     0     0
+       01     0     1
+       11     1     1
+       10     0     1
 
-    Groups of two :  AB , BC , AC
+   Groups of two :  AB , BC , AC
 
-    Y1 = AB + BC + AC
-    ```
-    - Y1 is 1 when `two or more` inputs are 1 — the majority function.
+   Y1 = AB + BC + AC
+   ```
+   - Y1 is 1 when `two or more` inputs are 1 — the majority function.
 
-    Circuit
-    ```
-       A ---|\
-            | ))--- (A(+)B) ---|\
-       B ---|/                 | ))--- Y0 = A (+) B (+) C
-                         C ----|/
+   Circuit
+   ```
+      A ---|\
+           | ))--- (A(+)B) ---|\
+      B ---|/                 | ))--- Y0 = A (+) B (+) C
+                        C ----|/
 
-       A ---|‾‾\
-            |    )--- AB ------+
-       B ---|__/               |
-                               |---|\
-       B ---|‾‾\               |   | )--- Y1 = AB + BC + AC
-            |    )--- BC ------+---|/
-       C ---|__/               |  (3-input OR)
-                               |
-       A ---|‾‾\               |
-            |    )--- AC ------+
-       C ---|__/
-    ```
+      A ---|‾‾\
+           |    )--- AB ------+
+      B ---|__/               |
+                              |---|\
+      B ---|‾‾\               |   | )--- Y1 = AB + BC + AC
+           |    )--- BC ------+---|/
+      C ---|__/               |  (3-input OR)
+                              |
+      A ---|‾‾\               |
+           |    )--- AC ------+
+      C ---|__/
+   ```
 
-    Gate count
-    ```
-       2 XOR gates, 3 AND gates, 1 three-input OR gate = 6 gates
-    ```
+   Gate count
+   ```
+      2 XOR gates, 3 AND gates, 1 three-input OR gate = 6 gates
+   ```
 
-    - Note: this circuit is exactly a `full adder` (Y0=Sum, Y1=Cout). Any circuit counting 1s in its inputs is a `population counter`, of which the 3-input case is the full adder.
+   - Note: this circuit is exactly a `full adder` (Y0=Sum, Y1=Cout). Any circuit counting 1s in its inputs is a `population counter`, of which the 3-input case is the full adder.
 
 9. **How do you design a logic circuit that has three inputs A, B, C and whose output will be high only when majority of the inputs are high. (a) Find truth table and (b) Show SOP and POS equation.** *[EGCB Assistant Engineer (CSE) 2022 compact it 715 (ET: BUET)]*
 
 Answer: The output is high when a `majority` of the three inputs are high — that is, when two or three of them are 1.
 
-    (a) Truth table
-    ```
-    A  B  C | number of 1s | F
-    --------+--------------+---
-    0  0  0 |      0       | 0
-    0  0  1 |      1       | 0
-    0  1  0 |      1       | 0
-    0  1  1 |      2       | 1
-    1  0  0 |      1       | 0
-    1  0  1 |      2       | 1
-    1  1  0 |      2       | 1
-    1  1  1 |      3       | 1
-    ```
+   (a) Truth table
+   ```
+   A  B  C | number of 1s | F
+   --------+--------------+---
+   0  0  0 |      0       | 0
+   0  0  1 |      1       | 0
+   0  1  0 |      1       | 0
+   0  1  1 |      2       | 1
+   1  0  0 |      1       | 0
+   1  0  1 |      2       | 1
+   1  1  0 |      2       | 1
+   1  1  1 |      3       | 1
+   ```
 
-    (b) SOP equation — collect the rows where F = 1
-    ```
-    F = Sigma m(3, 5, 6, 7)
-      = A'BC + AB'C + ABC' + ABC
-    ```
+   (b) SOP equation — collect the rows where F = 1
+   ```
+   F = Sigma m(3, 5, 6, 7)
+     = A'BC + AB'C + ABC' + ABC
+   ```
 
-    Simplify with a K-map
-    ```
-       AB\C    0     1
-        00     0     0
-        01     0     1
-        11     1     1
-        10     0     1
+   Simplify with a K-map
+   ```
+      AB\C    0     1
+       00     0     0
+       01     0     1
+       11     1     1
+       10     0     1
 
-    Groups of two :
-       ABC' + ABC  -> AB
-       A'BC + ABC  -> BC
-       AB'C + ABC  -> AC
-    ```
-    ```
-    F(SOP) = AB + BC + AC
-    ```
+   Groups of two :
+      ABC' + ABC  -> AB
+      A'BC + ABC  -> BC
+      AB'C + ABC  -> AC
+   ```
+   ```
+   F(SOP) = AB + BC + AC
+   ```
 
-    (b) POS equation — collect the rows where F = 0
-    ```
-    F = Pi M(0, 1, 2, 4)
-      = (A + B + C)(A + B + C')(A + B' + C)(A' + B + C)
-    ```
+   (b) POS equation — collect the rows where F = 0
+   ```
+   F = Pi M(0, 1, 2, 4)
+     = (A + B + C)(A + B + C')(A + B' + C)(A' + B + C)
+   ```
 
-    Simplify — group the maxterms in pairs
-    ```
-    (A + B + C)(A + B + C')  = A + B          (C disappears)
-    (A + B + C)(A + B' + C)  = A + C          (B disappears)
-    (A + B + C)(A' + B + C)  = B + C          (A disappears)
-    ```
-    - The maxterm `(A+B+C)` can be reused in each pair, since `X.X = X`.
-    ```
-    F(POS) = (A + B)(B + C)(A + C)
-    ```
+   Simplify — group the maxterms in pairs
+   ```
+   (A + B + C)(A + B + C')  = A + B          (C disappears)
+   (A + B + C)(A + B' + C)  = A + C          (B disappears)
+   (A + B + C)(A' + B + C)  = B + C          (A disappears)
+   ```
+   - The maxterm `(A+B+C)` can be reused in each pair, since `X.X = X`.
+   ```
+   F(POS) = (A + B)(B + C)(A + C)
+   ```
 
-    Circuit from the SOP form
-    ```
-       A ---|‾‾\
-            |    )--- AB -----+
-       B ---|__/              |
-                              |---|\
-       B ---|‾‾\              |   | )--- F
-            |    )--- BC -----+---|/
-       C ---|__/              |  (3-input OR)
-                              |
-       A ---|‾‾\              |
-            |    )--- AC -----+
-       C ---|__/
-    ```
+   Circuit from the SOP form
+   ```
+      A ---|‾‾\
+           |    )--- AB -----+
+      B ---|__/              |
+                             |---|\
+      B ---|‾‾\              |   | )--- F
+           |    )--- BC -----+---|/
+      C ---|__/              |  (3-input OR)
+                             |
+      A ---|‾‾\              |
+           |    )--- AC -----+
+      C ---|__/
+   ```
 
-    Check that the two forms agree
-    ```
-    A  B  C | AB+BC+AC | (A+B)(B+C)(A+C)
-    --------+----------+-----------------
-    0  1  1 |    1     |  1 . 1 . 1 = 1
-    1  0  1 |    1     |  1 . 1 . 1 = 1
-    1  1  0 |    1     |  1 . 1 . 1 = 1
-    0  0  1 |    0     |  0 . 1 . 1 = 0
-    ```
-    - Both forms need 3 two-input gates plus one 3-input gate, so neither is cheaper here.
+   Check that the two forms agree
+   ```
+   A  B  C | AB+BC+AC | (A+B)(B+C)(A+C)
+   --------+----------+-----------------
+   0  1  1 |    1     |  1 . 1 . 1 = 1
+   1  0  1 |    1     |  1 . 1 . 1 = 1
+   1  1  0 |    1     |  1 . 1 . 1 = 1
+   0  0  1 |    0     |  0 . 1 . 1 = 0
+   ```
+   - Both forms need 3 two-input gates plus one 3-input gate, so neither is cheaper here.
 
-    - Point worth noting: this majority function is exactly the `carry-out` of a full adder, and it is also used in triple modular redundancy, where three copies of a circuit vote so that one failure is masked.
+   - Point worth noting: this majority function is exactly the `carry-out` of a full adder, and it is also used in triple modular redundancy, where three copies of a circuit vote so that one failure is masked.
 
 10. **(a) Draw the logic diagram of Half-Adder the truth table of Full-Adder and use half Adder (S) and basic gates to build a Full-Adder.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 797 (ET: N/A)]*
 
 Answer: Half adder — logic diagram
-    - A half adder adds two bits A and B.
-    ```
-    Sum   = A (+) B          XOR gate
-    Carry = A . B            AND gate
-    ```
-    ```
-       A ---+-----|\
-            |     | ))--- Sum = A (+) B
-       B ---+--+--|/
-            |  |
-            +--+--|‾‾\
-                  |    )--- Carry = A . B
-                  |___/
-    ```
-    ```
-    A  B | Sum | Carry
-    -----+-----+------
-    0  0 |  0  |  0
-    0  1 |  1  |  0
-    1  0 |  1  |  0
-    1  1 |  0  |  1
-    ```
+  - A half adder adds two bits A and B.
+  ```
+  Sum   = A (+) B          XOR gate
+  Carry = A . B            AND gate
+  ```
+  ```
+     A ---+-----|\
+          |     | ))--- Sum = A (+) B
+     B ---+--+--|/
+          |  |
+          +--+--|‾‾\
+                |    )--- Carry = A . B
+                |___/
+  ```
+  ```
+  A  B | Sum | Carry
+  -----+-----+------
+  0  0 |  0  |  0
+  0  1 |  1  |  0
+  1  0 |  1  |  0
+  1  1 |  0  |  1
+  ```
 
-    Full adder — truth table
-    - A full adder adds three bits: A, B and the carry-in `Cin`.
-    ```
-    A  B  Cin | Sum | Cout
-    ----------+-----+-----
-    0  0   0  |  0  |  0
-    0  0   1  |  1  |  0
-    0  1   0  |  1  |  0
-    0  1   1  |  0  |  1
-    1  0   0  |  1  |  0
-    1  0   1  |  0  |  1
-    1  1   0  |  0  |  1
-    1  1   1  |  1  |  1
-    ```
-    ```
-    Sum  = A (+) B (+) Cin
-    Cout = AB + BCin + ACin
-    ```
+   Full adder — truth table
+   - A full adder adds three bits: A, B and the carry-in `Cin`.
+   ```
+   A  B  Cin | Sum | Cout
+   ----------+-----+-----
+   0  0   0  |  0  |  0
+   0  0   1  |  1  |  0
+   0  1   0  |  1  |  0
+   0  1   1  |  0  |  1
+   1  0   0  |  1  |  0
+   1  0   1  |  0  |  1
+   1  1   0  |  0  |  1
+   1  1   1  |  1  |  1
+   ```
+   ```
+   Sum  = A (+) B (+) Cin
+   Cout = AB + BCin + ACin
+   ```
 
-    Full adder from two half adders and one OR gate
-    ```
-            +-------------+                 +-------------+
-       A ---|   Half      |--- S1 ----------|   Half      |--- Sum
-            |   Adder 1   |                 |   Adder 2   |
-       B ---|             |--- C1 --+  Cin -|             |--- C2 --+
-            +-------------+         |       +-------------+         |
-                                    |                               |
-                                    +----------|\                   |
-                                               | )--- Cout          |
-                                    +----------|/                   |
-                                    |         (OR)                  |
-                                    +-------------------------------+
-    ```
-    - Half adder 1 adds A and B, giving `S1 = A (+) B` and `C1 = A.B`.
-    - Half adder 2 adds S1 and Cin, giving `Sum = S1 (+) Cin` and `C2 = S1.Cin`.
-    - The basic OR gate combines the two carries: `Cout = C1 + C2`.
+   Full adder from two half adders and one OR gate
+   ```
+           +-------------+                 +-------------+
+      A ---|   Half      |--- S1 ----------|   Half      |--- Sum
+           |   Adder 1   |                 |   Adder 2   |
+      B ---|             |--- C1 --+  Cin -|             |--- C2 --+
+           +-------------+         |       +-------------+         |
+                                   |                               |
+                                   +----------|\                   |
+                                              | )--- Cout          |
+                                   +----------|/                   |
+                                   |         (OR)                  |
+                                   +-------------------------------+
+   ```
+   - Half adder 1 adds A and B, giving `S1 = A (+) B` and `C1 = A.B`.
+   - Half adder 2 adds S1 and Cin, giving `Sum = S1 (+) Cin` and `C2 = S1.Cin`.
+   - The basic OR gate combines the two carries: `Cout = C1 + C2`.
 
-    Proof
-    ```
-    Sum  = (A (+) B) (+) Cin = A (+) B (+) Cin              correct
+   Proof
+   ```
+   Sum  = (A (+) B) (+) Cin = A (+) B (+) Cin              correct
 
-    Cout = A.B + (A (+) B).Cin
-         = AB + (A'B + AB')Cin
-         = AB + A'BCin + AB'Cin
-         = AB + BCin + ACin                                 correct
-    ```
+   Cout = A.B + (A (+) B).Cin
+        = AB + (A'B + AB')Cin
+        = AB + A'BCin + AB'Cin
+        = AB + BCin + ACin                                 correct
+   ```
 
-    - Point worth noting: `C1 and C2 can never both be 1` — C1 = 1 requires A = B = 1, which forces S1 = 0 and hence C2 = 0. So the OR gate could equally be an XOR gate without changing the result.
+   - Point worth noting: `C1 and C2 can never both be 1` — C1 = 1 requires A = B = 1, which forces S1 = 0 and hence C2 = 0. So the OR gate could equally be an XOR gate without changing the result.
 
    Half adder inside the full adder
    ![A full adder constructed from two half-adder blocks and an OR gate, with A, B and Carry-in as inputs and Sum and Carry-out as outputs](images/full-adder-gfg.webp)
@@ -5832,53 +5832,53 @@ Answer: Half adder — logic diagram
 
 Answer: (Answered in English, as required for IT topics.) A `full adder` adds three bits — A, B and a carry-in `Cin` — while a `half adder` (Sum=A⊕B, Carry=A.B) adds only two. Two half adders and one OR gate build a full adder.
 
-    Construction
-    ```
-            +-------------+                 +-------------+
-       A ---|   Half      |--- S1 ----------|   Half      |--- Sum
-            |   Adder 1   |                 |   Adder 2   |
-       B ---|             |--- C1 --+  Cin -|             |--- C2 --+
-            +-------------+         |       +-------------+         |
-                                    |                               |
-                                    +----------|\                   |
-                                               | )--- Cout          |
-                                    +----------|/                   |
-                                    |         (OR)                  |
-                                    +-------------------------------+
-    ```
+   Construction
+   ```
+           +-------------+                 +-------------+
+      A ---|   Half      |--- S1 ----------|   Half      |--- Sum
+           |   Adder 1   |                 |   Adder 2   |
+      B ---|             |--- C1 --+  Cin -|             |--- C2 --+
+           +-------------+         |       +-------------+         |
+                                   |                               |
+                                   +----------|\                   |
+                                              | )--- Cout          |
+                                   +----------|/                   |
+                                   |         (OR)                  |
+                                   +-------------------------------+
+   ```
 
-    - Half adder 1 (inputs A, B) gives `S1 = A⊕B`, `C1 = A.B`. Half adder 2 (inputs S1, Cin) gives `Sum = S1⊕Cin = A⊕B⊕Cin`, `C2 = S1.Cin`. The OR gate gives `Cout = C1 + C2`.
+   - Half adder 1 (inputs A, B) gives `S1 = A⊕B`, `C1 = A.B`. Half adder 2 (inputs S1, Cin) gives `Sum = S1⊕Cin = A⊕B⊕Cin`, `C2 = S1.Cin`. The OR gate gives `Cout = C1 + C2`.
 
-    Gate-level circuit
-    ```
-       A ---|\                    S1
-            | ))-----+------------|\
-       B ---|/       |            | ))--- Sum = A (+) B (+) Cin
-                     |    Cin ----|/
-                     |     |
-                     +--|‾‾\
-                        |    )--- C2 ---|\
-       Cin -------------|__/            | )--- Cout
-                                        |/
-       A ---|‾‾\                        |
-            |    )--- C1 ---------------+
-       B ---|__/
-    ```
+   Gate-level circuit
+   ```
+      A ---|\                    S1
+           | ))-----+------------|\
+      B ---|/       |            | ))--- Sum = A (+) B (+) Cin
+                    |    Cin ----|/
+                    |     |
+                    +--|‾‾\
+                       |    )--- C2 ---|\
+      Cin -------------|__/            | )--- Cout
+                                       |/
+      A ---|‾‾\                        |
+           |    )--- C1 ---------------+
+      B ---|__/
+   ```
 
-    Verification
-    ```
-    A  B  Cin | S1 | C1 | Sum | C2 | Cout
-    ----------+----+----+-----+----+------
-    0  0   0  | 0  | 0  |  0  | 0  |  0
-    0  0   1  | 0  | 0  |  1  | 0  |  0
-    0  1   0  | 1  | 0  |  1  | 0  |  0
-    0  1   1  | 1  | 0  |  0  | 1  |  1
-    1  0   0  | 1  | 0  |  1  | 0  |  0
-    1  0   1  | 1  | 0  |  0  | 1  |  1
-    1  1   0  | 0  | 1  |  0  | 0  |  1
-    1  1   1  | 0  | 1  |  1  | 0  |  1
-    ```
-    - The Sum and Cout columns match the full adder truth table exactly. Note: `C1 and C2 are never both 1` (C1=1 needs A=B=1, forcing S1=0 hence C2=0), so the OR gate could equally be an XOR gate.
+   Verification
+   ```
+   A  B  Cin | S1 | C1 | Sum | C2 | Cout
+   ----------+----+----+-----+----+------
+   0  0   0  | 0  | 0  |  0  | 0  |  0
+   0  0   1  | 0  | 0  |  1  | 0  |  0
+   0  1   0  | 1  | 0  |  1  | 0  |  0
+   0  1   1  | 1  | 0  |  0  | 1  |  1
+   1  0   0  | 1  | 0  |  1  | 0  |  0
+   1  0   1  | 1  | 0  |  0  | 1  |  1
+   1  1   0  | 0  | 1  |  0  | 0  |  1
+   1  1   1  | 0  | 1  |  1  | 0  |  1
+   ```
+   - The Sum and Cout columns match the full adder truth table exactly. Note: `C1 and C2 are never both 1` (C1=1 needs A=B=1, forcing S1=0 hence C2=0), so the OR gate could equally be an XOR gate.
 
    দুটি হাফ অ্যাডার দিয়ে ফুল অ্যাডার
    ![A full adder formed by cascading two half adders and combining their carry outputs with an OR gate](images/full-adder-gfg.webp)
@@ -5889,44 +5889,44 @@ Answer: (Answered in English, as required for IT topics.) A `full adder` adds th
 
 Answer: (Answered in English, as required for IT topics.) A 2-bit adder adds two 2-bit numbers `A1A0` and `B1B0`, with a carry-in `C0`, giving a 2-bit sum `S1S0` and a carry-out `C2`. Two 1-bit full adders chained together do this. The result is a `ripple carry adder`.
 
-    Connection
-    ```
-            A1 B1                          A0 B0
-             |  |                           |  |
-          +--v--v----+                   +--v--v----+
-          |   Full   |<--- C1 -----------|   Full   |<--- C0  (carry in, usually 0)
-     C2 <-|  Adder 1 |                   |  Adder 0 |
-          +----------+                   +----------+
-                |                              |
-                S1                             S0
-    ```
-    - `Full Adder 0` adds the least significant bits A0, B0 and C0. Its carry out `C1` becomes the carry `in` of the next stage.
-    - `Full Adder 1` adds A1, B1 and C1, giving S1 and the final carry out C2.
-    - The carry has to `ripple` from the right-hand stage to the left, which is why the circuit is named this way.
+   Connection
+   ```
+           A1 B1                          A0 B0
+            |  |                           |  |
+         +--v--v----+                   +--v--v----+
+         |   Full   |<--- C1 -----------|   Full   |<--- C0  (carry in, usually 0)
+    C2 <-|  Adder 1 |                   |  Adder 0 |
+         +----------+                   +----------+
+               |                              |
+               S1                             S0
+   ```
+   - `Full Adder 0` adds the least significant bits A0, B0 and C0. Its carry out `C1` becomes the carry `in` of the next stage.
+   - `Full Adder 1` adds A1, B1 and C1, giving S1 and the final carry out C2.
+   - The carry has to `ripple` from the right-hand stage to the left, which is why the circuit is named this way.
 
-    Equations
-    ```
-    Stage 0 :  S0 = A0 (+) B0 (+) C0
-               C1 = A0B0 + B0C0 + A0C0
+   Equations
+   ```
+   Stage 0 :  S0 = A0 (+) B0 (+) C0
+              C1 = A0B0 + B0C0 + A0C0
 
-    Stage 1 :  S1 = A1 (+) B1 (+) C1
-               C2 = A1B1 + B1C1 + A1C1
-    ```
+   Stage 1 :  S1 = A1 (+) B1 (+) C1
+              C2 = A1B1 + B1C1 + A1C1
+   ```
 
-    Worked example — 11 + 01 with C0 = 0
-    ```
-            A = 1 1   (3)
-            B = 0 1   (1)
-           ---------
-       result = 1 0 0 (4)
+   Worked example — 11 + 01 with C0 = 0
+   ```
+           A = 1 1   (3)
+           B = 0 1   (1)
+          ---------
+      result = 1 0 0 (4)
 
-    Stage 0 : A0=1, B0=1, C0=0  ->  S0 = 0 , C1 = 1
-    Stage 1 : A1=1, B1=0, C1=1  ->  S1 = 0 , C2 = 1
+   Stage 0 : A0=1, B0=1, C0=0  ->  S0 = 0 , C1 = 1
+   Stage 1 : A1=1, B1=0, C1=1  ->  S1 = 0 , C2 = 1
 
-       C2 S1 S0 = 1 0 0 = 4        correct
-    ```
+      C2 S1 S0 = 1 0 0 = 4        correct
+   ```
 
-    - `n` full adders in a chain make an `n-bit ripple carry adder` (four form the 7483 IC), but delay grows with bit count since each stage waits for the previous carry — solved in wide adders by `carry look-ahead` logic. Setting `C0=1` with B complemented turns the same circuit into a subtractor (`A-B = A+B'+1`).
+   - `n` full adders in a chain make an `n-bit ripple carry adder` (four form the 7483 IC), but delay grows with bit count since each stage waits for the previous carry — solved in wide adders by `carry look-ahead` logic. Setting `C0=1` with B complemented turns the same circuit into a subtractor (`A-B = A+B'+1`).
 
 ### Multiplexers, Decoders & Displays (12)
 
@@ -6200,66 +6200,66 @@ Answer: A `6x1 MUX` selects one of six inputs. It needs `3 select lines` (since 
 
 Answer: (Answered in English, as required for IT topics.) A `4:1 multiplexer` has four data inputs `I0-I3`, two selection lines `S1 S0`, and one output `Y`. The select value decides which input reaches the output.
 
-    Boolean expression
-    ```
-    Y = S1'S0'.I0 + S1'S0.I1 + S1S0'.I2 + S1S0.I3
-    ```
+   Boolean expression
+   ```
+   Y = S1'S0'.I0 + S1'S0.I1 + S1S0'.I2 + S1S0.I3
+   ```
 
-    Function table
-    ```
-    S1  S0 |  Y
-    -------+-----
-     0   0 |  I0
-     0   1 |  I1
-     1   0 |  I2
-     1   1 |  I3
-    ```
+   Function table
+   ```
+   S1  S0 |  Y
+   -------+-----
+    0   0 |  I0
+    0   1 |  I1
+    1   0 |  I2
+    1   1 |  I3
+   ```
 
-    Logic diagram
-    ```
-       I0 -------------------|‾‾\
-       S1' ------------------|    )----- S1'S0'I0 ---+
-       S0' ------------------|___/                   |
-                                                     |
-       I1 -------------------|‾‾\                    |
-       S1' ------------------|    )----- S1'S0 I1 ---+
-       S0  ------------------|___/                   |
-                                                     |---|\
-       I2 -------------------|‾‾\                    |   | )--- Y
-       S1  ------------------|    )----- S1 S0'I2 ---+---|/
-       S0' ------------------|___/                   |  (4-input OR)
-                                                     |
-       I3 -------------------|‾‾\                    |
-       S1  ------------------|    )----- S1 S0 I3 ---+
-       S0  ------------------|___/
+   Logic diagram
+   ```
+      I0 -------------------|‾‾\
+      S1' ------------------|    )----- S1'S0'I0 ---+
+      S0' ------------------|___/                   |
+                                                    |
+      I1 -------------------|‾‾\                    |
+      S1' ------------------|    )----- S1'S0 I1 ---+
+      S0  ------------------|___/                   |
+                                                    |---|\
+      I2 -------------------|‾‾\                    |   | )--- Y
+      S1  ------------------|    )----- S1 S0'I2 ---+---|/
+      S0' ------------------|___/                   |  (4-input OR)
+                                                    |
+      I3 -------------------|‾‾\                    |
+      S1  ------------------|    )----- S1 S0 I3 ---+
+      S0  ------------------|___/
 
-       S1 ---|>o--- S1'          S0 ---|>o--- S0'
-    ```
+      S1 ---|>o--- S1'          S0 ---|>o--- S0'
+   ```
 
-    Symbol
-    ```
-       I0 ---|\
-       I1 ---| \
-       I2 ---|  |--- Y
-       I3 ---| /
-             |/
-              |  |
-             S1  S0
-    ```
+   Symbol
+   ```
+      I0 ---|\
+      I1 ---| \
+      I2 ---|  |--- Y
+      I3 ---| /
+            |/
+             |  |
+            S1  S0
+   ```
 
-    Components
-    ```
-       2 inverters        : produce S1' and S0'
-       4 three-input AND  : one per data input, enabled by its select combination
-       1 four-input OR    : combines them, since only one AND can be 1 at a time
-    ```
+   Components
+   ```
+      2 inverters        : produce S1' and S0'
+      4 three-input AND  : one per data input, enabled by its select combination
+      1 four-input OR    : combines them, since only one AND can be 1 at a time
+   ```
 
-    How it works
-    - The two inverters give both true and complemented select signals.
-    - Each AND gate is enabled by exactly one combination of `S1 S0`. For `S1S0 = 10`, only the third AND gate has both select conditions satisfied, so it passes I2 while the other three AND gates output 0.
-    - The OR gate therefore carries whichever single input was selected.
+   How it works
+   - The two inverters give both true and complemented select signals.
+   - Each AND gate is enabled by exactly one combination of `S1 S0`. For `S1S0 = 10`, only the third AND gate has both select conditions satisfied, so it passes I2 while the other three AND gates output 0.
+   - The OR gate therefore carries whichever single input was selected.
 
-    - Uses: data selection in a CPU, sharing one transmission line among several sources, parallel-to-serial conversion, and implementing any Boolean function of 3 variables directly from its truth table.
+   - Uses: data selection in a CPU, sharing one transmission line among several sources, parallel-to-serial conversion, and implementing any Boolean function of 3 variables directly from its truth table.
 
    4:1 মাল্টিপ্লেক্সার
    ![A multiplexer with four data inputs, two select lines and a single output, the select combination deciding which input reaches the output](images/multiplexer-gfg.webp)
@@ -6270,77 +6270,77 @@ Answer: (Answered in English, as required for IT topics.) A `4:1 multiplexer` ha
 
 Answer: An `8x1 multiplexer` selects one of eight data inputs `I0-I7` and passes it to a single output `Y`. It needs `3 selection lines` `S2 S1 S0`, since 2^3 = 8.
 
-    Boolean expression
-    ```
-    Y = S2'S1'S0'.I0 + S2'S1'S0.I1 + S2'S1S0'.I2 + S2'S1S0.I3
-      + S2S1'S0'.I4  + S2S1'S0.I5  + S2S1S0'.I6  + S2S1S0.I7
-    ```
+   Boolean expression
+   ```
+   Y = S2'S1'S0'.I0 + S2'S1'S0.I1 + S2'S1S0'.I2 + S2'S1S0.I3
+     + S2S1'S0'.I4  + S2S1'S0.I5  + S2S1S0'.I6  + S2S1S0.I7
+   ```
 
-    Function table
-    ```
-    S2 S1 S0 | Y
-    ---------+----
-     0  0  0 | I0
-     0  0  1 | I1
-     0  1  0 | I2
-     0  1  1 | I3
-     1  0  0 | I4
-     1  0  1 | I5
-     1  1  0 | I6
-     1  1  1 | I7
-    ```
+   Function table
+   ```
+   S2 S1 S0 | Y
+   ---------+----
+    0  0  0 | I0
+    0  0  1 | I1
+    0  1  0 | I2
+    0  1  1 | I3
+    1  0  0 | I4
+    1  0  1 | I5
+    1  1  0 | I6
+    1  1  1 | I7
+   ```
 
-    Logic diagram
-    ```
-       I0 ---|‾‾\
-       S2'---|    )--- T0 ---+
-       S1'---|    |          |
-       S0'---|___/           |
-                             |
-       I1 ---|‾‾\            |
-       S2'---|    )--- T1 ---+
-       S1'---|    |          |
-       S0 ---|___/           |
-                             |
-            ( ... six more    |---|\
-              4-input AND     |   | )--- Y
-              gates, one per  +---|/
-              select value )  |   (8-input OR)
-                             |
-       I7 ---|‾‾\            |
-       S2 ---|    )--- T7 ---+
-       S1 ---|    |
-       S0 ---|___/
+   Logic diagram
+   ```
+      I0 ---|‾‾\
+      S2'---|    )--- T0 ---+
+      S1'---|    |          |
+      S0'---|___/           |
+                            |
+      I1 ---|‾‾\            |
+      S2'---|    )--- T1 ---+
+      S1'---|    |          |
+      S0 ---|___/           |
+                            |
+           ( ... six more    |---|\
+             4-input AND     |   | )--- Y
+             gates, one per  +---|/
+             select value )  |   (8-input OR)
+                            |
+      I7 ---|‾‾\            |
+      S2 ---|    )--- T7 ---+
+      S1 ---|    |
+      S0 ---|___/
 
-       S2 ---|>o--- S2'      S1 ---|>o--- S1'      S0 ---|>o--- S0'
-    ```
+      S2 ---|>o--- S2'      S1 ---|>o--- S1'      S0 ---|>o--- S0'
+   ```
 
-    Symbol
-    ```
-       I0 ---|\
-       I1 ---| \
-       I2 ---|  \
-       I3 ---|   |
-       I4 ---|   |--- Y
-       I5 ---|  /
-       I6 ---| /
-       I7 ---|/
-              |  |  |
-             S2 S1 S0
-    ```
+   Symbol
+   ```
+      I0 ---|\
+      I1 ---| \
+      I2 ---|  \
+      I3 ---|   |
+      I4 ---|   |--- Y
+      I5 ---|  /
+      I6 ---| /
+      I7 ---|/
+             |  |  |
+            S2 S1 S0
+   ```
 
-    Working procedure
-    - The three inverters give both true and complemented forms of each select line. Each of the eight AND gates is wired to one unique combination of these signals — e.g. for `S2S1S0=101` only the gate wired to `S2,S1',S0` is satisfied, passing I5 while the rest output 0. The OR gate therefore carries exactly the selected input, with no conflict possible.
-    - With an `enable` input the MUX can be switched off, and two 8x1 chips plus one extra select line cascade into a 16x1 MUX.
+   Working procedure
+   - The three inverters give both true and complemented forms of each select line. Each of the eight AND gates is wired to one unique combination of these signals — e.g. for `S2S1S0=101` only the gate wired to `S2,S1',S0` is satisfied, passing I5 while the rest output 0. The OR gate therefore carries exactly the selected input, with no conflict possible.
+   - With an `enable` input the MUX can be switched off, and two 8x1 chips plus one extra select line cascade into a 16x1 MUX.
 
-    Components
-    ```
-       3 inverters
-       8 four-input AND gates
-       1 eight-input OR gate
-    ```
+   Components
+   ```
+      3 inverters
+      8 four-input AND gates
+      1 eight-input OR gate
+   ```
 
-    - Uses: selecting one of eight registers in a CPU, sharing one line among eight sources in communication, parallel-to-serial conversion, and implementing any Boolean function of 4 variables (three on the select lines, the fourth fed to the data inputs).
+   - Uses: selecting one of eight registers in a CPU, sharing one line among eight sources in communication, parallel-to-serial conversion, and implementing any Boolean function of 4 variables (three on the select lines, the fourth fed to the data inputs).
 
    The 8:1 multiplexer
    ![A multiplexer routing one of several inputs to its single output under the control of its select lines](images/multiplexer-gfg.webp)
@@ -6351,194 +6351,194 @@ Answer: An `8x1 multiplexer` selects one of eight data inputs `I0-I7` and passes
 
 Answer: The question is `incomplete` — the figure showing which signals are wired to the MUX inputs and select lines is not present. The method for reading any such circuit is set out below with a worked example.
 
-    The 4:1 MUX equation
-    ```
-       f = S1'S0'.I0 + S1'S0.I1 + S1S0'.I2 + S1S0.I3
+   The 4:1 MUX equation
+   ```
+      f = S1'S0'.I0 + S1'S0.I1 + S1S0'.I2 + S1S0.I3
 
-       S1 S0 | output
-       ------+--------
-        0  0 |  I0
-        0  1 |  I1
-        1  0 |  I2
-        1  1 |  I3
-    ```
+      S1 S0 | output
+      ------+--------
+       0  0 |  I0
+       0  1 |  I1
+       1  0 |  I2
+       1  1 |  I3
+   ```
 
-    How to read a MUX-based circuit
-    ```
-       1. Note which variables are wired to the SELECT lines. They are
-          normally the HIGHER-ORDER variables of the function.
+   How to read a MUX-based circuit
+   ```
+      1. Note which variables are wired to the SELECT lines. They are
+         normally the HIGHER-ORDER variables of the function.
 
-       2. Note what is wired to each DATA input. Each will be one of only
-          four things :  0 , 1 , the remaining variable , or its complement.
+      2. Note what is wired to each DATA input. Each will be one of only
+         four things :  0 , 1 , the remaining variable , or its complement.
 
-       3. Substitute into the standard equation above.
+      3. Substitute into the standard equation above.
 
-       4. Simplify, and build the truth table to check.
-    ```
+      4. Simplify, and build the truth table to check.
+   ```
 
-    Worked example
-    ```
-       Given :  S1 = B , S0 = C
-                I0 = 0 , I1 = 1 , I2 = A' , I3 = A'
+   Worked example
+   ```
+      Given :  S1 = B , S0 = C
+               I0 = 0 , I1 = 1 , I2 = A' , I3 = A'
 
-       f = B'C'.(0) + B'C.(1) + BC'.(A') + BC.(A')
+      f = B'C'.(0) + B'C.(1) + BC'.(A') + BC.(A')
 
-         = 0 + B'C + A'BC' + A'BC
+        = 0 + B'C + A'BC' + A'BC
 
-         = B'C + A'B(C' + C)
+        = B'C + A'B(C' + C)
 
-         = B'C + A'B                    since C' + C = 1
-    ```
-    Truth table check
-    ```
-       A B C | selected input | f
-       0 0 0 | I0 = 0         | 0
-       0 0 1 | I1 = 1         | 1
-       0 1 0 | I2 = A' = 1    | 1
-       0 1 1 | I3 = A' = 1    | 1
-       1 0 0 | I0 = 0         | 0
-       1 0 1 | I1 = 1         | 1
-       1 1 0 | I2 = A' = 0    | 0
-       1 1 1 | I3 = A' = 0    | 0
+        = B'C + A'B                    since C' + C = 1
+   ```
+   Truth table check
+   ```
+      A B C | selected input | f
+      0 0 0 | I0 = 0         | 0
+      0 0 1 | I1 = 1         | 1
+      0 1 0 | I2 = A' = 1    | 1
+      0 1 1 | I3 = A' = 1    | 1
+      1 0 0 | I0 = 0         | 0
+      1 0 1 | I1 = 1         | 1
+      1 1 0 | I2 = A' = 0    | 0
+      1 1 1 | I3 = A' = 0    | 0
 
-       f = Sigma m(1, 2, 3, 5)
-    ```
-    ```
-       B'C is 1 at rows 001 and 101  -> m1 , m5
-       A'B is 1 at rows 010 and 011  -> m2 , m3       - the table agrees
-    ```
+      f = Sigma m(1, 2, 3, 5)
+   ```
+   ```
+      B'C is 1 at rows 001 and 101  -> m1 , m5
+      A'B is 1 at rows 010 and 011  -> m2 , m3       - the table agrees
+   ```
 
-    - A `2^n:1` MUX can realise any function of `n+1` variables directly from its truth table (n select lines + 1 remaining variable fed to data inputs), with no gates beyond inverters — which is why a MUX is called a `universal combinational circuit`.
+   - A `2^n:1` MUX can realise any function of `n+1` variables directly from its truth table (n select lines + 1 remaining variable fed to data inputs), with no gates beyond inverters — which is why a MUX is called a `universal combinational circuit`.
 
 8. **For 7 segments display the input is abcdefg. When a decimal digit or value is display then its equivalent segment is high. (i) Draw logic circuit for 2-to-4 Line Decoder/De-Multiplexer** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 compact it 927-928 (ET: CTI)]*
 
 Answer: A `2-to-4 line decoder` takes 2 input lines and activates exactly one of its 4 output lines. Each output corresponds to one `minterm` of the inputs. The same circuit with an added data line works as a `1-to-4 demultiplexer`.
 
-    Truth table (with enable E)
-    ```
-    E  A  B | D0  D1  D2  D3
-    --------+----------------
-    0  x  x |  0   0   0   0        disabled, all outputs low
-    1  0  0 |  1   0   0   0        D0 = E.A'B'
-    1  0  1 |  0   1   0   0        D1 = E.A'B
-    1  1  0 |  0   0   1   0        D2 = E.AB'
-    1  1  1 |  0   0   0   1        D3 = E.AB
-    ```
+   Truth table (with enable E)
+   ```
+   E  A  B | D0  D1  D2  D3
+   --------+----------------
+   0  x  x |  0   0   0   0        disabled, all outputs low
+   1  0  0 |  1   0   0   0        D0 = E.A'B'
+   1  0  1 |  0   1   0   0        D1 = E.A'B
+   1  1  0 |  0   0   1   0        D2 = E.AB'
+   1  1  1 |  0   0   0   1        D3 = E.AB
+   ```
 
-    Logic circuit
-    ```
-       A ---+---|>o--- A' ---+
-            |                |
-       B ---+---|>o--- B' ---+
-            |                |
-            |    A'  B'  E   |
-            |     |   |   |
-            |    |‾‾‾‾‾‾‾\
-            +----|        )------- D0 = E A'B'
-                 |_______/
-
-                 A'  B   E
-                 |   |   |
-                |‾‾‾‾‾‾‾\
-                |        )-------- D1 = E A'B
+   Logic circuit
+   ```
+      A ---+---|>o--- A' ---+
+           |                |
+      B ---+---|>o--- B' ---+
+           |                |
+           |    A'  B'  E   |
+           |     |   |   |
+           |    |‾‾‾‾‾‾‾\
+           +----|        )------- D0 = E A'B'
                 |_______/
 
-                 A   B'  E
-                 |   |   |
-                |‾‾‾‾‾‾‾\
-                |        )-------- D2 = E AB'
-                |_______/
+                A'  B   E
+                |   |   |
+               |‾‾‾‾‾‾‾\
+               |        )-------- D1 = E A'B
+               |_______/
 
-                 A   B   E
-                 |   |   |
-                |‾‾‾‾‾‾‾\
-                |        )-------- D3 = E AB
-                |_______/
-    ```
+                A   B'  E
+                |   |   |
+               |‾‾‾‾‾‾‾\
+               |        )-------- D2 = E AB'
+               |_______/
 
-    Components
-    ```
-       2 inverters            : produce A' and B'
-       4 three-input AND gates: one per output line
-    ```
+                A   B   E
+                |   |   |
+               |‾‾‾‾‾‾‾\
+               |        )-------- D3 = E AB
+               |_______/
+   ```
 
-    Used as a 1-to-4 demultiplexer
-    - Replace the enable line `E` with the `data` line `D`. The select lines A and B then decide which output the data reaches.
-    ```
-       D0 = D.A'B'    D1 = D.A'B    D2 = D.AB'    D3 = D.AB
-    ```
-    - A decoder and a demultiplexer are therefore the `same circuit`; only the role of the extra input differs. That is why chips are sold as "decoder/demultiplexer".
+   Components
+   ```
+      2 inverters            : produce A' and B'
+      4 three-input AND gates: one per output line
+   ```
 
-    Symbol
-    ```
-            +-----------------+
-       A ---|                 |--- D0
-            |   2-to-4        |--- D1
-       B ---|   Decoder       |--- D2
-            |                 |--- D3
-       E ---|                 |
-            +-----------------+
-    ```
+   Used as a 1-to-4 demultiplexer
+   - Replace the enable line `E` with the `data` line `D`. The select lines A and B then decide which output the data reaches.
+   ```
+      D0 = D.A'B'    D1 = D.A'B    D2 = D.AB'    D3 = D.AB
+   ```
+   - A decoder and a demultiplexer are therefore the `same circuit`; only the role of the extra input differs. That is why chips are sold as "decoder/demultiplexer".
 
-    Uses
-    - `Address decoding` — selecting one memory chip or one I/O device from an address.
-    - `Minterm generation` — any Boolean function can be built from a decoder plus one OR gate per output, since every minterm is already available.
-    - `Seven-segment display driving` — a 4-to-16 (or BCD-to-7-segment) decoder turns a binary digit into the segment pattern.
-    - Many real decoders have `active-low` outputs; then a NAND gate replaces each AND gate and the selected line goes to 0 while the rest stay at 1.
+   Symbol
+   ```
+           +-----------------+
+      A ---|                 |--- D0
+           |   2-to-4        |--- D1
+      B ---|   Decoder       |--- D2
+           |                 |--- D3
+      E ---|                 |
+           +-----------------+
+   ```
+
+   Uses
+   - `Address decoding` — selecting one memory chip or one I/O device from an address.
+   - `Minterm generation` — any Boolean function can be built from a decoder plus one OR gate per output, since every minterm is already available.
+   - `Seven-segment display driving` — a 4-to-16 (or BCD-to-7-segment) decoder turns a binary digit into the segment pattern.
+   - Many real decoders have `active-low` outputs; then a NAND gate replaces each AND gate and the selected line goes to 0 while the rest stay at 1.
 
 9. **4:1 MUX এর লজিক ডায়াগ্রাম ডিজাইন করুন এবং Selection Line দুটির কাজ লিখুন।** *[NWPGCL Assistant Manager(ICT) 2020 compact it 1041 (ET: DPI)]*
 
 Answer: (Answered in English, as required for IT topics.) A `4:1 multiplexer` has four data inputs `I0-I3`, two selection lines `S1 S0`, and one output `Y`.
 
-    Boolean expression
-    ```
-    Y = S1'S0'.I0 + S1'S0.I1 + S1S0'.I2 + S1S0.I3
-    ```
+   Boolean expression
+   ```
+   Y = S1'S0'.I0 + S1'S0.I1 + S1S0'.I2 + S1S0.I3
+   ```
 
-    Logic diagram
-    ```
-       I0 -------------------|‾‾\
-       S1' ------------------|    )----- S1'S0'I0 ---+
-       S0' ------------------|___/                   |
-                                                     |
-       I1 -------------------|‾‾\                    |
-       S1' ------------------|    )----- S1'S0 I1 ---+
-       S0  ------------------|___/                   |
-                                                     |---|\
-       I2 -------------------|‾‾\                    |   | )--- Y
-       S1  ------------------|    )----- S1 S0'I2 ---+---|/
-       S0' ------------------|___/                   |  (4-input OR)
-                                                     |
-       I3 -------------------|‾‾\                    |
-       S1  ------------------|    )----- S1 S0 I3 ---+
-       S0  ------------------|___/
+   Logic diagram
+   ```
+      I0 -------------------|‾‾\
+      S1' ------------------|    )----- S1'S0'I0 ---+
+      S0' ------------------|___/                   |
+                                                    |
+      I1 -------------------|‾‾\                    |
+      S1' ------------------|    )----- S1'S0 I1 ---+
+      S0  ------------------|___/                   |
+                                                    |---|\
+      I2 -------------------|‾‾\                    |   | )--- Y
+      S1  ------------------|    )----- S1 S0'I2 ---+---|/
+      S0' ------------------|___/                   |  (4-input OR)
+                                                    |
+      I3 -------------------|‾‾\                    |
+      S1  ------------------|    )----- S1 S0 I3 ---+
+      S0  ------------------|___/
 
-       S1 ---|>o--- S1'          S0 ---|>o--- S0'
-    ```
+      S1 ---|>o--- S1'          S0 ---|>o--- S0'
+   ```
 
-    Components
-    ```
-       2 inverters         : produce S1' and S0'
-       4 three-input AND   : one per data input
-       1 four-input OR     : combines them
-    ```
+   Components
+   ```
+      2 inverters         : produce S1' and S0'
+      4 three-input AND   : one per data input
+      1 four-input OR     : combines them
+   ```
 
-    Work of the two selection lines
-    - The selection lines form a `2-bit address` that names which data input is to be connected to the output. With 2 lines there are 2^2 = 4 addresses, which is exactly the number of data inputs.
-    ```
-    S1  S0 | address | selected input
-    -------+---------+---------------
-     0   0 |    0    |  I0
-     0   1 |    1    |  I1
-     1   0 |    2    |  I2
-     1   1 |    3    |  I3
-    ```
-    - `S1` is the more significant bit: it chooses between the lower pair (I0, I1) and the upper pair (I2, I3).
-    - `S0` is the less significant bit: within the chosen pair, it picks the first or the second.
-    - Each AND gate receives one unique combination of the true and complemented select signals, so exactly `one` AND gate is enabled at a time and the other three output 0. The OR gate therefore carries only the selected value, and no conflict can occur.
-    - The general rule: `n selection lines control 2^n data inputs`, so 3 lines give an 8:1 MUX and 4 lines a 16:1 MUX.
+   Work of the two selection lines
+   - The selection lines form a `2-bit address` that names which data input is to be connected to the output. With 2 lines there are 2^2 = 4 addresses, which is exactly the number of data inputs.
+   ```
+   S1  S0 | address | selected input
+   -------+---------+---------------
+    0   0 |    0    |  I0
+    0   1 |    1    |  I1
+    1   0 |    2    |  I2
+    1   1 |    3    |  I3
+   ```
+   - `S1` is the more significant bit: it chooses between the lower pair (I0, I1) and the upper pair (I2, I3).
+   - `S0` is the less significant bit: within the chosen pair, it picks the first or the second.
+   - Each AND gate receives one unique combination of the true and complemented select signals, so exactly `one` AND gate is enabled at a time and the other three output 0. The OR gate therefore carries only the selected value, and no conflict can occur.
+   - The general rule: `n selection lines control 2^n data inputs`, so 3 lines give an 8:1 MUX and 4 lines a 16:1 MUX.
 
-    - Uses: choosing one register in a CPU, sharing one transmission line among several sources, parallel-to-serial conversion, and building any Boolean function of three variables straight from its truth table.
+   - Uses: choosing one register in a CPU, sharing one transmission line among several sources, parallel-to-serial conversion, and building any Boolean function of three variables straight from its truth table.
 
    সিলেকশন লাইনের কাজ
    ![A four-input multiplexer with two select lines determining which of the four inputs is passed to the output](images/multiplexer-gfg.webp)
@@ -6549,63 +6549,63 @@ Answer: (Answered in English, as required for IT topics.) A `4:1 multiplexer` ha
 
 Answer: (Answered in English, as required for IT topics.) A `multiplexer (MUX)` is a combinational circuit that has `many data inputs and one output`. Selection lines decide which input is connected to the output at that moment. It is also called a `data selector`.
 
-    - With `n` selection lines it can handle `2^n` data inputs, so 2 lines give a 4:1 MUX and 3 lines an 8:1 MUX.
+   - With `n` selection lines it can handle `2^n` data inputs, so 2 lines give a 4:1 MUX and 3 lines an 8:1 MUX.
 
-    Structure of a 4:1 MUX
-    ```
-       I0 -------------------|‾‾\
-       S1' ------------------|    )----- S1'S0'I0 ---+
-       S0' ------------------|___/                   |
-                                                     |
-       I1 -------------------|‾‾\                    |
-       S1' ------------------|    )----- S1'S0 I1 ---+
-       S0  ------------------|___/                   |
-                                                     |---|\
-       I2 -------------------|‾‾\                    |   | )--- Y
-       S1  ------------------|    )----- S1 S0'I2 ---+---|/
-       S0' ------------------|___/                   |  (4-input OR)
-                                                     |
-       I3 -------------------|‾‾\                    |
-       S1  ------------------|    )----- S1 S0 I3 ---+
-       S0  ------------------|___/
+   Structure of a 4:1 MUX
+   ```
+      I0 -------------------|‾‾\
+      S1' ------------------|    )----- S1'S0'I0 ---+
+      S0' ------------------|___/                   |
+                                                    |
+      I1 -------------------|‾‾\                    |
+      S1' ------------------|    )----- S1'S0 I1 ---+
+      S0  ------------------|___/                   |
+                                                    |---|\
+      I2 -------------------|‾‾\                    |   | )--- Y
+      S1  ------------------|    )----- S1 S0'I2 ---+---|/
+      S0' ------------------|___/                   |  (4-input OR)
+                                                    |
+      I3 -------------------|‾‾\                    |
+      S1  ------------------|    )----- S1 S0 I3 ---+
+      S0  ------------------|___/
 
-       S1 ---|>o--- S1'          S0 ---|>o--- S0'
-    ```
-    ```
-    Y = S1'S0'.I0 + S1'S0.I1 + S1S0'.I2 + S1S0.I3
-    ```
+      S1 ---|>o--- S1'          S0 ---|>o--- S0'
+   ```
+   ```
+   Y = S1'S0'.I0 + S1'S0.I1 + S1S0'.I2 + S1S0.I3
+   ```
 
-    Components
-    ```
-       2 inverters         : produce the complemented select signals
-       4 three-input AND   : one per data input
-       1 four-input OR     : combines them
-    ```
+   Components
+   ```
+      2 inverters         : produce the complemented select signals
+      4 three-input AND   : one per data input
+      1 four-input OR     : combines them
+   ```
 
-    Working
-    ```
-    S1  S0 |  Y
-    -------+-----
-     0   0 |  I0
-     0   1 |  I1
-     1   0 |  I2
-     1   1 |  I3
-    ```
-    - Each AND gate is wired to one unique combination of select signals, so exactly one is enabled at a time (e.g. S1S0=10 enables only the gate passing I2); the OR gate then carries only that value with no conflict.
-    - Many MUX chips also have an `enable` line that forces the output low, allowing several chips to be cascaded into a larger MUX.
+   Working
+   ```
+   S1  S0 |  Y
+   -------+-----
+    0   0 |  I0
+    0   1 |  I1
+    1   0 |  I2
+    1   1 |  I3
+   ```
+   - Each AND gate is wired to one unique combination of select signals, so exactly one is enabled at a time (e.g. S1S0=10 enables only the gate passing I2); the OR gate then carries only that value with no conflict.
+   - Many MUX chips also have an `enable` line that forces the output low, allowing several chips to be cascaded into a larger MUX.
 
-    Symbol
-    ```
-       I0 ---|\
-       I1 ---| \
-       I2 ---|  |--- Y
-       I3 ---| /
-             |/
-              |  |
-             S1  S0
-    ```
+   Symbol
+   ```
+      I0 ---|\
+      I1 ---| \
+      I2 ---|  |--- Y
+      I3 ---| /
+            |/
+             |  |
+            S1  S0
+   ```
 
-    Applications: selecting one of several registers to feed the ALU, sharing one transmission line among many sources, `parallel-to-serial` conversion, and implementing any Boolean function directly from its truth table (a MUX is a universal combinational circuit). Its reverse, the `demultiplexer`, takes one input to many outputs.
+   Applications: selecting one of several registers to feed the ALU, sharing one transmission line among many sources, `parallel-to-serial` conversion, and implementing any Boolean function directly from its truth table (a MUX is a universal combinational circuit). Its reverse, the `demultiplexer`, takes one input to many outputs.
 
    মাল্টিপ্লেক্সারের গঠন
    ![A multiplexer block with multiple data inputs, select lines and one output](images/multiplexer-gfg.webp)
@@ -6616,153 +6616,153 @@ Answer: (Answered in English, as required for IT topics.) A `multiplexer (MUX)` 
 
 Answer: (Answered in English, as required for IT topics.) A `seven segment display` has seven LEDs named `a` to `g`. In a common-cathode display, a segment lights when its input is `HIGH (1)`.
 
-    Segment layout
-    ```
-             a
-          -------
-         |       |
-       f |       | b
-         |   g   |
-          -------
-         |       |
-       e |       | c
-         |       |
-          -------
-             d
-    ```
+   Segment layout
+   ```
+            a
+         -------
+        |       |
+      f |       | b
+        |   g   |
+         -------
+        |       |
+      e |       | c
+        |       |
+         -------
+            d
+   ```
 
-    For the digit 7
-    ```
-             a
-          -------
-                 |
-                 | b
-                 |
-          (blank)
-                 |
-                 | c
-                 |
-          (blank)
-    ```
-    ```
-       HIGH (1) : a , b , c
-       LOW  (0) : d , e , f , g
-    ```
-    ```
-       a b c d e f g
-       1 1 1 0 0 0 0
-    ```
+   For the digit 7
+   ```
+            a
+         -------
+                |
+                | b
+                |
+         (blank)
+                |
+                | c
+                |
+         (blank)
+   ```
+   ```
+      HIGH (1) : a , b , c
+      LOW  (0) : d , e , f , g
+   ```
+   ```
+      a b c d e f g
+      1 1 1 0 0 0 0
+   ```
 
-    For the digit 2
-    ```
-             a
-          -------
-                 |
-                 | b
-             g   |
-          -------
-         |
-       e |
-         |
-          -------
-             d
-    ```
-    ```
-       HIGH (1) : a , b , d , e , g
-       LOW  (0) : c , f
-    ```
-    ```
-       a b c d e f g
-       1 1 0 1 1 0 1
-    ```
+   For the digit 2
+   ```
+            a
+         -------
+                |
+                | b
+            g   |
+         -------
+        |
+      e |
+        |
+         -------
+            d
+   ```
+   ```
+      HIGH (1) : a , b , d , e , g
+      LOW  (0) : c , f
+   ```
+   ```
+      a b c d e f g
+      1 1 0 1 1 0 1
+   ```
 
-    Full reference table (common cathode, active high)
-    ```
-    Digit | a  b  c  d  e  f  g
-    ------+---------------------
-      0   | 1  1  1  1  1  1  0
-      1   | 0  1  1  0  0  0  0
-      2   | 1  1  0  1  1  0  1
-      3   | 1  1  1  1  0  0  1
-      4   | 0  1  1  0  0  1  1
-      5   | 1  0  1  1  0  1  1
-      6   | 1  0  1  1  1  1  1
-      7   | 1  1  1  0  0  0  0
-      8   | 1  1  1  1  1  1  1
-      9   | 1  1  1  1  0  1  1
-    ```
+   Full reference table (common cathode, active high)
+   ```
+   Digit | a  b  c  d  e  f  g
+   ------+---------------------
+     0   | 1  1  1  1  1  1  0
+     1   | 0  1  1  0  0  0  0
+     2   | 1  1  0  1  1  0  1
+     3   | 1  1  1  1  0  0  1
+     4   | 0  1  1  0  0  1  1
+     5   | 1  0  1  1  0  1  1
+     6   | 1  0  1  1  1  1  1
+     7   | 1  1  1  0  0  0  0
+     8   | 1  1  1  1  1  1  1
+     9   | 1  1  1  1  0  1  1
+   ```
 
-    - Note: the two digits share segments `a` and `b`; digit 7 needs only 3 segments. In a `common anode` display the logic is reversed (LOW lights a segment). A `BCD-to-seven-segment decoder` (7447/7448) generates these signals automatically.
+   - Note: the two digits share segments `a` and `b`; digit 7 needs only 3 segments. In a `common anode` display the logic is reversed (LOW lights a segment). A `BCD-to-seven-segment decoder` (7447/7448) generates these signals automatically.
 
 12. **Design $4\times1$ MUX with two selection line & 4 input (A,B,C,D) of the following sum of product (0,3,4,5,6,7) and CD as a selection line.** *[BTCL Assistant Manager (Technical) 2017 compact it 1253-1254 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
 
 Answer: The function is
-    ```
-    F(A, B, C, D) = Sigma m(0, 3, 4, 5, 6, 7)
-    ```
-    - The selection lines are `C` and `D` (S1 = C, S0 = D), so the data inputs of the 4x1 MUX must be functions of the remaining variables A and B.
+  ```
+  F(A, B, C, D) = Sigma m(0, 3, 4, 5, 6, 7)
+  ```
+  - The selection lines are `C` and `D` (S1 = C, S0 = D), so the data inputs of the 4x1 MUX must be functions of the remaining variables A and B.
 
-    Step 1 — truth table
-    ```
-    m   A B C D | F        m    A B C D | F
-    ------------+---       -------------+---
-     0  0 0 0 0 | 1         8   1 0 0 0 | 0
-     1  0 0 0 1 | 0         9   1 0 0 1 | 0
-     2  0 0 1 0 | 0        10   1 0 1 0 | 0
-     3  0 0 1 1 | 1        11   1 0 1 1 | 0
-     4  0 1 0 0 | 1        12   1 1 0 0 | 0
-     5  0 1 0 1 | 1        13   1 1 0 1 | 0
-     6  0 1 1 0 | 1        14   1 1 1 0 | 0
-     7  0 1 1 1 | 1        15   1 1 1 1 | 0
-    ```
-    - Every listed minterm has `A = 0`, so F is 0 whenever A = 1.
+   Step 1 — truth table
+   ```
+   m   A B C D | F        m    A B C D | F
+   ------------+---       -------------+---
+    0  0 0 0 0 | 1         8   1 0 0 0 | 0
+    1  0 0 0 1 | 0         9   1 0 0 1 | 0
+    2  0 0 1 0 | 0        10   1 0 1 0 | 0
+    3  0 0 1 1 | 1        11   1 0 1 1 | 0
+    4  0 1 0 0 | 1        12   1 1 0 0 | 0
+    5  0 1 0 1 | 1        13   1 1 0 1 | 0
+    6  0 1 1 0 | 1        14   1 1 1 0 | 0
+    7  0 1 1 1 | 1        15   1 1 1 1 | 0
+   ```
+   - Every listed minterm has `A = 0`, so F is 0 whenever A = 1.
 
-    Step 2 — implementation table, grouped by the select value CD
-    ```
-       CD = 00 :  rows m0(A=0,B=0)=1 , m4(A=0,B=1)=1 , m8(A=1,B=0)=0 , m12(A=1,B=1)=0
-                  F = 1 exactly when A = 0            ->  I0 = A'
+   Step 2 — implementation table, grouped by the select value CD
+   ```
+      CD = 00 :  rows m0(A=0,B=0)=1 , m4(A=0,B=1)=1 , m8(A=1,B=0)=0 , m12(A=1,B=1)=0
+                 F = 1 exactly when A = 0            ->  I0 = A'
 
-       CD = 01 :  m1=0 , m5=1 , m9=0 , m13=0
-                  F = 1 only when A=0 and B=1          ->  I1 = A'B
+      CD = 01 :  m1=0 , m5=1 , m9=0 , m13=0
+                 F = 1 only when A=0 and B=1          ->  I1 = A'B
 
-       CD = 10 :  m2=0 , m6=1 , m10=0 , m14=0
-                  F = 1 only when A=0 and B=1          ->  I2 = A'B
+      CD = 10 :  m2=0 , m6=1 , m10=0 , m14=0
+                 F = 1 only when A=0 and B=1          ->  I2 = A'B
 
-       CD = 11 :  m3=1 , m7=1 , m11=0 , m15=0
-                  F = 1 exactly when A = 0            ->  I3 = A'
-    ```
+      CD = 11 :  m3=1 , m7=1 , m11=0 , m15=0
+                 F = 1 exactly when A = 0            ->  I3 = A'
+   ```
 
-    Step 3 — the MUX connections
-    ```
-       I0 = A'       I1 = A'B       I2 = A'B       I3 = A'
-       S1 = C        S0 = D
-    ```
+   Step 3 — the MUX connections
+   ```
+      I0 = A'       I1 = A'B       I2 = A'B       I3 = A'
+      S1 = C        S0 = D
+   ```
 
-    Circuit
-    ```
-       A ---|>o--- A' ---+-----------------|\
-                         |                 | I0
-                         |                 |
-       A' --|‾‾\         |                 |
-            |    )--- A'B ----------------| I1   4x1
-       B ---|__/         |                 |     MUX  |--- F
-                         |                 |
-            A'B ---------------------------| I2
-                         |                 |
-                         +-----------------| I3
-                                           |/
-                                            |  |
-                                            C  D
-                                           S1  S0
-    ```
+   Circuit
+   ```
+      A ---|>o--- A' ---+-----------------|\
+                        |                 | I0
+                        |                 |
+      A' --|‾‾\         |                 |
+           |    )--- A'B ----------------| I1   4x1
+      B ---|__/         |                 |     MUX  |--- F
+                        |                 |
+           A'B ---------------------------| I2
+                        |                 |
+                        +-----------------| I3
+                                          |/
+                                           |  |
+                                           C  D
+                                          S1  S0
+   ```
 
-    Verification of the MUX equation
-    ```
-    F = C'D'.I0 + C'D.I1 + CD'.I2 + CD.I3 = A'(C'D'+CD) + A'B(C'D+CD')
-    Check m5 (A=0,B=1,C=0,D=1): A'B=1, CD'-term -> F=1  correct
-    Check m9 (A=1,...)       : A'=0 everywhere  -> F=0  correct
-    ```
-    - Method: put the higher-order variables on the select lines, split the truth table into one block per select value, and read off the remaining-variable pattern (`0`, `1`, a variable, or its complement) as each MUX input.
+   Verification of the MUX equation
+   ```
+   F = C'D'.I0 + C'D.I1 + CD'.I2 + CD.I3 = A'(C'D'+CD) + A'B(C'D+CD')
+   Check m5 (A=0,B=1,C=0,D=1): A'B=1, CD'-term -> F=1  correct
+   Check m9 (A=1,...)       : A'=0 everywhere  -> F=0  correct
+   ```
+   - Method: put the higher-order variables on the select lines, split the truth table into one block per select value, and read off the remaining-variable pattern (`0`, `1`, a variable, or its complement) as each MUX input.
 
 ## Boolean Algebra & De Morgan’s Theorem (19)
 
@@ -7033,9 +7033,9 @@ Answer: The identity is
 | 1 | 1 | 0 | 1 | 1 | **1** | **1** |
 | 1 | 1 | 1 | 1 | 1 | **1** | **1** |
 
-    - The last two columns match in all 8 rows, so the simplification is correct.
+   - The last two columns match in all 8 rows, so the simplification is correct.
 
-    The laws used
+   The laws used
 
 | Law | Statement |
 |---|---|
@@ -7045,9 +7045,9 @@ Answer: The identity is
 | Distributive | `x(y + z) = xy + xz` |
 | **Distribution (the useful identity)** | **`(x + y)(x + z) = x + yz`** |
 
-    Points to note
-    - The identity **`(x + y)(x + z) = x + yz`** is worth memorising — it is the OR-form of the distributive law and has no equivalent in ordinary algebra, where `(x+y)(x+z) ≠ x + yz`.
-    - Simplification matters practically: `x + yz` needs **one AND and one OR gate**, while the original expression needs five gates. Fewer gates means lower cost, less power and less propagation delay.
+   Points to note
+   - The identity **`(x + y)(x + z) = x + yz`** is worth memorising — it is the OR-form of the distributive law and has no equivalent in ordinary algebra, where `(x+y)(x+z) ≠ x + yz`.
+   - Simplification matters practically: `x + yz` needs **one AND and one OR gate**, while the original expression needs five gates. Fewer gates means lower cost, less power and less propagation delay.
 
 6. **(b) Simplify the following expression using Boolean Algebra: \bar{x}\bar{y}z + \bar{x}yz + x\bar{y}** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 890 (ET: N/A)]*
 
@@ -7372,199 +7372,199 @@ Answer: (Answered in English, as required for IT topics.) The function is
 11. **AB\bar{C}D + \bar{A}BD + ABCD convert it into minimum lateral.** *[SGFL Assistant General Engineer 2021 compact it 935 (ET: BUET)]*
 
 Answer: The expression is
-    ```
-       ABC'D + A'BD + ABCD
-    ```
-    - "Minimum literal" form means the expression with the smallest total count of variable appearances.
+  ```
+     ABC'D + A'BD + ABCD
+  ```
+  - "Minimum literal" form means the expression with the smallest total count of variable appearances.
 
-    Step 1 — combine the two terms that differ only in C
-    ```
-       ABC'D + ABCD
-     = ABD(C' + C)
-     = ABD . 1
-     = ABD                              since C' + C = 1
-    ```
+   Step 1 — combine the two terms that differ only in C
+   ```
+      ABC'D + ABCD
+    = ABD(C' + C)
+    = ABD . 1
+    = ABD                              since C' + C = 1
+   ```
 
-    Step 2 — combine what remains, which differ only in A
-    ```
-       ABD + A'BD
-     = BD(A + A')
-     = BD . 1
-     = BD                               since A + A' = 1
-    ```
+   Step 2 — combine what remains, which differ only in A
+   ```
+      ABD + A'BD
+    = BD(A + A')
+    = BD . 1
+    = BD                               since A + A' = 1
+   ```
 
-    Final answer
-    ```
-       F = BD
-    ```
-    ```
-       literals before : 4 + 3 + 4 = 11
-       literals after  : 2
-    ```
+   Final answer
+   ```
+      F = BD
+   ```
+   ```
+      literals before : 4 + 3 + 4 = 11
+      literals after  : 2
+   ```
 
-    Verification
-    ```
-       ABC'D = 1101 = m13
-       ABCD  = 1111 = m15
-       A'BD  = 0101 , 0111 = m5 , m7
+   Verification
+   ```
+      ABC'D = 1101 = m13
+      ABCD  = 1111 = m15
+      A'BD  = 0101 , 0111 = m5 , m7
 
-       F = Sigma m(5, 7, 13, 15)
+      F = Sigma m(5, 7, 13, 15)
 
-       BD = B=1 and D=1  ->  0101, 0111, 1101, 1111 = m5, m7, m13, m15
-    ```
-    - Exactly the same set of minterms, so the reduction is correct.
+      BD = B=1 and D=1  ->  0101, 0111, 1101, 1111 = m5, m7, m13, m15
+   ```
+   - Exactly the same set of minterms, so the reduction is correct.
 
-    K-map check
-    ```
-       AB\CD   00    01    11    10
-        00     0     0     0     0
-        01     0    [1]   [1]    0        m5  m7
-        11     0    [1]   [1]    0        m13 m15
-        10     0     0     0     0
+   K-map check
+   ```
+      AB\CD   00    01    11    10
+       00     0     0     0     0
+       01     0    [1]   [1]    0        m5  m7
+       11     0    [1]   [1]    0        m13 m15
+       10     0     0     0     0
 
-       One 4-cell loop : rows AB = 01 and 11 , columns CD = 01 and 11
-       B stays 1, D stays 1  ->  BD
-    ```
+      One 4-cell loop : rows AB = 01 and 11 , columns CD = 01 and 11
+      B stays 1, D stays 1  ->  BD
+   ```
 
-    Circuit
-    ```
-       B ---|‾‾\
-            |    )--- F = BD
-       D ---|__/
-    ```
-    - One AND gate replaces three multi-input AND gates and a 3-input OR gate. `A and C disappear` — the output does not depend on them at all.
+   Circuit
+   ```
+      B ---|‾‾\
+           |    )--- F = BD
+      D ---|__/
+   ```
+   - One AND gate replaces three multi-input AND gates and a 3-input OR gate. `A and C disappear` — the output does not depend on them at all.
 
 12. **Simply the following function: ABCD + \bar{A}BD + AB\bar{C}D** *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 972 (ET: BUET)]*
 
 Answer: The expression is
-    ```
-       ABCD + A'BD + ABC'D
-    ```
+  ```
+     ABCD + A'BD + ABC'D
+  ```
 
-    Step 1 — combine the two terms that differ only in C
-    ```
-       ABCD + ABC'D
-     = ABD(C + C')
-     = ABD . 1
-     = ABD                              since C + C' = 1
-    ```
+   Step 1 — combine the two terms that differ only in C
+   ```
+      ABCD + ABC'D
+    = ABD(C + C')
+    = ABD . 1
+    = ABD                              since C + C' = 1
+   ```
 
-    Step 2 — combine what remains, which differ only in A
-    ```
-       ABD + A'BD
-     = BD(A + A')
-     = BD . 1
-     = BD                               since A + A' = 1
-    ```
+   Step 2 — combine what remains, which differ only in A
+   ```
+      ABD + A'BD
+    = BD(A + A')
+    = BD . 1
+    = BD                               since A + A' = 1
+   ```
 
-    Final answer
-    ```
-       F = BD
-    ```
+   Final answer
+   ```
+      F = BD
+   ```
 
-    Verification
-    ```
-       ABCD  = 1111 = m15
-       A'BD  = 0101 , 0111 = m5 , m7
-       ABC'D = 1101 = m13
+   Verification
+   ```
+      ABCD  = 1111 = m15
+      A'BD  = 0101 , 0111 = m5 , m7
+      ABC'D = 1101 = m13
 
-       F = Sigma m(5, 7, 13, 15)
+      F = Sigma m(5, 7, 13, 15)
 
-       BD covers B=1, D=1  ->  0101, 0111, 1101, 1111       same set
-    ```
+      BD covers B=1, D=1  ->  0101, 0111, 1101, 1111       same set
+   ```
 
-    K-map check
-    ```
-       AB\CD   00    01    11    10
-        00     0     0     0     0
-        01     0    [1]   [1]    0
-        11     0    [1]   [1]    0
-        10     0     0     0     0
+   K-map check
+   ```
+      AB\CD   00    01    11    10
+       00     0     0     0     0
+       01     0    [1]   [1]    0
+       11     0    [1]   [1]    0
+       10     0     0     0     0
 
-       A single 4-cell loop gives BD
-    ```
+      A single 4-cell loop gives BD
+   ```
 
-    Truth check of one 0 cell
-    ```
-       m4 = 0100 : A=0, B=1, C=0, D=0
-       ABCD = 0 , A'BD = 0 (D=0) , ABC'D = 0   ->  F = 0
-       BD   = 1 . 0 = 0                        ->  F = 0     correct
-    ```
+   Truth check of one 0 cell
+   ```
+      m4 = 0100 : A=0, B=1, C=0, D=0
+      ABCD = 0 , A'BD = 0 (D=0) , ABC'D = 0   ->  F = 0
+      BD   = 1 . 0 = 0                        ->  F = 0     correct
+   ```
 
-    Circuit
-    ```
-       B ---|‾‾\
-            |    )--- F = BD
-       D ---|__/
-    ```
-    - Eleven literals reduce to two, and the whole circuit becomes a single AND gate. Both `A and C are redundant`.
+   Circuit
+   ```
+      B ---|‾‾\
+           |    )--- F = BD
+      D ---|__/
+   ```
+   - Eleven literals reduce to two, and the whole circuit becomes a single AND gate. Both `A and C are redundant`.
 
 13. **De-Morgans Law গুলো বর্ণনা করুন।** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1022 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) `De Morgan's laws` state how a complement bar is removed from over an AND or an OR term. They are the most used rules in digital logic design.
 
-    The two laws
-    ```
-    Law 1 :  (A . B)' = A' + B'
-             The complement of a product equals the sum of the complements.
+   The two laws
+   ```
+   Law 1 :  (A . B)' = A' + B'
+            The complement of a product equals the sum of the complements.
 
-    Law 2 :  (A + B)' = A' . B'
-             The complement of a sum equals the product of the complements.
-    ```
-    - The working rule: `break the bar and change the operation`. AND becomes OR, OR becomes AND.
+   Law 2 :  (A + B)' = A' . B'
+            The complement of a sum equals the product of the complements.
+   ```
+   - The working rule: `break the bar and change the operation`. AND becomes OR, OR becomes AND.
 
-    Proof of Law 1
-    ```
-    A  B | A.B | (A.B)' | A' | B' | A'+B'
-    -----+-----+--------+----+----+------
-    0  0 |  0  |   1    | 1  | 1  |   1
-    0  1 |  0  |   1    | 1  | 0  |   1
-    1  0 |  0  |   1    | 0  | 1  |   1
-    1  1 |  1  |   0    | 0  | 0  |   0
-    ```
+   Proof of Law 1
+   ```
+   A  B | A.B | (A.B)' | A' | B' | A'+B'
+   -----+-----+--------+----+----+------
+   0  0 |  0  |   1    | 1  | 1  |   1
+   0  1 |  0  |   1    | 1  | 0  |   1
+   1  0 |  0  |   1    | 0  | 1  |   1
+   1  1 |  1  |   0    | 0  | 0  |   0
+   ```
 
-    Proof of Law 2
-    ```
-    A  B | A+B | (A+B)' | A' | B' | A'.B'
-    -----+-----+--------+----+----+------
-    0  0 |  0  |   1    | 1  | 1  |   1
-    0  1 |  1  |   0    | 1  | 0  |   0
-    1  0 |  1  |   0    | 0  | 1  |   0
-    1  1 |  1  |   0    | 0  | 0  |   0
-    ```
-    - In both cases the two right-hand columns match exactly.
+   Proof of Law 2
+   ```
+   A  B | A+B | (A+B)' | A' | B' | A'.B'
+   -----+-----+--------+----+----+------
+   0  0 |  0  |   1    | 1  | 1  |   1
+   0  1 |  1  |   0    | 1  | 0  |   0
+   1  0 |  1  |   0    | 0  | 1  |   0
+   1  1 |  1  |   0    | 0  | 0  |   0
+   ```
+   - In both cases the two right-hand columns match exactly.
 
-    Extension to n variables
-    ```
-       (A . B . C)' = A' + B' + C'
-       (A + B + C)' = A' . B' . C'
-    ```
+   Extension to n variables
+   ```
+      (A . B . C)' = A' + B' + C'
+      (A + B + C)' = A' . B' . C'
+   ```
 
-    Gate interpretation
-    ```
-       NAND is a bubbled OR              NOR is a bubbled AND
+   Gate interpretation
+   ```
+      NAND is a bubbled OR              NOR is a bubbled AND
 
-       A ---|‾‾\                A ---|>o---|\
-            |    )o--- (AB)' ==            | )--- A' + B'
-       B ---|__/                B ---|>o---|/
+      A ---|‾‾\                A ---|>o---|\
+           |    )o--- (AB)' ==            | )--- A' + B'
+      B ---|__/                B ---|>o---|/
 
-       A ---|\                  A ---|>o---|‾‾\
-            | )o--- (A+B)'   ==            |    )--- A' . B'
-       B ---|/                  B ---|>o---|__/
-    ```
+      A ---|\                  A ---|>o---|‾‾\
+           | )o--- (A+B)'   ==            |    )--- A' . B'
+      B ---|/                  B ---|>o---|__/
+   ```
 
-    Example
-    ```
-       F = (A + B'C)'
-         = A' . (B'C)'          Law 2
-         = A' . (B + C')        Law 1
-         = A'B + A'C'
-    ```
+   Example
+   ```
+      F = (A + B'C)'
+        = A' . (B'C)'          Law 2
+        = A' . (B + C')        Law 1
+        = A'B + A'C'
+   ```
 
-    Importance
-    - The laws are what make `NAND and NOR universal gates`: `A + B = (A'.B')'` builds an OR from NAND alone.
-    - They convert a two-level AND-OR circuit into an all-NAND circuit with no change of structure.
-    - They also let a designer move bubbles across a circuit diagram, which is how real schematics are simplified.
+   Importance
+   - The laws are what make `NAND and NOR universal gates`: `A + B = (A'.B')'` builds an OR from NAND alone.
+   - They convert a two-level AND-OR circuit into an all-NAND circuit with no change of structure.
+   - They also let a designer move bubbles across a circuit diagram, which is how real schematics are simplified.
 
    গেইটে ডি মরগান
    ![Truth tables and symbols for the AND, OR, NOT, NAND and NOR gates](images/logic-gates-gfg.webp)
@@ -7574,361 +7574,361 @@ Answer: (Answered in English, as required for IT topics.) `De Morgan's laws` sta
 14. **(ক) বুলিয়ান অ্যালজেবরার সাহায্যে সরল করুন: $\overline{x+y(x+z)}$** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1073 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The expression is
-    ```
-       ( x + y(x + z) )'
-    ```
+  ```
+     ( x + y(x + z) )'
+  ```
 
-    Step 1 — simplify what is inside the bar first
-    ```
-       x + y(x + z)
-     = x + xy + yz                      distributive law
-     = x(1 + y) + yz
-     = x . 1 + yz                       since 1 + y = 1
-     = x + yz
-    ```
-    - The `absorption law` `x + xy = x` gives the same result in one step.
+   Step 1 — simplify what is inside the bar first
+   ```
+      x + y(x + z)
+    = x + xy + yz                      distributive law
+    = x(1 + y) + yz
+    = x . 1 + yz                       since 1 + y = 1
+    = x + yz
+   ```
+   - The `absorption law` `x + xy = x` gives the same result in one step.
 
-    Step 2 — take the complement using De Morgan
-    ```
-       (x + yz)'
-     = x' . (yz)'                       Law 2 : (A + B)' = A'B'
-     = x' . (y' + z')                   Law 1 : (AB)' = A' + B'
-     = x'y' + x'z'                      distributive
-    ```
+   Step 2 — take the complement using De Morgan
+   ```
+      (x + yz)'
+    = x' . (yz)'                       Law 2 : (A + B)' = A'B'
+    = x' . (y' + z')                   Law 1 : (AB)' = A' + B'
+    = x'y' + x'z'                      distributive
+   ```
 
-    Final answer
-    ```
-       F = x'(y' + z')  =  x'y' + x'z'  =  x'(yz)'
-    ```
+   Final answer
+   ```
+      F = x'(y' + z')  =  x'y' + x'z'  =  x'(yz)'
+   ```
 
-    Verification
-    ```
-    x  y  z | x+y(x+z) | complement | x'y' + x'z'
-    --------+----------+------------+------------
-    0  0  0 |    0     |     1      |  1 + 1 = 1
-    0  0  1 |    0     |     1      |  1 + 1 = 1
-    0  1  0 |    0     |     1      |  0 + 1 = 1
-    0  1  1 |    1     |     0      |  0 + 0 = 0
-    1  0  0 |    1     |     0      |  0 + 0 = 0
-    1  0  1 |    1     |     0      |  0 + 0 = 0
-    1  1  0 |    1     |     0      |  0 + 0 = 0
-    1  1  1 |    1     |     0      |  0 + 0 = 0
-    ```
-    ```
-       F = Sigma m(0, 1, 2)
-    ```
-    - The last two columns agree in every row.
+   Verification
+   ```
+   x  y  z | x+y(x+z) | complement | x'y' + x'z'
+   --------+----------+------------+------------
+   0  0  0 |    0     |     1      |  1 + 1 = 1
+   0  0  1 |    0     |     1      |  1 + 1 = 1
+   0  1  0 |    0     |     1      |  0 + 1 = 1
+   0  1  1 |    1     |     0      |  0 + 0 = 0
+   1  0  0 |    1     |     0      |  0 + 0 = 0
+   1  0  1 |    1     |     0      |  0 + 0 = 0
+   1  1  0 |    1     |     0      |  0 + 0 = 0
+   1  1  1 |    1     |     0      |  0 + 0 = 0
+   ```
+   ```
+      F = Sigma m(0, 1, 2)
+   ```
+   - The last two columns agree in every row.
 
-    Circuit
-    ```
-       y ---|‾‾\
-            |    )o--- (yz)' ---|‾‾\
-       z ---|___/                |    )--- F
-                                 |___/
-       x ---|>o--- x' -----------+
-    ```
-    - One NAND, one inverter and one AND gate.
-    - Laws used: distributive, absorption `x + xy = x`, `1 + y = 1`, and both forms of De Morgan.
+   Circuit
+   ```
+      y ---|‾‾\
+           |    )o--- (yz)' ---|‾‾\
+      z ---|___/                |    )--- F
+                                |___/
+      x ---|>o--- x' -----------+
+   ```
+   - One NAND, one inverter and one AND gate.
+   - Laws used: distributive, absorption `x + xy = x`, `1 + y = 1`, and both forms of De Morgan.
 
 15. **(খ) প্রমাণ করুন: $A \oplus B = AB + \bar{A}\bar{B}$** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1073-1074 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The statement to prove is
-    ```
-       A (+) B  =  AB + A'B'
-    ```
-    - This is `false as written`. The right-hand side is `XNOR`, not XOR. The correct identities are
-    ```
-       XOR  :  A (+) B      = A'B + AB'
-       XNOR : (A (+) B)'    = AB + A'B'
-    ```
+  ```
+     A (+) B  =  AB + A'B'
+  ```
+  - This is `false as written`. The right-hand side is `XNOR`, not XOR. The correct identities are
+  ```
+     XOR  :  A (+) B      = A'B + AB'
+     XNOR : (A (+) B)'    = AB + A'B'
+  ```
 
-    Proof by truth table
-    ```
-    A  B | A (+) B | A'B + AB' | AB + A'B'
-    -----+---------+-----------+----------
-    0  0 |    0    |     0     |     1
-    0  1 |    1    |     1     |     0
-    1  0 |    1    |     1     |     0
-    1  1 |    0    |     0     |     1
-    ```
-    - Column 2 matches column 3, so `A (+) B = A'B + AB'`.
-    - Column 4 is the exact opposite of column 2, so `AB + A'B' = (A (+) B)'`, the XNOR.
+   Proof by truth table
+   ```
+   A  B | A (+) B | A'B + AB' | AB + A'B'
+   -----+---------+-----------+----------
+   0  0 |    0    |     0     |     1
+   0  1 |    1    |     1     |     0
+   1  0 |    1    |     1     |     0
+   1  1 |    0    |     0     |     1
+   ```
+   - Column 2 matches column 3, so `A (+) B = A'B + AB'`.
+   - Column 4 is the exact opposite of column 2, so `AB + A'B' = (A (+) B)'`, the XNOR.
 
-    Algebraic proof that AB + A'B' is the complement of XOR
-    ```
-       (A (+) B)'
-     = (A'B + AB')'
-     = (A'B)' . (AB')'                  De Morgan
-     = (A + B') . (A' + B)              De Morgan again
-     = AA' + AB + B'A' + B'B            distributive
-     = 0 + AB + A'B' + 0                since AA' = 0 and BB' = 0
-     = AB + A'B'                        proved
-    ```
+   Algebraic proof that AB + A'B' is the complement of XOR
+   ```
+      (A (+) B)'
+    = (A'B + AB')'
+    = (A'B)' . (AB')'                  De Morgan
+    = (A + B') . (A' + B)              De Morgan again
+    = AA' + AB + B'A' + B'B            distributive
+    = 0 + AB + A'B' + 0                since AA' = 0 and BB' = 0
+    = AB + A'B'                        proved
+   ```
 
-    Algebraic proof of the correct XOR identity
-    ```
-       A (+) B = A'B + AB'
+   Algebraic proof of the correct XOR identity
+   ```
+      A (+) B = A'B + AB'
 
-       Meaning : the output is 1 when the inputs differ.
-       A'B  is 1 when A = 0 and B = 1
-       AB'  is 1 when A = 1 and B = 0
-       Their sum covers exactly the two rows where A and B differ.
-    ```
+      Meaning : the output is 1 when the inputs differ.
+      A'B  is 1 when A = 0 and B = 1
+      AB'  is 1 when A = 1 and B = 0
+      Their sum covers exactly the two rows where A and B differ.
+   ```
 
-    Symbols
-    ```
-       A ---|\                       A ---|\
-            | ))--- A (+) B               | ))o-- (A (+) B)'
-       B ---|/                       B ---|/
-            XOR                           XNOR
-    ```
+   Symbols
+   ```
+      A ---|\                       A ---|\
+           | ))--- A (+) B               | ))o-- (A (+) B)'
+      B ---|/                       B ---|/
+           XOR                           XNOR
+   ```
 
-    - If the question intends the statement as printed, the correct exam answer is to say that `AB + A'B'` is the `XNOR` (equivalence) function, and that XOR is `A'B + AB'`. XNOR is used in comparators, because it outputs 1 when the two bits are equal.
+   - If the question intends the statement as printed, the correct exam answer is to say that `AB + A'B'` is the `XNOR` (equivalence) function, and that XOR is `A'B + AB'`. XNOR is used in comparators, because it outputs 1 when the two bits are equal.
 
 16. **(ক) তিন চলকের De Morgan's উপপাদ্য দুইটি লিখুন এবং Truth table-এর সাহায্যে প্রমাণ করুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1074 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) De Morgan's theorems for three variables are
-    ```
-    Theorem 1 :  (A . B . C)' = A' + B' + C'
-    Theorem 2 :  (A + B + C)' = A' . B' . C'
-    ```
-    - The rule in words: `break the bar and change the operation` — AND becomes OR and OR becomes AND, and every variable is complemented.
+  ```
+  Theorem 1 :  (A . B . C)' = A' + B' + C'
+  Theorem 2 :  (A + B + C)' = A' . B' . C'
+  ```
+  - The rule in words: `break the bar and change the operation` — AND becomes OR and OR becomes AND, and every variable is complemented.
 
-    Proof of Theorem 1 by truth table
-    ```
-    A  B  C | A.B.C | (A.B.C)' | A' | B' | C' | A'+B'+C'
-    --------+-------+----------+----+----+----+---------
-    0  0  0 |   0   |    1     | 1  | 1  | 1  |    1
-    0  0  1 |   0   |    1     | 1  | 1  | 0  |    1
-    0  1  0 |   0   |    1     | 1  | 0  | 1  |    1
-    0  1  1 |   0   |    1     | 1  | 0  | 0  |    1
-    1  0  0 |   0   |    1     | 0  | 1  | 1  |    1
-    1  0  1 |   0   |    1     | 0  | 1  | 0  |    1
-    1  1  0 |   0   |    1     | 0  | 0  | 1  |    1
-    1  1  1 |   1   |    0     | 0  | 0  | 0  |    0
-    ```
-    - The column `(A.B.C)'` and the column `A'+B'+C'` are identical in all eight rows, so Theorem 1 is proved.
+   Proof of Theorem 1 by truth table
+   ```
+   A  B  C | A.B.C | (A.B.C)' | A' | B' | C' | A'+B'+C'
+   --------+-------+----------+----+----+----+---------
+   0  0  0 |   0   |    1     | 1  | 1  | 1  |    1
+   0  0  1 |   0   |    1     | 1  | 1  | 0  |    1
+   0  1  0 |   0   |    1     | 1  | 0  | 1  |    1
+   0  1  1 |   0   |    1     | 1  | 0  | 0  |    1
+   1  0  0 |   0   |    1     | 0  | 1  | 1  |    1
+   1  0  1 |   0   |    1     | 0  | 1  | 0  |    1
+   1  1  0 |   0   |    1     | 0  | 0  | 1  |    1
+   1  1  1 |   1   |    0     | 0  | 0  | 0  |    0
+   ```
+   - The column `(A.B.C)'` and the column `A'+B'+C'` are identical in all eight rows, so Theorem 1 is proved.
 
-    Proof of Theorem 2 by truth table
-    ```
-    A  B  C | A+B+C | (A+B+C)' | A' | B' | C' | A'.B'.C'
-    --------+-------+----------+----+----+----+---------
-    0  0  0 |   0   |    1     | 1  | 1  | 1  |    1
-    0  0  1 |   1   |    0     | 1  | 1  | 0  |    0
-    0  1  0 |   1   |    0     | 1  | 0  | 1  |    0
-    0  1  1 |   1   |    0     | 1  | 0  | 0  |    0
-    1  0  0 |   1   |    0     | 0  | 1  | 1  |    0
-    1  0  1 |   1   |    0     | 0  | 1  | 0  |    0
-    1  1  0 |   1   |    0     | 0  | 0  | 1  |    0
-    1  1  1 |   1   |    0     | 0  | 0  | 0  |    0
-    ```
-    - Identical in all eight rows, so Theorem 2 is proved.
+   Proof of Theorem 2 by truth table
+   ```
+   A  B  C | A+B+C | (A+B+C)' | A' | B' | C' | A'.B'.C'
+   --------+-------+----------+----+----+----+---------
+   0  0  0 |   0   |    1     | 1  | 1  | 1  |    1
+   0  0  1 |   1   |    0     | 1  | 1  | 0  |    0
+   0  1  0 |   1   |    0     | 1  | 0  | 1  |    0
+   0  1  1 |   1   |    0     | 1  | 0  | 0  |    0
+   1  0  0 |   1   |    0     | 0  | 1  | 1  |    0
+   1  0  1 |   1   |    0     | 0  | 1  | 0  |    0
+   1  1  0 |   1   |    0     | 0  | 0  | 1  |    0
+   1  1  1 |   1   |    0     | 0  | 0  | 0  |    0
+   ```
+   - Identical in all eight rows, so Theorem 2 is proved.
 
-    Gate interpretation
-    ```
-       3-input NAND  =  3-input OR with all inputs inverted
+   Gate interpretation
+   ```
+      3-input NAND  =  3-input OR with all inputs inverted
 
-       A ---|‾‾\               A ---|>o---|\
-       B ---|    )o--- (ABC)'      B ---|>o---| )--- A'+B'+C'
-       C ---|___/               C ---|>o---|/
+      A ---|‾‾\               A ---|>o---|\
+      B ---|    )o--- (ABC)'      B ---|>o---| )--- A'+B'+C'
+      C ---|___/               C ---|>o---|/
 
-       3-input NOR   =  3-input AND with all inputs inverted
+      3-input NOR   =  3-input AND with all inputs inverted
 
-       A ---|\                 A ---|>o---|‾‾\
-       B ---| )o--- (A+B+C)'   B ---|>o---|    )--- A'.B'.C'
-       C ---|/                 C ---|>o---|___/
-    ```
-    - Importance: these theorems are why `NAND and NOR are universal gates`, letting an AND-OR circuit be converted into an all-NAND circuit without changing its structure.
+      A ---|\                 A ---|>o---|‾‾\
+      B ---| )o--- (A+B+C)'   B ---|>o---|    )--- A'.B'.C'
+      C ---|/                 C ---|>o---|___/
+   ```
+   - Importance: these theorems are why `NAND and NOR are universal gates`, letting an AND-OR circuit be converted into an all-NAND circuit without changing its structure.
 
 17. **Simplify the following Boolean expression: $F = \bar{A}C + A\bar{B} + B\bar{C} + ABC$** *[DESCO Assistant Engineer (CSE) 2019 compact it 1118 (ET: BUET)]*
 
 Answer: The expression is
-    ```
-       F = A'C + AB' + BC' + ABC
-    ```
+  ```
+     F = A'C + AB' + BC' + ABC
+  ```
 
-    Step 1 — expand every term into minterms
-    ```
-       A'C  = 001 , 011                  -> m1 , m3
-       AB'  = 100 , 101                  -> m4 , m5
-       BC'  = 010 , 110                  -> m2 , m6
-       ABC  = 111                        -> m7
+   Step 1 — expand every term into minterms
+   ```
+      A'C  = 001 , 011                  -> m1 , m3
+      AB'  = 100 , 101                  -> m4 , m5
+      BC'  = 010 , 110                  -> m2 , m6
+      ABC  = 111                        -> m7
 
-       F = Sigma m(1, 2, 3, 4, 5, 6, 7)
-    ```
-    - Every minterm except `m0 (000)` is present.
+      F = Sigma m(1, 2, 3, 4, 5, 6, 7)
+   ```
+   - Every minterm except `m0 (000)` is present.
 
-    Step 2 — recognise the result
-    ```
-       F = 1 for every input except A = B = C = 0
-       F' = A'B'C'
-       F  = (A'B'C')' = A + B + C           De Morgan
-    ```
+   Step 2 — recognise the result
+   ```
+      F = 1 for every input except A = B = C = 0
+      F' = A'B'C'
+      F  = (A'B'C')' = A + B + C           De Morgan
+   ```
 
-    Step 3 — the same result algebraically
-    ```
-       F = A'C + AB' + BC' + ABC
+   Step 3 — the same result algebraically
+   ```
+      F = A'C + AB' + BC' + ABC
 
-       AB' + ABC = A(B' + BC) = A(B' + C)   since X' + XY = X' + Y
-                 = AB' + AC
+      AB' + ABC = A(B' + BC) = A(B' + C)   since X' + XY = X' + Y
+                = AB' + AC
 
-       F = A'C + AC + AB' + BC'
-         = C(A' + A) + AB' + BC'
-         = C + AB' + BC'
-         = C + AB' + B                      since C + BC' = C + B
-         = C + B + A                        since B + AB' = B + A
-       F = A + B + C
-    ```
+      F = A'C + AC + AB' + BC'
+        = C(A' + A) + AB' + BC'
+        = C + AB' + BC'
+        = C + AB' + B                      since C + BC' = C + B
+        = C + B + A                        since B + AB' = B + A
+      F = A + B + C
+   ```
 
-    K-map check
-    ```
-       A\BC   00    01    11    10
-        0     0     1     1     1        m0  m1  m3  m2
-        1     1     1     1     1        m4  m5  m7  m6
+   K-map check
+   ```
+      A\BC   00    01    11    10
+       0     0     1     1     1        m0  m1  m3  m2
+       1     1     1     1     1        m4  m5  m7  m6
 
-       Loop A : the whole row A = 1
-       Loop B : columns BC = 11 and 10 , both rows
-       Loop C : columns BC = 01 and 11 , both rows
+      Loop A : the whole row A = 1
+      Loop B : columns BC = 11 and 10 , both rows
+      Loop C : columns BC = 01 and 11 , both rows
 
-       F = A + B + C
-    ```
+      F = A + B + C
+   ```
 
-    Final answer
-    ```
-       F = A + B + C
-    ```
-    - Nine literals have reduced to three, and four AND gates plus an OR gate become a single 3-input OR gate.
+   Final answer
+   ```
+      F = A + B + C
+   ```
+   - Nine literals have reduced to three, and four AND gates plus an OR gate become a single 3-input OR gate.
 
-    Circuit
-    ```
-       A ---|\
-       B ---| )--- F = A + B + C
-       C ---|/
-    ```
+   Circuit
+   ```
+      A ---|\
+      B ---| )--- F = A + B + C
+      C ---|/
+   ```
 
 18. **Construct a truth table for the following function: $(r \lor (q \land \neg p)) \land \neg(r \land (q \land \neg p))$ is the same as $r \oplus (q \land \neg p)$ where $\lor = \text{OR}, \land = \text{AND}, \neg = \text{NOT}, \oplus = \text{XOR}$** *[Combined 3 Banks Assistant Programmer 2018 compact it 1198 (ET: N/A)]*
 
 Answer: The expression is
-    ```
-       ( r OR (q AND NOT p) )  AND  NOT( r AND (q AND NOT p) )
-    ```
-    - Let `t = q AND NOT p`, so the expression is `(r OR t) AND NOT(r AND t)`.
-    - That pattern — "at least one is true, but not both" — is the definition of `exclusive OR`. So the claim is that the expression equals `r XOR t`.
+  ```
+     ( r OR (q AND NOT p) )  AND  NOT( r AND (q AND NOT p) )
+  ```
+  - Let `t = q AND NOT p`, so the expression is `(r OR t) AND NOT(r AND t)`.
+  - That pattern — "at least one is true, but not both" — is the definition of `exclusive OR`. So the claim is that the expression equals `r XOR t`.
 
-    Truth table
-    ```
-    p  q  r | ¬p | t = q ^ ¬p | r v t | r ^ t | ¬(r ^ t) | (r v t) ^ ¬(r ^ t) | r (+) t
-    --------+----+------------+-------+-------+----------+--------------------+--------
-    0  0  0 | 1  |     0      |   0   |   0   |    1     |         0          |    0
-    0  0  1 | 1  |     0      |   1   |   0   |    1     |         1          |    1
-    0  1  0 | 1  |     1      |   1   |   0   |    1     |         1          |    1
-    0  1  1 | 1  |     1      |   1   |   1   |    0     |         0          |    0
-    1  0  0 | 0  |     0      |   0   |   0   |    1     |         0          |    0
-    1  0  1 | 0  |     0      |   1   |   0   |    1     |         1          |    1
-    1  1  0 | 0  |     0      |   0   |   0   |    1     |         0          |    0
-    1  1  1 | 0  |     0      |   1   |   0   |    1     |         1          |    1
-    ```
-    - The last two columns are identical in all eight rows, so the two expressions are equivalent.
+   Truth table
+   ```
+   p  q  r | ¬p | t = q ^ ¬p | r v t | r ^ t | ¬(r ^ t) | (r v t) ^ ¬(r ^ t) | r (+) t
+   --------+----+------------+-------+-------+----------+--------------------+--------
+   0  0  0 | 1  |     0      |   0   |   0   |    1     |         0          |    0
+   0  0  1 | 1  |     0      |   1   |   0   |    1     |         1          |    1
+   0  1  0 | 1  |     1      |   1   |   0   |    1     |         1          |    1
+   0  1  1 | 1  |     1      |   1   |   1   |    0     |         0          |    0
+   1  0  0 | 0  |     0      |   0   |   0   |    1     |         0          |    0
+   1  0  1 | 0  |     0      |   1   |   0   |    1     |         1          |    1
+   1  1  0 | 0  |     0      |   0   |   0   |    1     |         0          |    0
+   1  1  1 | 0  |     0      |   1   |   0   |    1     |         1          |    1
+   ```
+   - The last two columns are identical in all eight rows, so the two expressions are equivalent.
 
-    Algebraic proof
-    ```
-       (r + t)(rt)'
-     = (r + t)(r' + t')                 De Morgan
-     = rr' + rt' + tr' + tt'            distributive
-     = 0 + rt' + r't + 0                since rr' = 0 and tt' = 0
-     = rt' + r't
-     = r (+) t                          the definition of XOR
-    ```
+   Algebraic proof
+   ```
+      (r + t)(rt)'
+    = (r + t)(r' + t')                 De Morgan
+    = rr' + rt' + tr' + tt'            distributive
+    = 0 + rt' + r't + 0                since rr' = 0 and tt' = 0
+    = rt' + r't
+    = r (+) t                          the definition of XOR
+   ```
 
-    Substituting back
-    ```
-       t = q . p'
+   Substituting back
+   ```
+      t = q . p'
 
-       F = r (+) (q . p')
-         = r'(qp') + r(qp')'
-         = qp'r' + r(q' + p)
-         = p'qr' + q'r + pr
-    ```
+      F = r (+) (q . p')
+        = r'(qp') + r(qp')'
+        = qp'r' + r(q' + p)
+        = p'qr' + q'r + pr
+   ```
 
-    Result as minterms in p, q, r
-    ```
-       F = Sigma m(1, 2, 5, 7)
+   Result as minterms in p, q, r
+   ```
+      F = Sigma m(1, 2, 5, 7)
 
-       m1 = 001 , m2 = 010 , m5 = 101 , m7 = 111
-    ```
-    - Matches the rows where the truth table gives 1.
+      m1 = 001 , m2 = 010 , m5 = 101 , m7 = 111
+   ```
+   - Matches the rows where the truth table gives 1.
 
-    - Point worth noting: `(X + Y)(XY)'` is one of the standard alternative forms of XOR, along with `X'Y + XY'` and `(X (+) Y) = (X' + Y')(X + Y)`. Recognising it saves the whole truth table in an exam.
+   - Point worth noting: `(X + Y)(XY)'` is one of the standard alternative forms of XOR, along with `X'Y + XY'` and `(X (+) Y) = (X' + Y')(X + Y)`. Recognising it saves the whole truth table in an exam.
 
 19. **Trouth table construction for $f(A,B,C,D) = (A+B) \oplus (CD)$** *[DESCO Assistant Engineer (CSE) 2016 compact it 1268 (ET: N/A)]*
 
 Answer: The function is
-    ```
-       f(A, B, C, D) = (A + B) (+) (C . D)
-    ```
-    - Let `X = A + B` (an OR gate) and `Y = C . D` (an AND gate). Then `f = X (+) Y`, which is 1 when X and Y `differ`.
+  ```
+     f(A, B, C, D) = (A + B) (+) (C . D)
+  ```
+  - Let `X = A + B` (an OR gate) and `Y = C . D` (an AND gate). Then `f = X (+) Y`, which is 1 when X and Y `differ`.
 
-    Truth table
-    ```
-    A  B  C  D | X = A+B | Y = CD | f = X (+) Y
-    -----------+---------+--------+------------
-    0  0  0  0 |    0    |   0    |     0
-    0  0  0  1 |    0    |   0    |     0
-    0  0  1  0 |    0    |   0    |     0
-    0  0  1  1 |    0    |   1    |     1
-    0  1  0  0 |    1    |   0    |     1
-    0  1  0  1 |    1    |   0    |     1
-    0  1  1  0 |    1    |   0    |     1
-    0  1  1  1 |    1    |   1    |     0
-    1  0  0  0 |    1    |   0    |     1
-    1  0  0  1 |    1    |   0    |     1
-    1  0  1  0 |    1    |   0    |     1
-    1  0  1  1 |    1    |   1    |     0
-    1  1  0  0 |    1    |   0    |     1
-    1  1  0  1 |    1    |   0    |     1
-    1  1  1  0 |    1    |   0    |     1
-    1  1  1  1 |    1    |   1    |     0
-    ```
-    ```
-       f = Sigma m(3, 4, 5, 6, 8, 9, 10, 12, 13, 14)
-    ```
+   Truth table
+   ```
+   A  B  C  D | X = A+B | Y = CD | f = X (+) Y
+   -----------+---------+--------+------------
+   0  0  0  0 |    0    |   0    |     0
+   0  0  0  1 |    0    |   0    |     0
+   0  0  1  0 |    0    |   0    |     0
+   0  0  1  1 |    0    |   1    |     1
+   0  1  0  0 |    1    |   0    |     1
+   0  1  0  1 |    1    |   0    |     1
+   0  1  1  0 |    1    |   0    |     1
+   0  1  1  1 |    1    |   1    |     0
+   1  0  0  0 |    1    |   0    |     1
+   1  0  0  1 |    1    |   0    |     1
+   1  0  1  0 |    1    |   0    |     1
+   1  0  1  1 |    1    |   1    |     0
+   1  1  0  0 |    1    |   0    |     1
+   1  1  0  1 |    1    |   0    |     1
+   1  1  1  0 |    1    |   0    |     1
+   1  1  1  1 |    1    |   1    |     0
+   ```
+   ```
+      f = Sigma m(3, 4, 5, 6, 8, 9, 10, 12, 13, 14)
+   ```
 
-    Boolean expression
-    ```
-       f = X'Y + XY'
-         = (A + B)'(CD) + (A + B)(CD)'
-         = A'B'CD + (A + B)(C' + D')          De Morgan
-         = A'B'CD + AC' + AD' + BC' + BD'
-    ```
+   Boolean expression
+   ```
+      f = X'Y + XY'
+        = (A + B)'(CD) + (A + B)(CD)'
+        = A'B'CD + (A + B)(C' + D')          De Morgan
+        = A'B'CD + AC' + AD' + BC' + BD'
+   ```
 
-    K-map check
-    ```
-       AB\CD   00    01    11    10
-        00     0     0     1     0        m0  m1  m3  m2
-        01     1     1     0     1        m4  m5  m7  m6
-        11     1     1     0     1        m12 m13 m15 m14
-        10     1     1     0     1        m8  m9  m11 m10
+   K-map check
+   ```
+      AB\CD   00    01    11    10
+       00     0     0     1     0        m0  m1  m3  m2
+       01     1     1     0     1        m4  m5  m7  m6
+       11     1     1     0     1        m12 m13 m15 m14
+       10     1     1     0     1        m8  m9  m11 m10
 
-       Loop AC'  : rows AB = 11, 10 , columns CD = 00, 01   -> AC'  (m8,m9,m12,m13)
-       Loop AD'  : rows AB = 11, 10 , columns CD = 00, 10   -> AD'  (m8,m10,m12,m14)
-       Loop BC'  : rows AB = 01, 11 , columns CD = 00, 01   -> BC'  (m4,m5,m12,m13)
-       Loop BD'  : rows AB = 01, 11 , columns CD = 00, 10   -> BD'  (m4,m6,m12,m14)
-       Cell m3   : A'B'CD , isolated
-    ```
+      Loop AC'  : rows AB = 11, 10 , columns CD = 00, 01   -> AC'  (m8,m9,m12,m13)
+      Loop AD'  : rows AB = 11, 10 , columns CD = 00, 10   -> AD'  (m8,m10,m12,m14)
+      Loop BC'  : rows AB = 01, 11 , columns CD = 00, 01   -> BC'  (m4,m5,m12,m13)
+      Loop BD'  : rows AB = 01, 11 , columns CD = 00, 10   -> BD'  (m4,m6,m12,m14)
+      Cell m3   : A'B'CD , isolated
+   ```
 
-    Circuit
-    ```
-       A ---|\
-            | )--- X = A + B ---|\
-       B ---|/                  | ))--- f
-                                |
-       C ---|‾‾\                |
-            |    )--- Y = CD ---|/
-       D ---|__/
-    ```
-    - Three gates only: one OR, one AND and one XOR.
+   Circuit
+   ```
+      A ---|\
+           | )--- X = A + B ---|\
+      B ---|/                  | ))--- f
+                               |
+      C ---|‾‾\                |
+           |    )--- Y = CD ---|/
+      D ---|__/
+   ```
+   - Three gates only: one OR, one AND and one XOR.
 
-    - Point worth noting: writing the function as `X (+) Y` first, then filling in X and Y column by column, is far faster and safer than expanding all sixteen minterms by hand. The output is 1 in ten of the sixteen rows, so the SOP form is long while the gate-level form stays tiny.
+   - Point worth noting: writing the function as `X (+) Y` first, then filling in X and Y column by column, is far faster and safer than expanding all sixteen minterms by hand. The output is 1 in ten of the sixteen rows, so the SOP form is long while the gate-level form stays tiny.
 
 ## Sequential Circuits (Latches & Flip-Flops) (17)
 
@@ -7984,47 +7984,47 @@ Answer: Multiplexer
 
 Answer: Both store one bit of data. The difference is `when` each responds to its input.
 
-    Latch
-    - `Level-triggered` — it responds throughout the time its enable line is active.
-    - It is `transparent` during that period: the output follows every change of the input.
-    - Built directly from cross-coupled NAND or NOR gates, so it is small, fast and cheap.
-    - Types: SR latch, D latch, gated SR latch.
+   Latch
+   - `Level-triggered` — it responds throughout the time its enable line is active.
+   - It is `transparent` during that period: the output follows every change of the input.
+   - Built directly from cross-coupled NAND or NOR gates, so it is small, fast and cheap.
+   - Types: SR latch, D latch, gated SR latch.
 
-    Flip-flop
-    - `Edge-triggered` — it samples the input only at the instant the clock changes from 0 to 1 (or 1 to 0), and ignores it at every other moment.
-    - It is never transparent; the output can change at only one predictable instant per clock cycle.
-    - Built from `two latches` in a master-slave arrangement, so it costs roughly twice the area.
-    - Types: D, JK, T, master-slave.
+   Flip-flop
+   - `Edge-triggered` — it samples the input only at the instant the clock changes from 0 to 1 (or 1 to 0), and ignores it at every other moment.
+   - It is never transparent; the output can change at only one predictable instant per clock cycle.
+   - Built from `two latches` in a master-slave arrangement, so it costs roughly twice the area.
+   - Types: D, JK, T, master-slave.
 
-    ```
-       CLK / EN   __|‾‾‾‾‾‾‾‾|______|‾‾‾‾‾‾‾‾|____
+   ```
+      CLK / EN   __|‾‾‾‾‾‾‾‾|______|‾‾‾‾‾‾‾‾|____
 
-       D          ___|‾‾‾|___|‾‾‾‾‾‾‾‾‾|__________
+      D          ___|‾‾‾|___|‾‾‾‾‾‾‾‾‾|__________
 
-       Latch  Q   ___|‾‾‾|___|‾‾‾‾‾|______________
+      Latch  Q   ___|‾‾‾|___|‾‾‾‾‾|______________
 
-       FF     Q   ______|‾‾‾‾‾‾‾‾‾‾‾‾‾‾|__________
-                     ^                ^
-                     rising edge      rising edge
-    ```
+      FF     Q   ______|‾‾‾‾‾‾‾‾‾‾‾‾‾‾|__________
+                    ^                ^
+                    rising edge      rising edge
+   ```
 
-    Difference
+   Difference
 
-    | Point | Latch | Flip-flop |
-    |---|---|---|
-    | Triggering | Level | Clock edge |
-    | Transparency | Transparent while enabled | Never transparent |
-    | Clock required | No | Yes |
-    | Built from | Cross-coupled gates | Two latches (master-slave) |
-    | Area and gate count | Fewer | About double |
-    | Speed | Faster | Slower |
-    | Power | Lower | Higher |
-    | Timing analysis | Difficult, data can race through | Simple and predictable |
-    | Glitch behaviour | A glitch on the input can pass | Blocked between edges |
-    | Used in | Asynchronous circuits, buffering | Registers, counters, shift registers, FSMs |
+   | Point | Latch | Flip-flop |
+   |---|---|---|
+   | Triggering | Level | Clock edge |
+   | Transparency | Transparent while enabled | Never transparent |
+   | Clock required | No | Yes |
+   | Built from | Cross-coupled gates | Two latches (master-slave) |
+   | Area and gate count | Fewer | About double |
+   | Speed | Faster | Slower |
+   | Power | Lower | Higher |
+   | Timing analysis | Difficult, data can race through | Simple and predictable |
+   | Glitch behaviour | A glitch on the input can pass | Blocked between edges |
+   | Used in | Asynchronous circuits, buffering | Registers, counters, shift registers, FSMs |
 
-    - Why flip-flops dominate practical design: a latch stays open for a whole half-cycle, so a new value can race forward through several stages in one clock period, giving unpredictable results. The flip-flop's edge trigger allows exactly one stage of movement per cycle, which is what makes a synchronous system analysable.
-    - Latches are still used where area and power matter more than timing safety, for example in low-power pipelines — and every flip-flop is itself made of two of them.
+   - Why flip-flops dominate practical design: a latch stays open for a whole half-cycle, so a new value can race forward through several stages in one clock period, giving unpredictable results. The flip-flop's edge trigger allows exactly one stage of movement per cycle, which is what makes a synchronous system analysable.
+   - Latches are still used where area and power matter more than timing safety, for example in low-power pipelines — and every flip-flop is itself made of two of them.
 
    The master-slave construction
    ![Two latches connected in series with complementary clock inputs, forming an edge-triggered flip-flop](images/master-slave-jk-gfg.jpg)
@@ -8106,171 +8106,171 @@ Answer: (Answered in English, as required for IT topics.) Flip-flop
     - A `flip-flop` is a `bistable` sequential circuit that stores `one bit`, with two stable states (1, 0), staying in one until a clock edge tells it to change.
     - It is `edge-triggered` — sampling inputs only when the clock transitions (0→1 or 1→0) — which is what makes a synchronous system predictable. Outputs `Q` and `Q'` are always complementary.
 
-    Types
-    ```
-    SR flip-flop : S sets, R resets ; S = R = 1 is forbidden
-    D flip-flop  : Q(next) = D           , used in registers
-    JK flip-flop : like SR, but J = K = 1 toggles instead of being forbidden
-    T flip-flop  : T = 1 toggles, T = 0 holds ; used in counters
-    ```
-    ```
-       D flip-flop truth table          T flip-flop truth table
-       D | Q(next)                      T | Q(next)
-       --+--------                      --+--------
-       0 |   0                          0 |   Q     (hold)
-       1 |   1                          1 |   Q'    (toggle)
-    ```
-    ```
-            +----------+
-       D ---| D      Q |--- Q
-            |          |
-       CLK->|>      Q' |--- Q'
-            +----------+
-    ```
-    - Uses: registers, shift registers, counters, memory cells and finite state machines.
+   Types
+   ```
+   SR flip-flop : S sets, R resets ; S = R = 1 is forbidden
+   D flip-flop  : Q(next) = D           , used in registers
+   JK flip-flop : like SR, but J = K = 1 toggles instead of being forbidden
+   T flip-flop  : T = 1 toggles, T = 0 holds ; used in counters
+   ```
+   ```
+      D flip-flop truth table          T flip-flop truth table
+      D | Q(next)                      T | Q(next)
+      --+--------                      --+--------
+      0 |   0                          0 |   Q     (hold)
+      1 |   1                          1 |   Q'    (toggle)
+   ```
+   ```
+           +----------+
+      D ---| D      Q |--- Q
+           |          |
+      CLK->|>      Q' |--- Q'
+           +----------+
+   ```
+   - Uses: registers, shift registers, counters, memory cells and finite state machines.
 
-    Multiplexer — working procedure
-    - A `multiplexer (MUX)` is a combinational circuit with `2^n data inputs`, `n selection lines` and `one output`. The select value decides which input reaches the output.
-    ```
-    Y = S1'S0'.I0 + S1'S0.I1 + S1S0'.I2 + S1S0.I3
-    ```
-    ```
-       I0 -------------------|‾‾\
-       S1' ------------------|    )----- S1'S0'I0 ---+
-       S0' ------------------|___/                   |
-       I1 -------------------|‾‾\                    |
-       S1' ------------------|    )----- S1'S0 I1 ---+
-       S0  ------------------|___/                   |---|\
-       I2 -------------------|‾‾\                    |   | )--- Y
-       S1  ------------------|    )----- S1 S0'I2 ---+---|/
-       S0' ------------------|___/                   |
-       I3 -------------------|‾‾\                    |
-       S1  ------------------|    )----- S1 S0 I3 ---+
-       S0  ------------------|___/
-    ```
-    ```
-    S1  S0 | Y
-    -------+----
-     0   0 | I0
-     0   1 | I1
-     1   0 | I2
-     1   1 | I3
-    ```
-    - Two inverters produce the complemented selects; each AND gate matches one unique combination, so `exactly one AND gate is enabled` at a time and the OR gate carries only that selected input.
-    - Uses: selecting one register to feed the ALU, sharing one line among several sources, parallel-to-serial conversion.
+   Multiplexer — working procedure
+   - A `multiplexer (MUX)` is a combinational circuit with `2^n data inputs`, `n selection lines` and `one output`. The select value decides which input reaches the output.
+   ```
+   Y = S1'S0'.I0 + S1'S0.I1 + S1S0'.I2 + S1S0.I3
+   ```
+   ```
+      I0 -------------------|‾‾\
+      S1' ------------------|    )----- S1'S0'I0 ---+
+      S0' ------------------|___/                   |
+      I1 -------------------|‾‾\                    |
+      S1' ------------------|    )----- S1'S0 I1 ---+
+      S0  ------------------|___/                   |---|\
+      I2 -------------------|‾‾\                    |   | )--- Y
+      S1  ------------------|    )----- S1 S0'I2 ---+---|/
+      S0' ------------------|___/                   |
+      I3 -------------------|‾‾\                    |
+      S1  ------------------|    )----- S1 S0 I3 ---+
+      S0  ------------------|___/
+   ```
+   ```
+   S1  S0 | Y
+   -------+----
+    0   0 | I0
+    0   1 | I1
+    1   0 | I2
+    1   1 | I3
+   ```
+   - Two inverters produce the complemented selects; each AND gate matches one unique combination, so `exactly one AND gate is enabled` at a time and the OR gate carries only that selected input.
+   - Uses: selecting one register to feed the ALU, sharing one line among several sources, parallel-to-serial conversion.
 
 5. **Difference between Register and Latch.** *[WZPDCL Assistant Engineer (CSE) 2019 compact it 1151 (ET: KUET)]*
 
 Answer: A `latch` stores `one bit`. A `register` stores a `group of bits` — usually 8, 16, 32 or 64 — and is built from several flip-flops sharing one clock.
 
-    Latch
-    - A level-triggered 1-bit memory element made from cross-coupled gates.
-    - It is `transparent` while its enable line is active: the output follows the input.
-    - Types: SR latch, D latch, gated latch.
-    ```
-            +-----------+
-       D ---|           |--- Q
-            |  D latch  |
-       EN --|           |--- Q'
-            +-----------+
-    ```
+   Latch
+   - A level-triggered 1-bit memory element made from cross-coupled gates.
+   - It is `transparent` while its enable line is active: the output follows the input.
+   - Types: SR latch, D latch, gated latch.
+   ```
+           +-----------+
+      D ---|           |--- Q
+           |  D latch  |
+      EN --|           |--- Q'
+           +-----------+
+   ```
 
-    Register
-    - A set of `n` flip-flops wired to the same clock, so all n bits are stored or read at the same instant.
-    - It is a complete storage unit inside a CPU: the accumulator, program counter, instruction register and general-purpose registers are all registers.
-    - Types: parallel-in parallel-out (PIPO), shift register (SISO, SIPO, PISO), and universal shift register.
-    ```
-            +-------+ +-------+ +-------+ +-------+
-       D0 ->| D   Q |->Q0     |         |         |
-       D1 ->| D   Q |-> Q1    |         |         |
-       D2 ->| D   Q |-> Q2    |         |         |
-       D3 ->| D   Q |-> Q3    |         |         |
-            +---^---+ +---^---+ +---^---+ +---^---+
-                |         |         |         |
-                +---------+----+----+---------+
-                               |
-                              CLK        4-bit register
-    ```
+   Register
+   - A set of `n` flip-flops wired to the same clock, so all n bits are stored or read at the same instant.
+   - It is a complete storage unit inside a CPU: the accumulator, program counter, instruction register and general-purpose registers are all registers.
+   - Types: parallel-in parallel-out (PIPO), shift register (SISO, SIPO, PISO), and universal shift register.
+   ```
+           +-------+ +-------+ +-------+ +-------+
+      D0 ->| D   Q |->Q0     |         |         |
+      D1 ->| D   Q |-> Q1    |         |         |
+      D2 ->| D   Q |-> Q2    |         |         |
+      D3 ->| D   Q |-> Q3    |         |         |
+           +---^---+ +---^---+ +---^---+ +---^---+
+               |         |         |         |
+               +---------+----+----+---------+
+                              |
+                             CLK        4-bit register
+   ```
 
-    Difference
+   Difference
 
-    | Point | Latch | Register |
-    |---|---|---|
-    | Stores | 1 bit | n bits (8, 16, 32, 64) |
-    | Built from | Cross-coupled gates | n flip-flops |
-    | Triggering | Level (enable) | Clock edge |
-    | Transparency | Transparent while enabled | Never transparent |
-    | Size and cost | Very small | n times larger |
-    | Timing | Hard to analyse | Predictable |
-    | Purpose | Hold one signal, buffering | Hold data or an address inside a CPU |
-    | Extra ability | None | Can shift, load in parallel, count |
-    | Examples | SR latch, D latch | Accumulator, PC, IR, shift register |
+   | Point | Latch | Register |
+   |---|---|---|
+   | Stores | 1 bit | n bits (8, 16, 32, 64) |
+   | Built from | Cross-coupled gates | n flip-flops |
+   | Triggering | Level (enable) | Clock edge |
+   | Transparency | Transparent while enabled | Never transparent |
+   | Size and cost | Very small | n times larger |
+   | Timing | Hard to analyse | Predictable |
+   | Purpose | Hold one signal, buffering | Hold data or an address inside a CPU |
+   | Extra ability | None | Can shift, load in parallel, count |
+   | Examples | SR latch, D latch | Accumulator, PC, IR, shift register |
 
-    - A flip-flop is built from two latches, and a register from n flip-flops — the latch is the smallest brick, the register is the finished wall.
+   - A flip-flop is built from two latches, and a register from n flip-flops — the latch is the smallest brick, the register is the finished wall.
 
 6. **What is the difference between flip-flop and latch with figure?** *[Bangladesh Water Development Board Assistant Programmer 2018 compact it 1190-1191 (ET: N/A)]*
 
 Answer: Both a `latch` and a `flip-flop` are 1-bit memory elements. The difference is `when` they accept new data — a latch responds to the `level` of its control signal, a flip-flop to its `edge`.
 
-    D latch — level-triggered
-    ```
-                    +---------+
-       D -----------| D     Q |----- Q
-                    |         |
-       EN ----------| EN   Q' |----- Q'
-                    +---------+
+   D latch — level-triggered
+   ```
+                   +---------+
+      D -----------| D     Q |----- Q
+                   |         |
+      EN ----------| EN   Q' |----- Q'
+                   +---------+
 
-       While EN = 1  ->  Q follows D  (transparent)
-       While EN = 0  ->  Q holds the last value
-    ```
+      While EN = 1  ->  Q follows D  (transparent)
+      While EN = 0  ->  Q holds the last value
+   ```
 
-    D flip-flop — edge-triggered (master-slave)
-    ```
-            master latch          slave latch
-          +-----------+         +-----------+
-       D--| D       Q |----+----| D       Q |---- Q
-          |           |    |    |           |
-       +--| EN        |    | +--| EN     Q' |---- Q'
-       |  +-----------+    | |  +-----------+
-       |                   | |
-       |     +------+      | |
-       CLK --| NOT  |------+ |
-             +------+        |
-       CLK ------------------+
+   D flip-flop — edge-triggered (master-slave)
+   ```
+           master latch          slave latch
+         +-----------+         +-----------+
+      D--| D       Q |----+----| D       Q |---- Q
+         |           |    |    |           |
+      +--| EN        |    | +--| EN     Q' |---- Q'
+      |  +-----------+    | |  +-----------+
+      |                   | |
+      |     +------+      | |
+      CLK --| NOT  |------+ |
+            +------+        |
+      CLK ------------------+
 
-       The master is transparent while CLK = 0, the slave while CLK = 1.
-       Since they are never open together, data moves forward by exactly
-       one stage per clock cycle  ->  the edge trigger.
-    ```
+      The master is transparent while CLK = 0, the slave while CLK = 1.
+      Since they are never open together, data moves forward by exactly
+      one stage per clock cycle  ->  the edge trigger.
+   ```
 
-    Timing comparison
-    ```
-       CLK / EN   __|‾‾‾‾‾‾‾‾|______|‾‾‾‾‾‾‾‾|____
+   Timing comparison
+   ```
+      CLK / EN   __|‾‾‾‾‾‾‾‾|______|‾‾‾‾‾‾‾‾|____
 
-       D          ___|‾‾‾|___|‾‾‾‾‾‾‾‾‾|__________
+      D          ___|‾‾‾|___|‾‾‾‾‾‾‾‾‾|__________
 
-       Latch  Q   ___|‾‾‾|___|‾‾‾‾‾|______________   follows D whenever EN is HIGH
+      Latch  Q   ___|‾‾‾|___|‾‾‾‾‾|______________   follows D whenever EN is HIGH
 
-       FF     Q   ______|‾‾‾‾‾‾‾‾‾‾‾‾‾‾|__________   changes only at the rising edge
-                     ^                ^
-    ```
+      FF     Q   ______|‾‾‾‾‾‾‾‾‾‾‾‾‾‾|__________   changes only at the rising edge
+                    ^                ^
+   ```
 
-    Difference
+   Difference
 
-    | Point | Latch | Flip-flop |
-    |---|---|---|
-    | Triggering | Level (enable HIGH or LOW) | Clock edge |
-    | Transparency | Transparent while enabled | Never transparent |
-    | Clock | Not strictly needed | Required |
-    | Structure | Cross-coupled gates | Two latches, master-slave |
-    | Area and gate count | Small | About double |
-    | Speed | Faster | Slower |
-    | Power | Lower | Higher, the clock toggles every cycle |
-    | Timing analysis | Hard; data can race through | Simple and predictable |
-    | Used in | Asynchronous logic, buffering | Registers, counters, shift registers |
-    | Examples | SR latch, D latch | D, JK, T flip-flop |
+   | Point | Latch | Flip-flop |
+   |---|---|---|
+   | Triggering | Level (enable HIGH or LOW) | Clock edge |
+   | Transparency | Transparent while enabled | Never transparent |
+   | Clock | Not strictly needed | Required |
+   | Structure | Cross-coupled gates | Two latches, master-slave |
+   | Area and gate count | Small | About double |
+   | Speed | Faster | Slower |
+   | Power | Lower | Higher, the clock toggles every cycle |
+   | Timing analysis | Hard; data can race through | Simple and predictable |
+   | Used in | Asynchronous logic, buffering | Registers, counters, shift registers |
+   | Examples | SR latch, D latch | D, JK, T flip-flop |
 
-    - Why the flip-flop is used in real designs: in a synchronous system, all stages must update together. A latch stays open for a whole half-cycle, so a new value can `race` through two or three stages in one clock period and corrupt the state. The edge trigger closes that window.
+   - Why the flip-flop is used in real designs: in a synchronous system, all stages must update together. A latch stays open for a whole half-cycle, so a new value can `race` through two or three stages in one clock period and corrupt the state. The edge trigger closes that window.
 
    Why the clock is the difference
    ![A master-slave JK flip-flop built from two gated latches in series, the first enabled on one clock level and the second on the opposite level, so the output changes only on the clock edge](images/master-slave-jk-gfg.jpg)
@@ -8281,47 +8281,47 @@ Answer: Both a `latch` and a `flip-flop` are 1-bit memory elements. The differen
 
 Answer: Both store one bit of data. The difference is `when` each responds to its input.
 
-    Latch
-    - `Level-triggered` — it responds throughout the time its enable line is active.
-    - It is `transparent` during that period: the output follows every change of the input.
-    - Built directly from cross-coupled NAND or NOR gates, so it is small, fast and cheap.
-    - Types: SR latch, D latch, gated SR latch.
+   Latch
+   - `Level-triggered` — it responds throughout the time its enable line is active.
+   - It is `transparent` during that period: the output follows every change of the input.
+   - Built directly from cross-coupled NAND or NOR gates, so it is small, fast and cheap.
+   - Types: SR latch, D latch, gated SR latch.
 
-    Flip-flop
-    - `Edge-triggered` — it samples the input only at the instant the clock changes from 0 to 1 (or 1 to 0), and ignores it at every other moment.
-    - It is never transparent; the output can change at only one predictable instant per clock cycle.
-    - Built from `two latches` in a master-slave arrangement, so it costs roughly twice the area.
-    - Types: D, JK, T, master-slave.
+   Flip-flop
+   - `Edge-triggered` — it samples the input only at the instant the clock changes from 0 to 1 (or 1 to 0), and ignores it at every other moment.
+   - It is never transparent; the output can change at only one predictable instant per clock cycle.
+   - Built from `two latches` in a master-slave arrangement, so it costs roughly twice the area.
+   - Types: D, JK, T, master-slave.
 
-    ```
-       CLK / EN   __|‾‾‾‾‾‾‾‾|______|‾‾‾‾‾‾‾‾|____
+   ```
+      CLK / EN   __|‾‾‾‾‾‾‾‾|______|‾‾‾‾‾‾‾‾|____
 
-       D          ___|‾‾‾|___|‾‾‾‾‾‾‾‾‾|__________
+      D          ___|‾‾‾|___|‾‾‾‾‾‾‾‾‾|__________
 
-       Latch  Q   ___|‾‾‾|___|‾‾‾‾‾|______________
+      Latch  Q   ___|‾‾‾|___|‾‾‾‾‾|______________
 
-       FF     Q   ______|‾‾‾‾‾‾‾‾‾‾‾‾‾‾|__________
-                     ^                ^
-                     rising edge      rising edge
-    ```
+      FF     Q   ______|‾‾‾‾‾‾‾‾‾‾‾‾‾‾|__________
+                    ^                ^
+                    rising edge      rising edge
+   ```
 
-    Difference
+   Difference
 
-    | Point | Latch | Flip-flop |
-    |---|---|---|
-    | Triggering | Level | Clock edge |
-    | Transparency | Transparent while enabled | Never transparent |
-    | Clock required | No | Yes |
-    | Built from | Cross-coupled gates | Two latches (master-slave) |
-    | Area and gate count | Fewer | About double |
-    | Speed | Faster | Slower |
-    | Power | Lower | Higher |
-    | Timing analysis | Difficult, data can race through | Simple and predictable |
-    | Glitch behaviour | A glitch on the input can pass | Blocked between edges |
-    | Used in | Asynchronous circuits, buffering | Registers, counters, shift registers, FSMs |
+   | Point | Latch | Flip-flop |
+   |---|---|---|
+   | Triggering | Level | Clock edge |
+   | Transparency | Transparent while enabled | Never transparent |
+   | Clock required | No | Yes |
+   | Built from | Cross-coupled gates | Two latches (master-slave) |
+   | Area and gate count | Fewer | About double |
+   | Speed | Faster | Slower |
+   | Power | Lower | Higher |
+   | Timing analysis | Difficult, data can race through | Simple and predictable |
+   | Glitch behaviour | A glitch on the input can pass | Blocked between edges |
+   | Used in | Asynchronous circuits, buffering | Registers, counters, shift registers, FSMs |
 
-    - Why flip-flops dominate practical design: a latch stays open for a whole half-cycle, so a new value can race forward through several stages in one clock period, giving unpredictable results. The flip-flop's edge trigger allows exactly one stage of movement per cycle, which is what makes a synchronous system analysable.
-    - Latches are still used where area and power matter more than timing safety, for example in low-power pipelines — and every flip-flop is itself made of two of them.
+   - Why flip-flops dominate practical design: a latch stays open for a whole half-cycle, so a new value can race forward through several stages in one clock period, giving unpredictable results. The flip-flop's edge trigger allows exactly one stage of movement per cycle, which is what makes a synchronous system analysable.
+   - Latches are still used where area and power matter more than timing safety, for example in low-power pipelines — and every flip-flop is itself made of two of them.
 
 ### Counters & Clock Circuits (7)
 
@@ -8562,51 +8562,51 @@ Answer: (Answered in English, as required for IT topics.) A `MOD-6` counter has 
 
 Answer: (Answered in English, as required for IT topics.) A `ripple counter` is an `asynchronous` counter in which only the first flip-flop receives the external clock; each later flip-flop is clocked by the output of the one before it, so the count `ripples` from LSB to MSB. It is built from `toggle` flip-flops (JK with J=K=1, or D with D tied to Q'). An `n-bit` ripple counter has `2^n` states and divides the input frequency by 2^n.
 
-    3-bit asynchronous up ripple counter
-    ```
-          J=K=1            J=K=1            J=K=1
-           | |              | |              | |
-       +---v-v---+      +---v-v---+      +---v-v---+
-       | J  K  Q0|--+-->| J  K  Q1|--+-->| J  K  Q2|---> Q2 (MSB)
-       |         |  |   |         |  |   |         |
-       |   FF0   |  |   |   FF1   |  |   |   FF2   |
-       +----^----+  |   +----^----+  |   +----^----+
-            |       |        |       |        |
-           CLK      +--------+       +--------+
-         (external)   Q0 clocks FF1    Q1 clocks FF2
-    ```
-    - Every flip-flop toggles on the `falling edge` of its own clock input, giving an `up` counter; Q0 is LSB and Q2 is MSB.
+   3-bit asynchronous up ripple counter
+   ```
+         J=K=1            J=K=1            J=K=1
+          | |              | |              | |
+      +---v-v---+      +---v-v---+      +---v-v---+
+      | J  K  Q0|--+-->| J  K  Q1|--+-->| J  K  Q2|---> Q2 (MSB)
+      |         |  |   |         |  |   |         |
+      |   FF0   |  |   |   FF1   |  |   |   FF2   |
+      +----^----+  |   +----^----+  |   +----^----+
+           |       |        |       |        |
+          CLK      +--------+       +--------+
+        (external)   Q0 clocks FF1    Q1 clocks FF2
+   ```
+   - Every flip-flop toggles on the `falling edge` of its own clock input, giving an `up` counter; Q0 is LSB and Q2 is MSB.
 
-    Count sequence
-    ```
-    Clock | Q2 Q1 Q0 | decimal
-    ------+----------+--------
-    init  |  0  0  0 |   0
-      1   |  0  0  1 |   1
-      2   |  0  1  0 |   2
-      3   |  0  1  1 |   3
-      4   |  1  0  0 |   4
-      5   |  1  0  1 |   5
-      6   |  1  1  0 |   6
-      7   |  1  1  1 |   7
-      8   |  0  0  0 |   0     back to the start
-    ```
+   Count sequence
+   ```
+   Clock | Q2 Q1 Q0 | decimal
+   ------+----------+--------
+   init  |  0  0  0 |   0
+     1   |  0  0  1 |   1
+     2   |  0  1  0 |   2
+     3   |  0  1  1 |   3
+     4   |  1  0  0 |   4
+     5   |  1  0  1 |   5
+     6   |  1  1  0 |   6
+     7   |  1  1  1 |   7
+     8   |  0  0  0 |   0     back to the start
+   ```
 
-    Timing diagram
-    ```
-       CLK  _|‾|_|‾|_|‾|_|‾|_|‾|_|‾|_|‾|_|‾|_
+   Timing diagram
+   ```
+      CLK  _|‾|_|‾|_|‾|_|‾|_|‾|_|‾|_|‾|_|‾|_
 
-       Q0   ___|‾‾‾|___|‾‾‾|___|‾‾‾|___|‾‾‾|_      f/2
+      Q0   ___|‾‾‾|___|‾‾‾|___|‾‾‾|___|‾‾‾|_      f/2
 
-       Q1   _______|‾‾‾‾‾‾‾|_______|‾‾‾‾‾‾‾|_      f/4
+      Q1   _______|‾‾‾‾‾‾‾|_______|‾‾‾‾‾‾‾|_      f/4
 
-       Q2   _______________|‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾|_      f/8
-    ```
-    - Each stage halves the frequency, so a ripple counter is also a `frequency divider`.
+      Q2   _______________|‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾|_      f/8
+   ```
+   - Each stage halves the frequency, so a ripple counter is also a `frequency divider`.
 
-    Advantages: simple, no combinational next-state logic, no clock distribution network, fewer gates, lower cost/power.
+   Advantages: simple, no combinational next-state logic, no clock distribution network, fewer gates, lower cost/power.
 
-    Disadvantages: delays `add up` (MSB settles after `n × t_pd`, limiting speed), and outputs show short-lived `glitches` while the ripple travels, so the count must not be read during that time. A `synchronous` counter (all flip-flops share one clock) removes both problems at the cost of extra logic.
+   Disadvantages: delays `add up` (MSB settles after `n × t_pd`, limiting speed), and outputs show short-lived `glitches` while the ripple travels, so the count must not be read during that time. A `synchronous` counter (all flip-flops share one clock) removes both problems at the cost of extra logic.
 
    রিপল কাউন্টারের গঠন
    ![A ripple counter in which the output of each flip-flop provides the clock for the next, so the count propagates through the chain](images/decade-counter-gfg.png)
@@ -8616,76 +8616,76 @@ Answer: (Answered in English, as required for IT topics.) A `ripple counter` is 
 6. **(c) Draw the circuit diagram of a mod-10 asynchronous ripple up counter and explain its operation.** *[BPSC Assistant Programmer (CSE) 2019 compact it 1132-1134 (ET: N/A)]*
 
 Answer: A `mod-10` (decade) counter counts 0000 to 1001 and then returns to 0000, giving ten states. It needs `4 flip-flops`, since 2^3 = 8 is too few and 2^4 = 16 is enough.
-    ```
-       Count sequence : 0000 ... 1001 (0 to 9), then reset
-       State 1010 (decimal 10) must fire the reset
-    ```
+  ```
+     Count sequence : 0000 ... 1001 (0 to 9), then reset
+     State 1010 (decimal 10) must fire the reset
+  ```
 
-    Circuit diagram
-    ```
-          J=K=1        J=K=1        J=K=1        J=K=1
-           | |          | |          | |          | |
-       +---v-v---+  +---v-v---+  +---v-v---+  +---v-v---+
-       | J K  Q0 |->| J K  Q1 |->| J K  Q2 |->| J K  Q3 |--> Q3 (MSB)
-       |         |  |         |  |         |  |         |
-       |   FF0   |  |   FF1   |  |   FF2   |  |   FF3   |
-       |   CLR   |  |   CLR   |  |   CLR   |  |   CLR   |
-       +--^---^--+  +--^---^--+  +--^---^--+  +--^---^--+
-          |   |        |   |        |   |        |   |
-         CLK  |       Q0   |       Q1   |       Q2   |
-              |            |            |            |
-              +------------+------------+------------+
-                                  |
-                          +-------+-------+
-                          |     NAND      |
-                          +--^---------^--+
-                             |         |
-                            Q1        Q3
-    ```
-    - All J,K tied to 1, so every flip-flop toggles on its clock edge; FF0 takes the external clock and each later stage is clocked by the previous output (the `ripple` connection). The NAND gate drives the active-LOW `CLEAR` of all four flip-flops together.
+   Circuit diagram
+   ```
+         J=K=1        J=K=1        J=K=1        J=K=1
+          | |          | |          | |          | |
+      +---v-v---+  +---v-v---+  +---v-v---+  +---v-v---+
+      | J K  Q0 |->| J K  Q1 |->| J K  Q2 |->| J K  Q3 |--> Q3 (MSB)
+      |         |  |         |  |         |  |         |
+      |   FF0   |  |   FF1   |  |   FF2   |  |   FF3   |
+      |   CLR   |  |   CLR   |  |   CLR   |  |   CLR   |
+      +--^---^--+  +--^---^--+  +--^---^--+  +--^---^--+
+         |   |        |   |        |   |        |   |
+        CLK  |       Q0   |       Q1   |       Q2   |
+             |            |            |            |
+             +------------+------------+------------+
+                                 |
+                         +-------+-------+
+                         |     NAND      |
+                         +--^---------^--+
+                            |         |
+                           Q1        Q3
+   ```
+   - All J,K tied to 1, so every flip-flop toggles on its clock edge; FF0 takes the external clock and each later stage is clocked by the previous output (the `ripple` connection). The NAND gate drives the active-LOW `CLEAR` of all four flip-flops together.
 
-    Reset logic
-    ```
-       The counter must clear the moment the count reaches 10 = 1010
+   Reset logic
+   ```
+      The counter must clear the moment the count reaches 10 = 1010
 
-       Q3 Q2 Q1 Q0 = 1 0 1 0
+      Q3 Q2 Q1 Q0 = 1 0 1 0
 
-       CLEAR = (Q3 . Q1)'
-    ```
-    - Only `Q3 and Q1` are needed, because 1010 is the first count in which both are 1. Q0 and Q2 are don't-cares.
+      CLEAR = (Q3 . Q1)'
+   ```
+   - Only `Q3 and Q1` are needed, because 1010 is the first count in which both are 1. Q0 and Q2 are don't-cares.
 
-    Operation
-    ```
-    Clock | Q3 Q2 Q1 Q0 | decimal
-    ------+-------------+--------
-    init  |  0  0  0  0 |   0
-      1   |  0  0  0  1 |   1
-      2   |  0  0  1  0 |   2
-      3   |  0  0  1  1 |   3
-      4   |  0  1  0  0 |   4
-      5   |  0  1  0  1 |   5
-      6   |  0  1  1  0 |   6
-      7   |  0  1  1  1 |   7
-      8   |  1  0  0  0 |   8
-      9   |  1  0  0  1 |   9
-     10   |  1  0  1  0 |  10 -> NAND output goes LOW, CLEAR fires,
-          |  0  0  0  0 |       count jumps back to 0
-    ```
+   Operation
+   ```
+   Clock | Q3 Q2 Q1 Q0 | decimal
+   ------+-------------+--------
+   init  |  0  0  0  0 |   0
+     1   |  0  0  0  1 |   1
+     2   |  0  0  1  0 |   2
+     3   |  0  0  1  1 |   3
+     4   |  0  1  0  0 |   4
+     5   |  0  1  0  1 |   5
+     6   |  0  1  1  0 |   6
+     7   |  0  1  1  1 |   7
+     8   |  1  0  0  0 |   8
+     9   |  1  0  0  1 |   9
+    10   |  1  0  1  0 |  10 -> NAND output goes LOW, CLEAR fires,
+         |  0  0  0  0 |       count jumps back to 0
+   ```
 
-    Timing diagram
-    ```
-       CLK  _|‾|_|‾|_|‾|_|‾|_|‾|_|‾|_|‾|_|‾|_|‾|_|‾|_
+   Timing diagram
+   ```
+      CLK  _|‾|_|‾|_|‾|_|‾|_|‾|_|‾|_|‾|_|‾|_|‾|_|‾|_
 
-       Q0   __|‾|_|‾|_|‾|_|‾|_|‾|_|‾|_|‾|_|‾|_|‾|_|‾|
+      Q0   __|‾|_|‾|_|‾|_|‾|_|‾|_|‾|_|‾|_|‾|_|‾|_|‾|
 
-       Q1   ____|‾‾‾|___|‾‾‾|___|‾‾‾|___|‾‾‾|___|‾ (spike)
+      Q1   ____|‾‾‾|___|‾‾‾|___|‾‾‾|___|‾‾‾|___|‾ (spike)
 
-       Q3   ________________________________|‾‾‾|__
-    ```
+      Q3   ________________________________|‾‾‾|__
+   ```
 
-    Points to note
-    - State 1010 exists only a few nanoseconds before clear takes effect — this `glitch` is the main drawback, so outputs must not be decoded during that instant.
-    - The counter also acts as a `decade frequency divider` (7490 IC is the classic implementation). A `synchronous` version, deriving J/K from logic on a shared clock, removes the glitch and ripple delay.
+   Points to note
+   - State 1010 exists only a few nanoseconds before clear takes effect — this `glitch` is the main drawback, so outputs must not be decoded during that instant.
+   - The counter also acts as a `decade frequency divider` (7490 IC is the classic implementation). A `synchronous` version, deriving J/K from logic on a shared clock, removes the glitch and ripple delay.
 
    A mod-10 ripple counter
    ![A decade counter built from four flip-flops in ripple configuration, with a NAND gate detecting the count of ten and resetting the counter back to zero](images/decade-counter-gfg.png)
@@ -8695,26 +8695,26 @@ Answer: A `mod-10` (decade) counter counts 0000 to 1001 and then returns to 0000
 7. **What is synchronous? Why sequential circuit use synchronization.** *[Bangladesh Water Development Board Assistant Programmer 2018 compact it 1189 (ET: N/A)]*
 
 Answer: Synchronous
-    - `Synchronous` means that all the parts of a circuit change state `at the same instant`, controlled by a common `clock` signal. Every flip-flop receives the same clock and acts on the same edge.
-    - The opposite is `asynchronous`, where one element's output triggers the next, so the changes happen one after another and at unpredictable moments.
-    ```
-       Synchronous                     Asynchronous (ripple)
+  - `Synchronous` means that all the parts of a circuit change state `at the same instant`, controlled by a common `clock` signal. Every flip-flop receives the same clock and acts on the same edge.
+  - The opposite is `asynchronous`, where one element's output triggers the next, so the changes happen one after another and at unpredictable moments.
+  ```
+     Synchronous                     Asynchronous (ripple)
 
-       CLK ---+---+---+                CLK --> FF0 --> FF1 --> FF2
-              |   |   |                          Q0      Q1
-              v   v   v
-            FF0  FF1  FF2              each flip-flop clocks the next
-       all flip-flops share one clock
-    ```
+      CLK ---+---+---+                CLK --> FF0 --> FF1 --> FF2
+             |   |   |                          Q0      Q1
+             v   v   v
+           FF0  FF1  FF2              each flip-flop clocks the next
+      all flip-flops share one clock
+  ```
 
-    Why sequential circuits use synchronization
-    - `Predictable timing` — every state change happens at one known clock instant, so outputs are known to be valid and safe to read.
-    - `No accumulated delay / no glitches` — a ripple counter's delays add up down the chain and shows short-lived wrong values while settling; with one shared clock all outputs settle within one gate delay of the same edge, with no invalid state.
-    - `Race conditions avoided` — the clock edge forces every element to sample at the same moment, so signals arriving at slightly different times cannot leave the circuit in a wrong state.
-    - `Higher maximum speed` — the clock period only has to cover the longest single path, not the sum of all stages: `f_max = 1/(t_pd + t_setup + t_clk-to-Q)`.
-    - `Simple, tool-friendly design` — setup/hold checks, static timing analysis and EDA tools are all built around a clock, and blocks can exchange data reliably with no handshake needed.
+   Why sequential circuits use synchronization
+   - `Predictable timing` — every state change happens at one known clock instant, so outputs are known to be valid and safe to read.
+   - `No accumulated delay / no glitches` — a ripple counter's delays add up down the chain and shows short-lived wrong values while settling; with one shared clock all outputs settle within one gate delay of the same edge, with no invalid state.
+   - `Race conditions avoided` — the clock edge forces every element to sample at the same moment, so signals arriving at slightly different times cannot leave the circuit in a wrong state.
+   - `Higher maximum speed` — the clock period only has to cover the longest single path, not the sum of all stages: `f_max = 1/(t_pd + t_setup + t_clk-to-Q)`.
+   - `Simple, tool-friendly design` — setup/hold checks, static timing analysis and EDA tools are all built around a clock, and blocks can exchange data reliably with no handshake needed.
 
-    - Cost: the clock must reach every flip-flop at nearly the same time (difference = `clock skew`), needing a balanced clock tree, and the clock itself is often the largest consumer of dynamic power (mitigated by `clock gating`). This trade of power/wiring for `predictability` is worthwhile — in a system of thousands of flip-flops it is the only way the design works at all.
+   - Cost: the clock must reach every flip-flop at nearly the same time (difference = `clock skew`), needing a balanced clock tree, and the clock itself is often the largest consumer of dynamic power (mitigated by `clock gating`). This trade of power/wiring for `predictability` is worthwhile — in a system of thousands of flip-flops it is the only way the design works at all.
 
 ### Combinational vs Sequential Circuits Comparison (3)
 
@@ -8839,50 +8839,50 @@ Answer: (Answered in English, as required for IT topics.) Combinational circuit
 
 Answer: The main difference is `memory`. A combinational circuit has none; a sequential circuit has memory and therefore remembers what happened before.
 
-    Combinational circuit
-    - Output = f(present inputs) only. Feed the same inputs and you always get the same output.
-    - No memory element, no feedback path, and normally no clock.
-    ```
-            +----------------+
-       -----|                |-----
-       -----|  Logic gates   |-----   Y = f(A, B, C)
-       -----|                |-----
-            +----------------+
-    ```
-    - Examples: half adder, full adder, multiplexer, demultiplexer, encoder, decoder, comparator, code converter.
+   Combinational circuit
+   - Output = f(present inputs) only. Feed the same inputs and you always get the same output.
+   - No memory element, no feedback path, and normally no clock.
+   ```
+           +----------------+
+      -----|                |-----
+      -----|  Logic gates   |-----   Y = f(A, B, C)
+      -----|                |-----
+           +----------------+
+   ```
+   - Examples: half adder, full adder, multiplexer, demultiplexer, encoder, decoder, comparator, code converter.
 
-    Sequential circuit
-    - Output = f(present inputs, present state). The state is held in flip-flops and fed back into the logic.
-    - A clock decides when the state is allowed to change.
-    ```
-            +----------------+
-       -----|                |------> outputs
-       -----|  Logic gates   |
-            |                |----+
-            +----------------+    |
-                  ^               v
-                  |        +--------------+
-                  +--------|  Flip-flops  |<--- CLK
-                   present |   (memory)   |
-                    state  +--------------+
-    ```
-    - Examples: flip-flop, register, shift register, counter, RAM, finite state machine.
+   Sequential circuit
+   - Output = f(present inputs, present state). The state is held in flip-flops and fed back into the logic.
+   - A clock decides when the state is allowed to change.
+   ```
+           +----------------+
+      -----|                |------> outputs
+      -----|  Logic gates   |
+           |                |----+
+           +----------------+    |
+                 ^               v
+                 |        +--------------+
+                 +--------|  Flip-flops  |<--- CLK
+                  present |   (memory)   |
+                   state  +--------------+
+   ```
+   - Examples: flip-flop, register, shift register, counter, RAM, finite state machine.
 
-    Difference
+   Difference
 
-    | Point | Combinational | Sequential |
-    |---|---|---|
-    | Output depends on | Present inputs only | Present inputs + past state |
-    | Memory element | None | Flip-flops or latches |
-    | Feedback | Absent | Present |
-    | Clock | Not needed | Normally required |
-    | Design method | Truth table, K-map | State diagram, state table |
-    | Speed | Faster | Slower, bounded by the clock |
-    | Complexity | Simpler | More complex |
-    | Examples | Adder, MUX, decoder | Counter, register, FSM |
+   | Point | Combinational | Sequential |
+   |---|---|---|
+   | Output depends on | Present inputs only | Present inputs + past state |
+   | Memory element | None | Flip-flops or latches |
+   | Feedback | Absent | Present |
+   | Clock | Not needed | Normally required |
+   | Design method | Truth table, K-map | State diagram, state table |
+   | Speed | Faster | Slower, bounded by the clock |
+   | Complexity | Simpler | More complex |
+   | Examples | Adder, MUX, decoder | Counter, register, FSM |
 
-    - Types of sequential circuit: `synchronous`, where every flip-flop shares one clock, and `asynchronous` (ripple), where one flip-flop clocks the next.
-    - The two are always used together: a real system is combinational logic computing the next state, wrapped around flip-flops that remember it — the definition of a finite state machine.
+   - Types of sequential circuit: `synchronous`, where every flip-flop shares one clock, and `asynchronous` (ripple), where one flip-flop clocks the next.
+   - The two are always used together: a real system is combinational logic computing the next state, wrapped around flip-flops that remember it — the definition of a finite state machine.
 
    Feedback is the whole difference
    ![A combinational circuit without feedback, its output a direct function of its inputs](images/combinational-circuit-gfg.webp)
@@ -9517,10 +9517,10 @@ Answer: 2's complement is the standard way computers store negative numbers. The
 | **Decimal** | **`(425.1640625)₁₀`** |
 | **Hexadecimal** | **`(1A9.2A)₁₆`** |
 
-    Points to note
-    - **The padding direction is where marks are lost.** The integer part pads on the **left** and the fractional part pads on the **right**, because in both cases the padding must be the side **away** from the binary point — adding zeros there does not change the value.
-    - Going through **binary** is always faster than octal → decimal → hexadecimal, because 3 and 4 both divide evenly into powers of 2. Never convert through decimal unless the question asks for the decimal value anyway.
-    - Quick check: 425 ÷ 16 = 26 remainder 9; 26 ÷ 16 = 1 remainder 10 (A); 1 ÷ 16 = 0 remainder 1 → **1A9** ✓
+   Points to note
+   - **The padding direction is where marks are lost.** The integer part pads on the **left** and the fractional part pads on the **right**, because in both cases the padding must be the side **away** from the binary point — adding zeros there does not change the value.
+   - Going through **binary** is always faster than octal → decimal → hexadecimal, because 3 and 4 both divide evenly into powers of 2. Never convert through decimal unless the question asks for the decimal value anyway.
+   - Quick check: 425 ÷ 16 = 26 remainder 9; 26 ÷ 16 = 1 remainder 10 (A); 1 ÷ 16 = 0 remainder 1 → **1A9** ✓
 
 ## Finite State Machines (FSM) (1)
 

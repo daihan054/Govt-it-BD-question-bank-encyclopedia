@@ -148,10 +148,10 @@ for (S = 1, P = -x, I = 1; I < a; I++) {
 ```
 What will be the approximation of f(x)?
 
-    Answer: The series computes:
-    $$S = 1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \frac{x^6}{6!} + \dots$$
-    - This is the standard Maclaurin series expansion of the cosine function: $f(x) = \cos(x)$.
-    - Hence, the code produces an approximation of $\cos(x)$.
+   Answer: The series computes:
+   $$S = 1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \frac{x^6}{6!} + \dots$$
+   - This is the standard Maclaurin series expansion of the cosine function: $f(x) = \cos(x)$.
+   - Hence, the code produces an approximation of $\cos(x)$.
 
 4. **Find biggest elements in an array of 10 components.** *[BCC Assistant Programmer 18.10.2025 compact it 1442 (ET: BCC)]*
 
@@ -651,88 +651,88 @@ What will be the approximation of f(x)?
 11. **(a) Write down a program is any high level language to read an integer and display a pattern like below. For example, if the given integer number is 1234, then the following pattern will be printed.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 68]]*
 1234
  234
-  34
-   4
+   34
+    4
 
-   Answer: Reading the number **as a string** makes this straightforward — row `i` prints `i` leading spaces, then the digits from position `i` to the end.
+    Answer: Reading the number **as a string** makes this straightforward — row `i` prints `i` leading spaces, then the digits from position `i` to the end.
 
-   Reading the pattern
-   ```
-      input 1234
+    Reading the pattern
+    ```
+       input 1234
 
-      row 0 :  1234       0 spaces , digits 0..3
-      row 1 :   234       1 space  , digits 1..3
-      row 2 :    34       2 spaces , digits 2..3
-      row 3 :     4       3 spaces , digit  3
+       row 0 :  1234       0 spaces , digits 0..3
+       row 1 :   234       1 space  , digits 1..3
+       row 2 :    34       2 spaces , digits 2..3
+       row 3 :     4       3 spaces , digit  3
 
-      RULE : row i  ->  i spaces, then digits from index i onwards
-   ```
+       RULE : row i  ->  i spaces, then digits from index i onwards
+    ```
 
-   ```c
-      #include <stdio.h>
-      #include <string.h>
+    ```c
+       #include <stdio.h>
+       #include <string.h>
 
-      int main(void) {
-          char str[100];
-          printf("Enter an integer: ");
-          scanf("%s", str);              /* read it as a STRING */
-          int len = strlen(str);
+       int main(void) {
+           char str[100];
+           printf("Enter an integer: ");
+           scanf("%s", str);              /* read it as a STRING */
+           int len = strlen(str);
 
-          for (int i = 0; i < len; i++) {
-              for (int s = 0; s < i; s++)       /* i leading spaces  */
-                  printf(" ");
-              for (int j = i; j < len; j++)     /* digits i .. len-1 */
-                  printf("%c", str[j]);
-              printf("\n");
-          }
-          return 0;
-      }
-   ```
+           for (int i = 0; i < len; i++) {
+               for (int s = 0; s < i; s++)       /* i leading spaces  */
+                   printf(" ");
+               for (int j = i; j < len; j++)     /* digits i .. len-1 */
+                   printf("%c", str[j]);
+               printf("\n");
+           }
+           return 0;
+       }
+    ```
 
-   Output
-   ```
-      Enter an integer: 1234
-      1234
-       234
-        34
-         4
-   ```
-
-   Tracing the two inner loops
-
-   | i | Spaces printed | j runs | Digits printed | Line |
-   |---|---|---|---|---|
-   | 0 | 0 | 0 → 3 | `1234` | `1234` |
-   | 1 | 1 | 1 → 3 | `234` | ` 234` |
-   | 2 | 2 | 2 → 3 | `34` | `  34` |
-   | 3 | 3 | 3 → 3 | `4` | `   4` |
-
-   **The space loop is what creates the staircase**
-   ```
-      Without  for (s = 0; s < i; s++) printf(" ");  the output
-      would be left-aligned :
-
-         1234
-         234
+    Output
+    ```
+       Enter an integer: 1234
+       1234
+        234
          34
-         4
+          4
+    ```
 
-      The leading spaces are what keep each digit in its
-      original column.
-   ```
+    Tracing the two inner loops
 
-   **Why read it as a string rather than a number**
-   ```
-      As a NUMBER, extracting digit i means repeated division
-      and remainders - and the digits come out backwards.
+    | i | Spaces printed | j runs | Digits printed | Line |
+    |---|---|---|---|---|
+    | 0 | 0 | 0 → 3 | `1234` | `1234` |
+    | 1 | 1 | 1 → 3 | `234` | ` 234` |
+    | 2 | 2 | 2 → 3 | `34` | `  34` |
+    | 3 | 3 | 3 → 3 | `4` | `   4` |
 
-      As a STRING, str[i] IS digit i. The problem reduces to
-      "print from index i onwards", which is trivial.
-   ```
+    **The space loop is what creates the staircase**
+    ```
+       Without  for (s = 0; s < i; s++) printf(" ");  the output
+       would be left-aligned :
 
-   Points to note
-   - Complexity: **O(n²)** in the number of digits — the characters printed total `n + (n−1) + … + 1`.
-   - `%c` prints a character. Using `%d` on `str[j]` would print the ASCII code (49 for `'1'`) instead of the digit.
+          1234
+          234
+          34
+          4
+
+       The leading spaces are what keep each digit in its
+       original column.
+    ```
+
+    **Why read it as a string rather than a number**
+    ```
+       As a NUMBER, extracting digit i means repeated division
+       and remainders - and the digits come out backwards.
+
+       As a STRING, str[i] IS digit i. The problem reduces to
+       "print from index i onwards", which is trivial.
+    ```
+
+    Points to note
+    - Complexity: **O(n²)** in the number of digits — the characters printed total `n + (n−1) + … + 1`.
+    - `%c` prints a character. Using `%d` on `str[j]` would print the ASCII code (49 for `'1'`) instead of the digit.
 
 12. **Write down a program is any high level language to read an integer and display a pattern like below. For example, if the given integer number is 1234, then the following pattern will be printed.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1354 (ET: N/A)]*
 ```
@@ -961,55 +961,55 @@ Answer:
 
 Answer:
 
-    ```c
-    #include <stdio.h>
+   ```c
+   #include <stdio.h>
 
-    int main(void) {
-        int a[100], b[100], n, m, i, j, k, count = 0;
+   int main(void) {
+       int a[100], b[100], n, m, i, j, k, count = 0;
 
-        printf("Enter size of first array: ");
-        scanf("%d", &n);
-        printf("Enter %d elements: ", n);
-        for (i = 0; i < n; i++) scanf("%d", &a[i]);
+       printf("Enter size of first array: ");
+       scanf("%d", &n);
+       printf("Enter %d elements: ", n);
+       for (i = 0; i < n; i++) scanf("%d", &a[i]);
 
-        printf("Enter size of second array: ");
-        scanf("%d", &m);
-        printf("Enter %d elements: ", m);
-        for (j = 0; j < m; j++) scanf("%d", &b[j]);
+       printf("Enter size of second array: ");
+       scanf("%d", &m);
+       printf("Enter %d elements: ", m);
+       for (j = 0; j < m; j++) scanf("%d", &b[j]);
 
-        printf("Common elements: ");
-        for (i = 0; i < n; i++) {
-            /* skip a[i] if it was already reported once */
-            int already = 0;
-            for (k = 0; k < i; k++)
-                if (a[k] == a[i]) { already = 1; break; }
-            if (already) continue;
+       printf("Common elements: ");
+       for (i = 0; i < n; i++) {
+           /* skip a[i] if it was already reported once */
+           int already = 0;
+           for (k = 0; k < i; k++)
+               if (a[k] == a[i]) { already = 1; break; }
+           if (already) continue;
 
-            for (j = 0; j < m; j++) {
-                if (a[i] == b[j]) {
-                    printf("%d ", a[i]);
-                    count++;
-                    break;                 // count each common value only once
-                }
-            }
-        }
-        printf("\nTotal common elements = %d\n", count);
-        return 0;
-    }
-    ```
+           for (j = 0; j < m; j++) {
+               if (a[i] == b[j]) {
+                   printf("%d ", a[i]);
+                   count++;
+                   break;                 // count each common value only once
+               }
+           }
+       }
+       printf("\nTotal common elements = %d\n", count);
+       return 0;
+   }
+   ```
 
-    Sample run
-    ```
-    A = 1 2 3 4 5
-    B = 4 5 6 7
-    Common elements: 4 5
-    Total common elements = 2
-    ```
+   Sample run
+   ```
+   A = 1 2 3 4 5
+   B = 4 5 6 7
+   Common elements: 4 5
+   Total common elements = 2
+   ```
 
-    - The nested loop compares every element of `A` against every element of `B` → time complexity O(n×m).
-    - The inner `break` stops after the first hit so a value present twice in `B` is not counted twice.
-    - The `already` check skips duplicates inside `A` itself, so `A = {2,2,3}` and `B = {2}` reports `2` once, not twice.
-    - Faster alternative: sort both arrays and walk them with two pointers → O(n log n + m log m); or use a hash table / frequency array for O(n+m) when the value range is small.
+   - The nested loop compares every element of `A` against every element of `B` → time complexity O(n×m).
+   - The inner `break` stops after the first hit so a value present twice in `B` is not counted twice.
+   - The `already` check skips duplicates inside `A` itself, so `A = {2,2,3}` and `B = {2}` reports `2` once, not twice.
+   - Faster alternative: sort both arrays and walk them with two pointers → O(n log n + m log m); or use a hash table / frequency array for O(n+m) when the value range is small.
 
 17. **(b) Print the output:** *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 compact it 433 (ET: BUET)]*
 ```c
@@ -1259,29 +1259,29 @@ int main() {
 
 Answer: A data type tells the compiler what kind of value a variable holds and how much memory to give it. C data types fall into three groups.
 
-    (a) Primary (basic) data types
+   (a) Primary (basic) data types
 
-    | Type | Size | Range | Format specifier |
-    |---|---|---|---|
-    | char | 1 byte | −128 to 127 | %c |
-    | int | 4 bytes | −2,147,483,648 to 2,147,483,647 | %d |
-    | float | 4 bytes | 1.2e−38 to 3.4e+38 (6 digits) | %f |
-    | double | 8 bytes | 2.3e−308 to 1.7e+308 (15 digits) | %lf |
-    | void | 0 byte | no value | — |
+   | Type | Size | Range | Format specifier |
+   |---|---|---|---|
+   | char | 1 byte | −128 to 127 | %c |
+   | int | 4 bytes | −2,147,483,648 to 2,147,483,647 | %d |
+   | float | 4 bytes | 1.2e−38 to 3.4e+38 (6 digits) | %f |
+   | double | 8 bytes | 2.3e−308 to 1.7e+308 (15 digits) | %lf |
+   | void | 0 byte | no value | — |
 
-    (b) Derived data types
-    - Array — a collection of elements of the same type, e.g. `int a[10];`
-    - Pointer — holds a memory address, e.g. `int *p;`
-    - Function — a block of code that may return a value.
+   (b) Derived data types
+   - Array — a collection of elements of the same type, e.g. `int a[10];`
+   - Pointer — holds a memory address, e.g. `int *p;`
+   - Function — a block of code that may return a value.
 
-    (c) User-defined data types
-    - `struct` — groups variables of different types under one name.
-    - `union` — like a struct, but all members share the same memory.
-    - `enum` — a set of named integer constants.
-    - `typedef` — gives a new name to an existing type.
+   (c) User-defined data types
+   - `struct` — groups variables of different types under one name.
+   - `union` — like a struct, but all members share the same memory.
+   - `enum` — a set of named integer constants.
+   - `typedef` — gives a new name to an existing type.
 
-    - Modifiers `signed`, `unsigned`, `short` and `long` change the size or range, for example `unsigned int` (0 to 4,294,967,295).
-    - Sizes depend on the machine architecture, so `sizeof()` should be used to check them rather than assuming fixed values.
+   - Modifiers `signed`, `unsigned`, `short` and `long` change the size or range, for example `unsigned int` (0 to 4,294,967,295).
+   - Sizes depend on the machine architecture, so `sizeof()` should be used to check them rather than assuming fixed values.
 
 21. **(খ) একটি ধনাত্মক পূর্ণ সংখ্যার Factorial নির্ণয়ের C program লিখুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 408 (ET: N/A)]*
 
@@ -1733,41 +1733,41 @@ else print F;
 
 Answer: The roots come from the quadratic formula `x = (−b ± √(b² − 4ac)) / 2a`. The discriminant `D = b² − 4ac` decides which of three cases applies.
 
-    ```c
-    #include <stdio.h>
-    #include <math.h>
+   ```c
+   #include <stdio.h>
+   #include <math.h>
 
-    int main(void) {
-        float a, b, c, d, r1, r2, real, imag;
+   int main(void) {
+       float a, b, c, d, r1, r2, real, imag;
 
-        printf("Enter a, b, c: ");
-        scanf("%f %f %f", &a, &b, &c);
+       printf("Enter a, b, c: ");
+       scanf("%f %f %f", &a, &b, &c);
 
-        if (a == 0) { printf("Not a quadratic equation\n"); return 0; }
+       if (a == 0) { printf("Not a quadratic equation\n"); return 0; }
 
-        d = b * b - 4 * a * c;
+       d = b * b - 4 * a * c;
 
-        if (d > 0) {                               // two distinct real roots
-            r1 = (-b + sqrt(d)) / (2 * a);
-            r2 = (-b - sqrt(d)) / (2 * a);
-            printf("Real and distinct roots: %.2f and %.2f\n", r1, r2);
-        }
-        else if (d == 0) {                         // two equal real roots
-            r1 = -b / (2 * a);
-            printf("Real and equal roots: %.2f and %.2f\n", r1, r1);
-        }
-        else {                                     // complex conjugate roots
-            real = -b / (2 * a);
-            imag = sqrt(-d) / (2 * a);
-            printf("Complex roots: %.2f + %.2fi and %.2f - %.2fi\n",
-                   real, imag, real, imag);
-        }
-        return 0;
-    }
-    ```
+       if (d > 0) {                               // two distinct real roots
+           r1 = (-b + sqrt(d)) / (2 * a);
+           r2 = (-b - sqrt(d)) / (2 * a);
+           printf("Real and distinct roots: %.2f and %.2f\n", r1, r2);
+       }
+       else if (d == 0) {                         // two equal real roots
+           r1 = -b / (2 * a);
+           printf("Real and equal roots: %.2f and %.2f\n", r1, r1);
+       }
+       else {                                     // complex conjugate roots
+           real = -b / (2 * a);
+           imag = sqrt(-d) / (2 * a);
+           printf("Complex roots: %.2f + %.2fi and %.2f - %.2fi\n",
+                  real, imag, real, imag);
+       }
+       return 0;
+   }
+   ```
 
-    - Example: `a=1, b=-5, c=6` gives `D = 25 − 24 = 1 > 0`, so the roots are 3 and 2.
-    - The `a == 0` guard prevents division by zero, since the equation is then linear, not quadratic.
+   - Example: `a=1, b=-5, c=6` gives `D = 25 − 24 = 1 > 0`, so the roots are 3 and 2.
+   - The `a == 0` guard prevents division by zero, since the equation is then linear, not quadratic.
 
 29. **Write a program for login using database in PHP. Use various parameters (username, hostname, database name and database user)** *[Financial Reporting Council Bangladesh Post: Junior IT Manager; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [compact it 403]]*
 
@@ -2697,61 +2697,61 @@ return 0;
 }
 ```
 
-    Answer: The program prints the first `n` Fibonacci numbers.
+   Answer: The program prints the first `n` Fibonacci numbers.
 
-    Output for input `n = 7`
-    ```
-    Enter the number of terms for the fibonacci series: 7
-    Fibonacci Series:01,1,2,3,5,8
-    ```
+   Output for input `n = 7`
+   ```
+   Enter the number of terms for the fibonacci series: 7
+   Fibonacci Series:01,1,2,3,5,8
+   ```
 
-    Trace
-    - `first = 0` and `second = 1` are printed first, with no comma between them — note the formatting quirk, `01` appears joined.
-    - The loop then runs for `i = 2` to `6`, printing `,1 ,2 ,3 ,5 ,8`.
-    - Other cases: `n = 0` prints only the prompt; `n = 1` prints `0`; `n = 2` prints `01`.
+   Trace
+   - `first = 0` and `second = 1` are printed first, with no comma between them — note the formatting quirk, `01` appears joined.
+   - The loop then runs for `i = 2` to `6`, printing `,1 ,2 ,3 ,5 ,8`.
+   - Other cases: `n = 0` prints only the prompt; `n = 1` prints `0`; `n = 2` prints `01`.
 
-    Complexity
-    - Time complexity `O(n)` — the loop runs `n − 2` times with constant work each pass.
-    - Space complexity `O(1)` — only `first`, `second` and `next` are stored, regardless of `n`. Nothing is saved in an array.
+   Complexity
+   - Time complexity `O(n)` — the loop runs `n − 2` times with constant work each pass.
+   - Space complexity `O(1)` — only `first`, `second` and `next` are stored, regardless of `n`. Nothing is saved in an array.
 
 42. **Write a C Program to delete duplicate element from array.** *[BEPZA Programmer 03.11.2023 compact it 561 (ET: N/A)]*
 
 Answer:
 
-    ```c
-    #include <stdio.h>
+   ```c
+   #include <stdio.h>
 
-    int removeDuplicates(int a[], int n) {
-        int i, j, k;
-        for (i = 0; i < n; i++) {
-            for (j = i + 1; j < n; ) {
-                if (a[j] == a[i]) {
-                    for (k = j; k < n - 1; k++)   // shift the rest left
-                        a[k] = a[k + 1];
-                    n--;                          // array is now one shorter
-                } else {
-                    j++;
-                }
-            }
-        }
-        return n;                                 // new size
-    }
+   int removeDuplicates(int a[], int n) {
+       int i, j, k;
+       for (i = 0; i < n; i++) {
+           for (j = i + 1; j < n; ) {
+               if (a[j] == a[i]) {
+                   for (k = j; k < n - 1; k++)   // shift the rest left
+                       a[k] = a[k + 1];
+                   n--;                          // array is now one shorter
+               } else {
+                   j++;
+               }
+           }
+       }
+       return n;                                 // new size
+   }
 
-    int main(void) {
-        int a[] = {10, 20, 10, 30, 20, 40, 30};
-        int n = 7, i;
+   int main(void) {
+       int a[] = {10, 20, 10, 30, 20, 40, 30};
+       int n = 7, i;
 
-        n = removeDuplicates(a, n);
+       n = removeDuplicates(a, n);
 
-        printf("Array after removing duplicates: ");
-        for (i = 0; i < n; i++) printf("%d ", a[i]);
-        return 0;
-    }
-    ```
+       printf("Array after removing duplicates: ");
+       for (i = 0; i < n; i++) printf("%d ", a[i]);
+       return 0;
+   }
+   ```
 
-    - Output: `10 20 30 40`, with the new size 4.
-    - Note that `j` is not incremented after a deletion, because the shifted element now sits at index `j` and must also be checked.
-    - Time complexity `O(n²)`. If the array is sorted first, a single pass removes duplicates and the total cost drops to `O(n log n)`.
+   - Output: `10 20 30 40`, with the new size 4.
+   - Note that `j` is not incremented after a deletion, because the shifted element now sits at index `j` and must also be checked.
+   - Time complexity `O(n²)`. If the array is sorted first, a single pass removes duplicates and the total cost drops to `O(n log n)`.
 
 43. **Write a C code that show factorial of a number.** *[BITAC Assistant Programmer 27.10.2023 compact it 561 (ET: BUTEX)]*
 
@@ -3740,31 +3740,31 @@ int main() {
 }
 ```
 
-    Answer: The first line printed is `112345`. After that the program has undefined behaviour and, when compiled and run, it hangs in an infinite loop.
+   Answer: The first line printed is `112345`. After that the program has undefined behaviour and, when compiled and run, it hangs in an infinite loop.
 
-    Why
-    - `PrintArray(num, 5)` in `main` prints the array without separators, giving `112345`.
-    - Inside `FunctionArray`, the variable `j` is declared but never assigned before `j--` is executed. Reading an uninitialised local variable is undefined behaviour in C — `j` holds whatever garbage was on the stack.
-    - The condition `while (j >= 0 && j <= n)` is then tested against that garbage value. If it happens to be true, the loop body never modifies `j`, so the condition can never become false and the loop runs forever.
-    - The body also does `num[j] = num[j+1]`, which can read and write outside the array bounds — another undefined behaviour.
+   Why
+   - `PrintArray(num, 5)` in `main` prints the array without separators, giving `112345`.
+   - Inside `FunctionArray`, the variable `j` is declared but never assigned before `j--` is executed. Reading an uninitialised local variable is undefined behaviour in C — `j` holds whatever garbage was on the stack.
+   - The condition `while (j >= 0 && j <= n)` is then tested against that garbage value. If it happens to be true, the loop body never modifies `j`, so the condition can never become false and the loop runs forever.
+   - The body also does `num[j] = num[j+1]`, which can read and write outside the array bounds — another undefined behaviour.
 
-    Corrected version — this is a broken insertion sort, and the intended code is:
-    ```c
-    void FunctionArray(int num[], int n) {
-        int i, j, key;
-        for (i = 1; i < n; i++) {
-            key = num[i];
-            j = i - 1;                       // j must be initialised here
-            while (j >= 0 && num[j] > key) { // and moved inside the loop
-                num[j + 1] = num[j];
-                j--;
-            }
-            num[j + 1] = key;
-            PrintArray(num, n);
-        }
-    }
-    ```
-    - With this fix the output would be the insertion sort passes ending at `12345`.
+   Corrected version — this is a broken insertion sort, and the intended code is:
+   ```c
+   void FunctionArray(int num[], int n) {
+       int i, j, key;
+       for (i = 1; i < n; i++) {
+           key = num[i];
+           j = i - 1;                       // j must be initialised here
+           while (j >= 0 && num[j] > key) { // and moved inside the loop
+               num[j + 1] = num[j];
+               j--;
+           }
+           num[j + 1] = key;
+           PrintArray(num, n);
+       }
+   }
+   ```
+   - With this fix the output would be the insertion sort passes ending at `12345`.
 
 57. **Write a C program sum of 1 to 100.** *[Mongla Port Authority Assistant Programmer 2023 compact it 571 (ET: N/A)]*
 
@@ -3840,34 +3840,34 @@ int main() {
 
 Answer: The array should hold 1 to 10 once each, but some entries were replaced by 0. The missing values are found by marking which numbers are present, then the zeros are filled with the missing ones.
 
-    ```c
-    #include <stdio.h>
+   ```c
+   #include <stdio.h>
 
-    int main(void) {
-        int a[10] = {3, 0, 1, 7, 5, 0, 2, 10, 6, 4};
-        int present[11] = {0};
-        int i, j = 1;
+   int main(void) {
+       int a[10] = {3, 0, 1, 7, 5, 0, 2, 10, 6, 4};
+       int present[11] = {0};
+       int i, j = 1;
 
-        for (i = 0; i < 10; i++)          // mark what is already present
-            if (a[i] != 0) present[a[i]] = 1;
+       for (i = 0; i < 10; i++)          // mark what is already present
+           if (a[i] != 0) present[a[i]] = 1;
 
-        for (i = 0; i < 10; i++) {        // fill each zero with a missing value
-            if (a[i] == 0) {
-                while (j <= 10 && present[j]) j++;
-                a[i] = j;
-                present[j] = 1;
-            }
-        }
+       for (i = 0; i < 10; i++) {        // fill each zero with a missing value
+           if (a[i] == 0) {
+               while (j <= 10 && present[j]) j++;
+               a[i] = j;
+               present[j] = 1;
+           }
+       }
 
-        printf("Restored array: ");
-        for (i = 0; i < 10; i++) printf("%d ", a[i]);
-        return 0;
-    }
-    ```
+       printf("Restored array: ");
+       for (i = 0; i < 10; i++) printf("%d ", a[i]);
+       return 0;
+   }
+   ```
 
-    - Sample output: `3 8 1 7 5 9 2 10 6 4` — the missing values 8 and 9 fill the two zeros in order.
-    - If exactly one zero exists, the simpler `sum` trick works: the missing number is `55 − (current sum)`.
-    - Time complexity `O(n)`, space `O(n)` for the marker array.
+   - Sample output: `3 8 1 7 5 9 2 10 6 4` — the missing values 8 and 9 fill the two zeros in order.
+   - If exactly one zero exists, the simpler `sum` trick works: the missing number is `55 − (current sum)`.
+   - Time complexity `O(n)`, space `O(n)` for the marker array.
 
 59. **(খ) এমন একটি C program লিখুন যা একটি array তৈরি করে কতগুলো ডেটা রাখবে, তারপর ফলাফল হিসেবে ডেটাগুলোকে বিপরীত দিক থেকে print করবে।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 600 (ET: N/A)]*
 
@@ -4757,33 +4757,33 @@ Answer: The array should hold 1 to 10 once each, but some entries were replaced 
 
 Answer: Sort the array in descending order and return the element at index `k − 1`.
 
-    ```c
-    #include <stdio.h>
+   ```c
+   #include <stdio.h>
 
-    int kthLargest(int arr[], int size, int k) {
-        int i, j, temp;
+   int kthLargest(int arr[], int size, int k) {
+       int i, j, temp;
 
-        if (k < 1 || k > size) return -1;        // invalid k
+       if (k < 1 || k > size) return -1;        // invalid k
 
-        for (i = 0; i < size - 1; i++)           // selection sort, descending
-            for (j = i + 1; j < size; j++)
-                if (arr[j] > arr[i]) {
-                    temp = arr[i]; arr[i] = arr[j]; arr[j] = temp;
-                }
+       for (i = 0; i < size - 1; i++)           // selection sort, descending
+           for (j = i + 1; j < size; j++)
+               if (arr[j] > arr[i]) {
+                   temp = arr[i]; arr[i] = arr[j]; arr[j] = temp;
+               }
 
-        return arr[k - 1];                       // kth largest
-    }
+       return arr[k - 1];                       // kth largest
+   }
 
-    int main(void) {
-        int a[] = {12, 45, 7, 89, 23, 56};
-        printf("3rd largest = %d\n", kthLargest(a, 6, 3));
-        return 0;
-    }
-    ```
+   int main(void) {
+       int a[] = {12, 45, 7, 89, 23, 56};
+       printf("3rd largest = %d\n", kthLargest(a, 6, 3));
+       return 0;
+   }
+   ```
 
-    - Sorted descending the array becomes `89, 56, 45, 23, 12, 7`, so the 3rd largest is `45`.
-    - Time complexity `O(n²)` with this simple sort. Using a min-heap of size `k` reduces it to `O(n log k)`, and Quickselect gives `O(n)` on average.
-    - Note this version modifies the caller's array; copying it first would preserve the original.
+   - Sorted descending the array becomes `89, 56, 45, 23, 12, 7`, so the 3rd largest is `45`.
+   - Time complexity `O(n²)` with this simple sort. Using a min-heap of size `k` reduces it to `O(n log k)`, and Quickselect gives `O(n)` on average.
+   - Note this version modifies the caller's array; copying it first would preserve the original.
 
 72. **Write a C/C++ program to find out the prime from 1 to N.** *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 compact it 718 (ET: N/A)]*
 
@@ -5785,32 +5785,32 @@ Answer: Sort the array in descending order and return the element at index `k �
 
 Answer: Walk up while values increase, then walk down while they decrease. If the whole range is consumed, it is a mountain.
 
-    ```c
-    #include <stdio.h>
+   ```c
+   #include <stdio.h>
 
-    int isMountain(int a[], int L, int R) {
-        int i = L;
+   int isMountain(int a[], int L, int R) {
+       int i = L;
 
-        while (i < R && a[i] < a[i + 1]) i++;      // climb up
-        while (i < R && a[i] > a[i + 1]) i++;      // slide down
+       while (i < R && a[i] < a[i + 1]) i++;      // climb up
+       while (i < R && a[i] > a[i + 1]) i++;      // slide down
 
-        return (i == R);                           // reached the end -> mountain
-    }
+       return (i == R);                           // reached the end -> mountain
+   }
 
-    int main(void) {
-        int a[] = {2, 3, 5, 8, 6, 4, 1};
-        int b[] = {2, 3, 1, 4, 5};
+   int main(void) {
+       int a[] = {2, 3, 5, 8, 6, 4, 1};
+       int b[] = {2, 3, 1, 4, 5};
 
-        printf("%s\n", isMountain(a, 0, 6) ? "Mountain sequence" : "Not Mountain sequence");
-        printf("%s\n", isMountain(b, 0, 4) ? "Mountain sequence" : "Not Mountain sequence");
-        return 0;
-    }
-    ```
+       printf("%s\n", isMountain(a, 0, 6) ? "Mountain sequence" : "Not Mountain sequence");
+       printf("%s\n", isMountain(b, 0, 4) ? "Mountain sequence" : "Not Mountain sequence");
+       return 0;
+   }
+   ```
 
-    - Array `a` climbs 2→3→5→8 and then falls 8→6→4→1, so `i` reaches the end and it is a mountain.
-    - Array `b` climbs 2→3, falls 3→1, then rises again at 1→4, so the walk stops early and it is not a mountain.
-    - A strictly increasing or strictly decreasing sequence also passes, because one of the two loops simply does not run.
-    - Time complexity `O(R − L)`, space `O(1)`.
+   - Array `a` climbs 2→3→5→8 and then falls 8→6→4→1, so `i` reaches the end and it is a mountain.
+   - Array `b` climbs 2→3, falls 3→1, then rises again at 1→4, so the walk stops early and it is not a mountain.
+   - A strictly increasing or strictly decreasing sequence also passes, because one of the two loops simply does not run.
+   - Time complexity `O(R − L)`, space `O(1)`.
 
 86. **(i) Write a C/C++ program up to series n: \frac{1}{2\times 3} + \frac{2}{3\times 4} + \frac{3}{4\times 5} \dots\dots\dots\dots\dots** *[NESCO Assistant Manager (ICT) 2021 compact it 907 (ET: BUET)]*
 
@@ -6318,31 +6318,31 @@ Answer: Walk up while values increase, then walk down while they decrease. If th
 
 Answer:
 
-    Formatted input/output statement
-    - A statement that reads or writes data in a specified format, controlled by format specifiers. In C these are `scanf()` for input and `printf()` for output.
-    - "Formatted" means the programmer states the type and layout of each value, for example how many decimal places a float should show.
+   Formatted input/output statement
+   - A statement that reads or writes data in a specified format, controlled by format specifiers. In C these are `scanf()` for input and `printf()` for output.
+   - "Formatted" means the programmer states the type and layout of each value, for example how many decimal places a float should show.
 
-    Taking input from the keyboard
-    - `scanf("%d", &n);` reads an integer from the keyboard into the variable `n`.
-    - The `&` operator passes the address of the variable, which is how `scanf` writes the value back into it. Omitting `&` is the most common beginner error.
-    - Several values can be read at once: `scanf("%d %f %c", &a, &b, &c);`
-    - Other input functions: `getchar()` for a single character, `gets()` and `fgets()` for a full line.
+   Taking input from the keyboard
+   - `scanf("%d", &n);` reads an integer from the keyboard into the variable `n`.
+   - The `&` operator passes the address of the variable, which is how `scanf` writes the value back into it. Omitting `&` is the most common beginner error.
+   - Several values can be read at once: `scanf("%d %f %c", &a, &b, &c);`
+   - Other input functions: `getchar()` for a single character, `gets()` and `fgets()` for a full line.
 
-    Meaning of %d
-    - `%d` is the format specifier for a signed decimal integer.
-    - In `printf("%d", n)` it prints `n` as a decimal number; in `scanf("%d", &n)` it reads a decimal number into `n`.
+   Meaning of %d
+   - `%d` is the format specifier for a signed decimal integer.
+   - In `printf("%d", n)` it prints `n` as a decimal number; in `scanf("%d", &n)` it reads a decimal number into `n`.
 
-    Common format specifiers
+   Common format specifiers
 
-    | Specifier | Data type |
-    |---|---|
-    | %d or %i | int |
-    | %f | float |
-    | %lf | double |
-    | %c | char |
-    | %s | string |
-    | %u | unsigned int |
-    | %x | hexadecimal |
+   | Specifier | Data type |
+   |---|---|
+   | %d or %i | int |
+   | %f | float |
+   | %lf | double |
+   | %c | char |
+   | %s | string |
+   | %u | unsigned int |
+   | %x | hexadecimal |
 
 94. **(ii) if......else statement এর format লিখ। 1+3+5+7+\dots+n সিরিজটির যোগফল নির্ণয়ের জন্য C-language এ একটি প্রোগ্রাম লিখ।** *[BPSC Assistant Network Engineer 2020 compact it 955 (ET: N/A)]*
 
@@ -6593,58 +6593,58 @@ Answer:
 
 Answer: Sort the array first, then for each element use binary search to find the valid range of partners. Sorting costs `O(n log n)` and the `n` binary searches cost `O(n log n)` as well.
 
-    ```c
-    #include <stdio.h>
-    #include <stdlib.h>
+   ```c
+   #include <stdio.h>
+   #include <stdlib.h>
 
-    int cmp(const void *x, const void *y) { return (*(int*)x - *(int*)y); }
+   int cmp(const void *x, const void *y) { return (*(int*)x - *(int*)y); }
 
-    // first index > lo with value >= target
-    int lowerBound(int a[], int lo, int hi, int target) {
-        int mid, ans = hi + 1;
-        while (lo <= hi) {
-            mid = lo + (hi - lo) / 2;
-            if (a[mid] >= target) { ans = mid; hi = mid - 1; }
-            else lo = mid + 1;
-        }
-        return ans;
-    }
+   // first index > lo with value >= target
+   int lowerBound(int a[], int lo, int hi, int target) {
+       int mid, ans = hi + 1;
+       while (lo <= hi) {
+           mid = lo + (hi - lo) / 2;
+           if (a[mid] >= target) { ans = mid; hi = mid - 1; }
+           else lo = mid + 1;
+       }
+       return ans;
+   }
 
-    // first index > lo with value > target
-    int upperBound(int a[], int lo, int hi, int target) {
-        int mid, ans = hi + 1;
-        while (lo <= hi) {
-            mid = lo + (hi - lo) / 2;
-            if (a[mid] > target) { ans = mid; hi = mid - 1; }
-            else lo = mid + 1;
-        }
-        return ans;
-    }
+   // first index > lo with value > target
+   int upperBound(int a[], int lo, int hi, int target) {
+       int mid, ans = hi + 1;
+       while (lo <= hi) {
+           mid = lo + (hi - lo) / 2;
+           if (a[mid] > target) { ans = mid; hi = mid - 1; }
+           else lo = mid + 1;
+       }
+       return ans;
+   }
 
-    int countPairs(int a[], int n, int A, int B) {
-        int i, count = 0, left, right;
+   int countPairs(int a[], int n, int A, int B) {
+       int i, count = 0, left, right;
 
-        qsort(a, n, sizeof(int), cmp);           // O(n log n)
+       qsort(a, n, sizeof(int), cmp);           // O(n log n)
 
-        for (i = 0; i < n; i++) {
-            // partner must lie in [A - a[i], B - a[i]], and sit after index i
-            left  = lowerBound(a, i + 1, n - 1, A - a[i]);
-            right = upperBound(a, i + 1, n - 1, B - a[i]) - 1;
-            if (right >= left) count += (right - left + 1);
-        }
-        return count;
-    }
+       for (i = 0; i < n; i++) {
+           // partner must lie in [A - a[i], B - a[i]], and sit after index i
+           left  = lowerBound(a, i + 1, n - 1, A - a[i]);
+           right = upperBound(a, i + 1, n - 1, B - a[i]) - 1;
+           if (right >= left) count += (right - left + 1);
+       }
+       return count;
+   }
 
-    int main(void) {
-        int a[] = {1, 3, 5, 7, 9};
-        printf("Number of ways = %d\n", countPairs(a, 5, 8, 12));
-        return 0;
-    }
-    ```
+   int main(void) {
+       int a[] = {1, 3, 5, 7, 9};
+       printf("Number of ways = %d\n", countPairs(a, 5, 8, 12));
+       return 0;
+   }
+   ```
 
-    - For `a = {1,3,5,7,9}` with `A = 8, B = 12`, the valid pairs are (1,7), (1,9), (3,5), (3,7), (3,9), (5,7) — that is 6 ways.
-    - Searching only from `i + 1` onwards prevents counting the same pair twice.
-    - Total time complexity `O(n log n)`, space `O(1)` beyond the input.
+   - For `a = {1,3,5,7,9}` with `A = 8, B = 12`, the valid pairs are (1,7), (1,9), (3,5), (3,7), (3,9), (5,7) — that is 6 ways.
+   - Searching only from `i + 1` onwards prevents counting the same pair twice.
+   - Total time complexity `O(n log n)`, space `O(1)` beyond the input.
 
 98. **Write a code in C/C++ that will output the 2nd largest number. (If N>=1)** *[Combined 4 Banks Assistant Programmer 2020 compact it 1008-1009 (ET: DU)]*
 
@@ -6968,33 +6968,33 @@ Answer: Sort the array first, then for each element use binary search to find th
 
 Answer:
 
-    Array processor
-    - A processor designed to perform the same operation on many data elements at the same time, using multiple processing elements that work in lock step under one control unit.
-    - It belongs to the SIMD class (Single Instruction, Multiple Data) of Flynn's classification.
-    - Instead of adding two arrays element by element in a loop, an array processor adds all elements in one instruction cycle.
-    - Uses: weather forecasting, image and signal processing, matrix and vector computation, scientific simulation. Modern GPUs follow the same principle.
+   Array processor
+   - A processor designed to perform the same operation on many data elements at the same time, using multiple processing elements that work in lock step under one control unit.
+   - It belongs to the SIMD class (Single Instruction, Multiple Data) of Flynn's classification.
+   - Instead of adding two arrays element by element in a loop, an array processor adds all elements in one instruction cycle.
+   - Uses: weather forecasting, image and signal processing, matrix and vector computation, scientific simulation. Modern GPUs follow the same principle.
 
-    Program for the harmonic series `1 + 1/2 + 1/3 + ... + 1/N`
-    ```c
-    #include <stdio.h>
+   Program for the harmonic series `1 + 1/2 + 1/3 + ... + 1/N`
+   ```c
+   #include <stdio.h>
 
-    int main(void) {
-        int n, i;
-        float sum = 0;
+   int main(void) {
+       int n, i;
+       float sum = 0;
 
-        printf("Enter N: ");
-        scanf("%d", &n);
+       printf("Enter N: ");
+       scanf("%d", &n);
 
-        for (i = 1; i <= n; i++)
-            sum += 1.0 / i;              // 1.0 forces floating point division
+       for (i = 1; i <= n; i++)
+           sum += 1.0 / i;              // 1.0 forces floating point division
 
-        printf("Sum of the series = %.5f\n", sum);
-        return 0;
-    }
-    ```
+       printf("Sum of the series = %.5f\n", sum);
+       return 0;
+   }
+   ```
 
-    - Writing `1 / i` instead of `1.0 / i` would give integer division and a wrong answer of 1.
-    - For `N = 5` the sum is about `2.28333`. This harmonic series grows very slowly and diverges as `N → ∞`.
+   - Writing `1 / i` instead of `1.0 / i` would give integer division and a wrong answer of 1.
+   - For `N = 5` the sum is about `2.28333`. This harmonic series grows very slowly and diverges as `N → ∞`.
 
 103. **(ক) একটি Array তে পাঁচটি সংখ্যা Input হিসেবে নিয়ে তাদের গড় বের করার জন্য C প্রোগ্রামিং ল্যাঙ্গুয়েজে কোড লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1082-1083 (ET: N/A)]*
 
@@ -7071,40 +7071,40 @@ Answer:
 
 Answer: The roots come from `x = (−b ± √(b² − 4ac)) / 2a`, and the discriminant `D = b² − 4ac` selects one of three cases.
 
-    ```c
-    #include <stdio.h>
-    #include <math.h>
+   ```c
+   #include <stdio.h>
+   #include <math.h>
 
-    int main(void) {
-        float a, b, c, d, x1, x2;
+   int main(void) {
+       float a, b, c, d, x1, x2;
 
-        printf("Enter a, b, c: ");
-        scanf("%f %f %f", &a, &b, &c);
+       printf("Enter a, b, c: ");
+       scanf("%f %f %f", &a, &b, &c);
 
-        if (a == 0) { printf("Not a quadratic equation\n"); return 0; }
+       if (a == 0) { printf("Not a quadratic equation\n"); return 0; }
 
-        d = b * b - 4 * a * c;
+       d = b * b - 4 * a * c;
 
-        if (d > 0) {
-            x1 = (-b + sqrt(d)) / (2 * a);
-            x2 = (-b - sqrt(d)) / (2 * a);
-            printf("Roots are real and different: x1 = %.2f, x2 = %.2f\n", x1, x2);
-        }
-        else if (d == 0) {
-            x1 = -b / (2 * a);
-            printf("Roots are real and equal: x1 = x2 = %.2f\n", x1);
-        }
-        else {
-            printf("Roots are imaginary: %.2f + %.2fi and %.2f - %.2fi\n",
-                   -b / (2 * a), sqrt(-d) / (2 * a),
-                   -b / (2 * a), sqrt(-d) / (2 * a));
-        }
-        return 0;
-    }
-    ```
+       if (d > 0) {
+           x1 = (-b + sqrt(d)) / (2 * a);
+           x2 = (-b - sqrt(d)) / (2 * a);
+           printf("Roots are real and different: x1 = %.2f, x2 = %.2f\n", x1, x2);
+       }
+       else if (d == 0) {
+           x1 = -b / (2 * a);
+           printf("Roots are real and equal: x1 = x2 = %.2f\n", x1);
+       }
+       else {
+           printf("Roots are imaginary: %.2f + %.2fi and %.2f - %.2fi\n",
+                  -b / (2 * a), sqrt(-d) / (2 * a),
+                  -b / (2 * a), sqrt(-d) / (2 * a));
+       }
+       return 0;
+   }
+   ```
 
-    - Example: `a=1, b=-7, c=12` gives `D = 49 − 48 = 1`, so the roots are 4 and 3.
-    - `sqrt(-d)` is used in the imaginary branch because `d` itself is negative there.
+   - Example: `a=1, b=-7, c=12` gives `D = 49 − 48 = 1`, so the roots are 4 and 3.
+   - `sqrt(-d)` is used in the imaginary branch because `d` itself is negative there.
 
 105. **What is the equivalant code of the following statement in while loop format?** *[Sonali & Janata Bank Officer (IT/ICT) 2019 compact it 1107 (ET: AUST)]*
 ```c
@@ -7488,45 +7488,45 @@ for(a=1; a<=100; a++)
 
 Answer: Marks are converted to grade points using the standard Bangladeshi grading scale, and the GPA is the average of those points.
 
-    ```c
-    #include <stdio.h>
+   ```c
+   #include <stdio.h>
 
-    float getGradePoint(int marks) {
-        if (marks >= 80) return 5.0;
-        if (marks >= 70) return 4.0;
-        if (marks >= 60) return 3.5;
-        if (marks >= 50) return 3.0;
-        if (marks >= 40) return 2.0;
-        if (marks >= 33) return 1.0;
-        return 0.0;
-    }
+   float getGradePoint(int marks) {
+       if (marks >= 80) return 5.0;
+       if (marks >= 70) return 4.0;
+       if (marks >= 60) return 3.5;
+       if (marks >= 50) return 3.0;
+       if (marks >= 40) return 2.0;
+       if (marks >= 33) return 1.0;
+       return 0.0;
+   }
 
-    int main(void) {
-        int marks[10], n, i, total = 0;
-        float gradePointSum = 0, average, gpa;
+   int main(void) {
+       int marks[10], n, i, total = 0;
+       float gradePointSum = 0, average, gpa;
 
-        printf("Enter number of subjects: ");
-        scanf("%d", &n);
+       printf("Enter number of subjects: ");
+       scanf("%d", &n);
 
-        printf("Enter marks of %d subjects: ", n);
-        for (i = 0; i < n; i++) {
-            scanf("%d", &marks[i]);
-            total += marks[i];
-            gradePointSum += getGradePoint(marks[i]);
-        }
+       printf("Enter marks of %d subjects: ", n);
+       for (i = 0; i < n; i++) {
+           scanf("%d", &marks[i]);
+           total += marks[i];
+           gradePointSum += getGradePoint(marks[i]);
+       }
 
-        average = (float)total / n;
-        gpa     = gradePointSum / n;
+       average = (float)total / n;
+       gpa     = gradePointSum / n;
 
-        printf("\nTotal marks = %d\n", total);
-        printf("Average = %.2f\n", average);
-        printf("GPA = %.2f\n", gpa);
-        return 0;
-    }
-    ```
+       printf("\nTotal marks = %d\n", total);
+       printf("Average = %.2f\n", average);
+       printf("GPA = %.2f\n", gpa);
+       return 0;
+   }
+   ```
 
-    - Example: marks `85, 75, 62, 90, 55` give total 367, average 73.40 and GPA `(5+4+3.5+5+3)/5 = 4.10`.
-    - A grade point of 0 in any subject normally means the student fails overall, which a real system would check separately.
+   - Example: marks `85, 75, 62, 90, 55` give total 367, average 73.40 and GPA `(5+4+3.5+5+3)/5 = 4.10`.
+   - A grade point of 0 in any subject normally means the student fails overall, which a real system would check separately.
 
 111. **Write a program of find Prime number in 1 to 100 number. (Using any language)** *[BCC-4TDC Assistant Programmer 2019 compact it 1161 (ET: BCC)]*
 
@@ -7908,34 +7908,34 @@ Answer: Marks are converted to grade points using the standard Bangladeshi gradi
 
 Answer: A proper divisor of `n` is a divisor smaller than `n` itself. If those divisors add up to `n`, it is a perfect number.
 
-     ```c
-     #include <stdio.h>
+   ```c
+   #include <stdio.h>
 
-     int main(void) {
-         int n, i, sum = 0;
+   int main(void) {
+       int n, i, sum = 0;
 
-         printf("Enter a positive integer: ");
-         scanf("%d", &n);
+       printf("Enter a positive integer: ");
+       scanf("%d", &n);
 
-         for (i = 1; i <= n / 2; i++)     // proper divisors cannot exceed n/2
-             if (n % i == 0)
-                 sum += i;
+       for (i = 1; i <= n / 2; i++)     // proper divisors cannot exceed n/2
+           if (n % i == 0)
+               sum += i;
 
-         if (sum == n && n > 0)
-             printf("%d is a Perfect number\n", n);
-         else
-             printf("%d is not a Perfect number\n", n);
-         return 0;
-     }
-     ```
+       if (sum == n && n > 0)
+           printf("%d is a Perfect number\n", n);
+       else
+           printf("%d is not a Perfect number\n", n);
+       return 0;
+   }
+   ```
 
-     Example — n = 28
-     - Proper divisors: `1, 2, 4, 7, 14`
-     - Sum = `1 + 2 + 4 + 7 + 14 = 28`, which equals `n`, so 28 is perfect.
+   Example — n = 28
+   - Proper divisors: `1, 2, 4, 7, 14`
+   - Sum = `1 + 2 + 4 + 7 + 14 = 28`, which equals `n`, so 28 is perfect.
 
-     - The loop stops at `n/2` because no proper divisor can be larger than half of `n`.
-     - The first few perfect numbers are 6, 28, 496 and 8128.
-     - Time complexity `O(n)`; checking only up to `√n` and adding divisor pairs reduces it to `O(√n)`.
+   - The loop stops at `n/2` because no proper divisor can be larger than half of `n`.
+   - The first few perfect numbers are 6, 28, 496 and 8128.
+   - Time complexity `O(n)`; checking only up to `√n` and adding divisor pairs reduces it to `O(√n)`.
 
 117. **Write a program check a number is prime or not prime.** *[Jiban Bima Corporation Assistant Programmer 2018 compact it 1211-1212 (ET: N/A)]*
 
@@ -8077,45 +8077,45 @@ Answer: A proper divisor of `n` is a divisor smaller than `n` itself. If those d
 
 Answer:
 
-    ```c
-    #include <stdio.h>
+   ```c
+   #include <stdio.h>
 
-    int main(void) {
-        long n, temp;
-        int digit, count = 0;
+   int main(void) {
+       long n, temp;
+       int digit, count = 0;
 
-        printf("Enter a number: ");
-        scanf("%ld", &n);
-        printf("Enter the digit to search: ");
-        scanf("%d", &digit);
+       printf("Enter a number: ");
+       scanf("%ld", &n);
+       printf("Enter the digit to search: ");
+       scanf("%d", &digit);
 
-        if (n < 0) n = -n;             // handle negative input
-        temp = n;
+       if (n < 0) n = -n;             // handle negative input
+       temp = n;
 
-        if (temp == 0) {               // special case: the number 0
-            if (digit == 0) count = 1;
-        }
-        while (temp > 0) {
-            if (temp % 10 == digit)    // last digit
-                count++;
-            temp /= 10;                // drop the last digit
-        }
+       if (temp == 0) {               // special case: the number 0
+           if (digit == 0) count = 1;
+       }
+       while (temp > 0) {
+           if (temp % 10 == digit)    // last digit
+               count++;
+           temp /= 10;                // drop the last digit
+       }
 
-        printf("Digit %d occurs %d time(s) in %ld\n", digit, count, n);
-        return 0;
-    }
-    ```
+       printf("Digit %d occurs %d time(s) in %ld\n", digit, count, n);
+       return 0;
+   }
+   ```
 
-    Sample run
-    ```
-    Enter a number: 1220342
-    Enter the digit to search: 2
-    Digit 2 occurs 3 time(s) in 1220342
-    ```
+   Sample run
+   ```
+   Enter a number: 1220342
+   Enter the digit to search: 2
+   Digit 2 occurs 3 time(s) in 1220342
+   ```
 
-    - `temp % 10` peels off the last digit and `temp /= 10` removes it — the standard digit-extraction idiom in C.
-    - The loop runs once per digit, so the complexity is O(log₁₀ n).
-    - The `temp == 0` guard matters: `while (temp > 0)` never executes for input 0, so searching for digit 0 in the number 0 would otherwise wrongly report 0 occurrences.
+   - `temp % 10` peels off the last digit and `temp /= 10` removes it — the standard digit-extraction idiom in C.
+   - The loop runs once per digit, so the complexity is O(log₁₀ n).
+   - The `temp == 0` guard matters: `while (temp > 0)` never executes for input 0, so searching for digit 0 in the number 0 would otherwise wrongly report 0 occurrences.
 
 120. **Evaluate the series: $1\times3 + 2\times5 + 3\times7 + \dots\dots\dots\dots + n\times(2n+1)$** *[Dutch-Bangla Bank Limited 2018 habib collection 16 (ET: N/A)]*
 
@@ -8330,34 +8330,34 @@ Answer:
 
 Answer: Each group is a triangular number `i(i+1)/2`, so the whole series is the sum of triangular numbers.
 
-     ```cpp
-     #include <iostream>
-     using namespace std;
+   ```cpp
+   #include <iostream>
+   using namespace std;
 
-     int main() {
-         int n, i, term = 0, sum = 0;
+   int main() {
+       int n, i, term = 0, sum = 0;
 
-         cout << "Enter n: ";
-         cin >> n;
+       cout << "Enter n: ";
+       cin >> n;
 
-         for (i = 1; i <= n; i++) {
-             term += i;                   // term now holds 1+2+...+i
-             sum  += term;
-         }
+       for (i = 1; i <= n; i++) {
+           term += i;                   // term now holds 1+2+...+i
+           sum  += term;
+       }
 
-         cout << "Sum of the series = " << sum << endl;
-         cout << "Formula check n(n+1)(n+2)/6 = "
-              << n * (n + 1) * (n + 2) / 6 << endl;
-         return 0;
-     }
-     ```
+       cout << "Sum of the series = " << sum << endl;
+       cout << "Formula check n(n+1)(n+2)/6 = "
+            << n * (n + 1) * (n + 2) / 6 << endl;
+       return 0;
+   }
+   ```
 
-     Verification for `n = 4`
-     - Groups: `1`, `1+2 = 3`, `1+2+3 = 6`, `1+2+3+4 = 10`
-     - Sum = `1 + 3 + 6 + 10 = 20`
-     - Formula: `4 × 5 × 6 / 6 = 20`. Both agree.
+   Verification for `n = 4`
+   - Groups: `1`, `1+2 = 3`, `1+2+3 = 6`, `1+2+3+4 = 10`
+   - Sum = `1 + 3 + 6 + 10 = 20`
+   - Formula: `4 × 5 × 6 / 6 = 20`. Both agree.
 
-     - Carrying `term` forward keeps the loop `O(n)`; a nested loop would make it `O(n²)`.
+   - Carrying `term` forward keeps the loop `O(n)`; a nested loop would make it `O(n²)`.
 
 124. **Write a program to find out the minimum number from a series.** *[BTCL Assistant Manager (Technical) 2017 compact it 1254 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
 
@@ -8789,27 +8789,27 @@ Answer: Each group is a triangular number `i(i+1)/2`, so the whole series is the
 
 Answer:
 
-     ```c
-     #include <stdio.h>
+   ```c
+   #include <stdio.h>
 
-     int main(void) {
-         int a, b, c, max;
+   int main(void) {
+       int a, b, c, max;
 
-         printf("Enter three numbers: ");
-         scanf("%d %d %d", &a, &b, &c);
+       printf("Enter three numbers: ");
+       scanf("%d %d %d", &a, &b, &c);
 
-         max = a;                         // assume the first is largest
-         if (b > max) max = b;
-         if (c > max) max = c;
+       max = a;                         // assume the first is largest
+       if (b > max) max = b;
+       if (c > max) max = c;
 
-         printf("Maximum = %d\n", max);
-         return 0;
-     }
-     ```
+       printf("Maximum = %d\n", max);
+       return 0;
+   }
+   ```
 
-     - Alternative with nested conditions: `if (a >= b && a >= c) max = a; else if (b >= c) max = b; else max = c;`
-     - The running-maximum form is preferred because it extends unchanged to any number of values.
-     - Only 2 comparisons are needed, which is the minimum for three values. Time complexity `O(1)`.
+   - Alternative with nested conditions: `if (a >= b && a >= c) max = a; else if (b >= c) max = b; else max = c;`
+   - The running-maximum form is preferred because it extends unchanged to any number of values.
+   - Only 2 comparisons are needed, which is the minimum for three values. Time complexity `O(1)`.
 
 130. **Write a program (in C or any language) to find the sum of even numbers from 1 to n.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 221]]*
 
@@ -8876,48 +8876,48 @@ Answer:
 
 131. **Write a C program that performs this matrices problem. Calculate and display the sum of the elements on the main diagonal and the sum of the elements on the anti-diagonal of the product matrix.** *[compact it 520]*
 
-    Answer:
+   Answer:
 
-    ```c
-    #include <stdio.h>
+   ```c
+   #include <stdio.h>
 
-    int main(void) {
-        int A[10][10], B[10][10], C[10][10];
-        int n, main_diag = 0, anti_diag = 0;
+   int main(void) {
+       int A[10][10], B[10][10], C[10][10];
+       int n, main_diag = 0, anti_diag = 0;
 
-        printf("Enter size n of n x n square matrices: ");
-        scanf("%d", &n);
+       printf("Enter size n of n x n square matrices: ");
+       scanf("%d", &n);
 
-        printf("Enter elements of matrix A:\n");
-        for (int i = 0; i < n; i++)
-            for (int j = 0; j < n; j++)
-                scanf("%d", &A[i][j]);
+       printf("Enter elements of matrix A:\n");
+       for (int i = 0; i < n; i++)
+           for (int j = 0; j < n; j++)
+               scanf("%d", &A[i][j]);
 
-        printf("Enter elements of matrix B:\n");
-        for (int i = 0; i < n; i++)
-            for (int j = 0; j < n; j++)
-                scanf("%d", &B[i][j]);
+       printf("Enter elements of matrix B:\n");
+       for (int i = 0; i < n; i++)
+           for (int j = 0; j < n; j++)
+               scanf("%d", &B[i][j]);
 
-        // Multiply C = A x B
-        for (int i = 0; i < n; i++) {
-            for (int j = 0; j < n; j++) {
-                C[i][j] = 0;
-                for (int k = 0; k < n; k++)
-                    C[i][j] += A[i][k] * B[k][j];
-            }
-        }
+       // Multiply C = A x B
+       for (int i = 0; i < n; i++) {
+           for (int j = 0; j < n; j++) {
+               C[i][j] = 0;
+               for (int k = 0; k < n; k++)
+                   C[i][j] += A[i][k] * B[k][j];
+           }
+       }
 
-        // Sum of main diagonal and anti-diagonal
-        for (int i = 0; i < n; i++) {
-            main_diag += C[i][i];
-            anti_diag += C[i][n - 1 - i];
-        }
+       // Sum of main diagonal and anti-diagonal
+       for (int i = 0; i < n; i++) {
+           main_diag += C[i][i];
+           anti_diag += C[i][n - 1 - i];
+       }
 
-        printf("Sum of main diagonal = %d\n", main_diag);
-        printf("Sum of anti-diagonal = %d\n", anti_diag);
-        return 0;
-    }
-    ```
+       printf("Sum of main diagonal = %d\n", main_diag);
+       printf("Sum of anti-diagonal = %d\n", anti_diag);
+       return 0;
+   }
+   ```
 
 132. **Array - Reverse the whole array.** *[Huo Academy Coding Practice Set habib collection 48 (ET: N/A)]*
 
@@ -9003,175 +9003,175 @@ Answer:
 
 Answer:
 
-    ```c
-    #include <stdio.h>
+   ```c
+   #include <stdio.h>
 
-    int main(void) {
-        int arr[100], counted[100] = {0};
-        int n, i, j, count;
+   int main(void) {
+       int arr[100], counted[100] = {0};
+       int n, i, j, count;
 
-        printf("Enter size of array: ");
-        scanf("%d", &n);
-        printf("Enter %d elements: ", n);
-        for (i = 0; i < n; i++) scanf("%d", &arr[i]);
+       printf("Enter size of array: ");
+       scanf("%d", &n);
+       printf("Enter %d elements: ", n);
+       for (i = 0; i < n; i++) scanf("%d", &arr[i]);
 
-        printf("Element  Frequency\n");
-        for (i = 0; i < n; i++) {
-            if (counted[i]) continue;      // already reported
-            count = 1;
-            for (j = i + 1; j < n; j++) {
-                if (arr[i] == arr[j]) {
-                    count++;
-                    counted[j] = 1;        // mark so it is not reported again
-                }
-            }
-            printf("%-8d %d\n", arr[i], count);
-        }
-        return 0;
-    }
-    ```
+       printf("Element  Frequency\n");
+       for (i = 0; i < n; i++) {
+           if (counted[i]) continue;      // already reported
+           count = 1;
+           for (j = i + 1; j < n; j++) {
+               if (arr[i] == arr[j]) {
+                   count++;
+                   counted[j] = 1;        // mark so it is not reported again
+               }
+           }
+           printf("%-8d %d\n", arr[i], count);
+       }
+       return 0;
+   }
+   ```
 
-    Sample run
-    ```
-    Array = 1 2 2 3 1 1
-    Element  Frequency
-    1        3
-    2        2
-    3        1
-    ```
+   Sample run
+   ```
+   Array = 1 2 2 3 1 1
+   Element  Frequency
+   1        3
+   2        2
+   3        1
+   ```
 
-    - The `counted[]` flag array is what keeps the output clean; without it the element `1` would be printed three times with counts 3, 2 and 1.
-    - Complexity O(n²) with O(n) extra space.
-    - When the values are small non-negative integers, a counting array is far better: `freq[arr[i]]++` in one pass gives O(n) time, at the cost of an array as large as the maximum value.
+   - The `counted[]` flag array is what keeps the output clean; without it the element `1` would be printed three times with counts 3, 2 and 1.
+   - Complexity O(n²) with O(n) extra space.
+   - When the values are small non-negative integers, a counting array is far better: `freq[arr[i]]++` in one pass gives O(n) time, at the cost of an array as large as the maximum value.
 
 134. **Matrix - Sum of two matrices.** *[Huo Academy Coding Practice Set habib collection 52 (ET: N/A)]*
 
 Answer:
 
-    ```c
-    #include <stdio.h>
+   ```c
+   #include <stdio.h>
 
-    int main(void) {
-        int A[10][10], B[10][10], C[10][10];
-        int m, n, i, j;
+   int main(void) {
+       int A[10][10], B[10][10], C[10][10];
+       int m, n, i, j;
 
-        printf("Enter rows and columns: ");
-        scanf("%d %d", &m, &n);
+       printf("Enter rows and columns: ");
+       scanf("%d %d", &m, &n);
 
-        printf("Enter elements of matrix A:\n");
-        for (i = 0; i < m; i++)
-            for (j = 0; j < n; j++)
-                scanf("%d", &A[i][j]);
+       printf("Enter elements of matrix A:\n");
+       for (i = 0; i < m; i++)
+           for (j = 0; j < n; j++)
+               scanf("%d", &A[i][j]);
 
-        printf("Enter elements of matrix B:\n");
-        for (i = 0; i < m; i++)
-            for (j = 0; j < n; j++)
-                scanf("%d", &B[i][j]);
+       printf("Enter elements of matrix B:\n");
+       for (i = 0; i < m; i++)
+           for (j = 0; j < n; j++)
+               scanf("%d", &B[i][j]);
 
-        for (i = 0; i < m; i++)
-            for (j = 0; j < n; j++)
-                C[i][j] = A[i][j] + B[i][j];   // element-wise addition
+       for (i = 0; i < m; i++)
+           for (j = 0; j < n; j++)
+               C[i][j] = A[i][j] + B[i][j];   // element-wise addition
 
-        printf("Sum matrix C = A + B:\n");
-        for (i = 0; i < m; i++) {
-            for (j = 0; j < n; j++)
-                printf("%d ", C[i][j]);
-            printf("\n");
-        }
-        return 0;
-    }
-    ```
+       printf("Sum matrix C = A + B:\n");
+       for (i = 0; i < m; i++) {
+           for (j = 0; j < n; j++)
+               printf("%d ", C[i][j]);
+           printf("\n");
+       }
+       return 0;
+   }
+   ```
 
-    - Matrix addition is element-wise: `C[i][j] = A[i][j] + B[i][j]`.
-    - Both matrices must have exactly the same dimensions (m×n). This is the key difference from multiplication, which only needs the columns of A to match the rows of B.
-    - Time complexity O(m×n) — one pass over every cell.
+   - Matrix addition is element-wise: `C[i][j] = A[i][j] + B[i][j]`.
+   - Both matrices must have exactly the same dimensions (m×n). This is the key difference from multiplication, which only needs the columns of A to match the rows of B.
+   - Time complexity O(m×n) — one pass over every cell.
 
 135. **Matrix - Find the transpose.** *[Huo Academy Coding Practice Set habib collection 54 (ET: N/A)]*
 
 Answer:
 
-    ```c
-    #include <stdio.h>
+   ```c
+   #include <stdio.h>
 
-    int main(void) {
-        int A[10][10], T[10][10];
-        int m, n, i, j;
+   int main(void) {
+       int A[10][10], T[10][10];
+       int m, n, i, j;
 
-        printf("Enter rows and columns: ");
-        scanf("%d %d", &m, &n);
+       printf("Enter rows and columns: ");
+       scanf("%d %d", &m, &n);
 
-        printf("Enter elements of the matrix:\n");
-        for (i = 0; i < m; i++)
-            for (j = 0; j < n; j++)
-                scanf("%d", &A[i][j]);
+       printf("Enter elements of the matrix:\n");
+       for (i = 0; i < m; i++)
+           for (j = 0; j < n; j++)
+               scanf("%d", &A[i][j]);
 
-        for (i = 0; i < m; i++)
-            for (j = 0; j < n; j++)
-                T[j][i] = A[i][j];         // rows become columns
+       for (i = 0; i < m; i++)
+           for (j = 0; j < n; j++)
+               T[j][i] = A[i][j];         // rows become columns
 
-        printf("Transpose (%d x %d):\n", n, m);
-        for (i = 0; i < n; i++) {
-            for (j = 0; j < m; j++)
-                printf("%d ", T[i][j]);
-            printf("\n");
-        }
-        return 0;
-    }
-    ```
+       printf("Transpose (%d x %d):\n", n, m);
+       for (i = 0; i < n; i++) {
+           for (j = 0; j < m; j++)
+               printf("%d ", T[i][j]);
+           printf("\n");
+       }
+       return 0;
+   }
+   ```
 
-    Example
-    ```
-    A (2 x 3)        Transpose (3 x 2)
-    1 2 3            1 4
-    4 5 6            2 5
-                     3 6
-    ```
+   Example
+   ```
+   A (2 x 3)        Transpose (3 x 2)
+   1 2 3            1 4
+   4 5 6            2 5
+                    3 6
+   ```
 
-    - The whole operation is the single line `T[j][i] = A[i][j]` — row index and column index are swapped, so an m×n matrix becomes n×m.
-    - For a square matrix it can be done in place by swapping only the upper triangle: loop `j` from `i+1`, and swap `A[i][j]` with `A[j][i]`. Looping `j` from 0 would swap every pair twice and give back the original matrix.
-    - Time O(m×n).
+   - The whole operation is the single line `T[j][i] = A[i][j]` — row index and column index are swapped, so an m×n matrix becomes n×m.
+   - For a square matrix it can be done in place by swapping only the upper triangle: loop `j` from `i+1`, and swap `A[i][j]` with `A[j][i]`. Looping `j` from 0 would swap every pair twice and give back the original matrix.
+   - Time O(m×n).
 
 136. **Matrix - Check identity matrix.** *[Huo Academy Coding Practice Set habib collection 56 (ET: N/A)]*
 
 Answer:
 
-    ```c
-    #include <stdio.h>
+   ```c
+   #include <stdio.h>
 
-    int main(void) {
-        int A[10][10], n, i, j, isIdentity = 1;
+   int main(void) {
+       int A[10][10], n, i, j, isIdentity = 1;
 
-        printf("Enter order of the square matrix: ");
-        scanf("%d", &n);
+       printf("Enter order of the square matrix: ");
+       scanf("%d", &n);
 
-        printf("Enter %d x %d elements:\n", n, n);
-        for (i = 0; i < n; i++)
-            for (j = 0; j < n; j++)
-                scanf("%d", &A[i][j]);
+       printf("Enter %d x %d elements:\n", n, n);
+       for (i = 0; i < n; i++)
+           for (j = 0; j < n; j++)
+               scanf("%d", &A[i][j]);
 
-        for (i = 0; i < n && isIdentity; i++) {
-            for (j = 0; j < n; j++) {
-                if (i == j && A[i][j] != 1) { isIdentity = 0; break; }  // diagonal must be 1
-                if (i != j && A[i][j] != 0) { isIdentity = 0; break; }  // rest must be 0
-            }
-        }
+       for (i = 0; i < n && isIdentity; i++) {
+           for (j = 0; j < n; j++) {
+               if (i == j && A[i][j] != 1) { isIdentity = 0; break; }  // diagonal must be 1
+               if (i != j && A[i][j] != 0) { isIdentity = 0; break; }  // rest must be 0
+           }
+       }
 
-        if (isIdentity)
-            printf("It is an Identity matrix\n");
-        else
-            printf("It is NOT an Identity matrix\n");
-        return 0;
-    }
-    ```
+       if (isIdentity)
+           printf("It is an Identity matrix\n");
+       else
+           printf("It is NOT an Identity matrix\n");
+       return 0;
+   }
+   ```
 
-    - An identity matrix is square, has 1 on every main-diagonal cell (`i == j`) and 0 everywhere else, for example:
-    ```
-    1 0 0
-    0 1 0   ->  Identity matrix of order 3 (I3)
-    0 0 1
-    ```
-    - The two `break` statements plus the `&& isIdentity` in the outer loop make it exit as soon as one bad cell is found, instead of scanning the rest pointlessly.
-    - Multiplying any matrix A by I leaves A unchanged (`A × I = I × A = A`), which is why I is the multiplicative identity for matrices.
+   - An identity matrix is square, has 1 on every main-diagonal cell (`i == j`) and 0 everywhere else, for example:
+   ```
+   1 0 0
+   0 1 0   ->  Identity matrix of order 3 (I3)
+   0 0 1
+   ```
+   - The two `break` statements plus the `&& isIdentity` in the outer loop make it exit as soon as one bad cell is found, instead of scanning the rest pointlessly.
+   - Multiplying any matrix A by I leaves A unchanged (`A × I = I × A = A`), which is why I is the multiplicative identity for matrices.
 
 ## Output Tracing & Control Flow (57)
 
@@ -9290,24 +9290,24 @@ int main() {
 }
 ```
 
-    Answer: Output is `0 0 1 3 1`.
+   Answer: Output is `0 0 1 3 1`.
 
-    Evaluation of `m = (i++ && j++ && k++) || l++`
-    - `i++` yields the old value `−1`. In C anything non-zero is true, so this is true, and `i` becomes `0`.
-    - `j++` yields `−1`, true, and `j` becomes `0`.
-    - `k++` yields `0`, which is false, and `k` becomes `1`. The `&&` chain is therefore false.
-    - `false || l++` still evaluates the right side. `l++` yields `2`, true, and `l` becomes `3`.
-    - `m = 1`.
+   Evaluation of `m = (i++ && j++ && k++) || l++`
+   - `i++` yields the old value `−1`. In C anything non-zero is true, so this is true, and `i` becomes `0`.
+   - `j++` yields `−1`, true, and `j` becomes `0`.
+   - `k++` yields `0`, which is false, and `k` becomes `1`. The `&&` chain is therefore false.
+   - `false || l++` still evaluates the right side. `l++` yields `2`, true, and `l` becomes `3`.
+   - `m = 1`.
 
-    | Variable | Final value |
-    |---|---|
-    | i | 0 |
-    | j | 0 |
-    | k | 1 |
-    | l | 3 |
-    | m | 1 |
+   | Variable | Final value |
+   |---|---|
+   | i | 0 |
+   | j | 0 |
+   | k | 1 |
+   | l | 3 |
+   | m | 1 |
 
-    - The two traps here: `−1` is true in C (only `0` is false), and post-increment yields the old value while still performing the increment.
+   - The two traps here: `−1` is true in C (only `0` is false), and post-increment yields the old value while still performing the increment.
 
 3. **(b) Find out the output of this program.**
 ```c
@@ -9810,94 +9810,94 @@ int main() {
 
 Answer: The question is `incomplete` — the paper's code snippet was not captured. The common traps such questions are built on are set out below with worked examples.
 
-    1. Operator precedence and associativity
-    ```c
-       printf("%d", 2 + 3 * 4);         // 14 , not 20 - * binds tighter than +
-       printf("%d", (2 + 3) * 4);       // 20
-       printf("%d", 10 > 5 == 1);       // 1  - > binds tighter than ==
-    ```
+   1. Operator precedence and associativity
+   ```c
+      printf("%d", 2 + 3 * 4);         // 14 , not 20 - * binds tighter than +
+      printf("%d", (2 + 3) * 4);       // 20
+      printf("%d", 10 > 5 == 1);       // 1  - > binds tighter than ==
+   ```
 
-    2. Increment operators and their side effects
-    ```c
-       int i = 5, j;
-       j = i++ + ++i;         // UNDEFINED BEHAVIOUR - i is modified twice
-                              // between sequence points. Never write this.
+   2. Increment operators and their side effects
+   ```c
+      int i = 5, j;
+      j = i++ + ++i;         // UNDEFINED BEHAVIOUR - i is modified twice
+                             // between sequence points. Never write this.
 
-       int a = 5;
-       printf("%d %d", a++, a);   // the ORDER of evaluation of arguments is
-                                  // not specified - also undefined
-    ```
+      int a = 5;
+      printf("%d %d", a++, a);   // the ORDER of evaluation of arguments is
+                                 // not specified - also undefined
+   ```
 
-    3. Integer division and the modulus sign
-    ```c
-       printf("%d", 7/2);       // 3
-       printf("%d", 7%2);       // 1
-       printf("%d", -7/2);      // -3  (truncated towards zero)
-       printf("%d", -7%2);      // -1  (sign follows the left operand)
-       printf("%f", 7/2);       // GARBAGE - %f with an int argument
-    ```
+   3. Integer division and the modulus sign
+   ```c
+      printf("%d", 7/2);       // 3
+      printf("%d", 7%2);       // 1
+      printf("%d", -7/2);      // -3  (truncated towards zero)
+      printf("%d", -7%2);      // -1  (sign follows the left operand)
+      printf("%f", 7/2);       // GARBAGE - %f with an int argument
+   ```
 
-    4. Pointer arithmetic
-    ```c
-       int a[5] = {10,20,30,40,50};
-       int *p = a;
+   4. Pointer arithmetic
+   ```c
+      int a[5] = {10,20,30,40,50};
+      int *p = a;
 
-       printf("%d", *p);        // 10
-       printf("%d", *(p+2));    // 30
-       printf("%d", *p++);      // 10 , then p moves on
-       printf("%d", ++*p);      // 11 - increments the VALUE, not the pointer
-       printf("%d", p[3]);      // 40 - identical to *(p+3)
-    ```
+      printf("%d", *p);        // 10
+      printf("%d", *(p+2));    // 30
+      printf("%d", *p++);      // 10 , then p moves on
+      printf("%d", ++*p);      // 11 - increments the VALUE, not the pointer
+      printf("%d", p[3]);      // 40 - identical to *(p+3)
+   ```
 
-    5. Character and ASCII
-    ```c
-       char c = 'A';
-       printf("%c %d", c, c);       // A 65
-       printf("%c", c + 1);         // B
-       printf("%d", 'z' - 'a');     // 25
-    ```
+   5. Character and ASCII
+   ```c
+      char c = 'A';
+      printf("%c %d", c, c);       // A 65
+      printf("%c", c + 1);         // B
+      printf("%d", 'z' - 'a');     // 25
+   ```
 
-    6. Strings and the terminating null
-    ```c
-       char s[] = "hello";
-       printf("%lu %d", sizeof(s), (int)strlen(s));   // 6 5
-       printf("%s", s + 2);                            // llo
-       printf("%c", s[strlen(s)]);                     // '\0' - prints nothing
-    ```
+   6. Strings and the terminating null
+   ```c
+      char s[] = "hello";
+      printf("%lu %d", sizeof(s), (int)strlen(s));   // 6 5
+      printf("%s", s + 2);                            // llo
+      printf("%c", s[strlen(s)]);                     // '\0' - prints nothing
+   ```
 
-    7. Loops with tricky conditions
-    ```c
-       for (i = 0; i < 5; i++);         // semicolon ends the loop body
-           printf("%d", i);             // prints 5, once
+   7. Loops with tricky conditions
+   ```c
+      for (i = 0; i < 5; i++);         // semicolon ends the loop body
+          printf("%d", i);             // prints 5, once
 
-       i = 0;
-       while (i++ < 3) printf("%d", i); // 123
-       // i is compared, THEN incremented
-    ```
+      i = 0;
+      while (i++ < 3) printf("%d", i); // 123
+      // i is compared, THEN incremented
+   ```
 
-    8. switch fall-through
-    ```c
-       switch (2) {
-           case 1: printf("A");
-           case 2: printf("B");     // no break
-           case 3: printf("C");
-       }
-       // Output : BC
-    ```
+   8. switch fall-through
+   ```c
+      switch (2) {
+          case 1: printf("A");
+          case 2: printf("B");     // no break
+          case 3: printf("C");
+      }
+      // Output : BC
+   ```
 
-    9. Static variables
-    ```c
-       void f() { static int c = 0; printf("%d", ++c); }
-       f(); f(); f();               // 123
-    ```
+   9. Static variables
+   ```c
+      void f() { static int c = 0; printf("%d", ++c); }
+      f(); f(); f();               // 123
+   ```
 
-    10. Pass by value versus pass by reference
-    ```c
-       void swap(int a, int b)   { int t=a; a=b; b=t; }      // does NOTHING
-       void swap(int *a, int *b) { int t=*a; *a=*b; *b=t; }  // works
-    ```
+   10. Pass by value versus pass by reference
+   ```c
+      void swap(int a, int b)   { int t=a; a=b; b=t; }      // does NOTHING
+      void swap(int *a, int *b) { int t=*a; *a=*b; *b=t; }  // works
+   ```
 
-    - Method: trace line by line with a variable table, applying precedence, truncation, and matching the format specifier to the argument type.
+   - Method: trace line by line with a variable table, applying precedence, truncation, and matching the format specifier to the argument type.
 
 11. **Output programs:** *[BOF Assistant Programmer 2022 compact it 733 (ET: MIST)], [Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 compact it 763 (ET: N/A)]*
 ```c
@@ -10249,97 +10249,97 @@ for (i=0; i<9; i++) {
 
 Answer: The question is `incomplete` — the code snippet was not captured. The commonest snippets used in such questions are traced below.
 
-    Snippet type 1 — pointer and array
-    ```c
-       int a[5] = {1, 2, 3, 4, 5};
-       int *p = a;
-       printf("%d %d %d", *p, *(p+2), p[4]);
-    ```
-    ```
-       Output : 1 3 5   (*p=a[0]=1, *(p+2)=a[2]=3, p[4]=a[4]=5)
-    ```
+   Snippet type 1 — pointer and array
+   ```c
+      int a[5] = {1, 2, 3, 4, 5};
+      int *p = a;
+      printf("%d %d %d", *p, *(p+2), p[4]);
+   ```
+   ```
+      Output : 1 3 5   (*p=a[0]=1, *(p+2)=a[2]=3, p[4]=a[4]=5)
+   ```
 
-    Snippet type 2 — increment operators
-    ```c
-       int i = 5;
-       printf("%d ", i++);      // 5 , then i = 6
-       printf("%d ", ++i);      // i = 7 , prints 7
-       printf("%d ", i--);      // 7 , then i = 6
-       printf("%d", --i);       // i = 5 , prints 5
-    ```
-    ```
-       Output : 5 7 7 5
-    ```
+   Snippet type 2 — increment operators
+   ```c
+      int i = 5;
+      printf("%d ", i++);      // 5 , then i = 6
+      printf("%d ", ++i);      // i = 7 , prints 7
+      printf("%d ", i--);      // 7 , then i = 6
+      printf("%d", --i);       // i = 5 , prints 5
+   ```
+   ```
+      Output : 5 7 7 5
+   ```
 
-    Snippet type 3 — string handling
-    ```c
-       char s[] = "Bangladesh";
-       printf("%lu ", sizeof(s));     // 11 - ten characters plus '\0'
-       printf("%lu ", strlen(s));     // 10
-       printf("%s ", s + 5);          // adesh
-       printf("%c", s[2]);            // n
-    ```
-    ```
-       Output : 11 10 adesh n
-    ```
+   Snippet type 3 — string handling
+   ```c
+      char s[] = "Bangladesh";
+      printf("%lu ", sizeof(s));     // 11 - ten characters plus '\0'
+      printf("%lu ", strlen(s));     // 10
+      printf("%s ", s + 5);          // adesh
+      printf("%c", s[2]);            // n
+   ```
+   ```
+      Output : 11 10 adesh n
+   ```
 
-    Snippet type 4 — switch fall-through
-    ```c
-       int x = 2;
-       switch (x) {
-           case 1: printf("One");
-           case 2: printf("Two");
-           case 3: printf("Three");
-                   break;
-           default: printf("Other");
-       }
-    ```
-    ```
-       Output : TwoThree
-       (no break, so execution falls through into the next case until
-       a break or the end of the switch.)
-    ```
+   Snippet type 4 — switch fall-through
+   ```c
+      int x = 2;
+      switch (x) {
+          case 1: printf("One");
+          case 2: printf("Two");
+          case 3: printf("Three");
+                  break;
+          default: printf("Other");
+      }
+   ```
+   ```
+      Output : TwoThree
+      (no break, so execution falls through into the next case until
+      a break or the end of the switch.)
+   ```
 
-    Snippet type 5 — static variable
-    ```c
-       void count() {
-           static int c = 0;
-           int d = 0;
-           c++; d++;
-           printf("%d %d | ", c, d);
-       }
-       int main() { count(); count(); count(); }
-    ```
-    ```
-       Output : 1 1 | 2 1 | 3 1 |
-       (static c persists across calls; local d resets to 0 every call.)
-    ```
+   Snippet type 5 — static variable
+   ```c
+      void count() {
+          static int c = 0;
+          int d = 0;
+          c++; d++;
+          printf("%d %d | ", c, d);
+      }
+      int main() { count(); count(); count(); }
+   ```
+   ```
+      Output : 1 1 | 2 1 | 3 1 |
+      (static c persists across calls; local d resets to 0 every call.)
+   ```
 
-    Snippet type 6 — integer division and type
-    ```c
-       printf("%d ", 5/2);         // 2
-       printf("%.2f ", 5/2.0);     // 2.50
-       printf("%d ", (int)2.9);    // 2   - truncates, does not round
-       printf("%d", 'A' + 1);      // 66
-    ```
-    ```
-       Output : 2 2.50 2 66
-    ```
+   Snippet type 6 — integer division and type
+   ```c
+      printf("%d ", 5/2);         // 2
+      printf("%.2f ", 5/2.0);     // 2.50
+      printf("%d ", (int)2.9);    // 2   - truncates, does not round
+      printf("%d", 'A' + 1);      // 66
+   ```
+   ```
+      Output : 2 2.50 2 66
+   ```
 
-    Snippet type 7 — the semicolon trap
-    ```c
-       int i;
-       for (i = 0; i < 5; i++);
-           printf("%d", i);
-    ```
-    ```
-       Output : 5
-       (the semicolon makes the loop body empty; printf runs once, after
-       i reaches 5.)
-    ```
+   Snippet type 7 — the semicolon trap
+   ```c
+      int i;
+      for (i = 0; i < 5; i++);
+          printf("%d", i);
+   ```
+   ```
+      Output : 5
+      (the semicolon makes the loop body empty; printf runs once, after
+      i reaches 5.)
+   ```
 
-    - Method: keep a variable table, watch integer truncation, prefix vs
-      postfix increment, missing `break`, and format-specifier mismatches.
+   - Method: keep a variable table, watch integer truncation, prefix vs
+     postfix increment, missing `break`, and format-specifier mismatches.
 
 16. **নিচের পাইথন program এর Output বের কর:** *[BTCL Junior Assistant Manager 2022 compact it 641 (ET: BUET)]*
 ```python
@@ -10490,16 +10490,16 @@ int main() {
 }
 ```
 
-    Answer: On GCC the output is `2 2 2`, but the code is undefined behaviour and the answer is compiler dependent.
+   Answer: On GCC the output is `2 2 2`, but the code is undefined behaviour and the answer is compiler dependent.
 
-    Why the result is not reliable
-    - The C standard does not fix the order in which function arguments are evaluated. A compiler may evaluate them left to right, right to left, or in any order.
-    - Worse, `a` is modified twice (by `++a` and `a++`) within one expression with no sequence point in between. The standard explicitly calls this undefined behaviour.
-    - GCC typically evaluates the arguments right to left: `a++` yields 1 and makes `a = 2`; then `a` reads as 2; then `++a` makes `a = 3` and yields... yet the printed values come out as `2 2 2` on common builds.
+   Why the result is not reliable
+   - The C standard does not fix the order in which function arguments are evaluated. A compiler may evaluate them left to right, right to left, or in any order.
+   - Worse, `a` is modified twice (by `++a` and `a++`) within one expression with no sequence point in between. The standard explicitly calls this undefined behaviour.
+   - GCC typically evaluates the arguments right to left: `a++` yields 1 and makes `a = 2`; then `a` reads as 2; then `++a` makes `a = 3` and yields... yet the printed values come out as `2 2 2` on common builds.
 
-    The correct answer in an exam
-    - State that the output is undefined behaviour, mention that GCC prints `2 2 2`, and note that the expression should be split into separate statements to be well defined.
-    - The declared function `isLeapYear` is never defined or called, which is harmless but pointless here.
+   The correct answer in an exam
+   - State that the output is undefined behaviour, mention that GCC prints `2 2 2`, and note that the expression should be split into separate statements to be well defined.
+   - The declared function `isLeapYear` is never defined or called, which is harmless but pointless here.
 
 19. **Write down the output from following statement:** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 compact it 758 (ET: N/A)]*
 ```c
@@ -10513,29 +10513,29 @@ void main() {
 }
 ```
 
-    Answer: Output is `30`.
+   Answer: Output is `30`.
 
-    Step 1 - compute y
-    - `y = 6 + 3*3/5`. Multiplication and division bind tighter than addition, and both are left-associative.
-    - `3*3 = 9`, then `9/5 = 1` by integer division.
-    - `y = 6 + 1 = 7`.
+   Step 1 - compute y
+   - `y = 6 + 3*3/5`. Multiplication and division bind tighter than addition, and both are left-associative.
+   - `3*3 = 9`, then `9/5 = 1` by integer division.
+   - `y = 6 + 1 = 7`.
 
-    Step 2 - understand what x*x expands to
-    - `#define` is a plain textual macro with no parentheses, so `x*x` expands literally to:
-    - `9+2/4*3-2*4+(5-4)*3 * 9+2/4*3-2*4+(5-4)*3`
-    - This is NOT the square of the macro's value. Only the last term of the first copy and the first term of the second copy get multiplied together.
+   Step 2 - understand what x*x expands to
+   - `#define` is a plain textual macro with no parentheses, so `x*x` expands literally to:
+   - `9+2/4*3-2*4+(5-4)*3 * 9+2/4*3-2*4+(5-4)*3`
+   - This is NOT the square of the macro's value. Only the last term of the first copy and the first term of the second copy get multiplied together.
 
-    Step 3 - evaluate the expanded expression
-    - `2/4 = 0` (integer division), so `2/4*3 = 0`.
-    - First part: `9 + 0 − 8 + (1)*3*9` — here `(5-4)*3 * 9 = 1×3×9 = 27`.
-    - Running total: `9 + 0 − 8 + 27 = 28`.
-    - Second part: `+ 0 − 8 + 3` → `28 + 0 − 8 + 3 = 23`.
-    - So `x*x = 23`.
+   Step 3 - evaluate the expanded expression
+   - `2/4 = 0` (integer division), so `2/4*3 = 0`.
+   - First part: `9 + 0 − 8 + (1)*3*9` — here `(5-4)*3 * 9 = 1×3×9 = 27`.
+   - Running total: `9 + 0 − 8 + 27 = 28`.
+   - Second part: `+ 0 − 8 + 3` → `28 + 0 − 8 + 3 = 23`.
+   - So `x*x = 23`.
 
-    Step 4 - final answer
-    - `i = 23 + 7 = 30`.
+   Step 4 - final answer
+   - `i = 23 + 7 = 30`.
 
-    - Moral of the question: always wrap a macro body in parentheses — `#define x (9+2/4*3-2*4+(5-4)*3)` — otherwise textual substitution produces surprises like this one.
+   - Moral of the question: always wrap a macro body in parentheses — `#define x (9+2/4*3-2*4+(5-4)*3)` — otherwise textual substitution produces surprises like this one.
 
 20. **Output of the following program:** *[NWPGCL Assistant Engineer (IT) 03.12.2021 compact it 878-879 (ET: BUET)]*
 ```c
@@ -10592,20 +10592,20 @@ int main () {
 }
 ```
 
-    Answer: Output is `11 22 34 39`.
+   Answer: Output is `11 22 34 39`.
 
-    What the function does
-    - `func` is bubble sort in ascending order — it repeatedly compares adjacent pairs and swaps them when they are out of order.
-    - `n = sizeof(arr)/sizeof(arr[0]) = 16/4 = 4`.
+   What the function does
+   - `func` is bubble sort in ascending order — it repeatedly compares adjacent pairs and swaps them when they are out of order.
+   - `n = sizeof(arr)/sizeof(arr[0]) = 16/4 = 4`.
 
-    Pass-by-pass trace starting from `{39, 22, 11, 34}`
-    - Pass 1: (39,22) swap → `22,39,11,34`; (39,11) swap → `22,11,39,34`; (39,34) swap → `22,11,34,39`
-    - Pass 2: (22,11) swap → `11,22,34,39`; (22,34) no swap
-    - Pass 3: (11,22) no swap
-    - Final array: `11 22 34 39`
+   Pass-by-pass trace starting from `{39, 22, 11, 34}`
+   - Pass 1: (39,22) swap → `22,39,11,34`; (39,11) swap → `22,11,39,34`; (39,34) swap → `22,11,34,39`
+   - Pass 2: (22,11) swap → `11,22,34,39`; (22,34) no swap
+   - Pass 3: (11,22) no swap
+   - Final array: `11 22 34 39`
 
-    - The array is modified in place, because in C an array parameter decays to a pointer and the function works on the caller's memory directly.
-    - Time complexity `O(n²)`.
+   - The array is modified in place, because in C an array parameter decays to a pointer and the function works on the caller's memory directly.
+   - Time complexity `O(n²)`.
 
 21. **Find the output of following program:** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 875 (ET: BUET)]*
 ```c
@@ -10710,20 +10710,20 @@ int main () {
 }
 ```
 
-    Answer: Output is `11 22 34 39`.
+   Answer: Output is `11 22 34 39`.
 
-    What the function does
-    - `func` is bubble sort in ascending order — it repeatedly compares adjacent pairs and swaps them when they are out of order.
-    - `n = sizeof(arr)/sizeof(arr[0]) = 16/4 = 4`.
+   What the function does
+   - `func` is bubble sort in ascending order — it repeatedly compares adjacent pairs and swaps them when they are out of order.
+   - `n = sizeof(arr)/sizeof(arr[0]) = 16/4 = 4`.
 
-    Pass-by-pass trace starting from `{39, 22, 11, 34}`
-    - Pass 1: (39,22) swap → `22,39,11,34`; (39,11) swap → `22,11,39,34`; (39,34) swap → `22,11,34,39`
-    - Pass 2: (22,11) swap → `11,22,34,39`; (22,34) no swap
-    - Pass 3: (11,22) no swap
-    - Final array: `11 22 34 39`
+   Pass-by-pass trace starting from `{39, 22, 11, 34}`
+   - Pass 1: (39,22) swap → `22,39,11,34`; (39,11) swap → `22,11,39,34`; (39,34) swap → `22,11,34,39`
+   - Pass 2: (22,11) swap → `11,22,34,39`; (22,34) no swap
+   - Pass 3: (11,22) no swap
+   - Final array: `11 22 34 39`
 
-    - The array is modified in place, because in C an array parameter decays to a pointer and the function works on the caller's memory directly.
-    - Time complexity `O(n²)`.
+   - The array is modified in place, because in C an array parameter decays to a pointer and the function works on the caller's memory directly.
+   - Time complexity `O(n²)`.
 
 23. **Find out program output of f(\text{arr}, 2), f(\text{arr}, 3), f(\text{arr}, 5), f(\text{arr}, 8). \text{arr}[] = [0, 1, 1, 0, 1, 1, 0, 1]** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 compact it 861-862 (ET: N/A)]*
 ```c
@@ -10736,18 +10736,18 @@ int f(int *arr, int arrSize) {
 }
 ```
 
-    Answer: The function returns the XOR of the first `arrSize` elements. With only 0s and 1s in the array, that equals 1 when the count of 1s is odd and 0 when it is even — this is the parity bit.
+   Answer: The function returns the XOR of the first `arrSize` elements. With only 0s and 1s in the array, that equals 1 when the count of 1s is odd and 0 when it is even — this is the parity bit.
 
-    | Call | Elements XORed | Count of 1s | Output |
-    |---|---|---|---|
-    | f(arr, 2) | 0 ^ 1 | 1 (odd) | 1 |
-    | f(arr, 3) | 0 ^ 1 ^ 1 | 2 (even) | 0 |
-    | f(arr, 5) | 0 ^ 1 ^ 1 ^ 0 ^ 1 | 3 (odd) | 1 |
-    | f(arr, 8) | 0 ^ 1 ^ 1 ^ 0 ^ 1 ^ 1 ^ 0 ^ 1 | 5 (odd) | 1 |
+   | Call | Elements XORed | Count of 1s | Output |
+   |---|---|---|---|
+   | f(arr, 2) | 0 ^ 1 | 1 (odd) | 1 |
+   | f(arr, 3) | 0 ^ 1 ^ 1 | 2 (even) | 0 |
+   | f(arr, 5) | 0 ^ 1 ^ 1 ^ 0 ^ 1 | 3 (odd) | 1 |
+   | f(arr, 8) | 0 ^ 1 ^ 1 ^ 0 ^ 1 ^ 1 ^ 0 ^ 1 | 5 (odd) | 1 |
 
-    - XOR properties used: `x ^ 0 = x` and `x ^ x = 0`, so pairs of equal bits cancel out.
-    - `*(arr + i)` is pointer arithmetic and is exactly equivalent to `arr[i]`.
-    - Time complexity `O(n)`, space `O(1)`.
+   - XOR properties used: `x ^ 0 = x` and `x ^ x = 0`, so pairs of equal bits cancel out.
+   - `*(arr + i)` is pointer arithmetic and is exactly equivalent to `arr[i]`.
+   - Time complexity `O(n)`, space `O(1)`.
 
 24. **Find the Output of following C Program:** *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
 ```c
@@ -10767,19 +10767,19 @@ int main(){
 }
 ```
 
-    Answer: Output is `146`.
+   Answer: Output is `146`.
 
-    The function returns the sum of `x[0]` through `x[i]`, and prints each partial sum on the way back up the recursion.
+   The function returns the sum of `x[0]` through `x[i]`, and prints each partial sum on the way back up the recursion.
 
-    Call trace with `y = {1, 3, 2, 8}` and `i = 2`
-    - `function(y, 2)` → `s = y[2] = 2`, and since `i > 0` it calls `function(y, 1)` first.
-    - `function(y, 1)` → `s = y[1] = 3`, calls `function(y, 0)`.
-    - `function(y, 0)` → `s = y[0] = 1`, `i` is not greater than 0, so it prints `1` and returns 1.
-    - Back in `function(y, 1)`: `s = 3 + 1 = 4`, prints `4`, returns 4.
-    - Back in `function(y, 2)`: `s = 2 + 4 = 6`, prints `6`, returns 6.
+   Call trace with `y = {1, 3, 2, 8}` and `i = 2`
+   - `function(y, 2)` → `s = y[2] = 2`, and since `i > 0` it calls `function(y, 1)` first.
+   - `function(y, 1)` → `s = y[1] = 3`, calls `function(y, 0)`.
+   - `function(y, 0)` → `s = y[0] = 1`, `i` is not greater than 0, so it prints `1` and returns 1.
+   - Back in `function(y, 1)`: `s = 3 + 1 = 4`, prints `4`, returns 4.
+   - Back in `function(y, 2)`: `s = 2 + 4 = 6`, prints `6`, returns 6.
 
-    - The prints happen while unwinding, so the order is `1`, then `4`, then `6` — giving `146` with no separators.
-    - `y[3] = 8` is never touched, because the call started at index 2.
+   - The prints happen while unwinding, so the order is `1`, then `4`, then `6` — giving `146` with no separators.
+   - `y[3] = 8` is never touched, because the call started at index 2.
 
 25. **(ii) নিচের C প্রোগ্রামটির ভুলগুলো সঠিক করুন এবং প্রোগ্রামটির আউটপুট লিখুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 783 (ET: N/A)]*
 ```c
@@ -10794,39 +10794,39 @@ int main{
 }
 ```
 
-    Answer:
+   Answer:
 
-    Errors found
+   Errors found
 
-    | Line | Error | Correction |
-    |---|---|---|
-    | 1 | Missing `#` before `include` | `#include<stdio.h>` |
-    | 2 | Missing `()` after `main` | `int main()` |
-    | 3 | Missing semicolon | `int i, sum = 0;` |
-    | 4 | Commas used instead of semicolons in the `for` header; stray `{` after `;` | `for(i=1; i<=10; i++) {` |
-    | 5 | Missing semicolon | `sum = sum + i;` |
-    | 7 | Format string not quoted, `%` missing before `d`, no semicolon | `printf("Sum of number = %d", sum);` |
-    | 8 | Missing semicolon | `return 0;` |
+   | Line | Error | Correction |
+   |---|---|---|
+   | 1 | Missing `#` before `include` | `#include<stdio.h>` |
+   | 2 | Missing `()` after `main` | `int main()` |
+   | 3 | Missing semicolon | `int i, sum = 0;` |
+   | 4 | Commas used instead of semicolons in the `for` header; stray `{` after `;` | `for(i=1; i<=10; i++) {` |
+   | 5 | Missing semicolon | `sum = sum + i;` |
+   | 7 | Format string not quoted, `%` missing before `d`, no semicolon | `printf("Sum of number = %d", sum);` |
+   | 8 | Missing semicolon | `return 0;` |
 
-    Corrected program
-    ```c
-    #include <stdio.h>
+   Corrected program
+   ```c
+   #include <stdio.h>
 
-    int main() {
-        int i, sum = 0;
-        for (i = 1; i <= 10; i++) {
-            sum = sum + i;
-        }
-        printf("Sum of number = %d", sum);
-        return 0;
-    }
-    ```
+   int main() {
+       int i, sum = 0;
+       for (i = 1; i <= 10; i++) {
+           sum = sum + i;
+       }
+       printf("Sum of number = %d", sum);
+       return 0;
+   }
+   ```
 
-    Output
-    ```
-    Sum of number = 55
-    ```
-    - The loop adds 1 through 10, and `10 × 11 / 2 = 55`.
+   Output
+   ```
+   Sum of number = 55
+   ```
+   - The loop adds 1 through 10, and `10 × 11 / 2 = 55`.
 
 26. **Write Output from below code:** *[BITAC Assistant Maintenance Engineer (ICT) 2021 compact it 819 (ET: BUET)]*
 ```c
@@ -10849,35 +10849,35 @@ int main() {
 }
 ```
 
-    Answer: Output is
+   Answer: Output is
 
-    ```
-    Bangladesh
-     nutiladTc
-    ```
+   ```
+   Bangladesh
+    nutiladTc
+   ```
 
-    First loop
-    - Prints `s[0]` to `s[9]`, which is `Bangladesh`.
-    - `++s1` runs 10 times, so afterwards `s1` points to `s + 10`, the space after "Bangladesh".
+   First loop
+   - Prints `s[0]` to `s[9]`, which is `Bangladesh`.
+   - `++s1` runs 10 times, so afterwards `s1` points to `s + 10`, the space after "Bangladesh".
 
-    Second loop — the tricky part
-    - Both `i` and `s1` advance on every pass, so the effective index into the original string increases by 2 each time.
-    - Pass `i`: it prints `s1[i]`, where `s1` currently equals `s + 10 + i`. So the character printed is `s[10 + 2i]`.
+   Second loop — the tricky part
+   - Both `i` and `s1` advance on every pass, so the effective index into the original string increases by 2 each time.
+   - Pass `i`: it prints `s1[i]`, where `s1` currently equals `s + 10 + i`. So the character printed is `s[10 + 2i]`.
 
-    | i | index into s | character |
-    |---|---|---|
-    | 0 | 10 | (space) |
-    | 1 | 12 | n |
-    | 2 | 14 | u |
-    | 3 | 16 | t |
-    | 4 | 18 | i |
-    | 5 | 20 | l |
-    | 6 | 22 | a |
-    | 7 | 24 | d |
-    | 8 | 26 | T |
-    | 9 | 28 | c |
+   | i | index into s | character |
+   |---|---|---|
+   | 0 | 10 | (space) |
+   | 1 | 12 | n |
+   | 2 | 14 | u |
+   | 3 | 16 | t |
+   | 4 | 18 | i |
+   | 5 | 20 | l |
+   | 6 | 22 | a |
+   | 7 | 24 | d |
+   | 8 | 26 | T |
+   | 9 | 28 | c |
 
-    - Result: `" nutiladTc"` — every second character, skipping one each time.
+   - Result: `" nutiladTc"` — every second character, skipping one each time.
 
 27. **Fill in the gape and find output of the following program:** *[Titas Gas Assistant Engineer (CSE) 2021 compact it 823 (ET: BUET)]*
 ```c
@@ -10897,23 +10897,23 @@ int main(){
 }
 ```
 
-    Answer: The program computes `n` raised to the power `r`, that is `nʳ`.
+   Answer: The program computes `n` raised to the power `r`, that is `nʳ`.
 
-    How it works
-    - `sum` starts at 1, which is the correct value for `r = 0`.
-    - The loop multiplies `sum` by `n` exactly `r` times, so `sum` ends up as `n × n × ... × n` (`r` factors).
+   How it works
+   - `sum` starts at 1, which is the correct value for `r = 0`.
+   - The loop multiplies `sum` by `n` exactly `r` times, so `sum` ends up as `n × n × ... × n` (`r` factors).
 
-    Sample outputs
+   Sample outputs
 
-    | Input (n r) | Calculation | Output |
-    |---|---|---|
-    | 2 3 | 2 × 2 × 2 | 8 |
-    | 5 2 | 5 × 5 | 25 |
-    | 3 4 | 3 × 3 × 3 × 3 | 81 |
-    | 7 0 | loop never runs | 1 |
+   | Input (n r) | Calculation | Output |
+   |---|---|---|
+   | 2 3 | 2 × 2 × 2 | 8 |
+   | 5 2 | 5 × 5 | 25 |
+   | 3 4 | 3 × 3 × 3 × 3 | 81 |
+   | 7 0 | loop never runs | 1 |
 
-    - Time complexity `O(r)`. Fast exponentiation by squaring would reduce it to `O(log r)`.
-    - Limitation: `int` overflows quickly — `2³¹` already exceeds the range, so `long long` would be safer.
+   - Time complexity `O(r)`. Fast exponentiation by squaring would reduce it to `O(log r)`.
+   - Limitation: `int` overflows quickly — `2³¹` already exceeds the range, so `long long` would be safer.
 
 28. **Find Output:** *[NESCO Junior Assistant Manager (ICT) 2021 compact it 911-912 (ET: BUET)]*
 ```c
@@ -10944,21 +10944,21 @@ int main() {
 }
 ```
 
-    Answer: The program does not compile as written.
+   Answer: The program does not compile as written.
 
-    Compilation error
-    - `cout` is a C++ stream object declared in `<iostream>`, but only `<stdio.h>` is included and there is no `using namespace std;`.
-    - The compiler reports `'cout' was not declared in this scope`.
+   Compilation error
+   - `cout` is a C++ stream object declared in `<iostream>`, but only `<stdio.h>` is included and there is no `using namespace std;`.
+   - The compiler reports `'cout' was not declared in this scope`.
 
-    Output if the headers are fixed
-    - Correcting the includes and adding parentheses, the intended code is `cout << (++i || ++j && ++k);` followed by `cout << i << j << k;`.
-    - Precedence: `&&` binds tighter than `||`, so the expression is `++i || (++j && ++k)`.
-    - `++i` makes `i = 2`, which is true. Because `||` short-circuits, the right-hand side is never evaluated at all.
-    - So `j` and `k` remain `1`.
-    - First `cout` prints `1` (the boolean result), then the second prints `211`.
-    - Full output: `1211`.
+   Output if the headers are fixed
+   - Correcting the includes and adding parentheses, the intended code is `cout << (++i || ++j && ++k);` followed by `cout << i << j << k;`.
+   - Precedence: `&&` binds tighter than `||`, so the expression is `++i || (++j && ++k)`.
+   - `++i` makes `i = 2`, which is true. Because `||` short-circuits, the right-hand side is never evaluated at all.
+   - So `j` and `k` remain `1`.
+   - First `cout` prints `1` (the boolean result), then the second prints `211`.
+   - Full output: `1211`.
 
-    - A second subtlety: without parentheses, `cout << ++i || ...` would actually parse as `(cout << ++i) || ...` because `<<` binds tighter than `||`. That is why the parentheses matter.
+   - A second subtlety: without parentheses, `cout << ++i || ...` would actually parse as `(cout << ++i) || ...` because `<<` binds tighter than `||`. That is why the parentheses matter.
 
 29. **Find the output of the following program. You must show each staps.** *[NRCC Assistant Programmer 2021 compact it 931 (ET: N/A)]*
 ```c
@@ -10978,24 +10978,24 @@ int main(){
 }
 ```
 
-    Answer: Output is `i=5, count=10j=5, x=30`.
+   Answer: Output is `i=5, count=10j=5, x=30`.
 
-    Step-by-step trace
+   Step-by-step trace
 
-    | Iteration | i | count | x = x + i + count | i after ++ | count after |
-    |---|---|---|---|---|---|
-    | 1 | 0 | 0 | 0 + 0 + 0 = 0 | 1 | 2 |
-    | 2 | 1 | 2 | 0 + 1 + 2 = 3 | 2 | 4 |
-    | 3 | 2 | 4 | 3 + 2 + 4 = 9 | 3 | 6 |
-    | 4 | 3 | 6 | 9 + 3 + 6 = 18 | 4 | 8 |
-    | 5 | 4 | 8 | 18 + 4 + 8 = 30 | 5 | 10 |
+   | Iteration | i | count | x = x + i + count | i after ++ | count after |
+   |---|---|---|---|---|---|
+   | 1 | 0 | 0 | 0 + 0 + 0 = 0 | 1 | 2 |
+   | 2 | 1 | 2 | 0 + 1 + 2 = 3 | 2 | 4 |
+   | 3 | 2 | 4 | 3 + 2 + 4 = 9 | 3 | 6 |
+   | 4 | 3 | 6 | 9 + 3 + 6 = 18 | 4 | 8 |
+   | 5 | 4 | 8 | 18 + 4 + 8 = 30 | 5 | 10 |
 
-    - The loop ends when `i` reaches 5, because `j > i` becomes `5 > 5`, which is false.
-    - The `if (i == 7) break;` never fires, since the loop already stops at `i = 5`.
-    - Final values: `i = 5`, `count = 10`, `x = 30`, and `j` is still 5.
+   - The loop ends when `i` reaches 5, because `j > i` becomes `5 > 5`, which is false.
+   - The `if (i == 7) break;` never fires, since the loop already stops at `i = 5`.
+   - Final values: `i = 5`, `count = 10`, `x = 30`, and `j` is still 5.
 
-    - Note a bug in the code: the second `printf` prints `i` where it says `j=%d`. That is why the output shows `j=5` — which coincidentally matches the real `j`, since `i` also ended at 5.
-    - Also, neither `printf` has a newline, so the two lines run together as one.
+   - Note a bug in the code: the second `printf` prints `i` where it says `j=%d`. That is why the output shows `j=5` — which coincidentally matches the real `j`, since `i` also ended at 5.
+   - Also, neither `printf` has a newline, so the two lines run together as one.
 
 30. **Find out the output of the following program.** *[SGFL Assistant General Engineer 2021 compact it 935 (ET: BUET)]*
 ```c
@@ -11012,477 +11012,477 @@ int main(){
 }
 ```
 
-    Answer: Output is `ello` followed by one invisible null character.
+   Answer: Output is `ello` followed by one invisible null character.
 
-    Step-by-step
-    - `"Hello\0 World!!"` contains an explicit `\0` after "Hello". The array still holds all 14 characters plus the final terminator, but `strlen` stops at the first `\0`.
-    - So `length = 5`.
-    - `s` starts pointing at `string[0]`.
-    - `*++s` is pre-increment, so `s` moves first and then the character is read. That means the loop never prints `string[0]`.
+   Step-by-step
+   - `"Hello\0 World!!"` contains an explicit `\0` after "Hello". The array still holds all 14 characters plus the final terminator, but `strlen` stops at the first `\0`.
+   - So `length = 5`.
+   - `s` starts pointing at `string[0]`.
+   - `*++s` is pre-increment, so `s` moves first and then the character is read. That means the loop never prints `string[0]`.
 
-    | i | s points to | Character printed |
-    |---|---|---|
-    | 0 | string[1] | e |
-    | 1 | string[2] | l |
-    | 2 | string[3] | l |
-    | 3 | string[4] | o |
-    | 4 | string[5] | `\0` (nothing visible) |
+   | i | s points to | Character printed |
+   |---|---|---|
+   | 0 | string[1] | e |
+   | 1 | string[2] | l |
+   | 2 | string[3] | l |
+   | 3 | string[4] | o |
+   | 4 | string[5] | `\0` (nothing visible) |
 
-    - Visible output: `ello`.
-    - Two traps in one question — the embedded `\0` shortening `strlen`, and `*++s` skipping the first character.
-    - The program also omits `<stdio.h>` while calling `printf`, which a strict compiler would flag.
+   - Visible output: `ello`.
+   - Two traps in one question — the embedded `\0` shortening `strlen`, and `*++s` skipping the first character.
+   - The program also omits `<stdio.h>` while calling `printf`, which a strict compiler would flag.
 
 31. **After compilation and execution, what will be output in the following code:** *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 972 (ET: BUET)]*
 
 Answer: The question is `incomplete` — the code is not present. Common classes of behaviour such questions test are set out below.
 
-    Case 1 — the program does not compile
-    ```c
-       int main() {
-           int x = 10;
-           x = "hello";        // ERROR: assigning char* to int
-           return 0;
-       }
-    ```
-    ```
-       Output : COMPILATION ERROR — no output at all.
-       (common causes: missing semicolon, undeclared variable, type
-       mismatch, missing header, wrong argument count.)
-    ```
+   Case 1 — the program does not compile
+   ```c
+      int main() {
+          int x = 10;
+          x = "hello";        // ERROR: assigning char* to int
+          return 0;
+      }
+   ```
+   ```
+      Output : COMPILATION ERROR — no output at all.
+      (common causes: missing semicolon, undeclared variable, type
+      mismatch, missing header, wrong argument count.)
+   ```
 
-    Case 2 — it compiles but the behaviour is undefined
-    ```c
-       int main() {
-           int a[5];
-           printf("%d", a[10]);      // out of bounds
-           int *p;
-           printf("%d", *p);         // uninitialised pointer
-           return 0;
-       }
-    ```
-    ```
-       Output : UNDEFINED — garbage, a crash, or apparent success; the
-       standard imposes no requirement.
-    ```
+   Case 2 — it compiles but the behaviour is undefined
+   ```c
+      int main() {
+          int a[5];
+          printf("%d", a[10]);      // out of bounds
+          int *p;
+          printf("%d", *p);         // uninitialised pointer
+          return 0;
+      }
+   ```
+   ```
+      Output : UNDEFINED — garbage, a crash, or apparent success; the
+      standard imposes no requirement.
+   ```
 
-    Case 3 — it compiles with a warning and prints something surprising
-    ```c
-       int main() {
-           float f = 3.14;
-           printf("%d", f);          // WRONG specifier for a float
-           return 0;
-       }
-    ```
-    ```
-       Output : garbage — %d reads 4 bytes as an int, but a float argument
-       is passed differently (promoted to double).
-    ```
+   Case 3 — it compiles with a warning and prints something surprising
+   ```c
+      int main() {
+          float f = 3.14;
+          printf("%d", f);          // WRONG specifier for a float
+          return 0;
+      }
+   ```
+   ```
+      Output : garbage — %d reads 4 bytes as an int, but a float argument
+      is passed differently (promoted to double).
+   ```
 
-    Case 4 — it works, and the trick is in the logic
-    ```c
-       int main() {
-           int i = 0;
-           while (i++ < 3)
-               printf("%d ", i);
-           return 0;
-       }
-    ```
-    ```
-       Output : 1 2 3
-       (i++ < 3 compares the CURRENT value then increments: i goes
-       0->1->2->3, printing after each step; loop stops when 3<3 is false.)
-    ```
+   Case 4 — it works, and the trick is in the logic
+   ```c
+      int main() {
+          int i = 0;
+          while (i++ < 3)
+              printf("%d ", i);
+          return 0;
+      }
+   ```
+   ```
+      Output : 1 2 3
+      (i++ < 3 compares the CURRENT value then increments: i goes
+      0->1->2->3, printing after each step; loop stops when 3<3 is false.)
+   ```
 
-    Case 5 — a runtime error
-    ```c
-       int main() {
-           int a = 10, b = 0;
-           printf("%d", a / b);      // division by zero
-           return 0;
-       }
-    ```
-    ```
-       Output : the program compiles, then crashes.
-       On Linux : "Floating point exception (core dumped)"
-    ```
+   Case 5 — a runtime error
+   ```c
+      int main() {
+          int a = 10, b = 0;
+          printf("%d", a / b);      // division by zero
+          return 0;
+      }
+   ```
+   ```
+      Output : the program compiles, then crashes.
+      On Linux : "Floating point exception (core dumped)"
+   ```
 
-    The stages a C program passes through
-    ```
-       source.c
-          |  PREPROCESSOR   - expands #include and #define
-          v
-       source.i
-          |  COMPILER       - checks syntax and types, produces assembly
-          v
-       source.s
-          |  ASSEMBLER      - produces machine code
-          v
-       source.o
-          |  LINKER         - joins the object files and libraries
-          v
-       a.out                - the executable
-    ```
-    ```
-       A syntax or type fault is caught by the COMPILER  -> no executable
-       A missing function body is caught by the LINKER   -> no executable
-       A bad pointer is caught at RUN TIME, or not at all
-    ```
+   The stages a C program passes through
+   ```
+      source.c
+         |  PREPROCESSOR   - expands #include and #define
+         v
+      source.i
+         |  COMPILER       - checks syntax and types, produces assembly
+         v
+      source.s
+         |  ASSEMBLER      - produces machine code
+         v
+      source.o
+         |  LINKER         - joins the object files and libraries
+         v
+      a.out                - the executable
+   ```
+   ```
+      A syntax or type fault is caught by the COMPILER  -> no executable
+      A missing function body is caught by the LINKER   -> no executable
+      A bad pointer is caught at RUN TIME, or not at all
+   ```
 
-    - Habit: first ask does it compile, then is any behaviour undefined, and only then trace the logic — many such snippets are designed so the answer is "compilation error", not a value.
+   - Habit: first ask does it compile, then is any behaviour undefined, and only then trace the logic — many such snippets are designed so the answer is "compilation error", not a value.
 
 32. **Write down the output of following program:** *[NACTAR Assistant Instructor (ICT) 2020 compact it 991 (ET: N/A)]*
 
 Answer: The question is `incomplete` — the program is not present. The programs that appear most often in this position are traced below.
 
-    Program type 1 — nested loop pattern
-    ```c
-    #include <stdio.h>
-    int main() {
-        int i, j;
-        for (i = 1; i <= 4; i++) {
-            for (j = 1; j <= i; j++)
-                printf("%d ", j);
-            printf("\n");
-        }
-        return 0;
-    }
-    ```
-    ```
-       Output :
-       1
-       1 2
-       1 2 3
-       1 2 3 4
-    ```
+   Program type 1 — nested loop pattern
+   ```c
+   #include <stdio.h>
+   int main() {
+       int i, j;
+       for (i = 1; i <= 4; i++) {
+           for (j = 1; j <= i; j++)
+               printf("%d ", j);
+           printf("\n");
+       }
+       return 0;
+   }
+   ```
+   ```
+      Output :
+      1
+      1 2
+      1 2 3
+      1 2 3 4
+   ```
 
-    Program type 2 — recursion
-    ```c
-    #include <stdio.h>
-    int fact(int n) {
-        if (n <= 1) return 1;
-        return n * fact(n - 1);
-    }
-    int main() {
-        printf("%d", fact(5));
-        return 0;
-    }
-    ```
-    ```
-       Output : 120   (5*4*3*2*1 = 120, unwinding from fact(1) up)
-    ```
+   Program type 2 — recursion
+   ```c
+   #include <stdio.h>
+   int fact(int n) {
+       if (n <= 1) return 1;
+       return n * fact(n - 1);
+   }
+   int main() {
+       printf("%d", fact(5));
+       return 0;
+   }
+   ```
+   ```
+      Output : 120   (5*4*3*2*1 = 120, unwinding from fact(1) up)
+   ```
 
-    Program type 3 — array and pointer
-    ```c
-    #include <stdio.h>
-    int main() {
-        int a[] = {10, 20, 30, 40, 50};
-        int *p = a;
-        printf("%d %d %d %d", *p, *(p+1), *(p+4), p[2]);
-        return 0;
-    }
-    ```
-    ```
-       Output : 10 20 50 30
-    ```
+   Program type 3 — array and pointer
+   ```c
+   #include <stdio.h>
+   int main() {
+       int a[] = {10, 20, 30, 40, 50};
+       int *p = a;
+       printf("%d %d %d %d", *p, *(p+1), *(p+4), p[2]);
+       return 0;
+   }
+   ```
+   ```
+      Output : 10 20 50 30
+   ```
 
-    Program type 4 — string reversal
-    ```c
-    #include <stdio.h>
-    #include <string.h>
-    int main() {
-        char s[] = "BANGLADESH";
-        int i, n = strlen(s);
-        for (i = n - 1; i >= 0; i--)
-            printf("%c", s[i]);
-        return 0;
-    }
-    ```
-    ```
-       Output : HSEDALGNAB
-    ```
+   Program type 4 — string reversal
+   ```c
+   #include <stdio.h>
+   #include <string.h>
+   int main() {
+       char s[] = "BANGLADESH";
+       int i, n = strlen(s);
+       for (i = n - 1; i >= 0; i--)
+           printf("%c", s[i]);
+       return 0;
+   }
+   ```
+   ```
+      Output : HSEDALGNAB
+   ```
 
-    Program type 5 — swap by pointer, versus swap by value
-    ```c
-    #include <stdio.h>
-    void swapVal(int a, int b)   { int t = a; a = b; b = t; }
-    void swapRef(int *a, int *b) { int t = *a; *a = *b; *b = t; }
+   Program type 5 — swap by pointer, versus swap by value
+   ```c
+   #include <stdio.h>
+   void swapVal(int a, int b)   { int t = a; a = b; b = t; }
+   void swapRef(int *a, int *b) { int t = *a; *a = *b; *b = t; }
 
-    int main() {
-        int x = 10, y = 20;
-        swapVal(x, y);
-        printf("%d %d | ", x, y);      // 10 20 - UNCHANGED
-        swapRef(&x, &y);
-        printf("%d %d", x, y);         // 20 10 - swapped
-        return 0;
-    }
-    ```
-    ```
-       Output : 10 20 | 20 10
-       (C passes by value: swapVal only changes its own copies; swapRef
-       takes addresses, so it modifies the caller's variables.)
-    ```
+   int main() {
+       int x = 10, y = 20;
+       swapVal(x, y);
+       printf("%d %d | ", x, y);      // 10 20 - UNCHANGED
+       swapRef(&x, &y);
+       printf("%d %d", x, y);         // 20 10 - swapped
+       return 0;
+   }
+   ```
+   ```
+      Output : 10 20 | 20 10
+      (C passes by value: swapVal only changes its own copies; swapRef
+      takes addresses, so it modifies the caller's variables.)
+   ```
 
-    Program type 6 — Fibonacci
-    ```c
-    #include <stdio.h>
-    int main() {
-        int a = 0, b = 1, c, i;
-        printf("%d %d ", a, b);
-        for (i = 3; i <= 8; i++) {
-            c = a + b;
-            printf("%d ", c);
-            a = b; b = c;
-        }
-        return 0;
-    }
-    ```
-    ```
-       Output : 0 1 1 2 3 5 8 13
-    ```
+   Program type 6 — Fibonacci
+   ```c
+   #include <stdio.h>
+   int main() {
+       int a = 0, b = 1, c, i;
+       printf("%d %d ", a, b);
+       for (i = 3; i <= 8; i++) {
+           c = a + b;
+           printf("%d ", c);
+           a = b; b = c;
+       }
+       return 0;
+   }
+   ```
+   ```
+      Output : 0 1 1 2 3 5 8 13
+   ```
 
-    - The method for any such question: `keep a running table of every variable`, update it line by line, and write down exactly what each `printf` emits, including whether it ends with a newline. Most marks are lost by forgetting integer truncation or by mis-tracing a prefix versus postfix increment.
+   - The method for any such question: `keep a running table of every variable`, update it line by line, and write down exactly what each `printf` emits, including whether it ends with a newline. Most marks are lost by forgetting integer truncation or by mis-tracing a prefix versus postfix increment.
 
 33. **What will be the output in C and java code? (i) C program:** *[Combined 4 Banks Assistant Programmer 2020 compact it 1003 (ET: DU)]*
 
 Answer: The question is `incomplete` — the actual C/Java code was not captured. The comparison it is testing is set out below.
 
-    Case 1 — integer division
-    ```c
-       /* C */
-       printf("%d", 5/2);          // 2
-       printf("%f", 5/2.0);        // 2.500000
-    ```
-    ```java
-       // Java
-       System.out.println(5/2);    // 2
-       System.out.println(5/2.0);  // 2.5
-    ```
-    - Both truncate; Java prints `2.5`, C prints `2.500000` (`%f` defaults to six decimals).
+   Case 1 — integer division
+   ```c
+      /* C */
+      printf("%d", 5/2);          // 2
+      printf("%f", 5/2.0);        // 2.500000
+   ```
+   ```java
+      // Java
+      System.out.println(5/2);    // 2
+      System.out.println(5/2.0);  // 2.5
+   ```
+   - Both truncate; Java prints `2.5`, C prints `2.500000` (`%f` defaults to six decimals).
 
-    Case 2 — array size
-    ```c
-       /* C */
-       int a[5] = {1,2,3,4,5};
-       printf("%lu", sizeof(a)/sizeof(a[0]));   // 5
-    ```
-    ```java
-       // Java
-       int[] a = {1,2,3,4,5};
-       System.out.println(a.length);            // 5
-    ```
-    - C computes size via `sizeof`; Java stores `.length` and bounds-checks every access.
+   Case 2 — array size
+   ```c
+      /* C */
+      int a[5] = {1,2,3,4,5};
+      printf("%lu", sizeof(a)/sizeof(a[0]));   // 5
+   ```
+   ```java
+      // Java
+      int[] a = {1,2,3,4,5};
+      System.out.println(a.length);            // 5
+   ```
+   - C computes size via `sizeof`; Java stores `.length` and bounds-checks every access.
 
-    Case 3 — out-of-bounds access
-    ```c
-       /* C */
-       int a[5];
-       printf("%d", a[10]);        // UNDEFINED - garbage or a crash
-    ```
-    ```java
-       // Java
-       int[] a = new int[5];
-       System.out.println(a[10]);  // ArrayIndexOutOfBoundsException
-    ```
-    - This is the sharpest difference: C does not check, Java always does.
+   Case 3 — out-of-bounds access
+   ```c
+      /* C */
+      int a[5];
+      printf("%d", a[10]);        // UNDEFINED - garbage or a crash
+   ```
+   ```java
+      // Java
+      int[] a = new int[5];
+      System.out.println(a[10]);  // ArrayIndexOutOfBoundsException
+   ```
+   - This is the sharpest difference: C does not check, Java always does.
 
-    Case 4 — string comparison
-    ```c
-       /* C */
-       char s1[] = "test", s2[] = "test";
-       printf("%d", s1 == s2);          // 0 - two different addresses
-       printf("%d", strcmp(s1,s2));     // 0 - contents are equal
-    ```
-    ```java
-       // Java
-       String s1 = "test", s2 = "test";
-       System.out.println(s1 == s2);        // true  - both from the string pool
-       String s3 = new String("test");
-       System.out.println(s1 == s3);        // false - a new heap object
-       System.out.println(s1.equals(s3));   // true
-    ```
+   Case 4 — string comparison
+   ```c
+      /* C */
+      char s1[] = "test", s2[] = "test";
+      printf("%d", s1 == s2);          // 0 - two different addresses
+      printf("%d", strcmp(s1,s2));     // 0 - contents are equal
+   ```
+   ```java
+      // Java
+      String s1 = "test", s2 = "test";
+      System.out.println(s1 == s2);        // true  - both from the string pool
+      String s3 = new String("test");
+      System.out.println(s1 == s3);        // false - a new heap object
+      System.out.println(s1.equals(s3));   // true
+   ```
 
-    Case 5 — uninitialised variables
-    ```c
-       /* C */
-       int x;
-       printf("%d", x);            // GARBAGE - undefined
-    ```
-    ```java
-       // Java
-       int x;
-       System.out.println(x);      // COMPILE ERROR: variable x might not
-                                   // have been initialized
-    ```
-    - Java fields auto zero-initialise; locals must be assigned before use, enforced by the compiler.
+   Case 5 — uninitialised variables
+   ```c
+      /* C */
+      int x;
+      printf("%d", x);            // GARBAGE - undefined
+   ```
+   ```java
+      // Java
+      int x;
+      System.out.println(x);      // COMPILE ERROR: variable x might not
+                                  // have been initialized
+   ```
+   - Java fields auto zero-initialise; locals must be assigned before use, enforced by the compiler.
 
-    Case 6 — integer overflow
-    ```c
-       /* C */
-       int x = 2147483647;
-       printf("%d", x + 1);        // -2147483648 (implementation defined
-                                   // for signed overflow - undefined by the standard)
-    ```
-    ```java
-       // Java
-       int x = 2147483647;
-       System.out.println(x + 1);  // -2147483648 - DEFINED to wrap around
-    ```
+   Case 6 — integer overflow
+   ```c
+      /* C */
+      int x = 2147483647;
+      printf("%d", x + 1);        // -2147483648 (implementation defined
+                                  // for signed overflow - undefined by the standard)
+   ```
+   ```java
+      // Java
+      int x = 2147483647;
+      System.out.println(x + 1);  // -2147483648 - DEFINED to wrap around
+   ```
 
-    Summary of the differences these questions test
+   Summary of the differences these questions test
 
-    | Point | C | Java |
-    |---|---|---|
-    | Array bounds checked | `No` | `Yes` — throws an exception |
-    | Pointers | Yes | No — references only |
-    | Memory management | Manual `malloc` / `free` | Garbage collector |
-    | Uninitialised local | Garbage value | Compile error |
-    | String comparison | `strcmp` | `.equals()`, not `==` |
-    | Integer overflow | Undefined for signed | Defined to wrap |
-    | `sizeof` | Yes | No — use `.length` |
-    | Output | `printf` with format specifiers | `System.out.println` |
-    | Platform | Compiled to machine code | Compiled to bytecode, runs on the JVM |
+   | Point | C | Java |
+   |---|---|---|
+   | Array bounds checked | `No` | `Yes` — throws an exception |
+   | Pointers | Yes | No — references only |
+   | Memory management | Manual `malloc` / `free` | Garbage collector |
+   | Uninitialised local | Garbage value | Compile error |
+   | String comparison | `strcmp` | `.equals()`, not `==` |
+   | Integer overflow | Undefined for signed | Defined to wrap |
+   | `sizeof` | Yes | No — use `.length` |
+   | Output | `printf` with format specifiers | `System.out.println` |
+   | Platform | Compiled to machine code | Compiled to bytecode, runs on the JVM |
 
-    - Rule of thumb: `C trusts the programmer and checks nothing at run time; Java checks everything and throws instead of corrupting memory`.
+   - Rule of thumb: `C trusts the programmer and checks nothing at run time; Java checks everything and throws instead of corrupting memory`.
 
 34. **a) Using Pseudocode give an example of run time error.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1035-1036 (ET: BUET)]*
 
 Answer: A run-time error is an error that the compiler cannot detect. The program compiles successfully but fails or crashes while it is running.
 
-    Example 1 — division by zero
-    ```
-    BEGIN
-        READ a
-        READ b
-        result = a / b        // crashes when b = 0
-        PRINT result
-    END
-    ```
-    - The syntax is perfectly valid, so compilation succeeds. But if the user enters `b = 0`, the program crashes with a divide-by-zero error at run time.
+   Example 1 — division by zero
+   ```
+   BEGIN
+       READ a
+       READ b
+       result = a / b        // crashes when b = 0
+       PRINT result
+   END
+   ```
+   - The syntax is perfectly valid, so compilation succeeds. But if the user enters `b = 0`, the program crashes with a divide-by-zero error at run time.
 
-    Example 2 — array index out of bounds
-    ```
-    BEGIN
-        DECLARE arr[5]
-        FOR i = 0 TO 5 DO      // should be 0 TO 4
-            arr[i] = i
-        END FOR
-    END
-    ```
-    - Writing to `arr[5]` touches memory outside the array and causes a segmentation fault or silent corruption.
+   Example 2 — array index out of bounds
+   ```
+   BEGIN
+       DECLARE arr[5]
+       FOR i = 0 TO 5 DO      // should be 0 TO 4
+           arr[i] = i
+       END FOR
+   END
+   ```
+   - Writing to `arr[5]` touches memory outside the array and causes a segmentation fault or silent corruption.
 
-    Example 3 — null pointer dereference
-    ```
-    BEGIN
-        SET ptr = NULL
-        PRINT value at ptr     // crashes here
-    END
-    ```
+   Example 3 — null pointer dereference
+   ```
+   BEGIN
+       SET ptr = NULL
+       PRINT value at ptr     // crashes here
+   END
+   ```
 
-    Types of errors compared
+   Types of errors compared
 
-    | Error type | When detected | Example |
-    |---|---|---|
-    | Syntax error | Compile time | Missing semicolon |
-    | Semantic error | Compile time | Assigning a string to an int |
-    | Run-time error | While running | Division by zero, array overflow |
-    | Logical error | Never — the result is just wrong | Using `+` instead of `-` |
+   | Error type | When detected | Example |
+   |---|---|---|
+   | Syntax error | Compile time | Missing semicolon |
+   | Semantic error | Compile time | Assigning a string to an int |
+   | Run-time error | While running | Division by zero, array overflow |
+   | Logical error | Never — the result is just wrong | Using `+` instead of `-` |
 
-    - Run-time errors are handled with input validation, bounds checking, and exception handling (`try...catch` in languages that support it).
+   - Run-time errors are handled with input validation, bounds checking, and exception handling (`try...catch` in languages that support it).
 
 35. **Find the Output:** *[Sundharban Gas Assistant Programmer 2020 compact it 1047 (ET: N/A)]*
 
 Answer: The question is `incomplete` — the code is not present. Common snippets in this position are traced below.
 
-    Snippet 1 — prefix and postfix in one expression
-    ```c
-       int i = 10;
-       printf("%d %d %d", i++, ++i, i);
-    ```
-    ```
-       Output : UNDEFINED BEHAVIOUR.
-       ('i' is modified more than once between sequence points, and printf's
-       argument evaluation order is unspecified — the correct exam answer
-       is "undefined", not a number.)
-    ```
+   Snippet 1 — prefix and postfix in one expression
+   ```c
+      int i = 10;
+      printf("%d %d %d", i++, ++i, i);
+   ```
+   ```
+      Output : UNDEFINED BEHAVIOUR.
+      ('i' is modified more than once between sequence points, and printf's
+      argument evaluation order is unspecified — the correct exam answer
+      is "undefined", not a number.)
+   ```
 
-    Snippet 2 — the comma operator
-    ```c
-       int x = (1, 2, 3);
-       printf("%d", x);            // 3 - the comma operator yields the LAST value
+   Snippet 2 — the comma operator
+   ```c
+      int x = (1, 2, 3);
+      printf("%d", x);            // 3 - the comma operator yields the LAST value
 
-       int a = 5, b;
-       b = (a++, a+10);
-       printf("%d %d", a, b);      // 6 16
-    ```
+      int a = 5, b;
+      b = (a++, a+10);
+      printf("%d %d", a, b);      // 6 16
+   ```
 
-    Snippet 3 — pointer to a string literal
-    ```c
-       char *s = "hello";
-       printf("%c ", *s);          // h
-       printf("%c ", *(s+4));      // o
-       printf("%s ", s+2);         // llo
-       printf("%lu", strlen(s));   // 5
-    ```
-    ```
-       Output : h o llo 5
-    ```
+   Snippet 3 — pointer to a string literal
+   ```c
+      char *s = "hello";
+      printf("%c ", *s);          // h
+      printf("%c ", *(s+4));      // o
+      printf("%s ", s+2);         // llo
+      printf("%lu", strlen(s));   // 5
+   ```
+   ```
+      Output : h o llo 5
+   ```
 
-    Snippet 4 — the dangling else
-    ```c
-       int a = 5, b = 10;
-       if (a > 3)
-           if (b > 20)
-               printf("A");
-       else
-           printf("B");
-    ```
-    ```
-       Output : B
-       (else binds to the NEAREST unmatched if — the inner one, not the
-       outer one the indentation suggests. a>3 is true, b>20 is false, so
-       the inner else runs. Indentation means nothing to the compiler.)
-    ```
+   Snippet 4 — the dangling else
+   ```c
+      int a = 5, b = 10;
+      if (a > 3)
+          if (b > 20)
+              printf("A");
+      else
+          printf("B");
+   ```
+   ```
+      Output : B
+      (else binds to the NEAREST unmatched if — the inner one, not the
+      outer one the indentation suggests. a>3 is true, b>20 is false, so
+      the inner else runs. Indentation means nothing to the compiler.)
+   ```
 
-    Snippet 5 — the size of things
-    ```c
-       printf("%lu ", sizeof(int));        // 4
-       printf("%lu ", sizeof(char));       // 1 , always
-       printf("%lu ", sizeof(double));     // 8
-       printf("%lu ", sizeof("abc"));      // 4 - three characters plus '\0'
-       printf("%lu", sizeof('a'));         // 4 in C - a character constant
-                                           //   has type int
-    ```
-    ```
-       Output : 4 1 8 4 4
-    ```
+   Snippet 5 — the size of things
+   ```c
+      printf("%lu ", sizeof(int));        // 4
+      printf("%lu ", sizeof(char));       // 1 , always
+      printf("%lu ", sizeof(double));     // 8
+      printf("%lu ", sizeof("abc"));      // 4 - three characters plus '\0'
+      printf("%lu", sizeof('a'));         // 4 in C - a character constant
+                                          //   has type int
+   ```
+   ```
+      Output : 4 1 8 4 4
+   ```
 
-    Snippet 6 — a do-while loop
-    ```c
-       int i = 10;
-       do {
-           printf("%d ", i);
-           i++;
-       } while (i < 5);
-    ```
-    ```
-       Output : 10
-       (do-while always runs its body once before testing the condition.)
-    ```
+   Snippet 6 — a do-while loop
+   ```c
+      int i = 10;
+      do {
+          printf("%d ", i);
+          i++;
+      } while (i < 5);
+   ```
+   ```
+      Output : 10
+      (do-while always runs its body once before testing the condition.)
+   ```
 
-    Snippet 7 — bitwise operators
-    ```c
-       int a = 12, b = 10;              // 1100 and 1010 in binary
-       printf("%d ", a & b);            // 8   -> 1000
-       printf("%d ", a | b);            // 14  -> 1110
-       printf("%d ", a ^ b);            // 6   -> 0110
-       printf("%d ", a << 1);           // 24  - shift left = multiply by 2
-       printf("%d", a >> 1);            // 6   - shift right = divide by 2
-    ```
-    ```
-       Output : 8 14 6 24 6
-    ```
+   Snippet 7 — bitwise operators
+   ```c
+      int a = 12, b = 10;              // 1100 and 1010 in binary
+      printf("%d ", a & b);            // 8   -> 1000
+      printf("%d ", a | b);            // 14  -> 1110
+      printf("%d ", a ^ b);            // 6   -> 0110
+      printf("%d ", a << 1);           // 24  - shift left = multiply by 2
+      printf("%d", a >> 1);            // 6   - shift right = divide by 2
+   ```
+   ```
+      Output : 8 14 6 24 6
+   ```
 
-    - Method: keep a variable table updated after each statement; check for undefined behaviour, integer truncation, and format-specifier mismatches.
+   - Method: keep a variable table updated after each statement; check for undefined behaviour, integer truncation, and format-specifier mismatches.
 
 36. **Find the error of given code** *[Combined 5 Banks Assistant Maintenance Engineer 2019 compact it 1055 (ET: AUST)]*
 ```c
@@ -11491,33 +11491,33 @@ For(i=100; i<=0; --i)
     Printf("%d",i);
 ```
 
-    Answer: The code has both syntax errors and a logic error.
+   Answer: The code has both syntax errors and a logic error.
 
-    Syntax errors
-    - `Unsigned` should be lowercase `unsigned` — C keywords are case sensitive.
-    - `inti` is missing a space; it should be `int i`.
-    - The declaration has no terminating semicolon.
-    - `For` should be lowercase `for`.
-    - `Printf` should be lowercase `printf`.
+   Syntax errors
+   - `Unsigned` should be lowercase `unsigned` — C keywords are case sensitive.
+   - `inti` is missing a space; it should be `int i`.
+   - The declaration has no terminating semicolon.
+   - `For` should be lowercase `for`.
+   - `Printf` should be lowercase `printf`.
 
-    Logic error
-    - The condition is `i <= 0` while `i` starts at 100, so the condition is false immediately and the loop body never runs. It should be `i >= 0` or `i > 0`.
+   Logic error
+   - The condition is `i <= 0` while `i` starts at 100, so the condition is false immediately and the loop body never runs. It should be `i >= 0` or `i > 0`.
 
-    A second, subtler trap
-    - If the condition were corrected to `i >= 0` with an `unsigned int`, the loop would become infinite. An unsigned value can never be negative, so after `i = 0` the decrement wraps around to a huge positive number and `i >= 0` stays true forever.
-    - Either use a signed `int` with `i >= 0`, or keep `unsigned` and write `i > 0`.
+   A second, subtler trap
+   - If the condition were corrected to `i >= 0` with an `unsigned int`, the loop would become infinite. An unsigned value can never be negative, so after `i = 0` the decrement wraps around to a huge positive number and `i >= 0` stays true forever.
+   - Either use a signed `int` with `i >= 0`, or keep `unsigned` and write `i > 0`.
 
-    Corrected version
-    ```c
-    #include <stdio.h>
-    int main(void) {
-        unsigned int i;
-        for (i = 100; i > 0; --i)
-            printf("%d ", i);
-        return 0;
-    }
-    ```
-    - This prints 100 down to 1.
+   Corrected version
+   ```c
+   #include <stdio.h>
+   int main(void) {
+       unsigned int i;
+       for (i = 100; i > 0; --i)
+           printf("%d ", i);
+       return 0;
+   }
+   ```
+   - This prints 100 down to 1.
 
 37. **What is the output of following code?** *[Bangladesh Competition Commission Programmer 2019 compact it 1062 (ET: DU)]*
 ```c
@@ -11632,23 +11632,23 @@ void main() {
 }
 ```
 
-    Answer: Output is `97 98 112 113 120 `.
+   Answer: Output is `97 98 112 113 120 `.
 
-    Explanation
-    - `N - 2 = 5`, so the loop runs for `i = 0` to `4` — exactly the five characters of `"abpqx"`.
-    - `%d` prints the ASCII code of the character, not the character itself.
-    - Both `str[i]++` and `str[i]--` are post-operators, so the ORIGINAL value is printed and the change happens afterwards. That means the increment or decrement has no effect on what is displayed.
+   Explanation
+   - `N - 2 = 5`, so the loop runs for `i = 0` to `4` — exactly the five characters of `"abpqx"`.
+   - `%d` prints the ASCII code of the character, not the character itself.
+   - Both `str[i]++` and `str[i]--` are post-operators, so the ORIGINAL value is printed and the change happens afterwards. That means the increment or decrement has no effect on what is displayed.
 
-    | i | i % 2 | Operation | Character | ASCII printed | Value after |
-    |---|---|---|---|---|---|
-    | 0 | 0 (false) | `str[0]--` | 'a' | 97 | 96 |
-    | 1 | 1 (true) | `str[1]++` | 'b' | 98 | 99 |
-    | 2 | 0 | `str[2]--` | 'p' | 112 | 111 |
-    | 3 | 1 | `str[3]++` | 'q' | 113 | 114 |
-    | 4 | 0 | `str[4]--` | 'x' | 120 | 119 |
+   | i | i % 2 | Operation | Character | ASCII printed | Value after |
+   |---|---|---|---|---|---|
+   | 0 | 0 (false) | `str[0]--` | 'a' | 97 | 96 |
+   | 1 | 1 (true) | `str[1]++` | 'b' | 98 | 99 |
+   | 2 | 0 | `str[2]--` | 'p' | 112 | 111 |
+   | 3 | 1 | `str[3]++` | 'q' | 113 | 114 |
+   | 4 | 0 | `str[4]--` | 'x' | 120 | 119 |
 
-    - Key ASCII values: `'a' = 97`, `'b' = 98`, `'p' = 112`, `'q' = 113`, `'x' = 120`.
-    - Had pre-operators been used (`++str[i]`), the modified values 98, 99, 111, 114, 119 would have been printed instead.
+   - Key ASCII values: `'a' = 97`, `'b' = 98`, `'p' = 112`, `'q' = 113`, `'x' = 120`.
+   - Had pre-operators been used (`++str[i]`), the modified values 98, 99, 111, 114, 119 would have been printed instead.
 
 39. **Find the output of the code:** *[DESCO Sub-Assistant Engineer (CSE) 2019 compact it 1120 (ET: BUET)]*
 ```c
@@ -11662,26 +11662,26 @@ void main() {
 }
 ```
 
-    Answer: Output is `30`.
+   Answer: Output is `30`.
 
-    Step 1 - value of y
-    - `y = 6 + 3*3/5` → `3*3 = 9`, then `9/5 = 1` (integer division), so `y = 6 + 1 = 7`.
+   Step 1 - value of y
+   - `y = 6 + 3*3/5` → `3*3 = 9`, then `9/5 = 1` (integer division), so `y = 6 + 1 = 7`.
 
-    Step 2 - macro substitution
-    - `#define` performs plain text replacement with no parentheses added, so `x*x` becomes:
-    - `9+2/4*3-2*4+(5-4)*3 * 9+2/4*3-2*4+(5-4)*3`
-    - Only the trailing `(5-4)*3` of the first copy and the leading `9` of the second copy actually multiply together.
+   Step 2 - macro substitution
+   - `#define` performs plain text replacement with no parentheses added, so `x*x` becomes:
+   - `9+2/4*3-2*4+(5-4)*3 * 9+2/4*3-2*4+(5-4)*3`
+   - Only the trailing `(5-4)*3` of the first copy and the leading `9` of the second copy actually multiply together.
 
-    Step 3 - evaluate
-    - `2/4 = 0`, so `2/4*3 = 0` in both copies.
-    - `(5-4)*3*9 = 1 × 3 × 9 = 27`
-    - Expression: `9 + 0 − 8 + 27 + 0 − 8 + 3 = 23`
-    - So `x*x = 23`.
+   Step 3 - evaluate
+   - `2/4 = 0`, so `2/4*3 = 0` in both copies.
+   - `(5-4)*3*9 = 1 × 3 × 9 = 27`
+   - Expression: `9 + 0 − 8 + 27 + 0 − 8 + 3 = 23`
+   - So `x*x = 23`.
 
-    Step 4 - final
-    - `i = 23 + 7 = 30`.
+   Step 4 - final
+   - `i = 23 + 7 = 30`.
 
-    - The lesson: a macro must be written as `#define x (9+2/4*3-2*4+(5-4)*3)`. With the parentheses, `x*x` would correctly be `(-2)*(-2) = 4` and `i` would be `11` instead.
+   - The lesson: a macro must be written as `#define x (9+2/4*3-2*4+(5-4)*3)`. With the parentheses, `x*x` would correctly be `(-2)*(-2) = 4` and `i` would be `11` instead.
 
 40. **What is the output of the following program?** *[NPCBL Junior Technical Engineer 2019 compact it 1148 (ET: BUET)]*
 ```c
@@ -11791,19 +11791,19 @@ while(i!=n) {
 }
 ```
 
-    Answer: Output is `012`.
+   Answer: Output is `012`.
 
-    Trace
+   Trace
 
-    | i | i != n ? | i == 3 ? | Printed | i after |
-    |---|---|---|---|---|
-    | 0 | 0 != 3, true | No | 0 | 1 |
-    | 1 | 1 != 3, true | No | 1 | 2 |
-    | 2 | 2 != 3, true | No | 2 | 3 |
-    | 3 | 3 != 3, false | — | — | loop ends |
+   | i | i != n ? | i == 3 ? | Printed | i after |
+   |---|---|---|---|---|
+   | 0 | 0 != 3, true | No | 0 | 1 |
+   | 1 | 1 != 3, true | No | 1 | 2 |
+   | 2 | 2 != 3, true | No | 2 | 3 |
+   | 3 | 3 != 3, false | — | — | loop ends |
 
-    - The `if (i == 3) continue;` line is dead code — the loop condition already stops the loop the moment `i` reaches 3, so `continue` is never reached.
-    - Had the condition been `i != 5`, the `continue` at `i == 3` would have skipped the `i++` as well and caused an infinite loop. That is the classic danger of `continue` inside a `while` loop.
+   - The `if (i == 3) continue;` line is dead code — the loop condition already stops the loop the moment `i` reaches 3, so `continue` is never reached.
+   - Had the condition been `i != 5`, the `continue` at `i == 3` would have skipped the `i++` as well and caused an infinite loop. That is the classic danger of `continue` inside a `while` loop.
 
 42. **Find the output of the following code:** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 compact it 1160-1161 (ET: BUET)]*
 ```c
@@ -11885,109 +11885,109 @@ while(i!=n) {
 
 Answer: The question is `incomplete` — the program is not present. The snippets that appear most often in this position are traced below.
 
-    Snippet 1 — recursion with a printed trace
-    ```c
-    #include <stdio.h>
-    void fun(int n) {
-        if (n > 0) {
-            printf("%d ", n);
-            fun(n - 1);
-            printf("%d ", n);       // printed on the way BACK UP
-        }
-    }
-    int main() { fun(3); return 0; }
-    ```
-    ```
-       Output : 3 2 1 1 2 3
-       (down: 3,2,1 before the recursive call; up: 1,2,3 after it returns.)
-    ```
+   Snippet 1 — recursion with a printed trace
+   ```c
+   #include <stdio.h>
+   void fun(int n) {
+       if (n > 0) {
+           printf("%d ", n);
+           fun(n - 1);
+           printf("%d ", n);       // printed on the way BACK UP
+       }
+   }
+   int main() { fun(3); return 0; }
+   ```
+   ```
+      Output : 3 2 1 1 2 3
+      (down: 3,2,1 before the recursive call; up: 1,2,3 after it returns.)
+   ```
 
-    Snippet 2 — a function that cannot swap
-    ```c
-    #include <stdio.h>
-    void swap(int a, int b) { int t = a; a = b; b = t; }
-    int main() {
-        int x = 5, y = 10;
-        swap(x, y);
-        printf("%d %d", x, y);
-        return 0;
-    }
-    ```
-    ```
-       Output : 5 10
-       (C passes by value: swap works on copies. Passing &x, &y with int*
-       params would fix it.)
-    ```
+   Snippet 2 — a function that cannot swap
+   ```c
+   #include <stdio.h>
+   void swap(int a, int b) { int t = a; a = b; b = t; }
+   int main() {
+       int x = 5, y = 10;
+       swap(x, y);
+       printf("%d %d", x, y);
+       return 0;
+   }
+   ```
+   ```
+      Output : 5 10
+      (C passes by value: swap works on copies. Passing &x, &y with int*
+      params would fix it.)
+   ```
 
-    Snippet 3 — array decay in a function
-    ```c
-    #include <stdio.h>
-    void f(int a[]) { printf("%lu ", sizeof(a)); }
-    int main() {
-        int a[10];
-        printf("%lu ", sizeof(a));      // 40
-        f(a);                            // 8 - a POINTER, not an array
-        return 0;
-    }
-    ```
-    ```
-       Output : 40 8
-       (an array decays to a pointer when passed to a function, so sizeof
-       inside f gives the pointer size, not the array size.)
-    ```
+   Snippet 3 — array decay in a function
+   ```c
+   #include <stdio.h>
+   void f(int a[]) { printf("%lu ", sizeof(a)); }
+   int main() {
+       int a[10];
+       printf("%lu ", sizeof(a));      // 40
+       f(a);                            // 8 - a POINTER, not an array
+       return 0;
+   }
+   ```
+   ```
+      Output : 40 8
+      (an array decays to a pointer when passed to a function, so sizeof
+      inside f gives the pointer size, not the array size.)
+   ```
 
-    Snippet 4 — static versus automatic storage
-    ```c
-    #include <stdio.h>
-    int counter() {
-        static int c = 0;
-        return ++c;
-    }
-    int main() {
-        printf("%d %d %d", counter(), counter(), counter());
-        return 0;
-    }
-    ```
-    ```
-       counter() returns 1, 2, 3 in call order, but printf's argument
-       evaluation order is unspecified in C - most compilers go right to
-       left, printing "3 2 1" (compiler dependent).
-    ```
+   Snippet 4 — static versus automatic storage
+   ```c
+   #include <stdio.h>
+   int counter() {
+       static int c = 0;
+       return ++c;
+   }
+   int main() {
+       printf("%d %d %d", counter(), counter(), counter());
+       return 0;
+   }
+   ```
+   ```
+      counter() returns 1, 2, 3 in call order, but printf's argument
+      evaluation order is unspecified in C - most compilers go right to
+      left, printing "3 2 1" (compiler dependent).
+   ```
 
-    Snippet 5 — the goto and label pattern
-    ```c
-    #include <stdio.h>
-    int main() {
-        int i = 0;
-        loop:
-            printf("%d ", i);
-            i++;
-            if (i < 5) goto loop;
-        return 0;
-    }
-    ```
-    ```
-       Output : 0 1 2 3 4
-    ```
+   Snippet 5 — the goto and label pattern
+   ```c
+   #include <stdio.h>
+   int main() {
+       int i = 0;
+       loop:
+           printf("%d ", i);
+           i++;
+           if (i < 5) goto loop;
+       return 0;
+   }
+   ```
+   ```
+      Output : 0 1 2 3 4
+   ```
 
-    Snippet 6 — the ternary operator chained
-    ```c
-    #include <stdio.h>
-    int main() {
-        int marks = 75;
-        char grade = marks >= 80 ? 'A' :
-                     marks >= 70 ? 'B' :
-                     marks >= 60 ? 'C' : 'F';
-        printf("%c", grade);
-        return 0;
-    }
-    ```
-    ```
-       Output : B
-       (ternary is right-associative: 75>=80 false, 75>=70 true -> 'B'.)
-    ```
+   Snippet 6 — the ternary operator chained
+   ```c
+   #include <stdio.h>
+   int main() {
+       int marks = 75;
+       char grade = marks >= 80 ? 'A' :
+                    marks >= 70 ? 'B' :
+                    marks >= 60 ? 'C' : 'F';
+       printf("%c", grade);
+       return 0;
+   }
+   ```
+   ```
+      Output : B
+      (ternary is right-associative: 75>=80 false, 75>=70 true -> 'B'.)
+   ```
 
-    - Method: trace line by line with a variable table; watch for undefined behaviour, integer truncation, and format-specifier mismatches.
+   - Method: trace line by line with a variable table; watch for undefined behaviour, integer truncation, and format-specifier mismatches.
 
 44. **Find the output of following program.** *[Palli Sanchay Bank Assistant Programmer 2018 compact it 1169 (ET: N/A)]*
    i)
@@ -12209,24 +12209,24 @@ int main() {
 }
 ```
 
-    Answer: Output is `0 0 1 3 1`.
+   Answer: Output is `0 0 1 3 1`.
 
-    Evaluation of `m = (i++ && j++ && k++) || l++`
-    - `i++` yields the old value `−1`. In C anything non-zero is true, so this is true, and `i` becomes `0`.
-    - `j++` yields `−1`, true, and `j` becomes `0`.
-    - `k++` yields `0`, which is false, and `k` becomes `1`. The `&&` chain is therefore false.
-    - `false || l++` still evaluates the right side. `l++` yields `2`, true, and `l` becomes `3`.
-    - `m = 1`.
+   Evaluation of `m = (i++ && j++ && k++) || l++`
+   - `i++` yields the old value `−1`. In C anything non-zero is true, so this is true, and `i` becomes `0`.
+   - `j++` yields `−1`, true, and `j` becomes `0`.
+   - `k++` yields `0`, which is false, and `k` becomes `1`. The `&&` chain is therefore false.
+   - `false || l++` still evaluates the right side. `l++` yields `2`, true, and `l` becomes `3`.
+   - `m = 1`.
 
-    | Variable | Final value |
-    |---|---|
-    | i | 0 |
-    | j | 0 |
-    | k | 1 |
-    | l | 3 |
-    | m | 1 |
+   | Variable | Final value |
+   |---|---|
+   | i | 0 |
+   | j | 0 |
+   | k | 1 |
+   | l | 3 |
+   | m | 1 |
 
-    - The two traps here: `−1` is true in C (only `0` is false), and post-increment yields the old value while still performing the increment.
+   - The two traps here: `−1` is true in C (only `0` is false), and post-increment yields the old value while still performing the increment.
 
 48. **Write output:** *[Jiban Bima Corporation Assistant Programmer 2018 compact it 1212 (ET: N/A)]*
 ```c
@@ -12257,26 +12257,26 @@ int main() {
 }
 ```
 
-    Answer: Output is `1 3 6 10 15 21 28 36 45 `.
+   Answer: Output is `1 3 6 10 15 21 28 36 45 `.
 
-    Why the values accumulate
-    - `total` is declared `static`, so it is initialised to 0 only once and keeps its value between calls. It is not recreated on each call the way an ordinary local variable would be.
-    - Each call therefore adds the new `i` to the running total from all previous calls.
+   Why the values accumulate
+   - `total` is declared `static`, so it is initialised to 0 only once and keeps its value between calls. It is not recreated on each call the way an ordinary local variable would be.
+   - Each call therefore adds the new `i` to the running total from all previous calls.
 
-    | Call | i | total before | total after | Printed |
-    |---|---|---|---|---|
-    | 1 | 1 | 0 | 1 | 1 |
-    | 2 | 2 | 1 | 3 | 3 |
-    | 3 | 3 | 3 | 6 | 6 |
-    | 4 | 4 | 6 | 10 | 10 |
-    | 5 | 5 | 10 | 15 | 15 |
-    | 6 | 6 | 15 | 21 | 21 |
-    | 7 | 7 | 21 | 28 | 28 |
-    | 8 | 8 | 28 | 36 | 36 |
-    | 9 | 9 | 36 | 45 | 45 |
+   | Call | i | total before | total after | Printed |
+   |---|---|---|---|---|
+   | 1 | 1 | 0 | 1 | 1 |
+   | 2 | 2 | 1 | 3 | 3 |
+   | 3 | 3 | 3 | 6 | 6 |
+   | 4 | 4 | 6 | 10 | 10 |
+   | 5 | 5 | 10 | 15 | 15 |
+   | 6 | 6 | 15 | 21 | 21 |
+   | 7 | 7 | 21 | 28 | 28 |
+   | 8 | 8 | 28 | 36 | 36 |
+   | 9 | 9 | 36 | 45 | 45 |
 
-    - These are the triangular numbers — the running sum `1+2+...+n`, which equals `n(n+1)/2`.
-    - Had `total` been a plain `int total = 0;`, it would have been reset on every call and the output would simply have been `1 2 3 4 5 6 7 8 9`.
+   - These are the triangular numbers — the running sum `1+2+...+n`, which equals `n(n+1)/2`.
+   - Had `total` been a plain `int total = 0;`, it would have been reset on every call and the output would simply have been `1 2 3 4 5 6 7 8 9`.
 
 49. **Write output:** *[Jiban Bima Corporation Assistant Programmer 2018 compact it 1212 (ET: N/A)]*
 ```c
@@ -12307,26 +12307,26 @@ int main() {
 }
 ```
 
-    Answer: Output is `1 3 6 10 15 21 28 36 45 `.
+   Answer: Output is `1 3 6 10 15 21 28 36 45 `.
 
-    Why the values accumulate
-    - `total` is declared `static`, so it is initialised to 0 only once and keeps its value between calls. It is not recreated on each call the way an ordinary local variable would be.
-    - Each call therefore adds the new `i` to the running total from all previous calls.
+   Why the values accumulate
+   - `total` is declared `static`, so it is initialised to 0 only once and keeps its value between calls. It is not recreated on each call the way an ordinary local variable would be.
+   - Each call therefore adds the new `i` to the running total from all previous calls.
 
-    | Call | i | total before | total after | Printed |
-    |---|---|---|---|---|
-    | 1 | 1 | 0 | 1 | 1 |
-    | 2 | 2 | 1 | 3 | 3 |
-    | 3 | 3 | 3 | 6 | 6 |
-    | 4 | 4 | 6 | 10 | 10 |
-    | 5 | 5 | 10 | 15 | 15 |
-    | 6 | 6 | 15 | 21 | 21 |
-    | 7 | 7 | 21 | 28 | 28 |
-    | 8 | 8 | 28 | 36 | 36 |
-    | 9 | 9 | 36 | 45 | 45 |
+   | Call | i | total before | total after | Printed |
+   |---|---|---|---|---|
+   | 1 | 1 | 0 | 1 | 1 |
+   | 2 | 2 | 1 | 3 | 3 |
+   | 3 | 3 | 3 | 6 | 6 |
+   | 4 | 4 | 6 | 10 | 10 |
+   | 5 | 5 | 10 | 15 | 15 |
+   | 6 | 6 | 15 | 21 | 21 |
+   | 7 | 7 | 21 | 28 | 28 |
+   | 8 | 8 | 28 | 36 | 36 |
+   | 9 | 9 | 36 | 45 | 45 |
 
-    - These are the triangular numbers — the running sum `1+2+...+n`, which equals `n(n+1)/2`.
-    - Had `total` been a plain `int total = 0;`, it would have been reset on every call and the output would simply have been `1 2 3 4 5 6 7 8 9`.
+   - These are the triangular numbers — the running sum `1+2+...+n`, which equals `n(n+1)/2`.
+   - Had `total` been a plain `int total = 0;`, it would have been reset on every call and the output would simply have been `1 2 3 4 5 6 7 8 9`.
 
 50. **Find output:** *[NWPGCL Assistant Engineer (CSE) 2018 compact it 1213 (ET: N/A)]*
 ```cpp
@@ -12339,21 +12339,21 @@ int main() {
 }
 ```
 
-    Answer: The program does not compile as written.
+   Answer: The program does not compile as written.
 
-    Compilation error
-    - `cout` is a C++ stream object declared in `<iostream>`, but only `<stdio.h>` is included and there is no `using namespace std;`.
-    - The compiler reports `'cout' was not declared in this scope`.
+   Compilation error
+   - `cout` is a C++ stream object declared in `<iostream>`, but only `<stdio.h>` is included and there is no `using namespace std;`.
+   - The compiler reports `'cout' was not declared in this scope`.
 
-    Output if the headers are fixed
-    - Correcting the includes and adding parentheses, the intended code is `cout << (++i || ++j && ++k);` followed by `cout << i << j << k;`.
-    - Precedence: `&&` binds tighter than `||`, so the expression is `++i || (++j && ++k)`.
-    - `++i` makes `i = 2`, which is true. Because `||` short-circuits, the right-hand side is never evaluated at all.
-    - So `j` and `k` remain `1`.
-    - First `cout` prints `1` (the boolean result), then the second prints `211`.
-    - Full output: `1211`.
+   Output if the headers are fixed
+   - Correcting the includes and adding parentheses, the intended code is `cout << (++i || ++j && ++k);` followed by `cout << i << j << k;`.
+   - Precedence: `&&` binds tighter than `||`, so the expression is `++i || (++j && ++k)`.
+   - `++i` makes `i = 2`, which is true. Because `||` short-circuits, the right-hand side is never evaluated at all.
+   - So `j` and `k` remain `1`.
+   - First `cout` prints `1` (the boolean result), then the second prints `211`.
+   - Full output: `1211`.
 
-    - A second subtlety: without parentheses, `cout << ++i || ...` would actually parse as `(cout << ++i) || ...` because `<<` binds tighter than `||`. That is why the parentheses matter.
+   - A second subtlety: without parentheses, `cout << ++i || ...` would actually parse as `(cout << ++i) || ...` because `<<` binds tighter than `||`. That is why the parentheses matter.
 
 51. **Find the mistake in the following program and write it correct form.** *[Investment Corporation Bangladesh Assistant Programmer 2017 compact it 1216 (ET: N/A)]*
 ```c
@@ -12363,28 +12363,28 @@ printf("%d",i);
 return 0;
 ```
 
-    Answer:
+   Answer:
 
-    Mistakes found
-    - Logic error — the condition `i <= 0` is false at the very start, since `i` begins at 100. The loop body never executes, so nothing is printed. It should be `i > 0`.
-    - The unsigned trap — if the condition were written as `i >= 0`, the loop would run forever. An `unsigned int` can never be negative, so after `i` reaches 0 the `--i` wraps around to 4,294,967,295 and the condition stays true.
-    - Format specifier mismatch — `%d` prints a signed int. For an `unsigned int` the correct specifier is `%u`.
-    - The code has no `#include <stdio.h>` and no `main()` function, so `printf` is undeclared and `return 0;` sits outside any function.
+   Mistakes found
+   - Logic error — the condition `i <= 0` is false at the very start, since `i` begins at 100. The loop body never executes, so nothing is printed. It should be `i > 0`.
+   - The unsigned trap — if the condition were written as `i >= 0`, the loop would run forever. An `unsigned int` can never be negative, so after `i` reaches 0 the `--i` wraps around to 4,294,967,295 and the condition stays true.
+   - Format specifier mismatch — `%d` prints a signed int. For an `unsigned int` the correct specifier is `%u`.
+   - The code has no `#include <stdio.h>` and no `main()` function, so `printf` is undeclared and `return 0;` sits outside any function.
 
-    Corrected form
-    ```c
-    #include <stdio.h>
+   Corrected form
+   ```c
+   #include <stdio.h>
 
-    int main(void) {
-        unsigned int i;
-        for (i = 100; i > 0; --i)
-            printf("%u ", i);
-        return 0;
-    }
-    ```
+   int main(void) {
+       unsigned int i;
+       for (i = 100; i > 0; --i)
+           printf("%u ", i);
+       return 0;
+   }
+   ```
 
-    - This prints `100 99 98 ... 2 1` and stops cleanly at zero.
-    - If counting down to 0 inclusive is required, use a signed `int` with the condition `i >= 0`.
+   - This prints `100 99 98 ... 2 1` and stops cleanly at zero.
+   - If counting down to 0 inclusive is required, use a signed `int` with the condition `i >= 0`.
 
 52. **Find the output of a program.** *[BTCL Assistant Manager (Technical) 2017 compact it 1255 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
 ```c
@@ -12398,23 +12398,23 @@ void main() {
 }
 ```
 
-    Answer: Output is `97 98 112 113 120 `.
+   Answer: Output is `97 98 112 113 120 `.
 
-    Explanation
-    - `N - 2 = 5`, so the loop runs for `i = 0` to `4` — exactly the five characters of `"abpqx"`.
-    - `%d` prints the ASCII code of the character, not the character itself.
-    - Both `str[i]++` and `str[i]--` are post-operators, so the ORIGINAL value is printed and the change happens afterwards. That means the increment or decrement has no effect on what is displayed.
+   Explanation
+   - `N - 2 = 5`, so the loop runs for `i = 0` to `4` — exactly the five characters of `"abpqx"`.
+   - `%d` prints the ASCII code of the character, not the character itself.
+   - Both `str[i]++` and `str[i]--` are post-operators, so the ORIGINAL value is printed and the change happens afterwards. That means the increment or decrement has no effect on what is displayed.
 
-    | i | i % 2 | Operation | Character | ASCII printed | Value after |
-    |---|---|---|---|---|---|
-    | 0 | 0 (false) | `str[0]--` | 'a' | 97 | 96 |
-    | 1 | 1 (true) | `str[1]++` | 'b' | 98 | 99 |
-    | 2 | 0 | `str[2]--` | 'p' | 112 | 111 |
-    | 3 | 1 | `str[3]++` | 'q' | 113 | 114 |
-    | 4 | 0 | `str[4]--` | 'x' | 120 | 119 |
+   | i | i % 2 | Operation | Character | ASCII printed | Value after |
+   |---|---|---|---|---|---|
+   | 0 | 0 (false) | `str[0]--` | 'a' | 97 | 96 |
+   | 1 | 1 (true) | `str[1]++` | 'b' | 98 | 99 |
+   | 2 | 0 | `str[2]--` | 'p' | 112 | 111 |
+   | 3 | 1 | `str[3]++` | 'q' | 113 | 114 |
+   | 4 | 0 | `str[4]--` | 'x' | 120 | 119 |
 
-    - Key ASCII values: `'a' = 97`, `'b' = 98`, `'p' = 112`, `'q' = 113`, `'x' = 120`.
-    - Had pre-operators been used (`++str[i]`), the modified values 98, 99, 111, 114, 119 would have been printed instead.
+   - Key ASCII values: `'a' = 97`, `'b' = 98`, `'p' = 112`, `'q' = 113`, `'x' = 120`.
+   - Had pre-operators been used (`++str[i]`), the modified values 98, 99, 111, 114, 119 would have been printed instead.
 
 53. **Write output:** *[BCC Assistant Programmer 2017 compact it 1257 (ET: N/A)]*
 ```c
@@ -12442,26 +12442,26 @@ int main() {
 }
 ```
 
-    Answer: Output is `1 3 6 10 15 21 28 36 45 `.
+   Answer: Output is `1 3 6 10 15 21 28 36 45 `.
 
-    Why the values accumulate
-    - `total` is declared `static`, so it is initialised to 0 only once and keeps its value between calls. It is not recreated on each call the way an ordinary local variable would be.
-    - Each call therefore adds the new `i` to the running total from all previous calls.
+   Why the values accumulate
+   - `total` is declared `static`, so it is initialised to 0 only once and keeps its value between calls. It is not recreated on each call the way an ordinary local variable would be.
+   - Each call therefore adds the new `i` to the running total from all previous calls.
 
-    | Call | i | total before | total after | Printed |
-    |---|---|---|---|---|
-    | 1 | 1 | 0 | 1 | 1 |
-    | 2 | 2 | 1 | 3 | 3 |
-    | 3 | 3 | 3 | 6 | 6 |
-    | 4 | 4 | 6 | 10 | 10 |
-    | 5 | 5 | 10 | 15 | 15 |
-    | 6 | 6 | 15 | 21 | 21 |
-    | 7 | 7 | 21 | 28 | 28 |
-    | 8 | 8 | 28 | 36 | 36 |
-    | 9 | 9 | 36 | 45 | 45 |
+   | Call | i | total before | total after | Printed |
+   |---|---|---|---|---|
+   | 1 | 1 | 0 | 1 | 1 |
+   | 2 | 2 | 1 | 3 | 3 |
+   | 3 | 3 | 3 | 6 | 6 |
+   | 4 | 4 | 6 | 10 | 10 |
+   | 5 | 5 | 10 | 15 | 15 |
+   | 6 | 6 | 15 | 21 | 21 |
+   | 7 | 7 | 21 | 28 | 28 |
+   | 8 | 8 | 28 | 36 | 36 |
+   | 9 | 9 | 36 | 45 | 45 |
 
-    - These are the triangular numbers — the running sum `1+2+...+n`, which equals `n(n+1)/2`.
-    - Had `total` been a plain `int total = 0;`, it would have been reset on every call and the output would simply have been `1 2 3 4 5 6 7 8 9`.
+   - These are the triangular numbers — the running sum `1+2+...+n`, which equals `n(n+1)/2`.
+   - Had `total` been a plain `int total = 0;`, it would have been reset on every call and the output would simply have been `1 2 3 4 5 6 7 8 9`.
 
 54. **Write output:** *[BCC Assistant Programmer 2017 compact it 1257-1258 (ET: N/A)]*
 ```c
@@ -12489,26 +12489,26 @@ int main() {
 }
 ```
 
-    Answer: Output is `1 3 6 10 15 21 28 36 45 `.
+   Answer: Output is `1 3 6 10 15 21 28 36 45 `.
 
-    Why the values accumulate
-    - `total` is declared `static`, so it is initialised to 0 only once and keeps its value between calls. It is not recreated on each call the way an ordinary local variable would be.
-    - Each call therefore adds the new `i` to the running total from all previous calls.
+   Why the values accumulate
+   - `total` is declared `static`, so it is initialised to 0 only once and keeps its value between calls. It is not recreated on each call the way an ordinary local variable would be.
+   - Each call therefore adds the new `i` to the running total from all previous calls.
 
-    | Call | i | total before | total after | Printed |
-    |---|---|---|---|---|
-    | 1 | 1 | 0 | 1 | 1 |
-    | 2 | 2 | 1 | 3 | 3 |
-    | 3 | 3 | 3 | 6 | 6 |
-    | 4 | 4 | 6 | 10 | 10 |
-    | 5 | 5 | 10 | 15 | 15 |
-    | 6 | 6 | 15 | 21 | 21 |
-    | 7 | 7 | 21 | 28 | 28 |
-    | 8 | 8 | 28 | 36 | 36 |
-    | 9 | 9 | 36 | 45 | 45 |
+   | Call | i | total before | total after | Printed |
+   |---|---|---|---|---|
+   | 1 | 1 | 0 | 1 | 1 |
+   | 2 | 2 | 1 | 3 | 3 |
+   | 3 | 3 | 3 | 6 | 6 |
+   | 4 | 4 | 6 | 10 | 10 |
+   | 5 | 5 | 10 | 15 | 15 |
+   | 6 | 6 | 15 | 21 | 21 |
+   | 7 | 7 | 21 | 28 | 28 |
+   | 8 | 8 | 28 | 36 | 36 |
+   | 9 | 9 | 36 | 45 | 45 |
 
-    - These are the triangular numbers — the running sum `1+2+...+n`, which equals `n(n+1)/2`.
-    - Had `total` been a plain `int total = 0;`, it would have been reset on every call and the output would simply have been `1 2 3 4 5 6 7 8 9`.
+   - These are the triangular numbers — the running sum `1+2+...+n`, which equals `n(n+1)/2`.
+   - Had `total` been a plain `int total = 0;`, it would have been reset on every call and the output would simply have been `1 2 3 4 5 6 7 8 9`.
 
 55. **Write output:** *[BCC Assistant Programmer 2017 compact it 1258 (ET: N/A)]*
 ```c
@@ -12541,26 +12541,26 @@ int main() {
 }
 ```
 
-    Answer: Output is `1 3 6 10 15 21 28 36 45 `.
+   Answer: Output is `1 3 6 10 15 21 28 36 45 `.
 
-    Why the values accumulate
-    - `total` is declared `static`, so it is initialised to 0 only once and keeps its value between calls. It is not recreated on each call the way an ordinary local variable would be.
-    - Each call therefore adds the new `i` to the running total from all previous calls.
+   Why the values accumulate
+   - `total` is declared `static`, so it is initialised to 0 only once and keeps its value between calls. It is not recreated on each call the way an ordinary local variable would be.
+   - Each call therefore adds the new `i` to the running total from all previous calls.
 
-    | Call | i | total before | total after | Printed |
-    |---|---|---|---|---|
-    | 1 | 1 | 0 | 1 | 1 |
-    | 2 | 2 | 1 | 3 | 3 |
-    | 3 | 3 | 3 | 6 | 6 |
-    | 4 | 4 | 6 | 10 | 10 |
-    | 5 | 5 | 10 | 15 | 15 |
-    | 6 | 6 | 15 | 21 | 21 |
-    | 7 | 7 | 21 | 28 | 28 |
-    | 8 | 8 | 28 | 36 | 36 |
-    | 9 | 9 | 36 | 45 | 45 |
+   | Call | i | total before | total after | Printed |
+   |---|---|---|---|---|
+   | 1 | 1 | 0 | 1 | 1 |
+   | 2 | 2 | 1 | 3 | 3 |
+   | 3 | 3 | 3 | 6 | 6 |
+   | 4 | 4 | 6 | 10 | 10 |
+   | 5 | 5 | 10 | 15 | 15 |
+   | 6 | 6 | 15 | 21 | 21 |
+   | 7 | 7 | 21 | 28 | 28 |
+   | 8 | 8 | 28 | 36 | 36 |
+   | 9 | 9 | 36 | 45 | 45 |
 
-    - These are the triangular numbers — the running sum `1+2+...+n`, which equals `n(n+1)/2`.
-    - Had `total` been a plain `int total = 0;`, it would have been reset on every call and the output would simply have been `1 2 3 4 5 6 7 8 9`.
+   - These are the triangular numbers — the running sum `1+2+...+n`, which equals `n(n+1)/2`.
+   - Had `total` been a plain `int total = 0;`, it would have been reset on every call and the output would simply have been `1 2 3 4 5 6 7 8 9`.
 
 56. **Write output:** *[DESCO Assistant Engineer (CSE) 2016 compact it 1268 (ET: N/A)]*
 ```c
@@ -12589,26 +12589,26 @@ int main() {
 }
 ```
 
-    Answer: Output is `1 3 6 10 15 21 28 36 45 `.
+   Answer: Output is `1 3 6 10 15 21 28 36 45 `.
 
-    Why the values accumulate
-    - `total` is declared `static`, so it is initialised to 0 only once and keeps its value between calls. It is not recreated on each call the way an ordinary local variable would be.
-    - Each call therefore adds the new `i` to the running total from all previous calls.
+   Why the values accumulate
+   - `total` is declared `static`, so it is initialised to 0 only once and keeps its value between calls. It is not recreated on each call the way an ordinary local variable would be.
+   - Each call therefore adds the new `i` to the running total from all previous calls.
 
-    | Call | i | total before | total after | Printed |
-    |---|---|---|---|---|
-    | 1 | 1 | 0 | 1 | 1 |
-    | 2 | 2 | 1 | 3 | 3 |
-    | 3 | 3 | 3 | 6 | 6 |
-    | 4 | 4 | 6 | 10 | 10 |
-    | 5 | 5 | 10 | 15 | 15 |
-    | 6 | 6 | 15 | 21 | 21 |
-    | 7 | 7 | 21 | 28 | 28 |
-    | 8 | 8 | 28 | 36 | 36 |
-    | 9 | 9 | 36 | 45 | 45 |
+   | Call | i | total before | total after | Printed |
+   |---|---|---|---|---|
+   | 1 | 1 | 0 | 1 | 1 |
+   | 2 | 2 | 1 | 3 | 3 |
+   | 3 | 3 | 3 | 6 | 6 |
+   | 4 | 4 | 6 | 10 | 10 |
+   | 5 | 5 | 10 | 15 | 15 |
+   | 6 | 6 | 15 | 21 | 21 |
+   | 7 | 7 | 21 | 28 | 28 |
+   | 8 | 8 | 28 | 36 | 36 |
+   | 9 | 9 | 36 | 45 | 45 |
 
-    - These are the triangular numbers — the running sum `1+2+...+n`, which equals `n(n+1)/2`.
-    - Had `total` been a plain `int total = 0;`, it would have been reset on every call and the output would simply have been `1 2 3 4 5 6 7 8 9`.
+   - These are the triangular numbers — the running sum `1+2+...+n`, which equals `n(n+1)/2`.
+   - Had `total` been a plain `int total = 0;`, it would have been reset on every call and the output would simply have been `1 2 3 4 5 6 7 8 9`.
 
 57. **Write output:** *[DESCO Assistant Engineer (CSE) 2016 compact it 1268 (ET: N/A)]*
 ```c
@@ -12641,26 +12641,26 @@ int main() {
 }
 ```
 
-    Answer: Output is `1 3 6 10 15 21 28 36 45 `.
+   Answer: Output is `1 3 6 10 15 21 28 36 45 `.
 
-    Why the values accumulate
-    - `total` is declared `static`, so it is initialised to 0 only once and keeps its value between calls. It is not recreated on each call the way an ordinary local variable would be.
-    - Each call therefore adds the new `i` to the running total from all previous calls.
+   Why the values accumulate
+   - `total` is declared `static`, so it is initialised to 0 only once and keeps its value between calls. It is not recreated on each call the way an ordinary local variable would be.
+   - Each call therefore adds the new `i` to the running total from all previous calls.
 
-    | Call | i | total before | total after | Printed |
-    |---|---|---|---|---|
-    | 1 | 1 | 0 | 1 | 1 |
-    | 2 | 2 | 1 | 3 | 3 |
-    | 3 | 3 | 3 | 6 | 6 |
-    | 4 | 4 | 6 | 10 | 10 |
-    | 5 | 5 | 10 | 15 | 15 |
-    | 6 | 6 | 15 | 21 | 21 |
-    | 7 | 7 | 21 | 28 | 28 |
-    | 8 | 8 | 28 | 36 | 36 |
-    | 9 | 9 | 36 | 45 | 45 |
+   | Call | i | total before | total after | Printed |
+   |---|---|---|---|---|
+   | 1 | 1 | 0 | 1 | 1 |
+   | 2 | 2 | 1 | 3 | 3 |
+   | 3 | 3 | 3 | 6 | 6 |
+   | 4 | 4 | 6 | 10 | 10 |
+   | 5 | 5 | 10 | 15 | 15 |
+   | 6 | 6 | 15 | 21 | 21 |
+   | 7 | 7 | 21 | 28 | 28 |
+   | 8 | 8 | 28 | 36 | 36 |
+   | 9 | 9 | 36 | 45 | 45 |
 
-    - These are the triangular numbers — the running sum `1+2+...+n`, which equals `n(n+1)/2`.
-    - Had `total` been a plain `int total = 0;`, it would have been reset on every call and the output would simply have been `1 2 3 4 5 6 7 8 9`.
+   - These are the triangular numbers — the running sum `1+2+...+n`, which equals `n(n+1)/2`.
+   - Had `total` been a plain `int total = 0;`, it would have been reset on every call and the output would simply have been `1 2 3 4 5 6 7 8 9`.
 
 ## Recursion & Functions (39)
 
@@ -13164,41 +13164,41 @@ int main() {
 
 Answer:
 
-    Two basic differences
-    - What is passed — call by value passes a copy of the variable, while call by reference passes its address.
-    - Effect on the original — call by value cannot change the caller's variable, because the function works on a duplicate. Call by reference can change it, because both names refer to the same memory location.
+   Two basic differences
+   - What is passed — call by value passes a copy of the variable, while call by reference passes its address.
+   - Effect on the original — call by value cannot change the caller's variable, because the function works on a duplicate. Call by reference can change it, because both names refer to the same memory location.
 
-    Program using call by value
-    ```c
-    #include <stdio.h>
+   Program using call by value
+   ```c
+   #include <stdio.h>
 
-    void swap(int a, int b) {            // receives copies
-        int temp = a;
-        a = b;
-        b = temp;
-        printf("Inside function: a = %d, b = %d\n", a, b);
-    }
+   void swap(int a, int b) {            // receives copies
+       int temp = a;
+       a = b;
+       b = temp;
+       printf("Inside function: a = %d, b = %d\n", a, b);
+   }
 
-    int main(void) {
-        int x = 10, y = 20;
+   int main(void) {
+       int x = 10, y = 20;
 
-        printf("Before swap: x = %d, y = %d\n", x, y);
-        swap(x, y);
-        printf("After swap:  x = %d, y = %d\n", x, y);
-        return 0;
-    }
-    ```
+       printf("Before swap: x = %d, y = %d\n", x, y);
+       swap(x, y);
+       printf("After swap:  x = %d, y = %d\n", x, y);
+       return 0;
+   }
+   ```
 
-    Output
-    ```
-    Before swap: x = 10, y = 20
-    Inside function: a = 20, b = 10
-    After swap:  x = 10, y = 20
-    ```
+   Output
+   ```
+   Before swap: x = 10, y = 20
+   Inside function: a = 20, b = 10
+   After swap:  x = 10, y = 20
+   ```
 
-    - The swap works inside the function but the caller's `x` and `y` are unchanged — this is exactly what "call by value" means.
-    - To make the swap stick, pointers are needed: `void swap(int *a, int *b)` called as `swap(&x, &y)`.
-    - Strictly, C only supports call by value; the call-by-reference effect is achieved by passing pointers, which are themselves passed by value.
+   - The swap works inside the function but the caller's `x` and `y` are unchanged — this is exactly what "call by value" means.
+   - To make the swap stick, pointers are needed: `void swap(int *a, int *b)` called as `swap(&x, &y)`.
+   - Strictly, C only supports call by value; the call-by-reference effect is achieved by passing pointers, which are themselves passed by value.
 
 11. **(b) Write a program in C using recursion to find the factorial of an integer.** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 492 (ET: N/A)]*
 
@@ -13579,292 +13579,292 @@ Answer:
 
 Answer:
 
-    | Point | Call by Value | Call by Reference |
-    |---|---|---|
-    | What is passed | A copy of the variable | The address of the variable |
-    | Parameter type | Ordinary variable — `void f(int x)` | Pointer — `void f(int *x)` |
-    | Original variable | Cannot be changed | Can be changed |
-    | Memory | Two separate locations, original plus copy | One shared location |
-    | Memory cost | Higher for large data, since it is duplicated | Lower, only an address is passed |
-    | Safety | Safer — the original is protected | Riskier — the original can be modified accidentally |
-    | Use when | The original must not be altered | The function must alter the original, or return several values |
+   | Point | Call by Value | Call by Reference |
+   |---|---|---|
+   | What is passed | A copy of the variable | The address of the variable |
+   | Parameter type | Ordinary variable — `void f(int x)` | Pointer — `void f(int *x)` |
+   | Original variable | Cannot be changed | Can be changed |
+   | Memory | Two separate locations, original plus copy | One shared location |
+   | Memory cost | Higher for large data, since it is duplicated | Lower, only an address is passed |
+   | Safety | Safer — the original is protected | Riskier — the original can be modified accidentally |
+   | Use when | The original must not be altered | The function must alter the original, or return several values |
 
-    Example
-    ```c
-    void byValue(int x)  { x = 100; }        // caller unaffected
-    void byRef(int *x)   { *x = 100; }       // caller's variable changes
+   Example
+   ```c
+   void byValue(int x)  { x = 100; }        // caller unaffected
+   void byRef(int *x)   { *x = 100; }       // caller's variable changes
 
-    int a = 5, b = 5;
-    byValue(a);        // a is still 5
-    byRef(&b);         // b becomes 100
-    ```
+   int a = 5, b = 5;
+   byValue(a);        // a is still 5
+   byRef(&b);         // b becomes 100
+   ```
 
-    - Strictly, C supports only call by value. Passing a pointer gives the effect of call by reference, but the pointer itself is still passed by value.
-    - Arrays are an exception — an array name decays to a pointer, so array arguments always behave like call by reference.
+   - Strictly, C supports only call by value. Passing a pointer gives the effect of call by reference, but the pointer itself is still passed by value.
+   - Arrays are an exception — an array name decays to a pointer, so array arguments always behave like call by reference.
 
 17. **(ঘ) উদাহরণসহ Parameter Passing ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 617 (ET: N/A)]*
 
 Answer: Parameter passing is the mechanism by which data is sent from a calling function to a called function.
 
-    Two kinds of parameter
-    - Formal parameter — the variable listed in the function definition. It exists only inside the function.
-    - Actual parameter (argument) — the value or variable supplied at the call site.
+   Two kinds of parameter
+   - Formal parameter — the variable listed in the function definition. It exists only inside the function.
+   - Actual parameter (argument) — the value or variable supplied at the call site.
 
-    ```c
-    int add(int a, int b) { ... }    // a, b are formal parameters
-    sum = add(5, 3);                 // 5, 3 are actual parameters
-    ```
+   ```c
+   int add(int a, int b) { ... }    // a, b are formal parameters
+   sum = add(5, 3);                 // 5, 3 are actual parameters
+   ```
 
-    Method 1 — Call by value
-    ```c
-    #include <stdio.h>
+   Method 1 — Call by value
+   ```c
+   #include <stdio.h>
 
-    void increase(int x) {
-        x = x + 10;
-        printf("Inside: %d\n", x);   // 20
-    }
+   void increase(int x) {
+       x = x + 10;
+       printf("Inside: %d\n", x);   // 20
+   }
 
-    int main(void) {
-        int a = 10;
-        increase(a);
-        printf("Outside: %d\n", a);  // 10, unchanged
-        return 0;
-    }
-    ```
-    - A copy of `a` is sent, so changes inside the function do not reach `main`.
+   int main(void) {
+       int a = 10;
+       increase(a);
+       printf("Outside: %d\n", a);  // 10, unchanged
+       return 0;
+   }
+   ```
+   - A copy of `a` is sent, so changes inside the function do not reach `main`.
 
-    Method 2 — Call by reference (using pointers)
-    ```c
-    #include <stdio.h>
+   Method 2 — Call by reference (using pointers)
+   ```c
+   #include <stdio.h>
 
-    void increase(int *x) {
-        *x = *x + 10;
-    }
+   void increase(int *x) {
+       *x = *x + 10;
+   }
 
-    int main(void) {
-        int a = 10;
-        increase(&a);
-        printf("Outside: %d\n", a);  // 20, changed
-        return 0;
-    }
-    ```
-    - The address of `a` is sent, so `*x` and `a` refer to the same memory and the change persists.
+   int main(void) {
+       int a = 10;
+       increase(&a);
+       printf("Outside: %d\n", a);  // 20, changed
+       return 0;
+   }
+   ```
+   - The address of `a` is sent, so `*x` and `a` refer to the same memory and the change persists.
 
-    - Arrays are always passed as pointers, so modifying an array inside a function changes the caller's array too.
+   - Arrays are always passed as pointers, so modifying an array inside a function changes the caller's array too.
 
 18. **(খ) উদাহরণসহ recursion ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 619 (ET: N/A)]*
 
 Answer: Recursion is the technique in which a function solves a problem by calling itself on a smaller version of the same problem.
 
-    Two required parts
-    - Base case — stops the recursion by returning a value directly.
-    - Recursive case — the function calls itself with an input closer to the base case.
+   Two required parts
+   - Base case — stops the recursion by returning a value directly.
+   - Recursive case — the function calls itself with an input closer to the base case.
 
-    Example — factorial
-    ```c
-    int factorial(int n) {
-        if (n == 0)                  // base case
-            return 1;
-        return n * factorial(n - 1); // recursive case
-    }
-    ```
+   Example — factorial
+   ```c
+   int factorial(int n) {
+       if (n == 0)                  // base case
+           return 1;
+       return n * factorial(n - 1); // recursive case
+   }
+   ```
 
-    How `factorial(4)` works
+   How `factorial(4)` works
 
-    | Stage | Call | Waiting for | Returns |
-    |---|---|---|---|
-    | Going down | factorial(4) | factorial(3) | — |
-    |  | factorial(3) | factorial(2) | — |
-    |  | factorial(2) | factorial(1) | — |
-    |  | factorial(1) | factorial(0) | — |
-    | Base reached | factorial(0) | — | 1 |
-    | Coming back up | factorial(1) | — | 1 × 1 = 1 |
-    |  | factorial(2) | — | 2 × 1 = 2 |
-    |  | factorial(3) | — | 3 × 2 = 6 |
-    |  | factorial(4) | — | 4 × 6 = 24 |
+   | Stage | Call | Waiting for | Returns |
+   |---|---|---|---|
+   | Going down | factorial(4) | factorial(3) | — |
+   |  | factorial(3) | factorial(2) | — |
+   |  | factorial(2) | factorial(1) | — |
+   |  | factorial(1) | factorial(0) | — |
+   | Base reached | factorial(0) | — | 1 |
+   | Coming back up | factorial(1) | — | 1 × 1 = 1 |
+   |  | factorial(2) | — | 2 × 1 = 2 |
+   |  | factorial(3) | — | 3 × 2 = 6 |
+   |  | factorial(4) | — | 4 × 6 = 24 |
 
-    - Each call keeps its own copy of `n` in a separate stack frame, which is why the values are remembered while going down and used while coming back up.
-    - Other natural uses: Fibonacci, Tower of Hanoi, tree traversal, binary search, merge sort.
+   - Each call keeps its own copy of `n` in a separate stack frame, which is why the values are remembered while going down and used while coming back up.
+   - Other natural uses: Fibonacci, Tower of Hanoi, tree traversal, binary search, merge sort.
 
 19. **(ক) Tower of Hanoi সমস্যাটি সমাধানের জন্যে একটি recursive অ্যালগরিদম লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 622 (ET: N/A)]*
 
 Answer: Tower of Hanoi has three rods and `n` disks of different sizes, all stacked on the source rod in decreasing size. The whole stack must be moved to the destination rod under three rules — move one disk at a time, only the top disk of a rod may be moved, and a larger disk may never sit on a smaller one.
 
-    Recursive idea
-    - Move the top `n − 1` disks from source to auxiliary, using destination as the temporary rod.
-    - Move the largest disk directly from source to destination.
-    - Move those `n − 1` disks from auxiliary to destination, using source as the temporary rod.
+   Recursive idea
+   - Move the top `n − 1` disks from source to auxiliary, using destination as the temporary rod.
+   - Move the largest disk directly from source to destination.
+   - Move those `n − 1` disks from auxiliary to destination, using source as the temporary rod.
 
-    ```c
-    #include <stdio.h>
+   ```c
+   #include <stdio.h>
 
-    void towerOfHanoi(int n, char source, char auxiliary, char destination) {
-        if (n == 1) {                                   // base case
-            printf("Move disk 1 from %c to %c\n", source, destination);
-            return;
-        }
-        towerOfHanoi(n - 1, source, destination, auxiliary);
-        printf("Move disk %d from %c to %c\n", n, source, destination);
-        towerOfHanoi(n - 1, auxiliary, source, destination);
-    }
+   void towerOfHanoi(int n, char source, char auxiliary, char destination) {
+       if (n == 1) {                                   // base case
+           printf("Move disk 1 from %c to %c\n", source, destination);
+           return;
+       }
+       towerOfHanoi(n - 1, source, destination, auxiliary);
+       printf("Move disk %d from %c to %c\n", n, source, destination);
+       towerOfHanoi(n - 1, auxiliary, source, destination);
+   }
 
-    int main(void) {
-        int n = 3;
-        towerOfHanoi(n, 'A', 'B', 'C');
-        return 0;
-    }
-    ```
+   int main(void) {
+       int n = 3;
+       towerOfHanoi(n, 'A', 'B', 'C');
+       return 0;
+   }
+   ```
 
-    Output for n = 3
-    ```
-    Move disk 1 from A to C
-    Move disk 2 from A to B
-    Move disk 1 from C to B
-    Move disk 3 from A to C
-    Move disk 1 from B to A
-    Move disk 2 from B to C
-    Move disk 1 from A to C
-    ```
+   Output for n = 3
+   ```
+   Move disk 1 from A to C
+   Move disk 2 from A to B
+   Move disk 1 from C to B
+   Move disk 3 from A to C
+   Move disk 1 from B to A
+   Move disk 2 from B to C
+   Move disk 1 from A to C
+   ```
 
-    - Number of moves = `2ⁿ − 1`. For `n = 3` that is 7 moves, and this is proven to be the minimum.
-    - Recurrence: `T(n) = 2T(n−1) + 1`, giving `O(2ⁿ)` time and `O(n)` stack space.
+   - Number of moves = `2ⁿ − 1`. For `n = 3` that is 7 moves, and this is proven to be the minimum.
+   - Recurrence: `T(n) = 2T(n−1) + 1`, giving `O(2ⁿ)` time and `O(n)` stack space.
 
 20. **(a) Write down a recursive function to find out number of digits is an integer number (n). Draw the recursion tree when n= 5396.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022 compact it 690 (ET: N/A)]*
 
 Answer:
 
-    ```c
-    #include <stdio.h>
+   ```c
+   #include <stdio.h>
 
-    int countDigits(int n) {
-        if (n == 0)
-            return 0;                    // base case
-        return 1 + countDigits(n / 10);  // one digit + digits of the rest
-    }
+   int countDigits(int n) {
+       if (n == 0)
+           return 0;                    // base case
+       return 1 + countDigits(n / 10);  // one digit + digits of the rest
+   }
 
-    int main(void) {
-        printf("%d\n", countDigits(5396));   // 4
-        return 0;
-    }
-    ```
+   int main(void) {
+       printf("%d\n", countDigits(5396));   // 4
+       return 0;
+   }
+   ```
 
-    Recursion tree for n = 5396 — this recursion is a straight chain, not a branching tree
+   Recursion tree for n = 5396 — this recursion is a straight chain, not a branching tree
 
-    ```
-          countDigits(5396)  =  1 + countDigits(539)
-                  |
-                  v
-          countDigits(539)   =  1 + countDigits(53)
-                  |
-                  v
-          countDigits(53)    =  1 + countDigits(5)
-                  |
-                  v
-          countDigits(5)     =  1 + countDigits(0)
-                  |
-                  v
-          countDigits(0)     =  0        <- BASE CASE, recursion stops
+   ```
+         countDigits(5396)  =  1 + countDigits(539)
+                 |
+                 v
+         countDigits(539)   =  1 + countDigits(53)
+                 |
+                 v
+         countDigits(53)    =  1 + countDigits(5)
+                 |
+                 v
+         countDigits(5)     =  1 + countDigits(0)
+                 |
+                 v
+         countDigits(0)     =  0        <- BASE CASE, recursion stops
 
-          Now the answers travel back up :
-             0  ->  1  ->  2  ->  3  ->  4
-    ```
+         Now the answers travel back up :
+            0  ->  1  ->  2  ->  3  ->  4
+   ```
 
-    Unwinding the calls
+   Unwinding the calls
 
-    | Call | Returns |
-    |---|---|
-    | countDigits(0) | 0 |
-    | countDigits(5) | 1 + 0 = 1 |
-    | countDigits(53) | 1 + 1 = 2 |
-    | countDigits(539) | 1 + 2 = 3 |
-    | countDigits(5396) | 1 + 3 = 4 |
+   | Call | Returns |
+   |---|---|
+   | countDigits(0) | 0 |
+   | countDigits(5) | 1 + 0 = 1 |
+   | countDigits(53) | 1 + 1 = 2 |
+   | countDigits(539) | 1 + 2 = 3 |
+   | countDigits(5396) | 1 + 3 = 4 |
 
-    - Answer: 5396 has `4` digits.
-    - Depth of recursion equals the number of digits, so time is `O(d)` and stack space is `O(d)`.
-    - Note the base case must be `n == 0` returning 0; if the input itself is 0, this function returns 0 rather than 1, which should be handled separately if 0 must count as one digit.
+   - Answer: 5396 has `4` digits.
+   - Depth of recursion equals the number of digits, so time is `O(d)` and stack space is `O(d)`.
+   - Note the base case must be `n == 0` returning 0; if the input itself is 0, this function returns 0 rather than 1, which should be handled separately if 0 must count as one digit.
 
 21. **What are the differences between call by value and call by Reference?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 667 (ET: N/A)], [BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 677 (ET: N/A)]*
 
 Answer:
 
-    | Point | Call by Value | Call by Reference |
-    |---|---|---|
-    | Data passed | A copy of the actual value | The address of the variable |
-    | Formal parameter | Ordinary variable | Pointer variable |
-    | Change reflected in caller | No | Yes |
-    | Memory locations used | Two — original and copy | One, shared |
-    | Efficiency for large data | Poor, the whole object is copied | Good, only an address is copied |
-    | Risk | None, the original is protected | Accidental modification is possible |
-    | Returning multiple values | Not possible | Possible, through several pointers |
-    | Syntax | `void f(int x)` … `f(a);` | `void f(int *x)` … `f(&a);` |
+   | Point | Call by Value | Call by Reference |
+   |---|---|---|
+   | Data passed | A copy of the actual value | The address of the variable |
+   | Formal parameter | Ordinary variable | Pointer variable |
+   | Change reflected in caller | No | Yes |
+   | Memory locations used | Two — original and copy | One, shared |
+   | Efficiency for large data | Poor, the whole object is copied | Good, only an address is copied |
+   | Risk | None, the original is protected | Accidental modification is possible |
+   | Returning multiple values | Not possible | Possible, through several pointers |
+   | Syntax | `void f(int x)` … `f(a);` | `void f(int *x)` … `f(&a);` |
 
-    - Classic demonstration: a swap function written with call by value appears to work inside the function but leaves the caller's variables unchanged; the pointer version actually swaps them.
-    - In C, arrays are always effectively passed by reference, because an array name decays into a pointer to its first element.
+   - Classic demonstration: a swap function written with call by value appears to work inside the function but leaves the caller's variables unchanged; the pointer version actually swaps them.
+   - In C, arrays are always effectively passed by reference, because an array name decays into a pointer to its first element.
 
 22. **What do you mean by recursion? Calculate factorial function using recursion with C programming code.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 679 (ET: N/A)]*
 
 Answer: Recursion means a function calling itself, directly or indirectly, to solve a smaller instance of the same problem. It needs a base case to stop and a recursive case that shrinks the input each time.
 
-    ```c
-    #include <stdio.h>
+   ```c
+   #include <stdio.h>
 
-    unsigned long long factorial(int n) {
-        if (n == 0 || n == 1)
-            return 1;                    // base case stops the recursion
-        return n * factorial(n - 1);     // recursive case
-    }
+   unsigned long long factorial(int n) {
+       if (n == 0 || n == 1)
+           return 1;                    // base case stops the recursion
+       return n * factorial(n - 1);     // recursive case
+   }
 
-    int main(void) {
-        int n;
-        printf("Enter a number: ");
-        scanf("%d", &n);
-        printf("Factorial of %d = %llu\n", n, factorial(n));
-        return 0;
-    }
-    ```
+   int main(void) {
+       int n;
+       printf("Enter a number: ");
+       scanf("%d", &n);
+       printf("Factorial of %d = %llu\n", n, factorial(n));
+       return 0;
+   }
+   ```
 
-    How factorial(5) is computed
-    - Going down: `5 × f(4)` → `4 × f(3)` → `3 × f(2)` → `2 × f(1)`
-    - Base case: `f(1) = 1`
-    - Coming back: `2 × 1 = 2`, `3 × 2 = 6`, `4 × 6 = 24`, `5 × 24 = 120`
-    - Output: `120`
+   How factorial(5) is computed
+   - Going down: `5 × f(4)` → `4 × f(3)` → `3 × f(2)` → `2 × f(1)`
+   - Base case: `f(1) = 1`
+   - Coming back: `2 × 1 = 2`, `3 × 2 = 6`, `4 × 6 = 24`, `5 × 24 = 120`
+   - Output: `120`
 
-    - Why it works here: `n! = n × (n−1)!`, so the problem naturally reduces to a smaller version of itself — the definition of optimal recursive structure.
+   - Why it works here: `n! = n × (n−1)!`, so the problem naturally reduces to a smaller version of itself — the definition of optimal recursive structure.
 
 23. **Distinguish between Call by value and Call by referee in C/C++.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 670 (ET: N/A)]*
 
 Answer:
 
-    | Point | Call by Value | Call by Reference |
-    |---|---|---|
-    | What is sent | Copy of the value | Address (C) or alias (C++ reference) |
-    | Original variable | Unchanged | Can be modified |
-    | Memory | Extra copy created | No copy, same location used |
-    | Speed for large structures | Slow | Fast |
-    | C support | Native and default | Simulated using pointers |
-    | C++ support | Native and default | Native, using the `&` reference syntax |
+   | Point | Call by Value | Call by Reference |
+   |---|---|---|
+   | What is sent | Copy of the value | Address (C) or alias (C++ reference) |
+   | Original variable | Unchanged | Can be modified |
+   | Memory | Extra copy created | No copy, same location used |
+   | Speed for large structures | Slow | Fast |
+   | C support | Native and default | Simulated using pointers |
+   | C++ support | Native and default | Native, using the `&` reference syntax |
 
-    C++ reference syntax, which C does not have
-    ```cpp
-    void swap(int &a, int &b) {      // & makes these references
-        int temp = a;
-        a = b;
-        b = temp;
-    }
-    // called simply as swap(x, y);  — no & needed at the call site
-    ```
+   C++ reference syntax, which C does not have
+   ```cpp
+   void swap(int &a, int &b) {      // & makes these references
+       int temp = a;
+       a = b;
+       b = temp;
+   }
+   // called simply as swap(x, y);  — no & needed at the call site
+   ```
 
-    C pointer equivalent
-    ```c
-    void swap(int *a, int *b) {
-        int temp = *a;
-        *a = *b;
-        *b = temp;
-    }
-    // called as swap(&x, &y);
-    ```
+   C pointer equivalent
+   ```c
+   void swap(int *a, int *b) {
+       int temp = *a;
+       *a = *b;
+       *b = temp;
+   }
+   // called as swap(&x, &y);
+   ```
 
-    - The C++ reference version is safer and easier to read, since it cannot be NULL and needs no dereferencing.
+   - The C++ reference version is safer and easier to read, since it cannot be NULL and needs no dereferencing.
 
 24. **Write a recursive algorithm to find the factorial of a positive integer from 1 to N.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 674 (ET: N/A)]*
 
@@ -14125,32 +14125,32 @@ Answer:
 
 Answer: Recursion is the process where a function calls itself to solve a smaller instance of the same problem. It must have a base case that ends the calls, and a recursive case that moves toward that base case.
 
-    ```c
-    #include <stdio.h>
+   ```c
+   #include <stdio.h>
 
-    long long factorial(int n) {
-        if (n == 0 || n == 1)
-            return 1;                    // base case
-        else
-            return n * factorial(n - 1); // recursive case
-    }
+   long long factorial(int n) {
+       if (n == 0 || n == 1)
+           return 1;                    // base case
+       else
+           return n * factorial(n - 1); // recursive case
+   }
 
-    int main(void) {
-        int n;
-        printf("Enter an integer: ");
-        scanf("%d", &n);
+   int main(void) {
+       int n;
+       printf("Enter an integer: ");
+       scanf("%d", &n);
 
-        if (n < 0)
-            printf("Factorial does not exist for negative numbers\n");
-        else
-            printf("Factorial of %d = %lld\n", n, factorial(n));
-        return 0;
-    }
-    ```
+       if (n < 0)
+           printf("Factorial does not exist for negative numbers\n");
+       else
+           printf("Factorial of %d = %lld\n", n, factorial(n));
+       return 0;
+   }
+   ```
 
-    - For input 5 the output is `Factorial of 5 = 120`.
-    - Advantage: the code mirrors the mathematical definition `n! = n × (n−1)!` exactly.
-    - Disadvantage: each call consumes a stack frame, so very large `n` risks a stack overflow. An iterative loop avoids that.
+   - For input 5 the output is `Factorial of 5 = 120`.
+   - Advantage: the code mirrors the mathematical definition `n! = n × (n−1)!` exactly.
+   - Disadvantage: each call consumes a stack frame, so very large `n` risks a stack overflow. An iterative loop avoids that.
 
 28. **Given an integer number the following C program finds the sum of the digits of the number using recursion. You need to complete the recursive function in the following program. So that it does the intended task.** *[BTCL Assistant Manager (Technical) 2021 compact it 764 (ET: BUET)]*
 ```c
@@ -14169,150 +14169,150 @@ int main() {
 }
 ```
 
-    Answer: The logic is already correct; the bug is a name mismatch. The function is DEFINED as `someDigits` but is CALLED as `sumDigits`, both inside itself and in `main`. The compiler reports an undefined reference.
+   Answer: The logic is already correct; the bug is a name mismatch. The function is DEFINED as `someDigits` but is CALLED as `sumDigits`, both inside itself and in `main`. The compiler reports an undefined reference.
 
-    Corrected program
-    ```c
-    #include <stdio.h>
+   Corrected program
+   ```c
+   #include <stdio.h>
 
-    int sumDigits(int num) {             // renamed to match the calls
-        if (num == 0)
-            return 0;
-        else
-            return num % 10 + sumDigits(num / 10);
-    }
+   int sumDigits(int num) {             // renamed to match the calls
+       if (num == 0)
+           return 0;
+       else
+           return num % 10 + sumDigits(num / 10);
+   }
 
-    int main(void) {
-        int n;
-        scanf("%d", &n);
-        printf("%d", sumDigits(n));
-        return 0;
-    }
-    ```
+   int main(void) {
+       int n;
+       scanf("%d", &n);
+       printf("%d", sumDigits(n));
+       return 0;
+   }
+   ```
 
-    How the recursion works
-    - `num % 10` extracts the last digit.
-    - `num / 10` removes it, and the function recurses on what is left.
-    - `num == 0` is the base case that stops the chain.
+   How the recursion works
+   - `num % 10` extracts the last digit.
+   - `num / 10` removes it, and the function recurses on what is left.
+   - `num == 0` is the base case that stops the chain.
 
-    Trace for input 1234
-    - `4 + sumDigits(123)` → `3 + sumDigits(12)` → `2 + sumDigits(1)` → `1 + sumDigits(0)` → `0`
-    - Unwinding: `1, 3, 6, 10`. Output: `10`.
+   Trace for input 1234
+   - `4 + sumDigits(123)` → `3 + sumDigits(12)` → `2 + sumDigits(1)` → `1 + sumDigits(0)` → `0`
+   - Unwinding: `1, 3, 6, 10`. Output: `10`.
 
 29. **(b) Write down a pseudocode/program to generate all possible permutation for a given word.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 793 (ET: N/A)]*
 
 Answer: The standard method is backtracking — fix one character at each position by swapping, recurse on the rest, then swap back to restore the original order.
 
-    Pseudocode
-    ```
-    PERMUTE(str, left, right)
-        if left = right
-            print str
-        else
-            for i = left to right
-                swap str[left] and str[i]
-                PERMUTE(str, left + 1, right)
-                swap str[left] and str[i]        // backtrack
-    ```
+   Pseudocode
+   ```
+   PERMUTE(str, left, right)
+       if left = right
+           print str
+       else
+           for i = left to right
+               swap str[left] and str[i]
+               PERMUTE(str, left + 1, right)
+               swap str[left] and str[i]        // backtrack
+   ```
 
-    C program
-    ```c
-    #include <stdio.h>
-    #include <string.h>
+   C program
+   ```c
+   #include <stdio.h>
+   #include <string.h>
 
-    void swap(char *a, char *b) { char t = *a; *a = *b; *b = t; }
+   void swap(char *a, char *b) { char t = *a; *a = *b; *b = t; }
 
-    void permute(char *str, int left, int right) {
-        int i;
-        if (left == right) {
-            printf("%s\n", str);
-            return;
-        }
-        for (i = left; i <= right; i++) {
-            swap(&str[left], &str[i]);
-            permute(str, left + 1, right);
-            swap(&str[left], &str[i]);       // undo the swap
-        }
-    }
+   void permute(char *str, int left, int right) {
+       int i;
+       if (left == right) {
+           printf("%s\n", str);
+           return;
+       }
+       for (i = left; i <= right; i++) {
+           swap(&str[left], &str[i]);
+           permute(str, left + 1, right);
+           swap(&str[left], &str[i]);       // undo the swap
+       }
+   }
 
-    int main(void) {
-        char str[] = "ABC";
-        permute(str, 0, strlen(str) - 1);
-        return 0;
-    }
-    ```
+   int main(void) {
+       char str[] = "ABC";
+       permute(str, 0, strlen(str) - 1);
+       return 0;
+   }
+   ```
 
-    Output for "ABC"
-    ```
-    ABC
-    ACB
-    BAC
-    BCA
-    CBA
-    CAB
-    ```
+   Output for "ABC"
+   ```
+   ABC
+   ACB
+   BAC
+   BCA
+   CBA
+   CAB
+   ```
 
-    - Number of permutations = `n!`. For 3 characters that is 6.
-    - The backtracking swap is essential — without it the string would be left scrambled and later branches would produce wrong results.
-    - Time complexity `O(n × n!)`, space `O(n)` for the recursion stack.
+   - Number of permutations = `n!`. For 3 characters that is 6.
+   - The backtracking swap is essential — without it the string would be left scrambled and later branches would produce wrong results.
+   - Time complexity `O(n × n!)`, space `O(n)` for the recursion stack.
 
 30. **Write a program in C/Java to find out the factorial of a number using recursion also write its iterative program.** *[BPSC Assistant Programmer (Ministry of Health) 2021 compact it 915 (ET: N/A)]*
 
 Answer:
 
-    Recursive version
-    ```c
-    long long factorialRecursive(int n) {
-        if (n <= 1) return 1;
-        return n * factorialRecursive(n - 1);
-    }
-    ```
+   Recursive version
+   ```c
+   long long factorialRecursive(int n) {
+       if (n <= 1) return 1;
+       return n * factorialRecursive(n - 1);
+   }
+   ```
 
-    Iterative version
-    ```c
-    long long factorialIterative(int n) {
-        long long fact = 1;
-        int i;
-        for (i = 2; i <= n; i++)
-            fact *= i;
-        return fact;
-    }
-    ```
+   Iterative version
+   ```c
+   long long factorialIterative(int n) {
+       long long fact = 1;
+       int i;
+       for (i = 2; i <= n; i++)
+           fact *= i;
+       return fact;
+   }
+   ```
 
-    Complete program
-    ```c
-    #include <stdio.h>
+   Complete program
+   ```c
+   #include <stdio.h>
 
-    long long factorialRecursive(int n) {
-        if (n <= 1) return 1;
-        return n * factorialRecursive(n - 1);
-    }
+   long long factorialRecursive(int n) {
+       if (n <= 1) return 1;
+       return n * factorialRecursive(n - 1);
+   }
 
-    long long factorialIterative(int n) {
-        long long fact = 1;
-        for (int i = 2; i <= n; i++) fact *= i;
-        return fact;
-    }
+   long long factorialIterative(int n) {
+       long long fact = 1;
+       for (int i = 2; i <= n; i++) fact *= i;
+       return fact;
+   }
 
-    int main(void) {
-        int n;
-        printf("Enter a number: ");
-        scanf("%d", &n);
-        printf("Recursive: %lld\n", factorialRecursive(n));
-        printf("Iterative: %lld\n", factorialIterative(n));
-        return 0;
-    }
-    ```
+   int main(void) {
+       int n;
+       printf("Enter a number: ");
+       scanf("%d", &n);
+       printf("Recursive: %lld\n", factorialRecursive(n));
+       printf("Iterative: %lld\n", factorialIterative(n));
+       return 0;
+   }
+   ```
 
-    Comparison
+   Comparison
 
-    | Point | Recursive | Iterative |
-    |---|---|---|
-    | Time complexity | O(n) | O(n) |
-    | Space complexity | O(n) — call stack | O(1) |
-    | Code length | Shorter, closer to the maths | Slightly longer |
-    | Speed | Slower, function-call overhead | Faster |
-    | Risk | Stack overflow for large n | None |
+   | Point | Recursive | Iterative |
+   |---|---|---|
+   | Time complexity | O(n) | O(n) |
+   | Space complexity | O(n) — call stack | O(1) |
+   | Code length | Shorter, closer to the maths | Slightly longer |
+   | Speed | Slower, function-call overhead | Faster |
+   | Risk | Stack overflow for large n | None |
 
 31. **১. পাইথন প্রোগ্রামিং এর রিকার্সিভ ফাংশন ব্যবহার করে ১০টি সংখ্যার যোগফল বের করার প্রোগ্রাম লিখ।** *[PGCL Sub Assistant Engineer (CSE) 2021 compact it 946 (ET: BUET)]*
 
@@ -14391,303 +14391,303 @@ Answer:
 
 Answer: Recursion is a technique in which a function calls itself to solve a smaller version of the same problem, until a base case is reached that can be answered directly.
 
-    Two mandatory parts
-    - Base case — the stopping condition.
-    - Recursive case — the self-call on a smaller input.
+   Two mandatory parts
+   - Base case — the stopping condition.
+   - Recursive case — the self-call on a smaller input.
 
-    Simple example — sum of the first n natural numbers
-    ```c
-    #include <stdio.h>
+   Simple example — sum of the first n natural numbers
+   ```c
+   #include <stdio.h>
 
-    int sum(int n) {
-        if (n == 0)
-            return 0;                    // base case
-        return n + sum(n - 1);           // recursive case
-    }
+   int sum(int n) {
+       if (n == 0)
+           return 0;                    // base case
+       return n + sum(n - 1);           // recursive case
+   }
 
-    int main(void) {
-        int n;
-        printf("Enter n: ");
-        scanf("%d", &n);
-        printf("Sum of 1 to %d = %d\n", n, sum(n));
-        return 0;
-    }
-    ```
+   int main(void) {
+       int n;
+       printf("Enter n: ");
+       scanf("%d", &n);
+       printf("Sum of 1 to %d = %d\n", n, sum(n));
+       return 0;
+   }
+   ```
 
-    Trace for n = 4
-    - `sum(4) = 4 + sum(3) = 4 + 3 + sum(2) = 4 + 3 + 2 + sum(1) = 4 + 3 + 2 + 1 + sum(0)`
-    - `sum(0) = 0`, so the total unwinds to `10`.
+   Trace for n = 4
+   - `sum(4) = 4 + sum(3) = 4 + 3 + sum(2) = 4 + 3 + 2 + sum(1) = 4 + 3 + 2 + 1 + sum(0)`
+   - `sum(0) = 0`, so the total unwinds to `10`.
 
-    - Every recursive call keeps its own stack frame, which is why the intermediate values are remembered.
-    - Recursion gives shorter, clearer code for naturally recursive problems, at the cost of extra memory and slower execution.
+   - Every recursive call keeps its own stack frame, which is why the intermediate values are remembered.
+   - Recursion gives shorter, clearer code for naturally recursive problems, at the cost of extra memory and slower execution.
 
 33. **Usually, recursion involves a function calling itself until specified condition is met and it is very useful to find out the factorial. Write a recursive algorithm to find the factorial of a number.** *[Sonali & Janata Bank Officer (IT) 2020 compact it 985 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
 Answer:
 
-    Algorithm
-    ```
-    Algorithm FACTORIAL(n)
-    Input : a non-negative integer n
-    Output: the value of n!
+   Algorithm
+   ```
+   Algorithm FACTORIAL(n)
+   Input : a non-negative integer n
+   Output: the value of n!
 
-    Step 1: Start
-    Step 2: if n < 0 then
-                print "Not defined" and stop
-    Step 3: if n = 0 or n = 1 then
-                return 1                       // base case
-    Step 4: else
-                return n × FACTORIAL(n − 1)    // recursive case
-    Step 5: Stop
-    ```
+   Step 1: Start
+   Step 2: if n < 0 then
+               print "Not defined" and stop
+   Step 3: if n = 0 or n = 1 then
+               return 1                       // base case
+   Step 4: else
+               return n × FACTORIAL(n − 1)    // recursive case
+   Step 5: Stop
+   ```
 
-    Implementation
-    ```c
-    unsigned long long factorial(int n) {
-        if (n == 0 || n == 1) return 1;
-        return n * factorial(n - 1);
-    }
-    ```
+   Implementation
+   ```c
+   unsigned long long factorial(int n) {
+       if (n == 0 || n == 1) return 1;
+       return n * factorial(n - 1);
+   }
+   ```
 
-    Why recursion suits factorial
-    - The mathematical definition is itself recursive: `n! = n × (n−1)!` with `0! = 1`.
-    - The code therefore reads exactly like the definition, which makes it easy to verify as correct.
+   Why recursion suits factorial
+   - The mathematical definition is itself recursive: `n! = n × (n−1)!` with `0! = 1`.
+   - The code therefore reads exactly like the definition, which makes it easy to verify as correct.
 
-    - Time complexity `O(n)` — one multiplication per level.
-    - Space complexity `O(n)` — `n` stack frames stay open until the base case is reached.
-    - For large `n` the value overflows quickly: `21!` already exceeds a 64-bit integer.
+   - Time complexity `O(n)` — one multiplication per level.
+   - Space complexity `O(n)` — `n` stack frames stay open until the base case is reached.
+   - For large `n` the value overflows quickly: `21!` already exceeds a 64-bit integer.
 
 34. **(a) Write down a function to compute the sum of the row an $n \times m$ matrix of integer.** *[BPSC Assistant Programmer (CSE) 2019 compact it 1130-1131 (ET: N/A)]*
 
 Answer:
 
-    ```c
-    #include <stdio.h>
-    #define MAXM 20
+   ```c
+   #include <stdio.h>
+   #define MAXM 20
 
-    // stores the sum of each row into rowSum[]
-    void rowSums(int matrix[][MAXM], int n, int m, int rowSum[]) {
-        int i, j;
-        for (i = 0; i < n; i++) {
-            rowSum[i] = 0;
-            for (j = 0; j < m; j++)
-                rowSum[i] += matrix[i][j];
-        }
-    }
+   // stores the sum of each row into rowSum[]
+   void rowSums(int matrix[][MAXM], int n, int m, int rowSum[]) {
+       int i, j;
+       for (i = 0; i < n; i++) {
+           rowSum[i] = 0;
+           for (j = 0; j < m; j++)
+               rowSum[i] += matrix[i][j];
+       }
+   }
 
-    int main(void) {
-        int matrix[20][MAXM], rowSum[20];
-        int n, m, i, j;
+   int main(void) {
+       int matrix[20][MAXM], rowSum[20];
+       int n, m, i, j;
 
-        printf("Enter n and m: ");
-        scanf("%d %d", &n, &m);
+       printf("Enter n and m: ");
+       scanf("%d %d", &n, &m);
 
-        printf("Enter matrix elements:\n");
-        for (i = 0; i < n; i++)
-            for (j = 0; j < m; j++)
-                scanf("%d", &matrix[i][j]);
+       printf("Enter matrix elements:\n");
+       for (i = 0; i < n; i++)
+           for (j = 0; j < m; j++)
+               scanf("%d", &matrix[i][j]);
 
-        rowSums(matrix, n, m, rowSum);
+       rowSums(matrix, n, m, rowSum);
 
-        for (i = 0; i < n; i++)
-            printf("Sum of row %d = %d\n", i + 1, rowSum[i]);
-        return 0;
-    }
-    ```
+       for (i = 0; i < n; i++)
+           printf("Sum of row %d = %d\n", i + 1, rowSum[i]);
+       return 0;
+   }
+   ```
 
-    Example
-    - For the matrix `{{1,2,3},{4,5,6}}` the row sums are `6` and `15`.
+   Example
+   - For the matrix `{{1,2,3},{4,5,6}}` the row sums are `6` and `15`.
 
-    - In C the second dimension of a 2-D array parameter must be a compile-time constant, which is why `MAXM` is used in the signature.
-    - Passing `rowSum[]` lets the function return `n` values at once, since a C function can return only one value directly.
-    - Time complexity `O(n × m)`, space `O(n)` for the result array.
+   - In C the second dimension of a 2-D array parameter must be a compile-time constant, which is why `MAXM` is used in the signature.
+   - Passing `rowSum[]` lets the function return `n` values at once, since a C function can return only one value directly.
+   - Time complexity `O(n × m)`, space `O(n)` for the result array.
 
 35. **What is recursive function? Give an example of recursive function.** *[WZPDCL Assistant Engineer (CSE) 2019 compact it 1152 (ET: KUET)]*
 
 Answer: A recursive function is a function that calls itself, either directly or indirectly, in order to solve a smaller instance of the same problem.
 
-    Requirements
-    - A base case, which returns a value without calling the function again. This is what terminates the recursion.
-    - A recursive case, which calls the function with an argument that is closer to the base case.
+   Requirements
+   - A base case, which returns a value without calling the function again. This is what terminates the recursion.
+   - A recursive case, which calls the function with an argument that is closer to the base case.
 
-    Example — Fibonacci numbers
-    ```c
-    #include <stdio.h>
+   Example — Fibonacci numbers
+   ```c
+   #include <stdio.h>
 
-    int fibonacci(int n) {
-        if (n == 0) return 0;            // base case 1
-        if (n == 1) return 1;            // base case 2
-        return fibonacci(n - 1) + fibonacci(n - 2);
-    }
+   int fibonacci(int n) {
+       if (n == 0) return 0;            // base case 1
+       if (n == 1) return 1;            // base case 2
+       return fibonacci(n - 1) + fibonacci(n - 2);
+   }
 
-    int main(void) {
-        int i;
-        for (i = 0; i < 10; i++)
-            printf("%d ", fibonacci(i));
-        return 0;
-    }
-    ```
+   int main(void) {
+       int i;
+       for (i = 0; i < 10; i++)
+           printf("%d ", fibonacci(i));
+       return 0;
+   }
+   ```
 
-    Output
-    ```
-    0 1 1 2 3 5 8 13 21 34
-    ```
+   Output
+   ```
+   0 1 1 2 3 5 8 13 21 34
+   ```
 
-    Types of recursion
-    - Direct — the function calls itself, as above.
-    - Indirect — function A calls B, and B calls A back.
-    - Tail recursion — the recursive call is the very last operation, which some compilers optimise into a loop.
+   Types of recursion
+   - Direct — the function calls itself, as above.
+   - Indirect — function A calls B, and B calls A back.
+   - Tail recursion — the recursive call is the very last operation, which some compilers optimise into a loop.
 
-    - Note this Fibonacci version is `O(2ⁿ)` because it recomputes the same values repeatedly. Adding memoization reduces it to `O(n)`.
+   - Note this Fibonacci version is `O(2ⁿ)` because it recomputes the same values repeatedly. Adding memoization reduces it to `O(n)`.
 
 36. **Difference between call by value and call by reference with example.** *[Palli Sanchay Bank Assistant Programmer 2018 compact it 1166-1167 (ET: N/A)]*
 
 Answer:
 
-    | Point | Call by Value | Call by Reference |
-    |---|---|---|
-    | What is passed | A copy of the value | The address of the variable |
-    | Original variable | Cannot be changed | Can be changed |
-    | Parameter declared as | `int x` | `int *x` |
-    | Call written as | `f(a)` | `f(&a)` |
-    | Memory | Two copies exist | One shared location |
-    | Efficiency for large data | Poor | Good |
+   | Point | Call by Value | Call by Reference |
+   |---|---|---|
+   | What is passed | A copy of the value | The address of the variable |
+   | Original variable | Cannot be changed | Can be changed |
+   | Parameter declared as | `int x` | `int *x` |
+   | Call written as | `f(a)` | `f(&a)` |
+   | Memory | Two copies exist | One shared location |
+   | Efficiency for large data | Poor | Good |
 
-    Example showing both
-    ```c
-    #include <stdio.h>
+   Example showing both
+   ```c
+   #include <stdio.h>
 
-    void swapByValue(int a, int b) {
-        int t = a; a = b; b = t;
-    }
+   void swapByValue(int a, int b) {
+       int t = a; a = b; b = t;
+   }
 
-    void swapByReference(int *a, int *b) {
-        int t = *a; *a = *b; *b = t;
-    }
+   void swapByReference(int *a, int *b) {
+       int t = *a; *a = *b; *b = t;
+   }
 
-    int main(void) {
-        int x = 10, y = 20;
+   int main(void) {
+       int x = 10, y = 20;
 
-        swapByValue(x, y);
-        printf("After call by value:     x = %d, y = %d\n", x, y);
+       swapByValue(x, y);
+       printf("After call by value:     x = %d, y = %d\n", x, y);
 
-        swapByReference(&x, &y);
-        printf("After call by reference: x = %d, y = %d\n", x, y);
-        return 0;
-    }
-    ```
+       swapByReference(&x, &y);
+       printf("After call by reference: x = %d, y = %d\n", x, y);
+       return 0;
+   }
+   ```
 
-    Output
-    ```
-    After call by value:     x = 10, y = 20
-    After call by reference: x = 20, y = 10
-    ```
+   Output
+   ```
+   After call by value:     x = 10, y = 20
+   After call by reference: x = 20, y = 10
+   ```
 
-    - The value version swaps only its own local copies, which vanish when the function returns.
-    - The reference version works through addresses, so it modifies the caller's actual variables.
+   - The value version swaps only its own local copies, which vanish when the function returns.
+   - The reference version works through addresses, so it modifies the caller's actual variables.
 
 37. **Write Algorithm of Fibonacci series.** *[Palli Sanchay Bank Programmer 2018 compact it 1171-1172 (ET: N/A)]*
 
 Answer: The Fibonacci series starts with 0 and 1, and every later term is the sum of the two before it: `F(n) = F(n−1) + F(n−2)`.
 
-    Iterative algorithm — the efficient one
-    ```
-    Algorithm FIBONACCI(n)
-    Step 1: Start
-    Step 2: set a = 0, b = 1
-    Step 3: if n >= 1, print a
-    Step 4: if n >= 2, print b
-    Step 5: for i = 3 to n
-                next = a + b
-                print next
-                a = b
-                b = next
-            end for
-    Step 6: Stop
-    ```
+   Iterative algorithm — the efficient one
+   ```
+   Algorithm FIBONACCI(n)
+   Step 1: Start
+   Step 2: set a = 0, b = 1
+   Step 3: if n >= 1, print a
+   Step 4: if n >= 2, print b
+   Step 5: for i = 3 to n
+               next = a + b
+               print next
+               a = b
+               b = next
+           end for
+   Step 6: Stop
+   ```
 
-    Recursive algorithm
-    ```
-    Algorithm FIB(n)
-    Step 1: if n = 0 then return 0
-    Step 2: if n = 1 then return 1
-    Step 3: return FIB(n − 1) + FIB(n − 2)
-    ```
+   Recursive algorithm
+   ```
+   Algorithm FIB(n)
+   Step 1: if n = 0 then return 0
+   Step 2: if n = 1 then return 1
+   Step 3: return FIB(n − 1) + FIB(n − 2)
+   ```
 
-    - Series: `0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, ...`
-    - The iterative version runs in `O(n)` time and `O(1)` space.
-    - The recursive version is `O(2ⁿ)` in time because branches recompute the same values; memoization or a DP table reduces it to `O(n)`.
+   - Series: `0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, ...`
+   - The iterative version runs in `O(n)` time and `O(1)` space.
+   - The recursive version is `O(2ⁿ)` in time because branches recompute the same values; memoization or a DP table reduces it to `O(n)`.
 
 38. **Write the performance of a non-recursive function which is written in recursive way.** *[Agrani Bank Ltd. Officer (ICT) 2017 compact it 1224 (ET: N/A)]*
 
 Answer: When an iterative (non-recursive) task is rewritten recursively, correctness stays the same but performance normally gets worse.
 
-    Comparison for the same problem
+   Comparison for the same problem
 
-    | Aspect | Iterative version | Recursive version |
-    |---|---|---|
-    | Time complexity | Same order, e.g. O(n) | Same order, but a larger constant |
-    | Actual speed | Faster | Slower — every call has overhead |
-    | Space complexity | O(1) | O(n) for the call stack |
-    | Overhead per step | Loop counter update | Push arguments, return address and locals; then pop |
-    | Risk | None | Stack overflow when the depth is large |
-    | Code readability | Longer but explicit | Shorter and closer to the definition |
+   | Aspect | Iterative version | Recursive version |
+   |---|---|---|
+   | Time complexity | Same order, e.g. O(n) | Same order, but a larger constant |
+   | Actual speed | Faster | Slower — every call has overhead |
+   | Space complexity | O(1) | O(n) for the call stack |
+   | Overhead per step | Loop counter update | Push arguments, return address and locals; then pop |
+   | Risk | None | Stack overflow when the depth is large |
+   | Code readability | Longer but explicit | Shorter and closer to the definition |
 
-    Example — sum of 1 to n
-    ```c
-    int sumIterative(int n) { int s = 0; for (int i = 1; i <= n; i++) s += i; return s; }
-    int sumRecursive(int n) { return (n == 0) ? 0 : n + sumRecursive(n - 1); }
-    ```
-    - Both are `O(n)` in time, but the recursive one uses `O(n)` stack space and will crash for `n` around a million, whereas the iterative one handles it easily.
+   Example — sum of 1 to n
+   ```c
+   int sumIterative(int n) { int s = 0; for (int i = 1; i <= n; i++) s += i; return s; }
+   int sumRecursive(int n) { return (n == 0) ? 0 : n + sumRecursive(n - 1); }
+   ```
+   - Both are `O(n)` in time, but the recursive one uses `O(n)` stack space and will crash for `n` around a million, whereas the iterative one handles it easily.
 
-    Where recursion is still worth it
-    - Problems that are naturally recursive — tree traversal, Tower of Hanoi, backtracking, divide and conquer. There the clarity gained outweighs the overhead.
-    - Tail-recursive functions can be optimised by the compiler into a loop, removing the stack cost entirely.
+   Where recursion is still worth it
+   - Problems that are naturally recursive — tree traversal, Tower of Hanoi, backtracking, divide and conquer. There the clarity gained outweighs the overhead.
+   - Tail-recursive functions can be optimised by the compiler into a loop, removing the stack cost entirely.
 
 39. **Write a program in C with recursive function to compute the value $X^n$ where n is a positive integer and x has real value.** *[Multiple Ministry Assistant Programmer 2017 compact it 1235-1236 (ET: N/A)]*
 
 Answer:
 
-    ```c
-    #include <stdio.h>
+   ```c
+   #include <stdio.h>
 
-    double power(double x, int n) {
-        if (n == 0)
-            return 1.0;                  // base case: x^0 = 1
-        return x * power(x, n - 1);      // recursive case
-    }
+   double power(double x, int n) {
+       if (n == 0)
+           return 1.0;                  // base case: x^0 = 1
+       return x * power(x, n - 1);      // recursive case
+   }
 
-    int main(void) {
-        double x;
-        int n;
+   int main(void) {
+       double x;
+       int n;
 
-        printf("Enter x (real) and n (positive integer): ");
-        scanf("%lf %d", &x, &n);
+       printf("Enter x (real) and n (positive integer): ");
+       scanf("%lf %d", &x, &n);
 
-        printf("%.2lf ^ %d = %.4lf\n", x, n, power(x, n));
-        return 0;
-    }
-    ```
+       printf("%.2lf ^ %d = %.4lf\n", x, n, power(x, n));
+       return 0;
+   }
+   ```
 
-    Trace for `x = 2.5`, `n = 3`
-    - `power(2.5, 3) = 2.5 × power(2.5, 2)`
-    - `power(2.5, 2) = 2.5 × power(2.5, 1)`
-    - `power(2.5, 1) = 2.5 × power(2.5, 0)`
-    - `power(2.5, 0) = 1.0` — base case
-    - Unwinding: `2.5`, `6.25`, `15.625`
+   Trace for `x = 2.5`, `n = 3`
+   - `power(2.5, 3) = 2.5 × power(2.5, 2)`
+   - `power(2.5, 2) = 2.5 × power(2.5, 1)`
+   - `power(2.5, 1) = 2.5 × power(2.5, 0)`
+   - `power(2.5, 0) = 1.0` — base case
+   - Unwinding: `2.5`, `6.25`, `15.625`
 
-    Faster version — exponentiation by squaring
-    ```c
-    double fastPower(double x, int n) {
-        if (n == 0) return 1.0;
-        double half = fastPower(x, n / 2);
-        if (n % 2 == 0) return half * half;
-        return x * half * half;
-    }
-    ```
+   Faster version — exponentiation by squaring
+   ```c
+   double fastPower(double x, int n) {
+       if (n == 0) return 1.0;
+       double half = fastPower(x, n / 2);
+       if (n % 2 == 0) return half * half;
+       return x * half * half;
+   }
+   ```
 
-    - The simple version is `O(n)`; the squaring version is `O(log n)`, since it halves the exponent at every step.
-    - `double` is used because `x` may be a real number and the result grows fast.
+   - The simple version is `O(n)`; the squaring version is `O(log n)`, since it halves the exponent at every step.
+   - `double` is used because `x` may be a real number and the result grows fast.
 
 ## Operators, Data Types & Language Concepts (26)
 
@@ -14986,33 +14986,33 @@ Answer: Both add 1 to `i`. The difference is WHEN the new value becomes visible 
 
 Answer: Programming errors fall into four types.
 
-    (a) Syntax errors
-    - Violations of the language's grammar rules, caught by the compiler.
-    - Examples: missing semicolon, unbalanced brace, misspelled keyword.
-    - The program does not compile at all.
+   (a) Syntax errors
+   - Violations of the language's grammar rules, caught by the compiler.
+   - Examples: missing semicolon, unbalanced brace, misspelled keyword.
+   - The program does not compile at all.
 
-    (b) Semantic errors
-    - The statement is grammatically valid but meaningless to the compiler.
-    - Examples: using an undeclared variable, assigning a string to an `int`, calling a function with the wrong argument types.
+   (b) Semantic errors
+   - The statement is grammatically valid but meaningless to the compiler.
+   - Examples: using an undeclared variable, assigning a string to an `int`, calling a function with the wrong argument types.
 
-    (c) Run-time errors
-    - The program compiles and starts, then fails while executing.
-    - Examples: division by zero, array index out of bounds, null pointer dereference, opening a file that does not exist, memory exhaustion.
-    - Prevented by input validation and bounds checking.
+   (c) Run-time errors
+   - The program compiles and starts, then fails while executing.
+   - Examples: division by zero, array index out of bounds, null pointer dereference, opening a file that does not exist, memory exhaustion.
+   - Prevented by input validation and bounds checking.
 
-    (d) Logical errors
-    - The program runs to completion but produces the wrong answer. The compiler cannot detect these at all.
-    - Examples: using `+` where `-` was meant, a loop that runs one time too many (off-by-one), wrong operator precedence.
-    - Found only by testing and careful dry runs, and fixed by debugging.
+   (d) Logical errors
+   - The program runs to completion but produces the wrong answer. The compiler cannot detect these at all.
+   - Examples: using `+` where `-` was meant, a loop that runs one time too many (off-by-one), wrong operator precedence.
+   - Found only by testing and careful dry runs, and fixed by debugging.
 
-    | Error type | Detected by | Program runs? | Result |
-    |---|---|---|---|
-    | Syntax | Compiler | No | Compilation fails |
-    | Semantic | Compiler | No | Compilation fails |
-    | Run-time | While executing | Starts, then crashes | Abnormal termination |
-    | Logical | Nothing automatic | Yes, fully | Wrong output |
+   | Error type | Detected by | Program runs? | Result |
+   |---|---|---|---|
+   | Syntax | Compiler | No | Compilation fails |
+   | Semantic | Compiler | No | Compilation fails |
+   | Run-time | While executing | Starts, then crashes | Abnormal termination |
+   | Logical | Nothing automatic | Yes, fully | Wrong output |
 
-    - Logical errors are the hardest to find, because nothing warns you — only comparing the output with the expected result reveals them.
+   - Logical errors are the hardest to find, because nothing warns you — only comparing the output with the expected result reveals them.
 
    The stages where things go wrong
    ![The C build pipeline from source file through preprocessor, compiler, assembler and linker to the final executable](images/c-compilation-gfg.png)
@@ -15257,51 +15257,51 @@ Answer:
 
 Answer:
 
-    | Point | Array | Structure |
-    |---|---|---|
-    | Member data types | All identical (homogeneous) | May differ (heterogeneous) |
-    | Keyword required | None | `struct` |
-    | Element access | By index — `a[0]`, `a[1]` | By member name — `s.roll`, `s.name` |
-    | Memory layout | Strictly contiguous, no gaps | Contiguous but padding may be added for alignment |
-    | Whole assignment | `a = b;` is illegal | `s1 = s2;` is legal |
-    | Function argument | Decays to a pointer, behaves like call by reference | Copied by value unless a pointer is passed |
-    | Size | `n × sizeof(element)` | Sum of members plus padding |
-    | Purpose | Many values of one kind | Several attributes of one entity |
+   | Point | Array | Structure |
+   |---|---|---|
+   | Member data types | All identical (homogeneous) | May differ (heterogeneous) |
+   | Keyword required | None | `struct` |
+   | Element access | By index — `a[0]`, `a[1]` | By member name — `s.roll`, `s.name` |
+   | Memory layout | Strictly contiguous, no gaps | Contiguous but padding may be added for alignment |
+   | Whole assignment | `a = b;` is illegal | `s1 = s2;` is legal |
+   | Function argument | Decays to a pointer, behaves like call by reference | Copied by value unless a pointer is passed |
+   | Size | `n × sizeof(element)` | Sum of members plus padding |
+   | Purpose | Many values of one kind | Several attributes of one entity |
 
-    Example
-    ```c
-    int marks[3] = {80, 75, 90};              // array
+   Example
+   ```c
+   int marks[3] = {80, 75, 90};              // array
 
-    struct Book {                              // structure
-        char title[50];
-        char author[30];
-        float price;
-        int pages;
-    };
-    struct Book b = {"C Programming", "Ritchie", 550.0, 272};
-    ```
+   struct Book {                              // structure
+       char title[50];
+       char author[30];
+       float price;
+       int pages;
+   };
+   struct Book b = {"C Programming", "Ritchie", 550.0, 272};
+   ```
 
-    - The two are often combined — `struct Book library[100];` is an array of structures, which is how records are usually stored.
+   - The two are often combined — `struct Book library[100];` is an array of structures, which is how records are usually stored.
 
 15. **Write some default data type in C.** *[BCC CA Monitoring System Project 2021 compact it 830 (ET: N/A)]*
 
 Answer: The built-in (primary) data types of C are:
 
-    | Data type | Size | Range | Format specifier |
-    |---|---|---|---|
-    | `char` | 1 byte | −128 to 127 | %c |
-    | `int` | 4 bytes | −2,147,483,648 to 2,147,483,647 | %d |
-    | `float` | 4 bytes | 1.2e−38 to 3.4e+38, 6 decimal digits | %f |
-    | `double` | 8 bytes | 2.3e−308 to 1.7e+308, 15 decimal digits | %lf |
-    | `void` | 0 byte | no value | — |
+   | Data type | Size | Range | Format specifier |
+   |---|---|---|---|
+   | `char` | 1 byte | −128 to 127 | %c |
+   | `int` | 4 bytes | −2,147,483,648 to 2,147,483,647 | %d |
+   | `float` | 4 bytes | 1.2e−38 to 3.4e+38, 6 decimal digits | %f |
+   | `double` | 8 bytes | 2.3e−308 to 1.7e+308, 15 decimal digits | %lf |
+   | `void` | 0 byte | no value | — |
 
-    With modifiers
-    - `short int` (2 bytes), `long int` (8 bytes on 64-bit Linux), `long long int` (8 bytes)
-    - `unsigned int` (0 to 4,294,967,295), `signed char`, `unsigned char` (0 to 255)
-    - `long double` (usually 12 or 16 bytes)
+   With modifiers
+   - `short int` (2 bytes), `long int` (8 bytes on 64-bit Linux), `long long int` (8 bytes)
+   - `unsigned int` (0 to 4,294,967,295), `signed char`, `unsigned char` (0 to 255)
+   - `long double` (usually 12 or 16 bytes)
 
-    - These sizes are typical but not guaranteed by the standard; they depend on the compiler and architecture. Use `sizeof()` and `<limits.h>` to check.
-    - Beyond these, C provides derived types (array, pointer, function) and user-defined types (`struct`, `union`, `enum`, `typedef`).
+   - These sizes are typical but not guaranteed by the standard; they depend on the compiler and architecture. Use `sizeof()` and `<limits.h>` to check.
+   - Beyond these, C provides derived types (array, pointer, function) and user-defined types (`struct`, `union`, `enum`, `typedef`).
 
    The built-in types
    ![C data types classified into primary, derived and user-defined categories](images/c-data-types-gfg.webp)
@@ -15312,74 +15312,74 @@ Answer: The built-in (primary) data types of C are:
 
 Answer:
 
-    | Point | Structure | Array |
-    |---|---|---|
-    | Members | Different data types allowed | All the same data type |
-    | Declared with | `struct` keyword | Just the type and `[]` |
-    | Accessed by | Member name and the `.` operator | Numeric index |
-    | Assignment of whole object | Allowed | Not allowed |
-    | Default passing to function | By value (a full copy) | By reference (pointer decay) |
-    | Memory | Members laid out in order, with padding | Elements packed with no gaps |
-    | Typical use | One record with several fields | A list of similar values |
+   | Point | Structure | Array |
+   |---|---|---|
+   | Members | Different data types allowed | All the same data type |
+   | Declared with | `struct` keyword | Just the type and `[]` |
+   | Accessed by | Member name and the `.` operator | Numeric index |
+   | Assignment of whole object | Allowed | Not allowed |
+   | Default passing to function | By value (a full copy) | By reference (pointer decay) |
+   | Memory | Members laid out in order, with padding | Elements packed with no gaps |
+   | Typical use | One record with several fields | A list of similar values |
 
-    Quick example
-    ```c
-    struct Student { int roll; char name[20]; float gpa; };  // structure
-    int rolls[50];                                            // array
-    ```
+   Quick example
+   ```c
+   struct Student { int roll; char name[20]; float gpa; };  // structure
+   int rolls[50];                                            // array
+   ```
 
-    - A structure describes ONE thing with many properties; an array describes MANY things of one property.
-    - Note that `sizeof` on a structure can exceed the sum of its members because of alignment padding, whereas an array's size is always exact.
+   - A structure describes ONE thing with many properties; an array describes MANY things of one property.
+   - Note that `sizeof` on a structure can exceed the sum of its members because of alignment padding, whereas an array's size is always exact.
 
 17. **Short question: (i) Difference between ++i and i++ (ii) Difference between Overloading and Overriding (iii) Polymorphism in Java (iv) String variable (v) Control structure in C programming (vi) Stack (vii) Debugging (viii) Increment and Decrement process in C programming (ix) Object in C++ (x) Data encapsulation** *[National University Assistant Programmer 2020 compact it 978-980 (ET: DU)]*
 
 Answer:
 
-    (i) ++i vs i++
-    - `++i` increments first and gives the new value; `i++` gives the old value and increments afterwards. Both change `i` by 1.
+   (i) ++i vs i++
+   - `++i` increments first and gives the new value; `i++` gives the old value and increments afterwards. Both change `i` by 1.
 
-    (ii) Overloading vs Overriding
+   (ii) Overloading vs Overriding
 
-    | Point | Overloading | Overriding |
-    |---|---|---|
-    | Where | Same class | Base class and derived class |
-    | Signature | Must differ | Must be identical |
-    | Binding | Compile time (static) | Run time (dynamic) |
-    | Also called | Compile-time polymorphism | Run-time polymorphism |
+   | Point | Overloading | Overriding |
+   |---|---|---|
+   | Where | Same class | Base class and derived class |
+   | Signature | Must differ | Must be identical |
+   | Binding | Compile time (static) | Run time (dynamic) |
+   | Also called | Compile-time polymorphism | Run-time polymorphism |
 
-    (iii) Polymorphism in Java
-    - "One name, many forms." A method call takes different behaviour depending on the object.
-    - Compile-time polymorphism through method overloading; run-time polymorphism through method overriding with a base-class reference pointing to a derived object.
+   (iii) Polymorphism in Java
+   - "One name, many forms." A method call takes different behaviour depending on the object.
+   - Compile-time polymorphism through method overloading; run-time polymorphism through method overriding with a base-class reference pointing to a derived object.
 
-    (iv) String variable
-    - In C, a string is a `char` array ending with the null character `'\0'`, for example `char name[20] = "Rahim";`. There is no separate string type.
-    - In Java and C++ there is a proper `String` / `std::string` class with built-in operations.
+   (iv) String variable
+   - In C, a string is a `char` array ending with the null character `'\0'`, for example `char name[20] = "Rahim";`. There is no separate string type.
+   - In Java and C++ there is a proper `String` / `std::string` class with built-in operations.
 
-    (v) Control structures in C
-    - Sequential — statements run one after another.
-    - Selection — `if`, `if-else`, nested `if`, `switch`.
-    - Iteration — `for`, `while`, `do-while`.
-    - Jump — `break`, `continue`, `goto`, `return`.
+   (v) Control structures in C
+   - Sequential — statements run one after another.
+   - Selection — `if`, `if-else`, nested `if`, `switch`.
+   - Iteration — `for`, `while`, `do-while`.
+   - Jump — `break`, `continue`, `goto`, `return`.
 
-    (vi) Stack
-    - A linear data structure following LIFO (Last In, First Out). Insertion and deletion both happen at one end called the top.
-    - Operations: `push`, `pop`, `peek`, `isEmpty`, each `O(1)`.
-    - Uses: function call management, expression evaluation, undo operations, backtracking.
+   (vi) Stack
+   - A linear data structure following LIFO (Last In, First Out). Insertion and deletion both happen at one end called the top.
+   - Operations: `push`, `pop`, `peek`, `isEmpty`, each `O(1)`.
+   - Uses: function call management, expression evaluation, undo operations, backtracking.
 
-    (vii) Debugging
-    - The process of finding and removing errors from a program.
-    - Techniques: print statements, a debugger with breakpoints and step execution, code review, unit tests, dry runs.
+   (vii) Debugging
+   - The process of finding and removing errors from a program.
+   - Techniques: print statements, a debugger with breakpoints and step execution, code review, unit tests, dry runs.
 
-    (viii) Increment and decrement in C
-    - `++` adds 1 and `--` subtracts 1. Each has a prefix and a postfix form, which differ in the value returned to the expression.
+   (viii) Increment and decrement in C
+   - `++` adds 1 and `--` subtracts 1. Each has a prefix and a postfix form, which differ in the value returned to the expression.
 
-    (ix) Object in C++
-    - An instance of a class. The class is the blueprint; the object is the actual variable that occupies memory and holds real data.
-    - `Student s1;` creates an object `s1` of class `Student`.
+   (ix) Object in C++
+   - An instance of a class. The class is the blueprint; the object is the actual variable that occupies memory and holds real data.
+   - `Student s1;` creates an object `s1` of class `Student`.
 
-    (x) Data encapsulation
-    - Binding data and the functions that operate on it into a single unit (the class), and hiding the internal data from outside access.
-    - Achieved with `private` members and `public` getter and setter methods. It protects data integrity and is one of the four pillars of OOP.
+   (x) Data encapsulation
+   - Binding data and the functions that operate on it into a single unit (the class), and hiding the internal data from outside access.
+   - Achieved with `private` members and `public` getter and setter methods. It protects data integrity and is one of the four pillars of OOP.
 
 18. **নিচের if-else কে switch case এ পরিনত করুন। if(ch== 'A':: ch== 'E' :: ch== 'I' :: ch == 'O':: ch== 'U')** *[BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1021 (ET: N/A)]*
 
@@ -15492,39 +15492,39 @@ Answer:
 
 Answer: Errors made while coding fall into four categories.
 
-    (a) Syntax error — breaking the grammar of the language, caught by the compiler.
-    ```c
-    int a = 10        // missing semicolon
-    printf("%d", a)   // missing semicolon
-    ```
-    - The program will not compile until fixed.
+   (a) Syntax error — breaking the grammar of the language, caught by the compiler.
+   ```c
+   int a = 10        // missing semicolon
+   printf("%d", a)   // missing semicolon
+   ```
+   - The program will not compile until fixed.
 
-    (b) Semantic error — grammatically valid but meaningless.
-    ```c
-    int a;
-    a = "Hello";      // assigning a string to an int
-    printf("%d", b);  // b was never declared
-    ```
+   (b) Semantic error — grammatically valid but meaningless.
+   ```c
+   int a;
+   a = "Hello";      // assigning a string to an int
+   printf("%d", b);  // b was never declared
+   ```
 
-    (c) Run-time error — appears only while the program is executing.
-    ```c
-    int a = 10, b = 0;
-    printf("%d", a / b);        // division by zero, crashes
+   (c) Run-time error — appears only while the program is executing.
+   ```c
+   int a = 10, b = 0;
+   printf("%d", a / b);        // division by zero, crashes
 
-    int arr[5];
-    arr[10] = 100;              // index out of bounds
-    ```
+   int arr[5];
+   arr[10] = 100;              // index out of bounds
+   ```
 
-    (d) Logical error — the program runs perfectly but gives a wrong result.
-    ```c
-    // intended: average of two numbers
-    average = a + b / 2;        // wrong, should be (a + b) / 2
+   (d) Logical error — the program runs perfectly but gives a wrong result.
+   ```c
+   // intended: average of two numbers
+   average = a + b / 2;        // wrong, should be (a + b) / 2
     
-    for (i = 1; i <= 10; i++)   // off-by-one if 1 to 9 was intended
-    ```
-    - Nothing warns the programmer; only testing against expected output reveals it.
+   for (i = 1; i <= 10; i++)   // off-by-one if 1 to 9 was intended
+   ```
+   - Nothing warns the programmer; only testing against expected output reveals it.
 
-    - Prevention: compile with warnings enabled (`gcc -Wall`), validate all input, use a debugger, and dry-run the logic on paper before coding.
+   - Prevention: compile with warnings enabled (`gcc -Wall`), validate all input, use a debugger, and dry-run the logic on paper before coding.
 
    ভুলগুলো কোন ধাপে ধরা পড়ে
    ![The compilation pipeline of a C program, from preprocessing through compiling and assembling to linking](images/c-compilation-gfg.png)
@@ -15535,75 +15535,75 @@ Answer: Errors made while coding fall into four categories.
 
 Answer:
 
-    Part 1 — i++ vs ++i
-    - `i++` (post-increment): the expression yields the OLD value, then `i` is incremented.
-    - `++i` (pre-increment): `i` is incremented first, and the expression yields the NEW value.
+   Part 1 — i++ vs ++i
+   - `i++` (post-increment): the expression yields the OLD value, then `i` is incremented.
+   - `++i` (pre-increment): `i` is incremented first, and the expression yields the NEW value.
 
-    ```c
-    int i = 5, a;
-    a = i++;        // a = 5, i = 6
+   ```c
+   int i = 5, a;
+   a = i++;        // a = 5, i = 6
     
-    int j = 5, b;
-    b = ++j;        // b = 6, j = 6
-    ```
-    - In both cases the variable ends up at 6. Only the value handed to the expression differs.
-    - As a standalone statement (`i++;`) the two are identical.
+   int j = 5, b;
+   b = ++j;        // b = 6, j = 6
+   ```
+   - In both cases the variable ends up at 6. Only the value handed to the expression differs.
+   - As a standalone statement (`i++;`) the two are identical.
 
-    Part 2 — Nested if
-    - A nested `if` is an `if` statement written inside the body of another `if` or `else`. The inner condition is tested only when the outer one is true.
+   Part 2 — Nested if
+   - A nested `if` is an `if` statement written inside the body of another `if` or `else`. The inner condition is tested only when the outer one is true.
 
-    ```c
-    if (marks >= 40) {
-        if (marks >= 80)
-            printf("Grade A+");
-        else if (marks >= 60)
-            printf("Grade A");
-        else
-            printf("Grade B");
-    }
-    else {
-        printf("Fail");
-    }
-    ```
+   ```c
+   if (marks >= 40) {
+       if (marks >= 80)
+           printf("Grade A+");
+       else if (marks >= 60)
+           printf("Grade A");
+       else
+           printf("Grade B");
+   }
+   else {
+       printf("Fail");
+   }
+   ```
 
-    - Use it when a decision depends on a previous decision — here the grade is only worked out for a student who has already passed.
-    - Caution: an `else` always binds to the nearest unmatched `if`, so braces should be used to make the intent explicit.
+   - Use it when a decision depends on a previous decision — here the grade is only worked out for a student who has already passed.
+   - Caution: an `else` always binds to the nearest unmatched `if`, so braces should be used to make the intent explicit.
 
 22. **(খ) C প্রোগ্রামিং ল্যাঙ্গুয়েজে Structure ও Union এর মধ্যে পার্থক্য কী? উদাহরণসহ লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1083 (ET: N/A)]*
 
 Answer: The key difference is memory. A structure gives every member its own space, while a union makes all members share one space.
 
-    | Point | Structure | Union |
-    |---|---|---|
-    | Keyword | `struct` | `union` |
-    | Memory allocated | Sum of all members, plus padding | Size of the LARGEST member only |
-    | Members holding a value | All at the same time | Only one at a time |
-    | Writing to one member | Others are unaffected | Others are overwritten |
-    | Initialisation | All members may be initialised | Only the first member can be initialised |
-    | Use case | A record with several independent fields | Saving memory when only one field is needed at a time |
+   | Point | Structure | Union |
+   |---|---|---|
+   | Keyword | `struct` | `union` |
+   | Memory allocated | Sum of all members, plus padding | Size of the LARGEST member only |
+   | Members holding a value | All at the same time | Only one at a time |
+   | Writing to one member | Others are unaffected | Others are overwritten |
+   | Initialisation | All members may be initialised | Only the first member can be initialised |
+   | Use case | A record with several independent fields | Saving memory when only one field is needed at a time |
 
-    Example
-    ```c
-    #include <stdio.h>
+   Example
+   ```c
+   #include <stdio.h>
 
-    struct S { int i; char c; float f; };
-    union  U { int i; char c; float f; };
+   struct S { int i; char c; float f; };
+   union  U { int i; char c; float f; };
 
-    int main(void) {
-        printf("sizeof(struct S) = %zu\n", sizeof(struct S));  // 12 (4+1+3 padding+4)
-        printf("sizeof(union U)  = %zu\n", sizeof(union U));   // 4  (largest member)
+   int main(void) {
+       printf("sizeof(struct S) = %zu\n", sizeof(struct S));  // 12 (4+1+3 padding+4)
+       printf("sizeof(union U)  = %zu\n", sizeof(union U));   // 4  (largest member)
 
-        union U u;
-        u.i = 65;
-        printf("u.i = %d\n", u.i);        // 65
-        u.c = 'A';
-        printf("u.i = %d\n", u.i);        // changed — same memory was overwritten
-        return 0;
-    }
-    ```
+       union U u;
+       u.i = 65;
+       printf("u.i = %d\n", u.i);        // 65
+       u.c = 'A';
+       printf("u.i = %d\n", u.i);        // changed — same memory was overwritten
+       return 0;
+   }
+   ```
 
-    - In the union, writing `u.c` corrupts `u.i`, because both occupy the same bytes.
-    - Unions are used in embedded systems and protocol parsing, where a field may hold one of several types depending on a separate tag.
+   - In the union, writing `u.c` corrupts `u.i`, because both occupy the same bytes.
+   - Unions are used in embedded systems and protocol parsing, where a field may hold one of several types depending on a separate tag.
 
    Structure বনাম Union
    ![C data types with structure and union shown among the user-defined types](images/c-data-types-gfg.webp)
@@ -15614,107 +15614,107 @@ Answer: The key difference is memory. A structure gives every member its own spa
 
 Answer: The options were not printed with the question, so the standard C operator precedence order is given, from highest to lowest.
 
-    | Level | Operators | Associativity |
-    |---|---|---|
-    | 1 | `()` `[]` `->` `.` | Left to right |
-    | 2 | `!` `~` `++` `--` unary `+` `-` `*` `&` `sizeof` | Right to left |
-    | 3 | `*` `/` `%` | Left to right |
-    | 4 | `+` `-` | Left to right |
-    | 5 | `<<` `>>` | Left to right |
-    | 6 | `<` `<=` `>` `>=` | Left to right |
-    | 7 | `==` `!=` | Left to right |
-    | 8 | `&` then `^` then `\|` | Left to right |
-    | 9 | `&&` | Left to right |
-    | 10 | `\|\|` | Left to right |
-    | 11 | `?:` | Right to left |
-    | 12 | `=` `+=` `-=` and other assignments | Right to left |
-    | 13 | `,` | Left to right |
+   | Level | Operators | Associativity |
+   |---|---|---|
+   | 1 | `()` `[]` `->` `.` | Left to right |
+   | 2 | `!` `~` `++` `--` unary `+` `-` `*` `&` `sizeof` | Right to left |
+   | 3 | `*` `/` `%` | Left to right |
+   | 4 | `+` `-` | Left to right |
+   | 5 | `<<` `>>` | Left to right |
+   | 6 | `<` `<=` `>` `>=` | Left to right |
+   | 7 | `==` `!=` | Left to right |
+   | 8 | `&` then `^` then `\|` | Left to right |
+   | 9 | `&&` | Left to right |
+   | 10 | `\|\|` | Left to right |
+   | 11 | `?:` | Right to left |
+   | 12 | `=` `+=` `-=` and other assignments | Right to left |
+   | 13 | `,` | Left to right |
 
-    Common memory aid: BODMAS extended — brackets, unary, multiplicative, additive, shift, relational, equality, bitwise, logical, conditional, assignment, comma.
+   Common memory aid: BODMAS extended — brackets, unary, multiplicative, additive, shift, relational, equality, bitwise, logical, conditional, assignment, comma.
 
-    - Example: `a = 2 + 3 * 4` gives 14, not 20, because `*` outranks `+`.
-    - Example: `a && b || c` is `(a && b) || c`, because `&&` outranks `||`.
-    - Important caution: precedence decides how an expression is GROUPED, not the ORDER in which operands are evaluated. The evaluation order of function arguments and of most operands is unspecified in C.
+   - Example: `a = 2 + 3 * 4` gives 14, not 20, because `*` outranks `+`.
+   - Example: `a && b || c` is `(a && b) || c`, because `&&` outranks `||`.
+   - Important caution: precedence decides how an expression is GROUPED, not the ORDER in which operands are evaluated. The evaluation order of function arguments and of most operands is unspecified in C.
 
 24. **(c) Is it possible to convert all if-else code into switch code block? Give an example.** *[BPSC Assistant Programmer (CSE) 2019 compact it 1130-1131 (ET: N/A)]*
 
 Answer: No. Not every `if-else` can be converted into a `switch`.
 
-    Why not — the restrictions of switch
-    - The controlling expression must be of integer or character type. Floating-point values and strings are not allowed.
-    - Each `case` label must be a compile-time CONSTANT. Variables and expressions cannot be used.
-    - Only equality is tested. Ranges and relational comparisons cannot be expressed directly.
+   Why not — the restrictions of switch
+   - The controlling expression must be of integer or character type. Floating-point values and strings are not allowed.
+   - Each `case` label must be a compile-time CONSTANT. Variables and expressions cannot be used.
+   - Only equality is tested. Ranges and relational comparisons cannot be expressed directly.
 
-    Example that CAN be converted — testing equality against constants
-    ```c
-    // if-else version
-    if (day == 1) printf("Sunday");
-    else if (day == 2) printf("Monday");
-    else if (day == 3) printf("Tuesday");
-    else printf("Invalid");
+   Example that CAN be converted — testing equality against constants
+   ```c
+   // if-else version
+   if (day == 1) printf("Sunday");
+   else if (day == 2) printf("Monday");
+   else if (day == 3) printf("Tuesday");
+   else printf("Invalid");
 
-    // switch version
-    switch (day) {
-        case 1: printf("Sunday");  break;
-        case 2: printf("Monday");  break;
-        case 3: printf("Tuesday"); break;
-        default: printf("Invalid");
-    }
-    ```
+   // switch version
+   switch (day) {
+       case 1: printf("Sunday");  break;
+       case 2: printf("Monday");  break;
+       case 3: printf("Tuesday"); break;
+       default: printf("Invalid");
+   }
+   ```
 
-    Example that CANNOT be converted — a range test
-    ```c
-    if (marks >= 80)      printf("A+");
-    else if (marks >= 70) printf("A");
-    else if (marks >= 60) printf("A-");
-    else                  printf("F");
-    ```
-    - A `switch` cannot express `marks >= 80`. A workaround is `switch (marks / 10)` with cases 10, 9, 8 and so on, but that only works because the ranges happen to be uniform.
+   Example that CANNOT be converted — a range test
+   ```c
+   if (marks >= 80)      printf("A+");
+   else if (marks >= 70) printf("A");
+   else if (marks >= 60) printf("A-");
+   else                  printf("F");
+   ```
+   - A `switch` cannot express `marks >= 80`. A workaround is `switch (marks / 10)` with cases 10, 9, 8 and so on, but that only works because the ranges happen to be uniform.
 
-    Other cases that cannot be converted
-    - Conditions on `float` or `double` values.
-    - Conditions comparing two variables, such as `if (a > b)`.
-    - Conditions using `&&` or `||` between different variables.
+   Other cases that cannot be converted
+   - Conditions on `float` or `double` values.
+   - Conditions comparing two variables, such as `if (a > b)`.
+   - Conditions using `&&` or `||` between different variables.
 
-    - Rule of thumb: `switch` suits a single variable compared against a fixed set of constants; `if-else` handles everything else.
+   - Rule of thumb: `switch` suits a single variable compared against a fixed set of constants; `if-else` handles everything else.
 
 25. **Using examples explain data types used in C language.** *[Multiple Ministry Assistant Programmer 2017 compact it 1231 (ET: N/A)]*
 
 Answer: A data type tells the compiler what kind of value a variable holds and how much memory to reserve for it. C data types fall into three groups.
 
-    (a) Primary (basic) data types
-    ```c
-    char grade = 'A';           // 1 byte,  −128 to 127
-    int age = 25;               // 4 bytes, about ±2.1 billion
-    float price = 99.50;        // 4 bytes, 6 decimal digits
-    double pi = 3.14159265358;  // 8 bytes, 15 decimal digits
-    void display(void);         // no value
-    ```
+   (a) Primary (basic) data types
+   ```c
+   char grade = 'A';           // 1 byte,  −128 to 127
+   int age = 25;               // 4 bytes, about ±2.1 billion
+   float price = 99.50;        // 4 bytes, 6 decimal digits
+   double pi = 3.14159265358;  // 8 bytes, 15 decimal digits
+   void display(void);         // no value
+   ```
 
-    (b) Derived data types
-    ```c
-    int marks[5] = {80, 75, 90, 65, 88};   // array
-    int *ptr = &age;                        // pointer
-    int add(int a, int b);                  // function
-    ```
+   (b) Derived data types
+   ```c
+   int marks[5] = {80, 75, 90, 65, 88};   // array
+   int *ptr = &age;                        // pointer
+   int add(int a, int b);                  // function
+   ```
 
-    (c) User-defined data types
-    ```c
-    struct Student { int roll; char name[30]; };   // structure
-    union Data { int i; float f; };                // union
-    enum Day { SUN, MON, TUE };                    // enumeration
-    typedef unsigned int uint;                     // type alias
-    ```
+   (c) User-defined data types
+   ```c
+   struct Student { int roll; char name[30]; };   // structure
+   union Data { int i; float f; };                // union
+   enum Day { SUN, MON, TUE };                    // enumeration
+   typedef unsigned int uint;                     // type alias
+   ```
 
-    Modifiers that change size or range
-    ```c
-    short int s;        // 2 bytes
-    long int l;         // 8 bytes on 64-bit Linux
-    unsigned int u;     // 0 to 4,294,967,295
-    ```
+   Modifiers that change size or range
+   ```c
+   short int s;        // 2 bytes
+   long int l;         // 8 bytes on 64-bit Linux
+   unsigned int u;     // 0 to 4,294,967,295
+   ```
 
-    - Actual sizes depend on the compiler and machine, so `sizeof()` should be used rather than assuming them.
-    - Choosing the right type matters: using `int` where `char` suffices wastes memory, and using `float` where `double` is needed loses precision.
+   - Actual sizes depend on the compiler and machine, so `sizeof()` should be used rather than assuming them.
+   - Choosing the right type matters: using `int` where `char` suffices wastes memory, and using `float` where `double` is needed loses precision.
 
    The data types of C
    ![A classification chart of C data types, branching into primary types such as int, char, float and double, derived types such as array, pointer and function, and user-defined types such as structure, union and enum](images/c-data-types-gfg.webp)
@@ -15725,60 +15725,60 @@ Answer: A data type tells the compiler what kind of value a variable holds and h
 
 Answer: A loop repeats a block of statements while a condition holds. C provides three loop statements.
 
-    (a) for loop — used when the number of repetitions is known
-    ```c
-    for (initialization; condition; increment) {
-        // statements
-    }
-    ```
-    ```c
-    for (i = 1; i <= 5; i++)
-        printf("%d ", i);        // 1 2 3 4 5
-    ```
-    - All three parts sit in one line, which keeps counter-driven loops compact and readable.
-    - Any part may be omitted; `for(;;)` is an infinite loop.
+   (a) for loop — used when the number of repetitions is known
+   ```c
+   for (initialization; condition; increment) {
+       // statements
+   }
+   ```
+   ```c
+   for (i = 1; i <= 5; i++)
+       printf("%d ", i);        // 1 2 3 4 5
+   ```
+   - All three parts sit in one line, which keeps counter-driven loops compact and readable.
+   - Any part may be omitted; `for(;;)` is an infinite loop.
 
-    (b) while loop — entry controlled, used when the count is not known in advance
-    ```c
-    while (condition) {
-        // statements
-    }
-    ```
-    ```c
-    i = 1;
-    while (i <= 5) { printf("%d ", i); i++; }
-    ```
-    - The condition is checked first, so the body may run zero times.
-    - The programmer must remember to update the control variable inside the body, otherwise the loop never ends.
+   (b) while loop — entry controlled, used when the count is not known in advance
+   ```c
+   while (condition) {
+       // statements
+   }
+   ```
+   ```c
+   i = 1;
+   while (i <= 5) { printf("%d ", i); i++; }
+   ```
+   - The condition is checked first, so the body may run zero times.
+   - The programmer must remember to update the control variable inside the body, otherwise the loop never ends.
 
-    (c) do-while loop — exit controlled, body always runs at least once
-    ```c
-    do {
-        // statements
-    } while (condition);
-    ```
-    ```c
-    i = 1;
-    do { printf("%d ", i); i++; } while (i <= 5);
-    ```
-    - Used for menus and input validation, where the prompt must appear at least once.
-    - The semicolon after the closing `while` is mandatory.
+   (c) do-while loop — exit controlled, body always runs at least once
+   ```c
+   do {
+       // statements
+   } while (condition);
+   ```
+   ```c
+   i = 1;
+   do { printf("%d ", i); i++; } while (i <= 5);
+   ```
+   - Used for menus and input validation, where the prompt must appear at least once.
+   - The semicolon after the closing `while` is mandatory.
 
-    Comparison
+   Comparison
 
-    | Point | for | while | do-while |
-    |---|---|---|---|
-    | Control | Entry | Entry | Exit |
-    | Minimum iterations | 0 | 0 | 1 |
-    | Best when | Count is known | Count is unknown | Body must run once |
-    | Init and update | In the header | Written separately | Written separately |
+   | Point | for | while | do-while |
+   |---|---|---|---|
+   | Control | Entry | Entry | Exit |
+   | Minimum iterations | 0 | 0 | 1 |
+   | Best when | Count is known | Count is unknown | Body must run once |
+   | Init and update | In the header | Written separately | Written separately |
 
-    Loop control statements
-    - `break` — leaves the loop immediately.
-    - `continue` — skips the rest of the current iteration and starts the next.
-    - `goto` — jumps to a label; works but is discouraged.
+   Loop control statements
+   - `break` — leaves the loop immediately.
+   - `continue` — skips the rest of the current iteration and starts the next.
+   - `goto` — jumps to a label; works but is discouraged.
 
-    - Nested loops are loops inside loops, used for matrices and pattern printing. The inner loop completes fully for each single pass of the outer loop.
+   - Nested loops are loops inside loops, used for matrices and pattern printing. The inner loop completes fully for each single pass of the outer loop.
 
    The three loops
    ![The three looping constructs of C drawn as flowcharts: the for loop with its initialisation, condition and update, the while loop testing before the body, and the do-while loop testing after the body](images/c-loops-gfg.webp)
@@ -16335,248 +16335,248 @@ Answer:
 
 Answer:
 
-    ```
-             +-----------+
-             |   START   |
-             +-----------+
-                   |
-                   v
-           /----------------/
-          /    Read  N     /
-         /----------------/
-                   |
-                   v
-          +------------------+
-          |  i = 1 , sum = 0 |
-          +------------------+
-                   |
-         +-------->|
-         |         v
-         |    .-----------.
-         |   /  i <= N  ?  \--- No ---> /----------------/
-         |   \             /           /  Print  sum    /
-         |    '-----------'           /----------------/
-         |         | Yes                       |
-         |         v                           v
-         |  +-----------------+          +-----------+
-         |  | sum = sum + i   |          |   STOP    |
-         |  +-----------------+          +-----------+
-         |         |
-         |         v
-         |   +-----------+
-         |   | i = i + 2 |
-         |   +-----------+
-         |         |
-         +---------+
-    ```
+   ```
+            +-----------+
+            |   START   |
+            +-----------+
+                  |
+                  v
+          /----------------/
+         /    Read  N     /
+        /----------------/
+                  |
+                  v
+         +------------------+
+         |  i = 1 , sum = 0 |
+         +------------------+
+                  |
+        +-------->|
+        |         v
+        |    .-----------.
+        |   /  i <= N  ?  \--- No ---> /----------------/
+        |   \             /           /  Print  sum    /
+        |    '-----------'           /----------------/
+        |         | Yes                       |
+        |         v                           v
+        |  +-----------------+          +-----------+
+        |  | sum = sum + i   |          |   STOP    |
+        |  +-----------------+          +-----------+
+        |         |
+        |         v
+        |   +-----------+
+        |   | i = i + 2 |
+        |   +-----------+
+        |         |
+        +---------+
+   ```
 
-    Trace for N = 7
+   Trace for N = 7
 
-    | i | sum before | sum after | next i |
-    |---|---|---|---|
-    | 1 | 0 | 1 | 3 |
-    | 3 | 1 | 4 | 5 |
-    | 5 | 4 | 9 | 7 |
-    | 7 | 9 | 16 | 9 → loop ends |
+   | i | sum before | sum after | next i |
+   |---|---|---|---|
+   | 1 | 0 | 1 | 3 |
+   | 3 | 1 | 4 | 5 |
+   | 5 | 4 | 9 | 7 |
+   | 7 | 9 | 16 | 9 → loop ends |
 
-    - Result: `16`, which matches `k² = 4² = 16` for the first 4 odd numbers.
+   - Result: `16`, which matches `k² = 4² = 16` for the first 4 odd numbers.
 
 11. **(খ) Algorithm কি? Algorithm প্রকাশের তিনটি পদ্ধতির নাম লিখুন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 770 (ET: N/A)]*
 
 Answer: An algorithm is a finite, ordered sequence of unambiguous steps that takes some input and produces the required output in a finite amount of time.
 
-    Properties every algorithm must have
-    - Input — zero or more inputs.
-    - Output — at least one output.
-    - Definiteness — every step is clear and unambiguous.
-    - Finiteness — it terminates after a finite number of steps.
-    - Effectiveness — every step is simple enough to be carried out.
+   Properties every algorithm must have
+   - Input — zero or more inputs.
+   - Output — at least one output.
+   - Definiteness — every step is clear and unambiguous.
+   - Finiteness — it terminates after a finite number of steps.
+   - Effectiveness — every step is simple enough to be carried out.
 
-    Three methods of expressing an algorithm
-    - Natural language (step-form) — the steps written in plain English or Bangla, numbered Step 1, Step 2 and so on. Easy to read but can be imprecise.
-    - Flowchart — a diagram using standard symbols: oval for start/stop, parallelogram for input/output, rectangle for process, diamond for decision, arrows for flow. Very easy to follow visually.
-    - Pseudocode — a mix of programming structure and plain language. It is precise like code but not tied to any particular language, so it converts directly into a program.
+   Three methods of expressing an algorithm
+   - Natural language (step-form) — the steps written in plain English or Bangla, numbered Step 1, Step 2 and so on. Easy to read but can be imprecise.
+   - Flowchart — a diagram using standard symbols: oval for start/stop, parallelogram for input/output, rectangle for process, diamond for decision, arrows for flow. Very easy to follow visually.
+   - Pseudocode — a mix of programming structure and plain language. It is precise like code but not tied to any particular language, so it converts directly into a program.
 
 12. **Three types of control statements and their graphical presentation using flowchart or flow graph.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1037-1038 (ET: BUET)]*
 
 Answer: Control statements decide the order in which statements execute. There are three basic types.
 
-    (a) Sequence — statements execute one after another
-    ```
-          +---------------+
-          |  Statement 1  |
-          +---------------+
-                  |
-                  v
-          +---------------+
-          |  Statement 2  |
-          +---------------+
-                  |
-                  v
-          +---------------+
-          |  Statement 3  |
-          +---------------+
+   (a) Sequence — statements execute one after another
+   ```
+         +---------------+
+         |  Statement 1  |
+         +---------------+
+                 |
+                 v
+         +---------------+
+         |  Statement 2  |
+         +---------------+
+                 |
+                 v
+         +---------------+
+         |  Statement 3  |
+         +---------------+
 
-          One after another, top to bottom. No branch, no loop.
-    ```
+         One after another, top to bottom. No branch, no loop.
+   ```
 
-    (b) Selection (branching) — one path is chosen based on a condition. In C: `if`, `if-else`, `switch`.
-    ```
-                    .-------------.
-                   /  Condition ?  \
-                   \               /
-                    '-------------'
-                     |           |
-               True  |           |  False
-                     v           v
-          +------------------+ +------------------+
-          | Statement block 1| | Statement block 2|
-          +------------------+ +------------------+
-                     |           |
-                     +-----+-----+
-                           v
-                     +------------+
-                     |  Continue  |
-                     +------------+
-    ```
+   (b) Selection (branching) — one path is chosen based on a condition. In C: `if`, `if-else`, `switch`.
+   ```
+                   .-------------.
+                  /  Condition ?  \
+                  \               /
+                   '-------------'
+                    |           |
+              True  |           |  False
+                    v           v
+         +------------------+ +------------------+
+         | Statement block 1| | Statement block 2|
+         +------------------+ +------------------+
+                    |           |
+                    +-----+-----+
+                          v
+                    +------------+
+                    |  Continue  |
+                    +------------+
+   ```
 
-    (c) Iteration (looping) — a block repeats while a condition holds. In C: `for`, `while`, `do-while`.
-    ```
-              +-------->  .-------------.
-              |          /  Condition ?  \--- False ---> +--------------+
-              |          \               /               |  Exit loop   |
-              |           '-------------'                +--------------+
-              |                | True
-              |                v
-              |        +---------------+
-              |        |   Loop body   |
-              |        +---------------+
-              |                |
-              +----------------+
-    ```
+   (c) Iteration (looping) — a block repeats while a condition holds. In C: `for`, `while`, `do-while`.
+   ```
+             +-------->  .-------------.
+             |          /  Condition ?  \--- False ---> +--------------+
+             |          \               /               |  Exit loop   |
+             |           '-------------'                +--------------+
+             |                | True
+             |                v
+             |        +---------------+
+             |        |   Loop body   |
+             |        +---------------+
+             |                |
+             +----------------+
+   ```
 
-    - Jump statements — `break`, `continue`, `goto` and `return` — are a fourth group that transfer control unconditionally.
-    - The structured programming theorem states that any program can be written using only these three constructs, which is why `goto` is discouraged.
+   - Jump statements — `break`, `continue`, `goto` and `return` — are a fourth group that transfer control unconditionally.
+   - The structured programming theorem states that any program can be written using only these three constructs, which is why `goto` is discouraged.
 
 13. **(ক) Loop কী? প্রবাহচিত্রসহ এর গঠন ব্যাখ্যা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1084 (ET: N/A)]*
 
 Answer: A loop is a control structure that repeats a block of statements as long as a given condition remains true. It removes the need to write the same statements many times.
 
-    Four parts of every loop
-    - Initialization — set the control variable to its starting value.
-    - Condition — tested before or after each pass; the loop continues while it is true.
-    - Body — the statements that are repeated.
-    - Update — change the control variable so the condition eventually becomes false.
+   Four parts of every loop
+   - Initialization — set the control variable to its starting value.
+   - Condition — tested before or after each pass; the loop continues while it is true.
+   - Body — the statements that are repeated.
+   - Update — change the control variable so the condition eventually becomes false.
 
-    Entry-controlled loop (for, while) — condition tested first
-    ```
-             +-----------+
-             |   START   |
-             +-----------+
-                   |
-                   v
-          +------------------+
-          |  Initialization  |      e.g.  i = 1
-          +------------------+
-                   |
-         +-------->|
-         |         v
-         |    .--------------.
-         |   /  Condition ?   \--- False ---> +-----------+
-         |   \                /               |   EXIT    |
-         |    '--------------'                +-----------+
-         |         | True
-         |         v
-         |  +---------------+
-         |  |   Loop body   |
-         |  +---------------+
-         |         |
-         |         v
-         |   +-----------+
-         |   |  Update   |            e.g.  i = i + 1
-         |   +-----------+
-         |         |
-         +---------+
+   Entry-controlled loop (for, while) — condition tested first
+   ```
+            +-----------+
+            |   START   |
+            +-----------+
+                  |
+                  v
+         +------------------+
+         |  Initialization  |      e.g.  i = 1
+         +------------------+
+                  |
+        +-------->|
+        |         v
+        |    .--------------.
+        |   /  Condition ?   \--- False ---> +-----------+
+        |   \                /               |   EXIT    |
+        |    '--------------'                +-----------+
+        |         | True
+        |         v
+        |  +---------------+
+        |  |   Loop body   |
+        |  +---------------+
+        |         |
+        |         v
+        |   +-----------+
+        |   |  Update   |            e.g.  i = i + 1
+        |   +-----------+
+        |         |
+        +---------+
 
-          The CONDITION is tested BEFORE the body, so the body
-          may run ZERO times.   (while / for loop)
-    ```
+         The CONDITION is tested BEFORE the body, so the body
+         may run ZERO times.   (while / for loop)
+   ```
 
-    Exit-controlled loop (do-while) — body runs first
-    ```
-             +-----------+
-             |   START   |
-             +-----------+
-                   |
-                   v
-          +------------------+
-          |  Initialization  |
-          +------------------+
-                   |
-         +-------->|
-         |         v
-         |  +---------------+
-         |  |   Loop body   |        <- runs FIRST, always
-         |  +---------------+
-         |         |
-         |         v
-         |   +-----------+
-         |   |  Update   |
-         |   +-----------+
-         |         |
-         |         v
-         |    .--------------.
-         |   /  Condition ?   \--- False ---> +-----------+
-         |   \                /               |   EXIT    |
-         |    '--------------'                +-----------+
-         |         | True
-         +---------+
+   Exit-controlled loop (do-while) — body runs first
+   ```
+            +-----------+
+            |   START   |
+            +-----------+
+                  |
+                  v
+         +------------------+
+         |  Initialization  |
+         +------------------+
+                  |
+        +-------->|
+        |         v
+        |  +---------------+
+        |  |   Loop body   |        <- runs FIRST, always
+        |  +---------------+
+        |         |
+        |         v
+        |   +-----------+
+        |   |  Update   |
+        |   +-----------+
+        |         |
+        |         v
+        |    .--------------.
+        |   /  Condition ?   \--- False ---> +-----------+
+        |   \                /               |   EXIT    |
+        |    '--------------'                +-----------+
+        |         | True
+        +---------+
 
-          The CONDITION is tested AFTER the body, so the body
-          always runs AT LEAST ONCE.   (do-while loop)
-    ```
+         The CONDITION is tested AFTER the body, so the body
+         always runs AT LEAST ONCE.   (do-while loop)
+   ```
 
-    - An entry-controlled loop may run zero times; an exit-controlled loop always runs at least once.
-    - If the update step is missing or the condition never becomes false, the result is an infinite loop.
+   - An entry-controlled loop may run zero times; an exit-controlled loop always runs at least once.
+   - If the update step is missing or the condition never becomes false, the result is an infinite loop.
 
 14. **Write a pesudcode that takes in one positive number only and returns the factor for that number.** *[Combined Bank Senior Officer (IT/ICT) 2019 compact it 1113 (ET: DU)]*
 
 Answer:
 
-    Pseudocode
-    ```
-    ALGORITHM FindFactors(n)
-    Input : a positive integer n
-    Output: all factors (divisors) of n
+   Pseudocode
+   ```
+   ALGORITHM FindFactors(n)
+   Input : a positive integer n
+   Output: all factors (divisors) of n
 
-    Step 1: Start
-    Step 2: Read n
-    Step 3: if n <= 0 then
-                print "Please enter a positive number"
-                go to Step 7
-    Step 4: set i = 1
-    Step 5: while i <= n do
-                if n mod i = 0 then
-                    print i           // i divides n exactly
-                i = i + 1
-            end while
-    Step 6: (all factors printed)
-    Step 7: Stop
-    ```
+   Step 1: Start
+   Step 2: Read n
+   Step 3: if n <= 0 then
+               print "Please enter a positive number"
+               go to Step 7
+   Step 4: set i = 1
+   Step 5: while i <= n do
+               if n mod i = 0 then
+                   print i           // i divides n exactly
+               i = i + 1
+           end while
+   Step 6: (all factors printed)
+   Step 7: Stop
+   ```
 
-    C implementation
-    ```c
-    void printFactors(int n) {
-        int i;
-        if (n <= 0) { printf("Enter a positive number\n"); return; }
-        printf("Factors of %d: ", n);
-        for (i = 1; i <= n; i++)
-            if (n % i == 0) printf("%d ", i);
-    }
-    ```
+   C implementation
+   ```c
+   void printFactors(int n) {
+       int i;
+       if (n <= 0) { printf("Enter a positive number\n"); return; }
+       printf("Factors of %d: ", n);
+       for (i = 1; i <= n; i++)
+           if (n % i == 0) printf("%d ", i);
+   }
+   ```
 
-    - For `n = 12` the factors are `1 2 3 4 6 12`.
-    - Time complexity `O(n)`. It can be reduced to `O(√n)` by looping to `√n` and printing both `i` and `n/i` for each divisor found.
+   - For `n = 12` the factors are `1 2 3 4 6 12`.
+   - Time complexity `O(n)`. It can be reduced to `O(√n)` by looping to `√n` and printing both `i` and `n/i` for each divisor found.
 
 15. **Write down the psudo-code that accepts i, n is integer and value as input, store all n integers in an array, called pairs and return all pairs where the summation of individual's pair=value.** *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 compact it 1165 (ET: N/A)]*
 
@@ -16586,115 +16586,115 @@ Answer:
 | Summation value: | 1 7 -1 5 -7 |  |
 |  | 6 |  |
 
-    Answer:
+   Answer:
 
-    Pseudocode — brute force, `O(n²)`
-    ```
-    ALGORITHM FindPairs(n, arr[], value)
-    Input : n = number of elements, arr[] = the n integers, value = target sum
-    Output: every pair of elements whose sum equals value
+   Pseudocode — brute force, `O(n²)`
+   ```
+   ALGORITHM FindPairs(n, arr[], value)
+   Input : n = number of elements, arr[] = the n integers, value = target sum
+   Output: every pair of elements whose sum equals value
 
-    Step 1: Start
-    Step 2: Read n
-    Step 3: for i = 0 to n-1
-                read arr[i]
-            end for
-    Step 4: Read value
-    Step 5: for i = 0 to n-2
-                for j = i+1 to n-1
-                    if arr[i] + arr[j] = value then
-                        print "{", arr[i], ",", arr[j], "}"
-                end for
-            end for
-    Step 6: Stop
-    ```
+   Step 1: Start
+   Step 2: Read n
+   Step 3: for i = 0 to n-1
+               read arr[i]
+           end for
+   Step 4: Read value
+   Step 5: for i = 0 to n-2
+               for j = i+1 to n-1
+                   if arr[i] + arr[j] = value then
+                       print "{", arr[i], ",", arr[j], "}"
+               end for
+           end for
+   Step 6: Stop
+   ```
 
-    Verification with the sample data
-    - Array = `1, 7, -1, 5, -7`, target value = `6`
-    - `1 + 5 = 6` → pair `{1, 5}`
-    - `7 + (-1) = 6` → pair `{7, -1}`
-    - Output: `{1,5}, {7,-1}` — matching the expected output.
+   Verification with the sample data
+   - Array = `1, 7, -1, 5, -7`, target value = `6`
+   - `1 + 5 = 6` → pair `{1, 5}`
+   - `7 + (-1) = 6` → pair `{7, -1}`
+   - Output: `{1,5}, {7,-1}` — matching the expected output.
 
-    Faster version using a hash set, `O(n)`
-    ```
-    create an empty set S
-    for i = 0 to n-1
-        complement = value - arr[i]
-        if complement is in S then
-            print "{", complement, ",", arr[i], "}"
-        add arr[i] to S
-    end for
-    ```
-    - Each element is checked against the set once, so the whole scan is linear at the cost of `O(n)` extra memory.
+   Faster version using a hash set, `O(n)`
+   ```
+   create an empty set S
+   for i = 0 to n-1
+       complement = value - arr[i]
+       if complement is in S then
+           print "{", complement, ",", arr[i], "}"
+       add arr[i] to S
+   end for
+   ```
+   - Each element is checked against the set once, so the whole scan is linear at the cost of `O(n)` extra memory.
 
 16. **Draw flowchart to input five positive numbers and sort them is ascending order.** *[Combined 3 Banks Assistant Programmer 2018 compact it 1199 (ET: N/A)]*
 
 Answer: Bubble sort is used, since it is the easiest to draw as a flowchart.
 
-    ```
-             +-----------+
-             |   START   |
-             +-----------+
-                   |
-                   v
-        /--------------------------------/
-       /  Read 5 numbers into arr[0..4]  /
-      /--------------------------------/
-                   |
-                   v
-             +-----------+
-             |   i = 0   |
-             +-----------+
-                   |
-         +-------->|
-         |         v
-         |    .-----------.
-         |   /  i < 4  ?   \--- No ---> /-----------------------/
-         |   \             /           /  Print sorted array   /
-         |    '-----------'           /-----------------------/
-         |         | Yes                        |
-         |         v                            v
-         |   +-----------+                +-----------+
-         |   |   j = 0   |                |   STOP    |
-         |   +-----------+                +-----------+
-         |         |
-         |  +----->|
-         |  |      v
-         |  |  .---------------.
-         |  | /  j < 4 - i  ?   \--- No ---+
-         |  | \                 /          |
-         |  |  '---------------'           |
-         |  |      | Yes                   v
-         |  |      v                 +-----------+
-         |  | .---------------------.| i = i + 1 |
-         |  |/ arr[j] > arr[j+1] ?   \+-----------+
-         |  |\                       /     |
-         |  | '---------------------'      |
-         |  |   |              |           |
-         |  |Yes|              | No        |
-         |  |   v              |           |
-         |  | +----------------------+     |
-         |  | | Swap arr[j], arr[j+1]|     |
-         |  | +----------------------+     |
-         |  |   |              |           |
-         |  |   +------+-------+           |
-         |  |          v                   |
-         |  |    +-----------+             |
-         |  |    | j = j + 1 |             |
-         |  |    +-----------+             |
-         |  |          |                   |
-         |  +----------+                   |
-         |                                 |
-         +---------------------------------+
-    ```
+   ```
+            +-----------+
+            |   START   |
+            +-----------+
+                  |
+                  v
+       /--------------------------------/
+      /  Read 5 numbers into arr[0..4]  /
+     /--------------------------------/
+                  |
+                  v
+            +-----------+
+            |   i = 0   |
+            +-----------+
+                  |
+        +-------->|
+        |         v
+        |    .-----------.
+        |   /  i < 4  ?   \--- No ---> /-----------------------/
+        |   \             /           /  Print sorted array   /
+        |    '-----------'           /-----------------------/
+        |         | Yes                        |
+        |         v                            v
+        |   +-----------+                +-----------+
+        |   |   j = 0   |                |   STOP    |
+        |   +-----------+                +-----------+
+        |         |
+        |  +----->|
+        |  |      v
+        |  |  .---------------.
+        |  | /  j < 4 - i  ?   \--- No ---+
+        |  | \                 /          |
+        |  |  '---------------'           |
+        |  |      | Yes                   v
+        |  |      v                 +-----------+
+        |  | .---------------------.| i = i + 1 |
+        |  |/ arr[j] > arr[j+1] ?   \+-----------+
+        |  |\                       /     |
+        |  | '---------------------'      |
+        |  |   |              |           |
+        |  |Yes|              | No        |
+        |  |   v              |           |
+        |  | +----------------------+     |
+        |  | | Swap arr[j], arr[j+1]|     |
+        |  | +----------------------+     |
+        |  |   |              |           |
+        |  |   +------+-------+           |
+        |  |          v                   |
+        |  |    +-----------+             |
+        |  |    | j = j + 1 |             |
+        |  |    +-----------+             |
+        |  |          |                   |
+        |  +----------+                   |
+        |                                 |
+        +---------------------------------+
+   ```
 
-    Explanation
-    - The outer loop runs 4 times, since 5 elements need at most `n − 1` passes.
-    - The inner loop compares each adjacent pair and swaps them when they are out of order.
-    - The bound `4 - i` shrinks each pass, because after pass `i` the largest `i` elements are already in place at the end.
+   Explanation
+   - The outer loop runs 4 times, since 5 elements need at most `n − 1` passes.
+   - The inner loop compares each adjacent pair and swaps them when they are out of order.
+   - The bound `4 - i` shrinks each pass, because after pass `i` the largest `i` elements are already in place at the end.
 
-    - Example: `5 2 9 1 7` becomes `1 2 5 7 9`.
-    - Time complexity `O(n²)`, space `O(1)`.
+   - Example: `5 2 9 1 7` becomes `1 2 5 7 9`.
+   - Time complexity `O(n²)`, space `O(1)`.
 
 ## String Manipulation & Algorithms (16)
 
@@ -17448,47 +17448,47 @@ Answer: `'\0'` is the null character, and its purpose is to mark the END of a st
 
 Answer: Strings are compared with `strcmp()` and swapped with `strcpy()`, because `=` does not work on C strings.
 
-    ```c
-    #include <stdio.h>
-    #include <string.h>
+   ```c
+   #include <stdio.h>
+   #include <string.h>
 
-    void sortStrings(char list[][30], int n) {
-        char temp[30];
-        int i, j;
+   void sortStrings(char list[][30], int n) {
+       char temp[30];
+       int i, j;
 
-        for (i = 0; i < n - 1; i++)
-            for (j = 0; j < n - 1 - i; j++)
-                if (strcmp(list[j], list[j + 1]) > 0) {   // out of order
-                    strcpy(temp, list[j]);
-                    strcpy(list[j], list[j + 1]);
-                    strcpy(list[j + 1], temp);
-                }
-    }
+       for (i = 0; i < n - 1; i++)
+           for (j = 0; j < n - 1 - i; j++)
+               if (strcmp(list[j], list[j + 1]) > 0) {   // out of order
+                   strcpy(temp, list[j]);
+                   strcpy(list[j], list[j + 1]);
+                   strcpy(list[j + 1], temp);
+               }
+   }
 
-    int main(void) {
-        char names[5][30] = {"Rahim", "Abul", "Karim", "Babu", "Salam"};
-        int i;
+   int main(void) {
+       char names[5][30] = {"Rahim", "Abul", "Karim", "Babu", "Salam"};
+       int i;
 
-        sortStrings(names, 5);
+       sortStrings(names, 5);
 
-        for (i = 0; i < 5; i++)
-            printf("%s\n", names[i]);
-        return 0;
-    }
-    ```
+       for (i = 0; i < 5; i++)
+           printf("%s\n", names[i]);
+       return 0;
+   }
+   ```
 
-    Output
-    ```
-    Abul
-    Babu
-    Karim
-    Rahim
-    Salam
-    ```
+   Output
+   ```
+   Abul
+   Babu
+   Karim
+   Rahim
+   Salam
+   ```
 
-    - `strcmp(a, b)` returns a positive value when `a` should come after `b`, which is exactly the swap condition.
-    - Comparison is by ASCII value, so all uppercase letters sort before all lowercase ones. Use `strcasecmp()` for case-insensitive ordering.
-    - Time complexity `O(n² × L)` where `L` is the average string length.
+   - `strcmp(a, b)` returns a positive value when `a` should come after `b`, which is exactly the swap condition.
+   - Comparison is by ASCII value, so all uppercase letters sort before all lowercase ones. Use `strcasecmp()` for case-insensitive ordering.
+   - Time complexity `O(n² × L)` where `L` is the average string length.
 
 14. **(a) Write an algorithm to find Palindrome number.** *[BPSC Assistant Programmer (ICT) 2019 compact it 1140 (ET: N/A)]*
 
@@ -17585,47 +17585,47 @@ Answer: Strings are compared with `strcmp()` and swapped with `strcpy()`, becaus
 | str1=x str2=x^x | Yes |
 | str1=x str2=x^2 | No |
 
-    Answer: From the sample data, `str2` is a "superscript" of `str1` only when `str2` has the exact form `str1 ^ str1` — that is, the base and the exponent are both `str1`.
+   Answer: From the sample data, `str2` is a "superscript" of `str1` only when `str2` has the exact form `str1 ^ str1` — that is, the base and the exponent are both `str1`.
 
-    - `str1 = "x"`, `str2 = "x^x"` → base `x` and exponent `x` both equal `str1` → Yes.
-    - `str1 = "x"`, `str2 = "x^2"` → exponent is `2`, not `x` → No.
+   - `str1 = "x"`, `str2 = "x^x"` → base `x` and exponent `x` both equal `str1` → Yes.
+   - `str1 = "x"`, `str2 = "x^2"` → exponent is `2`, not `x` → No.
 
-    ```c
-    #include <stdio.h>
-    #include <string.h>
+   ```c
+   #include <stdio.h>
+   #include <string.h>
 
-    int isSuperscript(char str1[], char str2[]) {
-        char expected[200];
+   int isSuperscript(char str1[], char str2[]) {
+       char expected[200];
 
-        // build the expected pattern:  str1 + "^" + str1
-        strcpy(expected, str1);
-        strcat(expected, "^");
-        strcat(expected, str1);
+       // build the expected pattern:  str1 + "^" + str1
+       strcpy(expected, str1);
+       strcat(expected, "^");
+       strcat(expected, str1);
 
-        return (strcmp(str2, expected) == 0);
-    }
+       return (strcmp(str2, expected) == 0);
+   }
 
-    int main(void) {
-        printf("%s\n", isSuperscript("x", "x^x") ? "Yes" : "No");   // Yes
-        printf("%s\n", isSuperscript("x", "x^2") ? "Yes" : "No");   // No
-        return 0;
-    }
-    ```
+   int main(void) {
+       printf("%s\n", isSuperscript("x", "x^x") ? "Yes" : "No");   // Yes
+       printf("%s\n", isSuperscript("x", "x^2") ? "Yes" : "No");   // No
+       return 0;
+   }
+   ```
 
-    Version that splits at the caret instead of building a pattern
-    ```c
-    int isSuperscript2(char str1[], char str2[]) {
-        char *caret = strchr(str2, '^');
-        if (caret == NULL) return 0;                 // no caret at all
-        *caret = '\0';                               // split into base and exponent
-        int ok = (strcmp(str2, str1) == 0) && (strcmp(caret + 1, str1) == 0);
-        *caret = '^';                                // restore the string
-        return ok;
-    }
-    ```
+   Version that splits at the caret instead of building a pattern
+   ```c
+   int isSuperscript2(char str1[], char str2[]) {
+       char *caret = strchr(str2, '^');
+       if (caret == NULL) return 0;                 // no caret at all
+       *caret = '\0';                               // split into base and exponent
+       int ok = (strcmp(str2, str1) == 0) && (strcmp(caret + 1, str1) == 0);
+       *caret = '^';                                // restore the string
+       return ok;
+   }
+   ```
 
-    - Time complexity `O(n)`, space `O(n)` for the pattern buffer.
-    - Note: the question wording is ambiguous and only two sample cases were given, so this reading is inferred from them.
+   - Time complexity `O(n)`, space `O(n)` for the pattern buffer.
+   - Note: the question wording is ambiguous and only two sample cases were given, so this reading is inferred from them.
 
 16. **String - Find frequency of each character.** *[Huo Academy Coding Practice Set habib collection 60 (ET: N/A)]*
 

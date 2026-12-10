@@ -528,107 +528,107 @@ i) passwd
    vii) nslookup
    viii) mkdir
 
-    Answer: i. `passwd` — change a password
-    ```bash
-       passwd                       # change your OWN password
-       sudo passwd rahim            # change another user's (root only)
-       sudo passwd -l rahim         # LOCK the account
-       sudo passwd -u rahim         # unlock it
-       sudo passwd -e rahim         # force a change at the next login
-       passwd -S rahim              # show the password status
-    ```
-    ```
-       $ passwd
-       Changing password for rahim.
-       Current password:
-       New password:
-       Retype new password:
-       passwd: password updated successfully
-    ```
-    - Passwords are stored, hashed, in `/etc/shadow`, which only root can read.
+   Answer: i. `passwd` — change a password
+   ```bash
+      passwd                       # change your OWN password
+      sudo passwd rahim            # change another user's (root only)
+      sudo passwd -l rahim         # LOCK the account
+      sudo passwd -u rahim         # unlock it
+      sudo passwd -e rahim         # force a change at the next login
+      passwd -S rahim              # show the password status
+   ```
+   ```
+      $ passwd
+      Changing password for rahim.
+      Current password:
+      New password:
+      Retype new password:
+      passwd: password updated successfully
+   ```
+   - Passwords are stored, hashed, in `/etc/shadow`, which only root can read.
 
-    ii. `cat > file.txt` — create a file and type its contents
-    ```bash
-       cat > file.txt
-       This is line one
-       This is line two
-       <Ctrl + D>                   # end of input
-    ```
-    ```
-       cat       "concatenate" - normally displays a file
-       >         redirect the OUTPUT into a file, creating or TRUNCATING it
-       Ctrl + D  signals end-of-file, so cat stops reading
-    ```
-    ```bash
-       cat file.txt                 # display the contents
-       cat >> file.txt              # APPEND instead of overwriting
-       cat file1 file2 > merged.txt # join two files into a third
-       cat -n file.txt              # display with line numbers
-    ```
-    - The trap: `>` destroys the existing contents without warning. Use `>>` to add to a file.
+   ii. `cat > file.txt` — create a file and type its contents
+   ```bash
+      cat > file.txt
+      This is line one
+      This is line two
+      <Ctrl + D>                   # end of input
+   ```
+   ```
+      cat       "concatenate" - normally displays a file
+      >         redirect the OUTPUT into a file, creating or TRUNCATING it
+      Ctrl + D  signals end-of-file, so cat stops reading
+   ```
+   ```bash
+      cat file.txt                 # display the contents
+      cat >> file.txt              # APPEND instead of overwriting
+      cat file1 file2 > merged.txt # join two files into a third
+      cat -n file.txt              # display with line numbers
+   ```
+   - The trap: `>` destroys the existing contents without warning. Use `>>` to add to a file.
 
-    iii. `telnet` — connect to a remote host
-    ```bash
-       telnet hostname              # connect on the default port 23
-       telnet 192.168.1.10
-       telnet google.com 80         # test whether a PORT is open
-    ```
-    - `telnet` sends everything, including the password, `in plain text`. It is obsolete for remote login and has been replaced by `ssh`. Its one remaining use is as a quick port-connectivity test:
-    ```bash
-       $ telnet google.com 80
-       Trying 142.250.196.14...
-       Connected to google.com.        <- port 80 is open
-    ```
-    - `nc -zv host 80` does the same job more cleanly.
+   iii. `telnet` — connect to a remote host
+   ```bash
+      telnet hostname              # connect on the default port 23
+      telnet 192.168.1.10
+      telnet google.com 80         # test whether a PORT is open
+   ```
+   - `telnet` sends everything, including the password, `in plain text`. It is obsolete for remote login and has been replaced by `ssh`. Its one remaining use is as a quick port-connectivity test:
+   ```bash
+      $ telnet google.com 80
+      Trying 142.250.196.14...
+      Connected to google.com.        <- port 80 is open
+   ```
+   - `nc -zv host 80` does the same job more cleanly.
 
-    iv. `ls` — list directory contents
-    ```bash
-       ls                # names only
-       ls -l             # long listing : permissions, owner, size, date
-       ls -a             # including hidden (dot) files
-       ls -la            # both
-       ls -lh            # human-readable sizes
-       ls -lt            # newest first
-       ls -R             # recurse into subdirectories
-    ```
+   iv. `ls` — list directory contents
+   ```bash
+      ls                # names only
+      ls -l             # long listing : permissions, owner, size, date
+      ls -a             # including hidden (dot) files
+      ls -la            # both
+      ls -lh            # human-readable sizes
+      ls -lt            # newest first
+      ls -R             # recurse into subdirectories
+   ```
 
-    v. `ping` — test network connectivity
-    ```bash
-       ping google.com
-       ping -c 4 google.com         # send 4 packets and stop
-       ping 8.8.8.8                 # test by IP, bypassing DNS
-    ```
-    ```
-       64 bytes from 142.250.196.14: icmp_seq=1 ttl=115 time=12.3 ms
-       --- 4 packets transmitted, 4 received, 0% packet loss
-    ```
-    - It sends an `ICMP Echo Request` and waits for the reply, testing name resolution, reachability and round-trip time together.
+   v. `ping` — test network connectivity
+   ```bash
+      ping google.com
+      ping -c 4 google.com         # send 4 packets and stop
+      ping 8.8.8.8                 # test by IP, bypassing DNS
+   ```
+   ```
+      64 bytes from 142.250.196.14: icmp_seq=1 ttl=115 time=12.3 ms
+      --- 4 packets transmitted, 4 received, 0% packet loss
+   ```
+   - It sends an `ICMP Echo Request` and waits for the reply, testing name resolution, reachability and round-trip time together.
 
-    vi. `su` — switch user
-    ```bash
-       su                     # become root (asks for ROOT's password)
-       su -                   # become root WITH root's environment
-       su rahim               # become another user
-       su - rahim             # with that user's full login environment
-       exit                   # return to the previous user
-    ```
-    ```
-       su        switch user, keeping the current environment
-       su -      switch user AND load their profile, PATH and home directory
-       sudo cmd  run ONE command as root, using YOUR OWN password
-    ```
-    - `sudo` is preferred over `su` on modern systems: it needs no shared root password, it logs every command, and it grants only what the `/etc/sudoers` file allows.
+   vi. `su` — switch user
+   ```bash
+      su                     # become root (asks for ROOT's password)
+      su -                   # become root WITH root's environment
+      su rahim               # become another user
+      su - rahim             # with that user's full login environment
+      exit                   # return to the previous user
+   ```
+   ```
+      su        switch user, keeping the current environment
+      su -      switch user AND load their profile, PATH and home directory
+      sudo cmd  run ONE command as root, using YOUR OWN password
+   ```
+   - `sudo` is preferred over `su` on modern systems: it needs no shared root password, it logs every command, and it grants only what the `/etc/sudoers` file allows.
 
-    Summary
+   Summary
 
-    | Command | Purpose |
-    |---|---|
-    | `passwd` | Change a password |
-    | `cat > file.txt` | Create a file and type its contents |
-    | `telnet` | Remote login (obsolete) or a port test |
-    | `ls` | List directory contents |
-    | `ping` | Test network connectivity |
-    | `su` | Switch to another user |
+   | Command | Purpose |
+   |---|---|
+   | `passwd` | Change a password |
+   | `cat > file.txt` | Create a file and type its contents |
+   | `telnet` | Remote login (obsolete) or a port test |
+   | `ls` | List directory contents |
+   | `ping` | Test network connectivity |
+   | `su` | Switch to another user |
 
 11. **Write Linux command:** *[Islami Bank PLC Senior Officer (Network/System) 14.03.2025 compact it 1331 (ET: BUET)]*
    (a) Give a file Read Write and Execute permission.
@@ -1020,75 +1020,75 @@ Answer: Ownership is changed with `chown` and `chgrp`; permissions are changed w
 16. **Write down the names of the three users who can access a file on directory on Linux.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 447 (ET: BUET)]*
 
 Answer: Linux defines `three` classes of user for every file and directory.
-    ```
-       1. USER   (owner)  - u   : the user who owns the file
-       2. GROUP           - g   : the members of the file's group
-       3. OTHERS          - o   : everyone else on the system
-    ```
-    - A fourth shorthand, `a` (all), refers to all three at once.
+  ```
+     1. USER   (owner)  - u   : the user who owns the file
+     2. GROUP           - g   : the members of the file's group
+     3. OTHERS          - o   : everyone else on the system
+  ```
+  - A fourth shorthand, `a` (all), refers to all three at once.
 
-    How they appear in a listing
-    ```bash
-       $ ls -l report.txt
-       -rwxr-xr--  1  rahim  accounts  2048  Sep 4 10:30  report.txt
-        |  |  |       ^^^^^  ^^^^^^^^
-        |  |  |       owner  group
-        |  |  +--- OTHERS : r--   read only
-        |  +------ GROUP  : r-x   read and execute
-        +--------- USER   : rwx   read, write and execute
-    ```
+   How they appear in a listing
+   ```bash
+      $ ls -l report.txt
+      -rwxr-xr--  1  rahim  accounts  2048  Sep 4 10:30  report.txt
+       |  |  |       ^^^^^  ^^^^^^^^
+       |  |  |       owner  group
+       |  |  +--- OTHERS : r--   read only
+       |  +------ GROUP  : r-x   read and execute
+       +--------- USER   : rwx   read, write and execute
+   ```
 
-    What each class means
-    ```
-       USER (owner)
-            The user who created the file, or to whom it was given with
-            chown. Has the most control, and is the only one who may change
-            the file's permissions.
+   What each class means
+   ```
+      USER (owner)
+           The user who created the file, or to whom it was given with
+           chown. Has the most control, and is the only one who may change
+           the file's permissions.
 
-       GROUP
-            Every file belongs to one group. All members of that group get
-            the group permissions. This is how a team shares files without
-            opening them to everyone.
+      GROUP
+           Every file belongs to one group. All members of that group get
+           the group permissions. This is how a team shares files without
+           opening them to everyone.
 
-       OTHERS
-            Every other account on the system - anyone who is neither the
-            owner nor a member of the group.
-    ```
+      OTHERS
+           Every other account on the system - anyone who is neither the
+           owner nor a member of the group.
+   ```
 
-    Permissions each class may hold
-    ```
-       r = read    (4)   view the contents; for a directory, list it
-       w = write   (2)   modify; for a directory, create or delete files in it
-       x = execute (1)   run it; for a directory, ENTER it (cd into it)
-    ```
+   Permissions each class may hold
+   ```
+      r = read    (4)   view the contents; for a directory, list it
+      w = write   (2)   modify; for a directory, create or delete files in it
+      x = execute (1)   run it; for a directory, ENTER it (cd into it)
+   ```
 
-    Setting permissions per class
-    ```bash
-       chmod u+x file          # give the OWNER execute
-       chmod g-w file          # remove write from the GROUP
-       chmod o=r file          # set OTHERS to read only
-       chmod a+r file          # give everyone read
+   Setting permissions per class
+   ```bash
+      chmod u+x file          # give the OWNER execute
+      chmod g-w file          # remove write from the GROUP
+      chmod o=r file          # set OTHERS to read only
+      chmod a+r file          # give everyone read
 
-       chmod 754 file          # owner rwx (7) , group r-x (5) , others r-- (4)
-    ```
+      chmod 754 file          # owner rwx (7) , group r-x (5) , others r-- (4)
+   ```
 
-    Changing the owner and the group
-    ```bash
-       chown rahim file.txt              # change the USER
-       chgrp accounts file.txt           # change the GROUP
-       chown rahim:accounts file.txt     # change both at once
-    ```
+   Changing the owner and the group
+   ```bash
+      chown rahim file.txt              # change the USER
+      chgrp accounts file.txt           # change the GROUP
+      chown rahim:accounts file.txt     # change both at once
+   ```
 
-    Seeing who you are and which groups you belong to
-    ```bash
-       whoami            # the current username
-       id                # uid, gid and all group memberships
-       groups            # just the group names
-       id rahim          # the same for another user
-    ```
+   Seeing who you are and which groups you belong to
+   ```bash
+      whoami            # the current username
+      id                # uid, gid and all group memberships
+      groups            # just the group names
+      id rahim          # the same for another user
+   ```
 
-    - One user stands outside the scheme: `root`, the superuser, whose UID is 0. Root bypasses every permission check, which is why administrative work is done with `sudo` rather than by logging in as root.
-    - A fourth, finer mechanism exists for unusual cases: `ACLs` (`setfacl` and `getfacl`), which grant permission to a named individual outside the three classes.
+   - One user stands outside the scheme: `root`, the superuser, whose UID is 0. Root bypasses every permission check, which is why administrative work is done with `sudo` rather than by logging in as root.
+   - A fourth, finer mechanism exists for unusual cases: `ACLs` (`setfacl` and `getfacl`), which grant permission to a named individual outside the three classes.
 
    Owner, group and others
    ![Linux architecture with the kernel above the hardware and the shell and utilities above the kernel](images/linux-architecture.webp)
@@ -1098,71 +1098,71 @@ Answer: Linux defines `three` classes of user for every file and directory.
 17. **You need to find the total number of linux of the .c and .h file in the current directory formulas the linux commands to display this......... (Approximate)** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 448 (ET: BUET)]*
 
 Answer: The task is to count the total number of `lines` in all `.c` and `.h` files in the current directory.
-    ```bash
-       wc -l *.c *.h
-    ```
-    - This lists each file with its line count and prints a `total` at the end.
-    ```
-       $ wc -l *.c *.h
-          120 main.c
-           85 utils.c
-           40 main.h
-           25 utils.h
-          270 total
-    ```
+  ```bash
+     wc -l *.c *.h
+  ```
+  - This lists each file with its line count and prints a `total` at the end.
+  ```
+     $ wc -l *.c *.h
+        120 main.c
+         85 utils.c
+         40 main.h
+         25 utils.h
+        270 total
+  ```
 
-    Just the total
-    ```bash
-       cat *.c *.h | wc -l
-       wc -l *.c *.h | tail -1
-    ```
+   Just the total
+   ```bash
+      cat *.c *.h | wc -l
+      wc -l *.c *.h | tail -1
+   ```
 
-    Including subdirectories, which is the usual real requirement
-    ```bash
-       find . -name "*.c" -o -name "*.h" | xargs wc -l
+   Including subdirectories, which is the usual real requirement
+   ```bash
+      find . -name "*.c" -o -name "*.h" | xargs wc -l
 
-       find . \( -name "*.c" -o -name "*.h" \) -exec wc -l {} +
+      find . \( -name "*.c" -o -name "*.h" \) -exec wc -l {} +
 
-       find . -name "*.[ch]" | xargs wc -l          # compact form
-    ```
-    - The brackets group the `-o` (or) condition, and they must be escaped as `\(` and `\)` in the shell.
+      find . -name "*.[ch]" | xargs wc -l          # compact form
+   ```
+   - The brackets group the `-o` (or) condition, and they must be escaped as `\(` and `\)` in the shell.
 
-    Total only, from a recursive search
-    ```bash
-       find . -name "*.[ch]" -exec cat {} + | wc -l
+   Total only, from a recursive search
+   ```bash
+      find . -name "*.[ch]" -exec cat {} + | wc -l
 
-       find . -name "*.[ch]" | xargs cat | wc -l
-    ```
+      find . -name "*.[ch]" | xargs cat | wc -l
+   ```
 
-    Handling filenames containing spaces
-    ```bash
-       find . -name "*.[ch]" -print0 | xargs -0 wc -l
-    ```
-    - `-print0` and `-xargs -0` separate names with a null byte instead of whitespace, so a name such as `my file.c` is not split in two.
+   Handling filenames containing spaces
+   ```bash
+      find . -name "*.[ch]" -print0 | xargs -0 wc -l
+   ```
+   - `-print0` and `-xargs -0` separate names with a null byte instead of whitespace, so a name such as `my file.c` is not split in two.
 
-    Counting the number of `files` rather than lines
-    ```bash
-       ls *.c *.h | wc -l                    # in this directory
-       find . -name "*.[ch]" | wc -l         # recursively
-    ```
+   Counting the number of `files` rather than lines
+   ```bash
+      ls *.c *.h | wc -l                    # in this directory
+      find . -name "*.[ch]" | wc -l         # recursively
+   ```
 
-    Counting lines of actual code, ignoring blanks and comments
-    ```bash
-       grep -v "^\s*$" *.c *.h | wc -l               # non-blank lines
-       grep -vE "^\s*(//|/\*|\*|$)" *.c | wc -l      # rough "code only" count
-       cloc .                                        # the proper tool, if installed
-    ```
+   Counting lines of actual code, ignoring blanks and comments
+   ```bash
+      grep -v "^\s*$" *.c *.h | wc -l               # non-blank lines
+      grep -vE "^\s*(//|/\*|\*|$)" *.c | wc -l      # rough "code only" count
+      cloc .                                        # the proper tool, if installed
+   ```
 
-    Summary
+   Summary
 
-    | Requirement | Command |
-    |---|---|
-    | Line count of each `.c` and `.h`, with a total | `wc -l *.c *.h` |
-    | Total only | `cat *.c *.h \| wc -l` |
-    | Including subdirectories | `find . -name "*.[ch]" \| xargs wc -l` |
-    | Number of such files | `find . -name "*.[ch]" \| wc -l` |
+   | Requirement | Command |
+   |---|---|
+   | Line count of each `.c` and `.h`, with a total | `wc -l *.c *.h` |
+   | Total only | `cat *.c *.h \| wc -l` |
+   | Including subdirectories | `find . -name "*.[ch]" \| xargs wc -l` |
+   | Number of such files | `find . -name "*.[ch]" \| wc -l` |
 
-    - The `wc` options for reference: `-l` lines, `-w` words, `-c` bytes, `-m` characters.
+   - The `wc` options for reference: `-l` lines, `-w` words, `-c` bytes, `-m` characters.
 
 18. **Write appropriate linux command:**
 | Questions |
@@ -1321,234 +1321,234 @@ Answer: The task is to count the total number of `lines` in all `.c` and `.h` fi
 
 Answer: The four commands.
 
-    1. Show all hidden files
-    ```bash
-       ls -a                   # all entries, including hidden
-       ls -la                  # long listing with details
-       ls -A                   # all except . and ..
-       ls -d .*                # ONLY the hidden entries
-    ```
-    - A hidden file in Unix is simply one whose name `begins with a dot`: `.bashrc`, `.ssh`, `.config`.
+   1. Show all hidden files
+   ```bash
+      ls -a                   # all entries, including hidden
+      ls -la                  # long listing with details
+      ls -A                   # all except . and ..
+      ls -d .*                # ONLY the hidden entries
+   ```
+   - A hidden file in Unix is simply one whose name `begins with a dot`: `.bashrc`, `.ssh`, `.config`.
 
-    2. Remove a file
-    ```bash
-       rm filename                  # delete one file
-       rm file1 file2 file3         # several at once
-       rm *.txt                     # by wildcard
-       rm -i filename               # ask before deleting - safest
-       rm -f filename               # force, no prompt, no error if missing
+   2. Remove a file
+   ```bash
+      rm filename                  # delete one file
+      rm file1 file2 file3         # several at once
+      rm *.txt                     # by wildcard
+      rm -i filename               # ask before deleting - safest
+      rm -f filename               # force, no prompt, no error if missing
 
-       rm -r foldername             # a DIRECTORY and its contents
-       rm -rf foldername            # force recursive - dangerous
-       rmdir foldername             # only if the directory is EMPTY
-    ```
-    - There is no recycle bin. `rm -rf` on the wrong path is unrecoverable.
+      rm -r foldername             # a DIRECTORY and its contents
+      rm -rf foldername            # force recursive - dangerous
+      rmdir foldername             # only if the directory is EMPTY
+   ```
+   - There is no recycle bin. `rm -rf` on the wrong path is unrecoverable.
 
-    3. Show or set the permission of a file
-    ```bash
-       ls -l filename              # SHOW the permissions
-       stat -c "%A %a %n" file     # e.g. "-rwxr-xr-- 754 file"
+   3. Show or set the permission of a file
+   ```bash
+      ls -l filename              # SHOW the permissions
+      stat -c "%A %a %n" file     # e.g. "-rwxr-xr-- 754 file"
 
-       chmod 755 filename          # SET, numeric form
-       chmod u+x filename          # SET, symbolic form
-       chmod -R 755 folder         # recursive
-    ```
-    ```
-       -rwxr-xr--
-       |||  |||  +--- others : r--
-       |||  +-------- group  : r-x
-       +------------- owner  : rwx
+      chmod 755 filename          # SET, numeric form
+      chmod u+x filename          # SET, symbolic form
+      chmod -R 755 folder         # recursive
+   ```
+   ```
+      -rwxr-xr--
+      |||  |||  +--- others : r--
+      |||  +-------- group  : r-x
+      +------------- owner  : rwx
 
-       r = 4 , w = 2 , x = 1     ->   rwx = 7 , r-x = 5 , r-- = 4  ->  754
-    ```
+      r = 4 , w = 2 , x = 1     ->   rwx = 7 , r-x = 5 , r-- = 4  ->  754
+   ```
 
-    4. Search for a string
-    ```bash
-       grep "string" filename           # basic search
-       grep -i "string" filename        # ignore case
-       grep -n "string" filename        # with line numbers
-       grep -r "string" /path           # recursive, through a directory tree
-       grep -v "string" filename        # lines that do NOT match
-       grep -c "string" filename        # count the matching lines
-       grep -w "string" filename        # whole word only
-       grep -l "string" *.txt           # just the names of matching files
+   4. Search for a string
+   ```bash
+      grep "string" filename           # basic search
+      grep -i "string" filename        # ignore case
+      grep -n "string" filename        # with line numbers
+      grep -r "string" /path           # recursive, through a directory tree
+      grep -v "string" filename        # lines that do NOT match
+      grep -c "string" filename        # count the matching lines
+      grep -w "string" filename        # whole word only
+      grep -l "string" *.txt           # just the names of matching files
 
-       grep -rn "string" .              # the everyday combination
-    ```
-    ```bash
-       # searching the output of another command
-       ps aux | grep httpd
-       dmesg | grep -i error
-    ```
+      grep -rn "string" .              # the everyday combination
+   ```
+   ```bash
+      # searching the output of another command
+      ps aux | grep httpd
+      dmesg | grep -i error
+   ```
 
-    Summary
+   Summary
 
-    | Requirement | Command |
-    |---|---|
-    | All hidden files | `ls -a` |
-    | Remove a file | `rm filename` |
-    | Remove a directory | `rm -r foldername` |
-    | Show permissions | `ls -l filename` |
-    | Set permissions | `chmod 755 filename` |
-    | Search for a string | `grep "string" filename` |
+   | Requirement | Command |
+   |---|---|
+   | All hidden files | `ls -a` |
+   | Remove a file | `rm filename` |
+   | Remove a directory | `rm -r foldername` |
+   | Show permissions | `ls -l filename` |
+   | Set permissions | `chmod 755 filename` |
+   | Search for a string | `grep "string" filename` |
 
 21. **Find the possible path to know how data on the internet treavels from your mechine to the site www.bicic.gov.bd. Write down the necessary command to accomplish this.** *[BICIC Assistant Programmer 2022 compact it 633 (ET: BUET)]*
 
 Answer: The command is `traceroute`.
-    ```bash
-       traceroute www.bicic.gov.bd
-    ```
-    - It shows every `router (hop)` a packet passes through on its way to the destination, together with the round-trip time to each.
+  ```bash
+     traceroute www.bicic.gov.bd
+  ```
+  - It shows every `router (hop)` a packet passes through on its way to the destination, together with the round-trip time to each.
 
-    Sample output
-    ```
-       traceroute to www.bicic.gov.bd (203.112.x.x), 30 hops max, 60 byte packets
-        1  192.168.1.1 (192.168.1.1)        1.234 ms  1.180 ms  1.150 ms
-        2  10.10.0.1 (10.10.0.1)            5.421 ms  5.390 ms  5.360 ms
-        3  isp-gateway.net (203.82.x.x)    12.567 ms 12.540 ms 12.510 ms
-        4  bdix.net.bd (103.15.x.x)        18.234 ms 18.200 ms 18.180 ms
-        5  203.112.x.x (203.112.x.x)       22.891 ms 22.850 ms 22.820 ms
-    ```
-    ```
-       Each line = one hop
-       Three times = three probe packets, to show consistency
-       * * *  = that hop did not reply (often a firewall blocking ICMP)
-    ```
+   Sample output
+   ```
+      traceroute to www.bicic.gov.bd (203.112.x.x), 30 hops max, 60 byte packets
+       1  192.168.1.1 (192.168.1.1)        1.234 ms  1.180 ms  1.150 ms
+       2  10.10.0.1 (10.10.0.1)            5.421 ms  5.390 ms  5.360 ms
+       3  isp-gateway.net (203.82.x.x)    12.567 ms 12.540 ms 12.510 ms
+       4  bdix.net.bd (103.15.x.x)        18.234 ms 18.200 ms 18.180 ms
+       5  203.112.x.x (203.112.x.x)       22.891 ms 22.850 ms 22.820 ms
+   ```
+   ```
+      Each line = one hop
+      Three times = three probe packets, to show consistency
+      * * *  = that hop did not reply (often a firewall blocking ICMP)
+   ```
 
-    How it works
-    - It sends packets with a deliberately small `TTL` (Time To Live). The first packet has TTL = 1, so the first router decrements it to 0, discards it and returns an `ICMP Time Exceeded` message — revealing its address. The next packet has TTL = 2, revealing the second router, and so on until the destination is reached.
+   How it works
+   - It sends packets with a deliberately small `TTL` (Time To Live). The first packet has TTL = 1, so the first router decrements it to 0, discards it and returns an `ICMP Time Exceeded` message — revealing its address. The next packet has TTL = 2, revealing the second router, and so on until the destination is reached.
 
-    Variants and options
-    ```bash
-       traceroute -n www.bicic.gov.bd      # numeric only, skip DNS lookups (faster)
-       traceroute -m 15 host               # limit to 15 hops
-       traceroute -I host                  # use ICMP instead of UDP
-       traceroute -T -p 80 host            # TCP to port 80, passes many firewalls
-       traceroute6 host                    # IPv6
-    ```
+   Variants and options
+   ```bash
+      traceroute -n www.bicic.gov.bd      # numeric only, skip DNS lookups (faster)
+      traceroute -m 15 host               # limit to 15 hops
+      traceroute -I host                  # use ICMP instead of UDP
+      traceroute -T -p 80 host            # TCP to port 80, passes many firewalls
+      traceroute6 host                    # IPv6
+   ```
 
-    Equivalents on other systems
-    ```bash
-       tracert www.bicic.gov.bd            # WINDOWS
-       tracepath www.bicic.gov.bd          # Linux, no root needed
-       mtr www.bicic.gov.bd                # traceroute + ping, live and continuous
-    ```
-    - `mtr` is the most useful of these in practice: it keeps probing and shows packet loss per hop, which identifies exactly where a connection degrades.
+   Equivalents on other systems
+   ```bash
+      tracert www.bicic.gov.bd            # WINDOWS
+      tracepath www.bicic.gov.bd          # Linux, no root needed
+      mtr www.bicic.gov.bd                # traceroute + ping, live and continuous
+   ```
+   - `mtr` is the most useful of these in practice: it keeps probing and shows packet loss per hop, which identifies exactly where a connection degrades.
 
-    Related diagnostic commands
-    ```bash
-       ping www.bicic.gov.bd        # is the host reachable, and how fast
-       nslookup www.bicic.gov.bd    # resolve the name to an IP address
-       dig www.bicic.gov.bd         # detailed DNS query
-       host www.bicic.gov.bd        # simple DNS lookup
-       whois bicic.gov.bd           # registration details
-       curl -I https://www.bicic.gov.bd   # HTTP headers only
-    ```
+   Related diagnostic commands
+   ```bash
+      ping www.bicic.gov.bd        # is the host reachable, and how fast
+      nslookup www.bicic.gov.bd    # resolve the name to an IP address
+      dig www.bicic.gov.bd         # detailed DNS query
+      host www.bicic.gov.bd        # simple DNS lookup
+      whois bicic.gov.bd           # registration details
+      curl -I https://www.bicic.gov.bd   # HTTP headers only
+   ```
 
-    A practical diagnostic order
-    ```
-       1. ping        - is the host up at all?
-       2. nslookup    - does the name resolve correctly?
-       3. traceroute  - where along the path does it fail or slow down?
-       4. mtr         - which hop is losing packets, over time?
-    ```
+   A practical diagnostic order
+   ```
+      1. ping        - is the host up at all?
+      2. nslookup    - does the name resolve correctly?
+      3. traceroute  - where along the path does it fail or slow down?
+      4. mtr         - which hop is losing packets, over time?
+   ```
 
-    - Short answer: `traceroute www.bicic.gov.bd` on Linux, or `tracert` on Windows.
+   - Short answer: `traceroute www.bicic.gov.bd` on Linux, or `tracert` on Windows.
 
 22. **You want to run some specific commands at some price schedules time. Which command will have to be used for this.** *[BICIC Assistant Programmer 2022 compact it 633 (ET: BUET)]*
 
 Answer: The command is `cron`, configured through `crontab`. For a task that should run `once` at a particular time, the command is `at`.
 
-    `cron` — for repeating scheduled commands
-    ```bash
-       crontab -e          # edit the current user's crontab
-       crontab -l          # list the scheduled jobs
-       crontab -r          # remove all of them
-       crontab -u rahim -e # edit another user's (needs root)
-    ```
+   `cron` — for repeating scheduled commands
+   ```bash
+      crontab -e          # edit the current user's crontab
+      crontab -l          # list the scheduled jobs
+      crontab -r          # remove all of them
+      crontab -u rahim -e # edit another user's (needs root)
+   ```
 
-    The crontab format
-    ```
-       *  *  *  *  *  command_to_run
-       |  |  |  |  |
-       |  |  |  |  +--- day of week   (0-7, both 0 and 7 mean Sunday)
-       |  |  |  +------ month         (1-12)
-       |  |  +--------- day of month  (1-31)
-       |  +------------ hour          (0-23)
-       +--------------- minute        (0-59)
-    ```
+   The crontab format
+   ```
+      *  *  *  *  *  command_to_run
+      |  |  |  |  |
+      |  |  |  |  +--- day of week   (0-7, both 0 and 7 mean Sunday)
+      |  |  |  +------ month         (1-12)
+      |  |  +--------- day of month  (1-31)
+      |  +------------ hour          (0-23)
+      +--------------- minute        (0-59)
+   ```
 
-    Examples
-    ```bash
-       0 2 * * *      /home/user/backup.sh
-            # every day at 02:00
+   Examples
+   ```bash
+      0 2 * * *      /home/user/backup.sh
+           # every day at 02:00
 
-       */15 * * * *   /home/user/check.sh
-            # every 15 minutes
+      */15 * * * *   /home/user/check.sh
+           # every 15 minutes
 
-       0 0 1 * *      /home/user/monthly_report.sh
-            # at midnight on the 1st of every month
+      0 0 1 * *      /home/user/monthly_report.sh
+           # at midnight on the 1st of every month
 
-       30 8 * * 1-5   /home/user/office_task.sh
-            # 08:30, Monday to Friday
+      30 8 * * 1-5   /home/user/office_task.sh
+           # 08:30, Monday to Friday
 
-       0 */6 * * *    /home/user/sync.sh
-            # every 6 hours
+      0 */6 * * *    /home/user/sync.sh
+           # every 6 hours
 
-       @reboot        /home/user/startup.sh
-            # once, at every system boot
-    ```
+      @reboot        /home/user/startup.sh
+           # once, at every system boot
+   ```
 
-    Special shorthand strings
-    ```
-       @reboot , @yearly , @monthly , @weekly , @daily , @hourly
-    ```
+   Special shorthand strings
+   ```
+      @reboot , @yearly , @monthly , @weekly , @daily , @hourly
+   ```
 
-    `at` — for a command to run once, at a stated time
-    ```bash
-       at 14:30
-       > /home/user/script.sh
-       > <Ctrl+D>
+   `at` — for a command to run once, at a stated time
+   ```bash
+      at 14:30
+      > /home/user/script.sh
+      > <Ctrl+D>
 
-       at now + 2 hours
-       at 10:00 tomorrow
-       at 3:00 PM next Friday
+      at now + 2 hours
+      at 10:00 tomorrow
+      at 3:00 PM next Friday
 
-       atq                  # list pending 'at' jobs
-       atrm 5               # remove job number 5
-    ```
+      atq                  # list pending 'at' jobs
+      atrm 5               # remove job number 5
+   ```
 
-    On a systemd system — `systemd timers`
-    ```bash
-       systemctl list-timers                 # show all timers
-       systemctl enable --now mytask.timer
-    ```
-    - Timers are more powerful than cron: they log to the journal, can depend on other units, and can catch up on a job missed while the machine was off (`Persistent=true`).
+   On a systemd system — `systemd timers`
+   ```bash
+      systemctl list-timers                 # show all timers
+      systemctl enable --now mytask.timer
+   ```
+   - Timers are more powerful than cron: they log to the journal, can depend on other units, and can catch up on a job missed while the machine was off (`Persistent=true`).
 
-    Which to use
-    ```
-       cron / crontab  : a command that must run REPEATEDLY on a schedule
-       at              : a command that must run ONCE, at a future time
-       systemd timer   : modern replacement for cron, with logging and
-                         dependency handling
-       watch           : re-run a command every few seconds interactively -
-                         not a scheduler
-    ```
+   Which to use
+   ```
+      cron / crontab  : a command that must run REPEATEDLY on a schedule
+      at              : a command that must run ONCE, at a future time
+      systemd timer   : modern replacement for cron, with logging and
+                        dependency handling
+      watch           : re-run a command every few seconds interactively -
+                        not a scheduler
+   ```
 
-    Practical points
-    ```
-       Always use ABSOLUTE paths in a cron job. Cron runs with a very
-            limited PATH, so 'python script.py' often fails where
-            '/usr/bin/python3 /home/user/script.py' works.
+   Practical points
+   ```
+      Always use ABSOLUTE paths in a cron job. Cron runs with a very
+           limited PATH, so 'python script.py' often fails where
+           '/usr/bin/python3 /home/user/script.py' works.
 
-       Redirect the output, or cron will try to e-mail it :
-            0 2 * * * /home/user/backup.sh >> /var/log/backup.log 2>&1
+      Redirect the output, or cron will try to e-mail it :
+           0 2 * * * /home/user/backup.sh >> /var/log/backup.log 2>&1
 
-       The cron daemon must be running :  systemctl status cron
-       System-wide jobs live in /etc/crontab and /etc/cron.d/
-    ```
+      The cron daemon must be running :  systemctl status cron
+      System-wide jobs live in /etc/crontab and /etc/cron.d/
+   ```
 
-    - Short answer: `cron` (edited with `crontab -e`) for repeating jobs, and `at` for a one-off job at a scheduled time.
+   - Short answer: `cron` (edited with `crontab -e`) for repeating jobs, and `at` for a one-off job at a scheduled time.
 
 23. **Linux Command লিখ:** *[BTCL Junior Assistant Manager 2022 compact it 640 (ET: BUET)]*
    a) একটি ফোল্ডারের সকল ফাইল দেখানোর কমান্ড।
@@ -1627,237 +1627,237 @@ Answer: The command is `cron`, configured through `crontab`. For a task that sho
 24. **UNIX command (directory listing with hidden files).** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 compact it 662 (ET: N/A)]*
 
 Answer: The command is `ls -a`.
-    ```bash
-       ls -a                   # list ALL entries, including hidden ones
-       ls -A                   # all except . and ..
-       ls -la                  # long listing with details, including hidden
-       ls -alh                 # long, all, human-readable sizes
-    ```
+  ```bash
+     ls -a                   # list ALL entries, including hidden ones
+     ls -A                   # all except . and ..
+     ls -la                  # long listing with details, including hidden
+     ls -alh                 # long, all, human-readable sizes
+  ```
 
-    What a hidden file is in Unix
-    - Any file or directory whose name `begins with a dot`. There is no hidden attribute as in Windows — the dot is the whole mechanism.
-    ```
-       .bashrc      .profile      .ssh/      .config/      .git/
-    ```
+   What a hidden file is in Unix
+   - Any file or directory whose name `begins with a dot`. There is no hidden attribute as in Windows — the dot is the whole mechanism.
+   ```
+      .bashrc      .profile      .ssh/      .config/      .git/
+   ```
 
-    Example
-    ```
-       $ ls
-       documents  script.sh  report.txt
+   Example
+   ```
+      $ ls
+      documents  script.sh  report.txt
 
-       $ ls -a
-       .  ..  .bashrc  .profile  .ssh  documents  script.sh  report.txt
+      $ ls -a
+      .  ..  .bashrc  .profile  .ssh  documents  script.sh  report.txt
 
-       $ ls -la
-       total 32
-       drwxr-xr-x  4 rahim rahim 4096 Sep  4 10:30 .
-       drwxr-xr-x 20 root  root  4096 Sep  4 09:15 ..
-       -rw-r--r--  1 rahim rahim  220 Sep  4 10:00 .bashrc
-       -rw-r--r--  1 rahim rahim  807 Sep  4 10:00 .profile
-       drwx------  2 rahim rahim 4096 Sep  4 10:20 .ssh
-       drwxr-xr-x  2 rahim rahim 4096 Sep  4 10:30 documents
-       -rwxr-xr-x  1 rahim rahim 1024 Sep  4 10:30 script.sh
-    ```
-    ```
-       .   the CURRENT directory
-       ..  the PARENT directory
+      $ ls -la
+      total 32
+      drwxr-xr-x  4 rahim rahim 4096 Sep  4 10:30 .
+      drwxr-xr-x 20 root  root  4096 Sep  4 09:15 ..
+      -rw-r--r--  1 rahim rahim  220 Sep  4 10:00 .bashrc
+      -rw-r--r--  1 rahim rahim  807 Sep  4 10:00 .profile
+      drwx------  2 rahim rahim 4096 Sep  4 10:20 .ssh
+      drwxr-xr-x  2 rahim rahim 4096 Sep  4 10:30 documents
+      -rwxr-xr-x  1 rahim rahim 1024 Sep  4 10:30 script.sh
+   ```
+   ```
+      .   the CURRENT directory
+      ..  the PARENT directory
 
-       -A suppresses these two, which is often what is actually wanted.
-    ```
+      -A suppresses these two, which is often what is actually wanted.
+   ```
 
-    Useful `ls` options
-    ```
-       -l   long format : permissions, links, owner, group, size, date
-       -a   all, including hidden
-       -A   almost all - hidden, but not . and ..
-       -h   human-readable sizes (with -l)
-       -t   sort by modification time, newest first
-       -S   sort by size, largest first
-       -r   reverse the sort order
-       -R   recurse into subdirectories
-       -d   the directory itself, not its contents
-       -i   show inode numbers
-       -F   append a symbol : / directory , * executable , @ link
-    ```
+   Useful `ls` options
+   ```
+      -l   long format : permissions, links, owner, group, size, date
+      -a   all, including hidden
+      -A   almost all - hidden, but not . and ..
+      -h   human-readable sizes (with -l)
+      -t   sort by modification time, newest first
+      -S   sort by size, largest first
+      -r   reverse the sort order
+      -R   recurse into subdirectories
+      -d   the directory itself, not its contents
+      -i   show inode numbers
+      -F   append a symbol : / directory , * executable , @ link
+   ```
 
-    Common combinations
-    ```bash
-       ls -lah                 # everything, readable    (the most used)
-       ls -lt                  # newest first
-       ls -lS                  # largest first
-       ls -ltr                 # oldest last - handy for log directories
-       ls -ld foldername       # the folder's own entry, not its contents
-       ls -R                   # the whole tree
-    ```
+   Common combinations
+   ```bash
+      ls -lah                 # everything, readable    (the most used)
+      ls -lt                  # newest first
+      ls -lS                  # largest first
+      ls -ltr                 # oldest last - handy for log directories
+      ls -ld foldername       # the folder's own entry, not its contents
+      ls -R                   # the whole tree
+   ```
 
-    Listing only hidden files
-    ```bash
-       ls -d .*                # only entries beginning with a dot
-       ls -A | grep "^\."      # the same, filtered
-    ```
+   Listing only hidden files
+   ```bash
+      ls -d .*                # only entries beginning with a dot
+      ls -A | grep "^\."      # the same, filtered
+   ```
 
-    - Short answer: `ls -a` (or `ls -la` for details).
+   - Short answer: `ls -a` (or `ls -la` for details).
 
 25. **Difference between below 3 linux command: cd, cd usr/desk/home, cd/user/desk/home** *[EGCB Assistant Engineer (CSE) 2022 compact it 717 (ET: BUET)]*
 
 Answer: The three differ in `where they start from` — and one of them contains a mistake.
 
-    1. `cd`
-    ```bash
-       cd
-    ```
-    - With `no argument`, `cd` goes to the user's `home directory`. It is exactly equivalent to `cd ~` or `cd $HOME`.
-    ```
-       $ pwd
-       /var/log
-       $ cd
-       $ pwd
-       /home/rahim
-    ```
+   1. `cd`
+   ```bash
+      cd
+   ```
+   - With `no argument`, `cd` goes to the user's `home directory`. It is exactly equivalent to `cd ~` or `cd $HOME`.
+   ```
+      $ pwd
+      /var/log
+      $ cd
+      $ pwd
+      /home/rahim
+   ```
 
-    2. `cd usr/desk/home` — a RELATIVE path
-    ```bash
-       cd usr/desk/home
-    ```
-    - There is `no leading slash`, so the path is `relative to the current directory`. The shell looks for a folder named `usr` `inside where you are now`.
-    ```
-       If pwd is /home/rahim  ->  it tries  /home/rahim/usr/desk/home
-       If pwd is /tmp         ->  it tries  /tmp/usr/desk/home
-    ```
-    - The result therefore `depends on where you are standing`. If no such folder exists there, the shell reports:
-    ```
-       bash: cd: usr/desk/home: No such file or directory
-    ```
+   2. `cd usr/desk/home` — a RELATIVE path
+   ```bash
+      cd usr/desk/home
+   ```
+   - There is `no leading slash`, so the path is `relative to the current directory`. The shell looks for a folder named `usr` `inside where you are now`.
+   ```
+      If pwd is /home/rahim  ->  it tries  /home/rahim/usr/desk/home
+      If pwd is /tmp         ->  it tries  /tmp/usr/desk/home
+   ```
+   - The result therefore `depends on where you are standing`. If no such folder exists there, the shell reports:
+   ```
+      bash: cd: usr/desk/home: No such file or directory
+   ```
 
-    3. `cd/user/desk/home` — a SYNTAX ERROR as written
-    ```bash
-       cd/user/desk/home
-    ```
-    - There is `no space` between `cd` and the path, so the shell treats the whole string as one command name and looks for a program called `cd/user/desk/home`.
-    ```
-       bash: cd/user/desk/home: No such file or directory
-    ```
-    - What was almost certainly intended is:
-    ```bash
-       cd /user/desk/home
-    ```
-    - With the space, this is an `absolute path`: the leading `/` means start from the `root` of the filesystem, so it always refers to the same place whatever the current directory is.
+   3. `cd/user/desk/home` — a SYNTAX ERROR as written
+   ```bash
+      cd/user/desk/home
+   ```
+   - There is `no space` between `cd` and the path, so the shell treats the whole string as one command name and looks for a program called `cd/user/desk/home`.
+   ```
+      bash: cd/user/desk/home: No such file or directory
+   ```
+   - What was almost certainly intended is:
+   ```bash
+      cd /user/desk/home
+   ```
+   - With the space, this is an `absolute path`: the leading `/` means start from the `root` of the filesystem, so it always refers to the same place whatever the current directory is.
 
-    Comparison
+   Comparison
 
-    | Command | Type | Starts from | Result |
-    |---|---|---|---|
-    | `cd` | No argument | — | Goes to the home directory |
-    | `cd usr/desk/home` | `Relative` path | The current directory | Depends on where you are |
-    | `cd/user/desk/home` | `Syntax error` | — | Command not found — a space is missing |
-    | `cd /user/desk/home` | `Absolute` path | The root `/` | Always the same directory |
+   | Command | Type | Starts from | Result |
+   |---|---|---|---|
+   | `cd` | No argument | — | Goes to the home directory |
+   | `cd usr/desk/home` | `Relative` path | The current directory | Depends on where you are |
+   | `cd/user/desk/home` | `Syntax error` | — | Command not found — a space is missing |
+   | `cd /user/desk/home` | `Absolute` path | The root `/` | Always the same directory |
 
-    Absolute versus relative, the essential distinction
-    ```
-       ABSOLUTE : begins with /   ->  always from the root
-                  /home/rahim/documents
+   Absolute versus relative, the essential distinction
+   ```
+      ABSOLUTE : begins with /   ->  always from the root
+                 /home/rahim/documents
 
-       RELATIVE : does not begin with /  ->  from the current directory
-                  documents
-                  ../documents
-                  ./script.sh
-    ```
+      RELATIVE : does not begin with /  ->  from the current directory
+                 documents
+                 ../documents
+                 ./script.sh
+   ```
 
-    Other forms of `cd`
-    ```bash
-       cd ..            # up one level
-       cd ../..         # up two levels
-       cd ~             # home directory
-       cd ~rahim        # another user's home directory
-       cd -             # back to the PREVIOUS directory
-       cd /             # the root directory
-    ```
+   Other forms of `cd`
+   ```bash
+      cd ..            # up one level
+      cd ../..         # up two levels
+      cd ~             # home directory
+      cd ~rahim        # another user's home directory
+      cd -             # back to the PREVIOUS directory
+      cd /             # the root directory
+   ```
 
-    - One further point worth noting: `cd` is a `shell built-in`, not an external program. It has to be, because a child process cannot change its parent's working directory — only the shell itself can.
+   - One further point worth noting: `cd` is a `shell built-in`, not an external program. It has to be, because a child process cannot change its parent's working directory — only the shell itself can.
 
 26. **How do you define bash?** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 875 (ET: BUET)]*
 
 Answer: `Bash` stands for `Bourne Again SHell`. It is a `command-line interpreter` — a program that reads the commands a user types, interprets them, and asks the kernel to carry them out.
 
-    - It is the `default shell` on most Linux distributions, written by Brian Fox in 1989 as a free replacement for the original `Bourne shell (sh)`. The name is a pun on that ancestry.
+   - It is the `default shell` on most Linux distributions, written by Brian Fox in 1989 as a free replacement for the original `Bourne shell (sh)`. The name is a pun on that ancestry.
 
-    What a shell is
-    ```
-       USER
-         |  types a command
-         v
-       SHELL (bash)  - interprets it, expands wildcards and variables,
-         |             sets up pipes and redirection
-         v
-       KERNEL        - actually creates processes and touches the hardware
-         |
-         v
-       HARDWARE
-    ```
-    - The shell is the `interface` between the user and the kernel. It is an ordinary program, not part of the operating system itself.
+   What a shell is
+   ```
+      USER
+        |  types a command
+        v
+      SHELL (bash)  - interprets it, expands wildcards and variables,
+        |             sets up pipes and redirection
+        v
+      KERNEL        - actually creates processes and touches the hardware
+        |
+        v
+      HARDWARE
+   ```
+   - The shell is the `interface` between the user and the kernel. It is an ordinary program, not part of the operating system itself.
 
-    Two ways bash is used
-    ```
-       INTERACTIVE : the user types commands at a prompt
+   Two ways bash is used
+   ```
+      INTERACTIVE : the user types commands at a prompt
 
-       SCRIPTING   : commands are written in a file and run as a program
+      SCRIPTING   : commands are written in a file and run as a program
 
-            #!/bin/bash
-            for f in *.txt; do
-                echo "Processing $f"
-            done
-    ```
-    - The first line, `#!/bin/bash`, is the `shebang`; it tells the kernel which interpreter to use.
+           #!/bin/bash
+           for f in *.txt; do
+               echo "Processing $f"
+           done
+   ```
+   - The first line, `#!/bin/bash`, is the `shebang`; it tells the kernel which interpreter to use.
 
-    Main features
-    ```
-       Command execution and PATH searching
-       Variables and environment variables   :  NAME="Rahim" ; echo $NAME
-       Wildcards (globbing)                  :  *.txt , file? , [a-z]*
-       Pipes                                 :  ls -l | grep ".txt"
-       Redirection                           :  > , >> , < , 2>
-       Command substitution                  :  today=$(date)
-       Control structures                    :  if , for , while , case
-       Functions
-       Job control                           :  &  , fg , bg , jobs
-       Command history                       :  history , !! , Ctrl+R
-       Tab completion
-       Aliases                               :  alias ll='ls -la'
-       Startup files                         :  ~/.bashrc , ~/.bash_profile
-    ```
+   Main features
+   ```
+      Command execution and PATH searching
+      Variables and environment variables   :  NAME="Rahim" ; echo $NAME
+      Wildcards (globbing)                  :  *.txt , file? , [a-z]*
+      Pipes                                 :  ls -l | grep ".txt"
+      Redirection                           :  > , >> , < , 2>
+      Command substitution                  :  today=$(date)
+      Control structures                    :  if , for , while , case
+      Functions
+      Job control                           :  &  , fg , bg , jobs
+      Command history                       :  history , !! , Ctrl+R
+      Tab completion
+      Aliases                               :  alias ll='ls -la'
+      Startup files                         :  ~/.bashrc , ~/.bash_profile
+   ```
 
-    A short script showing several of them
-    ```bash
-    #!/bin/bash
+   A short script showing several of them
+   ```bash
+   #!/bin/bash
 
-    NAME="Rahim"                          # variable
-    echo "Hello, $NAME"                   # variable expansion
+   NAME="Rahim"                          # variable
+   echo "Hello, $NAME"                   # variable expansion
 
-    for file in *.txt                     # loop with a wildcard
-    do
-        lines=$(wc -l < "$file")          # command substitution
-        if [ "$lines" -gt 100 ]; then     # condition
-            echo "$file is large: $lines lines"
-        fi
-    done
-    ```
+   for file in *.txt                     # loop with a wildcard
+   do
+       lines=$(wc -l < "$file")          # command substitution
+       if [ "$lines" -gt 100 ]; then     # condition
+           echo "$file is large: $lines lines"
+       fi
+   done
+   ```
 
-    Other shells, for comparison
-    ```
-       sh    Bourne shell        - the original, 1977
-       bash  Bourne Again Shell  - the Linux default
-       csh   C shell             - C-like syntax
-       ksh   Korn shell          - a superset of sh
-       zsh   Z shell             - very configurable; the macOS default since 2019
-       fish  Friendly shell      - modern, not POSIX compatible
-    ```
-    ```bash
-       echo $SHELL          # which shell you are using
-       cat /etc/shells      # which shells are installed
-       chsh -s /bin/bash    # change your login shell
-    ```
+   Other shells, for comparison
+   ```
+      sh    Bourne shell        - the original, 1977
+      bash  Bourne Again Shell  - the Linux default
+      csh   C shell             - C-like syntax
+      ksh   Korn shell          - a superset of sh
+      zsh   Z shell             - very configurable; the macOS default since 2019
+      fish  Friendly shell      - modern, not POSIX compatible
+   ```
+   ```bash
+      echo $SHELL          # which shell you are using
+      cat /etc/shells      # which shells are installed
+      chsh -s /bin/bash    # change your login shell
+   ```
 
-    - The essential definition to state: bash is a `Unix shell and command language` that acts as the interface between the user and the kernel, usable both `interactively` at a prompt and as a `scripting language` for automating tasks.
+   - The essential definition to state: bash is a `Unix shell and command language` that acts as the interface between the user and the kernel, usable both `interactively` at a prompt and as a `scripting language` for automating tasks.
 
    Where the shell sits
    ![The Linux architecture in layers: hardware, kernel, shell and utilities, and user applications](images/linux-architecture.webp)
@@ -1867,1694 +1867,1694 @@ Answer: `Bash` stands for `Bourne Again SHell`. It is a `command-line interprete
 27. **Linux Command: Write a code for listing home directory files with all details and human readable size got to Home directory, list directory files with 10-15 are display only 10^{\text{th}} to 15^{\text{th}} lines of words of them. Write the instructions in a way that they execute together and shows the result.** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 878 (ET: BUET)]*
 
 Answer: The requirement is a `single command line` that goes to the home directory, lists its files with full details and human-readable sizes, and then shows only the 10th to 15th lines of that listing.
-    ```bash
-       cd ~ && ls -lh | sed -n '10,15p'
-    ```
+  ```bash
+     cd ~ && ls -lh | sed -n '10,15p'
+  ```
 
-    Breaking it down
-    ```
-       cd ~            go to the HOME directory
-       &&              run the next command only if this one succeeded
-       ls -lh          long listing (-l) with human-readable sizes (-h)
-       |               pipe the listing into the next command
-       sed -n '10,15p' print only lines 10 to 15
-    ```
+   Breaking it down
+   ```
+      cd ~            go to the HOME directory
+      &&              run the next command only if this one succeeded
+      ls -lh          long listing (-l) with human-readable sizes (-h)
+      |               pipe the listing into the next command
+      sed -n '10,15p' print only lines 10 to 15
+   ```
 
-    Sample output
-    ```
-       $ cd ~ && ls -lh | sed -n '10,15p'
-       -rw-r--r--  1 rahim rahim  15K Sep  4 09:15 report.txt
-       drwxr-xr-x  2 rahim rahim 4.0K Sep  4 10:30 scripts
-       -rwxr-xr-x  1 rahim rahim 1.0K Sep  4 10:30 setup.sh
-       -rw-r--r--  1 rahim rahim 2.3M Sep  3 18:22 backup.tar.gz
-       drwxr-xr-x 5 rahim rahim 4.0K Sep  2 11:40 projects
-       -rw-r--r--  1 rahim rahim  856 Sep  1 08:05 notes.md
-    ```
+   Sample output
+   ```
+      $ cd ~ && ls -lh | sed -n '10,15p'
+      -rw-r--r--  1 rahim rahim  15K Sep  4 09:15 report.txt
+      drwxr-xr-x  2 rahim rahim 4.0K Sep  4 10:30 scripts
+      -rwxr-xr-x  1 rahim rahim 1.0K Sep  4 10:30 setup.sh
+      -rw-r--r--  1 rahim rahim 2.3M Sep  3 18:22 backup.tar.gz
+      drwxr-xr-x 5 rahim rahim 4.0K Sep  2 11:40 projects
+      -rw-r--r--  1 rahim rahim  856 Sep  1 08:05 notes.md
+   ```
 
-    Equivalent ways to select the line range
-    ```bash
-       cd ~ && ls -lh | head -15 | tail -6      # first 15 lines, last 6 of those
-       cd ~ && ls -lh | awk 'NR >= 10 && NR <= 15'
-       cd ~ && ls -alh | sed -n '10,15p'         # including hidden files
-    ```
+   Equivalent ways to select the line range
+   ```bash
+      cd ~ && ls -lh | head -15 | tail -6      # first 15 lines, last 6 of those
+      cd ~ && ls -lh | awk 'NR >= 10 && NR <= 15'
+      cd ~ && ls -alh | sed -n '10,15p'         # including hidden files
+   ```
 
-    Note about `head -15 | tail -6`
-    ```
-       Lines 10 to 15 inclusive is SIX lines (10,11,12,13,14,15),
-       so tail must take 6, not 5. Getting this off by one is the
-       commonest mistake in such questions.
-    ```
+   Note about `head -15 | tail -6`
+   ```
+      Lines 10 to 15 inclusive is SIX lines (10,11,12,13,14,15),
+      so tail must take 6, not 5. Getting this off by one is the
+      commonest mistake in such questions.
+   ```
 
-    Joining commands on one line — the three separators
-    ```bash
-       cmd1 ; cmd2         run cmd2 REGARDLESS of whether cmd1 succeeded
-       cmd1 && cmd2        run cmd2 ONLY IF cmd1 succeeded  (exit status 0)
-       cmd1 || cmd2        run cmd2 ONLY IF cmd1 FAILED
-    ```
-    - `&&` is the right choice here: if `cd ~` fails there is no point listing anything.
+   Joining commands on one line — the three separators
+   ```bash
+      cmd1 ; cmd2         run cmd2 REGARDLESS of whether cmd1 succeeded
+      cmd1 && cmd2        run cmd2 ONLY IF cmd1 succeeded  (exit status 0)
+      cmd1 || cmd2        run cmd2 ONLY IF cmd1 FAILED
+   ```
+   - `&&` is the right choice here: if `cd ~` fails there is no point listing anything.
 
-    Useful `ls` options in this context
-    ```
-       -l   long format : permissions, links, owner, group, size, date
-       -h   human-readable sizes : 1.0K , 2.3M , 4.7G
-       -a   include hidden files
-       -t   sort by modification time, newest first
-       -S   sort by size, largest first
-       -r   reverse the order
-    ```
+   Useful `ls` options in this context
+   ```
+      -l   long format : permissions, links, owner, group, size, date
+      -h   human-readable sizes : 1.0K , 2.3M , 4.7G
+      -a   include hidden files
+      -t   sort by modification time, newest first
+      -S   sort by size, largest first
+      -r   reverse the order
+   ```
 
-    - Point worth stating: `ls -lh` prints a `total` line first, so the numbering used by `sed` includes it. If the intention is the 10th to 15th `files`, the total line must be skipped — for example `ls -lh | tail -n +2 | sed -n '10,15p'`.
+   - Point worth stating: `ls -lh` prints a `total` line first, so the numbering used by `sed` includes it. If the intention is the 10th to 15th `files`, the total line must be skipped — for example `ls -lh | tail -n +2 | sed -n '10,15p'`.
 
 28. **Write Linux command for following question: a) Create a file apscl.txt in current location. b) Given permission to all read write and execute to the file apscl.txt c) Read first 7 lines from apscl.txt file d) Delete the file apscl.txt** *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 compact it 867-868 (ET: BUET)]*
 
 Answer: (a) Create a file `apscl.txt` in the current location
-    ```bash
-       touch apscl.txt                    # create an empty file
-    ```
-    ```bash
-       cat > apscl.txt                    # create and type contents, Ctrl+D to end
-       echo "some text" > apscl.txt       # create with one line of text
-       vi apscl.txt                       # create and edit
-       > apscl.txt                        # create empty, or TRUNCATE if it exists
-    ```
-    - `touch` is the standard answer. It creates the file if it does not exist, and merely updates the timestamp if it does.
+  ```bash
+     touch apscl.txt                    # create an empty file
+  ```
+  ```bash
+     cat > apscl.txt                    # create and type contents, Ctrl+D to end
+     echo "some text" > apscl.txt       # create with one line of text
+     vi apscl.txt                       # create and edit
+     > apscl.txt                        # create empty, or TRUNCATE if it exists
+  ```
+  - `touch` is the standard answer. It creates the file if it does not exist, and merely updates the timestamp if it does.
 
-    (b) Give read, write and execute permission to all
-    ```bash
-       chmod 777 apscl.txt
-    ```
-    ```bash
-       chmod a+rwx apscl.txt              # symbolic equivalent
-       chmod ugo+rwx apscl.txt            # the same, spelled out
-    ```
-    ```
-       7 = 4+2+1 = rwx    ->   owner 7 , group 7 , others 7
+   (b) Give read, write and execute permission to all
+   ```bash
+      chmod 777 apscl.txt
+   ```
+   ```bash
+      chmod a+rwx apscl.txt              # symbolic equivalent
+      chmod ugo+rwx apscl.txt            # the same, spelled out
+   ```
+   ```
+      7 = 4+2+1 = rwx    ->   owner 7 , group 7 , others 7
 
-       $ ls -l apscl.txt
-       -rwxrwxrwx  1 rahim rahim  0  Sep 4 10:30  apscl.txt
-    ```
-    - Worth stating: `777` is almost never appropriate in practice. It lets any user on the system modify or replace the file, which is a serious security hole. `755` or `644` is normally correct.
+      $ ls -l apscl.txt
+      -rwxrwxrwx  1 rahim rahim  0  Sep 4 10:30  apscl.txt
+   ```
+   - Worth stating: `777` is almost never appropriate in practice. It lets any user on the system modify or replace the file, which is a serious security hole. `755` or `644` is normally correct.
 
-    (c) Read the first 7 lines
-    ```bash
-       head -7 apscl.txt
-    ```
-    ```bash
-       head -n 7 apscl.txt                # the explicit form
-       sed -n '1,7p' apscl.txt            # using sed
-       awk 'NR <= 7' apscl.txt            # using awk
-       tail -7 apscl.txt                  # the LAST 7 lines, for contrast
-    ```
+   (c) Read the first 7 lines
+   ```bash
+      head -7 apscl.txt
+   ```
+   ```bash
+      head -n 7 apscl.txt                # the explicit form
+      sed -n '1,7p' apscl.txt            # using sed
+      awk 'NR <= 7' apscl.txt            # using awk
+      tail -7 apscl.txt                  # the LAST 7 lines, for contrast
+   ```
 
-    (d) Delete the file
-    ```bash
-       rm apscl.txt
-    ```
-    ```bash
-       rm -i apscl.txt                    # ask before deleting - safest
-       rm -f apscl.txt                    # force, no prompt, no error if absent
-       unlink apscl.txt                   # removes exactly one file
-    ```
-    - There is no recycle bin. A deleted file is gone.
+   (d) Delete the file
+   ```bash
+      rm apscl.txt
+   ```
+   ```bash
+      rm -i apscl.txt                    # ask before deleting - safest
+      rm -f apscl.txt                    # force, no prompt, no error if absent
+      unlink apscl.txt                   # removes exactly one file
+   ```
+   - There is no recycle bin. A deleted file is gone.
 
-    All four together
-    ```bash
-       $ touch apscl.txt
-       $ chmod 777 apscl.txt
-       $ ls -l apscl.txt
-       -rwxrwxrwx 1 rahim rahim 0 Sep  4 10:30 apscl.txt
-       $ head -7 apscl.txt
-       $ rm apscl.txt
-       $ ls apscl.txt
-       ls: cannot access 'apscl.txt': No such file or directory
-    ```
+   All four together
+   ```bash
+      $ touch apscl.txt
+      $ chmod 777 apscl.txt
+      $ ls -l apscl.txt
+      -rwxrwxrwx 1 rahim rahim 0 Sep  4 10:30 apscl.txt
+      $ head -7 apscl.txt
+      $ rm apscl.txt
+      $ ls apscl.txt
+      ls: cannot access 'apscl.txt': No such file or directory
+   ```
 
-    Summary
+   Summary
 
-    | Requirement | Command |
-    |---|---|
-    | (a) Create the file | `touch apscl.txt` |
-    | (b) Full permission to everyone | `chmod 777 apscl.txt` |
-    | (c) First 7 lines | `head -7 apscl.txt` |
-    | (d) Delete the file | `rm apscl.txt` |
+   | Requirement | Command |
+   |---|---|
+   | (a) Create the file | `touch apscl.txt` |
+   | (b) Full permission to everyone | `chmod 777 apscl.txt` |
+   | (c) First 7 lines | `head -7 apscl.txt` |
+   | (d) Delete the file | `rm apscl.txt` |
 
 29. **Write a Linux command to revoke permission from no user but owner from a file “jdcl.txt”.** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 compact it 859 (ET: N/A)]*
 
 Answer: The requirement is that `nobody except the owner` has any permission on `jdcl.txt`.
-    ```bash
-       chmod 700 jdcl.txt
-    ```
-    ```
-       7 = rwx  for the OWNER
-       0 = ---  for the GROUP
-       0 = ---  for OTHERS
-    ```
+  ```bash
+     chmod 700 jdcl.txt
+  ```
+  ```
+     7 = rwx  for the OWNER
+     0 = ---  for the GROUP
+     0 = ---  for OTHERS
+  ```
 
-    Symbolic equivalents
-    ```bash
-       chmod go-rwx jdcl.txt        # REMOVE all rights from group and others
-       chmod go= jdcl.txt           # set group and others to nothing
-       chmod u=rwx,go= jdcl.txt     # state all three explicitly
-       chmod a-rwx,u+rwx jdcl.txt   # strip everything, then restore the owner
-    ```
+   Symbolic equivalents
+   ```bash
+      chmod go-rwx jdcl.txt        # REMOVE all rights from group and others
+      chmod go= jdcl.txt           # set group and others to nothing
+      chmod u=rwx,go= jdcl.txt     # state all three explicitly
+      chmod a-rwx,u+rwx jdcl.txt   # strip everything, then restore the owner
+   ```
 
-    Verification
-    ```bash
-       $ ls -l jdcl.txt
-       -rwx------  1 rahim rahim  2048  Sep 4 10:30  jdcl.txt
-        ^^^ ^^^^^^
-        |   +------ group and others : NOTHING
-        +---------- owner : rwx
-    ```
+   Verification
+   ```bash
+      $ ls -l jdcl.txt
+      -rwx------  1 rahim rahim  2048  Sep 4 10:30  jdcl.txt
+       ^^^ ^^^^^^
+       |   +------ group and others : NOTHING
+       +---------- owner : rwx
+   ```
 
-    If the owner needs only read and write, not execute
-    ```bash
-       chmod 600 jdcl.txt
-    ```
-    ```
-       -rw-------
-    ```
-    - `600` is the usual setting for a private data file; `700` is for a private script or directory that must also be executable or enterable.
+   If the owner needs only read and write, not execute
+   ```bash
+      chmod 600 jdcl.txt
+   ```
+   ```
+      -rw-------
+   ```
+   - `600` is the usual setting for a private data file; `700` is for a private script or directory that must also be executable or enterable.
 
-    The permission arithmetic
-    ```
-       r = 4 , w = 2 , x = 1
+   The permission arithmetic
+   ```
+      r = 4 , w = 2 , x = 1
 
-       rwx = 4+2+1 = 7        r-- = 4
-       rw- = 4+2   = 6        --- = 0
-       r-x = 4+1   = 5
-    ```
+      rwx = 4+2+1 = 7        r-- = 4
+      rw- = 4+2   = 6        --- = 0
+      r-x = 4+1   = 5
+   ```
 
-    Common permission settings, for context
-    ```
-       700   private script or directory - owner only
-       600   private file - owner read/write     (e.g. ~/.ssh/id_rsa)
-       644   public read, owner write            (normal documents)
-       755   public read and execute, owner all  (programs, web directories)
-       777   everyone everything                 (almost never appropriate)
-    ```
+   Common permission settings, for context
+   ```
+      700   private script or directory - owner only
+      600   private file - owner read/write     (e.g. ~/.ssh/id_rsa)
+      644   public read, owner write            (normal documents)
+      755   public read and execute, owner all  (programs, web directories)
+      777   everyone everything                 (almost never appropriate)
+   ```
 
-    Related commands
-    ```bash
-       chmod -R 700 foldername       # apply to a whole directory tree
-       chown rahim jdcl.txt          # change the owner
-       chgrp accounts jdcl.txt       # change the group
-       umask 077                     # make NEW files private by default
-    ```
+   Related commands
+   ```bash
+      chmod -R 700 foldername       # apply to a whole directory tree
+      chown rahim jdcl.txt          # change the owner
+      chgrp accounts jdcl.txt       # change the group
+      umask 077                     # make NEW files private by default
+   ```
 
-    - One caution: `root` bypasses every permission check, so `chmod 700` protects a file from other ordinary users but not from the system administrator. For genuine secrecy the file must be `encrypted`, for example with `gpg`.
+   - One caution: `root` bypasses every permission check, so `chmod 700` protects a file from other ordinary users but not from the system administrator. For genuine secrecy the file must be `encrypted`, for example with `gpg`.
 
 30. **Linux এর ক্ষেত্রে User Creation এর কমান্ড লিখ?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 compact it 866 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) The command is `useradd` (or `adduser` on Debian and Ubuntu).
-    ```bash
-       sudo useradd username
-       sudo passwd username              # then set the password
-    ```
+  ```bash
+     sudo useradd username
+     sudo passwd username              # then set the password
+  ```
 
-    `useradd` — the low-level command, available on every distribution
-    ```bash
-       sudo useradd -m rahim                  # -m CREATES the home directory
-       sudo useradd -m -s /bin/bash rahim     # also set the login shell
-       sudo useradd -m -c "Rahim Uddin" rahim # add a full-name comment
-       sudo useradd -m -G sudo,developers rahim   # add to extra groups
-       sudo useradd -m -d /data/rahim rahim   # a custom home directory
-       sudo useradd -e 2026-12-31 rahim       # an expiry date
-       sudo useradd -r serviceacct            # a SYSTEM account, no home
-    ```
-    - `-m` matters: without it the home directory is not created, and the user logs in to a directory that does not exist.
+   `useradd` — the low-level command, available on every distribution
+   ```bash
+      sudo useradd -m rahim                  # -m CREATES the home directory
+      sudo useradd -m -s /bin/bash rahim     # also set the login shell
+      sudo useradd -m -c "Rahim Uddin" rahim # add a full-name comment
+      sudo useradd -m -G sudo,developers rahim   # add to extra groups
+      sudo useradd -m -d /data/rahim rahim   # a custom home directory
+      sudo useradd -e 2026-12-31 rahim       # an expiry date
+      sudo useradd -r serviceacct            # a SYSTEM account, no home
+   ```
+   - `-m` matters: without it the home directory is not created, and the user logs in to a directory that does not exist.
 
-    `adduser` — the friendly wrapper on Debian and Ubuntu
-    ```bash
-       sudo adduser rahim
-    ```
-    ```
-       Adding user 'rahim' ...
-       Creating home directory '/home/rahim' ...
-       Enter new UNIX password:
-       Retype new UNIX password:
-       Full Name []: Rahim Uddin
-       Room Number []:
-       ...
-       Is the information correct? [Y/n] Y
-    ```
-    - It creates the home directory, copies `/etc/skel`, sets the shell and prompts for the password — all in one interactive step.
+   `adduser` — the friendly wrapper on Debian and Ubuntu
+   ```bash
+      sudo adduser rahim
+   ```
+   ```
+      Adding user 'rahim' ...
+      Creating home directory '/home/rahim' ...
+      Enter new UNIX password:
+      Retype new UNIX password:
+      Full Name []: Rahim Uddin
+      Room Number []:
+      ...
+      Is the information correct? [Y/n] Y
+   ```
+   - It creates the home directory, copies `/etc/skel`, sets the shell and prompts for the password — all in one interactive step.
 
-    Setting the password
-    ```bash
-       sudo passwd rahim                 # set or change it
-       passwd                            # change your own
-       sudo passwd -l rahim              # LOCK the account
-       sudo passwd -u rahim              # unlock it
-       sudo passwd -e rahim              # force a change at next login
-    ```
+   Setting the password
+   ```bash
+      sudo passwd rahim                 # set or change it
+      passwd                            # change your own
+      sudo passwd -l rahim              # LOCK the account
+      sudo passwd -u rahim              # unlock it
+      sudo passwd -e rahim              # force a change at next login
+   ```
 
-    Managing the account afterwards
-    ```bash
-       sudo usermod -aG sudo rahim       # ADD to a group (note the -a!)
-       sudo usermod -s /bin/bash rahim   # change the login shell
-       sudo usermod -l newname oldname   # rename the account
-       sudo usermod -L rahim             # lock
-       sudo userdel rahim                # delete, keeping the home directory
-       sudo userdel -r rahim             # delete WITH the home directory
-    ```
-    - `usermod -G` without `-a` `replaces` the group list and silently removes the user from every other group. Always use `-aG`.
+   Managing the account afterwards
+   ```bash
+      sudo usermod -aG sudo rahim       # ADD to a group (note the -a!)
+      sudo usermod -s /bin/bash rahim   # change the login shell
+      sudo usermod -l newname oldname   # rename the account
+      sudo usermod -L rahim             # lock
+      sudo userdel rahim                # delete, keeping the home directory
+      sudo userdel -r rahim             # delete WITH the home directory
+   ```
+   - `usermod -G` without `-a` `replaces` the group list and silently removes the user from every other group. Always use `-aG`.
 
-    Checking
-    ```bash
-       id rahim                     # uid, gid and group memberships
-       groups rahim                 # group names only
-       getent passwd rahim          # the account's entry
-       cat /etc/passwd | grep rahim
-       ls -la /home/rahim           # confirm the home directory
-    ```
+   Checking
+   ```bash
+      id rahim                     # uid, gid and group memberships
+      groups rahim                 # group names only
+      getent passwd rahim          # the account's entry
+      cat /etc/passwd | grep rahim
+      ls -la /home/rahim           # confirm the home directory
+   ```
 
-    The files involved
-    ```
-       /etc/passwd    account records : name, uid, gid, home, shell
-       /etc/shadow    encrypted passwords and ageing rules (root only)
-       /etc/group     group definitions
-       /etc/skel      template files copied into every new home directory
-    ```
-    ```
-       $ cat /etc/passwd | grep rahim
-       rahim:x:1001:1001:Rahim Uddin:/home/rahim:/bin/bash
-         |    |   |    |       |          |          |
-       name  |  uid  gid    comment     home       shell
-          password is in /etc/shadow
-    ```
+   The files involved
+   ```
+      /etc/passwd    account records : name, uid, gid, home, shell
+      /etc/shadow    encrypted passwords and ageing rules (root only)
+      /etc/group     group definitions
+      /etc/skel      template files copied into every new home directory
+   ```
+   ```
+      $ cat /etc/passwd | grep rahim
+      rahim:x:1001:1001:Rahim Uddin:/home/rahim:/bin/bash
+        |    |   |    |       |          |          |
+      name  |  uid  gid    comment     home       shell
+         password is in /etc/shadow
+   ```
 
-    Group commands
-    ```bash
-       sudo groupadd developers
-       sudo usermod -aG developers rahim
-       sudo gpasswd -d rahim developers      # remove from a group
-       sudo groupdel developers
-    ```
+   Group commands
+   ```bash
+      sudo groupadd developers
+      sudo usermod -aG developers rahim
+      sudo gpasswd -d rahim developers      # remove from a group
+      sudo groupdel developers
+   ```
 
-    - Short answer: `sudo useradd -m -s /bin/bash username` followed by `sudo passwd username`, or simply `sudo adduser username` on Debian and Ubuntu.
+   - Short answer: `sudo useradd -m -s /bin/bash username` followed by `sudo passwd username`, or simply `sudo adduser username` on Debian and Ubuntu.
 
 31. **In Linux, History is a very useful command to show you all of the last commands that have been recently used. Grep is a Linux command-line tool used to search for a string of characters in a specified file. Write grep and history command to find previous commands in Linux.** *[BCC Assistant Programmer 12.02.2021 compact it 813 (ET: BUET)]*
 
 Answer: The two commands are used together with a `pipe`, so that `history` produces the list and `grep` filters it.
-    ```bash
-       history | grep "command"
-    ```
+  ```bash
+     history | grep "command"
+  ```
 
-    Examples
-    ```bash
-       history | grep "ssh"          # every past command containing ssh
-       history | grep "chmod"        # every chmod ever run
-       history | grep -i "mysql"     # ignore case
-       history | grep "apt" | tail -5    # the last 5 matching commands
-    ```
-    ```
-       $ history | grep "ssh"
-         245  ssh admin@192.168.1.10
-         318  ssh-keygen -t rsa
-         402  ssh -p 2222 user@server.com
-    ```
-    - The number on the left is the command's position in the history list, and it can be used to re-run the command.
+   Examples
+   ```bash
+      history | grep "ssh"          # every past command containing ssh
+      history | grep "chmod"        # every chmod ever run
+      history | grep -i "mysql"     # ignore case
+      history | grep "apt" | tail -5    # the last 5 matching commands
+   ```
+   ```
+      $ history | grep "ssh"
+        245  ssh admin@192.168.1.10
+        318  ssh-keygen -t rsa
+        402  ssh -p 2222 user@server.com
+   ```
+   - The number on the left is the command's position in the history list, and it can be used to re-run the command.
 
-    Using `history` on its own
-    ```bash
-       history                   # the whole history list
-       history 20                # the last 20 commands
-       history -c                # CLEAR the history
-       history -d 245            # delete entry number 245
-       !245                      # re-run command number 245
-       !!                        # re-run the previous command
-       !ssh                      # re-run the last command starting with "ssh"
-    ```
+   Using `history` on its own
+   ```bash
+      history                   # the whole history list
+      history 20                # the last 20 commands
+      history -c                # CLEAR the history
+      history -d 245            # delete entry number 245
+      !245                      # re-run command number 245
+      !!                        # re-run the previous command
+      !ssh                      # re-run the last command starting with "ssh"
+   ```
 
-    The interactive alternative — reverse search
-    ```
-       Press  Ctrl + R  , then start typing.
-       Bash searches backwards through the history as you type.
-       Press Ctrl+R again to step to an earlier match, Enter to run it.
-    ```
+   The interactive alternative — reverse search
+   ```
+      Press  Ctrl + R  , then start typing.
+      Bash searches backwards through the history as you type.
+      Press Ctrl+R again to step to an earlier match, Enter to run it.
+   ```
 
-    Useful `grep` options in this context
-    ```bash
-       history | grep -n "git"           # with line numbers
-       history | grep -c "sudo"          # COUNT how many times sudo was used
-       history | grep -v "ls"            # everything EXCEPT ls
-       history | grep -E "ssh|scp|sftp"  # any of several patterns
-       history | grep "docker" | wc -l   # count docker commands
-    ```
+   Useful `grep` options in this context
+   ```bash
+      history | grep -n "git"           # with line numbers
+      history | grep -c "sudo"          # COUNT how many times sudo was used
+      history | grep -v "ls"            # everything EXCEPT ls
+      history | grep -E "ssh|scp|sftp"  # any of several patterns
+      history | grep "docker" | wc -l   # count docker commands
+   ```
 
-    Finding the most frequently used commands
-    ```bash
-       history | awk '{print $2}' | sort | uniq -c | sort -rn | head -10
-    ```
-    ```
-       $ history | awk '{print $2}' | sort | uniq -c | sort -rn | head -5
-          152 ls
-           98 cd
-           76 git
-           54 vim
-           41 grep
-    ```
+   Finding the most frequently used commands
+   ```bash
+      history | awk '{print $2}' | sort | uniq -c | sort -rn | head -10
+   ```
+   ```
+      $ history | awk '{print $2}' | sort | uniq -c | sort -rn | head -5
+         152 ls
+          98 cd
+          76 git
+          54 vim
+          41 grep
+   ```
 
-    Where the history is kept
-    ```
-       ~/.bash_history        the file, written when the shell exits
-       HISTSIZE               how many commands are kept in memory
-       HISTFILESIZE           how many are kept in the file
-       HISTCONTROL=ignoredups suppress consecutive duplicates
-       HISTTIMEFORMAT="%F %T "  prepend a timestamp to each entry
-    ```
-    ```bash
-       export HISTTIMEFORMAT="%F %T "
-       history | grep "ssh"
-       # 245  2026-09-01 14:32:10 ssh admin@192.168.1.10
-    ```
+   Where the history is kept
+   ```
+      ~/.bash_history        the file, written when the shell exits
+      HISTSIZE               how many commands are kept in memory
+      HISTFILESIZE           how many are kept in the file
+      HISTCONTROL=ignoredups suppress consecutive duplicates
+      HISTTIMEFORMAT="%F %T "  prepend a timestamp to each entry
+   ```
+   ```bash
+      export HISTTIMEFORMAT="%F %T "
+      history | grep "ssh"
+      # 245  2026-09-01 14:32:10 ssh admin@192.168.1.10
+   ```
 
-    - Security point worth stating: a password typed on the command line ends up in `~/.bash_history` in plain text. Prefixing a command with a `space` keeps it out of the history when `HISTCONTROL=ignorespace` is set, and a password should never be passed as a command-line argument in the first place.
+   - Security point worth stating: a password typed on the command line ends up in `~/.bash_history` in plain text. Prefixing a command with a `space` keeps it out of the history when `HISTCONTROL=ignorespace` is set, and a password should never be passed as a command-line argument in the first place.
 
 32. **(b) Write Linux commands to: (i) Make a directory named PSC (ii) Copy a directory with all its Contents into a directory name/home/admin.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 799 (ET: N/A)]*
 
 Answer: (i) Make a directory named `PSC`
-    ```bash
-       mkdir PSC
-    ```
-    ```bash
-       mkdir -p /home/admin/PSC        # create the whole path if parents are missing
-       mkdir -m 755 PSC                # create with specific permissions
-       mkdir -v PSC                    # verbose - confirm what was created
-    ```
+  ```bash
+     mkdir PSC
+  ```
+  ```bash
+     mkdir -p /home/admin/PSC        # create the whole path if parents are missing
+     mkdir -m 755 PSC                # create with specific permissions
+     mkdir -v PSC                    # verbose - confirm what was created
+  ```
 
-    (ii) Copy a directory with all its contents into `/home/admin`
-    ```bash
-       cp -r PSC /home/admin/
-    ```
-    ```
-       cp   copy
-       -r   RECURSIVE - copy the directory and everything inside it
-    ```
-    - Without `-r`, `cp` refuses:
-    ```
-       cp: -r not specified; omitting directory 'PSC'
-    ```
+   (ii) Copy a directory with all its contents into `/home/admin`
+   ```bash
+      cp -r PSC /home/admin/
+   ```
+   ```
+      cp   copy
+      -r   RECURSIVE - copy the directory and everything inside it
+   ```
+   - Without `-r`, `cp` refuses:
+   ```
+      cp: -r not specified; omitting directory 'PSC'
+   ```
 
-    Better variants
-    ```bash
-       cp -a PSC /home/admin/          # ARCHIVE mode - preserves permissions,
-                                       # ownership, timestamps and links.
-                                       # This is usually what is wanted.
+   Better variants
+   ```bash
+      cp -a PSC /home/admin/          # ARCHIVE mode - preserves permissions,
+                                      # ownership, timestamps and links.
+                                      # This is usually what is wanted.
 
-       cp -rv PSC /home/admin/         # verbose - list each file copied
-       cp -ri PSC /home/admin/         # ask before overwriting anything
-       cp -ru PSC /home/admin/         # UPDATE - copy only newer files
-    ```
+      cp -rv PSC /home/admin/         # verbose - list each file copied
+      cp -ri PSC /home/admin/         # ask before overwriting anything
+      cp -ru PSC /home/admin/         # UPDATE - copy only newer files
+   ```
 
-    A subtlety about the trailing slash
-    ```bash
-       cp -r PSC  /home/admin/         # creates  /home/admin/PSC
-       cp -r PSC/ /home/admin/         # same result on most systems
-       cp -r PSC/. /home/admin/        # copies the CONTENTS of PSC directly
-                                       # into /home/admin, without the PSC folder
-    ```
+   A subtlety about the trailing slash
+   ```bash
+      cp -r PSC  /home/admin/         # creates  /home/admin/PSC
+      cp -r PSC/ /home/admin/         # same result on most systems
+      cp -r PSC/. /home/admin/        # copies the CONTENTS of PSC directly
+                                      # into /home/admin, without the PSC folder
+   ```
 
-    For large directories, `rsync` is better
-    ```bash
-       rsync -av PSC /home/admin/           # archive mode, verbose
-       rsync -av --progress PSC /home/admin/
-       rsync -av --delete PSC/ /home/admin/PSC/   # make the target an exact mirror
-    ```
-    - `rsync` can resume an interrupted copy and transfers only what has changed, so it is the standard tool for backups and for copying over a network.
+   For large directories, `rsync` is better
+   ```bash
+      rsync -av PSC /home/admin/           # archive mode, verbose
+      rsync -av --progress PSC /home/admin/
+      rsync -av --delete PSC/ /home/admin/PSC/   # make the target an exact mirror
+   ```
+   - `rsync` can resume an interrupted copy and transfers only what has changed, so it is the standard tool for backups and for copying over a network.
 
-    Related commands
-    ```bash
-       mv PSC /home/admin/          # MOVE instead of copy
-       rm -r PSC                    # remove the directory and its contents
-       ls -la /home/admin/PSC       # verify the result
-       du -sh /home/admin/PSC       # check the copied size
-    ```
+   Related commands
+   ```bash
+      mv PSC /home/admin/          # MOVE instead of copy
+      rm -r PSC                    # remove the directory and its contents
+      ls -la /home/admin/PSC       # verify the result
+      du -sh /home/admin/PSC       # check the copied size
+   ```
 
-    Summary
+   Summary
 
-    | Requirement | Command |
-    |---|---|
-    | (i) Make a directory `PSC` | `mkdir PSC` |
-    | (ii) Copy it with all contents to `/home/admin` | `cp -r PSC /home/admin/` |
-    | Preferred form, preserving attributes | `cp -a PSC /home/admin/` |
+   | Requirement | Command |
+   |---|---|
+   | (i) Make a directory `PSC` | `mkdir PSC` |
+   | (ii) Copy it with all contents to `/home/admin` | `cp -r PSC /home/admin/` |
+   | Preferred form, preserving attributes | `cp -a PSC /home/admin/` |
 
 33. **Write down a shell script program that would add the line “This is my file” at the top of each file having the extention ‘txt’ in the current directory. Note that all the other contents of the .txt file(s) would remain unchanged and start from the second line.** *[BPDB Assistant Engineer (CSE) 2021 compact it 818 (ET: BUET)]*
 
 Answer: The script must insert a line at the `top` of every `.txt` file while keeping the rest of the contents unchanged, starting from the second line.
 
-    Method 1 — using `sed` (the shortest)
-    ```bash
-    #!/bin/bash
+   Method 1 — using `sed` (the shortest)
+   ```bash
+   #!/bin/bash
 
-    for file in *.txt
-    do
-        if [ -f "$file" ]; then
-            sed -i '1i This is my file' "$file"
-            echo "Updated: $file"
-        fi
-    done
-    ```
-    ```
-       sed -i        edit the file IN PLACE
-       1i text       INSERT 'text' BEFORE line 1
-    ```
+   for file in *.txt
+   do
+       if [ -f "$file" ]; then
+           sed -i '1i This is my file' "$file"
+           echo "Updated: $file"
+       fi
+   done
+   ```
+   ```
+      sed -i        edit the file IN PLACE
+      1i text       INSERT 'text' BEFORE line 1
+   ```
 
-    Method 2 — using a temporary file (works on every Unix)
-    ```bash
-    #!/bin/bash
+   Method 2 — using a temporary file (works on every Unix)
+   ```bash
+   #!/bin/bash
 
-    for file in *.txt
-    do
-        if [ -f "$file" ]; then
-            echo "This is my file" > temp_file
-            cat "$file" >> temp_file
-            mv temp_file "$file"
-            echo "Updated: $file"
-        fi
-    done
-    ```
-    - `>` creates the temporary file with the new first line, `>>` appends the original contents, and `mv` puts it back. This is the classic portable approach.
+   for file in *.txt
+   do
+       if [ -f "$file" ]; then
+           echo "This is my file" > temp_file
+           cat "$file" >> temp_file
+           mv temp_file "$file"
+           echo "Updated: $file"
+       fi
+   done
+   ```
+   - `>` creates the temporary file with the new first line, `>>` appends the original contents, and `mv` puts it back. This is the classic portable approach.
 
-    Method 3 — using `cat` with process substitution
-    ```bash
-    #!/bin/bash
+   Method 3 — using `cat` with process substitution
+   ```bash
+   #!/bin/bash
 
-    for file in *.txt
-    do
-        [ -f "$file" ] || continue
-        printf 'This is my file\n%s' "$(cat "$file")" > "$file.tmp"
-        mv "$file.tmp" "$file"
-    done
-    ```
+   for file in *.txt
+   do
+       [ -f "$file" ] || continue
+       printf 'This is my file\n%s' "$(cat "$file")" > "$file.tmp"
+       mv "$file.tmp" "$file"
+   done
+   ```
 
-    Running the script
-    ```bash
-       chmod +x addline.sh          # make it executable
-       ./addline.sh                 # run it
-    ```
+   Running the script
+   ```bash
+      chmod +x addline.sh          # make it executable
+      ./addline.sh                 # run it
+   ```
 
-    Before and after
-    ```
-       BEFORE  (report.txt)          AFTER (report.txt)
-       -------------------          --------------------
-       Line one of the report        This is my file
-       Line two                      Line one of the report
-       Line three                    Line two
-                                     Line three
-    ```
+   Before and after
+   ```
+      BEFORE  (report.txt)          AFTER (report.txt)
+      -------------------          --------------------
+      Line one of the report        This is my file
+      Line two                      Line one of the report
+      Line three                    Line two
+                                    Line three
+   ```
 
-    A safer version, taking a backup first
-    ```bash
-    #!/bin/bash
+   A safer version, taking a backup first
+   ```bash
+   #!/bin/bash
 
-    LINE="This is my file"
+   LINE="This is my file"
 
-    for file in *.txt
-    do
-        if [ -f "$file" ]; then
-            cp "$file" "$file.bak"                 # keep a backup
-            sed -i "1i $LINE" "$file"
-            echo "Updated $file (backup: $file.bak)"
-        fi
-    done
+   for file in *.txt
+   do
+       if [ -f "$file" ]; then
+           cp "$file" "$file.bak"                 # keep a backup
+           sed -i "1i $LINE" "$file"
+           echo "Updated $file (backup: $file.bak)"
+       fi
+   done
 
-    echo "Done. $(ls *.txt | wc -l) files processed."
-    ```
-    - `sed -i.bak '1i ...' file` does the same in one step, creating `file.bak` automatically.
+   echo "Done. $(ls *.txt | wc -l) files processed."
+   ```
+   - `sed -i.bak '1i ...' file` does the same in one step, creating `file.bak` automatically.
 
-    Including subdirectories
-    ```bash
-    #!/bin/bash
+   Including subdirectories
+   ```bash
+   #!/bin/bash
 
-    find . -type f -name "*.txt" | while read -r file
-    do
-        sed -i '1i This is my file' "$file"
-        echo "Updated: $file"
-    done
-    ```
+   find . -type f -name "*.txt" | while read -r file
+   do
+       sed -i '1i This is my file' "$file"
+       echo "Updated: $file"
+   done
+   ```
 
-    Points worth stating
-    ```
-       ALWAYS quote "$file" - without the quotes, a filename containing a
-            space is split into two arguments and the script fails.
+   Points worth stating
+   ```
+      ALWAYS quote "$file" - without the quotes, a filename containing a
+           space is split into two arguments and the script fails.
 
-       [ -f "$file" ] checks that it really is a regular file, which also
-            guards against the case where NO .txt file exists and the shell
-            leaves the literal string "*.txt" in the variable.
+      [ -f "$file" ] checks that it really is a regular file, which also
+           guards against the case where NO .txt file exists and the shell
+           leaves the literal string "*.txt" in the variable.
 
-       sed -i is a GNU extension. On macOS or BSD it must be written
-            sed -i '' '1i\' ... , so the temporary-file method is more portable.
+      sed -i is a GNU extension. On macOS or BSD it must be written
+           sed -i '' '1i\' ... , so the temporary-file method is more portable.
 
-       Test on a copy first. sed -i overwrites the original with no undo.
-    ```
+      Test on a copy first. sed -i overwrites the original with no undo.
+   ```
 
 34. **Write the following UNIX command with example: (a) ls (b) grep (c) ssh** *[BITAC Assistant Maintenance Engineer (ICT) 2021 compact it 820 (ET: BUET)]*
 
 Answer: (a) `ls` — list directory contents
-    ```bash
-       ls                      # names only
-       ls -l                   # long listing : permissions, owner, size, date
-       ls -a                   # ALL entries, including hidden (dot) files
-       ls -la                  # long listing including hidden files
-       ls -lh                  # human-readable sizes : K, M, G
-       ls -lt                  # sort by modification time, newest first
-       ls -lS                  # sort by size, largest first
-       ls -R                   # recurse into subdirectories
-       ls /home/user           # list a specific directory
-    ```
-    ```
-       $ ls -lh
-       total 24K
-       drwxr-xr-x 2 rahim rahim 4.0K Sep  4 10:30 documents
-       -rwxr-xr-x 1 rahim rahim 1.0K Sep  4 10:30 script.sh
-       -rw-r--r-- 1 rahim rahim  15K Sep  4 09:15 report.txt
-       ^          ^ ^     ^      ^    ^                ^
-       perms      | owner group  size date             name
-                  links
-    ```
+  ```bash
+     ls                      # names only
+     ls -l                   # long listing : permissions, owner, size, date
+     ls -a                   # ALL entries, including hidden (dot) files
+     ls -la                  # long listing including hidden files
+     ls -lh                  # human-readable sizes : K, M, G
+     ls -lt                  # sort by modification time, newest first
+     ls -lS                  # sort by size, largest first
+     ls -R                   # recurse into subdirectories
+     ls /home/user           # list a specific directory
+  ```
+  ```
+     $ ls -lh
+     total 24K
+     drwxr-xr-x 2 rahim rahim 4.0K Sep  4 10:30 documents
+     -rwxr-xr-x 1 rahim rahim 1.0K Sep  4 10:30 script.sh
+     -rw-r--r-- 1 rahim rahim  15K Sep  4 09:15 report.txt
+     ^          ^ ^     ^      ^    ^                ^
+     perms      | owner group  size date             name
+                links
+  ```
 
-    (b) `grep` — search for a pattern
-    ```bash
-       grep "pattern" filename          # basic search
-       grep -i "pattern" file           # ignore case
-       grep -n "pattern" file           # show line numbers
-       grep -r "pattern" /path          # recursive through a directory tree
-       grep -v "pattern" file           # INVERT : lines that do NOT match
-       grep -c "pattern" file           # COUNT the matching lines
-       grep -w "word" file              # whole word only
-       grep -l "pattern" *.txt          # just the names of matching files
-       grep -E "cat|dog" file           # extended regex : either pattern
-    ```
-    ```
-       $ grep -n "error" /var/log/syslog
-       142:Sep  4 10:15:22 server kernel: error reading device
-       289:Sep  4 11:02:10 server httpd: error 500 on /index.php
+   (b) `grep` — search for a pattern
+   ```bash
+      grep "pattern" filename          # basic search
+      grep -i "pattern" file           # ignore case
+      grep -n "pattern" file           # show line numbers
+      grep -r "pattern" /path          # recursive through a directory tree
+      grep -v "pattern" file           # INVERT : lines that do NOT match
+      grep -c "pattern" file           # COUNT the matching lines
+      grep -w "word" file              # whole word only
+      grep -l "pattern" *.txt          # just the names of matching files
+      grep -E "cat|dog" file           # extended regex : either pattern
+   ```
+   ```
+      $ grep -n "error" /var/log/syslog
+      142:Sep  4 10:15:22 server kernel: error reading device
+      289:Sep  4 11:02:10 server httpd: error 500 on /index.php
 
-       $ ps aux | grep httpd            # filtering another command's output
-    ```
-    - The name comes from the `ed` editor command `g/re/p` — globally search for a regular expression and print.
+      $ ps aux | grep httpd            # filtering another command's output
+   ```
+   - The name comes from the `ed` editor command `g/re/p` — globally search for a regular expression and print.
 
-    (c) `ssh` — secure shell, log in to a remote machine
-    ```bash
-       ssh username@hostname                    # basic login
-       ssh rahim@192.168.1.10
-       ssh -p 2222 rahim@server.com             # a non-standard port
-       ssh -i ~/.ssh/id_rsa rahim@server.com    # use a specific private key
-       ssh rahim@server.com "df -h"             # run ONE command and return
-       ssh -X rahim@server.com                  # forward X11, for GUI programs
-       ssh -v rahim@server.com                  # verbose, for debugging
-    ```
-    ```
-       $ ssh admin@192.168.1.10
-       admin@192.168.1.10's password:
-       Welcome to Ubuntu 22.04 LTS
-       admin@server:~$
-    ```
-    - `ssh` encrypts everything, which is why it replaced `telnet` and `rlogin`. It listens on TCP port `22` by default.
+   (c) `ssh` — secure shell, log in to a remote machine
+   ```bash
+      ssh username@hostname                    # basic login
+      ssh rahim@192.168.1.10
+      ssh -p 2222 rahim@server.com             # a non-standard port
+      ssh -i ~/.ssh/id_rsa rahim@server.com    # use a specific private key
+      ssh rahim@server.com "df -h"             # run ONE command and return
+      ssh -X rahim@server.com                  # forward X11, for GUI programs
+      ssh -v rahim@server.com                  # verbose, for debugging
+   ```
+   ```
+      $ ssh admin@192.168.1.10
+      admin@192.168.1.10's password:
+      Welcome to Ubuntu 22.04 LTS
+      admin@server:~$
+   ```
+   - `ssh` encrypts everything, which is why it replaced `telnet` and `rlogin`. It listens on TCP port `22` by default.
 
-    Key-based login, which is the normal practice
-    ```bash
-       ssh-keygen -t rsa -b 4096                # generate a key pair
-       ssh-copy-id rahim@server.com             # install the public key remotely
-       ssh rahim@server.com                     # now logs in with no password
-    ```
+   Key-based login, which is the normal practice
+   ```bash
+      ssh-keygen -t rsa -b 4096                # generate a key pair
+      ssh-copy-id rahim@server.com             # install the public key remotely
+      ssh rahim@server.com                     # now logs in with no password
+   ```
 
-    Related tools in the same family
-    ```bash
-       scp file.txt rahim@server:/home/rahim/   # copy a file over SSH
-       scp -r folder rahim@server:/home/        # copy a directory
-       sftp rahim@server                        # interactive file transfer
-       rsync -avz -e ssh folder rahim@server:/  # efficient sync over SSH
-    ```
+   Related tools in the same family
+   ```bash
+      scp file.txt rahim@server:/home/rahim/   # copy a file over SSH
+      scp -r folder rahim@server:/home/        # copy a directory
+      sftp rahim@server                        # interactive file transfer
+      rsync -avz -e ssh folder rahim@server:/  # efficient sync over SSH
+   ```
 
-    Summary
+   Summary
 
-    | Command | Purpose | Common form |
-    |---|---|---|
-    | `ls` | List directory contents | `ls -la` |
-    | `grep` | Search for a pattern | `grep -rn "text" .` |
-    | `ssh` | Secure remote login | `ssh user@host` |
+   | Command | Purpose | Common form |
+   |---|---|---|
+   | `ls` | List directory contents | `ls -la` |
+   | `grep` | Search for a pattern | `grep -rn "text" .` |
+   | `ssh` | Secure remote login | `ssh user@host` |
 
 35. **(a) Check if the website of ‘TGTDCL’. (b) How to create folder in sub-directory?** *[Titas Gas Assistant Engineer (CSE) 2021 compact it 823 (ET: BUET)]*
 
 Answer: (a) Check whether the TGTDCL website is reachable
 
-    Several commands answer different parts of "is the site up".
-    ```bash
-       ping www.tgtdcl.gov.bd               # is the host reachable at all?
-       ping -c 4 www.tgtdcl.gov.bd          # send only 4 packets and stop
-    ```
-    ```
-       PING www.tgtdcl.gov.bd (203.112.x.x) 56(84) bytes of data.
-       64 bytes from 203.112.x.x: icmp_seq=1 ttl=54 time=12.3 ms
-       64 bytes from 203.112.x.x: icmp_seq=2 ttl=54 time=11.8 ms
-       --- 2 packets transmitted, 2 received, 0% packet loss
-    ```
-    ```bash
-       curl -I https://www.tgtdcl.gov.bd    # HTTP headers only - is the SITE up?
-    ```
-    ```
-       HTTP/1.1 200 OK
-       Server: nginx
-       Content-Type: text/html
-    ```
-    - `ping` tests the `host`; `curl -I` tests the `web service`. A server can answer ping while its web server is down, so both are worth showing.
-    ```bash
-       wget --spider https://www.tgtdcl.gov.bd     # check without downloading
-       nslookup www.tgtdcl.gov.bd                  # does the name resolve?
-       dig www.tgtdcl.gov.bd                       # detailed DNS answer
-       host www.tgtdcl.gov.bd                      # simple DNS lookup
-       traceroute www.tgtdcl.gov.bd                # where the path fails
-       telnet www.tgtdcl.gov.bd 80                 # is port 80 open?
-       nc -zv www.tgtdcl.gov.bd 443                # is port 443 open?
-       whois tgtdcl.gov.bd                         # registration details
-    ```
+   Several commands answer different parts of "is the site up".
+   ```bash
+      ping www.tgtdcl.gov.bd               # is the host reachable at all?
+      ping -c 4 www.tgtdcl.gov.bd          # send only 4 packets and stop
+   ```
+   ```
+      PING www.tgtdcl.gov.bd (203.112.x.x) 56(84) bytes of data.
+      64 bytes from 203.112.x.x: icmp_seq=1 ttl=54 time=12.3 ms
+      64 bytes from 203.112.x.x: icmp_seq=2 ttl=54 time=11.8 ms
+      --- 2 packets transmitted, 2 received, 0% packet loss
+   ```
+   ```bash
+      curl -I https://www.tgtdcl.gov.bd    # HTTP headers only - is the SITE up?
+   ```
+   ```
+      HTTP/1.1 200 OK
+      Server: nginx
+      Content-Type: text/html
+   ```
+   - `ping` tests the `host`; `curl -I` tests the `web service`. A server can answer ping while its web server is down, so both are worth showing.
+   ```bash
+      wget --spider https://www.tgtdcl.gov.bd     # check without downloading
+      nslookup www.tgtdcl.gov.bd                  # does the name resolve?
+      dig www.tgtdcl.gov.bd                       # detailed DNS answer
+      host www.tgtdcl.gov.bd                      # simple DNS lookup
+      traceroute www.tgtdcl.gov.bd                # where the path fails
+      telnet www.tgtdcl.gov.bd 80                 # is port 80 open?
+      nc -zv www.tgtdcl.gov.bd 443                # is port 443 open?
+      whois tgtdcl.gov.bd                         # registration details
+   ```
 
-    A practical diagnostic order
-    ```
-       1. nslookup   - does the name resolve to an IP address?
-       2. ping       - is the host reachable?
-       3. curl -I    - is the web server answering?
-       4. traceroute - if not, where along the path does it stop?
-    ```
+   A practical diagnostic order
+   ```
+      1. nslookup   - does the name resolve to an IP address?
+      2. ping       - is the host reachable?
+      3. curl -I    - is the web server answering?
+      4. traceroute - if not, where along the path does it stop?
+   ```
 
-    (b) Create a folder inside a subdirectory
-    ```bash
-       mkdir parent/child                       # parent must already exist
-       mkdir -p parent/child/grandchild         # -p creates the WHOLE path
-    ```
-    - `-p` is the key option. Without it:
-    ```
-       $ mkdir a/b/c
-       mkdir: cannot create directory 'a/b/c': No such file or directory
-    ```
-    - With it, every missing parent is created silently, and it does not complain if the directory already exists.
-    ```bash
-       mkdir -p /home/user/projects/2026/reports
-       mkdir -p documents/{2024,2025,2026}          # brace expansion - three folders
-       mkdir -p project/{src,bin,doc,test}          # a whole project skeleton
-       mkdir -m 755 -p parent/child                 # with permissions
-       mkdir -pv a/b/c                              # verbose
-    ```
-    ```
-       $ mkdir -pv a/b/c
-       mkdir: created directory 'a'
-       mkdir: created directory 'a/b'
-       mkdir: created directory 'a/b/c'
-    ```
+   (b) Create a folder inside a subdirectory
+   ```bash
+      mkdir parent/child                       # parent must already exist
+      mkdir -p parent/child/grandchild         # -p creates the WHOLE path
+   ```
+   - `-p` is the key option. Without it:
+   ```
+      $ mkdir a/b/c
+      mkdir: cannot create directory 'a/b/c': No such file or directory
+   ```
+   - With it, every missing parent is created silently, and it does not complain if the directory already exists.
+   ```bash
+      mkdir -p /home/user/projects/2026/reports
+      mkdir -p documents/{2024,2025,2026}          # brace expansion - three folders
+      mkdir -p project/{src,bin,doc,test}          # a whole project skeleton
+      mkdir -m 755 -p parent/child                 # with permissions
+      mkdir -pv a/b/c                              # verbose
+   ```
+   ```
+      $ mkdir -pv a/b/c
+      mkdir: created directory 'a'
+      mkdir: created directory 'a/b'
+      mkdir: created directory 'a/b/c'
+   ```
 
-    Verifying
-    ```bash
-       ls -R parent            # show the whole tree
-       tree parent             # a nicer tree view, if installed
-       pwd                     # confirm where you are
-    ```
+   Verifying
+   ```bash
+      ls -R parent            # show the whole tree
+      tree parent             # a nicer tree view, if installed
+      pwd                     # confirm where you are
+   ```
 
-    Summary
+   Summary
 
-    | Requirement | Command |
-    |---|---|
-    | (a) Is the host reachable | `ping www.tgtdcl.gov.bd` |
-    | (a) Is the website responding | `curl -I https://www.tgtdcl.gov.bd` |
-    | (b) Folder inside a subdirectory | `mkdir -p parent/child` |
+   | Requirement | Command |
+   |---|---|
+   | (a) Is the host reachable | `ping www.tgtdcl.gov.bd` |
+   | (a) Is the website responding | `curl -I https://www.tgtdcl.gov.bd` |
+   | (b) Folder inside a subdirectory | `mkdir -p parent/child` |
 
 36. **(i) Linux command for showing all files including the hidden files inside the home directory.** *[NESCO Assistant Manager (ICT) 2021 compact it 907 (ET: BUET)]*
 
 Answer: The command is `ls -a` run in the home directory.
-    ```bash
-       ls -a ~
-    ```
-    ```bash
-       cd ~ && ls -a               # go home first, then list
-       ls -a /home/username        # by explicit path
-       ls -la ~                    # with full details
-       ls -alh ~                   # with human-readable sizes
-       ls -A ~                     # all except . and ..
-    ```
+  ```bash
+     ls -a ~
+  ```
+  ```bash
+     cd ~ && ls -a               # go home first, then list
+     ls -a /home/username        # by explicit path
+     ls -la ~                    # with full details
+     ls -alh ~                   # with human-readable sizes
+     ls -A ~                     # all except . and ..
+  ```
 
-    What counts as hidden
-    - A file or directory whose name `begins with a dot`. There is no hidden attribute as in Windows — the leading dot is the entire mechanism.
-    ```
-       .bashrc   .profile   .ssh/   .config/   .gitconfig   .cache/
-    ```
+   What counts as hidden
+   - A file or directory whose name `begins with a dot`. There is no hidden attribute as in Windows — the leading dot is the entire mechanism.
+   ```
+      .bashrc   .profile   .ssh/   .config/   .gitconfig   .cache/
+   ```
 
-    Example
-    ```
-       $ ls ~
-       Desktop  Documents  Downloads  Pictures  script.sh
+   Example
+   ```
+      $ ls ~
+      Desktop  Documents  Downloads  Pictures  script.sh
 
-       $ ls -a ~
-       .   .bash_history  .config   .profile  Documents  Pictures
-       ..  .bashrc        .gitconfig  .ssh    Downloads  script.sh
-                                              Desktop
+      $ ls -a ~
+      .   .bash_history  .config   .profile  Documents  Pictures
+      ..  .bashrc        .gitconfig  .ssh    Downloads  script.sh
+                                             Desktop
 
-       $ ls -la ~
-       total 56
-       drwxr-xr-x 12 rahim rahim 4096 Sep  4 10:30 .
-       drwxr-xr-x  3 root  root  4096 Aug  1 09:00 ..
-       -rw-------  1 rahim rahim 3200 Sep  4 10:25 .bash_history
-       -rw-r--r--  1 rahim rahim  220 Aug  1 09:00 .bashrc
-       drwx------  2 rahim rahim 4096 Sep  2 14:10 .ssh
-       drwxr-xr-x  2 rahim rahim 4096 Sep  1 11:00 Documents
-    ```
-    ```
-       .    the CURRENT directory
-       ..   the PARENT directory
+      $ ls -la ~
+      total 56
+      drwxr-xr-x 12 rahim rahim 4096 Sep  4 10:30 .
+      drwxr-xr-x  3 root  root  4096 Aug  1 09:00 ..
+      -rw-------  1 rahim rahim 3200 Sep  4 10:25 .bash_history
+      -rw-r--r--  1 rahim rahim  220 Aug  1 09:00 .bashrc
+      drwx------  2 rahim rahim 4096 Sep  2 14:10 .ssh
+      drwxr-xr-x  2 rahim rahim 4096 Sep  1 11:00 Documents
+   ```
+   ```
+      .    the CURRENT directory
+      ..   the PARENT directory
 
-       Use  ls -A  to suppress these two, which is usually what is wanted.
-    ```
+      Use  ls -A  to suppress these two, which is usually what is wanted.
+   ```
 
-    Ways of naming the home directory
-    ```bash
-       ls -a ~                     # the tilde shorthand
-       ls -a $HOME                 # the environment variable
-       ls -a /home/rahim           # the explicit path
-       cd && ls -a                 # 'cd' with no argument goes home
-    ```
+   Ways of naming the home directory
+   ```bash
+      ls -a ~                     # the tilde shorthand
+      ls -a $HOME                 # the environment variable
+      ls -a /home/rahim           # the explicit path
+      cd && ls -a                 # 'cd' with no argument goes home
+   ```
 
-    Listing only the hidden entries
-    ```bash
-       ls -d ~/.*                  # only entries beginning with a dot
-       ls -A ~ | grep "^\."        # the same, filtered
-    ```
+   Listing only the hidden entries
+   ```bash
+      ls -d ~/.*                  # only entries beginning with a dot
+      ls -A ~ | grep "^\."        # the same, filtered
+   ```
 
-    Counting them
-    ```bash
-       ls -A ~ | wc -l             # how many entries in total
-       ls -d ~/.* | wc -l          # how many hidden entries
-    ```
+   Counting them
+   ```bash
+      ls -A ~ | wc -l             # how many entries in total
+      ls -d ~/.* | wc -l          # how many hidden entries
+   ```
 
-    - Short answer: `ls -a ~` — or `ls -la ~` when the details are wanted as well.
+   - Short answer: `ls -a ~` — or `ls -la ~` when the details are wanted as well.
 
 37. **(ii) Linux command for showing page size, disk space in a human-readable format.** *[NESCO Assistant Manager (ICT) 2021 compact it 907 (ET: BUET)]*
 
 Answer: Two separate things are asked for: the memory `page size`, and the `disk space` in human-readable form.
 
-    Page size
-    ```bash
-       getconf PAGESIZE            # the standard command
-       getconf PAGE_SIZE           # the same
-    ```
-    ```
-       $ getconf PAGESIZE
-       4096
-    ```
-    - The answer is in bytes, so `4096` means a `4 KB` page — the usual value on x86 and x86-64 Linux.
-    ```bash
-       pagesize                    # a shorter equivalent, where available
-       grep -i pagesize /proc/meminfo
-    ```
+   Page size
+   ```bash
+      getconf PAGESIZE            # the standard command
+      getconf PAGE_SIZE           # the same
+   ```
+   ```
+      $ getconf PAGESIZE
+      4096
+   ```
+   - The answer is in bytes, so `4096` means a `4 KB` page — the usual value on x86 and x86-64 Linux.
+   ```bash
+      pagesize                    # a shorter equivalent, where available
+      grep -i pagesize /proc/meminfo
+   ```
 
-    Disk space in a human-readable format
-    ```bash
-       df -h
-    ```
-    ```
-       Filesystem      Size  Used Avail Use% Mounted on
-       /dev/sda2       100G   45G   50G  48% /
-       /dev/sda3       399G  120G  259G  32% /home
-       tmpfs           7.8G  1.2M  7.8G   1% /run
-    ```
-    ```
-       df    "disk free" - reports FILESYSTEM usage
-       -h    human readable : K , M , G , T instead of raw blocks
-    ```
-    ```bash
-       df -h                       # all mounted filesystems
-       df -h /home                 # one filesystem
-       df -Th                      # also show the filesystem TYPE
-       df -i                       # inode usage instead of blocks
-       df -h --total               # add a grand total line
-    ```
+   Disk space in a human-readable format
+   ```bash
+      df -h
+   ```
+   ```
+      Filesystem      Size  Used Avail Use% Mounted on
+      /dev/sda2       100G   45G   50G  48% /
+      /dev/sda3       399G  120G  259G  32% /home
+      tmpfs           7.8G  1.2M  7.8G   1% /run
+   ```
+   ```
+      df    "disk free" - reports FILESYSTEM usage
+      -h    human readable : K , M , G , T instead of raw blocks
+   ```
+   ```bash
+      df -h                       # all mounted filesystems
+      df -h /home                 # one filesystem
+      df -Th                      # also show the filesystem TYPE
+      df -i                       # inode usage instead of blocks
+      df -h --total               # add a grand total line
+   ```
 
-    The related command for directory sizes
-    ```bash
-       du -h foldername            # size of each item inside it
-       du -sh foldername           # SUMMARY - just the total
-       du -sh *                    # size of everything in the current directory
-       du -sh * | sort -rh | head  # the ten largest, biggest first
-    ```
-    ```
-       df  =  how much of the FILESYSTEM is used
-       du  =  how much space a DIRECTORY occupies
+   The related command for directory sizes
+   ```bash
+      du -h foldername            # size of each item inside it
+      du -sh foldername           # SUMMARY - just the total
+      du -sh *                    # size of everything in the current directory
+      du -sh * | sort -rh | head  # the ten largest, biggest first
+   ```
+   ```
+      df  =  how much of the FILESYSTEM is used
+      du  =  how much space a DIRECTORY occupies
 
-       They disagree quite often, usually because a deleted file is still
-       held open by a running process.
-    ```
+      They disagree quite often, usually because a deleted file is still
+      held open by a running process.
+   ```
 
-    Memory, if that was the intention instead
-    ```bash
-       free -h                     # RAM and swap, human readable
-       cat /proc/meminfo           # the kernel's detailed view
-    ```
+   Memory, if that was the intention instead
+   ```bash
+      free -h                     # RAM and swap, human readable
+      cat /proc/meminfo           # the kernel's detailed view
+   ```
 
-    Summary
+   Summary
 
-    | Requirement | Command |
-    |---|---|
-    | Page size | `getconf PAGESIZE` |
-    | Disk space, human readable | `df -h` |
-    | Size of a directory | `du -sh foldername` |
-    | Memory, human readable | `free -h` |
+   | Requirement | Command |
+   |---|---|
+   | Page size | `getconf PAGESIZE` |
+   | Disk space, human readable | `df -h` |
+   | Size of a directory | `du -sh foldername` |
+   | Memory, human readable | `free -h` |
 
-    - Why the page size matters: it is the unit in which the operating system allocates memory and moves data between RAM and the swap area. A larger page reduces the number of page-table entries and TLB misses, but wastes more memory to internal fragmentation. Linux also supports `huge pages` of 2 MB or 1 GB for databases and virtual machines.
+   - Why the page size matters: it is the unit in which the operating system allocates memory and moves data between RAM and the swap area. A larger page reduces the number of page-table entries and TLB misses, but wastes more memory to internal fragmentation. Linux also supports `huge pages` of 2 MB or 1 GB for databases and virtual machines.
 
 38. **A home directory called SGFL exists on your computer. Write a Linux command to create a link called “SGFL-Link” in the home directory.** *[SGFL Assistant General Engineer 2021 compact it 937 (ET: BUET)]*
 
 Answer: The command is `ln -s`.
-    ```bash
-       ln -s ~/SGFL ~/SGFL-Link
-    ```
-    - `ln` creates a link; `-s` makes it `symbolic` (a soft link), which is what is needed for a directory.
+  ```bash
+     ln -s ~/SGFL ~/SGFL-Link
+  ```
+  - `ln` creates a link; `-s` makes it `symbolic` (a soft link), which is what is needed for a directory.
 
-    The general form
-    ```
-       ln -s  <target>  <link name>
-              ^          ^
-              what it    the new name
-              points to  being created
-    ```
+   The general form
+   ```
+      ln -s  <target>  <link name>
+             ^          ^
+             what it    the new name
+             points to  being created
+   ```
 
-    Variants
-    ```bash
-       ln -s /home/user/SGFL /home/user/SGFL-Link      # explicit full paths
-       cd ~ && ln -s SGFL SGFL-Link                    # from inside the home dir
-       ln -sf ~/SGFL ~/SGFL-Link                       # force - replace an
-                                                       # existing link
-       ln -sv ~/SGFL ~/SGFL-Link                       # verbose
-    ```
+   Variants
+   ```bash
+      ln -s /home/user/SGFL /home/user/SGFL-Link      # explicit full paths
+      cd ~ && ln -s SGFL SGFL-Link                    # from inside the home dir
+      ln -sf ~/SGFL ~/SGFL-Link                       # force - replace an
+                                                      # existing link
+      ln -sv ~/SGFL ~/SGFL-Link                       # verbose
+   ```
 
-    Verification
-    ```bash
-       $ ls -l ~/SGFL-Link
-       lrwxrwxrwx 1 rahim rahim 15 Sep  4 10:30 SGFL-Link -> /home/rahim/SGFL
-       ^                                                  ^^
-       'l' = symbolic link                                points to
-    ```
-    ```bash
-       readlink SGFL-Link          # show what it points to
-       readlink -f SGFL-Link       # resolve to the final absolute path
-       cd SGFL-Link                # entering the link enters the real directory
-    ```
+   Verification
+   ```bash
+      $ ls -l ~/SGFL-Link
+      lrwxrwxrwx 1 rahim rahim 15 Sep  4 10:30 SGFL-Link -> /home/rahim/SGFL
+      ^                                                  ^^
+      'l' = symbolic link                                points to
+   ```
+   ```bash
+      readlink SGFL-Link          # show what it points to
+      readlink -f SGFL-Link       # resolve to the final absolute path
+      cd SGFL-Link                # entering the link enters the real directory
+   ```
 
-    Symbolic link versus hard link
-    ```bash
-       ln -s target linkname       # SYMBOLIC (soft) link
-       ln target linkname          # HARD link
-    ```
+   Symbolic link versus hard link
+   ```bash
+      ln -s target linkname       # SYMBOLIC (soft) link
+      ln target linkname          # HARD link
+   ```
 
-    | Point | Symbolic link | Hard link |
-    |---|---|---|
-    | What it stores | A `path` to the target | Another `name` for the same inode |
-    | Works on directories | `Yes` | `No` (not permitted) |
-    | Works across filesystems | `Yes` | `No` |
-    | If the target is deleted | Becomes a broken link | The data survives until the last link goes |
-    | Inode number | Its own | The same as the target |
-    | Size | The length of the path string | The size of the file |
-    | Shown by `ls -l` | `l` and an arrow `->` | Looks like an ordinary file |
+   | Point | Symbolic link | Hard link |
+   |---|---|---|
+   | What it stores | A `path` to the target | Another `name` for the same inode |
+   | Works on directories | `Yes` | `No` (not permitted) |
+   | Works across filesystems | `Yes` | `No` |
+   | If the target is deleted | Becomes a broken link | The data survives until the last link goes |
+   | Inode number | Its own | The same as the target |
+   | Size | The length of the path string | The size of the file |
+   | Shown by `ls -l` | `l` and an arrow `->` | Looks like an ordinary file |
 
-    - A directory can only be linked `symbolically`. Hard links to directories are forbidden, because they would allow loops in the filesystem tree that `fsck` could not resolve.
+   - A directory can only be linked `symbolically`. Hard links to directories are forbidden, because they would allow loops in the filesystem tree that `fsck` could not resolve.
 
-    Removing a link
-    ```bash
-       rm SGFL-Link                # removes the LINK only, never the target
-       unlink SGFL-Link            # the same
-    ```
-    - Note the trap: `rm SGFL-Link/` with a trailing slash may act on the target's contents on some systems. Always remove a link without the slash.
+   Removing a link
+   ```bash
+      rm SGFL-Link                # removes the LINK only, never the target
+      unlink SGFL-Link            # the same
+   ```
+   - Note the trap: `rm SGFL-Link/` with a trailing slash may act on the target's contents on some systems. Always remove a link without the slash.
 
-    Everyday uses
-    ```bash
-       ln -s /var/www/html ~/www                    # a shortcut to a long path
-       ln -s /usr/bin/python3.11 /usr/bin/python    # a version-independent name
-       ln -s /mnt/backup/2026 ~/current-backup      # a pointer that can be moved
-    ```
-    - This is how Linux keeps `/usr/bin/python` pointing at whichever version is current: only the link is changed, and every script that calls `python` follows it.
+   Everyday uses
+   ```bash
+      ln -s /var/www/html ~/www                    # a shortcut to a long path
+      ln -s /usr/bin/python3.11 /usr/bin/python    # a version-independent name
+      ln -s /mnt/backup/2026 ~/current-backup      # a pointer that can be moved
+   ```
+   - This is how Linux keeps `/usr/bin/python` pointing at whichever version is current: only the link is changed, and every script that calls `python` follows it.
 
 39. **Write Shell command which make a folder name ‘A’ with read permission access only.** *[Janata Bank Assistant System Administrator 2021 compact it 938 (ET: N/A)]*
 
 Answer: The folder must be created and then given `read permission only`.
-    ```bash
-       mkdir A && chmod 444 A
-    ```
-    - Or as two separate commands:
-    ```bash
-       mkdir A
-       chmod 444 A
-    ```
-    ```
-       4 = r--   read only, for owner, group and others
-    ```
+  ```bash
+     mkdir A && chmod 444 A
+  ```
+  - Or as two separate commands:
+  ```bash
+     mkdir A
+     chmod 444 A
+  ```
+  ```
+     4 = r--   read only, for owner, group and others
+  ```
 
-    Verification
-    ```bash
-       $ ls -ld A
-       dr--r--r--  2 rahim rahim 4096 Sep  4 10:30 A
-       ^^^^^^^^^^
-       d = directory , then r-- r-- r--
-    ```
-    - `ls -ld` shows the directory's `own` entry rather than its contents, which is what is wanted here.
+   Verification
+   ```bash
+      $ ls -ld A
+      dr--r--r--  2 rahim rahim 4096 Sep  4 10:30 A
+      ^^^^^^^^^^
+      d = directory , then r-- r-- r--
+   ```
+   - `ls -ld` shows the directory's `own` entry rather than its contents, which is what is wanted here.
 
-    An important caution about directories
-    ```
-       For a DIRECTORY the permission bits mean something different:
+   An important caution about directories
+   ```
+      For a DIRECTORY the permission bits mean something different:
 
-            r  = list the names inside it
-            w  = create or delete files inside it
-            x  = ENTER it (cd into it) and access files by name
+           r  = list the names inside it
+           w  = create or delete files inside it
+           x  = ENTER it (cd into it) and access files by name
 
-       With 444 the directory can be LISTED but not ENTERED :
+      With 444 the directory can be LISTED but not ENTERED :
 
-            $ ls A          works
-            $ cd A          Permission denied
-            $ ls -l A       cannot stat the files - shows ? for every field
-    ```
-    - So a "read-only directory" that is actually usable normally needs the execute bit as well:
-    ```bash
-       chmod 555 A          # r-x for everyone : can list AND enter, cannot write
-       chmod 500 A          # owner can list and enter, nobody else anything
-    ```
-    - `555` is almost always what is intended by "read permission access only" for a folder.
+           $ ls A          works
+           $ cd A          Permission denied
+           $ ls -l A       cannot stat the files - shows ? for every field
+   ```
+   - So a "read-only directory" that is actually usable normally needs the execute bit as well:
+   ```bash
+      chmod 555 A          # r-x for everyone : can list AND enter, cannot write
+      chmod 500 A          # owner can list and enter, nobody else anything
+   ```
+   - `555` is almost always what is intended by "read permission access only" for a folder.
 
-    Creating it with the permission in one step
-    ```bash
-       mkdir -m 444 A       # create directly with mode 444
-       mkdir -m 555 A       # create read and enter, no write
-    ```
+   Creating it with the permission in one step
+   ```bash
+      mkdir -m 444 A       # create directly with mode 444
+      mkdir -m 555 A       # create read and enter, no write
+   ```
 
-    Symbolic forms
-    ```bash
-       chmod a=r A          # everyone gets read only
-       chmod a-wx,a+r A     # strip write and execute, add read
-       chmod ugo=r A        # spelled out
-    ```
+   Symbolic forms
+   ```bash
+      chmod a=r A          # everyone gets read only
+      chmod a-wx,a+r A     # strip write and execute, add read
+      chmod ugo=r A        # spelled out
+   ```
 
-    The permission arithmetic
-    ```
-       r = 4 , w = 2 , x = 1
+   The permission arithmetic
+   ```
+      r = 4 , w = 2 , x = 1
 
-       r-- = 4        r-x = 5        rwx = 7
-       rw- = 6        r-x = 5        --- = 0
-    ```
+      r-- = 4        r-x = 5        rwx = 7
+      rw- = 6        r-x = 5        --- = 0
+   ```
 
-    Related commands
-    ```bash
-       ls -ld A                 # show the directory's own permissions
-       chmod -R 444 A           # apply to everything INSIDE it as well
-       chown rahim:rahim A      # change ownership
-       stat -c "%A %a %n" A     # e.g. "dr--r--r-- 444 A"
-    ```
+   Related commands
+   ```bash
+      ls -ld A                 # show the directory's own permissions
+      chmod -R 444 A           # apply to everything INSIDE it as well
+      chown rahim:rahim A      # change ownership
+      stat -c "%A %a %n" A     # e.g. "dr--r--r-- 444 A"
+   ```
 
-    - Answer to state: `mkdir A && chmod 444 A` for literal read-only, adding that `chmod 555 A` is the practically useful form, because without the execute bit the folder cannot be entered at all.
+   - Answer to state: `mkdir A && chmod 444 A` for literal read-only, adding that `chmod 555 A` is the practically useful form, because without the execute bit the folder cannot be entered at all.
 
 40. **Write Shell command which copy folder ‘A’ all information into folder ‘P’. Folder ‘A’ and folder ‘P’s parent folder is same.** *[Janata Bank Assistant System Administrator 2021 compact it 938-939 (ET: N/A)]*
 
 Answer: Both folders share the same parent, so the copy is a simple recursive `cp`.
-    ```bash
-       cp -r A/* P/
-    ```
-    - This copies everything `inside` A into P, without creating an `A` folder inside P.
+  ```bash
+     cp -r A/* P/
+  ```
+  - This copies everything `inside` A into P, without creating an `A` folder inside P.
 
-    The distinction that matters
-    ```bash
-       cp -r A P            # creates  P/A/...      - A itself goes INSIDE P
-       cp -r A/* P/         # copies the CONTENTS of A directly into P
-       cp -r A/. P/         # the same, and it also catches HIDDEN files
-    ```
-    - `A/*` misses files whose names begin with a dot, because the shell's `*` does not match them. `A/.` copies everything including hidden files, so it is the safer form:
-    ```bash
-       cp -r A/. P/
-    ```
+   The distinction that matters
+   ```bash
+      cp -r A P            # creates  P/A/...      - A itself goes INSIDE P
+      cp -r A/* P/         # copies the CONTENTS of A directly into P
+      cp -r A/. P/         # the same, and it also catches HIDDEN files
+   ```
+   - `A/*` misses files whose names begin with a dot, because the shell's `*` does not match them. `A/.` copies everything including hidden files, so it is the safer form:
+   ```bash
+      cp -r A/. P/
+   ```
 
-    Preserving attributes
-    ```bash
-       cp -a A/. P/         # ARCHIVE mode : preserves permissions, ownership,
-                            # timestamps and symbolic links. Usually the right
-                            # choice for "copy all information".
-    ```
-    - Since the question says "all information", `cp -a` is the better answer than plain `cp -r`.
+   Preserving attributes
+   ```bash
+      cp -a A/. P/         # ARCHIVE mode : preserves permissions, ownership,
+                           # timestamps and symbolic links. Usually the right
+                           # choice for "copy all information".
+   ```
+   - Since the question says "all information", `cp -a` is the better answer than plain `cp -r`.
 
-    Useful options
-    ```bash
-       cp -rv A/. P/        # verbose - list each file as it is copied
-       cp -ri A/. P/        # interactive - ask before overwriting
-       cp -ru A/. P/        # update - copy only files that are newer
-       cp -rp A/. P/        # preserve mode, ownership and timestamps
-    ```
+   Useful options
+   ```bash
+      cp -rv A/. P/        # verbose - list each file as it is copied
+      cp -ri A/. P/        # interactive - ask before overwriting
+      cp -ru A/. P/        # update - copy only files that are newer
+      cp -rp A/. P/        # preserve mode, ownership and timestamps
+   ```
 
-    Using `rsync` instead, which is better for large trees
-    ```bash
-       rsync -av A/ P/                    # note the trailing slash on A/
-       rsync -av --progress A/ P/         # show progress
-       rsync -av --delete A/ P/           # make P an exact MIRROR of A
-    ```
-    - `rsync` transfers only what has changed and can resume after an interruption, so it is the standard tool for backups.
+   Using `rsync` instead, which is better for large trees
+   ```bash
+      rsync -av A/ P/                    # note the trailing slash on A/
+      rsync -av --progress A/ P/         # show progress
+      rsync -av --delete A/ P/           # make P an exact MIRROR of A
+   ```
+   - `rsync` transfers only what has changed and can resume after an interruption, so it is the standard tool for backups.
 
-    The trailing-slash rule, which catches everyone
-    ```
-       rsync -av A  P/      ->  creates  P/A/...
-       rsync -av A/ P/      ->  copies the CONTENTS of A into P
-    ```
+   The trailing-slash rule, which catches everyone
+   ```
+      rsync -av A  P/      ->  creates  P/A/...
+      rsync -av A/ P/      ->  copies the CONTENTS of A into P
+   ```
 
-    Verification
-    ```bash
-       ls -la P                     # check the result
-       diff -r A P                  # confirm the two trees are identical
-       du -sh A P                   # compare the sizes
-    ```
+   Verification
+   ```bash
+      ls -la P                     # check the result
+      diff -r A P                  # confirm the two trees are identical
+      du -sh A P                   # compare the sizes
+   ```
 
-    Summary
+   Summary
 
-    | Requirement | Command |
-    |---|---|
-    | Copy A's contents into P | `cp -r A/* P/` |
-    | Including hidden files | `cp -r A/. P/` |
-    | Preserving all attributes | `cp -a A/. P/` |
-    | Copy the folder A itself into P | `cp -r A P/` |
-    | Large trees, resumable | `rsync -av A/ P/` |
+   | Requirement | Command |
+   |---|---|
+   | Copy A's contents into P | `cp -r A/* P/` |
+   | Including hidden files | `cp -r A/. P/` |
+   | Preserving all attributes | `cp -a A/. P/` |
+   | Copy the folder A itself into P | `cp -r A P/` |
+   | Large trees, resumable | `rsync -av A/ P/` |
 
 41. **৩. লিনাক্স এর প্রিন্ট কমান্ডটি লিখ?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 941 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The Linux print command is `lpr` (or `lp`).
-    ```bash
-       lpr filename.txt              # send a file to the default printer
-       lp filename.txt               # the System V equivalent
-    ```
+  ```bash
+     lpr filename.txt              # send a file to the default printer
+     lp filename.txt               # the System V equivalent
+  ```
 
-    `lpr` — the BSD-style command
-    ```bash
-       lpr document.pdf                    # print to the default printer
-       lpr -P HP_LaserJet document.pdf     # choose a printer
-       lpr -# 3 document.pdf               # print 3 copies
-       lpr -o sides=two-sided-long-edge f  # double sided
-    ```
+   `lpr` — the BSD-style command
+   ```bash
+      lpr document.pdf                    # print to the default printer
+      lpr -P HP_LaserJet document.pdf     # choose a printer
+      lpr -# 3 document.pdf               # print 3 copies
+      lpr -o sides=two-sided-long-edge f  # double sided
+   ```
 
-    `lp` — the System V style command
-    ```bash
-       lp document.pdf
-       lp -d HP_LaserJet document.pdf      # choose a printer
-       lp -n 3 document.pdf                # 3 copies
-       lp -o media=A4 document.pdf         # paper size
-    ```
+   `lp` — the System V style command
+   ```bash
+      lp document.pdf
+      lp -d HP_LaserJet document.pdf      # choose a printer
+      lp -n 3 document.pdf                # 3 copies
+      lp -o media=A4 document.pdf         # paper size
+   ```
 
-    Managing the print queue
-    ```bash
-       lpq                    # show the queue for the default printer
-       lpq -P HP_LaserJet     # for a named printer
-       lpstat -p              # printer status
-       lpstat -a              # which printers are accepting jobs
-       lprm 42                # remove job number 42
-       lprm -                 # remove all of your own jobs
-       cancel 42              # the System V equivalent of lprm
-    ```
-    ```
-       $ lpq
-       HP_LaserJet is ready
-       Rank    Owner   Job     File(s)              Total Size
-       1st     rahim   42      report.pdf           245760 bytes
-    ```
+   Managing the print queue
+   ```bash
+      lpq                    # show the queue for the default printer
+      lpq -P HP_LaserJet     # for a named printer
+      lpstat -p              # printer status
+      lpstat -a              # which printers are accepting jobs
+      lprm 42                # remove job number 42
+      lprm -                 # remove all of your own jobs
+      cancel 42              # the System V equivalent of lprm
+   ```
+   ```
+      $ lpq
+      HP_LaserJet is ready
+      Rank    Owner   Job     File(s)              Total Size
+      1st     rahim   42      report.pdf           245760 bytes
+   ```
 
-    Printing formatted text
-    ```bash
-       pr -h "Monthly Report" data.txt | lpr    # add a header and paginate
-       a2ps document.txt                        # pretty-print text to PostScript
-       enscript -2r file.txt                    # two columns, landscape
-    ```
+   Printing formatted text
+   ```bash
+      pr -h "Monthly Report" data.txt | lpr    # add a header and paginate
+      a2ps document.txt                        # pretty-print text to PostScript
+      enscript -2r file.txt                    # two columns, landscape
+   ```
 
-    The printing system underneath
-    ```
-       CUPS  - the Common Unix Printing System - is what actually handles
-               printing on Linux. lpr and lp are its front ends.
+   The printing system underneath
+   ```
+      CUPS  - the Common Unix Printing System - is what actually handles
+              printing on Linux. lpr and lp are its front ends.
 
-       systemctl status cups        # is the print service running?
-       lpadmin -p name -E -v uri    # add a printer
-       http://localhost:631         # the CUPS web interface
-    ```
+      systemctl status cups        # is the print service running?
+      lpadmin -p name -E -v uri    # add a printer
+      http://localhost:631         # the CUPS web interface
+   ```
 
-    Related meaning of "print"
-    - If the question means printing `to the screen` rather than to a printer, the commands are:
-    ```bash
-       echo "text"           # print a line
-       printf "%s\n" "text"  # formatted print
-       cat filename          # print a whole file
-       pwd                   # print the working directory
-    ```
+   Related meaning of "print"
+   - If the question means printing `to the screen` rather than to a printer, the commands are:
+   ```bash
+      echo "text"           # print a line
+      printf "%s\n" "text"  # formatted print
+      cat filename          # print a whole file
+      pwd                   # print the working directory
+   ```
 
-    - Short answer: `lpr filename` or `lp filename` for a printer, and `echo` / `cat` for printing to the terminal. Which is meant is usually clear from the paper's other questions.
+   - Short answer: `lpr filename` or `lp filename` for a printer, and `echo` / `cat` for printing to the terminal. Which is meant is usually clear from the paper's other questions.
 
 42. **৬. ফোল্ডার রিমুভ করার জন্য নিচেরর কোনটি লিনাক্স কমান্ড হিসেবে ব্যবহৃত হয়?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 941 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The command to remove a folder is `rmdir` for an empty one, and `rm -r` for one that has contents.
-    ```bash
-       rmdir foldername             # ONLY works if the folder is EMPTY
-       rm -r foldername             # removes the folder AND everything inside
-       rm -rf foldername            # force, without any prompts
-    ```
+  ```bash
+     rmdir foldername             # ONLY works if the folder is EMPTY
+     rm -r foldername             # removes the folder AND everything inside
+     rm -rf foldername            # force, without any prompts
+  ```
 
-    `rmdir` — for an empty directory only
-    ```bash
-       rmdir myfolder
-       rmdir -p a/b/c               # remove c, then b, then a, if each becomes empty
-       rmdir dir1 dir2 dir3         # several at once
-    ```
-    ```
-       $ rmdir myfolder
-       rmdir: failed to remove 'myfolder': Directory not empty
-    ```
-    - This failure is its safety feature: `rmdir` cannot destroy data by accident.
+   `rmdir` — for an empty directory only
+   ```bash
+      rmdir myfolder
+      rmdir -p a/b/c               # remove c, then b, then a, if each becomes empty
+      rmdir dir1 dir2 dir3         # several at once
+   ```
+   ```
+      $ rmdir myfolder
+      rmdir: failed to remove 'myfolder': Directory not empty
+   ```
+   - This failure is its safety feature: `rmdir` cannot destroy data by accident.
 
-    `rm -r` — for a directory with contents
-    ```bash
-       rm -r myfolder               # recursive; may prompt for protected files
-       rm -rf myfolder              # force : no prompts, no error if absent
-       rm -ri myfolder              # ask before EVERY deletion - safest
-       rm -rv myfolder              # verbose : list what is removed
-    ```
-    ```
-       -r  recursive - descend into the directory
-       -f  force     - never prompt, ignore missing files
-       -i  interactive - confirm each removal
-       -v  verbose
-    ```
+   `rm -r` — for a directory with contents
+   ```bash
+      rm -r myfolder               # recursive; may prompt for protected files
+      rm -rf myfolder              # force : no prompts, no error if absent
+      rm -ri myfolder              # ask before EVERY deletion - safest
+      rm -rv myfolder              # verbose : list what is removed
+   ```
+   ```
+      -r  recursive - descend into the directory
+      -f  force     - never prompt, ignore missing files
+      -i  interactive - confirm each removal
+      -v  verbose
+   ```
 
-    The danger of `rm -rf`
-    ```
-       There is NO recycle bin in Linux. A deleted file is gone.
+   The danger of `rm -rf`
+   ```
+      There is NO recycle bin in Linux. A deleted file is gone.
 
-       rm -rf /              destroys the entire system
-       rm -rf / home         destroys the system - note the stray SPACE
-       rm -rf ~              wipes your whole home directory
-       rm -rf .*             can escape upward through ..
-    ```
-    - Safe habits: run `ls foldername` first to see what will go, use an absolute path, use `rm -ri` when unsure, and never run `rm -rf` with a variable that might be empty — `rm -rf "$DIR"/` becomes `rm -rf /` if `DIR` is unset.
+      rm -rf /              destroys the entire system
+      rm -rf / home         destroys the system - note the stray SPACE
+      rm -rf ~              wipes your whole home directory
+      rm -rf .*             can escape upward through ..
+   ```
+   - Safe habits: run `ls foldername` first to see what will go, use an absolute path, use `rm -ri` when unsure, and never run `rm -rf` with a variable that might be empty — `rm -rf "$DIR"/` becomes `rm -rf /` if `DIR` is unset.
 
-    Removing by pattern, more safely
-    ```bash
-       find . -type d -name "temp*" -exec rm -r {} +      # inspect first with -print
-       find . -type d -empty -delete                      # only empty directories
-    ```
+   Removing by pattern, more safely
+   ```bash
+      find . -type d -name "temp*" -exec rm -r {} +      # inspect first with -print
+      find . -type d -empty -delete                      # only empty directories
+   ```
 
-    Related commands
-    ```bash
-       rm filename                  # remove a single file
-       rm -i filename               # ask first
-       rm *.txt                     # remove by wildcard
-       unlink filename              # remove exactly one file
-       trash-put filename           # move to trash, if trash-cli is installed
-    ```
+   Related commands
+   ```bash
+      rm filename                  # remove a single file
+      rm -i filename               # ask first
+      rm *.txt                     # remove by wildcard
+      unlink filename              # remove exactly one file
+      trash-put filename           # move to trash, if trash-cli is installed
+   ```
 
-    Summary
+   Summary
 
-    | Situation | Command |
-    |---|---|
-    | Empty folder | `rmdir foldername` |
-    | Folder with contents | `rm -r foldername` |
-    | Force, no prompts | `rm -rf foldername` |
-    | Confirm each deletion | `rm -ri foldername` |
+   | Situation | Command |
+   |---|---|
+   | Empty folder | `rmdir foldername` |
+   | Folder with contents | `rm -r foldername` |
+   | Force, no prompts | `rm -rf foldername` |
+   | Confirm each deletion | `rm -ri foldername` |
 
-    - Short answer: `rmdir` for an empty folder, `rm -r` (or `rm -rf`) for one with files in it.
+   - Short answer: `rmdir` for an empty folder, `rm -r` (or `rm -rf`) for one with files in it.
 
 43. **৭. ফাইল কপি করার জন্য লিনাক্স কমান্ড কোনটি?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 941 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The Linux command to copy a file is `cp`.
-    ```bash
-       cp source destination
-    ```
+  ```bash
+     cp source destination
+  ```
 
-    Examples
-    ```bash
-       cp file.txt backup.txt                  # copy to a new name
-       cp file.txt /home/user/documents/       # copy into another directory
-       cp file1.txt file2.txt /backup/         # copy several files at once
-       cp *.txt /backup/                       # copy by wildcard
-    ```
+   Examples
+   ```bash
+      cp file.txt backup.txt                  # copy to a new name
+      cp file.txt /home/user/documents/       # copy into another directory
+      cp file1.txt file2.txt /backup/         # copy several files at once
+      cp *.txt /backup/                       # copy by wildcard
+   ```
 
-    Copying a directory
-    ```bash
-       cp -r foldername /destination/          # RECURSIVE - required for a folder
-       cp -a foldername /destination/          # archive mode : also preserves
-                                               # permissions, ownership and times
-    ```
-    - Without `-r`, `cp` refuses:
-    ```
-       cp: -r not specified; omitting directory 'foldername'
-    ```
+   Copying a directory
+   ```bash
+      cp -r foldername /destination/          # RECURSIVE - required for a folder
+      cp -a foldername /destination/          # archive mode : also preserves
+                                              # permissions, ownership and times
+   ```
+   - Without `-r`, `cp` refuses:
+   ```
+      cp: -r not specified; omitting directory 'foldername'
+   ```
 
-    Useful options
-    ```
-       -r , -R   recursive - needed to copy a directory
-       -a        archive - preserves everything (implies -r -p and keeps links)
-       -i        interactive - ask before overwriting
-       -n        never overwrite an existing file
-       -u        update - copy only if the source is newer
-       -v        verbose - print each file as it is copied
-       -p        preserve mode, ownership and timestamps
-       -l        make a hard link instead of copying
-       -s        make a symbolic link instead of copying
-    ```
-    ```bash
-       cp -iv report.txt /backup/          # ask first, and say what was done
-       cp -au /data/. /backup/             # incremental archive copy
-    ```
+   Useful options
+   ```
+      -r , -R   recursive - needed to copy a directory
+      -a        archive - preserves everything (implies -r -p and keeps links)
+      -i        interactive - ask before overwriting
+      -n        never overwrite an existing file
+      -u        update - copy only if the source is newer
+      -v        verbose - print each file as it is copied
+      -p        preserve mode, ownership and timestamps
+      -l        make a hard link instead of copying
+      -s        make a symbolic link instead of copying
+   ```
+   ```bash
+      cp -iv report.txt /backup/          # ask first, and say what was done
+      cp -au /data/. /backup/             # incremental archive copy
+   ```
 
-    Copying to another machine
-    ```bash
-       scp file.txt user@server:/home/user/         # over SSH
-       scp -r folder user@server:/home/user/        # a whole directory
-       rsync -av folder/ user@server:/backup/       # efficient and resumable
-    ```
+   Copying to another machine
+   ```bash
+      scp file.txt user@server:/home/user/         # over SSH
+      scp -r folder user@server:/home/user/        # a whole directory
+      rsync -av folder/ user@server:/backup/       # efficient and resumable
+   ```
 
-    The trailing-slash subtlety
-    ```bash
-       cp -r A  B/          ->  creates  B/A/...
-       cp -r A/* B/         ->  copies the CONTENTS of A into B
-       cp -r A/. B/         ->  the same, and it also catches HIDDEN files
-    ```
+   The trailing-slash subtlety
+   ```bash
+      cp -r A  B/          ->  creates  B/A/...
+      cp -r A/* B/         ->  copies the CONTENTS of A into B
+      cp -r A/. B/         ->  the same, and it also catches HIDDEN files
+   ```
 
-    Verification
-    ```bash
-       ls -l /backup/                # check the result
-       diff file.txt backup.txt      # confirm the copies are identical
-       md5sum file.txt backup.txt    # compare checksums
-    ```
+   Verification
+   ```bash
+      ls -l /backup/                # check the result
+      diff file.txt backup.txt      # confirm the copies are identical
+      md5sum file.txt backup.txt    # compare checksums
+   ```
 
-    Related commands
-    ```
-       cp     copy
-       mv     move or rename
-       rm     delete
-       ln     create a link
-       rsync  synchronise, only transferring what changed
-    ```
+   Related commands
+   ```
+      cp     copy
+      mv     move or rename
+      rm     delete
+      ln     create a link
+      rsync  synchronise, only transferring what changed
+   ```
 
-    - Short answer: `cp source destination`, adding `-r` for a directory and `-a` when all attributes must be preserved.
+   - Short answer: `cp source destination`, adding `-r` for a directory and `-a` when all attributes must be preserved.
 
 44. **ফাইল কপি করার লিনাক্স/ইউনিক্স কমান্ড কি?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The Linux and Unix command to copy a file is `cp`.
-    ```bash
-       cp source destination
-    ```
+  ```bash
+     cp source destination
+  ```
 
-    Basic use
-    ```bash
-       cp file.txt backup.txt                 # copy to a new name
-       cp file.txt /home/user/documents/      # copy into another directory
-       cp *.txt /backup/                      # copy by wildcard
-       cp file1 file2 file3 /backup/          # several files into one directory
-    ```
+   Basic use
+   ```bash
+      cp file.txt backup.txt                 # copy to a new name
+      cp file.txt /home/user/documents/      # copy into another directory
+      cp *.txt /backup/                      # copy by wildcard
+      cp file1 file2 file3 /backup/          # several files into one directory
+   ```
 
-    Copying a directory
-    ```bash
-       cp -r foldername /destination/         # RECURSIVE - required for a folder
-       cp -a foldername /destination/         # archive : also preserves
-                                              # permissions, ownership and times
-    ```
+   Copying a directory
+   ```bash
+      cp -r foldername /destination/         # RECURSIVE - required for a folder
+      cp -a foldername /destination/         # archive : also preserves
+                                             # permissions, ownership and times
+   ```
 
-    Important options
-    ```
-       -r , -R   recursive, for directories
-       -a        archive mode - preserves everything
-       -i        interactive - ask before overwriting
-       -n        never overwrite
-       -u        update - only if the source is newer
-       -v        verbose
-       -p        preserve mode, ownership and timestamps
-    ```
+   Important options
+   ```
+      -r , -R   recursive, for directories
+      -a        archive mode - preserves everything
+      -i        interactive - ask before overwriting
+      -n        never overwrite
+      -u        update - only if the source is newer
+      -v        verbose
+      -p        preserve mode, ownership and timestamps
+   ```
 
-    Copying between machines
-    ```bash
-       scp file.txt user@server:/home/user/            # over SSH
-       scp -r folder user@server:/home/user/           # a whole directory
-       rsync -av folder/ user@server:/backup/          # only what changed
-    ```
+   Copying between machines
+   ```bash
+      scp file.txt user@server:/home/user/            # over SSH
+      scp -r folder user@server:/home/user/           # a whole directory
+      rsync -av folder/ user@server:/backup/          # only what changed
+   ```
 
-    Related file commands
-    ```
-       cp     copy a file or directory
-       mv     move or rename
-       rm     delete
-       ln     create a link
-       touch  create an empty file
-       cat    display or concatenate
-    ```
+   Related file commands
+   ```
+      cp     copy a file or directory
+      mv     move or rename
+      rm     delete
+      ln     create a link
+      touch  create an empty file
+      cat    display or concatenate
+   ```
 
-    Verification
-    ```bash
-       ls -l /backup/                     # check the result
-       diff file.txt backup.txt           # confirm they are identical
-       md5sum file.txt backup.txt         # compare checksums
-    ```
+   Verification
+   ```bash
+      ls -l /backup/                     # check the result
+      diff file.txt backup.txt           # confirm they are identical
+      md5sum file.txt backup.txt         # compare checksums
+   ```
 
-    - Point worth noting: `cp` overwrites the destination `silently` if it already exists. Use `cp -i` to be prompted, or `cp -n` never to overwrite. Many administrators keep `alias cp='cp -i'` in their `.bashrc` for exactly this reason.
+   - Point worth noting: `cp` overwrites the destination `silently` if it already exists. Use `cp -i` to be prompted, or `cp -n` never to overwrite. Many administrators keep `alias cp='cp -i'` in their `.bashrc` for exactly this reason.
 
-    - Short answer: `cp source destination`, with `-r` added for a directory.
+   - Short answer: `cp source destination`, with `-r` added for a directory.
 
 45. **২. নেটওয়ার্ক কানেক্টিভিটি টেস্ট করার জন্য লিনাক্স কমান্ড লিখ।** *[PGCL Sub Assistant Engineer (CSE) 2021 compact it 946 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) The command to test network connectivity is `ping`.
-    ```bash
-       ping hostname_or_IP
-    ```
+  ```bash
+     ping hostname_or_IP
+  ```
 
-    Examples
-    ```bash
-       ping google.com                # test by hostname
-       ping 8.8.8.8                   # test by IP address
-       ping -c 4 google.com           # send only 4 packets, then stop
-       ping -i 2 google.com           # one packet every 2 seconds
-       ping -s 1000 google.com        # 1000-byte packets
-       ping -W 2 google.com           # wait at most 2 seconds for a reply
-       ping6 ipv6.google.com          # IPv6
-    ```
-    - On Linux `ping` runs until stopped with `Ctrl + C`, unlike Windows, where it sends four packets by default. That is why `-c 4` is normally added.
+   Examples
+   ```bash
+      ping google.com                # test by hostname
+      ping 8.8.8.8                   # test by IP address
+      ping -c 4 google.com           # send only 4 packets, then stop
+      ping -i 2 google.com           # one packet every 2 seconds
+      ping -s 1000 google.com        # 1000-byte packets
+      ping -W 2 google.com           # wait at most 2 seconds for a reply
+      ping6 ipv6.google.com          # IPv6
+   ```
+   - On Linux `ping` runs until stopped with `Ctrl + C`, unlike Windows, where it sends four packets by default. That is why `-c 4` is normally added.
 
-    Sample output
-    ```
-       PING google.com (142.250.196.14) 56(84) bytes of data.
-       64 bytes from 142.250.196.14: icmp_seq=1 ttl=115 time=12.3 ms
-       64 bytes from 142.250.196.14: icmp_seq=2 ttl=115 time=11.8 ms
-       64 bytes from 142.250.196.14: icmp_seq=3 ttl=115 time=12.1 ms
+   Sample output
+   ```
+      PING google.com (142.250.196.14) 56(84) bytes of data.
+      64 bytes from 142.250.196.14: icmp_seq=1 ttl=115 time=12.3 ms
+      64 bytes from 142.250.196.14: icmp_seq=2 ttl=115 time=11.8 ms
+      64 bytes from 142.250.196.14: icmp_seq=3 ttl=115 time=12.1 ms
 
-       --- google.com ping statistics ---
-       3 packets transmitted, 3 received, 0% packet loss, time 2003ms
-       rtt min/avg/max/mdev = 11.8/12.06/12.3/0.21 ms
-    ```
-    ```
-       How to read it :
-          0% packet loss    -> the link is healthy
-          time = 12 ms      -> the round-trip delay
-          ttl  = 115        -> hops remaining; hints at the distance
-          100% packet loss  -> unreachable, or ICMP is being blocked
-    ```
+      --- google.com ping statistics ---
+      3 packets transmitted, 3 received, 0% packet loss, time 2003ms
+      rtt min/avg/max/mdev = 11.8/12.06/12.3/0.21 ms
+   ```
+   ```
+      How to read it :
+         0% packet loss    -> the link is healthy
+         time = 12 ms      -> the round-trip delay
+         ttl  = 115        -> hops remaining; hints at the distance
+         100% packet loss  -> unreachable, or ICMP is being blocked
+   ```
 
-    How it works
-    - `ping` sends an `ICMP Echo Request` and waits for an `ICMP Echo Reply`. It tests three things at once: name resolution, reachability and round-trip time.
+   How it works
+   - `ping` sends an `ICMP Echo Request` and waits for an `ICMP Echo Reply`. It tests three things at once: name resolution, reachability and round-trip time.
 
-    Other connectivity commands
-    ```bash
-       traceroute host             # every router along the path
-       tracepath host              # the same, without needing root
-       mtr host                    # traceroute + ping, live and continuous
-       nslookup host               # does the name resolve?
-       dig host                    # detailed DNS query
-       curl -I https://site        # is the WEB SERVICE answering?
-       telnet host 80              # is a particular port open?
-       nc -zv host 443             # port check with netcat
-       ip a                        # local interfaces and addresses
-       ip route                    # the routing table, including the gateway
-       ss -tuln                    # listening ports on this machine
-    ```
+   Other connectivity commands
+   ```bash
+      traceroute host             # every router along the path
+      tracepath host              # the same, without needing root
+      mtr host                    # traceroute + ping, live and continuous
+      nslookup host               # does the name resolve?
+      dig host                    # detailed DNS query
+      curl -I https://site        # is the WEB SERVICE answering?
+      telnet host 80              # is a particular port open?
+      nc -zv host 443             # port check with netcat
+      ip a                        # local interfaces and addresses
+      ip route                    # the routing table, including the gateway
+      ss -tuln                    # listening ports on this machine
+   ```
 
-    A practical diagnostic order
-    ```
-       1. ip a                 - does this machine have an IP address?
-       2. ping 192.168.1.1     - can it reach its own gateway?
-       3. ping 8.8.8.8         - can it reach the internet by IP?
-       4. ping google.com      - does DNS work?
-       5. traceroute google.com- where does the path break?
-    ```
-    - Each step isolates one layer. If step 3 works but step 4 fails, the fault is DNS, not connectivity.
+   A practical diagnostic order
+   ```
+      1. ip a                 - does this machine have an IP address?
+      2. ping 192.168.1.1     - can it reach its own gateway?
+      3. ping 8.8.8.8         - can it reach the internet by IP?
+      4. ping google.com      - does DNS work?
+      5. traceroute google.com- where does the path break?
+   ```
+   - Each step isolates one layer. If step 3 works but step 4 fails, the fault is DNS, not connectivity.
 
-    - Caution worth stating: many servers and firewalls `block ICMP`, so a failed ping does not always mean the host is down. `curl -I` or `nc -zv` on the actual service port is a more reliable test in that case.
+   - Caution worth stating: many servers and firewalls `block ICMP`, so a failed ping does not always mean the host is down. `curl -I` or `nc -zv` on the actual service port is a more reliable test in that case.
 
 46. **৩. IP Address বের করার জন্য লিনাক্স কমান্ড লিখ।** *[PGCL Sub Assistant Engineer (CSE) 2021 compact it 946 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) The modern command is `ip addr show`.
-    ```bash
-       ip addr show                # full details
-       ip a                        # short form
-       ip -4 a                     # IPv4 only
-       ip -br a                    # brief, one line per interface
-    ```
-    ```
-       $ ip -br a
-       lo               UNKNOWN        127.0.0.1/8 ::1/128
-       eth0             UP             192.168.1.15/24
-       wlan0            DOWN
-    ```
+  ```bash
+     ip addr show                # full details
+     ip a                        # short form
+     ip -4 a                     # IPv4 only
+     ip -br a                    # brief, one line per interface
+  ```
+  ```
+     $ ip -br a
+     lo               UNKNOWN        127.0.0.1/8 ::1/128
+     eth0             UP             192.168.1.15/24
+     wlan0            DOWN
+  ```
 
-    Other ways
-    ```bash
-       hostname -I                 # just the IP addresses, space separated
-       hostname -i                 # the primary address
-       ifconfig                    # older, from net-tools; may not be installed
-       ifconfig eth0               # one interface
-       ip route get 1.1.1.1        # shows which address is used to reach the net
-       nmcli device show           # NetworkManager's view
-    ```
-    ```
-       $ hostname -I
-       192.168.1.15 172.17.0.1
+   Other ways
+   ```bash
+      hostname -I                 # just the IP addresses, space separated
+      hostname -i                 # the primary address
+      ifconfig                    # older, from net-tools; may not be installed
+      ifconfig eth0               # one interface
+      ip route get 1.1.1.1        # shows which address is used to reach the net
+      nmcli device show           # NetworkManager's view
+   ```
+   ```
+      $ hostname -I
+      192.168.1.15 172.17.0.1
 
-       $ ip route get 1.1.1.1
-       1.1.1.1 via 192.168.1.1 dev eth0 src 192.168.1.15
-                                            ^^^^^^^^^^^^
-                                            the address actually in use
-    ```
+      $ ip route get 1.1.1.1
+      1.1.1.1 via 192.168.1.1 dev eth0 src 192.168.1.15
+                                           ^^^^^^^^^^^^
+                                           the address actually in use
+   ```
 
-    Finding the PUBLIC IP address
-    ```bash
-       curl ifconfig.me
-       curl ipinfo.io/ip
-       curl -s https://api.ipify.org
-       dig +short myip.opendns.com @resolver1.opendns.com
-    ```
-    - The `ip a` command shows the machine's `private` address behind NAT. The public address seen by the internet is different, which is why these external services are used.
+   Finding the PUBLIC IP address
+   ```bash
+      curl ifconfig.me
+      curl ipinfo.io/ip
+      curl -s https://api.ipify.org
+      dig +short myip.opendns.com @resolver1.opendns.com
+   ```
+   - The `ip a` command shows the machine's `private` address behind NAT. The public address seen by the internet is different, which is why these external services are used.
 
-    Reading `ip addr show` output
-    ```
-       2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 state UP
-           link/ether 08:00:27:4e:66:a1 brd ff:ff:ff:ff:ff:ff
-           inet 192.168.1.15/24 brd 192.168.1.255 scope global eth0
-           inet6 fe80::a00:27ff:fe4e:66a1/64 scope link
-           ^^^^                                ^^^^^
-           IPv4 address and prefix             IPv6 link-local
-           link/ether = the MAC address
-    ```
+   Reading `ip addr show` output
+   ```
+      2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 state UP
+          link/ether 08:00:27:4e:66:a1 brd ff:ff:ff:ff:ff:ff
+          inet 192.168.1.15/24 brd 192.168.1.255 scope global eth0
+          inet6 fe80::a00:27ff:fe4e:66a1/64 scope link
+          ^^^^                                ^^^^^
+          IPv4 address and prefix             IPv6 link-local
+          link/ether = the MAC address
+   ```
 
-    The `ip` command family, which replaced `net-tools`
-    ```
-       ip addr        replaces  ifconfig
-       ip route       replaces  route
-       ip neigh       replaces  arp
-       ss             replaces  netstat
-    ```
-    ```bash
-       ip route show               # the routing table and default gateway
-       ip neigh show               # the ARP cache
-       ss -tuln                    # listening TCP and UDP ports
-       ip link show                # interfaces and their MAC addresses
-    ```
+   The `ip` command family, which replaced `net-tools`
+   ```
+      ip addr        replaces  ifconfig
+      ip route       replaces  route
+      ip neigh       replaces  arp
+      ss             replaces  netstat
+   ```
+   ```bash
+      ip route show               # the routing table and default gateway
+      ip neigh show               # the ARP cache
+      ss -tuln                    # listening TCP and UDP ports
+      ip link show                # interfaces and their MAC addresses
+   ```
 
-    Setting an address manually
-    ```bash
-       sudo ip addr add 192.168.1.100/24 dev eth0
-       sudo ip link set eth0 up
-       sudo dhclient eth0                          # request one by DHCP
-    ```
+   Setting an address manually
+   ```bash
+      sudo ip addr add 192.168.1.100/24 dev eth0
+      sudo ip link set eth0 up
+      sudo dhclient eth0                          # request one by DHCP
+   ```
 
-    - Short answer: `ip addr show` (or `ip a`). On older systems `ifconfig` does the same, and `hostname -I` is the quickest way to get just the address.
+   - Short answer: `ip addr show` (or `ip a`). On older systems `ifconfig` does the same, and `hostname -I` is the quickest way to get just the address.
 
 47. **Write down Linux command: i. Display current directory folder and file. ii. Create a folder name “DPDC”. iii. Remove a file like as “DPDC2”. iv. A file name is “myFile”; Rename the file name to “DPDC2.txt”. v. Give permission to a file so that anyone can read, write and executive that file.** *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 975 (ET: BUET)]*
 
 Answer: i. Display the files and folders in the current directory
-    ```bash
-       ls                     # names only
-       ls -l                  # long listing with details
-       ls -la                 # including hidden files
-       ls -lh                 # human-readable sizes
-       pwd                    # show WHICH directory you are in
-    ```
+  ```bash
+     ls                     # names only
+     ls -l                  # long listing with details
+     ls -la                 # including hidden files
+     ls -lh                 # human-readable sizes
+     pwd                    # show WHICH directory you are in
+  ```
 
-    ii. Create a folder named `DPDC`
-    ```bash
-       mkdir DPDC
-       mkdir -p /home/user/DPDC          # create the whole path if needed
-       mkdir -m 755 DPDC                 # create with specific permissions
-    ```
+   ii. Create a folder named `DPDC`
+   ```bash
+      mkdir DPDC
+      mkdir -p /home/user/DPDC          # create the whole path if needed
+      mkdir -m 755 DPDC                 # create with specific permissions
+   ```
 
-    iii. Remove a file named `DPDC2`
-    ```bash
-       rm DPDC2                # remove a FILE
-       rm -i DPDC2             # ask before deleting - safest
-       rm -f DPDC2             # force, no prompt
+   iii. Remove a file named `DPDC2`
+   ```bash
+      rm DPDC2                # remove a FILE
+      rm -i DPDC2             # ask before deleting - safest
+      rm -f DPDC2             # force, no prompt
 
-       rm -r DPDC2             # if DPDC2 is a DIRECTORY
-       rmdir DPDC2             # if it is an EMPTY directory
-    ```
+      rm -r DPDC2             # if DPDC2 is a DIRECTORY
+      rmdir DPDC2             # if it is an EMPTY directory
+   ```
 
-    iv. Rename `myFile` to `DPDC2.txt`
-    ```bash
-       mv myFile DPDC2.txt
-    ```
-    ```bash
-       mv -i myFile DPDC2.txt       # ask before overwriting
-       mv -v myFile DPDC2.txt       # verbose
-    ```
-    - Linux has no separate rename command. `mv` serves as both move and rename, because renaming is simply moving a file to a new name in the same directory.
+   iv. Rename `myFile` to `DPDC2.txt`
+   ```bash
+      mv myFile DPDC2.txt
+   ```
+   ```bash
+      mv -i myFile DPDC2.txt       # ask before overwriting
+      mv -v myFile DPDC2.txt       # verbose
+   ```
+   - Linux has no separate rename command. `mv` serves as both move and rename, because renaming is simply moving a file to a new name in the same directory.
 
-    v. Give permission so that anyone can read, write and execute the file
-    ```bash
-       chmod 777 DPDC2.txt
-    ```
-    ```bash
-       chmod a+rwx DPDC2.txt        # symbolic equivalent
-       chmod ugo+rwx DPDC2.txt      # spelled out
-    ```
-    ```
-       7 = 4+2+1 = rwx        ->   owner 7 , group 7 , others 7
+   v. Give permission so that anyone can read, write and execute the file
+   ```bash
+      chmod 777 DPDC2.txt
+   ```
+   ```bash
+      chmod a+rwx DPDC2.txt        # symbolic equivalent
+      chmod ugo+rwx DPDC2.txt      # spelled out
+   ```
+   ```
+      7 = 4+2+1 = rwx        ->   owner 7 , group 7 , others 7
 
-       $ ls -l DPDC2.txt
-       -rwxrwxrwx  1 rahim rahim  0  Sep 4 10:30  DPDC2.txt
-    ```
-    - Worth stating: `777` is a serious security risk on a multi-user system, because any account can modify or replace the file. `755` or `644` is normally correct.
+      $ ls -l DPDC2.txt
+      -rwxrwxrwx  1 rahim rahim  0  Sep 4 10:30  DPDC2.txt
+   ```
+   - Worth stating: `777` is a serious security risk on a multi-user system, because any account can modify or replace the file. `755` or `644` is normally correct.
 
-    All five in sequence
-    ```bash
-       $ ls -l                       # i
-       $ mkdir DPDC                  # ii
-       $ rm DPDC2                    # iii
-       $ mv myFile DPDC2.txt         # iv
-       $ chmod 777 DPDC2.txt         # v
-       $ ls -l DPDC2.txt
-       -rwxrwxrwx 1 rahim rahim 0 Sep  4 10:30 DPDC2.txt
-    ```
+   All five in sequence
+   ```bash
+      $ ls -l                       # i
+      $ mkdir DPDC                  # ii
+      $ rm DPDC2                    # iii
+      $ mv myFile DPDC2.txt         # iv
+      $ chmod 777 DPDC2.txt         # v
+      $ ls -l DPDC2.txt
+      -rwxrwxrwx 1 rahim rahim 0 Sep  4 10:30 DPDC2.txt
+   ```
 
-    Summary
+   Summary
 
-    | Requirement | Command |
-    |---|---|
-    | i. Display current directory contents | `ls -l` |
-    | ii. Create folder DPDC | `mkdir DPDC` |
-    | iii. Remove file DPDC2 | `rm DPDC2` |
-    | iv. Rename myFile to DPDC2.txt | `mv myFile DPDC2.txt` |
-    | v. Full permission to everyone | `chmod 777 DPDC2.txt` |
+   | Requirement | Command |
+   |---|---|
+   | i. Display current directory contents | `ls -l` |
+   | ii. Create folder DPDC | `mkdir DPDC` |
+   | iii. Remove file DPDC2 | `rm DPDC2` |
+   | iv. Rename myFile to DPDC2.txt | `mv myFile DPDC2.txt` |
+   | v. Full permission to everyone | `chmod 777 DPDC2.txt` |
 
 48. **A bash shell script using for loop to give output of given pattern:** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1035 (ET: BUET)]*
 
 Answer: The question is `incomplete` — the pattern the script should produce was printed as a figure and is not present in the text. The three patterns that appear in such papers are given below, each with a `for` loop, so the method covers whichever was intended.
 
-    Pattern 1 — increasing right triangle
-    ```
-       *
-       * *
-       * * *
+   Pattern 1 — increasing right triangle
+   ```
+      *
+      * *
+      * * *
+      * * * *
+      * * * * *
+   ```
+   ```bash
+   #!/bin/bash
+
+   read -p "Enter number of rows: " n
+
+   for (( i=1; i<=n; i++ ))
+   do
+       for (( j=1; j<=i; j++ ))
+       do
+           echo -n "* "
+       done
+       echo                       # newline at the end of each row
+   done
+   ```
+   ```
+      The OUTER loop controls the ROWS.
+      The INNER loop controls how many stars are printed in that row.
+      echo -n suppresses the newline, so stars stay on one line.
+   ```
+
+   Pattern 2 — decreasing (inverted) triangle
+   ```
+      * * * * *
+      * * * *
+      * * *
+      * *
+      *
+   ```
+   ```bash
+   #!/bin/bash
+
+   n=5
+   for (( i=n; i>=1; i-- ))
+   do
+       for (( j=1; j<=i; j++ ))
+       do
+           echo -n "* "
+       done
+       echo
+   done
+   ```
+
+   Pattern 3 — number pyramid
+   ```
+      1
+      1 2
+      1 2 3
+      1 2 3 4
+      1 2 3 4 5
+   ```
+   ```bash
+   #!/bin/bash
+
+   n=5
+   for (( i=1; i<=n; i++ ))
+   do
+       for (( j=1; j<=i; j++ ))
+       do
+           echo -n "$j "
+       done
+       echo
+   done
+   ```
+
+   Pattern 4 — a centred pyramid, if spaces are required
+   ```
+          *
+         * *
+        * * *
        * * * *
-       * * * * *
-    ```
-    ```bash
-    #!/bin/bash
+      * * * * *
+   ```
+   ```bash
+   #!/bin/bash
 
-    read -p "Enter number of rows: " n
+   n=5
+   for (( i=1; i<=n; i++ ))
+   do
+       for (( s=n; s>i; s-- )); do echo -n " "; done      # leading spaces
+       for (( j=1; j<=i; j++ )); do echo -n "* "; done    # the stars
+       echo
+   done
+   ```
 
-    for (( i=1; i<=n; i++ ))
-    do
-        for (( j=1; j<=i; j++ ))
-        do
-            echo -n "* "
-        done
-        echo                       # newline at the end of each row
-    done
-    ```
-    ```
-       The OUTER loop controls the ROWS.
-       The INNER loop controls how many stars are printed in that row.
-       echo -n suppresses the newline, so stars stay on one line.
-    ```
+   Running the script
+   ```bash
+      chmod +x pattern.sh          # make it executable
+      ./pattern.sh                 # run it
+      bash pattern.sh              # or run it through bash directly
+   ```
 
-    Pattern 2 — decreasing (inverted) triangle
-    ```
-       * * * * *
-       * * * *
-       * * *
-       * *
-       *
-    ```
-    ```bash
-    #!/bin/bash
+   The two `for` loop forms in bash
+   ```bash
+      # C-style, best for counting
+      for (( i=1; i<=5; i++ )); do echo $i; done
 
-    n=5
-    for (( i=n; i>=1; i-- ))
-    do
-        for (( j=1; j<=i; j++ ))
-        do
-            echo -n "* "
-        done
-        echo
-    done
-    ```
+      # list form, best for iterating over items
+      for i in 1 2 3 4 5;    do echo $i; done
+      for i in {1..5};       do echo $i; done
+      for f in *.txt;        do echo "$f"; done
+      for i in $(seq 1 5);   do echo $i; done
+   ```
 
-    Pattern 3 — number pyramid
-    ```
-       1
-       1 2
-       1 2 3
-       1 2 3 4
-       1 2 3 4 5
-    ```
-    ```bash
-    #!/bin/bash
-
-    n=5
-    for (( i=1; i<=n; i++ ))
-    do
-        for (( j=1; j<=i; j++ ))
-        do
-            echo -n "$j "
-        done
-        echo
-    done
-    ```
-
-    Pattern 4 — a centred pyramid, if spaces are required
-    ```
-           *
-          * *
-         * * *
-        * * * *
-       * * * * *
-    ```
-    ```bash
-    #!/bin/bash
-
-    n=5
-    for (( i=1; i<=n; i++ ))
-    do
-        for (( s=n; s>i; s-- )); do echo -n " "; done      # leading spaces
-        for (( j=1; j<=i; j++ )); do echo -n "* "; done    # the stars
-        echo
-    done
-    ```
-
-    Running the script
-    ```bash
-       chmod +x pattern.sh          # make it executable
-       ./pattern.sh                 # run it
-       bash pattern.sh              # or run it through bash directly
-    ```
-
-    The two `for` loop forms in bash
-    ```bash
-       # C-style, best for counting
-       for (( i=1; i<=5; i++ )); do echo $i; done
-
-       # list form, best for iterating over items
-       for i in 1 2 3 4 5;    do echo $i; done
-       for i in {1..5};       do echo $i; done
-       for f in *.txt;        do echo "$f"; done
-       for i in $(seq 1 5);   do echo $i; done
-    ```
-
-    Points worth stating
-    ```
-       #!/bin/bash          the SHEBANG - tells the kernel which interpreter
-       echo -n              print without a trailing newline
-       $(( ))               arithmetic expansion
-       Always QUOTE "$var"  so that a value containing a space is not split
-       chmod +x             the script must be executable before ./ works
-    ```
+   Points worth stating
+   ```
+      #!/bin/bash          the SHEBANG - tells the kernel which interpreter
+      echo -n              print without a trailing newline
+      $(( ))               arithmetic expansion
+      Always QUOTE "$var"  so that a value containing a space is not split
+      chmod +x             the script must be executable before ./ works
+   ```
 
 49. **Answer the following linux command:** *[DESCO Assistant Engineer (CSE) 2019 compact it 1119 (ET: BUET)]*
    i. Rename a file test.docs to test.txt
@@ -3644,164 +3644,164 @@ Answer: The question is `incomplete` — the pattern the script should produce w
 50. **Write Linux command: (i) File permission (ii) Remove file or folder (iii) Show IP address** *[DESCO Sub-Assistant Engineer (CSE) 2019 compact it 1119 (ET: BUET)]*
 
 Answer: (i) File permission
-    ```bash
-       ls -l filename               # SHOW the permissions
-       chmod 755 filename           # SET them, numeric form
-       chmod u+x filename           # SET them, symbolic form
-       chmod -R 755 foldername      # apply to a whole directory tree
-    ```
-    ```
-       $ ls -l filename
-       -rwxr-xr--  1  rahim  accounts  2048  Sep 4 10:30  filename
-       ^^^^^^^^^^     ^^^^^  ^^^^^^^^
-       |||  |||  |||  owner  group
-       |||  |||  +--- others : r--
-       |||  +-------- group  : r-x
-       +------------- owner  : rwx
-       ^
-       type : - file , d directory , l link
-    ```
-    ```
-       r = 4 , w = 2 , x = 1
+  ```bash
+     ls -l filename               # SHOW the permissions
+     chmod 755 filename           # SET them, numeric form
+     chmod u+x filename           # SET them, symbolic form
+     chmod -R 755 foldername      # apply to a whole directory tree
+  ```
+  ```
+     $ ls -l filename
+     -rwxr-xr--  1  rahim  accounts  2048  Sep 4 10:30  filename
+     ^^^^^^^^^^     ^^^^^  ^^^^^^^^
+     |||  |||  |||  owner  group
+     |||  |||  +--- others : r--
+     |||  +-------- group  : r-x
+     +------------- owner  : rwx
+     ^
+     type : - file , d directory , l link
+  ```
+  ```
+     r = 4 , w = 2 , x = 1
 
-       rwx = 7 , rw- = 6 , r-x = 5 , r-- = 4 , --- = 0
+      rwx = 7 , rw- = 6 , r-x = 5 , r-- = 4 , --- = 0
 
-       755 = owner rwx , group r-x , others r-x     (programs, directories)
-       644 = owner rw- , group r-- , others r--     (ordinary documents)
-       600 = owner rw- , nobody else                (private files, SSH keys)
-    ```
-    Changing ownership, which goes with permission
-    ```bash
-       chown rahim filename              # change the owner
-       chgrp accounts filename           # change the group
-       chown rahim:accounts filename     # both at once
-    ```
+      755 = owner rwx , group r-x , others r-x     (programs, directories)
+      644 = owner rw- , group r-- , others r--     (ordinary documents)
+      600 = owner rw- , nobody else                (private files, SSH keys)
+  ```
+   Changing ownership, which goes with permission
+   ```bash
+      chown rahim filename              # change the owner
+      chgrp accounts filename           # change the group
+      chown rahim:accounts filename     # both at once
+   ```
 
-    (ii) Remove a file or folder
-    ```bash
-       rm filename                  # remove a FILE
-       rm -i filename               # ask first - safest
-       rm -f filename               # force, no prompt
-       rm *.txt                     # by wildcard
+   (ii) Remove a file or folder
+   ```bash
+      rm filename                  # remove a FILE
+      rm -i filename               # ask first - safest
+      rm -f filename               # force, no prompt
+      rm *.txt                     # by wildcard
 
-       rmdir foldername             # remove an EMPTY folder
-       rm -r foldername             # remove a folder AND its contents
-       rm -rf foldername            # force recursive - dangerous
-       rm -ri foldername            # confirm each deletion
-    ```
-    - There is no recycle bin. `rm -rf` on the wrong path is unrecoverable, and a stray space — `rm -rf / home` instead of `rm -rf /home` — destroys the system.
+      rmdir foldername             # remove an EMPTY folder
+      rm -r foldername             # remove a folder AND its contents
+      rm -rf foldername            # force recursive - dangerous
+      rm -ri foldername            # confirm each deletion
+   ```
+   - There is no recycle bin. `rm -rf` on the wrong path is unrecoverable, and a stray space — `rm -rf / home` instead of `rm -rf /home` — destroys the system.
 
-    (iii) Show the IP address
-    ```bash
-       ip addr show                 # the modern command
-       ip a                         # short form
-       ip -br a                     # brief, one line per interface
-       hostname -I                  # just the addresses
-       ifconfig                     # older, from net-tools
-    ```
-    ```
-       $ ip -br a
-       lo      UNKNOWN  127.0.0.1/8
-       eth0    UP       192.168.1.15/24
-    ```
-    ```bash
-       curl ifconfig.me             # the PUBLIC address, as seen from outside
-       ip route show                # the default gateway
-       ip link show                 # MAC addresses
-    ```
+   (iii) Show the IP address
+   ```bash
+      ip addr show                 # the modern command
+      ip a                         # short form
+      ip -br a                     # brief, one line per interface
+      hostname -I                  # just the addresses
+      ifconfig                     # older, from net-tools
+   ```
+   ```
+      $ ip -br a
+      lo      UNKNOWN  127.0.0.1/8
+      eth0    UP       192.168.1.15/24
+   ```
+   ```bash
+      curl ifconfig.me             # the PUBLIC address, as seen from outside
+      ip route show                # the default gateway
+      ip link show                 # MAC addresses
+   ```
 
-    Summary
+   Summary
 
-    | Requirement | Command |
-    |---|---|
-    | (i) Show permissions | `ls -l filename` |
-    | (i) Set permissions | `chmod 755 filename` |
-    | (ii) Remove a file | `rm filename` |
-    | (ii) Remove a folder | `rm -r foldername` |
-    | (iii) Show IP address | `ip addr show` |
+   | Requirement | Command |
+   |---|---|
+   | (i) Show permissions | `ls -l filename` |
+   | (i) Set permissions | `chmod 755 filename` |
+   | (ii) Remove a file | `rm filename` |
+   | (ii) Remove a folder | `rm -r foldername` |
+   | (iii) Show IP address | `ip addr show` |
 
 51. **Linux এ file তৈরির জন্য কি কি Command ব্যবহৃত হয়? পূর্ণ Command লিখ।** *[NPCBL Junior Technical Engineer 2019 compact it 1149 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) Several commands create a file in Linux; which to use depends on whether content is to be typed at the same time.
 
-    1. `touch` — create an empty file
-    ```bash
-       touch filename.txt
-       touch file1.txt file2.txt file3.txt        # several at once
-       touch /home/user/documents/report.txt      # by full path
-    ```
-    - The standard way to create an empty file. If the file already exists, `touch` only updates its timestamp and leaves the contents alone.
+   1. `touch` — create an empty file
+   ```bash
+      touch filename.txt
+      touch file1.txt file2.txt file3.txt        # several at once
+      touch /home/user/documents/report.txt      # by full path
+   ```
+   - The standard way to create an empty file. If the file already exists, `touch` only updates its timestamp and leaves the contents alone.
 
-    2. `cat >` — create and type the contents
-    ```bash
-       cat > filename.txt
-       This is the first line
-       This is the second line
-       <Ctrl + D>                                 # ends the input
-    ```
-    ```bash
-       cat >> filename.txt          # APPEND to an existing file
-       cat file1 file2 > merged.txt # create by joining two files
-    ```
+   2. `cat >` — create and type the contents
+   ```bash
+      cat > filename.txt
+      This is the first line
+      This is the second line
+      <Ctrl + D>                                 # ends the input
+   ```
+   ```bash
+      cat >> filename.txt          # APPEND to an existing file
+      cat file1 file2 > merged.txt # create by joining two files
+   ```
 
-    3. `echo` — create with one line of text
-    ```bash
-       echo "Hello Bangladesh" > filename.txt     # create, or OVERWRITE
-       echo "Second line" >> filename.txt         # APPEND
-       echo -e "Line1\nLine2" > filename.txt      # -e interprets \n
-    ```
-    - Note the difference: `>` truncates and rewrites, `>>` adds to the end.
+   3. `echo` — create with one line of text
+   ```bash
+      echo "Hello Bangladesh" > filename.txt     # create, or OVERWRITE
+      echo "Second line" >> filename.txt         # APPEND
+      echo -e "Line1\nLine2" > filename.txt      # -e interprets \n
+   ```
+   - Note the difference: `>` truncates and rewrites, `>>` adds to the end.
 
-    4. `printf` — create with formatted text
-    ```bash
-       printf "Name: %s\nRoll: %d\n" "Rahim" 101 > student.txt
-    ```
+   4. `printf` — create with formatted text
+   ```bash
+      printf "Name: %s\nRoll: %d\n" "Rahim" 101 > student.txt
+   ```
 
-    5. A text editor
-    ```bash
-       vi filename.txt          # vi / vim
-       nano filename.txt        # nano - simplest for a beginner
-       gedit filename.txt       # graphical editor
-    ```
-    ```
-       In vi :  press i to insert , type , then Esc  :wq  to save and quit
-       In nano: type , then Ctrl+O to save , Ctrl+X to exit
-    ```
+   5. A text editor
+   ```bash
+      vi filename.txt          # vi / vim
+      nano filename.txt        # nano - simplest for a beginner
+      gedit filename.txt       # graphical editor
+   ```
+   ```
+      In vi :  press i to insert , type , then Esc  :wq  to save and quit
+      In nano: type , then Ctrl+O to save , Ctrl+X to exit
+   ```
 
-    6. Redirection alone
-    ```bash
-       > filename.txt           # create empty, or TRUNCATE an existing file
-       : > filename.txt         # the same, written portably
-    ```
+   6. Redirection alone
+   ```bash
+      > filename.txt           # create empty, or TRUNCATE an existing file
+      : > filename.txt         # the same, written portably
+   ```
 
-    7. `install` and `truncate`, for specific needs
-    ```bash
-       install -m 755 /dev/null script.sh    # create with given permissions
-       truncate -s 0 filename.txt            # empty an existing file
-       truncate -s 1M bigfile                # create a 1 MB file
-       dd if=/dev/zero of=test.img bs=1M count=10   # create a 10 MB file
-    ```
+   7. `install` and `truncate`, for specific needs
+   ```bash
+      install -m 755 /dev/null script.sh    # create with given permissions
+      truncate -s 0 filename.txt            # empty an existing file
+      truncate -s 1M bigfile                # create a 1 MB file
+      dd if=/dev/zero of=test.img bs=1M count=10   # create a 10 MB file
+   ```
 
-    Which to use
+   Which to use
 
-    | Situation | Command |
-    |---|---|
-    | Empty file | `touch filename` |
-    | Type contents immediately | `cat > filename` |
-    | One line of text | `echo "text" > filename` |
-    | Edit properly | `nano filename` or `vi filename` |
-    | Empty an existing file | `> filename` |
-    | Create with a size | `truncate -s 1M filename` |
+   | Situation | Command |
+   |---|---|
+   | Empty file | `touch filename` |
+   | Type contents immediately | `cat > filename` |
+   | One line of text | `echo "text" > filename` |
+   | Edit properly | `nano filename` or `vi filename` |
+   | Empty an existing file | `> filename` |
+   | Create with a size | `truncate -s 1M filename` |
 
-    Verification
-    ```bash
-       ls -l filename.txt           # confirm it exists and see its size
-       cat filename.txt             # show the contents
-       file filename.txt            # what kind of file it is
-       wc -l filename.txt           # how many lines
-    ```
+   Verification
+   ```bash
+      ls -l filename.txt           # confirm it exists and see its size
+      cat filename.txt             # show the contents
+      file filename.txt            # what kind of file it is
+      wc -l filename.txt           # how many lines
+   ```
 
-    - Short answer: `touch filename` for an empty file, `cat > filename` to type the contents at once, and `echo "text" > filename` for a single line.
+   - Short answer: `touch filename` for an empty file, `cat > filename` to type the contents at once, and `echo "text" > filename` for a single line.
 
 52. **A question on Linux file permission commands:** *[BPDB Assistant Engineer (CSE) 2018 compact it 1214 (ET: N/A)]*
    (i) Anyone can execute the file named “sample”.
@@ -4803,199 +4803,199 @@ Answer: The process table is not printed with the question, so the standard set 
 
 Answer: `CPU scheduling` decides which process in the ready queue gets the CPU next. Its advantages are the following.
 
-    1. `Maximum CPU utilisation`
-    - Without scheduling the CPU would sit idle whenever the running process waited for I/O. Scheduling hands the CPU to another ready process instead, so a busy system keeps utilisation near 100 per cent.
+   1. `Maximum CPU utilisation`
+   - Without scheduling the CPU would sit idle whenever the running process waited for I/O. Scheduling hands the CPU to another ready process instead, so a busy system keeps utilisation near 100 per cent.
 
-    2. `Higher throughput`
-    - More processes complete per unit time, because the CPU is never wasted and short jobs are not stuck behind long ones.
+   2. `Higher throughput`
+   - More processes complete per unit time, because the CPU is never wasted and short jobs are not stuck behind long ones.
 
-    3. `Lower waiting and turnaround time`
-    - Choosing the right order reduces how long each process waits. `SJF` is provably optimal for average waiting time, and the improvement over FCFS is often 30-50 per cent.
-    ```
-       Turnaround time = Completion - Arrival
-       Waiting time    = Turnaround - Burst
-    ```
+   3. `Lower waiting and turnaround time`
+   - Choosing the right order reduces how long each process waits. `SJF` is provably optimal for average waiting time, and the improvement over FCFS is often 30-50 per cent.
+   ```
+      Turnaround time = Completion - Arrival
+      Waiting time    = Turnaround - Burst
+   ```
 
-    4. `Better response time`
-    - `Round Robin` guarantees that every process starts within `(n-1) x quantum`, so an interactive user sees a reaction quickly instead of waiting for a long job to finish. This is what makes time-sharing possible at all.
+   4. `Better response time`
+   - `Round Robin` guarantees that every process starts within `(n-1) x quantum`, so an interactive user sees a reaction quickly instead of waiting for a long job to finish. This is what makes time-sharing possible at all.
 
-    5. `Fairness and no starvation`
-    - Round Robin gives every process an equal share. `Ageing` raises the priority of a long-waiting process, so even priority scheduling can be made starvation-free.
+   5. `Fairness and no starvation`
+   - Round Robin gives every process an equal share. `Ageing` raises the priority of a long-waiting process, so even priority scheduling can be made starvation-free.
 
-    6. `Support for multiprogramming and multitasking`
-    - Several programs appear to run at once on one CPU, which is the whole basis of a modern operating system.
+   6. `Support for multiprogramming and multitasking`
+   - Several programs appear to run at once on one CPU, which is the whole basis of a modern operating system.
 
-    7. `Priority for important work`
-    - Real-time and system-critical tasks can be given precedence, which matters in medical equipment, industrial control and banking transaction systems.
+   7. `Priority for important work`
+   - Real-time and system-critical tasks can be given precedence, which matters in medical equipment, industrial control and banking transaction systems.
 
-    8. `Efficient resource use`
-    - Mixing CPU-bound and I/O-bound processes keeps both the CPU and the devices busy at the same time, instead of one waiting for the other.
+   8. `Efficient resource use`
+   - Mixing CPU-bound and I/O-bound processes keeps both the CPU and the devices busy at the same time, instead of one waiting for the other.
 
-    9. `Predictability and adaptability`
-    - `Rate Monotonic` and `Earliest Deadline First` guarantee real-time deadlines are met, while a `multilevel feedback queue` moves a process between queues by its behaviour, so interactive processes rise and CPU-bound ones sink automatically.
+   9. `Predictability and adaptability`
+   - `Rate Monotonic` and `Earliest Deadline First` guarantee real-time deadlines are met, while a `multilevel feedback queue` moves a process between queues by its behaviour, so interactive processes rise and CPU-bound ones sink automatically.
 
-    The criteria it optimises
-    ```
-       MAXIMISE : CPU utilisation , throughput
-       MINIMISE : turnaround time , waiting time , response time
-       ENSURE   : fairness , no starvation
-    ```
+   The criteria it optimises
+   ```
+      MAXIMISE : CPU utilisation , throughput
+      MINIMISE : turnaround time , waiting time , response time
+      ENSURE   : fairness , no starvation
+   ```
 
-    Costs
-    ```
-       Context-switch overhead - saving and restoring state is pure waste
-       Algorithm complexity in the kernel
-       No single algorithm is best for every criterion, so real systems
-            compromise
-       Starvation is possible in SJF and priority scheduling without ageing
-    ```
+   Costs
+   ```
+      Context-switch overhead - saving and restoring state is pure waste
+      Algorithm complexity in the kernel
+      No single algorithm is best for every criterion, so real systems
+           compromise
+      Starvation is possible in SJF and priority scheduling without ageing
+   ```
 
-    - Scheduling does not make any single process faster; it makes the `system as a whole` more productive and responsive by never letting the CPU idle while work is waiting.
+   - Scheduling does not make any single process faster; it makes the `system as a whole` more productive and responsive by never letting the CPU idle while work is waiting.
 
 12. **What type of RR Scheduling Algorithm: Preemtive/ Non-Preemtive?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
 
 Answer: Round Robin is a `preemptive` scheduling algorithm.
 
-    - Each process receives a fixed `time quantum`. When the quantum expires, the operating system `forcibly takes the CPU away` — that forcible removal is exactly what preemption means — and places the process at the back of the ready queue.
+   - Each process receives a fixed `time quantum`. When the quantum expires, the operating system `forcibly takes the CPU away` — that forcible removal is exactly what preemption means — and places the process at the back of the ready queue.
 
-    Why it must be preemptive
-    ```
-       Without preemption, a process that received the CPU would keep it
-       until it finished, which is FCFS.
+   Why it must be preemptive
+   ```
+      Without preemption, a process that received the CPU would keep it
+      until it finished, which is FCFS.
 
-       Round Robin's whole purpose is to guarantee that no process holds the
-       CPU for more than one quantum, so that every other process gets a turn
-       quickly. That guarantee is impossible without preemption.
-    ```
+      Round Robin's whole purpose is to guarantee that no process holds the
+      CPU for more than one quantum, so that every other process gets a turn
+      quickly. That guarantee is impossible without preemption.
+   ```
 
-    How the preemption happens
-    ```
-       1. The scheduler starts a TIMER for one quantum when it dispatches
-          a process.
-       2. If the process finishes or blocks first, it releases the CPU
-          voluntarily and the timer is cancelled.
-       3. If the timer expires first, it raises a TIMER INTERRUPT.
-       4. The interrupt handler saves the process's context, moves it to the
-          tail of the ready queue, and dispatches the next process.
-    ```
+   How the preemption happens
+   ```
+      1. The scheduler starts a TIMER for one quantum when it dispatches
+         a process.
+      2. If the process finishes or blocks first, it releases the CPU
+         voluntarily and the timer is cancelled.
+      3. If the timer expires first, it raises a TIMER INTERRUPT.
+      4. The interrupt handler saves the process's context, moves it to the
+         tail of the ready queue, and dispatches the next process.
+   ```
 
-    Example — quantum = 2
-    ```
-       P1 = 5 , P2 = 3 , P3 = 4
+   Example — quantum = 2
+   ```
+      P1 = 5 , P2 = 3 , P3 = 4
 
-       |P1|P2|P3|P1|P2|P3|P1|
-       0  2  4  6  8  9 11 12
-        ^  ^  ^
-        each of these is a PREEMPTION at the quantum boundary
-    ```
+      |P1|P2|P3|P1|P2|P3|P1|
+      0  2  4  6  8  9 11 12
+       ^  ^  ^
+       each of these is a PREEMPTION at the quantum boundary
+   ```
 
-    Classification of the common algorithms
+   Classification of the common algorithms
 
-    | Algorithm | Preemptive? |
-    |---|---|
-    | FCFS | `Non-preemptive` |
-    | SJF | `Non-preemptive` |
-    | SRTF (Shortest Remaining Time First) | `Preemptive` |
-    | Priority | `Both` forms exist |
-    | `Round Robin` | `Preemptive` |
-    | Multilevel Queue | Usually preemptive |
-    | Multilevel Feedback Queue | Preemptive |
+   | Algorithm | Preemptive? |
+   |---|---|
+   | FCFS | `Non-preemptive` |
+   | SJF | `Non-preemptive` |
+   | SRTF (Shortest Remaining Time First) | `Preemptive` |
+   | Priority | `Both` forms exist |
+   | `Round Robin` | `Preemptive` |
+   | Multilevel Queue | Usually preemptive |
+   | Multilevel Feedback Queue | Preemptive |
 
-    Preemptive versus non-preemptive
+   Preemptive versus non-preemptive
 
-    | Point | Preemptive | Non-preemptive |
-    |---|---|---|
-    | CPU taken away | Yes, by the OS | Only when the process yields |
-    | Response time | Better | Worse |
-    | Overhead | Higher — more context switches | Lower |
-    | Starvation | Possible in priority forms | Possible in SJF |
-    | Suits | Interactive and real-time systems | Batch systems |
-    | Data consistency | Needs synchronisation | Simpler |
+   | Point | Preemptive | Non-preemptive |
+   |---|---|---|
+   | CPU taken away | Yes, by the OS | Only when the process yields |
+   | Response time | Better | Worse |
+   | Overhead | Higher — more context switches | Lower |
+   | Starvation | Possible in priority forms | Possible in SJF |
+   | Suits | Interactive and real-time systems | Batch systems |
+   | Data consistency | Needs synchronisation | Simpler |
 
-    - Consequence worth stating: because RR preempts, a process can be interrupted `in the middle of updating shared data`. That is precisely why preemptive systems need `mutexes and semaphores`, and why race conditions are a concern in them but not in a purely non-preemptive scheduler.
+   - Consequence worth stating: because RR preempts, a process can be interrupted `in the middle of updating shared data`. That is precisely why preemptive systems need `mutexes and semaphores`, and why race conditions are a concern in them but not in a purely non-preemptive scheduler.
 
 13. **(a) FCFS and SJF Scheduling. (b) Find AWT and ATAT.** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 316 (ET: N/A)]*
 
 Answer: (a) FCFS and SJF scheduling
 
-    `FCFS — First Come First Served`
-    - The process that requests the CPU first is served first, implemented as a simple FIFO queue. It is `non-preemptive`: once started, a process runs to completion.
-    - Advantage: simple and fair in arrival order, with no starvation. Disadvantage: the `convoy effect` — one long process at the front makes every short one wait, so the average waiting time is poor.
+   `FCFS — First Come First Served`
+   - The process that requests the CPU first is served first, implemented as a simple FIFO queue. It is `non-preemptive`: once started, a process runs to completion.
+   - Advantage: simple and fair in arrival order, with no starvation. Disadvantage: the `convoy effect` — one long process at the front makes every short one wait, so the average waiting time is poor.
 
-    `SJF — Shortest Job First`
-    - The process with the `smallest burst time` runs first. Non-preemptive in its basic form; the preemptive version is `SRTF (Shortest Remaining Time First)`.
-    - Advantage: it is `provably optimal` for average waiting time. Disadvantages: the burst time must be predicted, and long processes can `starve`.
+   `SJF — Shortest Job First`
+   - The process with the `smallest burst time` runs first. Non-preemptive in its basic form; the preemptive version is `SRTF (Shortest Remaining Time First)`.
+   - Advantage: it is `provably optimal` for average waiting time. Disadvantages: the burst time must be predicted, and long processes can `starve`.
 
-    (b) Finding AWT and ATAT
+   (b) Finding AWT and ATAT
 
-    The process table is not printed with the question, so the standard set below is used.
-    ```
-       Process   Arrival Time   Burst Time
-         P1           0             5
-         P2           1             3
-         P3           2             8
-         P4           3             6
-    ```
-    ```
-       Turnaround time (TAT) = Completion time - Arrival time
-       Waiting time    (WT)  = Turnaround time - Burst time
+   The process table is not printed with the question, so the standard set below is used.
+   ```
+      Process   Arrival Time   Burst Time
+        P1           0             5
+        P2           1             3
+        P3           2             8
+        P4           3             6
+   ```
+   ```
+      Turnaround time (TAT) = Completion time - Arrival time
+      Waiting time    (WT)  = Turnaround time - Burst time
 
-       AWT  = average waiting time
-       ATAT = average turnaround time
-    ```
+      AWT  = average waiting time
+      ATAT = average turnaround time
+   ```
 
-    FCFS
-    ```
-       |   P1   |  P2  |     P3     |    P4    |
-       0        5      8           16         22
-    ```
-    ```
-       Process  Arrival  Burst  Completion  TAT  WT
-         P1        0       5         5        5   0
-         P2        1       3         8        7   4
-         P3        2       8        16       14   6
-         P4        3       6        22       19  13
-                                           ----  ----
-       Total                                 45   23
+   FCFS
+   ```
+      |   P1   |  P2  |     P3     |    P4    |
+      0        5      8           16         22
+   ```
+   ```
+      Process  Arrival  Burst  Completion  TAT  WT
+        P1        0       5         5        5   0
+        P2        1       3         8        7   4
+        P3        2       8        16       14   6
+        P4        3       6        22       19  13
+                                          ----  ----
+      Total                                 45   23
 
-       ATAT = 45 / 4 = 11.25 units
-       AWT  = 23 / 4 =  5.75 units
-    ```
+      ATAT = 45 / 4 = 11.25 units
+      AWT  = 23 / 4 =  5.75 units
+   ```
 
-    SJF (non-preemptive)
-    ```
-       t=0  : only P1 has arrived            -> P1 runs 0 to 5
-       t=5  : ready P2(3), P3(8), P4(6)      -> shortest is P2 -> 5 to 8
-       t=8  : ready P3(8), P4(6)             -> shortest is P4 -> 8 to 14
-       t=14 : only P3 left                   -> 14 to 22
+   SJF (non-preemptive)
+   ```
+      t=0  : only P1 has arrived            -> P1 runs 0 to 5
+      t=5  : ready P2(3), P3(8), P4(6)      -> shortest is P2 -> 5 to 8
+      t=8  : ready P3(8), P4(6)             -> shortest is P4 -> 8 to 14
+      t=14 : only P3 left                   -> 14 to 22
 
-       |   P1   |  P2  |    P4    |     P3     |
-       0        5      8         14           22
-    ```
-    ```
-       Process  Arrival  Burst  Completion  TAT  WT
-         P1        0       5         5        5   0
-         P2        1       3         8        7   4
-         P3        2       8        22       20  12
-         P4        3       6        14       11   5
-                                           ----  ----
-       Total                                 43   21
+      |   P1   |  P2  |    P4    |     P3     |
+      0        5      8         14           22
+   ```
+   ```
+      Process  Arrival  Burst  Completion  TAT  WT
+        P1        0       5         5        5   0
+        P2        1       3         8        7   4
+        P3        2       8        22       20  12
+        P4        3       6        14       11   5
+                                          ----  ----
+      Total                                 43   21
 
-       ATAT = 43 / 4 = 10.75 units
-       AWT  = 21 / 4 =  5.25 units
-    ```
+      ATAT = 43 / 4 = 10.75 units
+      AWT  = 21 / 4 =  5.25 units
+   ```
 
-    Comparison
+   Comparison
 
-    | Metric | FCFS | SJF |
-    |---|---|---|
-    | Average waiting time (AWT) | 5.75 | `5.25` |
-    | Average turnaround time (ATAT) | 11.25 | `10.75` |
-    | Starvation | No | Yes, for long jobs |
-    | Burst time needed in advance | No | `Yes` |
+   | Metric | FCFS | SJF |
+   |---|---|---|
+   | Average waiting time (AWT) | 5.75 | `5.25` |
+   | Average turnaround time (ATAT) | 11.25 | `10.75` |
+   | Starvation | No | Yes, for long jobs |
+   | Burst time needed in advance | No | `Yes` |
 
-    - SJF wins because it runs the 6-unit P4 before the 8-unit P3, so P4's shorter burst is added to fewer waits. The improvement here is modest because only one swap was possible; with a wider spread of burst times the gap is far larger.
-    - Note that the `total elapsed time is 22 units under both`. Scheduling never reduces the total work — it only decides who waits for whom.
+   - SJF wins because it runs the 6-unit P4 before the 8-unit P3, so P4's shorter burst is added to fewer waits. The improvement here is modest because only one swap was possible; with a wider spread of burst times the gap is far larger.
+   - Note that the `total elapsed time is 22 units under both`. Scheduling never reduces the total work — it only decides who waits for whom.
 
 14. **Write various types of CPU scheduling. Describes a CPU scheduling method which has best performance.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 320]]*
 
@@ -5007,10 +5007,10 @@ Answer:
     - 4. Round Robin (RR): Preemptive; uses a fixed time quantum ($q$) in a cyclic FIFO queue. Ideal for time-sharing systems.
     - 5. Multilevel Queue (MLQ) & Multilevel Feedback Queue (MLFQ): Partitions ready queue into multiple priority queues with dynamic process migration.
 
-    CPU Scheduling Method with Best Performance:
-    - Shortest Job First (SJF) / SRTF is provably optimal for minimizing average waiting time for a given set of processes.
-    - How it works: By executing shortest jobs first, shorter processes release resources rapidly, drastically lowering the queue waiting time for all subsequent processes.
-    - For interactive time-sharing systems, Round Robin (with an optimal time quantum where 80% of bursts are shorter than $q$) provides the best interactive responsiveness and fairness.
+   CPU Scheduling Method with Best Performance:
+   - Shortest Job First (SJF) / SRTF is provably optimal for minimizing average waiting time for a given set of processes.
+   - How it works: By executing shortest jobs first, shorter processes release resources rapidly, drastically lowering the queue waiting time for all subsequent processes.
+   - For interactive time-sharing systems, Round Robin (with an optimal time quantum where 80% of bursts are shorter than $q$) provides the best interactive responsiveness and fairness.
 
    The families of scheduling
    ![CPU scheduling algorithms including FCFS, SJF, priority and round robin, with their selection criteria](images/cpu-scheduling-gfg.png)
@@ -5035,80 +5035,80 @@ Answer:
 i) FCFS এবং SJF Scheduling algorithm ব্যবহার করে Gantt Chart এর মাধ্যমে process গুলোর execution দেখান।
 ii) উপরের উভয় algorithm এর জন্য প্রত্যেকটি process এর turnaround সময় নির্ণয় করুন।
 
-    Answer: (Answered in English, as required for IT topics.) Given
-    ```
-       Process   Burst Time (ms)   Priority
-         P1            15             3
-         P2             2             1
-         P3             4             3
-         P4             2             4
-         P5             8             2
+   Answer: (Answered in English, as required for IT topics.) Given
+   ```
+      Process   Burst Time (ms)   Priority
+        P1            15             3
+        P2             2             1
+        P3             4             3
+        P4             2             4
+        P5             8             2
 
-       All processes arrive at time 0.
-    ```
+      All processes arrive at time 0.
+   ```
 
-    (i) Gantt charts
+   (i) Gantt charts
 
-    `FCFS` — in the order given
-    ```
-       |       P1        | P2 |  P3  | P4 |    P5    |
-       0                15   17     21   23         31
-    ```
+   `FCFS` — in the order given
+   ```
+      |       P1        | P2 |  P3  | P4 |    P5    |
+      0                15   17     21   23         31
+   ```
 
-    `SJF` — order by burst time: P2(2), P4(2), P3(4), P5(8), P1(15)
-    ```
-       | P2 | P4 |  P3  |    P5    |       P1        |
-       0    2    4      8         16                31
-    ```
-    - P2 and P4 both have a burst of 2, so the tie is broken by arrival order.
+   `SJF` — order by burst time: P2(2), P4(2), P3(4), P5(8), P1(15)
+   ```
+      | P2 | P4 |  P3  |    P5    |       P1        |
+      0    2    4      8         16                31
+   ```
+   - P2 and P4 both have a burst of 2, so the tie is broken by arrival order.
 
-    (ii) Turnaround time of each process
-    ```
-       Turnaround time = Completion time - Arrival time
-                       = Completion time, since all arrive at 0
-    ```
+   (ii) Turnaround time of each process
+   ```
+      Turnaround time = Completion time - Arrival time
+                      = Completion time, since all arrive at 0
+   ```
 
-    `FCFS`
-    ```
-       Process   Completion   Turnaround   Waiting (TAT - Burst)
-         P1          15           15               0
-         P2          17           17              15
-         P3          21           21              17
-         P4          23           23              21
-         P5          31           31              23
-                              ----------      ----------
-       Average TAT = (15+17+21+23+31)/5 = 107/5 = 21.40 ms
-       Average WT  = (0+15+17+21+23)/5  =  76/5 = 15.20 ms
-    ```
+   `FCFS`
+   ```
+      Process   Completion   Turnaround   Waiting (TAT - Burst)
+        P1          15           15               0
+        P2          17           17              15
+        P3          21           21              17
+        P4          23           23              21
+        P5          31           31              23
+                             ----------      ----------
+      Average TAT = (15+17+21+23+31)/5 = 107/5 = 21.40 ms
+      Average WT  = (0+15+17+21+23)/5  =  76/5 = 15.20 ms
+   ```
 
-    `SJF`
-    ```
-       Process   Completion   Turnaround   Waiting
-         P1          31           31           16
-         P2           2            2            0
-         P3           8            8            4
-         P4           4            4            2
-         P5          16           16            8
-                              ----------   ----------
-       Average TAT = (31+2+8+4+16)/5 = 61/5 = 12.20 ms
-       Average WT  = (16+0+4+2+8)/5  = 30/5 =  6.00 ms
-    ```
+   `SJF`
+   ```
+      Process   Completion   Turnaround   Waiting
+        P1          31           31           16
+        P2           2            2            0
+        P3           8            8            4
+        P4           4            4            2
+        P5          16           16            8
+                             ----------   ----------
+      Average TAT = (31+2+8+4+16)/5 = 61/5 = 12.20 ms
+      Average WT  = (16+0+4+2+8)/5  = 30/5 =  6.00 ms
+   ```
 
-    Comparison
+   Comparison
 
-    | Process | FCFS TAT | SJF TAT | FCFS WT | SJF WT |
-    |---|---|---|---|---|
-    | P1 | 15 | 31 | 0 | 16 |
-    | P2 | 17 | 2 | 15 | 0 |
-    | P3 | 21 | 8 | 17 | 4 |
-    | P4 | 23 | 4 | 21 | 2 |
-    | P5 | 31 | 16 | 23 | 8 |
-    | `Average` | `21.40` | `12.20` | `15.20` | `6.00` |
+   | Process | FCFS TAT | SJF TAT | FCFS WT | SJF WT |
+   |---|---|---|---|---|
+   | P1 | 15 | 31 | 0 | 16 |
+   | P2 | 17 | 2 | 15 | 0 |
+   | P3 | 21 | 8 | 17 | 4 |
+   | P4 | 23 | 4 | 21 | 2 |
+   | P5 | 31 | 16 | 23 | 8 |
+   | `Average` | `21.40` | `12.20` | `15.20` | `6.00` |
 
-    - `SJF is far better`: average turnaround falls from 21.40 to 12.20 ms and average waiting from 15.20 to 6.00 ms — a reduction of about 60 per cent.
-    - The reason is the `convoy effect` in FCFS: P1 has a 15 ms burst and happens to be first, so every short process behind it waits for the whole of it. SJF runs the short ones first, so their small bursts are added to fewer waits.
-    - The price of SJF is `starvation`: P1, the longest process, finishes last and would be postponed indefinitely if short jobs kept arriving. In a real system this is cured by `ageing`, which raises a process's priority the longer it waits.
-    - Note that the total time is `31 ms` under both algorithms. Scheduling never changes the total work; it only changes `who waits for whom`.
+   - `SJF is far better`: average turnaround falls from 21.40 to 12.20 ms and average waiting from 15.20 to 6.00 ms — a reduction of about 60 per cent.
+   - The reason is the `convoy effect` in FCFS: P1 has a 15 ms burst and happens to be first, so every short process behind it waits for the whole of it. SJF runs the short ones first, so their small bursts are added to fewer waits.
+   - The price of SJF is `starvation`: P1, the longest process, finishes last and would be postponed indefinitely if short jobs kept arriving. In a real system this is cured by `ageing`, which raises a process's priority the longer it waits.
+   - Note that the total time is `31 ms` under both algorithms. Scheduling never changes the total work; it only changes `who waits for whom`.
 
 16. **Consider the following six processes each having its own unique processing time and arrival time.**
 | Processes | Arrival time | Processing time |
@@ -5307,410 +5307,410 @@ ii) উপরের উভয় algorithm এর জন্য প্রত্�
 18. **Starvation in SJF, Starvation free scheduling algorithm name. (Question not clear)** *[RPGCL Assistant Manager (ICT) 2022 compact it 654 (ET: BUET)]*
 
 Answer: Starvation in SJF
-    - `Starvation` (indefinite blocking) is the condition in which a process is `ready to run but never gets the CPU`, because the scheduler always finds someone else it prefers.
-    - In `SJF` the scheduler always picks the process with the smallest burst time. A `long` process is therefore postponed every time a shorter one arrives. If short jobs keep arriving, the long one waits forever.
-    ```
-       t=0  : P1 (burst 100) and P2 (burst 2) are ready  -> P2 runs
-       t=2  : P3 (burst 3) has arrived                   -> P3 runs
-       t=5  : P4 (burst 1) has arrived                   -> P4 runs
-       ...
-       P1 never runs, even though it has been waiting since t = 0.
-    ```
-    - The same problem occurs in `SRTF` (preemptive SJF) and in `priority scheduling`, where a low-priority process can be postponed indefinitely.
-    ```
-       Algorithms that CAN starve : SJF , SRTF , Priority , Multilevel Queue
-    ```
+  - `Starvation` (indefinite blocking) is the condition in which a process is `ready to run but never gets the CPU`, because the scheduler always finds someone else it prefers.
+  - In `SJF` the scheduler always picks the process with the smallest burst time. A `long` process is therefore postponed every time a shorter one arrives. If short jobs keep arriving, the long one waits forever.
+  ```
+     t=0  : P1 (burst 100) and P2 (burst 2) are ready  -> P2 runs
+     t=2  : P3 (burst 3) has arrived                   -> P3 runs
+     t=5  : P4 (burst 1) has arrived                   -> P4 runs
+     ...
+     P1 never runs, even though it has been waiting since t = 0.
+  ```
+  - The same problem occurs in `SRTF` (preemptive SJF) and in `priority scheduling`, where a low-priority process can be postponed indefinitely.
+  ```
+     Algorithms that CAN starve : SJF , SRTF , Priority , Multilevel Queue
+  ```
 
-    The classic illustration
-    ```
-       It was reported that when the IBM 7094 at MIT was shut down in 1973,
-       a low-priority process submitted in 1967 was found still waiting,
-       six years later.
-    ```
+   The classic illustration
+   ```
+      It was reported that when the IBM 7094 at MIT was shut down in 1973,
+      a low-priority process submitted in 1967 was found still waiting,
+      six years later.
+   ```
 
-    The cure — `ageing`
-    - `Ageing` gradually `increases the priority` of a process the longer it waits, so that even the least favoured job eventually reaches the front.
-    ```
-       Every 15 minutes of waiting, raise the priority by 1.
+   The cure — `ageing`
+   - `Ageing` gradually `increases the priority` of a process the longer it waits, so that even the least favoured job eventually reaches the front.
+   ```
+      Every 15 minutes of waiting, raise the priority by 1.
 
-       A process at priority 127 (lowest) reaches priority 0 (highest)
-       after about 32 hours - long, but FINITE.
-    ```
-    - Applied to SJF, ageing means the effective burst estimate is reduced as the process waits, so it is eventually chosen.
+      A process at priority 127 (lowest) reaches priority 0 (highest)
+      after about 32 hours - long, but FINITE.
+   ```
+   - Applied to SJF, ageing means the effective burst estimate is reduced as the process waits, so it is eventually chosen.
 
-    Starvation-free scheduling algorithms
-    ```
-       ROUND ROBIN
-            Every process gets the CPU within (n-1) x quantum. This bound
-            is guaranteed, so starvation is IMPOSSIBLE. It is the standard
-            answer to this question.
+   Starvation-free scheduling algorithms
+   ```
+      ROUND ROBIN
+           Every process gets the CPU within (n-1) x quantum. This bound
+           is guaranteed, so starvation is IMPOSSIBLE. It is the standard
+           answer to this question.
 
-       FCFS (First Come First Served)
-            Strict arrival order, so every process eventually reaches the
-            front. Starvation-free, though the average waiting time is poor
-            and it suffers the convoy effect.
+      FCFS (First Come First Served)
+           Strict arrival order, so every process eventually reaches the
+           front. Starvation-free, though the average waiting time is poor
+           and it suffers the convoy effect.
 
-       MULTILEVEL FEEDBACK QUEUE with ageing
-            Processes move between queues, and ageing promotes long-waiting
-            ones. This is what real operating systems use.
+      MULTILEVEL FEEDBACK QUEUE with ageing
+           Processes move between queues, and ageing promotes long-waiting
+           ones. This is what real operating systems use.
 
-       HRRN (Highest Response Ratio Next)
-            Response ratio = (waiting time + burst time) / burst time
+      HRRN (Highest Response Ratio Next)
+           Response ratio = (waiting time + burst time) / burst time
 
-            The ratio RISES as a process waits, so a long-waiting job
-            eventually wins. It is starvation-free by construction, and it
-            favours short jobs like SJF while protecting long ones.
+           The ratio RISES as a process waits, so a long-waiting job
+           eventually wins. It is starvation-free by construction, and it
+           favours short jobs like SJF while protecting long ones.
 
-       LOTTERY SCHEDULING
-            Each process holds tickets and one is drawn at random. Every
-            process has a non-zero probability every time, so starvation
-            has probability zero over the long run.
+      LOTTERY SCHEDULING
+           Each process holds tickets and one is drawn at random. Every
+           process has a non-zero probability every time, so starvation
+           has probability zero over the long run.
 
-       FAIR-SHARE / CFS (Completely Fair Scheduler)
-            Used in Linux. It tracks the CPU time each process has received
-            and always runs the one that has had the least, which guarantees
-            every process a share.
-    ```
+      FAIR-SHARE / CFS (Completely Fair Scheduler)
+           Used in Linux. It tracks the CPU time each process has received
+           and always runs the one that has had the least, which guarantees
+           every process a share.
+   ```
 
-    Comparison
+   Comparison
 
-    | Algorithm | Starvation possible? | Cure |
-    |---|---|---|
-    | FCFS | No | — |
-    | SJF / SRTF | `Yes` | Ageing |
-    | Priority | `Yes` | Ageing |
-    | `Round Robin` | `No` | Built in |
-    | HRRN | `No` | Built in |
-    | Multilevel feedback | No, with ageing | Ageing |
-    | Linux CFS | No | Built in |
+   | Algorithm | Starvation possible? | Cure |
+   |---|---|---|
+   | FCFS | No | — |
+   | SJF / SRTF | `Yes` | Ageing |
+   | Priority | `Yes` | Ageing |
+   | `Round Robin` | `No` | Built in |
+   | HRRN | `No` | Built in |
+   | Multilevel feedback | No, with ageing | Ageing |
+   | Linux CFS | No | Built in |
 
-    - Short answer: SJF starves long processes because it always prefers short ones; the standard starvation-free algorithms are `Round Robin`, `FCFS` and `HRRN`, and the standard cure applied to SJF and priority scheduling is `ageing`.
+   - Short answer: SJF starves long processes because it always prefers short ones; the standard starvation-free algorithms are `Round Robin`, `FCFS` and `HRRN`, and the standard cure applied to SJF and priority scheduling is `ageing`.
 
 19. **Consider the processes P1, P2, P3, P4 given in the below table, arrives for execution in the same order, with Arrival Time 0, and given Burst Time, let's find the average waiting time using the FCFS scheduling algorithm.** *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 856 (ET: N/A)]*
 
 Answer: The burst times are not printed with the question, so the standard set below is used. All four arrive at time 0, in the order P1, P2, P3, P4.
-    ```
-       Process   Arrival Time   Burst Time
-         P1           0             21
-         P2           0              3
-         P3           0              6
-         P4           0              2
-    ```
+  ```
+     Process   Arrival Time   Burst Time
+       P1           0             21
+       P2           0              3
+       P3           0              6
+       P4           0              2
+  ```
 
-    How FCFS works
-    - The process that requests the CPU `first` is served first — a simple FIFO queue. It is `non-preemptive`, so each process runs to completion once it starts.
-    - Since all four arrive at time 0, they are served in the order given.
+   How FCFS works
+   - The process that requests the CPU `first` is served first — a simple FIFO queue. It is `non-preemptive`, so each process runs to completion once it starts.
+   - Since all four arrive at time 0, they are served in the order given.
 
-    Gantt chart
-    ```
-       |            P1            | P2 |   P3   |P4|
-       0                         21   24       30 32
-    ```
+   Gantt chart
+   ```
+      |            P1            | P2 |   P3   |P4|
+      0                         21   24       30 32
+   ```
 
-    Calculation
-    ```
-       Waiting time of a process = the sum of the burst times BEFORE it
-    ```
-    ```
-       Process  Burst  Start  Completion  Turnaround  Waiting
-         P1      21       0       21          21         0
-         P2       3      21       24          24        21
-         P3       6      24       30          30        24
-         P4       2      30       32          32        30
-                                          ----------  --------
-       Total                                  107        75
-    ```
-    ```
-       Turnaround = Completion - Arrival = Completion (all arrive at 0)
-       Waiting    = Turnaround - Burst
+   Calculation
+   ```
+      Waiting time of a process = the sum of the burst times BEFORE it
+   ```
+   ```
+      Process  Burst  Start  Completion  Turnaround  Waiting
+        P1      21       0       21          21         0
+        P2       3      21       24          24        21
+        P3       6      24       30          30        24
+        P4       2      30       32          32        30
+                                         ----------  --------
+      Total                                  107        75
+   ```
+   ```
+      Turnaround = Completion - Arrival = Completion (all arrive at 0)
+      Waiting    = Turnaround - Burst
 
-       Average waiting time    = 75 / 4  = 18.75 units
-       Average turnaround time = 107 / 4 = 26.75 units
-    ```
+      Average waiting time    = 75 / 4  = 18.75 units
+      Average turnaround time = 107 / 4 = 26.75 units
+   ```
 
-    Step-by-step waiting times
-    ```
-       P1 waits for nothing                     ->  0
-       P2 waits for P1                          -> 21
-       P3 waits for P1 + P2 = 21 + 3            -> 24
-       P4 waits for P1 + P2 + P3 = 21 + 3 + 6   -> 30
-    ```
+   Step-by-step waiting times
+   ```
+      P1 waits for nothing                     ->  0
+      P2 waits for P1                          -> 21
+      P3 waits for P1 + P2 = 21 + 3            -> 24
+      P4 waits for P1 + P2 + P3 = 21 + 3 + 6   -> 30
+   ```
 
-    The convoy effect, illustrated
-    ```
-       If the SAME processes ran in the order P4, P2, P3, P1 :
+   The convoy effect, illustrated
+   ```
+      If the SAME processes ran in the order P4, P2, P3, P1 :
 
-       |P4| P2 |   P3   |            P1            |
-       0  2    5       11                         32
+      |P4| P2 |   P3   |            P1            |
+      0  2    5       11                         32
 
-       Waiting : P4 = 0 , P2 = 2 , P3 = 5 , P1 = 11
-       Average waiting time = 18 / 4 = 4.50 units
-    ```
-    - The identical set of processes gives `18.75` or `4.50` units depending only on the order. This is the `convoy effect`: one long process at the front of the queue makes every short one wait behind it, exactly as a slow lorry holds up a line of cars.
-    - It is the main weakness of FCFS, and the reason `SJF` — which would choose the second order automatically — gives the minimum possible average waiting time.
+      Waiting : P4 = 0 , P2 = 2 , P3 = 5 , P1 = 11
+      Average waiting time = 18 / 4 = 4.50 units
+   ```
+   - The identical set of processes gives `18.75` or `4.50` units depending only on the order. This is the `convoy effect`: one long process at the front of the queue makes every short one wait behind it, exactly as a slow lorry holds up a line of cars.
+   - It is the main weakness of FCFS, and the reason `SJF` — which would choose the second order automatically — gives the minimum possible average waiting time.
 
-    Properties of FCFS
-    ```
-       Advantages    : simplest to implement ; fair in arrival order ;
-                       NO STARVATION - every process eventually runs
-       Disadvantages : poor average waiting time ; convoy effect ;
-                       bad response time, so unsuitable for interactive
-                       or time-sharing systems
-    ```
+   Properties of FCFS
+   ```
+      Advantages    : simplest to implement ; fair in arrival order ;
+                      NO STARVATION - every process eventually runs
+      Disadvantages : poor average waiting time ; convoy effect ;
+                      bad response time, so unsuitable for interactive
+                      or time-sharing systems
+   ```
 
 20. **Job arrival time and execution time of Operating system tasks table is given, find out- (i) Average waiting time for FCFS (ii) Preemptive SJF (iii) Round Robin (Quantum time: 3) scheduling algorithm** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 compact it 925 (ET: CTI)]*
 
 Answer: The job table is not printed with the question, so the standard set below is used. The method applies to any data.
-    ```
-       Process   Arrival Time   Execution (Burst) Time
-         P1           0                  5
-         P2           1                  3
-         P3           2                  8
-         P4           3                  6
-    ```
+  ```
+     Process   Arrival Time   Execution (Burst) Time
+       P1           0                  5
+       P2           1                  3
+       P3           2                  8
+       P4           3                  6
+  ```
 
-    (i) FCFS — First Come First Served
-    ```
-       Order of arrival : P1 , P2 , P3 , P4
+   (i) FCFS — First Come First Served
+   ```
+      Order of arrival : P1 , P2 , P3 , P4
 
-       |   P1   |  P2  |     P3     |    P4    |
-       0        5      8           16         22
-    ```
-    ```
-       Process  Arrival  Burst  Completion  Turnaround  Waiting
-         P1        0       5         5           5         0
-         P2        1       3         8           7         4
-         P3        2       8        16          14         6
-         P4        3       6        22          19        13
-                                            ----------  --------
-       Total                                                23
+      |   P1   |  P2  |     P3     |    P4    |
+      0        5      8           16         22
+   ```
+   ```
+      Process  Arrival  Burst  Completion  Turnaround  Waiting
+        P1        0       5         5           5         0
+        P2        1       3         8           7         4
+        P3        2       8        16          14         6
+        P4        3       6        22          19        13
+                                           ----------  --------
+      Total                                                23
 
-       Average waiting time = 23 / 4 = 5.75 units
-    ```
+      Average waiting time = 23 / 4 = 5.75 units
+   ```
 
-    (ii) Preemptive SJF — Shortest Remaining Time First (SRTF)
-    - At every arrival the scheduler compares the new process's burst with the `remaining` time of the running one, and switches if the new one is shorter.
-    ```
-       t=0 : only P1(5)                        -> P1 runs
-       t=1 : P2 arrives with 3 ; P1 has 4 left
-             3 < 4  -> PREEMPT , P2 runs
-       t=2 : P3 arrives with 8 ; P2 has 2 left -> no preemption
-       t=3 : P4 arrives with 6 ; P2 has 1 left -> no preemption
-       t=4 : P2 finishes. Remaining: P1(4), P3(8), P4(6)
-             shortest is P1 -> P1 runs 4 to 8
-       t=8 : remaining P3(8), P4(6) -> P4 runs 8 to 14
-       t=14: P3 runs 14 to 22
+   (ii) Preemptive SJF — Shortest Remaining Time First (SRTF)
+   - At every arrival the scheduler compares the new process's burst with the `remaining` time of the running one, and switches if the new one is shorter.
+   ```
+      t=0 : only P1(5)                        -> P1 runs
+      t=1 : P2 arrives with 3 ; P1 has 4 left
+            3 < 4  -> PREEMPT , P2 runs
+      t=2 : P3 arrives with 8 ; P2 has 2 left -> no preemption
+      t=3 : P4 arrives with 6 ; P2 has 1 left -> no preemption
+      t=4 : P2 finishes. Remaining: P1(4), P3(8), P4(6)
+            shortest is P1 -> P1 runs 4 to 8
+      t=8 : remaining P3(8), P4(6) -> P4 runs 8 to 14
+      t=14: P3 runs 14 to 22
 
-       |P1|  P2  |   P1   |    P4    |     P3     |
-       0  1      4        8         14           22
-    ```
-    ```
-       Process  Arrival  Burst  Completion  Turnaround  Waiting
-         P1        0       5         8           8         3
-         P2        1       3         4           3         0
-         P3        2       8        22          20        12
-         P4        3       6        14          11         5
-                                            ----------  --------
-       Total                                                20
+      |P1|  P2  |   P1   |    P4    |     P3     |
+      0  1      4        8         14           22
+   ```
+   ```
+      Process  Arrival  Burst  Completion  Turnaround  Waiting
+        P1        0       5         8           8         3
+        P2        1       3         4           3         0
+        P3        2       8        22          20        12
+        P4        3       6        14          11         5
+                                           ----------  --------
+      Total                                                20
 
-       Average waiting time = 20 / 4 = 5.00 units
-    ```
+      Average waiting time = 20 / 4 = 5.00 units
+   ```
 
-    (iii) Round Robin, quantum = 3
-    ```
-       |  P1  |  P2  |  P3  |  P4  |P1|  P3  |  P4  |  P3  |
-       0      3      6      9     12 14     17     20     22
-    ```
-    ```
-       t=0  queue [P1]           P1 runs 0-3  , rem 2  ; P2, P3 arrive
-       t=3  queue [P2,P3,P1]     P2 runs 3-6  , DONE   ; P4 arrived
-       t=6  queue [P3,P4,P1]     P3 runs 6-9  , rem 5
-       t=9  queue [P4,P1,P3]     P4 runs 9-12 , rem 3
-       t=12 queue [P1,P3,P4]     P1 runs 12-14, DONE
-       t=14 queue [P3,P4]        P3 runs 14-17, rem 2
-       t=17 queue [P4,P3]        P4 runs 17-20, DONE
-       t=20 queue [P3]           P3 runs 20-22, DONE
-    ```
-    ```
-       Process  Arrival  Burst  Completion  Turnaround  Waiting
-         P1        0       5        14          14         9
-         P2        1       3         6           5         2
-         P3        2       8        22          20        12
-         P4        3       6        20          17        11
-                                            ----------  --------
-       Total                                                34
+   (iii) Round Robin, quantum = 3
+   ```
+      |  P1  |  P2  |  P3  |  P4  |P1|  P3  |  P4  |  P3  |
+      0      3      6      9     12 14     17     20     22
+   ```
+   ```
+      t=0  queue [P1]           P1 runs 0-3  , rem 2  ; P2, P3 arrive
+      t=3  queue [P2,P3,P1]     P2 runs 3-6  , DONE   ; P4 arrived
+      t=6  queue [P3,P4,P1]     P3 runs 6-9  , rem 5
+      t=9  queue [P4,P1,P3]     P4 runs 9-12 , rem 3
+      t=12 queue [P1,P3,P4]     P1 runs 12-14, DONE
+      t=14 queue [P3,P4]        P3 runs 14-17, rem 2
+      t=17 queue [P4,P3]        P4 runs 17-20, DONE
+      t=20 queue [P3]           P3 runs 20-22, DONE
+   ```
+   ```
+      Process  Arrival  Burst  Completion  Turnaround  Waiting
+        P1        0       5        14          14         9
+        P2        1       3         6           5         2
+        P3        2       8        22          20        12
+        P4        3       6        20          17        11
+                                           ----------  --------
+      Total                                                34
 
-       Average waiting time = 34 / 4 = 8.50 units
-    ```
+      Average waiting time = 34 / 4 = 8.50 units
+   ```
 
-    Comparison
+   Comparison
 
-    | Algorithm | Average waiting time | Average turnaround time |
-    |---|---|---|
-    | FCFS | 5.75 | 11.25 |
-    | `Preemptive SJF (SRTF)` | `5.00` | `10.50` |
-    | RR (q = 3) | 8.50 | 14.00 |
+   | Algorithm | Average waiting time | Average turnaround time |
+   |---|---|---|
+   | FCFS | 5.75 | 11.25 |
+   | `Preemptive SJF (SRTF)` | `5.00` | `10.50` |
+   | RR (q = 3) | 8.50 | 14.00 |
 
-    - `SRTF gives the minimum average waiting time`. It is the optimal algorithm for this criterion, because at every instant it runs the job that will finish soonest.
-    - `Round Robin is worst on the averages` but best on `response time`: every process starts within 9 units, whereas under FCFS P4 does not begin until t = 16.
-    - The trade-off to state: `SRTF minimises waiting time but can starve long jobs and needs the burst time in advance; RR guarantees fairness and responsiveness at the cost of turnaround.`
-    ```
-       Turnaround = Completion - Arrival
-       Waiting    = Turnaround - Burst
-    ```
+   - `SRTF gives the minimum average waiting time`. It is the optimal algorithm for this criterion, because at every instant it runs the job that will finish soonest.
+   - `Round Robin is worst on the averages` but best on `response time`: every process starts within 9 units, whereas under FCFS P4 does not begin until t = 16.
+   - The trade-off to state: `SRTF minimises waiting time but can starve long jobs and needs the burst time in advance; RR guarantees fairness and responsiveness at the cost of turnaround.`
+   ```
+      Turnaround = Completion - Arrival
+      Waiting    = Turnaround - Burst
+   ```
 
 21. **Calculate The Average Waiting Time of SJF scheduling algorithm.** *[Janata Bank Assistant System Administrator 2021 compact it 940 (ET: N/A)]*
 
 Answer: The process table is not printed with the question, so the standard set below is used. The method applies to any data.
-    ```
-       Process   Arrival Time   Burst Time
-         P1           0             5
-         P2           1             3
-         P3           2             8
-         P4           3             6
-    ```
+  ```
+     Process   Arrival Time   Burst Time
+       P1           0             5
+       P2           1             3
+       P3           2             8
+       P4           3             6
+  ```
 
-    How SJF works
-    - At every decision point the scheduler picks the process with the `smallest burst time` among those that have `already arrived`. In its basic form it is `non-preemptive`, so the chosen process runs to completion.
+   How SJF works
+   - At every decision point the scheduler picks the process with the `smallest burst time` among those that have `already arrived`. In its basic form it is `non-preemptive`, so the chosen process runs to completion.
 
-    Step-by-step selection
-    ```
-       t = 0  : only P1 has arrived            -> P1 runs 0 to 5
-       t = 5  : ready P2(3) , P3(8) , P4(6)
-                shortest is P2(3)              -> P2 runs 5 to 8
-       t = 8  : ready P3(8) , P4(6)
-                shortest is P4(6)              -> P4 runs 8 to 14
-       t = 14 : only P3 left                   -> P3 runs 14 to 22
-    ```
+   Step-by-step selection
+   ```
+      t = 0  : only P1 has arrived            -> P1 runs 0 to 5
+      t = 5  : ready P2(3) , P3(8) , P4(6)
+               shortest is P2(3)              -> P2 runs 5 to 8
+      t = 8  : ready P3(8) , P4(6)
+               shortest is P4(6)              -> P4 runs 8 to 14
+      t = 14 : only P3 left                   -> P3 runs 14 to 22
+   ```
 
-    Gantt chart
-    ```
-       |   P1   |  P2  |    P4    |     P3     |
-       0        5      8         14           22
-    ```
+   Gantt chart
+   ```
+      |   P1   |  P2  |    P4    |     P3     |
+      0        5      8         14           22
+   ```
 
-    Calculation
-    ```
-       Turnaround = Completion - Arrival
-       Waiting    = Turnaround - Burst
-    ```
-    ```
-       Process  Arrival  Burst  Completion  Turnaround  Waiting
-         P1        0       5         5           5         0
-         P2        1       3         8           7         4
-         P3        2       8        22          20        12
-         P4        3       6        14          11         5
-                                            ----------  --------
-       Total                                      43        21
-    ```
-    ```
-       Average waiting time    = 21 / 4 = 5.25 units
-       Average turnaround time = 43 / 4 = 10.75 units
-    ```
+   Calculation
+   ```
+      Turnaround = Completion - Arrival
+      Waiting    = Turnaround - Burst
+   ```
+   ```
+      Process  Arrival  Burst  Completion  Turnaround  Waiting
+        P1        0       5         5           5         0
+        P2        1       3         8           7         4
+        P3        2       8        22          20        12
+        P4        3       6        14          11         5
+                                           ----------  --------
+      Total                                      43        21
+   ```
+   ```
+      Average waiting time    = 21 / 4 = 5.25 units
+      Average turnaround time = 43 / 4 = 10.75 units
+   ```
 
-    Comparison with FCFS on the same data
-    ```
-       FCFS order : P1 , P2 , P3 , P4
+   Comparison with FCFS on the same data
+   ```
+      FCFS order : P1 , P2 , P3 , P4
 
-       |   P1   |  P2  |     P3     |    P4    |
-       0        5      8           16         22
+      |   P1   |  P2  |     P3     |    P4    |
+      0        5      8           16         22
 
-       Average waiting time = (0 + 4 + 6 + 13) / 4 = 5.75 units
-    ```
-    ```
-       SJF  = 5.25        FCFS = 5.75
-    ```
-    - SJF wins because it runs the 6-unit P4 before the 8-unit P3, so P4's shorter burst is added to fewer waits.
+      Average waiting time = (0 + 4 + 6 + 13) / 4 = 5.75 units
+   ```
+   ```
+      SJF  = 5.25        FCFS = 5.75
+   ```
+   - SJF wins because it runs the 6-unit P4 before the 8-unit P3, so P4's shorter burst is added to fewer waits.
 
-    Points worth stating
-    ```
-       ARRIVAL TIME MATTERS. At t = 0 only P1 exists, so it must run even
-       though P2 is shorter. Choosing P2 first would be wrong - it has not
-       arrived yet. This is the commonest mistake in such questions.
+   Points worth stating
+   ```
+      ARRIVAL TIME MATTERS. At t = 0 only P1 exists, so it must run even
+      though P2 is shorter. Choosing P2 first would be wrong - it has not
+      arrived yet. This is the commonest mistake in such questions.
 
-       SJF is PROVABLY OPTIMAL for average waiting time when all processes
-       are available together. Running the shortest job first adds the
-       smallest possible delay to everything still waiting.
+      SJF is PROVABLY OPTIMAL for average waiting time when all processes
+      are available together. Running the shortest job first adds the
+      smallest possible delay to everything still waiting.
 
-       Its weaknesses : the burst time must be PREDICTED, which in a real
-       system is done by exponential averaging of past bursts ; and long
-       processes can STARVE, which is cured by AGEING.
+      Its weaknesses : the burst time must be PREDICTED, which in a real
+      system is done by exponential averaging of past bursts ; and long
+      processes can STARVE, which is cured by AGEING.
 
-       The preemptive form is called SRTF (Shortest Remaining Time First),
-       and on this data it does slightly better - 5.00 units.
-    ```
+      The preemptive form is called SRTF (Shortest Remaining Time First),
+      and on this data it does slightly better - 5.00 units.
+   ```
 
 22. **(a) Define FCFS, SJF and RR algorithm (Quantum=20).** *[National University Assistant Programmer 2020 compact it 977-978 (ET: DU)]*
 
 Answer: The three algorithms. The burst times are not printed with the question, so the classic textbook set is used to illustrate them, and the assumption is stated.
-    ```
-       P1 = 53 , P2 = 17 , P3 = 68 , P4 = 24    (all arrive at time 0)
-    ```
+  ```
+     P1 = 53 , P2 = 17 , P3 = 68 , P4 = 24    (all arrive at time 0)
+  ```
 
-    `FCFS — First Come First Served`
-    - The process that requests the CPU `first` is served first. It is `non-preemptive`: once a process starts, it runs to completion.
-    - Implemented as a simple FIFO queue.
-    ```
-       Gantt chart, in arrival order P1, P2, P3, P4 :
+   `FCFS — First Come First Served`
+   - The process that requests the CPU `first` is served first. It is `non-preemptive`: once a process starts, it runs to completion.
+   - Implemented as a simple FIFO queue.
+   ```
+      Gantt chart, in arrival order P1, P2, P3, P4 :
 
-       |        P1        |  P2  |         P3        |    P4    |
-       0                 53     70                  138        162
-    ```
-    ```
-       Waiting : P1 = 0 , P2 = 53 , P3 = 70 , P4 = 138
-       Average waiting time = 261 / 4 = 65.25 ms
-    ```
-    - Advantage: simple and fair in arrival order. Disadvantage: the `convoy effect` — one long process at the front makes every short one wait, so the average waiting time is poor.
+      |        P1        |  P2  |         P3        |    P4    |
+      0                 53     70                  138        162
+   ```
+   ```
+      Waiting : P1 = 0 , P2 = 53 , P3 = 70 , P4 = 138
+      Average waiting time = 261 / 4 = 65.25 ms
+   ```
+   - Advantage: simple and fair in arrival order. Disadvantage: the `convoy effect` — one long process at the front makes every short one wait, so the average waiting time is poor.
 
-    `SJF — Shortest Job First`
-    - The process with the `smallest burst time` runs first. Non-preemptive in its basic form; the preemptive version is called `SRTF`.
-    - It is `provably optimal` for average waiting time when all processes are available together.
-    ```
-       Order by burst : P2(17) , P4(24) , P1(53) , P3(68)
+   `SJF — Shortest Job First`
+   - The process with the `smallest burst time` runs first. Non-preemptive in its basic form; the preemptive version is called `SRTF`.
+   - It is `provably optimal` for average waiting time when all processes are available together.
+   ```
+      Order by burst : P2(17) , P4(24) , P1(53) , P3(68)
 
-       |  P2  |    P4    |        P1        |         P3        |
-       0     17         41                 94                  162
-    ```
-    ```
-       Waiting : P2 = 0 , P4 = 17 , P1 = 41 , P3 = 94
-       Average waiting time = 152 / 4 = 38.00 ms
-    ```
-    - Advantage: the minimum possible average waiting time. Disadvantages: the burst time must be `predicted`, and long processes can `starve`.
+      |  P2  |    P4    |        P1        |         P3        |
+      0     17         41                 94                  162
+   ```
+   ```
+      Waiting : P2 = 0 , P4 = 17 , P1 = 41 , P3 = 94
+      Average waiting time = 152 / 4 = 38.00 ms
+   ```
+   - Advantage: the minimum possible average waiting time. Disadvantages: the burst time must be `predicted`, and long processes can `starve`.
 
-    `RR — Round Robin, quantum = 20`
-    - Each process gets the CPU for at most one `time quantum`, then is preempted and sent to the back of the ready queue. `Preemptive`, and designed for time-sharing.
-    ```
-       |  P1 |  P2 | P3 | P4 | P1 | P3 | P4| P1  | P3        |
-       0    20    37   57   77   97  117 121 134             162
-    ```
-    ```
-       Round 1 : P1 20 , P2 17 (finishes at 37) , P3 20 , P4 20
-       Round 2 : P1 20 , P3 20 , P4 4 (finishes at 121)
-       Round 3 : P1 13 (finishes at 134) , P3 28 (finishes at 162)
-    ```
-    ```
-       Waiting : P1 = 81 , P2 = 20 , P3 = 94 , P4 = 97
-       Average waiting time = 292 / 4 = 73.00 ms
-    ```
-    - Advantage: `no starvation` and excellent `response time` — every process starts within 60 ms here, whereas under FCFS P4 waits 138 ms. Disadvantage: the worst average turnaround of the three, plus context-switch overhead.
+   `RR — Round Robin, quantum = 20`
+   - Each process gets the CPU for at most one `time quantum`, then is preempted and sent to the back of the ready queue. `Preemptive`, and designed for time-sharing.
+   ```
+      |  P1 |  P2 | P3 | P4 | P1 | P3 | P4| P1  | P3        |
+      0    20    37   57   77   97  117 121 134             162
+   ```
+   ```
+      Round 1 : P1 20 , P2 17 (finishes at 37) , P3 20 , P4 20
+      Round 2 : P1 20 , P3 20 , P4 4 (finishes at 121)
+      Round 3 : P1 13 (finishes at 134) , P3 28 (finishes at 162)
+   ```
+   ```
+      Waiting : P1 = 81 , P2 = 20 , P3 = 94 , P4 = 97
+      Average waiting time = 292 / 4 = 73.00 ms
+   ```
+   - Advantage: `no starvation` and excellent `response time` — every process starts within 60 ms here, whereas under FCFS P4 waits 138 ms. Disadvantage: the worst average turnaround of the three, plus context-switch overhead.
 
-    Comparison on this data
+   Comparison on this data
 
-    | Algorithm | Preemptive | Average waiting time | Starvation |
-    |---|---|---|---|
-    | FCFS | No | 65.25 ms | No |
-    | `SJF` | No | `38.00 ms` — the best | Yes |
-    | RR (q = 20) | Yes | 73.00 ms | `No` |
+   | Algorithm | Preemptive | Average waiting time | Starvation |
+   |---|---|---|---|
+   | FCFS | No | 65.25 ms | No |
+   | `SJF` | No | `38.00 ms` — the best | Yes |
+   | RR (q = 20) | Yes | 73.00 ms | `No` |
 
-    Choosing the quantum in RR
-    ```
-       Quantum too LARGE  ->  behaves like FCFS
-       Quantum too SMALL  ->  context-switch overhead dominates
+   Choosing the quantum in RR
+   ```
+      Quantum too LARGE  ->  behaves like FCFS
+      Quantum too SMALL  ->  context-switch overhead dominates
 
-       Rule of thumb : 80 % of CPU bursts should be shorter than the quantum.
-       Typical value  : 10 to 100 ms.
-    ```
-    - The trade-off to state: `SJF minimises average waiting time but can starve long jobs; RR guarantees fairness and responsiveness at the cost of turnaround time; FCFS is simplest but suffers the convoy effect.`
+      Rule of thumb : 80 % of CPU bursts should be shorter than the quantum.
+      Typical value  : 10 to 100 ms.
+   ```
+   - The trade-off to state: `SJF minimises average waiting time but can starve long jobs; RR guarantees fairness and responsiveness at the cost of turnaround time; FCFS is simplest but suffers the convoy effect.`
 
    What each algorithm chooses
    ![The main CPU scheduling algorithms and the rule each uses to select the next process](images/cpu-scheduling-gfg.png)
@@ -5720,144 +5720,144 @@ Answer: The three algorithms. The burst times are not printed with the question,
 23. **(b) Turnaround time of FCFS and SJF** *[National University Assistant Programmer 2020 compact it 978 (ET: DU)]*
 
 Answer: `Turnaround time` is the total time a process spends in the system.
-    ```
-       Turnaround time = Completion time - Arrival time
-                       = Waiting time + Burst time
-    ```
-    - The burst times are not printed with the question, so the classic textbook set is used, and the assumption is stated.
-    ```
-       P1 = 53 , P2 = 17 , P3 = 68 , P4 = 24    (all arrive at time 0)
+  ```
+     Turnaround time = Completion time - Arrival time
+                     = Waiting time + Burst time
+  ```
+  - The burst times are not printed with the question, so the classic textbook set is used, and the assumption is stated.
+  ```
+     P1 = 53 , P2 = 17 , P3 = 68 , P4 = 24    (all arrive at time 0)
 
-       Since every arrival time is 0, turnaround time = completion time.
-    ```
+      Since every arrival time is 0, turnaround time = completion time.
+  ```
 
-    FCFS — in arrival order P1, P2, P3, P4
-    ```
-       |        P1        |  P2  |         P3        |    P4    |
-       0                 53     70                  138        162
-    ```
-    ```
-       Process   Burst   Completion   Turnaround   Waiting
-         P1       53         53           53          0
-         P2       17         70           70         53
-         P3       68        138          138         70
-         P4       24        162          162        138
-                                  ----------    ---------
-       Total                          423           261
+   FCFS — in arrival order P1, P2, P3, P4
+   ```
+      |        P1        |  P2  |         P3        |    P4    |
+      0                 53     70                  138        162
+   ```
+   ```
+      Process   Burst   Completion   Turnaround   Waiting
+        P1       53         53           53          0
+        P2       17         70           70         53
+        P3       68        138          138         70
+        P4       24        162          162        138
+                                 ----------    ---------
+      Total                          423           261
 
-       Average turnaround time = 423 / 4 = 105.75 ms
-       Average waiting time    = 261 / 4 =  65.25 ms
-    ```
+      Average turnaround time = 423 / 4 = 105.75 ms
+      Average waiting time    = 261 / 4 =  65.25 ms
+   ```
 
-    SJF — order by burst time P2(17), P4(24), P1(53), P3(68)
-    ```
-       |  P2  |    P4    |        P1        |         P3        |
-       0     17         41                 94                  162
-    ```
-    ```
-       Process   Burst   Completion   Turnaround   Waiting
-         P1       53         94           94         41
-         P2       17         17           17          0
-         P3       68        162          162         94
-         P4       24         41           41         17
-                                  ----------    ---------
-       Total                          314           152
+   SJF — order by burst time P2(17), P4(24), P1(53), P3(68)
+   ```
+      |  P2  |    P4    |        P1        |         P3        |
+      0     17         41                 94                  162
+   ```
+   ```
+      Process   Burst   Completion   Turnaround   Waiting
+        P1       53         94           94         41
+        P2       17         17           17          0
+        P3       68        162          162         94
+        P4       24         41           41         17
+                                 ----------    ---------
+      Total                          314           152
 
-       Average turnaround time = 314 / 4 = 78.50 ms
-       Average waiting time    = 152 / 4 = 38.00 ms
-    ```
+      Average turnaround time = 314 / 4 = 78.50 ms
+      Average waiting time    = 152 / 4 = 38.00 ms
+   ```
 
-    Comparison
+   Comparison
 
-    | Process | FCFS turnaround | SJF turnaround |
-    |---|---|---|
-    | P1 | 53 | 94 |
-    | P2 | 70 | 17 |
-    | P3 | 138 | 162 |
-    | P4 | 162 | 41 |
-    | `Average` | `105.75 ms` | `78.50 ms` |
+   | Process | FCFS turnaround | SJF turnaround |
+   |---|---|---|
+   | P1 | 53 | 94 |
+   | P2 | 70 | 17 |
+   | P3 | 138 | 162 |
+   | P4 | 162 | 41 |
+   | `Average` | `105.75 ms` | `78.50 ms` |
 
-    - `SJF reduces the average turnaround time by about 26 per cent`, from 105.75 to 78.50 ms.
-    - The reason is the `convoy effect` in FCFS: P1 has a 53 ms burst and happens to be first, so P2's 17 ms job waits 53 ms behind it. SJF runs the short jobs first, so their short bursts are added to the wait of fewer processes.
-    - Note that `P3 is worse off` under SJF — 162 against 138 — and P1 is worse off too. SJF improves the `average` by making the short jobs much better and the long ones somewhat worse. Taken to its limit, this is what causes `starvation` of long processes.
-    - Note also that the `total elapsed time is 162 ms under both algorithms`. Scheduling never changes the amount of work; it only changes who waits for whom.
+   - `SJF reduces the average turnaround time by about 26 per cent`, from 105.75 to 78.50 ms.
+   - The reason is the `convoy effect` in FCFS: P1 has a 53 ms burst and happens to be first, so P2's 17 ms job waits 53 ms behind it. SJF runs the short jobs first, so their short bursts are added to the wait of fewer processes.
+   - Note that `P3 is worse off` under SJF — 162 against 138 — and P1 is worse off too. SJF improves the `average` by making the short jobs much better and the long ones somewhat worse. Taken to its limit, this is what causes `starvation` of long processes.
+   - Note also that the `total elapsed time is 162 ms under both algorithms`. Scheduling never changes the amount of work; it only changes who waits for whom.
 
 24. **Operating system (OS) scheduling is the key concept of multiprogramming. List and briefly define the major types of OS scheduling.** *[Sonali & Janata Bank Officer (IT) 2020 compact it 985-986 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
 Answer: `Scheduling` is what makes multiprogramming work: it decides which of the many processes in the system gets a resource next. It operates at `three levels`, distinguished by how often they run and what they decide.
 
-    1. Long-term scheduler (job scheduler / admission scheduler)
-    ```
-       Decides : WHICH jobs are admitted into the system
-       Moves   : NEW  ->  READY
-       Runs    : rarely - seconds or minutes apart
-    ```
-    - It controls the `degree of multiprogramming` — admitting too few processes wastes the CPU, admitting too many causes thrashing — and aims for a good `mix` of CPU-bound and I/O-bound jobs so both the CPU and devices stay busy.
-    - Present in `batch systems`. Modern interactive systems such as Linux and Windows have effectively no long-term scheduler — every submitted process is admitted immediately.
+   1. Long-term scheduler (job scheduler / admission scheduler)
+   ```
+      Decides : WHICH jobs are admitted into the system
+      Moves   : NEW  ->  READY
+      Runs    : rarely - seconds or minutes apart
+   ```
+   - It controls the `degree of multiprogramming` — admitting too few processes wastes the CPU, admitting too many causes thrashing — and aims for a good `mix` of CPU-bound and I/O-bound jobs so both the CPU and devices stay busy.
+   - Present in `batch systems`. Modern interactive systems such as Linux and Windows have effectively no long-term scheduler — every submitted process is admitted immediately.
 
-    2. Short-term scheduler (CPU scheduler / dispatcher)
-    ```
-       Decides : WHICH ready process gets the CPU next
-       Moves   : READY  ->  RUNNING
-       Runs    : very often - every few milliseconds
-    ```
-    - This is what is normally meant by "CPU scheduling". It must be `extremely fast`, because any time it spends is time the CPU is not doing useful work.
-    - Uses algorithms such as `FCFS`, `SJF`, `SRTF`, `Priority`, `Round Robin` and `multilevel feedback queues`.
-    - The `dispatcher` is its companion: it performs the actual context switch, saving the old state, loading the new one and jumping to the right instruction. The time it takes is the `dispatch latency`.
+   2. Short-term scheduler (CPU scheduler / dispatcher)
+   ```
+      Decides : WHICH ready process gets the CPU next
+      Moves   : READY  ->  RUNNING
+      Runs    : very often - every few milliseconds
+   ```
+   - This is what is normally meant by "CPU scheduling". It must be `extremely fast`, because any time it spends is time the CPU is not doing useful work.
+   - Uses algorithms such as `FCFS`, `SJF`, `SRTF`, `Priority`, `Round Robin` and `multilevel feedback queues`.
+   - The `dispatcher` is its companion: it performs the actual context switch, saving the old state, loading the new one and jumping to the right instruction. The time it takes is the `dispatch latency`.
 
-    3. Medium-term scheduler (swapper)
-    ```
-       Decides : WHICH processes to remove from memory temporarily
-       Moves   : READY or WAITING  ->  SUSPENDED (on disk) , and back
-       Runs    : occasionally, when memory is under pressure
-    ```
-    - It performs `swapping`: writing a process's memory image out to disk to free RAM, and bringing it back later.
-    - Its purposes are to reduce the degree of multiprogramming when memory is short, to relieve `thrashing`, and to improve the process mix.
+   3. Medium-term scheduler (swapper)
+   ```
+      Decides : WHICH processes to remove from memory temporarily
+      Moves   : READY or WAITING  ->  SUSPENDED (on disk) , and back
+      Runs    : occasionally, when memory is under pressure
+   ```
+   - It performs `swapping`: writing a process's memory image out to disk to free RAM, and bringing it back later.
+   - Its purposes are to reduce the degree of multiprogramming when memory is short, to relieve `thrashing`, and to improve the process mix.
 
-    How the three fit together
-    ```
-          +-----+   long-term scheduler    +-------+
-          | NEW |------------------------->| READY |<-----------------+
-          +-----+   (admission)            +-------+                  |
-                                            |     ^                   |
-                 short-term scheduler       |     | quantum expires   | I/O
-                 (dispatch)                 v     |                   | completes
-                                          +-----------+               |
-                                          |  RUNNING  |               |
-                                          +-----------+               |
-                                            |       |                 |
-                                       exit |       | I/O request     |
-                                            v       v                 |
-                                   +------------+  +-----------+      |
-                                   | TERMINATED |  |  WAITING  |------+
-                                   +------------+  +-----------+
-                                          ^              |
-             medium-term scheduler        | swap in      | swap out
-             (the SWAPPER)                |              v
-                                   +------------------+  +---------------------+
-                                   | SUSPENDED READY  |  | SUSPENDED WAITING   |
-                                   +------------------+  +---------------------+
+   How the three fit together
+   ```
+         +-----+   long-term scheduler    +-------+
+         | NEW |------------------------->| READY |<-----------------+
+         +-----+   (admission)            +-------+                  |
+                                           |     ^                   |
+                short-term scheduler       |     | quantum expires   | I/O
+                (dispatch)                 v     |                   | completes
+                                         +-----------+               |
+                                         |  RUNNING  |               |
+                                         +-----------+               |
+                                           |       |                 |
+                                      exit |       | I/O request     |
+                                           v       v                 |
+                                  +------------+  +-----------+      |
+                                  | TERMINATED |  |  WAITING  |------+
+                                  +------------+  +-----------+
+                                         ^              |
+            medium-term scheduler        | swap in      | swap out
+            (the SWAPPER)                |              v
+                                  +------------------+  +---------------------+
+                                  | SUSPENDED READY  |  | SUSPENDED WAITING   |
+                                  +------------------+  +---------------------+
 
-          Which scheduler causes which arrow:
+         Which scheduler causes which arrow:
 
-             LONG-TERM   : NEW -> READY            (how many jobs are admitted)
-             SHORT-TERM  : READY -> RUNNING        (who runs next, right now)
-             MEDIUM-TERM : READY/WAITING <-> SUSPENDED   (swapping)
-    ```
+            LONG-TERM   : NEW -> READY            (how many jobs are admitted)
+            SHORT-TERM  : READY -> RUNNING        (who runs next, right now)
+            MEDIUM-TERM : READY/WAITING <-> SUSPENDED   (swapping)
+   ```
 
-    Comparison
+   Comparison
 
-    | Point | Long-term | Short-term | Medium-term |
-    |---|---|---|---|
-    | Also called | Job scheduler | CPU scheduler | Swapper |
-    | Decides | Which jobs enter the system | Which process gets the CPU | Which process leaves memory |
-    | Transition | New -> Ready | Ready -> Running | Ready/Waiting -> Suspended |
-    | Frequency | Seconds to minutes | Milliseconds | Occasional |
-    | Speed required | Can be slow | Must be very fast | Moderate |
-    | Controls | Degree of multiprogramming | CPU allocation | Memory pressure |
-    | Present in | Batch systems | `All systems` | Time-sharing systems |
+   | Point | Long-term | Short-term | Medium-term |
+   |---|---|---|---|
+   | Also called | Job scheduler | CPU scheduler | Swapper |
+   | Decides | Which jobs enter the system | Which process gets the CPU | Which process leaves memory |
+   | Transition | New -> Ready | Ready -> Running | Ready/Waiting -> Suspended |
+   | Frequency | Seconds to minutes | Milliseconds | Occasional |
+   | Speed required | Can be slow | Must be very fast | Moderate |
+   | Controls | Degree of multiprogramming | CPU allocation | Memory pressure |
+   | Present in | Batch systems | `All systems` | Time-sharing systems |
 
-    - Essential point: the `short-term scheduler` determines responsiveness; the `long-term scheduler` sets how much work is in the system; the `medium-term scheduler` is the safety valve that relieves memory pressure.
+   - Essential point: the `short-term scheduler` determines responsiveness; the `long-term scheduler` sets how much work is in the system; the `medium-term scheduler` is the safety valve that relieves memory pressure.
 
    Where scheduling happens
    ![An operating system's job, ready and device queues with processes migrating between them under the control of the schedulers](images/scheduling-queues.webp)
@@ -5867,93 +5867,93 @@ Answer: `Scheduling` is what makes multiprogramming work: it decides which of th
 25. **(c) Explain the following Scheduling algorithm: (i) Round Robin (ii) FCFS (iii) Priority scheduling** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1026 (ET: N/A)]*
 
 Answer: (i) Round Robin
-    - Each process receives a fixed `time quantum` (time slice). When the quantum expires, the process is `preempted` and moved to the back of the ready queue, and the next process runs.
-    - It is `preemptive` and designed for `time-sharing` and interactive systems.
-    ```
-       P1 = 5 , P2 = 3 , P3 = 4   , quantum = 2
+  - Each process receives a fixed `time quantum` (time slice). When the quantum expires, the process is `preempted` and moved to the back of the ready queue, and the next process runs.
+  - It is `preemptive` and designed for `time-sharing` and interactive systems.
+  ```
+     P1 = 5 , P2 = 3 , P3 = 4   , quantum = 2
 
-       |P1|P2|P3|P1|P2|P3|P1|
-       0  2  4  6  8  9 11 12
+      |P1|P2|P3|P1|P2|P3|P1|
+      0  2  4  6  8  9 11 12
 
-       Waiting : P1 = 7 , P2 = 6 , P3 = 7
-       Average waiting time = 20 / 3 = 6.67
-    ```
-    ```
-       Advantages    : NO STARVATION - every process runs within
-                       (n-1) x quantum ; fair ; excellent response time
-       Disadvantages : higher average turnaround time ; context-switch
-                       overhead ; ignores priority
+      Waiting : P1 = 7 , P2 = 6 , P3 = 7
+      Average waiting time = 20 / 3 = 6.67
+  ```
+   ```
+      Advantages    : NO STARVATION - every process runs within
+                      (n-1) x quantum ; fair ; excellent response time
+      Disadvantages : higher average turnaround time ; context-switch
+                      overhead ; ignores priority
 
-       Quantum too LARGE -> behaves like FCFS
-       Quantum too SMALL -> overhead dominates
-       Rule of thumb : 80 % of bursts should be shorter than the quantum
-    ```
+      Quantum too LARGE -> behaves like FCFS
+      Quantum too SMALL -> overhead dominates
+      Rule of thumb : 80 % of bursts should be shorter than the quantum
+   ```
 
-    (ii) FCFS — First Come First Served
-    - The process that requests the CPU `first` is served first, implemented as a simple FIFO queue. `Non-preemptive`: once started, a process runs to completion.
-    ```
-       P1 = 24 , P2 = 3 , P3 = 3   (all arrive at 0)
+   (ii) FCFS — First Come First Served
+   - The process that requests the CPU `first` is served first, implemented as a simple FIFO queue. `Non-preemptive`: once started, a process runs to completion.
+   ```
+      P1 = 24 , P2 = 3 , P3 = 3   (all arrive at 0)
 
-       |          P1          |P2 |P3 |
-       0                     24  27  30
+      |          P1          |P2 |P3 |
+      0                     24  27  30
 
-       Waiting : P1 = 0 , P2 = 24 , P3 = 27
-       Average waiting time = 51 / 3 = 17.00
+      Waiting : P1 = 0 , P2 = 24 , P3 = 27
+      Average waiting time = 51 / 3 = 17.00
 
-       If the order were P2, P3, P1 instead :
-       |P2 |P3 |          P1          |
-       0   3   6                     30
-       Average waiting time = 9 / 3 = 3.00
-    ```
-    - The same three processes give 17.00 or 3.00 depending only on the order. This is the `convoy effect`: one long process at the front makes every short one wait.
-    ```
-       Advantages    : simplest to implement ; fair in arrival order ;
-                       no starvation
-       Disadvantages : poor average waiting time ; convoy effect ;
-                       bad for interactive systems
-    ```
+      If the order were P2, P3, P1 instead :
+      |P2 |P3 |          P1          |
+      0   3   6                     30
+      Average waiting time = 9 / 3 = 3.00
+   ```
+   - The same three processes give 17.00 or 3.00 depending only on the order. This is the `convoy effect`: one long process at the front makes every short one wait.
+   ```
+      Advantages    : simplest to implement ; fair in arrival order ;
+                      no starvation
+      Disadvantages : poor average waiting time ; convoy effect ;
+                      bad for interactive systems
+   ```
 
-    (iii) Priority scheduling
-    - Each process is given a `priority number`, and the highest-priority process runs first. Ties are broken by FCFS.
-    - Exists in both forms: `non-preemptive` (the running process keeps the CPU) and `preemptive` (a higher-priority arrival takes it away).
-    ```
-       Process  Burst  Priority (1 = highest)
-         P1      10       3
-         P2       1       1
-         P3       2       4
-         P4       5       2
+   (iii) Priority scheduling
+   - Each process is given a `priority number`, and the highest-priority process runs first. Ties are broken by FCFS.
+   - Exists in both forms: `non-preemptive` (the running process keeps the CPU) and `preemptive` (a higher-priority arrival takes it away).
+   ```
+      Process  Burst  Priority (1 = highest)
+        P1      10       3
+        P2       1       1
+        P3       2       4
+        P4       5       2
 
-       Non-preemptive order : P2(1) , P4(2) , P1(3) , P3(4)
+      Non-preemptive order : P2(1) , P4(2) , P1(3) , P3(4)
 
-       |P2|   P4   |     P1     | P3 |
-       0  1        6           16   18
+      |P2|   P4   |     P1     | P3 |
+      0  1        6           16   18
 
-       Waiting : P2 = 0 , P4 = 1 , P1 = 6 , P3 = 16
-       Average waiting time = 23 / 4 = 5.75
-    ```
-    - Priority may be `internal` (computed from memory needs, burst time, I/O ratio) or `external` (set by the user, the department or the amount paid).
-    ```
-       Advantages    : important work is served first ; essential for
-                       real-time systems
-       Disadvantages : STARVATION - a low-priority process may never run
+      Waiting : P2 = 0 , P4 = 1 , P1 = 6 , P3 = 16
+      Average waiting time = 23 / 4 = 5.75
+   ```
+   - Priority may be `internal` (computed from memory needs, burst time, I/O ratio) or `external` (set by the user, the department or the amount paid).
+   ```
+      Advantages    : important work is served first ; essential for
+                      real-time systems
+      Disadvantages : STARVATION - a low-priority process may never run
 
-       Cure : AGEING - raise a process's priority the longer it waits.
-              A process at priority 127 promoted one level every 15 minutes
-              reaches priority 0 in about 32 hours - long, but FINITE.
-    ```
-    - `SJF is a special case of priority scheduling`, in which the priority is the inverse of the predicted burst time.
+      Cure : AGEING - raise a process's priority the longer it waits.
+             A process at priority 127 promoted one level every 15 minutes
+             reaches priority 0 in about 32 hours - long, but FINITE.
+   ```
+   - `SJF is a special case of priority scheduling`, in which the priority is the inverse of the predicted burst time.
 
-    Comparison
+   Comparison
 
-    | Point | Round Robin | FCFS | Priority |
-    |---|---|---|---|
-    | Preemptive | Yes | No | Both forms |
-    | Selection | Time quantum, in turn | Arrival order | Highest priority |
-    | Starvation | `No` | No | `Yes` — cured by ageing |
-    | Average waiting | Moderate | Poor | Depends |
-    | Response time | `Best` | Poor | Good for high priority |
-    | Overhead | High — many switches | Lowest | Moderate |
-    | Best for | Interactive, time sharing | Batch | Real-time systems |
+   | Point | Round Robin | FCFS | Priority |
+   |---|---|---|---|
+   | Preemptive | Yes | No | Both forms |
+   | Selection | Time quantum, in turn | Arrival order | Highest priority |
+   | Starvation | `No` | No | `Yes` — cured by ageing |
+   | Average waiting | Moderate | Poor | Depends |
+   | Response time | `Best` | Poor | Good for high priority |
+   | Overhead | High — many switches | Lowest | Moderate |
+   | Best for | Interactive, time sharing | Batch | Real-time systems |
 
    The scheduling algorithms side by side
    ![CPU scheduling algorithms compared — first come first served, shortest job first, priority scheduling and round robin — each shown with how it picks the next process from the ready queue](images/cpu-scheduling-gfg.png)
@@ -5963,173 +5963,173 @@ Answer: (i) Round Robin
 26. **Calculate the average waiting time and total turn around time in: (i) Non Preemptive SJF (ii) Preemptive SJF** *[Sundharban Gas Assistant Programmer 2020 compact it 1047 (ET: N/A)]*
 
 Answer: The process table is not printed with the question, so the standard set below is used. The method applies to any data.
-    ```
-       Process   Arrival Time   Burst Time
-         P1           0             5
-         P2           1             3
-         P3           2             8
-         P4           3             6
-    ```
-    ```
-       Turnaround time = Completion - Arrival
-       Waiting time    = Turnaround - Burst
-    ```
+  ```
+     Process   Arrival Time   Burst Time
+       P1           0             5
+       P2           1             3
+       P3           2             8
+       P4           3             6
+  ```
+  ```
+     Turnaround time = Completion - Arrival
+     Waiting time    = Turnaround - Burst
+  ```
 
-    (i) Non-preemptive SJF
-    - At each decision point the shortest job among those already arrived is chosen, and it then runs to completion.
-    ```
-       t = 0  : only P1 has arrived           -> P1 runs 0 to 5
-       t = 5  : ready P2(3), P3(8), P4(6)     -> shortest P2 -> 5 to 8
-       t = 8  : ready P3(8), P4(6)            -> shortest P4 -> 8 to 14
-       t = 14 : only P3 left                  -> 14 to 22
+   (i) Non-preemptive SJF
+   - At each decision point the shortest job among those already arrived is chosen, and it then runs to completion.
+   ```
+      t = 0  : only P1 has arrived           -> P1 runs 0 to 5
+      t = 5  : ready P2(3), P3(8), P4(6)     -> shortest P2 -> 5 to 8
+      t = 8  : ready P3(8), P4(6)            -> shortest P4 -> 8 to 14
+      t = 14 : only P3 left                  -> 14 to 22
 
-       |   P1   |  P2  |    P4    |     P3     |
-       0        5      8         14           22
-    ```
-    ```
-       Process  Arrival  Burst  Completion  Turnaround  Waiting
-         P1        0       5         5           5         0
-         P2        1       3         8           7         4
-         P3        2       8        22          20        12
-         P4        3       6        14          11         5
-                                            ----------  --------
-       Total                                      43        21
+      |   P1   |  P2  |    P4    |     P3     |
+      0        5      8         14           22
+   ```
+   ```
+      Process  Arrival  Burst  Completion  Turnaround  Waiting
+        P1        0       5         5           5         0
+        P2        1       3         8           7         4
+        P3        2       8        22          20        12
+        P4        3       6        14          11         5
+                                           ----------  --------
+      Total                                      43        21
 
-       Average waiting time    = 21 / 4 =  5.25 units
-       Average turnaround time = 43 / 4 = 10.75 units
-       Total turnaround time   = 43 units
-    ```
+      Average waiting time    = 21 / 4 =  5.25 units
+      Average turnaround time = 43 / 4 = 10.75 units
+      Total turnaround time   = 43 units
+   ```
 
-    (ii) Preemptive SJF — Shortest Remaining Time First
-    - At every arrival the new process's burst is compared with the `remaining` time of the running one, and the CPU is switched if the newcomer is shorter.
-    ```
-       t = 0 : only P1(5)                       -> P1 runs
-       t = 1 : P2 arrives with 3 ; P1 has 4 left
-               3 < 4  -> PREEMPT , P2 runs
-       t = 2 : P3 arrives with 8 ; P2 has 2 left -> no preemption
-       t = 3 : P4 arrives with 6 ; P2 has 1 left -> no preemption
-       t = 4 : P2 finishes. Remaining P1(4), P3(8), P4(6)
-               shortest is P1 -> runs 4 to 8
-       t = 8 : remaining P3(8), P4(6) -> P4 runs 8 to 14
-       t = 14: P3 runs 14 to 22
+   (ii) Preemptive SJF — Shortest Remaining Time First
+   - At every arrival the new process's burst is compared with the `remaining` time of the running one, and the CPU is switched if the newcomer is shorter.
+   ```
+      t = 0 : only P1(5)                       -> P1 runs
+      t = 1 : P2 arrives with 3 ; P1 has 4 left
+              3 < 4  -> PREEMPT , P2 runs
+      t = 2 : P3 arrives with 8 ; P2 has 2 left -> no preemption
+      t = 3 : P4 arrives with 6 ; P2 has 1 left -> no preemption
+      t = 4 : P2 finishes. Remaining P1(4), P3(8), P4(6)
+              shortest is P1 -> runs 4 to 8
+      t = 8 : remaining P3(8), P4(6) -> P4 runs 8 to 14
+      t = 14: P3 runs 14 to 22
 
-       |P1|  P2  |   P1   |    P4    |     P3     |
-       0  1      4        8         14           22
-    ```
-    ```
-       Process  Arrival  Burst  Completion  Turnaround  Waiting
-         P1        0       5         8           8         3
-         P2        1       3         4           3         0
-         P3        2       8        22          20        12
-         P4        3       6        14          11         5
-                                            ----------  --------
-       Total                                      42        20
+      |P1|  P2  |   P1   |    P4    |     P3     |
+      0  1      4        8         14           22
+   ```
+   ```
+      Process  Arrival  Burst  Completion  Turnaround  Waiting
+        P1        0       5         8           8         3
+        P2        1       3         4           3         0
+        P3        2       8        22          20        12
+        P4        3       6        14          11         5
+                                           ----------  --------
+      Total                                      42        20
 
-       Average waiting time    = 20 / 4 =  5.00 units
-       Average turnaround time = 42 / 4 = 10.50 units
-       Total turnaround time   = 42 units
-    ```
+      Average waiting time    = 20 / 4 =  5.00 units
+      Average turnaround time = 42 / 4 = 10.50 units
+      Total turnaround time   = 42 units
+   ```
 
-    Comparison
+   Comparison
 
-    | Metric | Non-preemptive SJF | Preemptive SJF (SRTF) |
-    |---|---|---|
-    | Average waiting time | 5.25 | `5.00` |
-    | Average turnaround time | 10.75 | `10.50` |
-    | Total turnaround time | 43 | `42` |
-    | Context switches | 3 | 4 |
-    | Optimality | Optimal among non-preemptive | `Globally optimal` |
+   | Metric | Non-preemptive SJF | Preemptive SJF (SRTF) |
+   |---|---|---|
+   | Average waiting time | 5.25 | `5.00` |
+   | Average turnaround time | 10.75 | `10.50` |
+   | Total turnaround time | 43 | `42` |
+   | Context switches | 3 | 4 |
+   | Optimality | Optimal among non-preemptive | `Globally optimal` |
 
-    - `SRTF is always at least as good` as non-preemptive SJF on average waiting time, because it can react to a short job that arrives after the CPU has been given away. Here P2 arrives at t = 1 with a burst of 3, shorter than P1's remaining 4, and letting it in immediately saves time for everyone.
-    - The price is more `context switches` — P1 alone is switched out and back — and each switch is pure overhead.
-    - Both forms share the same two weaknesses: the burst time must be `predicted` in a real system, and long processes can `starve`. The cure for starvation is `ageing`, which gradually raises a waiting process's priority.
+   - `SRTF is always at least as good` as non-preemptive SJF on average waiting time, because it can react to a short job that arrives after the CPU has been given away. Here P2 arrives at t = 1 with a burst of 3, shorter than P1's remaining 4, and letting it in immediately saves time for everyone.
+   - The price is more `context switches` — P1 alone is switched out and back — and each switch is pure overhead.
+   - Both forms share the same two weaknesses: the burst time must be `predicted` in a real system, and long processes can `starve`. The cure for starvation is `ageing`, which gradually raises a waiting process's priority.
 
 27. **What is turnaround time of a process? Difference between FAT32 and NTFS?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1279 (ET: N/A)]*
 
 Answer: Turnaround time
-    - `Turnaround time` is the `total time a process spends in the system` — from the moment it is submitted until the moment it finishes.
-    ```
-       Turnaround time = Completion time - Arrival time
+  - `Turnaround time` is the `total time a process spends in the system` — from the moment it is submitted until the moment it finishes.
+  ```
+     Turnaround time = Completion time - Arrival time
 
-       It can also be written as :
+      It can also be written as :
 
-       Turnaround time = Waiting time + Burst time + I/O time
-    ```
-    - It measures the whole experience from the user's point of view, so it is one of the main criteria a scheduling algorithm tries to `minimise`.
-    ```
-       Example :
-          A process arrives at t = 2 and completes at t = 17
+      Turnaround time = Waiting time + Burst time + I/O time
+  ```
+   - It measures the whole experience from the user's point of view, so it is one of the main criteria a scheduling algorithm tries to `minimise`.
+   ```
+      Example :
+         A process arrives at t = 2 and completes at t = 17
 
-          Turnaround time = 17 - 2 = 15 ms
-          If its burst time was 6 ms , its waiting time was 15 - 6 = 9 ms
-    ```
+         Turnaround time = 17 - 2 = 15 ms
+         If its burst time was 6 ms , its waiting time was 15 - 6 = 9 ms
+   ```
 
-    The related timing terms
-    ```
-       Arrival time     : when the process enters the ready queue
-       Burst time       : how long it actually needs the CPU
-       Completion time  : when it finishes
-       Waiting time     : total time spent in the ready queue
-                          = Turnaround - Burst
-       Response time    : arrival to the FIRST time it gets the CPU
-       Throughput       : processes completed per unit time
-    ```
-    - The distinction that matters: `response time` is what an interactive user feels, while `turnaround time` is what a batch job's owner cares about. Round Robin optimises the first; SJF optimises the second.
+   The related timing terms
+   ```
+      Arrival time     : when the process enters the ready queue
+      Burst time       : how long it actually needs the CPU
+      Completion time  : when it finishes
+      Waiting time     : total time spent in the ready queue
+                         = Turnaround - Burst
+      Response time    : arrival to the FIRST time it gets the CPU
+      Throughput       : processes completed per unit time
+   ```
+   - The distinction that matters: `response time` is what an interactive user feels, while `turnaround time` is what a batch job's owner cares about. Round Robin optimises the first; SJF optimises the second.
 
-    FAT32 versus NTFS
+   FAT32 versus NTFS
 
-    `FAT32` (File Allocation Table, 32-bit) is the older, simpler filesystem introduced with Windows 95 OSR2. `NTFS` (New Technology File System) came with Windows NT and is the standard for Windows today.
+   `FAT32` (File Allocation Table, 32-bit) is the older, simpler filesystem introduced with Windows 95 OSR2. `NTFS` (New Technology File System) came with Windows NT and is the standard for Windows today.
 
-    | Point | FAT32 | NTFS |
-    |---|---|---|
-    | Full form | File Allocation Table 32 | New Technology File System |
-    | Maximum file size | `4 GB` | 16 TB (practically unlimited) |
-    | Maximum partition size | 2 TB (32 GB to format in Windows) | 256 TB |
-    | File permissions | `None` | Yes — full ACLs per user and group |
-    | Encryption | No | Yes — EFS, and BitLocker |
-    | Compression | No | Yes, built in |
-    | Journaling | `No` | `Yes` — recovers after a crash |
-    | Disk quotas | No | Yes |
-    | Reliability | Poor — corruption on power loss | High — the journal replays the change |
-    | Fragmentation | High | Lower, and it self-manages |
-    | Filename length | 255 characters | 255 characters, full Unicode |
-    | Cluster size | 4-32 KB | 4 KB typically |
-    | Overhead | Very low | Higher |
-    | Compatibility | `Universal` — Windows, macOS, Linux, cameras, TVs, car stereos | Windows fully; read-only on macOS; needs a driver on Linux |
-    | Used for | USB pen drives, SD cards, embedded devices | Windows system and data drives |
+   | Point | FAT32 | NTFS |
+   |---|---|---|
+   | Full form | File Allocation Table 32 | New Technology File System |
+   | Maximum file size | `4 GB` | 16 TB (practically unlimited) |
+   | Maximum partition size | 2 TB (32 GB to format in Windows) | 256 TB |
+   | File permissions | `None` | Yes — full ACLs per user and group |
+   | Encryption | No | Yes — EFS, and BitLocker |
+   | Compression | No | Yes, built in |
+   | Journaling | `No` | `Yes` — recovers after a crash |
+   | Disk quotas | No | Yes |
+   | Reliability | Poor — corruption on power loss | High — the journal replays the change |
+   | Fragmentation | High | Lower, and it self-manages |
+   | Filename length | 255 characters | 255 characters, full Unicode |
+   | Cluster size | 4-32 KB | 4 KB typically |
+   | Overhead | Very low | Higher |
+   | Compatibility | `Universal` — Windows, macOS, Linux, cameras, TVs, car stereos | Windows fully; read-only on macOS; needs a driver on Linux |
+   | Used for | USB pen drives, SD cards, embedded devices | Windows system and data drives |
 
-    Why the 4 GB limit exists
-    ```
-       FAT32 stores a file's size in a 32-bit field.
+   Why the 4 GB limit exists
+   ```
+      FAT32 stores a file's size in a 32-bit field.
 
-       2^32 - 1 = 4,294,967,295 bytes = 4 GB - 1 byte
+      2^32 - 1 = 4,294,967,295 bytes = 4 GB - 1 byte
 
-       This is why a 5 GB video file cannot be copied to a FAT32 pen drive,
-       which is the most common practical encounter with the limitation.
-    ```
+      This is why a 5 GB video file cannot be copied to a FAT32 pen drive,
+      which is the most common practical encounter with the limitation.
+   ```
 
-    Why NTFS is more reliable — journaling
-    ```
-       Before changing the filesystem, NTFS writes the intended change to a
-       LOG. If the power fails mid-operation, the log is replayed on the
-       next boot and the filesystem is restored to a consistent state.
+   Why NTFS is more reliable — journaling
+   ```
+      Before changing the filesystem, NTFS writes the intended change to a
+      LOG. If the power fails mid-operation, the log is replayed on the
+      next boot and the filesystem is restored to a consistent state.
 
-       FAT32 has no log. A power failure during a write can leave the file
-       allocation table inconsistent, which is why chkdsk was so often
-       needed on older Windows systems.
-    ```
+      FAT32 has no log. A power failure during a write can leave the file
+      allocation table inconsistent, which is why chkdsk was so often
+      needed on older Windows systems.
+   ```
 
-    Which to use
-    ```
-       FAT32 : small removable media that must work on EVERYTHING -
-               a camera SD card, a car stereo USB stick
+   Which to use
+   ```
+      FAT32 : small removable media that must work on EVERYTHING -
+              a camera SD card, a car stereo USB stick
 
-       exFAT : the modern replacement for FAT32 on removable media -
-               no 4 GB limit, and still widely compatible
+      exFAT : the modern replacement for FAT32 on removable media -
+              no 4 GB limit, and still widely compatible
 
-       NTFS  : Windows system drives and any large internal disk, where
-               permissions, journaling and large files are needed
-    ```
+      NTFS  : Windows system drives and any large internal disk, where
+              permissions, journaling and large files are needed
+   ```
 
 ## OS Concepts & System Software (25)
 
@@ -8604,13 +8604,13 @@ Answer:
     - Page Table Entry (PTE) Size = $8\text{ bytes}$
     - Physical Memory (RAM) = $4\text{ GB}$
 
-    (i) Number of Pages in Virtual Address Space:
-    $$\text{Number of Pages} = \frac{\text{Total Virtual Address Space}}{\text{Page Size}} = \frac{2^{32}\text{ bytes}}{2^{12}\text{ bytes}} = 2^{20} = 1,048,576\text{ pages (1 Mega Pages)}$$
-    - Explanation: A 32-bit address space contains $2^{32}$ individual byte addresses. Dividing by $2^{12}$ bytes per page leaves 20 bits for the Page Number ($p$), yielding $2^{20}$ total virtual pages.
+   (i) Number of Pages in Virtual Address Space:
+   $$\text{Number of Pages} = \frac{\text{Total Virtual Address Space}}{\text{Page Size}} = \frac{2^{32}\text{ bytes}}{2^{12}\text{ bytes}} = 2^{20} = 1,048,576\text{ pages (1 Mega Pages)}$$
+   - Explanation: A 32-bit address space contains $2^{32}$ individual byte addresses. Dividing by $2^{12}$ bytes per page leaves 20 bits for the Page Number ($p$), yielding $2^{20}$ total virtual pages.
 
-    (ii) Size of the Page Table:
-    $$\text{Page Table Size} = \text{Number of Pages} \times \text{PTE Size} = 2^{20} \times 8\text{ bytes} = 8,388,608\text{ bytes} = 8\text{ MB}$$
-    - Explanation: A single-level page table must store one entry for every virtual page. With $2^{20}$ entries of 8 bytes each, the total memory consumed by the page table is $2^{20} \times 8 = 8\text{ MB}$.
+   (ii) Size of the Page Table:
+   $$\text{Page Table Size} = \text{Number of Pages} \times \text{PTE Size} = 2^{20} \times 8\text{ bytes} = 8,388,608\text{ bytes} = 8\text{ MB}$$
+   - Explanation: A single-level page table must store one entry for every virtual page. With $2^{20}$ entries of 8 bytes each, the total memory consumed by the page table is $2^{20} \times 8 = 8\text{ MB}$.
 
 5. **(a) Consider a computer system with the following specifications:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1351 (ET: N/A)]*
  * Physical memory (RAM): 4\text{ GB}
@@ -8951,240 +8951,240 @@ Answer: (Answered in English, as required for IT topics.) Difference between pag
 
 Answer: (Answered in English, as required for IT topics.) What the memory hierarchy is
 
-    ![Memory hierarchy pyramid showing registers at the narrow top, then cache, then main memory, then secondary storage such as disks, and magnetic tape at the wide base, with speed and cost per bit falling and capacity rising as you move down](images/memory-hierarchy-gfg.webp)
+   ![Memory hierarchy pyramid showing registers at the narrow top, then cache, then main memory, then secondary storage such as disks, and magnetic tape at the wide base, with speed and cost per bit falling and capacity rising as you move down](images/memory-hierarchy-gfg.webp)
 
-    *Read the pyramid top to bottom: capacity and access time both **increase**, while cost per bit and frequency of access both **decrease**. The whole design exists to give the CPU something close to register speed at something close to disk cost. (Diagram: GeeksforGeeks, "Memory Hierarchy Design and its Characteristics".)*
-    - The `memory hierarchy` arranges storage in levels. Going down the pyramid the memory gets `larger and cheaper but slower`; going up it gets `faster but smaller and costlier`. The aim is to give the CPU the speed of the top level at close to the cost of the bottom level.
+   *Read the pyramid top to bottom: capacity and access time both **increase**, while cost per bit and frequency of access both **decrease**. The whole design exists to give the CPU something close to register speed at something close to disk cost. (Diagram: GeeksforGeeks, "Memory Hierarchy Design and its Characteristics".)*
+   - The `memory hierarchy` arranges storage in levels. Going down the pyramid the memory gets `larger and cheaper but slower`; going up it gets `faster but smaller and costlier`. The aim is to give the CPU the speed of the top level at close to the cost of the bottom level.
 
-    Diagram
-    ```
-                            /\
-                           /  \        REGISTERS
-                          /    \       ~1 KB , < 1 ns , inside CPU
-                         /------\
-                        /        \     CACHE  L1 / L2 / L3
-                       /          \    32 KB - 32 MB , 1-20 ns , SRAM
-                      /------------\
-                     /              \  MAIN MEMORY (RAM)
-                    /                \ 4 - 64 GB , ~100 ns , DRAM
-                   /------------------\
-                  /                    \  SECONDARY STORAGE
-                 /                      \ SSD / HDD , 256 GB - 4 TB
-                /                        \ 0.1 ms - 10 ms
-               /--------------------------\
-              /                            \ TERTIARY / BACKUP
-             /                              \ tape , optical , cloud
-            /________________________________\ TB - PB , seconds
+   Diagram
+   ```
+                           /\
+                          /  \        REGISTERS
+                         /    \       ~1 KB , < 1 ns , inside CPU
+                        /------\
+                       /        \     CACHE  L1 / L2 / L3
+                      /          \    32 KB - 32 MB , 1-20 ns , SRAM
+                     /------------\
+                    /              \  MAIN MEMORY (RAM)
+                   /                \ 4 - 64 GB , ~100 ns , DRAM
+                  /------------------\
+                 /                    \  SECONDARY STORAGE
+                /                      \ SSD / HDD , 256 GB - 4 TB
+               /                        \ 0.1 ms - 10 ms
+              /--------------------------\
+             /                            \ TERTIARY / BACKUP
+            /                              \ tape , optical , cloud
+           /________________________________\ TB - PB , seconds
 
-       UPWARD  : faster , smaller , costlier per byte , volatile
-       DOWNWARD: slower , larger , cheaper per byte , non-volatile
-    ```
+      UPWARD  : faster , smaller , costlier per byte , volatile
+      DOWNWARD: slower , larger , cheaper per byte , non-volatile
+   ```
 
-    Level by level
-    ```
-       REGISTERS   Inside the CPU. Hold the operands the ALU is working on
-                   right now. Managed by the COMPILER.
+   Level by level
+   ```
+      REGISTERS   Inside the CPU. Hold the operands the ALU is working on
+                  right now. Managed by the COMPILER.
 
-       CACHE       SRAM between the CPU and RAM. Holds recently used data
-                   and instructions. Managed by HARDWARE.
-                   L1 per core (split into instruction and data),
-                   L2 per core, L3 shared.
+      CACHE       SRAM between the CPU and RAM. Holds recently used data
+                  and instructions. Managed by HARDWARE.
+                  L1 per core (split into instruction and data),
+                  L2 per core, L3 shared.
 
-       MAIN MEMORY DRAM. Holds the running processes. Managed by the
-                   OPERATING SYSTEM. Volatile.
+      MAIN MEMORY DRAM. Holds the running processes. Managed by the
+                  OPERATING SYSTEM. Volatile.
 
-       SECONDARY   SSD or hard disk. Holds files and the SWAP SPACE.
-                   Non-volatile. Managed by the FILE SYSTEM.
+      SECONDARY   SSD or hard disk. Holds files and the SWAP SPACE.
+                  Non-volatile. Managed by the FILE SYSTEM.
 
-       TERTIARY    Tape, optical or cloud. For archive and backup.
-    ```
+      TERTIARY    Tape, optical or cloud. For archive and backup.
+   ```
 
-    Why the hierarchy works — locality of reference
-    ```
-       TEMPORAL locality : an item just used is likely to be used again
-                           -> keep it in the fast level
-       SPATIAL  locality : neighbouring addresses are used next
-                           -> fetch a whole BLOCK, not one word
+   Why the hierarchy works — locality of reference
+   ```
+      TEMPORAL locality : an item just used is likely to be used again
+                          -> keep it in the fast level
+      SPATIAL  locality : neighbouring addresses are used next
+                          -> fetch a whole BLOCK, not one word
 
-       So a small fast level, filled with the right data, satisfies MOST
-       references. The slow levels are touched rarely.
-    ```
+      So a small fast level, filled with the right data, satisfies MOST
+      references. The slow levels are touched rarely.
+   ```
 
-    The two mechanisms that connect the levels
-    ```
-       CACHE  <-> RAM   : managed by HARDWARE , unit = BLOCK (32-128 B)
-                          a miss costs NANOSECONDS
+   The two mechanisms that connect the levels
+   ```
+      CACHE  <-> RAM   : managed by HARDWARE , unit = BLOCK (32-128 B)
+                         a miss costs NANOSECONDS
 
-       RAM   <-> DISK   : managed by the OS , unit = PAGE (4 KB)
-                          a miss is a PAGE FAULT , costing MILLISECONDS
-    ```
-    ```
-       Average access time = h * T1 + (1 - h) * T2
+      RAM   <-> DISK   : managed by the OS , unit = PAGE (4 KB)
+                         a miss is a PAGE FAULT , costing MILLISECONDS
+   ```
+   ```
+      Average access time = h * T1 + (1 - h) * T2
 
-            h = hit ratio at the faster level
+           h = hit ratio at the faster level
 
-       Example : h = 0.9 , cache 10 ns , RAM 100 ns
-            = 0.9 * 10 + 0.1 * 100 = 19 ns
-            -> close to cache speed at RAM cost
-    ```
+      Example : h = 0.9 , cache 10 ns , RAM 100 ns
+           = 0.9 * 10 + 0.1 * 100 = 19 ns
+           -> close to cache speed at RAM cost
+   ```
 
 12. **(খ) Internal এবং External fragmentation এর মধ্যে পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 623 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Difference between internal and external fragmentation
 
-    | Point | Internal fragmentation | External fragmentation |
-    |---|---|---|
-    | What it is | Wasted space `inside` an allocated block | Free space `between` allocated blocks |
-    | Cause | The block given is `bigger` than requested | Free memory is broken into `scattered small holes` |
-    | Where it occurs | `Fixed-size` allocation — paging, fixed partitions | `Variable-size` allocation — segmentation, dynamic partitions |
-    | Is the space usable? | No — it already belongs to the process | Yes in total, but `not as one piece` |
-    | How it is measured | Block size − requested size | Total free memory − largest free hole |
-    | Cure | Use a smaller block size | `Compaction`, or switch to `paging` |
-    | Present in paging? | `Yes`, in the last page | `No` — any free frame fits any page |
+   | Point | Internal fragmentation | External fragmentation |
+   |---|---|---|
+   | What it is | Wasted space `inside` an allocated block | Free space `between` allocated blocks |
+   | Cause | The block given is `bigger` than requested | Free memory is broken into `scattered small holes` |
+   | Where it occurs | `Fixed-size` allocation — paging, fixed partitions | `Variable-size` allocation — segmentation, dynamic partitions |
+   | Is the space usable? | No — it already belongs to the process | Yes in total, but `not as one piece` |
+   | How it is measured | Block size − requested size | Total free memory − largest free hole |
+   | Cure | Use a smaller block size | `Compaction`, or switch to `paging` |
+   | Present in paging? | `Yes`, in the last page | `No` — any free frame fits any page |
 
-    Internal fragmentation
-    ```
-       Page size = 4 KB , process size = 10 KB
+   Internal fragmentation
+   ```
+      Page size = 4 KB , process size = 10 KB
 
-            page 0 : 4 KB  fully used
-            page 1 : 4 KB  fully used
-            page 2 : 2 KB used , 2 KB WASTED   <- internal fragmentation
+           page 0 : 4 KB  fully used
+           page 1 : 4 KB  fully used
+           page 2 : 2 KB used , 2 KB WASTED   <- internal fragmentation
 
-       That 2 KB is allocated to the process and cannot be given to
-       anyone else. On average the waste is HALF A PAGE per process.
-    ```
+      That 2 KB is allocated to the process and cannot be given to
+      anyone else. On average the waste is HALF A PAGE per process.
+   ```
 
-    External fragmentation
-    ```
-       +--------+------+----------+------+--------+
-       | proc A | FREE |  proc C  | FREE | proc E |
-       |  40 K  | 20 K |   60 K   | 30 K |  50 K  |
-       +--------+------+----------+------+--------+
+   External fragmentation
+   ```
+      +--------+------+----------+------+--------+
+      | proc A | FREE |  proc C  | FREE | proc E |
+      |  40 K  | 20 K |   60 K   | 30 K |  50 K  |
+      +--------+------+----------+------+--------+
 
-       Total free = 20 + 30 = 50 K
-       Largest single hole = 30 K
+      Total free = 20 + 30 = 50 K
+      Largest single hole = 30 K
 
-       A 45 K process CANNOT be loaded, even though 50 K is free,
-       because the free memory is not CONTIGUOUS.
-    ```
+      A 45 K process CANNOT be loaded, even though 50 K is free,
+      because the free memory is not CONTIGUOUS.
+   ```
 
-    Compaction — the cure for external fragmentation
-    ```
-       BEFORE
-       +--------+------+----------+------+--------+
-       | proc A | FREE |  proc C  | FREE | proc E |
-       +--------+------+----------+------+--------+
+   Compaction — the cure for external fragmentation
+   ```
+      BEFORE
+      +--------+------+----------+------+--------+
+      | proc A | FREE |  proc C  | FREE | proc E |
+      +--------+------+----------+------+--------+
 
-       AFTER  (processes slid together)
-       +--------+----------+--------+----------------+
-       | proc A |  proc C  | proc E |     FREE 50 K  |
-       +--------+----------+--------+----------------+
+      AFTER  (processes slid together)
+      +--------+----------+--------+----------------+
+      | proc A |  proc C  | proc E |     FREE 50 K  |
+      +--------+----------+--------+----------------+
 
-       Now a 45 K process fits.
-       Cost : all processes must be MOVED, which is slow, and it works
-       only if addresses are relocated at RUN TIME (a relocation register).
-    ```
+      Now a 45 K process fits.
+      Cost : all processes must be MOVED, which is slow, and it works
+      only if addresses are relocated at RUN TIME (a relocation register).
+   ```
 
-    - The trade-off in one line: `paging removes external fragmentation completely but introduces a little internal fragmentation`, and since the loss is at most one page per process, that trade is almost always worth making. The 50 per cent rule for dynamic partitions makes the point — for every 2N blocks allocated, about N blocks' worth is lost to external fragmentation.
+   - The trade-off in one line: `paging removes external fragmentation completely but introduces a little internal fragmentation`, and since the loss is at most one page per process, that trade is almost always worth making. The 50 per cent rule for dynamic partitions makes the point — for every 2N blocks allocated, about N blocks' worth is lost to external fragmentation.
 
 13. **(a) What is demand paging?** *[BITAC Assistant Maintenance Engineer (ICT) 2021 compact it 821 (ET: BUET)]*
 
 Answer: What demand paging is
 
-    ![Diagram of paging showing a process's logical memory divided into fixed-size pages, physical memory divided into frames of the same size, and a page table mapping each page number to the frame that currently holds it](images/paging-working.webp)
+   ![Diagram of paging showing a process's logical memory divided into fixed-size pages, physical memory divided into frames of the same size, and a page table mapping each page number to the frame that currently holds it](images/paging-working.webp)
 
-    *Any page can sit in any free frame — they do not have to be next to each other. That single freedom is what removes external fragmentation and makes demand paging possible. (Diagram: GeeksforGeeks, "Paging in Operating System".)*
-    - `Demand paging` is a way of implementing virtual memory in which a page is brought into RAM `only when it is actually referenced`, not when the process starts. It is `lazy loading` — nothing is fetched until it is needed.
-    ```
-       Without demand paging : load the WHOLE program into RAM, then run.
-       With demand paging    : load NOTHING at first ; fetch each page
-                               only when the process touches it.
-    ```
+   *Any page can sit in any free frame — they do not have to be next to each other. That single freedom is what removes external fragmentation and makes demand paging possible. (Diagram: GeeksforGeeks, "Paging in Operating System".)*
+   - `Demand paging` is a way of implementing virtual memory in which a page is brought into RAM `only when it is actually referenced`, not when the process starts. It is `lazy loading` — nothing is fetched until it is needed.
+   ```
+      Without demand paging : load the WHOLE program into RAM, then run.
+      With demand paging    : load NOTHING at first ; fetch each page
+                              only when the process touches it.
+   ```
 
-    How it works
-    ```
-       Every page table entry carries a VALID / INVALID bit :
+   How it works
+   ```
+      Every page table entry carries a VALID / INVALID bit :
 
-            valid = 1  ->  the page is in a frame  -> access proceeds
-            valid = 0  ->  the page is on disk     -> PAGE FAULT
-    ```
-    ```
-          Process references a page
-                    |
-                    v
-             +----------------+
-             | Valid bit = 1 ?|
-             +----------------+
-                |          |
-            YES |          | NO
-                v          v
-          +-----------+  +--------------------------+
-          | Access the|  | PAGE FAULT - trap to OS  |
-          | frame     |  +--------------------------+
-          | (done)    |              |
-          +-----------+              v
-                           +--------------------+
-                           | Free frame         |
-                           | available ?        |
-                           +--------------------+
-                              |             |
-                          YES |             | NO
-                              |             v
-                              |   +-----------------------------+
-                              |   | Choose a VICTIM page.       |
-                              |   | If it is DIRTY, write it    |
-                              |   | back to disk first.         |
-                              |   +-----------------------------+
-                              |             |
-                              v             v
-                           +--------------------------------+
-                           | Read the required page from    |
-                           | disk into the frame            |   <- slowest step
-                           +--------------------------------+
-                                         |
-                                         v
-                           +--------------------------------+
-                           | Update the page table,         |
-                           | set valid bit = 1              |
-                           +--------------------------------+
-                                         |
-                                         v
-                           +--------------------------------+
-                           | RESTART the faulting           |
-                           | instruction - now it succeeds  |
-                           +--------------------------------+
-    ```
-    ```
-       The page fault is serviced in this order :
-       1. Trap to the OS ; save the process state.
-       2. Check that the reference is LEGAL ; if not, kill the process.
-       3. Find a free frame , or run the REPLACEMENT ALGORITHM to pick a
-          victim. Write the victim back if it is DIRTY.
-       4. Schedule the disk read and BLOCK the process, so the CPU runs
-          someone else meanwhile.
-       5. Update the page table and the TLB.
-       6. RESTART the faulting instruction.
-    ```
+           valid = 1  ->  the page is in a frame  -> access proceeds
+           valid = 0  ->  the page is on disk     -> PAGE FAULT
+   ```
+   ```
+         Process references a page
+                   |
+                   v
+            +----------------+
+            | Valid bit = 1 ?|
+            +----------------+
+               |          |
+           YES |          | NO
+               v          v
+         +-----------+  +--------------------------+
+         | Access the|  | PAGE FAULT - trap to OS  |
+         | frame     |  +--------------------------+
+         | (done)    |              |
+         +-----------+              v
+                          +--------------------+
+                          | Free frame         |
+                          | available ?        |
+                          +--------------------+
+                             |             |
+                         YES |             | NO
+                             |             v
+                             |   +-----------------------------+
+                             |   | Choose a VICTIM page.       |
+                             |   | If it is DIRTY, write it    |
+                             |   | back to disk first.         |
+                             |   +-----------------------------+
+                             |             |
+                             v             v
+                          +--------------------------------+
+                          | Read the required page from    |
+                          | disk into the frame            |   <- slowest step
+                          +--------------------------------+
+                                        |
+                                        v
+                          +--------------------------------+
+                          | Update the page table,         |
+                          | set valid bit = 1              |
+                          +--------------------------------+
+                                        |
+                                        v
+                          +--------------------------------+
+                          | RESTART the faulting           |
+                          | instruction - now it succeeds  |
+                          +--------------------------------+
+   ```
+   ```
+      The page fault is serviced in this order :
+      1. Trap to the OS ; save the process state.
+      2. Check that the reference is LEGAL ; if not, kill the process.
+      3. Find a free frame , or run the REPLACEMENT ALGORITHM to pick a
+         victim. Write the victim back if it is DIRTY.
+      4. Schedule the disk read and BLOCK the process, so the CPU runs
+         someone else meanwhile.
+      5. Update the page table and the TLB.
+      6. RESTART the faulting instruction.
+   ```
 
-    Advantages
-    - A process `starts faster`, because only the first few pages are loaded.
-    - `Less RAM per process`, so more processes fit — a higher degree of multiprogramming and better CPU utilisation.
-    - Pages that are never used — error handlers, unused features — are `never loaded at all`.
-    - Programs `larger than RAM` can run.
+   Advantages
+   - A process `starts faster`, because only the first few pages are loaded.
+   - `Less RAM per process`, so more processes fit — a higher degree of multiprogramming and better CPU utilisation.
+   - Pages that are never used — error handlers, unused features — are `never loaded at all`.
+   - Programs `larger than RAM` can run.
 
-    The cost
-    ```
-       Effective access time = (1 - p) * ma + p * (page fault time)
+   The cost
+   ```
+      Effective access time = (1 - p) * ma + p * (page fault time)
 
-            ma = 100 ns , fault service = 8 ms , p = fault rate
+           ma = 100 ns , fault service = 8 ms , p = fault rate
 
-       p = 0.001 :
-            EAT = 0.999*100 + 0.001*8,000,000 = 8099.9 ns
-                -> about 80 times slower than plain RAM access
-    ```
-    - So `p` must be extremely small. If processes get fewer frames than their `working sets`, the fault rate stays high and the system `thrashes`.
+      p = 0.001 :
+           EAT = 0.999*100 + 0.001*8,000,000 = 8099.9 ns
+               -> about 80 times slower than plain RAM access
+   ```
+   - So `p` must be extremely small. If processes get fewer frames than their `working sets`, the fault rate stays high and the system `thrashes`.
 
-    - Related term: `pure demand paging` starts a process with `no` pages resident at all, so the very first instruction causes a fault. Real systems soften this with `prepaging` — bringing in a few neighbouring pages at once, since `spatial locality` makes them likely to be needed.
+   - Related term: `pure demand paging` starts a process with `no` pages resident at all, so the very first instruction causes a fault. Real systems soften this with `prepaging` — bringing in a few neighbouring pages at once, since `spatial locality` makes them likely to be needed.
 
    Demand paging
    ![Pages loaded from disk into physical frames only when referenced, with the page table marking which pages are resident](images/paging-working.webp)
@@ -9194,217 +9194,217 @@ Answer: What demand paging is
 14. **In the given example, let us assume the jobs and the memory requirements as the following: Job1=90k, Job2=20k, Job3=50k, Job4=200k. Let the free pace memory allocation blocks are: Block1=50k, Block2=100k, Block3=90k, Block4=200k, Block5=50k.** *[Janata Bank Assistant System Administrator 2021 compact it 939-940 (ET: N/A)]*
 
 Answer: The question gives the data but does not say which allocation strategy to apply, so all three standard strategies are worked out.
-    ```
-       Jobs (in order)   : J1 = 90 K , J2 = 20 K , J3 = 50 K , J4 = 200 K
-       Free blocks       : B1 = 50 K , B2 = 100 K , B3 = 90 K ,
-                           B4 = 200 K , B5 = 50 K
-    ```
+  ```
+     Jobs (in order)   : J1 = 90 K , J2 = 20 K , J3 = 50 K , J4 = 200 K
+     Free blocks       : B1 = 50 K , B2 = 100 K , B3 = 90 K ,
+                         B4 = 200 K , B5 = 50 K
+  ```
 
-    (a) First Fit — take the first block big enough
-    ```
-       J1 = 90 K : B1=50 too small , B2=100 FITS       -> B2 , 10 K left
-       J2 = 20 K : B1=50 FITS                          -> B1 , 30 K left
-       J3 = 50 K : B1 has 30 , B2 has 10 , B3=90 FITS  -> B3 , 40 K left
-       J4 = 200 K: B4=200 FITS                         -> B4 ,  0 K left
+   (a) First Fit — take the first block big enough
+   ```
+      J1 = 90 K : B1=50 too small , B2=100 FITS       -> B2 , 10 K left
+      J2 = 20 K : B1=50 FITS                          -> B1 , 30 K left
+      J3 = 50 K : B1 has 30 , B2 has 10 , B3=90 FITS  -> B3 , 40 K left
+      J4 = 200 K: B4=200 FITS                         -> B4 ,  0 K left
 
-       Result
-       +-------+---------+---------+-------------------+
-       | Block |  Size   |   Job   |  Left over        |
-       +-------+---------+---------+-------------------+
-       |  B1   |   50 K  |   J2    |   30 K            |
-       |  B2   |  100 K  |   J1    |   10 K            |
-       |  B3   |   90 K  |   J3    |   40 K            |
-       |  B4   |  200 K  |   J4    |    0 K            |
-       |  B5   |   50 K  |    -    |   50 K unused     |
-       +-------+---------+---------+-------------------+
+      Result
+      +-------+---------+---------+-------------------+
+      | Block |  Size   |   Job   |  Left over        |
+      +-------+---------+---------+-------------------+
+      |  B1   |   50 K  |   J2    |   30 K            |
+      |  B2   |  100 K  |   J1    |   10 K            |
+      |  B3   |   90 K  |   J3    |   40 K            |
+      |  B4   |  200 K  |   J4    |    0 K            |
+      |  B5   |   50 K  |    -    |   50 K unused     |
+      +-------+---------+---------+-------------------+
 
-       ALL 4 JOBS ALLOCATED.
-       Internal fragmentation = 30 + 10 + 40 + 0 = 80 K
-       Block B5 (50 K) stays completely free.
-    ```
+      ALL 4 JOBS ALLOCATED.
+      Internal fragmentation = 30 + 10 + 40 + 0 = 80 K
+      Block B5 (50 K) stays completely free.
+   ```
 
-    (b) Best Fit — take the smallest block that is big enough
-    ```
-       J1 = 90 K : candidates B2=100 , B3=90 , B4=200 ; smallest = B3=90
-                                                       -> B3 ,  0 K left
-       J2 = 20 K : candidates B1=50 , B2=100 , B4=200 , B5=50 ;
-                   smallest = B1=50 (first of the two 50 K)
-                                                       -> B1 , 30 K left
-       J3 = 50 K : candidates B2=100 , B4=200 , B5=50 ; smallest = B5=50
-                                                       -> B5 ,  0 K left
-       J4 = 200 K: candidates B4=200 ; smallest = B4   -> B4 ,  0 K left
+   (b) Best Fit — take the smallest block that is big enough
+   ```
+      J1 = 90 K : candidates B2=100 , B3=90 , B4=200 ; smallest = B3=90
+                                                      -> B3 ,  0 K left
+      J2 = 20 K : candidates B1=50 , B2=100 , B4=200 , B5=50 ;
+                  smallest = B1=50 (first of the two 50 K)
+                                                      -> B1 , 30 K left
+      J3 = 50 K : candidates B2=100 , B4=200 , B5=50 ; smallest = B5=50
+                                                      -> B5 ,  0 K left
+      J4 = 200 K: candidates B4=200 ; smallest = B4   -> B4 ,  0 K left
 
-       Result
-       +-------+---------+---------+-------------------+
-       | Block |  Size   |   Job   |  Left over        |
-       +-------+---------+---------+-------------------+
-       |  B1   |   50 K  |   J2    |   30 K            |
-       |  B2   |  100 K  |    -    |  100 K unused     |
-       |  B3   |   90 K  |   J1    |    0 K            |
-       |  B4   |  200 K  |   J4    |    0 K            |
-       |  B5   |   50 K  |   J3    |    0 K            |
-       +-------+---------+---------+-------------------+
+      Result
+      +-------+---------+---------+-------------------+
+      | Block |  Size   |   Job   |  Left over        |
+      +-------+---------+---------+-------------------+
+      |  B1   |   50 K  |   J2    |   30 K            |
+      |  B2   |  100 K  |    -    |  100 K unused     |
+      |  B3   |   90 K  |   J1    |    0 K            |
+      |  B4   |  200 K  |   J4    |    0 K            |
+      |  B5   |   50 K  |   J3    |    0 K            |
+      +-------+---------+---------+-------------------+
 
-       ALL 4 JOBS ALLOCATED.
-       Internal fragmentation = 30 K only - the BEST of the three.
-       A whole 100 K block is left free for a future job.
-    ```
+      ALL 4 JOBS ALLOCATED.
+      Internal fragmentation = 30 K only - the BEST of the three.
+      A whole 100 K block is left free for a future job.
+   ```
 
-    (c) Worst Fit — take the largest block available
-    ```
-       J1 = 90 K : largest = B4 = 200        -> B4 , 110 K left
-       J2 = 20 K : largest = B4 rem 110      -> B4 ,  90 K left
-       J3 = 50 K : largest = B2 = 100        -> B2 ,  50 K left
-       J4 = 200 K: available now are
-                   B1=50 , B2 rem 50 , B3=90 , B4 rem 90 , B5=50
-                   the largest is only 90 K  -> J4 CANNOT BE ALLOCATED
+   (c) Worst Fit — take the largest block available
+   ```
+      J1 = 90 K : largest = B4 = 200        -> B4 , 110 K left
+      J2 = 20 K : largest = B4 rem 110      -> B4 ,  90 K left
+      J3 = 50 K : largest = B2 = 100        -> B2 ,  50 K left
+      J4 = 200 K: available now are
+                  B1=50 , B2 rem 50 , B3=90 , B4 rem 90 , B5=50
+                  the largest is only 90 K  -> J4 CANNOT BE ALLOCATED
 
-       Result : only 3 of 4 jobs allocated.  J4 must WAIT.
-    ```
+      Result : only 3 of 4 jobs allocated.  J4 must WAIT.
+   ```
 
-    Comparison
-    ```
-       +------------+----------------+---------------------------+
-       | Strategy   | Jobs placed    | Comment                   |
-       +------------+----------------+---------------------------+
-       | First Fit  | 4 of 4         | Fastest to compute        |
-       | Best Fit   | 4 of 4         | Least waste , 30 K only   |
-       | Worst Fit  | 3 of 4 , J4    | Worst - it broke up the   |
-       |            | fails          | only 200 K block          |
-       +------------+----------------+---------------------------+
-    ```
-    - The lesson this example teaches: `Worst Fit destroyed the one block large enough for the big job`. Best Fit did well here, though it is slower because the whole list must be scanned, and over time it tends to leave many tiny unusable holes. First Fit is the usual choice in practice — nearly as good and much faster.
+   Comparison
+   ```
+      +------------+----------------+---------------------------+
+      | Strategy   | Jobs placed    | Comment                   |
+      +------------+----------------+---------------------------+
+      | First Fit  | 4 of 4         | Fastest to compute        |
+      | Best Fit   | 4 of 4         | Least waste , 30 K only   |
+      | Worst Fit  | 3 of 4 , J4    | Worst - it broke up the   |
+      |            | fails          | only 200 K block          |
+      +------------+----------------+---------------------------+
+   ```
+   - The lesson this example teaches: `Worst Fit destroyed the one block large enough for the big job`. Best Fit did well here, though it is slower because the whole list must be scanned, and over time it tends to leave many tiny unusable holes. First Fit is the usual choice in practice — nearly as good and much faster.
 
 15. **(ক) অপারেটিং সিস্টেম এর ক্ষেত্রে Swapping কী? কোন ক্ষেত্রে এটি ব্যবহৃত হয় লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1094 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What swapping is
-    - `Swapping` is moving a whole process out of RAM to the disk and bringing it back later. The disk area used is called the `swap space` or `backing store`.
-    ```
-       RAM                              DISK (swap space)
-       +-------------+                  +----------------+
-       |  process A  | ---- swap out -->|   process A    |
-       +-------------+                  +----------------+
-       |  process B  | <--- swap in ----|   process C    |
-       +-------------+                  +----------------+
-    ```
-    - `Swap out`: the process's memory image is written to disk and its frames are freed. The process moves to the `suspended` state.
-    - `Swap in`: the image is read back into RAM (not necessarily to the same addresses, which is why run-time relocation is needed) and the process becomes `ready` again.
-    - It is carried out by the `medium-term scheduler`, also called the `swapper`.
+  - `Swapping` is moving a whole process out of RAM to the disk and bringing it back later. The disk area used is called the `swap space` or `backing store`.
+  ```
+     RAM                              DISK (swap space)
+     +-------------+                  +----------------+
+     |  process A  | ---- swap out -->|   process A    |
+     +-------------+                  +----------------+
+     |  process B  | <--- swap in ----|   process C    |
+     +-------------+                  +----------------+
+  ```
+  - `Swap out`: the process's memory image is written to disk and its frames are freed. The process moves to the `suspended` state.
+  - `Swap in`: the image is read back into RAM (not necessarily to the same addresses, which is why run-time relocation is needed) and the process becomes `ready` again.
+  - It is carried out by the `medium-term scheduler`, also called the `swapper`.
 
-    ```
-                         +-----------+
-                         |   READY   |<------------------+
-                         +-----------+                   |
-                           |       ^                     |
-                 dispatch  |       | time slice over     | I/O done
-                           v       |                     |
-                         +-----------+                   |
-                         |  RUNNING  |                   |
-                         +-----------+                   |
-                               |                         |
-                               | I/O request             |
-                               v                         |
-                         +-----------+                   |
-                         |  BLOCKED  |-------------------+
-                         +-----------+
+   ```
+                        +-----------+
+                        |   READY   |<------------------+
+                        +-----------+                   |
+                          |       ^                     |
+                dispatch  |       | time slice over     | I/O done
+                          v       |                     |
+                        +-----------+                   |
+                        |  RUNNING  |                   |
+                        +-----------+                   |
+                              |                         |
+                              | I/O request             |
+                              v                         |
+                        +-----------+                   |
+                        |  BLOCKED  |-------------------+
+                        +-----------+
 
-                     swap out |    ^ swap in
-                              v    |        (medium-term scheduler)
-                         +---------------+
-                         |   SUSPENDED   |
-                         +---------------+
-    ```
+                    swap out |    ^ swap in
+                             v    |        (medium-term scheduler)
+                        +---------------+
+                        |   SUSPENDED   |
+                        +---------------+
+   ```
 
-    Where swapping is used
+   Where swapping is used
 
-    (a) When RAM is short
-    - More processes have been admitted than memory can hold. Swapping one out frees its frames for the others.
+   (a) When RAM is short
+   - More processes have been admitted than memory can hold. Swapping one out frees its frames for the others.
 
-    (b) To stop thrashing
-    ```
-       Too many processes -> each gets fewer frames than its WORKING SET
-       -> page faults explode -> CPU idles.
+   (b) To stop thrashing
+   ```
+      Too many processes -> each gets fewer frames than its WORKING SET
+      -> page faults explode -> CPU idles.
 
-       The cure is to SWAP OUT one or two processes, lowering the degree
-       of multiprogramming so the rest get enough frames.
-    ```
+      The cure is to SWAP OUT one or two processes, lowering the degree
+      of multiprogramming so the rest get enough frames.
+   ```
 
-    (c) To favour a high-priority process
-    - In `roll out, roll in`: a low-priority process is swapped out so an urgent one can be loaded and run at once, then the first is brought back.
+   (c) To favour a high-priority process
+   - In `roll out, roll in`: a low-priority process is swapped out so an urgent one can be loaded and run at once, then the first is brought back.
 
-    (d) When a process is blocked for a long time
-    - A process waiting on slow I/O or user input is not going to run soon, so its frames are better used elsewhere.
+   (d) When a process is blocked for a long time
+   - A process waiting on slow I/O or user input is not going to run soon, so its frames are better used elsewhere.
 
-    (e) In `hibernation`
-    - The whole memory image of the system is written to disk so the machine can be powered off and resume from the same state.
+   (e) In `hibernation`
+   - The whole memory image of the system is written to disk so the machine can be powered off and resume from the same state.
 
-    - Cost: swap time is dominated by transfer time (e.g. a 100MB process at 50MB/s = 4 seconds total) — enormous, so whole-process swapping is rare today. Modern systems swap `pages` instead (`demand paging`), writing out only unused pages; Linux still calls the disk area the `swap partition` but actually pages.
+   - Cost: swap time is dominated by transfer time (e.g. a 100MB process at 50MB/s = 4 seconds total) — enormous, so whole-process swapping is rare today. Modern systems swap `pages` instead (`demand paging`), writing out only unused pages; Linux still calls the disk area the `swap partition` but actually pages.
 
 16. **(a) What do you mean by page table for memory management? Explain with example.** *[BPSC Assistant Programmer (CSE) 2019 compact it 1129 (ET: N/A)]*
 
 Answer: What a page table is
 
-    ![Diagram of address translation showing a logical address split into a page number and an offset, the page number being looked up in the page table to find a frame number, and the frame number combined with the offset to form the physical address, with a Translation Look-aside Buffer caching recent translations](images/page-table-tlb.webp)
+   ![Diagram of address translation showing a logical address split into a page number and an offset, the page number being looked up in the page table to find a frame number, and the frame number combined with the offset to form the physical address, with a Translation Look-aside Buffer caching recent translations](images/page-table-tlb.webp)
 
-    *The offset passes through untouched; only the page number is translated. The TLB sits in front of the page table so that a repeated translation costs no extra memory access at all. (Diagram: GeeksforGeeks, "Paging in Operating System".)*
-    - A `page table` is the data structure the operating system keeps `for each process` to record which `frame` of physical memory holds each of its `pages`. It is the map the MMU uses to turn a virtual address into a physical one.
-    ```
-       One entry per virtual page. The entry holds :
+   *The offset passes through untouched; only the page number is translated. The TLB sits in front of the page table so that a repeated translation costs no extra memory access at all. (Diagram: GeeksforGeeks, "Paging in Operating System".)*
+   - A `page table` is the data structure the operating system keeps `for each process` to record which `frame` of physical memory holds each of its `pages`. It is the map the MMU uses to turn a virtual address into a physical one.
+   ```
+      One entry per virtual page. The entry holds :
 
-            FRAME NUMBER    - where the page actually is in RAM
-            VALID / INVALID - is the page resident ?
-            DIRTY (modify)  - has it been written to ?
-            REFERENCED      - has it been used recently ? (for LRU)
-            PROTECTION      - read / write / execute permissions
-    ```
+           FRAME NUMBER    - where the page actually is in RAM
+           VALID / INVALID - is the page resident ?
+           DIRTY (modify)  - has it been written to ?
+           REFERENCED      - has it been used recently ? (for LRU)
+           PROTECTION      - read / write / execute permissions
+   ```
 
-    How it is used
-    ```
-       virtual address  = [ page number p | offset d ]
-                                    |
-                            page table[p] = f
-                                    |
-       physical address = [ frame number f | offset d ]
+   How it is used
+   ```
+      virtual address  = [ page number p | offset d ]
+                                   |
+                           page table[p] = f
+                                   |
+      physical address = [ frame number f | offset d ]
 
-       The OFFSET is copied through UNCHANGED. Only the page number is
-       translated. The PTBR (page table base register) in the CPU points
-       to the current process's table, and it is reloaded on every
-       context switch.
-    ```
+      The OFFSET is copied through UNCHANGED. Only the page number is
+      translated. The PTBR (page table base register) in the CPU points
+      to the current process's table, and it is reloaded on every
+      context switch.
+   ```
 
-    Example
-    ```
-       Page size = 1 KB = 1024 bytes.  Process P has 4 pages.
+   Example
+   ```
+      Page size = 1 KB = 1024 bytes.  Process P has 4 pages.
 
-       PAGE TABLE of P                      PHYSICAL MEMORY
-       +------+-------+-------+             +---------+ frame 0
-       | page | frame | valid |             | page 2  |
-       +------+-------+-------+             +---------+ frame 1
-       |  0   |   3   |   1   |             |  free   |
-       |  1   |   6   |   1   |             +---------+ frame 2
-       |  2   |   0   |   1   |             |  free   |
-       |  3   |   -   |   0   | on disk     +---------+ frame 3
-       +------+-------+-------+             | page 0  |
-                                            +---------+ ...
-                                            +---------+ frame 6
-                                            | page 1  |
-                                            +---------+
+      PAGE TABLE of P                      PHYSICAL MEMORY
+      +------+-------+-------+             +---------+ frame 0
+      | page | frame | valid |             | page 2  |
+      +------+-------+-------+             +---------+ frame 1
+      |  0   |   3   |   1   |             |  free   |
+      |  1   |   6   |   1   |             +---------+ frame 2
+      |  2   |   0   |   1   |             |  free   |
+      |  3   |   -   |   0   | on disk     +---------+ frame 3
+      +------+-------+-------+             | page 0  |
+                                           +---------+ ...
+                                           +---------+ frame 6
+                                           | page 1  |
+                                           +---------+
 
-       Translate virtual address 1500 :
-            page number = 1500 / 1024 = 1
-            offset      = 1500 % 1024 = 476
-            page table[1] = frame 6 , valid = 1
-            physical address = 6 * 1024 + 476 = 6144 + 476 = 6620
+      Translate virtual address 1500 :
+           page number = 1500 / 1024 = 1
+           offset      = 1500 % 1024 = 476
+           page table[1] = frame 6 , valid = 1
+           physical address = 6 * 1024 + 476 = 6144 + 476 = 6620
 
-       Translate virtual address 3200 :
-            page number = 3200 / 1024 = 3
-            offset      = 3200 % 1024 = 128
-            page table[3] : valid = 0   ->  PAGE FAULT
-            the OS loads page 3 from disk, fills in the frame number,
-            sets valid = 1, and restarts the instruction.
-    ```
+      Translate virtual address 3200 :
+           page number = 3200 / 1024 = 3
+           offset      = 3200 % 1024 = 128
+           page table[3] : valid = 0   ->  PAGE FAULT
+           the OS loads page 3 from disk, fills in the frame number,
+           sets valid = 1, and restarts the instruction.
+   ```
 
-    Two practical problems and fixes: (1) `Speed` — the table is in RAM, so every reference needs two memory accesses; fixed by the `TLB`, a small associative cache of recent translations (≈98% hit ratio). (2) `Size` — a 32-bit space with 4KB pages needs 4MB per process; fixed by `multi-level` page tables (page the page table itself) or an `inverted page table` (one entry per frame, sized by RAM not address space).
+   Two practical problems and fixes: (1) `Speed` — the table is in RAM, so every reference needs two memory accesses; fixed by the `TLB`, a small associative cache of recent translations (≈98% hit ratio). (2) `Size` — a 32-bit space with 4KB pages needs 4MB per process; fixed by `multi-level` page tables (page the page table itself) or an `inverted page table` (one entry per frame, sized by RAM not address space).
 
    What a page table does
    ![A page table translating each logical page number into a physical frame number, with the TLB caching the most recent translations](images/page-table-tlb.webp)
@@ -9415,79 +9415,79 @@ Answer: What a page table is
 
 Answer: Page sizes are always a power of 2 so that the hardware can split a virtual address into a `page number` and an `offset` by `simply cutting the bit string`, with no division or multiplication at all.
 
-    The reason
-    ```
-       If page size = 2^k , then for any virtual address :
+   The reason
+   ```
+      If page size = 2^k , then for any virtual address :
 
-            page number = address / 2^k   =  address >> k   (right shift)
-            offset      = address % 2^k   =  address & (2^k - 1)  (mask)
+           page number = address / 2^k   =  address >> k   (right shift)
+           offset      = address % 2^k   =  address & (2^k - 1)  (mask)
 
-       A shift and a mask are FREE in hardware - they are just wires.
-       No arithmetic circuit is involved.
-    ```
-    ```
-       The address does not even need to be "split" - the SAME BITS ARE
-       ALREADY the page number and the offset :
+      A shift and a mask are FREE in hardware - they are just wires.
+      No arithmetic circuit is involved.
+   ```
+   ```
+      The address does not even need to be "split" - the SAME BITS ARE
+      ALREADY the page number and the offset :
 
-       32-bit address , page size 4 KB = 2^12
+      32-bit address , page size 4 KB = 2^12
 
-       +----------------------------+-------------------+
-       |   page number (20 bits)    |   offset (12)     |
-       +----------------------------+-------------------+
-            bits 31 - 12                 bits 11 - 0
+      +----------------------------+-------------------+
+      |   page number (20 bits)    |   offset (12)     |
+      +----------------------------+-------------------+
+           bits 31 - 12                 bits 11 - 0
 
-       Address 0x00003ABC :
-            offset      = 0xABC   (low 12 bits)
-            page number = 0x00003 (the rest)
-       No calculation was performed.
-    ```
+      Address 0x00003ABC :
+           offset      = 0xABC   (low 12 bits)
+           page number = 0x00003 (the rest)
+      No calculation was performed.
+   ```
 
-    What would happen with a non-power-of-2 size
-    ```
-       Suppose page size = 1000 bytes.
+   What would happen with a non-power-of-2 size
+   ```
+      Suppose page size = 1000 bytes.
 
-            page number = address / 1000     <- an actual DIVISION
-            offset      = address % 1000     <- an actual REMAINDER
+           page number = address / 1000     <- an actual DIVISION
+           offset      = address % 1000     <- an actual REMAINDER
 
-       Integer division needs many clock cycles, and address translation
-       happens on EVERY memory reference - several times per instruction.
-       The CPU would be crippled.
-    ```
+      Integer division needs many clock cycles, and address translation
+      happens on EVERY memory reference - several times per instruction.
+      The CPU would be crippled.
+   ```
 
-    Other benefits that follow
-    ```
-       1. The physical address is built by CONCATENATION, not arithmetic :
-               physical = ( frame number << 12 ) | offset
-          Again just wires - no adder.
+   Other benefits that follow
+   ```
+      1. The physical address is built by CONCATENATION, not arithmetic :
+              physical = ( frame number << 12 ) | offset
+         Again just wires - no adder.
 
-       2. NO WASTED ADDRESSES. With 12 offset bits, all 4096 combinations
-          are legal. With a 1000-byte page, offsets 1000-4095 would be
-          invalid and would need a bounds check.
+      2. NO WASTED ADDRESSES. With 12 offset bits, all 4096 combinations
+         are legal. With a 1000-byte page, offsets 1000-4095 would be
+         invalid and would need a bounds check.
 
-       3. The TLB and page table can be indexed by taking BIT FIELDS
-          directly out of the address.
+      3. The TLB and page table can be indexed by taking BIT FIELDS
+         directly out of the address.
 
-       4. Every page starts on a natural boundary, so the low k bits of a
-          frame's base address are always 0 - useful for ALIGNMENT.
-    ```
+      4. Every page starts on a natural boundary, so the low k bits of a
+         frame's base address are always 0 - useful for ALIGNMENT.
+   ```
 
-    - The same argument explains why `cache block sizes`, `frame sizes`, `disk sector sizes` and `TLB entry counts` are also powers of 2. Common page sizes are `4 KB (2^12)`, `2 MB (2^21)` and `1 GB (2^30)` for huge pages — every one a power of two.
+   - The same argument explains why `cache block sizes`, `frame sizes`, `disk sector sizes` and `TLB entry counts` are also powers of 2. Common page sizes are `4 KB (2^12)`, `2 MB (2^21)` and `1 GB (2^30)` for huge pages — every one a power of two.
 
 18. **What is Thrashing? How does it impact CPU performance and system efficiency?** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 228]]*
 
 Answer:
     Thrashing is a severe operating system degradation state where the system spends substantially more time swapping virtual memory pages between RAM and secondary storage (paging activity) than executing actual user processes.
 
-    Causes of Thrashing:
-    - Occurs when the degree of multiprogramming is excessively high, and the sum of the working sets of all active processes exceeds the total available physical memory frames.
+   Causes of Thrashing:
+   - Occurs when the degree of multiprogramming is excessively high, and the sum of the working sets of all active processes exceeds the total available physical memory frames.
 
-    Impact on CPU Performance & System Efficiency:
-    - CPU Utilization Collapses: Processes frequently encounter page faults, entering wait states for disk I/O. The CPU scheduler perceives low utilization and attempts to introduce more processes, accelerating system collapse.
-    - System Unresponsiveness: Throughput drops near zero, and the system becomes completely frozen or unresponsive.
+   Impact on CPU Performance & System Efficiency:
+   - CPU Utilization Collapses: Processes frequently encounter page faults, entering wait states for disk I/O. The CPU scheduler perceives low utilization and attempts to introduce more processes, accelerating system collapse.
+   - System Unresponsiveness: Throughput drops near zero, and the system becomes completely frozen or unresponsive.
 
-    Prevention Techniques:
-    - Working Set Model: Ensure that a process is allocated sufficient frames to hold its active working set before dispatching.
-    - Page Fault Frequency (PFF): Dynamically monitor page fault rates; allocate frames if PFF is too high, or suspend processes if memory is saturated.
+   Prevention Techniques:
+   - Working Set Model: Ensure that a process is allocated sufficient frames to hold its active working set before dispatching.
+   - Page Fault Frequency (PFF): Dynamically monitor page fault rates; allocate frames if PFF is too high, or suspend processes if memory is saturated.
 
 ## Virtual Memory & Page Replacement (Thrashing) (16)
 
@@ -12098,29 +12098,29 @@ Answer: What a process is
 
 Answer:
 
-    1. 32-bit vs 64-bit Microprocessors:
-    | Feature | 32-bit Microprocessor | 64-bit Microprocessor |
-    |---|---|---|
-    | Memory Addressing | Can address at most $2^{32} = 4\text{ GB}$ RAM | Can theoretically address $2^{64} = 16\text{ Exabytes}$ (Practically up to TBs) |
-    | Data Processing | Processes 32 bits (4 bytes) of data per clock cycle | Processes 64 bits (8 bytes) of data per clock cycle |
-    | Register Width | General-purpose registers are 32 bits wide | General-purpose registers are 64 bits wide |
+   1. 32-bit vs 64-bit Microprocessors:
+   | Feature | 32-bit Microprocessor | 64-bit Microprocessor |
+   |---|---|---|
+   | Memory Addressing | Can address at most $2^{32} = 4\text{ GB}$ RAM | Can theoretically address $2^{64} = 16\text{ Exabytes}$ (Practically up to TBs) |
+   | Data Processing | Processes 32 bits (4 bytes) of data per clock cycle | Processes 64 bits (8 bytes) of data per clock cycle |
+   | Register Width | General-purpose registers are 32 bits wide | General-purpose registers are 64 bits wide |
 
-    2. Difference between Intel Core i3, i5, and i7:
-    | Feature | Core i3 | Core i5 | Core i7 |
-    |---|---|---|---|
-    | Target Segment | Budget & Entry-level | Mainstream / Balanced Performance | High-end / Gaming & Professional Workstation |
-    | Cores / Threads | 4 Cores / 8 Threads | 6 to 14 Cores (Performance + Efficiency cores) | 12 to 20 Cores (High multi-thread throughput) |
-    | Cache Size | 6 MB to 12 MB Smart Cache | 12 MB to 24 MB Smart Cache | 24 MB to 33 MB+ Smart Cache |
-    | Turbo Boost | Basic clock boost | High Turbo Boost frequency | Maximum single-core & all-core Turbo Boost |
+   2. Difference between Intel Core i3, i5, and i7:
+   | Feature | Core i3 | Core i5 | Core i7 |
+   |---|---|---|---|
+   | Target Segment | Budget & Entry-level | Mainstream / Balanced Performance | High-end / Gaming & Professional Workstation |
+   | Cores / Threads | 4 Cores / 8 Threads | 6 to 14 Cores (Performance + Efficiency cores) | 12 to 20 Cores (High multi-thread throughput) |
+   | Cache Size | 6 MB to 12 MB Smart Cache | 12 MB to 24 MB Smart Cache | 24 MB to 33 MB+ Smart Cache |
+   | Turbo Boost | Basic clock boost | High Turbo Boost frequency | Maximum single-core & all-core Turbo Boost |
 
-    3. Configuration of a Modern Latest Laptop:
-    - Processor: Intel Core i7 14th Gen (14700HX) / AMD Ryzen 7 8845HS / Apple M3 Pro
-    - RAM: 16 GB or 32 GB DDR5 (5600 MHz)
-    - Storage: 1 TB PCIe 4.0 NVMe M.2 SSD
-    - Display: 15.6-inch QHD (2560x1440) 165Hz IPS / 120Hz OLED Anti-Glare
-    - Graphics: NVIDIA GeForce RTX 4060 (8GB GDDR6) / Integrated Iris Xe
-    - Connectivity: Wi-Fi 6E / Wi-Fi 7, Bluetooth 5.3, Thunderbolt 4 / USB-C 4.0
-    - Battery & OS: 4-Cell 80Wh Li-ion battery, Windows 11 Pro (64-bit).
+   3. Configuration of a Modern Latest Laptop:
+   - Processor: Intel Core i7 14th Gen (14700HX) / AMD Ryzen 7 8845HS / Apple M3 Pro
+   - RAM: 16 GB or 32 GB DDR5 (5600 MHz)
+   - Storage: 1 TB PCIe 4.0 NVMe M.2 SSD
+   - Display: 15.6-inch QHD (2560x1440) 165Hz IPS / 120Hz OLED Anti-Glare
+   - Graphics: NVIDIA GeForce RTX 4060 (8GB GDDR6) / Integrated Iris Xe
+   - Connectivity: Wi-Fi 6E / Wi-Fi 7, Bluetooth 5.3, Thunderbolt 4 / USB-C 4.0
+   - Battery & OS: 4-Cell 80Wh Li-ion battery, Windows 11 Pro (64-bit).
 
 3. **Computer A has a 2 GHz processor and takes 250 picoseconds to execute a single instruction, while Computer B has a 2.5 GHz processor and takes 500 picoseconds per instruction. Which computer is faster?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 437]]*
 
@@ -12984,16 +12984,16 @@ Answer:
 Answer:
     A Deadlock is a situation where two or more concurrent transactions are in a simultaneous circular wait, each holding a lock on a data item that the other requires.
 
-    Three Primary Techniques to Control Deadlocks:
-    - 1. Deadlock Prevention (Timestamp Schemes):
-      - Enforces protocols before transaction execution so a deadlock state can never occur.
-      - Wait-Die Scheme (Non-preemptive): If an older transaction requests a resource held by a younger one, it waits; if a younger transaction requests a resource from an older one, the younger transaction dies (rolls back).
-      - Wound-Wait Scheme (Preemptive): If an older transaction requests a resource from a younger one, the older transaction preempts ("wounds") the younger one; if younger requests from older, younger waits.
-    - 2. Deadlock Detection:
-      - Allows deadlocks to occur, periodically constructing a directed Wait-For Graph (WFG) where vertices represent active transactions and edges represent lock requests.
-      - A cycle in the Wait-For Graph indicates a deadlock.
-    - 3. Deadlock Recovery:
-      - Once a cycle is detected, the DBMS initiates recovery by selecting a victim transaction (based on lowest rollback cost/work done), rolling it back to a previous checkpoint, and releasing its held locks to let others proceed.
+   Three Primary Techniques to Control Deadlocks:
+   - 1. Deadlock Prevention (Timestamp Schemes):
+     - Enforces protocols before transaction execution so a deadlock state can never occur.
+     - Wait-Die Scheme (Non-preemptive): If an older transaction requests a resource held by a younger one, it waits; if a younger transaction requests a resource from an older one, the younger transaction dies (rolls back).
+     - Wound-Wait Scheme (Preemptive): If an older transaction requests a resource from a younger one, the older transaction preempts ("wounds") the younger one; if younger requests from older, younger waits.
+   - 2. Deadlock Detection:
+     - Allows deadlocks to occur, periodically constructing a directed Wait-For Graph (WFG) where vertices represent active transactions and edges represent lock requests.
+     - A cycle in the Wait-For Graph indicates a deadlock.
+   - 3. Deadlock Recovery:
+     - Once a cycle is detected, the DBMS initiates recovery by selecting a victim transaction (based on lowest rollback cost/work done), rolling it back to a previous checkpoint, and releasing its held locks to let others proceed.
 
 2. **What are the four necessary conditions for a deadlock to occur?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 439]]*
 

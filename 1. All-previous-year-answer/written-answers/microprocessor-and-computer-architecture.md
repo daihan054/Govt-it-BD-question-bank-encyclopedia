@@ -179,47 +179,47 @@ Answer: (Answered in English, as required for IT topics.) A `microprocessor` con
 
 Answer: A `microprocessor` contains only the CPU — the ALU, control unit and registers. A `microcontroller` contains the CPU together with memory, I/O ports and timers on the same chip.
 
-    Microprocessor
-    - RAM, ROM, I/O ports and timers must all be added as separate chips on the board.
-    - General purpose: it runs an operating system and any program loaded into it, so it needs large memory and a high clock speed.
-    - Examples: Intel 8085, 8086, Core i7, AMD Ryzen.
+   Microprocessor
+   - RAM, ROM, I/O ports and timers must all be added as separate chips on the board.
+   - General purpose: it runs an operating system and any program loaded into it, so it needs large memory and a high clock speed.
+   - Examples: Intel 8085, 8086, Core i7, AMD Ryzen.
 
-    Microcontroller
-    - A complete small computer on one chip — CPU, RAM, Flash, I/O ports, timers, ADC and serial interfaces.
-    - Built for one dedicated embedded task, running a single fixed program.
-    - Examples: Intel 8051, ATmega328, PIC, ARM Cortex-M, ESP32.
+   Microcontroller
+   - A complete small computer on one chip — CPU, RAM, Flash, I/O ports, timers, ADC and serial interfaces.
+   - Built for one dedicated embedded task, running a single fixed program.
+   - Examples: Intel 8051, ATmega328, PIC, ARM Cortex-M, ESP32.
 
-    ```
-       Microprocessor system              Microcontroller
-       +-------+  +-----+  +-----+        +----------------------+
-       |  CPU  |--| RAM |--| ROM |        | CPU + RAM + ROM      |
-       +-------+  +-----+  +-----+        | + I/O + Timer + ADC  |
-           |         |        |           +----------------------+
-       +-------+  +-------+                  all on ONE chip
-       |  I/O  |  | Timer |
-       +-------+  +-------+
-    ```
+   ```
+      Microprocessor system              Microcontroller
+      +-------+  +-----+  +-----+        +----------------------+
+      |  CPU  |--| RAM |--| ROM |        | CPU + RAM + ROM      |
+      +-------+  +-----+  +-----+        | + I/O + Timer + ADC  |
+          |         |        |           +----------------------+
+      +-------+  +-------+                  all on ONE chip
+      |  I/O  |  | Timer |
+      +-------+  +-------+
+   ```
 
-    Difference
+   Difference
 
-    | Point | Microprocessor | Microcontroller |
-    |---|---|---|
-    | Contents | CPU only | CPU + RAM + ROM + I/O + timers |
-    | External components | Many required | Few or none |
-    | System cost | High | Low |
-    | Board size | Large | Very small |
-    | Power consumption | Watts | Milliwatts |
-    | Clock speed | GHz | MHz |
-    | Memory | Gigabytes | Kilobytes |
-    | Architecture | Von Neumann | Harvard |
-    | Instruction set | Usually CISC | Usually RISC |
-    | Buses | Brought out to pins | Internal |
-    | Real-time response | Not guaranteed | Precise and predictable |
-    | Operating system | Windows, Linux | Bare metal or an RTOS |
-    | Purpose | General purpose | One dedicated task |
-    | Used in | PC, laptop, server | Washing machine, car ECU, IoT device |
+   | Point | Microprocessor | Microcontroller |
+   |---|---|---|
+   | Contents | CPU only | CPU + RAM + ROM + I/O + timers |
+   | External components | Many required | Few or none |
+   | System cost | High | Low |
+   | Board size | Large | Very small |
+   | Power consumption | Watts | Milliwatts |
+   | Clock speed | GHz | MHz |
+   | Memory | Gigabytes | Kilobytes |
+   | Architecture | Von Neumann | Harvard |
+   | Instruction set | Usually CISC | Usually RISC |
+   | Buses | Brought out to pins | Internal |
+   | Real-time response | Not guaranteed | Precise and predictable |
+   | Operating system | Windows, Linux | Bare metal or an RTOS |
+   | Purpose | General purpose | One dedicated task |
+   | Used in | PC, laptop, server | Washing machine, car ECU, IoT device |
 
-    - The clearest one-line statement: a `microprocessor is the brain alone and needs a body built around it`; a `microcontroller is brain plus body already on a single chip`.
+   - The clearest one-line statement: a `microprocessor is the brain alone and needs a body built around it`; a `microcontroller is brain plus body already on a single chip`.
 
    Separate chips or one chip
    ![The components of a computer system — CPU, memory and I/O — joined by buses](images/computer-components-gfg.webp)
@@ -230,124 +230,124 @@ Answer: A `microprocessor` contains only the CPU — the ALU, control unit and r
 
 Answer: (Answered in English, as required for IT topics.) The hardware differences all follow from one fact: a `microprocessor` is only a CPU, while a `microcontroller` has the CPU plus memory, I/O and timers on the same chip.
 
-    1. What is inside the chip
-    ```
-       Microprocessor : ALU + control unit + registers only
+   1. What is inside the chip
+   ```
+      Microprocessor : ALU + control unit + registers only
 
-       Microcontroller: ALU + control unit + registers
-                        + RAM
-                        + ROM / Flash program memory
-                        + I/O ports
-                        + timers and counters
-                        + ADC / DAC
-                        + serial interfaces (UART, SPI, I2C)
-                        + interrupt controller and watchdog timer
-    ```
+      Microcontroller: ALU + control unit + registers
+                       + RAM
+                       + ROM / Flash program memory
+                       + I/O ports
+                       + timers and counters
+                       + ADC / DAC
+                       + serial interfaces (UART, SPI, I2C)
+                       + interrupt controller and watchdog timer
+   ```
 
-    2. External components needed
-    - A microprocessor system needs separate RAM chips, ROM chips, an I/O interface such as the 8255, a timer such as the 8253 and an address decoder. The board is large and has many chips.
-    - A microcontroller usually needs nothing more than a crystal, a few capacitors and a power supply.
+   2. External components needed
+   - A microprocessor system needs separate RAM chips, ROM chips, an I/O interface such as the 8255, a timer such as the 8253 and an address decoder. The board is large and has many chips.
+   - A microcontroller usually needs nothing more than a crystal, a few capacitors and a power supply.
 
-    3. Bus structure
-    - A microprocessor brings its `address, data and control buses out to the pins`, because it must reach external memory. Many pins are therefore taken up by buses.
-    - A microcontroller keeps its buses `inside the chip`, so almost all its pins are available as general-purpose I/O.
+   3. Bus structure
+   - A microprocessor brings its `address, data and control buses out to the pins`, because it must reach external memory. Many pins are therefore taken up by buses.
+   - A microcontroller keeps its buses `inside the chip`, so almost all its pins are available as general-purpose I/O.
 
-    4. Memory architecture
-    ```
-       Microprocessor : von Neumann - one memory holds both code and data
-       Microcontroller: Harvard - separate program and data memory, with
-                        separate buses, so an instruction and its data can be
-                        fetched in the same cycle
-    ```
+   4. Memory architecture
+   ```
+      Microprocessor : von Neumann - one memory holds both code and data
+      Microcontroller: Harvard - separate program and data memory, with
+                       separate buses, so an instruction and its data can be
+                       fetched in the same cycle
+   ```
 
-    5. Memory size
-    ```
-       Microprocessor : gigabytes of external RAM
-       Microcontroller: kilobytes of on-chip RAM (a few hundred bytes to 512 KB)
-    ```
+   5. Memory size
+   ```
+      Microprocessor : gigabytes of external RAM
+      Microcontroller: kilobytes of on-chip RAM (a few hundred bytes to 512 KB)
+   ```
 
-    6. Clock speed and power
-    ```
-       Microprocessor : GHz , watts , needs a heat sink and a fan
-       Microcontroller: MHz , milliwatts , no cooling at all, and sleep modes
-                        down to microamperes
-    ```
+   6. Clock speed and power
+   ```
+      Microprocessor : GHz , watts , needs a heat sink and a fan
+      Microcontroller: MHz , milliwatts , no cooling at all, and sleep modes
+                       down to microamperes
+   ```
 
-    7. Pin count and package
-    - A microprocessor has hundreds or thousands of pins in a large LGA or BGA package that must sit in a socket.
-    - A microcontroller may have 8 to 100 pins in a small DIP or QFP package soldered straight to the board.
+   7. Pin count and package
+   - A microprocessor has hundreds or thousands of pins in a large LGA or BGA package that must sit in a socket.
+   - A microcontroller may have 8 to 100 pins in a small DIP or QFP package soldered straight to the board.
 
-    8. Cost and board size
-    ```
-       Microprocessor system : expensive, large multi-chip board
-       Microcontroller       : a few dollars or less, a board the size of a stamp
-    ```
+   8. Cost and board size
+   ```
+      Microprocessor system : expensive, large multi-chip board
+      Microcontroller       : a few dollars or less, a board the size of a stamp
+   ```
 
-    Summary
+   Summary
 
-    | Hardware point | Microprocessor | Microcontroller |
-    |---|---|---|
-    | On-chip memory | None | RAM + Flash/ROM |
-    | On-chip I/O ports | None | Yes, several |
-    | On-chip timers, ADC | None | Yes |
-    | Buses | Brought out to pins | Internal |
-    | Architecture | Von Neumann | Harvard |
-    | External chips needed | Many | Few or none |
-    | Pins usable as I/O | Very few | Almost all |
-    | Clock | GHz | MHz |
-    | Power | Watts | Milliwatts |
-    | Cooling | Heat sink and fan | None |
-    | Board size | Large | Very small |
-    | Cost of the system | High | Low |
-    | Examples | Intel Core i7, 8086 | 8051, ATmega328, PIC, ARM Cortex-M |
+   | Hardware point | Microprocessor | Microcontroller |
+   |---|---|---|
+   | On-chip memory | None | RAM + Flash/ROM |
+   | On-chip I/O ports | None | Yes, several |
+   | On-chip timers, ADC | None | Yes |
+   | Buses | Brought out to pins | Internal |
+   | Architecture | Von Neumann | Harvard |
+   | External chips needed | Many | Few or none |
+   | Pins usable as I/O | Very few | Almost all |
+   | Clock | GHz | MHz |
+   | Power | Watts | Milliwatts |
+   | Cooling | Heat sink and fan | None |
+   | Board size | Large | Very small |
+   | Cost of the system | High | Low |
+   | Examples | Intel Core i7, 8086 | 8051, ATmega328, PIC, ARM Cortex-M |
 
-    - One line for the exam: the microprocessor is `a CPU that needs a system built around it`, and the microcontroller is `a whole system already on one chip`.
+   - One line for the exam: the microprocessor is `a CPU that needs a system built around it`, and the microcontroller is `a whole system already on one chip`.
 
 6. **Difference between microprocessor and micro-controller.** *[Multiple Ministry Assistant Programmer 2017 compact it 1233 (ET: N/A)]*
 
 Answer: A `microprocessor` contains only the CPU — the ALU, control unit and registers. A `microcontroller` contains the CPU together with memory, I/O ports and timers on the same chip.
 
-    Microprocessor
-    - RAM, ROM, I/O ports and timers must all be added as separate chips on the board.
-    - General purpose: it runs an operating system and any program loaded into it, so it needs large memory and a high clock speed.
-    - Examples: Intel 8085, 8086, Core i7, AMD Ryzen.
+   Microprocessor
+   - RAM, ROM, I/O ports and timers must all be added as separate chips on the board.
+   - General purpose: it runs an operating system and any program loaded into it, so it needs large memory and a high clock speed.
+   - Examples: Intel 8085, 8086, Core i7, AMD Ryzen.
 
-    Microcontroller
-    - A complete small computer on one chip — CPU, RAM, Flash, I/O ports, timers, ADC and serial interfaces.
-    - Built for one dedicated embedded task, running a single fixed program.
-    - Examples: Intel 8051, ATmega328, PIC, ARM Cortex-M, ESP32.
+   Microcontroller
+   - A complete small computer on one chip — CPU, RAM, Flash, I/O ports, timers, ADC and serial interfaces.
+   - Built for one dedicated embedded task, running a single fixed program.
+   - Examples: Intel 8051, ATmega328, PIC, ARM Cortex-M, ESP32.
 
-    ```
-       Microprocessor system              Microcontroller
-       +-------+  +-----+  +-----+        +----------------------+
-       |  CPU  |--| RAM |--| ROM |        | CPU + RAM + ROM      |
-       +-------+  +-----+  +-----+        | + I/O + Timer + ADC  |
-           |         |        |           +----------------------+
-       +-------+  +-------+                  all on ONE chip
-       |  I/O  |  | Timer |
-       +-------+  +-------+
-    ```
+   ```
+      Microprocessor system              Microcontroller
+      +-------+  +-----+  +-----+        +----------------------+
+      |  CPU  |--| RAM |--| ROM |        | CPU + RAM + ROM      |
+      +-------+  +-----+  +-----+        | + I/O + Timer + ADC  |
+          |         |        |           +----------------------+
+      +-------+  +-------+                  all on ONE chip
+      |  I/O  |  | Timer |
+      +-------+  +-------+
+   ```
 
-    Difference
+   Difference
 
-    | Point | Microprocessor | Microcontroller |
-    |---|---|---|
-    | Contents | CPU only | CPU + RAM + ROM + I/O + timers |
-    | External components | Many required | Few or none |
-    | System cost | High | Low |
-    | Board size | Large | Very small |
-    | Power consumption | Watts | Milliwatts |
-    | Clock speed | GHz | MHz |
-    | Memory | Gigabytes | Kilobytes |
-    | Architecture | Von Neumann | Harvard |
-    | Instruction set | Usually CISC | Usually RISC |
-    | Buses | Brought out to pins | Internal |
-    | Real-time response | Not guaranteed | Precise and predictable |
-    | Operating system | Windows, Linux | Bare metal or an RTOS |
-    | Purpose | General purpose | One dedicated task |
-    | Used in | PC, laptop, server | Washing machine, car ECU, IoT device |
+   | Point | Microprocessor | Microcontroller |
+   |---|---|---|
+   | Contents | CPU only | CPU + RAM + ROM + I/O + timers |
+   | External components | Many required | Few or none |
+   | System cost | High | Low |
+   | Board size | Large | Very small |
+   | Power consumption | Watts | Milliwatts |
+   | Clock speed | GHz | MHz |
+   | Memory | Gigabytes | Kilobytes |
+   | Architecture | Von Neumann | Harvard |
+   | Instruction set | Usually CISC | Usually RISC |
+   | Buses | Brought out to pins | Internal |
+   | Real-time response | Not guaranteed | Precise and predictable |
+   | Operating system | Windows, Linux | Bare metal or an RTOS |
+   | Purpose | General purpose | One dedicated task |
+   | Used in | PC, laptop, server | Washing machine, car ECU, IoT device |
 
-    - The clearest one-line statement: a `microprocessor is the brain alone and needs a body built around it`; a `microcontroller is brain plus body already on a single chip`.
+   - The clearest one-line statement: a `microprocessor is the brain alone and needs a body built around it`; a `microcontroller is brain plus body already on a single chip`.
 
 ### Registers & Flag Register (6)
 
@@ -355,66 +355,66 @@ Answer: A `microprocessor` contains only the CPU — the ALU, control unit and r
 
 Answer: (Answered in English, as required for IT topics.) A `flag register` is a special register in which each bit is a single-bit indicator that records something about the result of the last operation, or controls how the processor behaves. Later instructions test these bits to make decisions, which is how conditional jumps and loops work.
 
-    The 8086 flag register is `16 bits` wide, of which `9 bits` are used — `6 status flags` and `3 control flags`. The rest are undefined.
-    ```
-       15 14 13 12 11 10  9  8  7  6  5  4  3  2  1  0
-        -  -  -  -  OF DF IF TF SF ZF  - AF  - PF  - CF
-                    |  |  |  |
-                    |  +--+--+---- control flags
-                    +------------- status (overflow)
-    ```
+   The 8086 flag register is `16 bits` wide, of which `9 bits` are used — `6 status flags` and `3 control flags`. The rest are undefined.
+   ```
+      15 14 13 12 11 10  9  8  7  6  5  4  3  2  1  0
+       -  -  -  -  OF DF IF TF SF ZF  - AF  - PF  - CF
+                   |  |  |  |
+                   |  +--+--+---- control flags
+                   +------------- status (overflow)
+   ```
 
-    Status flags — set by the ALU after an operation
-    ```
-       CF (Carry)     : a carry out of, or borrow into, the most significant bit
-       PF (Parity)    : 1 if the low byte of the result has an EVEN number of 1s
-       AF (Auxiliary) : a carry from bit 3 to bit 4, used in BCD arithmetic
-       ZF (Zero)      : 1 if the result is zero
-       SF (Sign)      : copies the MSB; 1 means a negative result
-       OF (Overflow)  : 1 if a signed result is out of range
-    ```
+   Status flags — set by the ALU after an operation
+   ```
+      CF (Carry)     : a carry out of, or borrow into, the most significant bit
+      PF (Parity)    : 1 if the low byte of the result has an EVEN number of 1s
+      AF (Auxiliary) : a carry from bit 3 to bit 4, used in BCD arithmetic
+      ZF (Zero)      : 1 if the result is zero
+      SF (Sign)      : copies the MSB; 1 means a negative result
+      OF (Overflow)  : 1 if a signed result is out of range
+   ```
 
-    Control flags — set and cleared by the programmer to control the CPU
-    - These three do not report a result; they change how the processor behaves.
+   Control flags — set and cleared by the programmer to control the CPU
+   - These three do not report a result; they change how the processor behaves.
 
-    `TF — Trap Flag (bit 8)`
-    ```
-       TF = 1  ->  the CPU executes ONE instruction and then generates
-                   an internal type-1 interrupt (single-step mode)
-       TF = 0  ->  normal continuous execution
-    ```
-    - Purpose: `debugging`. With TF set, a debugger regains control after every single instruction, so the programmer can inspect the registers step by step. This is exactly how a single-step debugger works.
-    - It cannot be set by a direct instruction; it is changed by pushing the flags, modifying the bit and popping them back.
+   `TF — Trap Flag (bit 8)`
+   ```
+      TF = 1  ->  the CPU executes ONE instruction and then generates
+                  an internal type-1 interrupt (single-step mode)
+      TF = 0  ->  normal continuous execution
+   ```
+   - Purpose: `debugging`. With TF set, a debugger regains control after every single instruction, so the programmer can inspect the registers step by step. This is exactly how a single-step debugger works.
+   - It cannot be set by a direct instruction; it is changed by pushing the flags, modifying the bit and popping them back.
 
-    `IF — Interrupt Flag (bit 9)`
-    ```
-       IF = 1  ->  the CPU RECOGNISES maskable interrupts on the INTR pin
-       IF = 0  ->  maskable interrupts are IGNORED
+   `IF — Interrupt Flag (bit 9)`
+   ```
+      IF = 1  ->  the CPU RECOGNISES maskable interrupts on the INTR pin
+      IF = 0  ->  maskable interrupts are IGNORED
 
-       Instructions :  STI  sets IF = 1     CLI  clears IF = 0
-    ```
-    - Purpose: to protect a `critical section` of code from being interrupted. A routine that is updating a shared data structure clears IF, finishes the update and sets it again.
-    - It has no effect on the `NMI` (non-maskable interrupt) or on software interrupts — those always get through.
+      Instructions :  STI  sets IF = 1     CLI  clears IF = 0
+   ```
+   - Purpose: to protect a `critical section` of code from being interrupted. A routine that is updating a shared data structure clears IF, finishes the update and sets it again.
+   - It has no effect on the `NMI` (non-maskable interrupt) or on software interrupts — those always get through.
 
-    `DF — Direction Flag (bit 10)`
-    ```
-       DF = 0  ->  string operations move FORWARD; SI and DI are AUTO-INCREMENTED
-       DF = 1  ->  string operations move BACKWARD; SI and DI are AUTO-DECREMENTED
+   `DF — Direction Flag (bit 10)`
+   ```
+      DF = 0  ->  string operations move FORWARD; SI and DI are AUTO-INCREMENTED
+      DF = 1  ->  string operations move BACKWARD; SI and DI are AUTO-DECREMENTED
 
-       Instructions :  CLD  clears DF = 0     STD  sets DF = 1
-    ```
-    - Purpose: it controls the direction of the string instructions `MOVS, LODS, STOS, CMPS, SCAS`.
-    - It matters when copying `overlapping` memory blocks: copying forward would overwrite bytes that have not yet been read, so the copy is made backward instead.
+      Instructions :  CLD  clears DF = 0     STD  sets DF = 1
+   ```
+   - Purpose: it controls the direction of the string instructions `MOVS, LODS, STOS, CMPS, SCAS`.
+   - It matters when copying `overlapping` memory blocks: copying forward would overwrite bytes that have not yet been read, so the copy is made backward instead.
 
-    Summary of the three control flags
+   Summary of the three control flags
 
-    | Flag | Bit | Set / clear by | Purpose |
-    |---|---|---|---|
-    | TF (Trap) | 8 | Via the stack | Single-step execution for debugging |
-    | IF (Interrupt) | 9 | `STI` / `CLI` | Enable or disable maskable interrupts |
-    | DF (Direction) | 10 | `STD` / `CLD` | Direction of string operations |
+   | Flag | Bit | Set / clear by | Purpose |
+   |---|---|---|---|
+   | TF (Trap) | 8 | Via the stack | Single-step execution for debugging |
+   | IF (Interrupt) | 9 | `STI` / `CLI` | Enable or disable maskable interrupts |
+   | DF (Direction) | 10 | `STD` / `CLD` | Direction of string operations |
 
-    - The essential distinction to state: `status flags are set BY the processor to report a result; control flags are set BY the programmer to control the processor.`
+   - The essential distinction to state: `status flags are set BY the processor to report a result; control flags are set BY the programmer to control the processor.`
 
    Flag Register কোথায় থাকে
    ![The 8086 architecture with the Execution Unit containing the ALU, the general-purpose registers and the flag register that records the status of each operation](images/8086-architecture-gfg.jpg)
@@ -425,255 +425,255 @@ Answer: (Answered in English, as required for IT topics.) A `flag register` is a
 
 Answer: A `register` is a very small, very fast storage location inside the CPU, used to hold data, addresses and instructions while they are being processed. Registers are the fastest storage in the whole machine, faster even than cache.
 
-    Four main types
+   Four main types
 
-    1. Data registers (general-purpose registers)
-    - Hold the operands and the results of arithmetic and logical operations.
-    - The `accumulator (AX)` is the principal one: the ALU takes one operand from it and usually places the result back in it.
-    - In the 8086 these are `AX, BX, CX, DX`, each of which can be used as two 8-bit halves (AH/AL, BH/BL and so on).
-    ```
-       AX : accumulator, used in arithmetic and I/O
-       BX : base register, holds a base address
-       CX : counter, used automatically by loops and string instructions
-       DX : data register, holds the high word in multiply and divide
-    ```
+   1. Data registers (general-purpose registers)
+   - Hold the operands and the results of arithmetic and logical operations.
+   - The `accumulator (AX)` is the principal one: the ALU takes one operand from it and usually places the result back in it.
+   - In the 8086 these are `AX, BX, CX, DX`, each of which can be used as two 8-bit halves (AH/AL, BH/BL and so on).
+   ```
+      AX : accumulator, used in arithmetic and I/O
+      BX : base register, holds a base address
+      CX : counter, used automatically by loops and string instructions
+      DX : data register, holds the high word in multiply and divide
+   ```
 
-    2. Address registers
-    - Hold memory addresses rather than data.
-    ```
-       Program Counter (PC) / Instruction Pointer (IP)
-            holds the address of the NEXT instruction to be fetched;
-            incremented automatically, changed by a jump or a call
+   2. Address registers
+   - Hold memory addresses rather than data.
+   ```
+      Program Counter (PC) / Instruction Pointer (IP)
+           holds the address of the NEXT instruction to be fetched;
+           incremented automatically, changed by a jump or a call
 
-       Memory Address Register (MAR)
-            holds the address currently placed on the address bus
+      Memory Address Register (MAR)
+           holds the address currently placed on the address bus
 
-       Stack Pointer (SP)
-            points to the top of the stack, used by PUSH, POP, CALL and RET
+      Stack Pointer (SP)
+           points to the top of the stack, used by PUSH, POP, CALL and RET
 
-       Base Pointer (BP), Source Index (SI), Destination Index (DI)
-            used for indexed and based addressing, and by string instructions
+      Base Pointer (BP), Source Index (SI), Destination Index (DI)
+           used for indexed and based addressing, and by string instructions
 
-       Segment registers (CS, DS, SS, ES in the 8086)
-            hold the base of the code, data, stack and extra segments
-    ```
+      Segment registers (CS, DS, SS, ES in the 8086)
+           hold the base of the code, data, stack and extra segments
+   ```
 
-    3. Instruction register (IR)
-    - Holds the instruction that has just been fetched, while the control unit decodes it. The programmer cannot access it.
-    - The `Memory Data Register (MDR)` or Memory Buffer Register works with it, holding the data being read from or written to memory.
+   3. Instruction register (IR)
+   - Holds the instruction that has just been fetched, while the control unit decodes it. The programmer cannot access it.
+   - The `Memory Data Register (MDR)` or Memory Buffer Register works with it, holding the data being read from or written to memory.
 
-    4. Status register (flag register / PSW)
-    - Each bit records a fact about the last operation, or controls the processor.
-    ```
-       Status flags : Z (zero) , C (carry) , S (sign) , O (overflow) ,
-                      P (parity) , A (auxiliary carry)
+   4. Status register (flag register / PSW)
+   - Each bit records a fact about the last operation, or controls the processor.
+   ```
+      Status flags : Z (zero) , C (carry) , S (sign) , O (overflow) ,
+                     P (parity) , A (auxiliary carry)
 
-       Control flags: I (interrupt enable) , D (direction) , T (trap)
-    ```
-    - Conditional jumps test these bits, which is how `if` statements and loops are implemented in machine code.
+      Control flags: I (interrupt enable) , D (direction) , T (trap)
+   ```
+   - Conditional jumps test these bits, which is how `if` statements and loops are implemented in machine code.
 
-    Summary
+   Summary
 
-    | Type | Purpose | Examples |
-    |---|---|---|
-    | Data register | Hold operands and results | AX, BX, CX, DX, accumulator |
-    | Address register | Hold memory addresses | PC/IP, MAR, SP, BP, SI, DI |
-    | Instruction register | Hold the instruction being decoded | IR, MDR |
-    | Status register | Record flags and control the CPU | Flag register, PSW |
+   | Type | Purpose | Examples |
+   |---|---|---|
+   | Data register | Hold operands and results | AX, BX, CX, DX, accumulator |
+   | Address register | Hold memory addresses | PC/IP, MAR, SP, BP, SI, DI |
+   | Instruction register | Hold the instruction being decoded | IR, MDR |
+   | Status register | Record flags and control the CPU | Flag register, PSW |
 
-    - Why registers matter to speed: a register access takes about `one clock cycle`, an L1 cache hit about 4, and a main-memory access more than 200. That is why compilers work so hard to keep the values a program uses most often in registers.
+   - Why registers matter to speed: a register access takes about `one clock cycle`, an L1 cache hit about 4, and a main-memory access more than 200. That is why compilers work so hard to keep the values a program uses most often in registers.
 
 3. **When does the parity bit occur in the microprocessors? What does it do?** *[SGFL Assistant General Engineer 2021 compact it 937 (ET: BUET)]*
 
 Answer: The `parity bit` (PF) is one of the status flags in the flag register. It reports whether the result of the last operation contains an `even` or an `odd` number of 1 bits.
 
-    When it is set
-    - After every `arithmetic or logical` operation performed by the ALU — ADD, SUB, AND, OR, XOR, CMP, INC, DEC and so on. It is not set by data-move instructions such as `MOV`.
-    ```
-       PF = 1  ->  the result has an EVEN number of 1 bits    (even parity)
-       PF = 0  ->  the result has an ODD  number of 1 bits    (odd parity)
-    ```
-    - In the Intel 8086 and 8085, the parity flag looks only at the `low-order 8 bits` of the result, even when the operation is 16-bit. This is a detail examiners like.
+   When it is set
+   - After every `arithmetic or logical` operation performed by the ALU — ADD, SUB, AND, OR, XOR, CMP, INC, DEC and so on. It is not set by data-move instructions such as `MOV`.
+   ```
+      PF = 1  ->  the result has an EVEN number of 1 bits    (even parity)
+      PF = 0  ->  the result has an ODD  number of 1 bits    (odd parity)
+   ```
+   - In the Intel 8086 and 8085, the parity flag looks only at the `low-order 8 bits` of the result, even when the operation is 16-bit. This is a detail examiners like.
 
-    Examples
-    ```
-       Result = 0000 0011   ->  two 1s   -> even -> PF = 1
-       Result = 0000 0111   ->  three 1s -> odd  -> PF = 0
-       Result = 1010 1010   ->  four 1s  -> even -> PF = 1
-       Result = 0000 0000   ->  zero 1s  -> even -> PF = 1  (and ZF = 1 too)
-    ```
+   Examples
+   ```
+      Result = 0000 0011   ->  two 1s   -> even -> PF = 1
+      Result = 0000 0111   ->  three 1s -> odd  -> PF = 0
+      Result = 1010 1010   ->  four 1s  -> even -> PF = 1
+      Result = 0000 0000   ->  zero 1s  -> even -> PF = 1  (and ZF = 1 too)
+   ```
 
-    What it does
-    - `Error detection in data communication.` The processor computes the parity of a byte and appends it as a ninth bit before transmitting. The receiver recomputes it; a mismatch means the byte was corrupted in transit. This is the classic use, in serial ports and modems.
-    - `Memory error checking.` Parity RAM stores one extra bit per byte, and the memory controller checks it on every read. A parity error signals corrupted memory.
-    - `Conditional branching.` The programmer can test it directly:
-    ```
-       JP  / JPE   jump if parity even  (PF = 1)
-       JNP / JPO   jump if parity odd   (PF = 0)
-    ```
-    - `Counting bits` — used in some algorithms as a fast way to know the parity of a byte without counting manually.
+   What it does
+   - `Error detection in data communication.` The processor computes the parity of a byte and appends it as a ninth bit before transmitting. The receiver recomputes it; a mismatch means the byte was corrupted in transit. This is the classic use, in serial ports and modems.
+   - `Memory error checking.` Parity RAM stores one extra bit per byte, and the memory controller checks it on every read. A parity error signals corrupted memory.
+   - `Conditional branching.` The programmer can test it directly:
+   ```
+      JP  / JPE   jump if parity even  (PF = 1)
+      JNP / JPO   jump if parity odd   (PF = 0)
+   ```
+   - `Counting bits` — used in some algorithms as a fast way to know the parity of a byte without counting manually.
 
-    How it is generated in hardware
-    - By XOR-ing all the bits of the result together. An even number of 1s gives 0 from the XOR chain, which is inverted to give PF = 1.
-    ```
-       D7 --|\
-            | ))--+
-       D6 --|/    |
-                  +--|\
-       D5 --|\    |  | ))o--- PF
-            | ))--+  |/
-       D4 --|/       (chain of XOR gates, then an inverter)
-       ...
-    ```
+   How it is generated in hardware
+   - By XOR-ing all the bits of the result together. An even number of 1s gives 0 from the XOR chain, which is inverted to give PF = 1.
+   ```
+      D7 --|\
+           | ))--+
+      D6 --|/    |
+                 +--|\
+      D5 --|\    |  | ))o--- PF
+           | ))--+  |/
+      D4 --|/       (chain of XOR gates, then an inverter)
+      ...
+   ```
 
-    Limitation
-    - Parity detects `any odd number` of bit errors but misses an `even` number. If two bits flip, the parity is unchanged and the error goes unnoticed. It also cannot say `which` bit was wrong, so it cannot correct anything.
-    - Stronger schemes are used where that matters: `CRC` for communication and `Hamming code` or `ECC` for memory, which can correct a single-bit error and detect a double-bit one.
+   Limitation
+   - Parity detects `any odd number` of bit errors but misses an `even` number. If two bits flip, the parity is unchanged and the error goes unnoticed. It also cannot say `which` bit was wrong, so it cannot correct anything.
+   - Stronger schemes are used where that matters: `CRC` for communication and `Hamming code` or `ECC` for memory, which can correct a single-bit error and detect a double-bit one.
 
-    - The other status flags for comparison: `ZF` (result is zero), `CF` (carry out of the MSB), `SF` (sign, copies the MSB), `OF` (signed overflow) and `AF` (auxiliary carry, used in BCD arithmetic).
+   - The other status flags for comparison: `ZF` (result is zero), `CF` (carry out of the MSB), `SF` (sign, copies the MSB), `OF` (signed overflow) and `AF` (auxiliary carry, used in BCD arithmetic).
 
 4. **১২. 8086 মাইক্রোপ্রসেসর এর Flag Register কত বিটের?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 942 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The flag register of the Intel 8086 is `16 bits` wide.
 
-    - Of those 16 bits, only `9` are actually used — `6 status flags` and `3 control flags`. The remaining 7 bits are undefined and reserved.
-    ```
-       Bit  15 14 13 12 11 10  9  8  7  6  5  4  3  2  1  0
-             -  -  -  -  OF DF IF TF SF ZF  - AF  - PF  - CF
-    ```
+   - Of those 16 bits, only `9` are actually used — `6 status flags` and `3 control flags`. The remaining 7 bits are undefined and reserved.
+   ```
+      Bit  15 14 13 12 11 10  9  8  7  6  5  4  3  2  1  0
+            -  -  -  -  OF DF IF TF SF ZF  - AF  - PF  - CF
+   ```
 
-    Status flags — set by the ALU to report the result
-    ```
-       CF (bit 0)  Carry     : a carry out of, or borrow into, the MSB
-       PF (bit 2)  Parity    : 1 if the low byte has an EVEN number of 1s
-       AF (bit 4)  Auxiliary : carry from bit 3 to bit 4, used in BCD arithmetic
-       ZF (bit 6)  Zero      : 1 if the result is zero
-       SF (bit 7)  Sign      : copies the MSB; 1 means negative
-       OF (bit 11) Overflow  : 1 if a signed result is out of range
-    ```
+   Status flags — set by the ALU to report the result
+   ```
+      CF (bit 0)  Carry     : a carry out of, or borrow into, the MSB
+      PF (bit 2)  Parity    : 1 if the low byte has an EVEN number of 1s
+      AF (bit 4)  Auxiliary : carry from bit 3 to bit 4, used in BCD arithmetic
+      ZF (bit 6)  Zero      : 1 if the result is zero
+      SF (bit 7)  Sign      : copies the MSB; 1 means negative
+      OF (bit 11) Overflow  : 1 if a signed result is out of range
+   ```
 
-    Control flags — set by the programmer to control the CPU
-    ```
-       TF (bit 8)  Trap      : 1 puts the CPU in single-step mode, for debugging
-       IF (bit 9)  Interrupt : 1 enables maskable interrupts (STI / CLI)
-       DF (bit 10) Direction : 0 = forward, 1 = backward for string instructions
-                               (CLD / STD)
-    ```
+   Control flags — set by the programmer to control the CPU
+   ```
+      TF (bit 8)  Trap      : 1 puts the CPU in single-step mode, for debugging
+      IF (bit 9)  Interrupt : 1 enables maskable interrupts (STI / CLI)
+      DF (bit 10) Direction : 0 = forward, 1 = backward for string instructions
+                              (CLD / STD)
+   ```
 
-    - The register is also called the `PSW` (Program Status Word). It is saved on the stack by `PUSHF` and restored by `POPF`, and it is pushed automatically whenever an interrupt occurs, so the flags survive the interrupt service routine.
-    - For comparison, the `8085` has an 8-bit flag register with only 5 flags: S, Z, AC, P and CY.
+   - The register is also called the `PSW` (Program Status Word). It is saved on the stack by `PUSHF` and restored by `POPF`, and it is pushed automatically whenever an interrupt occurs, so the flags survive the interrupt service routine.
+   - For comparison, the `8085` has an 8-bit flag register with only 5 flags: S, Z, AC, P and CY.
 
 5. **What is Register? Write down the name of 5 CPU Register.** *[BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1018 (ET: N/A)]*
 
 Answer: A `register` is a very small, very fast storage location inside the CPU, used to hold data, addresses and instructions while they are being processed. A register access takes about one clock cycle, against hundreds for main memory, which is why registers exist at all.
 
-    Names of five CPU registers
+   Names of five CPU registers
 
-    1. Program Counter (PC), also called the Instruction Pointer (IP)
-    - Holds the `address of the next instruction` to be fetched.
-    - It is incremented automatically after each fetch, and loaded with a new value by a jump, branch, call or interrupt.
+   1. Program Counter (PC), also called the Instruction Pointer (IP)
+   - Holds the `address of the next instruction` to be fetched.
+   - It is incremented automatically after each fetch, and loaded with a new value by a jump, branch, call or interrupt.
 
-    2. Instruction Register (IR)
-    - Holds the `instruction that has just been fetched`, while the control unit decodes it.
-    - Not accessible to the programmer; it is used only inside the fetch-decode cycle.
+   2. Instruction Register (IR)
+   - Holds the `instruction that has just been fetched`, while the control unit decodes it.
+   - Not accessible to the programmer; it is used only inside the fetch-decode cycle.
 
-    3. Accumulator (AC / AX)
-    - The main `working register` for the ALU. One operand is usually taken from it and the result is usually placed back in it.
-    - Used heavily in arithmetic, logic and I/O operations.
+   3. Accumulator (AC / AX)
+   - The main `working register` for the ALU. One operand is usually taken from it and the result is usually placed back in it.
+   - Used heavily in arithmetic, logic and I/O operations.
 
-    4. Memory Address Register (MAR) and Memory Data Register (MDR)
-    - `MAR` holds the address currently placed on the address bus.
-    - `MDR` (also called the Memory Buffer Register) holds the data being read from or written to that address.
-    - Together they are the CPU's interface to memory.
+   4. Memory Address Register (MAR) and Memory Data Register (MDR)
+   - `MAR` holds the address currently placed on the address bus.
+   - `MDR` (also called the Memory Buffer Register) holds the data being read from or written to that address.
+   - Together they are the CPU's interface to memory.
 
-    5. Flag Register (Status register / PSW)
-    - Each bit records a fact about the last operation, or controls the processor.
-    ```
-       Status : Z (zero) , C (carry) , S (sign) , O (overflow) ,
-                P (parity) , A (auxiliary carry)
-       Control: I (interrupt enable) , D (direction) , T (trap)
-    ```
-    - Conditional jumps test these bits, which is how `if` statements and loops are implemented in machine code.
+   5. Flag Register (Status register / PSW)
+   - Each bit records a fact about the last operation, or controls the processor.
+   ```
+      Status : Z (zero) , C (carry) , S (sign) , O (overflow) ,
+               P (parity) , A (auxiliary carry)
+      Control: I (interrupt enable) , D (direction) , T (trap)
+   ```
+   - Conditional jumps test these bits, which is how `if` statements and loops are implemented in machine code.
 
-    Others worth naming
-    ```
-       Stack Pointer (SP)     : points to the top of the stack, used by
-                                PUSH, POP, CALL and RET
-       Base Pointer (BP)      : points to the current stack frame
-       General-purpose (BX, CX, DX) : hold operands, counters and addresses
-       Index registers (SI, DI)     : used by string and array operations
-       Segment registers (CS, DS, SS, ES) : segment base addresses in the 8086
-    ```
+   Others worth naming
+   ```
+      Stack Pointer (SP)     : points to the top of the stack, used by
+                               PUSH, POP, CALL and RET
+      Base Pointer (BP)      : points to the current stack frame
+      General-purpose (BX, CX, DX) : hold operands, counters and addresses
+      Index registers (SI, DI)     : used by string and array operations
+      Segment registers (CS, DS, SS, ES) : segment base addresses in the 8086
+   ```
 
-    Classification
+   Classification
 
-    | Type | Purpose | Examples |
-    |---|---|---|
-    | Data register | Hold operands and results | Accumulator, AX, BX, CX, DX |
-    | Address register | Hold memory addresses | PC, MAR, SP, BP, SI, DI |
-    | Instruction register | Hold the current instruction | IR |
-    | Status register | Record flags | Flag register, PSW |
+   | Type | Purpose | Examples |
+   |---|---|---|
+   | Data register | Hold operands and results | Accumulator, AX, BX, CX, DX |
+   | Address register | Hold memory addresses | PC, MAR, SP, BP, SI, DI |
+   | Instruction register | Hold the current instruction | IR |
+   | Status register | Record flags | Flag register, PSW |
 
-    - Why they matter to performance: register access is roughly `200 times` faster than a main-memory access, which is why a compiler's most important optimisation is keeping the values a program uses most often in registers rather than in memory.
+   - Why they matter to performance: register access is roughly `200 times` faster than a main-memory access, which is why a compiler's most important optimisation is keeping the values a program uses most often in registers rather than in memory.
 
 6. **In an arithmetic operation the result has even number of 1s and for another operation the result is zero. Now write the the present status of the flag register.** *[DESCO Sub-Assistant Engineer (CSE) 2019 compact it 1120-1121 (ET: BUET)]*
 
 Answer: The question describes `two separate operations`, so the flags must be read for each. The flag register concerned is the 8085/8086 status set.
-    ```
-       Z  (Zero)     = 1 if the result is zero
-       P  (Parity)   = 1 if the result has an EVEN number of 1 bits
-       S  (Sign)     = 1 if the result is negative (MSB = 1)
-       CY (Carry)    = 1 if a carry came out of the MSB
-       AC (Auxiliary): carry from bit 3 to bit 4
-       OV (Overflow) : signed overflow
-    ```
+  ```
+     Z  (Zero)     = 1 if the result is zero
+     P  (Parity)   = 1 if the result has an EVEN number of 1 bits
+     S  (Sign)     = 1 if the result is negative (MSB = 1)
+     CY (Carry)    = 1 if a carry came out of the MSB
+     AC (Auxiliary): carry from bit 3 to bit 4
+     OV (Overflow) : signed overflow
+  ```
 
-    Operation 1 — the result has an even number of 1s
-    ```
-       Parity flag  P  = 1        even number of 1s -> parity EVEN -> PF = 1
+   Operation 1 — the result has an even number of 1s
+   ```
+      Parity flag  P  = 1        even number of 1s -> parity EVEN -> PF = 1
 
-       Zero flag    Z  = 0        the result is non-zero (it contains some 1s)
-       Sign flag    S  = depends on the MSB of that result
-       Carry flag   CY = depends on the operation
-    ```
-    - Example: result `0000 0011` has two 1s.
-    ```
-       P = 1  ,  Z = 0  ,  S = 0
-    ```
+      Zero flag    Z  = 0        the result is non-zero (it contains some 1s)
+      Sign flag    S  = depends on the MSB of that result
+      Carry flag   CY = depends on the operation
+   ```
+   - Example: result `0000 0011` has two 1s.
+   ```
+      P = 1  ,  Z = 0  ,  S = 0
+   ```
 
-    Operation 2 — the result is zero
-    ```
-       Result = 0000 0000
+   Operation 2 — the result is zero
+   ```
+      Result = 0000 0000
 
-       Zero flag    Z  = 1        the result is zero
-       Parity flag  P  = 1        zero has NO 1 bits, and 0 counts as EVEN
-       Sign flag    S  = 0        MSB is 0, so the result is positive
-       Carry flag   CY = 0        (unless the operation itself produced a carry,
-                                   for example FFH + 01H = 00H with CY = 1)
-       Auxiliary AC = 0
-    ```
+      Zero flag    Z  = 1        the result is zero
+      Parity flag  P  = 1        zero has NO 1 bits, and 0 counts as EVEN
+      Sign flag    S  = 0        MSB is 0, so the result is positive
+      Carry flag   CY = 0        (unless the operation itself produced a carry,
+                                  for example FFH + 01H = 00H with CY = 1)
+      Auxiliary AC = 0
+   ```
 
-    Combined status
+   Combined status
 
-    | Flag | Operation 1 (even number of 1s) | Operation 2 (result is zero) |
-    |---|---|---|
-    | Z (Zero) | 0 | `1` |
-    | P (Parity) | `1` | `1` |
-    | S (Sign) | 0 (assuming a positive result) | 0 |
-    | CY (Carry) | 0 | 0 |
-    | AC (Auxiliary) | 0 | 0 |
+   | Flag | Operation 1 (even number of 1s) | Operation 2 (result is zero) |
+   |---|---|---|
+   | Z (Zero) | 0 | `1` |
+   | P (Parity) | `1` | `1` |
+   | S (Sign) | 0 (assuming a positive result) | 0 |
+   | CY (Carry) | 0 | 0 |
+   | AC (Auxiliary) | 0 | 0 |
 
-    Flag register content for operation 2, in the 8085 layout
-    ```
-       Bit  7  6  5  4  3  2  1  0
-            S  Z  -  AC -  P  -  CY
-            0  1  0  0  0  1  0  0     = 44H
-    ```
+   Flag register content for operation 2, in the 8085 layout
+   ```
+      Bit  7  6  5  4  3  2  1  0
+           S  Z  -  AC -  P  -  CY
+           0  1  0  0  0  1  0  0     = 44H
+   ```
 
-    Points worth stating
-    - A zero result always sets `both Z and P`, because zero contains no 1 bits and zero is an even count. This is the key observation the question is testing.
-    - The carry flag is the one exception that can still be 1 with a zero result: `FFH + 01H = 00H` sets `Z = 1` and `CY = 1` together.
-    - These flags are what conditional jumps test — `JZ` (jump if zero), `JNZ`, `JPE` (jump if parity even), `JPO`, `JC`, `JNC` — which is how loops and `if` statements are built in machine code.
+   Points worth stating
+   - A zero result always sets `both Z and P`, because zero contains no 1 bits and zero is an even count. This is the key observation the question is testing.
+   - The carry flag is the one exception that can still be 1 with a zero result: `FFH + 01H = 00H` sets `Z = 1` and `CY = 1` together.
+   - These flags are what conditional jumps test — `JZ` (jump if zero), `JNZ`, `JPE` (jump if parity even), `JPO`, `JC`, `JNC` — which is how loops and `if` statements are built in machine code.
 
 ### CPU, ALU & Control Unit (5)
 
@@ -769,71 +769,71 @@ Answer: (Answered in English, as required for IT topics.) The `Arithmetic Logic 
 
 Answer: (Answered in English, as required for IT topics.) `CPU` stands for `Central Processing Unit`. It is the part of the computer that carries out the instructions of a program — fetching them from memory, decoding them and executing them. It is called the `brain` of the computer.
 
-    It has `three` main parts.
+   It has `three` main parts.
 
-    1. Arithmetic Logic Unit (ALU)
-    - Performs all the calculations and comparisons.
-    ```
-       Arithmetic : ADD, SUB, MUL, DIV, INC, DEC
-       Logical    : AND, OR, NOT, XOR
-       Comparison : equal, greater than, less than
-       Shift      : left, right, rotate
-    ```
-    - It also sets the `flags` — zero, carry, sign, overflow, parity — which later instructions test.
+   1. Arithmetic Logic Unit (ALU)
+   - Performs all the calculations and comparisons.
+   ```
+      Arithmetic : ADD, SUB, MUL, DIV, INC, DEC
+      Logical    : AND, OR, NOT, XOR
+      Comparison : equal, greater than, less than
+      Shift      : left, right, rotate
+   ```
+   - It also sets the `flags` — zero, carry, sign, overflow, parity — which later instructions test.
 
-    2. Control Unit (CU)
-    - Directs everything else. It does no computing itself.
-    ```
-       Fetches the instruction from memory
-       Decodes it to find out what is required
-       Generates the timing and control signals for the ALU, registers,
-           memory and I/O
-       Controls the flow of data along the buses
-       Handles interrupts
-    ```
-    - It is the `traffic controller` of the CPU, keeping every unit in step with the clock.
+   2. Control Unit (CU)
+   - Directs everything else. It does no computing itself.
+   ```
+      Fetches the instruction from memory
+      Decodes it to find out what is required
+      Generates the timing and control signals for the ALU, registers,
+          memory and I/O
+      Controls the flow of data along the buses
+      Handles interrupts
+   ```
+   - It is the `traffic controller` of the CPU, keeping every unit in step with the clock.
 
-    3. Registers (memory unit of the CPU)
-    - Very fast internal storage holding the data and addresses currently in use.
-    ```
-       Program Counter (PC)      : address of the next instruction
-       Instruction Register (IR) : the instruction being decoded
-       Accumulator (AC)          : holds ALU operands and results
-       MAR / MDR                 : memory address and data buffers
-       General-purpose registers : AX, BX, CX, DX
-       Flag register             : status bits
-    ```
+   3. Registers (memory unit of the CPU)
+   - Very fast internal storage holding the data and addresses currently in use.
+   ```
+      Program Counter (PC)      : address of the next instruction
+      Instruction Register (IR) : the instruction being decoded
+      Accumulator (AC)          : holds ALU operands and results
+      MAR / MDR                 : memory address and data buffers
+      General-purpose registers : AX, BX, CX, DX
+      Flag register             : status bits
+   ```
 
-    Block diagram
-    ```
-         +----------------------------------------------+
-         |                    C P U                     |
-         |                                              |
-         |   +-----------+          +---------------+   |
-         |   |    ALU    |<-------->|   Registers   |   |
-         |   +-----------+          +---------------+   |
-         |          ^                       ^           |
-         |          |                       |           |
-         |   +------+-----------------------+------+    |
-         |   |         Control Unit                |    |
-         |   +-------------------------------------+    |
-         +--------------------|-------------------------+
-                              |
-           Address bus  ------+------  Data bus  ------  Control bus
-                              |
-                      Memory  and  I/O devices
-    ```
+   Block diagram
+   ```
+        +----------------------------------------------+
+        |                    C P U                     |
+        |                                              |
+        |   +-----------+          +---------------+   |
+        |   |    ALU    |<-------->|   Registers   |   |
+        |   +-----------+          +---------------+   |
+        |          ^                       ^           |
+        |          |                       |           |
+        |   +------+-----------------------+------+    |
+        |   |         Control Unit                |    |
+        |   +-------------------------------------+    |
+        +--------------------|-------------------------+
+                             |
+          Address bus  ------+------  Data bus  ------  Control bus
+                             |
+                     Memory  and  I/O devices
+   ```
 
-    How they work together — the instruction cycle
-    ```
-       1. FETCH   : the CU uses the PC to read the next instruction into the IR
-       2. DECODE  : the CU works out what the instruction means
-       3. EXECUTE : the CU tells the ALU to operate on data held in registers
-       4. STORE   : the result is written back to a register or to memory
-       ... then the PC advances and the cycle repeats
-    ```
+   How they work together — the instruction cycle
+   ```
+      1. FETCH   : the CU uses the PC to read the next instruction into the IR
+      2. DECODE  : the CU works out what the instruction means
+      3. EXECUTE : the CU tells the ALU to operate on data held in registers
+      4. STORE   : the result is written back to a register or to memory
+      ... then the PC advances and the cycle repeats
+   ```
 
-    - Some textbooks count only `two` parts — the ALU and the control unit — treating the registers as belonging to the memory unit. Both answers are accepted; stating all three is safer, as long as the reason is given.
+   - Some textbooks count only `two` parts — the ALU and the control unit — treating the registers as belonging to the memory unit. Both answers are accepted; stating all three is safer, as long as the reason is given.
 
    CPU-এর ভেতরে কী আছে
    ![The internal organisation of a CPU showing the control unit, the arithmetic logic unit and the register set, connected to memory and input-output units by the system bus](images/von-neumann-gfg.webp)
@@ -843,99 +843,99 @@ Answer: (Answered in English, as required for IT topics.) `CPU` stands for `Cent
 3. **Central Processing Unit (CPU) -এর প্রধান কাজ কী? একটি চিত্রের সাহায্যে CPU-এর বিভিন্ন অংশ বর্ণনা করুন?** *[41th BCS 2021 compact it 884 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Main function of the CPU
-    - The `Central Processing Unit` executes the instructions of a program. It repeatedly `fetches` an instruction from memory, `decodes` it, `executes` it and `stores` the result — the instruction cycle.
-    ```
-       FETCH  ->  DECODE  ->  EXECUTE  ->  STORE   , repeated continuously
-    ```
-    - In doing so it performs all the arithmetic and logic, controls the flow of data between memory and I/O, generates the timing signals for the whole machine, and handles interrupts.
+  - The `Central Processing Unit` executes the instructions of a program. It repeatedly `fetches` an instruction from memory, `decodes` it, `executes` it and `stores` the result — the instruction cycle.
+  ```
+     FETCH  ->  DECODE  ->  EXECUTE  ->  STORE   , repeated continuously
+  ```
+  - In doing so it performs all the arithmetic and logic, controls the flow of data between memory and I/O, generates the timing signals for the whole machine, and handles interrupts.
 
-    The parts of the CPU
+   The parts of the CPU
 
-    1. Arithmetic Logic Unit (ALU)
-    ```
-       Arithmetic : ADD, SUB, MUL, DIV, INC, DEC
-       Logical    : AND, OR, NOT, XOR
-       Comparison and shift operations
-    ```
-    - It also sets the `flags` — zero, carry, sign, overflow, parity — which later instructions test to make decisions.
+   1. Arithmetic Logic Unit (ALU)
+   ```
+      Arithmetic : ADD, SUB, MUL, DIV, INC, DEC
+      Logical    : AND, OR, NOT, XOR
+      Comparison and shift operations
+   ```
+   - It also sets the `flags` — zero, carry, sign, overflow, parity — which later instructions test to make decisions.
 
-    2. Control Unit (CU)
-    - The director of the CPU. It performs no calculation itself.
-    ```
-       Fetches each instruction using the program counter
-       Decodes it into the operation and the operands required
-       Issues timing and control signals to the ALU, registers, memory and I/O
-       Controls the address, data and control buses
-       Handles interrupts
-    ```
+   2. Control Unit (CU)
+   - The director of the CPU. It performs no calculation itself.
+   ```
+      Fetches each instruction using the program counter
+      Decodes it into the operation and the operands required
+      Issues timing and control signals to the ALU, registers, memory and I/O
+      Controls the address, data and control buses
+      Handles interrupts
+   ```
 
-    3. Registers
-    - The fastest storage in the machine, holding what is being worked on right now.
-    ```
-       Program Counter (PC)      : address of the next instruction
-       Instruction Register (IR) : the instruction being decoded
-       Accumulator (AC)          : working register for the ALU
-       MAR / MDR                 : memory address and data buffers
-       General-purpose registers : AX, BX, CX, DX
-       Flag register             : status and control bits
-    ```
+   3. Registers
+   - The fastest storage in the machine, holding what is being worked on right now.
+   ```
+      Program Counter (PC)      : address of the next instruction
+      Instruction Register (IR) : the instruction being decoded
+      Accumulator (AC)          : working register for the ALU
+      MAR / MDR                 : memory address and data buffers
+      General-purpose registers : AX, BX, CX, DX
+      Flag register             : status and control bits
+   ```
 
-    4. Cache (in modern CPUs)
-    - Small very fast memory on the chip, holding recently used instructions and data so the CPU need not wait for main memory.
+   4. Cache (in modern CPUs)
+   - Small very fast memory on the chip, holding recently used instructions and data so the CPU need not wait for main memory.
 
-    Diagram
-    ```
-         +-------------------------------------------------+
-         |                     C P U                       |
-         |                                                 |
-         |   +-----------+          +---------------+      |
-         |   |    ALU    |<-------->|   Registers   |      |
-         |   +-----------+          +---------------+      |
-         |         ^                        ^              |
-         |         |                        |              |
-         |   +-----+------------------------+----------+   |
-         |   |            Control Unit                 |   |
-         |   +-----------------------------------------+   |
-         +---------------------|---------------------------+
-                               |
-         Address bus  ---------+------- Data bus ------- Control bus
-                               |
-                  +------------+------------+
-                  |                         |
-              Main memory              I/O devices
-    ```
+   Diagram
+   ```
+        +-------------------------------------------------+
+        |                     C P U                       |
+        |                                                 |
+        |   +-----------+          +---------------+      |
+        |   |    ALU    |<-------->|   Registers   |      |
+        |   +-----------+          +---------------+      |
+        |         ^                        ^              |
+        |         |                        |              |
+        |   +-----+------------------------+----------+   |
+        |   |            Control Unit                 |   |
+        |   +-----------------------------------------+   |
+        +---------------------|---------------------------+
+                              |
+        Address bus  ---------+------- Data bus ------- Control bus
+                              |
+                 +------------+------------+
+                 |                         |
+             Main memory              I/O devices
+   ```
 
-    ```
-    How the parts cooperate inside the CPU
+   ```
+   How the parts cooperate inside the CPU
 
-        Main memory
-             |  instruction fetched
-             v
-      +---------------+   control signals   +---------+
-      | CONTROL UNIT  |-------------------->|   ALU   |
-      +---------------+                     +---------+
-             |                                 ^    |
-             | control                   data  |    | result
-             v                                 |    v
-      +------------------------------------------------+
-      |                   REGISTERS                     |
-      +------------------------------------------------+
-             ^                                      |
-             |  data read                           |  data written
-             +------------ Main memory  <-----------+
-    ```
+       Main memory
+            |  instruction fetched
+            v
+     +---------------+   control signals   +---------+
+     | CONTROL UNIT  |-------------------->|   ALU   |
+     +---------------+                     +---------+
+            |                                 ^    |
+            | control                   data  |    | result
+            v                                 |    v
+     +------------------------------------------------+
+     |                   REGISTERS                     |
+     +------------------------------------------------+
+            ^                                      |
+            |  data read                           |  data written
+            +------------ Main memory  <-----------+
+   ```
 
-    How the parts cooperate
-    ```
-       1. The CU reads the address in the PC and fetches the instruction into the IR.
-       2. The CU decodes it and identifies the operands.
-       3. The operands are loaded into registers, from memory if necessary.
-       4. The CU signals the ALU, which performs the operation.
-       5. The result goes back to a register or to memory, and the flags are set.
-       6. The PC advances, and the cycle repeats.
-    ```
+   How the parts cooperate
+   ```
+      1. The CU reads the address in the PC and fetches the instruction into the IR.
+      2. The CU decodes it and identifies the operands.
+      3. The operands are loaded into registers, from memory if necessary.
+      4. The CU signals the ALU, which performs the operation.
+      5. The result goes back to a register or to memory, and the flags are set.
+      6. The PC advances, and the cycle repeats.
+   ```
 
-    - Performance depends on `clock speed x instructions per cycle x number of cores`, and on how well the cache keeps the ALU supplied with data.
+   - Performance depends on `clock speed x instructions per cycle x number of cores`, and on how well the cache keeps the ALU supplied with data.
 
    CPU-এর কাজের চিত্র
    ![A CPU block diagram with control unit, ALU, registers and the buses linking them to memory and I/O](images/von-neumann-gfg.webp)
@@ -946,45 +946,45 @@ Answer: (Answered in English, as required for IT topics.) Main function of the C
 
 Answer: The `ALU` and the `control unit` are the two working parts of the CPU — the ALU does the computing, the control unit decides what is computed and when.
 
-    ALU functions
-    - Arithmetic (add, subtract, multiply, divide, inc/dec — subtraction reuses the adder via 2's complement), logical (AND/OR/NOT/XOR for masking/testing bits), comparison (via subtraction and flag checks), shift/rotate (also multiplies/divides by powers of two), and setting the status flags (`Z, C, S, O, P, A`).
-    - Purely `combinational` — stores nothing; operands come from registers, results go straight back.
-    ```
-          Operand A        Operand B
-              |                |
-              v                v
-          +----------------------------+
-          |            ALU             |<--- opcode from the control unit
-          +----------------------------+
-              |                |
-              v                v
-            Result          Flags
-    ```
+   ALU functions
+   - Arithmetic (add, subtract, multiply, divide, inc/dec — subtraction reuses the adder via 2's complement), logical (AND/OR/NOT/XOR for masking/testing bits), comparison (via subtraction and flag checks), shift/rotate (also multiplies/divides by powers of two), and setting the status flags (`Z, C, S, O, P, A`).
+   - Purely `combinational` — stores nothing; operands come from registers, results go straight back.
+   ```
+         Operand A        Operand B
+             |                |
+             v                v
+         +----------------------------+
+         |            ALU             |<--- opcode from the control unit
+         +----------------------------+
+             |                |
+             v                v
+           Result          Flags
+   ```
 
-    Control Unit functions
-    - Fetch (read the next instruction via the PC into the IR), decode (interpret the opcode/operands/addressing mode), generate control signals (enable/select/timing pulses for ALU, registers, memory, I/O), sequence/time everything with the clock, control data flow on the buses, control program flow (jumps/branches/calls via the PC), and handle interrupts (save state, run the ISR, restore).
-    - Performs `no calculation of its own` — it is the traffic controller of the CPU, built either `hardwired` (fast, fixed logic — RISC) or `microprogrammed` (flexible, control-memory microinstructions — CISC).
+   Control Unit functions
+   - Fetch (read the next instruction via the PC into the IR), decode (interpret the opcode/operands/addressing mode), generate control signals (enable/select/timing pulses for ALU, registers, memory, I/O), sequence/time everything with the clock, control data flow on the buses, control program flow (jumps/branches/calls via the PC), and handle interrupts (save state, run the ISR, restore).
+   - Performs `no calculation of its own` — it is the traffic controller of the CPU, built either `hardwired` (fast, fixed logic — RISC) or `microprogrammed` (flexible, control-memory microinstructions — CISC).
 
-    How they work together
-    ```
-       1. CU fetches the instruction  ADD A, B
-       2. CU decodes it and sees that an addition is required
-       3. CU tells the registers to place A and B on the ALU inputs
-       4. CU sends the ADD opcode to the ALU
-       5. ALU computes the sum and sets the flags
-       6. CU tells the accumulator to latch the result
-       7. CU advances the program counter and repeats
-    ```
+   How they work together
+   ```
+      1. CU fetches the instruction  ADD A, B
+      2. CU decodes it and sees that an addition is required
+      3. CU tells the registers to place A and B on the ALU inputs
+      4. CU sends the ADD opcode to the ALU
+      5. ALU computes the sum and sets the flags
+      6. CU tells the accumulator to latch the result
+      7. CU advances the program counter and repeats
+   ```
 
-    | Point | ALU | Control Unit |
-    |---|---|---|
-    | Role | Performs the operation | Directs the operation |
-    | Type of circuit | Combinational | Sequential |
-    | Input | Two operands and an opcode | The instruction from the IR |
-    | Output | Result and flags | Control and timing signals |
-    | Does calculation | Yes | No |
+   | Point | ALU | Control Unit |
+   |---|---|---|
+   | Role | Performs the operation | Directs the operation |
+   | Type of circuit | Combinational | Sequential |
+   | Input | Two operands and an opcode | The instruction from the IR |
+   | Output | Result and flags | Control and timing signals |
+   | Does calculation | Yes | No |
 
-    - Together with the `registers`, these two make up the CPU. The ALU is the workshop, the control unit is the supervisor, and the registers are the workbench.
+   - Together with the `registers`, these two make up the CPU. The ALU is the workshop, the control unit is the supervisor, and the registers are the workbench.
 
    The two units at work
    ![A CPU showing the control unit directing the flow of data and the ALU performing arithmetic and logic operations on values held in registers](images/von-neumann-gfg.webp)
@@ -995,98 +995,98 @@ Answer: The `ALU` and the `control unit` are the two working parts of the CPU �
 
 Answer: The `central processing unit (CPU)` executes the instructions of a program. It has three parts: the `arithmetic logic unit`, the `control unit` and the `registers`.
 
-    Diagram
-    ```
-         +----------------------------------------------------+
-         |                       C P U                        |
-         |                                                    |
-         |   +-------------+            +----------------+    |
-         |   |     ALU     |<---------->|   Registers    |    |
-         |   |             |            |  PC  IR  AC    |    |
-         |   | + - x /     |            |  MAR MDR SP    |    |
-         |   | AND OR NOT  |            |  Flags         |    |
-         |   +-------------+            +----------------+    |
-         |          ^                           ^             |
-         |          |   control signals         |             |
-         |   +------+---------------------------+---------+   |
-         |   |            CONTROL UNIT                    |   |
-         |   |   (fetch, decode, sequence, timing)        |   |
-         |   +--------------------------------------------+   |
-         |                        ^                           |
-         |                     Clock                          |
-         +------------------------|---------------------------+
-                                  |
-           Address bus  ----------+-------- Data bus -------- Control bus
-                                  |
-                  +---------------+---------------+
-                  |                               |
-            Main memory                      I/O devices
-    ```
+   Diagram
+   ```
+        +----------------------------------------------------+
+        |                       C P U                        |
+        |                                                    |
+        |   +-------------+            +----------------+    |
+        |   |     ALU     |<---------->|   Registers    |    |
+        |   |             |            |  PC  IR  AC    |    |
+        |   | + - x /     |            |  MAR MDR SP    |    |
+        |   | AND OR NOT  |            |  Flags         |    |
+        |   +-------------+            +----------------+    |
+        |          ^                           ^             |
+        |          |   control signals         |             |
+        |   +------+---------------------------+---------+   |
+        |   |            CONTROL UNIT                    |   |
+        |   |   (fetch, decode, sequence, timing)        |   |
+        |   +--------------------------------------------+   |
+        |                        ^                           |
+        |                     Clock                          |
+        +------------------------|---------------------------+
+                                 |
+          Address bus  ----------+-------- Data bus -------- Control bus
+                                 |
+                 +---------------+---------------+
+                 |                               |
+           Main memory                      I/O devices
+   ```
 
-    ```
-    The CPU and what it talks to
+   ```
+   The CPU and what it talks to
 
-        Main memory  ----- instruction ----->  +----------------+
-                                               | CONTROL UNIT   |
-             ^                                 +----------------+
-             |                                   |     |      |
-             | data                      control |     |      | control
-             |                                   v     v      v
-             |                           +---------+ +------+ +-----+
-             |                           |   ALU   | | REGS | | I/O |
-             |                           +---------+ +------+ +-----+
-             |                                ^  |      ^
-             |                           data |  | result|
-             |                                +--+-------+
-             +------------------- data -----------+
-    ```
+       Main memory  ----- instruction ----->  +----------------+
+                                              | CONTROL UNIT   |
+            ^                                 +----------------+
+            |                                   |     |      |
+            | data                      control |     |      | control
+            |                                   v     v      v
+            |                           +---------+ +------+ +-----+
+            |                           |   ALU   | | REGS | | I/O |
+            |                           +---------+ +------+ +-----+
+            |                                ^  |      ^
+            |                           data |  | result|
+            |                                +--+-------+
+            +------------------- data -----------+
+   ```
 
-    1. Arithmetic Logic Unit (ALU)
-    - Performs every calculation and comparison in the machine.
-    ```
-       Arithmetic : ADD, SUB, MUL, DIV, INC, DEC
-       Logical    : AND, OR, NOT, XOR
-       Comparison and shift operations
-    ```
-    - It sets the `flags` — zero, carry, sign, overflow, parity — which later instructions test.
-    - It is purely combinational; it stores nothing, so all operands come from and return to registers.
+   1. Arithmetic Logic Unit (ALU)
+   - Performs every calculation and comparison in the machine.
+   ```
+      Arithmetic : ADD, SUB, MUL, DIV, INC, DEC
+      Logical    : AND, OR, NOT, XOR
+      Comparison and shift operations
+   ```
+   - It sets the `flags` — zero, carry, sign, overflow, parity — which later instructions test.
+   - It is purely combinational; it stores nothing, so all operands come from and return to registers.
 
-    2. Control Unit (CU)
-    - Directs everything else but computes nothing itself.
-    ```
-       Fetches the instruction pointed to by the program counter
-       Decodes it to find the operation and the operands
-       Generates the timing and control signals for the ALU, registers,
-           memory and I/O
-       Controls the buses and handles interrupts
-    ```
+   2. Control Unit (CU)
+   - Directs everything else but computes nothing itself.
+   ```
+      Fetches the instruction pointed to by the program counter
+      Decodes it to find the operation and the operands
+      Generates the timing and control signals for the ALU, registers,
+          memory and I/O
+      Controls the buses and handles interrupts
+   ```
 
-    3. Registers
-    - The fastest storage in the machine, holding what is being worked on now.
-    ```
-       Program Counter (PC)      : address of the next instruction
-       Instruction Register (IR) : the instruction being decoded
-       Accumulator (AC)          : working register for the ALU
-       MAR / MDR                 : memory address and data buffers
-       Stack Pointer (SP)        : top of the stack
-       Flag register             : status and control bits
-    ```
+   3. Registers
+   - The fastest storage in the machine, holding what is being worked on now.
+   ```
+      Program Counter (PC)      : address of the next instruction
+      Instruction Register (IR) : the instruction being decoded
+      Accumulator (AC)          : working register for the ALU
+      MAR / MDR                 : memory address and data buffers
+      Stack Pointer (SP)        : top of the stack
+      Flag register             : status and control bits
+   ```
 
-    4. Cache (in a modern CPU)
-    - Small very fast memory on the chip. An L1 hit takes about 4 cycles against more than 200 for main memory, so it keeps the ALU supplied with data.
+   4. Cache (in a modern CPU)
+   - Small very fast memory on the chip. An L1 hit takes about 4 cycles against more than 200 for main memory, so it keeps the ALU supplied with data.
 
-    The instruction cycle — how the parts cooperate
-    ```
-       FETCH   : the CU reads the address in the PC and loads the instruction
-                 at that address into the IR; the PC is incremented
-       DECODE  : the CU interprets the opcode and identifies the operands
-       EXECUTE : operands are loaded into registers and the ALU performs
-                 the operation; the flags are set
-       STORE   : the result is written back to a register or to memory
-       ... and the cycle repeats, billions of times per second
-    ```
+   The instruction cycle — how the parts cooperate
+   ```
+      FETCH   : the CU reads the address in the PC and loads the instruction
+                at that address into the IR; the PC is incremented
+      DECODE  : the CU interprets the opcode and identifies the operands
+      EXECUTE : operands are loaded into registers and the ALU performs
+                the operation; the flags are set
+      STORE   : the result is written back to a register or to memory
+      ... and the cycle repeats, billions of times per second
+   ```
 
-    - CPU performance depends on `clock speed x instructions per cycle x number of cores`, and on how well the cache hides the latency of main memory.
+   - CPU performance depends on `clock speed x instructions per cycle x number of cores`, and on how well the cache hides the latency of main memory.
 
    The central processing parts
    ![The von Neumann organisation: a CPU containing a control unit, ALU and registers, connected by buses to a single memory holding both instructions and data, plus input and output units](images/von-neumann-gfg.webp)
@@ -1146,136 +1146,136 @@ Answer: (Answered in English, as required for IT topics.) A `microprocessor` is 
 
 Answer: A `microprocessor` is a single integrated circuit that contains the complete central processing unit of a computer — the arithmetic logic unit, the control unit and the registers. It fetches instructions from memory, decodes them and executes them, and it is often called the `brain` of the computer.
 
-    - The first one was the `Intel 4004` (1971), a 4-bit chip. Modern examples are the Intel Core i7, AMD Ryzen and the ARM Cortex family.
+   - The first one was the `Intel 4004` (1971), a 4-bit chip. Modern examples are the Intel Core i7, AMD Ryzen and the ARM Cortex family.
 
-    Main parts
-    ```
-            +---------------------------------------+
-            |            MICROPROCESSOR             |
-            |                                       |
-            |   +----------+     +-------------+    |
-            |   |   ALU    |     |  Registers  |    |
-            |   +----------+     +-------------+    |
-            |            \        /                 |
-            |          +--------------+             |
-            |          | Control Unit |             |
-            |          +--------------+             |
-            +---------------|-----------------------+
-                            |
-            Address bus  ---+---  Data bus  ---  Control bus
-    ```
-    - `ALU` — performs arithmetic (add, subtract, multiply, divide) and logic (AND, OR, NOT, XOR, compare).
-    - `Control unit` — decodes each instruction and generates the timing and control signals that make every other part act at the right moment.
-    - `Registers` — very fast internal storage: program counter, instruction register, accumulator, general-purpose registers and the flag register.
+   Main parts
+   ```
+           +---------------------------------------+
+           |            MICROPROCESSOR             |
+           |                                       |
+           |   +----------+     +-------------+    |
+           |   |   ALU    |     |  Registers  |    |
+           |   +----------+     +-------------+    |
+           |            \        /                 |
+           |          +--------------+             |
+           |          | Control Unit |             |
+           |          +--------------+             |
+           +---------------|-----------------------+
+                           |
+           Address bus  ---+---  Data bus  ---  Control bus
+   ```
+   - `ALU` — performs arithmetic (add, subtract, multiply, divide) and logic (AND, OR, NOT, XOR, compare).
+   - `Control unit` — decodes each instruction and generates the timing and control signals that make every other part act at the right moment.
+   - `Registers` — very fast internal storage: program counter, instruction register, accumulator, general-purpose registers and the flag register.
 
-    How it works — the instruction cycle
-    ```
-       FETCH   : read the instruction at the address in the program counter
-       DECODE  : work out what it means
-       EXECUTE : perform the operation
-       STORE   : write the result back
+   How it works — the instruction cycle
+   ```
+      FETCH   : read the instruction at the address in the program counter
+      DECODE  : work out what it means
+      EXECUTE : perform the operation
+      STORE   : write the result back
 
-       ... and repeat, millions of times per second.
-    ```
+      ... and repeat, millions of times per second.
+   ```
 
-    Characteristics that describe a microprocessor
-    ```
-       Word size   : 8, 16, 32 or 64 bits - how much data it handles at once
-       Clock speed : in MHz or GHz - how many cycles per second
-       Address bus width : decides how much memory it can address
-       Instruction set   : RISC or CISC
-       Number of cores   : how many independent execution units
-       Cache size        : the fast memory built into the chip
-    ```
+   Characteristics that describe a microprocessor
+   ```
+      Word size   : 8, 16, 32 or 64 bits - how much data it handles at once
+      Clock speed : in MHz or GHz - how many cycles per second
+      Address bus width : decides how much memory it can address
+      Instruction set   : RISC or CISC
+      Number of cores   : how many independent execution units
+      Cache size        : the fast memory built into the chip
+   ```
 
-    - It is `general purpose`: it runs an operating system and any program loaded into it, which is why RAM, ROM and I/O chips must be added around it. A `microcontroller`, by contrast, has all of those already on the same chip and runs one fixed embedded program.
+   - It is `general purpose`: it runs an operating system and any program loaded into it, which is why RAM, ROM and I/O chips must be added around it. A `microcontroller`, by contrast, has all of those already on the same chip and runs one fixed embedded program.
 
 3. **What is Microprocessor? Explain basic component of Microprocessor.** *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 868-869 (ET: N/A)]*
 
 Answer: A `microprocessor` is a single integrated circuit containing the complete central processing unit of a computer — the arithmetic logic unit, the control unit and the registers. It fetches instructions from memory, decodes them and executes them, and it is often called the brain of the computer.
 
-    Basic components
+   Basic components
 
-    1. Arithmetic Logic Unit (ALU)
-    - Performs every calculation and comparison.
-    ```
-       Arithmetic : ADD, SUB, MUL, DIV, INC, DEC
-       Logical    : AND, OR, NOT, XOR
-       Comparison and shift operations
-    ```
-    - It is purely combinational — it holds nothing itself; operands come from registers and results go back to them.
-    - It also produces the `flags` (zero, carry, sign, overflow, parity) that later instructions test.
+   1. Arithmetic Logic Unit (ALU)
+   - Performs every calculation and comparison.
+   ```
+      Arithmetic : ADD, SUB, MUL, DIV, INC, DEC
+      Logical    : AND, OR, NOT, XOR
+      Comparison and shift operations
+   ```
+   - It is purely combinational — it holds nothing itself; operands come from registers and results go back to them.
+   - It also produces the `flags` (zero, carry, sign, overflow, parity) that later instructions test.
 
-    2. Control Unit (CU)
-    - Directs every other part but computes nothing itself.
-    ```
-       Fetches the instruction pointed to by the program counter
-       Decodes it to determine the operation and the operands
-       Generates the timing and control signals for the ALU, the registers,
-           memory and I/O
-       Manages the buses and handles interrupts
-    ```
-    - It may be `hardwired` (fast, used in RISC) or `microprogrammed` (flexible, used in CISC).
+   2. Control Unit (CU)
+   - Directs every other part but computes nothing itself.
+   ```
+      Fetches the instruction pointed to by the program counter
+      Decodes it to determine the operation and the operands
+      Generates the timing and control signals for the ALU, the registers,
+          memory and I/O
+      Manages the buses and handles interrupts
+   ```
+   - It may be `hardwired` (fast, used in RISC) or `microprogrammed` (flexible, used in CISC).
 
-    3. Registers
-    - Very fast internal storage — one clock cycle to access, against hundreds for main memory.
-    ```
-       Program Counter (PC)      : address of the next instruction
-       Instruction Register (IR) : the instruction currently being decoded
-       Accumulator (AC)          : main working register for the ALU
-       MAR / MDR                 : memory address and data buffers
-       General-purpose registers : AX, BX, CX, DX
-       Stack Pointer (SP)        : top of the stack
-       Flag register             : status and control bits
-    ```
+   3. Registers
+   - Very fast internal storage — one clock cycle to access, against hundreds for main memory.
+   ```
+      Program Counter (PC)      : address of the next instruction
+      Instruction Register (IR) : the instruction currently being decoded
+      Accumulator (AC)          : main working register for the ALU
+      MAR / MDR                 : memory address and data buffers
+      General-purpose registers : AX, BX, CX, DX
+      Stack Pointer (SP)        : top of the stack
+      Flag register             : status and control bits
+   ```
 
-    4. Buses (the internal and external interconnect)
-    ```
-       Address bus : unidirectional, carries the location
-       Data bus    : bidirectional, carries the information
-       Control bus : carries read, write, clock, interrupt and reset signals
-    ```
+   4. Buses (the internal and external interconnect)
+   ```
+      Address bus : unidirectional, carries the location
+      Data bus    : bidirectional, carries the information
+      Control bus : carries read, write, clock, interrupt and reset signals
+   ```
 
-    5. Clock and timing circuit
-    - Supplies the pulse that synchronises every operation. Its frequency, in GHz, is the clock speed.
+   5. Clock and timing circuit
+   - Supplies the pulse that synchronises every operation. Its frequency, in GHz, is the clock speed.
 
-    6. Instruction decoder
-    - Part of the control unit; translates the opcode into the specific set of control signals needed.
+   6. Instruction decoder
+   - Part of the control unit; translates the opcode into the specific set of control signals needed.
 
-    7. Cache memory (in modern processors)
-    - Small, very fast memory built onto the chip, holding recently used instructions and data so the CPU is not forced to wait for main memory.
+   7. Cache memory (in modern processors)
+   - Small, very fast memory built onto the chip, holding recently used instructions and data so the CPU is not forced to wait for main memory.
 
-    Block diagram
-    ```
-         +-------------------------------------------------+
-         |                 MICROPROCESSOR                  |
-         |                                                 |
-         |  +----------+   +-------------+   +----------+  |
-         |  |   ALU    |<->|  Registers  |<->|  Cache   |  |
-         |  +----------+   +-------------+   +----------+  |
-         |        ^               ^                        |
-         |        |               |                        |
-         |  +-----+---------------+---------------------+  |
-         |  |  Control Unit  +  Instruction Decoder     |  |
-         |  +--------------------------------------------+ |
-         |                     ^                           |
-         |                  Clock                          |
-         +---------------------|---------------------------+
-                               |
-         Address bus  ---------+------- Data bus ------- Control bus
-                               |
-                        Memory and I/O devices
-    ```
+   Block diagram
+   ```
+        +-------------------------------------------------+
+        |                 MICROPROCESSOR                  |
+        |                                                 |
+        |  +----------+   +-------------+   +----------+  |
+        |  |   ALU    |<->|  Registers  |<->|  Cache   |  |
+        |  +----------+   +-------------+   +----------+  |
+        |        ^               ^                        |
+        |        |               |                        |
+        |  +-----+---------------+---------------------+  |
+        |  |  Control Unit  +  Instruction Decoder     |  |
+        |  +--------------------------------------------+ |
+        |                     ^                           |
+        |                  Clock                          |
+        +---------------------|---------------------------+
+                              |
+        Address bus  ---------+------- Data bus ------- Control bus
+                              |
+                       Memory and I/O devices
+   ```
 
-    Working — the instruction cycle
-    ```
-       FETCH   : the CU uses the PC to read the next instruction into the IR
-       DECODE  : the instruction decoder works out what is required
-       EXECUTE : the ALU performs the operation on register data
-       STORE   : the result is written back, and the PC advances
-    ```
+   Working — the instruction cycle
+   ```
+      FETCH   : the CU uses the PC to read the next instruction into the IR
+      DECODE  : the instruction decoder works out what is required
+      EXECUTE : the ALU performs the operation on register data
+      STORE   : the result is written back, and the PC advances
+   ```
 
-    - Characteristics used to describe a microprocessor: `word size` (8, 16, 32, 64 bits), `clock speed`, `address bus width`, `instruction set` (RISC or CISC), `number of cores` and `cache size`.
+   - Characteristics used to describe a microprocessor: `word size` (8, 16, 32, 64 bits), `clock speed`, `address bus width`, `instruction set` (RISC or CISC), `number of cores` and `cache size`.
 
    The components inside
    ![A microprocessor's internal blocks: the arithmetic logic unit, the control unit and the register array, linked to the address, data and control buses](images/von-neumann-gfg.webp)
@@ -1285,25 +1285,25 @@ Answer: A `microprocessor` is a single integrated circuit containing the complet
 4. **Microprocessor কি? এর আবিষ্কারে তথ্য ও যোগাযোগ প্রযুক্তিতে কি ধরনের অগ্রগতি সাধিত হয়েছে ব্যাখ্যা করুন।** *[DMLC Assistant Teacher (ICT) 2021 compact it 827 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What a microprocessor is
-    - A `microprocessor` is a single integrated circuit containing the complete CPU — ALU, control unit and registers — that fetches, decodes and executes instructions.
-    - The first was the `Intel 4004` (1971): a 4-bit chip with 2,300 transistors at 740 kHz; a modern processor has tens of billions of transistors at several GHz.
-    ```
-       ALU           : arithmetic and logic operations
-       Control unit  : decodes instructions, generates timing signals
-       Registers     : PC, IR, accumulator, flags, general purpose
-    ```
+  - A `microprocessor` is a single integrated circuit containing the complete CPU — ALU, control unit and registers — that fetches, decodes and executes instructions.
+  - The first was the `Intel 4004` (1971): a 4-bit chip with 2,300 transistors at 740 kHz; a modern processor has tens of billions of transistors at several GHz.
+  ```
+     ALU           : arithmetic and logic operations
+     Control unit  : decodes instructions, generates timing signals
+     Registers     : PC, IR, accumulator, flags, general purpose
+  ```
 
-    Advances it brought to ICT
-    - Miniaturisation and the PC: putting the whole CPU on one chip moved computing from room-sized institutional machines to every desk and home.
-    - Falling cost, rising power: Moore's law (transistors doubling roughly every 2 years) made computing cheap enough for ordinary people — the single biggest driver of ICT's spread.
-    - Telecom and the Internet: routers, switches, modems and digital exchanges are all microprocessor-based, making packet switching and the Internet practical.
-    - Mobile and embedded computing: a smartphone is a microprocessor with a radio (mobile banking, bKash/Nagad, video calling); microcontrollers now run washing machines, cars, medical devices and industrial plants — most processors made today go into embedded systems, not PCs.
-    - Automation, new services and AI: PLCs, CNC and robots raised manufacturing productivity; e-governance, online banking, e-commerce and telemedicine emerged; in Bangladesh this underpins Digital Bangladesh (NID, e-passport, mobile financial services); modern processors/GPUs also made machine learning and big data practical.
+   Advances it brought to ICT
+   - Miniaturisation and the PC: putting the whole CPU on one chip moved computing from room-sized institutional machines to every desk and home.
+   - Falling cost, rising power: Moore's law (transistors doubling roughly every 2 years) made computing cheap enough for ordinary people — the single biggest driver of ICT's spread.
+   - Telecom and the Internet: routers, switches, modems and digital exchanges are all microprocessor-based, making packet switching and the Internet practical.
+   - Mobile and embedded computing: a smartphone is a microprocessor with a radio (mobile banking, bKash/Nagad, video calling); microcontrollers now run washing machines, cars, medical devices and industrial plants — most processors made today go into embedded systems, not PCs.
+   - Automation, new services and AI: PLCs, CNC and robots raised manufacturing productivity; e-governance, online banking, e-commerce and telemedicine emerged; in Bangladesh this underpins Digital Bangladesh (NID, e-passport, mobile financial services); modern processors/GPUs also made machine learning and big data practical.
 
-    Cost of the advance
-    - New risks: cybercrime, privacy loss, the digital divide, e-waste, and dependence on foreign chip supply chains.
+   Cost of the advance
+   - New risks: cybercrime, privacy loss, the digital divide, e-waste, and dependence on foreign chip supply chains.
 
-    - Summary: the microprocessor turned computing from a rare institutional resource into a cheap component usable anywhere — the PC, the Internet, mobile phones, embedded automation and AI all followed from that one change.
+   - Summary: the microprocessor turned computing from a rare institutional resource into a cheap component usable anywhere — the PC, the Internet, mobile phones, embedded automation and AI all followed from that one change.
 
 ### Bus Architecture (System/Data/USB) (4)
 
@@ -1364,80 +1364,80 @@ Answer: (Answered in English, as required for IT topics.) What a microprocessor 
 
 Answer: (Answered in English, as required for IT topics.) A `bus` is a set of parallel wires that carries signals between the parts of a computer. A typical microcomputer has `three` system buses.
 
-    The three buses
+   The three buses
 
-    `Address bus`
-    - Carries the `address` of the memory location or I/O port the CPU wants to reach.
-    - It is `unidirectional` — only the CPU drives it.
-    - Its width fixes how much memory can be addressed:
-    ```
-       16 lines -> 2^16 = 64 KB
-       20 lines -> 2^20 = 1 MB      (8086)
-       32 lines -> 2^32 = 4 GB
-    ```
+   `Address bus`
+   - Carries the `address` of the memory location or I/O port the CPU wants to reach.
+   - It is `unidirectional` — only the CPU drives it.
+   - Its width fixes how much memory can be addressed:
+   ```
+      16 lines -> 2^16 = 64 KB
+      20 lines -> 2^20 = 1 MB      (8086)
+      32 lines -> 2^32 = 4 GB
+   ```
 
-    `Data bus`
-    - Carries the actual `data` being read or written.
-    - It is `bidirectional` — data flows both ways.
-    - Its width defines the word size: 8, 16, 32 or 64 bits.
+   `Data bus`
+   - Carries the actual `data` being read or written.
+   - It is `bidirectional` — data flows both ways.
+   - Its width defines the word size: 8, 16, 32 or 64 bits.
 
-    `Control bus`
-    - Carries the `timing and command` signals that say what is to happen and when.
-    ```
-       RD'   (read)          WR'   (write)
-       MEMR' , MEMW'         IOR'  , IOW'
-       CLK   (clock)         RESET
-       INTR  (interrupt request)   INTA' (interrupt acknowledge)
-       HOLD / HLDA           (bus request and grant, for DMA)
-       ALE   (address latch enable)
-    ```
-    - Individual lines are unidirectional, but the bus as a whole carries signals in both directions.
+   `Control bus`
+   - Carries the `timing and command` signals that say what is to happen and when.
+   ```
+      RD'   (read)          WR'   (write)
+      MEMR' , MEMW'         IOR'  , IOW'
+      CLK   (clock)         RESET
+      INTR  (interrupt request)   INTA' (interrupt acknowledge)
+      HOLD / HLDA           (bus request and grant, for DMA)
+      ALE   (address latch enable)
+   ```
+   - Individual lines are unidirectional, but the bus as a whole carries signals in both directions.
 
-    Connection of a microprocessor to RAM, ROM and I/O
-    ```
-                        +------------------------+
-                        |    MICROPROCESSOR      |
-                        +------------------------+
-                            |        |       |
-         ADDRESS BUS  ======+========+=======+=========================
-         (unidirectional)   |        |       |        |        |
-                            |        |       |        |        |
-         DATA BUS     <=====+========+=======+========+========+======>
-         (bidirectional)    |        |       |        |        |
-                            |        |       |        |        |
-         CONTROL BUS  ------+--------+-------+--------+--------+------
-                            |        |       |        |        |
-                            v        v       v        v        v
-                        +-------+ +-----+ +-----+ +-------+ +-------+
-                        | ADDR  | | RAM | | ROM | | Input | |Output |
-                        |DECODER| |     | |     | | port  | | port  |
-                        +-------+ +-----+ +-----+ +-------+ +-------+
-                            |        ^       ^        ^        ^
-                            +--------+-------+--------+--------+
-                              chip select (CS') lines
-    ```
+   Connection of a microprocessor to RAM, ROM and I/O
+   ```
+                       +------------------------+
+                       |    MICROPROCESSOR      |
+                       +------------------------+
+                           |        |       |
+        ADDRESS BUS  ======+========+=======+=========================
+        (unidirectional)   |        |       |        |        |
+                           |        |       |        |        |
+        DATA BUS     <=====+========+=======+========+========+======>
+        (bidirectional)    |        |       |        |        |
+                           |        |       |        |        |
+        CONTROL BUS  ------+--------+-------+--------+--------+------
+                           |        |       |        |        |
+                           v        v       v        v        v
+                       +-------+ +-----+ +-----+ +-------+ +-------+
+                       | ADDR  | | RAM | | ROM | | Input | |Output |
+                       |DECODER| |     | |     | | port  | | port  |
+                       +-------+ +-----+ +-----+ +-------+ +-------+
+                           |        ^       ^        ^        ^
+                           +--------+-------+--------+--------+
+                             chip select (CS') lines
+   ```
 
-    How a memory read happens
-    ```
-       1. The CPU puts the address on the ADDRESS bus.
-       2. The address decoder compares the high-order bits and asserts the
-          CS' of exactly one chip - RAM, ROM or an I/O port.
-       3. The CPU asserts MEMR' on the CONTROL bus.
-       4. The selected chip places its contents on the DATA bus.
-       5. The CPU reads the data bus into a register.
-    ```
+   How a memory read happens
+   ```
+      1. The CPU puts the address on the ADDRESS bus.
+      2. The address decoder compares the high-order bits and asserts the
+         CS' of exactly one chip - RAM, ROM or an I/O port.
+      3. The CPU asserts MEMR' on the CONTROL bus.
+      4. The selected chip places its contents on the DATA bus.
+      5. The CPU reads the data bus into a register.
+   ```
 
-    Why an address decoder is needed
-    - Every device must respond to its own range of addresses only. Without decoding, two chips would drive the data bus at once and the data would be corrupted. The decoder is usually a `3-to-8 decoder (74LS138)` or a small array of gates.
+   Why an address decoder is needed
+   - Every device must respond to its own range of addresses only. Without decoding, two chips would drive the data bus at once and the data would be corrupted. The decoder is usually a `3-to-8 decoder (74LS138)` or a small array of gates.
 
-    Other buses in a real computer
-    ```
-       PCI Express : expansion cards - graphics, network, NVMe SSD
-       SATA        : hard disks and optical drives
-       USB         : external peripherals
-       Memory bus  : between the CPU and RAM
-    ```
-    - Bus performance is measured by its `width` (bits) and its `clock speed`, whose product is the bandwidth. A wide, fast bus stops a fast CPU from being starved of data.
+   Other buses in a real computer
+   ```
+      PCI Express : expansion cards - graphics, network, NVMe SSD
+      SATA        : hard disks and optical drives
+      USB         : external peripherals
+      Memory bus  : between the CPU and RAM
+   ```
+   - Bus performance is measured by its `width` (bits) and its `clock speed`, whose product is the bandwidth. A wide, fast bus stops a fast CPU from being starved of data.
 
    RAM ও I/O-র সঙ্গে প্রসেসরের সংযোগ
    ![A microcomputer with the CPU connected to memory and I/O devices through the address, data and control buses](images/computer-components-gfg.webp)
@@ -1448,100 +1448,100 @@ Answer: (Answered in English, as required for IT topics.) A `bus` is a set of pa
 
 Answer: (Answered in English, as required for IT topics.) A `system bus` is the set of parallel conducting lines that carries information between the CPU, memory and I/O devices. It is the shared communication path of the whole computer.
 
-    - Only one device may drive the bus at a time, so an `arbitration` mechanism decides who gets it. All other devices keep their outputs in the high-impedance (tri-state) condition.
+   - Only one device may drive the bus at a time, so an `arbitration` mechanism decides who gets it. All other devices keep their outputs in the high-impedance (tri-state) condition.
 
-    The three types of system bus
+   The three types of system bus
 
-    1. Address bus
-    - Carries the `address` of the memory location or I/O port the CPU wants to reach.
-    - `Unidirectional` — only the CPU (or a DMA controller) drives it.
-    - Its width fixes the addressable memory:
-    ```
-       16 lines -> 2^16 = 64 KB      (8085)
-       20 lines -> 2^20 = 1 MB       (8086)
-       32 lines -> 2^32 = 4 GB
-    ```
+   1. Address bus
+   - Carries the `address` of the memory location or I/O port the CPU wants to reach.
+   - `Unidirectional` — only the CPU (or a DMA controller) drives it.
+   - Its width fixes the addressable memory:
+   ```
+      16 lines -> 2^16 = 64 KB      (8085)
+      20 lines -> 2^20 = 1 MB       (8086)
+      32 lines -> 2^32 = 4 GB
+   ```
 
-    2. Data bus
-    - Carries the `actual information` being read or written.
-    - `Bidirectional` — data flows both to and from the CPU.
-    - Its width is the word size: 8, 16, 32 or 64 bits. A wider data bus moves more per cycle, so the machine is faster.
+   2. Data bus
+   - Carries the `actual information` being read or written.
+   - `Bidirectional` — data flows both to and from the CPU.
+   - Its width is the word size: 8, 16, 32 or 64 bits. A wider data bus moves more per cycle, so the machine is faster.
 
-    3. Control bus
-    - Carries the `command and timing` signals that say what is to happen and when.
-    ```
-       RD'  , WR'          read and write
-       MEMR', MEMW'        memory read and write
-       IOR' , IOW'         I/O read and write
-       CLK                 clock, synchronises everything
-       RESET               initialise the system
-       INTR , INTA'        interrupt request and acknowledge
-       HOLD , HLDA         DMA bus request and grant
-       ALE                 address latch enable
-       READY               inserts wait states for slow devices
-    ```
-    - Individual lines are unidirectional, but the bus as a whole carries signals both ways.
+   3. Control bus
+   - Carries the `command and timing` signals that say what is to happen and when.
+   ```
+      RD'  , WR'          read and write
+      MEMR', MEMW'        memory read and write
+      IOR' , IOW'         I/O read and write
+      CLK                 clock, synchronises everything
+      RESET               initialise the system
+      INTR , INTA'        interrupt request and acknowledge
+      HOLD , HLDA         DMA bus request and grant
+      ALE                 address latch enable
+      READY               inserts wait states for slow devices
+   ```
+   - Individual lines are unidirectional, but the bus as a whole carries signals both ways.
 
-    Diagram
-    ```
-                        +------------------------+
-                        |          CPU           |
-                        +------------------------+
-                            |        |       |
-         ADDRESS BUS  ======+========+=======+============================>
-         (unidirectional)   |        |       |        |         |
-                            |        |       |        |         |
-         DATA BUS     <=====+========+=======+========+=========+========>
-         (bidirectional)    |        |       |        |         |
-                            |        |       |        |         |
-         CONTROL BUS  ------+--------+-------+--------+---------+-------->
-                            |        |       |        |         |
-                            v        v       v        v         v
-                         +-----+ +-----+ +-------+ +-------+ +-------+
-                         | RAM | | ROM | | Input | |Output | |  DMA  |
-                         +-----+ +-----+ +-------+ +-------+ +-------+
-    ```
+   Diagram
+   ```
+                       +------------------------+
+                       |          CPU           |
+                       +------------------------+
+                           |        |       |
+        ADDRESS BUS  ======+========+=======+============================>
+        (unidirectional)   |        |       |        |         |
+                           |        |       |        |         |
+        DATA BUS     <=====+========+=======+========+=========+========>
+        (bidirectional)    |        |       |        |         |
+                           |        |       |        |         |
+        CONTROL BUS  ------+--------+-------+--------+---------+-------->
+                           |        |       |        |         |
+                           v        v       v        v         v
+                        +-----+ +-----+ +-------+ +-------+ +-------+
+                        | RAM | | ROM | | Input | |Output | |  DMA  |
+                        +-----+ +-----+ +-------+ +-------+ +-------+
+   ```
 
-    ```
-    The three system buses
+   ```
+   The three system buses
 
-                        +-------------------+
-                        |        CPU        |
-                        +-------------------+
-                          |        |       ^
-            ADDRESS bus   |   CONTROL bus  |  DATA bus
-            (one way,     |   (one way,    |  (TWO ways)
-             CPU -> out)  |    CPU -> out) |
-                          v        v       |
-            +-------------+--------+-------+-------------+
-            |             |                |             |
-          RAM / ROM    I/O devices       DMA controller  ...
+                       +-------------------+
+                       |        CPU        |
+                       +-------------------+
+                         |        |       ^
+           ADDRESS bus   |   CONTROL bus  |  DATA bus
+           (one way,     |   (one way,    |  (TWO ways)
+            CPU -> out)  |    CPU -> out) |
+                         v        v       |
+           +-------------+--------+-------+-------------+
+           |             |                |             |
+         RAM / ROM    I/O devices       DMA controller  ...
 
-    ADDRESS bus : WHERE   - which memory location or port.  Unidirectional.
-    DATA bus    : WHAT    - the value itself.               Bidirectional.
-    CONTROL bus : WHEN /  - READ, WRITE, clock, interrupt,  Mostly one way,
-                  HOW       bus request/grant.              some lines inward.
-    ```
+   ADDRESS bus : WHERE   - which memory location or port.  Unidirectional.
+   DATA bus    : WHAT    - the value itself.               Bidirectional.
+   CONTROL bus : WHEN /  - READ, WRITE, clock, interrupt,  Mostly one way,
+                 HOW       bus request/grant.              some lines inward.
+   ```
 
-    A memory read, step by step
-    ```
-       1. The CPU places the address on the ADDRESS bus.
-       2. The address decoder asserts the chip-select of exactly one device.
-       3. The CPU asserts MEMR' on the CONTROL bus.
-       4. The selected chip drives the DATA bus with its contents.
-       5. The CPU latches the data into a register.
-    ```
+   A memory read, step by step
+   ```
+      1. The CPU places the address on the ADDRESS bus.
+      2. The address decoder asserts the chip-select of exactly one device.
+      3. The CPU asserts MEMR' on the CONTROL bus.
+      4. The selected chip drives the DATA bus with its contents.
+      5. The CPU latches the data into a register.
+   ```
 
-    Other buses in a modern computer
-    ```
-       Internal (CPU) bus : between the ALU, registers and control unit
-       Memory bus         : CPU to RAM
-       PCI Express        : graphics cards, NVMe SSDs, network cards
-       SATA               : hard disks and optical drives
-       USB                : external peripherals
-    ```
+   Other buses in a modern computer
+   ```
+      Internal (CPU) bus : between the ALU, registers and control unit
+      Memory bus         : CPU to RAM
+      PCI Express        : graphics cards, NVMe SSDs, network cards
+      SATA               : hard disks and optical drives
+      USB                : external peripherals
+   ```
 
-    - Bus performance is `width x clock speed = bandwidth`. A narrow or slow bus becomes the bottleneck of the whole machine, which is why the bus is often the limiting factor rather than the CPU itself.
+   - Bus performance is `width x clock speed = bandwidth`. A narrow or slow bus becomes the bottleneck of the whole machine, which is why the bus is often the limiting factor rather than the CPU itself.
 
    The three buses
    ![A computer system in which the processor, memory and input-output units are joined by the address, data and control buses](images/computer-components-gfg.webp)
@@ -1552,91 +1552,91 @@ Answer: (Answered in English, as required for IT topics.) A `system bus` is the 
 
 Answer: `USB` (Universal Serial Bus) is a serial interface standard for connecting peripherals to a computer. It provides both `data` and `power` over one cable and supports `hot plugging` and `plug and play`.
 
-    Necessary components of a USB system
+   Necessary components of a USB system
 
-    1. USB Host
-    - The computer, which controls the whole bus. There is exactly `one` host per USB system.
-    - Contains the `host controller` hardware and the software stack. It is the only device that can initiate a transfer — devices never speak unless asked.
-    - Its jobs: detect attachment and removal, assign each device a 7-bit address, enumerate and configure devices, schedule all traffic, and manage power.
+   1. USB Host
+   - The computer, which controls the whole bus. There is exactly `one` host per USB system.
+   - Contains the `host controller` hardware and the software stack. It is the only device that can initiate a transfer — devices never speak unless asked.
+   - Its jobs: detect attachment and removal, assign each device a 7-bit address, enumerate and configure devices, schedule all traffic, and manage power.
 
-    2. USB Hub
-    - Expands one port into several. The `root hub` is inside the host controller; external hubs can be chained up to `5 tiers` deep, with a maximum of `127 devices` on one bus.
-    - Detects attachment and removal on its downstream ports and reports it to the host, and distributes power.
+   2. USB Hub
+   - Expands one port into several. The `root hub` is inside the host controller; external hubs can be chained up to `5 tiers` deep, with a maximum of `127 devices` on one bus.
+   - Detects attachment and removal on its downstream ports and reports it to the host, and distributes power.
 
-    3. USB Device (function)
-    - The peripheral: keyboard, mouse, printer, camera, pen drive, external disk.
-    ```
-       Bus powered  : takes power from the cable (up to 500 mA at USB 2.0,
-                      900 mA at USB 3.0, far more with USB-C Power Delivery)
-       Self powered : has its own supply
-    ```
-    - Each device contains `endpoints` — buffers that are the real source and destination of data — grouped into `pipes` between the host and the device.
+   3. USB Device (function)
+   - The peripheral: keyboard, mouse, printer, camera, pen drive, external disk.
+   ```
+      Bus powered  : takes power from the cable (up to 500 mA at USB 2.0,
+                     900 mA at USB 3.0, far more with USB-C Power Delivery)
+      Self powered : has its own supply
+   ```
+   - Each device contains `endpoints` — buffers that are the real source and destination of data — grouped into `pipes` between the host and the device.
 
-    4. USB Cable and connectors
-    ```
-       USB 2.0 cable : 4 wires
-            VBUS  (+5 V)     GND        D+  and  D-  (differential data pair)
+   4. USB Cable and connectors
+   ```
+      USB 2.0 cable : 4 wires
+           VBUS  (+5 V)     GND        D+  and  D-  (differential data pair)
 
-       USB 3.x adds 5 more wires for two SuperSpeed differential pairs
-       USB-C : 24 pins, reversible, supports up to 100 W and alternate modes
-    ```
-    - The differential pair gives good noise immunity; the maximum cable length is 5 m for USB 2.0 and 3 m for USB 3.0.
+      USB 3.x adds 5 more wires for two SuperSpeed differential pairs
+      USB-C : 24 pins, reversible, supports up to 100 W and alternate modes
+   ```
+   - The differential pair gives good noise immunity; the maximum cable length is 5 m for USB 2.0 and 3 m for USB 3.0.
 
-    5. USB Controller and software stack
-    ```
-       Host controller (xHCI / EHCI / OHCI) : the hardware that drives the bus
-       Host controller driver               : lowest software layer
-       USB core driver                      : enumeration, addressing, scheduling
-       Class drivers (HID, mass storage, audio, CDC) : per device type
-       Application
-    ```
+   5. USB Controller and software stack
+   ```
+      Host controller (xHCI / EHCI / OHCI) : the hardware that drives the bus
+      Host controller driver               : lowest software layer
+      USB core driver                      : enumeration, addressing, scheduling
+      Class drivers (HID, mass storage, audio, CDC) : per device type
+      Application
+   ```
 
-    Block diagram
-    ```
-       +--------------------------------------------+
-       |                  HOST (PC)                 |
-       |   +----------------+   +---------------+   |
-       |   | Application    |   | Class drivers |   |
-       |   +----------------+   +---------------+   |
-       |   | USB core driver / host controller  |   |
-       |   +------------------------------------+   |
-       |   |     Host Controller + Root Hub     |   |
-       +---+------------------------------------+---+
-                        |            |
-                  +-----+            +--------+
-                  |                           |
-            +-----------+              +-------------+
-            | USB Hub   |              |  Device     |
-            +-----------+              | (keyboard)  |
-              |       |                +-------------+
-         +--------+ +--------+
-         | Device | | Device |
-         | (mouse)| |(pendrive)
-         +--------+ +--------+
-    ```
+   Block diagram
+   ```
+      +--------------------------------------------+
+      |                  HOST (PC)                 |
+      |   +----------------+   +---------------+   |
+      |   | Application    |   | Class drivers |   |
+      |   +----------------+   +---------------+   |
+      |   | USB core driver / host controller  |   |
+      |   +------------------------------------+   |
+      |   |     Host Controller + Root Hub     |   |
+      +---+------------------------------------+---+
+                       |            |
+                 +-----+            +--------+
+                 |                           |
+           +-----------+              +-------------+
+           | USB Hub   |              |  Device     |
+           +-----------+              | (keyboard)  |
+             |       |                +-------------+
+        +--------+ +--------+
+        | Device | | Device |
+        | (mouse)| |(pendrive)
+        +--------+ +--------+
+   ```
 
-    Four transfer types
-    ```
-       Control     : setup and configuration commands. Guaranteed, used at
-                     enumeration.
-       Bulk        : large, error-free but not time-critical data.
-                     Printers, pen drives, external disks.
-       Interrupt   : small, low-latency, polled at a guaranteed interval.
-                     Keyboard, mouse.
-       Isochronous : guaranteed bandwidth, no retransmission.
-                     Audio and video, where being on time matters more
-                     than being perfect.
-    ```
+   Four transfer types
+   ```
+      Control     : setup and configuration commands. Guaranteed, used at
+                    enumeration.
+      Bulk        : large, error-free but not time-critical data.
+                    Printers, pen drives, external disks.
+      Interrupt   : small, low-latency, polled at a guaranteed interval.
+                    Keyboard, mouse.
+      Isochronous : guaranteed bandwidth, no retransmission.
+                    Audio and video, where being on time matters more
+                    than being perfect.
+   ```
 
-    Speeds
-    ```
-       USB 1.1 : 1.5 Mbps (Low) , 12 Mbps (Full)
-       USB 2.0 : 480 Mbps (High Speed)
-       USB 3.0 : 5 Gbps        USB 3.1 : 10 Gbps
-       USB 3.2 : 20 Gbps       USB4    : 40 Gbps
-    ```
+   Speeds
+   ```
+      USB 1.1 : 1.5 Mbps (Low) , 12 Mbps (Full)
+      USB 2.0 : 480 Mbps (High Speed)
+      USB 3.0 : 5 Gbps        USB 3.1 : 10 Gbps
+      USB 3.2 : 20 Gbps       USB4    : 40 Gbps
+   ```
 
-    - Why USB replaced the old serial and parallel ports: one standard connector for every device, hot pluggable, self-configuring, supplies power, and up to 127 devices on one bus instead of one device per dedicated port.
+   - Why USB replaced the old serial and parallel ports: one standard connector for every device, hot pluggable, self-configuring, supplies power, and up to 127 devices on one bus instead of one device per dedicated port.
 
 ### Bit-Width & Speed Comparisons (4)
 
@@ -1759,53 +1759,53 @@ Answer: 32-bit versus 64-bit microprocessor
 4. **8-bit microprocessor and 16-bit microprocessor write the data and address widths?** *[PGCB Assistant Engineer (CSE) 30.09.2021 compact it 864 (ET: BUET)]*
 
 Answer: The `data bus width` is how many bits the processor transfers at once. The `address bus width` decides how much memory it can address.
-    ```
-       Addressable memory = 2^(number of address lines)
-    ```
+  ```
+     Addressable memory = 2^(number of address lines)
+  ```
 
-    8-bit microprocessor — for example the Intel 8085
-    ```
-       Data bus    : 8 bits    (D0 - D7)
-       Address bus : 16 bits   (A0 - A15)
+   8-bit microprocessor — for example the Intel 8085
+   ```
+      Data bus    : 8 bits    (D0 - D7)
+      Address bus : 16 bits   (A0 - A15)
 
-       Addressable memory = 2^16 = 65,536 bytes = 64 KB
-    ```
-    - Registers are 8 bits wide, though pairs can be combined to form 16-bit addresses.
-    - The lower 8 address lines are `multiplexed` with the data lines (AD0-AD7) to save pins, and are separated by an external latch using the `ALE` signal.
-    - Other 8-bit processors: Intel 8080, Zilog Z80, Motorola 6800.
+      Addressable memory = 2^16 = 65,536 bytes = 64 KB
+   ```
+   - Registers are 8 bits wide, though pairs can be combined to form 16-bit addresses.
+   - The lower 8 address lines are `multiplexed` with the data lines (AD0-AD7) to save pins, and are separated by an external latch using the `ALE` signal.
+   - Other 8-bit processors: Intel 8080, Zilog Z80, Motorola 6800.
 
-    16-bit microprocessor — for example the Intel 8086
-    ```
-       Data bus    : 16 bits   (D0 - D15)
-       Address bus : 20 bits   (A0 - A19)
+   16-bit microprocessor — for example the Intel 8086
+   ```
+      Data bus    : 16 bits   (D0 - D15)
+      Address bus : 20 bits   (A0 - A19)
 
-       Addressable memory = 2^20 = 1,048,576 bytes = 1 MB
-    ```
-    - Registers are 16 bits wide. The 20-bit physical address is formed by the segment mechanism:
-    ```
-       Physical address = segment register x 16 + offset
-    ```
-    - Address and data lines are again multiplexed, as AD0-AD15.
-    - The related `8088` is internally 16-bit but has only an `8-bit` external data bus, which is why the original IBM PC was cheaper to build.
+      Addressable memory = 2^20 = 1,048,576 bytes = 1 MB
+   ```
+   - Registers are 16 bits wide. The 20-bit physical address is formed by the segment mechanism:
+   ```
+      Physical address = segment register x 16 + offset
+   ```
+   - Address and data lines are again multiplexed, as AD0-AD15.
+   - The related `8088` is internally 16-bit but has only an `8-bit` external data bus, which is why the original IBM PC was cheaper to build.
 
-    Comparison
+   Comparison
 
-    | Point | 8-bit (8085) | 16-bit (8086) |
-    |---|---|---|
-    | Data bus | 8 bits | 16 bits |
-    | Address bus | 16 bits | 20 bits |
-    | Memory addressable | 64 KB | 1 MB |
-    | Register size | 8 bits | 16 bits |
-    | Instruction queue | None | 6 bytes |
-    | Speed | Slower | Faster |
+   | Point | 8-bit (8085) | 16-bit (8086) |
+   |---|---|---|
+   | Data bus | 8 bits | 16 bits |
+   | Address bus | 16 bits | 20 bits |
+   | Memory addressable | 64 KB | 1 MB |
+   | Register size | 8 bits | 16 bits |
+   | Instruction queue | None | 6 bytes |
+   | Speed | Slower | Faster |
 
-    Wider processors, for completeness
-    ```
-       32-bit (80386) : data 32 bits , address 32 bits -> 2^32 = 4 GB
-       64-bit (x86-64): data 64 bits , address 48 bits used -> 256 TB in practice
-    ```
+   Wider processors, for completeness
+   ```
+      32-bit (80386) : data 32 bits , address 32 bits -> 2^32 = 4 GB
+      64-bit (x86-64): data 64 bits , address 48 bits used -> 256 TB in practice
+   ```
 
-    - The point to state clearly: the `data bus` decides how much information moves per transfer, and therefore the speed; the `address bus` decides how much memory the processor can reach, and therefore the capacity. The two are independent — the 8085 has an 8-bit data bus but a 16-bit address bus.
+   - The point to state clearly: the `data bus` decides how much information moves per transfer, and therefore the speed; the `address bus` decides how much memory the processor can reach, and therefore the capacity. The two are independent — the 8085 has an 8-bit data bus but a 16-bit address bus.
 
 ### GPU (3)
 
@@ -1901,40 +1901,40 @@ Answer: `GPU` stands for `Graphics Processing Unit`.
 
 Answer: A `GPU (Graphics Processing Unit)` is a specialised processor with thousands of small cores, built to perform many simple calculations at the same time.
 
-    Original function — graphics rendering
-    - `Geometry processing` — transforming 3D vertex coordinates, applying rotation, scaling and perspective projection.
-    - `Rasterization` — converting the resulting triangles into pixels on the screen.
-    - `Shading and texturing` — computing the colour of every pixel, applying textures, lighting, shadows and reflections. This is the heaviest work, and it is identical for millions of pixels, which is exactly what a GPU is built for.
-    - `Frame buffer output` — assembling the finished image and sending it to the display, 60 or more times a second.
-    - `Video decoding and encoding` — dedicated hardware blocks for H.264, H.265 and AV1, so video playback costs almost no CPU time.
+   Original function — graphics rendering
+   - `Geometry processing` — transforming 3D vertex coordinates, applying rotation, scaling and perspective projection.
+   - `Rasterization` — converting the resulting triangles into pixels on the screen.
+   - `Shading and texturing` — computing the colour of every pixel, applying textures, lighting, shadows and reflections. This is the heaviest work, and it is identical for millions of pixels, which is exactly what a GPU is built for.
+   - `Frame buffer output` — assembling the finished image and sending it to the display, 60 or more times a second.
+   - `Video decoding and encoding` — dedicated hardware blocks for H.264, H.265 and AV1, so video playback costs almost no CPU time.
 
-    Modern function — general-purpose parallel computing (GPGPU)
-    - `Deep learning` — training and running a neural network is billions of independent multiply-and-add operations on matrices, which maps perfectly onto a GPU. This is why GPUs became the standard hardware for AI.
-    - `Scientific computing` — weather simulation, computational fluid dynamics, molecular dynamics, finite element analysis, genome sequencing.
-    - `Image and signal processing` — filtering, convolution, medical image reconstruction.
-    - `Cryptography and mining` — hashing is highly parallel.
-    - `Physics simulation` in games — cloth, fluid, particle systems.
-    - Programmed with `CUDA` (NVIDIA) or `OpenCL` (open standard).
+   Modern function — general-purpose parallel computing (GPGPU)
+   - `Deep learning` — training and running a neural network is billions of independent multiply-and-add operations on matrices, which maps perfectly onto a GPU. This is why GPUs became the standard hardware for AI.
+   - `Scientific computing` — weather simulation, computational fluid dynamics, molecular dynamics, finite element analysis, genome sequencing.
+   - `Image and signal processing` — filtering, convolution, medical image reconstruction.
+   - `Cryptography and mining` — hashing is highly parallel.
+   - `Physics simulation` in games — cloth, fluid, particle systems.
+   - Programmed with `CUDA` (NVIDIA) or `OpenCL` (open standard).
 
-    Why it is good at this
-    ```
-       CPU : a few powerful cores  -> optimised for LOW LATENCY, one task fast
-       GPU : thousands of small cores -> optimised for HIGH THROUGHPUT,
-                                         the same operation on many data items
+   Why it is good at this
+   ```
+      CPU : a few powerful cores  -> optimised for LOW LATENCY, one task fast
+      GPU : thousands of small cores -> optimised for HIGH THROUGHPUT,
+                                        the same operation on many data items
 
-       Adding two arrays of a million elements :
-          CPU loops a million times on a few cores
-          GPU launches a million threads and runs thousands at once
-    ```
-    - The model is `SIMD` — Single Instruction, Multiple Data. Its weakness is branching: cores in a group must all execute the same instruction, so heavy `if` logic wastes most of them.
+      Adding two arrays of a million elements :
+         CPU loops a million times on a few cores
+         GPU launches a million threads and runs thousands at once
+   ```
+   - The model is `SIMD` — Single Instruction, Multiple Data. Its weakness is branching: cores in a group must all execute the same instruction, so heavy `if` logic wastes most of them.
 
-    Types
-    ```
-       Integrated GPU : inside the CPU package, shares system RAM, low power
-       Dedicated GPU  : a separate card with its own fast VRAM, far more powerful
-    ```
+   Types
+   ```
+      Integrated GPU : inside the CPU package, shares system RAM, low power
+      Dedicated GPU  : a separate card with its own fast VRAM, far more powerful
+   ```
 
-    - The CPU and GPU work `together`: the CPU runs the operating system and decides what to do, then hands the large uniform number-crunching to the GPU.
+   - The CPU and GPU work `together`: the CPU runs the operating system and decides what to do, then hands the large uniform number-crunching to the GPU.
 
    What the many cores are for
    ![A GPU's grid of many small cores contrasted with a CPU's handful of large cores](images/gpu-cores-gfg.webp)
@@ -1946,164 +1946,164 @@ Answer: A `GPU (Graphics Processing Unit)` is a specialised processor with thous
 1. **Explain the necessary steps to communicate through a programmable peripheral interfacing device (8255 Microprocessor).** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022 compact it 672 (ET: N/A)]*
 
 Answer: The `8255 PPI` (Programmable Peripheral Interface) gives a microprocessor 24 programmable I/O lines, arranged as three 8-bit ports.
-    ```
-       Port A  : 8 lines  (PA0 - PA7)
-       Port B  : 8 lines  (PB0 - PB7)
-       Port C  : 8 lines  (PC0 - PC7), which can be split into two 4-bit halves
-       Control word register : sets the direction and mode of each port
-    ```
+  ```
+     Port A  : 8 lines  (PA0 - PA7)
+     Port B  : 8 lines  (PB0 - PB7)
+     Port C  : 8 lines  (PC0 - PC7), which can be split into two 4-bit halves
+     Control word register : sets the direction and mode of each port
+  ```
 
-    Block diagram
-    ```
-                        +--------------------------+
-       D0-D7  <-------->|  Data bus buffer         |
-                        |                          |<-----> PA0-PA7  (Port A)
-       RD'    --------->|  Read / Write            |
-       WR'    --------->|  control logic           |<-----> PB0-PB7  (Port B)
-       A0, A1 --------->|                          |
-       CS'    --------->|  Group A and Group B     |<-----> PC0-PC7  (Port C)
-       RESET  --------->|  control                 |
-                        +--------------------------+
-    ```
+   Block diagram
+   ```
+                       +--------------------------+
+      D0-D7  <-------->|  Data bus buffer         |
+                       |                          |<-----> PA0-PA7  (Port A)
+      RD'    --------->|  Read / Write            |
+      WR'    --------->|  control logic           |<-----> PB0-PB7  (Port B)
+      A0, A1 --------->|                          |
+      CS'    --------->|  Group A and Group B     |<-----> PC0-PC7  (Port C)
+      RESET  --------->|  control                 |
+                       +--------------------------+
+   ```
 
-    Port selection by the address lines
-    ```
-       CS'  A1  A0 | Selected
-       ------------+--------------------
-        0    0   0 | Port A
-        0    0   1 | Port B
-        0    1   0 | Port C
-        0    1   1 | Control word register
-        1    x   x | Chip not selected
-    ```
+   Port selection by the address lines
+   ```
+      CS'  A1  A0 | Selected
+      ------------+--------------------
+       0    0   0 | Port A
+       0    0   1 | Port B
+       0    1   0 | Port C
+       0    1   1 | Control word register
+       1    x   x | Chip not selected
+   ```
 
-    Control word format (bit 7 = 1 selects I/O mode)
-    ```
-       D7  D6 D5   D4      D3      D2    D1      D0
-       ------------------------------------------------
-       1   Mode A  PortA  PortC    Mode  PortB  PortC
-           (2 bits) I/O   upper    B     I/O    lower
+   Control word format (bit 7 = 1 selects I/O mode)
+   ```
+      D7  D6 D5   D4      D3      D2    D1      D0
+      ------------------------------------------------
+      1   Mode A  PortA  PortC    Mode  PortB  PortC
+          (2 bits) I/O   upper    B     I/O    lower
 
-       D7 = 1  : I/O mode         D7 = 0 : bit set/reset mode
-       D6 D5   : 00 = Mode 0 , 01 = Mode 1 , 1x = Mode 2   (Group A)
-       D4      : 1 = Port A input   , 0 = output
-       D3      : 1 = Port C upper input , 0 = output
-       D2      : 0 = Mode 0 , 1 = Mode 1                   (Group B)
-       D1      : 1 = Port B input   , 0 = output
-       D0      : 1 = Port C lower input , 0 = output
-    ```
+      D7 = 1  : I/O mode         D7 = 0 : bit set/reset mode
+      D6 D5   : 00 = Mode 0 , 01 = Mode 1 , 1x = Mode 2   (Group A)
+      D4      : 1 = Port A input   , 0 = output
+      D3      : 1 = Port C upper input , 0 = output
+      D2      : 0 = Mode 0 , 1 = Mode 1                   (Group B)
+      D1      : 1 = Port B input   , 0 = output
+      D0      : 1 = Port C lower input , 0 = output
+   ```
 
-    Steps to communicate through the 8255
-    ```
-       1. Interface the chip.
-          Connect D0-D7 to the data bus, A0 and A1 to the two lowest address
-          lines, RD' and WR' to the control bus, and derive CS' from an address
-          decoder. Assign the four port addresses, for example 80H, 81H, 82H, 83H.
+   Steps to communicate through the 8255
+   ```
+      1. Interface the chip.
+         Connect D0-D7 to the data bus, A0 and A1 to the two lowest address
+         lines, RD' and WR' to the control bus, and derive CS' from an address
+         decoder. Assign the four port addresses, for example 80H, 81H, 82H, 83H.
 
-       2. RESET.
-          On reset all three ports default to INPUT mode. This is deliberate --
-          it prevents the chip driving an output into a peripheral before the
-          program has decided what the pin should be.
+      2. RESET.
+         On reset all three ports default to INPUT mode. This is deliberate --
+         it prevents the chip driving an output into a peripheral before the
+         program has decided what the pin should be.
 
-       3. Build the control word.
-          Decide the mode and the direction of each port and write down the
-          eight bits. Example : Mode 0, Port A output, Port B input,
-          Port C output :
+      3. Build the control word.
+         Decide the mode and the direction of each port and write down the
+         eight bits. Example : Mode 0, Port A output, Port B input,
+         Port C output :
 
-             D7 D6 D5 D4 D3 D2 D1 D0
-              1  0  0  0  0  0  1  0   = 82H
+            D7 D6 D5 D4 D3 D2 D1 D0
+             1  0  0  0  0  0  1  0   = 82H
 
-       4. Write the control word to the control register (address 83H).
-          This programs the chip.
+      4. Write the control word to the control register (address 83H).
+         This programs the chip.
 
-       5. Transfer data.
-          Read from or write to the port addresses like any I/O location.
+      5. Transfer data.
+         Read from or write to the port addresses like any I/O location.
 
-       6. Use handshaking if Mode 1 or 2 is selected.
-          Port C then supplies the STB', IBF, OBF' and ACK' signals and can
-          raise an interrupt to the CPU when the peripheral is ready.
-    ```
+      6. Use handshaking if Mode 1 or 2 is selected.
+         Port C then supplies the STB', IBF, OBF' and ACK' signals and can
+         raise an interrupt to the CPU when the peripheral is ready.
+   ```
 
-    Assembly example (8085 / 8086 style)
-    ```asm
-            MVI  A, 82H        ; control word: A out, B in, C out, Mode 0
-            OUT  83H           ; write it to the control register
+   Assembly example (8085 / 8086 style)
+   ```asm
+           MVI  A, 82H        ; control word: A out, B in, C out, Mode 0
+           OUT  83H           ; write it to the control register
 
-            MVI  A, 0FFH       ; data to send
-            OUT  80H           ; write to Port A  (output)
+           MVI  A, 0FFH       ; data to send
+           OUT  80H           ; write to Port A  (output)
 
-            IN   81H           ; read from Port B (input)
-            MOV  B, A          ; save the value
-    ```
+           IN   81H           ; read from Port B (input)
+           MOV  B, A          ; save the value
+   ```
 
-    Operating modes
-    ```
-       Mode 0 : simple I/O, no handshaking. Ports A, B and the two halves of C
-                are each independently input or output. The usual choice.
-       Mode 1 : handshake I/O. Ports A and B are data ports; Port C supplies
-                the handshake and interrupt lines.
-       Mode 2 : bidirectional handshake, available on Port A only.
-       BSR mode : with D7 = 0, any single bit of Port C can be set or reset
-                individually, without disturbing the others.
-    ```
+   Operating modes
+   ```
+      Mode 0 : simple I/O, no handshaking. Ports A, B and the two halves of C
+               are each independently input or output. The usual choice.
+      Mode 1 : handshake I/O. Ports A and B are data ports; Port C supplies
+               the handshake and interrupt lines.
+      Mode 2 : bidirectional handshake, available on Port A only.
+      BSR mode : with D7 = 0, any single bit of Port C can be set or reset
+               individually, without disturbing the others.
+   ```
 
-    - Practical point worth stating: the `bit set/reset (BSR) mode` writes to the same control register but with D7 = 0, so it does not change the port directions. It is used for toggling a single control line such as a relay or an LED.
+   - Practical point worth stating: the `bit set/reset (BSR) mode` writes to the same control register but with D7 = 0, so it does not change the port directions. It is used for toggling a single control line such as a relay or an LED.
 
 2. **(b) What is DMA? Why it is used for high-speed I/O devices?** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1025-1026 (ET: N/A)]*
 
 Answer: What DMA is
     - `DMA (Direct Memory Access)` lets an I/O device transfer data `directly to/from main memory` without the CPU handling each byte — a separate `DMA controller (DMAC)` takes over the buses and performs the transfer while the CPU does other work.
 
-    How it works
-    ```
-    A DMA transfer, step by step
+   How it works
+   ```
+   A DMA transfer, step by step
 
-    CPU            DMA Controller          I/O Device           Memory
-     |                   |                      |                  |
-     |-- 1. initialise ->|                      |                  |
-     |   source, dest,   |                      |                  |
-     |   count, direction|                      |                  |
-     |                   |<-- 2. DREQ ----------|                  |
-     |                   |    (data ready)      |                  |
-     |<-- 3. HOLD -------|                      |                  |
-     |   "give me the bus"                      |                  |
-     |                   |                      |                  |
-     |-- 4. HLDA ------->|                      |                  |
-     |   bus granted;    |                      |                  |
-     |   CPU floats its  |                      |                  |
-     |   address/data/   |                      |                  |
-     |   control buses   |                      |                  |
-     |                   |-- 5. transfer the data directly ------->|
-     |                   |    word by word, no CPU involvement     |
-     |                   |                      |                  |
-     |<-- 6. interrupt --|                      |                  |
-     |   count reached 0 |                      |                  |
-     |   CPU takes the buses back                                  |
-    ```
+   CPU            DMA Controller          I/O Device           Memory
+    |                   |                      |                  |
+    |-- 1. initialise ->|                      |                  |
+    |   source, dest,   |                      |                  |
+    |   count, direction|                      |                  |
+    |                   |<-- 2. DREQ ----------|                  |
+    |                   |    (data ready)      |                  |
+    |<-- 3. HOLD -------|                      |                  |
+    |   "give me the bus"                      |                  |
+    |                   |                      |                  |
+    |-- 4. HLDA ------->|                      |                  |
+    |   bus granted;    |                      |                  |
+    |   CPU floats its  |                      |                  |
+    |   address/data/   |                      |                  |
+    |   control buses   |                      |                  |
+    |                   |-- 5. transfer the data directly ------->|
+    |                   |    word by word, no CPU involvement     |
+    |                   |                      |                  |
+    |<-- 6. interrupt --|                      |                  |
+    |   count reached 0 |                      |                  |
+    |   CPU takes the buses back                                  |
+   ```
 
-    Modes of transfer
-    ```
-       Burst (block) mode : the DMAC keeps the bus until the whole block is
-                            moved. Fastest, but the CPU is stalled meanwhile.
-       Cycle stealing     : one word per bus acquisition; the CPU runs between
-                            transfers. Slower, but the CPU is not starved.
-       Transparent mode   : the DMAC transfers only in cycles the CPU is not
-                            using the bus. No CPU slowdown at all, but slowest.
-    ```
+   Modes of transfer
+   ```
+      Burst (block) mode : the DMAC keeps the bus until the whole block is
+                           moved. Fastest, but the CPU is stalled meanwhile.
+      Cycle stealing     : one word per bus acquisition; the CPU runs between
+                           transfers. Slower, but the CPU is not starved.
+      Transparent mode   : the DMAC transfers only in cycles the CPU is not
+                           using the bus. No CPU slowdown at all, but slowest.
+   ```
 
-    Why DMA suits high-speed I/O
-    - Programmed I/O spends several CPU instructions per byte (poll status, read, store, loop) — hundreds of millions for a 100MB file; interrupt-driven I/O avoids busy-waiting but still costs an ISR per byte/word.
-    - The DMAC moves a word per bus cycle with no fetch/decode/execute overhead, is far faster than any software loop, and frees the CPU for other work (multiprogramming).
-    - It matches high-throughput devices (disk, SSD, network, GPU) that produce data continuously — a software loop would lose data — and suits their natural block-transfer pattern to consecutive addresses, at lower power than a CPU copy loop.
+   Why DMA suits high-speed I/O
+   - Programmed I/O spends several CPU instructions per byte (poll status, read, store, loop) — hundreds of millions for a 100MB file; interrupt-driven I/O avoids busy-waiting but still costs an ISR per byte/word.
+   - The DMAC moves a word per bus cycle with no fetch/decode/execute overhead, is far faster than any software loop, and frees the CPU for other work (multiprogramming).
+   - It matches high-throughput devices (disk, SSD, network, GPU) that produce data continuously — a software loop would lose data — and suits their natural block-transfer pattern to consecutive addresses, at lower power than a CPU copy loop.
 
-    | Point | Programmed I/O | Interrupt-driven I/O | DMA |
-    |---|---|---|---|
-    | CPU involvement | Continuous polling | Once per byte/word | Once per block |
-    | Speed | Slowest | Medium | Fastest |
-    | CPU free during transfer | No | Partly | Yes |
-    | Suited to | Slow devices (keyboard) | Moderate devices | Disk, network, graphics |
+   | Point | Programmed I/O | Interrupt-driven I/O | DMA |
+   |---|---|---|---|
+   | CPU involvement | Continuous polling | Once per byte/word | Once per block |
+   | Speed | Slowest | Medium | Fastest |
+   | CPU free during transfer | No | Partly | Yes |
+   | Suited to | Slow devices (keyboard) | Moderate devices | Disk, network, graphics |
 
-    - Note: since the DMAC writes to memory behind the CPU's back, the cache may hold stale copies — solved with cache-coherency hardware or non-cacheable DMA buffers.
+   - Note: since the DMAC writes to memory behind the CPU's back, the cache may hold stale copies — solved with cache-coherency hardware or non-cacheable DMA buffers.
 
    DMA takes the CPU out of the loop
    ![Direct memory access, in which a DMA controller transfers data between an I/O device and main memory directly, with the CPU only starting the transfer and being interrupted when it completes](images/dma-gfg.webp)
@@ -2113,57 +2113,57 @@ Answer: What DMA is
 3. **What is SPI (Serial Peripheral Interface)? What are the advantages over parallel interface?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1276 (ET: N/A)]*
 
 Answer: What SPI is
-    - `SPI` is a synchronous, full-duplex serial protocol (Motorola) connecting a `master` (usually a microcontroller) to one or more `slave` devices over a short on-board distance, using four wires:
-    ```
-       SCLK : serial clock, generated by the master
-       MOSI : Master Out, Slave In   - data from master to slave
-       MISO : Master In, Slave Out   - data from slave to master
-       SS'  : slave select, one line per slave, active LOW
-    ```
+  - `SPI` is a synchronous, full-duplex serial protocol (Motorola) connecting a `master` (usually a microcontroller) to one or more `slave` devices over a short on-board distance, using four wires:
+  ```
+     SCLK : serial clock, generated by the master
+     MOSI : Master Out, Slave In   - data from master to slave
+     MISO : Master In, Slave Out   - data from slave to master
+     SS'  : slave select, one line per slave, active LOW
+  ```
 
-    Connection
-    ```
-            MASTER                          SLAVE 1
-       +--------------+                 +-------------+
-       | SCLK  -------|---------------->| SCLK        |
-       | MOSI  -------|---------------->| MOSI        |
-       | MISO  <------|-----------------| MISO        |
-       | SS1'  -------|---------------->| SS'         |
-       | SS2'  -------|----+            +-------------+
-       +--------------+    |
-                           |            +-------------+
-                           +----------->| SS'  SLAVE 2|
-                                        +-------------+
-       SCLK, MOSI and MISO are shared; each slave has its OWN SS' line.
-    ```
+   Connection
+   ```
+           MASTER                          SLAVE 1
+      +--------------+                 +-------------+
+      | SCLK  -------|---------------->| SCLK        |
+      | MOSI  -------|---------------->| MOSI        |
+      | MISO  <------|-----------------| MISO        |
+      | SS1'  -------|---------------->| SS'         |
+      | SS2'  -------|----+            +-------------+
+      +--------------+    |
+                          |            +-------------+
+                          +----------->| SS'  SLAVE 2|
+                                       +-------------+
+      SCLK, MOSI and MISO are shared; each slave has its OWN SS' line.
+   ```
 
-    How it works
-    ```
-       1. Master pulls the chosen slave's SS' LOW to select it.
-       2. Master generates clock pulses on SCLK.
-       3. On each edge one bit goes out on MOSI and one comes in on MISO
-          at the same time - FULL DUPLEX.
-       4. Master and slave act as one circular shift register; after 8
-          clocks their bytes are exchanged.
-       5. Master raises SS' to end the transfer.
-    ```
-    - Four `modes` are set by `CPOL`/`CPHA` (clock idle level and sampling edge); master and slave must match or the data is garbage.
+   How it works
+   ```
+      1. Master pulls the chosen slave's SS' LOW to select it.
+      2. Master generates clock pulses on SCLK.
+      3. On each edge one bit goes out on MOSI and one comes in on MISO
+         at the same time - FULL DUPLEX.
+      4. Master and slave act as one circular shift register; after 8
+         clocks their bytes are exchanged.
+      5. Master raises SS' to end the transfer.
+   ```
+   - Four `modes` are set by `CPOL`/`CPHA` (clock idle level and sampling edge); master and slave must match or the data is garbage.
 
-    Advantages over a parallel interface
-    - Far fewer wires/pins (4 + 1 per slave, vs 8 or 16 data lines plus controls) — smaller connector, cheaper board, more pins free for other I/O.
-    - No clock-skew problem, since bits go one at a time — this is why serial links (SATA, PCIe, USB) replaced their parallel ancestors — so SPI reaches a higher usable clock rate (10-50 MHz+) with less crosstalk/EMI and works over longer cables.
-    - Simple hardware (just a shift register and clock, easy to bit-bang in software), full duplex, any word length (not limited to 8 bits), and lower power since fewer lines switch.
+   Advantages over a parallel interface
+   - Far fewer wires/pins (4 + 1 per slave, vs 8 or 16 data lines plus controls) — smaller connector, cheaper board, more pins free for other I/O.
+   - No clock-skew problem, since bits go one at a time — this is why serial links (SATA, PCIe, USB) replaced their parallel ancestors — so SPI reaches a higher usable clock rate (10-50 MHz+) with less crosstalk/EMI and works over longer cables.
+   - Simple hardware (just a shift register and clock, easy to bit-bang in software), full duplex, any word length (not limited to 8 bits), and lower power since fewer lines switch.
 
-    Limitations, for balance
-    ```
-       No acknowledgement or error checking built in
-       One SS' line per slave, so many slaves need many pins
-       Short distance only - within a board or a few tens of centimetres
-       No formal standard, so implementations differ slightly
-       Single master only
-    ```
+   Limitations, for balance
+   ```
+      No acknowledgement or error checking built in
+      One SS' line per slave, so many slaves need many pins
+      Short distance only - within a board or a few tens of centimetres
+      No formal standard, so implementations differ slightly
+      Single master only
+   ```
 
-    - Compared with `I2C`: SPI is faster and full duplex but needs more pins; I2C needs only 2 wires and addresses up to 127 devices, but is slower and half duplex. SPI is used for SD cards, displays, ADCs and flash memory; I2C for slow sensors and EEPROMs.
+   - Compared with `I2C`: SPI is faster and full duplex but needs more pins; I2C needs only 2 wires and addresses up to 127 devices, but is slower and half duplex. SPI is used for SD cards, displays, ADCs and flash memory; I2C for slow sensors and EEPROMs.
 
 ### 8086/8088 Architecture (2)
 
@@ -2181,120 +2181,120 @@ Answer: What SPI is
 
 Answer: (Answered in English, as required for IT topics.) The figure is the standard 8086 block diagram, split down the middle into the `Execution Unit (EU)` on the left and the `Bus Interface Unit (BIU)` on the right. The three marked blocks are:
 
-    The three parts
-    ```
-       Part-A  =  General Purpose Registers of the Execution Unit
-                  (AX, BX, CX, DX  +  SP, BP  +  SI, DI)
+   The three parts
+   ```
+      Part-A  =  General Purpose Registers of the Execution Unit
+                 (AX, BX, CX, DX  +  SP, BP  +  SI, DI)
 
-       Part-B  =  Segment Registers + Instruction Pointer of the Bus Interface Unit
-                  (CS, DS, SS, ES  +  IP)
+      Part-B  =  Segment Registers + Instruction Pointer of the Bus Interface Unit
+                 (CS, DS, SS, ES  +  IP)
 
-       Part-C  =  ALU  -  the 16-bit Arithmetic Logic Unit of the Execution Unit
-                  (the trapezoid that feeds the Flag register)
-    ```
+      Part-C  =  ALU  -  the 16-bit Arithmetic Logic Unit of the Execution Unit
+                 (the trapezoid that feeds the Flag register)
+   ```
 
-    How to identify each one on the diagram
-    - `Part-A` is the tall stack of eight boxes on the left, grouped by the labels `Data Register`, `Pointer Register` and `Index Register`. Those are the 8086's general purpose registers. `AX, BX, CX, DX` hold data (each can also be used as two 8-bit halves such as `AH` and `AL`); `SP` and `BP` point into the stack; `SI` and `DI` are used as source and destination pointers in string operations.
-    - `Part-B` is the stack of five boxes on the right, inside the BIU. Four of them are the `segment registers` — `CS` (code), `DS` (data), `SS` (stack) and `ES` (extra) — and the fifth is the `IP` (instruction pointer), which holds the offset of the next instruction.
-    - `Part-C` is the trapezoid shape sitting below the temporary registers, with an arrow running from it down to the `Flags` box. A trapezoid is the standard symbol for an `ALU`, and the fact that it drives the flags confirms it: every arithmetic or logic result sets the carry, zero, sign, parity, overflow and auxiliary-carry flags.
+   How to identify each one on the diagram
+   - `Part-A` is the tall stack of eight boxes on the left, grouped by the labels `Data Register`, `Pointer Register` and `Index Register`. Those are the 8086's general purpose registers. `AX, BX, CX, DX` hold data (each can also be used as two 8-bit halves such as `AH` and `AL`); `SP` and `BP` point into the stack; `SI` and `DI` are used as source and destination pointers in string operations.
+   - `Part-B` is the stack of five boxes on the right, inside the BIU. Four of them are the `segment registers` — `CS` (code), `DS` (data), `SS` (stack) and `ES` (extra) — and the fifth is the `IP` (instruction pointer), which holds the offset of the next instruction.
+   - `Part-C` is the trapezoid shape sitting below the temporary registers, with an arrow running from it down to the `Flags` box. A trapezoid is the standard symbol for an `ALU`, and the fact that it drives the flags confirms it: every arithmetic or logic result sets the carry, zero, sign, parity, overflow and auxiliary-carry flags.
 
-    The two halves the figure is divided into
-    ```
-       +--------------------------------------------------+
-       |                    8086 CPU                      |
-       |                                                  |
-       |   EXECUTION UNIT (EU)        |  BUS INTERFACE UNIT (BIU)
-       |   +----------------------+   |  +----------------------+
-       |   | AX BX CX DX  <- Part-A|  |  | CS DS SS ES  <- Part-B|
-       |   | SP BP SI DI          |   |  | IP                   |
-       |   | Temporary registers  |   |  | Address adder        |
-       |   | ALU   <- Part-C      |   |  | 6-byte instruction   |
-       |   | Flags                |   |  |   QUEUE              |
-       |   | Control unit/decoder |   |  | Bus control logic    |
-       |   +----------------------+   |  +----------------------+
-       |        (no outside bus)      |     drives the external bus
-       +--------------------------------------------------+
-    ```
+   The two halves the figure is divided into
+   ```
+      +--------------------------------------------------+
+      |                    8086 CPU                      |
+      |                                                  |
+      |   EXECUTION UNIT (EU)        |  BUS INTERFACE UNIT (BIU)
+      |   +----------------------+   |  +----------------------+
+      |   | AX BX CX DX  <- Part-A|  |  | CS DS SS ES  <- Part-B|
+      |   | SP BP SI DI          |   |  | IP                   |
+      |   | Temporary registers  |   |  | Address adder        |
+      |   | ALU   <- Part-C      |   |  | 6-byte instruction   |
+      |   | Flags                |   |  |   QUEUE              |
+      |   | Control unit/decoder |   |  | Bus control logic    |
+      |   +----------------------+   |  +----------------------+
+      |        (no outside bus)      |     drives the external bus
+      +--------------------------------------------------+
+   ```
 
-    Bus Interface Unit (BIU) — the right half
-    - Handles all communication with memory and I/O: it drives the address, data and control buses.
-    - Holds the four `segment registers` and the `instruction pointer` (`Part-B`).
-    - Calculates the 20-bit physical address:
-    ```
-       Physical address = segment register x 16 + offset
-    ```
-    - Holds a `6-byte instruction queue`. While the EU is busy, the BIU fetches the next instructions in advance and fills this queue. This is `pipelining`, and it is the main reason the 8086 is faster than the 8085.
+   Bus Interface Unit (BIU) — the right half
+   - Handles all communication with memory and I/O: it drives the address, data and control buses.
+   - Holds the four `segment registers` and the `instruction pointer` (`Part-B`).
+   - Calculates the 20-bit physical address:
+   ```
+      Physical address = segment register x 16 + offset
+   ```
+   - Holds a `6-byte instruction queue`. While the EU is busy, the BIU fetches the next instructions in advance and fills this queue. This is `pipelining`, and it is the main reason the 8086 is faster than the 8085.
 
-    Execution Unit (EU) — the left half
-    - Takes instructions out of the queue, decodes them and executes them.
-    - Holds the general purpose registers (`Part-A`), the temporary registers, the 16-bit `ALU` (`Part-C`), the `flag register` and the control unit.
-    - It has no connection to the outside buses at all; whenever it needs data it asks the BIU.
+   Execution Unit (EU) — the left half
+   - Takes instructions out of the queue, decodes them and executes them.
+   - Holds the general purpose registers (`Part-A`), the temporary registers, the 16-bit `ALU` (`Part-C`), the `flag register` and the control unit.
+   - It has no connection to the outside buses at all; whenever it needs data it asks the BIU.
 
-    Why the split matters
-    ```
-       Without the split : fetch, decode, execute, fetch, decode, execute ...
-       With the split    : the BIU fetches the NEXT instruction while the EU
-                           executes the CURRENT one -> the two overlap
+   Why the split matters
+   ```
+      Without the split : fetch, decode, execute, fetch, decode, execute ...
+      With the split    : the BIU fetches the NEXT instruction while the EU
+                          executes the CURRENT one -> the two overlap
 
-       Result : the bus is kept busy, idle time falls, and throughput rises.
-    ```
-    - The queue is flushed whenever a jump, call or interrupt changes the flow, because the prefetched bytes are then no longer the right ones.
+      Result : the bus is kept busy, idle time falls, and throughput rises.
+   ```
+   - The queue is flushed whenever a jump, call or interrupt changes the flow, because the prefetched bytes are then no longer the right ones.
 
-    Points to note
-    - If the question only asks for **two** parts of the 8086, the answer is the `Bus Interface Unit (BIU)` and the `Execution Unit (EU)` — those are the two units the whole architecture is divided into.
-    - A quick way to tell the two register groups apart: `AX BX CX DX SP BP SI DI` are **general purpose** and live in the EU; `CS DS SS ES IP` are **segment/pointer** registers and live in the BIU.
-    - The trapezoid symbol always means an ALU in a CPU block diagram, so `Part-C` can be identified from its shape alone.
+   Points to note
+   - If the question only asks for **two** parts of the 8086, the answer is the `Bus Interface Unit (BIU)` and the `Execution Unit (EU)` — those are the two units the whole architecture is divided into.
+   - A quick way to tell the two register groups apart: `AX BX CX DX SP BP SI DI` are **general purpose** and live in the EU; `CS DS SS ES IP` are **segment/pointer** registers and live in the BIU.
+   - The trapezoid symbol always means an ALU in a CPU block diagram, so `Part-C` can be identified from its shape alone.
 
 2. **What are the difference between 8086 and 8088 microprocessors? Mention the flags of 8086 micriprocessor.** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1273-1275 (ET: N/A)]*
 
 Answer: Differences between the 8086 and 8088
 
-    Both were released by Intel in 1978-79 and are `software compatible` — the same machine code runs on either. The differences are all in the hardware interface.
+   Both were released by Intel in 1978-79 and are `software compatible` — the same machine code runs on either. The differences are all in the hardware interface.
 
-    | Point | 8086 | 8088 |
-    |---|---|---|
-    | External data bus | 16 bits (D0-D15) | `8 bits` (D0-D7) |
-    | Internal architecture | 16-bit | 16-bit (identical) |
-    | Instruction queue | `6 bytes` | `4 bytes` |
-    | Memory access | One 16-bit word per cycle | Two cycles needed for a 16-bit word |
-    | Speed | Faster | Slower, because of the narrow bus |
-    | Address bus | 20 bits, 1 MB | 20 bits, 1 MB (same) |
-    | Address/data multiplexing | AD0-AD15 | AD0-AD7; A8-A15 are address only |
-    | Memory organisation | Two banks, even and odd, selected by `BHE'` and A0 | A single bank; no BHE' pin |
-    | Pin 28 | `M/IO'` (high for memory) | `IO/M'` (inverted sense) |
-    | Pin 34 | `BHE'` (bank high enable) | `SSO` (status line) |
-    | Hardware cost | Higher — needs a 16-bit board | Lower — 8-bit peripherals could be reused |
-    | Used in | Later PCs and clones | The original IBM PC (1981) |
+   | Point | 8086 | 8088 |
+   |---|---|---|
+   | External data bus | 16 bits (D0-D15) | `8 bits` (D0-D7) |
+   | Internal architecture | 16-bit | 16-bit (identical) |
+   | Instruction queue | `6 bytes` | `4 bytes` |
+   | Memory access | One 16-bit word per cycle | Two cycles needed for a 16-bit word |
+   | Speed | Faster | Slower, because of the narrow bus |
+   | Address bus | 20 bits, 1 MB | 20 bits, 1 MB (same) |
+   | Address/data multiplexing | AD0-AD15 | AD0-AD7; A8-A15 are address only |
+   | Memory organisation | Two banks, even and odd, selected by `BHE'` and A0 | A single bank; no BHE' pin |
+   | Pin 28 | `M/IO'` (high for memory) | `IO/M'` (inverted sense) |
+   | Pin 34 | `BHE'` (bank high enable) | `SSO` (status line) |
+   | Hardware cost | Higher — needs a 16-bit board | Lower — 8-bit peripherals could be reused |
+   | Used in | Later PCs and clones | The original IBM PC (1981) |
 
-    - IBM chose the 8088 for the first PC because its 8-bit external bus let them reuse cheap, widely available 8-bit support chips and memory boards, accepting the performance loss for lower cost; its queue is only 4 bytes because an 8-bit bus can't fill a 6-byte queue fast enough to justify one.
+   - IBM chose the 8088 for the first PC because its 8-bit external bus let them reuse cheap, widely available 8-bit support chips and memory boards, accepting the performance loss for lower cost; its queue is only 4 bytes because an 8-bit bus can't fill a 6-byte queue fast enough to justify one.
 
-    Flags of the 8086
+   Flags of the 8086
 
-    The flag register is `16 bits` wide, of which `9` are used — 6 status flags and 3 control flags.
-    ```
-       Bit  15 14 13 12 11 10  9  8  7  6  5  4  3  2  1  0
-             -  -  -  -  OF DF IF TF SF ZF  - AF  - PF  - CF
-    ```
+   The flag register is `16 bits` wide, of which `9` are used — 6 status flags and 3 control flags.
+   ```
+      Bit  15 14 13 12 11 10  9  8  7  6  5  4  3  2  1  0
+            -  -  -  -  OF DF IF TF SF ZF  - AF  - PF  - CF
+   ```
 
-    Status flags — set by the ALU to report the result
-    ```
-       CF (bit 0)  Carry     : carry out of, or borrow into, the MSB
-       PF (bit 2)  Parity    : 1 if the low byte has an EVEN number of 1s
-       AF (bit 4)  Auxiliary : carry from bit 3 to bit 4, used in BCD arithmetic
-       ZF (bit 6)  Zero      : 1 if the result is zero
-       SF (bit 7)  Sign      : copies the MSB; 1 means negative
-       OF (bit 11) Overflow  : 1 if a signed result is out of range
-    ```
+   Status flags — set by the ALU to report the result
+   ```
+      CF (bit 0)  Carry     : carry out of, or borrow into, the MSB
+      PF (bit 2)  Parity    : 1 if the low byte has an EVEN number of 1s
+      AF (bit 4)  Auxiliary : carry from bit 3 to bit 4, used in BCD arithmetic
+      ZF (bit 6)  Zero      : 1 if the result is zero
+      SF (bit 7)  Sign      : copies the MSB; 1 means negative
+      OF (bit 11) Overflow  : 1 if a signed result is out of range
+   ```
 
-    Control flags — set by the programmer to control the CPU
-    ```
-       TF (bit 8)  Trap      : 1 = single-step mode, used by debuggers
-       IF (bit 9)  Interrupt : 1 enables maskable interrupts (STI / CLI)
-       DF (bit 10) Direction : 0 = forward, 1 = backward for string
-                               instructions (CLD / STD)
-    ```
+   Control flags — set by the programmer to control the CPU
+   ```
+      TF (bit 8)  Trap      : 1 = single-step mode, used by debuggers
+      IF (bit 9)  Interrupt : 1 enables maskable interrupts (STI / CLI)
+      DF (bit 10) Direction : 0 = forward, 1 = backward for string
+                              instructions (CLD / STD)
+   ```
 
-    - The register is saved/restored by `PUSHF`/`POPF` and pushed automatically on an interrupt, so flags survive an ISR; `status flags are set BY the processor to report a result, control flags are set BY the programmer to control it`.
+   - The register is saved/restored by `PUSHF`/`POPF` and pushed automatically on an interrupt, so flags survive an ISR; `status flags are set BY the processor to report a result, control flags are set BY the programmer to control it`.
 
    The 8086 block diagram
    ![The Intel 8086 architecture showing the Bus Interface Unit with segment registers and the instruction queue alongside the Execution Unit with its ALU, general-purpose registers and flags](images/8086-architecture-gfg.jpg)
@@ -2309,19 +2309,19 @@ Answer: Differences between the 8086 and 8088
 Answer:
     Cache Memory is an extremely fast, small-capacity static RAM (SRAM) memory buffer positioned directly between the CPU registers and main memory (DRAM). It exploits the Principle of Locality (Temporal and Spatial Locality) to hold frequently accessed instructions and data, minimizing CPU memory access latency.
 
-    (i) Cache Hit:
-    - Definition: Occurs when the CPU requests a memory word and that specific data block is already present in cache memory.
-    - Result: The requested data is immediately delivered to the CPU in a single clock cycle (Hit Time) without accessing the slower main memory.
-    - Metric: $\text{Hit Ratio } (H) = \frac{\text{Number of Cache Hits}}{\text{Total Memory References}}$.
+   (i) Cache Hit:
+   - Definition: Occurs when the CPU requests a memory word and that specific data block is already present in cache memory.
+   - Result: The requested data is immediately delivered to the CPU in a single clock cycle (Hit Time) without accessing the slower main memory.
+   - Metric: $\text{Hit Ratio } (H) = \frac{\text{Number of Cache Hits}}{\text{Total Memory References}}$.
 
-    (ii) Cache Miss:
-    - Definition: Occurs when the CPU requests data that is not currently stored in the cache memory.
-    - Result: The CPU stalls while the missing block is retrieved from slower main memory/DRAM and copied into the cache line. The resulting delay is termed the Miss Penalty.
-    - Metric: $\text{Miss Ratio } (M) = 1 - H$.
-    - Types of Cache Misses (3 Cs):
-      1. Compulsory Miss (Cold Miss): First access to a memory block.
-      2. Capacity Miss: Cache cannot contain all blocks needed during execution.
-      3. Conflict Miss (Collision): Multiple memory blocks map to the exact same cache set in direct-mapped or set-associative caches.
+   (ii) Cache Miss:
+   - Definition: Occurs when the CPU requests data that is not currently stored in the cache memory.
+   - Result: The CPU stalls while the missing block is retrieved from slower main memory/DRAM and copied into the cache line. The resulting delay is termed the Miss Penalty.
+   - Metric: $\text{Miss Ratio } (M) = 1 - H$.
+   - Types of Cache Misses (3 Cs):
+     1. Compulsory Miss (Cold Miss): First access to a memory block.
+     2. Capacity Miss: Cache cannot contain all blocks needed during execution.
+     3. Conflict Miss (Collision): Multiple memory blocks map to the exact same cache set in direct-mapped or set-associative caches.
 
    Cache in the hierarchy
    ![Cache memory sitting between the CPU and main memory, supplying data on a hit and fetching a block from memory on a miss](images/cache-memory-gfg.webp)
@@ -2707,171 +2707,171 @@ Answer: `RAM` is the computer's working memory — fast, read/write and volatile
 11. **(গ) Primary Memory and Secondary Memory এর উদাহরণসহ তুলনামূলক আলোচনা করুন।** *[BPSC Sub-Assistant Maintenance Engineer 13.10.2022 compact it 705 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Primary memory
-    - The memory the CPU can `address directly`. A program must be loaded here before it can run.
-    - Fast, expensive per byte, and small in capacity.
-    - Two kinds:
-    ```
-       RAM : volatile, read/write, holds the OS and running programs
-             SRAM (cache) and DRAM (main memory)
+  - The memory the CPU can `address directly`. A program must be loaded here before it can run.
+  - Fast, expensive per byte, and small in capacity.
+  - Two kinds:
+  ```
+     RAM : volatile, read/write, holds the OS and running programs
+           SRAM (cache) and DRAM (main memory)
 
-       ROM : non-volatile, holds firmware - BIOS, bootstrap loader
-             MROM, PROM, EPROM, EEPROM, Flash
-    ```
-    - Examples: DDR4 RAM modules, cache memory, the BIOS chip.
+      ROM : non-volatile, holds firmware - BIOS, bootstrap loader
+            MROM, PROM, EPROM, EEPROM, Flash
+  ```
+   - Examples: DDR4 RAM modules, cache memory, the BIOS chip.
 
-    Secondary memory
-    - Permanent bulk storage that the CPU `cannot address directly`. Data must first be copied into primary memory.
-    - Slow, cheap per byte, and very large in capacity. Non-volatile.
-    ```
-       Magnetic      : hard disk, magnetic tape, floppy disk
-       Optical       : CD, DVD, Blu-ray
-       Semiconductor : SSD, pen drive, SD card
-    ```
-    - Examples: a 1 TB hard disk, a 512 GB SSD, a 32 GB pen drive.
+   Secondary memory
+   - Permanent bulk storage that the CPU `cannot address directly`. Data must first be copied into primary memory.
+   - Slow, cheap per byte, and very large in capacity. Non-volatile.
+   ```
+      Magnetic      : hard disk, magnetic tape, floppy disk
+      Optical       : CD, DVD, Blu-ray
+      Semiconductor : SSD, pen drive, SD card
+   ```
+   - Examples: a 1 TB hard disk, a 512 GB SSD, a 32 GB pen drive.
 
-    Comparison
+   Comparison
 
-    | Point | Primary memory | Secondary memory |
-    |---|---|---|
-    | CPU access | Direct | Not direct — must go through primary |
-    | Speed | Very fast (ns) | Slow (microseconds to milliseconds) |
-    | Capacity | Small (GB) | Large (TB) |
-    | Cost per byte | High | Very low |
-    | Volatility | RAM volatile, ROM non-volatile | Always non-volatile |
-    | Purpose | Hold programs and data in use now | Store everything permanently |
-    | Data retention | Only while powered (RAM) | Retained for years |
-    | Technology | Semiconductor | Magnetic, optical, flash |
-    | Portability | Fixed inside the machine | Often removable |
-    | Also called | Main memory, internal memory | Auxiliary memory, external storage |
-    | Examples | RAM, ROM, cache | HDD, SSD, DVD, pen drive |
+   | Point | Primary memory | Secondary memory |
+   |---|---|---|
+   | CPU access | Direct | Not direct — must go through primary |
+   | Speed | Very fast (ns) | Slow (microseconds to milliseconds) |
+   | Capacity | Small (GB) | Large (TB) |
+   | Cost per byte | High | Very low |
+   | Volatility | RAM volatile, ROM non-volatile | Always non-volatile |
+   | Purpose | Hold programs and data in use now | Store everything permanently |
+   | Data retention | Only while powered (RAM) | Retained for years |
+   | Technology | Semiconductor | Magnetic, optical, flash |
+   | Portability | Fixed inside the machine | Often removable |
+   | Also called | Main memory, internal memory | Auxiliary memory, external storage |
+   | Examples | RAM, ROM, cache | HDD, SSD, DVD, pen drive |
 
-    How they work together
-    ```
-       1. A program file sits on the hard disk (secondary).
-       2. The user runs it; the OS COPIES it into RAM (primary).
-       3. The CPU executes it from RAM.
-       4. Results are written back to the disk to be kept permanently.
-    ```
-    - The reason for the split is economic: fast memory is expensive, so a computer uses a small amount of it for the work in hand and a large amount of cheap slow storage for everything else.
+   How they work together
+   ```
+      1. A program file sits on the hard disk (secondary).
+      2. The user runs it; the OS COPIES it into RAM (primary).
+      3. The CPU executes it from RAM.
+      4. Results are written back to the disk to be kept permanently.
+   ```
+   - The reason for the split is economic: fast memory is expensive, so a computer uses a small amount of it for the work in hand and a large amount of cheap slow storage for everything else.
 
 12. **What is the difference between Dynamic RAM and Static RAM?** *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 642 (ET: BUET)]*
 
 Answer: Both are volatile read/write memories. The difference is the `cell design`, and everything else follows from it.
 
-    `SRAM` (Static RAM)
-    - Each cell is a `flip-flop` built from `6 transistors`. It holds its value as long as power is applied.
-    - `Static` means no refreshing is needed — the cross-coupled inverters keep reinforcing the stored bit.
-    - Fast, but a 6-transistor cell is large and expensive, so capacity is limited.
+   `SRAM` (Static RAM)
+   - Each cell is a `flip-flop` built from `6 transistors`. It holds its value as long as power is applied.
+   - `Static` means no refreshing is needed — the cross-coupled inverters keep reinforcing the stored bit.
+   - Fast, but a 6-transistor cell is large and expensive, so capacity is limited.
 
-    `DRAM` (Dynamic RAM)
-    - Each cell is `1 transistor + 1 capacitor`. The bit is the charge on that capacitor.
-    - `Dynamic` means the charge leaks away, so every row must be `refreshed` — read and written back — every few milliseconds.
-    - A one-transistor cell is tiny, so DRAM is cheap and very dense.
+   `DRAM` (Dynamic RAM)
+   - Each cell is `1 transistor + 1 capacitor`. The bit is the charge on that capacitor.
+   - `Dynamic` means the charge leaks away, so every row must be `refreshed` — read and written back — every few milliseconds.
+   - A one-transistor cell is tiny, so DRAM is cheap and very dense.
 
-    ```
-       SRAM cell (6T)                DRAM cell (1T1C)
+   ```
+      SRAM cell (6T)                DRAM cell (1T1C)
 
-          Vdd    Vdd                    word line
-           |      |                         |
-          |‾|    |‾|                      --|
-          |_|    |_|                        |
-           +--><--+   cross-coupled       -----  capacitor
-           |      |   inverters            ---
-          |‾|    |_|                        |
-          |_|    | |                       GND
-           |      |                    bit line
-          GND    GND
-    ```
+         Vdd    Vdd                    word line
+          |      |                         |
+         |‾|    |‾|                      --|
+         |_|    |_|                        |
+          +--><--+   cross-coupled       -----  capacitor
+          |      |   inverters            ---
+         |‾|    |_|                        |
+         |_|    | |                       GND
+          |      |                    bit line
+         GND    GND
+   ```
 
-    Difference
+   Difference
 
-    | Point | SRAM | DRAM |
-    |---|---|---|
-    | Cell structure | 6 transistors (flip-flop) | 1 transistor + 1 capacitor |
-    | Refresh required | No | Yes, every few milliseconds |
-    | Access time | 1-10 ns | 50-70 ns |
-    | Speed | Much faster | Slower |
-    | Density | Low | Very high |
-    | Capacity per chip | KB to MB | GB |
-    | Cost per bit | High | Low |
-    | Power when idle | Low | Higher — refresh runs constantly |
-    | Power when active | Higher | Lower |
-    | Extra circuitry | None | Refresh controller needed |
-    | Heat | Lower | Higher |
-    | Used in | Cache (L1, L2, L3), registers | Main memory (the RAM sticks) |
-    | Volatile | Yes | Yes |
-    | Types | Asynchronous, synchronous, pipeline burst | SDRAM, DDR, DDR2-DDR5 |
+   | Point | SRAM | DRAM |
+   |---|---|---|
+   | Cell structure | 6 transistors (flip-flop) | 1 transistor + 1 capacitor |
+   | Refresh required | No | Yes, every few milliseconds |
+   | Access time | 1-10 ns | 50-70 ns |
+   | Speed | Much faster | Slower |
+   | Density | Low | Very high |
+   | Capacity per chip | KB to MB | GB |
+   | Cost per bit | High | Low |
+   | Power when idle | Low | Higher — refresh runs constantly |
+   | Power when active | Higher | Lower |
+   | Extra circuitry | None | Refresh controller needed |
+   | Heat | Lower | Higher |
+   | Used in | Cache (L1, L2, L3), registers | Main memory (the RAM sticks) |
+   | Volatile | Yes | Yes |
+   | Types | Asynchronous, synchronous, pipeline burst | SDRAM, DDR, DDR2-DDR5 |
 
-    - The trade-off in one line: `SRAM buys speed by spending area; DRAM buys capacity by accepting refresh overhead`.
-    - That is exactly why a computer uses both — a few megabytes of SRAM as cache sitting in front of many gigabytes of DRAM. The cache hides the DRAM's latency, and the DRAM supplies the capacity the cache cannot.
+   - The trade-off in one line: `SRAM buys speed by spending area; DRAM buys capacity by accepting refresh overhead`.
+   - That is exactly why a computer uses both — a few megabytes of SRAM as cache sitting in front of many gigabytes of DRAM. The cache hides the DRAM's latency, and the DRAM supplies the capacity the cache cannot.
 
 13. **Give classification of memory. Differentiate between RAM and ROM.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 664 (ET: N/A)]*
 
 Answer: Classification of memory
 
-    1. By position in the hierarchy
-    ```
-       Registers          : inside the CPU, ~1 cycle, a few hundred bytes
-       Cache memory       : L1, L2, L3 - SRAM, 4-40 cycles, KB to MB
-       Primary (main)     : RAM and ROM, ~200 cycles, GB
-       Secondary          : hard disk, SSD, optical disc, TB
-       Tertiary / backup  : magnetic tape, cloud - archival
-    ```
-    - Speed and cost per byte fall going down; capacity rises.
+   1. By position in the hierarchy
+   ```
+      Registers          : inside the CPU, ~1 cycle, a few hundred bytes
+      Cache memory       : L1, L2, L3 - SRAM, 4-40 cycles, KB to MB
+      Primary (main)     : RAM and ROM, ~200 cycles, GB
+      Secondary          : hard disk, SSD, optical disc, TB
+      Tertiary / backup  : magnetic tape, cloud - archival
+   ```
+   - Speed and cost per byte fall going down; capacity rises.
 
-    2. By volatility
-    ```
-       Volatile     : contents lost at power-off   -> RAM, cache, registers
-       Non-volatile : contents retained            -> ROM, HDD, SSD, flash
-    ```
+   2. By volatility
+   ```
+      Volatile     : contents lost at power-off   -> RAM, cache, registers
+      Non-volatile : contents retained            -> ROM, HDD, SSD, flash
+   ```
 
-    3. Primary memory by type
-    ```
-       RAM - volatile, read/write
-            SRAM : 6-transistor flip-flop cell, no refresh, fast, used for cache
-            DRAM : 1 transistor + 1 capacitor, needs refresh, cheap,
-                   used for main memory (SDRAM, DDR to DDR5)
+   3. Primary memory by type
+   ```
+      RAM - volatile, read/write
+           SRAM : 6-transistor flip-flop cell, no refresh, fast, used for cache
+           DRAM : 1 transistor + 1 capacitor, needs refresh, cheap,
+                  used for main memory (SDRAM, DDR to DDR5)
 
-       ROM - non-volatile, holds firmware
-            MROM   : masked, fixed by the manufacturer
-            PROM   : programmable once by the user
-            EPROM  : erased by ultraviolet light, whole chip at a time
-            EEPROM : erased electrically, byte by byte, in circuit
-            Flash  : block-erasable EEPROM - BIOS, SSD, pen drive
-    ```
+      ROM - non-volatile, holds firmware
+           MROM   : masked, fixed by the manufacturer
+           PROM   : programmable once by the user
+           EPROM  : erased by ultraviolet light, whole chip at a time
+           EEPROM : erased electrically, byte by byte, in circuit
+           Flash  : block-erasable EEPROM - BIOS, SSD, pen drive
+   ```
 
-    4. Secondary memory by technology
-    ```
-       Magnetic      : hard disk, floppy disk, magnetic tape
-       Optical       : CD, DVD, Blu-ray
-       Semiconductor : SSD, pen drive, SD card (all flash)
-    ```
+   4. Secondary memory by technology
+   ```
+      Magnetic      : hard disk, floppy disk, magnetic tape
+      Optical       : CD, DVD, Blu-ray
+      Semiconductor : SSD, pen drive, SD card (all flash)
+   ```
 
-    5. By access method
-    ```
-       Random access     : any location reached directly - RAM, SSD
-       Sequential access : must pass through everything before it - tape
-       Direct access     : a mixture - hard disk
-       Associative       : searched by content, not by address - cache tags
-    ```
+   5. By access method
+   ```
+      Random access     : any location reached directly - RAM, SSD
+      Sequential access : must pass through everything before it - tape
+      Direct access     : a mixture - hard disk
+      Associative       : searched by content, not by address - cache tags
+   ```
 
-    Difference between RAM and ROM
+   Difference between RAM and ROM
 
-    | Point | RAM | ROM |
-    |---|---|---|
-    | Full form | Random Access Memory | Read Only Memory |
-    | Volatility | Volatile — lost at power-off | Non-volatile — retained |
-    | Read / write | Both, at full speed | Read normally; writing slow or impossible |
-    | Capacity | Large (4-64 GB) | Small (KB to a few MB) |
-    | Cost per byte | Higher | Lower |
-    | Speed | Very fast | Slower to write |
-    | Contents | Programs and data in use now | Firmware, BIOS, bootstrap loader |
-    | Changed by the user | Constantly | Rarely or never |
-    | Types | SRAM, DRAM | MROM, PROM, EPROM, EEPROM, Flash |
-    | Power use | Higher (DRAM refresh) | Lower |
-    | Purpose | Temporary working storage | Permanent instructions |
+   | Point | RAM | ROM |
+   |---|---|---|
+   | Full form | Random Access Memory | Read Only Memory |
+   | Volatility | Volatile — lost at power-off | Non-volatile — retained |
+   | Read / write | Both, at full speed | Read normally; writing slow or impossible |
+   | Capacity | Large (4-64 GB) | Small (KB to a few MB) |
+   | Cost per byte | Higher | Lower |
+   | Speed | Very fast | Slower to write |
+   | Contents | Programs and data in use now | Firmware, BIOS, bootstrap loader |
+   | Changed by the user | Constantly | Rarely or never |
+   | Types | SRAM, DRAM | MROM, PROM, EPROM, EEPROM, Flash |
+   | Power use | Higher (DRAM refresh) | Lower |
+   | Purpose | Temporary working storage | Permanent instructions |
 
-    - How they cooperate at start-up: RAM is empty at power-on, so the CPU begins fetching from `ROM`. The BIOS there tests the hardware and loads the operating system from disk into `RAM`, and from that point the machine runs out of RAM.
+   - How they cooperate at start-up: RAM is empty at power-on, so the CPU begins fetching from `ROM`. The BIOS there tests the hardware and loads the operating system from disk into `RAM`, and from that point the machine runs out of RAM.
 
    The classification
    ![A memory hierarchy pyramid showing registers, cache, main memory and secondary storage in order of decreasing speed](images/memory-hierarchy-gfg.webp)
@@ -2882,233 +2882,233 @@ Answer: Classification of memory
 
 Answer: Both are volatile read/write memories, and every difference follows from the `cell design`.
 
-    `SRAM` (Static RAM)
-    - Each cell is a `flip-flop` of `6 transistors`, which holds its value as long as power is applied.
-    - `No refresh` is needed — the cross-coupled inverters keep reinforcing the bit.
-    - Fast, but the large cell makes it costly and limits capacity.
+   `SRAM` (Static RAM)
+   - Each cell is a `flip-flop` of `6 transistors`, which holds its value as long as power is applied.
+   - `No refresh` is needed — the cross-coupled inverters keep reinforcing the bit.
+   - Fast, but the large cell makes it costly and limits capacity.
 
-    `DRAM` (Dynamic RAM)
-    - Each cell is `1 transistor + 1 capacitor`, storing the bit as charge.
-    - The charge leaks away, so every row must be `refreshed` every few milliseconds.
-    - The tiny cell makes it very dense and cheap.
+   `DRAM` (Dynamic RAM)
+   - Each cell is `1 transistor + 1 capacitor`, storing the bit as charge.
+   - The charge leaks away, so every row must be `refreshed` every few milliseconds.
+   - The tiny cell makes it very dense and cheap.
 
-    Difference
+   Difference
 
-    | Point | SRAM | DRAM |
-    |---|---|---|
-    | Cell | 6 transistors (flip-flop) | 1 transistor + 1 capacitor |
-    | Refresh needed | No | Yes, every few milliseconds |
-    | Access time | 1-10 ns | 50-70 ns |
-    | Speed | Much faster | Slower |
-    | Density | Low | Very high |
-    | Capacity per chip | KB to MB | GB |
-    | Cost per bit | High | Low |
-    | Idle power | Low | Higher — refresh runs constantly |
-    | Extra circuitry | None | Refresh controller required |
-    | Heat generated | Less | More |
-    | Used in | Cache (L1, L2, L3), registers | Main memory (RAM sticks) |
-    | Volatile | Yes | Yes |
-    | Types | Asynchronous, synchronous, pipeline burst | SDRAM, DDR, DDR2 to DDR5 |
+   | Point | SRAM | DRAM |
+   |---|---|---|
+   | Cell | 6 transistors (flip-flop) | 1 transistor + 1 capacitor |
+   | Refresh needed | No | Yes, every few milliseconds |
+   | Access time | 1-10 ns | 50-70 ns |
+   | Speed | Much faster | Slower |
+   | Density | Low | Very high |
+   | Capacity per chip | KB to MB | GB |
+   | Cost per bit | High | Low |
+   | Idle power | Low | Higher — refresh runs constantly |
+   | Extra circuitry | None | Refresh controller required |
+   | Heat generated | Less | More |
+   | Used in | Cache (L1, L2, L3), registers | Main memory (RAM sticks) |
+   | Volatile | Yes | Yes |
+   | Types | Asynchronous, synchronous, pipeline burst | SDRAM, DDR, DDR2 to DDR5 |
 
-    - The trade-off in one line: `SRAM buys speed by spending silicon area; DRAM buys capacity by accepting the cost of refreshing`.
-    - Both are used together in every computer — a few megabytes of SRAM cache in front of many gigabytes of DRAM. The cache hides the DRAM's latency; the DRAM supplies the capacity.
+   - The trade-off in one line: `SRAM buys speed by spending silicon area; DRAM buys capacity by accepting the cost of refreshing`.
+   - Both are used together in every computer — a few megabytes of SRAM cache in front of many gigabytes of DRAM. The cache hides the DRAM's latency; the DRAM supplies the capacity.
 
 15. **Which of the following is non volatile memory? (a) SRAM (b) DRAM (c) ROM (d) HDD** *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
 
 Answer: The non-volatile options are `(c) ROM` and `(d) HDD`.
 
-    - `Non-volatile` memory keeps its contents when the power is switched off. `Volatile` memory loses everything.
+   - `Non-volatile` memory keeps its contents when the power is switched off. `Volatile` memory loses everything.
 
-    Option by option
-    ```
-       (a) SRAM : VOLATILE
-           Each cell is a 6-transistor flip-flop. It holds its value only while
-           power is applied. Used for cache memory.
+   Option by option
+   ```
+      (a) SRAM : VOLATILE
+          Each cell is a 6-transistor flip-flop. It holds its value only while
+          power is applied. Used for cache memory.
 
-       (b) DRAM : VOLATILE
-           Each cell is 1 transistor + 1 capacitor. The charge leaks away, so
-           it must be refreshed, and everything is lost at power-off.
-           Used for main memory.
+      (b) DRAM : VOLATILE
+          Each cell is 1 transistor + 1 capacitor. The charge leaks away, so
+          it must be refreshed, and everything is lost at power-off.
+          Used for main memory.
 
-       (c) ROM  : NON-VOLATILE
-           Holds firmware - the BIOS and bootstrap loader - which must survive
-           a power cut, since the machine has to start from it.
+      (c) ROM  : NON-VOLATILE
+          Holds firmware - the BIOS and bootstrap loader - which must survive
+          a power cut, since the machine has to start from it.
 
-       (d) HDD  : NON-VOLATILE
-           Data is stored as magnetic polarity on a platter, which does not
-           depend on power at all.
-    ```
+      (d) HDD  : NON-VOLATILE
+          Data is stored as magnetic polarity on a platter, which does not
+          depend on power at all.
+   ```
 
-    - If the question expects a `single` answer from the memory devices proper, it is `(c) ROM`, because SRAM, DRAM and ROM are all semiconductor memories and only ROM among them is non-volatile. A hard disk is secondary storage rather than memory, though it is certainly non-volatile too.
+   - If the question expects a `single` answer from the memory devices proper, it is `(c) ROM`, because SRAM, DRAM and ROM are all semiconductor memories and only ROM among them is non-volatile. A hard disk is secondary storage rather than memory, though it is certainly non-volatile too.
 
-    Volatile and non-volatile at a glance
+   Volatile and non-volatile at a glance
 
-    | Type | Volatile? | Used for |
-    |---|---|---|
-    | Registers | Yes | Current operands inside the CPU |
-    | SRAM (cache) | Yes | Hiding main-memory latency |
-    | DRAM (main memory) | Yes | Running programs and their data |
-    | ROM / EEPROM / Flash | No | Firmware, BIOS, embedded programs |
-    | HDD, SSD, optical, tape | No | Permanent file storage |
+   | Type | Volatile? | Used for |
+   |---|---|---|
+   | Registers | Yes | Current operands inside the CPU |
+   | SRAM (cache) | Yes | Hiding main-memory latency |
+   | DRAM (main memory) | Yes | Running programs and their data |
+   | ROM / EEPROM / Flash | No | Firmware, BIOS, embedded programs |
+   | HDD, SSD, optical, tape | No | Permanent file storage |
 
-    - Why it matters at start-up: RAM is empty when the machine is switched on, so the CPU must begin executing from `non-volatile` ROM. The BIOS there tests the hardware and loads the operating system from the disk into RAM.
+   - Why it matters at start-up: RAM is empty when the machine is switched on, so the CPU must begin executing from `non-volatile` ROM. The BIOS there tests the hardware and loads the operating system from the disk into RAM.
 
 16. **(ক) Data transfer rate এর ভিত্তিতে নিম্নোক্ত memory/storage device গুলোকে বেশী থেকে কম ক্রমানুসারে সাজান। (i) Flash drive (ii) SSD (iii) Cache memory (iv) DVD (v) RAM (vi) Magnetic HD** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 767 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Arranged from the `highest` data transfer rate to the `lowest`:
-    ```
-       1. Cache memory      (iii)
-       2. RAM               (v)
-       3. SSD               (ii)
-       4. Magnetic HD       (vi)
-       5. Flash drive       (i)
-       6. DVD               (iv)
-    ```
+  ```
+     1. Cache memory      (iii)
+     2. RAM               (v)
+     3. SSD               (ii)
+     4. Magnetic HD       (vi)
+     5. Flash drive       (i)
+     6. DVD               (iv)
+  ```
 
-    Typical transfer rates
+   Typical transfer rates
 
-    | Rank | Device | Typical transfer rate | Technology |
-    |---|---|---|---|
-    | 1 | Cache memory | 100 GB/s to 1 TB/s | SRAM, on the CPU die |
-    | 2 | RAM | 20-50 GB/s (DDR4/DDR5) | DRAM, on the memory bus |
-    | 3 | SSD | 500 MB/s (SATA) to 7 GB/s (NVMe) | NAND flash, PCIe or SATA |
-    | 4 | Magnetic hard disk | 100-200 MB/s | Rotating magnetic platter |
-    | 5 | Flash drive (pen drive) | 20-400 MB/s (USB 2.0 to 3.x) | NAND flash over USB |
-    | 6 | DVD | 1.3-22 MB/s (1x to 16x) | Optical, laser reading a disc |
+   | Rank | Device | Typical transfer rate | Technology |
+   |---|---|---|---|
+   | 1 | Cache memory | 100 GB/s to 1 TB/s | SRAM, on the CPU die |
+   | 2 | RAM | 20-50 GB/s (DDR4/DDR5) | DRAM, on the memory bus |
+   | 3 | SSD | 500 MB/s (SATA) to 7 GB/s (NVMe) | NAND flash, PCIe or SATA |
+   | 4 | Magnetic hard disk | 100-200 MB/s | Rotating magnetic platter |
+   | 5 | Flash drive (pen drive) | 20-400 MB/s (USB 2.0 to 3.x) | NAND flash over USB |
+   | 6 | DVD | 1.3-22 MB/s (1x to 16x) | Optical, laser reading a disc |
 
-    Why the order comes out this way
-    - `Cache` is SRAM built onto the processor die itself, only millimetres from the ALU, with an extremely wide internal bus. Nothing else is close.
-    - `RAM` is DRAM on the motherboard, reached over a dedicated 64-bit (or 128-bit dual-channel) memory bus at gigahertz rates.
-    - `SSD` has no moving parts, so there is no seek time, but it is reached over PCIe or SATA, which is far narrower and slower than the memory bus.
-    - `Magnetic HD` must physically move a head and wait for the platter to rotate under it. Sequential transfer is respectable, but random access costs milliseconds.
-    - `Flash drive` uses the same kind of NAND flash as an SSD, but with a cheap controller, fewer parallel chips and the USB bus as a bottleneck. A USB 2.0 drive is limited to about 40 MB/s.
-    - `DVD` is slowest of all: a laser reads a spinning plastic disc, and even 16x speed is only about 22 MB/s.
+   Why the order comes out this way
+   - `Cache` is SRAM built onto the processor die itself, only millimetres from the ALU, with an extremely wide internal bus. Nothing else is close.
+   - `RAM` is DRAM on the motherboard, reached over a dedicated 64-bit (or 128-bit dual-channel) memory bus at gigahertz rates.
+   - `SSD` has no moving parts, so there is no seek time, but it is reached over PCIe or SATA, which is far narrower and slower than the memory bus.
+   - `Magnetic HD` must physically move a head and wait for the platter to rotate under it. Sequential transfer is respectable, but random access costs milliseconds.
+   - `Flash drive` uses the same kind of NAND flash as an SSD, but with a cheap controller, fewer parallel chips and the USB bus as a bottleneck. A USB 2.0 drive is limited to about 40 MB/s.
+   - `DVD` is slowest of all: a laser reads a spinning plastic disc, and even 16x speed is only about 22 MB/s.
 
-    - Two related points worth stating. First, `random access` widens the gap far more than sequential transfer does — an SSD is roughly 100 times faster than a hard disk at random reads but only 3-5 times faster sequentially. Second, this order is exactly the `memory hierarchy`: speed falls and capacity rises as you move away from the CPU.
+   - Two related points worth stating. First, `random access` widens the gap far more than sequential transfer does — an SSD is roughly 100 times faster than a hard disk at random reads but only 3-5 times faster sequentially. Second, this order is exactly the `memory hierarchy`: speed falls and capacity rises as you move away from the CPU.
 
 17. **(b) Here are given 4 types of different memory. Which memory is the faster? Write in sequence order in the following figure: Register, Hard disk, Cache, RAM.** *[BITAC Assistant Maintenance Engineer (ICT) 2021 compact it 821 (ET: BUET)]*
 
 Answer: In order from `fastest` to `slowest`:
-    ```
-       1. Register
-       2. Cache
-       3. RAM
-       4. Hard disk
-    ```
+  ```
+     1. Register
+     2. Cache
+     3. RAM
+     4. Hard disk
+  ```
 
-    The memory hierarchy
-    ```
-                  /\
-                 /  \        1. REGISTER   ~1 cycle       bytes
-                /----\       2. CACHE      4-40 cycles    KB-MB
-               /------\      3. RAM        ~200 cycles    GB
-              /--------\     4. HARD DISK  10^7 cycles    TB
-             /__________\
+   The memory hierarchy
+   ```
+                 /\
+                /  \        1. REGISTER   ~1 cycle       bytes
+               /----\       2. CACHE      4-40 cycles    KB-MB
+              /------\      3. RAM        ~200 cycles    GB
+             /--------\     4. HARD DISK  10^7 cycles    TB
+            /__________\
 
-       Going down : slower, larger, cheaper per byte
-       Going up   : faster, smaller, costlier per byte
-    ```
+      Going down : slower, larger, cheaper per byte
+      Going up   : faster, smaller, costlier per byte
+   ```
 
-    Why the order is this way
+   Why the order is this way
 
-    | Rank | Memory | Access time | Location | Technology |
-    |---|---|---|---|---|
-    | 1 | Register | ~1 clock cycle (0.3 ns) | Inside the CPU | Flip-flops |
-    | 2 | Cache | 4-40 cycles (1-15 ns) | On or beside the CPU die | SRAM |
-    | 3 | RAM | ~200 cycles (50-100 ns) | On the motherboard | DRAM |
-    | 4 | Hard disk | 5-10 milliseconds | Separate drive | Magnetic platter |
+   | Rank | Memory | Access time | Location | Technology |
+   |---|---|---|---|---|
+   | 1 | Register | ~1 clock cycle (0.3 ns) | Inside the CPU | Flip-flops |
+   | 2 | Cache | 4-40 cycles (1-15 ns) | On or beside the CPU die | SRAM |
+   | 3 | RAM | ~200 cycles (50-100 ns) | On the motherboard | DRAM |
+   | 4 | Hard disk | 5-10 milliseconds | Separate drive | Magnetic platter |
 
-    - `Register` is inside the ALU's own data path, so the value is already where it is needed. Nothing can be faster.
-    - `Cache` is SRAM millimetres away on the same die, with a very wide internal bus.
-    - `RAM` is DRAM on the motherboard, reached over the external memory bus, and its capacitor cells are inherently slower than flip-flops.
-    - `Hard disk` has to move a mechanical head and wait for the platter to spin under it. It is roughly `a million times` slower than RAM — the largest single gap in the whole hierarchy, and the reason SSDs replaced hard disks for system drives.
+   - `Register` is inside the ALU's own data path, so the value is already where it is needed. Nothing can be faster.
+   - `Cache` is SRAM millimetres away on the same die, with a very wide internal bus.
+   - `RAM` is DRAM on the motherboard, reached over the external memory bus, and its capacitor cells are inherently slower than flip-flops.
+   - `Hard disk` has to move a mechanical head and wait for the platter to spin under it. It is roughly `a million times` slower than RAM — the largest single gap in the whole hierarchy, and the reason SSDs replaced hard disks for system drives.
 
-    The size of the gap, put in human terms
-    ```
-       If a register access took 1 second, then
+   The size of the gap, put in human terms
+   ```
+      If a register access took 1 second, then
 
-          cache  would take about 10 seconds
-          RAM    would take about 3 minutes
-          HDD    would take about 4 months
-    ```
+         cache  would take about 10 seconds
+         RAM    would take about 3 minutes
+         HDD    would take about 4 months
+   ```
 
-    - Why the hierarchy works at all: the `principle of locality`. A program reuses the same instructions and data repeatedly (`temporal locality`) and reads neighbouring addresses (`spatial locality`), so a small fast level satisfies most requests and the slow levels are reached only occasionally.
+   - Why the hierarchy works at all: the `principle of locality`. A program reuses the same instructions and data repeatedly (`temporal locality`) and reads neighbouring addresses (`spatial locality`), so a small fast level satisfies most requests and the slow levels are reached only occasionally.
 
 18. **RAM and ROM difference লিখ?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) `RAM` is the computer's working memory — fast, read/write and volatile. `ROM` holds permanent firmware — non-volatile and normally read only.
 
-    RAM (Random Access Memory)
-    - Holds the operating system, the running programs and the data being worked on.
-    - `Volatile`: everything is lost when the power goes off.
-    - Freely `read and written` at full speed.
-    - Types: `SRAM` (flip-flop cell, no refresh, fast, used for cache) and `DRAM` (capacitor cell, needs refresh, cheap, used for main memory).
+   RAM (Random Access Memory)
+   - Holds the operating system, the running programs and the data being worked on.
+   - `Volatile`: everything is lost when the power goes off.
+   - Freely `read and written` at full speed.
+   - Types: `SRAM` (flip-flop cell, no refresh, fast, used for cache) and `DRAM` (capacitor cell, needs refresh, cheap, used for main memory).
 
-    ROM (Read Only Memory)
-    - Holds the firmware needed at power-on: the BIOS/UEFI, the bootstrap loader, and the fixed program of an embedded device.
-    - `Non-volatile`: the contents survive a power cut.
-    - Written by the manufacturer, or rewritten only slowly with a special procedure.
-    - Types: `MROM`, `PROM`, `EPROM`, `EEPROM`, `Flash`.
+   ROM (Read Only Memory)
+   - Holds the firmware needed at power-on: the BIOS/UEFI, the bootstrap loader, and the fixed program of an embedded device.
+   - `Non-volatile`: the contents survive a power cut.
+   - Written by the manufacturer, or rewritten only slowly with a special procedure.
+   - Types: `MROM`, `PROM`, `EPROM`, `EEPROM`, `Flash`.
 
-    Difference
+   Difference
 
-    | Point | RAM | ROM |
-    |---|---|---|
-    | Full form | Random Access Memory | Read Only Memory |
-    | Volatility | Volatile | Non-volatile |
-    | Read / write | Both | Read normally; writing slow or impossible |
-    | Speed | Very fast | Slower to write |
-    | Capacity | Large (4-64 GB) | Small (KB to a few MB) |
-    | Cost per byte | Higher | Lower |
-    | Contents | Programs and data in use | Firmware, BIOS |
-    | Changed by the user | Constantly | Rarely or never |
-    | Types | SRAM, DRAM | MROM, PROM, EPROM, EEPROM, Flash |
-    | Power consumption | Higher | Lower |
-    | Purpose | Temporary working storage | Permanent instructions |
+   | Point | RAM | ROM |
+   |---|---|---|
+   | Full form | Random Access Memory | Read Only Memory |
+   | Volatility | Volatile | Non-volatile |
+   | Read / write | Both | Read normally; writing slow or impossible |
+   | Speed | Very fast | Slower to write |
+   | Capacity | Large (4-64 GB) | Small (KB to a few MB) |
+   | Cost per byte | Higher | Lower |
+   | Contents | Programs and data in use | Firmware, BIOS |
+   | Changed by the user | Constantly | Rarely or never |
+   | Types | SRAM, DRAM | MROM, PROM, EPROM, EEPROM, Flash |
+   | Power consumption | Higher | Lower |
+   | Purpose | Temporary working storage | Permanent instructions |
 
-    - How they cooperate at start-up: RAM is empty at power-on, so the CPU begins fetching from `ROM`. The BIOS there tests the hardware and loads the operating system from disk into `RAM`, after which the machine runs out of RAM.
+   - How they cooperate at start-up: RAM is empty at power-on, so the CPU begins fetching from `ROM`. The BIOS there tests the hardware and loads the operating system from disk into `RAM`, after which the machine runs out of RAM.
 
 19. **(a) Write the difference between: (i) RAM and ROM (ii) Open source software and Proproetary software.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1023-1024 (ET: N/A)]*
 
 Answer: (i) RAM and ROM
 
-    `RAM` is the working memory: fast, read/write, volatile, holding the operating system and the running programs. `ROM` holds permanent firmware: non-volatile and normally read only.
+   `RAM` is the working memory: fast, read/write, volatile, holding the operating system and the running programs. `ROM` holds permanent firmware: non-volatile and normally read only.
 
-    | Point | RAM | ROM |
-    |---|---|---|
-    | Full form | Random Access Memory | Read Only Memory |
-    | Volatility | Volatile — lost at power-off | Non-volatile — retained |
-    | Read / write | Both, freely | Read normally; writing slow or impossible |
-    | Speed | Very fast | Slower to write |
-    | Capacity | Large (4-64 GB) | Small (KB to a few MB) |
-    | Cost per byte | Higher | Lower |
-    | Contents | Programs and data in use now | BIOS, bootstrap loader, firmware |
-    | Types | SRAM, DRAM | MROM, PROM, EPROM, EEPROM, Flash |
-    | Purpose | Temporary working storage | Permanent instructions |
+   | Point | RAM | ROM |
+   |---|---|---|
+   | Full form | Random Access Memory | Read Only Memory |
+   | Volatility | Volatile — lost at power-off | Non-volatile — retained |
+   | Read / write | Both, freely | Read normally; writing slow or impossible |
+   | Speed | Very fast | Slower to write |
+   | Capacity | Large (4-64 GB) | Small (KB to a few MB) |
+   | Cost per byte | Higher | Lower |
+   | Contents | Programs and data in use now | BIOS, bootstrap loader, firmware |
+   | Types | SRAM, DRAM | MROM, PROM, EPROM, EEPROM, Flash |
+   | Purpose | Temporary working storage | Permanent instructions |
 
-    - At power-on, RAM is empty, so the CPU must start from `ROM`. The BIOS there tests the hardware and loads the operating system from disk into `RAM`.
+   - At power-on, RAM is empty, so the CPU must start from `ROM`. The BIOS there tests the hardware and loads the operating system from disk into `RAM`.
 
-    (ii) Open source software and proprietary software
+   (ii) Open source software and proprietary software
 
-    `Open source software` publishes its `source code` under a licence that allows anyone to read, modify and redistribute it. `Proprietary software` keeps the source code secret and is licensed only as a compiled binary, under conditions set by the owner.
+   `Open source software` publishes its `source code` under a licence that allows anyone to read, modify and redistribute it. `Proprietary software` keeps the source code secret and is licensed only as a compiled binary, under conditions set by the owner.
 
-    | Point | Open source software | Proprietary software |
-    |---|---|---|
-    | Source code | Public, freely available | Secret, kept by the vendor |
-    | Cost | Usually free | Paid licence |
-    | Modification | Allowed and encouraged | Prohibited by licence |
-    | Redistribution | Allowed under the licence | Prohibited |
-    | Licence | GPL, Apache, MIT, BSD | EULA, per-seat or subscription |
-    | Developed by | A community of contributors | One company's employees |
-    | Support | Community forums; paid support optional | Official vendor support included |
-    | Security | Many eyes can find and fix bugs | Depends on the vendor; flaws stay hidden |
-    | Updates | Frequent, community driven | On the vendor's schedule |
-    | Vendor lock-in | Low — the code can be forked | High |
-    | Customisation | Complete | None beyond what is offered |
-    | Accountability | No single party responsible | The vendor is contractually responsible |
-    | Examples | Linux, Apache, MySQL, LibreOffice, Firefox, Android | Windows, macOS, MS Office, Oracle, Photoshop |
+   | Point | Open source software | Proprietary software |
+   |---|---|---|
+   | Source code | Public, freely available | Secret, kept by the vendor |
+   | Cost | Usually free | Paid licence |
+   | Modification | Allowed and encouraged | Prohibited by licence |
+   | Redistribution | Allowed under the licence | Prohibited |
+   | Licence | GPL, Apache, MIT, BSD | EULA, per-seat or subscription |
+   | Developed by | A community of contributors | One company's employees |
+   | Support | Community forums; paid support optional | Official vendor support included |
+   | Security | Many eyes can find and fix bugs | Depends on the vendor; flaws stay hidden |
+   | Updates | Frequent, community driven | On the vendor's schedule |
+   | Vendor lock-in | Low — the code can be forked | High |
+   | Customisation | Complete | None beyond what is offered |
+   | Accountability | No single party responsible | The vendor is contractually responsible |
+   | Examples | Linux, Apache, MySQL, LibreOffice, Firefox, Android | Windows, macOS, MS Office, Oracle, Photoshop |
 
-    - Practical trade: open source gives `control and low cost` but requires in-house skill; proprietary gives `support and accountability` but costs money and creates dependence on the vendor. Many organisations, including government offices, mix the two — Linux servers running proprietary application software.
+   - Practical trade: open source gives `control and low cost` but requires in-house skill; proprietary gives `support and accountability` but costs money and creates dependence on the vendor. Many organisations, including government offices, mix the two — Linux servers running proprietary application software.
 
 20. **(b) Outline the functions performed by memory. List some factors upon which memory can be classified.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1024 (ET: N/A)]*
 
@@ -3124,374 +3124,374 @@ Answer: Functions performed by memory
     - `Provide virtual memory`, so that a program larger than physical RAM can still run, with the operating system swapping pages to disk.
     - `Retain data without power`, in the non-volatile levels.
 
-    Factors on which memory is classified
+   Factors on which memory is classified
 
-    1. `Volatility`
-    ```
-       Volatile     : contents lost at power-off  -> RAM, cache, registers
-       Non-volatile : contents retained           -> ROM, HDD, SSD, flash
-    ```
+   1. `Volatility`
+   ```
+      Volatile     : contents lost at power-off  -> RAM, cache, registers
+      Non-volatile : contents retained           -> ROM, HDD, SSD, flash
+   ```
 
-    2. `Position in the hierarchy and proximity to the CPU`
-    ```
-       Registers -> Cache -> Primary (RAM, ROM) -> Secondary -> Tertiary
-    ```
+   2. `Position in the hierarchy and proximity to the CPU`
+   ```
+      Registers -> Cache -> Primary (RAM, ROM) -> Secondary -> Tertiary
+   ```
 
-    3. `Access method`
-    ```
-       Random access     : any location reached directly - RAM, SSD
-       Sequential access : must pass through everything before it - magnetic tape
-       Direct access     : a mixture of the two - hard disk
-       Associative       : searched by content rather than address - cache tags
-    ```
+   3. `Access method`
+   ```
+      Random access     : any location reached directly - RAM, SSD
+      Sequential access : must pass through everything before it - magnetic tape
+      Direct access     : a mixture of the two - hard disk
+      Associative       : searched by content rather than address - cache tags
+   ```
 
-    4. `Read / write capability`
-    ```
-       Read-write   : RAM, hard disk
-       Read-only    : ROM, CD-ROM
-       Write-once   : PROM, CD-R
-       Read-mostly  : EPROM, EEPROM, Flash
-    ```
+   4. `Read / write capability`
+   ```
+      Read-write   : RAM, hard disk
+      Read-only    : ROM, CD-ROM
+      Write-once   : PROM, CD-R
+      Read-mostly  : EPROM, EEPROM, Flash
+   ```
 
-    5. `Technology used`
-    ```
-       Semiconductor : RAM, ROM, cache, SSD, pen drive
-       Magnetic      : hard disk, floppy disk, magnetic tape
-       Optical       : CD, DVD, Blu-ray
-    ```
+   5. `Technology used`
+   ```
+      Semiconductor : RAM, ROM, cache, SSD, pen drive
+      Magnetic      : hard disk, floppy disk, magnetic tape
+      Optical       : CD, DVD, Blu-ray
+   ```
 
-    6. `Speed / access time`
-    ```
-       Registers ~1 cycle , cache 4-40 , RAM ~200 , SSD 10^4 , HDD 10^7
-    ```
+   6. `Speed / access time`
+   ```
+      Registers ~1 cycle , cache 4-40 , RAM ~200 , SSD 10^4 , HDD 10^7
+   ```
 
-    7. `Capacity` — bytes for registers, kilobytes to megabytes for cache, gigabytes for RAM, terabytes for disks.
+   7. `Capacity` — bytes for registers, kilobytes to megabytes for cache, gigabytes for RAM, terabytes for disks.
 
-    8. `Cost per bit` — highest for registers, lowest for tape and optical media.
+   8. `Cost per bit` — highest for registers, lowest for tape and optical media.
 
-    9. `Physical location` — internal (on the motherboard or the CPU) or external (removable drives, cloud).
+   9. `Physical location` — internal (on the motherboard or the CPU) or external (removable drives, cloud).
 
-    10. `Portability` — fixed (RAM, internal hard disk) or removable (pen drive, SD card, DVD).
+   10. `Portability` — fixed (RAM, internal hard disk) or removable (pen drive, SD card, DVD).
 
-    11. `Power consumption and volatility of the storage mechanism` — DRAM needs constant refreshing; SRAM and flash do not.
+   11. `Power consumption and volatility of the storage mechanism` — DRAM needs constant refreshing; SRAM and flash do not.
 
-    - The classification matters because it explains the `hierarchy`: fast memory is expensive and small, slow memory is cheap and large, so a computer uses a little of each and relies on the `principle of locality` to make the arrangement work.
+   - The classification matters because it explains the `hierarchy`: fast memory is expensive and small, slow memory is cheap and large, so a computer uses a little of each and relies on the `principle of locality` to make the arrangement work.
 
 21. **(c) Given below the list of some memory devices. Identify which are semi-conductor, optical and magnetic memory. CD, RAM, Floppy Disk, Hard Disk, ROM, DVD.** *[BPSC Assistant Maintenance Engineer (ICT) 2020 compact it 1024 (ET: N/A)]*
 
 Answer: The six devices classified by the technology that stores the data.
 
-    Semiconductor memory
-    ```
-       RAM
-       ROM
-    ```
-    - Data is held in `transistors and capacitors` on a silicon chip. There are no moving parts, so access is very fast — nanoseconds.
-    - `RAM` is volatile; `ROM` is non-volatile.
-    - Other examples: cache, SSD, pen drive, SD card, EEPROM, flash.
+   Semiconductor memory
+   ```
+      RAM
+      ROM
+   ```
+   - Data is held in `transistors and capacitors` on a silicon chip. There are no moving parts, so access is very fast — nanoseconds.
+   - `RAM` is volatile; `ROM` is non-volatile.
+   - Other examples: cache, SSD, pen drive, SD card, EEPROM, flash.
 
-    Magnetic memory
-    ```
-       Floppy Disk
-       Hard Disk
-    ```
-    - Data is stored as the `direction of magnetisation` of tiny regions on a coated surface. A read/write head moves over a spinning platter.
-    - Non-volatile, mechanical, and therefore slow — milliseconds — but very cheap per byte and large in capacity.
-    - Other examples: magnetic tape, magnetic drum.
+   Magnetic memory
+   ```
+      Floppy Disk
+      Hard Disk
+   ```
+   - Data is stored as the `direction of magnetisation` of tiny regions on a coated surface. A read/write head moves over a spinning platter.
+   - Non-volatile, mechanical, and therefore slow — milliseconds — but very cheap per byte and large in capacity.
+   - Other examples: magnetic tape, magnetic drum.
 
-    Optical memory
-    ```
-       CD
-       DVD
-    ```
-    - Data is stored as microscopic `pits and lands` burned into a reflective layer, and read by a `laser` that detects the change in reflection.
-    - Non-volatile, removable, cheap to duplicate, but slow and limited in capacity.
-    - Other examples: Blu-ray, CD-R, CD-RW, DVD-R.
+   Optical memory
+   ```
+      CD
+      DVD
+   ```
+   - Data is stored as microscopic `pits and lands` burned into a reflective layer, and read by a `laser` that detects the change in reflection.
+   - Non-volatile, removable, cheap to duplicate, but slow and limited in capacity.
+   - Other examples: Blu-ray, CD-R, CD-RW, DVD-R.
 
-    Summary
+   Summary
 
-    | Device | Category | How data is stored | Volatile? |
-    |---|---|---|---|
-    | CD | Optical | Pits and lands read by a laser | No |
-    | RAM | Semiconductor | Charge in transistors and capacitors | Yes |
-    | Floppy Disk | Magnetic | Magnetised regions on a flexible disc | No |
-    | Hard Disk | Magnetic | Magnetised regions on a rigid platter | No |
-    | ROM | Semiconductor | Fixed transistor pattern or trapped charge | No |
-    | DVD | Optical | Pits and lands, denser than CD | No |
+   | Device | Category | How data is stored | Volatile? |
+   |---|---|---|---|
+   | CD | Optical | Pits and lands read by a laser | No |
+   | RAM | Semiconductor | Charge in transistors and capacitors | Yes |
+   | Floppy Disk | Magnetic | Magnetised regions on a flexible disc | No |
+   | Hard Disk | Magnetic | Magnetised regions on a rigid platter | No |
+   | ROM | Semiconductor | Fixed transistor pattern or trapped charge | No |
+   | DVD | Optical | Pits and lands, denser than CD | No |
 
-    Capacity and speed, for comparison
-    ```
-       Floppy Disk : 1.44 MB     obsolete
-       CD          : 700 MB      1.3-7.8 MB/s
-       DVD         : 4.7-8.5 GB  1.3-22 MB/s
-       Hard Disk   : 500 GB-20 TB  100-200 MB/s
-       RAM         : 4-64 GB     20-50 GB/s
-       ROM         : KB to MB    comparable to RAM for reading
-    ```
+   Capacity and speed, for comparison
+   ```
+      Floppy Disk : 1.44 MB     obsolete
+      CD          : 700 MB      1.3-7.8 MB/s
+      DVD         : 4.7-8.5 GB  1.3-22 MB/s
+      Hard Disk   : 500 GB-20 TB  100-200 MB/s
+      RAM         : 4-64 GB     20-50 GB/s
+      ROM         : KB to MB    comparable to RAM for reading
+   ```
 
-    - The trend to note: semiconductor storage has been steadily replacing both of the others. `SSDs` (semiconductor) have displaced hard disks in laptops, and `pen drives` and cloud storage have displaced CDs and DVDs entirely.
+   - The trend to note: semiconductor storage has been steadily replacing both of the others. `SSDs` (semiconductor) have displaced hard disks in laptops, and `pen drives` and cloud storage have displaced CDs and DVDs entirely.
 
 22. **How Maximum size of memory (RAM) is needed that can be addressed by 32-bit system.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1031 (ET: BUET)]*
 
 Answer: The amount of memory a processor can address is set by the width of its `address bus`.
-    ```
-       Addressable memory = 2^(number of address lines) x (size of one location)
-    ```
-    - In almost every modern computer each location holds `one byte` — this is `byte addressing`.
+  ```
+     Addressable memory = 2^(number of address lines) x (size of one location)
+  ```
+  - In almost every modern computer each location holds `one byte` — this is `byte addressing`.
 
-    Calculation for a 32-bit system
-    ```
-       Number of address lines = 32
+   Calculation for a 32-bit system
+   ```
+      Number of address lines = 32
 
-       Number of addressable locations = 2^32
-                                       = 4,294,967,296 locations
+      Number of addressable locations = 2^32
+                                      = 4,294,967,296 locations
 
-       Each location = 1 byte
+      Each location = 1 byte
 
-       Total = 4,294,967,296 bytes
-    ```
+      Total = 4,294,967,296 bytes
+   ```
 
-    Convert to convenient units
-    ```
-       4,294,967,296 bytes
-          / 1024 = 4,194,304 KB
-          / 1024 = 4,096 MB
-          / 1024 = 4 GB
-    ```
-    ```
-       Maximum addressable RAM = 4 GB
-    ```
+   Convert to convenient units
+   ```
+      4,294,967,296 bytes
+         / 1024 = 4,194,304 KB
+         / 1024 = 4,096 MB
+         / 1024 = 4 GB
+   ```
+   ```
+      Maximum addressable RAM = 4 GB
+   ```
 
-    Shortcut worth memorising
-    ```
-       2^10 = 1 K        2^20 = 1 M        2^30 = 1 G
+   Shortcut worth memorising
+   ```
+      2^10 = 1 K        2^20 = 1 M        2^30 = 1 G
 
-       2^32 = 2^2 x 2^30 = 4 x 1 G = 4 GB
-    ```
+      2^32 = 2^2 x 2^30 = 4 x 1 G = 4 GB
+   ```
 
-    Why a 32-bit machine usually shows less than 4 GB
-    - Part of that 4 GB address space is reserved for hardware, not for RAM: graphics card memory, BIOS ROM, PCI device windows and I/O mapping. This is `memory-mapped I/O`.
-    - So a 32-bit Windows system with 4 GB installed typically reports only `3.2 to 3.5 GB` as usable. The rest is not missing, it is occupied by device addresses.
-    - `PAE` (Physical Address Extension) works around this by widening the physical address to 36 bits, giving 64 GB, though any single process is still limited to 4 GB.
+   Why a 32-bit machine usually shows less than 4 GB
+   - Part of that 4 GB address space is reserved for hardware, not for RAM: graphics card memory, BIOS ROM, PCI device windows and I/O mapping. This is `memory-mapped I/O`.
+   - So a 32-bit Windows system with 4 GB installed typically reports only `3.2 to 3.5 GB` as usable. The rest is not missing, it is occupied by device addresses.
+   - `PAE` (Physical Address Extension) works around this by widening the physical address to 36 bits, giving 64 GB, though any single process is still limited to 4 GB.
 
-    Other bus widths, for comparison
-    ```
-       16-bit : 2^16 = 64 KB          (8085)
-       20-bit : 2^20 = 1 MB           (8086)
-       32-bit : 2^32 = 4 GB
-       64-bit : 2^64 = 16 EB in theory
-                in practice 48 address lines are implemented -> 256 TB
-    ```
+   Other bus widths, for comparison
+   ```
+      16-bit : 2^16 = 64 KB          (8085)
+      20-bit : 2^20 = 1 MB           (8086)
+      32-bit : 2^32 = 4 GB
+      64-bit : 2^64 = 16 EB in theory
+               in practice 48 address lines are implemented -> 256 TB
+   ```
 
-    - The distinction to state clearly: the `data bus` decides how many bits move per transfer and therefore the speed; the `address bus` decides how much memory can be reached and therefore the capacity. The two are independent.
+   - The distinction to state clearly: the `data bus` decides how many bits move per transfer and therefore the speed; the `address bus` decides how much memory can be reached and therefore the capacity. The two are independent.
 
 23. **What is access time and transfer time?** *[Bangladesh Television Assistant Programmer 2019 compact it 1066 (ET: N/A)]*
 
 Answer: Both describe how long a memory or storage operation takes, but they measure different parts of it.
 
-    Access time
-    - The time from the moment a request is issued until the `first` item of data is available.
-    - It is the `latency` — the waiting part of the operation, and it does not depend on how much data is being read.
-    ```
-       Access time = seek time + rotational latency + controller overhead
-    ```
-    - For a hard disk:
-    ```
-       Seek time          : moving the head to the right track   ~4-9 ms
-       Rotational latency : waiting for the sector to arrive     ~2-4 ms
-       Total access time  : ~5-12 ms
-    ```
-    - For semiconductor memory there is no mechanical part, so access time is the electrical delay only:
-    ```
-       Register :  ~0.3 ns        Cache : 1-15 ns
-       RAM      :  50-100 ns      SSD   : 20-100 microseconds
-    ```
+   Access time
+   - The time from the moment a request is issued until the `first` item of data is available.
+   - It is the `latency` — the waiting part of the operation, and it does not depend on how much data is being read.
+   ```
+      Access time = seek time + rotational latency + controller overhead
+   ```
+   - For a hard disk:
+   ```
+      Seek time          : moving the head to the right track   ~4-9 ms
+      Rotational latency : waiting for the sector to arrive     ~2-4 ms
+      Total access time  : ~5-12 ms
+   ```
+   - For semiconductor memory there is no mechanical part, so access time is the electrical delay only:
+   ```
+      Register :  ~0.3 ns        Cache : 1-15 ns
+      RAM      :  50-100 ns      SSD   : 20-100 microseconds
+   ```
 
-    Transfer time
-    - The time taken to actually `move the data` once it has been found. It depends directly on how much data there is.
-    ```
-       Transfer time = amount of data / transfer rate
-    ```
-    - Example: reading 10 MB from a disk whose transfer rate is 200 MB/s
-    ```
-       Transfer time = 10 / 200 = 0.05 s = 50 ms
-    ```
+   Transfer time
+   - The time taken to actually `move the data` once it has been found. It depends directly on how much data there is.
+   ```
+      Transfer time = amount of data / transfer rate
+   ```
+   - Example: reading 10 MB from a disk whose transfer rate is 200 MB/s
+   ```
+      Transfer time = 10 / 200 = 0.05 s = 50 ms
+   ```
 
-    Total time for one operation
-    ```
-       Total time = access time + transfer time
-    ```
-    ```
-       Reading one 512-byte sector from a hard disk :
-          access time   = 10 ms          (dominates completely)
-          transfer time = 512 B / 200 MB/s = 0.0026 ms
-          total         ~ 10 ms
+   Total time for one operation
+   ```
+      Total time = access time + transfer time
+   ```
+   ```
+      Reading one 512-byte sector from a hard disk :
+         access time   = 10 ms          (dominates completely)
+         transfer time = 512 B / 200 MB/s = 0.0026 ms
+         total         ~ 10 ms
 
-       Reading a 100 MB file from the same disk :
-          access time   = 10 ms
-          transfer time = 100 / 200 = 500 ms   (now dominates)
-          total         ~ 510 ms
-    ```
+      Reading a 100 MB file from the same disk :
+         access time   = 10 ms
+         transfer time = 100 / 200 = 500 ms   (now dominates)
+         total         ~ 510 ms
+   ```
 
-    Comparison
+   Comparison
 
-    | Point | Access time | Transfer time |
-    |---|---|---|
-    | Measures | Waiting to reach the data | Moving the data |
-    | Also called | Latency | Data transfer / throughput time |
-    | Depends on data size | No | Yes, directly proportional |
-    | Depends on | Seek, rotation, electrical delay | Transfer rate and amount of data |
-    | Units | Nanoseconds to milliseconds | Depends on the amount |
-    | Improved by | Faster mechanics, no mechanics at all (SSD) | Wider or faster bus |
+   | Point | Access time | Transfer time |
+   |---|---|---|
+   | Measures | Waiting to reach the data | Moving the data |
+   | Also called | Latency | Data transfer / throughput time |
+   | Depends on data size | No | Yes, directly proportional |
+   | Depends on | Seek, rotation, electrical delay | Transfer rate and amount of data |
+   | Units | Nanoseconds to milliseconds | Depends on the amount |
+   | Improved by | Faster mechanics, no mechanics at all (SSD) | Wider or faster bus |
 
-    - Why the distinction matters in practice: for `many small random reads` — which is what an operating system does most — `access time` decides performance, and this is exactly where an SSD beats a hard disk by a factor of about a hundred. For `one large sequential read` the transfer rate matters more, and there the gap narrows to three or four times.
+   - Why the distinction matters in practice: for `many small random reads` — which is what an operating system does most — `access time` decides performance, and this is exactly where an SSD beats a hard disk by a factor of about a hundred. For `one large sequential read` the transfer rate matters more, and there the gap narrows to three or four times.
 
 24. **(ক) Memory address register and Memory buffer register কী? Primary memory and Secondary memory-এর মধ্যে পার্থক্য লিখুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1069-1070 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Memory Address Register (MAR)
     - Holds the `address` of the memory location the processor is about to read/write; its contents go directly on the `address bus` (a 32-bit MAR addresses 2^32 = 4 GB), and it is `unidirectional` — the CPU only writes into it.
 
-    Memory Buffer Register (MBR), also called the Memory Data Register (MDR)
-    - Holds the `data` just read from memory, or about to be written; connected to the `data bus` (width = word size: 8/16/32/64 bits), and `bidirectional` since data travels both ways.
+   Memory Buffer Register (MBR), also called the Memory Data Register (MDR)
+   - Holds the `data` just read from memory, or about to be written; connected to the `data bus` (width = word size: 8/16/32/64 bits), and `bidirectional` since data travels both ways.
 
-    How they work together
-    ```
-       MEMORY READ
-          1. CPU loads the address into MAR
-          2. MAR drives the address bus
-          3. CPU asserts READ on the control bus
-          4. Memory places the contents on the data bus
-          5. MBR latches it
-          6. The value is copied from MBR into a working register
+   How they work together
+   ```
+      MEMORY READ
+         1. CPU loads the address into MAR
+         2. MAR drives the address bus
+         3. CPU asserts READ on the control bus
+         4. Memory places the contents on the data bus
+         5. MBR latches it
+         6. The value is copied from MBR into a working register
 
-       MEMORY WRITE
-          1. CPU loads the address into MAR and the data into MBR
-          2. MAR drives the address bus, MBR drives the data bus
-          3. CPU asserts WRITE
-          4. Memory stores the value
-    ```
-    ```
-            CPU                                   MEMORY
-       +-------------+                        +-------------+
-       |    MAR      |=== address bus =======>|             |
-       +-------------+                        |             |
-       |    MBR      |<== data bus ==========>|             |
-       +-------------+                        +-------------+
-       |  control    |--- read / write ------>|             |
-       +-------------+                        +-------------+
-    ```
+      MEMORY WRITE
+         1. CPU loads the address into MAR and the data into MBR
+         2. MAR drives the address bus, MBR drives the data bus
+         3. CPU asserts WRITE
+         4. Memory stores the value
+   ```
+   ```
+           CPU                                   MEMORY
+      +-------------+                        +-------------+
+      |    MAR      |=== address bus =======>|             |
+      +-------------+                        |             |
+      |    MBR      |<== data bus ==========>|             |
+      +-------------+                        +-------------+
+      |  control    |--- read / write ------>|             |
+      +-------------+                        +-------------+
+   ```
 
-    | Point | MAR | MBR / MDR |
-    |---|---|---|
-    | Holds | The memory address | The data at that address |
-    | Connected to | Address bus | Data bus |
-    | Direction | Unidirectional (out) | Bidirectional |
-    | Width equals | Number of address lines | Word size |
-    | Set by | The CPU, before every access | The CPU or the memory |
+   | Point | MAR | MBR / MDR |
+   |---|---|---|
+   | Holds | The memory address | The data at that address |
+   | Connected to | Address bus | Data bus |
+   | Direction | Unidirectional (out) | Bidirectional |
+   | Width equals | Number of address lines | Word size |
+   | Set by | The CPU, before every access | The CPU or the memory |
 
-    Primary versus secondary memory
+   Primary versus secondary memory
 
-    `Primary memory` is directly addressable by the CPU; a program must be loaded here before it can run. It is fast, expensive and small — RAM and ROM.
+   `Primary memory` is directly addressable by the CPU; a program must be loaded here before it can run. It is fast, expensive and small — RAM and ROM.
 
-    `Secondary memory` is permanent bulk storage that the CPU cannot address directly; data must be copied into primary memory first. It is slow, cheap and very large — hard disk, SSD, optical disc, pen drive.
+   `Secondary memory` is permanent bulk storage that the CPU cannot address directly; data must be copied into primary memory first. It is slow, cheap and very large — hard disk, SSD, optical disc, pen drive.
 
-    | Point | Primary memory | Secondary memory |
-    |---|---|---|
-    | CPU access | Direct | Indirect, through primary |
-    | Speed | Nanoseconds | Microseconds to milliseconds |
-    | Capacity | Gigabytes | Terabytes |
-    | Cost per byte | High | Very low |
-    | Volatility | RAM volatile, ROM not | Always non-volatile |
-    | Purpose | Hold what is running now | Store everything permanently |
-    | Technology | Semiconductor | Magnetic, optical, flash |
-    | Portability | Fixed | Often removable |
-    | Examples | RAM, ROM, cache | HDD, SSD, DVD, pen drive |
+   | Point | Primary memory | Secondary memory |
+   |---|---|---|
+   | CPU access | Direct | Indirect, through primary |
+   | Speed | Nanoseconds | Microseconds to milliseconds |
+   | Capacity | Gigabytes | Terabytes |
+   | Cost per byte | High | Very low |
+   | Volatility | RAM volatile, ROM not | Always non-volatile |
+   | Purpose | Hold what is running now | Store everything permanently |
+   | Technology | Semiconductor | Magnetic, optical, flash |
+   | Portability | Fixed | Often removable |
+   | Examples | RAM, ROM, cache | HDD, SSD, DVD, pen drive |
 
 25. **(b) Difference between SRAM and DRAM.** *[BPSC Assistant Programmer (CSE) 2019 compact it 1134-1136 (ET: N/A)]*
 
 Answer: Both are volatile read/write memories; every difference follows from the `cell design`.
 
-    `SRAM` (Static RAM)
-    - Each cell is a `flip-flop` of `6 transistors`, holding its value as long as power is applied.
-    - `No refresh` is needed, because the cross-coupled inverters keep reinforcing the bit.
-    - Fast, but the large cell makes it costly and limits capacity.
+   `SRAM` (Static RAM)
+   - Each cell is a `flip-flop` of `6 transistors`, holding its value as long as power is applied.
+   - `No refresh` is needed, because the cross-coupled inverters keep reinforcing the bit.
+   - Fast, but the large cell makes it costly and limits capacity.
 
-    `DRAM` (Dynamic RAM)
-    - Each cell is `1 transistor + 1 capacitor`, storing the bit as charge.
-    - The charge leaks, so every row must be `refreshed` every few milliseconds.
-    - The tiny cell makes it dense and cheap, so gigabyte capacities are practical.
+   `DRAM` (Dynamic RAM)
+   - Each cell is `1 transistor + 1 capacitor`, storing the bit as charge.
+   - The charge leaks, so every row must be `refreshed` every few milliseconds.
+   - The tiny cell makes it dense and cheap, so gigabyte capacities are practical.
 
-    Difference
+   Difference
 
-    | Point | SRAM | DRAM |
-    |---|---|---|
-    | Cell structure | 6 transistors (flip-flop) | 1 transistor + 1 capacitor |
-    | Refresh required | No | Yes, every few milliseconds |
-    | Access time | 1-10 ns | 50-70 ns |
-    | Speed | Much faster | Slower |
-    | Density | Low | Very high |
-    | Capacity per chip | KB to MB | GB |
-    | Cost per bit | High | Low |
-    | Idle power | Low | Higher — refresh runs constantly |
-    | Extra circuitry | None | Refresh controller required |
-    | Heat | Less | More |
-    | Used in | Cache (L1, L2, L3), registers | Main memory |
-    | Volatile | Yes | Yes |
-    | Types | Asynchronous, synchronous, pipeline burst | SDRAM, DDR to DDR5 |
+   | Point | SRAM | DRAM |
+   |---|---|---|
+   | Cell structure | 6 transistors (flip-flop) | 1 transistor + 1 capacitor |
+   | Refresh required | No | Yes, every few milliseconds |
+   | Access time | 1-10 ns | 50-70 ns |
+   | Speed | Much faster | Slower |
+   | Density | Low | Very high |
+   | Capacity per chip | KB to MB | GB |
+   | Cost per bit | High | Low |
+   | Idle power | Low | Higher — refresh runs constantly |
+   | Extra circuitry | None | Refresh controller required |
+   | Heat | Less | More |
+   | Used in | Cache (L1, L2, L3), registers | Main memory |
+   | Volatile | Yes | Yes |
+   | Types | Asynchronous, synchronous, pipeline burst | SDRAM, DDR to DDR5 |
 
-    - The trade in one line: `SRAM buys speed by spending silicon area; DRAM buys capacity by accepting refresh overhead`.
-    - Both appear in every computer — a few megabytes of SRAM cache in front of many gigabytes of DRAM. The cache hides the DRAM's latency while the DRAM supplies the capacity.
+   - The trade in one line: `SRAM buys speed by spending silicon area; DRAM buys capacity by accepting refresh overhead`.
+   - Both appear in every computer — a few megabytes of SRAM cache in front of many gigabytes of DRAM. The cache hides the DRAM's latency while the DRAM supplies the capacity.
 
 26. **Write the Memory faster access time memory in top and lowest access time memory is below from the following memory: [Cache Memory, Register Memory, Main Memory, Magnetic Tapes and Magnetic Disks.]** *[NWPGCL Assistant Engineer (CSE) 2019 compact it 1153 (ET: RUET)]*
 
 Answer: In order from `fastest access time` at the top to `slowest` at the bottom:
-    ```
-       1. Register Memory
-       2. Cache Memory
-       3. Main Memory
-       4. Magnetic Disks
-       5. Magnetic Tapes
-    ```
+  ```
+     1. Register Memory
+     2. Cache Memory
+     3. Main Memory
+     4. Magnetic Disks
+     5. Magnetic Tapes
+  ```
 
-    The hierarchy
-    ```
-                  /\
-                 /  \        1. Register memory   ~0.3 ns      bytes
-                /----\       2. Cache memory      1-15 ns      KB-MB
-               /------\      3. Main memory       50-100 ns    GB
-              /--------\     4. Magnetic disk     5-10 ms      TB
-             /----------\    5. Magnetic tape     seconds      TB
-            /____________\
+   The hierarchy
+   ```
+                 /\
+                /  \        1. Register memory   ~0.3 ns      bytes
+               /----\       2. Cache memory      1-15 ns      KB-MB
+              /------\      3. Main memory       50-100 ns    GB
+             /--------\     4. Magnetic disk     5-10 ms      TB
+            /----------\    5. Magnetic tape     seconds      TB
+           /____________\
 
-       Going down : slower, larger, cheaper per byte
-    ```
+      Going down : slower, larger, cheaper per byte
+   ```
 
-    | Rank | Memory | Access time | Capacity | Technology | Access method |
-    |---|---|---|---|---|---|
-    | 1 | Register | ~0.3 ns (1 cycle) | Bytes | Flip-flops in the CPU | Random |
-    | 2 | Cache | 1-15 ns | KB to MB | SRAM | Random |
-    | 3 | Main memory | 50-100 ns | GB | DRAM | Random |
-    | 4 | Magnetic disk | 5-10 ms | GB to TB | Rotating magnetic platter | Direct |
-    | 5 | Magnetic tape | Seconds to minutes | TB | Magnetic tape reel | `Sequential` |
+   | Rank | Memory | Access time | Capacity | Technology | Access method |
+   |---|---|---|---|---|---|
+   | 1 | Register | ~0.3 ns (1 cycle) | Bytes | Flip-flops in the CPU | Random |
+   | 2 | Cache | 1-15 ns | KB to MB | SRAM | Random |
+   | 3 | Main memory | 50-100 ns | GB | DRAM | Random |
+   | 4 | Magnetic disk | 5-10 ms | GB to TB | Rotating magnetic platter | Direct |
+   | 5 | Magnetic tape | Seconds to minutes | TB | Magnetic tape reel | `Sequential` |
 
-    Why this order
-    - `Register` sits inside the CPU's own data path, so the value is already where the ALU needs it.
-    - `Cache` is SRAM on the same die, only millimetres away, with a very wide internal bus.
-    - `Main memory` is DRAM on the motherboard, reached over the external memory bus, and its capacitor cells are inherently slower than flip-flops.
-    - `Magnetic disk` must move a mechanical head and wait for the platter to rotate — milliseconds, about a million times slower than RAM.
-    - `Magnetic tape` is worst of all because it is `sequential access`: to reach data in the middle, the whole tape before it must be wound past the head. That is why tape survives only for backup and archiving, where cost per terabyte matters and access speed does not.
+   Why this order
+   - `Register` sits inside the CPU's own data path, so the value is already where the ALU needs it.
+   - `Cache` is SRAM on the same die, only millimetres away, with a very wide internal bus.
+   - `Main memory` is DRAM on the motherboard, reached over the external memory bus, and its capacitor cells are inherently slower than flip-flops.
+   - `Magnetic disk` must move a mechanical head and wait for the platter to rotate — milliseconds, about a million times slower than RAM.
+   - `Magnetic tape` is worst of all because it is `sequential access`: to reach data in the middle, the whole tape before it must be wound past the head. That is why tape survives only for backup and archiving, where cost per terabyte matters and access speed does not.
 
-    The size of the gaps, in human terms
-    ```
-       If a register access took 1 second, then
+   The size of the gaps, in human terms
+   ```
+      If a register access took 1 second, then
 
-          cache        ~ 10 seconds
-          main memory  ~ 3 minutes
-          hard disk    ~ 4 months
-          tape         ~ years
-    ```
+         cache        ~ 10 seconds
+         main memory  ~ 3 minutes
+         hard disk    ~ 4 months
+         tape         ~ years
+   ```
 
-    - Why the hierarchy works: the `principle of locality`. A program reuses the same instructions and data (temporal locality) and reads neighbouring addresses (spatial locality), so a small fast level answers most requests and the slow levels are reached rarely.
+   - Why the hierarchy works: the `principle of locality`. A program reuses the same instructions and data (temporal locality) and reads neighbouring addresses (spatial locality), so a small fast level answers most requests and the slow levels are reached rarely.
 
    Fastest to slowest
    ![The memory pyramid ordered by access time, registers at the top and secondary storage at the base](images/memory-hierarchy-gfg.webp)
@@ -3502,35 +3502,35 @@ Answer: In order from `fastest access time` at the top to `slowest` at the botto
 
 Answer: `ROM` holds permanent firmware — non-volatile and normally read only. `RAM` is the working memory — fast, read/write and volatile.
 
-    ROM (Read Only Memory)
-    - Holds what the machine needs at power-on: the BIOS/UEFI, the bootstrap loader, and the fixed program of an embedded device.
-    - `Non-volatile`: the contents survive a power cut, which is essential, because the CPU has nothing else to execute when the machine is first switched on.
-    - Written by the manufacturer, or rewritten only slowly with a special procedure.
-    - Types: `MROM` (masked, fixed), `PROM` (write once), `EPROM` (erased by ultraviolet light), `EEPROM` (erased electrically, byte by byte), `Flash` (block erasable).
+   ROM (Read Only Memory)
+   - Holds what the machine needs at power-on: the BIOS/UEFI, the bootstrap loader, and the fixed program of an embedded device.
+   - `Non-volatile`: the contents survive a power cut, which is essential, because the CPU has nothing else to execute when the machine is first switched on.
+   - Written by the manufacturer, or rewritten only slowly with a special procedure.
+   - Types: `MROM` (masked, fixed), `PROM` (write once), `EPROM` (erased by ultraviolet light), `EEPROM` (erased electrically, byte by byte), `Flash` (block erasable).
 
-    RAM (Random Access Memory)
-    - Holds the operating system, the running programs and their data.
-    - `Volatile`: everything is lost when the power goes off.
-    - Freely read and written at full speed.
-    - Types: `SRAM` (flip-flop cell, no refresh, fast, used for cache) and `DRAM` (capacitor cell, needs refresh, cheap, used for main memory).
+   RAM (Random Access Memory)
+   - Holds the operating system, the running programs and their data.
+   - `Volatile`: everything is lost when the power goes off.
+   - Freely read and written at full speed.
+   - Types: `SRAM` (flip-flop cell, no refresh, fast, used for cache) and `DRAM` (capacitor cell, needs refresh, cheap, used for main memory).
 
-    Difference
+   Difference
 
-    | Point | ROM | RAM |
-    |---|---|---|
-    | Full form | Read Only Memory | Random Access Memory |
-    | Volatility | Non-volatile — retained | Volatile — lost at power-off |
-    | Read / write | Read normally; writing slow or impossible | Both, freely |
-    | Speed | Slower to write | Very fast |
-    | Capacity | Small (KB to a few MB) | Large (4-64 GB) |
-    | Cost per byte | Lower | Higher |
-    | Contents | BIOS, firmware, bootstrap loader | Programs and data in use now |
-    | Changed by the user | Rarely or never | Constantly |
-    | Power consumption | Lower | Higher (DRAM refresh) |
-    | Types | MROM, PROM, EPROM, EEPROM, Flash | SRAM, DRAM |
-    | Purpose | Permanent instructions | Temporary working storage |
+   | Point | ROM | RAM |
+   |---|---|---|
+   | Full form | Read Only Memory | Random Access Memory |
+   | Volatility | Non-volatile — retained | Volatile — lost at power-off |
+   | Read / write | Read normally; writing slow or impossible | Both, freely |
+   | Speed | Slower to write | Very fast |
+   | Capacity | Small (KB to a few MB) | Large (4-64 GB) |
+   | Cost per byte | Lower | Higher |
+   | Contents | BIOS, firmware, bootstrap loader | Programs and data in use now |
+   | Changed by the user | Rarely or never | Constantly |
+   | Power consumption | Lower | Higher (DRAM refresh) |
+   | Types | MROM, PROM, EPROM, EEPROM, Flash | SRAM, DRAM |
+   | Purpose | Permanent instructions | Temporary working storage |
 
-    - How they cooperate at start-up: RAM is empty when the power comes on, so the CPU begins fetching instructions from `ROM`. The BIOS there tests the hardware and loads the operating system from disk into `RAM`, and from that moment the machine runs out of RAM.
+   - How they cooperate at start-up: RAM is empty when the power comes on, so the CPU begins fetching instructions from `ROM`. The BIOS there tests the hardware and loads the operating system from disk into `RAM`, and from that moment the machine runs out of RAM.
 
 ## RAID Architecture & Storage (16)
 
@@ -3915,85 +3915,85 @@ Answer: `RAID` stands for `Redundant Array of Independent Disks` (originally "In
 10. **What is RAID? What is the classification of RAIDs? Difference between RAID 1 and RAID 5 using illustration.** *[BDCCL Assistant Manager (Cyber Security) 14.10.2022 compact it 755 (ET: N/A)]*
 
 Answer: What RAID is
-    - `RAID` (Redundant Array of Independent Disks) combines several physical disks into one logical drive, to gain `performance`, `fault tolerance` and `capacity`.
-    ```
-       Striping  : data split across disks, accessed in parallel -> speed
-       Mirroring : the same data on two disks -> redundancy
-       Parity    : an XOR checksum from which a lost block is rebuilt
-    ```
+  - `RAID` (Redundant Array of Independent Disks) combines several physical disks into one logical drive, to gain `performance`, `fault tolerance` and `capacity`.
+  ```
+     Striping  : data split across disks, accessed in parallel -> speed
+     Mirroring : the same data on two disks -> redundancy
+     Parity    : an XOR checksum from which a lost block is rebuilt
+  ```
 
-    Classification of RAID levels
+   Classification of RAID levels
 
-    `Standard levels`
-    ```
-       RAID 0  : striping only, no redundancy
-       RAID 1  : mirroring
-       RAID 2  : bit-level striping with Hamming code   (obsolete)
-       RAID 3  : byte-level striping, dedicated parity  (obsolete)
-       RAID 4  : block-level striping, dedicated parity (obsolete)
-       RAID 5  : block-level striping, distributed parity
-       RAID 6  : block-level striping, double distributed parity
-    ```
-    `Nested (hybrid) levels`
-    ```
-       RAID 10 (1+0) : mirror first, then stripe   - the usual choice
-       RAID 01 (0+1) : stripe first, then mirror   - less resilient
-       RAID 50 (5+0) : RAID 5 sets, then striped
-       RAID 60 (6+0) : RAID 6 sets, then striped
-    ```
-    `By implementation`
-    ```
-       Hardware RAID : a dedicated controller with its own CPU and cache
-       Software RAID : implemented by the operating system
-    ```
+   `Standard levels`
+   ```
+      RAID 0  : striping only, no redundancy
+      RAID 1  : mirroring
+      RAID 2  : bit-level striping with Hamming code   (obsolete)
+      RAID 3  : byte-level striping, dedicated parity  (obsolete)
+      RAID 4  : block-level striping, dedicated parity (obsolete)
+      RAID 5  : block-level striping, distributed parity
+      RAID 6  : block-level striping, double distributed parity
+   ```
+   `Nested (hybrid) levels`
+   ```
+      RAID 10 (1+0) : mirror first, then stripe   - the usual choice
+      RAID 01 (0+1) : stripe first, then mirror   - less resilient
+      RAID 50 (5+0) : RAID 5 sets, then striped
+      RAID 60 (6+0) : RAID 6 sets, then striped
+   ```
+   `By implementation`
+   ```
+      Hardware RAID : a dedicated controller with its own CPU and cache
+      Software RAID : implemented by the operating system
+   ```
 
-    Difference between RAID 1 and RAID 5, with illustration
+   Difference between RAID 1 and RAID 5, with illustration
 
-    `RAID 1 — mirroring`
-    ```
-       Disk 1        Disk 2
-       ------        ------
-         A     ---->   A          every block written twice
-         B     ---->   B
-         C     ---->   C
-         D     ---->   D
+   `RAID 1 — mirroring`
+   ```
+      Disk 1        Disk 2
+      ------        ------
+        A     ---->   A          every block written twice
+        B     ---->   B
+        C     ---->   C
+        D     ---->   D
 
-       2 disks of 500 GB  ->  500 GB usable  (50 %)
-       Disk 2 fails : Disk 1 still holds everything.
-       Rebuild : straight copy from Disk 1 to the replacement.
-    ```
+      2 disks of 500 GB  ->  500 GB usable  (50 %)
+      Disk 2 fails : Disk 1 still holds everything.
+      Rebuild : straight copy from Disk 1 to the replacement.
+   ```
 
-    `RAID 5 — striping with distributed parity`
-    ```
-       Disk 1   Disk 2   Disk 3   Disk 4
-       ------   ------   ------   ------
-         A1       A2       A3       Ap     <- parity of stripe A on disk 4
-         B1       B2       Bp       B4     <- parity rotates
-         C1       Cp       C3       C4
-         Dp       D2       D3       D4
+   `RAID 5 — striping with distributed parity`
+   ```
+      Disk 1   Disk 2   Disk 3   Disk 4
+      ------   ------   ------   ------
+        A1       A2       A3       Ap     <- parity of stripe A on disk 4
+        B1       B2       Bp       B4     <- parity rotates
+        C1       Cp       C3       C4
+        Dp       D2       D3       D4
 
-       Ap = A1 XOR A2 XOR A3
+      Ap = A1 XOR A2 XOR A3
 
-       4 disks of 500 GB  ->  1500 GB usable  (75 %)
-       Disk 2 fails : A2 = A1 XOR A3 XOR Ap, recomputed on the fly.
-       Rebuild : read EVERY surviving disk in full and recompute.
-    ```
+      4 disks of 500 GB  ->  1500 GB usable  (75 %)
+      Disk 2 fails : A2 = A1 XOR A3 XOR Ap, recomputed on the fly.
+      Rebuild : read EVERY surviving disk in full and recompute.
+   ```
 
-    | Point | RAID 1 | RAID 5 |
-    |---|---|---|
-    | Technique | Mirroring | Striping + distributed parity |
-    | Minimum disks | 2 | 3 |
-    | Usable capacity | 50 % | (n-1)/n, so 75 % with 4 disks |
-    | Fault tolerance | 1 disk per mirror | 1 disk |
-    | Read speed | Fast | Fast |
-    | Write speed | Normal (2 operations) | Slow (4 operations) |
-    | Rebuild | Fast, a simple copy | Slow, all disks read |
-    | Rebuild risk | Low | High — hours of full load on every disk |
-    | Controller load | Minimal | Parity calculation required |
-    | Cost per usable GB | High | Lower |
-    | Best for | OS drives, transaction logs, write-heavy work | File servers, archives, read-heavy work |
+   | Point | RAID 1 | RAID 5 |
+   |---|---|---|
+   | Technique | Mirroring | Striping + distributed parity |
+   | Minimum disks | 2 | 3 |
+   | Usable capacity | 50 % | (n-1)/n, so 75 % with 4 disks |
+   | Fault tolerance | 1 disk per mirror | 1 disk |
+   | Read speed | Fast | Fast |
+   | Write speed | Normal (2 operations) | Slow (4 operations) |
+   | Rebuild | Fast, a simple copy | Slow, all disks read |
+   | Rebuild risk | Low | High — hours of full load on every disk |
+   | Controller load | Minimal | Parity calculation required |
+   | Cost per usable GB | High | Lower |
+   | Best for | OS drives, transaction logs, write-heavy work | File servers, archives, read-heavy work |
 
-    - Practical choice: `RAID 1` (or RAID 10) where writes are frequent and rebuild speed matters; `RAID 5` where capacity per taka matters and the workload is mostly reads. On large modern drives many administrators now prefer `RAID 6` over RAID 5, because a rebuild lasts many hours and a second failure during it would be fatal.
+   - Practical choice: `RAID 1` (or RAID 10) where writes are frequent and rebuild speed matters; `RAID 5` where capacity per taka matters and the workload is mostly reads. On large modern drives many administrators now prefer `RAID 6` over RAID 5, because a rebuild lasts many hours and a second failure during it would be fatal.
 
    RAID levels compared
    ![Data blocks striped across multiple disks without redundancy in RAID 0](images/raid-0-gfg.png)
@@ -4065,185 +4065,185 @@ Answer: Why RAID is necessary
     - A single disk is too slow (100-200 MB/s) and too small for a busy database, file server, or growing VM/video archive — only parallel disks and pooled capacity solve both.
     - Continuity is often a legal requirement (e.g. Bangladesh Bank's ICT Security Guideline), and RAID is part of how the ACID `durability` guarantee is delivered at the hardware level.
 
-    Choosing a level for huge data processing
+   Choosing a level for huge data processing
 
-    Recommendation: `RAID 10` for the transactional workload, `RAID 6` for the bulk archive.
+   Recommendation: `RAID 10` for the transactional workload, `RAID 6` for the bulk archive.
 
-    `RAID 10` for the live database
-    - Only a 2-operation write (vs RAID 5's 4: read-old-data, read-old-parity, write-data, write-parity), so every transaction is faster; rebuild is a fast mirror copy stressing only one other drive; no "write hole"; and in degraded mode it just reads the surviving mirror instead of recomputing from parity. Cost: only 50% usable capacity, min 4 disks — small next to the cost of downtime for a large organisation.
+   `RAID 10` for the live database
+   - Only a 2-operation write (vs RAID 5's 4: read-old-data, read-old-parity, write-data, write-parity), so every transaction is faster; rebuild is a fast mirror copy stressing only one other drive; no "write hole"; and in degraded mode it just reads the surviving mirror instead of recomputing from parity. Cost: only 50% usable capacity, min 4 disks — small next to the cost of downtime for a large organisation.
 
-    `RAID 6` for archive/backup/data-warehouse volumes
-    - Far better capacity, (n-2)/n vs RAID 10's 50%, which matters at hundreds of terabytes; survives two failures, important because rebuilding 8TB+ drives takes many hours/days during which a second failure is a real risk (RAID 5 would lose everything); and the workload is read-heavy/sequential, so the write penalty matters little.
+   `RAID 6` for archive/backup/data-warehouse volumes
+   - Far better capacity, (n-2)/n vs RAID 10's 50%, which matters at hundreds of terabytes; survives two failures, important because rebuilding 8TB+ drives takes many hours/days during which a second failure is a real risk (RAID 5 would lose everything); and the workload is read-heavy/sequential, so the write penalty matters little.
 
-    - Never RAID 0 (no redundancy — with many disks, a failure becomes near-certain); avoid plain RAID 5 on large modern drives, for the rebuild risk above.
+   - Never RAID 0 (no redundancy — with many disks, a failure becomes near-certain); avoid plain RAID 5 on large modern drives, for the rebuild risk above.
 
-    A practical layout
-    ```
-       Operating system volume  -> RAID 1     (2 disks)
-       Database data files      -> RAID 10    (fast random read/write)
-       Transaction log          -> RAID 1 or RAID 10, on SEPARATE spindles
-                                   (sequential, latency-critical - never RAID 5)
-       Data warehouse / reports -> RAID 5 or 6 (read-heavy, capacity matters)
-       Backup and archive       -> RAID 6      (capacity and double safety)
-       Plus at least one HOT SPARE per array
-    ```
+   A practical layout
+   ```
+      Operating system volume  -> RAID 1     (2 disks)
+      Database data files      -> RAID 10    (fast random read/write)
+      Transaction log          -> RAID 1 or RAID 10, on SEPARATE spindles
+                                  (sequential, latency-critical - never RAID 5)
+      Data warehouse / reports -> RAID 5 or 6 (read-heavy, capacity matters)
+      Backup and archive       -> RAID 6      (capacity and double safety)
+      Plus at least one HOT SPARE per array
+   ```
 
-    | Level | Usable | Survives | Write speed | Rebuild | Verdict for huge data |
-    |---|---|---|---|---|---|
-    | RAID 0 | 100% | Nothing | Fastest | — | Rejected — no redundancy |
-    | RAID 1 | 50% | 1 disk | Normal | Fast | Good, but doesn't scale |
-    | RAID 5 | (n-1)/n | 1 disk | Slow | Slow, risky | Acceptable for archives only |
-    | RAID 6 | (n-2)/n | 2 disks | Slower | Slow, safe | Chosen for bulk storage |
-    | RAID 10 | 50% | 1 per pair | Very fast | Very fast | Chosen for the live database |
+   | Level | Usable | Survives | Write speed | Rebuild | Verdict for huge data |
+   |---|---|---|---|---|---|
+   | RAID 0 | 100% | Nothing | Fastest | — | Rejected — no redundancy |
+   | RAID 1 | 50% | 1 disk | Normal | Fast | Good, but doesn't scale |
+   | RAID 5 | (n-1)/n | 1 disk | Slow | Slow, risky | Acceptable for archives only |
+   | RAID 6 | (n-2)/n | 2 disks | Slower | Slow, safe | Chosen for bulk storage |
+   | RAID 10 | 50% | 1 per pair | Very fast | Very fast | Chosen for the live database |
 
-    - Standing caveat: `RAID is not a backup` — it handles disk failure alone. Deletion, ransomware, corruption, fire and theft reach every disk at once, so off-site and immutable backups are still required.
+   - Standing caveat: `RAID is not a backup` — it handles disk failure alone. Deletion, ransomware, corruption, fire and theft reach every disk at once, so off-site and immutable backups are still required.
 
 13. **What is RAID technology? Describe about the advantages of RAID technology.** *[BITAC Assistant Maintenance Engineer (ICT) 2021 compact it 820 (ET: BUET)]*
 
 Answer: What RAID technology is
-    - `RAID` combines several physical disks into one logical drive, seen by the OS as a single volume, using three techniques:
-    ```
-       Striping  : data split across disks, read/written in parallel -> speed
-       Mirroring : same data on two disks -> redundancy
-       Parity    : XOR checksum from which a lost block is recomputed
-    ```
-    - Levels: RAID 0 (striping), RAID 1 (mirroring), RAID 5 (distributed parity), RAID 6 (double parity), RAID 10 (mirrored+striped) — hardware (dedicated controller) or software (OS-managed).
+  - `RAID` combines several physical disks into one logical drive, seen by the OS as a single volume, using three techniques:
+  ```
+     Striping  : data split across disks, read/written in parallel -> speed
+     Mirroring : same data on two disks -> redundancy
+     Parity    : XOR checksum from which a lost block is recomputed
+  ```
+  - Levels: RAID 0 (striping), RAID 1 (mirroring), RAID 5 (distributed parity), RAID 6 (double parity), RAID 10 (mirrored+striped) — hardware (dedicated controller) or software (OS-managed).
 
-    Advantages
-    - Fault tolerance (main advantage): RAID 1/10 keep a full copy, RAID 5 recomputes from parity, RAID 6 survives two failures.
-    - High availability: keeps running in degraded mode; hot-swap replaces a drive live, and a hot spare rebuilds automatically.
-    - Better performance: striping lets disks work in parallel, so throughput scales with drive count; a mirrored pair serves two reads at once.
-    - Larger logical capacity, exceeding any single disk.
-    - Lower downtime cost: converts a service-stopping event into routine maintenance.
-    - Data integrity: parity/mirroring detect (RAID 6 corrects) silent corruption.
-    - Scalability: RAID 5 can grow one disk at a time.
-    - Flexibility: the level is chosen to match the workload's speed/capacity/safety needs.
-    - Cost-effective and transparent: ordinary drives give server-duplication-level reliability, with no application changes needed.
+   Advantages
+   - Fault tolerance (main advantage): RAID 1/10 keep a full copy, RAID 5 recomputes from parity, RAID 6 survives two failures.
+   - High availability: keeps running in degraded mode; hot-swap replaces a drive live, and a hot spare rebuilds automatically.
+   - Better performance: striping lets disks work in parallel, so throughput scales with drive count; a mirrored pair serves two reads at once.
+   - Larger logical capacity, exceeding any single disk.
+   - Lower downtime cost: converts a service-stopping event into routine maintenance.
+   - Data integrity: parity/mirroring detect (RAID 6 corrects) silent corruption.
+   - Scalability: RAID 5 can grow one disk at a time.
+   - Flexibility: the level is chosen to match the workload's speed/capacity/safety needs.
+   - Cost-effective and transparent: ordinary drives give server-duplication-level reliability, with no application changes needed.
 
-    Disadvantages, for balance
-    ```
-       Extra disks cost money/capacity (50% lost in RAID 1/10)
-       RAID 5/6 impose a write penalty
-       Rebuilds are slow and risky on large drives
-       A hardware controller is itself a single point of failure
-       Added configuration/monitoring complexity
-    ```
+   Disadvantages, for balance
+   ```
+      Extra disks cost money/capacity (50% lost in RAID 1/10)
+      RAID 5/6 impose a write penalty
+      Rebuilds are slow and risky on large drives
+      A hardware controller is itself a single point of failure
+      Added configuration/monitoring complexity
+   ```
 
-    - Caveat: `RAID is not a backup` — it protects only against disk failure. Deletion, ransomware, corruption, fire or theft hits every disk at once, so off-site backups remain essential.
+   - Caveat: `RAID is not a backup` — it protects only against disk failure. Deletion, ransomware, corruption, fire or theft hits every disk at once, so off-site backups remain essential.
 
 14. **Your office need some storage device. Highest capacity 500GB. Two system backup of 30GB. Using RAID 1, Explain how many storage devices will need?** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1032 (ET: BUET)]*
 
 Answer: In `RAID 1` every block is written to two disks, so the `usable capacity is half` the raw capacity.
-    ```
-       Usable capacity = raw capacity / 2
-       Raw capacity needed = usable capacity x 2
-    ```
+  ```
+     Usable capacity = raw capacity / 2
+     Raw capacity needed = usable capacity x 2
+  ```
 
-    Step 1 — total data to be stored
-    ```
-       Main storage requirement    = 500 GB
-       Backup of system 1          =  30 GB
-       Backup of system 2          =  30 GB
-       -----------------------------------
-       Total usable capacity needed = 560 GB
-    ```
+   Step 1 — total data to be stored
+   ```
+      Main storage requirement    = 500 GB
+      Backup of system 1          =  30 GB
+      Backup of system 2          =  30 GB
+      -----------------------------------
+      Total usable capacity needed = 560 GB
+   ```
 
-    Step 2 — raw capacity required for RAID 1
-    ```
-       Raw = 560 x 2 = 1120 GB
-    ```
+   Step 2 — raw capacity required for RAID 1
+   ```
+      Raw = 560 x 2 = 1120 GB
+   ```
 
-    Step 3 — number of 500 GB drives
-    ```
-       A single mirrored pair of 500 GB disks gives 500 GB usable
-            -> not enough for 560 GB
+   Step 3 — number of 500 GB drives
+   ```
+      A single mirrored pair of 500 GB disks gives 500 GB usable
+           -> not enough for 560 GB
 
-       Two mirrored pairs (4 disks) give 1000 GB usable
-            -> enough, with 440 GB to spare
-    ```
-    ```
-       Answer : 4 storage devices of 500 GB each
-                (two RAID 1 mirrored pairs, giving 1000 GB usable)
-    ```
+      Two mirrored pairs (4 disks) give 1000 GB usable
+           -> enough, with 440 GB to spare
+   ```
+   ```
+      Answer : 4 storage devices of 500 GB each
+               (two RAID 1 mirrored pairs, giving 1000 GB usable)
+   ```
 
-    Layout
-    ```
-       Set 1 (main data)      Set 2 (backups + spare capacity)
-       Disk 1 --- mirror --- Disk 2       Disk 3 --- mirror --- Disk 4
-         500 GB      500 GB                 500 GB      500 GB
-         -> 500 GB usable                   -> 500 GB usable
+   Layout
+   ```
+      Set 1 (main data)      Set 2 (backups + spare capacity)
+      Disk 1 --- mirror --- Disk 2       Disk 3 --- mirror --- Disk 4
+        500 GB      500 GB                 500 GB      500 GB
+        -> 500 GB usable                   -> 500 GB usable
 
-       Total usable = 1000 GB  >=  560 GB required
-    ```
+      Total usable = 1000 GB  >=  560 GB required
+   ```
 
-    Alternative reading, if the two requirements are kept on separate arrays
-    ```
-       Main data 500 GB   -> one mirrored pair of 500 GB disks = 2 drives
-       Backups    60 GB   -> one mirrored pair of small disks  = 2 drives
-                                                         ------------------
-                                                         Total   4 drives
-    ```
-    - Both readings give the same answer: `4 drives`.
+   Alternative reading, if the two requirements are kept on separate arrays
+   ```
+      Main data 500 GB   -> one mirrored pair of 500 GB disks = 2 drives
+      Backups    60 GB   -> one mirrored pair of small disks  = 2 drives
+                                                        ------------------
+                                                        Total   4 drives
+   ```
+   - Both readings give the same answer: `4 drives`.
 
-    Cost of the alternatives, for comparison
-    ```
-       RAID 1  : 4 x 500 GB = 2000 GB raw -> 1000 GB usable (50 %)
-       RAID 5  : 3 x 500 GB = 1500 GB raw -> 1000 GB usable (67 %)
-                 cheaper, but slower writes and a risky rebuild
-       RAID 10 : 4 x 500 GB = 2000 GB raw -> 1000 GB usable (50 %)
-                 same cost as RAID 1 here, but faster
-    ```
+   Cost of the alternatives, for comparison
+   ```
+      RAID 1  : 4 x 500 GB = 2000 GB raw -> 1000 GB usable (50 %)
+      RAID 5  : 3 x 500 GB = 1500 GB raw -> 1000 GB usable (67 %)
+                cheaper, but slower writes and a risky rebuild
+      RAID 10 : 4 x 500 GB = 2000 GB raw -> 1000 GB usable (50 %)
+                same cost as RAID 1 here, but faster
+   ```
 
-    Practical points to add
-    - Buy `5` drives rather than 4, keeping one as a `hot spare` so that a rebuild begins automatically the moment a disk fails.
-    - The drives should be of the same model and capacity, but ideally not all from the same production batch, since drives from one batch tend to fail at similar times.
-    - And the standing caveat: `RAID 1 is not a backup`. It protects against disk failure only. The two system backups should also be copied to separate `off-site` media, because a fire, a theft or a ransomware attack would destroy both mirrored disks together.
+   Practical points to add
+   - Buy `5` drives rather than 4, keeping one as a `hot spare` so that a rebuild begins automatically the moment a disk fails.
+   - The drives should be of the same model and capacity, but ideally not all from the same production batch, since drives from one batch tend to fail at similar times.
+   - And the standing caveat: `RAID 1 is not a backup`. It protects against disk failure only. The two system backups should also be copied to separate `off-site` media, because a fire, a theft or a ransomware attack would destroy both mirrored disks together.
 
 15. **What is RAID level? Write down of RAID level 0, level 1 and level 5?** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 compact it 1159 (ET: BUET)]*
 
 Answer: What a RAID level is
     - A `RAID level` is a defined way of arranging data across an array's disks — each is a different trade-off between performance, capacity and fault tolerance, built from `striping` (speed), `mirroring` (redundancy) and `parity` (cheaper redundancy).
 
-    RAID level 0 — striping
-    ```
-       Disk 1   Disk 2
-       ------   ------
-         A1       A2
-         A3       A4
-         A5       A6
-    ```
-    - Blocks split alternately across disks so both work in parallel; min 2 disks, 100% usable, `no redundancy` — one failure loses everything, but it's the fastest level. Used for scratch space, video editing, caches.
+   RAID level 0 — striping
+   ```
+      Disk 1   Disk 2
+      ------   ------
+        A1       A2
+        A3       A4
+        A5       A6
+   ```
+   - Blocks split alternately across disks so both work in parallel; min 2 disks, 100% usable, `no redundancy` — one failure loses everything, but it's the fastest level. Used for scratch space, video editing, caches.
 
-    RAID level 1 — mirroring
-    ```
-       Disk 1        Disk 2
-       ------        ------
-         A     ---->   A
-         B     ---->   B
-         C     ---->   C
-    ```
-    - Every block written identically to both disks; min 2 disks, 50% usable, survives one failure; fast reads (either disk serves), normal writes, fast/low-risk rebuild (straight copy). Used for OS drives, transaction logs.
+   RAID level 1 — mirroring
+   ```
+      Disk 1        Disk 2
+      ------        ------
+        A     ---->   A
+        B     ---->   B
+        C     ---->   C
+   ```
+   - Every block written identically to both disks; min 2 disks, 50% usable, survives one failure; fast reads (either disk serves), normal writes, fast/low-risk rebuild (straight copy). Used for OS drives, transaction logs.
 
-    RAID level 5 — striping with distributed parity
-    ```
-       Disk 1   Disk 2   Disk 3   Disk 4
-       ------   ------   ------   ------
-         A1       A2       A3       Ap     <- parity of stripe A
-         B1       B2       Bp       B4     <- parity rotates to disk 3
-         C1       Cp       C3       C4
-         Dp       D2       D3       D4
+   RAID level 5 — striping with distributed parity
+   ```
+      Disk 1   Disk 2   Disk 3   Disk 4
+      ------   ------   ------   ------
+        A1       A2       A3       Ap     <- parity of stripe A
+        B1       B2       Bp       B4     <- parity rotates to disk 3
+        C1       Cp       C3       C4
+        Dp       D2       D3       D4
 
-       Ap = A1 XOR A2 XOR A3
-    ```
-    - Parity distributed across all disks so no single drive bottlenecks; min 3 disks, (n-1)/n usable (75% with 4 disks), survives one failure (recovered via `A2 = A1 XOR A3 XOR Ap`); fast reads but a 4-operation write penalty, and a slow rebuild (reads every surviving disk). Used for file/web servers, archives.
+      Ap = A1 XOR A2 XOR A3
+   ```
+   - Parity distributed across all disks so no single drive bottlenecks; min 3 disks, (n-1)/n usable (75% with 4 disks), survives one failure (recovered via `A2 = A1 XOR A3 XOR Ap`); fast reads but a 4-operation write penalty, and a slow rebuild (reads every surviving disk). Used for file/web servers, archives.
 
-    | Level | Technique | Min disks | Usable | Survives | Read | Write |
-    |---|---|---|---|---|---|---|
-    | RAID 0 | Striping | 2 | 100% | Nothing | Fastest | Fastest |
-    | RAID 1 | Mirroring | 2 | 50% | 1 disk | Fast | Normal |
-    | RAID 5 | Striping + distributed parity | 3 | (n-1)/n | 1 disk | Fast | Slow |
+   | Level | Technique | Min disks | Usable | Survives | Read | Write |
+   |---|---|---|---|---|---|---|
+   | RAID 0 | Striping | 2 | 100% | Nothing | Fastest | Fastest |
+   | RAID 1 | Mirroring | 2 | 50% | 1 disk | Fast | Normal |
+   | RAID 5 | Striping + distributed parity | 3 | (n-1)/n | 1 disk | Fast | Slow |
 
-    - Related levels: `RAID 6` adds a second parity block (survives two failures); `RAID 10` mirrors then stripes (RAID 1's safety with RAID 0's speed) — the usual choice for database servers.
+   - Related levels: `RAID 6` adds a second parity block (survives two failures); `RAID 10` mirrors then stripes (RAID 1's safety with RAID 0's speed) — the usual choice for database servers.
 
    The three levels you must know
    ![RAID 0 striping data blocks across several disks with no redundancy, so capacity and speed are maximised but any single disk failure destroys the array](images/raid-0-gfg.png)
@@ -4262,76 +4262,76 @@ Answer: What a RAID level is
 
 Answer: A `RAID level` defines how data is arranged across the disks of an array. Each level is a different trade-off between `performance`, `capacity` and `fault tolerance`, built from three techniques: `striping`, `mirroring` and `parity`.
 
-    RAID 0 — striping
-    ```
-       Disk 1   Disk 2
-         A1       A2
-         A3       A4
-    ```
-    - Minimum 2 disks, `100 %` usable, `no redundancy` — fastest reads and writes, but one failure destroys the whole array.
+   RAID 0 — striping
+   ```
+      Disk 1   Disk 2
+        A1       A2
+        A3       A4
+   ```
+   - Minimum 2 disks, `100 %` usable, `no redundancy` — fastest reads and writes, but one failure destroys the whole array.
 
-    RAID 1 — mirroring
-    ```
-       Disk 1        Disk 2
-         A     ---->   A
-         B     ---->   B
-    ```
-    - Minimum 2 disks, `50 %` usable, survives one failure per pair — fast reads, normal writes, fast and safe rebuild.
+   RAID 1 — mirroring
+   ```
+      Disk 1        Disk 2
+        A     ---->   A
+        B     ---->   B
+   ```
+   - Minimum 2 disks, `50 %` usable, survives one failure per pair — fast reads, normal writes, fast and safe rebuild.
 
-    RAID 2 — bit-level striping with Hamming code
-    - Minimum 3 disks. Bits are striped and error-correcting Hamming codes are stored on dedicated disks.
-    - `Obsolete` — modern drives already have internal ECC, so it is redundant.
+   RAID 2 — bit-level striping with Hamming code
+   - Minimum 3 disks. Bits are striped and error-correcting Hamming codes are stored on dedicated disks.
+   - `Obsolete` — modern drives already have internal ECC, so it is redundant.
 
-    RAID 3 — byte-level striping with a dedicated parity disk
-    ```
-       Disk 1  Disk 2  Disk 3  Parity
-         b1      b2      b3      P
-    ```
-    - Minimum 3 disks. Good for large sequential transfers, but every write touches the single parity disk, which becomes a bottleneck. `Rarely used`.
+   RAID 3 — byte-level striping with a dedicated parity disk
+   ```
+      Disk 1  Disk 2  Disk 3  Parity
+        b1      b2      b3      P
+   ```
+   - Minimum 3 disks. Good for large sequential transfers, but every write touches the single parity disk, which becomes a bottleneck. `Rarely used`.
 
-    RAID 4 — block-level striping with a dedicated parity disk
-    - Like RAID 5 but the parity all sits on one disk, which is again a bottleneck. `Superseded by RAID 5`.
+   RAID 4 — block-level striping with a dedicated parity disk
+   - Like RAID 5 but the parity all sits on one disk, which is again a bottleneck. `Superseded by RAID 5`.
 
-    RAID 5 — striping with distributed parity
-    ```
-       Disk 1   Disk 2   Disk 3   Disk 4
-         A1       A2       A3       Ap
-         B1       B2       Bp       B4
-         C1       Cp       C3       C4
+   RAID 5 — striping with distributed parity
+   ```
+      Disk 1   Disk 2   Disk 3   Disk 4
+        A1       A2       A3       Ap
+        B1       B2       Bp       B4
+        C1       Cp       C3       C4
 
-       Ap = A1 XOR A2 XOR A3
-    ```
-    - Minimum 3 disks, `(n-1)/n` usable, survives one failure — excellent reads, but writes cost four operations and rebuild is slow, stressing every disk; suits file servers, archives and other read-heavy work.
+      Ap = A1 XOR A2 XOR A3
+   ```
+   - Minimum 3 disks, `(n-1)/n` usable, survives one failure — excellent reads, but writes cost four operations and rebuild is slow, stressing every disk; suits file servers, archives and other read-heavy work.
 
-    RAID 6 — double distributed parity
-    - Minimum 4 disks, `(n-2)/n` usable, survives `two` simultaneous failures.
-    - Writes cost six operations, but it is the safe choice for arrays of large drives where a rebuild lasts many hours.
+   RAID 6 — double distributed parity
+   - Minimum 4 disks, `(n-2)/n` usable, survives `two` simultaneous failures.
+   - Writes cost six operations, but it is the safe choice for arrays of large drives where a rebuild lasts many hours.
 
-    RAID 10 (1 + 0) — mirror then stripe
-    ```
-       Disk 1 -- mirror -- Disk 2      Disk 3 -- mirror -- Disk 4
-            |                               |
-            +---------- stripe -------------+
-    ```
-    - Minimum 4 disks, `50 %` usable, survives one failure per mirrored pair — the fastest redundant level, with no parity computation and a fast rebuild; used for databases, transaction processing and virtualisation.
+   RAID 10 (1 + 0) — mirror then stripe
+   ```
+      Disk 1 -- mirror -- Disk 2      Disk 3 -- mirror -- Disk 4
+           |                               |
+           +---------- stripe -------------+
+   ```
+   - Minimum 4 disks, `50 %` usable, survives one failure per mirrored pair — the fastest redundant level, with no parity computation and a fast rebuild; used for databases, transaction processing and virtualisation.
 
-    Other nested levels
-    ```
-       RAID 01 (0+1) : stripe first, then mirror - less resilient than 10
-       RAID 50, 60   : RAID 5 or 6 sets, then striped - very large arrays
-    ```
+   Other nested levels
+   ```
+      RAID 01 (0+1) : stripe first, then mirror - less resilient than 10
+      RAID 50, 60   : RAID 5 or 6 sets, then striped - very large arrays
+   ```
 
-    Summary
+   Summary
 
-    | Level | Min disks | Usable | Survives | Read | Write | Typical use |
-    |---|---|---|---|---|---|---|
-    | 0 | 2 | 100 % | Nothing | Fastest | Fastest | Scratch, editing |
-    | 1 | 2 | 50 % | 1 disk | Fast | Normal | OS, logs |
-    | 5 | 3 | (n-1)/n | 1 disk | Fast | Slow | File servers |
-    | 6 | 4 | (n-2)/n | 2 disks | Fast | Slower | Large archives |
-    | 10 | 4 | 50 % | 1 per pair | Very fast | Very fast | Databases |
+   | Level | Min disks | Usable | Survives | Read | Write | Typical use |
+   |---|---|---|---|---|---|---|
+   | 0 | 2 | 100 % | Nothing | Fastest | Fastest | Scratch, editing |
+   | 1 | 2 | 50 % | 1 disk | Fast | Normal | OS, logs |
+   | 5 | 3 | (n-1)/n | 1 disk | Fast | Slow | File servers |
+   | 6 | 4 | (n-2)/n | 2 disks | Fast | Slower | Large archives |
+   | 10 | 4 | 50 % | 1 per pair | Very fast | Very fast | Databases |
 
-    - Remember the caveat: `RAID is not a backup`. It survives disk failure alone; deletion, corruption, ransomware and fire reach every disk at once.
+   - Remember the caveat: `RAID is not a backup`. It survives disk failure alone; deletion, corruption, ransomware and fire reach every disk at once.
 
 ## Cache Memory (15)
 
@@ -4818,57 +4818,57 @@ Answer: `Cache memory` is a small, very fast memory between the CPU and main mem
 10. **Assume that for a certain processor, a read request takes 50 nanoseconds on a cache miss and 5 nanoseconds on a cache hit. Suppose while running a program, it was observed that 80% of the processor's read requests result in a cache hit. The average read access time in nanoseconds is ______.** *[PGCB Assistant Engineer (CSE) 30.09.2021 compact it 864 (ET: BUET)]*
 
 Answer: The average access time is the weighted mean of the hit time and the miss time.
-    ```
-       Average access time = (hit ratio x hit time) + (miss ratio x miss time)
-    ```
+  ```
+     Average access time = (hit ratio x hit time) + (miss ratio x miss time)
+  ```
 
-    Given
-    ```
-       Time on a cache HIT   =  5 ns
-       Time on a cache MISS  = 50 ns
-       Hit ratio             = 80 % = 0.8
-       Miss ratio            = 1 - 0.8 = 0.2
-    ```
+   Given
+   ```
+      Time on a cache HIT   =  5 ns
+      Time on a cache MISS  = 50 ns
+      Hit ratio             = 80 % = 0.8
+      Miss ratio            = 1 - 0.8 = 0.2
+   ```
 
-    Calculation
-    ```
-       Average = (0.8 x 5) + (0.2 x 50)
+   Calculation
+   ```
+      Average = (0.8 x 5) + (0.2 x 50)
 
-               = 4.0 + 10.0
+              = 4.0 + 10.0
 
-       Average = 14 nanoseconds
-    ```
-    ```
-       Answer : 14 ns
-    ```
+      Average = 14 nanoseconds
+   ```
+   ```
+      Answer : 14 ns
+   ```
 
-    Check by reasoning over 100 requests
-    ```
-       80 hits   x  5 ns =   400 ns
-       20 misses x 50 ns = 1,000 ns
-       -------------------------------
-       Total for 100     = 1,400 ns
+   Check by reasoning over 100 requests
+   ```
+      80 hits   x  5 ns =   400 ns
+      20 misses x 50 ns = 1,000 ns
+      -------------------------------
+      Total for 100     = 1,400 ns
 
-       Average = 1400 / 100 = 14 ns        correct
-    ```
+      Average = 1400 / 100 = 14 ns        correct
+   ```
 
-    Point to note about the wording
-    - The question says a read `takes 50 ns on a miss`, so 50 ns is the `total` time for a miss, not an extra penalty added to the hit time. That is why the formula uses 50 directly.
-    - If instead the problem said the miss `penalty` was 50 ns on top of the hit time, the working would be:
-    ```
-       Average = hit time + (miss rate x miss penalty)
-               = 5 + (0.2 x 50) = 5 + 10 = 15 ns
-    ```
-    - Read the wording carefully; this single distinction is the usual reason for a wrong answer in such questions.
+   Point to note about the wording
+   - The question says a read `takes 50 ns on a miss`, so 50 ns is the `total` time for a miss, not an extra penalty added to the hit time. That is why the formula uses 50 directly.
+   - If instead the problem said the miss `penalty` was 50 ns on top of the hit time, the working would be:
+   ```
+      Average = hit time + (miss rate x miss penalty)
+              = 5 + (0.2 x 50) = 5 + 10 = 15 ns
+   ```
+   - Read the wording carefully; this single distinction is the usual reason for a wrong answer in such questions.
 
-    How sensitive the result is to the hit ratio
-    ```
-       Hit ratio 80 % : (0.8 x 5) + (0.2 x 50) = 14 ns
-       Hit ratio 90 % : (0.9 x 5) + (0.1 x 50) =  9.5 ns
-       Hit ratio 95 % : (0.95 x 5) + (0.05 x 50) = 7.25 ns
-       Hit ratio 99 % : (0.99 x 5) + (0.01 x 50) = 5.45 ns
-    ```
-    - An 80 per cent hit ratio is poor by modern standards; real caches reach 95-99 per cent, which is why the arrangement is so effective in practice.
+   How sensitive the result is to the hit ratio
+   ```
+      Hit ratio 80 % : (0.8 x 5) + (0.2 x 50) = 14 ns
+      Hit ratio 90 % : (0.9 x 5) + (0.1 x 50) =  9.5 ns
+      Hit ratio 95 % : (0.95 x 5) + (0.05 x 50) = 7.25 ns
+      Hit ratio 99 % : (0.99 x 5) + (0.01 x 50) = 5.45 ns
+   ```
+   - An 80 per cent hit ratio is poor by modern standards; real caches reach 95-99 per cent, which is why the arrangement is so effective in practice.
 
 11. **Some of the factors determine the performance of a computer system. Cache memory is one of them. Why cache memory is one of the factors to determine the performance of a computer system?** *[BTRC Assistant Director (Technical) 2021 compact it 807 (ET: IBA)]*
 
@@ -4903,97 +4903,97 @@ Answer: Cache memory determines a large part of a computer's performance because
 12. **Cache memory কী কাজে ব্যবহৃত হয়? Compiler and Interpreater -এর মধ্যে পার্থক্য লিখুন।** *[41th BCS 2021 compact it 880-881 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Uses of cache memory
-    - `Cache memory` is a small, very fast SRAM between the CPU and main memory, holding the instructions and data most recently used.
-    - Its purpose is to `bridge the speed gap`: a CPU cycle is under a nanosecond, while a DRAM access takes 50-100 ns — about 200 cycles.
-    ```
-       Average access time = hit time + (miss rate x miss penalty)
+  - `Cache memory` is a small, very fast SRAM between the CPU and main memory, holding the instructions and data most recently used.
+  - Its purpose is to `bridge the speed gap`: a CPU cycle is under a nanosecond, while a DRAM access takes 50-100 ns — about 200 cycles.
+  ```
+     Average access time = hit time + (miss rate x miss penalty)
 
-       Hit time 5 ns, miss penalty 100 ns, hit ratio 95 % :
-          5 + (0.05 x 100) = 10 ns , against 105 ns with no cache
-    ```
-    - It works because of the `principle of locality`: a program reuses the same instructions and data (temporal locality) and reads neighbouring addresses (spatial locality), so a small cache captures 90-99 per cent of all accesses.
-    - Other uses: keeping the instruction pipeline full, reducing memory bus traffic so other cores and DMA can use it, and lowering power consumption.
-    ```
-       L1 : 32-64 KB, ~4 cycles, private per core
-       L2 : 256 KB - 1 MB, ~12 cycles, private per core
-       L3 : 8-32 MB, ~40 cycles, shared
-    ```
+      Hit time 5 ns, miss penalty 100 ns, hit ratio 95 % :
+         5 + (0.05 x 100) = 10 ns , against 105 ns with no cache
+  ```
+   - It works because of the `principle of locality`: a program reuses the same instructions and data (temporal locality) and reads neighbouring addresses (spatial locality), so a small cache captures 90-99 per cent of all accesses.
+   - Other uses: keeping the instruction pipeline full, reducing memory bus traffic so other cores and DMA can use it, and lowering power consumption.
+   ```
+      L1 : 32-64 KB, ~4 cycles, private per core
+      L2 : 256 KB - 1 MB, ~12 cycles, private per core
+      L3 : 8-32 MB, ~40 cycles, shared
+   ```
 
-    Compiler versus interpreter
+   Compiler versus interpreter
 
-    Both translate a high-level program into machine-executable form. The difference is `when` and `how much` they translate.
+   Both translate a high-level program into machine-executable form. The difference is `when` and `how much` they translate.
 
-    `Compiler` — translates the `entire` source program into machine code `once`, producing an executable file that runs directly with no translator present; errors are reported together at the end. Examples: C, C++, Go, Rust.
+   `Compiler` — translates the `entire` source program into machine code `once`, producing an executable file that runs directly with no translator present; errors are reported together at the end. Examples: C, C++, Go, Rust.
 
-    `Interpreter` — translates and executes the program `line by line, at run time`, with no separate executable, so the interpreter must be present every run; execution stops at the first error, reported immediately with its line number. Examples: Python, Ruby, PHP, JavaScript, shell scripts.
+   `Interpreter` — translates and executes the program `line by line, at run time`, with no separate executable, so the interpreter must be present every run; execution stops at the first error, reported immediately with its line number. Examples: Python, Ruby, PHP, JavaScript, shell scripts.
 
-    | Point | Compiler | Interpreter |
-    |---|---|---|
-    | Translation | Whole program at once | One statement at a time |
-    | Output | A separate executable file | None — executes directly |
-    | Execution speed | `Fast` — already machine code | `Slow` — translated every run |
-    | Translation time | Slow, done once | Fast per line, repeated every run |
-    | Memory use | Object code needs space | Lower, no object file |
-    | Error reporting | All errors listed after compilation | Stops at the first error |
-    | Debugging | Harder — errors reported together | `Easier` — immediate, line by line |
-    | Translator needed at run time | No | `Yes` |
-    | Portability of the output | Machine-specific binary | Source runs anywhere with the interpreter |
-    | Source code needed by the user | No | Yes |
-    | Examples | C, C++, Go, Rust | Python, PHP, Ruby, JavaScript |
+   | Point | Compiler | Interpreter |
+   |---|---|---|
+   | Translation | Whole program at once | One statement at a time |
+   | Output | A separate executable file | None — executes directly |
+   | Execution speed | `Fast` — already machine code | `Slow` — translated every run |
+   | Translation time | Slow, done once | Fast per line, repeated every run |
+   | Memory use | Object code needs space | Lower, no object file |
+   | Error reporting | All errors listed after compilation | Stops at the first error |
+   | Debugging | Harder — errors reported together | `Easier` — immediate, line by line |
+   | Translator needed at run time | No | `Yes` |
+   | Portability of the output | Machine-specific binary | Source runs anywhere with the interpreter |
+   | Source code needed by the user | No | Yes |
+   | Examples | C, C++, Go, Rust | Python, PHP, Ruby, JavaScript |
 
-    - Many modern languages use `both`. Java compiles to `bytecode`, which the JVM then interprets, and a `JIT (Just-In-Time)` compiler translates the hot parts to native machine code while the program runs — combining the interpreter's portability with the compiler's speed. Python does the same, compiling to `.pyc` bytecode before interpreting it.
+   - Many modern languages use `both`. Java compiles to `bytecode`, which the JVM then interprets, and a `JIT (Just-In-Time)` compiler translates the hot parts to native machine code while the program runs — combining the interpreter's portability with the compiler's speed. Python does the same, compiling to `.pyc` bytecode before interpreting it.
 
 13. **(ii) Cache Memory কী? Computer এর main memory-এর সাথে এর পার্থক্য কী?** *[BPSC Assistant Network Engineer 2020 compact it 951-952 (ET: N/A)], [BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1019 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What cache memory is
-    - `Cache memory` is a small, very fast memory placed between the CPU and main memory, holding copies of the instructions and data that have been used most recently.
-    - It exists because a CPU cycle is under a nanosecond while a DRAM access takes 50-100 ns — a gap of about 200 cycles. The cache stops the processor from waiting.
-    - It is built from `SRAM` and managed entirely by `hardware`; the programmer never addresses it directly.
-    ```
-       CPU  <->  L1  <->  L2  <->  L3  <->  Main memory (DRAM)
-       ~1cy     ~4cy    ~12cy    ~40cy       ~200cy
-    ```
-    - It works because of the `principle of locality`: a program keeps reusing the same instructions and data (temporal locality) and reads neighbouring addresses (spatial locality). Real hit ratios are 90-99 per cent.
-    ```
-       Average access time = hit time + (miss rate x miss penalty)
-    ```
+  - `Cache memory` is a small, very fast memory placed between the CPU and main memory, holding copies of the instructions and data that have been used most recently.
+  - It exists because a CPU cycle is under a nanosecond while a DRAM access takes 50-100 ns — a gap of about 200 cycles. The cache stops the processor from waiting.
+  - It is built from `SRAM` and managed entirely by `hardware`; the programmer never addresses it directly.
+  ```
+     CPU  <->  L1  <->  L2  <->  L3  <->  Main memory (DRAM)
+     ~1cy     ~4cy    ~12cy    ~40cy       ~200cy
+  ```
+  - It works because of the `principle of locality`: a program keeps reusing the same instructions and data (temporal locality) and reads neighbouring addresses (spatial locality). Real hit ratios are 90-99 per cent.
+  ```
+     Average access time = hit time + (miss rate x miss penalty)
+  ```
 
-    Difference from main memory
+   Difference from main memory
 
-    | Point | Cache memory | Main memory (RAM) |
-    |---|---|---|
-    | Technology | SRAM — 6-transistor flip-flop cell | DRAM — 1 transistor + 1 capacitor |
-    | Refresh needed | No | Yes, every few milliseconds |
-    | Access time | 1-15 ns (4-40 cycles) | 50-100 ns (~200 cycles) |
-    | Capacity | KB to MB (32 KB to 32 MB) | GB (4 to 64 GB) |
-    | Cost per byte | Very high | Moderate |
-    | Location | On or beside the CPU die | On the motherboard in DIMM slots |
-    | Managed by | Hardware, automatically | The operating system |
-    | Addressed by the programmer | No | Yes |
-    | Holds | Recently used blocks | All running programs and their data |
-    | Levels | L1, L2, L3 | Single level |
-    | Volatile | Yes | Yes |
-    | Power per byte | Higher | Lower |
+   | Point | Cache memory | Main memory (RAM) |
+   |---|---|---|
+   | Technology | SRAM — 6-transistor flip-flop cell | DRAM — 1 transistor + 1 capacitor |
+   | Refresh needed | No | Yes, every few milliseconds |
+   | Access time | 1-15 ns (4-40 cycles) | 50-100 ns (~200 cycles) |
+   | Capacity | KB to MB (32 KB to 32 MB) | GB (4 to 64 GB) |
+   | Cost per byte | Very high | Moderate |
+   | Location | On or beside the CPU die | On the motherboard in DIMM slots |
+   | Managed by | Hardware, automatically | The operating system |
+   | Addressed by the programmer | No | Yes |
+   | Holds | Recently used blocks | All running programs and their data |
+   | Levels | L1, L2, L3 | Single level |
+   | Volatile | Yes | Yes |
+   | Power per byte | Higher | Lower |
 
-    How they work together
-    ```
-       1. The CPU requests an address.
-       2. The cache is checked first.
-            HIT  -> the data is returned in a few cycles.
-            MISS -> the whole BLOCK containing it is fetched from main memory,
-                    stored in the cache, and the access is retried.
-       3. Because of locality, the next several requests are usually hits.
-    ```
+   How they work together
+   ```
+      1. The CPU requests an address.
+      2. The cache is checked first.
+           HIT  -> the data is returned in a few cycles.
+           MISS -> the whole BLOCK containing it is fetched from main memory,
+                   stored in the cache, and the access is retried.
+      3. Because of locality, the next several requests are usually hits.
+   ```
 
-    Worked example
-    ```
-       Hit time 5 ns , miss penalty 100 ns , hit ratio 95 %
+   Worked example
+   ```
+      Hit time 5 ns , miss penalty 100 ns , hit ratio 95 %
 
-       With cache    : 5 + (0.05 x 100) = 10 ns
-       Without cache :                    105 ns     -> 10 times faster
-    ```
+      With cache    : 5 + (0.05 x 100) = 10 ns
+      Without cache :                    105 ns     -> 10 times faster
+   ```
 
-    - The essential point: cache and main memory are not alternatives but `two levels of one hierarchy`. Cache supplies speed, main memory supplies capacity, and the hierarchy works because locality lets a small fast level answer almost every request.
+   - The essential point: cache and main memory are not alternatives but `two levels of one hierarchy`. Cache supplies speed, main memory supplies capacity, and the hierarchy works because locality lets a small fast level answer almost every request.
 
    ক্যাশ ও মূল মেমরি
    ![Cache memory between the CPU and main memory, far smaller but far faster](images/cache-memory-gfg.webp)
@@ -5004,148 +5004,148 @@ Answer: (Answered in English, as required for IT topics.) What cache memory is
 
 Answer: The average access time is the weighted mean of the time taken on a hit and on a miss.
 
-    Given
-    ```
-       Cache access time (hit)  Tc = 50 ns
-       Main memory access time  Tm = 100 ns
-       Hit ratio                h  = 90 % = 0.9
-       Miss ratio               1-h = 0.1
-    ```
+   Given
+   ```
+      Cache access time (hit)  Tc = 50 ns
+      Main memory access time  Tm = 100 ns
+      Hit ratio                h  = 90 % = 0.9
+      Miss ratio               1-h = 0.1
+   ```
 
-    Method 1 — simultaneous (parallel) access, the standard textbook model
-    ```
-       Average access time = (h x Tc) + (1 - h) x Tm
+   Method 1 — simultaneous (parallel) access, the standard textbook model
+   ```
+      Average access time = (h x Tc) + (1 - h) x Tm
 
-                           = (0.9 x 50) + (0.1 x 100)
+                          = (0.9 x 50) + (0.1 x 100)
 
-                           = 45 + 10
+                          = 45 + 10
 
-                           = 55 ns
-    ```
-    ```
-       Answer : 55 nanoseconds
-    ```
-    - This assumes that on a miss the data is fetched from main memory in 100 ns, and that the failed cache lookup does not add to it, because the two are searched at the same time.
+                          = 55 ns
+   ```
+   ```
+      Answer : 55 nanoseconds
+   ```
+   - This assumes that on a miss the data is fetched from main memory in 100 ns, and that the failed cache lookup does not add to it, because the two are searched at the same time.
 
-    Method 2 — hierarchical (sequential) access
-    ```
-       On a miss the CPU first looks in the cache (50 ns), fails, and then
-       goes to main memory (100 ns), so a miss costs 50 + 100 = 150 ns.
+   Method 2 — hierarchical (sequential) access
+   ```
+      On a miss the CPU first looks in the cache (50 ns), fails, and then
+      goes to main memory (100 ns), so a miss costs 50 + 100 = 150 ns.
 
-       Average = (0.9 x 50) + (0.1 x 150)
-               = 45 + 15
-               = 60 ns
-    ```
-    ```
-       Answer under this model : 60 nanoseconds
-    ```
+      Average = (0.9 x 50) + (0.1 x 150)
+              = 45 + 15
+              = 60 ns
+   ```
+   ```
+      Answer under this model : 60 nanoseconds
+   ```
 
-    - `Both answers are accepted`, provided the model is stated. Unless the question says the cache is searched first, the usual expected answer is `55 ns`.
+   - `Both answers are accepted`, provided the model is stated. Unless the question says the cache is searched first, the usual expected answer is `55 ns`.
 
-    Check by reasoning over 100 accesses (Method 1)
-    ```
-       90 hits   x  50 ns = 4,500 ns
-       10 misses x 100 ns = 1,000 ns
-       ---------------------------------
-       Total for 100      = 5,500 ns
+   Check by reasoning over 100 accesses (Method 1)
+   ```
+      90 hits   x  50 ns = 4,500 ns
+      10 misses x 100 ns = 1,000 ns
+      ---------------------------------
+      Total for 100      = 5,500 ns
 
-       Average = 5500 / 100 = 55 ns        correct
-    ```
+      Average = 5500 / 100 = 55 ns        correct
+   ```
 
-    Improvement over having no cache
-    ```
-       Without a cache : every access costs 100 ns
-       With the cache  : 55 ns
+   Improvement over having no cache
+   ```
+      Without a cache : every access costs 100 ns
+      With the cache  : 55 ns
 
-       Speed-up = 100 / 55 = 1.82 times faster
-    ```
-    - The gain here is modest because the cache is only twice as fast as main memory. In a real processor the cache is roughly `20 times` faster, which is where the large speed-up comes from.
+      Speed-up = 100 / 55 = 1.82 times faster
+   ```
+   - The gain here is modest because the cache is only twice as fast as main memory. In a real processor the cache is roughly `20 times` faster, which is where the large speed-up comes from.
 
-    Sensitivity to the hit ratio
-    ```
-       h = 0.80 : (0.8 x 50) + (0.2 x 100) = 60 ns
-       h = 0.90 : (0.9 x 50) + (0.1 x 100) = 55 ns
-       h = 0.95 : (0.95 x 50) + (0.05 x 100) = 52.5 ns
-       h = 0.99 : (0.99 x 50) + (0.01 x 100) = 50.5 ns
-    ```
-    - As the hit ratio approaches 1, the average approaches the cache's own access time. That is the whole aim of cache design.
+   Sensitivity to the hit ratio
+   ```
+      h = 0.80 : (0.8 x 50) + (0.2 x 100) = 60 ns
+      h = 0.90 : (0.9 x 50) + (0.1 x 100) = 55 ns
+      h = 0.95 : (0.95 x 50) + (0.05 x 100) = 52.5 ns
+      h = 0.99 : (0.99 x 50) + (0.01 x 100) = 50.5 ns
+   ```
+   - As the hit ratio approaches 1, the average approaches the cache's own access time. That is the whole aim of cache design.
 
 15. **Explain how cache memory is used to increase the processing speed of computer.** *[Multiple Ministry Assistant Programmer 2017 compact it 1230-1231 (ET: N/A)]*
 
 Answer: The cache increases processing speed by making sure the CPU almost never has to wait for main memory.
 
-    The problem it solves — the memory wall
-    ```
-       CPU cycle       : ~0.3 ns   (3 GHz)
-       Main memory     : ~50-100 ns
-    ```
-    - A DRAM access costs about `200 CPU cycles`. Without a cache, a fast processor would run at the speed of its memory and waste almost all of its capability.
+   The problem it solves — the memory wall
+   ```
+      CPU cycle       : ~0.3 ns   (3 GHz)
+      Main memory     : ~50-100 ns
+   ```
+   - A DRAM access costs about `200 CPU cycles`. Without a cache, a fast processor would run at the speed of its memory and waste almost all of its capability.
 
-    How the cache is placed
-    ```
-       CPU  <->  L1  <->  L2  <->  L3  <->  Main memory (DRAM)
-       ~1cy     ~4cy    ~12cy    ~40cy       ~200cy
+   How the cache is placed
+   ```
+      CPU  <->  L1  <->  L2  <->  L3  <->  Main memory (DRAM)
+      ~1cy     ~4cy    ~12cy    ~40cy       ~200cy
 
-       L1 : 32-64 KB, split into instruction and data caches, private per core
-       L2 : 256 KB - 1 MB, private per core
-       L3 : 8-32 MB, shared by all cores
-    ```
+      L1 : 32-64 KB, split into instruction and data caches, private per core
+      L2 : 256 KB - 1 MB, private per core
+      L3 : 8-32 MB, shared by all cores
+   ```
 
-    How an access works
-    ```
-       1. The CPU requests an address.
-       2. The cache is checked first.
+   How an access works
+   ```
+      1. The CPU requests an address.
+      2. The cache is checked first.
 
-            HIT  -> the data is returned in a few cycles. Main memory is
-                    never touched.
+           HIT  -> the data is returned in a few cycles. Main memory is
+                   never touched.
 
-            MISS -> the whole BLOCK containing the word is fetched from main
-                    memory, copied into the cache, and the access is retried.
-       3. Because of locality, the following accesses to that block are hits.
-    ```
+           MISS -> the whole BLOCK containing the word is fetched from main
+                   memory, copied into the cache, and the access is retried.
+      3. Because of locality, the following accesses to that block are hits.
+   ```
 
-    Why it works — the principle of locality
-    ```
-       Temporal locality : a location just used is likely to be used again soon
-                           -> loop bodies, counters, frequently called functions
+   Why it works — the principle of locality
+   ```
+      Temporal locality : a location just used is likely to be used again soon
+                          -> loop bodies, counters, frequently called functions
 
-       Spatial locality  : locations near one just used are likely to be needed
-                           -> arrays and sequential instructions, which is why a
-                              whole BLOCK is fetched rather than a single word
-    ```
-    - Because of this, a cache of a few megabytes satisfies `90-99 per cent` of all accesses.
+      Spatial locality  : locations near one just used are likely to be needed
+                          -> arrays and sequential instructions, which is why a
+                             whole BLOCK is fetched rather than a single word
+   ```
+   - Because of this, a cache of a few megabytes satisfies `90-99 per cent` of all accesses.
 
-    The measured effect
-    ```
-       Average access time = hit time + (miss rate x miss penalty)
-    ```
-    ```
-       Hit time 5 ns , miss penalty 100 ns
+   The measured effect
+   ```
+      Average access time = hit time + (miss rate x miss penalty)
+   ```
+   ```
+      Hit time 5 ns , miss penalty 100 ns
 
-       Hit ratio 99 % : 5 + 1  =   6 ns
-       Hit ratio 95 % : 5 + 5  =  10 ns
-       Hit ratio 90 % : 5 + 10 =  15 ns
-       No cache       :           105 ns
-    ```
-    - With a 95 per cent hit ratio the machine is `more than ten times` faster than it would be with no cache.
+      Hit ratio 99 % : 5 + 1  =   6 ns
+      Hit ratio 95 % : 5 + 5  =  10 ns
+      Hit ratio 90 % : 5 + 10 =  15 ns
+      No cache       :           105 ns
+   ```
+   - With a 95 per cent hit ratio the machine is `more than ten times` faster than it would be with no cache.
 
-    Other ways it raises speed
-    - `Keeps the pipeline full.` An instruction-fetch miss stalls the entire pipeline for hundreds of cycles; the instruction cache prevents that.
-    - `Reduces bus traffic.` Hits never reach the memory bus, leaving it free for DMA and for the other cores.
-    - `Helps multicore scaling`, because each core's private L1 and L2 absorb its own traffic instead of contending for shared memory.
-    - `Prefetching` fetches blocks before they are requested, hiding the miss penalty entirely for predictable access patterns.
+   Other ways it raises speed
+   - `Keeps the pipeline full.` An instruction-fetch miss stalls the entire pipeline for hundreds of cycles; the instruction cache prevents that.
+   - `Reduces bus traffic.` Hits never reach the memory bus, leaving it free for DMA and for the other cores.
+   - `Helps multicore scaling`, because each core's private L1 and L2 absorb its own traffic instead of contending for shared memory.
+   - `Prefetching` fetches blocks before they are requested, hiding the miss penalty entirely for predictable access patterns.
 
-    Design choices that affect the gain
-    ```
-       Size          : larger reduces capacity misses, but is slower and costlier
-       Block size    : larger exploits spatial locality, but raises the miss
-                       penalty and can waste bandwidth
-       Associativity : higher reduces conflict misses, but slows each access
-       Write policy  : write-back reduces bus traffic; write-through is simpler
-       Replacement   : LRU gives the best hit ratio in practice
-    ```
+   Design choices that affect the gain
+   ```
+      Size          : larger reduces capacity misses, but is slower and costlier
+      Block size    : larger exploits spatial locality, but raises the miss
+                      penalty and can waste bandwidth
+      Associativity : higher reduces conflict misses, but slows each access
+      Write policy  : write-back reduces bus traffic; write-through is simpler
+      Replacement   : LRU gives the best hit ratio in practice
+   ```
 
-    - The essential statement: cache memory does not make the CPU or the RAM any faster. It makes the `average` memory access fast, by ensuring that the slow level is reached only a few times in every hundred requests.
+   - The essential statement: cache memory does not make the CPU or the RAM any faster. It makes the `average` memory access fast, by ensuring that the slow level is reached only a few times in every hundred requests.
 
    The speed-up mechanism
    ![A cache holding recently used memory blocks so the processor rarely has to wait for main memory](images/cache-memory-gfg.webp)
@@ -5722,85 +5722,85 @@ Answer: Given
 
 Answer: (Answered in English, as required for IT topics.) An `optical disc` — CD, DVD or Blu-ray — stores data as microscopic marks on a spiral track, and reads them with a `laser beam`. There are no magnetic fields and no contact with the surface.
 
-    Physical structure
-    ```
-       +---------------------------+  protective lacquer / label
-       +---------------------------+  reflective aluminium layer
-       ~~~~~~ pits and lands ~~~~~~   the data layer
-       +---------------------------+
-       |    polycarbonate plastic  |  1.2 mm, the laser reads through this
-       +---------------------------+
-                    ^
-                  LASER
-    ```
-    - The data sits on one continuous `spiral track` running from the centre outward — unlike a hard disk, which has concentric circular tracks.
+   Physical structure
+   ```
+      +---------------------------+  protective lacquer / label
+      +---------------------------+  reflective aluminium layer
+      ~~~~~~ pits and lands ~~~~~~   the data layer
+      +---------------------------+
+      |    polycarbonate plastic  |  1.2 mm, the laser reads through this
+      +---------------------------+
+                   ^
+                 LASER
+   ```
+   - The data sits on one continuous `spiral track` running from the centre outward — unlike a hard disk, which has concentric circular tracks.
 
-    How data is represented
-    ```
-       PIT  : a microscopic depression burned or moulded into the surface
-       LAND : the flat area between pits
+   How data is represented
+   ```
+      PIT  : a microscopic depression burned or moulded into the surface
+      LAND : the flat area between pits
 
-       A TRANSITION from pit to land, or land to pit  ->  binary 1
-       NO transition along a fixed length             ->  binary 0
-    ```
-    - Note that a pit is not "1" and a land "0". It is the `change` that encodes a 1. This scheme is `NRZI` encoding, and it is used because the laser detects edges far more reliably than absolute levels.
-    - The actual bits are further encoded — `EFM` (eight-to-fourteen modulation) on a CD — so that runs of identical symbols never become too long for the timing circuit to track.
+      A TRANSITION from pit to land, or land to pit  ->  binary 1
+      NO transition along a fixed length             ->  binary 0
+   ```
+   - Note that a pit is not "1" and a land "0". It is the `change` that encodes a 1. This scheme is `NRZI` encoding, and it is used because the laser detects edges far more reliably than absolute levels.
+   - The actual bits are further encoded — `EFM` (eight-to-fourteen modulation) on a CD — so that runs of identical symbols never become too long for the timing circuit to track.
 
-    Reading
-    ```
-       1. A low-power laser beam is focused through the plastic onto the
-          reflective layer.
-       2. A LAND reflects the beam strongly straight back.
-       3. A PIT is about a quarter of a wavelength deep, so the light reflected
-          from it interferes destructively with light from the surrounding land,
-          and much less returns.
-       4. A photodiode measures the reflected intensity.
-       5. The changes in intensity are decoded into a bit stream, then
-          error-corrected and passed to the computer.
-    ```
-    ```
-       Strong reflection  ->  land
-       Weak reflection    ->  pit
-       Transition between them -> a 1 bit
-    ```
+   Reading
+   ```
+      1. A low-power laser beam is focused through the plastic onto the
+         reflective layer.
+      2. A LAND reflects the beam strongly straight back.
+      3. A PIT is about a quarter of a wavelength deep, so the light reflected
+         from it interferes destructively with light from the surrounding land,
+         and much less returns.
+      4. A photodiode measures the reflected intensity.
+      5. The changes in intensity are decoded into a bit stream, then
+         error-corrected and passed to the computer.
+   ```
+   ```
+      Strong reflection  ->  land
+      Weak reflection    ->  pit
+      Transition between them -> a 1 bit
+   ```
 
-    Writing
-    ```
-       Pressed discs (CD-ROM, DVD-ROM)
-            Pits are physically STAMPED into the plastic during manufacture
-            from a glass master. Cheap in volume, and unchangeable.
+   Writing
+   ```
+      Pressed discs (CD-ROM, DVD-ROM)
+           Pits are physically STAMPED into the plastic during manufacture
+           from a glass master. Cheap in volume, and unchangeable.
 
-       Recordable (CD-R, DVD-R)
-            A layer of ORGANIC DYE sits above the reflective layer. A
-            high-power laser burns dark spots into it, which absorb light and
-            so behave like pits. Permanent - write once.
+      Recordable (CD-R, DVD-R)
+           A layer of ORGANIC DYE sits above the reflective layer. A
+           high-power laser burns dark spots into it, which absorb light and
+           so behave like pits. Permanent - write once.
 
-       Rewritable (CD-RW, DVD-RW)
-            A PHASE-CHANGE alloy is used. A high-power laser melts a spot and
-            it cools into the AMORPHOUS state, which reflects poorly (a pit).
-            A medium-power laser anneals it back into the CRYSTALLINE state,
-            which reflects well (a land). This can be repeated about 1,000 times.
-    ```
+      Rewritable (CD-RW, DVD-RW)
+           A PHASE-CHANGE alloy is used. A high-power laser melts a spot and
+           it cools into the AMORPHOUS state, which reflects poorly (a pit).
+           A medium-power laser anneals it back into the CRYSTALLINE state,
+           which reflects well (a land). This can be repeated about 1,000 times.
+   ```
 
-    Capacity depends on the laser's wavelength
-    ```
-       CD        : 780 nm infrared laser  -> 700 MB
-       DVD       : 650 nm red laser       -> 4.7 GB (single layer)
-       Blu-ray   : 405 nm blue-violet     -> 25 GB per layer
-    ```
-    - A shorter wavelength can be focused to a smaller spot, so the pits and the track spacing can be made smaller and more data fits on the same 12 cm disc.
+   Capacity depends on the laser's wavelength
+   ```
+      CD        : 780 nm infrared laser  -> 700 MB
+      DVD       : 650 nm red laser       -> 4.7 GB (single layer)
+      Blu-ray   : 405 nm blue-violet     -> 25 GB per layer
+   ```
+   - A shorter wavelength can be focused to a smaller spot, so the pits and the track spacing can be made smaller and more data fits on the same 12 cm disc.
 
-    Rotation
-    ```
-       CLV (Constant Linear Velocity)  : the disc slows as the head moves
-            outward, so the data passes the laser at a constant speed.
-            Used for audio and video, where a steady data rate is needed.
+   Rotation
+   ```
+      CLV (Constant Linear Velocity)  : the disc slows as the head moves
+           outward, so the data passes the laser at a constant speed.
+           Used for audio and video, where a steady data rate is needed.
 
-       CAV (Constant Angular Velocity) : constant RPM, so the outer tracks
-            deliver data faster. Used in data drives.
-    ```
+      CAV (Constant Angular Velocity) : constant RPM, so the outer tracks
+           deliver data faster. Used in data drives.
+   ```
 
-    - Advantages: cheap to duplicate, removable, immune to magnetic fields, and long-lived if stored properly. Disadvantages: slow (1-22 MB/s), small capacity by modern standards, and easily damaged by scratches — which is why optical media has largely been replaced by pen drives and cloud storage.
+   - Advantages: cheap to duplicate, removable, immune to magnetic fields, and long-lived if stored properly. Disadvantages: slow (1-22 MB/s), small capacity by modern standards, and easily damaged by scratches — which is why optical media has largely been replaced by pen drives and cloud storage.
 
 ## Instruction Pipelining & Hazards (10)
 

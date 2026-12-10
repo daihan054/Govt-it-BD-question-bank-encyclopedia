@@ -236,22 +236,22 @@ Answer: The cloud provides **three** service models. They differ in **how much t
 
    *Read the columns, not the boxes. Each step upward hands one more layer of the stack to the provider. (Diagram: GeeksforGeeks, "Cloud Based Services".)*
 
-    1. **IaaS — Infrastructure as a Service**
-    - Rents **virtualised hardware**: servers, storage, networks and load balancers.
-    - **You manage** the operating system, runtime, middleware, applications and data; **the provider manages** the physical hardware, virtualisation and network.
-    - Most control, most responsibility. Examples: **AWS EC2**, **Azure Virtual Machines**, **Google Compute Engine**, DigitalOcean Droplets.
+   1. **IaaS — Infrastructure as a Service**
+   - Rents **virtualised hardware**: servers, storage, networks and load balancers.
+   - **You manage** the operating system, runtime, middleware, applications and data; **the provider manages** the physical hardware, virtualisation and network.
+   - Most control, most responsibility. Examples: **AWS EC2**, **Azure Virtual Machines**, **Google Compute Engine**, DigitalOcean Droplets.
 
-    2. **PaaS — Platform as a Service**
-    - Provides a **ready-made platform**: the OS, runtime, database and development tools are already installed and maintained.
-    - **You manage** only the application and its data; **the provider manages** everything beneath.
-    - Developers deploy code and stop worrying about servers and patching. Examples: **Google App Engine**, **Heroku**, **AWS Elastic Beanstalk**, Azure App Service.
+   2. **PaaS — Platform as a Service**
+   - Provides a **ready-made platform**: the OS, runtime, database and development tools are already installed and maintained.
+   - **You manage** only the application and its data; **the provider manages** everything beneath.
+   - Developers deploy code and stop worrying about servers and patching. Examples: **Google App Engine**, **Heroku**, **AWS Elastic Beanstalk**, Azure App Service.
 
-    3. **SaaS — Software as a Service**
-    - Delivers **complete, finished applications** over the internet, usually through a browser.
-    - **You manage nothing** but your own usage, settings and data; **the provider manages** everything.
-    - Examples: **Gmail**, **Microsoft 365**, **Salesforce**, Dropbox, Zoom.
+   3. **SaaS — Software as a Service**
+   - Delivers **complete, finished applications** over the internet, usually through a browser.
+   - **You manage nothing** but your own usage, settings and data; **the provider manages** everything.
+   - Examples: **Gmail**, **Microsoft 365**, **Salesforce**, Dropbox, Zoom.
 
-    Who manages what
+   Who manages what
 
 | Layer | **IaaS** | **PaaS** | **SaaS** |
 |---|---|---|---|
@@ -261,18 +261,18 @@ Answer: The cloud provides **three** service models. They differ in **how much t
 | Operating system | **you** | provider | provider |
 | Virtualisation, servers, storage, network | provider | provider | provider |
 
-    An everyday comparison
-    ```
-    IaaS  = you rent the KITCHEN      - you bring ingredients and cook
-    PaaS  = you rent the KITCHEN      - with the oven already hot and the
-                                        utensils provided; you just cook
-    SaaS  = you order the FINISHED MEAL - you only eat
-    ```
+   An everyday comparison
+   ```
+   IaaS  = you rent the KITCHEN      - you bring ingredients and cook
+   PaaS  = you rent the KITCHEN      - with the oven already hot and the
+                                       utensils provided; you just cook
+   SaaS  = you order the FINISHED MEAL - you only eat
+   ```
 
-    Points to note
-    - The order of control is **IaaS > PaaS > SaaS**; the order of convenience is the exact reverse. That single sentence answers "which should we choose?".
-    - Two more models are often added: **FaaS / serverless** (AWS Lambda — you supply only a function) and **DaaS** (Desktop as a Service).
-    - The **shared responsibility model** follows directly from the table: in IaaS, securing the OS is **your** job; in SaaS it is the provider's. Getting this boundary wrong is the most common cause of a cloud breach.
+   Points to note
+   - The order of control is **IaaS > PaaS > SaaS**; the order of convenience is the exact reverse. That single sentence answers "which should we choose?".
+   - Two more models are often added: **FaaS / serverless** (AWS Lambda — you supply only a function) and **DaaS** (Desktop as a Service).
+   - The **shared responsibility model** follows directly from the table: in IaaS, securing the OS is **your** job; in SaaS it is the provider's. Getting this boundary wrong is the most common cause of a cloud breach.
 
    The three types
    ![Cloud service models IaaS, PaaS and SaaS in a layered diagram](images/cloud-service-models-gfg.webp)
@@ -324,28 +324,28 @@ Answer: Cloud computing offers three main service models.
 
 Answer: Every cloud service, however it is packaged, delivers one of **three basic functions** — **compute, storage and networking**. Everything else is built on top of these three.
 
-    1. **Computing (processing)**
-    - Supplying **CPU power and memory** to actually run code.
-    - Forms: **virtual machines** (AWS EC2, Azure VM), **containers** (ECS, Kubernetes), and **serverless functions** (AWS Lambda) where you supply only a function and the provider runs it on demand.
-    - Delivered mainly through **IaaS** and **PaaS**.
+   1. **Computing (processing)**
+   - Supplying **CPU power and memory** to actually run code.
+   - Forms: **virtual machines** (AWS EC2, Azure VM), **containers** (ECS, Kubernetes), and **serverless functions** (AWS Lambda) where you supply only a function and the provider runs it on demand.
+   - Delivered mainly through **IaaS** and **PaaS**.
 
-    2. **Storage**
-    - Keeping data safely and returning it on demand, with replication and backup handled by the provider.
-    - Forms: **object storage** (Amazon S3, Google Drive, Azure Blob) for files and media; **block storage** (EBS) for virtual disks; **file storage** (EFS) for shared folders; **managed databases** (RDS, Firestore); and **archive storage** (Glacier) for cold data.
+   2. **Storage**
+   - Keeping data safely and returning it on demand, with replication and backup handled by the provider.
+   - Forms: **object storage** (Amazon S3, Google Drive, Azure Blob) for files and media; **block storage** (EBS) for virtual disks; **file storage** (EFS) for shared folders; **managed databases** (RDS, Firestore); and **archive storage** (Glacier) for cold data.
 
-    3. **Networking**
-    - Connecting the resources together and delivering them to users.
-    - Forms: **virtual private cloud (VPC)** and subnets, **load balancers**, **CDN** (CloudFront), **DNS** (Route 53), **VPN and direct-connect** links, and **firewalls / security groups**.
+   3. **Networking**
+   - Connecting the resources together and delivering them to users.
+   - Forms: **virtual private cloud (VPC)** and subnets, **load balancers**, **CDN** (CloudFront), **DNS** (Route 53), **VPN and direct-connect** links, and **firewalls / security groups**.
 
-    The same three, viewed as the service models
-    - The three functions map almost exactly onto the three service models:
-    ```
-    IaaS  -> raw compute + storage + network, assembled by you
-    PaaS  -> the same three, pre-assembled into a development platform
-    SaaS  -> the same three, pre-assembled into finished software
-    ```
+   The same three, viewed as the service models
+   - The three functions map almost exactly onto the three service models:
+   ```
+   IaaS  -> raw compute + storage + network, assembled by you
+   PaaS  -> the same three, pre-assembled into a development platform
+   SaaS  -> the same three, pre-assembled into finished software
+   ```
 
-    What is built on top of them
+   What is built on top of them
 
 | Built service | Rests on |
 |---|---|
@@ -355,58 +355,58 @@ Answer: Every cloud service, however it is packaged, delivers one of **three bas
 | Monitoring and logging | compute + storage |
 | Identity and access management | compute + network |
 
-    Points to note
-    - A useful one-line answer: **compute runs it, storage keeps it, networking delivers it.**
-    - All three are **metered and elastic** — you pay for what you use and can scale each one independently. That independence is the real advantage over a physical server, where CPU, disk and bandwidth are fixed together in one box.
+   Points to note
+   - A useful one-line answer: **compute runs it, storage keeps it, networking delivers it.**
+   - All three are **metered and elastic** — you pay for what you use and can scale each one independently. That independence is the real advantage over a physical server, where CPU, disk and bandwidth are fixed together in one box.
 
 13. **ক্লাউড কম্পিউটিং এর সুবিধা ও অসুবিধা লিখুন।** *[BREB Junior Assistant Manager (ICT) 2021 compact it 949 (ET: N/A)]*
 
 Answer:
 
-    Advantages
-    - Cost saving — no capital spending on servers and data centres; pay only for what is used.
-    - Scalability and elasticity — resources grow during a traffic peak and shrink afterwards, within minutes.
-    - Accessibility — data and applications are reachable from anywhere with an internet connection, on any device.
-    - Automatic updates and maintenance — the provider patches and upgrades the platform.
-    - Reliability and disaster recovery — data is replicated across multiple data centres, so failures are survivable.
-    - Fast deployment — a new server takes minutes instead of weeks of procurement.
-    - Collaboration — several users can work on the same document or system simultaneously.
+   Advantages
+   - Cost saving — no capital spending on servers and data centres; pay only for what is used.
+   - Scalability and elasticity — resources grow during a traffic peak and shrink afterwards, within minutes.
+   - Accessibility — data and applications are reachable from anywhere with an internet connection, on any device.
+   - Automatic updates and maintenance — the provider patches and upgrades the platform.
+   - Reliability and disaster recovery — data is replicated across multiple data centres, so failures are survivable.
+   - Fast deployment — a new server takes minutes instead of weeks of procurement.
+   - Collaboration — several users can work on the same document or system simultaneously.
 
-    Disadvantages
-    - Internet dependency — no connectivity means no access, which is a real risk where the network is unreliable.
-    - Security and privacy concerns — sensitive data sits on someone else's infrastructure.
-    - Limited control — the customer cannot touch the underlying hardware or, in SaaS, even the software version.
-    - Vendor lock-in — moving from one provider to another is costly and technically hard.
-    - Downtime risk — an outage at the provider affects every customer at once.
-    - Long-term cost — for a steady, predictable workload, owning servers can eventually be cheaper than renting.
-    - Compliance issues — data may be stored in another country, which some regulations forbid.
+   Disadvantages
+   - Internet dependency — no connectivity means no access, which is a real risk where the network is unreliable.
+   - Security and privacy concerns — sensitive data sits on someone else's infrastructure.
+   - Limited control — the customer cannot touch the underlying hardware or, in SaaS, even the software version.
+   - Vendor lock-in — moving from one provider to another is costly and technically hard.
+   - Downtime risk — an outage at the provider affects every customer at once.
+   - Long-term cost — for a steady, predictable workload, owning servers can eventually be cheaper than renting.
+   - Compliance issues — data may be stored in another country, which some regulations forbid.
 
 14. **What is cloud computing? Mention five advantages threat of cloud computing. Describe IaaS, PaaS and SaaS.** *[Combined 3 Banks Assistant Programmer 2018 compact it 1196 (ET: N/A)]*
 
 Answer:
 
-    Cloud computing
-    - The delivery of computing services — servers, storage, databases, networking and software — over the internet on a pay-per-use basis, instead of owning physical infrastructure.
+   Cloud computing
+   - The delivery of computing services — servers, storage, databases, networking and software — over the internet on a pay-per-use basis, instead of owning physical infrastructure.
 
-    Five advantages
-    - Cost saving — no upfront hardware purchase, pay only for what is consumed.
-    - Scalability — capacity increases or decreases on demand within minutes.
-    - Accessibility — reachable from anywhere on any internet-connected device.
-    - Automatic updates — the provider handles patching and maintenance.
-    - Disaster recovery — built-in replication and backup across multiple data centres.
+   Five advantages
+   - Cost saving — no upfront hardware purchase, pay only for what is consumed.
+   - Scalability — capacity increases or decreases on demand within minutes.
+   - Accessibility — reachable from anywhere on any internet-connected device.
+   - Automatic updates — the provider handles patching and maintenance.
+   - Disaster recovery — built-in replication and backup across multiple data centres.
 
-    Five threats (security risks)
-    - Data breach — sensitive data stored off-premises may be exposed.
-    - Account hijacking — stolen credentials give an attacker full access.
-    - Insider threat — a provider's employee could misuse access.
-    - Insecure APIs — a weak management interface becomes an entry point.
-    - Data loss and vendor lock-in — provider failure or migration difficulty can strand the data.
-    - Also relevant: DDoS attacks and shared-technology vulnerabilities in a multi-tenant environment.
+   Five threats (security risks)
+   - Data breach — sensitive data stored off-premises may be exposed.
+   - Account hijacking — stolen credentials give an attacker full access.
+   - Insider threat — a provider's employee could misuse access.
+   - Insecure APIs — a weak management interface becomes an entry point.
+   - Data loss and vendor lock-in — provider failure or migration difficulty can strand the data.
+   - Also relevant: DDoS attacks and shared-technology vulnerabilities in a multi-tenant environment.
 
-    IaaS, PaaS and SaaS
-    - IaaS — rents virtualised hardware. The customer manages OS, runtime, applications and data. Examples: AWS EC2, Azure VMs.
-    - PaaS — provides a ready development platform. The customer manages only the application and data. Examples: Google App Engine, Heroku.
-    - SaaS — delivers complete software over a browser. The provider manages everything. Examples: Gmail, Salesforce, Microsoft 365.
+   IaaS, PaaS and SaaS
+   - IaaS — rents virtualised hardware. The customer manages OS, runtime, applications and data. Examples: AWS EC2, Azure VMs.
+   - PaaS — provides a ready development platform. The customer manages only the application and data. Examples: Google App Engine, Heroku.
+   - SaaS — delivers complete software over a browser. The provider manages everything. Examples: Gmail, Salesforce, Microsoft 365.
 
    The models and the platform they sit on
    ![IaaS, PaaS and SaaS as layers of cloud service provision](images/cloud-service-models-gfg.webp)

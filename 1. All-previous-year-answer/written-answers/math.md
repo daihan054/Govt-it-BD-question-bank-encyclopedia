@@ -1268,8 +1268,8 @@ Answer:
 
 - **কী:** প্রপোজিশনাল লজিকের সম্প্রসারিত রূপ, যা বিবৃতিকে ভেঙে **বস্তু (object), বৈশিষ্ট্য (predicate) ও কোয়ান্টিফায়ারে** প্রকাশ করে। ফলে বিবৃতির ভেতরের গঠন ধরা পড়ে।
 - **কোয়ান্টিফায়ার দুটি:**
-  - $\forall$ — **সার্বিক (Universal)**: “সকল”, “প্রত্যেক”
-  - $\exists$ — **অস্তিত্বমূলক (Existential)**: “কিছু”, “অন্তত একটি”
+   - $\forall$ — **সার্বিক (Universal)**: “সকল”, “প্রত্যেক”
+   - $\exists$ — **অস্তিত্বমূলক (Existential)**: “কিছু”, “অন্তত একটি”
 - **উদাহরণ:** “সকল মানুষ মরণশীল” $\implies \forall x\,(\text{Man}(x) \to \text{Mortal}(x))$; “কিছু ছাত্র পাস করেছে” $\implies \exists x\,(\text{Student}(x) \land \text{Passed}(x))$।
 
 **পার্থক্য এক নজরে**
@@ -1285,14 +1285,14 @@ Answer:
 
 - **ব্যবহার:** ডিজিটাল সার্কিট ডিজাইন, প্রোগ্রামের শর্ত যাচাই, ডেটাবেস কোয়েরি (SQL-এর `EXISTS`, `ALL`), কৃত্রিম বুদ্ধিমত্তার নলেজ রিপ্রেজেন্টেশন ও অটোমেটেড থিওরেম প্রুভিং।
 
-   The two operations, drawn
-   ![A Venn diagram of two overlapping sets A and B inside a universal set U, with the whole of both circles shaded to show the union A ∪ B](images/set-union-gfg.webp)
+    The two operations, drawn
+    ![A Venn diagram of two overlapping sets A and B inside a universal set U, with the whole of both circles shaded to show the union A ∪ B](images/set-union-gfg.webp)
 
-   ***Union (A ∪ B)** — everything that is in A, or in B, or in both; the whole of both circles. (Diagram: GeeksforGeeks, "Set Operations".)*
+    ***Union (A ∪ B)** — everything that is in A, or in B, or in both; the whole of both circles. (Diagram: GeeksforGeeks, "Set Operations".)*
 
-   ![A Venn diagram of two overlapping sets A and B inside a universal set U, with only the overlapping region shaded to show the intersection A ∩ B](images/set-intersection-gfg.webp)
+    ![A Venn diagram of two overlapping sets A and B inside a universal set U, with only the overlapping region shaded to show the intersection A ∩ B](images/set-intersection-gfg.webp)
 
-   ***Intersection (A ∩ B)** — only what is in **both**; the overlap alone. Hold these two pictures in mind and the distributive law `A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C)` stops being a formula to memorise — the membership table below is just that picture written out row by row. (Diagram: GeeksforGeeks, "Set Operations".)*
+    ***Intersection (A ∩ B)** — only what is in **both**; the overlap alone. Hold these two pictures in mind and the distributive law `A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C)` stops being a formula to memorise — the membership table below is just that picture written out row by row. (Diagram: GeeksforGeeks, "Set Operations".)*
 
 6. **Propositional Logic and Predicate Logic উদাহরণসহ বুঝিয়ে লিখুন?** *[BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1020 (ET: N/A)]*
 

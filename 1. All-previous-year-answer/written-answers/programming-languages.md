@@ -340,25 +340,25 @@ Answer:
     Given Reference String: 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 3
     Number of Memory Frames = 4
 
-    Step-by-Step Execution:
-    - 1. Ref `7`: Frames `[7, -, -, -]` $\to$ Page Fault 1
-    - 2. Ref `0`: Frames `[7, 0, -, -]` $\to$ Page Fault 2
-    - 3. Ref `1`: Frames `[7, 0, 1, -]` $\to$ Page Fault 3
-    - 4. Ref `2`: Frames `[7, 0, 1, 2]` $\to$ Page Fault 4
-    - 5. Ref `0`: Frames `[7, 0, 1, 2]` $\to$ Hit (Recency: 7, 1, 2, 0)
-    - 6. Ref `3`: Frames full. LRU page is `7`. Replace `7` with `3` $\to$ `[3, 0, 1, 2]` $\to$ Page Fault 5 (Recency: 1, 2, 0, 3)
-    - 7. Ref `0`: Frames `[3, 0, 1, 2]` $\to$ Hit (Recency: 1, 2, 3, 0)
-    - 8. Ref `4`: Frames full. LRU page is `1`. Replace `1` with `4` $\to$ `[3, 0, 4, 2]` $\to$ Page Fault 6 (Recency: 2, 3, 0, 4)
-    - 9. Ref `2`: Frames `[3, 0, 4, 2]` $\to$ Hit (Recency: 3, 0, 4, 2)
-    - 10. Ref `3`: Frames `[3, 0, 4, 2]` $\to$ Hit (Recency: 0, 4, 2, 3)
-    - 11. Ref `0`: Frames `[3, 0, 4, 2]` $\to$ Hit (Recency: 4, 2, 3, 0)
-    - 12. Ref `3`: Frames `[3, 0, 4, 2]` $\to$ Hit (Recency: 4, 2, 0, 3)
-    - 13. Ref `2`: Frames `[3, 0, 4, 2]` $\to$ Hit (Recency: 4, 0, 3, 2)
-    - 14. Ref `3`: Frames `[3, 0, 4, 2]` $\to$ Hit (Recency: 4, 0, 2, 3)
+   Step-by-Step Execution:
+   - 1. Ref `7`: Frames `[7, -, -, -]` $\to$ Page Fault 1
+   - 2. Ref `0`: Frames `[7, 0, -, -]` $\to$ Page Fault 2
+   - 3. Ref `1`: Frames `[7, 0, 1, -]` $\to$ Page Fault 3
+   - 4. Ref `2`: Frames `[7, 0, 1, 2]` $\to$ Page Fault 4
+   - 5. Ref `0`: Frames `[7, 0, 1, 2]` $\to$ Hit (Recency: 7, 1, 2, 0)
+   - 6. Ref `3`: Frames full. LRU page is `7`. Replace `7` with `3` $\to$ `[3, 0, 1, 2]` $\to$ Page Fault 5 (Recency: 1, 2, 0, 3)
+   - 7. Ref `0`: Frames `[3, 0, 1, 2]` $\to$ Hit (Recency: 1, 2, 3, 0)
+   - 8. Ref `4`: Frames full. LRU page is `1`. Replace `1` with `4` $\to$ `[3, 0, 4, 2]` $\to$ Page Fault 6 (Recency: 2, 3, 0, 4)
+   - 9. Ref `2`: Frames `[3, 0, 4, 2]` $\to$ Hit (Recency: 3, 0, 4, 2)
+   - 10. Ref `3`: Frames `[3, 0, 4, 2]` $\to$ Hit (Recency: 0, 4, 2, 3)
+   - 11. Ref `0`: Frames `[3, 0, 4, 2]` $\to$ Hit (Recency: 4, 2, 3, 0)
+   - 12. Ref `3`: Frames `[3, 0, 4, 2]` $\to$ Hit (Recency: 4, 2, 0, 3)
+   - 13. Ref `2`: Frames `[3, 0, 4, 2]` $\to$ Hit (Recency: 4, 0, 3, 2)
+   - 14. Ref `3`: Frames `[3, 0, 4, 2]` $\to$ Hit (Recency: 4, 0, 2, 3)
 
-    Summary:
-    - Total Page Faults = 6
-    - Total Hits = 8
+   Summary:
+   - Total Page Faults = 6
+   - Total Hits = 8
 
 ## Visual Basic & .NET (6)
 

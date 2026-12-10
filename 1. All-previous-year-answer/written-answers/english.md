@@ -236,9 +236,9 @@
 | **Influencer marketing** | brand partnerships and endorsements |
 | **Freelancing** | selling all of the above services to overseas clients and earning foreign currency |
 
-    **F-commerce deserves particular mention in the Bangladesh context.** Tens of thousands of small businesses — a strikingly large proportion of them run by women from home — operate entirely through Facebook pages. For many, it is the first economic activity they have been able to undertake independently.
+   **F-commerce deserves particular mention in the Bangladesh context.** Tens of thousands of small businesses — a strikingly large proportion of them run by women from home — operate entirely through Facebook pages. For many, it is the first economic activity they have been able to undertake independently.
 
-    **Side effects**
+   **Side effects**
 
 - **Misinformation and rumour**, which in Bangladesh have repeatedly triggered communal violence and mob killings.
 - **Addiction and lost time**, with measurable effects on study and productivity.
@@ -530,7 +530,7 @@
 | **Administration** | student databases, attendance, payroll, EMIS, stipend disbursement |
 | **Skill development** | programming, graphic design, freelancing and outsourcing training |
 
-    **Benefits**
+   **Benefits**
 
 - **Learning becomes visual and active.** A simulation of the human heart or of a chemical reaction explains in minutes what a blackboard cannot explain in an hour.
 - **Access widens.** A student in a remote upazila can read the same material as one in Dhaka, which narrows the gap between urban and rural education.
@@ -584,15 +584,15 @@
 | women and the elderly are excluded | access becomes genuinely universal |
 | merchants refuse QR and card payments | merchants adopt them for speed and record-keeping |
 
-    **The present situation**
+   **The present situation**
 
    Internet subscriptions in Bangladesh reached roughly **136 million by mid-2026**, nearly 90 per cent of them mobile. MFS accounts run into the tens of crores. Yet a very large share of those accounts are used for only one purpose — cash-in and cash-out — and the money leaves the digital system almost as soon as it enters it. That single fact shows the gap: people have the account but not the confidence to live inside it.
 
-    **The main barriers**
+   **The main barriers**
 
    Low general literacy and numeracy, particularly among older rural women; lack of Bangla-language, icon-based interfaces; fear of irreversible mistakes; genuine and well-publicised fraud; distrust of charges that users do not understand; and the simple habit of cash in a society where most daily trade is informal.
 
-    **What should be done**
+   **What should be done**
 
 - **Teach it in school.** Digital financial literacy belongs in the secondary curriculum alongside ICT.
 - **Use the agent network as a teaching network**, with trained, certified agents and clear posters in Bangla.
@@ -674,7 +674,7 @@ for parents  : visibility of results, attendance and fees
 for the state: data-driven planning, transparent administration
 ```
 
-    **Challenges**
+   **Challenges**
 
 - **The digital divide** — unreliable electricity and internet in rural schools, and devices that families cannot afford.
 - **Untrained teachers.** Equipment installed without training is equipment unused; this is the commonest failure of ICT projects in education.
@@ -710,7 +710,7 @@ for the state: data-driven planning, transparent administration
 | **Risk awareness** | recognising phishing, fake calls, fraudulent links and agent cheating |
 | **Rights and redress** | knowing the charges, the complaint procedure and the regulator |
 
-    **Why it matters**
+   **Why it matters**
 
 - **It is the gateway to financial inclusion.** An account that the owner cannot use confidently is only a number in a database.
 - **It is the first line of defence against fraud.** Most financial fraud in Bangladesh does not break the bank's systems; it persuades the customer to hand over an OTP. No technology can stop a user who volunteers the key.
@@ -758,13 +758,13 @@ for the state: data-driven planning, transparent administration
 | **F-commerce** | selling through Facebook pages | tens of thousands of small, often women-run, pages |
 | **B2B** | business sells to business | wholesale and agri-supply platforms |
 
-    The supporting infrastructure has grown with it: **mobile financial services** for payment, **cash on delivery** as the dominant settlement method, courier networks reaching upazila level, and roughly **136 million internet subscriptions** by mid-2026, nearly nine in ten of them mobile.
+   The supporting infrastructure has grown with it: **mobile financial services** for payment, **cash on delivery** as the dominant settlement method, courier networks reaching upazila level, and roughly **136 million internet subscriptions** by mid-2026, nearly nine in ten of them mobile.
 
-    **Why it has grown**
+   **Why it has grown**
 
-    A young, mobile-connected population; rising middle-class incomes; MFS and card penetration; heavy traffic congestion that makes going to a shop costly in time; the pandemic habit; and the very low entry cost of **F-commerce**, which lets a person start a business with a phone and a Facebook page.
+   A young, mobile-connected population; rising middle-class incomes; MFS and card penetration; heavy traffic congestion that makes going to a shop costly in time; the pandemic habit; and the very low entry cost of **F-commerce**, which lets a person start a business with a phone and a Facebook page.
 
-    **Benefits**
+   **Benefits**
 
 - **For consumers:** wider choice, price comparison, home delivery, and access for people in districts where the product is simply not sold.
 - **For sellers:** a national market without the cost of a shop; this has been particularly important for **women entrepreneurs** working from home.
@@ -811,7 +811,7 @@ for the state: data-driven planning, transparent administration
 | **API and open banking** | third-party services built on bank data with consent |
 | **RPA** | automation of repetitive back-office processes |
 
-    **Benefits**
+   **Benefits**
 
 - **Speed and cost.** An electronic transaction costs a small fraction of a branch transaction and settles in seconds.
 - **Financial inclusion.** A mobile wallet serves a village no branch could serve profitably; in Bangladesh, MFS and agent banking have brought tens of millions into the formal system.
@@ -863,7 +863,7 @@ for the state: data-driven planning, transparent administration
 | **Noise pollution** | hydraulic horns, construction, loudspeakers | hearing loss, hypertension, stress |
 | **Climate change** | global greenhouse-gas emission | sea-level rise, cyclones, salinity, river erosion, climate migration |
 
-    **Actions to be taken**
+   **Actions to be taken**
 
 - **At the individual level.** Plant and protect trees; refuse single-use plastic; separate waste; save electricity and water; walk, cycle or use public transport; and raise others' awareness.
 - **At the community level.** Clean-up drives, tree plantation campaigns, protection of local ponds and canals, and resistance to illegal filling of water bodies.
@@ -901,11 +901,11 @@ for the state: data-driven planning, transparent administration
 | **Social** | rise in theft, mugging, violence and trafficking; an atmosphere of insecurity in the neighbourhood |
 | **Economic** | loss of a productive workforce, high healthcare and law-enforcement costs, foreign currency drained by smuggling |
 
-    **Why it is so hard to escape**
+   **Why it is so hard to escape**
 
-    Addiction is a **disease of the brain's reward system**, not simply a failure of willpower. The drug rewires the pathways that produce motivation and pleasure, so stopping produces genuine physical withdrawal. This is why moral lecturing alone fails and why medical treatment is necessary.
+   Addiction is a **disease of the brain's reward system**, not simply a failure of willpower. The drug rewires the pathways that produce motivation and pleasure, so stopping produces genuine physical withdrawal. This is why moral lecturing alone fails and why medical treatment is necessary.
 
-    **What can be done**
+   **What can be done**
 
 - **Prevention first.** Awareness programmes in schools, colleges and madrasas; sport, culture and youth clubs that give young people somewhere else to be; and above all honest communication within the family.
 - **Cut supply.** Stronger border control, action against traffickers rather than only against users, and enforcement of the **Narcotics Control Act, 2018**.
@@ -1064,7 +1064,7 @@ for the state: data-driven planning, transparent administration
 | Computing power | effectively unlimited | limited by local hardware |
 | Best for | heavy analytics, long-term storage, model training | real-time decisions, filtering, local control |
 
-    **Where it is used**
+   **Where it is used**
 
 - **Autonomous vehicles** — obstacle detection and braking decisions must be instantaneous.
 - **Industrial IoT** — machines monitored and stopped locally when a fault appears, without waiting for the cloud.
@@ -1115,15 +1115,15 @@ for the state: data-driven planning, transparent administration
 | **Supply-chain attack** | compromising a vendor's software to reach its banking clients |
 | **AI-assisted fraud** | deepfake voice calls and convincingly written phishing messages |
 
-    **The defining case**
+   **The defining case**
 
-    In **February 2016**, attackers used fraudulent **SWIFT** messages to transfer money out of **Bangladesh Bank's account at the Federal Reserve Bank of New York**. About **USD 81 million** reached accounts in the Philippines, and a far larger amount was attempted; a spelling error in one instruction stopped the rest. The episode showed that an attack need not break cryptography — it can simply abuse legitimate credentials and exploit weak internal controls and slow detection.
+   In **February 2016**, attackers used fraudulent **SWIFT** messages to transfer money out of **Bangladesh Bank's account at the Federal Reserve Bank of New York**. About **USD 81 million** reached accounts in the Philippines, and a far larger amount was attempted; a spelling error in one instruction stopped the rest. The episode showed that an attack need not break cryptography — it can simply abuse legitimate credentials and exploit weak internal controls and slow detection.
 
-    **Why financial systems are hard to defend**
+   **Why financial systems are hard to defend**
 
-    They are **interconnected**, so one weak institution endangers others; they depend on **legacy systems** that cannot easily be patched; they must stay **available around the clock**, which limits maintenance windows; they rely on **third-party vendors and cloud providers**; and their weakest point is usually the **customer**, who can be persuaded to hand over the key.
+   They are **interconnected**, so one weak institution endangers others; they depend on **legacy systems** that cannot easily be patched; they must stay **available around the clock**, which limits maintenance windows; they rely on **third-party vendors and cloud providers**; and their weakest point is usually the **customer**, who can be persuaded to hand over the key.
 
-    **Defence measures**
+   **Defence measures**
 
 - **Technical:** multi-factor authentication, end-to-end encryption, network segmentation, firewalls and intrusion prevention, timely patching, and AI-based anomaly detection.
 - **Operational:** a twenty-four-hour **Security Operations Centre**, regular penetration testing and audit, a tested **incident response plan**, and offline, tested backups.
@@ -1157,7 +1157,7 @@ changes its hash, which breaks every block after it. Tampering is therefore
 visible immediately.
 ```
 
-    **Key characteristics**
+   **Key characteristics**
 
 | Feature | Meaning |
 |---|---|
@@ -1168,11 +1168,11 @@ visible immediately.
 | **Consensus-driven** | a new block is added only when the network agrees |
 | **Programmable** | **smart contracts** execute automatically when conditions are met |
 
-    **Types**
+   **Types**
 
    **Public** (open to anyone — Bitcoin, Ethereum); **private** (controlled by one organisation); **consortium** (shared by a group of institutions, which is the usual model in banking); and **hybrid** combinations.
 
-    **Applications**
+   **Applications**
 
 - **Finance** — cross-border payment and remittance, settlement, trade finance, letters of credit, digital currency.
 - **Supply chain** — tracing a product from farm or factory to shelf, with a tamper-evident record at each step.
@@ -1222,27 +1222,27 @@ visible immediately.
 | **Emergency response** | early warning, rescue coordination, helplines |
 | **Social cohesion** | contact with family, reduction of isolation and panic |
 
-    **The Bangladesh experience**
+   **The Bangladesh experience**
 
-    During the lockdowns of 2020 and 2021, garment exporters negotiated and shipped orders over video and email while factories ran at reduced capacity; the **mobile financial services** network paid wages and distributed government support to workers who could not reach a bank; **telemedicine hotlines** handled enormous call volumes; and online classes, however imperfect, kept schools in contact with their students. Internet traffic rose sharply, and so did mobile data usage, as the network absorbed functions that physical spaces could no longer perform. In cyclones such as Amphan and Mocha, mass SMS early warning and mobile-coordinated evacuation saved lives on a scale that would have been impossible a generation earlier.
+   During the lockdowns of 2020 and 2021, garment exporters negotiated and shipped orders over video and email while factories ran at reduced capacity; the **mobile financial services** network paid wages and distributed government support to workers who could not reach a bank; **telemedicine hotlines** handled enormous call volumes; and online classes, however imperfect, kept schools in contact with their students. Internet traffic rose sharply, and so did mobile data usage, as the network absorbed functions that physical spaces could no longer perform. In cyclones such as Amphan and Mocha, mass SMS early warning and mobile-coordinated evacuation saved lives on a scale that would have been impossible a generation earlier.
 
-    **Why resilience of the network matters**
+   **Why resilience of the network matters**
 
-    If telecommunications is the substitute for everything else, then its own failure is catastrophic. That makes **network resilience** a matter of national economic security: redundant submarine cable landings, backup power at towers, geographically separated data centres, and protection against both physical damage and cyber attack. A shutdown of connectivity during a crisis multiplies the crisis.
+   If telecommunications is the substitute for everything else, then its own failure is catastrophic. That makes **network resilience** a matter of national economic security: redundant submarine cable landings, backup power at towers, geographically separated data centres, and protection against both physical damage and cyber attack. A shutdown of connectivity during a crisis multiplies the crisis.
 
-    **Weaknesses exposed**
+   **Weaknesses exposed**
 
-    The same period exposed real limits — **unequal access**, as rural students and small traders without devices or data were simply cut out; **bandwidth and quality** problems under sudden load; **electricity dependence** in a country with frequent outages; a sharp rise in **cyber fraud** targeting newly digital users; and the **cost of data** for low-income households.
+   The same period exposed real limits — **unequal access**, as rural students and small traders without devices or data were simply cut out; **bandwidth and quality** problems under sudden load; **electricity dependence** in a country with frequent outages; a sharp rise in **cyber fraud** targeting newly digital users; and the **cost of data** for low-income households.
 
-    **Way forward**
+   **Way forward**
 
-    Treat connectivity as **critical national infrastructure**; expand affordable rural broadband and reduce the cost of data; build redundancy into cable, power and data-centre systems; strengthen cyber security and national incident response; maintain universal-service funding for underserved areas; and raise digital literacy so that access translates into use.
+   Treat connectivity as **critical national infrastructure**; expand affordable rural broadband and reduce the cost of data; build redundancy into cable, power and data-centre systems; strengthen cyber security and national incident response; maintain universal-service funding for underserved areas; and raise digital literacy so that access translates into use.
 
-    **Conclusion**
+   **Conclusion**
 
-    In normal times telecommunications makes an economy more efficient. In a crisis it is what keeps the economy alive at all. Any country serious about resilience must therefore protect its networks with the same seriousness it gives to its ports, its power plants and its food supply.
+   In normal times telecommunications makes an economy more efficient. In a crisis it is what keeps the economy alive at all. Any country serious about resilience must therefore protect its networks with the same seriousness it gives to its ports, its power plants and its food supply.
 
-    ★ When roads close, the network becomes the economy's last open road.
+   ★ When roads close, the network becomes the economy's last open road.
 
 33. **English Focus: Bhasan Char- A Safe Home for Rohingya Refugees.** *[6 Banks & Financial Institutions Assistant Programmer 2021 compact it 837 (ET: N/A)]*
 
@@ -1342,7 +1342,7 @@ visible immediately.
 | **Digital government** | public services delivered online |
 | **ICT in business** | digital commerce, outsourcing and a software industry |
 
-    **What has been achieved**
+   **What has been achieved**
 
 - **Connectivity.** From a small base in 2008, internet subscriptions reached roughly **136 million by mid-2026**, nearly 90 per cent of them mobile, with fibre carried to union level through the Info-Sarker and connected-union projects.
 - **E-governance.** Over 8,000 **Digital Centres** at union, municipal and city-corporation level bring more than a hundred services within a few kilometres of almost every citizen; the **a2i** programme and the National Portal brought services online; **e-GP** moved public procurement onto an electronic platform.
@@ -1397,7 +1397,7 @@ visible immediately.
 | **Reputational** | individuals, particularly women, destroyed by fabricated images or claims |
 | **Political** | manipulated opinion, distrust of institutions, deepfake audio and video |
 
-    **How to confront it**
+   **How to confront it**
 
    **At the individual level**
 
@@ -1485,11 +1485,11 @@ visible immediately.
 | **Health** | heat stress, waterborne disease, dengue expansion, malnutrition |
 | **Climate migration** | large numbers moving to Dhaka and Chattogram slums after losing land or livelihood |
 
-    **The human cost**
+   **The human cost**
 
-    Climate change in Bangladesh is not a future projection; it is a present displacement. Families who lose land to the river or to salinity rarely recover their previous standard of living. Women bear a disproportionate burden — walking further for drinking water, eating last when food is short, and facing greater risk in shelters and after displacement.
+   Climate change in Bangladesh is not a future projection; it is a present displacement. Families who lose land to the river or to salinity rarely recover their previous standard of living. Women bear a disproportionate burden — walking further for drinking water, eating last when food is short, and facing greater risk in shelters and after displacement.
 
-    **What Bangladesh has done**
+   **What Bangladesh has done**
 
 - **Policy and planning:** the **Bangladesh Climate Change Strategy and Action Plan (2009)**, the **Bangladesh Delta Plan 2100**, the **National Adaptation Plan**, and the **Mujib Climate Prosperity Plan**.
 - **Finance:** the **Bangladesh Climate Change Trust Fund**, created in 2009 from the national budget — one of the first such funds financed by a developing country's own resources.
@@ -1531,19 +1531,19 @@ visible immediately.
 | **Plastic and waste** | renewed enforcement against single-use plastic and the promotion of jute-based alternatives, including **Sonali Bag** |
 | **Transport** | metro rail, electric-vehicle policy, and reform of polluting brick kilns |
 
-    **Obstacles**
+   **Obstacles**
 
-    Fiscal pressure after the pandemic left limited room for additional green spending; energy security concerns revived interest in fossil generation; **green finance remains a small share of total lending**; enforcement of environmental rules is uneven; technology and skills are in short supply; and the **promised international climate finance has largely not arrived** in the volumes or the form that was pledged.
+   Fiscal pressure after the pandemic left limited room for additional green spending; energy security concerns revived interest in fossil generation; **green finance remains a small share of total lending**; enforcement of environmental rules is uneven; technology and skills are in short supply; and the **promised international climate finance has largely not arrived** in the volumes or the form that was pledged.
 
-    **What should come next**
+   **What should come next**
 
-    Raise the share of renewables in the energy mix with firm targets; make green finance a mandatory and audited portion of bank portfolios; price pollution so that the cleaner option becomes the cheaper one; invest in climate-resilient agriculture and water management; expand public transport; create **green jobs** as the bridge between employment recovery and environmental goals; and keep pressing internationally for adaptation finance and loss-and-damage support.
+   Raise the share of renewables in the energy mix with firm targets; make green finance a mandatory and audited portion of bank portfolios; price pollution so that the cleaner option becomes the cheaper one; invest in climate-resilient agriculture and water management; expand public transport; create **green jobs** as the bridge between employment recovery and environmental goals; and keep pressing internationally for adaptation finance and loss-and-damage support.
 
-    **Conclusion**
+   **Conclusion**
 
-    The pandemic offered a rare moment when an economy had to be rebuilt anyway, and therefore a rare chance to rebuild it differently. Bangladesh made real progress in green factories, renewable energy and green banking, but the recovery as a whole remained more conventional than green. The opportunity is not entirely past: every infrastructure decision taken now still determines whether the next three decades are cleaner or dirtier than the last.
+   The pandemic offered a rare moment when an economy had to be rebuilt anyway, and therefore a rare chance to rebuild it differently. Bangladesh made real progress in green factories, renewable energy and green banking, but the recovery as a whole remained more conventional than green. The opportunity is not entirely past: every infrastructure decision taken now still determines whether the next three decades are cleaner or dirtier than the last.
 
-    ★ Recovery is not only returning to normal; it is choosing a better normal.
+   ★ Recovery is not only returning to normal; it is choosing a better normal.
 
 40. **Write a paragraph on “Importance of Information Technology” in the economic development of Bangladesh.** *[Combined Bank Senior Officer (IT/ICT) 2019 compact it 1116 (ET: DU)]*
 
@@ -1566,27 +1566,27 @@ visible immediately.
 | **Trade** | **e-commerce** that gives a small producer a national market without a shop |
 | **Human capital** | online education and skills training that raise the value of the workforce |
 
-    **The enabling base**
+   **The enabling base**
 
-    Bangladesh had roughly **136 million internet subscriptions by mid-2026**, nearly **121 million of them mobile** — close to nine connections in ten. On this rest hi-tech parks, the **Digital Centres** at union level, the national payment switches, the **Bangabandhu-1** satellite and the whole Digital and Smart Bangladesh programme.
+   Bangladesh had roughly **136 million internet subscriptions by mid-2026**, nearly **121 million of them mobile** — close to nine connections in ten. On this rest hi-tech parks, the **Digital Centres** at union level, the national payment switches, the **Bangabandhu-1** satellite and the whole Digital and Smart Bangladesh programme.
 
-    **Why IT suits Bangladesh particularly well**
+   **Why IT suits Bangladesh particularly well**
 
-    It needs **little land**, which matters in one of the world's most densely populated countries. It is **low-carbon**, so growth does not come at environmental cost. It rewards **youth**, and Bangladesh is in the middle of its demographic dividend. And it can be done **from anywhere** — a freelancer in a district town can serve a client in Europe, which spreads income beyond the capital.
+   It needs **little land**, which matters in one of the world's most densely populated countries. It is **low-carbon**, so growth does not come at environmental cost. It rewards **youth**, and Bangladesh is in the middle of its demographic dividend. And it can be done **from anywhere** — a freelancer in a district town can serve a client in Europe, which spreads income beyond the capital.
 
-    **Challenges**
+   **Challenges**
 
-    A **skills gap** between what universities teach and what industry needs; the **digital divide** by region, income and gender; the **cost of data and devices**; **cyber security and fraud**; weak **data protection** law; **brain drain**, as the best-trained leave; **quality of connectivity** outside the main cities; and dependence on a narrow set of low-value outsourcing services rather than higher-value products.
+   A **skills gap** between what universities teach and what industry needs; the **digital divide** by region, income and gender; the **cost of data and devices**; **cyber security and fraud**; weak **data protection** law; **brain drain**, as the best-trained leave; **quality of connectivity** outside the main cities; and dependence on a narrow set of low-value outsourcing services rather than higher-value products.
 
-    **Way forward**
+   **Way forward**
 
-    Reform the curriculum with industry involvement and emphasise practical, project-based training; expand affordable rural connectivity; support start-ups with finance and simple regulation; strengthen cyber security and complete the data-protection framework; keep incentives for software export; and move deliberately up the value chain — from data entry towards software products, AI services and semiconductor design.
+   Reform the curriculum with industry involvement and emphasise practical, project-based training; expand affordable rural connectivity; support start-ups with finance and simple regulation; strengthen cyber security and complete the data-protection framework; keep incentives for software export; and move deliberately up the value chain — from data entry towards software products, AI services and semiconductor design.
 
-    **Conclusion**
+   **Conclusion**
 
-    For Bangladesh, information technology is not merely an industry to be developed; it is the fastest available route to converting a large young population into a productive, globally connected workforce. The infrastructure is largely in place. What will decide the outcome is the quality of the education that sits on top of it.
+   For Bangladesh, information technology is not merely an industry to be developed; it is the fastest available route to converting a large young population into a productive, globally connected workforce. The infrastructure is largely in place. What will decide the outcome is the quality of the education that sits on top of it.
 
-    ★ Bangladesh's greatest natural resource is its young people; IT is how that resource reaches the world.
+   ★ Bangladesh's greatest natural resource is its young people; IT is how that resource reaches the world.
 
 41. **Focus Writing: Impact of ICT in Banking.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1165 (ET: N/A)]*
 
@@ -1608,7 +1608,7 @@ visible immediately.
 | **Compliance** | sample checking | automated AML and transaction monitoring |
 | **Customer service** | queue at a counter | app, chatbot, call centre, video KYC |
 
-    **Benefits**
+   **Benefits**
 
 - **Speed and cost.** An electronic transaction costs a small fraction of a counter transaction and settles in seconds; this is the single largest efficiency gain banking has ever had.
 - **Financial inclusion.** MFS and agent banking serve populations no branch could serve profitably, and have brought garment workers, farmers and rural women into the formal system.
@@ -2993,7 +2993,7 @@ wrong    : He need not to go.     /   He does not need go.
 | হতাশ হয়ে | **in disappointment** | an adverbial phrase of manner |
 | টক | **sour** | the taste; *bitter* would be a different taste |
 
-    **Grammar points worth noticing**
+   **Grammar points worth noticing**
 
 ```
 পাশ দিয়ে যাচ্ছিল   ->  WAS PASSING BY      (past continuous - action in progress)
@@ -3035,7 +3035,7 @@ wrong    : He need not to go.     /   He does not need go.
 | প্রভাতফেরি | the early-morning procession |
 | শোক ও গর্বের দিন | a day of mourning and pride |
 
-    **যে তথ্যগুলো ঠিক রাখতে হবে**
+   **যে তথ্যগুলো ঠিক রাখতে হবে**
 
 ```
 21 February 1952   - ভাষা আন্দোলনের চূড়ান্ত দিন; ঢাকায় গুলিবর্ষণ
@@ -3046,7 +3046,7 @@ wrong    : He need not to go.     /   He does not need go.
 "আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি" - আবদুল গাফ্‌ফার চৌধুরী
 ```
 
-    **ব্যাকরণের দুটি বিন্দু**
+   **ব্যাকরণের দুটি বিন্দু**
 
 ```
 (১) তারিখ : British রীতিতে "on 21 February 1952" বা
@@ -3337,7 +3337,7 @@ English :  I  (S)  read (V)  a book (O)      ->  SVO
 | কথায় কথায় অজুহাত দেখানো | **to make excuses at every step** | ভাবানুবাদ |
 | কাজে নেমে পড়া | **to get down to work** | idiomatic phrasal verb |
 
-    **‘যত বেশি … তত বেশি’ — double comparative গঠন**
+   **‘যত বেশি … তত বেশি’ — double comparative গঠন**
 
 ```
 সূত্র   : The + comparative + subject + verb ,  the + comparative + subject + verb
@@ -3503,15 +3503,15 @@ infinitive
 | তিনি এতক্ষণে ঢাকায় পৌঁছে থাকবেন | **He will have reached Dhaka by now.** |
 | আমি তাকে উপহাস করিনি | **I did not mock him.** |
 
-    **প্রতিটির ব্যাখ্যা**
+   **প্রতিটির ব্যাখ্যা**
 
-    **১. অভাবে স্বভাব নষ্ট** — এটি একটি **প্রবাদ**, তাই আক্ষরিক অনুবাদ চলবে না। প্রচলিত ইংরেজি প্রবাদ **"Necessity knows no law"**। বিকল্প: *Poverty breeds crime* বা *Want makes a man a thief*।
+   **১. অভাবে স্বভাব নষ্ট** — এটি একটি **প্রবাদ**, তাই আক্ষরিক অনুবাদ চলবে না। প্রচলিত ইংরেজি প্রবাদ **"Necessity knows no law"**। বিকল্প: *Poverty breeds crime* বা *Want makes a man a thief*।
 
-    **২. তেলের চেয়ে পানি ভারী** — সরল **comparative degree**: *heavier than*। (বিজ্ঞানগতভাবেও সত্য — পানির ঘনত্ব ১ g/cm³, আর তেলের প্রায় ০.৯, তাই তেল পানির ওপর ভাসে।)
+   **২. তেলের চেয়ে পানি ভারী** — সরল **comparative degree**: *heavier than*। (বিজ্ঞানগতভাবেও সত্য — পানির ঘনত্ব ১ g/cm³, আর তেলের প্রায় ০.৯, তাই তেল পানির ওপর ভাসে।)
 
-    **৩. তুমি আমাকে কেন এড়িয়ে চলছো?** — চলমান কাজ, তাই **present continuous**: *Why are you avoiding me?* লক্ষ্য করুন, **avoid**-এর পরে কোনো preposition বসে না; *avoiding from me* লেখা ভুল। আর *avoid*-এর পরে ক্রিয়া এলে তা **gerund** হয়: *avoid going*, কখনোই *avoid to go* নয়।
+   **৩. তুমি আমাকে কেন এড়িয়ে চলছো?** — চলমান কাজ, তাই **present continuous**: *Why are you avoiding me?* লক্ষ্য করুন, **avoid**-এর পরে কোনো preposition বসে না; *avoiding from me* লেখা ভুল। আর *avoid*-এর পরে ক্রিয়া এলে তা **gerund** হয়: *avoid going*, কখনোই *avoid to go* নয়।
 
-    **৪. তিনি এতক্ষণে ঢাকায় পৌঁছে থাকবেন** — এটিই সবচেয়ে কঠিন বাক্য। এখানে **অনুমান** করা হচ্ছে যে কাজটি **এতক্ষণে শেষ হয়ে গেছে**। এই ভাব প্রকাশ করে **Future Perfect** tense।
+   **৪. তিনি এতক্ষণে ঢাকায় পৌঁছে থাকবেন** — এটিই সবচেয়ে কঠিন বাক্য। এখানে **অনুমান** করা হচ্ছে যে কাজটি **এতক্ষণে শেষ হয়ে গেছে**। এই ভাব প্রকাশ করে **Future Perfect** tense।
 
 ```
 সূত্র : will have + past participle
@@ -3525,7 +3525,7 @@ He WILL HAVE REACHED Dhaka by now.
    He will have reached Dhaka. - সম্ভবত এতক্ষণে পৌঁছে গেছেন  <- এটিই সঠিক
 ```
 
-    **৫. আমি তাকে উপহাস করিনি** — সরল **past simple negative**: *I did not mock him* বা *I did not make fun of him*। (*Laugh at* বললে ‘হাসা’ বোঝায়, যা কাছাকাছি কিন্তু হুবহু এক নয়।) মনে রাখুন — *did not*-এর পরে ক্রিয়া সব সময় **base form**-এ থাকে, *did not mocked* ভুল।
+   **৫. আমি তাকে উপহাস করিনি** — সরল **past simple negative**: *I did not mock him* বা *I did not make fun of him*। (*Laugh at* বললে ‘হাসা’ বোঝায়, যা কাছাকাছি কিন্তু হুবহু এক নয়।) মনে রাখুন — *did not*-এর পরে ক্রিয়া সব সময় **base form**-এ থাকে, *did not mocked* ভুল।
 
 - **মনে রাখার মতো বিষয়:** এ ধরনের মিশ্র প্রশ্নে প্রথমেই বুঝে নিন কোনটি **প্রবাদ** (সমতুল্য প্রবাদ লিখুন) আর কোনটি **সাধারণ বাক্য** (কাল ঠিক করে অনুবাদ করুন)।
 
@@ -3584,9 +3584,9 @@ play a role IN + NOUN           ->  plays a key role IN national development
 | (c) আয় বুঝে ব্যয় কর | **Cut your coat according to your cloth.** |
 | (d) যেমন বাপ, তেমন ব্যাটা | **Like father, like son.** |
 
-    **(a) অবাস্তব ইচ্ছা — optative / wish গঠন**
+   **(a) অবাস্তব ইচ্ছা — optative / wish গঠন**
 
-    ‘যদি … হতাম’ একটি **অপূর্ণ ইচ্ছা** বোঝায় — বাস্তবে তা ঘটেনি। ইংরেজিতে এর কয়েকটি স্বীকৃত রূপ আছে:
+   ‘যদি … হতাম’ একটি **অপূর্ণ ইচ্ছা** বোঝায় — বাস্তবে তা ঘটেনি। ইংরেজিতে এর কয়েকটি স্বীকৃত রূপ আছে:
 
 ```
 If only I had stood first in the examination!       (অতীতের অপূর্ণ ইচ্ছা)
@@ -3595,15 +3595,15 @@ I wish I had stood first in the examination.         (wish + past perfect)
 Would that I had stood first in the examination!     (প্রাচীন/সাহিত্যিক)
 ```
 
-    **নিয়মটি:** *wish* বা *if only*-এর পরে **বর্তমানের** অবাস্তব ইচ্ছা হলে **past simple** (*I wish I were rich*), আর **অতীতের** অপূর্ণ ইচ্ছা হলে **past perfect** (*I wish I had passed*)। পরীক্ষা যেহেতু হয়ে গেছে, তাই এখানে past perfect।
+   **নিয়মটি:** *wish* বা *if only*-এর পরে **বর্তমানের** অবাস্তব ইচ্ছা হলে **past simple** (*I wish I were rich*), আর **অতীতের** অপূর্ণ ইচ্ছা হলে **past perfect** (*I wish I had passed*)। পরীক্ষা যেহেতু হয়ে গেছে, তাই এখানে past perfect।
 
-    **(b) পাপের ধন প্রায়শ্চিত্তে যায়** — অসৎ উপায়ে অর্জিত সম্পদ টেকে না। ইংরেজি প্রবাদ **"Ill got, ill spent."** বিকল্প: *Ill-gotten gains never prosper*।
+   **(b) পাপের ধন প্রায়শ্চিত্তে যায়** — অসৎ উপায়ে অর্জিত সম্পদ টেকে না। ইংরেজি প্রবাদ **"Ill got, ill spent."** বিকল্প: *Ill-gotten gains never prosper*।
 
-    **(c) আয় বুঝে ব্যয় কর** — সামর্থ্য অনুযায়ী খরচ করা। ইংরেজি প্রবাদ **"Cut your coat according to your cloth."** বিকল্প: *Live within your means*।
+   **(c) আয় বুঝে ব্যয় কর** — সামর্থ্য অনুযায়ী খরচ করা। ইংরেজি প্রবাদ **"Cut your coat according to your cloth."** বিকল্প: *Live within your means*।
 
-    **(d) যেমন বাপ, তেমন ব্যাটা** — **"Like father, like son."** লক্ষ্য করুন, এই গঠনে **কোনো ক্রিয়া নেই** — এটিই প্রবাদটির স্বীকৃত রূপ। একই ছাঁচে: *Like mother, like daughter*; *Like master, like man*।
+   **(d) যেমন বাপ, তেমন ব্যাটা** — **"Like father, like son."** লক্ষ্য করুন, এই গঠনে **কোনো ক্রিয়া নেই** — এটিই প্রবাদটির স্বীকৃত রূপ। একই ছাঁচে: *Like mother, like daughter*; *Like master, like man*।
 
-    **আরও কিছু পরিচিত প্রবাদ একসঙ্গে মনে রাখুন**
+   **আরও কিছু পরিচিত প্রবাদ একসঙ্গে মনে রাখুন**
 
 ```
 যত গর্জে তত বর্ষে না        - Barking dogs seldom bite.
@@ -3637,7 +3637,7 @@ Can you driving a car?         wrong - base form লাগবে
 
    **‘গাড়ি’-র আগে *a* কেন:** *car* একটি **গণনীয় একবচন** বিশেষ্য, তাই article অপরিহার্য।
 
-    **(b)-এর ব্যাকরণ**
+   **(b)-এর ব্যাকরণ**
 
    এটি একটি **নেতিবাচক নির্দেশবাচক (negative imperative)** বাক্য। গঠন: **Do not + base verb**, কর্তা উহ্য থাকে।
 
@@ -3650,7 +3650,7 @@ Let us not tell a lie.      (first person - "আসুন আমরা না �
 
    **শব্দচয়ন লক্ষ্য করুন:** মিথ্যার সঙ্গে বসে **tell** — *tell a lie*, *tell the truth*। *say a lie* বা *speak a lie* ইংরেজিতে ভুল।
 
-    **say / tell / speak / talk — চারটি ক্রিয়ার পার্থক্য**
+   **say / tell / speak / talk — চারটি ক্রিয়ার পার্থক্য**
 
 | ক্রিয়া | গঠন | উদাহরণ |
 |---|---|---|
@@ -3708,7 +3708,7 @@ Ministry  of  Women  and  Children  Affairs
 | তাঁর বলিষ্ঠ নেতৃত্বে বাংলাদেশ স্বাধীনতা অর্জন করে। | **Bangladesh achieved independence under his dynamic leadership.** |
 | তিনি আজীবন নিপীড়িত মানুষের মুক্তির জন্য সংগ্রাম করেছেন। | **Throughout his life, he struggled for the emancipation of the oppressed.** |
 
-    **অনুবাদে যে বিষয়গুলো খেয়াল রাখতে হয়েছে**
+   **অনুবাদে যে বিষয়গুলো খেয়াল রাখতে হয়েছে**
 
 | বাংলা | English | মন্তব্য |
 |---|---|---|
@@ -3718,7 +3718,7 @@ Ministry  of  Women  and  Children  Affairs
 | নিপীড়িত মানুষ | the oppressed | **the + বিশেষণ** = সেই শ্রেণির সব মানুষ |
 | মুক্তি | emancipation / liberation | *freedom*-এর চেয়ে বেশি আনুষ্ঠানিক |
 
-    **দুটি গুরুত্বপূর্ণ ব্যাকরণ বিন্দু**
+   **দুটি গুরুত্বপূর্ণ ব্যাকরণ বিন্দু**
 
 ```
 (১) historic না historical?
@@ -3732,7 +3732,7 @@ Ministry  of  Women  and  Children  Affairs
     একই লেখায় একটি রীতিই ধরে রাখুন।
 ```
 
-    **ঐতিহাসিক প্রসঙ্গের দরকারি শব্দভান্ডার**
+   **ঐতিহাসিক প্রসঙ্গের দরকারি শব্দভান্ডার**
 
 ```
 মুক্তিযুদ্ধ      - the War of Liberation / the Liberation War
@@ -3765,7 +3765,7 @@ Ministry  of  Women  and  Children  Affairs
 
    **নিয়ম:** দক্ষিণ এশীয় প্রেক্ষাপটে *lakh* ও *crore* ইংরেজিতেও ব্যবহার করা যায় (বানানে **s** যোগ হয় না — *17,000 crore*, কখনোই *crores taka* নয়)। আন্তর্জাতিক পাঠকের জন্য **বন্ধনীতে million/billion** দিয়ে দিলে অনুবাদ আরও ভালো হয়।
 
-    **গুরুত্বপূর্ণ শব্দচয়ন**
+   **গুরুত্বপূর্ণ শব্দচয়ন**
 
 | বাংলা | English | মন্তব্য |
 |---|---|---|
@@ -3777,7 +3777,7 @@ Ministry  of  Women  and  Children  Affairs
 | প্রাথমিক হিসাব | **preliminary estimate** | |
 | সূত্র জানিয়েছে | **sources have said** | সাংবাদিকতার প্রচলিত রূপ |
 
-    **ব্যাকরণের দুটি বিন্দু**
+   **ব্যাকরণের দুটি বিন্দু**
 
 ```
 (১) "ধারণা করা হচ্ছে" -> নৈর্ব্যক্তিক নিষ্ক্রিয় গঠন
