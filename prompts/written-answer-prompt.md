@@ -1,7 +1,7 @@
-# How to write an answer in `all-previous-year-answer/written-answers/`
+# How to write an answer in `1. All-previous-year-answer/written-answers/`
 
 Read this file **before** writing or editing any answer in
-`all-previous-year-answer/written-answers/`. It is the full specification.
+`1. All-previous-year-answer/written-answers/`. It is the full specification.
 
 ---
 
@@ -155,11 +155,11 @@ readers and PDF exports.
 
 ### Where images come from
 
-1. If a matching verified diagram already exists in `all-previous-year-answer/written-answers/images/`
-   or `hand-note/images/`, reuse/copy it into `all-previous-year-answer/written-answers/images/`.
+1. If a matching verified diagram already exists in `1. All-previous-year-answer/written-answers/images/`
+   or `hand-note/images/`, reuse/copy it into `1. All-previous-year-answer/written-answers/images/`.
 2. Otherwise **download the relevant diagram from GeeksforGeeks**, name it
    `<concept>-gfg.<ext>`, confirm it is a real image file, and save it to
-   `all-previous-year-answer/written-answers/images/`.
+   `1. All-previous-year-answer/written-answers/images/`.
 3. Reference it as a **local relative path**: `images/<name>-gfg.webp`.
    **No `https://` image sources** — hotlinked images break when the source moves.
 4. Format: long descriptive alt text (a full sentence describing what the diagram
@@ -226,8 +226,8 @@ Check all of the following instead:
 One commit per chapter file, pushed as soon as that file passes verification.
 
 ```bash
-git add all-previous-year-answer/written-answers/<chapter>.md \
-        all-previous-year-answer/written-answers/images/
+git add 1. All-previous-year-answer/written-answers/<chapter>.md \
+        1. All-previous-year-answer/written-answers/images/
 git commit -m "<chapter>.md" -m "Committed by Daihan"
 git push
 ```

@@ -1,6 +1,6 @@
 Task: Existing answer gula vul ase kina check kora. 
 Details: 
-"E:\Govt job\Daihan GOVT Job\last 16 years question\all-previous-year-answer\mcq-answers" ei folder e previous year er question ase. Onek question er answer vul ase or thakte pare. Tumar kaj holo protita question pora, option gulo pora, analysis kora shothik answer ki hobe, then existing answer ki dekha, jodi dekho tumar analysis kora answer er shathe existing answer milche na, tahole edit kore dibe, explanation o edit kore dibe. You will do the task like below, its a continuous loop task. This task will continue untill all the file finished.  
+"E:\Govt job\Daihan GOVT Job\last 16 years question\1. All-previous-year-answer\mcq-answers" ei folder e previous year er question ase. Onek question er answer vul ase or thakte pare. Tumar kaj holo protita question pora, option gulo pora, analysis kora shothik answer ki hobe, then existing answer ki dekha, jodi dekho tumar analysis kora answer er shathe existing answer milche na, tahole edit kore dibe, explanation o edit kore dibe. You will do the task like below, its a continuous loop task. This task will continue untill all the file finished.  
 
 Ei task korte multiple agent run korbina, ekjon e kaj korbi. Multiple agent vul kore. Non-IT question gula google search kore gemini theke ask korbi answer ki hobe. Task ta programming er vashay bujhalam, nicher algo follow korbi.
 

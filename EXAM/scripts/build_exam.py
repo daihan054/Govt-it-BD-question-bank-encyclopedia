@@ -3,7 +3,7 @@
 
 Usage:  python scripts/build_exam.py configs/<exam-id>.json
 
-Reads  ../all-previous-year-answer/mcq-answers/*.md
+Reads  ../1. All-previous-year-answer/mcq-answers/*.md
 Writes exams/<id>.json and refreshes exams/index.json.
 Questions already used in other exams in exams/ are skipped (unless
 "allow_reuse": true in the config), so every new exam is fresh.
@@ -12,7 +12,7 @@ import hashlib, json, math, random, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-BANK = ROOT.parent / "all-previous-year-answer" / "mcq-answers"
+BANK = ROOT.parent / "1. All-previous-year-answer" / "mcq-answers"
 LABELS = [("a", "b", "c", "d"), ("ক", "খ", "গ", "ঘ")]
 OPT = re.compile(r"^\s*\(?([a-dA-Dকখগঘ])[\).]\s*(.*?)\s*$")
 START = re.compile(r"^(\d+)\.\s+(.*)$")

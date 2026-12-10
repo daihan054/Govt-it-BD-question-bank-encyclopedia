@@ -1,6 +1,6 @@
 # Software Engineering — Hand Note
 
-Source: `all-previous-year-answer/written-answers/software-engineering.md` and `all-previous-year-answer/mcq-answers/software-engineering.md`. Counts are written as **(MCQ count, Written count)**.
+Source: `1. All-previous-year-answer/written-answers/software-engineering.md` and `1. All-previous-year-answer/mcq-answers/software-engineering.md`. Counts are written as **(MCQ count, Written count)**.
 
 # TOPIC which has previous year questions
 

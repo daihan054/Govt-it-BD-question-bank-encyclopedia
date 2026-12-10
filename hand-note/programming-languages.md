@@ -1,6 +1,6 @@
 # Programming Languages — Hand Note
 
-Source: `all-previous-year-answer/written-answers/programming-languages.md` and `all-previous-year-answer/mcq-answers/programming-languages.md`. Counts are written as **(MCQ count, Written count)**.
+Source: `1. All-previous-year-answer/written-answers/programming-languages.md` and `1. All-previous-year-answer/mcq-answers/programming-languages.md`. Counts are written as **(MCQ count, Written count)**.
 
 # TOPIC which has previous year questions
 

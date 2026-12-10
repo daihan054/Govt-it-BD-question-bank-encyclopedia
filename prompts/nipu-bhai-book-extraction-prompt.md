@@ -67,7 +67,7 @@ How:
    question as `![alt](images/<name>.jpg)` and send the images together with the file so the user can
    check the crops.
 5. **Phase 2 (repo):** copy the image into **both** `images/` folders —
-   `all-previous-year-answer/mcq-answers/images/` and `all-previous-year-question/mcq/images/` — and place the
+   `1. All-previous-year-answer/mcq-answers/images/` and `2. All-previous-year-question/mcq/images/` — and place the
    link in both topic files, indented under the question:
 
    ```
@@ -87,8 +87,8 @@ Do this only after the user's ok. Read `CLAUDE.md` and the other files here firs
 has the original categorisation rules).
 
 1. **Category/subtopic:** each question goes to the right topic file under both
-   `all-previous-year-answer/mcq-answers/<topic>.md` (with answers) and
-   `all-previous-year-question/mcq/<topic>.md` (same question, no answer/explanation).
+   `1. All-previous-year-answer/mcq-answers/<topic>.md` (with answers) and
+   `2. All-previous-year-question/mcq/<topic>.md` (same question, no answer/explanation).
    Choose the topic by subject (a C output question goes to `c-programming.md` even if it was in an OOP
    chapter). Put it under the matching existing `##` subtopic (and `###` if the section has them); create
    a new subtopic only when nothing fits.

@@ -1,6 +1,6 @@
 Task: Existing answer er nicher explanation gula elaborately lekha. 
 Details: 
-"E:\Govt job\Daihan GOVT Job\last 16 years question\all-previous-year-answer\mcq-answers" ei folder e previous year er question ase. Ekhon shudhu protita answer er nicher explanation gula ektu elaborately likhte hobe jate explanation porle ei type er mcq ashle easily answer korte pari. Elaboration beshi boro hobena, single paragraph, paragraph e emon info thakbe jate ei related mcq ashle oigulao cover hoye jay You will do the task like below, its a continuous loop task. This task will continue untill all the file finished.  
+"E:\Govt job\Daihan GOVT Job\last 16 years question\1. All-previous-year-answer\mcq-answers" ei folder e previous year er question ase. Ekhon shudhu protita answer er nicher explanation gula ektu elaborately likhte hobe jate explanation porle ei type er mcq ashle easily answer korte pari. Elaboration beshi boro hobena, single paragraph, paragraph e emon info thakbe jate ei related mcq ashle oigulao cover hoye jay You will do the task like below, its a continuous loop task. This task will continue untill all the file finished.  
 
 Ei task korte ektai agent cholbe, sequentially kaj korbe. Commit and push hobe ekdom sheshe. Protita change jate shathe shathe git status e ashe. 
 

@@ -2,7 +2,7 @@
 ## rewrite prompt
 
 TASK
-`all-previous-year-answer/written-answers/` folder-er shob IT answer COMPLETE REWRITE koro — khub shohoj English-e.
+`1. All-previous-year-answer/written-answers/` folder-er shob IT answer COMPLETE REWRITE koro — khub shohoj English-e.
 
 EI TA SHOB CHEYE JORURI:
 - Eta shudhu bhasha shohoj kora NA. Eta COMPLETE REWRITE.
@@ -20,9 +20,9 @@ EI TA SHOB CHEYE JORURI:
 ═══════════════════════════════════════════════════════════════════
 CURRENT STATE
 ═══════════════════════════════════════════════════════════════════
-- `all-previous-year-answer/written-answers/` e 22-ta md file ache, 239 subtopic, 2,673 question.
+- `1. All-previous-year-answer/written-answers/` e 22-ta md file ache, 239 subtopic, 2,673 question.
   Er moddhe 2,614-ta answer lekha ache, 59-ta content-free bole skip kora.
-- `all-previous-year-answer/written-answers/REWRITE-PROGRESS.md` e 206-ta IT subtopic-er checklist ache.
+- `1. All-previous-year-answer/written-answers/REWRITE-PROGRESS.md` e 206-ta IT subtopic-er checklist ache.
 - ai-and-ml.md — 11/11 section already rewrite kora + commit + push kora.
 - Baki 195-ta IT section baki.
 

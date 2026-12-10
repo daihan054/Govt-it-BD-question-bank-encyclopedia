@@ -1,4 +1,4 @@
-# RESUME STATE — embedding images into `all-previous-year-answer/written-answers/`
+# RESUME STATE — embedding images into `1. All-previous-year-answer/written-answers/`
 
 *If context was lost, trust this file over any recollection.*
 
@@ -9,13 +9,13 @@
 > Looping mechanism is same as above, md file → work → commit → push → update
 > progress → next md file."
 
-Read every answer in `all-previous-year-answer/written-answers/`. Wherever a real
+Read every answer in `1. All-previous-year-answer/written-answers/`. Wherever a real
 diagram would make the answer easier to understand, source that diagram and embed
 it. One file at a time: work → verify → commit → push → update this file → next.
 
 ## Rules (inherited from CLAUDE.md and the elaboration plan)
 
-- **Images are downloaded locally** into `all-previous-year-answer/written-answers/images/`
+- **Images are downloaded locally** into `1. All-previous-year-answer/written-answers/images/`
   and referenced as `images/<name>.<ext>`. **Never** an `https://` image source.
 - **`hand-note/images/` is checked first** — 331 GfG images are already downloaded
   and verified there, and the topics overlap heavily. Copy rather than re-download.
@@ -215,4 +215,4 @@ architecture. SQL query-writing questions keep their queries as the answer.
 
 ## Task complete — 24 / 24 files
 
-Image references across `all-previous-year-answer/written-answers/`: **136 → ~900**, image files **75 → 310**. Every reference is a local relative path under `written-answers/images/`; no remote image sources anywhere. Four files carry few or no images on purpose — `ms-office.md` (0), `gk.md` (2), `math.md` (4), `english.md` and `bangla.md` (0) — because their questions are recall, calculation or language work rather than mechanisms a diagram can explain.
+Image references across `1. All-previous-year-answer/written-answers/`: **136 → ~900**, image files **75 → 310**. Every reference is a local relative path under `written-answers/images/`; no remote image sources anywhere. Four files carry few or no images on purpose — `ms-office.md` (0), `gk.md` (2), `math.md` (4), `english.md` and `bangla.md` (0) — because their questions are recall, calculation or language work rather than mechanisms a diagram can explain.

@@ -19,7 +19,7 @@ EXAM/
   exams/<id>.json          one exam: questions + options + answer index + explanation.  exams/index.json = list
   tracker/results/*.json   one file per attempt (the "exam tracker"). Committed to git.
   configs/<id>.json        the recipe an exam was built from (quotas, seed, pinned/excluded ids)
-  scripts/build_exam.py    builds exams/<id>.json from all-previous-year-answer/mcq-answers/*.md
+  scripts/build_exam.py    builds exams/<id>.json from 1. All-previous-year-answer/mcq-answers/*.md
 ```
 
 Why a server: a browser page cannot write files into the repo. `serve.py` receives the result and writes
@@ -49,9 +49,9 @@ Typical request: "make an exam for <post>, <N> questions, <minutes>, topics X/Y/
    not in the repo, ask the user; do not invent it.
 2. **Write `EXAM/configs/<new-id>.json`** (copy an existing one):
    `id, title, post, duration_min, marks{correct,wrong}, seed, sections[{id,name,quota{<mcq-answers file stem>: count}}]`.
-   Quota keys are file names in `all-previous-year-answer/mcq-answers/` without `.md` (e.g. `database`, `computer-networks`,
+   Quota keys are file names in `1. All-previous-year-answer/mcq-answers/` without `.md` (e.g. `database`, `computer-networks`,
    `gk`, `math`). Sum of a section's quotas = its question count. Allocate ICT counts by the suggestion file's star
-   ratings and the question counts in `all-previous-year-answer/mcq-answers/suggestion/mcq-question-count.md`. Use a new `seed`.
+   ratings and the question counts in `1. All-previous-year-answer/mcq-answers/suggestion/mcq-question-count.md`. Use a new `seed`.
    Optional keys: `exclude_ids`, `pinned_ids`, `allow_reuse` (default false).
 3. **Build:** `cd EXAM && python scripts/build_exam.py configs/<new-id>.json`. This
    - parses the bank (only questions with exactly 4 labelled options and a letter answer),

@@ -1,6 +1,6 @@
 # Computer Network Security — Hand Note
 
-Source: `all-previous-year-answer/written-answers/computer-network-security.md` and `all-previous-year-answer/mcq-answers/computer-network-security.md`. Counts are written as **(MCQ count, Written count)**.
+Source: `1. All-previous-year-answer/written-answers/computer-network-security.md` and `1. All-previous-year-answer/mcq-answers/computer-network-security.md`. Counts are written as **(MCQ count, Written count)**.
 
 # TOPIC which has previous year questions
 
@@ -3375,7 +3375,7 @@ Bangladesh's main cyber law changed step by step; each law replaced or reformed 
 - **CTC কী? কী কাজে ব্যবহার হয়?** → CTTC explanation and its uses; note other meanings.
 - **Briefly write about the cybersecurity laws of Bangladesh** → the 7-point model answer above + timeline table.
 
-*Source: not from GfG (GfG has no Bangladesh cyber-law page). Top web results used — https://en.wikipedia.org/wiki/Cyber_Security_Act,_2023 , https://www.mondaq.com/new-technology/1659100/cyber-security-ordinance-2025-implications-for-businesses-in-bangladesh , https://www.tbsnews.net/bangladesh/govt-approves-cyber-security-ordinance-2025-repeals-9-sections-previous-law-1135181 , https://www.dhakatribune.com/bangladesh/295214/29-organizations-listed-as-%E2%80%98critical-information , https://www.thedailystar.net/news/bangladesh/news/29-institutions-critical-info-infrastructure-3134666 ; plus this repository's answer files (`all-previous-year-answer/written-answers`, `all-previous-year-answer/mcq-answers`), which carry a "verify" note on the CII count.*
+*Source: not from GfG (GfG has no Bangladesh cyber-law page). Top web results used — https://en.wikipedia.org/wiki/Cyber_Security_Act,_2023 , https://www.mondaq.com/new-technology/1659100/cyber-security-ordinance-2025-implications-for-businesses-in-bangladesh , https://www.tbsnews.net/bangladesh/govt-approves-cyber-security-ordinance-2025-repeals-9-sections-previous-law-1135181 , https://www.dhakatribune.com/bangladesh/295214/29-organizations-listed-as-%E2%80%98critical-information , https://www.thedailystar.net/news/bangladesh/news/29-institutions-critical-info-infrastructure-3134666 ; plus this repository's answer files (`1. All-previous-year-answer/written-answers`, `1. All-previous-year-answer/mcq-answers`), which carry a "verify" note on the CII count.*
 
 **Previous MCQ questions:**
 - **Which of the following protected by copyright ACT?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*

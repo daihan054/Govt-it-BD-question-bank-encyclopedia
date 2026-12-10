@@ -2,7 +2,7 @@ FOCUS WRITING PROMPT
 ====================
 
 TASK
-`all-previous-year-answer/written-answers/bangla.md` ar `english.md` -er "Focus Writing" question-gulor answer
+`1. All-previous-year-answer/written-answers/bangla.md` ar `english.md` -er "Focus Writing" question-gulor answer
 COMPLETE REWRITE koro — `hand-note/recent-focus-writing/focus-writing.md`-er style-e.
 
 - Bangla file-er answer shob Bangla-te. English file-er answer shob English-e. Banglish kothao na.
@@ -229,5 +229,5 @@ STEP 10 — COMMIT
 - Claude / AI-er KONO reference thakbe na (Co-Authored-By dibe na).
 - Push koro.
 
-  git commit -m "all-previous-year-answer/written-answers/bangla.md" -m "Committed by Daihan"
+  git commit -m "1. All-previous-year-answer/written-answers/bangla.md" -m "Committed by Daihan"
   git push

@@ -1,7 +1,7 @@
 # Elaborate written-answers — progress tracker
 
 Resume file for the looped task: elaborate every answer in
-`all-previous-year-answer/written-answers/` (24 files, 3,500 questions).
+`1. All-previous-year-answer/written-answers/` (24 files, 3,500 questions).
 
 **Plan:** `~/.claude/plans/write-in-detailed-plan-starry-stearns.md`
 **Baseline commit:** `238df65`
@@ -345,7 +345,7 @@ ASCII state diagram **and** a transition table, which is what an examiner actual
 ### The deferred `compiler-and-toc.md` count desync is now fixed
 
 Fixed in its own commit, separately from the answer file, as the plan recommended. In
-`all-previous-year-question/written/compiler-and-toc.md` the single question under
+`2. All-previous-year-question/written/compiler-and-toc.md` the single question under
 `## Compiler Design & Theory of Computation` was missing its `1. ` prefix, so the counting regex
 `^\d+\.\s` never matched it and **four** things read 0 instead of 1: the heading count, the TOC
 row, the TOC anchor (`#compiler-design--theory-of-computation-0`) and the count report. The prefix

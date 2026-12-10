@@ -27,7 +27,7 @@ Python 3 only, nothing to install. Press Ctrl+C to stop.
 | `exams/*.json` | exams (questions, options, answer, explanation) + `index.json` list |
 | `tracker/results/*.json` | one file per attempt |
 | `configs/*.json` | recipe used to build an exam (topic quotas, seed, reviewed/excluded question ids) |
-| `scripts/build_exam.py` | builds `exams/<id>.json` from `all-previous-year-answer/mcq-answers/` |
+| `scripts/build_exam.py` | builds `exams/<id>.json` from `1. All-previous-year-answer/mcq-answers/` |
 | `ui.css` | the shared stylesheet (design tokens + components) |
 | `common.js` | shared JS helpers used by both pages |
 
