@@ -30,7 +30,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) File systems provide robust data security features, which are absent in DBMSs.
 
    answer: a — File systems primarily manage data in a hierarchical structure of files and directories, while DBMSs manage structured data with defined relationships.  
-   explanation: **Correct answer: (a).** A file system keeps data as separate files inside folders (a hierarchy of directories), while a DBMS keeps structured data together with the relationships and rules that connect it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a).** A file system keeps data as separate files inside folders (a hierarchy of directories), while a DBMS keeps structured data together with the relationships and rules that connect it.
 
    A *file system* is the part of the operating system that names files and puts them in folders. It knows where a file is, but it does not know what is inside it. If two files hold the same customer, the file system cannot see that.
 
@@ -53,6 +57,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Data independence | No | Yes |
    | Integrity constraints | Hard to enforce | Easy to enforce |
 
+   </details>
+
 2. **Redundancy is dangerous as it is a potential threat to data** *[nipu bhai mcq 324]*  
    (a) Integrity  
    (b) Consistency  
@@ -60,7 +66,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Both (a) and (b) above
 
    answer: d — Both (a) and (b) above  
-   explanation: **Correct answer: (d) Both (a) and (b).** Redundancy (keeping the same data in more than one place) threatens both data integrity and data consistency.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Both (a) and (b).** Redundancy (keeping the same data in more than one place) threatens both data integrity and data consistency.
 
    When the same fact is stored twice, someone must update both copies every time it changes. If one copy is updated and the other is forgotten, the two copies disagree. This is called *data inconsistency*. Once the data disagrees with itself, we can no longer trust it to be correct, so *data integrity* (accuracy and validity of the data) is also lost.
 
@@ -78,6 +88,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Some redundancy is added on purpose for speed; this is called *denormalization*.
    - Copies of the same data in many places = *data redundancy*; copies that do not match = *data inconsistency*.
 
+   </details>
+
 3. **Controlling redundancy in a database management system helps to** *[nipu bhai mcq 325]*  
    (a) Avoid duplication of effort.  
    (b) Avoid unnecessary wastage of storage space  
@@ -85,7 +97,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** When a DBMS controls redundancy, it saves repeated work, saves storage space and stops copies of data from disagreeing.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** When a DBMS controls redundancy, it saves repeated work, saves storage space and stops copies of data from disagreeing.
 
    *Redundancy* means the same data is stored more than once. In the old file-processing approach, each department kept its own files, so a customer's address might be stored five times. A DBMS keeps one shared copy (or a controlled number of copies), and every program uses it.
 
@@ -102,6 +118,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Disadvantages of the database approach: high cost of software and hardware, complexity, need for trained staff (DBA), single point of failure.
    - The process used to reduce redundancy in table design is **normalization**.
 
+   </details>
+
 4. **Which of the following is not usually part of the responsibilities of a database administrator?** *[nipu bhai mcq 325]*  
    (a) Approving structural changes to the database.  
    (b) Designing data entry screens.  
@@ -109,7 +127,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Issuing accounts to users and monitoring the performance of the system.
 
    answer: b — Designing data entry screens.  
-   explanation: **Correct answer: (b) Designing data entry screens.** Data entry screens are part of the front-end application, which is built by application programmers, not by the database administrator.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Designing data entry screens.** Data entry screens are part of the front-end application, which is built by application programmers, not by the database administrator.
 
    A *Database Administrator (DBA)* is the person who controls and looks after the whole database system. The DBA works on the database itself: its structure, its storage, its users and its safety. The screens that clerks use to type in data (forms, buttons, text boxes) belong to the application program that sits on top of the database. Designing them is the job of application developers or UI designers.
 
@@ -129,6 +151,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Performance monitoring and tuning.
    - Not DBA jobs: network maintenance, designing data entry screens, writing business application code.
 
+   </details>
+
 5. **A specific example where physical data independence would not hold is** *[nipu bhai mcq 325]*  
    (a) When data file is changed from an unordered file to a sorted file.  
    (b) When an additional access structure, (example, an index) is created for a relation.  
@@ -136,7 +160,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) When the user writes an application program to join tables.
 
    answer: d — When the user writes an application program to join tables.  
-   explanation: **Correct answer: (d).** Options (a), (b) and (c) are all changes to how data is *stored*, and physical data independence is exactly the promise that such changes do not affect programs. Option (d) is the only case that is not a storage change, so it is the intended answer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d).** Options (a), (b) and (c) are all changes to how data is *stored*, and physical data independence is exactly the promise that such changes do not affect programs. Option (d) is the only case that is not a storage change, so it is the intended answer.
 
    *Physical data independence* means we can change the internal (physical) schema — file organisation, indexes, storage devices, B-trees, hashing — without changing the conceptual schema or the application programs. The DBMS hides these details through the *logical-to-physical mapping*: it updates the mapping and the programs keep working.
 
@@ -160,6 +188,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Example change | New index, new file organisation, new storage device | Add or remove a column, split a table |
    | Difficulty | Easier to achieve | Harder to achieve |
 
+   </details>
+
 6. **Data Independency in DBMS is known as** *[nipu bhai mcq 325]*  
    (a) Data modeling  
    (b) Data hiding  
@@ -167,7 +197,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Data consistency
 
    answer: b — Data hiding  
-   explanation: **Correct answer: (b) Data hiding.** Data independence works by hiding how and where data is stored from users and programs, so in MCQ books it is also called *data hiding*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Data hiding.** Data independence works by hiding how and where data is stored from users and programs, so in MCQ books it is also called *data hiding*.
 
    *Data independence* is the ability to change the schema at one level of the database without having to change the schema at the next higher level. A program asks for "the salary of employee 101". It does not know whether the salary is in a sorted file, a hashed file or on a new disk. Those details are *hidden* from it by the DBMS. Because they are hidden, they can change freely — that is independence.
 
@@ -184,6 +218,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Three levels of abstraction: physical (internal), logical (conceptual), view (external).
    - Data independence is achieved through the **mappings** between these levels.
 
+   </details>
+
 7. **The database environment has all of the following components except** *[nipu bhai mcq 325], [nipu bhai mcq 738]*  
    (a) Users  
    (b) Separate files  
@@ -191,7 +227,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Database administration
 
    answer: b — Separate files  
-   explanation: **Correct answer: (b) Separate files.** A database environment is built around one shared database; separate, unconnected files belong to the older file-processing approach that databases replaced.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Separate files.** A database environment is built around one shared database; separate, unconnected files belong to the older file-processing approach that databases replaced.
 
    A *database environment* is the whole set-up in which a database is used. Its main parts are the **users** (end users, programmers, analysts), the **database** (the shared, integrated collection of data), the **DBMS** software that manages it, the **application programs**, and the **database administration** (the DBA who controls it). Textbooks also list hardware, software, data, people and procedures.
 
@@ -210,6 +250,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Types of database users: naive (end) users, application programmers, sophisticated users, DBA.
    - File-processing system problems: redundancy, inconsistency, difficult data access, isolated data, integrity problems, poor security, concurrent-access problems.
 
+   </details>
+
 8. **The way a particular application views the data from the database that the application uses is a** *[nipu bhai mcq 325]*  
    (a) Module  
    (b) Relational  
@@ -217,7 +259,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Subschema
 
    answer: d — Subschema  
-   explanation: **Correct answer: (d) Subschema.** A subschema is the part of the database structure that one particular application program is allowed to see and use.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Subschema.** A subschema is the part of the database structure that one particular application program is allowed to see and use.
 
    The *schema* is the full description of the whole database: all record types, fields and relationships. Most applications need only a small part of it. A payroll program needs employee and salary data, but not the inventory tables. So the DBA defines a *subschema* for it: a subset of the schema, written for that program. At run time, the DBMS lets the program see only what is in its subschema. This keeps programs simple and protects the rest of the data.
 
@@ -235,6 +281,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - External schema = user view; conceptual schema = whole logical structure; internal schema = physical storage.
    - A database has one conceptual schema and one internal schema, but can have many external schemas (subschemas).
 
+   </details>
+
 9. **A data dictionary doesn't provide information about** *[nipu bhai mcq 325]*  
    (a) Where data is located  
    (b) The size of the disk storage disk  
@@ -242,7 +290,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) How the data is used.
 
    answer: b — The size of the disk storage disk  
-   explanation: **Correct answer: (b) The size of the disk storage disk.** A data dictionary describes the data (its names, types, location, owner and use); it does not record the hardware size of the disk.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) The size of the disk storage disk.** A data dictionary describes the data (its names, types, location, owner and use); it does not record the hardware size of the disk.
 
    A *data dictionary* is a central store of *metadata* — data about data. For every data item it records things such as: its name, its type and size (for example `CHAR(30)`), its format, where it is stored (which table or file), who owns it or is responsible for it, which programs and users use it, its constraints, and its relationships with other items. DBAs, designers and the DBMS itself read the dictionary to understand the database.
 
@@ -259,6 +311,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Two kinds: **active** (integrated, updated automatically by the DBMS) and **passive** (stand-alone, updated by hand).
    - It stores field names, data types, sizes, formats, constraints, indexes, users and access rights.
 
+   </details>
+
 10. **The database administrator is, in effect, the coordinator between the — and the —** *[nipu bhai mcq 325]*  
    (a) DBMS; database  
    (b) Application program; database  
@@ -266,7 +320,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Application programs; users
 
    answer: c — Database; users  
-   explanation: **Correct answer: (c) Database; users.** The DBA stands between the database and its users: he or she turns users' needs into database structures and controls who may use what.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Database; users.** The DBA stands between the database and its users: he or she turns users' needs into database structures and controls who may use what.
 
    A *Database Administrator (DBA)* is the person (or team) with central control over the database. On one side are the users — managers, clerks, programmers — each with their own data needs. On the other side is the database — its schema, storage and security. The DBA listens to the users, decides how the data should be organised, grants access rights, and keeps the database fast and safe for everyone. In this sense the DBA is the *coordinator* between the database and the users.
 
@@ -280,6 +338,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - DBA duties: schema definition, storage structure and access method definition, schema and physical changes, granting authorization, routine maintenance (backup, disk space, upgrades), performance tuning.
    - The DBA uses **DDL** to define the schema and **DCL** (GRANT, REVOKE) to control access.
 
+   </details>
+
 11. **Which of the following is not an advantage of the database approach?** *[nipu bhai mcq 326]*  
    (a) Elimination of the data redundancy  
    (b) Ability to associate related data  
@@ -287,7 +347,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above are advantages
 
    answer: d — All of the above are advantages  
-   explanation: **Correct answer: (d) All of the above are advantages.** Removing redundancy, linking related data and improving security are all real advantages of the database approach, so none of (a)–(c) is "not an advantage".
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above are advantages.** Removing redundancy, linking related data and improving security are all real advantages of the database approach, so none of (a)–(c) is "not an advantage".
 
    The *database approach* stores an organisation's data in one integrated database managed by a DBMS, instead of in separate files owned by each department.
    - **Elimination (control) of redundancy** — one shared copy instead of many copies.
@@ -310,6 +374,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Backup and recovery | Performance overhead for small, simple jobs |
    | Data independence | |
 
+   </details>
+
 12. **What does the data dictionary identify?** *[nipu bhai mcq 326]*  
    (a) Field names  
    (b) Field types  
@@ -317,7 +383,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** A data dictionary records each field's name, its type and its format (along with size, constraints and more).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** A data dictionary records each field's name, its type and its format (along with size, constraints and more).
 
    A *data dictionary* holds *metadata*, which means data that describes other data. For each field (column) in the database it usually stores:
    - the **field name** (for example `emp_name`),
@@ -337,6 +407,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - **Passive** dictionary: separate from the DBMS and updated manually.
    - It does **not** store the actual data values (the employees' real names) and does not store hardware facts like disk capacity.
 
+   </details>
+
 13. **Which is one function of a database management system (DBMS)?** *[nipu bhai mcq 326]*  
    (a) Ensuring usability  
    (b) Identifying what a user needs  
@@ -344,7 +416,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Preventing errors arising, while enabling multiple, simultaneous users
 
    answer: d — Preventing errors arising, while enabling multiple, simultaneous users  
-   explanation: **Correct answer: (d) Preventing errors arising, while enabling multiple, simultaneous users.** A DBMS lets many users work on the same data at the same time and makes sure their work does not corrupt the data.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Preventing errors arising, while enabling multiple, simultaneous users.** A DBMS lets many users work on the same data at the same time and makes sure their work does not corrupt the data.
 
    When two users change the same record at the same moment, problems can happen: one update can be lost, or a user can read half-finished data. A DBMS prevents this with *concurrency control* — rules such as locking that decide which transaction may use a data item and when. It also supports *transactions*, which follow the ACID properties (Atomicity, Consistency, Isolation, Durability), and *recovery*, which repairs the database after a crash. These are core jobs of the DBMS software itself.
 
@@ -362,6 +438,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Security and authorization.
    - Integrity enforcement (constraints) and a data dictionary.
 
+   </details>
+
 14. **Which of the following best describes the internal level of the ANSI/SPARC three level architecture?** *[nipu bhai mcq 326]*  
    (a) The internal level is concerned with the layout of records and their locations within disk blocks.  
    (b) The internal level is concerned with the data as seen by individuals internal to the enterprise.  
@@ -369,7 +447,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) The internal level provides a conceptual view of the data structure.
 
    answer: a — The internal level is concerned with the layout of records and their locations within disk blocks.  
-   explanation: **Correct answer: (a).** The internal level of the ANSI/SPARC architecture describes how data is physically stored — the layout of records and where they are placed in disk blocks.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a).** The internal level of the ANSI/SPARC architecture describes how data is physically stored — the layout of records and where they are placed in disk blocks.
 
    The *ANSI/SPARC three-level architecture* (1975) splits a database into three levels so that users are separated from storage details:
    - **External level** — how each user or program sees the data (views).
@@ -395,6 +477,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - External/conceptual mapping gives **logical** data independence.
    - Conceptual/internal mapping gives **physical** data independence.
 
+   </details>
+
 15. **Manager's salary details are hidden from the employee. This is** *[nipu bhai mcq 330]*  
    (a) Conceptual level data hiding  
    (b) Physical level data hiding  
@@ -402,7 +486,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above
 
    answer: c — External level data hiding  
-   explanation: **Correct answer: (c) External level data hiding.** Hiding the manager's salary from an employee is done by giving the employee a view that leaves that data out, and views belong to the external level.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) External level data hiding.** Hiding the manager's salary from an employee is done by giving the employee a view that leaves that data out, and views belong to the external level.
 
    The *external level* (view level) is the highest level of the three-level architecture. It decides *which part* of the database each user can see. The DBA can create a view for ordinary employees that shows names and departments but not the manager's salary. The salary still exists in the database (conceptual level) and on disk (physical level); it is simply hidden from that user's view. This is how views support security.
 
@@ -417,6 +505,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Physical level = how data is stored: files, indexes, blocks on disk.
    - In SQL a user view is made with `CREATE VIEW`, and access is controlled with `GRANT` / `REVOKE`.
 
+   </details>
+
 16. **____ is a database management system which supports multiple users concurrently.** *[nipu bhai mcq 368], [nipu bhai mcq clouditorg exam]*  
    (a) distributed database system  
    (b) multiuser database system  
@@ -424,7 +514,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) centralized database system
 
    answer: b — multiuser database system  
-   explanation: **Correct answer: (b) multiuser database system.** A multiuser database system lets many users read and change the same database at the same time.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) multiuser database system.** A multiuser database system lets many users read and change the same database at the same time.
 
    Databases are often grouped by **how many users** they support at once:
    - A *single-user* system allows only one user at a time. It is used on personal computers, for example a small Microsoft Access file.
@@ -446,6 +540,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Data model | Hierarchical, network, relational, object-oriented |
    | Purpose | General-purpose, special-purpose |
 
+   </details>
+
 17. **What is the main limitation of hierarchical Databases?** *[nipu bhai mcq 371]*  
    (a) Limited capacity (unable to hold much data)  
    (b) Limited flexibility in accessing data  
@@ -453,7 +549,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) The performance of the database is poor
 
    answer: b — Limited flexibility in accessing data  
-   explanation: **Correct answer: (b) Limited flexibility in accessing data.** In a hierarchical database, data can only be reached by following the fixed parent-to-child paths of a tree, so queries that do not follow those paths are hard.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Limited flexibility in accessing data.** In a hierarchical database, data can only be reached by following the fixed parent-to-child paths of a tree, so queries that do not follow those paths are hard.
 
    The *hierarchical model* stores data as a tree. The top record is the *root*. Each record (node) can have many children but **only one parent**, so every relationship is one-to-many. To find a record you start at the root and walk down a predefined path.
 
@@ -475,6 +575,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Network | Graph | Many-to-many (many parents) | IDMS (CODASYL) |
    | Relational | Tables | Any, via keys | Oracle, MySQL |
 
+   </details>
+
 18. **Initial queries from users are translated into a ____ database language such as SQL.** *[nipu bhai mcq 372]*  
    (a) Low-level  
    (b) Medium-level  
@@ -482,7 +584,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None
 
    answer: c — High-level  
-   explanation: **Correct answer: (c) High-level.** Users write their queries in a high-level database language such as SQL; the DBMS then translates them into low-level steps it can run.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) High-level.** Users write their queries in a high-level database language such as SQL; the DBMS then translates them into low-level steps it can run.
 
    A *high-level* (or *declarative*) language lets the user say **what** data is wanted, not **how** to find it. For example:
 
@@ -503,6 +609,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Steps of query processing: parsing and translation → optimization → evaluation (execution).
    - The internal form after translation is usually a relational algebra expression or a query tree.
 
+   </details>
+
 19. **Which of the following is not a function of DBA?** *[nipu bhai mcq 372]*  
    (a) Network maintenance  
    (b) Routine maintenance  
@@ -510,7 +618,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Data access through authorization
 
    answer: a — Network maintenance  
-   explanation: **Correct answer: (a) Network maintenance.** Looking after the computer network is the job of the network administrator, not the database administrator.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Network maintenance.** Looking after the computer network is the job of the network administrator, not the database administrator.
 
    A *Database Administrator (DBA)* is responsible for the database and the DBMS. The DBA decides how data is structured, who may use it, how it is stored, and how it is protected and recovered. The network (routers, switches, cables, IP settings) is a separate area handled by network administrators.
 
@@ -528,6 +640,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    Not DBA functions: network maintenance, designing data-entry screens, writing business application programs.
 
+   </details>
+
 20. **Copies of same data at multiple places is** *[nipu bhai mcq clouditorg exam]*  
    (a) Data Repository  
    (b) Data Inconsistency  
@@ -535,7 +649,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Data Redundancy
 
    answer: d — Data Redundancy  
-   explanation: **Correct answer: (d) Data Redundancy.** Keeping copies of the same data in several places is called *data redundancy*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Data Redundancy.** Keeping copies of the same data in several places is called *data redundancy*.
 
    *Redundancy* means "more than needed". If a customer's address is stored in the Sales file, the Billing file and the Delivery file, the same fact is stored three times. This wastes space and creates a risk: if the address changes in one file only, the copies no longer match.
 
@@ -550,6 +668,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - **Normalization** removes redundancy; **denormalization** adds some back on purpose for faster reads.
    - A DBMS gives **controlled** redundancy, not zero redundancy (some copies, such as backups and replicas, are useful).
 
+   </details>
+
 21. **Data about data is** *[nipu bhai mcq clouditorg exam]*  
    (a) Directory  
    (b) Sub Data  
@@ -557,7 +677,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Meta Data
 
    answer: d — Meta Data  
-   explanation: **Correct answer: (d) Meta Data.** *Metadata* means "data about data" — information that describes other data.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Meta Data.** *Metadata* means "data about data" — information that describes other data.
 
    Example: in a table `Student(roll INT, name VARCHAR(40))`, the actual rows such as `(101, 'Rahim')` are data. The facts that there is a column called `name`, that its type is `VARCHAR(40)`, and that `roll` is the primary key are metadata. In a DBMS, metadata is stored in the *data dictionary* (also called the *system catalog*).
 
@@ -571,6 +695,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Types of metadata: **descriptive** (title, author), **structural** (how parts are organised), **administrative** (creation date, access rights).
    - Data = raw facts; information = processed, meaningful data; metadata = data about data.
 
+   </details>
+
 22. **Database Management Query language is generally designed for _____** *[nipu bhai mcq clouditorg exam]*  
    (a) Support end-users using English-like commands  
    (b) Specifying database structure  
@@ -578,7 +704,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** A database query language such as SQL is designed to serve end users with English-like commands, to define the database structure, and to support the building of application programs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** A database query language such as SQL is designed to serve end users with English-like commands, to define the database structure, and to support the building of application programs.
 
    A *query language* is the language used to talk to a DBMS. SQL, the standard one, covers several jobs:
    - **English-like commands for end users** — `SELECT name FROM Student WHERE dept = 'CSE';` reads almost like a sentence, so non-programmers can learn it.
@@ -600,6 +730,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | DCL | Control access | GRANT, REVOKE |
    | TCL | Control transactions | COMMIT, ROLLBACK, SAVEPOINT |
 
+   </details>
+
 23. **Used for creating relation structure and deleting relation** *[nipu bhai mcq clouditorg exam]*  
    (a) DML  
    (b) Query  
@@ -607,7 +739,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) DDL
 
    answer: d — DDL  
-   explanation: **Correct answer: (d) DDL.** The *Data Definition Language* (DDL) is used to create, change and delete the structure of relations (tables).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) DDL.** The *Data Definition Language* (DDL) is used to create, change and delete the structure of relations (tables).
 
    A *relation* is a table. Its structure — its name, its columns and their types, its keys — is defined with DDL commands:
 
@@ -632,6 +768,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - DDL commands are **auto-committed** in most DBMSs (they cannot be rolled back).
    - `DROP` removes structure and data; `TRUNCATE` removes all rows but keeps the structure; `DELETE` (DML) removes chosen rows and can be rolled back.
 
+   </details>
+
 24. **DBMS is a type of _____ software** *[nipu bhai mcq clouditorg exam]*  
    (a) System software  
    (b) Application software  
@@ -639,7 +777,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Both A and C
 
    answer: a — System software  
-   explanation: **Correct answer: (a) System software.** In most textbooks and exam keys, a DBMS is classed as system software because it manages a basic computer resource — data — and provides services to other programs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) System software.** In most textbooks and exam keys, a DBMS is classed as system software because it manages a basic computer resource — data — and provides services to other programs.
 
    *System software* runs and manages the computer and gives a platform on which other programs work; examples are the operating system, compilers and utilities. *Application software* does a specific task for the end user, such as a word processor or a payroll program.
 
@@ -657,6 +799,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Examples: Oracle, MySQL, PostgreSQL, SQL Server, DB2, MS Access.
    - DBMS + database = **database system**.
 
+   </details>
+
 25. **Ability to query/insert/delete/modify tuples is provided by** *[nipu bhai mcq clouditorg exam]*  
    (a) DML  
    (b) DDL  
@@ -664,7 +808,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Relational Schema
 
    answer: a — DML  
-   explanation: **Correct answer: (a) DML.** The *Data Manipulation Language* (DML) gives the ability to query, insert, delete and modify tuples (rows).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) DML.** The *Data Manipulation Language* (DML) gives the ability to query, insert, delete and modify tuples (rows).
 
    A *tuple* is one row of a relation (table). DML is the part of a database language that works on these rows, not on the table structure:
 
@@ -687,6 +835,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - DML changes can be undone with `ROLLBACK` until a `COMMIT`.
    - The part of DML used only for retrieval is called the **query language**.
 
+   </details>
+
 26. **DBA refers to** *[nipu bhai mcq clouditorg exam]*  
    (a) Data Bank Administrator  
    (b) Database Administrator  
@@ -694,7 +844,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above
 
    answer: b — Database Administrator  
-   explanation: **Correct answer: (b) Database Administrator.** DBA stands for **Database Administrator**, the person who has central control over the database and the DBMS.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Database Administrator.** DBA stands for **Database Administrator**, the person who has central control over the database and the DBMS.
 
    The DBA defines the schema, chooses storage structures and indexes, grants access rights to users, takes backups, recovers the database after failures and tunes its performance.
 
@@ -713,6 +867,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Application programmer | Writes programs that use the database |
    | End user | Uses the database through applications or queries |
 
+   </details>
+
 27. **Purpose of DML** *[nipu bhai mcq clouditorg exam]*  
    (a) Addition of new structure  
    (b) Manipulation and processing of database data  
@@ -720,7 +876,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: b — Manipulation and processing of database data  
-   explanation: **Correct answer: (b) Manipulation and processing of database data.** DML (Data Manipulation Language) is used to work with the data stored inside tables — to retrieve, insert, update and delete it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Manipulation and processing of database data.** DML (Data Manipulation Language) is used to work with the data stored inside tables — to retrieve, insert, update and delete it.
 
    DML does not touch the structure of the database. It works on the *instance* — the actual data present at a moment. Typical DML statements are `SELECT`, `INSERT`, `UPDATE` and `DELETE`. Example:
 
@@ -739,6 +899,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - DCL = GRANT, REVOKE; TCL = COMMIT, ROLLBACK, SAVEPOINT.
    - DML changes can be rolled back; DDL changes are usually auto-committed.
 
+   </details>
+
 28. **The term Data refers to** *[nipu bhai mcq clouditorg exam]*  
    (a) Electronic representation of information  
    (b) Basic information  
@@ -746,7 +908,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Both A and C
 
    answer: c — Raw facts and figures  
-   explanation: **Correct answer: (c) Raw facts and figures.** *Data* means raw, unprocessed facts and figures — numbers, words, symbols — that have no meaning on their own until they are processed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Raw facts and figures.** *Data* means raw, unprocessed facts and figures — numbers, words, symbols — that have no meaning on their own until they are processed.
 
    Example: `85, 72, 91` are just numbers (data). When we process them and say "Rahim's average mark is 82.7", we get *information* — processed data that has meaning and helps in decision making.
 
@@ -767,6 +933,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - The smallest unit of data in a file/database hierarchy: bit → byte → field → record → file → database.
 
+   </details>
+
 29. **Used in application programs to request data from DBMS** *[nipu bhai mcq clouditorg exam]*  
    (a) Data Manipulation Language  
    (b) Data Definition Language  
@@ -774,7 +942,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: a — Data Manipulation Language  
-   explanation: **Correct answer: (a) Data Manipulation Language.** Application programs ask the DBMS for data by sending DML statements such as `SELECT`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Data Manipulation Language.** Application programs ask the DBMS for data by sending DML statements such as `SELECT`.
 
    A program — for example, a banking app written in Java — does not read the database files itself. It sends DML requests to the DBMS, often by *embedding* SQL inside the program code:
 
@@ -794,6 +966,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - APIs such as **ODBC** and **JDBC** let programs send SQL to a DBMS.
    - The DML part used only for retrieval is called the **query language**.
 
+   </details>
+
 30. **DBMS can be considered as a collection of _____ enabling create/maintain database** *[nipu bhai mcq clouditorg exam]*  
    (a) Translators  
    (b) Programs  
@@ -801,7 +975,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Language activity
 
    answer: b — Programs  
-   explanation: **Correct answer: (b) Programs.** A DBMS is a collection of interrelated **programs** (software) that let users create, maintain and use a database.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Programs.** A DBMS is a collection of interrelated **programs** (software) that let users create, maintain and use a database.
 
    The standard textbook definition: *a database management system is a collection of interrelated data and a set of programs to access those data.* These programs include the query processor, the storage manager, the transaction manager, the buffer manager and utilities for backup and loading. Together they let users define the database (DDL), put data in it, query and change it (DML), and keep it safe.
 
@@ -817,6 +995,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Main DBMS components: query processor (DDL interpreter, DML compiler, query evaluation engine) and storage manager (authorization and integrity manager, transaction manager, file manager, buffer manager).
    - Examples of DBMS: Oracle, MySQL, PostgreSQL, SQL Server, IBM DB2, MS Access.
 
+   </details>
+
 31. **Collection of information stored in DB at a specific time is** *[nipu bhai mcq clouditorg exam]*  
    (a) Independence  
    (b) Instance of database  
@@ -824,7 +1004,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Data domain
 
    answer: b — Instance of database  
-   explanation: **Correct answer: (b) Instance of database.** The data stored in a database at one particular moment is called an *instance* (also called a *database state* or *snapshot*).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Instance of database.** The data stored in a database at one particular moment is called an *instance* (also called a *database state* or *snapshot*).
 
    A database has two sides. The **schema** is the design: table names, column names, data types and constraints. It is planned once and changes rarely. The **instance** is the actual data sitting in those tables right now. Every INSERT, UPDATE or DELETE creates a new instance, but the schema stays the same. A simple way to remember it: the schema is like the empty form, and the instance is the form filled in with today's values.
 
@@ -845,6 +1029,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Schema = **intension**, instance = **extension**.
    - A schema is defined with DDL; an instance is changed with DML.
 
+   </details>
+
 32. **Data independence refers to** *[nipu bhai mcq clouditorg exam]*  
    (a) Data defined separately from programs  
    (b) Program independence from logical attributes  
@@ -852,7 +1038,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Both B and C
 
    answer: d — Both B and C  
-   explanation: **Correct answer: (d) Both B and C.** Data independence means application programs do not depend on how the data is logically arranged (logical data independence) or on how it is physically stored (physical data independence).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Both B and C.** Data independence means application programs do not depend on how the data is logically arranged (logical data independence) or on how it is physically stored (physical data independence).
 
    Data independence is the ability to change the schema at one level of the database without having to change the schema at the next higher level, and so without rewriting the programs that use the data. It comes from the three-schema (ANSI/SPARC) architecture, where *mappings* connect the levels and absorb the change.
 
@@ -871,6 +1061,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Physical independence lies between the conceptual and internal levels; logical independence lies between the external and conceptual levels.
    - A file-processing system has almost no data independence, so a change in file format forces a change in the programs.
 
+   </details>
+
 33. **Total view of database content is** *[nipu bhai mcq clouditorg exam]*  
    (a) Conceptual view  
    (b) Physical view  
@@ -878,7 +1070,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) External view
 
    answer: a — Conceptual view  
-   explanation: **Correct answer: (a) Conceptual view.** The conceptual view (conceptual level) shows the whole logical content of the database — all entities, attributes, relationships and constraints — for the entire organization.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Conceptual view.** The conceptual view (conceptual level) shows the whole logical content of the database — all entities, attributes, relationships and constraints — for the entire organization.
 
    In the three-level (ANSI/SPARC) architecture, each level gives a different view of the same data. The **conceptual view** is the "total" or "community" view. It says *what* data is stored and how the pieces relate, but hides *how* it is stored on disk. The database administrator (DBA) designs it. There is only one conceptual view per database.
 
@@ -897,6 +1093,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - External ↔ conceptual mapping gives **logical** data independence.
    - Conceptual ↔ internal mapping gives **physical** data independence.
 
+   </details>
+
 34. **Which file organization requires overflow blocks?** *[nipu bhai mcq 363]*  
    (a) Heap  
    (b) Sequential  
@@ -904,7 +1102,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Indexed
 
    answer: b — Sequential  
-   explanation: **Correct answer: (b) Sequential.** In a sequential file, records are kept sorted by a search key. When a new record arrives and there is no free space at its correct sorted position, it is put into an **overflow block** and linked in with a pointer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Sequential.** In a sequential file, records are kept sorted by a search key. When a new record arrives and there is no free space at its correct sorted position, it is put into an **overflow block** and linked in with a pointer.
 
    A sequential file stores records one after another in the order of a *search key* (for example, roll number). To keep this order, insertion follows these steps (as described in Silberschatz, *Database System Concepts*):
 
@@ -925,6 +1127,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Hash file → bucket address = h(key); full bucket → overflow bucket chain.
    - Indexed sequential (ISAM) → prime area + index + overflow area.
 
+   </details>
+
 35. **Choose the correct statements:** *[nipu bhai mcq 363]*  
    (a) For fixed length records unspanned organization is preferred.  
    (b) For variable length records unspanned organization is preferred.  
@@ -932,7 +1136,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above
 
    answer: a — For fixed length records unspanned organization is preferred.  
-   explanation: **Correct answer: (a) For fixed length records unspanned organization is preferred.** With fixed-length records, an unspanned layout keeps each record wholly inside one block, so every record starts at a known position and is easy to find.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) For fixed length records unspanned organization is preferred.** With fixed-length records, an unspanned layout keeps each record wholly inside one block, so every record starts at a known position and is easy to find.
 
    Records are stored inside disk *blocks*. There are two ways to place them:
 
@@ -952,6 +1160,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Variable-length → spanned is preferred to cut wasted space.
    - Blocking factor (unspanned) = $\lfloor B/R \rfloor$; unused space per block = $B - bfr \times R$.
 
+   </details>
+
 36. **Which of the following is not a file operation?** *[nipu bhai mcq 363]*  
    (a) Find Next  
    (b) Find  
@@ -959,7 +1169,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of these
 
    answer: d — None of these  
-   explanation: **Correct answer: (d) None of these.** Find, Find Next and Reset are all standard operations on a file, as listed in Elmasri and Navathe's *Fundamentals of Database Systems*. So there is no option that is "not a file operation".
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) None of these.** Find, Find Next and Reset are all standard operations on a file, as listed in Elmasri and Navathe's *Fundamentals of Database Systems*. So there is no option that is "not a file operation".
 
    A program works on a file through a small set of operations. Most of them work on one record at a time, using a *file pointer* that marks the *current record*:
 
@@ -982,6 +1196,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - **Scan** = Find + FindNext + Read combined: returns the first record after Open/Reset, otherwise the next one.
    - Open and Close work on the whole file, not on a record.
 
+   </details>
+
 37. **Index sequential file is made of all of these except** *[nipu bhai mcq 363]*  
    (a) Primary data storage area  
    (b) Overflow area  
@@ -989,7 +1205,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Address of prime data track
 
    answer: d — Address of prime data track  
-   explanation: **Correct answer: (d) Address of prime data track.** An indexed sequential file has three main parts: the prime (primary) data area, the overflow area and a hierarchy of indices. The address of a prime data track is just a value stored *inside* an index entry, not a separate part of the file.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Address of prime data track.** An indexed sequential file has three main parts: the prime (primary) data area, the overflow area and a hierarchy of indices. The address of a prime data track is just a value stored *inside* an index entry, not a separate part of the file.
 
    An **indexed sequential file** (ISAM, Indexed Sequential Access Method) keeps records sorted by key, like a sequential file, but also builds an index so a record can be reached directly. It is made of:
 
@@ -1010,6 +1230,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A **B+ tree** index is the dynamic replacement for ISAM; it rebalances itself on insert/delete.
    - ISAM index levels: master index → cylinder index → track index → data.
 
+   </details>
+
 38. **In Sequential File Organization using the Pile File Method, how are new records inserted?** *[nipu bhai mcq 375]*  
    (a) In sorted order based on primary key  
    (b) At the beginning of the file  
@@ -1017,7 +1239,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) At the end of the file
 
    answer: d — At the end of the file  
-   explanation: **Correct answer: (d) At the end of the file.** In the pile file method, records are stored one after another in the order they arrive, so every new record is simply appended at the end of the file.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) At the end of the file.** In the pile file method, records are stored one after another in the order they arrive, so every new record is simply appended at the end of the file.
 
    **Sequential file organization** stores records one after the other. GeeksforGeeks describes two ways to do this:
 
@@ -1043,6 +1269,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Sequential files suit **magnetic tape** and batch jobs that read every record (for example, payroll).
 
+   </details>
+
 39. **In Heap File Organization, where is a new record inserted if the last block is full?** *[nipu bhai mcq 376]*  
    (a) In a block determined by hashing  
    (b) It’s discarded  
@@ -1050,7 +1278,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Always in block 0
 
    answer: c — In any available block chosen by DBMS  
-   explanation: **Correct answer: (c) In any available block chosen by DBMS.** In a heap file there is no ordering, so if the last data block is full, the DBMS simply stores the new record in some other block that has free space. It does not have to be the next block.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) In any available block chosen by DBMS.** In a heap file there is no ordering, so if the last data block is full, the DBMS simply stores the new record in some other block that has free space. It does not have to be the next block.
 
    **Heap file organization** is the simplest way to store records. Records are placed in data blocks with **no sorting and no key-based placement**. Normally a new record goes to the end of the file. If that last block is full, the DBMS finds any block with free space and puts the record there. Managing where records go is entirely the DBMS's job.
 
@@ -1070,6 +1302,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Good for **bulk loading** data and for small tables.
    - Deleting leaves empty gaps, so a heap file needs periodic reorganization.
 
+   </details>
+
 40. **The physical locations of a record is determined by a mathematical formula that transforms file key into a record location in a-** *[nipu bhai mcq 376]*  
    (a) Heap file  
    (b) Hashed file  
@@ -1077,7 +1311,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None
 
    answer: b — Hashed file  
-   explanation: **Correct answer: (b) Hashed file.** In a hashed (hash) file, a mathematical formula called a *hash function* takes the record's key and turns it directly into the address of the block (bucket) where the record is stored.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Hashed file.** In a hashed (hash) file, a mathematical formula called a *hash function* takes the record's key and turns it directly into the address of the block (bucket) where the record is stored.
 
    In **hash file organization**, each record has a *hash key* (usually the primary key). The hash function h(key) calculates a **bucket address**, and the record is stored in that bucket. To find a record later, the DBMS applies the same function to the key and goes straight to that bucket — no scan and no index lookup. A simple example is h(key) = key mod number_of_buckets.
 
@@ -1095,6 +1333,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - **Collision** = two keys map to the same bucket; handled by overflow chaining or open addressing.
    - **Static hashing**: fixed number of buckets. **Dynamic hashing** (extendible, linear hashing): buckets grow and shrink with the data.
 
+   </details>
+
 41. **What is a cluster key in clustered file organization?** *[nipu bhai mcq 376]*  
    (a) A temporary table name  
    (b) A foreign key from a secondary table only  
@@ -1102,7 +1342,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) A unique index assigned randomly
 
    answer: c — A shared field like foreign key used to group related records  
-   explanation: **Correct answer: (c) A shared field like foreign key used to group related records.** In a cluster file, records from two or more related tables are stored together, and the column they share (for example DEP_ID) is the *cluster key* that groups them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) A shared field like foreign key used to group related records.** In a cluster file, records from two or more related tables are stored together, and the column they share (for example DEP_ID) is the *cluster key* that groups them.
 
    **Cluster file organization** is used when two tables are often joined on the same condition. Instead of keeping EMPLOYEE and DEPARTMENT in separate files, the DBMS stores each department's row next to the rows of the employees who work in it. The common column on which the tables are joined — here DEP_ID, which is a primary key in DEPARTMENT and a foreign key in EMPLOYEE — is called the **cluster key**. Because related rows sit in the same block, a join needs fewer disk reads.
 
@@ -1120,6 +1364,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Good for frequent **joins** on the same column and for 1:M relationships.
    - Bad when the cluster key changes often or when the tables are mostly used separately.
 
+   </details>
+
 42. **Each data file has a _____ describing how data is stored** *[nipu bhai mcq clouditorg exam]*  
    (a) File structure  
    (b) Records  
@@ -1127,7 +1373,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Database
 
    answer: a — File structure  
-   explanation: **Correct answer: (a) File structure.** Every data file has a file structure: a fixed description of how its data is arranged — which fields each record has, their order, their size and their type.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) File structure.** Every data file has a file structure: a fixed description of how its data is arranged — which fields each record has, their order, their size and their type.
 
    The **file structure** (also called the record format or file layout) is what lets a program read a file correctly. It tells the program, for example, that each record is 60 bytes: the first 10 bytes are the student ID, the next 40 bytes are the name, and the last 10 bytes are the date of birth. Without it, the stored bytes would have no meaning. In a DBMS, this description is kept as metadata in the data dictionary.
 
@@ -1141,6 +1391,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Field = one attribute (column); record = one row; file = a collection of related records.
    - **Fixed-length** records make the file structure simple; **variable-length** records need separators or length prefixes.
 
+   </details>
+
 43. **A file is basically a collection of related _____** *[nipu bhai mcq clouditorg exam]*  
    (a) Rows and Columns  
    (b) Fields  
@@ -1148,7 +1400,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Records
 
    answer: d — Records  
-   explanation: **Correct answer: (d) Records.** A file is a collection of related records, such as all student records of a university.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Records.** A file is a collection of related records, such as all student records of a university.
 
    In the traditional data hierarchy, small units build bigger units. Characters make up **fields** (one data item, like "Name"). Related fields make up a **record** (all the data about one student). Related records make up a **file** (data about all students). Related files make up a **database**.
 
@@ -1168,6 +1424,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - In relational terms: field = attribute (column), record = tuple (row), file = relation (table).
 
+   </details>
+
 44. **ODBC stands for** *[nipu bhai mcq 737]*  
    (a) Object Database Connectivity.  
    (b) Oral Database Connectivity.  
@@ -1175,7 +1433,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Open Database Connectivity.
 
    answer: d — Open Database Connectivity.  
-   explanation: **Correct answer: (d) Open Database Connectivity.** ODBC is a standard API (Application Programming Interface) created by Microsoft that lets one application talk to many different database systems through a driver.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Open Database Connectivity.** ODBC is a standard API (Application Programming Interface) created by Microsoft that lets one application talk to many different database systems through a driver.
 
    An application calls standard ODBC functions. An **ODBC driver** for the chosen DBMS (MySQL, Oracle, SQL Server, and so on) translates these calls into the commands that DBMS understands. So the same program can work with a different database just by changing the driver, without being rewritten.
 
@@ -1188,6 +1450,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - **OLE DB** and **ADO** are other Microsoft data-access technologies.
    - **DSN** = Data Source Name, the saved connection settings used by ODBC.
 
+   </details>
+
 45. **A logical schema** *[nipu bhai mcq 737]*  
    (a) is the entire database.  
    (b) is a standard way of organising information into accessible parts.  
@@ -1195,7 +1459,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) both (A) and (c)
 
    answer: a — is the entire database.  
-   explanation: **Correct answer: (a) is the entire database.** A logical schema is the complete logical design of the whole database — every table, column, key and relationship — so in this MCQ it is described as "the entire database". (Some answer sites pick (b); the usual key is (a).)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) is the entire database.** A logical schema is the complete logical design of the whole database — every table, column, key and relationship — so in this MCQ it is described as "the entire database". (Some answer sites pick (b); the usual key is (a).)
 
    A **schema** is the overall description of a database. It can be written at different levels:
 
@@ -1218,6 +1486,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - A database has many external schemas but only **one** logical and **one** physical schema.
 
+   </details>
+
 46. **Architecture of the database can be viewed as** *[nipu bhai mcq 737]*  
    (a) two levels.  
    (b) four levels.  
@@ -1225,7 +1495,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) one level.
 
    answer: c — three levels.  
-   explanation: **Correct answer: (c) three levels.** The standard ANSI/SPARC architecture divides a database into three levels: external, conceptual and internal.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) three levels.** The standard ANSI/SPARC architecture divides a database into three levels: external, conceptual and internal.
 
    The **three-schema architecture** separates what users see from how data is stored, so each part can change without breaking the others.
 
@@ -1249,6 +1523,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Conceptual ↔ internal mapping → **physical** data independence (easier).
    - Do not mix up the three-*schema* architecture with **1-tier, 2-tier and 3-tier** application architectures.
 
+   </details>
+
 47. **Which one of the following statements is false?** *[nipu bhai mcq 739]*  
    (a) The data dictionary is normally maintained by the database administrator.  
    (b) Data elements in the database can be modified by changing the data dictionary.  
@@ -1256,7 +1532,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) A data dictionary is a tool used exclusively by the database administrator.
 
    answer: b — Data elements in the database can be modified by changing the data dictionary.  
-   explanation: **Correct answer: (b) Data elements in the database can be modified by changing the data dictionary.** This statement is false. The data dictionary only holds *metadata* (data about data). Editing a description in the dictionary does not change the actual data values stored in the database.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Data elements in the database can be modified by changing the data dictionary.** This statement is false. The data dictionary only holds *metadata* (data about data). Editing a description in the dictionary does not change the actual data values stored in the database.
 
    A **data dictionary** is a store of metadata. For each data element it records the name, description, data type, width, allowed values, owner and where it is used. It is mainly maintained by the **database administrator (DBA)**, and in many systems the DBMS keeps it up to date automatically (then it is called an *active* data dictionary). Users, designers and programmers read it to understand the database, while the DBA uses it to control and document the data.
 
@@ -1272,6 +1552,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - **Active** dictionary: updated automatically by the DBMS. **Passive** dictionary: updated by hand, separate from the DBMS.
    - It stores table names, column names, data types, constraints, users, privileges and indexes.
 
+   </details>
+
 48. **It is better to use files than a DBMS when there are** *[nipu bhai mcq 739]*  
    (a) Stringent real-time requirements.  
    (b) Multiple users wish to access the data.  
@@ -1279,7 +1561,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above.
 
    answer: a — Stringent real-time requirements.  
-   explanation: **Correct answer: (a) Stringent real-time requirements.** A DBMS adds overhead (security checks, concurrency control, recovery, integrity checks). When a program must respond within very strict time limits, this overhead can make it miss its deadline, so plain files may be the better choice.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Stringent real-time requirements.** A DBMS adds overhead (security checks, concurrency control, recovery, integrity checks). When a program must respond within very strict time limits, this overhead can make it miss its deadline, so plain files may be the better choice.
 
    A DBMS is usually better than a file system, but it has a cost. Every request passes through extra software layers: the query processor, the lock manager, the logging and recovery manager, and the access-control checks. Elmasri and Navathe (*Fundamentals of Database Systems*, "When Not to Use a DBMS") say regular files may be preferable when:
 
@@ -1305,6 +1591,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Problems of the file system that a DBMS solves: **data redundancy, inconsistency, difficult access, isolation, integrity, atomicity, concurrent access and security problems**.
 
+   </details>
+
 49. **The property/properties of a database is/are:** *[nipu bhai mcq 738]*  
    (a) It is an integrated collection of logically related records.  
    (b) It consolidates separate files into a common pool of data records.  
@@ -1312,7 +1600,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above.
 
    answer: d — All of the above.  
-   explanation: **Correct answer: (d) All of the above.** A database is an integrated collection of logically related records, it pools data that used to sit in separate files, and its data is independent of the programs that use it. All three statements are properties of a database.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** A database is an integrated collection of logically related records, it pools data that used to sit in separate files, and its data is independent of the programs that use it. All three statements are properties of a database.
 
    - **(a) Integrated collection of logically related records:** a database is not a random pile of data. It holds data that belongs together, such as students, courses and results of one university, with the links between them.
    - **(b) Consolidates separate files into a common pool:** in a file system, each department kept its own files, often with the same data copied many times. A database brings them into one shared pool, which cuts **redundancy** and avoids **inconsistency**.
@@ -1325,6 +1617,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - File system problems removed by a DBMS: redundancy, inconsistency, isolation, integrity problems, atomicity problems, concurrent-access anomalies, security problems.
    - Database = data; DBMS = the software that manages it; database system = database + DBMS + applications.
 
+   </details>
+
 50. **The external schema represents the physical storage structure of the database.** *[nipu bhai mcq 737]*  
    Which of the following is correct? [nipu bhai mcq 737]
 
@@ -1334,7 +1628,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) 1, 2, 3 and 4
 
    answer: b — 1, 2 and 3 only  
-   explanation: **Correct answer: (b) 1, 2 and 3 only.** The printed statement — "The external schema represents the physical storage structure of the database" — is **false**, so any option that includes it is wrong. In the original question it was statement 4, and statements 1 to 3 were true.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 1, 2 and 3 only.** The printed statement — "The external schema represents the physical storage structure of the database" — is **false**, so any option that includes it is wrong. In the original question it was statement 4, and statements 1 to 3 were true.
 
    Note: this entry lost its first three statements during transcription. From the source question, they were about a relation EMPLOYEE(Emp_ID, Name, Dept, Salary) with 500 tuples and 4 attributes:
 
@@ -1359,6 +1657,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Conceptual schema | Whole logical structure, one |
    | Internal schema | Physical storage, one |
 
+   </details>
+
 51. **Data dictionary is** *[nipu bhai mcq 754]*  
    (a) Large collection of data mostly stored in a computer system  
    (b) The removal of noise errors and incorrect input from a database  
@@ -1366,7 +1666,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of these
 
    answer: c — The systematic description of the syntactic structure of a specific database. It describes the structure of the attributes the tables and foreign key relations hips.  
-   explanation: **Correct answer: (c) The systematic description of the syntactic structure of a specific database.** A data dictionary describes the structure of the database: its tables, attributes, data types and foreign-key relationships. In short, it is *metadata* — data about the data.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) The systematic description of the syntactic structure of a specific database.** A data dictionary describes the structure of the database: its tables, attributes, data types and foreign-key relationships. In short, it is *metadata* — data about the data.
 
    A **data dictionary** (called the **system catalog** in a relational DBMS) stores facts such as:
 
@@ -1388,6 +1692,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - It is created and changed through **DDL** statements (CREATE, ALTER, DROP).
    - The DBA is its main keeper, but designers, programmers and the DBMS itself all use it.
 
+   </details>
+
 52. **The conceptual view represents only a particular user's portion of the database.** *[nipu bhai mcq 736]*  
    Which of the following statements are correct? [nipu bhai mcq 736]
 
@@ -1397,7 +1703,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) 1, 2, 3 and 4
 
    answer: b — 1, 2 and 3 only  
-   explanation: **Correct answer: (b) 1, 2 and 3 only.** The printed statement — "The conceptual view represents only a particular user's portion of the database" — is **false**. A single user's portion is the **external** view. In the original question this was statement 4, and statements 1 to 3 were true.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 1, 2 and 3 only.** The printed statement — "The conceptual view represents only a particular user's portion of the database" — is **false**. A single user's portion is the **external** view. In the original question this was statement 4, and statements 1 to 3 were true.
 
    Note: this entry lost its first three statements during transcription. From the source question about the three-schema architecture, they were:
 
@@ -1418,6 +1728,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Internal level → **one** physical description of storage.
    - The three-schema architecture was proposed by **ANSI/SPARC**; its goal is to separate user applications from the physical database.
 
+   </details>
+
 53. **Which of the following is an Open Source DBMS?** *[nipu bhai mcq 744]*  
    (a) MySQL  
    (b) Microsoft SQL Server  
@@ -1425,7 +1737,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Oracle
 
    answer: a — MySQL  
-   explanation: **Correct answer: (a) MySQL.** MySQL is an open-source relational DBMS. Its source code is freely available under the GNU GPL, and its Community Edition can be downloaded and used for free.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) MySQL.** MySQL is an open-source relational DBMS. Its source code is freely available under the GNU GPL, and its Community Edition can be downloaded and used for free.
 
    *Open source* means anyone can read, change and share the program's source code. MySQL was first released in 1995 by the Swedish company MySQL AB. It was bought by Sun Microsystems in 2008, and Sun was bought by Oracle in 2010. Oracle sells commercial editions too, but the community version is still open source. It is the "M" in the popular **LAMP** stack (Linux, Apache, MySQL, PHP).
 
@@ -1445,6 +1761,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - **MariaDB** is a community fork of MySQL created after Oracle bought it.
 
+   </details>
+
 54. **Which of the following is not a database model** *[nipu bhai mcq 737]*  
    (a) Network Database Model  
    (b) Relational Database Model  
@@ -1452,7 +1770,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None
 
    answer: d — None  
-   explanation: **Correct answer: (d) None.** The network model, the relational model and the object-oriented model are all real database models, so none of the given options is "not a database model".
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) None.** The network model, the relational model and the object-oriented model are all real database models, so none of the given options is "not a database model".
 
    A **database model** (data model) is the way a DBMS organizes data and the links between data:
 
@@ -1474,6 +1796,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - The **ER model** is a *conceptual* (design) model, drawn as diagrams before building the tables.
 
+   </details>
+
 55. **Complex relationships among data are generally easier to manage using a DBMS than a conventional file system.** *[nipu bhai mcq 736]*  
    Which of the following is correct? [nipu bhai mcq 736]
 
@@ -1483,7 +1807,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) 1, 2, 3 and 4
 
    answer: d — 1, 2, 3 and 4  
-   explanation: **Correct answer: (d) 1, 2, 3 and 4.** The printed statement — "Complex relationships among data are generally easier to manage using a DBMS than a conventional file system" — is **true**. In the original question it was statement 4, and the other three statements were also true.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 1, 2, 3 and 4.** The printed statement — "Complex relationships among data are generally easier to manage using a DBMS than a conventional file system" — is **true**. In the original question it was statement 4, and the other three statements were also true.
 
    Note: this entry lost its first three statements during transcription. From the source question comparing DBMSs with file systems, they were:
 
@@ -1502,6 +1830,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Plain files may be enough for: simple single-user programs, small fixed data, strict real-time or embedded systems.
    - File-system problems: **redundancy, inconsistency, data isolation, integrity, atomicity, concurrent access, security**.
 
+   </details>
+
 ## SQL Commands & Queries (54)
 
 1. **The database language that allows you to access or maintain data in a database** *[nipu bhai mcq 346]*  
@@ -1511,7 +1841,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the Mentioned
 
    answer: b — DML  
-   explanation: **Correct answer: (b) DML.** Data Manipulation Language is the part of SQL used to access and maintain the data inside the tables: reading it, adding to it, changing it and deleting it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) DML.** Data Manipulation Language is the part of SQL used to access and maintain the data inside the tables: reading it, adding to it, changing it and deleting it.
 
    SQL commands are grouped by what they do. **DML (Data Manipulation Language)** works on the *data* (rows), not on the structure. Its main commands are:
 
@@ -1538,6 +1872,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - DML can be **procedural** (says *what* and *how*) or **non-procedural/declarative** (says only *what*; SQL is declarative).
 
+   </details>
+
 2. **A database language concerned with the definition of the whole database structure and schema is** *[nipu bhai mcq 346]*  
    (a) DCL  
    (b) DML  
@@ -1545,7 +1881,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the Mentioned
 
    answer: c — DDL  
-   explanation: **Correct answer: (c) DDL.** Data Definition Language is used to define and change the structure of the database — its schema — such as tables, columns, data types, keys and indexes.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) DDL.** Data Definition Language is used to define and change the structure of the database — its schema — such as tables, columns, data types, keys and indexes.
 
    **DDL (Data Definition Language)** works on database *objects*, not on the rows inside them. With DDL you create a table, add a column, change a data type or remove a table. Every DDL command updates the **data dictionary**, because it changes the metadata that describes the database. In most DBMSs (such as Oracle and MySQL), a DDL command is **auto-committed**, so it cannot be rolled back.
 
@@ -1562,6 +1902,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - `DROP` removes the table and its structure; `TRUNCATE` removes all rows but keeps the structure (DDL, fast, no WHERE); `DELETE` removes chosen rows (DML, can use WHERE, can be rolled back).
    - The output of DDL is stored in the **data dictionary** (system catalog).
 
+   </details>
+
 3. **Which of the following is the original purpose of SQL?** *[nipu bhai mcq 346]*  
    (a) To define the data structures  
    (b) To specify the syntax and semantics of SQL data definition language  
@@ -1569,7 +1911,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above.
 
    answer: d — All of the above.  
-   explanation: **Correct answer: (d) All of the above.** SQL was designed to do all three jobs: define the data structures, and give the syntax and meaning of both its data definition part (DDL) and its data manipulation part (DML).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** SQL was designed to do all three jobs: define the data structures, and give the syntax and meaning of both its data definition part (DDL) and its data manipulation part (DML).
 
    SQL (Structured Query Language) began at IBM in the early 1970s as **SEQUEL** (Structured English Query Language). It was built for IBM's **System R**, the first experimental relational DBMS, to define and work with data stored in relational tables. From the start, it combined two roles in one language:
 
@@ -1587,6 +1933,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - SQL is a **declarative (non-procedural)** language: you say *what* you want, not *how* to get it.
    - SQL is **not case-sensitive** for keywords.
 
+   </details>
+
 4. **SQL can be used to:** *[nipu bhai mcq 347]*  
    (a) create database structures only.  
    (b) query database data only.  
@@ -1594,7 +1942,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above can be done by SQL.
 
    answer: d — All of the above can be done by SQL.  
-   explanation: **Correct answer: (d) All of the above can be done by SQL.** SQL can create database structures (DDL), query data (SELECT) and modify data (INSERT, UPDATE, DELETE). It is a complete database language, not a single-purpose tool.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above can be done by SQL.** SQL can create database structures (DDL), query data (SELECT) and modify data (INSERT, UPDATE, DELETE). It is a complete database language, not a single-purpose tool.
 
    One reason SQL became the standard language of relational databases is that it covers every common database task in one language:
 
@@ -1616,6 +1968,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - SQL sub-languages: **DDL, DML, DCL, TCL** (and sometimes **DQL** for SELECT).
    - SQL is **declarative**; procedural extensions add loops and variables: **PL/SQL** (Oracle), **T-SQL** (SQL Server).
 
+   </details>
+
 5. **Which of the following do you need to consider when you make a table in SQL?** *[nipu bhai mcq 347]*  
    (a) Data types  
    (b) Primary keys  
@@ -1623,7 +1977,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** When you create a table, you must choose a data type for every column, decide the primary key, and decide which columns need default values.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** When you create a table, you must choose a data type for every column, decide the primary key, and decide which columns need default values.
 
    A `CREATE TABLE` statement is where the structure of a table is fixed, so these design choices are made here:
 
@@ -1649,6 +2007,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A table can have many UNIQUE constraints, and UNIQUE columns may hold NULL.
    - `CHAR(n)` is fixed length; `VARCHAR(n)` is variable length.
 
+   </details>
+
 6. **Which operator performs pattern matching?** *[nipu bhai mcq 348]*  
    (a) BETWEEN operators  
    (b) LIKE operator  
@@ -1656,7 +2016,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of these
 
    answer: b — LIKE operator  
-   explanation: **Correct answer: (b) LIKE operator.** `LIKE` checks whether a text value matches a *pattern* (a template with wildcard characters), so it is SQL's pattern-matching operator.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) LIKE operator.** `LIKE` checks whether a text value matches a *pattern* (a template with wildcard characters), so it is SQL's pattern-matching operator.
 
    `LIKE` is used inside the `WHERE` clause. Instead of asking for one exact value, you describe the shape of the value. Two wildcards (special characters that stand for unknown characters) do the work:
 
@@ -1684,6 +2048,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - `IN` = match one of a list of exact values; `BETWEEN` = range (both ends included).
    - `LIKE '%text%'` = contains, `'text%'` = starts with, `'%text'` = ends with.
 
+   </details>
+
 7. **Which SQL function is used to count the number of rows in a SQL query?** *[nipu bhai mcq 348]*  
    (a) COUNT()  
    (b) NUMBER()  
@@ -1691,7 +2057,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) COUNT(\*)
 
    answer: d — COUNT(\*)  
-   explanation: **Correct answer: (d) COUNT(\*).** `COUNT(*)` counts every row returned by the query, including rows that contain NULL values.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) COUNT(\*).** `COUNT(*)` counts every row returned by the query, including rows that contain NULL values.
 
    `COUNT` is an *aggregate function*: it takes many rows and returns one number. The form you write inside the brackets changes what is counted:
 
@@ -1722,6 +2092,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - These five are the standard ISO aggregate functions.
    - Aggregate functions are often used with `GROUP BY`, and their results are filtered with `HAVING`.
 
+   </details>
+
 8. **Which of the following group functions ignore NULL values?** *[nipu bhai mcq 349]*  
    (a) MAX  
    (b) COUNT  
@@ -1729,7 +2101,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** `MAX`, `SUM` and `COUNT(column)` all skip NULL values when they calculate.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** `MAX`, `SUM` and `COUNT(column)` all skip NULL values when they calculate.
 
    A *group function* (also called an aggregate function) works on a set of rows and returns one value. SQL treats NULL as "unknown", so group functions simply leave NULLs out. For example, if salaries are 100, NULL, 300:
 
@@ -1751,6 +2127,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - If every value in a column is NULL, `SUM`, `AVG`, `MAX`, `MIN` return NULL, but `COUNT(col)` returns 0.
    - `GROUP BY` puts all NULLs into one group.
 
+   </details>
+
 9. **________ removes all rows from a table without logging the individual row deletions.** *[nipu bhai mcq 349]*  
    (a) DELETE  
    (b) REMOVE  
@@ -1758,7 +2136,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) TRUNCATE
 
    answer: d — TRUNCATE  
-   explanation: **Correct answer: (d) TRUNCATE.** `TRUNCATE TABLE` removes all rows at once by releasing the table's data pages, so it does not write a log entry for each deleted row.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) TRUNCATE.** `TRUNCATE TABLE` removes all rows at once by releasing the table's data pages, so it does not write a log entry for each deleted row.
 
    `TRUNCATE` is a *DDL* (Data Definition Language) command. It keeps the table structure (columns, constraints) but empties it. Because it frees whole storage blocks instead of deleting rows one by one, it is very fast and uses little transaction log space. It also usually resets an identity/auto-increment counter.
 
@@ -1785,6 +2167,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - DELETE can be rolled back; whether TRUNCATE can be rolled back depends on the DBMS (Oracle auto-commits DDL; SQL Server allows rollback inside a transaction).
 
+   </details>
+
 10. **What operator tests column for the absence of data?** *[nipu bhai mcq 349]*  
    (a) EXISTS operator  
    (b) NOT operator  
@@ -1792,7 +2176,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of these
 
    answer: c — IS NULL operator  
-   explanation: **Correct answer: (c) IS NULL operator.** `IS NULL` tests whether a column has no value (NULL), that is, data is absent.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) IS NULL operator.** `IS NULL` tests whether a column has no value (NULL), that is, data is absent.
 
    NULL means "missing or unknown". It is not a value like 0 or an empty string, so you cannot compare it with `=`. In SQL, `salary = NULL` gives UNKNOWN, never TRUE, so it returns no rows. That is why SQL has special operators:
 
@@ -1815,6 +2203,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Replace NULL with a value: `COALESCE(col, 0)` (standard), `NVL` (Oracle), `ISNULL` (SQL Server), `IFNULL` (MySQL).
    - `NULL + 5` = NULL; any arithmetic with NULL gives NULL.
 
+   </details>
+
 11. **NULL is** *[nipu bhai mcq 349]*  
    (a) the same as 0 for integer  
    (b) the same as blank for character  
@@ -1822,7 +2212,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) not a value
 
    answer: d — not a value  
-   explanation: **Correct answer: (d) not a value.** NULL is a marker that means "the value is missing or unknown". It is not 0 and not a blank (empty string).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) not a value.** NULL is a marker that means "the value is missing or unknown". It is not 0 and not a blank (empty string).
 
    Think of a student whose phone number we do not know. Storing 0 would claim the number is zero; storing '' would claim it is empty. NULL honestly says "we don't know". Because NULL is not a real value, SQL cannot compare it normally: `NULL = NULL` is not TRUE, it is UNKNOWN.
 
@@ -1847,6 +2241,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A primary key column can never be NULL (entity integrity rule).
    - Aggregate functions ignore NULL, except `COUNT(*)`.
 
+   </details>
+
 12. **In SQL, which command(s) is(are) used to change a table's storage characteristics?** *[nipu bhai mcq 349]*  
    (a) ALTER TABLE  
    (b) MODIFY TABLE  
@@ -1854,7 +2250,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: a — ALTER TABLE  
-   explanation: **Correct answer: (a) ALTER TABLE.** `ALTER TABLE` is the SQL command that changes an existing table — its columns, constraints and storage characteristics.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) ALTER TABLE.** `ALTER TABLE` is the SQL command that changes an existing table — its columns, constraints and storage characteristics.
 
    *Storage characteristics* are physical settings of a table, such as its tablespace, storage engine or space parameters. In Oracle you change them with clauses like `ALTER TABLE emp MOVE TABLESPACE users;` or `ALTER TABLE emp PCTFREE 20;`; in MySQL with `ALTER TABLE emp ENGINE = InnoDB;`. The same command also changes the logical structure:
 
@@ -1876,6 +2276,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Common clauses: `ADD`, `DROP COLUMN`, `MODIFY` (Oracle/MySQL), `ALTER COLUMN` (SQL Server/PostgreSQL), `RENAME TO`, `ADD CONSTRAINT`.
    - To change *data* inside rows, use `UPDATE` (DML), not `ALTER`.
 
+   </details>
+
 13. **Which of the SQL statements is correct?** *[nipu bhai mcq 350]*  
    (a) SELECT Username AND Password FROM Users  
    (b) SELECT Username, Password FROM Users  
@@ -1883,7 +2285,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of these
 
    answer: b — SELECT Username, Password FROM Users  
-   explanation: **Correct answer: (b) SELECT Username, Password FROM Users.** Column names in a SELECT list are separated by commas, and the query must say which table to read with `FROM`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) SELECT Username, Password FROM Users.** Column names in a SELECT list are separated by commas, and the query must say which table to read with `FROM`.
 
    The basic order of clauses in a SELECT statement is fixed:
 
@@ -1910,6 +2316,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - `SELECT *` returns all columns; `SELECT DISTINCT` removes duplicate rows.
    - `WHERE` uses `AND` (all conditions true), `OR` (any condition true), `IN` (match a list), `BETWEEN`, `LIKE`.
 
+   </details>
+
 14. **The SQL WHERE clause:** *[nipu bhai mcq 350]*  
    (a) limits the row data are returned.  
    (b) limits the column data that are returned.  
@@ -1917,7 +2325,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Neither A nor B are correct.
 
    answer: a — limits the row data are returned.  
-   explanation: **Correct answer: (a) limits the row data that are returned.** `WHERE` is a row filter: it keeps only the rows for which its condition is TRUE.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) limits the row data that are returned.** `WHERE` is a row filter: it keeps only the rows for which its condition is TRUE.
 
    A table is a grid of rows and columns. In a SELECT statement, two different parts control the two directions:
 
@@ -1947,6 +2359,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - WHERE works with SELECT, UPDATE and DELETE; HAVING works only with SELECT.
    - Relational algebra: σ (sigma) = select rows, π (pi) = project columns.
 
+   </details>
+
 15. **The HAVING clause does which of the following?** *[nipu bhai mcq 350]*  
    (a) Acts EXACTLY like a WHERE clause.  
    (b) Acts like a WHERE clause but is used for columns rather than groups.  
@@ -1954,7 +2368,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Acts like a WHERE clause but is used for rows rather than columns.
 
    answer: c — Acts like a WHERE clause but is used for groups rather than rows.  
-   explanation: **Correct answer: (c) Acts like a WHERE clause but is used for groups rather than rows.** `HAVING` filters the groups formed by `GROUP BY`, while `WHERE` filters single rows.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Acts like a WHERE clause but is used for groups rather than rows.** `HAVING` filters the groups formed by `GROUP BY`, while `WHERE` filters single rows.
 
    SQL first picks rows with `WHERE`, then puts them into groups with `GROUP BY`, then keeps or drops whole groups with `HAVING`. Because HAVING runs after grouping, it can use aggregate functions such as `COUNT` or `AVG`, which WHERE cannot.
 
@@ -1984,6 +2402,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Execution order: `FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY`.
    - `WHERE COUNT(*) > 5` is an error; write `HAVING COUNT(*) > 5`.
 
+   </details>
+
 16. **What does the SQL function "LENGTH()" do?** *[nipu bhai mcq 352]*  
    (a) Adds two numbers together  
    (b) Concatenates two or more strings  
@@ -1991,7 +2411,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Returns the length of a string
 
    answer: d — Returns the length of a string  
-   explanation: **Correct answer: (d) Returns the length of a string.** `LENGTH(str)` returns how many characters are in the string.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Returns the length of a string.** `LENGTH(str)` returns how many characters are in the string.
 
    ```sql
    SELECT LENGTH('Dhaka');   -- 5
@@ -2017,6 +2441,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - In MySQL, `LENGTH()` counts bytes and `CHAR_LENGTH()` counts characters; they differ for multi-byte text such as Bangla.
 
+   </details>
+
 17. **Which SQL keyword is used to retrieve only unique values?** *[nipu bhai mcq 353]*  
    (a) DISTINCTIVE  
    (b) UNIQUE  
@@ -2024,7 +2450,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) DIFFERENT
 
    answer: c — DISTINCT  
-   explanation: **Correct answer: (c) DISTINCT.** `SELECT DISTINCT` removes duplicate rows from the result, so each different value appears only once.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) DISTINCT.** `SELECT DISTINCT` removes duplicate rows from the result, so each different value appears only once.
 
    ```sql
    SELECT DISTINCT city FROM customer;
@@ -2045,6 +2475,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - `UNION` removes duplicates; `UNION ALL` keeps them.
    - DISTINCT treats all NULLs as one value.
 
+   </details>
+
 18. **A command that lets you change one or more fields in a record is** *[nipu bhai mcq 353]*  
    (a) Insert  
    (b) Modify  
@@ -2052,7 +2484,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: b — Modify  
-   explanation: **Correct answer: (b) Modify.** A *modify* (edit/update) command changes the values of one or more fields in a record that already exists.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Modify.** A *modify* (edit/update) command changes the values of one or more fields in a record that already exists.
 
    In database terms, a *record* is one row and a *field* is one column value inside that row. Basic record operations are: add a new record, look up an existing one, modify its fields, and delete it. In SQL the modify operation is written with `UPDATE`:
 
@@ -2080,6 +2516,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Do not confuse `UPDATE` (changes data in rows) with `ALTER TABLE ... MODIFY` (changes a column's definition).
 
+   </details>
+
 19. **SELECT SUBSTR('123456789', INSTR('abcabcabc', 'b'), 4) FROM DUAL;** *[nipu bhai mcq 353]*  
    (a) 6789  
    (b) 2345  
@@ -2087,7 +2525,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) 456789
 
    answer: b — 2345  
-   explanation: **Correct answer: (b) 2345.** `INSTR('abcabcabc','b')` returns 2, so the query becomes `SUBSTR('123456789', 2, 4)`, which takes 4 characters starting at position 2.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 2345.** `INSTR('abcabcabc','b')` returns 2, so the query becomes `SUBSTR('123456789', 2, 4)`, which takes 4 characters starting at position 2.
 
    Two Oracle string functions are used here:
 
@@ -2121,6 +2563,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A negative start counts from the end: `SUBSTR('HELLO', -3, 2)` → `'LL'`.
    - `INSTR('abcabc','b',1,2)` → 5 (second occurrence).
 
+   </details>
+
 20. **Table Employee has 10 records. It has a non-NULL SALARY column which is also UNIQUE. The SQL statement SELECT COUNT(\*) FROM Employee WHERE SALARY > ANY (SELECT SALARY FROM EMPLOYEE); So result is..** *[nipu bhai mcq 353]*  
    (a) 10  
    (b) 9  
@@ -2128,7 +2572,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) 0
 
    answer: b — 9  
-   explanation: **Correct answer: (b) 9.** `SALARY > ANY (...)` is TRUE when a salary is greater than *at least one* salary in the table; every salary except the smallest one passes.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 9.** `SALARY > ANY (...)` is TRUE when a salary is greater than *at least one* salary in the table; every salary except the smallest one passes.
 
    `> ANY` means "greater than some value in the list". With a list of values, this is the same as "greater than the minimum of the list".
 
@@ -2165,6 +2613,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - `SOME` is a synonym for `ANY`.
 
+   </details>
+
 21. **Which of the following is TRUE about subqueries?** *[nipu bhai mcq 355]*  
    (a) Subqueries cannot be nested  
    (b) Subqueries must return single row only  
@@ -2172,7 +2622,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Subqueries cannot use aggregate functions
 
    answer: c — Non-correlated Subqueries are executed before outer query  
-   explanation: **Correct answer: (c) Non-correlated subqueries are executed before the outer query.** A non-correlated subquery does not use any value from the outer query, so the DBMS can run it once first and give its result to the outer query.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Non-correlated subqueries are executed before the outer query.** A non-correlated subquery does not use any value from the outer query, so the DBMS can run it once first and give its result to the outer query.
 
    A *subquery* is a SELECT written inside another SQL statement. A *non-correlated* (simple, independent) subquery can run on its own:
 
@@ -2201,6 +2655,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Single-row subquery → `=, <, >`; multi-row subquery → `IN, ANY, ALL`.
    - Subqueries can appear in `WHERE`, `HAVING`, `FROM` (derived table) and the SELECT list (scalar subquery).
 
+   </details>
+
 22. **Which of the following is true about the result of a sub-query?** *[nipu bhai mcq 355]*  
    (a) The result of a sub-query is generally ignored when executed.  
    (b) The result of a sub-query doesn't give a result, it is just helpful in speeding up the main query execution  
@@ -2208,7 +2664,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) The result of a sub-query is always NULL
 
    answer: c — The result of a sub-query is used by the main query.  
-   explanation: **Correct answer: (c) The result of a sub-query is used by the main query.** The inner query produces a value or a set of rows, and the outer (main) query uses that result to finish its own work.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) The result of a sub-query is used by the main query.** The inner query produces a value or a set of rows, and the outer (main) query uses that result to finish its own work.
 
    For example:
 
@@ -2233,6 +2693,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - `ORDER BY` is normally not allowed inside a subquery in a `WHERE` clause.
    - Many subqueries can be rewritten as joins.
 
+   </details>
+
 23. **How would you use a subquery in a SELECT statement to return values based on a column in another table?** *[nipu bhai mcq 355]*  
    (a) SELECT column1 FROM table1 WHERE column2 = (SELECT column2 FROM table2);  
    (b) SELECT column1 FROM table1 JOIN (SELECT column2 FROM table2) ON column1 = column2;  
@@ -2240,7 +2702,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) SELECT column1, column2 FROM table1 WHERE column1 = (SELECT column2 FROM table2);
 
    answer: c — SELECT column1 FROM table1 WHERE column2 IN (SELECT column2 FROM table2);  
-   explanation: **Correct answer: (c) `SELECT column1 FROM table1 WHERE column2 IN (SELECT column2 FROM table2);`** The subquery returns a *list* of values from another table, and `IN` correctly checks whether `column2` matches any value in that list.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) `SELECT column1 FROM table1 WHERE column2 IN (SELECT column2 FROM table2);`** The subquery returns a *list* of values from another table, and `IN` correctly checks whether `column2` matches any value in that list.
 
    The subquery `SELECT column2 FROM table2` has no `WHERE`, so it normally returns many rows. An operator used with a subquery must fit the number of rows it returns:
 
@@ -2266,6 +2732,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - `= ANY` is the same as `IN`; `<> ALL` is the same as `NOT IN`.
 
+   </details>
+
 24. **Which type of subquery is used when the inner query depends on the outer query and uses values from the outer query?** *[nipu bhai mcq 355]*  
    (a) Uncorrelated subquery  
    (b) Nested subquery  
@@ -2273,7 +2741,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Self-contained subquery
 
    answer: c — Correlated subquery  
-   explanation: **Correct answer: (c) Correlated subquery.** A correlated subquery refers to a column of the outer query, so it depends on the outer query and is re-run for each row the outer query looks at.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Correlated subquery.** A correlated subquery refers to a column of the outer query, so it depends on the outer query and is re-run for each row the outer query looks at.
 
    ```sql
    SELECT e.name, e.salary
@@ -2300,6 +2772,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - `EXISTS` / `NOT EXISTS` subqueries are usually correlated.
    - Correlated subqueries can also appear in `UPDATE` and `DELETE` statements.
 
+   </details>
+
 25. **Which of the following is updatable?** *[nipu bhai mcq 358]*  
    (a) View with a single defining table if view attributes contain the primary key or some other candidate key of the base relation.  
    (b) View defined on multiple tables using joins.  
@@ -2307,7 +2781,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: a — View with a single defining table if view attributes contain the primary key or some other candidate key of the base relation.  
-   explanation: **Correct answer: (a) A view with a single defining table whose attributes contain the primary key or another candidate key of the base table.** Such a view is updatable because every view row maps to exactly one row of the base table.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) A view with a single defining table whose attributes contain the primary key or another candidate key of the base table.** Such a view is updatable because every view row maps to exactly one row of the base table.
 
    A *view* is a virtual table defined by a query; it stores no data itself. When you update a view, the DBMS must turn that change into a change on the real (base) table. This is only possible if the DBMS can tell exactly which base row to change. If the view comes from one table and includes a key, each view row points to one unique base row, so the update is unambiguous (Elmasri & Navathe's rule).
 
@@ -2332,6 +2810,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - `WITH CHECK OPTION` stops an update through a view that would make the row disappear from the view.
    - A *materialized view* stores its result physically; a normal view does not.
 
+   </details>
+
 26. **Which of the following is correct statement about SQL?** *[nipu bhai mcq 358]*  
    (a) Data Control Language provides facilities to retrieve data.  
    (b) Data Manipulation Language can delete all records and tables in a database.  
@@ -2339,7 +2819,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Data Definition Language provides facilities to modify structures of tables.
 
    answer: d — Data Definition Language provides facilities to modify structures of tables.  
-   explanation: **Correct answer: (d) Data Definition Language provides facilities to modify structures of tables.** DDL commands such as `CREATE`, `ALTER`, `DROP` and `TRUNCATE` define and change the structure (schema) of database objects.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Data Definition Language provides facilities to modify structures of tables.** DDL commands such as `CREATE`, `ALTER`, `DROP` and `TRUNCATE` define and change the structure (schema) of database objects.
 
    SQL commands are grouped by what they do:
 
@@ -2367,6 +2851,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - DDL is auto-committed in Oracle; DML changes need COMMIT.
    - Many books put SELECT under DML.
 
+   </details>
+
 27. **Which of the following is correct?** *[nipu bhai mcq 359]*  
    (a) An SQL query automatically eliminates duplicates.  
    (b) An SQL query will not work if there are no indexes on the relations.  
@@ -2374,7 +2860,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above
 
    answer: d — None of the above  
-   explanation: **Correct answer: (d) None of the above.** All three statements are false: SQL does not remove duplicates by itself, it works without indexes, and it does not allow two columns with the same name in one table. (This is a GATE CS question; the official answer is (d).)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) None of the above.** All three statements are false: SQL does not remove duplicates by itself, it works without indexes, and it does not allow two columns with the same name in one table. (This is a GATE CS question; the official answer is (d).)
 
    **Why each of (a), (b), (c) is wrong**
 
@@ -2392,6 +2882,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A primary key automatically gets an index in most DBMSs.
    - Column names must be unique within a table, but the same name may appear in different tables (use `table.column` to tell them apart).
 
+   </details>
+
 28. **In SQL, relations can contain null values, and comparisons with null values are treated as unknown. Which of the following pairs is not equivalent?** *[nipu bhai mcq 359]*  
    (a) x = 5 not (not (x = 5))  
    (b) x = 5; x > 4 and x < 6, where x is an integer  
@@ -2399,7 +2891,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above
 
    answer: c — x ≠ 5 not (x=5)  
-   explanation: **Correct answer: (c) x ≠ 5 and not (x = 5).** This is GATE CSE 2000; the original question adds: *"Suppose all comparisons with a null value are treated as false."* Under that rule, when x is NULL, `x ≠ 5` is FALSE but `not (x = 5)` becomes TRUE, so the pair is not equivalent.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) x ≠ 5 and not (x = 5).** This is GATE CSE 2000; the original question adds: *"Suppose all comparisons with a null value are treated as false."* Under that rule, when x is NULL, `x ≠ 5` is FALSE but `not (x = 5)` becomes TRUE, so the pair is not equivalent.
 
    When x has a real value, all three pairs give the same result. So only x = NULL can break a pair. Treat every comparison with NULL as FALSE and check each pair.
 
@@ -2427,6 +2923,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - SQL's `WHERE` keeps only TRUE rows; FALSE and UNKNOWN rows are dropped.
 
+   </details>
+
 29. **Which of the following is true of the data manipulation language (DML)?** *[nipu bhai mcq 359]*  
    (a) It refers to data using physical addresses.  
    (b) It cannot interface with high-level programming language.  
@@ -2434,7 +2932,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above
 
    answer: d — None of the above  
-   explanation: **Correct answer: (d) None of the above.** A DML works with data at the logical level, can be embedded in high-level languages, and does not define physical record layout, so none of (a)–(c) is true.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) None of the above.** A DML works with data at the logical level, can be embedded in high-level languages, and does not define physical record layout, so none of (a)–(c) is true.
 
    A *Data Manipulation Language (DML)* is the part of a database language used to insert, update, delete and retrieve data — in SQL: `INSERT`, `UPDATE`, `DELETE` (and `SELECT`). A key idea of a DBMS is *data independence*: users and programs talk about tables and columns, and the DBMS hides how and where the data is physically stored.
 
@@ -2451,6 +2953,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - The DML compiler translates DML statements into low-level instructions for the query evaluation engine.
    - Three-schema architecture: external (views) → conceptual (logical) → internal (physical).
 
+   </details>
+
 30. **Consider the following statements:** *[nipu bhai mcq 359]*  
    S₁ : We can use IN in place of = ANY.
    S₂ : We can use IN in place of = ALL.
@@ -2462,7 +2966,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above
 
    answer: a — S₁ is true  
-   explanation: **Correct answer: (a) S₁ is true.** `IN` means "equal to at least one value in the list", which is exactly what `= ANY` means. It does not mean "equal to every value", which is `= ALL`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) S₁ is true.** `IN` means "equal to at least one value in the list", which is exactly what `= ANY` means. It does not mean "equal to every value", which is `= ALL`.
 
    **Why S₁ is true**
 
@@ -2497,6 +3005,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - `SOME` = `ANY`.
    - If the subquery returns an empty set: `ANY` → FALSE, `ALL` → TRUE.
 
+   </details>
+
 31. **In SQL, which command is used to issue multiple CREATE TABLE, CREATE VIEW and GRANT statements in a single transaction?** *[nipu bhai mcq 371]*  
    (a) CREATE PACKAGE  
    (b) CREATE SCHEMA  
@@ -2504,7 +3014,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the mentioned
 
    answer: b — CREATE SCHEMA  
-   explanation: **Correct answer: (b) CREATE SCHEMA.** In Oracle, the `CREATE SCHEMA` statement lets you run several `CREATE TABLE`, `CREATE VIEW` and `GRANT` statements together as one transaction.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) CREATE SCHEMA.** In Oracle, the `CREATE SCHEMA` statement lets you run several `CREATE TABLE`, `CREATE VIEW` and `GRANT` statements together as one transaction.
 
    A *schema* is the collection of database objects (tables, views, etc.) owned by one user. `CREATE SCHEMA` groups many object-creating statements into one unit. If all of them succeed, they are committed together; if any one fails, the whole statement is rolled back, so nothing is created. This all-or-nothing behaviour is what "single transaction" means.
 
@@ -2527,6 +3041,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - The order of the statements inside `CREATE SCHEMA` does not matter.
    - In SQL Server, PostgreSQL and MySQL, `CREATE SCHEMA` creates a new namespace (in MySQL it is a synonym of `CREATE DATABASE`).
 
+   </details>
+
 32. **Which character function can be used to return a specific portion of a character string?** *[nipu bhai mcq 371]*  
    (a) INSTR  
    (b) SUBSTRING  
@@ -2534,7 +3050,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) POS
 
    answer: c — SUBSTR  
-   explanation: **Correct answer: (c) SUBSTR.** In Oracle SQL, `SUBSTR(str, start, length)` returns a chosen portion of a character string.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) SUBSTR.** In Oracle SQL, `SUBSTR(str, start, length)` returns a chosen portion of a character string.
 
    ```sql
    SELECT SUBSTR('BANGLADESH', 1, 6) FROM DUAL;   -- 'BANGLA'
@@ -2561,6 +3081,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Positions in SQL strings start at 1, not 0.
 
+   </details>
+
 33. **Query ___ is the activity performed in extracting data from the database.** *[nipu bhai mcq 371]*  
    (a) Result  
    (b) Inhibition  
@@ -2568,7 +3090,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Processing
 
    answer: d — Processing  
-   explanation: **Correct answer: (d) Processing.** *Query processing* is the whole set of activities a DBMS performs to extract data from the database for a query.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Processing.** *Query processing* is the whole set of activities a DBMS performs to extract data from the database for a query.
 
    When you send an SQL query, the DBMS does not run it directly. It goes through these stages:
 
@@ -2589,6 +3115,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - *Cost-based optimization* picks the plan with the lowest estimated cost (mostly disk I/O).
    - *Heuristic optimization* applies rules such as "do selection and projection as early as possible".
 
+   </details>
+
 34. **In SQL, which command(s) is/are used to change a table’s storage characteristics?** *[nipu bhai mcq 372]*  
    (a) ALTER TABLE  
    (b) MODIFY TABLE  
@@ -2596,7 +3124,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the Mentioned
 
    answer: a — ALTER TABLE  
-   explanation: **Correct answer: (a) ALTER TABLE.** `ALTER TABLE` is the only real SQL command among the options, and it is the command used to change an existing table's structure and its storage characteristics.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) ALTER TABLE.** `ALTER TABLE` is the only real SQL command among the options, and it is the command used to change an existing table's structure and its storage characteristics.
 
    *Storage characteristics* are the physical settings of a table, for example which tablespace it lives in, its space-usage parameters, or its storage engine. Examples:
 
@@ -2624,6 +3156,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - `ALTER TABLE` is DDL; to change values in rows use `UPDATE` (DML).
 
+   </details>
+
 35. **If the salary column contains NULL values, which statement is correct?** *[nipu bhai mcq 374]*  
    (a) NULL values are counted  
    (b) NULL values are treated as zero  
@@ -2631,7 +3165,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Query returns error
 
    answer: c — NULL values are ignored  
-   explanation: **Correct answer: (c) NULL values are ignored.** Aggregate functions such as `SUM(salary)`, `AVG(salary)` and `COUNT(salary)` skip NULL salaries, and a `WHERE salary > ...` comparison with NULL gives UNKNOWN, so those rows are left out.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) NULL values are ignored.** Aggregate functions such as `SUM(salary)`, `AVG(salary)` and `COUNT(salary)` skip NULL salaries, and a `WHERE salary > ...` comparison with NULL gives UNKNOWN, so those rows are left out.
 
    The question does not show the query, so we answer for the usual cases:
 
@@ -2660,6 +3198,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - To find NULL salaries, use `WHERE salary IS NULL`, never `= NULL`.
    - `ORDER BY` places NULLs first or last depending on the DBMS (Oracle: last in ascending order).
 
+   </details>
+
 36. **Which SQL command removes a table's structure and data completely?** *[nipu bhai mcq clouditorg exam]*  
    (a) TRUNCATE  
    (b) DELETE  
@@ -2667,7 +3207,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) REMOVE
 
    answer: c — DROP  
-   explanation: **Correct answer: (c) DROP.** `DROP TABLE` deletes the whole table: its rows **and** its structure (the table definition).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) DROP.** `DROP TABLE` deletes the whole table: its rows **and** its structure (the table definition).
 
    After `DROP TABLE student;` the table no longer exists. Its columns, data, indexes, constraints and permissions are all gone. If you run `SELECT * FROM student;` after that, you get an error like "table does not exist". This is why DROP is a **DDL** (Data Definition Language) command: it changes the database structure, not just the data.
 
@@ -2692,6 +3236,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - TRUNCATE is usually faster than DELETE because it does not remove rows one by one.
    - `DROP DATABASE db_name;` removes a whole database in the same way.
 
+   </details>
+
 37. **Which SQL clause is used to filter groups created by GROUP BY?** *[nipu bhai mcq clouditorg exam]*  
    (a) ORDER BY  
    (b) WHERE  
@@ -2699,7 +3245,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) HAVING
 
    answer: d — HAVING  
-   explanation: **Correct answer: (d) HAVING.** HAVING filters the **groups** that `GROUP BY` makes, usually with a condition on an aggregate function like `COUNT()` or `SUM()`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) HAVING.** HAVING filters the **groups** that `GROUP BY` makes, usually with a condition on an aggregate function like `COUNT()` or `SUM()`.
 
    An *aggregate function* turns many rows into one value, e.g. `COUNT(*)`, `SUM(salary)`, `AVG(salary)`. Once rows are grouped, you often want to keep only some groups, such as "departments with more than 5 employees". The `WHERE` clause cannot do this, because it runs **before** the groups exist. HAVING runs **after** grouping, so it can test the group's total or count.
 
@@ -2730,6 +3280,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Logical order: FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY.
 
+   </details>
+
 38. **Query replacement: SELECT name FROM instructor1 WHERE salary\<=100000 AND salary>=90000** *[nipu bhai mcq clouditorg exam]*  
    (a) salary BETWEEN 100000 AND 90000  
    (b) salary BETWEEN 90000 AND 100000 (instructor|)  
@@ -2737,7 +3289,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) salary\<=90000 AND salary>=100000
 
    answer: c — salary BETWEEN 90000 AND 100000 (instructor1)  
-   explanation: **Correct answer: (c) `salary BETWEEN 90000 AND 100000`** on table `instructor1`. BETWEEN must be written as *lower value* AND *higher value*, and it includes both ends.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) `salary BETWEEN 90000 AND 100000`** on table `instructor1`. BETWEEN must be written as *lower value* AND *higher value*, and it includes both ends.
 
    The original query is:
 
@@ -2768,6 +3324,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - BETWEEN works with numbers, dates and text (e.g. `name BETWEEN 'A' AND 'M'`).
    - `IN (v1, v2, ...)` checks a list of exact values; BETWEEN checks a range.
 
+   </details>
+
 39. **Command used to remove/delete a relation from SQL database** *[nipu bhai mcq clouditorg exam]*  
    (a) Delete  
    (b) Drop  
@@ -2775,7 +3333,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: b — Drop  
-   explanation: **Correct answer: (b) Drop.** In SQL, a *relation* means a table, and `DROP TABLE` removes the table completely from the database.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Drop.** In SQL, a *relation* means a table, and `DROP TABLE` removes the table completely from the database.
 
    In relational database theory, a table is called a **relation**, a row is a **tuple**, and a column is an **attribute**. So "remove a relation" means "remove a whole table". Only DROP does this: it deletes the table's data and its definition (schema), so the table no longer exists.
 
@@ -2799,6 +3361,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Relational terms: relation = table, tuple = row, attribute = column, domain = set of allowed values of an attribute.
 
+   </details>
+
 40. **SQL stands for** *[nipu bhai mcq clouditorg exam]*  
    (a) Standard query language  
    (b) Sequential query language  
@@ -2806,7 +3370,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Server-side query language
 
    answer: c — Structured query language  
-   explanation: **Correct answer: (c) Structured Query Language.** SQL is the standard language used to create, read, change and control data in relational databases.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Structured Query Language.** SQL is the standard language used to create, read, change and control data in relational databases.
 
    SQL was first developed at IBM in the 1970s (as SEQUEL) and was later standardised by ANSI (1986) and ISO (1987). One SQL statement can define tables, insert rows, query data or give permissions. Popular database systems such as MySQL, Oracle, SQL Server and PostgreSQL all use SQL.
 
@@ -2821,6 +3389,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Original IBM name: SEQUEL (Structured English Query Language).
    - Related expansions: DBMS = Database Management System, RDBMS = Relational DBMS.
 
+   </details>
+
 41. **Which statement possibly contains an error?** *[nipu bhai mcq clouditorg exam]*  
    (a) select \* from emp where empid = 10003;  
    (b) select empid from emp where empid = 10006;  
@@ -2828,7 +3398,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) select empid where empid = 1009 and Lastname = 'GELLER';
 
    answer: d — select empid where empid = 1009 and Lastname = 'GELLER';  
-   explanation: **Correct answer: (d).** `select empid where empid = 1009 and Lastname = 'GELLER';` has no `FROM` clause, so the database does not know which table `empid` comes from, and it raises an error.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d).** `select empid where empid = 1009 and Lastname = 'GELLER';` has no `FROM` clause, so the database does not know which table `empid` comes from, and it raises an error.
 
    A basic query needs to name the columns and the table they come from:
 
@@ -2853,6 +3427,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Text values go in single quotes: `'GELLER'`.
    - Some systems (e.g. MySQL) allow `SELECT 1+1;` without FROM, but only for constant expressions, never for table columns.
 
+   </details>
+
 42. **LIKE blank to match dept_name ending with "Computer Science"** *[nipu bhai mcq clouditorg exam]*  
    (a) &  
    (b) _  
@@ -2860,7 +3436,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) $
 
    answer: c — %  
-   explanation: **Correct answer: (c) %.** In a `LIKE` pattern, `%` matches any sequence of zero or more characters, so `'%Computer Science'` matches any text that **ends** with "Computer Science".
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) %.** In a `LIKE` pattern, `%` matches any sequence of zero or more characters, so `'%Computer Science'` matches any text that **ends** with "Computer Science".
 
    ```sql
    SELECT dept_name
@@ -2889,6 +3469,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - `%` = zero or more characters; `_` = exactly one character.
    - Use `NOT LIKE` to exclude a pattern.
 
+   </details>
+
 43. **ORDER BY salary ____, name ____ for high-to-low salary and A-Z name** *[nipu bhai mcq clouditorg exam]*  
    (a) Ascending, Descending  
    (b) Asc, Desc  
@@ -2896,7 +3478,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: c — Desc, Asc  
-   explanation: **Correct answer: (c) Desc, Asc.** `ORDER BY salary DESC, name ASC` sorts salaries from high to low, and for equal salaries sorts names from A to Z.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Desc, Asc.** `ORDER BY salary DESC, name ASC` sorts salaries from high to low, and for equal salaries sorts names from A to Z.
 
    `ORDER BY` sorts the result rows. `ASC` means ascending (small to big, A to Z) and `DESC` means descending (big to small, Z to A). When you list two columns, SQL sorts by the first column; the second column is used only to break ties.
 
@@ -2919,6 +3505,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - ORDER BY is logically the last major step (after SELECT), so it may use column aliases.
    - You can sort by column position too: `ORDER BY 2 DESC`.
 
+   </details>
+
 44. **Which is a Data Manipulation Command?** *[nipu bhai mcq clouditorg exam]*  
    (a) Create  
    (b) Alter  
@@ -2926,7 +3514,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: c — Delete  
-   explanation: **Correct answer: (c) Delete.** DELETE is a **DML** (Data Manipulation Language) command: it changes the data stored in a table by removing rows.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Delete.** DELETE is a **DML** (Data Manipulation Language) command: it changes the data stored in a table by removing rows.
 
    DML commands work on the **data** inside tables: adding rows (INSERT), changing them (UPDATE) and removing them (DELETE). DDL commands work on the **structure** of the database, such as creating or changing a table.
 
@@ -2949,6 +3541,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Many books put SELECT inside DML too; GeeksforGeeks lists it separately as DQL.
    - DML changes can be undone with ROLLBACK before COMMIT.
 
+   </details>
+
 45. **Which is a Data Definition Language command?** *[nipu bhai mcq clouditorg exam]*  
    (a) Create  
    (b) Update  
@@ -2956,7 +3550,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Merge
 
    answer: a — Create  
-   explanation: **Correct answer: (a) Create.** CREATE is a **DDL** (Data Definition Language) command because it defines a new database object such as a table, view or index.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Create.** CREATE is a **DDL** (Data Definition Language) command because it defines a new database object such as a table, view or index.
 
    DDL commands define or change the **structure** (schema) of the database. For example, `CREATE TABLE student (id INT, name VARCHAR(50));` builds a new table. The other three options change only the **data** inside tables, so they are DML.
 
@@ -2978,6 +3576,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - DDL commands in most systems auto-commit, so they usually cannot be rolled back.
 
+   </details>
+
 46. **Command used to delete an existing row in a table** *[nipu bhai mcq clouditorg exam]*  
    (a) Delete  
    (b) Update  
@@ -2985,7 +3585,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above
 
    answer: a — Delete  
-   explanation: **Correct answer: (a) Delete.** The `DELETE` command removes one or more existing rows from a table.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Delete.** The `DELETE` command removes one or more existing rows from a table.
 
    ```sql
    DELETE FROM student
@@ -3012,6 +3616,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - INSERT, UPDATE and DELETE are DML and can be rolled back before COMMIT.
 
+   </details>
+
 47. **Which SQL command removes all rows of a table but keeps the table structure?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) DELETE DATABASE  
    (b) DROP  
@@ -3019,7 +3625,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) ALTER
 
    answer: c — TRUNCATE  
-   explanation: **Correct answer: (c) TRUNCATE.** `TRUNCATE TABLE` removes every row in one go but keeps the table, its columns and constraints, so it is ready for new data.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) TRUNCATE.** `TRUNCATE TABLE` removes every row in one go but keeps the table, its columns and constraints, so it is ready for new data.
 
    ```sql
    TRUNCATE TABLE orders;
@@ -3044,6 +3654,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - In many systems TRUNCATE also resets an auto-increment counter back to its start value; DELETE does not.
    - DELETE fires row-level triggers; TRUNCATE does not.
 
+   </details>
+
 48. **Table emp has rows (A,CSE), (B,CSE), (C,EEE), (D,ICT), (E,ICT), (F,ICT). How many rows does SELECT dept, COUNT(\*) FROM emp GROUP BY dept HAVING COUNT(\*) > 1; return?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 6  
    (b) 1  
@@ -3051,7 +3663,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) 3
 
    answer: c — 2  
-   explanation: **Correct answer: (c) 2.** The query returns one row per department that has more than one employee, and only CSE and ICT qualify.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 2.** The query returns one row per department that has more than one employee, and only CSE and ICT qualify.
 
    **Step 1: GROUP BY dept** makes one group per department:
 
@@ -3084,6 +3700,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - HAVING filters groups; WHERE filters rows before grouping.
    - `COUNT(*)` counts rows; `COUNT(col)` counts non-NULL values of col.
 
+   </details>
+
 49. **Which SQL clause is evaluated first when a query is executed?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) ORDER BY  
    (b) FROM  
@@ -3091,7 +3709,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) WHERE
 
    answer: b — FROM  
-   explanation: **Correct answer: (b) FROM.** The database must first know which table(s) to read, so FROM is processed first, even though SELECT is written first.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) FROM.** The database must first know which table(s) to read, so FROM is processed first, even though SELECT is written first.
 
    The order in which we **write** a query is not the order in which it is **logically processed**. The database starts by loading the table(s) in FROM (and doing any JOINs), then filters rows, groups them, filters groups, and only then picks the columns in SELECT. The real execution plan may be rearranged by the query optimizer, but the result always behaves as if this logical order were followed.
 
@@ -3116,6 +3738,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Because WHERE runs before SELECT, a column alias made in SELECT cannot be used in WHERE, but it can be used in ORDER BY.
 
+   </details>
+
 50. **The ______ operator is used to compare a value to a list of literals values that have been specified.** *[nipu bhai mcq 740]*  
    (a) BETWEEN  
    (b) ANY  
@@ -3123,7 +3747,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) ALL
 
    answer: c — IN  
-   explanation: **Correct answer: (c) IN.** The `IN` operator checks whether a value equals any value in a list that you write out, e.g. `WHERE city IN ('Dhaka', 'Khulna', 'Sylhet')`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) IN.** The `IN` operator checks whether a value equals any value in a list that you write out, e.g. `WHERE city IN ('Dhaka', 'Khulna', 'Sylhet')`.
 
    `IN` is a short form of many `OR` conditions. These two queries are the same:
 
@@ -3155,6 +3783,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - `= ANY (...)` means the same as `IN (...)`.
 
+   </details>
+
 51. **DDL is mainly used to insert, update, and delete individual records.** *[nipu bhai mcq 738]*  
    Which of the following is correct? [nipu bhai mcq 738]
 
@@ -3164,7 +3794,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) 1, 2, 3 and 4
 
    answer: b — 1, 2 and 3 only  
-   explanation: **Correct answer: (b) 1, 2 and 3 only.** Statements 1-3 are true; statement 4 ("DDL is mainly used to insert, update, and delete individual records") is false, because working with records is the job of DML, not DDL.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 1, 2 and 3 only.** Statements 1-3 are true; statement 4 ("DDL is mainly used to insert, update, and delete individual records") is false, because working with records is the job of DML, not DDL.
 
    *Note: the four statements are missing from this entry. From the book's explanation they are: (1) DDL defines database structures such as tables and schemas; (2) DML performs SELECT, INSERT, UPDATE and DELETE; (3) DML can be embedded in a host programming language; (4) DDL is mainly used to insert, update, and delete individual records.*
 
@@ -3195,6 +3829,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Quick test: if it changes the **shape** of a table, it is DDL; if it changes the **rows**, it is DML; if it gives or takes **permission**, it is DCL.
 
+   </details>
+
 52. **Count function in SQL returns the number of** *[nipu bhai mcq 739]*  
    (a) values.  
    (b) distinct values.  
@@ -3202,7 +3838,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) columns.
 
    answer: a — values.  
-   explanation: **Correct answer: (a) values.** `COUNT` is an aggregate function that returns how many values (or rows) match the query.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) values.** `COUNT` is an aggregate function that returns how many values (or rows) match the query.
 
    An *aggregate function* takes many rows and gives back one number. `COUNT` comes in three common forms:
 
@@ -3230,6 +3870,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | AVG(col) | Average | Yes |
    | MAX / MIN(col) | Largest / smallest | Yes |
 
+   </details>
+
 53. **SELECT NULL FROM EMPLOYEE;** *[nipu bhai mcq 740]*  
    Which of the following statements are syntactically valid SQL expressions? [nipu bhai mcq 740]
 
@@ -3239,7 +3881,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) 1, 3 and 5 only
 
    answer: b — 1, 3, 4 and 5 only  
-   explanation: **Correct answer: (b) 1, 3, 4 and 5 only.** Statements 1, 3, 4 and 5 are correct SQL; statement 2 is the odd one out because it compares with NULL using `=`, which never works.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 1, 3, 4 and 5 only.** Statements 1, 3, 4 and 5 are correct SQL; statement 2 is the odd one out because it compares with NULL using `=`, which never works.
 
    *Note: the five statements are missing from this entry. From the book's explanation they are, roughly: (1) a query that selects the NAME column; (2) a query with `WHERE SALARY = NULL`; (3) a query using `LIKE`; (4) a query using `BETWEEN`; (5) `SELECT NULL FROM EMPLOYEE;`.*
 
@@ -3266,6 +3912,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Aggregates like SUM, AVG and COUNT(col) skip NULLs; `COUNT(*)` does not.
    - Any arithmetic with NULL gives NULL: `5 + NULL` = NULL.
 
+   </details>
+
 54. **Consider the following DBMS operations:** *[nipu bhai mcq 738]*  
    P: Creating a new relation  
    Q: Inserting a tuple into an existing relation  
@@ -3279,7 +3927,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) P–DCL, Q–DML, R–DDL, S–DML, T–DDL  
 
    answer: a — P–DDL, Q–DML, R–DCL, S–DML, T–DDL  
-   explanation: **Correct answer: (a) P–DDL, Q–DML, R–DCL, S–DML, T–DDL.** Commands that change the *structure* are DDL, commands that work on the *data rows* are DML, and commands that control *permissions* are DCL.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) P–DDL, Q–DML, R–DCL, S–DML, T–DDL.** Commands that change the *structure* are DDL, commands that work on the *data rows* are DML, and commands that control *permissions* are DCL.
 
    SQL commands are grouped by what they act on:
    - **DDL (Data Definition Language)** defines or changes the structure (schema) of database objects. Creating a new relation is `CREATE TABLE` (P), and changing its structure is `ALTER TABLE` (T). Both are DDL.
@@ -3307,6 +3959,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - `TRUNCATE` is DDL (removes all rows, keeps the structure); `DELETE` is DML (removes chosen rows, can be rolled back).
    - `DROP` removes the table itself, structure and data together.
 
+   </details>
+
 ## Normalization (41)
 
 1. **Which normal form is considered adequate for relational database design?** *[nipu bhai mcq 340]*  
@@ -3316,7 +3970,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) BCNF
 
    answer: b — 3 NF  
-   explanation: **Correct answer: (b) 3 NF.** Third Normal Form is considered adequate for normal relational database design, because it removes most redundancy and anomalies while always allowing a lossless, dependency-preserving decomposition.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 3 NF.** Third Normal Form is considered adequate for normal relational database design, because it removes most redundancy and anomalies while always allowing a lossless, dependency-preserving decomposition.
 
    **Why it is right**
 
@@ -3338,6 +3996,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Every BCNF relation is in 3NF; not every 3NF relation is in BCNF.
    - A relation with only two attributes is always in BCNF.
 
+   </details>
+
 2. **By normalizing relations or sets of relations, one minimizes ____.** *[nipu bhai mcq 340]*  
    (a) Data  
    (b) Fields  
@@ -3345,7 +4005,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Database
 
    answer: c — Redundancy  
-   explanation: **Correct answer: (c) Redundancy.** Normalization splits relations into well-designed smaller relations so that the same fact is not stored many times; that is, it minimizes *redundancy*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Redundancy.** Normalization splits relations into well-designed smaller relations so that the same fact is not stored many times; that is, it minimizes *redundancy*.
 
    **Why it is right**
 
@@ -3370,6 +4034,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - *Denormalization* adds controlled redundancy back to make reads faster.
    - A good decomposition must be **lossless join**; ideally also **dependency preserving**.
 
+   </details>
+
 3. **When a relation is in 2NF and there is ____, it is in 3NF.** *[nipu bhai mcq 340]*  
    (a) Transitive Dependency  
    (b) No Transition Dependency  
@@ -3377,7 +4043,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) No Relational Dependency
 
    answer: b — No Transition Dependency  
-   explanation: **Correct answer: (b) No Transition Dependency.** A relation is in 3NF when it is already in 2NF and has no *transitive dependency* ("transition dependency" in the option is a misspelling of this).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) No Transition Dependency.** A relation is in 3NF when it is already in 2NF and has no *transitive dependency* ("transition dependency" in the option is a misspelling of this).
 
    A *functional dependency* (FD) X → Y means: if you know X, you know exactly one value of Y. A *transitive dependency* is a chain like `StudentID → DeptID → DeptName`. Here DeptName depends on the key only *through* another non-key column, DeptID. This causes repeated data: the department name is stored again for every student of that department. 3NF removes such chains by moving `DeptID, DeptName` into a separate table.
 
@@ -3395,6 +4065,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - BCNF = for every FD X → Y, X must be a superkey.
    - Formal 3NF test: for every non-trivial FD X → A, either X is a superkey or A is a prime attribute (part of some candidate key).
 
+   </details>
+
 4. **What is TRUE about the First Normal Form (1NF)?** *[nipu bhai mcq 340]*  
    (a) If a relation contains an atomic value, it will be 1NF.  
    (b) A table attribute cannot contain more than one value, according to this rule.  
@@ -3402,7 +4074,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** All three statements describe the same rule of First Normal Form: every cell of the table must hold one single, indivisible value.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** All three statements describe the same rule of First Normal Form: every cell of the table must hold one single, indivisible value.
 
    An *atomic value* is a value that cannot be split further in the table's meaning — for example, one phone number, not "0171..., 0181..." in the same cell. A relation is in 1NF when every attribute (column) holds only such single values and there are no repeating groups. If a student has two phone numbers, 1NF says store them in two rows (or a separate table), not in one cell.
 
@@ -3421,6 +4097,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A table in 1NF can still have partial and transitive dependencies — those are fixed by 2NF and 3NF.
    - Every relation in the pure relational model is in 1NF by definition.
 
+   </details>
+
 5. **What is TRUE about the Second Normal Form (2NF)?** *[nipu bhai mcq 340]*  
    (a) Relational must belong to 1NF in the 2NF.  
    (b) All attributes other than the primary key are fully functional in the second normal form  
@@ -3428,7 +4106,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above
 
    answer: c — Both A and B  
-   explanation: **Correct answer: (c) Both A and B.** 2NF has two conditions: the relation must already be in 1NF, and every non-key attribute must be *fully* functionally dependent on the primary key.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Both A and B.** 2NF has two conditions: the relation must already be in 1NF, and every non-key attribute must be *fully* functionally dependent on the primary key.
 
    *Full functional dependency* means a non-key column depends on the **whole** key, not on just a part of it. This only matters when the key is *composite* (made of two or more columns). Example: in `Enroll(StudentID, CourseID, CourseName)`, the key is (StudentID, CourseID), but `CourseName` depends on `CourseID` alone. That is a *partial dependency*, so the table is not in 2NF. The fix is to move `CourseID, CourseName` into its own `Course` table.
 
@@ -3444,6 +4126,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A *prime attribute* is a column that is part of some candidate key; a *non-prime attribute* is not part of any candidate key.
    - 2NF does not remove transitive dependency — that is the job of 3NF.
 
+   </details>
+
 6. **What is TRUE about the Third Normal Form (3NF)?** *[nipu bhai mcq 340]*  
    (a) When a relation is in 2NF and does not contain transitive partial dependencies, it will be in 3NF.  
    (b) Data duplication is reduced by using 3NF.  
@@ -3451,7 +4135,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** 3NF means the relation is in 2NF and has no transitive dependency; because of this it stores less duplicate data and keeps data consistent.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** 3NF means the relation is in 2NF and has no transitive dependency; because of this it stores less duplicate data and keeps data consistent.
 
    A *transitive dependency* is when a non-key column depends on another non-key column, e.g. `EmpID → DeptID → DeptName`. In such a table the department name is repeated for every employee of that department. If the name changes, many rows must be changed, and a missed row makes the data inconsistent (an *update anomaly*). 3NF splits the table so each fact is stored once.
 
@@ -3468,6 +4156,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A 3NF decomposition that is both lossless and dependency preserving always exists; for BCNF it may not.
    - Most practical database designs stop at 3NF or BCNF.
 
+   </details>
+
 7. **If every non key attribute is functionally dependent on the primary key, then the relation will be in** *[nipu bhai mcq 341]*  
    (a) First normal form  
    (b) Second normal form.  
@@ -3475,7 +4165,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Fourth normal form
 
    answer: b — Second normal form.  
-   explanation: **Correct answer: (b) Second normal form.** The statement says every non-key attribute depends (fully) on the primary key. That is exactly the 2NF condition — no partial dependency. It says nothing about transitive dependency, so 3NF is not guaranteed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Second normal form.** The statement says every non-key attribute depends (fully) on the primary key. That is exactly the 2NF condition — no partial dependency. It says nothing about transitive dependency, so 3NF is not guaranteed.
 
    Think of it this way. 2NF only asks: "Does every non-key column depend on the **whole** key?" 3NF asks one more thing: "Does any non-key column depend on **another non-key** column?" The question only answers the first.
 
@@ -3500,6 +4194,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - "Every determinant is a candidate key" → **BCNF**.
    - "No multivalued dependency" → **4NF**; "no join dependency" → **5NF**.
 
+   </details>
+
 8. **Given the functional dependencies: X → W, X → Y, Y → Z and Z → PQ. Which of the following does not hold good?** *[nipu bhai mcq 341]*  
    (a) X→ Z  
    (b) W → Z  
@@ -3507,7 +4203,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of these
 
    answer: b — W → Z  
-   explanation: **Correct answer: (b) W → Z.** Nothing in the given FDs starts from W, so W cannot determine Z. Both X → Z and X → WY can be derived, so they hold.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) W → Z.** Nothing in the given FDs starts from W, so W cannot determine Z. Both X → Z and X → WY can be derived, so they hold.
 
    To check whether an FD P → Q holds, find the *attribute closure* P⁺ — the set of all attributes that P can determine using the given FDs — and see if Q is inside it.
 
@@ -3537,6 +4237,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Decomposition (derived) | If X → YZ, then X → Y and X → Z |
    | Pseudo-transitivity (derived) | If X → Y and WY → Z, then WX → Z |
 
+   </details>
+
 9. **For a database relation A(a, b, c, d) where the domains of a, b, c and d include only atomic values, only the following functional dependencies and those that can be inferred from them hold. a → c, b → d. The relation is in** *[nipu bhai mcq 341]*  
    (a) First normal form but not in second normal form  
    (b) Second normal form but not in third normal form  
@@ -3544,7 +4246,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above
 
    answer: a — First normal form but not in second normal form  
-   explanation: **Correct answer: (a) First normal form but not in second normal form.** The only candidate key is `ab`, and both `a → c` and `b → d` are partial dependencies, so 2NF fails. All values are atomic, so 1NF holds.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) First normal form but not in second normal form.** The only candidate key is `ab`, and both `a → c` and `b → d` are partial dependencies, so 2NF fails. All values are atomic, so 1NF holds.
 
    Step 1 — find the key. a and b never appear on the right side of any FD, so every key must contain both. (ab)⁺ = {a, b} + c (from a → c) + d (from b → d) = {a, b, c, d}. So `ab` is the only candidate key.
 
@@ -3565,6 +4271,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Fix: decompose into `R1(a, c)`, `R2(b, d)`, `R3(a, b)` — every table is now in BCNF.
    - This question is from GATE CS 1997.
 
+   </details>
+
 10. **Third normal form is inadequate in situations where the relation** *[nipu bhai mcq 341]*  
    (a) Has multiple candidate keys  
    (b) Has candidate keys that are composite  
@@ -3572,7 +4280,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** 3NF is not enough when a relation has more than one candidate key, the keys are composite, and the keys overlap (share a column). This gap is why BCNF was introduced.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** 3NF is not enough when a relation has more than one candidate key, the keys are composite, and the keys overlap (share a column). This gap is why BCNF was introduced.
 
    A *candidate key* is a minimal set of columns that identifies each row uniquely. 3NF allows an FD X → A where X is not a superkey, as long as A is a *prime attribute* (part of some candidate key). When several composite keys overlap, such FDs can still cause repeated data and anomalies, yet 3NF does not catch them. BCNF closes the gap by requiring the left side of every non-trivial FD to be a superkey.
 
@@ -3589,6 +4301,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Every BCNF relation is in 3NF, but not every 3NF relation is in BCNF.
    - BCNF decomposition is always lossless but may not preserve all dependencies.
 
+   </details>
+
 11. **If a relation scheme is in BCNF, then it is also in** *[nipu bhai mcq 342]*  
    (a) First normal form  
    (b) Second normal form  
@@ -3596,7 +4310,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** Normal forms are nested: each higher form includes all the rules of the lower ones. So a BCNF relation is automatically in 3NF, 2NF and 1NF.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** Normal forms are nested: each higher form includes all the rules of the lower ones. So a BCNF relation is automatically in 3NF, 2NF and 1NF.
 
    Each normal form is defined as "the previous form + one more rule". 2NF = 1NF + no partial dependency. 3NF = 2NF + no transitive dependency. BCNF = for every non-trivial FD X → Y, X is a superkey — and this rule is stronger than the 3NF rule, so it also removes partial and transitive dependencies. Because BCNF is more restrictive, any relation that passes BCNF also passes every weaker test.
 
@@ -3614,6 +4332,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A relation with only two attributes is always in BCNF.
    - 4NF deals with multivalued dependency; 5NF (also called PJNF) deals with join dependency.
 
+   </details>
+
 12. **For relation R(A, B, C, D, E, F) the set of FD's are [A → BC, B → CD, C → DE, D → EF, E → FA] What is the candidate key for R?** *[nipu bhai mcq 342]*  
    (a) A  
    (b) C  
@@ -3621,7 +4341,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) F
 
    answer: a — A  
-   explanation: **Correct answer: (a) A** (as the book expects). A⁺ contains every attribute, so A is a candidate key. Note: C and D are candidate keys as well, so options (b) and (c) are also correct — the question is badly framed. Only F is definitely not a key.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) A** (as the book expects). A⁺ contains every attribute, so A is a candidate key. Note: C and D are candidate keys as well, so options (b) and (c) are also correct — the question is badly framed. Only F is definitely not a key.
 
    To test a candidate key, compute its *closure* (everything it determines). If the closure is all of R and the set is minimal (a single attribute is always minimal), it is a candidate key.
 
@@ -3645,6 +4369,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - When FDs form a cycle (A → … → E → A), every attribute in the cycle tends to be a key.
    - An attribute that never appears on any right-hand side must be in every key.
 
+   </details>
+
 13. **A set of FDs is given for a relation R(A, B, C, D, E, F, G): (A → B, BC → DE, AEF → G). What is the closure of {A, C}+ under this set?** *[nipu bhai mcq 342]*  
    (a) A, B, C  
    (b) A, B, C, D  
@@ -3652,7 +4378,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) A, B, C, D, E
 
    answer: d — A, B, C, D, E  
-   explanation: **Correct answer: (d) A, B, C, D, E.** Starting from {A, C} and applying the FDs repeatedly adds B, then D and E. G cannot be added because F is never reached.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) A, B, C, D, E.** Starting from {A, C} and applying the FDs repeatedly adds B, then D and E. G cannot be added because F is never reached.
 
    The *closure* {A, C}⁺ is the set of all attributes that A and C together can determine. Algorithm: start with the set itself, then keep applying any FD whose left side is fully inside the set, until nothing new is added.
 
@@ -3677,6 +4407,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Closure is used to: test whether an FD holds (Y ⊆ X⁺?), find candidate keys, and check equivalence of two FD sets.
    - Attributes that appear on no right side (here A, C, F) must be in every candidate key — so the key of this R must include A, C and F; (ACF)⁺ = all, so ACF is the candidate key.
 
+   </details>
+
 14. **Relation R has attributes A, B, C, D, E, F, G, H, I, J and satisfies FD's: ABD → E, C → J, AB → G, CI → I, B → F, G → HI. Find candidate key** *[nipu bhai mcq 343]*  
    (a) A, B, C. I  
    (b) A, B, C, D, G  
@@ -3684,7 +4416,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) A, B, C, D
 
    answer: d — A, B, C, D  
-   explanation: **Correct answer: (d) A, B, C, D.** (ABCD)⁺ gives all ten attributes, and A, B, C and D are each required, so ABCD is the (only) candidate key.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) A, B, C, D.** (ABCD)⁺ gives all ten attributes, and A, B, C and D are each required, so ABCD is the (only) candidate key.
 
    FDs: `ABD → E`, `C → J`, `AB → G`, `CI → I`, `B → F`, `G → HI`.
 
@@ -3711,6 +4447,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - `CI → I` is a *trivial* FD (the right side is inside the left side), so it gives no new information.
    - Non-prime attributes here (E, F, G, H, I, J) depend on parts of the key (e.g. B → F), so this relation is not even in 2NF.
 
+   </details>
+
 15. **Consider the relation R with four attributes A, B, C and D the functional dependencies {(A, B) → (C, D) and C → D}. Which of the following statements is/are correct?** *[nipu bhai mcq 343]*  
    (a) C is key for relation R  
    (b) R is in 3 NF  
@@ -3718,7 +4456,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) R is in BCNF
 
    answer: c — Functional dependency C → D violates 3 NF  
-   explanation: **Correct answer: (c) Functional dependency C → D violates 3NF.** The only candidate key is AB. In C → D, C is not a superkey and D is not a prime attribute, so the 3NF rule is broken.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Functional dependency C → D violates 3NF.** The only candidate key is AB. In C → D, C is not a superkey and D is not a prime attribute, so the 3NF rule is broken.
 
    Step 1 — key: A and B never appear on a right side, and (AB)⁺ = {A, B, C, D}. So AB is the only candidate key. Prime attributes: A, B. Non-prime: C, D.
 
@@ -3738,6 +4480,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A non-key → non-key FD is the typical sign of a 3NF violation.
    - A part-of-key → non-key FD is the typical sign of a 2NF violation.
 
+   </details>
+
 16. **Consider a relation schema R= (A, B, C, D, E, F, G, H, I) on which the following functional dependency hold (ABD → E, AB → G, B → F, C → J, CJ → I. G → H) then what are the candidate keys of R?** *[nipu bhai mcq 343]*  
    (a) A, B, C, D  
    (b) A, B, G, F  
@@ -3745,7 +4489,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) A, B, C
 
    answer: a — A, B, C, D  
-   explanation: **Correct answer: (a) A, B, C, D.** A, B, C and D never appear on the right side of any FD, so every key must contain them, and (ABCD)⁺ covers every attribute of R.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) A, B, C, D.** A, B, C and D never appear on the right side of any FD, so every key must contain them, and (ABCD)⁺ covers every attribute of R.
 
    Note: the FDs mention J, but J is not listed in R. Whether J is counted or not, the answer is the same: C → J and CJ → I together give C → I.
 
@@ -3773,6 +4521,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - If the core's closure already covers all attributes, the core is the **only** candidate key.
    - This is the same pattern as GATE-style "find the candidate key" questions: always check minimality after finding a super key.
 
+   </details>
+
 17. **Which statement is not true for functional dependency?** *[nipu bhai mcq 369]*  
    (a) A functional dependency is denoted as X→Y  
    (b) foundation of database normalization  
@@ -3780,7 +4530,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) a many-to-many relationship is a functional dependency
 
    answer: d — a many-to-many relationship is a functional dependency  
-   explanation: **Correct answer: (d) a many-to-many relationship is a functional dependency.** This is false. In an FD X → Y, each value of X maps to exactly **one** value of Y. A many-to-many relationship lets one value map to many values, so it cannot be an FD.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) a many-to-many relationship is a functional dependency.** This is false. In an FD X → Y, each value of X maps to exactly **one** value of Y. A many-to-many relationship lets one value map to many values, so it cannot be an FD.
 
    A *functional dependency* (FD) is a constraint between two sets of attributes in a relation. X → Y means: whenever two rows have the same X value, they must also have the same Y value. X is called the *determinant* and Y the *dependent*. Example: `RollNo → Name` — one roll number always gives one name. But `Student ↔ Course` is many-to-many: one student takes many courses, so `Student → Course` does not hold.
 
@@ -3797,6 +4551,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - *Multivalued dependency* X →→ Y: one X value gives a **set** of Y values; it is the basis of 4NF.
    - FD rules (Armstrong's axioms): reflexivity, augmentation, transitivity.
 
+   </details>
+
 18. **Tables in second normal form (2NF):** *[nipu bhai mcq 370]*  
    (a) Eliminate all hidden dependencies  
    (b) Eliminate the possibility of a insertion anomalies  
@@ -3804,7 +4560,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Have all non key fields depend on the whole primary key
 
    answer: d — Have all non key fields depend on the whole primary key  
-   explanation: **Correct answer: (d) Have all non key fields depend on the whole primary key.** That is the 2NF rule: no *partial dependency*, so no non-key field depends on only part of a composite key.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Have all non key fields depend on the whole primary key.** That is the 2NF rule: no *partial dependency*, so no non-key field depends on only part of a composite key.
 
    Example: `OrderLine(OrderID, ProductID, Qty, ProductName)` with key (OrderID, ProductID). `Qty` depends on both columns — fine. `ProductName` depends only on `ProductID` — a partial dependency. To reach 2NF, move `ProductName` into a `Product(ProductID, ProductName)` table. Now every non-key field in each table depends on the whole key.
 
@@ -3820,6 +4580,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - *Insertion anomaly*: cannot add a fact without unrelated data. *Update anomaly*: the same fact must be changed in many rows. *Deletion anomaly*: deleting a row loses an unrelated fact.
    - 3NF removes transitive dependency; BCNF requires every determinant to be a candidate key.
 
+   </details>
+
 19. **Functional Dependencies are the types of constraints that are based on** *[nipu bhai mcq 370], [nipu bhai mcq 743]*  
    (a) Key  
    (b) Key revisited  
@@ -3827,7 +4589,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the mentioned
 
    answer: a — Key  
-   explanation: **Correct answer: (a) Key.** A functional dependency is a generalisation of the idea of a key. A key says "these columns decide the whole row"; an FD says "these columns decide some other columns".
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Key.** A functional dependency is a generalisation of the idea of a key. A key says "these columns decide the whole row"; an FD says "these columns decide some other columns".
 
    If K is a key of relation R, then K → (all attributes of R). So a key constraint is just a special FD whose right side is the whole relation. FDs widen this idea: X → Y can hold even when X is not a key (for example `DeptID → DeptName` inside an Employee table). This is why textbooks such as Korth describe FDs as constraints based on, and extending, the notion of keys. This MCQ appears in Sanfoundry's DBMS set with answer "Key".
 
@@ -3844,6 +4610,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - X is a super key of R exactly when X → R (X⁺ = all attributes).
    - FDs are used to find keys, test normal forms, and check lossless and dependency-preserving decompositions.
 
+   </details>
+
 20. **The primary purpose of normalizing a database is to:** *[nipu bhai mcq 370]*  
    (a) Reduce the database size  
    (b) Increase query speed  
@@ -3851,7 +4619,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Simplify security management
 
    answer: c — Reduce data redundancy and improve data integrity  
-   explanation: **Correct answer: (c) Reduce data redundancy and improve data integrity.** Normalization splits data into well-structured tables so each fact is stored once. That removes duplicate data and keeps the data correct and consistent.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Reduce data redundancy and improve data integrity.** Normalization splits data into well-structured tables so each fact is stored once. That removes duplicate data and keeps the data correct and consistent.
 
    *Data redundancy* means the same fact stored in many places. *Data integrity* means the data stays accurate and consistent. When a customer's address is stored in every order row, changing it needs many updates, and missing one makes the data disagree with itself (an *anomaly*). Normalization stores the address once in a Customer table and links orders to it with a key.
 
@@ -3868,6 +4640,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Normalization is done by **decomposition**, which must be **lossless** (no data lost on join) and ideally **dependency preserving**.
    - Denormalization adds redundancy back on purpose to speed up reads.
 
+   </details>
+
 21. **A table is in 3NF if it is in 2NF and if it has no ___________** *[nipu bhai mcq 372]*  
    (a) Functional Dependencies  
    (b) Transitive Dependencies  
@@ -3875,7 +4649,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Multivalued Dependencies
 
    answer: b — Transitive Dependencies  
-   explanation: **Correct answer: (b) Transitive Dependencies.** A table is in 3NF when it is in 2NF and no non-key attribute depends on the key through another non-key attribute.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Transitive Dependencies.** A table is in 3NF when it is in 2NF and no non-key attribute depends on the key through another non-key attribute.
 
    A *transitive dependency* is a chain A → B → C, where A is the key and B and C are non-key columns. Example: `Student(RollNo, HallID, HallName)` — `RollNo → HallID` and `HallID → HallName`, so HallName depends on RollNo only through HallID. The hall name repeats for every student of that hall. Splitting into `Student(RollNo, HallID)` and `Hall(HallID, HallName)` puts the table in 3NF.
 
@@ -3891,6 +4669,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Codd's phrase: every non-key attribute must depend on "the key, the whole key, and nothing but the key".
    - 2NF → no partial dependency; 3NF → no transitive dependency; BCNF → every determinant is a candidate key; 4NF → no multivalued dependency.
 
+   </details>
+
 22. **Which normal form is concerned with removing partial dependency between columns of a database table?** *[nipu bhai mcq 372]*  
    (a) 1NF  
    (b) 2NF  
@@ -3898,7 +4678,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) BCNF
 
    answer: b — 2NF  
-   explanation: **Correct answer: (b) 2NF.** Second Normal Form removes *partial dependency* — a non-key column that depends on only part of a composite key.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 2NF.** Second Normal Form removes *partial dependency* — a non-key column that depends on only part of a composite key.
 
    A partial dependency can only exist when the key has two or more columns. Example: in `Result(StudentID, SubjectCode, Marks, SubjectName)`, the key is (StudentID, SubjectCode). `SubjectName` depends on `SubjectCode` alone, which is half of the key. 2NF fixes it by moving `SubjectName` to a `Subject(SubjectCode, SubjectName)` table.
 
@@ -3919,6 +4703,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | 4NF | No non-trivial multivalued dependency | Multivalued dependency |
    | 5NF | No non-trivial join dependency | Join dependency |
 
+   </details>
+
 23. **The ____________ normalization introduced by Chris Date, Hugh Darwen, and Nikos Lorentzos.** *[nipu bhai mcq 372]*  
    (a) Third  
    (b) Fourth  
@@ -3926,7 +4712,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Sixth
 
    answer: d — Sixth  
-   explanation: **Correct answer: (d) Sixth.** Sixth Normal Form (6NF) was defined by C. J. Date, Hugh Darwen and Nikos Lorentzos in their book *Temporal Data and the Relational Model* (2003).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Sixth.** Sixth Normal Form (6NF) was defined by C. J. Date, Hugh Darwen and Nikos Lorentzos in their book *Temporal Data and the Relational Model* (2003).
 
    A relation is in 6NF when it cannot be split any further without losing information — every *join dependency* it has is trivial. In practice, a 6NF table holds a key plus at most one other attribute. The authors designed it for *temporal data* — data with time intervals, like "this employee had this salary from date X to date Y" — so that each fact can change over time on its own.
 
@@ -3950,6 +4740,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - 6NF is used in some data warehouses (e.g. Anchor Modeling).
 
+   </details>
+
 24. **False statement for normalization-** *[nipu bhai mcq 372]*  
    (a) Normalization organizes data into multiple tables based on logical relationships, making the database more manageable and understandable.  
    (b) Normalization aims to eliminate duplicate data  
@@ -3957,7 +4749,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) It doesn’t follow a series of guidelines
 
    answer: d — It doesn’t follow a series of guidelines  
-   explanation: **Correct answer: (d) It doesn't follow a series of guidelines.** This is false. Normalization follows a clear step-by-step set of rules called *normal forms* (1NF, 2NF, 3NF, BCNF, 4NF, 5NF).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) It doesn't follow a series of guidelines.** This is false. Normalization follows a clear step-by-step set of rules called *normal forms* (1NF, 2NF, 3NF, BCNF, 4NF, 5NF).
 
    Normalization is a systematic design process. You start with one big table, check it against 1NF, then 2NF, then 3NF and so on, and at each step you split the table to remove one kind of problem (non-atomic values, partial dependency, transitive dependency …). Each normal form is a guideline with an exact test, so the process is anything but guideline-free.
 
@@ -3974,6 +4770,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Normalization removes **insertion, update and deletion** anomalies.
    - The opposite process, **denormalization**, adds controlled redundancy to speed up reads.
 
+   </details>
+
 25. **Which normal form is concerned with removing transitive dependency?** *[nipu bhai mcq 374]*  
    (a) 1NF  
    (b) 2NF  
@@ -3981,7 +4779,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) BCNF
 
    answer: c — 3NF  
-   explanation: **Correct answer: (c) 3NF.** Third Normal Form removes *transitive dependency*, where a non-key column depends on another non-key column instead of directly on the key. (3NF is **not** the highest normal form — BCNF, 4NF, 5NF and 6NF come after it.)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 3NF.** Third Normal Form removes *transitive dependency*, where a non-key column depends on another non-key column instead of directly on the key. (3NF is **not** the highest normal form — BCNF, 4NF, 5NF and 6NF come after it.)
 
    Example: `Employee(EmpID, DeptID, DeptLocation)` has `EmpID → DeptID` and `DeptID → DeptLocation`. DeptLocation reaches the key only through DeptID, which is a transitive dependency. Storing the location in every employee row wastes space and causes update anomalies. 3NF splits it into `Employee(EmpID, DeptID)` and `Dept(DeptID, DeptLocation)`.
 
@@ -4002,6 +4804,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | 4NF | No non-trivial multivalued dependency | Multivalued dependency |
    | 5NF | No non-trivial join dependency | Join dependency |
 
+   </details>
+
 26. **Consider a relation R(A, B, C, D, E) with the following functional dependencies:** *[nipu bhai mcq 374]*  
    A → BC
    B → D
@@ -4014,7 +4818,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) R is not in 2NF
 
    answer: a — A is a candidate key  
-   explanation: **Correct answer: (a) A is a candidate key.** A⁺ contains all five attributes and A is a single attribute, so A is a candidate key (in fact the only one).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) A is a candidate key.** A⁺ contains all five attributes and A is a single attribute, so A is a candidate key (in fact the only one).
 
    Step 1 — closure of A:
 
@@ -4042,6 +4850,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Super key = closure is everything; candidate key = minimal super key.
    - 3NF violation sign: non-key → non-key FD (here B → D).
 
+   </details>
+
 27. **Which of the following is the primary objective of performing Denormalization in a database?** *[nipu bhai mcq 376]*  
    (a) To eliminate all redundant data and functional dependencies  
    (b) To improve the performance of read-intensive queries by reducing the number of joins  
@@ -4049,7 +4859,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) To increase the speed of INSERT and UPDATE operations by simplifying the table structure
 
    answer: b — To improve the performance of read-intensive queries by reducing the number of joins  
-   explanation: **Correct answer: (b) To improve the performance of read-intensive queries by reducing the number of joins.** Denormalization adds some redundant data on purpose so that frequent queries can read from fewer tables.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) To improve the performance of read-intensive queries by reducing the number of joins.** Denormalization adds some redundant data on purpose so that frequent queries can read from fewer tables.
 
    *Denormalization* is an optimization done **after** a database has been normalized. In a fully normalized design, data is spread over many tables, and a query often needs several *joins* (combining rows from two tables on a matching key). Joins are expensive on large tables. By copying a few columns (e.g. customer name into the Orders table), or storing pre-computed totals or summary tables, reads become faster and simpler.
 
@@ -4066,6 +4880,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Bad for: write-heavy systems (OLTP) where consistency matters most.
    - Cost: extra storage, risk of inconsistent copies, more complex updates.
 
+   </details>
+
 28. **In which of the following scenarios is Denormalization most likely to be preferred over high levels of Normalization?** *[nipu bhai mcq 376]*  
    (a) A banking system where data consistency and atomicity of transactions are the highest priority  
    (b) A real-time inventory system where stock levels are updated thousands of times per second  
@@ -4073,7 +4889,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) A metadata repository that requires strict adherence to 5NF to prevent join dependencies
 
    answer: c — A reporting dashboard for an e-commerce site that aggregates millions of historical sales records  
-   explanation: **Correct answer: (c) A reporting dashboard for an e-commerce site that aggregates millions of historical sales records.** This is a read-heavy workload on data that rarely changes, which is exactly where denormalization pays off.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) A reporting dashboard for an e-commerce site that aggregates millions of historical sales records.** This is a read-heavy workload on data that rarely changes, which is exactly where denormalization pays off.
 
    *Denormalization* stores some data redundantly (for example, summary tables of daily sales, or the product name copied into each sales row) so that queries need fewer joins and fewer repeated calculations. A dashboard mostly *reads* and *aggregates* large volumes of old data. Historical sales are not updated, so the main downside of redundancy — keeping many copies in sync — hardly matters. Data warehouses and reporting systems use star schemas, which are denormalized for this reason.
 
@@ -4092,6 +4912,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Star schema = one fact table + denormalized dimension tables; snowflake schema normalizes the dimensions.
 
+   </details>
+
 29. **Which of the following operations is commonly reduced through denormalization?** *[nipu bhai mcq 376]*  
    (a) Projection  
    (b) Selection  
@@ -4099,7 +4921,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Aggregation
 
    answer: c — Join  
-   explanation: **Correct answer: (c) Join.** Denormalization copies related data into one table, so queries no longer have to *join* several tables to get it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Join.** Denormalization copies related data into one table, so queries no longer have to *join* several tables to get it.
 
    A *join* combines rows from two tables on a matching column, such as `Orders.Customer_ID = Customers.Customer_ID`. In a normalized design, customer details live only in the Customers table, so showing an order with the customer's name and city needs a join every time. On large tables this is one of the most expensive operations a database does.
 
@@ -4120,6 +4946,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Denormalization trades **faster reads** for **extra storage and harder updates**.
    - Materialized views are a controlled way to store pre-joined or pre-aggregated data.
 
+   </details>
+
 30. **Which of the following best differentiates normalization and denormalization?** *[nipu bhai mcq 376]*  
    (a) Normalization increases query speed; denormalization decreases it  
    (b) Normalization removes redundant data; denormalization adds it for performance  
@@ -4127,7 +4955,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Denormalization ensures referential integrity
 
    answer: b — Normalization removes redundant data; denormalization adds it for performance  
-   explanation: **Correct answer: (b) Normalization removes redundant data; denormalization adds it for performance.** These two processes move in opposite directions: one splits tables to remove duplicates, the other merges or copies data back to make reads faster.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Normalization removes redundant data; denormalization adds it for performance.** These two processes move in opposite directions: one splits tables to remove duplicates, the other merges or copies data back to make reads faster.
 
    *Normalization* divides data into smaller related tables so that every fact is stored once; this protects data integrity. *Denormalization* is applied later on a normalized design: it deliberately repeats some data so frequent queries avoid joins.
 
@@ -4151,6 +4983,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Write / update | Easier, consistent | Harder, risk of inconsistency |
    | Best for | OLTP | OLAP, reporting |
 
+   </details>
+
 31. **In which scenario is denormalization most beneficial?** *[nipu bhai mcq 376]*  
    (a) When updates are frequent  
    (b) When data changes frequently  
@@ -4158,7 +4992,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) When memory usage must be minimized
 
    answer: c — When reads are frequent and joins are expensive  
-   explanation: **Correct answer: (c) When reads are frequent and joins are expensive.** Denormalization saves join work on every read, so it pays off when the same data is read very often and joining it is costly.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) When reads are frequent and joins are expensive.** Denormalization saves join work on every read, so it pays off when the same data is read very often and joining it is costly.
 
    *Denormalization* copies data (or stores pre-computed totals) so a query can get everything from one table. The price is that every copy must be updated whenever the data changes. So the trade-off is simple: if reads are many and writes are few, the time saved on reads is much bigger than the extra cost of updates.
 
@@ -4174,6 +5012,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Avoid it when: write-heavy workload, strict consistency needed, storage is tight, normalized queries are already fast.
    - Common forms: redundant columns, derived (pre-computed) columns, summary tables, materialized views, merged tables.
 
+   </details>
+
 32. **R(A, B, C, D) is a relation. Which of the following does not have a lossless-join, dependency preserving BCNF decomposition?** *[nipu bhai mcq 376]*  
    (a) A→B, B→CD  
    (b) A → B, B → C, C→D  
@@ -4181,7 +5021,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) A →BCD
 
    answer: c — AB →C, C → AD  
-   explanation: **Correct answer: (c) AB → C, C → AD.** Here C → A breaks BCNF, but any decomposition that fixes it separates A, B and C, so the dependency AB → C can no longer be checked in one table. (GATE CS 2001.)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) AB → C, C → AD.** Here C → A breaks BCNF, but any decomposition that fixes it separates A, B and C, so the dependency AB → C can no longer be checked in one table. (GATE CS 2001.)
 
    *BCNF* needs the left side of every non-trivial FD to be a superkey. A decomposition is *lossless* when joining the parts gives back exactly the original rows, and *dependency preserving* when every FD can be checked inside a single part.
 
@@ -4205,6 +5049,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Lossless test for a split into R1 and R2: R1 ∩ R2 must be a key of R1 or of R2.
    - Classic warning sign: a non-key attribute determines part of a composite key (here C → A with key AB).
 
+   </details>
+
 33. **Relation R with an associated set of functional dependencies, F, is decomposed into BCNF. The redundancy (arising out of functional dependencies) in the resulting set of relations is –** *[nipu bhai mcq 377]*  
    (a) Zero  
    (b) More than zero but less than that of an equivalent 3NF decomposition  
@@ -4212,7 +5058,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Indeterminate
 
    answer: a — Zero  
-   explanation: **Correct answer: (a) Zero.** In BCNF the left side of every non-trivial functional dependency is a superkey, so no fact decided by a functional dependency can be stored twice.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Zero.** In BCNF the left side of every non-trivial functional dependency is a superkey, so no fact decided by a functional dependency can be stored twice.
 
    A *functional dependency* (FD) X → Y means: if two rows have the same X, they must have the same Y. Redundancy appears when X is **not** a key — then many rows share the same X and all of them repeat the same Y. *Boyce-Codd Normal Form* (BCNF) says: for every non-trivial FD X → Y, X must be a *superkey* (a set of attributes that identifies each row uniquely). If X is a superkey, no two rows can share X, so Y is never repeated. That is why the redundancy that comes **from FDs** is zero. (Redundancy from *multivalued dependencies* can still exist; 4NF removes that.)
 
@@ -4236,6 +5086,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - This question is GATE CS 2002.
    - *Prime attribute* = an attribute that is part of some candidate key.
 
+   </details>
+
 34. **The main purpose of normalization is to** *[nipu bhai mcq clouditorg exam]*  
    (a) increase redundancy  
    (b) reduce data redundancy  
@@ -4243,7 +5095,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) speed up the network
 
    answer: b — reduce data redundancy  
-   explanation: **Correct answer: (b) reduce data redundancy.** Normalization splits a badly designed table into smaller, well-structured tables so the same fact is not stored again and again.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) reduce data redundancy.** Normalization splits a badly designed table into smaller, well-structured tables so the same fact is not stored again and again.
 
    *Redundancy* means the same data is repeated in many rows. For example, if a department's name and head are stored in every employee row, a change of head must be made in hundreds of rows. Repetition wastes space and causes **anomalies** (problems when we change data):
    - *Insertion anomaly* — you cannot add a fact without adding some unrelated fact.
@@ -4264,6 +5120,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Decomposition must be **lossless** (joining back gives the original table) and ideally **dependency preserving**.
    - Downside of heavy normalization: more tables, so more joins in queries.
 
+   </details>
+
 35. **Second Normal Form (2NF) removes** *[nipu bhai mcq clouditorg exam]*  
    (a) partial dependency  
    (b) transitive dependency  
@@ -4271,7 +5129,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) primary keys
 
    answer: a — partial dependency  
-   explanation: **Correct answer: (a) partial dependency.** A table is in 2NF when it is in 1NF and no non-prime attribute depends on only *part* of a composite candidate key.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) partial dependency.** A table is in 2NF when it is in 1NF and no non-prime attribute depends on only *part* of a composite candidate key.
 
    A *partial dependency* happens when the key has two or more columns and some non-key column depends on just one of them. Example: in `Enroll(StudentID, CourseID, CourseName)` the key is (StudentID, CourseID), but `CourseID → CourseName`. CourseName depends on only half of the key, so it repeats for every student in that course. 2NF fixes this by moving `CourseID, CourseName` into a separate `Course` table.
 
@@ -4293,6 +5155,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | 4NF | BCNF + no multivalued dependency |
    | 5NF | 4NF + no join dependency |
 
+   </details>
+
 36. **Third Normal Form (3NF) removes:** *[nipu bhai mcq clouditorg exam]*  
    (a) Transitive dependency  
    (b) Partial dependency  
@@ -4300,7 +5164,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Multivalued attributes
 
    answer: a — Transitive dependency  
-   explanation: **Correct answer: (a) Transitive dependency.** A table is in 3NF when it is in 2NF and no non-prime attribute depends on the key *through* another non-prime attribute.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Transitive dependency.** A table is in 3NF when it is in 2NF and no non-prime attribute depends on the key *through* another non-prime attribute.
 
    A *transitive dependency* is a chain: Key → X and X → Y, where X is not a key. Then Y depends on the key only indirectly. Example: `Student(Roll, Dept, DeptHead)` with `Roll → Dept` and `Dept → DeptHead`. DeptHead is repeated for every student of the same department. 3NF splits it into `Student(Roll, Dept)` and `Department(Dept, DeptHead)`.
 
@@ -4319,6 +5187,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - BCNF → every determinant must be a superkey (stricter than 3NF).
    - 3NF decomposition is always lossless **and** dependency preserving.
 
+   </details>
+
 37. **R(A,B,C) has the FDs AB→C and C→B. The highest normal form of R is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 3NF  
    (b) 1NF  
@@ -4326,7 +5196,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) 2NF
 
    answer: a — 3NF  
-   explanation: **Correct answer: (a) 3NF.** Every attribute of R is part of some candidate key, so 3NF holds; but in C → B the left side C is not a superkey, so BCNF fails.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 3NF.** Every attribute of R is part of some candidate key, so 3NF holds; but in C → B the left side C is not a superkey, so BCNF fails.
 
    **Step 1: Find the candidate keys.**
    - AB⁺ = {A, B, C} (using AB → C). So **AB** is a key.
@@ -4352,6 +5226,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - If a relation has only **two attributes**, it is always in BCNF.
    - This pattern (AB → C, C → B) is the classic "3NF but not BCNF" case: any BCNF decomposition of it loses the dependency AB → C.
 
+   </details>
+
 38. **Which is a bottom-up approach to database design that design by examining the relationship between attributes:** *[nipu bhai mcq 742]*  
    (a) Functional dependency  
    (b) Database modeling  
@@ -4359,7 +5235,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Decomposition
 
    answer: c — Normalization  
-   explanation: **Correct answer: (c) Normalization.** Normalization is the bottom-up design technique: it starts from individual attributes and the functional dependencies between them, and builds well-formed tables from there.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Normalization.** Normalization is the bottom-up design technique: it starts from individual attributes and the functional dependencies between them, and builds well-formed tables from there.
 
    There are two broad ways to design a database:
    - **Top-down** — start with big things (entities and relationships) and refine them. This is *ER modeling*.
@@ -4378,6 +5258,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - In practice, designers use ER modeling first and then normalization to check and refine the tables.
    - Normalization was proposed by E. F. Codd; 1NF in 1970, 2NF and 3NF in 1971, BCNF in 1974.
 
+   </details>
+
 39. **Which approach starts by analyzing functional dependencies among attributes and then decomposes relations into smaller relations?** *[nipu bhai mcq 743]*  
    (a) ER Modeling  
    (b) Normalization  
@@ -4385,7 +5267,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Indexing
 
    answer: b — Normalization  
-   explanation: **Correct answer: (b) Normalization.** Normalization studies the functional dependencies among attributes and then decomposes (splits) a relation into smaller relations that have less redundancy.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Normalization.** Normalization studies the functional dependencies among attributes and then decomposes (splits) a relation into smaller relations that have less redundancy.
 
    How normalization works:
    - **Step 1:** List the attributes and the *functional dependencies* (FDs) among them. An FD X → Y means X decides Y.
@@ -4406,6 +5292,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Lossless test for splitting R into R1 and R2: the common attributes (R1 ∩ R2) must be a key of R1 or of R2.
    - 3NF can always keep both properties; BCNF guarantees lossless but not always dependency preservation.
 
+   </details>
+
 40. **Which forms are based on the concept of functional dependency:** *[nipu bhai mcq 743]*  
    (a) 1NF  
    (b) 2NF  
@@ -4413,7 +5301,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) 4NF
 
    answer: c — 3NF  
-   explanation: **Correct answer: (c) 3NF.** 3NF is defined directly in terms of functional dependencies: no non-prime attribute may depend on the key transitively, through another non-key attribute.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 3NF.** 3NF is defined directly in terms of functional dependencies: no non-prime attribute may depend on the key transitively, through another non-key attribute.
 
    A *functional dependency* (FD) X → Y means the value of X decides the value of Y. 3NF says: for every non-trivial FD X → Y, either X is a *superkey* (identifies each row) or Y is a *prime attribute* (part of some candidate key). This rule only makes sense in the language of FDs, so 3NF is the textbook example of an FD-based normal form.
 
@@ -4437,6 +5329,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Example FD: in `STUDENT(Roll, Name, Dept, DeptHead)`, `Dept → DeptHead` means each department has exactly one head.
 
+   </details>
+
 41. **Consider relation: STUDENT(Roll, Name, Dept, DeptHead) Suppose: Dept → DeptHead What does this functional dependency mean?** *[nipu bhai mcq 743]*  
    (a) Roll determines DeptHead  
    (b) DeptHead determines Dept  
@@ -4444,7 +5338,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Name determines Dept  
 
    answer: c — Dept determines DeptHead  
-   explanation: **Correct answer: (c) Dept determines DeptHead.** The arrow X → Y is read "X determines Y", so Dept → DeptHead means each department has exactly one department head.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Dept determines DeptHead.** The arrow X → Y is read "X determines Y", so Dept → DeptHead means each department has exactly one department head.
 
    A **functional dependency (FD)** X → Y says: if two rows have the same value of X, they must also have the same value of Y. The left side X is called the **determinant**, and the right side Y is called the **dependent**. For example:
 
@@ -4467,6 +5365,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A transitive dependency of a non-key attribute on the key breaks **3NF**. Fix it by splitting: STUDENT(Roll, Name, Dept) and DEPARTMENT(Dept, DeptHead).
    - **Armstrong's axioms**: reflexivity, augmentation, transitivity.
 
+   </details>
+
 ## Model Test: BB AD (ICT) Exam Two — Database Management (40)
 
 1. **What is the primary function of a Database Management System (DBMS)?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq 368], [nipu bhai mcq clouditorg exam]*  
@@ -4476,7 +5376,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Computer networking
 
    answer: c — Data storage and retrieval  
-   explanation: **Correct answer: (c) Data storage and retrieval.** A DBMS (Database Management System) is software whose main job is to store data safely and let users get it back quickly and correctly.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Data storage and retrieval.** A DBMS (Database Management System) is software whose main job is to store data safely and let users get it back quickly and correctly.
 
    Before DBMS, data was kept in separate files, which caused duplicate data, inconsistent copies and hard searching. A DBMS keeps all the data in one organised place and gives a query language (like SQL) to **store, retrieve, update and delete** it. Around that main job it also handles security, backup and recovery, and safe use by many users at once.
 
@@ -4492,6 +5396,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Main advantages: less redundancy, data consistency, data security, data integrity, concurrent access, backup and recovery, data independence.
    - Database = the organised data; DBMS = the software that manages it; Database System = database + DBMS + users + applications.
 
+   </details>
+
 2. **Which of the following is NOT a characteristic of a DBMS?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq 368], [nipu bhai mcq clouditorg exam]*  
    (a) Data redundancy  
    (b) Data integrity  
@@ -4499,7 +5405,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Data independence
 
    answer: a — Data redundancy  
-   explanation: **Correct answer: (a) Data redundancy.** *Data redundancy* means the same data is stored many times. A DBMS is designed to **reduce** redundancy, so it is not a characteristic (good feature) of a DBMS.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Data redundancy.** *Data redundancy* means the same data is stored many times. A DBMS is designed to **reduce** redundancy, so it is not a characteristic (good feature) of a DBMS.
 
    In old file-based systems, each department kept its own files. A student's address might be stored in the library file, the accounts file and the hostel file. If it changed in one place only, the copies would disagree. A DBMS stores shared data once (helped by normalization) so it controls redundancy and keeps data consistent.
 
@@ -4522,6 +5432,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Two types of data independence: **logical** (change conceptual schema without changing external views) and **physical** (change storage without changing conceptual schema).
 
+   </details>
+
 3. **Which of the following is NOT a component of DBMS?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq 368], [nipu bhai mcq clouditorg exam]*  
    (a) Query Processor  
    (b) Database Engine  
@@ -4529,7 +5441,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Indexing Engine
 
    answer: c — Database Table  
-   explanation: **Correct answer: (c) Database Table.** A table is the **data** that a DBMS stores and manages; it is not one of the software parts that make up the DBMS.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Database Table.** A table is the **data** that a DBMS stores and manages; it is not one of the software parts that make up the DBMS.
 
    A DBMS is a piece of software made of working parts. The **query processor** reads a query, checks it and plans the fastest way to run it. The **database engine** (storage engine) does the actual storing, reading and updating of data on disk. **Indexing** support builds and uses indexes, which are lookup structures that find rows quickly without scanning the whole table. A table, by contrast, is just the rows and columns of user data that these parts work on.
 
@@ -4548,6 +5464,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - **Storage manager** parts: authorization manager, integrity manager, transaction manager, file manager, buffer manager.
    - **Disk storage**: data files, data dictionary (metadata, "data about data"), indices.
 
+   </details>
+
 4. **Which one is not true for DBMS?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq 368], [nipu bhai mcq clouditorg exam]*  
    (a) DBMS ensures data accuracy  
    (b) DBMS is designed to handle large volumes of data  
@@ -4555,7 +5473,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) DBMS allows multiple users and applications
 
    answer: c — DBMS provides frails security  
-   explanation: **Correct answer: (c) DBMS provides frails security.** "Frail" means weak. A DBMS gives **strong** security, so this statement is not true.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) DBMS provides frails security.** "Frail" means weak. A DBMS gives **strong** security, so this statement is not true.
 
    A DBMS protects data with user accounts, passwords, roles and permissions. With SQL's DCL commands (`GRANT` and `REVOKE`) the administrator decides who can read or change each table. Views can hide sensitive columns, and many systems also encrypt data and keep audit logs. So weak ("frail") security is the opposite of what a DBMS offers.
 
@@ -4571,6 +5493,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - `GRANT SELECT ON emp TO user1;` gives permission; `REVOKE SELECT ON emp FROM user1;` takes it back.
    - ACID properties of a transaction: Atomicity, Consistency, Isolation, Durability.
 
+   </details>
+
 5. **______ is a database management system which supports multiple users concurrently.** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two]*  
    (a) distributed database system  
    (b) multiuser database system  
@@ -4578,7 +5502,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) centralized database system
 
    answer: b — multiuser database system  
-   explanation: **Correct answer: (b) multiuser database system.** A multiuser database system lets many users read and change the same database at the same time.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) multiuser database system.** A multiuser database system lets many users read and change the same database at the same time.
 
    When several people work on the same data together (for example, many bank tellers updating accounts), the DBMS must stop them from interfering with each other. A multiuser DBMS does this with **concurrency control**, such as locks and transactions, so the data stays correct even when two users act at the same moment. Oracle, SQL Server, MySQL and PostgreSQL are multiuser systems.
 
@@ -4598,6 +5526,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Concurrency problems a multiuser DBMS must prevent: lost update, dirty read, unrepeatable read, phantom read.
 
+   </details>
+
 6. **In which of the following formats data is stored in the database management system?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq 368], [nipu bhai mcq clouditorg exam]*  
    (a) Image  
    (b) Text  
@@ -4605,7 +5535,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Graph
 
    answer: c — Table  
-   explanation: **Correct answer: (c) Table.** In a relational DBMS, data is stored in **tables**, made of rows and columns.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Table.** In a relational DBMS, data is stored in **tables**, made of rows and columns.
 
    Each table holds data about one kind of thing, such as students. Each **row** (also called a *tuple* or *record*) is one student. Each **column** (also called an *attribute* or *field*) is one property, such as name or roll number. Tables are linked to each other by keys. This simple table format, proposed by E. F. Codd in 1970, is why most popular DBMSs (MySQL, Oracle, SQL Server) are called relational.
 
@@ -4626,6 +5560,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Cardinality | Number of rows |
    | Domain | Allowed values of a column |
 
+   </details>
+
 7. **Which of the following is a component of the DBMS?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq 368], [nipu bhai mcq clouditorg exam]*  
    (a) Data  
    (b) Data Languages  
@@ -4633,7 +5569,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** Data, data languages and the data manager are all listed as components of a DBMS environment.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** Data, data languages and the data manager are all listed as components of a DBMS environment.
 
    A DBMS is more than one program. Textbooks describe it as a set of parts that work together:
 
@@ -4653,6 +5593,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Other DBMS modules: query processor, DDL compiler, DML compiler, query optimizer, transaction manager, buffer manager, file manager, data dictionary.
    - Types of users: DBA (database administrator), application programmers, end users (naive and sophisticated).
 
+   </details>
+
 8. **The core components of an ER model are:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq 368], [nipu bhai mcq clouditorg exam]*  
    (a) Entities  
    (b) Attributes  
@@ -4660,7 +5602,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the mentioned
 
    answer: d — All of the mentioned  
-   explanation: **Correct answer: (d) All of the mentioned.** An ER (Entity-Relationship) model is built from three core parts: **entities**, **attributes** and **relationships**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the mentioned.** An ER (Entity-Relationship) model is built from three core parts: **entities**, **attributes** and **relationships**.
 
    The ER model, proposed by Peter Chen in 1976, is a way to draw the design of a database before building tables.
 
@@ -4681,6 +5627,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Cardinality types: 1:1, 1:N, N:1, M:N.
    - The ER model is a **conceptual** (high-level) data model; it is later converted into relational tables.
 
+   </details>
+
 9. **Which one is not a true statement?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
    (a) Attribute is a connection between entities  
    (b) ER diagrams represent the E-R model in a database, making them easy to convert into relations  
@@ -4688,7 +5636,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: a — Attribute is a connection between entities  
-   explanation: **Correct answer: (a) "Attribute is a connection between entities."** This is false: an attribute is a **property** of one entity. The connection between entities is a **relationship**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) "Attribute is a connection between entities."** This is false: an attribute is a **property** of one entity. The connection between entities is a **relationship**.
 
    In an ER diagram, the attribute *Name* simply describes the entity *Student*. To connect *Student* with *Course* we draw a **relationship**, such as *Enrolls*, shown as a diamond joined to both entities by lines.
 
@@ -4707,6 +5659,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A **weak entity** has no key of its own and depends on a strong (owner) entity through an *identifying relationship* (double diamond).
    - **Degree** of a relationship = number of entities taking part: unary, binary, ternary.
 
+   </details>
+
 10. **Which statement is true?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
    (a) A candidate Key is a set of attributes that can uniquely identify a tuple  
    (b) A primary Key is a set of attributes that can uniquely identify a tuple in a relation  
@@ -4714,7 +5668,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) A Foreign Key is an attribute in one relation that refers to the primary key of another relation
 
    answer: d — A Foreign Key is an attribute in one relation that refers to the primary key of another relation  
-   explanation: **Correct answer: (d) A Foreign Key is an attribute in one relation that refers to the primary key of another relation.** This is the exact textbook definition of a foreign key.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) A Foreign Key is an attribute in one relation that refers to the primary key of another relation.** This is the exact textbook definition of a foreign key.
 
    A **foreign key** links two tables. For example, `Enroll.student_id` refers to `Student.id`. The DBMS then makes sure every `student_id` in Enroll really exists in Student; this rule is called *referential integrity*.
 
@@ -4742,6 +5700,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Every primary key is a candidate key, and every candidate key is a super key, but not the other way round.
 
+   </details>
+
 11. **Which of the following is not an example of DBMS?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq 369], [nipu bhai mcq clouditorg exam]*  
    (a) MySQL  
    (b) Microsoft Access  
@@ -4749,7 +5709,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Google
 
    answer: d — Google  
-   explanation: **Correct answer: (d) Google.** Google is a company and a web search engine, not a database management system.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Google.** Google is a company and a web search engine, not a database management system.
 
    A DBMS is software that stores, organises and retrieves data for users and programs. The other three options are well-known DBMS products. Google does use huge databases internally (such as Bigtable and Spanner), but "Google" itself is a company and its search engine, so it is not an example of a DBMS.
 
@@ -4771,6 +5735,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Search engines: Google, Bing, Yahoo, DuckDuckGo.
 
+   </details>
+
 12. **Which of the following is not an integrity constraint?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two]*  
    (a) Not null  
    (b) Positive  
@@ -4778,7 +5744,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Check 'predicate'
 
    answer: b — Positive  
-   explanation: **Correct answer: (b) Positive.** SQL has no integrity constraint called "Positive". A "must be positive" rule is written with a CHECK constraint, such as `CHECK (salary > 0)`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Positive.** SQL has no integrity constraint called "Positive". A "must be positive" rule is written with a CHECK constraint, such as `CHECK (salary > 0)`.
 
    An *integrity constraint* is a rule the DBMS enforces on every insert or update so the stored data stays valid. SQL offers a fixed set of them:
 
@@ -4811,6 +5781,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Broader integrity types: **domain** integrity, **entity** integrity (primary key not NULL), **referential** integrity (foreign key).
 
+   </details>
+
 13. **Student(ID, name, dept name, tot_credit). In this query which attributes form the primary key?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
    (a) Name  
    (b) Dept  
@@ -4818,7 +5790,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) ID
 
    answer: d — ID  
-   explanation: **Correct answer: (d) ID.** A *primary key* is a column (or set of columns) whose value is different for every row, so it can pick out one row with no confusion. In `Student(ID, name, dept_name, tot_credit)`, only `ID` is unique for every student.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) ID.** A *primary key* is a column (or set of columns) whose value is different for every row, so it can pick out one row with no confusion. In `Student(ID, name, dept_name, tot_credit)`, only `ID` is unique for every student.
 
    **Why it is right**
 
@@ -4843,6 +5819,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - A table can have only **one** primary key but many candidate keys.
 
+   </details>
+
 14. **The ______ operation performs a set union of two 'similarly structured' tables.** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
    (a) Union  
    (b) Join  
@@ -4850,7 +5828,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Intersect
 
    answer: a — Union  
-   explanation: **Correct answer: (a) Union.** The *union* operation (∪) takes all rows of two similarly structured tables and returns them together in one table, removing duplicates.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Union.** The *union* operation (∪) takes all rows of two similarly structured tables and returns them together in one table, removing duplicates.
 
    **Why it is right**
 
@@ -4873,6 +5855,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - In SQL, `UNION` removes duplicates; `UNION ALL` keeps them.
 
+   </details>
+
 15. **The ______ provides a set of operations that take one or more relations as input and return a relation as an output.** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
    (a) Schematic representation  
    (b) Relational algebra  
@@ -4880,7 +5864,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Relation flow
 
    answer: b — Relational algebra  
-   explanation: **Correct answer: (b) Relational algebra.** Relational algebra is a set of operations that take one or two relations (tables) as input and always give a new relation as output.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Relational algebra.** Relational algebra is a set of operations that take one or two relations (tables) as input and always give a new relation as output.
 
    **Why it is right**
 
@@ -4903,6 +5891,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Derived operators: intersection ∩, join ⋈, division ÷.
    - σ picks rows; π picks columns.
 
+   </details>
+
 16. **Which statement is not true for functional dependency?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
    (a) A functional dependency is denoted as X -> Y  
    (b) It is the foundation of database normalization  
@@ -4910,7 +5900,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) A many-to-many relationship is a functional dependency
 
    answer: d — A many-to-many relationship is a functional dependency  
-   explanation: **Correct answer: (d) A many-to-many relationship is a functional dependency.** This statement is false. A *functional dependency* needs each value of X to match exactly one value of Y, which a many-to-many relationship does not give.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) A many-to-many relationship is a functional dependency.** This statement is false. A *functional dependency* needs each value of X to match exactly one value of Y, which a many-to-many relationship does not give.
 
    **Why it is right**
 
@@ -4934,6 +5928,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Armstrong's axioms: reflexivity, augmentation, transitivity.
 
+   </details>
+
 17. **In SQL, which command is used to remove all rows from a table but keep its structure?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
    (a) DELETE  
    (b) DROP  
@@ -4941,7 +5937,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) REMOVE
 
    answer: c — TRUNCATE  
-   explanation: **Correct answer: (c) TRUNCATE.** `TRUNCATE TABLE` deletes every row of a table in one step but keeps the table's structure (columns, data types, constraints) so you can insert new rows later.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) TRUNCATE.** `TRUNCATE TABLE` deletes every row of a table in one step but keeps the table's structure (columns, data types, constraints) so you can insert new rows later.
 
    **Why it is right**
 
@@ -4969,6 +5969,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Speed | Slower | Faster | Fast |
    | Fires row triggers | Yes | No | No |
 
+   </details>
+
 18. **Which normal form removes transitive dependency?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
    (a) 1NF  
    (b) 2NF  
@@ -4976,7 +5978,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) BCNF
 
    answer: c — 3NF  
-   explanation: **Correct answer: (c) 3NF.** Third Normal Form removes *transitive dependency*, where a non-key attribute depends on another non-key attribute instead of directly on the key.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 3NF.** Third Normal Form removes *transitive dependency*, where a non-key attribute depends on another non-key attribute instead of directly on the key.
 
    **Why it is right**
 
@@ -5004,6 +6010,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | 4NF | Multivalued dependency |
    | 5NF | Join dependency |
 
+   </details>
+
 19. **Which of the following ensures that transactions are processed reliably?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
    (a) Normalization  
    (b) Indexing  
@@ -5011,7 +6019,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Deadlock
 
    answer: c — ACID properties  
-   explanation: **Correct answer: (c) ACID properties.** ACID (Atomicity, Consistency, Isolation, Durability) is the set of rules a DBMS follows so that every transaction is processed safely and reliably.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) ACID properties.** ACID (Atomicity, Consistency, Isolation, Durability) is the set of rules a DBMS follows so that every transaction is processed safely and reliably.
 
    **Why it is right**
 
@@ -5039,6 +6051,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Transaction states: Active → Partially committed → Committed, or Failed → Aborted.
 
+   </details>
+
 20. **Which SQL clause is used to group rows that have the same values in specified columns?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
    (a) ORDER BY  
    (b) GROUP BY  
@@ -5046,7 +6060,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) DISTINCT
 
    answer: b — GROUP BY  
-   explanation: **Correct answer: (b) GROUP BY.** `GROUP BY` collects rows that have the same value in the given column(s) into groups, so an aggregate function can give one result per group.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) GROUP BY.** `GROUP BY` collects rows that have the same value in the given column(s) into groups, so an aggregate function can give one result per group.
 
    **Why it is right**
 
@@ -5073,6 +6091,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - An aggregate function cannot be used in `WHERE`; use `HAVING` instead.
    - Every non-aggregated column in `SELECT` must appear in `GROUP BY`.
 
+   </details>
+
 21. **In relational databases, what does a foreign key represent?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
    (a) A unique identifier within the same table  
    (b) A reference to a primary key in another table  
@@ -5080,7 +6100,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) A key that has NULL values
 
    answer: b — A reference to a primary key in another table  
-   explanation: **Correct answer: (b) A reference to a primary key in another table.** A *foreign key* is a column in one table whose values must match the primary key (or a unique key) of another table. It links the two tables.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) A reference to a primary key in another table.** A *foreign key* is a column in one table whose values must match the primary key (or a unique key) of another table. It links the two tables.
 
    **Why it is right**
 
@@ -5102,6 +6126,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - `ON DELETE CASCADE` deletes child rows automatically when the parent row is deleted.
    - The table with the foreign key is the *referencing (child)* table; the other is the *referenced (parent)* table.
 
+   </details>
+
 22. **Which of the following is NOT a valid SQL aggregate function?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
    (a) SUM()  
    (b) COUNT()  
@@ -5109,7 +6135,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) UPDATE()
 
    answer: d — UPDATE()  
-   explanation: **Correct answer: (d) UPDATE().** `UPDATE` is a DML command that changes existing rows. It is not an aggregate function.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) UPDATE().** `UPDATE` is a DML command that changes existing rows. It is not an aggregate function.
 
    **Why it is right**
 
@@ -5133,6 +6163,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - DML commands: SELECT, INSERT, UPDATE, DELETE.
 
+   </details>
+
 23. **Deadlock in a database occurs when:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
    (a) Two transactions wait for each other's locked resources  
    (b) A transaction runs indefinitely  
@@ -5140,7 +6172,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Data is normalized incorrectly
 
    answer: a — Two transactions wait for each other's locked resources  
-   explanation: **Correct answer: (a) Two transactions wait for each other's locked resources.** A *deadlock* happens when each transaction holds a lock that another needs, and each waits for the other, so none of them can ever continue.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Two transactions wait for each other's locked resources.** A *deadlock* happens when each transaction holds a lock that another needs, and each waits for the other, so none of them can ever continue.
 
    **Why it is right**
 
@@ -5168,6 +6204,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - *Starvation* is different: one transaction keeps waiting while others keep getting the resource.
 
+   </details>
+
 24. **Which of the following statements about indexes is TRUE?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
    (a) Index improves query performance but slows down updates/inserts  
    (b) Indexes always decrease database size  
@@ -5175,7 +6213,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Indexes are used only for foreign keys
 
    answer: a — Index improves query performance but slows down updates/inserts  
-   explanation: **Correct answer: (a) Index improves query performance but slows down updates/inserts.** An index makes searching fast, but every INSERT, UPDATE or DELETE must also change the index, which adds extra work.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Index improves query performance but slows down updates/inserts.** An index makes searching fast, but every INSERT, UPDATE or DELETE must also change the index, which adds extra work.
 
    **Why it is right**
 
@@ -5199,6 +6241,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Most DBMSs use **B+ trees** for indexes; hash indexes suit equality search only.
 
+   </details>
+
 25. **What is the Cartesian product of two relations R(A,B) with 3 rows and S(C,D) with 4 rows?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
    (a) 7  
    (b) 12  
@@ -5206,7 +6250,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) 24
 
    answer: b — 12  
-   explanation: **Correct answer: (b) 12.** The Cartesian product pairs every row of R with every row of S, so the number of rows is $3 \times 4 = 12$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 12.** The Cartesian product pairs every row of R with every row of S, so the number of rows is $3 \times 4 = 12$.
 
    **Why it is right**
 
@@ -5235,6 +6283,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - In SQL, a cross product is `SELECT * FROM R, S;` or `R CROSS JOIN S`.
 
+   </details>
+
 26. **SET concept is used in:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 739]*  
    (a) Network Model  
    (b) Hierarchical Model  
@@ -5242,7 +6292,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of these
 
    answer: a — Network Model  
-   explanation: **Correct answer: (a) Network Model.** The *set* is the basic building block of the network data model (the CODASYL/DBTG model), where it links one owner record type to many member record types.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Network Model.** The *set* is the basic building block of the network data model (the CODASYL/DBTG model), where it links one owner record type to many member record types.
 
    **Why it is right**
 
@@ -5264,6 +6318,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - The relational model was proposed by E. F. Codd in 1970.
 
+   </details>
+
 27. **Relational Algebra is:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 739]*  
    (a) Data Definition Language  
    (b) Meta Language  
@@ -5271,7 +6327,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above
 
    answer: c — Procedural Query Language  
-   explanation: **Correct answer: (c) Procedural Query Language.** Relational algebra is a procedural query language: the user gives both *what* data is wanted and the *order of operations* to get it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Procedural Query Language.** Relational algebra is a procedural query language: the user gives both *what* data is wanted and the *order of operations* to get it.
 
    **Why it is right**
 
@@ -5295,6 +6355,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Relational algebra and safe relational calculus have the same expressive power (Codd's theorem).
    - Basic operators: σ, π, ∪, −, ×, ρ.
 
+   </details>
+
 28. **Key to represent the relationship between tables is called:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 739]*  
    (a) Primary key  
    (b) Secondary Key  
@@ -5302,7 +6364,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of these
 
    answer: c — Foreign Key  
-   explanation: **Correct answer: (c) Foreign Key.** A *foreign key* is the key that represents a relationship between two tables by storing the primary key value of one table inside another table.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Foreign Key.** A *foreign key* is the key that represents a relationship between two tables by storing the primary key value of one table inside another table.
 
    **Why it is right**
 
@@ -5322,6 +6388,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - An M:N relationship needs a separate *junction (bridge) table* with two foreign keys.
    - Referential actions: `CASCADE`, `SET NULL`, `SET DEFAULT`, `RESTRICT` / `NO ACTION`.
 
+   </details>
+
 29. **______ produces the relation that has attributes of R1 and R2.** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 739]*  
    (a) Cartesian product  
    (b) Difference  
@@ -5329,7 +6397,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Product
 
    answer: a — Cartesian product  
-   explanation: **Correct answer: (a) Cartesian product.** The Cartesian product R1 × R2 produces a relation whose attributes are all the attributes of R1 followed by all the attributes of R2.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Cartesian product.** The Cartesian product R1 × R2 produces a relation whose attributes are all the attributes of R1 followed by all the attributes of R2.
 
    **Why it is right**
 
@@ -5348,6 +6420,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Theta join = selection on a Cartesian product: $R \bowtie_{\theta} S = \sigma_{\theta}(R \times S)$.
    - If two relations share a column name, rename (ρ) is used to keep the names distinct.
 
+   </details>
+
 30. **Which of the following is a valid SQL type?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq 349], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 740]*  
    (a) CHARACTER  
    (b) NUMERIC  
@@ -5355,7 +6429,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** `CHARACTER`, `NUMERIC` and `FLOAT` are all data types defined in standard SQL.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** `CHARACTER`, `NUMERIC` and `FLOAT` are all data types defined in standard SQL.
 
    **Why it is right**
 
@@ -5389,6 +6467,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - `CHAR` pads with spaces to its full length; `VARCHAR` stores only the characters used.
 
+   </details>
+
 31. **Which of the following statements are syntactically valid SQL expressions? (1) SELECT NAME FROM EMPLOYEE; (2) SELECT * FROM EMPLOYEE WHERE SALARY = NULL; (3) SELECT * FROM EMPLOYEE WHERE NAME LIKE 'A%'; (4) SELECT * FROM EMPLOYEE WHERE SALARY BETWEEN 30000 AND 50000; (5) SELECT NULL FROM EMPLOYEE;** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam]*  
    (a) 1, 2, 3 and 4 only  
    (b) 1, 3, 4 and 5 only  
@@ -5396,7 +6476,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) 1, 3 and 5 only
 
    answer: b — 1, 3, 4 and 5 only  
-   explanation: **Correct answer: (b) 1, 3, 4 and 5 only.** This is the intended answer: statement 2 uses `= NULL`, which is the wrong way to test for NULL. Strictly speaking it still *parses*, but it can never match any row, so exam keys treat it as the invalid one.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 1, 3, 4 and 5 only.** This is the intended answer: statement 2 uses `= NULL`, which is the wrong way to test for NULL. Strictly speaking it still *parses*, but it can never match any row, so exam keys treat it as the invalid one.
 
    **Why it is right**
 
@@ -5426,6 +6510,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Aggregates (except `COUNT(*)`) ignore NULL values.
    - `LIKE` wildcards: `%` = zero or more characters, `_` = exactly one character.
 
+   </details>
+
 32. **Which of the following is a comparison operator in SQL?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 740]*  
    (a) =  
    (b) LIKE  
@@ -5433,7 +6519,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** `=`, `LIKE` and `BETWEEN` are all used in SQL to compare a column with a value in a `WHERE` condition, so all three count as comparison operators.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** `=`, `LIKE` and `BETWEEN` are all used in SQL to compare a column with a value in a `WHERE` condition, so all three count as comparison operators.
 
    **Why it is right**
 
@@ -5463,6 +6553,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Logical operators are different: `AND`, `OR`, `NOT`.
    - `NOT BETWEEN`, `NOT IN` and `NOT LIKE` are the negated forms.
 
+   </details>
+
 33. **A set of possible data values is called:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 740]*  
    (a) attribute  
    (b) degree  
@@ -5470,7 +6562,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) domain
 
    answer: d — domain  
-   explanation: **Correct answer: (d) domain.** A *domain* is the set of all allowed (possible) values for an attribute.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) domain.** A *domain* is the set of all allowed (possible) values for an attribute.
 
    **Why it is right**
 
@@ -5497,6 +6593,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - A *domain constraint* checks that each value is from the attribute's domain.
 
+   </details>
+
 34. **A data dictionary is a special file that contains:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 740]*  
    (a) The name of all fields in all files  
    (b) The width of all fields in all files  
@@ -5504,7 +6602,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** A *data dictionary* stores metadata (data about data), including the name, width (size) and data type of every field in every file or table.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** A *data dictionary* stores metadata (data about data), including the name, width (size) and data type of every field in every file or table.
 
    **Why it is right**
 
@@ -5522,6 +6624,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - It typically stores: table names, column names, data types, sizes, keys, constraints, indexes, users and access rights.
    - DDL statements (`CREATE`, `ALTER`) change the data dictionary.
 
+   </details>
+
 35. **An instance of relational schema R(A,B,C) has distinct values of A, including NULL values. Which one of the following is true?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 740]*  
    (a) A is a candidate key  
    (b) A is not a candidate key  
@@ -5529,7 +6633,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Both A and C
 
    answer: b — A is not a candidate key  
-   explanation: **Correct answer: (b) A is not a candidate key.** A candidate key must uniquely identify every row, and a key attribute may not hold NULL. Because A contains NULL values, A is not accepted as a candidate key.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) A is not a candidate key.** A candidate key must uniquely identify every row, and a key attribute may not hold NULL. Because A contains NULL values, A is not accepted as a candidate key.
 
    **Why it is right**
 
@@ -5555,6 +6663,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Entity integrity: primary key attributes cannot be NULL.
    - Referential integrity: a foreign key must match a parent key or be NULL.
 
+   </details>
+
 36. **The natural join is equal to:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 740]*  
    (a) Cartesian Product  
    (b) Combination of Union and Cartesian product  
@@ -5562,7 +6672,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Combination of projection and Cartesian product
 
    answer: d — Combination of projection and Cartesian product  
-   explanation: **Correct answer: (d) Combination of projection and Cartesian product.** This is the answer standard question banks give. Strictly, a natural join is a Cartesian product, then a selection on equal common attributes, then a projection that removes the duplicate columns.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Combination of projection and Cartesian product.** This is the answer standard question banks give. Strictly, a natural join is a Cartesian product, then a selection on equal common attributes, then a projection that removes the duplicate columns.
 
    **Why it is right**
 
@@ -5591,6 +6705,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Natural join | Equi-join on same-named columns + duplicate column removed |
    | Outer join | Also keeps unmatched rows, filling NULLs |
 
+   </details>
+
 37. **A data manipulation command that combines the records from one or more tables is called:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 740]*  
    (a) SELECT  
    (b) PROJECT  
@@ -5598,7 +6714,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) PRODUCT
 
    answer: c — JOIN  
-   explanation: **Correct answer: (c) JOIN.** `JOIN` is the data manipulation operation that combines records (rows) from two or more tables, usually by matching related columns.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) JOIN.** `JOIN` is the data manipulation operation that combines records (rows) from two or more tables, usually by matching related columns.
 
    **Why it is right**
 
@@ -5630,6 +6750,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | SELF JOIN | A table joined with itself |
    | NATURAL JOIN | Matches all same-named columns automatically |
 
+   </details>
+
 38. **In E-R diagram generalisation is represented by:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 740]*  
    (a) Ellipse  
    (b) Dashed ellipse  
@@ -5637,7 +6759,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Triangle
 
    answer: d — Triangle  
-   explanation: **Correct answer: (d) Triangle.** In an E-R diagram, generalization (and specialization) is drawn with a triangle, usually labelled **IS-A** (or ISA).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Triangle.** In an E-R diagram, generalization (and specialization) is drawn with a triangle, usually labelled **IS-A** (or ISA).
 
    **Why it is right**
 
@@ -5668,6 +6794,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Generalization = bottom-up; specialization = top-down; aggregation = treating a relationship as an entity.
 
+   </details>
+
 39. **A table joined with itself is called:** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 741]*  
    (a) Join  
    (b) Self Join  
@@ -5675,7 +6803,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Equal Join
 
    answer: b — Self Join  
-   explanation: **Correct answer: (b) Self Join.** A self join joins a table with itself, so rows of the same table can be compared with each other.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Self Join.** A self join joins a table with itself, so rows of the same table can be compared with each other.
 
    **Why it is right**
 
@@ -5702,6 +6834,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A self join can be inner or outer (e.g. `LEFT JOIN` to also list the top boss with NULL manager).
    - A foreign key that refers to its own table (self-referencing key) is usually queried with a self join.
 
+   </details>
+
 40. **______ data type can store unstructured data.** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Exam Two], [nipu bhai mcq clouditorg exam], [nipu bhai mcq 741]*  
    (a) RAW  
    (b) CHAR  
@@ -5709,7 +6843,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) VARCHAR
 
    answer: a — RAW  
-   explanation: **Correct answer: (a) RAW.** The Oracle `RAW` data type stores binary data exactly as it is given, so it is used for unstructured data such as images, sound or other files.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) RAW.** The Oracle `RAW` data type stores binary data exactly as it is given, so it is used for unstructured data such as images, sound or other files.
 
    **Why it is right**
 
@@ -5734,6 +6872,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - In standard SQL / SQL Server, the binary types are `BINARY`, `VARBINARY` and `BLOB`.
    - New designs should use **BLOB** instead of LONG RAW.
 
+   </details>
+
 ## Keys in DBMS (34)
 
 1. **In airline reservation system, the entities are date, flight number, place of departure, destination, type of plane and seats available. The primary key is** *[nipu bhai mcq 330]*  
@@ -5743,7 +6883,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Flight number + destination
 
    answer: c — Flight number + date  
-   explanation: **Correct answer: (c) Flight number + date.** The same flight number flies every day, so the number alone repeats; flight number together with the date points to exactly one flight.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Flight number + date.** The same flight number flies every day, so the number alone repeats; flight number together with the date points to exactly one flight.
 
    A *primary key* is the set of attributes that uniquely identifies each row, with no extra (unnecessary) attribute. Think of flight "BG-147". It runs Dhaka → Chattogram today, tomorrow and the day after. So many rows have the same flight number, and the flight number cannot be the key by itself. Once we add the date, "BG-147 on 10-12-2026" is one single flight, with one plane type and one count of seats available.
 
@@ -5758,6 +6902,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Ask yourself: "Which attribute changes from one row to the next for the same thing?" — that attribute (here the date) usually belongs in the key.
    - Similar exam cases: (RollNo, CourseID) for enrollment, (AccountNo, TransactionDate, TransactionID) for transactions.
 
+   </details>
+
 2. **What is TRUE about Keys?** *[nipu bhai mcq 330]*  
    (a) Relational databases rely heavily on keys  
    (b) Any row or record in the table can be uniquely identified with this field  
@@ -5765,7 +6911,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** Keys are central to the relational model: they identify each row uniquely, and they link tables together.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** Keys are central to the relational model: they identify each row uniquely, and they link tables together.
 
    A *key* is an attribute (column) or a set of attributes whose values identify a row. All three statements are true:
    - **(a)** A relational database has no pointers between rows. It finds and connects data only through key values, so it relies heavily on keys.
@@ -5786,6 +6936,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Foreign key | An attribute that refers to the primary key of another (or the same) table |
    | Surrogate key | An artificial key (like an auto-number ID) with no business meaning |
 
+   </details>
+
 3. **What is TRUE about the Candidate key?** *[nipu bhai mcq 332]*  
    (a) Candidate keys are considered for all attributes except the primary key  
    (b) Both the candidate keys and the primary key are equally strong  
@@ -5793,7 +6945,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above
 
    answer: c — Both A and B  
-   explanation: **Correct answer: (c) Both A and B.** This quiz treats both statements as true: candidate keys are the "other" possible keys besides the chosen primary key, and every candidate key is just as able to identify rows as the primary key.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Both A and B.** This quiz treats both statements as true: candidate keys are the "other" possible keys besides the chosen primary key, and every candidate key is just as able to identify rows as the primary key.
 
    A *candidate key* is a **minimal super key** — a smallest set of attributes that can uniquely identify every row. A table can have several candidate keys. The designer picks one of them as the *primary key*.
 
@@ -5811,6 +6967,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Candidate keys not chosen → **alternate keys**.
    - Example: in `Student(Roll, Email, Name)`, Roll and Email are candidate keys; if Roll is primary, Email is the alternate key.
 
+   </details>
+
 4. **Choose the correct statements:** *[nipu bhai mcq 332]*  
    (a) An alternate key is a candidate key that is not a primary key.  
    (b) An alternate key is a primary key that is not a candidate key.  
@@ -5818,7 +6976,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above
 
    answer: a — An alternate key is a candidate key that is not a primary key.  
-   explanation: **Correct answer: (a) An alternate key is a candidate key that is not a primary key.** When a table has several candidate keys, one becomes the primary key and the rest are called alternate keys.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) An alternate key is a candidate key that is not a primary key.** When a table has several candidate keys, one becomes the primary key and the rest are called alternate keys.
 
    A *candidate key* is a minimal set of attributes that uniquely identifies each row. Suppose `Employee(EmpID, NID, Email, Name)`. Here EmpID, NID (national ID) and Email are each unique, so all three are candidate keys. If the designer chooses **EmpID** as the *primary key*, then **NID** and **Email** are *alternate keys*. They could still identify rows, but they were not selected. In SQL, alternate keys are usually declared with a `UNIQUE` constraint.
 
@@ -5833,6 +6995,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Primary key: no NULL allowed. Alternate key with `UNIQUE`: in most DBMSs, NULL is allowed unless you also add `NOT NULL`.
    - A table has exactly **one** primary key but can have **zero or more** alternate keys.
 
+   </details>
+
 5. **An attribute of the table matching the primary key of another table, is called as** *[nipu bhai mcq 333]*  
    (a) Foreign key  
    (b) Secondary key  
@@ -5840,7 +7004,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Composite key
 
    answer: a — Foreign key  
-   explanation: **Correct answer: (a) Foreign key.** A foreign key is a column in one table whose values must match the primary key values of another (referenced) table.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Foreign key.** A foreign key is a column in one table whose values must match the primary key values of another (referenced) table.
 
    The foreign key is the "link" between two tables. The table that holds the foreign key is the *referencing* (child) table. The table whose primary key it points to is the *referenced* (parent) table. In the figure, `employee_info.dept_id` is a foreign key that points to `department_info.dept_ID`. Each employee's dept_id must be a department that really exists (or be NULL).
 
@@ -5858,6 +7026,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - The rule it enforces is called **referential integrity**.
    - Actions on parent delete/update: `CASCADE`, `SET NULL`, `SET DEFAULT`, `RESTRICT` / `NO ACTION`.
 
+   </details>
+
 6. **The employee salary should not be greater than 2000. This is** *[nipu bhai mcq 333]*  
    (a) Integrity constraint  
    (b) Referential constraint  
@@ -5865,7 +7035,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Feasible constraint
 
    answer: a — Integrity constraint  
-   explanation: **Correct answer: (a) Integrity constraint.** "Salary must not be greater than 2000" limits the values a column may take, which is a *domain* type of integrity constraint.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Integrity constraint.** "Salary must not be greater than 2000" limits the values a column may take, which is a *domain* type of integrity constraint.
 
    An *integrity constraint* is a rule that the data in a database must always obey, so the data stays correct and meaningful. The DBMS rejects any insert or update that breaks the rule. A *domain constraint* is the kind of integrity constraint that restricts the allowed values of one attribute — its data type, range or format. In SQL this rule is written with `CHECK`:
 
@@ -5888,6 +7062,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - **Referential integrity** — a foreign key must match an existing primary key or be NULL.
    - Constraints across many tables can be written as **assertions**; procedural rules use **triggers**.
 
+   </details>
+
 7. **A super key is defined as a set of attributes that** *[nipu bhai mcq 333]*  
    (a) uniquely identifies a tuple and has no redundant attribute  
    (b) uniquely identifies a tuple but may contain extra attributes  
@@ -5895,7 +7071,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) is always minimal
 
    answer: b — uniquely identifies a tuple but may contain extra attributes  
-   explanation: **Correct answer: (b) uniquely identifies a tuple but may contain extra attributes.** A super key only has to be unique; it does not have to be minimal.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) uniquely identifies a tuple but may contain extra attributes.** A super key only has to be unique; it does not have to be minimal.
 
    A *tuple* is a row. A *super key* is any set of one or more attributes whose combined value is different for every row. Because minimality is not required, you can add any extra attribute to a super key and it stays a super key. Example: in `Student(Roll, Name, Dept)`, {Roll} is a super key, and so are {Roll, Name} and {Roll, Name, Dept}. The whole set of attributes of a relation is always a super key.
 
@@ -5913,6 +7093,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - If a relation has n attributes and one attribute A is a candidate key, the number of super keys containing A is $2^{n-1}$.
    - The set of all attributes is always a super key.
 
+   </details>
+
 8. **Which of the following is a minimal super key?** *[nipu bhai mcq 333]*  
    (a) Super key  
    (b) Foreign key  
@@ -5920,7 +7102,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Composite key
 
    answer: c — Candidate key  
-   explanation: **Correct answer: (c) Candidate key.** A candidate key is a super key from which no attribute can be removed without losing uniqueness — that is what "minimal" means.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Candidate key.** A candidate key is a super key from which no attribute can be removed without losing uniqueness — that is what "minimal" means.
 
    Start with a *super key*: any set of attributes that uniquely identifies each row. Now try removing attributes one by one. If removing any attribute makes the set non-unique, the set is *minimal*, and that minimal super key is called a *candidate key*. Example: in `Student(Roll, Email, Name)`, {Roll, Name} is a super key but not minimal, because {Roll} alone is unique. {Roll} and {Email} are minimal, so both are candidate keys.
 
@@ -5935,6 +7121,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A candidate key can be a single attribute (simple) or several attributes (composite).
    - Attributes that appear in any candidate key are **prime attributes**; the others are **non-prime** — these words are used in 2NF/3NF definitions.
 
+   </details>
+
 9. **If a relation has more than one candidate key, then** *[nipu bhai mcq 333]*  
    (a) all are primary keys  
    (b) one is chosen as primary key and others are alternate keys  
@@ -5942,7 +7130,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) all are foreign keys
 
    answer: b — one is chosen as primary key and others are alternate keys  
-   explanation: **Correct answer: (b) one is chosen as primary key and others are alternate keys.** A table can have many candidate keys but only one primary key.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) one is chosen as primary key and others are alternate keys.** A table can have many candidate keys but only one primary key.
 
    A *candidate key* is any minimal set of attributes that identifies each row uniquely. If a table has several of them, the designer picks **one** to be the *primary key* — usually the shortest, most stable one that never changes and is never NULL. The candidate keys that were not picked are called *alternate keys*. Example: `Customer(CustID, NID, Phone)` — all three are unique. Choose CustID as the primary key; NID and Phone become alternate keys.
 
@@ -5957,6 +7149,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Alternate keys are enforced with `UNIQUE` in SQL.
    - A primary key with two or more columns is a **composite primary key** — it is still one key.
 
+   </details>
+
 10. **Select the correct statement from the following on referential integrity.** *[nipu bhai mcq 337]*  
    (a) Referential integrity constraints check whether the primary key values are unique.  
    (b) Referential integrity constraints are specified between two relations in a schema.  
@@ -5964,7 +7158,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Referential integrity constraints are specified between entities having recursive relationships
 
    answer: b — Referential integrity constraints are specified between two relations in a schema.  
-   explanation: **Correct answer: (b) Referential integrity constraints are specified between two relations in a schema.** The rule connects a foreign key in one relation to the primary key of another relation.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Referential integrity constraints are specified between two relations in a schema.** The rule connects a foreign key in one relation to the primary key of another relation.
 
    *Referential integrity* says: every value of a foreign key must either be NULL or match an existing primary key value in the referenced relation. Because it involves a "referencing" relation and a "referenced" relation, it is defined **between two relations** (they can also be the same relation in a self-reference). Example: `Employee.dept_id` must be a `dept_id` that exists in `Department`.
 
@@ -5984,6 +7182,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - This is a standard GATE-style question.
 
+   </details>
+
 11. **Consider the following statements 1. An entity integrity constraint states that no primary key value can be null 2. A referential integrity constraint is specified between two relations 3. A foreign key cannot be used to refer to its own relation. Identify which of the above statements is/are correct?** *[nipu bhai mcq 338]*  
    (a) Only 1  
    (b) Only 2  
@@ -5991,7 +7191,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Only 1 and 2
 
    answer: d — Only 1 and 2  
-   explanation: **Correct answer: (d) Only 1 and 2.** Statements 1 and 2 are true; statement 3 is false because a foreign key can refer to its own relation.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Only 1 and 2.** Statements 1 and 2 are true; statement 3 is false because a foreign key can refer to its own relation.
 
    Check each statement:
    - **Statement 1 — true.** *Entity integrity* says no primary key value can be NULL. The primary key is how we tell rows apart, and NULL means "unknown", so a NULL key could not identify anything.
@@ -6018,6 +7222,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Foreign key: may be NULL, may repeat, may refer to its own table.
    - Self-referencing foreign keys model hierarchies: manager–employee, category–subcategory, prerequisite courses.
 
+   </details>
+
 12. **Which of the following statements concerning relational database is true?** *[nipu bhai mcq 338]*  
    (a) A foreign key field may be null.  
    (b) A primary key field may be null.  
@@ -6025,7 +7231,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) The primary key fields of a relation must be adjacent
 
    answer: a — A foreign key field may be null.  
-   explanation: **Correct answer: (a) A foreign key field may be null.** A NULL foreign key simply means "this row is not linked to any row in the other table yet", which referential integrity allows.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) A foreign key field may be null.** A NULL foreign key simply means "this row is not linked to any row in the other table yet", which referential integrity allows.
 
    Example: in `Employee(EmpID, Name, DeptID)`, a newly hired employee may not be given a department yet. Then `DeptID` is NULL. Referential integrity only demands that a **non-null** foreign key value must match an existing primary key. A NULL value matches nothing and breaks no rule. If the designer wants every employee to have a department, they must add `NOT NULL` to the foreign key column.
 
@@ -6041,6 +7251,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - In a relation, the order of rows and the order of columns are not important.
    - A relation must at least be in **1NF** (atomic values) to be called a relation.
 
+   </details>
+
 13. **Consider the entity relationship which consists of two entity sets, customer and loan, related through a binary relationship set borrower. A directed line(->) from the relationship set borrower to the entity set loan specified that borrower is either a______ or ______ relationship.** *[nipu bhai mcq 338]*  
    (a) One to one, many to one  
    (b) many to many, one to many  
@@ -6048,7 +7260,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) One to One, Many to Many
 
    answer: a — One to one, many to one  
-   explanation: **Correct answer: (a) One to one, many to one.** In Chen/Silberschatz ER notation an arrow means "at most one", so an arrow pointing at loan says each customer is linked to at most one loan.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) One to one, many to one.** In Chen/Silberschatz ER notation an arrow means "at most one", so an arrow pointing at loan says each customer is linked to at most one loan.
 
    *Mapping cardinality* tells how many entities on one side can be linked to entities on the other side through a relationship set. In the Silberschatz notation:
    - A **directed line (→)** from the relationship set to an entity set means "**one**" on that side.
@@ -6072,6 +7288,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Four cardinalities: 1:1, 1:N, N:1, M:N.
    - An M:N relationship needs its own table when converted to relations.
 
+   </details>
+
 14. **If a system can enforce referential integrity, then this ensures that** *[nipu bhai mcq 338]*  
    (a) A record can never contain a null value for a foreign key attribute.  
    (b) A non-null foreign key attribute always refers to another record.  
@@ -6079,7 +7297,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) A foreign key attribute in a record always refers to another record which does not contain nulls.
 
    answer: b — A non-null foreign key attribute always refers to another record.  
-   explanation: **Correct answer: (b) A non-null foreign key attribute always refers to another record.** Referential integrity guarantees that every foreign key value that is not NULL matches a real row in the referenced table.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) A non-null foreign key attribute always refers to another record.** Referential integrity guarantees that every foreign key value that is not NULL matches a real row in the referenced table.
 
    *Referential integrity* is the rule that keeps links between tables valid. If an `Order` row has `CustomerID = 105`, then a `Customer` row with ID 105 must exist. The DBMS enforces this by:
    - rejecting an insert or update of a child row whose foreign key value has no matching parent, and
@@ -6098,6 +7320,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - `ON DELETE CASCADE` deletes child rows automatically; `ON DELETE SET NULL` sets their foreign key to NULL.
    - This is GATE CS 1997.
 
+   </details>
+
 15. **Which of the following statements is correct with respect to entity integrity?** *[nipu bhai mcq 354]*  
    (a) Entity integrity constraints specify that primary key values can be composite.  
    (b) Entity integrity constraints are specified on individual relations.  
@@ -6105,7 +7329,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) When entity integrity rules are enforced, a tuple in one relation that refers to another relation must refer to an existing tuple.
 
    answer: b — Entity integrity constraints are specified on individual relations.  
-   explanation: **Correct answer: (b) Entity integrity constraints are specified on individual relations.** The rule "primary key cannot be NULL" is checked inside each relation by itself; it does not involve any other relation.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Entity integrity constraints are specified on individual relations.** The rule "primary key cannot be NULL" is checked inside each relation by itself; it does not involve any other relation.
 
    *Entity integrity* says: no attribute that is part of the primary key may contain NULL. The reason: the primary key is how we identify each *entity* (row). A NULL means "unknown", and an unknown value cannot identify anything. Because the check only looks at the primary key of one table, it is defined on **individual relations**.
 
@@ -6121,6 +7349,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Domain constraint → each value is from the attribute's allowed domain.
    - Entity integrity + key constraint together give the full meaning of `PRIMARY KEY` in SQL (unique + NOT NULL).
 
+   </details>
+
 16. **Let R(a, b, c) and S(d, e, f) be two relations which d is the foreign key of S that refers to the primary key of R. Consider the following four operations R and S** *[nipu bhai mcq 357]*  
    1. Insert into R
    2. Insert into S
@@ -6134,7 +7364,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Both 2 and 3 can cause its violation
 
    answer: d — Both 2 and 3 can cause its violation  
-   explanation: **Correct answer: (d) Both 2 and 3 can cause its violation.** Inserting a child row (into S) or deleting a parent row (from R) can break the link; the other two operations cannot.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Both 2 and 3 can cause its violation.** Inserting a child row (into S) or deleting a parent row (from R) can break the link; the other two operations cannot.
 
    Here **R** is the *referenced* (parent) relation and **S** is the *referencing* (child) relation, because `S.d` is a foreign key pointing to R's primary key. Referential integrity requires every non-null `d` value in S to exist in R.
 
@@ -6159,6 +7393,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - This is GATE CS 1997.
 
+   </details>
+
 17. **The following table has two attributes A and C where A is the primary key and C is the foreign key referencing A with on-delete cascade.** *[nipu bhai mcq 359]*  
    ![Table with first row A: 2 3 4 6 7 9 6 and second row B: 4 4 3 2 2 5 4](images/database-p359-q146-fk-table.jpg)
 
@@ -6170,7 +7406,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) (3, 4), (4, 3) and (6, 4)
 
    answer: c — (5, 2) (7,2) and (9,5)  
-   explanation: **Correct answer: (c) (5, 2), (7, 2) and (9, 5).** Deleting key 2 removes every row whose C is 2, and that in turn removes every row whose C is one of the newly deleted keys — the cascade continues.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) (5, 2), (7, 2) and (9, 5).** Deleting key 2 removes every row whose C is 2, and that in turn removes every row whose C is one of the newly deleted keys — the cascade continues.
 
    The table (A is the primary key, C is a foreign key referring to A, with `ON DELETE CASCADE`):
 
@@ -6203,6 +7443,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Other options: `SET NULL` (child FK becomes NULL), `RESTRICT` / `NO ACTION` (delete is refused).
    - This is GATE CS 2005.
 
+   </details>
+
 18. **Constraints are specified as a part of** *[nipu bhai mcq 360]*  
    (a) Data definition  
    (b) Data manipulation  
@@ -6210,7 +7452,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of these
 
    answer: a — Data definition  
-   explanation: **Correct answer: (a) Data definition.** Constraints are part of the table's structure (schema), so they are declared with DDL commands such as `CREATE TABLE` and `ALTER TABLE`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Data definition.** Constraints are part of the table's structure (schema), so they are declared with DDL commands such as `CREATE TABLE` and `ALTER TABLE`.
 
    *DDL (Data Definition Language)* is the part of SQL that defines the structure of the database: tables, columns, data types and the rules on them. A *constraint* is such a rule — for example `PRIMARY KEY`, `FOREIGN KEY`, `UNIQUE`, `NOT NULL`, `CHECK`, `DEFAULT`. Because they describe the schema, they are written while defining the table:
 
@@ -6240,6 +7486,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - The schema and its constraints are stored in the **data dictionary** (metadata).
 
+   </details>
+
 19. **Which statement is true?** *[nipu bhai mcq 368]*  
    (a) A candidate Key is a set of attributes that can uniquely identify a tuple.  
    (b) A primary Key is a set of attributes that can uniquely identify a tuple in a relation.  
@@ -6247,7 +7495,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) A Foreign Key is an attribute in one relation that refers to the primary key of another relation.
 
    answer: d — A Foreign Key is an attribute in one relation that refers to the primary key of another relation.  
-   explanation: **Correct answer: (d) A Foreign Key is an attribute in one relation that refers to the primary key of another relation.** This is the exact, standard definition; the other statements are incomplete or wrong.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) A Foreign Key is an attribute in one relation that refers to the primary key of another relation.** This is the exact, standard definition; the other statements are incomplete or wrong.
 
    Look at each statement carefully:
    - **(a)** A candidate key does identify a tuple uniquely, but the definition misses the key word **minimal**. Without "minimal" it describes a super key.
@@ -6264,6 +7516,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Foreign key: refers to a primary (or unique) key; may be NULL and may repeat.
    - Relation: Super key ⊇ Candidate key ⊇ Primary key.
 
+   </details>
+
 20. **Which of the following is not an integrity constraint?** *[nipu bhai mcq 369], [nipu bhai mcq clouditorg exam]*  
    (a) Not null  
    (b) Positive  
@@ -6271,7 +7525,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Check ‘predicate’
 
    answer: b — Positive  
-   explanation: **Correct answer: (b) Positive.** SQL has no constraint called "positive". To keep a number positive you must write it yourself as a `CHECK` constraint.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Positive.** SQL has no constraint called "positive". To keep a number positive you must write it yourself as a `CHECK` constraint.
 
    An *integrity constraint* is a rule that the DBMS enforces on the data so it stays valid. In SQL the built-in constraints are `NOT NULL`, `UNIQUE`, `PRIMARY KEY`, `FOREIGN KEY`, `CHECK` and `DEFAULT`. "Positive" is only a description of a value (greater than zero). It becomes a rule only when written with CHECK:
 
@@ -6294,6 +7552,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - FOREIGN KEY enforces **referential integrity**.
    - Multi-table rules → **assertion**; rules that run code on an event → **trigger**.
 
+   </details>
+
 21. **Student(ID, name, dept name, tot_credit)** *[nipu bhai mcq 369]*  
    In this query which attributes form the primary key?
 
@@ -6303,7 +7563,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) ID
 
    answer: d — ID  
-   explanation: **Correct answer: (d) ID.** Each student has a different ID, while name, department and total credits can be the same for many students.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) ID.** Each student has a different ID, while name, department and total credits can be the same for many students.
 
    A *primary key* must have a **unique** value in every row and must never be NULL. Look at the attributes of `Student(ID, name, dept_name, tot_credit)`:
    - Two students can share the same **name** (for example, two "Rahim"s).
@@ -6324,6 +7588,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - dept_name in Student → foreign key referencing Department(dept_name).
    - Good primary keys are short, stable (do not change) and have no business meaning that might change.
 
+   </details>
+
 22. **Which of the following is always a super key?** *[nipu bhai mcq 373]*  
    (a) Candidate key  
    (b) Primary key  
@@ -6331,7 +7597,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Foreign key
 
    answer: c — Any set of attributes that uniquely identifies tuples  
-   explanation: **Correct answer: (c) Any set of attributes that uniquely identifies tuples.** That is exactly the definition of a super key, so it is a super key in every case.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Any set of attributes that uniquely identifies tuples.** That is exactly the definition of a super key, so it is a super key in every case.
 
    A *super key* is any set of one or more attributes that has a different value for every *tuple* (row). Minimality is not needed; extra attributes are allowed. Option (c) restates this definition, so it is always a super key.
 
@@ -6348,6 +7618,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - If a relation has n attributes and a single attribute is the only candidate key, there are $2^{n-1}$ super keys.
    - A foreign key is about linking tables, not about uniqueness.
 
+   </details>
+
 23. **Which property is NOT required for a candidate key?** *[nipu bhai mcq 373]*  
    (a) Uniqueness  
    (b) Minimality  
@@ -6355,7 +7627,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Non-null values
 
    answer: c — Atomicity  
-   explanation: **Correct answer: (c) Atomicity.** A candidate key needs to be unique, minimal and non-NULL. Atomicity is a rule about attribute values (First Normal Form), not about keys.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Atomicity.** A candidate key needs to be unique, minimal and non-NULL. Atomicity is a rule about attribute values (First Normal Form), not about keys.
 
    A **candidate key** is a column, or a small set of columns, that can identify every row of a table on its own. It must have three properties:
 
@@ -6382,6 +7658,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Atomic values → 1NF. Atomicity in transactions (ACID) is a different idea.
 
+   </details>
+
 24. **Atomicity is a property of attributes (1NF), not a key requirement.** *[nipu bhai mcq 373]*  
    A foreign key in a relation:
 
@@ -6391,7 +7669,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Cannot repeat values
 
    answer: b — Can have NULL values  
-   explanation: **Correct answer: (b) Can have NULL values.** A foreign key is allowed to be NULL, which simply means "this row is not linked to any row in the other table yet".
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Can have NULL values.** A foreign key is allowed to be NULL, which simply means "this row is not linked to any row in the other table yet".
 
    A **foreign key** is a column in one table (the *referencing* or child table) whose values must match values of a key in another table (the *referenced* or parent table). It builds the link between two tables. For example, `dept_id` in an `employee` table points to `dept_id` in a `department` table.
 
@@ -6413,6 +7695,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - `ON DELETE CASCADE` / `SET NULL` decide what happens to child rows when the parent row is deleted.
    - If a foreign key column is also part of the child's primary key, then that part cannot be NULL.
 
+   </details>
+
 25. **Which integrity constraint ensures that foreign key values match referenced keys?** *[nipu bhai mcq 373]*  
    (a) Domain integrity  
    (b) Entity integrity  
@@ -6420,7 +7704,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Functional integrity
 
    answer: c — Referential integrity  
-   explanation: **Correct answer: (c) Referential integrity.** Referential integrity makes sure every foreign key value matches an existing key value in the referenced table (or is NULL).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Referential integrity.** Referential integrity makes sure every foreign key value matches an existing key value in the referenced table (or is NULL).
 
    An **integrity constraint** is a rule the DBMS checks so that the data stays correct. **Referential integrity** is the rule between two tables. If `employee.dept_id` is a foreign key to `department.dept_id`, then every `dept_id` stored in `employee` must exist in `department`. You cannot add an employee to department 999 if department 999 does not exist, and you cannot delete department 101 while employees still point to it (unless a rule like `ON DELETE CASCADE` handles them).
 
@@ -6443,6 +7731,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - The table holding the foreign key = **referencing / child** table; the other = **referenced / parent** table.
 
+   </details>
+
 26. **Entity integrity states that:** *[nipu bhai mcq 373]*  
    (a) Foreign keys cannot be NULL  
    (b) Primary key attributes cannot be NULL  
@@ -6450,7 +7740,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Domains must be predefined
 
    answer: b — Primary key attributes cannot be NULL  
-   explanation: **Correct answer: (b) Primary key attributes cannot be NULL.** Entity integrity says no part of a primary key may be NULL, so every row can always be identified.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Primary key attributes cannot be NULL.** Entity integrity says no part of a primary key may be NULL, so every row can always be identified.
 
    An **entity** is one real-world thing stored as one row, such as one student. We tell rows apart by their **primary key**. If the primary key were NULL, that row would have no identity: the database could not find it, update it, or let another table point to it. So the **entity integrity rule** forbids NULL in any primary key column. For a composite primary key (two or more columns), **none** of the columns may be NULL.
 
@@ -6468,6 +7762,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Domain constraint → value must belong to the attribute's domain.
    - In SQL, declaring `PRIMARY KEY` automatically adds NOT NULL and UNIQUE.
 
+   </details>
+
 27. **A key that uniquely identifies each row and cannot be NULL is the** *[nipu bhai mcq clouditorg exam]*  
    (a) primary key  
    (b) foreign key  
@@ -6475,7 +7771,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) index only
 
    answer: a — primary key  
-   explanation: **Correct answer: (a) primary key.** The primary key is the key chosen to identify every row uniquely, and it can never be NULL.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) primary key.** The primary key is the key chosen to identify every row uniquely, and it can never be NULL.
 
    A table may have several **candidate keys** (minimal sets of columns that are unique). The database designer picks **one** of them as the **primary key**. Two rules then apply to it:
 
@@ -6495,6 +7795,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A primary key made of two or more columns = **composite key**.
    - A primary key that is an artificial number (e.g. auto-increment ID) = **surrogate key**.
 
+   </details>
+
 28. **A foreign key** *[nipu bhai mcq clouditorg exam]*  
    (a) must be unique in its own table always  
    (b) is the same as a candidate key  
@@ -6502,7 +7804,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) refers to the primary key of another table
 
    answer: d — refers to the primary key of another table  
-   explanation: **Correct answer: (d) refers to the primary key of another table.** A foreign key is a column whose values point to the primary key (or another unique key) of a different table, creating a link between the two tables.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) refers to the primary key of another table.** A foreign key is a column whose values point to the primary key (or another unique key) of a different table, creating a link between the two tables.
 
    For example, `employee.dept_id` refers to `department.dept_id`. The employee table is the **child** (referencing) table and the department table is the **parent** (referenced) table. Because of this link, the DBMS can join the two tables and can stop us from storing a `dept_id` that does not exist.
 
@@ -6523,6 +7829,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A foreign key can also point to its own table (self-referencing), e.g. `employee.manager_id → employee.emp_id`.
    - Strictly, it may reference any candidate (UNIQUE) key, not only the primary key.
 
+   </details>
+
 29. **A minimal set of attributes that can uniquely identify a row is a** *[nipu bhai mcq clouditorg exam]*  
    (a) foreign key  
    (b) non-key attribute  
@@ -6530,7 +7838,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) composite attribute
 
    answer: c — candidate key  
-   explanation: **Correct answer: (c) candidate key.** A candidate key is a *minimal* super key: it identifies every row uniquely, and no column can be removed from it without losing that uniqueness.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) candidate key.** A candidate key is a *minimal* super key: it identifies every row uniquely, and no column can be removed from it without losing that uniqueness.
 
    Start with a **super key**: any set of columns that is unique for every row. For a `Student(roll, name, phone)` table, `{roll}`, `{roll, name}` and `{roll, name, phone}` are all super keys. Some of them carry extra columns. When we remove every extra column and keep only the smallest unique sets, we get the **candidate keys** – here `{roll}`, and also `{phone}` if every student has a different phone. One candidate key is chosen as the **primary key**; the rest become **alternate keys**.
 
@@ -6548,6 +7860,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Attributes that appear in some candidate key = **prime attributes**; the others = **non-prime attributes** (used in 2NF/3NF).
    - A candidate key made of two or more columns is a **composite** candidate key.
 
+   </details>
+
 30. **Which key uniquely identifies each row of a table and cannot be NULL?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) Composite attribute  
    (b) Index only  
@@ -6555,7 +7869,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Foreign key
 
    answer: c — Primary key  
-   explanation: **Correct answer: (c) Primary key.** A primary key must be unique for every row and can never be NULL.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Primary key.** A primary key must be unique for every row and can never be NULL.
 
    The **primary key** is the candidate key the designer picks as the main identifier of the table. The DBMS enforces two rules on it:
 
@@ -6575,6 +7893,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Candidate keys not chosen as primary → **alternate keys**.
    - Primary key + foreign key together create the parent–child relationship between tables.
 
+   </details>
+
 31. **R(A,B,C,D) has the FDs AB→C, C→D and D→A. How many candidate keys does R have?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 3  
    (b) 4  
@@ -6582,7 +7902,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) 1
 
    answer: a — 3  
-   explanation: **Correct answer: (a) 3.** The candidate keys are AB, BC and BD.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 3.** The candidate keys are AB, BC and BD.
 
    To find candidate keys we use the **attribute closure** ($X^+$): the set of all attributes that $X$ can determine using the given functional dependencies (FDs). If $X^+$ contains every attribute of R, then X is a super key; if no smaller part of X does that, X is a candidate key.
 
@@ -6607,6 +7931,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - An attribute on **no left side but on a right side** can never be part of a candidate key that is minimal (it is always derived).
    - **Prime attribute** = belongs to at least one candidate key. Here A, B, C, D are all prime, so R is in 3NF.
 
+   </details>
+
 32. **R(A,B,C) has candidate keys A and BC. How many superkeys does R have?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 6  
    (b) 7  
@@ -6614,7 +7940,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) 4
 
    answer: c — 5  
-   explanation: **Correct answer: (c) 5.** The super keys are A, AB, AC, ABC and BC.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 5.** The super keys are A, AB, AC, ABC and BC.
 
    A **super key** is any set of attributes that contains at least one candidate key. So we count every subset of {A, B, C} that contains A **or** contains BC.
 
@@ -6638,6 +7968,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Here: $2^{3-1} + 2^{3-2} - 2^{3-3} = 4 + 2 - 1 = 5$.
    - Every candidate key is a super key, but not every super key is a candidate key.
 
+   </details>
+
 33. **A table on the many side of a one to many or many to many relationship must:** *[nipu bhai mcq 744]*  
    (a) Be in Second Normal Form (2NF)  
    (b) Be in Third Normal Form (3NF)  
@@ -6645,7 +7977,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Have a composite key
 
    answer: d — Have a composite key  
-   explanation: **Correct answer: (d) Have a composite key.** This is the answer usually given for this MCQ, because the "many side" table it has in mind is the linking (junction) table, whose key is made of two foreign keys.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Have a composite key.** This is the answer usually given for this MCQ, because the "many side" table it has in mind is the linking (junction) table, whose key is made of two foreign keys.
 
    A **many-to-many (M:N)** relationship, like *Student – Course*, cannot be stored with a single foreign key. We create a third table, the **junction (associative) table**, e.g. `Enrollment(student_id, course_id)`. This table is on the "many" side of two one-to-many relationships. Neither `student_id` nor `course_id` alone is unique there (one student takes many courses, one course has many students), so the key must be the **combination** `(student_id, course_id)` – a **composite key**.
 
@@ -6666,6 +8002,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A composite key is a key made of two or more attributes.
    - Relationship attributes of M:N (e.g. `grade`) go into the junction table.
 
+   </details>
+
 34. **In case of entity integrity, the primary key maybe** *[nipu bhai mcq 738]*  
    (a) not Null  
    (b) Null  
@@ -6673,7 +8011,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) any value
 
    answer: a — not Null  
-   explanation: **Correct answer: (a) not Null.** Under entity integrity, a primary key value can never be NULL.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) not Null.** Under entity integrity, a primary key value can never be NULL.
 
    The **entity integrity rule** protects the identity of each row. Every row (entity) is found by its **primary key**. NULL means "unknown" or "missing". If the primary key were NULL, the row would have no identity: we could not tell it apart from other rows, and no foreign key could point to it. So every primary key value – and every column of a composite primary key – must be **NOT NULL**, and it must also be unique.
 
@@ -6688,6 +8030,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Domain integrity → each value belongs to the attribute's domain.
    - SQL: `PRIMARY KEY` = `UNIQUE` + `NOT NULL` automatically.
 
+   </details>
+
 ## Relational Model & Terminology (33)
 
 1. **The set of permitted values for each attribute is called its** *[nipu bhai mcq 329]*  
@@ -6697,7 +8041,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Group
 
    answer: c — Domain  
-   explanation: **Correct answer: (c) Domain.** The domain of an attribute is the set of all values that the attribute is allowed to take.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Domain.** The domain of an attribute is the set of all values that the attribute is allowed to take.
 
    In the relational model each column (attribute) has a **domain**. For example, the domain of `Age` might be whole numbers from 18 to 60, and the domain of `Gender` might be {Male, Female, Other}. Every value stored in that column must come from its domain. The DBMS checks this with **domain constraints** – the data type, `CHECK` rules and `NOT NULL`. The domain values should also be **atomic** (indivisible), which is the rule of First Normal Form.
 
@@ -6722,6 +8070,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Relation schema | Name + attribute list, e.g. `Student(roll, name, age)` |
    | Relation instance | The rows present at a given moment |
 
+   </details>
+
 2. **A______ in a table represents a relationship among a set of values.** *[nipu bhai mcq 330]*  
    (a) Column  
    (b) Key  
@@ -6729,7 +8079,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Entry
 
    answer: c — Row  
-   explanation: **Correct answer: (c) Row.** A row (tuple) holds one value for each column, and together those values are related to each other – they describe one fact or one entity.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Row.** A row (tuple) holds one value for each column, and together those values are related to each other – they describe one fact or one entity.
 
    The word *relation* in "relational model" comes from mathematics. A mathematical relation is a set of tuples, and each tuple says "these values belong together". In a table, one **row** such as `(101, 'Rahim', 'CSE')` says that the ID 101, the name Rahim and the department CSE are related – they describe the same student. That is why textbooks (Korth) say *a row in a table represents a relationship among a set of values*, and why a table is called a **relation**.
 
@@ -6744,6 +8098,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Column order also does not matter in theory.
    - Number of rows = **cardinality**; number of columns = **degree**.
 
+   </details>
+
 3. **The term ______ is used to refer to a row.** *[nipu bhai mcq 330]*  
    (a) Attribute  
    (b) Tuple  
@@ -6751,7 +8107,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Instance
 
    answer: b — Tuple  
-   explanation: **Correct answer: (b) Tuple.** In relational model terms, a row of a table is called a tuple.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Tuple.** In relational model terms, a row of a table is called a tuple.
 
    A **tuple** is an ordered list of values, one value for each attribute of the relation. In a `STUDENT(ROLL_NO, NAME, CITY, PHONE, AGE)` relation, the row `(1, RAM, DELHI, 9455123451, 18)` is one tuple. It describes one student. The number of tuples in a relation is its **cardinality**.
 
@@ -6775,6 +8135,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - A tuple with n values is called an **n-tuple**.
 
+   </details>
+
 4. **The column of a table is referred to as the** *[nipu bhai mcq 332]*  
    (a) Tuple  
    (b) Attribute  
@@ -6782,7 +8144,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Degree
 
    answer: b — Attribute  
-   explanation: **Correct answer: (b) Attribute.** Each column of a relation is called an attribute; it stores one property of the entity, such as Name or Age.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Attribute.** Each column of a relation is called an attribute; it stores one property of the entity, such as Name or Age.
 
    An **attribute** is a named column. All values in it come from the same **domain** (the set of allowed values). For example, in `STUDENT(ROLL_NO, NAME, AGE)` there are three attributes. The number of attributes is called the **degree** (or **arity**) of the relation, so this relation has degree 3.
 
@@ -6798,6 +8164,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Attribute types in the ER model: simple vs composite, single-valued vs multi-valued, stored vs derived, key attribute.
    - In ER diagrams an attribute is drawn as an **oval**.
 
+   </details>
+
 5. **Relation C is the join of relation A and relation B on condition p. Which of the following statements must be true in all cases?** *[nipu bhai mcq 338]*  
    (a) The cardinality of C is greater than the cardinality of A.  
    (b) The arity of C is greater than the arity of A.  
@@ -6805,7 +8173,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above
 
    answer: b — The arity of C is greater than the arity of A.  
-   explanation: **Correct answer: (b) The arity of C is greater than the arity of A.** A join on a condition puts the columns of A and the columns of B side by side, so C always has more columns than A; the number of rows, however, can be anything.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) The arity of C is greater than the arity of A.** A join on a condition puts the columns of A and the columns of B side by side, so C always has more columns than A; the number of rows, however, can be anything.
 
    Two words first:
    - **Arity (degree)** = number of attributes (columns).
@@ -6830,6 +8202,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | $\sigma(A)$ | deg A | ≤ \|A\| |
    | $\pi(A)$ | ≤ deg A | ≤ \|A\| |
 
+   </details>
+
 6. **A relation (from the relational database model) consists of a set of tuples, which implies that** *[nipu bhai mcq 353]*  
    (a) Relational model supports multi-valued attributes whose values can be represented in sets.  
    (b) For any two tuples, the values associated with all of their attributes may be the same.  
@@ -6837,7 +8211,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All tuples in a particular relation may have different attributes.
 
    answer: c — For any two tuples, the value associated with one or more of their attributes must differ.  
-   explanation: **Correct answer: (c) For any two tuples, the value associated with one or more of their attributes must differ.** A relation is a mathematical *set*, and a set never contains the same element twice, so two tuples must differ in at least one attribute.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) For any two tuples, the value associated with one or more of their attributes must differ.** A relation is a mathematical *set*, and a set never contains the same element twice, so two tuples must differ in at least one attribute.
 
    In set theory, {1, 2, 2} is the same set as {1, 2} – duplicates are not counted. The relational model defines a relation as a **set of tuples**, so the same rule applies: there are no duplicate rows. Every pair of tuples is different in at least one attribute value. This is also why every relation has at least one super key – in the worst case, the set of **all** attributes together is unique.
 
@@ -6850,6 +8228,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Properties of a relation: no duplicate tuples; order of tuples does not matter; order of attributes does not matter (in theory); every value is atomic; all values of a column come from the same domain.
    - SQL tables are **multisets (bags)**: they *can* hold duplicate rows unless a key is declared. `SELECT DISTINCT` removes duplicates.
 
+   </details>
+
 7. **Which of the following operations is not pen the five basic set operations in relational** *[nipu bhai mcq 356]*  
    (a) Union  
    (b) Division  
@@ -6857,7 +8237,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Set Difference
 
    answer: b — Division  
-   explanation: **Correct answer: (b) Division.** Division is a *derived* operator: it can be written using the basic operators (projection, Cartesian product and set difference), so it is not one of the basic operations.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Division.** Division is a *derived* operator: it can be written using the basic operators (projection, Cartesian product and set difference), so it is not one of the basic operations.
 
    **Relational algebra** is a set of operations that take relations as input and give a relation as output. Codd's basic (fundamental) operations are the ones that cannot be built from the others:
 
@@ -6881,6 +8265,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Division answers "**for all**" questions, e.g. *students who took all courses*: $R \div S = \pi_X(R) - \pi_X((\pi_X(R) \times S) - R)$.
    - Union, intersection and difference need **union-compatible** relations (same number of attributes with matching domains).
 
+   </details>
+
 8. **Which of the following relational algebraic operation is not a commutative operation?** *[nipu bhai mcq 356]*  
    (a) Union  
    (b) Intersection  
@@ -6888,7 +8274,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Projection
 
    answer: d — Projection  
-   explanation: **Correct answer: (d) Projection.** Two projections cannot, in general, be done in either order and give the same result, while union, intersection and selection can.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Projection.** Two projections cannot, in general, be done in either order and give the same result, while union, intersection and selection can.
 
    An operation is **commutative** if changing the order does not change the result.
 
@@ -6914,6 +8304,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Selection | Yes | – |
    | Projection | **No** | – |
 
+   </details>
+
 9. **Consider a banking database with the following relation with three attributes loans (br_name loan_no, amount). Find the appropriate query for the given statements below: "Find the loan number for each loan of an amount greater than 20000"** *[nipu bhai mcq 357]*  
    (a) {t|t∈ loans ^ t [amount] > 20000) where 't' is a tuple  
    (b) {t| ∃ s∈ loans (t[loan_no] = S[loan_no] ^ [amount] > 20000}  
@@ -6921,7 +8313,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above.
 
    answer: b — {t| ∃ s∈ loans (t[loan_no] = S[loan_no] ^ [amount] > 20000}  
-   explanation: **Correct answer: (b) {t | ∃ s ∈ loans (t[loan_no] = s[loan_no] ∧ s[amount] > 20000)}.** The result tuple t must contain only the loan number, so we say "there exists a loan s whose amount is more than 20000, and t takes its loan_no".
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) {t | ∃ s ∈ loans (t[loan_no] = s[loan_no] ∧ s[amount] > 20000)}.** The result tuple t must contain only the loan number, so we say "there exists a loan s whose amount is more than 20000, and t takes its loan_no".
 
    **Tuple relational calculus (TRC)** is a non-procedural query language. A query has the form $\{t \mid P(t)\}$: "all tuples t for which the condition P is true". Two quantifiers are used:
 
@@ -6941,6 +8337,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - **Safe** expression = one that always returns a finite result.
    - DRC (domain relational calculus) uses variables for single values: $\{\langle l \rangle \mid \exists b, a\ (\langle b, l, a \rangle \in loans \wedge a > 20000)\}$.
 
+   </details>
+
 10. **Let r and s be two relations over the relation schemas R and S respectively, and let A be an attribute in R. Then the relational algebra expression σA=a (r ⋈ s) is always equal to** *[nipu bhai mcq 357]*  
    (a) σA=a (r)  
    (b) r  
@@ -6948,7 +8346,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of these
 
    answer: c — σA=a (r) ⋈ s  
-   explanation: **Correct answer: (c) σA=a (r) ⋈ s.** The selection condition uses only attribute A, which belongs to r, so we can apply it to r first and then do the join – the result is the same.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) σA=a (r) ⋈ s.** The selection condition uses only attribute A, which belongs to r, so we can apply it to r first and then do the join – the result is the same.
 
    This is a standard **equivalence rule** used by the query optimizer, called **pushing selection down** (rule: selection distributes over join when the condition involves only one side):
 
@@ -6968,6 +8370,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - $E_1 \bowtie_\theta E_2 = E_2 \bowtie_\theta E_1$ – join is commutative.
    - Heuristic: do **selections early**, then projections, then joins.
 
+   </details>
+
 11. **Which of the following is wrong?** *[nipu bhai mcq 357]*  
    (a) πl₁ l₂ (E₁ ⋈θ E₂) = (πl₁ (E₁)) ⋈θ (πl₁ (E₂))  
    (b) σp(E₁ − E₂) = σp(E₁) − E₂  
@@ -6975,7 +8379,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) E₁ ⋈ E₂ = E₂ ⋈θ E₁
 
    answer: d — E₁ ⋈ E₂ = E₂ ⋈θ E₁  
-   explanation: **Correct answer: (d) E₁ ⋈ E₂ = E₂ ⋈θ E₁.** As printed, the left side is a *natural* join and the right side is a *theta* join with an arbitrary condition θ, so the two sides are not the same operation and are not equal in general.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) E₁ ⋈ E₂ = E₂ ⋈θ E₁.** As printed, the left side is a *natural* join and the right side is a *theta* join with an arbitrary condition θ, so the two sides are not the same operation and are not equal in general.
 
    These options come from the **equivalence rules** (Korth) that a query optimizer uses to rewrite a query into a faster but equal form. Check each one:
 
@@ -6992,6 +8400,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Associative: union, intersection, natural join; theta join with a condition rule.
    - Selection distributes over ∪, ∩ and −; projection distributes over ∪ (not over −).
 
+   </details>
+
 12. **Join Selectivity of a relation R in a natural join with a relation S is the ------** *[nipu bhai mcq 358]*  
    (a) Ratio of the distinct attribute values for attribute A participating in the join to the total number of distinct attributes for the same attribute in R  
    (b) Ratio of the non-distinct attribute values for attribute A participating in the join to the total number of distinct values for the same. attribute in R  
@@ -6999,7 +8409,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above
 
    answer: a — Ratio of the distinct attribute values for attribute A participating in the join to the total number of distinct attributes for the same attribute in R  
-   explanation: **Correct answer: (a).** Join selectivity of R (with respect to S on attribute A) is the fraction of R's **distinct** values of A that actually take part in the join.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a).** Join selectivity of R (with respect to S on attribute A) is the fraction of R's **distinct** values of A that actually take part in the join.
 
    **Selectivity** tells the query optimizer how much of a relation survives an operation. It is a number between 0 and 1. For a natural join of R and S on a common attribute A, look at the **distinct** values of A in R. Some of these values also appear in S (they "participate" in the join); others do not and their rows disappear. So:
 
@@ -7018,6 +8432,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Estimated size of $R \bowtie S$ on A ≈ $\dfrac{|R| \times |S|}{\max(V(R,A), V(S,A))}$.
    - **Semijoin** $R \ltimes S$ keeps only the R rows that have a match in S.
 
+   </details>
+
 13. **Information about a collection of students is given by the relation studinfo (studId, name, sex). The relation enroll (studid, CourseId) gives which student has enrolled for (or taken) what course(s). Assume that every course is taken by at least one male and at least one female student. What does the following relational algebra expression represent?** *[nipu bhai mcq 358]*  
    πcourseid ((πstudid(σsex="female" (studinfo)) × πcourseid (enroll))− enroll)
 
@@ -7027,7 +8443,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above
 
    answer: b — Courses in which a proper subset of female students are enrolled  
-   explanation: **Correct answer: (b) Courses in which a proper subset of female students are enrolled.** The expression lists the courses that are missing at least one female student; since every course has at least one female, those courses are taken by some, but not all, female students. This is GATE CSE 2007.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Courses in which a proper subset of female students are enrolled.** The expression lists the courses that are missing at least one female student; since every course has at least one female, those courses are taken by some, but not all, female students. This is GATE CSE 2007.
 
    Read the expression from the inside out:
 
@@ -7051,6 +8471,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Courses taken by **all** females = $\pi_{courseid}(enroll) - (\text{this expression})$, which is the same as the **division** $enroll \div \pi_{studid}(\sigma_{female}(studinfo))$.
    - Division answers "for all" queries.
 
+   </details>
+
 14. **Select the relational expression which could possibly return the following result:** *[nipu bhai mcq 358]*  
    ![Result table with attributes a and c: rows (1, 2) and (2, 3)](images/database-p358-q140-relational-result-table.jpg)
 
@@ -7060,7 +8482,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) σa\<c (Πa, c R)
 
    answer: d — σa\<c (Πa, c R)  
-   explanation: **Correct answer: (d) σa<c (Πa,c R).** The result has only columns a and c, and in both rows a is smaller than c (1 < 2 and 2 < 3), so we project a and c and then select the rows where a < c.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) σa<c (Πa,c R).** The result has only columns a and c, and in both rows a is smaller than c (1 < 2 and 2 < 3), so we project a and c and then select the rows where a < c.
 
    The result table has two columns, **a** and **c**, and the rows (1, 2) and (2, 3).
 
@@ -7080,6 +8506,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Selection and projection can be swapped only if the selection condition uses attributes that the projection keeps.
    - Degree of $\pi_{a,c}(R)$ = 2, whatever the degree of R.
 
+   </details>
+
 15. **The ______ operation performs a set union of two “similarly structured” tables** *[nipu bhai mcq 369]*  
    (a) Union  
    (b) Join  
@@ -7087,7 +8515,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Intersect
 
    answer: a — Union  
-   explanation: **Correct answer: (a) Union.** The union operation combines the rows of two union-compatible ("similarly structured") tables into one table.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Union.** The union operation combines the rows of two union-compatible ("similarly structured") tables into one table.
 
    $R \cup S$ returns every tuple that is in R, in S, or in both. Because a relation is a set, a tuple that appears in both is kept **only once** – union removes duplicates. Union only works when the two tables are **union-compatible**:
 
@@ -7112,6 +8544,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Cardinality of $R \cup S$: at least max(|R|, |S|), at most |R| + |S|.
 
+   </details>
+
 16. **The ________ provides a set of operations that take one or more relations as input and return a relation as an output.** *[nipu bhai mcq 369]*  
    (a) Schematic representation  
    (b) Relational algebra  
@@ -7119,7 +8553,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Relation flow
 
    answer: b — Relational algebra  
-   explanation: **Correct answer: (b) Relational algebra.** Relational algebra is a procedural query language whose operations take one or more relations as input and always return a new relation as output.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Relational algebra.** Relational algebra is a procedural query language whose operations take one or more relations as input and always return a new relation as output.
 
    Because each operation returns a relation, the output of one operation can be fed into another. This property is called **closure**, and it lets us build long queries such as $\pi_{name}(\sigma_{dept='CSE'}(Student))$. Operations that take **one** relation are called *unary* (σ select, π project, ρ rename). Operations that take **two** relations are called *binary* (∪ union, − set difference, × Cartesian product, joins, ∩, ÷).
 
@@ -7135,6 +8573,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Basic operators: σ, π, ∪, −, ×, ρ. Derived: ∩, joins, ÷.
    - A query language as powerful as relational algebra is called **relationally complete**.
 
+   </details>
+
 17. **Which of the following operations does not modify the database?** *[nipu bhai mcq 372]*  
    (a) Sorting  
    (b) Append  
@@ -7142,7 +8582,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Modify
 
    answer: a — Sorting  
-   explanation: **Correct answer: (a) Sorting.** Sorting only changes the order in which rows are shown; it does not add, remove or change any stored value.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Sorting.** Sorting only changes the order in which rows are shown; it does not add, remove or change any stored value.
 
    **Modifying** a database means changing the data stored in it. In SQL these are the DML (Data Manipulation Language) commands `INSERT`, `UPDATE` and `DELETE`. Sorting is done at query time, for example with `ORDER BY`:
 
@@ -7163,6 +8607,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - DDL (`CREATE`, `ALTER`, `DROP`, `TRUNCATE`) changes the **structure** (schema).
    - An index or a clustered organisation can store rows in sorted order physically, but that is a storage choice, not a change of the data values.
 
+   </details>
+
 18. **Which of the following operations is based on relational algebra?** *[nipu bhai mcq 373]*  
    (a) rename and union  
    (b) select and union  
@@ -7170,7 +8616,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) rename, select and union
 
    answer: d — rename, select and union  
-   explanation: **Correct answer: (d) rename, select and union.** All three – rename (ρ), select (σ) and union (∪) – are operations of relational algebra; in fact all three are basic (fundamental) operations.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) rename, select and union.** All three – rename (ρ), select (σ) and union (∪) – are operations of relational algebra; in fact all three are basic (fundamental) operations.
 
    Relational algebra has six basic operations:
 
@@ -7196,6 +8646,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Union and set difference need union-compatible relations.
    - SQL mapping: σ → `WHERE`, π → `SELECT` column list, ρ → `AS`, ∪ → `UNION`, × → `CROSS JOIN`.
 
+   </details>
+
 19. **Which of the following is NOT allowed in a relation but is allowed in a table?** *[nipu bhai mcq 373]*  
    (a) Duplicate rows  
    (b) NULL values  
@@ -7203,7 +8655,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Fixed number of columns
 
    answer: a — Duplicate rows  
-   explanation: **Correct answer: (a) Duplicate rows.** In the relational model a relation is a *set* of tuples, and a set can never hold the same element twice. A real SQL table, however, can store two identical rows if no key or UNIQUE constraint stops it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Duplicate rows.** In the relational model a relation is a *set* of tuples, and a set can never hold the same element twice. A real SQL table, however, can store two identical rows if no key or UNIQUE constraint stops it.
 
    **Why it is right:** A *tuple* is one row of a relation. Codd defined a relation using set theory, so every tuple must be different from every other tuple. This is why every relation always has at least one key (in the worst case, all attributes together). SQL tables are "multisets" (bags): `SELECT` may even return repeated rows unless you write `DISTINCT`.
 
@@ -7223,6 +8679,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Attribute names | Unique within a relation |
    | SQL table | A multiset — duplicates possible; use `DISTINCT` or a key to remove them |
 
+   </details>
+
 20. **A relation has 10 attributes and 50 tuples. What are its degree and cardinality?** *[nipu bhai mcq 373]*  
    (a) Degree = 50, Cardinality = 10  
    (b) Degree = 10, Cardinality = 50  
@@ -7230,7 +8688,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Degree = 10, Cardinality = 10
 
    answer: b — Degree = 10, Cardinality = 50  
-   explanation: **Correct answer: (b) Degree = 10, Cardinality = 50.** *Degree* counts the attributes (columns) and *cardinality* counts the tuples (rows).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Degree = 10, Cardinality = 50.** *Degree* counts the attributes (columns) and *cardinality* counts the tuples (rows).
 
    **Why it is right:** An *attribute* is a named column, such as `Name` or `Age`. A *tuple* is one row of data. The relation has 10 attributes, so its degree is 10. It holds 50 tuples, so its cardinality is 50. Degree is part of the structure and rarely changes; cardinality changes every time a row is inserted or deleted.
 
@@ -7251,6 +8713,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - In R × S: degree adds, cardinality multiplies.
    - Note: "cardinality" in an ER model means something else — the mapping ratio of a relationship (1:1, 1:N, M:N).
 
+   </details>
+
 21. **In relational databases, a NULL value represents:** *[nipu bhai mcq 373]*  
    (a) Zero  
    (b) Empty string  
@@ -7258,7 +8722,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) False
 
    answer: c — Unknown or not applicable  
-   explanation: **Correct answer: (c) Unknown or not applicable.** NULL is a special marker that says "there is no value here" — the value is missing, unknown, or does not apply to this row.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Unknown or not applicable.** NULL is a special marker that says "there is no value here" — the value is missing, unknown, or does not apply to this row.
 
    **Why it is right:** Suppose a `STUDENT` table has a `Phone` column. If we do not know a student's phone number, we store NULL. If a student has no middle name, `Middle_Name` is NULL because the value does not apply. NULL is not a value of any type; it is the absence of a value.
 
@@ -7274,6 +8742,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Aggregate functions (`SUM`, `AVG`, `MAX`, `MIN`, `COUNT(col)`) skip NULLs; `COUNT(*)` counts every row.
    - A primary key can never be NULL (entity integrity rule); a foreign key may be NULL.
 
+   </details>
+
 22. **Which of the following correctly represents a relational schema?** *[nipu bhai mcq 373]*  
    (a) STUDENT(name, roll, age)  
    (b) STUDENT = {name, roll, age}  
@@ -7281,7 +8751,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) STUDENT(name → roll → age)
 
    answer: a — STUDENT(name, roll, age)  
-   explanation: **Correct answer: (a) STUDENT(name, roll, age).** A relational schema is written as the relation name followed by its attribute names in parentheses: `RelationName(A1, A2, ..., An)`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) STUDENT(name, roll, age).** A relational schema is written as the relation name followed by its attribute names in parentheses: `RelationName(A1, A2, ..., An)`.
 
    **Why it is right:** A *relational schema* describes the structure of a relation — its name and its list of attributes. It does not contain any data. For example, `STUDENT(StudentID, Name, Age, Course)` is the schema; the rows stored at a moment are the *relation instance*. The primary key is usually shown underlined, e.g. STUDENT(<u>roll</u>, name, age).
 
@@ -7296,6 +8770,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Database schema = the set of all relation schemas in the database.
    - Domain = set of allowed values of one attribute, written `dom(Ai)`.
 
+   </details>
+
 23. **Which statement about tuples in a relation is TRUE?** *[nipu bhai mcq 373]*  
    (a) Tuples are ordered  
    (b) Order of tuples affects the relation  
@@ -7303,7 +8779,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Tuples must be sorted by primary key
 
    answer: c — Tuples have no order  
-   explanation: **Correct answer: (c) Tuples have no order.** A relation is a set of tuples, and the elements of a set have no order.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Tuples have no order.** A relation is a set of tuples, and the elements of a set have no order.
 
    **Why it is right:** A *tuple* is a row of a relation. Because the relational model is built on set theory, the relation {t1, t2, t3} is the same relation as {t3, t1, t2}. When you need rows in a certain order, you ask for it in the query (for example with `ORDER BY` in SQL); the order is not part of the stored relation itself.
 
@@ -7318,6 +8798,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Values: atomic.
    - In SQL, row order of a result is guaranteed only with `ORDER BY`.
 
+   </details>
+
 24. **What is relation calculus?** *[nipu bhai mcq clouditorg exam], [nipu bhai mcq 737]*  
    (a) Procedural language  
    (b) Non-procedural language  
@@ -7325,7 +8807,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Data Definition language
 
    answer: b — Non-procedural language  
-   explanation: **Correct answer: (b) Non-procedural language.** Relational calculus describes *what* data you want, not *how* to get it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Non-procedural language.** Relational calculus describes *what* data you want, not *how* to get it.
 
    **Why it is right:** A *procedural* query language makes you list the steps to compute the answer. A *non-procedural* (declarative) language only states the condition the result must satisfy, and the system decides the steps. Relational calculus writes a query as a logical formula, for example `{ t | t ∈ STUDENT ∧ t.age > 20 }` — "all tuples t of STUDENT whose age is above 20". It says nothing about the order of operations.
 
@@ -7345,6 +8831,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Safe relational calculus and relational algebra have the same expressive power (Codd's theorem).
 
+   </details>
+
 25. **Rows of a relation are known as _____** *[nipu bhai mcq clouditorg exam]*  
    (a) Degree  
    (b) Tuples  
@@ -7352,7 +8840,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: b — Tuples  
-   explanation: **Correct answer: (b) Tuples.** In the relational model each row of a relation is called a *tuple*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Tuples.** In the relational model each row of a relation is called a *tuple*.
 
    **Why it is right:** A relation is a table. Every row stores the data of one item, such as one student, and the formal name for such a row is a tuple. Each column is called an *attribute*.
 
@@ -7372,6 +8864,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Cardinality | Number of rows | — |
    | Domain | Set of allowed values | — |
 
+   </details>
+
 26. **Number of tuples in a relation is called** *[nipu bhai mcq clouditorg exam]*  
    (a) Entity  
    (b) Column  
@@ -7379,7 +8873,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above
 
    answer: c — Cardinality  
-   explanation: **Correct answer: (c) Cardinality.** The cardinality of a relation is the number of tuples (rows) it holds.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Cardinality.** The cardinality of a relation is the number of tuples (rows) it holds.
 
    **Why it is right:** If a `STUDENT` relation stores 120 rows, its cardinality is 120. The value changes whenever rows are inserted or deleted.
 
@@ -7394,6 +8892,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - R ∪ S has at most |R| + |S| tuples; R ∩ S has at most min(|R|, |S|) tuples.
    - In an ER diagram, "cardinality ratio" means 1:1, 1:N or M:N — a different use of the word.
 
+   </details>
+
 27. **In relation database, tuples divided into fields are known as** *[nipu bhai mcq clouditorg exam]*  
    (a) Queries  
    (b) Domains  
@@ -7401,7 +8901,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: b — Domains  
-   explanation: **Correct answer: (b) Domains.** This is the answer the standard MCQ key gives: each tuple is split into fields, and each field takes its value from a *domain*. Strictly speaking, the fields are the *attributes*, and each attribute draws its values from a domain; "Attributes" is not among the options, so "Domains" is the closest choice.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Domains.** This is the answer the standard MCQ key gives: each tuple is split into fields, and each field takes its value from a *domain*. Strictly speaking, the fields are the *attributes*, and each attribute draws its values from a domain; "Attributes" is not among the options, so "Domains" is the closest choice.
 
    **Why it is right:** A tuple (row) is divided into several fields, one per column. A *domain* is the set of all allowed atomic values for one column. For example, the domain of `Age` may be whole numbers from 18 to 60, and the domain of `Gender` may be {M, F}. Since each field of a tuple belongs to one column and its value must come from that column's domain, the quiz calls these fields domains.
 
@@ -7416,6 +8920,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Several attributes may share one domain (e.g. `Phone_Home`, `Phone_Office`).
    - Row = tuple = record; column = attribute = field.
 
+   </details>
+
 28. **In relational table, attribute corresponds to** *[nipu bhai mcq clouditorg exam]*  
    (a) Entity  
    (b) Row  
@@ -7423,7 +8929,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Both B and C
 
    answer: c — Column  
-   explanation: **Correct answer: (c) Column.** An attribute is a named column of a relation.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Column.** An attribute is a named column of a relation.
 
    **Why it is right:** In a table `STUDENT(Roll, Name, Age)`, `Roll`, `Name` and `Age` are the attributes. Each attribute appears as one column heading, and every row has one value under it.
 
@@ -7437,6 +8947,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Number of attributes = degree (arity).
    - In an ER diagram an attribute is drawn as an ellipse (oval); a key attribute has its name underlined.
 
+   </details>
+
 29. **Number of attributes in a relation is** *[nipu bhai mcq clouditorg exam]*  
    (a) Degree  
    (b) Row  
@@ -7444,7 +8956,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: a — Degree  
-   explanation: **Correct answer: (a) Degree.** The degree (also called *arity*) of a relation is the number of attributes it has.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Degree.** The degree (also called *arity*) of a relation is the number of attributes it has.
 
    **Why it is right:** The relation `EMPLOYEE(ID, Name, Dept, Salary)` has 4 attributes, so its degree is 4. Degree comes from the schema, so it stays the same when rows are added or removed.
 
@@ -7459,6 +8975,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Natural join R ⋈ S: degree = deg(R) + deg(S) − number of common attributes.
    - Cartesian product R × S: degree = deg(R) + deg(S).
 
+   </details>
+
 30. **R has 12 tuples and 3 attributes; S has 5 tuples and 4 attributes. R × S (Cartesian product) has** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 60 tuples and 7 attributes  
    (b) 17 tuples and 7 attributes  
@@ -7466,7 +8984,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) 17 tuples and 12 attributes
 
    answer: a — 60 tuples and 7 attributes  
-   explanation: **Correct answer: (a) 60 tuples and 7 attributes.** In a Cartesian product the number of tuples is multiplied and the number of attributes is added.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 60 tuples and 7 attributes.** In a Cartesian product the number of tuples is multiplied and the number of attributes is added.
 
    **Why it is right:** The Cartesian product R × S pairs *every* tuple of R with *every* tuple of S. Each result tuple contains all the attributes of R followed by all the attributes of S.
 
@@ -7488,6 +9010,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | π (projection) | ≤ \|R\| (duplicates removed) | chosen attributes |
    | R ∪ S, R − S, R ∩ S | need union-compatible R and S | same as R |
 
+   </details>
+
 31. **Consider a relation STUDENT with the following structure:** *[nipu bhai mcq 737]*  
    | Roll_No | Name | Department | CGPA |
    |---|---|---|---|
@@ -7503,7 +9027,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Cardinality = 8 and Degree = 4
 
    answer: d — Cardinality = 8 and Degree = 4  
-   explanation: **Correct answer: (d) Cardinality = 8 and Degree = 4.** This statement is false because the table has only 4 rows, so its cardinality is 4, not 8.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Cardinality = 8 and Degree = 4.** This statement is false because the table has only 4 rows, so its cardinality is 4, not 8.
 
    **Why it is right:** Count the parts of the STUDENT table:
    - Rows (tuples): 101, 102, 103, 104 → 4, so **cardinality = 4**.
@@ -7521,6 +9049,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A primary key must be unique and NOT NULL.
    - Total number of cells (values) = cardinality × degree = 16 here.
 
+   </details>
+
 32. **In a relational model, relations are termed as** *[nipu bhai mcq 737]*  
    (a) Tuples.  
    (b) Attributes  
@@ -7528,7 +9058,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Rows.
 
    answer: c — Tables.  
-   explanation: **Correct answer: (c) Tables.** In the relational model a relation is simply a table made of rows and columns.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Tables.** In the relational model a relation is simply a table made of rows and columns.
 
    **Why it is right:** E. F. Codd used the mathematical word *relation* for what we normally draw as a table. Each relation has a name, a fixed set of columns (attributes) and a set of rows (tuples). So "relation" is the formal term and "table" is the everyday term.
 
@@ -7548,6 +9082,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Relation schema | Table structure | Record layout |
    | Relation instance | Table contents at a moment | — |
 
+   </details>
+
 33. **The cardinality of a relation refers to the number of attributes in the relation.** *[nipu bhai mcq 739]*  
    Which of the following is correct? [nipu bhai mcq 739]
 
@@ -7557,7 +9093,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) 1, 2, 3 and 5 only
 
    answer: a — 1, 2 and 4 only  
-   explanation: **Correct answer: (a) 1, 2 and 4 only** (based on the usual five statements of this question — see the note). Statement 5, "the cardinality of a relation refers to the number of attributes", is false, because cardinality counts tuples, not attributes.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 1, 2 and 4 only** (based on the usual five statements of this question — see the note). Statement 5, "the cardinality of a relation refers to the number of attributes", is false, because cardinality counts tuples, not attributes.
 
    **Why it is right:** The printed entry shows only one of the five statements. The usual set of statements for this question, and their status, is:
    - Statement 1 — "A domain defines the set of permitted values for an attribute." **True.** A domain is the set of allowed atomic values of a column.
@@ -7578,6 +9118,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Super key ⊇ candidate key; the chosen candidate key = primary key; the other candidate keys = alternate keys.
    - Cardinality = rows, degree = columns.
 
+   </details>
+
 ## ER Diagram & Data Modeling (28)
 
 1. **A data model is a collection of conceptual tools for describing** *[nipu bhai mcq 329]*  
@@ -7587,7 +9129,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above
 
    answer: c — Data, data relationship, data semantics and consistency constraints.  
-   explanation: **Correct answer: (c) Data, data relationship, data semantics and consistency constraints.** This is the textbook definition of a data model (Silberschatz/Korth).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Data, data relationship, data semantics and consistency constraints.** This is the textbook definition of a data model (Silberschatz/Korth).
 
    **Why it is right:** A *data model* is a set of ideas and tools used to describe the structure of a database. It tells us four things:
    - **Data** — what items are stored (e.g. student name, roll).
@@ -7611,6 +9157,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Object-based | Objects with methods | Object-relational DBs |
    | Semi-structured | Self-describing tags | XML, JSON |
 
+   </details>
+
 2. **Choose the incorrect statements: 1. In network model, data is represented by a collection of records, and relationship among data are represented by links. 2. In hierarchical model, data and relationships among data are represented by records and links respectively. 3. In hierarchical model, the records are organized as a collection of arbitrary graphs. 4. In network model, the records are organized as a collection of trees.** *[nipu bhai mcq 329]*  
    (a) 1 and 3 only  
    (b) 2 and 3 only  
@@ -7618,7 +9166,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All are correct
 
    answer: c — 3 and 4 only  
-   explanation: **Correct answer: (c) 3 and 4 only.** Statements 3 and 4 swap the two models: the *hierarchical* model organises records as trees, and the *network* model organises them as arbitrary graphs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 3 and 4 only.** Statements 3 and 4 swap the two models: the *hierarchical* model organises records as trees, and the *network* model organises them as arbitrary graphs.
 
    **Why it is right:** Both older models store data as *records* (groups of fields) and connect them with *links* (pointers).
    - **Hierarchical model:** records are arranged as a collection of trees. Each child record has exactly one parent, so only one-to-many links are possible.
@@ -7641,6 +9193,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Links | Physical pointers | Physical pointers | Logical (key values) |
    | Example | IBM IMS | CODASYL, IDMS | Oracle, MySQL |
 
+   </details>
+
 3. **Choose the correct statement:** *[nipu bhai mcq 329]*  
    (a) Network models are complicated by physical keys, but the relational model is faster because it uses logical keys.  
    (b) Network models are complicated by logical keys, but the relational model is faster because it uses physical keys.  
@@ -7648,7 +9202,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Network model are complicated by physical keys, but the relational model is slower because it uses logical keys.
 
    answer: d — Network model are complicated by physical keys, but the relational model is slower because it uses logical keys.  
-   explanation: **Correct answer: (d) Network models are complicated by physical keys, but the relational model is slower because it uses logical keys.** The network model links records with physical pointers, which makes it hard to design and change. The relational model links tables through key values, which is simpler but needs extra work (searching or joining) at run time.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Network models are complicated by physical keys, but the relational model is slower because it uses logical keys.** The network model links records with physical pointers, which makes it hard to design and change. The relational model links tables through key values, which is simpler but needs extra work (searching or joining) at run time.
 
    **Why it is right:** A *physical key* (pointer) stores the actual disk address of the related record. Following a pointer is very fast, but the programmer must manage these pointers, and changing the structure means rewriting them — this is the complexity of the network model. A *logical key* is a data value, such as `DeptID = 10`. To find the related row, the DBMS must look up that value, usually with an index or a join. This gives *data independence* and simplicity, but the lookup costs time, so the relational approach is described as slower.
 
@@ -7661,6 +9219,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Relational: logical keys (primary key – foreign key) → simple, flexible, high data independence; joins cost time.
    - Indexes are used in relational systems to reduce the cost of key lookups.
 
+   </details>
+
 4. **The data in the database at particular moment of time is called** *[nipu bhai mcq 335]*  
    (a) Specialization  
    (b) snapshot  
@@ -7668,7 +9228,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) extension
 
    answer: d — extension  
-   explanation: **Correct answer: (d) extension.** The actual data stored in the database at a particular moment is called the *extension* (also the database state, instance or snapshot); the schema is the *intension*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) extension.** The actual data stored in the database at a particular moment is called the *extension* (also the database state, instance or snapshot); the schema is the *intension*.
 
    **Why it is right:** Every database has two sides:
    - **Intension** = the *schema*, i.e. the structure: table names, columns, types and constraints. It is defined at design time and rarely changes.
@@ -7690,6 +9254,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Empty state | Schema defined, no data yet | — |
    | Valid state | Data that satisfies all constraints | — |
 
+   </details>
+
 5. **E-R modeling technique is a** *[nipu bhai mcq 335]*  
    (a) Top-down approach  
    (b) Bottom-up approach  
@@ -7697,7 +9263,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Both top-down and bottom-up
 
    answer: a — Top-down approach  
-   explanation: **Correct answer: (a) Top-down approach.** ER modelling starts from the big picture — the main entities and their relationships — and then adds the detail (attributes, keys, constraints).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Top-down approach.** ER modelling starts from the big picture — the main entities and their relationships — and then adds the detail (attributes, keys, constraints).
 
    **Why it is right:** In a *top-down* design you begin with high-level objects of the business, such as STUDENT, COURSE and TEACHER, link them with relationships like *enrolls* and *teaches*, and then refine each entity with its attributes. The ER diagram is then mapped into tables. *Bottom-up* design goes the other way: it starts from individual attributes (often from existing forms and reports) and groups them into relations — this is what normalization does.
 
@@ -7717,6 +9287,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Database design steps: requirement analysis → conceptual design (ER) → logical design (tables) → physical design (indexes, storage).
    - ER model was proposed by Peter Chen in 1976.
 
+   </details>
+
 6. **In an E-R diagram ellipses represent** *[nipu bhai mcq 335]*  
    (a) Entity sets  
    (b) Relationship among entity sets  
@@ -7724,7 +9296,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Link between attributes and entity sets
 
    answer: c — Attributes  
-   explanation: **Correct answer: (c) Attributes.** In an ER diagram an ellipse (oval) stands for an attribute of an entity or relationship.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Attributes.** In an ER diagram an ellipse (oval) stands for an attribute of an entity or relationship.
 
    **Why it is right:** An *attribute* is a property that describes an entity, such as `Name` or `Roll` of a STUDENT. In Chen's ER notation every attribute is drawn as an ellipse and joined to its entity rectangle with a straight line.
 
@@ -7752,6 +9328,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Ellipse joined to smaller ellipses | Composite attribute |
    | Double line | Total participation |
 
+   </details>
+
 7. **Generally speaking, for a weak entity set to be meaningful it must be part of a** *[nipu bhai mcq 335]*  
    (a) One-to-one relationship  
    (b) One-to-many relationship  
@@ -7759,7 +9337,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above
 
    answer: b — One-to-many relationship  
-   explanation: **Correct answer: (b) One-to-many relationship.** A weak entity set is meaningful only when it is linked to its owner (strong) entity set by a one-to-many identifying relationship: one owner can have many weak entities, but each weak entity belongs to exactly one owner.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) One-to-many relationship.** A weak entity set is meaningful only when it is linked to its owner (strong) entity set by a one-to-many identifying relationship: one owner can have many weak entities, but each weak entity belongs to exactly one owner.
 
    **Why it is right:** A *weak entity set* has no primary key of its own. It depends on a *strong* (owner) entity set for its identity. For example, a LOAN can have many PAYMENTs, and payment number 1 means nothing until we know which loan it belongs to. So the owner side is "one" and the weak side is "many", and the weak entity has *total participation* (every payment must belong to some loan).
 
@@ -7778,6 +9360,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Primary key of a weak entity = owner's primary key + its partial key.
    - Examples: Employee–Dependent, Loan–Payment, Order–Order Item, Hotel–Room.
 
+   </details>
+
 8. **Consider an entity set employee that records information about all the employees of a bank. We may have a relationship set works-for, that is modeled by ordered pair of employee entities. The employee set is then a ——.** *[nipu bhai mcq 336]*  
    (a) Normal entity set  
    (b) Recursive entity set  
@@ -7785,7 +9369,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above
 
    answer: b — Recursive entity set  
-   explanation: **Correct answer: (b) Recursive entity set.** When a relationship set like *works-for* connects the employee entity set to itself, the same entity set plays two roles, so it is called recursive.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Recursive entity set.** When a relationship set like *works-for* connects the employee entity set to itself, the same entity set plays two roles, so it is called recursive.
 
    **Why it is right:** In *works-for*, one employee is the worker and another employee is the manager — but both come from the same EMPLOYEE set. A relationship in which one entity set takes part more than once, in different *roles*, is called a *recursive* (or *unary*) relationship, and the entity set is described as recursive. The ordered pair (worker, manager) shows which role each employee plays.
 
@@ -7803,6 +9391,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Examples: Employee *supervises* Employee, Course *is prerequisite of* Course, Person *is married to* Person.
    - Mapping a 1:N recursive relationship: add a foreign key to the same table, e.g. `EMPLOYEE(EmpID, Name, ManagerID)`.
 
+   </details>
+
 9. **Which of the following statements is FALSE about weak entity set?** *[nipu bhai mcq 336]*  
    (a) Weak entities can be deleted automatically when their strong entity is deleted.  
    (b) Weak entity set avoids the data duplication and consequent possible inconsistencies caused by duplicating the key of the strong entity.  
@@ -7810,7 +9400,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Tuples in a weak entity set are not partitioned according to their relationship with tuples in a strong entity set.
 
    answer: d — Tuples in a weak entity set are not partitioned according to their relationship with tuples in a strong entity set.  
-   explanation: **Correct answer: (d)** is the FALSE statement. Tuples of a weak entity set *are* partitioned (grouped) according to the strong-entity tuple they belong to.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d)** is the FALSE statement. Tuples of a weak entity set *are* partitioned (grouped) according to the strong-entity tuple they belong to.
 
    **Why it is right:** A weak entity depends on an owner entity. For example, every PAYMENT belongs to one LOAN. If we group the payment tuples by loan, each group contains all payments of one loan, and the groups do not overlap. Inside one group, the partial key (payment number) tells the tuples apart. So weak-entity tuples are partitioned by their relationship with the strong entity, and option (d) says the opposite.
 
@@ -7826,6 +9420,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Primary key of weak entity = owner PK + discriminator.
    - When the identifying relationship is mapped to tables, it needs no separate table; the owner key goes into the weak entity's table.
 
+   </details>
+
 10. **Consider the following Entity Relationship Diagram (ERD):** *[nipu bhai mcq 336]*  
    ![ERD with entities PERSON (Name, NID) and EXAM (ExamID, ExamName) joined by the relationship QUALIFICATION (QualifiedDate), M to N](images/database-p336-q44-erd-person-qualification-exam.jpg)
 
@@ -7837,7 +9433,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Exam (ExamID, ExamName)
 
    answer: c — Exam (ExamID. NID. ExamName)  
-   explanation: **Correct answer: (c) Exam (ExamID, NID, ExamName).** In a many-to-many (M:N) relationship, the key of one entity is never placed inside the other entity's table; it goes into a separate relationship table.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Exam (ExamID, NID, ExamName).** In a many-to-many (M:N) relationship, the key of one entity is never placed inside the other entity's table; it goes into a separate relationship table.
 
    **Why it is right:** PERSON and EXAM are linked by QUALIFICATION, which is M:N — one person can qualify in many exams and one exam can be qualified by many persons. If we put `NID` inside the EXAM table, one exam would need many NIDs, which breaks atomic values or repeats exam rows. The correct mapping makes three relations:
    - `Person(NID, Name)`
@@ -7861,6 +9461,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | M : N | 3 | Separate table with both keys as composite PK |
    | Multivalued attribute | +1 | Separate table (entity key + value) |
 
+   </details>
+
 11. **The following diagram represents the dependent entity from an Entity Relationship diagram:** *[nipu bhai mcq 337]*  
    ![ERD of the weak entity DEPENDENT with attributes Name, Gender, Birth Date, Address, Relationship and Age](images/database-p337-q45-erd-dependent-weak-entity.jpg)
 
@@ -7872,7 +9474,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Name is a key attribute
 
    answer: d — Name is a key attribute  
-   explanation: **Correct answer: (d) Name is a key attribute.** In the given diagram the `Name` ellipse is underlined, and an underlined attribute name is the ER symbol for a key attribute.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Name is a key attribute.** In the given diagram the `Name` ellipse is underlined, and an underlined attribute name is the ER symbol for a key attribute.
 
    **Why it is right:** ER notation uses the shape and style of the ellipse to show the attribute type. A *key attribute* is one whose value identifies an entity, and it is shown with its name underlined. (For a weak entity such as DEPENDENT, the underline is often dashed and the attribute is called the partial key or discriminator, but it is still the key-type attribute of that entity.)
 
@@ -7892,6 +9498,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Derived | Dashed ellipse | Age (from DOB) |
    | Simple / single-valued | Plain ellipse | Gender |
 
+   </details>
+
 12. **The attribute AGE is calculated from DATE_OF_BIRTH. The attribute AGE is** *[nipu bhai mcq 337]*  
    (a) Single valued  
    (b) Multi valued  
@@ -7899,7 +9507,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Derived
 
    answer: d — Derived  
-   explanation: **Correct answer: (d) Derived.** AGE is not stored directly; it is calculated from DATE_OF_BIRTH, so it is a derived attribute.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Derived.** AGE is not stored directly; it is calculated from DATE_OF_BIRTH, so it is a derived attribute.
 
    **Why it is right:** A *derived attribute* is an attribute whose value can be worked out from other attributes. A *stored attribute* is the one actually saved. Here DATE_OF_BIRTH is stored and AGE = today's date − DATE_OF_BIRTH. Storing AGE would be risky because it changes every year. In an ER diagram a derived attribute is drawn as a dashed ellipse.
 
@@ -7916,6 +9528,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Symbols: derived = dashed ellipse, multivalued = double ellipse, key = underlined, composite = ellipse with sub-ellipses.
    - Derived attributes are usually not stored as table columns; they are computed in queries or views.
 
+   </details>
+
 13. **Consider the entities 'hotel room', and 'person' with a many to many relationship 'loading' as shown below:** *[nipu bhai mcq 337]*  
    ![Hotel Room and Person connected through the Lodging relationship](images/database-p337-q47-erd-hotel-room-lodging-person.jpg)
 
@@ -7927,7 +9541,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above
 
    answer: c — Lodging  
-   explanation: **Correct answer: (c) Lodging.** The rent depends on *which* person stays in *which* room, so it belongs to the relationship LODGING, not to either entity alone.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Lodging.** The rent depends on *which* person stays in *which* room, so it belongs to the relationship LODGING, not to either entity alone.
 
    **Why it is right:** LODGING is many-to-many: a room can be occupied by many persons (over time or shared), and a person can occupy many rooms. A rent payment is a fact about one particular (person, room) pair. If we put it in PERSON, we could not say which room the payment was for; if we put it in HOTEL ROOM, we could not say who paid. An attribute that describes the pairing itself is called a *descriptive attribute* of the relationship. When the ER diagram is turned into tables, LODGING becomes its own table `Lodging(PersonID, RoomNo, Rent)`.
 
@@ -7942,6 +9560,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - In a 1:1 relationship, it may be moved to either entity.
    - Examples: `Grade` on Student–*enrolls*–Course; `Hours` on Employee–*works_on*–Project; `Quantity` on Order–*contains*–Product.
 
+   </details>
+
 14. **Entity set TRANSACTION has the attributes transaction number, date, amount. Entity set ACCOUNT has the attributes account number, customer name, balance. Which is the discriminator of the weak entity?** *[nipu bhai mcq 342]*  
    (a) Account number  
    (b) Transaction number  
@@ -7949,7 +9569,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Date
 
    answer: b — Transaction number  
-   explanation: **Correct answer: (b) Transaction number.** TRANSACTION is the weak entity (it cannot exist without an ACCOUNT), and its *discriminator* is the transaction number, which tells apart the transactions of the same account.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Transaction number.** TRANSACTION is the weak entity (it cannot exist without an ACCOUNT), and its *discriminator* is the transaction number, which tells apart the transactions of the same account.
 
    **Why it is right:** A *discriminator* (or *partial key*) is the attribute of a weak entity that separates its tuples *within one owner*. Transaction number 1, 2, 3 ... is repeated for every account, so it is not unique by itself, but inside one account each transaction number is different. Date or amount cannot do this, because one account may have two transactions on the same date or for the same amount.
 
@@ -7964,6 +9588,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Primary key of the weak entity = owner key + discriminator = (account number, transaction number).
    - Identifying relationship (e.g. *log*) is drawn as a double diamond; TRANSACTION has total participation.
 
+   </details>
+
 15. **Which is the primary key of the weak entity?** *[nipu bhai mcq 342]*  
    (a) Account number  
    (b) (Account number, transaction number)  
@@ -7971,7 +9597,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) (Transaction number, date)
 
    answer: b — (Account number, transaction number)  
-   explanation: **Correct answer: (b) (Account number, transaction number).** The primary key of a weak entity is the primary key of its owner (strong) entity plus its own discriminator.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) (Account number, transaction number).** The primary key of a weak entity is the primary key of its owner (strong) entity plus its own discriminator.
 
    **Why it is right:** Transaction number alone is not unique, because transaction 1 exists for every account. Account number alone is not unique either, because one account has many transactions. Together, (account number, transaction number) points to exactly one transaction. When the weak entity is mapped to a table, the owner's key is copied in as a foreign key and becomes part of the composite primary key: `TRANSACTION(AccountNo, TransNo, Date, Amount)`.
 
@@ -7990,6 +9620,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - The owner PK inside the weak entity's table is also a foreign key, usually with `ON DELETE CASCADE`.
    - The identifying relationship needs no separate table.
 
+   </details>
+
 16. **Which one is not true statement?** *[nipu bhai mcq 368]*  
    (a) Attribute is a connection between entities  
    (b) ER diagrams represent the E-R model in a database, making them easy to convert into relations  
@@ -7997,7 +9629,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: a — Attribute is a connection between entities  
-   explanation: **Correct answer: (a) Attribute is a connection between entities.** This statement is false. An attribute is a property of an entity, while the connection between entities is called a *relationship*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Attribute is a connection between entities.** This statement is false. An attribute is a property of an entity, while the connection between entities is called a *relationship*.
 
    An *entity* is a real-world object we store data about, such as a Student. An *attribute* describes that entity, such as Name or Roll. A *relationship* links two or more entities, such as Student *enrolls in* Course. So calling an attribute "a connection between entities" mixes up two different ideas.
 
@@ -8017,6 +9653,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - The ER model was proposed by Peter Chen in 1976.
 
+   </details>
+
 17. **Which statement is true-** *[nipu bhai mcq 372]*  
    (a) In an E-R diagram an entity set is represent by a Rectangle  
    (b) In an E-R diagram an entity set is represent by a Ellipse  
@@ -8024,7 +9662,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) In an E-R diagram an entity set is represent by a Circle
 
    answer: a — In an E-R diagram an entity set is represent by a Rectangle  
-   explanation: **Correct answer: (a) In an E-R diagram an entity set is represented by a Rectangle.** In Chen's ER notation, every entity set is drawn as a rectangle with its name inside.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) In an E-R diagram an entity set is represented by a Rectangle.** In Chen's ER notation, every entity set is drawn as a rectangle with its name inside.
 
    An *entity set* is a group of similar objects, such as all students or all employees. ER diagrams use a small set of fixed shapes so that anyone can read the design at a glance. The rectangle is reserved for entity sets.
 
@@ -8043,6 +9685,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Double diamond = identifying relationship (links a weak entity to its owner).
    - Double line = total participation.
 
+   </details>
+
 18. **Which of the following correctly describes a weak entity?** *[nipu bhai mcq 374]*  
    (a) An entity that has more than one key  
    (b) An entity that does not have a primary key of its own  
@@ -8050,7 +9694,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) An entity with only one attribute
 
    answer: b — An entity that does not have a primary key of its own  
-   explanation: **Correct answer: (b) An entity that does not have a primary key of its own.** A weak entity cannot be identified by its own attributes alone, so it depends on another entity.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) An entity that does not have a primary key of its own.** A weak entity cannot be identified by its own attributes alone, so it depends on another entity.
 
    A *weak entity* is an entity whose attributes are not enough to make each row unique. It depends on a *strong entity* (also called the *owner* or *identifying* entity). It has a *partial key* (also called a *discriminator*) that is unique only inside one owner. Its full key is: owner's primary key + partial key. Example: a Loan (strong) has many Payments (weak). Payment number 1 exists for every loan, so Payment needs the loan number to be unique.
 
@@ -8066,6 +9714,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A weak entity always has total participation (double line) in its identifying relationship.
    - The identifying relationship is usually one-to-many (owner to weak entity).
 
+   </details>
+
 19. **Total participation of an entity set in a relationship implies that:** *[nipu bhai mcq 374]*  
    (a) Every entity must participate in at least one relationship instance  
    (b) Some entities may not participate in any relationship  
@@ -8073,7 +9723,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Entity has multiple relationships
 
    answer: a — Every entity must participate in at least one relationship instance  
-   explanation: **Correct answer: (a) Every entity must participate in at least one relationship instance.** Total participation means no entity in the set may be left out of the relationship.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Every entity must participate in at least one relationship instance.** Total participation means no entity in the set may be left out of the relationship.
 
    A *participation constraint* tells whether every entity in a set must take part in a relationship. In *total participation*, each entity must appear in at least one relationship instance. Example: if every Loan must belong to some Customer, then Loan has total participation in the Borrows relationship. It is also called *existence dependency*. In an ER diagram it is shown with a double line between the entity set and the diamond.
 
@@ -8092,6 +9746,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A weak entity always has total participation in its identifying relationship.
    - Cardinality (1:1, 1:N, M:N) and participation together are called *structural constraints*.
 
+   </details>
+
 20. **Which of the following is an example of a multivalued attribute?** *[nipu bhai mcq 374]*  
    (a) Age  
    (b) Date of birth  
@@ -8099,7 +9755,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Roll number
 
    answer: c — Phone numbers  
-   explanation: **Correct answer: (c) Phone numbers.** One person can have several phone numbers, so this attribute can hold more than one value for the same entity.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Phone numbers.** One person can have several phone numbers, so this attribute can hold more than one value for the same entity.
 
    A *multivalued attribute* is an attribute that can have more than one value for a single entity. In an ER diagram it is drawn as a double ellipse. When we map it to tables, it gets its own separate table (for example, `Phone(StudentID, PhoneNo)`), because one cell of a relation must hold only one value (First Normal Form).
 
@@ -8118,6 +9778,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Derived | Age (from DOB) | Dashed ellipse |
    | Key | Student ID | Underlined name |
 
+   </details>
+
 21. **Which of the following is correct after mapping to relational model?** *[nipu bhai mcq 374]*  
    (a) W will have its own primary key  
    (b) W will include primary key of S as foreign key  
@@ -8125,7 +9787,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) W does not require a table
 
    answer: b — W will include primary key of S as foreign key  
-   explanation: **Correct answer: (b) W will include primary key of S as foreign key.** Here W is a weak entity set and S is its strong (owner) entity set. When W becomes a table, it must carry S's primary key so that each row can be identified.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) W will include primary key of S as foreign key.** Here W is a weak entity set and S is its strong (owner) entity set. When W becomes a table, it must carry S's primary key so that each row can be identified.
 
    Note: the question text does not define W and S; from the options, W is the weak entity and S is its owner.
 
@@ -8147,6 +9813,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Strong entity → own table with own primary key.
    - M:N relationship → separate table with both keys.
 
+   </details>
+
 22. **In an ER diagram, an entity is shown by a** *[nipu bhai mcq clouditorg exam]*  
    (a) diamond  
    (b) ellipse  
@@ -8154,7 +9822,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) rectangle
 
    answer: d — rectangle  
-   explanation: **Correct answer: (d) rectangle.** In an ER diagram an entity (entity set) is drawn as a rectangle with its name inside.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) rectangle.** In an ER diagram an entity (entity set) is drawn as a rectangle with its name inside.
 
    An *entity* is a real-world thing about which we store data, such as Student, Book or Employee. ER diagrams use fixed shapes so the design is easy to read. The rectangle always means an entity set.
 
@@ -8169,6 +9841,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Diamond = relationship; double diamond = identifying relationship.
    - Line = link between parts; double line = total participation.
 
+   </details>
+
 23. **In an ER diagram, a relationship is shown by a** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) rectangle  
    (b) ellipse  
@@ -8176,7 +9850,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) circle
 
    answer: c — diamond  
-   explanation: **Correct answer: (c) diamond.** A relationship set is drawn as a diamond, with lines joining it to the entity sets it connects.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) diamond.** A relationship set is drawn as a diamond, with lines joining it to the entity sets it connects.
 
    A *relationship* is an association between two or more entities, for example Student *enrolls in* Course. The diamond holds the relationship name, and its lines go to the rectangles (entity sets) on both sides. A relationship can also have its own attributes, such as the Grade a student gets in a course.
 
@@ -8191,6 +9869,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Cardinality ratios: 1:1, 1:N, N:1, M:N; written near the lines.
    - Role names are written on the lines that connect the diamond to the rectangles.
 
+   </details>
+
 24. **One-to-many relationship means** *[nipu bhai mcq clouditorg exam]*  
    (a) One class may have many teachers  
    (b) One teacher can have many classes  
@@ -8198,7 +9878,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Many teachers may have many classes
 
    answer: b — One teacher can have many classes  
-   explanation: **Correct answer: (b) One teacher can have many classes.** In a one-to-many relationship, one entity on one side is linked to many entities on the other side, while each of those is linked back to only one.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) One teacher can have many classes.** In a one-to-many relationship, one entity on one side is linked to many entities on the other side, while each of those is linked back to only one.
 
    *Cardinality* (mapping cardinality) tells how many entities of one set can be linked to one entity of another set. In a *one-to-many (1:N)* relationship, one teacher can teach many classes, but each class is taught by only one teacher. The clue is the word "one" followed by "many".
 
@@ -8220,6 +9904,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - In mapping, a 1:N relationship is stored by putting the "one" side's key as a foreign key in the "many" side's table.
    - An M:N relationship needs its own separate table.
 
+   </details>
+
 25. **Grouping lower entities into one higher-level entity is** *[nipu bhai mcq clouditorg exam]*  
    (a) Specialization  
    (b) Generalization  
@@ -8227,7 +9913,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above
 
    answer: b — Generalization  
-   explanation: **Correct answer: (b) Generalization.** Generalization combines several lower-level entity sets that share common features into one higher-level entity set. It is a *bottom-up* process.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Generalization.** Generalization combines several lower-level entity sets that share common features into one higher-level entity set. It is a *bottom-up* process.
 
    Example: Faculty and Student both have a name and an address. We pull these shared attributes up into a new, more general entity called Person. Faculty and Student then become sub-classes of Person, linked by an "IS-A" relationship (Student IS-A Person). This makes the schema smaller and removes repeated attributes.
 
@@ -8251,6 +9941,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Sub-classes *inherit* the attributes of the super-class.
    - These belong to the Enhanced (Extended) ER model, EER.
 
+   </details>
+
 26. **We indicate roles in E-R diagrams by labeling the lines that connect ______ to ______** *[nipu bhai mcq 744]*  
    (a) Diamond ,diamond  
    (b) Rectangle, diamond  
@@ -8258,7 +9950,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Diamond, rectangle
 
    answer: d — Diamond, rectangle  
-   explanation: **Correct answer: (d) Diamond, rectangle.** Role names are written on the lines that join a relationship's diamond to an entity set's rectangle.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Diamond, rectangle.** Role names are written on the lines that join a relationship's diamond to an entity set's rectangle.
 
    A *role* is the function an entity plays in a relationship. Roles matter most in a *recursive* relationship, where the same entity set appears twice. Example: in the relationship Works_For, an Employee can be a "manager" or a "worker". Both lines go from the Works_For diamond to the same Employee rectangle, so we label one line "manager" and the other "worker" to show who is who. Without these labels, the diagram would be unclear.
 
@@ -8273,6 +9969,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Lines also link attributes (ellipses) to entity sets (rectangles).
    - Double line between rectangle and diamond = total participation.
 
+   </details>
+
 27. **E-R model uses this symbol to represent a weak entity set?** *[nipu bhai mcq 739]*  
    (a) Dotted rectangle.  
    (b) Diamond  
@@ -8280,7 +9978,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of these
 
    answer: c — Doubly outlined rectangle  
-   explanation: **Correct answer: (c) Doubly outlined rectangle.** A weak entity set is drawn as a rectangle with a double border.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Doubly outlined rectangle.** A weak entity set is drawn as a rectangle with a double border.
 
    A *weak entity set* cannot be uniquely identified by its own attributes. It depends on a strong (owner) entity set. The double outline warns the reader that this entity needs its owner's key to be identified. Its *identifying relationship* is drawn as a double diamond, and its *partial key* is underlined with a dashed line.
 
@@ -8298,6 +10000,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Weak entity's primary key = owner's primary key + partial key.
    - A weak entity always has total participation (double line) in the identifying relationship.
 
+   </details>
+
 28. **An entity set that does not have sufficient attributes to form a primary key is a** *[nipu bhai mcq 738]*  
    (a) strong entity set.  
    (b) weak entity set.  
@@ -8305,7 +10009,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) primary entity set
 
    answer: b — weak entity set.  
-   explanation: **Correct answer: (b) weak entity set.** An entity set that does not have enough attributes to form a primary key is called a weak entity set.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) weak entity set.** An entity set that does not have enough attributes to form a primary key is called a weak entity set.
 
    A *primary key* is a set of attributes that uniquely identifies every row. A weak entity set has only a *partial key* (discriminator), which is unique only within one owner. So it must borrow the primary key of its *owner* (strong) entity set. Example: Dependent (weak) of an Employee (strong). Two employees can both have a child named "Rafi", so the name alone is not unique; we need EmployeeID + DependentName.
 
@@ -8323,6 +10031,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Relationship to owner | Normal diamond | Double diamond |
    | Participation | Total or partial | Always total in identifying relationship |
 
+   </details>
+
 ## Concurrency Control & Locking (26)
 
 1. **The concept of locking can be used to solve the problem of** *[nipu bhai mcq 361]*  
@@ -8337,7 +10047,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All 1, 2, 3 and 4 can be solved
 
    answer: c — 1, 2 and 3  
-   explanation: **Correct answer: (c) 1, 2 and 3.** Locking solves the lost update, uncommitted dependency and inconsistent data problems, but it does not solve deadlock; in fact, locking can *cause* deadlock.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 1, 2 and 3.** Locking solves the lost update, uncommitted dependency and inconsistent data problems, but it does not solve deadlock; in fact, locking can *cause* deadlock.
 
    A *lock* is a flag a transaction puts on a data item so that other transactions cannot use it in a conflicting way at the same time. By forcing transactions to wait for each other, locking prevents the classic concurrency problems:
    - **Lost update:** two transactions update the same item and one change is overwritten. A write lock stops the second one from reading the old value too early.
@@ -8356,6 +10070,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Deadlock handling: prevention, avoidance, detection + recovery (roll back a victim).
    - Timestamp ordering avoids deadlock because no transaction waits.
 
+   </details>
+
 2. **What are the potential problems when a DBMS executes multiple transactions concurrently?** *[nipu bhai mcq 361]*  
    1. The lost update problem
    2. The dirty read problem
@@ -8368,7 +10084,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of 1, 2, 3 and 4
 
    answer: d — All of 1, 2, 3 and 4  
-   explanation: **Correct answer: (d) All of 1, 2, 3 and 4.** All four are classic problems that can happen when transactions run at the same time without proper concurrency control.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of 1, 2, 3 and 4.** All four are classic problems that can happen when transactions run at the same time without proper concurrency control.
 
    *Concurrency control* is the part of a DBMS that keeps data correct when many transactions run together. If it is missing or weak, these problems appear:
    - **Lost update:** two transactions write the same item; one write overwrites the other, so one change is lost.
@@ -8391,6 +10111,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Another listed problem is the *incorrect summary* (inconsistent analysis) problem.
    - Dirty read is also called the *uncommitted dependency* or WR conflict problem.
 
+   </details>
+
 3. **Assume transaction A holds a shared lock R transaction B also requests for a shared lock R, it will** *[nipu bhai mcq 362]*  
    (a) Result in a deadlock situation  
    (b) Immediately be granted  
@@ -8398,7 +10120,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Be granted as soon as it is released by A
 
    answer: b — Immediately be granted  
-   explanation: **Correct answer: (b) Immediately be granted.** Shared locks are compatible with each other, so B gets its shared lock on R at once.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Immediately be granted.** Shared locks are compatible with each other, so B gets its shared lock on R at once.
 
    A *shared lock (S-lock)* is a read lock. Reading does not change data, so many transactions can read the same item at the same time safely. An *exclusive lock (X-lock)* is a write lock; only one transaction can hold it, and nobody else can hold any lock on that item meanwhile. The DBMS uses a *lock compatibility matrix* to decide:
 
@@ -8419,6 +10145,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Upgrade (S → X) is allowed only in the growing phase of 2PL; downgrade (X → S) only in the shrinking phase.
    - A transaction waiting for X while others keep getting S can *starve*.
 
+   </details>
+
 4. **Which of the following steps must be taken while choosing a victim?** *[nipu bhai mcq 370]*  
    (a) Avoiding starvation  
    (b) Number of transactions involved in rollback  
@@ -8426,7 +10154,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the mentioned
 
    answer: d — All of the mentioned  
-   explanation: **Correct answer: (d) All of the mentioned.** When a deadlock is found, the DBMS rolls back one transaction (the *victim*), and all three listed points must be considered when choosing it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the mentioned.** When a deadlock is found, the DBMS rolls back one transaction (the *victim*), and all three listed points must be considered when choosing it.
 
    A *deadlock* is a cycle of transactions, each waiting for a lock held by the next. To break it, the system aborts one of them. The goal is to pick the victim with the *minimum cost*:
    - **Avoiding starvation:** if cost alone decides, the same transaction may be chosen again and again and never finish. So the number of times it was already rolled back should be counted in the cost.
@@ -8442,6 +10174,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Detection tool: wait-for graph (a cycle means deadlock).
    - Prevention schemes: wait-die (non-preemptive) and wound-wait (preemptive).
 
+   </details>
+
 5. **The deadlock state can be changed back to stable state by using ________ statement.** *[nipu bhai mcq 370]*  
    (a) Commit  
    (b) Rollback  
@@ -8449,7 +10183,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Deadlock
 
    answer: b — Rollback  
-   explanation: **Correct answer: (b) Rollback.** A deadlock is broken by rolling back one of the waiting transactions, which releases its locks and returns the system to a stable state.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Rollback.** A deadlock is broken by rolling back one of the waiting transactions, which releases its locks and returns the system to a stable state.
 
    In a *deadlock*, transactions wait for each other in a cycle, so none can go forward. ROLLBACK undoes all changes of a transaction and frees every lock it holds. Once the victim's locks are released, the other transactions can continue. The rolled-back transaction can be restarted later.
 
@@ -8463,6 +10201,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - `ROLLBACK TO savepoint_name` undoes work only back to that savepoint (partial rollback).
    - After a ROLLBACK, the database is back in the consistent state it had before the transaction (Atomicity in ACID).
 
+   </details>
+
 6. **The deadlock in a set of a transaction can be determined by** *[nipu bhai mcq 370]*  
    (a) Read-only graph  
    (b) Wait graph  
@@ -8470,7 +10210,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the mentioned
 
    answer: c — Wait-for graph  
-   explanation: **Correct answer: (c) Wait-for graph.** A DBMS detects deadlock by building a wait-for graph and checking it for a cycle.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Wait-for graph.** A DBMS detects deadlock by building a wait-for graph and checking it for a cycle.
 
    A *wait-for graph* has one node for each active transaction. An edge Ti → Tj means Ti is waiting for a lock that Tj holds. If the graph contains a *cycle* (a closed loop), the transactions in that loop are waiting for each other forever, which is a deadlock. The system checks the graph from time to time, or when a transaction waits too long.
 
@@ -8488,6 +10232,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - After detection, the DBMS picks a victim and rolls it back.
    - In operating systems the similar tool is the *resource allocation graph*.
 
+   </details>
+
 7. **During the execution of a transaction, a deadlock occurs. What is a typical solution to resolve this issue?** *[nipu bhai mcq 370]*  
    (a) Increasing the transaction timeout period  
    (b) Rolling back one of the transactions involved in the deadlock  
@@ -8495,7 +10241,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Splitting the transaction into smaller transactions
 
    answer: b — Rolling back one of the transactions involved in the deadlock  
-   explanation: **Correct answer: (b) Rolling back one of the transactions involved in the deadlock.** The DBMS breaks the waiting cycle by choosing a victim and rolling it back.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Rolling back one of the transactions involved in the deadlock.** The DBMS breaks the waiting cycle by choosing a victim and rolling it back.
 
    A *deadlock* happens when two or more transactions wait for locks held by each other, so none of them can continue. The DBMS detects this (usually with a wait-for graph). It then aborts one transaction, called the *victim*, and rolls back its changes. This releases its locks, so the others can finish. The victim is usually restarted later. Real systems such as SQL Server and MySQL InnoDB do exactly this and report a "deadlock victim" error.
 
@@ -8509,6 +10259,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Prevention schemes using timestamps: *wait-die* (older waits, younger dies) and *wound-wait* (older wounds younger, younger waits).
    - Victim selection = minimum cost; count earlier rollbacks to avoid starvation.
 
+   </details>
+
 8. **Selecting the victim to be rollbacked to the previous state is determined by the minimum cost. The factors determining cost of rollback is** *[nipu bhai mcq 371]*  
    (a) How long the transaction has computed, and how much longer the transaction will compute before it completes its designated task  
    (b) How many data items the transaction has used  
@@ -8516,7 +10268,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the mentioned
 
    answer: d — All of the mentioned  
-   explanation: **Correct answer: (d) All of the mentioned.** The cost of rolling back a victim depends on all three listed factors.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the mentioned.** The cost of rolling back a victim depends on all three listed factors.
 
    When a deadlock is detected, the DBMS must roll back some transaction. It should pick the one whose rollback costs the least. Standard textbooks (Silberschatz, *Database System Concepts*) list these cost factors:
    - **Work done and work left:** how long the transaction has run, and how much longer it needs. Rolling back a nearly finished transaction wastes a lot.
@@ -8532,6 +10288,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - *Total rollback*: abort and restart from the beginning. *Partial rollback*: undo just enough to break the deadlock (needs extra bookkeeping).
    - Starvation fix: include the number of times a transaction was already rolled back in its cost.
 
+   </details>
+
 9. **Challenges of Lock-Based Protocols** *[nipu bhai mcq 371]*  
    (a) Deadlock  
    (b) Starvation  
@@ -8539,7 +10297,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) none
 
    answer: c — a & b  
-   explanation: **Correct answer: (c) a & b.** Lock-based protocols can suffer from both deadlock and starvation.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) a & b.** Lock-based protocols can suffer from both deadlock and starvation.
 
    A *lock-based protocol* makes transactions take locks before reading or writing data. Waiting for locks creates two classic problems:
    - **Deadlock:** two or more transactions each hold a lock the other needs, so all of them wait forever. Example: T1 holds A and waits for B, while T2 holds B and waits for A.
@@ -8556,6 +10318,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Conservative (static) 2PL: takes all locks before starting → deadlock-free.
    - Starvation fixes: first-come-first-served lock queue, raise priority with age, wait-die/wound-wait.
 
+   </details>
+
 10. **In lock-based protocols for databases, there are generally ___ primary types of locks.** *[nipu bhai mcq 371]*  
    (a) 8  
    (b) 6  
@@ -8563,7 +10327,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) 2
 
    answer: d — 2  
-   explanation: **Correct answer: (d) 2.** Lock-based protocols use two basic lock types: shared (S) and exclusive (X).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 2.** Lock-based protocols use two basic lock types: shared (S) and exclusive (X).
 
    - **Shared lock (S-lock, read lock):** lets a transaction read an item. Many transactions can hold S-locks on the same item at the same time, because reading does not change data.
    - **Exclusive lock (X-lock, write lock):** lets a transaction read and write an item. While one transaction holds it, no other transaction can hold any lock on that item.
@@ -8579,6 +10347,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Simplistic lock protocol: lock before each operation, unlock right after.
    - Multiple granularity locking adds IS, IX and SIX modes (5 modes in total with S and X).
 
+   </details>
+
 11. **If Locking as well as Unlocking can be performed in 2 phases, a transaction is considered to follow the Two-Phase Locking protocol. The two phases are known as** *[nipu bhai mcq 371]*  
    (a) growing phases  
    (b) shrinking phases  
@@ -8586,7 +10356,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) none of above
 
    answer: c — a & b  
-   explanation: **Correct answer: (c) a & b.** The two phases of Two-Phase Locking (2PL) are the growing phase and the shrinking phase.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) a & b.** The two phases of Two-Phase Locking (2PL) are the growing phase and the shrinking phase.
 
    *Two-Phase Locking* is a rule about the order of lock and unlock actions inside each transaction:
    - **Growing phase:** the transaction may acquire new locks, but may not release any.
@@ -8608,6 +10382,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Rigorous 2PL: hold all locks until commit.
    - Conservative 2PL: get every lock before starting (deadlock-free).
 
+   </details>
+
 12. **The causes of starvation :** *[nipu bhai mcq 372]*  
    (a) When the locked item waiting scheme is not correctly controlled.  
    (b) When a resource leak occurs.  
@@ -8615,7 +10391,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) above all
 
    answer: d — above all  
-   explanation: **Correct answer: (d) above all.** All three listed points are standard causes of starvation in a DBMS.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) above all.** All three listed points are standard causes of starvation in a DBMS.
 
    *Starvation* happens when a transaction waits for a lock (or a resource) for an unbounded time while other transactions keep making progress. It is different from deadlock: in deadlock nobody moves, but in starvation others move and one transaction is left behind. The common causes are:
    - **Poorly controlled waiting scheme for locked items:** for example, readers keep getting shared locks, so a writer waiting for an exclusive lock never gets a turn.
@@ -8630,6 +10410,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Wait-die and wound-wait avoid starvation because a restarted transaction keeps its original timestamp and eventually becomes the oldest.
    - Other causes: unfair priorities, too much demand for limited resources.
 
+   </details>
+
 13. **Which of the following schedules is conflict serializable?** *[nipu bhai mcq 374]*  
    (a) T1 → T2 → T3  
    (b) T2 → T1 → T3  
@@ -8637,7 +10419,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** Each option describes a *serial* order of the three transactions, and every serial schedule is conflict serializable.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** Each option describes a *serial* order of the three transactions, and every serial schedule is conflict serializable.
 
    Note: the question does not show the actual schedule. The book's solution assumes T1: R(A), W(A); T2: R(A), W(A); T3: R(B), W(B).
 
@@ -8654,6 +10440,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Every conflict serializable schedule is view serializable, but not the other way round.
    - Conflict pairs: R-W, W-R, W-W on the same item; R-R never conflicts.
 
+   </details>
+
 14. **Consider the following two statements about database transaction schedules:** *[nipu bhai mcq 375]*  
    I. Strict two-phase locking protocol generates conflict serializable schedules that are also recoverable.
    II. Timestamp-ordering concurrency control protocol with Thomas write rule can generate view serializable schedules that are not conflict serializable.
@@ -8665,7 +10453,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) I only
 
    answer: a — Both I and II  
-   explanation: **Correct answer: (a) Both I and II.** Both statements are true; this is a GATE CSE 2019 question whose official answer is "both".
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Both I and II.** Both statements are true; this is a GATE CSE 2019 question whose official answer is "both".
 
    **Statement I is true.** *Strict 2PL* is two-phase locking where a transaction keeps all its exclusive (write) locks until it commits or aborts. Because it is still 2PL, every schedule is *conflict serializable*. Because no other transaction can read uncommitted data, there are no dirty reads, so schedules are *recoverable* and even *cascadeless* (no cascading rollback).
 
@@ -8686,6 +10478,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Timestamp + Thomas write rule | View serializable only | Yes | No |
    | Tree protocol | Yes | Yes | No |
 
+   </details>
+
 15. **In a database management system that utilizes the Graph-Based Tree Protocol for concurrency control, a transaction T1 has successfully locked data items at nodes A and B, where A is the parent of B. If T1 now released its lock on A, which of the following actions can T1 legally perform next?** *[nipu bhai mcq 375]*  
    (a) T1 can re-lock node $A$ at any time if it needs to update it again  
    (b) T1 can lock a child node C of B, provided it still holds the lock on B  
@@ -8693,7 +10487,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) T1 can lock the root node of the tree to initiate a new traversal path
 
    answer: b — T1 can lock a child node C of B, provided it still holds the lock on B  
-   explanation: **Correct answer: (b) T1 can lock a child node C of B, provided it still holds the lock on B.** In the tree protocol, a transaction may lock a node only if it currently holds the lock on that node's parent.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) T1 can lock a child node C of B, provided it still holds the lock on B.** In the tree protocol, a transaction may lock a node only if it currently holds the lock on that node's parent.
 
    The *graph-based (tree) protocol* arranges data items as a tree and uses only exclusive locks. Its rules are:
    - The first lock of a transaction can be on any node.
@@ -8717,6 +10515,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Advantage: locks can be released early, so more concurrency, shorter waits.
    - Drawback: may lock extra nodes it does not need; needs the tree structure known in advance.
 
+   </details>
+
 16. **Which of the following concurrency control protocols ensure both conflict serializability and freedom from deadlock?** *[nipu bhai mcq 375], [nipu bhai mcq 584]*  
    I. 2-phase locking
    II. Time-stamp ordering
@@ -8727,7 +10527,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Neither I nor II
 
    answer: b — II only  
-   explanation: **Correct answer: (b) II only.** Timestamp ordering gives both conflict serializability and deadlock freedom; two-phase locking gives serializability but can still deadlock. This is GATE CSE 2010, answer (B).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) II only.** Timestamp ordering gives both conflict serializability and deadlock freedom; two-phase locking gives serializability but can still deadlock. This is GATE CSE 2010, answer (B).
 
    **2-phase locking (2PL):** a transaction first acquires locks (growing phase) and then releases them (shrinking phase). This guarantees *conflict serializability*. But transactions wait for each other's locks, so a cycle of waiting (deadlock) can form. Example: T1 locks A and wants B, T2 locks B and wants A.
 
@@ -8743,6 +10547,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Tree protocol is also both conflict serializable and deadlock-free.
    - Thomas write rule (TO variant) gives view serializability.
 
+   </details>
+
 17. **Which of the following properties is ALWAYS guaranteed by any schedule that strictly follows the Two-Phase Locking (2PL) protocol?** *[nipu bhai mcq 375]*  
    (a) Freedom from Deadlocks  
    (b) Freedom from Cascading Rollbacks  
@@ -8750,7 +10556,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Conflict Serializability
 
    answer: d — Conflict Serializability  
-   explanation: **Correct answer: (d) Conflict Serializability.** Every schedule that follows the two-phase locking rule is guaranteed to be conflict serializable.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Conflict Serializability.** Every schedule that follows the two-phase locking rule is guaranteed to be conflict serializable.
 
    In *2PL*, each transaction has a *growing phase* (only acquire locks) and a *shrinking phase* (only release locks). The point where it holds all its locks is called the *lock point*. If we order transactions by their lock points, every conflict between them goes in that same order. So the *precedence graph* (a graph of who must come before whom) can never have a cycle, and the schedule is equivalent to a serial schedule: it is *conflict serializable*. Conflict serializability also implies view serializability.
 
@@ -8768,6 +10578,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Rigorous 2PL | Keep all locks till commit | No | Yes |
    | Conservative 2PL | Get all locks before start | Yes | No (not by itself) |
 
+   </details>
+
 18. **Consider the Strict Two-Phase Locking (Strict 2PL) protocol. Which of the following statements is TRUE?** *[nipu bhai mcq 375]*  
    (a) It ensures serializability but may cause deadlocks  
    (b) It ensures serializability and prevents deadlocks  
@@ -8775,7 +10587,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) It neither ensures serializability nor prevents deadlocks
 
    answer: a — It ensures serializability but may cause deadlocks  
-   explanation: **Correct answer: (a) It ensures serializability but may cause deadlocks.** Strict 2PL is still a two-phase locking protocol, so it gives serializable schedules, but it does nothing to stop two transactions from waiting for each other forever.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) It ensures serializability but may cause deadlocks.** Strict 2PL is still a two-phase locking protocol, so it gives serializable schedules, but it does nothing to stop two transactions from waiting for each other forever.
 
    **Two-Phase Locking (2PL)** splits every transaction into two phases. In the *growing phase* it only takes locks. In the *shrinking phase* it only releases locks. Because of this rule, every 2PL schedule is *conflict serializable* (its result equals some serial order). **Strict 2PL** adds one more rule: all *exclusive (write) locks* are held until the transaction commits or aborts. This stops other transactions from reading uncommitted data, so the schedule is also *recoverable* and *cascadeless* (one abort never forces others to abort). But locks are still requested one by one while the transaction runs. So T1 can hold A and wait for B while T2 holds B and waits for A — a **deadlock**.
 
@@ -8795,6 +10611,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - The point where a transaction gets its last lock is called the **lock point**; the serial order follows the lock points.
 
+   </details>
+
 19. **In a database management system using Multiple Granularity Locking (MGL), the data    items are organized in a tree hierarchy. If a transaction intends to explicitly lock a node at a lower level of the hierarchy in an Exclusive (X) mode, what lock must it first implicitly or explicitly obtain on all the ancestor nodes of that target node?** *[nipu bhai mcq 375]*  
    (a) Shared (S) lock  
    (b) Intent Shared (IS) lock  
@@ -8802,7 +10620,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) No lock is required on ancestor nodes
 
    answer: c — Intent Exclusive (IX) lock  
-   explanation: **Correct answer: (c) Intent Exclusive (IX) lock.** Before a transaction locks a lower node in X mode, every ancestor of that node must be locked in IX (or SIX) mode.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Intent Exclusive (IX) lock.** Before a transaction locks a lower node in X mode, every ancestor of that node must be locked in IX (or SIX) mode.
 
    **Multiple Granularity Locking (MGL)** lets a transaction lock data at different sizes: the whole database, an area, a file, or a single record. These levels form a tree. Locking a node implicitly locks everything below it. So, before locking a small item, the system must warn others at the higher levels. It does this with **intention locks**:
    - **IS (Intention Shared)** — "I will put S locks somewhere below."
@@ -8829,6 +10651,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Locks are acquired **top-down** (root first) and released **bottom-up**.
    - IS is compatible with everything except X; X is compatible with nothing.
 
+   </details>
+
 20. **What is a serial schedule in DBMS?** *[nipu bhai mcq 377]*  
    (a) Transactions are interleaved  
    (b) Transactions are executed in parallel  
@@ -8836,7 +10660,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Transactions skip certain operations
 
    answer: c — Transactions are executed one after another  
-   explanation: **Correct answer: (c) Transactions are executed one after another.** In a serial schedule, one transaction runs from start to finish before the next one begins.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Transactions are executed one after another.** In a serial schedule, one transaction runs from start to finish before the next one begins.
 
    A **schedule** is the order in which the operations of several transactions run. In a **serial schedule** there is no mixing (no *interleaving*) of operations. For two transactions T1 and T2, only two serial schedules exist: T1 then T2, or T2 then T1. With n transactions there are n! serial schedules. Serial schedules are always correct, but they are slow, because the CPU and disk sit idle while one transaction waits for I/O.
 
@@ -8851,6 +10679,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - **Conflict serializable** schedules are checked with a *precedence graph* (no cycle = serializable).
    - n transactions give **n!** possible serial schedules.
 
+   </details>
+
 21. **Which of the following types of schedule always preserves consistency?** *[nipu bhai mcq 377]*  
    (a) Non-serial schedule  
    (b) Serial schedule  
@@ -8858,7 +10688,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Parallel schedule
 
    answer: b — Serial schedule  
-   explanation: **Correct answer: (b) Serial schedule.** A serial schedule always keeps the database consistent, because transactions run one by one and each one starts from a consistent state.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Serial schedule.** A serial schedule always keeps the database consistent, because transactions run one by one and each one starts from a consistent state.
 
    **Consistency** means the database obeys all its rules (for example, the total money in a bank stays the same after a transfer). Each correct transaction, run alone, takes the database from one consistent state to another. In a serial schedule every transaction does run "alone", one after another. So the database moves from consistent state to consistent state and can never end up wrong. Concurrent schedules can be correct too, but only when they are *serializable* — they are not consistent automatically.
 
@@ -8873,6 +10707,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Every serial schedule is serializable, recoverable, cascadeless and strict.
    - Concurrency problems in non-serializable schedules: **lost update, dirty read, unrepeatable read, phantom read**.
 
+   </details>
+
 22. **Which schedule allows concurrent execution but still ensures correctness like a serial schedule?** *[nipu bhai mcq 377]*  
    (a) Non-serializable schedule  
    (b) Serial schedule  
@@ -8880,7 +10716,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Cascading schedule
 
    answer: c — Serializable schedule  
-   explanation: **Correct answer: (c) Serializable schedule.** A serializable schedule lets operations of different transactions interleave, yet its final result is the same as some serial (one-after-another) order.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Serializable schedule.** A serializable schedule lets operations of different transactions interleave, yet its final result is the same as some serial (one-after-another) order.
 
    Running transactions one by one is safe but slow. So a DBMS allows **concurrent** execution, where operations of different transactions are mixed. The danger is wrong results. A concurrent schedule is called **serializable** when it gives the same effect on the database as at least one serial schedule. Then we get the speed of concurrency and the correctness of a serial run. There are two kinds:
    - **Conflict serializable** — can be turned into a serial schedule by swapping non-conflicting operations.
@@ -8899,6 +10739,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Testing conflict serializability: build a **precedence graph**; acyclic = serializable.
    - Testing view serializability is NP-complete.
 
+   </details>
+
 23. **Which technique detects deadlocks using a cycle in a graph?** *[nipu bhai mcq 377]*  
    (a) Timeout method  
    (b) Wait-Die Scheme  
@@ -8906,7 +10748,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Lock Timeout
 
    answer: c — Wait-for Graph  
-   explanation: **Correct answer: (c) Wait-for Graph.** A wait-for graph detects a deadlock by looking for a cycle.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Wait-for Graph.** A wait-for graph detects a deadlock by looking for a cycle.
 
    A **deadlock** happens when two or more transactions wait for each other forever, each holding a lock the other needs. In a **wait-for graph (WFG)** every node is a transaction. An edge Ti → Tj means "Ti is waiting for a lock that Tj holds." The DBMS keeps this graph and checks it from time to time. If the graph has a **cycle**, the transactions in the cycle are deadlocked. The system then picks a *victim* (usually the cheapest one to undo), rolls it back, and the others continue.
 
@@ -8928,6 +10774,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - The **resource allocation graph** is the OS version of the same idea.
 
+   </details>
+
 24. **What is the primary difference between Wait-Die and Wound-wait schemes?** *[nipu bhai mcq 377]*  
    (a) One uses exclusive locks, the other doesn’t  
    (b) Wait-Die uses preemption, Wound-Wait doesn’t  
@@ -8935,7 +10783,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Wait-Die is for detection; Wound-Wait is for avoidance
 
    answer: c — Wait-Die lets older transactions wait; Wound-Wait forces younger to abort  
-   explanation: **Correct answer: (c) Wait-Die lets older transactions wait; Wound-Wait forces younger to abort.** Both schemes use timestamps (age) to decide who waits and who is rolled back, but they act in opposite ways when the older transaction asks for a lock.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Wait-Die lets older transactions wait; Wound-Wait forces younger to abort.** Both schemes use timestamps (age) to decide who waits and who is rolled back, but they act in opposite ways when the older transaction asks for a lock.
 
    Each transaction gets a **timestamp** when it starts; a smaller timestamp means **older**. Suppose Ti requests a lock held by Tj.
    - **Wait-Die (non-preemptive):** if Ti is older, Ti **waits**. If Ti is younger, Ti **dies** (is rolled back and restarted later with the same timestamp).
@@ -8958,6 +10810,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Only a **younger** transaction is ever rolled back in both schemes.
    - Wait-Die usually causes more rollbacks than Wound-Wait.
 
+   </details>
+
 25. **Which strategy can be used to avoid deadlocks in smaller databases?** *[nipu bhai mcq 377]*  
    (a) Restart the database frequently  
    (b) Random lock allocation  
@@ -8965,7 +10819,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Abort all long transactions
 
    answer: c — Enforce lock ordering and use READ COMMITTED level  
-   explanation: **Correct answer: (c) Enforce lock ordering and use READ COMMITTED level.** For a small database, the simple way to avoid deadlocks is to plan transactions so they always lock data in the same order and hold locks for a short time.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Enforce lock ordering and use READ COMMITTED level.** For a small database, the simple way to avoid deadlocks is to plan transactions so they always lock data in the same order and hold locks for a short time.
 
    A deadlock needs a **circular wait**: T1 waits for T2 while T2 waits for T1. If every transaction locks tables or rows in one fixed order (for example, always Account before Loan), a circle can never form. The **READ COMMITTED** isolation level releases read (shared) locks as soon as a row is read, so fewer locks are held and fewer waits happen. GeeksforGeeks describes this "avoidance" style — same access order, row-level locking, READ COMMITTED — as suitable for smaller databases, while large databases use prevention schemes such as Wait-Die and Wound-Wait.
 
@@ -8980,6 +10838,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Large databases → **prevention** (Wait-Die, Wound-Wait).
    - Already deadlocked → **detection** with a wait-for graph, then roll back a victim.
 
+   </details>
+
 26. **Schedule: r1(x) r2(x) w1(x) w2(x). Is it conflict serializable?** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) No, the precedence graph has a cycle  
    (b) Yes, equivalent to T2 then T1  
@@ -8987,7 +10847,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Yes, equivalent to T1 then T2
 
    answer: a — No, the precedence graph has a cycle  
-   explanation: **Correct answer: (a) No, the precedence graph has a cycle.** The conflicts give an edge T1 → T2 and an edge T2 → T1, so no serial order can match this schedule.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) No, the precedence graph has a cycle.** The conflicts give an edge T1 → T2 and an edge T2 → T1, so no serial order can match this schedule.
 
    Two operations **conflict** when they belong to different transactions, use the same data item, and at least one of them is a write. To test **conflict serializability**, draw a **precedence graph**: one node per transaction, and an edge Ti → Tj when an operation of Ti comes before a conflicting operation of Tj. If the graph has a cycle, the schedule is **not** conflict serializable.
 
@@ -9012,6 +10876,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Acyclic graph → conflict serializable; a *topological sort* gives the equivalent serial order.
    - Not conflict serializable does not always mean not view serializable (blind writes can make it view serializable).
 
+   </details>
+
 ## Transaction Management & ACID (20)
 
 1. **TCL stands for:** *[nipu bhai mcq 346]*  
@@ -9021,7 +10887,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the Mentioned
 
    answer: a — Transaction control language  
-   explanation: **Correct answer: (a) Transaction Control Language.** TCL is the group of SQL commands that manage transactions.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Transaction Control Language.** TCL is the group of SQL commands that manage transactions.
 
    A **transaction** is a group of SQL operations that must work as one unit. **TCL** commands decide what happens to the changes made by that unit: keep them, undo them, or mark a point to go back to. The main TCL commands are **COMMIT** (save changes permanently), **ROLLBACK** (undo changes since the last commit), and **SAVEPOINT** (mark a point inside a transaction so you can roll back to it).
 
@@ -9041,6 +10911,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - In Oracle, DDL commands auto-commit, so they cannot be rolled back.
 
+   </details>
+
 2. **A transaction completes its execution is said to be** *[nipu bhai mcq 346]*  
    (a) Committed  
    (b) Aborted  
@@ -9048,7 +10920,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Failed
 
    answer: a — Committed  
-   explanation: **Correct answer: (a) Committed.** A transaction that finishes all its work successfully and makes its changes permanent is said to be *committed*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Committed.** A transaction that finishes all its work successfully and makes its changes permanent is said to be *committed*.
 
    When a transaction runs its last statement, it first enters the **partially committed** state. When the DBMS has safely recorded its changes (in the log on disk), the transaction becomes **committed**. From then on its changes are permanent and cannot be undone by a rollback; only a new, separate *compensating transaction* can reverse them.
 
@@ -9063,6 +10939,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A transaction that has either committed or aborted is called **terminated**.
    - After an abort, the system can **restart** or **kill** the transaction.
 
+   </details>
+
 3. **A ______ consists of a sequence of query for insert and update statements.** *[nipu bhai mcq 361], [nipu bhai mcq 741]*  
    (a) Transaction  
    (b) Commit  
@@ -9070,7 +10948,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Flashback
 
    answer: a — Transaction  
-   explanation: **Correct answer: (a) Transaction.** A transaction is a sequence of statements (queries, inserts, updates) that the database treats as one logical unit of work.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Transaction.** A transaction is a sequence of statements (queries, inserts, updates) that the database treats as one logical unit of work.
 
    Think of a bank transfer: subtract money from one account, then add it to another. These are two UPDATE statements, but they must succeed or fail together. The DBMS groups them into a **transaction**. A transaction starts with the first SQL statement (or BEGIN TRANSACTION) and ends with COMMIT or ROLLBACK.
 
@@ -9084,6 +10966,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A transaction ends in one of two ways: **COMMIT** (keep) or **ROLLBACK** (undo).
    - **SAVEPOINT** marks a point inside a transaction for a partial rollback.
 
+   </details>
+
 4. **Which of the following makes the transaction permanent in the database?** *[nipu bhai mcq 361], [nipu bhai mcq 742]*  
    (a) View  
    (b) Commit  
@@ -9091,7 +10975,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Flashback
 
    answer: b — Commit  
-   explanation: **Correct answer: (b) Commit.** COMMIT ends the current transaction and makes all its changes permanent.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Commit.** COMMIT ends the current transaction and makes all its changes permanent.
 
    While a transaction is running, its changes are temporary and other users usually cannot see them. When the program issues **COMMIT**, the DBMS writes a commit record to the log on disk. After that, the changes are permanent (*durable*) and visible to everyone, even if the system crashes a moment later.
 
@@ -9105,6 +10993,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Once committed, a change **cannot be rolled back**.
    - The ACID property tied to COMMIT is **Durability**.
 
+   </details>
+
 5. **The “all-or-none” property is commonly referred to as ________** *[nipu bhai mcq 361]*  
    (a) Isolation  
    (b) Durability  
@@ -9112,7 +11002,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the mentioned
 
    answer: c — Atomicity  
-   explanation: **Correct answer: (c) Atomicity.** Atomicity is the "all-or-none" property: either every operation of a transaction happens, or none of them do.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Atomicity.** Atomicity is the "all-or-none" property: either every operation of a transaction happens, or none of them do.
 
    The word comes from "atom", something that cannot be split. A transaction may contain many steps, but the database treats it as one unbreakable unit. If any step fails — a crash, an error, a power cut — the DBMS undoes the steps that already ran, using its log. So the database never shows half a transaction. The **transaction manager** (with the recovery system) is responsible for atomicity.
 
@@ -9130,6 +11024,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | Isolation | no interference between concurrent transactions | concurrency control manager |
    | Durability | committed data survives failures | recovery manager |
 
+   </details>
+
 6. **Which of the following schemes are used for ensuring atomicity?** *[nipu bhai mcq 362]*  
    (a) Log with deferred modification  
    (b) Log with immediate modification  
@@ -9137,7 +11033,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** Log-based recovery with deferred modification, log-based recovery with immediate modification, and shadow paging are all ways to make transactions atomic.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** Log-based recovery with deferred modification, log-based recovery with immediate modification, and shadow paging are all ways to make transactions atomic.
 
    To be **atomic**, a transaction that fails halfway must leave no trace. The DBMS needs a way to undo or ignore partial changes:
    - **Log with deferred modification** — every change is written to the log first, but the database itself is updated only after the transaction partially commits. If it fails earlier, nothing in the database needs undoing (**NO-UNDO / REDO**).
@@ -9154,6 +11054,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - **Checkpoints** shorten recovery by limiting how much of the log must be scanned.
    - Shadow paging drawbacks: data fragmentation and garbage collection.
 
+   </details>
+
 7. **Which of the following cannot be restarted?** *[nipu bhai mcq 362]*  
    (a) Transaction aborted due to software error.  
    (b) Transaction aborted due to hardware error  
@@ -9161,7 +11063,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Observable external writes.
 
    answer: d — Observable external writes.  
-   explanation: **Correct answer: (d) Observable external writes.** An action that has already been seen outside the database — such as text shown on a user's screen, a printed receipt or a sent email — cannot be taken back, so it cannot be redone by simply restarting.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Observable external writes.** An action that has already been seen outside the database — such as text shown on a user's screen, a printed receipt or a sent email — cannot be taken back, so it cannot be redone by simply restarting.
 
    When a transaction fails, the recovery system rolls back its database changes. After that it has two choices: **restart** the transaction or **kill** it. Restarting works when the abort came from a hardware or software problem, because the database changes were undone and running the same work again is safe. But some writes go *outside* the database. These **observable external writes** cannot be erased by a rollback: the customer already saw the message, or the ATM already gave out cash. Repeating them would do them twice. That is why textbooks advise the system to hold such external writes until the transaction commits.
 
@@ -9174,6 +11080,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - After **Aborted**: restart (hardware/software error) or kill (internal logic error, bad input, data not found).
    - Rollback can undo database writes, never external, user-visible actions.
 
+   </details>
+
 8. **Identify the characteristics of transactions** *[nipu bhai mcq 371]*  
    (a) Atomicity  
    (b) Durability  
@@ -9181,7 +11089,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) All of the mentioned
 
    answer: d — All of the mentioned  
-   explanation: **Correct answer: (d) All of the mentioned.** Atomicity, Durability and Isolation are all properties of a transaction; together with Consistency they form **ACID**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the mentioned.** Atomicity, Durability and Isolation are all properties of a transaction; together with Consistency they form **ACID**.
 
    A **transaction** is a group of operations that act as one unit. To keep data correct even with crashes and many users at once, every transaction must have four properties:
    - **Atomicity** — all steps happen or none happen.
@@ -9199,6 +11111,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Isolation is provided by **concurrency control** (locks, timestamps).
    - Consistency is mainly the **programmer's** job, helped by integrity constraints.
 
+   </details>
+
 9. **Transaction processing is associated with everything below except** *[nipu bhai mcq 371]*  
    (a) Producing detail summary or exception reports  
    (b) Recording a business activity  
@@ -9206,7 +11120,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Maintaining a data
 
    answer: a — Producing detail summary or exception reports  
-   explanation: **Correct answer: (a) Producing detail, summary or exception reports.** Producing these reports is the job of a *management information system (MIS)*, not of transaction processing.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Producing detail, summary or exception reports.** Producing these reports is the job of a *management information system (MIS)*, not of transaction processing.
 
    A **transaction processing system (TPS)** captures and handles the routine, day-to-day events of an organisation, such as orders, payments and registrations. Textbooks (for example, Shelly Cashman's *Discovering Computers*) list three activities of transaction processing, usually done by clerical staff:
    - **Recording a business activity** — e.g. a student's registration, a customer order, a payment.
@@ -9231,6 +11149,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - **Batch processing** stores transactions and processes them later as a group; **online (real-time) processing** handles each transaction immediately (OLTP).
 
+   </details>
+
 10. **ACID properties of a transaction are** *[nipu bhai mcq 373]*  
    (a) atomicity, constant, integrity, durability.  
    (b) atomicity, consistency, isolation, durability.  
@@ -9238,7 +11158,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) automatically, consistency, isolation, database.
 
    answer: b — atomicity, consistency, isolation, durability.  
-   explanation: **Correct answer: (b) atomicity, consistency, isolation, durability.** These four properties, known as **ACID**, keep a database correct while many transactions run and while failures happen.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) atomicity, consistency, isolation, durability.** These four properties, known as **ACID**, keep a database correct while many transactions run and while failures happen.
 
    - **Atomicity** — a transaction is all or nothing; a half-done transaction is undone.
    - **Consistency** — every transaction takes the database from one valid state to another; rules such as keys and constraints are never broken.
@@ -9261,6 +11185,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - NoSQL systems often follow **BASE** (Basically Available, Soft state, Eventual consistency) instead of ACID.
 
+   </details>
+
 11. **Command used to restore database to last committed state** *[nipu bhai mcq clouditorg exam]*  
    (a) Save point  
    (b) Rollback  
@@ -9268,7 +11194,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Both A and B
 
    answer: b — Rollback  
-   explanation: **Correct answer: (b) Rollback.** ROLLBACK undoes every change made since the last COMMIT, so the database returns to its last committed state.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Rollback.** ROLLBACK undoes every change made since the last COMMIT, so the database returns to its last committed state.
 
    During a transaction, changes are held as temporary. If something goes wrong, or the user changes their mind, **ROLLBACK** cancels all these uncommitted changes, using the *undo* information in the log. The data goes back to exactly how it was at the last COMMIT. The DBMS also does an automatic rollback if the system crashes before a transaction commits.
 
@@ -9290,6 +11220,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - ROLLBACK cannot undo a change that is already committed.
    - In Oracle, a DDL statement (CREATE, DROP) commits automatically.
 
+   </details>
+
 12. **Command used to save transaction permanently** *[nipu bhai mcq clouditorg exam]*  
    (a) Commit  
    (b) Rollback  
@@ -9297,7 +11229,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above
 
    answer: a — Commit  
-   explanation: **Correct answer: (a) Commit.** COMMIT saves all changes of the current transaction permanently in the database.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Commit.** COMMIT saves all changes of the current transaction permanently in the database.
 
    Until a transaction commits, its changes are temporary and can still be undone. **COMMIT** ends the transaction, writes a commit record to the log on disk and makes the changes visible to other users. After this point the changes survive even a system crash — this is the **durability** property of ACID.
 
@@ -9311,6 +11247,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - COMMIT → permanent; ROLLBACK → undo to last commit; SAVEPOINT → partial-rollback marker.
    - Many tools run in **autocommit** mode, where each statement is committed automatically.
 
+   </details>
+
 13. **Abbreviate ACID?** *[nipu bhai mcq 741]*  
    (a) Atomicity, Consistency, Isolation, Durability  
    (b) Atomicity, Concurrency, Isolation, Duplicity  
@@ -9318,7 +11256,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Atomicity, Consistency, Identity, Durability
 
    answer: a — Atomicity, Consistency, Isolation, Durability  
-   explanation: **Correct answer: (a) Atomicity, Consistency, Isolation, Durability.** ACID is the set of four properties every database transaction must follow.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Atomicity, Consistency, Isolation, Durability.** ACID is the set of four properties every database transaction must follow.
 
    ![ACID properties: A = Atomicity (all or nothing), C = Consistency (valid state), I = Isolation (transactions do not affect each other), D = Durability (permanent after commit)](images/database-acid-properties.webp)
    *Figure: The four ACID properties. Source: GeeksforGeeks.*
@@ -9338,6 +11280,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - The strongest isolation level is **SERIALIZABLE**; the weakest is **READ UNCOMMITTED**.
    - **BASE** (Basically Available, Soft state, Eventually consistent) is the NoSQL alternative to ACID.
 
+   </details>
+
 14. **A transaction T1 updates a database and successfully executes COMMIT. Immediately afterward, the database server crashes. When the system is restarted, the updates performed by T1 are still present.** *[nipu bhai mcq 741]*  
    Which ACID property is primarily responsible for this behavior? [nipu bhai mcq 741]
 
@@ -9347,7 +11291,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Durability
 
    answer: d — Durability  
-   explanation: **Correct answer: (d) Durability.** Durability guarantees that once a transaction has committed, its changes stay in the database even if the system crashes right after.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Durability.** Durability guarantees that once a transaction has committed, its changes stay in the database even if the system crashes right after.
 
    When T1 runs COMMIT, the DBMS first forces the transaction's log records (including the commit record) onto stable storage such as a disk. The actual data pages may still be in memory. If the server crashes now, the recovery manager reads the log on restart and **redoes** every committed change that had not yet reached the data files. That is why T1's updates are still there after the restart.
 
@@ -9362,6 +11310,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - **Write-Ahead Logging (WAL)**: write the log to disk before the data; this makes both undo and redo possible.
    - Durability is the job of the **recovery manager**.
 
+   </details>
+
 15. **A bank transaction transfers 5,000 from Account A to Account B. The system performs:** *[nipu bhai mcq 741]*  
    Debit 5,000 from A
    Credit 5,000 to B
@@ -9373,7 +11323,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Durability
 
    answer: b — Atomicity  
-   explanation: **Correct answer: (b) Atomicity.** Atomicity makes the transfer all-or-nothing, so a crash between the debit and the credit cannot leave money missing.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Atomicity.** Atomicity makes the transfer all-or-nothing, so a crash between the debit and the credit cannot leave money missing.
 
    The transfer has two steps: debit 5,000 from A, then credit 5,000 to B. If the system crashes after the first step, A has lost 5,000 but B has not received it. **Atomicity** treats both steps as one indivisible unit. Because the transaction never committed, the recovery system uses the log to **undo** the debit when the system restarts. A gets its 5,000 back, and the database looks as if the transfer never started.
 
@@ -9390,6 +11344,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Crash **after** commit → durability → **redo**.
    - Atomicity is implemented with the **log** or **shadow paging**.
 
+   </details>
+
 16. **In case of any shut down during a transaction before commit which of the following statements is done automatically?** *[nipu bhai mcq 742]*  
    (a) View  
    (b) Commit  
@@ -9397,7 +11353,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Flashback
 
    answer: c — Rollback  
-   explanation: **Correct answer: (c) Rollback.** If the system shuts down before a transaction commits, the DBMS automatically rolls back that transaction's changes when it recovers.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Rollback.** If the system shuts down before a transaction commits, the DBMS automatically rolls back that transaction's changes when it recovers.
 
    A transaction that has not committed has not promised anything yet. If the power fails, the session ends or the server crashes in the middle, the DBMS cannot know whether the remaining steps would have succeeded. To protect **atomicity**, it undoes every uncommitted change, using the *before-images* (old values) stored in the log. The database returns to its last committed state.
 
@@ -9412,6 +11372,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - In Oracle, a normal exit of SQL*Plus commits by default, but an abnormal end (crash, killed session) rolls back.
    - Once a transaction commits, ROLLBACK can no longer undo it.
 
+   </details>
+
 17. **Which of the following best defines a transaction?** *[nipu bhai mcq 742]*  
    (a) A single SQL SELECT statement only  
    (b) A sequence of database operations treated as one logical unit  
@@ -9419,7 +11381,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) A backup of the database
 
    answer: b — A sequence of database operations treated as one logical unit  
-   explanation: **Correct answer: (b) A sequence of database operations treated as one logical unit.** A transaction is a group of reads and writes that must succeed together or fail together.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) A sequence of database operations treated as one logical unit.** A transaction is a group of reads and writes that must succeed together or fail together.
 
    A **transaction** is one logical unit of work. It may contain many SQL statements — SELECT, INSERT, UPDATE, DELETE — but the DBMS treats them as a single job. For example, moving 100 taka from one account to another:
 
@@ -9442,6 +11408,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A transaction ends with **COMMIT** (success) or **ROLLBACK/ABORT** (failure).
    - States: Active, Partially Committed, Committed, Failed, Aborted, Terminated.
 
+   </details>
+
 18. **Which SQL command makes the changes of the current transaction permanent?** *[nipu bhai mcq 742]*  
    (a) SAVEPOINT  
    (b) ROLLBACK  
@@ -9449,7 +11417,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) DELETE
 
    answer: c — COMMIT  
-   explanation: **Correct answer: (c) COMMIT.** COMMIT makes every change of the current transaction permanent and visible to other users.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) COMMIT.** COMMIT makes every change of the current transaction permanent and visible to other users.
 
    While a transaction runs, its changes are provisional. **COMMIT** ends the transaction: the DBMS writes a commit record to the log on disk, releases the transaction's locks, and from then on the changes survive any crash (durability).
 
@@ -9469,6 +11441,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    | TRUNCATE | DDL | remove all rows (auto-commit in Oracle) |
    | DROP | DDL | remove the whole table |
 
+   </details>
+
 19. **Suppose a transaction performs several UPDATE operations but the system crashes before COMMIT. What should happen to the uncommitted changes when the database recovers?** *[nipu bhai mcq 742]*  
    (a) They must be retained  
    (b) They must be rolled back  
@@ -9476,7 +11450,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) They are converted into a view
 
    answer: b — They must be rolled back  
-   explanation: **Correct answer: (b) They must be rolled back.** Changes of a transaction that did not commit must be undone during recovery, so no partial work stays in the database.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) They must be rolled back.** Changes of a transaction that did not commit must be undone during recovery, so no partial work stays in the database.
 
    When the database restarts after a crash, the **recovery manager** reads the log. For each transaction it finds a <start> record but no <commit> record, it **undoes** the changes using the old values saved in the log. This keeps the **atomicity** property: a transaction is all or nothing. Since this one did not finish, the answer is "nothing".
 
@@ -9491,6 +11469,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - **Checkpoints** limit how far back in the log recovery must read.
    - **Write-Ahead Logging**: log records reach disk before data pages.
 
+   </details>
+
 20. **A transaction has completed all its operations successfully and is ready to commit. Which state is it in?** *[nipu bhai mcq 743]*  
    (a) Active  
    (b) Failed  
@@ -9498,7 +11478,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Aborted
 
    answer: c — Partially committed  
-   explanation: **Correct answer: (c) Partially committed.** After its final statement has run, a transaction is in the partially committed state; it becomes committed only when its changes are safely recorded.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Partially committed.** After its final statement has run, a transaction is in the partially committed state; it becomes committed only when its changes are safely recorded.
 
    A transaction passes through a fixed set of **states**:
    - **Active** — it is running and doing reads and writes.
@@ -9521,6 +11505,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - After **Aborted**, the system can **restart** or **kill** the transaction.
    - Committed and aborted transactions are both called **terminated**.
 
+   </details>
+
 ## SQL Joins (13)
 
 1. **How many join types in join condition:** *[nipu bhai mcq 352]*  
@@ -9530,7 +11516,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) 5
 
    answer: d — 5  
-   explanation: **Correct answer: (d) 5.** The usual MCQ key counts five join types; the most common list is INNER, LEFT, RIGHT, FULL and CROSS (some books put EQUI JOIN in place of CROSS).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 5.** The usual MCQ key counts five join types; the most common list is INNER, LEFT, RIGHT, FULL and CROSS (some books put EQUI JOIN in place of CROSS).
 
    A **join** combines rows from two tables using a related column. The common SQL join types are:
    - **INNER JOIN** — only rows that match in both tables.
@@ -9558,6 +11548,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - **Natural join** matches columns with the same name automatically and shows them once.
    - **Self join** joins a table to itself.
 
+   </details>
+
 2. **Which join refers to join records from the write table that have no matching key in the left table are include in the result set?** *[nipu bhai mcq 352]*  
    (a) Left outer join  
    (b) Right outer join  
@@ -9565,7 +11557,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Half outer join
 
    answer: b — Right outer join  
-   explanation: **Correct answer: (b) Right outer join.** A right outer join keeps every row of the right table, even when the left table has no matching key.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Right outer join.** A right outer join keeps every row of the right table, even when the left table has no matching key.
 
    A *join* combines rows of two tables using a related column (the join key). An *outer join* also keeps the rows that found no partner. The word "right" or "left" tells you **which table is protected**:
 
@@ -9596,6 +11592,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - `A RIGHT JOIN B` gives the same rows as `B LEFT JOIN A`.
    - The keyword `OUTER` is optional: `RIGHT JOIN` = `RIGHT OUTER JOIN`.
 
+   </details>
+
 3. **Which SQL JOIN type returns all rows from both tables, joining records where available?** *[nipu bhai mcq 352]*  
    (a) INNER JOIN  
    (b) LEFT JOIN  
@@ -9603,7 +11601,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) FULL JOIN
 
    answer: d — FULL JOIN  
-   explanation: **Correct answer: (d) FULL JOIN.** A FULL JOIN (FULL OUTER JOIN) returns every row from both tables and pairs them up wherever a match exists.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) FULL JOIN.** A FULL JOIN (FULL OUTER JOIN) returns every row from both tables and pairs them up wherever a match exists.
 
    A FULL JOIN works like a LEFT JOIN and a RIGHT JOIN done together:
 
@@ -9629,6 +11631,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Rows in a FULL JOIN result = matched rows + unmatched left rows + unmatched right rows.
    - In relational algebra the full outer join symbol is ⟗; left is ⟕ and right is ⟖.
 
+   </details>
+
 4. **Which JOIN includes all records from both tables, filling NULLs where there are no matches?** *[nipu bhai mcq 352]*  
    (a) INNER JOIN  
    (b) CROSS JOIN  
@@ -9636,7 +11640,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) SELF JOIN
 
    answer: c — FULL OUTER JOIN  
-   explanation: **Correct answer: (c) FULL OUTER JOIN.** It keeps every record of both tables and puts `NULL` wherever a row has no partner in the other table.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) FULL OUTER JOIN.** It keeps every record of both tables and puts `NULL` wherever a row has no partner in the other table.
 
    An *outer join* is a join that also keeps rows that did not match. The FULL version protects **both** sides. For example, if table `Student` has a student who takes no course, and table `Course` has a course with no student, a FULL OUTER JOIN still shows both: the student row with `NULL` course columns, and the course row with `NULL` student columns.
 
@@ -9659,6 +11667,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Outer joins are the only joins that create NULL-padded rows.
 
+   </details>
+
 5. **What does a CROSS JOIN do?** *[nipu bhai mcq 352]*  
    (a) Matches only the common records  
    (b) Returns Cartesian product of two tables  
@@ -9666,7 +11676,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Works only on primary keys
 
    answer: b — Returns Cartesian product of two tables  
-   explanation: **Correct answer: (b) Returns Cartesian product of two tables.** A CROSS JOIN pairs every row of the first table with every row of the second table.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Returns Cartesian product of two tables.** A CROSS JOIN pairs every row of the first table with every row of the second table.
 
    The *Cartesian product* of two sets is the set of all possible pairs. In SQL, if table A has m rows and table B has n rows, `A CROSS JOIN B` returns **m × n** rows. There is no `ON` condition, so nothing is matched or filtered.
 
@@ -9690,6 +11704,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A CROSS JOIN followed by a WHERE condition gives the same result as an INNER JOIN.
    - In relational algebra the Cartesian product is written `A × B`, and it is a binary operator.
 
+   </details>
+
 6. **Natural join is based on** *[nipu bhai mcq 356]*  
    (a) Primary key only  
    (b) Foreign key only  
@@ -9697,7 +11713,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) No condition
 
    answer: c — All common attributes  
-   explanation: **Correct answer: (c) All common attributes.** A natural join automatically matches rows on **every** column that has the same name in both tables.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) All common attributes.** A natural join automatically matches rows on **every** column that has the same name in both tables.
 
    You do not write an `ON` condition in a natural join. The DBMS looks at both tables, finds all columns with the same name, and keeps only the row pairs whose values are equal in **all** of those columns. Each common column appears **only once** in the result.
 
@@ -9720,6 +11740,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - If no column names are common, natural join behaves like a Cartesian product.
    - Risk: an extra column with the same name (e.g., `name` in both tables) silently becomes part of the join condition.
 
+   </details>
+
 7. **In SQL, the JOIN clause is used to:** *[nipu bhai mcq 372]*  
    (a) Combine rows from only two tables based on related columns  
    (b) Delete matching rows in two tables  
@@ -9727,7 +11749,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Combine rows from two or more tables based on related columns
 
    answer: d — Combine rows from two or more tables based on related columns  
-   explanation: **Correct answer: (d) Combine rows from two or more tables based on related columns.** A JOIN brings together rows of different tables by matching a related column, usually a primary key–foreign key pair.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Combine rows from two or more tables based on related columns.** A JOIN brings together rows of different tables by matching a related column, usually a primary key–foreign key pair.
 
    Relational databases split data into many tables to avoid repetition. A JOIN puts the pieces back together for a query. For example, `Orders` stores `customer_id`, and `Customers` stores the customer's name; a JOIN on `customer_id` shows each order with its customer's name. One query can chain several joins, so **more than two** tables can be combined:
 
@@ -9754,6 +11780,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - JOIN is part of DML's `SELECT` (DQL); it reads data, it never changes it.
    - Joining n tables needs at least n − 1 join conditions.
 
+   </details>
+
 8. **Equivalent replacement of: SELECT name, course_id FROM instructor, teaches WHERE instructor_ID=teaches_ID;** *[nipu bhai mcq clouditorg exam]*  
    (a) Select name,course_id from teaches,instructor where instructor_id = course_id;  
    (b) Select name, course_id from instructor natural join teaches;  
@@ -9761,7 +11789,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Select course_id from instructor join teaches;
 
    answer: b — Select name, course_id from instructor natural join teaches;  
-   explanation: **Correct answer: (b) `Select name, course_id from instructor natural join teaches;`** The original query matches the two tables on their common ID column, and a natural join does exactly that automatically.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) `Select name, course_id from instructor natural join teaches;`** The original query matches the two tables on their common ID column, and a natural join does exactly that automatically.
 
    The given query lists two tables in `FROM` and keeps only rows where the instructor's ID equals the teaches ID. That is an *equi-join* (a join with an equality condition). In the textbook schema (Silberschatz), `instructor(ID, name, dept_name, salary)` and `teaches(ID, course_id, sec_id, semester, year)` share only the column `ID`. A NATURAL JOIN joins on all same-named columns, so here it joins on `ID` alone — giving the same rows. Selecting `name, course_id` then gives the same output.
 
@@ -9778,6 +11810,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - `JOIN ... USING (x)` is another equivalent form; like a natural join, it shows `x` once.
    - Comma join with **no** WHERE = CROSS JOIN.
 
+   </details>
+
 9. **Which of the join operations do not preserve non matched tuples?** *[nipu bhai mcq 741]*  
    (a) Left outer join  
    (b) Right outer join  
@@ -9785,7 +11819,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Natural join
 
    answer: c — Inner join  
-   explanation: **Correct answer: (c) Inner join.** An inner join keeps only the rows that match in both tables, so non-matching (dangling) rows are thrown away.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Inner join.** An inner join keeps only the rows that match in both tables, so non-matching (dangling) rows are thrown away.
 
    *Preserving* a tuple means keeping a row in the result even when it found no partner. Outer joins do that by padding the missing side with `NULL`. An inner join does not: if a row from either table has no match, it is simply not in the output.
 
@@ -9810,6 +11848,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Rows that do not take part in a join are called *dangling tuples*.
    - Outer joins were added to SQL so that dangling tuples are not lost.
 
+   </details>
+
 10. **In SQL the statement select \\* from R, S is equivalent to** *[nipu bhai mcq 741]*  
    (a) Select \\* from R natural join S  
    (b) Select \\* from R cross join S  
@@ -9817,7 +11857,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Select \\* from R inner join S
 
    answer: b — Select \\* from R cross join S  
-   explanation: **Correct answer: (b) `Select * from R cross join S`.** Listing two tables with a comma in `FROM`, and giving no `WHERE`, produces their Cartesian product — exactly what CROSS JOIN does.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) `Select * from R cross join S`.** Listing two tables with a comma in `FROM`, and giving no `WHERE`, produces their Cartesian product — exactly what CROSS JOIN does.
 
    The *Cartesian product* pairs every row of R with every row of S. If R has m rows and S has n rows, the result has m × n rows and all columns of both tables. The old comma syntax `FROM R, S` and the newer `FROM R CROSS JOIN S` are two ways of writing the same thing.
 
@@ -9834,6 +11878,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Relational algebra: Cartesian product is `R × S`; join is `R ⋈ S = σ(condition)(R × S)`.
    - Degree (number of columns) of `R × S` = degree(R) + degree(S).
 
+   </details>
+
 11. **Consider the following SQL query:** *[nipu bhai mcq 742]*  
    SELECT \*
    FROM R, S;
@@ -9845,7 +11891,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) 20
 
    answer: d — 20  
-   explanation: **Correct answer: (d) 20.** `FROM R, S` with no `WHERE` makes the Cartesian product, so the row count is 5 × 4 = 20.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 20.** `FROM R, S` with no `WHERE` makes the Cartesian product, so the row count is 5 × 4 = 20.
 
    The comma in the `FROM` clause pairs every row of R with every row of S. No row is filtered out, because there is no condition.
 
@@ -9876,6 +11926,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Columns of R × S = columns of R + columns of S.
 
+   </details>
+
 12. **\*\*Suppose:\*\*** *[nipu bhai mcq 743]*  
    R(A, B, C)
    S(B, C, D)
@@ -9887,7 +11939,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) DIFFERENCE
 
    answer: b — NATURAL JOIN  
-   explanation: **Correct answer: (b) NATURAL JOIN.** A natural join finds the columns both relations share — here B and C — and matches tuples on all of them automatically.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) NATURAL JOIN.** A natural join finds the columns both relations share — here B and C — and matches tuples on all of them automatically.
 
    R(A, B, C) and S(B, C, D) have two attribute names in common: **B** and **C**. A natural join keeps a pair of tuples only when `R.B = S.B` **and** `R.C = S.C`. It then shows B and C only once, so the result schema is **(A, B, C, D)**. You never write the condition yourself; the DBMS works it out from the names.
 
@@ -9910,6 +11966,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - If there is no common attribute, natural join = Cartesian product.
    - Union, intersection and difference need *union-compatible* relations (same number of attributes with matching domains).
 
+   </details>
+
 13. **Cartesian product in relational algebra is** *[nipu bhai mcq 737]*  
    (a) a Unary operator.  
    (b) a Binary operator.  
@@ -9917,7 +11975,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) not defined.
 
    answer: b — a Binary operator.  
-   explanation: **Correct answer: (b) a Binary operator.** The Cartesian product needs two relations as input, so it is a binary operator.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) a Binary operator.** The Cartesian product needs two relations as input, so it is a binary operator.
 
    In relational algebra, an operator is *unary* if it works on one relation and *binary* if it works on two. The Cartesian product, written `R × S`, takes two relations and pairs every tuple of R with every tuple of S. If R has m tuples and S has n tuples, `R × S` has m × n tuples.
 
@@ -9944,6 +12006,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - The six *fundamental* operators are σ, π, ρ, ∪, −, ×. Others (∩, ⋈, ÷) can be built from them.
    - Degree of R × S = degree(R) + degree(S); cardinality = |R| × |S|.
 
+   </details>
+
 ## PL/SQL & Triggers (7)
 
 1. **A trigger is** *[nipu bhai mcq 361]*  
@@ -9953,7 +12017,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) A statement that is executed automatically, by the system as a side effect of a modification to the database.
 
    answer: d — A statement that is executed automatically, by the system as a side effect of a modification to the database.  
-   explanation: **Correct answer: (d) A statement that is executed automatically, by the system as a side effect of a modification to the database.** A trigger runs by itself whenever a chosen event, such as an INSERT, UPDATE or DELETE, happens on a table.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) A statement that is executed automatically, by the system as a side effect of a modification to the database.** A trigger runs by itself whenever a chosen event, such as an INSERT, UPDATE or DELETE, happens on a table.
 
    A *trigger* is a small stored program attached to a table (or to the database). You do not call it. The DBMS fires it automatically when its event happens. A trigger has three parts, often called the **ECA** model:
 
@@ -9977,6 +12045,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A trigger is a special kind of stored procedure, but it cannot be called directly and takes no parameters.
    - Old/new row values are read through `OLD`/`NEW` (Oracle, MySQL) or the `deleted`/`inserted` tables (SQL Server).
 
+   </details>
+
 2. **The CREATE TRIGGER statement is used to create the trigger. THE ______ clause specifies the table name on which the trigger is to be attached. The ______ specifies that this is an AFTER INSERT trigger.** *[nipu bhai mcq 369]*  
    (a) for insert, on  
    (b) On, for insert  
@@ -9984,7 +12054,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the mentioned
 
    answer: b — On, for insert  
-   explanation: **Correct answer: (b) On, for insert.** In SQL Server's `CREATE TRIGGER`, the `ON` clause names the table, and `FOR INSERT` makes it an AFTER INSERT trigger.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) On, for insert.** In SQL Server's `CREATE TRIGGER`, the `ON` clause names the table, and `FOR INSERT` makes it an AFTER INSERT trigger.
 
    Here is the shape of a SQL Server (T-SQL) DML trigger:
 
@@ -10014,6 +12088,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - SQL Server has no BEFORE trigger; it has AFTER (FOR) and INSTEAD OF.
    - AFTER triggers can be defined only on tables, not on views; INSTEAD OF triggers can be defined on tables and views.
 
+   </details>
+
 3. **The variables in the triggers are declared using** *[nipu bhai mcq 369]*  
    (a) –  
    (b) @  
@@ -10021,7 +12097,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) /@
 
    answer: b — @  
-   explanation: **Correct answer: (b) @.** In SQL Server (T-SQL), every local variable — including one inside a trigger — must start with the `@` sign.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) @.** In SQL Server (T-SQL), every local variable — including one inside a trigger — must start with the `@` sign.
 
    A *variable* is a named place that holds one value while the code runs. In Transact-SQL (Microsoft's SQL language) you create it with `DECLARE`, and its name must begin with `@`:
 
@@ -10051,6 +12131,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - In MySQL, `@var` is a user-defined session variable; inside procedures you can also `DECLARE var INT` without `@`.
    - Oracle PL/SQL declares variables in a `DECLARE` section with no prefix.
 
+   </details>
+
 4. **Which of the following is NOT an Oracle-supported trigger?** *[nipu bhai mcq 369]*  
    (a) BEFORE  
    (b) DURING  
@@ -10058,7 +12140,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) INSTEAD OF
 
    answer: b — DURING  
-   explanation: **Correct answer: (b) DURING.** Oracle triggers can fire BEFORE, AFTER or INSTEAD OF an event; there is no DURING trigger.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) DURING.** Oracle triggers can fire BEFORE, AFTER or INSTEAD OF an event; there is no DURING trigger.
 
    A trigger's *timing* says when its code runs compared with the statement that fired it:
 
@@ -10085,6 +12171,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Row-level trigger: `FOR EACH ROW`; statement-level: fires once per statement.
    - Oracle row triggers read old and new values with `:OLD` and `:NEW`.
 
+   </details>
+
 5. **Trigger is special type of ______ procedure.** *[nipu bhai mcq 369]*  
    (a) Stored  
    (b) Function  
@@ -10092,7 +12180,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Table
 
    answer: a — Stored  
-   explanation: **Correct answer: (a) Stored.** A trigger is a special kind of *stored procedure* that the DBMS runs automatically when a database event happens.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Stored.** A trigger is a special kind of *stored procedure* that the DBMS runs automatically when a database event happens.
 
    A *stored procedure* is a named block of SQL code saved inside the database so it can be reused. A trigger is also saved inside the database, but it is "special" because of how it runs:
 
@@ -10117,6 +12209,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Triggers are used for auditing, complex validation and keeping derived data in sync.
    - Too many triggers make DML slower and harder to debug, because work happens "hidden".
 
+   </details>
+
 6. **How many types of triggers are present in SQL Server?** *[nipu bhai mcq 369]*  
    (a) 4  
    (b) 5  
@@ -10124,7 +12218,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) 9
 
    answer: a — 4  
-   explanation: **Correct answer: (a) 4.** SQL Server triggers are usually counted as four kinds: DML, DDL, Logon and CLR triggers.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 4.** SQL Server triggers are usually counted as four kinds: DML, DDL, Logon and CLR triggers.
 
    A trigger is code that SQL Server runs automatically when an event happens. The kinds differ by the event (or the language) they use:
 
@@ -10146,6 +12244,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Special tables inside a DML trigger: `inserted` (new rows) and `deleted` (old rows).
    - DDL triggers read event details with the `EVENTDATA()` function.
 
+   </details>
+
 7. **Point out the wrong statement.** *[nipu bhai mcq 369]*  
    (a) We can have an INSTEAD OF insert/update/delete trigger on a table that successfully executed.  
    (b) DML Triggers are used to evaluate data after data manipulation using DML statements  
@@ -10153,7 +12253,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) AFTER triggers cause their source DML operation to skip
 
    answer: d — AFTER triggers cause their source DML operation to skip  
-   explanation: **Correct answer: (d) AFTER triggers cause their source DML operation to skip.** This is false: an AFTER trigger runs *after* the INSERT/UPDATE/DELETE has already been done, so the operation is never skipped.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) AFTER triggers cause their source DML operation to skip.** This is false: an AFTER trigger runs *after* the INSERT/UPDATE/DELETE has already been done, so the operation is never skipped.
 
    In SQL Server a DML trigger has one of two timings:
 
@@ -10179,6 +12283,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
 
    - Both kinds can read the `inserted` and `deleted` pseudo-tables.
 
+   </details>
+
 ## Indexing & Query Optimization (6)
 
 1. **An index in a database is used to:** *[nipu bhai mcq 370]*  
@@ -10188,7 +12294,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Secure the database
 
    answer: c — Speed up data retrieval  
-   explanation: **Correct answer: (c) Speed up data retrieval.** An index is an extra data structure that lets the DBMS find rows quickly, without reading the whole table.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Speed up data retrieval.** An index is an extra data structure that lets the DBMS find rows quickly, without reading the whole table.
 
    Think of the index at the back of a book. To find "deadlock", you do not read every page; you look it up in the index and jump to the page number. A database index works the same way. It stores the values of one or more columns in sorted (or hashed) order, each with a pointer to where the full row lives. Without an index, the DBMS must do a *full table scan* — read every row. With an index on the searched column, it can go almost straight to the right rows.
 
@@ -10206,6 +12316,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Clustered index: rows are stored in index order (only one per table). Non-clustered (secondary): a separate structure with pointers (many per table).
    - Command: `CREATE INDEX idx_name ON Employee(last_name);`
 
+   </details>
+
 2. **How many columns are there in Structure of Index?** *[nipu bhai mcq 370]*  
    (a) 2  
    (b) 3  
@@ -10213,7 +12325,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) 5
 
    answer: a — 2  
-   explanation: **Correct answer: (a) 2.** Each index entry has two fields: the **search key** and the **data reference** (pointer).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 2.** Each index entry has two fields: the **search key** and the **data reference** (pointer).
 
    An index is like a two-column table:
 
@@ -10237,6 +12353,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Index access types: point (exact) lookup and range lookup.
    - Index evaluation factors: access time, insertion time, deletion time, space overhead.
 
+   </details>
+
 3. **How many indexing methods are there?** *[nipu bhai mcq 370]*  
    (a) 3  
    (b) 4  
@@ -10244,7 +12362,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) 6
 
    answer: b — 4  
-   explanation: **Correct answer: (b) 4.** The common textbook/quiz list of indexing methods is: **ordered index, primary index, clustering index and secondary index.**
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 4.** The common textbook/quiz list of indexing methods is: **ordered index, primary index, clustering index and secondary index.**
 
    *Indexing* means building a helper structure that lets the DBMS find records fast. These four methods differ in what the index is built on:
 
@@ -10269,6 +12391,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - A file can have **at most one** primary or clustering index, but **many** secondary indexes.
    - **Multilevel index**: an index on the index, used when the index itself is too big (B/B+ trees are dynamic multilevel indexes).
 
+   </details>
+
 4. **Which of the following is the type of primary index?** *[nipu bhai mcq 370]*  
    (a) Dense Index  
    (b) Spare Index  
@@ -10276,7 +12400,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of the above
 
    answer: c — Both A and B  
-   explanation: **Correct answer: (c) Both A and B.** A primary index can be a **dense index** or a **sparse index**. ("Spare" in option (b) is a misprint of "sparse".)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Both A and B.** A primary index can be a **dense index** or a **sparse index**. ("Spare" in option (b) is a misprint of "sparse".)
 
    A *primary index* is built on the primary key of a file that is stored sorted by that key. Because the data is sorted, it can be built in two ways:
 
@@ -10301,6 +12429,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Number of entries in a sparse primary index = number of data blocks.
    - Dense = more space, faster search; sparse = less space, a little slower, cheaper to maintain on insert/delete.
 
+   </details>
+
 5. **Searches are usually made ___ by sorting the indices.** *[nipu bhai mcq 371]*  
    (a) Slower  
    (b) Dimmer  
@@ -10308,7 +12438,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Stopped
 
    answer: c — Faster  
-   explanation: **Correct answer: (c) Faster.** When index entries are kept in sorted order, the DBMS can use binary search or a tree search instead of checking every entry, so searches become faster.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Faster.** When index entries are kept in sorted order, the DBMS can use binary search or a tree search instead of checking every entry, so searches become faster.
 
    If an index is unsorted, finding a key means checking entries one by one — a *linear search*, which takes about n steps for n entries. If the index is sorted, the DBMS can use *binary search*: look at the middle, throw away the half that cannot contain the key, and repeat. That takes only about log₂ n steps. For 1,000,000 entries that is roughly 20 steps instead of up to 1,000,000. Sorted order also makes **range queries** (e.g., `salary BETWEEN 30000 AND 50000`) easy, because matching keys sit next to each other.
 
@@ -10325,6 +12459,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - B+ tree index → O(log n), keeps keys sorted in leaves, leaves linked for fast range scans.
    - The cost of keeping an index sorted is paid on every INSERT/UPDATE/DELETE.
 
+   </details>
+
 6. **Block size 2048 B, key 12 B, block pointer 8 B. The maximum order p of a B+ tree internal node is** *[Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam Two]*  
    (a) 204  
    (b) 103  
@@ -10332,7 +12468,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) 170
 
    answer: b — 103  
-   explanation: **Correct answer: (b) 103.** An internal node of order p holds p block pointers and p − 1 keys, and all of them must fit in one 2048-byte block, which gives p = 103.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 103.** An internal node of order p holds p block pointers and p − 1 keys, and all of them must fit in one 2048-byte block, which gives p = 103.
 
    The *order* p of a B+ tree internal node is the largest number of child (block) pointers the node can hold. A node with p pointers needs p − 1 keys to separate them. So the space rule is:
 
@@ -10364,6 +12504,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Always take the **floor** of the result.
    - Minimum children of a non-root internal node = ⌈p/2⌉.
 
+   </details>
+
 ## Data Warehousing & Data Mining (4)
 
 1. **Data warehouse provides** *[nipu bhai mcq 374]*  
@@ -10373,7 +12515,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) storage of transactions.
 
    answer: b — storage, functionality responsiveness to queries.  
-   explanation: **Correct answer: (b) storage, functionality responsiveness to queries.** A data warehouse stores large amounts of integrated, historical data and is built to answer analysis queries quickly.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) storage, functionality responsiveness to queries.** A data warehouse stores large amounts of integrated, historical data and is built to answer analysis queries quickly.
 
    A *data warehouse* is a central database that collects data from many operational systems (sales, HR, accounts, etc.), cleans it, and keeps it for years. It is designed for **OLAP** (Online Analytical Processing) — big read-only queries such as "total sales per region per year" — rather than for day-to-day transactions. So what it provides is storage plus fast responses to analytical queries.
 
@@ -10396,6 +12542,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - Data enters a warehouse through **ETL** (Extract, Transform, Load).
    - A small subject-specific warehouse is a **data mart**.
 
+   </details>
+
 2. **Huge collection of data from many sources is called** *[nipu bhai mcq clouditorg exam]*  
    (a) Data Management  
    (b) Data Mining  
@@ -10403,7 +12551,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Both B and C
 
    answer: c — Data Warehouse  
-   explanation: **Correct answer: (c) Data Warehouse.** A data warehouse is a huge, central collection of data gathered and integrated from many different sources.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Data Warehouse.** A data warehouse is a huge, central collection of data gathered and integrated from many different sources.
 
    Organizations have many separate systems — sales, inventory, payroll, websites, flat files. A *data warehouse* pulls data from all of them through an **ETL** process (Extract the data, Transform it into one clean format, Load it), and stores it in one place for analysis. Tools such as OLAP, data mining and reporting then work on top of it.
 
@@ -10424,6 +12576,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - **Data lake** – stores raw data of any format (structured and unstructured).
    - ETL order: Extract → Transform → Load.
 
+   </details>
+
 3. **Used to extract/filter information from data warehouse** *[nipu bhai mcq clouditorg exam]*  
    (a) Data redundancy  
    (b) Data recovery tool  
@@ -10431,7 +12585,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) Both B and C
 
    answer: c — Data mining  
-   explanation: **Correct answer: (c) Data mining.** Data mining is the process of digging through the large data stored in a data warehouse to extract useful patterns and information.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Data mining.** Data mining is the process of digging through the large data stored in a data warehouse to extract useful patterns and information.
 
    *Data mining* uses statistics and machine-learning methods to find hidden, useful knowledge in large data sets — for example, "customers who buy bread often also buy butter". The data warehouse supplies the clean, integrated data; data mining is the tool that pulls information out of it. Data mining is one step in **KDD** (Knowledge Discovery in Databases).
 
@@ -10454,6 +12612,8 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - KDD steps: data cleaning → integration → selection → transformation → **data mining** → pattern evaluation → knowledge presentation.
    - Data mining is also called *knowledge discovery*.
 
+   </details>
+
 4. **Data warehouse is** *[nipu bhai mcq 754]*  
    (a) The actual discovery phase of a knowledge discovery process  
    (b) The stage of selecting the right data for a KDD process  
@@ -10461,7 +12621,11 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    (d) None of these
 
    answer: c — A subject-oriented integrated time variant non-volatile collection of data in support of management  
-   explanation: **Correct answer: (c) A subject-oriented integrated time variant non-volatile collection of data in support of management.** This is Bill Inmon's classic definition of a data warehouse.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) A subject-oriented integrated time variant non-volatile collection of data in support of management.** This is Bill Inmon's classic definition of a data warehouse.
 
    Each word of the definition has a meaning that exams ask about:
 
@@ -10484,3 +12648,5 @@ MCQ **practice questions** for **Database** — with answers and explanations. T
    - **Fact table** holds measures (sales amount); **dimension tables** hold descriptions (time, product, store).
    - Star schema: one fact table with denormalized dimensions; snowflake schema: dimensions normalized further.
    - OLAP operations: roll-up, drill-down, slice, dice, pivot.
+
+   </details>
