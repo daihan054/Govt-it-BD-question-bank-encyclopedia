@@ -1,16 +1,16 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 41 questions
+**Table of Contents** — 9 subtopics · 45 questions
 
-- [Electrical Circuits & Protection Devices (14)](#electrical-circuits--protection-devices-14)
-  - [Circuit Analysis & Theorems (R, I, Norton calculations) (5)](#circuit-analysis--theorems-r-i-norton-calculations-5)
-  - [AC-DC Conversion & Transformers (3)](#ac-dc-conversion--transformers-3)
+- [Electrical Circuits & Protection Devices (16)](#electrical-circuits--protection-devices-16)
+  - [Circuit Analysis & Theorems (R, I, Norton calculations) (6)](#circuit-analysis--theorems-r-i-norton-calculations-6)
+  - [AC-DC Conversion & Transformers (4)](#ac-dc-conversion--transformers-4)
   - [Power Systems & Frequency (3)](#power-systems--frequency-3)
   - [Protection Devices (Fuse, MCB, Relay, Breaker) (2)](#protection-devices-fuse-mcb-relay-breaker-2)
   - [Component Comparison (Battery vs Capacitor) (1)](#component-comparison-battery-vs-capacitor-1)
 - [Transistors (BJT & FET) (9)](#transistors-bjt--fet-9)
-- [Semiconductor Devices & Diodes (5)](#semiconductor-devices--diodes-5)
+- [Semiconductor Devices & Diodes (6)](#semiconductor-devices--diodes-6)
 - [Digital-to-Analog & Analog-to-Digital Converters (DAC/ADC) (4)](#digital-to-analog--analog-to-digital-converters-dacadc-4)
-- [AC Circuits & Power Analysis (2)](#ac-circuits--power-analysis-2)
+- [AC Circuits & Power Analysis (3)](#ac-circuits--power-analysis-3)
 - [Operational Amplifiers (Op-Amp) (2)](#operational-amplifiers-op-amp-2)
 - [Sensor Circuits & Automated Control Systems (2)](#sensor-circuits--automated-control-systems-2)
 - [Circuit Theorems (Thevenin, Norton, Superposition) (2)](#circuit-theorems-thevenin-norton-superposition-2)
@@ -20,9 +20,9 @@
 
 ---
 
-## Electrical Circuits & Protection Devices (14)
+## Electrical Circuits & Protection Devices (16)
 
-### Circuit Analysis & Theorems (R, I, Norton calculations) (5)
+### Circuit Analysis & Theorems (R, I, Norton calculations) (6)
 
 1. **Consider the given multi-loop DC resistive circuit containing a 15 V source and six resistors.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 (i) Calculate the branch current I5. (ii) If the branch current I5 is measured to be 7 A, calculate the corresponding source current I0.
@@ -44,13 +44,21 @@
 
 5. **নিচের সার্কিটের মোট রেজিস্ট্যান্স বের করে, I_3 এর কারেন্ট বের কর।** *[BREB Junior Assistant Manager (ICT) 2021 compact it 949 (ET: N/A)]*
 
-### AC-DC Conversion & Transformers (3)
+6. **Find R_{ab}?** *[BTCL Assistant Manager (Technical) 2021]*
+
+   ![Resistive network between terminals a and b: a 25 ohm resistor in series from terminal a, then a 30 ohm resistor in one branch and a 10 ohm resistor in another, with 5 ohm, 20 ohm and 15 ohm resistors connecting down to terminal b](images/btcl-2021-find-rab-resistive-network.jpg)
+
+### AC-DC Conversion & Transformers (4)
 
 1. **Which Transformer is used in computer?** *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 404 (ET: N/A)]*
 
 2. **What is the name of AC current to DC current?** *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 404 (ET: N/A)]*
 
 3. **How to AC converted into DC?** *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 595 (ET: N/A)]*
+
+4. **The measured equivalent DC Resistance between two line for the HT winding of a 11/0.415kv 200kva, 3\phi, \Delta-Y Conductor distribution Transformer is 6 ohm at 20^0 C. Calculate the DC Resistance of each phase winding in the HT Side of Transformer for 75^0C. Where temperature co efficient \alpha = 0.00393/^0C** *[BTCL Assistant Manager (Technical) 2021]*
+
+   ![Delta connected HT winding of the distribution transformer: three equal phase resistances Ra joined in a triangle, with 6 ohm measured across the two outgoing lines](images/btcl-2021-delta-connected-ht-winding.jpg)
 
 ### Power Systems & Frequency (3)
 
@@ -94,7 +102,7 @@
 
 9. **ইমিটার কারেন্টের মান 1 Amp, কালেক্টর কারেন্ট 0.95 A হলে বেইস (Base) কারেন্টের মান কত? একটি চিত্র দেওয়া ছিল!!** *[BREB Junior Assistant Manager (ICT) 2021 compact it 949 (ET: N/A)]*
 
-## Semiconductor Devices & Diodes (5)
+## Semiconductor Devices & Diodes (6)
 
 1. **Consider a circuit consisting of a 12 V DC source, a 330 Ohm resistor, and two parallel-connected diodes, as shown in the circuit diagram.** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 (i) If the current through the diode branch is I0 = 20 mA, calculate the output voltage V0. (ii) Explain why two diodes are connected in parallel in this circuit.
@@ -117,6 +125,10 @@
 
 5. **How does LED differ from Laser Diod? What are the function of Diode?** *[BTRC Assistant Director (Technical) 2021 compact it 808 (ET: IBA)]*
 
+6. **Sketch the time Variation of output voltage (V_o Vs t) for given input voltage V_i. Assume V_z = 3.** *[BTCL Assistant Manager (Technical) 2021]*
+
+   ![Triangular input waveform Vin swinging between +5 V and -5 V, feeding a circuit with a 5K series resistor, a 10K resistor, a Zener diode and a 10K load across which the output Vo is taken](images/btcl-2021-zener-clipper-circuit-and-input-waveform.jpg)
+
 ## Digital-to-Analog & Analog-to-Digital Converters (DAC/ADC) (4)
 
 1. **You are required to convert a 12-bit digital number to an analogue voltage over the voltage range of 0 to 3.3V with a Digital-to-Analogue Converter (DAC). What is the resolution of the analogue output?** *[Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024 compact it 419 (ET: BIBM)]*
@@ -127,15 +139,21 @@
 
 4. **(ক) A/D Converter দ্বারা কিভাবে একটি Analog signal Digital signal এ রূপান্তরিত করা হয়। ডায়াগ্রাম সহ লিখুন।** *[BPSC Sub-Assistant Engineer (Ministry of Food) 2021 compact it 776 (ET: N/A)]*
 
-## AC Circuits & Power Analysis (2)
+## AC Circuits & Power Analysis (3)
 
 1. **A two-element series circuit has an average power of 940\text{W} and a power factor of 0.707 (leading). Determine the circuit elements if the applied voltage is V = 99\cos(600t + 30^\circ)\text{V}.** *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 compact it 1439 (ET: BUET)]*
 
 2. **RLC সার্কিট কী? বৈদ্যুতিক সার্কিটে ট্রানজিস্টরের ভূমিকা কী?** *[BTRC Sub-Assistant Director (Technical) 2021 compact it 809-810 (ET: IBA)]*
 
+3. **Determine the load impedance Z_L that maximizes the average power drawn from the circuit of Figure.(2). What is the maximum average power?** *[BTCL Assistant Manager (Technical) 2021]*
+
+   ![AC circuit driven by a 10 angle 0 degree volt source with a 4 ohm resistor in series, then a j5 ohm inductor in series with the load Z_L, and an 8 ohm resistor in parallel with a -j6 ohm capacitor across the supply](images/btcl-2021-max-power-transfer-ac-circuit.jpg)
+
 ## Operational Amplifiers (Op-Amp) (2)
 
 1. **Assuming Ideal Op Amps, Find The Voltage Gain V_o/V_i of the following circuit.** *[BTCL Assistant Manager (Technical) 2021 compact it 764 (ET: BUET)]*
+
+   ![Non-inverting operational amplifier circuit: Vin feeds the plus input through a 10K series resistor with a 10K resistor to ground, a 100K feedback resistor runs from the output back to the amplifier, and the output Vo is taken at the right](images/btcl-2021-op-amp-voltage-gain-circuit.jpg)
 
 2. **একটি Operational Amplifier এর প্রধান বৈশিষ্ট কী কী? AC Power কিভাবে DC পাওয়ারে রূপান্তরিত হয়?** *[BTRC Sub-Assistant Director (Technical) 2021 compact it 809 (ET: IBA)]*
 

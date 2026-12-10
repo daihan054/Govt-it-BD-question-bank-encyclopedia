@@ -1,8 +1,8 @@
 <!-- TOC START -->
-**Table of Contents** — 33 subtopics · 568 questions
+**Table of Contents** — 33 subtopics · 570 questions
 
-- [Subnetting & IP Addressing (125)](#subnetting--ip-addressing-125)
-  - [Subnetting & CIDR Calculations (85)](#subnetting--cidr-calculations-85)
+- [Subnetting & IP Addressing (126)](#subnetting--ip-addressing-126)
+  - [Subnetting & CIDR Calculations (86)](#subnetting--cidr-calculations-86)
   - [IP Address Classes & Public/Private Ranges (28)](#ip-address-classes--publicprivate-ranges-28)
   - [IP Addressing Fundamentals & Special Addresses (12)](#ip-addressing-fundamentals--special-addresses-12)
 - [OSI & TCP/IP Reference Model (59)](#osi--tcpip-reference-model-59)
@@ -37,7 +37,7 @@
 - [Network Topologies (15)](#network-topologies-15)
 - [IPv6 Addressing (15)](#ipv6-addressing-15)
 - [Flow Control & Data Link Layer (Stop-and-Wait) (15)](#flow-control--data-link-layer-stop-and-wait-15)
-- [Physical Layer & Optical Fiber (Attenuation & Power Budget) (13)](#physical-layer--optical-fiber-attenuation--power-budget-13)
+- [Physical Layer & Optical Fiber (Attenuation & Power Budget) (14)](#physical-layer--optical-fiber-attenuation--power-budget-14)
 - [Network Services (DHCP, NAT) (11)](#network-services-dhcp-nat-11)
 - [Digital Modulation & Signal Processing (BPSK, QPSK) (11)](#digital-modulation--signal-processing-bpsk-qpsk-11)
 - [Email Architecture & Protocols (SMTP, POP3, IMAP) (10)](#email-architecture--protocols-smtp-pop3-imap-10)
@@ -58,9 +58,9 @@
 
 ---
 
-## Subnetting & IP Addressing (125)
+## Subnetting & IP Addressing (126)
 
-### Subnetting & CIDR Calculations (85)
+### Subnetting & CIDR Calculations (86)
 
 1. **Divide the network 192.168.10.0/24 into four equal-sized subnets and determine the following for each subnet:** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
    - Network address
@@ -277,7 +277,9 @@ a) What will be the subnet mask and how many hosts belongs to every subnet. b) W
 
 84. **A block address is granted to a small organization. If one of the addresses is 205.16.37.39/28, what is the first and last address of the block?** *[Multiple Ministry Assistant Programmer 2017 compact it 1230 (ET: N/A)]*
 
-85. **Given an IP address 10.2.3.20/22, Find out the number of host and subnet mask.** *[BTCL Assistant Manager (Technical) 2017 compact it 1254 (ET: N/A)]*
+85. **Given an IP address 10.2.3.20/22, Find out the number of host and subnet mask.** *[BTCL Assistant Manager (Technical) 2017 compact it 1254 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
+
+86. **Subnet the class C IP address 195.1.1.0 So that you have at least 2 subnets each subnet must have room for 48 hosts. What are the two possible subnet masks?** *[BTCL Assistant Engineer (CSE) 10.01.2017]*
 
 **Briefly explain what is meant by NAT. how can NAT help in IP address depletion?** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 42]]*
 
@@ -1316,7 +1318,7 @@ Output: The recursive function is: F(n) = F(n-1)+F(n-2); with F(0)=0, F(1)=1
 
 15. **Explain IEEE 802.3 frame format.** *[Multiple Ministry Assistant Programmer 2017 compact it 1233 (ET: N/A)]*
 
-## Physical Layer & Optical Fiber (Attenuation & Power Budget) (13)
+## Physical Layer & Optical Fiber (Attenuation & Power Budget) (14)
 
 1. **A fiber optic network is designed using single-mode fiber with an attenuation of 0.35 dB/km. The network includes a splitter with a 14 dB loss as specified in the datasheet. Additionally, there are two mechanical splices (each with 0.1 dB loss) and two connectors (each with 0.75 dB loss). Given the following parameters:**
    * **Transmitter Power: 5 dBm**
@@ -1348,6 +1350,11 @@ Output: The recursive function is: F(n) = F(n-1)+F(n-2); with F(0)=0, F(1)=1
 
 13. **From single mode fiber and multimode fiber which one is suitable for LAN?** *[NWPGCL Assistant Engineer (CSE) 2019 compact it 1153 (ET: RUET)]*
 
+14. **Answer the following:** *[BTCL Assistant Engineer (CSE) 10.01.2017]*
+   (a) The attenuation of a signal is -10dB. What is the final signal power of it was originally 5W?
+   (b) A signal has passed through three cascaded amplifiers, each with a 4dB gain.
+   (c) If the bandwidth of the channel is 5Kbps, how long does it take to send a frame of 100000 bits out of this device?
+
 ## Network Services (DHCP, NAT) (11)
 
 1. **NAT Stands for __________?** *[BARI Assistant Maintenance Engineer 10.05.2024 compact it 1461 (ET: N/A)]*
@@ -1370,7 +1377,7 @@ Output: The recursive function is: F(n) = F(n-1)+F(n-2); with F(0)=0, F(1)=1
 
 10. **DHCP কি? DHCP কিভাবে কাজ করে লিখুন।** *[NWPGCL Assistant Manager(ICT) 2020 compact it 1043 (ET: DPI)]*
 
-11. **Write the disadvantage of manual IP. Name the protocol of dynamic IP assigning. DHCP how works?** *[BTCL Assistant Manager (Technical) 2017 compact it 1255 (ET: N/A)]*
+11. **Write the disadvantage of manual IP. Name the protocol of dynamic IP assigning. DHCP how works?** *[BTCL Assistant Manager (Technical) 2017 compact it 1255 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
 
 ## Digital Modulation & Signal Processing (BPSK, QPSK) (11)
 

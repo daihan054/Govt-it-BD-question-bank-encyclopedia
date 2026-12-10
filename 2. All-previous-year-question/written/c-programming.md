@@ -1,7 +1,7 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 303 questions
+**Table of Contents** — 10 subtopics · 304 questions
 
-- [Basic Programs & Control Statements (135)](#basic-programs--control-statements-135)
+- [Basic Programs & Control Statements (136)](#basic-programs--control-statements-136)
 - [Output Tracing & Control Flow (57)](#output-tracing--control-flow-57)
 - [Recursion & Functions (39)](#recursion--functions-39)
 - [Operators, Data Types & Language Concepts (26)](#operators-data-types--language-concepts-26)
@@ -16,7 +16,7 @@
 
 ---
 
-## Basic Programs & Control Statements (135)
+## Basic Programs & Control Statements (136)
 
 1. **Given the following examples, write a program in C, C++, or Java that takes an array of integers as input and determines whether the array is sorted in ascending order, descending order, or is unordered.** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
     arr[] = {-3, -2, -1, 0, 1, 2} -> Ascending order
@@ -502,15 +502,17 @@ for(a=1; a<=100; a++)
 
 123. **Write a program in C++ to calculate the sum of the series: $1+(1+2)+(1+2+3)+\dots\dots+(1+2+\dots\dots+n)$.** *[Multiple Ministry Assistant Programmer 2017 compact it 1232 (ET: N/A)]*
 
-124. **Write a program to find out the minimum number from a series.** *[BTCL Assistant Manager (Technical) 2017 compact it 1254 (ET: N/A)]*
+124. **Write a program to find out the minimum number from a series.** *[BTCL Assistant Manager (Technical) 2017 compact it 1254 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
 
-125. **Write a C program to reverse an integer number.** *[BCC Assistant Programmer 2017 compact it 1256-1257 (ET: N/A)]*
+125. **Find the smallest and second smallest elements in an array.** *[BTCL Assistant Engineer (CSE) 10.01.2017]*
 
-126. **Write a C program to acending (A-Z) using selection sort.** *[BCC Assistant Programmer 2017 compact it 1257 (ET: N/A)]*
+126. **Write a C program to reverse an integer number.** *[BCC Assistant Programmer 2017 compact it 1256-1257 (ET: N/A)]*
 
-127. **Write a structured program to display Fibonacci series up to 100 Numbers.** *[Bangladesh Bank Assistant Programmer 2016 compact it 1265 (ET: N/A)]*
+127. **Write a C program to acending (A-Z) using selection sort.** *[BCC Assistant Programmer 2017 compact it 1257 (ET: N/A)]*
 
-128. **Write a program in any language to find out maximum among three numbers.** *[DESCO Assistant Engineer (CSE) 2016 compact it 1267 (ET: N/A)]*
+128. **Write a structured program to display Fibonacci series up to 100 Numbers.** *[Bangladesh Bank Assistant Programmer 2016 compact it 1265 (ET: N/A)]*
+
+129. **Write a program in any language to find out maximum among three numbers.** *[DESCO Assistant Engineer (CSE) 2016 compact it 1267 (ET: N/A)]*
 
 **Write a program to find the summation and average of an integer and float number.** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 25 April, 2025 Exam Taker: BPSC; Lab [bitbox it book 43]]*
 
@@ -1155,7 +1157,7 @@ printf("%d",i);
 return 0;
 ```
 
-52. **Find the output of a program.** *[BTCL Assistant Manager (Technical) 2017 compact it 1255 (ET: N/A)]*
+52. **Find the output of a program.** *[BTCL Assistant Manager (Technical) 2017 compact it 1255 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
 ```c
 #include<stdio.h>
 #define N 7

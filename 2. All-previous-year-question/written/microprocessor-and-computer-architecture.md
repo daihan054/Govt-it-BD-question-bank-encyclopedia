@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 11 subtopics · 143 questions
+**Table of Contents** — 11 subtopics · 144 questions
 
 - [Microprocessor Architecture & Functions (38)](#microprocessor-architecture--functions-38)
   - [Microprocessor vs Microcontroller (6)](#microprocessor-vs-microcontroller-6)
@@ -16,7 +16,7 @@
 - [RAID Architecture & Storage (16)](#raid-architecture--storage-16)
 - [Cache Memory (15)](#cache-memory-15)
 - [Secondary Storage (HDD vs SSD) (10)](#secondary-storage-hdd-vs-ssd-10)
-- [Instruction Pipelining & Hazards (9)](#instruction-pipelining--hazards-9)
+- [Instruction Pipelining & Hazards (10)](#instruction-pipelining--hazards-10)
 - [Assembly Language & Addressing Modes (8)](#assembly-language--addressing-modes-8)
 - [CPU Performance & Instruction Cycle (8)](#cpu-performance--instruction-cycle-8)
 - [Multi-Core & Multi-Threading (5)](#multi-core--multi-threading-5)
@@ -126,6 +126,14 @@
 ### 8086/8088 Architecture (2)
 
 1. **8086 microprocessor সম্বলিত একটি ডায়াগ্রাম বা ফিগার হতে ২টি পার্ট এর নাম উল্লেখ কর?** *[BTCL Junior Assistant Manager 2022 compact it 640 (ET: BUET)]*
+
+   ![Block diagram of the 8086 microprocessor split into the Execution Unit on the left and the Bus Interface Unit on the right; Part-A marks the general purpose, pointer and index register block, Part-B marks the segment and instruction pointer register block, and Part-C marks the ALU feeding the flags](images/btcl-2022-8086-architecture-part-abc.jpg)
+
+   | প্রশ্নঃ | |
+   |---|---|
+   | Part-A? | |
+   | Part-B? | |
+   | Part-C? | |
 
 2. **What are the difference between 8086 and 8088 microprocessors? Mention the flags of 8086 micriprocessor.** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1273-1275 (ET: N/A)]*
 
@@ -280,7 +288,7 @@
 
 10. **(i) Optical disk কীভাবে data Read/Write করে বর্ণনা করুন।** *[BPSC Assistant Network Engineer 2020 compact it 951 (ET: N/A)], [BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1019 (ET: N/A)]*
 
-## Instruction Pipelining & Hazards (9)
+## Instruction Pipelining & Hazards (10)
 
 1. Why do modern processor designs favor a multi-stage pipelined approach over a single-cycle implementation? [SO IT 25-07-2026]
 
@@ -300,9 +308,11 @@
 
 7. **“Pentium processor has a superscalar architecture.” Explain the meaning of statement.** *[Multiple Ministry Assistant Programmer 2017 compact it 1233 (ET: N/A)]*
 
-8. **Using pipeline calculate the value of fetch and execution cycle.** *[BTCL Assistant Manager (Technical) 2017 compact it 1255 (ET: N/A)]*
+8. **Using pipeline calculate the value of fetch and execution cycle.** *[BTCL Assistant Manager (Technical) 2017 compact it 1255 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
 
-9. **What is pipelining? What is opcode and operand in machine code? Explain snooping cache.** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1277 (ET: N/A)]*
+9. **What is pipelining? Explain execution stages?** *[BTCL Assistant Engineer (CSE) 10.01.2017]*
+
+10. **What is pipelining? What is opcode and operand in machine code? Explain snooping cache.** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1277 (ET: N/A)]*
 
 ## Assembly Language & Addressing Modes (8)
 

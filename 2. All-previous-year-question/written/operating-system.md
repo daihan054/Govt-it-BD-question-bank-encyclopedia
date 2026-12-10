@@ -163,7 +163,7 @@
    (iii) None other then the other users can read the file.
    Write a shell command based on those conditions.
 
-53. **Linux Command:** *[BTCL Assistant Manager (Technical) 2017 compact it 1255-1256 (ET: N/A)]*
+53. **Linux Command:** *[BTCL Assistant Manager (Technical) 2017 compact it 1255-1256 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
    i) passwd
    ii) cat>file.txt
    iii) telnet

@@ -1,8 +1,8 @@
 <!-- TOC START -->
-**Table of Contents** — 20 subtopics · 315 questions
+**Table of Contents** — 20 subtopics · 319 questions
 
-- [SQL Queries (99)](#sql-queries-99)
-  - [SQL Query Writing Practice (85)](#sql-query-writing-practice-85)
+- [SQL Queries (103)](#sql-queries-103)
+  - [SQL Query Writing Practice (89)](#sql-query-writing-practice-89)
   - [SQL Output Analysis & Query Tracing (8)](#sql-output-analysis--query-tracing-8)
   - [Views, DDL & Relational Algebra Concepts (6)](#views-ddl--relational-algebra-concepts-6)
 - [Keys in DBMS (34)](#keys-in-dbms-34)
@@ -35,9 +35,9 @@
 
 ---
 
-## SQL Queries (99)
+## SQL Queries (103)
 
-### SQL Query Writing Practice (85)
+### SQL Query Writing Practice (89)
 
 1. **Write an SQL query to retrieve employees whose salary is greater than the average salary of their respective department from an employees table (Columns: employee_id, name, salary, department).** *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
@@ -400,19 +400,30 @@ Product(pid, name, price, category, maker_cid) Purchase(buyer-ssn, seller-ssn, s
 
 80. **What is the SQL query for showing only the duplicate lists in student (id, name, gpa) table?** *[Agrani Bank Ltd. Officer (ICT) 2017 compact it 1223 (ET: N/A)]*
 
-81. **Given a database table with some column** *[BTCL Assistant Manager (Technical) 2017 compact it 1256 (ET: N/A)]*
+81. **Given a database table with some column** *[BTCL Assistant Manager (Technical) 2017 compact it 1256 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
    a. find out the min salary from table
    b. find out a matched string
 
-82. **Probably a SQL query** *[BTCL Assistant Manager (Technical) 2017 compact it 1256 (ET: N/A)]*
+82. **Probably a SQL query** *[BTCL Assistant Manager (Technical) 2017 compact it 1256 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
    (a) Show the branch name with the minimum balance
    (b) Select all dept_name, roll from Student
 
-83. **Write a SQL query to get second highest salary from Employee table.** *[BCC Assistant Programmer 2017 compact it 1257 (ET: N/A)]*
+83. **Salesperson (ID, Name, Age, Salary), Customer (ID, Name, City, Industry, Type), Orders (Number, order_date, cust_id, salesperson_id, Amount). Given table above find the following:** *[BTCL Assistant Engineer (CSE) 10.01.2017]*
+   a) The names of all salespeople that have an order with Samsonic.
+   b) The names of all salespeople that do not have any order with Samsonic.
+   c) The name of all salespeople that have 2 or more orders.
 
-84. **Which modifier should be used to remove duplicate rows in SQL query?** *[DESCO Assistant Engineer (CSE) 2016 compact it 1266 (ET: N/A)]*
+84. **What is query to display even rows from the employees table?** *[BTCL Assistant Engineer (CSE) 10.01.2017]*
 
-85. **Given a table Sales (sales_id, salesman, region, sales_amount, sales_date), Write an SQL query to: Display sales_id, region, and MAX(sales_amount), Where the average sales_amount > 50000 and each region has at least 5 sales.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 226]]*
+85. **How to get distinct records from the employees table without using distinct keyword.** *[BTCL Assistant Engineer (CSE) 10.01.2017]*
+
+86. **Write an SQL query to print the name of employees having the highest salary in each department.** *[BTCL Assistant Engineer (CSE) 10.01.2017]*
+
+87. **Write a SQL query to get second highest salary from Employee table.** *[BCC Assistant Programmer 2017 compact it 1257 (ET: N/A)]*
+
+88. **Which modifier should be used to remove duplicate rows in SQL query?** *[DESCO Assistant Engineer (CSE) 2016 compact it 1266 (ET: N/A)]*
+
+89. **Given a table Sales (sales_id, salesman, region, sales_amount, sales_date), Write an SQL query to: Display sales_id, region, and MAX(sales_amount), Where the average sales_amount > 50000 and each region has at least 5 sales.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 226]]*
 
 ### SQL Output Analysis & Query Tracing (8)
 
