@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 11 subtopics · 143 questions
+**Table of Contents** — 11 subtopics · 144 questions
 
 - [Microprocessor Architecture & Functions (38)](#microprocessor-architecture--functions-38)
   - [Microprocessor vs Microcontroller (6)](#microprocessor-vs-microcontroller-6)
@@ -16,7 +16,7 @@
 - [RAID Architecture & Storage (16)](#raid-architecture--storage-16)
 - [Cache Memory (15)](#cache-memory-15)
 - [Secondary Storage (HDD vs SSD) (10)](#secondary-storage-hdd-vs-ssd-10)
-- [Instruction Pipelining & Hazards (9)](#instruction-pipelining--hazards-9)
+- [Instruction Pipelining & Hazards (10)](#instruction-pipelining--hazards-10)
 - [Assembly Language & Addressing Modes (8)](#assembly-language--addressing-modes-8)
 - [CPU Performance & Instruction Cycle (8)](#cpu-performance--instruction-cycle-8)
 - [Multi-Core & Multi-Threading (5)](#multi-core--multi-threading-5)
@@ -2167,53 +2167,67 @@ Answer: What SPI is
 
 ### 8086/8088 Architecture (2)
 
-1. **8086 microprocessor সম্বলিত একটি ডায়াগ্রাম বা ফিগার হতে ২টি পার্ট এর নাম উল্লেখ কর?** *[BTCL Junior Assistant Manager 2022 compact it 640 (ET: BUET)]*
+1. **8086 microprocessor সম্বলিত একটি ডায়াগ্রাম বা ফিগার হতে ২টি পার্ট এর নাম উল্লেখ কর?** *[BTCL Junior Assistant Manager 2022 compact it 640 (ET: BUET)]*
 
-Answer: (Answered in English, as required for IT topics.) The 8086 architecture is divided into `two independent units`. Naming these two parts is what the question asks for.
+   ![Block diagram of the 8086 microprocessor split into the Execution Unit on the left and the Bus Interface Unit on the right; Part-A marks the general purpose, pointer and index register block, Part-B marks the segment and instruction pointer register block, and Part-C marks the ALU feeding the flags](images/btcl-2022-8086-architecture-part-abc.jpg)
 
-    The two main parts
+   | প্রশ্নঃ | |
+   |---|---|
+   | Part-A? | |
+   | Part-B? | |
+   | Part-C? | |
+
+   *The printed figure marks three blocks with arrows and asks you to name them.*
+
+Answer: (Answered in English, as required for IT topics.) The figure is the standard 8086 block diagram, split down the middle into the `Execution Unit (EU)` on the left and the `Bus Interface Unit (BIU)` on the right. The three marked blocks are:
+
+    The three parts
     ```
-       1. BIU  -  Bus Interface Unit
-       2. EU   -  Execution Unit
+       Part-A  =  General Purpose Registers of the Execution Unit
+                  (AX, BX, CX, DX  +  SP, BP  +  SI, DI)
+
+       Part-B  =  Segment Registers + Instruction Pointer of the Bus Interface Unit
+                  (CS, DS, SS, ES  +  IP)
+
+       Part-C  =  ALU  -  the 16-bit Arithmetic Logic Unit of the Execution Unit
+                  (the trapezoid that feeds the Flag register)
     ```
 
+    How to identify each one on the diagram
+    - `Part-A` is the tall stack of eight boxes on the left, grouped by the labels `Data Register`, `Pointer Register` and `Index Register`. Those are the 8086's general purpose registers. `AX, BX, CX, DX` hold data (each can also be used as two 8-bit halves such as `AH` and `AL`); `SP` and `BP` point into the stack; `SI` and `DI` are used as source and destination pointers in string operations.
+    - `Part-B` is the stack of five boxes on the right, inside the BIU. Four of them are the `segment registers` — `CS` (code), `DS` (data), `SS` (stack) and `ES` (extra) — and the fifth is the `IP` (instruction pointer), which holds the offset of the next instruction.
+    - `Part-C` is the trapezoid shape sitting below the temporary registers, with an arrow running from it down to the `Flags` box. A trapezoid is the standard symbol for an `ALU`, and the fact that it drives the flags confirms it: every arithmetic or logic result sets the carry, zero, sign, parity, overflow and auxiliary-carry flags.
+
+    The two halves the figure is divided into
     ```
        +--------------------------------------------------+
        |                    8086 CPU                      |
        |                                                  |
-       |   BUS INTERFACE UNIT (BIU)                       |
-       |   +------------------------------------------+   |
-       |   | Segment registers : CS  DS  SS  ES       |   |
-       |   | Instruction Pointer (IP)                 |   |
-       |   | Address adder (segment x 16 + offset)    |   |
-       |   | 6-byte instruction QUEUE                 |   |
-       |   +------------------------------------------+   |
-       |                    |                             |
-       |         instruction queue passes bytes down      |
-       |                    v                             |
-       |   EXECUTION UNIT (EU)                            |
-       |   +------------------------------------------+   |
-       |   | General registers : AX BX CX DX          |   |
-       |   | Pointer / index   : SP BP SI DI          |   |
-       |   | ALU (16-bit)                             |   |
-       |   | Flag register                            |   |
-       |   | Control unit / instruction decoder        |   |
-       |   +------------------------------------------+   |
+       |   EXECUTION UNIT (EU)        |  BUS INTERFACE UNIT (BIU)
+       |   +----------------------+   |  +----------------------+
+       |   | AX BX CX DX  <- Part-A|  |  | CS DS SS ES  <- Part-B|
+       |   | SP BP SI DI          |   |  | IP                   |
+       |   | Temporary registers  |   |  | Address adder        |
+       |   | ALU   <- Part-C      |   |  | 6-byte instruction   |
+       |   | Flags                |   |  |   QUEUE              |
+       |   | Control unit/decoder |   |  | Bus control logic    |
+       |   +----------------------+   |  +----------------------+
+       |        (no outside bus)      |     drives the external bus
        +--------------------------------------------------+
     ```
 
-    Bus Interface Unit (BIU)
-    - Handles all communication with memory and I/O — it drives the address, data and control buses.
-    - Contains the four `segment registers` (CS, DS, SS, ES) and the `instruction pointer (IP)`.
+    Bus Interface Unit (BIU) — the right half
+    - Handles all communication with memory and I/O: it drives the address, data and control buses.
+    - Holds the four `segment registers` and the `instruction pointer` (`Part-B`).
     - Calculates the 20-bit physical address:
     ```
        Physical address = segment register x 16 + offset
     ```
-    - Holds a `6-byte instruction queue`. While the EU is busy executing, the BIU fetches the next instructions in advance and fills this queue. This is `pipelining`, and it is the main reason the 8086 was faster than the 8085.
+    - Holds a `6-byte instruction queue`. While the EU is busy, the BIU fetches the next instructions in advance and fills this queue. This is `pipelining`, and it is the main reason the 8086 is faster than the 8085.
 
-    Execution Unit (EU)
-    - Takes instructions from the queue, decodes them and executes them.
-    - Contains the four general-purpose registers `AX, BX, CX, DX`, the pointer and index registers `SP, BP, SI, DI`, the `16-bit ALU`, the `flag register` and the control unit.
+    Execution Unit (EU) — the left half
+    - Takes instructions out of the queue, decodes them and executes them.
+    - Holds the general purpose registers (`Part-A`), the temporary registers, the 16-bit `ALU` (`Part-C`), the `flag register` and the control unit.
     - It has no connection to the outside buses at all; whenever it needs data it asks the BIU.
 
     Why the split matters
@@ -2226,12 +2240,10 @@ Answer: (Answered in English, as required for IT topics.) The 8086 architecture 
     ```
     - The queue is flushed whenever a jump, call or interrupt changes the flow, because the prefetched bytes are then no longer the right ones.
 
-    - Short answer for the exam: the two parts are the `Bus Interface Unit (BIU)` and the `Execution Unit (EU)`.
-
-   8086-এর অভ্যন্তরীণ গঠন
-   ![The internal architecture of the Intel 8086 microprocessor, divided into the Bus Interface Unit with its segment registers and instruction queue, and the Execution Unit with the ALU, general registers and flag register](images/8086-architecture-gfg.jpg)
-
-   *8086-এর দুটি প্রধান অংশ — **BIU (Bus Interface Unit)**: মেমরি থেকে নির্দেশ ও ডেটা আনে, সেগমেন্ট রেজিস্টার ও ৬ বাইটের instruction queue রাখে; এবং **EU (Execution Unit)**: নির্দেশ ডিকোড করে ALU দিয়ে চালায়। দুটি অংশ একসঙ্গে কাজ করে বলেই 8086-এ **pipelining** সম্ভব হয়। (Diagram: GeeksforGeeks, "Architecture of 8086".)*
+    Points to note
+    - If the question only asks for **two** parts of the 8086, the answer is the `Bus Interface Unit (BIU)` and the `Execution Unit (EU)` — those are the two units the whole architecture is divided into.
+    - A quick way to tell the two register groups apart: `AX BX CX DX SP BP SI DI` are **general purpose** and live in the EU; `CS DS SS ES IP` are **segment/pointer** registers and live in the BIU.
+    - The trapezoid symbol always means an ALU in a CPU block diagram, so `Part-C` can be identified from its shape alone.
 
 2. **What are the difference between 8086 and 8088 microprocessors? Mention the flags of 8086 micriprocessor.** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1273-1275 (ET: N/A)]*
 
@@ -5790,7 +5802,7 @@ Answer: (Answered in English, as required for IT topics.) An `optical disc` — 
 
     - Advantages: cheap to duplicate, removable, immune to magnetic fields, and long-lived if stored properly. Disadvantages: slow (1-22 MB/s), small capacity by modern standards, and easily damaged by scratches — which is why optical media has largely been replaced by pen drives and cloud storage.
 
-## Instruction Pipelining & Hazards (9)
+## Instruction Pipelining & Hazards (10)
 
 1. **Why do modern processor designs favor a multi-stage pipelined approach over a single-cycle implementation?** [SO IT 25-07-2026]
 
@@ -6339,7 +6351,7 @@ Answer: A `superscalar` processor can `issue and execute more than one instructi
 
    *A plain pipeline completes **one** instruction per cycle. A **superscalar** processor has several pipelines side by side and issues more than one instruction per cycle — which is what the Pentium introduced with its U and V pipes. (Diagram: GeeksforGeeks, "Instruction Pipelining".)*
 
-8. **Using pipeline calculate the value of fetch and execution cycle.** *[BTCL Assistant Manager (Technical) 2017 compact it 1255 (ET: N/A)]*
+8. **Using pipeline calculate the value of fetch and execution cycle.** *[BTCL Assistant Manager (Technical) 2017 compact it 1255 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
 
 Answer: The question gives no specific timings, so the standard pipeline formulas are derived and applied to a worked example. The method is what carries the marks.
 
@@ -6437,7 +6449,65 @@ Answer: The question gives no specific timings, so the standard pipeline formula
    ```
    - Points worth stating: pipelining improves `throughput`, not the latency of any single instruction. The ideal speed-up equals the number of stages, and it is approached only when `n >> k` and there are no hazards. <!-- verify -->
 
-9. **What is pipelining? What is opcode and operand in machine code? Explain snooping cache.** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1277 (ET: N/A)]*
+9. **What is pipelining? Explain execution stages?** *[BTCL Assistant Engineer (CSE) 10.01.2017]*
+
+Answer: `Pipelining` is a technique where a processor splits instruction processing into several small stages and works on a different instruction in each stage at the same time, so a new instruction finishes almost every clock cycle instead of every few cycles.
+
+   The idea in one picture
+   - Think of a laundry. One person can wash, then dry, then fold one load before starting the next — or four people can keep the washer, dryer, folding table and cupboard all busy at once. The second way finishes far more loads per hour even though each single load still takes the same time. A pipelined CPU works exactly like that.
+
+   The five classic execution stages (RISC / DLX style)
+   ```
+      1. IF   Instruction Fetch   - read the instruction from memory at the address in the PC
+      2. ID   Instruction Decode  - work out what the instruction is and read its registers
+      3. EX   Execute             - the ALU does the arithmetic, logic or address calculation
+      4. MEM  Memory Access       - load from or store to data memory (only if needed)
+      5. WB   Write Back          - write the result into the destination register
+   ```
+
+   How the stages overlap
+   ```
+      cycle ->   1    2    3    4    5    6    7    8    9
+      I1        IF   ID   EX   MEM  WB
+      I2             IF   ID   EX   MEM  WB
+      I3                  IF   ID   EX   MEM  WB
+      I4                       IF   ID   EX   MEM  WB
+      I5                            IF   ID   EX   MEM  WB
+   ```
+   - After the pipeline is full (cycle 5), **one instruction completes in every cycle**.
+   - Each instruction still takes 5 cycles from start to finish — that is its `latency`. What pipelining improves is `throughput`, the number of instructions finished per unit of time.
+
+   The speed-up
+   ```
+      Without pipelining : n instructions x k stages  = n x k cycles
+      With pipelining    : k + (n - 1) cycles
+
+      Example : k = 5 stages , n = 100 instructions
+
+         without : 100 x 5 = 500 cycles
+         with    : 5 + 99  = 104 cycles
+
+         speed-up = 500 / 104 = 4.8 times     (ideal limit is k = 5)
+   ```
+
+   The 8086's two-stage version
+   - The 8086 uses a simpler form of the same idea. Its `Bus Interface Unit` fetches the next instructions into a 6-byte queue while its `Execution Unit` executes the current one, so fetch and execute overlap.
+
+   What can go wrong — pipeline hazards
+
+   | Hazard | What causes it | Usual fix |
+   |---|---|---|
+   | `Structural` | two stages want the same hardware in the same cycle (for example one memory port for both IF and MEM) | separate instruction and data caches |
+   | `Data` | an instruction needs a result that an earlier instruction has not written back yet | `forwarding` (send the ALU result straight to the next stage), or stall |
+   | `Control` | a branch changes the flow, so the instructions already fetched are the wrong ones | `branch prediction`, then flush the pipeline if the guess was wrong |
+
+   Points to note
+   - Pipelining **does not** make one instruction faster; it makes the processor finish more instructions per second. Saying "pipelining reduces the execution time of an instruction" is the most common wrong answer.
+   - The maximum ideal speed-up equals the number of stages, but hazards, stalls and pipeline filling mean the real figure is always lower.
+   - The clock period is set by the **slowest** stage, so the stages should be made as equal in length as possible.
+   - More stages (a `superpipeline`) allow a higher clock speed but make a mispredicted branch more expensive, because more wrongly fetched instructions must be thrown away.
+
+10. **What is pipelining? What is opcode and operand in machine code? Explain snooping cache.** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1277 (ET: N/A)]*
 
 Answer: What pipelining is
    - `Pipelining` divides the execution of an instruction into stages, and overlaps consecutive instructions so that a different instruction occupies each stage at the same time. One instruction then `completes` every clock cycle, even though each takes several cycles to pass through.
