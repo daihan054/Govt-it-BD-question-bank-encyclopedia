@@ -19,7 +19,11 @@ MCQ **practice questions** for **Cloud Computing** — with answers and explanat
    (d) To complicate IT management
 
    answer: b — To reduce the number of physical servers required  
-   explanation: **Correct answer: (b) To reduce the number of physical servers required.** Virtualization lets one physical server run many *virtual machines*, so a company needs fewer real servers.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) To reduce the number of physical servers required.** Virtualization lets one physical server run many *virtual machines*, so a company needs fewer real servers.
 
    **Why this is right:** *Virtualization* means using software to create virtual (not physical) versions of computers, storage or networks. A *virtual machine (VM)* is a software computer that has its own operating system and apps. A thin software layer called a *hypervisor* splits one physical server's CPU, memory and storage among several VMs. Before virtualization, most servers ran one app each and sat mostly idle. With virtualization, ten lightly used servers can become ten VMs on one or two machines. This is called *server consolidation*. It saves money on hardware, power, cooling and space, and it uses the hardware much better.
 
@@ -36,6 +40,8 @@ MCQ **practice questions** for **Cloud Computing** — with answers and explanat
    - Types of virtualization: server, storage, network, desktop, application, data.
    - Virtualization is the base technology that makes cloud computing (IaaS such as AWS EC2) possible.
 
+   </details>
+
 2. **In virtualization, what does a hypervisor do?** *[nipu bhai mcq 589]*  
    (a) Acts as a physical server for virtual machines  
    (b) Manages network traffic exclusively  
@@ -43,7 +49,11 @@ MCQ **practice questions** for **Cloud Computing** — with answers and explanat
    (d) Manages and creates virtual machines
 
    answer: d — Manages and creates virtual machines  
-   explanation: **Correct answer: (d) Manages and creates virtual machines.** A hypervisor is the software layer that creates, runs and controls virtual machines on a physical computer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Manages and creates virtual machines.** A hypervisor is the software layer that creates, runs and controls virtual machines on a physical computer.
 
    **Why this is right:** A *hypervisor*, also called a *Virtual Machine Monitor (VMM)*, sits between the physical hardware and the *virtual machines (VMs)*. Each VM is a software computer with its own guest operating system. The hypervisor gives each VM a share of the real CPU, memory, storage and network. It keeps every VM *isolated*, so a crash in one VM does not affect the others. When a guest OS asks for hardware, the hypervisor catches the request and maps it to the real hardware.
 
@@ -68,6 +78,8 @@ MCQ **practice questions** for **Cloud Computing** — with answers and explanat
    - The OS inside a VM is the *guest OS*; the real machine is the *host*.
    - Three modules in the hypervisor reference model: *dispatcher*, *allocator*, *interpreter*.
 
+   </details>
+
 ## Cloud Computing Fundamentals (1)
 
 1. **Cloud computing primarily enables users to:** *[nipu bhai mcq 589]*  
@@ -77,7 +89,11 @@ MCQ **practice questions** for **Cloud Computing** — with answers and explanat
    (d) Increase data processing time
 
    answer: b — Access computing resources over the internet  
-   explanation: **Correct answer: (b) Access computing resources over the internet.** Cloud computing means using servers, storage, databases and software that live in a provider's data center, reached over the internet and paid for as you use them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Access computing resources over the internet.** Cloud computing means using servers, storage, databases and software that live in a provider's data center, reached over the internet and paid for as you use them.
 
    **Why this is right:** In cloud computing you do not buy and run your own hardware. A cloud provider (such as AWS, Microsoft Azure or Google Cloud) owns the machines. You get *on-demand* access, which means you can take more resources or give them back at any time, and you pay only for what you use. Gmail, Google Drive and Dropbox are everyday examples.
 
@@ -97,3 +113,5 @@ MCQ **practice questions** for **Cloud Computing** — with answers and explanat
    - Deployment models: **public, private, hybrid, community** (multi-cloud is also used).
    - NIST's five essential characteristics: on-demand self-service, broad network access, resource pooling, rapid elasticity, measured service (pay-as-you-go).
    - Virtualization is the core technology behind the cloud.
+
+   </details>
