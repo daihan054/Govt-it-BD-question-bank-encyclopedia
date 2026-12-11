@@ -30,7 +30,11 @@
     ঘ) 180^{\circ}
 
    answer: গ — 120^{\circ}  
-   explanation: **Correct answer: (গ) 120°.** A balanced 3-phase system has three equal voltages, and each one is shifted from the next by $360^\circ / 3 = 120^\circ$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) 120°.** A balanced 3-phase system has three equal voltages, and each one is shifted from the next by $360^\circ / 3 = 120^\circ$.
 
    A *3-phase system* is an AC supply that uses three separate alternating voltages instead of one. The generator has three coils placed $120^\circ$ apart around the machine. As the rotor turns, each coil reaches its peak one third of a cycle after the coil before it. So phase R peaks first, phase Y peaks $120^\circ$ later and phase B peaks another $120^\circ$ later. Because the shifts are equal, the three voltages add up to zero at every instant when the load is balanced.
 
@@ -49,6 +53,8 @@
    - 3-phase power: $P = \sqrt{3}\,V_L I_L \cos\phi$.
    - Standard phase sequence: R-Y-B (or A-B-C).
 
+   </details>
+
 2. **Which device is used to protect an electrical circuit from excessive current?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 802]*  
    (a) Circuit Breaker  
    (b) Fuse  
@@ -56,7 +62,11 @@
    (d) Resistor
 
    answer: a — Circuit Breaker  
-   explanation: **Correct answer: (a) Circuit Breaker.** A circuit breaker is an automatic switch that opens the circuit when the current goes above a safe limit, so it protects the circuit from excessive current.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Circuit Breaker.** A circuit breaker is an automatic switch that opens the circuit when the current goes above a safe limit, so it protects the circuit from excessive current.
 
    *Overcurrent* means a current larger than the circuit is designed to carry. It heats the wires and can start a fire or damage equipment. A circuit breaker senses this extra current. In a common breaker such as an MCB (miniature circuit breaker), a heated bimetal strip handles slow overloads and an electromagnet handles sudden short circuits. Either one trips a spring-loaded switch, which opens the contacts and stops the current. Once the fault is fixed, you reset the breaker by pushing its lever back, so it can be used again and again.
 
@@ -80,6 +90,8 @@
    - Fuses and breakers are both connected in **series** with the load, on the live (phase) wire.
    - MCB: thermal trip for overload, magnetic trip for short circuit.
 
+   </details>
+
 3. **Which instrument is used to measure the insulation resistance of an electrical circuit?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 802]*  
    (a) Fault Tester  
    (b) Megger  
@@ -87,7 +99,11 @@
    (d) Wattmeter
 
    answer: b — Megger  
-   explanation: **Correct answer: (b) Megger.** A megger is an insulation resistance tester. It applies a high DC voltage (for example 500 V or 1000 V) and reads the resistance in megaohms (MΩ).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Megger.** A megger is an insulation resistance tester. It applies a high DC voltage (for example 500 V or 1000 V) and reads the resistance in megaohms (MΩ).
 
    *Insulation resistance* is the resistance of the insulating material between a conductor and earth, or between two conductors. Good insulation has a very high resistance, usually many megaohms. If the insulation is damp or damaged, this value drops and current can leak, which is unsafe. An ordinary meter uses a small battery voltage, which is too low to show such weak points. The megger uses a high test voltage, so it shows how the insulation behaves under real working stress. The name comes from "meg-ohm meter".
 
@@ -108,6 +124,8 @@
    | Ohmmeter | Ordinary resistance |
    | Galvanometer | Very small currents |
 
+   </details>
+
 4. **DC current invented by ______.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
    (a) Edison  
    (b) William Stanley Jr  
@@ -115,7 +133,11 @@
    (d) Westinghouse
 
    answer: a — Edison  
-   explanation: **Correct answer: (a) Edison.** Thomas Edison built and promoted the first direct-current (DC) power system for lighting cities, so exams credit him with DC.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Edison.** Thomas Edison built and promoted the first direct-current (DC) power system for lighting cities, so exams credit him with DC.
 
    *Direct current (DC)* flows in one direction only, like the current from a battery. In 1882 Edison opened the Pearl Street Station in New York, which supplied DC power to nearby customers. DC had one big problem: its voltage could not be raised or lowered easily, so it could not travel far without heavy losses. This led to the "War of the Currents" between Edison's DC and the AC (alternating current) system backed by Nikola Tesla and George Westinghouse. AC won for long-distance transmission because transformers can change its voltage.
 
@@ -131,6 +153,8 @@
    - Unit of current, ampere, is named after André-Marie Ampère.
    - Bangladesh supply: AC, 50 Hz, 230 V single phase / 400 V three phase.
 
+   </details>
+
 5. **The rating of fuse is expressed as ______** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) Ampere-hours  
    (খ) Ampere-volts  
@@ -138,7 +162,11 @@
    (ঘ) Amperes
 
    answer: ঘ — Amperes  
-   explanation: **Correct answer: (ঘ) Amperes.** A fuse is rated by the current it can carry safely without melting, so its rating is given in amperes (A).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Amperes.** A fuse is rated by the current it can carry safely without melting, so its rating is given in amperes (A).
 
    A fuse protects a circuit from overcurrent. What matters for a fuse is the current through it, because the current heats the fuse wire. So we write "5 A fuse", "10 A fuse" and so on. A 10 A fuse carries up to 10 A continuously; above that it heats up and melts after some time, which depends on how large the overload is.
 
@@ -160,6 +188,8 @@
    - *Fusing factor* = minimum fusing current ÷ rated current, always greater than 1.
    - Fuse wire needs a low melting point and low resistance.
 
+   </details>
+
 6. **পাওয়ার ফ্যাক্টর কি?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) ভোল্টেজ এবং কারেন্টের কৌণিক পার্থক্যের কোসাইন  
    b) ভোল্টেজ এবং কারেন্টের অনুপাত  
@@ -167,7 +197,11 @@
    d) উপরে কোনটিই না।
 
    answer: a — ভোল্টেজ এবং কারেন্টের কৌণিক পার্থক্যের কোসাইন  
-   explanation: **Correct answer: (a)** – power factor is the cosine of the angle between voltage and current, $\text{PF} = \cos\phi$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a)** – power factor is the cosine of the angle between voltage and current, $\text{PF} = \cos\phi$.
 
    In an AC circuit the current does not always peak at the same moment as the voltage. The angle between them is called the *phase angle* $\phi$. Only part of the supplied power does useful work. That useful part is the *real power* $P = VI\cos\phi$, in watts. The product $VI$ is the *apparent power* $S$, in volt-amperes. So
 
@@ -189,6 +223,8 @@
    - $S^2 = P^2 + Q^2$; units W, VAR, VA.
    - Low PF is improved by connecting **capacitors in parallel** (or a synchronous condenser).
 
+   </details>
+
 7. **Condition of electricity transmission is-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)]*  
    (ক) high voltage transmission  
    (খ) using heavy wire  
@@ -196,7 +232,11 @@
    (ঘ) using bundled conductor
 
    answer: ক — high voltage transmission  
-   explanation: **Correct answer: (ক) high voltage transmission.** Sending power at high voltage keeps the current small, which keeps the $I^2R$ loss in the line small.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) high voltage transmission.** Sending power at high voltage keeps the current small, which keeps the $I^2R$ loss in the line small.
 
    The power sent is $P = VI$. For a fixed power, if the voltage goes up, the current goes down in the same ratio. The heat lost in the line wire is $P_{loss} = I^2R$. Because the loss depends on the *square* of the current, doubling the voltage cuts the current in half and cuts the loss to one quarter. A smaller current also means a smaller voltage drop along the line and thinner, cheaper conductors. This is why power is stepped up by a transformer at the power station and stepped down again near the users.
 
@@ -211,6 +251,8 @@
    - Bangladesh grid transmission: 400 kV, 230 kV and 132 kV; distribution at 33 kV and 11 kV.
    - Bundled conductors reduce corona loss and line reactance.
 
+   </details>
+
 8. **The emf generated in a DC generator is directly proportional to-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)]*  
    (ক) Flux per pole  
    (খ) No. of poles  
@@ -218,7 +260,11 @@
    (ঘ) all of the above
 
    answer: ঘ — all of the above  
-   explanation: **Correct answer: (ঘ) all of the above.** The EMF equation of a DC generator is $E = \dfrac{P\,\Phi\,Z\,N}{60\,A}$, so the EMF rises with flux per pole, number of poles and armature speed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) all of the above.** The EMF equation of a DC generator is $E = \dfrac{P\,\Phi\,Z\,N}{60\,A}$, so the EMF rises with flux per pole, number of poles and armature speed.
 
    *EMF* (electromotive force) is the voltage produced inside the generator. By Faraday's law, a conductor makes voltage when it cuts magnetic flux, and the voltage depends on how much flux is cut each second. In the equation:
    - $P$ = number of poles
@@ -238,6 +284,8 @@
    - Lap winding: $A = P$ (high current). Wave winding: $A = 2$ (high voltage).
    - Commutator turns the generated AC into DC at the brushes.
 
+   </details>
+
 9. **The affected parameter by shunt capacitance are ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) real power  
    (খ) reactive power  
@@ -245,7 +293,11 @@
    (ঘ) all of these
 
    answer: খ — reactive power  
-   explanation: **Correct answer: (খ) reactive power.** A shunt capacitor (or the shunt capacitance of a line) supplies leading reactive power, so the quantity it directly changes is reactive power.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) reactive power.** A shunt capacitor (or the shunt capacitance of a line) supplies leading reactive power, so the quantity it directly changes is reactive power.
 
    *Shunt* means connected in parallel, between the line and earth. A capacitor stores energy in its electric field and gives it back every half cycle. It takes no real power (watts), only *reactive power* (VAR), and its current leads the voltage by $90^\circ$. Most loads, such as motors, are inductive and draw lagging reactive power. A shunt capacitor supplies part of that reactive power locally, so less of it has to flow through the line. The results are a better power factor, a lower line current and a higher voltage at the load end. A long transmission line also has natural shunt capacitance between its conductors; at light load this produces a voltage rise called the *Ferranti effect*.
 
@@ -260,6 +312,8 @@
    - Series capacitor: cancels line inductance, improves stability.
    - Capacitor output $Q = V^2/X_C$, so it falls when voltage falls.
 
+   </details>
+
 10. **The applied voltage of a certain transformer is increased by 50%, while the frequency is reduced by 50%. The Maximum core flux density will.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
    (ক) become three times  
    (খ) become 1.5 times  
@@ -267,7 +321,11 @@
    (ঘ) remain the same
 
    answer: ক — become three times  
-   explanation: **Correct answer: (ক) become three times.** The maximum core flux density is proportional to $V/f$, and $\dfrac{1.5V}{0.5f} = 3\,\dfrac{V}{f}$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) become three times.** The maximum core flux density is proportional to $V/f$, and $\dfrac{1.5V}{0.5f} = 3\,\dfrac{V}{f}$.
 
    The EMF equation of a transformer is
 
@@ -294,9 +352,14 @@
    - Core (iron) loss is constant; copper loss varies with load squared.
    - Variable-frequency drives keep V/f constant for the same reason.
 
+   </details>
+
 11. **ট্রান্সফরমারের কোন উইন্ডিং এ বেশি প্যাঁচ থাকে? সেকন্ডারি উইন্ডিং** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
 
-   explanation: **Answer: the high-voltage winding – which is the secondary winding in a step-up transformer.** The bank's answer "secondary winding" is right for a step-up transformer; in a step-down transformer it is the primary that has more turns.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: the high-voltage winding – which is the secondary winding in a step-up transformer.** The bank's answer "secondary winding" is right for a step-up transformer; in a step-down transformer it is the primary that has more turns.
 
    A transformer changes voltage in the same ratio as its turns: $\dfrac{V_2}{V_1} = \dfrac{N_2}{N_1}$. So the winding on the **high-voltage** side always has more turns. Which side that is depends on the type:
 
@@ -316,10 +379,15 @@
    - The LV winding is placed next to the core, because it needs less insulation from the core.
    - A transformer works only on AC, and it does not change frequency or power (ideally).
 
+   </details>
+
 12. **ট্রান্সফরমারের কোন উইন্ডিং এ বেশি প্যাঁচ থাকে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    **Ans:** সেকেন্ডারি উইন্ডিং
 
-   explanation: **Answer: the high-voltage winding – the secondary in a step-up transformer.** The bank's answer "secondary winding" holds for a step-up transformer; in a step-down transformer the primary has more turns.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: the high-voltage winding – the secondary in a step-up transformer.** The bank's answer "secondary winding" holds for a step-up transformer; in a step-down transformer the primary has more turns.
 
    A transformer changes voltage in the same ratio as its turns: $\dfrac{V_2}{V_1} = \dfrac{N_2}{N_1}$. So the winding on the **high-voltage** side always has more turns. Which side that is depends on the type:
 
@@ -336,10 +404,15 @@
    - The power stays (almost) the same on both sides: $V_1 I_1 \approx V_2 I_2$.
    - Frequency is the same on both sides.
 
+   </details>
+
 13. **নিম্নের কোনটি কমানোর জন্য ট্রান্সফরমারের কোর লেমিনেটিং করা হয়?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
    **Ans:** এডি কারেন্ট লস
 
-   explanation: **Answer: eddy current loss.** The core is made of thin, insulated steel sheets (laminations) so that eddy currents have only small, high-resistance paths, which cuts the eddy current loss.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: eddy current loss.** The core is made of thin, insulated steel sheets (laminations) so that eddy currents have only small, high-resistance paths, which cuts the eddy current loss.
 
    The alternating flux in a transformer core also cuts the core itself. By Faraday's law it induces small circulating currents inside the steel, called *eddy currents*. They do no useful work; they only heat the core, which wastes energy. In a solid core these loops are large and the loss is big. If the core is built from thin sheets (about 0.35–0.5 mm thick), each coated with varnish or oxide, every eddy loop is trapped inside one thin sheet. The path becomes long and narrow, its resistance rises, and the current and loss fall sharply. Eddy current loss is proportional to the square of the lamination thickness.
 
@@ -357,6 +430,8 @@
    - Copper loss = $I^2R$ in the windings; it varies with load.
    - Maximum efficiency occurs when copper loss = core loss.
 
+   </details>
+
 14. **In a step down transformer, there is a change of 15A in the load current. This results in changing of supply current of -** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
    (ক) Less than 15 A  
    (খ) Greater than 21 A  
@@ -364,7 +439,11 @@
    (ঘ) None of the above
 
    answer: ক — Less than 15 A  
-   explanation: **Correct answer: (ক) Less than 15 A.** In a step-down transformer the primary (supply) current is smaller than the secondary (load) current, so a 15 A change on the load side shows up as a smaller change on the supply side.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Less than 15 A.** In a step-down transformer the primary (supply) current is smaller than the secondary (load) current, so a 15 A change on the load side shows up as a smaller change on the supply side.
 
    A *step-down transformer* lowers the voltage: $V_2 < V_1$. For an ideal transformer, power in equals power out, $V_1 I_1 = V_2 I_2$. So
 
@@ -383,6 +462,8 @@
    - The winding carrying the larger current uses thicker wire.
    - An ideal transformer has 100% efficiency; real ones reach about 95–99%.
 
+   </details>
+
 15. **Impedance and capacitance of a transmission line depend upon-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
    (ক) current in the line alone  
    (খ) voltage in the line alone  
@@ -390,7 +471,11 @@
    (ঘ) Physical configuration of conductors in space
 
    answer: ঘ — Physical configuration of conductors in space  
-   explanation: **Correct answer: (ঘ) Physical configuration of conductors in space.** The inductance (which sets the impedance) and the capacitance of a line are fixed by the size of the conductors and the distance between them, not by the current or voltage.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Physical configuration of conductors in space.** The inductance (which sets the impedance) and the capacitance of a line are fixed by the size of the conductors and the distance between them, not by the current or voltage.
 
    A transmission line has four *line constants*: resistance (R), inductance (L), capacitance (C) and conductance (G). The inductance per km depends on $\ln(D/r')$ and the capacitance per km on $1/\ln(D/r)$, where $D$ is the spacing between conductors and $r$ is the conductor radius. These depend only on geometry and on the material around the wires (air). The voltage and current only decide how much reactive power these L and C handle; they do not change L or C themselves.
 
@@ -406,6 +491,8 @@
    - *Transposition* of conductors balances the inductance of the three phases.
    - Short line: below about 80 km (capacitance ignored); medium: 80–250 km; long: above 250 km.
 
+   </details>
+
 16. **The use of a high speed circuit breaker-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (ক) reduces the short circuit current  
    (খ) increases the short circuit current  
@@ -413,7 +500,11 @@
    (ঘ) decrease system stability
 
    answer: গ — improves system stability  
-   explanation: **Correct answer: (গ) improves system stability.** A high-speed circuit breaker removes a fault quickly, so the generators stay in step with each other, which improves the transient stability of the power system.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) improves system stability.** A high-speed circuit breaker removes a fault quickly, so the generators stay in step with each other, which improves the transient stability of the power system.
 
    *Stability* is the ability of a power system to keep all its synchronous generators running in step (in synchronism) after a disturbance. During a short circuit, the generators cannot deliver their normal power, so their rotors speed up and their angles move apart. If the fault lasts too long, the angle passes a critical value and the machines fall out of step. A fast breaker clears the fault before that critical clearing time, so the system returns to normal. This is why high-speed breakers and fast relays are a standard way to improve *transient stability*.
 
@@ -430,6 +521,8 @@
    - Fast-acting excitation systems.
    - *Equal area criterion* is the method used to judge transient stability.
 
+   </details>
+
 17. **For successful operation of two single phase transformers connected in parallel, the most essential condition is that them** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (ক) Percentage independence are equal  
    (খ) Polarities are properly connected  
@@ -437,7 +530,11 @@
    (ঘ) KVA rating are equal
 
    answer: খ — Polarities are properly connected  
-   explanation: **Correct answer: (খ) Polarities are properly connected.** If two transformers are paralleled with the wrong polarity, their secondary voltages add up around the loop and cause a dead short circuit, so correct polarity is the one condition that can never be relaxed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Polarities are properly connected.** If two transformers are paralleled with the wrong polarity, their secondary voltages add up around the loop and cause a dead short circuit, so correct polarity is the one condition that can never be relaxed.
 
    *Parallel operation* means connecting two transformers' primaries to the same supply and their secondaries to the same load, so they share it. *Polarity* tells which terminal is positive at a given instant. If like terminals are joined, the two secondary voltages oppose each other around the loop and no current circulates. If unlike terminals are joined, the two voltages add, and since the only opposition is the tiny winding impedance, a huge current flows, like a short circuit. The other conditions only affect how well the load is shared; polarity decides whether the connection works at all.
 
@@ -456,6 +553,8 @@
    | Same per-unit impedance and X/R ratio | Desirable |
    | Same kVA rating | Not needed |
 
+   </details>
+
 18. **_______ helps prevent power surges.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 925]*  
    (a) Surge suppressor  
    (b) Surge protector  
@@ -463,7 +562,11 @@
    (d) High-grade multi-meter
 
    answer: a — Surge suppressor  
-   explanation: **Correct answer: (a) Surge suppressor.** A surge suppressor protects equipment from power surges by clamping sudden voltage spikes and sending the extra energy to ground.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Surge suppressor.** A surge suppressor protects equipment from power surges by clamping sudden voltage spikes and sending the extra energy to ground.
 
    A *power surge* (or spike) is a very short rise in voltage far above the normal 220–230 V. It can come from lightning, switching of heavy loads, or faults on the grid, and it can damage computers and network devices. A surge suppressor contains parts such as a *metal oxide varistor (MOV)*. An MOV has a very high resistance at normal voltage, so it does nothing. When the voltage jumps, its resistance drops suddenly and it diverts the surge to the earth wire, so the equipment sees only a safe voltage.
 
@@ -484,6 +587,8 @@
    | Lightning on power lines | Lightning arrester |
    | Electrical noise | Line filter |
 
+   </details>
+
 19. **Y-Y Connection এ neutral করা হয় কেন?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) শূন্য বিদ্যুৎ প্রবাহিত করার জন্য  
    b) সম্পূর্ণ বিদ্যুৎ প্রবাহিত করার জন্য  
@@ -491,7 +596,11 @@
    d) কোনটি নয়
 
    answer: c — বিদ্যুৎ প্রবাহের হার সমান রাখার জন্য  
-   explanation: **Correct answer: (c) to keep the flow of current balanced.** In a star (Y-Y) connection, the neutral wire carries the unbalanced part of the current back to the source, so the three phase voltages stay equal and the system stays balanced.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) to keep the flow of current balanced.** In a star (Y-Y) connection, the neutral wire carries the unbalanced part of the current back to the source, so the three phase voltages stay equal and the system stays balanced.
 
    In a *star connection* one end of each of the three windings is joined at a common point called the *star point* or *neutral point*. A wire taken from this point is the *neutral*. If the three loads are exactly equal, the three currents cancel and the neutral carries **zero** current. In real life the loads are rarely equal (houses on different phases use different power). Then the currents do not cancel, and the difference returns through the neutral. Without a neutral, the star point would shift, some phases would get too high a voltage and others too low. The neutral also allows single-phase loads (phase to neutral, 230 V) to be supplied, and it is usually earthed for safety.
 
@@ -506,6 +615,8 @@
    - 3-phase 4-wire system = 3 phases + neutral; used for distribution.
    - Delta connection has no neutral point.
 
+   </details>
+
 20. **Efficiency এবং power factor বাড়ালে induction motor Gi speed কি হবে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Neutral  
    b) Decrease  
@@ -513,7 +624,11 @@
    d) a&b
 
    answer: a — Neutral  
-   explanation: **Correct answer (as keyed): (a) Neutral – the speed stays essentially unchanged.** The speed of an induction motor is fixed by the supply frequency and the number of poles, not by its efficiency or power factor.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer (as keyed): (a) Neutral – the speed stays essentially unchanged.** The speed of an induction motor is fixed by the supply frequency and the number of poles, not by its efficiency or power factor.
 
    An *induction motor* runs a little below its *synchronous speed* $N_s = \dfrac{120f}{P}$, where $f$ is supply frequency and $P$ the number of poles. The small difference is called *slip*, usually 2–5%. Power factor can be improved by adding a capacitor across the motor; this reduces the reactive current drawn from the supply but does not change $f$ or $P$, so the speed stays the same. Efficiency depends on losses (copper, iron, friction); a more efficient motor wastes less energy, but it still runs close to $N_s$.
 
@@ -528,6 +643,8 @@
    - Rotor copper loss $= s \times$ air-gap power.
    - Speed control of induction motor: change frequency (VFD), change poles, or change slip.
 
+   </details>
+
 21. **Stator winding single phase motor 97 PETIT RT?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Stator এর ভিতর  
    b) Rotor এর ভিতর  
@@ -535,7 +652,11 @@
    d) Rotor এর বাহিরে
 
    answer: a — Stator এর ভিতর  
-   explanation: **Correct answer: (a) Inside the stator.** The stator winding of a single-phase motor sits in slots cut on the inner surface of the stator core, facing the rotor across the air gap.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Inside the stator.** The stator winding of a single-phase motor sits in slots cut on the inner surface of the stator core, facing the rotor across the air gap.
 
    A motor has two main parts. The *stator* is the stationary outer part: a hollow cylinder made of laminated steel, with slots on its inner surface. The *rotor* is the rotating part inside it, usually a squirrel-cage rotor in small single-phase motors. The stator winding is placed in the stator slots so that its magnetic field crosses the small air gap and acts on the rotor. A single-phase induction motor has two stator windings: a *main (running) winding* and an *auxiliary (starting) winding*, both in the stator slots.
 
@@ -550,6 +671,8 @@
    - Ceiling fans use a capacitor-run motor; small table fans may use shaded-pole.
    - The centrifugal switch disconnects the starting winding at about 75% of full speed.
 
+   </details>
+
 22. **Synchronous motor run in What type of power factor at under excitation** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Unity  
    b) Lagging  
@@ -557,7 +680,11 @@
    d) None of these
 
    answer: b — Lagging  
-   explanation: **Correct answer: (b) Lagging.** An under-excited synchronous motor does not make enough magnetic field from its own DC field winding, so it draws magnetising (lagging) current from the supply and runs at a lagging power factor.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Lagging.** An under-excited synchronous motor does not make enough magnetic field from its own DC field winding, so it draws magnetising (lagging) current from the supply and runs at a lagging power factor.
 
    A *synchronous motor* runs at exactly synchronous speed and has a DC field winding on the rotor. The DC field current is called the *excitation*. By changing it, we change the motor's power factor without changing its speed:
    - **Under-excitation** (low field current): back EMF is less than supply voltage; the motor takes reactive power from the supply, so PF is **lagging**.
@@ -580,6 +707,8 @@
    - A synchronous motor is not self-starting; it uses damper windings to start.
    - Speed $N_s = 120f/P$ is constant at all loads.
 
+   </details>
+
 23. **What will be speed if pole no is increased in alternator?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Increase  
    b) Decrease  
@@ -587,7 +716,11 @@
    d) None of these
 
    answer: b — Decrease  
-   explanation: **Correct answer: (b) Decrease.** For a fixed frequency, the speed of an alternator is $N_s = \dfrac{120f}{P}$, so more poles means a lower speed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Decrease.** For a fixed frequency, the speed of an alternator is $N_s = \dfrac{120f}{P}$, so more poles means a lower speed.
 
    An *alternator* (AC generator) must run at *synchronous speed* to produce a set frequency. Each pair of poles that passes a conductor produces one full cycle of AC. With more poles, more cycles are made in each revolution, so the rotor needs to turn more slowly to produce the same 50 Hz. Example for 50 Hz:
 
@@ -608,6 +741,8 @@
    - Low-speed hydro alternators use a **salient-pole rotor** with many poles and a large diameter.
    - In an alternator the armature is usually on the stator and the field on the rotor.
 
+   </details>
+
 24. **Which device converts mechanical energy into electrical energy?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 175 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 973], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
    a) Solar cell  
    b) Motor  
@@ -615,7 +750,11 @@
    c) Chemical cell
 
    answer: c — Generator  
-   explanation: **Correct answer: (c) Generator.** A generator converts mechanical energy (the rotation of its shaft) into electrical energy by electromagnetic induction.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Generator.** A generator converts mechanical energy (the rotation of its shaft) into electrical energy by electromagnetic induction.
 
    *Electromagnetic induction*, discovered by Michael Faraday, says that a voltage is produced in a conductor when it moves through a magnetic field or when the field around it changes. In a generator, an engine, turbine or water wheel turns a coil inside a magnetic field (or turns a magnet inside a coil). The moving conductors cut the magnetic flux, so a voltage is induced and current flows to the load. A motor works the same way in reverse: it takes electrical energy and gives mechanical rotation.
 
@@ -638,6 +777,8 @@
 
    - Generator rule: Fleming's **right**-hand rule. Motor rule: Fleming's **left**-hand rule.
 
+   </details>
+
 25. **The fact that the conductor carries more current on the surface of core is known as-** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*  
    (a) Permeability  
    (b) Surface tension  
@@ -645,7 +786,11 @@
    (d) skin effect
 
    answer: d — skin effect  
-   explanation: **Correct answer: (d) skin effect.** In an AC conductor, current tends to flow more near the outer surface than at the centre; this is called skin effect.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) skin effect.** In an AC conductor, current tends to flow more near the outer surface than at the centre; this is called skin effect.
 
    When AC flows in a wire, it makes a changing magnetic field inside the wire. This field induces a back EMF that is strongest at the centre of the conductor, because the centre is linked by the most flux. So the centre offers more opposition, and the current is pushed towards the surface. The depth at which most of the current flows is called the *skin depth* $\delta$. It gets smaller as frequency increases. Because the middle of the wire is used less, the effective area falls and the AC resistance becomes higher than the DC resistance. With DC there is no skin effect, since the current does not change.
 
@@ -663,6 +808,8 @@
    - *Proximity effect* – current crowding caused by a nearby conductor.
    - *Ferranti effect* – receiving-end voltage higher than sending-end on a lightly loaded long line.
 
+   </details>
+
 26. **A transformer transforms ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
    a. Frequency  
    b. Voltage  
@@ -670,7 +817,11 @@
    d. Voltage and Current
 
    answer: d — Voltage and Current  
-   explanation: **Correct answer: (d) Voltage and Current.** A transformer raises or lowers the voltage, and the current changes in the opposite ratio, while the frequency stays the same.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Voltage and Current.** A transformer raises or lowers the voltage, and the current changes in the opposite ratio, while the frequency stays the same.
 
    A *transformer* has two coils wound on a common iron core. AC in the primary coil makes an alternating flux in the core, and this flux induces a voltage in the secondary coil (mutual induction). The voltage ratio equals the turns ratio, $V_2/V_1 = N_2/N_1$. Since the power is (almost) the same on both sides, $V_1 I_1 \approx V_2 I_2$, so when voltage goes up, current goes down by the same factor. So a transformer transforms both voltage and current. It cannot change frequency, because the secondary voltage follows the same flux that the primary creates.
 
@@ -685,6 +836,8 @@
    - Rating is in kVA, because its losses depend on voltage and current, not on power factor.
    - Current transformer (CT) and potential transformer (PT) are instrument transformers for metering.
 
+   </details>
+
 ### Circuit Analysis & Network Theorems (25)
 
 1. **Power factor of a purely resistive circuit is:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -694,7 +847,11 @@
     ঘ) -1
 
    answer: গ — 1  
-   explanation: **Correct answer: (গ) 1.** In a purely resistive circuit, voltage and current are in phase ($\phi = 0^\circ$), so the power factor is $\cos 0^\circ = 1$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) 1.** In a purely resistive circuit, voltage and current are in phase ($\phi = 0^\circ$), so the power factor is $\cos 0^\circ = 1$.
 
    *Power factor* is the cosine of the angle between voltage and current. A *resistor* opposes current in the same way at every instant, so the current rises and falls exactly together with the voltage. There is no time shift, so the phase angle is zero and the PF is 1, called *unity power factor*. All the supplied power is used as real power (heat or light), and no reactive power flows. Examples are an electric heater, an iron and an incandescent bulb.
 
@@ -714,6 +871,8 @@
    | RC | 0° to 90° lead | leading |
    | Series RLC at resonance | 0° | 1 |
 
+   </details>
+
 2. **An electrical circuit consists of a resistor R Ohm, inductor H Henry and capacitor C Farad which are connected in series. A voltage with frequency f is applied. Which relation is true during resonance?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) f^2 = \frac{1}{4\pi LC}  
     খ) f^2 = \frac{1}{2\pi LC}  
@@ -721,7 +880,11 @@
     ঘ) f = \frac{1}{2\pi\sqrt{LC}}
 
    answer: ঘ — f = \frac{1}{2\pi\sqrt{LC}}  
-   explanation: **Correct answer: (ঘ) $f = \dfrac{1}{2\pi\sqrt{LC}}$.** At resonance in a series RLC circuit, inductive reactance equals capacitive reactance, and solving this gives the resonant frequency.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) $f = \dfrac{1}{2\pi\sqrt{LC}}$.** At resonance in a series RLC circuit, inductive reactance equals capacitive reactance, and solving this gives the resonant frequency.
 
    *Inductive reactance* is $X_L = 2\pi f L$ and it grows with frequency. *Capacitive reactance* is $X_C = \dfrac{1}{2\pi f C}$ and it falls with frequency. At one frequency they become equal, cancel each other, and the circuit behaves like a pure resistor. That frequency is the *resonant frequency*.
 
@@ -740,6 +903,8 @@
    - Quality factor (series): $Q = \dfrac{1}{R}\sqrt{\dfrac{L}{C}}$; bandwidth $= f_0/Q$.
    - Below $f_0$ a series RLC circuit is capacitive; above $f_0$ it is inductive.
 
+   </details>
+
 3. **If voltage across a 10\Omega resistor is 20V, its current and power are:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) 1A, 1W  
     খ) 2A, 40W  
@@ -747,7 +912,11 @@
     ঘ) 0.5A, 40W
 
    answer: খ — 2A, 40W  
-   explanation: **Correct answer: (খ) 2 A, 40 W.** Ohm's law gives the current, and $P = VI$ gives the power.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) 2 A, 40 W.** Ohm's law gives the current, and $P = VI$ gives the power.
 
    *Ohm's law* says the current through a resistor equals the voltage across it divided by its resistance.
 
@@ -766,6 +935,8 @@
    - Series: $R_{eq} = R_1 + R_2$. Parallel: $\dfrac{1}{R_{eq}} = \dfrac{1}{R_1} + \dfrac{1}{R_2}$.
    - Same voltage, lower resistance → more power ($V^2/R$).
 
+   </details>
+
 4. **The phase difference between voltage and current in a series RLC circuit with** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
    R = 100 Ω, XL = 300 Ω and XC = 100 Ω is: (49th Special BCS-2025 Information and Communication Technology (281) Exam: 10.10.2025) [nipu bhai mcq 849]
 
@@ -775,7 +946,11 @@
    (d) 60°
 
    answer: d — 60°  
-   explanation: **Correct answer: (d) 60° (nearest option).** The exact phase angle is $\phi = \tan^{-1}\!\left(\dfrac{X_L - X_C}{R}\right) = \tan^{-1}(2) \approx 63.4^\circ$, and 60° is the closest printed choice.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 60° (nearest option).** The exact phase angle is $\phi = \tan^{-1}\!\left(\dfrac{X_L - X_C}{R}\right) = \tan^{-1}(2) \approx 63.4^\circ$, and 60° is the closest printed choice.
 
    In a series RLC circuit, the inductor and capacitor push the current in opposite directions. Their net reactance is $X = X_L - X_C$. The *phase angle* between voltage and current comes from the impedance triangle, where $R$ is the base and $X$ is the height.
 
@@ -796,6 +971,8 @@
    - $X_L > X_C$: inductive, lagging. $X_C > X_L$: capacitive, leading.
    - $Z = \sqrt{R^2 + (X_L - X_C)^2}$, PF $= \cos\phi = R/Z$.
 
+   </details>
+
 5. **The relationship between line voltage (VL) and phase voltage (VP) is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 860]*  
    (a) VL = VP  
    (b) VL = VP  
@@ -803,7 +980,11 @@
    (d) VL = 3VP
 
    answer: b — VL = VP  
-   explanation: **Correct answer: (b) VL = √3 VP** (the √3 sign was lost when the options were printed). In a star (Y) connected three-phase system, the line voltage is √3 times the phase voltage.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) VL = √3 VP** (the √3 sign was lost when the options were printed). In a star (Y) connected three-phase system, the line voltage is √3 times the phase voltage.
 
    In a three-phase system there are two kinds of voltage:
 
@@ -832,6 +1013,8 @@
    - Star has a neutral point, so it can give two voltages (e.g. 400 V line, 230 V phase).
    - √3 ≈ 1.732.
 
+   </details>
+
 6. **Which of the following is true for the Superposition Theorem?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
    (a) Duality  
    (b) Linearity  
@@ -839,7 +1022,11 @@
    (d) Non-linearity
 
    answer: b — Linearity  
-   explanation: **Correct answer: (b) Linearity.** The Superposition Theorem works only in linear circuits, because it depends on the rule that responses can be added.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Linearity.** The Superposition Theorem works only in linear circuits, because it depends on the rule that responses can be added.
 
    The **Superposition Theorem** says: in a linear circuit with more than one independent source, the current (or voltage) in any element equals the sum of the currents (or voltages) caused by each source acting alone. While one source acts, the others are "turned off":
 
@@ -861,6 +1048,8 @@
    - Theorems that need linearity: Superposition, Thevenin, Norton.
    - Reciprocity theorem: valid for linear, bilateral circuits with a single source.
 
+   </details>
+
 7. **The impedance of a series RLC circuit:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 860]*  
    (a) $R + j(X_L + X_C)$  
    (b) $R(X_L + X_C)$  
@@ -868,7 +1057,11 @@
    (d) $R^{2+}(X_L + X_C)^2$
 
    answer: c — $\sqrt{R^2 + (X_L - X_C)^2}$  
-   explanation: **Correct answer: (c) $\sqrt{R^2 + (X_L - X_C)^2}$.** In a series RLC circuit the inductive and capacitive reactances act in opposite directions, so we subtract them and then combine the result with R using Pythagoras.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) $\sqrt{R^2 + (X_L - X_C)^2}$.** In a series RLC circuit the inductive and capacitive reactances act in opposite directions, so we subtract them and then combine the result with R using Pythagoras.
 
    **Impedance (Z)** is the total opposition an AC circuit gives to current. It is measured in ohms. It has two parts:
 
@@ -892,6 +1085,8 @@
    - $X_L = X_C$: **resonance**, Z = R (minimum), current is maximum, $f_r = \frac{1}{2\pi\sqrt{LC}}$.
    - Power factor = cos θ = R/Z.
 
+   </details>
+
 8. **As per maximum power transfer theorem, maximum power transfer occurs when:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
    (a) $R_L = 0$  
    (b) $R_L = R_S$  
@@ -899,7 +1094,11 @@
    (d) $R_L = 0$ or α
 
    answer: b — $R_L = R_S$  
-   explanation: **Correct answer: (b) $R_L = R_S$.** A load gets the most power when its resistance equals the internal (source or Thevenin) resistance of the source.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) $R_L = R_S$.** A load gets the most power when its resistance equals the internal (source or Thevenin) resistance of the source.
 
    The **Maximum Power Transfer Theorem** answers this question: "What load resistance takes the most power from a given source?" Think of a source with voltage $V_S$ and internal resistance $R_S$ feeding a load $R_L$.
 
@@ -926,6 +1125,8 @@
    - AC case: $Z_L$ = complex conjugate of $Z_{th}$ ($R_L = R_{th}$, $X_L = -X_{th}$).
    - Used in communication circuits (matching); power systems aim for high efficiency instead.
 
+   </details>
+
 9. **In the given circuit, resistors of 10$\Omega$, 20$\Omega$, and 30$\Omega$ are connected in parallel, and a voltage source of 60V is applied across them. What is the equivalent current flowing from the voltage source?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 885]*  
    (a) 8 A  
    (b) 9 A  
@@ -933,7 +1134,11 @@
    (d) 12 A
 
    answer: c — 11 A  
-   explanation: **Correct answer: (c) 11 A.** In a parallel circuit every resistor gets the full 60 V, so we find each branch current and add them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 11 A.** In a parallel circuit every resistor gets the full 60 V, so we find each branch current and add them.
 
    In a **parallel connection**, all resistors are connected across the same two points, so they share the same voltage. The source current splits among the branches, and by **Kirchhoff's Current Law (KCL)** the total current is the sum of the branch currents.
 
@@ -958,6 +1163,8 @@
    - Two resistors in parallel: $R_{eq} = \frac{R_1 R_2}{R_1 + R_2}$.
    - n equal resistors R in parallel: $R_{eq} = R/n$.
 
+   </details>
+
 10. **Two resistors R1 and R2 are connected in parallel with R1 < R2. Choose all correct answers below. The total resistance of the combination below is: ______.** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
    (a) less than R1  
    (b) less than R2  
@@ -965,7 +1172,11 @@
    (d) greater than 2*R2
 
    answer: a — less than R1  
-   explanation: **Correct answer: (a) less than R1.** The total resistance of resistors in parallel is always smaller than the smallest resistor in the group. Since R1 < R2, the total is below R1.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) less than R1.** The total resistance of resistors in parallel is always smaller than the smallest resistor in the group. Since R1 < R2, the total is below R1.
 
    When resistors are in **parallel**, each one gives the current an extra path. More paths make it easier for current to flow, so the combined resistance goes down. For two resistors:
 
@@ -989,6 +1200,8 @@
    - Adding any extra resistor in parallel always lowers the total.
    - Conductances add in parallel: $G_T = G_1 + G_2$ (G = 1/R, unit siemens).
 
+   </details>
+
 11. **The total charge entering a terminal is given by q=5t\sin 4\mu t\text{ mC}. What is the current at t=0.5\text{ S}?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) 3.142\text{ mA}  
    (খ) 31.42\text{ mA}  
@@ -996,7 +1209,11 @@
    (ঘ) 8.34\text{ mA}
 
    answer: খ — 31.42\text{ mA}  
-   explanation: **Correct answer: (খ) 31.42 mA.** Current is the rate of change of charge, $i = dq/dt$. Differentiating and putting t = 0.5 s gives $10\pi \approx 31.42$ mA.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) 31.42 mA.** Current is the rate of change of charge, $i = dq/dt$. Differentiating and putting t = 0.5 s gives $10\pi \approx 31.42$ mA.
 
    The question has a typo: "4μt" should be "4πt", so $q = 5t\sin 4\pi t$ mC.
 
@@ -1022,6 +1239,8 @@
    - Power $p = vi$; energy $w = \int p\,dt$.
    - In calculus problems, angles in sin/cos are always in radians.
 
+   </details>
+
 12. **A certain amount of water is boiled by inserting a current carrying resistor in water. The heat energy required to boil the water is 99kJ. The current taken by the resistor is 5A at 220V. What is the time required to boil water?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) 120\text{s}  
    (খ) 180\text{s}  
@@ -1029,7 +1248,11 @@
    (ঘ) 70\text{s}
 
    answer: গ — 90\text{s}  
-   explanation: **Correct answer: (গ) 90 s.** The heater's power is $P = VI = 220 \times 5 = 1100$ W, and time = energy ÷ power = 99,000 ÷ 1100 = 90 s.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) 90 s.** The heater's power is $P = VI = 220 \times 5 = 1100$ W, and time = energy ÷ power = 99,000 ÷ 1100 = 90 s.
 
    When current flows through a resistor, electrical energy turns into heat (the **Joule heating effect**). The heat given in time t is $H = VIt$ (also $I^2Rt$ or $\frac{V^2}{R}t$).
 
@@ -1050,6 +1273,8 @@
    - 1 kWh = 3.6 × 10⁶ J = 1 "unit" of electricity.
    - 1 calorie ≈ 4.2 J.
 
+   </details>
+
 13. **Bulbs in street lighting are connected in ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) Parallel  
    (খ) Series  
@@ -1057,7 +1282,11 @@
    (ঘ) End to end
 
    answer: ক — Parallel  
-   explanation: **Correct answer: (ক) Parallel.** Street lamps are connected in parallel so that every lamp gets the full supply voltage and one failed lamp does not switch off the others.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Parallel.** Street lamps are connected in parallel so that every lamp gets the full supply voltage and one failed lamp does not switch off the others.
 
    In a **series** circuit there is only one path for current. If one lamp burns out, the path breaks and every lamp in the chain goes dark. In a **parallel** circuit each lamp has its own path between the two supply wires, so:
 
@@ -1079,6 +1308,8 @@
    - Decorative (fairy) light strings and fuses with the load: **series**.
    - Parallel: same voltage, currents add; series: same current, voltages add.
 
+   </details>
+
 14. **একটি ঘরে ব্যবহৃত বৈদ্যুতিক যন্ত্রপাতি কিভাবে লাগানো থাকে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) শ্রেণী সংযোগে  
    b) শ্রেণী এবং সমান্তরাল উভয় সংযোগেই  
@@ -1086,7 +1317,11 @@
    d) T-সংযোগে
 
    answer: c — সমান্তরাল সংযোগে  
-   explanation: **Correct answer: (c) Parallel connection.** Household appliances are connected in parallel, so each one gets the full mains voltage and can be switched on or off on its own.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Parallel connection.** Household appliances are connected in parallel, so each one gets the full mains voltage and can be switched on or off on its own.
 
    In a house, the supply comes on two wires (live and neutral). Every appliance — fan, light, fridge, TV — is connected across these same two wires. This is a **parallel connection**. Its benefits:
 
@@ -1106,6 +1341,8 @@
    - Appliances are in **parallel** with each other.
    - Total current from the mains = sum of all appliance currents, so too many appliances can overload a circuit.
 
+   </details>
+
 15. **কোন পরিবাহীর তারের ব্যাস দ্বিগুণ এবং দৈর্ঘ্য চারগুণ করা হলে উহার রোধ কত হবে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) অর্ধেক  
    (খ) দ্বিগুণ  
@@ -1114,7 +1351,11 @@
    **Ans: গ**
 
    answer: ঘ — একই থাকবে  
-   explanation: **Correct answer: (ঘ) It stays the same.** Resistance is $R = \rho L / A$. Doubling the diameter makes the area 4 times larger, and making the length 4 times longer cancels that exactly.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) It stays the same.** Resistance is $R = \rho L / A$. Doubling the diameter makes the area 4 times larger, and making the length 4 times longer cancels that exactly.
 
    The resistance of a wire depends on:
 
@@ -1142,6 +1383,8 @@
    - Wire cut into n equal parts → each part has R/n.
    - Resistivity unit: Ω·m; it does not change with length or area.
 
+   </details>
+
 16. **A circuit has two different voltage sources that are connected in a series-opposing form. If the sources are rated at 6V and 9V, what is the total source voltage?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 927]*  
    (a) 3 V  
    (b) 16 V  
@@ -1149,7 +1392,11 @@
    (d) 8 V
 
    answer: a — 3 V  
-   explanation: **Correct answer: (a) 3 V.** In a series-opposing connection the two sources push current in opposite directions, so their voltages subtract: 9 V − 6 V = 3 V.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 3 V.** In a series-opposing connection the two sources push current in opposite directions, so their voltages subtract: 9 V − 6 V = 3 V.
 
    When voltage sources are in series, the total voltage is the **algebraic sum** of their voltages, taking polarity into account.
 
@@ -1169,6 +1416,8 @@
    - Identical cells in parallel: voltage stays the same, current capacity adds.
    - Never connect unequal ideal voltage sources in parallel (KVL is violated).
 
+   </details>
+
 17. **একটি বাল্বে 60W-220V লেখা থাকলে তার রোধ কত ওহম?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. 16.36  
    B. 160.67  
@@ -1176,7 +1425,11 @@
    D. 806.67
 
    answer: D — 806.67  
-   explanation: **Correct answer: D. 806.67 Ω.** For a lamp rated 60 W, 220 V, the resistance is $R = V^2 / P = 220^2 / 60 = 806.67\ \Omega$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D. 806.67 Ω.** For a lamp rated 60 W, 220 V, the resistance is $R = V^2 / P = 220^2 / 60 = 806.67\ \Omega$.
 
    A lamp's rating tells you the power P it uses when the rated voltage V is applied. From $P = VI$ and Ohm's law $V = IR$ we get $P = \frac{V^2}{R}$, so:
 
@@ -1196,6 +1449,8 @@
    - Two lamps in series: the lower-watt (higher R) lamp glows brighter.
    - Two lamps in parallel: the higher-watt lamp glows brighter.
 
+   </details>
+
 18. **33 (ohm) resistor সার্কিটে 2amp তড়িৎপ্রবাহ চালিত হলে রেজিস্টারের ভোল্টেজ কত?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. 33 V  
    B. 66V  
@@ -1203,7 +1458,11 @@
    D. 132V
 
    answer: B — 66V  
-   explanation: **Correct answer: B. 66 V.** By Ohm's law, $V = IR = 2 \times 33 = 66$ V.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B. 66 V.** By Ohm's law, $V = IR = 2 \times 33 = 66$ V.
 
    **Ohm's law** says the current through a conductor is directly proportional to the voltage across it, at constant temperature: $V = I \times R$.
 
@@ -1220,6 +1479,8 @@
    - Power in the resistor: $P = I^2R = 4 \times 33 = 132$ W (a common trap option).
    - Ohm's law does not hold for non-linear devices like diodes and transistors.
 
+   </details>
+
 19. **বর্তনীতে তড়িৎ প্রবাহে সৃষ্টি করে কোনটি?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. প্রোটনের প্রবাহ  
    B. নিউট্রনের প্রবাহ  
@@ -1227,7 +1488,11 @@
    D. তাপের প্রবাহ
 
    answer: C — ইলেকট্রনের প্রবাহ  
-   explanation: **Correct answer: C. Flow of electrons.** In a metal wire, electric current is made by free electrons drifting through the conductor.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C. Flow of electrons.** In a metal wire, electric current is made by free electrons drifting through the conductor.
 
    In metals the outer electrons are loosely held and move freely; these are **free electrons**. When a voltage is applied, they drift from the negative terminal toward the positive terminal. This movement of charge is electric current. The positive nuclei stay fixed in the metal lattice.
 
@@ -1245,6 +1510,8 @@
    - Charge carriers: metals → electrons; electrolytes → positive and negative ions; semiconductors → electrons and holes.
    - Electron charge = $1.6 \times 10^{-19}$ C.
 
+   </details>
+
 20. **১০০ ওয়াটের একটি বৈদ্যুতিক বাতি প্রতিদিন ৭ ঘণ্টা জ্বললে ২০২০ সালের ফেব্রুয়ারী মাসে কত তড়িৎ শক্তি খরচ হবে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. 20.3k Wh  
    B. 203k Wh  
@@ -1252,7 +1519,11 @@
    D. 290k Wh
 
    answer: A — 20.3k Wh  
-   explanation: **Correct answer: A. 20.3 kWh.** February 2020 had 29 days (2020 is a leap year), so energy = 100 W × 7 h × 29 = 20,300 Wh = 20.3 kWh.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A. 20.3 kWh.** February 2020 had 29 days (2020 is a leap year), so energy = 100 W × 7 h × 29 = 20,300 Wh = 20.3 kWh.
 
    **Electrical energy** is power multiplied by time: $E = P \times t$. If power is in watts and time in hours, energy comes out in watt-hours (Wh). 1000 Wh = 1 kWh = 1 "unit" on the electricity bill.
 
@@ -1274,6 +1545,8 @@
    - Leap year: divisible by 4; century years must be divisible by 400 (2000 yes, 1900 no).
    - Cost = units (kWh) × rate per unit.
 
+   </details>
+
 21. **১০০ ওয়াট ও ২০০ ভোল্ট বিশিষ্ট একটি বাতির রোধ কত?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (ক) ১০০ ওহম  
    (খ) ২০০ ওহম  
@@ -1281,7 +1554,11 @@
    (ঘ) ৫০ ওহম
 
    answer: গ — ৪০০ ওহম  
-   explanation: **Correct answer: (গ) 400 Ω.** For a lamp rated 100 W at 200 V, $R = V^2/P = 200^2/100 = 400\ \Omega$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) 400 Ω.** For a lamp rated 100 W at 200 V, $R = V^2/P = 200^2/100 = 400\ \Omega$.
 
    The rating on a lamp gives the power it draws at its rated voltage. Since $P = V^2 / R$:
 
@@ -1299,6 +1576,8 @@
    - If the same lamp runs at half voltage, power falls to one quarter (P ∝ V² for fixed R).
    - A lamp's hot-filament resistance is much higher than its cold resistance.
 
+   </details>
+
 22. **A wire resistance is 12 ohms. If it is divided into two parts and the parts are then connected in a parallel combination what will be resistance?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
    A. 3 ohm  
    B. 6 ohm  
@@ -1306,7 +1585,11 @@
    D. 24 ohm
 
    answer: A — 3 ohm  
-   explanation: **Correct answer: A. 3 ohm.** Cutting the 12 Ω wire into two equal parts gives two 6 Ω pieces, and 6 Ω in parallel with 6 Ω is 3 Ω.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A. 3 ohm.** Cutting the 12 Ω wire into two equal parts gives two 6 Ω pieces, and 6 Ω in parallel with 6 Ω is 3 Ω.
 
    Resistance is proportional to length ($R = \rho L/A$). So half the length means half the resistance: each piece is 12/2 = 6 Ω.
 
@@ -1328,6 +1611,8 @@
    - Wire stretched to n times its length: $R_{new} = n^2 R$.
    - Parallel total is always below the smallest branch.
 
+   </details>
+
 23. **The concept of which Superposition theorem is based on-** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
    (a) Reciprocity  
    (b) duality  
@@ -1335,7 +1620,11 @@
    (d) linearity
 
    answer: d — linearity  
-   explanation: **Correct answer: (d) linearity.** The Superposition theorem is based on linearity: in a linear circuit, the total response is the sum of the responses to each source acting alone.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) linearity.** The Superposition theorem is based on linearity: in a linear circuit, the total response is the sum of the responses to each source acting alone.
 
    A system is **linear** when it has two properties:
 
@@ -1357,6 +1646,8 @@
    - Dependent sources are never switched off during superposition.
    - Thevenin and Norton theorems also need linear circuits.
 
+   </details>
+
 24. **A load is connected to a network. At the terminal to which the load is connected, R_{\text{th}}=10 and V_{\text{th}}=40\text{V}. The maximum possible power supplied to the load is-** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*  
    (a) 160\text{ W}  
    (b) 80\text{ W}  
@@ -1364,7 +1655,11 @@
    (d) 1\text{ W}
 
    answer: c — 40\text{ W}  
-   explanation: **Correct answer: (c) 40 W.** Maximum power reaches the load when $R_L = R_{th} = 10\ \Omega$, and then $P_{max} = \frac{V_{th}^2}{4R_{th}} = \frac{40^2}{4 \times 10} = 40$ W.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 40 W.** Maximum power reaches the load when $R_L = R_{th} = 10\ \Omega$, and then $P_{max} = \frac{V_{th}^2}{4R_{th}} = \frac{40^2}{4 \times 10} = 40$ W.
 
    The **Thevenin equivalent** replaces any linear network, as seen from two terminals, by one voltage source $V_{th}$ in series with one resistor $R_{th}$. By the **Maximum Power Transfer Theorem**, the load takes the most power when $R_L = R_{th}$.
 
@@ -1387,6 +1682,8 @@
    - $P_{max} = V_{th}^2 / (4R_{th})$; using Norton: $P_{max} = I_N^2 R_N / 4$.
    - At this point efficiency is 50%: 40 W in the load, 40 W lost in $R_{th}$.
 
+   </details>
+
 25. **A power system is providing 200\text{ V ac at }25\text{ A}. The phase angle between current and voltage is 25^\circ. What is the power consumed by the system?** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
    a. 2113 w  
    b. 4531 w  
@@ -1394,7 +1691,11 @@
    d. 11831 w
 
    answer: b — 4531 w  
-   explanation: **Correct answer: (b) 4531 W.** Real (active) power in an AC circuit is $P = VI\cos\phi = 200 \times 25 \times \cos 25° \approx 4531$ W.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 4531 W.** Real (active) power in an AC circuit is $P = VI\cos\phi = 200 \times 25 \times \cos 25° \approx 4531$ W.
 
    In AC circuits, current and voltage may be out of step by a **phase angle φ**. Only the part of the current that is in phase with the voltage does useful work. So:
 
@@ -1423,6 +1724,8 @@
    - Pure resistor: φ = 0°, pf = 1; pure L or C: φ = 90°, P = 0.
    - Three-phase: $P = \sqrt{3} V_L I_L \cos\phi$.
 
+   </details>
+
 ### Transistors, Op-Amps & Amplifier Circuits (23)
 
 1. **What are the correct names of the three terminal connections over a Bipolar Junction Transistor?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 804]*  
@@ -1432,7 +1735,11 @@
    (d) Positive, Negative, Neutral
 
    answer: c — Emitter, Base, Collector  
-   explanation: **Correct answer: (c) Emitter, Base, Collector.** A Bipolar Junction Transistor (BJT) has three terminals named emitter, base and collector.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Emitter, Base, Collector.** A Bipolar Junction Transistor (BJT) has three terminals named emitter, base and collector.
 
    A **BJT** is a three-layer semiconductor device (NPN or PNP) with two p-n junctions. It is called "bipolar" because both electrons and holes carry the current. Each layer has its own terminal:
 
@@ -1461,6 +1768,8 @@
    - Current relation: $I_E = I_B + I_C$.
    - Symbol arrow is on the emitter: points out for NPN, in for PNP.
 
+   </details>
+
 2. **The relation between a, B in the transistor is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 851]*  
    (a) $\beta = \alpha/(1 + \alpha)$  
    (b) $\beta = 1 - \alpha$  
@@ -1468,7 +1777,11 @@
    (d) $\beta = a/(1 - \alpha)$
 
    answer: d — $\beta = a/(1 - \alpha)$  
-   explanation: **Correct answer: (d) $\beta = \alpha/(1 - \alpha)$.** This follows directly from the definitions of α and β and the fact that $I_E = I_B + I_C$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) $\beta = \alpha/(1 - \alpha)$.** This follows directly from the definitions of α and β and the fact that $I_E = I_B + I_C$.
 
    Two current gains describe a BJT:
 
@@ -1497,6 +1810,8 @@
    - $\gamma$ (common-collector current gain) $= I_E/I_B = \beta + 1 = \frac{1}{1-\alpha}$.
    - CB: current gain α < 1; CE: β (high); CC: β + 1 (highest).
 
+   </details>
+
 3. **What gate voltage needs to be applied to Enhancement-type N-channel MOSFET?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 853]*  
    (a) + VDD  
    (b) −VDD  
@@ -1504,7 +1819,11 @@
    (d) None of the above
 
    answer: a — + VDD  
-   explanation: **Correct answer: (a) +VDD.** An enhancement-type N-channel MOSFET is normally OFF and turns ON only when a positive gate-to-source voltage, larger than its threshold voltage, is applied.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) +VDD.** An enhancement-type N-channel MOSFET is normally OFF and turns ON only when a positive gate-to-source voltage, larger than its threshold voltage, is applied.
 
    A **MOSFET** (Metal-Oxide-Semiconductor Field-Effect Transistor) controls drain current with the gate voltage. In the **enhancement type**, no channel exists when the gate voltage is zero — the device is "normally off".
 
@@ -1531,6 +1850,8 @@
    - MOSFET gate is insulated by SiO₂, so input impedance is extremely high.
    - MOSFET is a voltage-controlled device.
 
+   </details>
+
 4. **What is the value of maximum efficiency of a transformer coupled class-A power amplifier?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 853]*  
    (a) 25%  
    (b) 30%  
@@ -1538,7 +1859,11 @@
    (d) 78%
 
    answer: c — 50%  
-   explanation: **Correct answer: (c) 50%.** The maximum theoretical efficiency of a transformer-coupled class A power amplifier is 50%, double the 25% of a series-fed (resistive load) class A amplifier.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 50%.** The maximum theoretical efficiency of a transformer-coupled class A power amplifier is 50%, double the 25% of a series-fed (resistive load) class A amplifier.
 
    **Efficiency** of a power amplifier is the AC power delivered to the load divided by the DC power taken from the supply. A **class A** amplifier keeps the transistor conducting for the full 360° of the input cycle, so it always draws a large DC bias current. This makes it low in distortion but wasteful.
 
@@ -1565,6 +1890,8 @@
 
    - Class B push-pull suffers crossover distortion; class AB removes it.
 
+   </details>
+
 5. **আদর্শ ভোল্টেজ উৎসের অভ্যন্তরীণ রোধ কত?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 48]]*
    ক. অসীম
    খ. অতি ক্ষুদ্র
@@ -1572,7 +1899,11 @@
    ঘ. অনেক বড়
 
    answer: গ — শূন্য  
-   explanation: **Correct answer: (গ) Zero.** An ideal voltage source has zero internal resistance, so its terminal voltage stays the same no matter how much current the load draws.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Zero.** An ideal voltage source has zero internal resistance, so its terminal voltage stays the same no matter how much current the load draws.
 
    A real source (like a battery) has some **internal resistance** $r$. When it supplies current $I$, part of the voltage is lost inside it, so the terminal voltage is $V = E - Ir$. The more current drawn, the more the voltage drops.
 
@@ -1594,6 +1925,8 @@
    - In superposition/Thevenin: turn off a voltage source → short circuit; a current source → open circuit.
    - Source conversion: $V = I \times R$ with the same R moved from series to parallel.
 
+   </details>
+
 6. **Which configuration of Bipolar Junction Transistor is known as voltage follower?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) Common collector  
    (খ) Common base  
@@ -1601,7 +1934,11 @@
    (ঘ) None of them
 
    answer: ক — Common collector  
-   explanation: **Correct answer: (ক) Common collector.** In the common collector configuration the output (emitter voltage) follows the input (base voltage) with a voltage gain of about 1, so it is called an emitter follower or voltage follower.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Common collector.** In the common collector configuration the output (emitter voltage) follows the input (base voltage) with a voltage gain of about 1, so it is called an emitter follower or voltage follower.
 
    In a **common collector (CC)** circuit, the input goes to the base, the output is taken from the emitter, and the collector is common to both (connected to the supply, which is AC ground). The emitter voltage is always about 0.7 V below the base voltage. So when the base voltage rises or falls, the emitter voltage rises or falls by the same amount — it "follows" the input.
 
@@ -1628,6 +1965,8 @@
    - CE is the most widely used amplifier configuration.
    - Op-amp voltage follower: output tied to the inverting input, gain = 1.
 
+   </details>
+
 7. **নন-ইনভারটিং অপারেশনাল অ্যাম্প্লিফায়ারের ইনপুট রেজিস্টেন্স ১০ কিলো ওহম এবং ফিডব্যাক রেজিস্টেন্স ২০ কিলো ওহম হলে ক্লোজড-লুপ গেইন কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) ১  
    (খ) ২  
@@ -1636,7 +1975,11 @@
    **Ans: গ**
 
    answer: গ — ৩  
-   explanation: **Correct answer: (গ) 3.** The closed-loop gain of a non-inverting op-amp is $A_v = 1 + \frac{R_f}{R_{in}} = 1 + \frac{20\text{ k}\Omega}{10\text{ k}\Omega} = 3$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) 3.** The closed-loop gain of a non-inverting op-amp is $A_v = 1 + \frac{R_f}{R_{in}} = 1 + \frac{20\text{ k}\Omega}{10\text{ k}\Omega} = 3$.
 
    An **operational amplifier (op-amp)** is a high-gain amplifier with two inputs: inverting (−) and non-inverting (+). In the **non-inverting amplifier**, the signal goes to the + input. A feedback resistor $R_f$ connects the output to the − input, and a resistor $R_{in}$ (often called $R_1$) connects the − input to ground.
 
@@ -1660,9 +2003,14 @@
    - Voltage follower: gain = 1, very high input impedance (buffer).
    - Ideal op-amp: infinite gain, infinite input impedance, zero output impedance.
 
+   </details>
+
 8. **জাংশন ফিল্ড ইফেক্ট ট্রানজিস্টর- কারেন্ট নিয়ন্ত্রিত** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
 
-   explanation: **Correct answer: The statement is false — a JFET (Junction Field-Effect Transistor) is a voltage-controlled device, not current-controlled.** Its drain current is controlled by the gate-to-source voltage, and the gate draws almost no current.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: The statement is false — a JFET (Junction Field-Effect Transistor) is a voltage-controlled device, not current-controlled.** Its drain current is controlled by the gate-to-source voltage, and the gate draws almost no current.
 
    A **JFET** has a channel of n-type (or p-type) semiconductor between the **source** and the **drain**. The **gate** is a p-n junction formed on the side of this channel. In normal use the gate junction is **reverse-biased**:
 
@@ -1684,6 +2032,8 @@
    - Shockley equation: $I_D = I_{DSS}\left(1 - \frac{V_{GS}}{V_P}\right)^2$.
    - $I_{DSS}$ is the maximum drain current, at $V_{GS} = 0$.
 
+   </details>
+
 9. **বাইপোলার জংশন ট্রানজিস্টরের-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    (ক) মাঝের লেয়ারটি সর্বদা N টাইপ  
    (খ) ইমিটার লেয়ার সবচেয়ে বেশি প্রশস্ত  
@@ -1691,7 +2041,11 @@
    (ঘ) কালেক্টর লেয়ার সবচেয়ে বেশি প্রশস্ত
 
    answer: ঘ — কালেক্টর লেয়ার সবচেয়ে বেশি প্রশস্ত  
-   explanation: **Correct answer: (ঘ) The collector layer is the widest.** In a BJT the collector is made the largest region because it must collect almost all the carriers and get rid of the most heat.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) The collector layer is the widest.** In a BJT the collector is made the largest region because it must collect almost all the carriers and get rid of the most heat.
 
    A BJT has three regions, and each is built differently for its job:
 
@@ -1720,10 +2074,15 @@
    - $I_E = I_B + I_C$; $I_B$ is only a few percent of $I_E$.
    - Emitter and collector are not interchangeable, because their doping and size differ.
 
+   </details>
+
 10. **জংশন ফিল্ড ইফেক্ট ট্রানজিস্টর-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    **Ans:** কারেন্ট নিয়ন্ত্রিত
 
-   explanation: **Correct answer: voltage controlled.** In a JFET (Junction Field Effect Transistor), the voltage between gate and source ($V_{GS}$) controls the drain current. The gate draws almost no current.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: voltage controlled.** In a JFET (Junction Field Effect Transistor), the voltage between gate and source ($V_{GS}$) controls the drain current. The gate draws almost no current.
 
    A JFET has a *channel* (a narrow path of n-type or p-type semiconductor) between the **source** and the **drain**. The **gate** forms a p-n junction with this channel. In normal use, this gate junction is kept **reverse biased**. A reverse-biased junction lets almost no current through, so the gate current is nearly zero.
 
@@ -1744,10 +2103,15 @@
    - $I_{DSS}$ is the maximum drain current, when $V_{GS} = 0$.
    - A JFET is a **depletion-mode** device: it is ON at $V_{GS} = 0$.
 
+   </details>
+
 11. **ইমিটার ফলোয়ার ব্যবহারের প্রধান উদ্দেশ্য কি?-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
    **Ans:** কারেন্ট গেইন
 
-   explanation: **Correct answer: impedance matching (buffering).** The main purpose of an emitter follower is to connect a high-impedance source to a low-impedance load without loading the source. It has very high input impedance and very low output impedance.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: impedance matching (buffering).** The main purpose of an emitter follower is to connect a high-impedance source to a low-impedance load without loading the source. It has very high input impedance and very low output impedance.
 
    An **emitter follower** is the common collector (CC) BJT amplifier. The input goes to the base and the output is taken from the emitter. The emitter voltage stays about 0.7 V below the base voltage, so it "follows" the input. This means its **voltage gain is about 1** — it does not make the voltage bigger.
 
@@ -1771,10 +2135,15 @@
 
    - CC = emitter follower; its phase shift is 0°. CE gives 180° phase shift.
 
+   </details>
+
 12. **ট্রানজিস্টরের সার্কিট সঠিকভাবে বায়াসিং করা না হলে-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
    **Ans:** আউটপুট সিগন্যাল বিকৃত হতে পারে
 
-   explanation: **Correct answer: the output signal can be distorted.** Wrong biasing places the operating point near cut-off or saturation, so part of the signal gets clipped.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: the output signal can be distorted.** Wrong biasing places the operating point near cut-off or saturation, so part of the signal gets clipped.
 
    *Biasing* means applying fixed DC voltages to a transistor so that it sits at a steady working point before any signal arrives. This working point is called the **Q-point** (quiescent point). It is written as $(V_{CE}, I_C)$ and lies on the **DC load line**.
 
@@ -1799,6 +2168,8 @@
    - Voltage divider bias is the most stable common biasing method.
    - **Thermal runaway**: rising temperature raises collector current, which heats the transistor more; good bias design prevents it.
 
+   </details>
+
 13. **Which of the following amplifier is used in a digital to analog coverter circuit?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
    (ক) Non-inverting amplifier  
    (খ) Summer circuit  
@@ -1806,7 +2177,11 @@
    (ঘ) Difference amplifier circuit
 
    answer: খ — Summer circuit  
-   explanation: **Correct answer: (খ) Summer circuit.** A DAC (Digital-to-Analog Converter) adds the weighted value of each input bit. The op-amp circuit that adds several inputs is the summing amplifier (summer).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Summer circuit.** A DAC (Digital-to-Analog Converter) adds the weighted value of each input bit. The op-amp circuit that adds several inputs is the summing amplifier (summer).
 
    A digital number like 1011 means $1\times8 + 0\times4 + 1\times2 + 1\times1$. To turn it into a voltage, a DAC gives each bit a "weight" (a power of 2) and then **adds** all the weighted parts.
 
@@ -1836,6 +2211,8 @@
 
    - Two DAC types: **binary-weighted resistor** (needs many resistor values) and **R-2R ladder** (needs only two values, more practical).
 
+   </details>
+
 14. **When a step signal input is applying to an-amp integrator, the output will be-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (ক) A ramp  
    (খ) A sinusoidal wave  
@@ -1843,7 +2220,11 @@
    (ঘ) A triangular wave with bc bias
 
    answer: ক — A ramp  
-   explanation: **Correct answer: (ক) A ramp.** An op-amp integrator gives an output that is the time integral of the input. The integral of a constant (step) voltage is a straight line that grows with time — a ramp.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) A ramp.** An op-amp integrator gives an output that is the time integral of the input. The integral of a constant (step) voltage is a straight line that grows with time — a ramp.
 
    An **op-amp integrator** is an inverting amplifier in which the feedback resistor is replaced by a capacitor $C_F$. Its output is:
 
@@ -1876,6 +2257,8 @@
    - A practical integrator puts a large resistor in parallel with $C_F$ to stop DC drift.
    - An integrator acts like a **low-pass filter**; a differentiator acts like a **high-pass filter**.
 
+   </details>
+
 15. **Generally, the gain of a transistor amplifier falls at high frequency due to the** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (ক) Internal capacitance of the device  
    (খ) coupling capacitor at the input  
@@ -1883,7 +2266,11 @@
    (ঘ) coupling capacitor at the output
 
    answer: ক — Internal capacitance of the device  
-   explanation: **Correct answer: (ক) Internal capacitance of the device.** At high frequency, the tiny junction capacitances inside the transistor pass the signal away, so gain falls.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Internal capacitance of the device.** At high frequency, the tiny junction capacitances inside the transistor pass the signal away, so gain falls.
 
    Every BJT has small built-in capacitances across its junctions: between base and emitter ($C_{be}$) and between base and collector ($C_{bc}$). They are only a few picofarads. The reactance of a capacitor is $X_C = \frac{1}{2\pi fC}$, so at low frequency these capacitors act like open circuits and do nothing.
 
@@ -1905,6 +2292,8 @@
    - **Bandwidth** = upper cut-off frequency − lower cut-off frequency (the −3 dB points).
    - Miller capacitance: $C_M = C_{bc}(1 + A_v)$.
 
+   </details>
+
 16. **n-p-n ট্রানজিস্টরে 'P' অংশটি কী?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. নিঃসরক  
    B. সংগ্রাহক  
@@ -1912,7 +2301,11 @@
    D. বিাবর্ধক
 
    answer: C — ভিত্তি  
-   explanation: **Correct answer: C (base).** In an n-p-n transistor, the thin middle p-layer is the base.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C (base).** In an n-p-n transistor, the thin middle p-layer is the base.
 
    A BJT (Bipolar Junction Transistor) is made of three doped semiconductor layers. In an **n-p-n** transistor, a thin p-type layer sits between two n-type layers:
 
@@ -1939,6 +2332,8 @@
    - In npn, the main carriers are **electrons**; in pnp, **holes**.
    - $I_E = I_B + I_C$.
 
+   </details>
+
 17. **Active region এ BJT এর base-emitter and base collector কোন bias এ থাকে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Forward - Reverse  
    b) Reverse - Forward  
@@ -1946,7 +2341,11 @@
    d) Reverse -Reverse
 
    answer: a — Forward - Reverse  
-   explanation: **Correct answer: a) Forward - Reverse.** In the active region, the base-emitter junction is forward biased and the base-collector junction is reverse biased.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) Forward - Reverse.** In the active region, the base-emitter junction is forward biased and the base-collector junction is reverse biased.
 
    A BJT has two p-n junctions. *Forward bias* means the junction is pushed to conduct; *reverse bias* means it is pushed to block. Which way each junction is biased decides the transistor's operating region.
 
@@ -1975,6 +2374,8 @@
    - In a digital switch, a transistor moves between **cut-off** and **saturation**.
    - In saturation, $V_{CE(sat)} \approx 0.2$ V.
 
+   </details>
+
 18. **For an n-channel enhancement type MOSFET, if the source is connected at a higher potential than that of the bulk (i.e. V_{SB} > 0), the threshold voltage V_T of the MOSFET will-** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Remain unchanged  
    b) decrease  
@@ -1982,7 +2383,11 @@
    d) increase
 
    answer: d — increase  
-   explanation: **Correct answer: d) increase.** When the source is at a higher potential than the body ($V_{SB} > 0$), the threshold voltage of an n-channel MOSFET goes up. This is called the **body effect**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d) increase.** When the source is at a higher potential than the body ($V_{SB} > 0$), the threshold voltage of an n-channel MOSFET goes up. This is called the **body effect**.
 
    The **threshold voltage** ($V_T$) is the minimum gate-source voltage needed to form a conducting channel between source and drain. The **body** (also called the bulk or substrate) is the p-type base on which an n-channel MOSFET is built. It acts like a second, "back" gate.
 
@@ -2004,6 +2409,8 @@
    - In stacked transistors of a CMOS gate, upper transistors suffer body effect and switch more slowly.
    - An enhancement MOSFET is OFF at $V_{GS} = 0$; a depletion MOSFET is ON at $V_{GS} = 0$.
 
+   </details>
+
 19. **Op-amp এর ক্ষেত্রে কোনটি সত্য?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Large input impedance  
    b) Large output impedance  
@@ -2011,7 +2418,11 @@
    d) All of these
 
    answer: a — Large input impedance  
-   explanation: **Correct answer: a) Large input impedance.** An op-amp has a very large (ideally infinite) input impedance, so its inputs draw almost no current.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) Large input impedance.** An op-amp has a very large (ideally infinite) input impedance, so its inputs draw almost no current.
 
    An **op-amp** (operational amplifier) is a high-gain differential amplifier. It amplifies the difference between its two inputs: the non-inverting input (+) and the inverting input (−).
 
@@ -2041,6 +2452,8 @@
    - Input current is about zero because input impedance is infinite.
    - The popular IC **741** is a general-purpose op-amp.
 
+   </details>
+
 20. **With zero volts on both inputs, what is the ideal output of an Operational Amplifier?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
    a) Equal to Zero  
    b) Same as positive input voltage  
@@ -2048,7 +2461,11 @@
    d) Same as negative input voltage
 
    answer: a — Equal to Zero  
-   explanation: **Correct answer: a) Equal to Zero.** An ideal op-amp amplifies only the difference between its two inputs. With 0 V on both, the difference is zero, so the output is zero.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) Equal to Zero.** An ideal op-amp amplifies only the difference between its two inputs. With 0 V on both, the difference is zero, so the output is zero.
 
    An op-amp's output follows this rule:
 
@@ -2071,6 +2488,8 @@
    - **Slew rate**: maximum rate of change of output voltage (V/µs); 741 ≈ 0.5 V/µs.
    - **Comparator**: open-loop op-amp; output swings to + or − saturation depending on which input is larger.
 
+   </details>
+
 21. **In common base circuit of a transistor, current amplification factor is 0.95. Calculate the emitter current if base current is 0.2mA.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
    A. 2mA  
    B. 4mA  
@@ -2078,7 +2497,11 @@
    D. 8mA
 
    answer: B — 4mA  
-   explanation: **Correct answer: B. 4mA.** Using $I_B = I_E(1 - \alpha)$ with $\alpha = 0.95$ and $I_B = 0.2$ mA gives $I_E = 4$ mA.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B. 4mA.** Using $I_B = I_E(1 - \alpha)$ with $\alpha = 0.95$ and $I_B = 0.2$ mA gives $I_E = 4$ mA.
 
    In the **common base** connection, the current amplification factor is **α (alpha)**:
 
@@ -2112,6 +2535,8 @@
 
    - Here $\beta = \frac{0.95}{0.05} = 19$, and $I_C = \beta I_B = 19 \times 0.2 = 3.8$ mA — the same answer.
 
+   </details>
+
 22. **The common collector amplifier is also known as ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
    a. Collector follower  
    b. Base follower  
@@ -2119,7 +2544,11 @@
    d. Integrator
 
    answer: c — Emitter follower  
-   explanation: **Correct answer: c. Emitter follower.** In a common collector amplifier, the output is taken from the emitter, and the emitter voltage "follows" the input base voltage. So it is called an emitter follower.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c. Emitter follower.** In a common collector amplifier, the output is taken from the emitter, and the emitter voltage "follows" the input base voltage. So it is called an emitter follower.
 
    In the **common collector (CC)** configuration, the collector is connected to the supply (AC ground), the input goes into the **base**, and the output is taken across a resistor at the **emitter**.
 
@@ -2148,6 +2577,8 @@
    - FET equivalent of the emitter follower: **source follower** (common drain).
    - Op-amp equivalent: **voltage follower** (unity-gain buffer).
 
+   </details>
+
 23. **Negative feedback in an amplifier ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
    a. Reduces the gain  
    b. Increases the gain  
@@ -2155,7 +2586,11 @@
    d. Converts the amplifier into an oscillator
 
    answer: a — Reduces the gain  
-   explanation: **Correct answer: a. Reduces the gain.** Negative feedback sends part of the output back to the input in opposite phase, so it partly cancels the input and the overall gain becomes smaller.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a. Reduces the gain.** Negative feedback sends part of the output back to the input in opposite phase, so it partly cancels the input and the overall gain becomes smaller.
 
    *Feedback* means taking a part of the output and feeding it back to the input. In **negative feedback**, the fed-back signal is **opposite** in phase to the input, so it subtracts from it. If the amplifier's gain without feedback is $A$ and the fraction fed back is $\beta$, the gain with feedback is:
 
@@ -2183,6 +2618,8 @@
    - When $A\beta \gg 1$, $A_f \approx 1/\beta$ — gain depends only on the feedback network, not on the transistor.
    - Voltage-series feedback raises input impedance and lowers output impedance.
 
+   </details>
+
 ### Passive Components & Materials (13)
 
 1. **Which element stores electrical energy in an electric field?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -2192,7 +2629,11 @@
     ঘ) resistor
 
    answer: খ — capacitor  
-   explanation: **Correct answer: খ) capacitor.** A capacitor stores electrical energy in the electric field between its two plates.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: খ) capacitor.** A capacitor stores electrical energy in the electric field between its two plates.
 
    A **capacitor** is made of two conductors (plates) separated by an insulator called a *dielectric*. When a voltage is applied, one plate gets positive charge and the other gets negative charge. An **electric field** forms in the dielectric between them, and the energy is stored in this field. The stored energy is:
 
@@ -2217,6 +2658,8 @@
    - A capacitor blocks DC and passes AC; an inductor passes DC and opposes changes in current.
    - Capacitor voltage cannot change suddenly; inductor current cannot change suddenly.
 
+   </details>
+
 2. **Which one is a passive electronic component?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Transistor  
     খ) Operational Amplifier  
@@ -2224,7 +2667,11 @@
     ঘ) SCR
 
    answer: গ — Resistor  
-   explanation: **Correct answer: গ) Resistor.** A resistor is a passive component: it cannot amplify a signal or give power gain, and it does not need a power source to do its job.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: গ) Resistor.** A resistor is a passive component: it cannot amplify a signal or give power gain, and it does not need a power source to do its job.
 
    Electronic components fall into two groups:
 
@@ -2252,6 +2699,8 @@
    - A simple quick test: "Can it amplify or supply power?" Yes → active. No → passive.
    - A plain p-n diode is classed as passive by some books and active by others; a tunnel diode (negative resistance) is active.
 
+   </details>
+
 3. **_____ acts as an active component in a circuit.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 860]*  
    (a) Register  
    (b) Transistor  
@@ -2259,7 +2708,11 @@
    (d) Capacitor
 
    answer: b — Transistor  
-   explanation: **Correct answer: (b) Transistor.** A transistor is an active component because it can amplify a signal and control a large current with a small one.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Transistor.** A transistor is an active component because it can amplify a signal and control a large current with a small one.
 
    An **active component** can inject power into a circuit or give **power gain**, using energy from a DC supply. A transistor does this: in a BJT, a small base current controls a much larger collector current ($I_C = \beta I_B$). That is why transistors are used as **amplifiers** and **switches**.
 
@@ -2283,6 +2736,8 @@
    - Transistor invented in **1947** at Bell Labs by Bardeen, Brattain and Shockley.
    - Three transistor uses: amplifier, switch, oscillator.
 
+   </details>
+
 4. **What does inductance depend on?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 887]*  
    (a) Number of turns in the coil  
    (b) Permeability of the core material  
@@ -2290,7 +2745,11 @@
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** The inductance of a coil depends on the number of turns, the permeability of the core, and the cross-sectional area of the coil (and also its length).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** The inductance of a coil depends on the number of turns, the permeability of the core, and the cross-sectional area of the coil (and also its length).
 
    *Inductance* ($L$) is the property of a coil that opposes any change in the current through it. Its unit is the **henry (H)**. For a long coil (solenoid):
 
@@ -2317,6 +2776,8 @@
    - Induced EMF: $e = -L\frac{di}{dt}$ (the minus sign is **Lenz's law**).
    - Inductive reactance: $X_L = 2\pi fL$; series inductors add like resistors.
 
+   </details>
+
 5. **কোন পদার্থ দিয়ে ইনসুলেটর তৈরি করা হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) স্টিল  
    b) কপার  
@@ -2324,7 +2785,11 @@
    d) এলুমিনিয়াম
 
    answer: c — পোরসেলিন  
-   explanation: **Correct answer: c) porcelain.** Porcelain is a ceramic with very high electrical resistance, so it is widely used to make insulators, especially for power lines.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) porcelain.** Porcelain is a ceramic with very high electrical resistance, so it is widely used to make insulators, especially for power lines.
 
    An **insulator** is a material that does not let electric current flow easily, because it has almost no free electrons. Insulators hold up and separate live wires so current does not leak to poles, towers or the ground.
 
@@ -2347,6 +2812,8 @@
    - Types of line insulators: pin, suspension (disc), strain, shackle, post.
    - **ACSR** = Aluminium Conductor Steel Reinforced.
 
+   </details>
+
 6. **১ পিকো ফ্যারাডে = কত ফ্যারাডে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) 10^{-9}  
    (খ) 10^{-10}  
@@ -2355,7 +2822,11 @@
    **Ans: ঘ**
 
    answer: ঘ — 10^{-12}  
-   explanation: **Correct answer: (ঘ) $10^{-12}$.** The prefix "pico" means $10^{-12}$, so 1 picofarad = $10^{-12}$ farad.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) $10^{-12}$.** The prefix "pico" means $10^{-12}$, so 1 picofarad = $10^{-12}$ farad.
 
    The **farad (F)** is the SI unit of capacitance. One farad is a very large value, so real capacitors are usually given in smaller units with SI prefixes:
 
@@ -2382,6 +2853,8 @@
 
    - 1 µF = 1000 nF = $10^{6}$ pF.
 
+   </details>
+
 7. **পাইজোইলেক্ট্রিক ইফেক্টও কারণ কি?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) ক্রিস্টাল উপর ম্যাগনেটিক ফিল্ডের প্রভাব  
    (খ) দুটি ক্রিস্টালের সংযোগস্থলে তাপ প্রভাব  
@@ -2390,7 +2863,11 @@
    **Ans: গ**
 
    answer: গ — ক্রিস্টালের উপর চাপ প্রয়োগ  
-   explanation: **Correct answer: (গ) applying pressure on a crystal.** The piezoelectric effect is the electric charge (voltage) that appears across certain crystals when mechanical pressure or stress is applied to them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) applying pressure on a crystal.** The piezoelectric effect is the electric charge (voltage) that appears across certain crystals when mechanical pressure or stress is applied to them.
 
    The word "piezo" comes from Greek and means "to press". Some crystals, like **quartz**, have no centre of symmetry in their structure. When you squeeze or bend such a crystal, its positive and negative charges shift slightly apart. This creates a voltage across the crystal's faces. This is the **direct piezoelectric effect**.
 
@@ -2414,6 +2891,8 @@
    - Materials: quartz, Rochelle salt, tourmaline, PZT (lead zirconate titanate).
    - Uses: crystal oscillators (CPU clock), quartz watches, gas lighters, microphones, ultrasound transducers.
 
+   </details>
+
 8. **ইন্ডাক্টরের ইন্ডাক্টেন্স নিম্নের কোনটির উপর নির্ভর করেনা?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)]*  
    (ক) ব্যবহৃত কোরের প্রস্থচ্ছেদের ক্ষেত্রফল  
    (খ) ব্যবহৃত তারের প্যাচ সংখ্যা  
@@ -2422,7 +2901,11 @@
    **Ans: গ**
 
    answer: গ — ব্যবহৃত তারের পুরুত্ব  
-   explanation: **Correct answer: (গ) thickness of the wire used.** The inductance of a coil depends on the turns, core area, core length and core permeability — not on how thick the wire is.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) thickness of the wire used.** The inductance of a coil depends on the turns, core area, core length and core permeability — not on how thick the wire is.
 
    *Inductance* ($L$) measures how strongly a coil opposes a change in its current. For a coil wound on a core:
 
@@ -2449,6 +2932,8 @@
    - Energy stored: $\frac{1}{2}LI^2$ in a magnetic field.
    - Iron core → high $\mu$ → high $L$; air core → low $L$, used at high frequency.
 
+   </details>
+
 9. **নিচের কোন সেলটি শুষ্ক কিন্তু পুনরায় চার্জযোগ্য?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
    (ক) নিকেল-ক্যাডমিয়াম  
    (খ) মারকারি  
@@ -2457,7 +2942,11 @@
    **Ans: ক**
 
    answer: ক — নিকেল-ক্যাডমিয়াম  
-   explanation: **Correct answer: (ক) nickel-cadmium.** A Ni-Cd cell is a sealed dry-type cell that can be recharged hundreds of times.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) nickel-cadmium.** A Ni-Cd cell is a sealed dry-type cell that can be recharged hundreds of times.
 
    A **dry cell** uses a paste or a sealed electrolyte instead of free liquid, so it does not spill. A **rechargeable** (secondary) cell can be charged again by passing current through it in the reverse direction.
 
@@ -2483,9 +2972,14 @@
 
    - Ni-Cd suffers from the **memory effect**.
 
+   </details>
+
 10. **দুইটি সমান্তরাল পরিবাহী কে কোন অপরিবাহী দ্বারা পৃথক করা হলে তাকে কি বলে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*
 
-   explanation: **Correct answer: capacitor.** Two parallel conductors separated by an insulating material form a capacitor, which stores electric charge.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: capacitor.** Two parallel conductors separated by an insulating material form a capacitor, which stores electric charge.
 
    A **capacitor** is built from two conducting plates placed close to each other. Between them is an insulator called a **dielectric** — for example air, paper, mica, ceramic or plastic film. When a voltage is applied, one plate collects positive charge and the other collects equal negative charge. The dielectric does not let the charges cross, so they stay stored and create an electric field.
 
@@ -2507,6 +3001,8 @@
    - Capacitors in **parallel add** ($C = C_1 + C_2$); in **series** they combine like resistors in parallel.
    - A capacitor blocks DC and passes AC; capacitive reactance $X_C = \frac{1}{2\pi fC}$.
 
+   </details>
+
 11. **ইন্ডাক্টরের ইন্ডাক্টেন্স নিম্নের কোনটির উপর নির্ভর করে না?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) ব্যবহৃত কোরের প্রস্থচ্ছেদের ক্ষেত্রফল  
    (খ) ব্যবহৃত তারের প্যাচ সংখ্যা  
@@ -2514,7 +3010,11 @@
    (ঘ) ব্যবহৃত কোরের দৈর্ঘ্য
 
    answer: গ — ব্যবহৃত তারের পুরুত্ব  
-   explanation: **Correct answer: (গ) thickness of the wire used.** Inductance depends on the number of turns, the core's cross-sectional area, the core's length and the core's permeability — but not on the wire's thickness.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) thickness of the wire used.** Inductance depends on the number of turns, the core's cross-sectional area, the core's length and the core's permeability — but not on the wire's thickness.
 
    *Inductance* is the ability of a coil to oppose changes in the current flowing through it, by producing a back-EMF. For a coil, the standard formula is:
 
@@ -2536,6 +3036,8 @@
    - Inductive reactance $X_L = 2\pi fL$ — it rises with frequency, so an inductor blocks high-frequency AC and passes DC.
    - Mutual inductance $M = k\sqrt{L_1 L_2}$, where $k$ is the coupling coefficient.
 
+   </details>
+
 12. **নিচের কোন সেলটি শুষ্ক কিন্তু পুনরায় চার্জযোগ্য?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) নিকেল-ক্যাডমিয়াম  
    (খ) মার্কারি  
@@ -2543,7 +3045,11 @@
    (ঘ) সোলার
 
    answer: ক — নিকেল-ক্যাডমিয়াম  
-   explanation: **Correct answer: (ক) nickel-cadmium.** The Ni-Cd cell is a sealed, dry-type cell that can be recharged many times.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) nickel-cadmium.** The Ni-Cd cell is a sealed, dry-type cell that can be recharged many times.
 
    A cell is **primary** if it can be used only once, and **secondary** (rechargeable) if its chemical reaction can be reversed by charging. A **dry** cell keeps its electrolyte as a paste or sealed inside, so it does not leak.
 
@@ -2568,6 +3074,8 @@
    - Lead-acid: 2 V per cell; a 12 V car battery has 6 cells.
    - Ni-Cd shows the **memory effect** (loses capacity if often recharged before fully discharged); Ni-MH and Li-ion largely avoid it.
 
+   </details>
+
 13. **কোন ধরনের ম্যাটেরিয়ালের Permeability স্পেস এর তুলনায় কম?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Ferromagnetic  
    b) Paramagnetic  
@@ -2575,7 +3083,11 @@
    d) Bipolar
 
    answer: c — Diamagnetic  
-   explanation: **Correct answer: c) Diamagnetic.** Diamagnetic materials have relative permeability slightly less than 1, so their permeability is lower than that of free space.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) Diamagnetic.** Diamagnetic materials have relative permeability slightly less than 1, so their permeability is lower than that of free space.
 
    *Permeability* ($\mu$) tells how easily a material lets magnetic field lines pass through it. Free space (vacuum) has permeability $\mu_0$. We compare materials using **relative permeability** $\mu_r = \mu/\mu_0$, and *magnetic susceptibility* $\chi = \mu_r - 1$.
 
@@ -2597,6 +3109,8 @@
 
    - Above the **Curie temperature**, a ferromagnetic material becomes paramagnetic.
 
+   </details>
+
 ### Semiconductor Devices & Diodes (13)
 
 1. **Which semiconductor material is most commonly used in electronic devices?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 803]*  
@@ -2606,7 +3120,11 @@
    (d) Iron
 
    answer: b — Silicon  
-   explanation: **Correct answer: (b) Silicon.** Silicon is the most widely used semiconductor material in electronic devices and integrated circuits.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Silicon.** Silicon is the most widely used semiconductor material in electronic devices and integrated circuits.
 
    A **semiconductor** is a material whose conductivity is between that of a conductor and an insulator. Its conductivity can be controlled by **doping** — adding tiny amounts of impurities to make n-type or p-type material. Silicon (Si) has 4 valence electrons, which makes it ideal for this.
 
@@ -2632,6 +3150,8 @@
    - Trivalent dopants (boron, gallium) make **p-type**; pentavalent dopants (phosphorus, arsenic) make **n-type**.
    - Pure semiconductor = **intrinsic**; doped = **extrinsic**.
 
+   </details>
+
 2. **Working principle of a Tunnel Diode:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
    (a) Quantum mechanical tunneling  
    (b) Zener breakdown  
@@ -2639,7 +3159,11 @@
    (d) lonization tunneling
 
    answer: a — Quantum mechanical tunneling  
-   explanation: **Correct answer: (a) Quantum mechanical tunneling.** A tunnel diode works because electrons pass straight through its extremely thin junction barrier by quantum tunneling.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Quantum mechanical tunneling.** A tunnel diode works because electrons pass straight through its extremely thin junction barrier by quantum tunneling.
 
    A **tunnel diode** (also called the **Esaki diode**, after Leo Esaki who invented it in 1957) is a p-n junction in which both sides are **very heavily doped**. Heavy doping makes the junction (depletion region) extremely thin — around 10 nm.
 
@@ -2666,6 +3190,8 @@
 
    - Esaki won the **1973 Nobel Prize** in Physics.
 
+   </details>
+
 3. **একটি ডায়োডের সাংকেতিক চিত্রে দেখানো তীর চিহ্নটি কী নির্দেশ করে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) গ্রাউন্ড  
    b) ইলেকট্রন প্রবাহের দিক  
@@ -2673,7 +3199,11 @@
    d) বিদ্যুৎ (current) প্রবাহের দিক
 
    answer: d — বিদ্যুৎ (current) প্রবাহের দিক  
-   explanation: **Correct answer: d) direction of current flow.** The arrow (triangle) in a diode symbol points in the direction in which conventional current flows when the diode is forward biased.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d) direction of current flow.** The arrow (triangle) in a diode symbol points in the direction in which conventional current flows when the diode is forward biased.
 
    A **diode** lets current flow easily in one direction only. Its symbol is a triangle (arrow) pointing at a bar:
 
@@ -2698,6 +3228,8 @@
    - Forward voltage drop: about **0.7 V** for silicon, **0.3 V** for germanium.
    - In a BJT symbol, the arrow on the emitter also shows conventional current: NPN arrow points out, PNP arrow points in.
 
+   </details>
+
 4. **একটি ডায়োডে ডিপলেশন লেয়ার কখন তৈরি হয়?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    (ক) ফরওয়ার্ড বায়াস করলে  
    (খ) রিভার্স বায়াস করলে  
@@ -2706,7 +3238,11 @@
    **Ans: গ**
 
    answer: গ — ডায়োড তৈরির সময়  
-   explanation: **Correct answer: (গ) ডায়োড তৈরির সময় (when the diode is made).** The depletion layer forms by itself the moment the p-region and the n-region are joined. No battery or bias is needed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) ডায়োড তৈরির সময় (when the diode is made).** The depletion layer forms by itself the moment the p-region and the n-region are joined. No battery or bias is needed.
 
    **Why it forms.** A *p-type* region has many *holes* (missing electrons that act like positive carriers). An *n-type* region has many free electrons. When the two touch, electrons from the n-side *diffuse* (spread from high to low concentration) into the p-side and fill holes there. Holes diffuse the other way. Near the junction this leaves fixed positive donor ions on the n-side and fixed negative acceptor ions on the p-side. These ions cannot move, and the thin zone around the junction now has no free carriers. That zone is the *depletion layer*. The ions create an electric field (the *barrier potential*), which soon stops more diffusion, so the layer settles at a fixed width.
 
@@ -2726,6 +3262,8 @@
    - The depletion layer is also called the *space-charge region* or *transition region*.
    - Its built-in field points from the n-side to the p-side.
 
+   </details>
+
 5. **ব্রেকডাউন ঘটলে জিনার ডায়োডের ক্ষেত্রে কোনটি প্রায় অপরিবর্তিত থাকে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    (ক) ভোল্টেজ  
    (খ) কারেন্ট  
@@ -2734,7 +3272,11 @@
    **Ans: ক**
 
    answer: ক — ভোল্টেজ  
-   explanation: **Correct answer: (ক) ভোল্টেজ (voltage).** After breakdown, the voltage across a Zener diode stays almost fixed at its Zener voltage $V_Z$, even when the current through it changes a lot.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) ভোল্টেজ (voltage).** After breakdown, the voltage across a Zener diode stays almost fixed at its Zener voltage $V_Z$, even when the current through it changes a lot.
 
    **Why it is right.** A *Zener diode* is a heavily doped diode built to work safely in *reverse breakdown*. Breakdown means the reverse voltage is high enough that a large reverse current suddenly starts to flow. In a normal diode this can burn the device, but a Zener diode is designed for it. Once it reaches $V_Z$, a small extra rise in voltage lets a big extra current flow, so the voltage across it barely moves. This is why a Zener diode is used as a **voltage regulator** and a **voltage reference**: put it in parallel with a load, and the load voltage stays near $V_Z$.
 
@@ -2749,6 +3291,8 @@
    - A series resistor is always used to limit Zener current.
    - In forward bias a Zener diode acts like a normal diode (about 0.7 V drop for silicon).
 
+   </details>
+
 6. **ফুল-ওয়েভ রেক্টিফায়ারের কর্মদক্ষতা কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    (ক) ৪০.৬%  
    (খ) ৮১.২%  
@@ -2757,7 +3301,11 @@
    **Ans: খ**
 
    answer: খ — ৮১.২%  
-   explanation: **Correct answer: (খ) ৮১.২%.** The maximum theoretical efficiency of a full-wave rectifier is 81.2%, which is exactly twice the 40.6% of a half-wave rectifier.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) ৮১.২%.** The maximum theoretical efficiency of a full-wave rectifier is 81.2%, which is exactly twice the 40.6% of a half-wave rectifier.
 
    **Why it is right.** A *rectifier* changes AC into DC. *Efficiency* here means how much of the AC input power becomes DC power in the load: $\eta = P_{dc}/P_{ac}$. A full-wave rectifier uses **both** halves of the AC cycle (a centre-tapped circuit uses two diodes, a bridge uses four). For a full-wave output, $V_{dc} = 2V_m/\pi$ and $V_{rms} = V_m/\sqrt{2}$, so
 
@@ -2783,10 +3331,15 @@
    | Output ripple frequency | $f$ (50 Hz) | $2f$ (100 Hz) |
    | PIV per diode | $V_m$ | $2V_m$ (centre-tap), $V_m$ (bridge) |
 
+   </details>
+
 7. **নিম্নের কোনটি চার লেয়ার বিশিষ্ট ডিভাইস?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
    **Ans:** সিলিকন কন্ট্রোল রেক্টিফায়ার
 
-   explanation: **Correct answer: সিলিকন কন্ট্রোল রেক্টিফায়ার (Silicon Controlled Rectifier, SCR).** An SCR is built from four semiconductor layers, P-N-P-N, so it is a four-layer device.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: সিলিকন কন্ট্রোল রেক্টিফায়ার (Silicon Controlled Rectifier, SCR).** An SCR is built from four semiconductor layers, P-N-P-N, so it is a four-layer device.
 
    **Why it is right.** An *SCR* is the best-known member of the *thyristor* family. Its four layers form three PN junctions, called J1, J2 and J3. It has three terminals: **anode** (outer P layer), **cathode** (outer N layer) and **gate** (the inner P layer). With the anode positive, the middle junction J2 is reverse biased, so the SCR blocks current. A small pulse of current into the gate turns it ON, and it then keeps conducting (it *latches*) even after the gate pulse is removed. It turns OFF only when the anode current falls below the *holding current*. This makes the SCR a controlled switch for large AC and DC power.
 
@@ -2806,6 +3359,8 @@
    - An SCR conducts in one direction only; a TRIAC conducts in both.
    - The Shockley diode is also a four-layer PNPN device, but it has no gate.
 
+   </details>
+
 8. **নিচের কোন ইলেকট্রনিক্স যন্ত্র AC থেকে DC তৈরি করতে পারে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. Diode  
    B. Transistor  
@@ -2813,7 +3368,11 @@
    D. FET
 
    answer: A — Diode  
-   explanation: **Correct answer: A. Diode.** A diode lets current pass in one direction only, so it can turn AC into DC. This process is called *rectification*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A. Diode.** A diode lets current pass in one direction only, so it can turn AC into DC. This process is called *rectification*.
 
    **Why it is right.** *AC* (alternating current) changes direction every half-cycle. *DC* (direct current) flows in one direction only. A diode conducts when it is forward biased (anode more positive than cathode) and blocks when it is reverse biased. So when AC is applied, the diode passes one half of the wave and blocks the other. The load then sees current in one direction only, which is pulsating DC. A filter capacitor smooths it into steady DC. A circuit built for this job is called a *rectifier*.
 
@@ -2827,6 +3386,8 @@
    - Device that changes AC to DC: **rectifier**. Device that changes DC to AC: **inverter**.
    - An SCR is a *controlled* rectifier: it rectifies and also lets you control the output.
 
+   </details>
+
 9. **ট্রানজিস্টরের সাথে ডায়াড বা রেজিস্টর এবং ক্যাপাসিটর দিয়ে তৈরি পূর্ণাঙ্গ সার্কিটকে কী বলে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. Motherboard  
    B. RAM  
@@ -2834,7 +3395,11 @@
    D. IC
 
    answer: D — IC  
-   explanation: **Correct answer: D. IC (Integrated Circuit).** An IC is one small chip on which transistors, diodes, resistors and capacitors are all built and connected together to form a complete circuit.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D. IC (Integrated Circuit).** An IC is one small chip on which transistors, diodes, resistors and capacitors are all built and connected together to form a complete circuit.
 
    **Why it is right.** Before ICs, every component was a separate part wired by hand. In an *integrated circuit*, all these parts are made at the same time on one thin piece of silicon, called a *chip* or *die*. This makes the circuit smaller, cheaper, faster and more reliable. Jack Kilby (Texas Instruments, 1958) and Robert Noyce (Fairchild) built the first ICs. Computers of the **third generation** were based on ICs.
 
@@ -2855,6 +3420,8 @@
    - Main material of ICs: silicon.
    - Generations: vacuum tube (1st), transistor (2nd), IC (3rd), microprocessor/VLSI (4th).
 
+   </details>
+
 10. **সিলিকনের সাথে কোন পদার্থ যোগ করলে তা p-টাইপে পরিণত হয়?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. ফসফরাস  
    B. বোরন  
@@ -2862,7 +3429,11 @@
    D. কার্বন
 
    answer: B — বোরন  
-   explanation: **Correct answer: B. বোরন (Boron).** Boron has three valence electrons, so adding it to silicon creates holes and turns the silicon into p-type material.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B. বোরন (Boron).** Boron has three valence electrons, so adding it to silicon creates holes and turns the silicon into p-type material.
 
    **Why it is right.** Pure silicon has four valence electrons, and each one forms a bond with a neighbouring atom. *Doping* means adding a tiny amount of another element to change how well silicon conducts. A **trivalent** atom (three valence electrons) such as boron can make only three bonds. The missing fourth bond is a *hole*, a gap that can accept an electron and behaves like a positive charge carrier. Because boron accepts electrons, it is called an *acceptor* impurity. With holes as the majority carriers, the material is **p-type** (p for positive).
 
@@ -2881,6 +3452,8 @@
    - A doped semiconductor is called *extrinsic*; pure silicon is *intrinsic*.
    - Even after doping, a p-type or n-type crystal is electrically neutral overall.
 
+   </details>
+
 11. **Which type of capacitance form in forward bias.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Transition  
    b) Junction  
@@ -2888,7 +3461,11 @@
    d) a & b
 
    answer: c — Diffusion Capacitance  
-   explanation: **Correct answer: (c) Diffusion Capacitance.** Under forward bias, the capacitance of a PN junction is mainly *diffusion capacitance*, also called *storage capacitance*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Diffusion Capacitance.** Under forward bias, the capacitance of a PN junction is mainly *diffusion capacitance*, also called *storage capacitance*.
 
    **Why it is right.** A *capacitance* appears whenever stored charge changes with voltage. In **forward bias**, a large number of carriers cross the junction: electrons enter the p-side and holes enter the n-side, where they are *minority carriers*. These injected carriers pile up near the junction before they recombine. When the forward voltage rises, more charge is stored; when it falls, less is stored. This change of stored charge with voltage acts like a capacitor and is called diffusion capacitance. It grows with forward current and is usually much larger than the transition capacitance in forward bias.
 
@@ -2906,6 +3483,8 @@
 
    - A *varactor* (varicap) diode uses the transition capacitance in reverse bias as a voltage-controlled capacitor.
 
+   </details>
+
 12. **When there is no forbidden region between the conductance band and valence band, the substance is called.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
    A. semiconductor  
    B. super conductor  
@@ -2913,7 +3492,11 @@
    D. insulator
 
    answer: C — conductor  
-   explanation: **Correct answer: C. conductor.** When there is no forbidden gap between the valence band and the conduction band (the two bands touch or overlap), the material is a conductor.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C. conductor.** When there is no forbidden gap between the valence band and the conduction band (the two bands touch or overlap), the material is a conductor.
 
    **Why it is right.** In a solid, electrons can only have energies inside certain ranges called *bands*. The *valence band* holds the bound outer electrons. The *conduction band* is the higher band where electrons can move freely and carry current. The gap between them, where no electron can stay, is the *forbidden energy gap* or *band gap* ($E_g$). In metals such as copper, the two bands **overlap**, so $E_g = 0$. Electrons need no extra energy to start moving, and the material conducts very well even at room temperature.
 
@@ -2933,6 +3516,8 @@
    | Semiconductor | about 1 eV | Si 1.1 eV, Ge 0.7 eV |
    | Insulator | more than about 5 eV | diamond, glass |
 
+   </details>
+
 13. **At absolute zero temperature, a semiconductor behaves as a/an-** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*  
    (a) Good conductor  
    (b) Superconductor  
@@ -2940,7 +3525,11 @@
    (d) Variable resistor
 
    answer: c — Insulator  
-   explanation: **Correct answer: (c) Insulator.** At absolute zero (0 K), a pure semiconductor has no free electrons or holes, so it behaves like an insulator.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Insulator.** At absolute zero (0 K), a pure semiconductor has no free electrons or holes, so it behaves like an insulator.
 
    **Why it is right.** A semiconductor has a small *forbidden energy gap* (band gap) between its *valence band* (bound electrons) and its *conduction band* (free electrons). For silicon this gap is about 1.1 eV. At room temperature, heat gives some electrons enough energy to jump across the gap. Each jump creates a free electron and a *hole*, and these carriers let current flow. At **0 K** there is no thermal energy at all. No electron can cross the gap, the conduction band is empty and the valence band is completely full. With no charge carriers, no current can flow, so the material acts as a perfect insulator.
 
@@ -2955,6 +3544,8 @@
    - At 0 K: semiconductor = insulator. At room temperature: semiconductor conducts a little.
    - Silicon band gap is about 1.1 eV; germanium about 0.7 eV.
 
+   </details>
+
 ### Signals & Waveforms (Misplaced) (3)
 
 1. **একটি সূষম সাইন তরঙ্গের পিক-টু-পিক ভোল্টেজ ২০ ভোল্ট হলে-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
@@ -2965,7 +3556,11 @@
    **Ans: ঘ**
 
    answer: none of the printed options is correct — see the explanation  
-   explanation: **Correct answer: none of the printed options is correct.** For a sine wave with peak-to-peak voltage 20 V, the peak is 10 V, so the **RMS value is 7.07 V** and the **average value (over a half-cycle) is 6.37 V**. Options (খ) and (গ) show these two numbers but with the labels swapped.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: none of the printed options is correct.** For a sine wave with peak-to-peak voltage 20 V, the peak is 10 V, so the **RMS value is 7.07 V** and the **average value (over a half-cycle) is 6.37 V**. Options (খ) and (গ) show these two numbers but with the labels swapped.
 
    **Step-by-step calculation.** A *sine wave* goes up to $+V_m$ and down to $-V_m$. Its *peak-to-peak* value is the full distance between them, $V_{pp} = 2V_m$.
 
@@ -2990,6 +3585,8 @@
    | Form factor | $V_{rms}/V_{avg}$ | 1.11 |
    | Peak (crest) factor | $V_m/V_{rms}$ | 1.414 |
 
+   </details>
+
 2. **একটি তরঙ্গের পিরিয়ড ১০ মিলি সেকেন্ড হলে এটির ফ্রিকুয়েন্সি কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) ১০ হার্টজ  
    (খ) ২০ হার্টজ  
@@ -2998,7 +3595,11 @@
    **Ans: ঘ**
 
    answer: ঘ — ১০০ হার্টজ  
-   explanation: **Correct answer: (ঘ) ১০০ হার্টজ (100 Hz).** Frequency is the reciprocal of the period: $f = 1/T = 1/0.010\ \text{s} = 100$ Hz.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) ১০০ হার্টজ (100 Hz).** Frequency is the reciprocal of the period: $f = 1/T = 1/0.010\ \text{s} = 100$ Hz.
 
    **How to work it out.** The *period* $T$ is the time a wave takes to complete one full cycle. The *frequency* $f$ is the number of cycles in one second, measured in hertz (Hz). Since one cycle takes $T$ seconds, the number of cycles per second is $1/T$.
 
@@ -3023,6 +3624,8 @@
    - Angular frequency $\omega = 2\pi f$; for 50 Hz, $\omega \approx 314$ rad/s.
    - The output ripple of a full-wave rectifier on 50 Hz mains is 100 Hz.
 
+   </details>
+
 3. **Minimum SNR PC a pulg?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) Higher Channel Bandwidth  
    b) Lower Signal Power  
@@ -3030,7 +3633,11 @@
    d) None
 
    answer: none of the printed options is correct — see the explanation  
-   explanation: **Correct answer: cannot be decided — the question text is garbled.** "Minimum SNR PC a pulg?" is not a readable question, so no option can be marked with certainty.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: cannot be decided — the question text is garbled.** "Minimum SNR PC a pulg?" is not a readable question, so no option can be marked with certainty.
 
    **What the question is most likely about.** The options talk about channel bandwidth and signal power, which points to the *Shannon–Hartley theorem*. *SNR* (signal-to-noise ratio) is the signal power divided by the noise power. The theorem gives the highest error-free data rate, called the *channel capacity*:
 
@@ -3045,6 +3652,8 @@
    - Raising signal power raises SNR; raising noise or bandwidth (for fixed noise density) lowers it.
    - In PCM, each extra bit per sample improves the quantisation SNR by about 6 dB.
 
+   </details>
+
 ### Off-topic / Misplaced (1)
 
 1. **In a two-level memory hierarchy, the access time of the memory is 12 nanoseconds, and the access time of the main memory is 1.5 microseconds. The hit ratio is 0.98. What is the average access time of the two-level memory system?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 937]*  
@@ -3054,7 +3663,11 @@
    (d) 76 nsec
 
    answer: b — 42 nsec  
-   explanation: **Correct answer: (b) 42 nsec.** Average access time $= h \times t_c + (1-h) \times t_m = 0.98 \times 12 + 0.02 \times 1500 = 41.76 \approx 42$ ns.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 42 nsec.** Average access time $= h \times t_c + (1-h) \times t_m = 0.98 \times 12 + 0.02 \times 1500 = 41.76 \approx 42$ ns.
 
    **Why it is right.** In a two-level memory, the CPU first looks in the fast memory (cache). The *hit ratio* $h$ is the fraction of accesses found there. A *miss* (fraction $1-h$) has to be served from the slow main memory. The average access time is the weighted average of the two times.
 
@@ -3076,6 +3689,8 @@
    - Hit ratio = hits ÷ total accesses; miss ratio = 1 − hit ratio.
    - A small rise in hit ratio cuts average time a lot, because the main-memory time is so large.
 
+   </details>
+
 ## Power Systems & Generation (19)
 
 ### Power Systems & Generation (16)
@@ -3087,7 +3702,11 @@
    (d) ∞
 
    answer: a — 1  
-   explanation: **Correct answer: (a) 1.** In a purely resistive load the current is in phase with the voltage, so the phase angle is 0° and the power factor is $\cos 0° = 1$ (unity).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 1.** In a purely resistive load the current is in phase with the voltage, so the phase angle is 0° and the power factor is $\cos 0° = 1$ (unity).
 
    **Why it is right.** *Power factor* (PF) is the ratio of *real power* (watts actually used) to *apparent power* (volts × amps): $\text{PF} = P/S = \cos\phi$, where $\phi$ is the angle between the voltage and current waves. A resistor does not store energy, so its current rises and falls exactly together with the voltage. That gives $\phi = 0°$ and PF = 1. All the supplied power is turned into heat; there is no *reactive power*.
 
@@ -3107,6 +3726,8 @@
 
    - Low power factor is improved by adding **capacitors** (or a synchronous condenser) in parallel.
 
+   </details>
+
 2. **For the protection of transformer, harmonic restraint is used to guard against ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) Magnetizing inrush current  
    (খ) Unbalanced operation  
@@ -3114,7 +3735,11 @@
    (ঘ) Switching over voltage
 
    answer: ক — Magnetizing inrush current  
-   explanation: **Correct answer: (ক) Magnetizing inrush current.** Harmonic restraint stops the transformer's differential relay from tripping falsely on the large inrush current that flows when the transformer is first switched on.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Magnetizing inrush current.** Harmonic restraint stops the transformer's differential relay from tripping falsely on the large inrush current that flows when the transformer is first switched on.
 
    **Why it is right.** A transformer's main protection is a *differential relay*. It compares the current entering the primary with the current leaving the secondary. If they do not match, it assumes an internal fault and trips. When an unloaded transformer is **energised**, its core can saturate for a short time and draw a big *magnetizing inrush current*, sometimes 6 to 10 times full-load current. This current flows only in the primary, so the relay sees a large difference and would trip even though there is no fault. Inrush current has a very distorted shape and is rich in the **second harmonic** (100 Hz on a 50 Hz system), while a real fault current is mostly pure 50 Hz. A *harmonic restraint* relay measures the second-harmonic content and blocks tripping when it is high.
 
@@ -3129,6 +3754,8 @@
    - **Buchholz relay** protects oil-immersed transformers against internal faults (gas build-up).
    - Percentage (biased) differential relays tolerate CT mismatch and tap-changer errors.
 
+   </details>
+
 3. **A 4-pole 50Hz induction motor running at 1300 rpm. The speed of stator magnetic field with respect to rotor is ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) 1500\text{rpm}  
    (খ) 200\text{ rpm}  
@@ -3136,7 +3763,11 @@
    (ঘ) 300\text{ rpm}
 
    answer: খ — 200\text{ rpm}  
-   explanation: **Correct answer: (খ) 200 rpm.** The stator field turns at the synchronous speed of 1500 rpm, and the rotor turns at 1300 rpm, so relative to the rotor the field moves at $1500 - 1300 = 200$ rpm.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) 200 rpm.** The stator field turns at the synchronous speed of 1500 rpm, and the rotor turns at 1300 rpm, so relative to the rotor the field moves at $1500 - 1300 = 200$ rpm.
 
    **Step-by-step.** In an *induction motor*, the stator winding creates a magnetic field that rotates at the *synchronous speed* $N_s$:
 
@@ -3158,6 +3789,8 @@
    - Rotor current frequency $f_r = s f = 0.133 \times 50 \approx 6.7$ Hz.
    - Synchronous speeds on 50 Hz: 2-pole 3000, 4-pole 1500, 6-pole 1000, 8-pole 750 rpm.
 
+   </details>
+
 4. **A nuclear power plant is invariably used as a ______ plant.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) Peak load  
    (খ) Base load  
@@ -3165,7 +3798,11 @@
    (ঘ) Spinning reserve
 
    answer: খ — Base load  
-   explanation: **Correct answer: (খ) Base load.** A nuclear power plant is run as a base load plant: it supplies the steady minimum demand of the grid 24 hours a day.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Base load.** A nuclear power plant is run as a base load plant: it supplies the steady minimum demand of the grid 24 hours a day.
 
    **Why it is right.** The *load curve* of a grid has a lower part that never goes away (the *base load*) and an upper part that rises and falls during the day (the *peak load*). A nuclear plant has a **very high capital cost** but a **very low fuel cost**. It is most economical when it runs at full output all the time, so the high building cost is spread over as many units of energy as possible. Its reactor and turbines are also slow to change output and to start or stop. Both reasons make it a natural base load plant. Large coal plants and run-of-river hydro plants are used in the same role.
 
@@ -3185,6 +3822,8 @@
    | Diesel | Peak / standby | quick start, high fuel cost |
    | Pumped storage | Peak load | stores off-peak energy |
 
+   </details>
+
 5. **In a 3-phase power measurement by two-wattmeters method, both wattmeters have identical reading. The power factor of the load is ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) Unity  
    (খ) 0.8 lagging  
@@ -3192,7 +3831,11 @@
    (ঘ) Zero
 
    answer: ক — Unity  
-   explanation: **Correct answer: (ক) Unity.** When both wattmeters show the same reading, the phase angle is 0°, so the power factor is 1 (unity).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Unity.** When both wattmeters show the same reading, the phase angle is 0°, so the power factor is 1 (unity).
 
    **Why it is right.** The *two-wattmeter method* measures the total power of a 3-phase, 3-wire load using just two wattmeters. For a balanced load:
 
@@ -3216,6 +3859,8 @@
    | below 0.5 | more than 60° | one reads **negative** (reverse its coil) |
    | 0 | 90° | equal and opposite, total = 0 |
 
+   </details>
+
 6. **কোনো সাইকেলকে কম্বাইন্ড সাইকেলে রূপান্তর করতে নিচের কোনটির প্রয়োজন হয়?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
    (ক) গ্যাস টারবাইন  
    (খ) স্টিম টারবাইন  
@@ -3223,7 +3868,11 @@
    (ঘ) হাইড্রো টারবাই
 
    answer: ক — গ্যাস টারবাইন  
-   explanation: **Correct answer: (ক) গ্যাস টারবাইন (gas turbine).** A combined cycle always needs a gas turbine as its first (*topping*) stage; its hot exhaust then makes steam for a steam turbine. This is the answer in the exam key, but the question is a little ambiguous (see below).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) গ্যাস টারবাইন (gas turbine).** A combined cycle always needs a gas turbine as its first (*topping*) stage; its hot exhaust then makes steam for a steam turbine. This is the answer in the exam key, but the question is a little ambiguous (see below).
 
    **Why it is right.** A *combined cycle power plant* joins two heat engines. First, a **gas turbine** burns fuel (usually natural gas) and drives a generator; this follows the *Brayton cycle*. Its exhaust leaves at about 450 to 650 °C, which would be wasted in a *simple-cycle* (open-cycle) plant. In a combined cycle, that exhaust passes through a *heat recovery steam generator* (HRSG), a boiler that turns water into steam. The steam drives a **steam turbine** (*Rankine cycle*) and a second generator. Using the waste heat raises overall efficiency from about 35 to 40% to about 55 to 60%. Without a gas turbine there is no hot exhaust, so a gas turbine is the essential part of any combined cycle.
 
@@ -3238,6 +3887,8 @@
    - Combined cycle = gas turbine (Brayton) + HRSG + steam turbine (Rankine).
    - Typical efficiency: simple cycle 30–40%, combined cycle 55–60%+.
 
+   </details>
+
 7. **নিউক্লিয়ার পাওয়ার প্লান্টের পাওয়ার ট্রান্সমিশনের জন্য সর্বোচ্চ কত ট্রান্সমিশন ভোল্টেজ ব্যবহার করা হবে?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
    (ক) ১৩৩ কেভি  
    (খ) ৩৩ কেভি  
@@ -3245,7 +3896,11 @@
    (ঘ) ৪০০ কেভি
 
    answer: ঘ — ৪০০ কেভি  
-   explanation: **Correct answer: (ঘ) ৪০০ কেভি (400 kV).** A nuclear power plant sends its output over the highest transmission voltage of the grid; in Bangladesh that is 400 kV, which is used to evacuate power from the Rooppur Nuclear Power Plant.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) ৪০০ কেভি (400 kV).** A nuclear power plant sends its output over the highest transmission voltage of the grid; in Bangladesh that is 400 kV, which is used to evacuate power from the Rooppur Nuclear Power Plant.
 
    **Why it is right.** A nuclear unit is very large (each Rooppur unit is 1,200 MW). The generator produces power at about 24 kV. A *step-up transformer* raises this to 400 kV before it goes on the line. Power is $P = VI$, so for the same power a higher voltage means a lower current. Line loss is $I^2R$, so a lower current means much smaller losses over long distances. That is why big plants are connected to the highest-voltage network. Bangladesh's PGCB has built 400 kV lines (for example Rooppur–Gopalganj and Rooppur–Bogura) to carry Rooppur's power, alongside 230 kV lines.
 
@@ -3265,6 +3920,8 @@
 
    - Rooppur: 2 × 1,200 MW VVER-1200 reactors, built with Rosatom (Russia), in Pabna.
 
+   </details>
+
 8. **নিউক্লিয়ার পাওয়ার প্লান্টের পাওয়ার ইউনিটের আয়ুষ্কাল কত?** *[EGCB Sub-Assistant Engineer (ICT) 2022 compact it 64 (ET: BUET)]*  
    (ক) ৪০ বছর  
    (খ) ৫০ বছর  
@@ -3272,7 +3929,11 @@
    (ঘ) ৭০ বছর।
 
    answer: গ — ৬০ বছর  
-   explanation: **Correct answer: (গ) ৬০ বছর (60 years).** The power units of a modern nuclear plant such as Bangladesh's Rooppur (VVER-1200 reactors) are designed for a service life of 60 years, which can be extended by about 20 more years.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) ৬০ বছর (60 years).** The power units of a modern nuclear plant such as Bangladesh's Rooppur (VVER-1200 reactors) are designed for a service life of 60 years, which can be extended by about 20 more years.
 
    **Why it is right.** The *service life* or *design life* is the number of years a power unit is designed to run safely. Older reactor designs (Generation II, built in the 1970s–80s) were licensed for about 40 years. Newer **Generation III+** reactors such as the Russian VVER-1200, used at Rooppur, are designed for **60 years**. With inspections and part replacements, this can be extended, often by 20 years. Reports on Rooppur describe its two 1,200 MW units as having a design life of 60 years extendable by another 20 years.
 
@@ -3287,9 +3948,14 @@
    - Design life 60 years, extendable by 20 years.
    - Power is evacuated at 400 kV and 230 kV.
 
+   </details>
+
 9. **নিউক্লিয়ার পাওয়ার প্ল্যান্টের পাওয়ার ট্রান্সমিশনের জন্য সর্বোচ্চ ট্রান্সমিশন ভোল্টেজ কত? **Ans: 400KB**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
-   explanation: **Correct answer: 400 kV.** The highest transmission voltage used to carry a nuclear power plant's output in Bangladesh is 400 kV. (The "400KB" in the question is a typo for 400 kV.)
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: 400 kV.** The highest transmission voltage used to carry a nuclear power plant's output in Bangladesh is 400 kV. (The "400KB" in the question is a typo for 400 kV.)
 
    **Why it is right.** A nuclear plant produces a very large block of power (each Rooppur unit is 1,200 MW). Its generator makes power at about 24 kV, and a *step-up transformer* raises it to 400 kV for the grid. For the same power $P = VI$, a higher voltage needs a lower current, and line loss $I^2R$ falls sharply. So bulk power from large plants is sent on the highest-voltage lines. Power Grid Company of Bangladesh (PGCB) built 400 kV lines from Rooppur, such as Rooppur–Gopalganj, with 230 kV lines as well.
 
@@ -3305,9 +3971,14 @@
    - Rooppur generator voltage: about 24 kV, stepped up to 400 kV.
    - Higher transmission voltage = lower current = lower $I^2R$ loss.
 
+   </details>
+
 10. **নিউক্লিয়ার পাওয়ার প্ল্যান্টের “পাওয়ার ইউনিট” এর আয়ুষ্কাল কত বছর? **Ans: 50 Year**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
-   explanation: **Correct answer: 60 years (not 50).** A modern nuclear "power unit" such as Rooppur's VVER-1200 has a design service life of 60 years, which can be extended by about 20 more years.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: 60 years (not 50).** A modern nuclear "power unit" such as Rooppur's VVER-1200 has a design service life of 60 years, which can be extended by about 20 more years.
 
    **Why it is right.** The *service life* (design life) is how long a reactor unit is designed to run safely. Old Generation II reactors were licensed for about 40 years. Generation III+ reactors like the VVER-1200, used at Bangladesh's Rooppur plant, are designed for **60 years**. Published reports on Rooppur give its two 1,200 MW units "a design life of 60 years extendable by another 20 years". The printed answer of 50 years does not match this figure.
 
@@ -3318,9 +3989,14 @@
    - Power evacuation: 400 kV and 230 kV lines.
    - Nuclear plants run as **base load** plants.
 
+   </details>
+
 11. **কোনো সাইকেলকে কম্বাইন্ড সাইকেলে রূপান্তর করতে নিচের কোন টারবাইনের প্রয়োজন হয়? **Ans: গ্যাস টারবাইন**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
-   explanation: **Correct answer: গ্যাস টারবাইন (gas turbine)**, as printed. Every combined cycle needs a gas turbine as its first stage, because its hot exhaust is what produces steam for the second stage.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: গ্যাস টারবাইন (gas turbine)**, as printed. Every combined cycle needs a gas turbine as its first stage, because its hot exhaust is what produces steam for the second stage.
 
    **Why it is right.** A *combined cycle* uses two turbines one after the other. The **gas turbine** burns fuel and drives a generator (*Brayton cycle*). Its exhaust is still very hot (about 450 to 650 °C). A *heat recovery steam generator* (HRSG) uses this waste heat to boil water. The steam drives a **steam turbine** (*Rankine cycle*) and a second generator. Because the same fuel makes electricity twice, overall efficiency rises to about 55 to 60%, compared with about 35 to 40% for one turbine alone.
 
@@ -3332,6 +4008,8 @@
    - Simple (open) cycle gas plants start fast and are used as peaking plants.
    - Combined cycle efficiency: about 55–60%, the highest of fossil-fuel plants.
 
+   </details>
+
 12. **তাপ শক্তিকে যান্ত্রিক শক্তিতে রূপান্তর করা হয় কীভাবে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) অন্তর্দাহ ইঞ্জিনের সাহায্যে  
    b) স্টিম টারবাইনের সাহায্যে  
@@ -3339,7 +4017,11 @@
    d) উপরের সবগুলোটি।
 
    answer: d — উপরের সবগুলোটি।  
-   explanation: **Correct answer: (d) উপরের সবগুলোটি (all of the above).** Internal combustion engines, steam turbines and gas turbines are all *heat engines*: each one turns heat energy into mechanical energy.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) উপরের সবগুলোটি (all of the above).** Internal combustion engines, steam turbines and gas turbines are all *heat engines*: each one turns heat energy into mechanical energy.
 
    **Why it is right.** A *heat engine* takes heat from burning fuel (or another heat source), lets a working fluid (gas or steam) expand, and uses that expansion to push a piston or spin blades. Part of the heat becomes mechanical work; the rest is rejected as waste heat.
 
@@ -3361,6 +4043,8 @@
    - Carnot efficiency (upper limit): $\eta = 1 - T_{cold}/T_{hot}$ (temperatures in kelvin).
    - A generator then turns this mechanical energy into electrical energy.
 
+   </details>
+
 13. **The speed of a DC shunt motor is required to be more than full load speed. This is possible by-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)]*  
    (ক) reducing the field current  
    (খ) decreasing the armature current  
@@ -3368,7 +4052,11 @@
    (ঘ) None of the above
 
    answer: ক — reducing the field current  
-   explanation: **Correct answer: (ক) reducing the field current.** Weakening the shunt field reduces the flux, and a DC motor's speed rises when flux falls, so the motor runs above its normal full-load speed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) reducing the field current.** Weakening the shunt field reduces the flux, and a DC motor's speed rises when flux falls, so the motor runs above its normal full-load speed.
 
    **Why it is right.** The speed of a DC motor is
 
@@ -3386,6 +4074,8 @@
    - Ward-Leonard system → smooth control over a wide range in both directions.
    - Never open the field of a running shunt motor: flux drops to nearly zero and the speed can rise dangerously.
 
+   </details>
+
 14. **The ordinary efficiency of a given transformer is maximum when-** *[BPSC Assistant Maintenance Engineer 2019 compact it 189 (ET: N/A)]*  
    (a) It runs at half-load  
    (b) It runs at full-load  
@@ -3393,7 +4083,11 @@
    (d) It runs slightly overload
 
    answer: c — Its copper loss is equal to iron loss  
-   explanation: **Correct answer: (c) Its copper loss is equal to iron loss.** A transformer reaches maximum efficiency at the load where the variable copper loss equals the constant iron (core) loss.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Its copper loss is equal to iron loss.** A transformer reaches maximum efficiency at the load where the variable copper loss equals the constant iron (core) loss.
 
    **Why it is right.** A transformer has two kinds of loss:
 
@@ -3414,6 +4108,8 @@
    - Distribution transformers are designed for maximum efficiency at a lower load (they are lightly loaded much of the day); power transformers near full load.
    - *All-day efficiency* = energy output ÷ energy input over 24 hours.
 
+   </details>
+
 15. **If two generators are running in parallel and field of one of the generators is weakened too much then it will-** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*  
    (a) Take the smaller shunt of the total load  
    (b) Run as the motor in the same direction  
@@ -3421,7 +4117,11 @@
    (d) Run in the opposite direction as motor
 
    answer: b — Run as the motor in the same direction  
-   explanation: **Correct answer: (b) Run as the motor in the same direction.** If one generator's field is weakened too much, its generated emf falls below the busbar voltage. Current then flows **into** it from the other machine, and it runs as a motor, still turning the same way.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Run as the motor in the same direction.** If one generator's field is weakened too much, its generated emf falls below the busbar voltage. Current then flows **into** it from the other machine, and it runs as a motor, still turning the same way.
 
    **Why it is right.** Two DC generators in parallel share the load according to their *induced emf* $E$. A machine delivers current only while $E$ is greater than the busbar voltage $V$, because $I_a = (E - V)/R_a$. Weakening the field lowers the flux and so lowers $E$. As $E$ drops, that machine gives a **smaller** share of the load, and the other machine takes more. If the field is weakened so much that $E < V$, the armature current reverses: the machine now draws power from the bus and acts as a **motor**. For a shunt machine the field current keeps its direction (it is fed from the same bus), only the armature current reverses, so the motoring torque acts in the same direction of rotation. The prime mover is then driven by the machine instead of driving it.
 
@@ -3436,6 +4136,8 @@
    - Series and compound generators need an **equalizer bar** for stable parallel operation.
    - A **reverse current relay** trips a generator that starts motoring.
 
+   </details>
+
 16. **The sole purpose of a commutator in a DC generator is to-** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
    (a) Increase output voltage  
    (b) Reduce sparking at brushes  
@@ -3443,7 +4145,11 @@
    (d) Convert the induced AC to DC
 
    answer: d — Convert the induced AC to DC  
-   explanation: **Correct answer: (d) Convert the induced AC to DC.** The armature of a DC generator always produces alternating emf; the commutator acts as a mechanical rectifier that turns it into direct current for the external circuit.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Convert the induced AC to DC.** The armature of a DC generator always produces alternating emf; the commutator acts as a mechanical rectifier that turns it into direct current for the external circuit.
 
    **Why it is right.** When an armature coil spins in a magnetic field, each side passes a north pole and then a south pole. So the emf induced in the coil reverses every half turn: it is **AC**. The *commutator* is a ring of copper segments, insulated from each other, fixed on the shaft and connected to the coil ends. Carbon *brushes* press on it. Just when the coil emf changes direction, the commutator swaps which coil end touches which brush. As a result, the brush that was positive stays positive, and the external load always receives current in one direction: **DC**. With many coils and segments, the output is nearly smooth DC.
 
@@ -3458,6 +4164,8 @@
    - AC generators (alternators) use **slip rings** instead of a commutator.
    - Interpoles improve commutation and reduce sparking.
 
+   </details>
+
 ### Off-topic / Misplaced (Mechanical Engineering) (3)
 
 1. **N rpm গতিতে ঘূর্ণায়মান, D ব্যাসবিশিষ্ট একটি পুলিতে তার দিয়ে সংযুক্ত বস্তুর প্রতি সেকেন্ডে রৈখিক বেল কত হবে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
@@ -3467,7 +4175,11 @@
    d) 2IIND/180
 
    answer: a — IIND/60  
-   explanation: **Correct answer: (a) πDN/60.** In one turn a pulley of diameter D pulls in a length of rope equal to its circumference, πD. At N rpm it makes N/60 turns every second.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) πDN/60.** In one turn a pulley of diameter D pulls in a length of rope equal to its circumference, πD. At N rpm it makes N/60 turns every second.
 
    **Why it is right**
 
@@ -3496,6 +4208,8 @@
    | Linear (peripheral) speed | $v = \omega r = \dfrac{\pi D N}{60}$ |
    | Belt speed ratio | $N_1 D_1 = N_2 D_2$ (no slip) |
 
+   </details>
+
 2. **কোন বস্তুকে টানা বল (tension force) দিয়ে ভাঙ্গা হলে, সেই বস্তুর শূন্য লোড থেকে ব্রেকিং লোড পর্যন্ত স্ট্রেইস, স্ট্রেইন কার্ডের অন্তর্গত এরিয়াকে কী বলা হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) মডুলাস অব ইলাস্টিসিটি  
    b) মডুলাস অব টাফনেস  
@@ -3503,7 +4217,11 @@
    d) উপরের কোনটিই নয়
 
    answer: b — মডুলাস অব টাফনেস  
-   explanation: **Correct answer: (b) Modulus of toughness.** The whole area under the stress–strain curve, from zero load up to the breaking point, is the energy a unit volume of material absorbs before it breaks. This is called the modulus of toughness.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Modulus of toughness.** The whole area under the stress–strain curve, from zero load up to the breaking point, is the energy a unit volume of material absorbs before it breaks. This is called the modulus of toughness.
 
    **Why it is right**
 
@@ -3530,6 +4248,8 @@
    | Ductility | large strain before fracture |
    | Brittle material | small area, breaks with little stretch |
 
+   </details>
+
 3. **একটি পাতলা বেলনাকার (cylindrical) প্রেসার ভেসেলের লঙ্গিটিউডিনাল স্ট্রেস ও সারকামফারেনশিয়াল স্ট্রেস এর অনুপাত কত হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 61 (ET: BUET)]*  
    a) \frac{1}{2}  
    b) 1  
@@ -3537,7 +4257,11 @@
    d) 3
 
    answer: a — \frac{1}{2}  
-   explanation: **Correct answer: (a) 1/2.** In a thin cylinder the longitudinal stress is $pd/4t$ and the circumferential (hoop) stress is $pd/2t$, so longitudinal : hoop = 1 : 2.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 1/2.** In a thin cylinder the longitudinal stress is $pd/4t$ and the circumferential (hoop) stress is $pd/2t$, so longitudinal : hoop = 1 : 2.
 
    **Why it is right**
 
@@ -3567,6 +4291,8 @@
    | Thin sphere | in any direction | $pd/4t$ |
    | Thin cylinder | longitudinal joint is designed for | hoop stress (the larger one) |
 
+   </details>
+
 ## Signals & Systems (15)
 
 1. **Which of the following is an appropriate explanation of feedback control?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 880]*  
@@ -3576,7 +4302,11 @@
    (d) It performs control without using the output information.
 
    answer: b — It performs control so that the output stays close to the target value.  
-   explanation: **Correct answer: (b) It performs control so that the output stays close to the target value.** Feedback control measures the actual output, compares it with the target, and corrects the difference.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) It performs control so that the output stays close to the target value.** Feedback control measures the actual output, compares it with the target, and corrects the difference.
 
    **Why it is right**
 
@@ -3610,6 +4340,8 @@
 
    - *Negative feedback* reduces error and is used in almost all control systems; *positive feedback* adds to the input and is used in oscillators.
 
+   </details>
+
 2. **Which one of the following is true for Entropy?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
    (a) $\sum_i P_i \log_2 P_i$  
    (b) $-\sum_i \log_2 P_i$  
@@ -3617,7 +4349,11 @@
    (d) None
 
    answer: c — $-\sum_i P_i \log_2 P_i$  
-   explanation: **Correct answer: (c) $-\sum_i P_i \log_2 P_i$.** This is Shannon's entropy: the average information carried by one symbol of a source.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) $-\sum_i P_i \log_2 P_i$.** This is Shannon's entropy: the average information carried by one symbol of a source.
 
    **Why it is right**
 
@@ -3645,6 +4381,8 @@
    - Information rate $R = r \times H$ (r = symbols per second).
    - Shannon channel capacity: $C = B\log_2(1 + S/N)$.
 
+   </details>
+
 3. **The transfer function of an LTI system is given as \frac{1}{s+2}. What is the value of its impulse response at t=0?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) 0.0  
    (খ) 0.689  
@@ -3652,7 +4390,11 @@
    (ঘ) 1.5
 
    answer: গ — 1.0  
-   explanation: **Correct answer: (গ) 1.0.** The impulse response is the inverse Laplace transform of the transfer function. For $\frac{1}{s+2}$ it is $h(t) = e^{-2t}$, and $h(0) = e^0 = 1$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) 1.0.** The impulse response is the inverse Laplace transform of the transfer function. For $\frac{1}{s+2}$ it is $h(t) = e^{-2t}$, and $h(0) = e^0 = 1$.
 
    **Why it is right**
 
@@ -3683,6 +4425,8 @@
 
    - Initial value: $f(0^+) = \lim_{s\to\infty} sF(s)$; final value: $f(\infty) = \lim_{s\to 0} sF(s)$.
 
+   </details>
+
 4. **A loss-less transmission line has L=8.5\text{ nH/m} and C=300\text{ pF/m}. What is the characteristic impedance of the line?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) 50\Omega  
    (খ) 5.32\Omega  
@@ -3690,7 +4434,11 @@
    (ঘ) 4.32\Omega
 
    answer: খ — 5.32\Omega  
-   explanation: **Correct answer: (খ) 5.32 Ω.** For a lossless line, $Z_0 = \sqrt{L/C}$, and with the given values this is about 5.32 Ω.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) 5.32 Ω.** For a lossless line, $Z_0 = \sqrt{L/C}$, and with the given values this is about 5.32 Ω.
 
    **Why it is right**
 
@@ -3720,6 +4468,8 @@
    - A line ended in $Z_L = Z_0$ is *matched*: no reflection, VSWR = 1.
    - Reflection coefficient: $\Gamma = \dfrac{Z_L - Z_0}{Z_L + Z_0}$.
 
+   </details>
+
 5. **A voltage source supplies a signal of constant amplitude from 0 to 40kHz to a RC filter (low-pass). The load resistor experiences the maximum voltage at ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) 10\text{kHz}  
    (খ) 40\text{kHz}  
@@ -3727,7 +4477,11 @@
    (ঘ) DC
 
    answer: ঘ — DC  
-   explanation: **Correct answer: (ঘ) DC.** A low-pass RC filter lets low frequencies through and weakens high ones, so the output (load) voltage is largest at the lowest frequency, which is DC (0 Hz).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) DC.** A low-pass RC filter lets low frequencies through and weakens high ones, so the output (load) voltage is largest at the lowest frequency, which is DC (0 Hz).
 
    **Why it is right**
 
@@ -3755,6 +4509,8 @@
 
    - Cut-off frequency of an RC filter: $f_c = \dfrac{1}{2\pi RC}$; at $f_c$ the output is 0.707 of the input (−3 dB).
 
+   </details>
+
 6. **অ্যাম্প্লিচিউড মডুলেশনে কি ঘটে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) সিগন্যালের অ্যাম্প্লিচিউড পরিবর্তিত হয়  
    (খ) সিগন্যালের ফ্রিকুয়েন্সি পরিবর্তিত হয়  
@@ -3763,7 +4519,11 @@
    **Ans: গ**
 
    answer: গ — ক্যারিয়ার অ্যাম্প্লিচিউড পরিবর্তিত হয়  
-   explanation: **Correct answer: (গ) The carrier amplitude changes.** In amplitude modulation (AM), the amplitude (height) of the high-frequency carrier wave is changed in step with the message signal, while the carrier frequency stays fixed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) The carrier amplitude changes.** In amplitude modulation (AM), the amplitude (height) of the high-frequency carrier wave is changed in step with the message signal, while the carrier frequency stays fixed.
 
    **Why it is right**
 
@@ -3797,6 +4557,8 @@
    - AM bandwidth $= 2f_m$; AM radio (medium wave) is about 530–1700 kHz.
    - AM is more affected by noise than FM.
 
+   </details>
+
 7. **Which of the following statement holds true for the divergence of electric and magnetic flux densities?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (ক) Both are zero  
    (খ) These are zero for static flux densities but non-zero for time-varying flux densities  
@@ -3804,7 +4566,11 @@
    (ঘ) It is zero for magnetic flux densities.
 
    answer: ঘ — It is zero for magnetic flux densities.  
-   explanation: **Correct answer: (ঘ) It is zero for magnetic flux densities.** Maxwell's equations say $\nabla\cdot\mathbf{B} = 0$ always, while $\nabla\cdot\mathbf{D} = \rho_v$, which is not zero where there is charge.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) It is zero for magnetic flux densities.** Maxwell's equations say $\nabla\cdot\mathbf{B} = 0$ always, while $\nabla\cdot\mathbf{D} = \rho_v$, which is not zero where there is charge.
 
    **Why it is right**
 
@@ -3832,6 +4598,8 @@
 
    - A field with zero divergence is called *solenoidal*; a field with zero curl is called *irrotational*.
 
+   </details>
+
 8. **ঢাকা বেতার কেন্দ্র মিডিয়াম ওয়েভে 630Hz এ অনুষ্ঠান সম্প্রচার করে। রেডিও তরঙ্গে বেগ 3 \times 10^8\text{ ms}^{-1} হলে তরঙ্গ। দৈর্ঘ্য কত হবে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. 476190m  
    B. 476.19m  
@@ -3839,7 +4607,11 @@
    D. 476.19cm
 
    answer: A — 476190m  
-   explanation: **Correct answer: A) 476190 m (for 630 Hz exactly as printed).** Wavelength = wave speed ÷ frequency, so $\lambda = \dfrac{3\times10^8}{630} \approx 476190$ m.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) 476190 m (for 630 Hz exactly as printed).** Wavelength = wave speed ÷ frequency, so $\lambda = \dfrac{3\times10^8}{630} \approx 476190$ m.
 
    **Why it is right**
 
@@ -3871,6 +4643,8 @@
 
    - $\lambda = c/f$, with $c = 3\times10^8$ m/s. Higher frequency means shorter wavelength.
 
+   </details>
+
 9. **What is the output power in watts of the following three-stage system?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 186 (ET: N/A)]*  
    a) 0.431\text{ Watt}  
    b) 0.5\text{ Watt}  
@@ -3878,7 +4652,11 @@
    d) 0.0631\text{ Watt}
 
    answer: d — 0.0631\text{ Watt}  
-   explanation: **Correct answer: (d) 0.0631 Watt** — assuming the standard figure for this question. The figure is missing from this entry. The same question, with the same four options, appears elsewhere in this bank with this figure:
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 0.0631 Watt** — assuming the standard figure for this question. The figure is missing from this entry. The same question, with the same four options, appears elsewhere in this bank with this figure:
 
    ```text
    Pin = -12 dBm ===> [ 40 dB ] ===> [ -35 dB ] ===> [ 25 dB ] ===> Pout
@@ -3914,6 +4692,8 @@
    - +3 dB ≈ double the power, −3 dB ≈ half the power.
    - In a cascade: total gain (dB) = sum of stage gains (dB); in plain ratios you multiply.
 
+   </details>
+
 10. **A sine wave is offset 1/6 cycle with respect to time 0. What is its phase in degrees and radians?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1006]*  
    (a) 60° and 1.046 rad  
    (b) 30° and 0.5236 rad  
@@ -3921,7 +4701,11 @@
    (d) 360° and 6.2832 rad
 
    answer: a — 60° and 1.046 rad  
-   explanation: **Correct answer: (a) 60° and 1.046 rad.** One full cycle is 360° (or $2\pi$ radians), so 1/6 of a cycle is 60°, which equals $\pi/3 \approx 1.047$ rad.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 60° and 1.046 rad.** One full cycle is 360° (or $2\pi$ radians), so 1/6 of a cycle is 60°, which equals $\pi/3 \approx 1.047$ rad.
 
    **Why it is right**
 
@@ -3952,6 +4736,8 @@
    - Degrees → radians: multiply by $\pi/180$; 1 rad ≈ 57.3°.
    - Phase shift from a time shift: $\phi = 360^\circ \times \dfrac{\Delta t}{T}$.
 
+   </details>
+
 11. **What is the output power in watts of the following three-stage system?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 995]*
    ```text
    Pin = -12 dBm ===> [ 40 dB ] ===> [ -35 dB ] ===> [ 25 dB ] ===> Pout
@@ -3963,7 +4749,11 @@
    (d) 0.0631 Watt
 
    answer: d — 0.0631 Watt  
-   explanation: **Correct answer: (d) 0.0631 Watt.** In a cascade of stages, decibel gains and losses simply add: −12 + 40 − 35 + 25 = 18 dBm, and 18 dBm = 63.1 mW = 0.0631 W.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 0.0631 Watt.** In a cascade of stages, decibel gains and losses simply add: −12 + 40 − 35 + 25 = 18 dBm, and 18 dBm = 63.1 mW = 0.0631 W.
 
    **Why it is right**
 
@@ -3996,6 +4786,8 @@
    - dBW = dBm − 30 (so 18 dBm = −12 dBW).
    - For voltage ratios use $20\log_{10}(V_2/V_1)$.
 
+   </details>
+
 12. **সিগন্যালের পারস্পরিক রূপান্তর করে-** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
    A) মডেম  
    B) হাব  
@@ -4003,7 +4795,11 @@
    D) গেটওয়ে
 
    answer: A — মডেম  
-   explanation: **Correct answer: A) Modem.** A modem converts the computer's digital signal into an analog signal for the telephone/cable line, and converts the analog signal back into digital at the other end.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) Modem.** A modem converts the computer's digital signal into an analog signal for the telephone/cable line, and converts the analog signal back into digital at the other end.
 
    **Why it is right**
 
@@ -4032,6 +4828,8 @@
 
    - Modem speed is measured in **bps** (bits per second); *baud* is symbols per second.
 
+   </details>
+
 13. **একটি ওয়েভ এক সাইকেল এ যে দূরত্ব অতিক্রম করে তাকে বলে-** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
    A) Frequency  
    B) Cycle  
@@ -4039,7 +4837,11 @@
    D) None
 
    answer: C — Wave length  
-   explanation: **Correct answer: C) Wave length.** Wavelength (λ) is the distance a wave travels during one complete cycle, for example from one crest to the next crest.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Wave length.** Wavelength (λ) is the distance a wave travels during one complete cycle, for example from one crest to the next crest.
 
    **Why it is right**
 
@@ -4065,6 +4867,8 @@
    | Amplitude | maximum height from the centre line | depends on wave |
    | Speed (v) | $v = f\lambda$ | m/s |
 
+   </details>
+
 14. **The unit-impulse response of a system is given by c(t) = 0.5e^{-0.5t}. Its transformer function is-** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
    (a) 1/(s+2)  
    (b) 1/(1+2s)  
@@ -4072,7 +4876,11 @@
    (d) 2/(s+2)
 
    answer: b — 1/(1+2s)  
-   explanation: **Correct answer: (b) 1/(1+2s).** The transfer function is the Laplace transform of the impulse response: $\mathcal{L}\{0.5e^{-0.5t}\} = \dfrac{0.5}{s+0.5} = \dfrac{1}{2s+1}$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 1/(1+2s).** The transfer function is the Laplace transform of the impulse response: $\mathcal{L}\{0.5e^{-0.5t}\} = \dfrac{0.5}{s+0.5} = \dfrac{1}{2s+1}$.
 
    **Why it is right**
 
@@ -4103,6 +4911,8 @@
    - Step response = inverse Laplace of $G(s)/s$.
    - First-order form $\dfrac{K}{1 + \tau s}$: K = DC gain, τ = time constant.
 
+   </details>
+
 15. **A filter having a single continuous transmission band with neither the upper nor the lower cutoff frequencies is zero or infinite is called-** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
    (a) Band pass filter  
    (b) Low pass filter  
@@ -4110,7 +4920,11 @@
    (d) Band stop filter
 
    answer: a — Band pass filter  
-   explanation: **Correct answer: (a) Band pass filter.** A band-pass filter has one continuous pass band whose lower cut-off frequency is not zero and whose upper cut-off frequency is not infinite.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Band pass filter.** A band-pass filter has one continuous pass band whose lower cut-off frequency is not zero and whose upper cut-off frequency is not infinite.
 
    **Why it is right**
 
@@ -4137,6 +4951,8 @@
 
    - Bandwidth of a band-pass filter: $BW = f_H - f_L$; centre frequency $f_0 = \sqrt{f_L f_H}$.
 
+   </details>
+
 ## Diodes & Rectifiers (5)
 
 1. **The device used for AC to DC conversion is:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -4146,7 +4962,11 @@
     ঘ) Transformer
 
    answer: গ — Rectifier  
-   explanation: **Correct answer: (গ) Rectifier.** A rectifier converts AC (alternating current) into DC (direct current) by letting current flow in only one direction.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Rectifier.** A rectifier converts AC (alternating current) into DC (direct current) by letting current flow in only one direction.
 
    **Why it is right**
 
@@ -4170,6 +4990,8 @@
    | Converter (DC–DC) / Chopper | DC → DC (changes voltage) |
    | Cycloconverter | AC → AC (changes frequency) |
 
+   </details>
+
 2. **What is the Work of a Rectifier?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 885]*  
    (a) Converts DC to AC  
    (b) Converts AC to DC  
@@ -4177,7 +4999,11 @@
    (d) Increases Voltage
 
    answer: b — Converts AC to DC  
-   explanation: **Correct answer: (b) Converts AC to DC.** A rectifier uses diodes, which pass current in one direction only, to turn alternating current into direct current.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Converts AC to DC.** A rectifier uses diodes, which pass current in one direction only, to turn alternating current into direct current.
 
    **Why it is right**
 
@@ -4208,6 +5034,8 @@
    - Ripple factor: half-wave 1.21, full-wave 0.48.
    - PIV of a half-wave or bridge diode = $V_m$; centre-tap diode = $2V_m$.
 
+   </details>
+
 3. **What should be true for a Zener Diode?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 885]*  
    (a) Reverse bias for amplifying  
    (b) Operates in forward bias only  
@@ -4215,7 +5043,11 @@
    (d) Used for rectification
 
    answer: c — Works in reverse breakdown region  
-   explanation: **Correct answer: (c) Works in reverse breakdown region.** A Zener diode is designed to work in reverse bias at its breakdown voltage, where the voltage across it stays almost constant even when the current changes.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Works in reverse breakdown region.** A Zener diode is designed to work in reverse bias at its breakdown voltage, where the voltage across it stays almost constant even when the current changes.
 
    **Why it is right**
 
@@ -4248,6 +5080,8 @@
    - Zener diode symbol: a diode with a bent "Z"-shaped bar.
    - Main use: voltage regulator / reference, overvoltage protection.
 
+   </details>
+
 4. **Zener diode is a _____ conducting device.** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 887]*  
    (a) Unidirectional  
    (b) Bidirectional  
@@ -4255,7 +5089,11 @@
    (d) Tri-directional
 
    answer: b — Bidirectional  
-   explanation: **Correct answer: (b) Bidirectional.** A Zener diode conducts in the forward direction like a normal diode, and it also conducts in the reverse direction once the reverse voltage reaches its Zener (breakdown) voltage.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Bidirectional.** A Zener diode conducts in the forward direction like a normal diode, and it also conducts in the reverse direction once the reverse voltage reaches its Zener (breakdown) voltage.
 
    **Why it is right**
 
@@ -4284,6 +5122,8 @@
 
    - A Zener is always connected in **reverse bias** when used as a voltage regulator.
 
+   </details>
+
 5. **Which device is need to converts AC to DC?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
    (a) Transformer  
    (b) Rectifier  
@@ -4291,7 +5131,11 @@
    (d) Amplifier
 
    answer: b — Rectifier  
-   explanation: **Correct answer: (b) Rectifier.** A rectifier changes alternating current (AC) into direct current (DC).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Rectifier.** A rectifier changes alternating current (AC) into direct current (DC).
 
    **Why it is right**
 
@@ -4317,3 +5161,5 @@
    | Transformer | changes AC voltage, works only on AC |
    | Filter capacitor | removes ripple from rectified DC |
    | Voltage regulator (e.g. Zener, 7805 IC) | keeps output voltage constant |
+
+   </details>
