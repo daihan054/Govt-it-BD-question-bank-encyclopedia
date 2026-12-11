@@ -753,7 +753,7 @@
 
    **Remember for the exam**
 
-   - The term "Artificial Intelligence" was coined by **John McCarthy** at the **Dartmouth Conference, 1956**; he is called the father of AI.
+   - The term "Artificial Intelligence" was coined by **John McCarthy** in his 1955 proposal for the **Dartmouth Conference (1956)**; he is called the father of AI.
    - **Alan Turing** proposed the **Turing Test** (1950) to judge whether a machine can think.
    - AI ⊃ Machine Learning ⊃ Deep Learning (each is a subset of the one before).
    - **Narrow AI** does one task (chess, face recognition); **General AI (AGI)** would match human intelligence across tasks.
