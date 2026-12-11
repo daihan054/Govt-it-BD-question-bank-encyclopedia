@@ -3724,6 +3724,8 @@
    খ. ২২০০ টাকা
    গ. ২৪০০ টাকা
    ঘ. ২৩০০ টাকা
+   answer: ক — ২০০০ টাকা
+   explanation: দ্রব্যটির ক্রয়মূল্য = (১৯২০ + ১২৮০) / ২ = ১৬০০ টাকা। ২৫% লাভে বিক্রয়মূল্য = ১৬০০ * ১.২৫ = ২০০০ টাকা।
 
    answer: ঘ — 0.0021  
    explanation: **Correct answer: (ঘ) 0.0021.** 3% of 0.07 = 0.03 × 0.07 = 0.0021.
@@ -8492,6 +8494,8 @@
    খ. ২২৪ কি.মি.
    গ. ২৩০ কি.মি.
    ঘ. ২৩৪ কি.মি.
+   answer: খ — ২২৪ কি.মি.
+   explanation: ধরি মোট দূরত্ব D। (D/২)/২১ + (D/২)/২৪ = ১০ => D/৪২ + D/৪৮ = ১০ => D = ২২৪ কি.মি.।
 
    answer: গ — তরলের প্রবাহে বাধা দেওয়ার ধর্ম  
    explanation: **This block holds two questions.** The answer line above belongs to the first one (viscosity); the second one (the journey) is answered below.
