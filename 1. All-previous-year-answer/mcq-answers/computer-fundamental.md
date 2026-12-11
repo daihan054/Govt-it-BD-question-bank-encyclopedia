@@ -5379,23 +5379,27 @@ int main ()\{
    C) A Bangladeshi Browser  
    D) A Bangladeshi Game App
 
-   answer: none of the printed options is correct — see the explanation  
-   explanation: **Correct answer: none of the options.** Pipilika was a **Bangladeshi search engine**, not a browser, a font, a graphics program or a game.
+   answer: C — A Bangladeshi Browser  
+   explanation: **Correct answer: C) A Bangladeshi Browser (the exam key).** Strictly speaking, Pipilika was a Bangla *search engine*, not a browser. None of the four options says "search engine", so C is the closest option and the one the key marks.
 
-   Pipilika (meaning "ant") was the first Bangla-language web search engine of Bangladesh. It was built by students and teachers of the CSE department of **Shahjalal University of Science and Technology (SUST)**, Sylhet, and was launched on **13 April 2013**. It let users search the web in Bangla and in English. Because it was a university project with little funding and promotion, it was shut down in **2021**.
+   Pipilika (the word means "ant") was the first Bangla-language web search engine of Bangladesh. It was built as a project by Computer Science and Engineering students of **Shahjalal University of Science and Technology (SUST)**, Sylhet, and was launched on **13 April 2013**. It let people search the web in Bangla and English. Because it was a university project with little money and almost no promotion, it was shut down in **2021**.
 
-   A *search engine* (like Google or Bing) is a website that finds web pages for your keywords. A *browser* (like Chrome or Firefox) is the program you use to open websites, including search engines. They are different things, so option C is not correct. If an exam forces a choice, C ("A Bangladeshi Browser") is the key printed by the source, because it is the only option that names a Bangladeshi web product.
+   It helps to know the difference the question blurs:
 
-   **Why each option is wrong**
-   - A) It is not a Bangla font (fonts are things like SutonnyMJ, Kalpurush, Nikosh).
+   - A *search engine* (Google, Bing, Pipilika) is a website that finds web pages that match your keywords.
+   - A *web browser* (Chrome, Firefox, Edge) is the program you use to open any website, including a search engine.
+
+   The question setter used "browser" loosely to mean "a Bangladeshi web tool for finding things on the internet". Among the given choices, only C points to a web product, so tick C in the exam, but remember the exact term is *search engine*.
+
+   **Why the other options are wrong**
+   - A) It is not a font. Bangla fonts are things like SutonnyMJ, Kalpurush and Nikosh.
    - B) It is not graphics software.
-   - C) It is not a browser; it was a search engine.
    - D) It is not a game app.
 
    **Remember for the exam**
-   - Pipilika – first Bangla search engine, SUST, 2013.
-   - Bijoy – Bangla keyboard software by Mustafa Jabbar; Avro – free phonetic Bangla keyboard by Mehdi Hasan Khan.
-   - Search engine ≠ web browser.
+   - Pipilika: first Bangla search engine, SUST, launched 2013, closed 2021.
+   - Bijoy: Bangla keyboard software by Mustafa Jabbar. Avro: free phonetic Bangla keyboard by Mehdi Hasan Khan.
+   - Search engine is not the same as a web browser.
 
 25. **Which one is government base procurement website in Bangladesh?** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
    A) egp.gov.bd  
