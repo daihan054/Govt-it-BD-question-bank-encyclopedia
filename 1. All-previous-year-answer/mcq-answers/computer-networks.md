@@ -4916,7 +4916,7 @@
    - **v. Matir Moina** (Tareque Masud, 2002) – Bangladesh's first official submission for the Best Foreign Language Film award (75th Academy Awards).
    - **vi. ICAN** – International Campaign to Abolish Nuclear Weapons; it won the Nobel Peace Prize in 2017.
    - **vii. "September on Jessore Road"** – written by Allen Ginsberg in 1971 after he saw the refugee camps along Jessore Road; first published in *The New York Times*.
-   - **viii. 4** – the BIISS study on Bangladesh's blue economy names **four priority sectors**: exploration and use of resources, expanding marine activities, protection of resources, and technology acquisition. Do not confuse this with the **26 sectors** of blue economy identified by the Ministry of Foreign Affairs.
+   - **viii. 4** – the BIISS study on Bangladesh's blue economy names **four priority sectors**: exploration and use of resources, expanding marine activities, protection of resources, and technology acquisition. These four are a grouping made by the BIISS authors; no source gives the old key's figure of 6. Do not confuse them with the **26 sectors** of blue economy identified by the Ministry of Foreign Affairs.
    - **ix. Diamond** – the hardest natural substance (10 on the Mohs scale).
    - **x. 2041** – the government's target year for "Smart Bangladesh".
 
@@ -10920,7 +10920,7 @@
    - A **low-pass** signal has frequencies from 0 up to some $f_{max}$. Here bandwidth = $f_{max}$, so knowing the bandwidth is enough. A 300 kHz low-pass signal needs 2 × 300 kHz = 600,000 samples per second.
    - A **bandpass** signal has frequencies from some lower edge $f_L$ to an upper edge $f_H$, where $f_L$ is not zero. A 300 kHz bandwidth could be 0.1–0.4 MHz or 10.0–10.3 MHz. The highest frequency is different in each case, so the needed sampling rate is different too.
 
-   So with only "bandwidth = 300 kHz" given, no single minimum rate can be stated. This is exactly how the standard textbook (Forouzan, *Data Communications and Networking*) solves this example.
+   So with only "bandwidth = 300 kHz" given, no single minimum rate can be stated. Special *bandpass sampling* (undersampling) can sometimes go as low as 2 × bandwidth, but only when the band sits in a lucky position (its upper edge is a whole-number multiple of the bandwidth). The band edges are not given, so even that cannot be promised. This is exactly how the standard textbook (Forouzan, *Data Communications and Networking*) solves this example.
 
    **Why the other options are wrong:**
    - **a) 600,000 samples per second** - this is the answer for a *low-pass* signal of 300 kHz, not a bandpass one. It assumes the band starts at 0 Hz.
