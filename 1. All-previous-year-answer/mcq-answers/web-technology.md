@@ -1,7 +1,7 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 80 questions
+**Table of Contents** — 7 subtopics · 79 questions
 
-- [HTML, XML & Web Fundamentals (29)](#html-xml--web-fundamentals-29)
+- [HTML, XML & Web Fundamentals (28)](#html-xml--web-fundamentals-28)
 - [PHP & Server-Side (11)](#php--server-side-11)
 - [Scripting & JavaScript (11)](#scripting--javascript-11)
 - [Web Services & APIs (10)](#web-services--apis-10)
@@ -17,7 +17,7 @@
 
 ---
 
-## HTML, XML & Web Fundamentals (29)
+## HTML, XML & Web Fundamentals (28)
 
 1. **Which HTML tag is used to create a hyperlink?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 768]*  
    (a) \<link>  
@@ -556,42 +556,7 @@
 
    </details>
 
-16. **Which one is the first search engine?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)]*  
-   A) Google  
-   B) Archie  
-   C) Alta vista  
-   D) WAIS
-
-   answer: B — Archie  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: B) Archie.** Archie, released in 1990 by Alan Emtage, a student at McGill University in Canada, is widely called the first internet search engine.
-
-   Before the World Wide Web became popular, files were shared on *FTP servers* (FTP = File Transfer Protocol). Finding a file meant knowing which server had it. Archie solved this. It regularly collected the file lists of public FTP servers and built a searchable index of file names. A user typed a file name, and Archie told them which server held it. It searched only names, not the text inside files. The name comes from the word "archive" without the "v".
-
-   Why the other options are wrong:
-
-   - **A) Google** — came much later, in 1998 (Larry Page and Sergey Brin).
-   - **C) AltaVista** — launched in 1995; one of the first full-text web search engines, but not the first search engine.
-   - **D) WAIS** (Wide Area Information Server) — a 1991 system for searching document text across servers; it came after Archie.
-
-   **Remember for the exam**
-
-   | Name | Year | Searched |
-   |---|---|---|
-   | Archie | 1990 | FTP file names (first search engine) |
-   | Veronica / Jughead | 1992–93 | Gopher menus |
-   | W3Catalog / Aliweb | 1993 | first web search engines |
-   | WebCrawler | 1994 | first full-text web crawler engine |
-   | Yahoo! | 1994 | web directory |
-   | AltaVista | 1995 | full-text web search |
-   | Google | 1998 | PageRank-based web search |
-
-   </details>
-
-17. **When a web browser interacts with a web server, the following actions take place?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
+16. **When a web browser interacts with a web server, the following actions take place?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
    A1: The web browser requests a webpage using HTTP.  
    A2: The web browser establishes a TCP connection with the web server.  
    A3: The web server sends the requested webpage using HTTP.  
@@ -630,7 +595,7 @@
 
    </details>
 
-18. **Which of the followings is not a built-in HTML tag?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 157 (ET: DU)]*  
+17. **Which of the followings is not a built-in HTML tag?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 157 (ET: DU)]*  
    a) <script>  
    b) <form>  
    c) <html>  
@@ -667,7 +632,7 @@
 
    </details>
 
-19. **The newest version of HTML is:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
+18. **The newest version of HTML is:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
    A) WML  
    B) HTML5  
    C) XSL  
@@ -703,7 +668,7 @@
 
    </details>
 
-20. **Which HTML attribute is used to hide characters of an input password?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
+19. **Which HTML attribute is used to hide characters of an input password?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
    a) href  
    b) type  
    c) tyle  
@@ -746,7 +711,7 @@
 
    </details>
 
-21. **Which of the following is not a built-in HTML tag?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
+20. **Which of the following is not a built-in HTML tag?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
    (a) div  
    (b) marquee  
    (c) h1  
@@ -780,7 +745,7 @@
 
    </details>
 
-22. **Which of the following converts the documents written by HTML?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+21. **Which of the following converts the documents written by HTML?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. Browser  
    B. FTP  
    C. HTPP  
@@ -815,7 +780,7 @@
 
    </details>
 
-23. **A nonstandard HTML extension that causes scrolling text to appear as pan of a Web page is-** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
+22. **A nonstandard HTML extension that causes scrolling text to appear as pan of a Web page is-** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
    A) DHCP  
    B) mask off  
    C) Dhrystone  
@@ -849,7 +814,7 @@
 
    </details>
 
-24. **Which of the following tags is used to create a paragraph in HTML?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
+23. **Which of the following tags is used to create a paragraph in HTML?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
    A) <para>content</para>  
    B) <cont>para</cont>  
    C) <p> content</p>  
@@ -890,7 +855,7 @@
 
    </details>
 
-25. **A program that is automatically loaded and operates as a part of the browser is called a:** *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1041]*  
+24. **A program that is automatically loaded and operates as a part of the browser is called a:** *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1041]*  
    (a) Plug-in  
    (b) Add-on  
    (c) Widget  
@@ -923,7 +888,7 @@
 
    </details>
 
-26. **Which is correct to open a link in a new window/tab of the browser?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
+25. **Which is correct to open a link in a new window/tab of the browser?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
    (a) <a href="http://www.example.com" target="_blank">new window/tab</a>  
    (b) <a href="http://www.example.com" target="blank">new window/tab</a>  
    (c) <a href="http://www.example.com" target="new window">new window</a>  
@@ -962,7 +927,7 @@
 
    </details>
 
-27. **Which is correct?** *[Bangladesh Bank Assistant Programmer 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
+26. **Which is correct?** *[Bangladesh Bank Assistant Programmer 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
    A) <body color= 'yello'>  
    B) <body bgcolor= 'yello'>  
    C) <body background> yellow<body>  
@@ -990,7 +955,7 @@
 
    </details>
 
-28. **Every web page has a unique address called--------** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+27. **Every web page has a unique address called--------** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
    (a) http  
    (b) Uniform Resource Locator  
    (c) Hypertext  
@@ -1028,7 +993,7 @@
 
    </details>
 
-29. **One advantage of XML compared to HTML is ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
+28. **One advantage of XML compared to HTML is ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
    a. XML works on more platforms  
    b. XML is suited to using webpage as frontend to database  
    c. XML was designed for portable phone  

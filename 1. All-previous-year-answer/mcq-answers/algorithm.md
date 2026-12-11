@@ -1,21 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 110 questions
+**Table of Contents** — 6 subtopics · 103 questions
 
-- [Sorting Algorithms (28)](#sorting-algorithms-28)
-- [Graph Algorithms (26)](#graph-algorithms-26)
+- [Sorting Algorithms (27)](#sorting-algorithms-27)
+- [Graph Algorithms (23)](#graph-algorithms-23)
 - [Searching Algorithms (22)](#searching-algorithms-22)
-- [Dynamic Programming & Greedy (15)](#dynamic-programming--greedy-15)
-- [Algorithm Design Paradigms (9)](#algorithm-design-paradigms-9)
-  - [Algorithm Design Paradigms (5)](#algorithm-design-paradigms-5)
-  - [Algorithm Fundamentals & Definition (4)](#algorithm-fundamentals--definition-4)
+- [Dynamic Programming & Greedy (14)](#dynamic-programming--greedy-14)
 - [Complexity & Analysis (9)](#complexity--analysis-9)
-- [NP-Completeness & Computability (1)](#np-completeness--computability-1)
+- [Algorithm Design Paradigms (8)](#algorithm-design-paradigms-8)
+  - [Algorithm Design Paradigms (5)](#algorithm-design-paradigms-5)
+  - [Algorithm Fundamentals & Definition (3)](#algorithm-fundamentals--definition-3)
 
 <!-- TOC END -->
 
 ---
 
-## Sorting Algorithms (28)
+## Sorting Algorithms (27)
 
 1. **When sorting an array using randomized quicksort (pivot chosen randomly), what are its average-case and worst-case time complexities?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 877]*  
    (a) O(n log n), O(n)  
@@ -688,45 +687,7 @@
 
    </details>
 
-19. **The complexity of Bubble sort algorithm is-** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Probashi Kallyan Bank Assistant Programmer: 2019 compact it 217 (ET: AUST)]*  
-    A) O(n)  
-    B) O(log n)  
-    C) O(n²)  
-    D) O(n log n)
-
-   answer: C — O(n²)  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: C) O(n²).** Bubble sort makes up to n − 1 passes, and each pass makes up to n − 1 comparisons, so its average and worst-case time is O(n²).
-
-   Bubble sort compares each pair of neighbouring elements and swaps them if they are in the wrong order. After pass 1 the largest item sits at the end; after pass 2 the second largest is in place, and so on. The comparisons are:
-
-   $(n-1) + (n-2) + \dots + 1 = \frac{n(n-1)}{2} \approx \frac{n^2}{2}$
-
-   Dropping constants and smaller terms gives **O(n²)**. Only the optimized version (stop when a pass makes no swap) on an already sorted array finishes in O(n), and that is the best case, not "the complexity".
-
-   **Why the other options are wrong**
-
-   - A) O(n) is only the best case of optimized bubble sort on sorted input.
-   - B) O(log n) is binary search; no sort can look at all n items in less than O(n).
-   - D) O(n log n) is the time of Merge, Heap and (average) Quick sort.
-
-   **Remember for the exam**
-
-   | Bubble sort | Value |
-   |---|---|
-   | Best case | O(n) (sorted input, with early-exit flag) |
-   | Average / Worst | O(n²) |
-   | Comparisons (no early exit) | n(n − 1)/2 |
-   | Swaps, worst case | n(n − 1)/2 (reverse order) |
-   | Extra space | O(1), in-place |
-   | Stable? | Yes |
-
-   </details>
-
-20. **Which of the following is not a stable sorting algorithm in its typical implementation?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013]*  
+19. **Which of the following is not a stable sorting algorithm in its typical implementation?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013]*  
     A) Selection Sort  
     B) Quick Sort  
     C) Merge sort  
@@ -761,7 +722,7 @@
 
    </details>
 
-21. **You have to sort 1GB of data with only 100MB of available main memory. Which sorting technique will be more appropriate?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013]*  
+20. **You have to sort 1GB of data with only 100MB of available main memory. Which sorting technique will be more appropriate?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013]*  
     A) Heap sort  
     B) Insertion sort  
     C) Quick sort  
@@ -796,7 +757,7 @@
 
    </details>
 
-22. **Randomized quicksort is an extension of quicksort where the pivot is chosen randomly. What is the worst-case complexity of sorting n numbers using randomized quicksort?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1014]*  
+21. **Randomized quicksort is an extension of quicksort where the pivot is chosen randomly. What is the worst-case complexity of sorting n numbers using randomized quicksort?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1014]*  
     A) O(n)  
     B) O(n²)  
     C) O (n log n)  
@@ -824,6 +785,44 @@
    - Randomized quicksort: expected O(n log n), worst O(n²), expected comparisons about 1.39 n log₂ n.
    - Worst-case recurrence: T(n) = T(n−1) + O(n) = O(n²). Best: T(n) = 2T(n/2) + O(n) = O(n log n).
    - To guarantee O(n log n), use the median-of-medians pivot or switch to Heap sort (Introsort does this).
+
+   </details>
+
+22. **The complexity of Bubble sort algorithm is-** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Probashi Kallyan Bank Assistant Programmer: 2019 compact it 217 (ET: AUST)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028], [ICB Assistant Programmer 2017 nipu bhai mcq 1031], [nipu bhai mcq 727]*  
+    A) O(n)  
+    B) O(log n)  
+    C) O(n²)  
+    D) O(n log n)
+
+   answer: C — O(n²)  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) O(n²).** Bubble sort makes up to n − 1 passes, and each pass makes up to n − 1 comparisons, so its average and worst-case time is O(n²).
+
+   Bubble sort compares each pair of neighbouring elements and swaps them if they are in the wrong order. After pass 1 the largest item sits at the end; after pass 2 the second largest is in place, and so on. The comparisons are:
+
+   $(n-1) + (n-2) + \dots + 1 = \frac{n(n-1)}{2} \approx \frac{n^2}{2}$
+
+   Dropping constants and smaller terms gives **O(n²)**. Only the optimized version (stop when a pass makes no swap) on an already sorted array finishes in O(n), and that is the best case, not "the complexity".
+
+   **Why the other options are wrong**
+
+   - A) O(n) is only the best case of optimized bubble sort on sorted input.
+   - B) O(log n) is binary search; no sort can look at all n items in less than O(n).
+   - D) O(n log n) is the time of Merge, Heap and (average) Quick sort.
+
+   **Remember for the exam**
+
+   | Bubble sort | Value |
+   |---|---|
+   | Best case | O(n) (sorted input, with early-exit flag) |
+   | Average / Worst | O(n²) |
+   | Comparisons (no early exit) | n(n − 1)/2 |
+   | Swaps, worst case | n(n − 1)/2 (reverse order) |
+   | Extra space | O(1), in-place |
+   | Stable? | Yes |
 
    </details>
 
@@ -909,42 +908,7 @@
 
    </details>
 
-25. **The complexity of the bubble sort algorithm is:** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028], [ICB Assistant Programmer 2017 nipu bhai mcq 1031], [nipu bhai mcq 727]*  
-   (a) O(n)  
-   (b) O(log n)  
-   (c) O(n²)  
-   (d) O(n log n)
-
-   answer: c — O(n²)  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) O(n²).** Bubble sort uses two nested loops over the array, giving about n²/2 comparisons, so its average and worst-case time is O(n²).
-
-   Bubble sort repeatedly walks through the array and swaps neighbouring items that are in the wrong order. The outer loop runs up to n − 1 passes. The inner loop compares up to n − 1 pairs in each pass. Two nested loops over n items mean the work grows with n × n. The exact count is n(n − 1)/2 comparisons, which is O(n²).
-
-   The optimized version keeps a flag; if a pass makes no swap, the array is sorted and it stops. On an already sorted array this gives the **best case O(n)**. But when an exam asks "the complexity of bubble sort", it means the average/worst case, O(n²).
-
-   **Why the other options are wrong**
-
-   - (a) O(n) is only the best case (sorted input, optimized version).
-   - (b) O(log n) is binary search; a sort must at least look at all n items.
-   - (d) O(n log n) is the time of Merge, Heap and average Quick sort.
-
-   **Remember for the exam**
-
-   | Complexity class | Sorts |
-   |---|---|
-   | O(n + k) | Counting sort (integer keys in a small range) |
-   | O(n log n) | Merge, Heap, Quick (average) |
-   | O(n²) | Bubble, Selection, Insertion, Quick (worst) |
-
-   - Bubble sort is stable and in-place; it is mainly taught for learning, not used for large data.
-
-   </details>
-
-26. **The complexity of Bubble sort algorithm is-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
+25. **The complexity of Bubble sort algorithm is-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
     A) O(n)  
     B) O(log n)  
     C) O(n²)  
@@ -980,7 +944,7 @@
 
    </details>
 
-27. **Which is the slowest algorithm?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1045]*  
+26. **Which is the slowest algorithm?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1045]*  
     A) Bubble Sort  
     B) Quick sort  
     C) Heap sort  
@@ -1020,7 +984,7 @@
 
    </details>
 
-28. **__________sort uses a divide and conquer approach.** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
+27. **__________sort uses a divide and conquer approach.** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
    (a) Insertion  
    (b) Quick  
    (c) Bubble  
@@ -1056,7 +1020,7 @@
 
    </details>
 
-## Graph Algorithms (26)
+## Graph Algorithms (23)
 
 1. **Which algorithm explores a graph level by level?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) DFS  
@@ -1469,7 +1433,7 @@
 
    </details>
 
-12. **In which of the following graphs can we apply topological sort?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)]*  
+12. **In which of the following graphs can we apply topological sort?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 173], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
    (ক) Undirected Cyclic graph  
    (খ) Directed Cyclic graph  
    (গ) Undirected Acyclic graph  
@@ -1502,43 +1466,7 @@
 
    </details>
 
-13. **In which of the following graphs can we apply topological sort?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 173], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
-   (a) Undirected Cyclic graph  
-   (b) Directed Cyclic graph  
-   (c) Undirected Acyclic graph  
-   (d) Directed Aylic graph
-
-   answer: d — Directed Aylic graph  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Directed Acyclic graph.** Topological sorting is possible only in a Directed Acyclic Graph (DAG). (The option is printed as "Aylic", a typo for "Acyclic".)
-
-   **Why it is right:** A *topological sort* lists the vertices in a line so that for every directed edge u → v, vertex u appears before vertex v. It is like ordering tasks so that every task comes after the tasks it depends on.
-
-   ![Directed acyclic graph with edges 0 to 1, 1 to 2, 3 to 2 and 3 to 4](images/algorithm-topological-sort-dag-example.webp)
-   *Figure: A DAG. One valid topological order is 3, 4, 0, 1, 2; another is 0, 3, 1, 4, 2. Source: GeeksforGeeks.*
-
-   - **Directed** is needed because an undirected edge has no "from" and "to", so "u before v" has no meaning.
-   - **Acyclic** is needed because in a cycle a → b → a, a must come before b and b before a at the same time, which is impossible.
-
-   **Why the other options are wrong:**
-   - **(a) Undirected Cyclic graph**: no direction and has a cycle.
-   - **(b) Directed Cyclic graph**: the cycle blocks any valid order.
-   - **(c) Undirected Acyclic graph**: acyclic, but its edges have no direction.
-
-   **Remember for the exam:**
-   - Topological sort exists **if and only if** the graph is a DAG.
-   - Two methods: **DFS-based** (push a vertex to a stack after all its neighbours finish, then pop) and **Kahn's algorithm** (BFS-based; repeatedly remove a vertex with in-degree 0).
-   - Time complexity: **O(V + E)**.
-   - A DAG can have **more than one** valid topological order.
-   - If Kahn's algorithm cannot remove all vertices, the graph has a cycle.
-   - Uses: task scheduling, course prerequisites, build/compile order (e.g. `make`), resolving package dependencies.
-
-   </details>
-
-14. **Suppose you have a complete undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*  
+13. **Suppose you have a complete undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 163], [nipu bhai mcq clouditorg exam]*  
    a) 4  
    b) 8  
    c) 16  
@@ -1581,7 +1509,7 @@
 
    </details>
 
-15. **Which of the following data structures is more suitable for graph representation in Floyd Warshall Algorithm?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 941]*  
+14. **Which of the following data structures is more suitable for graph representation in Floyd Warshall Algorithm?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 941]*  
    a. Adjacency Matrix  
    b. Adjacency List  
    c. Incidence Matrix  
@@ -1620,7 +1548,7 @@
 
    </details>
 
-16. **In the following graph, determine the cost of the shortest path between node 1 to node 4.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 918], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 942], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 958], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 989]*  
+15. **In the following graph, determine the cost of the shortest path between node 1 to node 4.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 918], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 942], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 958], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 989]*  
    a. 0  
    b. 4  
    c. -5  
@@ -1655,42 +1583,7 @@
 
    </details>
 
-17. **To implement Dijkstra's shortest path algorithm on unweighted graphs so that it runs in linear time, the data structure to be used is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 86 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*  
-   a. Queue  
-   b. Stack  
-   c. Heap  
-   d. B-Tree
-
-   answer: a — Queue  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: a. Queue.** On an unweighted graph, Dijkstra's priority queue can be replaced by a simple FIFO queue, which turns the algorithm into BFS and makes it run in linear time O(V + E).
-
-   **Why it is right:** Normal Dijkstra uses a *priority queue* (a min-heap) to pick the vertex with the smallest distance, which costs O(log V) per operation, giving O((V + E) log V) in total.
-
-   In an *unweighted* graph every edge has the same weight (think of it as 1). Then vertices are discovered in increasing order of distance automatically: all vertices at distance 1, then all at distance 2, and so on. A plain FIFO **queue** (First-In-First-Out) already gives them out in the right order, so no heap is needed. Each insert and remove is O(1), and the whole run is **O(V + E)**, which is linear time. Dijkstra with a queue on an unweighted graph is exactly **Breadth-First Search (BFS)**.
-
-   **Why the other options are wrong:**
-   - **Stack** (Last-In-First-Out) gives Depth-First Search, which does not find shortest paths.
-   - **Heap** works, but each operation costs O(log V), so the total is not linear.
-   - **B-Tree** is a balanced search tree for disk-based storage such as database indexes; it is not used here.
-
-   **Remember for the exam:**
-
-   | Graph type | Shortest-path method | Data structure | Time |
-   |---|---|---|---|
-   | Unweighted | BFS | Queue | O(V + E) |
-   | Weights 0 or 1 | 0-1 BFS | Deque | O(V + E) |
-   | Non-negative weights | Dijkstra | Min-heap (priority queue) | O((V + E) log V) |
-   | Negative weights | Bellman-Ford | Arrays | O(V·E) |
-
-   - This is GATE CS 2006, and the official answer is Queue.
-
-   </details>
-
-18. **Which of the following statements is/are TRUE for an undirected graph?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*  
+16. **Which of the following statements is/are TRUE for an undirected graph?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*  
    P: Number of odd degree vertices is even  
    Q: Sum of degrees of all vertices is even  
    a. P Only  
@@ -1728,18 +1621,18 @@
 
    </details>
 
-19. **To implement Dijkstra's shortest path algorithm on unweighted graph is so that it runs in linear time, the data structure to be used is-** *[Combined 6 Bank Assistant Programmer 2021 nipu bhai mcq 163], [nipu bhai mcq clouditorg exam]*  
-   (a) Queue  
-   (b) Stack  
-   (c) Heap  
-   (d) B-Tree
+17. **To implement Dijkstra's shortest path algorithm on unweighted graphs so that it runs in linear time, the data structure to be used is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 86 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944], [Combined 6 Bank Assistant Programmer 2021 nipu bhai mcq 163], [nipu bhai mcq clouditorg exam]*  
+   a. Queue  
+   b. Stack  
+   c. Heap  
+   d. B-Tree
 
    answer: a — Queue  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (a) Queue.** On an unweighted graph, Dijkstra's priority queue can be replaced by a simple FIFO queue, which turns the algorithm into BFS and makes it run in linear time O(V + E).
+   **Correct answer: a. Queue.** On an unweighted graph, Dijkstra's priority queue can be replaced by a simple FIFO queue, which turns the algorithm into BFS and makes it run in linear time O(V + E).
 
    **Why it is right:** Normal Dijkstra uses a *priority queue* (a min-heap) to pick the vertex with the smallest distance, which costs O(log V) per operation, giving O((V + E) log V) in total.
 
@@ -1763,7 +1656,7 @@
 
    </details>
 
-20. **In the following graph, determine the cost of the shortest path between node 1 to node 4** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)]*
+18. **In the following graph, determine the cost of the shortest path between node 1 to node 4** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)]*
     ```
     (1)
     2/   \3
@@ -1807,50 +1700,7 @@
 
    </details>
 
-21. **Suppose you have compiled undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 163], [nipu bhai mcq clouditorg exam]*  
-   (a) 4  
-   (b) 8  
-   (c) 16  
-   (d) 1
-
-   answer: c — 16  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 16.** The question means a *complete* undirected graph with 4 nodes ("compiled" is a typo). By Cayley's formula it has $4^{4-2} = 16$ spanning trees, and if all edges have equal weight, all 16 are minimum spanning trees.
-
-   **Why it is right:** A *spanning tree* of a connected graph is a tree that includes **all** the vertices and uses exactly n − 1 edges, with no cycle. A *Minimum Spanning Tree* (MST) is a spanning tree whose total edge weight is as small as possible.
-
-   *Cayley's formula* says that the complete graph $K_n$ (every pair of vertices joined) has $n^{n-2}$ different spanning trees. For n = 4: $4^{4-2} = 4^2 = 16$.
-
-   How many of these are *minimum*? If all edge weights are different, the MST is unique (only 1). But the question asks for the **maximum** possible. That happens when every edge has the **same** weight: then all 16 spanning trees have the same total weight, so all 16 are MSTs.
-
-   ![All labelled trees on 2, 3 and 4 vertices: 1 tree for 2 vertices, 3 trees for 3 vertices and 16 trees for 4 vertices](images/data-structure-cayley-labeled-trees-2-4.png)
-   *Figure: Cayley's formula in pictures. Four labelled vertices give 16 different trees. Source: Wikimedia Commons.*
-
-   **Why the other options are wrong:**
-   - **4** is the number of vertices (also the number of spanning trees of a 4-cycle), not of $K_4$.
-   - **8** has no basis in the formula.
-   - **1** is the number of MSTs only when all edge weights are distinct, which is the *minimum*, not the maximum.
-
-   **Remember for the exam:**
-
-   | n | Spanning trees of $K_n$ = $n^{n-2}$ |
-   |---|---|
-   | 2 | 1 |
-   | 3 | 3 |
-   | 4 | 16 |
-   | 5 | 125 |
-   | 6 | 1296 |
-
-   - A spanning tree of n vertices always has **n − 1 edges**.
-   - Distinct edge weights → MST is **unique**.
-   - MST algorithms: **Kruskal** (sort edges, add if no cycle, uses Union-Find) and **Prim** (grow one tree from a start vertex, uses a min-heap); both greedy, O(E log V).
-
-   </details>
-
-22. **Which algorithm will be the most efficient to find out the shortest path between two given nodes in an undirected weighted graph?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
+19. **Which algorithm will be the most efficient to find out the shortest path between two given nodes in an undirected weighted graph?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
     a) Breadth First Search  
     b) Depth First Search  
     c) Dijkstra's algorithm  
@@ -1880,7 +1730,7 @@
 
    </details>
 
-23. **Which of the following techniques/algorithms cannot be used to detect cycles in an undirected and unweighted graph?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
+20. **Which of the following techniques/algorithms cannot be used to detect cycles in an undirected and unweighted graph?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
    a) Disjoint Set Data Structure  
    b) Breadth First Search  
    c) Depth First Search  
@@ -1917,7 +1767,7 @@
 
    </details>
 
-24. **A graph having an edge from each vertex to every other vertex is called:** *[Combined 3 Bank Assistant Programmer 2018 compact it 233 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1022]*  
+21. **A graph having an edge from each vertex to every other vertex is called:** *[Combined 3 Bank Assistant Programmer 2018 compact it 233 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1022]*  
     A) Tightly connected  
     B) Strongly connected  
     C) Weakly connected  
@@ -1953,7 +1803,7 @@
 
    </details>
 
-25. **The degree of any vertex of a graph is:** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
+22. **The degree of any vertex of a graph is:** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
     A) Number of Vertices in a Graph  
     B) Number of vertices incident with the Vertex  
     C) Number of Vertices Adjacent to The Vertex  
@@ -1982,7 +1832,7 @@
 
    </details>
 
-26. **The algorithm is used to find the shortest path in a positive weighted graph.** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
+23. **The algorithm is used to find the shortest path in a positive weighted graph.** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
    (a) Prim’s  
    (b) Kruskal’s  
    (c) Dijkstra’s  
@@ -2756,7 +2606,7 @@
 
    </details>
 
-## Dynamic Programming & Greedy (15)
+## Dynamic Programming & Greedy (14)
 
 1. **For coin denominations (1, 3, 4) and a target of 6, which statement is correct?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 770]*  
    (a) The greedy method and the optimal solution both use 2 coins  
@@ -2959,36 +2809,7 @@
 
    </details>
 
-7. **Which of the following is an example of dynamic programming approach?** *[NPCBL 2023 nipu bhai mcq 143]*  
-   (a) Fibonacci series  
-   (b) Tower of Hanoi  
-   (c) Dijkstra sortest path  
-   (d) None of this
-
-   answer: a — Fibonacci series  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Fibonacci series.** Computing Fibonacci numbers is the classic example of dynamic programming, because the same smaller Fibonacci values are needed again and again.
-
-   **Why it is right:** *Dynamic programming (DP)* is used when a problem has *overlapping subproblems* (the same small problem appears many times) and *optimal substructure* (the answer is built from answers of smaller problems). Fibonacci has both: `F(n) = F(n-1) + F(n-2)`. Plain recursion for `F(5)` computes `F(3)` twice and `F(2)` three times. DP stores each `F(k)` once (in a table or cache), so the work drops from O(2ⁿ) to O(n).
-
-   **Why the other options are wrong:**
-   - **(b) Tower of Hanoi:** solved by plain recursion (divide into "move n−1, move 1, move n−1"); the subproblems do not repeat with the same answer to reuse, so it is not a DP example. It needs 2ⁿ − 1 moves.
-   - **(c) Dijkstra shortest path:** a *greedy* algorithm; it always picks the nearest unvisited vertex.
-   - **(d) None of this:** wrong, since (a) is correct.
-
-   **Remember for the exam:**
-   - DP needs two properties: *overlapping subproblems* and *optimal substructure*.
-   - Memoization = top-down DP (recursion + cache). Tabulation = bottom-up DP (loop + table).
-   - Fibonacci: naive recursion O(2ⁿ) → with memoization O(n).
-   - DP examples: Fibonacci, 0/1 knapsack, LCS, matrix chain multiplication, Floyd–Warshall, Bellman–Ford.
-   - Divide and conquer subproblems are independent, so they need no memo table (merge sort, quick sort).
-
-   </details>
-
-8. **Which of the following is an example of dynamic programming approach?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
+7. **Which of the following is an example of dynamic programming approach?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912], [NPCBL 2023 nipu bhai mcq 143]*  
    a) Fibonacci Series  
    b) Tower of Hanoi  
    c) Dijkstra Shortest Path  
@@ -3025,7 +2846,7 @@
 
    </details>
 
-9. **Which of the following technique uses memoization?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
+8. **Which of the following technique uses memoization?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) Greedy algorithms  
    b) Dynamic Programming  
    c) Divide and Conquer approach  
@@ -3054,7 +2875,7 @@
 
    </details>
 
-10. **Which of the following techniques is popular for Data Compression?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
+9. **Which of the following techniques is popular for Data Compression?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
    a) Alpha-Beta pruning  
    b) Checksum  
    c) Huffman Coding  
@@ -3088,7 +2909,7 @@
 
    </details>
 
-11. **An algorithm which is use previous step for calculation-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
+10. **An algorithm which is use previous step for calculation-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
    A) Brute force  
    B) divide and conquer  
    C) Dynamic programming  
@@ -3120,7 +2941,7 @@
 
    </details>
 
-12. **Dynamic programming approach is used to solve-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
+11. **Dynamic programming approach is used to solve-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
    a. Dijkstra Algorithm  
    b. Kruskal's Algorithm  
    c. Prim's Algorithm  
@@ -3158,7 +2979,7 @@
 
    </details>
 
-13. **In Huffman coding, the algorithm repeatedly picks two nodes and merges those. These two nodes are:** *[49th Special BCS (Computer Science) nipu bhai mcq 832]*  
+12. **In Huffman coding, the algorithm repeatedly picks two nodes and merges those. These two nodes are:** *[49th Special BCS (Computer Science) nipu bhai mcq 832]*  
    (a) with the highest frequency  
    (b) with the lowest frequency  
    (c) one highest and one lowest frequency  
@@ -3195,7 +3016,7 @@
 
    </details>
 
-14. **Which of the following is not a characteristic of problems suited for Dynamic Programming (SP means sub problems)?** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
+13. **Which of the following is not a characteristic of problems suited for Dynamic Programming (SP means sub problems)?** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
    (a) Overlapping SP  
    (b) Optimal substructure  
    (c) Independent SP  
@@ -3231,7 +3052,7 @@
 
    </details>
 
-15. **Greedy methods guarantee an optimal solution when:** *[49th Special BCS (Computer Science) nipu bhai mcq 846]*  
+14. **Greedy methods guarantee an optimal solution when:** *[49th Special BCS (Computer Science) nipu bhai mcq 846]*  
    (a) Overlapping sub problems exist  
    (b) problems have optimal substructure and greedy choice property  
    (c) divide and conquer can be applied
@@ -3259,385 +3080,6 @@
    - DP = optimal substructure **+** overlapping subproblems.
    - Fractional knapsack → greedy works; 0/1 knapsack → greedy fails, use DP.
    - Greedy is usually faster than DP, but correct only for specific problems.
-
-   </details>
-
-## Algorithm Design Paradigms (9)
-
-### Algorithm Design Paradigms (5)
-
-1. **Which of the following belongs to the algorithm paradigm?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
-   (a) Minimum & Maximum problem  
-   (b) Knapsack problem  
-   (c) Selection problem  
-   (d) Merge sort
-
-   answer: d — Merge sort  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Merge sort.** Merge sort is an algorithm built on the *divide and conquer* paradigm, while the other options are names of problems, not algorithms.
-
-   **Why it is right:** An *algorithm paradigm* (or design technique) is a general strategy for designing algorithms, such as divide and conquer, greedy, dynamic programming or backtracking. Merge sort is a direct use of divide and conquer:
-
-   - **Divide:** split the array into two halves.
-   - **Conquer:** sort each half recursively.
-   - **Combine:** merge the two sorted halves into one sorted array.
-
-   It runs in O(n log n) time in every case and uses O(n) extra space.
-
-   ![Merge sort splits an unsorted array into single elements and merges them back in sorted order](images/algorithm-divide-and-conquer-merge-sort-working.webp)
-   *Figure: Working of divide and conquer, shown with merge sort. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong:**
-   - **(a) Minimum & Maximum problem:** a problem (find the smallest and largest items); it can be solved by divide and conquer, but it is not itself an algorithm of the paradigm.
-   - **(b) Knapsack problem:** a problem; it is solved by greedy (fractional) or DP (0/1).
-   - **(c) Selection problem:** a problem (find the k-th smallest item); solved by quickselect or median of medians.
-
-   **Remember for the exam:**
-   - Divide and conquer: merge sort, quick sort, binary search, Strassen's matrix multiplication, min–max finding, Karatsuba multiplication.
-   - Merge sort recurrence: T(n) = 2T(n/2) + O(n) → O(n log n).
-   - Merge sort is *stable* but not *in-place*; quick sort is in-place but not stable.
-
-   </details>
-
-2. **Quick sort algorithm is an example of –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
-   (ক) Greedy approach  
-   (খ) Improved binary search  
-   (গ) Dynamic programming  
-   (ঘ) Divide and conquer
-
-   answer: ঘ — Divide and conquer  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) Divide and conquer.** Quick sort splits the array around a pivot and sorts the two parts separately, which is the divide and conquer technique.
-
-   **Why it is right:** *Divide and conquer* solves a problem in three steps: divide it into smaller independent parts, solve each part recursively, and combine the results. Quick sort does this:
-
-   - **Divide:** pick a *pivot* element and *partition* the array so smaller items go to its left and larger items to its right.
-   - **Conquer:** quick-sort the left part and the right part recursively.
-   - **Combine:** nothing to do — after partitioning, the parts are already in the right place.
-
-   Its average time is O(n log n). The worst case is O(n²), which happens when the pivot is always the smallest or largest item (for example, an already sorted array with the first element as pivot).
-
-   **Why the other options are wrong:**
-   - **(ক) Greedy approach:** greedy makes one locally best choice and never undoes it (Huffman, Prim); quick sort does not work that way.
-   - **(খ) Improved binary search:** binary search finds an item in sorted data; quick sort arranges data. They share only the idea of splitting.
-   - **(গ) Dynamic programming:** DP stores answers of overlapping subproblems; quick sort's two parts are independent and nothing is reused.
-
-   **Remember for the exam:**
-
-   | Sort | Best | Average | Worst | Stable? | In-place? |
-   |---|---|---|---|---|---|
-   | Quick sort | O(n log n) | O(n log n) | O(n²) | No | Yes |
-   | Merge sort | O(n log n) | O(n log n) | O(n log n) | Yes | No |
-   | Heap sort | O(n log n) | O(n log n) | O(n log n) | No | Yes |
-
-   - Both quick sort and merge sort are divide and conquer; quick sort does its work in the *divide* step, merge sort in the *combine* step.
-
-   </details>
-
-3. **Travelling Salesperson Problem is an example of-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)]*  
-   (ক) Polynomial time  
-   (খ) NP Complete  
-   (গ) NP  
-   (ঘ) NP-Hard
-
-   answer: ঘ — NP-Hard  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) NP-Hard.** The Travelling Salesperson Problem (TSP) asks for the shortest tour that visits every city once and comes back to the start. This optimisation problem is NP-Hard.
-
-   **Why it is right**
-
-   A problem is **NP-Hard** when every problem in NP can be converted (reduced) to it in polynomial time. So it is at least as hard as the hardest problems in NP. An NP-Hard problem does not have to be inside NP itself.
-
-   TSP has two forms:
-
-   - **Optimisation form** – "find the cheapest tour". Its answer is a tour, not a yes/no, so it is not in NP. It is **NP-Hard**.
-   - **Decision form** – "is there a tour of cost at most K?". This is in NP (a given tour is easy to check) and also NP-Hard, so it is **NP-Complete**.
-
-   Since every NP-Complete problem is also NP-Hard, "NP-Hard" is true for both forms. That makes it the safest answer. No polynomial-time algorithm is known for TSP; brute force tries all $(n-1)!/2$ tours.
-
-   ![Venn diagram of the complexity classes P, NP, NP-complete and NP-hard, for both the P not equal to NP and the P equal to NP cases](images/algorithm-p-np-np-complete-np-hard-diagram.png)
-   *Figure: How P, NP, NP-Complete and NP-Hard relate. Source: Wikimedia Commons.*
-
-   **Why the other options are wrong**
-
-   - **(ক) Polynomial time** – no polynomial-time algorithm for TSP is known.
-   - **(খ) NP Complete** – true only for the yes/no (decision) version; the problem as usually stated is NP-Hard. Some keys pick this, so read the question wording.
-   - **(গ) NP** – the optimisation form is not a yes/no problem, so it is not in NP.
-
-   **Remember for the exam**
-
-   | Class | Meaning | Example |
-   |---|---|---|
-   | P | solved in polynomial time | sorting, shortest path (Dijkstra) |
-   | NP | answer checked in polynomial time | Sudoku, SAT |
-   | NP-Complete | in NP **and** NP-Hard | SAT (first one, Cook's theorem), 3-SAT, vertex cover, Hamiltonian cycle, decision TSP |
-   | NP-Hard | at least as hard as NP; may be outside NP | optimisation TSP, Halting problem |
-
-   - P ⊆ NP. Whether P = NP is still unsolved.
-   - TSP with dynamic programming (Held–Karp) runs in $O(n^2 2^n)$.
-
-   </details>
-
-4. **Which of the following algorithms can not be designed without recursion?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
-   (ক) Fibonacci series  
-   (খ) Tower of Hanoi  
-   (গ) None of (ক) and (খ)  
-   (ঘ) Both (ক) and (খ)
-
-   answer: গ — None of (ক) and (খ)  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) None of (ক) and (খ).** Both the Fibonacci series and the Tower of Hanoi can be written without recursion, using loops (and a stack if needed).
-
-   **Why it is right**
-
-   *Recursion* means a function calls itself. Each call is stored on the **call stack** (a memory area that remembers where each call must return). Anything recursion does, a program can also do with a loop plus its own explicit stack. So in theory any recursive algorithm has an iterative (loop-based) version.
-
-   - **Fibonacci:** keep two variables, `prev` and `curr`, and update them in a loop. This is even faster than plain recursion, which recomputes the same values again and again.
-
-   ```c
-   int a = 0, b = 1, t;
-   for (int i = 2; i <= n; i++) { t = a + b; a = b; b = t; }
-   ```
-
-   - **Tower of Hanoi:** an iterative version moves the smallest disk in a fixed cycle and makes the only other legal move in between, or simulates the calls with an explicit stack. It still needs $2^n - 1$ moves.
-
-   **Why the other options are wrong**
-
-   - **(ক) Fibonacci series** – a simple loop computes it.
-   - **(খ) Tower of Hanoi** – an iterative solution exists.
-   - **(ঘ) Both** – wrong, because neither one needs recursion.
-
-   **Remember for the exam**
-
-   - Recursion uses the stack data structure (LIFO). Too deep recursion gives a *stack overflow*.
-   - Every recursive function needs a **base case**, or it never stops.
-   - Tower of Hanoi with n disks needs $2^n - 1$ moves; recurrence $T(n) = 2T(n-1) + 1$.
-   - Naive recursive Fibonacci is $O(2^n)$; the loop version is $O(n)$.
-   - *Tail recursion* (recursive call is the last statement) can be turned into a loop by the compiler.
-   - The Ackermann function is the classic example that is not *primitive recursive*, but even it can be computed with loops and an explicit stack.
-
-   </details>
-
-5. **Divide and Conquer method is used in-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
-   a. Merge sort  
-   b. Bubble sort  
-   c. Quick sort  
-   d. Both a & c
-
-   answer: d — Both a & c  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: d. Both a & c.** Merge sort and Quick sort both break the array into smaller parts, sort each part recursively and then join the results. That is the Divide and Conquer method.
-
-   **Why it is right**
-
-   *Divide and Conquer* solves a problem in three steps:
-
-   - **Divide** – split the problem into smaller sub-problems of the same type.
-   - **Conquer** – solve each sub-problem, usually by recursion.
-   - **Combine** – join the sub-answers into the final answer.
-
-   **Merge sort** splits the array into two halves, sorts each half, then *merges* the two sorted halves. Most work happens in the combine step.
-
-   **Quick sort** picks a *pivot* element and *partitions* the array so smaller items go left and larger items go right, then sorts each side. Most work happens in the divide step, and the combine step is empty.
-
-   ![Merge sort example: an unsorted array is divided into halves down to single elements, then merged back into a sorted array](images/algorithm-divide-and-conquer-merge-sort-working.webp)
-   *Figure: Divide, conquer and merge steps of merge sort. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-
-   - **a. Merge sort** alone and **c. Quick sort** alone are each only half of the answer.
-   - **b. Bubble sort** – it just compares neighbours and swaps them, pass after pass. There is no splitting into sub-problems.
-
-   **Remember for the exam**
-
-   | Algorithm | Paradigm | Time |
-   |---|---|---|
-   | Merge sort | Divide & Conquer | $O(n \log n)$ in all cases |
-   | Quick sort | Divide & Conquer | average $O(n \log n)$, worst $O(n^2)$ |
-   | Binary search | Divide & Conquer (decrease & conquer) | $O(\log n)$ |
-   | Strassen's matrix multiplication | Divide & Conquer | $O(n^{2.81})$ |
-   | Bubble / Insertion / Selection sort | simple iterative | $O(n^2)$ |
-
-   - Merge sort recurrence: $T(n) = 2T(n/2) + O(n)$.
-   - Other D&C examples: Karatsuba multiplication, closest pair of points, Quickhull.
-
-   </details>
-
-### Algorithm Fundamentals & Definition (4)
-
-1. **The step-by-step instruction that solve a problem is called:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 217 (ET: N/A)]*  
-   A) an algorithm  
-   B) a list  
-   C) a plan  
-   D) a sequential structure
-
-   answer: A — an algorithm  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: A) an algorithm.** An algorithm is a finite list of clear, step-by-step instructions that solves a problem.
-
-   **Why it is right**
-
-   Before writing a program, a programmer first decides the exact steps that turn the input into the answer. That ordered set of steps is the **algorithm**. For example, "find the largest of n numbers" can be solved by: take the first number as the largest; compare it with each next number; if a number is bigger, keep it as the new largest; at the end, print the largest.
-
-   An algorithm can be written in plain English, as **pseudocode** (program-like text), or as a **flowchart** (a picture of the steps).
-
-   **Why the other options are wrong**
-
-   - **B) a list** – just a collection of items; it says nothing about solving a problem.
-   - **C) a plan** – a general idea, not a precise set of steps a computer can follow.
-   - **D) a sequential structure** – one of the three control structures (sequence, selection, repetition) used inside programs, not the name for the whole solution.
-
-   **Remember for the exam** – the five properties of an algorithm (Knuth):
-
-   | Property | Meaning |
-   |---|---|
-   | Input | zero or more inputs |
-   | Output | at least one output |
-   | Definiteness | every step is clear, with one meaning |
-   | Finiteness | it stops after a limited number of steps |
-   | Effectiveness | every step is simple enough to actually carry out |
-
-   - An algorithm that never stops is not an algorithm (it breaks finiteness).
-   - The word comes from the Persian mathematician **Al-Khwarizmi**.
-
-   </details>
-
-2. **The step by step instruction that solved a problem are called ________.** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)]*  
-   A) An algorithm  
-   B) A list  
-   C) A plan  
-   D) None of the above
-
-   answer: A — An algorithm  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: A) An algorithm.** The step-by-step instructions that solve a problem are called an algorithm.
-
-   **Why it is right**
-
-   An **algorithm** is a finite set of well-defined steps that takes some input and produces the required output. "Well-defined" means each step has only one meaning, so anyone (or any computer) following it gets the same result. A program is simply an algorithm written in a programming language.
-
-   Ways to write an algorithm:
-
-   - **Natural language** – plain English sentences.
-   - **Pseudocode** – informal, program-like text with no strict grammar.
-   - **Flowchart** – a diagram with shapes and arrows.
-
-   **Why the other options are wrong**
-
-   - **B) A list** – a list only stores items; it does not describe how to solve anything.
-   - **C) A plan** – too general; a plan need not be precise or finite.
-   - **D) None of the above** – wrong, because option A is correct.
-
-   **Remember for the exam**
-
-   - Properties: input, output, definiteness, finiteness, effectiveness.
-   - Algorithm vs program: an algorithm is language-independent; a program is written in a specific language and runs on a machine.
-   - One of the oldest known algorithms is **Euclid's algorithm** for the GCD (about 300 BC).
-   - "Algorithm" comes from the name of **Al-Khwarizmi**.
-   - Efficiency of an algorithm is measured by **time complexity** and **space complexity**.
-
-   </details>
-
-3. **The step by step instructions that solve a problem are called?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
-   A) An algorithm  
-   B) A list  
-   C) A plan  
-   D) None of them
-
-   answer: A — An algorithm  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: A) An algorithm.** A finite, ordered set of clear steps that solves a problem is called an algorithm.
-
-   **Why it is right**
-
-   An algorithm is like a recipe. A recipe lists the ingredients (input), the exact steps in order, and the dish you get at the end (output). In the same way, an algorithm lists exact steps that turn input into output and always finishes.
-
-   Example – algorithm to add two numbers:
-
-   - Step 1: Start.
-   - Step 2: Read numbers A and B.
-   - Step 3: Set SUM = A + B.
-   - Step 4: Print SUM.
-   - Step 5: Stop.
-
-   A good algorithm is **correct** (gives the right answer for every valid input), **efficient** (uses little time and memory) and **clear**.
-
-   **Why the other options are wrong**
-
-   - **B) A list** – only a collection of data, with no steps.
-   - **C) A plan** – a rough idea, not precise instructions.
-   - **D) None of them** – wrong, since A is the correct term.
-
-   **Remember for the exam**
-
-   - Five properties: input, output, definiteness, finiteness, effectiveness.
-   - Algorithm → written as pseudocode or a flowchart → coded as a program.
-   - Efficiency is measured with **Big-O notation** for time and space.
-   - Common design methods: divide and conquer, greedy, dynamic programming, backtracking, branch and bound.
-
-   </details>
-
-4. **What is the name given to the sequence of steps which a computer follows?** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
-   a. Instructions  
-   b. Algorithms  
-   c. Flowcharts  
-   d. Debugging
-
-   answer: b — Algorithms  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: b. Algorithms.** The ordered sequence of steps that a computer follows to solve a problem is called an algorithm.
-
-   **Why it is right**
-
-   A single command such as "add A and B" is one **instruction**. When many instructions are arranged in the right order so that together they solve a full problem, that sequence is the **algorithm**. The computer runs it step by step from start to finish.
-
-   **Why the other options are wrong**
-
-   - **a. Instructions** – each instruction is only one step; the question asks for the name of the whole sequence.
-   - **c. Flowcharts** – a flowchart is a *picture* of an algorithm made with standard symbols. It represents the steps; it is not the steps themselves.
-   - **d. Debugging** – the process of finding and fixing errors (bugs) in a program.
-
-   **Remember for the exam** – flowchart symbols:
-
-   | Symbol | Shape | Use |
-   |---|---|---|
-   | Terminal | oval | start / stop |
-   | Process | rectangle | calculation or action |
-   | Decision | diamond | yes/no question |
-   | Input/Output | parallelogram | read or print |
-   | Flow line | arrow | order of steps |
-   | Connector | small circle | joins parts of a chart |
-
-   - **Pseudocode** = algorithm written as informal program-like text.
-   - **Program** = algorithm written in a programming language.
-   - **Bug** = error in a program; **debugging** = removing it.
 
    </details>
 
@@ -4039,43 +3481,339 @@
 
    </details>
 
-## NP-Completeness & Computability (1)
+## Algorithm Design Paradigms (8)
 
-1. **Travelling Salesperson Problem is an example of-** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 173], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
-   (a) Polynomial-time  
-   (b) NP-Complete  
-   (c) NP  
-   (d) NP-Hard
+### Algorithm Design Paradigms (5)
 
-   answer: b — NP-Complete  
+1. **Which of the following belongs to the algorithm paradigm?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
+   (a) Minimum & Maximum problem  
+   (b) Knapsack problem  
+   (c) Selection problem  
+   (d) Merge sort
+
+   answer: d — Merge sort  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (b) NP-Complete.** The Travelling Salesperson Problem (TSP) - find the shortest route that visits every city exactly once and comes back home - is the textbook example of an NP-Complete problem, when it is asked as a yes/no (decision) question.
+   **Correct answer: (d) Merge sort.** Merge sort is an algorithm built on the *divide and conquer* paradigm, while the other options are names of problems, not algorithms.
+
+   **Why it is right:** An *algorithm paradigm* (or design technique) is a general strategy for designing algorithms, such as divide and conquer, greedy, dynamic programming or backtracking. Merge sort is a direct use of divide and conquer:
+
+   - **Divide:** split the array into two halves.
+   - **Conquer:** sort each half recursively.
+   - **Combine:** merge the two sorted halves into one sorted array.
+
+   It runs in O(n log n) time in every case and uses O(n) extra space.
+
+   ![Merge sort splits an unsorted array into single elements and merges them back in sorted order](images/algorithm-divide-and-conquer-merge-sort-working.webp)
+   *Figure: Working of divide and conquer, shown with merge sort. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong:**
+   - **(a) Minimum & Maximum problem:** a problem (find the smallest and largest items); it can be solved by divide and conquer, but it is not itself an algorithm of the paradigm.
+   - **(b) Knapsack problem:** a problem; it is solved by greedy (fractional) or DP (0/1).
+   - **(c) Selection problem:** a problem (find the k-th smallest item); solved by quickselect or median of medians.
+
+   **Remember for the exam:**
+   - Divide and conquer: merge sort, quick sort, binary search, Strassen's matrix multiplication, min–max finding, Karatsuba multiplication.
+   - Merge sort recurrence: T(n) = 2T(n/2) + O(n) → O(n log n).
+   - Merge sort is *stable* but not *in-place*; quick sort is in-place but not stable.
+
+   </details>
+
+2. **Quick sort algorithm is an example of –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+   (ক) Greedy approach  
+   (খ) Improved binary search  
+   (গ) Dynamic programming  
+   (ঘ) Divide and conquer
+
+   answer: ঘ — Divide and conquer  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Divide and conquer.** Quick sort splits the array around a pivot and sorts the two parts separately, which is the divide and conquer technique.
+
+   **Why it is right:** *Divide and conquer* solves a problem in three steps: divide it into smaller independent parts, solve each part recursively, and combine the results. Quick sort does this:
+
+   - **Divide:** pick a *pivot* element and *partition* the array so smaller items go to its left and larger items to its right.
+   - **Conquer:** quick-sort the left part and the right part recursively.
+   - **Combine:** nothing to do — after partitioning, the parts are already in the right place.
+
+   Its average time is O(n log n). The worst case is O(n²), which happens when the pivot is always the smallest or largest item (for example, an already sorted array with the first element as pivot).
+
+   **Why the other options are wrong:**
+   - **(ক) Greedy approach:** greedy makes one locally best choice and never undoes it (Huffman, Prim); quick sort does not work that way.
+   - **(খ) Improved binary search:** binary search finds an item in sorted data; quick sort arranges data. They share only the idea of splitting.
+   - **(গ) Dynamic programming:** DP stores answers of overlapping subproblems; quick sort's two parts are independent and nothing is reused.
+
+   **Remember for the exam:**
+
+   | Sort | Best | Average | Worst | Stable? | In-place? |
+   |---|---|---|---|---|---|
+   | Quick sort | O(n log n) | O(n log n) | O(n²) | No | Yes |
+   | Merge sort | O(n log n) | O(n log n) | O(n log n) | Yes | No |
+   | Heap sort | O(n log n) | O(n log n) | O(n log n) | No | Yes |
+
+   - Both quick sort and merge sort are divide and conquer; quick sort does its work in the *divide* step, merge sort in the *combine* step.
+
+   </details>
+
+3. **Which of the following algorithms can not be designed without recursion?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+   (ক) Fibonacci series  
+   (খ) Tower of Hanoi  
+   (গ) None of (ক) and (খ)  
+   (ঘ) Both (ক) and (খ)
+
+   answer: গ — None of (ক) and (খ)  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) None of (ক) and (খ).** Both the Fibonacci series and the Tower of Hanoi can be written without recursion, using loops (and a stack if needed).
 
    **Why it is right**
 
-   - **NP** is the class of yes/no problems whose answer can be *checked* in polynomial time, if someone gives you a proposed solution.
-   - A problem is **NP-Hard** if every NP problem can be reduced to it in polynomial time, so it is at least as hard as anything in NP.
-   - A problem is **NP-Complete** if it is both in NP and NP-Hard.
+   *Recursion* means a function calls itself. Each call is stored on the **call stack** (a memory area that remembers where each call must return). Anything recursion does, a program can also do with a loop plus its own explicit stack. So in theory any recursive algorithm has an iterative (loop-based) version.
 
-   Textbooks such as CLRS state TSP as a decision problem: "Is there a tour of cost at most K?" This version is in NP, because a given tour can be checked quickly (visit every city once, add up the costs, compare with K). It is also NP-Hard, because the Hamiltonian cycle problem can be reduced to it in polynomial time. So it is **NP-Complete**, and that is the answer most keys give.
+   - **Fibonacci:** keep two variables, `prev` and `curr`, and update them in a loop. This is even faster than plain recursion, which recomputes the same values again and again.
 
-   **A note on the other key.** If TSP is read as an *optimisation* problem ("find the shortest tour"), it is not a yes/no question, so it is not in NP and is called **NP-Hard**. GeeksforGeeks, for example, proves "TSP is NP-Hard". Both labels appear in exam keys; the same question from this exam is keyed NP-Hard in another source of this bank. Since every NP-Complete problem is also NP-Hard, (d) is not false either, but the standard name for TSP's class is NP-Complete.
+   ```c
+   int a = 0, b = 1, t;
+   for (int i = 2; i <= n; i++) { t = a + b; a = b; b = t; }
+   ```
+
+   - **Tower of Hanoi:** an iterative version moves the smallest disk in a fixed cycle and makes the only other legal move in between, or simulates the calls with an explicit stack. It still needs $2^n - 1$ moves.
 
    **Why the other options are wrong**
 
-   - **(a) Polynomial-time** - no polynomial-time algorithm for TSP is known.
-   - **(c) NP** - true for the decision version, but it does not show the full class; NP also contains easy problems (everything in P).
-   - **(d) NP-Hard** - correct for the optimisation version, but not the standard classification asked here.
+   - **(ক) Fibonacci series** – a simple loop computes it.
+   - **(খ) Tower of Hanoi** – an iterative solution exists.
+   - **(ঘ) Both** – wrong, because neither one needs recursion.
 
    **Remember for the exam**
 
-   - Brute-force TSP checks $(n-1)!/2$ tours; Held–Karp dynamic programming takes $O(n^2 2^n)$.
-   - First NP-Complete problem: **SAT** (Cook–Levin theorem, 1971).
-   - Classic NP-Complete problems: 3-SAT, vertex cover, clique, Hamiltonian cycle, subset sum, graph colouring (k ≥ 3), 0/1 knapsack (decision).
-   - The **Halting problem** is NP-Hard but not in NP (it is undecidable).
-   - If any NP-Complete problem gets a polynomial algorithm, then P = NP.
+   - Recursion uses the stack data structure (LIFO). Too deep recursion gives a *stack overflow*.
+   - Every recursive function needs a **base case**, or it never stops.
+   - Tower of Hanoi with n disks needs $2^n - 1$ moves; recurrence $T(n) = 2T(n-1) + 1$.
+   - Naive recursive Fibonacci is $O(2^n)$; the loop version is $O(n)$.
+   - *Tail recursion* (recursive call is the last statement) can be turned into a loop by the compiler.
+   - The Ackermann function is the classic example that is not *primitive recursive*, but even it can be computed with loops and an explicit stack.
+
+   </details>
+
+4. **Travelling Salesperson Problem is an example of-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 173], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
+   (ক) Polynomial time  
+   (খ) NP Complete  
+   (গ) NP  
+   (ঘ) NP-Hard
+
+   answer: ঘ — NP-Hard  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) NP-Hard.** The Travelling Salesperson Problem (TSP) asks for the shortest tour that visits every city once and comes back to the start. This optimisation problem is NP-Hard.
+
+   **Why it is right**
+
+   A problem is **NP-Hard** when every problem in NP can be converted (reduced) to it in polynomial time. So it is at least as hard as the hardest problems in NP. An NP-Hard problem does not have to be inside NP itself.
+
+   TSP has two forms:
+
+   - **Optimisation form** – "find the cheapest tour". Its answer is a tour, not a yes/no, so it is not in NP. It is **NP-Hard**.
+   - **Decision form** – "is there a tour of cost at most K?". This is in NP (a given tour is easy to check) and also NP-Hard, so it is **NP-Complete**.
+
+   Since every NP-Complete problem is also NP-Hard, "NP-Hard" is true for both forms. That makes it the safest answer. No polynomial-time algorithm is known for TSP; brute force tries all $(n-1)!/2$ tours.
+
+   ![Venn diagram of the complexity classes P, NP, NP-complete and NP-hard, for both the P not equal to NP and the P equal to NP cases](images/algorithm-p-np-np-complete-np-hard-diagram.png)
+   *Figure: How P, NP, NP-Complete and NP-Hard relate. Source: Wikimedia Commons.*
+
+   **Why the other options are wrong**
+
+   - **(ক) Polynomial time** – no polynomial-time algorithm for TSP is known.
+   - **(খ) NP Complete** – true only for the yes/no (decision) version; the problem as usually stated is NP-Hard. Some keys pick this, so read the question wording.
+   - **(গ) NP** – the optimisation form is not a yes/no problem, so it is not in NP.
+
+   **Remember for the exam**
+
+   | Class | Meaning | Example |
+   |---|---|---|
+   | P | solved in polynomial time | sorting, shortest path (Dijkstra) |
+   | NP | answer checked in polynomial time | Sudoku, SAT |
+   | NP-Complete | in NP **and** NP-Hard | SAT (first one, Cook's theorem), 3-SAT, vertex cover, Hamiltonian cycle, decision TSP |
+   | NP-Hard | at least as hard as NP; may be outside NP | optimisation TSP, Halting problem |
+
+   - P ⊆ NP. Whether P = NP is still unsolved.
+   - TSP with dynamic programming (Held–Karp) runs in $O(n^2 2^n)$.
+
+   </details>
+
+5. **Divide and Conquer method is used in-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
+   a. Merge sort  
+   b. Bubble sort  
+   c. Quick sort  
+   d. Both a & c
+
+   answer: d — Both a & c  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d. Both a & c.** Merge sort and Quick sort both break the array into smaller parts, sort each part recursively and then join the results. That is the Divide and Conquer method.
+
+   **Why it is right**
+
+   *Divide and Conquer* solves a problem in three steps:
+
+   - **Divide** – split the problem into smaller sub-problems of the same type.
+   - **Conquer** – solve each sub-problem, usually by recursion.
+   - **Combine** – join the sub-answers into the final answer.
+
+   **Merge sort** splits the array into two halves, sorts each half, then *merges* the two sorted halves. Most work happens in the combine step.
+
+   **Quick sort** picks a *pivot* element and *partitions* the array so smaller items go left and larger items go right, then sorts each side. Most work happens in the divide step, and the combine step is empty.
+
+   ![Merge sort example: an unsorted array is divided into halves down to single elements, then merged back into a sorted array](images/algorithm-divide-and-conquer-merge-sort-working.webp)
+   *Figure: Divide, conquer and merge steps of merge sort. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong**
+
+   - **a. Merge sort** alone and **c. Quick sort** alone are each only half of the answer.
+   - **b. Bubble sort** – it just compares neighbours and swaps them, pass after pass. There is no splitting into sub-problems.
+
+   **Remember for the exam**
+
+   | Algorithm | Paradigm | Time |
+   |---|---|---|
+   | Merge sort | Divide & Conquer | $O(n \log n)$ in all cases |
+   | Quick sort | Divide & Conquer | average $O(n \log n)$, worst $O(n^2)$ |
+   | Binary search | Divide & Conquer (decrease & conquer) | $O(\log n)$ |
+   | Strassen's matrix multiplication | Divide & Conquer | $O(n^{2.81})$ |
+   | Bubble / Insertion / Selection sort | simple iterative | $O(n^2)$ |
+
+   - Merge sort recurrence: $T(n) = 2T(n/2) + O(n)$.
+   - Other D&C examples: Karatsuba multiplication, closest pair of points, Quickhull.
+
+   </details>
+
+### Algorithm Fundamentals & Definition (3)
+
+1. **The step-by-step instruction that solve a problem is called:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 217 (ET: N/A)]*  
+   A) an algorithm  
+   B) a list  
+   C) a plan  
+   D) a sequential structure
+
+   answer: A — an algorithm  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) an algorithm.** An algorithm is a finite list of clear, step-by-step instructions that solves a problem.
+
+   **Why it is right**
+
+   Before writing a program, a programmer first decides the exact steps that turn the input into the answer. That ordered set of steps is the **algorithm**. For example, "find the largest of n numbers" can be solved by: take the first number as the largest; compare it with each next number; if a number is bigger, keep it as the new largest; at the end, print the largest.
+
+   An algorithm can be written in plain English, as **pseudocode** (program-like text), or as a **flowchart** (a picture of the steps).
+
+   **Why the other options are wrong**
+
+   - **B) a list** – just a collection of items; it says nothing about solving a problem.
+   - **C) a plan** – a general idea, not a precise set of steps a computer can follow.
+   - **D) a sequential structure** – one of the three control structures (sequence, selection, repetition) used inside programs, not the name for the whole solution.
+
+   **Remember for the exam** – the five properties of an algorithm (Knuth):
+
+   | Property | Meaning |
+   |---|---|
+   | Input | zero or more inputs |
+   | Output | at least one output |
+   | Definiteness | every step is clear, with one meaning |
+   | Finiteness | it stops after a limited number of steps |
+   | Effectiveness | every step is simple enough to actually carry out |
+
+   - An algorithm that never stops is not an algorithm (it breaks finiteness).
+   - The word comes from the Persian mathematician **Al-Khwarizmi**.
+
+   </details>
+
+2. **The step by step instruction that solved a problem are called ________.** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
+   A) An algorithm  
+   B) A list  
+   C) A plan  
+   D) None of the above
+
+   answer: A — An algorithm  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) An algorithm.** The step-by-step instructions that solve a problem are called an algorithm.
+
+   **Why it is right**
+
+   An **algorithm** is a finite set of well-defined steps that takes some input and produces the required output. "Well-defined" means each step has only one meaning, so anyone (or any computer) following it gets the same result. A program is simply an algorithm written in a programming language.
+
+   Ways to write an algorithm:
+
+   - **Natural language** – plain English sentences.
+   - **Pseudocode** – informal, program-like text with no strict grammar.
+   - **Flowchart** – a diagram with shapes and arrows.
+
+   **Why the other options are wrong**
+
+   - **B) A list** – a list only stores items; it does not describe how to solve anything.
+   - **C) A plan** – too general; a plan need not be precise or finite.
+   - **D) None of the above** – wrong, because option A is correct.
+
+   **Remember for the exam**
+
+   - Properties: input, output, definiteness, finiteness, effectiveness.
+   - Algorithm vs program: an algorithm is language-independent; a program is written in a specific language and runs on a machine.
+   - One of the oldest known algorithms is **Euclid's algorithm** for the GCD (about 300 BC).
+   - "Algorithm" comes from the name of **Al-Khwarizmi**.
+   - Efficiency of an algorithm is measured by **time complexity** and **space complexity**.
+
+   </details>
+
+3. **What is the name given to the sequence of steps which a computer follows?** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+   a. Instructions  
+   b. Algorithms  
+   c. Flowcharts  
+   d. Debugging
+
+   answer: b — Algorithms  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b. Algorithms.** The ordered sequence of steps that a computer follows to solve a problem is called an algorithm.
+
+   **Why it is right**
+
+   A single command such as "add A and B" is one **instruction**. When many instructions are arranged in the right order so that together they solve a full problem, that sequence is the **algorithm**. The computer runs it step by step from start to finish.
+
+   **Why the other options are wrong**
+
+   - **a. Instructions** – each instruction is only one step; the question asks for the name of the whole sequence.
+   - **c. Flowcharts** – a flowchart is a *picture* of an algorithm made with standard symbols. It represents the steps; it is not the steps themselves.
+   - **d. Debugging** – the process of finding and fixing errors (bugs) in a program.
+
+   **Remember for the exam** – flowchart symbols:
+
+   | Symbol | Shape | Use |
+   |---|---|---|
+   | Terminal | oval | start / stop |
+   | Process | rectangle | calculation or action |
+   | Decision | diamond | yes/no question |
+   | Input/Output | parallelogram | read or print |
+   | Flow line | arrow | order of steps |
+   | Connector | small circle | joins parts of a chart |
+
+   - **Pseudocode** = algorithm written as informal program-like text.
+   - **Program** = algorithm written in a programming language.
+   - **Bug** = error in a program; **debugging** = removing it.
 
    </details>

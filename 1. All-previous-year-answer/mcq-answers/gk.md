@@ -1,8 +1,8 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 567 questions
+**Table of Contents** — 7 subtopics · 562 questions
 
-- [Bangladesh Affairs (221)](#bangladesh-affairs-221)
-- [International Affairs (158)](#international-affairs-158)
+- [Bangladesh Affairs (219)](#bangladesh-affairs-219)
+- [International Affairs (155)](#international-affairs-155)
 - [Everyday Science (98)](#everyday-science-98)
 - [Geography & Environment (34)](#geography--environment-34)
 - [Power Sector & Energy (Bangladesh) (28)](#power-sector--energy-bangladesh-28)
@@ -13,7 +13,7 @@
 
 ---
 
-## Bangladesh Affairs (221)
+## Bangladesh Affairs (219)
 
 1. **In 1997, UNESCO declared the 'Sundarbans' as the-** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 498 (ET: ANZA)]*  
    (a) 798th World Heritage Site  
@@ -44,7 +44,65 @@
 
    </details>
 
-2. **মুজিবনগর সরকারের অর্থমন্ত্রী কে ছিলেন?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
+2. **When will Bangladesh exit from the LDC category?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 498 (ET: ANZA)]*  
+   (a) 2024  
+   (b) 2025  
+   (c) 2026  
+   (d) 2027
+
+   answer: c — 2026  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 2026.** At the time of this exam, Bangladesh was scheduled to leave the LDC (Least Developed Country) group on 24 November 2026.
+
+   The UN uses three tests to decide if a country is an LDC: **income** (GNI per capita), **Human Assets Index** (health and education) and **Economic Vulnerability Index**. A country must meet two of the three thresholds at two reviews in a row. Bangladesh met **all three** in 2018 and again in 2021. The UN Committee for Development Policy then recommended graduation, and on **24 November 2021** the UN General Assembly fixed the graduation date as **24 November 2026**, after a five-year preparation period.
+
+   Later update: on Bangladesh's own request, the UN General Assembly in October 2026 extended the preparation period by three years, so graduation is now set for **November 2029**. For this 2024 exam, the correct option is still 2026.
+
+   Why the other options are wrong:
+   - **2024** and **2025**: no graduation date was fixed for these years.
+   - **2027**: not the date set by the UN.
+
+   **Remember for the exam**
+   - Bangladesh entered the LDC list in **1975**.
+   - First fulfilled all three criteria: **2018**; second review: **2021**.
+   - The three criteria: GNI per capita, HAI, EVI.
+   - Bangladesh became a lower-middle-income country (World Bank) in 2015.
+
+   </details>
+
+3. **The documentary film, based on the liberation war, 'Rupali Shoikot' was directed by** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 498 (ET: ANZA)]*  
+   (a) Alamgir Kabir  
+   (b) Tanvir Mokammel  
+   (c) Tanvir Kabir  
+   (d) Tarek Masood
+
+   answer: a — Alamgir Kabir  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Alamgir Kabir.** *Rupali Saikate* ("The Silver Beach", 1979) was written and directed by Alamgir Kabir.
+
+   Alamgir Kabir (1938–1989) was a journalist, film critic and one of the most important filmmakers of Bangladesh. He made the liberation war documentary **"Liberation Fighters"** (1971) during the war, and after independence he made feature films such as *Dhire Bohe Meghna* (1973), *Surjo Konya*, *Shimana Periye* and *Rupali Saikate* (1979). Note: *Rupali Saikate* is in fact a feature film (not a documentary), loosely based on Kabir's own experiences of the independence struggle; it starred Bulbul Ahmed and Jayasree Kabir.
+
+   Why the other options are wrong:
+   - **Tanvir Mokammel** made liberation-war films like *Nadir Naam Madhumati* and *Jibondhuli*, and the documentary *1971*.
+   - **Tanvir Kabir** is a distractor; he did not direct this film.
+   - **Tareque Masud** made *Muktir Gaan* (1995) and *Matir Moina* (2002).
+
+   **Remember for the exam**
+   - *Stop Genocide* (1971): documentary by **Zahir Raihan**.
+   - *Liberation Fighters* (1971): **Alamgir Kabir**.
+   - *Ora Egaro Jon* (1972), first liberation-war feature film: **Chashi Nazrul Islam**.
+   - *Muktir Gaan*: **Tareque and Catherine Masud**.
+   - *Aguner Poroshmoni* (1994): **Humayun Ahmed**.
+
+   </details>
+
+4. **মুজিবনগর সরকারের অর্থমন্ত্রী কে ছিলেন?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
    ক) ফজলুর রহমান  
    খ) ইউসুফ আলী  
    গ) তাজউদ্দিন আহমেদ  
@@ -81,7 +139,7 @@
 
    </details>
 
-3. **Which one of the following is true?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 342 (ET: ANZA)]*  
+5. **Which one of the following is true?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 342 (ET: ANZA)]*  
    (a) Bangladesh is a lower middle-income country.  
    (b) Bangladesh is an upper middle-income country.  
    (c) Bangladesh is a low-income country.  
@@ -117,7 +175,79 @@
 
    </details>
 
-4. **Complete the sentence: ________ is observed as the victory Day in Bangladesh.** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+6. **What is the length and width of the National Flag of Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
+   (a) 5:3  
+   (b) 5:2  
+   (c) 6:3  
+   (d) 10:3  
+   **Ans: a**
+
+   answer: a — 5:3  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 5 : 3.** The national flag of Bangladesh has a length-to-width ratio of 10 : 6, which is the same as 5 : 3.
+
+   The *ratio* of a flag is its length (the long side) compared with its width (the short side). The Flag Rules of 1972 say the flag of Bangladesh is a dark (bottle) green rectangle in the ratio **10 : 6**. Dividing both by 2 gives **5 : 3**. So a flag 10 feet long is 6 feet wide. A red circle sits on the green field. Its radius is one-fifth of the length, and its centre is placed a little towards the hoist (the pole side), so that the circle looks centred when the flag flies.
+
+   ![Construction sheet of the Bangladesh flag: a 20 by 12 green rectangle with a red disc of diameter 8 whose centre is 9 units from the hoist side and halfway down](images/gk-bangladesh-flag-construction-sheet.png)
+   *Figure: Construction sheet of the national flag of Bangladesh (length 20, width 12, disc diameter 8). Source: Wikimedia Commons.*
+
+   Why the other options are wrong:
+   - **(b) 5 : 2** — the flag would be much longer and thinner.
+   - **(c) 6 : 3** — this equals 2 : 1, which is a different shape.
+   - **(d) 10 : 3** — this is half the correct width.
+
+   **Remember for the exam**
+   - Length : width = 10 : 6 = 5 : 3.
+   - Radius of the red circle = 1/5 of the length (diameter 8 when length is 20).
+   - Circle centre: on the line 9/20 of the length from the pole side; vertically in the middle.
+   - Designer of the final flag: Quamrul Hassan. The first flag of 1971 had a yellow map of Bangladesh inside the red circle.
+   - First hoisted on 2 March 1971 at Dhaka University (by A.S.M. Abdur Rab).
+
+   </details>
+
+7. **স্বাধীন বাংলাদেশের জাতীয় সংসদের প্রথম স্পিকার কে ছিলেন?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+   (ক) আব্দুল খালেক উকিল  
+   (খ) আব্দুল হাকিম  
+   (গ) সাহাবুদ্দিন আহমদ  
+   (ঘ) মোহাম্মদ উল্লাহ  
+   **Ans: ঘ**
+
+   answer: ঘ — মোহাম্মদ উল্লাহ  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) মোহাম্মদ উল্লাহ (Mohammad Ullah).** He was the Speaker of the first Jatiya Sangsad (parliament) of independent Bangladesh, formed in 1973.
+
+   Two different bodies are easy to mix up here:
+
+   - The **Constituent Assembly** (গণপরিষদ, 1972) wrote the constitution. Its first Speaker was **Shah Abdul Hamid**, and Mohammad Ullah was Deputy Speaker. After Hamid died in office, Mohammad Ullah became Speaker.
+   - The **first Jatiya Sangsad** (elected 7 March 1973, first sat 7 April 1973) was the first real parliament under the constitution. Its Speaker was **Mohammad Ullah** (Mohammadullah), from 7 April 1973. He later became President of Bangladesh (1974–75).
+
+   The question asks about the Jatiya Sangsad, so the answer is Mohammad Ullah.
+
+   Why the other options are wrong:
+
+   - **Abdul Malek Ukil:** He became Speaker later, on 28 January 1974, after Mohammad Ullah moved to the presidency.
+   - **Abdul Hakim:** Not a Speaker of the first parliament. (Do not confuse with **Shah Abdul Hamid**, the Speaker of the Constituent Assembly.)
+   - **Shahabuddin Ahmed:** He was Chief Justice and later President; never Speaker.
+
+   **Remember for the exam**
+
+   | Post | First holder |
+   |---|---|
+   | Speaker, Constituent Assembly | Shah Abdul Hamid |
+   | Speaker, 1st Jatiya Sangsad | Mohammad Ullah |
+   | Deputy Speaker, 1st Jatiya Sangsad | Mohammad Baitullah |
+   | First woman Speaker | Dr. Shirin Sharmin Chaudhury (2013) |
+   | Leader of the House, 1st Sangsad | Bangabandhu Sheikh Mujibur Rahman |
+
+   </details>
+
+8. **Complete the sentence: ________ is observed as the victory Day in Bangladesh.** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (a) 16th December  
    (b) 17th April  
    (c) 26th March  
@@ -152,7 +282,7 @@
 
    </details>
 
-5. **বাংলাদেশ ও ভারতের মধ্যে সম্পাদিত গঙ্গার পানি বণ্টন চুক্তি কখন শেষ হবে?** *[CAAB Assistant Programmer 03-12-26]*  
+9. **বাংলাদেশ ও ভারতের মধ্যে সম্পাদিত গঙ্গার পানি বণ্টন চুক্তি কখন শেষ হবে?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ২০২৬  
    খ) ২০২৮  
    গ) ২০৩০  
@@ -183,7 +313,7 @@
 
    </details>
 
-6. **বাংলা একাডেমি কত সালে প্রতিষ্ঠিত হয়?** *[CAAB Assistant Programmer 03-12-26]*  
+10. **বাংলা একাডেমি কত সালে প্রতিষ্ঠিত হয়?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ১৯৫৫  
    খ) ১৯৫৬  
    গ) ১৯৫৭  
@@ -211,7 +341,7 @@
 
    </details>
 
-7. **অতুলপ্রসাদ সেন কী জন্য বিখ্যাত ছিলেন?** *[CAAB Assistant Programmer 03-12-26]*  
+11. **অতুলপ্রসাদ সেন কী জন্য বিখ্যাত ছিলেন?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) কবিতা  
    খ) প্রবন্ধ  
    গ) গান  
@@ -236,7 +366,7 @@
 
    </details>
 
-8. **“আমার সন্তান যেন থাকে দুধে ভাতে”—এটি কার রচনা?** *[CAAB Assistant Programmer 03-12-26]*  
+12. **“আমার সন্তান যেন থাকে দুধে ভাতে”—এটি কার রচনা?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ভারতচন্দ্র রায় গুণাকর  
    খ) ঈশ্বরচন্দ্র বিদ্যাসাগর  
    গ) হরিপদ দাস  
@@ -263,7 +393,7 @@
 
    </details>
 
-9. **মুক্তিযুদ্ধের সর্বোচ্চ সম্মাননা কোনটি?** *[CAAB Assistant Programmer 03-12-26]*  
+13. **মুক্তিযুদ্ধের সর্বোচ্চ সম্মাননা কোনটি?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) বীর উত্তম  
    খ) বীরশ্রেষ্ঠ  
    গ) বীরপ্রতীক  
@@ -296,7 +426,7 @@
 
    </details>
 
-10. **বাংলা ভাষাকে কোন দেশ তাদের অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছে?** *[CAAB Assistant Programmer 03-12-26]*  
+14. **বাংলা ভাষাকে কোন দেশ তাদের অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছে?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) মালি  
    খ) লাইবেরিয়া  
    গ) আইভরিকোস্ট  
@@ -323,7 +453,7 @@
 
    </details>
 
-11. **বাংলাদেশের রণসংগীতের রচয়িতা কে?** *[CAAB Assistant Programmer 03-12-26]*  
+15. **বাংলাদেশের রণসংগীতের রচয়িতা কে?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) জসীম উদ্দীন  
    খ) রবীন্দ্রনাথ ঠাকুর  
    গ) কাজী নজরুল ইসলাম  
@@ -353,7 +483,7 @@
 
    </details>
 
-12. **পদ্মা ব্যারেজ নির্মাণ করার পরিকল্পনা কোন জেলায়?** *[CAAB Assistant Programmer 03-12-26]*  
+16. **পদ্মা ব্যারেজ নির্মাণ করার পরিকল্পনা কোন জেলায়?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) কুষ্টিয়া  
    খ) রাজবাড়ী  
    গ) ফরিদপুর  
@@ -380,7 +510,7 @@
 
    </details>
 
-13. **ঐতিহাসিক কাগমারী সম্মেলনে নেতৃত্ব দেন কে?** *[CAAB Assistant Programmer 03-12-26]*  
+17. **ঐতিহাসিক কাগমারী সম্মেলনে নেতৃত্ব দেন কে?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) শেরে বাংলা এ কে ফজলুল হক  
    খ) শহীদ সোহরাওয়ার্দী  
    গ) শেখ মুজিবুর রহমান  
@@ -408,7 +538,7 @@
 
    </details>
 
-14. **ঐতিহাসিক লাহোর প্রস্তাব গৃহীত হয় কোন সালে?** *[CAAB Assistant Programmer 03-12-26]*  
+18. **ঐতিহাসিক লাহোর প্রস্তাব গৃহীত হয় কোন সালে?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ১৯৪৭  
    খ) ১৯৫২  
    গ) ১৯৪০  
@@ -436,7 +566,7 @@
 
    </details>
 
-15. **Where is the Ethnic Cultural Academy at Birisiri situated?** *[Assistant Maintenance Engineer 28-11-2026]*  
+19. **Where is the Ethnic Cultural Academy at Birisiri situated?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Rangamati  
    B) Netrokona (Durgapur/Birisiri)  
    C) Mymensingh  
@@ -463,7 +593,7 @@
 
    </details>
 
-16. **From which two countries does Bangladesh import most of its soybean oil?** *[Assistant Maintenance Engineer 28-11-2026]*  
+20. **From which two countries does Bangladesh import most of its soybean oil?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Malaysia and Indonesia  
    B) India and China  
    C) Argentina and Brazil  
@@ -493,7 +623,7 @@
 
    </details>
 
-17. **Which scientist led the work on sequencing the jute genome?** *[Assistant Maintenance Engineer 28-11-2026]*  
+21. **Which scientist led the work on sequencing the jute genome?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Dr Abul Husain  
    B) Professor Maqsudul Alam  
    C) Dr Jamal Nazrul Islam  
@@ -520,7 +650,7 @@
 
    </details>
 
-18. **Which of the following is a plainland Indigenous community in Bangladesh?** *[Assistant Maintenance Engineer 28-11-2026]*  
+22. **Which of the following is a plainland Indigenous community in Bangladesh?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Chakma  
    B) Tripura  
    C) Santal  
@@ -552,7 +682,7 @@
 
    </details>
 
-19. **The Teesta River water-sharing dispute between India and Bangladesh primarily concerns what?** *[Assistant Maintenance Engineer 28-11-2026]*  
+23. **The Teesta River water-sharing dispute between India and Bangladesh primarily concerns what?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Navigation rights for cargo ships  
    B) Equitable allocation of dry-season water  
    C) Flood-control embankment maintenance  
@@ -578,7 +708,7 @@
 
    </details>
 
-20. **What principle did the Fifteenth Amendment (2011) to the Constitution of Bangladesh restore?** *[Assistant Maintenance Engineer 28-11-2026]*  
+24. **What principle did the Fifteenth Amendment (2011) to the Constitution of Bangladesh restore?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Caretaker government system  
    B) Secularism as a state principle  
    C) Military rule in politics  
@@ -610,7 +740,7 @@
 
    </details>
 
-21. **The previous name of Bangladesh Bank was—** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+25. **The previous name of Bangladesh Bank was—** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
    (a) Federal Bank of Pakistan  
    (b) Reserve Bank of Pakistan  
    (c) State Bank of Pakistan  
@@ -637,7 +767,7 @@
 
    </details>
 
-22. **Tumbru Rohingya Camp of Bangladesh is located in —** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+26. **Tumbru Rohingya Camp of Bangladesh is located in —** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
    (a) Cox's Bazar  
    (b) Rangamati  
    (c) Khagrachori  
@@ -664,7 +794,7 @@
 
    </details>
 
-23. **Which is the largest single source of revenue for the Government of Bangladesh?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+27. **Which is the largest single source of revenue for the Government of Bangladesh?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
    (a) Land revenue  
    (b) Value Added Tax  
    (c) Export Duty  
@@ -692,7 +822,7 @@
 
    </details>
 
-24. **During the Liberation War in 1971, the Bangladesh Citizens' Committee (BCC) in the USA was established by-** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
+28. **During the Liberation War in 1971, the Bangladesh Citizens' Committee (BCC) in the USA was established by-** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
    (a) Fazle Hasan Abed  
    (b) Rehman Sobhan  
    (c) Abu Sayeed Chowdhury  
@@ -719,7 +849,7 @@
 
    </details>
 
-25. **Who serves as the Chairperson of Bangladesh's Executive Committee of the National Economic Council (ECNEC)?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
+29. **Who serves as the Chairperson of Bangladesh's Executive Committee of the National Economic Council (ECNEC)?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 781]*  
    (a) President  
    (b) Prime Minister  
    (c) Finance Minister  
@@ -747,7 +877,7 @@
 
    </details>
 
-26. **স্বাধীনতার পরে বাংলাদেশের প্রথম পার্লামেন্ট নির্বাচন কোন সালে অনুষ্ঠিত হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+30. **স্বাধীনতার পরে বাংলাদেশের প্রথম পার্লামেন্ট নির্বাচন কোন সালে অনুষ্ঠিত হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) ১৯৭১  
     খ) ১৯৭২  
     গ) ১৯৭৩  
@@ -779,7 +909,7 @@
 
    </details>
 
-27. **বাংলাদেশের দ্বিতীয় বৃহত্তম সমুদ্রবন্দর কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+31. **বাংলাদেশের দ্বিতীয় বৃহত্তম সমুদ্রবন্দর কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) পায়রা বন্দর  
     খ) মোংলা বন্দর  
     গ) চট্টগ্রাম বন্দর  
@@ -810,7 +940,7 @@
 
    </details>
 
-28. **বাংলাদেশে কোন নদীটি সবচেয়ে বেশি জেলা দিয়ে প্রবাহিত হয়েছে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+32. **বাংলাদেশে কোন নদীটি সবচেয়ে বেশি জেলা দিয়ে প্রবাহিত হয়েছে?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) পদ্মা  
     খ) যমুনা  
     গ) মেঘনা  
@@ -837,7 +967,7 @@
 
    </details>
 
-29. **In which year was the Tk 1000 bank note introduced in Bangladesh?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+33. **In which year was the Tk 1000 bank note introduced in Bangladesh?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
    (a) 2006  
    (b) 2007  
    (c) 2008  
@@ -862,7 +992,7 @@
 
    </details>
 
-30. **Which district of Bangladesh is Char Jongli located in?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+34. **Which district of Bangladesh is Char Jongli located in?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
    (a) Patuakhali  
    (b) Bhola  
    (c) Barguna  
@@ -890,7 +1020,7 @@
 
    </details>
 
-31. **Which numbered General Election was held in Bangladesh in 2026?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
+35. **Which numbered General Election was held in Bangladesh in 2026?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 797]*  
    (a) 11ᵗʰ  
    (b) 12ᵗʰ  
    (c) 13ᵗʰ  
@@ -921,7 +1051,7 @@
 
    </details>
 
-32. **ইরিটম কী?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+36. **ইরিটম কী?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
    ক. একটি বাদ্যযন্ত্র  
    খ. একটি প্রাচীন মুদ্রা  
    গ. একটি নৃত্যশৈলী  
@@ -947,7 +1077,7 @@
 
    </details>
 
-33. **Which is the first private commercial bank established in Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+37. **Which is the first private commercial bank established in Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
    (a) National Bank Limited  
    (b) The City Bank Limited  
    (c) Islami Bank Bangladesh Limited  
@@ -978,7 +1108,7 @@
 
    </details>
 
-34. **What is the official fiscal year (financial year) of Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+38. **What is the official fiscal year (financial year) of Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
    (a) January to December  
    (b) April to March  
    (c) July to June  
@@ -1009,7 +1139,7 @@
 
    </details>
 
-35. **Which institution acts as the "Clearing House" for all scheduled banks in Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+39. **Which institution acts as the "Clearing House" for all scheduled banks in Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
    (a) Sonali Bank  
    (b) Ministry of Finance  
    (c) Bangladesh Bank  
@@ -1037,7 +1167,7 @@
 
    </details>
 
-36. **Which is the only coral island in Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+40. **Which is the only coral island in Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
    (a) Maheshkhali  
    (b) Saint Martin's  
    (c) Kutubdia  
@@ -1064,7 +1194,7 @@
 
    </details>
 
-37. **During the Liberation War of 1971, the city of Dhaka was under which sector?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
+41. **During the Liberation War of 1971, the city of Dhaka was under which sector?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
    (a) Sector 2  
    (b) Sector 4  
    (c) Sector 7  
@@ -1092,7 +1222,7 @@
 
    </details>
 
-38. **Which country is the largest trading partner of Bangladesh?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+42. **Which country is the largest trading partner of Bangladesh?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
    (a) India  
    (b) USA  
    (c) China  
@@ -1120,7 +1250,7 @@
 
    </details>
 
-39. **Which of the following countries is NOT a neighbor of Bangladesh?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+43. **Which of the following countries is NOT a neighbor of Bangladesh?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
    (a) Afghanistan  
    (b) Nepal  
    (c) Myanmar  
@@ -1148,7 +1278,7 @@
 
    </details>
 
-40. **Which river separates Bangladesh from Myanmar?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+44. **Which river separates Bangladesh from Myanmar?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
    (a) Naf  
    (b) Karnaphuli  
    (c) Teesta  
@@ -1176,7 +1306,7 @@
 
    </details>
 
-41. **Which organization regulates the stock market in Bangladesh?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+45. **Which organization regulates the stock market in Bangladesh?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
    (a) Bangladesh Bank  
    (b) BSEC  
    (c) NBR  
@@ -1204,7 +1334,7 @@
 
    </details>
 
-42. **The Padma Multipurpose Bridge is how many kilometers long?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
+46. **The Padma Multipurpose Bridge is how many kilometers long?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
    (a) 4.8 km  
    (b) 5.8 km  
    (c) 6.15 km  
@@ -1231,7 +1361,7 @@
 
    </details>
 
-43. **Which year did Bangladesh become a member of the United Nations?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+47. **Which year did Bangladesh become a member of the United Nations?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
    (a) 1972  
    (b) 1973  
    (c) 1974  
@@ -1259,7 +1389,7 @@
 
    </details>
 
-44. **বাংলাদেশের মোট উপজেলা কতটি?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+48. **বাংলাদেশের মোট উপজেলা কতটি?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) 492  
    b) 595  
    c) 495  
@@ -1288,7 +1418,7 @@
 
    </details>
 
-45. **বাংলাদেশের সবচেয়ে বড় জেলা কোনটি (আয়তনের দিক থেকে)?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+49. **বাংলাদেশের সবচেয়ে বড় জেলা কোনটি (আয়তনের দিক থেকে)?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) চট্টগ্রাম  
    b) কক্সবাজার  
    c) খুলনা  
@@ -1315,7 +1445,7 @@
 
    </details>
 
-46. **বাংলাদেশের মোট সাক্ষরতার হার (শিক্ষিতের হার) কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+50. **বাংলাদেশের মোট সাক্ষরতার হার (শিক্ষিতের হার) কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) ৬০%  
    b) ৭০%  
    c) ৭৫%  
@@ -1342,7 +1472,7 @@
 
    </details>
 
-47. **বীরশ্রেষ্ঠ মতিউর রহমান কোথায় জন্মগ্রহণ করেন?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+51. **বীরশ্রেষ্ঠ মতিউর রহমান কোথায় জন্মগ্রহণ করেন?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) ঢাকা  
    b) গাজীপুরে  
    c) ব্রাহ্মণবাড়িয়া  
@@ -1369,7 +1499,7 @@
 
    </details>
 
-48. **The highest peak in Bangladesh is-** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+52. **The highest peak in Bangladesh is-** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
    (a) Saka Haphong  
    (b) Bijoy Tajingdong  
    (c) Dumlong  
@@ -1396,65 +1526,7 @@
 
    </details>
 
-49. **When will Bangladesh exit from the LDC category?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
-   (a) 2024  
-   (b) 2025  
-   (c) 2026  
-   (d) 2027
-
-   answer: c — 2026  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 2026.** At the time of this exam, Bangladesh was scheduled to leave the LDC (Least Developed Country) group on 24 November 2026.
-
-   The UN uses three tests to decide if a country is an LDC: **income** (GNI per capita), **Human Assets Index** (health and education) and **Economic Vulnerability Index**. A country must meet two of the three thresholds at two reviews in a row. Bangladesh met **all three** in 2018 and again in 2021. The UN Committee for Development Policy then recommended graduation, and on **24 November 2021** the UN General Assembly fixed the graduation date as **24 November 2026**, after a five-year preparation period.
-
-   Later update: on Bangladesh's own request, the UN General Assembly in October 2026 extended the preparation period by three years, so graduation is now set for **November 2029**. For this 2024 exam, the correct option is still 2026.
-
-   Why the other options are wrong:
-   - **2024** and **2025**: no graduation date was fixed for these years.
-   - **2027**: not the date set by the UN.
-
-   **Remember for the exam**
-   - Bangladesh entered the LDC list in **1975**.
-   - First fulfilled all three criteria: **2018**; second review: **2021**.
-   - The three criteria: GNI per capita, HAI, EVI.
-   - Bangladesh became a lower-middle-income country (World Bank) in 2015.
-
-   </details>
-
-50. **The documentary film, based on the liberation war, 'Rupali Shoikot' was directed by** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
-   (a) Alamgir Kabir  
-   (b) Tanvir Mokammel  
-   (c) Tanvir Kabir  
-   (d) Tarek Masood
-
-   answer: a — Alamgir Kabir  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Alamgir Kabir.** *Rupali Saikate* ("The Silver Beach", 1979) was written and directed by Alamgir Kabir.
-
-   Alamgir Kabir (1938–1989) was a journalist, film critic and one of the most important filmmakers of Bangladesh. He made the liberation war documentary **"Liberation Fighters"** (1971) during the war, and after independence he made feature films such as *Dhire Bohe Meghna* (1973), *Surjo Konya*, *Shimana Periye* and *Rupali Saikate* (1979). Note: *Rupali Saikate* is in fact a feature film (not a documentary), loosely based on Kabir's own experiences of the independence struggle; it starred Bulbul Ahmed and Jayasree Kabir.
-
-   Why the other options are wrong:
-   - **Tanvir Mokammel** made liberation-war films like *Nadir Naam Madhumati* and *Jibondhuli*, and the documentary *1971*.
-   - **Tanvir Kabir** is a distractor; he did not direct this film.
-   - **Tareque Masud** made *Muktir Gaan* (1995) and *Matir Moina* (2002).
-
-   **Remember for the exam**
-   - *Stop Genocide* (1971): documentary by **Zahir Raihan**.
-   - *Liberation Fighters* (1971): **Alamgir Kabir**.
-   - *Ora Egaro Jon* (1972), first liberation-war feature film: **Chashi Nazrul Islam**.
-   - *Muktir Gaan*: **Tareque and Catherine Masud**.
-   - *Aguner Poroshmoni* (1994): **Humayun Ahmed**.
-
-   </details>
-
-51. **Which one of the following is not a part of the local government in Bangladesh?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+53. **Which one of the following is not a part of the local government in Bangladesh?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) Union Parishad  
    b) Upazila Parishad  
    c) Zila Parishad  
@@ -1482,7 +1554,7 @@
 
    </details>
 
-52. **What is the highest temperature ever recorded in Bangladesh?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+54. **What is the highest temperature ever recorded in Bangladesh?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) 42.3°C  
    b) 43.2°C  
    c) 44.5°C  
@@ -1508,7 +1580,7 @@
 
    </details>
 
-53. **Who received the Ekushey Padak 2024 in Social Service in Bangladesh?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+55. **Who received the Ekushey Padak 2024 in Social Service in Bangladesh?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) Md Ziaul Haque and Rafique Ahmed  
    b) Jalal Uddin Khan and Kalyani Ghosh  
    c) Muhammad Samad and Lutfor Rahman Riton  
@@ -1535,7 +1607,7 @@
 
    </details>
 
-54. **What is Bangladesh's ranking as a remittance recipient globally?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+56. **What is Bangladesh's ranking as a remittance recipient globally?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) 5^{th}  
    b) 7^{th}  
    c) 8^{th}  
@@ -1563,7 +1635,7 @@
 
    </details>
 
-55. **বাংলাদেশের ২৯তম গ্যাসক্ষেত্র কোথায় অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+57. **বাংলাদেশের ২৯তম গ্যাসক্ষেত্র কোথায় অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. ভোলা, সদর  
    খ. ছাতক, সুনামগঞ্জ  
    গ. রশীদপুর, হবিগঞ্জ  
@@ -1592,7 +1664,7 @@
 
    </details>
 
-56. **বীরশ্রেষ্ঠ হামিদুর রহমানের পদবী কি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+58. **বীরশ্রেষ্ঠ হামিদুর রহমানের পদবী কি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. ল্যান্স নায়েক  
    খ. সিপাহী  
    গ. ক্যাপ্টেন  
@@ -1626,7 +1698,7 @@
 
    </details>
 
-57. **বাংলাদেশের জিডিপিতে কোন খাতের অবদান সবচেয়ে বেশি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+59. **বাংলাদেশের জিডিপিতে কোন খাতের অবদান সবচেয়ে বেশি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. কৃষি  
    খ. শিল্প  
    গ. বাণিজ্য  
@@ -1653,7 +1725,7 @@
 
    </details>
 
-58. **বাংলাদেশে বিশেষ ক্ষমতা আইন কত সালে প্রণীত হয়েছিল?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+60. **বাংলাদেশে বিশেষ ক্ষমতা আইন কত সালে প্রণীত হয়েছিল?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. ১৯৭৯  
    খ. ১৯৭৪  
    গ. ১৯৭৫  
@@ -1679,7 +1751,7 @@
 
    </details>
 
-59. **বাংলাদেশের জাতীয় প্রতীকে কয়টি তারকা আছে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+61. **বাংলাদেশের জাতীয় প্রতীকে কয়টি তারকা আছে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. ২ টি  
    খ. ৩ টি  
    গ. ৪ টি  
@@ -1713,7 +1785,7 @@
 
    </details>
 
-60. **ইক্ষু গবেষণা ইনস্টিটিউট কোথায় অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+62. **ইক্ষু গবেষণা ইনস্টিটিউট কোথায় অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. ঈশ্বরদী  
    খ. দিনাজপুর  
    গ. পাকশী  
@@ -1747,7 +1819,7 @@
 
    </details>
 
-61. **বাংলাদেশের বৃহত্তম গ্রাম কোন জেলায় অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+63. **বাংলাদেশের বৃহত্তম গ্রাম কোন জেলায় অবস্থিত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. নোয়াখালী  
    খ. কুষ্টিয়া  
    গ. চাঁদপুর  
@@ -1772,7 +1844,7 @@
 
    </details>
 
-62. **শহীদ আসাদ দিবস কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+64. **শহীদ আসাদ দিবস কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. ১৯ জানুয়ারি  
    খ. ২০ জানুয়ারি  
    গ. ২৫ জানুয়ারি  
@@ -1801,7 +1873,7 @@
 
    </details>
 
-63. **বাংলাদেশে কোন ধরনের জ্বালানি থেকে বেশি বিদ্যুৎ উৎপাদিত হয়?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+65. **বাংলাদেশে কোন ধরনের জ্বালানি থেকে বেশি বিদ্যুৎ উৎপাদিত হয়?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. কয়লা  
    খ. গ্যাস  
    গ. তেল  
@@ -1830,7 +1902,7 @@
 
    </details>
 
-64. **ওআইসি'র কততম শীর্ষ সম্মেলনে বঙ্গবন্ধু শেখ মুজিবুর রহমান অংশগ্রহণ করেন?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+66. **ওআইসি'র কততম শীর্ষ সম্মেলনে বঙ্গবন্ধু শেখ মুজিবুর রহমান অংশগ্রহণ করেন?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. ২য়  
    খ. ৩য়  
    গ. ৪র্থ  
@@ -1866,7 +1938,7 @@
 
    </details>
 
-65. **বঙ্গভঙ্গের কারণে সৃষ্ট প্রদেশ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+67. **বঙ্গভঙ্গের কারণে সৃষ্ট প্রদেশ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. পূর্ববঙ্গ ও বিহার  
    খ. পূর্ববঙ্গ ও আসাম  
    গ. পূর্ববঙ্গ ও উড়িষ্যা  
@@ -1899,7 +1971,7 @@
 
    </details>
 
-66. **Biggest district in Bangladesh ______.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+68. **Biggest district in Bangladesh ______.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
    (a) Dhaka  
    (b) Chittagong  
    (c) Rangamati  
@@ -1935,7 +2007,7 @@
 
    </details>
 
-67. **Which located in largest Coal Mine of Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+69. **Which located in largest Coal Mine of Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
    (a) Barapukuria in the Dinajpur  
    (b) Sylhet  
    (c) Gazipur  
@@ -1972,7 +2044,7 @@
 
    </details>
 
-68. **Name of the first Prime Minister of Bangladesh ______.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+70. **Name of the first Prime Minister of Bangladesh ______.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
    (a) Sheikh Mujibur Rahman  
    (b) Abu Sayeed Chowdhury  
    (c) Tajuddin Ahmad  
@@ -2009,7 +2081,7 @@
 
    </details>
 
-69. **Who is the famous artist in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+71. **Who is the famous artist in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) Zainul Abedin  
    (b) Kamrul  
    (c) Shabuddin  
@@ -2046,7 +2118,7 @@
 
    </details>
 
-70. **ECNEC under which ministry?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+72. **ECNEC under which ministry?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) Ministry of Education  
    (b) Health  
    (c) Planning  
@@ -2084,7 +2156,7 @@
 
    </details>
 
-71. **Full meaning of GDP ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+73. **Full meaning of GDP ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) Gross Domestic Product  
    (b) Gross Development Product  
    (c) Goal Domestic Product  
@@ -2125,7 +2197,7 @@
 
    </details>
 
-72. **Three connecting point name of padma bridge of Bangladesh.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+74. **Three connecting point name of padma bridge of Bangladesh.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    Louhajang Upazila of Munshiganj and Zazira Upazila of Shariatpur and a small part of Shibchar Upazila of Madaripur
 
    <details>
@@ -2153,7 +2225,7 @@
 
    </details>
 
-73. **How many sector liberation war in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+75. **How many sector liberation war in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) 10  
    (b) 11  
    (c) 7  
@@ -2186,7 +2258,7 @@
 
    </details>
 
-74. **তিন বিঘা করিডোর কোথায় অবস্থিত?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
+76. **তিন বিঘা করিডোর কোথায় অবস্থিত?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
    **Ans:** লালমনিরহাট
 
    <details>
@@ -2212,7 +2284,7 @@
 
    </details>
 
-75. **When was International Mother Language Day Declaration by UNESCO?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
+77. **When was International Mother Language Day Declaration by UNESCO?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
    (a) November, 1999  
    (b) February, 2000  
    (c) February, 1999  
@@ -2249,7 +2321,7 @@
 
    </details>
 
-76. **কুতুবদিয়া বাতিঘর নির্মাণ করা হয় কত সালে?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
+78. **কুতুবদিয়া বাতিঘর নির্মাণ করা হয় কত সালে?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
    (a) ১৮৫৫ সালে  
    (b) ১৮৪০ সালে  
    (c) ১৮৪৬ সালে  
@@ -2282,7 +2354,7 @@
 
    </details>
 
-77. **বাংলাদেশের একমাত্র পাহাড়ী দ্বীপ কোনটি?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
+79. **বাংলাদেশের একমাত্র পাহাড়ী দ্বীপ কোনটি?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
    (a) সেন্ট মার্টিন  
    (b) মহেশখালি  
    (c) ছেড়াদ্বীপ  
@@ -2318,7 +2390,7 @@
 
    </details>
 
-78. **তামাবিল সীমান্তের সাথে ভারতের কোন শহরটি অবস্থিত?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
+80. **তামাবিল সীমান্তের সাথে ভারতের কোন শহরটি অবস্থিত?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
    (a) করিমগঞ্জ  
    (b) খোয়াই  
    (c) পেট্রাপোল  
@@ -2356,7 +2428,7 @@
 
    </details>
 
-79. **দক্ষিণ তালপট্টি কোন নদীর মোহনায় অবস্থিত?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
+81. **দক্ষিণ তালপট্টি কোন নদীর মোহনায় অবস্থিত?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
    (a) নাফ  
    (b) তেতুলিয়া  
    (c) আড়িয়াল খাঁ  
@@ -2393,7 +2465,7 @@
 
    </details>
 
-80. **বাংলা একাডেমি প্রতিষ্ঠা হয় কবে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+82. **বাংলা একাডেমি প্রতিষ্ঠা হয় কবে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** ১৯৫৫
 
    <details>
@@ -2417,7 +2489,7 @@
 
    </details>
 
-81. **স্বাধীন বাংলাদেশের পতাকা প্রথম উত্তোলিত হয়েছিল ১৯৭১ সালের-** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+83. **স্বাধীন বাংলাদেশের পতাকা প্রথম উত্তোলিত হয়েছিল ১৯৭১ সালের-** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** ২ মার্চ
 
    <details>
@@ -2442,7 +2514,7 @@
 
    </details>
 
-82. **চন্দ্রদ্বীপ অঞ্চলের পূর্বনাম কি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+84. **চন্দ্রদ্বীপ অঞ্চলের পূর্বনাম কি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** বরিশাল
 
    <details>
@@ -2469,7 +2541,7 @@
 
    </details>
 
-83. **সর্ব কনিষ্ঠ খেতাবপ্রাপ্ত মুক্তিযোদ্ধা হলেন–** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+85. **সর্ব কনিষ্ঠ খেতাবপ্রাপ্ত মুক্তিযোদ্ধা হলেন–** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) শহীদুল ইসলাম লালু  
    (খ) হামিদুর রহমান  
    (গ) নূর মোহাম্মদ শেখ  
@@ -2507,7 +2579,7 @@
 
    </details>
 
-84. **পার্বত্য চট্টগ্রাম শান্তি চুক্তি কবে সম্পাদিত হয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+86. **পার্বত্য চট্টগ্রাম শান্তি চুক্তি কবে সম্পাদিত হয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) ১২ নভেম্বর ১৯৯৭  
    (খ) ২ ডিসেম্বর ১৯৯৭  
    (গ) ১৬ ডিসেম্বর ১৯৯৮  
@@ -2542,7 +2614,7 @@
 
    </details>
 
-85. **কোন আরব দেশ বাংলাদেশকে প্রথম স্বীকৃতি দেয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+87. **কোন আরব দেশ বাংলাদেশকে প্রথম স্বীকৃতি দেয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) সেনেগাল  
    (খ) সৌদি আরব  
    (গ) ইরাক  
@@ -2581,7 +2653,7 @@
 
    </details>
 
-86. **বাংলাদেশের সংবিধানে কয়টি অনুচ্ছেদ আছে?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+88. **বাংলাদেশের সংবিধানে কয়টি অনুচ্ছেদ আছে?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) ১৫০  
    (খ) ১৪০  
    (গ) ১৫৩  
@@ -2621,7 +2693,7 @@
 
    </details>
 
-87. **মুক্তিযুদ্ধা তারামন বিবি যুদ্ধ করেছেন কোন সেক্টরে?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+89. **মুক্তিযুদ্ধা তারামন বিবি যুদ্ধ করেছেন কোন সেক্টরে?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) ৯ নং  
    (খ) ৪ নং  
    (গ) ৮ নং  
@@ -2658,7 +2730,7 @@
 
    </details>
 
-88. **বাংলাদেশের জাতীয় সংসদের অধিবেশন কে আহ্বান করেন?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+90. **বাংলাদেশের জাতীয় সংসদের অধিবেশন কে আহ্বান করেন?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) স্পীকার  
    (খ) প্রধানমন্ত্রী  
    (গ) রাষ্ট্রপতি  
@@ -2697,7 +2769,7 @@
 
    </details>
 
-89. **দহগ্রাম ছিটমহল কোন জেলায় অবস্থিত?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+91. **দহগ্রাম ছিটমহল কোন জেলায় অবস্থিত?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) নীলফামারী  
    (খ) কুড়িগ্রাম  
    (গ) লালমনিরহাট  
@@ -2734,7 +2806,7 @@
 
    </details>
 
-90. **বাংলাদেশের প্রথম জাতীয় সংসদ নির্বাচন হয় কোন তারিখে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+92. **বাংলাদেশের প্রথম জাতীয় সংসদ নির্বাচন হয় কোন তারিখে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) ৭ মার্চ ১৯৭৩  
    (খ) ৮ মার্চ ১৯৭৩  
    (গ) ৬ এপ্রিল ১৯৭৩  
@@ -2768,7 +2840,7 @@
 
    </details>
 
-91. **খাদ্য নিরাপত্তার ক্ষেত্রে যে সকল বিষয় বিবেচনা করতে হয়-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+93. **খাদ্য নিরাপত্তার ক্ষেত্রে যে সকল বিষয় বিবেচনা করতে হয়-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) খাদ্যের মূল্য  
    (খ) খাদ্যের ক্রয়ক্ষমতা  
    (গ) খাদ্যের সহজলভ্যতা  
@@ -2808,7 +2880,7 @@
 
    </details>
 
-92. **ভারতের সাথে বাংলাদেশের সীমানা কত কিলোমিটার?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+94. **ভারতের সাথে বাংলাদেশের সীমানা কত কিলোমিটার?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) ৩৭১৫ কি.মি  
    (খ) ২০১৫ কি.মি  
    (গ) ৪৫০০ কি.মি  
@@ -2851,7 +2923,7 @@
 
    </details>
 
-93. **প্রতিদিন বাংলাদেশে গড়ে কি পরিমাণ খাদ্যশস্য Consume হয়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+95. **প্রতিদিন বাংলাদেশে গড়ে কি পরিমাণ খাদ্যশস্য Consume হয়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) ২ লক্ষ টন  
    (খ) ৫০ লক্ষ টন  
    (গ) ১ লক্ষ টন  
@@ -2879,7 +2951,7 @@
 
    </details>
 
-94. **কম্পট্রোলার এন্ড অডিটর জেনারেল পদটি-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+96. **কম্পট্রোলার এন্ড অডিটর জেনারেল পদটি-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) একটি সরকারি পদ  
    (খ) স্বায়ত্তশাসিত পদ  
    (গ) সাংবিধানিক পদ  
@@ -2914,7 +2986,7 @@
 
    </details>
 
-95. **বঙ্গবন্ধুর ঐতিহাসিক ৭ই মার্চ ভাষণে অ্যাসেম্বলিতে বসার জন্য তৎকালীন সরকারকে কয়টি শর্ত দিয়েছিলেন?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+97. **বঙ্গবন্ধুর ঐতিহাসিক ৭ই মার্চ ভাষণে অ্যাসেম্বলিতে বসার জন্য তৎকালীন সরকারকে কয়টি শর্ত দিয়েছিলেন?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) ৬টি  
    (খ) ৪টি  
    (গ) ৩টি  
@@ -2948,7 +3020,7 @@
 
    </details>
 
-96. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান এ যাবৎ কতটি সংশোধনী হয়েছে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+98. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান এ যাবৎ কতটি সংশোধনী হয়েছে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) ১৪টি  
    (খ) ১৩টি  
    (গ) ১৬টি  
@@ -2984,7 +3056,7 @@
 
    </details>
 
-97. **বঙ্গবন্ধু কোথায় ঐতিহাসিক ছয় দফা পেশ করেন?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+99. **বঙ্গবন্ধু কোথায় ঐতিহাসিক ছয় দফা পেশ করেন?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) ঢাকা  
    (খ) লাহোর  
    (গ) চট্টগ্রাম  
@@ -3011,7 +3083,7 @@
 
    </details>
 
-98. **Who was the commander in chief of the mukti bahini?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+100. **Who was the commander in chief of the mukti bahini?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
    (a) M.A. Rab  
    (b) M.A.G Osmani  
    (c) K.M Shafiullah  
@@ -3045,7 +3117,7 @@
 
    </details>
 
-99. **Total amount of budget of Bangladesh for FY 2022-2023 was-** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+101. **Total amount of budget of Bangladesh for FY 2022-2023 was-** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
    (a) 6,78,064 Cr, TK  
    (b) 5,23,190 Cr, TK  
    (c) 6,80,473 Cr, TK  
@@ -3080,7 +3152,7 @@
 
    </details>
 
-100. **What is the current rank of Bangladesh of SDG?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+102. **What is the current rank of Bangladesh of SDG?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
    (a) 109  
    (b) 104  
    (c) 136  
@@ -3109,7 +3181,7 @@
 
    </details>
 
-101. **The span of the Padma bridge are-** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+103. **The span of the Padma bridge are-** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
    (a) 40  
    (b) 41  
    (c) 42  
@@ -3139,7 +3211,7 @@
 
    </details>
 
-102. **Install capacity of payra-** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+104. **Install capacity of payra-** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
    (a) 1320 MW  
    (b) 1200 MW  
    (c) 600 MW  
@@ -3173,7 +3245,7 @@
 
    </details>
 
-103. **When china did recognized Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
+105. **When china did recognized Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
    (a) 1974  
    (b) 1972  
    (c) 1973  
@@ -3210,40 +3282,7 @@
 
    </details>
 
-104. **What is the length and width of the National Flag of Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
-   (a) 5:3  
-   (b) 5:2  
-   (c) 6:3  
-   (d) 10:3  
-   **Ans: a**
-
-   answer: a — 5:3  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 5 : 3.** The national flag of Bangladesh has a length-to-width ratio of 10 : 6, which is the same as 5 : 3.
-
-   The *ratio* of a flag is its length (the long side) compared with its width (the short side). The Flag Rules of 1972 say the flag of Bangladesh is a dark (bottle) green rectangle in the ratio **10 : 6**. Dividing both by 2 gives **5 : 3**. So a flag 10 feet long is 6 feet wide. A red circle sits on the green field. Its radius is one-fifth of the length, and its centre is placed a little towards the hoist (the pole side), so that the circle looks centred when the flag flies.
-
-   ![Construction sheet of the Bangladesh flag: a 20 by 12 green rectangle with a red disc of diameter 8 whose centre is 9 units from the hoist side and halfway down](images/gk-bangladesh-flag-construction-sheet.png)
-   *Figure: Construction sheet of the national flag of Bangladesh (length 20, width 12, disc diameter 8). Source: Wikimedia Commons.*
-
-   Why the other options are wrong:
-   - **(b) 5 : 2** — the flag would be much longer and thinner.
-   - **(c) 6 : 3** — this equals 2 : 1, which is a different shape.
-   - **(d) 10 : 3** — this is half the correct width.
-
-   **Remember for the exam**
-   - Length : width = 10 : 6 = 5 : 3.
-   - Radius of the red circle = 1/5 of the length (diameter 8 when length is 20).
-   - Circle centre: on the line 9/20 of the length from the pole side; vertically in the middle.
-   - Designer of the final flag: Quamrul Hassan. The first flag of 1971 had a yellow map of Bangladesh inside the red circle.
-   - First hoisted on 2 March 1971 at Dhaka University (by A.S.M. Abdur Rab).
-
-   </details>
-
-105. **The cabinet of Mujibnagar Government was sworn in-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)], [BCPCL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+106. **The cabinet of Mujibnagar Government was sworn in-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)], [BCPCL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
    (a) Meherpur  
    (b) Dhaka  
    (c) Chattagram  
@@ -3272,7 +3311,7 @@
 
    </details>
 
-106. **During the liberation war of Bangladesh, Dhaka was under which sector?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
+107. **During the liberation war of Bangladesh, Dhaka was under which sector?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
    (a) 2  
    (b) 4  
    (c) 5  
@@ -3309,7 +3348,7 @@
 
    </details>
 
-107. **The first gas field of Bangladesh was discovered in-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
+108. **The first gas field of Bangladesh was discovered in-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
    (a) 1956  
    (b) 1957  
    (c) 1986  
@@ -3342,7 +3381,7 @@
 
    </details>
 
-108. **The only foreigner to be awarded the title “Bir Protic” is-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
+109. **The only foreigner to be awarded the title “Bir Protic” is-** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
    (a) W.A.S Ouderland  
    (b) Simon Dring  
    (c) Sam manekshaw  
@@ -3374,40 +3413,6 @@
 
    - Only two women received Bir Protik: Taramon Bibi and Dr. Sitara Begum.
    - Ouderland is the only foreigner with a gallantry award for 1971.
-
-   </details>
-
-109. **What is the length and width of the National Flag of Bangladesh?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)]*  
-   (a) 5:3  
-   (b) 5:2  
-   (c) 6:3  
-   (d) 10:3  
-   **Ans:**  
-   **(a) 5:3**
-
-   answer: a — 5:3  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 5 : 3.** The national flag of Bangladesh has a length-to-width ratio of 10 : 6, which simplifies to 5 : 3.
-
-   The *ratio* of a flag is its length (the long side) compared with its width (the short side). The Flag Rules of 1972 say the flag of Bangladesh is a dark (bottle) green rectangle in the ratio **10 : 6**. Dividing both by 2 gives **5 : 3**. So a flag 10 feet long is 6 feet wide. A red circle sits on the green field. Its radius is one-fifth of the length, and its centre is placed a little towards the hoist (the pole side), so that the circle looks centred when the flag flies.
-
-   ![Construction sheet of the Bangladesh flag: a 20 by 12 green rectangle with a red disc of diameter 8 whose centre is 9 units from the hoist side and halfway down](images/gk-bangladesh-flag-construction-sheet.png)
-   *Figure: Construction sheet of the national flag of Bangladesh (length 20, width 12, disc diameter 8). Source: Wikimedia Commons.*
-
-   Why the other options are wrong:
-   - **(b) 5 : 2** — the flag would be much longer and thinner.
-   - **(c) 6 : 3** — this equals 2 : 1, which is a different shape.
-   - **(d) 10 : 3** — this is half the correct width.
-
-   **Remember for the exam**
-   - Length : width = 10 : 6 = 5 : 3.
-   - Radius of the red circle = 1/5 of the length (diameter 8 when length is 20).
-   - Circle centre: on the line 9/20 of the length from the pole side; vertically in the middle.
-   - Designer of the final flag: Quamrul Hassan. The first flag of 1971 had a yellow map of Bangladesh inside the red circle.
-   - First hoisted on 2 March 1971 at Dhaka University (by A.S.M. Abdur Rab).
 
    </details>
 
@@ -4212,46 +4217,7 @@
 
    </details>
 
-139. **স্বাধীন বাংলাদেশের জাতীয় সংসদের প্রথম স্পিকার কে ছিলেন?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
-   (ক) আব্দুল খালেক উকিল  
-   (খ) আব্দুল হাকিম  
-   (গ) সাহাবুদ্দিন আহমদ  
-   (ঘ) মোহাম্মদ উল্লাহ  
-   **Ans: ঘ**
-
-   answer: ঘ — মোহাম্মদ উল্লাহ  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) মোহাম্মদ উল্লাহ (Mohammad Ullah).** He was the Speaker of the first Jatiya Sangsad (parliament) of independent Bangladesh, formed in 1973.
-
-   Two different bodies are easy to mix up here:
-
-   - The **Constituent Assembly** (গণপরিষদ, 1972) wrote the constitution. Its first Speaker was **Shah Abdul Hamid**, and Mohammad Ullah was Deputy Speaker. After Hamid died in office, Mohammad Ullah became Speaker.
-   - The **first Jatiya Sangsad** (elected 7 March 1973, first sat 7 April 1973) was the first real parliament under the constitution. Its Speaker was **Mohammad Ullah** (Mohammadullah), from 7 April 1973. He later became President of Bangladesh (1974–75).
-
-   The question asks about the Jatiya Sangsad, so the answer is Mohammad Ullah.
-
-   Why the other options are wrong:
-
-   - **Abdul Malek Ukil:** He became Speaker later, on 28 January 1974, after Mohammad Ullah moved to the presidency.
-   - **Abdul Hakim:** Not a Speaker of the first parliament. (Do not confuse with **Shah Abdul Hamid**, the Speaker of the Constituent Assembly.)
-   - **Shahabuddin Ahmed:** He was Chief Justice and later President; never Speaker.
-
-   **Remember for the exam**
-
-   | Post | First holder |
-   |---|---|
-   | Speaker, Constituent Assembly | Shah Abdul Hamid |
-   | Speaker, 1st Jatiya Sangsad | Mohammad Ullah |
-   | Deputy Speaker, 1st Jatiya Sangsad | Mohammad Baitullah |
-   | First woman Speaker | Dr. Shirin Sharmin Chaudhury (2013) |
-   | Leader of the House, 1st Sangsad | Bangabandhu Sheikh Mujibur Rahman |
-
-   </details>
-
-140. **তেভাগা আন্দোলনের নেত্রী?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+139. **তেভাগা আন্দোলনের নেত্রী?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    (ক) ইলা মিত্র  
    (খ) তারামন বিবি  
    (গ) প্রীতিলতা  
@@ -4282,45 +4248,7 @@
 
    </details>
 
-141. **স্বাধীন বাংলাদেশের জাতীয় সংসদের প্রথম স্পিকার কে ছিলেন?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
-   (ক) আবদুল খালেক উকিল  
-   (খ) আবদুল হাকিম  
-   (গ) সাহাবুদ্দিন আহমদ  
-   (ঘ) মোহাম্মদ উল্লাহ
-
-   answer: ঘ — মোহাম্মদ উল্লাহ  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) মোহাম্মদ উল্লাহ (Mohammad Ullah).** He was the first Speaker of the Jatiya Sangsad of independent Bangladesh, chosen when the first parliament sat on 7 April 1973.
-
-   Two different bodies are easy to mix up here:
-
-   - The **Constituent Assembly** (গণপরিষদ, 1972) wrote the constitution. Its first Speaker was **Shah Abdul Hamid**, and Mohammad Ullah was Deputy Speaker. After Hamid died in office, Mohammad Ullah became Speaker.
-   - The **first Jatiya Sangsad** (elected 7 March 1973, first sat 7 April 1973) was the first real parliament under the constitution. Its Speaker was **Mohammad Ullah** (Mohammadullah), from 7 April 1973. He later became President of Bangladesh (1974–75).
-
-   The question asks about the Jatiya Sangsad, so the answer is Mohammad Ullah.
-
-   Why the other options are wrong:
-
-   - **(ক) Abdul Khalek Ukil / Abdul Malek Ukil:** He became Speaker later, on 28 January 1974, after Mohammad Ullah moved to the presidency.
-   - **(খ) Abdul Hakim:** Not a Speaker of the first parliament. (Do not confuse with **Shah Abdul Hamid**, the Speaker of the Constituent Assembly.)
-   - **(গ) Shahabuddin Ahmed:** He was Chief Justice and later President; never Speaker.
-
-   **Remember for the exam**
-
-   | Post | First holder |
-   |---|---|
-   | Speaker, Constituent Assembly | Shah Abdul Hamid |
-   | Speaker, 1st Jatiya Sangsad | Mohammad Ullah |
-   | Deputy Speaker, 1st Jatiya Sangsad | Mohammad Baitullah |
-   | First woman Speaker | Dr. Shirin Sharmin Chaudhury (2013) |
-   | Leader of the House, 1st Sangsad | Bangabandhu Sheikh Mujibur Rahman |
-
-   </details>
-
-142. **রাতারগুল কোন ধরণের বন?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+140. **রাতারগুল কোন ধরণের বন?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) ম্যানগ্রোভ  
    (খ) জলাবন  
    (গ) হাওর  
@@ -4354,7 +4282,7 @@
 
    </details>
 
-143. **ছয়দফা কতসালে প্রস্তাব করা হয়?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+141. **ছয়দফা কতসালে প্রস্তাব করা হয়?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) ১৯৬৯  
    (খ) ১৯৭২  
    (গ) ১৯৫৪  
@@ -4389,7 +4317,7 @@
 
    </details>
 
-144. **বাংলাদেশের দীর্ঘতম নদী কোনটি?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+142. **বাংলাদেশের দীর্ঘতম নদী কোনটি?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) যমুনা  
    (খ) ব্রহ্মপুত্র  
    (গ) মেঘনা  
@@ -4421,7 +4349,7 @@
 
    </details>
 
-145. **Who is the Chairman of BCIC?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+143. **Who is the Chairman of BCIC?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Shah Md. Imdadul Haque  
    (খ) Mrs. Jasmin Nahar  
    (গ) Kazi Mohammad Saiful Islam  
@@ -4449,7 +4377,7 @@
 
    </details>
 
-146. **Bangladesh Chemical Industries Corporation (BCIC), fully owned by the Gob, was established in ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+144. **Bangladesh Chemical Industries Corporation (BCIC), fully owned by the Gob, was established in ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) 1st January, 1973  
    (খ) 1st January, 1976  
    (গ) 1st july, 1976  
@@ -4484,7 +4412,7 @@
 
    </details>
 
-147. **How many enterprise under BCIC?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+145. **How many enterprise under BCIC?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) 11  
    (খ) 17  
    (গ) 23  
@@ -4517,7 +4445,7 @@
 
    </details>
 
-148. **How much number of enterprise of BCIC at founded period?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+146. **How much number of enterprise of BCIC at founded period?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) 100  
    ((খ) 92  
    (গ) 88  
@@ -4547,7 +4475,7 @@
 
    </details>
 
-149. **Number of fertilize enterprise of BCIC is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+147. **Number of fertilize enterprise of BCIC is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) 3  
    (খ) 8  
    (গ) 5  
@@ -4584,7 +4512,7 @@
 
    </details>
 
-150. **The number of board of director of BCIC is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+148. **The number of board of director of BCIC is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) 5  
    (খ) 6  
    (গ) 8  
@@ -4611,7 +4539,7 @@
 
    </details>
 
-151. **The Most Loss making enterprise of BCIC in 2020–2021 is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+149. **The Most Loss making enterprise of BCIC in 2020–2021 is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Shahjalal Fertilizer Project  
    (খ) Ashugonj Fertilizer & Chemical Co.  
    (গ) Karnophuli Paper Mills Ltd.  
@@ -4642,7 +4570,7 @@
 
    </details>
 
-152. **When did Bangabandhu declared historic six point programme?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+150. **When did Bangabandhu declared historic six point programme?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) February 4, 1966  
    b) February 5, 1966  
    c) February 6, 1966  
@@ -4678,7 +4606,7 @@
 
    </details>
 
-153. **The length of Dhaka Metro Rail will be–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+151. **The length of Dhaka Metro Rail will be–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) 19.10 km  
    b) 20.10 km  
    c) 21.10 km  
@@ -4712,7 +4640,7 @@
 
    </details>
 
-154. **As per the latest changes in Bengali Calendar, leap year is calculated in which month?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+152. **As per the latest changes in Bengali Calendar, leap year is calculated in which month?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) Boishakh  
    b) Bhadro  
    c) Ashwin  
@@ -4742,7 +4670,7 @@
 
    </details>
 
-155. **Who is the builder of the 'Sat Gumbad' (Seven-domed) mosque?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+153. **Who is the builder of the 'Sat Gumbad' (Seven-domed) mosque?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) Shaesta Khan  
    b) Khan Jahan Ali  
    c) Isha Khan  
@@ -4775,7 +4703,7 @@
 
    </details>
 
-156. **Free Market Economy started in Bangladesh in–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+154. **Free Market Economy started in Bangladesh in–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    a) 1989  
    b) 1990  
    c) 1991  
@@ -4803,7 +4731,7 @@
 
    </details>
 
-157. **Who was the first English translator of Bangladesh national anthem?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+155. **Who was the first English translator of Bangladesh national anthem?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. Syed Ahsan Kabir  
    b. Kamrul Hasan  
    c. Syed Ali Ahsan  
@@ -4833,7 +4761,7 @@
 
    </details>
 
-158. **Which one was the Naval Sector in the liberation war of Bangladesh?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+156. **Which one was the Naval Sector in the liberation war of Bangladesh?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. 8  
    b. 9  
    c. 10  
@@ -4871,7 +4799,7 @@
 
    </details>
 
-159. **Which project of Bangladesh is related to the concept of “One city Two Towns”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+157. **Which project of Bangladesh is related to the concept of “One city Two Towns”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. Padma Bridge  
    b. Metro Rail  
    c. Kuril Flyover  
@@ -4902,7 +4830,7 @@
 
    </details>
 
-160. **Recently HPM record award at UN for ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+158. **Recently HPM record award at UN for ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. SDG  
    b. Climate Change  
    c. MDG  
@@ -4936,7 +4864,7 @@
 
    </details>
 
-161. **In which district the ‘Tin Bigha Corridor’ is located?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
+159. **In which district the ‘Tin Bigha Corridor’ is located?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -4956,7 +4884,7 @@
 
    </details>
 
-162. **Which Bangladeshi has been awarded the ‘Padma Bhushan 2020’ by the government of India?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
+160. **Which Bangladeshi has been awarded the ‘Padma Bhushan 2020’ by the government of India?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -4980,7 +4908,7 @@
 
    </details>
 
-163. **According to WEF’s (World Economic forum) Global Gender Gap Report. what is the ranking of Bangladesh in South Asia?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
+161. **According to WEF’s (World Economic forum) Global Gender Gap Report. what is the ranking of Bangladesh in South Asia?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -5004,7 +4932,7 @@
 
    </details>
 
-164. **বাংলাদেশে প্রথম জাতীয় সংসদের নির্বাচন কখন হয়?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+162. **বাংলাদেশে প্রথম জাতীয় সংসদের নির্বাচন কখন হয়?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) ৭ ফেব্রুয়ারী ১৯৭৩  
    b) ৭ জানুয়ারি ১৯৭৩  
    c) ৭ মার্চ ১৯৭৩  
@@ -5036,7 +4964,7 @@
 
    </details>
 
-165. **কত সালে আওয়ামী লীগের ৬দফা পেশ করা হয়েছিল?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+163. **কত সালে আওয়ামী লীগের ৬দফা পেশ করা হয়েছিল?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) ১৯৬৬ সালে  
    b) ১৯৬৭ সালে  
    c) ১৯৬৮ সালে  
@@ -5068,7 +4996,7 @@
 
    </details>
 
-166. **নির্বাহী বিভাগ থেকে বিচার বিভাগ পৃথক করার বিষয়টি সংবিধানের কোন অনুচ্ছেদে উল্লেখ রয়েছে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+164. **নির্বাহী বিভাগ থেকে বিচার বিভাগ পৃথক করার বিষয়টি সংবিধানের কোন অনুচ্ছেদে উল্লেখ রয়েছে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) অনুচ্ছেদ ২৩  
    b) অনুচ্ছেদ ২৪  
    c) অনুচ্ছেদ ২১  
@@ -5106,7 +5034,7 @@
 
    </details>
 
-167. **১৯৫৪ সালে পূর্ব পাকিস্তান প্রাদেশিক পরিষদ নির্বাচনে যুক্তফ্রন্টের কি প্রতীক ছিল?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+165. **১৯৫৪ সালে পূর্ব পাকিস্তান প্রাদেশিক পরিষদ নির্বাচনে যুক্তফ্রন্টের কি প্রতীক ছিল?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) ধানের শীষ  
    b) নৌকা  
    c) লাঙ্গল  
@@ -5135,7 +5063,7 @@
 
    </details>
 
-168. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান প্রবর্তিত হয়-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+166. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান প্রবর্তিত হয়-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) ১৭ এপ্রিল ১৯৭১  
    (b) ১৬ ডিসেম্বর ১৯৭২  
    (c) ৭ মার্চ ১৯৭২  
@@ -5168,7 +5096,7 @@
 
    </details>
 
-169. **বঙ্গবন্ধু আগরতলা ষড়যন্ত্র মামলায় মোট আসামি সংখ্যা ছিল কতজন?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+167. **বঙ্গবন্ধু আগরতলা ষড়যন্ত্র মামলায় মোট আসামি সংখ্যা ছিল কতজন?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) ৩৪ জন  
    (b) ৩৫ জন  
    (c) ৩৬ জন  
@@ -5196,7 +5124,7 @@
 
    </details>
 
-170. **আইন প্রণয়নের ক্ষমতা-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+168. **আইন প্রণয়নের ক্ষমতা-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) আইন মন্ত্রণালয়ের  
    (b) রাষ্ট্রপতির  
    (c) স্পিকারের  
@@ -5230,7 +5158,7 @@
 
    </details>
 
-171. **পার্বত্য চট্টগ্রাম শান্তিচুক্তি কত সালে স্বাক্ষরিত হয়?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+169. **পার্বত্য চট্টগ্রাম শান্তিচুক্তি কত সালে স্বাক্ষরিত হয়?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) ১৯৯৬  
    (b) ১৯৯৭  
    (c) ১৯৯৯  
@@ -5258,7 +5186,7 @@
 
    </details>
 
-172. **বাংলাদেশের প্রথম স্বাধীন নবাব কে?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+170. **বাংলাদেশের প্রথম স্বাধীন নবাব কে?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) নবাব সিরাজউদ্দৌলা  
    (b) মুর্শিদ কুলী খান  
    (c) ইলিয়াস শাহ  
@@ -5286,7 +5214,7 @@
 
    </details>
 
-173. **Which article of the constitution of Bangladesh establishes the fundamental right of education for all?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+171. **Which article of the constitution of Bangladesh establishes the fundamental right of education for all?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) 13  
    (b) 17  
    (c) 21  
@@ -5323,7 +5251,7 @@
 
    </details>
 
-174. **The mosque of Binot Bibi is located at -** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+172. **The mosque of Binot Bibi is located at -** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) Rajshahi  
    (b) Cumilla  
    (c) Dhaka  
@@ -5355,7 +5283,7 @@
 
    </details>
 
-175. **The total border district of Bangladesh is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+173. **The total border district of Bangladesh is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) 29  
    (b) 32  
    (c) 45  
@@ -5389,7 +5317,7 @@
 
    </details>
 
-176. **Who has designed the logo of Mujib Year?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+174. **Who has designed the logo of Mujib Year?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) Qamrul Hasan  
    (b) Hashem Khan  
    (c) Sabyasachi Hazra  
@@ -5418,7 +5346,7 @@
 
    </details>
 
-177. **Name of the bank established under Bangladesh Police Welfare Trust-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+175. **Name of the bank established under Bangladesh Police Welfare Trust-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) Mitual Trust Bank  
    (b) Community Bangladesh Bank Limited  
    (c) IFIC Bank  
@@ -5449,7 +5377,7 @@
 
    </details>
 
-178. **Which sector has the largest contribution in GDP of Bangladesh** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
+176. **Which sector has the largest contribution in GDP of Bangladesh** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
    a) Garments  
    b) Man export  
    c) Agriculture  
@@ -5484,7 +5412,7 @@
 
    </details>
 
-179. **Dhaka was the under the sector in liberation war.** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
+177. **Dhaka was the under the sector in liberation war.** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
    a) 2  
    b) 4  
    c) 11  
@@ -5521,7 +5449,7 @@
 
    </details>
 
-180. **বাংলাদেশে কোন তারিখ হতে আনুষ্ঠানিকভাবে কোভিড-১৯ এর টিকাদার কর্মসূচী চালু হয়?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+178. **বাংলাদেশে কোন তারিখ হতে আনুষ্ঠানিকভাবে কোভিড-১৯ এর টিকাদার কর্মসূচী চালু হয়?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. জানুয়ারী ৭, ২০২১  
    B. জানুয়ারী ১৭, ২০২১  
    C. জানুয়ারী ২৭, ২০২১  
@@ -5554,7 +5482,7 @@
 
    </details>
 
-181. **ডিজিটাল বাংলাদেশ দিবস কবে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
+179. **ডিজিটাল বাংলাদেশ দিবস কবে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
    a) ১২ নভেম্বর  
    b) ১২ ডিসেম্বর  
    c) ৬ ডিসেম্বর  
@@ -5583,7 +5511,7 @@
 
    </details>
 
-182. **বঙ্গবন্ধু উপাধি পান কত সালে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
+180. **বঙ্গবন্ধু উপাধি পান কত সালে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
    a) ১৯৭১  
    b) ১৯৫২  
    c) ১৯৭২  
@@ -5612,7 +5540,7 @@
 
    </details>
 
-183. **How many accused were in ‘Agartala Conspiracy Case’ including Bangabandhu?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+181. **How many accused were in ‘Agartala Conspiracy Case’ including Bangabandhu?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. 36  
    খ. 35  
    গ. 34  
@@ -5648,7 +5576,7 @@
 
    </details>
 
-184. **Under which sector Dhaka was during our Liberation War in 1971?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+182. **Under which sector Dhaka was during our Liberation War in 1971?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. 3  
    খ. 2  
    গ. 4  
@@ -5687,7 +5615,7 @@
 
    </details>
 
-185. **Who appoints the Chief Justice in Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+183. **Who appoints the Chief Justice in Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. Prime Minister  
    খ. Parliament  
    গ. President  
@@ -5728,7 +5656,7 @@
 
    </details>
 
-186. **Who was F.R Khan?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+184. **Who was F.R Khan?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. Cancer Specialist  
    খ. Nuclear Scientist  
    গ. Computer Engineer  
@@ -5758,7 +5686,7 @@
 
    </details>
 
-187. **Architect of national monument of Bangladesh is;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+185. **Architect of national monument of Bangladesh is;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. Hamidur Rahman  
    খ. Quamrul Hassan  
    গ. Sayed Mainul Hossian  
@@ -5794,7 +5722,7 @@
 
    </details>
 
-188. **What is the per capita income ($US) of Bangladesh in 2021?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+186. **What is the per capita income ($US) of Bangladesh in 2021?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. 2254  
    খ. 2454  
    গ. 2554  
@@ -5830,7 +5758,7 @@
 
    </details>
 
-189. **How may freedom fighters have received gallantry awards for contributions in our Liberation War-1971?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+187. **How may freedom fighters have received gallantry awards for contributions in our Liberation War-1971?** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. 712  
    খ. 512  
    গ. 175  
@@ -5868,7 +5796,7 @@
 
    </details>
 
-190. **Who is the Head of the State of Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+188. **Who is the Head of the State of Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. President  
    খ. Prime Minister  
    গ. Speaker  
@@ -5908,7 +5836,7 @@
 
    </details>
 
-191. **বাংলাদেশ কোন সালে আনুষ্ঠানিকভাবে উন্নয়নশীল দেশ হিসাবে স্বীকৃতি লাভ করবে?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+189. **বাংলাদেশ কোন সালে আনুষ্ঠানিকভাবে উন্নয়নশীল দেশ হিসাবে স্বীকৃতি লাভ করবে?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) ২০২৪  
    (খ) ২০২৮  
    (গ) ২০২৬  
@@ -5951,7 +5879,7 @@
 
    </details>
 
-192. **রাতারগুল কোন জেলায় অবস্থিত?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+190. **রাতারগুল কোন জেলায় অবস্থিত?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) রাঙ্গামাটি  
    (খ) সাতক্ষীরা  
    (গ) সিলেট  
@@ -5987,7 +5915,7 @@
 
    </details>
 
-193. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধানে কয়টি অনুচ্ছেদ আছে?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+191. **গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধানে কয়টি অনুচ্ছেদ আছে?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) ১৩৩টি  
    (খ) ১৪৩টি  
    (গ) ১৫৩টি  
@@ -6022,7 +5950,7 @@
 
    </details>
 
-194. **নির্মাণাধীন পদ্মা সেতুর স্প্যান সংখ্যা কতটি?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+192. **নির্মাণাধীন পদ্মা সেতুর স্প্যান সংখ্যা কতটি?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) ৩৯ টি  
    (খ) ৪০টি  
    (গ) ৪১টি  
@@ -6059,7 +5987,7 @@
 
    </details>
 
-195. **দুই টাকার নোটে কার স্বাক্ষর থাকে?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+193. **দুই টাকার নোটে কার স্বাক্ষর থাকে?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) অর্থ সচিব  
    (খ) বাংলাদেশ ব্যাংকের গভর্নর  
    (গ) অর্থমন্ত্রী  
@@ -6099,7 +6027,7 @@
 
    </details>
 
-196. **বাংলাদেশে কোভিড ১৯ এর ভ্যাকসিন প্রথম ব্যবহৃত হয়েছে–** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+194. **বাংলাদেশে কোভিড ১৯ এর ভ্যাকসিন প্রথম ব্যবহৃত হয়েছে–** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) অক্সফোর্ড অ্যাস্ট্রাজেনেকা-কোভিশিল্ড  
    (খ) সিনোভ্যাক্স এর করোনাভ্যাক  
    (গ) ফাইজারের বায়োএনটেক  
@@ -6135,7 +6063,7 @@
 
    </details>
 
-197. **নাচোল বিদ্রোহের নেত্রির নাম কি?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+195. **নাচোল বিদ্রোহের নেত্রির নাম কি?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) প্রীতিলতা  
    (খ) লক্ষ্মীরাণী  
    (গ) কাদম্বিনী  
@@ -6170,7 +6098,7 @@
 
    </details>
 
-198. **বাংলাদেশের মহান মুক্তিযুদ্ধে বীর প্রতীক খেতাব প্রাপ্ত একমাত্র বিদেশি উইলিয়াম এ এস ওডারল্যান্ড কোন দেশের নাগরিক?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+196. **বাংলাদেশের মহান মুক্তিযুদ্ধে বীর প্রতীক খেতাব প্রাপ্ত একমাত্র বিদেশি উইলিয়াম এ এস ওডারল্যান্ড কোন দেশের নাগরিক?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) ভারত  
    (খ) যুক্তরাজ্য  
    (গ) অস্ট্রেলিয়া  
@@ -6201,7 +6129,7 @@
 
    </details>
 
-199. **বাংলাদেশের সর্বপ্রথম জাদুঘর কোথায় প্রতিষ্ঠিত হয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+197. **বাংলাদেশের সর্বপ্রথম জাদুঘর কোথায় প্রতিষ্ঠিত হয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) ঢাকা  
    (খ) বরেন্দ্র  
    (গ) সিলেট  
@@ -6235,7 +6163,7 @@
 
    </details>
 
-200. **ভাসানচর কোন জেলায় অবস্থিত?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+198. **ভাসানচর কোন জেলায় অবস্থিত?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) চট্টগ্রাম  
    (খ) ভোলা  
    (গ) নোয়াখালী  
@@ -6272,7 +6200,7 @@
 
    </details>
 
-201. **Exclusive Economic Zone (EEZ)- এর দৈর্ঘ্য কত?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+199. **Exclusive Economic Zone (EEZ)- এর দৈর্ঘ্য কত?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (ক) ১০০ নটিকেল মাইল  
    (খ) ২০০ নটিকেল মাইল  
    (গ) ৪০০ নটিকেল মাইল  
@@ -6307,7 +6235,7 @@
 
    </details>
 
-202. **বঙ্গবন্ধু ঐতিহাসিক ছয়দফা কর্মসূচি কোথায় ঘোষণা করেছিলেন?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+200. **বঙ্গবন্ধু ঐতিহাসিক ছয়দফা কর্মসূচি কোথায় ঘোষণা করেছিলেন?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (ক) ইসলামাবাদ  
    (খ) ঢাকা  
    (গ) লাহোর  
@@ -6340,7 +6268,7 @@
 
    </details>
 
-203. **হালদা নদী কিসের জন্য বিখ্যাত?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+201. **হালদা নদী কিসের জন্য বিখ্যাত?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (ক) মাত্র মৎস্য ভান্ডার  
    (খ) পর্যটক  
    (গ) রামসা সাইট  
@@ -6375,7 +6303,7 @@
 
    </details>
 
-204. **মুক্তিযুদ্ধে “ক্র্যাক প্লাটুন” কোন শহরে সক্রিয় ছিল?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
+202. **মুক্তিযুদ্ধে “ক্র্যাক প্লাটুন” কোন শহরে সক্রিয় ছিল?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
    (ক) চট্টগ্রাম  
    (খ) খুলনা  
    (গ) ঢাকা  
@@ -6405,7 +6333,7 @@
 
    </details>
 
-205. **কোভিড ১৯ ভাইরাস বাংলাদেশে প্রথম কবে সনাক্ত হয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
+203. **কোভিড ১৯ ভাইরাস বাংলাদেশে প্রথম কবে সনাক্ত হয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
    (ক) ২০ ডিসেম্বর, ২০১৯  
    (খ) ১৮ ফেব্রুয়ারি, ২০২০  
    (গ) ৮ মার্চ, ২০২০  
@@ -6442,7 +6370,7 @@
 
    </details>
 
-206. **What is the position of Bangladesh in the financial Privacy Index 2020?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
+204. **What is the position of Bangladesh in the financial Privacy Index 2020?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
    (a) 29^{\text{th}}  
    (b) 37^{\text{th}}  
    (c) 43^{\text{th}}  
@@ -6479,7 +6407,7 @@
 
    </details>
 
-207. **The river Padma enters into Bangladesh through-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+205. **The river Padma enters into Bangladesh through-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) Sylhet  
    (b) Rajshahi  
    (c) Mymensingh  
@@ -6517,7 +6445,7 @@
 
    </details>
 
-208. **The Constitution Drafting Committee of Bangladesh formed in 1972 had-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+206. **The Constitution Drafting Committee of Bangladesh formed in 1972 had-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) 21 members  
    (b) 24 members  
    (c) 31 members  
@@ -6553,7 +6481,7 @@
 
    </details>
 
-209. **Which bank was the first to Introduce dual-currency debit card system in Bangladesh?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+207. **Which bank was the first to Introduce dual-currency debit card system in Bangladesh?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) Mutual Trust Bank  
    (b) City Bank  
    (c) Dutch Bangla Bank  
@@ -6587,7 +6515,7 @@
 
    </details>
 
-210. **The number of tribes lives in the Chattogram Hill Tracts is-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
+208. **The number of tribes lives in the Chattogram Hill Tracts is-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
    (a) 7  
    (b) 9  
    (c) 11  
@@ -6628,7 +6556,7 @@
 
    </details>
 
-211. **প্রধানমন্ত্রী শেখ হাসিনা কোন সনে জাতিসংঘের পরিবেশ বিষয়ে সর্বোচ্চ সম্মাননা 'চ্যাম্পিয়ন অব দ্য আর্থ' খেতাবে ভূষিত হন?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+209. **প্রধানমন্ত্রী শেখ হাসিনা কোন সনে জাতিসংঘের পরিবেশ বিষয়ে সর্বোচ্চ সম্মাননা 'চ্যাম্পিয়ন অব দ্য আর্থ' খেতাবে ভূষিত হন?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) 2017  
    (b) 2015  
    (c) 2018  
@@ -6667,7 +6595,7 @@
 
    </details>
 
-212. **২০২০-২০২১ অর্থবছরের বাজেট বাংলাদেশের কততম বাজেট?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+210. **২০২০-২০২১ অর্থবছরের বাজেট বাংলাদেশের কততম বাজেট?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) ৪৭তম  
    (b) ৪৬তম  
    (c) ৪৯তম  
@@ -6705,7 +6633,7 @@
 
    </details>
 
-213. **বঙ্গবন্ধুর গ্রামটি কোন নদীর তীরে অবস্থিত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+211. **বঙ্গবন্ধুর গ্রামটি কোন নদীর তীরে অবস্থিত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
    (a) মধুমতি  
    (b) কুমার  
    (c) ভৈরব  
@@ -6736,7 +6664,7 @@
 
    </details>
 
-214. **বাংলাদেশে প্রথম করোনা রোগী সনাক্ত হয় কবে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+212. **বাংলাদেশে প্রথম করোনা রোগী সনাক্ত হয় কবে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
    (a) ৬ মার্চ, ২০২০  
    (b) ৭ মার্চ, ২০২০  
    (c) ৮ মার্চ, ২০২০  
@@ -6764,7 +6692,7 @@
 
    </details>
 
-215. **বাংলাদেশের মুক্তিযুদ্ধে অংশগ্রহণকারী নারী মুক্তিযোদ্ধা কতজন?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+213. **বাংলাদেশের মুক্তিযুদ্ধে অংশগ্রহণকারী নারী মুক্তিযোদ্ধা কতজন?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
    (a) ৫৭০ জন  
    (b) ৪৫০ জন  
    (c) ৩০৭ জন  
@@ -6791,7 +6719,7 @@
 
    </details>
 
-216. **SLR stands for-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+214. **SLR stands for-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) Self Leading Restriction  
    (b) Statutory Liquidity Ratio  
    (c) Strict Liquid Ratio  
@@ -6820,7 +6748,7 @@
 
    </details>
 
-217. **When did Bangladesh become a member of the OIC?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+215. **When did Bangladesh become a member of the OIC?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) 1970  
    (b) 1975  
    (c) 1973  
@@ -6853,7 +6781,7 @@
 
    </details>
 
-218. **Bangladesh Bank introduced its e-library on-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+216. **Bangladesh Bank introduced its e-library on-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) 13 May 2012  
    (b) 14 May 2012  
    (c) 14 May 2013  
@@ -6879,7 +6807,7 @@
 
    </details>
 
-219. **কোন সালে Bangladesh এ স্বয়ংক্রিয় Digital IT-Ex service শুরু করে?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
+217. **কোন সালে Bangladesh এ স্বয়ংক্রিয় Digital IT-Ex service শুরু করে?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
    A. 1972  
    B. 1975  
    C. 1981  
@@ -6911,7 +6839,7 @@
 
    </details>
 
-220. **Pundranagar is the previous name of:** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
+218. **Pundranagar is the previous name of:** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
    (a) Comilla  
    (b) Barishal  
    (c) Bogura  
@@ -6944,7 +6872,7 @@
 
    </details>
 
-221. **Answer the following questions (i–x)** *[compact it 522]*  
+219. **Answer the following questions (i–x)** *[compact it 522]*  
    i. Which organization was created as a result of the language movement?  
    ii. UNDP works in different countries and territories to eradicate poverty while protecting the planet. The headquarters of UNDP is located in which country?  
    iii. On 17 November 2015, UNESCO declared International Day for Universal Access to Information. Which day is observed as International Information Day?  
@@ -6978,7 +6906,7 @@
 
    </details>
 
-## International Affairs (158)
+## International Affairs (155)
 
 1. **** *[BREB Assistant Programmer 21.12.2025 bitbox it book 316]*  
    (ক) হাওয়াই দ্বীপপুঞ্জ কোন রাষ্ট্রের অংশ?  
@@ -8482,93 +8410,7 @@
 
    </details>
 
-46. **When will Bangladesh exit from the LDC category?[ বাংলাদেশ কখন LDC ক্যাটাগরি থেকে বের হবে? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 498 (ET: ANZA)]*  
-   (a) 2024  
-   (b) 2025  
-   (c) 2026  
-   (d) 2027
-
-   answer: c — 2026  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 2026.** At the time of this exam (October 2024), Bangladesh was scheduled to leave the Least Developed Country (LDC) group on **24 November 2026**.
-
-   The **LDC** category is a UN list of the world's poorest and weakest economies. Countries on it get special help, such as duty-free market access and cheaper loans. A country *graduates* (leaves the list) when it meets the UN's thresholds on income, human assets and economic vulnerability. Bangladesh first met all three criteria in 2018 and again in 2021. Its graduation was first set for 2024, then moved to 2026 because of the COVID-19 pandemic. **Later update:** the new government asked for more time, and in 2026 the UN deferred Bangladesh's graduation by three years, to **24 November 2029**. So the answer is 2026 as of the exam date, but the current date is 2029.
-
-   **Why the other options are wrong:**
-   - (a) 2024 — the original target, later moved to 2026 because of COVID-19.
-   - (b) 2025 and (d) 2027 — never set as Bangladesh's graduation date.
-
-   **Remember for the exam:**
-   - Three LDC criteria: per-capita income (GNI), Human Assets Index (HAI), Economic Vulnerability Index (EVI).
-   - Bangladesh joined the LDC list in 1975.
-   - Graduation date: 2024 → 2026 (COVID) → 2029 (deferred in 2026).
-   - Body that reviews LDCs: UN Committee for Development Policy (CDP).
-
-   </details>
-
-47. **The documentary film based on the liberation war, ‘Rupali Shoikot’ was directed by— [ মুক্তিযুদ্ধভিত্তিক ডকুমেন্টারি ‘রুপালি সৈকত’ পরিচালনা করেছিলেন? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 498 (ET: ANZA)]*  
-   (a) Alamgir Kabir  
-   (b) Tanvir Mokammel  
-   (c) Zahir Raihan  
-   (d) Tareq Masood
-
-   answer: a — Alamgir Kabir  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Alamgir Kabir.** *Rupali Saikate* ("The Silver Beach", 1979) was written and directed by the Bangladeshi filmmaker Alamgir Kabir.
-
-   Alamgir Kabir was a freedom fighter, journalist and one of the most important directors of Bangladeshi cinema. He is known for serious films about society and the Liberation War, such as **Dhire Bohe Meghna** (1973). *Rupali Saikate* stars Bulbul Ahmed and Jayshree Kabir, and its story is set against the struggle for independence. Note that it is really a **feature film** (a story film with actors), not a documentary, so the question's wording is loose — but the director is still Alamgir Kabir.
-
-   **Why the other options are wrong:**
-   - (b) Tanvir Mokammel — a later director known for Liberation War documentaries and films such as *Nodir Naam Modhumoti*.
-   - (c) Zahir Raihan — made the famous 1971 documentary *Stop Genocide* and the film *Jibon Theke Neya*.
-   - (d) Tareque Masud — made the documentary *Muktir Gaan* and the film *Matir Moina*.
-
-   **Remember for the exam:**
-
-   | Work | Director |
-   |---|---|
-   | *Dhire Bohe Meghna*, *Rupali Saikate* | Alamgir Kabir |
-   | *Stop Genocide*, *Jibon Theke Neya* | Zahir Raihan |
-   | *Muktir Gaan*, *Matir Moina* | Tareque Masud |
-   | *Nodir Naam Modhumoti* | Tanvir Mokammel |
-
-   </details>
-
-48. **The highest densely populated country of the world is— [ বিশ্বের সবচেয়ে ঘনবসতি দেশ কোনটি? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 498 (ET: ANZA)]*  
-   (a) Bangladesh  
-   (b) China  
-   (c) Monaco  
-   (d) Indonesia
-
-   answer: c — Monaco  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Monaco.** Monaco is the most densely populated country in the world, with roughly 18,000–19,000 people per square kilometre.
-
-   *Population density* means how many people live in each square kilometre of land. Monaco is a tiny **city-state** (a country made of one city) on the Mediterranean coast next to France. Its area is only about **2 km²**, yet nearly 39,000 people live there, so the crowding is extreme. Among large countries (not city-states), **Bangladesh** is the most densely populated, which is why many students pick it — but in absolute terms Monaco is far ahead.
-
-   **Why the other options are wrong:**
-   - (a) Bangladesh — the most crowded large country, but its density is much lower than Monaco's.
-   - (b) China — huge population, but also a huge area, so its density is fairly low.
-   - (d) Indonesia — large population spread over many islands; density is much lower.
-
-   **Remember for the exam:**
-   - Most densely populated country: Monaco.
-   - Most densely populated large country: Bangladesh.
-   - Least densely populated country: Mongolia.
-   - Monaco: area ~2 km², capital Monaco, UN member since 1993, second-smallest country after Vatican City.
-
-   </details>
-
-49. **In 2024 Summer Olympics will be hosted in— [ 2024 সালের গ্রীষ্মকালীন অলিম্পিক কোথায় অনুষ্ঠিত হবে? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 498 (ET: ANZA)]*  
+46. **In 2024 Summer Olympics will be hosted in— [ 2024 সালের গ্রীষ্মকালীন অলিম্পিক কোথায় অনুষ্ঠিত হবে? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 498 (ET: ANZA)]*  
    (a) Japan  
    (b) France  
    (c) United Kingdom  
@@ -8602,7 +8444,7 @@
 
    </details>
 
-50. **সাধারণ জ্ঞানঃ** *[Bangladesh Institute of Development Studies (BIDS) Programmer 06.07.2024 bitbox it book 486 (ET: BUET)]*  
+47. **সাধারণ জ্ঞানঃ** *[Bangladesh Institute of Development Studies (BIDS) Programmer 06.07.2024 bitbox it book 486 (ET: BUET)]*  
    i. ওজোন দিবস কত তারিখ?  
    ii. বিশ্ব সাক্ষরতা দিবস কত তারিখ?  
    iii. জার্মানির বর্তমান চ্যান্সেলর এর নাম কি?  
@@ -8635,7 +8477,7 @@
 
    </details>
 
-51. **জাতিসংঘ এর নিরাপত্তা পরিষদের স্থায়ী সদস্য কত?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
+48. **জাতিসংঘ এর নিরাপত্তা পরিষদের স্থায়ী সদস্য কত?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
    ক) ৫  
    খ) ৭  
    গ) ৯  
@@ -8665,7 +8507,7 @@
 
    </details>
 
-52. **উপমহাদেশের কোন বাঙালি প্রথম অস্কার লাভ করে?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
+49. **উপমহাদেশের কোন বাঙালি প্রথম অস্কার লাভ করে?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
    ক) সত্যজিত রায়  
    খ) জহির রায়হান  
    গ) সুকুমার সেন  
@@ -8692,7 +8534,7 @@
 
    </details>
 
-53. **মুক্তিযুদ্ধ কত জন নারী মুক্তিযোদ্ধা বীর প্রতীক খেতাব পায়?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
+50. **মুক্তিযুদ্ধ কত জন নারী মুক্তিযোদ্ধা বীর প্রতীক খেতাব পায়?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
    ক) ১  
    খ) ২  
    গ) ৩  
@@ -8725,7 +8567,7 @@
 
    </details>
 
-54. **Who are the Permanent members of the United Nations Security Council?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+51. **Who are the Permanent members of the United Nations Security Council?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) China, Germany, Russia, United Kingdom, and United States  
    b) China, France, Japan, United Kingdom, and United States  
    c) China, France, Russia, United Kingdom, and United States  
@@ -8755,7 +8597,7 @@
 
    </details>
 
-55. **Who is the writer of "On Liberty"?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+52. **Who is the writer of "On Liberty"?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) Thomas Hobbes  
    b) John Stuart Mill  
    c) Jean-Jacques Rousseau  
@@ -8788,7 +8630,7 @@
 
    </details>
 
-56. **How many members of NATO?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+53. **How many members of NATO?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) 40  
    b) 32  
    c) 30  
@@ -8823,7 +8665,7 @@
 
    </details>
 
-57. **বাংলা ভাষাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছেন -** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 405 (ET: ANZA)]*  
+54. **বাংলা ভাষাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছেন -** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 405 (ET: ANZA)]*  
    ক. লাইবেরিয়া  
    খ. নামিবিয়া  
    গ. ভুটান  
@@ -8851,7 +8693,7 @@
 
    </details>
 
-58. **বাংলা ভাষাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
+55. **বাংলা ভাষাকে অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি দিয়েছে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. লাইবেরিয়া  
    খ. নামিবিয়া  
    গ. ভূটান  
@@ -8879,7 +8721,7 @@
 
    </details>
 
-59. **ভূমধ্যসাগরকে লোহিত সাগরের সাথে যুক্ত করেছে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+56. **ভূমধ্যসাগরকে লোহিত সাগরের সাথে যুক্ত করেছে-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. পানামা খাল  
    খ. সুয়েজ খাল  
    গ. বেরিং প্রণালি  
@@ -8910,7 +8752,7 @@
 
    </details>
 
-60. **জাতিসংঘের দাপ্তরিক ভাষা নয় কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+57. **জাতিসংঘের দাপ্তরিক ভাষা নয় কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. রুশ  
    খ. ফরাসি  
    গ. পর্তুগিজ  
@@ -8942,7 +8784,7 @@
 
    </details>
 
-61. **সর্বশেষ বিশ্বশান্তি সূচকে শীর্ষ দেশ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+58. **সর্বশেষ বিশ্বশান্তি সূচকে শীর্ষ দেশ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. ডেনমার্ক  
    খ. ফিনল্যান্ড  
    গ. নরওয়ে  
@@ -8975,7 +8817,7 @@
 
    </details>
 
-62. **মার্কিন যুক্তরাষ্ট্রের কোন প্রেসিডেন্ট ১২ বছর ক্ষমতায় ছিলেন?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 6 (ET: BUET)]*  
+59. **মার্কিন যুক্তরাষ্ট্রের কোন প্রেসিডেন্ট ১২ বছর ক্ষমতায় ছিলেন?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 6 (ET: BUET)]*  
    ক. ফ্রাঙ্কলিন ডি রুজভেল্ট  
    খ. থিওডোর রুজভেল্ট  
    গ. উড্রো উইলসন  
@@ -9004,7 +8846,7 @@
 
    </details>
 
-63. **Who is the name current China President?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 28 (ET: BUET)]*  
+60. **Who is the name current China President?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 28 (ET: BUET)]*  
    (a) Xi Jinping  
    (b) Moon Jae-in  
    (c) Yoshihide Suga  
@@ -9033,7 +8875,7 @@
 
    </details>
 
-64. **What is the name of capital city of Ukraine?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 28 (ET: BUET)]*  
+61. **What is the name of capital city of Ukraine?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 28 (ET: BUET)]*  
    (a) Kyiv  
    (b) Moscow  
    (c) Paris  
@@ -9064,7 +8906,7 @@
 
    </details>
 
-65. **Which is the name of Sri Lanka currency?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 28 (ET: BUET)]*  
+62. **Which is the name of Sri Lanka currency?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 28 (ET: BUET)]*  
    (a) Rufiyaa  
    (b) Sri Lankan rupee  
    (c) Rupee  
@@ -9097,7 +8939,7 @@
 
    </details>
 
-66. **Who is the CEO of Tesla company?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+63. **Who is the CEO of Tesla company?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
    (a) Tim Cook  
    (b) Elon Musk  
    (c) Sundar Pichai  
@@ -9128,7 +8970,7 @@
 
    </details>
 
-67. **Who is not space Agency?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+64. **Who is not space Agency?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) JAXA  
    (b) SPACE  
    (c) CSA  
@@ -9163,7 +9005,7 @@
 
    </details>
 
-68. **The Summer Olympic 2024 held on ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+65. **The Summer Olympic 2024 held on ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) Paris  
    (b) Los Angeles  
    (c) Rio de Janeiro  
@@ -9195,7 +9037,7 @@
 
    </details>
 
-69. **What's was the central place of recent Egyptian Protest?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
+66. **What's was the central place of recent Egyptian Protest?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
    (a) Azadi Square  
    (b) Tahrir Square  
    (c) Taqdeer Square  
@@ -9226,7 +9068,7 @@
 
    </details>
 
-70. **তুরস্ক ও সিরিয়ায় ভূমিকম্পের মাত্রা কত?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
+67. **তুরস্ক ও সিরিয়ায় ভূমিকম্পের মাত্রা কত?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
    **Ans:** ৭.৮
 
    <details>
@@ -9247,7 +9089,7 @@
 
    </details>
 
-71. **Which country is known as the 'Rainbow nation'?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
+68. **Which country is known as the 'Rainbow nation'?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
    (a) Chaina  
    (b) South Korea  
    (c) Japan  
@@ -9276,7 +9118,7 @@
 
    </details>
 
-72. **Which is the third largest economic country?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
+69. **Which is the third largest economic country?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
    (a) United States  
    (b) Japan  
    (c) Chaina  
@@ -9309,7 +9151,7 @@
 
    </details>
 
-73. **The lead character in the film 'The Bandit Queen' has been played by –** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
+70. **The lead character in the film 'The Bandit Queen' has been played by –** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
    (a) Rupa Ganguly  
    (b) Seema Biswas  
    (c) Pratiba Sinha  
@@ -9335,7 +9177,7 @@
 
    </details>
 
-74. **World environment day is celebrated on ______ of every year.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
+71. **World environment day is celebrated on ______ of every year.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
    (a) 5^{\text{th}} June  
    (b) 6^{\text{th}} June  
    (c) 2^{\text{nd}} June  
@@ -9364,7 +9206,7 @@
 
    </details>
 
-75. **OPEC থেকে কোন দেশ নিজেকে প্রত্যাহার করে নেয়?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
+72. **OPEC থেকে কোন দেশ নিজেকে প্রত্যাহার করে নেয়?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
    a) নাইজেরিয়া  
    b) লিবিয়া  
    c) ভেনিজুয়েলা  
@@ -9390,7 +9232,7 @@
 
    </details>
 
-76. **ইসলামি সংস্থা ওআইসি এর সদর দপ্তর কোথায়?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+73. **ইসলামি সংস্থা ওআইসি এর সদর দপ্তর কোথায়?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** জেদ্দায়
 
    <details>
@@ -9411,7 +9253,7 @@
 
    </details>
 
-77. **পারস্য উপসাগরের আঞ্চলিক জোটের নাম কি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+74. **পারস্য উপসাগরের আঞ্চলিক জোটের নাম কি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** জিসিসি
 
    <details>
@@ -9436,7 +9278,7 @@
 
    </details>
 
-78. **ট্রাফালগার স্কয়ার কোথায় অবস্থিত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+75. **ট্রাফালগার স্কয়ার কোথায় অবস্থিত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** লন্ডন
 
    <details>
@@ -9458,7 +9300,7 @@
 
    </details>
 
-79. **What is the name of Russian foreign minister?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
+76. **What is the name of Russian foreign minister?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
    (a) Sergey Lavrov  
    (b) Ivar Igor  
    (c) Sergei Shoigu  
@@ -9491,7 +9333,7 @@
 
    </details>
 
-80. **NATO কোন বছর প্রতিষ্ঠিত হয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+77. **NATO কোন বছর প্রতিষ্ঠিত হয়?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) ১৯৪৯  
    (খ) ১৯৫৪  
    (গ) ১৯৫৫  
@@ -9520,7 +9362,7 @@
 
    </details>
 
-81. **কোন দেশটির ভেটো ক্ষমতা নেই?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+78. **কোন দেশটির ভেটো ক্ষমতা নেই?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) যুক্তরাষ্ট্র  
    (খ) যুক্তরাজ্য  
    (গ) রাশিয়া  
@@ -9551,7 +9393,7 @@
 
    </details>
 
-82. **কোন দেশটি Group of Seven (G-7) এর সদস্য নয়?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+79. **কোন দেশটি Group of Seven (G-7) এর সদস্য নয়?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) কানাডা  
    (খ) ইতালি  
    (গ) সুইডেন  
@@ -9580,7 +9422,7 @@
 
    </details>
 
-83. **এশীয় উন্নয়ন ব্যাংক এর সদর দপ্তর কোথায়?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+80. **এশীয় উন্নয়ন ব্যাংক এর সদর দপ্তর কোথায়?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) হংকং  
    (খ) সিঙ্গাপুর  
    (গ) ম্যানিলা  
@@ -9613,7 +9455,7 @@
 
    </details>
 
-84. **জনসংখ্যার ভিত্তিতে সবচেয়ে বড় মুসলিম দেশ কোনটি?** *[BPSC Instructor 31.10.2022 compact it 70 (ET: N/A)]*  
+81. **জনসংখ্যার ভিত্তিতে সবচেয়ে বড় মুসলিম দেশ কোনটি?** *[BPSC Instructor 31.10.2022 compact it 70 (ET: N/A)]*  
    (ক) বাংলাদেশ  
    (খ) ইন্দোনেশিয়া  
    (গ) মালয়েশিয়া  
@@ -9641,7 +9483,7 @@
 
    </details>
 
-85. **ভারতের কোন রাজ্য Seven Sisters এর অন্তর্ভুক্ত নয়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+82. **ভারতের কোন রাজ্য Seven Sisters এর অন্তর্ভুক্ত নয়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) হিমাচল  
    (খ) অরুণাচল  
    (গ) নাগাল্যান্ড  
@@ -9668,7 +9510,7 @@
 
    </details>
 
-86. **CIRDAP এর সদর দপ্তর কোথায় অবস্থিত?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+83. **CIRDAP এর সদর দপ্তর কোথায় অবস্থিত?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) ব্যাংকক  
    (খ) রাওয়ালপিন্ডি  
    (গ) ঢাকা  
@@ -9696,7 +9538,7 @@
 
    </details>
 
-87. **মানব উন্নয়ন সূচক (HDI) কোন সংস্থা প্রকাশ করে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+84. **মানব উন্নয়ন সূচক (HDI) কোন সংস্থা প্রকাশ করে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) UNDP  
    (খ) ILO  
    (গ) UNEPA  
@@ -9727,7 +9569,7 @@
 
    </details>
 
-88. **পৃথিবীর সর্বাপেক্ষা জ্বালানি তেল উৎপাদনকারী দেশ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+85. **পৃথিবীর সর্বাপেক্ষা জ্বালানি তেল উৎপাদনকারী দেশ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) সৌদি আরব  
    (খ) যুক্তরাষ্ট্র  
    (গ) সংযুক্ত আরব আমিরাত  
@@ -9756,7 +9598,7 @@
 
    </details>
 
-89. **জাতিসংঘের কোন অঙ্গ সংস্থা কোনো দেশের LDC থেকে Developing Country এবং Developing Country থেকে Developed Country এর বিষয়টি নির্ধারণ করে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+86. **জাতিসংঘের কোন অঙ্গ সংস্থা কোনো দেশের LDC থেকে Developing Country এবং Developing Country থেকে Developed Country এর বিষয়টি নির্ধারণ করে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) সাধারণ পরিষদ  
    (খ) নিরাপত্তা পরিষদ  
    (গ) জাতিসংঘ  
@@ -9783,7 +9625,7 @@
 
    </details>
 
-90. **ফ্রান্সের সম্রাট নেপোলিয়ান মারা যান কোথায়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+87. **ফ্রান্সের সম্রাট নেপোলিয়ান মারা যান কোথায়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) ওয়াটার লু-তে  
    (খ) ভার্সাইন নগরীতে  
    (গ) সেন্ট হেলেনা দ্বীপে  
@@ -9815,7 +9657,7 @@
 
    </details>
 
-91. **গুড ফ্রাইডে চুক্তি কোন দেশের শান্তির জন্য হয়েছিল?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
+88. **গুড ফ্রাইডে চুক্তি কোন দেশের শান্তির জন্য হয়েছিল?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
    (ক) ডেনমার্ক  
    (খ) নরওয়ে  
    (গ) আয়ারল্যান্ড  
@@ -9842,7 +9684,7 @@
 
    </details>
 
-92. **গ্রীনল্যান্ড কোন দেশ দ্বারা শাসিত অথবা নিয়ন্ত্রিত?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
+89. **গ্রীনল্যান্ড কোন দেশ দ্বারা শাসিত অথবা নিয়ন্ত্রিত?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
    (ক) যুক্তরাষ্ট্র  
    (খ) যুক্তরাজ্য  
    (গ) ডেনমার্ক  
@@ -9869,7 +9711,7 @@
 
    </details>
 
-93. **Which country has Bengali as official language in Africa?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)], [BCPCL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+90. **Which country has Bengali as official language in Africa?** *[BCPCL Assistant Engineer 07/01/2022 compact it 74 (ET: N/A)], [BCPCL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
    (a) South Africa  
    (b) Sierra leone  
    (c) Ghana  
@@ -9898,7 +9740,7 @@
 
    </details>
 
-94. **ন্যাশনাল কংগ্রেস কত সালে গঠিত হয়?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+91. **ন্যাশনাল কংগ্রেস কত সালে গঠিত হয়?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** ১৮৮৫ সালে
 
    <details>
@@ -9920,7 +9762,7 @@
 
    </details>
 
-95. **World Trade Organization (WTO)- এর সদর দপ্তর কোথায় অবস্থিত?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+92. **World Trade Organization (WTO)- এর সদর দপ্তর কোথায় অবস্থিত?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** জেনেভা
 
    <details>
@@ -9938,7 +9780,7 @@
 
    </details>
 
-96. **দক্ষিণ এশিয়ার দীর্ঘতম টাওয়ার কোথায় অবস্থিত? **Ans: কলম্বো**** *[EGCB Assistant Engineer (ICT) 2022 compact it 71 (ET: BUET)]*
+93. **দক্ষিণ এশিয়ার দীর্ঘতম টাওয়ার কোথায় অবস্থিত? **Ans: কলম্বো**** *[EGCB Assistant Engineer (ICT) 2022 compact it 71 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -9954,7 +9796,7 @@
 
    </details>
 
-97. **International Day for Total Elimination of Nuclear Weapons 2022? **Ans: ২৬ সেপ্টেম্বর**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+94. **International Day for Total Elimination of Nuclear Weapons 2022? **Ans: ২৬ সেপ্টেম্বর**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -9974,7 +9816,7 @@
 
    </details>
 
-98. **আন্তর্জাতিক ট্রান্সলেশন দিবসের থিম কি? **Ans: A world without Barriers**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+95. **আন্তর্জাতিক ট্রান্সলেশন দিবসের থিম কি? **Ans: A world without Barriers**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -9991,7 +9833,7 @@
 
    </details>
 
-99. **নোবেল পুরস্কার ২০২২, সাহিত্যে নোবেল কে পেয়েছেন **Ans: এনি আরনেল**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+96. **নোবেল পুরস্কার ২০২২, সাহিত্যে নোবেল কে পেয়েছেন **Ans: এনি আরনেল**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -10010,7 +9852,7 @@
 
    </details>
 
-100. **MoTiV কোন দেশের প্রতিষ্ঠান?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+97. **MoTiV কোন দেশের প্রতিষ্ঠান?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: উগান্ডা
 
    <details>
@@ -10027,7 +9869,7 @@
 
    </details>
 
-101. **SDG এর Goal কয়টি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+98. **SDG এর Goal কয়টি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: ১৭ টি
 
    <details>
@@ -10050,7 +9892,7 @@
 
    </details>
 
-102. **প্লেগ মহামারী/ব্ল্যাক ডেথ শুরু হয় কোথায়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+99. **প্লেগ মহামারী/ব্ল্যাক ডেথ শুরু হয় কোথায়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) স্পেন  
    (খ) ফ্রান্স  
    (গ) ইতালী  
@@ -10077,7 +9919,7 @@
 
    </details>
 
-103. **বর্তমান বিশ্বের কোন দেশটির সংবিধানকে "শান্তি সংবিধান" বলা হয়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+100. **বর্তমান বিশ্বের কোন দেশটির সংবিধানকে "শান্তি সংবিধান" বলা হয়?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
    (ক) সুইজারল্যান্ড  
    (খ) সুইডেন  
    (গ) জার্মান  
@@ -10105,7 +9947,7 @@
 
    </details>
 
-104. **বিশ্বে প্রথম দেশ হিসেবে করোনা গণটিকা প্রদান কার্যক্রম শুরু করে কোন দেশ?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+101. **বিশ্বে প্রথম দেশ হিসেবে করোনা গণটিকা প্রদান কার্যক্রম শুরু করে কোন দেশ?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
    (ক) যুক্তরাজ্য  
    (খ) যুক্তরাষ্ট্র  
    (গ) জার্মানী  
@@ -10131,7 +9973,7 @@
 
    </details>
 
-105. **জনসংখ্যা বৃদ্ধির হার সর্বনিম্ন কোন দেশ?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+102. **জনসংখ্যা বৃদ্ধির হার সর্বনিম্ন কোন দেশ?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
    (ক) বুলগেরিয়া  
    (খ) সোমালিয়া  
    (গ) লাটভিয়া  
@@ -10166,7 +10008,7 @@
 
    </details>
 
-106. **এলিসি প্রাসাদ কোন দেশের প্রেসিডেন্টের বাসভবন?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
+103. **এলিসি প্রাসাদ কোন দেশের প্রেসিডেন্টের বাসভবন?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
    (ক) রাশিয়া  
    (খ) ফ্রান্স  
    (গ) বলিভিয়া  
@@ -10197,7 +10039,7 @@
 
    </details>
 
-107. **ওয়াটার লু কোথায় অবস্থিত?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+104. **ওয়াটার লু কোথায় অবস্থিত?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) বেলজিয়াম  
    (খ) ইংল্যান্ড  
    (গ) ইতালী  
@@ -10224,7 +10066,7 @@
 
    </details>
 
-108. **জাপান ও রাশিয়ার মধ্যকার বিরোধপূর্ণ দ্বীপটির নাম কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+105. **জাপান ও রাশিয়ার মধ্যকার বিরোধপূর্ণ দ্বীপটির নাম কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) কুরিল দ্বীপপুঞ্জ  
    (খ) গ্রেট বেরিয়ার দ্বীপ  
    (গ) মার্শাল দ্বীপ  
@@ -10257,7 +10099,7 @@
 
    </details>
 
-109. **"Impossible is a word to be found in a fools dictionary" উক্তিটি কার?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+106. **"Impossible is a word to be found in a fools dictionary" উক্তিটি কার?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) Plato  
    (খ) Nepoleon  
    (গ) Che Guevara  
@@ -10283,7 +10125,7 @@
 
    </details>
 
-110. **মহেঞ্জোদারো কোন সভ্যতার অন্তর্ভুক্ত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)]*  
+107. **মহেঞ্জোদারো কোন সভ্যতার অন্তর্ভুক্ত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)]*  
    (ক) রোমান  
    (খ) সিন্ধু  
    (গ) গ্রিক  
@@ -10316,7 +10158,7 @@
 
    </details>
 
-111. **হরপ্পা মহেনজোদারো কোন সভ্যতার অন্তর্ভুক্ত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+108. **হরপ্পা মহেনজোদারো কোন সভ্যতার অন্তর্ভুক্ত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) রোমান  
    (খ) সিন্ধু  
    (গ) গ্রিক  
@@ -10347,7 +10189,7 @@
 
    </details>
 
-112. **ISO কিসের সাথে সম্পর্কিত?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+109. **ISO কিসের সাথে সম্পর্কিত?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) অ্যাপল  
    (খ) এনড্রয়েড  
    (গ) নোকিয়া  
@@ -10378,7 +10220,7 @@
 
    </details>
 
-113. **জাতিসংঘের কোন সংস্থাটি রিফিউজি নিয়ে কাজ করে?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+110. **জাতিসংঘের কোন সংস্থাটি রিফিউজি নিয়ে কাজ করে?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) WHO  
    (খ) UNDP  
    (গ) UNHCR  
@@ -10408,7 +10250,7 @@
 
    </details>
 
-114. **Nassau is the capital city of–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+111. **Nassau is the capital city of–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) The Bahamas  
    b) The Nicobar Islands  
    c) Madagascar  
@@ -10437,7 +10279,7 @@
 
    </details>
 
-115. **Which country gave the 'Statue of Liberty to the United States of America as a gift?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+112. **Which country gave the 'Statue of Liberty to the United States of America as a gift?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) France  
    b) Great Britain  
    c) Germany  
@@ -10468,7 +10310,7 @@
 
    </details>
 
-116. **When is the ‘International Day of the Victims of Enforced Disappearances’ observed?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+113. **When is the ‘International Day of the Victims of Enforced Disappearances’ observed?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) August 15  
    b) August 30  
    c) September 15  
@@ -10492,7 +10334,7 @@
 
    </details>
 
-117. **Which countries are jointly called the 'Golden Crescent'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
+114. **Which countries are jointly called the 'Golden Crescent'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 134 (ET: N/A)]*  
    a) Afghanistan, Iran and Pakistan  
    b) Afghanistan, India and Pakistan  
    c) Iraq, Lebanon and Syria  
@@ -10520,7 +10362,7 @@
 
    </details>
 
-118. **Who is the new secretary General of BIMSTEC?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+115. **Who is the new secretary General of BIMSTEC?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. Saroj Chavanaviraj (Thailand)  
    b. Summit Nakandala (Sri Lanka)  
    c. M. Shohidul Islam (Bangladesh)  
@@ -10547,7 +10389,7 @@
 
    </details>
 
-119. **Who is the writer of the book named A Promise Land?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+116. **Who is the writer of the book named A Promise Land?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. Joe Biden  
    b. Donald Trump  
    c. Bill Clinton  
@@ -10574,7 +10416,7 @@
 
    </details>
 
-120. **According to the ‘Sustainable Development goals (SFG) Index 2020’ Bangladesh has been ranked ________** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+117. **According to the ‘Sustainable Development goals (SFG) Index 2020’ Bangladesh has been ranked ________** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. 153th  
    b. 109th  
    c. 104th  
@@ -10604,7 +10446,7 @@
 
    </details>
 
-121. **Which word is named as “Word of the year 2020” in Cambridge Dictionary?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+118. **Which word is named as “Word of the year 2020” in Cambridge Dictionary?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. Lockdown  
    b. Quaranitine  
    c. Pandemic  
@@ -10633,7 +10475,7 @@
 
    </details>
 
-122. **Which of the following is the Scandinavian Country?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+119. **Which of the following is the Scandinavian Country?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. Norway  
    b. Sweden  
    c. Netherland  
@@ -10662,7 +10504,7 @@
 
    </details>
 
-123. **Where did Leandso dis Vind draw his farmers from “The Last Supper”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+120. **Where did Leandso dis Vind draw his farmers from “The Last Supper”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. Rome  
    b. Milan  
    c. Venice  
@@ -10690,7 +10532,7 @@
 
    </details>
 
-124. **Which of the SDG google speaks about women empowerment?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+121. **Which of the SDG google speaks about women empowerment?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. SDG 5  
    b. SDG 3  
    c. SDG 9  
@@ -10722,7 +10564,7 @@
 
    </details>
 
-125. **What was the theme for the 6th BRICS-Youth summit 2020?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
+122. **What was the theme for the 6th BRICS-Youth summit 2020?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -10742,7 +10584,7 @@
 
    </details>
 
-126. **স্টিফেন হকিং একজন-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+123. **স্টিফেন হকিং একজন-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) দার্শনিক  
    b) পদার্থবিদ  
    c) কবি  
@@ -10773,7 +10615,7 @@
 
    </details>
 
-127. **চীনের জিনজিয়াং প্রদেশে বসবাসকারী প্রধান মুসলিম সম্প্রদায়ের নাম কি?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+124. **চীনের জিনজিয়াং প্রদেশে বসবাসকারী প্রধান মুসলিম সম্প্রদায়ের নাম কি?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) তুর্কমেন  
    b) উইঘুর  
    c) কাজখ  
@@ -10800,7 +10642,7 @@
 
    </details>
 
-128. **বিশ্বব্যাংক সংশ্লিষ্ট কোন সংস্থাটি স্বল্প আয়ের উন্নয়নশীল দেশে বেসরকারি খাতে আর্থিক সহায়তা ও উপদেশ দিয়ে থাকে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+125. **বিশ্বব্যাংক সংশ্লিষ্ট কোন সংস্থাটি স্বল্প আয়ের উন্নয়নশীল দেশে বেসরকারি খাতে আর্থিক সহায়তা ও উপদেশ দিয়ে থাকে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) IBRD  
    b) MIGA  
    c) IFC  
@@ -10831,7 +10673,7 @@
 
    </details>
 
-129. **সামন্তবাদ কোন ইউরোপীয় দেশে প্রথম সূত্রপাত হয়?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+126. **সামন্তবাদ কোন ইউরোপীয় দেশে প্রথম সূত্রপাত হয়?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
    (a) ইতালি  
    (b) ইংল্যান্ড  
    (c) ফ্রান্স  
@@ -10856,7 +10698,7 @@
 
    </details>
 
-130. **ধরিত্রী সম্মেলন কোথায় অনুষ্ঠিত হয়?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+127. **ধরিত্রী সম্মেলন কোথায় অনুষ্ঠিত হয়?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
    (a) আফ্রিকার জোহানেসবার্গ  
    (b) ব্রাজিলের রিওডিজেনিরোতে  
    (c) ইতালির রোমে  
@@ -10886,7 +10728,7 @@
 
    </details>
 
-131. **'কালাপানি' কোন দুই রাষ্ট্রের মধ্যে অমীমাংসিত ভূখণ্ড?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+128. **'কালাপানি' কোন দুই রাষ্ট্রের মধ্যে অমীমাংসিত ভূখণ্ড?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) ভারত ও নেপাল  
    (b) পাকিস্তান ও চীন  
    (c) ভূটান ও ভারত  
@@ -10911,7 +10753,7 @@
 
    </details>
 
-132. **Black Monday is related to -** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+129. **Black Monday is related to -** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) Stock market  
    (b) Bank  
    (c) Income tax  
@@ -10935,7 +10777,7 @@
 
    </details>
 
-133. **Which of the following countries is the latest member of the United Nations?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+130. **Which of the following countries is the latest member of the United Nations?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) Ethiopia  
    (b) Sierra Leone  
    (c) Andorra  
@@ -10965,7 +10807,7 @@
 
    </details>
 
-134. **Which country is called "Thunderbolt of Asia"?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+131. **Which country is called "Thunderbolt of Asia"?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) Nepal  
    (b) Sri Lanka  
    (c) Bhutan  
@@ -10991,7 +10833,7 @@
 
    </details>
 
-135. **The name of the parliament of USA is?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
+132. **The name of the parliament of USA is?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
    a) Congress  
    b) House of Commons  
    c) White House  
@@ -11020,7 +10862,7 @@
 
    </details>
 
-136. **Which of the following organization is concerned for the climate change?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
+133. **Which of the following organization is concerned for the climate change?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
    a) OIC  
    b) MIGA  
    c) IPCC  
@@ -11050,7 +10892,7 @@
 
    </details>
 
-137. **The owner of the Greenland is?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
+134. **The owner of the Greenland is?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
    a) Denmark  
    b) Netherlands  
    c) Japan  
@@ -11079,7 +10921,7 @@
 
    </details>
 
-138. **Theme of AIDS day of 2021 is?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
+135. **Theme of AIDS day of 2021 is?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 138 (ET: BUET)]*  
    a) "End Inequalities, End AIDS"  
    b) "Global solidarity, resilient HIV services."  
    c) Communities Make the Difference  
@@ -11104,7 +10946,7 @@
 
    </details>
 
-139. **Who was the director of the film “Let there be Light”?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+136. **Who was the director of the film “Let there be Light”?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. Zahir Raihan  
    খ. Amjad Hossain  
    গ. Khan Ataur Rohman  
@@ -11136,7 +10978,7 @@
 
    </details>
 
-140. **Which country first gave recognition to Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+137. **Which country first gave recognition to Bangladesh?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. India  
    খ. Russia  
    গ. Bhutan  
@@ -11163,7 +11005,7 @@
 
    </details>
 
-141. **Omicron, the new variant of COVID-19 is originated from;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+138. **Omicron, the new variant of COVID-19 is originated from;** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. China  
    খ. UK  
    গ. America  
@@ -11196,7 +11038,7 @@
 
    </details>
 
-142. **Country participated as "Observer"in "Victory Day Parade 2021";** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
+139. **Country participated as "Observer"in "Victory Day Parade 2021";** *[BREB Assistant Enforcement Coordinator 2021 compact it 140 (ET: N/A)]*  
    ক. USA  
    খ. Russia  
    গ. India  
@@ -11226,7 +11068,7 @@
 
    </details>
 
-143. **The Nobel Laureate Adbulrazak Gurnah is from;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+140. **The Nobel Laureate Adbulrazak Gurnah is from;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Turkey  
    খ. Malaysia  
    গ. Indonesia  
@@ -11253,7 +11095,7 @@
 
    </details>
 
-144. **২০২০ সালে শান্তিতে নোবেল পুরস্কার লাভ করে?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+141. **২০২০ সালে শান্তিতে নোবেল পুরস্কার লাভ করে?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
    (ক) ইউনেস্কো  
    (খ) বিশ্ব খাদ্য কর্মসূচি  
    (গ) ইউনিসেফ  
@@ -11285,7 +11127,7 @@
 
    </details>
 
-145. **বিশ্বস্বাস্থ্য সংস্থার (WHO) সদর দপ্তর কোথায়?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+142. **বিশ্বস্বাস্থ্য সংস্থার (WHO) সদর দপ্তর কোথায়?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (ক) রোম  
    (খ) প্যারিস  
    (গ) হেগ  
@@ -11320,7 +11162,7 @@
 
    </details>
 
-146. **রাখাইনের পূর্ব নাম কী?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+143. **রাখাইনের পূর্ব নাম কী?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (ক) রেঙ্গুন  
    (খ) আরাকান  
    (গ) কাচিন  
@@ -11353,7 +11195,7 @@
 
    </details>
 
-147. **Which one of the following is not an official language of United Nations?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
+144. **Which one of the following is not an official language of United Nations?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)]*  
    (a) Arabic  
    (b) Chinese  
    (c) Portuguese  
@@ -11563,7 +11405,7 @@
 
    </details>
 
-148. **How many countries are members of Commonwealth?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+145. **How many countries are members of Commonwealth?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) 47  
    (b) 51  
    (c) 54  
@@ -11592,7 +11434,7 @@
 
    </details>
 
-149. **What is the position of Bangladesh in the Financial Privacy Index 2020?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+146. **What is the position of Bangladesh in the Financial Privacy Index 2020?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) $29^{th}$  
    (b) $37^{th}$  
    (c) $43^{rd}$  
@@ -11617,7 +11459,7 @@
 
    </details>
 
-150. **The headquarter of World Economic Forum is situated in-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+147. **The headquarter of World Economic Forum is situated in-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) Cologny  
    (b) Geneva  
    (c) Davos  
@@ -11646,7 +11488,7 @@
 
    </details>
 
-151. **The term of a non-permanent member of the UN security council is-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+148. **The term of a non-permanent member of the UN security council is-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) 2 years  
    (b) 3 years  
    (c) 5 years  
@@ -11678,7 +11520,7 @@
 
    </details>
 
-152. **Which one of the following is not an official language of the United Nations?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
+149. **Which one of the following is not an official language of the United Nations?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
    (a) Arabic  
    (b) Chinese  
    (c) Portuguese  
@@ -11708,7 +11550,7 @@
 
    </details>
 
-153. **প্রতিবছর বিশ্ব তামাকমুক্ত দিবস পালিত হয় কোন তারিখে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+150. **প্রতিবছর বিশ্ব তামাকমুক্ত দিবস পালিত হয় কোন তারিখে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) ৩০ এপ্রিল  
    (b) ৩০ জুন  
    (c) ৩১ মে  
@@ -11740,7 +11582,7 @@
 
    </details>
 
-154. **'জোংখা' কোন দেশের ভাষা?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+151. **'জোংখা' কোন দেশের ভাষা?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) ভুটান  
    (b) সুদান  
    (c) কেনিয়া  
@@ -11774,7 +11616,7 @@
 
    </details>
 
-155. **করোনা ভাইরাস নিয়ে তথ্য গোপন করার অভিযোগ এনে যুক্তরাষ্ট্রের কোন অঙ্গরাজ্য চীনের বিরুদ্ধে মামলা করেছে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+152. **করোনা ভাইরাস নিয়ে তথ্য গোপন করার অভিযোগ এনে যুক্তরাষ্ট্রের কোন অঙ্গরাজ্য চীনের বিরুদ্ধে মামলা করেছে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
    (a) মিসৌরি  
    (b) নিউইয়র্ক  
    (c) ক্যালিফোর্নিয়া  
@@ -11798,7 +11640,7 @@
 
    </details>
 
-156. **'লিটল বাংলাদেশ' এর অবস্থান কোথায়?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
+153. **'লিটল বাংলাদেশ' এর অবস্থান কোথায়?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 962]*  
    (a) লস এঞ্জেলস  
    (b) পূর্ব লন্ডন  
    (c) জাঞ্জিবার  
@@ -11824,7 +11666,7 @@
 
    </details>
 
-157. **Which one is not a part of the World Bank Group?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
+154. **Which one is not a part of the World Bank Group?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
    (a) IFC  
    (b) IDA  
    (c) IMF  
@@ -11856,7 +11698,7 @@
 
    </details>
 
-158. **World Literacy Day is observed on-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+155. **World Literacy Day is observed on-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) September 18  
    (b) September 8  
    (c) October 8  
@@ -15128,7 +14970,35 @@
 
    </details>
 
-3. **চট্টগ্রামের হালদা নদী কিসের জন্য বিখ্যাত?** *[CAAB Assistant Programmer 03-12-26]*  
+3. **The highest densely populated country of the world is –** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 498 (ET: ANZA)]*  
+   (a) Bangladesh  
+   (b) China  
+   (c) Monaco  
+   (d) Indonesia
+
+   answer: c — Monaco  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Monaco.** Monaco has the highest population density of any country in the world.
+
+   *Population density* means how many people live on each square kilometre of land. Monaco is a tiny city-state on the Mediterranean coast next to France. Its area is only about 2 square kilometres, but tens of thousands of people live there. Different sources give between about 18,000 and 26,000 people per square kilometre, depending on the year and the population count used, but every source puts Monaco first. Singapore and Macau come next.
+
+   **Why the other options are wrong:**
+   - **(a) Bangladesh** – the most densely populated *large* country (when city-states and very small countries are left out), but its density is far below Monaco's.
+   - **(b) China** – the country with a very large population, but it is spread over a huge area, so its density is much lower.
+   - **(d) Indonesia** – also a populous country, but with moderate density.
+
+   **Remember for the exam:**
+   - Highest population density (any country): **Monaco**; next come Singapore and Macau.
+   - Most densely populated large country: **Bangladesh**.
+   - Population density = total population ÷ land area.
+   - Monaco is also the second-smallest country in the world by area, after Vatican City.
+
+   </details>
+
+4. **চট্টগ্রামের হালদা নদী কিসের জন্য বিখ্যাত?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) নদীবন্দর  
    খ) মৎস্য প্রজনন  
    গ) ইলিশ মাছ  
@@ -15155,7 +15025,7 @@
 
    </details>
 
-4. **Which is the deepest lake in the world?** *[Assistant Maintenance Engineer 28-11-2026]*  
+5. **Which is the deepest lake in the world?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Lake Baikal  
    B) Lake Tanganyika  
    C) Lake Malawi  
@@ -15186,7 +15056,7 @@
 
    </details>
 
-5. **নিচের কোনটিকে পৃথিবীর ফুসফুস বলা হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+6. **নিচের কোনটিকে পৃথিবীর ফুসফুস বলা হয়?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) সুন্দরবন  
     খ) আমাজন রেইন ফরেস্ট  
     গ) বোরিয়াল বন  
@@ -15215,7 +15085,7 @@
 
    </details>
 
-6. **আয়তনে দক্ষিণ আমেরিকার বৃহত্তম দেশ কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+7. **আয়তনে দক্ষিণ আমেরিকার বৃহত্তম দেশ কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) আর্জেন্টিনা  
     খ) ব্রাজিল  
     গ) পেরু  
@@ -15246,7 +15116,7 @@
 
    </details>
 
-7. **Which strait separates the continents of Africa and Europe?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+8. **Which strait separates the continents of Africa and Europe?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
    ক. Strait of Malacca  
    খ. Strait of Gibraltar  
    গ. Bering Strait  
@@ -15278,7 +15148,7 @@
 
    </details>
 
-8. **Which connect the two Sea in Suez Canal?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+9. **Which connect the two Sea in Suez Canal?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
    (a) Arabian Sea and Mediterranean Sea  
    (b) Mediterranean Sea and Red Sea  
    (c) Persian Gulf and Black Sea  
@@ -15308,34 +15178,6 @@
 
    - The Suez Canal separates **Asia** (Sinai side) from **Africa**.
    - Egypt nationalised the Suez Canal in 1956 under President Nasser.
-
-   </details>
-
-9. **The highest densely populated country of the world is –** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
-   (a) Bangladesh  
-   (b) China  
-   (c) Monaco  
-   (d) Indonesia
-
-   answer: c — Monaco  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Monaco.** Monaco has the highest population density of any country in the world.
-
-   *Population density* means how many people live on each square kilometre of land. Monaco is a tiny city-state on the Mediterranean coast next to France. Its area is only about 2 square kilometres, but tens of thousands of people live there. Different sources give between about 18,000 and 26,000 people per square kilometre, depending on the year and the population count used, but every source puts Monaco first. Singapore and Macau come next.
-
-   **Why the other options are wrong:**
-   - **(a) Bangladesh** – the most densely populated *large* country (when city-states and very small countries are left out), but its density is far below Monaco's.
-   - **(b) China** – the country with a very large population, but it is spread over a huge area, so its density is much lower.
-   - **(d) Indonesia** – also a populous country, but with moderate density.
-
-   **Remember for the exam:**
-   - Highest population density (any country): **Monaco**; next come Singapore and Macau.
-   - Most densely populated large country: **Bangladesh**.
-   - Population density = total population ÷ land area.
-   - Monaco is also the second-smallest country in the world by area, after Vatican City.
 
    </details>
 

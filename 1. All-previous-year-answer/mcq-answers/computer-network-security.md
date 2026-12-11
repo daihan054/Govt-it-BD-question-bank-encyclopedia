@@ -1,14 +1,14 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 126 questions
+**Table of Contents** — 8 subtopics · 123 questions
 
 - [Cyber Attacks & Threats (38)](#cyber-attacks--threats-38)
   - [Cyber Attacks & Threats (26)](#cyber-attacks--threats-26)
   - [Security Devices & Firewalls (12)](#security-devices--firewalls-12)
 - [Cryptography (25)](#cryptography-25)
-- [Security Protocols (18)](#security-protocols-18)
+- [Security Protocols (17)](#security-protocols-17)
 - [Security Principles (CIA Triad) (17)](#security-principles-cia-triad-17)
 - [Malware & Security Threats (11)](#malware--security-threats-11)
-- [Web Security Vulnerabilities (9)](#web-security-vulnerabilities-9)
+- [Web Security Vulnerabilities (7)](#web-security-vulnerabilities-7)
 - [Cyber Ethics & Cyber Law (6)](#cyber-ethics--cyber-law-6)
 - [Email Security & Spam (2)](#email-security--spam-2)
 
@@ -2071,7 +2071,7 @@
 
    </details>
 
-## Security Protocols (18)
+## Security Protocols (17)
 
 1. **Which VPN protocol uses UDP-based tunneling and modern cryptography with a relatively small codebase?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) PPTP  
@@ -2275,39 +2275,7 @@
 
    </details>
 
-7. **Which of the items listed below is the least strong security protocol?** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 482], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 898]*  
-   (a) SFTP  
-   (b) SMTP  
-   (c) SSL  
-   (d) HTTPS
-
-   answer: b — SMTP  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) SMTP.** In its original form, SMTP sends e-mail as plain text with no encryption and no login, so it is the weakest of the four.
-
-   **Why it is right:** SMTP (Simple Mail Transfer Protocol) moves e-mail between mail servers on port 25. The original standard supported only unauthenticated, unencrypted text. Anyone watching the network could read the mail, and any server could relay mail for anyone. Security came later as optional extensions:
-   - **STARTTLS** – upgrades an SMTP connection to an encrypted TLS connection.
-   - **SMTP-AUTH** – asks the client to log in before sending mail.
-
-   Since these are add-ons, plain SMTP itself is not a security protocol. All the other options are built to protect data.
-
-   **Why the other options are wrong:**
-   - **(a) SFTP** – file transfer inside an encrypted SSH session (port 22).
-   - **(c) SSL** – Secure Sockets Layer, an encryption protocol (old version of TLS).
-   - **(d) HTTPS** – HTTP over TLS; encrypted web traffic on port 443.
-
-   **Remember for the exam:**
-   - SMTP = **sending/pushing** mail; POP3 and IMAP = **retrieving** mail.
-   - SMTP ports: **25** (server to server), **587** (client submission, STARTTLS), **465** (implicit TLS, SMTPS).
-   - POP3 110 / POP3S 995; IMAP 143 / IMAPS 993.
-   - E-mail security standards: **PGP** and **S/MIME** encrypt the message itself; **SPF, DKIM, DMARC** fight spoofing.
-
-   </details>
-
-8. **Which of the items listed below is the least strong security protocol?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 503 (ET: ANZA)]*  
+7. **Which of the items listed below is the least strong security protocol?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 503 (ET: ANZA)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 482], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 898]*  
    (a) SFTP  
    (b) SMTP  
    (c) SSL  
@@ -2342,7 +2310,7 @@
 
    </details>
 
-9. **In which layer IPsec works?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+8. **In which layer IPsec works?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** Network Layer
 
    <details>
@@ -2371,7 +2339,7 @@
 
    </details>
 
-10. **In which layer does IPsec work?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
+9. **In which layer does IPsec work?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -2396,7 +2364,7 @@
 
    </details>
 
-11. **Which protocol in data encryption of Network level?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
+10. **Which protocol in data encryption of Network level?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
    (a) HTTPs  
    (b) DNS  
    (c) SMTP  
@@ -2431,7 +2399,7 @@
 
    </details>
 
-12. **What does https mean?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
+11. **What does https mean?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
    A) Hypertext Transfer Protocol Secure  
    B) Hypertext Transfer Protocol System  
    C) Hypertext Transfer Protocol Service  
@@ -2461,7 +2429,7 @@
 
    </details>
 
-13. **Which of the following is a secure way to transfer files from one device to another?** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
+12. **Which of the following is a secure way to transfer files from one device to another?** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
    a. SFTP  
    b. SNMPv3  
    c. TFTP  
@@ -2496,7 +2464,7 @@
 
    </details>
 
-14. **Which of the following standards provides port authentication?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+13. **Which of the following standards provides port authentication?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. 802.1x  
    b. 802.11  
    c. 802.19  
@@ -2539,7 +2507,7 @@
 
    </details>
 
-15. **Which of the following protocols has similar functionality to Telnet but operates more securely than Telnet?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+14. **Which of the following protocols has similar functionality to Telnet but operates more securely than Telnet?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. TFTP  
    b. SSH  
    c. SNAT  
@@ -2573,7 +2541,7 @@
 
    </details>
 
-16. **Which of the following protocols is the MOST secure for transferring network device configurations?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
+15. **Which of the following protocols is the MOST secure for transferring network device configurations?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
    a. TFTP  
    b. FTP  
    c. SCP  
@@ -2601,7 +2569,7 @@
 
    </details>
 
-17. **Which of the following connections methods is considered secure?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
+16. **Which of the following connections methods is considered secure?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
    a. HTTP  
    b. RCP  
    c. HTTPS  
@@ -2636,7 +2604,7 @@
 
    </details>
 
-18. **Which of the following protocols is used together with HTTP in HTTPS?** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
+17. **Which of the following protocols is used together with HTTP in HTTPS?** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
    (a) SHA  
    (b) SSH  
    (c) TLS  
@@ -3643,7 +3611,7 @@
 
    </details>
 
-## Web Security Vulnerabilities (9)
+## Web Security Vulnerabilities (7)
 
 1. **The most effective primary defense against SQL injection is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 772]*  
    (a) Parameterized queries  
@@ -3869,7 +3837,7 @@
 
    </details>
 
-7. **Which tool could be used for detecting vulnerability through SQL injection?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
+7. **Which tool could be used for detecting vulnerability through SQL injection?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015], [nipu bhai mcq 510], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
    A) nmap  
    B) metasploit  
    C) bit defender  
@@ -3906,82 +3874,6 @@
 
    - *Payload* = the code that runs on the target after an exploit works (e.g. Meterpreter in Metasploit).
    - Best defence against SQL injection: **prepared statements (parameterized queries)**.
-
-   </details>
-
-8. **Which tool could be used for detecting vulnerability through SQL injection?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015], [nipu bhai mcq 510]*  
-   (a) Nmap  
-   (b) Metasploit  
-   (c) Bitdefender  
-   (d) UML
-
-   answer: b — Metasploit  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Metasploit.** Metasploit is a penetration-testing framework with modules that can find and exploit weaknesses such as SQL injection.
-
-   **SQL injection (SQLi)** happens when a web application puts user input directly into an SQL query. An attacker can then type SQL code (for example `' OR '1'='1`) and make the database return or change data it should protect. To *detect* such a flaw, security testers use **penetration-testing tools**, which attack the application in a safe, allowed way.
-
-   **Metasploit Framework**, created by H. D. Moore in 2003 and now owned by Rapid7, is the best known of these tools. It contains:
-
-   - **Exploits** – code that takes advantage of a known flaw.
-   - **Payloads** – code that runs on the target after the exploit works (e.g. Meterpreter).
-   - **Auxiliary modules** – scanners and fuzzers that look for weak points, including web-app bugs such as SQLi.
-
-   Why the other options are wrong:
-
-   - **(a) Nmap** – a network/port scanner. It tells you which hosts and services are up; its SQLi script is only a basic first check.
-   - **(c) Bitdefender** – antivirus software that protects a PC from malware.
-   - **(d) UML** – Unified Modeling Language, used to draw class and use-case diagrams.
-
-   The dedicated SQLi tool is **sqlmap**, but it is not listed, so Metasploit is the best choice.
-
-   **Remember for the exam**
-
-   | Tool | What it is | Main use |
-   |---|---|---|
-   | **Metasploit** | Penetration-testing framework (Rapid7) | Find and exploit flaws; exploits, payloads, auxiliary scanners |
-   | **sqlmap** | Open-source tool | Detects and exploits SQL injection automatically |
-   | **Nmap** | Network scanner | Finds live hosts, open ports, services, OS |
-   | **Wireshark** | Packet analyzer | Captures and reads network traffic |
-   | **Burp Suite / OWASP ZAP** | Web app scanners | Test web apps (SQLi, XSS) |
-   | **John the Ripper / Hydra** | Password crackers | Crack or guess passwords |
-   | **Bitdefender** | Antivirus | Protects a PC from malware |
-
-   - *Payload* = the code that runs on the target after an exploit works (e.g. Meterpreter in Metasploit).
-   - Best defence against SQL injection: **prepared statements (parameterized queries)**.
-
-   </details>
-
-9. **Which tool could be used for detecting vulnerability through SQL Injection?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
-   A) Nmap  
-   B) Metasploit  
-   C) Bitdefender  
-   D) UML
-
-   answer: B — Metasploit  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: B) Metasploit.** Metasploit is a penetration-testing framework used to find and exploit security holes, including SQL injection in web applications.
-
-   **SQL injection** is a web bug where text typed by a user is joined straight into an SQL query, so the database runs the attacker's code. Testers look for it with **penetration-testing tools**. Metasploit has exploits, payloads and auxiliary (scanner) modules for this kind of testing, so it is the right pick from this list.
-
-   Why the other options are wrong:
-
-   - **A) Nmap** – scans networks for open ports and services; only a basic SQLi check.
-   - **C) Bitdefender** – an antivirus product, not a testing tool.
-   - **D) UML** – a diagram language for software design.
-
-   **Remember for the exam**
-
-   - Purpose-built SQLi tool: **sqlmap** (not in the options).
-   - Port scanning: **Nmap**. Packet capture: **Wireshark**. Web app testing: **Burp Suite**, **OWASP ZAP**.
-   - Password cracking: **John the Ripper**, **Hydra**.
-   - Best defence against SQLi: **prepared statements (parameterized queries)** and input validation.
 
    </details>
 

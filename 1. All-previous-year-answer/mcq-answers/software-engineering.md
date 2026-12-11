@@ -1,10 +1,10 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 99 questions
+**Table of Contents** — 8 subtopics · 91 questions
 
-- [Software Testing (32)](#software-testing-32)
-- [SDLC Models (28)](#sdlc-models-28)
-- [Software Design & Metrics (16)](#software-design--metrics-16)
-- [Software Engineering Fundamentals (9)](#software-engineering-fundamentals-9)
+- [Software Testing (27)](#software-testing-27)
+- [SDLC Models (27)](#sdlc-models-27)
+- [Software Design & Metrics (15)](#software-design--metrics-15)
+- [Software Engineering Fundamentals (8)](#software-engineering-fundamentals-8)
 - [Design Patterns (5)](#design-patterns-5)
 - [Cost Estimation & COCOMO (4)](#cost-estimation--cocomo-4)
 - [Software Quality & Reliability (3)](#software-quality--reliability-3)
@@ -14,7 +14,7 @@
 
 ---
 
-## Software Testing (32)
+## Software Testing (27)
 
 1. **Testing performed to decide whether a system meets the customer's requirements and can be accepted is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 773]*  
    (a) Unit testing  
@@ -267,43 +267,7 @@
 
    </details>
 
-9. **Cyclomatic complexity is a software metric used in —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 419], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 899], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 505 (ET: ANZA)]*  
-   (a) White box testing  
-   (b) Black box testing  
-   (c) Grey box testing  
-   (d) None of these
-
-   answer: a — White box testing  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) White box testing.** Cyclomatic complexity is calculated from the program's control flow graph, which is built from the source code. Since it needs the internal structure of the code, it is a **white box** testing metric, used in *basis path testing*.
-
-   Cyclomatic complexity was proposed by **Thomas McCabe** in 1976. It tells us the number of **linearly independent paths** through a program. Each independent path should be tested at least once, so the number also gives the *minimum number of test cases* for basis path testing. To compute it, draw the *control flow graph* (CFG): each node is a statement or block, and each edge is a possible jump of control.
-
-   Three ways to get the same value $V(G)$:
-   - $V(G) = E - N + 2P$ (E = edges, N = nodes, P = connected components, usually 1)
-   - $V(G) = D + 1$ (D = number of decision / predicate nodes)
-   - $V(G)$ = number of closed regions in the CFG + 1 (the outer region)
-
-   ![Flowchart with one decision B > C, giving two paths, A = B and A = C, before printing](images/software-engineering-cyclomatic-complexity-control-flow-graph.webp)
-   *Figure: A simple control flow with one decision. Source: GeeksforGeeks.*
-
-   In the figure there are 7 nodes and 7 edges, so $V(G) = 7 - 7 + 2 = 2$. Also, one decision gives $1 + 1 = 2$. So two test cases cover both paths.
-
-   **Why the other options are wrong:**
-   - (b) Black box testing never looks at the code, so it cannot draw a control flow graph.
-   - (c) Grey box testing has only partial knowledge of the inside; cyclomatic complexity needs the full code.
-   - (d) Wrong, because white box is correct.
-
-   **Remember for the exam:**
-   - 1–10: simple, low risk; 11–20: moderate; 21–50: complex, high risk; above 50: untestable.
-   - A program with no decisions has $V(G) = 1$.
-
-   </details>
-
-10. **Objective of integration testing is to find _____** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 899], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 504 (ET: ANZA)]*  
+9. **Objective of integration testing is to find _____** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 899], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 504 (ET: ANZA)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 419]*  
    (a) design error  
    (b)-functional error  
    (c) interface error  
@@ -336,34 +300,7 @@
 
    </details>
 
-11. **Objective of integration testing is to find —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 419]*  
-   (a) design error  
-   (b) -functional error  
-   (c) interface error  
-   (d) coding error
-
-   answer: c — interface error  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) interface error.** Integration testing joins modules that have already passed unit testing, so its goal is to find the errors in the **interfaces** — the way modules call each other and pass data.
-
-   A module can be correct on its own and still fail when it meets another module. For example, module A may send a date as "dd-mm-yyyy" while module B expects "yyyy-mm-dd", or A may call B with two arguments when B needs three. Such mismatches are *interface errors*. They only appear when the modules run together, and that is exactly what integration testing does.
-
-   **Why the other options are wrong:**
-   - (a) Design errors are best caught by design reviews, walkthroughs and inspections.
-   - (b) Functional errors (a feature not meeting its requirement) are the focus of functional and system testing.
-   - (d) Coding errors inside a single module are the focus of unit testing.
-
-   **Remember for the exam:**
-   - Unit → coding errors in one module; Integration → **interface errors**; System → whole-system requirements; Acceptance → customer's needs.
-   - Integration approaches: Big-Bang, Top-down (uses **stubs**), Bottom-up (uses **drivers**), Sandwich (both).
-   - Regression testing is repeated during integration, because each newly added module can break links that already worked.
-
-   </details>
-
-12. **______ is a type of software testing where a group of individuals, usually from within the organization, use the software in a simulated or controlled environment to uncover defects.** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
+10. **______ is a type of software testing where a group of individuals, usually from within the organization, use the software in a simulated or controlled environment to uncover defects.** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
    (a) Alpha Testing  
    (b) User Acceptance Testing  
    (c) Beta Testing  
@@ -398,7 +335,7 @@
 
    </details>
 
-13. **Which of the following testing techniques includes how well the user will understand and interact with the system?** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
+11. **Which of the following testing techniques includes how well the user will understand and interact with the system?** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
    (a) Alpha Testing  
    (b) User Acceptance Testing  
    (c) Beta Testing  
@@ -425,7 +362,7 @@
 
    </details>
 
-14. **______ testing is a testing technique where the actual data verified in the real environment.** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
+12. **______ testing is a testing technique where the actual data verified in the real environment.** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
    (a) Regression Testing  
    (b) Alpha Testing  
    (c) Beta Testing  
@@ -453,7 +390,7 @@
 
    </details>
 
-15. **Which of the below testing is related to Non-functional testing?** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
+13. **Which of the below testing is related to Non-functional testing?** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
    (a) Unit testing  
    (b) Black-box testing  
    (c) Performance testing  
@@ -486,7 +423,7 @@
 
    </details>
 
-16. **Which of the following testing is also called Acceptance testing?** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
+14. **Which of the following testing is also called Acceptance testing?** *[Pubali Bank Limited Software Quality Assurance 18.03.2023 compact it 42 (ET: N/A)]*  
    (a) Beta testing  
    (b) White-box testing  
    (c) Grey box testing tab  
@@ -518,7 +455,7 @@
 
    </details>
 
-17. **Which is the correct definition of BUG?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
+15. **Which is the correct definition of BUG?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) A difficult syntax error in a program  
    b) A logical error in a program  
    c) Documenting programs  
@@ -551,7 +488,7 @@
 
    </details>
 
-18. **Which of the following is the appropriate set of test cases, (A, B) when the part of a program shown is tested by decision condition coverage (branch coverage)?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 89 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 947]*
+16. **Which of the following is the appropriate set of test cases, (A, B) when the part of a program shown is tested by decision condition coverage (branch coverage)?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 89 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 947]*
    ```c
    if(A OR B) X = X+1;
    else X = X-1;
@@ -594,7 +531,7 @@
 
    </details>
 
-19. **Software goes through a phase in which errors are verified and studied on simulated user environments. This is referred as-** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
+17. **Software goes through a phase in which errors are verified and studied on simulated user environments. This is referred as-** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
    a) Alpha testing  
    b) Beta testing  
    C) Gamma testing  
@@ -628,36 +565,7 @@
 
    </details>
 
-20. **Modified software goes through a phase where it is tested in the user’s site or live environment. This is referred as-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 149 (ET: DU)]*  
-   a) Alpha testing  
-   b) Beta testing  
-   c) Gamma testing  
-   d) Delta testing
-
-   answer: b — Beta testing  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: b) Beta testing.** Beta testing is done at the **user's site, in the live environment**, by real users before the final release.
-
-   After the software (new or modified) has passed alpha testing at the developer's site, it is given to a group of real users. They run it on their own systems, with their own data, during their normal work. The developer is usually not present. Users report any problems they meet, and the team fixes them before the product is fully released. This shows how the software behaves in real conditions that a lab cannot fully copy.
-
-   **Why the other options are wrong:**
-   - a) Alpha testing happens at the developer's site in a simulated environment.
-   - c) Gamma testing, where the term is used, is a last check of release readiness, not testing by users in their live environment.
-   - d) Delta testing is not a standard testing phase.
-
-   **Remember for the exam:**
-   - Beta testing = **field testing** = real users + real data + real environment + user's site.
-   - Mostly black box testing.
-   - Beta is a type of **user acceptance testing**.
-   - A **beta version** may be closed (invited users) or open (anyone can join).
-   - Alpha = developer's site, simulated environment, internal testers, before beta.
-
-   </details>
-
-21. **________ is an integration testing that is commonly used when software products are being developed. It is designed as a pacing mechanism for time-critical project, allowing the software team to assess its project on a frequent basis.** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 151 (ET: DU)]*  
+18. **________ is an integration testing that is commonly used when software products are being developed. It is designed as a pacing mechanism for time-critical project, allowing the software team to assess its project on a frequent basis.** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 151 (ET: DU)]*  
    a) Unit testing  
    b) Function testing  
    c) Regression testing  
@@ -690,7 +598,7 @@
 
    </details>
 
-22. **কোন Testing দিয়ে Input-Output ঠিক আছে কিনা বুঝা যায়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
+19. **কোন Testing দিয়ে Input-Output ঠিক আছে কিনা বুঝা যায়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
    A) Black-box Testing  
    B) Integration Testing  
    C) White-box testing  
@@ -721,41 +629,7 @@
 
    </details>
 
-23. **Modified software goes through a phase where it is tested at the user's site or live environment. This is referred to as-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 997]*  
-   (a) Alpha testing  
-   (b) Beta testing  
-   (c) Gamma testing  
-   (d) Delta testing
-
-   answer: b — Beta testing  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Beta testing.** Beta testing is the phase where the (new or modified) software is tested by real users **at their own site, in the live environment**, before final release.
-
-   Once the software has passed alpha testing at the developer's site, copies are given to a limited group of real customers. They use it for their normal work with their own data and systems. The developers are not there, so users report problems back. This reveals bugs that only show up in real conditions, such as different hardware, networks or ways of working.
-
-   **Why the other options are wrong:**
-   - (a) Alpha testing is done at the developer's site by internal testers, in a controlled, simulated environment.
-   - (c) Gamma testing, where the term is used, is a final release-readiness check, not testing by users in their live environment.
-   - (d) Delta testing is not a standard testing phase.
-
-   **Remember for the exam:**
-
-   | | Alpha | Beta |
-   |---|---|---|
-   | Where | Developer's site | **User's site** |
-   | Environment | Simulated / controlled | **Real / live** |
-   | Who | Internal staff | Real external users |
-   | Data | Test data | **Real data** |
-
-   - Beta = field testing = a type of user acceptance testing; mostly black box.
-   - Alpha comes first, then beta.
-
-   </details>
-
-24. **________ is the final stage of the testing process conducted before software release. This is referred as:** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 180 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 978], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1008]*  
+20. **________ is the final stage of the testing process conducted before software release. This is referred as:** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 180 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 978], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1008]*  
    a) Alpha testing  
    b) Beta testing  
    c) Gamma testing  
@@ -789,7 +663,95 @@
 
    </details>
 
-25. **Which kind of software testing strategy starts with testing the fundamental components first?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)]*  
+21. **Modified software goes through a phase where it is tested in the user’s site or live environment. This is referred as-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 149 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 997]*  
+   a) Alpha testing  
+   b) Beta testing  
+   c) Gamma testing  
+   d) Delta testing
+
+   answer: b — Beta testing  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) Beta testing.** Beta testing is done at the **user's site, in the live environment**, by real users before the final release.
+
+   After the software (new or modified) has passed alpha testing at the developer's site, it is given to a group of real users. They run it on their own systems, with their own data, during their normal work. The developer is usually not present. Users report any problems they meet, and the team fixes them before the product is fully released. This shows how the software behaves in real conditions that a lab cannot fully copy.
+
+   **Why the other options are wrong:**
+   - a) Alpha testing happens at the developer's site in a simulated environment.
+   - c) Gamma testing, where the term is used, is a last check of release readiness, not testing by users in their live environment.
+   - d) Delta testing is not a standard testing phase.
+
+   **Remember for the exam:**
+   - Beta testing = **field testing** = real users + real data + real environment + user's site.
+   - Mostly black box testing.
+   - Beta is a type of **user acceptance testing**.
+   - A **beta version** may be closed (invited users) or open (anyone can join).
+   - Alpha = developer's site, simulated environment, internal testers, before beta.
+
+   </details>
+
+22. **A Non-Functional Software testing is done to check if the user interface is easy to use and understand-** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
+   A) Security Testing  
+   B) Unit testing  
+   C) Block Box Testing  
+   D) Usability Testing
+
+   answer: D — Usability Testing  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) Usability Testing.** Usability testing is a **non-functional** test that checks whether the user interface is easy to use, learn and understand.
+
+   In usability testing, real users try to complete normal tasks with the software while observers watch. The team notes where users get stuck, how long tasks take and how many mistakes users make. The goal is to improve the design so that ordinary users can use the system without confusion. It is non-functional because it checks *how well* the system serves people, not *what* results it calculates.
+
+   **Why the other options are wrong:**
+   - A) Security testing checks that the system protects data from attacks and unauthorised access.
+   - B) Unit testing checks single pieces of code. It is functional testing done by developers.
+   - C) Black box testing is a general technique (testing without seeing the code), used for many kinds of tests. It is not specifically about ease of use.
+
+   **Remember for the exam:**
+   - Usability qualities: **learnability, efficiency, memorability, errors, satisfaction**.
+   - Methods: think-aloud, moderated and unmoderated sessions, A/B testing, eye-tracking.
+   - Other non-functional tests: performance, load, stress, security, compatibility, reliability, recovery.
+   - *Accessibility testing* is a close cousin: it checks that people with disabilities (for example, blind users with screen readers) can use the system.
+
+   </details>
+
+23. **The name of the testing which is done to make sure the existing features are not affected by new changes** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
+   A) Recursive testing  
+   B) Regression testing  
+   C) Whitebox testing  
+   D) Unit testing
+
+   answer: B — Regression testing  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Regression testing.** Regression testing re-runs existing tests after a change — a bug fix, a new feature or any code edit — to make sure the features that already worked are **not broken** by the change.
+
+   A change in one part of the code can have side effects somewhere else. For example, fixing a rounding bug in the interest calculation might break the monthly statement. Regression testing catches such side effects. The word *regression* means "going backwards": the software must not slide back into a worse state. Because these tests are repeated after every change, they are very often automated.
+
+   ![Regression testing process: impact analysis, test selection, test prioritization, test execution, result analysis and test maintenance](images/software-engineering-regression-testing-process.webp)
+   *Figure: Steps of the regression testing process. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong:**
+   - A) "Recursive testing" is not a standard testing type.
+   - C) White box testing is a technique that looks inside the code. It is not defined by "checking old features after a change".
+   - D) Unit testing checks a single module alone. It does not by itself mean re-checking existing features after a change.
+
+   **Remember for the exam:**
+   - Regression testing → after **every change**; checks old features still work.
+   - Retesting (confirmation testing) → checks that the **specific bug** that was fixed is now really fixed.
+   - Types: retest-all (run every test), regression test selection (run only affected tests), test case prioritisation (run the most important first).
+   - Regression tests are the best candidates for **automation** (e.g. Selenium).
+
+   </details>
+
+24. **Which kind of software testing strategy starts with testing the fundamental components first?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)], [Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 419]*  
    A) Top-down testing  
    B) Bottom-up testing  
    C) Stress Testing  
@@ -825,64 +787,7 @@
 
    </details>
 
-26. **Testing of software with actual data and in actual environment is known as?** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419]*  
-   (a) Regression testing  
-   (b) Beta testing  
-   (c) Alpha testing  
-   (d) None of these
-
-   answer: b — Beta testing  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Beta testing.** Beta testing is done with **actual data in the actual (real) environment**, by real users at their own site.
-
-   After alpha testing, the software is given to a limited set of real users. They use it in their daily work on their own computers and networks, with their own real data. This is the closest test to real use, and it uncovers problems that a lab setup misses, such as unusual data, different hardware or heavy real traffic. Users then report these problems to the developers before the final release.
-
-   **Why the other options are wrong:**
-   - (a) Regression testing re-runs old tests after a code change to check nothing broke. It is not defined by real data or a real environment.
-   - (c) Alpha testing uses a simulated or controlled environment at the developer's site, usually with test data.
-   - (d) "None of these" is wrong because beta testing fits.
-
-   **Remember for the exam:**
-   - Alpha → developer's site, simulated environment, internal testers.
-   - Beta → user's site, **real data, real environment**, real users; also called field testing.
-   - Both alpha and beta are kinds of **acceptance testing**; beta is often called user acceptance testing.
-   - Order: unit → integration → system → acceptance (alpha → beta) → release.
-
-   </details>
-
-27. **Which kind of software testing strategy starts with testing the fundamental components first?** *[Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 419]*  
-   (a) Top-down testing  
-   (b) Bottom-up testing  
-   (c) Stress testing  
-   (d) Back to back testing
-
-   answer: b — Bottom-up testing  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Bottom-up testing.** Bottom-up integration testing starts with the **fundamental (lowest-level) components** and then adds higher levels step by step.
-
-   The lowest modules do the basic work, such as reading a file or doing a calculation. Bottom-up testing tests them first. Since the higher modules that call them may not exist yet, the tester uses **drivers** — small dummy programs that call the low module with test data and check the result. Low modules are then grouped into clusters, tested together, and joined with the next level up until the whole system is built.
-
-   **Why the other options are wrong:**
-   - (a) Top-down testing starts at the **top** (main) module and works downward, using **stubs** in place of unfinished lower modules.
-   - (c) Stress testing checks how the system behaves under extreme load. It has nothing to do with the order of integration.
-   - (d) Back-to-back testing gives the same inputs to two versions of a program and compares the outputs.
-
-   **Remember for the exam:**
-   - Bottom-up → starts from the bottom → needs **drivers**; no stubs needed.
-   - Top-down → starts from the top → needs **stubs**; shows a working skeleton early.
-   - Sandwich (hybrid) → both at once, meeting in the middle.
-   - Big-Bang → all modules joined together at once; simple for small systems, but hard to locate faults.
-   - Memory trick: a **D**river sits above and **d**rives the module; a **S**tub sits below and is called by the module.
-
-   </details>
-
-28. **Testing of software with actual data and in actual environment is known as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009]*  
+25. **Testing of software with actual data and in actual environment is known as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419]*  
    A) Regression testing  
    B) Beta testing  
    C) Alpha testing  
@@ -916,66 +821,7 @@
 
    </details>
 
-29. **A Non-Functional Software testing is done to check if the user interface is easy to use and understand-** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
-   A) Security Testing  
-   B) Unit testing  
-   C) Block Box Testing  
-   D) Usability Testing
-
-   answer: D — Usability Testing  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: D) Usability Testing.** Usability testing is a **non-functional** test that checks whether the user interface is easy to use, learn and understand.
-
-   In usability testing, real users try to complete normal tasks with the software while observers watch. The team notes where users get stuck, how long tasks take and how many mistakes users make. The goal is to improve the design so that ordinary users can use the system without confusion. It is non-functional because it checks *how well* the system serves people, not *what* results it calculates.
-
-   **Why the other options are wrong:**
-   - A) Security testing checks that the system protects data from attacks and unauthorised access.
-   - B) Unit testing checks single pieces of code. It is functional testing done by developers.
-   - C) Black box testing is a general technique (testing without seeing the code), used for many kinds of tests. It is not specifically about ease of use.
-
-   **Remember for the exam:**
-   - Usability qualities: **learnability, efficiency, memorability, errors, satisfaction**.
-   - Methods: think-aloud, moderated and unmoderated sessions, A/B testing, eye-tracking.
-   - Other non-functional tests: performance, load, stress, security, compatibility, reliability, recovery.
-   - *Accessibility testing* is a close cousin: it checks that people with disabilities (for example, blind users with screen readers) can use the system.
-
-   </details>
-
-30. **The name of the testing which is done to make sure the existing features are not affected by new changes** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
-   A) Recursive testing  
-   B) Regression testing  
-   C) Whitebox testing  
-   D) Unit testing
-
-   answer: B — Regression testing  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: B) Regression testing.** Regression testing re-runs existing tests after a change — a bug fix, a new feature or any code edit — to make sure the features that already worked are **not broken** by the change.
-
-   A change in one part of the code can have side effects somewhere else. For example, fixing a rounding bug in the interest calculation might break the monthly statement. Regression testing catches such side effects. The word *regression* means "going backwards": the software must not slide back into a worse state. Because these tests are repeated after every change, they are very often automated.
-
-   ![Regression testing process: impact analysis, test selection, test prioritization, test execution, result analysis and test maintenance](images/software-engineering-regression-testing-process.webp)
-   *Figure: Steps of the regression testing process. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong:**
-   - A) "Recursive testing" is not a standard testing type.
-   - C) White box testing is a technique that looks inside the code. It is not defined by "checking old features after a change".
-   - D) Unit testing checks a single module alone. It does not by itself mean re-checking existing features after a change.
-
-   **Remember for the exam:**
-   - Regression testing → after **every change**; checks old features still work.
-   - Retesting (confirmation testing) → checks that the **specific bug** that was fixed is now really fixed.
-   - Types: retest-all (run every test), regression test selection (run only affected tests), test case prioritisation (run the most important first).
-   - Regression tests are the best candidates for **automation** (e.g. Selenium).
-
-   </details>
-
-31. **Test case is written by-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)]*  
+26. **Test case is written by-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)]*  
    A) Tester  
    B) Developer  
    C) Test Engineer  
@@ -1009,7 +855,7 @@
 
    </details>
 
-32. **testing is performed without knowledge of the internal implementation?** *[49th Special BCS nipu bhai mcq 419], [49th Special BCS (Computer Science) nipu bhai mcq 832]*  
+27. **testing is performed without knowledge of the internal implementation?** *[49th Special BCS nipu bhai mcq 419], [49th Special BCS (Computer Science) nipu bhai mcq 832]*  
    (a) White box  
    (b) Black box  
    (c) Unit  
@@ -1044,7 +890,7 @@
 
    </details>
 
-## SDLC Models (28)
+## SDLC Models (27)
 
 1. **Which document records IT incidents and their resolutions?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Purchase requisition  
@@ -1635,7 +1481,130 @@
 
    </details>
 
-19. **Waterfall model phase in which system design is prepared and this system design helps is specifying system requirements and define overall system architecture is-** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)]*  
+19. **Which of the following is a project scheduling method that can be applied to software development?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)]*  
+   A) PERT  
+   B) CPM  
+   C) Both A & B  
+   D) CMM
+
+   answer: C — Both A & B  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Both A & B.** PERT and CPM are both project scheduling methods, and both can be used to schedule a software project.
+
+   Both techniques draw the project as a *network diagram*: each task is a node or arrow, and arrows show which task must finish before another can start. From this network the manager finds the total project time and the tasks that cannot be delayed.
+   - **PERT (Program Evaluation and Review Technique)** is used when task times are uncertain. It uses three time estimates — optimistic (O), most likely (M) and pessimistic (P) — and the expected time $t_e = (O + 4M + P)/6$. So it is *probabilistic*.
+   - **CPM (Critical Path Method)** is used when task times are known. It is *deterministic* and also helps balance time against cost.
+
+   Why the other options are wrong:
+   - **A) PERT** and **B) CPM** alone – each is correct, but each is only half of the answer, since both apply.
+   - **D) CMM** – the *Capability Maturity Model* measures how mature an organisation's software process is (5 levels). It is not a scheduling method.
+
+   **Remember for the exam:**
+   - **Critical path** = the longest path in the network; it gives the shortest possible project time. Tasks on it have zero *slack* (float).
+   - **Gantt chart** = a bar chart of tasks against time; also a scheduling tool.
+   - CMM levels: Initial → Repeatable → Defined → Managed → Optimizing.
+   - Effort estimation (not scheduling) tools: COCOMO, function point analysis.
+
+   </details>
+
+20. **Program background, program functions and computing requirements are part of-** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
+   A) decision box  
+   B) statement box  
+   C) operations detail  
+   D) none of these
+
+   answer: C — operations detail  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) operations detail.** Program background, program functions and computing requirements describe how the program works in use, so they belong to the *operations detail* part of the program documentation.
+
+   When a program is documented for the people who run and support it, the document explains the background of the program (why it exists), its functions (what it does) and its computing requirements (the hardware, software and data it needs). This descriptive section is called the operations detail (operations description) of the program.
+
+   Why the other options are wrong:
+   - **A) decision box** – a diamond-shaped flowchart symbol for a yes/no question. It holds a condition, not documentation.
+   - **B) statement box** – a rectangle-shaped flowchart symbol for a processing step. It holds one instruction.
+   - **D) none of these** – wrong, because option C fits.
+
+   **Remember for the exam:**
+   - Flowchart symbols: oval/terminal = start or stop; rectangle (process/statement box) = a processing step; diamond (decision box) = a condition with yes/no exits; parallelogram = input/output; arrow = flow line; small circle = connector.
+   - *Program documentation* includes: program description, program specification, flowcharts or pseudocode, source listing, test data and results, and an operations (user/operator) manual.
+   - Good documentation makes maintenance much easier.
+
+   </details>
+
+21. **Which of the following is not a Software Development Life Cycle Phase?** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 395], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
+   A) Test Closure  
+   B) Coding  
+   C) Testing  
+   D) None of these
+
+   answer: A — Test Closure  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) Test Closure.** Test closure is the last phase of the *Software Testing Life Cycle (STLC)*, not a phase of the Software Development Life Cycle (SDLC).
+
+   The SDLC describes how the whole software is built: requirement analysis, design, coding, testing, deployment and maintenance. Testing is one phase inside it. The STLC zooms into that testing work and has its own phases. Test closure is the STLC phase where the testing team checks that testing is complete, collects test metrics, writes the test closure report and records lessons learned.
+
+   Why the other options are wrong:
+   - **B) Coding** – a core SDLC phase (also called implementation or development).
+   - **C) Testing** – also a core SDLC phase.
+   - **D) None of these** – wrong, because Test Closure is not an SDLC phase.
+
+   **Remember for the exam:**
+
+   | SDLC phases | STLC phases |
+   |---|---|
+   | Planning / feasibility | Requirement analysis (for testing) |
+   | Requirement analysis | Test planning |
+   | Design | Test case development |
+   | Coding | Test environment setup |
+   | Testing | Test execution |
+   | Deployment | **Test closure** |
+   | Maintenance | |
+
+   - STLC runs inside the testing part of the SDLC.
+   - The main output of test planning is the *test plan*; of test closure, the *test closure report*.
+
+   </details>
+
+22. **Which of the following requires the most time in SDLC?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 395], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 419], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
+   A) Requirement Analysis  
+   B) Testing  
+   C) Deployment  
+   D) Design
+
+   answer: B — Testing  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Testing.** Among the phases given, testing usually takes the most time and effort, because the software is tested at many levels and every bug found must be fixed and re-tested.
+
+   Testing is not one quick check. The software goes through unit testing, integration testing, system testing and acceptance testing. At each level, defects are found, sent back to developers, fixed and tested again (*regression testing*). Many textbooks say testing can take about 30–50% of the development effort. That is why it is the longest of the listed phases.
+
+   Why the other options are wrong:
+   - **A) Requirement Analysis** – very important, but usually shorter than testing.
+   - **C) Deployment** – installing and releasing the software is a short phase.
+   - **D) Design** – takes real effort, but less than the repeated testing cycles.
+
+   Note: if **maintenance** were an option, it would be the answer for the whole life of a product, since maintenance often costs 60% or more of total life-cycle cost. Here it is not listed, so testing is the best choice.
+
+   **Remember for the exam:**
+   - Longest/costliest phase over the whole product life → **maintenance**.
+   - Most effort among development phases → **testing**.
+   - Most expensive errors to fix → errors made in the **requirements** phase.
+   - Levels of testing (in order): unit → integration → system → acceptance.
+
+   </details>
+
+23. **Waterfall model phase in which system design is prepared and this system design helps is specifying system requirements and define overall system architecture is-** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
    A) planning  
    B) modeling  
    C) construction  
@@ -1677,7 +1646,7 @@
 
    </details>
 
-20. **Method used in writing and design of a program is termed as-** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*  
+24. **Method used in writing and design of a program is termed as-** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)], [Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 419]*  
    A) Bottom-up method  
    B) top-down method  
    C) split method  
@@ -1710,163 +1679,7 @@
 
    </details>
 
-21. **Which of the following is a project scheduling method that can be applied to software development?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)]*  
-   A) PERT  
-   B) CPM  
-   C) Both A & B  
-   D) CMM
-
-   answer: C — Both A & B  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: C) Both A & B.** PERT and CPM are both project scheduling methods, and both can be used to schedule a software project.
-
-   Both techniques draw the project as a *network diagram*: each task is a node or arrow, and arrows show which task must finish before another can start. From this network the manager finds the total project time and the tasks that cannot be delayed.
-   - **PERT (Program Evaluation and Review Technique)** is used when task times are uncertain. It uses three time estimates — optimistic (O), most likely (M) and pessimistic (P) — and the expected time $t_e = (O + 4M + P)/6$. So it is *probabilistic*.
-   - **CPM (Critical Path Method)** is used when task times are known. It is *deterministic* and also helps balance time against cost.
-
-   Why the other options are wrong:
-   - **A) PERT** and **B) CPM** alone – each is correct, but each is only half of the answer, since both apply.
-   - **D) CMM** – the *Capability Maturity Model* measures how mature an organisation's software process is (5 levels). It is not a scheduling method.
-
-   **Remember for the exam:**
-   - **Critical path** = the longest path in the network; it gives the shortest possible project time. Tasks on it have zero *slack* (float).
-   - **Gantt chart** = a bar chart of tasks against time; also a scheduling tool.
-   - CMM levels: Initial → Repeatable → Defined → Managed → Optimizing.
-   - Effort estimation (not scheduling) tools: COCOMO, function point analysis.
-
-   </details>
-
-22. **Program background, program functions and computing requirements are part of-** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
-   A) decision box  
-   B) statement box  
-   C) operations detail  
-   D) none of these
-
-   answer: C — operations detail  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: C) operations detail.** Program background, program functions and computing requirements describe how the program works in use, so they belong to the *operations detail* part of the program documentation.
-
-   When a program is documented for the people who run and support it, the document explains the background of the program (why it exists), its functions (what it does) and its computing requirements (the hardware, software and data it needs). This descriptive section is called the operations detail (operations description) of the program.
-
-   Why the other options are wrong:
-   - **A) decision box** – a diamond-shaped flowchart symbol for a yes/no question. It holds a condition, not documentation.
-   - **B) statement box** – a rectangle-shaped flowchart symbol for a processing step. It holds one instruction.
-   - **D) none of these** – wrong, because option C fits.
-
-   **Remember for the exam:**
-   - Flowchart symbols: oval/terminal = start or stop; rectangle (process/statement box) = a processing step; diamond (decision box) = a condition with yes/no exits; parallelogram = input/output; arrow = flow line; small circle = connector.
-   - *Program documentation* includes: program description, program specification, flowcharts or pseudocode, source listing, test data and results, and an operations (user/operator) manual.
-   - Good documentation makes maintenance much easier.
-
-   </details>
-
-23. **Which of the following is not a Software Development Life Cycle Phase?** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 395], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
-   A) Test Closure  
-   B) Coding  
-   C) Testing  
-   D) None of these
-
-   answer: A — Test Closure  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: A) Test Closure.** Test closure is the last phase of the *Software Testing Life Cycle (STLC)*, not a phase of the Software Development Life Cycle (SDLC).
-
-   The SDLC describes how the whole software is built: requirement analysis, design, coding, testing, deployment and maintenance. Testing is one phase inside it. The STLC zooms into that testing work and has its own phases. Test closure is the STLC phase where the testing team checks that testing is complete, collects test metrics, writes the test closure report and records lessons learned.
-
-   Why the other options are wrong:
-   - **B) Coding** – a core SDLC phase (also called implementation or development).
-   - **C) Testing** – also a core SDLC phase.
-   - **D) None of these** – wrong, because Test Closure is not an SDLC phase.
-
-   **Remember for the exam:**
-
-   | SDLC phases | STLC phases |
-   |---|---|
-   | Planning / feasibility | Requirement analysis (for testing) |
-   | Requirement analysis | Test planning |
-   | Design | Test case development |
-   | Coding | Test environment setup |
-   | Testing | Test execution |
-   | Deployment | **Test closure** |
-   | Maintenance | |
-
-   - STLC runs inside the testing part of the SDLC.
-   - The main output of test planning is the *test plan*; of test closure, the *test closure report*.
-
-   </details>
-
-24. **Waterfall model phase in which system design is prepared and this system design helps in specifying system requirements and define overall system architecture is** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
-   (a) planning  
-   (b) modeling  
-   (c) construction  
-   (d) communication
-
-   answer: b — modeling  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) modeling.** In Pressman's waterfall model, the modeling phase covers analysis and design, so it is where the system design is prepared and the overall architecture is defined.
-
-   Pressman builds every process model from five *framework activities*. In the waterfall version they run in order:
-   - **Communication** – project initiation and requirement gathering.
-   - **Planning** – estimating, scheduling and tracking the work.
-   - **Modeling** – analysis and design; the requirements are turned into a system design and architecture.
-   - **Construction** – code and test.
-   - **Deployment** – delivery, support and feedback.
-
-   Why the other options are wrong:
-   - **(a) planning** – produces the schedule and cost estimates, not the design.
-   - **(c) construction** – writes and tests the code using the design.
-   - **(d) communication** – talks with the customer to collect requirements; no architecture is made here.
-
-   **Remember for the exam:**
-   - Pressman's waterfall: communication → planning → **modeling** (analysis, design) → construction (code, test) → deployment (delivery, support, feedback).
-   - Common textbook waterfall (6 phases): requirements → design → development → testing → deployment → maintenance. "Design" there matches "modeling" here.
-   - Umbrella activities (risk management, quality assurance, configuration management, project tracking) run across all phases.
-   - Waterfall suits projects with well-understood, stable requirements.
-
-   </details>
-
-25. **Which of the following requires the most time in SDLC?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 395], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 419], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
-   A) Requirement Analysis  
-   B) Testing  
-   C) Deployment  
-   D) Design
-
-   answer: B — Testing  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: B) Testing.** Among the phases given, testing usually takes the most time and effort, because the software is tested at many levels and every bug found must be fixed and re-tested.
-
-   Testing is not one quick check. The software goes through unit testing, integration testing, system testing and acceptance testing. At each level, defects are found, sent back to developers, fixed and tested again (*regression testing*). Many textbooks say testing can take about 30–50% of the development effort. That is why it is the longest of the listed phases.
-
-   Why the other options are wrong:
-   - **A) Requirement Analysis** – very important, but usually shorter than testing.
-   - **C) Deployment** – installing and releasing the software is a short phase.
-   - **D) Design** – takes real effort, but less than the repeated testing cycles.
-
-   Note: if **maintenance** were an option, it would be the answer for the whole life of a product, since maintenance often costs 60% or more of total life-cycle cost. Here it is not listed, so testing is the best choice.
-
-   **Remember for the exam:**
-   - Longest/costliest phase over the whole product life → **maintenance**.
-   - Most effort among development phases → **testing**.
-   - Most expensive errors to fix → errors made in the **requirements** phase.
-   - Levels of testing (in order): unit → integration → system → acceptance.
-
-   </details>
-
-26. **In which model prototype can be developed?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
+25. **In which model prototype can be developed?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
    A) Unified Process  
    B) Waterfall Model  
    C) Evolutionary-model  
@@ -1898,7 +1711,7 @@
 
    </details>
 
-27. **In Agile, backlog refers to the list of:** *[49th Special BCS (Computer Science) nipu bhai mcq 831]*  
+26. **In Agile, backlog refers to the list of:** *[49th Special BCS (Computer Science) nipu bhai mcq 831]*  
    (a) completed tasks  
    (b) pending bugs  
    (c) features and tasks to be developed  
@@ -1932,7 +1745,7 @@
 
    </details>
 
-28. **In Agile, software is delivered:** *[49th Special BCS (Computer Science) nipu bhai mcq 834]*  
+27. **In Agile, software is delivered:** *[49th Special BCS (Computer Science) nipu bhai mcq 834]*  
    (a) at the end of the project  
    (b) in small incremental iterations  
    (c) after complete documentation  
@@ -1960,7 +1773,7 @@
 
    </details>
 
-## Software Design & Metrics (16)
+## Software Design & Metrics (15)
 
 1. **Which architecture allows application components to scale independently?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Monolithic architecture  
@@ -2222,42 +2035,7 @@
 
    </details>
 
-8. **Cyclomatic complexity is a software metric used in _____** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)]*  
-   (a) White box testing  
-   (b) Black box testing  
-   (c) Grey box testing  
-   (d) None of these
-
-   answer: a — White box testing  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) White box testing.** Cyclomatic complexity is computed from the program's control-flow graph, so the tester must see the code's internal structure — that is white box testing.
-
-   **White box testing** (also called glass box or structural testing) designs test cases by looking *inside* the code: its branches, loops and paths. **Cyclomatic complexity**, V(G), counts the number of linearly independent paths through the code. In **basis path testing**, a white box technique, the tester draws the control-flow graph, computes V(G), and writes at least V(G) test cases so that every independent path runs at least once.
-
-   Why the other options are wrong:
-
-   - (b) **Black box testing** checks inputs and outputs only, without looking at the code, so it cannot use a code-structure metric.
-   - (c) **Grey box testing** uses partial knowledge of the internals (for example the database design), but path counting from the full control-flow graph is classic white box work.
-   - (d) "None of these" is wrong because (a) is correct.
-
-   **Remember for the exam**
-
-   | White box techniques | Black box techniques |
-   |---|---|
-   | Basis path testing (uses V(G)) | Equivalence partitioning |
-   | Statement / branch / condition coverage | Boundary value analysis |
-   | Loop testing | Decision table testing |
-   | Data flow testing | State transition testing |
-
-   - V(G) = E − N + 2 = decision nodes + 1 = number of regions.
-   - Cyclomatic complexity was introduced by **Thomas McCabe** (1976).
-
-   </details>
-
-9. **In a class definition with 10 methods, to make the class maximally cohesive number ofconnections required among the methods are-** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 899]*  
+8. **In a class definition with 10 methods, to make the class maximally cohesive number ofconnections required among the methods are-** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 899], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 504 (ET: ANZA)]*  
    (a) 90  
    (b) 100  
    (c) 10  
@@ -2292,6 +2070,41 @@
    - **TCC** (Tight Class Cohesion) = direct connections ÷ n(n − 1)/2; **LCC** (Loose Class Cohesion) also counts indirect connections.
    - **LCOM** (Lack of Cohesion of Methods) counts method pairs that share *no* variable; lower LCOM = better cohesion.
    - Good design: **high cohesion, low coupling**.
+
+   </details>
+
+9. **Cyclomatic complexity is a software metric used in _____** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 419], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 899], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 505 (ET: ANZA)]*  
+   (a) White box testing  
+   (b) Black box testing  
+   (c) Grey box testing  
+   (d) None of these
+
+   answer: a — White box testing  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) White box testing.** Cyclomatic complexity is computed from the program's control-flow graph, so the tester must see the code's internal structure — that is white box testing.
+
+   **White box testing** (also called glass box or structural testing) designs test cases by looking *inside* the code: its branches, loops and paths. **Cyclomatic complexity**, V(G), counts the number of linearly independent paths through the code. In **basis path testing**, a white box technique, the tester draws the control-flow graph, computes V(G), and writes at least V(G) test cases so that every independent path runs at least once.
+
+   Why the other options are wrong:
+
+   - (b) **Black box testing** checks inputs and outputs only, without looking at the code, so it cannot use a code-structure metric.
+   - (c) **Grey box testing** uses partial knowledge of the internals (for example the database design), but path counting from the full control-flow graph is classic white box work.
+   - (d) "None of these" is wrong because (a) is correct.
+
+   **Remember for the exam**
+
+   | White box techniques | Black box techniques |
+   |---|---|
+   | Basis path testing (uses V(G)) | Equivalence partitioning |
+   | Statement / branch / condition coverage | Boundary value analysis |
+   | Loop testing | Decision table testing |
+   | Data flow testing | State transition testing |
+
+   - V(G) = E − N + 2 = decision nodes + 1 = number of regions.
+   - Cyclomatic complexity was introduced by **Thomas McCabe** (1976).
 
    </details>
 
@@ -2473,48 +2286,7 @@
 
    </details>
 
-15. **Method used in writing and designed of a program is termed as** *[Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 419]*  
-   (a) bottom-up method  
-   (b) top-down method  
-   (c) split method  
-   (d) None of these
-
-   answer: b — top-down method  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) top-down method.** In the top-down method, a program is designed and written by starting from the whole problem and breaking it step by step into smaller parts.
-
-   The **top-down approach**, also called **stepwise refinement**, works like an outline:
-
-   - Step 1: Write the main task as one module.
-   - Step 2: Break it into a few sub-tasks (sub-modules).
-   - Step 3: Keep breaking each sub-task down until every part is simple enough to code directly.
-
-   It is the classic method of **structured programming** and is used with languages such as C, Pascal, COBOL and Fortran. Structure charts show the resulting hierarchy of modules.
-
-   Why the other options are wrong:
-
-   - (a) The **bottom-up** method starts with small, ready components and combines them into bigger ones. It is common in object-oriented programming, but the classic answer for "method of writing and designing a program" in structured programming is top-down.
-   - (c) "Split method" is not a standard program design method.
-   - (d) "None of these" is wrong because (b) is correct.
-
-   **Remember for the exam**
-
-   | Point | Top-down | Bottom-up |
-   |---|---|---|
-   | Starts from | the whole problem | small components |
-   | Other name | stepwise refinement | composition |
-   | Typical languages | C, Pascal, COBOL, Fortran | C++, Java, Python (OOP) |
-   | Integration testing aid | **stubs** | **drivers** |
-
-   - Top-down integration testing uses stubs (dummy lower modules); bottom-up uses drivers (dummy calling modules).
-   - Sandwich (hybrid) testing combines both.
-
-   </details>
-
-16. **DFD stands for-** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
+15. **DFD stands for-** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    A) data file disk  
    B) data flow diagram  
    C) disk flat database  
@@ -2551,7 +2323,7 @@
 
    </details>
 
-## Software Engineering Fundamentals (9)
+## Software Engineering Fundamentals (8)
 
 1. **What does ACT stands for in In Boehm model for software maintenance?** *[nipu bhai mcq 424], [Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
    (a) Actual change track  
@@ -2774,43 +2546,7 @@
 
    </details>
 
-7. **Type of software which is designed for users to customize programs is** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419]*  
-   (a) freeware  
-   (b) shareware  
-   (c) macros  
-   (d) none of these
-
-   answer: d — none of these  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) none of these.** Software made so that users can change (customize) the program itself is **open-source software**, and open source is not one of the printed options.
-
-   **Open-source software** is released together with its **source code** — the human-readable instructions of the program — under a licence that lets anyone read, change and share it. Because users get the code, they can add features, fix bugs and adapt the program to their own needs. Examples: Linux, Firefox, LibreOffice. The common version of this exam question offers "open-source software" as an option and keys it as the answer; here that option is replaced by "none of these".
-
-   Why the other options are wrong:
-
-   - (a) **Freeware** is free to use, but the author keeps all rights and does not give the source code, so users cannot change the program.
-   - (b) **Shareware** is given free for a trial period; users are asked to pay for the full version. It also cannot be modified.
-   - (c) A **macro** is a recorded set of commands (or, in assembly language, a named group of instructions) used to *automate* repeated tasks. Macros help users automate work inside a program, but they are not a *type of software* designed for users to change programs.
-
-   **Remember for the exam**
-
-   | Type | Free? | Source code? | Can modify? |
-   |---|---|---|---|
-   | Freeware | yes | no | no |
-   | Shareware | free trial | no | no |
-   | Open source | usually | yes | yes |
-   | Proprietary (commercial) | no | no | no |
-   | Public domain | yes | often | yes, no copyright |
-
-   - Open source licences: GPL, MIT, Apache, BSD.
-   - "Free software" (FSF, Richard Stallman) stresses freedom, not price.
-
-   </details>
-
-8. **Alpha-Beta pruning can: ?** *[49th Special BCS nipu bhai mcq 419]*  
+7. **Alpha-Beta pruning can: ?** *[49th Special BCS nipu bhai mcq 419]*  
    (a) change the final minimax result  
    (b) Only reduces the number of nodes evaluated  
    (c) increase the depth of the tree  
@@ -2850,7 +2586,7 @@
 
    </details>
 
-9. **Adaptive maintenance is required when:** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
+8. **Adaptive maintenance is required when:** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
    (a) errors are found in software  
    (b) user requirements are stable  
    (c) documentation is missing  

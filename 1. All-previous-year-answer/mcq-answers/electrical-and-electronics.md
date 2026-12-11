@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 140 questions
+**Table of Contents** — 4 subtopics · 136 questions
 
-- [Circuits & Components (102)](#circuits--components-102)
-  - [Power Systems, Transformers, Machines & Protection (26)](#power-systems-transformers-machines--protection-26)
+- [Circuits & Components (98)](#circuits--components-98)
+  - [Power Systems, Transformers, Machines & Protection (25)](#power-systems-transformers-machines--protection-25)
   - [Circuit Analysis & Network Theorems (25)](#circuit-analysis--network-theorems-25)
-  - [Transistors, Op-Amps & Amplifier Circuits (23)](#transistors-op-amps--amplifier-circuits-23)
+  - [Transistors, Op-Amps & Amplifier Circuits (22)](#transistors-op-amps--amplifier-circuits-22)
   - [Semiconductor Devices & Diodes (15)](#semiconductor-devices--diodes-15)
-  - [Passive Components & Materials (13)](#passive-components--materials-13)
+  - [Passive Components & Materials (11)](#passive-components--materials-11)
 - [Signals & Systems (17)](#signals--systems-17)
 - [Power Systems & Generation (16)](#power-systems--generation-16)
 - [Diodes & Rectifiers (5)](#diodes--rectifiers-5)
@@ -15,9 +15,9 @@
 
 ---
 
-## Circuits & Components (102)
+## Circuits & Components (98)
 
-### Power Systems, Transformers, Machines & Protection (26)
+### Power Systems, Transformers, Machines & Protection (25)
 
 1. **In 3-phase system, phase difference between two consecutive phases is:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) 60^{\circ}  
@@ -350,59 +350,7 @@
 
    </details>
 
-11. **ট্রান্সফরমারের কোন উইন্ডিং এ বেশি প্যাঁচ থাকে? সেকন্ডারি উইন্ডিং** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer: the high-voltage winding – which is the secondary winding in a step-up transformer.** The bank's answer "secondary winding" is right for a step-up transformer; in a step-down transformer it is the primary that has more turns.
-
-   A transformer changes voltage in the same ratio as its turns: $\dfrac{V_2}{V_1} = \dfrac{N_2}{N_1}$. So the winding on the **high-voltage** side always has more turns. Which side that is depends on the type:
-
-   | Type | Primary turns | Secondary turns | Example |
-   |---|---|---|---|
-   | Step-up | fewer | **more** | Generator transformer at a power station |
-   | Step-down | **more** | fewer | 11 kV/0.4 kV distribution transformer |
-
-   The *primary* winding is the one connected to the supply; the *secondary* winding is the one connected to the load. The high-voltage winding has many turns of thin wire because it carries a small current. The low-voltage winding has fewer turns of thick wire because it carries a large current.
-
-   ![Transformer symbol with a small primary coil on the left and a larger secondary coil with more turns on the right](images/electrical-and-electronics-step-up-transformer-turns.png)
-   *Figure: Step-up transformer symbol – the secondary (right) has more turns. Source: Wikimedia Commons.*
-
-   **Remember for the exam**
-   - $\dfrac{V_1}{V_2} = \dfrac{N_1}{N_2} = \dfrac{I_2}{I_1}$ (ideal transformer).
-   - HV winding: more turns, thinner wire. LV winding: fewer turns, thicker wire.
-   - The LV winding is placed next to the core, because it needs less insulation from the core.
-   - A transformer works only on AC, and it does not change frequency or power (ideally).
-
-   </details>
-
-12. **ট্রান্সফরমারের কোন উইন্ডিং এ বেশি প্যাঁচ থাকে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
-   **Ans:** সেকেন্ডারি উইন্ডিং
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Answer: the high-voltage winding – the secondary in a step-up transformer.** The bank's answer "secondary winding" holds for a step-up transformer; in a step-down transformer the primary has more turns.
-
-   A transformer changes voltage in the same ratio as its turns: $\dfrac{V_2}{V_1} = \dfrac{N_2}{N_1}$. So the winding on the **high-voltage** side always has more turns. Which side that is depends on the type:
-
-   | Type | Primary turns | Secondary turns | Example |
-   |---|---|---|---|
-   | Step-up | fewer | **more** | Generator transformer at a power station |
-   | Step-down | **more** | fewer | 11 kV/0.4 kV distribution transformer |
-
-   The *primary* winding is the one connected to the supply; the *secondary* winding is the one connected to the load. The high-voltage winding has many turns of thin wire because it carries a small current. The low-voltage winding has fewer turns of thick wire because it carries a large current.
-
-   **Remember for the exam**
-   - Turns ratio $a = N_1/N_2$: $a > 1$ is step-down, $a < 1$ is step-up.
-   - Current is inversely proportional to turns: the winding with more turns carries less current.
-   - The power stays (almost) the same on both sides: $V_1 I_1 \approx V_2 I_2$.
-   - Frequency is the same on both sides.
-
-   </details>
-
-13. **নিম্নের কোনটি কমানোর জন্য ট্রান্সফরমারের কোর লেমিনেটিং করা হয়?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+11. **নিম্নের কোনটি কমানোর জন্য ট্রান্সফরমারের কোর লেমিনেটিং করা হয়?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
    **Ans:** এডি কারেন্ট লস
 
    <details>
@@ -428,7 +376,7 @@
 
    </details>
 
-14. **In a step down transformer, there is a change of 15A in the load current. This results in changing of supply current of -** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
+12. **In a step down transformer, there is a change of 15A in the load current. This results in changing of supply current of -** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
    (ক) Less than 15 A  
    (খ) Greater than 21 A  
    (গ) More than 15 A  
@@ -460,7 +408,7 @@
 
    </details>
 
-15. **Impedance and capacitance of a transmission line depend upon-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
+13. **Impedance and capacitance of a transmission line depend upon-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
    (ক) current in the line alone  
    (খ) voltage in the line alone  
    (গ) Both (ক) and (খ)  
@@ -489,7 +437,7 @@
 
    </details>
 
-16. **The use of a high speed circuit breaker-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+14. **The use of a high speed circuit breaker-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (ক) reduces the short circuit current  
    (খ) increases the short circuit current  
    (গ) improves system stability  
@@ -519,7 +467,7 @@
 
    </details>
 
-17. **For successful operation of two single phase transformers connected in parallel, the most essential condition is that them** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+15. **For successful operation of two single phase transformers connected in parallel, the most essential condition is that them** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (ক) Percentage independence are equal  
    (খ) Polarities are properly connected  
    (গ) Turns ration are exactly equal  
@@ -551,7 +499,32 @@
 
    </details>
 
-18. **_______ helps prevent power surges.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 925]*  
+16. **ট্রান্সফরমারের কোন উইন্ডিং এ বেশি প্যাঁচ থাকে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+   **Ans:** সেকেন্ডারি উইন্ডিং
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: the high-voltage winding – the secondary in a step-up transformer.** The bank's answer "secondary winding" holds for a step-up transformer; in a step-down transformer the primary has more turns.
+
+   A transformer changes voltage in the same ratio as its turns: $\dfrac{V_2}{V_1} = \dfrac{N_2}{N_1}$. So the winding on the **high-voltage** side always has more turns. Which side that is depends on the type:
+
+   | Type | Primary turns | Secondary turns | Example |
+   |---|---|---|---|
+   | Step-up | fewer | **more** | Generator transformer at a power station |
+   | Step-down | **more** | fewer | 11 kV/0.4 kV distribution transformer |
+
+   The *primary* winding is the one connected to the supply; the *secondary* winding is the one connected to the load. The high-voltage winding has many turns of thin wire because it carries a small current. The low-voltage winding has fewer turns of thick wire because it carries a large current.
+
+   **Remember for the exam**
+   - Turns ratio $a = N_1/N_2$: $a > 1$ is step-down, $a < 1$ is step-up.
+   - Current is inversely proportional to turns: the winding with more turns carries less current.
+   - The power stays (almost) the same on both sides: $V_1 I_1 \approx V_2 I_2$.
+   - Frequency is the same on both sides.
+
+   </details>
+
+17. **_______ helps prevent power surges.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 925]*  
    (a) Surge suppressor  
    (b) Surge protector  
    (c) UPS system  
@@ -585,7 +558,7 @@
 
    </details>
 
-19. **Y-Y Connection এ neutral করা হয় কেন?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+18. **Y-Y Connection এ neutral করা হয় কেন?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) শূন্য বিদ্যুৎ প্রবাহিত করার জন্য  
    b) সম্পূর্ণ বিদ্যুৎ প্রবাহিত করার জন্য  
    c) বিদ্যুৎ প্রবাহের হার সমান রাখার জন্য  
@@ -613,7 +586,7 @@
 
    </details>
 
-20. **Efficiency এবং power factor বাড়ালে induction motor Gi speed কি হবে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+19. **Efficiency এবং power factor বাড়ালে induction motor Gi speed কি হবে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Neutral  
    b) Decrease  
    c) Increase  
@@ -641,7 +614,7 @@
 
    </details>
 
-21. **Stator winding single phase motor 97 PETIT RT?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+20. **Stator winding single phase motor 97 PETIT RT?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Stator এর ভিতর  
    b) Rotor এর ভিতর  
    c) Stator এর বাহিরে  
@@ -669,7 +642,7 @@
 
    </details>
 
-22. **Synchronous motor run in What type of power factor at under excitation** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+21. **Synchronous motor run in What type of power factor at under excitation** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Unity  
    b) Lagging  
    c) Leading  
@@ -705,7 +678,7 @@
 
    </details>
 
-23. **What will be speed if pole no is increased in alternator?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+22. **What will be speed if pole no is increased in alternator?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Increase  
    b) Decrease  
    c) Synchronous  
@@ -739,7 +712,7 @@
 
    </details>
 
-24. **Which device converts mechanical energy into electrical energy?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 175 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 973], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
+23. **Which device converts mechanical energy into electrical energy?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 175 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 973], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
    a) Solar cell  
    b) Motor  
    c) Generator  
@@ -775,7 +748,7 @@
 
    </details>
 
-25. **The fact that the conductor carries more current on the surface of core is known as-** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*  
+24. **The fact that the conductor carries more current on the surface of core is known as-** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*  
    (a) Permeability  
    (b) Surface tension  
    (c) Corona  
@@ -806,7 +779,7 @@
 
    </details>
 
-26. **A transformer transforms ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+25. **A transformer transforms ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
    a. Frequency  
    b. Voltage  
    c. Current  
@@ -1722,7 +1695,7 @@
 
    </details>
 
-### Transistors, Op-Amps & Amplifier Circuits (23)
+### Transistors, Op-Amps & Amplifier Circuits (22)
 
 1. **What are the correct names of the three terminal connections over a Bipolar Junction Transistor?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 804]*  
    (a) Anode, Cathode, Gate  
@@ -2001,36 +1974,7 @@
 
    </details>
 
-8. **জাংশন ফিল্ড ইফেক্ট ট্রানজিস্টর- কারেন্ট নিয়ন্ত্রিত** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: The statement is false — a JFET (Junction Field-Effect Transistor) is a voltage-controlled device, not current-controlled.** Its drain current is controlled by the gate-to-source voltage, and the gate draws almost no current.
-
-   A **JFET** has a channel of n-type (or p-type) semiconductor between the **source** and the **drain**. The **gate** is a p-n junction formed on the side of this channel. In normal use the gate junction is **reverse-biased**:
-
-   - A reverse-biased junction passes almost no current, so the gate current is nearly zero and the input impedance is very high.
-   - Making $V_{GS}$ more negative (for an n-channel JFET) widens the depletion region, squeezes the channel and reduces the drain current $I_D$.
-   - At the **pinch-off voltage** $V_P$ (also called $V_{GS(off)}$) the channel closes and $I_D$ drops to zero.
-
-   So it is the gate **voltage**, not a gate current, that controls the output current. This is why every FET is called a voltage-controlled device. A BJT, by contrast, is current-controlled: a small base current controls the collector current.
-
-   **Remember for the exam**
-
-   | Feature | BJT | JFET / MOSFET |
-   |---|---|---|
-   | Controlled by | Current ($I_B$) | Voltage ($V_{GS}$) |
-   | Carriers | Both (bipolar) | One type (unipolar) |
-   | Input impedance | Low to medium | Very high |
-   | Terminals | E, B, C | S, G, D |
-
-   - Shockley equation: $I_D = I_{DSS}\left(1 - \frac{V_{GS}}{V_P}\right)^2$.
-   - $I_{DSS}$ is the maximum drain current, at $V_{GS} = 0$.
-
-   </details>
-
-9. **বাইপোলার জংশন ট্রানজিস্টরের-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+8. **বাইপোলার জংশন ট্রানজিস্টরের-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    (ক) মাঝের লেয়ারটি সর্বদা N টাইপ  
    (খ) ইমিটার লেয়ার সবচেয়ে বেশি প্রশস্ত  
    (গ) বেস লেয়ারের ডোপিং ঘনত্ব সবচেয়ে বেশি  
@@ -2072,36 +2016,7 @@
 
    </details>
 
-10. **জংশন ফিল্ড ইফেক্ট ট্রানজিস্টর-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
-   **Ans:** কারেন্ট নিয়ন্ত্রিত
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: voltage controlled.** In a JFET (Junction Field Effect Transistor), the voltage between gate and source ($V_{GS}$) controls the drain current. The gate draws almost no current.
-
-   A JFET has a *channel* (a narrow path of n-type or p-type semiconductor) between the **source** and the **drain**. The **gate** forms a p-n junction with this channel. In normal use, this gate junction is kept **reverse biased**. A reverse-biased junction lets almost no current through, so the gate current is nearly zero.
-
-   When you make $V_{GS}$ more negative (for an n-channel JFET), the *depletion region* (a zone with no free charge carriers) grows into the channel. The channel becomes narrower, so less drain current flows. So a **voltage** controls the current. That is why a JFET is called a voltage-controlled device.
-
-   The printed key "current controlled" is wrong. "Current controlled" describes the BJT, where a small base current controls a larger collector current.
-
-   **Remember for the exam**
-
-   | Device | Controlled by | Input impedance |
-   |---|---|---|
-   | BJT | base current ($I_B$) | low to medium |
-   | JFET | gate-source voltage ($V_{GS}$) | very high (reverse-biased gate) |
-   | MOSFET | gate-source voltage ($V_{GS}$) | extremely high (insulated gate) |
-
-   - JFET is a **unipolar** device: only one type of carrier (electrons in n-channel) carries current. BJT is **bipolar**.
-   - The $V_{GS}$ at which drain current becomes zero is called the **pinch-off voltage** ($V_P$) or cut-off voltage.
-   - $I_{DSS}$ is the maximum drain current, when $V_{GS} = 0$.
-   - A JFET is a **depletion-mode** device: it is ON at $V_{GS} = 0$.
-
-   </details>
-
-11. **ইমিটার ফলোয়ার ব্যবহারের প্রধান উদ্দেশ্য কি?-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+9. **ইমিটার ফলোয়ার ব্যবহারের প্রধান উদ্দেশ্য কি?-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
    **Ans:** কারেন্ট গেইন
 
    <details>
@@ -2133,7 +2048,7 @@
 
    </details>
 
-12. **ট্রানজিস্টরের সার্কিট সঠিকভাবে বায়াসিং করা না হলে-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+10. **ট্রানজিস্টরের সার্কিট সঠিকভাবে বায়াসিং করা না হলে-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
    **Ans:** আউটপুট সিগন্যাল বিকৃত হতে পারে
 
    <details>
@@ -2166,7 +2081,7 @@
 
    </details>
 
-13. **Which of the following amplifier is used in a digital to analog coverter circuit?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+11. **Which of the following amplifier is used in a digital to analog coverter circuit?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
    (ক) Non-inverting amplifier  
    (খ) Summer circuit  
    (গ) Voltage follower circuit  
@@ -2209,7 +2124,7 @@
 
    </details>
 
-14. **When a step signal input is applying to an-amp integrator, the output will be-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+12. **When a step signal input is applying to an-amp integrator, the output will be-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (ক) A ramp  
    (খ) A sinusoidal wave  
    (গ) A Rectangular Wave  
@@ -2255,7 +2170,7 @@
 
    </details>
 
-15. **Generally, the gain of a transistor amplifier falls at high frequency due to the** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+13. **Generally, the gain of a transistor amplifier falls at high frequency due to the** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (ক) Internal capacitance of the device  
    (খ) coupling capacitor at the input  
    (গ) Skin effect  
@@ -2290,7 +2205,36 @@
 
    </details>
 
-16. **n-p-n ট্রানজিস্টরে 'P' অংশটি কী?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+14. **জংশন ফিল্ড ইফেক্ট ট্রানজিস্টর-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+   **Ans:** কারেন্ট নিয়ন্ত্রিত
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: voltage controlled.** In a JFET (Junction Field Effect Transistor), the voltage between gate and source ($V_{GS}$) controls the drain current. The gate draws almost no current.
+
+   A JFET has a *channel* (a narrow path of n-type or p-type semiconductor) between the **source** and the **drain**. The **gate** forms a p-n junction with this channel. In normal use, this gate junction is kept **reverse biased**. A reverse-biased junction lets almost no current through, so the gate current is nearly zero.
+
+   When you make $V_{GS}$ more negative (for an n-channel JFET), the *depletion region* (a zone with no free charge carriers) grows into the channel. The channel becomes narrower, so less drain current flows. So a **voltage** controls the current. That is why a JFET is called a voltage-controlled device.
+
+   The printed key "current controlled" is wrong. "Current controlled" describes the BJT, where a small base current controls a larger collector current.
+
+   **Remember for the exam**
+
+   | Device | Controlled by | Input impedance |
+   |---|---|---|
+   | BJT | base current ($I_B$) | low to medium |
+   | JFET | gate-source voltage ($V_{GS}$) | very high (reverse-biased gate) |
+   | MOSFET | gate-source voltage ($V_{GS}$) | extremely high (insulated gate) |
+
+   - JFET is a **unipolar** device: only one type of carrier (electrons in n-channel) carries current. BJT is **bipolar**.
+   - The $V_{GS}$ at which drain current becomes zero is called the **pinch-off voltage** ($V_P$) or cut-off voltage.
+   - $I_{DSS}$ is the maximum drain current, when $V_{GS} = 0$.
+   - A JFET is a **depletion-mode** device: it is ON at $V_{GS} = 0$.
+
+   </details>
+
+15. **n-p-n ট্রানজিস্টরে 'P' অংশটি কী?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. নিঃসরক  
    B. সংগ্রাহক  
    C. ভিত্তি  
@@ -2330,7 +2274,7 @@
 
    </details>
 
-17. **Active region এ BJT এর base-emitter and base collector কোন bias এ থাকে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+16. **Active region এ BJT এর base-emitter and base collector কোন bias এ থাকে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Forward - Reverse  
    b) Reverse - Forward  
    c) Forward -Forward  
@@ -2372,7 +2316,7 @@
 
    </details>
 
-18. **For an n-channel enhancement type MOSFET, if the source is connected at a higher potential than that of the bulk (i.e. V_{SB} > 0), the threshold voltage V_T of the MOSFET will-** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+17. **For an n-channel enhancement type MOSFET, if the source is connected at a higher potential than that of the bulk (i.e. V_{SB} > 0), the threshold voltage V_T of the MOSFET will-** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Remain unchanged  
    b) decrease  
    c) Change polarity  
@@ -2407,7 +2351,7 @@
 
    </details>
 
-19. **Op-amp এর ক্ষেত্রে কোনটি সত্য?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+18. **Op-amp এর ক্ষেত্রে কোনটি সত্য?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Large input impedance  
    b) Large output impedance  
    c) Small input impedance  
@@ -2450,7 +2394,7 @@
 
    </details>
 
-20. **With zero volts on both inputs, what is the ideal output of an Operational Amplifier?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
+19. **With zero volts on both inputs, what is the ideal output of an Operational Amplifier?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
    a) Equal to Zero  
    b) Same as positive input voltage  
    c) None of the above  
@@ -2486,7 +2430,7 @@
 
    </details>
 
-21. **In common base circuit of a transistor, current amplification factor is 0.95. Calculate the emitter current if base current is 0.2mA.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
+20. **In common base circuit of a transistor, current amplification factor is 0.95. Calculate the emitter current if base current is 0.2mA.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
    A. 2mA  
    B. 4mA  
    C. 6mA  
@@ -2533,7 +2477,7 @@
 
    </details>
 
-22. **The common collector amplifier is also known as ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+21. **The common collector amplifier is also known as ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
    a. Collector follower  
    b. Base follower  
    c. Emitter follower  
@@ -2575,7 +2519,7 @@
 
    </details>
 
-23. **Negative feedback in an amplifier ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+22. **Negative feedback in an amplifier ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
    a. Reduces the gain  
    b. Increases the gain  
    c. Is harmful  
@@ -3114,7 +3058,7 @@
 
    </details>
 
-### Passive Components & Materials (13)
+### Passive Components & Materials (11)
 
 1. **Which element stores electrical energy in an electric field?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) inductor  
@@ -3387,7 +3331,36 @@
 
    </details>
 
-8. **ইন্ডাক্টরের ইন্ডাক্টেন্স নিম্নের কোনটির উপর নির্ভর করেনা?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)]*  
+8. **দুইটি সমান্তরাল পরিবাহী কে কোন অপরিবাহী দ্বারা পৃথক করা হলে তাকে কি বলে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: capacitor.** Two parallel conductors separated by an insulating material form a capacitor, which stores electric charge.
+
+   A **capacitor** is built from two conducting plates placed close to each other. Between them is an insulator called a **dielectric** — for example air, paper, mica, ceramic or plastic film. When a voltage is applied, one plate collects positive charge and the other collects equal negative charge. The dielectric does not let the charges cross, so they stay stored and create an electric field.
+
+   For a parallel-plate capacitor:
+
+   $$C = \frac{\varepsilon A}{d}$$
+
+   where $\varepsilon$ is the permittivity of the dielectric, $A$ is the plate area and $d$ is the distance between the plates. So larger plates, a thinner gap, or a better dielectric give more capacitance.
+
+   **Remember for the exam**
+
+   | Change | Effect on $C$ |
+   |---|---|
+   | Increase plate area $A$ | increases |
+   | Increase gap $d$ | decreases |
+   | Dielectric with higher $\varepsilon_r$ | increases |
+
+   - Unit: **farad (F)**; charge $Q = CV$; energy $= \frac{1}{2}CV^2$.
+   - Capacitors in **parallel add** ($C = C_1 + C_2$); in **series** they combine like resistors in parallel.
+   - A capacitor blocks DC and passes AC; capacitive reactance $X_C = \frac{1}{2\pi fC}$.
+
+   </details>
+
+9. **ইন্ডাক্টরের ইন্ডাক্টেন্স নিম্নের কোনটির উপর নির্ভর করেনা?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) ব্যবহৃত কোরের প্রস্থচ্ছেদের ক্ষেত্রফল  
    (খ) ব্যবহৃত তারের প্যাচ সংখ্যা  
    (গ) ব্যবহৃত তারের পুরুত্ব  
@@ -3428,111 +3401,7 @@
 
    </details>
 
-9. **নিচের কোন সেলটি শুষ্ক কিন্তু পুনরায় চার্জযোগ্য?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
-   (ক) নিকেল-ক্যাডমিয়াম  
-   (খ) মারকারি  
-   (গ) লেড এসিড  
-   (ঘ) সোলার  
-   **Ans: ক**
-
-   answer: ক — নিকেল-ক্যাডমিয়াম  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) nickel-cadmium.** A Ni-Cd cell is a sealed dry-type cell that can be recharged hundreds of times.
-
-   A **dry cell** uses a paste or a sealed electrolyte instead of free liquid, so it does not spill. A **rechargeable** (secondary) cell can be charged again by passing current through it in the reverse direction.
-
-   The **nickel-cadmium (Ni-Cd)** cell has a nickel oxide-hydroxide positive plate, a cadmium negative plate and an alkaline potassium hydroxide electrolyte held inside a sealed case. Its voltage is about **1.2 V** per cell. It was widely used in cordless tools, emergency lights and older portable devices. (Very large industrial Ni-Cd cells can be vented wet cells, but the common small Ni-Cd cell is sealed.)
-
-   Why the others are wrong:
-
-   - **(খ) Mercury cell:** dry, but a **primary** cell — it cannot be recharged.
-   - **(গ) Lead-acid cell:** rechargeable, but it is a **wet** cell with liquid sulphuric acid.
-   - **(ঘ) Solar cell:** it converts light directly into electricity; it does not store charge, so it is not a rechargeable battery.
-
-   **Remember for the exam**
-
-   | Cell | Type | Voltage per cell |
-   |---|---|---|
-   | Zinc-carbon (Leclanché dry cell) | primary | 1.5 V |
-   | Alkaline | primary | 1.5 V |
-   | Mercury | primary | 1.35 V |
-   | Lead-acid | secondary, wet | 2.0 V |
-   | Ni-Cd | secondary, dry/sealed | 1.2 V |
-   | Ni-MH | secondary | 1.2 V |
-   | Lithium-ion | secondary | 3.6–3.7 V |
-
-   - Ni-Cd suffers from the **memory effect**.
-
-   </details>
-
-10. **দুইটি সমান্তরাল পরিবাহী কে কোন অপরিবাহী দ্বারা পৃথক করা হলে তাকে কি বলে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: capacitor.** Two parallel conductors separated by an insulating material form a capacitor, which stores electric charge.
-
-   A **capacitor** is built from two conducting plates placed close to each other. Between them is an insulator called a **dielectric** — for example air, paper, mica, ceramic or plastic film. When a voltage is applied, one plate collects positive charge and the other collects equal negative charge. The dielectric does not let the charges cross, so they stay stored and create an electric field.
-
-   For a parallel-plate capacitor:
-
-   $$C = \frac{\varepsilon A}{d}$$
-
-   where $\varepsilon$ is the permittivity of the dielectric, $A$ is the plate area and $d$ is the distance between the plates. So larger plates, a thinner gap, or a better dielectric give more capacitance.
-
-   **Remember for the exam**
-
-   | Change | Effect on $C$ |
-   |---|---|
-   | Increase plate area $A$ | increases |
-   | Increase gap $d$ | decreases |
-   | Dielectric with higher $\varepsilon_r$ | increases |
-
-   - Unit: **farad (F)**; charge $Q = CV$; energy $= \frac{1}{2}CV^2$.
-   - Capacitors in **parallel add** ($C = C_1 + C_2$); in **series** they combine like resistors in parallel.
-   - A capacitor blocks DC and passes AC; capacitive reactance $X_C = \frac{1}{2\pi fC}$.
-
-   </details>
-
-11. **ইন্ডাক্টরের ইন্ডাক্টেন্স নিম্নের কোনটির উপর নির্ভর করে না?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
-   (ক) ব্যবহৃত কোরের প্রস্থচ্ছেদের ক্ষেত্রফল  
-   (খ) ব্যবহৃত তারের প্যাচ সংখ্যা  
-   (গ) ব্যবহৃত তারের পুরুত্ব  
-   (ঘ) ব্যবহৃত কোরের দৈর্ঘ্য
-
-   answer: গ — ব্যবহৃত তারের পুরুত্ব  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) thickness of the wire used.** Inductance depends on the number of turns, the core's cross-sectional area, the core's length and the core's permeability — but not on the wire's thickness.
-
-   *Inductance* is the ability of a coil to oppose changes in the current flowing through it, by producing a back-EMF. For a coil, the standard formula is:
-
-   $$L = \frac{\mu N^2 A}{l}$$
-
-   Look at what is inside the formula:
-
-   - **Number of turns** ($N$, option খ): inductance grows with the square of the turns.
-   - **Core cross-sectional area** ($A$, option ক): more area means more magnetic flux, so more inductance.
-   - **Core length** ($l$, option ঘ): a longer core spreads the field out, so inductance falls.
-   - **Permeability** ($\mu$): an iron core greatly increases inductance.
-
-   There is no term for wire thickness. A thicker wire changes the coil's **DC resistance** and its current-carrying capacity, not its inductance. So option গ is the one that inductance does not depend on.
-
-   **Remember for the exam**
-
-   - Unit: **henry (H)**, named after Joseph Henry.
-   - Inductors in **series add**: $L = L_1 + L_2$. In **parallel**: $\frac{1}{L} = \frac{1}{L_1} + \frac{1}{L_2}$.
-   - Inductive reactance $X_L = 2\pi fL$ — it rises with frequency, so an inductor blocks high-frequency AC and passes DC.
-   - Mutual inductance $M = k\sqrt{L_1 L_2}$, where $k$ is the coupling coefficient.
-
-   </details>
-
-12. **নিচের কোন সেলটি শুষ্ক কিন্তু পুনরায় চার্জযোগ্য?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+10. **নিচের কোন সেলটি শুষ্ক কিন্তু পুনরায় চার্জযোগ্য?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
    (ক) নিকেল-ক্যাডমিয়াম  
    (খ) মার্কারি  
    (গ) লোড এসিড  
@@ -3570,7 +3439,7 @@
 
    </details>
 
-13. **কোন ধরনের ম্যাটেরিয়ালের Permeability স্পেস এর তুলনায় কম?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+11. **কোন ধরনের ম্যাটেরিয়ালের Permeability স্পেস এর তুলনায় কম?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Ferromagnetic  
    b) Paramagnetic  
    c) Diamagnetic  

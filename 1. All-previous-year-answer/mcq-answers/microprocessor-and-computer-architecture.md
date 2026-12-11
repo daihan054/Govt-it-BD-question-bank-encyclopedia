@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 159 questions
+**Table of Contents** — 9 subtopics · 156 questions
 
-- [CPU & Registers (60)](#cpu--registers-60)
-  - [CPU Architecture, ALU & Registers (36)](#cpu-architecture-alu--registers-36)
+- [CPU & Registers (59)](#cpu--registers-59)
+  - [CPU Architecture, ALU & Registers (35)](#cpu-architecture-alu--registers-35)
   - [Bus Architecture & Interfaces (14)](#bus-architecture--interfaces-14)
   - [Processor Generations & RISC vs CISC (10)](#processor-generations--risc-vs-cisc-10)
-- [Memory Hierarchy (52)](#memory-hierarchy-52)
-- [Secondary Storage (HDD & Disk Organization) (15)](#secondary-storage-hdd--disk-organization-15)
+- [Memory Hierarchy (51)](#memory-hierarchy-51)
+- [Secondary Storage (HDD & Disk Organization) (14)](#secondary-storage-hdd--disk-organization-14)
 - [RAID & Storage Architecture (14)](#raid--storage-architecture-14)
 - [Assembly Language & Machine Code (6)](#assembly-language--machine-code-6)
 - [Interrupts & I/O (6)](#interrupts--io-6)
@@ -18,9 +18,9 @@
 
 ---
 
-## CPU & Registers (60)
+## CPU & Registers (59)
 
-### CPU Architecture, ALU & Registers (36)
+### CPU Architecture, ALU & Registers (35)
 
 1. **Which technology allows a processor to execute multiple threads simultaneously within one physical core?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) RAID  
@@ -127,41 +127,7 @@
 
    </details>
 
-4. **Which of the following devices is NOT a computer peripheral?** *[Officer (IT) 2026 nipu bhai mcq 264]*  
-   (a) Keyboard  
-   (b) Mouse  
-   (c) CPU  
-   (d) Printer
-
-   answer: c — CPU  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) CPU.** A peripheral is an external device that adds input, output or storage to a computer. The CPU is the core processing part of the computer itself, so it is not a peripheral.
-
-   The computer's core is the CPU (with main memory) on the motherboard. Everything you plug in around it to get data in or out is a *peripheral* (from "periphery", meaning the outer edge). A computer can still run without a printer, but it cannot work at all without a CPU.
-
-   **Why the other options are wrong:**
-   - **(a) Keyboard** – an input peripheral.
-   - **(b) Mouse** – an input peripheral.
-   - **(d) Printer** – an output peripheral.
-
-   **Remember for the exam:**
-
-   | Type | Examples |
-   |---|---|
-   | Input | Keyboard, mouse, scanner, microphone, webcam |
-   | Output | Monitor, printer, speaker, projector |
-   | Storage | External hard disk, USB drive, memory card |
-   | Communication | Modem, network card |
-
-   - Devices like a touch screen or modem are both input and output.
-   - CPU = CU + ALU + registers; it is called the "brain" of the computer.
-
-   </details>
-
-5. **Context switching occurs in:** *[Officer (IT) 2026 nipu bhai mcq 265], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 870]*  
+4. **Context switching occurs in:** *[Officer (IT) 2026 nipu bhai mcq 265], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 870]*  
    (a) Compiler  
    (b) Memory  
    (c) CPU  
@@ -189,7 +155,7 @@
 
    </details>
 
-6. **Which component is often referred to as the "brain" of the computer?** *[Officer (IT) 2026 nipu bhai mcq 264], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 862]*  
+5. **Which component is often referred to as the "brain" of the computer?** *[Officer (IT) 2026 nipu bhai mcq 264], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 862]*  
    (a) Hard Drive  
    (b) Central Processing Unit (CPU)  
    (c) RAM  
@@ -217,7 +183,7 @@
 
    </details>
 
-7. **In a CPU, which of the following is a special register that contains the address of the next instruction to be fetched?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 873]*  
+6. **In a CPU, which of the following is a special register that contains the address of the next instruction to be fetched?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 873]*  
    (a) Accumulator  
    (b) Index register  
    (c) Instruction register  
@@ -252,7 +218,7 @@
 
    </details>
 
-8. **Von-Neumann architecture uses memory for data and instructions.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*  
+7. **Von-Neumann architecture uses memory for data and instructions.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*  
    (a) separate  
    (b) same  
    (c) no  
@@ -286,7 +252,7 @@
 
    </details>
 
-9. **Which of the following is not a main component of a CPU?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
+8. **Which of the following is not a main component of a CPU?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
    (a) Control unit  
    (b) ALU  
    (c) Cache  
@@ -318,7 +284,7 @@
 
    </details>
 
-10. **The execution time (in sec) to execute $10^9$ instructions with CPI 2 and clock frequency = 1GHz is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
+9. **The execution time (in sec) to execute $10^9$ instructions with CPI 2 and clock frequency = 1GHz is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
    (a) 0.5  
    (b) 1  
    (c) 2  
@@ -352,7 +318,7 @@
 
    </details>
 
-11. **Which of the following is temporary storage used to hold data that is used for arithmetic and logical operations and storing its results?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 41 (ET: N/A)]*  
+10. **Which of the following is temporary storage used to hold data that is used for arithmetic and logical operations and storing its results?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 41 (ET: N/A)]*  
    (a) ALU  
    (b) PC (Program counter)  
    (c) Accumulator  
@@ -380,7 +346,7 @@
 
    </details>
 
-12. **______ are used to quickly accept, store and transfer data and instructions that are being used immediately by the CPU.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+11. **______ are used to quickly accept, store and transfer data and instructions that are being used immediately by the CPU.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) Graphics  
    (খ) RAMs  
    (গ) Caches  
@@ -411,7 +377,7 @@
 
    </details>
 
-13. **Which feature is not applicable for memory mapped I/O?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
+12. **Which feature is not applicable for memory mapped I/O?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) Device registers can be accessed with any instructions  
    b) System memory address space is used up for ports  
    c) New instructions are required to access the device registers  
@@ -445,7 +411,7 @@
 
    </details>
 
-14. **Which of the following registers is loaded with the contents of the memory location pointed by the PC?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
+13. **Which of the following registers is loaded with the contents of the memory location pointed by the PC?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
    a) Memory address registers  
    b) Instruction register  
    c) Memory data stores  
@@ -475,7 +441,7 @@
 
    </details>
 
-15. **Which one is not the flag of the 8086 Microprocessor?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
+14. **Which one is not the flag of the 8086 Microprocessor?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
    a) Carry Flag  
    b) Parity Flag  
    c) Zero Flag  
@@ -515,7 +481,7 @@
 
    </details>
 
-16. **Which of the following statements is false?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 931]*  
+15. **Which of the following statements is false?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 931]*  
    (a) 64-bit processor is more capable than a 32-bit processor because it can handle more data at once  
    (b) A Computer works with Hexa-Decimal number system  
    (c) A 32-bit system can access 232 memory addresses  
@@ -548,7 +514,7 @@
 
    </details>
 
-17. **In a memory-mapped I/O system, which one is not present?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+16. **In a memory-mapped I/O system, which one is not present?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. LDA  
    B. IN  
    C. ADD  
@@ -577,7 +543,7 @@
 
    </details>
 
-18. **Which is not pipeline hazard?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
+17. **Which is not pipeline hazard?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
    a) Resource hazard  
    b) Control hazard  
    c) Address hazard  
@@ -615,7 +581,7 @@
 
    </details>
 
-19. **The processor reads an instruction from memory is called:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
+18. **The processor reads an instruction from memory is called:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
    a) Interpret instruction  
    b) Fetch instruction  
    c) Read instruction  
@@ -645,7 +611,7 @@
 
    </details>
 
-20. **Microprocessor reference that are available in the cache are called ________:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
+19. **Microprocessor reference that are available in the cache are called ________:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
    a) Cache hits  
    b) Cache line  
    c) Cache memory  
@@ -674,7 +640,7 @@
 
    </details>
 
-21. **Microprocessor এর কোন অংশে ALU থাকে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 123]*  
+20. **Microprocessor এর কোন অংশে ALU থাকে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 123]*  
    A) Fetch unit  
    B) Control Unit  
    C) Processing Unit  
@@ -702,7 +668,7 @@
 
    </details>
 
-22. **নিচের কোন Operation টি CPU তে দ্রুত কাজ করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
+21. **নিচের কোন Operation টি CPU তে দ্রুত কাজ করে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    A) Multiplication  
    B) Bitwise OR  
    C) Addition  
@@ -730,7 +696,7 @@
 
    </details>
 
-23. **Sequence Control Register আর কি নামে পরিচিত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 482], [nipu bhai mcq clouditorg exam]*  
+22. **Sequence Control Register আর কি নামে পরিচিত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 482], [nipu bhai mcq clouditorg exam]*  
    A) Program Counter  
    B) Instruction Counter  
    C) Sequence Register  
@@ -764,7 +730,7 @@
 
    </details>
 
-24. **Suppose, the operating clock frequency of a typical CPU is 700 MHz and the number of clocks required for execution of three different instruction types are 4, 8, and 10. If the corresponding appearance rate of the instructions are 30%, 60% and 10%, respectively, how many MIPS does this CPU perform?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 186 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
+23. **Suppose, the operating clock frequency of a typical CPU is 700 MHz and the number of clocks required for execution of three different instruction types are 4, 8, and 10. If the corresponding appearance rate of the instructions are 30%, 60% and 10%, respectively, how many MIPS does this CPU perform?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 186 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
    a) 10  
    b) 50  
    c) 70  
@@ -800,7 +766,7 @@
 
    </details>
 
-25. **A hardware device that is capable of executing a sequence of instructions is known as:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 217 (ET: N/A)]*  
+24. **A hardware device that is capable of executing a sequence of instructions is known as:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 217 (ET: N/A)]*  
    A) CPU  
    B) ALU  
    C) CU  
@@ -828,7 +794,7 @@
 
    </details>
 
-26. **Intel 8086 মাইক্রোপ্রসেসর কত বিট রেজিস্টার থাকে?** *[BPSC Assistant Network Engineer 2019 compact it 194 (ET: N/A)]*  
+25. **Intel 8086 মাইক্রোপ্রসেসর কত বিট রেজিস্টার থাকে?** *[BPSC Assistant Network Engineer 2019 compact it 194 (ET: N/A)]*  
    A) 4  
    B) 8  
    C) 14  
@@ -862,7 +828,7 @@
 
    </details>
 
-27. **START:MOV AX, BX একটি assembly language instruction এখানে MOV হলো-** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)]*  
+26. **START:MOV AX, BX একটি assembly language instruction এখানে MOV হলো-** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)]*  
    A) লেবেল  
    B) সোর্স  
    C) Opcode  
@@ -900,7 +866,7 @@
 
    </details>
 
-28. **Register circuit is not use in-** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)]*  
+27. **Register circuit is not use in-** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)]*  
    A) Digital clocks  
    B) Components  
    C) RAM  
@@ -929,7 +895,7 @@
 
    </details>
 
-29. **CPU fetches the instruction from memory according to value of-** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1020]*  
+28. **CPU fetches the instruction from memory according to value of-** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1020]*  
    A) Program counter  
    B) status register  
    C) instruction register  
@@ -957,7 +923,7 @@
 
    </details>
 
-30. **ALU stores the computed result immediately in** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042]*  
+29. **ALU stores the computed result immediately in** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042]*  
    A) Memory Address registers  
    B) PC  
    C) General registers  
@@ -985,7 +951,7 @@
 
    </details>
 
-31. **The word length of a computer is measured in-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
+30. **The word length of a computer is measured in-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
    A) Bytes  
    B) Millimeters  
    C) Metes  
@@ -1012,7 +978,7 @@
 
    </details>
 
-32. **Central Processing Unit is combination of-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+31. **Central Processing Unit is combination of-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
    A) Control Storage  
    B) Control and output unit  
    C) Arithmetic Logic and Input Unit  
@@ -1056,7 +1022,7 @@
 
    </details>
 
-33. **The control unit of a microprocessor-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
+32. **The control unit of a microprocessor-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
    A) Stores data in the memory  
    B) accepts input data from keyboard  
    C) Performs arithmetic/logic function  
@@ -1091,7 +1057,7 @@
 
    </details>
 
-34. **Which register in a CPU points to the next instruction to be executed?** *[49th Special BCS nipu bhai mcq 264]*  
+33. **Which register in a CPU points to the next instruction to be executed?** *[49th Special BCS nipu bhai mcq 264]*  
    (a) Accumulator  
    (b) Flags  
    (c) Stack Pointer (SP)  
@@ -1127,7 +1093,7 @@
 
    </details>
 
-35. **Which register in a CPU points to the next instruction to be executed?** *[49th Special BCS (Computer Science) nipu bhai mcq 835]*  
+34. **Which register in a CPU points to the next instruction to be executed?** *[49th Special BCS (Computer Science) nipu bhai mcq 835]*  
    (a) Accumulator  
    (b) Flags  
    (c) SP  
@@ -1163,7 +1129,7 @@
 
    </details>
 
-36. **The register SP in a microprocessor:** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
+35. **The register SP in a microprocessor:** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
    (a) points to the first instruction  
    (b) Points to the top of the stack  
    (c) holds the base address of the memory  
@@ -2094,7 +2060,7 @@
 
    </details>
 
-## Memory Hierarchy (52)
+## Memory Hierarchy (51)
 
 1. **Which memory type is commonly used in servers to detect and correct memory errors?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) SRAM  
@@ -2963,38 +2929,7 @@
 
    </details>
 
-27. **SSDs are more durable than HDDs in extreme and harsh environments because** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)]*  
-   (a) They don't have actuator arms  
-   (b) They use fast electronics Memory  
-   (c) They do not use 0/1 as data storage unit which is prone to crash  
-   (d) All of the above statements are true
-
-   answer: a — They don't have actuator arms  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) They don't have actuator arms.** An SSD has no moving parts — no spinning platters and no actuator arm with a read/write head — so shocks, drops and vibration cannot cause the mechanical damage that kills hard disks.
-
-   A *hard disk drive (HDD)* stores data on spinning magnetic platters. An *actuator arm* moves a read/write head that floats a tiny distance above the platter. A knock can make the head hit the surface (a *head crash*) and destroy data. A *solid-state drive (SSD)* stores data in NAND flash chips, which are read and written electronically. With nothing to move, it is highly resistant to shock and vibration.
-
-   ![Components of an HDD: platter, spindle, head, actuator arm, actuator axis, actuator, IDE connector, jumper block and power connector](images/microprocessor-and-computer-architecture-hdd-components-actuator-arm.webp)
-   *Figure: The moving parts inside an HDD that an SSD does not have. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-   - (b) Fast electronic memory explains why SSDs are **faster**, not why they are more **durable**.
-   - (c) False — SSDs store data as 0s and 1s like every digital device.
-   - (d) Since (b) is not a durability reason and (c) is false, "all of the above" is wrong.
-
-   **Remember for the exam**
-   - SSD advantages: faster, silent, low power, shock-resistant, light.
-   - HDD advantages: cheaper per GB, larger capacities, better for long-term archival.
-   - SSD weakness: limited write/erase cycles; the controller uses wear levelling and TRIM.
-   - HDD parts: platter, spindle, read/write head, actuator arm.
-
-   </details>
-
-28. **The term LPDDR means-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 934]*  
+27. **The term LPDDR means-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 934]*  
    (a) Low-Power Discrete Data Rate  
    (b) Low-processing Double Data Rate  
    (c) Low-Programmable Double Data Rate  
@@ -3022,7 +2957,7 @@
 
    </details>
 
-29. **Which one of the following statements is true?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 931]*  
+28. **Which one of the following statements is true?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 931]*  
    (a) Cache memory is a small amount of memory which is a part of the Random-Access memory  
    (b) Cache memory is used to temporarily hold instructions and data that the CPU is likely to reuse  
    (c) Cache Memory is cheaper memory  
@@ -3053,7 +2988,7 @@
 
    </details>
 
-30. **In a two-level memory hierarchy, the access time of the memory is 12 nanoseconds, and the access time of the main memory is 1.5 microseconds. The hit ratio is 0.98. What is the average access time of the two-level memory system?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 937]*  
+29. **In a two-level memory hierarchy, the access time of the memory is 12 nanoseconds, and the access time of the main memory is 1.5 microseconds. The hit ratio is 0.98. What is the average access time of the two-level memory system?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 937]*  
    (a) 13.5 nsec  
    (b) 42 nsec  
    (c) 7.56 nsec  
@@ -3085,6 +3020,37 @@
    - Hierarchical access: $T_{avg} = h\,t_c + (1-h)(t_c + t_m) = t_c + (1-h)\,t_m$.
    - Hit ratio = hits ÷ total accesses; miss ratio = 1 − hit ratio.
    - A small rise in hit ratio cuts average time a lot, because the main-memory time is so large.
+
+   </details>
+
+30. **SSDs are more durable than HDDs in extreme and harsh environments because** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)], [Senior Officer (IT) 2021 nipu bhai mcq 243], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 929]*  
+   (a) They don't have actuator arms  
+   (b) They use fast electronics Memory  
+   (c) They do not use 0/1 as data storage unit which is prone to crash  
+   (d) All of the above statements are true
+
+   answer: a — They don't have actuator arms  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) They don't have actuator arms.** An SSD has no moving parts — no spinning platters and no actuator arm with a read/write head — so shocks, drops and vibration cannot cause the mechanical damage that kills hard disks.
+
+   A *hard disk drive (HDD)* stores data on spinning magnetic platters. An *actuator arm* moves a read/write head that floats a tiny distance above the platter. A knock can make the head hit the surface (a *head crash*) and destroy data. A *solid-state drive (SSD)* stores data in NAND flash chips, which are read and written electronically. With nothing to move, it is highly resistant to shock and vibration.
+
+   ![Components of an HDD: platter, spindle, head, actuator arm, actuator axis, actuator, IDE connector, jumper block and power connector](images/microprocessor-and-computer-architecture-hdd-components-actuator-arm.webp)
+   *Figure: The moving parts inside an HDD that an SSD does not have. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong**
+   - (b) Fast electronic memory explains why SSDs are **faster**, not why they are more **durable**.
+   - (c) False — SSDs store data as 0s and 1s like every digital device.
+   - (d) Since (b) is not a durability reason and (c) is false, "all of the above" is wrong.
+
+   **Remember for the exam**
+   - SSD advantages: faster, silent, low power, shock-resistant, light.
+   - HDD advantages: cheaper per GB, larger capacities, better for long-term archival.
+   - SSD weakness: limited write/erase cycles; the controller uses wear levelling and TRIM.
+   - HDD parts: platter, spindle, read/write head, actuator arm.
 
    </details>
 
@@ -3355,7 +3321,7 @@
 
    </details>
 
-40. **Which one can be used for read only?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
+40. **Which one can be used for read only?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)], [BREB Assistant Junior Engineer 2019 nipu bhai mcq 237]*  
    A) RAM  
    B) ROM  
    C) Both A & B  
@@ -3390,43 +3356,7 @@
 
    </details>
 
-41. **Which one can be used for read?** *[BREB Assistant Junior Engineer 2019 nipu bhai mcq 237]*  
-   (a) RAM  
-   (b) ROM  
-   (c) Both a & b  
-   (d) none
-
-   answer: b — ROM  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) ROM** – taking the question as "Which one can be used for read **only**?". ROM means *Read Only Memory*, the memory the computer can only read in normal use.
-
-   **Note on the wording:** As printed, the question says only "for read". Strictly, *both* RAM and ROM can be read, which would make (c) look right. But this is the same BREB Assistant Junior Engineer 2019 question that another source prints as "Which one can be used for read only?", and the key for it is ROM. So the word "only" was most likely dropped when the question was copied.
-
-   **Why ROM is right**
-
-   ROM holds fixed data, such as the BIOS/firmware that starts the computer. It is written once (at the factory or with a special programmer) and then only read. ROM is *non-volatile*: it keeps its data when the power is off.
-
-   **Why the other options are wrong**
-
-   - **(a) RAM** – RAM is read **and** written all the time; it is the working memory, so it is not read-only.
-   - **(c) Both a & b** – true only for the literal "can be read" wording; for "read only" it is wrong because RAM is writable.
-   - **(d) none** – wrong, because ROM fits.
-
-   **Remember for the exam**
-
-   | Feature | RAM | ROM |
-   |---|---|---|
-   | Operations | Read and write | Read only (normal use) |
-   | Volatile? | Yes | No |
-   | Use | Running programs | BIOS, firmware |
-   | Types | SRAM, DRAM | Mask ROM, PROM, EPROM, EEPROM, Flash |
-
-   </details>
-
-42. **Which memory is called as primary memory?** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
+41. **Which memory is called as primary memory?** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
    A) Hard Disk  
    B) Pen Drive  
    C) Rom  
@@ -3463,7 +3393,7 @@
 
    </details>
 
-43. **Which unit holds data permanently?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
+42. **Which unit holds data permanently?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
    A) Input unit  
    B) Secondary storage unit  
    C) Output unit  
@@ -3495,7 +3425,7 @@
 
    </details>
 
-44. **Magnetic tape can serve as—** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+43. **Magnetic tape can serve as—** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
    A) Secondary storage media  
    B) Output media  
    C) Input media  
@@ -3534,7 +3464,7 @@
 
    </details>
 
-45. **Which is the faster memory?** *[DESCO Assistant Engineer (CSE) 2016 compact it 257 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
+44. **Which is the faster memory?** *[DESCO Assistant Engineer (CSE) 2016 compact it 257 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
    a. RAM  
    b. Secondary memory  
    c. DRAM  
@@ -3569,7 +3499,7 @@
 
    </details>
 
-46. **Which of the following terms is the most closely related to main memory?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank (IT) 2016 nipu bhai mcq 237], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047], [nipu bhai mcq 719]*  
+45. **Which of the following terms is the most closely related to main memory?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank (IT) 2016 nipu bhai mcq 237], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047], [nipu bhai mcq 719]*  
    A) Non-volatile  
    B) Permanent  
    C) Control unit  
@@ -3604,7 +3534,7 @@
 
    </details>
 
-47. **Which of the following is internal memory?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+46. **Which of the following is internal memory?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
    A) Disks  
    B) Pen Drives  
    C) RAM  
@@ -3638,7 +3568,7 @@
 
    </details>
 
-48. **Which of the following memories needs refreshing?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
+47. **Which of the following memories needs refreshing?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
    A) SRAM  
    B) DRAM  
    C) ROM  
@@ -3678,7 +3608,7 @@
 
    </details>
 
-49. **Which type of ROM is used in pen drive?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+48. **Which type of ROM is used in pen drive?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
    (a) Mask ROM  
    (b) EPROM  
    (c) CD ROM  
@@ -3715,7 +3645,7 @@
 
    </details>
 
-50. **A RAM chip is labeled as "2M x 16". What is the word size of the RAM?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+49. **A RAM chip is labeled as "2M x 16". What is the word size of the RAM?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
    (a) 2 Bytes  
    (b) 16 Bytes  
    (c) 2x16MB  
@@ -3761,7 +3691,7 @@
 
    </details>
 
-51. **Cache hit rate = 80%; cache access time = 5 ns; memory access time = 50 ns. Effective access time (ns) is:** *[49th Special BCS (Computer Science) nipu bhai mcq 829]*  
+50. **Cache hit rate = 80%; cache access time = 5 ns; memory access time = 50 ns. Effective access time (ns) is:** *[49th Special BCS (Computer Science) nipu bhai mcq 829]*  
    (a) 15  
    (b) 45  
    (c) 50  
@@ -3804,7 +3734,7 @@
 
    </details>
 
-52. **The Principle of Locality in memory systems helps to:** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
+51. **The Principle of Locality in memory systems helps to:** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
    (a) reduce CPU clock cycles  
    (b) Improve cache performance  
    (c) increase instruction length  
@@ -3843,7 +3773,7 @@
 
    </details>
 
-## Secondary Storage (HDD & Disk Organization) (15)
+## Secondary Storage (HDD & Disk Organization) (14)
 
 1. **Which interface is primarily used to connect an internal HDD or SSD to the motherboard?** *[Officer (IT) 2026 nipu bhai mcq 244], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*  
    (a) USB  
@@ -4003,47 +3933,7 @@
 
    </details>
 
-5. **SSDs are more durable than HDDs in extreme and harsh environments because** *[Senior Officer (IT) 2021 nipu bhai mcq 243], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 929]*  
-   (a) They don't have actuator arms  
-   (b) They use fast Electronic Memory  
-   (c) They do not use 0/1 as a data storage unit which is prone to crash  
-   (d) All of the above statements are true
-
-   answer: a — They don't have actuator arms  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) They don't have actuator arms.** An SSD has no moving parts. A hard disk has spinning platters and an *actuator arm* that swings the read/write head; a knock or strong vibration can make the head hit the platter and destroy data. An SSD has nothing like that to break.
-
-   **Why it is right**
-
-   An **HDD** (hard disk drive) is a mechanical device: platters spin at thousands of RPM, and the actuator arm moves the head a tiny distance above the surface. A drop, shock or heavy vibration can cause a *head crash*. An **SSD** (solid-state drive) stores data in NAND flash chips. It is fully electronic – no motor, no platter, no arm. This is why SSDs survive drops, shock, vibration and temperature swings much better than HDDs.
-
-   ![Parts of a hard disk drive: platter, spindle, head, actuator arm, actuator axis and actuator](images/microprocessor-and-computer-architecture-hdd-components-actuator-arm.webp)
-   *Figure: Components of an HDD – the moving actuator arm and platters that an SSD does not have. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-
-   - **(b) They use fast Electronic Memory** – this explains why SSDs are *faster*, not why they are more *durable*.
-   - **(c) They do not use 0/1 as a data storage unit** – false. Every digital storage device, SSD included, stores data as 0s and 1s.
-   - **(d) All of the above** – wrong, because (b) does not explain durability and (c) is false.
-
-   **Remember for the exam**
-
-   | | HDD | SSD |
-   |---|---|---|
-   | Storage | Magnetic platters | NAND flash chips |
-   | Moving parts | Yes (spindle, actuator arm) | None |
-   | Speed | Slower (seek + rotation) | Much faster |
-   | Shock resistance | Low | High |
-   | Noise / heat / power | More | Less |
-   | Cost per GB | Lower | Higher |
-   | Wear limit | Mechanical wear | Limited write (P/E) cycles |
-
-   </details>
-
-6. **DVD এর চেয়ে বেশী Data store করা যায় কোনটিতে?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+5. **DVD এর চেয়ে বেশী Data store করা যায় কোনটিতে?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (a) CD Rom  
    (b) Floppy  
    (c) Blue Ray disk  
@@ -4079,7 +3969,7 @@
 
    </details>
 
-7. **Place where large amount of data is stored outside central processing unit is called** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*  
+6. **Place where large amount of data is stored outside central processing unit is called** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*  
    A) Peripherals  
    B) Control unit  
    C) AI unit  
@@ -4111,7 +4001,7 @@
 
    </details>
 
-8. **Which of the following is major part of time taken when accessing data on the disk?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 583], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
+7. **Which of the following is major part of time taken when accessing data on the disk?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 583], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
    A) Settle time  
    B) Rotational delay  
    C) Waiting time  
@@ -4150,7 +4040,7 @@
 
    </details>
 
-9. **Which technology is used in Compact disks?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+8. **Which technology is used in Compact disks?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
    A) Mechanical  
    B) Electrical  
    C) Electromagnetic  
@@ -4186,7 +4076,7 @@
 
    </details>
 
-10. **Which of the following is a storage device?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+9. **Which of the following is a storage device?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
    A) Tape  
    B) Hard Disk  
    C) Floppy Disk  
@@ -4223,7 +4113,7 @@
 
    </details>
 
-11. **What does the disk drive of computer do?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+10. **What does the disk drive of computer do?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
    A) Rotate the Disk  
    B) Read the disk  
    C) Load a program form the disk into the memory  
@@ -4254,7 +4144,7 @@
 
    </details>
 
-12. **Which of the items below are considered removable storage media?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
+11. **Which of the items below are considered removable storage media?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
    A) Removable hard disk cartridges  
    B) (Magneto-optical) disk  
    C) Flexible disks cartridges  
@@ -4292,7 +4182,7 @@
 
    </details>
 
-13. **Before a disk can be used to store data, it must be-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
+12. **Before a disk can be used to store data, it must be-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
    A) Formatted  
    B) Reformatted  
    C) Addressed  
@@ -4334,7 +4224,7 @@
 
    </details>
 
-14. **A hard disk is divided into tracks which are further subdivided into ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
+13. **A hard disk is divided into tracks which are further subdivided into ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
    a. Clusters  
    b. Sectors  
    c. Vectors  
@@ -4366,7 +4256,7 @@
 
    </details>
 
-15. **Garbage collection is required in SSD, because:** *[49th Special BCS (Computer Science) nipu bhai mcq 839]*  
+14. **Garbage collection is required in SSD, because:** *[49th Special BCS (Computer Science) nipu bhai mcq 839]*  
    (a) SSD cells must be erased before being written  
    (b) SSDs cannot store large files  
    (c) SSDs do not support random access  

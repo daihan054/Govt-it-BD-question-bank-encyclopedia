@@ -1,20 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 18 subtopics · 324 questions
+**Table of Contents** — 18 subtopics · 316 questions
 
-- [Algebra (73)](#algebra-73)
-- [Percentage, Profit & Loss (42)](#percentage-profit--loss-42)
-- [Geometry (42)](#geometry-42)
+- [Algebra (72)](#algebra-72)
+- [Percentage, Profit & Loss (41)](#percentage-profit--loss-41)
+- [Geometry (39)](#geometry-39)
 - [Basic Arithmetic (23)](#basic-arithmetic-23)
 - [Arithmetic & Number Series (20)](#arithmetic--number-series-20)
 - [Set Theory (17)](#set-theory-17)
 - [Ratio & Proportion (13)](#ratio--proportion-13)
 - [Average & Age Problems (12)](#average--age-problems-12)
 - [Permutation & Combination (12)](#permutation--combination-12)
-- [Analytical Reasoning (11)](#analytical-reasoning-11)
-- [Speed, Time & Distance (11)](#speed-time--distance-11)
 - [Time, Work & Distance (11)](#time-work--distance-11)
 - [Probability & Statistics (11)](#probability--statistics-11)
-- [Time & Work (9)](#time--work-9)
+- [Analytical Reasoning (10)](#analytical-reasoning-10)
+- [Speed, Time & Distance (10)](#speed-time--distance-10)
+- [Time & Work (8)](#time--work-8)
 - [Trigonometry (6)](#trigonometry-6)
 - [Numerical Methods (6)](#numerical-methods-6)
 - [Mathematical Logic (3)](#mathematical-logic-3)
@@ -24,7 +24,7 @@
 
 ---
 
-## Algebra (73)
+## Algebra (72)
 
 1. **If x = 2 and y = 3, what is the value of 2x^2 + 3y^2? [ যদি x = 2 এবং y = 3, তাহলে 2x^2 + 3y^2 কত হবে?]** *[Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 219]*  
    (a) 25  
@@ -1029,44 +1029,7 @@
 
    </details>
 
-28. **The number 3 divides ‘a’ with a result of ‘b’ and a remainder of 2. The number 3 divides ‘b’ with a result of 2 and a remainder of 1. What is the value of ‘a’? [ ৩ দিয়ে ‘a’-কে ভাগ করলে ভাগফল হয় ‘b’ এবং ভাগশেষ ২। ৩ দিয়ে ‘b’-কে ভাগ করলে ভাগফল ২ এবং ভাগশেষ ১। ‘a’ এর মান কত? ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 345 (ET: ANZA)]*  
-   (a) 13  
-   (b) 17  
-   (c) 23  
-   (d) 21
-
-   answer: c — 23  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 23.** Use dividend = divisor × quotient + remainder twice. First b = 3 × 2 + 1 = 7, then a = 3 × 7 + 2 = 23.
-
-   **Step-by-step working**
-
-   - Step 1: The *division rule*: Dividend = Divisor × Quotient + Remainder. (Dividend is the number being divided.)
-   - Step 2: 3 divides b with quotient 2 and remainder 1: b = 3 × 2 + 1 = 7.
-   - Step 3: 3 divides a with quotient b and remainder 2: a = 3 × 7 + 2 = **23**.
-   - Check: 23 ÷ 3 = 7 remainder 2, and 7 ÷ 3 = 2 remainder 1. Correct.
-
-   This is called *successive division*: the quotient of one division becomes the number divided in the next. To find the original number, work backwards from the last division.
-
-   **Why the other options are wrong**
-
-   - (a) 13: 13 ÷ 3 = 4 remainder 1 — the remainder must be 2.
-   - (b) 17: 17 ÷ 3 = 5 remainder 2, but then 5 ÷ 3 = 1 remainder 2, not 2 remainder 1.
-   - (d) 21: 21 ÷ 3 leaves remainder 0.
-
-   **Remember for the exam**
-
-   - Dividend = Divisor × Quotient + Remainder.
-   - Remainder is always smaller than the divisor.
-   - Successive division: start from the last quotient and work back upward.
-   - Divisor = (Dividend − Remainder) ÷ Quotient.
-
-   </details>
-
-29. **3^{20}+3^{20}+3^{20}=?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
+28. **3^{20}+3^{20}+3^{20}=?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
    (a) 3^{20}  
    (b) 9^{20}  
    (c) 9^{60}  
@@ -1102,7 +1065,7 @@
 
    </details>
 
-30. **x+y = 7, xy = 10, (x-y)^2 এর মান কত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+29. **x+y = 7, xy = 10, (x-y)^2 এর মান কত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** 9
 
    <details>
@@ -1133,7 +1096,7 @@
 
    </details>
 
-31. **32^{x+y} = 16^{x+y}, what is the value x?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
+30. **32^{x+y} = 16^{x+y}, what is the value x?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
    (a) Y  
    (b) -y  
    (c) 2y  
@@ -1172,7 +1135,7 @@
 
    </details>
 
-32. **If \log_4(x)=12 then find \log_2(4/x)** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
+31. **If \log_4(x)=12 then find \log_2(4/x)** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
    (a) 22  
    (b) 23  
    (c) 26  
@@ -1216,7 +1179,7 @@
 
    </details>
 
-33. **2^{30}+2^{30}+2^{30}+2^{30}= কত?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
+32. **2^{30}+2^{30}+2^{30}+2^{30}= কত?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
    ক) 2^{120}  
    খ) 8^{30}  
    গ) 2^{32}  
@@ -1257,7 +1220,7 @@
 
    </details>
 
-34. **Given, x is a real number. What is the minimim value of x^2-4x+5?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+33. **Given, x is a real number. What is the minimim value of x^2-4x+5?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** 1
 
    <details>
@@ -1283,7 +1246,7 @@
 
    </details>
 
-35. **\sqrt{-4} \times \sqrt{-4} = কত?** *[BTRC Assistant Director (Technical) 2022 compact it 65 (ET: MIST)]*  
+34. **\sqrt{-4} \times \sqrt{-4} = কত?** *[BTRC Assistant Director (Technical) 2022 compact it 65 (ET: MIST)]*  
    উত্তর: -4
 
    <details>
@@ -1316,7 +1279,7 @@
 
    </details>
 
-36. **The function f(x)=x+\cos x is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+35. **The function f(x)=x+\cos x is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) Always increasing  
    (খ) always decreasing  
    (গ) Increasing for a certain range of x  
@@ -1354,7 +1317,7 @@
 
    </details>
 
-37. **If 6\sin^{-1}(x^2-6x+8.5) = \pi, then the value of x is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+36. **If 6\sin^{-1}(x^2-6x+8.5) = \pi, then the value of x is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 1  
    (খ) 2  
    (গ) 3  
@@ -1390,7 +1353,7 @@
 
    </details>
 
-38. **If \log_4 x = 12, then \log_2 \frac{x}{4} = ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+37. **If \log_4 x = 12, then \log_2 \frac{x}{4} = ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 11  
    (খ) 22  
    (গ) 44  
@@ -1426,7 +1389,7 @@
 
    </details>
 
-39. **Value for k, for which A = \begin{bmatrix} k & 8 \\ 4 & 2k \end{bmatrix} is a singular matrix is---?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+38. **Value for k, for which A = \begin{bmatrix} k & 8 \\ 4 & 2k \end{bmatrix} is a singular matrix is---?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) -4  
    (খ) 4  
    (গ) +4  
@@ -1463,7 +1426,7 @@
 
    </details>
 
-40. **A fraction becomes 1/3 when 1 is subtracted from the numerator and it becomes 1/4 when 8 is added to its denominator. Find the fraction.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+39. **A fraction becomes 1/3 when 1 is subtracted from the numerator and it becomes 1/4 when 8 is added to its denominator. Find the fraction.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 5/12  
    (খ) 3/32  
    (গ) 12/5  
@@ -1499,7 +1462,7 @@
 
    </details>
 
-41. **The scalar product of 5\hat{i}+\hat{j}-3\hat{k} and 3\hat{i}-4\hat{j}+7\hat{k} is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+40. **The scalar product of 5\hat{i}+\hat{j}-3\hat{k} and 3\hat{i}-4\hat{j}+7\hat{k} is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 10  
    (খ) -10  
    (গ) 15  
@@ -1542,7 +1505,7 @@
 
    </details>
 
-42. **If 5x+4y=22, 3x+3y-21, what is the value of x and y?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+41. **If 5x+4y=22, 3x+3y-21, what is the value of x and y?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) x=2, y=3  
    b) x=2, y=-4  
    c) x=3, y=7  
@@ -1580,7 +1543,7 @@
 
    </details>
 
-43. **If 3x+5y =14 and x-y = 6 then what is the average of x and y?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+42. **If 3x+5y =14 and x-y = 6 then what is the average of x and y?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) 1  
    b) 1.25  
    c) 2  
@@ -1614,7 +1577,7 @@
 
    </details>
 
-44. **If a = \sqrt{3} + \sqrt{2} then value of a^3 + \frac{1}{a^3} = ?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+43. **If a = \sqrt{3} + \sqrt{2} then value of a^3 + \frac{1}{a^3} = ?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) 10\sqrt{3}  
    b) 12\sqrt{3}  
    c) 12\sqrt{3}  
@@ -1655,7 +1618,7 @@
 
    </details>
 
-45. **Factorize a^3 - 7a - 6** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+44. **Factorize a^3 - 7a - 6** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) (a + 1) (a - 2) (a - 3)  
    b) (a - 1) (-2) (a - 3)
 
@@ -1691,7 +1654,7 @@
 
    </details>
 
-46. **x+y=5, x+4y=4, what is the value of 4x² + 20xy + 16y²?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+45. **x+y=5, x+4y=4, what is the value of 4x² + 20xy + 16y²?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. 60  
    b. 40  
    c. 20  
@@ -1724,7 +1687,7 @@
 
    </details>
 
-47. **If a² - b² = 20, a+b= 5, What is the value of a-b?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+46. **If a² - b² = 20, a+b= 5, What is the value of a-b?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. 3  
    b. 15  
    c. 5  
@@ -1760,7 +1723,7 @@
 
    </details>
 
-48. **What is the value of a, if 3x² + ax + a + 3 is divisible by x+2?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+47. **What is the value of a, if 3x² + ax + a + 3 is divisible by x+2?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 12  
    b. 13  
    c. 14  
@@ -1798,7 +1761,7 @@
 
    </details>
 
-49. **A vegetable cart sells a potato for $0.24 and a tomato for $0.76. Fred bought 12 vegetables in total. He only bought potatoes and tomatoes. If Fred paid $ 6.52 total, how many potatoes did he buy?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+48. **A vegetable cart sells a potato for $0.24 and a tomato for $0.76. Fred bought 12 vegetables in total. He only bought potatoes and tomatoes. If Fred paid $ 6.52 total, how many potatoes did he buy?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 2  
    b. 7  
    c. 5  
@@ -1835,7 +1798,7 @@
 
    </details>
 
-50. **The factors of 4x⁴ + 1 is-** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+49. **The factors of 4x⁴ + 1 is-** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. (2x² + 2x + 1) (2x² + 3x - 1)  
    b. (2x² + 3x + 1)(2x² + 3x - 1)  
    c. (2x² + 3x + 1) (2x² - 3x + 1)  
@@ -1875,7 +1838,7 @@
 
    </details>
 
-51. **A leading library charges c cents for the first week that a book is loaned and f cents for each day over one week. What is the cost for taking out a book for days, where d is greater than 7?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+50. **A leading library charges c cents for the first week that a book is loaned and f cents for each day over one week. What is the cost for taking out a book for days, where d is greater than 7?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) C+f(d-7)  
    b) C+fd  
    c) cd  
@@ -1913,7 +1876,7 @@
 
    </details>
 
-52. **The product of two positive numbers is p. If each of the numbers is increased by 2, the new product is how much greater than twice the sum of the two original numbers?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+51. **The product of two positive numbers is p. If each of the numbers is increased by 2, the new product is how much greater than twice the sum of the two original numbers?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
    (a) p times  
    (b) 2p times  
    (c) (p+4) times  
@@ -1950,7 +1913,7 @@
 
    </details>
 
-53. **If a, b and c are 3 consecutive integers and a>b>c, which of the following has the maximum value?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+52. **If a, b and c are 3 consecutive integers and a>b>c, which of the following has the maximum value?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
    (a) c + \frac{b}{a}  
    (b) a + \frac{b}{c}  
    (c) b + \frac{c}{a}  
@@ -1991,7 +1954,7 @@
 
    </details>
 
-54. **One dozen eggs and ten pounds of apples are currently of the same price. If the price of a dozen eggs rises by 10% and that of apples rises by 2% how much more will it cost to buy a dozen of eggs and ten pounds of apples?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+53. **One dozen eggs and ten pounds of apples are currently of the same price. If the price of a dozen eggs rises by 10% and that of apples rises by 2% how much more will it cost to buy a dozen of eggs and ten pounds of apples?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
    (a) 2%  
    (b) 10%  
    (c) 6%  
@@ -2028,7 +1991,7 @@
 
    </details>
 
-55. **There are n students in a school. If r % among the students are 12 years or younger, which of the following expressions represents the number of students who are older than 12?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+54. **There are n students in a school. If r % among the students are 12 years or younger, which of the following expressions represents the number of students who are older than 12?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) n(1-r)  
    (b) 100(1-r)  
    (c) n(1-r)/100  
@@ -2063,7 +2026,7 @@
 
    </details>
 
-56. **If x^3 < x^2 < x then the value of x could be** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+55. **If x^3 < x^2 < x then the value of x could be** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) 0  
    (b) 1  
    (c) 1/3  
@@ -2101,7 +2064,7 @@
 
    </details>
 
-57. **At any iteration of simplex method, if \Delta_j\ (Z_j - C_j) corresponding to any non-basic variable X_j is obtained as zero, the solution under the test is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
+56. **At any iteration of simplex method, if \Delta_j\ (Z_j - C_j) corresponding to any non-basic variable X_j is obtained as zero, the solution under the test is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
    (a) Degenerate solution  
    (b) Unbounded solution  
    (c) Alternative solution  
@@ -2140,7 +2103,7 @@
 
    </details>
 
-58. **In which of the following choices, p must be greater than q?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+57. **In which of the following choices, p must be greater than q?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
    (a) $0.9^p = 0.9^q$  
    (b) $0.9^p = 0.92^q$  
    (c) $9^p < 9^q$  
@@ -2178,7 +2141,7 @@
 
    </details>
 
-59. **If a, b and c are not equal to 0 or 1 and if $a^x = b$, $b^y = c$ and $c^z = a$, then xyz is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+58. **If a, b and c are not equal to 0 or 1 and if $a^x = b$, $b^y = c$ and $c^z = a$, then xyz is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
    (a) 0  
    (b) 1  
    (c) 2  
@@ -2215,7 +2178,7 @@
 
    </details>
 
-60. **If \log 2 = a and \log 5 = b, then \log 50 =?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+59. **If \log 2 = a and \log 5 = b, then \log 50 =?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) a + b  
    b) a + b^2  
    c) ab^2  
@@ -2252,7 +2215,7 @@
 
    </details>
 
-61. **If, x-y = 5, xy = 6, then x+y=?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+60. **If, x-y = 5, xy = 6, then x+y=?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 7  
    খ. \pm 7  
    গ. 1  
@@ -2292,7 +2255,7 @@
 
    </details>
 
-62. **The solution of equations x-y=2 and x+y=4;** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+61. **The solution of equations x-y=2 and x+y=4;** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 3 and 1  
    খ. 4 and 3  
    গ. 5 and 1  
@@ -2326,7 +2289,7 @@
 
    </details>
 
-63. **0.1 \times 0.01 + 1 = ?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+62. **0.1 \times 0.01 + 1 = ?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 1.01  
    খ. 1.001  
    গ. 2.01  
@@ -2369,7 +2332,7 @@
 
    </details>
 
-64. **If x + 2y = 4 and x/y = 2, then determine the value of x and y.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
+63. **If x + 2y = 4 and x/y = 2, then determine the value of x and y.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
    (a) 1, 2  
    (b) 1, 1  
    (c) 2, 1  
@@ -2409,7 +2372,7 @@
 
    </details>
 
-65. **Which one is a factor of $2x^4-5x^3+6x^2-5x+2$?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
+64. **Which one is a factor of $2x^4-5x^3+6x^2-5x+2$?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
    (a) x+1  
    (b) x-1  
    (c) x+2  
@@ -2445,7 +2408,7 @@
 
    </details>
 
-66. **A number consists of two digits; the sum of the digits is 10. If 72 is subtracted from the number, the digits are interchanged. Find the number.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
+65. **A number consists of two digits; the sum of the digits is 10. If 72 is subtracted from the number, the digits are interchanged. Find the number.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
    (a) 73  
    (b) 82  
    (c) 91  
@@ -2484,7 +2447,7 @@
 
    </details>
 
-67. **দুটি সংখ্যার গুণফল ১২০ এবং তাদের বর্গের যোগফল ২৮৯। সংখ্যাদ্বয়ের যোগফল কত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+66. **দুটি সংখ্যার গুণফল ১২০ এবং তাদের বর্গের যোগফল ২৮৯। সংখ্যাদ্বয়ের যোগফল কত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -2519,7 +2482,7 @@
 
    </details>
 
-68. **$\log_5 625$ = ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+67. **$\log_5 625$ = ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) 1  
    (b) 2  
    (c) 3  
@@ -2561,7 +2524,7 @@
 
    </details>
 
-69. **If $\log_x 144 = 4$, then the value of x = ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+68. **If $\log_x 144 = 4$, then the value of x = ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) 16  
    (b) $3\sqrt{2}$  
    (c) $2\sqrt{3}$  
@@ -2601,7 +2564,7 @@
 
    </details>
 
-70. **K iteration by Newton-Raphson of a following square root of a number increases accuracy in number of digits?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
+69. **K iteration by Newton-Raphson of a following square root of a number increases accuracy in number of digits?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
    A) k  
    B) 2k  
    C) 3k  
@@ -2648,7 +2611,7 @@
 
    </details>
 
-71. **Domain of a function is-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
+70. **Domain of a function is-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
    A) the maximal set of numbers for which function is defined  
    B) the maximal set of numbers which a function can take value.  
    C) it is the set of natural numbers for which a function is defined  
@@ -2690,7 +2653,7 @@
 
    </details>
 
-72. **If f is a function from R to R given by f(x) = 3x - 5, then $f^{-1}(x)$ is given by** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
+71. **If f is a function from R to R given by f(x) = 3x - 5, then $f^{-1}(x)$ is given by** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
    (a) 1/(3x-5)  
    (b) (x+5)/3  
    (c) does not exist since it is not a bijection  
@@ -2732,7 +2695,7 @@
 
    </details>
 
-73. **If for a square matrix A, A^2 = A then such a matrix known as-** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
+72. **If for a square matrix A, A^2 = A then such a matrix known as-** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
    A) Idempotent matrix  
    B) Orthogonal Matrix  
    C) Null Matrix  
@@ -2774,9 +2737,9 @@
 
    </details>
 
-## Percentage, Profit & Loss (42)
+## Percentage, Profit & Loss (41)
 
-1. **A man bought some eggs of which 10% are rotten. He gives 80% of the remainder to his neighbors. Now he is left with 36 eggs. How many eggs he bought?[ একজন ব্যক্তি কিছু ডিম কিনেছে, যার মধ্যে ১০% নষ্ট। অবশিষ্ট ডিমের ৮০% তিনি প্রতিবেশীদের দেয়। শেষপর্যন্ত তার কাছে ৩৬ ডিম রয়ে যায়। মোট কত ডিম তিনি কিনেছিলেন? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 496 (ET: ANZA)]*  
+1. **A man bought some eggs of which 10% are rotten. He gives 80% of the remainder to his neighbors. Now he is left with 36 eggs. How many eggs he bought?[ একজন ব্যক্তি কিছু ডিম কিনেছে, যার মধ্যে ১০% নষ্ট। অবশিষ্ট ডিমের ৮০% তিনি প্রতিবেশীদের দেয়। শেষপর্যন্ত তার কাছে ৩৬ ডিম রয়ে যায়। মোট কত ডিম তিনি কিনেছিলেন? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 496 (ET: ANZA)], [Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    (a) 40  
    (b) 100  
    (c) 200  
@@ -3400,47 +3363,7 @@
 
    </details>
 
-17. **A man bought some eggs of which 10% are rotten. He gives 80% of the remainder to his neighbors. Now he is left with 36 eggs. How many eggs he bought?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
-   (a) 40  
-   (b) 100  
-   (c) 201  
-   (d) 72
-
-   answer: c — 201  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 201 — the true answer is 200, and option (c) is a misprint of it.** 90% of the eggs are good, he keeps 20% of those, and 0.9 × 0.2 × x = 36 gives x = 200.
-
-   **Why it is right**
-
-   Work step by step on what is *left* each time. A percentage taken "of the remainder" applies to the new, smaller amount, not to the original.
-
-   - Let the eggs bought = x.
-   - Rotten = 10%, so good eggs = 90% of x = 0.9x.
-   - He gives away 80% of the good eggs, so he keeps 20% of them = 0.2 × 0.9x = 0.18x.
-   - 0.18x = 36, so x = 36 / 0.18 = **200**.
-
-   Check: 10% of 200 = 20 rotten → 180 good; 80% of 180 = 144 given away → 180 − 144 = 36 left ✓
-
-   No printed option is exactly 200. Option (c) 201 is the closest and is clearly a typing error for 200, so mark (c).
-
-   **Why the other options are wrong**
-
-   - (a) 40: 0.18 × 40 = 7.2 eggs left.
-   - (b) 100: 0.18 × 100 = 18 eggs left.
-   - (d) 72: 0.18 × 72 ≈ 13 eggs left.
-
-   **Remember for the exam**
-
-   - Successive "of the remainder" percentages are **multiplied**: kept fraction = (1 − 10%) × (1 − 80%) = 0.9 × 0.2 = 0.18.
-   - Original = final ÷ kept fraction = 36 ÷ 0.18.
-   - Quick test: the answer must make every step a whole number of eggs — 201 gives 20.1 rotten eggs, which is impossible.
-
-   </details>
-
-18. **১২% এর মুনাফা ২০০ টাকার মুনাফা ৯৬ টাকা হয় কত বছরে?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
+17. **১২% এর মুনাফা ২০০ টাকার মুনাফা ৯৬ টাকা হয় কত বছরে?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
    ক) ৪  
    খ) ৫  
    গ) ৬  
@@ -3478,7 +3401,7 @@
 
    </details>
 
-19. **কোন সংখ্যার ৩৭% থেকে ৩৭ বিয়োগ করলে বিয়োগফল ৩৭ হয়?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+18. **কোন সংখ্যার ৩৭% থেকে ৩৭ বিয়োগ করলে বিয়োগফল ৩৭ হয়?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. ৭৪  
    খ. ১১১  
    গ. ১৪৮  
@@ -3517,7 +3440,7 @@
 
    </details>
 
-20. **৪ টাকায় ৫ টি করে কিনে ৫ টাকায় ৪ টি করে বিক্রি করলে শতকরা কত লাভ হবে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+19. **৪ টাকায় ৫ টি করে কিনে ৫ টাকায় ৪ টি করে বিক্রি করলে শতকরা কত লাভ হবে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** ৫৬.২৫%
 
    <details>
@@ -3550,7 +3473,7 @@
 
    </details>
 
-21. **যদি তেলের মূল্য ২৫% বৃদ্ধি পায় তবে তেলের ব্যবহার শতকরা কত কমালে তেল বাবদ খরচ বৃদ্ধি পাবে না?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+20. **যদি তেলের মূল্য ২৫% বৃদ্ধি পায় তবে তেলের ব্যবহার শতকরা কত কমালে তেল বাবদ খরচ বৃদ্ধি পাবে না?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** ২০%
 
    <details>
@@ -3588,7 +3511,7 @@
 
    </details>
 
-22. **A tank is 40% full. If 16 liters of water is added to the tank, it becomes 4/5 full. The capacity of the tank is:** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
+21. **A tank is 40% full. If 16 liters of water is added to the tank, it becomes 4/5 full. The capacity of the tank is:** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
    (a) 32 liters  
    (b) 35liters  
    (c) 40 liters  
@@ -3626,7 +3549,7 @@
 
    </details>
 
-23. **In a class of 24 students, one half of the student take higher math & one third take physics and one fourth take both. How many take neither?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
+22. **In a class of 24 students, one half of the student take higher math & one third take physics and one fourth take both. How many take neither?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
    (a) 14  
    (b) 15  
    (c) 10  
@@ -3670,7 +3593,7 @@
 
    </details>
 
-24. **কোন আসল ৫ বছরে সরল সুদে বৃদ্ধি পেয়ে ১০,০০০ টাকা এবং ১০ বছরে বৃদ্ধি পেয়ে ১২,০০০ টাকা হবে?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
+23. **কোন আসল ৫ বছরে সরল সুদে বৃদ্ধি পেয়ে ১০,০০০ টাকা এবং ১০ বছরে বৃদ্ধি পেয়ে ১২,০০০ টাকা হবে?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
    ক) ৫০০০ টাকা  
    খ) ৬,৫০০ টাকা  
    গ) ৮০০০ টাকা  
@@ -3712,7 +3635,7 @@
 
    </details>
 
-25. **একটি পরীক্ষায় ৫২% শিক্ষার্থী বাংলায় এবং ৪২% শিক্ষার্থী ইংরেজীতে অকৃতকার্য হয়। উভয় বিষয়ে অকৃতকার্য শিক্ষার্থী ১৭% হলে উভয় বিষয়ে কৃতকার্য শিক্ষার্থী?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
+24. **একটি পরীক্ষায় ৫২% শিক্ষার্থী বাংলায় এবং ৪২% শিক্ষার্থী ইংরেজীতে অকৃতকার্য হয়। উভয় বিষয়ে অকৃতকার্য শিক্ষার্থী ১৭% হলে উভয় বিষয়ে কৃতকার্য শিক্ষার্থী?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
    ক) ২৩%  
    খ) ২৭%  
    গ) ২৮%  
@@ -3751,7 +3674,7 @@
 
    </details>
 
-26. **১০০ টাকায় ১২টি কলা ক্রয় করে, ১২০ টাকায় ১০টি কলা বিক্রয় করলে শতকরা লাভ হবে?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
+25. **১০০ টাকায় ১২টি কলা ক্রয় করে, ১২০ টাকায় ১০টি কলা বিক্রয় করলে শতকরা লাভ হবে?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
    ক) ২২%  
    খ) ৩০%  
    গ) ৩৩%  
@@ -3794,7 +3717,7 @@
 
    </details>
 
-27. **Alom sold a radio at the cost of 1950 taka at a loss of 25%. At what cost will he have to sell it to get a profit of 30%?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+26. **Alom sold a radio at the cost of 1950 taka at a loss of 25%. At what cost will he have to sell it to get a profit of 30%?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) 4000  
    b) 3380  
    c) 3580  
@@ -3831,7 +3754,7 @@
 
    </details>
 
-28. **The loss is 30% when 10 lemons are sold per taka. How many lemons are to be sold per taka to make a profit of 40%?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+27. **The loss is 30% when 10 lemons are sold per taka. How many lemons are to be sold per taka to make a profit of 40%?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) 2  
    b) 6  
    c) 5  
@@ -3868,7 +3791,7 @@
 
    </details>
 
-29. **Ahmed sold a t-shirt for TK. 810, and gain 8%. How much did he purchase it for?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+28. **Ahmed sold a t-shirt for TK. 810, and gain 8%. How much did he purchase it for?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. Tk. 750  
    b. Tk. 875  
    c. Tk. 745  
@@ -3904,7 +3827,7 @@
 
    </details>
 
-30. **A restaurant makes 20% profit after selling a set menu at a discount of 20%. What is the percentage increase of marked price?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+29. **A restaurant makes 20% profit after selling a set menu at a discount of 20%. What is the percentage increase of marked price?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. 30%  
    b. 20%  
    c. 40%  
@@ -3948,7 +3871,7 @@
 
    </details>
 
-31. **A lamp is manufactured to sell for $35.00, which yields a profit of 25% of cost. If the profit is to be reduced to 15% of cost, what will be the new retail price of the lamp?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+30. **A lamp is manufactured to sell for $35.00, which yields a profit of 25% of cost. If the profit is to be reduced to 15% of cost, what will be the new retail price of the lamp?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) $21.00  
    b) $28.00  
    c) $31.50  
@@ -3985,7 +3908,7 @@
 
    </details>
 
-32. **A manufacturer sells three products i.e. A, B and C Product A costs 200 and sells for 250. Product B costs 150 and sells for 180, product C costs 1000 and sells for 110. On which product, he has maximum percentage of profit?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+31. **A manufacturer sells three products i.e. A, B and C Product A costs 200 and sells for 250. Product B costs 150 and sells for 180, product C costs 1000 and sells for 110. On which product, he has maximum percentage of profit?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) B only  
    b) A and B both  
    c) A only  
@@ -4023,7 +3946,7 @@
 
    </details>
 
-33. **A wholesaler sells goods to a retailer at a profit of 20%. The retailer sells to the customer, who pays 80% more than the cost of the wholesaler. What is the retailer's profit?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+32. **A wholesaler sells goods to a retailer at a profit of 20%. The retailer sells to the customer, who pays 80% more than the cost of the wholesaler. What is the retailer's profit?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) 40%  
    (b) 50%  
    (c) 60%  
@@ -4061,7 +3984,7 @@
 
    </details>
 
-34. **The selling price of an article is Tk 39. If its cost price is numerically equal to its profit percent, then the cost price is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+33. **The selling price of an article is Tk 39. If its cost price is numerically equal to its profit percent, then the cost price is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
    (a) 13  
    (b) 17  
    (c) 30  
@@ -4102,7 +4025,7 @@
 
    </details>
 
-35. **A man spends 75% of his income. His income increases by 20% and his expenditure increases by 15%. His savings are then increased by-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+34. **A man spends 75% of his income. His income increases by 20% and his expenditure increases by 15%. His savings are then increased by-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) 5%  
    (b) 10%  
    (c) 23%  
@@ -4139,7 +4062,7 @@
 
    </details>
 
-36. **A shopkeeper lost 7.5% by selling an article. If he had bought it at 10% less and sold it for Tk 31 more, he would have gained 20%. Find the cost price of the article.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+35. **A shopkeeper lost 7.5% by selling an article. If he had bought it at 10% less and sold it for Tk 31 more, he would have gained 20%. Find the cost price of the article.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) 50 TK  
    (b) 125 TK  
    (c) 200 TK  
@@ -4187,7 +4110,7 @@
 
    </details>
 
-37. **If a pen is sold at taka 55 it makes a profit of 10%. What is its purchase cost?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+36. **If a pen is sold at taka 55 it makes a profit of 10%. What is its purchase cost?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 50  
    খ. 110  
    গ. 45  
@@ -4222,7 +4145,7 @@
 
    </details>
 
-38. **What is 3% of 0.07?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+37. **What is 3% of 0.07?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 21  
    খ. 0.21  
    গ. 0.021  
@@ -4271,7 +4194,7 @@
 
    </details>
 
-39. **একটি পেনড্রাইভ বিক্রয়ে দোকানদার ৫% ডিসকাউন্ট দেয়। ৭% ডিসকাউন্টে তার ১৫ টাকা কম লাভ হত। পেনড্রাইভটির তালিকা মূল্য কত টাকা?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+38. **একটি পেনড্রাইভ বিক্রয়ে দোকানদার ৫% ডিসকাউন্ট দেয়। ৭% ডিসকাউন্টে তার ১৫ টাকা কম লাভ হত। পেনড্রাইভটির তালিকা মূল্য কত টাকা?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) ৬১৭  
    (b) ৭১২  
    (c) ৭৮৩  
@@ -4310,7 +4233,7 @@
 
    </details>
 
-40. **300 মিলিলিটারের মিশ্রণে 12% লবণ আছে, যদি এর সাথে 200 মিলিলিটার পানি মিলানো হয় নতুন মিশ্রণে লবণের পরিমাণ কত শতাংশ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+39. **300 মিলিলিটারের মিশ্রণে 12% লবণ আছে, যদি এর সাথে 200 মিলিলিটার পানি মিলানো হয় নতুন মিশ্রণে লবণের পরিমাণ কত শতাংশ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) ৭.২%  
    (b) ৭.৫%  
    (c) ৬.৯%  
@@ -4349,7 +4272,7 @@
 
    </details>
 
-41. **The price of a pen is 25% more than the price of a book. The price of a pen holder is 50% more than the price of the book. By what percentage is the price of the pen holder more than the price of the pen?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+40. **The price of a pen is 25% more than the price of a book. The price of a pen holder is 50% more than the price of the book. By what percentage is the price of the pen holder more than the price of the pen?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) 20%  
    (b) 25%  
    (c) 35%  
@@ -4385,7 +4308,7 @@
 
    </details>
 
-42. **The difference of two numbers is 20% of the larger number. If the smaller number is 20, then the larger number is-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+41. **The difference of two numbers is 20% of the larger number. If the smaller number is 20, then the larger number is-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) 25  
    (b) 65  
    (c) 40  
@@ -4422,9 +4345,46 @@
 
    </details>
 
-## Geometry (42)
+## Geometry (39)
 
-1. **একটি রম্বসের কর্ণ 8 মি ও 6 হলে এর ক্ষেত্রফল কত?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
+1. **The area of a rectangle R with width 4 feet is equal to the area of a square S, which has a perimeter of 24 feet. The perimeter of the rectangle R is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 497 (ET: ANZA)]*  
+   (a) 9 ft  
+   (b) 16 ft  
+   (c) 24 ft  
+   (d) 26 ft
+
+   answer: d — 26 ft  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 26 ft.** Square S: side $= 24 \div 4 = 6$, area $= 36$. Rectangle R: same area, width 4, so length $= 9$. Perimeter of R $= 2(9 + 4) = 26$ ft.
+
+   **Why it is right**
+
+   Step 1: Perimeter of S $= 4 \times \text{side} = 24$, so side $= 6$ ft.
+
+   Step 2: Area of S $= 6^2 = 36$ sq ft.
+
+   Step 3: Area of R $=$ length $\times$ width $= 36$, with width $= 4$, so length $= 9$ ft.
+
+   Step 4: Perimeter of R $= 2(9 + 4) = 26$ ft.
+
+   **Why the other options are wrong**
+
+   - **(a) 9 ft** — the length of R, not its perimeter.
+   - **(b) 16 ft** — perimeter of a 4-ft square; wrong shape.
+   - **(c) 24 ft** — the square's perimeter; equal areas do not give equal perimeters.
+
+   **Remember for the exam**
+
+   - Among all rectangles with the same area, the **square** has the least perimeter (here 24 < 26).
+   - Square: side = perimeter ÷ 4. Rectangle: missing side = area ÷ known side.
+   - Perimeter $= 2(l + w)$, Area $= l \times w$.
+
+   </details>
+
+2. **একটি রম্বসের কর্ণ 8 মি ও 6 হলে এর ক্ষেত্রফল কত?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
    ক) ৪৮  
    খ) ২৪  
    গ) ৬৪  
@@ -4464,7 +4424,74 @@
 
    </details>
 
-2. **কোনো বৃত্তের ১২ মিটার দীর্ঘ একটি জ্যা কেন্দ্র থেকে ৮ মিটার দূরে অবস্থিত হলে বৃত্তটির ব্যাস কত?** *[CAAB Assistant Programmer 03-12-26]*  
+3. **The area of a square is three-fifths the area of a rectangle. The length of the rectangle is 25 cm and its breadth is 10 cm less than its length. What is the perimeter of the square?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 345 (ET: ANZA)]*  
+   (a) 60cm  
+   (b) 44cm  
+   (c) 80cm  
+   (d) cannot be determined
+
+   answer: a — 60cm  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 60 cm.** Breadth $= 25 - 10 = 15$ cm, so the rectangle's area is $25 \times 15 = 375$. Three-fifths of that is 225, so the square's side is 15 cm and its perimeter is $4 \times 15 = 60$ cm.
+
+   **Why it is right**
+
+   Step 1: Breadth $= 25 - 10 = 15$ cm ("10 cm less than its length").
+
+   Step 2: Rectangle area $= 25 \times 15 = 375$ cm².
+
+   Step 3: Square area $= \frac{3}{5} \times 375 = 225$ cm².
+
+   Step 4: Side of square $= \sqrt{225} = 15$ cm.
+
+   Step 5: Perimeter of square $= 4 \times 15 = 60$ cm.
+
+   **Why the other options are wrong**
+
+   - **(b) 44 cm** — side 11 → area 121; does not match 225.
+   - **(c) 80 cm** — side 20 → area 400; too big.
+   - **(d) cannot be determined** — every value needed is given, so it can be found.
+
+   **Remember for the exam**
+
+   - "Breadth is 10 cm less than length" → $b = l - 10$; do not read it as $b = 10$.
+   - Fraction of a quantity: multiply ($\frac{3}{5} \times 375$).
+   - Square: side $= \sqrt{\text{area}}$, perimeter $= 4 \times$ side, diagonal $= \text{side}\sqrt{2}$.
+   - Perfect squares to know: $15^2 = 225$, $25^2 = 625$, $35^2 = 1225$.
+
+   </details>
+
+4. **ঘড়িতে এখন ৪ টা বাজে, ঘণ্টার কাঁটা ও মিনিটের কাঁটার মধ্যকার কোণ কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+   **Ans:** ১২০ ডিগ্রি
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: 120°.** At 4:00 the hour hand points at 4 and the minute hand at 12. Each hour gap on the dial is 30°, so the angle is $4 \times 30° = 120°$.
+
+   **Why it is right**
+
+   The dial is 360° divided into 12 equal hour gaps: $360 \div 12 = 30°$ per gap.
+
+   Step 1: Minute hand at 12 → 0°.
+
+   Step 2: Hour hand at 4 → $4 \times 30 = 120°$.
+
+   Step 3: Difference $= 120°$. Check with the formula $|30H - 5.5M| = |120 - 0| = 120°$.
+
+   **Remember for the exam**
+
+   - Angle on the hour $= 30H$ (or $360 - 30H$ if that is over 180°).
+   - Minute hand speed: 6°/min; hour hand speed: 0.5°/min; relative speed: 5.5°/min.
+   - The hands are at right angles (90°) 44 times a day and in a straight line (opposite) 22 times a day.
+   - At 4:20 the angle is $|120 - 110| = 10°$ — the hour hand has moved 10° past 4.
+
+   </details>
+
+5. **কোনো বৃত্তের ১২ মিটার দীর্ঘ একটি জ্যা কেন্দ্র থেকে ৮ মিটার দূরে অবস্থিত হলে বৃত্তটির ব্যাস কত?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ১০  
    খ) ১২  
    গ) ১৮  
@@ -4508,7 +4535,7 @@
 
    </details>
 
-3. **একটি বর্গের এক বাহুর দৈর্ঘ্য ৫ ইঞ্চি হলে বর্গটির পরিসীমা কত?** *[CAAB Assistant Programmer 03-12-26]*  
+6. **একটি বর্গের এক বাহুর দৈর্ঘ্য ৫ ইঞ্চি হলে বর্গটির পরিসীমা কত?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ২০  
    খ) ২৫  
    গ) ২৪  
@@ -4543,7 +4570,7 @@
 
    </details>
 
-4. **সমকোণী ত্রিভুজের একটি কোণ ৩০° হলে সমকোণ ব্যতীত অপর কোণটি কত?** *[CAAB Assistant Programmer 03-12-26]*  
+7. **সমকোণী ত্রিভুজের একটি কোণ ৩০° হলে সমকোণ ব্যতীত অপর কোণটি কত?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ১২০°  
    খ) ৬০°  
    গ) ৯০°  
@@ -4575,7 +4602,7 @@
 
    </details>
 
-5. **Each interior angle of a regular polygon is 135°. How many diagonals does it have?** *[Assistant Maintenance Engineer 28-11-2026]*  
+8. **Each interior angle of a regular polygon is 135°. How many diagonals does it have?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) 44  
    B) 54  
    C) 20  
@@ -4620,7 +4647,7 @@
 
    </details>
 
-6. **The inradius of an equilateral triangle is 2√3 cm. Find its area.** *[Assistant Maintenance Engineer 28-11-2026]*  
+9. **The inradius of an equilateral triangle is 2√3 cm. Find its area.** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) 12√3 cm²  
    B) 24√3 cm²  
    C) 36√3 cm²  
@@ -4661,7 +4688,7 @@
 
    </details>
 
-7. **What is the smaller angle between the hour hand and the minute hand at 8:25?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
+10. **What is the smaller angle between the hour hand and the minute hand at 8:25?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 779]*  
    (a) 97.5°  
    (b) 100°  
    (c) 102.5°  
@@ -4700,7 +4727,7 @@
 
    </details>
 
-8. **The sum of the interior angles of a pentagon is:** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800]*  
+11. **The sum of the interior angles of a pentagon is:** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800]*  
    (a) 360  
    (b) 540  
    (c) 720  
@@ -4737,7 +4764,7 @@
 
    </details>
 
-9. **A square is inscribed in a circle, and the circle is inscribed in another square. What percentage of the larger square’s area is by the smaller square?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
+12. **A square is inscribed in a circle, and the circle is inscribed in another square. What percentage of the larger square’s area is by the smaller square?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
    (a) 40%  
    (b) 50%  
    (c) 60%  
@@ -4779,7 +4806,7 @@
 
    </details>
 
-10. **The perimeter of a rectangle is 40 cm and its length is 12 cm. What is its area?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+13. **The perimeter of a rectangle is 40 cm and its length is 12 cm. What is its area?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
    (a) 120 sq cm  
    (b) 144 sq cm  
    (c) 100 sq cm  
@@ -4816,7 +4843,7 @@
 
    </details>
 
-11. **Two small circular parks of diameter 16 meter and 12 meter are to be replaced by a bigger circular park. What would be the radius of this new park, if the new park has to occupy the same space as the two small parks? [ দুইটি ছোট বৃত্তাকার পার্কের ব্যাসার্ধ 16m এবং 12m। এই দুটি পার্ক মিলিয়ে নতুন বড় পার্ক বানালে নতুন পার্কের ব্যাসার্ধ কত হবে? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 497 (ET: ANZA)]*  
+14. **Two small circular parks of diameter 16 meter and 12 meter are to be replaced by a bigger circular park. What would be the radius of this new park, if the new park has to occupy the same space as the two small parks? [ দুইটি ছোট বৃত্তাকার পার্কের ব্যাসার্ধ 16m এবং 12m। এই দুটি পার্ক মিলিয়ে নতুন বড় পার্ক বানালে নতুন পার্কের ব্যাসার্ধ কত হবে? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 497 (ET: ANZA)]*  
    (a) 10 meter  
    (b) 14 meter  
    (c) 20 meter  
@@ -4855,44 +4882,7 @@
 
    </details>
 
-12. **The area of a rectangle R with width 4 feet is equal to the area of a square S, which has a perimeter of 24 feet. The perimeter of the rectangle R is— [ একটি আয়তক্ষেত্র R যার প্রস্থ 4 ft, এটি একটি বর্গক্ষেত্র S এর সমান এলাকা যার পরিধি 24 ft। আয়তক্ষেত্র R এর পরিধি কত? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 497 (ET: ANZA)]*  
-   (a) 9 ft  
-   (b) 16 ft  
-   (c) 24 ft  
-   (d) 26 ft
-
-   answer: d — 26 ft  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 26 ft.** The square's side is $24 \div 4 = 6$ ft, so its area is 36 sq ft. The rectangle has the same area with width 4, so its length is $36 \div 4 = 9$ ft and its perimeter is $2(9 + 4) = 26$ ft.
-
-   **Why it is right**
-
-   Step 1: Square S has perimeter 24 ft. A square's 4 sides are equal, so side $= 24 \div 4 = 6$ ft.
-
-   Step 2: Area of S $= 6 \times 6 = 36$ sq ft.
-
-   Step 3: Rectangle R has the same area, 36 sq ft, and width 4 ft, so length $= 36 \div 4 = 9$ ft.
-
-   Step 4: Perimeter of R $= 2(l + w) = 2(9 + 4) = 26$ ft.
-
-   **Why the other options are wrong**
-
-   - **(a) 9 ft** — this is the rectangle's **length**, not its perimeter.
-   - **(b) 16 ft** — this is $4 \times 4$, using the width alone.
-   - **(c) 24 ft** — this is the square's perimeter; equal area does not mean equal perimeter.
-
-   **Remember for the exam**
-
-   - Same area ≠ same perimeter. A square has the smallest perimeter for a given area.
-   - Square: side $= \frac{\text{perimeter}}{4}$, area $= \text{side}^2$.
-   - Rectangle: length $= \frac{\text{area}}{\text{width}}$, perimeter $= 2(l + w)$.
-
-   </details>
-
-13. **Two small circular parks of diameter 16 meter and 12 meter are to be replaced by a bigger circular park. What would be the radius of this new park, if the new park has to occupy the same space as the two small parks?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+15. **Two small circular parks of diameter 16 meter and 12 meter are to be replaced by a bigger circular park. What would be the radius of this new park, if the new park has to occupy the same space as the two small parks?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
    (a) 20 meter  
    (b) 15 meter  
    (c) 10 meter  
@@ -4930,44 +4920,7 @@
 
    </details>
 
-14. **The area of a rectangle R with width 4 feet is equal to the area of a square S, which has a perimeter of 24 feet. The perimeter of the rectangle R is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
-   (a) 9 ft  
-   (b) 16 ft  
-   (c) 24 ft  
-   (d) 26 ft
-
-   answer: d — 26 ft  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 26 ft.** Square S: side $= 24 \div 4 = 6$, area $= 36$. Rectangle R: same area, width 4, so length $= 9$. Perimeter of R $= 2(9 + 4) = 26$ ft.
-
-   **Why it is right**
-
-   Step 1: Perimeter of S $= 4 \times \text{side} = 24$, so side $= 6$ ft.
-
-   Step 2: Area of S $= 6^2 = 36$ sq ft.
-
-   Step 3: Area of R $=$ length $\times$ width $= 36$, with width $= 4$, so length $= 9$ ft.
-
-   Step 4: Perimeter of R $= 2(9 + 4) = 26$ ft.
-
-   **Why the other options are wrong**
-
-   - **(a) 9 ft** — the length of R, not its perimeter.
-   - **(b) 16 ft** — perimeter of a 4-ft square; wrong shape.
-   - **(c) 24 ft** — the square's perimeter; equal areas do not give equal perimeters.
-
-   **Remember for the exam**
-
-   - Among all rectangles with the same area, the **square** has the least perimeter (here 24 < 26).
-   - Square: side = perimeter ÷ 4. Rectangle: missing side = area ÷ known side.
-   - Perimeter $= 2(l + w)$, Area $= l \times w$.
-
-   </details>
-
-15. **সমকোণী ত্রিভুজের অতিভুজ 10 অপর বাহুদ্বয়ের একটি 6 হলে, অপরটি কত?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
+16. **সমকোণী ত্রিভুজের অতিভুজ 10 অপর বাহুদ্বয়ের একটি 6 হলে, অপরটি কত?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 448 (ET: BUET)]*  
    ক) ৭  
    খ) ৮  
    গ) ৯  
@@ -5006,7 +4959,7 @@
 
    </details>
 
-16. **একটি ষড়ভুজের বাহুগুলোকে একই দিকে বর্ধিত করলে উৎপন্ন বহিঃস্থ কোণসমূহের সমষ্টি কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+17. **একটি ষড়ভুজের বাহুগুলোকে একই দিকে বর্ধিত করলে উৎপন্ন বহিঃস্থ কোণসমূহের সমষ্টি কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. ১২০°  
    খ. ১৮০°  
    গ. ২৮০°  
@@ -5048,7 +5001,7 @@
 
    </details>
 
-17. **একটি গাড়ির ঢাকা প্রতি মিনিটে ৯০ বার ঘুরলে ১ সেকেন্ডে কত ডিগ্রি ঘুরবে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+18. **একটি গাড়ির ঢাকা প্রতি মিনিটে ৯০ বার ঘুরলে ১ সেকেন্ডে কত ডিগ্রি ঘুরবে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. ১৮০°  
    খ. ২৭০°  
    গ. ৩৭০°  
@@ -5086,7 +5039,7 @@
 
    </details>
 
-18. **সাড়ে ছয়টার সময় ঘণ্টা ও মিনিটের কাঁটার মধ্যে ক্ষুদ্রতম কোণের পরিমাণ কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+19. **সাড়ে ছয়টার সময় ঘণ্টা ও মিনিটের কাঁটার মধ্যে ক্ষুদ্রতম কোণের পরিমাণ কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. ৭.৫°  
    খ. ১৫°  
    গ. ২২.৫°  
@@ -5125,98 +5078,7 @@
 
    </details>
 
-19. **The area of a square is three-fifths the area of a rectangle. The length of the rectangle is 25 cm and its breadth is 10 cm. What is the perimeter of the square? [ একটি বর্গক্ষেত্রের ক্ষেত্রফল একটি আয়তক্ষেত্রের ক্ষেত্রফলের তিন-পঞ্চমাংশ। আয়তক্ষেত্রটির দৈর্ঘ্য ২৫ সেমি এবং প্রস্থ ১০ সেমি হলে বর্গক্ষেত্রটির পরিসীমা কত? ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 345 (ET: ANZA)]*  
-   (a) 60 cm  
-   (b) 44 cm  
-   (c) 80 cm  
-   (d) Cannot be determined
-
-   answer: none of the printed options is correct — see the explanation  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: none of the printed options fits the question as printed.** With breadth 10 cm the square's perimeter is $4\sqrt{150} = 20\sqrt{6} \approx 49$ cm. That value **can** be determined, so (d) is not right either. In the original exam the breadth is "10 cm **less than** the length", which gives **(a) 60 cm**.
-
-   **Working, as printed (breadth = 10 cm)**
-
-   Step 1: Rectangle area $= 25 \times 10 = 250$ cm².
-
-   Step 2: Square area $= \frac{3}{5} \times 250 = 150$ cm².
-
-   Step 3: Side $= \sqrt{150} = 5\sqrt{6} \approx 12.25$ cm.
-
-   Step 4: Perimeter $= 4 \times 5\sqrt{6} = 20\sqrt{6} \approx 48.99$ cm. This is not 60, 44 or 80.
-
-   **Working, original exam wording (breadth = 25 − 10 = 15 cm)**
-
-   Step 1: Rectangle area $= 25 \times 15 = 375$ cm².
-
-   Step 2: Square area $= \frac{3}{5} \times 375 = 225$ cm².
-
-   Step 3: Side $= \sqrt{225} = 15$ cm.
-
-   Step 4: Perimeter $= 4 \times 15 = 60$ cm → option (a).
-
-   The same question (from the same exam series) appears in this bank with the full wording "breadth is 10 cm less than its length", and published solutions give 60 cm. The words "less than its length" seem to have been lost when this copy was transcribed.
-
-   **Why the options fail (as printed)**
-
-   - **(a) 60 cm** — needs breadth 15 cm; correct only for the original wording.
-   - **(b) 44 cm** — side 11, area 121; matches neither version.
-   - **(c) 80 cm** — side 20, area 400; matches neither version.
-   - **(d) Cannot be determined** — wrong, because all the needed numbers are given; the answer is about 49 cm.
-
-   **Remember for the exam**
-
-   - "A is $\frac{3}{5}$ of B" → $A = \frac{3}{5} \times B$.
-   - Square: side $= \sqrt{\text{area}}$, perimeter $= 4 \times \text{side}$.
-   - Pick "cannot be determined" only when some needed value is truly missing, not when the answer is just an ugly number.
-   - Read "10 cm" and "10 cm less than" carefully — they give different rectangles.
-
-   </details>
-
-20. **The area of a square is three-fifths the area of a rectangle. The length of the rectangle is 25 cm and its breadth is 10 cm less than its length. What is the perimeter of the square?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
-   (a) 60cm  
-   (b) 44cm  
-   (c) 80cm  
-   (d) cannot be determined
-
-   answer: a — 60cm  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 60 cm.** Breadth $= 25 - 10 = 15$ cm, so the rectangle's area is $25 \times 15 = 375$. Three-fifths of that is 225, so the square's side is 15 cm and its perimeter is $4 \times 15 = 60$ cm.
-
-   **Why it is right**
-
-   Step 1: Breadth $= 25 - 10 = 15$ cm ("10 cm less than its length").
-
-   Step 2: Rectangle area $= 25 \times 15 = 375$ cm².
-
-   Step 3: Square area $= \frac{3}{5} \times 375 = 225$ cm².
-
-   Step 4: Side of square $= \sqrt{225} = 15$ cm.
-
-   Step 5: Perimeter of square $= 4 \times 15 = 60$ cm.
-
-   **Why the other options are wrong**
-
-   - **(b) 44 cm** — side 11 → area 121; does not match 225.
-   - **(c) 80 cm** — side 20 → area 400; too big.
-   - **(d) cannot be determined** — every value needed is given, so it can be found.
-
-   **Remember for the exam**
-
-   - "Breadth is 10 cm less than length" → $b = l - 10$; do not read it as $b = 10$.
-   - Fraction of a quantity: multiply ($\frac{3}{5} \times 375$).
-   - Square: side $= \sqrt{\text{area}}$, perimeter $= 4 \times$ side, diagonal $= \text{side}\sqrt{2}$.
-   - Perfect squares to know: $15^2 = 225$, $25^2 = 625$, $35^2 = 1225$.
-
-   </details>
-
-21. **If the radius is increased by 100% then by how much will the area of circle be increased?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
+20. **If the radius is increased by 100% then by how much will the area of circle be increased?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
    (a) 100  
    (b) 200  
    (c) 300  
@@ -5263,7 +5125,7 @@
 
    </details>
 
-22. **ত্রিভুজের তিন বাহুর দৈর্ঘ্য যথাক্রমে a,b এবং c** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+21. **ত্রিভুজের তিন বাহুর দৈর্ঘ্য যথাক্রমে a,b এবং c** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) a+b > c  
    (খ) a+b = c  
    (গ) a+b < c  
@@ -5297,7 +5159,7 @@
 
    </details>
 
-23. **একটি কোণের পরিমাপ ১৮১° হলে তাকে কি কোণ বলে?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+22. **একটি কোণের পরিমাপ ১৮১° হলে তাকে কি কোণ বলে?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) স্থূল কোণ  
    (খ) সমকোণ  
    (গ) সূক্ষ্ম কোণ  
@@ -5337,7 +5199,7 @@
 
    </details>
 
-24. **কোনটি ত্রিমাত্রিক বস্তু?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+23. **কোনটি ত্রিমাত্রিক বস্তু?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) তল  
    (খ) ঘনক  
    (গ) রেখা  
@@ -5375,7 +5237,7 @@
 
    </details>
 
-25. **বৃত্তস্থ সামান্তরিক কোনটি?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+24. **বৃত্তস্থ সামান্তরিক কোনটি?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) রম্বস  
    (খ) আয়ত  
    (গ) বর্গ  
@@ -5413,7 +5275,7 @@
 
    </details>
 
-26. **With reference to a 2 dimensional coordinate system, the vertices of a uniform and thin triangular pate are given by (0,0), (1,4) and (-7, 8) points. The centroid of the plate is-** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+25. **With reference to a 2 dimensional coordinate system, the vertices of a uniform and thin triangular pate are given by (0,0), (1,4) and (-7, 8) points. The centroid of the plate is-** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** (-2, 4)
 
    <details>
@@ -5444,62 +5306,7 @@
 
    </details>
 
-27. **ঘড়িতে এখন ৪ টা বাজে, ঘণ্টার কাটা ও মিনিটের কাটার মধ্যকার কোণ কত? ১২০ ডিগ্রি** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: 120°.** At exactly 4 o'clock the minute hand points at 12 and the hour hand points at 4. Each hour mark is 30° apart, so the angle is $4 \times 30° = 120°$.
-
-   **Why it is right**
-
-   A clock face is a full circle of 360° with 12 hour marks, so the gap between two neighbouring marks is $360° \div 12 = 30°$.
-
-   Step 1: At 4:00 the minute hand is at 12 (0°).
-
-   Step 2: The hour hand is exactly at 4, which is $4 \times 30° = 120°$ from 12.
-
-   Step 3: Angle between them $= 120°$. Using the formula $|30H - 5.5M| = |30 \times 4 - 0| = 120°$.
-
-   Since 120° is less than 180°, it is already the smaller angle (the reflex angle on the other side is 240°).
-
-   **Remember for the exam**
-
-   - On the hour: angle $= 30 \times H$ (use $360 - 30H$ if the result exceeds 180°).
-   - General formula: $\theta = |30H - 5.5M|$.
-   - 3:00 → 90°, 6:00 → 180°, 8:00 → 120° (240° the other way), 12:00 → 0°.
-   - The minute hand moves 6° per minute, the hour hand 0.5° per minute.
-
-   </details>
-
-28. **ঘড়িতে এখন ৪ টা বাজে, ঘণ্টার কাঁটা ও মিনিটের কাঁটার মধ্যকার কোণ কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
-   **Ans:** ১২০ ডিগ্রি
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: 120°.** At 4:00 the hour hand points at 4 and the minute hand at 12. Each hour gap on the dial is 30°, so the angle is $4 \times 30° = 120°$.
-
-   **Why it is right**
-
-   The dial is 360° divided into 12 equal hour gaps: $360 \div 12 = 30°$ per gap.
-
-   Step 1: Minute hand at 12 → 0°.
-
-   Step 2: Hour hand at 4 → $4 \times 30 = 120°$.
-
-   Step 3: Difference $= 120°$. Check with the formula $|30H - 5.5M| = |120 - 0| = 120°$.
-
-   **Remember for the exam**
-
-   - Angle on the hour $= 30H$ (or $360 - 30H$ if that is over 180°).
-   - Minute hand speed: 6°/min; hour hand speed: 0.5°/min; relative speed: 5.5°/min.
-   - The hands are at right angles (90°) 44 times a day and in a straight line (opposite) 22 times a day.
-   - At 4:20 the angle is $|120 - 110| = 10°$ — the hour hand has moved 10° past 4.
-
-   </details>
-
-29. **Find the area of a circle whose circumference is 22\text{ cm}?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+26. **Find the area of a circle whose circumference is 22\text{ cm}?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 35.2\text{ cm}^2  
    (খ) 38.5\text{ cm}^2  
    (গ) 41.7\text{ cm}^2  
@@ -5534,7 +5341,7 @@
 
    </details>
 
-30. **A pole 6\text{m} high casts a shadow 2\sqrt{3}\text{ m} long on the ground, they find the angle of elevation of sun.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+27. **A pole 6\text{m} high casts a shadow 2\sqrt{3}\text{ m} long on the ground, they find the angle of elevation of sun.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 30^\circ  
    (খ) 60^\circ  
    (গ) 45^\circ  
@@ -5577,7 +5384,7 @@
 
    </details>
 
-31. **You are looking at a billboard 40m away with an angle of elevation of 30⁰. At what height is the billboard?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+28. **You are looking at a billboard 40m away with an angle of elevation of 30⁰. At what height is the billboard?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 20  
    b. 30  
    c. 40  
@@ -5621,7 +5428,7 @@
 
    </details>
 
-32. **A ladder against a wall that tis perpendicular to the ground. If the bottom of the ladder is 4m away from the bottom of the wall, while the tip of the ladders is at a height of 3m, what is the length of the ladder?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+29. **A ladder against a wall that tis perpendicular to the ground. If the bottom of the ladder is 4m away from the bottom of the wall, while the tip of the ladders is at a height of 3m, what is the length of the ladder?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 7 m  
    b. 35 m  
    c. 5 m  
@@ -5651,7 +5458,7 @@
 
    </details>
 
-33. **The triangular base of a prism is a right triangle of sides a and b =2a. The height h of the prism is equal to 10mm and its volume is equal to 40 mm³. What will be the lengths of the sides a and b of the triangle?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+30. **The triangular base of a prism is a right triangle of sides a and b =2a. The height h of the prism is equal to 10mm and its volume is equal to 40 mm³. What will be the lengths of the sides a and b of the triangle?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) 2mm and 3mm  
    b) 1 mm and 4 mm  
    c) 2 mm and 2 mm  
@@ -5688,7 +5495,7 @@
 
    </details>
 
-34. **The hypotenuse of a right triangle is 2 centimeters more than the longer side of the triangle. The shorter side of the triangle is 7 centimeters less than the longer side. Find the length of the hypotenuse.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+31. **The hypotenuse of a right triangle is 2 centimeters more than the longer side of the triangle. The shorter side of the triangle is 7 centimeters less than the longer side. Find the length of the hypotenuse.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) 13  
    (b) 15  
    (c) 17  
@@ -5721,7 +5528,7 @@
 
    </details>
 
-35. **In a triangle the lengths of the sides are 5, 9 and x. Which statement is always true?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+32. **In a triangle the lengths of the sides are 5, 9 and x. Which statement is always true?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
    (a) x > 5  
    (b) x < 9  
    (c) 5 < x < 9  
@@ -5755,7 +5562,7 @@
 
    </details>
 
-36. **When base is 12 inch and height is 8inch of a triangle, its area?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+33. **When base is 12 inch and height is 8inch of a triangle, its area?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 96 sq-in  
    খ. 48 sq-in  
    গ. 48 in  
@@ -5790,7 +5597,7 @@
 
    </details>
 
-37. **What is the perimeter of a square, if its area is 400sq-m?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+34. **What is the perimeter of a square, if its area is 400sq-m?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 40m  
    খ. 80m  
    গ. 20m  
@@ -5821,7 +5628,7 @@
 
    </details>
 
-38. **xy লেখচিত্রে সমীকরণ $y = -\frac{1}{2}x - 3$ এর রেখা যদি (c, −c) বিন্দুর মধ্য দিয়ে যায়, তবে c এর মান কত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+35. **xy লেখচিত্রে সমীকরণ $y = -\frac{1}{2}x - 3$ এর রেখা যদি (c, −c) বিন্দুর মধ্য দিয়ে যায়, তবে c এর মান কত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -5846,7 +5653,7 @@
 
    </details>
 
-39. **If the radius of a circle is decreased by 20%, then the area is decreased by:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+36. **If the radius of a circle is decreased by 20%, then the area is decreased by:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) 20%  
    (b) 30%  
    (c) 36%  
@@ -5885,7 +5692,7 @@
 
    </details>
 
-40. **If the volume of a cube is 27 cubic meters, find the surface area of the cube.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+37. **If the volume of a cube is 27 cubic meters, find the surface area of the cube.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) 9 square meters  
    (b) 18 square meters  
    (c) 54 square meters  
@@ -5922,7 +5729,7 @@
 
    </details>
 
-41. **What is the distance between the line 8x+6y=17 and 8x+6y-37=0?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+38. **What is the distance between the line 8x+6y=17 and 8x+6y-37=0?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. -2  
    B. 1  
    C. 2  
@@ -5956,7 +5763,7 @@
 
    </details>
 
-42. **A polygon with 25 sides can be triangulated into how many triangles?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
+39. **A polygon with 25 sides can be triangulated into how many triangles?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
    (a) 23  
    (b) 20  
    (c) 22  
@@ -6906,7 +6713,41 @@
 
    </details>
 
-3. **K সংখ্যক ক্রমিক পূর্ণসংখ্যার যোগফল ৪১। সবচেয়ে ছোট সংখ্যাটি −৪০ হলে K-এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
+3. **The number 3 divides 'a' with a result of 'b' and a reminder of 2. The number 3 divides 'b' with a result of 2 and 'a' reminder of 1. What is the value of 'a'?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 345 (ET: ANZA)]*  
+   (a) 13  
+   (b) 17  
+   (c) 23  
+   (d) 21
+
+   answer: c — 23  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 23.** From the second sentence $b = 3 \times 2 + 1 = 7$, and from the first $a = 3 \times 7 + 2 = 23$.
+
+   **Why it is right:** Division rule: **Dividend = Divisor × Quotient + Remainder.** Here "result" means the quotient.
+
+   - "3 divides $b$ with a result of 2 and a remainder of 1" → $b = 3 \times 2 + 1 = 7$.
+   - "3 divides $a$ with a result of $b$ and a remainder of 2" → $a = 3 \times b + 2 = 3 \times 7 + 2 = 23$.
+   - Check: 23 ÷ 3 = 7 remainder 2, and 7 ÷ 3 = 2 remainder 1. Both match.
+
+   **Why the other options are wrong:**
+
+   - (a) 13 → 13 ÷ 3 = 4 remainder 1 (remainder must be 2).
+   - (b) 17 → 17 ÷ 3 = 5 remainder 2, but then $b = 5$, and 5 ÷ 3 = 1 remainder 2, not 2 remainder 1.
+   - (d) 21 → divisible by 3, remainder 0.
+
+   **Remember for the exam:**
+
+   - Dividend = Divisor × Quotient + Remainder.
+   - The remainder is always smaller than the divisor.
+   - For chained divisions, solve from the **last** (innermost) step backwards.
+   - Shortcut: $a = 3(3 \times 2 + 1) + 2 = 9 \times 2 + 3 \times 1 + 2 = 23$.
+
+   </details>
+
+4. **K সংখ্যক ক্রমিক পূর্ণসংখ্যার যোগফল ৪১। সবচেয়ে ছোট সংখ্যাটি −৪০ হলে K-এর মান কত?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ৪০  
    খ) ৪১  
    গ) ৮১  
@@ -6943,7 +6784,7 @@
 
    </details>
 
-4. **Find the missing number in the following sequence: 2, 6, 15, 31, 56, 92?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
+5. **Find the missing number in the following sequence: 2, 6, 15, 31, 56, 92?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
    (a) 128  
    (b) 135  
    (c) 141  
@@ -6982,7 +6823,7 @@
 
    </details>
 
-5. **What is the sum of 1 + 3 + 5 ….. + 21?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
+6. **What is the sum of 1 + 3 + 5 ….. + 21?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
    (a) 81  
    (b) 100  
    (c) 110  
@@ -7023,7 +6864,7 @@
 
    </details>
 
-6. **Find the missing number: 5, 11, 23, 47, ….. ?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
+7. **Find the missing number: 5, 11, 23, 47, ….. ?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
    (a) 91  
    (b) 93  
    (c) 95  
@@ -7059,7 +6900,7 @@
 
    </details>
 
-7. **তিন ক্রমের ম্যাজিক বর্গে ম্যাজিক সংখ্যা কোনটি?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+8. **তিন ক্রমের ম্যাজিক বর্গে ম্যাজিক সংখ্যা কোনটি?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) ১২  
    b) ১৫  
    c) ১৬  
@@ -7100,7 +6941,7 @@
 
    </details>
 
-8. **প্রথম n সংখ্যক বিজোড় স্বাভাবিক সংখ্যার সমষ্টি কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+9. **প্রথম n সংখ্যক বিজোড় স্বাভাবিক সংখ্যার সমষ্টি কত?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) 2n  
    b) n^2  
    c) n^3  
@@ -7139,7 +6980,7 @@
 
    </details>
 
-9. **1^2 + 2^2 + 3^2 + ................ + 7^2 ধারাটির সমষ্টি কত?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
+10. **1^2 + 2^2 + 3^2 + ................ + 7^2 ধারাটির সমষ্টি কত?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
    a) \frac{n(n+1)}{2}  
    b) \left\{\frac{n(n+1)}{2}\right\}  
    c) \frac{n(n+1)(n+2)}{6}  
@@ -7180,7 +7021,7 @@
 
    </details>
 
-10. **১ থেকে ৩০ পর্যন্ত সংখ্যাসমূহের যোগফল কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+11. **১ থেকে ৩০ পর্যন্ত সংখ্যাসমূহের যোগফল কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. ৩৫৫  
    খ. ৪৬৫  
    গ. ৫২৫  
@@ -7219,40 +7060,6 @@
 
    - Sum of an AP = $\frac{n}{2}(\text{first} + \text{last})$.
    - Sum from $a$ to $b$ = (sum 1 to $b$) − (sum 1 to $a - 1$).
-
-   </details>
-
-11. **The number 3 divides 'a' with a result of 'b' and a reminder of 2. The number 3 divides 'b' with a result of 2 and 'a' reminder of 1. What is the value of 'a'?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
-   (a) 13  
-   (b) 17  
-   (c) 23  
-   (d) 21
-
-   answer: c — 23  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 23.** From the second sentence $b = 3 \times 2 + 1 = 7$, and from the first $a = 3 \times 7 + 2 = 23$.
-
-   **Why it is right:** Division rule: **Dividend = Divisor × Quotient + Remainder.** Here "result" means the quotient.
-
-   - "3 divides $b$ with a result of 2 and a remainder of 1" → $b = 3 \times 2 + 1 = 7$.
-   - "3 divides $a$ with a result of $b$ and a remainder of 2" → $a = 3 \times b + 2 = 3 \times 7 + 2 = 23$.
-   - Check: 23 ÷ 3 = 7 remainder 2, and 7 ÷ 3 = 2 remainder 1. Both match.
-
-   **Why the other options are wrong:**
-
-   - (a) 13 → 13 ÷ 3 = 4 remainder 1 (remainder must be 2).
-   - (b) 17 → 17 ÷ 3 = 5 remainder 2, but then $b = 5$, and 5 ÷ 3 = 1 remainder 2, not 2 remainder 1.
-   - (d) 21 → divisible by 3, remainder 0.
-
-   **Remember for the exam:**
-
-   - Dividend = Divisor × Quotient + Remainder.
-   - The remainder is always smaller than the divisor.
-   - For chained divisions, solve from the **last** (innermost) step backwards.
-   - Shortcut: $a = 3(3 \times 2 + 1) + 2 = 9 \times 2 + 3 \times 1 + 2 = 23$.
 
    </details>
 
@@ -9288,7 +9095,7 @@
 
    </details>
 
-4. **In how many ways can a group of 5 men and 2 women be made out of a total of 7 men and 3 women?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
+4. **In how many ways can a group of 5 men and 2 women be made out of a total of 7 men and 3 women?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 345 (ET: ANZA)]*  
    (a) 45  
    (b) 90  
    (c) 63  
@@ -9602,878 +9409,6 @@
    - n bits can store numbers from 0 to $2^n - 1$.
    - Strings of length n with exactly r ones = $^nC_r$.
    - Binary palindromes of length n = $2^{\lceil n/2 \rceil}$ (length 5 → 8).
-
-   </details>
-
-## Analytical Reasoning (11)
-
-1. **X is 40 meters to the southwest of Z. Y is 40 meters to the southeast of Z. In which direction is Y from X?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. North  
-   খ. South  
-   গ. East  
-   ঘ. West
-
-   answer: গ — East  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) East.** X and Y are both 40 m from Z and equally far south, so they are on the same horizontal line; X is to the west and Y to the east, so Y is due **east** of X.
-
-   Put Z at the centre (0, 0) with north up and east to the right.
-
-   **Step 1:** Southwest means equal amounts south and west. 40 m southwest gives X at $\left(-\dfrac{40}{\sqrt{2}}, -\dfrac{40}{\sqrt{2}}\right) \approx (-28.28, -28.28)$.
-
-   **Step 2:** Southeast means equal amounts south and east. Y is at $\left(+\dfrac{40}{\sqrt{2}}, -\dfrac{40}{\sqrt{2}}\right) \approx (28.28, -28.28)$.
-
-   **Step 3:** Both have the same y-value (−28.28), so the line from X to Y is horizontal. Y's x-value is larger, so Y is to the east of X. The distance XY = $2 \times 28.28 \approx 56.57$ m.
-
-   A quick picture: the angle between southwest and southeast at Z is 90°, and Z is straight north of the middle of XY.
-
-   Why the other options are wrong:
-
-   - **(ক) North** and **(খ) South** — X and Y are at the same "south" level, so neither is north or south of the other.
-   - **(ঘ) West** — that is the direction of X from Y, the reverse of what is asked.
-
-   **Remember for the exam**
-
-   - "Direction of Y from X" → stand at X and look toward Y.
-   - SW and SE at equal distances → same latitude → East–West line.
-   - NE and NW at equal distances → also an East–West line.
-   - Opposite directions: N ↔ S, E ↔ W, NE ↔ SW, NW ↔ SE.
-
-   </details>
-
-2. **A's father's wife's mother has only one child, C. What is C's relationship to A?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. Father  
-   খ. Mother  
-   গ. Grandmother  
-   ঘ. Aunt
-
-   answer: খ — Mother  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) Mother.** A's father's wife is A's mother; her mother is A's grandmother; the grandmother has only one child, so that child C must be A's mother.
-
-   Break the chain one step at a time:
-
-   - **A's father's wife** = A's mother.
-   - **A's mother's mother** = A's maternal grandmother.
-   - The grandmother's **only child** is C. But A's mother is already a child of this grandmother. Since there is only one child, C and A's mother must be the same person.
-
-   So **C is A's mother**.
-
-   Why the other options are wrong:
-
-   - **(ক) Father** — C is the child of A's maternal grandmother, so C is on the mother's side; the father is not her child.
-   - **(গ) Grandmother** — the grandmother is C's mother, not C.
-   - **(ঘ) Aunt** — an aunt would be a second child of the grandmother, but she has only one child.
-
-   **Remember for the exam**
-
-   - "Father's wife" = mother (unless stepmother is stated).
-   - "Only child" clues force the person to be the parent already in the chain.
-   - Mother's mother = maternal grandmother; father's mother = paternal grandmother.
-   - Mother's brother = maternal uncle (mama); father's brother = paternal uncle (chacha).
-
-   </details>
-
-3. **A's father's wife's father has only one child, B. What is A's relationship to B?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. Son  
-   খ. Daughter  
-   গ. Nephew/Niece  
-   ঘ. Cousin
-
-   answer: ক — Son  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) Son** (as keyed). B is A's mother, so A is B's child; the question does not state A's gender, so "Son" or "Daughter" would both fit — the key takes A as male.
-
-   Follow the chain:
-
-   - **A's father's wife** = A's mother.
-   - **A's mother's father** = A's maternal grandfather.
-   - The grandfather has **only one child**, B. A's mother is already his child, so B is A's mother.
-
-   So B is A's mother, and A is B's **child**. Since the exam key gives "Son", A is taken to be male. Note the ambiguity: if A were female, the answer would be "Daughter".
-
-   Why the other options are wrong:
-
-   - **(খ) Daughter** — possible only if A is female; the question does not say so, and the key uses "Son".
-   - **(গ) Nephew/Niece** — A would be a nephew or niece only if B were a sibling of A's mother, but the grandfather has only one child.
-   - **(ঘ) Cousin** — cousins are children of siblings of a parent; there is no such sibling here.
-
-   **Remember for the exam**
-
-   - Read who is "A's relation to B" versus "B's relation to A" — the answer flips (mother ↔ son/daughter).
-   - "Only child" means the person is the parent already in the chain.
-   - When gender is not given, choose the option that fits the generation; note that the key may assume male.
-
-   </details>
-
-4. **নিচের কোন শব্দটি অন্যদের সঙ্গে সঙ্গতিপূর্ণ নয়?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
-   ক. ত্রিভুজ
-   খ. বৃত্ত
-   গ. ডিম্বাকার
-   ঘ. গোলক
-
-   answer: ঘ — গোলক  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) গোলক.** A গোলক (sphere) is a three-dimensional (3D) solid; the other three are flat, two-dimensional (2D) shapes.
-
-   **Why:** A **2D shape** lies on a flat surface. It has only length and width, so it has an area but no volume. A **3D solid** also has height or depth, so it takes up space and has a volume.
-   - ত্রিভুজ (triangle) — flat, 2D.
-   - বৃত্ত (circle) — flat, 2D.
-   - ডিম্বাকার (oval / ellipse) — flat, 2D.
-   - গোলক (sphere, like a ball) — solid, 3D.
-
-   So গোলক is the odd one out.
-
-   **Remember for the exam — 2D shape vs its 3D partner:**
-
-   | 2D (flat) | 3D (solid) |
-   |---|---|
-   | বৃত্ত (circle) | গোলক (sphere), সিলিন্ডার (cylinder), কোণক (cone) |
-   | বর্গ (square) | ঘনক (cube) |
-   | আয়ত (rectangle) | আয়তঘন (cuboid) |
-   | ত্রিভুজ (triangle) | পিরামিড (pyramid) |
-   | উপবৃত্ত / ডিম্বাকার (ellipse) | ডিম্বাকার ঘনবস্তু (ellipsoid) |
-
-   - Odd-one-out questions usually hide one rule (2D vs 3D, living vs non-living, synonym vs antonym). Find the rule that three options share.
-
-   </details>
-
-5. **সঙ্গতিপূর্ণ শব্দ দিয়ে শূন্যস্থান পূরণ করুন- কাপ : ঠোঁট :: পাখি : ...?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
-   ক. ঘাস
-   খ. বন
-   গ. ঠোঁট
-   ঘ. ঝোপঝাড়
-
-   answer: গ — ঠোঁট  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) ঠোঁট.** This is the Bengali form of the classic analogy "Cup : Lip :: Bird : Beak". In Bengali both "lip" and "beak" are ঠোঁট.
-
-   **Why:** An analogy (সাদৃশ্য) asks you to find the same relationship in the second pair. We drink from a cup using our lips (ঠোঁট), so the lip is the body part that works with a cup. A bird picks up and eats food with its beak, which in Bengali is also called ঠোঁট. So the matching word for পাখি is ঠোঁট.
-
-   **Why the others are wrong:**
-   - (ক) ঘাস (grass) — something some animals eat, not a body part.
-   - (খ) বন (forest) — a place where a bird lives.
-   - (ঘ) ঝোপঝাড় (bushes) — also a place, not a body part.
-
-   **Remember for the exam — how to solve analogies:**
-   - Step 1: say the first pair as a sentence ("a cup is used with the lips").
-   - Step 2: use the same sentence for the second pair ("a bird is used with its ___").
-   - Common relation types: part–whole (wheel : car), worker–tool (carpenter : saw), animal–home (bird : nest, lion : den), animal–young (cow : calf, dog : puppy), synonym (big : large), antonym (hot : cold).
-
-   </details>
-
-6. **সঙ্গতিপূর্ণ শব্দ দিয়ে শূন্যস্থান পূরণ কর- দ্বিপদ : চতুষ্পদ :: উটপাখি : ........?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
-   ক. বিড়াল
-   খ. ক্যাঙ্গারু
-   গ. পেঙ্গুইন
-   ঘ. হাঁস
-
-   answer: ক — বিড়াল  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) বিড়াল.** দ্বিপদ (two-footed) : চতুষ্পদ (four-footed) :: উটপাখি (ostrich, two-footed) : বিড়াল (cat, four-footed).
-
-   **Why:** The first pair compares an animal with **two legs** (biped) to one with **four legs** (quadruped). The ostrich is a bird that walks on two legs, so it stands for "দ্বিপদ". The blank needs an animal that walks on four legs. The cat is a clear quadruped.
-
-   **Why the others are wrong:**
-   - (খ) ক্যাঙ্গারু — it hops on its two strong back legs, so it is usually counted as a biped mover, not a clear quadruped.
-   - (গ) পেঙ্গুইন — a bird; it walks on two legs.
-   - (ঘ) হাঁস — a bird; it walks on two legs.
-
-   **Remember for the exam:**
-
-   | Term | Meaning | Examples |
-   |---|---|---|
-   | দ্বিপদ (biped) | walks on two legs | human, all birds, kangaroo (hopping) |
-   | চতুষ্পদ (quadruped) | walks on four legs | cat, dog, cow, horse, elephant |
-   | ষট্পদ (hexapod) | six legs | insects (e.g. bee — ষট্পদ is also a Bengali word for bee) |
-   | অষ্টপদ | eight legs | spider |
-   | অপদ | no legs | snake |
-
-   </details>
-
-7. **A went 5 meters to the north, then 3 meters to the east, and then 2 meters to the south. What is the distance from A's starting point to his final position?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
-   (a) 4.24 meters  
-   (b) 5.24 meters  
-   (c) 3.24 meters  
-   (d) 4 meters
-
-   answer: a — 4.24 meters  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 4.24 meters.** After cancelling the south walk, A is 3 m north and 3 m east of the start, so the straight-line distance is $\sqrt{3^2 + 3^2} = \sqrt{18} \approx 4.24$ m.
-
-   **Step 1 (north–south):** 5 m north, then 2 m south → net $5 - 2 = 3$ m north.
-
-   **Step 2 (east–west):** 3 m east → net 3 m east.
-
-   **Step 3 (Pythagoras):** The net north move and the net east move form the two short sides of a right triangle. The distance from the start is the long side (hypotenuse):
-
-   $d = \sqrt{3^2 + 3^2} = \sqrt{9 + 9} = \sqrt{18} = 3\sqrt{2} \approx 4.24$ m
-
-   The final position is to the **north-east** of the start (equal north and east parts).
-
-   Why the other options are wrong:
-
-   - **(b) 5.24 m** and **(c) 3.24 m** — not equal to $\sqrt{18}$.
-   - **(d) 4 m** — would need the sides to give $\sqrt{16}$; it rounds the answer wrongly.
-
-   **Remember for the exam**
-
-   - Net movement: add moves in the same direction, subtract opposite ones (N − S, E − W).
-   - Distance = $\sqrt{(\text{net N–S})^2 + (\text{net E–W})^2}$
-   - $\sqrt{2} \approx 1.414$, so $3\sqrt{2} \approx 4.24$, $5\sqrt{2} \approx 7.07$
-   - Common triples: 3-4-5, 5-12-13, 6-8-10, 8-15-17
-
-   </details>
-
-8. **There are 8 balls, and one of them is heavier than the other 7, which are of the same weight. How many weighings are required to guarantee finding the heavier ball?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
-   (a) 1  
-   (b) 2  
-   (c) 3  
-   (d) 4
-
-   answer: b — 2  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 2.** Split the 8 balls into groups of 3, 3 and 2. One weighing cuts the suspects to at most 3, and a second weighing finds the heavy ball.
-
-   A *balance* (two-pan scale) has three outcomes: left side heavier, right side heavier, or both equal. So each weighing can split the suspects into **three** groups, not two.
-
-   **Weighing 1:** Put 3 balls on each pan, keep 2 aside.
-
-   - If one side is heavier, the heavy ball is among those 3.
-   - If they balance, the heavy ball is among the 2 kept aside.
-
-   **Weighing 2:**
-
-   - If 3 suspects remain: put 1 against 1. The heavier pan shows the ball; if they balance, it is the third ball.
-   - If 2 suspects remain: put 1 against 1; the heavier pan shows the ball.
-
-   So 2 weighings always find it.
-
-   Why the other options are wrong:
-
-   - **(a) 1** — one weighing can separate at most 3 groups, but 8 balls need more.
-   - **(c) 3** — this is what you get by halving (4 vs 4, then 2 vs 2, then 1 vs 1); it works but is not the minimum.
-   - **(d) 4** — more than needed.
-
-   **Remember for the exam**
-
-   - With one known heavier (or lighter) ball, k weighings can handle up to $3^k$ balls.
-   - Minimum weighings = smallest k with $3^k \geq n$: 3 balls → 1, 4–9 balls → 2, 10–27 balls → 3.
-   - Here $3^1 = 3 < 8 \leq 9 = 3^2$, so k = 2.
-   - 12 balls with one odd ball (heavier **or** lighter, unknown) need 3 weighings.
-
-   </details>
-
-9. **Which of the following resembles OATH: PROMISE? [ নিচের কোনটি OATH : PROMISE-এর মতো সম্পর্ক প্রকাশ করে? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 493 (ET: ANZA)]*  
-   (a) Contract : Agreement  
-   (b) Deed : Attorney  
-   (c) Title : Estate  
-   (d) Job : Loyalty
-
-   answer: a — Contract : Agreement  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Contract : Agreement.** An *oath* is a formal, serious kind of *promise*. In the same way, a *contract* is a formal kind of *agreement* — one that the law can enforce.
-
-   **How to solve an analogy:** First put the given pair into one short sentence. Here: "An oath is a solemn (very serious) promise." Then try the same sentence on every option. Only the pair that fits the sentence exactly is correct.
-
-   - "A contract is a formal agreement" — fits perfectly. Both pairs are "special, binding form : general idea".
-
-   **Why the other options are wrong:**
-   - (b) Deed : Attorney — a *deed* is a legal document; an *attorney* is a lawyer. A deed is not a kind of attorney.
-   - (c) Title : Estate — a *title* is the legal right of ownership over an *estate* (property). That is "right over a thing", not "a formal kind of".
-   - (d) Job : Loyalty — loyalty may be expected in a job, but a job is not a form of loyalty.
-
-   **Remember for the exam:**
-
-   | Relation type | Example pair |
-   |---|---|
-   | Formal / binding form of | Oath : Promise, Contract : Agreement, Vow : Pledge |
-   | Part : Whole | Page : Book |
-   | Worker : Tool | Carpenter : Saw |
-   | Cause : Effect | Virus : Disease |
-
-   - Make a "bridge sentence" for the question pair first; then test each option with the same sentence.
-
-   </details>
-
-10. **All birds have beaks, and all sparrows are birds, so all sparrows must have beaks. **Ans: Syllogism**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
-
-**বিদ্যুৎ আবিষ্কার কততম শিল্প বিপ্লবের সূচনা সম্পর্কিত?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
-   ক. ২য়
-   খ. ৩য়
-   গ. ৬ষ্ঠ
-   ঘ. ৪র্থ
-
-   answer: ক — ২য়  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: ক — "২য়" (the Second Industrial Revolution).** The use of electricity as a power source is the main mark of the Second Industrial Revolution, which began in the late 19th century (around 1870).
-
-   **Why it is right:** Historians split modern industrial history into "revolutions", each started by a new source of power or technology. The first one ran on steam. The second one came when electricity began to power factories and mass production (assembly lines), along with steel, oil and the telephone. So electricity belongs to the second revolution.
-
-   **Why the other options are wrong:**
-   - খ "৩য়" (third) — the Third Industrial Revolution is the digital one: computers, semiconductors and the internet (from about the 1960s–70s).
-   - গ "৬ষ্ঠ" (sixth) — no sixth industrial revolution is recognised.
-   - ঘ "৪র্থ" (fourth) — the Fourth Industrial Revolution is the present age of cyber-physical systems, AI, IoT and robotics (the term "Industry 4.0" dates from 2011).
-
-   **Remember for the exam:**
-
-   | Revolution | Roughly when | Driving technology |
-   |---|---|---|
-   | First | 1760s–1840 | Steam engine, mechanisation |
-   | Second | about 1870 onward | Electricity, mass production |
-   | Third | about 1960s–70s | Computers, electronics, internet |
-   | Fourth | 2010s onward | AI, IoT, robotics, cyber-physical systems |
-
-   - The phrase "Fourth Industrial Revolution" was made popular by Klaus Schwab of the World Economic Forum (2016).
-   - This block also holds the syllogism item (answered at its end) and several other RPCL 2025 questions, each with its own answer line.
-
-   </details>
-
-**ম্যারাথন যেমন একটি দৌড়, ঠিক তেমনি শীতঘুমদাতা (hibernation) হলো-** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
-   ক. শীত
-   খ. গ্রীষ্ম
-   গ. ঘুম
-   ঘ. জেগে থাকা
-   answer: গ — ঘুম
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   ম্যারাথন হলো এক প্রকার দৌড়, আর হাইবারনেশন (hibernation) হলো শীতকালীন ঘুম (winter sleep)।
-
-   </details>
-
-**রামন বলছে 'অনূজের মা হলো আমার মায়ের একমাত্র মেয়ে' তাহলে রামনের সাথে অনূজের সম্পর্ক কি?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
-   ক ভাই
-   খ ভাগিনা
-   গ বাবা
-   ঘ কোনটি নয়
-   answer: খ — ভাগিনা
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   রামনের মায়ের একমাত্র মেয়ে হলো রামনের বোন। রামনের বোন যদি অনূজের মা হয়, তবে রামন অনূজের মামা, এবং অনূজ রামনের ভাগিনা।
-
-   </details>
-
-**এই চিত্রটিতে মোট কতটি ত্রিভুজ আছে?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
-   ক. ২০
-   খ. ২০ এর অধিক
-   গ. ১৬
-   ঘ. ১৮
-   answer: [None/Missing]
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   চিত্রটি অনুপস্থিত থাকায় সঠিক উত্তর দেওয়া সম্ভব নয়।
-
-   </details>
-
-**নিচের সংখ্যার ধারাটিতে ভুল সংখ্যা খুঁজে বের করুন: ৮,১৩, ২১, ৩২, ৪৭, ৬৩, ৮৩** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
-   ক. ৪৭
-   খ. ৬৩
-   গ. ৩২
-   ঘ. ৮৩
-   answer: ক — ৪৭
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   পার্থক্যগুলো হলো ৫, ৮, ১১, ১৪, ১৭, ২০ (৩ করে বাড়ছে)। ৩২ + ১৪ = ৪৬ হওয়ার কথা, কিন্তু আছে ৪৭।
-
-   </details>
-
-**একটি সারিতে ব্যক্তিদের মধ্যে, সাবিকের অবস্থান বাম দিক থেকে ২৬তম এবং ডান দিক থেকে ৩৫তম। তাহলে সারিতে মোট ছাত্রছাত্রীর সংখ্যা হবে:** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*
-   ক. ৩২
-   খ. ৪৬
-   গ. ৬০
-   ঘ. ৭২
-   answer: গ — ৬০
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   মোট ছাত্রছাত্রী = বাম থেকে অবস্থান + ডান থেকে অবস্থান - ১ = ২৬ + ৩৫ - ১ = ৬০ জন।
-
-   </details>
-
-   answer: Syllogism  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   Two premises leading to a necessary conclusion about the subject is the classic form of a syllogism.
-
-   </details>
-
-11. **'RAPIS' শব্দটি সাজালে হয়;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
-   ক. মহাসাগর  
-   খ. শহর  
-   গ. দেশ  
-   ঘ. কোনটি নয়
-
-   answer: খ — শহর  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) শহর.** Rearranging the letters R-A-P-I-S gives **PARIS**, the capital city of France.
-
-   **Why:** This is an anagram question. An *anagram* is a word made by reordering all the letters of another word. Try putting the letters into a familiar name: P-A-R-I-S. Paris is a city, so the answer is শহর (city).
-
-   **Why the others are wrong:**
-   - (ক) মহাসাগর (ocean) — no ocean name can be made from these five letters.
-   - (গ) দেশ (country) — Paris is a city, not a country; France is the country.
-   - (ঘ) কোনটি নয় — wrong, because a valid city name can be made.
-
-   **Remember for the exam — how to solve jumbled-word questions:**
-   - Look at the category options first (city, country, river, animal), then try names from that group.
-   - Try common starting letters: a consonant followed by a vowel usually starts the word (P-A…).
-   - Practice examples: NIAPS → SPAIN (country); LIEN → NILE (river); DNOLON → LONDON (city); AIDNI → INDIA (country); KADHA → DHAKA (city).
-
-   </details>
-
-## Speed, Time & Distance (11)
-
-1. **ঘণ্টায় ৬০ কিলোমিটার বেগে ১০০ মিটার দীর্ঘ একটি ট্রেন ৩০০ মিটার দীর্ঘ একটি প্ল্যাটফর্ম অতিক্রম করতে কত সময় লাগবে?** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) ২৪ সেকেন্ড  
-   খ) ২৬ সেকেন্ড  
-   গ) ২৮ সেকেন্ড  
-   ঘ) ৩০ সেকেন্ড
-
-   answer: ক — ২৪ সেকেন্ড  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: ক — ২৪ সেকেন্ড (24 seconds).** To cross a platform, the train must cover its own length plus the platform length.
-
-   **Step-by-step working:**
-   - Distance to cover = train length + platform length = 100 m + 300 m = 400 m.
-   - Speed = 60 km/h. To change km/h into m/s, multiply by 5/18: 60 × 5/18 = 50/3 m/s (about 16.67 m/s).
-   - Time = distance ÷ speed = 400 ÷ (50/3) = 400 × 3/50 = **24 seconds**.
-
-   **Why the other options are wrong:**
-   - খ ২৬, গ ২৮ and ঘ ৩০ seconds would need a slower train or a longer distance. For example, 30 s would mean a speed of 400/30 ≈ 13.3 m/s = 48 km/h.
-   - If you forget the train's own length (use only 300 m), you get 18 s — also not an option, but a common trap.
-
-   **Remember for the exam:**
-
-   | Train passes… | Distance to cover |
-   |---|---|
-   | A pole, a man, a signal post | Length of the train |
-   | A platform, bridge or tunnel | Train length + platform length |
-   | Another train | Sum of both train lengths |
-
-   - km/h → m/s: × 5/18. m/s → km/h: × 18/5.
-   - Same direction: relative speed = difference. Opposite direction: relative speed = sum.
-
-   </details>
-
-2. **Two trains travel in the same direction at 72 km/h and 54 km/h. The faster train passes a person sitting in the slower train in 40 seconds. Find the length of the faster train.** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) 200 m  
-   B) 150 m  
-   C) 180 m  
-   D) 250 m
-
-   answer: A — 200 m  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: A) 200 m.** The person sits in the slower train, so the faster train passes him at the **relative speed** (the difference of the speeds, since both go the same way). The distance covered is only the length of the faster train.
-
-   **Step-by-step working:**
-   - Relative speed = 72 − 54 = 18 km/h (same direction → subtract).
-   - In m/s: 18 × 5/18 = 5 m/s.
-   - The faster train must move its own full length past the person (a person is treated as a point).
-   - Length = speed × time = 5 × 40 = **200 m**.
-
-   **Why the other options are wrong:**
-   - B) 150 m → would need 30 s. C) 180 m → 36 s. D) 250 m → 50 s. None matches 40 s at 5 m/s.
-   - If you wrongly add the speeds (126 km/h = 35 m/s), you get 1400 m — not an option, a common trap.
-
-   **Remember for the exam:**
-   - Same direction → relative speed = u − v; opposite direction → u + v.
-   - Passing a person / pole → distance = length of the moving train only.
-   - Passing a whole train → distance = sum of both lengths.
-   - 18 km/h = 5 m/s and 36 km/h = 10 m/s — handy pairs to remember.
-
-   </details>
-
-3. **A trawler on the Meghna River covers 72 km downstream in 4 hours and 48 km upstream in 6 hours. What is its speed in still water?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
-   (a) 10 km/h  
-   (b) 12 km/h  
-   (c) 15 km/h  
-   (d) 13 km/h
-
-   answer: d — 13 km/h  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 13 km/h.** Find the downstream and upstream speeds, then take their average to get the boat's speed in still water.
-
-   **Step-by-step working:**
-   - Downstream speed (with the current) = 72 ÷ 4 = 18 km/h.
-   - Upstream speed (against the current) = 48 ÷ 6 = 8 km/h.
-   - Speed in still water = (18 + 8) ÷ 2 = **13 km/h**.
-   - Speed of the current = (18 − 8) ÷ 2 = 5 km/h.
-
-   **Why it works:** Downstream, the current helps: D = B + S. Upstream, it slows the boat: U = B − S. Adding the two gives D + U = 2B, so B = (D + U)/2.
-
-   **Why the other options are wrong:**
-   - (a) 10 km/h, (b) 12 km/h and (c) 15 km/h do not equal (18 + 8)/2.
-   - The current's speed (5 km/h) is a common trap value; it is not the boat's speed.
-
-   **Remember for the exam:**
-   - B (still water) = (Downstream + Upstream)/2.
-   - S (stream) = (Downstream − Upstream)/2.
-   - Downstream = B + S; Upstream = B − S.
-
-   </details>
-
-4. **A boat can travel 60 km downstream in 5 hours and 42 km upstream in 6 hours. Find the speed of the boat in still?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
-   (a) 5.2 km/h  
-   (b) 2.9 km/h  
-   (c) 9.5 km/h  
-   (d) 2.5 km
-
-   answer: c — 9.5 km/h  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 9.5 km/h.** Work out the two speeds, then average them.
-
-   **Step-by-step working:**
-   - Downstream speed = 60 ÷ 5 = 12 km/h.
-   - Upstream speed = 42 ÷ 6 = 7 km/h.
-   - Boat in still water = (12 + 7) ÷ 2 = **9.5 km/h**.
-   - Stream speed = (12 − 7) ÷ 2 = 2.5 km/h.
-
-   **Why the other options are wrong:**
-   - (a) 5.2 km/h and (b) 2.9 km/h — no rule gives these values.
-   - (d) 2.5 km is the speed of the **stream** (and is even written in the wrong unit, km instead of km/h). It is a trap option.
-
-   **Remember for the exam:**
-   - B = (D + U)/2 (boat), S = (D − U)/2 (stream).
-   - Speed = distance ÷ time for each leg separately — never average the distances or the times.
-   - If an option equals (D − U)/2, it is the stream's speed, not the boat's.
-
-   </details>
-
-5. **Between 7 and 8 o'clock, at what time will the hour and minute hands lie on the same straight line but point in opposite directions?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. 7 hours 5 minutes 27 seconds  
-   খ. 7 hours 10 minutes 55 seconds  
-   গ. 7 hours 16 minutes 22 seconds  
-   ঘ. 7 hours 21 minutes 49 seconds
-
-   answer: ক — 7 hours 5 minutes 27 seconds  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: ক — 7 hours 5 minutes 27 seconds** (more exactly, $5\frac{5}{11}$ minutes past 7). The hands point in opposite directions when they are 180° apart.
-
-   **Step-by-step working:**
-   - Minute hand moves 6° per minute; hour hand moves 0.5° per minute. So the minute hand gains 5.5° (= 11/2°) per minute.
-   - At exactly 7:00 the hour hand is at 7 × 30° = 210°, and the minute hand is at 0°. The gap is 210°.
-   - We need a gap of 180°, so the minute hand must gain 210° − 180° = 30°.
-   - Time = 30 ÷ (11/2) = 60/11 = $5\frac{5}{11}$ minutes.
-   - $\frac{5}{11}$ minute = 5/11 × 60 ≈ 27.3 seconds. So the time is about **7:05:27**.
-
-   **Why the other options are wrong:**
-   - খ 7:10:55 ($10\frac{10}{11}$ min) gives a gap of 150°, not 180°.
-   - গ 7:16:22 ($16\frac{4}{11}$ min) gives a gap of 120°.
-   - ঘ 7:21:49 ($21\frac{9}{11}$ min) gives a gap of 90° — the hands are at right angles.
-
-   **Remember for the exam:**
-   - Angle between hands at H:M = |30H − 5.5M| degrees.
-   - Hands coincide once in every $65\frac{5}{11}$ minutes; 11 times in 12 hours, 22 times a day.
-   - Opposite (180°): 11 times in 12 hours, 22 times a day. Right angle (90°): 22 times in 12 hours, 44 times a day.
-   - Minutes gained per minute = 11/12 of a minute space (that is, 5.5°).
-
-   </details>
-
-6. **A man walking at a speed of 5 km/hr crosses a bridge in 15 minutes. What is the length of the bridge?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800]*  
-   (a) 1000 meters  
-   (b) 1250 meters  
-   (c) 1500 meters  
-   (d) 1750 meters
-
-   answer: b — 1250 meters  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 1250 meters.** Distance = speed × time. Change the time into hours (or the speed into metres per minute) first.
-
-   **Step-by-step working:**
-   - Speed = 5 km/h = 5000 m per 60 minutes.
-   - Time = 15 minutes = 15/60 hour = 1/4 hour.
-   - Length of bridge = 5 km × 1/4 = 1.25 km = **1250 m**.
-   - Another way: 5000 ÷ 60 = 83.33 m per minute; × 15 = 1250 m.
-
-   **Why the other options are wrong:**
-   - (a) 1000 m → would take 12 minutes.
-   - (c) 1500 m → would take 18 minutes.
-   - (d) 1750 m → would take 21 minutes.
-
-   **Remember for the exam:**
-   - Distance = Speed × Time; always put both in matching units (km and hours, or m and seconds).
-   - 15 min = 1/4 h, 20 min = 1/3 h, 45 min = 3/4 h.
-   - A man is a point, so the distance is just the bridge length (for a train, add the train's length).
-
-   </details>
-
-7. **A boat goes 24 km upstream and 28 km downstream in 6 hours. It goes 30 km upstream and 21 km downstream in 6 hours. What is the speed of the boat in still water?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
-   (a) 5 km/h  
-   (b) 4 km/h  
-   (c) 8 km/h  
-   (d) 6 km/h
-
-   answer: none of the printed options is correct — see the explanation  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: none of the printed options, as the question is printed.** With both trips taking 6 hours, the boat's speed in still water works out to $8\frac{2}{3}$ km/h, which is not listed. The well-known source problem says the second trip takes **6½ hours**, and then the answer is **10 km/h** — also not listed.
-
-   **Step-by-step working (as printed):**
-   - Let x = 1/(upstream speed) and y = 1/(downstream speed). Time = distance ÷ speed, so:
-     - 24x + 28y = 6 … (i)
-     - 30x + 21y = 6 … (ii)
-   - (i) × 3: 72x + 84y = 18. (ii) × 4: 120x + 84y = 24. Subtract: 48x = 6 → x = 1/8.
-   - Upstream speed = 8 km/h. From (i): 3 + 28y = 6 → y = 3/28 → downstream speed = 28/3 ≈ 9.33 km/h.
-   - Boat in still water = (8 + 9.33)/2 = 26/3 ≈ **8.67 km/h**; stream = 0.67 km/h.
-
-   **The original textbook version (second trip 6½ h):**
-   - 24x + 28y = 6 and 30x + 21y = 6.5 → x = 1/6, y = 1/14.
-   - Upstream = 6 km/h, downstream = 14 km/h → boat = **10 km/h**, stream = 4 km/h.
-
-   **Why the printed options do not fit:**
-   - (c) 8 km/h is the *upstream* speed in the printed version, not the still-water speed.
-   - (b) 4 km/h and (d) 6 km/h are the stream speed and upstream speed of the 6½-hour version.
-   - (a) 5 km/h fits neither version.
-
-   **Remember for the exam:**
-   - When two trips each mix upstream and downstream distances, use x = 1/U and y = 1/D to make the equations linear.
-   - Then B = (U + D)/2 and S = (D − U)/2.
-   - Read the options carefully: exam setters often list U, D or S as traps.
-
-   </details>
-
-8. **সান্দ্রতা (Viscosity) কী?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*  
-   ক. তরলের প্রবাহের মসৃণতা  
-   খ. তরলের প্রবাহের আপেক্ষিক গতি  
-   গ. তরলের প্রবাহে বাধা দেওয়ার ধর্ম  
-   ঘ. সবকটি
-
-**একজন ব্যক্তি ১০ ঘণ্টায় একটি যাত্রা সম্পন্ন করেন। তিনি যাত্রার প্রথম অর্ধেক ২১ কি.মি./ঘণ্টা গতিতে এবং দ্বিতীয় অর্ধেক ২৪ কিমি./ঘণ্টা গতিতে অতিক্রম করেন। সম্পূর্ণ যাত্রার দৈর্ঘ্য কত কিমি?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
-   ক. ২২০ কি.মি.
-   খ. ২২৪ কি.মি.
-   গ. ২৩০ কি.মি.
-   ঘ. ২৩৪ কি.মি.
-   answer: খ — ২২৪ কি.মি.
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   ধরি মোট দূরত্ব D। (D/২)/২১ + (D/২)/২৪ = ১০ => D/৪২ + D/৪৮ = ১০ => D = ২২৪ কি.মি.।
-
-   </details>
-
-   answer: গ — তরলের প্রবাহে বাধা দেওয়ার ধর্ম  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **This block holds two questions.** The answer line above belongs to the first one (viscosity); the second one (the journey) is answered below.
-
-   **Question 1 — Correct answer: গ "তরলের প্রবাহে বাধা দেওয়ার ধর্ম" (the property of a fluid that resists flow).** *Viscosity* is the internal friction of a fluid: it is the resistance that one layer of fluid gives when another layer slides over it. Honey has high viscosity and flows slowly; water has low viscosity and flows easily.
-   - ক "smoothness of flow" — describes how a fluid flows, not the property that resists flow.
-   - খ "relative speed of flow" — viscosity opposes the relative motion of layers; it is not the speed itself.
-   - ঘ "all of these" — wrong, because ক and খ are wrong.
-
-   **Question 2 — Correct answer: খ "২২৪ কি.মি." (224 km).**
-   - Let the full distance be D. Each half is D/2.
-   - Time = (D/2)/21 + (D/2)/24 = D/42 + D/48 = 10.
-   - LCM of 42 and 48 is 336: 8D/336 + 7D/336 = 15D/336 = 10 → D = 3360/15 = **224 km**.
-   - Check: 112/21 + 112/24 = 5.33 + 4.67 = 10 h ✓.
-
-   **Remember for the exam:**
-   - Viscosity falls when a liquid is heated (hot oil flows faster); for gases it rises with temperature. SI unit: pascal-second (Pa·s); CGS unit: poise.
-   - Equal *distances* at speeds u and v → average speed = 2uv/(u + v) (here 2 × 21 × 24 / 45 = 22.4 km/h, and 22.4 × 10 = 224 km).
-   - Equal *times* at speeds u and v → average speed = (u + v)/2.
-
-   </details>
-
-9. **In a class definition with 10 methods, to make the class maximally cohesive number of connections required among the methods are—[ ১০টি মেথড বিশিষ্ট একটি ক্লাস সংজ্ঞায়, ক্লাসটিকে সর্বোচ্চ সংগতিপূর্ণ (Maximally Cohesive) করতে মেথডগুলোর মধ্যে কতটি সংযোগ প্রয়োজন? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 504 (ET: ANZA)]*  
-   (a) 90  
-   (b) 100  
-   (c) 10  
-   (d) 45
-
-   answer: d — 45  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 45.** A class is *maximally cohesive* when every method is connected to every other method, and with 10 methods that means $\frac{10 \times 9}{2} = 45$ connections.
-
-   **Why it is right**
-
-   *Cohesion* tells us how closely the parts of one class (its methods) work together. In cohesion metrics such as TCC (Tight Class Cohesion), two methods are "connected" when they use the same attribute (field) of the class. The best possible case is that **every pair** of methods is connected.
-
-   So we only need to count the pairs of methods. A connection between method A and method B is the same as one between B and A, so order does not matter. That is a combination:
-
-   - Number of pairs $= \binom{n}{2} = \frac{n(n-1)}{2}$
-   - For $n = 10$: $\frac{10 \times 9}{2} = \frac{90}{2} = 45$
-
-   **Why the other options are wrong**
-
-   - (a) 90 — this is $n(n-1)$; it counts A→B and B→A separately, so every pair is counted twice.
-   - (b) 100 — this is $n^2$; it also pairs each method with itself.
-   - (c) 10 — this is just the number of methods, not the number of pairs.
-
-   **Remember for the exam**
-
-   | Thing to count among n items | Formula | n = 10 |
-   |---|---|---|
-   | Connections / pairs / handshakes | n(n−1)/2 | 45 |
-   | Ordered pairs (directed links) | n(n−1) | 90 |
-   | Lines through n points (no 3 in a line) | n(n−1)/2 | 45 |
-   | Edges in a complete graph Kn | n(n−1)/2 | 45 |
-
-   - TCC = (directly connected method pairs) ÷ n(n−1)/2. TCC = 1 means the class is maximally cohesive.
-   - Good design aims for **high cohesion and low coupling**.
-
-   </details>
-
-10. **When the speed is increased by 4 km per hour, it takes 4 hours less to cover a distance of 32 km. Find the previous speed.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
-   (a) 8 km/h  
-   (b) 4 km/h  
-   (c) 12 km/h  
-   (d) 2 km/h
-
-   answer: b — 4 km/h  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 4 km/h.** At 4 km/h the 32 km trip takes 8 hours; at 4 + 4 = 8 km/h it takes 4 hours, which is exactly 4 hours less.
-
-   **Working**
-
-   Basic rule: $\text{Time} = \frac{\text{Distance}}{\text{Speed}}$.
-
-   Let the old (previous) speed be $v$ km/h. The new speed is $v + 4$ km/h.
-
-   - Old time $= \frac{32}{v}$, new time $= \frac{32}{v+4}$
-   - Old time − new time = 4 hours
-
-   $\frac{32}{v} - \frac{32}{v+4} = 4$
-
-   Step 1: Combine the left side: $\frac{32(v+4) - 32v}{v(v+4)} = \frac{128}{v(v+4)}$.
-
-   Step 2: So $\frac{128}{v(v+4)} = 4$, which gives $v(v+4) = 32$.
-
-   Step 3: $v^2 + 4v - 32 = 0 \Rightarrow (v+8)(v-4) = 0$.
-
-   Step 4: Speed cannot be negative, so $v = 4$ km/h.
-
-   Check: 32 ÷ 4 = 8 h and 32 ÷ 8 = 4 h. Difference = 4 h ✓
-
-   **Why the other options are wrong**
-
-   - (a) 8 km/h: 32/8 = 4 h, 32/12 ≈ 2.67 h — difference only 1.33 h.
-   - (c) 12 km/h: 32/12 − 32/16 ≈ 0.67 h.
-   - (d) 2 km/h: 32/2 − 32/6 ≈ 10.67 h.
-
-   **Remember for the exam**
-
-   - Fastest MCQ trick: **test the options**. Put each option into "old time − new time" and pick the one that gives the stated difference.
-   - Speed ↑ → time ↓ (they are inversely proportional when distance is fixed).
-   - Equation pattern: $\frac{D}{v} - \frac{D}{v+k} = t$ simplifies to $v(v+k) = \frac{Dk}{t}$. Here $\frac{32 \times 4}{4} = 32$.
-   - km/h → m/s: multiply by 5/18; m/s → km/h: multiply by 18/5.
-
-   </details>
-
-11. **150 মিটার দীর্ঘ একটি ট্রেন 450 মিটার দীর্ঘ প্লাটফর্ম 40 সেকেন্ডে অতিক্রম করে। ট্রেনটির গতিবেগ ঘন্টায় কত কিলোমিটার?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
-   (a) 25  
-   (b) 54  
-   (c) 45  
-   (d) 75
-
-   answer: b — 54  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 54 km/h.** To cross a platform, the train must cover its own length plus the platform's length: (150 + 450) m in 40 s = 15 m/s = 54 km/h.
-
-   **Working**
-
-   A train has length. It has "crossed" the platform only when its **last coach** leaves the far end. So the front of the train travels:
-
-   - Distance = train length + platform length = 150 + 450 = 600 m
-   - Time = 40 s
-   - Speed = 600 ÷ 40 = 15 m/s
-
-   Convert to km/h by multiplying by 18/5:
-
-   $15 \times \frac{18}{5} = 54$ km/h
-
-   **Why the other options are wrong**
-
-   - (a) 25 — no correct step gives this.
-   - (c) 45 — no correct step gives this. Using only the platform length (450 ÷ 40 × 18/5 = 40.5) is the classic mistake, and it is also wrong.
-   - (d) 75 — not reachable from the given numbers.
-
-   **Remember for the exam**
-
-   | Train crosses… | Distance to cover |
-   |---|---|
-   | a pole, a man, a tree, a signal post | train length only |
-   | a platform, a bridge, a tunnel | train length + object length |
-   | another train (opposite direction) | sum of both lengths, at speed₁ + speed₂ |
-   | another train (same direction) | sum of both lengths, at speed₁ − speed₂ |
-
-   - km/h → m/s: × 5/18 (e.g. 36 km/h = 10 m/s, 54 km/h = 15 m/s, 72 km/h = 20 m/s).
-   - m/s → km/h: × 18/5.
 
    </details>
 
@@ -11335,7 +10270,802 @@
 
    </details>
 
-## Time & Work (9)
+## Analytical Reasoning (10)
+
+1. **X is 40 meters to the southwest of Z. Y is 40 meters to the southeast of Z. In which direction is Y from X?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. North  
+   খ. South  
+   গ. East  
+   ঘ. West
+
+   answer: গ — East  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) East.** X and Y are both 40 m from Z and equally far south, so they are on the same horizontal line; X is to the west and Y to the east, so Y is due **east** of X.
+
+   Put Z at the centre (0, 0) with north up and east to the right.
+
+   **Step 1:** Southwest means equal amounts south and west. 40 m southwest gives X at $\left(-\dfrac{40}{\sqrt{2}}, -\dfrac{40}{\sqrt{2}}\right) \approx (-28.28, -28.28)$.
+
+   **Step 2:** Southeast means equal amounts south and east. Y is at $\left(+\dfrac{40}{\sqrt{2}}, -\dfrac{40}{\sqrt{2}}\right) \approx (28.28, -28.28)$.
+
+   **Step 3:** Both have the same y-value (−28.28), so the line from X to Y is horizontal. Y's x-value is larger, so Y is to the east of X. The distance XY = $2 \times 28.28 \approx 56.57$ m.
+
+   A quick picture: the angle between southwest and southeast at Z is 90°, and Z is straight north of the middle of XY.
+
+   Why the other options are wrong:
+
+   - **(ক) North** and **(খ) South** — X and Y are at the same "south" level, so neither is north or south of the other.
+   - **(ঘ) West** — that is the direction of X from Y, the reverse of what is asked.
+
+   **Remember for the exam**
+
+   - "Direction of Y from X" → stand at X and look toward Y.
+   - SW and SE at equal distances → same latitude → East–West line.
+   - NE and NW at equal distances → also an East–West line.
+   - Opposite directions: N ↔ S, E ↔ W, NE ↔ SW, NW ↔ SE.
+
+   </details>
+
+2. **A's father's wife's mother has only one child, C. What is C's relationship to A?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. Father  
+   খ. Mother  
+   গ. Grandmother  
+   ঘ. Aunt
+
+   answer: খ — Mother  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Mother.** A's father's wife is A's mother; her mother is A's grandmother; the grandmother has only one child, so that child C must be A's mother.
+
+   Break the chain one step at a time:
+
+   - **A's father's wife** = A's mother.
+   - **A's mother's mother** = A's maternal grandmother.
+   - The grandmother's **only child** is C. But A's mother is already a child of this grandmother. Since there is only one child, C and A's mother must be the same person.
+
+   So **C is A's mother**.
+
+   Why the other options are wrong:
+
+   - **(ক) Father** — C is the child of A's maternal grandmother, so C is on the mother's side; the father is not her child.
+   - **(গ) Grandmother** — the grandmother is C's mother, not C.
+   - **(ঘ) Aunt** — an aunt would be a second child of the grandmother, but she has only one child.
+
+   **Remember for the exam**
+
+   - "Father's wife" = mother (unless stepmother is stated).
+   - "Only child" clues force the person to be the parent already in the chain.
+   - Mother's mother = maternal grandmother; father's mother = paternal grandmother.
+   - Mother's brother = maternal uncle (mama); father's brother = paternal uncle (chacha).
+
+   </details>
+
+3. **A's father's wife's father has only one child, B. What is A's relationship to B?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. Son  
+   খ. Daughter  
+   গ. Nephew/Niece  
+   ঘ. Cousin
+
+   answer: ক — Son  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Son** (as keyed). B is A's mother, so A is B's child; the question does not state A's gender, so "Son" or "Daughter" would both fit — the key takes A as male.
+
+   Follow the chain:
+
+   - **A's father's wife** = A's mother.
+   - **A's mother's father** = A's maternal grandfather.
+   - The grandfather has **only one child**, B. A's mother is already his child, so B is A's mother.
+
+   So B is A's mother, and A is B's **child**. Since the exam key gives "Son", A is taken to be male. Note the ambiguity: if A were female, the answer would be "Daughter".
+
+   Why the other options are wrong:
+
+   - **(খ) Daughter** — possible only if A is female; the question does not say so, and the key uses "Son".
+   - **(গ) Nephew/Niece** — A would be a nephew or niece only if B were a sibling of A's mother, but the grandfather has only one child.
+   - **(ঘ) Cousin** — cousins are children of siblings of a parent; there is no such sibling here.
+
+   **Remember for the exam**
+
+   - Read who is "A's relation to B" versus "B's relation to A" — the answer flips (mother ↔ son/daughter).
+   - "Only child" means the person is the parent already in the chain.
+   - When gender is not given, choose the option that fits the generation; note that the key may assume male.
+
+   </details>
+
+4. **নিচের কোন শব্দটি অন্যদের সঙ্গে সঙ্গতিপূর্ণ নয়?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
+   ক. ত্রিভুজ
+   খ. বৃত্ত
+   গ. ডিম্বাকার
+   ঘ. গোলক
+
+   answer: ঘ — গোলক  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) গোলক.** A গোলক (sphere) is a three-dimensional (3D) solid; the other three are flat, two-dimensional (2D) shapes.
+
+   **Why:** A **2D shape** lies on a flat surface. It has only length and width, so it has an area but no volume. A **3D solid** also has height or depth, so it takes up space and has a volume.
+   - ত্রিভুজ (triangle) — flat, 2D.
+   - বৃত্ত (circle) — flat, 2D.
+   - ডিম্বাকার (oval / ellipse) — flat, 2D.
+   - গোলক (sphere, like a ball) — solid, 3D.
+
+   So গোলক is the odd one out.
+
+   **Remember for the exam — 2D shape vs its 3D partner:**
+
+   | 2D (flat) | 3D (solid) |
+   |---|---|
+   | বৃত্ত (circle) | গোলক (sphere), সিলিন্ডার (cylinder), কোণক (cone) |
+   | বর্গ (square) | ঘনক (cube) |
+   | আয়ত (rectangle) | আয়তঘন (cuboid) |
+   | ত্রিভুজ (triangle) | পিরামিড (pyramid) |
+   | উপবৃত্ত / ডিম্বাকার (ellipse) | ডিম্বাকার ঘনবস্তু (ellipsoid) |
+
+   - Odd-one-out questions usually hide one rule (2D vs 3D, living vs non-living, synonym vs antonym). Find the rule that three options share.
+
+   </details>
+
+5. **সঙ্গতিপূর্ণ শব্দ দিয়ে শূন্যস্থান পূরণ করুন- কাপ : ঠোঁট :: পাখি : ...?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
+   ক. ঘাস
+   খ. বন
+   গ. ঠোঁট
+   ঘ. ঝোপঝাড়
+
+   answer: গ — ঠোঁট  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) ঠোঁট.** This is the Bengali form of the classic analogy "Cup : Lip :: Bird : Beak". In Bengali both "lip" and "beak" are ঠোঁট.
+
+   **Why:** An analogy (সাদৃশ্য) asks you to find the same relationship in the second pair. We drink from a cup using our lips (ঠোঁট), so the lip is the body part that works with a cup. A bird picks up and eats food with its beak, which in Bengali is also called ঠোঁট. So the matching word for পাখি is ঠোঁট.
+
+   **Why the others are wrong:**
+   - (ক) ঘাস (grass) — something some animals eat, not a body part.
+   - (খ) বন (forest) — a place where a bird lives.
+   - (ঘ) ঝোপঝাড় (bushes) — also a place, not a body part.
+
+   **Remember for the exam — how to solve analogies:**
+   - Step 1: say the first pair as a sentence ("a cup is used with the lips").
+   - Step 2: use the same sentence for the second pair ("a bird is used with its ___").
+   - Common relation types: part–whole (wheel : car), worker–tool (carpenter : saw), animal–home (bird : nest, lion : den), animal–young (cow : calf, dog : puppy), synonym (big : large), antonym (hot : cold).
+
+   </details>
+
+6. **সঙ্গতিপূর্ণ শব্দ দিয়ে শূন্যস্থান পূরণ কর- দ্বিপদ : চতুষ্পদ :: উটপাখি : ........?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
+   ক. বিড়াল
+   খ. ক্যাঙ্গারু
+   গ. পেঙ্গুইন
+   ঘ. হাঁস
+
+   answer: ক — বিড়াল  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) বিড়াল.** দ্বিপদ (two-footed) : চতুষ্পদ (four-footed) :: উটপাখি (ostrich, two-footed) : বিড়াল (cat, four-footed).
+
+   **Why:** The first pair compares an animal with **two legs** (biped) to one with **four legs** (quadruped). The ostrich is a bird that walks on two legs, so it stands for "দ্বিপদ". The blank needs an animal that walks on four legs. The cat is a clear quadruped.
+
+   **Why the others are wrong:**
+   - (খ) ক্যাঙ্গারু — it hops on its two strong back legs, so it is usually counted as a biped mover, not a clear quadruped.
+   - (গ) পেঙ্গুইন — a bird; it walks on two legs.
+   - (ঘ) হাঁস — a bird; it walks on two legs.
+
+   **Remember for the exam:**
+
+   | Term | Meaning | Examples |
+   |---|---|---|
+   | দ্বিপদ (biped) | walks on two legs | human, all birds, kangaroo (hopping) |
+   | চতুষ্পদ (quadruped) | walks on four legs | cat, dog, cow, horse, elephant |
+   | ষট্পদ (hexapod) | six legs | insects (e.g. bee — ষট্পদ is also a Bengali word for bee) |
+   | অষ্টপদ | eight legs | spider |
+   | অপদ | no legs | snake |
+
+   </details>
+
+7. **A went 5 meters to the north, then 3 meters to the east, and then 2 meters to the south. What is the distance from A's starting point to his final position?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+   (a) 4.24 meters  
+   (b) 5.24 meters  
+   (c) 3.24 meters  
+   (d) 4 meters
+
+   answer: a — 4.24 meters  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 4.24 meters.** After cancelling the south walk, A is 3 m north and 3 m east of the start, so the straight-line distance is $\sqrt{3^2 + 3^2} = \sqrt{18} \approx 4.24$ m.
+
+   **Step 1 (north–south):** 5 m north, then 2 m south → net $5 - 2 = 3$ m north.
+
+   **Step 2 (east–west):** 3 m east → net 3 m east.
+
+   **Step 3 (Pythagoras):** The net north move and the net east move form the two short sides of a right triangle. The distance from the start is the long side (hypotenuse):
+
+   $d = \sqrt{3^2 + 3^2} = \sqrt{9 + 9} = \sqrt{18} = 3\sqrt{2} \approx 4.24$ m
+
+   The final position is to the **north-east** of the start (equal north and east parts).
+
+   Why the other options are wrong:
+
+   - **(b) 5.24 m** and **(c) 3.24 m** — not equal to $\sqrt{18}$.
+   - **(d) 4 m** — would need the sides to give $\sqrt{16}$; it rounds the answer wrongly.
+
+   **Remember for the exam**
+
+   - Net movement: add moves in the same direction, subtract opposite ones (N − S, E − W).
+   - Distance = $\sqrt{(\text{net N–S})^2 + (\text{net E–W})^2}$
+   - $\sqrt{2} \approx 1.414$, so $3\sqrt{2} \approx 4.24$, $5\sqrt{2} \approx 7.07$
+   - Common triples: 3-4-5, 5-12-13, 6-8-10, 8-15-17
+
+   </details>
+
+8. **There are 8 balls, and one of them is heavier than the other 7, which are of the same weight. How many weighings are required to guarantee finding the heavier ball?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxi (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
+   (a) 1  
+   (b) 2  
+   (c) 3  
+   (d) 4
+
+   answer: b — 2  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 2.** Split the 8 balls into groups of 3, 3 and 2. One weighing cuts the suspects to at most 3, and a second weighing finds the heavy ball.
+
+   A *balance* (two-pan scale) has three outcomes: left side heavier, right side heavier, or both equal. So each weighing can split the suspects into **three** groups, not two.
+
+   **Weighing 1:** Put 3 balls on each pan, keep 2 aside.
+
+   - If one side is heavier, the heavy ball is among those 3.
+   - If they balance, the heavy ball is among the 2 kept aside.
+
+   **Weighing 2:**
+
+   - If 3 suspects remain: put 1 against 1. The heavier pan shows the ball; if they balance, it is the third ball.
+   - If 2 suspects remain: put 1 against 1; the heavier pan shows the ball.
+
+   So 2 weighings always find it.
+
+   Why the other options are wrong:
+
+   - **(a) 1** — one weighing can separate at most 3 groups, but 8 balls need more.
+   - **(c) 3** — this is what you get by halving (4 vs 4, then 2 vs 2, then 1 vs 1); it works but is not the minimum.
+   - **(d) 4** — more than needed.
+
+   **Remember for the exam**
+
+   - With one known heavier (or lighter) ball, k weighings can handle up to $3^k$ balls.
+   - Minimum weighings = smallest k with $3^k \geq n$: 3 balls → 1, 4–9 balls → 2, 10–27 balls → 3.
+   - Here $3^1 = 3 < 8 \leq 9 = 3^2$, so k = 2.
+   - 12 balls with one odd ball (heavier **or** lighter, unknown) need 3 weighings.
+
+   </details>
+
+9. **All birds have beaks, and all sparrows are birds, so all sparrows must have beaks. **Ans: Syllogism**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+
+**বিদ্যুৎ আবিষ্কার কততম শিল্প বিপ্লবের সূচনা সম্পর্কিত?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 45 (ET: BUET)]*
+   ক. ২য়
+   খ. ৩য়
+   গ. ৬ষ্ঠ
+   ঘ. ৪র্থ
+
+   answer: ক — ২য়  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: ক — "২য়" (the Second Industrial Revolution).** The use of electricity as a power source is the main mark of the Second Industrial Revolution, which began in the late 19th century (around 1870).
+
+   **Why it is right:** Historians split modern industrial history into "revolutions", each started by a new source of power or technology. The first one ran on steam. The second one came when electricity began to power factories and mass production (assembly lines), along with steel, oil and the telephone. So electricity belongs to the second revolution.
+
+   **Why the other options are wrong:**
+   - খ "৩য়" (third) — the Third Industrial Revolution is the digital one: computers, semiconductors and the internet (from about the 1960s–70s).
+   - গ "৬ষ্ঠ" (sixth) — no sixth industrial revolution is recognised.
+   - ঘ "৪র্থ" (fourth) — the Fourth Industrial Revolution is the present age of cyber-physical systems, AI, IoT and robotics (the term "Industry 4.0" dates from 2011).
+
+   **Remember for the exam:**
+
+   | Revolution | Roughly when | Driving technology |
+   |---|---|---|
+   | First | 1760s–1840 | Steam engine, mechanisation |
+   | Second | about 1870 onward | Electricity, mass production |
+   | Third | about 1960s–70s | Computers, electronics, internet |
+   | Fourth | 2010s onward | AI, IoT, robotics, cyber-physical systems |
+
+   - The phrase "Fourth Industrial Revolution" was made popular by Klaus Schwab of the World Economic Forum (2016).
+   - This block also holds the syllogism item (answered at its end) and several other RPCL 2025 questions, each with its own answer line.
+
+   </details>
+
+**ম্যারাথন যেমন একটি দৌড়, ঠিক তেমনি শীতঘুমদাতা (hibernation) হলো-** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
+   ক. শীত
+   খ. গ্রীষ্ম
+   গ. ঘুম
+   ঘ. জেগে থাকা
+   answer: গ — ঘুম
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   ম্যারাথন হলো এক প্রকার দৌড়, আর হাইবারনেশন (hibernation) হলো শীতকালীন ঘুম (winter sleep)।
+
+   </details>
+
+**রামন বলছে 'অনূজের মা হলো আমার মায়ের একমাত্র মেয়ে' তাহলে রামনের সাথে অনূজের সম্পর্ক কি?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
+   ক ভাই
+   খ ভাগিনা
+   গ বাবা
+   ঘ কোনটি নয়
+   answer: খ — ভাগিনা
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   রামনের মায়ের একমাত্র মেয়ে হলো রামনের বোন। রামনের বোন যদি অনূজের মা হয়, তবে রামন অনূজের মামা, এবং অনূজ রামনের ভাগিনা।
+
+   </details>
+
+**এই চিত্রটিতে মোট কতটি ত্রিভুজ আছে?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
+   ক. ২০
+   খ. ২০ এর অধিক
+   গ. ১৬
+   ঘ. ১৮
+   answer: [None/Missing]
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   চিত্রটি অনুপস্থিত থাকায় সঠিক উত্তর দেওয়া সম্ভব নয়।
+
+   </details>
+
+**নিচের সংখ্যার ধারাটিতে ভুল সংখ্যা খুঁজে বের করুন: ৮,১৩, ২১, ৩২, ৪৭, ৬৩, ৮৩** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
+   ক. ৪৭
+   খ. ৬৩
+   গ. ৩২
+   ঘ. ৮৩
+   answer: ক — ৪৭
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   পার্থক্যগুলো হলো ৫, ৮, ১১, ১৪, ১৭, ২০ (৩ করে বাড়ছে)। ৩২ + ১৪ = ৪৬ হওয়ার কথা, কিন্তু আছে ৪৭।
+
+   </details>
+
+**একটি সারিতে ব্যক্তিদের মধ্যে, সাবিকের অবস্থান বাম দিক থেকে ২৬তম এবং ডান দিক থেকে ৩৫তম। তাহলে সারিতে মোট ছাত্রছাত্রীর সংখ্যা হবে:** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 48 (ET: BUET)]*
+   ক. ৩২
+   খ. ৪৬
+   গ. ৬০
+   ঘ. ৭২
+   answer: গ — ৬০
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   মোট ছাত্রছাত্রী = বাম থেকে অবস্থান + ডান থেকে অবস্থান - ১ = ২৬ + ৩৫ - ১ = ৬০ জন।
+
+   </details>
+
+   answer: Syllogism  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   Two premises leading to a necessary conclusion about the subject is the classic form of a syllogism.
+
+   </details>
+
+10. **'RAPIS' শব্দটি সাজালে হয়;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+   ক. মহাসাগর  
+   খ. শহর  
+   গ. দেশ  
+   ঘ. কোনটি নয়
+
+   answer: খ — শহর  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) শহর.** Rearranging the letters R-A-P-I-S gives **PARIS**, the capital city of France.
+
+   **Why:** This is an anagram question. An *anagram* is a word made by reordering all the letters of another word. Try putting the letters into a familiar name: P-A-R-I-S. Paris is a city, so the answer is শহর (city).
+
+   **Why the others are wrong:**
+   - (ক) মহাসাগর (ocean) — no ocean name can be made from these five letters.
+   - (গ) দেশ (country) — Paris is a city, not a country; France is the country.
+   - (ঘ) কোনটি নয় — wrong, because a valid city name can be made.
+
+   **Remember for the exam — how to solve jumbled-word questions:**
+   - Look at the category options first (city, country, river, animal), then try names from that group.
+   - Try common starting letters: a consonant followed by a vowel usually starts the word (P-A…).
+   - Practice examples: NIAPS → SPAIN (country); LIEN → NILE (river); DNOLON → LONDON (city); AIDNI → INDIA (country); KADHA → DHAKA (city).
+
+   </details>
+
+## Speed, Time & Distance (10)
+
+1. **ঘণ্টায় ৬০ কিলোমিটার বেগে ১০০ মিটার দীর্ঘ একটি ট্রেন ৩০০ মিটার দীর্ঘ একটি প্ল্যাটফর্ম অতিক্রম করতে কত সময় লাগবে?** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) ২৪ সেকেন্ড  
+   খ) ২৬ সেকেন্ড  
+   গ) ২৮ সেকেন্ড  
+   ঘ) ৩০ সেকেন্ড
+
+   answer: ক — ২৪ সেকেন্ড  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: ক — ২৪ সেকেন্ড (24 seconds).** To cross a platform, the train must cover its own length plus the platform length.
+
+   **Step-by-step working:**
+   - Distance to cover = train length + platform length = 100 m + 300 m = 400 m.
+   - Speed = 60 km/h. To change km/h into m/s, multiply by 5/18: 60 × 5/18 = 50/3 m/s (about 16.67 m/s).
+   - Time = distance ÷ speed = 400 ÷ (50/3) = 400 × 3/50 = **24 seconds**.
+
+   **Why the other options are wrong:**
+   - খ ২৬, গ ২৮ and ঘ ৩০ seconds would need a slower train or a longer distance. For example, 30 s would mean a speed of 400/30 ≈ 13.3 m/s = 48 km/h.
+   - If you forget the train's own length (use only 300 m), you get 18 s — also not an option, but a common trap.
+
+   **Remember for the exam:**
+
+   | Train passes… | Distance to cover |
+   |---|---|
+   | A pole, a man, a signal post | Length of the train |
+   | A platform, bridge or tunnel | Train length + platform length |
+   | Another train | Sum of both train lengths |
+
+   - km/h → m/s: × 5/18. m/s → km/h: × 18/5.
+   - Same direction: relative speed = difference. Opposite direction: relative speed = sum.
+
+   </details>
+
+2. **Two trains travel in the same direction at 72 km/h and 54 km/h. The faster train passes a person sitting in the slower train in 40 seconds. Find the length of the faster train.** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) 200 m  
+   B) 150 m  
+   C) 180 m  
+   D) 250 m
+
+   answer: A — 200 m  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) 200 m.** The person sits in the slower train, so the faster train passes him at the **relative speed** (the difference of the speeds, since both go the same way). The distance covered is only the length of the faster train.
+
+   **Step-by-step working:**
+   - Relative speed = 72 − 54 = 18 km/h (same direction → subtract).
+   - In m/s: 18 × 5/18 = 5 m/s.
+   - The faster train must move its own full length past the person (a person is treated as a point).
+   - Length = speed × time = 5 × 40 = **200 m**.
+
+   **Why the other options are wrong:**
+   - B) 150 m → would need 30 s. C) 180 m → 36 s. D) 250 m → 50 s. None matches 40 s at 5 m/s.
+   - If you wrongly add the speeds (126 km/h = 35 m/s), you get 1400 m — not an option, a common trap.
+
+   **Remember for the exam:**
+   - Same direction → relative speed = u − v; opposite direction → u + v.
+   - Passing a person / pole → distance = length of the moving train only.
+   - Passing a whole train → distance = sum of both lengths.
+   - 18 km/h = 5 m/s and 36 km/h = 10 m/s — handy pairs to remember.
+
+   </details>
+
+3. **A trawler on the Meghna River covers 72 km downstream in 4 hours and 48 km upstream in 6 hours. What is its speed in still water?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 780]*  
+   (a) 10 km/h  
+   (b) 12 km/h  
+   (c) 15 km/h  
+   (d) 13 km/h
+
+   answer: d — 13 km/h  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 13 km/h.** Find the downstream and upstream speeds, then take their average to get the boat's speed in still water.
+
+   **Step-by-step working:**
+   - Downstream speed (with the current) = 72 ÷ 4 = 18 km/h.
+   - Upstream speed (against the current) = 48 ÷ 6 = 8 km/h.
+   - Speed in still water = (18 + 8) ÷ 2 = **13 km/h**.
+   - Speed of the current = (18 − 8) ÷ 2 = 5 km/h.
+
+   **Why it works:** Downstream, the current helps: D = B + S. Upstream, it slows the boat: U = B − S. Adding the two gives D + U = 2B, so B = (D + U)/2.
+
+   **Why the other options are wrong:**
+   - (a) 10 km/h, (b) 12 km/h and (c) 15 km/h do not equal (18 + 8)/2.
+   - The current's speed (5 km/h) is a common trap value; it is not the boat's speed.
+
+   **Remember for the exam:**
+   - B (still water) = (Downstream + Upstream)/2.
+   - S (stream) = (Downstream − Upstream)/2.
+   - Downstream = B + S; Upstream = B − S.
+
+   </details>
+
+4. **A boat can travel 60 km downstream in 5 hours and 42 km upstream in 6 hours. Find the speed of the boat in still?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796]*  
+   (a) 5.2 km/h  
+   (b) 2.9 km/h  
+   (c) 9.5 km/h  
+   (d) 2.5 km
+
+   answer: c — 9.5 km/h  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 9.5 km/h.** Work out the two speeds, then average them.
+
+   **Step-by-step working:**
+   - Downstream speed = 60 ÷ 5 = 12 km/h.
+   - Upstream speed = 42 ÷ 6 = 7 km/h.
+   - Boat in still water = (12 + 7) ÷ 2 = **9.5 km/h**.
+   - Stream speed = (12 − 7) ÷ 2 = 2.5 km/h.
+
+   **Why the other options are wrong:**
+   - (a) 5.2 km/h and (b) 2.9 km/h — no rule gives these values.
+   - (d) 2.5 km is the speed of the **stream** (and is even written in the wrong unit, km instead of km/h). It is a trap option.
+
+   **Remember for the exam:**
+   - B = (D + U)/2 (boat), S = (D − U)/2 (stream).
+   - Speed = distance ÷ time for each leg separately — never average the distances or the times.
+   - If an option equals (D − U)/2, it is the stream's speed, not the boat's.
+
+   </details>
+
+5. **Between 7 and 8 o'clock, at what time will the hour and minute hands lie on the same straight line but point in opposite directions?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. 7 hours 5 minutes 27 seconds  
+   খ. 7 hours 10 minutes 55 seconds  
+   গ. 7 hours 16 minutes 22 seconds  
+   ঘ. 7 hours 21 minutes 49 seconds
+
+   answer: ক — 7 hours 5 minutes 27 seconds  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: ক — 7 hours 5 minutes 27 seconds** (more exactly, $5\frac{5}{11}$ minutes past 7). The hands point in opposite directions when they are 180° apart.
+
+   **Step-by-step working:**
+   - Minute hand moves 6° per minute; hour hand moves 0.5° per minute. So the minute hand gains 5.5° (= 11/2°) per minute.
+   - At exactly 7:00 the hour hand is at 7 × 30° = 210°, and the minute hand is at 0°. The gap is 210°.
+   - We need a gap of 180°, so the minute hand must gain 210° − 180° = 30°.
+   - Time = 30 ÷ (11/2) = 60/11 = $5\frac{5}{11}$ minutes.
+   - $\frac{5}{11}$ minute = 5/11 × 60 ≈ 27.3 seconds. So the time is about **7:05:27**.
+
+   **Why the other options are wrong:**
+   - খ 7:10:55 ($10\frac{10}{11}$ min) gives a gap of 150°, not 180°.
+   - গ 7:16:22 ($16\frac{4}{11}$ min) gives a gap of 120°.
+   - ঘ 7:21:49 ($21\frac{9}{11}$ min) gives a gap of 90° — the hands are at right angles.
+
+   **Remember for the exam:**
+   - Angle between hands at H:M = |30H − 5.5M| degrees.
+   - Hands coincide once in every $65\frac{5}{11}$ minutes; 11 times in 12 hours, 22 times a day.
+   - Opposite (180°): 11 times in 12 hours, 22 times a day. Right angle (90°): 22 times in 12 hours, 44 times a day.
+   - Minutes gained per minute = 11/12 of a minute space (that is, 5.5°).
+
+   </details>
+
+6. **A man walking at a speed of 5 km/hr crosses a bridge in 15 minutes. What is the length of the bridge?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 800]*  
+   (a) 1000 meters  
+   (b) 1250 meters  
+   (c) 1500 meters  
+   (d) 1750 meters
+
+   answer: b — 1250 meters  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 1250 meters.** Distance = speed × time. Change the time into hours (or the speed into metres per minute) first.
+
+   **Step-by-step working:**
+   - Speed = 5 km/h = 5000 m per 60 minutes.
+   - Time = 15 minutes = 15/60 hour = 1/4 hour.
+   - Length of bridge = 5 km × 1/4 = 1.25 km = **1250 m**.
+   - Another way: 5000 ÷ 60 = 83.33 m per minute; × 15 = 1250 m.
+
+   **Why the other options are wrong:**
+   - (a) 1000 m → would take 12 minutes.
+   - (c) 1500 m → would take 18 minutes.
+   - (d) 1750 m → would take 21 minutes.
+
+   **Remember for the exam:**
+   - Distance = Speed × Time; always put both in matching units (km and hours, or m and seconds).
+   - 15 min = 1/4 h, 20 min = 1/3 h, 45 min = 3/4 h.
+   - A man is a point, so the distance is just the bridge length (for a train, add the train's length).
+
+   </details>
+
+7. **A boat goes 24 km upstream and 28 km downstream in 6 hours. It goes 30 km upstream and 21 km downstream in 6 hours. What is the speed of the boat in still water?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+   (a) 5 km/h  
+   (b) 4 km/h  
+   (c) 8 km/h  
+   (d) 6 km/h
+
+   answer: none of the printed options is correct — see the explanation  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: none of the printed options, as the question is printed.** With both trips taking 6 hours, the boat's speed in still water works out to $8\frac{2}{3}$ km/h, which is not listed. The well-known source problem says the second trip takes **6½ hours**, and then the answer is **10 km/h** — also not listed.
+
+   **Step-by-step working (as printed):**
+   - Let x = 1/(upstream speed) and y = 1/(downstream speed). Time = distance ÷ speed, so:
+     - 24x + 28y = 6 … (i)
+     - 30x + 21y = 6 … (ii)
+   - (i) × 3: 72x + 84y = 18. (ii) × 4: 120x + 84y = 24. Subtract: 48x = 6 → x = 1/8.
+   - Upstream speed = 8 km/h. From (i): 3 + 28y = 6 → y = 3/28 → downstream speed = 28/3 ≈ 9.33 km/h.
+   - Boat in still water = (8 + 9.33)/2 = 26/3 ≈ **8.67 km/h**; stream = 0.67 km/h.
+
+   **The original textbook version (second trip 6½ h):**
+   - 24x + 28y = 6 and 30x + 21y = 6.5 → x = 1/6, y = 1/14.
+   - Upstream = 6 km/h, downstream = 14 km/h → boat = **10 km/h**, stream = 4 km/h.
+
+   **Why the printed options do not fit:**
+   - (c) 8 km/h is the *upstream* speed in the printed version, not the still-water speed.
+   - (b) 4 km/h and (d) 6 km/h are the stream speed and upstream speed of the 6½-hour version.
+   - (a) 5 km/h fits neither version.
+
+   **Remember for the exam:**
+   - When two trips each mix upstream and downstream distances, use x = 1/U and y = 1/D to make the equations linear.
+   - Then B = (U + D)/2 and S = (D − U)/2.
+   - Read the options carefully: exam setters often list U, D or S as traps.
+
+   </details>
+
+8. **সান্দ্রতা (Viscosity) কী?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*  
+   ক. তরলের প্রবাহের মসৃণতা  
+   খ. তরলের প্রবাহের আপেক্ষিক গতি  
+   গ. তরলের প্রবাহে বাধা দেওয়ার ধর্ম  
+   ঘ. সবকটি
+
+**একজন ব্যক্তি ১০ ঘণ্টায় একটি যাত্রা সম্পন্ন করেন। তিনি যাত্রার প্রথম অর্ধেক ২১ কি.মি./ঘণ্টা গতিতে এবং দ্বিতীয় অর্ধেক ২৪ কিমি./ঘণ্টা গতিতে অতিক্রম করেন। সম্পূর্ণ যাত্রার দৈর্ঘ্য কত কিমি?** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 47 (ET: BUET)]*
+   ক. ২২০ কি.মি.
+   খ. ২২৪ কি.মি.
+   গ. ২৩০ কি.মি.
+   ঘ. ২৩৪ কি.মি.
+   answer: খ — ২২৪ কি.মি.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   ধরি মোট দূরত্ব D। (D/২)/২১ + (D/২)/২৪ = ১০ => D/৪২ + D/৪৮ = ১০ => D = ২২৪ কি.মি.।
+
+   </details>
+
+   answer: গ — তরলের প্রবাহে বাধা দেওয়ার ধর্ম  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **This block holds two questions.** The answer line above belongs to the first one (viscosity); the second one (the journey) is answered below.
+
+   **Question 1 — Correct answer: গ "তরলের প্রবাহে বাধা দেওয়ার ধর্ম" (the property of a fluid that resists flow).** *Viscosity* is the internal friction of a fluid: it is the resistance that one layer of fluid gives when another layer slides over it. Honey has high viscosity and flows slowly; water has low viscosity and flows easily.
+   - ক "smoothness of flow" — describes how a fluid flows, not the property that resists flow.
+   - খ "relative speed of flow" — viscosity opposes the relative motion of layers; it is not the speed itself.
+   - ঘ "all of these" — wrong, because ক and খ are wrong.
+
+   **Question 2 — Correct answer: খ "২২৪ কি.মি." (224 km).**
+   - Let the full distance be D. Each half is D/2.
+   - Time = (D/2)/21 + (D/2)/24 = D/42 + D/48 = 10.
+   - LCM of 42 and 48 is 336: 8D/336 + 7D/336 = 15D/336 = 10 → D = 3360/15 = **224 km**.
+   - Check: 112/21 + 112/24 = 5.33 + 4.67 = 10 h ✓.
+
+   **Remember for the exam:**
+   - Viscosity falls when a liquid is heated (hot oil flows faster); for gases it rises with temperature. SI unit: pascal-second (Pa·s); CGS unit: poise.
+   - Equal *distances* at speeds u and v → average speed = 2uv/(u + v) (here 2 × 21 × 24 / 45 = 22.4 km/h, and 22.4 × 10 = 224 km).
+   - Equal *times* at speeds u and v → average speed = (u + v)/2.
+
+   </details>
+
+9. **When the speed is increased by 4 km per hour, it takes 4 hours less to cover a distance of 32 km. Find the previous speed.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
+   (a) 8 km/h  
+   (b) 4 km/h  
+   (c) 12 km/h  
+   (d) 2 km/h
+
+   answer: b — 4 km/h  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 4 km/h.** At 4 km/h the 32 km trip takes 8 hours; at 4 + 4 = 8 km/h it takes 4 hours, which is exactly 4 hours less.
+
+   **Working**
+
+   Basic rule: $\text{Time} = \frac{\text{Distance}}{\text{Speed}}$.
+
+   Let the old (previous) speed be $v$ km/h. The new speed is $v + 4$ km/h.
+
+   - Old time $= \frac{32}{v}$, new time $= \frac{32}{v+4}$
+   - Old time − new time = 4 hours
+
+   $\frac{32}{v} - \frac{32}{v+4} = 4$
+
+   Step 1: Combine the left side: $\frac{32(v+4) - 32v}{v(v+4)} = \frac{128}{v(v+4)}$.
+
+   Step 2: So $\frac{128}{v(v+4)} = 4$, which gives $v(v+4) = 32$.
+
+   Step 3: $v^2 + 4v - 32 = 0 \Rightarrow (v+8)(v-4) = 0$.
+
+   Step 4: Speed cannot be negative, so $v = 4$ km/h.
+
+   Check: 32 ÷ 4 = 8 h and 32 ÷ 8 = 4 h. Difference = 4 h ✓
+
+   **Why the other options are wrong**
+
+   - (a) 8 km/h: 32/8 = 4 h, 32/12 ≈ 2.67 h — difference only 1.33 h.
+   - (c) 12 km/h: 32/12 − 32/16 ≈ 0.67 h.
+   - (d) 2 km/h: 32/2 − 32/6 ≈ 10.67 h.
+
+   **Remember for the exam**
+
+   - Fastest MCQ trick: **test the options**. Put each option into "old time − new time" and pick the one that gives the stated difference.
+   - Speed ↑ → time ↓ (they are inversely proportional when distance is fixed).
+   - Equation pattern: $\frac{D}{v} - \frac{D}{v+k} = t$ simplifies to $v(v+k) = \frac{Dk}{t}$. Here $\frac{32 \times 4}{4} = 32$.
+   - km/h → m/s: multiply by 5/18; m/s → km/h: multiply by 18/5.
+
+   </details>
+
+10. **150 মিটার দীর্ঘ একটি ট্রেন 450 মিটার দীর্ঘ প্লাটফর্ম 40 সেকেন্ডে অতিক্রম করে। ট্রেনটির গতিবেগ ঘন্টায় কত কিলোমিটার?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+   (a) 25  
+   (b) 54  
+   (c) 45  
+   (d) 75
+
+   answer: b — 54  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 54 km/h.** To cross a platform, the train must cover its own length plus the platform's length: (150 + 450) m in 40 s = 15 m/s = 54 km/h.
+
+   **Working**
+
+   A train has length. It has "crossed" the platform only when its **last coach** leaves the far end. So the front of the train travels:
+
+   - Distance = train length + platform length = 150 + 450 = 600 m
+   - Time = 40 s
+   - Speed = 600 ÷ 40 = 15 m/s
+
+   Convert to km/h by multiplying by 18/5:
+
+   $15 \times \frac{18}{5} = 54$ km/h
+
+   **Why the other options are wrong**
+
+   - (a) 25 — no correct step gives this.
+   - (c) 45 — no correct step gives this. Using only the platform length (450 ÷ 40 × 18/5 = 40.5) is the classic mistake, and it is also wrong.
+   - (d) 75 — not reachable from the given numbers.
+
+   **Remember for the exam**
+
+   | Train crosses… | Distance to cover |
+   |---|---|
+   | a pole, a man, a tree, a signal post | train length only |
+   | a platform, a bridge, a tunnel | train length + object length |
+   | another train (opposite direction) | sum of both lengths, at speed₁ + speed₂ |
+   | another train (same direction) | sum of both lengths, at speed₁ − speed₂ |
+
+   - km/h → m/s: × 5/18 (e.g. 36 km/h = 10 m/s, 54 km/h = 15 m/s, 72 km/h = 20 m/s).
+   - m/s → km/h: × 18/5.
+
+   </details>
+
+## Time & Work (8)
 
 1. **দুটি নল একটি চৌবাচ্চা যথাক্রমে ১০ ও ১৫ ঘণ্টায় পূর্ণ করে। নল দুটি একত্রে খোলা রাখলে কত সময়ে পূর্ণ হবে?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) ৪ ঘণ্টায়  
@@ -11621,45 +11351,7 @@
 
    </details>
 
-8. **In how many ways can a group of 5 men and 2 women be made out of a total of 7 men and 3 women? [ ৭ জন পুরুষ এবং ৩ জন মহিলার মধ্য থেকে ৫ জন পুরুষ ও ২ জন মহিলার একটি দল কতভাবে গঠন করা যাবে? ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 345 (ET: ANZA)]*  
-   (a) 45  
-   (b) 90  
-   (c) 63  
-   (d) 126
-
-   answer: c — 63  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 63.** Choose 5 men from 7 and 2 women from 3, then multiply: C(7,5) × C(3,2) = 21 × 3 = 63.
-
-   A *combination* counts selections where order does not matter. The number of ways to choose r things from n is:
-
-   $C(n, r) = \dfrac{n!}{r!\,(n-r)!}$
-
-   **Step 1 (men):** $C(7, 5) = C(7, 2) = \dfrac{7 \times 6}{2 \times 1} = 21$
-
-   **Step 2 (women):** $C(3, 2) = C(3, 1) = 3$
-
-   **Step 3:** The two choices are independent, so multiply (multiplication principle): $21 \times 3 = 63$.
-
-   Why the other options are wrong:
-
-   - **(a) 45** — wrong value of C(7,5) or C(3,2).
-   - **(b) 90** — does not match any correct product here.
-   - **(d) 126** — this is $C(9, 4)$ or $2 \times 63$; it double-counts.
-
-   **Remember for the exam**
-
-   - "And" between two choices → multiply; "or" → add.
-   - $C(n, r) = C(n, n-r)$ — use the smaller r to save time ($C(7,5) = C(7,2)$).
-   - Order matters (arrangement) → permutation $P(n, r) = \dfrac{n!}{(n-r)!}$; order does not matter (group/committee) → combination.
-   - "At least one woman" type questions: add the cases, or use total − none.
-
-   </details>
-
-9. **A takes three times as long as B to do a piece of work. A and B together can finish the work in 15 days. A alone can do it in-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+8. **A takes three times as long as B to do a piece of work. A and B together can finish the work in 15 days. A alone can do it in-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
    (a) 15 days  
    (b) 25 days  
    (c) 45 days  

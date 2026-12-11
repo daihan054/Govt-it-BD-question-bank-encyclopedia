@@ -1,9 +1,9 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 391 questions
+**Table of Contents** — 5 subtopics · 388 questions
 
-- [English Grammar (228)](#english-grammar-228)
-  - [Prepositions (39)](#prepositions-39)
+- [English Grammar (227)](#english-grammar-227)
   - [Sentence Correction, Transformation & Structure (39)](#sentence-correction-transformation--structure-39)
+  - [Prepositions (38)](#prepositions-38)
   - [Tenses, Verb Forms & Conditionals (36)](#tenses-verb-forms--conditionals-36)
   - [Idioms, Phrasal Verbs & Vocabulary Usage (25)](#idioms-phrasal-verbs--vocabulary-usage-25)
   - [Parts of Speech & Sentence Elements (24)](#parts-of-speech--sentence-elements-24)
@@ -13,1353 +13,15 @@
   - [Narration (Direct & Indirect Speech) (11)](#narration-direct--indirect-speech-11)
   - [Word Formation (Noun, Verb & Adjective Derivatives) (9)](#word-formation-noun-verb--adjective-derivatives-9)
 - [Vocabulary, Synonyms & Antonyms (82)](#vocabulary-synonyms--antonyms-82)
-- [Idioms & Phrases (33)](#idioms--phrases-33)
-- [English Literature (25)](#english-literature-25)
+- [Idioms & Phrases (32)](#idioms--phrases-32)
+- [English Literature (24)](#english-literature-24)
 - [Spelling (23)](#spelling-23)
 
 <!-- TOC END -->
 
 ---
 
-## English Grammar (228)
-
-### Prepositions (39)
-
-1. **Fill in the blank with right option: 'I am looking forward ___ you.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 494 (ET: ANZA)]*  
-   (a) to seeing  
-   (b) seeing  
-   (c) to see  
-   (d) to have seen
-
-   answer: a — to seeing  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) to seeing.** In "look forward to", the word *to* is a **preposition**, not part of an infinitive. A preposition is followed by a noun or a gerund (*-ing* form), so we say "I am looking forward to seeing you."
-
-   *Look forward to* means to wait for something with pleasure. Its object can be a noun ("I look forward to the holidays") or a gerund ("I look forward to meeting you"). A quick test: if you can put a noun after *to*, then *to* is a preposition, and a verb after it must take *-ing*.
-
-   **Why the other options are wrong**
-
-   - **(b) seeing**: the phrase needs its *to*; "looking forward seeing" drops the preposition.
-   - **(c) to see**: treats *to* as an infinitive marker. This is the most common mistake.
-   - **(d) to have seen**: a perfect infinitive about the past, which makes no sense for a future meeting.
-
-   **Remember for the exam** — phrases where *to* is a preposition, so they take V-ing:
-
-   - look forward to doing
-   - be used to doing / get used to doing ("I am used to waking early")
-   - object to doing
-   - with a view to doing
-   - be accustomed to doing
-   - be committed to doing
-   - confess to doing
-
-   Compare: "I *used to* wake early" (past habit) takes the base verb.
-
-   </details>
-
-2. **Sincere work are indispensable ---- our country.** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 447 (ET: BUET)]*  
-   a) for  
-   b) in  
-   c) to  
-   d) of
-
-   answer: c — to  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) to.** The standard pattern is "indispensable **to** someone or something". So: "Sincere work is indispensable **to** our country."
-
-   **Why this is right**
-
-   *Indispensable* means "so important that you cannot do without it". Many adjectives are fixed with a particular preposition. Usage guides and adjective-preposition dictionaries list "indispensable to" as the standard pattern when the object is a person, a group or a country.
-
-   "Indispensable **for**" is also seen, mainly before a purpose or goal: "Practice is indispensable for success." Because the object here is "our country" (not a purpose), "to" is the better and expected answer. (The question also has a small error: "Sincere work **are**" should be "Sincere work **is**", because "work" is uncountable.)
-
-   **Why the other options are wrong**
-
-   - (a) for: not wrong in every context, but it is the weaker choice here. Use it mainly before a purpose ("indispensable for growth").
-   - (b) in: "indispensable in" is not the standard pattern for this meaning.
-   - (d) of: "indispensable of" is not used in English.
-
-   **Remember for the exam**
-
-   | Adjective | Preposition | Example |
-   |---|---|---|
-   | indispensable | to | Water is indispensable to life. |
-   | essential | to / for | Sleep is essential to health. |
-   | conducive | to | Calm is conducive to study. |
-   | averse | to | He is averse to hard work. |
-   | accustomed | to | She is accustomed to hard work. |
-   | beneficial | to | Exercise is beneficial to health. |
-   | devoid | of | He is devoid of common sense. |
-
-   </details>
-
-3. **He turned ______ my proposal.** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) down  
-   খ) up  
-   গ) into  
-   ঘ) by
-
-   answer: ক — down  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: down.** "Turn down" is a phrasal verb that means *to reject or refuse* an offer, request or proposal, so "He turned down my proposal" means he said no to it.
-
-   A *phrasal verb* is a verb plus a small word (a particle such as *down*, *up*, *off*) that together have a new meaning. You cannot guess the meaning from the two words separately; you have to learn it. "Turn down" has two common meanings: to reject something, and to lower the volume or heat ("turn down the TV").
-
-   **Why the other options are wrong**
-
-   - **up**: "turn up" means to arrive or appear ("He turned up late"), or to raise the volume. It does not mean reject.
-   - **into**: "turn into" means to change or become something ("Water turns into ice").
-   - **by**: "turn by" is not a phrasal verb in English.
-
-   **Remember for the exam**
-
-   | Phrasal verb | Meaning | Example |
-   |---|---|---|
-   | turn down | reject; lower | turned down the offer |
-   | turn up | appear, arrive; raise | He turned up at 9. |
-   | turn out | prove to be | It turned out true. |
-   | turn into | change into | turned into a frog |
-   | turn off / on | stop / start a device | turn off the light |
-   | turn over | hand over; flip | turned over the thief |
-
-   </details>
-
-4. **Choose the correct preposition: “He lives ______ honest means.”** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) on  
-   খ) within  
-   গ) for  
-   ঘ) by
-
-   answer: ঘ — by  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: by.** "Live by" something means to get your living *by means of* it, so "He lives by honest means" means he earns his living in an honest way.
-
-   The preposition *by* often shows the **means or method** of doing something ("travel by bus", "pay by card"). With *live*, it shows how a person supports their life: "Man shall not live by bread alone." "Live by" can also mean to follow a rule or principle in daily life ("She lives by her principles").
-
-   **Why the other options are wrong**
-
-   - **on**: "live on" names the food or money you survive on ("live on rice", "live on a small salary"), not the *method*. "Live on honest means" is not the idiom.
-   - **within**: "live within one's means" means to spend no more than you earn — a different idea, and it needs *one's means*, not *honest means*.
-   - **for**: "live for" names your purpose ("He lives for music").
-
-   **Remember for the exam**
-
-   | Phrase | Meaning |
-   |---|---|
-   | live by | earn a living by a method; follow a rule |
-   | live on | survive on food or money |
-   | live within one's means | spend no more than you earn |
-   | live up to | reach an expected standard |
-   | live for | have something as one's purpose |
-
-   </details>
-
-5. **Richard called ________ the bank to deposit a cheque.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) in  
-    খ) on  
-    গ) at  
-    ঘ) up
-
-   answer: গ — at  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: at.** We **call at a place** but **call on a person**. The bank is a place, so the sentence is "Richard called at the bank to deposit a cheque."
-
-   To *call* here means to make a short visit. The preposition after it depends on what you visit:
-
-   - For a **place** (a house, shop, bank, office, port), use **at**: "I called at the post office on my way home." Trains and ships also *call at* stations and ports.
-   - For a **person**, use **on** (or the formal *upon*): "I called on my uncle yesterday."
-
-   Some exam keys print *on* for this question, but *call on* needs a person after it, so *at* is the correct choice for "the bank".
-
-   **Why the other options are wrong**
-
-   - **in**: "call in" means to ask an expert to come ("call in the police") or to phone in; it does not take "the bank" as a visit place here.
-   - **on**: "call on" is for visiting a person, or for asking someone to do something ("The teacher called on Rina").
-   - **up**: "call up" means to telephone someone or to order someone into the army.
-
-   **Remember for the exam**
-
-   | Phrasal verb | Meaning |
-   |---|---|
-   | call at (a place) | visit a place briefly |
-   | call on (a person) | visit a person; ask someone to act |
-   | call for | need, demand ("The job calls for patience") |
-   | call off | cancel |
-   | call up | phone; summon for military service |
-   | call in | ask for an expert's help |
-
-   </details>
-
-6. **He is good ________ chess.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) in  
-    খ) at  
-    গ) on  
-    ঘ) with
-
-   answer: খ — at  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: at.** To show that someone has a skill or ability, English uses **good at** something: "He is good at chess."
-
-   The pattern is *adjective + at + activity (noun or -ing form)*: good at maths, bad at singing, clever at solving puzzles. The preposition *at* is fixed with these skill adjectives; you must learn it as a pair.
-
-   **Why the other options are wrong**
-
-   - **in**: we do not say "good in chess". (*In* appears with a subject of study in phrases like "weak in English", but the skill pattern with *good* uses *at*.)
-   - **on**: "good on" is informal praise ("Good on you!"), not a skill.
-   - **with**: "good with" is used for handling people or tools ("good with children", "good with his hands"), not for a game or subject.
-
-   **Remember for the exam**
-
-   | Phrase | Use |
-   |---|---|
-   | good at / bad at / expert at | skill or ability |
-   | good with | handling people, animals, tools |
-   | good for | useful or healthy for ("Milk is good for health") |
-   | good to / kind to | behaving kindly towards someone |
-   | clever at, quick at, slow at | speed or skill |
-
-   </details>
-
-7. **My parents always stand ________ my decision.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) with  
-    খ) at  
-    গ) along  
-    ঘ) by
-
-   answer: ঘ — by  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: by.** "Stand by" someone or something means to **support or stay loyal** to them, especially in a hard time. "My parents always stand by my decision" means they support it.
-
-   "Stand by" has a second common meaning: to wait and be ready ("Please stand by for further instructions"). The noun *standby* comes from this meaning. In this sentence the support meaning fits.
-
-   **Why the other options are wrong**
-
-   - **with**: "stand with" is used in political or protest slogans ("We stand with the victims"), but the standard phrasal verb for supporting a decision is *stand by*.
-   - **at**: "stand at" only gives a position or a figure ("The price stands at Tk 50").
-   - **along**: "stand along" is not an English phrasal verb.
-
-   **Remember for the exam**
-
-   | Phrasal verb | Meaning |
-   |---|---|
-   | stand by | support; be ready |
-   | stand for | represent ("UN stands for United Nations"); tolerate |
-   | stand out | be easy to notice |
-   | stand up for | defend |
-   | stand in for | take someone's place |
-   | stand against | oppose |
-
-   </details>
-
-8. **Fatia dreams ________ running her own business.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
-    ক) to  
-    খ) of  
-    গ) by  
-    ঘ) in
-
-   answer: খ — of  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: of.** When *dream* means **to hope for or wish for** something, it takes **of** (or *about*) followed by a noun or an *-ing* form: "Fatia dreams of running her own business."
-
-   A *gerund* is the *-ing* form of a verb used as a noun (running, swimming). After any preposition, English uses a gerund, not the base verb. That is why we say "dreams of running", not "dreams of run".
-
-   **Why the other options are wrong**
-
-   - **to**: "dream to run" is not standard; *dream* does not take *to* + noun or gerund.
-   - **by**: *by* shows means or method, not the thing you wish for.
-   - **in**: "dream in" only appears in phrases like "dream in colour"; it does not name a wish.
-
-   **Remember for the exam**
-
-   - *dream of / about* + noun or V-ing: "He dreams of becoming a doctor."
-   - "I wouldn't dream of doing that" = I would never do that.
-   - *Preposition + gerund* rule: think of going, fond of reading, interested in learning, capable of doing.
-   - *dream up* = invent an idea ("dream up a plan").
-
-   </details>
-
-9. **The compensation offered for the position should be _______ the level of responsibility involved.** *[BPDB Assistant Engineer CSE 09-10-2026]*  
-   ক. commensurate with  
-   খ. indifferent to  
-   গ. contrary to  
-   ঘ. independent of
-
-   answer: ক — commensurate with  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: commensurate with.** *Commensurate* means **in proportion to** or **matching in size or degree**, and it is followed by *with*. Pay that is "commensurate with" responsibility rises as the responsibility rises.
-
-   Job advertisements often say "salary commensurate with experience", meaning a more experienced person gets higher pay. The idea in the sentence is the same: a more responsible post should be paid more.
-
-   **Why the other options are wrong**
-
-   - **indifferent to**: means *not caring about* something. Pay cannot "not care about" responsibility; the meaning is illogical.
-   - **contrary to**: means *opposite to*. Saying pay should be opposite to responsibility makes no sense.
-   - **independent of**: means *not linked to*. The sentence clearly wants pay to be linked to responsibility.
-
-   **Remember for the exam**
-
-   | Word | Preposition | Meaning |
-   |---|---|---|
-   | commensurate | with | in proportion to |
-   | proportionate | to | in proportion to |
-   | consistent | with | in agreement with |
-   | indifferent | to | not interested in |
-   | contrary | to | opposite to |
-   | independent | of | free from |
-   | compatible | with | able to exist together |
-
-   </details>
-
-10. **Fill in the blank: "I prefer tea ____ coffee."** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
-   (a) than  
-   (b) to  
-   (c) over  
-   (d) for
-
-   answer: b — to  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) to.** The verb *prefer* compares two nouns with **to**: "I prefer tea to coffee." It means I like tea more than coffee.
-
-   *Prefer* already contains the idea of "more than", so English does not add *than* after it. The patterns are:
-
-   - *prefer + noun + to + noun*: "I prefer tea to coffee."
-   - *prefer + V-ing + to + V-ing*: "I prefer walking to driving."
-   - *prefer + to-infinitive + rather than + base verb*: "I prefer to walk rather than drive."
-
-   **Why the other options are wrong**
-
-   - **(a) than**: a very common mistake. *Than* follows comparative adjectives (bigger than), not *prefer*.
-   - **(c) over**: "prefer tea over coffee" is heard in everyday use and some dictionaries accept it, but grammar books and exams give *to* as the standard form.
-   - **(d) for**: *prefer for* is not used to compare two things.
-
-   **Remember for the exam**
-
-   | Word | Correct pattern |
-   |---|---|
-   | prefer | prefer A **to** B |
-   | superior / inferior | superior **to** (never *than*) |
-   | senior / junior | senior **to** |
-   | prior | prior **to** |
-   | would rather | would rather A **than** B |
-   | had better | had better + base verb |
-
-   </details>
-
-11. **Choose the appropriate preposition: æHe parted ____ his friends in tears.”** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
-   (a) with  
-   (b) from  
-   (c) by  
-   (d) of
-
-   answer: b — from  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) from.** We **part from a person** (separate from someone and go away) but **part with a thing** (give something up). His friends are people, so "He parted from his friends in tears."
-
-   To *part* means to separate. The preposition shows what you separate from:
-
-   - *part from* + a person or place: "She parted from her family at the airport."
-   - *part with* + an object, money or something you value: "He did not want to part with his old bicycle."
-
-   **Why the other options are wrong**
-
-   - **(a) with**: *part with* is used for giving up things, such as money or property, not for leaving people. (Some modern writers do use it for people, but exams follow the classic rule.)
-   - **(c) by**: *part by* is not a phrase in English.
-   - **(d) of**: *part of* means "a piece of" ("part of the cake"), not separation.
-
-   **Remember for the exam**
-
-   | Phrase | Use | Example |
-   |---|---|---|
-   | part from | a person | parted from his wife |
-   | part with | a thing | parted with her jewellery |
-   | differ from | a person, in opinion | I differ from you. |
-   | differ with | disagree with a person | (also common) |
-   | depart from | leave a place or rule | depart from Dhaka |
-
-   </details>
-
-12. **He was accused ___ sealing.** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
-   (a) of  
-   (b) by  
-   (c) for  
-   (d) with
-
-   answer: a — of  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) of.** The verb *accuse* takes **of** before the wrongdoing: "He was accused of stealing." (The question prints *sealing*, a typo for *stealing*.)
-
-   To *accuse* someone means to say that they did something wrong or illegal. The structure is *accuse + person + of + crime (noun or V-ing)*: "They accused him of lying." In the passive: "He was accused of theft."
-
-   A similar verb, *charge*, takes a different preposition: "He was charged **with** murder." Exams like to mix these two up.
-
-   **Why the other options are wrong**
-
-   - **(b) by**: *by* would name the person making the accusation ("accused by the police"), not the crime.
-   - **(c) for**: "accused for stealing" is a common mistake; *for* is used with *blame* or *punish* ("punished for stealing"), not *accuse*.
-   - **(d) with**: *with* goes with *charge*, not *accuse*.
-
-   **Remember for the exam**
-
-   | Verb | Preposition | Example |
-   |---|---|---|
-   | accuse | of | accused of theft |
-   | charge | with | charged with murder |
-   | blame | for | blamed for the loss |
-   | convict | of | convicted of fraud |
-   | suspect | of | suspected of cheating |
-   | guilty (adj.) | of | guilty of a crime |
-
-   </details>
-
-13. **Fill in the blank: The scientist looked _____ the microscope.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: through.** We look **through** a lens or an instrument that we see by means of, such as a microscope, telescope, window or binoculars: "The scientist looked through the microscope."
-
-   *Through* means "from one side to the other side of something". When you use a microscope, your eye looks into one end, and the light passes through the lenses to the object. So the preposition *through* describes the path of your sight.
-
-   **Why other likely answers are wrong**
-
-   - **at**: "looked at the microscope" means he looked at the machine itself (its outside), not at the sample.
-   - **into**: "looked into" means to investigate ("The police looked into the case").
-   - **in**: "looked in the microscope" is informal and not the standard exam answer.
-
-   **Remember for the exam**
-
-   | Phrasal verb | Meaning |
-   |---|---|
-   | look through | see by means of a lens/window; read quickly |
-   | look at | direct your eyes towards |
-   | look into | investigate |
-   | look for | search for |
-   | look after | take care of |
-   | look up | search in a dictionary |
-   | look forward to + V-ing | wait eagerly |
-
-   </details>
-
-14. **The concert was cancelled _____ the heavy rain.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
-   a) owing to  
-   b) because  
-   c) because of  
-   d) due to
-
-   answer: c — because of  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) because of.** "Because of" is a two-word preposition that is followed by a **noun phrase** ("the heavy rain"), so "The concert was cancelled because of the heavy rain" is correct.
-
-   The key difference is between a *preposition* and a *conjunction*:
-
-   - **because** is a conjunction. It must be followed by a full clause with a subject and verb: "...because it rained heavily."
-   - **because of** is a preposition. It is followed by a noun or noun phrase: "...because of the heavy rain."
-
-   **Why the other options are wrong**
-
-   - **(b) because**: "because the heavy rain" has no verb, so it is not a clause. This is the clearly wrong option.
-   - **(a) owing to**: this also means "because of" and is grammatically fine here. It is more formal; the question's key prefers *because of*.
-   - **(d) due to**: traditional grammar says *due to* should follow a form of *be* ("The cancellation was due to rain"). After a full action verb, careful writers use *because of* or *owing to*. Many dictionaries now accept it, so the question is a little ambiguous.
-
-   **Remember for the exam**
-
-   | Word | Type | Followed by |
-   |---|---|---|
-   | because | conjunction | clause (subject + verb) |
-   | because of | preposition | noun phrase |
-   | owing to | preposition | noun phrase (formal) |
-   | due to | adjective phrase | best after *be* |
-   | on account of | preposition | noun phrase |
-   | since / as | conjunction | clause |
-
-   </details>
-
-15. **Pick appropriate preposition and complete: [ উপযুক্ত preposition বসিয়ে বাক্যটি সম্পূর্ণ করো— ] ‘The man is absorbed ___ meditation.’** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 494 (ET: ANZA)]*  
-   (a) in  
-   (b) on  
-   (c) by  
-   (d) for
-
-   answer: a — in  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) in.** The adjective *absorbed* takes **in**: "The man is absorbed in meditation." It means his attention is fully taken by meditation.
-
-   When *absorbed* describes a person, it means *engrossed* — so busy with something that you do not notice anything else. Other examples: "She was absorbed in her book", "The children were absorbed in the game." The preposition *in* is fixed.
-
-   **Why the other options are wrong**
-
-   - **(b) on**: "absorbed on" is not used.
-   - **(c) by**: *absorbed by* is used for the literal sense of soaking up ("Water is absorbed by the soil"), not for a person's attention.
-   - **(d) for**: *absorbed for* is not used.
-
-   **Remember for the exam**
-
-   | Adjective | Preposition |
-   |---|---|
-   | absorbed | in |
-   | engaged | in (an activity) |
-   | engrossed | in |
-   | interested | in |
-   | devoted | to |
-   | addicted | to |
-   | fond | of |
-   | busy | with |
-
-   </details>
-
-16. **Pick appropriate preposition and complete: 'The man is absorbed _____ meditation.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
-   (a) in  
-   (b) by  
-   (c) of  
-   (d) for
-
-   answer: a — in  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) in.** The adjective *absorbed* always takes **in** when it means a person's full attention is on something: "The man is absorbed in meditation."
-
-   *Absorbed in* means *engrossed in* — so occupied with one thing that you forget everything around you. "He was absorbed in his work" and "She sat absorbed in thought" follow the same pattern.
-
-   **Why the other options are wrong**
-
-   - **(b) by**: *absorbed by* is for the physical sense of soaking up ("Ink is absorbed by blotting paper").
-   - **(c) of**: "absorbed of" is not English.
-   - **(d) for**: "absorbed for" is not English.
-
-   **Remember for the exam**
-
-   | Phrase | Meaning |
-   |---|---|
-   | absorbed in | fully occupied with |
-   | engrossed in | fully occupied with |
-   | lost in (thought) | deeply thinking |
-   | immersed in | deeply involved in |
-   | intent on | determined to do |
-   | devoted to | giving love or time to |
-
-   </details>
-
-17. **They went _____ the rain.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
-   ক. Despite  
-   খ. in spite  
-   গ. under  
-   ঘ. avoiding
-
-   answer: ক — Despite  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: Despite.** *Despite* is a preposition that is followed directly by a noun: "They went despite the rain." It means they went even though it was raining.
-
-   *Despite* and *in spite of* mean the same thing: something happened although something else might have stopped it. The difference is form:
-
-   - **despite** + noun (no *of*): "despite the rain"
-   - **in spite of** + noun (always with *of*): "in spite of the rain"
-
-   **Why the other options are wrong**
-
-   - **in spite**: it is incomplete. It always needs *of*: "in spite of the rain".
-   - **under**: "went under the rain" does not mean they went regardless of the rain; it is not idiomatic.
-   - **avoiding**: means they kept away from the rain, which changes the meaning and does not express contrast.
-
-   **Remember for the exam**
-
-   | Word | Pattern | Example |
-   |---|---|---|
-   | despite | + noun / V-ing | despite being ill |
-   | in spite of | + noun / V-ing | in spite of the cold |
-   | although / though | + clause | although it rained |
-   | even though | + clause (stronger) | even though he tried |
-   | notwithstanding | + noun (formal) | notwithstanding the delay |
-
-   Never write "despite of" — it is wrong.
-
-   </details>
-
-18. **Credit Tk. 6000 _____ my account.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
-   ক. in  
-   খ. with  
-   গ. to  
-   ঘ. against
-
-   answer: গ — to  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: to.** In banking English, an amount is **credited to** an account: "Credit Tk. 6000 to my account." It means add Tk. 6000 to the balance.
-
-   To *credit* means to add money to an account; to *debit* means to take money out. The account that receives the money follows **to**. If you start with the account, you use **with** before the amount: "Credit my account with Tk. 6000."
-
-   **Why the other options are wrong**
-
-   - **in**: "credit in my account" is a common mistake; the standard preposition is *to*.
-   - **with**: *with* goes before the amount, not before the account ("credit my account with Tk. 6000"). Here the amount comes first, so *with* does not fit.
-   - **against**: *against* is used for loans or security ("a loan against property"), not for crediting money.
-
-   **Remember for the exam**
-
-   | Pattern | Example |
-   |---|---|
-   | credit + amount + to + account | credit Tk 500 to my account |
-   | credit + account + with + amount | credit my account with Tk 500 |
-   | debit + amount + from + account | debit Tk 200 from my account |
-   | debit + account + with + amount | debit my account with Tk 200 |
-   | deposit + money + in/into + account | deposit cash into the account |
-
-   </details>
-
-19. **Put appropriate preposition for the sentence below:- Some writer sink ______ oblivion in course of time.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
-   (a) on  
-   (b) from  
-   (c) under  
-   (d) into
-
-   answer: d — into  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) into.** One **sinks into oblivion**: "Some writers sink into oblivion in course of time." It means they are slowly forgotten.
-
-   *Oblivion* means the state of being completely forgotten. The preposition **into** shows movement from one state to another, so it goes with verbs of falling or going: sink into, fall into, slip into, fade into oblivion.
-
-   **Why the other options are wrong**
-
-   - **(a) on**: shows position on a surface, not entry into a state.
-   - **(b) from**: shows the starting point; "sink from oblivion" would mean coming out of it, the opposite meaning.
-   - **(c) under**: "sink under" means to be overwhelmed by a weight or burden ("sink under the load"), not to be forgotten.
-
-   **Remember for the exam**
-
-   - *into* = movement into a state: fall into a trap, burst into tears, sink into despair, go into detail.
-   - *oblivion* phrases: sink / fall / slip / fade into oblivion; rescue someone from oblivion.
-   - *in course of time* (also *in the course of time*) = gradually, as time passes.
-   - *in* = position or state already reached; *into* = change or movement towards it.
-
-   </details>
-
-20. **BPDB look ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
-   **Ans:** some young and energetic engineer
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: for** — "BPDB looks for some young and energetic engineers." *Look for* means **to search for** or try to find someone or something, so the sentence means BPDB is trying to hire young engineers.
-
-   *Look for* is a very common phrasal verb. A *phrasal verb* is a verb plus a small word (preposition or adverb) that together give a new meaning. Its object is the thing or person you are trying to find: "I am looking for my keys", "The company is looking for a manager."
-
-   Note two small grammar points in the full sentence: BPDB is singular, so the verb is *looks*; and *some* before a countable noun needs the plural *engineers*.
-
-   **Remember for the exam**
-
-   | Phrasal verb | Meaning |
-   |---|---|
-   | look for | search for |
-   | look after | take care of |
-   | look into | investigate |
-   | look up to | respect |
-   | look down on | treat as inferior |
-   | look forward to + V-ing | wait eagerly |
-   | look out | be careful |
-   | look over | examine quickly |
-
-   </details>
-
-21. **Choose the appropriate preposition: Average price of food decreased ______ 13%** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
-   (ক) by  
-   (খ) at  
-   (গ) to  
-   (ঘ) upto  
-   **উত্তর: ঘ**
-
-   answer: ক — by  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: by.** When a number tells the **size of a change**, English uses **by**: "The average price of food decreased by 13%." The price went down by that amount.
-
-   Exams often test the difference between *by*, *to* and *from* with words like *increase*, *decrease*, *rise* and *fall*:
-
-   - **by** gives the amount of change: "Prices fell by 13%."
-   - **to** gives the final level: "Prices fell to Tk 80."
-   - **from ... to** gives the start and end: "Prices fell from Tk 100 to Tk 87."
-
-   The printed key for this question marks *upto*, but that is not correct here.
-
-   **Why the other options are wrong**
-
-   - **at**: gives a fixed rate or level ("sells at Tk 50"), not a change.
-   - **to**: would mean the price became 13% (a final level), which is not what a percentage drop means.
-   - **upto**: *up to* means "as much as" a limit ("up to 50% off"); it does not express the amount of a decrease, and it is written as two words.
-
-   **Remember for the exam**
-
-   | Preposition | Shows | Example |
-   |---|---|---|
-   | by | amount of change | rose by 5% |
-   | to | final value | rose to 20% |
-   | from ... to | start and end | from 10% to 15% |
-   | of (noun) | size of change | a rise of 5% |
-   | at | rate/price | sold at Tk 50 |
-
-   </details>
-
-22. **Choose the right preposition: Rice sells ______ 50 TK a kg.** *[BPSC Instructor 31.10.2022 compact it 70 (ET: N/A)]*  
-   (ক) over  
-   (খ) in  
-   (গ) at  
-   (ঘ) to  
-   **উত্তর: গ**
-
-   answer: গ — at  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: at.** A **price or rate** is given with **at**: "Rice sells at 50 Tk a kg." It means each kilogram costs 50 taka.
-
-   *At* is used for a point on a scale, such as a price, speed, temperature or age: "at a high price", "at 60 km an hour", "at 100°C", "at the age of 20". With *sell* and *buy*, *at* gives the rate per unit.
-
-   **Why the other options are wrong**
-
-   - **over**: means more than ("over 50 Tk"), which changes the meaning to "more than 50".
-   - **in**: is not used before a price in this way.
-   - **to**: shows direction or the buyer ("sell rice to a shop"), not the price.
-
-   **Remember for the exam**
-
-   | Phrase | Example |
-   |---|---|
-   | sell / buy at + rate | sells at Tk 50 a kg |
-   | sell for + total sum | sold the car for Tk 5 lakh |
-   | at a price / at a discount | bought at a discount |
-   | at a speed of | at a speed of 80 km/h |
-   | at the rate of | interest at the rate of 5% |
-
-   </details>
-
-23. **Choose the right option: ‘The engineer insists on ______ good materials.’** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
-   (ক) use  
-   (খ) using  
-   (গ) to use  
-   (ঘ) the use
-
-   answer: খ — using  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: using.** *Insist on* ends with the preposition *on*, and a preposition is followed by a noun or a **gerund** (*-ing* form). So: "The engineer insists on using good materials."
-
-   To *insist on* something means to demand it firmly and refuse to accept anything else. Because *on* is a preposition, the verb after it must change to its *-ing* form: insist on going, insist on paying.
-
-   **Why the other options are wrong**
-
-   - **use**: a base verb cannot follow a preposition.
-   - **to use**: *to* + verb (an infinitive) cannot follow *on*; "insist on to use" is wrong.
-   - **the use**: "insist on the use of good materials" would be correct, but the sentence has no *of*, so "the use good materials" is ungrammatical.
-
-   **Remember for the exam** — verbs and phrases ending in a preposition take V-ing:
-
-   - insist on doing, depend on doing
-   - succeed in doing, believe in doing
-   - think of doing, capable of doing, fond of doing
-   - prevent someone from doing
-   - apologise for doing
-   - With *insist that*, use a clause: "He insists that we use good materials."
-
-   </details>
-
-24. **Fill in the blank with appropriate preposition: ‘Don't worry ______ me. i'll be alright.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
-   (ক) to  
-   (খ) with  
-   (গ) about  
-   (ঘ) at
-
-   answer: গ — about  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: about.** The verb *worry* takes **about** before the person or thing that causes the worry: "Don't worry about me. I'll be alright."
-
-   To *worry* means to feel anxious. The thing you feel anxious about follows *about*: "She worries about her exams", "Don't worry about the cost." *Worry over* is also heard, but *about* is the standard form taught for exams.
-
-   **Why the other options are wrong**
-
-   - **to**: "worry to me" is not English.
-   - **with**: "worry with" is not used for anxiety.
-   - **at**: *worry at* means to keep pulling or biting at something ("The dog worried at the bone"), not to feel anxious.
-
-   **Remember for the exam**
-
-   | Word | Preposition | Example |
-   |---|---|---|
-   | worry | about | worry about money |
-   | anxious | about (a problem) / for (a person's safety) | anxious for his safety |
-   | concerned | about | concerned about health |
-   | afraid | of | afraid of dogs |
-   | upset | about | upset about the result |
-   | care | about / for | care about the poor |
-
-   Also note: the question prints a lowercase *i* in "i'll"; the pronoun *I* is always a capital letter.
-
-   </details>
-
-25. **He complied ______ my request.** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
-   উত্তর: with
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: with.** The verb *comply* is always followed by **with**: "He complied with my request." It means he did what I asked.
-
-   To *comply* means to obey a rule, order or request. The thing that is obeyed comes after *with*: comply with the law, comply with safety rules, comply with an order. The noun is *compliance*, which also takes *with*: "in compliance with the rules".
-
-   **Why other likely answers are wrong**
-
-   - **to**: "complied to my request" is a common mistake. (*Conform to* and *agree to* use *to*, which causes the confusion.)
-   - **by**: "abide by" uses *by*, not *comply*.
-
-   **Remember for the exam**
-
-   | Verb | Preposition | Meaning |
-   |---|---|---|
-   | comply | with | obey |
-   | abide | by | follow a rule |
-   | conform | to | follow a standard |
-   | adhere | to | stick to |
-   | agree | to (a proposal) / with (a person) | accept |
-   | consent | to | give permission |
-   | object | to | oppose |
-
-   </details>
-
-26. **I haven't seen you ______ a week.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
-   a) Within  
-   b) Since  
-   c) for  
-   d) from
-
-   answer: c — for  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) for.** *For* is used with a **length of time** (a period): "I haven't seen you for a week."
-
-   With the present perfect tense (*have/has + past participle*), we often say how long something has continued up to now. There are two ways:
-
-   - **for** + a period of time: for a week, for two hours, for ten years.
-   - **since** + a starting point: since Monday, since 2020, since 9 o'clock.
-
-   "A week" is a period, so *for* is correct.
-
-   **Why the other options are wrong**
-
-   - **(a) Within**: means "inside a time limit" ("Finish it within a week"); it does not express how long something has not happened.
-   - **(b) Since**: needs a point in time, not a length. "Since last week" would be correct, but "since a week" is wrong.
-   - **(d) from**: shows a starting point with an end ("from Monday to Friday"); "from a week" is not English.
-
-   **Remember for the exam**
-
-   | Word | Use | Example |
-   |---|---|---|
-   | for | duration | for three days |
-   | since | starting point | since Friday |
-   | during | within a named period | during the holidays |
-   | within | before the end of | within a month |
-   | ago | how far back (past simple) | two days ago |
-   | by | not later than | by Monday |
-
-   </details>
-
-27. **Her proposal ______ the new ICT policy seems more suitable than any of the others.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
-   a) Irrelevant to  
-   b) regarding  
-   c) regardless  
-   d) instead of
-
-   answer: b — regarding  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) regarding.** *Regarding* is a preposition meaning **about** or **concerning**. "Her proposal regarding the new ICT policy" means her proposal about the new ICT policy.
-
-   The sentence needs a word that links the noun *proposal* to its topic, the ICT policy. *Regarding*, *concerning*, *about* and *with regard to* all do this job.
-
-   **Why the other options are wrong**
-
-   - **(a) Irrelevant to**: means "not connected with". A proposal not connected to the policy could not be compared with "the others" for suitability, so the meaning breaks.
-   - **(c) regardless**: means "without paying attention to", and it needs *of* ("regardless of the cost"). It does not mean "about".
-   - **(d) instead of**: means "in place of". The proposal does not replace the policy; it is a proposal for it.
-
-   **Remember for the exam**
-
-   | Expression | Meaning |
-   |---|---|
-   | regarding / concerning / about | on the topic of |
-   | with regard to / in regard to | on the topic of (formal) |
-   | as regards | as for |
-   | regardless of | without considering |
-   | irrespective of | without considering |
-   | in respect of | in connection with |
-
-   Note: write "with regard **to**", never "with regards to" in formal English.
-
-   </details>
-
-28. **______ the forthcoming training, we able to find the skilled engineers.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
-   a) Through/were  
-   b) By cannot be  
-   c) Through/will be  
-   d) From/could be
-
-   answer: c — Through/will be  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Through/will be.** "Through the forthcoming training, we will be able to find the skilled engineers." *Through* shows the **means**, and *will be* matches the future word *forthcoming*.
-
-   Two things decide the answer:
-
-   - **Preposition of means**: *through* (or *by means of*) tells us how a result is reached. The training is the method used to get skilled engineers.
-   - **Tense agreement**: *forthcoming* means "coming soon, in the future". A future event must lead to a future result, so the verb must be *will be (able)*.
-
-   **Why the other options are wrong**
-
-   - **(a) Through/were**: *were* is past tense, but the training has not happened yet.
-   - **(b) By cannot be**: "we cannot be able" is wrong grammar (*be able* already expresses ability; the negative is *will not be able*), and the meaning is negative while the sentence is positive.
-   - **(d) From/could be**: *from* shows a source or start point, not a method; "could be able" is also non-standard.
-
-   **Remember for the exam**
-
-   - *through / by means of / by* = method or means.
-   - *forthcoming, upcoming, next, tomorrow* → future tense.
-   - *can* and *be able to* mean the same; do not use them together ("can be able" is wrong).
-   - Future of *can* = *will be able to*.
-
-   </details>
-
-29. **He was guilty ______ contempt of court.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
-   (ক) off  
-   (খ) of  
-   (গ) for  
-   (ঘ) against
-
-   answer: খ — of  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: of.** The adjective *guilty* takes **of** before the wrongdoing: "He was guilty of contempt of court."
-
-   To be *guilty of* something means to have done that wrong or crime. *Contempt of court* is the offence of disobeying or disrespecting a court. The structure is *guilty + of + crime (noun or V-ing)*: guilty of murder, guilty of telling lies.
-
-   **Why the other options are wrong**
-
-   - **off**: *off* is an adverb or preposition of separation ("get off the bus"); it is a spelling trap here.
-   - **for**: "guilty for" is a common mistake. *For* goes with *punish* and *blame* ("punished for theft").
-   - **against**: we commit a crime *against* someone, but we are guilty *of* the crime.
-
-   **Remember for the exam**
-
-   | Word | Preposition | Example |
-   |---|---|---|
-   | guilty | of | guilty of fraud |
-   | innocent | of | innocent of the charge |
-   | accuse | of | accused of theft |
-   | convict | of | convicted of murder |
-   | charge | with | charged with theft |
-   | feel guilty | about | feel guilty about lying |
-
-   </details>
-
-30. **The police were informed ______ the matter.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
-   (ক) of  
-   (খ) about  
-   (গ) by  
-   (ঘ) into
-
-   answer: ক — of  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: of.** The traditional pattern is **inform someone of something**: "The police were informed of the matter." It means the police were told about it.
-
-   To *inform* means to give someone facts or news. In formal English, the news follows *of*: "Please inform me of any changes." In the passive, the person becomes the subject: "We were informed of the decision."
-
-   **Why the other options are wrong**
-
-   - **about**: "informed about the matter" is also heard in everyday English, but grammar books and exams give *of* as the correct formal preposition, so it is the expected answer.
-   - **by**: *by* would name the person who gave the information ("informed by a neighbour"), not the matter.
-   - **into**: *into* goes with *look into* or *inquire into* (investigate), not with *inform*.
-
-   **Remember for the exam**
-
-   | Verb | Pattern | Example |
-   |---|---|---|
-   | inform | someone of something | inform him of the result |
-   | remind | someone of something | remind me of my father |
-   | warn | someone of / about danger | warned of the storm |
-   | assure | someone of something | assured us of help |
-   | inform | on/against someone | report someone to the police |
-   | inquire | into (a matter) | inquire into the case |
-
-   </details>
-
-31. **Swimming is conducive ______ health.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
-   (ক) for  
-   (খ) in  
-   (গ) at  
-   (ঘ) to
-
-   answer: ঘ — to  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: to.** The adjective *conducive* always takes **to**: "Swimming is conducive to health." It means swimming helps make you healthy.
-
-   *Conducive* means **helping something to happen** or creating good conditions for it. "A quiet room is conducive to study." The preposition *to* points towards the result that is helped.
-
-   **Why the other options are wrong**
-
-   - **for**: "conducive for" is a common mistake from the similar phrase "good for health". With *conducive*, only *to* is correct.
-   - **in**: *in* is not used with *conducive*.
-   - **at**: *at* is not used with *conducive*.
-
-   **Remember for the exam**
-
-   | Adjective | Preposition | Example |
-   |---|---|---|
-   | conducive | to | conducive to growth |
-   | beneficial | to | beneficial to health |
-   | harmful | to | harmful to the eyes |
-   | injurious | to | injurious to health |
-   | good | for | good for health |
-   | essential | to / for | essential to life |
-   | detrimental | to | detrimental to progress |
-
-   </details>
-
-32. **I differ ____ you ____ this question.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
-   a) against, about  
-   b) from, on  
-   c) to, for  
-   d) with, on
-
-   answer: d — with, on  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) with, on.** When *differ* means "disagree", we say *differ **with** someone **on** (or about) a point*: "I differ with you on this question."
-
-   The verb *differ* has two meanings, and each takes its own preposition:
-
-   - **differ with** = disagree with a person's opinion. *I differ with you on this matter.*
-   - **differ from** = be unlike something. *Cats differ from dogs in many ways.*
-
-   Here the speaker is not saying "I am unlike you". The speaker is saying "I do not agree with you". So the first blank is *with*. The second blank names the topic of the disagreement, and the usual preposition for a topic is *on* (or *about*).
-
-   Why the other options are wrong:
-
-   - **(a) against, about** — we do not say "differ against" someone.
-   - **(b) from, on** — *differ from* means "be different from"; some usage guides allow it for opinions too, but exam keys take *differ with* for disagreement.
-   - **(c) to, for** — "differ to" and "differ for" are not used.
-
-   **Remember for the exam**
-
-   | Phrase | Meaning | Example |
-   |---|---|---|
-   | differ with (a person) | disagree | I differ with him. |
-   | differ from (a thing) | be unlike | This model differs from that one. |
-   | differ on / about (a topic) | the point of disagreement | We differ on politics. |
-   | different from | unlike (standard) | Mine is different from yours. |
-   | agree with a person, agree to a proposal, agree on a topic | — | — |
-
-   </details>
-
-33. **________ opportunity comes responsibility.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
-   a. From  
-   b. Before  
-   c. without  
-   d. With
-
-   answer: d — With  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) With.** The sentence is *"With opportunity comes responsibility,"* meaning that responsibility arrives together with opportunity.
-
-   *With* shows that two things go together. In this sentence the phrase *with opportunity* has been moved to the front for emphasis, and the subject (*responsibility*) has moved after the verb (*comes*). This is called **inversion**: the normal order "Responsibility comes with opportunity" is flipped to sound stronger, as in proverbs. Another famous example is *"With great power comes great responsibility."*
-
-   Why the other options are wrong:
-
-   - **(a) From** — "From opportunity comes responsibility" would mean responsibility is *produced* by opportunity; it is not the set expression.
-   - **(b) Before** — this changes the meaning to an order in time, which the sentence does not intend.
-   - **(c) without** — the opposite meaning; it makes no sense here.
-
-   **Remember for the exam**
-
-   - Fronted phrase + verb + subject: *Here comes the bus. / Down came the rain. / With age comes wisdom.*
-   - The verb agrees with the subject that comes **after** it: *With rights come duties* (plural *duties*, so *come*).
-   - Common pairs with *with*: *with pleasure, with care, with ease, in keeping with, along with*.
-
-   </details>
-
-34. **________ the year 2014 and 2019, I was a student of University of Dhaka.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
-   a. From  
-   b. Except  
-   c. Between  
-   d. Both
-
-   answer: c — Between  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Between.** We use **between ... and ...** for a period that starts at one point and ends at another: *Between 2014 and 2019, I was a student of the University of Dhaka.*
-
-   *Between* always needs two points joined by *and*. The sentence already has *and* (2014 **and** 2019), so *between* fits perfectly. (Strictly, "the year 2014 and 2019" should be "the years 2014 and 2019", but that does not change the answer.)
-
-   Why the other options are wrong:
-
-   - **(a) From** — *from* pairs with **to** or **till/until**, not with *and*: *from 2014 to 2019*.
-   - **(b) Except** — means "leaving out"; it makes no sense here.
-   - **(d) Both** — *both ... and* joins two things, but "Both the year 2014 and 2019, I was a student" is not a grammatical sentence.
-
-   **Remember for the exam**
-
-   | Pattern | Example |
-   |---|---|
-   | between X **and** Y | between 9 and 5 |
-   | from X **to / till** Y | from Monday to Friday |
-   | both X **and** Y | both Rahim and Karim |
-   | either X **or** Y | either tea or coffee |
-   | neither X **nor** Y | neither he nor I |
-
-   - *between* is for two people/things; *among* is for three or more.
-   - Never mix the pairs: "from 2014 and 2019" or "between 2014 to 2019" are errors.
-
-   </details>
-
-35. **Fill in the blank with correct preposition. He is devoid ______ Commonsense.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
-   a) Of  
-   b) From  
-   c) Introduction  
-   d) At
-
-   answer: a — Of  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Of.** The adjective *devoid* is always followed by **of**: *He is devoid of common sense.*
-
-   *Devoid of* means "completely without" or "lacking". It is a fixed collocation (words that always go together), so no other preposition is possible. Example: *The room was devoid of furniture.* Note that *devoid* is used after a verb like *be*; we do not normally say "a devoid man".
-
-   Why the other options are wrong:
-
-   - **(b) From** — "devoid from" is not English.
-   - **(c) Introduction** — this is a noun, not a preposition.
-   - **(d) At** — "devoid at" is not English.
-
-   **Remember for the exam** — adjectives that take **of**:
-
-   - devoid of, void of, bereft of, destitute of
-   - aware of, conscious of, capable of, fond of, proud of, afraid of
-   - full of, short of, guilty of, confident of, jealous of, independent of
-
-   Words of "lacking" usually take *of*: *short of money, in need of help, lack of* (noun), but the verb **lack** takes no preposition: *He lacks common sense.*
-
-   </details>
-
-36. **Choose the correct preposition for the sentence: I reminded him ________ his appointment.** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
-   (a) Of  
-   (b) to  
-   (c) on  
-   (d) has
-
-   answer: a — Of  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Of.** The pattern is **remind someone of something**: *I reminded him of his appointment.*
-
-   *Remind* means "make someone remember". The person comes straight after the verb, and the thing to be remembered comes after **of**. *Remind ... of* is also used for resemblance: *She reminds me of my sister* (she looks or acts like my sister).
-
-   Why the other options are wrong:
-
-   - **(b) to** — *remind* takes *to* only before a verb: *I reminded him **to** call the doctor* (remind + person + to-infinitive). Before a noun like *appointment* it is *of*.
-   - **(c) on** — "remind on" is not used.
-   - **(d) has** — a verb, not a preposition.
-
-   **Remember for the exam**
-
-   | Pattern | Example |
-   |---|---|
-   | remind sb **of** sth | remind him of the meeting |
-   | remind sb **about** sth | remind me about the bill (a task) |
-   | remind sb **to** do sth | remind her to lock the door |
-   | remind sb **that** ... | I reminded him that it was late |
-
-   Similar verb + person + *of* patterns: *rob him of, deprive him of, inform him of, accuse him of, cure him of, warn him of*.
-
-   </details>
-
-37. **Choose the correct preposition: Be aware ________ lies.** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
-   (a) at  
-   (b) of  
-   (c) about  
-   (d) to
-
-   answer: b — of  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) of.** The adjective *aware* takes the preposition **of**: *Be aware of lies.*
-
-   *Aware* means "knowing that something exists or is happening". The thing you know about comes after **of**: *She was aware of the danger.* When a full clause follows, we use *that* instead: *I am aware that he is lying.*
-
-   Why the other options are wrong:
-
-   - **(a) at** — "aware at" is not used.
-   - **(c) about** — you may hear "aware about" in speech, but standard dictionaries and exam keys give *aware of*.
-   - **(d) to** — "aware to" is wrong.
-
-   **Remember for the exam**
-
-   - aware **of** / unaware **of** / conscious **of** / ignorant **of**
-   - aware **that** + clause: *I was aware that he had left.*
-   - related: *alert to* a danger, *sensitive to* criticism, *familiar with* a place, *acquainted with* a person.
-   - *Beware of* (verb) is also followed by *of*: *Beware of the dog.*
-
-   </details>
-
-38. **Reading is very good ________ children’s intellectual development** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
-   (a) at  
-   (b) on  
-   (c) for  
-   (d) in
-
-   answer: c — for  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) for.** We say something is **good for** a person or a thing when it helps or benefits it: *Reading is very good for children's intellectual development.*
-
-   The adjective *good* changes its meaning with the preposition after it. Here the idea is "useful / beneficial", so *for* is the right choice. The same pattern works for *bad*: *Smoking is bad for health.*
-
-   Why the other options are wrong:
-
-   - **(a) at** — *good at* means "skilful in": *She is good at maths.* Development is not a skill.
-   - **(b) on** — "good on" is not used in this sense.
-   - **(d) in** — "good in" can mean good in a situation (*good in a crisis*), not "beneficial to".
-
-   **Remember for the exam**
-
-   | Phrase | Meaning | Example |
-   |---|---|---|
-   | good **at** | skilled in | good at English |
-   | good **for** | beneficial to | Milk is good for bones. |
-   | good **to / with** | kind to, able to handle | good to his parents, good with children |
-   | good **of** (sb) | kind act | It was good of you to help. |
-   | bad **for** / bad **at** | harmful / unskilled | bad for health, bad at drawing |
-
-   </details>
-
-39. **Knowledge can be compared ______ light.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
-   (a) with  
-   (b) to  
-   (c) of  
-   (d) by
-
-   answer: b — to  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) to.** We use **compare to** when we say one thing is *like* another, often figuratively: *Knowledge can be compared to light.*
-
-   The traditional rule taught in grammar books is:
-
-   - **compare to** = liken; show that two different things are similar. *Life is often compared to a journey.*
-   - **compare with** = put two things side by side to examine their similarities **and** differences. *Compare this year's results with last year's.*
-
-   Knowledge and light are not being examined side by side. The writer simply says knowledge is *like* light (it shows us the way). That is likening, so *compare to* is correct. (Some modern dictionaries accept either preposition, but exam keys follow the rule above.)
-
-   Why the other options are wrong:
-
-   - **(a) with** — used for a detailed side-by-side examination, not a figurative likeness.
-   - **(c) of** and **(d) by** — not used after *compare*.
-
-   **Remember for the exam**
-
-   | Expression | Use |
-   |---|---|
-   | compare **to** | liken (similarity) |
-   | compare **with** | examine likeness and difference |
-   | **in comparison with / to** | both accepted |
-   | comparable **to / with** | both accepted |
-   | **beyond compare** | without equal |
-
-   </details>
+## English Grammar (227)
 
 ### Sentence Correction, Transformation & Structure (39)
 
@@ -2650,6 +1312,1308 @@
    - Other absolute adjectives exams test: *perfect, complete, round, square, ideal, extreme, chief, supreme, matchless, universal*.
    - *a* before consonant sounds: *a useful book, a one-eyed man, a uniform*.
    - *an* before vowel sounds: *an heir, an hour, an X-ray, an L-shaped room*.
+
+   </details>
+
+### Prepositions (38)
+
+1. **Fill in the blank with right option: 'I am looking forward ___ you.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 494 (ET: ANZA)]*  
+   (a) to seeing  
+   (b) seeing  
+   (c) to see  
+   (d) to have seen
+
+   answer: a — to seeing  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) to seeing.** In "look forward to", the word *to* is a **preposition**, not part of an infinitive. A preposition is followed by a noun or a gerund (*-ing* form), so we say "I am looking forward to seeing you."
+
+   *Look forward to* means to wait for something with pleasure. Its object can be a noun ("I look forward to the holidays") or a gerund ("I look forward to meeting you"). A quick test: if you can put a noun after *to*, then *to* is a preposition, and a verb after it must take *-ing*.
+
+   **Why the other options are wrong**
+
+   - **(b) seeing**: the phrase needs its *to*; "looking forward seeing" drops the preposition.
+   - **(c) to see**: treats *to* as an infinitive marker. This is the most common mistake.
+   - **(d) to have seen**: a perfect infinitive about the past, which makes no sense for a future meeting.
+
+   **Remember for the exam** — phrases where *to* is a preposition, so they take V-ing:
+
+   - look forward to doing
+   - be used to doing / get used to doing ("I am used to waking early")
+   - object to doing
+   - with a view to doing
+   - be accustomed to doing
+   - be committed to doing
+   - confess to doing
+
+   Compare: "I *used to* wake early" (past habit) takes the base verb.
+
+   </details>
+
+2. **Pick appropriate preposition and complete: 'The man is absorbed _____ meditation.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 494 (ET: ANZA)]*  
+   (a) in  
+   (b) by  
+   (c) of  
+   (d) for
+
+   answer: a — in  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) in.** The adjective *absorbed* always takes **in** when it means a person's full attention is on something: "The man is absorbed in meditation."
+
+   *Absorbed in* means *engrossed in* — so occupied with one thing that you forget everything around you. "He was absorbed in his work" and "She sat absorbed in thought" follow the same pattern.
+
+   **Why the other options are wrong**
+
+   - **(b) by**: *absorbed by* is for the physical sense of soaking up ("Ink is absorbed by blotting paper").
+   - **(c) of**: "absorbed of" is not English.
+   - **(d) for**: "absorbed for" is not English.
+
+   **Remember for the exam**
+
+   | Phrase | Meaning |
+   |---|---|
+   | absorbed in | fully occupied with |
+   | engrossed in | fully occupied with |
+   | lost in (thought) | deeply thinking |
+   | immersed in | deeply involved in |
+   | intent on | determined to do |
+   | devoted to | giving love or time to |
+
+   </details>
+
+3. **Sincere work are indispensable ---- our country.** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 447 (ET: BUET)]*  
+   a) for  
+   b) in  
+   c) to  
+   d) of
+
+   answer: c — to  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) to.** The standard pattern is "indispensable **to** someone or something". So: "Sincere work is indispensable **to** our country."
+
+   **Why this is right**
+
+   *Indispensable* means "so important that you cannot do without it". Many adjectives are fixed with a particular preposition. Usage guides and adjective-preposition dictionaries list "indispensable to" as the standard pattern when the object is a person, a group or a country.
+
+   "Indispensable **for**" is also seen, mainly before a purpose or goal: "Practice is indispensable for success." Because the object here is "our country" (not a purpose), "to" is the better and expected answer. (The question also has a small error: "Sincere work **are**" should be "Sincere work **is**", because "work" is uncountable.)
+
+   **Why the other options are wrong**
+
+   - (a) for: not wrong in every context, but it is the weaker choice here. Use it mainly before a purpose ("indispensable for growth").
+   - (b) in: "indispensable in" is not the standard pattern for this meaning.
+   - (d) of: "indispensable of" is not used in English.
+
+   **Remember for the exam**
+
+   | Adjective | Preposition | Example |
+   |---|---|---|
+   | indispensable | to | Water is indispensable to life. |
+   | essential | to / for | Sleep is essential to health. |
+   | conducive | to | Calm is conducive to study. |
+   | averse | to | He is averse to hard work. |
+   | accustomed | to | She is accustomed to hard work. |
+   | beneficial | to | Exercise is beneficial to health. |
+   | devoid | of | He is devoid of common sense. |
+
+   </details>
+
+4. **He turned ______ my proposal.** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) down  
+   খ) up  
+   গ) into  
+   ঘ) by
+
+   answer: ক — down  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: down.** "Turn down" is a phrasal verb that means *to reject or refuse* an offer, request or proposal, so "He turned down my proposal" means he said no to it.
+
+   A *phrasal verb* is a verb plus a small word (a particle such as *down*, *up*, *off*) that together have a new meaning. You cannot guess the meaning from the two words separately; you have to learn it. "Turn down" has two common meanings: to reject something, and to lower the volume or heat ("turn down the TV").
+
+   **Why the other options are wrong**
+
+   - **up**: "turn up" means to arrive or appear ("He turned up late"), or to raise the volume. It does not mean reject.
+   - **into**: "turn into" means to change or become something ("Water turns into ice").
+   - **by**: "turn by" is not a phrasal verb in English.
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning | Example |
+   |---|---|---|
+   | turn down | reject; lower | turned down the offer |
+   | turn up | appear, arrive; raise | He turned up at 9. |
+   | turn out | prove to be | It turned out true. |
+   | turn into | change into | turned into a frog |
+   | turn off / on | stop / start a device | turn off the light |
+   | turn over | hand over; flip | turned over the thief |
+
+   </details>
+
+5. **Choose the correct preposition: “He lives ______ honest means.”** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) on  
+   খ) within  
+   গ) for  
+   ঘ) by
+
+   answer: ঘ — by  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: by.** "Live by" something means to get your living *by means of* it, so "He lives by honest means" means he earns his living in an honest way.
+
+   The preposition *by* often shows the **means or method** of doing something ("travel by bus", "pay by card"). With *live*, it shows how a person supports their life: "Man shall not live by bread alone." "Live by" can also mean to follow a rule or principle in daily life ("She lives by her principles").
+
+   **Why the other options are wrong**
+
+   - **on**: "live on" names the food or money you survive on ("live on rice", "live on a small salary"), not the *method*. "Live on honest means" is not the idiom.
+   - **within**: "live within one's means" means to spend no more than you earn — a different idea, and it needs *one's means*, not *honest means*.
+   - **for**: "live for" names your purpose ("He lives for music").
+
+   **Remember for the exam**
+
+   | Phrase | Meaning |
+   |---|---|
+   | live by | earn a living by a method; follow a rule |
+   | live on | survive on food or money |
+   | live within one's means | spend no more than you earn |
+   | live up to | reach an expected standard |
+   | live for | have something as one's purpose |
+
+   </details>
+
+6. **Richard called ________ the bank to deposit a cheque.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) in  
+    খ) on  
+    গ) at  
+    ঘ) up
+
+   answer: গ — at  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: at.** We **call at a place** but **call on a person**. The bank is a place, so the sentence is "Richard called at the bank to deposit a cheque."
+
+   To *call* here means to make a short visit. The preposition after it depends on what you visit:
+
+   - For a **place** (a house, shop, bank, office, port), use **at**: "I called at the post office on my way home." Trains and ships also *call at* stations and ports.
+   - For a **person**, use **on** (or the formal *upon*): "I called on my uncle yesterday."
+
+   Some exam keys print *on* for this question, but *call on* needs a person after it, so *at* is the correct choice for "the bank".
+
+   **Why the other options are wrong**
+
+   - **in**: "call in" means to ask an expert to come ("call in the police") or to phone in; it does not take "the bank" as a visit place here.
+   - **on**: "call on" is for visiting a person, or for asking someone to do something ("The teacher called on Rina").
+   - **up**: "call up" means to telephone someone or to order someone into the army.
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | call at (a place) | visit a place briefly |
+   | call on (a person) | visit a person; ask someone to act |
+   | call for | need, demand ("The job calls for patience") |
+   | call off | cancel |
+   | call up | phone; summon for military service |
+   | call in | ask for an expert's help |
+
+   </details>
+
+7. **He is good ________ chess.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) in  
+    খ) at  
+    গ) on  
+    ঘ) with
+
+   answer: খ — at  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: at.** To show that someone has a skill or ability, English uses **good at** something: "He is good at chess."
+
+   The pattern is *adjective + at + activity (noun or -ing form)*: good at maths, bad at singing, clever at solving puzzles. The preposition *at* is fixed with these skill adjectives; you must learn it as a pair.
+
+   **Why the other options are wrong**
+
+   - **in**: we do not say "good in chess". (*In* appears with a subject of study in phrases like "weak in English", but the skill pattern with *good* uses *at*.)
+   - **on**: "good on" is informal praise ("Good on you!"), not a skill.
+   - **with**: "good with" is used for handling people or tools ("good with children", "good with his hands"), not for a game or subject.
+
+   **Remember for the exam**
+
+   | Phrase | Use |
+   |---|---|
+   | good at / bad at / expert at | skill or ability |
+   | good with | handling people, animals, tools |
+   | good for | useful or healthy for ("Milk is good for health") |
+   | good to / kind to | behaving kindly towards someone |
+   | clever at, quick at, slow at | speed or skill |
+
+   </details>
+
+8. **My parents always stand ________ my decision.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) with  
+    খ) at  
+    গ) along  
+    ঘ) by
+
+   answer: ঘ — by  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: by.** "Stand by" someone or something means to **support or stay loyal** to them, especially in a hard time. "My parents always stand by my decision" means they support it.
+
+   "Stand by" has a second common meaning: to wait and be ready ("Please stand by for further instructions"). The noun *standby* comes from this meaning. In this sentence the support meaning fits.
+
+   **Why the other options are wrong**
+
+   - **with**: "stand with" is used in political or protest slogans ("We stand with the victims"), but the standard phrasal verb for supporting a decision is *stand by*.
+   - **at**: "stand at" only gives a position or a figure ("The price stands at Tk 50").
+   - **along**: "stand along" is not an English phrasal verb.
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | stand by | support; be ready |
+   | stand for | represent ("UN stands for United Nations"); tolerate |
+   | stand out | be easy to notice |
+   | stand up for | defend |
+   | stand in for | take someone's place |
+   | stand against | oppose |
+
+   </details>
+
+9. **Fatia dreams ________ running her own business.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+    ক) to  
+    খ) of  
+    গ) by  
+    ঘ) in
+
+   answer: খ — of  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: of.** When *dream* means **to hope for or wish for** something, it takes **of** (or *about*) followed by a noun or an *-ing* form: "Fatia dreams of running her own business."
+
+   A *gerund* is the *-ing* form of a verb used as a noun (running, swimming). After any preposition, English uses a gerund, not the base verb. That is why we say "dreams of running", not "dreams of run".
+
+   **Why the other options are wrong**
+
+   - **to**: "dream to run" is not standard; *dream* does not take *to* + noun or gerund.
+   - **by**: *by* shows means or method, not the thing you wish for.
+   - **in**: "dream in" only appears in phrases like "dream in colour"; it does not name a wish.
+
+   **Remember for the exam**
+
+   - *dream of / about* + noun or V-ing: "He dreams of becoming a doctor."
+   - "I wouldn't dream of doing that" = I would never do that.
+   - *Preposition + gerund* rule: think of going, fond of reading, interested in learning, capable of doing.
+   - *dream up* = invent an idea ("dream up a plan").
+
+   </details>
+
+10. **The compensation offered for the position should be _______ the level of responsibility involved.** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+   ক. commensurate with  
+   খ. indifferent to  
+   গ. contrary to  
+   ঘ. independent of
+
+   answer: ক — commensurate with  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: commensurate with.** *Commensurate* means **in proportion to** or **matching in size or degree**, and it is followed by *with*. Pay that is "commensurate with" responsibility rises as the responsibility rises.
+
+   Job advertisements often say "salary commensurate with experience", meaning a more experienced person gets higher pay. The idea in the sentence is the same: a more responsible post should be paid more.
+
+   **Why the other options are wrong**
+
+   - **indifferent to**: means *not caring about* something. Pay cannot "not care about" responsibility; the meaning is illogical.
+   - **contrary to**: means *opposite to*. Saying pay should be opposite to responsibility makes no sense.
+   - **independent of**: means *not linked to*. The sentence clearly wants pay to be linked to responsibility.
+
+   **Remember for the exam**
+
+   | Word | Preposition | Meaning |
+   |---|---|---|
+   | commensurate | with | in proportion to |
+   | proportionate | to | in proportion to |
+   | consistent | with | in agreement with |
+   | indifferent | to | not interested in |
+   | contrary | to | opposite to |
+   | independent | of | free from |
+   | compatible | with | able to exist together |
+
+   </details>
+
+11. **Fill in the blank: "I prefer tea ____ coffee."** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+   (a) than  
+   (b) to  
+   (c) over  
+   (d) for
+
+   answer: b — to  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) to.** The verb *prefer* compares two nouns with **to**: "I prefer tea to coffee." It means I like tea more than coffee.
+
+   *Prefer* already contains the idea of "more than", so English does not add *than* after it. The patterns are:
+
+   - *prefer + noun + to + noun*: "I prefer tea to coffee."
+   - *prefer + V-ing + to + V-ing*: "I prefer walking to driving."
+   - *prefer + to-infinitive + rather than + base verb*: "I prefer to walk rather than drive."
+
+   **Why the other options are wrong**
+
+   - **(a) than**: a very common mistake. *Than* follows comparative adjectives (bigger than), not *prefer*.
+   - **(c) over**: "prefer tea over coffee" is heard in everyday use and some dictionaries accept it, but grammar books and exams give *to* as the standard form.
+   - **(d) for**: *prefer for* is not used to compare two things.
+
+   **Remember for the exam**
+
+   | Word | Correct pattern |
+   |---|---|
+   | prefer | prefer A **to** B |
+   | superior / inferior | superior **to** (never *than*) |
+   | senior / junior | senior **to** |
+   | prior | prior **to** |
+   | would rather | would rather A **than** B |
+   | had better | had better + base verb |
+
+   </details>
+
+12. **Choose the appropriate preposition: æHe parted ____ his friends in tears.”** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
+   (a) with  
+   (b) from  
+   (c) by  
+   (d) of
+
+   answer: b — from  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) from.** We **part from a person** (separate from someone and go away) but **part with a thing** (give something up). His friends are people, so "He parted from his friends in tears."
+
+   To *part* means to separate. The preposition shows what you separate from:
+
+   - *part from* + a person or place: "She parted from her family at the airport."
+   - *part with* + an object, money or something you value: "He did not want to part with his old bicycle."
+
+   **Why the other options are wrong**
+
+   - **(a) with**: *part with* is used for giving up things, such as money or property, not for leaving people. (Some modern writers do use it for people, but exams follow the classic rule.)
+   - **(c) by**: *part by* is not a phrase in English.
+   - **(d) of**: *part of* means "a piece of" ("part of the cake"), not separation.
+
+   **Remember for the exam**
+
+   | Phrase | Use | Example |
+   |---|---|---|
+   | part from | a person | parted from his wife |
+   | part with | a thing | parted with her jewellery |
+   | differ from | a person, in opinion | I differ from you. |
+   | differ with | disagree with a person | (also common) |
+   | depart from | leave a place or rule | depart from Dhaka |
+
+   </details>
+
+13. **He was accused ___ sealing.** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
+   (a) of  
+   (b) by  
+   (c) for  
+   (d) with
+
+   answer: a — of  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) of.** The verb *accuse* takes **of** before the wrongdoing: "He was accused of stealing." (The question prints *sealing*, a typo for *stealing*.)
+
+   To *accuse* someone means to say that they did something wrong or illegal. The structure is *accuse + person + of + crime (noun or V-ing)*: "They accused him of lying." In the passive: "He was accused of theft."
+
+   A similar verb, *charge*, takes a different preposition: "He was charged **with** murder." Exams like to mix these two up.
+
+   **Why the other options are wrong**
+
+   - **(b) by**: *by* would name the person making the accusation ("accused by the police"), not the crime.
+   - **(c) for**: "accused for stealing" is a common mistake; *for* is used with *blame* or *punish* ("punished for stealing"), not *accuse*.
+   - **(d) with**: *with* goes with *charge*, not *accuse*.
+
+   **Remember for the exam**
+
+   | Verb | Preposition | Example |
+   |---|---|---|
+   | accuse | of | accused of theft |
+   | charge | with | charged with murder |
+   | blame | for | blamed for the loss |
+   | convict | of | convicted of fraud |
+   | suspect | of | suspected of cheating |
+   | guilty (adj.) | of | guilty of a crime |
+
+   </details>
+
+14. **Fill in the blank: The scientist looked _____ the microscope.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: through.** We look **through** a lens or an instrument that we see by means of, such as a microscope, telescope, window or binoculars: "The scientist looked through the microscope."
+
+   *Through* means "from one side to the other side of something". When you use a microscope, your eye looks into one end, and the light passes through the lenses to the object. So the preposition *through* describes the path of your sight.
+
+   **Why other likely answers are wrong**
+
+   - **at**: "looked at the microscope" means he looked at the machine itself (its outside), not at the sample.
+   - **into**: "looked into" means to investigate ("The police looked into the case").
+   - **in**: "looked in the microscope" is informal and not the standard exam answer.
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | look through | see by means of a lens/window; read quickly |
+   | look at | direct your eyes towards |
+   | look into | investigate |
+   | look for | search for |
+   | look after | take care of |
+   | look up | search in a dictionary |
+   | look forward to + V-ing | wait eagerly |
+
+   </details>
+
+15. **The concert was cancelled _____ the heavy rain.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+   a) owing to  
+   b) because  
+   c) because of  
+   d) due to
+
+   answer: c — because of  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) because of.** "Because of" is a two-word preposition that is followed by a **noun phrase** ("the heavy rain"), so "The concert was cancelled because of the heavy rain" is correct.
+
+   The key difference is between a *preposition* and a *conjunction*:
+
+   - **because** is a conjunction. It must be followed by a full clause with a subject and verb: "...because it rained heavily."
+   - **because of** is a preposition. It is followed by a noun or noun phrase: "...because of the heavy rain."
+
+   **Why the other options are wrong**
+
+   - **(b) because**: "because the heavy rain" has no verb, so it is not a clause. This is the clearly wrong option.
+   - **(a) owing to**: this also means "because of" and is grammatically fine here. It is more formal; the question's key prefers *because of*.
+   - **(d) due to**: traditional grammar says *due to* should follow a form of *be* ("The cancellation was due to rain"). After a full action verb, careful writers use *because of* or *owing to*. Many dictionaries now accept it, so the question is a little ambiguous.
+
+   **Remember for the exam**
+
+   | Word | Type | Followed by |
+   |---|---|---|
+   | because | conjunction | clause (subject + verb) |
+   | because of | preposition | noun phrase |
+   | owing to | preposition | noun phrase (formal) |
+   | due to | adjective phrase | best after *be* |
+   | on account of | preposition | noun phrase |
+   | since / as | conjunction | clause |
+
+   </details>
+
+16. **They went _____ the rain.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+   ক. Despite  
+   খ. in spite  
+   গ. under  
+   ঘ. avoiding
+
+   answer: ক — Despite  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: Despite.** *Despite* is a preposition that is followed directly by a noun: "They went despite the rain." It means they went even though it was raining.
+
+   *Despite* and *in spite of* mean the same thing: something happened although something else might have stopped it. The difference is form:
+
+   - **despite** + noun (no *of*): "despite the rain"
+   - **in spite of** + noun (always with *of*): "in spite of the rain"
+
+   **Why the other options are wrong**
+
+   - **in spite**: it is incomplete. It always needs *of*: "in spite of the rain".
+   - **under**: "went under the rain" does not mean they went regardless of the rain; it is not idiomatic.
+   - **avoiding**: means they kept away from the rain, which changes the meaning and does not express contrast.
+
+   **Remember for the exam**
+
+   | Word | Pattern | Example |
+   |---|---|---|
+   | despite | + noun / V-ing | despite being ill |
+   | in spite of | + noun / V-ing | in spite of the cold |
+   | although / though | + clause | although it rained |
+   | even though | + clause (stronger) | even though he tried |
+   | notwithstanding | + noun (formal) | notwithstanding the delay |
+
+   Never write "despite of" — it is wrong.
+
+   </details>
+
+17. **Credit Tk. 6000 _____ my account.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+   ক. in  
+   খ. with  
+   গ. to  
+   ঘ. against
+
+   answer: গ — to  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: to.** In banking English, an amount is **credited to** an account: "Credit Tk. 6000 to my account." It means add Tk. 6000 to the balance.
+
+   To *credit* means to add money to an account; to *debit* means to take money out. The account that receives the money follows **to**. If you start with the account, you use **with** before the amount: "Credit my account with Tk. 6000."
+
+   **Why the other options are wrong**
+
+   - **in**: "credit in my account" is a common mistake; the standard preposition is *to*.
+   - **with**: *with* goes before the amount, not before the account ("credit my account with Tk. 6000"). Here the amount comes first, so *with* does not fit.
+   - **against**: *against* is used for loans or security ("a loan against property"), not for crediting money.
+
+   **Remember for the exam**
+
+   | Pattern | Example |
+   |---|---|
+   | credit + amount + to + account | credit Tk 500 to my account |
+   | credit + account + with + amount | credit my account with Tk 500 |
+   | debit + amount + from + account | debit Tk 200 from my account |
+   | debit + account + with + amount | debit my account with Tk 200 |
+   | deposit + money + in/into + account | deposit cash into the account |
+
+   </details>
+
+18. **Put appropriate preposition for the sentence below:- Some writer sink ______ oblivion in course of time.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+   (a) on  
+   (b) from  
+   (c) under  
+   (d) into
+
+   answer: d — into  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) into.** One **sinks into oblivion**: "Some writers sink into oblivion in course of time." It means they are slowly forgotten.
+
+   *Oblivion* means the state of being completely forgotten. The preposition **into** shows movement from one state to another, so it goes with verbs of falling or going: sink into, fall into, slip into, fade into oblivion.
+
+   **Why the other options are wrong**
+
+   - **(a) on**: shows position on a surface, not entry into a state.
+   - **(b) from**: shows the starting point; "sink from oblivion" would mean coming out of it, the opposite meaning.
+   - **(c) under**: "sink under" means to be overwhelmed by a weight or burden ("sink under the load"), not to be forgotten.
+
+   **Remember for the exam**
+
+   - *into* = movement into a state: fall into a trap, burst into tears, sink into despair, go into detail.
+   - *oblivion* phrases: sink / fall / slip / fade into oblivion; rescue someone from oblivion.
+   - *in course of time* (also *in the course of time*) = gradually, as time passes.
+   - *in* = position or state already reached; *into* = change or movement towards it.
+
+   </details>
+
+19. **BPDB look ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
+   **Ans:** some young and energetic engineer
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: for** — "BPDB looks for some young and energetic engineers." *Look for* means **to search for** or try to find someone or something, so the sentence means BPDB is trying to hire young engineers.
+
+   *Look for* is a very common phrasal verb. A *phrasal verb* is a verb plus a small word (preposition or adverb) that together give a new meaning. Its object is the thing or person you are trying to find: "I am looking for my keys", "The company is looking for a manager."
+
+   Note two small grammar points in the full sentence: BPDB is singular, so the verb is *looks*; and *some* before a countable noun needs the plural *engineers*.
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | look for | search for |
+   | look after | take care of |
+   | look into | investigate |
+   | look up to | respect |
+   | look down on | treat as inferior |
+   | look forward to + V-ing | wait eagerly |
+   | look out | be careful |
+   | look over | examine quickly |
+
+   </details>
+
+20. **Choose the appropriate preposition: Average price of food decreased ______ 13%** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+   (ক) by  
+   (খ) at  
+   (গ) to  
+   (ঘ) upto  
+   **উত্তর: ঘ**
+
+   answer: ক — by  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: by.** When a number tells the **size of a change**, English uses **by**: "The average price of food decreased by 13%." The price went down by that amount.
+
+   Exams often test the difference between *by*, *to* and *from* with words like *increase*, *decrease*, *rise* and *fall*:
+
+   - **by** gives the amount of change: "Prices fell by 13%."
+   - **to** gives the final level: "Prices fell to Tk 80."
+   - **from ... to** gives the start and end: "Prices fell from Tk 100 to Tk 87."
+
+   The printed key for this question marks *upto*, but that is not correct here.
+
+   **Why the other options are wrong**
+
+   - **at**: gives a fixed rate or level ("sells at Tk 50"), not a change.
+   - **to**: would mean the price became 13% (a final level), which is not what a percentage drop means.
+   - **upto**: *up to* means "as much as" a limit ("up to 50% off"); it does not express the amount of a decrease, and it is written as two words.
+
+   **Remember for the exam**
+
+   | Preposition | Shows | Example |
+   |---|---|---|
+   | by | amount of change | rose by 5% |
+   | to | final value | rose to 20% |
+   | from ... to | start and end | from 10% to 15% |
+   | of (noun) | size of change | a rise of 5% |
+   | at | rate/price | sold at Tk 50 |
+
+   </details>
+
+21. **Choose the right preposition: Rice sells ______ 50 TK a kg.** *[BPSC Instructor 31.10.2022 compact it 70 (ET: N/A)]*  
+   (ক) over  
+   (খ) in  
+   (গ) at  
+   (ঘ) to  
+   **উত্তর: গ**
+
+   answer: গ — at  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: at.** A **price or rate** is given with **at**: "Rice sells at 50 Tk a kg." It means each kilogram costs 50 taka.
+
+   *At* is used for a point on a scale, such as a price, speed, temperature or age: "at a high price", "at 60 km an hour", "at 100°C", "at the age of 20". With *sell* and *buy*, *at* gives the rate per unit.
+
+   **Why the other options are wrong**
+
+   - **over**: means more than ("over 50 Tk"), which changes the meaning to "more than 50".
+   - **in**: is not used before a price in this way.
+   - **to**: shows direction or the buyer ("sell rice to a shop"), not the price.
+
+   **Remember for the exam**
+
+   | Phrase | Example |
+   |---|---|
+   | sell / buy at + rate | sells at Tk 50 a kg |
+   | sell for + total sum | sold the car for Tk 5 lakh |
+   | at a price / at a discount | bought at a discount |
+   | at a speed of | at a speed of 80 km/h |
+   | at the rate of | interest at the rate of 5% |
+
+   </details>
+
+22. **Choose the right option: ‘The engineer insists on ______ good materials.’** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+   (ক) use  
+   (খ) using  
+   (গ) to use  
+   (ঘ) the use
+
+   answer: খ — using  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: using.** *Insist on* ends with the preposition *on*, and a preposition is followed by a noun or a **gerund** (*-ing* form). So: "The engineer insists on using good materials."
+
+   To *insist on* something means to demand it firmly and refuse to accept anything else. Because *on* is a preposition, the verb after it must change to its *-ing* form: insist on going, insist on paying.
+
+   **Why the other options are wrong**
+
+   - **use**: a base verb cannot follow a preposition.
+   - **to use**: *to* + verb (an infinitive) cannot follow *on*; "insist on to use" is wrong.
+   - **the use**: "insist on the use of good materials" would be correct, but the sentence has no *of*, so "the use good materials" is ungrammatical.
+
+   **Remember for the exam** — verbs and phrases ending in a preposition take V-ing:
+
+   - insist on doing, depend on doing
+   - succeed in doing, believe in doing
+   - think of doing, capable of doing, fond of doing
+   - prevent someone from doing
+   - apologise for doing
+   - With *insist that*, use a clause: "He insists that we use good materials."
+
+   </details>
+
+23. **Fill in the blank with appropriate preposition: ‘Don't worry ______ me. i'll be alright.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+   (ক) to  
+   (খ) with  
+   (গ) about  
+   (ঘ) at
+
+   answer: গ — about  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: about.** The verb *worry* takes **about** before the person or thing that causes the worry: "Don't worry about me. I'll be alright."
+
+   To *worry* means to feel anxious. The thing you feel anxious about follows *about*: "She worries about her exams", "Don't worry about the cost." *Worry over* is also heard, but *about* is the standard form taught for exams.
+
+   **Why the other options are wrong**
+
+   - **to**: "worry to me" is not English.
+   - **with**: "worry with" is not used for anxiety.
+   - **at**: *worry at* means to keep pulling or biting at something ("The dog worried at the bone"), not to feel anxious.
+
+   **Remember for the exam**
+
+   | Word | Preposition | Example |
+   |---|---|---|
+   | worry | about | worry about money |
+   | anxious | about (a problem) / for (a person's safety) | anxious for his safety |
+   | concerned | about | concerned about health |
+   | afraid | of | afraid of dogs |
+   | upset | about | upset about the result |
+   | care | about / for | care about the poor |
+
+   Also note: the question prints a lowercase *i* in "i'll"; the pronoun *I* is always a capital letter.
+
+   </details>
+
+24. **He complied ______ my request.** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+   উত্তর: with
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: with.** The verb *comply* is always followed by **with**: "He complied with my request." It means he did what I asked.
+
+   To *comply* means to obey a rule, order or request. The thing that is obeyed comes after *with*: comply with the law, comply with safety rules, comply with an order. The noun is *compliance*, which also takes *with*: "in compliance with the rules".
+
+   **Why other likely answers are wrong**
+
+   - **to**: "complied to my request" is a common mistake. (*Conform to* and *agree to* use *to*, which causes the confusion.)
+   - **by**: "abide by" uses *by*, not *comply*.
+
+   **Remember for the exam**
+
+   | Verb | Preposition | Meaning |
+   |---|---|---|
+   | comply | with | obey |
+   | abide | by | follow a rule |
+   | conform | to | follow a standard |
+   | adhere | to | stick to |
+   | agree | to (a proposal) / with (a person) | accept |
+   | consent | to | give permission |
+   | object | to | oppose |
+
+   </details>
+
+25. **I haven't seen you ______ a week.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+   a) Within  
+   b) Since  
+   c) for  
+   d) from
+
+   answer: c — for  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) for.** *For* is used with a **length of time** (a period): "I haven't seen you for a week."
+
+   With the present perfect tense (*have/has + past participle*), we often say how long something has continued up to now. There are two ways:
+
+   - **for** + a period of time: for a week, for two hours, for ten years.
+   - **since** + a starting point: since Monday, since 2020, since 9 o'clock.
+
+   "A week" is a period, so *for* is correct.
+
+   **Why the other options are wrong**
+
+   - **(a) Within**: means "inside a time limit" ("Finish it within a week"); it does not express how long something has not happened.
+   - **(b) Since**: needs a point in time, not a length. "Since last week" would be correct, but "since a week" is wrong.
+   - **(d) from**: shows a starting point with an end ("from Monday to Friday"); "from a week" is not English.
+
+   **Remember for the exam**
+
+   | Word | Use | Example |
+   |---|---|---|
+   | for | duration | for three days |
+   | since | starting point | since Friday |
+   | during | within a named period | during the holidays |
+   | within | before the end of | within a month |
+   | ago | how far back (past simple) | two days ago |
+   | by | not later than | by Monday |
+
+   </details>
+
+26. **Her proposal ______ the new ICT policy seems more suitable than any of the others.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+   a) Irrelevant to  
+   b) regarding  
+   c) regardless  
+   d) instead of
+
+   answer: b — regarding  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) regarding.** *Regarding* is a preposition meaning **about** or **concerning**. "Her proposal regarding the new ICT policy" means her proposal about the new ICT policy.
+
+   The sentence needs a word that links the noun *proposal* to its topic, the ICT policy. *Regarding*, *concerning*, *about* and *with regard to* all do this job.
+
+   **Why the other options are wrong**
+
+   - **(a) Irrelevant to**: means "not connected with". A proposal not connected to the policy could not be compared with "the others" for suitability, so the meaning breaks.
+   - **(c) regardless**: means "without paying attention to", and it needs *of* ("regardless of the cost"). It does not mean "about".
+   - **(d) instead of**: means "in place of". The proposal does not replace the policy; it is a proposal for it.
+
+   **Remember for the exam**
+
+   | Expression | Meaning |
+   |---|---|
+   | regarding / concerning / about | on the topic of |
+   | with regard to / in regard to | on the topic of (formal) |
+   | as regards | as for |
+   | regardless of | without considering |
+   | irrespective of | without considering |
+   | in respect of | in connection with |
+
+   Note: write "with regard **to**", never "with regards to" in formal English.
+
+   </details>
+
+27. **______ the forthcoming training, we able to find the skilled engineers.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+   a) Through/were  
+   b) By cannot be  
+   c) Through/will be  
+   d) From/could be
+
+   answer: c — Through/will be  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Through/will be.** "Through the forthcoming training, we will be able to find the skilled engineers." *Through* shows the **means**, and *will be* matches the future word *forthcoming*.
+
+   Two things decide the answer:
+
+   - **Preposition of means**: *through* (or *by means of*) tells us how a result is reached. The training is the method used to get skilled engineers.
+   - **Tense agreement**: *forthcoming* means "coming soon, in the future". A future event must lead to a future result, so the verb must be *will be (able)*.
+
+   **Why the other options are wrong**
+
+   - **(a) Through/were**: *were* is past tense, but the training has not happened yet.
+   - **(b) By cannot be**: "we cannot be able" is wrong grammar (*be able* already expresses ability; the negative is *will not be able*), and the meaning is negative while the sentence is positive.
+   - **(d) From/could be**: *from* shows a source or start point, not a method; "could be able" is also non-standard.
+
+   **Remember for the exam**
+
+   - *through / by means of / by* = method or means.
+   - *forthcoming, upcoming, next, tomorrow* → future tense.
+   - *can* and *be able to* mean the same; do not use them together ("can be able" is wrong).
+   - Future of *can* = *will be able to*.
+
+   </details>
+
+28. **He was guilty ______ contempt of court.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+   (ক) off  
+   (খ) of  
+   (গ) for  
+   (ঘ) against
+
+   answer: খ — of  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: of.** The adjective *guilty* takes **of** before the wrongdoing: "He was guilty of contempt of court."
+
+   To be *guilty of* something means to have done that wrong or crime. *Contempt of court* is the offence of disobeying or disrespecting a court. The structure is *guilty + of + crime (noun or V-ing)*: guilty of murder, guilty of telling lies.
+
+   **Why the other options are wrong**
+
+   - **off**: *off* is an adverb or preposition of separation ("get off the bus"); it is a spelling trap here.
+   - **for**: "guilty for" is a common mistake. *For* goes with *punish* and *blame* ("punished for theft").
+   - **against**: we commit a crime *against* someone, but we are guilty *of* the crime.
+
+   **Remember for the exam**
+
+   | Word | Preposition | Example |
+   |---|---|---|
+   | guilty | of | guilty of fraud |
+   | innocent | of | innocent of the charge |
+   | accuse | of | accused of theft |
+   | convict | of | convicted of murder |
+   | charge | with | charged with theft |
+   | feel guilty | about | feel guilty about lying |
+
+   </details>
+
+29. **The police were informed ______ the matter.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+   (ক) of  
+   (খ) about  
+   (গ) by  
+   (ঘ) into
+
+   answer: ক — of  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: of.** The traditional pattern is **inform someone of something**: "The police were informed of the matter." It means the police were told about it.
+
+   To *inform* means to give someone facts or news. In formal English, the news follows *of*: "Please inform me of any changes." In the passive, the person becomes the subject: "We were informed of the decision."
+
+   **Why the other options are wrong**
+
+   - **about**: "informed about the matter" is also heard in everyday English, but grammar books and exams give *of* as the correct formal preposition, so it is the expected answer.
+   - **by**: *by* would name the person who gave the information ("informed by a neighbour"), not the matter.
+   - **into**: *into* goes with *look into* or *inquire into* (investigate), not with *inform*.
+
+   **Remember for the exam**
+
+   | Verb | Pattern | Example |
+   |---|---|---|
+   | inform | someone of something | inform him of the result |
+   | remind | someone of something | remind me of my father |
+   | warn | someone of / about danger | warned of the storm |
+   | assure | someone of something | assured us of help |
+   | inform | on/against someone | report someone to the police |
+   | inquire | into (a matter) | inquire into the case |
+
+   </details>
+
+30. **Swimming is conducive ______ health.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+   (ক) for  
+   (খ) in  
+   (গ) at  
+   (ঘ) to
+
+   answer: ঘ — to  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: to.** The adjective *conducive* always takes **to**: "Swimming is conducive to health." It means swimming helps make you healthy.
+
+   *Conducive* means **helping something to happen** or creating good conditions for it. "A quiet room is conducive to study." The preposition *to* points towards the result that is helped.
+
+   **Why the other options are wrong**
+
+   - **for**: "conducive for" is a common mistake from the similar phrase "good for health". With *conducive*, only *to* is correct.
+   - **in**: *in* is not used with *conducive*.
+   - **at**: *at* is not used with *conducive*.
+
+   **Remember for the exam**
+
+   | Adjective | Preposition | Example |
+   |---|---|---|
+   | conducive | to | conducive to growth |
+   | beneficial | to | beneficial to health |
+   | harmful | to | harmful to the eyes |
+   | injurious | to | injurious to health |
+   | good | for | good for health |
+   | essential | to / for | essential to life |
+   | detrimental | to | detrimental to progress |
+
+   </details>
+
+31. **I differ ____ you ____ this question.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+   a) against, about  
+   b) from, on  
+   c) to, for  
+   d) with, on
+
+   answer: d — with, on  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) with, on.** When *differ* means "disagree", we say *differ **with** someone **on** (or about) a point*: "I differ with you on this question."
+
+   The verb *differ* has two meanings, and each takes its own preposition:
+
+   - **differ with** = disagree with a person's opinion. *I differ with you on this matter.*
+   - **differ from** = be unlike something. *Cats differ from dogs in many ways.*
+
+   Here the speaker is not saying "I am unlike you". The speaker is saying "I do not agree with you". So the first blank is *with*. The second blank names the topic of the disagreement, and the usual preposition for a topic is *on* (or *about*).
+
+   Why the other options are wrong:
+
+   - **(a) against, about** — we do not say "differ against" someone.
+   - **(b) from, on** — *differ from* means "be different from"; some usage guides allow it for opinions too, but exam keys take *differ with* for disagreement.
+   - **(c) to, for** — "differ to" and "differ for" are not used.
+
+   **Remember for the exam**
+
+   | Phrase | Meaning | Example |
+   |---|---|---|
+   | differ with (a person) | disagree | I differ with him. |
+   | differ from (a thing) | be unlike | This model differs from that one. |
+   | differ on / about (a topic) | the point of disagreement | We differ on politics. |
+   | different from | unlike (standard) | Mine is different from yours. |
+   | agree with a person, agree to a proposal, agree on a topic | — | — |
+
+   </details>
+
+32. **________ opportunity comes responsibility.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+   a. From  
+   b. Before  
+   c. without  
+   d. With
+
+   answer: d — With  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) With.** The sentence is *"With opportunity comes responsibility,"* meaning that responsibility arrives together with opportunity.
+
+   *With* shows that two things go together. In this sentence the phrase *with opportunity* has been moved to the front for emphasis, and the subject (*responsibility*) has moved after the verb (*comes*). This is called **inversion**: the normal order "Responsibility comes with opportunity" is flipped to sound stronger, as in proverbs. Another famous example is *"With great power comes great responsibility."*
+
+   Why the other options are wrong:
+
+   - **(a) From** — "From opportunity comes responsibility" would mean responsibility is *produced* by opportunity; it is not the set expression.
+   - **(b) Before** — this changes the meaning to an order in time, which the sentence does not intend.
+   - **(c) without** — the opposite meaning; it makes no sense here.
+
+   **Remember for the exam**
+
+   - Fronted phrase + verb + subject: *Here comes the bus. / Down came the rain. / With age comes wisdom.*
+   - The verb agrees with the subject that comes **after** it: *With rights come duties* (plural *duties*, so *come*).
+   - Common pairs with *with*: *with pleasure, with care, with ease, in keeping with, along with*.
+
+   </details>
+
+33. **________ the year 2014 and 2019, I was a student of University of Dhaka.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+   a. From  
+   b. Except  
+   c. Between  
+   d. Both
+
+   answer: c — Between  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Between.** We use **between ... and ...** for a period that starts at one point and ends at another: *Between 2014 and 2019, I was a student of the University of Dhaka.*
+
+   *Between* always needs two points joined by *and*. The sentence already has *and* (2014 **and** 2019), so *between* fits perfectly. (Strictly, "the year 2014 and 2019" should be "the years 2014 and 2019", but that does not change the answer.)
+
+   Why the other options are wrong:
+
+   - **(a) From** — *from* pairs with **to** or **till/until**, not with *and*: *from 2014 to 2019*.
+   - **(b) Except** — means "leaving out"; it makes no sense here.
+   - **(d) Both** — *both ... and* joins two things, but "Both the year 2014 and 2019, I was a student" is not a grammatical sentence.
+
+   **Remember for the exam**
+
+   | Pattern | Example |
+   |---|---|
+   | between X **and** Y | between 9 and 5 |
+   | from X **to / till** Y | from Monday to Friday |
+   | both X **and** Y | both Rahim and Karim |
+   | either X **or** Y | either tea or coffee |
+   | neither X **nor** Y | neither he nor I |
+
+   - *between* is for two people/things; *among* is for three or more.
+   - Never mix the pairs: "from 2014 and 2019" or "between 2014 to 2019" are errors.
+
+   </details>
+
+34. **Fill in the blank with correct preposition. He is devoid ______ Commonsense.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+   a) Of  
+   b) From  
+   c) Introduction  
+   d) At
+
+   answer: a — Of  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Of.** The adjective *devoid* is always followed by **of**: *He is devoid of common sense.*
+
+   *Devoid of* means "completely without" or "lacking". It is a fixed collocation (words that always go together), so no other preposition is possible. Example: *The room was devoid of furniture.* Note that *devoid* is used after a verb like *be*; we do not normally say "a devoid man".
+
+   Why the other options are wrong:
+
+   - **(b) From** — "devoid from" is not English.
+   - **(c) Introduction** — this is a noun, not a preposition.
+   - **(d) At** — "devoid at" is not English.
+
+   **Remember for the exam** — adjectives that take **of**:
+
+   - devoid of, void of, bereft of, destitute of
+   - aware of, conscious of, capable of, fond of, proud of, afraid of
+   - full of, short of, guilty of, confident of, jealous of, independent of
+
+   Words of "lacking" usually take *of*: *short of money, in need of help, lack of* (noun), but the verb **lack** takes no preposition: *He lacks common sense.*
+
+   </details>
+
+35. **Choose the correct preposition for the sentence: I reminded him ________ his appointment.** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+   (a) Of  
+   (b) to  
+   (c) on  
+   (d) has
+
+   answer: a — Of  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Of.** The pattern is **remind someone of something**: *I reminded him of his appointment.*
+
+   *Remind* means "make someone remember". The person comes straight after the verb, and the thing to be remembered comes after **of**. *Remind ... of* is also used for resemblance: *She reminds me of my sister* (she looks or acts like my sister).
+
+   Why the other options are wrong:
+
+   - **(b) to** — *remind* takes *to* only before a verb: *I reminded him **to** call the doctor* (remind + person + to-infinitive). Before a noun like *appointment* it is *of*.
+   - **(c) on** — "remind on" is not used.
+   - **(d) has** — a verb, not a preposition.
+
+   **Remember for the exam**
+
+   | Pattern | Example |
+   |---|---|
+   | remind sb **of** sth | remind him of the meeting |
+   | remind sb **about** sth | remind me about the bill (a task) |
+   | remind sb **to** do sth | remind her to lock the door |
+   | remind sb **that** ... | I reminded him that it was late |
+
+   Similar verb + person + *of* patterns: *rob him of, deprive him of, inform him of, accuse him of, cure him of, warn him of*.
+
+   </details>
+
+36. **Choose the correct preposition: Be aware ________ lies.** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+   (a) at  
+   (b) of  
+   (c) about  
+   (d) to
+
+   answer: b — of  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) of.** The adjective *aware* takes the preposition **of**: *Be aware of lies.*
+
+   *Aware* means "knowing that something exists or is happening". The thing you know about comes after **of**: *She was aware of the danger.* When a full clause follows, we use *that* instead: *I am aware that he is lying.*
+
+   Why the other options are wrong:
+
+   - **(a) at** — "aware at" is not used.
+   - **(c) about** — you may hear "aware about" in speech, but standard dictionaries and exam keys give *aware of*.
+   - **(d) to** — "aware to" is wrong.
+
+   **Remember for the exam**
+
+   - aware **of** / unaware **of** / conscious **of** / ignorant **of**
+   - aware **that** + clause: *I was aware that he had left.*
+   - related: *alert to* a danger, *sensitive to* criticism, *familiar with* a place, *acquainted with* a person.
+   - *Beware of* (verb) is also followed by *of*: *Beware of the dog.*
+
+   </details>
+
+37. **Reading is very good ________ children’s intellectual development** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+   (a) at  
+   (b) on  
+   (c) for  
+   (d) in
+
+   answer: c — for  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) for.** We say something is **good for** a person or a thing when it helps or benefits it: *Reading is very good for children's intellectual development.*
+
+   The adjective *good* changes its meaning with the preposition after it. Here the idea is "useful / beneficial", so *for* is the right choice. The same pattern works for *bad*: *Smoking is bad for health.*
+
+   Why the other options are wrong:
+
+   - **(a) at** — *good at* means "skilful in": *She is good at maths.* Development is not a skill.
+   - **(b) on** — "good on" is not used in this sense.
+   - **(d) in** — "good in" can mean good in a situation (*good in a crisis*), not "beneficial to".
+
+   **Remember for the exam**
+
+   | Phrase | Meaning | Example |
+   |---|---|---|
+   | good **at** | skilled in | good at English |
+   | good **for** | beneficial to | Milk is good for bones. |
+   | good **to / with** | kind to, able to handle | good to his parents, good with children |
+   | good **of** (sb) | kind act | It was good of you to help. |
+   | bad **for** / bad **at** | harmful / unskilled | bad for health, bad at drawing |
+
+   </details>
+
+38. **Knowledge can be compared ______ light.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+   (a) with  
+   (b) to  
+   (c) of  
+   (d) by
+
+   answer: b — to  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) to.** We use **compare to** when we say one thing is *like* another, often figuratively: *Knowledge can be compared to light.*
+
+   The traditional rule taught in grammar books is:
+
+   - **compare to** = liken; show that two different things are similar. *Life is often compared to a journey.*
+   - **compare with** = put two things side by side to examine their similarities **and** differences. *Compare this year's results with last year's.*
+
+   Knowledge and light are not being examined side by side. The writer simply says knowledge is *like* light (it shows us the way). That is likening, so *compare to* is correct. (Some modern dictionaries accept either preposition, but exam keys follow the rule above.)
+
+   Why the other options are wrong:
+
+   - **(a) with** — used for a detailed side-by-side examination, not a figurative likeness.
+   - **(c) of** and **(d) by** — not used after *compare*.
+
+   **Remember for the exam**
+
+   | Expression | Use |
+   |---|---|
+   | compare **to** | liken (similarity) |
+   | compare **with** | examine likeness and difference |
+   | **in comparison with / to** | both accepted |
+   | comparable **to / with** | both accepted |
+   | **beyond compare** | without equal |
 
    </details>
 
@@ -7913,7 +7877,44 @@
 
    </details>
 
-6. **The word “obligatory” means–** *[CAAB Assistant Programmer 03-12-26]*  
+6. **Which of the following resembles OATH: PROMISE?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 493 (ET: ANZA)]*  
+   (a) Contract: Agreement  
+   (b) Deed: Attorney  
+   (c) Title: Estate  
+   (d) Job: Loyalty
+
+   answer: a — Contract: Agreement  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Contract : Agreement.** An *oath* is a formal, solemn kind of *promise*; in the same way, a *contract* is a formal, binding kind of *agreement*.
+
+   In an **analogy** question, first make a sentence that links the first pair, then test each option with the same sentence.
+
+   - Linking sentence: *"An OATH is a formal, serious type of PROMISE."*
+   - (a) *"A CONTRACT is a formal, legally binding type of AGREEMENT."* — fits perfectly.
+
+   **Why the other options are wrong:**
+   - **Deed : Attorney** — a deed is a legal document; an attorney is a lawyer. A deed is not a type of attorney.
+   - **Title : Estate** — a title is a document showing ownership of an estate; it is not a type of estate.
+   - **Job : Loyalty** — a job may need loyalty, but a job is not a type of loyalty.
+
+   **Remember for the exam — common analogy relationships:**
+
+   | Relationship | Example |
+   |---|---|
+   | formal / stronger form of | oath : promise, contract : agreement |
+   | synonym | big : large |
+   | antonym | hot : cold |
+   | part : whole | page : book |
+   | worker : tool | carpenter : saw |
+   | cause : effect | fire : smoke |
+   | degree | warm : hot, drizzle : downpour |
+
+   </details>
+
+7. **The word “obligatory” means–** *[CAAB Assistant Programmer 03-12-26]*  
    ক) preference  
    খ) mandatory  
    গ) optional  
@@ -7943,7 +7944,7 @@
 
    </details>
 
-7. **Bibliography means–** *[CAAB Assistant Programmer 03-12-26]*  
+8. **Bibliography means–** *[CAAB Assistant Programmer 03-12-26]*  
    ক) Collection of books  
    খ) History of books  
    গ) Worshipper of books  
@@ -7982,7 +7983,7 @@
 
    </details>
 
-8. **The antonym of the word “Imitate” is–** *[CAAB Assistant Programmer 03-12-26]*  
+9. **The antonym of the word “Imitate” is–** *[CAAB Assistant Programmer 03-12-26]*  
    ক) emulate  
    খ) copy  
    গ) simulate  
@@ -8014,7 +8015,7 @@
 
    </details>
 
-9. **The people who carry a coffin at a funeral are called** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+10. **The people who carry a coffin at a funeral are called** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) mourners  
     খ) pallbearers  
     গ) grave diggers  
@@ -8049,7 +8050,7 @@
 
    </details>
 
-10. **Which one of the following is correctly spelt?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+11. **Which one of the following is correctly spelt?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Dirohea  
     খ) Diarrhoea  
     গ) Dirrohea  
@@ -8083,7 +8084,7 @@
 
    </details>
 
-11. **The synonym of “commemorate” is ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+12. **The synonym of “commemorate” is ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) observe  
     খ) memorise  
     গ) forget  
@@ -8116,7 +8117,7 @@
 
    </details>
 
-12. **A person in charge of a museum is a/an ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+13. **A person in charge of a museum is a/an ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Librarian  
     খ) architect  
     গ) curator  
@@ -8151,7 +8152,7 @@
 
    </details>
 
-13. **The report was so "recondite" that even experienced readers struggled to understand it. What is the meaning of "recondite"?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+14. **The report was so "recondite" that even experienced readers struggled to understand it. What is the meaning of "recondite"?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
    ক. Simple  
    খ. Obscure  
    গ. Popular  
@@ -8184,7 +8185,7 @@
 
    </details>
 
-14. **The new regulations were introduced to _______ the risk of accidents.** *[BPDB Assistant Engineer CSE 09-10-2026]*  
+15. **The new regulations were introduced to _______ the risk of accidents.** *[BPDB Assistant Engineer CSE 09-10-2026]*  
    ক. Amplify  
    খ. mitigate  
    গ. Provoke  
@@ -8216,7 +8217,7 @@
 
    </details>
 
-15. **One-word substitution: A person who writes or compiles a dictionary is called a ___.** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
+16. **One-word substitution: A person who writes or compiles a dictionary is called a ___.** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
    (a) Calligrapher  
    (b) Lexicographer  
    (c) Cartographer  
@@ -8251,7 +8252,7 @@
 
    </details>
 
-16. **Identify the correct synonym for "Resilient":** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
+17. **Identify the correct synonym for "Resilient":** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
    (a) Vulnerable  
    (b) Elastic  
    (c) Rigid  
@@ -8281,7 +8282,7 @@
 
    </details>
 
-17. **What is the antonym of 'Honorary"?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
+18. **What is the antonym of 'Honorary"?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
    (a) Official  
    (b) Literary  
    (c) Honorable  
@@ -8313,7 +8314,7 @@
 
    </details>
 
-18. **Make sentences with meaning: (03)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 316]*  
+19. **Make sentences with meaning: (03)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 316]*  
    (a) Look up from  
    (b) In the face of  
    (c) Barking on
@@ -8355,7 +8356,7 @@
 
    </details>
 
-19. **The synonym of 'Mutiny'** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*
+20. **The synonym of 'Mutiny'** *[Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025 bitbox it book 46 (ET: BUET)]*
    ক. Malignity
    খ. Revolt
    গ. Moron
@@ -8385,43 +8386,6 @@
    | coup (d'état) | sudden seizure of government power |
    | sedition | speech or action that urges rebellion |
    | obedience / loyalty / submission | antonyms of mutiny |
-
-   </details>
-
-20. **Which of the following resembles OATH: PROMISE?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
-   (a) Contract: Agreement  
-   (b) Deed: Attorney  
-   (c) Title: Estate  
-   (d) Job: Loyalty
-
-   answer: a — Contract: Agreement  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Contract : Agreement.** An *oath* is a formal, solemn kind of *promise*; in the same way, a *contract* is a formal, binding kind of *agreement*.
-
-   In an **analogy** question, first make a sentence that links the first pair, then test each option with the same sentence.
-
-   - Linking sentence: *"An OATH is a formal, serious type of PROMISE."*
-   - (a) *"A CONTRACT is a formal, legally binding type of AGREEMENT."* — fits perfectly.
-
-   **Why the other options are wrong:**
-   - **Deed : Attorney** — a deed is a legal document; an attorney is a lawyer. A deed is not a type of attorney.
-   - **Title : Estate** — a title is a document showing ownership of an estate; it is not a type of estate.
-   - **Job : Loyalty** — a job may need loyalty, but a job is not a type of loyalty.
-
-   **Remember for the exam — common analogy relationships:**
-
-   | Relationship | Example |
-   |---|---|
-   | formal / stronger form of | oath : promise, contract : agreement |
-   | synonym | big : large |
-   | antonym | hot : cold |
-   | part : whole | page : book |
-   | worker : tool | carpenter : saw |
-   | cause : effect | fire : smoke |
-   | degree | warm : hot, drizzle : downpour |
 
    </details>
 
@@ -10576,9 +10540,42 @@
 
    </details>
 
-## Idioms & Phrases (33)
+## Idioms & Phrases (32)
 
-1. **The phrase “To embrace a habit” means–** *[CAAB Assistant Programmer 03-12-26]*  
+1. **The phrase 'Prima facie' means-** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 494 (ET: ANZA)]*  
+   (a) Primal face  
+   (b) At first sight  
+   (c) Main facilities  
+   (d) Primitive man
+
+   answer: b — At first sight  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) At first sight.** *Prima facie* is Latin for "at first appearance", meaning what seems true when you first look, before deeper checking.
+
+   **Why it is right**
+
+   *Prima* means "first" and *facie* means "face" or "appearance". Together they mean "on the first face of it". A court says there is a *prima facie case* when the evidence looks strong enough at first glance to need an answer. In normal use, *prima facie* evidence = evidence that seems to prove something until it is challenged.
+
+   **Why the other options are wrong**
+
+   - **(a) Primal face** just copies the sound of the words; it is not a meaning.
+   - **(c) Main facilities** has no link to the Latin.
+   - **(d) Primitive man** wrongly links *prima* to "primitive".
+
+   **Remember for the exam**
+
+   - Prima facie = at first sight / on the face of it.
+   - Bona fide = genuine. Mala fide = in bad faith.
+   - Ad hoc = for this purpose only. Ad infinitum = endlessly.
+   - Sine die = without a fixed date (indefinitely).
+   - De facto = in fact (in practice). De jure = by law.
+
+   </details>
+
+2. **The phrase “To embrace a habit” means–** *[CAAB Assistant Programmer 03-12-26]*  
    ক) to reject it  
    খ) to eliminate it  
    গ) to eagerly engage in it  
@@ -10610,7 +10607,7 @@
 
    </details>
 
-2. **Which is the correct meaning of the idiom “Out and out”?** *[CAAB Assistant Programmer 03-12-26]*  
+3. **Which is the correct meaning of the idiom “Out and out”?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) not at all  
    খ) Whole heartedly  
    গ) thoroughly  
@@ -10645,7 +10642,7 @@
 
    </details>
 
-3. **“Through thick and thin” means:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+4. **“Through thick and thin” means:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) by chance  
     খ) very quickly  
     গ) in all circumstances  
@@ -10677,7 +10674,7 @@
 
    </details>
 
-4. **"A piece of cake" means-** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
+5. **"A piece of cake" means-** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
    (a) A difficult task  
    (b) A sweet dessert  
    (c) An easy task  
@@ -10713,7 +10710,7 @@
 
    </details>
 
-5. **What is the meaning of 'French leave'?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
+6. **What is the meaning of 'French leave'?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
    (a) Leave on holidays  
    (b) Spending time in French  
    (c) Leave without permission  
@@ -10745,77 +10742,7 @@
 
    </details>
 
-6. **The phrase ‘Prima facie’ means— [ ‘Prima facie’ বাক্যাংশটির অর্থ কী? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 494 (ET: ANZA)]*  
-   (a) Primal face  
-   (b) At first sight  
-   (c) Main facilities  
-   (d) Primitive man
-
-   answer: b — At first sight  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) At first sight.** *Prima facie* is a Latin phrase meaning "at first appearance" — how something looks before it is examined closely.
-
-   **Why it is right**
-
-   The phrase is made of Latin *prima* (first) and *facie* (face, appearance). So it literally means "on the first face" or "at first sight". It is used a lot in law: a *prima facie case* is one that has enough evidence, at first look, to be taken seriously unless someone proves otherwise. In everyday English it also means "apparently" or "on the face of it".
-
-   **Why the other options are wrong**
-
-   - **(a) Primal face** is a word-by-word guess that sounds similar but has no meaning.
-   - **(c) Main facilities** has no connection with the Latin words.
-   - **(d) Primitive man** confuses *prima* with "primitive"; wrong.
-
-   **Remember for the exam**
-
-   | Latin phrase | Meaning |
-   |---|---|
-   | Prima facie | At first sight, on the face of it |
-   | Bona fide | Genuine, in good faith |
-   | Ad hoc | For a particular purpose only |
-   | Sine die | Without fixing a day; indefinitely |
-   | Status quo | The existing state of affairs |
-   | Vice versa | The other way round |
-   | Ex officio | By virtue of one's office |
-
-   </details>
-
-7. **The phrase 'Prima facie' means-** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
-   (a) Primal face  
-   (b) At first sight  
-   (c) Main facilities  
-   (d) Primitive man
-
-   answer: b — At first sight  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) At first sight.** *Prima facie* is Latin for "at first appearance", meaning what seems true when you first look, before deeper checking.
-
-   **Why it is right**
-
-   *Prima* means "first" and *facie* means "face" or "appearance". Together they mean "on the first face of it". A court says there is a *prima facie case* when the evidence looks strong enough at first glance to need an answer. In normal use, *prima facie* evidence = evidence that seems to prove something until it is challenged.
-
-   **Why the other options are wrong**
-
-   - **(a) Primal face** just copies the sound of the words; it is not a meaning.
-   - **(c) Main facilities** has no link to the Latin.
-   - **(d) Primitive man** wrongly links *prima* to "primitive".
-
-   **Remember for the exam**
-
-   - Prima facie = at first sight / on the face of it.
-   - Bona fide = genuine. Mala fide = in bad faith.
-   - Ad hoc = for this purpose only. Ad infinitum = endlessly.
-   - Sine die = without a fixed date (indefinitely).
-   - De facto = in fact (in practice). De jure = by law.
-
-   </details>
-
-8. **'Cut and dry' means:** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+7. **'Cut and dry' means:** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Humorous  
    খ. Fixed  
    গ. Breif  
@@ -10850,7 +10777,7 @@
 
    </details>
 
-9. **'Come to light' means?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+8. **'Come to light' means?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Lighting  
    খ. To shine  
    গ. To flourish  
@@ -10886,7 +10813,7 @@
 
    </details>
 
-10. **Phrase and idioms:** *[NSDA Programmer 10.03.2024 bitbox it book 376 (ET: NSDA)]*  
+9. **Phrase and idioms:** *[NSDA Programmer 10.03.2024 bitbox it book 376 (ET: NSDA)]*  
    a) Black Sheep  
    b) Ins and Outs  
    c) Fresh Blood
@@ -10918,7 +10845,7 @@
 
    </details>
 
-11. **Prima facie ______ means.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+10. **Prima facie ______ means.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) Primal face  
    (b) Primitive man  
    (c) Main facilities  
@@ -10952,7 +10879,7 @@
 
    </details>
 
-12. **The blow off some steam means ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
+11. **The blow off some steam means ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
    **Ans:** to make angry or excited
 
    <details>
@@ -10979,7 +10906,7 @@
 
    </details>
 
-13. **Select the correct English translation of: The boy takes after his father.** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
+12. **Select the correct English translation of: The boy takes after his father.** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
    a) ছেলেটি তার পিতার দেখাশুনা করে  
    b) ছেলেটি তার পিতার অনুকরণ করে  
    c) ছেলেটি তার পিতার পদাঙ্ক অনুসরণ করে  
@@ -11015,7 +10942,7 @@
 
    </details>
 
-14. **What is the meaning of the phrase ‘sine die’?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+13. **What is the meaning of the phrase ‘sine die’?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) for a certain period  
    (খ) for an uncertain period  
    (গ) for a short time  
@@ -11051,7 +10978,7 @@
 
    </details>
 
-15. **What is the meaning of 'to bell the cat'?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+14. **What is the meaning of 'to bell the cat'?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
    (a) Do the difficult  
    (b) Do the unpleasant  
    (c) To take lead in danger  
@@ -11088,7 +11015,7 @@
 
    </details>
 
-16. **‘End in smoke’ means-** *[RPGCL Assistant Engineer 2022 compact it 36 (ET: MIST)]*  
+15. **‘End in smoke’ means-** *[RPGCL Assistant Engineer 2022 compact it 36 (ET: MIST)]*  
    **Ans:** end in nothing
 
    <details>
@@ -11113,7 +11040,7 @@
 
    </details>
 
-17. **To bring of - অর্থ কি?** *[BTRC Assistant Director (Technical) 2022 compact it 65 (ET: MIST)]*  
+16. **To bring of - অর্থ কি?** *[BTRC Assistant Director (Technical) 2022 compact it 65 (ET: MIST)]*  
    উত্তর: Look after a child until it an adult
 
    <details>
@@ -11140,7 +11067,7 @@
 
    </details>
 
-18. **'A cock and bull story' means —** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+17. **'A cock and bull story' means —** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) An animal story  
    (খ) A comedy  
    (গ) A story about birds  
@@ -11176,7 +11103,7 @@
 
    </details>
 
-19. **The phrase 'an apple of discord' means ______.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+18. **The phrase 'an apple of discord' means ______.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) a sour apple  
    (খ) and important matter  
    (গ) an unexpected gift  
@@ -11212,7 +11139,7 @@
 
    </details>
 
-20. **The visit his mother off and on. Here "off and on" means?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+19. **The visit his mother off and on. Here "off and on" means?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) Regularly  
    (খ) Hourly  
    (গ) Occasionally  
@@ -11248,7 +11175,7 @@
 
    </details>
 
-21. **Leaders should not only make speeches they should also be prepared to bell the cat.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+20. **Leaders should not only make speeches they should also be prepared to bell the cat.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) To take lead in danger  
    (খ) To tie bell to a cat's neck  
    (গ) To be alert of the enemy  
@@ -11282,7 +11209,7 @@
 
    </details>
 
-22. **Which Idiom means 'try every possible course of action in order to achieve something'?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+21. **Which Idiom means 'try every possible course of action in order to achieve something'?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Leave no stone unturned  
    (খ) Take one to task  
    (গ) Ride the high horse  
@@ -11318,7 +11245,7 @@
 
    </details>
 
-23. **I am feeling under the water. What does the underlined phrase mean?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+22. **I am feeling under the water. What does the underlined phrase mean?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. Felling very cold  
    b. Traumatized  
    c. Showing sign of torture  
@@ -11354,7 +11281,7 @@
 
    </details>
 
-24. **What is the meaning of “White Elephant”?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+23. **What is the meaning of “White Elephant”?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
    a) An elephant of white color  
    b) A hoarder  
    c) A black Marketer.  
@@ -11390,7 +11317,7 @@
 
    </details>
 
-25. **Choose the appropriate meaning of the idiom ‘swan song’** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+24. **Choose the appropriate meaning of the idiom ‘swan song’** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) First Work  
    b) Last Work  
    c) Middle Work  
@@ -11426,7 +11353,7 @@
 
    </details>
 
-26. **'Every now and then' means-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 921], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
+25. **'Every now and then' means-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 921], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
    (a) Rarely  
    (b) Occasionally  
    (c) Frequently  
@@ -11462,7 +11389,7 @@
 
    </details>
 
-27. **'Enough is enough' is used to mean;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+26. **'Enough is enough' is used to mean;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Continue  
    খ. Stop  
    গ. Continue until it is enough  
@@ -11497,7 +11424,7 @@
 
    </details>
 
-28. **"Once in a blue moon" means:** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+27. **"Once in a blue moon" means:** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Always  
    খ. Rarely  
    গ. Very rarely  
@@ -11533,7 +11460,7 @@
 
    </details>
 
-29. **The phrase ‘Baker’s dozen’ means ________** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+28. **The phrase ‘Baker’s dozen’ means ________** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (a) 13  
    (b) 12  
    (c) 11  
@@ -11570,7 +11497,7 @@
 
    </details>
 
-30. **What is the meaning of the phrase, 'of late'?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+29. **What is the meaning of the phrase, 'of late'?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (a) long ago  
    (b) occasionally  
    (c) long since  
@@ -11613,7 +11540,7 @@
 
    </details>
 
-31. **His evidence bears out, the evidence of the first witness. Here bears out means** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+30. **His evidence bears out, the evidence of the first witness. Here bears out means** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) confirms  
    (b) wcount  
    (c) attacks  
@@ -11656,7 +11583,7 @@
 
    </details>
 
-32. **What is the meaning of the idiom 'in the doldrums'?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+31. **What is the meaning of the idiom 'in the doldrums'?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
    (a) bright  
    (b) distinct  
    (c) delighted  
@@ -11699,7 +11626,7 @@
 
    </details>
 
-33. **"Toot one's own horn" means-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+32. **"Toot one's own horn" means-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) Boast  
    (b) Talk a lot  
    (c) Possessive  
@@ -11739,7 +11666,7 @@
 
    </details>
 
-## English Literature (25)
+## English Literature (24)
 
 1. **William Shakespeare was born in ....** *[Combined Bank Senior Officer (ICT) 17.05.2024 compact it 406 (ET: ANZA)]*  
    a. 1546  
@@ -11811,7 +11738,46 @@
 
    </details>
 
-3. **What is an epic?** *[CAAB Assistant Programmer 03-12-26]*  
+3. **Who wrote 'arms and the Man'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+   (ক) Ben Johnson  
+   (খ) T.S. Eliot  
+   (গ) G.B. Shaw  
+   (ঘ) Joseph Conrad
+
+   answer: গ — G.B. Shaw  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) G.B. Shaw.** *Arms and the Man* is a comedy by George Bernard Shaw, first staged in 1894.
+
+   **Why it is right**
+
+   The play makes fun of the romantic idea that war is glorious. Its hero, the practical Swiss soldier Bluntschli, carries chocolates instead of bullets, so he is called the "chocolate-cream soldier". Shaw shows that real war is about survival, not heroism.
+
+   **Why the other options are wrong**
+
+   - (ক) *Ben Jonson* — an Elizabethan/Jacobean playwright (*Volpone*, *The Alchemist*).
+   - (খ) *T.S. Eliot* — a modernist poet (*The Waste Land*); his play is *Murder in the Cathedral*.
+   - (ঘ) *Joseph Conrad* — a novelist (*Heart of Darkness*, *Lord Jim*).
+
+   **Remember for the exam**
+
+   | Fact | Detail |
+   |---|---|
+   | Author | George Bernard Shaw (Irish, 1856–1950) |
+   | First staged | 1894, London |
+   | Setting | 1885 Serbo-Bulgarian War |
+   | Title source | first words of Virgil's *Aeneid*: "Arma virumque cano" (Of arms and the man I sing) |
+   | Hero | Captain Bluntschli, the "chocolate-cream soldier" |
+   | Theme | mocks romantic ideas about war and love |
+
+   - Other Shaw plays: *Pygmalion*, *Candida*, *Man and Superman*, *Saint Joan*, *You Never Can Tell*.
+   - Shaw won the **Nobel Prize in Literature in 1925**.
+
+   </details>
+
+4. **What is an epic?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) A heroic depiction  
    খ) A historical fiction  
    গ) A long narrative poem  
@@ -11858,7 +11824,7 @@
 
    </details>
 
-4. **“The Merchant of Venice” is written by–** *[CAAB Assistant Programmer 03-12-26]*  
+5. **“The Merchant of Venice” is written by–** *[CAAB Assistant Programmer 03-12-26]*  
    ক) Milton  
    খ) John Webster  
    গ) John Kyd  
@@ -11901,7 +11867,7 @@
 
    </details>
 
-5. **“Uneasy lies the head–”** *[CAAB Assistant Programmer 03-12-26]*  
+6. **“Uneasy lies the head–”** *[CAAB Assistant Programmer 03-12-26]*  
    ক) when wears a crown  
    খ) which wears a crown  
    গ) that wears a crown  
@@ -11941,7 +11907,7 @@
 
    </details>
 
-6. **“To Autumn” is written by ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
+7. **“To Autumn” is written by ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) William Shakespeare  
     খ) William Wordsworth  
     গ) John Keats  
@@ -11979,7 +11945,7 @@
 
    </details>
 
-7. **Who is the author of the drama 'You Never Can Tell'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+8. **Who is the author of the drama 'You Never Can Tell'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. William Shakespeare  
    খ. George Bernard Shaw  
    গ. Ben Jonson  
@@ -12017,7 +11983,7 @@
 
    </details>
 
-8. **Shakespeare was born in the year-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+9. **Shakespeare was born in the year-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. 1616  
    খ. 1664  
    গ. 1493  
@@ -12054,7 +12020,7 @@
 
    </details>
 
-9. **Romantic period of English literature-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+10. **Romantic period of English literature-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. 1660-1798  
    খ. 1798-1832  
    গ. 1832-1901  
@@ -12099,7 +12065,7 @@
 
    </details>
 
-10. **'The Sun Also Rises' is written by-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+11. **'The Sun Also Rises' is written by-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Charles Dickens  
    খ. Hermanne Melvile  
    গ. Earnest Hemingway  
@@ -12136,7 +12102,7 @@
 
    </details>
 
-11. **What is an Epic?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+12. **What is an Epic?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. A romance  
    খ. A novel  
    গ. A long poem  
@@ -12176,7 +12142,7 @@
 
    </details>
 
-12. **Who is 'Poet of Nature'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+13. **Who is 'Poet of Nature'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. John Milton  
    খ. John Keats  
    গ. S.T. Coleridge  
@@ -12220,7 +12186,7 @@
 
    </details>
 
-13. **Who was both a poet & painter?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+14. **Who was both a poet & painter?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. John Keats  
    খ. John Donne  
    গ. William Blake  
@@ -12256,7 +12222,7 @@
 
    </details>
 
-14. **The very first English Dictionary was complied by-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+15. **The very first English Dictionary was complied by-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Izaak Walton  
    খ. Samuel Johnson  
    গ. Samuel Butler  
@@ -12296,7 +12262,7 @@
 
    </details>
 
-15. **The author of the story "The Luncheon" is -** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+16. **The author of the story "The Luncheon" is -** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) William Shakespeare  
    (খ) William Wordsworth  
    (গ) W. S. Maugham  
@@ -12334,7 +12300,7 @@
 
    </details>
 
-16. **Poet of Nature এর লেখক কে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+17. **Poet of Nature এর লেখক কে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: William Wordsworth
 
    <details>
@@ -12366,45 +12332,6 @@
    | Father of English Poetry | Geoffrey Chaucer |
    | Poet's Poet | Edmund Spenser |
    | Bard of Avon | William Shakespeare |
-
-   </details>
-
-17. **Who wrote 'arms and the Man'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
-   (ক) Ben Johnson  
-   (খ) T.S. Eliot  
-   (গ) G.B. Shaw  
-   (ঘ) Joseph Conrad
-
-   answer: গ — G.B. Shaw  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (গ) G.B. Shaw.** *Arms and the Man* is a comedy by George Bernard Shaw, first staged in 1894.
-
-   **Why it is right**
-
-   The play makes fun of the romantic idea that war is glorious. Its hero, the practical Swiss soldier Bluntschli, carries chocolates instead of bullets, so he is called the "chocolate-cream soldier". Shaw shows that real war is about survival, not heroism.
-
-   **Why the other options are wrong**
-
-   - (ক) *Ben Jonson* — an Elizabethan/Jacobean playwright (*Volpone*, *The Alchemist*).
-   - (খ) *T.S. Eliot* — a modernist poet (*The Waste Land*); his play is *Murder in the Cathedral*.
-   - (ঘ) *Joseph Conrad* — a novelist (*Heart of Darkness*, *Lord Jim*).
-
-   **Remember for the exam**
-
-   | Fact | Detail |
-   |---|---|
-   | Author | George Bernard Shaw (Irish, 1856–1950) |
-   | First staged | 1894, London |
-   | Setting | 1885 Serbo-Bulgarian War |
-   | Title source | first words of Virgil's *Aeneid*: "Arma virumque cano" (Of arms and the man I sing) |
-   | Hero | Captain Bluntschli, the "chocolate-cream soldier" |
-   | Theme | mocks romantic ideas about war and love |
-
-   - Other Shaw plays: *Pygmalion*, *Candida*, *Man and Superman*, *Saint Joan*, *You Never Can Tell*.
-   - Shaw won the **Nobel Prize in Literature in 1925**.
 
    </details>
 
@@ -12452,46 +12379,7 @@
 
    </details>
 
-19. **Who wrote 'Arms and the Man'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
-   (a) Ben Jonson  
-   (b) T.S. Eliot  
-   (c) G.B. Shaw  
-   (d) Joseph Conrad
-
-   answer: c — G.B. Shaw  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) G.B. Shaw.** *Arms and the Man* is a comedy by the Irish playwright George Bernard Shaw, first staged in 1894.
-
-   **Why it is right**
-
-   The play is set during a war between Serbia and Bulgaria. It mocks the romantic belief that war is noble. The hero, Captain Bluntschli, is a practical Swiss soldier who carries chocolates instead of cartridges, so the heroine calls him the "chocolate-cream soldier".
-
-   **Why the other options are wrong**
-
-   - (a) *Ben Jonson* — an Elizabethan/Jacobean playwright (*Volpone*, *Every Man in His Humour*).
-   - (b) *T.S. Eliot* — a modernist poet (*The Waste Land*).
-   - (d) *Joseph Conrad* — a novelist (*Heart of Darkness*).
-
-   **Remember for the exam**
-
-   | Fact | Detail |
-   |---|---|
-   | Author | George Bernard Shaw (Irish, 1856–1950) |
-   | First staged | 1894, London |
-   | Setting | 1885 Serbo-Bulgarian War |
-   | Title source | first words of Virgil's *Aeneid*: "Arma virumque cano" (Of arms and the man I sing) |
-   | Hero | Captain Bluntschli, the "chocolate-cream soldier" |
-   | Theme | mocks romantic ideas about war and love |
-
-   - Other Shaw plays: *Pygmalion*, *Candida*, *Man and Superman*, *Saint Joan*, *You Never Can Tell*.
-   - Shaw won the **Nobel Prize in Literature in 1925**.
-
-   </details>
-
-20. **Who did write first English dictionary?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+19. **Who did write first English dictionary?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) Boswell  
    b) Ben Jonson  
    c) Samuel Johnson  
@@ -12531,7 +12419,7 @@
 
    </details>
 
-21. **The famous quote "It matters not what someone is born but what they grow to be" was written in novel by the author-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
+20. **The famous quote "It matters not what someone is born but what they grow to be" was written in novel by the author-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
    (a) J.K Rowling  
    (b) J.R.R Tolkein  
    (c) Dr. Seus  
@@ -12568,7 +12456,7 @@
 
    </details>
 
-22. **'Playing It My Way' is written by-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
+21. **'Playing It My Way' is written by-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) Sohaib Akhter  
    (b) Sachin Tendulkar  
    (c) Sir Don Bradman  
@@ -12605,7 +12493,7 @@
 
    </details>
 
-23. **"Glimpses of world history " was written by** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
+22. **"Glimpses of world history " was written by** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
    a) leo Tolstoy  
    b) Jawaharlal Nehru  
    c) A.P.J abdul kalam  
@@ -12639,7 +12527,7 @@
 
    </details>
 
-24. **The quote “All the glitters is not gold” is from which play of Shakespeare?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+23. **The quote “All the glitters is not gold” is from which play of Shakespeare?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) The Merchant of Venice  
    (b) Othello  
    (c) Romeo and Juliet  
@@ -12676,7 +12564,7 @@
 
    </details>
 
-25. **Who is the author of the novel "Heart of Darkness"?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+24. **Who is the author of the novel "Heart of Darkness"?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) Ralph Ellison  
    (b) Ernest Hemingway  
    (c) Joseph Conrad  
@@ -12714,7 +12602,33 @@
 
 ## Spelling (23)
 
-1. **Which of the following is correctly spelt?** *[CAAB Assistant Programmer 03-12-26]*  
+1. **Identify the word with correct spelling from the following options.** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 494 (ET: ANZA)]*  
+   (a) Counterfet  
+   (b) Counterfit  
+   (c) Counterfiet  
+   (d) Counterfeit
+
+   answer: d — Counterfeit  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Counterfeit.** It is spelt **counter + feit**, with **e before i**.
+
+   **Why it is right.** *Counterfeit* means fake — something made to look real in order to cheat people, like a fake bank note. It comes from Old French *contrefait*, "made in imitation". The second part keeps the French **-feit** spelling, which breaks the usual "i before e" rule. Another word that does the same is *forfeit*.
+
+   **Why the other options are wrong.**
+   - (a) *Counterfet* — the **i** is missing.
+   - (b) *Counterfit* — written as it sounds; dictionaries list it as a misspelling.
+   - (c) *Counterfiet* — **i** and **e** are in the wrong order.
+
+   **Remember for the exam**
+   - Words with **-eit / -ei-** that break "i before e": *counterfeit, forfeit, surfeit, seize, weird, foreign, height, leisure*.
+   - Words that follow the rule: *believe, achieve, relief*; and after **c**: *receive, deceive, ceiling*.
+
+   </details>
+
+2. **Which of the following is correctly spelt?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) maintinance  
    খ) maintenance  
    গ) maintainnence  
@@ -12756,7 +12670,7 @@
 
    </details>
 
-2. **What is the correct spelling?** *[CAAB Assistant Programmer 03-12-26]*  
+3. **What is the correct spelling?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) Masclaneous  
    খ) Misscellaneous  
    গ) Miscellaneous  
@@ -12798,7 +12712,7 @@
 
    </details>
 
-3. **Identify the correct spelling:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
+4. **Identify the correct spelling:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
    (a) Comittee  
    (b) Committee  
    (c) Committeee  
@@ -12840,7 +12754,7 @@
 
    </details>
 
-4. **Choose the correctly spelled word:** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
+5. **Choose the correctly spelled word:** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
    (a) Bureaucracy  
    (b) Bureaucracy  
    (c) Bureaucracy  
@@ -12870,7 +12784,7 @@
 
    </details>
 
-5. **Choose the word that is correctly spelt:** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
+6. **Choose the word that is correctly spelt:** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) ridiculous  
    b) rediculous  
    c) ridiculus  
@@ -12894,32 +12808,6 @@
    - ridicule → ridiculous (same **ri-** start).
    - Common **-ous** adjectives: *dangerous, jealous, mischievous* (not *mischievious*), *nervous, generous*.
    - Do not write **-us** for an adjective; **-us** is a noun ending (*virus, campus*).
-
-   </details>
-
-6. **Identify the word with correct spelling from the following options.** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
-   (a) Counterfet  
-   (b) Counterfit  
-   (c) Counterfiet  
-   (d) Counterfeit
-
-   answer: d — Counterfeit  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Counterfeit.** It is spelt **counter + feit**, with **e before i**.
-
-   **Why it is right.** *Counterfeit* means fake — something made to look real in order to cheat people, like a fake bank note. It comes from Old French *contrefait*, "made in imitation". The second part keeps the French **-feit** spelling, which breaks the usual "i before e" rule. Another word that does the same is *forfeit*.
-
-   **Why the other options are wrong.**
-   - (a) *Counterfet* — the **i** is missing.
-   - (b) *Counterfit* — written as it sounds; dictionaries list it as a misspelling.
-   - (c) *Counterfiet* — **i** and **e** are in the wrong order.
-
-   **Remember for the exam**
-   - Words with **-eit / -ei-** that break "i before e": *counterfeit, forfeit, surfeit, seize, weird, foreign, height, leisure*.
-   - Words that follow the rule: *believe, achieve, relief*; and after **c**: *receive, deceive, ceiling*.
 
    </details>
 

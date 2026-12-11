@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 213 questions
+**Table of Contents** — 7 subtopics · 212 questions
 
 - [Hardware Components & Peripherals (72)](#hardware-components--peripherals-72)
   - [Hardware Components & Peripherals (71)](#hardware-components--peripherals-71)
@@ -7,7 +7,7 @@
 - [Software Types & Classification (48)](#software-types--classification-48)
 - [Computer Fundamentals & Generations (33)](#computer-fundamentals--generations-33)
 - [ICT & Emerging Technology (29)](#ict--emerging-technology-29)
-- [Acronyms & Abbreviations (22)](#acronyms--abbreviations-22)
+- [Acronyms & Abbreviations (21)](#acronyms--abbreviations-21)
 - [Keyboard Shortcuts (7)](#keyboard-shortcuts-7)
 - [Number Systems & Data Representation (2)](#number-systems--data-representation-2)
 
@@ -574,44 +574,7 @@
 
    </details>
 
-16. **Which of the following devices is NOT a computer peripheral?** *[Officer (IT) 2026 nipu bhai mcq 245], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*  
-   (a) Keyboard  
-   (b) Mouse  
-   (c) CPU  
-   (d) Printer
-
-   answer: c — CPU  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) CPU.** The CPU is the core of the computer itself, so it is not a peripheral. A *peripheral* is an extra device connected to the computer to give input, show output or store data.
-
-   **Why it is right**
-
-   A computer system has a central part (the CPU and main memory, inside the system unit) and **peripheral devices** around it. Peripherals are added to the core to let it talk to the outside world. Without peripherals the computer still exists, but without the CPU there is no computer at all. So the CPU — the "brain" that executes instructions with its ALU and control unit — is never counted as a peripheral.
-
-   **Why the other options are wrong**
-
-   - **(a) Keyboard** — an input peripheral.
-   - **(b) Mouse** — an input (pointing) peripheral.
-   - **(d) Printer** — an output peripheral.
-
-   **Remember for the exam**
-
-   | Category | Examples |
-   |---|---|
-   | Input peripherals | Keyboard, mouse, scanner, joystick, microphone, webcam, light pen |
-   | Output peripherals | Monitor, printer, speaker, projector, plotter |
-   | Input + output | Touchscreen, modem, network card, headset with mic |
-   | Storage peripherals | External HDD, pen drive, DVD drive |
-   | Not peripherals | CPU, main memory (RAM), motherboard |
-
-   - CPU = ALU + CU (control unit) + registers.
-
-   </details>
-
-17. **Which camera is most commonly installed inside banks and offices?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 811]*  
+16. **Which camera is most commonly installed inside banks and offices?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 811]*  
    (a) Bullet Camera  
    (b) Action Camera  
    (c) Thermal Camera  
@@ -648,7 +611,7 @@
 
    </details>
 
-18. **Raspberry Pi is best described as a:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
+17. **Raspberry Pi is best described as a:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
    (a) Microprocessor only  
    (b) Network Switch  
    (c) Sensor Module  
@@ -680,6 +643,43 @@
    | Raspberry Pi Pico | Microcontroller board (RP2040) | No |
 
    - Microcontroller = CPU + RAM + ROM + I/O on one chip; microprocessor = CPU only.
+
+   </details>
+
+18. **Which of the following devices is NOT a computer peripheral?** *[Officer (IT) 2026 nipu bhai mcq 245], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807], [Officer (IT) 2026 nipu bhai mcq 264]*  
+   (a) Keyboard  
+   (b) Mouse  
+   (c) CPU  
+   (d) Printer
+
+   answer: c — CPU  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) CPU.** The CPU is the core of the computer itself, so it is not a peripheral. A *peripheral* is an extra device connected to the computer to give input, show output or store data.
+
+   **Why it is right**
+
+   A computer system has a central part (the CPU and main memory, inside the system unit) and **peripheral devices** around it. Peripherals are added to the core to let it talk to the outside world. Without peripherals the computer still exists, but without the CPU there is no computer at all. So the CPU — the "brain" that executes instructions with its ALU and control unit — is never counted as a peripheral.
+
+   **Why the other options are wrong**
+
+   - **(a) Keyboard** — an input peripheral.
+   - **(b) Mouse** — an input (pointing) peripheral.
+   - **(d) Printer** — an output peripheral.
+
+   **Remember for the exam**
+
+   | Category | Examples |
+   |---|---|
+   | Input peripherals | Keyboard, mouse, scanner, joystick, microphone, webcam, light pen |
+   | Output peripherals | Monitor, printer, speaker, projector, plotter |
+   | Input + output | Touchscreen, modem, network card, headset with mic |
+   | Storage peripherals | External HDD, pen drive, DVD drive |
+   | Not peripherals | CPU, main memory (RAM), motherboard |
+
+   - CPU = ALU + CU (control unit) + registers.
 
    </details>
 
@@ -2903,44 +2903,7 @@
 
    </details>
 
-15. **Which of the following language does not need any translation?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)]*  
-   A) Machine language  
-   B) 4GL  
-   C) 3GL  
-   D) Assembly language
-
-   answer: A — Machine language  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: A) Machine language.** Machine language is already in binary (0s and 1s), the only form the CPU can execute, so it needs no translation.
-
-   Every CPU has its own *instruction set* — a list of binary codes it can carry out directly. A program written straight in those codes runs as it is. Every other language is written for humans, so a *translator* program must first change it into machine language.
-
-   Why the other options are wrong:
-
-   - **B) 4GL** (fourth-generation language, e.g. SQL) — very close to English; it needs its own processor/translator.
-   - **C) 3GL** (e.g. C, Java, Python) — needs a compiler or an interpreter.
-   - **D) Assembly language** — uses mnemonics like `ADD`, `MOV`; needs an *assembler*.
-
-   **Remember for the exam**
-
-   | Language | Example | Translator |
-   |---|---|---|
-   | Machine (1GL) | `10110000 01100001` | none |
-   | Assembly (2GL) | `MOV AL, 61h` | assembler |
-   | High-level (3GL) | C, Java, Python | compiler / interpreter |
-   | 4GL | SQL, MATLAB | language processor |
-   | 5GL | Prolog | language processor |
-
-   - Machine language is machine-dependent: code for one CPU family will not run on another.
-   - Low-level = machine + assembly. High-level = 3GL and above.
-   - Three language translators: assembler, compiler, interpreter.
-
-   </details>
-
-16. **Which is not a programming language below?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
+15. **Which is not a programming language below?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
    a. Perl  
    b. Cobra  
    c. Joule  
@@ -2978,7 +2941,7 @@
 
    </details>
 
-17. **Which of the following is not standard compiler of C programming language?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
+16. **Which of the following is not standard compiler of C programming language?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
    a) Microsoft Visual C/C++ Compiler  
    b) GNU GCC Compiler  
    c) CodeBlocks C Compiler  
@@ -3014,7 +2977,7 @@
 
    </details>
 
-18. **All programming languages require users to follow certain rules of ________.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 162 (ET: N/A)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964]*  
+17. **All programming languages require users to follow certain rules of ________.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 162 (ET: N/A)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964]*  
    A) style  
    B) syntax  
    C) grammar  
@@ -3053,7 +3016,7 @@
 
    </details>
 
-19. **A ________ translate file of program source code into machine language.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*  
+18. **A ________ translate file of program source code into machine language.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*  
    A) Cluster  
    B) Datagram  
    C) Decoding  
@@ -3088,7 +3051,7 @@
 
    </details>
 
-20. **Object code is the ________ language file that tells the CPU what to do.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*  
+19. **Object code is the ________ language file that tells the CPU what to do.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*  
    A) programming  
    B) binary  
    C) machine  
@@ -3125,7 +3088,7 @@
 
    </details>
 
-21. **Which one is the text based web browser?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 975], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1005]*  
+20. **Which one is the text based web browser?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 975], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1005]*  
    a) Chrome  
    b) Lynx  
    c) Safari  
@@ -3157,6 +3120,43 @@
 
    - First web browser: WorldWideWeb (later called Nexus), written by Tim Berners-Lee in 1990.
    - First popular graphical browser: Mosaic (1993), which led to Netscape Navigator.
+
+   </details>
+
+21. **Which of the following language does not need any translation?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 24], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
+   A) Machine language  
+   B) 4GL  
+   C) 3GL  
+   D) Assembly language
+
+   answer: A — Machine language  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) Machine language.** Machine language is already in binary (0s and 1s), the only form the CPU can execute, so it needs no translation.
+
+   Every CPU has its own *instruction set* — a list of binary codes it can carry out directly. A program written straight in those codes runs as it is. Every other language is written for humans, so a *translator* program must first change it into machine language.
+
+   Why the other options are wrong:
+
+   - **B) 4GL** (fourth-generation language, e.g. SQL) — very close to English; it needs its own processor/translator.
+   - **C) 3GL** (e.g. C, Java, Python) — needs a compiler or an interpreter.
+   - **D) Assembly language** — uses mnemonics like `ADD`, `MOV`; needs an *assembler*.
+
+   **Remember for the exam**
+
+   | Language | Example | Translator |
+   |---|---|---|
+   | Machine (1GL) | `10110000 01100001` | none |
+   | Assembly (2GL) | `MOV AL, 61h` | assembler |
+   | High-level (3GL) | C, Java, Python | compiler / interpreter |
+   | 4GL | SQL, MATLAB | language processor |
+   | 5GL | Prolog | language processor |
+
+   - Machine language is machine-dependent: code for one CPU family will not run on another.
+   - Low-level = machine + assembly. High-level = 3GL and above.
+   - Three language translators: assembler, compiler, interpreter.
 
    </details>
 
@@ -3504,39 +3504,7 @@
 
    </details>
 
-32. **Type of software which is designed for users to customize programs is-** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009]*  
-   A) freeware  
-   B) shareware  
-   C) macros  
-   D) none of these
-
-   answer: D — none of these  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: D) none of these.** The software type designed for users who want to customize (change) the programs they use is **open-source software**, and that is not among the printed options.
-
-   **Why it is right:** This question comes from a well-known textbook MCQ: "This type of software is designed for users who want to customize the programs they use." The standard answer is *open-source software*. Open-source software comes with its *source code* (the human-readable program text), and its licence lets anyone read, change and share that code. So a user can really customize the program. In this exam's version, "open source" was not printed, so the correct choice is "none of these".
-
-   **Why the other options are wrong:**
-   - A) Freeware is free to use, but its source code is closed, so you cannot change the program.
-   - B) Shareware is free to try for a limited time or with limited features; its code is also closed.
-   - C) A macro is a recorded set of commands inside one program (for example, an Excel macro) that automates a repeated task. It is a feature of a program, not a type of software designed for customizing programs.
-
-   **Remember for the exam:**
-
-   | Type | Cost | Source code open? |
-   |---|---|---|
-   | Freeware | free | no |
-   | Shareware | free trial, then pay | no |
-   | Open-source | usually free | yes, can be modified |
-   | Proprietary / commercial | paid | no |
-   | Public domain | free, no copyright | often yes |
-
-   </details>
-
-33. **Language compilers and interpreters does not translate statements correctly when they have____** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
+32. **Language compilers and interpreters does not translate statements correctly when they have____** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
    A) transcription error  
    B) base errors  
    C) syntax error  
@@ -3567,6 +3535,38 @@
    | Logical error | never by the tool; wrong output | wrong formula |
 
    - Debugging = finding and removing errors (bugs).
+
+   </details>
+
+33. **Type of software which is designed for users to customize programs is-** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 419]*  
+   A) freeware  
+   B) shareware  
+   C) macros  
+   D) none of these
+
+   answer: D — none of these  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) none of these.** The software type designed for users who want to customize (change) the programs they use is **open-source software**, and that is not among the printed options.
+
+   **Why it is right:** This question comes from a well-known textbook MCQ: "This type of software is designed for users who want to customize the programs they use." The standard answer is *open-source software*. Open-source software comes with its *source code* (the human-readable program text), and its licence lets anyone read, change and share that code. So a user can really customize the program. In this exam's version, "open source" was not printed, so the correct choice is "none of these".
+
+   **Why the other options are wrong:**
+   - A) Freeware is free to use, but its source code is closed, so you cannot change the program.
+   - B) Shareware is free to try for a limited time or with limited features; its code is also closed.
+   - C) A macro is a recorded set of commands inside one program (for example, an Excel macro) that automates a repeated task. It is a feature of a program, not a type of software designed for customizing programs.
+
+   **Remember for the exam:**
+
+   | Type | Cost | Source code open? |
+   |---|---|---|
+   | Freeware | free | no |
+   | Shareware | free trial, then pay | no |
+   | Open-source | usually free | yes, can be modified |
+   | Proprietary / commercial | paid | no |
+   | Public domain | free, no copyright | often yes |
 
    </details>
 
@@ -4180,7 +4180,7 @@
 
    </details>
 
-6. **Which one is the first search engine?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 347 (ET: ANZA)]*  
+6. **Which one is the first search engine?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 347 (ET: ANZA)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)]*  
    A) Google  
    B) Archie  
    C) Alta vista  
@@ -4547,7 +4547,34 @@
 
    </details>
 
-17. **Who is known as the first computer programmer?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
+17. **English scientist ________ invented the World Wide Web in 1989.** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 150 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
+   a) Vint Cerf  
+   b) Robert Elliot Kahn  
+   c) Alan Turing  
+   d) Tim Berners-Lee
+
+   answer: d — Tim Berners-Lee  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d) Tim Berners-Lee.** Tim Berners-Lee, an English scientist working at CERN in Geneva, proposed the World Wide Web in March 1989.
+
+   The *World Wide Web* (WWW) is a system of linked pages that you open with a browser. It runs on top of the *Internet*, which is the global network of connected computers. They are not the same thing: the Internet is the roads, and the Web is one service that uses those roads. To build the Web, Berners-Lee created three key parts: **HTML** (the language of web pages), **HTTP** (the rule for sending pages) and **URL** (the address of a page). He also wrote the first browser, called *WorldWideWeb*, and the first web server, *CERN httpd*. The first website went online on 20 December 1990.
+
+   **Why the other options are wrong:**
+   - **Vint Cerf** and **Robert Elliot Kahn** – they designed TCP/IP and are called the "fathers of the Internet", not the Web.
+   - **Alan Turing** – a pioneer of computer science and AI; he died in 1954, long before the Web.
+
+   **Remember for the exam:**
+   - Web invented: 1989 (proposal), first site: 1990, at CERN.
+   - First graphical browser that became popular: Mosaic (1993).
+   - Berners-Lee founded the W3C (World Wide Web Consortium) in 1994, which makes web standards.
+   - Internet's ancestor: ARPANET (1969).
+
+   </details>
+
+18. **Who is known as the first computer programmer?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969], [Combined Bank Assistant Programmer 2020 nipu bhai mcq 74]*  
    a) Alan Turing  
    b) Ada Lovelace  
    c) Charles Babbage  
@@ -4573,33 +4600,6 @@
    - Father of the modern computer / computer science: Alan Turing.
    - First electronic general-purpose computer: ENIAC (1945–46).
    - Ada Lovelace Day is celebrated on the second Tuesday of October.
-
-   </details>
-
-18. **English scientist ________ invented the World Wide Web in 1989.** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 150 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
-   a) Vint Cerf  
-   b) Robert Elliot Kahn  
-   c) Alan Turing  
-   d) Tim Berners-Lee
-
-   answer: d — Tim Berners-Lee  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: d) Tim Berners-Lee.** Tim Berners-Lee, an English scientist working at CERN in Geneva, proposed the World Wide Web in March 1989.
-
-   The *World Wide Web* (WWW) is a system of linked pages that you open with a browser. It runs on top of the *Internet*, which is the global network of connected computers. They are not the same thing: the Internet is the roads, and the Web is one service that uses those roads. To build the Web, Berners-Lee created three key parts: **HTML** (the language of web pages), **HTTP** (the rule for sending pages) and **URL** (the address of a page). He also wrote the first browser, called *WorldWideWeb*, and the first web server, *CERN httpd*. The first website went online on 20 December 1990.
-
-   **Why the other options are wrong:**
-   - **Vint Cerf** and **Robert Elliot Kahn** – they designed TCP/IP and are called the "fathers of the Internet", not the Web.
-   - **Alan Turing** – a pioneer of computer science and AI; he died in 1954, long before the Web.
-
-   **Remember for the exam:**
-   - Web invented: 1989 (proposal), first site: 1990, at CERN.
-   - First graphical browser that became popular: Mosaic (1993).
-   - Berners-Lee founded the W3C (World Wide Web Consortium) in 1994, which makes web standards.
-   - Internet's ancestor: ARPANET (1969).
 
    </details>
 
@@ -5982,7 +5982,7 @@
 
    </details>
 
-## Acronyms & Abbreviations (22)
+## Acronyms & Abbreviations (21)
 
 1. **What does DPI stand for in scanner or printer resolution?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Data Per Inch  
@@ -6448,43 +6448,7 @@
 
    </details>
 
-16. **What is the full meaning of SQL?** *[BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)]*  
-   A) Search and Query Language  
-   B) Simulation of Query Language  
-   C) Standard Query Language  
-   D) Structured Query Language
-
-   answer: D — Structured Query Language  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: D) Structured Query Language.** SQL is the standard language used to store, read and change data in a *relational database* (a database that keeps data in tables of rows and columns).
-
-   SQL was first built at IBM in the 1970s under the name **SEQUEL** (Structured English Query Language). The name was later shortened to SQL. Today it is an ANSI and ISO standard, so the same basic commands work in MySQL, Oracle, PostgreSQL, SQL Server and others.
-
-   Why the other options are wrong:
-
-   - **Search and Query Language** is not a real expansion; SQL does much more than search.
-   - **Simulation of Query Language** is a made-up phrase.
-   - **Standard Query Language** is a common mistake. SQL *is* a standard, but the letter "S" stands for *Structured*.
-
-   **Remember for the exam**
-
-   | Part of SQL | Meaning | Main commands |
-   |---|---|---|
-   | DDL | Data Definition Language | CREATE, ALTER, DROP, TRUNCATE |
-   | DML | Data Manipulation Language | INSERT, UPDATE, DELETE |
-   | DQL | Data Query Language | SELECT |
-   | DCL | Data Control Language | GRANT, REVOKE |
-   | TCL | Transaction Control Language | COMMIT, ROLLBACK, SAVEPOINT |
-
-   - SQL is a *declarative* language: you say **what** data you want, not **how** to find it.
-   - Original name: SEQUEL, made at IBM (by Chamberlin and Boyce).
-
-   </details>
-
-17. **OCR Stands for ________** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1039]*  
+16. **OCR Stands for ________** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1039]*  
    A) Optical CPU recognition  
    B) Optical character recognition  
    C) Optical character reading  
@@ -6519,7 +6483,7 @@
 
    </details>
 
-18. **The computer code of the interchange of information between terminals is—** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+17. **The computer code of the interchange of information between terminals is—** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
    A) ASCII  
    B) BCD  
    C) EBCDIC  
@@ -6552,7 +6516,7 @@
 
    </details>
 
-19. **What is TEST SYNC?** *[Pubali Bank Limited Officer (IT) 2012 compact it 269 (ET: N/A)]*  
+18. **What is TEST SYNC?** *[Pubali Bank Limited Officer (IT) 2012 compact it 269 (ET: N/A)]*  
    a. A testing tool  
    b. A diagnostic tool  
    c. A tracking tool  
@@ -6582,7 +6546,7 @@
 
    </details>
 
-20. **What is the full form ICM?** *[Pubali Bank Limited Officer (IT) 2012 compact it 269 (ET: N/A)]*  
+19. **What is the full form ICM?** *[Pubali Bank Limited Officer (IT) 2012 compact it 269 (ET: N/A)]*  
    a. Cisco Intelligent Contact Management  
    b. Cisco intellectual connection management  
    c. Cisco isolated contact management  
@@ -6616,7 +6580,7 @@
 
    </details>
 
-21. **Cisco IOS firewall is aware of VRF. What is the full from of VRF?** *[Pubali Bank Limited Officer (IT) 2012 compact it 269 (ET: N/A)]*  
+20. **Cisco IOS firewall is aware of VRF. What is the full from of VRF?** *[Pubali Bank Limited Officer (IT) 2012 compact it 269 (ET: N/A)]*  
    a. Virtual routing and forwarding  
    b. Visual route and forward  
    c. Virtual route and field  
@@ -6646,7 +6610,7 @@
 
    </details>
 
-22. **DIP stands for ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
+21. **DIP stands for ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
    a. Developer Induction Printer  
    b. Dual Inline Package  
    c. Durable Iclonic Plastic  

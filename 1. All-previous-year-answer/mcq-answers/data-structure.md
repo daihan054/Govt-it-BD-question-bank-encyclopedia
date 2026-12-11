@@ -1,20 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 171 questions
+**Table of Contents** — 8 subtopics · 150 questions
 
-- [Stack & Queue (58)](#stack--queue-58)
-- [Tree & Binary Search Tree (40)](#tree--binary-search-tree-40)
-- [Data Structure Basics (28)](#data-structure-basics-28)
-- [Linked List (16)](#linked-list-16)
-- [Data Structures & Algorithms (11)](#data-structures--algorithms-11)
+- [Stack & Queue (48)](#stack--queue-48)
+- [Tree & Binary Search Tree (38)](#tree--binary-search-tree-38)
+- [Data Structure Basics (26)](#data-structure-basics-26)
+- [Linked List (13)](#linked-list-13)
+- [Data Structures & Algorithms (8)](#data-structures--algorithms-8)
 - [Graphs & Graph Theory (8)](#graphs--graph-theory-8)
-- [Priority Queue & Heap (6)](#priority-queue--heap-6)
+- [Priority Queue & Heap (5)](#priority-queue--heap-5)
 - [Hashing & Hash Tables (4)](#hashing--hash-tables-4)
 
 <!-- TOC END -->
 
 ---
 
-## Stack & Queue (58)
+## Stack & Queue (48)
 
 1. **What data structure would you mostly likely see in non recursive implementation of a recursive algorithm?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
    (a) Stack  
@@ -190,76 +190,7 @@
 
    </details>
 
-6. **The data structure required to check whether an expression contains a balanced parenthesis is?** *[Officer (IT) 2026 nipu bhai mcq 122], [nipu bhai mcq clouditorg exam]*  
-   (a) Stack  
-   (b) Queue  
-   (c) Tree  
-   (d) Array
-
-   answer: a — Stack  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Stack.** A stack lets us match every closing bracket with the most recent unmatched opening bracket.
-
-   An expression has *balanced parentheses* when every opening bracket `(`, `{`, `[` has a matching closing bracket of the same type, in the correct order. The algorithm:
-
-   - Scan the expression from left to right.
-   - On an opening bracket, **push** it onto the stack.
-   - On a closing bracket, if the stack is empty, it is not balanced. Otherwise **pop** the top and check that it is the same type.
-   - At the end, the expression is balanced only if the stack is empty.
-
-   The most recent open bracket must close first. That is LIFO behaviour, so a stack is the natural fit. For example, `{[()]}` is balanced, while `([)]` is not.
-
-   **Why the other options are wrong:**
-   - **(b) Queue** – FIFO; it would compare a closing bracket with the *oldest* opening bracket, which is wrong.
-   - **(c) Tree** – not needed for simple bracket checking.
-   - **(d) Array** – an array can be used to *build* a stack, but the required logical structure is the stack.
-
-   **Remember for the exam:**
-   - Balanced parentheses check: **O(n)** time, **O(n)** extra space for the stack.
-   - If there is only one bracket type, a simple counter is enough.
-   - Other stack jobs: infix → postfix conversion, postfix evaluation, function calls, undo.
-
-   </details>
-
-7. **The data structure required to check whether an expression contains balanced parenthesis is-** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 865], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1021], [nipu bhai mcq 729]*  
-   A) Stack  
-   B) Queue  
-   C) Array  
-   D) Tree
-
-   answer: A — Stack  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: A) Stack.** Opening brackets are pushed on a stack, and each closing bracket must match the bracket popped from the top.
-
-   A string has *balanced parentheses* when each opening bracket has a closing bracket of the same type and they are properly nested. The last bracket opened must be the first one closed. This "last in, first out" order is exactly what a *stack* gives.
-
-   Steps of the algorithm:
-   - Read the characters one by one.
-   - Opening bracket → push.
-   - Closing bracket → stack empty means unbalanced; otherwise pop and compare the types.
-   - End of string → balanced only if the stack is empty.
-
-   Example: `[()]` → push `[`, push `(`, `)` pops `(` (match), `]` pops `[` (match), stack empty → balanced.
-
-   **Why the other options are wrong:**
-   - **B) Queue** – FIFO; it pairs a closing bracket with the oldest open one, so `([])` would fail.
-   - **C) Array** – only a storage area; the needed behaviour is the stack.
-   - **D) Tree** – used for parsing whole expressions (expression trees), not for this simple check.
-
-   **Remember for the exam:**
-   - Time O(n), space O(n).
-   - `{[()]}` balanced; `([)]` and `((` not balanced.
-   - Compilers use a stack-based check like this during syntax analysis.
-
-   </details>
-
-8. **Which data structure is generally used for implementing recursion?** *[Officer (IT) 2026 nipu bhai mcq 122], [nipu bhai mcq clouditorg exam], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 867]*  
+6. **Which data structure is generally used for implementing recursion?** *[Officer (IT) 2026 nipu bhai mcq 122], [nipu bhai mcq clouditorg exam], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 867]*  
    (a) Stack  
    (b) Queue  
    (c) List  
@@ -298,7 +229,42 @@
 
    </details>
 
-9. **The following postfix expression is evaluated where A-4, B-3, C-5, and D = 6. What is its result?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 122], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 875]*  
+7. **The data structure required to check whether an expression contains balanced parenthesis is-** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 865], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1021], [nipu bhai mcq 729], [Officer (IT) 2026 nipu bhai mcq 122], [nipu bhai mcq clouditorg exam]*  
+   A) Stack  
+   B) Queue  
+   C) Array  
+   D) Tree
+
+   answer: A — Stack  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) Stack.** Opening brackets are pushed on a stack, and each closing bracket must match the bracket popped from the top.
+
+   A string has *balanced parentheses* when each opening bracket has a closing bracket of the same type and they are properly nested. The last bracket opened must be the first one closed. This "last in, first out" order is exactly what a *stack* gives.
+
+   Steps of the algorithm:
+   - Read the characters one by one.
+   - Opening bracket → push.
+   - Closing bracket → stack empty means unbalanced; otherwise pop and compare the types.
+   - End of string → balanced only if the stack is empty.
+
+   Example: `[()]` → push `[`, push `(`, `)` pops `(` (match), `]` pops `[` (match), stack empty → balanced.
+
+   **Why the other options are wrong:**
+   - **B) Queue** – FIFO; it pairs a closing bracket with the oldest open one, so `([])` would fail.
+   - **C) Array** – only a storage area; the needed behaviour is the stack.
+   - **D) Tree** – used for parsing whole expressions (expression trees), not for this simple check.
+
+   **Remember for the exam:**
+   - Time O(n), space O(n).
+   - `{[()]}` balanced; `([)]` and `((` not balanced.
+   - Compilers use a stack-based check like this during syntax analysis.
+
+   </details>
+
+8. **The following postfix expression is evaluated where A-4, B-3, C-5, and D = 6. What is its result?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 122], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 875]*  
    A B 2 −+ D B − C −
 
    (a) – 5  
@@ -344,7 +310,7 @@
 
    </details>
 
-10. **The following postfix expression is evaluated where A = 14, B = 3, C = 5, and D = 6. What is its result? [ নিচের postfix expression টি evaluate করো, যেখানে A = 4, B = 3, C = 5, D = 6] A B C \\times + D B - C \\times -** *[Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 214]*  
+9. **The following postfix expression is evaluated where A = 14, B = 3, C = 5, and D = 6. What is its result? [ নিচের postfix expression টি evaluate করো, যেখানে A = 4, B = 3, C = 5, D = 6] A B C \\times + D B - C \\times -** *[Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 214]*  
    (a) -3  
    (b) 0  
    (c) 14  
@@ -397,7 +363,7 @@
 
    </details>
 
-11. **In the breadth first search, which of the following should be used?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
+10. **In the breadth first search, which of the following should be used?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
    (a) Stack  
    (b) Queue  
    (c) Heap  
@@ -433,7 +399,7 @@
 
    </details>
 
-12. **Which one of the following is an application of Stack Data Structure?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 885]*  
+11. **Which one of the following is an application of Stack Data Structure?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 885]*  
    (a) Managing function calls  
    (b) The stock span problem  
    (c) Arithmetic expression evaluation  
@@ -465,7 +431,7 @@
 
    </details>
 
-13. **The minimum number of stacks needed to implement a queue is** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 900]*  
+12. **The minimum number of stacks needed to implement a queue is** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 900], [Combined Bank Officer (IT) 2024 nipu bhai mcq 123], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 506 (ET: ANZA)]*  
    (a) 1  
    (b) 2  
    (c) 3  
@@ -503,43 +469,7 @@
 
    </details>
 
-14. **The minimum number of stacks needed to implement a queue is —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
-   (a) 1  
-   (b) 2  
-   (c) 3  
-   (d) 4
-
-   answer: b — 2  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 2.** A queue needs at least two stacks: one to receive items and one to reverse their order for removal.
-
-   A *queue* removes the oldest item first (FIFO), while a *stack* removes the newest item first (LIFO). If we pour the contents of one stack into another, the order is reversed, and the oldest item ends up on top. That reversal is what turns LIFO into FIFO.
-
-   Steps (costly dequeue method):
-   - **Enqueue:** push onto `s1` – O(1).
-   - **Dequeue:** if `s2` is empty, move all items from `s1` to `s2`; then pop from `s2`. Each item is moved only once, so the average (amortized) cost is O(1).
-
-   **Why the other options are wrong:**
-   - **(a) 1** – a single stack only exposes its newest item, so it cannot give FIFO order by itself.
-   - **(c) 3** and **(d) 4** – more stacks also work, but they are not the minimum.
-
-   **Remember for the exam:**
-
-   | Method | Enqueue | Dequeue |
-   |---|---|---|
-   | Costly enqueue (move all to s2, push, move back) | O(n) | O(1) |
-   | Costly dequeue (push to s1; pop from s2, refill s2 only when empty) | O(1) | amortized O(1), worst O(n) |
-
-   - A queue can also be built with **one stack + recursion**, but then the call stack acts as the hidden second stack.
-   - Reverse problem: a stack needs **2 queues** (or 1 queue with rotation).
-   - Minimum number of queues to implement a priority queue: **2** (a common follow-up MCQ).
-
-   </details>
-
-15. **In data structure use recursion?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+13. **In data structure use recursion?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** Stack
 
    <details>
@@ -567,7 +497,7 @@
 
    </details>
 
-16. **What is the prefix conversion of the expression \text{A}+(\text{B}-\text{C})*\text{D}?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+14. **What is the prefix conversion of the expression \text{A}+(\text{B}-\text{C})*\text{D}?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** +\text{A}*-\text{BCD}
 
    <details>
@@ -598,7 +528,7 @@
 
    </details>
 
-17. **What is the prefix form of the expression A + (B - C) * D?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
+15. **What is the prefix form of the expression A + (B - C) * D?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -628,7 +558,7 @@
 
    </details>
 
-18. **In which data structures is recursion used?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
+16. **In which data structures is recursion used?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -650,7 +580,7 @@
 
    </details>
 
-19. **Which data structure allows insertion and deletion of elements from both ends?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
+17. **Which data structure allows insertion and deletion of elements from both ends?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
    (a) Deque  
    (b) Queue  
    (c) Stack  
@@ -681,7 +611,7 @@
 
    </details>
 
-20. **Find the output of the following prefix expression *+2-2 \text{ } 1/4 \text{ } 2+-531** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)]*  
+18. **Find the output of the following prefix expression *+2-2 \text{ } 1/4 \text{ } 2+-531** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)]*  
    a) 2  
    b) 12  
    c) 10  
@@ -735,7 +665,7 @@
 
    </details>
 
-21. **Which Data structure is needed to convert infix notation to postfix notation?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
+19. **Which Data structure is needed to convert infix notation to postfix notation?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
    a) Branch  
    b) Tree  
    c) Queue  
@@ -771,7 +701,7 @@
 
    </details>
 
-22. **Find the value of the following prefix expression: * + 2 - 2 1 / - 4 2 + - 5 3 1** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
+20. **Find the value of the following prefix expression: * + 2 - 2 1 / - 4 2 + - 5 3 1** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
    (a) 2  
    (b) 12  
    (c) 10  
@@ -823,127 +753,7 @@
 
    </details>
 
-23. **Which of the following data structures follows the LIFO principle?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)]*  
-   (ক) stack  
-   (খ) Linked list  
-   (গ) Queue  
-   (ঘ) Graph
-
-   answer: ক — stack  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) stack.** In a stack, the most recently added element is removed first – Last In First Out (LIFO).
-
-   A *stack* has only one open end, called the **top**. Adding an item is called **push**, and removing one is called **pop**; both happen at the top. So whatever went in last is sitting on top and comes out first, just like the top book in a pile of books.
-
-   **Why the other options are wrong:**
-   - **(খ) Linked list** – items can be added or removed at any position; it has no fixed LIFO rule (though a stack can be built from a linked list).
-   - **(গ) Queue** – follows FIFO (First In First Out).
-   - **(ঘ) Graph** – a set of vertices and edges; it has no access-order rule.
-
-   **Remember for the exam:**
-
-   | Structure | Rule | Insert / delete happen at | Real-life picture |
-   |---|---|---|---|
-   | Stack | LIFO (Last In First Out) | the same end, the *top* | pile of plates |
-   | Queue | FIFO (First In First Out) | rear (insert), front (delete) | line at a ticket counter |
-   | Deque | both | both ends | a line where people can join or leave at either end |
-   | Priority queue | highest priority first | removal by priority | hospital emergency room |
-
-   - Stack overflow = push on a full stack; underflow = pop on an empty stack.
-
-   </details>
-
-24. **A stack is also called-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)]*  
-   (ক) Last in First Out  
-   (খ) First in Last Out  
-   (গ) Last In Last Out  
-   (ঘ) First in Frist Out
-
-   answer: ক — Last in First Out  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) Last in First Out.** The last item pushed onto a stack is the first item popped, so a stack is called LIFO.
-
-   A *stack* is a linear data structure where insertion (**push**) and deletion (**pop**) both happen at one end, the **top**. Because of this, the newest element always leaves first.
-
-   **Why the other options are wrong:**
-   - **(খ) First in Last Out** – this is the same behaviour seen from the other side (FILO), but the standard and expected name is LIFO.
-   - **(গ) Last In Last Out** – not the rule of any standard data structure.
-   - **(ঘ) First in First Out** – FIFO describes a **queue**.
-
-   **Remember for the exam:**
-   - Stack: LIFO / FILO. Queue: FIFO / LILO.
-   - Push, pop and peek all run in O(1) time.
-   - Common stack uses: recursion, undo, back button, bracket matching, expression conversion.
-
-   </details>
-
-25. **A Stack is also called-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
-   (a) Last In First Out  
-   (b) First In Last Out  
-   (c) Last In Last Out  
-   (d) First In First Out
-
-   answer: a — Last In First Out  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Last In First Out.** A stack adds and removes items at the same end (the top), so the last item pushed is the first one popped – LIFO.
-
-   A *stack* works like a stack of plates in a cafeteria: a new plate is put on top, and the plate taken is also from the top. In data-structure terms, putting an item on top is **push** and taking it off is **pop**. Since both work on the top, the newest item always leaves first.
-
-   **Why the other options are wrong:**
-   - **(b) First In Last Out** – describes the same behaviour (FILO), but LIFO is the standard name, so (a) is the best answer.
-   - **(c) Last In Last Out** – no standard structure works this way.
-   - **(d) First In First Out** – FIFO is the rule of a **queue**.
-
-   **Remember for the exam:**
-   - Stack = LIFO; Queue = FIFO; Priority queue = highest priority out first; Deque = both ends.
-   - `peek`/`top` reads the top item without removing it.
-   - A stack can be built with an array (fixed size) or a linked list (grows as needed).
-
-   </details>
-
-26. **Which of the following data structures follows the LIFO principle?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
-   (a) Stack  
-   (b) Linked list  
-   (c) Queue  
-   (d) Graph
-
-   answer: a — Stack  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Stack.** A stack is Last In First Out (LIFO): the item pushed last is the first one popped.
-
-   A *stack* allows insertion (**push**) and deletion (**pop**) only at its **top**. So the most recent item is always the next to leave. A simple real-life example is the undo button: the last change you made is the first one undone.
-
-   **Why the other options are wrong:**
-   - **(b) Linked list** – you can insert or delete at any position; it has no LIFO rule.
-   - **(c) Queue** – the opposite rule, FIFO (First In First Out).
-   - **(d) Graph** – vertices connected by edges; there is no LIFO or FIFO order.
-
-   **Remember for the exam:**
-
-   | Structure | Rule | Insert / delete happen at | Real-life picture |
-   |---|---|---|---|
-   | Stack | LIFO (Last In First Out) | the same end, the *top* | pile of plates |
-   | Queue | FIFO (First In First Out) | rear (insert), front (delete) | line at a ticket counter |
-   | Deque | both | both ends | a line where people can join or leave at either end |
-   | Priority queue | highest priority first | removal by priority | hospital emergency room |
-
-   - DFS uses a stack; BFS uses a queue.
-
-   </details>
-
-27. **An example of a hierarchical data structure is ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+21. **An example of a hierarchical data structure is ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
    (ক) Array  
    (খ) Link list  
    (গ) Tree  
@@ -976,7 +786,67 @@
 
    </details>
 
-28. **What is postfix expression of the string, a+(b-c)*d?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 957], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 982], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*  
+22. **Which of the following data structures follows the LIFO principle?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
+   (ক) stack  
+   (খ) Linked list  
+   (গ) Queue  
+   (ঘ) Graph
+
+   answer: ক — stack  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) stack.** In a stack, the most recently added element is removed first – Last In First Out (LIFO).
+
+   A *stack* has only one open end, called the **top**. Adding an item is called **push**, and removing one is called **pop**; both happen at the top. So whatever went in last is sitting on top and comes out first, just like the top book in a pile of books.
+
+   **Why the other options are wrong:**
+   - **(খ) Linked list** – items can be added or removed at any position; it has no fixed LIFO rule (though a stack can be built from a linked list).
+   - **(গ) Queue** – follows FIFO (First In First Out).
+   - **(ঘ) Graph** – a set of vertices and edges; it has no access-order rule.
+
+   **Remember for the exam:**
+
+   | Structure | Rule | Insert / delete happen at | Real-life picture |
+   |---|---|---|---|
+   | Stack | LIFO (Last In First Out) | the same end, the *top* | pile of plates |
+   | Queue | FIFO (First In First Out) | rear (insert), front (delete) | line at a ticket counter |
+   | Deque | both | both ends | a line where people can join or leave at either end |
+   | Priority queue | highest priority first | removal by priority | hospital emergency room |
+
+   - Stack overflow = push on a full stack; underflow = pop on an empty stack.
+
+   </details>
+
+23. **A stack is also called-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+   (ক) Last in First Out  
+   (খ) First in Last Out  
+   (গ) Last In Last Out  
+   (ঘ) First in Frist Out
+
+   answer: ক — Last in First Out  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Last in First Out.** The last item pushed onto a stack is the first item popped, so a stack is called LIFO.
+
+   A *stack* is a linear data structure where insertion (**push**) and deletion (**pop**) both happen at one end, the **top**. Because of this, the newest element always leaves first.
+
+   **Why the other options are wrong:**
+   - **(খ) First in Last Out** – this is the same behaviour seen from the other side (FILO), but the standard and expected name is LIFO.
+   - **(গ) Last In Last Out** – not the rule of any standard data structure.
+   - **(ঘ) First in First Out** – FIFO describes a **queue**.
+
+   **Remember for the exam:**
+   - Stack: LIFO / FILO. Queue: FIFO / LILO.
+   - Push, pop and peek all run in O(1) time.
+   - Common stack uses: recursion, undo, back button, bracket matching, expression conversion.
+
+   </details>
+
+24. **What is postfix expression of the string, a+(b-c)*d?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 957], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 982], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*  
    a) abc-d*+  
    b) abcd - *+  
    c) ad* bc -  
@@ -1015,7 +885,7 @@
 
    </details>
 
-29. **Which of the following data structures can be used both as Stack and Queue?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 945]*  
+25. **Which of the following data structures can be used both as Stack and Queue?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 945]*  
    a. Vector  
    b. Hash Table  
    c. Deque  
@@ -1048,7 +918,7 @@
 
    </details>
 
-30. **In a shop, customers are provided the service as a first come first serve policy. But some special customers can be served at any time based on their importance. Which data structure most fits this scenario?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 941]*  
+26. **In a shop, customers are provided the service as a first come first serve policy. But some special customers can be served at any time based on their importance. Which data structure most fits this scenario?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 941]*  
    a. Stack  
    b. Queue  
    c. Priority Queue  
@@ -1077,7 +947,7 @@
 
    </details>
 
-31. **Suppose you are implementing a Queue of size N using a non-circular linked list having a front and a rear pointer as shown in the figure. The enqueue operation inserts a new node at the front and the dequeue operation deletes a node from the rear. Which one of the following is the time complexity of the most efficient implementation of the enqueue and dequeue operations, respectively on this data structure?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 175 (ET: N/A)]*
+27. **Suppose you are implementing a Queue of size N using a non-circular linked list having a front and a rear pointer as shown in the figure. The enqueue operation inserts a new node at the front and the dequeue operation deletes a node from the rear. Which one of the following is the time complexity of the most efficient implementation of the enqueue and dequeue operations, respectively on this data structure?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 175 (ET: N/A)]*
    ```
    +---+---+    +---+---+               +---+---+
    -->|   | --+--->|   | --+----.........->|   | / |
@@ -1125,7 +995,7 @@
 
    </details>
 
-32. **What will be the state of a queue after executing the following operation?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)]*  
+28. **What will be the state of a queue after executing the following operation?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)]*  
    push(1), push(2), pop(), push(4), push(5), pop()  
    a) 2, 5  
    b) 2, 4  
@@ -1176,7 +1046,7 @@
 
    </details>
 
-33. **Suppose you want to insert n elements into an empty linked list while maintaining the sorted order. What is the worst-case time complexity?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 184 (ET: N/A)]*  
+29. **Suppose you want to insert n elements into an empty linked list while maintaining the sorted order. What is the worst-case time complexity?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 184 (ET: N/A)]*  
    a) \theta(n)  
    b) \theta(n \log n)  
    c) \theta(1)  
@@ -1217,131 +1087,7 @@
 
    </details>
 
-34. **LIFO data structure কোনটি ?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 106], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 123], [BPSC Assistant Programmer 2020 nipu bhai mcq 123]*  
-   (a) Queue  
-   (b) Stack  
-   (c) File  
-   (d) কোনটি নয়
-
-   answer: b — Stack  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Stack.** A stack is the LIFO (Last In, First Out) data structure: the item added last is the first one removed.
-
-   A **stack** works like a pile of plates. You put a new plate on the **top** (`push`) and you also take a plate from the top (`pop`). So the plate you placed last comes out first. Both operations happen at the same single end, called the **top**.
-
-   ![Pushing C on top of a stack holding A and B, then popping C back off from the top](images/data-structure-stack-push-pop-lifo.webp)
-   *Figure: Push and pop both work on the top of a stack. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong:**
-   - **(a) Queue** — a queue is FIFO (First In, First Out): the first item added leaves first.
-   - **(c) File** — a file is storage on disk, not an ordering rule for insert/delete.
-   - **(d) None of these** — wrong, because Stack is LIFO.
-
-   **Remember for the exam:**
-   - Stack = **LIFO** = also called **FILO** (First In, Last Out).
-   - Queue = **FIFO** = also called **LILO**.
-   - Other names for a stack: **pile**, **push-down list**.
-   - Adding to a full stack → **overflow**; removing from an empty stack → **underflow**.
-   - Stack uses: function calls and recursion, undo, expression (postfix) evaluation, balanced-parentheses check, DFS.
-
-   </details>
-
-35. **নিচের কোনটি valid postfix expression?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 107]*  
-   (a) a\*b(c + d)  
-   (b) abc\*+de-+  
-   (c) +ab  
-   (d) a+b-c
-
-   answer: b — abc\*+de-+  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) `abc*+de-+`.** In postfix form every operator comes right after its two operands, and this string can be evaluated with a stack leaving exactly one result.
-
-   A **postfix** expression (also called *Reverse Polish Notation*) writes the operator **after** its two operands: `a+b` becomes `ab+`. It needs no brackets. A postfix string is valid if, reading left to right, every operator finds at least two operands waiting, and exactly one value is left at the end.
-
-   Check `abc*+de-+` with a stack:
-
-   | Read | Action | Stack |
-   |---|---|---|
-   | a, b, c | push operands | a, b, c |
-   | `*` | pop c, b → push (b*c) | a, (b*c) |
-   | `+` | pop → push a+(b*c) | a+b*c |
-   | d, e | push | a+b*c, d, e |
-   | `-` | pop e, d → push (d-e) | a+b*c, (d-e) |
-   | `+` | pop → push result | (a+b*c)+(d-e) |
-
-   One value is left, so the expression is valid. Its infix form is `(a + b*c) + (d - e)`.
-
-   **Why the other options are wrong:**
-   - **(a)** has brackets and the operator placed between operands; postfix never needs brackets.
-   - **(c) `+ab`** — the operator comes **first**, so this is **prefix** (Polish) notation, not postfix.
-   - **(d) `a+b-c`** — operators sit between operands, so this is **infix** notation.
-
-   **Remember for the exam:**
-
-   | Notation | Form | Example of a+b*c |
-   |---|---|---|
-   | Infix | operand operator operand | `a+b*c` |
-   | Prefix (Polish) | operator first | `+a*bc` |
-   | Postfix (Reverse Polish) | operator last | `abc*+` |
-
-   - Infix → postfix conversion and postfix evaluation both use a **stack**.
-   - In a valid postfix string, number of operands = number of binary operators + 1 (here 5 operands, 4 operators).
-
-   </details>
-
-36. **নিচের কোনটি valid postfix expression?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 123]*  
-   (a) a\*b(c+(d)  
-   (b) abc\*+de-+  
-   (c) +ab  
-   (d) a+b-c
-
-   answer: b — abc\*+de-+  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) `abc*+de-+`.** It is the only option where every operator comes after its two operands, so a stack evaluates it cleanly to one result.
-
-   A **postfix** expression (also called *Reverse Polish Notation*) writes the operator **after** its two operands: `a+b` becomes `ab+`. It needs no brackets. A postfix string is valid if, reading left to right, every operator finds at least two operands waiting, and exactly one value is left at the end.
-
-   Check `abc*+de-+` with a stack:
-
-   | Read | Action | Stack |
-   |---|---|---|
-   | a, b, c | push operands | a, b, c |
-   | `*` | pop c, b → push (b*c) | a, (b*c) |
-   | `+` | pop → push a+(b*c) | a+b*c |
-   | d, e | push | a+b*c, d, e |
-   | `-` | pop e, d → push (d-e) | a+b*c, (d-e) |
-   | `+` | pop → push result | (a+b*c)+(d-e) |
-
-   One value is left, so the expression is valid. Its infix form is `(a + b*c) + (d - e)`.
-
-   **Why the other options are wrong:**
-   - **(a) `a*b(c+(d)`** has brackets (and an unbalanced one) and the operator placed between operands; postfix never needs brackets.
-   - **(c) `+ab`** — the operator comes **first**, so this is **prefix** (Polish) notation, not postfix.
-   - **(d) `a+b-c`** — operators sit between operands, so this is **infix** notation.
-
-   **Remember for the exam:**
-
-   | Notation | Form | Example of a+b*c |
-   |---|---|---|
-   | Infix | operand operator operand | `a+b*c` |
-   | Prefix (Polish) | operator first | `+a*bc` |
-   | Postfix (Reverse Polish) | operator last | `abc*+` |
-
-   - Infix → postfix conversion and postfix evaluation both use a **stack**.
-   - In a valid postfix string, number of operands = number of binary operators + 1 (here 5 operands, 4 operators).
-
-   </details>
-
-37. **Which one is the characteristics of Stack ADT?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 984], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 990]*  
+30. **Which one is the characteristics of Stack ADT?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 984], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 990]*  
    a) Sequential Index  
    b) Last-In-First Out  
    c) First-In-First Out  
@@ -1380,7 +1126,7 @@
 
    </details>
 
-38. **A queue of size N is implemented using a non-circular singly linked list with a front and a rear pointer. The enqueue operation inserts a new node at the front and the dequeue operation deletes a node from the rear. What is the time complexity of the most efficient implementation of the enqueue and dequeue operations, respectively?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 973], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1003]*  
+31. **A queue of size N is implemented using a non-circular singly linked list with a front and a rear pointer. The enqueue operation inserts a new node at the front and the dequeue operation deletes a node from the rear. What is the time complexity of the most efficient implementation of the enqueue and dequeue operations, respectively?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 973], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1003]*  
    (a) O(1), O(1)  
    (b) O(1), O(n)  
    (c) O(n), O(1)  
@@ -1434,7 +1180,7 @@
 
    </details>
 
-39. **What will be the state of the stack after executing the following operations?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*
+32. **What will be the state of the stack after executing the following operations?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*
    push(1), push(2), pop(), push(4), push(5), pop()
 
    (a) 2, 5  
@@ -1475,7 +1221,7 @@
 
    </details>
 
-40. **The term push and pop are related to the-** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
+33. **The term push and pop are related to the-** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
    A) array  
    B) stacks  
    C) lists  
@@ -1514,7 +1260,7 @@
 
    </details>
 
-41. **Pushing an element into stack already having five elements and stack size of 5. Result in** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 124]*  
+34. **Pushing an element into stack already having five elements and stack size of 5. Result in** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 124]*  
    (a) Overflow  
    (b) Crash  
    (c) Underflow  
@@ -1548,7 +1294,7 @@
 
    </details>
 
-42. **Pushing an element into stack already having five elements and stack size of 5 then stack becomes-** *[Combined 3 Bank Assistant Programmer 2018 compact it 233 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1022], [nipu bhai mcq 729]*  
+35. **Pushing an element into stack already having five elements and stack size of 5 then stack becomes-** *[Combined 3 Bank Assistant Programmer 2018 compact it 233 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1022], [nipu bhai mcq 729]*  
    A) Overflow  
    B) Crash  
    C) Underflow  
@@ -1582,73 +1328,7 @@
 
    </details>
 
-43. **The term push and pop related to** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 124], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
-   (a) Array  
-   (b) list  
-   (c) stack  
-   (d) all of this
-
-   answer: c — stack  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) stack.** Push (add on top) and pop (remove from top) are the two basic operations of a stack.
-
-   A **stack** is a linear data structure where insertion and deletion happen at only one end, called the **top**.
-   - **push** — add an element on the top.
-   - **pop** — remove the element from the top.
-
-   Because both happen at the top, the stack is LIFO (Last In, First Out).
-
-   **Why the other options are wrong:**
-   - **(a) Array** — accessed by index; insertion and deletion can be at any position.
-   - **(b) list** — a linked list inserts and deletes at head, tail or any node.
-   - **(d) all of this** — wrong, because push/pop are the stack's own operations. An array or list can be *used to build* a stack, but the terms belong to the stack.
-
-   **Remember for the exam:**
-   - Stack: push / pop / peek, LIFO.
-   - Queue: enqueue / dequeue, FIFO.
-   - All three stack operations take **O(1)** time.
-   - Push on full → overflow; pop on empty → underflow.
-
-   </details>
-
-44. **Which of these data types is used by operating system to manage the Recursion in Java?** *[Combined Bank (IT/ICT) 2018 nipu bhai mcq 124], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
-   (a) Array  
-   (b) Stack  
-   (c) Queue  
-   (d) Tree
-
-   answer: b — Stack  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Stack.** Every method call, including each recursive call, is stored as a frame on the **call stack**, and returns happen in LIFO order.
-
-   When a method is called, Java (the JVM) creates a **stack frame** — a block holding the method's parameters, local variables and the return address (where to continue after the call). The frame is **pushed** onto the call stack. When the method returns, its frame is **popped**.
-
-   In recursion, `f(3)` calls `f(2)`, which calls `f(1)`. The frames pile up as f(3), f(2), f(1). The last call, `f(1)`, finishes first, then `f(2)`, then `f(3)` — exactly LIFO. If the recursion never stops, the stack fills up and Java throws `StackOverflowError`.
-
-   ![Applications of stacks: function calls, recursion, undo/redo, syntax parsing and memory management](images/data-structure-applications-of-stack.webp)
-   *Figure: Common applications of a stack. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong:**
-   - **(a) Array** — fixed size and no built-in last-in-first-out rule for calls.
-   - **(c) Queue** — FIFO would finish the *first* call first, but the first call is waiting for the later ones to return.
-   - **(d) Tree** — a recursion *tree* is a drawing used to analyse calls; it is not the structure that manages them at run time.
-
-   **Remember for the exam:**
-   - Recursion and function calls → **stack** (call stack).
-   - Java: method frames and local variables live on the **stack**; objects live on the **heap**.
-   - Endless recursion → `StackOverflowError` in Java.
-   - Any recursive algorithm can be rewritten as a loop with an explicit stack.
-   - The extra space used by recursion = O(maximum recursion depth).
-
-   </details>
-
-45. **Which of the following name does not related to stacks?** *[ICB Assistant Programmer 2017, HBFC & KB Assistant Programmer 2018 nipu bhai mcq 124], [ICB Assistant Programmer 2017 nipu bhai mcq 1032]*  
+36. **Which of the following name does not related to stacks?** *[ICB Assistant Programmer 2017, HBFC & KB Assistant Programmer 2018 nipu bhai mcq 124], [ICB Assistant Programmer 2017 nipu bhai mcq 1032]*  
    (a) FIFO List  
    (b) LIFO List  
    (c) Piles  
@@ -1684,7 +1364,7 @@
 
    </details>
 
-46. **Which data structure allow deleting data elements front and inserting at rear from both end?** *[ICB Assistant Programmer 2017 nipu bhai mcq 123]*  
+37. **Which data structure allow deleting data elements front and inserting at rear from both end?** *[ICB Assistant Programmer 2017 nipu bhai mcq 123]*  
    (a) Stack  
    (b) Queue  
    (c) Dequeue  
@@ -1721,7 +1401,7 @@
 
    </details>
 
-47. **The data structure required to evaluate a postfix expression is?** *[ICB Assistant Programmer 2017 nipu bhai mcq 124]*  
+38. **The data structure required to evaluate a postfix expression is?** *[ICB Assistant Programmer 2017 nipu bhai mcq 124]*  
    (a) Stack  
    (b) Queue  
    (c) Array  
@@ -1765,7 +1445,7 @@
 
    </details>
 
-48. **The data structure required to evaluate a postfix expression is** *[ICB Assistant Programmer 2017 nipu bhai mcq 1034]*  
+39. **The data structure required to evaluate a postfix expression is** *[ICB Assistant Programmer 2017 nipu bhai mcq 1034]*  
    (a) Queue  
    (b) Stack  
    (c) Array  
@@ -1809,7 +1489,7 @@
 
    </details>
 
-49. **Which data structure allows deleting data elements from the front and inserting at the rear?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1037]*  
+40. **Which data structure allows deleting data elements from the front and inserting at the rear?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1037]*  
    (a) Stacks  
    (b) Queues  
    (c) Dequeue  
@@ -1848,7 +1528,84 @@
 
    </details>
 
-50. **Find the correct arranged data after stack operation push (1), push (2), pop, push (1), push (2), pop, pop, pop, push (2), pop.** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)]*  
+41. **Stack operations are** *[Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 124]*  
+   (a) delete, insertion  
+   (b) insertion, delete  
+   (c) push, pop  
+   (d) pop, raer
+
+   answer: c — push, pop  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) push, pop.** The two basic stack operations are **push** (insert on top) and **pop** (remove from top).
+
+   Options (a) and (b) describe insertion and deletion in general, but every data structure has those. The special names that belong to the stack are push and pop, so (c) is the best answer.
+
+   **Why the other options are wrong:**
+   - **(a) delete, insertion** and **(b) insertion, delete** — generic words, not the stack's named operations.
+   - **(d) pop, raer** — "rear" is a pointer of a **queue**, not a stack operation.
+
+   **Remember for the exam:**
+   - Stack: `push`, `pop`, `peek/top`, `isEmpty`, `isFull` — all O(1).
+   - Queue: `enqueue` at rear, `dequeue` at front.
+   - Push on full → overflow; pop on empty → underflow.
+
+   </details>
+
+42. **Which is correct for stack?** *[Bangladesh Bank Assistant Programmer 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
+   A) FIFO  
+   B) LIFO  
+   C) Both A, B  
+   D) None
+
+   answer: B — LIFO  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) LIFO.** A stack is Last In, First Out: the element added most recently is removed first.
+
+   In a stack, both push and pop work on the same end (the top). So elements leave in the **reverse** of the order in which they came in. Push 1, 2, 3 and then pop three times → you get 3, 2, 1.
+
+   **Why the other options are wrong:**
+   - **A) FIFO** — First In, First Out is the rule of a **queue**.
+   - **C) Both A, B** — a structure cannot follow both orders at once (a deque can *behave* like either, but a stack cannot).
+   - **D) None** — wrong, because LIFO is correct.
+
+   **Remember for the exam:**
+   - Stack = LIFO = FILO; Queue = FIFO = LILO.
+   - Reversing a string or list is a classic stack use.
+   - Other stack uses: recursion (call stack), undo, browser back button, postfix evaluation, parentheses matching, DFS.
+
+   </details>
+
+43. **Stack operations are—** *[Bangladesh Bank Assistant Programmer 2016 compact it 245 (ET: N/A)], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1045]*  
+   A) delete, insertion  
+   B) insertion, delete  
+   C) push, pop  
+   D) pop, push
+
+   answer: C — push, pop  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) push, pop.** Push inserts an element on the top of the stack and pop removes the element from the top.
+
+   **Why the other options are wrong:**
+   - **A) delete, insertion** and **B) insertion, delete** — generic words used for every data structure; they are not the stack's own operation names.
+   - **D) pop, push** — names the same two operations, but in the reverse of the standard textbook order "push and pop". The meaning is the same, so this is a weak distractor, but C is the standard answer.
+
+   **Remember for the exam:**
+   - Stack: `push`, `pop`, `peek` — LIFO, each O(1).
+   - Queue: `enqueue`, `dequeue` — FIFO.
+   - Push on full → overflow; pop on empty → underflow.
+
+   </details>
+
+44. **Find the correct arranged data after stack operation push (1), push (2), pop, push (1), push (2), pop, pop, pop, push (2), pop.** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 124], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1045]*  
    A) 2 2 1 1 2  
    B) 2 2 1 2 1  
    C) 2 2 2 2 1  
@@ -1889,126 +1646,7 @@
 
    </details>
 
-51. **Stack operations are** *[Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 124]*  
-   (a) delete, insertion  
-   (b) insertion, delete  
-   (c) push, pop  
-   (d) pop, raer
-
-   answer: c — push, pop  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) push, pop.** The two basic stack operations are **push** (insert on top) and **pop** (remove from top).
-
-   Options (a) and (b) describe insertion and deletion in general, but every data structure has those. The special names that belong to the stack are push and pop, so (c) is the best answer.
-
-   **Why the other options are wrong:**
-   - **(a) delete, insertion** and **(b) insertion, delete** — generic words, not the stack's named operations.
-   - **(d) pop, raer** — "rear" is a pointer of a **queue**, not a stack operation.
-
-   **Remember for the exam:**
-   - Stack: `push`, `pop`, `peek/top`, `isEmpty`, `isFull` — all O(1).
-   - Queue: `enqueue` at rear, `dequeue` at front.
-   - Push on full → overflow; pop on empty → underflow.
-
-   </details>
-
-52. **Which is correct for stack?** *[Bangladesh Bank Assistant Programmer 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
-   A) FIFO  
-   B) LIFO  
-   C) Both A, B  
-   D) None
-
-   answer: B — LIFO  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: B) LIFO.** A stack is Last In, First Out: the element added most recently is removed first.
-
-   In a stack, both push and pop work on the same end (the top). So elements leave in the **reverse** of the order in which they came in. Push 1, 2, 3 and then pop three times → you get 3, 2, 1.
-
-   **Why the other options are wrong:**
-   - **A) FIFO** — First In, First Out is the rule of a **queue**.
-   - **C) Both A, B** — a structure cannot follow both orders at once (a deque can *behave* like either, but a stack cannot).
-   - **D) None** — wrong, because LIFO is correct.
-
-   **Remember for the exam:**
-   - Stack = LIFO = FILO; Queue = FIFO = LILO.
-   - Reversing a string or list is a classic stack use.
-   - Other stack uses: recursion (call stack), undo, browser back button, postfix evaluation, parentheses matching, DFS.
-
-   </details>
-
-53. **Find the correct arranged data after stack operation?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 124], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1045]*  
-   push(1) , push(2) , pop, push(1) , push(2) , pop, pop, pop, push(2)
-
-   (a) 2 2 1 1  
-   (b) 2 2 1 2 1  
-   (c) 2 2 2 2 1  
-   (d) 2 2 2 1 2
-
-   answer: a — 2 2 1 1  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 2 2 1 1.** Here the operation list ends with `push(2)` and has **no** final pop, so only four values come out of the stack: 2, 2, 1, 1.
-
-   Each pop returns the current top (LIFO):
-
-   | Operation | Stack (bottom → top) | Popped value |
-   |---|---|---|
-   | push(1) | 1 | |
-   | push(2) | 1, 2 | |
-   | pop | 1 | **2** |
-   | push(1) | 1, 1 | |
-   | push(2) | 1, 1, 2 | |
-   | pop | 1, 1 | **2** |
-   | pop | 1 | **1** |
-   | pop | empty | **1** |
-   | push(2) | 2 | |
-
-   Popped values in order: **2, 2, 1, 1**. The last `push(2)` leaves 2 sitting in the stack; it is not popped.
-
-   **Why the other options are wrong:**
-   - **(b) 2 2 1 2 1** and **(d) 2 2 2 1 2** — they have five values, but only four pops happen; the order is also wrong.
-   - **(c) 2 2 2 2 1** — only two 2s are popped.
-
-   **Remember for the exam:**
-   - Another version of this question adds a final `pop`; then the answer is **2 2 1 1 2**. Count the pops before choosing.
-   - After these operations the stack still holds **2**.
-   - Pops can never outnumber pushes at any moment; that would be underflow.
-
-   </details>
-
-54. **Stack operations are—** *[Bangladesh Bank Assistant Programmer 2016 compact it 245 (ET: N/A)], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1045]*  
-   A) delete, insertion  
-   B) insertion, delete  
-   C) push, pop  
-   D) pop, push
-
-   answer: C — push, pop  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: C) push, pop.** Push inserts an element on the top of the stack and pop removes the element from the top.
-
-   **Why the other options are wrong:**
-   - **A) delete, insertion** and **B) insertion, delete** — generic words used for every data structure; they are not the stack's own operation names.
-   - **D) pop, push** — names the same two operations, but in the reverse of the standard textbook order "push and pop". The meaning is the same, so this is a weak distractor, but C is the standard answer.
-
-   **Remember for the exam:**
-   - Stack: `push`, `pop`, `peek` — LIFO, each O(1).
-   - Queue: `enqueue`, `dequeue` — FIFO.
-   - Push on full → overflow; pop on empty → underflow.
-
-   </details>
-
-55. **For BFS of a graph, we should use:** *[49th Special BCS (Computer Science) nipu bhai mcq 831]*  
+45. **For BFS of a graph, we should use:** *[49th Special BCS (Computer Science) nipu bhai mcq 831]*  
    (a) queue  
    (b) stack  
    (c) priority queue  
@@ -2046,7 +1684,7 @@
 
    </details>
 
-56. **The space complexity of a recursive algorithm is mainly due to:** *[49th Special BCS (Computer Science) nipu bhai mcq 836]*  
+46. **The space complexity of a recursive algorithm is mainly due to:** *[49th Special BCS (Computer Science) nipu bhai mcq 836]*  
    (a) Input size  
    (b) Output size  
    (c) Variables inside loops  
@@ -2082,7 +1720,7 @@
 
    </details>
 
-57. **To solve a problem using recursion we should use a:** *[49th Special BCS (Computer Science) nipu bhai mcq 841]*  
+47. **To solve a problem using recursion we should use a:** *[49th Special BCS (Computer Science) nipu bhai mcq 841]*  
    (a) Linked list  
    (b) stack  
    (c) queue  
@@ -2117,7 +1755,7 @@
 
    </details>
 
-58. **Which data structure allows insertion at one end and deletion at the other end?** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
+48. **Which data structure allows insertion at one end and deletion at the other end?** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
    (a) Stack  
    (b) Tree  
    (c) Queue  
@@ -2155,7 +1793,7 @@
 
    </details>
 
-## Tree & Binary Search Tree (40)
+## Tree & Binary Search Tree (38)
 
 1. **Keys 8, 3, 10, 1, 6, 14 are inserted in this order into an initially empty BST. The preorder traversal is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 770]*  
    (a) 1, 3, 6, 8, 10, 14  
@@ -2561,7 +2199,89 @@
 
    </details>
 
-11. **Suppose you are given a binary tree with 11 nodes, such that each node has exactly either zero or two children. The maximum height of the tree will be-** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 902]*  
+11. **Level order traversal of a rooted tree can be done by starting from root and performing-** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 902], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 507 (ET: ANZA)]*  
+   (a) Deep search  
+   (b) Root search  
+   (c) Depth first search  
+   (d) Breadth first search
+
+   answer: d — Breadth first search  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Breadth first search.** Level order traversal visits all nodes at depth 0, then all at depth 1, then depth 2, and so on. That is exactly **Breadth First Search (BFS)** started from the root.
+
+   BFS explores a tree (or graph) "wide before deep". It uses a **queue** (First In, First Out):
+
+   - Step 1: put the root in the queue.
+   - Step 2: take out the front node, visit it, and add its children (left, then right) to the back of the queue.
+   - Step 3: repeat until the queue is empty.
+
+   Because children always join the back of the queue, every node on one level is visited before any node on the next level. The time is O(n) for n nodes.
+
+   Why the other options are wrong:
+
+   - **(a) Deep search** — not a standard algorithm name.
+   - **(b) Root search** — not a standard algorithm name either.
+   - **(c) Depth first search** — DFS goes as deep as possible along one branch first. It gives preorder, inorder or postorder, not level order.
+
+   **Remember for the exam**
+
+   | | BFS | DFS |
+   |---|---|---|
+   | Helper structure | Queue | Stack (or recursion) |
+   | Tree traversal | Level order | Preorder, inorder, postorder |
+   | Finds in unweighted graph | Shortest path (fewest edges) | — |
+   | Typical uses | shortest path, web crawler, peer-to-peer search | cycle detection, topological sort, maze solving |
+
+   </details>
+
+12. **Suppose the numbers 7, 5, 1, 8, 3, 6, 0, 9, 4, 2 are inserted in that order into an initially empty binary search tree. The binary search tree uses the usual ordering on natural numbers. What is the in-order traversal sequence of the resultant tree?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 123], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 901], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 506 (ET: ANZA)]*  
+   (a) 9 8 6 4 2 3 0 1 5 7  
+   (b) 0 2 4 3 1 6 5 9 8 7  
+   (c) 7 5 1 0 3 2 4 6 8 9  
+   (d) 0 1 2 3 4 5 6 7 8 9
+
+   answer: d — 0 1 2 3 4 5 6 7 8 9  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 0 1 2 3 4 5 6 7 8 9.** The in-order traversal of **any** binary search tree lists its keys in ascending order, whatever order they were inserted in.
+
+   A **binary search tree (BST)** keeps smaller keys on the left and larger keys on the right of every node. In-order traversal visits **Left → Root → Right**, so it always reads the keys from smallest to largest. We do not even need to draw the tree. Still, here is the tree after inserting 7, 5, 1, 8, 3, 6, 0, 9, 4, 2:
+
+   ```text
+               7
+             /   \
+            5     8
+           / \     \
+          1   6     9
+         / \
+        0   3
+           / \
+          2   4
+   ```
+
+   Reading Left → Root → Right gives **0 1 2 3 4 5 6 7 8 9**.
+
+   Why the other options are wrong:
+
+   - **(a) 9 8 6 4 2 3 0 1 5 7** — not sorted and not any standard traversal of this tree.
+   - **(b) 0 2 4 3 1 6 5 9 8 7** — this is the **post-order** traversal (root 7 is last).
+   - **(c) 7 5 1 0 3 2 4 6 8 9** — this is the **pre-order** traversal (root 7 is first). For a BST, pre-order is also the same as the order in which you could re-insert keys to rebuild the same tree.
+
+   **Remember for the exam**
+
+   - BST in-order = sorted ascending. This is a GATE classic (GATE CS 2003).
+   - Pre-order: root first. Post-order: root last.
+   - Insertion order decides the **shape** of a BST, but never its in-order result.
+   - Sorted input (1, 2, 3, …) builds a skewed BST of height n − 1, making search O(n).
+
+   </details>
+
+13. **Suppose you are given a binary tree with 11 nodes, such that each node has exactly either zero or two children. The maximum height of the tree will be-** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 902], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 507 (ET: ANZA)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
    (a) 2  
    (b) 3  
    (c) 4  
@@ -2611,89 +2331,7 @@
 
    </details>
 
-12. **Level order traversal of a rooted tree can be done by starting from root and performing-** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 902], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 507 (ET: ANZA)]*  
-   (a) Deep search  
-   (b) Root search  
-   (c) Depth first search  
-   (d) Breadth first search
-
-   answer: d — Breadth first search  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Breadth first search.** Level order traversal visits all nodes at depth 0, then all at depth 1, then depth 2, and so on. That is exactly **Breadth First Search (BFS)** started from the root.
-
-   BFS explores a tree (or graph) "wide before deep". It uses a **queue** (First In, First Out):
-
-   - Step 1: put the root in the queue.
-   - Step 2: take out the front node, visit it, and add its children (left, then right) to the back of the queue.
-   - Step 3: repeat until the queue is empty.
-
-   Because children always join the back of the queue, every node on one level is visited before any node on the next level. The time is O(n) for n nodes.
-
-   Why the other options are wrong:
-
-   - **(a) Deep search** — not a standard algorithm name.
-   - **(b) Root search** — not a standard algorithm name either.
-   - **(c) Depth first search** — DFS goes as deep as possible along one branch first. It gives preorder, inorder or postorder, not level order.
-
-   **Remember for the exam**
-
-   | | BFS | DFS |
-   |---|---|---|
-   | Helper structure | Queue | Stack (or recursion) |
-   | Tree traversal | Level order | Preorder, inorder, postorder |
-   | Finds in unweighted graph | Shortest path (fewest edges) | — |
-   | Typical uses | shortest path, web crawler, peer-to-peer search | cycle detection, topological sort, maze solving |
-
-   </details>
-
-13. **Suppose the numbers 7, 5, 1, 8, 3, 6, 0, 9, 4, 2 are inserted in that order into an initially empty binary search tree. The binary search tree uses the usual ordering on natural numbers. What is the in-order traversal sequence of the resultant tree?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 123], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 901], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 506 (ET: ANZA)]*  
-   (a) 9 8 6 4 2 3 0 1 5 7  
-   (b) 0 2 4 3 1 6 5 9 8 7  
-   (c) 7 5 1 0 3 2 4 6 8 9  
-   (d) 0 1 2 3 4 5 6 7 8 9
-
-   answer: d — 0 1 2 3 4 5 6 7 8 9  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 0 1 2 3 4 5 6 7 8 9.** The in-order traversal of **any** binary search tree lists its keys in ascending order, whatever order they were inserted in.
-
-   A **binary search tree (BST)** keeps smaller keys on the left and larger keys on the right of every node. In-order traversal visits **Left → Root → Right**, so it always reads the keys from smallest to largest. We do not even need to draw the tree. Still, here is the tree after inserting 7, 5, 1, 8, 3, 6, 0, 9, 4, 2:
-
-   ```text
-               7
-             /   \
-            5     8
-           / \     \
-          1   6     9
-         / \
-        0   3
-           / \
-          2   4
-   ```
-
-   Reading Left → Root → Right gives **0 1 2 3 4 5 6 7 8 9**.
-
-   Why the other options are wrong:
-
-   - **(a) 9 8 6 4 2 3 0 1 5 7** — not sorted and not any standard traversal of this tree.
-   - **(b) 0 2 4 3 1 6 5 9 8 7** — this is the **post-order** traversal (root 7 is last).
-   - **(c) 7 5 1 0 3 2 4 6 8 9** — this is the **pre-order** traversal (root 7 is first). For a BST, pre-order is also the same as the order in which you could re-insert keys to rebuild the same tree.
-
-   **Remember for the exam**
-
-   - BST in-order = sorted ascending. This is a GATE classic (GATE CS 2003).
-   - Pre-order: root first. Post-order: root last.
-   - Insertion order decides the **shape** of a BST, but never its in-order result.
-   - Sorted input (1, 2, 3, …) builds a skewed BST of height n − 1, making search O(n).
-
-   </details>
-
-14. **A binary search tree is constructed by inserting the numbers, 60 25 72 15 30 68 13 18 in order. The number of nodes in the left sub tree is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 902], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 507 (ET: ANZA)]*  
+14. **A binary search tree is constructed by inserting the numbers, 60 25 72 15 30 68 13 18 in order. The number of nodes in the left sub tree is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 902], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 507 (ET: ANZA)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
    (a) 4  
    (b) 5  
    (c) 6  
@@ -2736,97 +2374,7 @@
 
    </details>
 
-15. **A binary search tree is constructed by inserting the numbers, 60 25 72 15 30 68 13 18 in order. The number of nodes in the left sub tree is —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
-   (a) 4  
-   (b) 5  
-   (c) 6  
-   (d) 8
-
-   answer: b — 5  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 5.** The first key, 60, is the root. The keys smaller than 60 — 25, 15, 30, 13 and 18 — all go into its left subtree, so the left subtree has **5 nodes**.
-
-   In a **binary search tree (BST)**, each new key starts at the root and moves left if it is smaller or right if it is larger, until it finds an empty place. Inserting 60, 25, 72, 15, 30, 68, 13, 18 in order builds:
-
-   ```text
-                60
-              /    \
-            25      72
-           /  \    /
-         15    30 68
-        /  \
-      13    18
-   ```
-
-   - Left subtree of 60: 25, 15, 30, 13, 18 → **5 nodes**
-   - Right subtree of 60: 72, 68 → 2 nodes
-
-   Why the other options are wrong:
-
-   - **(a) 4** — one of the smaller keys has been missed.
-   - **(c) 6** — counts one key too many (for example the root).
-   - **(d) 8** — the size of the whole tree, not of the left subtree.
-
-   **Remember for the exam**
-
-   - Quick trick: left-subtree size of the root = number of later keys smaller than the first key.
-   - In-order of this BST is sorted: 13, 15, 18, 25, 30, 60, 68, 72.
-   - Pre-order (same as insertion order rebuilding the tree): 60, 25, 15, 13, 18, 30, 72, 68.
-   - Post-order: 13, 18, 15, 30, 25, 68, 72, 60.
-
-   </details>
-
-16. **Suppose you are given a binary tree with 11 nodes, such that each node has exactly either zero or two children. The maximum height of the tree will be —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 123]*  
-   (a) 2  
-   (b) 3  
-   (c) 4  
-   (d) 5
-
-   answer: d — 5  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 5.** (The given answer "b — 3" is wrong; 3 is the *minimum* height.) A tree where each node has 0 or 2 children is a **full binary tree**. With 11 nodes it has 5 internal nodes, and the tallest shape puts one internal node per level, giving height **5**.
-
-   In a **full binary tree** (every node has either zero or two children), leaves = internal nodes + 1. So with 11 nodes: internal I and leaves I + 1, and I + (I + 1) = 11 gives **I = 5, leaves = 6**.
-
-   To get the **maximum** height, make a "spine": each internal node has one leaf child and one internal child.
-
-   ```text
-   level 0          o
-                   / \
-   level 1        o   L
-                 / \
-   level 2      o   L
-               / \
-   level 3    o   L
-             / \
-   level 4  o   L
-           / \
-   level 5 L   L
-   ```
-
-   That uses 5 internal nodes + 6 leaves = 11 nodes, and the deepest leaf is 5 edges below the root. So the height is **5**. General formula: max height = **(n − 1)/2** = (11 − 1)/2 = 5.
-
-   Why the other options are wrong:
-
-   - **(a) 2** — a binary tree of height 2 holds at most 7 nodes, so 11 nodes cannot fit.
-   - **(b) 3** — this is the **minimum** possible height (⌊log₂ 11⌋ = 3), the bushiest shape; the question asks for the maximum.
-   - **(c) 4** — one level short of the spine shape above.
-
-   **Remember for the exam**
-
-   - Full binary tree with n nodes: internal = (n − 1)/2, leaves = (n + 1)/2, n is always odd.
-   - Max height = (n − 1)/2, min height = ⌊log₂ n⌋.
-   - If height is counted in levels instead of edges, add 1.
-
-   </details>
-
-17. **What is the minimum node for binary tree?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+15. **What is the minimum node for binary tree?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** For a binary tree, max node = [2^{\text{h}} + 1] and min node = [2\text{h} + 1].
 
    <details>
@@ -2858,7 +2406,7 @@
 
    </details>
 
-18. **What is the minimum number of nodes in a binary tree of height h?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
+16. **What is the minimum number of nodes in a binary tree of height h?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -2885,7 +2433,7 @@
 
    </details>
 
-19. **In a complete k-ary tree, every internal node has exactly k children. The number of leaves in such a tree with n internal nodes is-** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)], [nipu bhai mcq 128]*  
+17. **In a complete k-ary tree, every internal node has exactly k children. The number of leaves in such a tree with n internal nodes is-** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)], [nipu bhai mcq 128]*  
    (a) (n-1)k+1  
    (b) nk  
    (c) n(k-1)  
@@ -2920,7 +2468,7 @@
 
    </details>
 
-20. **Access time of the symbolic table will be logarithmic if it is implemented by-** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)], [nipu bhai mcq 616], [nipu bhai mcq 628]*  
+18. **Access time of the symbolic table will be logarithmic if it is implemented by-** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)], [nipu bhai mcq 616], [nipu bhai mcq 628]*  
    (a) Linear list  
    (b) Search tree  
    (c) Hash table  
@@ -2956,7 +2504,84 @@
 
    </details>
 
-21. **Which data structure is suitable to represent hierarchical relationship between elements?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)]*  
+19. **How many children does a binary tree have?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
+   a) 2  
+   b) 0  
+   c) 0 or 1 or 2  
+   d) Any number of children
+
+   answer: c — 0 or 1 or 2  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) 0 or 1 or 2.** In a binary tree each node can have **at most two** children, so a node may have no child, one child, or two children.
+
+   A **binary tree** is a tree in which every node has at most two children, called the **left child** and the **right child**. "At most two" is the key phrase:
+
+   - A node with **0** children is a **leaf**.
+   - A node with **1** child has only a left or only a right child.
+   - A node with **2** children has both.
+
+   Why the other options are wrong:
+
+   - **a) 2** — this describes only one special kind of node; if every node had exactly 2 children the tree would never end. (A *full* binary tree allows 0 or 2, never 1.)
+   - **b) 0** — that is only the leaf nodes.
+   - **d) Any number of children** — that is a general tree (or an n-ary tree), not a binary tree.
+
+   **Remember for the exam**
+
+   | Type of binary tree | Rule |
+   |---|---|
+   | Full (strict / proper) | every node has 0 or 2 children |
+   | Complete | all levels full except maybe the last, which is filled from the left |
+   | Perfect | all internal nodes have 2 children and all leaves are on the same level |
+   | Skewed | every node has only one child (a chain) |
+   | Balanced (e.g. AVL) | left and right subtree heights differ by at most 1 |
+
+   - Maximum nodes on level i = 2^i (root at level 0).
+
+   </details>
+
+20. **A B* tree can contain a maximum of 7 pointers in a node. What is the minimum number keys in leaves?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
+   a) 6  
+   b) 3  
+   c) 4  
+   d) 7
+
+   answer: c — 4  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) 4.** A node with at most 7 pointers can hold at most 6 keys. A B* tree keeps every non-root node at least **two-thirds full**, and two-thirds of 6 keys is **4**.
+
+   A **B-tree** is a balanced search tree used for disk-based indexes; each node holds many keys. A node with p child pointers holds p − 1 keys, so here the **order** is 7 and the maximum is 6 keys per node.
+
+   - In an ordinary **B-tree**, every non-root node must be at least **half full**: minimum keys = ⌈7/2⌉ − 1 = 3.
+   - A **B\* tree** is a variant that, before splitting a full node, first shares keys with a neighbouring sibling, and splits two full nodes into three. Because of this, every non-root node stays at least **2/3 full**.
+
+   So the minimum keys in a B* tree leaf = ⌊(2 × 7 − 1)/3⌋ = ⌊13/3⌋ = **4** (the same as 2/3 of 6).
+
+   Why the other options are wrong:
+
+   - **a) 6** — the **maximum** number of keys (7 − 1), not the minimum.
+   - **b) 3** — the minimum for an ordinary B-tree of order 7 (only half full). Some answer keys print this, but it ignores the B* two-thirds rule.
+   - **d) 7** — the number of pointers; a node can never hold as many keys as pointers.
+
+   **Remember for the exam**
+
+   | Tree | Minimum fill of non-root nodes | Data stored in |
+   |---|---|---|
+   | B-tree | 1/2 full (⌈m/2⌉ children) | all nodes |
+   | B+ tree | 1/2 full | leaves only; leaves are linked for range queries |
+   | B* tree | 2/3 full | all nodes; shares keys with siblings before splitting |
+
+   - Order m: at most m children and m − 1 keys per node.
+
+   </details>
+
+21. **Which data structure is suitable to represent hierarchical relationship between elements?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)], [NPCBL 2023 nipu bhai mcq 98], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
    a) Stack  
    b) Queue  
    c) List  
@@ -2996,84 +2621,7 @@
 
    </details>
 
-22. **How many children does a binary tree have?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
-   a) 2  
-   b) 0  
-   c) 0 or 1 or 2  
-   d) Any number of children
-
-   answer: c — 0 or 1 or 2  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: c) 0 or 1 or 2.** In a binary tree each node can have **at most two** children, so a node may have no child, one child, or two children.
-
-   A **binary tree** is a tree in which every node has at most two children, called the **left child** and the **right child**. "At most two" is the key phrase:
-
-   - A node with **0** children is a **leaf**.
-   - A node with **1** child has only a left or only a right child.
-   - A node with **2** children has both.
-
-   Why the other options are wrong:
-
-   - **a) 2** — this describes only one special kind of node; if every node had exactly 2 children the tree would never end. (A *full* binary tree allows 0 or 2, never 1.)
-   - **b) 0** — that is only the leaf nodes.
-   - **d) Any number of children** — that is a general tree (or an n-ary tree), not a binary tree.
-
-   **Remember for the exam**
-
-   | Type of binary tree | Rule |
-   |---|---|
-   | Full (strict / proper) | every node has 0 or 2 children |
-   | Complete | all levels full except maybe the last, which is filled from the left |
-   | Perfect | all internal nodes have 2 children and all leaves are on the same level |
-   | Skewed | every node has only one child (a chain) |
-   | Balanced (e.g. AVL) | left and right subtree heights differ by at most 1 |
-
-   - Maximum nodes on level i = 2^i (root at level 0).
-
-   </details>
-
-23. **A B* tree can contain a maximum of 7 pointers in a node. What is the minimum number keys in leaves?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
-   a) 6  
-   b) 3  
-   c) 4  
-   d) 7
-
-   answer: c — 4  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: c) 4.** A node with at most 7 pointers can hold at most 6 keys. A B* tree keeps every non-root node at least **two-thirds full**, and two-thirds of 6 keys is **4**.
-
-   A **B-tree** is a balanced search tree used for disk-based indexes; each node holds many keys. A node with p child pointers holds p − 1 keys, so here the **order** is 7 and the maximum is 6 keys per node.
-
-   - In an ordinary **B-tree**, every non-root node must be at least **half full**: minimum keys = ⌈7/2⌉ − 1 = 3.
-   - A **B\* tree** is a variant that, before splitting a full node, first shares keys with a neighbouring sibling, and splits two full nodes into three. Because of this, every non-root node stays at least **2/3 full**.
-
-   So the minimum keys in a B* tree leaf = ⌊(2 × 7 − 1)/3⌋ = ⌊13/3⌋ = **4** (the same as 2/3 of 6).
-
-   Why the other options are wrong:
-
-   - **a) 6** — the **maximum** number of keys (7 − 1), not the minimum.
-   - **b) 3** — the minimum for an ordinary B-tree of order 7 (only half full). Some answer keys print this, but it ignores the B* two-thirds rule.
-   - **d) 7** — the number of pointers; a node can never hold as many keys as pointers.
-
-   **Remember for the exam**
-
-   | Tree | Minimum fill of non-root nodes | Data stored in |
-   |---|---|---|
-   | B-tree | 1/2 full (⌈m/2⌉ children) | all nodes |
-   | B+ tree | 1/2 full | leaves only; leaves are linked for range queries |
-   | B* tree | 2/3 full | all nodes; shares keys with siblings before splitting |
-
-   - Order m: at most m children and m − 1 keys per node.
-
-   </details>
-
-24. **The Post-order traversal of a binary tree is 8, 9, 6, 7, 4, 5, 2, 3, 1, The In-order traversal of the same tree is 8, 6, 9, 4, 7, 2, 5, 1, 3. What is the height of the above binary tree?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 89 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 946]*  
+22. **The Post-order traversal of a binary tree is 8, 9, 6, 7, 4, 5, 2, 3, 1, The In-order traversal of the same tree is 8, 6, 9, 4, 7, 2, 5, 1, 3. What is the height of the above binary tree?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 89 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 946]*  
    a. 2  
    b. 3  
    c. 4  
@@ -3120,7 +2668,7 @@
 
    </details>
 
-25. **The pre order traversal of binary tree is 40, 20, 10, 30, 60, 50, 70. Which one of the is the post-order traversal of the tree?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)]*  
+23. **The pre order traversal of binary tree is 40, 20, 10, 30, 60, 50, 70. Which one of the is the post-order traversal of the tree?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)]*  
    a) 10,20,30,40,50,60,70  
    b) 10,30,20,50,70,60,40  
    c) 40,20,60,10,30,50,70  
@@ -3163,7 +2711,7 @@
 
    </details>
 
-26. **In which tree structure left to right subtree height differs not more than 1?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)]*  
+24. **In which tree structure left to right subtree height differs not more than 1?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)]*  
    a) Binary tree  
    b) BST  
    c) AVL tree  
@@ -3205,44 +2753,7 @@
 
    </details>
 
-27. **Max-Heap data structure এর সবচেয়ে বড় নম্বরটি কোথায় থাকে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
-   A) Leaf  
-   B) Internal node  
-   C) Root  
-   D) Outside
-
-   answer: C — Root  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: C) Root.** In a max-heap every parent is greater than or equal to its children, so the largest value always sits at the **root** (the top node).
-
-   A **max-heap** is a **complete binary tree** (all levels full except possibly the last, which is filled from the left) that follows the **heap property**: the value of each node is ≥ the values of its children. If you start at any node and walk upward, the values only get bigger or stay the same. So the very top node, the root, must hold the maximum. That is why finding the maximum in a max-heap takes **O(1)** time — just read the root.
-
-   ![Three valid max-heaps, each with its largest value 8 at the root](images/data-structure-valid-max-heaps.webp)
-   *Figure: Valid max-heaps — the largest key is always at the root. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-
-   - **A) Leaf** — leaves are at the bottom; in a max-heap the *smallest* value is somewhere among the leaves.
-   - **B) Internal node** — an internal node other than the root always has a parent that is at least as big.
-   - **D) Outside** — every element of a heap is stored inside the tree; nothing is outside.
-
-   **Remember for the exam**
-
-   | | Max-heap | Min-heap |
-   |---|---|---|
-   | Rule | parent ≥ children | parent ≤ children |
-   | Root holds | maximum | minimum |
-   | Smallest / largest is in | a leaf (min) | a leaf (max) |
-
-   - Get max/min: O(1). Insert or delete root: O(log n). Build heap from n items: O(n).
-   - Heaps are used for heap sort (O(n log n)) and priority queues.
-
-   </details>
-
-28. **Complete Binary tree যার height n, তার মধ্যে node কতটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
+25. **Complete Binary tree যার height n, তার মধ্যে node কতটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
    A) n  
    B) 2^n  
    C) 2^{n-1}  
@@ -3283,7 +2794,7 @@
 
    </details>
 
-29. **Complete Binary tree height n তার মধ্যে node কতটি?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 114]*  
+26. **Complete Binary tree height n তার মধ্যে node কতটি?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 114]*  
    (a) n  
    (b) 2ⁿ  
    (c) 2ⁿ⁻¹  
@@ -3324,7 +2835,7 @@
 
    </details>
 
-30. **In which tree structure do the heights of the left and right subtrees differ by not more than 1?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 985]*  
+27. **In which tree structure do the heights of the left and right subtrees differ by not more than 1?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 985]*  
    (a) Binary tree  
    (b) Binary Search Tree  
    (c) AVL tree  
@@ -3362,7 +2873,7 @@
 
    </details>
 
-31. **If we represent a binary tree using array, what will be the children of node “n”-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 957], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 982], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*  
+28. **If we represent a binary tree using array, what will be the children of node “n”-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 957], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 982], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*  
    a) 2n & 2n+1  
    b) 2n & 2-n  
    c) (n+1)2  
@@ -3405,7 +2916,7 @@
 
    </details>
 
-32. **Maximum how many nodes can be placed in a binary Tree of N levels?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
+29. **Maximum how many nodes can be placed in a binary Tree of N levels?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
    a) 2^N  
    b) 2^N - 1  
    c) 2^{N-1} - 1  
@@ -3444,7 +2955,7 @@
 
    </details>
 
-33. **The preorder traversal of a binary search tree is 40, 20, 10, 30, 60, 50. Which one is the postorder traversal of the tree?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 973], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1003]*  
+30. **The preorder traversal of a binary search tree is 40, 20, 10, 30, 60, 50. Which one is the postorder traversal of the tree?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 973], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1003]*  
    (a) 30, 50, 60, 70  
    (b) 10, 30, 20, 50, 60, 40  
    (c) 60, 30, 70  
@@ -3493,7 +3004,7 @@
 
    </details>
 
-34. **Suppose we have a Binary Search Tree where each node has an integer value. Which of the following tree traversal techniques can give us a sorted list (in ascending order) of those integers?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 180 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
+31. **Suppose we have a Binary Search Tree where each node has an integer value. Which of the following tree traversal techniques can give us a sorted list (in ascending order) of those integers?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 180 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
    a) Pre-order traversal  
    b) In-order traversal  
    c) Post-order traversal  
@@ -3528,7 +3039,44 @@
 
    </details>
 
-35. **Binary Search Tree-এর Time complexity কত?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)]*  
+32. **Max-Heap data structure এর সবচেয়ে বড় নম্বরটি কোথায় থাকে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 118]*  
+   A) Leaf  
+   B) Internal node  
+   C) Root  
+   D) Outside
+
+   answer: C — Root  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Root.** In a max-heap every parent is greater than or equal to its children, so the largest value always sits at the **root** (the top node).
+
+   A **max-heap** is a **complete binary tree** (all levels full except possibly the last, which is filled from the left) that follows the **heap property**: the value of each node is ≥ the values of its children. If you start at any node and walk upward, the values only get bigger or stay the same. So the very top node, the root, must hold the maximum. That is why finding the maximum in a max-heap takes **O(1)** time — just read the root.
+
+   ![Three valid max-heaps, each with its largest value 8 at the root](images/data-structure-valid-max-heaps.webp)
+   *Figure: Valid max-heaps — the largest key is always at the root. Source: GeeksforGeeks.*
+
+   Why the other options are wrong:
+
+   - **A) Leaf** — leaves are at the bottom; in a max-heap the *smallest* value is somewhere among the leaves.
+   - **B) Internal node** — an internal node other than the root always has a parent that is at least as big.
+   - **D) Outside** — every element of a heap is stored inside the tree; nothing is outside.
+
+   **Remember for the exam**
+
+   | | Max-heap | Min-heap |
+   |---|---|---|
+   | Rule | parent ≥ children | parent ≤ children |
+   | Root holds | maximum | minimum |
+   | Smallest / largest is in | a leaf (min) | a leaf (max) |
+
+   - Get max/min: O(1). Insert or delete root: O(log n). Build heap from n items: O(n).
+   - Heaps are used for heap sort (O(n log n)) and priority queues.
+
+   </details>
+
+33. **Binary Search Tree-এর Time complexity কত?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)]*  
    A) O(n)  
    B) O(n \log n)  
    C) O(\log n)  
@@ -3564,7 +3112,7 @@
 
    </details>
 
-36. **Which of the following is false about a binary search tree?** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)]*  
+34. **Which of the following is false about a binary search tree?** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)]*  
    A) The left child is always lesser than its parent  
    B) The right child is always greater than its parent  
    C) The left and right subtrees should also be binary search trees  
@@ -3597,7 +3145,7 @@
 
    </details>
 
-37. **Which of the following is false about a binary search tree?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1021]*  
+35. **Which of the following is false about a binary search tree?** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1021]*  
    (a) The left child is always lesser than its parent  
    (b) The right child is always greater than its parent  
    (c) The left and right subtrees should also be binary search trees  
@@ -3628,7 +3176,7 @@
 
    </details>
 
-38. **Using —— order we can delete tree nodes in such a way that a child node is deleted before its parent.** *[49th Special BCS (Computer Science) nipu bhai mcq 833]*  
+36. **Using —— order we can delete tree nodes in such a way that a child node is deleted before its parent.** *[49th Special BCS (Computer Science) nipu bhai mcq 833]*  
    (a) Pre  
    (b) Post  
    (c) In  
@@ -3667,7 +3215,7 @@
 
    </details>
 
-39. **Which one is true for a B + tree?** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
+37. **Which one is true for a B + tree?** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
    (a) Internal nodes store only actual data  
    (b) Leaf nodes store actual data  
    (c) Does not maintain sorted data  
@@ -3706,7 +3254,7 @@
 
    </details>
 
-40. **In an array-based implementation of a complete binary tree, what is the index of the left child of a node at index i (assuming zero-based indexing)?** *[49th Special BCS (Computer Science) nipu bhai mcq 835]*  
+38. **In an array-based implementation of a complete binary tree, what is the index of the left child of a node at index i (assuming zero-based indexing)?** *[49th Special BCS (Computer Science) nipu bhai mcq 835]*  
    (a) 2i  
    (b) 2i + 1  
    (c) i + 1  
@@ -3744,7 +3292,7 @@
 
    </details>
 
-## Data Structure Basics (28)
+## Data Structure Basics (26)
 
 1. **Which of the following is a non linear data structure?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
    (a) Array  
@@ -3780,35 +3328,7 @@
 
    </details>
 
-2. **Which data Structure is suitable to represent hierarchical relationship between elements?** *[NPCBL 2023 nipu bhai mcq 98], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
-   (a) Stack  
-   (b) Queue  
-   (c) List  
-   (d) Tree
-
-   answer: d — Tree  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Tree.** A tree has one root and parent–child links, so it naturally shows a hierarchy — one item above, several items below.
-
-   A **hierarchical relationship** is a "boss–subordinate" or "folder–subfolder" kind of link, where each item has one parent and can have many children. A **tree** is built exactly this way: the top node is the **root**, every other node has exactly one **parent**, a node can have many **children**, and nodes with no children are **leaves**. Real examples are a computer's folder structure, an organisation chart, the HTML DOM, and a family tree.
-
-   **Why the other options are wrong:**
-   - **(a) Stack** — a linear list where you add and remove only at the top (LIFO); no parent–child idea.
-   - **(b) Queue** — a linear list where you add at the rear and remove at the front (FIFO).
-   - **(c) List** — a simple sequence; each element has just one next element.
-
-   **Remember for the exam:**
-   - Hierarchy → **Tree**. Network / many-to-many links (roads, social network) → **Graph**.
-   - Undo / function calls / expression evaluation → **Stack**. Scheduling / BFS / printer jobs → **Queue**.
-   - A tree with n nodes has exactly n − 1 edges and no cycles.
-   - Database indexes use B-trees / B+ trees; dictionaries / autocomplete use a **trie**.
-
-   </details>
-
-3. **Which of the data structure is linear type?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
+2. **Which of the data structure is linear type?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
    a) Tree  
    b) Binary Tree  
    c) Queue  
@@ -3836,7 +3356,7 @@
 
    </details>
 
-4. **Array data structure এ কোন ধরনের data রাখা যায়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
+3. **Array data structure এ কোন ধরনের data রাখা যায়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
    A) various type data  
    B) Only pointer type data  
    C) Classes data  
@@ -3864,7 +3384,39 @@
 
    </details>
 
-5. **LIFO data structure কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 194 (ET: N/A)]*  
+4. **Array data structure এ কোন ধরনের data রাখা যায়?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 111]*  
+   (a) various type data  
+   (b) Only pointer type data  
+   (c) Same type many data  
+   (d) Classes data
+
+   answer: c — Same type many data  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Same type many data.** An array stores many values of one single data type in contiguous (side-by-side) memory locations.
+
+   An **array** is a fixed-size collection of **homogeneous** elements — "homogeneous" means all elements are of the same type, such as all `int` or all `char`. Because every element has the same size and they sit next to each other, the address of any element can be calculated directly from its index. That is why `A[i]` is reached in O(1) time.
+
+   ```c
+   int roll[4] = {11, 12, 13, 14};
+   ```
+
+   **Why the other options are wrong:**
+   - **(a) various type data** — grouping different types together is the job of a `struct` (structure) or class.
+   - **(b) Only pointer type data** — an array can hold pointers, but also int, float, char and so on.
+   - **(d) Classes data** — not a definition of an array; an array may hold objects, but always of one type.
+
+   **Remember for the exam:**
+   - Array: homogeneous, contiguous, fixed size (in C), index from 0.
+   - Structure: heterogeneous (mixed types).
+   - Address of `A[i]` = base address + i × size of one element.
+   - Access O(1); insertion or deletion in the middle O(n) because of shifting.
+
+   </details>
+
+5. **LIFO data structure কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 194 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 106], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 123], [BPSC Assistant Programmer 2020 nipu bhai mcq 123]*  
    A) Queue  
    B) Stack  
    C) File  
@@ -3900,44 +3452,7 @@
 
    </details>
 
-6. **Linked list এ ন্যূনতম দুইটি field থাকে। একটি হচ্ছে data field, তবে অন্যটি কি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)]*  
-   A) Pointer to char  
-   B) Node  
-   C) Pointer to node  
-   D) Null
-
-   answer: C — Pointer to node  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: C) Pointer to node.** Each linked-list node has a **data** field and a **link** field, and the link field is a pointer that holds the address of the next node.
-
-   A **linked list** is a chain of nodes that are not stored side by side in memory. To keep the chain together, every node remembers where the next node is. So a node of a singly linked list has two parts: the data it stores, and a pointer to the next node of the same type. The last node's pointer is `NULL`, which marks the end of the list.
-
-   ```c
-   struct Node {
-       int data;
-       struct Node *next;
-   };
-   ```
-
-   Here `next` is a "pointer to node" — a pointer to another `struct Node`.
-
-   **Why the other options are wrong:**
-   - **A) Pointer to char** — a char pointer cannot point to the next node; it points to a character.
-   - **B) Node** — a node cannot contain a whole node inside itself; it stores only the address of the next node.
-   - **D) Null** — NULL is just the *value* stored in the last node's pointer, not the name of the field.
-
-   **Remember for the exam:**
-   - Singly linked list node: data + next.
-   - Doubly linked list node: prev + data + next (three fields).
-   - Circular linked list: the last node points back to the first node instead of NULL.
-   - The first node is reached through a `head` pointer; access to the k-th node is O(n).
-
-   </details>
-
-7. **নিচের কোনটি একটি valid postfix expression?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 189 (ET: N/A)]*  
+6. **নিচের কোনটি একটি valid postfix expression?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 189 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 107], [BPSC Assistant Programmer 2020 nipu bhai mcq 123]*  
    A) a*b(c+d)  
    B) abc*+de-+  
    C) +ab  
@@ -3975,39 +3490,44 @@
 
    </details>
 
-8. **Array data structure এ কোন ধরনের data রাখা যায়?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 111]*  
-   (a) various type data  
-   (b) Only pointer type data  
-   (c) Same type many data  
-   (d) Classes data
+7. **Linked list এ ন্যূনতম দুইটি field থাকে। একটি হচ্ছে data field, তবে অন্যটি কি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 103]*  
+   A) Pointer to char  
+   B) Node  
+   C) Pointer to node  
+   D) Null
 
-   answer: c — Same type many data  
+   answer: C — Pointer to node  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (c) Same type many data.** An array stores many values of one single data type in contiguous (side-by-side) memory locations.
+   **Correct answer: C) Pointer to node.** Each linked-list node has a **data** field and a **link** field, and the link field is a pointer that holds the address of the next node.
 
-   An **array** is a fixed-size collection of **homogeneous** elements — "homogeneous" means all elements are of the same type, such as all `int` or all `char`. Because every element has the same size and they sit next to each other, the address of any element can be calculated directly from its index. That is why `A[i]` is reached in O(1) time.
+   A **linked list** is a chain of nodes that are not stored side by side in memory. To keep the chain together, every node remembers where the next node is. So a node of a singly linked list has two parts: the data it stores, and a pointer to the next node of the same type. The last node's pointer is `NULL`, which marks the end of the list.
 
    ```c
-   int roll[4] = {11, 12, 13, 14};
+   struct Node {
+       int data;
+       struct Node *next;
+   };
    ```
 
+   Here `next` is a "pointer to node" — a pointer to another `struct Node`.
+
    **Why the other options are wrong:**
-   - **(a) various type data** — grouping different types together is the job of a `struct` (structure) or class.
-   - **(b) Only pointer type data** — an array can hold pointers, but also int, float, char and so on.
-   - **(d) Classes data** — not a definition of an array; an array may hold objects, but always of one type.
+   - **A) Pointer to char** — a char pointer cannot point to the next node; it points to a character.
+   - **B) Node** — a node cannot contain a whole node inside itself; it stores only the address of the next node.
+   - **D) Null** — NULL is just the *value* stored in the last node's pointer, not the name of the field.
 
    **Remember for the exam:**
-   - Array: homogeneous, contiguous, fixed size (in C), index from 0.
-   - Structure: heterogeneous (mixed types).
-   - Address of `A[i]` = base address + i × size of one element.
-   - Access O(1); insertion or deletion in the middle O(n) because of shifting.
+   - Singly linked list node: data + next.
+   - Doubly linked list node: prev + data + next (three fields).
+   - Circular linked list: the last node points back to the first node instead of NULL.
+   - The first node is reached through a `head` pointer; access to the k-th node is O(n).
 
    </details>
 
-9. **নিচের কোনটি দিয়ে Graph represent করা যায়?** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)]*  
+8. **নিচের কোনটি দিয়ে Graph represent করা যায়?** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)]*  
    A) Queue  
    B) Stack  
    C) Adjacency list  
@@ -4042,7 +3562,7 @@
 
    </details>
 
-10. **The maximum number of binary trees that can be formed with three unlabeled nodes is-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
+9. **The maximum number of binary trees that can be formed with three unlabeled nodes is-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
    A) 1  
    B) 3  
    C) 5  
@@ -4091,7 +3611,7 @@
 
    </details>
 
-11. **Which of the following data structure is non-linear type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
+10. **Which of the following data structure is non-linear type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
    A) Strings  
    B) Lists  
    C) Stacks  
@@ -4123,7 +3643,7 @@
 
    </details>
 
-12. **Which data structure required evaluating a postfix expression is?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)]*  
+11. **Which data structure required evaluating a postfix expression is?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)]*  
    A) Queue  
    B) Stack  
    C) Link List  
@@ -4156,7 +3676,7 @@
 
    </details>
 
-13. **Which following data structure is linear type?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
+12. **Which following data structure is linear type?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
    A) Strings  
    B) Lists  
    C) Queue  
@@ -4186,80 +3706,7 @@
 
    </details>
 
-14. **An array contains the following letters, Color = {E, L, E, C, T, I, O, N}. The value of the variable, E=3, Color[E] points to which value?** *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)]*  
-   A) E  
-   B) C  
-   C) T  
-   D) 1
-
-   answer: B — C  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: B) C.** Array indexes start at 0, so `Color[3]` is the fourth element of {E, L, E, C, T, I, O, N}, which is **C**.
-
-   In C, C++, Java and most languages, the first element of an array is at index **0**. The variable `E` holds the value 3, so `Color[E]` means `Color[3]`.
-
-   | Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-   |---|---|---|---|---|---|---|---|---|
-   | Value | E | L | E | **C** | T | I | O | N |
-
-   ```c
-   char Color[] = {'E','L','E','C','T','I','O','N'};
-   int E = 3;
-   printf("%c", Color[E]);   /* prints C */
-   ```
-
-   Note: if a textbook used one-based indexing (first element at index 1), `Color[3]` would be E. The standard zero-based answer is C.
-
-   **Why the other options are wrong:**
-   - **A) E** — that is the letter at index 0 or 2 (or index 3 under one-based counting), not index 3 in zero-based counting.
-   - **C) T** — T is at index 4.
-   - **D) 1** — the array holds letters, not numbers; the value at an index is a letter.
-
-   **Remember for the exam:**
-   - An array of n elements has indexes 0 to n − 1.
-   - `A[i]` is the (i + 1)-th element.
-   - Address of `A[i]` = base address + i × size of one element.
-   - Accessing `A[n]` is out of bounds.
-
-   </details>
-
-15. **The term push and pop related to -** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)]*  
-   A) Array  
-   B) list  
-   C) stack  
-   D) all of this
-
-   answer: C — stack  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: C) stack.** Push and pop are the two basic operations of a stack: push adds an element on top, pop removes the top element.
-
-   A **stack** is a linear data structure that follows **LIFO** (Last In, First Out). All insertions and deletions happen at one end only, called the **top**.
-   - **push(x):** place x on the top of the stack.
-   - **pop():** remove and return the top element.
-   - **peek()/top():** look at the top element without removing it.
-   - **isEmpty():** check whether the stack is empty.
-
-   All of these take O(1) time.
-
-   **Why the other options are wrong:**
-   - **A) Array** — elements are accessed by index; its basic operations are read/write at an index, not push/pop. An array can be *used to build* a stack.
-   - **B) list** — lists talk about insert and delete at any position.
-   - **D) all of this** — push/pop are the defining terms of a stack only.
-
-   **Remember for the exam:**
-   - Stack → push / pop, LIFO. Queue → enqueue / dequeue, FIFO.
-   - Pop on an empty stack = **underflow**; push on a full stack = **overflow**.
-   - Stack uses: function calls and recursion, undo/redo, bracket matching, infix-to-postfix conversion, DFS.
-
-   </details>
-
-16. **The operation of processing each element in the list is known as-----** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024]*  
+13. **The operation of processing each element in the list is known as-----** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024]*  
    A) Sorting  
    B) Merging  
    C) Inserting  
@@ -4299,7 +3746,7 @@
 
    </details>
 
-17. **Which of the following data structure are index structures?** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024]*  
+14. **Which of the following data structure are index structures?** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024]*  
    A) linear array  
    B) link list  
    C) both a and b  
@@ -4332,7 +3779,7 @@
 
    </details>
 
-18. **Which one is less costly for insertion at a particular position?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
+15. **Which one is less costly for insertion at a particular position?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
    A) Array  
    B) Queue  
    C) Link List  
@@ -4374,7 +3821,7 @@
 
    </details>
 
-19. **Link List can be implemented by using?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 238 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1037]*  
+16. **Link List can be implemented by using?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 238 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1037]*  
    A) Array  
    B) Pointer  
    C) Both A and B  
@@ -4409,7 +3856,7 @@
 
    </details>
 
-20. **Which data structure is used for indexing?** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024]*  
+17. **Which data structure is used for indexing?** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024]*  
    A) Binary tree  
    B) B+ tree  
    C) Stack  
@@ -4442,7 +3889,80 @@
 
    </details>
 
-21. **Which of the following data structures is a linear type?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1037]*  
+18. **An array contains the following letters, Color = {E, L, E, C, T, I, O, N}. The value of the variable, E=3, Color[E] points to which value?** *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 74], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
+   A) E  
+   B) C  
+   C) T  
+   D) 1
+
+   answer: B — C  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) C.** Array indexes start at 0, so `Color[3]` is the fourth element of {E, L, E, C, T, I, O, N}, which is **C**.
+
+   In C, C++, Java and most languages, the first element of an array is at index **0**. The variable `E` holds the value 3, so `Color[E]` means `Color[3]`.
+
+   | Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+   |---|---|---|---|---|---|---|---|---|
+   | Value | E | L | E | **C** | T | I | O | N |
+
+   ```c
+   char Color[] = {'E','L','E','C','T','I','O','N'};
+   int E = 3;
+   printf("%c", Color[E]);   /* prints C */
+   ```
+
+   Note: if a textbook used one-based indexing (first element at index 1), `Color[3]` would be E. The standard zero-based answer is C.
+
+   **Why the other options are wrong:**
+   - **A) E** — that is the letter at index 0 or 2 (or index 3 under one-based counting), not index 3 in zero-based counting.
+   - **C) T** — T is at index 4.
+   - **D) 1** — the array holds letters, not numbers; the value at an index is a letter.
+
+   **Remember for the exam:**
+   - An array of n elements has indexes 0 to n − 1.
+   - `A[i]` is the (i + 1)-th element.
+   - Address of `A[i]` = base address + i × size of one element.
+   - Accessing `A[n]` is out of bounds.
+
+   </details>
+
+19. **The term push and pop related to -** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 124], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
+   A) Array  
+   B) list  
+   C) stack  
+   D) all of this
+
+   answer: C — stack  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) stack.** Push and pop are the two basic operations of a stack: push adds an element on top, pop removes the top element.
+
+   A **stack** is a linear data structure that follows **LIFO** (Last In, First Out). All insertions and deletions happen at one end only, called the **top**.
+   - **push(x):** place x on the top of the stack.
+   - **pop():** remove and return the top element.
+   - **peek()/top():** look at the top element without removing it.
+   - **isEmpty():** check whether the stack is empty.
+
+   All of these take O(1) time.
+
+   **Why the other options are wrong:**
+   - **A) Array** — elements are accessed by index; its basic operations are read/write at an index, not push/pop. An array can be *used to build* a stack.
+   - **B) list** — lists talk about insert and delete at any position.
+   - **D) all of this** — push/pop are the defining terms of a stack only.
+
+   **Remember for the exam:**
+   - Stack → push / pop, LIFO. Queue → enqueue / dequeue, FIFO.
+   - Pop on an empty stack = **underflow**; push on a full stack = **overflow**.
+   - Stack uses: function calls and recursion, undo/redo, bracket matching, infix-to-postfix conversion, DFS.
+
+   </details>
+
+20. **Which of the following data structures is a linear type?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1037]*  
    (a) Strings  
    (b) Lists  
    (c) Queues  
@@ -4475,7 +3995,7 @@
 
    </details>
 
-22. **The Term push and Pop is related to the** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
+21. **The Term push and Pop is related to the** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
    A) Array  
    B) Lists  
    C) Stacks  
@@ -4510,7 +4030,7 @@
 
    </details>
 
-23. **Which of the following data structure is non-linear type?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
+22. **Which of the following data structure is non-linear type?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
    A) String  
    B) Lists  
    C) Stacks  
@@ -4540,7 +4060,7 @@
 
    </details>
 
-24. **The operation of processing each element in the list is known as-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
+23. **The operation of processing each element in the list is known as-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
    A) Traversal  
    B) Merging  
    C) Inserting  
@@ -4576,41 +4096,7 @@
 
    </details>
 
-25. **Which is not linear?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 98]*  
-   (a) linked list  
-   (b) array  
-   (c) graph  
-   (d) None
-
-   answer: c — graph  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) graph.** A graph is a *non-linear* data structure, because its elements are not arranged one after another in a single line.
-
-   A **linear data structure** keeps its elements in a sequence. Every element has at most one element before it and one after it, so you can visit all of them in one straight pass. A **non-linear data structure** connects an element to many others, so the data spreads over several levels or forms a network. A **graph** is a set of *vertices* (points) joined by *edges* (links). One vertex can be linked to any number of other vertices, so there is no single "next" element.
-
-   ![Data structures divided into linear (array, stack, queue, linked list) and non-linear (graphs, trees)](images/data-structure-linear-vs-non-linear.png)
-   *Figure: Linear vs non-linear data structures. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-   - **(a) linked list** — nodes are joined one after another by pointers, so it is linear.
-   - **(b) array** — elements sit side by side in memory, so it is linear.
-   - **(d) None** — wrong, because graph is non-linear.
-
-   **Remember for the exam**
-
-   | Linear | Non-linear |
-   |---|---|
-   | Array, Stack, Queue, Linked List | Tree, Graph (also Heap, Trie — they are trees) |
-   | Single level | Many levels / network |
-   | Visited in one pass | Needs special traversal (BFS, DFS, inorder ...) |
-   | Easier to implement | Harder to implement |
-
-   </details>
-
-26. **Which is not linear?** *[Bangladesh Bank Assistant Programmer 2016 compact it 246 (ET: N/A)], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1046]*  
+24. **Which is not linear?** *[Bangladesh Bank Assistant Programmer 2016 compact it 246 (ET: N/A)], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1046], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 98]*  
    A) Linked list  
    B) array  
    C) graph  
@@ -4638,7 +4124,7 @@
 
    </details>
 
-27. **To represent hierarchical relationship between element, which data Structure is suitable?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
+25. **To represent hierarchical relationship between element, which data Structure is suitable?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
    A) Desuetude  
    B) Priority  
    C) Tree  
@@ -4669,7 +4155,7 @@
 
    </details>
 
-28. **When a new data is inserted into a data structure, but there is no available space; this situation is usually called ---** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
+26. **When a new data is inserted into a data structure, but there is no available space; this situation is usually called ---** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
    A) underflow  
    B) overflow  
    C) houseful  
@@ -4701,9 +4187,9 @@
 
    </details>
 
-## Linked List (16)
+## Linked List (13)
 
-1. **What is the term commonly used for inserting a new node at the beginning of a singly linked list?** *[Officer (IT) 2026 nipu bhai mcq 103], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 803]*  
+1. **What is the term commonly used for inserting a new node at the beginning of a singly linked list?** *[Officer (IT) 2026 nipu bhai mcq 103], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 803], [Officer (IT) 2026 nipu bhai mcq 122], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    (a) O(1)  
    (b) O(log n)  
    (c) O(n)  
@@ -4745,34 +4231,7 @@
 
    </details>
 
-2. **What is the time complexity used for inserting a new node at the beginning of a singly linked list?** *[Officer (IT) 2026 nipu bhai mcq 122], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
-   (a) O(1)  
-   (b) O(log n)  
-   (c) O(n)  
-   (d) O(n²)
-
-   answer: a — O(1)  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) O(1).** Adding a node at the start of a singly linked list changes only the new node's `next` pointer and the `head` pointer, so it takes constant time.
-
-   In a singly linked list, `head` always points to the first node. To insert at the front, we make the new node point to the current first node, and then move `head` to the new node. These are two fixed steps. They do not depend on how many nodes the list has, so the time is **O(1)** (*constant time*). This is one big advantage of a linked list over an array: inserting at the front of an array needs every element shifted one place right, which is O(n).
-
-   Why the other options are wrong:
-   - **(b) O(log n)** — no halving of the data happens here.
-   - **(c) O(n)** — this is for inserting at the end without a tail pointer, or at the front of an *array*.
-   - **(d) O(n²)** — no nested loop is involved.
-
-   **Remember for the exam**
-   - Linked list: insert/delete at the **front** = O(1); **search** = O(n); **access k-th element** = O(n).
-   - Array: access by index = O(1); insert/delete at the front = O(n) (shifting).
-   - A **stack** built on a linked list pushes and pops at the head, so both are O(1).
-
-   </details>
-
-3. **What is the worst case time complexity of inserting n elements into an empty linked list, if the linked list needs to be maintained in sorted order?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 885]*  
+2. **What is the worst case time complexity of inserting n elements into an empty linked list, if the linked list needs to be maintained in sorted order?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 885]*  
    (a) \Theta(n)  
    (b) \Theta(n \log n)  
    (c) \Theta(n^2)  
@@ -4810,7 +4269,7 @@
 
    </details>
 
-4. **In the worst case, the number of comparisons needed to search a singly linked list of length n for a given element is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 900], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 506 (ET: ANZA)]*  
+3. **In the worst case, the number of comparisons needed to search a singly linked list of length n for a given element is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 900], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 506 (ET: ANZA)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 122]*  
    (a) \log(2*n)  
    (b) \frac{n}{2}  
    (c) n  
@@ -4842,49 +4301,7 @@
 
    </details>
 
-5. **In a doubly linked list, the number of pointers affected for an insertion operation will be-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)]*  
-   (A) 5  
-   (B) 0  
-   (C) 1  
-   (D) None of these
-
-   answer: D — None of these  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (D) None of these.** Inserting a node in the middle of a doubly linked list changes **4** pointers, and 4 is not among the printed numbers.
-
-   A **doubly linked list** is a list where every node has two pointers: `prev` (to the node before) and `next` (to the node after). Suppose we insert a new node N between node A and node B:
-
-   ```c
-   N->prev = A;      /* pointer 1 */
-   N->next = B;      /* pointer 2 */
-   A->next = N;      /* pointer 3 */
-   B->prev = N;      /* pointer 4 */
-   ```
-
-   So 4 pointers are affected. At the very beginning or end of the list, one neighbour is missing, so 3 pointer fields are set (plus `head` or `tail` is moved). In every case the count is never 5, 0 or 1.
-
-   ![Node 3 inserted between nodes 2 and 4; prev and next links redrawn on both sides](images/c-programming-doubly-linked-list-insert-after-node.webp)
-   *Figure: Insertion after a given node in a doubly linked list. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-   - **(A) 5** — there are only two neighbours and two pointers in the new node, so at most 4 links change.
-   - **(B) 0** — a new node must be linked in, so some pointers always change.
-   - **(C) 1** — one pointer is not enough; both directions must be fixed.
-
-   **Remember for the exam**
-
-   | Insertion | Singly linked list | Doubly linked list |
-   |---|---|---|
-   | In the middle | 2 pointers | 4 pointers |
-   | At the beginning | 2 (new `next` + head) | 3 + head |
-   | Deletion in the middle | 1 pointer | 2 pointers |
-
-   </details>
-
-6. **The time required to search an element in a linked list of length n is-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 347 (ET: ANZA)]*  
+4. **The time required to search an element in a linked list of length n is-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 347 (ET: ANZA)]*  
    (A) O (log n)  
    (B) O (n)  
    (C) O (1)  
@@ -4915,7 +4332,7 @@
 
    </details>
 
-7. **The minimum number of fields with each node of doubly linked list is** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 348 (ET: ANZA)]*  
+5. **The minimum number of fields with each node of doubly linked list is** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 348 (ET: ANZA)]*  
    (A) 1  
    (B) 2  
    (C) 3  
@@ -4957,7 +4374,7 @@
 
    </details>
 
-8. **Let P be a singly linked list. Let Q be the pointer to an intermediate node x in the list. What is the worst-case time complexity of the best known algorithm to delete the node Q from the list?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [nipu bhai mcq 104], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 347 (ET: ANZA)]*  
+6. **Let P be a singly linked list. Let Q be the pointer to an intermediate node x in the list. What is the worst-case time complexity of the best known algorithm to delete the node Q from the list?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [nipu bhai mcq 104], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 347 (ET: ANZA)]*  
    (A) O(n)  
    (B) O(log2 n)  
    (C) O(logn)  
@@ -4998,33 +4415,49 @@
 
    </details>
 
-9. **In the worst case, the number of comparisons needed to search a singly linked list of length n for a given element is —** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 122]*  
-   (a) log(2\*n)  
-   (b) n/2  
-   (c) n  
-   (d) log(2\*n) − 1
+7. **In a doubly linked list, the number of pointers affected for an insertion operation will be-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 347 (ET: ANZA)]*  
+   (A) 5  
+   (B) 0  
+   (C) 1  
+   (D) None of these
 
-   answer: c — n  
+   answer: D — None of these  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (c) n.** Searching a singly linked list is a linear search from the head, so the worst case compares all n nodes.
+   **Correct answer: (D) None of these.** Inserting a node in the middle of a doubly linked list changes **4** pointers, and 4 is not among the printed numbers.
 
-   A singly linked list gives no shortcut to the middle element. You compare the first node, follow its `next` pointer, compare the second node, and continue. The worst case is when the wanted element is the last node or is not present. Then each of the n nodes is compared exactly once, so the number of comparisons is **n**.
+   A **doubly linked list** is a list where every node has two pointers: `prev` (to the node before) and `next` (to the node after). Suppose we insert a new node N between node A and node B:
+
+   ```c
+   N->prev = A;      /* pointer 1 */
+   N->next = B;      /* pointer 2 */
+   A->next = N;      /* pointer 3 */
+   B->prev = N;      /* pointer 4 */
+   ```
+
+   So 4 pointers are affected. At the very beginning or end of the list, one neighbour is missing, so 3 pointer fields are set (plus `head` or `tail` is moved). In every case the count is never 5, 0 or 1.
+
+   ![Node 3 inserted between nodes 2 and 4; prev and next links redrawn on both sides](images/c-programming-doubly-linked-list-insert-after-node.webp)
+   *Figure: Insertion after a given node in a doubly linked list. Source: GeeksforGeeks.*
 
    Why the other options are wrong:
-   - **(a) log(2n)** and **(d) log(2n) − 1** — logarithmic counts come from binary search, which needs direct access to the middle element. A linked list cannot do that cheaply.
-   - **(b) n/2** — this is about the *average* when the element is present, not the worst case.
+   - **(A) 5** — there are only two neighbours and two pointers in the new node, so at most 4 links change.
+   - **(B) 0** — a new node must be linked in, so some pointers always change.
+   - **(C) 1** — one pointer is not enough; both directions must be fixed.
 
    **Remember for the exam**
-   - Worst case of linear search: n comparisons. Best case: 1 comparison (key at the head).
-   - Average for a successful linear search: (n + 1)/2 comparisons.
-   - Binary search on a sorted array: worst case about log₂ n comparisons, but it does not work efficiently on a linked list.
+
+   | Insertion | Singly linked list | Doubly linked list |
+   |---|---|---|
+   | In the middle | 2 pointers | 4 pointers |
+   | At the beginning | 2 (new `next` + head) | 3 + head |
+   | Deletion in the middle | 1 pointer | 2 pointers |
 
    </details>
 
-10. **Suppose you want to insert n elements into an empty linked list while maintaining the sorted order. What is the worst-case time complexity?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)]*  
+8. **Suppose you want to insert n elements into an empty linked list while maintaining the sorted order. What is the worst-case time complexity?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)]*  
    a. \theta(n)  
    b. \theta(n\log n)  
    c. \theta(1)  
@@ -5062,7 +4495,7 @@
 
    </details>
 
-11. **Suppose you want to insert n elements into an empty linked list while maintaining the sorted order. What is the worst-case time?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 945]*  
+9. **Suppose you want to insert n elements into an empty linked list while maintaining the sorted order. What is the worst-case time?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 945]*  
    (a) O(n)  
    (b) O(n log n)  
    (c) O(1)  
@@ -5100,7 +4533,7 @@
 
    </details>
 
-12. **What does following function do for a given Linked List with first node as head?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 946]*
+10. **What does following function do for a given Linked List with first node as head?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 946]*
    ```c
    void fun1(struct node* head) {
    if (head == NULL)
@@ -5140,40 +4573,7 @@
 
    </details>
 
-13. **Linked list এর ন্যূনতম দুইটি field থাকে একটি হচ্ছে data field,তবে অন্যটি কি?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 103]*  
-   (a) Pointer to char  
-   (b) Node  
-   (c) Pointer  
-   (d) node
-
-   answer: c — Pointer  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Pointer.** Every linked list node has at least two fields: a **data field** that stores the value and a **pointer field** (the *link*) that stores the address of the next node.
-
-   A *linked list* is a chain of separate memory blocks called *nodes*. Since the nodes are not stored side by side like an array, each node must remember where the next node is. That address is kept in a **pointer**, often named `next`. The last node's pointer is `NULL`, which marks the end of the list.
-
-   ```c
-   struct node {
-       int data;            /* data field */
-       struct node *next;   /* pointer (link) field */
-   };
-   ```
-
-   Why the other options are wrong:
-   - **(a) Pointer to char** — the link must point to the next *node*, not to a character.
-   - **(b) Node** and **(d) node** — the whole structure is the node; a node is not a field inside itself. (These two options are the same word printed twice.)
-
-   **Remember for the exam**
-   - Singly linked node: data + next (2 fields). Doubly linked node: prev + data + next (3 fields).
-   - The first node is pointed to by `head`; the last node's `next` is `NULL`.
-   - In a circular linked list, the last node's `next` points back to the first node.
-
-   </details>
-
-14. **Suppose you want to insert n elements into an empty linked list while maintaining sorted order. What is the worst-case complexity?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 994]*  
+11. **Suppose you want to insert n elements into an empty linked list while maintaining sorted order. What is the worst-case complexity?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 994]*  
    (a) Θ(n)  
    (b) Θ(n log n)  
    (c) Θ(1)  
@@ -5209,7 +4609,7 @@
 
    </details>
 
-15. **Link list can be implement using?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*  
+12. **Link list can be implement using?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*  
    A) Array  
    B) Pointers  
    C) Both A & B  
@@ -5245,7 +4645,7 @@
 
    </details>
 
-16. **What is the time complexity to count the number of elements in the linked list?** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1020]*  
+13. **What is the time complexity to count the number of elements in the linked list?** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1020]*  
    A) O(1)  
    B) O(n)  
    C) O(\log n)  
@@ -5280,7 +4680,7 @@
 
    </details>
 
-## Data Structures & Algorithms (11)
+## Data Structures & Algorithms (8)
 
 1. **When sorting an array using randomized quicksort (pivot chosen randomly), what are the average-case and worst-case time complexities? [ যখন একটি অ্যারে randomized quicksort ব্যবহার করে sort করা হয় (pivot র‍্যান্ডমভাবে নির্বাচন করা হয়), তখন এর average-case এবং worst-case time complexity কী হবে?]** *[Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 216]*  
    (a) O(n \\log n), O(n)  
@@ -5350,146 +4750,7 @@
 
    </details>
 
-3. **The minimum number of stacks needed to implement a queue is—[ একটি কিউ (Queue) ইমপ্লিমেন্ট করার জন্য সর্বনিম্ন কয়টি স্ট্যাক (Stack) প্রয়োজন? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 506 (ET: ANZA)]*  
-   (a) 1  
-   (b) 2  
-   (c) 3  
-   (d) 4
-
-   answer: b — 2  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 2.** A queue removes the *oldest* item first (FIFO), but a stack removes the *newest* item first (LIFO). Passing the items through a second stack reverses their order, which turns LIFO into FIFO.
-
-   Call the stacks S1 and S2.
-
-   - **Enqueue (add) x:** push x onto S1.
-   - **Dequeue (remove):** if S2 is empty, pop every item from S1 and push it onto S2. Now the oldest item is on top of S2. Pop it from S2.
-
-   Example: enqueue 1, 2, 3 → S1 = [1, 2, 3] (3 on top). Dequeue → move all to S2 = [3, 2, 1] (1 on top) → pop gives **1**, the first item that came in. That is correct queue behaviour.
-
-   Each item is moved from S1 to S2 at most once, so enqueue is O(1) and dequeue is O(1) on average (*amortized*), though a single dequeue can take O(n) when the transfer happens.
-
-   Why the other options are wrong:
-   - **(a) 1** — one plain stack alone cannot give FIFO order. (A single stack plus *recursion* can, but recursion secretly uses the function-call stack as the second stack.)
-   - **(c) 3** and **(d) 4** — more stacks work but are not needed; the question asks for the minimum.
-
-   **Remember for the exam**
-
-   | Implement | Minimum needed |
-   |---|---|
-   | Queue using stacks | 2 stacks |
-   | Stack using queues | 2 queues (or 1 queue with rotation) |
-   | Priority queue | heap (best choice) |
-
-   - Method "costly enqueue": enqueue O(n), dequeue O(1). Method "costly dequeue": enqueue O(1), dequeue amortized O(1).
-
-   </details>
-
-4. **Suppose you are given a binary tree with 11 nodes, such that each node has exactly either zero or two children. The maximum height of the tree will be—[ ১১টি নোড বিশিষ্ট একটি বাইনারি ট্রিতে প্রতিটি নোডের হয় ০ অথবা ২টি চাইল্ড আছে। এই ট্রির সর্বোচ্চ উচ্চতা (Height) কত হবে? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 507 (ET: ANZA)]*  
-   (a) 2  
-   (b) 3  
-   (c) 4  
-   (d) 5
-
-   answer: d — 5  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 5.** A binary tree where every node has 0 or 2 children is a **full binary tree**. With 11 nodes it has 5 internal nodes, and the tallest shape puts one internal node on each level, giving height 5.
-
-   A **full binary tree** (also called a *proper* or *strict* binary tree) is one where each node has either no child (a *leaf*) or exactly two children (an *internal node*). For such a tree, if I is the number of internal nodes:
-
-   - leaves L = I + 1
-   - total nodes n = 2I + 1
-
-   So for n = 11: I = (11 − 1)/2 = **5** internal nodes and L = 6 leaves.
-
-   To make the tree as **tall** as possible, at every level let one child be a leaf and the other child be the next internal node, like a long chain:
-
-   | Level | Nodes on this level |
-   |---|---|
-   | 0 | root (internal) |
-   | 1 | 1 internal + 1 leaf |
-   | 2 | 1 internal + 1 leaf |
-   | 3 | 1 internal + 1 leaf |
-   | 4 | 1 internal + 1 leaf |
-   | 5 | 2 leaves |
-
-   Total = 1 + 2 + 2 + 2 + 2 + 2 = 11 nodes. The longest root-to-leaf path has **5 edges**, so the height is 5. In general, the maximum height of a full binary tree with n nodes is (n − 1)/2.
-
-   ![A full binary tree: every node has either zero or two children](images/data-structure-full-binary-tree.webp)
-   *Figure: A full binary tree; the left side keeps growing while the right child is a leaf. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-   - **(a) 2** — too small; even a perfect tree of height 2 holds only 7 nodes.
-   - **(b) 3** — this is the *minimum* height (a nearly perfect tree), not the maximum.
-   - **(c) 4** — a full binary tree with height 4 in the chain shape uses only 2(4) + 1 = 9 nodes; with 11 nodes the chain reaches height 5, so 4 is not the maximum.
-
-   Height here is counted in edges (a single root has height 0). If height were counted in nodes, the answer would be 6, which is not offered.
-
-   **Remember for the exam**
-   - Full binary tree: L = I + 1, n = 2I + 1, max height = (n − 1)/2.
-   - Any binary tree of height h (edges) has at most 2^(h+1) − 1 nodes.
-   - Minimum height for n nodes = ⌈log₂(n + 1)⌉ − 1.
-
-   </details>
-
-5. **The following method, which is intended to find the maximum element of the integer array, is incorrect.[ অ্যারের সর্বোচ্চ মান খুঁজে বের করার নিচের মেথডটি ভুল কেন? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 511-512 (ET: ANZA)]*  
-    ```java
-    public int max(int[] a) {
-        int max = 0;
-        for(int i = 0; i < a.length; i++) {
-            if(a[i] > max)
-                max = a[i];
-        }
-        return max;
-    }
-    ```
-    (a) It fails whenever the array contains a 0
-    (b) It fails whenever the array contains a negative number
-    (c) It fails whenever the array contains only negative numbers
-    (d) It fails whenever the first element of the array is the largest
-
-   answer: c — It fails whenever the array contains only negative numbers  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) It fails whenever the array contains only negative numbers.** The variable `max` starts at 0. If every element is negative, no element is ever greater than 0, so the method wrongly returns 0, a value that is not even in the array.
-
-   Trace it with `a = {-3, -7, -1}`:
-
-   - `max = 0`
-   - `-3 > 0`? No. `-7 > 0`? No. `-1 > 0`? No.
-   - returns **0** — but the real maximum is −1.
-
-   Now with a mix, `a = {-4, 9, -2}`: `9 > 0`, so `max` becomes 9, and the answer is correct. So a negative number alone does not break it; only an all-negative array does. (We ran the method in Java: `{-3,-7,-1}` gave 0, `{-4,9,-2}` gave 9, `{5,0,2}` gave 5, `{9,3,1}` gave 9.)
-
-   The fix is to start from the first element instead of a guessed value:
-
-   ```java
-   int max = a[0];
-   for (int i = 1; i < a.length; i++)
-       if (a[i] > max) max = a[i];
-   ```
-
-   Why the other options are wrong:
-   - **(a) contains a 0** — a 0 is never greater than 0, and any positive value still wins, so the result is right.
-   - **(b) contains a negative number** — not *whenever*: if at least one element is positive (or 0), the result is right.
-   - **(d) first element is the largest** — if it is positive, it replaces 0 in the first step and stays; the answer is right.
-
-   **Remember for the exam**
-   - Always start a max/min search from `a[0]` (or `Integer.MIN_VALUE` / `Integer.MAX_VALUE`), never from 0.
-   - Finding the max of n elements needs n − 1 comparisons and O(n) time.
-   - Finding both max and min together needs only about 3n/2 comparisons (compare in pairs).
-
-   </details>
-
-6. **BIDS published many Monographs every year. Now write an algorithm to sort them.** *[Bangladesh Institute of Development Studies (BIDS) Programmer 06.07.2024 bitbox it book 485 (ET: BUET)]*
+3. **BIDS published many Monographs every year. Now write an algorithm to sort them.** *[Bangladesh Institute of Development Studies (BIDS) Programmer 06.07.2024 bitbox it book 485 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -5539,7 +4800,7 @@
 
    </details>
 
-7. **a) একটি Stack এ 1, 2, 2, 3, 3, 3 push করা হলো। এরপর পর পর দুইবার pop করা হলো। এর পর আবারো pop করা হলে কোন সংখ্যা বের হবে।** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 449 (ET: BUET)]*
+4. **a) একটি Stack এ 1, 2, 2, 3, 3, 3 push করা হলো। এরপর পর পর দুইবার pop করা হলো। এর পর আবারো pop করা হলে কোন সংখ্যা বের হবে।** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 449 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -5565,7 +4826,7 @@
 
    </details>
 
-8. **b) মনে কর একটি Sorted array রয়েছে। সেখান থেকে একটি সংখ্যা খুঁজে বের করতে হবে যা minimum সময় নিবে তখন তুমি কোন সার্চিং Algorithm ব্যবহার করবে?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 449 (ET: BUET)]*
+5. **b) মনে কর একটি Sorted array রয়েছে। সেখান থেকে একটি সংখ্যা খুঁজে বের করতে হবে যা minimum সময় নিবে তখন তুমি কোন সার্চিং Algorithm ব্যবহার করবে?** *[Titas Gas Sub-Assistant Engineer 24.05.2024 compact it 449 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -5606,7 +4867,7 @@
 
    </details>
 
-9. **How can you multiply two square 16\*16 matrices on a computer processor that can only handle 8\*8 matrix multiplications? Write an algorithm for this problem?** *[BGDCL (Bakhrabad Gas) Assistant Engineer 15.03.2024 bitbox it book 380 (ET: BUET)]*
+6. **How can you multiply two square 16\*16 matrices on a computer processor that can only handle 8\*8 matrix multiplications? Write an algorithm for this problem?** *[BGDCL (Bakhrabad Gas) Assistant Engineer 15.03.2024 bitbox it book 380 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -5652,7 +4913,7 @@
 
    </details>
 
-10. **How can a binary tree be represented using an array, and how are the positions of the left and right children determined based on the index of the parent node?** *[BGDCL (Bakhrabad Gas) Assistant Engineer 15.03.2024 bitbox it book 381 (ET: BUET)]*
+7. **How can a binary tree be represented using an array, and how are the positions of the left and right children determined based on the index of the parent node?** *[BGDCL (Bakhrabad Gas) Assistant Engineer 15.03.2024 bitbox it book 381 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -5682,7 +4943,7 @@
 
    </details>
 
-11. **Which data structure follows FIFO (First In First Out) principle? [ কোন ডেটা স্ট্রাকচার FIFO (First In First Out) নীতি মেনে চলে? ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 349 (ET: ANZA)]*  
+8. **Which data structure follows FIFO (First In First Out) principle? [ কোন ডেটা স্ট্রাকচার FIFO (First In First Out) নীতি মেনে চলে? ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 349 (ET: ANZA)]*  
    (A) Stack  
    (B) Queue  
    (C) Tree  
@@ -6009,7 +5270,7 @@
 
    </details>
 
-## Priority Queue & Heap (6)
+## Priority Queue & Heap (5)
 
 1. **Which data structure is most suitable for implementing a priority queue efficiently?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 777]*  
    (a) Heap  
@@ -6151,45 +5412,7 @@
 
    </details>
 
-5. **Max-Heap data structure এর সবচেয়ে বড় নম্বরটি কোথায় থাকে?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 118]*  
-   (a) Leaf  
-   (b) Internal node  
-   (c) Root  
-   (d) Outside
-
-   answer: c — Root  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Root.** In a max-heap every parent is greater than or equal to its children, so the largest value always ends up at the root.
-
-   A *max-heap* is a *complete binary tree* (all levels full except possibly the last, which is filled from the left) that obeys the *max-heap property*: the value of each node is ≥ the values of its children. Follow any path from a leaf up to the top: the values never decrease. So the top node, the *root*, holds the biggest value in the whole heap. That is why reading the maximum of a max-heap takes only O(1) time.
-
-   ![Three valid max-heaps, each with the largest value 8 at the root](images/data-structure-valid-max-heaps.webp)
-   *Figure: In every valid max-heap the largest key (8) is at the root. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-   - **(a) Leaf:** leaves hold the smaller values in a max-heap; in a **min**-heap the largest value is in one of the leaves.
-   - **(b) Internal node:** an internal node (other than the root) always has a parent that is at least as large.
-   - **(d) Outside:** every element of a heap is stored inside the tree (or its array).
-
-   **Remember for the exam**
-
-   | | Max-heap | Min-heap |
-   |---|---|---|
-   | Root holds | Largest | Smallest |
-   | Rule | Parent ≥ children | Parent ≤ children |
-   | Largest element | Root | Some leaf |
-   | Used in | Heap sort (ascending), max-priority queue | Dijkstra, Prim, min-priority queue |
-
-   - Root of a heap is at index 0 (or 1 in 1-based arrays).
-   - Extract-max: O(log n); find-max: O(1); build-heap: O(n).
-   - A heap is **not** a binary search tree.
-
-   </details>
-
-6. **For a n-element min-Heap:** *[49th Special BCS (Computer Science) nipu bhai mcq 828]*  
+5. **For a n-element min-Heap:** *[49th Special BCS (Computer Science) nipu bhai mcq 828]*  
    (a) The smallest element can be found anywhere in the heap  
    (b) It is a type of binary search tree  
    (c) Accessing an arbitrary element is an O(n) operation  

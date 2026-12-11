@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 143 questions
+**Table of Contents** — 8 subtopics · 138 questions
 
-- [Number Systems & Binary Arithmetic (74)](#number-systems--binary-arithmetic-74)
+- [Number Systems & Binary Arithmetic (71)](#number-systems--binary-arithmetic-71)
 - [Logic Gates & Universal Gates (24)](#logic-gates--universal-gates-24)
-- [Boolean Algebra & Simplification (16)](#boolean-algebra--simplification-16)
+- [Boolean Algebra & Simplification (15)](#boolean-algebra--simplification-15)
 - [Sequential Circuits (Flip-Flops) (13)](#sequential-circuits-flip-flops-13)
 - [Combinational Circuits (MUX, Decoder) (7)](#combinational-circuits-mux-decoder-7)
-- [Digital Logic & Number Systems (4)](#digital-logic--number-systems-4)
+- [Digital Logic & Number Systems (3)](#digital-logic--number-systems-3)
 - [Adders & Arithmetic Circuits (3)](#adders--arithmetic-circuits-3)
 - [Binary Codes (BCD, Gray, Excess-3) (2)](#binary-codes-bcd-gray-excess-3-2)
 
@@ -14,7 +14,7 @@
 
 ---
 
-## Number Systems & Binary Arithmetic (74)
+## Number Systems & Binary Arithmetic (71)
 
 1. **Convert binary 110101 to decimal.** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) 43  
@@ -891,7 +891,7 @@
 
    </details>
 
-23. **What is the result of the binary sum 10101+1011?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 900]*  
+23. **What is the result of the binary sum 10101+1011?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 900], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 505 (ET: ANZA)]*  
    (a) 10000  
    (b) 101010  
    (c) 100000  
@@ -972,44 +972,7 @@
 
    </details>
 
-25. **A computer system needs to store 100 different symbols. In this case, how many bits of data is required for each symbol?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
-   a) 4  
-   b) 5  
-   c) 6  
-   d) 7
-
-   answer: d — 7  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: d) 7.** n bits can make $2^n$ different patterns. $2^6 = 64$ is too few for 100 symbols, but $2^7 = 128$ is enough, so each symbol needs 7 bits.
-
-   Every symbol needs its own unique bit pattern (its *code*). With n bits you get $2^n$ patterns. So find the smallest n with $2^n \ge 100$:
-
-   | Bits (n) | Patterns ($2^n$) | Enough for 100? |
-   |---|---|---|
-   | 4 | 16 | No |
-   | 5 | 32 | No |
-   | 6 | 64 | No |
-   | 7 | 128 | Yes |
-
-   In formula form: $n = \lceil \log_2 100 \rceil = \lceil 6.64 \rceil = 7$.
-
-   **Why the other options are wrong**
-   - a) 4 bits → only 16 symbols.
-   - b) 5 bits → only 32 symbols.
-   - c) 6 bits → only 64 symbols.
-
-   **Remember for the exam**
-   - Bits needed for N symbols = $\lceil \log_2 N \rceil$.
-   - 7-bit ASCII has 128 codes; extended ASCII (8 bits) has 256.
-   - Unicode uses 8, 16 or 32-bit units (UTF-8, UTF-16, UTF-32).
-   - A decoder with n inputs has $2^n$ outputs — the same counting rule.
-
-   </details>
-
-26. **(1111111101)_2 = (?)_{10}** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
+25. **(1111111101)_2 = (?)_{10}** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) 1511  
    (b) 1510  
    (c) 1500  
@@ -1043,7 +1006,7 @@
 
    </details>
 
-27. **Find out 2's complement value of 11100101.** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
+26. **Find out 2's complement value of 11100101.** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) 00011011  
    (b) 00011111  
    (c) 0011001  
@@ -1080,7 +1043,7 @@
 
    </details>
 
-28. **(2023)_{10} = (?)_{16}** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+27. **(2023)_{10} = (?)_{16}** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    (a) 7E0  
    (b) 7D0  
    (c) 8E0  
@@ -1114,6 +1077,43 @@
    - A = 10, B = 11, C = 12, D = 13, E = 14, F = 15.
    - An odd decimal number always ends in an odd hex digit (1, 3, 5, 7, 9, B, D, F) — this alone rules out (a), (b) and (c) here.
    - $7E7_{16}$ = 0111 1110 0111 in binary.
+
+   </details>
+
+28. **A computer system needs to store 100 different symbols. In this case, how many bits of data is required for each symbol?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 73], [nipu bhai mcq clouditorg exam]*  
+   a) 4  
+   b) 5  
+   c) 6  
+   d) 7
+
+   answer: d — 7  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d) 7.** n bits can make $2^n$ different patterns. $2^6 = 64$ is too few for 100 symbols, but $2^7 = 128$ is enough, so each symbol needs 7 bits.
+
+   Every symbol needs its own unique bit pattern (its *code*). With n bits you get $2^n$ patterns. So find the smallest n with $2^n \ge 100$:
+
+   | Bits (n) | Patterns ($2^n$) | Enough for 100? |
+   |---|---|---|
+   | 4 | 16 | No |
+   | 5 | 32 | No |
+   | 6 | 64 | No |
+   | 7 | 128 | Yes |
+
+   In formula form: $n = \lceil \log_2 100 \rceil = \lceil 6.64 \rceil = 7$.
+
+   **Why the other options are wrong**
+   - a) 4 bits → only 16 symbols.
+   - b) 5 bits → only 32 symbols.
+   - c) 6 bits → only 64 symbols.
+
+   **Remember for the exam**
+   - Bits needed for N symbols = $\lceil \log_2 N \rceil$.
+   - 7-bit ASCII has 128 codes; extended ASCII (8 bits) has 256.
+   - Unicode uses 8, 16 or 32-bit units (UTF-8, UTF-16, UTF-32).
+   - A decoder with n inputs has $2^n$ outputs — the same counting rule.
 
    </details>
 
@@ -1156,46 +1156,7 @@
 
    </details>
 
-30. **If a processor has 8-bit register, what is the value of (11111111)_2 represented in 2's complement form-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)]*  
-   (ক) 255  
-   (খ) -1  
-   (গ) 256  
-   (ঘ) 0
-
-   answer: খ — -1  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) −1.** In 8-bit 2's complement, 1111 1111 is −1: its MSB is 1 (negative), and its 2's complement is 0000 0001 = 1.
-
-   In *2's complement*, the MSB carries a negative weight ($-2^7 = -128$) and the other bits are positive. So:
-
-   $1111\,1111 = -128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = -1$
-
-   Another way: invert the bits (0000 0000) and add 1 (0000 0001 = 1). The original was negative, so the value is −1.
-
-   You can also see why: add 1 to 1111 1111 and you get 1 0000 0000. The 9th bit is dropped in an 8-bit register, leaving 0. A number that gives 0 when 1 is added must be −1.
-
-   **Why the other options are wrong**
-   - (ক) 255 is the value only when the byte is read as *unsigned*, not as 2's complement.
-   - (গ) 256 cannot fit in 8 bits at all.
-   - (ঘ) 0 is 0000 0000; 2's complement has only one zero.
-
-   **Remember for the exam**
-
-   | 8-bit pattern | Unsigned | 2's complement |
-   |---|---|---|
-   | 0000 0000 | 0 | 0 |
-   | 0111 1111 | 127 | +127 |
-   | 1000 0000 | 128 | −128 |
-   | 1111 1111 | 255 | −1 |
-
-   - In 1's complement, 1111 1111 is −0; in sign-magnitude it is −127.
-
-   </details>
-
-31. **নিম্নের কোন লজিক অপারেশনটি সঠিক?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+30. **নিম্নের কোন লজিক অপারেশনটি সঠিক?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) A+A = 1  
    (খ) AA = 0  
    (গ) A+1 = 1  
@@ -1238,7 +1199,7 @@
 
    </details>
 
-32. **বিসিডি কোডে বিট সংখ্যা কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+31. **বিসিডি কোডে বিট সংখ্যা কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) 1  
    (খ) 2  
    (গ) 8  
@@ -1277,7 +1238,7 @@
 
    </details>
 
-33. **বাইনারি পদ্ধতির যোগে 1+1+1 = কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+32. **বাইনারি পদ্ধতির যোগে 1+1+1 = কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) 10  
    (খ) 11  
    (গ) 101  
@@ -1317,7 +1278,7 @@
 
    </details>
 
-34. **bit এর সংখ্যার বিচারে নিচের কোন ক্রমটি সঠিক?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+33. **bit এর সংখ্যার বিচারে নিচের কোন ক্রমটি সঠিক?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    (ক) \text{byte} > \text{GB} > \text{KB} > \text{TB}  
    (খ) \text{byte} > \text{KB} > \text{GB} > \text{TB}  
    (গ) \text{byte} > \text{KB} > \text{TB} > \text{GB}  
@@ -1366,7 +1327,7 @@
 
    </details>
 
-35. **Binary Summation: 1 + 1 + 1 = ?** *[BDCCL 2022 nipu bhai mcq 228]*  
+34. **Binary Summation: 1 + 1 + 1 = ?** *[BDCCL 2022 nipu bhai mcq 228]*  
    (a) 10  
    (b) 11  
    (c) 101  
@@ -1405,54 +1366,7 @@
 
    </details>
 
-36. **If a processor has 8-bit register, what is the value of (11111111)$_2$ represented in 2's complement form?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 229], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
-   (a) 255  
-   (b) – 1  
-   (c) 256  
-   (d) 0
-
-   answer: b — – 1  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) -1.** In 8-bit 2's complement, `11111111` stands for -1.
-
-   *2's complement* is the usual way computers store signed (positive and negative) integers. The leftmost bit is the **sign bit**. If it is 0, the number is positive. If it is 1, the number is negative, and its size is found by taking the 2's complement again.
-
-   - Step 1: The sign bit of `11111111` is 1, so the number is negative.
-   - Step 2: Invert all bits: `00000000`.
-   - Step 3: Add 1: `00000001` = 1.
-   - Step 4: So the value is **-1**.
-
-   Quick check: -1 + 1 should be 0. `11111111 + 00000001 = 1 00000000`; the 9th carry bit is thrown away, leaving `00000000`.
-
-   ![Two 5-bit boxes: +6 is stored as 00110 with MSB 0, and -6 is stored as 11010, the 2's complement of 00110, with MSB 1](images/dld-twos-complement-negative-number.png)
-   *Figure: How a positive and a negative number are stored in 2's complement form. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-
-   - (a) 255 is the value only if the bits are read as an *unsigned* number.
-   - (c) 256 needs 9 bits; 8 bits cannot hold it.
-   - (d) 0 is `00000000`, not `11111111`.
-
-   **Remember for the exam**
-
-   | 8-bit pattern | Unsigned value | 2's complement value |
-   |---|---|---|
-   | 0000 0000 | 0 | 0 |
-   | 0111 1111 | 127 | +127 (largest) |
-   | 1000 0000 | 128 | **-128** (smallest) |
-   | 1111 1111 | 255 | **-1** |
-
-   - Range of n-bit 2's complement: $-2^{n-1}$ to $2^{n-1}-1$. For 8 bits: -128 to +127.
-   - To negate a number: invert all bits, then add 1.
-   - The leftmost bit (MSB) is the sign bit: 0 = positive, 1 = negative.
-   - 2's complement has only **one zero**; 1's complement and sign-magnitude have two (+0 and -0).
-
-   </details>
-
-37. **Which of the following numbers is the next sequence number of 77_8 in Octal number system?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 44 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+35. **Which of the following numbers is the next sequence number of 77_8 in Octal number system?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 44 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (ক) 88  
    (খ) 80  
    (গ) 100  
@@ -1492,7 +1406,46 @@
 
    </details>
 
-38. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)]*  
+36. **If a processor has 8-bit register, what is the value of (11111111)_2 represented in 2's complement form-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 229], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
+   (ক) 255  
+   (খ) -1  
+   (গ) 256  
+   (ঘ) 0
+
+   answer: খ — -1  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) −1.** In 8-bit 2's complement, 1111 1111 is −1: its MSB is 1 (negative), and its 2's complement is 0000 0001 = 1.
+
+   In *2's complement*, the MSB carries a negative weight ($-2^7 = -128$) and the other bits are positive. So:
+
+   $1111\,1111 = -128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = -1$
+
+   Another way: invert the bits (0000 0000) and add 1 (0000 0001 = 1). The original was negative, so the value is −1.
+
+   You can also see why: add 1 to 1111 1111 and you get 1 0000 0000. The 9th bit is dropped in an 8-bit register, leaving 0. A number that gives 0 when 1 is added must be −1.
+
+   **Why the other options are wrong**
+   - (ক) 255 is the value only when the byte is read as *unsigned*, not as 2's complement.
+   - (গ) 256 cannot fit in 8 bits at all.
+   - (ঘ) 0 is 0000 0000; 2's complement has only one zero.
+
+   **Remember for the exam**
+
+   | 8-bit pattern | Unsigned | 2's complement |
+   |---|---|---|
+   | 0000 0000 | 0 | 0 |
+   | 0111 1111 | 127 | +127 |
+   | 1000 0000 | 128 | −128 |
+   | 1111 1111 | 255 | −1 |
+
+   - In 1's complement, 1111 1111 is −0; in sign-magnitude it is −127.
+
+   </details>
+
+37. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)]*  
    a) An exclusive logical sum of N with 0Fh  
    b) A negative logical product of N with 0Fh  
    c) A logical product of N with 0Fh  
@@ -1550,7 +1503,7 @@
     answer: c — Many to Many
     explanation: Orderline is the junction table between Order and Product, establishing a Many to Many relationship between them.
 
-39. **Suppose, Y is an integer variable whose value is either 0 or 1. Which of the following is the equivalent of the statement. if(Y==0) Y=1; else Y=0;?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 90 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 921], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 984], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 990]*  
+38. **Suppose, Y is an integer variable whose value is either 0 or 1. Which of the following is the equivalent of the statement. if(Y==0) Y=1; else Y=0;?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 90 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 921], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 984], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 990]*  
    a. Y = 1+Y  
    b. Y = 1-Y  
    c. Y = Y-1  
@@ -1592,7 +1545,7 @@
 
    </details>
 
-40. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 89 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 946], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 997]*  
+39. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 89 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 946], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 997]*  
    a. An exclusive logical sum of N with 0Fh  
    b. A logical product of N with 0Fh  
    c. A negative logical product of N with 0Fh  
@@ -1638,7 +1591,7 @@
 
    </details>
 
-41. **Which of the following values is the correct value of this hexadecimal code 1F.01B?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 137 (ET: N/A)]*  
+40. **Which of the following values is the correct value of this hexadecimal code 1F.01B?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 137 (ET: N/A)]*  
    a. 35.0065918  
    b. 32.0065918  
    c. 31.0065918  
@@ -1689,7 +1642,7 @@
 
    </details>
 
-42. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
+41. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
    a) An exclusive logical sum of N with 0Fh  
    b) A logical sum of N with 0Fh  
    c) A negative logical product of N with 0Fh  
@@ -1735,7 +1688,7 @@
 
    </details>
 
-43. **Convert the binary number (1011010)_2 into hexadecimal?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
+42. **Convert the binary number (1011010)_2 into hexadecimal?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
    a) 5B  
    b) 5F  
    c) 5A  
@@ -1772,7 +1725,7 @@
 
    </details>
 
-44. **‘b’ এর ASCII value কত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)]*  
+43. **‘b’ এর ASCII value কত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)]*  
    A) 66  
    B) 98  
    C) 3000  
@@ -1810,7 +1763,7 @@
 
    </details>
 
-45. **10000000 এর বাইনারী নম্বরটির 2's complement ফরম্যাটের মান কত (৮ বিট)?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
+44. **10000000 এর বাইনারী নম্বরটির 2's complement ফরম্যাটের মান কত (৮ বিট)?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    A) 0  
    B) 128  
    C) -128  
@@ -1856,7 +1809,7 @@
 
    </details>
 
-46. **Which one is the binary representation of (1234567)_{10}?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
+45. **Which one is the binary representation of (1234567)_{10}?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
    a) 100101101011010000000  
    b) 1101011011111010001010  
    c) 1001011010110100000111  
@@ -1893,7 +1846,7 @@
 
    </details>
 
-47. **Among the following which is not a divisor of - (1001011011110000000)_2?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 958], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 989]*  
+46. **Among the following which is not a divisor of - (1001011011110000000)_2?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 958], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 989]*  
    a) (2)_{10}  
    b) (64)_{10}  
    c) (128)_{10}  
@@ -1927,7 +1880,7 @@
 
    </details>
 
-48. **Number systems used in the computer is known as:** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
+47. **Number systems used in the computer is known as:** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
    A. Octal System  
    B. Decimal System  
    C. Binary System  
@@ -1962,7 +1915,7 @@
 
    </details>
 
-49. **________ are the two symbols present in the binary number system.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
+48. **________ are the two symbols present in the binary number system.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
    A. 1 and 2  
    B. 0 and 1  
    C. 8 and 9  
@@ -1992,7 +1945,7 @@
 
    </details>
 
-50. **How many unique signs could be specified by using ASCII-8?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+49. **How many unique signs could be specified by using ASCII-8?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. 128  
    B. 256  
    C. 512  
@@ -2027,7 +1980,7 @@
 
    </details>
 
-51. **Which one of the following is equivalent hexadecimal number of (734)_8?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
+50. **Which one of the following is equivalent hexadecimal number of (734)_8?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
    A. C1D  
    B. D1C  
    C. 1CD  
@@ -2061,7 +2014,7 @@
 
    </details>
 
-52. **A nibble is equal to:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
+51. **A nibble is equal to:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
    A) 4-bits  
    B) 6-bits  
    C) 8-bits  
@@ -2097,7 +2050,7 @@
 
    </details>
 
-53. **দশমিক পদ্ধতির সংখ্যা 300_{(10)} কে Hexadecimal এ রূপান্তর করলে কত হবে?** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)]*  
+52. **দশমিক পদ্ধতির সংখ্যা 300_{(10)} কে Hexadecimal এ রূপান্তর করলে কত হবে?** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)]*  
    A) \text{C}3_{(16)}  
    B) 12\text{C}_{(16)}  
    C) \text{C}2_{(16)}  
@@ -2137,7 +2090,7 @@
 
    </details>
 
-54. **10101111 ও 00110011 এর Bitwise OR এর ফলাফল কত?** *[BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
+53. **10101111 ও 00110011 এর Bitwise OR এর ফলাফল কত?** *[BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
    A) 10111111  
    B) 00100011  
    C) 01010101  
@@ -2180,7 +2133,7 @@
 
    </details>
 
-55. **(\text{B12})_{16} + (\text{5CA})_{16} = ?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
+54. **(\text{B12})_{16} + (\text{5CA})_{16} = ?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
    (a) (10\text{DC})_{16}  
    (b) (\text{AFDC})_{16}  
    (c) (1\text{FDC})_{16}  
@@ -2215,7 +2168,7 @@
 
    </details>
 
-56. **What is the largest decimal value that can be represented by 12 bits?** *[BPSC Assistant Maintenance Engineer 2019 compact it 194 (ET: N/A)]*  
+55. **What is the largest decimal value that can be represented by 12 bits?** *[BPSC Assistant Maintenance Engineer 2019 compact it 194 (ET: N/A)]*  
    (a) 1024  
    (b) 2048  
    (c) 2095  
@@ -2250,7 +2203,7 @@
 
    </details>
 
-57. **Number of bits in 'BCD' code used in computing are-** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
+56. **Number of bits in 'BCD' code used in computing are-** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
    A) seven bits  
    B) twelve bits  
    C) eighteen bits  
@@ -2290,7 +2243,7 @@
 
    </details>
 
-58. **What is the binary of (68)_{10}?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*  
+57. **What is the binary of (68)_{10}?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*  
    A) 01000100  
    B) 10000100  
    C) 00100100  
@@ -2327,7 +2280,7 @@
 
    </details>
 
-59. **1(one) nibble equal to—** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)]*  
+58. **1(one) nibble equal to—** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)]*  
    A) 1 but  
    B) 2-bit  
    C) 4-bit  
@@ -2363,82 +2316,7 @@
 
    </details>
 
-60. **(2019)_{10} in Binary is ________.** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)]*  
-   A) 0000011111100010  
-   B) 0000001111110011  
-   C) 0000001111110010  
-   D) 0000011111100011
-
-   answer: D — 0000011111100011  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: D) 0000011111100011.** 2019 = 1024 + 512 + 256 + 128 + 64 + 32 + 2 + 1, which is `11111100011` in binary, padded to 16 bits.
-
-   Write 2019 as a sum of powers of 2, starting with the largest one that fits.
-
-   - Step 1: 2019 − 1024 = 995 (bit 10 = 1)
-   - Step 2: 995 − 512 = 483 (bit 9 = 1)
-   - Step 3: 483 − 256 = 227 (bit 8 = 1)
-   - Step 4: 227 − 128 = 99 (bit 7 = 1)
-   - Step 5: 99 − 64 = 35 (bit 6 = 1)
-   - Step 6: 35 − 32 = 3 (bit 5 = 1)
-   - Step 7: 16, 8 and 4 do not fit (bits 4, 3, 2 = 0)
-   - Step 8: 3 − 2 = 1, 1 − 1 = 0 (bits 1 and 0 = 1)
-
-   Result: `111 1110 0011` → 16 bits: `0000 0111 1110 0011` = 7E3₁₆.
-
-   **Why the other options are wrong**
-
-   - A) `0000011111100010` = 2018 (it ends in 0, so it is even, but 2019 is odd).
-   - B) `0000001111110011` = 1011.
-   - C) `0000001111110010` = 1010.
-
-   **Remember for the exam**
-
-   - An odd number always ends in 1 in binary, so A and C are out at once.
-   - 2¹⁰ = 1024 and 2¹¹ = 2048, so 2019 needs 11 bits.
-   - 2047 = `11111111111` (eleven 1s); 2019 = 2047 − 28.
-
-   </details>
-
-61. **(11100010)_2 has a decimal value of ________.** *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)]*  
-   A) 252  
-   B) 225  
-   C) 226  
-   D) 220
-
-   answer: C — 226  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: C) 226.** The 1 bits of 11100010 sit at the places 128, 64, 32 and 2, and 128 + 64 + 32 + 2 = 226.
-
-   To change binary to decimal, multiply each bit by its place value (a power of 2) and add.
-
-   | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
-   |---|---|---|---|---|---|---|---|
-   | 1 | 1 | 1 | 0 | 0 | 0 | 1 | 0 |
-
-   128 + 64 + 32 + 2 = **226**.
-
-   **Why the other options are wrong**
-
-   - A) 252 = `11111100`.
-   - B) 225 = `11100001` (odd, so it would end in 1).
-   - D) 220 = `11011100`.
-
-   **Remember for the exam**
-
-   - 11100010₂ = E2₁₆ (group as `1110 0010`).
-   - The number ends in 0, so it is even; that alone removes 225.
-   - `11100000` = 224 is a common subnet-mask byte (/27); adding the bit for 2 gives 226.
-
-   </details>
-
-62. **For some base r, the digits which are allowed in its representation are?** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
+59. **For some base r, the digits which are allowed in its representation are?** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
    A) Digit from 1 to r  
    B) Digit from 0 to r-1  
    C) Digit from 1 to r-1  
@@ -2471,7 +2349,7 @@
 
    </details>
 
-63. **How many 1's will there be in the binary representation of the following expression (assume a 16-bit number)? 12 + 64 + 128 + 256 + 1024** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1026]*  
+60. **How many 1's will there be in the binary representation of the following expression (assume a 16-bit number)? 12 + 64 + 128 + 256 + 1024** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1026]*  
    (a) 10  
    (b) 8  
    (c) 6  
@@ -2507,73 +2385,7 @@
 
    </details>
 
-64. **2019 in Binary is---------** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 229], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
-   (a) 0000011111100010  
-   (b) 0000001111110011  
-   (c) 0000001111110010  
-   (d) 0000011111100011
-
-   answer: d — 0000011111100011  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 0000011111100011.** 2019 in binary is `11111100011`; written as 16 bits it becomes `0000011111100011`.
-
-   To convert a decimal number to binary, take the largest power of 2 that fits, subtract it, and repeat:
-
-   ```text
-   2019 = 1024 + 512 + 256 + 128 + 64 + 32 + 2 + 1
-   bit:   10    9     8     7     6    5    1   0
-   ```
-
-   Bits 10 to 5 are 1, bits 4 to 2 are 0, and bits 1 and 0 are 1. That gives `111 1110 0011` = `0000 0111 1110 0011` in 16 bits. In hex this is `7E3` (7×256 + 14×16 + 3 = 2019).
-
-   - **(a) 0000011111100010** — wrong. This is 2018; the last bit is 0, so it is even, but 2019 is odd.
-   - **(b) 0000001111110011** — wrong. This equals 1011.
-   - **(c) 0000001111110010** — wrong. This equals 1010.
-
-   **Remember for the exam**
-
-   - An odd number always ends in 1 in binary; an even number ends in 0. This alone removes (a) and (c).
-   - Grouping the bits in 4s gives hex directly: `0111 1110 0011` = `7E3`.
-   - Useful anchor: 2048 = $2^{11}$, so 2019 = 2047 - 28, i.e. eleven 1s minus `11100` (28).
-
-   </details>
-
-65. **11100010 has a decimal value of--------** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 229], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
-   (a) 252  
-   (b) 225  
-   (c) 226  
-   (d) 220
-
-   answer: c — 226  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 226.** Add the place values of the 1 bits: 128 + 64 + 32 + 2 = 226.
-
-   Each bit position in a binary number has a weight that is a power of 2. The rightmost bit is $2^0 = 1$, the next is 2, then 4, 8 and so on.
-
-   | Bit | 1 | 1 | 1 | 0 | 0 | 0 | 1 | 0 |
-   |---|---|---|---|---|---|---|---|---|
-   | Weight | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
-
-   Only the weights under a 1 are added: 128 + 64 + 32 + 2 = **226**.
-
-   - **(a) 252** — wrong. That is `11111100`.
-   - **(b) 225** — wrong. That is `11100001`; it is odd, but our number ends in 0, so it must be even.
-   - **(d) 220** — wrong. That is `11011100`.
-
-   **Remember for the exam**
-
-   - Hex shortcut: `1110 0010` = `E2` = 14×16 + 2 = 226.
-   - The largest 8-bit value is `11111111` = 255; the range of an unsigned byte is 0 to 255.
-
-   </details>
-
-66. **The Ex-OR of this string 01010101 with 11111111 is ________.** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
+61. **The Ex-OR of this string 01010101 with 11111111 is ________.** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
    A) 10101010  
    B) 00110100  
    C) 01010101  
@@ -2617,7 +2429,82 @@
 
    </details>
 
-67. **How many numerical bits of ASCII -8 codes?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)]*  
+62. **(2019)_{10} in Binary is ________.** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 229], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
+   A) 0000011111100010  
+   B) 0000001111110011  
+   C) 0000001111110010  
+   D) 0000011111100011
+
+   answer: D — 0000011111100011  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) 0000011111100011.** 2019 = 1024 + 512 + 256 + 128 + 64 + 32 + 2 + 1, which is `11111100011` in binary, padded to 16 bits.
+
+   Write 2019 as a sum of powers of 2, starting with the largest one that fits.
+
+   - Step 1: 2019 − 1024 = 995 (bit 10 = 1)
+   - Step 2: 995 − 512 = 483 (bit 9 = 1)
+   - Step 3: 483 − 256 = 227 (bit 8 = 1)
+   - Step 4: 227 − 128 = 99 (bit 7 = 1)
+   - Step 5: 99 − 64 = 35 (bit 6 = 1)
+   - Step 6: 35 − 32 = 3 (bit 5 = 1)
+   - Step 7: 16, 8 and 4 do not fit (bits 4, 3, 2 = 0)
+   - Step 8: 3 − 2 = 1, 1 − 1 = 0 (bits 1 and 0 = 1)
+
+   Result: `111 1110 0011` → 16 bits: `0000 0111 1110 0011` = 7E3₁₆.
+
+   **Why the other options are wrong**
+
+   - A) `0000011111100010` = 2018 (it ends in 0, so it is even, but 2019 is odd).
+   - B) `0000001111110011` = 1011.
+   - C) `0000001111110010` = 1010.
+
+   **Remember for the exam**
+
+   - An odd number always ends in 1 in binary, so A and C are out at once.
+   - 2¹⁰ = 1024 and 2¹¹ = 2048, so 2019 needs 11 bits.
+   - 2047 = `11111111111` (eleven 1s); 2019 = 2047 − 28.
+
+   </details>
+
+63. **(11100010)_2 has a decimal value of ________.** *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 229], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
+   A) 252  
+   B) 225  
+   C) 226  
+   D) 220
+
+   answer: C — 226  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) 226.** The 1 bits of 11100010 sit at the places 128, 64, 32 and 2, and 128 + 64 + 32 + 2 = 226.
+
+   To change binary to decimal, multiply each bit by its place value (a power of 2) and add.
+
+   | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
+   |---|---|---|---|---|---|---|---|
+   | 1 | 1 | 1 | 0 | 0 | 0 | 1 | 0 |
+
+   128 + 64 + 32 + 2 = **226**.
+
+   **Why the other options are wrong**
+
+   - A) 252 = `11111100`.
+   - B) 225 = `11100001` (odd, so it would end in 1).
+   - D) 220 = `11011100`.
+
+   **Remember for the exam**
+
+   - 11100010₂ = E2₁₆ (group as `1110 0010`).
+   - The number ends in 0, so it is even; that alone removes 225.
+   - `11100000` = 224 is a common subnet-mask byte (/27); adding the bit for 2 gives 226.
+
+   </details>
+
+64. **How many numerical bits of ASCII -8 codes?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)]*  
    A) 2  
    B) 4  
    C) 8  
@@ -2652,7 +2539,7 @@
 
    </details>
 
-68. **How many bits in Unicode?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
+65. **How many bits in Unicode?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
    A) 4  
    B) 8  
    C) 16  
@@ -2686,7 +2573,7 @@
 
    </details>
 
-69. **On which number system computer does not work?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)]*  
+66. **On which number system computer does not work?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)]*  
    A) Binary  
    B) Decimal  
    C) Octal  
@@ -2715,7 +2602,7 @@
 
    </details>
 
-70. **On which number system does computer work?** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
+67. **On which number system does computer work?** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
    (a) Binary  
    (b) Decimal  
    (c) Octal  
@@ -2742,7 +2629,7 @@
 
    </details>
 
-71. **What is the Hexadecimal form of (2016)_{10}?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052], [nipu bhai mcq 228]*  
+68. **What is the Hexadecimal form of (2016)_{10}?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052], [nipu bhai mcq 228]*  
    A) 5A0  
    B) 7A0  
    C) 5E0  
@@ -2781,7 +2668,7 @@
 
    </details>
 
-72. **When we subtract 3 from 2, the answer is-** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1053]*  
+69. **When we subtract 3 from 2, the answer is-** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1053]*  
    A) 0001  
    B) 1101  
    C) 0101  
@@ -2820,7 +2707,7 @@
 
    </details>
 
-73. **(111111110)$_2$ = ?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 228], [Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+70. **(111111110)$_2$ = ?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 228], [Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
    (a) 256  
    (b) 511  
    (c) 510  
@@ -2853,7 +2740,7 @@
 
    </details>
 
-74. **What is the hexadecimal value of 1111011011$_2$** *[49th Special BCS nipu bhai mcq 228], [49th Special BCS (Computer Science) nipu bhai mcq 844]*  
+71. **What is the hexadecimal value of 1111011011$_2$** *[49th Special BCS nipu bhai mcq 228], [49th Special BCS (Computer Science) nipu bhai mcq 844]*  
    (a) 3BD  
    (b) 3DB  
    (c) 3CB  
@@ -3777,7 +3664,7 @@
 
    </details>
 
-## Boolean Algebra & Simplification (16)
+## Boolean Algebra & Simplification (15)
 
 1. **The expression A + A' B simplifies to:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 769]*  
    (a) A  
@@ -4231,46 +4118,7 @@
 
    </details>
 
-13. **According to Boolean algebra the value of (A + AB).(B + AB) is ---** *[Combined Bank Assistant Maintenance Engineer 2019 nipu bhai mcq 203], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
-   (a) A  
-   (b) B  
-   (c) AB  
-   (d) 1
-
-   answer: c — AB  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) AB.** By the absorption law, $A + AB = A$ and $B + AB = B$, so $(A + AB)(B + AB) = A \cdot B = AB$.
-
-   The **absorption law** says that a term containing a variable is "swallowed" by that variable when they are ORed: $X + XY = X$. Proof: $X + XY = X(1 + Y) = X \cdot 1 = X$, because $1 + Y = 1$.
-
-   - Step 1: $A + AB = A(1 + B) = A$.
-   - Step 2: $B + AB = B(1 + A) = B$.
-   - Step 3: Multiply: $A \cdot B = AB$.
-
-   | A | B | A + AB | B + AB | Product |
-   |---|---|---|---|---|
-   | 0 | 0 | 0 | 0 | 0 |
-   | 0 | 1 | 0 | 1 | 0 |
-   | 1 | 0 | 1 | 0 | 0 |
-   | 1 | 1 | 1 | 1 | 1 |
-
-   **Why the other options are wrong:**
-   - **A** is 1 for A = 1, B = 0, but the product is 0 there.
-   - **B** is 1 for A = 0, B = 1, but the product is 0 there.
-   - **1** is wrong because the product is 0 for three of the four inputs.
-
-   **Remember for the exam:**
-   - $A + AB = A$, $A(A + B) = A$ — absorption.
-   - $A + \overline{A}B = A + B$, $A(\overline{A} + B) = AB$.
-   - $(A + B)(A + C) = A + BC$.
-   - $1 + X = 1$, $0 \cdot X = 0$ — null (annulment) laws.
-
-   </details>
-
-14. **According to Boolean algebra the value of: (A + AB) \cdot (B + AB) is-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)]*  
+13. **According to Boolean algebra the value of: (A + AB) \cdot (B + AB) is-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2019 nipu bhai mcq 203], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
    A) A  
    B) B  
    C) AB  
@@ -4308,7 +4156,7 @@
 
    </details>
 
-15. **Which of the following is the simplified version of Boolean function F = Y(X + XY)** *[49th Special BCS nipu bhai mcq 228]*  
+14. **Which of the following is the simplified version of Boolean function F = Y(X + XY)** *[49th Special BCS nipu bhai mcq 228]*  
    (a) X.Y  
    (b) X.Y'  
    (c) X'Y'  
@@ -4347,7 +4195,7 @@
 
    </details>
 
-16. **Which of the following is the simplified version of boolean function** *[49th Special BCS (Computer Science) nipu bhai mcq 838]*  
+15. **Which of the following is the simplified version of boolean function** *[49th Special BCS (Computer Science) nipu bhai mcq 838]*  
    F = Y (X + XY)? (49th Special BCS-2025 Computer Science (971)) [nipu bhai mcq 838]
 
    (a) X  
@@ -5093,7 +4941,7 @@
 
    </details>
 
-## Digital Logic & Number Systems (4)
+## Digital Logic & Number Systems (3)
 
 1. **When the hexadecimal value ABCD in a 32-bit register is logically shifted right by two bits, which of the following is the resulting value in hexadecimal? [ একটি 32-bit register-এ থাকা hexadecimal মান ABCD কে logically right shift করা হলো 2 bit। তাহলে resulting hexadecimal মান কোনটি হবে?]** *[Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 212]*  
    (a) 2AF3  
@@ -5177,49 +5025,7 @@
 
    </details>
 
-3. **What is the result of the binary sum?[ নিচের বাইনারি যোগফলের ফলাফল কত? ] 10101 + 1011** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 505 (ET: ANZA)]*  
-   (a) 10000  
-   (b) 101010  
-   (c) 100000  
-   (d) 111100
-
-   answer: c — 100000  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 100000.** 10101 is 21 and 1011 is 11 in decimal; 21 + 11 = 32, and 32 in binary is 100000.
-
-   Binary addition follows four simple rules: 0 + 0 = 0, 0 + 1 = 1, 1 + 0 = 1, and 1 + 1 = 10 (write 0, carry 1). Also 1 + 1 + 1 = 11 (write 1, carry 1).
-
-   Column by column, right to left:
-
-   ```text
-      carry: 1 1 1 1 1
-               1 0 1 0 1
-           +   0 1 0 1 1
-           -------------
-             1 0 0 0 0 0
-   ```
-
-   - Bit 0: 1 + 1 = 10, write 0, carry 1.
-   - Bit 1: 0 + 1 + 1 = 10, write 0, carry 1.
-   - Bit 2: 1 + 0 + 1 = 10, write 0, carry 1.
-   - Bit 3: 0 + 1 + 1 = 10, write 0, carry 1.
-   - Bit 4: 1 + 0 + 1 = 10, write 0, carry 1.
-   - The last carry becomes the leading 1: **100000**.
-
-   **Why the other options are wrong:**
-   - **(a) 10000** = 16, **(b) 101010** = 42, **(d) 111100** = 60. None equals 32.
-
-   **Remember for the exam:**
-   - Powers of 2: 2⁵ = 32 = 100000, 2⁶ = 64 = 1000000.
-   - Binary subtraction is usually done by adding the 2's complement.
-   - A half adder adds 2 bits; a full adder adds 2 bits plus a carry-in.
-
-   </details>
-
-4. **Which number system is used internally by a computer? [ কম্পিউটার অভ্যন্তরে কোন সংখ্যা পদ্ধতি ব্যবহার করে? ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 349 (ET: ANZA)]*  
+3. **Which number system is used internally by a computer? [ কম্পিউটার অভ্যন্তরে কোন সংখ্যা পদ্ধতি ব্যবহার করে? ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 349 (ET: ANZA)]*  
    (a) Decimal  
    (b) Octal  
    (c) Binary  

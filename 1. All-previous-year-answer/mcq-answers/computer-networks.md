@@ -1,19 +1,19 @@
 <!-- TOC START -->
-**Table of Contents** — 13 subtopics · 466 questions
+**Table of Contents** — 13 subtopics · 454 questions
 
-- [Application Layer Protocols (97)](#application-layer-protocols-97)
-- [Networking Fundamentals & Terminology (80)](#networking-fundamentals--terminology-80)
-  - [Core Networking Concepts & Protocols (68)](#core-networking-concepts--protocols-68)
+- [Application Layer Protocols (94)](#application-layer-protocols-94)
+- [Networking Fundamentals & Terminology (78)](#networking-fundamentals--terminology-78)
+  - [Core Networking Concepts & Protocols (66)](#core-networking-concepts--protocols-66)
   - [Network Types & Topology (12)](#network-types--topology-12)
 - [Network Devices & Configuration (57)](#network-devices--configuration-57)
-- [Subnetting & IP Addressing (55)](#subnetting--ip-addressing-55)
+- [Subnetting & IP Addressing (51)](#subnetting--ip-addressing-51)
 - [OSI & TCP-IP Model (31)](#osi--tcp-ip-model-31)
 - [Wireless & Mobile Communication (28)](#wireless--mobile-communication-28)
 - [Multiplexing & Data Rate (27)](#multiplexing--data-rate-27)
 - [Physical Layer & Transmission Media (25)](#physical-layer--transmission-media-25)
-- [IPv6 Addressing (19)](#ipv6-addressing-19)
 - [Data Transmission & Modes (19)](#data-transmission--modes-19)
-- [Routing Protocols (19)](#routing-protocols-19)
+- [IPv6 Addressing (18)](#ipv6-addressing-18)
+- [Routing Protocols (17)](#routing-protocols-17)
 - [Error Detection & Correction (5)](#error-detection--correction-5)
 - [Switching Techniques (4)](#switching-techniques-4)
 
@@ -21,7 +21,7 @@
 
 ---
 
-## Application Layer Protocols (97)
+## Application Layer Protocols (94)
 
 1. **What is the default port number of HTTPS?** *[Assistant Maintenance Engineer 28-11-2026], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
    A) 22  
@@ -2409,78 +2409,7 @@
 
    </details>
 
-78. **Email is a protocol of following layer-** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)]*  
-   A) Physical layer  
-   B) Data Link Layer  
-   C) Application layer  
-   D) TCP layer
-
-   answer: C — Application layer  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: C) Application layer.** Email protocols such as SMTP, POP3 and IMAP all work at the application layer.
-
-   The **application layer** is the top layer, the one closest to the user. It holds the protocols that programs use directly: HTTP for web pages, FTP for files, DNS for names, and SMTP, POP3 and IMAP for email. These protocols do not move bits or frames themselves. They hand their messages to the transport layer (TCP), which hands them further down.
-
-   Why the other options are wrong:
-   - **A) Physical layer** sends raw bits over cables, fibre or radio.
-   - **B) Data Link layer** moves frames between devices on the same link, using MAC addresses (Ethernet, switches).
-   - **D) TCP layer** (the transport layer) only carries email reliably; SMTP, POP3 and IMAP run on top of it.
-
-   **Remember for the exam:**
-
-   | Layer (TCP/IP) | Example protocols |
-   |---|---|
-   | Application | HTTP, HTTPS, FTP, SMTP, POP3, IMAP, DNS, DHCP, SNMP, Telnet, SSH |
-   | Transport | TCP, UDP |
-   | Internet | IP, ICMP, ARP*, IGMP |
-   | Network access | Ethernet, Wi-Fi (802.11), PPP |
-
-   - *ARP is often placed between the network and data link layers.
-   - Email ports: SMTP 25, POP3 110, IMAP 143.
-
-   </details>
-
-79. **How many layer internet protocol suites?** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
-   A) 7  
-   B) 5  
-   C) 3  
-   D) 4
-
-   answer: D — 4  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: D) 4.** The Internet protocol suite (TCP/IP model) has four layers: Application, Transport, Internet and Network Access (Link).
-
-   The **TCP/IP model** is the practical model the Internet is built on, defined in RFC 1122. It is simpler than the seven-layer OSI model. Its **Application** layer does the work of OSI's application, presentation and session layers. Its **Transport** layer (TCP, UDP) gives process-to-process delivery. Its **Internet** layer (IP) routes packets between networks. Its **Network Access** layer does the job of OSI's data link and physical layers.
-
-   ![The four layers of the TCP/IP model: Application, Transport, Internet and Network Access (Link)](images/computer-networks-tcp-ip-four-layers.webp)
-   *Figure: The four-layer TCP/IP model. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-   - **A) 7** is the number of layers in the **OSI** model, not TCP/IP.
-   - **B) 5** is the "hybrid" teaching model in some textbooks (it splits network access into data link and physical); the standard TCP/IP suite has 4.
-   - **C) 3** does not match any standard model.
-
-   **Remember for the exam:**
-
-   | OSI (7) | TCP/IP (4) |
-   |---|---|
-   | Application, Presentation, Session | Application |
-   | Transport | Transport |
-   | Network | Internet |
-   | Data Link, Physical | Network Access (Link) |
-
-   - OSI order (top to bottom): **A**ll **P**eople **S**eem **T**o **N**eed **D**ata **P**rocessing.
-   - TCP/IP was developed by the US DoD (ARPANET), so it is also called the **DoD model**.
-
-   </details>
-
-80. **Which protocol is used for secure web browsing?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
+78. **Which protocol is used for secure web browsing?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
    A) WWW  
    B) RSA  
    C) ftp  
@@ -2507,7 +2436,7 @@
 
    </details>
 
-81. **A host machine is unable to communicate with google server. Which command is the most appropriate to run at host machine to determine which intermediary device is responsible for this failure?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
+79. **A host machine is unable to communicate with google server. Which command is the most appropriate to run at host machine to determine which intermediary device is responsible for this failure?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
    A) telnet 192.168.1.1  
    B) ping 192.168.1.1  
    C) tracert 192.168.1.1  
@@ -2535,7 +2464,7 @@
 
    </details>
 
-82. **Which of the following protocols uses both TCP and UDP ports?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [ICB Assistant Programmer 2017 nipu bhai mcq 485], [Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 486], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023], [ICB Assistant Programmer 2017 nipu bhai mcq 1031]*  
+80. **Which of the following protocols uses both TCP and UDP ports?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [ICB Assistant Programmer 2017 nipu bhai mcq 485], [Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 486], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023], [ICB Assistant Programmer 2017 nipu bhai mcq 1031]*  
    A) SMTP  
    B) Telnet  
    C) FTP  
@@ -2574,7 +2503,7 @@
 
    </details>
 
-83. **Domain name to IP address mapping is done by-** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1026]*  
+81. **Domain name to IP address mapping is done by-** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1026]*  
    A) Web server  
    B) Database server  
    C) DNS server  
@@ -2602,7 +2531,7 @@
 
    </details>
 
-84. **Which protocol can cause overload on a CPU of a managed device?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 233 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1034], [ICB Assistant Programmer 2017 nipu bhai mcq 486]*  
+82. **Which protocol can cause overload on a CPU of a managed device?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 233 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1034], [ICB Assistant Programmer 2017 nipu bhai mcq 486]*  
    A) Net flow  
    B) WCCP  
    C) IP SLA  
@@ -2632,68 +2561,78 @@
 
    </details>
 
-85. **Email is a protocol of the following layer?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Sonali Bank Ltd. Assistant Engineer 2016 nipu bhai mcq 486], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
-   A) Physical Layer  
-   B) Datalink layer  
-   C) Application Layer  
+83. **Email is a protocol of following layer-** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Sonali Bank Ltd. Assistant Engineer 2016 nipu bhai mcq 486], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
+   A) Physical layer  
+   B) Data Link Layer  
+   C) Application layer  
    D) TCP layer
 
-   answer: C — Application Layer  
+   answer: C — Application layer  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: C) Application Layer.** Email runs on application layer protocols: SMTP sends mail, and POP3 or IMAP retrieve it.
+   **Correct answer: C) Application layer.** Email protocols such as SMTP, POP3 and IMAP all work at the application layer.
 
-   The **application layer** is the top layer of both the OSI and TCP/IP models. It contains the protocols that user programs speak directly. A mail program uses SMTP to send a message and POP3 or IMAP to read incoming messages. These protocols then pass their data down to TCP at the transport layer, which delivers it reliably.
+   The **application layer** is the top layer, the one closest to the user. It holds the protocols that programs use directly: HTTP for web pages, FTP for files, DNS for names, and SMTP, POP3 and IMAP for email. These protocols do not move bits or frames themselves. They hand their messages to the transport layer (TCP), which hands them further down.
 
    Why the other options are wrong:
-   - **A) Physical Layer** sends raw bits as electrical, light or radio signals.
-   - **B) Datalink layer** moves frames between neighbouring devices using MAC addresses.
-   - **D) TCP layer** (transport layer) carries the email data reliably, but the email protocols themselves sit above it.
+   - **A) Physical layer** sends raw bits over cables, fibre or radio.
+   - **B) Data Link layer** moves frames between devices on the same link, using MAC addresses (Ethernet, switches).
+   - **D) TCP layer** (the transport layer) only carries email reliably; SMTP, POP3 and IMAP run on top of it.
 
    **Remember for the exam:**
 
-   | Email protocol | Job | Transport / port |
-   |---|---|---|
-   | SMTP | Send (push) | TCP 25 |
-   | POP3 | Receive, download to one device | TCP 110 |
-   | IMAP | Receive, keep in sync on server | TCP 143 |
-   | MIME | Attachments, images, non-English text | (extension to email format) |
+   | Layer (TCP/IP) | Example protocols |
+   |---|---|
+   | Application | HTTP, HTTPS, FTP, SMTP, POP3, IMAP, DNS, DHCP, SNMP, Telnet, SSH |
+   | Transport | TCP, UDP |
+   | Internet | IP, ICMP, ARP*, IGMP |
+   | Network access | Ethernet, Wi-Fi (802.11), PPP |
 
-   - Other application layer protocols: HTTP, FTP, DNS, DHCP, Telnet, SSH, SNMP.
+   - *ARP is often placed between the network and data link layers.
+   - Email ports: SMTP 25, POP3 110, IMAP 143.
 
    </details>
 
-86. **Which of the following TCP/IP address constitute the loopback address?** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
-   A) 1.1.1.1  
-   B) 255.255.255.0  
-   C) 127.0.0.0  
-   D) 127.0.0.1
+84. **How many layer internet protocol suites?** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
+   A) 7  
+   B) 5  
+   C) 3  
+   D) 4
 
-   answer: D — 127.0.0.1  
+   answer: D — 4  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: D) 127.0.0.1.** 127.0.0.1 is the loopback address, which always points back to the local computer itself.
+   **Correct answer: D) 4.** The Internet protocol suite (TCP/IP model) has four layers: Application, Transport, Internet and Network Access (Link).
 
-   Data sent to a **loopback address** never goes out on the network. The TCP/IP software turns it around inside the same machine. Developers use it to test a server program on their own PC (`http://localhost`), and network staff use `ping 127.0.0.1` to check that TCP/IP is working on the computer. The whole range 127.0.0.0/8 is reserved for loopback, and 127.0.0.1 is its standard address.
+   The **TCP/IP model** is the practical model the Internet is built on, defined in RFC 1122. It is simpler than the seven-layer OSI model. Its **Application** layer does the work of OSI's application, presentation and session layers. Its **Transport** layer (TCP, UDP) gives process-to-process delivery. Its **Internet** layer (IP) routes packets between networks. Its **Network Access** layer does the job of OSI's data link and physical layers.
+
+   ![The four layers of the TCP/IP model: Application, Transport, Internet and Network Access (Link)](images/computer-networks-tcp-ip-four-layers.webp)
+   *Figure: The four-layer TCP/IP model. Source: GeeksforGeeks.*
 
    Why the other options are wrong:
-   - **A) 1.1.1.1** is an ordinary public IP address (a known public DNS service).
-   - **B) 255.255.255.0** is a **subnet mask** (the default mask for Class C), not a host address.
-   - **C) 127.0.0.0** is the network address of the loopback block, not the host address used for loopback.
+   - **A) 7** is the number of layers in the **OSI** model, not TCP/IP.
+   - **B) 5** is the "hybrid" teaching model in some textbooks (it splits network access into data link and physical); the standard TCP/IP suite has 4.
+   - **C) 3** does not match any standard model.
 
    **Remember for the exam:**
-   - IPv4 loopback **127.0.0.1**, IPv6 loopback **::1**, name **localhost**.
-   - **255.255.255.255** = limited broadcast; **0.0.0.0** = unspecified / default route.
-   - Default masks: Class A 255.0.0.0, Class B 255.255.0.0, Class C 255.255.255.0.
-   - APIPA (no DHCP): **169.254.0.0/16**.
+
+   | OSI (7) | TCP/IP (4) |
+   |---|---|
+   | Application, Presentation, Session | Application |
+   | Transport | Transport |
+   | Network | Internet |
+   | Data Link, Physical | Network Access (Link) |
+
+   - OSI order (top to bottom): **A**ll **P**eople **S**eem **T**o **N**eed **D**ata **P**rocessing.
+   - TCP/IP was developed by the US DoD (ARPANET), so it is also called the **DoD model**.
 
    </details>
 
-87. **Which protocol is used for secured web browsing?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
+85. **Which protocol is used for secured web browsing?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
    A) WWW  
    B) RSA  
    C) https  
@@ -2721,40 +2660,7 @@
 
    </details>
 
-88. **How many layers Internet protocol suite?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
-   A) 7  
-   B) 5  
-   C) 3  
-   D) 4
-
-   answer: D — 4  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: D) 4.** The Internet protocol suite (TCP/IP) has four layers: Application, Transport, Internet and Network Access (Link).
-
-   The **Internet protocol suite** is named after its two main protocols, TCP and IP. Its standard description (RFC 1122) uses four layers. The **Application** layer holds HTTP, FTP, SMTP and DNS. The **Transport** layer holds TCP and UDP. The **Internet** layer holds IP, which addresses and routes packets. The **Network Access** (Link) layer moves frames over the physical network, for example Ethernet or Wi-Fi.
-
-   Why the other options are wrong:
-   - **A) 7** is the OSI reference model.
-   - **B) 5** is a teaching "hybrid" model used in some books, which splits the link layer into data link and physical.
-   - **C) 3** is not the layer count of any standard network model.
-
-   **Remember for the exam:**
-
-   | TCP/IP layer | OSI layers it covers | Example protocols |
-   |---|---|---|
-   | Application | Application, Presentation, Session | HTTP, FTP, SMTP, DNS |
-   | Transport | Transport | TCP, UDP |
-   | Internet | Network | IP, ICMP, IGMP |
-   | Network Access | Data Link, Physical | Ethernet, Wi-Fi, PPP |
-
-   - OSI = 7 layers, made by **ISO**; TCP/IP = 4 layers, made by the **US DoD**.
-
-   </details>
-
-89. **POP3(Post Office Protocol V3) is a protocol for-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
+86. **POP3(Post Office Protocol V3) is a protocol for-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
    A) Email Sending  
    B) Email Receiving  
    C) Email Composing  
@@ -2787,7 +2693,7 @@
 
    </details>
 
-90. **What does DNS database contain?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 486]*  
+87. **What does DNS database contain?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 486]*  
    A) Name server Records  
    B) Hostname-to-address records  
    C) Hostname Aliases  
@@ -2822,7 +2728,7 @@
 
    </details>
 
-91. **Which of the following ports would be commonly used for FTP traffic?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
+88. **Which of the following ports would be commonly used for FTP traffic?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
    a. 23  
    b. 22  
    c. 21  
@@ -2859,7 +2765,7 @@
 
    </details>
 
-92. **Which of the following is a commonly used protocol for VoIP network communication?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+89. **Which of the following is a commonly used protocol for VoIP network communication?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. SNMP  
    b. SSH  
    c. DNS  
@@ -2887,7 +2793,7 @@
 
    </details>
 
-93. **A reserved set of IP addresses in a DHCP scope is commonly assigned to which of the following network devices?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
+90. **A reserved set of IP addresses in a DHCP scope is commonly assigned to which of the following network devices?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
    a. Server  
    b. Workstation  
    c. Hub  
@@ -2921,7 +2827,7 @@
 
    </details>
 
-94. **What is SMTP?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
+91. **What is SMTP?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
    a. Simple Mail Transport protocol  
    b. Simple Mailer Transport protocol  
    c. Single Mail Transfer Protocol  
@@ -2954,7 +2860,7 @@
 
    </details>
 
-95. **VOID stands for ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
+92. **VOID stands for ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
    a. Voice Over Internet Protocol  
    b. Voice Over Instant Protocol  
    c. Variable Optical Internet Protocol  
@@ -2985,7 +2891,7 @@
 
    </details>
 
-96. **Which protocol is used to send an email over the Internet?** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 834]*  
+93. **Which protocol is used to send an email over the Internet?** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 834]*  
    (a) FTP  
    (b) SMTP  
    (c) HTTP  
@@ -3016,7 +2922,7 @@
 
    </details>
 
-97. **________is used to store web addresses for future use?** *[49th Special BCS (Computer Science) nipu bhai mcq 826]*  
+94. **________is used to store web addresses for future use?** *[49th Special BCS (Computer Science) nipu bhai mcq 826]*  
    (a) Routing  
    (b) DNS resolution  
    (c) Caching  
@@ -3045,9 +2951,9 @@
 
    </details>
 
-## Networking Fundamentals & Terminology (80)
+## Networking Fundamentals & Terminology (78)
 
-### Core Networking Concepts & Protocols (68)
+### Core Networking Concepts & Protocols (66)
 
 1. **Which command is commonly used to test network connectivity between two hosts?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) format  
@@ -3554,7 +3460,7 @@
 
    </details>
 
-15. **In a network, the response and transit time is used to assess—[ নেটওয়ার্কে রেসপন্স এবং ট্রানজিট টাইম কী মূল্যায়নের জন্য ব্যবহৃত হয়? ]** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 502 (ET: ANZA)]*  
+15. **In a network, the response and transit time is used to assess-** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT) 2024 nipu bhai mcq 482], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 897], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 502 (ET: ANZA)]*  
    (a) Reliability  
    (b) Longevity  
    (c) Performance  
@@ -3591,44 +3497,7 @@
 
    </details>
 
-16. **In a network, the response and transit time is used to assess-** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT) 2024 nipu bhai mcq 482], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 897]*  
-   (a) Reliability  
-   (b) Longevity  
-   (c) Performance  
-   (d) Security
-
-   answer: c — Performance  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Performance.** Transit time and response time tell us how fast the network moves data, which is what network *performance* means.
-
-   A network is judged by three main criteria: **performance**, **reliability** and **security**.
-   - **Transit time** is the time a message takes to travel from one device to another.
-   - **Response time** is the time between sending a request and getting the answer back.
-
-   If these times are short, the network performs well. Performance also depends on the number of users, the type of medium, the hardware and the software. It is often measured by two more numbers: **throughput** (how much data actually gets through per second; higher is better) and **delay** (latency; lower is better).
-
-   **Why the other options are wrong**
-   - **(a) Reliability** – measured by how often the network fails, how long it takes to recover, and how well it survives disasters.
-   - **(b) Longevity** – how long equipment lasts; it is not one of the standard network criteria.
-   - **(d) Security** – about protecting data from unauthorised access, damage and viruses, and having recovery policies.
-
-   **Remember for the exam**
-
-   | Criterion | Measured by |
-   |---|---|
-   | Performance | transit time, response time, throughput, delay |
-   | Reliability | frequency of failure, recovery time, robustness in catastrophe |
-   | Security | protection from unauthorised access, viruses, data loss |
-
-   - **Bandwidth** = the maximum possible rate; **throughput** = the rate actually achieved.
-   - Latency = propagation time + transmission time + queuing time + processing delay.
-
-   </details>
-
-17. **Given, IP address: 102.168.1.50 and Subnet Mask: 255.255.255.240** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 397 (ET: JOCL)]*  
+16. **Given, IP address: 102.168.1.50 and Subnet Mask: 255.255.255.240** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 397 (ET: JOCL)]*  
    i. Find the range of valid host address?  
    ii. Find Network Address?  
    iii. Find Broadcast address?
@@ -3673,7 +3542,7 @@
 
    </details>
 
-18. **Set of rules is called _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
+17. **Set of rules is called _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
    a) domain  
    b) resource locator  
    c) hypertext  
@@ -3706,7 +3575,7 @@
 
    </details>
 
-19. **a) Write full form: DHCP and ARP** *[Financial Reporting Council Bangladesh Junior IT Manager 10.05.2024 compact it 402 (ET: FRCB)]*  
+18. **a) Write full form: DHCP and ARP** *[Financial Reporting Council Bangladesh Junior IT Manager 10.05.2024 compact it 402 (ET: FRCB)]*  
    b) Answer the following question give IP  
    192. 168.10.100/26  
    (i) Find Network address.  
@@ -3756,7 +3625,7 @@
 
    </details>
 
-20. **From the given table of IP addresses, identify which address is a Loopback address. Explain the reason behind your answer and mention the standard range of loopback addresses.** *[BGDCL (Bakhrabad Gas) Assistant Engineer 15.03.2024 bitbox it book 382 (ET: BUET)]*
+19. **From the given table of IP addresses, identify which address is a Loopback address. Explain the reason behind your answer and mention the standard range of loopback addresses.** *[BGDCL (Bakhrabad Gas) Assistant Engineer 15.03.2024 bitbox it book 382 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -3786,7 +3655,7 @@
 
    </details>
 
-21. **You are given the IP address 192.168.10.100/26. Answer the following question.** *[NSDA Assistant Programmer 10.03.2024 bitbox it book 378 (ET: NSDA)]*  
+20. **You are given the IP address 192.168.10.100/26. Answer the following question.** *[NSDA Assistant Programmer 10.03.2024 bitbox it book 378 (ET: NSDA)]*  
    a) What is the subnet address?  
    b) What is the first valid host address?  
    c) What is the last valid host address?  
@@ -3829,7 +3698,7 @@
 
    </details>
 
-22. **Which protocol is used to send emails? [ ইমেইল পাঠানোর জন্য কোন প্রোটোকল ব্যবহৃত হয়? ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 349 (ET: ANZA)]*  
+21. **Which protocol is used to send emails? [ ইমেইল পাঠানোর জন্য কোন প্রোটোকল ব্যবহৃত হয়? ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 349 (ET: ANZA)]*  
    (a) FTP  
    (b) HTTP  
    (c) SMTP  
@@ -3862,7 +3731,7 @@
 
    </details>
 
-23. **When a host on network A sends a message to a host on network B, which address does the router look at?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
+22. **When a host on network A sends a message to a host on network B, which address does the router look at?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
    (a) Port  
    (b) IP  
    (c) Physical  
@@ -3902,7 +3771,7 @@
 
    </details>
 
-24. **Mapping of a known IP address to a MAC layer address is done by which of the following protocols?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
+23. **Mapping of a known IP address to a MAC layer address is done by which of the following protocols?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
    a) Dynamic Host Control Protocol (DHCP)  
    b) Open Shortest Path First (OSPF) Protocol  
    c) Address Resolution Protocol (ARP)  
@@ -3941,7 +3810,7 @@
 
    </details>
 
-25. **A workstation has just been installed on an Ethernet LAN, but cannot communicate with the network. What should you check first?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
+24. **A workstation has just been installed on an Ethernet LAN, but cannot communicate with the network. What should you check first?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
    a) Reinstall the network protocols  
    b) Reinstall the network interface card driver  
    c) Verify the IP configuration on the workstation  
@@ -3969,7 +3838,7 @@
 
    </details>
 
-26. **The combination of an IP address and a port number is known as ____.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 86 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 943]*  
+25. **The combination of an IP address and a port number is known as ____.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 86 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 943]*  
     a. network number  
     b. socket address  
     c. subnet mask number  
@@ -4012,7 +3881,7 @@
     answer: a — 0  
     explanation: The sum of v[i,j] = i-j is 0, because every (i-j) cancels with (j-i).
 
-27. **The combination of an IP address and a port number is known as ____.** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
+26. **The combination of an IP address and a port number is known as ____.** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
    a. Network number  
    b. Socket address  
    c. Subnet mask number  
@@ -4046,7 +3915,7 @@
 
    </details>
 
-28. **The address resolution protocol (ARP) is used for-** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
+27. **The address resolution protocol (ARP) is used for-** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 79 (ET: N/A)]*  
    a. Finding the IP address from the DNS  
    b. Finding the IP address of the default gateway  
    c. Finding the IP address that corresponds to a MAC address  
@@ -4083,7 +3952,7 @@
 
    </details>
 
-29. **ARPANET stands for-** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
+28. **ARPANET stands for-** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
    a. Advanced Research Project Automatic Network  
    b. Advanced Research Programmed Auto Network  
    c. Advanced Research Project Agency Network  
@@ -4110,7 +3979,7 @@
 
    </details>
 
-30. **কম্পিউটারকে নিম্নলিখিতভাবে Internet এর সাথে সংযুক্ত করা যায়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
+29. **কম্পিউটারকে নিম্নলিখিতভাবে Internet এর সাথে সংযুক্ত করা যায়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
    A) Phase-line modem  
    B) DSL  
    C) Cable modem  
@@ -4143,7 +4012,7 @@
 
    </details>
 
-31. **কোনটি প্রথম Network?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)]*  
+30. **কোনটি প্রথম Network?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)]*  
    A) CNNET  
    B) NSFNET  
    C) ASPANET  
@@ -4172,7 +4041,7 @@
 
    </details>
 
-32. **ইন্টারনেট নেটওয়ার্কে Media Access করার জন্য কোন পদ্ধতি ব্যবহৃত হয়?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
+31. **ইন্টারনেট নেটওয়ার্কে Media Access করার জন্য কোন পদ্ধতি ব্যবহৃত হয়?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    (a) CSMA/CD  
    (b) CSMA/CA  
    (c) Polling  
@@ -4212,7 +4081,7 @@
 
    </details>
 
-33. **IP address থেকে MAC address আনার protocol কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 466], [BPSC Assistant Programmer 2020 nipu bhai mcq 484]*  
+32. **IP address থেকে MAC address আনার protocol কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 466], [BPSC Assistant Programmer 2020 nipu bhai mcq 484]*  
    A) RIP  
    B) BGP  
    C) ARP  
@@ -4247,7 +4116,7 @@
 
    </details>
 
-34. **Handshaking procedure takes place in ________.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
+33. **Handshaking procedure takes place in ________.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
    a) TCP  
    b) UDP  
    c) ARP  
@@ -4288,7 +4157,7 @@
 
    </details>
 
-35. **“The time to communicate between Bangladesh and USA is the same as that to communicate between two adjacent houses is Bangladesh”- In which case is the above true?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)]*  
+34. **“The time to communicate between Bangladesh and USA is the same as that to communicate between two adjacent houses is Bangladesh”- In which case is the above true?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)]*  
    A) Satellite  
    B) Fiber Optic  
    C) Twisted Pair  
@@ -4315,43 +4184,7 @@
 
    </details>
 
-36. **Which of the standard protocol for network management features?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
-   A) SNMP  
-   B) SNA  
-   C) FTP  
-   D) SMTP
-
-   answer: A — SNMP  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: A) SNMP.** SNMP (Simple Network Management Protocol) is the standard internet protocol for monitoring and managing network devices.
-
-   **Network management** means watching routers, switches, servers and printers, reading their status and changing their settings from one central place. SNMP does this with three parts:
-   - **Manager (NMS)** – the central software that asks questions and sends commands.
-   - **Agent** – small software inside each managed device that answers the manager.
-   - **MIB (Management Information Base)** – the database of values (such as interface speed or error count) that the agent keeps.
-
-   The manager uses **GetRequest**, **GetNextRequest** and **SetRequest**; the agent answers with a **Response** and can also send an unrequested alert called a **Trap**.
-
-   ![SNMP architecture: agent devices with MIB database and SNMP agent software talk over the network to an SNMP manager with NMS](images/computer-networks-snmp-architecture.jpg)
-   *Figure: SNMP manager, agents and MIB. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong:**
-   - **SNA** (Systems Network Architecture) – IBM's own old network architecture, not the standard management protocol.
-   - **FTP** (File Transfer Protocol) – copies files between computers, ports 20/21.
-   - **SMTP** (Simple Mail Transfer Protocol) – sends email, port 25.
-
-   **Remember for the exam:**
-   - SNMP is an application-layer protocol that runs on **UDP**: port **161** (manager → agent requests), port **162** (traps).
-   - Versions: SNMPv1, SNMPv2c (community strings), SNMPv3 (adds authentication and encryption).
-   - MIB objects are named by an **OID** (object identifier); their structure follows SMI.
-   - Other management tools: RMON (remote monitoring), ICMP-based `ping`/`traceroute`.
-
-   </details>
-
-37. **Which of the following is not a standard synchronous communication protocol?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 217 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
+35. **Which of the following is not a standard synchronous communication protocol?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 217 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
    A) SDLC  
    B) SLIP  
    C) PAS  
@@ -4385,7 +4218,7 @@
 
    </details>
 
-38. **The abbreviation of bps stands for-** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
+36. **The abbreviation of bps stands for-** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
    A. bytes per second  
    B. bit per second  
    C. bandwidth per second  
@@ -4412,7 +4245,7 @@
 
    </details>
 
-39. **FTP site are often called ________** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
+37. **FTP site are often called ________** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
    A. Server  
    B. host  
    C. groups  
@@ -4441,7 +4274,7 @@
 
    </details>
 
-40. **An email address has a user name, the @ symbol and the ________ computer's Name** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
+38. **An email address has a user name, the @ symbol and the ________ computer's Name** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
    A. Provider  
    B. Host  
    C. Server  
@@ -4469,7 +4302,7 @@
 
    </details>
 
-41. **Wi-Fi stands for the Wireless ________** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
+39. **Wi-Fi stands for the Wireless ________** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
    A. Fidelity  
    B. Final  
    C. Fidel  
@@ -4503,7 +4336,7 @@
 
    </details>
 
-42. **Sockets and Winsock কোন ধরনের সফটওয়্যারের উদাহরণ?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
+40. **Sockets and Winsock কোন ধরনের সফটওয়্যারের উদাহরণ?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
    A. VCR  
    B. DSL  
    C. IPX  
@@ -4532,7 +4365,7 @@
 
    </details>
 
-43. **The ratio of number of successful calls to the number of all call attempts is known as:** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
+41. **The ratio of number of successful calls to the number of all call attempts is known as:** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
    A. Call back rate (CBR)  
    B. Call completion rate (CCR)  
    C. Busy hour call rate (BHCR)  
@@ -4565,7 +4398,7 @@
 
    </details>
 
-44. **What is the acceptance value of dividing point between the wander and jitter?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+42. **What is the acceptance value of dividing point between the wander and jitter?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. 200 Hz  
    B. 50 Hz  
    C. 20 Hz  
@@ -4596,7 +4429,7 @@
 
    </details>
 
-45. **If the voice channel is free in PSTN then what would be the maximum data rate supported by 3.1 KHz bandwidth of voice channel?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+43. **If the voice channel is free in PSTN then what would be the maximum data rate supported by 3.1 KHz bandwidth of voice channel?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. 4000 bps  
    B. 5000 bps  
    C. 6000 bps  
@@ -4633,7 +4466,7 @@
 
    </details>
 
-46. **Which one transfers data at the highest speed?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+44. **Which one transfers data at the highest speed?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. UTP  
    B. STP  
    C. Co-axial-cable  
@@ -4668,7 +4501,7 @@
 
    </details>
 
-47. **Which one acts as the backbone of global village?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+45. **Which one acts as the backbone of global village?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. Hardware  
    B. Software  
    C. Networks and connectivity  
@@ -4696,7 +4529,7 @@
 
    </details>
 
-48. **Which of the following is not standard synchronous communication protocol?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 483], [Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 484], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
+46. **Which of the following is not standard synchronous communication protocol?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 483], [Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 484], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
    A) PAS  
    B) SDLC  
    C) SLIP  
@@ -4730,43 +4563,7 @@
 
    </details>
 
-49. **Which of the standard protocol for network management features?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 483], [Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 484], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
-   A) FTP  
-   B) SNA  
-   C) SNMP  
-   D) SMTP
-
-   answer: C — SNMP  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: C) SNMP.** SNMP (Simple Network Management Protocol) is the standard internet protocol for monitoring and managing network devices.
-
-   **Network management** means watching routers, switches, servers and printers, reading their status and changing their settings from one central place. SNMP does this with three parts:
-   - **Manager (NMS)** – the central software that asks questions and sends commands.
-   - **Agent** – small software inside each managed device that answers the manager.
-   - **MIB (Management Information Base)** – the database of values (such as interface speed or error count) that the agent keeps.
-
-   The manager uses **GetRequest**, **GetNextRequest** and **SetRequest**; the agent answers with a **Response** and can also send an unrequested alert called a **Trap**.
-
-   ![SNMP architecture: agent devices with MIB database and SNMP agent software talk over the network to an SNMP manager with NMS](images/computer-networks-snmp-architecture.jpg)
-   *Figure: SNMP manager, agents and MIB. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong:**
-   - **FTP** (File Transfer Protocol) – copies files between computers, ports 20/21.
-   - **SNA** (Systems Network Architecture) – IBM's own old network architecture, not the standard management protocol.
-   - **SMTP** (Simple Mail Transfer Protocol) – sends email, port 25.
-
-   **Remember for the exam:**
-   - SNMP is an application-layer protocol that runs on **UDP**: port **161** (manager → agent requests), port **162** (traps).
-   - Versions: SNMPv1, SNMPv2c (community strings), SNMPv3 (adds authentication and encryption).
-   - MIB objects are named by an **OID** (object identifier); their structure follows SMI.
-   - Other management tools: RMON (remote monitoring), ICMP-based `ping`/`traceroute`.
-
-   </details>
-
-50. **A path for carrying signals between a source and a destination is known as-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)], [Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 484], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
+47. **A path for carrying signals between a source and a destination is known as-** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)], [Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 484], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
    A) Router  
    B) Channel  
    C) Link  
@@ -4794,7 +4591,7 @@
 
    </details>
 
-51. **Which of the following medium is used for broadband local networks?** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
+48. **Which of the following medium is used for broadband local networks?** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
    A) Coaxial  
    B) Optic fiber  
    C) CATV  
@@ -4826,7 +4623,43 @@
 
    </details>
 
-52. **How many layers are there in the software part of networking framework?** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 485], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
+49. **Which of the standard protocol for network management features?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)], [Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 483], [Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 484], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015]*  
+   A) SNMP  
+   B) SNA  
+   C) FTP  
+   D) SMTP
+
+   answer: A — SNMP  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) SNMP.** SNMP (Simple Network Management Protocol) is the standard internet protocol for monitoring and managing network devices.
+
+   **Network management** means watching routers, switches, servers and printers, reading their status and changing their settings from one central place. SNMP does this with three parts:
+   - **Manager (NMS)** – the central software that asks questions and sends commands.
+   - **Agent** – small software inside each managed device that answers the manager.
+   - **MIB (Management Information Base)** – the database of values (such as interface speed or error count) that the agent keeps.
+
+   The manager uses **GetRequest**, **GetNextRequest** and **SetRequest**; the agent answers with a **Response** and can also send an unrequested alert called a **Trap**.
+
+   ![SNMP architecture: agent devices with MIB database and SNMP agent software talk over the network to an SNMP manager with NMS](images/computer-networks-snmp-architecture.jpg)
+   *Figure: SNMP manager, agents and MIB. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong:**
+   - **SNA** (Systems Network Architecture) – IBM's own old network architecture, not the standard management protocol.
+   - **FTP** (File Transfer Protocol) – copies files between computers, ports 20/21.
+   - **SMTP** (Simple Mail Transfer Protocol) – sends email, port 25.
+
+   **Remember for the exam:**
+   - SNMP is an application-layer protocol that runs on **UDP**: port **161** (manager → agent requests), port **162** (traps).
+   - Versions: SNMPv1, SNMPv2c (community strings), SNMPv3 (adds authentication and encryption).
+   - MIB objects are named by an **OID** (object identifier); their structure follows SMI.
+   - Other management tools: RMON (remote monitoring), ICMP-based `ping`/`traceroute`.
+
+   </details>
+
+50. **How many layers are there in the software part of networking framework?** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 485], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
    A) Three  
    B) Seven  
    C) Four  
@@ -4867,7 +4700,7 @@
 
    </details>
 
-53. **The full form of “Wi-Fi” is-** *[Combined Bank Senior Officer (IT) 2018 compact it 224 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
+51. **The full form of “Wi-Fi” is-** *[Combined Bank Senior Officer (IT) 2018 compact it 224 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
    A) Wireless Internet  
    B) Wireless-Fidelity  
    C) Wireless Field  
@@ -4901,7 +4734,7 @@
 
    </details>
 
-54. **Which of the following defines the addressing capabilities of the networking?** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 485], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
+52. **Which of the following defines the addressing capabilities of the networking?** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 485], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
    A) OSL  
    B) NAT  
    C) TCP  
@@ -4935,7 +4768,7 @@
 
    </details>
 
-55. **RPC provides a(an) ________ on the client side, a separate one for each remote procedure.** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
+53. **RPC provides a(an) ________ on the client side, a separate one for each remote procedure.** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
    A) stub  
    B) identifier  
    C) name  
@@ -4970,7 +4803,7 @@
 
    </details>
 
-56. **“The time to communicate between Bangladesh and USA is the same as that to communicate between two adjacent houses in Bangladesh,”- In which case is the above true?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
+54. **“The time to communicate between Bangladesh and USA is the same as that to communicate between two adjacent houses in Bangladesh,”- In which case is the above true?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
    A) Fiber optic  
    B) Satellite  
    C) Twisted pair  
@@ -4999,7 +4832,7 @@
 
    </details>
 
-57. **Which of the following is not a standard synchronous communication protocol?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
+55. **Which of the following is not a standard synchronous communication protocol?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
    A) SDLC  
    B) PAS  
    C) SLIP  
@@ -5034,7 +4867,7 @@
 
    </details>
 
-58. **Which of the following medium is used for broadband local networks?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
+56. **Which of the following medium is used for broadband local networks?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
    A) Coaxial  
    B) Optic fiber  
    C) CATV  
@@ -5062,7 +4895,7 @@
 
    </details>
 
-59. **Which of the following is an example of a client server model?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
+57. **Which of the following is an example of a client server model?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
    A) TELNET  
    B) FTP  
    C) DNS  
@@ -5101,7 +4934,7 @@
 
    </details>
 
-60. **In client server system what does the client program?** *[DESCO Assistant Engineer (CSE) 2016 compact it 258 (ET: N/A)]*  
+58. **In client server system what does the client program?** *[DESCO Assistant Engineer (CSE) 2016 compact it 258 (ET: N/A)]*  
    a. Share data with other computer  
    b. Serve information to others computer  
    c. control others connected computers  
@@ -5130,7 +4963,7 @@
 
    </details>
 
-61. **Typical data transfer rates in LAN are of the order of-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+59. **Typical data transfer rates in LAN are of the order of-** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
    A) Bits per sec  
    B) Kilobits per sec  
    C) Megabits per sec  
@@ -5164,7 +4997,7 @@
 
    </details>
 
-62. **What type of architecture does Skype use while conversation?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 486]*  
+60. **What type of architecture does Skype use while conversation?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 486]*  
    A) Client Server Architecture  
    B) Peer to Peer Architecture  
    C) Service oriented architecture  
@@ -5192,7 +5025,7 @@
 
    </details>
 
-63. **Which approach is used in the client server model of the cluster?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1053]*  
+61. **Which approach is used in the client server model of the cluster?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1053]*  
    A) Load configuration  
    B) FIFO  
    C) LIFO  
@@ -5226,7 +5059,7 @@
 
    </details>
 
-64. **Which type of internet connection might be compared to a regular telephone call in terms of its duration?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055], [Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 486]*  
+62. **Which type of internet connection might be compared to a regular telephone call in terms of its duration?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055], [Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 486]*  
    (a) Baseband  
    (b) Broadband  
    (c) Dial up  
@@ -5254,7 +5087,7 @@
 
    </details>
 
-65. **An administrator would like to monitor the network to evaluate which employees are using an excessive amount of bandwidth on peer to peer sharing services. Which of the following monitoring techniques would be best?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
+63. **An administrator would like to monitor the network to evaluate which employees are using an excessive amount of bandwidth on peer to peer sharing services. Which of the following monitoring techniques would be best?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
    a. Stateful packet inspection  
    b. Load balancing  
    c. Packet sniffing  
@@ -5282,7 +5115,7 @@
 
    </details>
 
-66. **Rules used to establish & maintain communication is called ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
+64. **Rules used to establish & maintain communication is called ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
    a. Dialogue  
    b. Protocol  
    c. Agenda  
@@ -5309,7 +5142,7 @@
 
    </details>
 
-67. **Which of the following does not require a computer for transmission?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
+65. **Which of the following does not require a computer for transmission?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
    a. E-mail  
    b. Fax  
    c. Webiner  
@@ -5342,7 +5175,7 @@
 
    </details>
 
-68. **Answer the following short questions: 5*2=10 \*\*(Bangladesh Computer Council (BCC) Post: AP/TW Mark: 4*10=40; Date: 18 Oct 2025) \*\*** *[bitbox it book 242]*  
+66. **Answer the following short questions: 5*2=10 \*\*(Bangladesh Computer Council (BCC) Post: AP/TW Mark: 4*10=40; Date: 18 Oct 2025) \*\*** *[bitbox it book 242]*  
    a. What is API?  
    b. What is the port number of DNS?  
    c. Why is NAND called a universal gate?  
@@ -7706,7 +7539,7 @@
 
    </details>
 
-## Subnetting & IP Addressing (55)
+## Subnetting & IP Addressing (51)
 
 1. **How many usable host addresses are available in a conventional IPv4 /27 subnet?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) 14  
@@ -8604,39 +8437,7 @@
 
    </details>
 
-26. **Which of the following is a private IP address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One]*  
-   (ক) 12.0.0.1  
-   (খ) 168.172.19.39  
-   (গ) 172.15.14.36  
-   (ঘ) 192.168.24.43
-
-   answer: ঘ — 192.168.24.43  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ঘ) 192.168.24.43.** It lies in 192.168.0.0/16, a private range; none of the other three addresses falls in any private block.
-
-   RFC 1918 sets aside three ranges as **private IP addresses**. They work only inside local networks and are not routed on the Internet; NAT is needed to reach the Internet from them. 192.168.24.43 is inside 192.168.0.0 – 192.168.255.255, so it is private.
-
-   Why the other options are wrong:
-   - **(ক) 12.0.0.1** — public; the private Class A block is 10.x.x.x only.
-   - **(খ) 168.172.19.39** — public; the numbers only look like the private ranges.
-   - **(গ) 172.15.14.36** — public; the private Class B block runs from 172.16 to 172.31, and 15 is below 16.
-
-   **Remember for the exam**
-
-   | Class | Private range | CIDR block |
-   |---|---|---|
-   | A | 10.0.0.0 – 10.255.255.255 | 10.0.0.0/8 |
-   | B | 172.16.0.0 – 172.31.255.255 | 172.16.0.0/12 |
-   | C | 192.168.0.0 – 192.168.255.255 | 192.168.0.0/16 |
-
-   - Not private but special: 127.0.0.0/8 (loopback), 169.254.0.0/16 (APIPA).
-
-   </details>
-
-27. **An organization is granted a block; one address is 2.2.2.64/20. The organization needs 10 subnets. What is the subnet prefix length?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 483], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+26. **An organization is granted a block; one address is 2.2.2.64/20. The organization needs 10 subnets. What is the subnet prefix length?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 483], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
    (ক) /20  
    (খ) /24  
    (গ) /23  
@@ -8669,25 +8470,25 @@
 
    </details>
 
-28. **Which of the following is a private IP address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
-   (a) 12.0.0.1  
-   (b) 168.172.19.39  
-   (c) 172.15.14.36  
-   (d) 192.168.24.43
+27. **Which of the following is a private IP address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+   (ক) 12.0.0.1  
+   (খ) 168.172.19.39  
+   (গ) 172.15.14.36  
+   (ঘ) 192.168.24.43
 
-   answer: d — 192.168.24.43  
+   answer: ঘ — 192.168.24.43  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (d) 192.168.24.43.** It is inside the private range 192.168.0.0 – 192.168.255.255; the other three are public addresses.
+   **Correct answer: (ঘ) 192.168.24.43.** It lies in 192.168.0.0/16, a private range; none of the other three addresses falls in any private block.
 
-   **Private IP addresses** (defined in RFC 1918) are used only inside homes and organisations. Internet routers do not forward them, so the same private addresses can be reused in millions of networks. A router with NAT translates them to a public address when a device goes online.
+   RFC 1918 sets aside three ranges as **private IP addresses**. They work only inside local networks and are not routed on the Internet; NAT is needed to reach the Internet from them. 192.168.24.43 is inside 192.168.0.0 – 192.168.255.255, so it is private.
 
    Why the other options are wrong:
-   - **(a) 12.0.0.1** — public; only 10.x.x.x is private in Class A.
-   - **(b) 168.172.19.39** — public; it only looks like a mix of "172" and "168".
-   - **(c) 172.15.14.36** — public; the private Class B block starts at 172.16.0.0, so 172.15 is just outside it.
+   - **(ক) 12.0.0.1** — public; the private Class A block is 10.x.x.x only.
+   - **(খ) 168.172.19.39** — public; the numbers only look like the private ranges.
+   - **(গ) 172.15.14.36** — public; the private Class B block runs from 172.16 to 172.31, and 15 is below 16.
 
    **Remember for the exam**
 
@@ -8697,11 +8498,11 @@
    | B | 172.16.0.0 – 172.31.255.255 | 172.16.0.0/12 |
    | C | 192.168.0.0 – 192.168.255.255 | 192.168.0.0/16 |
 
-   - Special but not private: 127.0.0.0/8 (loopback), 169.254.0.0/16 (APIPA / link-local), 100.64.0.0/10 (carrier-grade NAT).
+   - Not private but special: 127.0.0.0/8 (loopback), 169.254.0.0/16 (APIPA).
 
    </details>
 
-29. **What is the network address for the IP address 178.112.13.10/8?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
+28. **What is the network address for the IP address 178.112.13.10/8?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
    a) 178.0.0.0  
    b) 178.112.0.0  
    c) 255.0.0.0  
@@ -8736,7 +8537,7 @@
 
    </details>
 
-30. **Which one is the loopback address?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
+29. **Which one is the loopback address?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
    a) 255.255.255.0  
    b) 127.0.0.1  
    c) 255.0.0.0  
@@ -8770,7 +8571,7 @@
 
    </details>
 
-31. **On a class B network, how many hosts are available at each site with subnet mask of 248?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 924]*  
+30. **On a class B network, how many hosts are available at each site with subnet mask of 248?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 924]*  
    (a) 16,382  
    (b) 8,190  
    (c) 4,094  
@@ -8807,7 +8608,7 @@
 
    </details>
 
-32. **Which of the following is not a valid IP address?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
+31. **Which of the following is not a valid IP address?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
    a. 3FFE::1:200:F8FF:FE75:50DF  
    b. 10.25.26.24  
    c. ABCD::100::F8FF:FE75:50DF  
@@ -8841,7 +8642,7 @@
 
    </details>
 
-33. **Network 10.20.30.0 was assigned to the ITGod company to connect its ISP. The administrator of ITGod would like to configure one router with commands to access the internet. Which commands could be configured on the Gateway Router to allow internet access to the center network?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)]*  
+32. **Network 10.20.30.0 was assigned to the ITGod company to connect its ISP. The administrator of ITGod would like to configure one router with commands to access the internet. Which commands could be configured on the Gateway Router to allow internet access to the center network?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)]*  
    A. Gateway(config)# ip route 0.0.0.0 0.0.0.0 10.20.30.2  
    B. Gateway(config)# router rip  
    C. Gateway(config)# network 10.20.30.0  
@@ -8875,7 +8676,7 @@
 
    </details>
 
-34. **Classless Inter Domain Routing (CIDR) receives a packet with address 131.23.151.76. The routers routing table has the following entries** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)]*  
+33. **Classless Inter Domain Routing (CIDR) receives a packet with address 131.23.151.76. The routers routing table has the following entries** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)]*  
    | Prefix | Output Interface |  
    |---|---|  
    | 131.16.0.0/12 | 3 |  
@@ -8921,7 +8722,7 @@
 
    </details>
 
-35. **Suppose you need to assign IPv4 address to two computers of your company so that the both computers belong to the subnet. 255.255.255.240. Which of the following is a valid assignment?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 185 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 997]*  
+34. **Suppose you need to assign IPv4 address to two computers of your company so that the both computers belong to the subnet. 255.255.255.240. Which of the following is a valid assignment?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 185 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 997]*  
    a. 172.16.5.14 and 172.16.5.17  
    b. 172.16.5.17 and 172.16.5.29  
    c. 172.16.5.29 and 172.16.5.33  
@@ -8956,35 +8757,7 @@
 
    </details>
 
-36. **How many IP addresses can be assigned using IPv4 techniques?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)]*  
-   a) 2^{32}  
-   b) 2^{64}  
-   c) 4^{32}  
-   d) 4^{64}
-
-   answer: a — 2^{32}  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: a) 2^{32}.** An IPv4 address is 32 bits long, so there are $2^{32}$ possible addresses (about 4.29 billion).
-
-   Each bit can be 0 or 1. With 32 bits, the number of different patterns is $2 \times 2 \times \dots$ (32 times) $= 2^{32} = 4,294,967,296$. That is the full IPv4 address space. In practice fewer addresses are usable on the Internet, because some blocks are reserved (private, loopback, multicast and so on). This shortage is the main reason IPv6 was created.
-
-   Why the other options are wrong:
-   - **b) 2^{64}** – 64 bits is the size of the *interface ID* half of an IPv6 address, not an IPv4 address.
-   - **c) 4^{32}** – equals $2^{64}$; wrong for the same reason.
-   - **d) 4^{64}** – equals $2^{128}$, which is the IPv6 address space.
-
-   **Remember for the exam**
-   - IPv4: 32 bits, 4 octets, $2^{32} \approx 4.3$ billion addresses, dotted-decimal notation.
-   - IPv6: 128 bits, 8 groups of 16 bits, $2^{128}$ addresses, hexadecimal with colons.
-   - Each IPv4 octet = 8 bits, value 0 – 255.
-   - IPv4 header minimum 20 bytes; IPv6 base header fixed 40 bytes.
-
-   </details>
-
-37. **Class C IP address is for ________ bit network.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)]*  
+35. **Class C IP address is for ________ bit network.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)]*  
    A) 24  
    B) 32  
    C) 64  
@@ -9018,7 +8791,7 @@
 
    </details>
 
-38. **উল্লেখিত কোনটি Private IP address?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
+36. **উল্লেখিত কোনটি Private IP address?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    A) 192.169.10.10  
    B) 11.5.10.10  
    C) 1.1.1.1  
@@ -9053,7 +8826,7 @@
 
    </details>
 
-39. **A Class C IP address uses ___ bits for the network part.** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
+37. **A Class C IP address uses ___ bits for the network part.** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
    (a) 8  
    (b) 16  
    (c) 24  
@@ -9085,7 +8858,7 @@
 
    </details>
 
-40. **Suppose, a Class C network address is 192.168.10.0 and subnet mask is 255.255.255.192. How many valid hosts per subnet can be obtainable?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 968]*  
+38. **Suppose, a Class C network address is 192.168.10.0 and subnet mask is 255.255.255.192. How many valid hosts per subnet can be obtainable?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 968]*  
    a) 62  
    b) 30  
    c) 14  
@@ -9127,39 +8900,133 @@
 
    </details>
 
-41. **How many IP addresses can be assigned using the IPv4 technique?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 985], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
-   (a) $2^{32}$  
-   (b) $2^{64}$  
-   (c) $4^{32}$  
-   (d) $4^{64}$
+39. **How many IP addresses can be assigned using IPv4 techniques?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 985], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
+   a) 2^{32}  
+   b) 2^{64}  
+   c) 4^{32}  
+   d) 4^{64}
 
-   answer: a — $2^{32}$  
+   answer: a — 2^{32}  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (a) $2^{32}$.** IPv4 addresses are 32 bits long, and 32 bits can form $2^{32}$ different values – about 4.3 billion addresses.
+   **Correct answer: a) 2^{32}.** An IPv4 address is 32 bits long, so there are $2^{32}$ possible addresses (about 4.29 billion).
 
-   Every bit has two possible values (0 or 1). So the number of distinct 32-bit patterns is $2^{32} = 4,294,967,296$. This is the total IPv4 *address space*. Not all of it can be used on the public Internet, because blocks are reserved for private networks, loopback (127.0.0.0/8), multicast (Class D) and experiments (Class E). Running out of IPv4 addresses led to NAT and to IPv6.
+   Each bit can be 0 or 1. With 32 bits, the number of different patterns is $2 \times 2 \times \dots$ (32 times) $= 2^{32} = 4,294,967,296$. That is the full IPv4 address space. In practice fewer addresses are usable on the Internet, because some blocks are reserved (private, loopback, multicast and so on). This shortage is the main reason IPv6 was created.
 
    Why the other options are wrong:
-   - **(b) $2^{64}$** – the size of the 64-bit interface ID in IPv6, not IPv4.
-   - **(c) $4^{32}$** – this equals $2^{64}$, so it is also wrong.
-   - **(d) $4^{64}$** – this equals $2^{128}$, the IPv6 address space.
+   - **b) 2^{64}** – 64 bits is the size of the *interface ID* half of an IPv6 address, not an IPv4 address.
+   - **c) 4^{32}** – equals $2^{64}$; wrong for the same reason.
+   - **d) 4^{64}** – equals $2^{128}$, which is the IPv6 address space.
 
    **Remember for the exam**
-
-   | | IPv4 | IPv6 |
-   |---|---|---|
-   | Address length | 32 bits | 128 bits |
-   | Total addresses | $2^{32}$ | $2^{128}$ |
-   | Notation | dotted decimal (192.168.1.1) | hex with colons (2001:db8::1) |
-   | Header | 20 – 60 bytes | fixed 40 bytes |
-   | Loopback | 127.0.0.1 | ::1 |
+   - IPv4: 32 bits, 4 octets, $2^{32} \approx 4.3$ billion addresses, dotted-decimal notation.
+   - IPv6: 128 bits, 8 groups of 16 bits, $2^{128}$ addresses, hexadecimal with colons.
+   - Each IPv4 octet = 8 bits, value 0 – 255.
+   - IPv4 header minimum 20 bytes; IPv6 base header fixed 40 bytes.
 
    </details>
 
-42. **To divide a class C network into a maximum of 14 subnets – each capable of having up to 14 hosts, the subnet mask used should be:** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)]*  
+40. **Which class of IP address provides a maximum of only 254 host address per network ID?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
+   (a) Class A  
+   (b) Class B  
+   (c) Class C  
+   (d) Class D
+
+   answer: c — Class C  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Class C.** Class C keeps only 8 bits for hosts, so one network can have at most $2^8 - 2 = 254$ host addresses.
+
+   In classful IPv4 addressing, each class fixes how many bits are for the **network** and how many for the **host**. The number of usable hosts is $2^{h} - 2$, where $h$ is the host bits. We subtract 2 because the all-0s host part is the network address and the all-1s host part is the broadcast address. For Class C, $h = 8$, so 256 − 2 = 254.
+
+   Why the other options are wrong:
+   - **(a) Class A** – 24 host bits → 16,777,214 hosts per network.
+   - **(b) Class B** – 16 host bits → 65,534 hosts per network.
+   - **(d) Class D** – used for **multicast** groups; it has no network/host split and no host addresses.
+
+   **Remember for the exam**
+
+   | Class | First octet | Network / host bits | Default mask | Usable hosts per network |
+   |---|---|---|---|---|
+   | A | 1 – 126 | 8 / 24 | 255.0.0.0 (/8) | 2²⁴ − 2 = 16,777,214 |
+   | B | 128 – 191 | 16 / 16 | 255.255.0.0 (/16) | 2¹⁶ − 2 = 65,534 |
+   | C | 192 – 223 | 24 / 8 | 255.255.255.0 (/24) | 2⁸ − 2 = 254 |
+   | D | 224 – 239 | no split | none | multicast |
+   | E | 240 – 255 | no split | none | reserved / experimental |
+
+   - Number of networks: Class A $2^7 = 128$ (126 usable), Class B $2^{14} = 16,384$, Class C $2^{21} = 2,097,152$.
+
+   </details>
+
+41. **192.168.1.100 এই IP address টি কোন class এর অন্তর্ভুক্ত?** *[BPSC Assistant Network Engineer 2019 compact it 194 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 466]*  
+   A) Class A  
+   B) Class B  
+   C) Class C  
+   D) Class D
+
+   answer: C — Class C  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Class C.** The class is decided by the first octet. 192 falls in the Class C range 192 – 223.
+
+   In classful addressing you only need to look at the **first octet** (the first 8 bits). Class C addresses start with the bits `110`, which gives first-octet values 192 (`11000000`) to 223 (`11011111`). So 192.168.1.100 is Class C, with default mask 255.255.255.0: network part 192.168.1, host part 100. It is also a **private** address (192.168.0.0/16 is reserved for private networks).
+
+   ![IPv4 address classes A to E with their leading bits and network/host bit split: Class A 8 network bits, Class B 16, Class C 24, Class D multicast, Class E reserved](images/computer-networks-classful-ip-address-classes.webp)
+   *Figure: IPv4 classes and their network/host bits. Source: GeeksforGeeks.*
+
+   Why the other options are wrong:
+   - **A) Class A** – first octet 1 – 126.
+   - **B) Class B** – first octet 128 – 191.
+   - **D) Class D** – first octet 224 – 239 (multicast).
+
+   **Remember for the exam**
+
+   | Class | First octet | Network / host bits | Default mask | Usable hosts per network |
+   |---|---|---|---|---|
+   | A | 1 – 126 | 8 / 24 | 255.0.0.0 (/8) | 2²⁴ − 2 = 16,777,214 |
+   | B | 128 – 191 | 16 / 16 | 255.255.0.0 (/16) | 2¹⁶ − 2 = 65,534 |
+   | C | 192 – 223 | 24 / 8 | 255.255.255.0 (/24) | 2⁸ − 2 = 254 |
+   | D | 224 – 239 | no split | none | multicast |
+   | E | 240 – 255 | no split | none | reserved / experimental |
+
+   </details>
+
+42. **Which of the following TCP/IP addresses constitute the loopback address?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [nipu bhai mcq clouditorg exam], [ICB Assistant Programmer 2017 nipu bhai mcq 486], [Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 486], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016], [ICB Assistant Programmer 2017 nipu bhai mcq 1032], [Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
+   A) 1.1.1.1  
+   B) 255.255.255.255  
+   C) 127.0.0.0  
+   D) 127.0.0.1
+
+   answer: D — 127.0.0.1  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) 127.0.0.1.** 127.0.0.1 is the standard **loopback** address (hostname `localhost`); traffic sent to it never leaves the computer.
+
+   A **loopback address** sends packets back to the same device. It is used to test that the computer's own TCP/IP software (its *network stack*) works, and to run and test network programs locally without a real network. The whole block 127.0.0.0/8 (127.0.0.0 – 127.255.255.255) is reserved for loopback, but 127.0.0.1 is the address everyone uses. `ping 127.0.0.1` checks the local stack only.
+
+   Why the other options are wrong:
+   - **A) 1.1.1.1** – a normal public address (Cloudflare's public DNS).
+   - **B) 255.255.255.255** – the *limited broadcast* address; it reaches every host on the local network.
+   - **C) 127.0.0.0** – inside the loopback block, but it is the block's *network address*, not a host address, so it is not "the" loopback address used for testing.
+
+   **Remember for the exam**
+   - IPv4 loopback: 127.0.0.1 (block 127.0.0.0/8); IPv6 loopback: `::1`.
+   - `localhost` → 127.0.0.1.
+   - 0.0.0.0 = "this host / any address"; in routing, 0.0.0.0/0 = default route.
+   - 255.255.255.255 = limited broadcast; 169.254.x.x = APIPA (no DHCP).
+   - Because 127 is reserved, Class A usable networks are 1 – 126.
+
+   </details>
+
+43. **To divide a class C network into a maximum of 14 subnets – each capable of having up to 14 hosts, the subnet mask used should be:** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Sonali Bank Ltd. Assistant Engineer 2016 nipu bhai mcq 486], [Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)]*  
    A) 255.255.255.0  
    B) 255.255.255.192  
    C) 255.255.255.240  
@@ -9200,187 +9067,7 @@
 
    </details>
 
-43. **Which class of IP address provides a maximum of only 254 host address per network ID?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
-   (a) Class A  
-   (b) Class B  
-   (c) Class C  
-   (d) Class D
-
-   answer: c — Class C  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Class C.** Class C keeps only 8 bits for hosts, so one network can have at most $2^8 - 2 = 254$ host addresses.
-
-   In classful IPv4 addressing, each class fixes how many bits are for the **network** and how many for the **host**. The number of usable hosts is $2^{h} - 2$, where $h$ is the host bits. We subtract 2 because the all-0s host part is the network address and the all-1s host part is the broadcast address. For Class C, $h = 8$, so 256 − 2 = 254.
-
-   Why the other options are wrong:
-   - **(a) Class A** – 24 host bits → 16,777,214 hosts per network.
-   - **(b) Class B** – 16 host bits → 65,534 hosts per network.
-   - **(d) Class D** – used for **multicast** groups; it has no network/host split and no host addresses.
-
-   **Remember for the exam**
-
-   | Class | First octet | Network / host bits | Default mask | Usable hosts per network |
-   |---|---|---|---|---|
-   | A | 1 – 126 | 8 / 24 | 255.0.0.0 (/8) | 2²⁴ − 2 = 16,777,214 |
-   | B | 128 – 191 | 16 / 16 | 255.255.0.0 (/16) | 2¹⁶ − 2 = 65,534 |
-   | C | 192 – 223 | 24 / 8 | 255.255.255.0 (/24) | 2⁸ − 2 = 254 |
-   | D | 224 – 239 | no split | none | multicast |
-   | E | 240 – 255 | no split | none | reserved / experimental |
-
-   - Number of networks: Class A $2^7 = 128$ (126 usable), Class B $2^{14} = 16,384$, Class C $2^{21} = 2,097,152$.
-
-   </details>
-
-44. **192.168.1.100 এই IP address টি কোন class এর অন্তর্ভুক্ত?** *[BPSC Assistant Network Engineer 2019 compact it 194 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 466]*  
-   A) Class A  
-   B) Class B  
-   C) Class C  
-   D) Class D
-
-   answer: C — Class C  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: C) Class C.** The class is decided by the first octet. 192 falls in the Class C range 192 – 223.
-
-   In classful addressing you only need to look at the **first octet** (the first 8 bits). Class C addresses start with the bits `110`, which gives first-octet values 192 (`11000000`) to 223 (`11011111`). So 192.168.1.100 is Class C, with default mask 255.255.255.0: network part 192.168.1, host part 100. It is also a **private** address (192.168.0.0/16 is reserved for private networks).
-
-   ![IPv4 address classes A to E with their leading bits and network/host bit split: Class A 8 network bits, Class B 16, Class C 24, Class D multicast, Class E reserved](images/computer-networks-classful-ip-address-classes.webp)
-   *Figure: IPv4 classes and their network/host bits. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-   - **A) Class A** – first octet 1 – 126.
-   - **B) Class B** – first octet 128 – 191.
-   - **D) Class D** – first octet 224 – 239 (multicast).
-
-   **Remember for the exam**
-
-   | Class | First octet | Network / host bits | Default mask | Usable hosts per network |
-   |---|---|---|---|---|
-   | A | 1 – 126 | 8 / 24 | 255.0.0.0 (/8) | 2²⁴ − 2 = 16,777,214 |
-   | B | 128 – 191 | 16 / 16 | 255.255.0.0 (/16) | 2¹⁶ − 2 = 65,534 |
-   | C | 192 – 223 | 24 / 8 | 255.255.255.0 (/24) | 2⁸ − 2 = 254 |
-   | D | 224 – 239 | no split | none | multicast |
-   | E | 240 – 255 | no split | none | reserved / experimental |
-
-   </details>
-
-45. **Which of the following TCP/IP addresses constitute the loopback address?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [nipu bhai mcq clouditorg exam], [ICB Assistant Programmer 2017 nipu bhai mcq 486], [Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 486], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016], [ICB Assistant Programmer 2017 nipu bhai mcq 1032]*  
-   A) 1.1.1.1  
-   B) 255.255.255.255  
-   C) 127.0.0.0  
-   D) 127.0.0.1
-
-   answer: D — 127.0.0.1  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: D) 127.0.0.1.** 127.0.0.1 is the standard **loopback** address (hostname `localhost`); traffic sent to it never leaves the computer.
-
-   A **loopback address** sends packets back to the same device. It is used to test that the computer's own TCP/IP software (its *network stack*) works, and to run and test network programs locally without a real network. The whole block 127.0.0.0/8 (127.0.0.0 – 127.255.255.255) is reserved for loopback, but 127.0.0.1 is the address everyone uses. `ping 127.0.0.1` checks the local stack only.
-
-   Why the other options are wrong:
-   - **A) 1.1.1.1** – a normal public address (Cloudflare's public DNS).
-   - **B) 255.255.255.255** – the *limited broadcast* address; it reaches every host on the local network.
-   - **C) 127.0.0.0** – inside the loopback block, but it is the block's *network address*, not a host address, so it is not "the" loopback address used for testing.
-
-   **Remember for the exam**
-   - IPv4 loopback: 127.0.0.1 (block 127.0.0.0/8); IPv6 loopback: `::1`.
-   - `localhost` → 127.0.0.1.
-   - 0.0.0.0 = "this host / any address"; in routing, 0.0.0.0/0 = default route.
-   - 255.255.255.255 = limited broadcast; 169.254.x.x = APIPA (no DHCP).
-   - Because 127 is reserved, Class A usable networks are 1 – 126.
-
-   </details>
-
-46. **To divide a class C network into a maximum of 14 subnets – each capable of having up to 14 hosts, the subnet mask use should be-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 485], [Sonali Bank Ltd. Assistant Engineer 2016 nipu bhai mcq 486]*  
-   A) 255.255.255.0  
-   B) 255.255.255.192  
-   C) 255.255.255.78  
-   D) 255.255.255.240
-
-   answer: D — 255.255.255.240  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: D) 255.255.255.240.** Four borrowed bits make 16 (old rule: 14) subnets, and the four host bits left give exactly 14 usable hosts in each.
-
-   A Class C network has 8 host bits in the last octet. To make subnets we **borrow** some of those host bits:
-
-   - Need 14 subnets → borrow $n$ bits so that $2^n \ge 14$ → $n = 4$ gives 16 subnets.
-   - Hosts left: $8 - 4 = 4$ bits → $2^4 - 2 = 14$ usable hosts per subnet. This exactly meets "up to 14 hosts".
-   - Mask: 4 borrowed bits in the last octet = `11110000` = 240 → **255.255.255.240** (/28).
-
-   (Older textbooks used the rule $2^n - 2$ subnets, which also gives exactly **14** subnets for 4 bits – that is why the question says "a maximum of 14 subnets".)
-
-   Why the other options are wrong:
-   - **A) 255.255.255.0** – no bits borrowed; one network of 254 hosts, no subnets.
-   - **B) 255.255.255.192** – /26: only 4 subnets of 62 hosts each.
-   - **C) 255.255.255.78** – not a valid mask; 78 = `01001110`, and a mask's 1s must be continuous from the left.
-
-   **Remember for the exam**
-   - Subnets = $2^{\text{borrowed bits}}$; hosts = $2^{\text{host bits}} - 2$.
-   - Valid mask octet values only: 0, 128, 192, 224, 240, 248, 252, 254, 255.
-
-   | Mask (last octet) | Prefix in Class C | Subnet bits | Subnets | Host bits | Usable hosts | Block size |
-   |---|---|---|---|---|---|---|
-   | .128 | /25 | 1 | 2 | 7 | 126 | 128 |
-   | .192 | /26 | 2 | 4 | 6 | 62 | 64 |
-   | .224 | /27 | 3 | 8 | 5 | 30 | 32 |
-   | .240 | /28 | 4 | 16 | 4 | 14 | 16 |
-   | .248 | /29 | 5 | 32 | 3 | 6 | 8 |
-   | .252 | /30 | 6 | 64 | 2 | 2 | 4 |
-
-   </details>
-
-47. **To divide a class C network into a maximum of 14 subnets- each capable of having up to 14 hosts. The subnet mask used should be ____** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)]*  
-   A) 255.255.255.240  
-   B) 255.255.255.192  
-   C) 255.255.255.78  
-   D) 255.255.255.0
-
-   answer: A — 255.255.255.240  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: A) 255.255.255.240.** It is /28: 4 subnet bits (16 subnets, or 14 by the old rule) and 4 host bits (14 usable hosts per subnet).
-
-   A Class C network has 8 host bits in the last octet. To make subnets we **borrow** some of those host bits:
-
-   - Need 14 subnets → borrow $n$ bits so that $2^n \ge 14$ → $n = 4$ gives 16 subnets.
-   - Hosts left: $8 - 4 = 4$ bits → $2^4 - 2 = 14$ usable hosts per subnet. This exactly meets "up to 14 hosts".
-   - Mask: 4 borrowed bits in the last octet = `11110000` = 240 → **255.255.255.240** (/28).
-
-   (Older textbooks used the rule $2^n - 2$ subnets, which also gives exactly **14** subnets for 4 bits – that is why the question says "a maximum of 14 subnets".)
-
-   Why the other options are wrong:
-   - **D) 255.255.255.0** – no bits borrowed; one network of 254 hosts, no subnets.
-   - **B) 255.255.255.192** – /26: only 4 subnets of 62 hosts each.
-   - **C) 255.255.255.78** – not a valid mask; 78 = `01001110`, and a mask's 1s must be continuous from the left.
-
-   **Remember for the exam**
-   - Subnets = $2^{\text{borrowed bits}}$; hosts = $2^{\text{host bits}} - 2$.
-   - Valid mask octet values only: 0, 128, 192, 224, 240, 248, 252, 254, 255.
-
-   | Mask (last octet) | Prefix in Class C | Subnet bits | Subnets | Host bits | Usable hosts | Block size |
-   |---|---|---|---|---|---|---|
-   | .128 | /25 | 1 | 2 | 7 | 126 | 128 |
-   | .192 | /26 | 2 | 4 | 6 | 62 | 64 |
-   | .224 | /27 | 3 | 8 | 5 | 30 | 32 |
-   | .240 | /28 | 4 | 16 | 4 | 14 | 16 |
-   | .248 | /29 | 5 | 32 | 3 | 6 | 8 |
-   | .252 | /30 | 6 | 64 | 2 | 2 | 4 |
-
-   </details>
-
-48. **What is the maximum number of IP addresses that can be assigned to hosts on a local subnet that uses the 255.255.255.224 subnet mask?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
+44. **What is the maximum number of IP addresses that can be assigned to hosts on a local subnet that uses the 255.255.255.224 subnet mask?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    a. 14  
    b. 15  
    c. 16  
@@ -9420,7 +9107,7 @@
 
    </details>
 
-49. **You need to subnet a network that has 5 subnets, each with at least 16 hosts. Which classful subnet mask you use?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+45. **You need to subnet a network that has 5 subnets, each with at least 16 hosts. Which classful subnet mask you use?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. 255.255.255.192  
    b. 255.255.255.248  
    c. 255.255.255.224  
@@ -9459,7 +9146,7 @@
 
    </details>
 
-50. **The network address of 172.16.0.0/19 provides how many subnets and hosts?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+46. **The network address of 172.16.0.0/19 provides how many subnets and hosts?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. 7 subnets, 30 hosts each  
    b. 8 subnets, 8190 hosts each  
    c. 8 subnets, 2046 hosts each  
@@ -9488,7 +9175,7 @@
 
    </details>
 
-51. **What is the subnetwork number of a host with an IP address of 172.16.66.0/21?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+47. **What is the subnetwork number of a host with an IP address of 172.16.66.0/21?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. 172.16.36.0  
    b. 172.16.48.0  
    c. 172.16.64.0  
@@ -9521,7 +9208,7 @@
 
    </details>
 
-52. **Which of the following classes is the address 208.177.23.1?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
+48. **Which of the following classes is the address 208.177.23.1?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
    a. Class A  
    b. Class B  
    c. Class C  
@@ -9553,7 +9240,7 @@
 
    </details>
 
-53. **Two networks in different offices have been using DHCP set up for 192.168.00/24. After consolidating the offices networks, they have run out of IP Addresses. Which of the following is the MOST cost effect solution?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
+49. **Two networks in different offices have been using DHCP set up for 192.168.00/24. After consolidating the offices networks, they have run out of IP Addresses. Which of the following is the MOST cost effect solution?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
    a. Request another class C IP scope from the ISP  
    b. Switch to static IP addressing  
    c. Change the subnet mask to 255.255.254.0  
@@ -9580,7 +9267,7 @@
 
    </details>
 
-54. **Which of the following subnet masks identifies 192.168.7.1 and 192.168.8.1 as being on the same subnet?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
+50. **Which of the following subnet masks identifies 192.168.7.1 and 192.168.8.1 as being on the same subnet?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
    a. 255.255.240.0  
    b. 255.255.255.128  
    c. 255.255.255.0  
@@ -9610,7 +9297,7 @@
 
    </details>
 
-55. **Address block 192.168.16.0/20 contains ______ IP addresses.** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 832]*  
+51. **Address block 192.168.16.0/20 contains ______ IP addresses.** *[nipu bhai mcq clouditorg exam], [49th BCS nipu bhai mcq 482], [49th Special BCS (Computer Science) nipu bhai mcq 832]*  
    (a) 1024  
    (b) 4096  
    (c) 2048  
@@ -13489,655 +13176,6 @@
 
    </details>
 
-## IPv6 Addressing (19)
-
-1. **Which IPv6 address type is equivalent to the IPv4 private addresses defined in RFC 1918?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
-   (a) Global Unicast (2000::/3)  
-   (b) Unique Local (FC00::/7)  
-   (c) Link-Local (FE80::/10)  
-   (d) Multicast (FF00::/8)
-
-   answer: b — Unique Local (FC00::/7)  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Unique Local (FC00::/7).** Unique Local Addresses (ULAs), defined in RFC 4193, are IPv6's version of the IPv4 private ranges of RFC 1918.
-
-   IPv4 private addresses (10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16) can be used freely inside an organisation but are not routed on the public Internet. IPv6 gives the same idea through **Unique Local Addresses** in the block **FC00::/7**. They are routable inside a site or between cooperating sites but must not be routed on the global Internet. In practice they start with **FD** (fd00::/8), because the "locally assigned" bit is set to 1. Unlike IPv4 private space, a ULA prefix contains a 40-bit random Global ID, so two companies that merge are very unlikely to have clashing addresses.
-
-   **Why the other options are wrong**
-
-   - (a) Global Unicast (2000::/3): public, Internet-routable addresses, like public IPv4 addresses.
-   - (c) Link-Local (FE80::/10): valid only on one link and never forwarded by routers. Closest IPv4 match is APIPA 169.254.0.0/16.
-   - (d) Multicast (FF00::/8): addresses a group of interfaces, not private use.
-
-   **Remember for the exam**
-
-   | IPv6 type | Prefix | IPv4 equivalent |
-   |---|---|---|
-   | Global unicast | 2000::/3 | Public address |
-   | Unique local | FC00::/7 (FD00::/8 used) | Private (RFC 1918) |
-   | Link-local | FE80::/10 | APIPA 169.254.0.0/16 |
-   | Loopback | ::1/128 | 127.0.0.1 |
-   | Unspecified | ::/128 | 0.0.0.0 |
-   | Multicast | FF00::/8 | 224.0.0.0/4 |
-
-   - Site-local (FEC0::/10) was the old private range; it is **deprecated** (RFC 3879).
-
-   </details>
-
-2. **Which of the following statements regarding IPv6 is correct?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 881]*  
-   (a) IPv6 uses 32-bit addresses.  
-   (b) IPv6 includes a checksum field in the header.  
-   (c) IPv6 supports auto configuration and has a larger address space.  
-   (d) IPv6 does not support multicast communication.
-
-   answer: c — IPv6 supports auto configuration and has a larger address space.  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) IPv6 supports auto configuration and has a larger address space.** IPv6 uses 128-bit addresses and lets devices configure their own address automatically.
-
-   IPv6 was created mainly because IPv4's 32-bit space (about 4.3 billion addresses) ran out. A **128-bit** address gives $2^{128}$ addresses, a practically endless supply. IPv6 also adds **Stateless Address Autoconfiguration (SLAAC)**: a host learns the network prefix from a router's Router Advertisement and builds its own interface ID, so it gets an address without a DHCP server. (DHCPv6 is still available if needed.)
-
-   ![Side-by-side comparison of IPv4 (32-bit, dotted decimal, DHCP or manual) and IPv6 (128-bit, hexadecimal, supports auto configuration)](images/computer-networks-ipv4-vs-ipv6-comparison.webp)
-   *Figure: IPv4 vs IPv6 at a glance. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-
-   - (a) 32-bit addresses belong to IPv4; IPv6 uses 128 bits.
-   - (b) The IPv6 header has **no checksum** field. It was removed to make routers faster, because layer 2 and the transport layer already check errors.
-   - (d) IPv6 fully supports multicast. In fact it uses multicast in place of broadcast.
-
-   **Remember for the exam**
-
-   | Feature | IPv4 | IPv6 |
-   |---|---|---|
-   | Address size | 32 bits | 128 bits |
-   | Header | 20-60 bytes, has checksum | Fixed 40 bytes, no checksum |
-   | Broadcast | Yes | No (multicast/anycast) |
-   | Fragmentation | Sender and routers | Sender only |
-   | Auto-config | DHCP / manual | SLAAC, DHCPv6, manual |
-   | IPsec | Optional | Built into the design |
-   | Notation | Dotted decimal | Colon hexadecimal |
-
-   </details>
-
-3. **The size of the IPV6 address is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 860]*  
-   (a) 128 bits  
-   (b) 4 bits  
-   (c) 32 bits  
-   (d) None of the above
-
-   answer: a — 128 bits  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 128 bits.** An IPv6 address is 128 bits (16 bytes) long, four times the 32 bits of IPv4.
-
-   The 128 bits are written as **8 groups**. Each group is **16 bits**, shown as **4 hexadecimal digits** (each hex digit = 4 bits). Groups are separated by colons. So 8 groups x 16 bits = 128 bits.
-
-   ![An IPv6 address ABCD:EF01:2345:6789:ABCD:B201:5482:D023 shown as 16 bytes in 8 colon-separated groups](images/computer-networks-ipv6-address-hex-groups.webp)
-   *Figure: An IPv6 address is 16 bytes, written as 8 hexadecimal groups. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-
-   - (b) 4 bits: that is just one hexadecimal digit (a nibble).
-   - (c) 32 bits: the size of an IPv4 address.
-   - (d) None of the above: wrong, because (a) is correct.
-
-   **Remember for the exam**
-
-   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
-   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
-   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
-   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
-   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
-   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
-   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
-   - Example of shortening: `2001:0db8:0000:0000:0000:0000:0000:0001` becomes `2001:db8::1`.
-
-   </details>
-
-4. **How long is an IPv6 address?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 486], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
-   a) 32 bits  
-   b) 128 bits  
-   c) 64 bits  
-   d) 132 bits
-
-   answer: b — 128 bits  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: b) 128 bits.** IPv6 addresses are 128 bits long, written as eight groups of four hexadecimal digits separated by colons.
-
-   IPv4 has 32-bit addresses, which allow only about 4.3 billion addresses, and they ran out. IPv6 makes the address four times longer (128 bits), so the number of possible addresses becomes $2^{128}$, about $3.4 \times 10^{38}$. Each of the 8 groups holds 16 bits (4 hex digits), and 8 x 16 = 128.
-
-   **Why the other options are wrong**
-
-   - a) 32 bits: IPv4 address size.
-   - c) 64 bits: only half an IPv6 address. In a typical IPv6 address the first 64 bits are the network prefix and the last 64 bits are the interface ID.
-   - d) 132 bits: not a real address size.
-
-   **Remember for the exam**
-
-   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
-   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
-   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
-   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
-   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
-   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
-   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
-
-   </details>
-
-5. **IPv6 does not support which of the following addressing modes?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 348 (ET: ANZA)]*  
-   (A) unicast addressing  
-   (B) multicast addressing  
-   (C) broadcast addressing  
-   (D) anycast addressing
-
-   answer: C — broadcast addressing  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (C) broadcast addressing.** IPv6 has no broadcast address at all; it uses multicast in its place.
-
-   In IPv4, a **broadcast** sends one packet to every host on the network, and every host has to stop and process it, even if it does not care. This wastes CPU and bandwidth. IPv6 removed broadcast and supports three address types:
-
-   - **Unicast:** one sender to one specific interface.
-   - **Multicast:** one sender to a group of interfaces that joined the group (prefix FF00::/8). Jobs that IPv4 did with broadcast now use special multicast groups, such as **FF02::1** (all nodes on the link) and **FF02::2** (all routers). ARP's broadcast is replaced by Neighbor Discovery using *solicited-node* multicast.
-   - **Anycast:** one sender to the *nearest* member of a group of interfaces that share the same address.
-
-   **Why the other options are wrong**
-
-   - (A) Unicast: supported (global unicast, unique local, link-local).
-   - (B) Multicast: supported and used heavily.
-   - (D) Anycast: supported; it is a standard IPv6 address type.
-
-   **Remember for the exam**
-
-   | Address type | IPv4 | IPv6 |
-   |---|---|---|
-   | Unicast | Yes | Yes |
-   | Multicast | Yes (224.0.0.0/4) | Yes (FF00::/8) |
-   | Broadcast | Yes | **No** |
-   | Anycast | Limited | Yes (formally defined) |
-
-   - IPv6 Neighbor Discovery (ICMPv6) replaces ARP.
-
-   </details>
-
-6. **IPv6 is how many bits?** *[BCC Assistant Programmer 11.11.2023 compact it 35 (ET: N/A)]*  
-   **Ans:** 128 bit
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: 128 bits.** An IPv6 address is 128 bits (16 bytes) long.
-
-   IPv6 replaced IPv4's 32-bit address with a 128-bit address because the IPv4 space (about 4.3 billion addresses) was running out. With 128 bits there are $2^{128}$ possible addresses, about $3.4 \times 10^{38}$. The address is written as 8 groups of 4 hexadecimal digits, separated by colons; each group is 16 bits, and 8 x 16 = 128.
-
-   **Remember for the exam**
-
-   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
-   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
-   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
-   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
-   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
-   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
-   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
-
-   </details>
-
-7. **IPv6 is how many bits?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: 128 bits.** An IPv6 address is 128 bits long, which is four times the 32 bits of an IPv4 address.
-
-   It is written as eight groups of four hexadecimal digits separated by colons, for example `2001:0db8:0000:0000:0000:ff00:0042:8329`. Each group is 16 bits, so 8 x 16 = 128 bits. The same address can be shortened to `2001:db8::ff00:42:8329` by dropping leading zeros and replacing one run of zero groups with `::`.
-
-   **Remember for the exam**
-
-   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
-   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
-   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
-   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
-   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
-   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
-   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
-
-   </details>
-
-8. **The IPv4 is encapsulated to IPv6 which is known as ______.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
-   (a) Tunneling  
-   (b) hashing  
-   (c) NAT  
-   (d) Trasversing
-
-   answer: a — Tunneling  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Tunneling.** Putting a whole IPv4 packet inside an IPv6 packet (or an IPv6 packet inside an IPv4 packet) so it can cross a network of the other version is called **tunneling**.
-
-   During the change from IPv4 to IPv6, both versions must live together. Sometimes two IPv4 networks need to talk, but the network between them speaks only IPv6 (or the other way round). The router at the entry of the tunnel **encapsulates** the packet: it places the complete IPv4 packet as the data (payload) of a new IPv6 packet. Routers in the middle see only an ordinary IPv6 packet and forward it. The router at the exit removes the IPv6 header (**decapsulation**) and sends the original IPv4 packet on.
-
-   ![Two IPv4 networks connected through a tunnel across an IPv6 transit network](images/computer-networks-ipv4-over-ipv6-tunneling.webp)
-   *Figure: Tunneling carries IPv4 traffic across an IPv6 transit network. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-
-   - (b) Hashing: turns data into a fixed-size digest for integrity checks or lookups; it does not carry packets.
-   - (c) NAT: changes IP addresses in packet headers (for example private to public); NAT64 *translates* between versions, which is different from encapsulating.
-   - (d) Traversing: just means passing through; it is not the name of this technique.
-
-   **Remember for the exam**
-
-   | IPv4 to IPv6 transition method | Idea |
-   |---|---|
-   | Dual stack | Device runs IPv4 and IPv6 together |
-   | Tunneling | One version's packet carried inside the other's |
-   | Header translation (NAT-PT / NAT64) | Header converted from one version to the other |
-
-   - Tunnel examples: 6to4, Teredo, ISATAP, GRE, 6in4.
-   - When IPv6 rides inside IPv4, the IPv4 header's protocol field is **41**.
-
-   </details>
-
-9. **How many bits of IPv6 address?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
-   (a) 128  
-   (b) 32  
-   (c) 12  
-   (d) 48
-
-   answer: a — 128  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 128.** An IPv6 address is 128 bits long.
-
-   IPv6 writes these 128 bits as 8 groups of 16 bits, each group shown as 4 hexadecimal digits and separated by colons. 8 x 16 = 128. This gives $2^{128}$ addresses, enough for every device on Earth many times over.
-
-   **Why the other options are wrong**
-
-   - (b) 32: size of an IPv4 address.
-   - (c) 12: not the size of any common network address.
-   - (d) 48: size of a MAC (Ethernet hardware) address.
-
-   **Remember for the exam**
-
-   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
-   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
-   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
-   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
-   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
-   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
-   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
-
-   </details>
-
-10. **How long is an IPv6 address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)]*  
-   (ক) 32 bits  
-   (খ) 128 bits  
-   (গ) 64 bits  
-   (ঘ) 132 bis
-
-   answer: খ — 128 bits  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) 128 bits.** IPv6 addresses are 128 bits long.
-
-   That is four times longer than the 32-bit IPv4 address. The address is written as 8 groups of 4 hexadecimal digits separated by colons; each group is 16 bits, and 8 x 16 = 128 bits (16 bytes).
-
-   **Why the other options are wrong**
-
-   - (ক) 32 bits: IPv4 address size.
-   - (গ) 64 bits: only the network prefix *or* the interface ID half of a typical IPv6 address.
-   - (ঘ) 132 bits: not a real address size.
-
-   **Remember for the exam**
-
-   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
-   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
-   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
-   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
-   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
-   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
-   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
-
-   </details>
-
-11. **How many bits in IPv6?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)]*  
-   a) 32  
-   b) 64  
-   c)128  
-   d) 156
-
-   answer: c — 128  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: c) 128.** IPv6 uses 128-bit addresses.
-
-   The 128 bits are shown as 8 groups of 4 hexadecimal digits (16 bits per group) separated by colons. A typical address is split in half: the first 64 bits are the network prefix and the last 64 bits are the interface ID.
-
-   **Why the other options are wrong**
-
-   - a) 32: IPv4 address size.
-   - b) 64: only half of an IPv6 address (the prefix or the interface ID).
-   - d) 156: not a real address size.
-
-   **Remember for the exam**
-
-   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
-   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
-   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
-   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
-   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
-   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
-   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
-
-   </details>
-
-12. **An IPv6 basic header is fixed as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
-   (a) 32 bytes long  
-   (b) 40 bytes long  
-   (c) 64 bits long  
-   (d) 128-bit long
-
-   answer: b — 40 bytes long  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 40 bytes long.** The IPv6 base header (also called the fixed header) always has the same size: 40 bytes, which is 320 bits.
-
-   In IPv4 the header size changes from 20 to 60 bytes, because optional fields can be added inside it. IPv6 removed this. The base header now has only eight fixed fields, so routers can read it quickly. Anything optional goes into separate **extension headers** that come after the base header. Let us add up the fields:
-
-   - Version 4 bits + Traffic Class 8 bits + Flow Label 20 bits = 32 bits
-   - Payload Length 16 + Next Header 8 + Hop Limit 8 = 32 bits
-   - Source Address 128 bits + Destination Address 128 bits = 256 bits
-   - Total = 32 + 32 + 256 = 320 bits = **40 bytes**
-
-   ![IPv6 header format showing Version, Traffic Class, Flow Label, Payload Length, Next Header, Hop Limit, Source Address and Destination Address fields, followed by extension headers](images/computer-networks-ipv6-header-format.png)
-   *Figure: IPv6 fixed header and extension headers. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong:**
-   - **(a) 32 bytes:** too small; the two addresses alone take 32 bytes.
-   - **(c) 64 bits:** that is only 8 bytes, far too small.
-   - **(d) 128 bits:** that is the size of one IPv6 *address*, not the header.
-
-   **Remember for the exam:**
-   - IPv4 header: 20 bytes minimum, 60 bytes maximum. IPv6 base header: fixed 40 bytes.
-   - IPv6 has **no header checksum** and **Hop Limit** replaces IPv4's TTL.
-   - **Next Header** (8 bits) tells which extension header or upper-layer protocol (TCP/UDP) comes next.
-   - **Payload Length** is 16 bits, so normal payload is up to 65,535 bytes; bigger "jumbograms" use the Jumbo Payload option.
-
-   </details>
-
-13. **How many bit addresses of IPv6 version?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)]*  
-   A) 24  
-   B) 32  
-   C) 64  
-   D) 128
-
-   answer: D — 128  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: D) 128.** An IPv6 address is 128 bits long.
-
-   IPv4 addresses are only 32 bits, which gives about 4.3 billion addresses. That is not enough for today's phones, computers and smart devices. IPv6 was designed to fix this, so it uses 128 bits. That gives $2^{128}$ addresses, a number so large that every device on Earth can have its own public address.
-
-   An IPv6 address is written as 8 groups of 4 hexadecimal (base-16) digits, for example `2001:0db8:0000:0000:0000:0000:0000:0001`. Each hex digit stands for 4 bits, so each group is 16 bits, and 8 × 16 = 128 bits.
-
-   **Why the other options are wrong:**
-   - **A) 24:** no IP version uses 24-bit addresses.
-   - **B) 32:** that is the IPv4 address size.
-   - **C) 64:** that is only the usual *interface ID* (host part) of an IPv6 address, not the whole address.
-
-   **Remember for the exam:**
-
-   | Item | IPv4 | IPv6 |
-   |---|---|---|
-   | Address size | 32 bits (4 bytes) | 128 bits (16 bytes) |
-   | Written as | dotted decimal, e.g. `192.168.1.1` | 8 groups of 4 hex digits separated by `:` |
-   | Number of addresses | $2^{32}$ ≈ 4.3 billion | $2^{128}$ ≈ 3.4 × 10^38 |
-   | Base header | 20–60 bytes (variable) | 40 bytes (fixed) |
-   | Header checksum | yes | no |
-   | Broadcast | yes | no (uses multicast and anycast) |
-
-   - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
-   - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
-
-   </details>
-
-14. **একটি IPv6 address এর দৈর্ঘ্য কত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
-   A) 32 bits  
-   B) 128 bits  
-   C) 64 bits  
-   D) 256 bits
-
-   answer: B — 128 bits  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: B) 128 bits.** The length of an IPv6 address is 128 bits, which is 16 bytes.
-
-   IPv6 (Internet Protocol version 6) is the newer version of IP. It was made because the 32-bit IPv4 address space was running out. By using 128 bits, IPv6 offers about $3.4 \times 10^{38}$ addresses. A typical IPv6 address is split into a 64-bit network prefix and a 64-bit interface ID (the part that names one device).
-
-   **Why the other options are wrong:**
-   - **A) 32 bits:** this is the IPv4 address length.
-   - **C) 64 bits:** this is only half of an IPv6 address (the prefix or the interface ID).
-   - **D) 256 bits:** no IP version uses 256-bit addresses.
-
-   **Remember for the exam:**
-
-   | Item | IPv4 | IPv6 |
-   |---|---|---|
-   | Address size | 32 bits (4 bytes) | 128 bits (16 bytes) |
-   | Written as | dotted decimal, e.g. `192.168.1.1` | 8 groups of 4 hex digits separated by `:` |
-   | Number of addresses | $2^{32}$ ≈ 4.3 billion | $2^{128}$ ≈ 3.4 × 10^38 |
-   | Base header | 20–60 bytes (variable) | 40 bytes (fixed) |
-   | Header checksum | yes | no |
-   | Broadcast | yes | no (uses multicast and anycast) |
-
-   - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
-   - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
-
-   </details>
-
-15. **How many bits are in an IPv6 address?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
-   (a) 24  
-   (b) 32  
-   (c) 64  
-   (d) 128
-
-   answer: d — 128  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 128.** Every IPv6 address has 128 bits.
-
-   An address is the number that names a device on a network. IPv4 used 32 bits, so it could name only about 4.3 billion devices, and it ran out. IPv6 uses 128 bits, which is four times as many bits and gives $2^{128}$ addresses. To make such a long number readable, it is written in hexadecimal as 8 groups of 16 bits each, separated by colons.
-
-   **Why the other options are wrong:**
-   - **(a) 24:** not the size of any IP address.
-   - **(b) 32:** this is IPv4, not IPv6.
-   - **(c) 64:** this is only the usual host part (interface ID) of an IPv6 address.
-
-   **Remember for the exam:**
-
-   | Item | IPv4 | IPv6 |
-   |---|---|---|
-   | Address size | 32 bits (4 bytes) | 128 bits (16 bytes) |
-   | Written as | dotted decimal, e.g. `192.168.1.1` | 8 groups of 4 hex digits separated by `:` |
-   | Number of addresses | $2^{32}$ ≈ 4.3 billion | $2^{128}$ ≈ 3.4 × 10^38 |
-   | Base header | 20–60 bytes (variable) | 40 bytes (fixed) |
-   | Header checksum | yes | no |
-   | Broadcast | yes | no (uses multicast and anycast) |
-
-   - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
-   - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
-
-   </details>
-
-16. **How many bits are there in an IPv6 address?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
-   (a) 32  
-   (b) 64  
-   (c) 128  
-   (d) 156
-
-   answer: c — 128  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 128.** An IPv6 address is 128 bits long.
-
-   IPv6 was created because IPv4's 32-bit addresses were almost used up. With 128 bits, the number of possible addresses is $2^{128}$, which is about 340 undecillion. The address is shown as 8 groups of 4 hex digits, for example `fe80:0000:0000:0000:0202:b3ff:fe1e:8329`. Since one hex digit is 4 bits, each group is 16 bits and the whole address is 8 × 16 = 128 bits.
-
-   **Why the other options are wrong:**
-   - **(a) 32:** this is the IPv4 address size.
-   - **(b) 64:** this is just the interface ID part of an IPv6 address.
-   - **(d) 156:** not a real address size; it is a distractor.
-
-   **Remember for the exam:**
-
-   | Item | IPv4 | IPv6 |
-   |---|---|---|
-   | Address size | 32 bits (4 bytes) | 128 bits (16 bytes) |
-   | Written as | dotted decimal, e.g. `192.168.1.1` | 8 groups of 4 hex digits separated by `:` |
-   | Number of addresses | $2^{32}$ ≈ 4.3 billion | $2^{128}$ ≈ 3.4 × 10^38 |
-   | Base header | 20–60 bytes (variable) | 40 bytes (fixed) |
-   | Header checksum | yes | no |
-   | Broadcast | yes | no (uses multicast and anycast) |
-
-   - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
-   - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
-
-   </details>
-
-17. **How long is an IPv6 address?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
-   (a) 32-bits  
-   (b) 128-byts  
-   (c) 64-bits  
-   (d) 128-bits
-
-   answer: d — 128-bits  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 128-bits.** An IPv6 address is 128 bits (16 bytes) long.
-
-   The unit matters here. IPv6 addresses are counted in **bits**, not bytes. 128 bits is the same as 16 bytes, because 1 byte = 8 bits. IPv4 addresses, in comparison, are 32 bits (4 bytes).
-
-   **Why the other options are wrong:**
-   - **(a) 32-bits:** this is the IPv4 address length.
-   - **(b) 128-bytes:** wrong unit; 128 bytes would be 1024 bits, eight times too long. The real size is 128 *bits* = 16 bytes.
-   - **(c) 64-bits:** only the interface ID (host part) of an IPv6 address.
-
-   **Remember for the exam:**
-
-   | Item | IPv4 | IPv6 |
-   |---|---|---|
-   | Address size | 32 bits (4 bytes) | 128 bits (16 bytes) |
-   | Written as | dotted decimal, e.g. `192.168.1.1` | 8 groups of 4 hex digits separated by `:` |
-   | Number of addresses | $2^{32}$ ≈ 4.3 billion | $2^{128}$ ≈ 3.4 × 10^38 |
-   | Base header | 20–60 bytes (variable) | 40 bytes (fixed) |
-   | Header checksum | yes | no |
-   | Broadcast | yes | no (uses multicast and anycast) |
-
-   - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
-   - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
-
-   </details>
-
-18. **What is not the advantage of IPv6 over IPv4?** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009]*  
-   A) longer address  
-   B) Classification of traffic  
-   C) More real IP addresses  
-   D) Jumbo Payload
-
-   answer: A — longer address  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: A) longer address.** A longer address by itself is just a design change, not a benefit. The benefit is what it gives you: many more real (public) IP addresses, which is already option C.
-
-   IPv6 brought several real improvements over IPv4:
-   - **More real IP addresses:** 128-bit addresses give $2^{128}$ addresses, so devices do not have to hide behind NAT (Network Address Translation, which lets many devices share one public address).
-   - **Classification of traffic:** the 8-bit *Traffic Class* field and the 20-bit *Flow Label* field let routers mark and treat packets of the same flow (for example a video call) in a special way, which helps quality of service.
-   - **Jumbo payload:** a normal IPv6 payload can be up to 65,535 bytes. The Jumbo Payload option (in the Hop-by-Hop extension header) allows much bigger packets, called jumbograms, up to about 4 GB.
-
-   A longer address, on the other hand, makes every header bigger (the IPv6 base header is 40 bytes, of which 32 bytes are the two addresses) and makes addresses harder to write and remember. So "longer address" is the cost of the change, not the advantage.
-
-   **Why the other options are wrong:**
-   - **B) Classification of traffic:** this is an advantage (Traffic Class and Flow Label fields).
-   - **C) More real IP addresses:** this is the main advantage of IPv6.
-   - **D) Jumbo Payload:** this is an advantage; IPv4 has no way to carry packets above 65,535 bytes.
-
-   **Remember for the exam:**
-   - IPv6 advantages: larger address space, simpler fixed 40-byte header, no header checksum, extension headers, flow labelling, built-in IPsec support, auto-configuration (SLAAC), no broadcast.
-   - IPv6 has no fragmentation by routers; only the sender fragments.
-   - IPv6 address types: unicast, multicast, anycast (no broadcast).
-
-   </details>
-
-19. **Which of the following is the number of bits used for IPv6?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
-   a. 128  
-   b. 32  
-   c. 64  
-   d. 256
-
-   answer: a — 128  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: a. 128.** IPv6 uses 128 bits for each address.
-
-   IPv6 is the newer Internet Protocol. Its main reason for existing is address space. IPv4's 32 bits give about 4.3 billion addresses, which ran out. IPv6's 128 bits give $2^{128}$ addresses. The address is written in hexadecimal as 8 groups of 16 bits, separated by colons.
-
-   **Why the other options are wrong:**
-   - **b. 32:** this is the IPv4 address size.
-   - **c. 64:** only the interface ID part of an IPv6 address.
-   - **d. 256:** not used by any IP version.
-
-   **Remember for the exam:**
-
-   | Item | IPv4 | IPv6 |
-   |---|---|---|
-   | Address size | 32 bits (4 bytes) | 128 bits (16 bytes) |
-   | Written as | dotted decimal, e.g. `192.168.1.1` | 8 groups of 4 hex digits separated by `:` |
-   | Number of addresses | $2^{32}$ ≈ 4.3 billion | $2^{128}$ ≈ 3.4 × 10^38 |
-   | Base header | 20–60 bytes (variable) | 40 bytes (fixed) |
-   | Header checksum | yes | no |
-   | Broadcast | yes | no (uses multicast and anycast) |
-
-   - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
-   - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
-
-   </details>
-
 ## Data Transmission & Modes (19)
 
 1. **For the symbol times of QPSK (TQ) and BPSK (TB), we have:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 858]*  
@@ -14799,7 +13837,623 @@
 
    </details>
 
-## Routing Protocols (19)
+## IPv6 Addressing (18)
+
+1. **Which IPv6 address type is equivalent to the IPv4 private addresses defined in RFC 1918?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
+   (a) Global Unicast (2000::/3)  
+   (b) Unique Local (FC00::/7)  
+   (c) Link-Local (FE80::/10)  
+   (d) Multicast (FF00::/8)
+
+   answer: b — Unique Local (FC00::/7)  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Unique Local (FC00::/7).** Unique Local Addresses (ULAs), defined in RFC 4193, are IPv6's version of the IPv4 private ranges of RFC 1918.
+
+   IPv4 private addresses (10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16) can be used freely inside an organisation but are not routed on the public Internet. IPv6 gives the same idea through **Unique Local Addresses** in the block **FC00::/7**. They are routable inside a site or between cooperating sites but must not be routed on the global Internet. In practice they start with **FD** (fd00::/8), because the "locally assigned" bit is set to 1. Unlike IPv4 private space, a ULA prefix contains a 40-bit random Global ID, so two companies that merge are very unlikely to have clashing addresses.
+
+   **Why the other options are wrong**
+
+   - (a) Global Unicast (2000::/3): public, Internet-routable addresses, like public IPv4 addresses.
+   - (c) Link-Local (FE80::/10): valid only on one link and never forwarded by routers. Closest IPv4 match is APIPA 169.254.0.0/16.
+   - (d) Multicast (FF00::/8): addresses a group of interfaces, not private use.
+
+   **Remember for the exam**
+
+   | IPv6 type | Prefix | IPv4 equivalent |
+   |---|---|---|
+   | Global unicast | 2000::/3 | Public address |
+   | Unique local | FC00::/7 (FD00::/8 used) | Private (RFC 1918) |
+   | Link-local | FE80::/10 | APIPA 169.254.0.0/16 |
+   | Loopback | ::1/128 | 127.0.0.1 |
+   | Unspecified | ::/128 | 0.0.0.0 |
+   | Multicast | FF00::/8 | 224.0.0.0/4 |
+
+   - Site-local (FEC0::/10) was the old private range; it is **deprecated** (RFC 3879).
+
+   </details>
+
+2. **Which of the following statements regarding IPv6 is correct?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 881]*  
+   (a) IPv6 uses 32-bit addresses.  
+   (b) IPv6 includes a checksum field in the header.  
+   (c) IPv6 supports auto configuration and has a larger address space.  
+   (d) IPv6 does not support multicast communication.
+
+   answer: c — IPv6 supports auto configuration and has a larger address space.  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) IPv6 supports auto configuration and has a larger address space.** IPv6 uses 128-bit addresses and lets devices configure their own address automatically.
+
+   IPv6 was created mainly because IPv4's 32-bit space (about 4.3 billion addresses) ran out. A **128-bit** address gives $2^{128}$ addresses, a practically endless supply. IPv6 also adds **Stateless Address Autoconfiguration (SLAAC)**: a host learns the network prefix from a router's Router Advertisement and builds its own interface ID, so it gets an address without a DHCP server. (DHCPv6 is still available if needed.)
+
+   ![Side-by-side comparison of IPv4 (32-bit, dotted decimal, DHCP or manual) and IPv6 (128-bit, hexadecimal, supports auto configuration)](images/computer-networks-ipv4-vs-ipv6-comparison.webp)
+   *Figure: IPv4 vs IPv6 at a glance. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong**
+
+   - (a) 32-bit addresses belong to IPv4; IPv6 uses 128 bits.
+   - (b) The IPv6 header has **no checksum** field. It was removed to make routers faster, because layer 2 and the transport layer already check errors.
+   - (d) IPv6 fully supports multicast. In fact it uses multicast in place of broadcast.
+
+   **Remember for the exam**
+
+   | Feature | IPv4 | IPv6 |
+   |---|---|---|
+   | Address size | 32 bits | 128 bits |
+   | Header | 20-60 bytes, has checksum | Fixed 40 bytes, no checksum |
+   | Broadcast | Yes | No (multicast/anycast) |
+   | Fragmentation | Sender and routers | Sender only |
+   | Auto-config | DHCP / manual | SLAAC, DHCPv6, manual |
+   | IPsec | Optional | Built into the design |
+   | Notation | Dotted decimal | Colon hexadecimal |
+
+   </details>
+
+3. **The size of the IPV6 address is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 860]*  
+   (a) 128 bits  
+   (b) 4 bits  
+   (c) 32 bits  
+   (d) None of the above
+
+   answer: a — 128 bits  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 128 bits.** An IPv6 address is 128 bits (16 bytes) long, four times the 32 bits of IPv4.
+
+   The 128 bits are written as **8 groups**. Each group is **16 bits**, shown as **4 hexadecimal digits** (each hex digit = 4 bits). Groups are separated by colons. So 8 groups x 16 bits = 128 bits.
+
+   ![An IPv6 address ABCD:EF01:2345:6789:ABCD:B201:5482:D023 shown as 16 bytes in 8 colon-separated groups](images/computer-networks-ipv6-address-hex-groups.webp)
+   *Figure: An IPv6 address is 16 bytes, written as 8 hexadecimal groups. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong**
+
+   - (b) 4 bits: that is just one hexadecimal digit (a nibble).
+   - (c) 32 bits: the size of an IPv4 address.
+   - (d) None of the above: wrong, because (a) is correct.
+
+   **Remember for the exam**
+
+   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
+   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
+   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
+   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
+   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
+   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
+   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
+   - Example of shortening: `2001:0db8:0000:0000:0000:0000:0000:0001` becomes `2001:db8::1`.
+
+   </details>
+
+4. **How long is an IPv6 address?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 486], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915], [BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)]*  
+   a) 32 bits  
+   b) 128 bits  
+   c) 64 bits  
+   d) 132 bits
+
+   answer: b — 128 bits  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) 128 bits.** IPv6 addresses are 128 bits long, written as eight groups of four hexadecimal digits separated by colons.
+
+   IPv4 has 32-bit addresses, which allow only about 4.3 billion addresses, and they ran out. IPv6 makes the address four times longer (128 bits), so the number of possible addresses becomes $2^{128}$, about $3.4 \times 10^{38}$. Each of the 8 groups holds 16 bits (4 hex digits), and 8 x 16 = 128.
+
+   **Why the other options are wrong**
+
+   - a) 32 bits: IPv4 address size.
+   - c) 64 bits: only half an IPv6 address. In a typical IPv6 address the first 64 bits are the network prefix and the last 64 bits are the interface ID.
+   - d) 132 bits: not a real address size.
+
+   **Remember for the exam**
+
+   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
+   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
+   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
+   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
+   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
+   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
+   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
+
+   </details>
+
+5. **IPv6 does not support which of the following addressing modes?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)], [Combined Bank Assistant Programmer 15.02.2024 bitbox it book 348 (ET: ANZA)]*  
+   (A) unicast addressing  
+   (B) multicast addressing  
+   (C) broadcast addressing  
+   (D) anycast addressing
+
+   answer: C — broadcast addressing  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (C) broadcast addressing.** IPv6 has no broadcast address at all; it uses multicast in its place.
+
+   In IPv4, a **broadcast** sends one packet to every host on the network, and every host has to stop and process it, even if it does not care. This wastes CPU and bandwidth. IPv6 removed broadcast and supports three address types:
+
+   - **Unicast:** one sender to one specific interface.
+   - **Multicast:** one sender to a group of interfaces that joined the group (prefix FF00::/8). Jobs that IPv4 did with broadcast now use special multicast groups, such as **FF02::1** (all nodes on the link) and **FF02::2** (all routers). ARP's broadcast is replaced by Neighbor Discovery using *solicited-node* multicast.
+   - **Anycast:** one sender to the *nearest* member of a group of interfaces that share the same address.
+
+   **Why the other options are wrong**
+
+   - (A) Unicast: supported (global unicast, unique local, link-local).
+   - (B) Multicast: supported and used heavily.
+   - (D) Anycast: supported; it is a standard IPv6 address type.
+
+   **Remember for the exam**
+
+   | Address type | IPv4 | IPv6 |
+   |---|---|---|
+   | Unicast | Yes | Yes |
+   | Multicast | Yes (224.0.0.0/4) | Yes (FF00::/8) |
+   | Broadcast | Yes | **No** |
+   | Anycast | Limited | Yes (formally defined) |
+
+   - IPv6 Neighbor Discovery (ICMPv6) replaces ARP.
+
+   </details>
+
+6. **IPv6 is how many bits?** *[BCC Assistant Programmer 11.11.2023 compact it 35 (ET: N/A)]*  
+   **Ans:** 128 bit
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: 128 bits.** An IPv6 address is 128 bits (16 bytes) long.
+
+   IPv6 replaced IPv4's 32-bit address with a 128-bit address because the IPv4 space (about 4.3 billion addresses) was running out. With 128 bits there are $2^{128}$ possible addresses, about $3.4 \times 10^{38}$. The address is written as 8 groups of 4 hexadecimal digits, separated by colons; each group is 16 bits, and 8 x 16 = 128.
+
+   **Remember for the exam**
+
+   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
+   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
+   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
+   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
+   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
+   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
+   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
+
+   </details>
+
+7. **IPv6 is how many bits?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: 128 bits.** An IPv6 address is 128 bits long, which is four times the 32 bits of an IPv4 address.
+
+   It is written as eight groups of four hexadecimal digits separated by colons, for example `2001:0db8:0000:0000:0000:ff00:0042:8329`. Each group is 16 bits, so 8 x 16 = 128 bits. The same address can be shortened to `2001:db8::ff00:42:8329` by dropping leading zeros and replacing one run of zero groups with `::`.
+
+   **Remember for the exam**
+
+   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
+   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
+   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
+   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
+   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
+   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
+   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
+
+   </details>
+
+8. **The IPv4 is encapsulated to IPv6 which is known as ______.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
+   (a) Tunneling  
+   (b) hashing  
+   (c) NAT  
+   (d) Trasversing
+
+   answer: a — Tunneling  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Tunneling.** Putting a whole IPv4 packet inside an IPv6 packet (or an IPv6 packet inside an IPv4 packet) so it can cross a network of the other version is called **tunneling**.
+
+   During the change from IPv4 to IPv6, both versions must live together. Sometimes two IPv4 networks need to talk, but the network between them speaks only IPv6 (or the other way round). The router at the entry of the tunnel **encapsulates** the packet: it places the complete IPv4 packet as the data (payload) of a new IPv6 packet. Routers in the middle see only an ordinary IPv6 packet and forward it. The router at the exit removes the IPv6 header (**decapsulation**) and sends the original IPv4 packet on.
+
+   ![Two IPv4 networks connected through a tunnel across an IPv6 transit network](images/computer-networks-ipv4-over-ipv6-tunneling.webp)
+   *Figure: Tunneling carries IPv4 traffic across an IPv6 transit network. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong**
+
+   - (b) Hashing: turns data into a fixed-size digest for integrity checks or lookups; it does not carry packets.
+   - (c) NAT: changes IP addresses in packet headers (for example private to public); NAT64 *translates* between versions, which is different from encapsulating.
+   - (d) Traversing: just means passing through; it is not the name of this technique.
+
+   **Remember for the exam**
+
+   | IPv4 to IPv6 transition method | Idea |
+   |---|---|
+   | Dual stack | Device runs IPv4 and IPv6 together |
+   | Tunneling | One version's packet carried inside the other's |
+   | Header translation (NAT-PT / NAT64) | Header converted from one version to the other |
+
+   - Tunnel examples: 6to4, Teredo, ISATAP, GRE, 6in4.
+   - When IPv6 rides inside IPv4, the IPv4 header's protocol field is **41**.
+
+   </details>
+
+9. **How many bits of IPv6 address?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
+   (a) 128  
+   (b) 32  
+   (c) 12  
+   (d) 48
+
+   answer: a — 128  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 128.** An IPv6 address is 128 bits long.
+
+   IPv6 writes these 128 bits as 8 groups of 16 bits, each group shown as 4 hexadecimal digits and separated by colons. 8 x 16 = 128. This gives $2^{128}$ addresses, enough for every device on Earth many times over.
+
+   **Why the other options are wrong**
+
+   - (b) 32: size of an IPv4 address.
+   - (c) 12: not the size of any common network address.
+   - (d) 48: size of a MAC (Ethernet hardware) address.
+
+   **Remember for the exam**
+
+   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
+   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
+   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
+   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
+   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
+   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
+   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
+
+   </details>
+
+10. **How many bits in IPv6?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)]*  
+   a) 32  
+   b) 64  
+   c)128  
+   d) 156
+
+   answer: c — 128  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) 128.** IPv6 uses 128-bit addresses.
+
+   The 128 bits are shown as 8 groups of 4 hexadecimal digits (16 bits per group) separated by colons. A typical address is split in half: the first 64 bits are the network prefix and the last 64 bits are the interface ID.
+
+   **Why the other options are wrong**
+
+   - a) 32: IPv4 address size.
+   - b) 64: only half of an IPv6 address (the prefix or the interface ID).
+   - d) 156: not a real address size.
+
+   **Remember for the exam**
+
+   - IPv4 = **32 bits** (4 bytes), dotted decimal, e.g. `192.168.0.1`.
+   - IPv6 = **128 bits** (16 bytes), 8 groups of 16 bits in hexadecimal, separated by colons.
+   - Number of IPv6 addresses: $2^{128} \approx 3.4 \times 10^{38}$.
+   - Shortening rules: drop leading zeros in a group; replace one run of all-zero groups with `::` (only once).
+   - IPv6 header is a fixed **40 bytes**; IPv4 header is 20 to 60 bytes.
+   - IPv6 has unicast, multicast and anycast, but **no broadcast**.
+   - MAC address = 48 bits; IPv4 = 32 bits; IPv6 = 128 bits.
+
+   </details>
+
+11. **An IPv6 basic header is fixed as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
+   (a) 32 bytes long  
+   (b) 40 bytes long  
+   (c) 64 bits long  
+   (d) 128-bit long
+
+   answer: b — 40 bytes long  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 40 bytes long.** The IPv6 base header (also called the fixed header) always has the same size: 40 bytes, which is 320 bits.
+
+   In IPv4 the header size changes from 20 to 60 bytes, because optional fields can be added inside it. IPv6 removed this. The base header now has only eight fixed fields, so routers can read it quickly. Anything optional goes into separate **extension headers** that come after the base header. Let us add up the fields:
+
+   - Version 4 bits + Traffic Class 8 bits + Flow Label 20 bits = 32 bits
+   - Payload Length 16 + Next Header 8 + Hop Limit 8 = 32 bits
+   - Source Address 128 bits + Destination Address 128 bits = 256 bits
+   - Total = 32 + 32 + 256 = 320 bits = **40 bytes**
+
+   ![IPv6 header format showing Version, Traffic Class, Flow Label, Payload Length, Next Header, Hop Limit, Source Address and Destination Address fields, followed by extension headers](images/computer-networks-ipv6-header-format.png)
+   *Figure: IPv6 fixed header and extension headers. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong:**
+   - **(a) 32 bytes:** too small; the two addresses alone take 32 bytes.
+   - **(c) 64 bits:** that is only 8 bytes, far too small.
+   - **(d) 128 bits:** that is the size of one IPv6 *address*, not the header.
+
+   **Remember for the exam:**
+   - IPv4 header: 20 bytes minimum, 60 bytes maximum. IPv6 base header: fixed 40 bytes.
+   - IPv6 has **no header checksum** and **Hop Limit** replaces IPv4's TTL.
+   - **Next Header** (8 bits) tells which extension header or upper-layer protocol (TCP/UDP) comes next.
+   - **Payload Length** is 16 bits, so normal payload is up to 65,535 bytes; bigger "jumbograms" use the Jumbo Payload option.
+
+   </details>
+
+12. **How many bit addresses of IPv6 version?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)]*  
+   A) 24  
+   B) 32  
+   C) 64  
+   D) 128
+
+   answer: D — 128  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) 128.** An IPv6 address is 128 bits long.
+
+   IPv4 addresses are only 32 bits, which gives about 4.3 billion addresses. That is not enough for today's phones, computers and smart devices. IPv6 was designed to fix this, so it uses 128 bits. That gives $2^{128}$ addresses, a number so large that every device on Earth can have its own public address.
+
+   An IPv6 address is written as 8 groups of 4 hexadecimal (base-16) digits, for example `2001:0db8:0000:0000:0000:0000:0000:0001`. Each hex digit stands for 4 bits, so each group is 16 bits, and 8 × 16 = 128 bits.
+
+   **Why the other options are wrong:**
+   - **A) 24:** no IP version uses 24-bit addresses.
+   - **B) 32:** that is the IPv4 address size.
+   - **C) 64:** that is only the usual *interface ID* (host part) of an IPv6 address, not the whole address.
+
+   **Remember for the exam:**
+
+   | Item | IPv4 | IPv6 |
+   |---|---|---|
+   | Address size | 32 bits (4 bytes) | 128 bits (16 bytes) |
+   | Written as | dotted decimal, e.g. `192.168.1.1` | 8 groups of 4 hex digits separated by `:` |
+   | Number of addresses | $2^{32}$ ≈ 4.3 billion | $2^{128}$ ≈ 3.4 × 10^38 |
+   | Base header | 20–60 bytes (variable) | 40 bytes (fixed) |
+   | Header checksum | yes | no |
+   | Broadcast | yes | no (uses multicast and anycast) |
+
+   - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
+   - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
+
+   </details>
+
+13. **একটি IPv6 address এর দৈর্ঘ্য কত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
+   A) 32 bits  
+   B) 128 bits  
+   C) 64 bits  
+   D) 256 bits
+
+   answer: B — 128 bits  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) 128 bits.** The length of an IPv6 address is 128 bits, which is 16 bytes.
+
+   IPv6 (Internet Protocol version 6) is the newer version of IP. It was made because the 32-bit IPv4 address space was running out. By using 128 bits, IPv6 offers about $3.4 \times 10^{38}$ addresses. A typical IPv6 address is split into a 64-bit network prefix and a 64-bit interface ID (the part that names one device).
+
+   **Why the other options are wrong:**
+   - **A) 32 bits:** this is the IPv4 address length.
+   - **C) 64 bits:** this is only half of an IPv6 address (the prefix or the interface ID).
+   - **D) 256 bits:** no IP version uses 256-bit addresses.
+
+   **Remember for the exam:**
+
+   | Item | IPv4 | IPv6 |
+   |---|---|---|
+   | Address size | 32 bits (4 bytes) | 128 bits (16 bytes) |
+   | Written as | dotted decimal, e.g. `192.168.1.1` | 8 groups of 4 hex digits separated by `:` |
+   | Number of addresses | $2^{32}$ ≈ 4.3 billion | $2^{128}$ ≈ 3.4 × 10^38 |
+   | Base header | 20–60 bytes (variable) | 40 bytes (fixed) |
+   | Header checksum | yes | no |
+   | Broadcast | yes | no (uses multicast and anycast) |
+
+   - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
+   - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
+
+   </details>
+
+14. **How many bits are in an IPv6 address?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
+   (a) 24  
+   (b) 32  
+   (c) 64  
+   (d) 128
+
+   answer: d — 128  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 128.** Every IPv6 address has 128 bits.
+
+   An address is the number that names a device on a network. IPv4 used 32 bits, so it could name only about 4.3 billion devices, and it ran out. IPv6 uses 128 bits, which is four times as many bits and gives $2^{128}$ addresses. To make such a long number readable, it is written in hexadecimal as 8 groups of 16 bits each, separated by colons.
+
+   **Why the other options are wrong:**
+   - **(a) 24:** not the size of any IP address.
+   - **(b) 32:** this is IPv4, not IPv6.
+   - **(c) 64:** this is only the usual host part (interface ID) of an IPv6 address.
+
+   **Remember for the exam:**
+
+   | Item | IPv4 | IPv6 |
+   |---|---|---|
+   | Address size | 32 bits (4 bytes) | 128 bits (16 bytes) |
+   | Written as | dotted decimal, e.g. `192.168.1.1` | 8 groups of 4 hex digits separated by `:` |
+   | Number of addresses | $2^{32}$ ≈ 4.3 billion | $2^{128}$ ≈ 3.4 × 10^38 |
+   | Base header | 20–60 bytes (variable) | 40 bytes (fixed) |
+   | Header checksum | yes | no |
+   | Broadcast | yes | no (uses multicast and anycast) |
+
+   - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
+   - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
+
+   </details>
+
+15. **How many bits are there in an IPv6 address?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
+   (a) 32  
+   (b) 64  
+   (c) 128  
+   (d) 156
+
+   answer: c — 128  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 128.** An IPv6 address is 128 bits long.
+
+   IPv6 was created because IPv4's 32-bit addresses were almost used up. With 128 bits, the number of possible addresses is $2^{128}$, which is about 340 undecillion. The address is shown as 8 groups of 4 hex digits, for example `fe80:0000:0000:0000:0202:b3ff:fe1e:8329`. Since one hex digit is 4 bits, each group is 16 bits and the whole address is 8 × 16 = 128 bits.
+
+   **Why the other options are wrong:**
+   - **(a) 32:** this is the IPv4 address size.
+   - **(b) 64:** this is just the interface ID part of an IPv6 address.
+   - **(d) 156:** not a real address size; it is a distractor.
+
+   **Remember for the exam:**
+
+   | Item | IPv4 | IPv6 |
+   |---|---|---|
+   | Address size | 32 bits (4 bytes) | 128 bits (16 bytes) |
+   | Written as | dotted decimal, e.g. `192.168.1.1` | 8 groups of 4 hex digits separated by `:` |
+   | Number of addresses | $2^{32}$ ≈ 4.3 billion | $2^{128}$ ≈ 3.4 × 10^38 |
+   | Base header | 20–60 bytes (variable) | 40 bytes (fixed) |
+   | Header checksum | yes | no |
+   | Broadcast | yes | no (uses multicast and anycast) |
+
+   - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
+   - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
+
+   </details>
+
+16. **How long is an IPv6 address?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
+   (a) 32-bits  
+   (b) 128-byts  
+   (c) 64-bits  
+   (d) 128-bits
+
+   answer: d — 128-bits  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 128-bits.** An IPv6 address is 128 bits (16 bytes) long.
+
+   The unit matters here. IPv6 addresses are counted in **bits**, not bytes. 128 bits is the same as 16 bytes, because 1 byte = 8 bits. IPv4 addresses, in comparison, are 32 bits (4 bytes).
+
+   **Why the other options are wrong:**
+   - **(a) 32-bits:** this is the IPv4 address length.
+   - **(b) 128-bytes:** wrong unit; 128 bytes would be 1024 bits, eight times too long. The real size is 128 *bits* = 16 bytes.
+   - **(c) 64-bits:** only the interface ID (host part) of an IPv6 address.
+
+   **Remember for the exam:**
+
+   | Item | IPv4 | IPv6 |
+   |---|---|---|
+   | Address size | 32 bits (4 bytes) | 128 bits (16 bytes) |
+   | Written as | dotted decimal, e.g. `192.168.1.1` | 8 groups of 4 hex digits separated by `:` |
+   | Number of addresses | $2^{32}$ ≈ 4.3 billion | $2^{128}$ ≈ 3.4 × 10^38 |
+   | Base header | 20–60 bytes (variable) | 40 bytes (fixed) |
+   | Header checksum | yes | no |
+   | Broadcast | yes | no (uses multicast and anycast) |
+
+   - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
+   - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
+
+   </details>
+
+17. **What is not the advantage of IPv6 over IPv4?** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009]*  
+   A) longer address  
+   B) Classification of traffic  
+   C) More real IP addresses  
+   D) Jumbo Payload
+
+   answer: A — longer address  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) longer address.** A longer address by itself is just a design change, not a benefit. The benefit is what it gives you: many more real (public) IP addresses, which is already option C.
+
+   IPv6 brought several real improvements over IPv4:
+   - **More real IP addresses:** 128-bit addresses give $2^{128}$ addresses, so devices do not have to hide behind NAT (Network Address Translation, which lets many devices share one public address).
+   - **Classification of traffic:** the 8-bit *Traffic Class* field and the 20-bit *Flow Label* field let routers mark and treat packets of the same flow (for example a video call) in a special way, which helps quality of service.
+   - **Jumbo payload:** a normal IPv6 payload can be up to 65,535 bytes. The Jumbo Payload option (in the Hop-by-Hop extension header) allows much bigger packets, called jumbograms, up to about 4 GB.
+
+   A longer address, on the other hand, makes every header bigger (the IPv6 base header is 40 bytes, of which 32 bytes are the two addresses) and makes addresses harder to write and remember. So "longer address" is the cost of the change, not the advantage.
+
+   **Why the other options are wrong:**
+   - **B) Classification of traffic:** this is an advantage (Traffic Class and Flow Label fields).
+   - **C) More real IP addresses:** this is the main advantage of IPv6.
+   - **D) Jumbo Payload:** this is an advantage; IPv4 has no way to carry packets above 65,535 bytes.
+
+   **Remember for the exam:**
+   - IPv6 advantages: larger address space, simpler fixed 40-byte header, no header checksum, extension headers, flow labelling, built-in IPsec support, auto-configuration (SLAAC), no broadcast.
+   - IPv6 has no fragmentation by routers; only the sender fragments.
+   - IPv6 address types: unicast, multicast, anycast (no broadcast).
+
+   </details>
+
+18. **Which of the following is the number of bits used for IPv6?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
+   a. 128  
+   b. 32  
+   c. 64  
+   d. 256
+
+   answer: a — 128  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a. 128.** IPv6 uses 128 bits for each address.
+
+   IPv6 is the newer Internet Protocol. Its main reason for existing is address space. IPv4's 32 bits give about 4.3 billion addresses, which ran out. IPv6's 128 bits give $2^{128}$ addresses. The address is written in hexadecimal as 8 groups of 16 bits, separated by colons.
+
+   **Why the other options are wrong:**
+   - **b. 32:** this is the IPv4 address size.
+   - **c. 64:** only the interface ID part of an IPv6 address.
+   - **d. 256:** not used by any IP version.
+
+   **Remember for the exam:**
+
+   | Item | IPv4 | IPv6 |
+   |---|---|---|
+   | Address size | 32 bits (4 bytes) | 128 bits (16 bytes) |
+   | Written as | dotted decimal, e.g. `192.168.1.1` | 8 groups of 4 hex digits separated by `:` |
+   | Number of addresses | $2^{32}$ ≈ 4.3 billion | $2^{128}$ ≈ 3.4 × 10^38 |
+   | Base header | 20–60 bytes (variable) | 40 bytes (fixed) |
+   | Header checksum | yes | no |
+   | Broadcast | yes | no (uses multicast and anycast) |
+
+   - Each hex digit = 4 bits, so one group = 16 bits, and 8 groups × 16 = 128 bits.
+   - `::` can replace one run of all-zero groups, e.g. `2001:db8::1`. It may be used only once in an address.
+
+   </details>
+
+## Routing Protocols (17)
 
 1. **In telecommunications, what does BGP stand for?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 783]*  
    (a) Basic Gateway Protocol  
@@ -14978,7 +14632,7 @@
 
    </details>
 
-6. **Which of the following pairs is an example of intra-domain routing protocols?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+6. **Which of the following pairs is an example of intra-domain routing protocols?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914], [BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)]*  
    (a) ALOHA, RIP  
    (b) OSPF, RIP  
    (c) RIP, FTP  
@@ -15051,42 +14705,7 @@
 
    </details>
 
-8. **Which of the following pairs is an example of intra-domain routing protocols?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)]*  
-   (ক) ALOHA, RIP  
-   (খ) OSPF, RIP  
-   (গ) RIP, FTP  
-   (ঘ) BGP, SMTP
-
-   answer: খ — OSPF, RIP  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) OSPF, RIP.** Both OSPF and RIP are **intra-domain** routing protocols, which means they route packets inside one autonomous system.
-
-   A **domain** (also called an *autonomous system*, AS) is a network under one administration, for example one ISP or one company. Routing inside one AS is **intra-domain** routing, and its protocols are called **Interior Gateway Protocols (IGP)**. Routing *between* different ASes is **inter-domain** routing, done by an **Exterior Gateway Protocol (EGP)**. The Internet uses only one EGP today: BGP. OSPF (link-state) and RIP (distance-vector) both work inside one AS, so the pair "OSPF, RIP" is fully intra-domain.
-
-   **Why the other options are wrong**
-
-   - (ক) ALOHA, RIP: ALOHA is a random-access MAC protocol at the data link layer, not a routing protocol.
-   - (গ) RIP, FTP: FTP is an application-layer file transfer protocol.
-   - (ঘ) BGP, SMTP: BGP is *inter*-domain, and SMTP is an email protocol.
-
-   **Remember for the exam**
-
-   | Intra-domain (IGP) | Inter-domain (EGP) |
-   |---|---|
-   | RIP (distance-vector) | BGP (path-vector) |
-   | OSPF (link-state) | EGP (old, obsolete) |
-   | IS-IS (link-state) | |
-   | EIGRP / IGRP (Cisco) | |
-
-   - IGP = inside one AS; EGP = between ASes.
-   - An AS is identified by an **AS number (ASN)**.
-
-   </details>
-
-9. **Which of following statements is connected with managed switch?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+8. **Which of following statements is connected with managed switch?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (ক) It can configure each port differently and make VLAN  
    (খ) It can manage traffic like a router  
    (গ) It can ensure transport layer security  
@@ -15121,7 +14740,7 @@
 
    </details>
 
-10. **Which of the following pairs is an example of routing protocols?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 44 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
+9. **Which of the following pairs is an example of routing protocols?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 44 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
    (ক) ALOHA, SMTP  
    (খ) BGP, RIP  
    (গ) OSPF, FTP  
@@ -15151,7 +14770,7 @@
 
    </details>
 
-11. **In a comparatively small organization if you want data forwarding among departments based on IP address which one of the following will be a better bet for networking?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 115 (ET: N/A)]*  
+10. **In a comparatively small organization if you want data forwarding among departments based on IP address which one of the following will be a better bet for networking?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 115 (ET: N/A)]*  
    a) Using Layer-3 routers  
    b) Using Layer-3 switches  
    c) Using Unmanaged switches  
@@ -15189,7 +14808,7 @@
 
    </details>
 
-12. **Distance vector routing algorithm is a dynamic routing algorithm. The routing tables in distance vector routing algorithm are updated ____.** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
+11. **Distance vector routing algorithm is a dynamic routing algorithm. The routing tables in distance vector routing algorithm are updated ____.** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
    a. automatically  
    b. by server  
    c. with back up database  
@@ -15226,7 +14845,7 @@
 
    </details>
 
-13. **কোন Routing Protocol এ Dijkstra Algorithm ব্যবহার করা হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)]*  
+12. **কোন Routing Protocol এ Dijkstra Algorithm ব্যবহার করা হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 123]*  
    A) ARP  
    B) OSPF  
    C) RIP  
@@ -15261,42 +14880,7 @@
 
    </details>
 
-14. **কোন Routing Protocol টি Dijkstra Algorithm ব্যবহার করা হয়?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 123]*  
-   (a) ARP  
-   (b) OSPF  
-   (c) RIP  
-   (d) IGRP
-
-   answer: b — OSPF  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) OSPF.** OSPF (Open Shortest Path First) uses Dijkstra's algorithm, also called the *Shortest Path First* (SPF) algorithm; the name of the protocol comes from it.
-
-   OSPF is a **link-state** protocol. Each router floods information about its own links to all routers in the area, so every router has the same full map of the network (the link-state database). Each router then runs **Dijkstra's algorithm** on this map, with itself as the starting point. Dijkstra repeatedly picks the closest node not yet finalised and updates the distances of its neighbours, until it has the lowest-cost path to every network. The result is a shortest-path tree, and the best next hops go into the routing table.
-
-   **Why the other options are wrong**
-
-   - (a) ARP: Address Resolution Protocol maps IP addresses to MAC addresses. It does not compute routes.
-   - (c) RIP: a distance-vector protocol that uses the **Bellman-Ford** algorithm.
-   - (d) IGRP: Cisco's old distance-vector protocol, also Bellman-Ford based.
-
-   **Remember for the exam**
-
-   | Algorithm | Used by | Type |
-   |---|---|---|
-   | Dijkstra (SPF) | OSPF, IS-IS | Link-state |
-   | Bellman-Ford | RIP, IGRP | Distance-vector |
-   | DUAL | EIGRP | Advanced distance-vector |
-   | Path-vector | BGP | Inter-domain |
-
-   - Dijkstra does not work with negative edge weights; Bellman-Ford does.
-   - OSPF metric = cost; RIP metric = hop count.
-
-   </details>
-
-15. **Routing is clearly the major issue for:** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
+13. **Routing is clearly the major issue for:** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
    (a) Transport layer  
    (b) Network layer  
    (c) Data-link layer  
@@ -15331,7 +14915,7 @@
 
    </details>
 
-16. **Which of the following is the metric used for OSPF?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+14. **Which of the following is the metric used for OSPF?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. Latency  
    b. Cost  
    c. Bandwidth  
@@ -15364,7 +14948,7 @@
 
    </details>
 
-17. **Which of the following describes a routing table that needs to be maintained manually?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
+15. **Which of the following describes a routing table that needs to be maintained manually?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
    a. Hop count based  
    b. Link state  
    c. Static  
@@ -15400,7 +14984,7 @@
 
    </details>
 
-18. **How the router makes decisions for SQL server database logs?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
+16. **How the router makes decisions for SQL server database logs?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
    a. Call router  
    b. Response Router  
    c. Automatic Router  
@@ -15430,7 +15014,7 @@
 
    </details>
 
-19. **Which of the following routing protocols uses As-path as one of the methods to build the routing table?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
+17. **Which of the following routing protocols uses As-path as one of the methods to build the routing table?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
    a. OSPF  
    b. ISIS  
    c. BGP  
