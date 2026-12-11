@@ -596,10 +596,10 @@
    answer: b — Bhola  
    explanation: **Correct answer: (b) Bhola.** Char Jongli is one of the many chars of **Bhola district**, in the Meghna estuary.
 
-   A **char** is a piece of land that rises from a river bed when silt (fine soil carried by water) settles. An **estuary** is the wide mouth of a river where it meets the sea. Bhola sits where the Meghna enters the Bay of Bengal, so it has many chars. Local lists of Bhola's chars name Char Jongli together with Char Manika, Char Jabbar, Char Nizam and Char Monpura.
+   A **char** is a piece of land that rises from a river bed when silt (fine soil carried by water) settles. An **estuary** is the wide mouth of a river where it meets the sea. Bhola sits where the Meghna enters the Bay of Bengal, so it has many chars. A Daily Observer report on Bhola lists Char Jongli among the district's many chars, together with Char Manika and Char Nizam.
 
    **Why the other options are wrong:**
-   - (a) Patuakhali — its chars include Char Montaz, Char Kasem and Char Kachua, not Char Jongli.
+   - (a) Patuakhali — a neighbouring coastal district with its own chars, but Char Jongli is not one of them.
    - (c) Barguna — known for the Tengragiri (Fatrar Char) forest; Char Jongli is not there.
    - (d) Noakhali — known for Hatiya, Nijhum Dwip and Bhasan Char.
 
@@ -643,7 +643,7 @@
    answer: none of the printed options is correct — see the explanation  
    explanation: **Correct answer: none of the printed options.** "Iritom" (more often spelt **Iratom**, as in **Iratom-24**) is a **high-yielding rice variety**, not a musical instrument, coin, dance or festival.
 
-   Iratom-24 was developed in the 1970s by Bangladesh's Institute of Nuclear Agriculture (today's **BINA**, Bangladesh Institute of Nuclear Agriculture). Scientists exposed seeds of the IRRI rice variety IR-8 to radiation. Radiation causes small random changes in genes, called **mutations**. They then picked the plants with useful new traits. This method is called **mutation breeding**. The name joins "IR" (from the IRRI parent) and "atom" (from the nuclear method). Iratom-24 became a popular Boro-season rice, and an IAEA bulletin reports Iratom-24 and Iratom-38 being grown by farmers.
+   Iratom-24 is a rice variety made by Bangladesh's nuclear agriculture scientists, at the institute known today as **BINA** (Bangladesh Institute of Nuclear Agriculture). It came from **mutation breeding**: rice seeds are exposed to radiation, which causes small random changes in genes called **mutations**, and the plants with useful new traits are picked and grown on. An FAO document lists Iratom-24 among Bangladesh's mutant crop varieties, next to Binasail and Binadhan-6, and a research paper describes it as an Aus-season rice variety developed by BINA. The word "atom" inside the name is a reminder of this nuclear method.
 
    **Why the printed options are wrong:**
    - (ক) a musical instrument — no instrument of this name was found; the old key seems to be a guess.
@@ -652,7 +652,7 @@
    **Remember for the exam:**
    - BINA: Mymensingh; develops crops by nuclear (radiation) methods — "Binadhan" series (e.g. Binadhan-7, Binadhan-17).
    - BRRI (Bangladesh Rice Research Institute, Gazipur) develops the "BRRI dhan" series.
-   - Iratom-24 = IR-8 + radiation (mutation breeding).
+   - Iratom-24: a BINA mutant rice variety (made by radiation-induced mutation).
 
 29. **Which is the first private commercial bank established in Bangladesh?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
    (a) National Bank Limited  
@@ -2234,7 +2234,7 @@
 
    - Border Guard Bangladesh (BGB) and most newer Bangladeshi sources: about 4,156 km.
    - India's Home Ministry: 4,096.7 km.
-   - Banglapedia: total land border about 4,246 km, about 94% of it with India.
+   - Many guide books still print both figures together: "4,156 or 3,715 km".
 
    So option (gha) 4,100 km is actually close to India's official figure. If an exam lists 4,156 km, choose that; if it lists only these four options, the expected answer is 3,715 km.
 
@@ -2265,7 +2265,7 @@
    answer: গ — ১ লক্ষ টন  
    explanation: **Correct answer: (গ) 1 lakh tonnes.** Bangladesh uses roughly 3.5 to 4 crore tonnes of food grain (mainly rice and wheat) a year, and that divided by 365 days is about 1 lakh tonnes per day.
 
-   *Food grain* means cereal crops that people eat as staple food, mainly rice, wheat and maize. Bangladesh produced about 392 lakh tonnes (3.92 crore tonnes) of food grain in FY 2021-22 and also imports wheat and some rice every year. When the yearly need (food, seed, feed and wastage) is spread over 365 days, it comes to about 1 lakh tonnes a day. This is the round figure that exam guides and officials quote.
+   *Food grain* means cereal crops that people eat as staple food, mainly rice, wheat and maize. Bangladesh produced about 3.81 crore tonnes of rice alone in FY 2021-22 (BBS), and it also imports most of its wheat every year. When the yearly need (food, seed, feed and wastage) is spread over 365 days, it comes to about 1 lakh tonnes a day. This is the round figure that exam guides and officials quote.
 
    Why the other options are wrong:
    - **(ক) 2 lakh tonnes** — that would mean about 7.3 crore tonnes a year, nearly double the real need.
@@ -2275,7 +2275,7 @@
    **Remember for the exam**
    - Daily need ≈ yearly need ÷ 365. Quick check: 1 lakh × 365 = 3.65 crore tonnes a year.
    - Rice is the main staple; wheat is the second grain and most of it is imported.
-   - Per-person cereal intake is about 400–500 grams a day (national surveys).
+   - Per-person rice intake was about 329 grams a day in the HIES 2022 survey (down from about 367 grams in 2016).
    - The Food Planning and Monitoring Unit (FPMU) of the Ministry of Food tracks these figures.
 
 92. **কম্পট্রোলার এন্ড অডিটর জেনারেল পদটি-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
@@ -3616,7 +3616,7 @@
    answer: গ — 88  
    explanation: **Correct answer: (গ) 88.** When BCIC was founded in 1976, it started with **88** industrial enterprises under its control.
 
-   BCIC (Bangladesh Chemical Industries Corporation) was formed on 1 July 1976 by merging three state corporations (fertiliser-chemical-pharmaceutical, paper and board, and tanneries). All the nationalised factories of these three bodies came under BCIC, which gave it 88 units at the start. Over the years many units were closed, merged, sold to private owners or handed over to other bodies. A 2025 Prothom Alo report says BCIC now has only **18** factories under its control, of which 11 are running.
+   BCIC (Bangladesh Chemical Industries Corporation) was formed on 1 July 1976 by merging three state corporations (fertiliser-chemical-pharmaceutical, paper and board, and tanneries). All the nationalised factories of these three bodies came under BCIC, which gave it 88 units at the start. Over the years many units were closed, merged, sold to private owners or handed over to other bodies. An October 2024 Prothom Alo report says BCIC now has only **18** factories under its control, of which 11 are running.
 
    Why the other options are wrong:
 
@@ -3671,7 +3671,7 @@
    answer: ঘ — 7  
    explanation: **Answer as keyed: (ঘ) 7.** The question bank says BCIC's board of directors has **7** members: the chairman and the directors who head its main divisions.
 
-   A *board of directors* is the top decision-making group of a corporation. In a state corporation like BCIC (Bangladesh Chemical Industries Corporation), the government appoints a **chairman** (usually a senior civil servant of Additional Secretary rank) and several full-time **directors**. Each director looks after one area, such as finance, commerce, production or technical work. The board makes policy, approves budgets and oversees all BCIC factories, under the Ministry of Industries.
+   A *board of directors* is the top decision-making group of a corporation. In a state corporation like BCIC (Bangladesh Chemical Industries Corporation), the government appoints a **chairman** and several full-time **directors**. Each director looks after one area, such as finance, commerce, production or technical work. The board makes policy, approves budgets and oversees all BCIC factories, under the Ministry of Industries.
 
    Why the other options are wrong (according to the key):
 
@@ -3679,7 +3679,6 @@
 
    **Remember for the exam**
 
-   - BCIC chairman during 2021–22: **Shah Md. Imdadul Haque**.
    - Founded **1 July 1976**; 88 units at the start.
    - Controlling ministry: **Ministry of Industries**.
    - Each BCIC factory is run as a company with its own managing director, under the BCIC board.
@@ -3706,7 +3705,6 @@
    **Remember for the exam**
 
    - KPM: Chandraghona, Rangamati; founded **1953**; raw material bamboo.
-   - BCIC's total loss in FY2019-20: about **Tk 721 crore**.
    - BCIC's largest loss so far: about **Tk 913 crore** in FY2023-24.
    - Main cause of urea-factory losses: **gas shortage**.
 
@@ -5289,26 +5287,24 @@
    (d) AB Bank
 
    answer: d — AB Bank  
-   explanation: **Correct answer (as per the book key): (d) AB Bank.** AB Bank launched a dual-currency debit card in March 2018, and exam keys credit it as the first. This "first" claim could not be confirmed from news sources, so treat it with care.
+   explanation: **Correct answer (as per the book key): (d) AB Bank.** AB Bank launched a Visa dual-currency debit card in 2018, and exam keys credit it as the first. No news report clearly calls it the *first*, so treat this "first" claim with care.
 
    **Why it is right**
 
-   A *debit card* takes money directly from your bank account when you pay. A *dual-currency debit card* is linked to two accounts at once: a **taka account** for spending inside Bangladesh, and a **US dollar account** (the passport's travel quota or a foreign currency account) for spending abroad. One card works at home and in other countries, so travellers do not need to carry cash dollars.
+   A *debit card* takes money directly from your bank account when you pay. A *dual-currency debit card* is linked to two accounts at once: a **taka account** for spending inside Bangladesh, and a **US dollar account** (for example the passport's travel quota or a foreign currency account) for spending abroad. One card works at home and in other countries, so travellers do not need to carry cash dollars.
 
-   AB Bank launched its dual-currency Visa debit card in March 2018, and the question book gives it as the answer. However, a business newspaper reported that Dutch-Bangla Bank, Standard Chartered and Eastern Bank had offered dual-currency cards for about a decade before 2019. So the "first" label is doubtful, but no source clearly names one of the other printed banks as the first either.
+   The Daily Star reported AB Bank's launch of its Visa dual-currency debit card, which is the event the question book has in mind. Other banks also offer dual-currency cards, and press reports do not settle which bank was the very first. None of the other printed banks is clearly named as the first either, so the book key is kept.
 
    **Why the other options are wrong (by the key)**
 
-   - **Mutual Trust Bank:** known for the country's first *virtual* debit card, not the first dual-currency card.
-   - **City Bank:** known for American Express cards in Bangladesh.
-   - **Dutch-Bangla Bank:** known as the first bank to issue EMV chip cards and for the largest ATM network.
+   - **Mutual Trust Bank, City Bank, Dutch-Bangla Bank:** none of them is credited by the exam key as the first issuer of a dual-currency debit card. (City Bank is best known as the issuer of American Express cards in Bangladesh.)
 
    **Remember for the exam**
 
    | "First" in Bangladesh card banking | Bank |
    |---|---|
+   | Dual-currency debit card (exam key) | AB Bank |
    | Dual-currency UnionPay card | Eastern Bank (EBL) |
-   | Virtual debit card | Mutual Trust Bank |
    | American Express card issuer | City Bank |
    | Domestic card scheme "Taka Pay" | Bangladesh Bank (2023) |
 
@@ -5466,18 +5462,18 @@
    (d) ২০৩ জন
 
    answer: d — ২০৩ জন  
-   explanation: **Correct answer: (d) 203.** GK books of that period, using the Ministry of Liberation War Affairs' gazetted list, give **203** as the number of officially listed women freedom fighters of the 1971 Liberation War.
+   explanation: **Correct answer: (d) 203 (as keyed).** The book that printed this question gives **203** as the number of officially listed women freedom fighters of the 1971 Liberation War. We could not find an official web source that confirms this exact figure, so treat it as the exam key's number.
 
-   A *gazette* is the government's official published list. A person counts as a freedom fighter in official figures only after their name is gazetted. This number keeps changing because new names are added and fake names are removed, so the question must be answered as of its exam year (2020). An older statement in parliament (2011) put the figure at 162, and the 203 figure is the later one quoted in exam books.
+   A *gazette* is the government's official published list. A person counts as a freedom fighter in official figures only after their name is gazetted. The number keeps changing as new names are added and fake names are removed. So a question like this must be answered as of its exam year (2020), and different books quote different figures.
 
-   Women who suffered sexual violence in 1971 are honoured as *Birangana* (war heroines). The government first recognised them as freedom fighters in 2015, and they are counted in separate gazettes (about 400 by December 2020).
+   Women who suffered sexual violence in 1971 are honoured as *Birangana* (war heroines). The government first recognised them as freedom fighters in 2015, and they are counted in separate gazettes.
 
    **Why the other options are wrong:**
-   - (a) 570, (b) 450 and (c) 307 do not match any official count of women freedom fighters quoted for that time.
+   - (a) 570, (b) 450 and (c) 307 are not the figure that the exam key gives.
 
    **Remember for the exam:**
-   - Biranganas were first recognised as freedom fighters in **2015**.
-   - Two women got the *Bir Protik* award: **Captain Sitara Begum** and **Taramon Bibi**.
+   - Biranganas were first gazetted as freedom fighters in **2015**.
+   - In the 1973 gallantry list, two women got the *Bir Protik* award: **Captain Sitara Begum** and **Taramon Bibi**.
    - Ministry of Liberation War Affairs was set up in **2001**.
 
 214. **SLR stands for-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
@@ -8982,7 +8978,7 @@ __Q = next output__
    - **N = 1, 2, 3:** total demand is at most 6, so every process can always get 2. No deadlock.
    - **N = 4:** in the worst case 4 resources are held and 2 are free. One process gets its second resource, finishes and releases both. No deadlock.
 
-   This is GATE CS 2015 (Set 2). The original paper's last option was 6, which is the intended answer; this exam copied it with 4 instead. Some answer sites (including a GeeksforGeeks quiz page) mark 4 using the wrong test "2N > 6", but that only shows demand exceeds supply, not that deadlock can occur.
+   This question comes from GATE CS 2015 (Set 2), which printed the same four options (1, 2, 3, 4), so the question itself is defective. Answer keys usually mark option (d): GeeksforGeeks gives (d) 4 using the test "2N > 6", but that only shows that total demand is bigger than supply, not that deadlock can occur. Testbook and Examside instead changed option (d) to 6, the value that really can deadlock.
 
    **Remember for the exam**
    - Deadlock-free condition: $R \ge \sum_{i}(\text{max}_i - 1) + 1$. With n processes each needing k: $R \ge n(k-1) + 1$.
@@ -15120,9 +15116,9 @@ int main() \{
 
 123. **What was the theme for the 6th BRICS-Youth summit 2020?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*
 
-   explanation: **Correct answer: "BRICS: Challenges of the Time for the Youth".** This was the theme of the 6th BRICS Youth Summit, held online under Russia's chairmanship from 29 November to 1 December 2020.
+   explanation: **Correct answer: "BRICS: Challenges of the Time for the Youth".** This was the theme of the 6th BRICS Youth Summit, hosted by Russia, the BRICS chair, at the end of November 2020 (it closed on 1 December), mostly online.
 
-   *BRICS* is a group of five major emerging economies: Brazil, Russia, India, China and South Africa. Every year the chairing country hosts a Youth Summit where young delegates from the five countries discuss shared issues. At the 2020 summit they talked about volunteering, creative industries, diplomacy and entrepreneurship, and the youth ministers met right after it.
+   *BRICS* is a group of five major emerging economies: Brazil, Russia, India, China and South Africa. Every year the chairing country hosts a Youth Summit where young delegates from the five countries discuss shared issues. At the 2020 summit they talked about volunteering, creative industries, official and public diplomacy, and youth energy cooperation, and the BRICS youth ministers met alongside it.
 
    The old answer, "BRICS partnership for global stability, shared security and innovative growth", was the theme of the whole **BRICS 2020 year and the 12th BRICS Summit** under Russia. It was not the theme of the Youth Summit. That mix-up is a common trap.
 
@@ -17440,7 +17436,7 @@ int main() \{
    answer: a — প্রায় ৩.১৩ কোটি  
    explanation: **Correct answer: (a) about 3.13 crore.** This was the figure given for BREB (Bangladesh Rural Electrification Board) consumers at the time of the 2021 exam.
 
-   BREB supplies power to rural areas through about 80 *Palli Bidyut Samitis* (rural electric cooperatives). It has the largest number of consumers of any distributor in the country, because most Bangladeshis live in rural areas. Its consumer count grows every month as new connections are added: about 2.42 crore in March 2017, more than 3 crore by 2021, and later reports say about 3.77 crore. So exam questions on this number depend on the date. For a 2021 exam, "about 3.13 crore" is the figure the key uses.
+   BREB supplies power to rural areas through about 80 *Palli Bidyut Samitis* (rural electric cooperatives). It has the largest number of consumers of any distributor in the country, because most Bangladeshis live in rural areas. Its consumer count grows every month as new connections are added: about 2.81 crore in January 2020 (The Financial Express), and more than 3 crore by 2021. So exam questions on this number depend on the date. For a 2021 exam, "about 3.13 crore" is the figure the key uses.
 
    Why the other options are wrong:
    - **3.02 crore, 3.10 crore, 3 crore** — these are close, but they do not match the figure quoted at the time; in such questions only one exact figure is accepted.
@@ -17449,7 +17445,6 @@ int main() \{
    - BREB was set up in 1977.
    - It works through about 80 Palli Bidyut Samitis.
    - It has the largest consumer base of any distributor (well over 3 crore).
-   - About 90% of BREB's consumers are domestic (household) users.
 
 19. **বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড কত পার্সেন্ট বিদ্যুৎ শেয়ার করে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) 00%  
@@ -17460,7 +17455,7 @@ int main() \{
    answer: d — 50%  
    explanation: **Correct answer: (d) 50%.** BREB (Bangladesh Rural Electrification Board) distributes roughly half or a little more of the country's electricity, so 50% is the closest option.
 
-   Electricity in Bangladesh is delivered by several *distribution* bodies: BREB, DPDC, DESCO, WZPDCL, NESCO and BPDB. BREB covers almost all rural areas through about 80 Palli Bidyut Samitis, so it handles the biggest share of the power sold in the country — about half of the total. It has an even bigger share of the number of consumers (around four in five), because rural households each use less power than city factories and offices.
+   Electricity in Bangladesh is delivered by several *distribution* bodies: BREB, DPDC, DESCO, WZPDCL, NESCO and BPDB. BREB covers almost all rural areas through about 80 Palli Bidyut Samitis, so it handles the biggest share of the power sold in the country — about half of the total.
 
    Why the other options are wrong:
    - **0%** — impossible; BREB is the largest distributor.
@@ -17469,7 +17464,6 @@ int main() \{
 
    **Remember for the exam**
    - BREB's share of electricity sold: about half.
-   - BREB's share of consumers: about 80%.
    - BREB = largest distributor in Bangladesh, both by consumers and by area.
 
 20. **How Many Number of 33/11KV Sub-station?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 137 (ET: N/A)]*  
@@ -18123,7 +18117,7 @@ int main() \{
    - **Taijul Islam** set the record in 2019, taking his 100th wicket in his **25th Test** (vs Afghanistan).
    - **Mehidy Hasan Miraz** broke it on the third day of the Dhaka Test against the West Indies in February 2021, taking his 100th wicket in his **24th Test**. He was also the youngest Bangladeshi to the mark.
 
-   This exam was held in 2021 after Mehidy's record (the BTRC job circular itself opened in March 2021), so the correct answer is Mehidy. Taijul's name would have been correct only before February 2021.
+   The source tag dates this exam to 2021, and Mehidy's record came in mid-February 2021, so the correct answer is Mehidy. Taijul's name would have been correct only before February 2021.
 
    **Why the other options are wrong:**
    - **A. Shakib Al Hasan** – needed 28 Tests; he is Bangladesh's leading Test wicket-taker overall, but not the fastest to 100.
