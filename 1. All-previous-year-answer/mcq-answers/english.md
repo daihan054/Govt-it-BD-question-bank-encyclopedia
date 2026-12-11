@@ -33,7 +33,26 @@
    ঘ) by
 
    answer: ক — down  
-   explanation: “Turn down” অর্থ প্রত্যাখ্যান করা (reject)। “Turn up” অর্থ উপস্থিত হওয়া বা দেখা দেওয়া।
+   explanation: **Correct answer: down.** "Turn down" is a phrasal verb that means *to reject or refuse* an offer, request or proposal, so "He turned down my proposal" means he said no to it.
+
+   A *phrasal verb* is a verb plus a small word (a particle such as *down*, *up*, *off*) that together have a new meaning. You cannot guess the meaning from the two words separately; you have to learn it. "Turn down" has two common meanings: to reject something, and to lower the volume or heat ("turn down the TV").
+
+   **Why the other options are wrong**
+
+   - **up**: "turn up" means to arrive or appear ("He turned up late"), or to raise the volume. It does not mean reject.
+   - **into**: "turn into" means to change or become something ("Water turns into ice").
+   - **by**: "turn by" is not a phrasal verb in English.
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning | Example |
+   |---|---|---|
+   | turn down | reject; lower | turned down the offer |
+   | turn up | appear, arrive; raise | He turned up at 9. |
+   | turn out | prove to be | It turned out true. |
+   | turn into | change into | turned into a frog |
+   | turn off / on | stop / start a device | turn off the light |
+   | turn over | hand over; flip | turned over the thief |
 
 2. **Choose the correct preposition: “He lives ______ honest means.”** *[CAAB Assistant Programmer 03-12-26]*  
    ক) on  
@@ -42,7 +61,25 @@
    ঘ) by
 
    answer: ঘ — by  
-   explanation: “Live by” অর্থ কোনো উপায় বা জীবিকার মাধ্যমে জীবনধারণ করা। তাই “He lives by honest means.” সঠিক।
+   explanation: **Correct answer: by.** "Live by" something means to get your living *by means of* it, so "He lives by honest means" means he earns his living in an honest way.
+
+   The preposition *by* often shows the **means or method** of doing something ("travel by bus", "pay by card"). With *live*, it shows how a person supports their life: "Man shall not live by bread alone." "Live by" can also mean to follow a rule or principle in daily life ("She lives by her principles").
+
+   **Why the other options are wrong**
+
+   - **on**: "live on" names the food or money you survive on ("live on rice", "live on a small salary"), not the *method*. "Live on honest means" is not the idiom.
+   - **within**: "live within one's means" means to spend no more than you earn — a different idea, and it needs *one's means*, not *honest means*.
+   - **for**: "live for" names your purpose ("He lives for music").
+
+   **Remember for the exam**
+
+   | Phrase | Meaning |
+   |---|---|
+   | live by | earn a living by a method; follow a rule |
+   | live on | survive on food or money |
+   | live within one's means | spend no more than you earn |
+   | live up to | reach an expected standard |
+   | live for | have something as one's purpose |
 
 3. **Richard called ________ the bank to deposit a cheque.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) in  
@@ -50,8 +87,32 @@
     গ) at  
     ঘ) up
 
-    answer: খ — on  
-    explanation: কোনো স্থানে বা কারো সাথে স্বল্প সময়ের জন্য দেখা করা বা যাওয়া অর্থে 'call on' (ব্যক্তি) বা 'call at' (স্থান) ব্যবহৃত হয়; তবে প্রদত্ত প্রশ্নটি সাধারণত 'call on' / 'call at' হিসেবে আসে — এখানে ব্যাংকের ক্ষেত্রে 'call at' বা অফিসিয়াল ভিজিটে 'call on' ব্যবহৃত হয়; প্রচলিত পরীক্ষার উত্তর অনুযায়ী 'call at' স্থান বোঝায়, আর 'call on' দেখা করা অর্থে। (দ্রষ্টব্য: স্থান হিসেবে 'call at' অধিকতর ব্যাকরণসম্মত, তবে অনেক পরীক্ষায় 'on' উত্তর হিসেবে ধরা হয়)।
+   answer: গ — at  
+   explanation: **Correct answer: at.** We **call at a place** but **call on a person**. The bank is a place, so the sentence is "Richard called at the bank to deposit a cheque."
+
+   To *call* here means to make a short visit. The preposition after it depends on what you visit:
+
+   - For a **place** (a house, shop, bank, office, port), use **at**: "I called at the post office on my way home." Trains and ships also *call at* stations and ports.
+   - For a **person**, use **on** (or the formal *upon*): "I called on my uncle yesterday."
+
+   Some exam keys print *on* for this question, but *call on* needs a person after it, so *at* is the correct choice for "the bank".
+
+   **Why the other options are wrong**
+
+   - **in**: "call in" means to ask an expert to come ("call in the police") or to phone in; it does not take "the bank" as a visit place here.
+   - **on**: "call on" is for visiting a person, or for asking someone to do something ("The teacher called on Rina").
+   - **up**: "call up" means to telephone someone or to order someone into the army.
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | call at (a place) | visit a place briefly |
+   | call on (a person) | visit a person; ask someone to act |
+   | call for | need, demand ("The job calls for patience") |
+   | call off | cancel |
+   | call up | phone; summon for military service |
+   | call in | ask for an expert's help |
 
 4. **He is good ________ chess.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) in  
@@ -59,8 +120,26 @@
     গ) on  
     ঘ) with
 
-    answer: খ — at  
-    explanation: কোনো বিষয়ে দক্ষ বা পারদর্শী বোঝাতে `good at` ব্যবহৃত হয় (He is good at chess)।
+   answer: খ — at  
+   explanation: **Correct answer: at.** To show that someone has a skill or ability, English uses **good at** something: "He is good at chess."
+
+   The pattern is *adjective + at + activity (noun or -ing form)*: good at maths, bad at singing, clever at solving puzzles. The preposition *at* is fixed with these skill adjectives; you must learn it as a pair.
+
+   **Why the other options are wrong**
+
+   - **in**: we do not say "good in chess". (*In* appears with a subject of study in phrases like "weak in English", but the skill pattern with *good* uses *at*.)
+   - **on**: "good on" is informal praise ("Good on you!"), not a skill.
+   - **with**: "good with" is used for handling people or tools ("good with children", "good with his hands"), not for a game or subject.
+
+   **Remember for the exam**
+
+   | Phrase | Use |
+   |---|---|
+   | good at / bad at / expert at | skill or ability |
+   | good with | handling people, animals, tools |
+   | good for | useful or healthy for ("Milk is good for health") |
+   | good to / kind to | behaving kindly towards someone |
+   | clever at, quick at, slow at | speed or skill |
 
 5. **My parents always stand ________ my decision.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) with  
@@ -68,8 +147,27 @@
     গ) along  
     ঘ) by
 
-    answer: ঘ — by  
-    explanation: কারো পাশে দাঁড়ানো বা সিদ্ধান্ত সমর্থন করা অর্থে `stand by` ব্যবহৃত হয় (My parents always stand by my decision)।
+   answer: ঘ — by  
+   explanation: **Correct answer: by.** "Stand by" someone or something means to **support or stay loyal** to them, especially in a hard time. "My parents always stand by my decision" means they support it.
+
+   "Stand by" has a second common meaning: to wait and be ready ("Please stand by for further instructions"). The noun *standby* comes from this meaning. In this sentence the support meaning fits.
+
+   **Why the other options are wrong**
+
+   - **with**: "stand with" is used in political or protest slogans ("We stand with the victims"), but the standard phrasal verb for supporting a decision is *stand by*.
+   - **at**: "stand at" only gives a position or a figure ("The price stands at Tk 50").
+   - **along**: "stand along" is not an English phrasal verb.
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | stand by | support; be ready |
+   | stand for | represent ("UN stands for United Nations"); tolerate |
+   | stand out | be easy to notice |
+   | stand up for | defend |
+   | stand in for | take someone's place |
+   | stand against | oppose |
 
 6. **Fatia dreams ________ running her own business.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) to  
@@ -77,8 +175,23 @@
     গ) by  
     ঘ) in
 
-    answer: খ — of  
-    explanation: স্বপ্ন দেখা বা আকাঙ্ক্ষা করা অর্থে `dream of` + gerund (`V-ing`) ব্যবহৃত হয় (Fatia dreams of running her own business)।
+   answer: খ — of  
+   explanation: **Correct answer: of.** When *dream* means **to hope for or wish for** something, it takes **of** (or *about*) followed by a noun or an *-ing* form: "Fatia dreams of running her own business."
+
+   A *gerund* is the *-ing* form of a verb used as a noun (running, swimming). After any preposition, English uses a gerund, not the base verb. That is why we say "dreams of running", not "dreams of run".
+
+   **Why the other options are wrong**
+
+   - **to**: "dream to run" is not standard; *dream* does not take *to* + noun or gerund.
+   - **by**: *by* shows means or method, not the thing you wish for.
+   - **in**: "dream in" only appears in phrases like "dream in colour"; it does not name a wish.
+
+   **Remember for the exam**
+
+   - *dream of / about* + noun or V-ing: "He dreams of becoming a doctor."
+   - "I wouldn't dream of doing that" = I would never do that.
+   - *Preposition + gerund* rule: think of going, fond of reading, interested in learning, capable of doing.
+   - *dream up* = invent an idea ("dream up a plan").
 
 7. **The compensation offered for the position should be _______ the level of responsibility involved.** *[BPDB Assistant Engineer CSE 09-10-2026]*  
    ক. commensurate with  
@@ -87,7 +200,27 @@
    ঘ. independent of
 
    answer: ক — commensurate with  
-   explanation: The appropriate prepositional phrase 'commensurate with' means in proportion to or corresponding in degree; compensation for a role should match the associated level of responsibility.
+   explanation: **Correct answer: commensurate with.** *Commensurate* means **in proportion to** or **matching in size or degree**, and it is followed by *with*. Pay that is "commensurate with" responsibility rises as the responsibility rises.
+
+   Job advertisements often say "salary commensurate with experience", meaning a more experienced person gets higher pay. The idea in the sentence is the same: a more responsible post should be paid more.
+
+   **Why the other options are wrong**
+
+   - **indifferent to**: means *not caring about* something. Pay cannot "not care about" responsibility; the meaning is illogical.
+   - **contrary to**: means *opposite to*. Saying pay should be opposite to responsibility makes no sense.
+   - **independent of**: means *not linked to*. The sentence clearly wants pay to be linked to responsibility.
+
+   **Remember for the exam**
+
+   | Word | Preposition | Meaning |
+   |---|---|---|
+   | commensurate | with | in proportion to |
+   | proportionate | to | in proportion to |
+   | consistent | with | in agreement with |
+   | indifferent | to | not interested in |
+   | contrary | to | opposite to |
+   | independent | of | free from |
+   | compatible | with | able to exist together |
 
 8. **Fill in the blank: "I prefer tea ____ coffee."** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
    (a) than  
@@ -96,7 +229,30 @@
    (d) for
 
    answer: b — to  
-   explanation: The verb “prefer” takes “to”, not “than”: “I prefer tea to coffee.” (With a verb you would say “prefer to drink tea rather than coffee”.)
+   explanation: **Correct answer: (b) to.** The verb *prefer* compares two nouns with **to**: "I prefer tea to coffee." It means I like tea more than coffee.
+
+   *Prefer* already contains the idea of "more than", so English does not add *than* after it. The patterns are:
+
+   - *prefer + noun + to + noun*: "I prefer tea to coffee."
+   - *prefer + V-ing + to + V-ing*: "I prefer walking to driving."
+   - *prefer + to-infinitive + rather than + base verb*: "I prefer to walk rather than drive."
+
+   **Why the other options are wrong**
+
+   - **(a) than**: a very common mistake. *Than* follows comparative adjectives (bigger than), not *prefer*.
+   - **(c) over**: "prefer tea over coffee" is heard in everyday use and some dictionaries accept it, but grammar books and exams give *to* as the standard form.
+   - **(d) for**: *prefer for* is not used to compare two things.
+
+   **Remember for the exam**
+
+   | Word | Correct pattern |
+   |---|---|
+   | prefer | prefer A **to** B |
+   | superior / inferior | superior **to** (never *than*) |
+   | senior / junior | senior **to** |
+   | prior | prior **to** |
+   | would rather | would rather A **than** B |
+   | had better | had better + base verb |
 
 9. **Choose the appropriate preposition: æHe parted ____ his friends in tears.”** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
    (a) with  
@@ -105,7 +261,28 @@
    (d) of
 
    answer: b — from  
-   explanation: “Part from” means to separate from somebody, so “He parted from his friends in tears.” (“Part with” is used for giving up a thing, as in “she parted with her jewellery”.)
+   explanation: **Correct answer: (b) from.** We **part from a person** (separate from someone and go away) but **part with a thing** (give something up). His friends are people, so "He parted from his friends in tears."
+
+   To *part* means to separate. The preposition shows what you separate from:
+
+   - *part from* + a person or place: "She parted from her family at the airport."
+   - *part with* + an object, money or something you value: "He did not want to part with his old bicycle."
+
+   **Why the other options are wrong**
+
+   - **(a) with**: *part with* is used for giving up things, such as money or property, not for leaving people. (Some modern writers do use it for people, but exams follow the classic rule.)
+   - **(c) by**: *part by* is not a phrase in English.
+   - **(d) of**: *part of* means "a piece of" ("part of the cake"), not separation.
+
+   **Remember for the exam**
+
+   | Phrase | Use | Example |
+   |---|---|---|
+   | part from | a person | parted from his wife |
+   | part with | a thing | parted with her jewellery |
+   | differ from | a person, in opinion | I differ from you. |
+   | differ with | disagree with a person | (also common) |
+   | depart from | leave a place or rule | depart from Dhaka |
 
 10. **He was accused ___ sealing.** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
    (a) of  
@@ -114,12 +291,52 @@
    (d) with
 
    answer: a — of  
-   explanation: “Accuse” takes the preposition “of”: he was accused of stealing. (“Charge” is the verb that takes “with”.)
+   explanation: **Correct answer: (a) of.** The verb *accuse* takes **of** before the wrongdoing: "He was accused of stealing." (The question prints *sealing*, a typo for *stealing*.)
+
+   To *accuse* someone means to say that they did something wrong or illegal. The structure is *accuse + person + of + crime (noun or V-ing)*: "They accused him of lying." In the passive: "He was accused of theft."
+
+   A similar verb, *charge*, takes a different preposition: "He was charged **with** murder." Exams like to mix these two up.
+
+   **Why the other options are wrong**
+
+   - **(b) by**: *by* would name the person making the accusation ("accused by the police"), not the crime.
+   - **(c) for**: "accused for stealing" is a common mistake; *for* is used with *blame* or *punish* ("punished for stealing"), not *accuse*.
+   - **(d) with**: *with* goes with *charge*, not *accuse*.
+
+   **Remember for the exam**
+
+   | Verb | Preposition | Example |
+   |---|---|---|
+   | accuse | of | accused of theft |
+   | charge | with | charged with murder |
+   | blame | for | blamed for the loss |
+   | convict | of | convicted of fraud |
+   | suspect | of | suspected of cheating |
+   | guilty (adj.) | of | guilty of a crime |
 
 11. **Fill in the blank: The scientist looked _____ the microscope.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*
 
-   answer: through  
-   explanation: You look through a lens or an instrument, so "The scientist looked through the microscope."
+   explanation: **Correct answer: through.** We look **through** a lens or an instrument that we see by means of, such as a microscope, telescope, window or binoculars: "The scientist looked through the microscope."
+
+   *Through* means "from one side to the other side of something". When you use a microscope, your eye looks into one end, and the light passes through the lenses to the object. So the preposition *through* describes the path of your sight.
+
+   **Why other likely answers are wrong**
+
+   - **at**: "looked at the microscope" means he looked at the machine itself (its outside), not at the sample.
+   - **into**: "looked into" means to investigate ("The police looked into the case").
+   - **in**: "looked in the microscope" is informal and not the standard exam answer.
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | look through | see by means of a lens/window; read quickly |
+   | look at | direct your eyes towards |
+   | look into | investigate |
+   | look for | search for |
+   | look after | take care of |
+   | look up | search in a dictionary |
+   | look forward to + V-ing | wait eagerly |
 
 12. **The concert was cancelled _____ the heavy rain.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) owing to  
@@ -128,7 +345,29 @@
    d) due to
 
    answer: c — because of  
-   explanation: "because of" is a two-word preposition taking a noun phrase; plain "because" needs a full clause after it (owing to and due to would also fit).
+   explanation: **Correct answer: (c) because of.** "Because of" is a two-word preposition that is followed by a **noun phrase** ("the heavy rain"), so "The concert was cancelled because of the heavy rain" is correct.
+
+   The key difference is between a *preposition* and a *conjunction*:
+
+   - **because** is a conjunction. It must be followed by a full clause with a subject and verb: "...because it rained heavily."
+   - **because of** is a preposition. It is followed by a noun or noun phrase: "...because of the heavy rain."
+
+   **Why the other options are wrong**
+
+   - **(b) because**: "because the heavy rain" has no verb, so it is not a clause. This is the clearly wrong option.
+   - **(a) owing to**: this also means "because of" and is grammatically fine here. It is more formal; the question's key prefers *because of*.
+   - **(d) due to**: traditional grammar says *due to* should follow a form of *be* ("The cancellation was due to rain"). After a full action verb, careful writers use *because of* or *owing to*. Many dictionaries now accept it, so the question is a little ambiguous.
+
+   **Remember for the exam**
+
+   | Word | Type | Followed by |
+   |---|---|---|
+   | because | conjunction | clause (subject + verb) |
+   | because of | preposition | noun phrase |
+   | owing to | preposition | noun phrase (formal) |
+   | due to | adjective phrase | best after *be* |
+   | on account of | preposition | noun phrase |
+   | since / as | conjunction | clause |
 
 13. **Pick appropriate preposition and complete: [ উপযুক্ত preposition বসিয়ে বাক্যটি সম্পূর্ণ করো— ] ‘The man is absorbed ___ meditation.’** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
    (a) in  
@@ -137,7 +376,28 @@
    (d) for
 
    answer: a — in  
-   explanation: The fixed collocation is "absorbed in" something.
+   explanation: **Correct answer: (a) in.** The adjective *absorbed* takes **in**: "The man is absorbed in meditation." It means his attention is fully taken by meditation.
+
+   When *absorbed* describes a person, it means *engrossed* — so busy with something that you do not notice anything else. Other examples: "She was absorbed in her book", "The children were absorbed in the game." The preposition *in* is fixed.
+
+   **Why the other options are wrong**
+
+   - **(b) on**: "absorbed on" is not used.
+   - **(c) by**: *absorbed by* is used for the literal sense of soaking up ("Water is absorbed by the soil"), not for a person's attention.
+   - **(d) for**: *absorbed for* is not used.
+
+   **Remember for the exam**
+
+   | Adjective | Preposition |
+   |---|---|
+   | absorbed | in |
+   | engaged | in (an activity) |
+   | engrossed | in |
+   | interested | in |
+   | devoted | to |
+   | addicted | to |
+   | fond | of |
+   | busy | with |
 
 14. **Fill in the blank with right option: 'I am looking forward ___ you.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    (a) to seeing  
@@ -146,7 +406,27 @@
    (d) to have seen
 
    answer: a — to seeing  
-   explanation: In "look forward to", the "to" is a preposition, so it is followed by the -ing form.
+   explanation: **Correct answer: (a) to seeing.** In "look forward to", the word *to* is a **preposition**, not part of an infinitive. A preposition is followed by a noun or a gerund (*-ing* form), so we say "I am looking forward to seeing you."
+
+   *Look forward to* means to wait for something with pleasure. Its object can be a noun ("I look forward to the holidays") or a gerund ("I look forward to meeting you"). A quick test: if you can put a noun after *to*, then *to* is a preposition, and a verb after it must take *-ing*.
+
+   **Why the other options are wrong**
+
+   - **(b) seeing**: the phrase needs its *to*; "looking forward seeing" drops the preposition.
+   - **(c) to see**: treats *to* as an infinitive marker. This is the most common mistake.
+   - **(d) to have seen**: a perfect infinitive about the past, which makes no sense for a future meeting.
+
+   **Remember for the exam** — phrases where *to* is a preposition, so they take V-ing:
+
+   - look forward to doing
+   - be used to doing / get used to doing ("I am used to waking early")
+   - object to doing
+   - with a view to doing
+   - be accustomed to doing
+   - be committed to doing
+   - confess to doing
+
+   Compare: "I *used to* wake early" (past habit) takes the base verb.
 
 15. **Pick appropriate preposition and complete: 'The man is absorbed _____ meditation.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    (a) in  
@@ -155,7 +435,26 @@
    (d) for
 
    answer: a — in  
-   explanation: The fixed collocation is "absorbed in" something.
+   explanation: **Correct answer: (a) in.** The adjective *absorbed* always takes **in** when it means a person's full attention is on something: "The man is absorbed in meditation."
+
+   *Absorbed in* means *engrossed in* — so occupied with one thing that you forget everything around you. "He was absorbed in his work" and "She sat absorbed in thought" follow the same pattern.
+
+   **Why the other options are wrong**
+
+   - **(b) by**: *absorbed by* is for the physical sense of soaking up ("Ink is absorbed by blotting paper").
+   - **(c) of**: "absorbed of" is not English.
+   - **(d) for**: "absorbed for" is not English.
+
+   **Remember for the exam**
+
+   | Phrase | Meaning |
+   |---|---|
+   | absorbed in | fully occupied with |
+   | engrossed in | fully occupied with |
+   | lost in (thought) | deeply thinking |
+   | immersed in | deeply involved in |
+   | intent on | determined to do |
+   | devoted to | giving love or time to |
 
 16. **They went _____ the rain.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Despite  
@@ -164,7 +463,30 @@
    ঘ. avoiding
 
    answer: ক — Despite  
-   explanation: "Despite" is a preposition taking a noun directly; "in spite" always needs "of".
+   explanation: **Correct answer: Despite.** *Despite* is a preposition that is followed directly by a noun: "They went despite the rain." It means they went even though it was raining.
+
+   *Despite* and *in spite of* mean the same thing: something happened although something else might have stopped it. The difference is form:
+
+   - **despite** + noun (no *of*): "despite the rain"
+   - **in spite of** + noun (always with *of*): "in spite of the rain"
+
+   **Why the other options are wrong**
+
+   - **in spite**: it is incomplete. It always needs *of*: "in spite of the rain".
+   - **under**: "went under the rain" does not mean they went regardless of the rain; it is not idiomatic.
+   - **avoiding**: means they kept away from the rain, which changes the meaning and does not express contrast.
+
+   **Remember for the exam**
+
+   | Word | Pattern | Example |
+   |---|---|---|
+   | despite | + noun / V-ing | despite being ill |
+   | in spite of | + noun / V-ing | in spite of the cold |
+   | although / though | + clause | although it rained |
+   | even though | + clause (stronger) | even though he tried |
+   | notwithstanding | + noun (formal) | notwithstanding the delay |
+
+   Never write "despite of" — it is wrong.
 
 17. **Credit Tk. 6000 _____ my account.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. in  
@@ -173,7 +495,25 @@
    ঘ. against
 
    answer: গ — to  
-   explanation: Money is credited to an account.
+   explanation: **Correct answer: to.** In banking English, an amount is **credited to** an account: "Credit Tk. 6000 to my account." It means add Tk. 6000 to the balance.
+
+   To *credit* means to add money to an account; to *debit* means to take money out. The account that receives the money follows **to**. If you start with the account, you use **with** before the amount: "Credit my account with Tk. 6000."
+
+   **Why the other options are wrong**
+
+   - **in**: "credit in my account" is a common mistake; the standard preposition is *to*.
+   - **with**: *with* goes before the amount, not before the account ("credit my account with Tk. 6000"). Here the amount comes first, so *with* does not fit.
+   - **against**: *against* is used for loans or security ("a loan against property"), not for crediting money.
+
+   **Remember for the exam**
+
+   | Pattern | Example |
+   |---|---|
+   | credit + amount + to + account | credit Tk 500 to my account |
+   | credit + account + with + amount | credit my account with Tk 500 |
+   | debit + amount + from + account | debit Tk 200 from my account |
+   | debit + account + with + amount | debit my account with Tk 200 |
+   | deposit + money + in/into + account | deposit cash into the account |
 
 18. **Put appropriate preposition for the sentence below:- Some writer sink ______ oblivion in course of time.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) on  
@@ -182,13 +522,44 @@
    (d) into
 
    answer: d — into  
-   explanation: One sinks into oblivion — the preposition marks movement into a state.
+   explanation: **Correct answer: (d) into.** One **sinks into oblivion**: "Some writers sink into oblivion in course of time." It means they are slowly forgotten.
+
+   *Oblivion* means the state of being completely forgotten. The preposition **into** shows movement from one state to another, so it goes with verbs of falling or going: sink into, fall into, slip into, fade into oblivion.
+
+   **Why the other options are wrong**
+
+   - **(a) on**: shows position on a surface, not entry into a state.
+   - **(b) from**: shows the starting point; "sink from oblivion" would mean coming out of it, the opposite meaning.
+   - **(c) under**: "sink under" means to be overwhelmed by a weight or burden ("sink under the load"), not to be forgotten.
+
+   **Remember for the exam**
+
+   - *into* = movement into a state: fall into a trap, burst into tears, sink into despair, go into detail.
+   - *oblivion* phrases: sink / fall / slip / fade into oblivion; rescue someone from oblivion.
+   - *in course of time* (also *in the course of time*) = gradually, as time passes.
+   - *in* = position or state already reached; *into* = change or movement towards it.
 
 19. **BPDB look ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
    **Ans:** some young and energetic engineer
 
-   answer: for some young and energetic engineers  
-   explanation: "Look for" means to search for, so BPDB is advertising to recruit engineers.
+   explanation: **Correct answer: for** — "BPDB looks for some young and energetic engineers." *Look for* means **to search for** or try to find someone or something, so the sentence means BPDB is trying to hire young engineers.
+
+   *Look for* is a very common phrasal verb. A *phrasal verb* is a verb plus a small word (preposition or adverb) that together give a new meaning. Its object is the thing or person you are trying to find: "I am looking for my keys", "The company is looking for a manager."
+
+   Note two small grammar points in the full sentence: BPDB is singular, so the verb is *looks*; and *some* before a countable noun needs the plural *engineers*.
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | look for | search for |
+   | look after | take care of |
+   | look into | investigate |
+   | look up to | respect |
+   | look down on | treat as inferior |
+   | look forward to + V-ing | wait eagerly |
+   | look out | be careful |
+   | look over | examine quickly |
 
 20. **Choose the appropriate preposition: Average price of food decreased ______ 13%** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) by  
@@ -198,7 +569,31 @@
    **উত্তর: ঘ**
 
    answer: ক — by  
-   explanation: A change in amount takes "by" — prices decreased by 13% (the printed key marks ঘ). 
+   explanation: **Correct answer: by.** When a number tells the **size of a change**, English uses **by**: "The average price of food decreased by 13%." The price went down by that amount.
+
+   Exams often test the difference between *by*, *to* and *from* with words like *increase*, *decrease*, *rise* and *fall*:
+
+   - **by** gives the amount of change: "Prices fell by 13%."
+   - **to** gives the final level: "Prices fell to Tk 80."
+   - **from ... to** gives the start and end: "Prices fell from Tk 100 to Tk 87."
+
+   The printed key for this question marks *upto*, but that is not correct here.
+
+   **Why the other options are wrong**
+
+   - **at**: gives a fixed rate or level ("sells at Tk 50"), not a change.
+   - **to**: would mean the price became 13% (a final level), which is not what a percentage drop means.
+   - **upto**: *up to* means "as much as" a limit ("up to 50% off"); it does not express the amount of a decrease, and it is written as two words.
+
+   **Remember for the exam**
+
+   | Preposition | Shows | Example |
+   |---|---|---|
+   | by | amount of change | rose by 5% |
+   | to | final value | rose to 20% |
+   | from ... to | start and end | from 10% to 15% |
+   | of (noun) | size of change | a rise of 5% |
+   | at | rate/price | sold at Tk 50 |
 
 21. **Choose the right preposition: Rice sells ______ 50 TK a kg.** *[BPSC Instructor 31.10.2022 compact it 70 (ET: N/A)]*  
    (ক) over  
@@ -208,7 +603,25 @@
    **উত্তর: গ**
 
    answer: গ — at  
-   explanation: A price or rate is expressed with "at" — rice sells at 50 taka a kg.
+   explanation: **Correct answer: at.** A **price or rate** is given with **at**: "Rice sells at 50 Tk a kg." It means each kilogram costs 50 taka.
+
+   *At* is used for a point on a scale, such as a price, speed, temperature or age: "at a high price", "at 60 km an hour", "at 100°C", "at the age of 20". With *sell* and *buy*, *at* gives the rate per unit.
+
+   **Why the other options are wrong**
+
+   - **over**: means more than ("over 50 Tk"), which changes the meaning to "more than 50".
+   - **in**: is not used before a price in this way.
+   - **to**: shows direction or the buyer ("sell rice to a shop"), not the price.
+
+   **Remember for the exam**
+
+   | Phrase | Example |
+   |---|---|
+   | sell / buy at + rate | sells at Tk 50 a kg |
+   | sell for + total sum | sold the car for Tk 5 lakh |
+   | at a price / at a discount | bought at a discount |
+   | at a speed of | at a speed of 80 km/h |
+   | at the rate of | interest at the rate of 5% |
 
 22. **Choose the right option: ‘The engineer insists on ______ good materials.’** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) use  
@@ -217,7 +630,24 @@
    (ঘ) the use
 
    answer: খ — using  
-   explanation: "Insist on" is followed by a gerund.
+   explanation: **Correct answer: using.** *Insist on* ends with the preposition *on*, and a preposition is followed by a noun or a **gerund** (*-ing* form). So: "The engineer insists on using good materials."
+
+   To *insist on* something means to demand it firmly and refuse to accept anything else. Because *on* is a preposition, the verb after it must change to its *-ing* form: insist on going, insist on paying.
+
+   **Why the other options are wrong**
+
+   - **use**: a base verb cannot follow a preposition.
+   - **to use**: *to* + verb (an infinitive) cannot follow *on*; "insist on to use" is wrong.
+   - **the use**: "insist on the use of good materials" would be correct, but the sentence has no *of*, so "the use good materials" is ungrammatical.
+
+   **Remember for the exam** — verbs and phrases ending in a preposition take V-ing:
+
+   - insist on doing, depend on doing
+   - succeed in doing, believe in doing
+   - think of doing, capable of doing, fond of doing
+   - prevent someone from doing
+   - apologise for doing
+   - With *insist that*, use a clause: "He insists that we use good materials."
 
 23. **Fill in the blank with appropriate preposition: ‘Don't worry ______ me. i'll be alright.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) to  
@@ -226,13 +656,52 @@
    (ঘ) at
 
    answer: গ — about  
-   explanation: The collocation is "worry about" someone or something.
+   explanation: **Correct answer: about.** The verb *worry* takes **about** before the person or thing that causes the worry: "Don't worry about me. I'll be alright."
+
+   To *worry* means to feel anxious. The thing you feel anxious about follows *about*: "She worries about her exams", "Don't worry about the cost." *Worry over* is also heard, but *about* is the standard form taught for exams.
+
+   **Why the other options are wrong**
+
+   - **to**: "worry to me" is not English.
+   - **with**: "worry with" is not used for anxiety.
+   - **at**: *worry at* means to keep pulling or biting at something ("The dog worried at the bone"), not to feel anxious.
+
+   **Remember for the exam**
+
+   | Word | Preposition | Example |
+   |---|---|---|
+   | worry | about | worry about money |
+   | anxious | about (a problem) / for (a person's safety) | anxious for his safety |
+   | concerned | about | concerned about health |
+   | afraid | of | afraid of dogs |
+   | upset | about | upset about the result |
+   | care | about / for | care about the poor |
+
+   Also note: the question prints a lowercase *i* in "i'll"; the pronoun *I* is always a capital letter.
 
 24. **He complied ______ my request.** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: with
 
-   answer: with  
-   explanation: The fixed collocation is "comply with" a request or rule.
+   explanation: **Correct answer: with.** The verb *comply* is always followed by **with**: "He complied with my request." It means he did what I asked.
+
+   To *comply* means to obey a rule, order or request. The thing that is obeyed comes after *with*: comply with the law, comply with safety rules, comply with an order. The noun is *compliance*, which also takes *with*: "in compliance with the rules".
+
+   **Why other likely answers are wrong**
+
+   - **to**: "complied to my request" is a common mistake. (*Conform to* and *agree to* use *to*, which causes the confusion.)
+   - **by**: "abide by" uses *by*, not *comply*.
+
+   **Remember for the exam**
+
+   | Verb | Preposition | Meaning |
+   |---|---|---|
+   | comply | with | obey |
+   | abide | by | follow a rule |
+   | conform | to | follow a standard |
+   | adhere | to | stick to |
+   | agree | to (a proposal) / with (a person) | accept |
+   | consent | to | give permission |
+   | object | to | oppose |
 
 25. **I haven't seen you ______ a week.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) Within  
@@ -241,7 +710,31 @@
    d) from
 
    answer: c — for  
-   explanation: "For" is used with a length of time; "since" would need a starting point.
+   explanation: **Correct answer: (c) for.** *For* is used with a **length of time** (a period): "I haven't seen you for a week."
+
+   With the present perfect tense (*have/has + past participle*), we often say how long something has continued up to now. There are two ways:
+
+   - **for** + a period of time: for a week, for two hours, for ten years.
+   - **since** + a starting point: since Monday, since 2020, since 9 o'clock.
+
+   "A week" is a period, so *for* is correct.
+
+   **Why the other options are wrong**
+
+   - **(a) Within**: means "inside a time limit" ("Finish it within a week"); it does not express how long something has not happened.
+   - **(b) Since**: needs a point in time, not a length. "Since last week" would be correct, but "since a week" is wrong.
+   - **(d) from**: shows a starting point with an end ("from Monday to Friday"); "from a week" is not English.
+
+   **Remember for the exam**
+
+   | Word | Use | Example |
+   |---|---|---|
+   | for | duration | for three days |
+   | since | starting point | since Friday |
+   | during | within a named period | during the holidays |
+   | within | before the end of | within a month |
+   | ago | how far back (past simple) | two days ago |
+   | by | not later than | by Monday |
 
 26. **Her proposal ______ the new ICT policy seems more suitable than any of the others.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) Irrelevant to  
@@ -250,7 +743,28 @@
    d) instead of
 
    answer: b — regarding  
-   explanation: "Regarding" means "concerning" and correctly links the proposal to the ICT policy.
+   explanation: **Correct answer: (b) regarding.** *Regarding* is a preposition meaning **about** or **concerning**. "Her proposal regarding the new ICT policy" means her proposal about the new ICT policy.
+
+   The sentence needs a word that links the noun *proposal* to its topic, the ICT policy. *Regarding*, *concerning*, *about* and *with regard to* all do this job.
+
+   **Why the other options are wrong**
+
+   - **(a) Irrelevant to**: means "not connected with". A proposal not connected to the policy could not be compared with "the others" for suitability, so the meaning breaks.
+   - **(c) regardless**: means "without paying attention to", and it needs *of* ("regardless of the cost"). It does not mean "about".
+   - **(d) instead of**: means "in place of". The proposal does not replace the policy; it is a proposal for it.
+
+   **Remember for the exam**
+
+   | Expression | Meaning |
+   |---|---|
+   | regarding / concerning / about | on the topic of |
+   | with regard to / in regard to | on the topic of (formal) |
+   | as regards | as for |
+   | regardless of | without considering |
+   | irrespective of | without considering |
+   | in respect of | in connection with |
+
+   Note: write "with regard **to**", never "with regards to" in formal English.
 
 27. **______ the forthcoming training, we able to find the skilled engineers.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) Through/were  
@@ -259,7 +773,25 @@
    d) From/could be
 
    answer: c — Through/will be  
-   explanation: "Through the training" gives the means, and the future "will be able" matches "forthcoming".
+   explanation: **Correct answer: (c) Through/will be.** "Through the forthcoming training, we will be able to find the skilled engineers." *Through* shows the **means**, and *will be* matches the future word *forthcoming*.
+
+   Two things decide the answer:
+
+   - **Preposition of means**: *through* (or *by means of*) tells us how a result is reached. The training is the method used to get skilled engineers.
+   - **Tense agreement**: *forthcoming* means "coming soon, in the future". A future event must lead to a future result, so the verb must be *will be (able)*.
+
+   **Why the other options are wrong**
+
+   - **(a) Through/were**: *were* is past tense, but the training has not happened yet.
+   - **(b) By cannot be**: "we cannot be able" is wrong grammar (*be able* already expresses ability; the negative is *will not be able*), and the meaning is negative while the sentence is positive.
+   - **(d) From/could be**: *from* shows a source or start point, not a method; "could be able" is also non-standard.
+
+   **Remember for the exam**
+
+   - *through / by means of / by* = method or means.
+   - *forthcoming, upcoming, next, tomorrow* → future tense.
+   - *can* and *be able to* mean the same; do not use them together ("can be able" is wrong).
+   - Future of *can* = *will be able to*.
 
 28. **He was guilty ______ contempt of court.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) off  
@@ -268,7 +800,26 @@
    (ঘ) against
 
    answer: খ — of  
-   explanation: One is guilty of an offence.
+   explanation: **Correct answer: of.** The adjective *guilty* takes **of** before the wrongdoing: "He was guilty of contempt of court."
+
+   To be *guilty of* something means to have done that wrong or crime. *Contempt of court* is the offence of disobeying or disrespecting a court. The structure is *guilty + of + crime (noun or V-ing)*: guilty of murder, guilty of telling lies.
+
+   **Why the other options are wrong**
+
+   - **off**: *off* is an adverb or preposition of separation ("get off the bus"); it is a spelling trap here.
+   - **for**: "guilty for" is a common mistake. *For* goes with *punish* and *blame* ("punished for theft").
+   - **against**: we commit a crime *against* someone, but we are guilty *of* the crime.
+
+   **Remember for the exam**
+
+   | Word | Preposition | Example |
+   |---|---|---|
+   | guilty | of | guilty of fraud |
+   | innocent | of | innocent of the charge |
+   | accuse | of | accused of theft |
+   | convict | of | convicted of murder |
+   | charge | with | charged with theft |
+   | feel guilty | about | feel guilty about lying |
 
 29. **The police were informed ______ the matter.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) of  
@@ -277,7 +828,26 @@
    (ঘ) into
 
    answer: ক — of  
-   explanation: The usual pattern is "inform someone of something".
+   explanation: **Correct answer: of.** The traditional pattern is **inform someone of something**: "The police were informed of the matter." It means the police were told about it.
+
+   To *inform* means to give someone facts or news. In formal English, the news follows *of*: "Please inform me of any changes." In the passive, the person becomes the subject: "We were informed of the decision."
+
+   **Why the other options are wrong**
+
+   - **about**: "informed about the matter" is also heard in everyday English, but grammar books and exams give *of* as the correct formal preposition, so it is the expected answer.
+   - **by**: *by* would name the person who gave the information ("informed by a neighbour"), not the matter.
+   - **into**: *into* goes with *look into* or *inquire into* (investigate), not with *inform*.
+
+   **Remember for the exam**
+
+   | Verb | Pattern | Example |
+   |---|---|---|
+   | inform | someone of something | inform him of the result |
+   | remind | someone of something | remind me of my father |
+   | warn | someone of / about danger | warned of the storm |
+   | assure | someone of something | assured us of help |
+   | inform | on/against someone | report someone to the police |
+   | inquire | into (a matter) | inquire into the case |
 
 30. **Swimming is conducive ______ health.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
    (ক) for  
@@ -286,7 +856,27 @@
    (ঘ) to
 
    answer: ঘ — to  
-   explanation: The collocation is "conducive to" something.
+   explanation: **Correct answer: to.** The adjective *conducive* always takes **to**: "Swimming is conducive to health." It means swimming helps make you healthy.
+
+   *Conducive* means **helping something to happen** or creating good conditions for it. "A quiet room is conducive to study." The preposition *to* points towards the result that is helped.
+
+   **Why the other options are wrong**
+
+   - **for**: "conducive for" is a common mistake from the similar phrase "good for health". With *conducive*, only *to* is correct.
+   - **in**: *in* is not used with *conducive*.
+   - **at**: *at* is not used with *conducive*.
+
+   **Remember for the exam**
+
+   | Adjective | Preposition | Example |
+   |---|---|---|
+   | conducive | to | conducive to growth |
+   | beneficial | to | beneficial to health |
+   | harmful | to | harmful to the eyes |
+   | injurious | to | injurious to health |
+   | good | for | good for health |
+   | essential | to / for | essential to life |
+   | detrimental | to | detrimental to progress |
 
 31. **I differ ____ you ____ this question.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) against, about  
@@ -295,7 +885,30 @@
    d) with, on
 
    answer: d — with, on  
-   explanation: The idiom is "differ with somebody on a point" when it means to disagree.
+   explanation: **Correct answer: (d) with, on.** When *differ* means "disagree", we say *differ **with** someone **on** (or about) a point*: "I differ with you on this question."
+
+   The verb *differ* has two meanings, and each takes its own preposition:
+
+   - **differ with** = disagree with a person's opinion. *I differ with you on this matter.*
+   - **differ from** = be unlike something. *Cats differ from dogs in many ways.*
+
+   Here the speaker is not saying "I am unlike you". The speaker is saying "I do not agree with you". So the first blank is *with*. The second blank names the topic of the disagreement, and the usual preposition for a topic is *on* (or *about*).
+
+   Why the other options are wrong:
+
+   - **(a) against, about** — we do not say "differ against" someone.
+   - **(b) from, on** — *differ from* means "be different from"; some usage guides allow it for opinions too, but exam keys take *differ with* for disagreement.
+   - **(c) to, for** — "differ to" and "differ for" are not used.
+
+   **Remember for the exam**
+
+   | Phrase | Meaning | Example |
+   |---|---|---|
+   | differ with (a person) | disagree | I differ with him. |
+   | differ from (a thing) | be unlike | This model differs from that one. |
+   | differ on / about (a topic) | the point of disagreement | We differ on politics. |
+   | different from | unlike (standard) | Mine is different from yours. |
+   | agree with a person, agree to a proposal, agree on a topic | — | — |
 
 32. **________ opportunity comes responsibility.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. From  
@@ -304,7 +917,21 @@
    d. With
 
    answer: d — With  
-   explanation: "With opportunity comes responsibility" — the two arrive together.
+   explanation: **Correct answer: (d) With.** The sentence is *"With opportunity comes responsibility,"* meaning that responsibility arrives together with opportunity.
+
+   *With* shows that two things go together. In this sentence the phrase *with opportunity* has been moved to the front for emphasis, and the subject (*responsibility*) has moved after the verb (*comes*). This is called **inversion**: the normal order "Responsibility comes with opportunity" is flipped to sound stronger, as in proverbs. Another famous example is *"With great power comes great responsibility."*
+
+   Why the other options are wrong:
+
+   - **(a) From** — "From opportunity comes responsibility" would mean responsibility is *produced* by opportunity; it is not the set expression.
+   - **(b) Before** — this changes the meaning to an order in time, which the sentence does not intend.
+   - **(c) without** — the opposite meaning; it makes no sense here.
+
+   **Remember for the exam**
+
+   - Fronted phrase + verb + subject: *Here comes the bus. / Down came the rain. / With age comes wisdom.*
+   - The verb agrees with the subject that comes **after** it: *With rights come duties* (plural *duties*, so *come*).
+   - Common pairs with *with*: *with pleasure, with care, with ease, in keeping with, along with*.
 
 33. **________ the year 2014 and 2019, I was a student of University of Dhaka.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. From  
@@ -313,7 +940,28 @@
    d. Both
 
    answer: c — Between  
-   explanation: "Between" is used with two named points in time.
+   explanation: **Correct answer: (c) Between.** We use **between ... and ...** for a period that starts at one point and ends at another: *Between 2014 and 2019, I was a student of the University of Dhaka.*
+
+   *Between* always needs two points joined by *and*. The sentence already has *and* (2014 **and** 2019), so *between* fits perfectly. (Strictly, "the year 2014 and 2019" should be "the years 2014 and 2019", but that does not change the answer.)
+
+   Why the other options are wrong:
+
+   - **(a) From** — *from* pairs with **to** or **till/until**, not with *and*: *from 2014 to 2019*.
+   - **(b) Except** — means "leaving out"; it makes no sense here.
+   - **(d) Both** — *both ... and* joins two things, but "Both the year 2014 and 2019, I was a student" is not a grammatical sentence.
+
+   **Remember for the exam**
+
+   | Pattern | Example |
+   |---|---|
+   | between X **and** Y | between 9 and 5 |
+   | from X **to / till** Y | from Monday to Friday |
+   | both X **and** Y | both Rahim and Karim |
+   | either X **or** Y | either tea or coffee |
+   | neither X **nor** Y | neither he nor I |
+
+   - *between* is for two people/things; *among* is for three or more.
+   - Never mix the pairs: "from 2014 and 2019" or "between 2014 to 2019" are errors.
 
 34. **Fill in the blank with correct preposition. He is devoid ______ Commonsense.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
    a) Of  
@@ -322,7 +970,23 @@
    d) At
 
    answer: a — Of  
-   explanation: The collocation is "devoid of" something.
+   explanation: **Correct answer: (a) Of.** The adjective *devoid* is always followed by **of**: *He is devoid of common sense.*
+
+   *Devoid of* means "completely without" or "lacking". It is a fixed collocation (words that always go together), so no other preposition is possible. Example: *The room was devoid of furniture.* Note that *devoid* is used after a verb like *be*; we do not normally say "a devoid man".
+
+   Why the other options are wrong:
+
+   - **(b) From** — "devoid from" is not English.
+   - **(c) Introduction** — this is a noun, not a preposition.
+   - **(d) At** — "devoid at" is not English.
+
+   **Remember for the exam** — adjectives that take **of**:
+
+   - devoid of, void of, bereft of, destitute of
+   - aware of, conscious of, capable of, fond of, proud of, afraid of
+   - full of, short of, guilty of, confident of, jealous of, independent of
+
+   Words of "lacking" usually take *of*: *short of money, in need of help, lack of* (noun), but the verb **lack** takes no preposition: *He lacks common sense.*
 
 35. **Choose the correct preposition for the sentence: I reminded him ________ his appointment.** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (a) Of  
@@ -331,7 +995,26 @@
    (d) has
 
    answer: a — Of  
-   explanation: The pattern is "remind someone of something".
+   explanation: **Correct answer: (a) Of.** The pattern is **remind someone of something**: *I reminded him of his appointment.*
+
+   *Remind* means "make someone remember". The person comes straight after the verb, and the thing to be remembered comes after **of**. *Remind ... of* is also used for resemblance: *She reminds me of my sister* (she looks or acts like my sister).
+
+   Why the other options are wrong:
+
+   - **(b) to** — *remind* takes *to* only before a verb: *I reminded him **to** call the doctor* (remind + person + to-infinitive). Before a noun like *appointment* it is *of*.
+   - **(c) on** — "remind on" is not used.
+   - **(d) has** — a verb, not a preposition.
+
+   **Remember for the exam**
+
+   | Pattern | Example |
+   |---|---|
+   | remind sb **of** sth | remind him of the meeting |
+   | remind sb **about** sth | remind me about the bill (a task) |
+   | remind sb **to** do sth | remind her to lock the door |
+   | remind sb **that** ... | I reminded him that it was late |
+
+   Similar verb + person + *of* patterns: *rob him of, deprive him of, inform him of, accuse him of, cure him of, warn him of*.
 
 36. **Choose the correct preposition: Be aware ________ lies.** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (a) at  
@@ -340,7 +1023,22 @@
    (d) to
 
    answer: b — of  
-   explanation: The collocation is "be aware of" something.
+   explanation: **Correct answer: (b) of.** The adjective *aware* takes the preposition **of**: *Be aware of lies.*
+
+   *Aware* means "knowing that something exists or is happening". The thing you know about comes after **of**: *She was aware of the danger.* When a full clause follows, we use *that* instead: *I am aware that he is lying.*
+
+   Why the other options are wrong:
+
+   - **(a) at** — "aware at" is not used.
+   - **(c) about** — you may hear "aware about" in speech, but standard dictionaries and exam keys give *aware of*.
+   - **(d) to** — "aware to" is wrong.
+
+   **Remember for the exam**
+
+   - aware **of** / unaware **of** / conscious **of** / ignorant **of**
+   - aware **that** + clause: *I was aware that he had left.*
+   - related: *alert to* a danger, *sensitive to* criticism, *familiar with* a place, *acquainted with* a person.
+   - *Beware of* (verb) is also followed by *of*: *Beware of the dog.*
 
 37. **Reading is very good ________ children’s intellectual development** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) at  
@@ -349,7 +1047,25 @@
    (d) in
 
    answer: c — for  
-   explanation: "Good for" is used when something benefits someone or something.
+   explanation: **Correct answer: (c) for.** We say something is **good for** a person or a thing when it helps or benefits it: *Reading is very good for children's intellectual development.*
+
+   The adjective *good* changes its meaning with the preposition after it. Here the idea is "useful / beneficial", so *for* is the right choice. The same pattern works for *bad*: *Smoking is bad for health.*
+
+   Why the other options are wrong:
+
+   - **(a) at** — *good at* means "skilful in": *She is good at maths.* Development is not a skill.
+   - **(b) on** — "good on" is not used in this sense.
+   - **(d) in** — "good in" can mean good in a situation (*good in a crisis*), not "beneficial to".
+
+   **Remember for the exam**
+
+   | Phrase | Meaning | Example |
+   |---|---|---|
+   | good **at** | skilled in | good at English |
+   | good **for** | beneficial to | Milk is good for bones. |
+   | good **to / with** | kind to, able to handle | good to his parents, good with children |
+   | good **of** (sb) | kind act | It was good of you to help. |
+   | bad **for** / bad **at** | harmful / unskilled | bad for health, bad at drawing |
 
 38. **Knowledge can be compared ______ light.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) with  
@@ -358,9 +1074,29 @@
    (d) by
 
    answer: b — to  
-   explanation: "Compare **to**" is used when we liken one thing to another to show they are similar (often a figurative comparison): *Knowledge can be compared to light.*
+   explanation: **Correct answer: (b) to.** We use **compare to** when we say one thing is *like* another, often figuratively: *Knowledge can be compared to light.*
 
-   "Compare with" is used when we examine two things side by side to find similarities and differences.
+   The traditional rule taught in grammar books is:
+
+   - **compare to** = liken; show that two different things are similar. *Life is often compared to a journey.*
+   - **compare with** = put two things side by side to examine their similarities **and** differences. *Compare this year's results with last year's.*
+
+   Knowledge and light are not being examined side by side. The writer simply says knowledge is *like* light (it shows us the way). That is likening, so *compare to* is correct. (Some modern dictionaries accept either preposition, but exam keys follow the rule above.)
+
+   Why the other options are wrong:
+
+   - **(a) with** — used for a detailed side-by-side examination, not a figurative likeness.
+   - **(c) of** and **(d) by** — not used after *compare*.
+
+   **Remember for the exam**
+
+   | Expression | Use |
+   |---|---|
+   | compare **to** | liken (similarity) |
+   | compare **with** | examine likeness and difference |
+   | **in comparison with / to** | both accepted |
+   | comparable **to / with** | both accepted |
+   | **beyond compare** | without equal |
 
 ### Sentence Correction, Transformation & Structure (37)
 
@@ -371,7 +1107,22 @@
    ঘ) I wish I could fly.
 
    answer: গ — Open page 50.  
-   explanation: নির্দেশটি স্বাভাবিক ইংরেজিতে হবে “Open your book at page 50” অথবা “Turn to page 50.”
+   explanation: **Correct answer: (গ) Open page 50.** A page is not opened by itself; we open a **book** at a page. The natural English is *"Open your book at page 50"* or *"Turn to page 50."*
+
+   The other three sentences are normal, correct English:
+
+   - **(ক) I feel unwell.** — *feel* is a linking verb and is followed by an adjective (*unwell, ill, tired*). Correct.
+   - **(খ) I have a headache.** — the standard way to talk about pain: *have a headache / a toothache / a cold / a fever*. Correct.
+   - **(ঘ) I wish I could fly.** — after *wish*, we use a past form for an unreal present wish: *I wish I could fly / I wish I were rich.* Correct.
+
+   So the only incorrect sentence is (গ).
+
+   **Remember for the exam**
+
+   - *Open the book **at** page 50* (British) / *Open the book **to** page 50* (American) / *Turn **to** page 50*.
+   - Pain with *have*: *I have a headache* (not "I am headache" / "My head is paining").
+   - *Feel* + adjective: *feel well, feel bad, feel sorry* (not *feel badly* for emotions).
+   - *wish* + past: *I wish I knew* (now); *I wish I had known* (past); *I wish you would stop* (complaint about the future).
 
 2. **Translate in English: “শোঁ শোঁ করে বাতাস বইছে।”** *[CAAB Assistant Programmer 03-12-26]*  
    ক) The wind is blowing.  
@@ -380,7 +1131,26 @@
    ঘ) The wind is howling.
 
    answer: ঘ — The wind is howling.  
-   explanation: “Howling” শব্দটি বাতাসের শোঁ শোঁ/হু হু শব্দ করে প্রবাহিত হওয়া বোঝায়।
+   explanation: **Correct answer: (ঘ) The wind is howling.** The Bengali sentence describes wind blowing with a loud, long, whistling-roaring sound. In English, the verb **howl** is used exactly for this: wind *howls* when it blows hard and makes a loud crying noise.
+
+   *Howl* first means the long loud cry of a wolf or a dog. By extension it is used for strong wind: *The wind howled all night.* So "The wind is howling" carries both ideas of the question — the wind is blowing **and** it is making that special sound.
+
+   Why the other options are wrong:
+
+   - **(ক) The wind is blowing.** — correct English, but it loses the sound; it only says the wind is moving.
+   - **(খ) The wind is making sound.** — grammatically weak ("making a sound") and too general; it does not say what kind of sound.
+   - **(গ) It is windy.** — only describes the weather; no sound at all.
+
+   **Remember for the exam** — sound words for wind and weather:
+
+   | Verb | Meaning |
+   |---|---|
+   | howl | loud, long, crying sound of strong wind |
+   | whistle | high, thin sound |
+   | moan / sigh | low, sad sound of wind |
+   | rustle | soft sound of leaves in a breeze |
+   | roar | very loud, deep sound (storm, sea) |
+   | patter | light tapping of rain |
 
 3. **Which one is the correct transformation: “Move and die” (Simple)?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) If you move, you will die.  
@@ -389,7 +1159,29 @@
    ঘ) If you do not move, you will die.
 
    answer: খ — By moving you will die.  
-   explanation: Imperative + and গঠনের simple transformation-এ “By + V-ing” ব্যবহার করা যায়। “If you move, you will die” complex sentence।
+   explanation: **Correct answer: (খ) By moving you will die.** *Move and die* means "if you move, you will die". A **simple sentence** has only one finite verb (one clause), so the conditional idea must be put into a phrase: **By + verb-ing**.
+
+   A sentence of the form *Imperative + and + verb* hides a condition. Grammar books turn it into the three sentence types like this:
+
+   | Type | Sentence | Clauses |
+   |---|---|---|
+   | Compound (given) | Move and (you will) die. | two clauses joined by *and* |
+   | Complex | If you move, you will die. | one main + one *if*-clause |
+   | Simple | By moving you will die. | one clause; *by moving* is a phrase |
+
+   In *By moving you will die* there is only one finite verb (*will die*). *Moving* is a gerund, not a finite verb, so the sentence is simple.
+
+   Why the other options are wrong:
+
+   - **(ক) If you move, you will die.** — correct meaning, but it has two clauses, so it is **complex**, not simple.
+   - **(গ) Without moving you will die.** — means "if you do not move, you will die"; the opposite meaning.
+   - **(ঘ) If you do not move, you will die.** — also the opposite meaning, and complex.
+
+   **Remember for the exam**
+
+   - Imperative + *and* → Simple: *By + V-ing*. *Work hard and you will succeed* → *By working hard you will succeed.*
+   - Imperative + *or* → Simple: *Without + V-ing* / *In case of not ...*. *Work hard or you will fail* → *Without working hard you will fail.*
+   - Complex form of both uses *If* / *Unless*: *Unless you work hard, you will fail.*
 
 4. **The proposal was too good to ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) away  
@@ -397,8 +1189,29 @@
     গ) in  
     ঘ) off
 
-    answer: খ — down  
-    explanation: প্রস্তাব প্রত্যাখ্যান করা অর্থে `turn down` ব্যবহৃত হয় (The proposal was too good to turn down — প্রশ্নে 'turn' শব্দটি বাদ পড়েছে, অপশন অনুযায়ী `down` সঠিক)।
+   answer: খ — down  
+   explanation: **Correct answer: (খ) down.** The intended sentence is *"The proposal was too good to **turn down**,"* meaning the offer was so good that no one could refuse it. The word *turn* appears to have dropped out of the printed question.
+
+   *Turn down* is a phrasal verb (a verb + a small word that together make a new meaning). It means **to refuse or reject** an offer, request or person: *She turned down the job offer.* The structure *too + adjective + to + verb* means "so ... that one cannot": *too good to turn down* = so good that one cannot refuse it. A dictionary idiom with the same meaning is *too good to refuse*.
+
+   Why the other options are wrong (with *turn*):
+
+   - **(ক) away** — *turn away* = send a person away / refuse entry: *They turned away late guests.* Not used for a proposal.
+   - **(গ) in** — *turn in* = submit (*turn in homework*) or go to bed.
+   - **(ঘ) off** — *turn off* = switch off, or make someone lose interest.
+
+   **Remember for the exam** — phrasal verbs with *turn*:
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | turn down | refuse; lower the volume |
+   | turn up | appear / arrive; raise the volume |
+   | turn out | prove to be; produce; come to an event |
+   | turn over | hand over; flip |
+   | turn into | change into |
+   | turn to | go to someone for help |
+
+   Synonyms of *turn down*: reject, refuse, decline, spurn.
 
 5. **Identify the correct sentence:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) She prefers dancing to singing.  
@@ -406,8 +1219,27 @@
     গ) She prefers dancing than singing.  
     ঘ) She prefer dance than singing.
 
-    answer: ক — She prefers dancing to singing.  
-    explanation: `prefer`-এর পর তুলনার ক্ষেত্রে `than` নয় বরং `to` বসে এবং দুটি কাজ তুলনা করলে উভয়ই gerund (`V-ing`) হয়: `She prefers dancing to singing.`।
+   answer: ক — She prefers dancing to singing.  
+   explanation: **Correct answer: (ক) She prefers dancing to singing.** With *prefer*, the thing liked less is introduced by **to**, not *than*, and when two actions are compared both take the **-ing** form.
+
+   The patterns of *prefer* are:
+
+   - prefer + noun + **to** + noun: *I prefer tea to coffee.*
+   - prefer + V-ing + **to** + V-ing: *She prefers dancing to singing.*
+   - prefer + **to**-infinitive + **rather than** + base verb: *She prefers to dance rather than sing.*
+
+   Sentence (ক) follows the second pattern exactly: the subject is third person singular (*she*), so the verb is *prefers*, and both actions are gerunds joined by *to*.
+
+   Why the other options are wrong:
+
+   - **(খ) and (গ) She prefers dancing than singing.** — *prefer* never takes plain *than*. (These two options are printed the same.)
+   - **(ঘ) She prefer dance than singing.** — three errors: *prefer* needs *-s* with *she*; *dance* and *singing* are not parallel; and *than* is wrong.
+
+   **Remember for the exam**
+
+   - Words that take **to** instead of *than*: prefer, preferable, superior, inferior, senior, junior, prior, anterior, posterior.
+   - *would rather ... than*: *I would rather dance than sing.* (here *than* is correct)
+   - *preferable to*: *Death is preferable to dishonour.* (not "more preferable")
 
 6. **Choose the correct question tag: Let's go for a walk by the river, ___?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
    (a) will you  
@@ -416,7 +1248,26 @@
    (d) do us
 
    answer: b — shall we  
-   explanation: A sentence beginning with “Let's” takes the tag “shall we?”, because it is a suggestion that includes the speaker. (“Let us …” meaning “allow us” would take “will you?”)
+   explanation: **Correct answer: (b) shall we.** A sentence that begins with **Let's** (= let us, a suggestion that includes the speaker) always takes the tag **shall we?**: *Let's go for a walk by the river, shall we?*
+
+   A **question tag** is the short question at the end of a sentence (*isn't it? do you?*). Normally the tag uses the auxiliary verb of the main sentence. *Let's* sentences have no auxiliary, so English uses a fixed tag. Because *Let's* makes a suggestion for "you and me", the tag is *shall we?* — exactly the question we ask when we suggest something: *Shall we go?*
+
+   Why the other options are wrong:
+
+   - **(a) will you** — used when *Let* means "allow" and the request is made to another person: *Let us go out, will you?* (= please allow us).
+   - **(c) don't we** — *let's* has no *do* auxiliary; this tag is never used.
+   - **(d) do us** — not English; a tag uses a subject pronoun (*we*), never *us*.
+
+   **Remember for the exam**
+
+   | Sentence type | Tag | Example |
+   |---|---|---|
+   | Let's ... (suggestion) | shall we? | Let's start, shall we? |
+   | Let us / Let me (permission) | will you? | Let me help, will you? |
+   | Imperative (order/request) | will you? / won't you? | Shut the door, will you? |
+   | Negative imperative | will you? | Don't be late, will you? |
+   | I am ... | aren't I? | I am right, aren't I? |
+   | There is ... | isn't there? | There is a bank here, isn't there? |
 
 7. **Bread and butter ___ my favorite breakfast.** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
    (a) are  
@@ -425,7 +1276,22 @@
    (d) have been
 
    answer: b — is  
-   explanation: “Bread and butter” is one single idea (a single dish), so it takes a singular verb: “Bread and butter is my favourite breakfast.” Two joined nouns that name one thing always behave like this.
+   explanation: **Correct answer: (b) is.** *Bread and butter* names **one** dish, so it takes a **singular** verb: *Bread and butter is my favourite breakfast.*
+
+   Normally two nouns joined by *and* make a plural subject: *Rahim and Karim are friends.* But when the two nouns together name a single idea or a single thing, the subject is treated as one unit, and the verb is singular. Bread spread with butter is eaten as one item, so it is one dish.
+
+   Why the other options are wrong:
+
+   - **(a) are** and **(c) were** — plural verbs; they would treat bread and butter as two separate things. (*Were* is also the wrong tense.)
+   - **(d) have been** — plural, and the meaning ("have been my breakfast") does not fit a general statement.
+
+   **Remember for the exam** — two nouns, one idea, singular verb:
+
+   - *Bread and butter is ...*, *Rice and curry is ...*, *Slow and steady wins the race.*
+   - *Time and tide waits for no man.*
+   - *The secretary and treasurer **is** coming* (one person holds both posts — only one *the*).
+   - *The secretary and **the** treasurer **are** coming* (two people — *the* repeated).
+   - *Each / every* + noun *and* noun → singular: *Every boy and girl **was** present.*
 
 8. **Identify the correct sentence:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
    (a) He is senior than me.  
@@ -434,7 +1300,28 @@
    (d) He is senior from me.
 
    answer: b — He is senior to me.  
-   explanation: Latin comparatives such as senior, junior, superior, inferior and prior are followed by “to”, never by “than” — so “He is senior to me” is correct.
+   explanation: **Correct answer: (b) He is senior to me.** *Senior* is a Latin comparative, and Latin comparatives are followed by **to**, not *than*.
+
+   English borrowed a few adjectives that were already comparative in Latin (they ended in *-ior*). Since they already mean "more ...", they never take *more* and never take *than*. Instead they take *to*: *senior to, junior to, superior to, inferior to, prior to*.
+
+   Why the other options are wrong:
+
+   - **(a) He is senior than me.** — *senior* never takes *than*.
+   - **(c) He is more senior than me.** — double comparison is avoided with *senior* in this pattern; and *than* is still wrong for exam grammar.
+   - **(d) He is senior from me.** — *from* is never used after *senior*.
+
+   **Remember for the exam**
+
+   | Latin comparative | Correct pattern |
+   |---|---|
+   | senior / junior | He is senior **to** me by two years. |
+   | superior / inferior | This cloth is superior **to** that. |
+   | prior / posterior | prior **to** the meeting |
+   | anterior / exterior / interior | anterior **to** |
+   | major / minor | (no *to* or *than*; used before nouns) |
+   | prefer / preferable | prefer A **to** B |
+
+   Also: *He is two years senior to me* = *He is my senior by two years* = *He is two years my senior.*
 
 9. **Choose the correct question tag: He hardly ever speaks to anyone, ___?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
    (a) does he  
@@ -443,7 +1330,29 @@
    (d) didn't he
 
    answer: a — does he  
-   explanation: “Hardly ever” already carries a negative sense, so the sentence counts as negative and takes a positive tag in the same tense: “He hardly ever speaks to anyone, does he?”
+   explanation: **Correct answer: (a) does he.** *Hardly* (and *hardly ever*) has a **negative** meaning, so the sentence counts as negative and takes a **positive** tag: *He hardly ever speaks to anyone, does he?*
+
+   The basic rule of question tags is: **positive sentence → negative tag**, **negative sentence → positive tag**. Some words make a sentence negative even without *not*: *never, hardly, scarcely, barely, seldom, rarely, no, nobody, nothing, few, little*. After them the tag must be positive.
+
+   The tense and auxiliary also matter. The verb *speaks* is present simple with *he*, so the auxiliary is **does**. Put together: *does he?*
+
+   Why the other options are wrong:
+
+   - **(b) doesn't he** — negative tag; wrong because the sentence is already negative in meaning.
+   - **(c) did he** — past tense; the sentence is in the present.
+   - **(d) didn't he** — wrong tense and wrong polarity.
+
+   **Remember for the exam**
+
+   | Sentence | Tag |
+   |---|---|
+   | She never goes there, | does she? |
+   | He seldom comes late, | does he? |
+   | Nobody called, | did they? |
+   | Nothing happened, | did it? |
+   | Few people came, | did they? |
+   | Everybody is here, | aren't they? |
+   | He has to go, | doesn't he? |
 
 10. **Which one is a correct sentence?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
    (a) One of my friend is going.  
@@ -452,7 +1361,22 @@
    (d) One of my friends is going.
 
    answer: d — One of my friends is going.  
-   explanation: “One of” is followed by a plural noun, but the verb agrees with the singular “one”: “One of my friends is going.”
+   explanation: **Correct answer: (d) One of my friends is going.** After *one of*, the noun is **plural** (*friends*), but the verb agrees with *one*, so it is **singular** (*is*).
+
+   The real subject of the sentence is *one*. The phrase *of my friends* only tells us which group that one person comes from. A group has many members, so the noun after *of* must be plural. But only one person is going, so the verb must be singular.
+
+   Why the other options are wrong:
+
+   - **(a) One of my friend is going.** — the noun after *one of* must be plural (*friends*).
+   - **(b) One of my friends are going.** — the verb must agree with *one*, not with *friends*.
+   - **(c) One of my friend are going.** — both errors together.
+
+   **Remember for the exam**
+
+   - *One of the + plural noun + singular verb*: *One of the boys **was** absent.*
+   - *Each of / Either of / Neither of / Every one of* + plural noun + singular verb: *Each of the students **has** a book.*
+   - Exception — *one of those who* + plural verb: *He is one of those people who **are** always late* (the verb agrees with *people*).
+   - *None of* + plural noun can take either verb in modern use, but exams usually prefer singular for "not one".
 
 11. **Fill in the blank: æFifty miles ____ a long distance.”** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
    (a) are  
@@ -461,7 +1385,25 @@
    (d) have
 
    answer: b — is  
-   explanation: A measurement of distance taken as one amount is treated as singular, so “Fifty miles is a long distance.” The same happens with sums of money and periods of time.
+   explanation: **Correct answer: (b) is.** *Fifty miles* is one distance taken as a single amount, so it takes a **singular** verb: *Fifty miles is a long distance.*
+
+   When a plural number + unit names one total amount (of distance, time, money or weight), English treats it as a single unit. We are not thinking of fifty separate miles; we are thinking of one stretch of road. That is why the verb is *is*.
+
+   Why the other options are wrong:
+
+   - **(a) are** — plural; it would treat the miles as separate items.
+   - **(c) has** and **(d) have** — the sentence needs a linking verb (*be*) before the noun phrase *a long distance*, not *have*.
+
+   **Remember for the exam** — amount taken as a whole → singular verb:
+
+   | Kind | Example |
+   |---|---|
+   | Distance | Ten kilometres **is** too far to walk. |
+   | Time | Five years **is** a long time. |
+   | Money | Two hundred taka **is** enough. |
+   | Weight | Fifty kilograms **is** heavy. |
+
+   But when the items are counted one by one, use plural: *Five taka coins **were** found on the floor.* Also: *The number of students **is** small* (singular) vs. *A number of students **are** absent* (plural).
 
 12. **Choose the correct one.** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
    (a) Let he, you and I go their  
@@ -470,14 +1412,44 @@
    (d) Let I, you and he go there
 
    answer: b — Let you, me and him go there  
-   explanation: The polite order of pronouns after “let” is second person, first person, third person, all in the objective case, and the place word is “there” (not “their”): “Let you, me and him go there.”
+   explanation: **Correct answer: (b) Let you, me and him go there.** After *let*, every pronoun must be in the **objective case** (*you, me, him*), and the place word is **there**, not *their*. Option (b) is the only one that gets both of these right.
+
+   *Let* is a verb, and a pronoun that follows a verb is its object. So we say *let me*, *let him*, *let us* — never *let I* or *let he*. Next, *there* means "to that place", while *their* means "belonging to them". The sentence needs a place, so *there* is correct.
+
+   One more point: grammar books teach a polite order for pronouns, the **2-3-1 rule** (second person, third person, first person): *you, he and I*. By that rule the ideal sentence is *Let you, him and me go there.* That order appears only in option (c), but (c) uses *their*, which is a clear error. So (b) is the best of the printed options.
+
+   Why the other options are wrong:
+
+   - **(a) Let he, you and I go their** — subject forms *he* and *I* after *let*, and *their* for *there*.
+   - **(c) Let you, him and me go their** — right pronouns and order, but *their* is wrong.
+   - **(d) Let I, you and he go there** — subject forms *I* and *he* after *let*.
+
+   **Remember for the exam**
+
+   | Situation | Order | Example |
+   |---|---|---|
+   | Normal / good things | 2-3-1 | You, he and I will go. |
+   | Admitting a fault | 1-2-3 | I, you and he are to blame. |
+   | After *let*, *between*, a preposition | objective case | between you and me; let him and me |
 
 13. **Which underlined part of the following sentence is incorrect?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    I will always remember you standing by me and offering me encouragement.  
    (a) (b) (c) (d)
 
-   answer: [None/Missing]
-   explanation: অসম্পূর্ণ প্রশ্ন (প্রয়োজনীয় চিত্র, কোড বা ডেটা দেওয়া নেই), তাই সঠিক উত্তর দেওয়া সম্ভব নয়।
+   answer: none of the printed options is correct — see the explanation  
+   explanation: **Correct answer: cannot be chosen from the printed question.** The four underlined parts and their letters (a)–(d) were lost when the question was copied, so no option letter can be given. The error the question most likely targets is the pronoun **you** before *standing*: in formal grammar it should be the possessive **your** — *I will always remember **your** standing by me and offering me encouragement.*
+
+   Here *standing by me* and *offering me encouragement* are **gerunds** — verb forms ending in *-ing* that work like nouns. Traditional grammar says that when a pronoun comes before a gerund, it should be in the **possessive** form, just as it would be before an ordinary noun: *I remember your kindness* → *I remember your standing by me*. Exam setters who follow this rule mark *you standing* as the error.
+
+   Note: in everyday English *remember you standing by me* is also common and accepted, because it can be read as "remember you (while you were) standing". So this is a formal-grammar point, not a hard rule.
+
+   **Remember for the exam** — possessive before a gerund:
+
+   - *I don't mind **your** smoking.* (not *you smoking*)
+   - *Excuse **my** being late.*
+   - *We were surprised at **his** leaving early.*
+   - *She insisted on **my** staying for dinner.*
+   - With nouns: *I object to **Rahim's** coming late.*
 
 14. **Select the correct sentence from the following options.** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    (a) The man was tall who stole my bag  
@@ -486,7 +1458,21 @@
    (d) The man was tall who is stealing my bag
 
    answer: c — The man who stole my bag was tall  
-   explanation: The relative clause must sit immediately after the noun it modifies, "the man".
+   explanation: **Correct answer: (c) The man who stole my bag was tall.** A relative clause (a clause starting with *who, which, that*) must stand **right after the noun it describes**. Here *who stole my bag* describes *the man*, so it must follow *the man* directly.
+
+   A **relative clause** gives extra information about a noun. If we put it far from that noun, the reader may join it to the wrong word, or the sentence just sounds broken. This mistake is called a **misplaced modifier**. In (c) the clause sits right after *the man*, and the main verb *was tall* follows, so the meaning is clear: the thief was tall.
+
+   Why the other options are wrong:
+
+   - **(a) The man was tall who stole my bag** — the clause is cut off from *the man* by *was tall*.
+   - **(b) The man stole my bag who was tall** — now *who was tall* seems to describe *my bag*.
+   - **(d) The man was tall who is stealing my bag** — misplaced clause, and the tenses *was* / *is stealing* do not match.
+
+   **Remember for the exam**
+
+   - *who* → people; *which* → things/animals; *that* → both (in defining clauses); *whose* → possession; *whom* → object (people).
+   - Keep the modifier next to its noun: *I saw a dog **that was barking** in the park*, not *I saw a dog in the park that was barking* when "park" could be misread.
+   - *Only*, *almost*, *nearly* also go right before the word they modify: *He **only** ate rice* vs. ***Only** he ate rice.*
 
 15. **Choose the correct sentence:** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
    (a) Rahim is as tall as mine  
@@ -496,7 +1482,22 @@
    **Ans: c**
 
    answer: c — Rahim is as tall as I  
-   explanation: After "as ... as" the comparison is with the subject form, i.e. "as tall as I (am)".
+   explanation: **Correct answer: (c) Rahim is as tall as I.** In formal grammar the word after *as ... as* takes the **subject** form, because a verb is understood after it: *Rahim is as tall as I (am).*
+
+   *As ... as* compares two people in the same way. The full meaning is *Rahim is as tall as I am tall*. The words *am tall* are left out, but the pronoun is still the subject of that hidden clause, so it must be the subject form *I*. You can test it: add the verb back — *as tall as I am* sounds right, *as tall as me am* does not.
+
+   Note: the option list prints the letter (c) twice. The first (c), *as tall as I*, is the formal answer that exams want. The second (c), *as tall as me*, is common in speech and modern dictionaries accept it as informal, but exam keys mark the subject form.
+
+   Why the other options are wrong:
+
+   - **(a) Rahim is as tall as mine** — *mine* means "my thing"; it compares Rahim with an object, not with me.
+   - **(b) Rahim is tall as mine** — the first *as* is missing, and *mine* is wrong.
+
+   **Remember for the exam**
+
+   - *He is taller than **I** (am).* / *She is as clever as **he** (is).*
+   - But the object form is right when the hidden verb needs an object: *I love you more than **him*** (= than I love him) vs. *I love you more than **he*** (= than he loves you).
+   - *as ... as* (positive), *not so/as ... as* (negative): *He is not so tall as I.*
 
 16. **Fill in the blank. His brother is – he looks.** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) Younger than  
@@ -506,7 +1507,27 @@
    **উত্তর: খ**
 
    answer: ক — Younger than  
-   explanation: The comparison needs "younger than he looks"; the printed key marks খ, which would need a second "as". 
+   explanation: **Correct answer: (ক) Younger than.** The complete sentence is *"His brother is **younger than** he looks."* It means his brother's real age is less than his appearance suggests.
+
+   The comparative degree (*younger*) compares two things, and it is always followed by **than**. Here the two things compared are the brother's real age and how old he looks. So we need *younger than*.
+
+   The printed key in the question says (খ), but that is a mistake. *As young* would need a second *as* to complete the comparison — *His brother is as young as he looks* — and the blank has room for only one option. *His brother is as young he looks* is not grammatical.
+
+   Why the other options are wrong:
+
+   - **(খ) as young** — needs *as ... as*; one *as* is missing.
+   - **(গ) Younger** — a comparative without *than* cannot link to *he looks*.
+   - **(ঘ) Very young** — *very* + positive degree cannot be followed by a comparison clause.
+
+   **Remember for the exam**
+
+   | Degree | Pattern | Example |
+   |---|---|---|
+   | Positive | as + adj + as | He is as young as he looks. |
+   | Comparative | adj-er / more adj + than | He is younger than he looks. |
+   | Superlative | the + adj-est | He is the youngest of all. |
+
+   - *older / elder*: *older than* for age; *elder* is used before a noun for family (*my elder brother*) and never with *than*.
 
 17. **Fill the blank: No Sooner had I reached the station ______ the train left** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) then  
@@ -515,7 +1536,25 @@
    (ঘ) after
 
    answer: খ — than  
-   explanation: The fixed pattern is "no sooner ... than".
+   explanation: **Correct answer: (খ) than.** The fixed pattern is **No sooner ... than**: *No sooner had I reached the station than the train left.* It means the second action happened immediately after the first.
+
+   *No sooner* is a comparative expression (*sooner* = more soon), and every comparative is completed with **than**. When a sentence begins with a negative word like *no sooner*, the auxiliary comes before the subject — this is called **inversion**: *No sooner **had I** reached*, not *No sooner I had reached*. The first action is in the past perfect (*had reached*), the second in the past simple (*left*).
+
+   Why the other options are wrong:
+
+   - **(ক) then** — a time word ("after that"), not the partner of *no sooner*. Mixing up *then/than* is the trap.
+   - **(গ) before** and **(ঘ) after** — they give a time order but cannot complete the *no sooner* pattern.
+
+   **Remember for the exam**
+
+   | Opener | Partner | Example |
+   |---|---|---|
+   | No sooner had ... | **than** | No sooner had he come than it rained. |
+   | Hardly had ... | **when** | Hardly had he come when it rained. |
+   | Scarcely had ... | **when** | Scarcely had I sat down when the phone rang. |
+   | Barely had ... | **when** | Barely had we left when it started. |
+
+   Same meaning: *As soon as I reached the station, the train left.*
 
 18. **Add correct question tag to it: 'He excelled in sports ______?'** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) won't he  
@@ -524,7 +1563,33 @@
    (ঘ) didn't he
 
    answer: ঘ — didn't he  
-   explanation: The statement is positive past simple, so the tag is the negative auxiliary "didn't he".
+   explanation: **Correct answer: (ঘ) didn't he.** The statement *He excelled in sports* is **positive** and in the **past simple**, so the tag is the negative past auxiliary: *He excelled in sports, didn't he?*
+
+   To make a question tag:
+
+   - Step 1: Find the auxiliary. *Excelled* is a main verb in the past simple with no auxiliary, so we use *did*.
+   - Step 2: Reverse the polarity. The sentence is positive, so the tag is negative: *didn't*.
+   - Step 3: Use a subject pronoun that matches the subject: *he*.
+
+   Result: *didn't he?*
+
+   Why the other options are wrong:
+
+   - **(ক) won't he** — future; the verb *excelled* is past.
+   - **(খ) don't he** — present, and *don't* does not go with *he* (it would be *doesn't*).
+   - **(গ) doesn't he** — present tense; the sentence is in the past.
+
+   **Remember for the exam**
+
+   | Statement | Tag |
+   |---|---|
+   | He plays well, | doesn't he? |
+   | He played well, | didn't he? |
+   | He has finished, | hasn't he? |
+   | He has a car (main verb *have*), | doesn't he? / hasn't he? (BrE) |
+   | He will come, | won't he? |
+   | He can swim, | can't he? |
+   | He used to live here, | didn't he? |
 
 19. **Choose the correct sentence:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
    (ক) Tell me what is your name  
@@ -532,8 +1597,28 @@
    (গ) Tell me what your name  
    (ঘ) Tell me what your name is.
 
-   answer: ঘ — Tell me what your name is  
-   explanation: An embedded question keeps statement word order, so the verb follows the subject.
+   answer: ঘ — Tell me what your name is.  
+   explanation: **Correct answer: (ঘ) Tell me what your name is.** A question placed inside another sentence is called an **embedded (indirect) question**, and it uses normal **statement word order**: subject first, then verb.
+
+   A direct question puts the verb before the subject: *What **is your name**?* But when the question becomes part of a larger sentence — after *Tell me ..., Do you know ..., I wonder ...* — the inversion is undone: *Tell me what **your name is**.* Also, *Tell me ...* is an imperative, so the sentence ends with a full stop, not a question mark.
+
+   Why the other options are wrong:
+
+   - **(ক) Tell me what is your name** — keeps the question word order (*is your name*) inside the sentence.
+   - **(খ) Tell me what the name you dear** — meaningless; no verb in the clause.
+   - **(গ) Tell me what your name** — the verb *is* is missing.
+
+   **Remember for the exam**
+
+   | Direct question | Embedded question |
+   |---|---|
+   | Where does he live? | Do you know where he lives? |
+   | What time is it? | Can you tell me what time it is? |
+   | Is he coming? | I wonder **if / whether** he is coming. |
+   | Why did she leave? | I don't know why she left. |
+
+   - *do / does / did* disappear in embedded questions; the main verb takes the tense.
+   - Yes/no questions use *if* or *whether*.
 
 20. **Alice is one of the tallest girls (make it comparative)** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) Alice is taller than any other girl  
@@ -542,7 +1627,26 @@
    (ঘ) Alice is taller than rest of the girls
 
    answer: গ — Alice is taller than most other girls  
-   explanation: "One of the tallest" is a superlative of the many, whose comparative form is "taller than most other girls".
+   explanation: **Correct answer: (গ) Alice is taller than most other girls.** *One of the tallest* does not say Alice is the tallest of all; it says she is in the top group. So the comparative form must also say she is taller than **most** (not all) other girls.
+
+   In transformation of degree, the meaning must stay exactly the same. Look at what each form claims:
+
+   - *Alice is **the tallest** girl* → she beats **every** other girl → comparative: *taller than **any other** girl*.
+   - *Alice is **one of the tallest** girls* → she beats **most** other girls → comparative: *taller than **most other** girls*.
+
+   Why the other options are wrong:
+
+   - **(ক) Alice is taller than any other girl** — this means she is *the* tallest; it changes the meaning.
+   - **(খ) Alice is taller girl** — not a sentence of comparison at all; *than* is missing.
+   - **(ঘ) Alice is taller than rest of the girls** — means taller than all the others (again *the* tallest), and the article *the* before *rest* is missing.
+
+   **Remember for the exam** — transformation of degree:
+
+   | Superlative | Comparative | Positive |
+   |---|---|---|
+   | X is the tallest boy. | X is taller than any other boy. | No other boy is as tall as X. |
+   | X is one of the tallest boys. | X is taller than most other boys. | Very few boys are as tall as X. |
+   | X is not the tallest boy. | Some boys are taller than X. | X is not as tall as some boys. |
 
 21. **The complex form of 'A rolling stone gathers no moss' is** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) Though a stone roll, it gathers no moss  
@@ -551,7 +1655,22 @@
    d) A stone that rolls gathers no moss
 
    answer: d — A stone that rolls gathers no moss  
-   explanation: The complex form replaces the participle "rolling" with the relative clause "that rolls".
+   explanation: **Correct answer: (d) A stone that rolls gathers no moss.** A **complex sentence** has one main clause and at least one subordinate clause. Here the participle *rolling* is turned into the relative clause *that rolls*, which describes *stone*.
+
+   The proverb *A rolling stone gathers no moss* is a **simple sentence**: it has only one finite verb (*gathers*). *Rolling* is a participle working like an adjective. To make it complex, we change that adjective into a full clause with its own finite verb — an **adjective (relative) clause**: *a stone **that rolls***. Now there are two finite verbs (*rolls*, *gathers*) and one of them is in a subordinate clause, so the sentence is complex. The meaning does not change.
+
+   Why the other options are wrong:
+
+   - **(a) Though a stone roll, it gathers no moss** — *though* adds a contrast that is not in the original, and *roll* should be *rolls*.
+   - **(b) A stone what rolls gathers no moss** — *what* cannot be used as a relative pronoun after a noun; it must be *that* or *which*.
+   - **(c) Since a stone is rolling it gathers no moss** — adds a reason (*since*) and changes the tense; the meaning changes.
+
+   **Remember for the exam** — simple ↔ complex with participles:
+
+   - *A **barking** dog seldom bites* → *A dog **that barks** seldom bites.*
+   - *I saw a **flying** bird* → *I saw a bird **that was flying**.*
+   - *The **wounded** soldier died* → *The soldier **who was wounded** died.*
+   - Complex → compound: *A stone rolls **and** (so) it gathers no moss.*
 
 22. **Which statement is correct?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) Mumbai is the seaport near to Europe  
@@ -560,7 +1679,25 @@
    d) Mumbai is the seaport nearer to Europe
 
    answer: c — Mumbai is the seaport nearest to Europe  
-   explanation: Comparing one place with all others needs the superlative "nearest".
+   explanation: **Correct answer: (c) Mumbai is the seaport nearest to Europe.** When one place is compared with **all** other places of its kind, we use the **superlative** degree, *nearest*, together with *the*.
+
+   *Near* has three degrees: *near → nearer → nearest*. The sentence says Mumbai is *the* seaport (one out of all Indian seaports) that is closest to Europe. Comparing one with all the others needs the superlative. The pattern *the + noun + superlative + to* (*the seaport nearest to Europe*) means the same as *the nearest seaport to Europe*.
+
+   Why the other options are wrong:
+
+   - **(a) ... the seaport near to Europe** — positive degree; it says only that Mumbai is near, not that it is the nearest. (*Near to* is also less common than *near*.)
+   - **(b) ... the seaport next to Europe** — *next to* means "beside" or "touching"; Mumbai is not beside Europe.
+   - **(d) ... the seaport nearer to Europe** — comparative degree is for two things and needs *than*; it does not fit *the seaport*.
+
+   **Remember for the exam**
+
+   | Word | Comparative | Superlative | Note |
+   |---|---|---|---|
+   | near | nearer | nearest | distance |
+   | near | — | next | order / position (*the next stop*) |
+   | late | later / latter | latest / last | time / order |
+   | far | farther / further | farthest / furthest | *further* also = more |
+   | old | older / elder | oldest / eldest | *elder* for family |
 
 23. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. She disguised herself lest she be recognized  
@@ -569,7 +1706,24 @@
    d. She disguised herself lest the can be recognized
 
    answer: a — She disguised herself lest she be recognized  
-   explanation: "Disguise" needs the reflexive object here, and after "lest" the subjunctive base form is used.
+   explanation: **Correct answer: (a) She disguised herself lest she be recognized.** The verb *disguise* needs an object (here the reflexive *herself*), and a clause with *lest* takes the base-form subjunctive *be* (or *should be*).
+
+   *Lest* means "so that ... not" or "for fear that". It shows a purpose: you do something to stop a bad result. After *lest*, standard English uses either the **present subjunctive** (the bare verb: *be, go, forget*) or **should + base verb**. The subjunctive stays in the base form even when the main clause is in the past: *She disguised herself lest she be recognized.*
+
+   *Disguise* is a **transitive verb**, which means it needs an object. When you change your own appearance, the object is the **reflexive pronoun** (*myself, herself, himself*).
+
+   **Why the other options are wrong**
+
+   - **(b)** *She was disguised lest she should be recognized* is passable English, but it only describes her state; the active, reflexive form in (a) is the standard book answer. This is the one point of ambiguity in the question.
+   - **(c)** *She disguised lest ...* leaves *disguised* without an object.
+   - **(d)** *lest the can be recognized* is nonsense; *the can* is not a subject here, and *can* is not used after *lest*.
+
+   **Remember for the exam**
+
+   - *lest* + subject + **base verb** / **should + base verb**: *Walk carefully lest you fall* / *lest you should fall*.
+   - Never use *not* after *lest* (it is already negative): *lest you fall*, not *lest you do not fall*.
+   - Never use *will / would / may / might* in place of *should* in modern exam keys.
+   - Reflexive verbs often tested: *disguise oneself, avail oneself of, absent oneself from, pride oneself on, enjoy oneself*.
 
 24. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. No sooner he graduated he got a job  
@@ -578,7 +1732,27 @@
    d. No sooner he had graduated he got a job
 
    answer: b — No sooner had he graduated than he got a job  
-   explanation: "No sooner" at the front inverts the auxiliary and subject, and the clause that follows takes "than".
+   explanation: **Correct answer: (b) No sooner had he graduated than he got a job.** When *no sooner* begins a sentence, the auxiliary comes before the subject (*had he*), and the second part is joined with *than*.
+
+   *No sooner ... than* says that one past action happened **immediately** after another. Because *no sooner* is a negative adverbial, putting it first forces **inversion**: the auxiliary verb moves in front of the subject, as in a question (*had he graduated*). The earlier action takes the **past perfect** (*had + V3*), and the later action, after *than*, takes the **simple past** (*got*).
+
+   **Why the other options are wrong**
+
+   - **(a)** No inversion (*he graduated*) and no *than*.
+   - **(c)** Uses *then* (a time adverb) instead of *than*, and *had got* is the wrong tense for the second, later action.
+   - **(d)** No inversion and no *than*.
+
+   **Remember for the exam**
+
+   | Opening word | Partner word | Pattern |
+   |---|---|---|
+   | No sooner | **than** | No sooner had + S + V3 **than** S + V2 |
+   | Hardly / Scarcely / Barely | **when / before** | Hardly had + S + V3 **when** S + V2 |
+   | Not only | **but also** | Not only did + S + V1 **but** ... **also** |
+   | Never / Seldom / Rarely | — | Never have I seen ... |
+
+   - Without inversion: *He had no sooner graduated than he got a job* (also correct).
+   - *No sooner ... when* and *Hardly ... than* are classic wrong options.
 
 25. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. The kid likes to watch cartoons and eating chocolates  
@@ -587,7 +1761,22 @@
    d. The kid like watching cartoons and eating chocolates
 
    answer: c — The kid likes watching cartoons and eating chocolates  
-   explanation: Parallel structure requires both objects in the same form, so two gerunds are used.
+   explanation: **Correct answer: (c) The kid likes watching cartoons and eating chocolates.** The two things the kid likes are joined by *and*, so they must be in the same form (two gerunds), and the singular subject *the kid* needs *likes*.
+
+   This is a test of **parallel structure**. Parallelism means that items joined by *and, or, but* must have the same grammatical form: noun with noun, infinitive with infinitive, gerund with gerund. A **gerund** is a verb + *-ing* used as a noun (*watching, eating*). An **infinitive** is *to* + base verb (*to watch, to eat*). The verb *like* accepts both, but you must not mix them in one list.
+
+   **Why the other options are wrong**
+
+   - **(a)** Mixes an infinitive (*to watch*) with a gerund (*eating*).
+   - **(b)** Mixes a gerund (*watching*) with an infinitive (*to eat*).
+   - **(d)** Parallel, but *The kid like* breaks subject-verb agreement; a singular third-person subject takes *likes*.
+
+   **Remember for the exam**
+
+   - Correct pairs: *likes watching and eating* / *likes to watch and (to) eat*.
+   - Parallelism also applies to *either ... or*, *neither ... nor*, *not only ... but also*, *both ... and*: the words after each part must match.
+     - *He is not only clever but also hard-working* (adjective + adjective).
+   - Third person singular in the present simple adds **-s**: *he likes, she goes, the kid watches*.
 
 26. **“A rolling stone gathers no moss” The complex form of the sentence is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) Since a stone is rolling, it gathers no moss  
@@ -595,8 +1784,26 @@
    (c) A stone what rolls gathers no moss.  
    (d) A stone that rolls gathers no moss.
 
-   answer: d — A stone that rolls gathers no moss  
-   explanation: The complex form turns the participle "rolling" into the relative clause "that rolls".
+   answer: d — A stone that rolls gathers no moss.  
+   explanation: **Correct answer: (d) A stone that rolls gathers no moss.** A complex sentence has one main clause and at least one dependent clause; here the participle *rolling* becomes the relative clause *that rolls*.
+
+   A **simple sentence** has only one finite verb (one clause). *A rolling stone gathers no moss* has one finite verb, *gathers*; *rolling* is just a participle used like an adjective. To make it **complex**, we expand that adjective into a **relative (adjective) clause**, a dependent clause that starts with *who, which* or *that* and describes a noun. For a thing like *stone*, we use *that* or *which*: *A stone that rolls gathers no moss.* The main clause is *A stone gathers no moss*.
+
+   **Why the other options are wrong**
+
+   - **(a)** *Since a stone is rolling* changes the meaning into a reason (cause), which the proverb does not say.
+   - **(b)** *Though a stone roll* shows contrast, changes the meaning, and *roll* lacks agreement (*rolls*).
+   - **(c)** *what* cannot be used as a relative pronoun after a noun; *a stone what rolls* is ungrammatical.
+
+   **Remember for the exam**
+
+   | Type | Rule | Example |
+   |---|---|---|
+   | Simple | one finite verb | *A rolling stone gathers no moss.* |
+   | Complex | main clause + dependent clause | *A stone that rolls gathers no moss.* |
+   | Compound | two main clauses + *and/but/or/so* | *A stone rolls, and so it gathers no moss.* |
+
+   - Participle/adjective to relative clause is the usual simple-to-complex change: *a wounded soldier* becomes *a soldier who was wounded*.
 
 27. **Which is the correct sentence?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) He insisted on seeing her  
@@ -605,7 +1812,21 @@
    (d) He insisted to be seeing her
 
    answer: a — He insisted on seeing her  
-   explanation: "Insist" takes the preposition "on" followed by a gerund.
+   explanation: **Correct answer: (a) He insisted on seeing her.** The verb *insist* takes the preposition *on* (or *upon*), and a verb after a preposition must be a gerund (verb + *-ing*).
+
+   To *insist on something* means to demand it firmly and refuse to accept anything else. *On* is a **preposition**, and the general rule of English is that a verb that comes after a preposition takes the **-ing form** (the gerund). So we say *insist on seeing*, *insist on paying*, *insist on being told*. Dictionaries such as Oxford Learner's list the pattern as *insist on/upon doing something*.
+
+   **Why the other options are wrong**
+
+   - **(b)** *insist for* is the wrong preposition.
+   - **(c)** *insist in* is the wrong preposition.
+   - **(d)** *insist to* + infinitive is a common learner error; *to be seeing* is also an odd continuous form.
+
+   **Remember for the exam**
+
+   - Fixed verb + preposition + **-ing**: *insist on, persist in, succeed in, prevent from, accuse of, refrain from, object to, look forward to, be used to*.
+   - *Insist* can also take a *that*-clause with the subjunctive: *He insisted that she **come** at once.*
+   - Do not confuse: *persist **in** doing* vs *insist **on** doing*.
 
 28. **He never thought what might come out of it, ____?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
    (a) does he  
@@ -614,7 +1835,27 @@
    (d) did he
 
    answer: d — did he  
-   explanation: The statement is negative past ("never thought"), so the tag is the positive "did he".
+   explanation: **Correct answer: (d) did he.** The statement contains *never*, which makes it negative, so the tag must be positive; the verb *thought* is simple past, so the tag uses *did*.
+
+   A **question tag** is a short question added to the end of a statement (*..., isn't it?*). The usual rule is: **positive statement, negative tag**; **negative statement, positive tag**. Words such as *never, seldom, rarely, hardly, scarcely, barely, nobody, nothing* are negative in meaning, so they count as a negative statement even though there is no *not*. The tag repeats the auxiliary of the main verb. *Thought* has no auxiliary, so we use *do / does / did* according to the tense, which here is past: *did*. The pronoun stays *he*.
+
+   **Why the other options are wrong**
+
+   - **(a)** *does he* uses the present tense, but *thought* is past.
+   - **(b)** *hasn't he* has the wrong auxiliary (present perfect) and is negative.
+   - **(c)** *didn't he* is negative; a negative sentence (*never*) needs a positive tag.
+
+   **Remember for the exam**
+
+   | Statement | Tag |
+   |---|---|
+   | He seldom comes late, | does he? |
+   | Nobody came, | did they? |
+   | I am right, | aren't I? |
+   | Let's go, | shall we? |
+   | Open the door, | will you? |
+   | There is a book, | isn't there? |
+   | Everyone was happy, | weren't they? |
 
 29. **Choose the right sentence.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
    a) More he gets, more he wants  
@@ -623,7 +1864,23 @@
    d) The more he gets, the more he wants
 
    answer: d — The more he gets, the more he wants  
-   explanation: The double comparative structure needs "the" before both comparatives.
+   explanation: **Correct answer: (d) The more he gets, the more he wants.** This is the *the + comparative ..., the + comparative ...* pattern, and *the* must appear in both halves.
+
+   This structure is called a **correlative (or double) comparative**. It says that two things change together: when one increases, the other increases (or decreases) too. The pattern is fixed: **the + comparative + clause, the + comparative + clause**. A **comparative** is the *-er* or *more/less* form of an adjective or adverb. Leaving out *the* in either half makes the sentence ungrammatical.
+
+   **Why the other options are wrong**
+
+   - **(a)** *the* is missing in both halves.
+   - **(b)** *the* is missing in the second half.
+   - **(c)** *the* is missing in the first half.
+
+   **Remember for the exam**
+
+   - *The sooner, the better.* / *The more, the merrier.* (short fixed forms)
+   - *The harder you work, the more you earn.*
+   - *The older he grew, the wiser he became.*
+   - Do not use a double comparative like *more better* or *more easier*; that is a different, incorrect form.
+   - Superlatives need *the*; comparatives normally do not, except in this pattern and in *the better of the two*.
 
 30. **Fill in the blank of, A seventeen years old is not ________ to vote in an electron.** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. as old enough  
@@ -632,7 +1889,31 @@
    ঘ. enough older
 
    answer: গ — old enough  
-   explanation: "Enough" follows the adjective it modifies, giving "old enough to vote".
+   explanation: **Correct answer: option 3, *old enough*.** When *enough* describes an adjective, it comes **after** the adjective: *old enough to vote*.
+
+   *Enough* means "as much as is needed". Its position depends on the word it describes:
+
+   - With an **adjective or adverb**, *enough* goes **after** it: *old enough, tall enough, fast enough*.
+   - With a **noun**, *enough* goes **before** it: *enough money, enough time*.
+
+   The full pattern for this question is **adjective + enough + to-infinitive**: *A seventeen-year-old is not old enough to vote in an election.* (The question's *electron* is a misprint for *election*, and *seventeen years old* should be *seventeen-year-old*, but neither changes the answer.)
+
+   **Why the other options are wrong**
+
+   - Option 1, *as old enough*: *as* is not used with *enough*.
+   - Option 2, *enough old*: wrong word order; *enough* must follow the adjective.
+   - Option 4, *enough older*: wrong order, and a comparative (*older*) is not used with *enough*.
+
+   **Remember for the exam**
+
+   | Pattern | Example |
+   |---|---|
+   | adjective + enough + to V1 | *He is strong enough to lift it.* |
+   | enough + noun + to V1 | *We have enough time to finish.* |
+   | too + adjective + to V1 (negative meaning) | *He is too young to vote.* |
+   | so + adjective + that ... | *He is so young that he cannot vote.* |
+
+   - *too ... to* already has a negative meaning, so never add *not*.
 
 31. **Which of the following is a compound sentence?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
    (a) Look before you leap  
@@ -641,7 +1922,26 @@
    (d) A drowning man catches at a straw
 
    answer: b — Do or die  
-   explanation: Two independent clauses joined by the coordinating conjunction "or" make a compound sentence.
+   explanation: **Correct answer: (b) Do or die.** It has two independent imperative clauses, *Do* and *die*, joined by the coordinating conjunction *or*, so it is a compound sentence.
+
+   A **clause** is a group of words with its own verb. An **independent (main) clause** can stand alone as a sentence. An **imperative** is a command, and its subject *you* is understood (*(You) do*). A **compound sentence** joins two or more independent clauses with a **coordinating conjunction** such as *and, but, or, so, for, nor, yet*. In *Do or die*, both *(You) do* and *(you) die* are complete commands, and *or* joins them as equals. Bangladeshi exam keys consistently mark it as compound.
+
+   **Why the other options are wrong**
+
+   - **(a)** *Look before you leap*: *before you leap* is a dependent (adverb) clause, so this is **complex**.
+   - **(c)** *All's well that ends well*: *that ends well* is a relative clause, so this is **complex**.
+   - **(d)** *A drowning man catches at a straw*: only one finite verb (*catches*); *drowning* is a participle, so this is **simple**.
+
+   **Remember for the exam**
+
+   | Sentence | Type | Why |
+   |---|---|---|
+   | Work hard and you will succeed. | Compound | two main clauses + *and* |
+   | Do or die. | Compound | two imperatives + *or* |
+   | If you work hard, you will succeed. | Complex | *if*-clause is dependent |
+   | Working hard, you will succeed. | Simple | one finite verb |
+
+   - Dependent clauses start with subordinators: *if, when, before, after, because, though, that, who, which*.
 
 32. **Choose the correct option: You will help me ________ you?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (a) will  
@@ -650,7 +1950,30 @@
    (d) don't
 
    answer: c — won't  
-   explanation: A positive statement with "will" takes the negative tag "won't you".
+   explanation: **Correct answer: (c) won't.** The statement *You will help me* is positive, so the tag must be negative, and it repeats the auxiliary *will*: *You will help me, won't you?*
+
+   A **question tag** copies the auxiliary (helping) verb of the statement and flips it: a **positive** statement takes a **negative** tag, and a **negative** statement takes a **positive** tag. The subject in the tag is always a pronoun. Here the auxiliary is *will*, and its negative short form is *won't* (= *will not*). So the tag is *won't you?*
+
+   **Why the other options are wrong**
+
+   - **(a)** *will you* is positive; after a positive statement we need a negative tag (a positive-positive tag is only used to show surprise).
+   - **(b)** *not will* is not a possible word order in English.
+   - **(d)** *don't* belongs to the present simple with no auxiliary (*You like tea, don't you?*), but this sentence already has *will*.
+
+   **Remember for the exam**
+
+   | Auxiliary in statement | Negative tag |
+   |---|---|
+   | will | won't |
+   | shall | shan't |
+   | can | can't |
+   | must | mustn't |
+   | am | aren't (I) |
+   | have (perfect) | haven't |
+   | no auxiliary, present | don't / doesn't |
+   | no auxiliary, past | didn't |
+
+   - Imperative: *Close the door, will you?* — Suggestion with *Let's*: *Let's go, shall we?*
 
 33. **Which one of the following in an incorrect sentence?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (a) I owed it to him be honest  
@@ -659,7 +1982,22 @@
    (d) He know him to be honest
 
    answer: d — He know him to be honest  
-   explanation: The third person singular subject needs "knows", so the verb form is wrong.
+   explanation: **Correct answer: (d) He know him to be honest.** The subject *He* is third person singular, so the present-tense verb must be *knows*, not *know*.
+
+   **Subject-verb agreement** means the verb must match its subject in number (singular or plural) and person. In the present simple, a **third person singular** subject (*he, she, it*, or one person/thing) takes the verb with **-s / -es**: *he knows, she goes, it works*. *He know* breaks this rule, so (d) is the incorrect sentence. The rest of (d), *know him to be honest*, is a correct pattern (verb + object + *to be* + adjective).
+
+   **Why the other options are correct sentences**
+
+   - **(b)** *I know that he is an honest man* — correct; *I* takes *know*.
+   - **(c)** *They know that he was honest* — correct; *they* takes *know*, and the past *was* is fine.
+   - **(a)** As printed, *I owed it to him be honest* is missing *to*; the intended sentence is *I owed it to him to be honest* (*owe it to someone to do something* = to feel you must do it for them). This is a printing error, so the clear grammar error tested is in (d).
+
+   **Remember for the exam**
+
+   - *He/She/It* + V1 + **s/es**: *He watches, she studies, it does.*
+   - *I/We/You/They* + V1: *They know, I go.*
+   - With *does/doesn't*, the main verb loses its *-s*: *Does he know?* *He doesn't know.*
+   - After modals the verb never takes *-s*: *He can know*, not *He can knows*.
 
 34. **Choose the correct Option: ________ are present at the metting.** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (a) He, I and you  
@@ -668,7 +2006,22 @@
    (d) He, you and I
 
    answer: b — You, he and I  
-   explanation: English courtesy order for persons is second, third and then first — you, he and I.
+   explanation: **Correct answer: (b) You, he and I.** When pronouns of different persons stand together as a subject, the polite order is second person, then third person, then first person: *You, he and I are present at the meeting.*
+
+   **Person** in grammar means who is involved: **first person** is the speaker (*I, we*), **second person** is the listener (*you*), and **third person** is someone else (*he, she, they*). In a list, English puts *you* first and *I* last as a matter of **courtesy** (politeness): you honour the listener first and mention yourself last. Bangladeshi grammar books call this the **"231" rule**. Grammarians such as Merriam-Webster note it is a politeness convention, but in exams it is treated as the rule.
+
+   **Why the other options are wrong**
+
+   - **(a)** *He, I and you* puts *I* before *you*.
+   - **(c)** *I, you and he* puts *I* first, which sounds impolite.
+   - **(d)** *He, you and I* puts third person before second person.
+
+   **Remember for the exam**
+
+   - **Good or neutral sense:** 2-3-1 — *You, he and I will go.*
+   - **Admitting a fault or blame:** 1-2-3 — *I, you and he are guilty.* (The speaker takes the blame first.)
+   - The verb after such a subject is **plural**: *You, he and I **are** ...*
+   - Keep the correct case: subject form *I*, object form *me* — *between you and me*, not *between you and I*.
 
 35. **The person with ________ you should ________ registering your complaint is the manager but he’s unavailable ________ the moment.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) which, be, for  
@@ -677,7 +2030,24 @@
    (d) whom, be, at
 
    answer: d — whom, be, at  
-   explanation: "With" needs the object form "whom", "should be registering" is the continuous modal form, and the fixed phrase is "at the moment".
+   explanation: **Correct answer: (d) whom, be, at.** The full sentence is: *The person with **whom** you should **be** registering your complaint is the manager, but he's unavailable **at** the moment.*
+
+   - **Blank 1:** After a preposition (*with*), a relative pronoun for a person must be in the **object form**, which is *whom*. *Which* is used for things, not people, and *who* is the subject form.
+   - **Blank 2:** After the modal *should*, a continuous action needs *be* + verb-*ing*: *should be registering*. A **modal** (*can, should, must* ...) is always followed by the base form of a verb.
+   - **Blank 3:** *at the moment* is a fixed phrase meaning "right now", which is exactly the sense needed: the manager is busy now.
+
+   **Why the other options are wrong**
+
+   - **(a)** *which* refers to things, not to a person, so *the person with which* is wrong even though *be* fits.
+   - **(b)** *who* is the subject form (we need the object form after *with*), and *should at registering* has no verb.
+   - **(c)** Has only two words and puts *who* in the second blank, which makes no sense.
+
+   **Remember for the exam**
+
+   - Preposition + **whom** (people) / preposition + **which** (things): *the man to whom I spoke*, *the box in which I kept it*.
+   - Never use *that* or *who* straight after a preposition.
+   - Modal + **be + V-ing** = continuous: *You should be studying now.*
+   - Fixed time phrases: *at the moment, at present, at once, in time, on time, by now*.
 
 36. **He really can’t work out, ________ he has to go to get ________ information he needs** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) what, the  
@@ -686,7 +2056,22 @@
    (d) for, which
 
    answer: a — what, the  
-   explanation: "What" introduces the noun clause as the object, and "the information he needs" is a specific, defined item.
+   explanation: **Correct answer: (a) what, the.** The sentence reads: *He really can't work out **what** he has to go to get **the** information he needs.*
+
+   - **Blank 1:** *work out* means "understand or figure out". It needs an object, and here the object is a whole clause. A **noun clause** is a clause that does the job of a noun; it often begins with a *wh*-word (*what, where, how*). The clause *what he has to go to get the information he needs* is the thing he cannot figure out. (A native speaker might say *where he has to go*, but *where* is not offered.)
+   - **Blank 2:** *information* is an **uncountable noun**, so it never takes *a/an*. It is made specific by *he needs* (a relative clause), so it takes the **definite article** *the*: *the information he needs*.
+
+   **Why the other options are wrong**
+
+   - **(b)** *which* needs a choice between named things, and *get to information he needs* drops the article that the specific noun requires.
+   - **(c)** *what* is fine, but *to* in the second blank again leaves *information he needs* without *the*.
+   - **(d)** *for* cannot start the clause, and *which information he needs* changes the meaning into a question about choice.
+
+   **Remember for the exam**
+
+   - Uncountable nouns: *information, advice, news, furniture, luggage, equipment, knowledge* — no *a/an*, no plural *-s*.
+   - A noun made specific by a following phrase or clause takes *the*: *the book on the table*, *the man who called*.
+   - *Work out* = solve, understand; *find out* = discover a fact.
 
 37. **Choose the correct sentence-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) This is an unique case  
@@ -695,12 +2080,23 @@
    (d) This is the most unique case
 
    answer: c — This is a unique case  
-   explanation:
+   explanation: **Correct answer: (c) This is a unique case.** *Unique* begins with a consonant *yoo* sound, so it takes *a*; and since *unique* means "the only one of its kind", it should not be graded with *very* or *most*.
 
-   - "Unique" starts with a "yoo" sound (a consonant sound), so it takes **"a"**, not "an".
-   - "Unique" means "the only one of its kind", so it is an absolute adjective and should not be used with "very" or "most".
+   **Choosing a or an:** the choice depends on the first **sound**, not the first letter. *Unique* is said *yoo-neek*, which starts with the consonant sound /j/, so it takes **a**. The same is true for *a university, a European, a one-day match*. On the other hand, *an hour, an honest man, an MBA* take **an** because they start with a vowel sound.
 
-   So the correct sentence is **This is a unique case**.
+   **Absolute adjectives:** an **absolute adjective** describes a quality that something either has fully or does not have at all, so it has no degrees. *Unique* in its strict sense ("only one of its kind") is such a word. Exam grammar therefore treats *very unique, more unique, most unique* as wrong. (Merriam-Webster notes that *very unique* is common in everyday speech when *unique* means "unusual", but exam keys follow the strict rule.)
+
+   **Why the other options are wrong**
+
+   - **(a)** *an unique* uses the wrong article for a consonant sound.
+   - **(b)** *very unique* grades an absolute adjective.
+   - **(d)** *the most unique* uses a superlative with an absolute adjective.
+
+   **Remember for the exam**
+
+   - Other absolute adjectives exams test: *perfect, complete, round, square, ideal, extreme, chief, supreme, matchless, universal*.
+   - *a* before consonant sounds: *a useful book, a one-eyed man, a uniform*.
+   - *an* before vowel sounds: *an heir, an hour, an X-ray, an L-shaped room*.
 
 ### Tenses, Verb Forms & Conditionals (33)
 
@@ -710,8 +2106,26 @@
     গ) changed  
     ঘ) did change
 
-    answer: গ — changed  
-    explanation: `It is high time` / `It is time`-এর পর subject থাকলে পরবর্তী verb-টি past indefinite form-এ বসে, তাই এখানে `changed` হবে।
+   answer: গ — changed  
+   explanation: **Correct answer: option 3, *changed*.** After *It is high time* (or *It is time*) + subject, the verb is in the **past form**: *It is high time he changed his behaviour.*
+
+   *It is high time* means that something should already have happened and is now late. Even though we talk about the present, the verb after the subject is put in the **past form**. This past form is called the **unreal past** (or past subjunctive): it does not show past time; it shows that the action has **not** happened yet but should happen. So *he changed* here means "he should change now; it is overdue".
+
+   **Why the other options are wrong**
+
+   - Option 1, *change*: the base form is not used after *It is high time + subject* in exam grammar.
+   - Option 2, *has changed*: the present perfect would mean the change already happened, which contradicts the idea of "it is overdue".
+   - Option 4, *did change*: the emphatic *did* is not used in this structure.
+
+   **Remember for the exam**
+
+   | Structure | Verb form | Example |
+   |---|---|---|
+   | It is (high/about) time + subject | past (V2) | *It is time we left.* |
+   | It is time + to-infinitive (no subject) | to + V1 | *It is time to leave.* |
+   | I wish + subject (present wish) | past / *were* | *I wish I were rich.* |
+   | as if + subject (present unreal) | past / *were* | *He talks as if he were a king.* |
+   | would rather + subject | past | *I'd rather you went now.* |
 
 2. **No sooner had I run the program than the system ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) had failed  
@@ -719,8 +2133,23 @@
     গ) would fail  
     ঘ) failed
 
-    answer: ঘ — failed  
-    explanation: `No sooner had + subject + V3 ... than + subject + V2 (past indefinite)` নিয়ম অনুযায়ী শূন্যস্থানে `failed` বসবে।
+   answer: ঘ — failed  
+   explanation: **Correct answer: option 4, *failed*.** In the pattern *No sooner had + subject + past participle ... than + subject + simple past*, the clause after *than* takes the simple past: *No sooner had I run the program than the system failed.*
+
+   *No sooner ... than* shows that a second past action came **immediately** after the first one. The **first** (earlier) action uses the **past perfect** (*had run*), with *had* placed before the subject because *no sooner* at the start causes **inversion**. The **second** (later) action, after *than*, uses the **simple past** (V2), here *failed*.
+
+   **Why the other options are wrong**
+
+   - Option 1, *had failed*: the past perfect would make the failure happen **before** running the program, which reverses the order of events.
+   - Option 2, *fail*: the present simple does not match a past-time narrative.
+   - Option 3, *would fail*: *would* talks about a future-in-the-past or a guess, not a fact that happened.
+
+   **Remember for the exam**
+
+   - No sooner had + S + V3 **than** + S + V2.
+   - Hardly / Scarcely had + S + V3 **when / before** + S + V2.
+   - Without inversion: *I had no sooner run the program than the system failed.*
+   - Classic traps: *No sooner ... when* and *Hardly ... than* are both wrong.
 
 3. **Will you mind ________ the accounts one more time?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) check  
@@ -728,8 +2157,23 @@
     গ) to check  
     ঘ) checking
 
-    answer: ঘ — checking  
-    explanation: `Would you mind` / `Will you mind`-এর পরে সর্বদা verb-এর সাথে `-ing` (gerund) বসে, তাই `checking` সঠিক।
+   answer: ঘ — checking  
+   explanation: **Correct answer: option 4, *checking*.** The verb *mind* is always followed by a gerund (verb + *-ing*), so *Will you mind checking the accounts one more time?*
+
+   A **gerund** is the *-ing* form of a verb used like a noun. Some verbs can only be followed by a gerund, never by *to* + verb. *Mind* is one of them. In polite requests, *Would you mind ...?* (more common and more polite) and *Will you mind ...?* both take the *-ing* form: *Would you mind closing the window?*
+
+   **Why the other options are wrong**
+
+   - Option 1, *check*: a bare verb cannot follow *mind*.
+   - Option 2, *checked*: a past form cannot follow *mind* when the subject is the same person; *Would you mind if I checked ...?* is a different pattern with *if*.
+   - Option 3, *to check*: *mind* never takes the to-infinitive.
+
+   **Remember for the exam**
+
+   - Verbs + **-ing only**: *mind, avoid, enjoy, finish, deny, admit, consider, practise, risk, postpone, can't help, give up*.
+   - Verbs + **to-infinitive only**: *want, decide, hope, agree, refuse, promise, plan, afford*.
+   - *Would you mind if I opened the window?* (permission, past form after *if*).
+   - *I can't help laughing* (not *to laugh*).
 
 4. **I look forward to ________ from you.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) hearing  
@@ -737,8 +2181,22 @@
     গ) hear  
     ঘ) have heard
 
-    answer: ক — hearing  
-    explanation: `look forward to`, `with a view to`, `used to` ইত্যাদির পর verb-এর সাথে `-ing` (gerund) বসে; তাই `hearing` সঠিক।
+   answer: ক — hearing  
+   explanation: **Correct answer: option 1, *hearing*.** In *look forward to*, the word *to* is a **preposition**, not part of an infinitive, so the verb after it takes the *-ing* form: *I look forward to hearing from you.*
+
+   Usually *to* + base verb forms an infinitive (*to go, to eat*). But in some fixed phrases *to* is a **preposition**, a word that links a noun to the rest of the sentence. After any preposition, a verb must become a **gerund** (verb + *-ing*), because a preposition needs a noun or noun-like word after it. A simple test: if you can put a noun after *to* (*I look forward to the holiday*), then *to* is a preposition, and a verb there must take *-ing*.
+
+   **Why the other options are wrong**
+
+   - Option 2, *heard*: a past participle cannot follow a preposition here.
+   - Option 3, *hear*: treats *to* as an infinitive marker; this is the most common error.
+   - Option 4, *have heard*: a perfect infinitive does not fit after a preposition.
+
+   **Remember for the exam**
+
+   - *to* + **-ing** phrases: *look forward to, with a view to, be used to, get used to, be accustomed to, object to, be committed to, in addition to, prefer X to Y*.
+     - *He is used to working late* (= he is accustomed to it).
+   - Careful: **used to + base verb** (no *be*) is different; it means a past habit: *He used to work late* (he no longer does).
 
 5. **The boy was so dirty that he looked as if he ________ in the mud.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) rolled  
@@ -746,8 +2204,26 @@
     গ) had rolled  
     ঘ) is rolling
 
-    answer: গ — had rolled  
-    explanation: `as if` / `as though`-এর পূর্বের অংশ past tense (`looked`) হলে পরের অংশ past perfect tense (`had rolled`) হয়।
+   answer: গ — had rolled  
+   explanation: **Correct answer: option 3, *had rolled*.** After a past-tense main verb (*looked*), *as if* describes an imagined earlier action with the **past perfect**: *He looked as if he had rolled in the mud.*
+
+   *As if* (or *as though*) compares the real situation with an imagined one. When the main verb is in the past (*looked, seemed, behaved*) and the imagined event happened **before** that moment, we use the **past perfect** (*had + V3*). The boy looked dirty at that time; the imagined rolling would have happened earlier, so *had rolled*. This past perfect is an "unreal" form: we do not say he really rolled in the mud, only that he looked like it.
+
+   **Why the other options are wrong**
+
+   - Option 1, *rolled*: the simple past would put the rolling at the same time as *looked*, not before it.
+   - Option 2, *has rolled*: the present perfect does not fit a past narrative.
+   - Option 4, *is rolling*: the present continuous clashes with the past *looked*.
+
+   **Remember for the exam**
+
+   | Main clause | Imagined time | Verb after *as if* |
+   |---|---|---|
+   | present (*He talks*) | same time | past / *were*: *as if he were a king* |
+   | present (*He talks*) | earlier | past perfect: *as if he had seen a ghost* |
+   | past (*He looked*) | earlier | past perfect: *as if he had rolled* |
+
+   - Use *were* for all persons in formal unreal clauses: *as if I were*, *as if he were*.
 
 6. **Had the engineers _______ the warning signs earlier, the disruption could have been avoided.** *[BPDB Assistant Engineer CSE 09-10-2026]*  
    ক. Notice  
@@ -756,7 +2232,25 @@
    ঘ. had noticed
 
    answer: খ — noticed  
-   explanation: This clause uses third conditional inversion where 'If the engineers had noticed' is inverted to 'Had the engineers noticed'; the auxiliary 'had' has already moved before the subject, requiring the past participle (V3: noticed) for the main verb.
+   explanation: **Correct answer: option 2, *noticed*.** This is an inverted third conditional: *If the engineers had noticed ...* becomes *Had the engineers noticed ...*, so the blank needs the past participle *noticed*.
+
+   A **third conditional** talks about an imagined past that did not happen and its imagined result. Its normal form is **If + had + V3, ... would/could have + V3**. In formal English we can drop *if* and move *had* in front of the subject. This is called **inversion**. The verb after the subject stays a **past participle** (V3). The main clause *the disruption could have been avoided* confirms that the sentence is about the past.
+
+   **Why the other options are wrong**
+
+   - Option 1, *Notice*: base form; *had* needs a past participle after it.
+   - Option 3, *Noticing*: an *-ing* form cannot complete a perfect tense.
+   - Option 4, *had noticed*: *had* is already at the start of the clause, so repeating it gives *Had the engineers had noticed*, which is wrong.
+
+   **Remember for the exam**
+
+   | Type | Normal form | Inverted form |
+   |---|---|---|
+   | Third | If I had known, I would have come. | **Had I known**, I would have come. |
+   | Second | If I were rich, I would travel. | **Were I rich**, I would travel. |
+   | First | If you should need help, call me. | **Should you need help**, call me. |
+
+   - Negative inversion: *Had I not seen it* (never *Hadn't I seen it*).
 
 7. **Complete the conditional sentence: If I had known you were in the hospital, I ___ to visit you.** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
    (a) would go  
@@ -765,7 +2259,27 @@
    (d) had gone
 
    answer: c — would have gone  
-   explanation: This is a third conditional, about an unreal situation in the past: if + had + past participle in the if-clause, and would have + past participle in the main clause. So “If I had known …, I would have gone to visit you.”
+   explanation: **Correct answer: (c) would have gone.** The *if*-clause uses the past perfect (*had known*), so this is a third conditional, and the main clause needs *would have* + past participle.
+
+   A **third conditional** describes an unreal past: something that did not happen, and the result it would have had. Here the speaker did **not** know, so they did **not** visit. The pattern is fixed: **If + subject + had + V3, subject + would have + V3**. So: *If I had known you were in the hospital, I would have gone to visit you.*
+
+   **Why the other options are wrong**
+
+   - **(a)** *would go* belongs to the second conditional (present or future unreal), not a finished past situation.
+   - **(b)** *will go* belongs to the first conditional (real future possibility).
+   - **(d)** *had gone* is the past perfect; it is used in the *if*-clause, not in the result clause.
+
+   **Remember for the exam**
+
+   | Type | If-clause | Main clause | Meaning |
+   |---|---|---|---|
+   | Zero | present | present | general truth |
+   | First | present | will + V1 | real future |
+   | Second | past | would + V1 | unreal present/future |
+   | Third | had + V3 | would have + V3 | unreal past |
+   | Mixed | had + V3 | would + V1 | past cause, present result |
+
+   - *Would* never goes in the *if*-clause: *If I had known*, not *If I would have known*.
 
 8. **Right form of verbs: By the time you arrive, we ___ the work.** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
    (a) will finish  
@@ -774,7 +2288,25 @@
    (d) finish
 
    answer: c — will have finished  
-   explanation: The work will be complete before the other action happens, so this needs the future perfect: “By the time you arrive, we will have finished the work.”
+   explanation: **Correct answer: (c) will have finished.** *By the time you arrive* points to a moment in the future, and the work will be complete before that moment, so we use the future perfect.
+
+   The **future perfect** tense (**will have + V3**) shows an action that will be **completed before** a certain time in the future. Phrases like *by the time, by then, by tomorrow, by next year* are strong signals for it. Note one more rule: in a time clause (after *by the time, when, before, after, as soon as*), English uses the **present simple** for future meaning, so we say *by the time you arrive*, not *will arrive*.
+
+   **Why the other options are wrong**
+
+   - **(a)** *will finish* (simple future) does not show that the work is completed **before** the arrival.
+   - **(b)** *finished* is past and does not match the future time.
+   - **(d)** *finish* (present simple) does not express a future completion.
+
+   **Remember for the exam**
+
+   | Time phrase | Tense | Example |
+   |---|---|---|
+   | By the time + present | future perfect | *By the time you arrive, we will have finished.* |
+   | By the time + past | past perfect | *By the time you arrived, we had finished.* |
+   | for/since + future point | future perfect continuous | *By June, I will have been working here for a year.* |
+
+   - No *will* in time clauses: *When he comes, I will tell him.*
 
 9. **You should not _____ back with your teachers.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) talk  
@@ -783,12 +2315,46 @@
    d) had
 
    answer: a — talk  
-   explanation: After the modal "should not" the bare infinitive is used, so "should not talk back".
+   explanation: **Correct answer: (a) talk.** After a modal verb such as *should not*, we use the **bare infinitive** (the base form with no *to* and no *-s*): *You should not talk back ...*
+
+   A **modal verb** (*can, could, may, might, shall, should, will, would, must*) adds meaning such as ability, advice or duty. Every modal is followed by the **base form** of the main verb: *should go, must study, can swim*. So *should not* + *talk*. *Talk back* is a phrasal verb meaning "to answer someone in authority rudely". In standard English it takes *to*: *You should not talk back **to** your teachers*; the question's *with* is a slip, but it does not change the verb form.
+
+   **Why the other options are wrong**
+
+   - **(b)** *talks*: a modal is never followed by a verb with *-s*.
+   - **(c)** *had talked*: a past perfect cannot follow a modal; the past of advice is *should not have talked*.
+   - **(d)** *had*: wrong verb and form; *should not had back* means nothing.
+
+   **Remember for the exam**
+
+   - Modal + **V1**: *He must go*, *She can sing* (never *must goes*, *can sings*, *must to go*).
+   - Modal + **have + V3** = past meaning: *You should have told me* (but you did not).
+   - *Ought to* and *have to* keep *to*: *You ought to apologise.*
+   - *Need* and *dare* can act as modals in negatives: *You needn't come.*
 
 10. **I would ______ left the job than** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*
 
-   answer: rather  
-   explanation: The idiom is "would rather ... than", so the sentence reads "I would rather have left the job than ...".
+   explanation: **Correct answer: *rather have*.** The idiom is *would rather ... than*, and to talk about a past choice it takes *have + past participle*: *I would **rather have** left the job than (stayed on and suffered).*
+
+   *Would rather* means "would prefer". It is followed by the **base form** of a verb, and the thing we prefer less comes after **than**:
+
+   - Present or future preference: *I would rather walk than take a bus.*
+   - Past preference (often a regret): *I would rather have walked than taken the bus.*
+
+   In this question *left* is already a past participle, so the gap must be filled with **rather have**. Writing only *rather* gives *I would rather left*, which is ungrammatical, because *would rather* cannot be followed directly by a past participle.
+
+   **Remember for the exam**
+
+   | Pattern | Example |
+   |---|---|
+   | would rather + V1 + than + V1 | *I'd rather die than beg.* |
+   | would rather + have + V3 | *I'd rather have stayed at home.* |
+   | would rather + subject + V2 (present wish about another person) | *I'd rather you went now.* |
+   | would rather + subject + had + V3 (past) | *I'd rather you had told me.* |
+   | prefer + -ing + to + -ing | *I prefer walking to driving.* |
+   | prefer + to V1 + rather than + V1 | *I prefer to walk rather than drive.* |
+
+   - *Had better* + V1 = advice: *You had better go.*
 
 11. **Choose the correct form of verb: I (watch) an English movie last night.** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) have watch  
@@ -798,13 +2364,50 @@
    **উত্তর: গ**
 
    answer: গ — watched  
-   explanation: "Last night" is a finished past time, so the past simple is used.
+   explanation: **Correct answer: option 3, *watched*.** *Last night* names a finished time in the past, so the verb must be in the **simple past**: *I watched an English movie last night.*
+
+   The **simple past** (V2) is used for an action that started and ended at a definite time in the past. Time expressions like *yesterday, last night, last week, ago, in 2010* mark a finished past time. The **present perfect** (*have + V3*) links the past to the present and is **never** used with a finished past time expression.
+
+   **Why the other options are wrong**
+
+   - Option 1, *have watch*: incorrect form; the present perfect needs *have watched*, and even that cannot be used with *last night*.
+   - Option 2, *had watched*: the past perfect is only for an action that happened **before another past action**, and the sentence has no second past action.
+   - Option 4, *have been watching*: the present perfect continuous is for an action continuing up to now, which clashes with *last night*.
+
+   **Remember for the exam**
+
+   | Signal words | Tense |
+   |---|---|
+   | yesterday, last night, ago, in 2010 | simple past |
+   | already, yet, just, ever, never, so far | present perfect |
+   | since / for (up to now) | present perfect (continuous) |
+   | before / after another past action | past perfect for the earlier one |
+
+   - Wrong: *I have seen him yesterday.* Right: *I saw him yesterday.*
 
 12. **My doctor knew that I would eventually recover and to kind of work ______ before.** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** had been doing
 
-   answer: had been doing  
-   explanation: The past perfect continuous shows the work that had been going on over a period before that past moment.
+   explanation: **Correct answer: *had been doing*.** The intended sentence is: *My doctor knew that I would eventually recover and **go back** to the kind of work I **had been doing** before.* The work went on for a period **before** a past moment, so we use the past perfect continuous.
+
+   The **past perfect continuous** tense (**had been + V-ing**) shows an action that **continued for some time before another point in the past**. In this sentence the main time is already past (*My doctor knew*), and the work had been going on before the illness, which was even earlier. The word *before* at the end is the signal: it places the work earlier than another past time, and the work was ongoing, not a single event, so *had been doing* fits best. (The question text is garbled: *and to kind of work* should read *and go back to the kind of work I*.)
+
+   **Why other forms are wrong here**
+
+   - *was doing* (past continuous) shows an action in progress **at** a past moment, not before it.
+   - *have been doing* (present perfect continuous) connects to **now**, but the whole sentence is in the past.
+   - *did* (simple past) would not show the long, continuing nature of the work.
+
+   **Remember for the exam**
+
+   | Tense | Form | Use |
+   |---|---|---|
+   | Past continuous | was/were + V-ing | in progress at a past moment |
+   | Past perfect | had + V3 | completed before another past action |
+   | Past perfect continuous | had been + V-ing | continued up to/before a past moment |
+   | Present perfect continuous | have/has been + V-ing | started in past, still going on now |
+
+   - *He had been working there for ten years when he retired.*
 
 13. **It ______ I would not lose temper.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) I were you  
@@ -813,7 +2416,21 @@
    d) I am you
 
    answer: a — I were you  
-   explanation: The unreal conditional uses the subjunctive "were": "If I were you, I would not lose temper."
+   explanation: **Correct answer: (a) I were you.** The intended sentence is *If I were you, I would not lose my temper.* In an unreal present condition, *be* becomes *were* for all subjects, including *I*. (The question prints *It* by mistake for *If*.)
+
+   *If I were you* is the standard way to give advice by imagining yourself in the other person's place. Because this is **unreal** (I am not you, and I never can be), it is a **second conditional**: **If + past form, would + V1**. With the verb *be*, formal and exam English uses **were** for every person: *If I were, if he were, if she were.* This *were* is called the **past subjunctive**. The idiom is *lose one's temper*, so the full form is *lose my temper*.
+
+   **Why the other options are wrong**
+
+   - **(b)** *I was you*: *was* is common in casual speech, but exam grammar requires *were* in this unreal condition.
+   - **(c)** *I am not you*: a present real form does not fit the conditional pattern with *would*.
+   - **(d)** *I am you*: a real present statement, and it does not make sense.
+
+   **Remember for the exam**
+
+   - *If I were a bird, I would fly.* / *I wish I were rich.* / *He talks as if he were the boss.*
+   - Inverted form: *Were I you, I would not go.*
+   - Second conditional: *If + V2, would + V1*. Third conditional: *If + had V3, would have + V3*.
 
 14. **The price of gold as well as silver ______ risen.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) is  
@@ -822,7 +2439,27 @@
    d) are
 
    answer: b — has  
-   explanation: "As well as" does not change the number of the subject, so the singular "the price" takes "has risen".
+   explanation: **Correct answer: (b) has.** The real subject is *the price*, which is singular; the phrase *as well as silver* does not make it plural. So: *The price of gold as well as silver **has** risen.*
+
+   **Subject-verb agreement** means the verb must agree with its subject in number. When two nouns are linked by **as well as, along with, together with, in addition to, with, besides, like**, the verb agrees with the **first** noun only. These phrases add extra information but do not join the nouns into a plural subject the way *and* does. Here the head of the subject is *price* (singular), not *gold* or *silver*, so the verb is singular. *Risen* is a past participle, so it needs the auxiliary *have/has*; with a singular subject that is **has**.
+
+   **Why the other options are wrong**
+
+   - **(a)** *is risen*: *rise* is intransitive, so it has no passive; the perfect needs *has*, not *is*.
+   - **(c)** *have*: plural, but the subject is singular.
+   - **(d)** *are*: plural, and *are risen* is also the wrong auxiliary.
+
+   **Remember for the exam**
+
+   | Linking word | Verb agrees with |
+   |---|---|
+   | X as well as / along with / together with Y | X (first noun) |
+   | X and Y | plural |
+   | either X or Y / neither X nor Y | Y (nearer noun) |
+   | not only X but also Y | Y (nearer noun) |
+   | each / every + noun | singular |
+   | the number of + plural noun | singular |
+   | a number of + plural noun | plural |
 
 15. **Shariful ______ overtime for the last two weeks.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) is working  
@@ -831,7 +2468,27 @@
    d) does
 
    answer: b — has been working  
-   explanation: The present perfect continuous shows an action that began in the past and is still going on.
+   explanation: **Correct answer: (b) has been working.** *For the last two weeks* describes an action that started in the past and is still going on now, so we use the present perfect continuous.
+
+   The **present perfect continuous** tense (**has/have been + V-ing**) shows an action that **began in the past and continues up to the present**, often with a stress on how long it has lasted. Time phrases like *for the last two weeks, for three hours, since Monday, all day, lately* are clear signals. *Shariful* is third person singular, so the auxiliary is *has*.
+
+   **Why the other options are wrong**
+
+   - **(a)** *is working*: the present continuous shows an action happening now, but it cannot be used with a duration from the past (*for the last two weeks*).
+   - **(c)** *is being working*: not a possible English verb form.
+   - **(d)** *does*: the present simple is for habits and facts, and *does overtime* would not fit a duration up to now.
+
+   **Remember for the exam**
+
+   | Signal | Tense | Example |
+   |---|---|---|
+   | for / since (up to now), ongoing | present perfect continuous | *He has been working since 9 am.* |
+   | for / since (up to now), state verb | present perfect | *I have known him for years.* (not *have been knowing*) |
+   | for / since (before a past time) | past perfect continuous | *He had been working for hours when I came.* |
+   | now, at the moment | present continuous | *He is working now.* |
+
+   - **since** + a point in time (*since 2020*); **for** + a length of time (*for two weeks*).
+   - State verbs (*know, like, own, believe*) do not normally take continuous forms.
 
 16. **Big Ship Ltd. set up a cold storage in Rajshahi for preserving agricultural products, but so far the company ______ the clearance from the Agriculture Ministry.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) will take  
@@ -840,7 +2497,25 @@
    d) would not take
 
    answer: c — has not taken  
-   explanation: "So far" links the past to the present, which calls for the present perfect.
+   explanation: **Correct answer: (c) has not taken.** The phrase *so far* means "from some point in the past up to now", and an action in a time period that is still open takes the **present perfect** (*has/have + past participle*).
+
+   The company built the cold storage in the past, and the clearance is still missing **now**. The time window is not closed yet — the clearance may still come. English shows this "past up to now" link with the present perfect: *the company **has not taken** the clearance so far.*
+
+   **Why the other options are wrong:**
+
+   - **(a) will take** — future tense; *so far* looks back to now, not forward.
+   - **(b) never takes** — simple present for a habit; there is no repeated habit here.
+   - **(d) would not take** — a conditional or past-of-will form; nothing here is hypothetical.
+
+   **Remember for the exam:**
+
+   | Time word | Tense it usually takes | Example |
+   |---|---|---|
+   | so far, up to now, until now | present perfect | We *have had* no reply so far. |
+   | yet (in negatives/questions) | present perfect | *Have* you *finished* yet? |
+   | already, just, ever, never | present perfect | She *has* already *left*. |
+   | since / for + up to now | present perfect (continuous) | I *have lived* here since 2015. |
+   | yesterday, last year, ago | simple past (never present perfect) | He *left* two days ago. |
 
 17. **We hope that, by the end of this month, the cost of the maintenance of the tower ______.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) would have been estimated  
@@ -849,7 +2524,28 @@
    d) will be estimated
 
    answer: d — will be estimated  
-   explanation: "By the end of this month" points to a future completion, and the cost is estimated by someone else, so the future passive is used.
+   explanation: **Correct answer: (d) will be estimated.** The time phrase *by the end of this month* points to the **future**, and the cost does not estimate itself — someone estimates it — so we need a **future passive**: *will be + past participle*.
+
+   A **passive** sentence puts the thing that receives the action in the subject position. Here the subject is *the cost of the maintenance*, and the doer (the engineers) is not mentioned. In the future, the passive form is *will be + V3*: *the cost **will be estimated***.
+
+   Strictly, *by + a future time* asks for the **future perfect passive** — *will have been estimated* — which means "finished before that point". That form is not among the options, so (d) is the closest correct choice.
+
+   **Why the other options are wrong:**
+
+   - **(a) would have been estimated** — a conditional form for an unreal past; it does not fit a present hope about the future.
+   - **(b) would estimate** — active voice, and the cost cannot estimate anything.
+   - **(c) has been estimated** — present perfect; it speaks about up to now, not about the end of this month.
+
+   **Remember for the exam:**
+
+   | Tense | Active | Passive |
+   |---|---|---|
+   | Simple future | will estimate | will be estimated |
+   | Future perfect | will have estimated | will have been estimated |
+   | Present perfect | has estimated | has been estimated |
+   | Conditional perfect | would have estimated | would have been estimated |
+
+   - *by + future time* (by tomorrow, by next week) is the usual signal for the future perfect.
 
 18. **Would you mind ______ a folk song?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) for  
@@ -858,7 +2554,22 @@
    (ঘ) sing
 
    answer: খ — singing  
-   explanation: "Would you mind" is followed by a gerund.
+   explanation: **Correct answer: (খ) singing.** The verb *mind* is always followed by a **gerund** (the *-ing* form of a verb used as a noun), so the polite request is *Would you mind **singing** a folk song?*
+
+   *Would you mind ...?* is a polite way to ask someone to do something. The word *mind* here means "object to". It belongs to a group of verbs that take an *-ing* form, never a *to*-infinitive, after them. So we say *Would you mind singing*, not *mind to sing*.
+
+   **Why the other options are wrong:**
+
+   - **(ক) for** — a preposition; *mind for a song* is not a pattern.
+   - **(গ) to sing** — *mind* does not take a *to*-infinitive.
+   - **(ঘ) sing** — a bare verb cannot follow *mind*.
+
+   **Remember for the exam:**
+
+   - Verbs followed by a gerund: *mind, enjoy, avoid, finish, deny, admit, consider, suggest, practise, keep, miss, risk, can't help, look forward to*.
+   - Verbs followed by a *to*-infinitive: *want, decide, hope, agree, refuse, promise, plan*.
+   - *Would you mind my/me opening the window?* — a pronoun can come before the gerund when someone else does the action.
+   - Answer *No, not at all* means "I don't object" (= yes, go ahead).
 
 19. **If I had another pen, I ______ you.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) would have helped you  
@@ -867,7 +2578,28 @@
    (ঘ) should help
 
    answer: গ — could help  
-   explanation: The second conditional pairs a past simple if-clause with would/could plus the base verb.
+   explanation: **Correct answer: (গ) could help.** The *if*-clause uses the **past simple** (*If I had another pen*) for an unreal present situation, so this is a **second conditional**, and the main clause takes *would/could/might + base verb*.
+
+   A **conditional** sentence has two parts: the *if*-clause (the condition) and the main clause (the result). In the **second conditional**, the speaker imagines something that is not true now — here, the speaker does not have another pen. The pattern is:
+
+   *If + past simple, ... would/could/might + base verb.*
+
+   So: *If I had another pen, I **could help** you.* *Could* adds the idea of ability ("I would be able to help").
+
+   **Why the other options are wrong:**
+
+   - **(ক) would have helped you** — *would have + V3* belongs to the third conditional (unreal past), which needs *If I had had ...*. It also repeats *you*.
+   - **(খ) might have helped** — again a third-conditional form; it does not match a past simple *if*-clause.
+   - **(ঘ) should help** — *should* gives advice or duty, not an imagined result.
+
+   **Remember for the exam:**
+
+   | Type | If-clause | Main clause | Meaning |
+   |---|---|---|---|
+   | Zero | present simple | present simple | general truth |
+   | First | present simple | will + base verb | real future |
+   | Second | past simple | would/could/might + base verb | unreal present |
+   | Third | past perfect | would/could/might have + V3 | unreal past |
 
 20. **Are you sure that you ________ the killer before?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. will have seen  
@@ -876,7 +2608,23 @@
    d. must have seen
 
    answer: b — had seen  
-   explanation: "Before" points to an action completed earlier than another past reference, which takes the past perfect.
+   explanation: **Correct answer: (b) had seen.** The word *before* shows an action that happened at an earlier time, and of the given options only the **past perfect** (*had + past participle*) describes an earlier completed experience.
+
+   The **past perfect** shows an action that was completed before another point in the past. The question asks the person to confirm an earlier experience: had they really seen the killer at some time *before* (for example, before the crime or before today's line-up)? *Had seen* expresses that completed earlier sighting.
+
+   Note: because the main clause *Are you sure* is in the present tense, the most natural modern form would be the **present perfect** — *Are you sure that you **have seen** the killer before?* That form is not printed, so the exam key takes *had seen*.
+
+   **Why the other options are wrong:**
+
+   - **(a) will have seen** — future perfect; it talks about a time in the future, which clashes with *before*.
+   - **(c) would have seen** — a conditional form for an imagined past; nothing here is hypothetical.
+   - **(d) must have seen** — *must have* is a guess or deduction ("surely you saw him"); it contradicts *Are you sure*, which asks for a fact, not a guess.
+
+   **Remember for the exam:**
+
+   - Past perfect = *had + V3*; it marks the **earlier** of two past events: *When I arrived, the train **had left**.*
+   - Present perfect = *has/have + V3*; it is used for experience up to now: *I **have seen** this film before.*
+   - *must have + V3* = a strong guess about the past; *could have + V3* = a past possibility; *should have + V3* = a past duty not done.
 
 21. **The Children were too flabbergasted ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. so they could not speak  
@@ -885,7 +2633,26 @@
    d. to stop speaking
 
    answer: c — to speak  
-   explanation: The "too + adjective + to + verb" pattern shows the result was impossible — they were too astonished to speak.
+   explanation: **Correct answer: (c) to speak.** The pattern **too + adjective + to-infinitive** means the feeling was so strong that the action was impossible: *The children were too flabbergasted **to speak**.*
+
+   *Flabbergasted* means extremely surprised or shocked. The adverb *too* means "more than enough" and always suggests a negative result. When it comes before an adjective, the result is given with a *to*-infinitive. So the sentence means: the children were so shocked that they could not speak.
+
+   **Why the other options are wrong:**
+
+   - **(a) so they could not speak** — *too* is never followed by *so ... that*-type clauses; that is the *so ... that* pattern (*so flabbergasted that they could not speak*).
+   - **(b) that they started speaking** — wrong pattern, and the meaning is the opposite of what *too* suggests.
+   - **(d) to stop speaking** — the grammar fits, but the meaning is illogical: shock stops speech, it does not make people unable to stop speaking.
+
+   **Remember for the exam:**
+
+   | Pattern | Meaning | Example |
+   |---|---|---|
+   | too + adj + to + verb | so ... that ... not (negative result) | He is too weak to walk. |
+   | so + adj + that + clause | result clause | He is so weak that he cannot walk. |
+   | adj + enough + to + verb | sufficient for (positive result) | He is strong enough to walk. |
+   | too + adj + for + person + to + verb | different doer | The box is too heavy for me to lift. |
+
+   - Transformation questions often ask to change *too ... to* into *so ... that ... not*.
 
 22. **Good morning, ________ see the manager, please.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. am interested to  
@@ -894,7 +2661,22 @@
    d. would like to
 
    answer: d — would like to  
-   explanation: "I would like to" is the polite way of stating a request.
+   explanation: **Correct answer: (d) would like to.** *Would like to* is the standard **polite** way to say what you want: *Good morning, (I) **would like to** see the manager, please.*
+
+   *Would like* is a softer, more polite form of *want*. When we speak to a receptionist or a stranger, *I want to see the manager* can sound rude, so English uses *I would like to* (short form *I'd like to*). It is always followed by a *to*-infinitive. The printed sentence leaves out the subject *I*, but option (d) is clearly the intended polite request.
+
+   **Why the other options are wrong:**
+
+   - **(a) am interested to** — *interested* normally takes *in + -ing* (*interested in seeing*), and it does not make a polite request.
+   - **(b) wish I can** — after *wish* we need a past form (*I wish I could*), and *wish* expresses an unreal wish, not a request.
+   - **(c) like to** — *I like to see* means "I enjoy seeing" as a habit; it is not a request for now.
+
+   **Remember for the exam:**
+
+   - *I would like + to-infinitive* = polite "I want": *I'd like to book a table.*
+   - *Would you like + to-infinitive / noun?* = polite offer: *Would you like some tea?*
+   - *I like + -ing / to* = general enjoyment: *I like reading.*
+   - *Would you mind + -ing?* = polite request for someone else to do something.
 
 23. **You have been working since morning ________. (You have) your lunch yet?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. do you have  
@@ -903,7 +2685,22 @@
    d. did you have
 
    answer: c — have you had  
-   explanation: The present perfect question about a meal not yet taken is "Have you had your lunch yet?"
+   explanation: **Correct answer: (c) have you had.** The word *yet* in a question asks whether something has happened **up to now**, so the question needs the **present perfect**: ***Have you had** your lunch yet?*
+
+   The **present perfect** (*have/has + past participle*) links the past to the present. The speaker sees that the listener has been working since morning and wants to know if lunch has happened at any time before now. In a question, the auxiliary *have* comes before the subject: *Have you had ...?* Here *had* is the past participle of the main verb *have* (meaning "eat").
+
+   **Why the other options are wrong:**
+
+   - **(a) do you have** — simple present; it asks about a habit or possession, and it does not go with *yet*.
+   - **(b) have you** — incomplete; there is no main verb, so it is not a full present perfect question.
+   - **(d) did you have** — simple past; it is correct only with a finished time (*Did you have lunch at one?*), not with *yet* in British English.
+
+   **Remember for the exam:**
+
+   - *yet* — questions and negatives, end of sentence: *Have you finished yet? I haven't finished yet.*
+   - *already* — positive sentences, before the main verb: *I have already eaten.*
+   - *still* — the action continues: *I still haven't eaten.*
+   - *have had* = *have* (auxiliary) + *had* (past participle of *have*): *She has had a cold for a week.*
 
 24. **I would have made sure Rana was here ______ were coming.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. if I have known you  
@@ -912,7 +2709,30 @@
    d. when I had known
 
    answer: c — if I had known you  
-   explanation: The main clause "would have made sure" needs a past perfect if-clause in the third conditional.
+   explanation: **Correct answer: (c) if I had known you.** The main clause *I would have made sure* is a **third conditional** result, so the *if*-clause must be in the **past perfect**: *... **if I had known you** were coming.*
+
+   The **third conditional** imagines a different past. The speaker did not know the guests were coming, so Rana was not there. The pattern is:
+
+   *If + past perfect (had + V3), ... would have + V3.*
+
+   So: *I would have made sure Rana was here **if I had known** you were coming.* The two clauses can come in either order.
+
+   **Why the other options are wrong:**
+
+   - **(a) if I have known you** — present perfect; it does not match *would have*.
+   - **(b) if I knew you** — past simple belongs to the second conditional (unreal present), not to an unreal past result.
+   - **(d) when I had known** — *when* talks about a real time, not an imagined condition.
+
+   **Remember for the exam:**
+
+   | Type | If-clause | Main clause |
+   |---|---|---|
+   | First | present simple | will + base verb |
+   | Second | past simple | would + base verb |
+   | Third | past perfect | would have + V3 |
+   | Mixed (past cause, present result) | past perfect | would + base verb |
+
+   - Inverted third conditional: *Had I known you were coming, I would have ...* (drop *if*, put *had* first).
 
 25. **Complete the following sentence ‘Had I known you were waiting outside, I ______** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
    a) Had invited you to come in  
@@ -921,7 +2741,28 @@
    d) Would have invited you to come in
 
    answer: d — Would have invited you to come in  
-   explanation: The third conditional pairs "had known" with "would have invited" for an unreal past situation.
+   explanation: **Correct answer: (d) Would have invited you to come in.** *Had I known* is an inverted *if*-clause (= *If I had known*), which is a **third conditional**, so the result clause takes *would have + past participle*.
+
+   **Inversion** in conditionals means dropping *if* and putting the auxiliary *had* before the subject. It is a more formal style:
+
+   *If I had known you were waiting outside* → ***Had I known** you were waiting outside*
+
+   Because the condition is about an unreal past (the speaker did not know), the result must also be an unreal past: *I **would have invited** you to come in.*
+
+   **Why the other options are wrong:**
+
+   - **(a) Had invited you to come in** — past perfect alone; a conditional result needs *would*.
+   - **(b) Would invite you to come in** — second-conditional result (unreal present); it does not match *had known*.
+   - **(c) Would be inviting you to come in** — continuous form for a present or future situation; it also does not match a past condition.
+
+   **Remember for the exam:**
+
+   | Normal form | Inverted form |
+   |---|---|
+   | If I had known, ... | Had I known, ... |
+   | If I were you, ... | Were I you, ... |
+   | If you should need help, ... | Should you need help, ... |
+   | If I had not been busy, ... | Had I not been busy, ... (not *Hadn't I*) |
 
 26. **I wish you ________ the problem.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
    a) Can Solve  
@@ -930,7 +2771,31 @@
    d) Would Solve
 
    answer: b — Could Solve  
-   explanation: After "I wish", an unreal present wish takes the past form, so "could solve".
+   explanation: **Correct answer: (b) Could Solve.** After *I wish*, a wish about the present uses a **past form**, and *could* (the past of *can*) shows ability: *I wish you **could solve** the problem.*
+
+   *Wish* is used for situations we want to be different from reality. The verb after *wish* moves one step back in time:
+
+   - present situation → past form (*I wish I **had** a car*)
+   - present ability → *could* (*I wish you **could solve** it*)
+   - past situation → past perfect (*I wish I **had studied***)
+
+   Here the speaker means "you cannot solve the problem, and I want you to be able to".
+
+   **Why the other options are wrong:**
+
+   - **(a) Can Solve** — present tense; *wish* does not take a present form.
+   - **(c) Would** — incomplete; there is no main verb.
+   - **(d) Would Solve** — this is grammatical but has a different use: *wish + would* expresses a request or annoyance about someone's behaviour (*I wish you would stop talking*). For a simple unreal wish about ability, exams expect *could*.
+
+   **Remember for the exam:**
+
+   | Wish about | Form after wish | Example |
+   |---|---|---|
+   | present | past simple | I wish I knew the answer. |
+   | present (be) | were (formal) | I wish I were rich. |
+   | ability | could + base verb | I wish I could swim. |
+   | past (regret) | past perfect | I wish I had listened. |
+   | someone else's behaviour | would + base verb | I wish he would come on time. |
 
 27. **He speaks as if he ________ a leader.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
    a) as  
@@ -939,7 +2804,21 @@
    d) is
 
    answer: c — were  
-   explanation: "As if" introducing an unreal comparison takes the subjunctive "were" for all persons.
+   explanation: **Correct answer: (c) were.** *As if* introduces an **unreal comparison** — he speaks like a leader, but he is not one — and formal English uses the **subjunctive** *were* for all persons in such clauses: *He speaks as if he **were** a leader.*
+
+   The **subjunctive** is a special verb form used for unreal or imagined situations. With the verb *be*, it is *were* for every subject: *I were, he were, she were, it were*. It appears after *as if / as though*, *I wish* and *if* in unreal conditions. In informal speech people often say *as if he was*, but exams follow the formal rule and expect *were*.
+
+   **Why the other options are wrong:**
+
+   - **(a) as** — repeats *as* and leaves no verb.
+   - **(b) was** — accepted in casual speech, but not the formal subjunctive the exam wants.
+   - **(d) is** — present tense shows a real fact; it would mean he really is a leader, which removes the "unreal" sense.
+
+   **Remember for the exam:**
+
+   - *as if / as though* + past simple (*were*) = unreal present: *She behaves as if she owned the place.*
+   - *as if / as though* + past perfect = unreal past: *He looked as if he had seen a ghost.*
+   - Other subjunctive *were* slots: *I wish I were ...*, *If I were you ...*, *It's high time we went* (past form after *it's time*).
 
 28. **Use the right form of verb is the following sentence: I wish I ________ a car.** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (a) have  
@@ -948,7 +2827,27 @@
    (d) had
 
    answer: d — had  
-   explanation: A present wish that is contrary to fact takes the past form after "I wish".
+   explanation: **Correct answer: (d) had.** *I wish* about the **present** takes a **past form**, so *I wish I **had** a car* means "I do not have a car now, and I want one".
+
+   *Wish* expresses a desire for something that is not true. To show that the situation is unreal, English shifts the verb back one tense. A present situation (*I don't have a car*) becomes a past form after *wish* (*I wish I had a car*). The past form here does not mean past time — it only marks the wish as unreal.
+
+   **Why the other options are wrong:**
+
+   - **(a) have** — present simple; *wish* never takes the present for an unreal situation.
+   - **(b) shall have** — future form; not used after *wish*.
+   - **(c) have had** — present perfect; also not used after *wish*. For a past regret we need the past perfect (*had had*).
+
+   **Remember for the exam:**
+
+   | Reality | Wish sentence |
+   |---|---|
+   | I don't have a car (now) | I wish I **had** a car. |
+   | I am not tall | I wish I **were** tall. |
+   | I can't drive | I wish I **could** drive. |
+   | I didn't study (past) | I wish I **had studied**. |
+   | It keeps raining (annoying) | I wish it **would** stop raining. |
+
+   - *If only* works the same way: *If only I had a car!*
 
 29. **Fill in the blank with the right option: The poor ________ born to suffer.** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (a) are  
@@ -957,7 +2856,22 @@
    (d) has
 
    answer: a — are  
-   explanation: "The poor" means poor people as a class, a plural notion, so it takes a plural verb.
+   explanation: **Correct answer: (a) are.** *The poor* means "poor people" as a group, so it is **plural** and takes a plural verb: *The poor **are** born to suffer.*
+
+   When *the* comes before some adjectives, the adjective works like a noun for a whole class of people. This is called a **nominalized adjective** (an adjective used as a noun). The word *people* is understood but not written: *the poor (people), the rich (people)*. Since it refers to many people, the verb is plural, and the adjective never takes *-s* (*the poors* is wrong).
+
+   **Why the other options are wrong:**
+
+   - **(b) is** — singular verb; *the poor* is plural.
+   - **(c) were** — plural, but past tense; the sentence states a general truth, which needs the present tense.
+   - **(d) has** — singular, and *has born* is not a correct passive form.
+
+   **Remember for the exam:**
+
+   - *the + adjective* (people) → plural verb: *the rich, the poor, the old, the young, the blind, the deaf, the unemployed, the brave* — *The rich **are** not always happy.*
+   - Nationality words in *-sh/-ch/-ese* work the same way: *The English **are** ..., The Chinese **are** ...*
+   - *the + adjective* for an abstract idea → singular: *The beautiful **is** not always good.*
+   - To talk about one person, add a noun: *a poor man*, not *a poor*.
 
 30. **Choose the correct option: Would you mind ________ the door?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (a) open  
@@ -965,8 +2879,23 @@
    (c) opening.  
    (d) opened
 
-   answer: c — opening  
-   explanation: "Would you mind" is followed by a gerund.
+   answer: c — opening.  
+   explanation: **Correct answer: (c) opening.** *Mind* is always followed by a **gerund** (the *-ing* form used as a noun), so the polite request is *Would you mind **opening** the door?*
+
+   *Would you mind ...?* means "Do you object to ...?" and is a very polite way to ask for something. Because *mind* is one of the verbs that take only an *-ing* form after them, the base verb *open* changes to *opening*.
+
+   **Why the other options are wrong:**
+
+   - **(a) open** — bare verb; *mind* cannot be followed by a base form.
+   - **(b) to open** — *mind* does not take a *to*-infinitive.
+   - **(d) opened** — past form; it does not fit after *mind*.
+
+   **Remember for the exam:**
+
+   - Verbs + gerund: *mind, enjoy, avoid, finish, admit, deny, consider, suggest, keep, miss, postpone, risk, can't help, give up, look forward to*.
+   - Verbs + *to*-infinitive: *want, decide, hope, plan, agree, refuse, promise, afford*.
+   - Verbs that take both with a change of meaning: *stop, remember, forget, try* — *He stopped smoking* (quit) vs *He stopped to smoke* (paused in order to smoke).
+   - Polite request forms: *Would you mind + -ing?*, *Could you + base verb?*, *Would you please + base verb?*
 
 31. **If you had come earlier, you would ________ found a good seat** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) have  
@@ -975,7 +2904,30 @@
    (d) has
 
    answer: a — have  
-   explanation: The third conditional pairs "had come" with "would have found".
+   explanation: **Correct answer: (a) have.** *If you had come earlier* is a past perfect *if*-clause, so this is a **third conditional**, and the result clause needs *would **have** + past participle*: *you would have found a good seat.*
+
+   The **third conditional** imagines a past that did not happen. The person came late, so they did not get a good seat. The pattern is fixed:
+
+   *If + had + V3, ... would have + V3.*
+
+   After a **modal verb** (*would, could, might, should*) the next verb is always in its base form, so it must be *have*, never *had* or *has*.
+
+   **Why the other options are wrong:**
+
+   - **(b) had** — *would had* is never correct; a modal is followed by a base verb.
+   - **(c) can** — two modals (*would can*) cannot stand together.
+   - **(d) has** — *has* is a third-person present form; it cannot follow *would*.
+
+   **Remember for the exam:**
+
+   | Type | If-clause | Result |
+   |---|---|---|
+   | First | If you come early, | you **will find** a seat. |
+   | Second | If you came early, | you **would find** a seat. |
+   | Third | If you had come early, | you **would have found** a seat. |
+
+   - Short form: *would've* = *would have* (never *would of*).
+   - Inverted third conditional: *Had you come earlier, you would have found a good seat.*
 
 32. **When ______ to her?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) did you talked  
@@ -984,9 +2936,29 @@
    (d) did you talk
 
    answer: d — did you talk  
-   explanation: In a past-tense question with a question word, we use **did + subject + base verb**: *When did you talk to her?*
+   explanation: **Correct answer: (d) did you talk.** A past-tense question with a question word follows **wh-word + did + subject + base verb**: *When **did you talk** to her?*
 
-   "did you talked" is wrong because after "did" the verb must be in its base form, and "you talked" / "talked you" do not form a proper question.
+   In English, a question in the simple past is made with the helping verb *did*. This is called **do-support**: *did* carries the past tense, so the main verb goes back to its **base form** (the dictionary form, without *-ed*). Compare:
+
+   - Statement: *You **talked** to her yesterday.*
+   - Question: *When **did** you **talk** to her?*
+
+   **Why the other options are wrong:**
+
+   - **(a) did you talked** — double past marking; after *did* the verb must be the base form *talk*.
+   - **(b) you talked** — statement word order; a wh-question needs the auxiliary before the subject.
+   - **(c) talked you** — English does not invert a main verb with its subject (that was old English style); it needs *did*.
+
+   **Remember for the exam:**
+
+   | Tense | Question pattern | Example |
+   |---|---|---|
+   | Simple present | wh + do/does + subject + base verb | Where does he live? |
+   | Simple past | wh + did + subject + base verb | When did you arrive? |
+   | Present perfect | wh + have/has + subject + V3 | Where have you been? |
+   | With *be* | wh + be + subject | Why are you late? |
+
+   - When the wh-word is the **subject**, no *did* is used: *Who **talked** to her?*
 
 33. **______ better, the team would have been able to defeat the opponent.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) Had it prepared  
@@ -995,9 +2967,26 @@
    (d) It it appears
 
    answer: a — Had it prepared  
-   explanation: This is a **third conditional** (an unreal past situation). "If it had prepared better" can be written with inversion by dropping "if": **Had it prepared better**, the team would have been able to defeat the opponent.
+   explanation: **Correct answer: (a) Had it prepared.** The main clause *would have been able* is a **third conditional** result, so the condition must be a past perfect *if*-clause. With **inversion**, *If it had prepared better* becomes ***Had it prepared** better*.
 
-   The other options do not match "would have been able" in the main clause.
+   **Inversion** in a conditional means dropping *if* and moving the auxiliary (*had, were, should*) in front of the subject. It sounds formal and is common in exam sentences. Here the team did not prepare well and lost, so the sentence imagines a different past:
+
+   *Had it prepared better, the team would have been able to defeat the opponent.*
+
+   **Why the other options are wrong:**
+
+   - **(b) Would it prepare** — *would* cannot start an inverted conditional, and it gives no past perfect condition.
+   - **(c) It appears** — a present statement; it does not make a condition at all.
+   - **(d) It it appears** — a misprint with a repeated word; also no condition.
+
+   **Remember for the exam:**
+
+   | Conditional | With *if* | Inverted |
+   |---|---|---|
+   | Third | If he had worked hard, he would have passed. | Had he worked hard, he would have passed. |
+   | Second (be) | If I were rich, I would travel. | Were I rich, I would travel. |
+   | First (formal) | If you should see him, tell him. | Should you see him, tell him. |
+   | Negative | If I had not seen it, ... | Had I not seen it, ... |
 
 ### Parts of Speech & Sentence Elements (24)
 
@@ -1008,7 +2997,23 @@
    ঘ) adjective
 
    answer: খ — noun  
-   explanation: এখানে elders বলতে বয়োজ্যেষ্ঠ ব্যক্তিদের বোঝানো হয়েছে; এটি ব্যক্তিবাচক শ্রেণির নাম হিসেবে ব্যবহৃত, তাই noun।
+   explanation: **Correct answer: (খ) noun.** In this sentence *elders* means "people who are older than us", and it is the object of the preposition *for*, so it works as a **noun**.
+
+   A **noun** is a word that names a person, place, thing or idea. The word *elder* can be an adjective (*my elder brother*), but here it has the plural ending *-s* and comes after the possessive *their*. Only nouns take a plural *-s* and stand after *their* like this. The phrase *respect for their elders* means respect for older people, so *elders* names people.
+
+   **Why the other options are wrong:**
+
+   - **(ক) verb** — *elders* shows no action; the verb of the sentence is *have*.
+   - **(গ) pronoun** — a pronoun stands in place of a noun (*he, they, them*); *elders* is a naming word itself.
+   - **(ঘ) adjective** — an adjective describes a noun (*elder sister*); here there is no noun after *elders* for it to describe.
+
+   **Remember for the exam:**
+
+   - *elder* (adj.) is used only before a noun and only for family members: *my elder son*. It is never used with *than*.
+   - *older* (adj.) is the normal comparative: *He is older than me.*
+   - *elders* (noun) = older people or senior members of a group: *the village elders*.
+   - *eldest / oldest* are the superlatives: *my eldest daughter*.
+   - The same word can be different parts of speech — always check its job in the sentence.
 
 2. **Depression is often hereditary. Here, the underlined word is a/an ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) noun  
@@ -1016,8 +3021,22 @@
     গ) adjective  
     ঘ) verb
 
-    answer: গ — adjective  
-    explanation: বাক্যটিতে `hereditary` শব্দটি linking verb `is`-এর পরে বসে subject `Depression`-কে বিশেষায়িত করছে, তাই এটি একটি `adjective`। (দ্রষ্টব্য: মূল প্রশ্নে underline চিহ্ন না থাকলেও প্রচলিত BCS/PSC প্রশ্নে `hereditary` শব্দটিই underlined থাকে; আর `often` হলো adverb)।
+   answer: গ — adjective  
+   explanation: **Correct answer: (গ) adjective.** The underlined word is *hereditary*. It comes after the linking verb *is* and describes the subject *Depression*, so it is an **adjective**.
+
+   An **adjective** describes a noun or pronoun. It can stand before the noun (*a hereditary disease*) or after a **linking verb** such as *be, seem, become, look* (*Depression is hereditary*). An adjective in the second position is called a **predicative adjective**. *Hereditary* means "passed from parents to children through genes".
+
+   **Why the other options are wrong:**
+
+   - **(ক) noun** — *hereditary* does not name a thing here; the noun is *Depression*. (The noun forms are *heredity* and *heritage*.)
+   - **(খ) adverb** — an adverb modifies a verb, adjective or another adverb. In this sentence the adverb is *often*, which modifies *hereditary*.
+   - **(ঘ) verb** — the verb is *is*; *hereditary* shows no action.
+
+   **Remember for the exam:**
+
+   - Common adjective endings: *-ary* (hereditary, ordinary), *-ous* (famous), *-ful* (useful), *-ive* (active), *-able/-ible* (capable), *-al* (natural), *-ic* (basic).
+   - After *be, seem, become, look, feel, sound, taste* we use an **adjective**, not an adverb: *She looks happy* (not *happily*).
+   - Word family: *heredity* (noun), *hereditary* (adjective), *inherit* (verb), *inheritance* (noun).
 
 3. **Karim is a rather disagreeable man. Here, the underlined word is a/an ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) noun  
@@ -1025,8 +3044,29 @@
     গ) adjective  
     ঘ) adverb
 
-    answer: ঘ — adverb  
-    explanation: প্রচলিত PSC/BCS প্রশ্নে `rather` শব্দটি underlined থাকে; এখানে `rather` একটি `adverb` যা `disagreeable` (adjective)-কে modify করছে। (আর `disagreeable` হলো adjective)।
+   answer: ঘ — adverb  
+   explanation: **Correct answer: (ঘ) adverb.** The underlined word in this exam question is *rather*. It modifies the adjective *disagreeable* and tells us "to what degree", so it is an **adverb of degree**.
+
+   An **adverb** modifies a verb, an adjective or another adverb. Words like *rather, very, quite, fairly, too, extremely* go in front of an adjective to make its meaning stronger or weaker. These are called **adverbs of degree**. In *a rather disagreeable man*, *rather* means "fairly / somewhat", and it describes how disagreeable the man is.
+
+   Note: the printed question does not show the underline. If the underlined word were *disagreeable*, the answer would be **adjective**, because it describes the noun *man*. The given key (adverb) fits *rather*.
+
+   **Why the other options are wrong:**
+
+   - **(ক) noun** — *rather* does not name anything; the noun is *man*.
+   - **(খ) verb** — the verb of the sentence is *is*.
+   - **(গ) adjective** — an adjective describes a noun; *rather* does not describe *man* directly, it describes *disagreeable*.
+
+   **Remember for the exam:**
+
+   | Word | Usual job | Example |
+   |---|---|---|
+   | very, quite, rather, fairly, too | adverb of degree (before adj/adv) | a *rather* long day |
+   | disagreeable, pleasant, kind | adjective | a *disagreeable* man |
+   | rather than | conjunction-like phrase | tea *rather than* coffee |
+   | would rather | prefer | I *would rather* stay home. |
+
+   - *fairly* is used with positive ideas, *rather* often with negative or surprising ones: *fairly good*, *rather bad*.
 
 4. **Fill in the blank with the correct pronoun: Between you and ___, I don't think he is the right person for the job.** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 812]*  
    (a) I  
@@ -1035,7 +3075,31 @@
    (d) myself
 
    answer: b — me  
-   explanation: “Between” is a preposition, and a pronoun after a preposition must be in the objective case — so it is “between you and me”. “I” is subjective and “myself” is reflexive, so neither fits here.
+   explanation: **Correct answer: (b) me.** *Between* is a **preposition**, and a pronoun that follows a preposition must be in the **objective case**, so the correct phrase is *between you and **me***.
+
+   English personal pronouns change form by their job in the sentence:
+
+   - **Subjective case** (doer of the action): *I, we, he, she, they*
+   - **Objective case** (receiver, or after a preposition): *me, us, him, her, them*
+
+   Both *you* and the second pronoun are objects of *between*, so the second one must be *me*. A quick test: replace the pair with one pronoun — *between us* is right, *between we* is wrong, so *between you and me* is right.
+
+   **Why the other options are wrong:**
+
+   - **(a) I** — subjective case; *between you and I* is a common mistake (hypercorrection) and is wrong in standard English.
+   - **(c) mine** — possessive pronoun (= "my thing"); it does not fit the meaning.
+   - **(d) myself** — reflexive pronoun; it is used only when the subject *I* is also the object (*I hurt myself*).
+
+   **Remember for the exam:**
+
+   | Case | Pronouns | Example |
+   |---|---|---|
+   | Subjective | I, we, he, she, they | *He and I* went home. |
+   | Objective | me, us, him, her, them | He invited *him and me*. |
+   | Possessive | mine, ours, his, hers, theirs | The book is *mine*. |
+   | Reflexive | myself, ourselves, himself | I did it *myself*. |
+
+   - After *than / as* in formal grammar: *He is taller than I (am)*. After *let*: *Let him and me go.*
 
 5. **The word 'Friendly' is-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
    ক. adverb
@@ -1044,7 +3108,21 @@
    ঘ. Verb
 
    answer: খ — adjective  
-   explanation: Though it ends in '-ly', 'friendly' modifies nouns (e.g., 'a friendly person') and is therefore an adjective.
+   explanation: **Correct answer: (খ) adjective.** Although *friendly* ends in *-ly*, it is formed from the noun *friend* + *-ly*, and it describes nouns (*a friendly person*), so it is an **adjective**.
+
+   Many adverbs are made by adding *-ly* to an adjective (*quick → quickly*). But when *-ly* is added to a **noun**, the result is usually an adjective: *friend → friendly, love → lovely, cost → costly, man → manly*. These words describe a person or thing: *She is friendly. He has a friendly smile.* Modern English does not use *friendly* as an adverb; to describe an action we say *in a friendly way* (*He spoke to me in a friendly way*), not *He spoke friendly*.
+
+   **Why the other options are wrong:**
+
+   - **(ক) adverb** — the *-ly* ending is a trap; *friendly* does not modify verbs in modern use (an adverb sense exists only in old texts).
+   - **(গ) noun** — the noun is *friend* or *friendship*.
+   - **(ঘ) Verb** — the related verb is *befriend*.
+
+   **Remember for the exam:**
+
+   - *-ly* adjectives (noun + ly): *friendly, lovely, lonely, costly, likely, lively, manly, motherly, cowardly, silly, ugly, elderly*.
+   - *-ly* words that are both adjective and adverb: *daily, weekly, early, fast, hard* — *a daily paper / it comes daily*.
+   - For an adverb meaning, use a phrase: *in a friendly manner*, *in a lively way*.
 
 6. **A clause must have.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. A subject  
@@ -1053,7 +3131,27 @@
    ঘ. Subject & verb
 
    answer: গ — Subject & predicate  
-   explanation: A clause is a group of words containing a subject and a predicate (a finite verb with its complements).
+   explanation: **Correct answer: (গ) Subject & predicate.** A **clause** is a group of words that has a **subject** (who or what the sentence is about) and a **predicate** (what is said about the subject, built around a finite verb).
+
+   Every clause answers two questions: *who/what?* (subject) and *what about it?* (predicate). The **predicate** contains the verb plus everything that completes it — objects, complements and modifiers. For example, in *[The boy] [kicked the ball]*, *The boy* is the subject and *kicked the ball* is the predicate.
+
+   Many modern dictionaries say the same thing in shorter words: a clause contains *a subject and a verb*. Since the verb is the heart of the predicate, option (ঘ) means almost the same. The exam key follows the traditional wording, *subject and predicate*.
+
+   **Why the other options are wrong:**
+
+   - **(ক) A subject** — a subject alone cannot make a clause; it needs something said about it.
+   - **(খ) A verb** — a verb alone (without its subject, stated or understood) is not a full clause in traditional grammar.
+   - **(ঘ) Subject & verb** — very close and often accepted, but the predicate is the fuller, traditional term.
+
+   **Remember for the exam:**
+
+   | Term | Has subject + finite verb? | Example |
+   |---|---|---|
+   | Phrase | No | *in the morning* |
+   | Independent clause | Yes, stands alone | *She left early.* |
+   | Dependent clause | Yes, but needs a main clause | *because she was tired* |
+   | Simple sentence | one independent clause | *He sings.* |
+   | Complex sentence | independent + dependent clause | *He sings when he is happy.* |
 
 7. **It makes me nostalgic. Here nostalgic is a/an-** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) Verb  
@@ -1063,7 +3161,21 @@
    **উত্তর: গ**
 
    answer: গ — Adjective  
-   explanation: "Nostalgic" describes the state the object is put into, so it works as an adjective complement.
+   explanation: **Correct answer: (গ) Adjective.** *Nostalgic* describes the state that *me* is put into, so it is an **adjective** working as an **object complement**.
+
+   An **adjective** describes a noun or pronoun. *Nostalgic* means "feeling a sad but pleasant longing for the past". In *It makes me nostalgic*, the verb *make* has an object (*me*) and then a word that tells us what the object becomes. That word is called an **object complement**, and here it is an adjective: *me* becomes nostalgic.
+
+   **Why the other options are wrong:**
+
+   - **(ক) Verb** — the verb in the sentence is *makes*; *nostalgic* shows no action.
+   - **(খ) Noun** — the noun form is *nostalgia*.
+   - **(ঘ) Adverb** — an adverb would modify the verb (*nostalgically*); here the word describes *me*.
+
+   **Remember for the exam:**
+
+   - Verbs that take *object + adjective*: *make, keep, find, consider, call, leave, paint* — *The news made her happy. Keep the room clean.*
+   - Common adjective endings: *-ic* (nostalgic, basic), *-ous*, *-ful*, *-ive*, *-able*, *-al*.
+   - Word family: *nostalgia* (noun), *nostalgic* (adjective), *nostalgically* (adverb).
 
 8. **‘Look before you leap.’ Here, before ‘ is used as a/an —** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) adverb  
@@ -1072,7 +3184,30 @@
    (ঘ) interjection
 
    answer: গ — conjunction  
-   explanation: Here "before" joins two clauses ("look" and "you leap"), so it works as a conjunction.
+   explanation: **Correct answer: (গ) conjunction.** In *Look before you leap*, the word *before* joins two clauses — *Look* and *you leap* — so it works as a **conjunction**.
+
+   A **conjunction** joins words, phrases or clauses. A **clause** is a group of words with its own subject and verb. After *before* we have *you leap*, which has a subject (*you*) and a verb (*leap*), so *before* is linking two clauses and is a **subordinating conjunction** of time.
+
+   The same word *before* can do three jobs, depending on what follows it:
+
+   - Followed by a **clause** → conjunction: *Look before **you leap**.*
+   - Followed by a **noun/pronoun** → preposition: *He came before **noon**.*
+   - Followed by **nothing** → adverb: *I have seen him before.*
+
+   **Why the other options are wrong:**
+
+   - **(ক) adverb** — *before* is an adverb only when it stands alone without an object.
+   - **(খ) preposition** — a preposition takes a noun or pronoun, not a full clause.
+   - **(ঘ) interjection** — an interjection shows sudden feeling (*Oh! Alas!*).
+
+   **Remember for the exam:**
+
+   | Word | + clause | + noun | alone |
+   |---|---|---|---|
+   | before | conjunction | preposition | adverb |
+   | after | conjunction | preposition | adverb |
+   | since | conjunction | preposition | adverb |
+   | till / until | conjunction | preposition | — |
 
 9. **‘The door opened automatically.’ The verb in this sentence is –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) transitive  
@@ -1081,7 +3216,28 @@
    (ঘ) modal
 
    answer: খ — intransitive  
-   explanation: "Opened" has no object in this sentence, so the verb is intransitive.
+   explanation: **Correct answer: (খ) intransitive.** In *The door opened automatically*, the verb *opened* has **no object** — nothing receives the action — so it is **intransitive**.
+
+   A **transitive** verb needs an object to complete its meaning (*She opened **the door***). An **intransitive** verb does not take an object (*The door opened*). Some verbs, like *open, break, close, sink, change*, can be used both ways; these are called **ambitransitive** (or ergative) verbs. Here *automatically* is an adverb, not an object, so the verb is intransitive in this sentence.
+
+   **Why the other options are wrong:**
+
+   - **(ক) transitive** — there is no object answering *opened what?*
+   - **(গ) linking** — a linking verb (*be, seem, become*) connects the subject to a complement; *opened* shows a real action.
+   - **(ঘ) modal** — modals are helping verbs like *can, may, must, should*.
+
+   **Remember for the exam:**
+
+   | Sentence | Verb type |
+   |---|---|
+   | She **opened** the door. | transitive (object: the door) |
+   | The door **opened**. | intransitive |
+   | The glass **broke**. / He **broke** the glass. | same verb, intransitive / transitive |
+   | She **seems** tired. | linking |
+   | You **must** go. | modal (helping) |
+
+   - Test: ask *what?* or *whom?* after the verb. An answer = transitive; no answer = intransitive.
+   - Only transitive verbs can be put into the passive voice.
 
 10. **'Do you enjoy teaching?' Here 'teaching' is a/an-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) gerund  
@@ -1090,7 +3246,27 @@
    (ঘ) participle
 
    answer: ক — gerund  
-   explanation: "Teaching" is the object of "enjoy", so it is a verbal noun — a gerund.
+   explanation: **Correct answer: (ক) gerund.** In *Do you enjoy teaching?*, *teaching* is the **object** of the verb *enjoy*, so it is an *-ing* form used as a noun — a **gerund**.
+
+   A **gerund** is the *-ing* form of a verb that does the job of a noun. It can be a subject (*Teaching is fun*), an object (*I enjoy teaching*) or the object of a preposition (*good at teaching*). The verb *enjoy* is always followed by a gerund, never a *to*-infinitive (*enjoy to teach* is wrong).
+
+   **Why the other options are wrong:**
+
+   - **(খ) adjective** — *teaching* does not describe a noun here.
+   - **(গ) infinitive** — an infinitive is *to + base verb* (*to teach*).
+   - **(ঘ) participle** — a present participle is also an *-ing* form, but it works like an adjective (*a teaching assistant*) or as part of a continuous tense (*He is teaching*).
+
+   **Remember for the exam:**
+
+   | Sentence | -ing word is | Why |
+   |---|---|---|
+   | **Swimming** is good exercise. | gerund | subject (noun job) |
+   | I enjoy **reading**. | gerund | object |
+   | He is fond of **singing**. | gerund | object of preposition |
+   | The **running** water is cold. | participle | describes a noun |
+   | She is **writing** a letter. | participle | continuous tense |
+
+   - Verbs followed by a gerund: *enjoy, mind, avoid, finish, deny, admit, consider, suggest, practise*.
 
 11. **Survival is a/an ______.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) noun  
@@ -1099,7 +3275,30 @@
    (ঘ) adverb
 
    answer: ক — noun  
-   explanation: "Survival" names a thing or state, so it is a noun; the verb form is "survive".
+   explanation: **Correct answer: (ক) noun.** *Survival* names a state or an act — "the act of staying alive" — so it is a **noun**. It is built from the verb *survive* + the noun-making suffix *-al*.
+
+   A **noun** names a person, place, thing, idea or state. Adding the suffix *-al* to some verbs turns them into nouns: *survive → survival, arrive → arrival, approve → approval, refuse → refusal, deny → denial*. For example: *The survival of the patient was a miracle.*
+
+   **Why the other options are wrong:**
+
+   - **(খ) verb** — the verb is *survive*.
+   - **(গ) adjective** — there is no adjective in *-al* from *survive*; the related describing words are *surviving* or *survivable*.
+   - **(ঘ) adverb** — no adverb form is used here.
+
+   **Remember for the exam:**
+
+   | Verb | Noun with -al |
+   |---|---|
+   | survive | survival |
+   | arrive | arrival |
+   | approve | approval |
+   | refuse | refusal |
+   | propose | proposal |
+   | deny | denial |
+   | remove | removal |
+
+   - Careful: *-al* also makes **adjectives** from nouns (*nation → national, nature → natural*). Check whether the root is a verb or a noun.
+   - Other noun suffixes: *-tion, -ment, -ness, -ity, -ance/-ence, -ship, -hood*.
 
 12. **We are waiting for the bus The underlined part is ______.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
    a) A noun phrase  
@@ -1108,7 +3307,30 @@
    d) A verb phrase
 
    answer: c — A prepositional phrase  
-   explanation: "For the bus" begins with the preposition "for" and ends with its object, so it is a prepositional phrase.
+   explanation: **Correct answer: (c) A prepositional phrase.** The underlined part *for the bus* starts with the **preposition** *for* and ends with its object *the bus*, so it is a **prepositional phrase**.
+
+   A **phrase** is a group of words without its own subject and verb. A **prepositional phrase** = preposition + its object (a noun, pronoun or gerund) + any modifiers. In *We are waiting for the bus*, *for* is the preposition and *the bus* is its object. (The printed question does not show the underline; the exam version underlines *for the bus*.)
+
+   **Why the other options are wrong:**
+
+   - **(a) A noun phrase** — a noun phrase is headed by a noun (*the bus* alone); the underlined part is headed by *for*.
+   - **(b) An infinitive phrase** — an infinitive phrase begins with *to + base verb* (*to catch the bus*).
+   - **(d) A verb phrase** — a verb phrase is headed by a verb (*are waiting*).
+
+   **Remember for the exam:**
+
+   | Phrase type | Starts with / headed by | Example |
+   |---|---|---|
+   | Noun phrase | noun | *the old red bus* |
+   | Verb phrase | verb (+ helpers) | *are waiting* |
+   | Prepositional phrase | preposition + object | *for the bus, in the room* |
+   | Infinitive phrase | to + base verb | *to catch the bus* |
+   | Gerund phrase | -ing (noun job) | *catching the bus is hard* |
+   | Participial phrase | -ing/-ed (adjective job) | *the man waiting outside* |
+   | Adjective phrase | adjective | *very tired* |
+   | Adverb phrase | adverb | *very quickly* |
+
+   - A prepositional phrase can work as an adjective (*the man **in black***) or as an adverb (*He sat **on the chair***).
 
 13. **The warning of the authority falls on deaf ears. Here warning does the function of-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) adverb  
@@ -1117,7 +3339,25 @@
    (d) noun
 
    answer: d — noun  
-   explanation: "The warning" is the subject of the verb "falls", so it works as a noun.
+   explanation: **Correct answer: (d) noun.** In the sentence, "the warning" is the subject of the verb "falls", and a subject is always a noun or a word doing a noun's job.
+
+   To find the part of speech of a word, look at the *work* it does in the sentence, not at its spelling. "Warning" ends in *-ing*, but here it has the article "the" before it, the preposition phrase "of the authority" after it, and it is the doer of "falls". Only a noun can take an article and act as a subject like this. (A noun that comes from a verb and ends in *-ing* is often called a *verbal noun*.)
+
+   Why the other options are wrong:
+   - **(a) adverb** – an adverb tells how, when or where an action happens; "warning" does not modify any verb here.
+   - **(b) adjective** – an adjective describes a noun ("a warning sign"); here "warning" is not describing anything.
+   - **(c) verb** – the verb of this sentence is "falls"; "warning" has no tense of its own.
+
+   **Remember for the exam**
+   - "Fall on deaf ears" = to be ignored; nobody listens.
+   - One *-ing* word can play many roles:
+
+   | Sentence | -ing word works as |
+   |---|---|
+   | *The warning* was ignored. | noun (verbal noun / subject) |
+   | He kept *warning* us. | gerund (object of "kept") |
+   | A *warning* light flashed. | adjective |
+   | He is *warning* us. | part of the verb (continuous tense) |
 
 14. **Education is enlightening. Here 'enlightening' is:** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) A gerund  
@@ -1126,7 +3366,19 @@
    (d) A finite verb
 
    answer: b — A participle  
-   explanation: "Enlightening" describes what education is like, working as a present participle used adjectivally after the linking verb.
+   explanation: **Correct answer: (b) A participle.** "Enlightening" comes after the linking verb "is" and describes the subject "education", so it is a present participle working like an adjective.
+
+   A *participle* is a verb form (*-ing* or *-ed/-en*) that does the job of an adjective. A *gerund* is the same *-ing* form doing the job of a noun. The easy test: after a linking verb such as *is, seems, looks*, an *-ing* word that tells us what the subject is **like** is a participle (adjective). We can even add "very": "Education is very enlightening." You cannot put "very" before a gerund.
+
+   Why the other options are wrong:
+   - **(a) A gerund** – a gerund names an activity: "*Enlightening* people is a teacher's duty." Here "enlightening" names no activity; it describes education.
+   - **(c) An infinitive** – an infinitive is "to + verb" (to enlighten).
+   - **(d) A finite verb** – the finite verb of the sentence is "is", which shows tense and agrees with the subject.
+
+   **Remember for the exam**
+   - Participle = verb + adjective. Gerund = verb + noun. Infinitive = to + verb.
+   - "The film is *boring*" (participle) vs "*Boring* holes is hard work" (gerund).
+   - Note: modern grammars (Cambridge Grammar) call every *-ing* form a "gerund-participle", but exam keys follow the traditional split above.
 
 15. **Please come in. Here 'in' is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
    (a) Preposition  
@@ -1135,7 +3387,23 @@
    (d) None of above
 
    answer: b — Adverb  
-   explanation: "In" here modifies the verb "come" and has no object, so it works as an adverb.
+   explanation: **Correct answer: (b) Adverb.** In "Please come in", the word "in" has no noun or pronoun after it. It only tells us *where* to come, so it modifies the verb "come" and works as an adverb.
+
+   A word like *in, on, up, out, down* can be a **preposition** or an **adverb**. The test is simple:
+   - If it has an **object** (a noun or pronoun after it), it is a preposition: "Come *in the room*."
+   - If it stands **alone** and adds meaning to the verb, it is an adverb: "Come *in*."
+
+   Because "in" here has no object, it cannot be a preposition. Modern grammars call this word a *particle* of the phrasal verb "come in", but traditional grammar (used in our exams) calls it an adverb.
+
+   Why the other options are wrong:
+   - **(a) Preposition** – a preposition must govern an object; "in" has none here.
+   - **(c) Verb** – the verb is "come"; "in" shows no action.
+   - **(d) None of above** – wrong, because "adverb" fits.
+
+   **Remember for the exam**
+   - "He is *in*." / "Get *out*." / "Sit *down*." → adverbs (no object).
+   - "He is *in the house*." / "Get *out of the car*." → prepositions (have objects).
+   - Same idea for "up": "Stand *up*" (adverb) vs "Climb *up the tree*" (preposition).
 
 16. **The word “beautiful” is ________?** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
    a) a noun  
@@ -1144,7 +3412,25 @@
    d) an adjective
 
    answer: d — an adjective  
-   explanation: "Beautiful" describes a noun, so it is an adjective; the noun form is "beauty".
+   explanation: **Correct answer: (d) an adjective.** "Beautiful" describes a noun – a beautiful girl, a beautiful place – so it is an adjective.
+
+   An *adjective* is a word that tells us what kind of person or thing a noun is. The suffix *-ful* ("full of") is a common adjective ending: *beautiful, careful, helpful, useful*. "Beautiful" is formed from the noun "beauty" + *-ful*.
+
+   Why the other options are wrong:
+   - **(a) a noun** – the noun form is "beauty".
+   - **(b), (c) a verb** – the verb form is "beautify" (to make beautiful). Both options say the same thing; the paper printed "a verb" twice.
+
+   **Remember for the exam**
+
+   | Noun | Verb | Adjective | Adverb |
+   |---|---|---|---|
+   | beauty | beautify | beautiful | beautifully |
+   | strength | strengthen | strong | strongly |
+   | width | widen | wide | widely |
+   | success | succeed | successful | successfully |
+
+   - Common adjective endings: *-ful, -less, -ous, -ive, -able, -al* (careless, famous, active, capable, natural).
+   - Common adverb ending: *-ly* (but "friendly", "lovely" are adjectives).
 
 17. **Girl কোন ধরনের noun?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) Collective Noun  
@@ -1153,7 +3439,26 @@
    d) Abstract Noun
 
    answer: c — Common Noun  
-   explanation: "Girl" names any member of a class rather than one particular person, so it is a common noun.
+   explanation: **Correct answer: (c) Common Noun.** "Girl" is a general name that can be used for *any* girl, not for one particular person, so it is a common noun.
+
+   A *common noun* names a whole class of people, animals, places or things: girl, boy, city, river, book. A *proper noun* names one particular person, place or thing and always starts with a capital letter: Rina, Dhaka, the Padma.
+
+   Why the other options are wrong:
+   - **(a) Collective Noun** – a collective noun names a group taken as one unit (team, class, army, flock). "Girl" is one person.
+   - **(b) Proper Noun** – "girl" is not the name of a particular girl; "Rina" would be proper.
+   - **(d) Abstract Noun** – an abstract noun names a quality or idea you cannot touch (girlhood, kindness). A girl is a real, visible person.
+
+   **Remember for the exam**
+
+   | Kind of noun | Meaning | Examples |
+   |---|---|---|
+   | Proper | one particular name | Karim, Bangladesh, Meghna |
+   | Common | any member of a class | girl, river, city, book |
+   | Collective | a group as one unit | team, jury, herd, committee |
+   | Material | a substance/material | gold, water, cotton, rice |
+   | Abstract | quality, state, idea | kindness, honesty, childhood |
+
+   - Tip: an abstract noun is often made from a common noun: girl → girlhood, child → childhood, friend → friendship.
 
 18. **What type of noun is 'Kindness'?** *[BREB Assistant Enforcement Coordinator 2021 compact it 142 (ET: N/A)]*  
    ক. Abstract  
@@ -1162,7 +3467,28 @@
    ঘ. Material
 
    answer: ক — Abstract  
-   explanation: Kindness names a quality that cannot be touched, so it is an abstract noun.
+   explanation: **Correct answer: (ক) Abstract.** "Kindness" names a quality of a person. You cannot see, touch or count it, so it is an abstract noun.
+
+   An *abstract noun* is the name of a quality, feeling, state or idea – something that exists only in the mind: honesty, love, courage, freedom, kindness. Many abstract nouns are made by adding a suffix to an adjective: kind + *-ness* = kindness.
+
+   Why the other options are wrong:
+   - **(খ) Proper** – a proper noun is the name of one particular person or place (Hasan, Sylhet).
+   - **(গ) Common** – a common noun names a class of concrete things (man, table, river).
+   - **(ঘ) Material** – a material noun names a substance that things are made of (gold, iron, wood, water).
+
+   **Remember for the exam**
+   - Common suffixes that make abstract nouns:
+
+   | Suffix | Example |
+   |---|---|
+   | -ness | kind → kindness, dark → darkness |
+   | -hood | child → childhood |
+   | -ship | friend → friendship |
+   | -ty / -ity | honest → honesty, able → ability |
+   | -dom | free → freedom, wise → wisdom |
+   | -th | true → truth, strong → strength |
+
+   - Abstract nouns are usually uncountable: we say "much kindness", not "many kindnesses".
 
 19. **A barking dog seldom bites. In the sentence, 'barking' is ________** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (a) a gerund  
@@ -1171,7 +3497,19 @@
    (d) an adjective
 
    answer: d — an adjective  
-   explanation: "Barking" describes the noun "dog", so the participle is doing an adjective's work.
+   explanation: **Correct answer: (d) an adjective.** "Barking" stands before the noun "dog" and tells us what kind of dog it is, so it does the work of an adjective (it is a present participle used as an adjective).
+
+   A *present participle* is the *-ing* form of a verb. When it comes before a noun and describes it, it acts like an adjective: a *running* horse, a *sleeping* baby, a *barking* dog. The proverb "A barking dog seldom bites" means that people who make loud threats rarely act on them.
+
+   Why the other options are wrong:
+   - **(a) a gerund** – a gerund is an *-ing* word used as a noun: "*Barking* is natural for dogs." Here "barking" is not a noun; it describes "dog".
+   - **(b) an adverb** – an adverb modifies a verb, adjective or another adverb. "Seldom" is the adverb in this sentence.
+   - **(c) a verb** – the finite verb of the sentence is "bites".
+
+   **Remember for the exam**
+   - Easy test: if you can replace the *-ing* word with an ordinary adjective (a *noisy* dog), it is a participle used as an adjective.
+   - Gerund before a noun shows purpose, not description: a *walking* stick = a stick for walking (gerund); a *walking* man = a man who is walking (participle).
+   - Participle forms: present (*breaking*), past (*broken*), perfect (*having broken*).
 
 20. **Choose the verb phrase:** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (a) Ought to obey  
@@ -1180,7 +3518,24 @@
    (d) With black eyes.
 
    answer: a — Ought to obey  
-   explanation: A verb phrase is a main verb with its auxiliaries — here the modal "ought to" plus "obey".
+   explanation: **Correct answer: (a) Ought to obey.** A verb phrase is a group of words that works as one verb: one or more helping verbs plus a main verb. "Ought to" is a helping (modal) verb and "obey" is the main verb, so together they form a verb phrase.
+
+   A *phrase* is a group of words without its own subject-and-verb pair. We name a phrase by the job it does. A *verb phrase* does the job of a verb: "has been working", "should go", "ought to obey". "Ought to" is called a *semi-modal*: like a modal it never changes for person (he ought to, they ought to), but unlike most modals it takes "to".
+
+   Why the other options are wrong:
+   - **(b) what a pity** – an exclamatory phrase (an interjection), expressing a feeling.
+   - **(c) at the point of** – a phrase-preposition (a group of words that works like one preposition): "at the point of death".
+   - **(d) With black eyes** – an adjective phrase: "a girl with black eyes" describes the noun "girl".
+
+   **Remember for the exam**
+
+   | Phrase | Works as | Example |
+   |---|---|---|
+   | Noun phrase | noun | *To tell lies* is a sin. |
+   | Adjective phrase | adjective | a man *of great wealth* |
+   | Adverb phrase | adverb | He ran *at full speed*. |
+   | Verb phrase | verb | You *ought to obey* your parents. |
+   | Prepositional phrase | preposition | *in front of*, *on account of* |
 
 21. **Fill in the blank with the right option: River is a/an ________ noun.** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (a) Proper  
@@ -1189,7 +3544,22 @@
    (d) common
 
    answer: d — common  
-   explanation: "River" names any member of a class of things, so it is a common noun.
+   explanation: **Correct answer: (d) common.** The word "river" can be used for any river in the world, so it is a common noun.
+
+   A *common noun* is a general name shared by every member of a group. "River" is common; the name of one particular river – the Padma, the Jamuna, the Nile – is a *proper noun* and starts with a capital letter.
+
+   Why the other options are wrong:
+   - **(a) Proper** – "river" is not the name of one particular river.
+   - **(b) abstract** – an abstract noun names a quality or idea you cannot touch (beauty, honesty). A river is a real, physical thing.
+   - **(c) collective** – a collective noun names a group seen as one unit (team, crowd, fleet). A river is a single thing, not a group.
+
+   **Remember for the exam**
+   - Common: river, mountain, city, country, girl, book.
+   - Proper: the Padma, the Himalayas, Dhaka, Bangladesh, Rina.
+   - Collective: class, team, army, herd, bunch, fleet.
+   - Abstract: kindness, freedom, childhood, wisdom.
+   - Material: gold, water, wood, cotton.
+   - A proper noun can become common when used for a type: "He is *the Newton* of our class" (Newton = a great scientist).
 
 22. **I’ve got a week to finish this, ________ is just about long enough** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) what  
@@ -1198,7 +3568,19 @@
    (d) who
 
    answer: b — which  
-   explanation: A non-defining relative clause referring back to the whole idea takes "which" after the comma.
+   explanation: **Correct answer: (b) which.** After the comma, the blank must refer back to the whole idea "I've got a week to finish this". A relative pronoun that refers to a whole previous clause is "which".
+
+   A *relative pronoun* (who, whom, whose, which, that) joins a clause to a word or idea that came before it. When "which" comes after a comma and points to the **whole** previous clause, the clause is called a *sentential relative clause*. Here "which" means "having a week", and the sentence says that one week is just long enough.
+
+   Why the other options are wrong:
+   - **(a) what** – "what" means "the thing that"; it cannot refer back to something already said. "*What* is just about long enough" makes no sense after a comma.
+   - **(c) whether** – "whether" is a conjunction that introduces a choice or doubt ("I don't know whether ..."); it cannot be the subject of "is".
+   - **(d) who** – "who" is used only for people.
+
+   **Remember for the exam**
+   - who = people (subject); whom = people (object); whose = possession; which = things/animals or a whole idea; that = people or things, only in defining clauses.
+   - "That" never comes after a comma: "He passed, *which* surprised us" (not "*that* surprised us").
+   - More examples: "She was late, *which* annoyed the boss." "He failed, *which* was expected."
 
 23. **They while their evenings with books and games. Here while is-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) Noun  
@@ -1207,7 +3589,25 @@
    (d) Adverb
 
    answer: b — Verb  
-   explanation: "While" here means to pass the time away, so it is being used as a verb.
+   explanation: **Correct answer: (b) Verb.** Here "while" is the action of the subject "they": they *spend* their evenings pleasantly with books and games. So "while" is a verb.
+
+   Most of the time "while" is a conjunction ("I read *while* she slept") or a noun ("wait *a while*"). But it also has a rare verb use, almost always in the phrase "**while away** (the time)", which means to spend time in a relaxed, pleasant way. Dictionaries note that this is the only living use of "while" as a verb. In the sentence, "while" comes right after the subject "they" and takes the object "their evenings", exactly like a verb.
+
+   Why the other options are wrong:
+   - **(a) Noun** – as a noun, "while" means a period of time ("for a while"); it would not have a subject before it.
+   - **(c) Adjective** – it does not describe any noun.
+   - **(d) Adverb** – it does not modify another verb; it *is* the verb.
+
+   **Remember for the exam**
+
+   | Use | Example | Part of speech |
+   |---|---|---|
+   | a period of time | Wait *a while*. | noun |
+   | during the time that | He came *while* I was eating. | conjunction |
+   | but / whereas | I like tea, *while* she likes coffee. | conjunction |
+   | spend time pleasantly | They *while* away the hours. | verb |
+
+   - Do not confuse it with "wile" (a trick); "wile away" is a less common spelling of the same idiom.
 
 24. **People who pay their debts are trusted. Here who pay their debts is** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) Phrase  
@@ -1216,7 +3616,24 @@
    (d) Gerund
 
    answer: b — Clause  
-   explanation: "Who pay their debts" has its own subject and verb, so it is a relative clause.
+   explanation: **Correct answer: (b) Clause.** "Who pay their debts" has its own subject ("who") and its own finite verb ("pay"), so it is a clause, not a phrase.
+
+   A *clause* is a group of words that has a subject and a finite verb. A *phrase* is a group of words with **no** subject-verb pair. "Who pay their debts" is a *relative (adjective) clause*: it begins with the relative pronoun "who" and describes the noun "people" – which people? the ones who pay their debts. The main clause is "People are trusted".
+
+   Why the other options are wrong:
+   - **(a) Phrase** – a phrase has no finite verb; this group has "pay".
+   - **(c) Idioms** – an idiom is a fixed expression whose meaning differs from its words (e.g. "a piece of cake"). Nothing here is idiomatic.
+   - **(d) Gerund** – a gerund is a single *-ing* verb used as a noun; there is no *-ing* word here.
+
+   **Remember for the exam**
+
+   | Kind of clause | Job | Example |
+   |---|---|---|
+   | Noun clause | works as a noun | I know *that he is honest*. |
+   | Adjective (relative) clause | describes a noun | People *who pay their debts* are trusted. |
+   | Adverb clause | tells when/why/how | I left *because it was late*. |
+
+   - Phrase vs clause: "*in the morning*" (phrase) vs "*when the morning came*" (clause).
 
 ### Idioms, Phrasal Verbs & Vocabulary Usage (23)
 
@@ -1227,8 +3644,21 @@
    (ঘ) A bird fly in sky  
    **উত্তর: খ**
 
-   answer: খ — The bird flies in the sky  
-   explanation: "The bird" is the generic singular and the third person singular verb takes -s.
+   answer: খ — The bird flies in the sky.  
+   explanation: **Correct answer: (খ) The bird flies in the sky.** The subject "the bird" is third person singular, and in the present simple tense a third person singular subject takes a verb ending in *-s/-es*: "flies".
+
+   The Bengali sentence states a general truth about birds, so it is translated in the **present indefinite (simple present) tense**. With a singular subject (he, she, it, the bird), the verb takes *-s/-es*; *fly* becomes *flies* (consonant + y → *-ies*). "The bird" here is a *generic singular*: it means birds as a class, like "The cow is a useful animal." The most natural plural form, "Birds fly in the sky", is also correct but is not one of the options.
+
+   Why the other options are wrong:
+   - **(ক) Bird fly in the sky.** – a singular countable noun needs an article ("the/a"), and "fly" does not agree with a singular subject.
+   - **(গ) A bird fly in the sky.** – subject-verb agreement error: "a bird" needs "flies".
+   - **(ঘ) A bird fly in sky** – the same agreement error, and "the" is missing before "sky".
+
+   **Remember for the exam**
+   - Singular subject → verb + *s/es* in the simple present: he *goes*, she *watches*, the bird *flies*.
+   - Plural subject → base verb: birds *fly*, they *go*.
+   - Unique things take "the": *the sky, the sun, the moon, the earth*.
+   - Universal truths are always in the simple present: "The sun *rises* in the east."
 
 2. **The Showing ______** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
    (a) Off  
@@ -1238,7 +3668,25 @@
    **Ans: a**
 
    answer: a — Off  
-   explanation: "Showing off" means displaying one's abilities or possessions to impress others.
+   explanation: **Correct answer: (a) Off.** The phrasal verb is **"show off"**, so its *-ing* form is "showing off". It means trying to impress people by showing your skills, money or things in a way others find annoying.
+
+   A *phrasal verb* is a verb plus a small word (a *particle* such as off, up, on, in) that together have a new meaning. "Show off" can be used without an object ("Stop showing off!") or with one ("He showed off his new phone"). A person who does this is called a *show-off*.
+
+   The question as printed is incomplete, but "off" is the only option that forms a common, fixed phrase with "showing".
+
+   Why the other options are weaker:
+   - **(b) Up** – "show up" means to arrive or appear ("He showed up late"); it is a real phrasal verb, but it is not the well-known "showing ___" phrase the question targets.
+   - **(c) On** – "showing on" is not a standard phrasal verb.
+   - **(d) in** – "show in" means to lead a visitor into a room ("Show him in"); it does not mean to display.
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | show off | display abilities/things to impress |
+   | show up | arrive, appear |
+   | show in / show out | lead someone in / out |
+   | show around | give someone a tour |
 
 3. **Fill in the blank: ‘Smita was so sound asleep that it was most difficult to ______ her.’** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) rise  
@@ -1247,7 +3695,24 @@
    (ঘ) raise
 
    answer: গ — rouse  
-   explanation: "Rouse" means to wake someone from sleep; raise means to lift and rise means to get up oneself.
+   explanation: **Correct answer: (গ) rouse.** "Rouse" means to wake someone up, especially from a deep sleep. Smita was "sound asleep" (very deeply asleep), so it was difficult to *rouse* her.
+
+   The blank needs a **transitive** verb – a verb that takes an object – because "her" comes after it. And the meaning must be "wake". Only "rouse" fits both. Dictionaries such as Oxford Learner's and Britannica give "to wake somebody up, especially from deep sleep" as its first meaning. It can also mean to make someone excited or angry ("to rouse the crowd").
+
+   Why the other options are wrong:
+   - **(ক) rise** – intransitive: the subject itself goes up ("The sun rises"). It cannot take "her" as an object.
+   - **(খ) arise** – intransitive: a problem or situation appears ("A problem arose"). It also has no object.
+   - **(ঘ) raise** – transitive, but means to lift something up or bring up a child ("Raise your hand"), not to wake.
+
+   **Remember for the exam**
+
+   | Verb | Object? | Meaning | Forms |
+   |---|---|---|---|
+   | rise | no | go up / get up | rise, rose, risen |
+   | raise | yes | lift / increase / bring up | raise, raised, raised |
+   | arise | no | appear, happen | arise, arose, arisen |
+   | rouse | yes | wake up / excite | rouse, roused, roused |
+   | arouse | yes | cause a feeling (suspicion, interest) | arouse, aroused |
 
 4. **Rahima carry ______ his language.** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
    (a) Out  
@@ -1257,17 +3722,62 @@
    **Ans: d**
 
    answer: d — Away  
-   explanation: "Carried away" means to be swept along by emotion or excitement.
+   explanation: **Correct answer: (d) Away.** The phrasal verb **"carry away"**, usually in the passive form "be/get carried away", means to become so excited or emotional that you lose control of what you say or do. The question is printed in a broken form, but it clearly tests this phrase: someone was *carried away* by his language (his words moved her strongly).
+
+   Dictionaries such as Merriam-Webster describe "be carried away" as being so excited that one is no longer in control of one's behaviour. Collins notes it is usually used in the passive.
+
+   Why the other options are wrong:
+   - **(a) Out** – "carry out" means to perform or complete a task ("carry out an order"); it does not fit "his language".
+   - **(b) Down** – "carry down" only means to take something to a lower place.
+   - **(c) On** – "carry on" means to continue ("Carry on working").
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | carry away | excite strongly, make someone lose self-control |
+   | carry on | continue |
+   | carry out | perform, execute (a plan, order) |
+   | carry off | win (a prize); manage a hard task well |
+   | carry over | postpone to a later time |
 
 5. **The tiger fell ______ prey. **Ans: Upon**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
-   answer: Upon  
-   explanation: The idiom "fall upon" means to attack or pounce on something.
+   explanation: **Correct answer: Upon.** "Fall upon" (or "fall on") means to attack suddenly. "The tiger fell upon the prey" means the tiger jumped on the animal it was hunting and attacked it.
+
+   Dictionaries such as Britannica list "fall on/upon (someone)" as "to attack someone suddenly", and Dictionary.com gives the example "They fell on the guards and overpowered them". *Prey* means an animal that is hunted and killed by another animal for food. So the sentence describes a hunting attack, and "upon" is the preposition that gives this meaning.
+
+   Do not mix this up with the separate idiom **"fall (a) prey to"**, which means to become a victim of something: "The deer fell prey to the tiger." In that idiom, "prey" comes *before* "to", and the sentence would have a different shape.
+
+   **Remember for the exam**
+
+   | Expression | Meaning | Example |
+   |---|---|---|
+   | fall upon / fall on | attack suddenly | The wolves fell upon the sheep. |
+   | fall (a) prey to | become a victim of | He fell a prey to fraud. |
+   | fall back on | use as a reserve | She fell back on her savings. |
+   | fall out (with) | quarrel | The brothers fell out. |
+   | fall through | fail to happen | The plan fell through. |
 
 6. **Do not sit on a ______ chair. **Ans: broken**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
-   answer: broken  
-   explanation: The past participle "broken" is used as an adjective before the noun "chair".
+   explanation: **Correct answer: broken.** The blank sits between the article "a" and the noun "chair", so it needs an adjective. The past participle "broken" works as an adjective here: a chair that has been broken.
+
+   A *past participle* is the third form of a verb (break – broke – **broken**). Besides making perfect and passive tenses ("It has been broken"), it can be placed before a noun to describe it, just like an adjective: a *broken* chair, a *stolen* car, *fallen* leaves. The past participle has a **passive** or completed sense: the chair received the action of breaking.
+
+   Common mistakes:
+   - "a *broke* chair" – wrong, because "broke" is the simple past tense, not the participle. (Informally, "broke" as an adjective means "having no money".)
+   - "a *breaking* chair" – the present participle gives an active, ongoing meaning ("in the act of breaking"), which does not fit.
+
+   **Remember for the exam**
+
+   | Present participle (active) | Past participle (passive/completed) |
+   |---|---|
+   | a *boring* film (it bores us) | a *bored* student (he feels bored) |
+   | a *falling* leaf (still falling) | a *fallen* leaf (already fell) |
+   | a *breaking* news story | a *broken* chair |
+
+   - Irregular forms often tested: write–wrote–*written*, steal–stole–*stolen*, fall–fell–*fallen*, forget–forgot–*forgotten*.
 
 7. **The meeting has been ______ due to the demise of the Minister.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) called for  
@@ -1276,7 +3786,25 @@
    d) called on
 
    answer: b — called off  
-   explanation: "Call off" means to cancel.
+   explanation: **Correct answer: (b) called off.** "Call off" means to cancel something that was planned. Because of the Minister's death (*demise*), the meeting was cancelled.
+
+   "Call off" is a separable phrasal verb: you can say "They called off the meeting" or "They called the meeting off". With a pronoun, the pronoun goes in the middle: "They called it off." The word *demise* is a formal word for a person's death.
+
+   Why the other options are wrong:
+   - **(a) called for** – "call for" means to demand or need ("The situation calls for patience"), or to go and collect someone.
+   - **(c) called out** – "call out" means to shout, or to order troops/workers to come ("The army was called out").
+   - **(d) called on** – "call on" means to visit someone briefly, or to formally ask someone to do something ("The chair called on him to speak").
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | call off | cancel |
+   | call for | demand, require |
+   | call on | visit; ask formally |
+   | call up | telephone; summon for army service |
+   | call in | ask an expert to come and help |
+   | call out | shout; summon (troops) |
 
 8. **Put the right word in the following gap: Climate is ______ of environment.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
    (ক) state  
@@ -1285,7 +3813,20 @@
    (ঘ) sire
 
    answer: ক — state  
-   explanation: Climate is the prevailing state or condition of the environment over a long period.
+   explanation: **Correct answer: (ক) state.** Climate is the general, long-term *state* (condition) of the environment of a place – its usual temperature, rainfall, wind and humidity over many years.
+
+   "State" here means the condition in which something is. Climate is normally described as the average weather of a region over a long time (usually 30 years or more), so "climate is the state of the environment" is the meaning the sentence wants.
+
+   Why the other options are wrong:
+   - **(খ) situation** – "situation" means a set of circumstances at one moment, usually about people ("a difficult situation"); it does not mean a long-term physical condition.
+   - **(গ) rank** – "rank" means a position in a list or in an organisation (a military rank).
+   - **(ঘ) sire** – "sire" is an old word for a father (of an animal) or a form of address to a king; it has no link to climate.
+
+   **Remember for the exam**
+   - Weather = the condition of the air for a short time (today, this week).
+   - Climate = the average condition over a long period (decades).
+   - Related words: *climatic* (adjective), *climate change*, *microclimate* (climate of a small area).
+   - "State" has several meanings: condition (a poor state of health), a country/government, and the verb "to state" (to say clearly).
 
 9. **'Put up with' means ______.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
    (ক) be excited  
@@ -1294,7 +3835,27 @@
    (ঘ) tolerate
 
    answer: ঘ — tolerate  
-   explanation: "Put up with" means to endure or tolerate something unpleasant.
+   explanation: **Correct answer: (ঘ) tolerate.** "Put up with" means to accept something or someone unpleasant without complaining – in one word, to *tolerate*.
+
+   Oxford Learner's Dictionary defines "put up with" as accepting somebody or something annoying or unpleasant without complaining, and gives "tolerate" as its synonym. It is an *inseparable* three-word phrasal verb: the words always stay together ("I can't put up with this noise", never "put this noise up with").
+
+   Why the other options are wrong:
+   - **(ক) be excited** – the opposite feeling; "put up with" is about bearing something unpleasant.
+   - **(খ) complain** – the opposite: when you put up with something, you do **not** complain.
+   - **(গ) hate** – you may dislike the thing, but the phrase means you *bear* it, not that you hate it.
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | put up with | tolerate, endure |
+   | put off | postpone |
+   | put out | extinguish (a fire) |
+   | put on | wear; gain (weight) |
+   | put up | give someone a place to stay; build |
+   | put across | explain clearly |
+
+   - Synonyms of "tolerate": endure, bear, stand, abide, brook.
 
 10. **Every man will fall a ______ to death.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) prey  
@@ -1303,7 +3864,21 @@
    (ঘ) virtual
 
    answer: ক — prey  
-   explanation: The idiom is "fall a prey to" something.
+   explanation: **Correct answer: (ক) prey.** The fixed idiom is **"fall a prey to"**, meaning to become a victim of something harmful. "Every man will fall a prey to death" means that death will finally take every person.
+
+   *Prey* is an animal that is hunted by another animal. In the idiom, a person becomes like a hunted animal before something stronger – death, disease, fraud, temptation. Merriam-Webster and Dictionary.com list "be/fall prey to" as meaning to be harmed, deceived or killed by something. Older and Bangladeshi grammar books use the form with "a": "fall a prey to".
+
+   A note on (গ) **victim**: "fall (a) victim to" is also correct English with almost the same meaning. So strictly two options could fit, but the classic textbook sentence uses "prey", and that is the expected answer.
+
+   Why the other options are wrong:
+   - **(খ) pray** – a verb meaning to talk to God; it only sounds like "prey" (a homophone).
+   - **(ঘ) virtual** – an adjective meaning "almost real" or "computer-simulated"; it makes no sense here.
+
+   **Remember for the exam**
+   - fall a prey to = fall a victim to = become a victim of.
+   - prey (hunted animal) vs pray (worship) – homophones often tested.
+   - predator = the animal that hunts; prey = the animal that is hunted.
+   - "A bird of prey" = a bird that hunts (eagle, hawk).
 
 11. **First language means ______ language.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) important  
@@ -1312,7 +3887,21 @@
    (ঘ) natural
 
    answer: ঘ — natural  
-   explanation: The first language is the mother tongue a person acquires naturally from birth.
+   explanation: **Correct answer: (ঘ) natural.** A person's *first language* is the language they learn naturally from birth, at home, without formal teaching – their mother tongue or native language.
+
+   Dictionaries and Wikipedia describe the first language (also called *L1*, *native language* or *mother tongue*) as the language a person is exposed to from birth and usually uses most naturally. A child picks it up just by hearing it, which is why the exam key calls it the "natural" language. Any language learned later is a *second language* (L2).
+
+   Why the other options are wrong:
+   - **(ক) important** – a first language is not defined by importance; English may be more important for a job, yet Bangla is still a Bangladeshi child's first language.
+   - **(খ) main** – some writers say L1 is the language a person uses most, so "main" is close, but the defining idea is that it is acquired first and naturally from birth.
+   - **(গ) official** – an official language is chosen by a government for law and administration; it may not be anyone's first language.
+
+   **Remember for the exam**
+   - First language = mother tongue = native language = L1.
+   - Second language (L2) = learned after the first one.
+   - Foreign language = not spoken in your country (e.g. French for most Bangladeshis).
+   - Lingua franca = a common language used between speakers of different languages (e.g. English in international trade).
+   - 21 February is International Mother Language Day (declared by UNESCO in 1999).
 
 12. **BCIC is looking ______ engineers for recruitment.** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) at  
@@ -1321,7 +3910,27 @@
    (ঘ) after
 
    answer: খ — for  
-   explanation: "Look for" means to search for, which suits recruitment.
+   explanation: **Correct answer: (খ) for.** "Look for" means to search for or try to find someone or something. BCIC is *searching for* engineers to recruit, so "looking for" is correct.
+
+   "Look" combines with many particles, and each combination has its own meaning. Only "look for" carries the meaning "try to find", which is what a company does during recruitment.
+
+   Why the other options are wrong:
+   - **(ক) at** – "look at" means to turn your eyes towards something or to examine it ("Look at this picture").
+   - **(গ) on** – "look on" means to watch an event without taking part ("The crowd looked on").
+   - **(ঘ) after** – "look after" means to take care of ("She looks after her parents").
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | look for | search for |
+   | look after | take care of |
+   | look into | investigate |
+   | look up | find information (in a dictionary); improve |
+   | look up to | respect, admire |
+   | look down on | think someone is less important |
+   | look forward to | wait eagerly for (+ verb-ing) |
+   | look over | examine quickly |
 
 13. **After see that he told, ______ for tat."** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) tot  
@@ -1330,7 +3939,16 @@
    (ঘ) tet
 
    answer: গ — tit  
-   explanation: The idiom is "tit for tat", meaning a blow returned for a blow.
+   explanation: **Correct answer: (গ) tit.** The fixed idiom is **"tit for tat"**. It means paying someone back with the same kind of harm they did to you – a blow for a blow.
+
+   Oxford Learner's and Britannica define "tit for tat" as doing something bad to someone because they did the same to you. Merriam-Webster gives "retaliation in kind". It is often used as a noun ("a tit-for-tat attack") and is very old – it comes from the earlier phrase "tip for tap", recorded in the 1500s. The question sentence is printed in a broken form, but the only word that completes the idiom is "tit".
+
+   Why the other options are wrong:
+   - **(ক) tot**, **(খ) tut**, **(ঘ) tet** – none of these forms an English idiom with "for tat". ("Tut" is only a sound showing disapproval, and "tot" means a small child.)
+
+   **Remember for the exam**
+   - Tit for tat = retaliation in kind = measure for measure = an eye for an eye.
+   - Similar reduplicative idioms often asked: *by hook or by crook* (by any means), *odds and ends* (small items), *hue and cry* (public outcry), *ins and outs* (all details), *null and void* (invalid), *safe and sound* (unharmed).
 
 14. **Karim memorizing carry ______ the holy Quran?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) on  
@@ -1339,7 +3957,25 @@
    (ঘ) for
 
    answer: ক — on  
-   explanation: "Carry on" means to continue an activity.
+   explanation: **Correct answer: (ক) on.** "Carry on" means to continue doing something. The sentence (printed in a broken form) means that Karim is *continuing* to memorise the holy Quran.
+
+   "Carry on" is one of the most common phrasal verbs for "continue". It can be used alone ("Please carry on"), with *with* + noun ("carry on with your work"), or with a verb-*ing* ("carry on memorising"). Grammar lists such as Quillbot and Grammarly give "continue" as its main meaning.
+
+   Why the other options are wrong:
+   - **(খ) out** – "carry out" means to perform or complete a task, plan or order ("carry out an experiment"). It does not mean to keep going.
+   - **(গ) off** – "carry off" means to win a prize or to manage something difficult successfully.
+   - **(ঘ) for** – "carry for" is not a phrasal verb in English.
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | carry on | continue |
+   | carry out | perform, execute |
+   | carry off | win; handle well |
+   | carry away | excite strongly (usually passive) |
+   | carry over | postpone; transfer to the next period |
+   | carry forward | move a total to the next page/period |
 
 15. **It works hard, we are ______ progress.** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Taking  
@@ -1348,7 +3984,26 @@
    (ঘ) Doing
 
    answer: গ — Making  
-   explanation: The fixed collocation is "make progress".
+   explanation: **Correct answer: (গ) Making.** The correct *collocation* is **"make progress"**. A collocation is a pair of words that native speakers always use together; you cannot freely swap in a synonym. So "we are *making* progress" is correct, while "doing/taking/having progress" sounds wrong.
+
+   English has many fixed verb + noun pairs with *make* and *do*. As a rough guide, *make* is used for creating or producing a result (make progress, make a decision, make a mistake), and *do* is used for tasks, work and duties (do homework, do your best, do business). "Progress" is a result you build step by step, so it goes with *make*.
+
+   Why the other options are wrong:
+   - **(ক) Taking** – "take" collocates with words like *a step, a break, part, care* – not "progress".
+   - **(খ) Having** – "have" goes with *a rest, a bath, a meal, fun*.
+   - **(ঘ) Doing** – "do" goes with *work, a job, homework, research*; "do progress" is not used.
+
+   **Remember for the exam**
+
+   | make + | do + |
+   |---|---|
+   | progress | homework |
+   | a decision | your duty |
+   | a mistake | business |
+   | an effort | the cooking |
+   | a profit / loss | research |
+   | a promise | a favour |
+   | money | your best |
 
 16. **While living in poverty, the poet had to ____ a great deal of suffering.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) see through  
@@ -1357,7 +4012,20 @@
    d) full back
 
    answer: b — put up with  
-   explanation: "Put up with" means to endure, which fits enduring a great deal of suffering.
+   explanation: **Correct answer: (b) put up with.** The poet had to *endure* or *tolerate* a great deal of suffering while living in poverty, and "put up with" means exactly that: to accept something unpleasant without complaining.
+
+   Oxford Learner's Dictionary gives "tolerate" as the synonym of "put up with". The object here, "a great deal of suffering", is something bad that one has to bear, which is the typical use of this phrasal verb.
+
+   Why the other options are wrong:
+   - **(a) see through** – means to recognise a trick or a lie ("I saw through his plan"), or to support someone until a difficult time is over. It does not fit "suffering" as an object here.
+   - **(c) pass by** – means to go past a place or person, or (of time) to go by; it does not mean to endure.
+   - **(d) full back** – not a phrasal verb at all (a "full-back" is a defensive player in football). The paper probably meant "fall back", which means to retreat.
+
+   **Remember for the exam**
+   - put up with = tolerate = endure = bear = stand.
+   - go through = experience something difficult ("He went through a lot of pain") – also a good fit in similar questions.
+   - fall back = retreat; fall back on = use as a reserve.
+   - see through = not be fooled by; see off = say goodbye at a station/airport.
 
 17. **Choose the correct translation of the sentence- “You should fight shy of an evil company”.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. তোমার খারাপ সংস্থা থেকে দূরে থাকা উচিত  
@@ -1366,7 +4034,20 @@
    d. তোমার বাজে সঙ্গ এড়িয়ে চলা উচিত
 
    answer: d — তোমার বাজে সঙ্গ এড়িয়ে চলা উচিত  
-   explanation: "Fight shy of" means to avoid, and "evil company" means bad companions, not a business firm.
+   explanation: **Correct answer: (d)** – the option that means "you should avoid bad company". "Fight shy of" means to avoid, and "evil company" here means bad companions, not a business firm.
+
+   **"Fight shy of"** is an idiom meaning to avoid something or someone because you are unwilling or cautious. Merriam-Webster defines it as "to avoid facing or meeting", and Dictionary.com gives "to keep away from; avoid". It has nothing to do with real fighting. The word **company** has two meanings: (1) a business firm, and (2) the people you spend time with – your friends or companions. In a moral sentence like this one, "evil company" means bad friends. So the sentence advises: stay away from bad companions.
+
+   Why the other options are wrong:
+   - **(a)** – it does say "stay away", but it translates "company" as a business organisation, which is the wrong meaning here.
+   - **(b)** – it translates "fight" literally as "quarrel/fight with" and "company" as an organisation; both are wrong.
+   - **(c)** – it keeps the right sense of "bad people" but translates "fight shy of" literally as "fight with", which reverses the meaning.
+
+   **Remember for the exam**
+   - fight shy of = avoid, keep away from.
+   - keep company with = spend time with; part company = separate.
+   - "A man is known by the company he keeps" – company = friends.
+   - Similar idioms: *give a wide berth to* (avoid), *steer clear of* (avoid), *keep at arm's length* (keep distance).
 
 18. **If a part of a speech or writing breaks the theme, it is called-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) pomposity  
@@ -1375,7 +4056,26 @@
    (d) anti-climax
 
    answer: b — digression  
-   explanation: A digression is a passage that departs from the main subject.
+   explanation: **Correct answer: (b) digression.** A *digression* is a part of a speech or piece of writing that moves away from the main subject (theme) for a while, before coming back to it.
+
+   The verb is *digress* (to wander from the main topic), from the Latin *digredi*, "to step aside". Wikipedia describes a digression as a section of a composition or speech that marks a temporary shift of subject. Speakers often signal the return with "But I digress." Writers sometimes digress on purpose, to give background or tell a story, but too much digression breaks the unity of the theme.
+
+   Why the other options are wrong:
+   - **(a) pomposity** – using grand, showy, self-important language. It is about style, not about leaving the topic.
+   - **(c) exaggeration** – making something seem bigger, better or worse than it really is (also called *hyperbole*).
+   - **(d) anti-climax** – a sudden drop from something serious or important to something trivial, which disappoints or amuses; e.g. "He lost his family, his house and his umbrella."
+
+   **Remember for the exam**
+
+   | Term | Meaning |
+   |---|---|
+   | digression | moving away from the main topic |
+   | climax | arrangement rising to the strongest point |
+   | anti-climax | sudden fall from important to trivial |
+   | hyperbole | deliberate exaggeration |
+   | verbosity / prolixity | using too many words |
+   | pomposity | self-important, showy language |
+   | coherence | ideas logically connected |
 
 19. **The comparison of unlike things using the words like on as is known to be –** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) metaphor  
@@ -1384,7 +4084,27 @@
    (d) personification
 
    answer: b — simile  
-   explanation: A simile compares two unlike things using "like" or "as"; a metaphor makes the comparison without them.
+   explanation: **Correct answer: (b) simile.** A simile compares two unlike things openly, using the word *like* or *as* (the question's "like on as" is a typo for "like or as").
+
+   A *figure of speech* is a way of using words beyond their plain meaning to make writing more vivid. In a simile the comparison is stated clearly with a linking word: *"She is as brave as a lion"*, *"He runs like the wind."* A person and a lion are very different things, but the word *as* joins them on one shared quality — bravery.
+
+   **Why the other options are wrong**
+
+   - (a) metaphor — also compares unlike things, but *without* "like" or "as". It says one thing *is* the other: *"He is a lion in battle."*
+   - (c) alliteration — repeats the same first consonant sound in nearby words: *"Sally sells sea shells."*
+   - (d) personification — gives human qualities to a non-human thing: *"The wind whispered."*
+
+   **Remember for the exam**
+
+   | Figure of speech | Key mark | Example |
+   |---|---|---|
+   | Simile | uses *like* / *as* | as cool as a cucumber |
+   | Metaphor | direct comparison, no *like/as* | Life is a journey. |
+   | Personification | human action for a thing | The sun smiled at us. |
+   | Alliteration | same first sound repeated | Peter Piper picked peppers |
+   | Hyperbole | deliberate exaggeration | I have told you a million times. |
+   | Onomatopoeia | word copies a sound | buzz, hiss, bang |
+   | Oxymoron | two opposite words together | bitter-sweet, open secret |
 
 20. **In English grammar, _______ deals with formation of sentences.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) Morphology  
@@ -1393,7 +4113,28 @@
    (d) Semantics
 
    answer: c — Syntax  
-   explanation: Syntax is the branch of grammar dealing with how words combine into phrases and sentences.
+   explanation: **Correct answer: (c) Syntax.** Syntax is the part of grammar that studies how words are put together to form phrases and sentences.
+
+   The word comes from the Greek *syntaxis*, meaning "arrangement together". Syntax gives the rules of word order and sentence structure. For example, it explains why English says *"She reads books"* (subject + verb + object) and not *"Reads books she"*.
+
+   **Why the other options are wrong**
+
+   - (a) Morphology — studies the structure of single *words*: roots, prefixes and suffixes (*un + happy + ness*).
+   - (b) Etymology — studies the origin and history of words.
+   - (d) Semantics — studies the *meaning* of words and sentences, not how they are built.
+
+   **Remember for the exam**
+
+   | Branch | What it studies |
+   |---|---|
+   | Phonetics | speech sounds as physical sounds |
+   | Phonology | the sound system and sound patterns of a language |
+   | Morphology | how words are formed |
+   | Syntax | how sentences are formed |
+   | Semantics | meaning |
+   | Pragmatics | meaning in context (what the speaker intends) |
+   | Etymology | origin and history of words |
+   | Lexicography | writing dictionaries |
 
 21. **Look ________ the word in the dictionary (preposition)** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) In  
@@ -1402,7 +4143,28 @@
    d) at
 
    answer: b — up  
-   explanation: "Look up" means to search for a word in a dictionary.
+   explanation: **Correct answer: (b) up.** The phrasal verb *look up* means to search for a piece of information in a dictionary, a book or a database: *"Look up the word in the dictionary."*
+
+   A *phrasal verb* is a verb plus a small word (called a *particle*, such as *up*, *in*, *at*) that together give a new meaning. *Look up* a word = find it and read its meaning. Because the particle can move, *"Look the word up"* is also correct.
+
+   **Why the other options are wrong**
+
+   - (a) look in — pay a short visit: *"I'll look in on her tomorrow."*
+   - (c) look into — investigate: *"The police will look into the matter."*
+   - (d) look at — turn your eyes toward something; it does not mean "search in a dictionary".
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | look after | take care of |
+   | look for | try to find something lost |
+   | look forward to | wait eagerly for |
+   | look down upon | think someone is inferior |
+   | look up to | respect, admire |
+   | look over | examine quickly |
+   | look out | be careful |
+   | look up (intransitive) | improve: *Things are looking up.* |
 
 22. **Cutting back on benefits has been used as a ______ of increasing profit margin.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) means  
@@ -1411,9 +4173,24 @@
    (d) program
 
    answer: a — means  
-   explanation: The book marks (d), but "program of increasing profit margin" is not natural English. The fixed expression is **"a means of doing something"** (a way to achieve a goal): *Cutting back on benefits has been used as a means of increasing profit margin.*
+   explanation: **Correct answer: (a) means.** The fixed pattern is *a means of doing something* — a way or tool used to reach a goal: *"Cutting back on benefits has been used as a means of increasing profit margin."*
 
-   "Means" takes the singular article "a" here and is followed by "of + -ing", which fits the sentence exactly.
+   The noun *means* (a method or instrument for getting a result) looks plural, but it takes *a* when it refers to one way: *a means of transport*, *a means to an end*. It is followed by *of* + an *-ing* form, which is exactly what this sentence needs. "Used as a means of ..." is the natural English collocation (a *collocation* is a word combination that native speakers commonly use).
+
+   The book key prints (d), but "a program of increasing profit margin" is not natural English.
+
+   **Why the other options are wrong**
+
+   - (b) policy — a policy is an official plan or rule; cutting benefits is the *tool*, not the plan, so "used as a policy of increasing" sounds wrong.
+   - (c) method — "a method of" is grammatical, but "used as a means of" is the standard, more idiomatic phrase, and exam keys choose *means*.
+   - (d) program — a program is a set of planned activities; "a program of increasing profit margin" is unnatural.
+
+   **Remember for the exam**
+
+   - *means* has the same form in singular and plural: *a means* / *several means*.
+   - *by means of* = by using; *by all means* = certainly; *by no means* = not at all.
+   - *a person of means* = a rich person; *live within your means* = do not spend more than you earn.
+   - *The end justifies the means* = a good result excuses the method used.
 
 23. **A misconception frequently held by novice writers is that sentence structure mirrors thought: the more convoluted the structure, the more ________ the ideas** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) complicated  
@@ -1422,7 +4199,21 @@
    (d) fanciful
 
    answer: a — complicated  
-   explanation: The sentence sets up a parallel — the more convoluted the structure, the more complicated the ideas are assumed to be.
+   explanation: **Correct answer: (a) complicated.** The sentence uses the parallel pattern *"the more ..., the more ..."*, so the blank must match *convoluted* (twisted and hard to follow): a novice thinks a complicated structure shows complicated ideas.
+
+   Read the clue words. The colon explains the misconception: sentence structure *mirrors* (copies exactly) thought. If structure is a mirror of thought, then a convoluted structure must reflect ideas that are just as complex. The word that keeps this "same direction" meaning is *complicated*, a near-synonym of *convoluted*.
+
+   **Why the other options are wrong**
+
+   - (b) engaged — means busy or involved; it has no link to how complex a structure is.
+   - (c) essential — means necessary; a twisted structure does not "mirror" necessity.
+   - (d) fanciful — means imaginative or unrealistic; it is not the quality a convoluted structure would copy.
+
+   **Remember for the exam**
+
+   - Sentence-completion tip: look for the signal word. *mirrors, likewise, similarly, and*, or a colon → the blank goes in the **same** direction as the clue. *but, although, yet, however* → the **opposite** direction.
+   - "The + comparative ..., the + comparative" shows two things changing together: *The harder you work, the better you do.*
+   - *convoluted* = complicated, intricate, tortuous. Antonyms: simple, lucid, straightforward.
 
 ### Active & Passive Voice (16)
 
@@ -1433,7 +4224,32 @@
    ঘ) Tea should be being taken by us.
 
    answer: গ — Tea will be being taken by us.  
-   explanation: Future Continuous-এর passive গঠন: Object + will/shall + be + being + V3। তাই “Tea will be being taken by us.”
+   explanation: **Correct answer: (গ) Tea will be being taken by us.** The active sentence is in the *future continuous* tense (shall/will + be + verb-ing), and its passive follows the pattern *object + shall/will + be + being + past participle + by + agent*.
+
+   **Step by step**
+
+   - Step 1: The object *tea* becomes the new subject.
+   - Step 2: The verb *shall be taking* becomes *shall/will be being taken* (add *being*, change *taking* to the past participle *taken*).
+   - Step 3: The old subject *we* becomes the agent *by us*.
+
+   Strictly, the auxiliary *shall* would be kept (*Tea shall be being taken by us*), but no option has that, and (গ) is the only option in the future continuous passive form. Modern grammar books also note that this passive is very rare in real English and is usually avoided; exam keys still use the pattern.
+
+   **Why the other options are wrong**
+
+   - (ক) shall have been taken — this is the *future perfect* passive (from *We shall have taken tea*), a different tense.
+   - (খ) should be taken — a modal passive; it changes the meaning to duty or advice.
+   - (ঘ) should be being taken — *should* changes the tense and meaning.
+
+   **Remember for the exam**
+
+   | Tense | Active | Passive |
+   |---|---|---|
+   | Present continuous | is taking | is being taken |
+   | Past continuous | was taking | was being taken |
+   | Future simple | will take | will be taken |
+   | Future continuous | will be taking | will be being taken (rare) |
+   | Future perfect | will have taken | will have been taken |
+   | Perfect continuous tenses | has/had/will have been taking | normally no passive |
 
 2. **Change the voice: "Open the window."** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
    (a) Let the window be opened.  
@@ -1442,7 +4258,28 @@
    (d) Let the window opened.
 
    answer: a — Let the window be opened.  
-   explanation: ## Combined bank — Senior Officer(IT) — 25/07/2026 (Total Marks: 100)
+   explanation: **Correct answer: (a) Let the window be opened.** An *imperative sentence* (an order, request or advice) becomes passive with the pattern *Let + object + be + past participle*.
+
+   An imperative has no written subject; *you* is understood (*[You] open the window*). Because there is no real doer to put in a *by*-phrase, English uses *let* to build the passive. The object *the window* comes after *let*, then *be*, then the past participle *opened*.
+
+   **Why the other options are wrong**
+
+   - (b) Let the window open — no *be* and no past participle, so it is still active; it means "allow the window to open by itself".
+   - (c) The window should be opened — a correct sentence, but it is the passive of *You should open the window* (advice with a modal verb), not of the plain order.
+   - (d) Let the window opened — the word *be* is missing, so it is ungrammatical.
+
+   **Remember for the exam**
+
+   | Active (imperative) | Passive |
+   |---|---|
+   | Open the door. | Let the door be opened. |
+   | Do it at once. | Let it be done at once. |
+   | Don't touch it. | Let it not be touched. |
+   | Let us play football. | Let football be played by us. |
+   | Please help me. | You are requested to help me. |
+
+   - After *let*, use the bare infinitive *be* — never *is*, *are* or *to be*.
+   - In the passive, the main verb is always the past participle (V3).
 
 3. **Change the voice: æShut the door.”** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
    (a) Let the door be shut.  
@@ -1451,7 +4288,29 @@
    (d) Shut the door.
 
    answer: a — Let the door be shut.  
-   explanation: An imperative sentence becomes passive with “Let … be …”, so “Shut the door” turns into “Let the door be shut.”
+   explanation: **Correct answer: (a) Let the door be shut.** An imperative sentence (an order or request) becomes passive with *Let + object + be + past participle*, and the past participle of *shut* is *shut*.
+
+   The understood subject of *Shut the door* is *you*. To make it passive, the object *the door* goes after *let*, then *be*, then the past participle. *Shut* is an irregular verb whose three forms are the same: *shut – shut – shut*. So the passive is *Let the door be shut*.
+
+   **Why the other options are wrong**
+
+   - (b) The door should be shut — the passive of *You should shut the door* (advice with a modal), not of a plain order.
+   - (c) Let the door shut — no *be*, so it is still active; it means "allow the door to close by itself".
+   - (d) Shut the door — this is just the original active sentence.
+
+   **Remember for the exam**
+
+   | Active (imperative) | Passive |
+   |---|---|
+   | Open the door. | Let the door be opened. |
+   | Do it at once. | Let it be done at once. |
+   | Don't touch it. | Let it not be touched. |
+   | Let us play football. | Let football be played by us. |
+   | Please help me. | You are requested to help me. |
+
+   - After *let*, use the bare infinitive *be* — never *is*, *are* or *to be*.
+   - In the passive, the main verb is always the past participle (V3).
+   - Verbs with the same three forms: *shut, cut, put, hit, set, let, cost, hurt, read* (spelling only).
 
 4. **Identify the correct passive form of the sentence "Open the door".** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
    (a) Let the door is opened  
@@ -1460,7 +4319,28 @@
    (d) The door should be opened
 
    answer: b — Let the door be opened  
-   explanation: An imperative becomes passive with “Let … be …”, so “Open the door” becomes “Let the door be opened.”
+   explanation: **Correct answer: (b) Let the door be opened.** An imperative sentence becomes passive with *Let + object + be + past participle*: *Open the door → Let the door be opened.*
+
+   An imperative gives an order to a listener (*you*), who is not written. To make it passive, the object *the door* goes after *let*. Then comes the bare infinitive *be* (the base form of the verb, without *to*), and then the past participle *opened*.
+
+   **Why the other options are wrong**
+
+   - (a) Let the door is opened — after *let* we must use the bare infinitive *be*, never *is*.
+   - (c) Let the door be open — *open* here is an adjective (describing a state), not the past participle *opened*; it means "leave the door open", not a passive of the order.
+   - (d) The door should be opened — the passive of *You should open the door* (advice), not of a plain order.
+
+   **Remember for the exam**
+
+   | Active (imperative) | Passive |
+   |---|---|
+   | Open the door. | Let the door be opened. |
+   | Do it at once. | Let it be done at once. |
+   | Don't touch it. | Let it not be touched. |
+   | Let us play football. | Let football be played by us. |
+   | Please help me. | You are requested to help me. |
+
+   - After *let*, use the bare infinitive *be* — never *is*, *are* or *to be*.
+   - In the passive, the main verb is always the past participle (V3).
 
 5. **The correct passive form of 'Someone has stolen his pen'.** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
    ক. His pen was stolen.
@@ -1469,7 +4349,32 @@
    ঘ. None of above.
 
    answer: খ — His pen has been stolen.  
-   explanation: The active sentence uses the present perfect ('has stolen'), so the passive uses 'has been' + past participle ('has been stolen').
+   explanation: **Correct answer: (খ) His pen has been stolen.** The active verb *has stolen* is in the present perfect tense, whose passive form is *has/have + been + past participle*, and the vague agent *someone* is dropped.
+
+   **Step by step**
+
+   - Step 1: The object *his pen* becomes the subject.
+   - Step 2: *has stolen* becomes *has been stolen* (keep the tense, add *been*).
+   - Step 3: *by someone* is left out, because it adds no information.
+
+   When the doer is unknown or general — *someone, somebody, people, they, one* — the passive normally drops the *by*-phrase.
+
+   **Why the other options are wrong**
+
+   - (ক) His pen was stolen — past simple passive; it changes the tense.
+   - (গ) His pen was being stolen — past continuous passive; wrong tense.
+   - (ঘ) None of above — wrong, because (খ) is correct.
+
+   **Remember for the exam**
+
+   | Tense | Active | Passive |
+   |---|---|---|
+   | Present perfect | has stolen | has been stolen |
+   | Past perfect | had stolen | had been stolen |
+   | Future perfect | will have stolen | will have been stolen |
+   | Past simple | stole | was stolen |
+
+   - *Nobody saw him* → *He was not seen by anybody* (the negative moves to the verb).
 
 6. **Who taught her such things? [ (Passive Voice) ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 343]]*  
    (a) She was taught such things by boy.  
@@ -1478,7 +4383,36 @@
    (d) By whom was she taught such things?
 
    answer: d — By whom was she taught such things?  
-   explanation: In a passive question the auxiliary comes before the subject, and the agent takes the object form "whom".
+   explanation: **Correct answer: (d) By whom was she taught such things?** In a passive question that starts with *who*, *who* becomes *by whom*, and the auxiliary verb comes before the subject.
+
+   **Step by step**
+
+   - Step 1: The object *her* becomes the subject, in its subject form *she*.
+   - Step 2: *taught* (past simple) becomes *was taught* (was + past participle).
+   - Step 3: *Who* (the doer) becomes *by whom* and goes to the front.
+   - Step 4: Keep question order — auxiliary *was* before the subject *she*: *By whom was she taught such things?*
+
+   *Whom* is the object form of *who*; after a preposition like *by*, the object form is used.
+
+   **Why the other options are wrong**
+
+   - (a) by boy — invents a doer that is not in the question; also not a question.
+   - (b) by who — after the preposition *by* we need *whom*; also a statement order, not question order.
+   - (c) By whom she was taught — statement word order (subject before *was*) inside a question.
+
+   **Remember for the exam**
+
+   | Active question | Passive question |
+   |---|---|
+   | Who taught her? | By whom was she taught? |
+   | Who is calling me? | By whom am I being called? |
+   | Whom did you call? | Who was called by you? |
+   | What did he write? | What was written by him? |
+   | Did you post the letter? | Was the letter posted by you? |
+   | Why did you beat him? | Why was he beaten by you? |
+
+   - *who* (subject) → *by whom*; *whom* (object) → *who*.
+   - Keep question word order: auxiliary before the subject.
 
 7. **We hope that we shall win the match. (Passive Voice)** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 343]]*  
    (a) It is hoped to be won by us.  
@@ -1486,8 +4420,27 @@
    (c) Winning the match is hoped by us.  
    (d) Match winning is our hope.
 
-   answer: b — It is hoped that the match will be won by us  
-   explanation: Both clauses go passive — "we hope" becomes "it is hoped" and "we shall win" becomes "will be won by us".
+   answer: b — It is hoped that the match will be won by us.  
+   explanation: **Correct answer: (b) It is hoped that the match will be won by us.** The sentence has two clauses, and both are made passive: *we hope* → *it is hoped*, and *we shall win the match* → *the match will be won by us*.
+
+   *We hope that ...* is a complex sentence: the main clause *we hope* has a whole noun clause (*that we shall win the match*) as its object. A clause cannot easily become a subject, so English uses the *empty subject* "it": *It is hoped that ...*. Then the inner clause is changed too: its object *the match* becomes the subject, *shall win* becomes *will be won*, and *we* becomes *by us*. (*Shall* changes to *will* because the new subject, *the match*, is third person.)
+
+   **Why the other options are wrong**
+
+   - (a) It is hoped to be won by us — loses *the match*; "it" now has no clear meaning.
+   - (c) Winning the match is hoped by us — not natural English; *hope* is not used this way in the passive.
+   - (d) Match winning is our hope — changes the sentence into a new active sentence, not a passive.
+
+   **Remember for the exam**
+
+   | Active | Passive (It-pattern) | Passive (subject pattern) |
+   |---|---|---|
+   | People say that he is honest. | It is said that he is honest. | He is said to be honest. |
+   | They believe that she is rich. | It is believed that she is rich. | She is believed to be rich. |
+   | We hope that we shall win the match. | It is hoped that the match will be won by us. | — |
+
+   - Verbs like *say, believe, hope, know, think, expect* can take the *It is + V3 + that ...* passive.
+   - *shall* with *we/I* becomes *will* when the new subject is third person (*the match*).
 
 8. **Who taught her such things?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
    (a) Who was she taught such things by?  
@@ -1496,7 +4449,34 @@
    (d) By whom was she taught such things?
 
    answer: d — By whom was she taught such things?  
-   explanation: In an interrogative passive the auxiliary comes before the subject, and "by whom" opens the question.
+   explanation: **Correct answer: (d) By whom was she taught such things?** In a passive question that starts with *who*, *who* becomes *by whom*, and the auxiliary verb (*was*) comes before the subject (*she*).
+
+   **Step by step**
+
+   - Step 1: The object *her* becomes the subject *she*.
+   - Step 2: Past simple *taught* becomes *was taught*.
+   - Step 3: *Who* becomes *by whom* at the front of the question.
+   - Step 4: Use question order: *By whom was she taught such things?*
+
+   **Why the other options are wrong**
+
+   - (a) Who was she taught such things by? — this puts the preposition at the end. It can be heard in informal speech, but in formal grammar (and in exam keys) the correct form is *By whom ...?*
+   - (b) She was taught such things by who? — statement order, and *who* is wrong after *by*; it must be *whom*.
+   - (c) By whom she was taught such things? — statement word order inside a question; *was* must come before *she*.
+
+   **Remember for the exam**
+
+   | Active question | Passive question |
+   |---|---|
+   | Who taught her? | By whom was she taught? |
+   | Who is calling me? | By whom am I being called? |
+   | Whom did you call? | Who was called by you? |
+   | What did he write? | What was written by him? |
+   | Did you post the letter? | Was the letter posted by you? |
+   | Why did you beat him? | Why was he beaten by you? |
+
+   - *who* (subject) → *by whom*; *whom* (object) → *who*.
+   - Keep question word order: auxiliary before the subject.
 
 9. **We hope that we shall win the match.** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
    (a) The match is hoped to be won.  
@@ -1505,8 +4485,27 @@
    (d) Winning the match is hoped by us.  
    *In each of the following questions, a sentence has been given in Direct Speech. Out of the four alternatives suggested select the one which best expresses the same sentence in Indirect Speech.*
 
-   answer: c — It is hoped that the match will be won by us  
-   explanation: Both clauses turn passive: "we hope" becomes "it is hoped" and "we shall win" becomes "will be won by us".
+   answer: c — It is hoped that the match will be won by us.  
+   explanation: **Correct answer: (c) It is hoped that the match will be won by us.** Both clauses go passive: *we hope* → *it is hoped*, and *we shall win the match* → *the match will be won by us*.
+
+   The main clause *we hope* has a noun clause (*that we shall win the match*) as its object. For such reporting verbs English builds the passive with the empty subject *it*: *It is hoped that ...*. The inner clause also changes: *the match* becomes the subject, *shall win* becomes *will be won*, and *we* becomes *by us*.
+
+   **Why the other options are wrong**
+
+   - (a) The match is hoped to be won — the doer *us* is lost, and *the match is hoped* is not idiomatic; it does not keep the full meaning.
+   - (b) Match winning is our hope — this is a new active sentence, not a passive.
+   - (d) Winning the match is hoped by us — unnatural; *hope* is not used this way in the passive.
+
+   **Remember for the exam**
+
+   | Active | Passive (It-pattern) | Passive (subject pattern) |
+   |---|---|---|
+   | People say that he is honest. | It is said that he is honest. | He is said to be honest. |
+   | They believe that she is rich. | It is believed that she is rich. | She is believed to be rich. |
+   | We hope that we shall win the match. | It is hoped that the match will be won by us. | — |
+
+   - Verbs like *say, believe, hope, know, think, expect* can take the *It is + V3 + that ...* passive.
+   - *shall* with *we/I* becomes *will* when the new subject is third person (*the match*).
 
 10. **The passive form of the sentence ‘He wrote a letter to me’-is-** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) A letter was written to me by him.  
@@ -1515,8 +4514,29 @@
    (ঘ) A letter had written by me to him.  
    **উত্তর: ক**
 
-   answer: ক — A letter was written to me by him  
-   explanation: The active past simple "wrote" becomes "was written" in the passive, with the doer in a by-phrase.
+   answer: ক — A letter was written to me by him.  
+   explanation: **Correct answer: (ক) A letter was written to me by him.** The active verb *wrote* is past simple, so the passive is *was/were + past participle*: *wrote* → *was written*.
+
+   **Step by step**
+
+   - Step 1: The direct object *a letter* becomes the subject.
+   - Step 2: *wrote* becomes *was written* (singular subject → *was*).
+   - Step 3: *to me* (the person who receives the letter) stays as it is.
+   - Step 4: *He* becomes the agent in its object form: *by him*.
+
+   **Why the other options are wrong**
+
+   - (খ) is written to my — present tense instead of past, and *my* is wrong after *to* (must be *me*).
+   - (গ) had written — this is an active past perfect form; the passive needs *been* and the original tense is past simple.
+   - (ঘ) had written by me to him — wrong tense, no *been*, and it swaps the writer and the receiver.
+
+   **Remember for the exam**
+
+   - Verbs with two objects (*give, write, tell, teach, send*) have two passives:
+     - *A letter was written to me by him.* (direct object as subject)
+     - *I was written a letter by him.* (indirect object as subject)
+   - Pronoun changes: *he → him, she → her, they → them, we → us, I → me*.
+   - Past simple passive: *was/were + V3*; past continuous: *was/were being + V3*; past perfect: *had been + V3*.
 
 11. **I know you- the correct passive form is –** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) you are known by me  
@@ -1526,7 +4546,28 @@
    **উত্তর: খ**
 
    answer: খ — you are known to me  
-   explanation: With the verb "know" the passive takes "to" rather than "by".
+   explanation: **Correct answer: (খ) you are known to me.** With the verb *know*, the passive uses the preposition *to*, not *by*: *I know you → You are known to me.*
+
+   Normally the doer in a passive comes after *by*. But some verbs take a fixed preposition after their past participle because of their meaning. *Know* is one of them. *Known to me* means "familiar to me". So the object *you* becomes the subject, *know* (present simple) becomes *are known*, and *I* becomes *to me*.
+
+   **Why the other options are wrong**
+
+   - (ক) you are known by me — uses *by*; exam grammar treats *known to* as the correct fixed form.
+   - (গ) you are knowing to me — *knowing* is an *-ing* form, and *know* is a *stative verb* (a verb of state that is not used in continuous forms); also not a passive.
+   - (ঘ) you are known at me — *at* is the wrong preposition.
+
+   **Remember for the exam**
+
+   | Past participle | Preposition | Example |
+   |---|---|---|
+   | known | to | He is known to everyone. |
+   | pleased / satisfied | with | I am pleased with you. |
+   | surprised / astonished / shocked | at | We were surprised at the news. |
+   | interested | in | She is interested in music. |
+   | filled | with | The glass is filled with water. |
+   | married | to | She is married to a doctor. |
+   | covered | with | The hill is covered with snow. |
+   | contained | in | Juice is contained in the bottle. |
 
 12. **Which one is the correct passive form of "He has done a great job?"** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
    (ক) A great job have been done by him.  
@@ -1534,8 +4575,33 @@
    (গ) A great job has been done by him.  
    (ঘ) A great job has been doing by him.
 
-   answer: গ — A great job has been done by him  
-   explanation: The present perfect active "has done" becomes "has been done" in the passive, agreeing with the singular subject.
+   answer: গ — A great job has been done by him.  
+   explanation: **Correct answer: (গ) A great job has been done by him.** The active verb *has done* is present perfect, so the passive is *has/have + been + past participle*, and the singular subject *a great job* needs *has*.
+
+   **Step by step**
+
+   - Step 1: The object *a great job* becomes the subject.
+   - Step 2: *has done* becomes *has been done*.
+   - Step 3: *He* becomes *by him*.
+
+   *Subject–verb agreement* means the verb must match its subject in number. *A great job* is singular, so the verb is *has*, not *have*.
+
+   **Why the other options are wrong**
+
+   - (ক) have been done — *have* does not agree with the singular subject *a great job*.
+   - (খ) have been doing — wrong agreement, and *doing* is a present participle; the passive needs the past participle *done*.
+   - (ঘ) has been doing — this is an active present perfect continuous form, not a passive.
+
+   **Remember for the exam**
+
+   | Tense | Active | Passive |
+   |---|---|---|
+   | Present simple | does | is done |
+   | Present continuous | is doing | is being done |
+   | Present perfect | has done | has been done |
+   | Past simple | did | was done |
+   | Past perfect | had done | had been done |
+   | Modal | can do | can be done |
 
 13. **It is time to shut up the shop. (Passive)** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) It is time to the shop the be shuted up  
@@ -1544,7 +4610,30 @@
    d) It is time for the shop to be shuted up
 
    answer: c — It is time for the shop to be shut up  
-   explanation: The infinitive becomes passive as "to be shut up", and "shut" is already the past participle.
+   explanation: **Correct answer: (c) It is time for the shop to be shut up.** An active infinitive (*to shut up*) becomes a passive infinitive with *to + be + past participle*, and the object of the infinitive becomes its subject with *for*.
+
+   **Step by step**
+
+   - Step 1: The object *the shop* becomes the subject of the infinitive, introduced by *for*: *for the shop*.
+   - Step 2: *to shut up* becomes *to be shut up*.
+   - Step 3: *Shut* is an irregular verb with the same three forms: *shut – shut – shut*. So the past participle is *shut*, never *shuted*.
+
+   **Why the other options are wrong**
+
+   - (a) to the shop the be shuted up — the words are jumbled and *shuted* is not a word.
+   - (b) for the shop to shut up — still active; it means the shop does the shutting by itself.
+   - (d) to be shuted up — *shuted* is not a real form of *shut*.
+
+   **Remember for the exam**
+
+   | Active infinitive | Passive infinitive |
+   |---|---|
+   | to do | to be done |
+   | to have done (perfect) | to have been done |
+
+   - *I have to finish the work.* → *The work has to be finished by me.*
+   - *There is no time to lose.* → *There is no time to be lost.*
+   - Same-form verbs: *shut, cut, put, hit, set, let, cost, hurt*.
 
 14. **There was somebody waling behind us. I thought we ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. were following  
@@ -1553,7 +4642,28 @@
    d. have been followed by somebody
 
    answer: b — were being followed  
-   explanation: The speaker is the one being followed, so the past continuous passive is used.
+   explanation: **Correct answer: (b) were being followed.** Somebody was walking behind the speakers at that moment, so the action was *in progress in the past*, and *we* are the receivers of the action — that needs the past continuous passive: *was/were + being + past participle*.
+
+   (*waling* in the question is a typo for *walking*.)
+
+   Two questions decide the form. First, who does the action? *Somebody* follows; *we* are followed — so the verb is passive. Second, what time? The action was going on at that past moment (*There was somebody walking ...*, *I thought ...*) — so past continuous. Putting them together: *we were being followed*.
+
+   **Why the other options are wrong**
+
+   - (a) were following — active; it means *we* were following someone else, the opposite meaning.
+   - (c) were followed — past simple passive; it shows a finished action, not one in progress.
+   - (d) have been followed by somebody — present perfect does not fit after the past verb *thought*, and *by somebody* is unnecessary.
+
+   **Remember for the exam**
+
+   | Tense | Passive form | Example |
+   |---|---|---|
+   | Present continuous | am/is/are being + V3 | I am being watched. |
+   | Past continuous | was/were being + V3 | We were being followed. |
+   | Past simple | was/were + V3 | We were followed. |
+   | Present perfect | has/have been + V3 | We have been followed. |
+
+   - After a past reporting verb (*I thought, I felt, she said*), the clause usually stays in a past tense.
 
 15. **What is the Active voice of – "What she thinks was known to us"** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
    (a) We knew what she thinks  
@@ -1562,7 +4672,25 @@
    (d) We know what she thinks
 
    answer: a — We knew what she thinks  
-   explanation: The passive "was known to us" turns into the active past "we knew", with the noun clause unchanged.
+   explanation: **Correct answer: (a) We knew what she thinks.** The passive verb *was known* is past simple, so the active verb is *knew*, and the agent *to us* becomes the subject *we*; the noun clause *what she thinks* stays as it is.
+
+   **Step by step**
+
+   - Step 1: *to us* (with *know*, the passive uses *to*, not *by*) → the subject *we*.
+   - Step 2: *was known* (past simple passive) → *knew* (past simple active).
+   - Step 3: The passive subject — the noun clause *what she thinks* — becomes the object. A *noun clause* is a group of words with its own subject and verb that works like a noun.
+
+   **Why the other options are wrong**
+
+   - (b) We have known about her thinking — present perfect, and it rewrites the clause; not the same sentence.
+   - (c) We knew what she is thinks — *is thinks* is ungrammatical (two verbs).
+   - (d) We know what she thinks — present tense; the passive *was known* is past, so the active must be *knew*.
+
+   **Remember for the exam**
+
+   - Passive → active: find the agent (after *by / to / with / at*), make it the subject, and use the active form of the same tense.
+   - *was known to us* → *we knew*; *is known to me* → *I know*; *was pleased with him* → *he pleased (someone)*.
+   - Pronouns: *us → we, him → he, them → they, me → I*.
 
 16. **Change the voice of, who is calling me?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. By whom am I called?  
@@ -1571,7 +4699,32 @@
    ঘ. By Whom am I being called?
 
    answer: ঘ — By Whom am I being called?  
-   explanation: The present continuous active "is calling" becomes "am being called" in the passive, and the question word takes "by whom".
+   explanation: **Correct answer: (ঘ) By whom am I being called?** The active verb *is calling* is present continuous, so the passive is *am/is/are + being + past participle*; *who* becomes *by whom*, and *me* becomes the subject *I*.
+
+   **Step by step**
+
+   - Step 1: The object *me* becomes the subject *I*.
+   - Step 2: *is calling* becomes *am being called* (*am* because the subject is *I*).
+   - Step 3: *Who* becomes *by whom* at the front.
+   - Step 4: Use question order — auxiliary *am* before *I*: *By whom am I being called?*
+
+   **Why the other options are wrong**
+
+   - (ক) By whom am I called? — present simple passive; *being* is missing, so the continuous tense is lost.
+   - (খ) By whom I am called? — statement word order and wrong tense.
+   - (গ) By whom I was called? — past tense and statement word order.
+
+   **Remember for the exam**
+
+   | Active question | Passive question |
+   |---|---|
+   | Who is calling me? | By whom am I being called? |
+   | Who called you? | By whom were you called? |
+   | Who has broken the glass? | By whom has the glass been broken? |
+   | Whom do you want? | Who is wanted by you? |
+
+   - *who* → *by whom*; *whom* → *who*.
+   - Present continuous passive: *am/is/are being + V3*.
 
 ### Number, Plural & Gender (15)
 
@@ -1582,7 +4735,34 @@
    ঘ) Phenomena
 
    answer: ঘ — Phenomena  
-   explanation: Phenomenon একবচন; এর বহুবচন Phenomena। একইভাবে criterion-এর বহুবচন criteria।
+   explanation: **Correct answer: (ঘ) Phenomena.** *Phenomenon* is a Greek word, and Greek nouns ending in *-on* form the plural with *-a*: one *phenomenon*, many *phenomena*.
+
+   A *phenomenon* is a fact or event that can be observed (for example, a rainbow is a natural phenomenon). English kept the classical Greek plural for this word, just like *criterion → criteria*. The form *phenomenons* exists only as a rare, non-standard plural.
+
+   **Why the other options are wrong**
+
+   - (ক) Phenomenous — not an English word; *-ous* makes adjectives (*famous*).
+   - (খ) Phenomenones — not a real plural form.
+   - (গ) Phenomenon — this is the singular, not the plural.
+
+   **Remember for the exam**
+
+   | Singular | Plural | Pattern |
+   |---|---|---|
+   | phenomenon | phenomena | Greek -on → -a |
+   | criterion | criteria | Greek -on → -a |
+   | datum | data | Latin -um → -a |
+   | medium | media | Latin -um → -a |
+   | ovum | ova | Latin -um → -a |
+   | bacterium | bacteria | Latin -um → -a |
+   | curriculum | curricula | Latin -um → -a |
+   | radius | radii | Latin -us → -i |
+   | fungus | fungi | Latin -us → -i |
+   | formula | formulae / formulas | Latin -a → -ae |
+   | analysis | analyses | Greek -is → -es |
+   | crisis | crises | Greek -is → -es |
+   | index | indices / indexes | Latin -ex → -ices |
+   | appendix | appendices / appendixes | Latin -ix → -ices |
 
 2. **What is the plural form of "Datum"?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
    (a) Datums  
@@ -1591,7 +4771,34 @@
    (d) Dati
 
    answer: b — Data  
-   explanation: “Datum” is Latin, and its plural is “data” — one piece of information is a datum, many are data.
+   explanation: **Correct answer: (b) Data.** *Datum* is a Latin noun, and Latin nouns ending in *-um* form the plural with *-a*: one *datum*, many *data*.
+
+   A *datum* is a single fact or piece of information. In everyday and computing English, *data* is often treated as an uncountable noun (*The data is ready*), but grammatically it is the plural of *datum*. (*Datums* is used only in surveying, for fixed reference points.)
+
+   **Why the other options are wrong**
+
+   - (a) Datums — only a technical plural in surveying/mapping, not the grammar-book answer.
+   - (c) Datae — not a real form; *-ae* is the plural of Latin words ending in *-a* (*formula → formulae*).
+   - (d) Dati — not a real form; *-i* is the plural of words ending in *-us* (*radius → radii*).
+
+   **Remember for the exam**
+
+   | Singular | Plural | Pattern |
+   |---|---|---|
+   | phenomenon | phenomena | Greek -on → -a |
+   | criterion | criteria | Greek -on → -a |
+   | datum | data | Latin -um → -a |
+   | medium | media | Latin -um → -a |
+   | ovum | ova | Latin -um → -a |
+   | bacterium | bacteria | Latin -um → -a |
+   | curriculum | curricula | Latin -um → -a |
+   | radius | radii | Latin -us → -i |
+   | fungus | fungi | Latin -us → -i |
+   | formula | formulae / formulas | Latin -a → -ae |
+   | analysis | analyses | Greek -is → -es |
+   | crisis | crises | Greek -is → -es |
+   | index | indices / indexes | Latin -ex → -ices |
+   | appendix | appendices / appendixes | Latin -ix → -ices |
 
 3. **What is the plural of the word 'index'?** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
    ক. indices
@@ -1600,7 +4807,34 @@
    ঘ Indexs
 
    answer: ক — indices  
-   explanation: The formal plural of 'index' is 'indices' (though 'indexes' is also sometimes used in publishing).
+   explanation: **Correct answer: (ক) indices.** *Index* comes from Latin, and its classical plural is *indices* (Latin *-ex → -ices*), the form grammar books and exam keys give.
+
+   Note: English dictionaries list **both** *indices* and *indexes* as correct plurals. In practice, *indexes* is common for the alphabetical lists at the back of books, while *indices* is common in mathematics, science and economics (for example, *price indices*, array *indices*). The question asks for "the plural" in the grammar-book sense, so the key is *indices*.
+
+   **Why the other options are wrong**
+
+   - (খ) Indexes — also used in modern English, but it is the regular English plural; the expected classical answer is *indices*.
+   - (গ) Index — this is the singular.
+   - (ঘ) Indexs — misspelled; nouns ending in *-x* add *-es*, not *-s*.
+
+   **Remember for the exam**
+
+   | Singular | Plural | Pattern |
+   |---|---|---|
+   | phenomenon | phenomena | Greek -on → -a |
+   | criterion | criteria | Greek -on → -a |
+   | datum | data | Latin -um → -a |
+   | medium | media | Latin -um → -a |
+   | ovum | ova | Latin -um → -a |
+   | bacterium | bacteria | Latin -um → -a |
+   | curriculum | curricula | Latin -um → -a |
+   | radius | radii | Latin -us → -i |
+   | fungus | fungi | Latin -us → -i |
+   | formula | formulae / formulas | Latin -a → -ae |
+   | analysis | analyses | Greek -is → -es |
+   | crisis | crises | Greek -is → -es |
+   | index | indices / indexes | Latin -ex → -ices |
+   | appendix | appendices / appendixes | Latin -ix → -ices |
 
 4. **What is the plural number of 'Ovum'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Ovams  
@@ -1609,7 +4843,34 @@
    ঘ. None
 
    answer: গ — Ova  
-   explanation: Latin nouns ending in -um form the plural in -a, so ovum becomes ova.
+   explanation: **Correct answer: (গ) Ova.** *Ovum* is a Latin noun, and Latin nouns ending in *-um* form the plural with *-a*: one *ovum*, many *ova*.
+
+   An *ovum* is a female egg cell (a biology term). English kept the Latin plural, exactly like *datum → data*, *medium → media* and *bacterium → bacteria*.
+
+   **Why the other options are wrong**
+
+   - (ক) Ovams — not a real form; there is no *-ams* plural.
+   - (খ) Ovames — not a real form.
+   - (ঘ) None — wrong, because (গ) *Ova* is correct.
+
+   **Remember for the exam**
+
+   | Singular | Plural | Pattern |
+   |---|---|---|
+   | phenomenon | phenomena | Greek -on → -a |
+   | criterion | criteria | Greek -on → -a |
+   | datum | data | Latin -um → -a |
+   | medium | media | Latin -um → -a |
+   | ovum | ova | Latin -um → -a |
+   | bacterium | bacteria | Latin -um → -a |
+   | curriculum | curricula | Latin -um → -a |
+   | radius | radii | Latin -us → -i |
+   | fungus | fungi | Latin -us → -i |
+   | formula | formulae / formulas | Latin -a → -ae |
+   | analysis | analyses | Greek -is → -es |
+   | crisis | crises | Greek -is → -es |
+   | index | indices / indexes | Latin -ex → -ices |
+   | appendix | appendices / appendixes | Latin -ix → -ices |
 
 5. **Masculine gender of 'deer'.....** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. Buck  
@@ -1618,7 +4879,38 @@
    ঘ. Duck
 
    answer: ক — Buck  
-   explanation: The male deer is a buck and the female is a doe.
+   explanation: **Correct answer: (ক) Buck.** A male deer is called a *buck* (also *stag*), and a female deer is called a *doe*.
+
+   *Gender* in grammar shows whether a noun names a male (*masculine*), a female (*feminine*), either (*common*) or a thing (*neuter*). Many animals have separate words for the male and the female. For deer: male = *buck* or *stag* (for the red deer, also *hart*), female = *doe* (red deer: *hind*), young = *fawn*.
+
+   **Why the other options are wrong**
+
+   - (খ) Doe — the female deer, not the male.
+   - (গ) Mate — a partner of either sex; it is not a gender word.
+   - (ঘ) Duck — the female of *drake*; it is a bird, not a deer.
+
+   **Remember for the exam**
+
+   | Masculine | Feminine |
+   |---|---|
+   | buck / stag (deer) | doe / hind |
+   | stallion (horse) | mare |
+   | bull | cow |
+   | boar (pig) | sow |
+   | drake | duck |
+   | gander | goose |
+   | ram | ewe |
+   | fox | vixen |
+   | colt | filly |
+   | cock | hen |
+   | lad | lass |
+   | bachelor | spinster / maid |
+   | peer | peeress |
+   | wizard | witch |
+   | monk | nun |
+
+   - *Common gender*: either sex — *parent, child, friend, teacher, pony*.
+   - *Neuter gender*: things without life — *table, pillow, book*.
 
 6. **Which of the following has no plural form?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) analysis  
@@ -1627,7 +4919,27 @@
    (ঘ) soap
 
    answer: ঘ — soap  
-   explanation: Soap is an uncountable substance noun, so it has no ordinary plural; the others form analyses, crises and lice.
+   explanation: **Correct answer: (ঘ) soap.** *Soap* is a *material noun* — the name of a substance — so in ordinary grammar it is *uncountable* and has no regular plural; we say *a bar of soap* or *some soap*.
+
+   An *uncountable noun* names something we measure rather than count, so it does not take *a/an* or a plural *-s* in normal use. The other three words are countable nouns with special (irregular) plurals:
+
+   - *analysis → analyses*
+   - *crisis → crises*
+   - *louse → lice*
+
+   Note: dictionaries do allow *soaps* in two special uses — "kinds of soap" and "soap operas" (TV serials). The exam asks about ordinary usage, where *soap* is uncountable.
+
+   **Why the other options are wrong**
+
+   - (ক) analysis — plural *analyses* (Greek *-is → -es*).
+   - (খ) crisis — plural *crises*.
+   - (গ) louse — plural *lice* (vowel change, like *mouse → mice*).
+
+   **Remember for the exam**
+
+   - Common uncountable nouns: *water, gold, rice, soap, furniture, information, advice, luggage, baggage, news, scenery, equipment, machinery, poetry*.
+   - Use a unit word to count them: *a piece of advice, a bar of soap, an item of news*.
+   - Irregular plurals by vowel change: *man → men, foot → feet, tooth → teeth, goose → geese, mouse → mice, louse → lice*.
 
 7. **Identify the feminine gender.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) peer  
@@ -1636,7 +4948,38 @@
    (ঘ) boar
 
    answer: গ — spinster  
-   explanation: A spinster is an unmarried woman; peer and parent are common gender and a boar is male.
+   explanation: **Correct answer: (গ) spinster.** A *spinster* is a woman who has never married, so it is a feminine noun; its masculine is *bachelor*.
+
+   Nouns have four genders. *Masculine* names a male, *feminine* names a female, *common* gender can be either, and *neuter* names a lifeless thing. *Spinster* can only refer to a woman, so it is feminine. (The word is now often seen as old-fashioned or unkind, but it is the standard grammar-book example.)
+
+   **Why the other options are wrong**
+
+   - (ক) peer — in the sense of a nobleman it is masculine; its feminine is *peeress*. In the sense "a person of the same age or rank" it is common gender.
+   - (খ) parent — common gender (father or mother).
+   - (ঘ) boar — a male pig; the feminine is *sow*.
+
+   **Remember for the exam**
+
+   | Masculine | Feminine |
+   |---|---|
+   | buck / stag (deer) | doe / hind |
+   | stallion (horse) | mare |
+   | bull | cow |
+   | boar (pig) | sow |
+   | drake | duck |
+   | gander | goose |
+   | ram | ewe |
+   | fox | vixen |
+   | colt | filly |
+   | cock | hen |
+   | lad | lass |
+   | bachelor | spinster / maid |
+   | peer | peeress |
+   | wizard | witch |
+   | monk | nun |
+
+   - *Common gender*: either sex — *parent, child, friend, teacher, pony*.
+   - *Neuter gender*: things without life — *table, pillow, book*.
 
 8. **Which is not plural?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) Analysis  
@@ -1645,7 +4988,36 @@
    (ঘ) Oxen
 
    answer: ক — Analysis  
-   explanation: Analysis is singular (plural analyses); flora, seraphim and oxen are all plural forms.
+   explanation: **Correct answer: (ক) Analysis.** *Analysis* is a singular noun; its plural is *analyses* (Greek nouns ending in *-is* change to *-es*).
+
+   The other words are plural forms:
+
+   - *Seraphim* — the Hebrew-style plural of *seraph* (an angel).
+   - *Oxen* — the old English plural of *ox*, like *child → children*.
+   - *Flora* — the plants of a region. Exam guides treat it as a collective noun alongside *fauna*, so it is not the expected answer here.
+
+   Note: dictionaries such as Wiktionary actually list *flora* as singular (plural *floras* or *florae*), so strictly both (ক) and (খ) are "not plural". *Analysis* is the clear, intended answer because it is plainly singular with a well-known plural form.
+
+   **Why the other options are wrong**
+
+   - (খ) Flora — treated as a collective (plural-sense) noun in exam grammar; see the note above.
+   - (গ) Seraphim — plural of *seraph*.
+   - (ঘ) Oxen — plural of *ox*.
+
+   **Remember for the exam**
+
+   | Singular | Plural |
+   |---|---|
+   | analysis | analyses |
+   | basis | bases |
+   | thesis | theses |
+   | hypothesis | hypotheses |
+   | seraph | seraphim |
+   | cherub | cherubim |
+   | ox | oxen |
+   | child | children |
+   | alumnus | alumni |
+   | alga | algae |
 
 9. **Which one of the following words is masculine?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) Mare  
@@ -1654,7 +5026,38 @@
    d) Pony
 
    answer: b — Lad  
-   explanation: A lad is a boy, so it is masculine; mare is a female horse and pony and pillow are not gendered.
+   explanation: **Correct answer: (b) Lad.** A *lad* is a boy or young man, so it is a masculine noun; its feminine is *lass*.
+
+   A *masculine* noun names a male. *Lad* is used only for males (*a young lad*, *the lads*). Its pair word for a girl or young woman is *lass*.
+
+   **Why the other options are wrong**
+
+   - (a) Mare — an adult female horse, so it is feminine (male: *stallion*).
+   - (c) pillow — a thing without life, so it is neuter gender.
+   - (d) Pony — a small kind of horse of either sex, so it is common gender.
+
+   **Remember for the exam**
+
+   | Masculine | Feminine |
+   |---|---|
+   | buck / stag (deer) | doe / hind |
+   | stallion (horse) | mare |
+   | bull | cow |
+   | boar (pig) | sow |
+   | drake | duck |
+   | gander | goose |
+   | ram | ewe |
+   | fox | vixen |
+   | colt | filly |
+   | cock | hen |
+   | lad | lass |
+   | bachelor | spinster / maid |
+   | peer | peeress |
+   | wizard | witch |
+   | monk | nun |
+
+   - *Common gender*: either sex — *parent, child, friend, teacher, pony*.
+   - *Neuter gender*: things without life — *table, pillow, book*.
 
 10. **The plural form of index is?** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
    a) Indices  
@@ -1663,7 +5066,27 @@
    d) Indicess
 
    answer: a — Indices  
-   explanation: The Latin plural of index is indices, though "indexes" is accepted for books.
+   explanation: **Correct answer: (a) Indices.** *Index* comes from Latin, and its Latin-style plural is *indices*. The regular English plural *indexes* is also correct.
+
+   Many English words borrowed from Latin end in **-ex** or **-ix**. Their classical plural changes the ending to **-ices**: *index → indices*, *vertex → vertices*, *matrix → matrices*, *appendix → appendices*. Modern English also allows the ordinary **-es** plural for most of them: *indexes*, *appendixes*. In practice, *indexes* is common for the lists at the back of books, while *indices* is common in mathematics, science and economics (e.g. price indices). Exams that ask for "the plural of index" expect the Latin form, *indices*.
+
+   **Why the other options are wrong**
+   - (b) *Indexes* is a correct English plural, but the exam wants the classical plural; *indices* is the standard key.
+   - (c) *Indexis* is not a word.
+   - (d) *Indicess* is a misspelling.
+
+   **Remember for the exam**
+
+   | Singular | Plural |
+   |---|---|
+   | index | indices / indexes |
+   | vertex | vertices |
+   | matrix | matrices |
+   | appendix | appendices / appendixes |
+   | axis | axes |
+   | crisis | crises |
+   | criterion | criteria |
+   | datum | data |
 
 11. **Which is plural –** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) Formula  
@@ -1672,7 +5095,24 @@
    d) Agendam
 
    answer: b — Memoranda  
-   explanation: Memoranda is the plural of memorandum; formula and vertex are singular.
+   explanation: **Correct answer: (b) Memoranda.** *Memoranda* is the Latin plural of *memorandum* (a short written note or record).
+
+   Latin nouns that end in **-um** usually form their classical plural with **-a**: *memorandum → memoranda*, *datum → data*, *medium → media*, *curriculum → curricula*. English also accepts *memorandums*. Since *memoranda* is already a plural form, it is the answer.
+
+   **Why the other options are wrong**
+   - (a) *Formula* is singular. Its plurals are *formulae* or *formulas*.
+   - (c) *Vertex* is singular. Its plural is *vertices*.
+   - (d) *Agendam* is not a word. *Agenda* (a list of items for a meeting) is used as a singular today, and its plural is *agendas*.
+
+   **Remember for the exam**
+
+   | Ending | Singular → Plural |
+   |---|---|
+   | -um → -a | memorandum → memoranda, datum → data, medium → media, stratum → strata |
+   | -us → -i | alumnus → alumni, radius → radii, stimulus → stimuli, fungus → fungi |
+   | -a → -ae | formula → formulae, alumna → alumnae, antenna → antennae |
+   | -on → -a | phenomenon → phenomena, criterion → criteria |
+   | -is → -es | crisis → crises, analysis → analyses, thesis → theses |
 
 12. **Which one is masculine word?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Marc  
@@ -1681,7 +5121,29 @@
    ঘ. Pony
 
    answer: খ — Lad  
-   explanation: A lad is a young boy, so the word is masculine.
+   explanation: **Correct answer: (খ) Lad.** A *lad* is a boy or a young man, so it is a masculine noun. Its feminine partner is *lass*.
+
+   In English grammar, **gender** of a noun tells whether it names a male (masculine), a female (feminine), either sex (common), or a thing with no sex (neuter). *Lad* always refers to a male, so it is masculine.
+
+   **Why the other options are wrong**
+   - *Marc* is not a common English noun (it is a man's first name, or the leftover pulp after pressing grapes). It is most likely a misprint of *mare*, which is a female horse, i.e. feminine.
+   - *Pillow* is a thing, so it is neuter.
+   - *Pony* is a small horse of either sex, so it is common gender.
+
+   **Remember for the exam**
+
+   | Masculine | Feminine |
+   |---|---|
+   | lad | lass |
+   | stag | hind |
+   | drake | duck |
+   | colt | filly |
+   | horse / stallion | mare |
+   | bachelor | spinster / maid |
+   | wizard | witch |
+   | monk | nun |
+   | nephew | niece |
+   | gander | goose |
 
 13. **Which word remains same in plural form?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Aircraft  
@@ -1690,7 +5152,20 @@
    ঘ. Teach
 
    answer: ক — Aircraft  
-   explanation: Aircraft has the same form in singular and plural; mouse becomes mice.
+   explanation: **Correct answer: (ক) Aircraft.** *Aircraft* has the same form in the singular and the plural: *one aircraft, two aircraft*.
+
+   Some English nouns show **zero plural**, meaning the plural looks exactly like the singular. *Craft* in the sense of "vessel" belongs to this group, and so do its compounds: *aircraft*, *spacecraft*, *watercraft*, *hovercraft*. Many animal names also behave this way: *sheep*, *deer*, *swine*, *cod*, *salmon*.
+
+   **Why the other options are wrong**
+   - *Intention* takes a regular plural: *intentions*.
+   - *Mouse* changes its vowel in the plural: *mice*.
+   - *Teach* is a verb, not a noun, so it has no plural.
+
+   **Remember for the exam**
+   - Same in singular and plural: aircraft, spacecraft, sheep, deer, swine, series, species, means, corps.
+   - Vowel-change plurals: mouse → mice, louse → lice, goose → geese, foot → feet, tooth → teeth, man → men.
+   - Old *-en* plurals: ox → oxen, child → children.
+   - *Craft* meaning "skill" is different: its plural is *crafts* (arts and crafts).
 
 14. **'Alumni' is the plural of:** *[BREB Assistant Enforcement Coordinator 2021 compact it 142 (ET: N/A)]*  
    ক. Aluminus  
@@ -1699,7 +5174,27 @@
    ঘ. Aluminise
 
    answer: গ — Alumnus  
-   explanation: Alumnus is the masculine singular whose plural is alumni; alumna gives alumnae.
+   explanation: **Correct answer: (গ) Alumnus.** *Alumni* is the Latin plural of *alumnus*, which means a former student of a school, college or university.
+
+   Latin nouns ending in **-us** usually form their plural with **-i**: *alumnus → alumni*, *radius → radii*, *stimulus → stimuli*. The female form is *alumna*, and its plural is *alumnae*. In everyday English, *alumni* is used for a mixed group of men and women.
+
+   **Why the other options are wrong**
+   - *Aluminus* is a misspelling; it is not a word.
+   - *Alumnous* is not a word.
+   - *Aluminise* is a verb meaning to coat something with aluminium. It has nothing to do with former students.
+
+   **Remember for the exam**
+
+   | Singular | Plural |
+   |---|---|
+   | alumnus (male) | alumni |
+   | alumna (female) | alumnae |
+   | radius | radii |
+   | nucleus | nuclei |
+   | syllabus | syllabi / syllabuses |
+   | fungus | fungi |
+   | cactus | cacti / cactuses |
+   | stimulus | stimuli |
 
 15. **Which one of the following is singular number?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
    (a) Phenomenon  
@@ -1708,7 +5203,28 @@
    (d) crises
 
    answer: a — Phenomenon  
-   explanation: Phenomenon is singular (plural phenomena); lice, mice and crises are all plural.
+   explanation: **Correct answer: (a) Phenomenon.** *Phenomenon* (a fact or event that can be observed) is singular. Its plural is *phenomena*.
+
+   *Phenomenon* comes from Greek. Greek nouns ending in **-on** usually form the plural with **-a**: *phenomenon → phenomena*, *criterion → criteria*. A common mistake is to say "this phenomena"; *phenomena* is always plural.
+
+   **Why the other options are wrong**
+   - (b) *lice* is the plural of *louse*.
+   - (c) *mice* is the plural of *mouse*.
+   - (d) *crises* is the plural of *crisis* (Greek -is → -es).
+
+   **Remember for the exam**
+
+   | Singular | Plural |
+   |---|---|
+   | phenomenon | phenomena |
+   | criterion | criteria |
+   | crisis | crises |
+   | basis | bases |
+   | hypothesis | hypotheses |
+   | louse | lice |
+   | mouse | mice |
+   | datum | data |
+   | bacterium | bacteria |
 
 ### Articles & Determiners (13)
 
@@ -1719,7 +5235,28 @@
    d) What
 
    answer: a — How much  
-   explanation: Sugar is uncountable, so quantity is asked with "how much" rather than "how many".
+   explanation: **Correct answer: (a) How much.** *Sugar* is an uncountable noun, and we ask about the amount of an uncountable noun with **how much**.
+
+   A **countable noun** names things we can count one by one (*one cup, two cups*). An **uncountable noun** names a mass or substance that we measure, not count (*sugar, milk, water, rice, money, information*). English uses different question words for them:
+   - **How much** + uncountable noun: *How much sugar? How much money?*
+   - **How many** + plural countable noun: *How many spoons? How many books?*
+
+   **Why the other options are wrong**
+   - (b) *How many* needs a plural countable noun, e.g. *How many spoons of sugar?*
+   - (c) *What many* is not an English phrase.
+   - (d) *What sugar* asks which kind of sugar, not the amount.
+
+   **Remember for the exam**
+
+   | With uncountable nouns | With countable nouns |
+   |---|---|
+   | much | many |
+   | a little / little | a few / few |
+   | a great deal of | a great number of |
+   | less | fewer |
+   | amount of | number of |
+
+   Words that go with both: *some, any, a lot of, lots of, plenty of, enough, most, all, no*.
 
 2. **There is _____ milk in the bottle.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. very few  
@@ -1728,7 +5265,28 @@
    ঘ. small
 
    answer: খ — a little  
-   explanation: "A little" means some milk is there; "very little" would stress that there is almost none.
+   explanation: **Correct answer: (খ) a little.** *Milk* is uncountable, so it takes *little*, not *few*. *A little* means "some, a small but useful amount": *There is a little milk in the bottle.*
+
+   The article *a* changes the meaning of *little* and *few*:
+   - **a little / a few** = some, a small amount that is usually enough (positive idea).
+   - **little / few** (often *very little / very few*) = almost none, not enough (negative idea).
+
+   So *There is a little milk* says some milk is there. *There is very little milk* is also grammatical, but it stresses that almost no milk is left. With no extra context, exam keys pick *a little*, the neutral positive form.
+
+   **Why the other options are wrong**
+   - *very few* goes only with plural countable nouns (*very few bottles*), not with *milk*.
+   - *very little* is grammatical but carries the negative meaning "hardly any". The exam key prefers *a little*.
+   - *small* is an adjective of size. We say *a small amount of milk*, not *small milk*.
+
+   **Remember for the exam**
+
+   | Countable (plural) | Uncountable | Meaning |
+   |---|---|---|
+   | a few | a little | some (positive) |
+   | few / very few | little / very little | almost none (negative) |
+   | the few | the little | the small amount that exists, all of it |
+
+   Example: *The few friends he had helped him* (all of them). *I spent the little money I had* (all of it).
 
 3. **Indicate the correct sentence ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) An ant is the intelligent insect  
@@ -1737,7 +5295,22 @@
    (d) An ant is a intelligent insect
 
    answer: b — The ant is an intelligent insect  
-   explanation: "The ant" is the definite generic form for a species, and "an" is needed before the vowel sound in "intelligent".
+   explanation: **Correct answer: (b) The ant is an intelligent insect.** *The* + singular noun can stand for a whole species, and *an* is used before the vowel sound of *intelligent*.
+
+   **Generic "the":** when we talk about a whole class of animals or things, we can use *the* with a singular countable noun: *The ant is an intelligent insect*, *The tiger is a wild animal*, *The cow is a useful animal*. Here *the ant* means ants in general, not one particular ant.
+
+   **"A" or "an":** the choice depends on the first **sound**, not the first letter. *Intelligent* begins with a vowel sound /ɪ/, so it takes *an*: *an intelligent insect*. The complement (*an intelligent insect*) is just one member of the class "insects", so it takes the indefinite article, not *the*.
+
+   **Why the other options are wrong**
+   - (a) *the intelligent insect* wrongly suggests the ant is the only intelligent insect.
+   - (c) *A ant* is wrong: *ant* begins with a vowel sound, so it needs *an*.
+   - (d) *a intelligent* is wrong: it must be *an intelligent*.
+
+   **Remember for the exam**
+   - Generic singular: *The horse is a noble animal.* Generic plural (no article): *Horses are noble animals.*
+   - *an* before vowel sounds: *an hour, an honest man, an MA, an X-ray*.
+   - *a* before consonant sounds: *a university, a European, a one-taka note, a uniform*.
+   - *Man* used for the human race takes no article: *Man is mortal.*
 
 4. **There is ______ on the roads today.** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
    (a) Few traffics  
@@ -1747,7 +5320,20 @@
    **Ans: c**
 
    answer: c — Too much traffic  
-   explanation: Traffic is uncountable, so it takes "much", and "too much" conveys the excess.
+   explanation: **Correct answer: (c) Too much traffic.** *Traffic* is an uncountable noun, so it takes *much*, not *many*, and it never takes a plural *-s*.
+
+   *Traffic* means the vehicles moving on the roads as a mass, so we cannot count "one traffic, two traffics". Quantifiers for uncountable nouns are *much, little, a lot of*. *Too much* means "more than is good or wanted", which fits the idea of crowded roads: *There is too much traffic on the roads today.*
+
+   **Why the other options are wrong**
+   - (a) *Few traffics* is wrong twice: *traffic* has no plural, and *few* goes only with countable nouns.
+   - (b) *Very much traffic* is awkward. *Much* is mainly used in questions and negative sentences; in a positive sentence we say *a lot of traffic* or *heavy traffic*.
+   - The second (c), *Too many traffic*, uses *many*, which needs a plural countable noun.
+
+   **Remember for the exam**
+   - Uncountable nouns that are often tested: *traffic, information, advice, furniture, luggage, baggage, news, equipment, scenery, machinery, poetry*.
+   - They take a singular verb and no *a/an*: *The news is good.* *She gave me some advice* (not *an advice*).
+   - To count them, use a unit: *a piece of advice, an item of news, a piece of furniture*.
+   - *Heavy traffic* is the natural collocation; *traffic jam* is countable (*two traffic jams*).
 
 5. **Which is the correct article? metre is ______ unit of length.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) an  
@@ -1756,7 +5342,24 @@
    (ঘ) no article required
 
    answer: খ — a  
-   explanation: "Unit" begins with the consonant sound /j/, so it takes "a" rather than "an".
+   explanation: **Correct answer: (খ) a.** *Unit* starts with the consonant sound /j/ ("you"), so it takes *a*: *Metre is a unit of length.*
+
+   The choice between *a* and *an* depends on how the next word **sounds**, not how it is spelled. *Unit* begins with the letter *u*, but we pronounce it "yoo-nit". The /j/ sound at the start is a consonant sound, so the article is *a*. The noun is singular and countable, and the metre is one of several units of length (metre, foot, mile ...), so the indefinite article fits.
+
+   **Why the other options are wrong**
+   - (ক) *an* is used only before a vowel sound. *Unit* does not start with one.
+   - (গ) *the* would mean the one and only unit of length. The sentence simply classifies the metre as one unit among many.
+   - (ঘ) A singular countable noun like *unit* cannot stand without an article here.
+
+   **Remember for the exam**
+
+   | Takes "a" (consonant sound) | Takes "an" (vowel sound) |
+   |---|---|
+   | a unit, a university, a uniform | an umbrella, an uncle |
+   | a European, a eulogy | an egg, an engineer |
+   | a one-day match, a once-famous star | an only child |
+   | a horse, a hotel | an hour, an honest man, an heir |
+   | a useful book | an MP, an MBA, an SOS, an X-ray |
 
 6. **Choose the right determined: ‘You can park on ______ side of the street’.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) both  
@@ -1765,7 +5368,26 @@
    (ঘ) these
 
    answer: গ — either  
-   explanation: "Either side" means one or the other of the two sides, which fits a singular noun.
+   explanation: **Correct answer: (গ) either.** *Either* is a determiner that goes with a **singular** noun. In *on either side of the street* it means "on each of the two sides" (you may use one side or the other).
+
+   A **determiner** is a word placed before a noun to show which one or how many (*a, the, this, some, each, either*). The word *side* in the sentence is singular, and a street has exactly two sides. *Either* is the determiner made for this case: it refers to one of two, and it takes a singular noun. Dictionaries note that *on either side* can also mean "on both sides", as in *There are shops on either side of the road.*
+
+   **Why the other options are wrong**
+   - (ক) *both* needs a plural noun: *both sides*, not *both side*.
+   - (খ) *many* needs a plural noun and does not suit a set of only two.
+   - (ঘ) *these* is plural and needs *these sides*.
+
+   **Remember for the exam**
+
+   | Determiner | Noun form | Meaning |
+   |---|---|---|
+   | either | singular | one or the other of two |
+   | neither | singular | not one and not the other of two |
+   | both | plural | the two together |
+   | each | singular | every one, taken separately (two or more) |
+   | every | singular | all members of a group of three or more |
+
+   *Either / neither + of* needs *the/these/my* + plural noun: *either of the sides*.
 
 7. **There are ______ opportunities to learn from this excellent project.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) Plentiful  
@@ -1774,7 +5396,22 @@
    d) unlikely
 
    answer: b — many  
-   explanation: "Opportunities" is a countable plural, so "many" is the natural quantifier after "there are".
+   explanation: **Correct answer: (b) many.** *Opportunities* is a plural countable noun, and *many* is the standard quantifier for plural countable nouns: *There are many opportunities to learn from this project.*
+
+   A **quantifier** is a word that tells how much or how many. *Many* is used with plural countable nouns (*many books, many chances*); *much* is used with uncountable nouns (*much time*). After *there are*, *many* is the natural, neutral choice.
+
+   The adjective *plentiful* means "available in large amounts". It is grammatical before a noun (*plentiful supplies*), so *plentiful opportunities* is not strictly wrong, but it is far more common after a verb (*Opportunities are plentiful*). The exam key wants the basic quantifier *many*.
+
+   **Why the other options are wrong**
+   - (a) *Plentiful* is a possible but less natural choice; the expected quantifier is *many*.
+   - (c) *likely* means "probably going to happen". *Likely opportunities* does not fit the meaning of the sentence.
+   - (d) *unlikely* contradicts *excellent project* and also does not fit the meaning.
+
+   **Remember for the exam**
+   - *many / a great many / a large number of* + plural countable noun.
+   - *much / a great deal of / a large amount of* + uncountable noun.
+   - *a lot of / lots of / plenty of* + either kind.
+   - Collocations: *plentiful supply*, *ample opportunity*, *golden opportunity*, *seize / grab an opportunity*.
 
 8. **As ______ of the students can afford this high tuition fee, will need scholarships.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) few/most  
@@ -1783,7 +5420,21 @@
    d) few/none
 
    answer: a — few/most  
-   explanation: Since few students can afford the fee, most of them will need scholarships.
+   explanation: **Correct answer: (a) few/most.** *As few of the students can afford this high tuition fee, most will need scholarships.* Only a small number can pay, so the majority will need help.
+
+   *Few* (without *a*) is a negative quantifier: it means "almost none, not many". So the first clause says that only a small number of students can pay the high fee. The logical result is that the remaining large group, *most* of them, will need scholarships. The two words make a cause-and-effect pair that agrees in meaning.
+
+   **Why the other options are wrong**
+   - (b) *none/nobody*: if none can afford the fee, saying nobody will need scholarships is a contradiction.
+   - (c) *some/they*: if some can afford it, it does not follow that *they* (the same students) need scholarships. The logic is reversed.
+   - (d) *few/none*: if few can pay, it is illogical that none will need scholarships.
+
+   **Remember for the exam**
+   - **few** = not many (negative): *Few people came* (disappointing).
+   - **a few** = some (positive): *A few people came* (at least some).
+   - **quite a few** = a fairly large number.
+   - **most** = the majority; **most of the** + specific group: *most of the students*.
+   - *As* at the start of a sentence often means *because*: *As it was raining, we stayed home.*
 
 9. **Choose the correct answer ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) The gold is a precious metal  
@@ -1791,8 +5442,20 @@
    (গ) Gold is a precious metal.  
    (ঘ) Gold is precious metal.
 
-   answer: গ — Gold is a precious metal  
-   explanation: A material noun used in a general sense takes no article, but the singular countable complement "metal" needs "a".
+   answer: গ — Gold is a precious metal.  
+   explanation: **Correct answer: (গ) Gold is a precious metal.** *Gold* is a material noun used in a general sense, so it takes **no article**. *Metal* here is a singular countable noun (one metal among many), so it needs **a**.
+
+   A **material noun** names a substance: *gold, silver, iron, water, cotton, wood*. When we talk about the substance in general, it is uncountable and takes no article: *Gold is costly. Iron is useful.* The complement *a precious metal* puts gold into a class. Metals can be counted (*gold, silver and platinum are precious metals*), so the singular *metal* needs *a*.
+
+   **Why the other options are wrong**
+   - (ক) *The gold* refers to some particular gold (e.g. *the gold in this ring*), not gold in general.
+   - (খ) *A gold* is wrong; a material noun used in general cannot take *a/an*.
+   - (ঘ) *precious metal* without *a* leaves the singular countable noun *metal* with no article.
+
+   **Remember for the exam**
+   - No article with material, abstract and uncountable nouns used generally: *Gold is yellow. Honesty is the best policy. Milk is good for health.*
+   - *The* when the noun is made specific: *The gold of Africa*, *the honesty of the man*, *the milk in the jug*.
+   - A singular countable noun always needs a determiner: *a metal, the metal, this metal*.
 
 10. **I have enrolled of ________ European University.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. a  
@@ -1801,7 +5464,20 @@
    d. no article
 
    answer: a — a  
-   explanation: "European" begins with the consonant sound /j/, so it takes "a".
+   explanation: **Correct answer: (a) a.** *European* begins with the consonant sound /j/ ("yoo-ruh-pee-un"), so it takes *a*: *a European university*.
+
+   The choice between *a* and *an* depends on the first **sound** of the next word, not its first letter. *European* starts with the letter *E*, but its first sound is /j/, the same as the *y* in *yes*. That is a consonant sound, so the article is *a*. The noun phrase is not a known or named university here, so the indefinite article is correct. (Note: the question line itself has a small error; the normal phrasing is *enrolled in / at a European university*, not *enrolled of*.)
+
+   **Why the other options are wrong**
+   - (b) *an* is used before vowel sounds only, e.g. *an English university*.
+   - (c) *the* would point to one specific university already known to the listener; nothing in the sentence does that.
+   - (d) A singular countable noun like *university* needs an article.
+
+   **Remember for the exam**
+   - *a European, a university, a union, a useful tip, a ewe, a one-rupee coin* (consonant sound first).
+   - *an hour, an honour, an heir, an honest man* (silent *h*, so vowel sound first).
+   - *an MA, an FIR, an LLB, an SMS* (letters whose names start with a vowel sound).
+   - *a UN official, a UK citizen* (*U* is pronounced "you").
 
 11. **Which word is the determiner in the sentence “Will it take much time?”** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) Will  
@@ -1810,7 +5486,27 @@
    (d) time
 
    answer: c — much  
-   explanation: "Much" comes before the noun "time" to indicate quantity, which is what a determiner does.
+   explanation: **Correct answer: (c) much.** In *Will it take much time?*, *much* stands before the noun *time* and tells its quantity, which is the job of a determiner.
+
+   A **determiner** is a word placed before a noun to limit or specify it: which one, whose, or how much/how many. Articles (*a, an, the*), demonstratives (*this, that*), possessives (*my, your*) and quantifiers (*much, many, some, few*) are all determiners. Here *much* goes with the uncountable noun *time* and shows amount, so it is the determiner.
+
+   **Why the other options are wrong**
+   - (a) *Will* is an auxiliary (modal) verb that forms the future question.
+   - (b) *take* is the main verb.
+   - (d) *time* is the noun that the determiner describes.
+
+   **Remember for the exam**
+
+   | Type of determiner | Examples |
+   |---|---|
+   | Articles | a, an, the |
+   | Demonstratives | this, that, these, those |
+   | Possessives | my, your, his, her, its, our, their |
+   | Quantifiers | much, many, some, any, few, little, enough, several |
+   | Distributives | each, every, either, neither |
+   | Numbers | one, two, first, second |
+
+   A determiner always comes before a noun. If the word stands alone (*Much has changed*), it is acting as a pronoun.
 
 12. **"Why do you always buy five loaves, no ____ and ____?"** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922]*  
    (a) more/less  
@@ -1819,7 +5515,20 @@
    (d) many/little
 
    answer: a — more/less  
-   explanation: The idiom is "no more and no less", meaning exactly that number.
+   explanation: **Correct answer: (a) more/less.** The fixed phrase is **no more and no less** (also *no more, no less*), which means "exactly that number or amount".
+
+   The speaker is surprised that the person always buys exactly five loaves: *Why do you always buy five loaves, no more and no less?* The phrase stresses an exact quantity, not a bit above and not a bit below. *More* and *less* are the comparative words used in this idiom, and *no less* is accepted here even though *loaves* is countable, because it is a fixed expression about quantity.
+
+   **Why the other options are wrong**
+   - (b) *less/fewer* do not form a pair with opposite meanings; both mean "a smaller number".
+   - (c) *more/much*: *no much* is not English.
+   - (d) *many/little*: *no many* and *no little* are not English.
+
+   **Remember for the exam**
+   - *no more, no less* = exactly. *Nothing more, nothing less* is a variant.
+   - *no less than* + number = as many as (stresses that the number is large): *No less than 500 people came.*
+   - *no more than* = only (stresses that the number is small): *It costs no more than 10 taka.*
+   - Strict grammar: *fewer* with countable nouns (*fewer loaves*), *less* with uncountable nouns (*less bread*). Fixed phrases like *no more, no less* and *25 words or less* are accepted exceptions.
 
 13. **____ sun came out right after ____ rain and there was ____ beautiful rainbow in ____ sky.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
    (a) The/the/the/a  
@@ -1828,7 +5537,25 @@
    (d) The/the/a/the
 
    answer: d — The/the/a/the  
-   explanation: Sun and sky are unique so they take "the", the rain is a specific one just mentioned, and "a beautiful rainbow" is introduced for the first time.
+   explanation: **Correct answer: (d) The/the/a/the.** *The sun came out right after the rain and there was a beautiful rainbow in the sky.*
+
+   Each blank follows a basic article rule:
+   - **The sun**: there is only one sun, so a unique object takes *the*.
+   - **the rain**: it means the particular shower that had just fallen, which both speaker and listener know about, so it takes *the*.
+   - **a beautiful rainbow**: the rainbow is mentioned for the first time and is one of many possible rainbows, so it takes *a*.
+   - **the sky**: the sky is unique (like the sun, the moon, the earth), so it takes *the*.
+
+   **Why the other options are wrong**
+   - (a) *a* before *sky* breaks the unique-object rule, and *the beautiful rainbow* treats a first mention as already known.
+   - (b) *a rain* is wrong here; the rain is a specific, known event, and *the beautiful rainbow* is again a first mention.
+   - (c) *A sun* and *a sky* break the unique-object rule.
+
+   **Remember for the exam**
+   - *the* with unique things: *the sun, the moon, the sky, the earth, the world, the sea*.
+   - *the* for something already mentioned or known: *I saw a dog. The dog was black.*
+   - *a/an* for first mention of a singular countable noun.
+   - *the* with superlatives and ordinals: *the best, the first*.
+   - No article for *go to bed, go to school* (purpose), and for meals (*have lunch*).
 
 ### Narration (Direct & Indirect Speech) (11)
 
@@ -1838,8 +5565,20 @@
    গ) The man refused to confers his guilt.  
    ঘ) The man told that he did not confers guilt.
 
-   answer: ক — The man emphatically refused to confer guilt. (প্রশ্নপত্রের প্রদত্ত উত্তর)  
-   explanation: Direct speech-এ “No” দিয়ে জোরালো অস্বীকৃতি বোঝানো হয়েছে; তাই emphatically refused ব্যবহার করা হয়েছে।
+   answer: ক — The man emphatically refused to confer guilt.  
+   explanation: **Correct answer: (ক) The man emphatically refused to confer guilt.** It is the only option that is grammatical and keeps the meaning of the direct speech.
+
+   In indirect (reported) speech, short words like **Yes** and **No** are not copied. Instead, their meaning is expressed through the reporting verb or an adverb. Here *No* adds strong denial to *I refused*, so it is reported with the adverb **emphatically** (forcefully). The reporting verb *said* plus the speaker's own verb *refused* combine into one clause: *The man emphatically refused to confer guilt.* After *to*, the verb stays in its base form (*to confer*).
+
+   **Why the other options are wrong**
+   - (খ) *was stubborn enough to confer* changes the meaning (it says he did confer) and drops *guilt*.
+   - (গ) *to confers* is wrong: after *to* we use the base form, *to confer*.
+   - (ঘ) *did not confers* is wrong: after *did* we use the base form, *did not confer*. *Told that* also needs an object (*told me that*).
+
+   **Remember for the exam**
+   - *Yes* is reported as *replied in the affirmative* or *agreed*; *No* as *replied in the negative*, *refused* or *denied*.
+   - Infinitive and do-support always take the base verb: *to go*, *did not go* (never *to goes*, *did not goes*).
+   - Adverbs like *emphatically, angrily, politely* can carry the tone of the direct speech.
 
 2. **Pick appropriate word and complete the sentence: 'We asked him why he telephoned earlier.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    (a) did not  
@@ -1848,7 +5587,24 @@
    (d) would not
 
    answer: c — had not  
-   explanation: The reporting verb "asked" is past, so the earlier action takes the past perfect "had not telephoned".
+   explanation: **Correct answer: (c) had not.** *We asked him why he had not telephoned earlier.* The reporting verb *asked* is in the past, so a past action reported inside it moves back to the **past perfect** (*had* + past participle).
+
+   This rule is called **backshift** (sequence of tenses). When the reporting verb is past (*said, asked, told*), the tense of the reported clause usually moves one step back: present → past, past → past perfect. *Telephoned* is a past participle here, so it needs the auxiliary *had*: *why he had not telephoned*. Notice also that a reported question uses statement word order (*he had not telephoned*, not *had he not telephoned*).
+
+   **Why the other options are wrong**
+   - (a) *did not telephoned* is wrong: after *did*, the verb must be the base form (*did not telephone*).
+   - (b) *has not* is present perfect, which does not match the past reporting verb *asked*.
+   - (d) *would not telephoned* is wrong: after *would* comes the base form (*would not telephone*), and the meaning would change to unwillingness.
+
+   **Remember for the exam**
+
+   | Direct speech | Indirect (past reporting verb) |
+   |---|---|
+   | simple present (do) | simple past (did) |
+   | present continuous (is doing) | past continuous (was doing) |
+   | simple past (did) | past perfect (had done) |
+   | present perfect (has done) | past perfect (had done) |
+   | will / can / may | would / could / might |
 
 3. **The Manager said, "Well, what can I do for you?"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
    (a) The Manager asked what he could do for him.  
@@ -1856,8 +5612,28 @@
    (c) The Manager wanted to know what he could do for him.  
    (d) The Manager said that he couldn't do anything for him.
 
-   answer: c — The Manager wanted to know what he could do for him  
-   explanation: "Well" marks a polite offer, so the reporting verb becomes "wanted to know", the question turns into a statement and "can" shifts to "could".
+   answer: c — The Manager wanted to know what he could do for him.  
+   explanation: **Correct answer: (c) The Manager wanted to know what he could do for him.** It reports the question with a question-type reporting verb, keeps *what*, uses statement order and changes *can* to *could*.
+
+   To report a **wh-question** (a question starting with *what, why, how* ...):
+   - Use a reporting verb for questions: *asked, enquired, wanted to know, wondered*.
+   - Keep the question word (*what*) and use statement word order (*what he could do*, not *what could he do*).
+   - Backshift the verb: *can → could*.
+   - Change pronouns: *I → he*, *you → him*.
+   - Drop words like *Well*, which only start the sentence.
+
+   Strictly speaking, option (a) *The Manager asked what he could do for him* follows the same rules and is also acceptable; *asked* and *wanted to know* are both standard verbs for reporting questions. The exam key chose (c), so it is kept.
+
+   **Why the other options are wrong**
+   - (a) Grammatically fine and close in meaning; the key prefers *wanted to know*.
+   - (b) *wondered* means asking oneself, but the manager is clearly asking the customer.
+   - (d) It changes the offer of help into a refusal, which changes the meaning.
+
+   **Remember for the exam**
+   - Yes/no question → *asked if/whether*: *He asked if I was ready.*
+   - Wh-question → *asked + wh-word*: *He asked where I lived.*
+   - No question mark and no *do/does/did* in reported questions.
+   - *Can → could, will → would, may → might, shall → should*.
 
 4. **He said, "Can you sing?" And I said, "No"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
    (a) He asked me that could I sing and I refused.  
@@ -1865,8 +5641,23 @@
    (c) I denied, when he asked me if I could sing.  
    (d) He asked me if I could sing and I said no.
 
-   answer: b — He asked me if I could sing and I said that I couldn't  
-   explanation: An indirect yes/no question uses "if", and the bare "No" is reported as a negative statement.
+   answer: b — He asked me if I could sing and I said that I could't.  
+   explanation: **Correct answer: (b) He asked me if I could sing and I said that I couldn't.** A yes/no question is reported with *asked + if*, and the short answer *No* is expanded into a full negative statement.
+
+   The sentence has two parts:
+   - *He said, "Can you sing?"* is a **yes/no question**. It becomes *He asked me if (whether) I could sing*: reporting verb *asked*, connector *if*, statement order, *you → I*, *can → could*.
+   - *I said, "No"* is a one-word answer. Traditional narration rules do not keep *Yes/No* in reported speech; they expand it into a clause that repeats the auxiliary: *I said that I could not* (or *I replied in the negative*). (The option prints *could't*; it should be *couldn't*.)
+
+   **Why the other options are wrong**
+   - (a) *asked me that could I sing* is wrong: a reported question takes *if/whether*, not *that*, and uses statement order. *Refused* also changes the meaning.
+   - (c) *I denied* changes the meaning; denying is saying something is not true, not answering about ability.
+   - (d) *I said no* is common in informal English, but in exam narration the bare *No* is expanded, so (b) is the expected answer.
+
+   **Remember for the exam**
+   - *Yes* → *replied in the affirmative* / *said that I could*.
+   - *No* → *replied in the negative* / *said that I could not*.
+   - Yes/no question → *if / whether*; wh-question → keep the wh-word.
+   - Statement order after *if*: *if I could sing* (not *if could I sing*).
 
 5. **He said, "Will you listen to such a man?"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
    (a) He asked them will you listen to such a man.  
@@ -1874,8 +5665,33 @@
    (c) He asked them whether they would listen to such a man.  
    (d) He asked them whether they will listen to such a man.
 
-   answer: c — He asked them whether they would listen to such a man  
-   explanation: "Will" backshifts to "would" and the question becomes a "whether" clause in statement order.
+   answer: c — He asked them whether they would listen to such a man.  
+   explanation: **Correct answer: (c) He asked them whether they would listen to such a man.** A yes/no question is reported with *asked + whether/if*, in statement order, with *will* backshifted to *would*.
+
+   Steps to convert:
+   - Reporting verb *said* → *asked* (because it is a question).
+   - The question has no wh-word, so join with **whether** or **if**.
+   - Change word order from question (*will you listen*) to statement (*they would listen*).
+   - Change the pronoun *you → they* (the listeners) and add the object *them* after *asked*.
+   - Backshift the modal: *will → would*, since the reporting verb is past.
+
+   **Why the other options are wrong**
+   - (a) It keeps the question order and the original words (*will you listen*), which belongs only in direct speech.
+   - (b) It keeps question order (*are you listening*) and changes the tense to continuous.
+   - (d) *whether they will listen* fails to backshift *will* to *would* after the past reporting verb.
+
+   **Remember for the exam**
+
+   | Direct | Indirect (past reporting verb) |
+   |---|---|
+   | will | would |
+   | shall (future) | should / would |
+   | can | could |
+   | may | might |
+   | must | had to / must |
+   | would, could, should, might, ought to | no change |
+
+   Interrogative sentences: *said → asked / enquired*; join with *if/whether* (yes/no) or the wh-word itself.
 
 6. **He said to me, “Do read the holy Quran daily.”** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) He asked to me to read the holy Quran daily.  
@@ -1883,8 +5699,26 @@
    (c) He asked me to do read the holy Quran daily.  
    (d) He requested me to read the holy Quran daily.
 
-   answer: d — He requested me to read the holy Quran daily  
-   explanation: The emphatic "do read" makes it a request, so the reporting verb becomes "requested" and the imperative turns into a to-infinitive.
+   answer: d — He requested me to read the holy Quran daily.  
+   explanation: **Correct answer: (d) He requested me to read the holy Quran daily.** *Do* placed before an imperative verb (*Do read ...*) adds emphasis and earnestness, so the reporting verb becomes **requested** (or *earnestly requested / urged*), and the verb becomes a *to*-infinitive.
+
+   To report an **imperative sentence** (an order, request or advice):
+   - Change *said to* into a verb that shows the tone: *ordered, commanded, told* (order), *requested, begged* (request), *advised* (advice).
+   - Turn the verb into a *to*-infinitive: *read → to read*.
+   - The emphatic *do* is not kept in the reported clause; its feeling goes into the reporting verb.
+
+   Option (b) *He asked me to read ...* is also grammatical, and some books accept it. Exam narration rules, however, treat an emphatic *Do + verb* as an earnest request, so *requested* is the better choice.
+
+   **Why the other options are wrong**
+   - (a) *asked to me* is wrong; *ask* takes a direct object without *to*: *asked me*.
+   - (b) Grammatical, but it loses the earnest tone that *Do* adds.
+   - (c) *to do read* is wrong; the emphatic *do* cannot appear inside the infinitive.
+
+   **Remember for the exam**
+   - *Please / kindly* → *requested*: *"Please help me"* → *He requested me to help him.*
+   - *Let's* → *proposed / suggested that we should*.
+   - *Don't* → *told / forbade ... not to*: *He told me not to go.*
+   - Order in the imperative → *ordered / commanded*.
 
 7. **He said to me “What a nice man you are, sir” The correct indirect speech of this sentence is:** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) He asked me what a nice man I was.  
@@ -1893,8 +5727,24 @@
    (ঘ) He asked me what a nice man I was.  
    **উত্তর: খ**
 
-   answer: খ — Respectfully he exclaimed with joy that I was a very nice man  
-   explanation: An exclamatory sentence in indirect speech takes "exclaimed", and the vocative "sir" is reported as respectful address.
+   answer: খ — Respectfully he exclaimed with joy that I was a very nice man.  
+   explanation: **Correct answer: (খ) Respectfully he exclaimed with joy that I was a very nice man.** An exclamatory sentence is reported with *exclaimed with joy/sorrow/surprise* + *that*, the exclamation becomes a statement, and the vocative *sir* is shown by *respectfully*.
+
+   Rules for reporting an **exclamatory sentence** (one that shows strong feeling, often starting with *What* or *How*):
+   - Change *said to* into *exclaimed with joy* (or sorrow, wonder, etc., to suit the feeling).
+   - Join with *that*.
+   - Turn *What a / How* into *very* (or *great*) and use statement order: *What a nice man you are* → *that I was a very nice man*.
+   - A respectful address like *sir* is not repeated; it becomes *respectfully* (or *addressing me as sir*).
+
+   **Why the other options are wrong**
+   - (ক) and (ঘ) are printed identically. They use *asked* (for a question) and keep the exclamatory *what a* word order, so they are wrong.
+   - (গ) Uses both *addressing me as sir* and *respectfully*, which repeats the same idea, and it drops the article: *very nice man* should be *a very nice man*.
+
+   **Remember for the exam**
+   - *Alas!* → *exclaimed with sorrow*; *Hurrah!* → *exclaimed with joy*; *Bravo!* → *applauded*.
+   - *What a / How* → *very / great* in the reported clause.
+   - *Sir* → *respectfully*; *my dear / friends* → *addressing as dear/friends*.
+   - *Good morning* → *wished good morning*; *Thank you* → *thanked*.
 
 8. **Find out the correct indirect speech of the following sentence: He said to me, “Thank you.”** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
    (ক) He thanked me  
@@ -1903,7 +5753,25 @@
    (ঘ) He wished thank to me.
 
    answer: ক — He thanked me  
-   explanation: An expression of thanks is reported with the verb "thanked".
+   explanation: **Correct answer: (ক) He thanked me.** A short expression like *Thank you* is not copied into indirect speech. It is replaced by the matching reporting verb, **thanked**.
+
+   Some direct speech is a formula of politeness, a greeting or a wish rather than a statement. In indirect speech we do not write *that thank you*; we use a verb that does the same job. So *He said to me, "Thank you"* becomes *He thanked me*. The tense is simple past because *said* was simple past.
+
+   **Why the other options are wrong**
+   - (খ) *had thanked* is past perfect; it would mean the thanking happened before some other past event, which the sentence does not say.
+   - (গ) *told me that thank you* copies the words after *that*, which is not allowed in reported speech.
+   - (ঘ) *wished thank to me* is not English; *wish* is used for greetings, not for thanks.
+
+   **Remember for the exam**
+
+   | Direct speech | Indirect speech |
+   |---|---|
+   | "Thank you." | He thanked me. |
+   | "Good morning." | He wished me good morning. |
+   | "Good-bye." | He bade me good-bye. |
+   | "Congratulations!" | He congratulated me. |
+   | "Sorry!" | He apologised to me. |
+   | "Welcome!" | He welcomed me. |
 
 9. **He told me that he ______ watching the movie.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) is finished  
@@ -1912,7 +5780,20 @@
    d) not finished
 
    answer: c — had finished  
-   explanation: After the past reporting verb "told", the earlier completed action takes the past perfect.
+   explanation: **Correct answer: (c) had finished.** *He told me that he had finished watching the movie.* After the past reporting verb *told*, an action already completed is put in the **past perfect** (*had* + past participle).
+
+   The direct speech was probably *"I have finished watching the movie"* (present perfect). With a past reporting verb, tenses shift back one step: present perfect → past perfect. *Finish* is an active verb here (he finished the movie), so it needs the active auxiliary *had*, not a form of *be*.
+
+   **Why the other options are wrong**
+   - (a) *is finished* is passive and present; it does not match *told* and wrongly suggests he himself was finished.
+   - (b) *was finished* is passive (something was finished by someone) and does not fit *he ... watching the movie*.
+   - (d) *not finished* lacks an auxiliary verb, so it is not a complete verb phrase.
+
+   **Remember for the exam**
+   - Present perfect → past perfect: *"I have eaten"* → *He said that he had eaten.*
+   - Simple past → past perfect: *"I ate"* → *He said that he had eaten.*
+   - Past perfect stays past perfect.
+   - *finish / enjoy / avoid / mind* + verb-ing (gerund): *finished watching*, never *finished to watch*.
 
 10. **I said "If I were you, I wouldn't go". The indirect speech should be ____?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
    (a) I told him not to go  
@@ -1921,7 +5802,20 @@
    (d) I requested him not to go
 
    answer: c — I advised him not to go  
-   explanation: "If I were you, I wouldn't ..." is a piece of advice, so it is reported with "advised".
+   explanation: **Correct answer: (c) I advised him not to go.** *If I were you, I wouldn't ...* is a common way of giving advice, so it is reported with the verb **advised**, and the negative becomes *not to* + verb.
+
+   In indirect speech we often report the **purpose** of the words, not the exact words. *If I were you, I wouldn't go* does not describe a real condition; it is friendly advice meaning "Don't go". So the best reporting verb is *advised*, followed by the object and a negative infinitive: *advised him not to go*.
+
+   **Why the other options are wrong**
+   - (a) *told him not to go* is grammatical but sounds like an order and loses the advice tone.
+   - (b) *said him do not go* is wrong twice: *said* does not take a personal object (we say *told him*), and the imperative cannot be copied.
+   - (d) *requested* is for polite requests (*Please ...*), not for advice.
+
+   **Remember for the exam**
+   - *If I were you, I would ...* / *You had better ...* / *You should ...* → **advised**.
+   - *Please ...* → **requested**; order → **ordered / commanded**; *Let's ...* → **suggested / proposed**.
+   - Negative imperative → *not to + verb*: *"Don't smoke"* → *He advised me not to smoke.*
+   - Type-2 and type-3 conditionals usually keep their form in reported speech.
 
 11. **Father said, "The earth moves round the sun." Make it indirect speech.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) Father said that the earth had moved round the sun  
@@ -1930,7 +5824,22 @@
    (d) Father said that the earth moves round the sun
 
    answer: d — Father said that the earth moves round the sun  
-   explanation: Normally a past reporting verb ("said") changes the tense of the reported speech. But when the reported speech is a **universal truth**, its tense does not change. That the earth moves round the sun is always true, so: *Father said that the earth moves round the sun.*
+   explanation: **Correct answer: (d) Father said that the earth moves round the sun.** The reported clause states a **universal truth**, and a universal truth keeps its present tense even after a past reporting verb.
+
+   Normally a past reporting verb (*said*) shifts the reported tense back: present → past. The main exception is a statement that is always true: a scientific fact, a law of nature or a well-known proverb. Such facts do not stop being true when we report them, so the simple present stays: *the earth moves round the sun*.
+
+   **Why the other options are wrong**
+   - (a) *had moved* (past perfect) suggests the earth moved once in the past and stopped.
+   - (b) *has moved* (present perfect) suggests a completed action, not a permanent fact.
+   - (c) *moved* applies the normal backshift, which is not used for universal truths in exam narration.
+
+   **Remember for the exam**
+   Tense does **not** change in indirect speech when:
+   - the reported speech is a universal truth or scientific fact: *The teacher said that the sun rises in the east.*
+   - it is a habitual fact or proverb: *He said that honesty is the best policy.*
+   - the reporting verb is in the present or future: *He says that he is ill.*
+   - it describes a past historical event in the simple past (often kept): *He said that Columbus discovered America.*
+   - the verb is already *would, could, should, might, ought to*.
 
 ### Word Formation (Noun, Verb & Adjective Derivatives) (9)
 
@@ -1941,7 +5850,27 @@
    ঘ) Aspersions
 
    answer: ক — Amoral  
-   explanation: Amoral = a- (not/without) + moral। এখানে a- একটি prefix, যার অর্থ not বা without।
+   explanation: **Correct answer: (ক) Amoral.** *Amoral* is made of the prefix **a-** (meaning "not" or "without") + the word **moral**, so it means "not concerned with right or wrong".
+
+   A **prefix** is a small part added to the *front* of a word to change its meaning, like *un-* in *unhappy* or *re-* in *rewrite*. To test for a prefix, remove it and see if a real English word is left. From *amoral* we get *moral* — a real word. So *amoral* is clearly formed with a prefix.
+
+   **Why the other options are wrong:**
+   - **Authentic** — came into English as one whole word from Greek *authentikos*. Removing "a" leaves "uthentic", which is not a word.
+   - **Amnesia** — the "a-" was added in ancient Greek (*a-* + *mnesis*, memory), not in English. In English, "mnesia" is not a word on its own, so it is not an English prefix formation.
+   - **Aspersions** — from Latin *aspersio* (sprinkling). "Spersion" is not a word.
+
+   **Remember for the exam:**
+
+   | Prefix | Meaning | Example |
+   |---|---|---|
+   | a- / an- | not, without | amoral, atypical, anarchy |
+   | im- / in- | not | immoral, incorrect |
+   | un- | not | unfair |
+   | dis- | opposite / not | dishonest |
+   | mis- | wrongly | misuse |
+   | non- | not | non-violent |
+
+   - *Amoral* = without morals (does not care about right/wrong); *immoral* = knowingly wrong. Exams often ask this difference.
 
 2. **Which one is not an acceptable adjective form of the word “vary”?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) various  
@@ -1949,8 +5878,30 @@
     গ) variable  
     ঘ) varied
 
-    answer: খ — variful  
-    explanation: `vary` শব্দের গ্রহণযোগ্য adjective রূপগুলো হলো `various`, `variable` ও `varied`। `variful` বলে কোনো বৈধ ইংরেজি শব্দ নেই।
+   answer: খ — variful  
+   explanation: **Correct answer: (খ) variful.** *Variful* is not an English word, so it cannot be an adjective form of *vary*.
+
+   An **adjective** is a word that describes a noun. The verb *vary* (to change or be different) has several real adjective forms, and dictionaries list all three of the other options:
+
+   - **various** = of many different kinds — *various colours*.
+   - **variable** = likely to change — *variable weather*.
+   - **varied** = including many different types — *a varied diet*.
+
+   The suffix **-ful** (meaning "full of") is added to nouns, like *hope → hopeful*, *care → careful*. It is not added to *vary*, so *variful* does not exist in any dictionary.
+
+   **Why the other options are wrong:**
+   - **various**, **variable**, **varied** — all are accepted adjectives connected with *vary*, so none of them is the "not acceptable" form.
+
+   **Remember for the exam — word family of *vary*:**
+
+   | Part of speech | Word |
+   |---|---|
+   | Verb | vary |
+   | Nouns | variety, variation, variance, variant |
+   | Adjectives | various, variable, varied, variant |
+   | Adverbs | variously, variably |
+
+   - Common adjective suffixes: *-ous* (famous), *-able* (readable), *-ed* (talented), *-ful* (useful), *-ive* (active), *-al* (national).
 
 3. **The adjective form of "Sun" is:** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
    (a) Sunny  
@@ -1959,7 +5910,26 @@
    (d) Sunday
 
    answer: a — Sunny  
-   explanation: The adjective formed from the noun “sun” is “sunny”, as in a sunny day. Sunday is a noun and “sol” is the Latin word for sun.
+   explanation: **Correct answer: (a) Sunny.** *Sunny* is the adjective made from the noun *sun* by adding the suffix **-y**, as in *a sunny day*.
+
+   An **adjective** describes a noun. Many English adjectives are made by adding **-y** to a noun: *sun → sunny*, *rain → rainy*, *cloud → cloudy*, *wind → windy*. Note that the final "n" is doubled in *sunny*, just like *fun → funny*.
+
+   *Sun* also has a second, scientific adjective: **solar** (from Latin *sol*, "sun"), as in *solar system* or *solar energy*. Option (b) is printed as "Solat", which is not an English word — it looks like a misprint of "solar". As printed, only *Sunny* is a correct English adjective.
+
+   **Why the other options are wrong:**
+   - **Solat** — not an English word (probably a typo for *solar*).
+   - **Sol** — a noun, the Latin name of the sun (also the name of the Sun in astronomy); it is not an adjective.
+   - **Sunday** — a noun, the name of a day of the week.
+
+   **Remember for the exam:**
+
+   | Noun | Everyday adjective | Scientific / Latin adjective |
+   |---|---|---|
+   | sun | sunny | solar |
+   | moon | moonlit | lunar |
+   | star | starry | stellar |
+   | earth | earthy, earthly | terrestrial |
+   | sea | — | marine |
 
 4. **What is the abstract noun form of 'Hero'?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
    (a) Heroism  
@@ -1968,7 +5938,31 @@
    (d) Hero-like
 
    answer: a — Heroism  
-   explanation: The abstract noun from “hero” is “heroism”, the quality of being a hero. “Heroine” is the feminine noun and “heroic” is the adjective.
+   explanation: **Correct answer: (a) Heroism.** *Heroism* is the abstract noun of *hero*; it means the quality of being a hero — courage and bravery.
+
+   A **concrete noun** names something you can see or touch, like *hero* (a person). An **abstract noun** names an idea, quality or state that you cannot touch, like *bravery* or *heroism*. The suffix **-ism** often makes abstract nouns: *hero + -ism = heroism*.
+
+   **Why the other options are wrong:**
+   - **Heroine** — the female form of *hero*; still a concrete noun (a person).
+   - **Heroic** — an adjective (*a heroic act*).
+   - **Hero-like** — an adjective meaning "like a hero".
+
+   **Remember for the exam — common abstract nouns:**
+
+   | Word | Abstract noun |
+   |---|---|
+   | hero | heroism |
+   | child | childhood |
+   | friend | friendship |
+   | king | kingship / kingdom |
+   | slave | slavery |
+   | thief | theft |
+   | brave | bravery |
+   | wise | wisdom |
+   | free | freedom |
+   | young | youth |
+
+   - Common abstract-noun suffixes: *-ism, -hood, -ship, -dom, -ness, -ity, -ery, -th*.
 
 5. **Which is the noun form of ‘Waste’?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    (a) Waste  
@@ -1977,7 +5971,27 @@
    (d) Wasteful
 
    answer: c — Wastage  
-   explanation: "Wastage" is the noun form; wasteful is the adjective and wasting the participle.
+   explanation: **Correct answer: (c) Wastage.** *Wastage* (waste + the noun suffix **-age**) is the noun meaning "the amount of something that is wasted or lost".
+
+   A **noun** names a thing, idea or amount. Adding **-age** to a verb is one common way to make a noun: *waste → wastage*, *store → storage*, *break → breakage*, *pass → passage*. The question wants the *derived* noun form, so *wastage* is the intended answer.
+
+   Note: *waste* itself can also be a noun (*household waste*, *a waste of time*), so option (a) is not strictly wrong. But exams that ask for "the noun form" of a word want the form built with a noun suffix, and that is *wastage*.
+
+   **Why the other options are wrong:**
+   - **Waste** — the base word; it is the verb given in the question (though it also works as a noun, see above).
+   - **Wasting** — the present participle / gerund (*-ing* form) of the verb.
+   - **Wasteful** — an adjective meaning "using more than needed".
+
+   **Remember for the exam — the word family of *waste*:**
+
+   | Part of speech | Word |
+   |---|---|
+   | Verb | waste |
+   | Nouns | waste, wastage, waster |
+   | Adjective | wasteful |
+   | Adverb | wastefully |
+
+   - Other *-age* nouns: *shortage* (short), *marriage* (marry), *leakage* (leak), *usage* (use).
 
 6. **Which is the Verb form of ‘Short’?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    (a) Short  
@@ -1986,7 +6000,28 @@
    (d) Shortage
 
    answer: b — Shorten  
-   explanation: The suffix -en turns the adjective "short" into the verb "shorten".
+   explanation: **Correct answer: (b) Shorten.** Adding the verb suffix **-en** to the adjective *short* gives the verb *shorten*, which means "to make or become shorter".
+
+   A **verb** is an action word. English often makes verbs from adjectives by adding **-en** to the end (or sometimes **en-** to the front). *The tailor shortened my trousers.*
+
+   **Why the other options are wrong:**
+   - **Short** — mainly an adjective (*a short story*). It is not the standard verb form.
+   - **enshort** — not an English word. The front prefix *en-* is used in other words (*enrich*, *enlarge*), but not with *short*.
+   - **Shortage** — a noun meaning "not enough of something".
+
+   **Remember for the exam — making verbs with -en / en-:**
+
+   | Adjective / Noun | Verb |
+   |---|---|
+   | short | shorten |
+   | deep | deepen |
+   | wide | widen |
+   | length | lengthen |
+   | strength | strengthen |
+   | rich | enrich |
+   | large | enlarge |
+   | able | enable |
+   | courage | encourage |
 
 7. **The verb form of the word 'deep' is-** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) depth  
@@ -1996,7 +6031,25 @@
    **উত্তর: গ**
 
    answer: গ — deepen  
-   explanation: The suffix -en turns the adjective "deep" into the verb "deepen".
+   explanation: **Correct answer: (গ) deepen.** Adding the verb suffix **-en** to the adjective *deep* gives the verb *deepen*, meaning "to make or become deeper".
+
+   A **verb** shows an action. The suffix **-en** turns many adjectives into verbs: *deep → deepen*, *dark → darken*, *wide → widen*. Example: *The workers deepened the canal.* Dictionaries also use *deepen* for things that grow stronger or darker: *The crisis deepened.*
+
+   **Why the other options are wrong:**
+   - **depth** — a noun (how deep something is).
+   - **endeep** — not an English word.
+   - **In depth** — a phrase meaning "in detail" (*an in-depth study*), not a verb.
+
+   **Remember for the exam — word family of *deep*:**
+
+   | Part of speech | Word |
+   |---|---|
+   | Adjective | deep |
+   | Noun | depth |
+   | Verb | deepen |
+   | Adverb | deeply / deep |
+
+   - Similar patterns: *wide – width – widen*, *long – length – lengthen*, *strong – strength – strengthen*, *broad – breadth – broaden*, *high – height – heighten*.
 
 8. **What is the noun form the word “defer”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. defer  
@@ -2005,7 +6058,31 @@
    d. different
 
    answer: b — deferment  
-   explanation: The noun for postponing is "deferment"; "deference" means respectful submission.
+   explanation: **Correct answer: (b) deferment.** *Deferment* (defer + **-ment**) is the noun meaning "the act of putting something off until later; postponement".
+
+   The verb **defer** has two meanings, and each has its own noun:
+
+   - *defer* = to postpone → noun **deferment** (also *deferral*). Example: *He got a deferment of his exam.*
+   - *defer to* = to respectfully accept someone's opinion → noun **deference**. Example: *She spoke with deference to her teacher.*
+
+   The main and most common meaning of *defer* is "postpone", so standard answer keys give *deferment*. *Deference* is also related to *defer*, but it belongs to the less common "respect" sense.
+
+   **Why the other options are wrong:**
+   - **defer** — the verb itself, not a noun.
+   - **deference** — a noun, but of the "show respect" meaning, not of "postpone".
+   - **different** — an adjective from a different word (*differ*).
+
+   **Remember for the exam:**
+
+   | Verb | Noun |
+   |---|---|
+   | defer (postpone) | deferment, deferral |
+   | defer (to) (respect) | deference |
+   | refer | reference |
+   | prefer | preference |
+   | confer | conference |
+   | infer | inference |
+   | transfer | transfer |
 
 9. **What is the verb form of the word “Acquisition”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. acquiesce  
@@ -2014,7 +6091,25 @@
    d. aquifer
 
    answer: c — acquire  
-   explanation: "Acquisition" is the noun of the verb "acquire".
+   explanation: **Correct answer: (c) acquire.** *Acquisition* is the noun of the verb **acquire**, which means "to get or gain something".
+
+   A **noun** names a thing or act; a **verb** names the action. *Acquire* (verb) → *acquisition* (noun, "the act of acquiring" or "something acquired"). Example: *The bank acquired a small company. The acquisition cost a lot.*
+
+   **Why the other options are wrong:**
+   - **acquiesce** — a different verb meaning "to accept something quietly without protest". Its noun is *acquiescence*.
+   - **acquisition** — this is the noun itself, not the verb.
+   - **aquifer** — a noun: an underground layer of rock that holds water.
+
+   **Remember for the exam — word family of *acquire*:**
+
+   | Part of speech | Word |
+   |---|---|
+   | Verb | acquire |
+   | Nouns | acquisition, acquirement |
+   | Adjective | acquisitive (eager to get things) |
+
+   - Similar pattern: *require → requisition / requirement*, *inquire → inquiry*.
+   - Spelling trap: *acquire* and *acquisition* have **"cq"**; *aquifer* and *aquatic* have no "c".
 
 ### Off-topic / Misplaced (3)
 
@@ -2025,7 +6120,34 @@
    (d) Isolation
 
    answer: b — Select  
-   explanation: Every query that retrieves data must have a SELECT clause naming the columns wanted.
+   explanation: **Correct answer: (b) Select.** The **SELECT** clause is required in every SQL query that reads data from a database, because it names the columns you want back.
+
+   **SQL** (Structured Query Language) is the language used to talk to relational databases. A *query* is a request for data. The basic shape is:
+
+   ```sql
+   SELECT name, salary
+   FROM employees
+   WHERE salary > 50000;
+   ```
+
+   Here `SELECT` lists the columns, `FROM` names the table and `WHERE` filters rows. `SELECT` returns a *result set* — a set of rows from one or more tables. Without `SELECT`, nothing is retrieved.
+
+   **Why the other options are wrong:**
+   - **Update** — changes existing data; it does not retrieve it.
+   - **Create** — makes a new database object such as a table (`CREATE TABLE`).
+   - **Isolation** — not a clause; it is the "I" in ACID, a property of transactions.
+
+   **Remember for the exam:**
+
+   | Command | Category | Job |
+   |---|---|---|
+   | SELECT | DQL / DML | read data |
+   | INSERT, UPDATE, DELETE | DML | change data |
+   | CREATE, ALTER, DROP, TRUNCATE | DDL | change structure |
+   | GRANT, REVOKE | DCL | permissions |
+   | COMMIT, ROLLBACK | TCL | transactions |
+
+   - Clause order: `SELECT → FROM → WHERE → GROUP BY → HAVING → ORDER BY`.
 
 2. **What does RAM stand for? [ RAM এর পূর্ণরূপ কী? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 350]]*  
    (a) Read Access Memory  
@@ -2034,7 +6156,27 @@
    (d) Read Active Memory
 
    answer: b — Random Access Memory  
-   explanation: RAM is volatile main memory whose locations can be reached in any order at the same speed.
+   explanation: **Correct answer: (b) Random Access Memory.** RAM stands for **Random Access Memory**, the computer's main working memory.
+
+   "Random access" means the computer can read or write **any** memory location directly, in about the same time, no matter where the data sits. This is different from a tape, where you must move through the data in order. RAM holds the programs and data the CPU is using right now.
+
+   RAM is **volatile**: its contents are lost when the power is turned off. That is why you save files to a disk or SSD.
+
+   **Why the other options are wrong:**
+   - **Read Access Memory**, **Read Active Memory** — not real terms.
+   - **Rapid Access Machine** — not a real term; RAM is memory, not a machine.
+
+   **Remember for the exam:**
+
+   | Term | Full form | Key point |
+   |---|---|---|
+   | RAM | Random Access Memory | volatile, read/write |
+   | ROM | Read Only Memory | non-volatile |
+   | SRAM | Static RAM | uses flip-flops, fast, used for cache |
+   | DRAM | Dynamic RAM | uses capacitors, needs refresh, main memory |
+   | PROM / EPROM / EEPROM | Programmable / Erasable / Electrically Erasable PROM | types of ROM |
+
+   - Speed order: registers > cache > RAM > SSD/HDD.
 
 3. **Complete the sentence: ________ is observed as the victory Day in Bangladesh.** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (a) 16th December  
@@ -2043,7 +6185,27 @@
    (d) 14th December
 
    answer: a — 16th December  
-   explanation: Bangladesh observes 16 December as Victory Day, marking the 1971 surrender.
+   explanation: **Correct answer: (a) 16th December.** Bangladesh celebrates **Victory Day** on 16 December, the day in 1971 when the Pakistani forces surrendered in Dhaka and the Liberation War ended.
+
+   On 16 December 1971, General A. A. K. Niazi signed the *Instrument of Surrender* at the Racecourse Ground (now Suhrawardy Udyan) in Dhaka. This ended the nine-month war, and the day is a national holiday.
+
+   **Why the other options are wrong:**
+   - **17th April** — Mujibnagar Day: the first government of Bangladesh took its oath at Mujibnagar in 1971.
+   - **26th March** — Independence Day: independence was declared in 1971.
+   - **14th December** — Martyred Intellectuals Day.
+
+   **Remember for the exam:**
+
+   | Date | Day |
+   |---|---|
+   | 21 February | International Mother Language Day (Shaheed Dibosh) |
+   | 25 March | Genocide Day |
+   | 26 March | Independence Day |
+   | 17 April | Mujibnagar Day |
+   | 14 December | Martyred Intellectuals Day |
+   | 16 December | Victory Day |
+
+   - Grammar tip: we say *"16th December **is observed as** Victory Day"* — the passive form of *observe* (to celebrate formally).
 
 ## Vocabulary, Synonyms & Antonyms (79)
 
@@ -2054,7 +6216,22 @@
    ঘ) choiceable
 
    answer: খ — mandatory  
-   explanation: Obligatory অর্থ বাধ্যতামূলক; এর সমার্থক mandatory বা compulsory।
+   explanation: **Correct answer: (খ) mandatory.** *Obligatory* means something you **must** do because a rule or law requires it, so its synonym is *mandatory*.
+
+   A **synonym** is a word with the same or nearly the same meaning. *Obligatory* comes from *obligation* (a duty). Example: *Wearing a seat belt is obligatory* = *Wearing a seat belt is mandatory.* Other synonyms: *compulsory, required, binding*.
+
+   **Why the other options are wrong:**
+   - **preference** — a noun meaning "liking one thing more than another".
+   - **optional** — the *opposite* (antonym): you can choose to do it or not.
+   - **choiceable** — not a standard English word.
+
+   **Remember for the exam:**
+
+   | Word | Synonyms | Antonyms |
+   |---|---|---|
+   | obligatory | mandatory, compulsory, required, binding | optional, voluntary |
+   | mandatory | obligatory, compulsory | optional, discretionary |
+   | voluntary | optional, willing | compulsory, forced |
 
 2. **Bibliography means–** *[CAAB Assistant Programmer 03-12-26]*  
    ক) Collection of books  
@@ -2062,8 +6239,32 @@
    গ) Worshipper of books  
    ঘ) Book on biology
 
-   answer: খ — History of books (প্রশ্নপত্রের প্রদত্ত উত্তর)  
-   explanation: প্রশ্নপত্রে “History of books” উত্তর দেওয়া হয়েছে। প্রচলিত একাডেমিক ব্যবহারে bibliography বলতে কোনো বিষয়ের/কাজের সঙ্গে সম্পর্কিত বই ও অন্যান্য উৎসের তালিকা বা গ্রন্থপঞ্জি বোঝায়।
+   answer: খ — History of books  
+   explanation: **Correct answer: (খ) History of books.** Among the options, *History of books* fits one real meaning of *bibliography*: the study of books — their history, printing, publishing and classification.
+
+   The word comes from Greek *biblion* (book) + *graphia* (writing). Dictionaries give *bibliography* three meanings:
+
+   - a **list of books and sources** used in a piece of writing (the list at the end of a thesis),
+   - a **list of books on one subject or by one author**,
+   - the **study of the history of books** — how they were printed, published and classified.
+
+   In everyday academic use, the first meaning (a list of references) is the most common, but that meaning is not among the options. The third meaning matches option (খ), and this is the answer given for this exam.
+
+   **Why the other options are wrong:**
+   - **Collection of books** — that is a *library*; a bibliography is a list or a study, not the books themselves.
+   - **Worshipper of books** — that would be a *bibliolater*; a book lover is a *bibliophile*.
+   - **Book on biology** — has no connection; *biblio-* means book, not life (*bio-*).
+
+   **Remember for the exam — biblio- words:**
+
+   | Word | Meaning |
+   |---|---|
+   | bibliophile | lover of books |
+   | bibliomania | extreme passion for collecting books |
+   | bibliolatry | excessive respect for books |
+   | bibliography | list of sources / study of books |
+   | biography | life story written by someone else |
+   | autobiography | life story written by oneself |
 
 3. **The antonym of the word “Imitate” is–** *[CAAB Assistant Programmer 03-12-26]*  
    ক) emulate  
@@ -2072,7 +6273,24 @@
    ঘ) alter
 
    answer: ঘ — alter  
-   explanation: Emulate, copy ও simulate অনুকরণ/অনুসরণের অর্থ প্রকাশ করে। Alter অর্থ পরিবর্তন করা; এটি এখানে বিপরীতার্থক হিসেবে দেওয়া হয়েছে।
+   explanation: **Correct answer: (ঘ) alter.** *Imitate* means "to copy someone or something"; of the given words only *alter* (to change) moves away from copying, so it is the intended antonym.
+
+   An **antonym** is a word with the opposite meaning. When you *imitate*, you keep the same pattern as a model. When you *alter* something, you change it so it is no longer the same. Dictionaries give *create* or *originate* as the closest true antonyms of *imitate*, but those are not among the options, so *alter* is the best choice here.
+
+   **Why the other options are wrong:**
+   - **emulate** — to copy someone you admire, trying to match them; a synonym.
+   - **copy** — a direct synonym of *imitate*.
+   - **simulate** — to imitate the appearance or conditions of something (*a flight simulator*); a synonym.
+
+   **Remember for the exam:**
+
+   | Word | Meaning |
+   |---|---|
+   | imitate | copy the way someone does something |
+   | emulate | copy someone in order to equal or beat them |
+   | simulate | make something that behaves like the real thing |
+   | mimic | copy someone's voice or actions, often to make fun |
+   | originate / create / invent | make something new — antonyms of *imitate* |
 
 4. **The people who carry a coffin at a funeral are called** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) mourners  
@@ -2080,8 +6298,28 @@
     গ) grave diggers  
     ঘ) processioners
 
-    answer: খ — pallbearers  
-    explanation: যে ব্যক্তিরা অন্ত্যেষ্টিক্রিয়ার সময় কফিন বহন করে তাদের 'pallbearers' বলা হয়। Mourners অর্থ শোকাহত ব্যক্তি, grave diggers অর্থ কবর খননকারী।
+   answer: খ — pallbearers  
+   explanation: **Correct answer: (খ) pallbearers.** *Pallbearers* are the people who carry the coffin at a funeral.
+
+   The word is *pall* + *bearer*. A **pall** is the heavy cloth spread over a coffin, and a **bearer** is a person who carries something. So a pallbearer is one who carries the coffin (in the past, one who held a corner of the pall).
+
+   **Why the other options are wrong:**
+   - **mourners** — people who attend a funeral and feel sorrow for the dead person.
+   - **grave diggers** — people who dig the grave.
+   - **processioners** — people walking in a procession; it does not mean carrying the coffin.
+
+   **Remember for the exam — funeral words:**
+
+   | Word | Meaning |
+   |---|---|
+   | pallbearer | person who carries the coffin |
+   | mourner | person who grieves at a funeral |
+   | hearse | vehicle that carries the coffin |
+   | undertaker / mortician | person who arranges funerals |
+   | epitaph | words written on a tombstone |
+   | elegy | poem of sorrow for a dead person |
+   | obituary | news notice of someone's death |
+   | cremation | burning a dead body |
 
 5. **Which one of the following is correctly spelt?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Dirohea  
@@ -2089,8 +6327,27 @@
     গ) Dirrohea  
     ঘ) Dirrhoea
 
-    answer: খ — Diarrhoea  
-    explanation: সঠিক বানান হলো `Diarrhoea` (ব্রিটিশ ইংরেজি বানান; আমেরিকান বানানে `Diarrhea`)।
+   answer: খ — Diarrhoea  
+   explanation: **Correct answer: (খ) Diarrhoea.** The correct spelling is **D-I-A-R-R-H-O-E-A** (British English). American English writes it *diarrhea*.
+
+   *Diarrhoea* is an illness in which a person passes loose, watery stool often. The word comes from Greek *dia* (through) + *rhoia* (flow). The Greek *rh* explains the "rrh" in the middle. A useful trick: **dia + rrh + oea**.
+
+   **Why the other options are wrong:**
+   - **Dirohea** — missing "a" after "di", missing one "r" and the "h" is in the wrong place.
+   - **Dirrohea** — missing "a" after "di" and the letters "rrh" are out of order.
+   - **Dirrhoea** — missing the "a" after "di".
+
+   **Remember for the exam — other "rrh" words and British/American pairs:**
+
+   | British | American |
+   |---|---|
+   | diarrhoea | diarrhea |
+   | haemorrhage | hemorrhage |
+   | oesophagus | esophagus |
+   | anaemia | anemia |
+   | colour | color |
+
+   - Other words with "rrh": *haemorrhage, catarrh, myrrh, cirrhosis*.
 
 6. **The synonym of “commemorate” is ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) observe  
@@ -2098,8 +6355,26 @@
     গ) forget  
     ঘ) overlook
 
-    answer: ক — observe  
-    explanation: `Commemorate` অর্থ স্মরণ করা বা উদযাপন করা; প্রদত্ত অপশনগুলোর মধ্যে `observe` (উদযাপন/পালন করা) সবচেয়ে নিকটবর্তী সমার্থক শব্দ।
+   answer: ক — observe  
+   explanation: **Correct answer: (ক) observe.** *Commemorate* means "to honour and remember an important person or event, usually with a ceremony", and *observe* (to celebrate or mark a special day) is the closest synonym.
+
+   When a country holds a ceremony on Victory Day, it **commemorates** the victory — and we also say it **observes** the day. Thesauruses list *observe, celebrate, remember, honour, memorialize* as synonyms of *commemorate*.
+
+   **Why the other options are wrong:**
+   - **memorise** — to learn something by heart (*memorise a poem*); it is about study, not about honouring. Do not confuse it with *memorialize* (to honour the memory of).
+   - **forget** — the opposite idea.
+   - **overlook** — to fail to notice or to ignore; also opposite in sense.
+
+   **Remember for the exam:**
+
+   | Word | Meaning |
+   |---|---|
+   | commemorate | honour the memory of, with a ceremony |
+   | observe | celebrate or mark (a festival, a day); also notice, obey a rule |
+   | memorialize | keep the memory alive, e.g. with a monument |
+   | memorise | learn by heart |
+   | commemoration | noun of *commemorate* |
+   | memorial | a structure built to remember people or events |
 
 7. **A person in charge of a museum is a/an ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Librarian  
@@ -2107,8 +6382,28 @@
     গ) curator  
     ঘ) janitor
 
-    answer: গ — curator  
-    explanation: জাদুঘর বা সংগ্রহশালার দায়িত্বে থাকা ব্যক্তিকে `curator` (তত্ত্বাবধায়ক) বলা হয়।
+   answer: গ — curator  
+   explanation: **Correct answer: (গ) curator.** A **curator** is the person in charge of a museum, gallery or other collection; he or she looks after the objects and organises exhibitions.
+
+   The word comes from Latin *curare*, "to take care of". Example: *The curator chose which paintings to show.*
+
+   **Why the other options are wrong:**
+   - **Librarian** — the person in charge of a library (books), not a museum.
+   - **architect** — a person who designs buildings.
+   - **janitor** — a person who cleans and maintains a building.
+
+   **Remember for the exam — one-word substitutes for people in charge:**
+
+   | Person | In charge of / does |
+   |---|---|
+   | curator | museum, gallery, collection |
+   | librarian | library |
+   | archivist | archives (old records) |
+   | custodian | protects property; a guardian |
+   | warden | hostel, prison or park |
+   | proprietor | owner of a business |
+   | numismatist | collects coins |
+   | philatelist | collects stamps |
 
 8. **The report was so "recondite" that even experienced readers struggled to understand it. What is the meaning of "recondite"?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
    ক. Simple  
@@ -2117,7 +6412,25 @@
    ঘ. Obvious
 
    answer: খ — Obscure  
-   explanation: 'Recondite' describes subject matter that is abstruse, profound, or difficult to understand; hence 'obscure' is the correct synonym, while simple, popular, and obvious are antonyms.
+   explanation: **Correct answer: (খ) Obscure.** *Recondite* means "difficult to understand; little known", so its synonym is *obscure*.
+
+   The sentence gives a strong context clue: *even experienced readers struggled to understand it*. That tells us the report was hard and unclear. *Recondite* comes from Latin *reconditus*, "hidden", and is used for subjects that only experts know about, e.g. *recondite legal terms*.
+
+   **Why the other options are wrong:**
+   - **Simple** — easy to understand; the opposite.
+   - **Popular** — liked or known by many people; the opposite of "little known".
+   - **Obvious** — very easy to see or understand; also the opposite.
+
+   **Remember for the exam — "hard to understand" words:**
+
+   | Word | Meaning |
+   |---|---|
+   | recondite | obscure, known only to experts |
+   | abstruse | hard to understand |
+   | esoteric | understood by only a small group |
+   | arcane | secret, mysterious |
+   | cryptic | with a hidden meaning |
+   | lucid / clear / explicit | easy to understand (antonyms) |
 
 9. **The new regulations were introduced to _______ the risk of accidents.** *[BPDB Assistant Engineer CSE 09-10-2026]*  
    ক. Amplify  
@@ -2126,7 +6439,24 @@
    ঘ. Disregard
 
    answer: খ — mitigate  
-   explanation: The verb 'mitigate' means to make something less severe, harsh, or painful (to alleviate or lessen a risk); regulations are introduced to minimize accident hazards rather than amplify or provoke them.
+   explanation: **Correct answer: (খ) mitigate.** *Mitigate* means "to make something less serious or less harmful", so regulations are introduced to *mitigate* (reduce) the risk of accidents.
+
+   The purpose of safety rules is to make accidents less likely. The blank needs a verb meaning *reduce*. *Mitigate* is used exactly with words like *risk, damage, effects, impact*: *Trees mitigate the effects of floods.*
+
+   **Why the other options are wrong:**
+   - **Amplify** — to make bigger or louder; it would increase the risk.
+   - **Provoke** — to cause or start something, often anger; it would also make the risk worse.
+   - **Disregard** — to ignore; regulations do not ignore risk.
+
+   **Remember for the exam:**
+
+   | Word | Synonyms | Antonyms |
+   |---|---|---|
+   | mitigate | alleviate, lessen, ease, reduce | aggravate, worsen, intensify |
+   | alleviate | relieve, ease | aggravate |
+   | exacerbate | worsen | mitigate |
+
+   - Confusing pair: *mitigate* (reduce) vs *militate against* (be a strong reason against).
 
 10. **One-word substitution: A person who writes or compiles a dictionary is called a ___.** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
    (a) Calligrapher  
@@ -2135,7 +6465,27 @@
    (d) Choreographer
 
    answer: b — Lexicographer  
-   explanation: A person who writes or compiles a dictionary is a lexicographer. A calligrapher writes beautifully by hand, a cartographer draws maps and a choreographer arranges dance.
+   explanation: **Correct answer: (b) Lexicographer.** A *lexicographer* is a person who writes or compiles a dictionary.
+
+   The word comes from Greek *lexikon* (a word book) + *-grapher* (one who writes). The work itself is called **lexicography**. Samuel Johnson, who wrote a famous English dictionary in 1755, is a well-known lexicographer.
+
+   **Why the other options are wrong:**
+   - **Calligrapher** — a person skilled in beautiful handwriting.
+   - **Cartographer** — a person who draws maps.
+   - **Choreographer** — a person who designs dance movements.
+
+   **Remember for the exam — "-grapher" one-word substitutes:**
+
+   | Word | Person who … |
+   |---|---|
+   | lexicographer | compiles dictionaries |
+   | cartographer | draws maps |
+   | calligrapher | does beautiful handwriting |
+   | choreographer | designs dances |
+   | biographer | writes someone else's life story |
+   | stenographer | writes in shorthand |
+   | demographer | studies population |
+   | geographer | studies the earth's surface |
 
 11. **Identify the correct synonym for "Resilient":** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
    (a) Vulnerable  
@@ -2144,7 +6494,22 @@
    (d) Lazy
 
    answer: b — Elastic  
-   explanation: “Resilient” means able to spring back after being bent or after a setback, so among the options “elastic” is the closest synonym. Vulnerable and rigid are near opposites.
+   explanation: **Correct answer: (b) Elastic.** *Resilient* means "able to spring back to its original shape after being bent or pressed", and also "able to recover quickly from difficulties"; *elastic* shares the first meaning.
+
+   A rubber band is resilient: stretch it and it returns to its shape. A resilient person recovers quickly after failure. Dictionaries actually define resilient (for objects) with the word *elastic*. Other synonyms: *flexible, tough, buoyant*.
+
+   **Why the other options are wrong:**
+   - **Vulnerable** — easily hurt or damaged; nearly the opposite.
+   - **Rigid** — stiff, cannot bend; the opposite of elastic.
+   - **Lazy** — unwilling to work; no connection.
+
+   **Remember for the exam:**
+
+   | Word | Synonyms | Antonyms |
+   |---|---|---|
+   | resilient | elastic, flexible, tough, buoyant | fragile, brittle, vulnerable |
+   | resilience (noun) | toughness, flexibility | fragility |
+   | rigid | stiff, inflexible | flexible, elastic |
 
 12. **What is the antonym of 'Honorary"?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
    (a) Official  
@@ -2153,15 +6518,60 @@
    (d) Salaried
 
    answer: d — Salaried  
-   explanation: An honorary post is held without pay, so its opposite is a salaried post. “Honourable” is about respect, which is a different idea.
+   explanation: **Correct answer: (d) Salaried.** An *honorary* post is given as an honour and is **unpaid**, so its opposite is *salaried* (paid a regular salary).
+
+   *Honorary* has two related meanings: (1) given as an honour, without the usual requirements — *an honorary degree*; (2) holding a post **without payment** — *an honorary secretary of a club*. Because the key idea is "no pay", the antonym is *salaried* (or *paid*).
+
+   **Why the other options are wrong:**
+   - **Official** — an honorary post can also be official, so this is not an opposite.
+   - **Literary** — about literature; no connection.
+   - **Honorable** — deserving respect; it is a related-looking word, not an opposite.
+
+   **Remember for the exam:**
+
+   | Word | Meaning |
+   |---|---|
+   | honorary | given as an honour; unpaid |
+   | honourable / honorable | worthy of respect |
+   | honorarium | a fee paid for professional services, often voluntary |
+   | salaried | paid a fixed regular salary |
+   | voluntary | done without pay, by choice |
 
 13. **Make sentences with meaning: (03)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*  
    (a) Look up from  
    (b) In the face of  
    (c) Barking on
 
-   answer: (a) He did not look up from his book when I entered. (b) In the face of strong opposition, she stood firm. (c) They are embarking on a new project next month.  
-   explanation: "Look up from" means to raise one's eyes from something, "in the face of" means despite or when confronted with, and "embark on" means to begin an undertaking.
+   answer: none of the printed options is correct — see the explanation  
+   explanation: This is a written "make sentences" item, so there is no single option to pick. Model answers are given below.
+
+   **(a) Look up from** — to raise your eyes from something you are reading or looking at.
+   - *He did not **look up from** his book when I entered the room.*
+
+   **(b) In the face of** — (1) when facing a problem or danger; (2) despite.
+   - *She stayed calm **in the face of** strong opposition.*
+   - ***In the face of** many difficulties, the team finished the project on time.*
+
+   **(c) Barking on** — this is not a standard English idiom, so it is very likely a misprint of **embarking on** (to start something new or important).
+   - *They are **embarking on** a new project next month.*
+
+   If the examiner really meant the literal words, *bark on* can only mean "go on barking": *The dog kept **barking on** through the night.*
+
+   **How to write these answers in the exam:**
+   - Use the phrase exactly as given and make its meaning clear from the sentence.
+   - Keep each sentence short and grammatically correct.
+   - One clear sentence per phrase is enough for 1 mark each.
+
+   **Remember for the exam — related phrases:**
+
+   | Phrase | Meaning |
+   |---|---|
+   | look up | search for information (in a dictionary) |
+   | look up to | respect, admire |
+   | look down on | think someone is inferior |
+   | fly in the face of | go directly against |
+   | embark on | begin (a journey or project) |
+   | bark up the wrong tree | look for something in the wrong place |
 
 14. **The synonym of 'Mutiny'** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 46]]*
    ক. Malignity
@@ -2169,8 +6579,26 @@
    গ. Moron
    ঘ. Deep
 
-   answer: খ — Revolt
-   explanation: Mutiny means an open rebellion against the proper authorities, which is a revolt.
+   answer: খ — Revolt  
+   explanation: **Correct answer: (খ) Revolt.** *Mutiny* means an open rebellion against people in authority, especially by soldiers or sailors against their officers, so its synonym is *revolt*.
+
+   Example: *The sailors started a mutiny and took control of the ship.* A famous example is the *Sepoy Mutiny* of 1857 in India. A person who takes part in a mutiny is a **mutineer**, and the adjective is **mutinous**.
+
+   **Why the other options are wrong:**
+   - **Malignity** — strong wish to hurt others; evil nature.
+   - **Moron** — an insulting word for a stupid person.
+   - **Deep** — going far down; no connection.
+
+   **Remember for the exam:**
+
+   | Word | Meaning |
+   |---|---|
+   | mutiny | revolt by soldiers/sailors against officers |
+   | revolt / rebellion / uprising | rising against authority |
+   | insurrection | violent uprising against government |
+   | coup (d'état) | sudden seizure of government power |
+   | sedition | speech or action that urges rebellion |
+   | obedience / loyalty / submission | antonyms of mutiny |
 
 15. **Which of the following resembles OATH: PROMISE?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
    (a) Contract: Agreement  
@@ -2179,7 +6607,29 @@
    (d) Job: Loyalty
 
    answer: a — Contract: Agreement  
-   explanation: An oath is a formal kind of promise, just as a contract is a formal kind of agreement.
+   explanation: **Correct answer: (a) Contract : Agreement.** An *oath* is a formal, solemn kind of *promise*; in the same way, a *contract* is a formal, binding kind of *agreement*.
+
+   In an **analogy** question, first make a sentence that links the first pair, then test each option with the same sentence.
+
+   - Linking sentence: *"An OATH is a formal, serious type of PROMISE."*
+   - (a) *"A CONTRACT is a formal, legally binding type of AGREEMENT."* — fits perfectly.
+
+   **Why the other options are wrong:**
+   - **Deed : Attorney** — a deed is a legal document; an attorney is a lawyer. A deed is not a type of attorney.
+   - **Title : Estate** — a title is a document showing ownership of an estate; it is not a type of estate.
+   - **Job : Loyalty** — a job may need loyalty, but a job is not a type of loyalty.
+
+   **Remember for the exam — common analogy relationships:**
+
+   | Relationship | Example |
+   |---|---|
+   | formal / stronger form of | oath : promise, contract : agreement |
+   | synonym | big : large |
+   | antonym | hot : cold |
+   | part : whole | page : book |
+   | worker : tool | carpenter : saw |
+   | cause : effect | fire : smoke |
+   | degree | warm : hot, drizzle : downpour |
 
 16. **Which of the following is the opposite of the word INGENIOUS?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
    (a) Crafty  
@@ -2188,7 +6638,24 @@
    (d) Skillful
 
    answer: c — Incompetent  
-   explanation: Ingenious means clever and inventive, so incompetent is its opposite.
+   explanation: **Correct answer: (c) Incompetent.** *Ingenious* means "clever, skilful and inventive", so *incompetent* (lacking the skill to do something well) is the opposite among the options.
+
+   An ingenious person finds clever new ways to solve problems: *an ingenious engineer*, *an ingenious plan*. The opposite is someone who lacks skill and ability — **incompetent**. Thesauruses list *incompetent, inept, unimaginative, stupid* among the antonyms of *ingenious*.
+
+   **Why the other options are wrong:**
+   - **Crafty** — clever in a tricky way; close to *ingenious*, not opposite.
+   - **Inane** — silly, meaningless (*an inane remark*); it describes foolish talk, and thesauruses do not list it as an antonym of *ingenious*.
+   - **Skillful** — a synonym of *ingenious*.
+
+   **Remember for the exam — do not confuse these:**
+
+   | Word | Meaning | Noun |
+   |---|---|---|
+   | ingenious | clever, inventive | ingenuity |
+   | ingenuous | innocent, simple, honest | ingenuousness |
+   | disingenuous | not sincere, pretending | — |
+   | incompetent | lacking skill | incompetence |
+   | inane | silly, pointless | inanity |
 
 17. **The synonym of ENIGMA is** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
    (a) Obstruction  
@@ -2197,7 +6664,25 @@
    (d) Puzzle
 
    answer: d — Puzzle  
-   explanation: An enigma is something mysterious and hard to understand — a puzzle.
+   explanation: **Correct answer: (d) Puzzle.** An *enigma* is a person or thing that is mysterious and hard to understand — a puzzle or riddle.
+
+   Example: *How the pyramids were built is still an enigma to many people.* The adjective is **enigmatic** — *the Mona Lisa's enigmatic smile* (a smile whose meaning is hard to read).
+
+   **Why the other options are wrong:**
+   - **Obstruction** — something that blocks the way.
+   - **Nonsense** — words or ideas with no meaning; an enigma has a meaning, it is just hard to find.
+   - **Flaw** — a fault or defect.
+
+   **Remember for the exam:**
+
+   | Word | Meaning |
+   |---|---|
+   | enigma | mystery, puzzle |
+   | enigmatic | mysterious |
+   | riddle | a puzzling question |
+   | conundrum | a confusing, difficult problem |
+   | paradox | a statement that seems to contradict itself |
+   | conundrum / mystery / riddle | other synonyms of *enigma* |
 
 18. **What does "Epistemology" mean?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
    a) Epistemology is the branch of philosophy concerned with knowledge  
@@ -2206,7 +6691,26 @@
    d) The study of moral principles and values.
 
    answer: a — Epistemology is the branch of philosophy concerned with knowledge  
-   explanation: Epistemology asks what knowledge is, how it is acquired and how far it extends (option b states the same idea).
+   explanation: **Correct answer: (a) Epistemology is the branch of philosophy concerned with knowledge.** Epistemology is the **theory of knowledge**: it asks what knowledge is, how we get it and how we can be sure it is true.
+
+   The word comes from Greek *episteme* (knowledge) + *-logy* (study of). Typical questions in epistemology are: *What does it mean to "know" something? Can our senses be trusted? What is the difference between belief and knowledge?*
+
+   Note: option (b), "the study of the nature and scope of knowledge", says the same thing in other words, so it is also correct. The question is badly set with two right options. The given key is (a), the textbook definition that names it as a branch of philosophy.
+
+   **Why the other options are wrong:**
+   - **(c) Study of human behaviour and cognition** — that is *psychology* (or *cognitive science*).
+   - **(d) Study of moral principles and values** — that is *ethics*.
+
+   **Remember for the exam — main branches of philosophy:**
+
+   | Branch | Studies |
+   |---|---|
+   | epistemology | knowledge |
+   | metaphysics | reality, existence |
+   | ontology | being, what exists (part of metaphysics) |
+   | ethics | right and wrong |
+   | aesthetics | beauty and art |
+   | logic | correct reasoning |
 
 19. **What is the antonym of 'transparent'?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
    a) Transform  
@@ -2215,7 +6719,27 @@
    d) Hazy
 
    answer: d — Hazy  
-   explanation: Transparent means clear enough to see through, so "hazy" is its opposite.
+   explanation: **Correct answer: (d) Hazy.** *Transparent* means clear enough to see through. *Hazy* means misty or not clear, so it is the nearest opposite among the options.
+
+   **Why it is right**
+
+   Glass and clean water are transparent: light passes through them and you can see what is behind. The dictionary antonym of transparent is *opaque* (light cannot pass at all). Opaque is not printed here, so we pick the option that means "not clear to see through" — *hazy*, like air full of mist or smoke.
+
+   **Why the other options are wrong**
+
+   - **Transform** — a verb meaning "to change completely"; it has nothing to do with clarity.
+   - **Lubricant** — oil or grease that makes parts slide easily.
+   - **Pure** — clean, not mixed; it is closer to *transparent* than opposite to it.
+
+   **Remember for the exam**
+
+   | Word | Meaning | Antonym |
+   |---|---|---|
+   | Transparent | see-through, clear | opaque, hazy |
+   | Translucent | lets some light through, not clearly | opaque |
+   | Opaque | lets no light through | transparent |
+   | Transparent (of a system) | open, honest | secretive |
+   | Lucid | easy to understand | obscure |
 
 20. **What is the antonym of 'famous '?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Opeque  
@@ -2224,7 +6748,24 @@
    ঘ. Immature
 
    answer: গ — Obscure  
-   explanation: "Obscure" means little known, the opposite of famous.
+   explanation: **Correct answer: (গ) Obscure.** *Famous* means known by many people. *Obscure* (as an adjective) means not well known, so it is the opposite.
+
+   **Why it is right**
+
+   *Obscure* has several senses: dark or faint, hard to understand, and **not well known**. The last sense is the exact opposite of famous — e.g. "an obscure village poet" is a poet few people have heard of. Dictionaries list *well-known* and *famous* as its antonyms in that sense.
+
+   **Why the other options are wrong**
+
+   - **Opeque** (correctly spelled *opaque*) — not letting light through; opposite of *transparent*, not of famous.
+   - **illiterate** — unable to read or write; opposite of *literate*.
+   - **Immature** — not fully grown or childish; opposite of *mature*.
+
+   **Remember for the exam**
+
+   - Famous = renowned, celebrated, eminent, well-known, illustrious.
+   - Antonyms of famous = obscure, unknown, unsung, anonymous.
+   - *Notorious* = famous for something **bad** (a notorious criminal) — not a simple synonym of famous.
+   - *Obscure* also means "hard to understand" (an obscure passage) — opposite: *lucid / clear*.
 
 21. **What is the synonym of 'bona fide'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Cheat  
@@ -2233,7 +6774,29 @@
    ঘ. Adulterate
 
    answer: খ — Authentic  
-   explanation: "Bona fide" is Latin for "in good faith", meaning genuine or authentic.
+   explanation: **Correct answer: (খ) Authentic.** *Bona fide* is a Latin phrase meaning "in good faith". As an English adjective it means genuine, real, not fake — the same as *authentic*.
+
+   **Why it is right**
+
+   We say "a bona fide student" for a real, properly enrolled student, or "a bona fide offer" for an honest offer with no hidden trick. Both ideas — genuine and sincere — match *authentic*, which means real and not a copy.
+
+   **Why the other options are wrong**
+
+   - **Cheat** — to act dishonestly; nearly the opposite of bona fide.
+   - **Contaminate** — to make something impure by adding a harmful substance.
+   - **Adulterate** — to make food or a product worse by mixing in cheaper things. Adulterated goods are the opposite of genuine.
+
+   **Remember for the exam**
+
+   | Latin phrase | Meaning |
+   |---|---|
+   | bona fide | in good faith; genuine |
+   | mala fide | in bad faith; dishonest (antonym) |
+   | ad hoc | for this purpose only |
+   | de facto | in fact, in practice |
+   | de jure | by law |
+   | status quo | the existing state of things |
+   | vice versa | the other way round |
 
 22. **The word 'precedence' means.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. example  
@@ -2242,7 +6805,27 @@
    ঘ. none
 
    answer: খ — priority  
-   explanation: Precedence means the right to come before others in order or importance.
+   explanation: **Correct answer: (খ) priority.** *Precedence* means the right to come before others in order, rank or importance — that is, *priority*.
+
+   **Why it is right**
+
+   When one thing "takes precedence over" another, it is dealt with first because it ranks higher. Example: "Safety takes precedence over speed." In computing you also meet *operator precedence*: `*` has higher precedence than `+`, so it is done first. In every use, the core idea is *priority*.
+
+   **Why the other options are wrong**
+
+   - **example** — that is *precedent* (an earlier case used as a guide), a different word that is often confused with precedence.
+   - **importance** — part of the idea, but precedence is about **coming first because of** rank or importance; *priority* is the exact synonym. Dictionaries define precedence as priority.
+   - **none** — wrong, because *priority* fits.
+
+   **Remember for the exam**
+
+   | Word | Meaning |
+   |---|---|
+   | precedence | priority, coming first |
+   | precedent | an earlier example used as a guide |
+   | preceding | coming just before |
+   | unprecedented | never happened before |
+   | take precedence over | be more important than |
 
 23. **Antonym of word ‘Stiff’** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
    (a) rigid  
@@ -2251,7 +6834,24 @@
    (d) inflexible
 
    answer: c — flexible  
-   explanation: Stiff means rigid and unbending, so flexible is the opposite.
+   explanation: **Correct answer: (c) flexible.** *Stiff* means hard to bend. *Flexible* means easy to bend, so it is the opposite.
+
+   **Why it is right**
+
+   A stiff board will not bend; a flexible rubber pipe bends easily. Stiff is also used for people and rules — "a stiff manner" (formal, not relaxed) or "a stiff rule" (not easily changed). In both uses the opposite idea is *flexible*.
+
+   **Why the other options are wrong**
+
+   - **rigid** — means the same as stiff (a synonym, not an antonym).
+   - **hard** — also close in meaning to stiff.
+   - **inflexible** — literally "not flexible", so it is a synonym of stiff.
+
+   **Remember for the exam**
+
+   - Synonyms of stiff: rigid, firm, inflexible, taut, unbending.
+   - Antonyms of stiff: flexible, pliable, supple, limp, relaxed.
+   - Other senses: *stiff competition* = strong; *a stiff drink* = strong alcohol; *a stiff price* = high; *stiff muscles* = sore after exercise.
+   - Trap: an antonym question often hides two synonyms (rigid, inflexible) among the options — remove them first.
 
 24. **The abbreviation of a.m is –** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) Anno meridiem  
@@ -2261,7 +6861,31 @@
    **উত্তর: গ**
 
    answer: গ — Ante meridiem  
-   explanation: a.m. is Latin for "ante meridiem", before midday.
+   explanation: **Correct answer: (গ) Ante meridiem.** *a.m.* is short for the Latin *ante meridiem*, meaning "before midday".
+
+   **Why it is right**
+
+   In Latin, *ante* = before and *meridiem* = midday (noon). So a.m. covers the hours from midnight to noon. Its partner *p.m.* = *post meridiem*, "after midday", covering noon to midnight.
+
+   **Why the other options are wrong**
+
+   - **Anno meridiem** — *anno* means "in the year" (as in *Anno Domini*, A.D.); this phrase is not used.
+   - **After morning** — English words, not the Latin source; it is also the wrong meaning.
+   - **Anti-meriden** — *anti* means "against", and *meriden* is a misspelling. The prefix needed is *ante* (before).
+
+   **Remember for the exam**
+
+   | Short form | Full form | Meaning |
+   |---|---|---|
+   | a.m. | ante meridiem | before noon |
+   | p.m. | post meridiem | after noon |
+   | A.D. | Anno Domini | in the year of the Lord |
+   | B.C. | Before Christ | — |
+   | e.g. | exempli gratia | for example |
+   | i.e. | id est | that is |
+   | etc. | et cetera | and the rest |
+
+   Tip: *ante-* = before (antecedent), *anti-* = against (antibiotic).
 
 25. **I could not read the words because they were too blurry. Here ‘blurry’ means :** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) small  
@@ -2271,7 +6895,24 @@
    **উত্তর: খ**
 
    answer: খ — unclear  
-   explanation: Blurry means indistinct or out of focus, therefore unclear.
+   explanation: **Correct answer: (খ) unclear.** *Blurry* means not sharp or not clear, so the words could not be read because they were *unclear*.
+
+   **Why it is right**
+
+   A photo is blurry when the edges look soft and fuzzy, for example when the camera shook. In the sentence, the words were blurry, so the reader could not make them out — they were unclear. The context ("could not read") also points to this meaning.
+
+   **Why the other options are wrong**
+
+   - **small** — tiny letters are hard to read, but *blurry* is about sharpness, not size.
+   - **unknown** — means not known; the words could be common words and still be blurry.
+   - **difficult** — too general; blurry describes how the words look, not how hard they are.
+
+   **Remember for the exam**
+
+   - Synonyms of blurry: blurred, fuzzy, hazy, indistinct, out of focus, vague.
+   - Antonyms: clear, sharp, distinct, in focus.
+   - *Blur* (verb) = to make unclear: "Tears blurred her vision."
+   - Figurative use: "The line between fact and fiction is blurry" = not clearly defined.
 
 26. **What is the meaning of the word "lately"?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) in the past  
@@ -2281,7 +6922,30 @@
    **উত্তর: গ**
 
    answer: গ — in the recent time  
-   explanation: "Lately" means recently, in the period just past.
+   explanation: **Correct answer: (গ) in the recent time.** *Lately* means recently — in the short period just before now.
+
+   **Why it is right**
+
+   "Have you seen him lately?" means "Have you seen him recently?" *Lately* usually goes with the present perfect tense ("I have been busy lately"), because it links the recent past with now.
+
+   **Why the other options are wrong**
+
+   - **in the past** — too wide; lately is about the *recent* past only, not any time long ago.
+   - **at this moment** — that is *now* or *presently*.
+   - **one more time** — that is *again*.
+
+   **Remember for the exam**
+
+   | Word | Meaning |
+   |---|---|
+   | lately | recently |
+   | late (adverb) | after the expected time ("He came late") |
+   | later | at a time after now |
+   | latter | the second of two |
+   | latest | most recent |
+   | last | final |
+
+   Trap: *late* and *lately* are not the same. "He arrived late" (not on time) is correct; "He arrived lately" changes the meaning.
 
 27. **Which is the correct synonym of the word INDISPENSABLE?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) Trivial  
@@ -2291,7 +6955,23 @@
    **উত্তর: খ**
 
    answer: খ — Essential  
-   explanation: Indispensable means absolutely necessary, so essential is its synonym.
+   explanation: **Correct answer: (খ) Essential.** *Indispensable* means absolutely necessary — something you cannot do without. *Essential* means the same.
+
+   **Why it is right**
+
+   The word is built as *in-* (not) + *dispensable* (can be given up). So indispensable = cannot be given up. "Water is indispensable for life" = water is essential for life.
+
+   **Why the other options are wrong**
+
+   - **Trivial** — of little value or importance; nearly the opposite.
+   - **Negligible** — so small that it can be ignored; also opposite in sense.
+   - **Worthy** — deserving respect or attention; it does not mean necessary.
+
+   **Remember for the exam**
+
+   - Synonyms: essential, vital, crucial, requisite, imperative, necessary.
+   - Antonyms: dispensable, unnecessary, inessential, superfluous, trivial.
+   - Same pattern of *in- + word*: indispensable, inevitable (cannot be avoided), infallible (cannot make mistakes), invincible (cannot be defeated).
 
 28. **What is the opposite word of facilitate?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) encourage  
@@ -2301,7 +6981,26 @@
    **উত্তর: খ**
 
    answer: খ — impede  
-   explanation: Facilitate means to make easier; impede means to obstruct.
+   explanation: **Correct answer: (খ) impede.** *Facilitate* means to make an action easier. *Impede* means to slow down or block it, so it is the opposite.
+
+   **Why it is right**
+
+   "Good roads facilitate trade" — they make trade easier. "Bad roads impede trade" — they get in the way. Dictionaries give *hinder* and *impede* as the antonyms of facilitate.
+
+   **Why the other options are wrong**
+
+   - **encourage** — to give support or confidence; close to facilitate, not opposite.
+   - **increase** — to make larger; not an opposite.
+   - **promote** — to help something grow or succeed; a near synonym of facilitate.
+
+   **Remember for the exam**
+
+   | Word | Synonyms | Antonyms |
+   |---|---|---|
+   | facilitate | ease, help, assist, expedite | impede, hinder, obstruct, hamper |
+   | impede | hinder, obstruct, hamper | facilitate, aid |
+
+   - A *facilitator* is a person who helps a group discuss or work smoothly.
 
 29. **IELTS stands for-** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) International English Language Teaching System  
@@ -2311,7 +7010,29 @@
    **উত্তর: গ**
 
    answer: গ — International English Language Testing System  
-   explanation: IELTS is the International English Language Testing System.
+   explanation: **Correct answer: (গ) International English Language Testing System.** IELTS is a test of English for people who want to study, work or migrate where English is used.
+
+   **Why it is right**
+
+   IELTS is jointly owned by the British Council, IDP and Cambridge English. It tests four skills — Listening, Reading, Writing and Speaking — and reports a band score from 0 to 9. It is a **testing** system, not a teaching system, and it is a **system**, not a single skill.
+
+   **Why the other options are wrong**
+
+   - **...Teaching System** — IELTS does not teach; it tests.
+   - **...Testing Skill** — the last word is *System*.
+   - **...Teaching Skill** — both *Teaching* and *Skill* are wrong.
+
+   **Remember for the exam**
+
+   | Short form | Full form |
+   |---|---|
+   | IELTS | International English Language Testing System |
+   | TOEFL | Test of English as a Foreign Language |
+   | GRE | Graduate Record Examinations |
+   | GMAT | Graduate Management Admission Test |
+   | SAT | Scholastic Assessment Test |
+
+   - IELTS has two versions: **Academic** (for study) and **General Training** (for work or migration).
 
 30. **The antonym of the word copious’ is ______** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) plenty  
@@ -2320,7 +7041,23 @@
    (ঘ) scanty
 
    answer: ঘ — scanty  
-   explanation: Copious means abundant, so its opposite is scanty or meagre.
+   explanation: **Correct answer: (ঘ) scanty.** *Copious* means plentiful, in large amounts. *Scanty* means too little, so it is the opposite.
+
+   **Why it is right**
+
+   "She took copious notes" = she wrote a lot of notes. "The harvest was scanty" = there was very little crop. So copious (a lot) and scanty (very little) are opposites.
+
+   **Why the other options are wrong**
+
+   - **plenty** — means a large amount; a synonym of copious.
+   - **abundant** — also a synonym (more than enough).
+   - **brave** — courageous; unrelated to quantity.
+
+   **Remember for the exam**
+
+   - Synonyms of copious: abundant, plentiful, profuse, ample, lavish, bountiful.
+   - Antonyms of copious: scanty, meagre (meager), sparse, scarce, insufficient.
+   - *Copious* also describes writing that is full and detailed: "a copious account".
 
 31. **The Synonym of the word 'docile' is-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) obedient  
@@ -2329,7 +7066,23 @@
    (ঘ) friendly
 
    answer: ক — obedient  
-   explanation: Docile means easy to manage and willing to obey.
+   explanation: **Correct answer: (ক) obedient.** *Docile* means quiet, easy to control and ready to obey, so *obedient* is its synonym.
+
+   **Why it is right**
+
+   A docile animal lets people handle it without fighting. A docile student accepts instructions without arguing. The word comes from Latin *docilis*, "easy to teach". Dictionaries define it as "obedient" and "yielding to control".
+
+   **Why the other options are wrong**
+
+   - **disobedient** — refusing to obey; the opposite.
+   - **hostile** — unfriendly and aggressive; also opposite in feeling.
+   - **friendly** — kind and pleasant; a docile animal may be friendly, but docile is about being easy to control, not about friendliness.
+
+   **Remember for the exam**
+
+   - Synonyms: obedient, submissive, compliant, tractable, meek, tame, manageable.
+   - Antonyms: disobedient, unruly, rebellious, wild, defiant, intractable.
+   - Related: *doctrine*, *docile*, *doctor* all come from Latin *docere*, "to teach".
 
 32. **A large building in which aircraft are kept is called –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) terminal  
@@ -2338,7 +7091,31 @@
    (ঘ) hangar
 
    answer: ঘ — hangar  
-   explanation: A hangar is the large shed where aircraft are housed; a "hanger" holds clothes.
+   explanation: **Correct answer: (ঘ) hangar.** A *hangar* is a large building where aircraft are kept and repaired.
+
+   **Why it is right**
+
+   This is a spelling trap. *Hangar* (with **-ar**) is the shed for aeroplanes. *Hanger* (with **-er**) is the device used to hang clothes. The two words sound the same but have different meanings — they are *homophones*.
+
+   **Why the other options are wrong**
+
+   - **terminal** — the building at an airport where passengers check in and board, not where aircraft are stored.
+   - **harbour** — a sheltered place for ships and boats.
+   - **hanger** — a clothes hanger; wrong spelling for the aircraft building.
+
+   **Remember for the exam**
+
+   | Place | What it holds |
+   |---|---|
+   | hangar | aircraft |
+   | garage | cars |
+   | dock / harbour | ships |
+   | stable | horses |
+   | kennel | dogs |
+   | aviary | birds |
+   | apiary | bees |
+   | arsenal | weapons |
+   | granary | grain |
 
 33. **A doctor who treats kidney patients is known as a/an ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) oncologist  
@@ -2347,35 +7124,128 @@
    (ঘ) gynecologist
 
    answer: গ — urologist  
-   explanation: A urologist treats the kidneys and urinary tract; an oncologist treats cancer.
+   explanation: **Correct answer: (গ) urologist.** Among the printed options, the *urologist* is the doctor who deals with the kidneys and the urinary tract.
+
+   **Why it is right**
+
+   *Urology* is the branch of medicine for the urinary system — kidneys, ureters, bladder and urethra — and the male reproductive organs. So a urologist does treat kidney patients, especially for problems like kidney stones that may need surgery. Note: the true **kidney specialist** is the *nephrologist* (Greek *nephros* = kidney), who treats kidney disease, dialysis and transplant patients. Nephrologist is not printed, so urologist is the best choice here.
+
+   **Why the other options are wrong**
+
+   - **oncologist** — treats cancer.
+   - **pathologist** — studies tissue, blood and body fluids in a lab to find the cause of disease.
+   - **gynecologist** — treats the female reproductive system.
+
+   **Remember for the exam**
+
+   | Specialist | Treats |
+   |---|---|
+   | nephrologist | kidneys |
+   | urologist | urinary tract (incl. kidneys) |
+   | cardiologist | heart |
+   | neurologist | brain and nerves |
+   | dermatologist | skin |
+   | ophthalmologist | eyes |
+   | orthopaedist | bones and joints |
+   | paediatrician | children |
+   | psychiatrist | mind / mental illness |
 
 34. **Write is related to reader in the same way as producer is related to ______** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** Consumer
 
-   answer: Consumer  
-   explanation: A writer produces for a reader just as a producer produces for a consumer.
+   explanation: **Correct answer: Consumer.** A writer makes something (a book) that a reader uses. In the same way, a producer makes goods that a consumer uses.
+
+   **Why it is right**
+
+   In an analogy question, first find the link in the given pair, then apply the same link to the second pair. Here the link is **maker → user**:
+
+   - writer → reader (the writer creates, the reader uses the writing)
+   - producer → consumer (the producer makes goods, the consumer buys and uses them)
+
+   (The question prints "Write", but the pair clearly means *writer*.)
+
+   **Remember for the exam**
+
+   | Maker / giver | Receiver / user |
+   |---|---|
+   | writer | reader |
+   | producer | consumer |
+   | teacher | student |
+   | speaker | listener |
+   | doctor | patient |
+   | lawyer | client |
+   | seller | buyer |
+   | host | guest |
 
 35. **Nearest meaning of ‘AUGUST’** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** Dignified
 
-   answer: Dignified  
-   explanation: As an adjective, "august" means majestic, imposing and worthy of respect.
+   explanation: **Correct answer: Dignified.** As an adjective, *august* (stress on the second syllable: aw-GUST) means grand, noble and deserving great respect — close to *dignified*.
+
+   **Why it is right**
+
+   "An august institution such as the Supreme Court" means an institution that is respected and impressive. Dictionaries define august as "majestic, noble, venerable". *Dignified* means calm, serious and worthy of respect, so it is the nearest meaning.
+
+   Do not mix it up with *August* (capital A), the month, which is pronounced AW-gust.
+
+   **Remember for the exam**
+
+   - Synonyms of august: dignified, majestic, noble, stately, venerable, imposing, grand, distinguished.
+   - Antonyms: humble, lowly, ordinary, undignified.
+   - The month August was named after the Roman emperor *Augustus*, whose title meant "the revered one".
 
 36. **Synonym of ‘EXTRANEOUS’** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** Irrelevant
 
-   answer: Irrelevant  
-   explanation: Extraneous means coming from outside and not belonging to the matter in hand.
+   explanation: **Correct answer: Irrelevant.** *Extraneous* means not related to the main matter, or coming from outside it, so its synonym is *irrelevant*.
+
+   **Why it is right**
+
+   "Remove extraneous details from your answer" means remove details that do not belong to the topic. The word comes from Latin *extraneus*, "from outside" (the same root as *strange*). It has two close senses: (1) coming from outside, foreign; (2) not essential, unnecessary.
+
+   **Remember for the exam**
+
+   - Synonyms: irrelevant, extrinsic, foreign, alien, superfluous, inessential, unrelated, beside the point.
+   - Antonyms: relevant, pertinent, intrinsic, essential, germane.
+   - Similar words: *extrinsic* (from outside), *intrinsic* (from inside, natural), *superfluous* (more than needed).
 
 37. **Plagiarism means- **Ans: Theft of Idea**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
-   answer: Theft of ideas  
-   explanation: Plagiarism is presenting someone else's work or ideas as one's own without acknowledgement.
+   explanation: **Correct answer: Theft of ideas.** *Plagiarism* means taking another person's words, ideas or work and presenting them as your own, without giving credit.
+
+   **Why it is right**
+
+   If a student copies paragraphs from a website into an assignment without quotation marks or a citation, that is plagiarism. The word comes from Latin *plagiarius*, "kidnapper": the Roman poet Martial complained that a rival had "kidnapped" his verses. So plagiarism is literary or intellectual theft — theft of ideas.
+
+   **Remember for the exam**
+
+   - Plagiarist = a person who plagiarises.
+   - Avoid plagiarism by quoting, paraphrasing in your own words, and citing the source.
+   - Related words:
+
+   | Word | Meaning |
+   |---|---|
+   | plagiarism | stealing someone's words or ideas |
+   | piracy | illegal copying of software, films, books |
+   | forgery | making a fake copy of a document or signature |
+   | copyright | the legal right of the creator over their work |
+   | embezzlement | stealing money placed in one's care |
 
 38. **Cloud: Rain :: Vapour : **Ans: Moisture**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
-   answer: Moisture  
-   explanation: A cloud brings rain just as vapour brings moisture.
+   explanation: **Given answer: Moisture.** A cloud produces rain; in the same way, vapour produces moisture (tiny drops of water) when it condenses.
+
+   **Why it is right**
+
+   The link in the first pair is **source → what comes from it**: rain falls from a cloud. Water vapour is water in gas form. When it cools, it condenses into small liquid drops — dew, mist or dampness on surfaces. That dampness is *moisture*. So vapour → moisture follows the same pattern as cloud → rain.
+
+   Note: the printed options are missing, so we cannot compare with the other choices. Some keys complete this kind of chain differently (vapour forms the cloud), but with the given answer the source → product reading fits.
+
+   **Remember for the exam**
+
+   - Steps of the water cycle: evaporation (water → vapour) → condensation (vapour → droplets, clouds) → precipitation (rain, snow) → collection.
+   - In analogy questions, say the link as a sentence ("X produces Y") and test each option with the same sentence.
+   - Similar pairs: sun : heat, fire : smoke, bee : honey, cow : milk.
 
 39. **Select the pair which has the same relationship. ORTHOPEDIC: BONE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) Psychiatry: Mind  
@@ -2384,7 +7254,30 @@
    d) Fracture: Plaster
 
    answer: a — Psychiatry: Mind  
-   explanation: An orthopaedic specialist treats bones as a psychiatrist treats the mind — speciality to its subject.
+   explanation: **Correct answer: (a) Psychiatry: Mind.** *Orthopedic* medicine deals with bones; *psychiatry* deals with the mind. Both pairs are **medical branch : what it treats**.
+
+   **Why it is right**
+
+   Orthopedics is the branch of medicine for the musculoskeletal system — bones, joints and muscles. The word comes from Greek *orthos* (straight) and *paidion* (child), because it began with correcting bone problems in children. Psychiatry is the branch for mental illness, i.e. the mind. So the relationship "branch → body part or area it treats" is the same in both pairs, and the order is also the same.
+
+   **Why the other options are wrong**
+
+   - **Skin: Allergy** — body part : a problem of it; the order and the link are different.
+   - **Antibiotics: Fever** — a medicine : a symptom; not a branch of medicine.
+   - **Fracture: Plaster** — an injury : its treatment.
+
+   **Remember for the exam**
+
+   | Branch | Deals with |
+   |---|---|
+   | Orthopedics | bones and joints |
+   | Psychiatry | mind |
+   | Cardiology | heart |
+   | Nephrology | kidneys |
+   | Dermatology | skin |
+   | Neurology | nerves and brain |
+   | Ophthalmology | eyes |
+   | Haematology | blood |
 
 40. **Choose the word which is most opposite in meaning to the word EMBRACE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) Disobey  
@@ -2393,7 +7286,23 @@
    d) Obscure
 
    answer: c — Reject  
-   explanation: To embrace an idea is to accept it warmly, so its opposite is to reject.
+   explanation: **Correct answer: (c) Reject.** To *embrace* an idea or offer is to accept it gladly. To *reject* is to refuse it, so it is the opposite.
+
+   **Why it is right**
+
+   *Embrace* first means to hug someone. Figuratively, it means to welcome and accept something eagerly: "The company embraced the new technology." The opposite action is to turn it down — *reject*.
+
+   **Why the other options are wrong**
+
+   - **Disobey** — to not follow an order; the opposite of *obey*.
+   - **Contradict** — to say the opposite of what someone said.
+   - **Obscure** — to hide or make unclear.
+
+   **Remember for the exam**
+
+   - Synonyms of embrace: hug, accept, welcome, adopt, take up, espouse.
+   - Antonyms of embrace: reject, spurn, refuse, renounce, shun.
+   - *Espouse* = to support a cause (espouse democracy); *renounce* = to formally give up.
 
 41. **The suitable synonym of the word honest is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) kind  
@@ -2402,7 +7311,24 @@
    d) candid
 
    answer: d — candid  
-   explanation: Candid means frank and truthful, which is closest to honest.
+   explanation: **Correct answer: (d) candid.** *Honest* means truthful and not hiding things. *Candid* means frank, open and sincere, so it is the closest synonym.
+
+   **Why it is right**
+
+   A candid answer is one that says the truth directly, even if it is uncomfortable: "To be candid, your plan will not work." That openness is a form of honesty. Dictionaries define candid as "direct, open and sincere" and "fair, free from bias".
+
+   **Why the other options are wrong**
+
+   - **kind** — gentle and caring; a kind person may still hide the truth.
+   - **ample** — enough or more than enough; about quantity.
+   - **Magnificent** — very beautiful or impressive.
+
+   **Remember for the exam**
+
+   - Synonyms of honest: candid, frank, sincere, truthful, upright, straightforward, forthright.
+   - Antonyms of honest: deceitful, dishonest, fraudulent, insincere.
+   - *Candid photo* = a natural photo taken without posing.
+   - *Integrity* = the quality of being honest and having strong moral principles.
 
 42. **The suitable antonym of the word feasible is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) weak  
@@ -2411,7 +7337,23 @@
    d) unattainable
 
    answer: d — unattainable  
-   explanation: Feasible means possible to do, so unattainable is its opposite.
+   explanation: **Correct answer: (d) unattainable.** *Feasible* means possible to do in practice. *Unattainable* means impossible to reach or achieve, so it is the opposite.
+
+   **Why it is right**
+
+   A *feasibility study* checks whether a project can really be done with the money, time and technology available. If the plan is feasible, it is achievable; if it is unattainable, it cannot be achieved.
+
+   **Why the other options are wrong**
+
+   - **weak** — lacking strength; not about possibility.
+   - **bad** — of poor quality; a plan can be bad and still feasible.
+   - **Small** — about size, not possibility.
+
+   **Remember for the exam**
+
+   - Synonyms of feasible: practicable, achievable, workable, viable, possible, doable.
+   - Antonyms: unattainable, impracticable, unworkable, infeasible, impossible.
+   - In software engineering, a *feasibility study* has types: technical, economic, operational, legal and schedule feasibility.
 
 43. **'Quarterly' শব্দের অর্থ কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) সাপ্তাহিক  
@@ -2420,7 +7362,31 @@
    (ঘ) ত্রৈমাসিক
 
    answer: ঘ — ত্রৈমাসিক  
-   explanation: Quarterly means occurring once every three months.
+   explanation: **Correct answer: (ঘ) ত্রৈমাসিক.** *Quarterly* means happening once every three months, that is, four times a year.
+
+   **Why it is right**
+
+   A year has four quarters of three months each. A *quarterly* report or magazine comes out once every quarter. In Bengali that is "ত্রৈমাসিক". As a noun, *a quarterly* is a magazine published four times a year.
+
+   **Why the other options are wrong**
+
+   - **সাপ্তাহিক** — weekly.
+   - **পাক্ষিক** — fortnightly (every two weeks).
+   - **মাসিক** — monthly.
+
+   **Remember for the exam**
+
+   | Word | How often |
+   |---|---|
+   | daily | every day |
+   | weekly | every week |
+   | fortnightly | every two weeks |
+   | bi-monthly | every two months (or twice a month — ambiguous) |
+   | quarterly | every three months |
+   | half-yearly / biannual | twice a year |
+   | annual | once a year |
+   | biennial | every two years |
+   | centennial | every hundred years |
 
 44. **What is the correct antonym of 'Panic'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) laugh  
@@ -2429,7 +7395,24 @@
    (ঘ) meditate
 
    answer: খ — relaxed  
-   explanation: Panic is sudden uncontrollable fear, so being relaxed and calm is the opposite.
+   explanation: **Correct answer: (খ) relaxed.** *Panic* is sudden, strong fear that stops a person from thinking clearly. Being *relaxed* — calm and free from worry — is the opposite state.
+
+   **Why it is right**
+
+   "People panicked when the fire alarm rang" means they were suddenly very frightened. The opposite feeling is calmness or composure. Among the options, only *relaxed* describes that calm state.
+
+   **Why the other options are wrong**
+
+   - **laugh** — an action showing amusement; not the opposite of fear.
+   - **sit** — a body position.
+   - **meditate** — an activity that may make you calm, but it is an action, not the opposite state of panic.
+
+   **Remember for the exam**
+
+   - Synonyms of panic: alarm, terror, fright, dread, hysteria, frenzy.
+   - Antonyms of panic: calm, composure, calmness, relaxation, serenity, peace.
+   - *Panic-stricken* = overcome by panic.
+   - Computing: a *kernel panic* is when an operating system stops after a fatal error.
 
 45. **A song expressing grief is called ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) Balled  
@@ -2438,7 +7421,31 @@
    (ঘ) Dirge
 
    answer: ঘ — Dirge  
-   explanation: A dirge is a mournful song sung at a funeral; an elegy is the poem form of a lament.
+   explanation: **Correct answer: (ঘ) Dirge.** A *dirge* is a slow, sad song of grief, usually sung at a funeral.
+
+   **Why it is right**
+
+   When someone dies, people may sing a mournful song for them — that is a dirge. Note that *elegy* is also close: an elegy is a poem (sometimes a song) of mourning for a dead person. But an elegy is mainly a **poem**, while a dirge is mainly a **song**, so for "a song expressing grief" the standard answer is *dirge*.
+
+   **Why the other options are wrong**
+
+   - **Balled** — a misspelling of *ballad*, a song or poem that tells a story; it is not necessarily sad.
+   - **Elegy** — a poem of lament for the dead; close, but the word asked for is the song.
+   - **Hymn** — a religious song of praise to God.
+
+   **Remember for the exam**
+
+   | Word | Meaning |
+   |---|---|
+   | dirge | funeral song of grief |
+   | elegy | poem of mourning |
+   | epitaph | words written on a tombstone |
+   | eulogy | speech praising a dead person |
+   | requiem | music or mass for the dead |
+   | lullaby | song to put a child to sleep |
+   | hymn | religious song of praise |
+   | ode | poem addressed to a person or thing, praising it |
+   | sonnet | poem of 14 lines |
 
 46. **The word ‘Imbibe’ means-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (a) to learn  
@@ -2448,7 +7455,23 @@
    **Ans: c**
 
    answer: c — to drink  
-   explanation: Imbibe means to drink, and figuratively to absorb ideas.
+   explanation: **Correct answer: (c) to drink.** *Imbibe* literally means to drink, especially alcohol. Its figurative meaning is to take in or absorb ideas.
+
+   **Why it is right**
+
+   "He imbibed too much wine at the party" = he drank too much. The word comes from Latin *imbibere*, from *bibere*, "to drink" (the same root as *beverage*). The figurative sense, "to imbibe knowledge", means to absorb learning — close to option (d) *to acquire*. But the first, literal meaning given in dictionaries is *to drink*, so (c) is the standard answer.
+
+   **Why the other options are wrong**
+
+   - **to learn** — part of the figurative sense, but imbibe is about absorbing, not the full act of learning.
+   - **to cry** — unrelated.
+   - **to acquire** — close to the figurative sense ("imbibe ideas") but not the main meaning.
+
+   **Remember for the exam**
+
+   - Synonyms (literal): drink, consume, swallow, quaff, sip.
+   - Synonyms (figurative): absorb, assimilate, take in, soak up.
+   - Related: *beverage* (a drink), *bibulous* (fond of drinking alcohol), *teetotaller* (a person who never drinks alcohol).
 
 47. **Synonym of "Reverently" is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Adversely  
@@ -2457,7 +7480,30 @@
    (ঘ) Respectfully
 
    answer: ঘ — Respectfully  
-   explanation: Reverently means with deep respect.
+   explanation: **Correct answer: (ঘ) Respectfully.** *Reverently* means with deep respect, often mixed with awe, so its synonym is *respectfully*.
+
+   **Why it is right**
+
+   *Reverently* is the adverb of *reverent* (feeling or showing reverence). *Reverence* means deep respect, for example for God, a holy place or a great teacher: "The pilgrims bowed reverently before the shrine." So doing something reverently is doing it respectfully.
+
+   **Why the other options are wrong**
+
+   - **Adversely** — in a harmful or unfavourable way (adverse effects).
+   - **Negatively** — in a bad or "no" way.
+   - **Disapprovingly** — showing that you think something is wrong; closer to the opposite of reverently.
+
+   **Remember for the exam**
+
+   | Word | Meaning |
+   |---|---|
+   | revere (verb) | respect deeply |
+   | reverence (noun) | deep respect |
+   | reverent (adj.) | showing deep respect |
+   | reverently (adv.) | respectfully |
+   | irreverent | showing no respect, often in a jokey way |
+   | Reverend | title for a priest (Rev.) |
+
+   - Antonyms of reverently: irreverently, disrespectfully, contemptuously.
 
 48. **"Proportion" means ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Aggregate  
@@ -2466,7 +7512,24 @@
    (ঘ) ratio
 
    answer: ঘ — ratio  
-   explanation: Proportion is the comparative relation or ratio between parts.
+   explanation: **Correct answer: (ঘ) ratio.** *Proportion* means the relationship between two amounts in size or number — that is, a *ratio*.
+
+   **Why it is right**
+
+   "The proportion of boys to girls in the class is 2 : 3" means for every 2 boys there are 3 girls — a ratio. In mathematics, a proportion is a statement that two ratios are equal, such as 2 : 3 = 4 : 6. In everyday use it can also mean a part of the whole ("a large proportion of students passed") or correct balance ("the picture is out of proportion").
+
+   **Why the other options are wrong**
+
+   - **Aggregate** — the total formed by adding parts together.
+   - **ensemble** — a group of musicians or a set of things seen as a whole.
+   - **bulk** — the large size or main part of something.
+
+   **Remember for the exam**
+
+   - *in proportion to* = in relation to.
+   - *out of proportion* = too large or too small compared with something else.
+   - *Proportional / proportionate* = in the right relation in size or amount.
+   - Related math terms: ratio (a : b), proportion (a : b = c : d), percentage (a ratio out of 100).
 
 49. **Which one word is closest in meaning to 'Franchise'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) privilege  
@@ -2475,7 +7538,32 @@
    d) openness
 
    answer: a — privilege  
-   explanation: A franchise is a special right or privilege granted to someone.
+   explanation: **Correct answer: (a) privilege.** A *franchise* is a special right or privilege that a government or a company officially gives to a person or group.
+
+   The word has a few common uses, and all of them carry the idea of a granted right:
+
+   - **The right to vote** — "Women won the franchise in 1918." (Another word for this is *suffrage*.)
+   - **A right given by a government** — for example, a licence to run a bus route.
+   - **A right given by a company** — permission to sell its goods under its name. A KFC shop run by a local owner is a *franchise*.
+
+   So the meaning closest to "franchise" is **privilege**.
+
+   Why the other options are wrong:
+
+   - **superficial** — on the surface only, not deep. No link to rights.
+   - **frankness** — being open and honest in speech. It only *looks* like "franchise" because both start with "fran-".
+   - **openness** — being open; again a look-alike trap.
+
+   **Remember for the exam:**
+
+   | Word | Meaning |
+   |---|---|
+   | franchise | right to vote; a granted right or licence |
+   | enfranchise | to give someone the right to vote |
+   | disenfranchise | to take away the right to vote |
+   | suffrage | the right to vote |
+   | franchisee | the person who gets the business licence |
+   | franchisor | the company that gives the licence |
 
 50. **The people who carry a coffin at a funeral are called ________** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) undertakers  
@@ -2484,7 +7572,28 @@
    d) mourners
 
    answer: c — pallbearers  
-   explanation: Pallbearers carry the coffin; mourners simply attend and undertakers arrange the funeral.
+   explanation: **Correct answer: (c) pallbearers.** A *pallbearer* is a person who carries (or walks beside) the coffin at a funeral.
+
+   The word comes from *pall*, the heavy cloth spread over a coffin, and *bearer*, a person who carries something. In the past, pallbearers held the corners of this cloth; today they lift and carry the coffin itself. Usually four to eight close friends or relatives do this job.
+
+   Why the other options are wrong:
+
+   - **undertakers** — people whose business is to prepare the dead body and arrange the funeral. They organise; they do not have to carry the coffin.
+   - **supporters** — people who back a team, idea or person. Too general.
+   - **mourners** — people who attend a funeral and grieve for the dead person.
+
+   **Remember for the exam (one-word substitutions about death):**
+
+   | One word | Meaning |
+   |---|---|
+   | pallbearer | one who carries the coffin |
+   | undertaker / mortician | one who arranges funerals |
+   | mourner | one who grieves at a funeral |
+   | epitaph | words written on a tomb |
+   | elegy | a poem of mourning for the dead |
+   | obituary | a notice of a death, often with a short life story |
+   | cenotaph | a monument to people buried elsewhere |
+   | posthumous | happening after death |
 
 51. **Which phrase contains words opposed to each other in meaning?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) heat and dust  
@@ -2493,7 +7602,24 @@
    d) emerged and advanced
 
    answer: b — reproduction and death  
-   explanation: Reproduction brings life into being while death ends it, so the two are opposed.
+   explanation: **Correct answer: (b) reproduction and death.** These two words have opposite meanings: *reproduction* brings new life into the world, and *death* ends a life.
+
+   The question asks for a pair of words that are **antonyms** (words with opposite meanings). Check each pair:
+
+   - In "reproduction and death", one word is about the start of life and the other about its end. They pull in opposite directions, so this is the antonym pair.
+
+   Why the other options are wrong:
+
+   - **heat and dust** — two different things that often go together (a hot, dusty day). They are not opposites.
+   - **hopes and aspirations** — an *aspiration* is a strong wish or ambition, so these two are near-synonyms (similar meanings).
+   - **emerged and advanced** — both describe coming forward or moving ahead. Similar, not opposite.
+
+   **Remember for the exam:**
+
+   - **Antonym** = word of opposite meaning (birth / death, increase / decrease).
+   - **Synonym** = word of the same or similar meaning (hope / aspiration).
+   - Many English phrases join two near-synonyms for emphasis: *hopes and aspirations*, *null and void*, *safe and sound*, *first and foremost*.
+   - Some phrases join opposites: *life and death*, *ups and downs*, *rise and fall*, *give and take*.
 
 52. **The ________ of the forest will result in the ________ of many animal species.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) destruction / disappear  
@@ -2502,7 +7628,33 @@
    d) destruct/disappearance
 
    answer: b — destruction / disappearance  
-   explanation: Both blanks follow determiners and prepositions, so both need noun forms.
+   explanation: **Correct answer: (b) destruction / disappearance.** Both blanks need **nouns**, and *destruction* and *disappearance* are the noun forms of *destroy* and *disappear*.
+
+   Look at the words around each blank:
+
+   - "**The** ____ **of** the forest" — after the article *the* and before *of*, English needs a noun. *Destruction* is the noun of *destroy*.
+   - "will result in **the** ____ **of** many animal species" — after *result in the* and before *of*, again a noun is needed. *Disappearance* is the noun of *disappear* (disappear + *-ance*).
+
+   Why the other options are wrong:
+
+   - **(a) destruction / disappear** — *disappear* is a verb. "the disappear of" is not grammatical.
+   - **(c) destructing / disappear** — *destructing* is a verb form, and *disappear* is a verb.
+   - **(d) destruct / disappearance** — *destruct* is a verb (as in "self-destruct"), not a noun.
+
+   **Remember for the exam:**
+
+   - Pattern **the + ____ + of** almost always takes a noun.
+   - Common verb → noun pairs:
+
+   | Verb | Noun |
+   |---|---|
+   | destroy | destruction |
+   | disappear | disappearance |
+   | appear | appearance |
+   | decide | decision |
+   | deny | denial |
+   | fail | failure |
+   | maintain | maintenance |
 
 53. **What is the antonym of “Segregate”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. isolate  
@@ -2511,7 +7663,27 @@
    d. severs
 
    answer: b — combine  
-   explanation: Segregate means to separate or set apart, so combining is the opposite.
+   explanation: **Correct answer: (b) combine.** To *segregate* means to separate things or people and keep them apart, so its opposite is to **combine** (to join together).
+
+   "Segregate" comes from Latin *se-* (apart) and *grex* (flock or herd), so it literally means "to set apart from the flock". It is often used for keeping groups of people apart, as in *racial segregation*, or for sorting things, as in "segregate the waste into paper and plastic".
+
+   Why the other options are wrong:
+
+   - **isolate** — to keep apart; this is a **synonym**, not an antonym.
+   - **divide** — to split into parts; also close to segregate.
+   - **severs** — *sever* means to cut off; again a synonym of separating (and the form "severs" is a verb with -s).
+
+   **Remember for the exam:**
+
+   | Word | Meaning | Opposite |
+   |---|---|---|
+   | segregate | separate, set apart | combine, unite, integrate, aggregate |
+   | segregation | the act of keeping apart | integration |
+   | congregate | come together in a crowd | disperse |
+   | aggregate | collect into a whole | segregate |
+   | gregarious | fond of company | unsociable |
+
+   All of these come from the same Latin root *grex* (flock).
 
 54. **What is the synonym of the word “Erudite”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. knowledgeable  
@@ -2520,7 +7692,26 @@
    d. smart
 
    answer: a — knowledgeable  
-   explanation: Erudite means having or showing great learning.
+   explanation: **Correct answer: (a) knowledgeable.** *Erudite* means having or showing great learning, especially learning that comes from reading many books.
+
+   The word comes from Latin *eruditus*, "taught, trained" — literally "brought out of roughness" (*e-* = out of, *rudis* = rough, untrained). So an erudite person is no longer "rude" (untaught); he is a scholar. Example: "an erudite professor of history".
+
+   Why the other options are wrong:
+
+   - **angry** — about feeling, not knowledge.
+   - **illiterate** — unable to read or write; this is close to the **opposite** of erudite.
+   - **smart** — clever or quick-thinking. A smart person need not have deep book learning, so it is weaker than "knowledgeable".
+
+   **Remember for the exam:**
+
+   | Word | Meaning |
+   |---|---|
+   | erudite | deeply learned, scholarly |
+   | erudition | deep learning (noun) |
+   | pedantic | showing off learning in a boring way |
+   | scholarly / learned | synonyms of erudite |
+   | ignorant / illiterate / unlettered | antonyms of erudite |
+   | rudimentary | basic, undeveloped (same root *rudis*) |
 
 55. **Love for the whole world is called ______ .** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) Philanthropy  
@@ -2529,7 +7720,28 @@
    d) Misanthropy
 
    answer: a — Philanthropy  
-   explanation: Philanthropy is love of humankind expressed through generosity; misanthropy is its opposite.
+   explanation: **Correct answer: (a) Philanthropy.** *Philanthropy* means love for all humankind, usually shown by giving money or help to improve people's lives.
+
+   The word is Greek: *phil-* = love, *anthropos* = human being. So philanthropy is literally "love of humanity". A person who practises it is a *philanthropist* — for example, someone who funds schools and hospitals for strangers.
+
+   Why the other options are wrong:
+
+   - **Misogyny** — hatred of or prejudice against **women** (*miso-* = hate, *gyne* = woman).
+   - **Benevolence** — a general wish to do good or be kind (*bene* = well, *volens* = wishing). It is close, but it is kindness in general, not the specific word for love of all humankind.
+   - **Misanthropy** — hatred or distrust of humankind; the exact **opposite** of philanthropy.
+
+   **Remember for the exam (phil- = love, mis- = hate):**
+
+   | Word | Meaning |
+   |---|---|
+   | philanthropy | love of humankind |
+   | misanthropy | hatred of humankind |
+   | misogyny | hatred of women |
+   | misandry | hatred of men |
+   | misogamy | hatred of marriage |
+   | philology | love/study of language |
+   | philately | stamp collecting |
+   | bibliophile | lover of books |
 
 56. **Misanthropist means-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) One who flirts with ladies  
@@ -2538,7 +7750,28 @@
    d) One who believe that God is in everything
 
    answer: c — A hater of mankind  
-   explanation: A misanthropist dislikes and distrusts humanity in general.
+   explanation: **Correct answer: (c) A hater of mankind.** A *misanthropist* (also *misanthrope*) is a person who dislikes and distrusts people in general.
+
+   The word is built from Greek *misos* (hatred) and *anthropos* (human being). So it literally means "one who hates humans". A misanthropist usually keeps away from society and thinks badly of human nature.
+
+   Why the other options are wrong:
+
+   - **One who flirts with ladies** — that is a *philanderer* or *flirt*.
+   - **A person of narrow views** — that is a *bigot* or a *parochial* (narrow-minded) person.
+   - **One who believes that God is in everything** — that is a *pantheist*.
+
+   **Remember for the exam:**
+
+   | Word | Meaning |
+   |---|---|
+   | misanthrope / misanthropist | hater of mankind |
+   | philanthropist | lover of mankind; one who does charity |
+   | misogynist | hater of women |
+   | philanderer | man who flirts with many women |
+   | pantheist | believes God is in everything |
+   | atheist | does not believe in God |
+   | agnostic | believes God's existence cannot be known |
+   | bigot | person intolerant of other views |
 
 57. **Choose the pair of words that expresses a relationship similar to that of “Harm:Damage”=** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) Sweet:Sour  
@@ -2547,7 +7780,29 @@
    (d) Hook:Crook
 
    answer: b — Injure:Incapacitate  
-   explanation: Harm and damage are near-synonyms describing hurt, just as injure and incapacitate are.
+   explanation: **Correct answer: (b) Injure : Incapacitate.** In "Harm : Damage" both words describe hurting something, and the second is the more concrete result; "Injure : Incapacitate" shows the same kind of link — causing hurt, and hurt that leaves someone unable to function.
+
+   In an **analogy** question you first find how the two given words are related, and then pick the pair with the same relation.
+
+   - *Harm* means to hurt or cause loss; *damage* means harm that reduces something's value or usefulness. They are near-synonyms in the "hurt" family.
+   - *Injure* means to hurt the body; *incapacitate* means to hurt someone so badly that they cannot act or work normally. Same family, same direction.
+
+   Why the other options are wrong:
+
+   - **Sweet : Sour** — opposite tastes (antonyms).
+   - **Stout : Weak** — *stout* here means strong or sturdy, so this is an antonym pair.
+   - **Hook : Crook** — these words mainly appear together in the rhyming idiom *by hook or by crook* ("by any possible means"). A *crook* can also mean a hooked shepherd's staff, so a student may argue it, but the pair is not about hurting, so (b) fits the original relation better.
+
+   **Remember for the exam (common analogy relations):**
+
+   | Relation | Example |
+   |---|---|
+   | synonym | harm : damage |
+   | antonym | sweet : sour |
+   | degree | warm : hot, injure : incapacitate |
+   | part : whole | page : book |
+   | worker : tool | carpenter : saw |
+   | young one | cow : calf |
 
 58. **Give the antonym of the word 'transitory'.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) temporary  
@@ -2556,7 +7811,28 @@
    (d) short-lived
 
    answer: b — permanent  
-   explanation: Transitory means lasting only a short time, so permanent is its opposite.
+   explanation: **Correct answer: (b) permanent.** *Transitory* means lasting only a short time, so its opposite is **permanent** (lasting forever or for a very long time).
+
+   The word comes from Latin *transire*, "to go across" or "to pass". Something transitory just passes by. Example: "Fame is often transitory."
+
+   Why the other options are wrong:
+
+   - **temporary** — lasting a short time; this is a **synonym** of transitory.
+   - **transparent** — see-through, or easy to understand. It only looks similar because it also starts with "trans-".
+   - **short-lived** — again a synonym of transitory.
+
+   **Remember for the exam:**
+
+   | Short-lived (synonyms) | Long-lasting (antonyms) |
+   |---|---|
+   | transitory | permanent |
+   | transient | enduring |
+   | ephemeral | everlasting |
+   | fleeting | perpetual |
+   | evanescent | abiding |
+   | momentary | eternal |
+
+   Tip: in antonym questions, the examiner often hides one or two synonyms among the options. Remove them first.
 
 59. **Synonym of "Bargain" is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
    (a) Dissent  
@@ -2565,7 +7841,33 @@
    (d) Confrontations
 
    answer: c — Stipulation  
-   explanation: A bargain is an agreement with agreed terms, and a stipulation is such an agreed condition.
+   explanation: **Correct answer: (c) Stipulation.** As a noun, a *bargain* can mean an agreement between two sides about what each will give or do, and a *stipulation* is a condition or term fixed in such an agreement. Dictionaries list *stipulation* among the synonyms of this sense of bargain.
+
+   "Bargain" has two main noun meanings:
+
+   - **an agreement** — "We made a bargain: I cook, you wash up." Here it is close to *deal, contract, pact, stipulation*.
+   - **a cheap buy** — "This shirt was a bargain at 200 taka." Here it is close to *good deal, steal*.
+
+   As a verb, to *bargain* means to discuss the price or terms (to *haggle*).
+
+   Why the other options are wrong:
+
+   - **Dissent** — disagreement with an official or common view.
+   - **Quarrel** — an angry argument. Bargaining can be tough, but it is not a quarrel.
+   - **Confrontations** — hostile face-to-face meetings or clashes.
+
+   All three describe conflict, while a bargain is about reaching agreement.
+
+   **Remember for the exam:**
+
+   | Word | Meaning |
+   |---|---|
+   | bargain (n.) | agreement; a cheap buy |
+   | bargain (v.) / haggle | argue about price |
+   | stipulate | demand as a condition of an agreement |
+   | stipulation | a condition or term |
+   | into the bargain | in addition, as well |
+   | drive a hard bargain | negotiate firmly |
 
 60. **Our Fates Seemed Intertwined. Which one is similar to the underlined word?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Complicated  
@@ -2574,7 +7876,27 @@
    D. Complex
 
    answer: C — Linked  
-   explanation: Intertwined means twisted together, so the fates were closely linked.
+   explanation: **Correct answer: C. Linked.** *Intertwined* means twisted or joined closely together, so "our fates seemed intertwined" means our fates seemed closely **linked**.
+
+   The verb *intertwine* is *inter-* (between, together) + *twine* (twist). Literally, two threads or plants twist around each other. Figuratively, two lives, stories or problems that are intertwined are so closely connected that one affects the other.
+
+   Why the other options are wrong:
+
+   - **Complicated** — difficult to understand. Twisted things can be complicated, but the sentence is about connection, not difficulty.
+   - **Destined** — fixed by fate in advance. The word *fates* in the sentence tempts you, but "intertwined" itself does not mean destined.
+   - **Complex** — made of many parts, hard to understand. Same problem as "complicated".
+
+   **Remember for the exam:**
+
+   | Word | Meaning |
+   |---|---|
+   | intertwine / entwine | twist together; link closely |
+   | interweave | weave together |
+   | interlink | connect with each other |
+   | entangle | catch in a tangle; involve in difficulty |
+   | disentangle | free from a tangle (opposite) |
+
+   Tip: when a sentence word is underlined, replace it with each option and keep the one that leaves the meaning unchanged: "Our fates seemed **linked**" keeps the meaning.
 
 61. **Find the synonym of the word Morose.** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Annoyed  
@@ -2583,7 +7905,26 @@
    D. Displeased
 
    answer: B — Gloomy  
-   explanation: Morose means sullen and ill-tempered in a gloomy way.
+   explanation: **Correct answer: B. Gloomy.** *Morose* means sullen, gloomy and bad-tempered, usually in a silent, brooding way.
+
+   The word comes from Latin *morosus*, "peevish" or "self-willed". A morose person looks unhappy and does not want to talk. Example: "After losing the match he sat morose in the corner."
+
+   Why the other options are not the best choice:
+
+   - **Annoyed** — slightly angry about something specific. Morose is more about a dark, unhappy mood.
+   - **Moody** — changing moods, or often sulky. Dictionaries do list it as a related word, but the core sense of morose is gloom, so **gloomy** is the closest single word.
+   - **Displeased** — not satisfied. Too mild and too specific.
+
+   **Remember for the exam:**
+
+   | Synonyms of morose | Antonyms of morose |
+   |---|---|
+   | gloomy | cheerful |
+   | sullen | jovial |
+   | glum | buoyant |
+   | sulky | merry |
+   | melancholy | sanguine |
+   | dour | genial |
 
 62. **The antonym of the word Terrible is:** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Soothing  
@@ -2592,7 +7933,27 @@
    D. Horrible
 
    answer: A — Soothing  
-   explanation: Terrible means frightening or dreadful, so soothing is its opposite.
+   explanation: **Correct answer: A. Soothing.** *Terrible* means causing fear, distress or great discomfort; *soothing* means calming and comforting, so it is the opposite.
+
+   "Terrible" comes from Latin *terrere*, "to frighten" (the same root as *terror* and *terrify*). Today it is used both for things that cause fear ("a terrible storm") and for things that are very bad ("a terrible film"). Something that frightens or upsets you is the opposite of something that calms you.
+
+   Why the other options are wrong:
+
+   - **Frightening** — causing fear; a **synonym** of terrible.
+   - **Scaring** — also causing fear; a synonym.
+   - **Horrible** — very unpleasant or shocking; a synonym.
+
+   Since three options mean the same as "terrible", only "soothing" can be the antonym.
+
+   **Remember for the exam:**
+
+   | Word | Meaning |
+   |---|---|
+   | terrible / dreadful / horrible | very bad, causing fear |
+   | terrify | frighten greatly |
+   | terrific | (modern use) excellent — a false friend! |
+   | soothing / calming / comforting | making someone calm |
+   | soothe | to calm or ease pain |
 
 63. **A legal authorization of debtors to postpone payment is known as:** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Moratorium  
@@ -2601,7 +7962,26 @@
    D. Bed debt
 
    answer: A — Moratorium  
-   explanation: A moratorium is a legally authorised delay in paying a debt.
+   explanation: **Correct answer: A. Moratorium.** A *moratorium* is a legal permission that lets a debtor (a person who owes money) stop or delay payments for a fixed time.
+
+   The word comes from Latin *morari*, "to delay" (*mora* = delay). Governments often declare a moratorium after a disaster or a crisis — for example, banks may be told not to collect loan instalments for three months. In general English it also means any official temporary stop: "a moratorium on nuclear testing".
+
+   Why the other options are wrong:
+
+   - **Deferment** — simply putting something off to a later time. It is a general word, not the specific legal authorisation the question describes.
+   - **Preemption** — the right to buy something before others are offered it, or acting first to prevent something.
+   - **Bed debt** — a misprint of *bad debt*: money that will never be paid back. It is the result of non-payment, not a permission to delay.
+
+   **Remember for the exam (banking words):**
+
+   | Term | Meaning |
+   |---|---|
+   | moratorium | legal delay of payments |
+   | bad debt | loan that cannot be recovered |
+   | insolvency | unable to pay debts |
+   | default | failure to repay on time |
+   | collateral | property pledged as security for a loan |
+   | amortization | paying a loan off in instalments |
 
 64. **Initiative এর বিপরীত শব্দ কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) Non Initiative  
@@ -2609,8 +7989,29 @@
    c) Uninitiative  
    d) None of these.
 
-   answer: d — None of these  
-   explanation: None of the printed forms is a real English word; the actual opposite of initiative is inaction or passivity.
+   answer: d — None of these.  
+   explanation: **Correct answer: (d) None of these.** None of the printed words is the standard opposite of the noun *initiative*; the real antonyms are words like *inaction*, *passivity* or *apathy*.
+
+   *Initiative* (noun) means the ability to act on your own without being told, or a new plan or step to solve a problem. Example: "She took the initiative and called the doctor."
+
+   English does not make the opposite of this noun by simply adding a prefix:
+
+   - **Non Initiative** — dictionaries record *noninitiative* only as a rare US political adjective (not relating to a voter initiative). It does not mean "lack of initiative".
+   - **Iminitiative** — not an English word at all.
+   - **Uninitiative** — not an English word either.
+
+   So the correct choice is **None of these**.
+
+   **Remember for the exam:**
+
+   | Word | Meaning | Opposite |
+   |---|---|---|
+   | initiative (n.) | ability to act on one's own; a new plan | inaction, passivity, apathy |
+   | initiate (v.) | to start something | end, conclude |
+   | initial (adj.) | first | final |
+   | proactive (adj.) | acting early, with initiative | reactive, passive |
+
+   Tip: do not trust "prefix + word" options in antonym questions. Many prefixed forms (*un-*, *im-*, *non-*) simply do not exist for a given word.
 
 65. **Obligate এর adjective form কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) Obligatory  
@@ -2619,7 +8020,27 @@
    d) Obligate
 
    answer: a — Obligatory  
-   explanation: The adjective of the verb "obligate" is "obligatory", meaning compulsory.
+   explanation: **Correct answer: (a) Obligatory.** The common adjective formed from the verb *obligate* is *obligatory*, which means required by law, rule or duty — compulsory.
+
+   Example: "Attendance at the meeting is **obligatory**." The suffix *-ory* turns a verb into an adjective meaning "of that kind" (compare *satisfy → satisfactory*, *contradict → contradictory*).
+
+   Why the other options are wrong:
+
+   - **Obligative** — not found in standard dictionaries.
+   - **Obligator** — a noun: a person who is bound by an obligation (usually written *obligor*).
+   - **Obligate** — the verb given in the question. Dictionaries also list *obligate* as a rare adjective in biology ("an *obligate* parasite" = one that cannot live any other way), but it is not the general adjective the question wants.
+
+   **Remember for the exam:**
+
+   | Form | Word |
+   |---|---|
+   | verb | oblige / obligate |
+   | noun | obligation |
+   | adjective | obligatory (compulsory) |
+   | adjective (polite) | obliging (ready to help) |
+   | antonym of obligatory | optional, voluntary |
+
+   Same pattern: *compel → compulsory*, *contribute → contributory*, *introduce → introductory*.
 
 66. **To do away with meaning.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) To get rid of something or stop using something  
@@ -2628,7 +8049,28 @@
    d) all of these
 
    answer: d — all of these  
-   explanation: "Do away with" means to get rid of, to stop using, or to abolish something completely.
+   explanation: **Correct answer: (d) all of these.** *Do away with* is a phrasal verb with more than one meaning: to get rid of or stop using something, to put an end to something (abolish), and also, informally, to kill someone.
+
+   Meanings found in dictionaries:
+
+   - **get rid of / stop using** — "The company did away with paper forms."
+   - **abolish, put an end to** — "The government did away with the old tax."
+   - **kill** (informal) — "He tried to do away with his rival." / "do away with oneself" = commit suicide.
+
+   Options (a) and (c) match the first two meanings directly. Option (b), "to do pass away", is badly worded English, but it points to the "kill / cause death" meaning. That is why the answer key takes all three together.
+
+   Ambiguity: if (b) is read literally ("to die"), it does not match, because *do away with* means causing an end, not dying yourself. The question writer clearly meant the "kill" sense.
+
+   **Remember for the exam (phrasal verbs with "do"):**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | do away with | abolish; get rid of; kill |
+   | do without | manage without something |
+   | do up | fasten; decorate or repair |
+   | do in | (informal) kill; exhaust |
+   | do over | redecorate; do again |
+   | make do with | manage with something less than ideal |
 
 67. **Spring এর past form.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Sprang  
@@ -2637,7 +8079,30 @@
    d) All of these
 
    answer: a — Sprang  
-   explanation: Spring is an irregular verb: spring — sprang — sprung.
+   explanation: **Correct answer: (a) Sprang.** *Spring* is an irregular verb. Its forms are **spring – sprang – sprung**.
+
+   An irregular verb does not form its past with *-ed*. So "springed" is wrong. In everyday speech, especially American English, *sprung* is also used as the simple past ("he sprung up"), but *sprang* is the standard textbook past form, and the participle is always *sprung* ("has sprung").
+
+   Why the other options are wrong:
+
+   - **Springed** — not a standard English form.
+   - **Spring** — the base (present) form, not the past.
+   - **All of these** — wrong because two of the three forms are not the past tense.
+
+   **Remember for the exam (the i – a – u pattern):**
+
+   | Base | Past | Past participle |
+   |---|---|---|
+   | spring | sprang | sprung |
+   | sing | sang | sung |
+   | ring | rang | rung |
+   | drink | drank | drunk |
+   | swim | swam | swum |
+   | begin | began | begun |
+   | sink | sank | sunk |
+   | shrink | shrank | shrunk |
+
+   Watch out: *bring → brought*, *swing → swung*, *sting → stung* do **not** follow this pattern.
 
 68. **Brochure means;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Opening  
@@ -2646,7 +8111,26 @@
    ঘ. Pamphlet
 
    answer: ঘ — Pamphlet  
-   explanation: A brochure is a small booklet or pamphlet containing information or advertising.
+   explanation: **Correct answer: ঘ. Pamphlet.** A *brochure* is a small booklet or pamphlet with information or advertising about a product, service or place.
+
+   The word comes from French *brocher*, "to stitch", because early brochures were a few pages stitched together. A *pamphlet* is also a small, thin, unbound booklet, so the two are synonyms. Example: "The travel agent gave us a brochure about Cox's Bazar."
+
+   Why the other options are wrong:
+
+   - **Opening** — a gap, or the start of something.
+   - **Bureau** — an office or department (e.g. *Bureau of Statistics*), or a writing desk.
+   - **Consor** — not a real English word (perhaps a misprint of *censor* or *consort*).
+
+   **Remember for the exam:**
+
+   | Word | Meaning |
+   |---|---|
+   | brochure | small booklet, often promotional |
+   | pamphlet | thin unbound booklet on one topic |
+   | leaflet / flyer / handbill | single printed sheet given out by hand |
+   | prospectus | booklet describing a school, company or share offer |
+   | catalogue | list of items for sale |
+   | manual | book of instructions |
 
 69. **What is the synonym of 'Incite'?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Urge  
@@ -2655,7 +8139,27 @@
    ঘ. Deceive
 
    answer: গ — Instigate  
-   explanation: Incite means to stir someone up to act, which is exactly to instigate.
+   explanation: **Correct answer: গ. Instigate.** To *incite* means to stir people up so that they do something, usually something bad or violent; *instigate* means to cause or start such an action, so it is the closest synonym.
+
+   Examples: "He was arrested for **inciting** a riot." = "He was arrested for **instigating** a riot." Both words carry the idea of *provoking* others into harmful action.
+
+   Why the other options are not the best:
+
+   - **Urge** — to strongly encourage someone. It is close to incite, but it is neutral ("I urge you to study") and lacks the sense of stirring up trouble. So it is a weaker match than instigate.
+   - **Permit** — to allow; it means no pushing at all.
+   - **Deceive** — to make someone believe something false; unrelated.
+
+   Ambiguity: some lists do give *urge* as a synonym of incite. When both appear, *instigate* is the better answer because it shares the "provoke to wrongdoing" sense.
+
+   **Remember for the exam:**
+
+   | Synonyms of incite | Antonyms of incite |
+   |---|---|
+   | instigate | discourage |
+   | provoke | deter |
+   | foment | calm, pacify |
+   | stir up | dissuade |
+   | inflame | restrain |
 
 70. **What is the antonym of 'noble'?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (a) Grand  
@@ -2664,7 +8168,30 @@
    (d) mean
 
    answer: d — mean  
-   explanation: Noble means high-minded and generous, so "mean" (petty and ungenerous) is the opposite.
+   explanation: **Correct answer: (d) mean.** *Noble* (in its moral sense) means having fine, honourable and generous qualities; *mean* (unkind, petty, ungenerous) is the opposite.
+
+   "Noble" has two main senses:
+
+   - **morally fine** — "a noble act of sacrifice". Its antonyms are *mean, ignoble, base, vile, despicable*.
+   - **of high rank / grand** — "a noble family", "a noble building". Here it is close to *grand, dignified, elevated*.
+
+   Why the other options are wrong:
+
+   - **Grand** — impressive, splendid; this is a **synonym** of noble in the second sense.
+   - **dignified** — calm, serious and worthy of respect; a synonym.
+   - **elevated** — high in rank or morally lofty; a synonym.
+
+   Since three options are synonyms, only **mean** gives the opposite.
+
+   **Remember for the exam:**
+
+   | Word | Opposite |
+   |---|---|
+   | noble | mean, ignoble, base |
+   | magnanimous (generous) | petty, mean |
+   | generous | stingy, miserly |
+   | honourable | dishonourable, disgraceful |
+   | aristocrat (noble person) | commoner, plebeian |
 
 71. **What is the synonym of 'pardon'?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
    (a) Condemne  
@@ -2673,7 +8200,28 @@
    (d) convict
 
    answer: c — forgive  
-   explanation: To pardon is to forgive an offence.
+   explanation: **Correct answer: (c) forgive.** To *pardon* someone means to forgive them for a mistake or offence, or (in law) to officially free them from punishment for a crime.
+
+   Examples: "Pardon my rudeness." = "Forgive my rudeness." / "The President pardoned the prisoner." In the legal sense, the person is released from the penalty even though the crime happened.
+
+   Why the other options are wrong:
+
+   - **Condemne** (a misspelling of *condemn*) — to say strongly that something is wrong, or to sentence someone to punishment. Nearly the opposite of pardon.
+   - **accuse** — to say someone has done wrong. Also the opposite direction.
+   - **convict** — to declare someone guilty in court. The opposite of pardoning.
+
+   **Remember for the exam:**
+
+   | Synonyms of pardon | Antonyms of pardon |
+   |---|---|
+   | forgive | condemn |
+   | excuse | punish |
+   | absolve | convict |
+   | acquit (clear in court) | blame |
+   | exonerate | accuse |
+   | amnesty (pardon for a group) | penalise |
+
+   Related words: *pardonable* (can be forgiven), *unpardonable* (cannot be forgiven), *clemency* (mercy shown in punishment).
 
 72. **She exhibited remarkable \*\*sangfroid\*\* during the crisis. The word in bold means:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
    (a) temper  
@@ -2682,9 +8230,27 @@
    (d) anger
 
    answer: c — composure  
-   explanation: **Sangfroid** (from French, literally "cold blood") means calmness and self-control in a difficult or dangerous situation - i.e. **composure**.
+   explanation: **Correct answer: (c) composure.** *Sangfroid* means calmness and self-control in a difficult or dangerous situation — in one word, **composure**.
 
-   'Temper' and 'anger' are close to the opposite, and 'imitation' is unrelated.
+   The word is borrowed from French *sang-froid*, literally "cold blood" (*sang* = blood, *froid* = cold). A person with sangfroid keeps a cool head when others panic. In the sentence, "remarkable sangfroid during the crisis" means she stayed calm while everything was going wrong.
+
+   Why the other options are wrong:
+
+   - **temper** — usually means a tendency to become angry ("lose one's temper"). That is close to the opposite of sangfroid.
+   - **imitation** — copying someone or something; unrelated.
+   - **anger** — a strong feeling of annoyance; the opposite of calmness.
+
+   **Remember for the exam:**
+
+   | Word | Meaning |
+   |---|---|
+   | sangfroid | calmness under pressure |
+   | composure | calm, controlled state of mind |
+   | aplomb | self-confidence in a hard situation |
+   | poise | graceful, calm control |
+   | equanimity | evenness of mind |
+   | imperturbable | cannot be upset or excited |
+   | in cold blood | (English idiom) deliberately, without emotion — note the different meaning |
 
 73. **Although he never learned to read, his exceptional memory and inquiring mind eventually made him a very ______ man.** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
    (a) dedicated  
@@ -2693,9 +8259,31 @@
    (d) benevolent
 
    answer: b — erudite  
-   explanation: **Erudite** means having or showing great knowledge or learning.
+   explanation: **Correct answer: (b) erudite.** *Erudite* means having great knowledge or learning, which is exactly what an "exceptional memory and inquiring mind" can give a person even without reading.
 
-   The sentence contrasts "never learned to read" with "exceptional memory and inquiring mind", so the blank needs a word about **knowledge** - erudite. 'Dedicated', 'pragmatic' (practical) and 'benevolent' (kind) do not fit the contrast.
+   Read the sentence as a contrast. The word **although** tells you the second half goes against what the first half suggests:
+
+   - First half: "he never learned to read" — you would expect him to have little learning.
+   - Second half: his memory and curiosity "eventually made him a very ____ man" — so the blank must mean the opposite of unlearned: **learned, knowledgeable — erudite**.
+
+   Why the other options are wrong:
+
+   - **dedicated** — committed to a task. Memory and curiosity do not make someone dedicated, and there is no contrast with "never learned to read".
+   - **pragmatic** — practical, dealing with things sensibly. It does not match "memory and inquiring mind".
+   - **benevolent** — kind and generous; about character, not knowledge.
+
+   **Remember for the exam:**
+
+   - Signal words of **contrast**: *although, though, but, however, despite, yet, whereas* — the blank goes against the first idea.
+   - Signal words of **support**: *and, because, since, moreover, so* — the blank continues the idea.
+
+   | Word | Meaning |
+   |---|---|
+   | erudite | very learned |
+   | pragmatic | practical |
+   | benevolent | kind, charitable |
+   | sagacious | wise, with good judgement |
+   | inquisitive / inquiring | eager to know |
 
 74. **A person habitually silent or talking little is called:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
    (a) Taciturn  
@@ -2704,11 +8292,27 @@
    (d) Synoptic
 
    answer: a — Taciturn  
-   explanation: **Taciturn** means habitually silent, saying very little.
+   explanation: **Correct answer: (a) Taciturn.** A *taciturn* person is habitually quiet and does not like to talk much.
 
-   - Servile = too eager to serve or please others.
-   - Unequivocal = clear, leaving no doubt.
-   - Synoptic = giving a brief summary.
+   The word comes from Latin *tacitus*, "silent" (the same root as *tacit*, meaning "understood without being said"). "Habitually" in the question is the key: taciturn describes a person's usual nature, not one quiet moment. Example: "Her taciturn father rarely said more than a few words at dinner."
+
+   Why the other options are wrong:
+
+   - **Servile** — too eager to obey or please others, like a servant.
+   - **Unequivocal** — clear and leaving no doubt ("an unequivocal answer").
+   - **Synoptic** — giving a brief summary or general view (*synopsis* = summary).
+
+   **Remember for the exam:**
+
+   | Talks little | Talks a lot |
+   |---|---|
+   | taciturn | garrulous |
+   | reticent (does not share feelings) | loquacious |
+   | laconic (uses very few words) | voluble |
+   | reserved | talkative |
+   | tight-lipped | verbose (uses too many words) |
+
+   Related: *tacit* = implied, not spoken ("tacit approval").
 
 75. **Synonym of Exonerate is:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
    (a) Consume  
@@ -2717,9 +8321,27 @@
    (d) Engage
 
    answer: b — Absolve  
-   explanation: **Exonerate** means to officially free someone from blame or guilt. Its synonym is **absolve**.
+   explanation: **Correct answer: (b) Absolve.** To *exonerate* someone is to officially declare that they are not to blame; *absolve* means to free someone from blame, guilt or duty, so it is the synonym.
 
-   'Mitigate' means to make something less severe, 'consume' means to use up and 'engage' means to occupy or involve.
+   "Exonerate" comes from Latin *ex-* (out of, away) and *onus* (burden). Literally it means "to take a burden off" — here, the burden of blame. Example: "The new evidence exonerated the accused." Dictionaries list *absolve, acquit, exculpate* and *vindicate* as its synonyms.
+
+   Why the other options are wrong:
+
+   - **Consume** — to use up, eat or drink.
+   - **Mitigate** — to make something less severe ("mitigate the damage"). It reduces harm but does not remove blame.
+   - **Engage** — to occupy, involve or hire.
+
+   **Remember for the exam:**
+
+   | Synonyms of exonerate | Antonyms of exonerate |
+   |---|---|
+   | absolve | accuse |
+   | acquit | convict |
+   | exculpate | incriminate |
+   | vindicate | blame |
+   | clear | inculpate, implicate |
+
+   Related: *onus* = burden or responsibility ("the onus is on you"), *onerous* = burdensome.
 
 76. **Antonym of 'Vilify' is** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) Commend  
@@ -2728,9 +8350,26 @@
    (d) Worship
 
    answer: a — Commend  
-   explanation: **Vilify** means to speak or write about someone in a very abusive, insulting way. Its opposite is **commend** (to praise).
+   explanation: **Correct answer: (a) Commend.** To *vilify* someone is to speak or write about them in an insulting, damaging way; to *commend* is to praise them, so it is the opposite.
 
-   'Admonish' (to scold) is close in meaning to vilify, 'absolve' means to free from blame, and 'worship' goes beyond simple praise.
+   "Vilify" comes from Latin *vilis* (cheap, worthless) + *-fy* (make): literally "to make someone look vile". Example: "The newspaper vilified the minister." Dictionaries give *praise* and *glorify* as its antonyms, and *commend* means to praise formally.
+
+   Why the other options are wrong:
+
+   - **Absolve** — to free from blame. It is not about speaking well of someone.
+   - **Admonish** — to warn or scold someone firmly. That is on the same negative side as vilify, not opposite.
+   - **Worship** — to show deep religious devotion or extreme admiration. It goes far beyond the plain opposite of insulting, so *commend* is the better antonym.
+
+   **Remember for the exam:**
+
+   | Speak badly of | Speak well of |
+   |---|---|
+   | vilify | commend |
+   | defame | praise |
+   | denigrate | extol |
+   | malign | eulogize |
+   | slander (spoken) / libel (written) | laud, acclaim |
+   | revile | glorify |
 
 77. **Which one of the following words is odd to the others?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) Joey  
@@ -2739,9 +8378,30 @@
    (d) Calf
 
    answer: c — Vixen  
-   explanation: Joey (young kangaroo), filly (young female horse) and calf (young cow) are all names of **young animals**.
+   explanation: **Correct answer: (c) Vixen.** Joey, filly and calf are all names for **young** animals, while a *vixen* is an **adult female fox**, so it is the odd one out.
 
-   **Vixen** is an adult **female fox**, not a young animal, so it is the odd one out.
+   Check each word:
+
+   - **Joey** — a baby kangaroo (and the young of other marsupials such as the koala).
+   - **Filly** — a young female horse (a young male horse is a *colt*).
+   - **Calf** — a young cow (also the young of elephants, whales and others).
+   - **Vixen** — a female fox, of any age. It names the **gender**, not the age. (A young fox is a *cub* or *kit*.)
+
+   So the common link of the other three is "young one", and vixen breaks the pattern.
+
+   **Remember for the exam:**
+
+   | Animal | Young | Female | Male |
+   |---|---|---|---|
+   | fox | cub / kit | vixen | dog / tod |
+   | horse | foal (colt ♂, filly ♀) | mare | stallion |
+   | cow | calf | cow | bull |
+   | kangaroo | joey | doe / flyer | buck / boomer |
+   | sheep | lamb | ewe | ram |
+   | goat | kid | nanny | billy |
+   | deer | fawn | doe | stag / buck |
+   | swan | cygnet | pen | cob |
+   | goose | gosling | goose | gander |
 
 78. **The synonym of "autography" is-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) Graphical thing  
@@ -2750,7 +8410,33 @@
    (d) Painting on graph
 
    answer: b — Writing about  
-   explanation: "Autography" (auto = self, graphy = writing) means something written in a person's own hand, i.e. **writing** done by oneself. Among the options, only "writing about" refers to writing; the others are about graphs or pictures, which have nothing to do with the word.
+   explanation: **Correct answer: (b) Writing about.** *Autography* means writing done in a person's own hand (*auto* = self, *-graphy* = writing); of the printed options, only "writing about" refers to writing at all.
+
+   Dictionaries give *autography* these meanings:
+
+   - a person's own handwriting, or something written in it (an *autograph*);
+   - a printing process that transfers writing or drawing onto a stone (a kind of lithography);
+   - rarely, an *autobiography*.
+
+   None of the printed options states this precisely. The question is poorly set, but by elimination "writing about" is the only option linked to the idea of writing, and the answer keys accept it.
+
+   Why the other options are wrong:
+
+   - **Graphical thing** — tricks you with "graph"; autography is not about graphs or charts.
+   - **Graph sheet** — paper with squares for drawing graphs; unrelated.
+   - **Painting on graph** — again about pictures and graphs, not writing.
+
+   **Remember for the exam (auto- = self, -graphy = writing):**
+
+   | Word | Meaning |
+   |---|---|
+   | autograph | a person's own signature |
+   | autography | one's own handwriting |
+   | autobiography | life story written by oneself |
+   | biography | life story written by someone else |
+   | calligraphy | beautiful handwriting |
+   | autocracy | rule by one person |
+   | autonomy | self-government |
 
 79. **A person with the same name as another (one-word substitution)-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) Anonymous  
@@ -2759,9 +8445,28 @@
    (d) Namesake
 
    answer: d — Namesake  
-   explanation: A **namesake** is a person who has the same name as another person.
+   explanation: **Correct answer: (d) Namesake.** A *namesake* is a person who has the same name as another person.
 
-   "Anonymous" means without a known name, a "pseudonym" is a false name used by a writer, and a "nickname" is an informal name.
+   **Why it is right**
+
+   A *one-word substitution* question gives you a description and asks for the single word that means the same thing. The word *namesake* is built from "name" + "sake" (for the sake of the name). If two students in your class are both called "Rahim Uddin", each one is the other's namesake. The word is also used for someone who is *named after* another person, for example a baby named after a grandfather.
+
+   **Why the other options are wrong**
+
+   - **(a) Anonymous** means "without a known name", for example a letter whose writer is not known.
+   - **(b) Pseudonym** is a false name a writer uses instead of the real name (a *pen name*).
+   - **(c) Nickname** is an informal, friendly name, such as "Bablu" for a boy named Babul.
+
+   **Remember for the exam**
+
+   | Description | One word |
+   |---|---|
+   | Person with the same name as another | Namesake |
+   | Name of the writer is unknown | Anonymous |
+   | False name used by a writer | Pseudonym / pen name |
+   | Informal or pet name | Nickname |
+   | Person or thing that gives its name to something | Eponym |
+   | Word with the same spelling or sound but a different meaning | Homonym |
 
 ## Idioms & Phrases (33)
 
@@ -2772,7 +8477,24 @@
    ঘ) be curious about it
 
    answer: গ — to eagerly engage in it  
-   explanation: Embrace অর্থ গ্রহণ করা বা সাদরে গ্রহণ করা। তাই “to embrace a habit” অর্থ কোনো অভ্যাস সাগ্রহে গ্রহণ করা।
+   explanation: **Correct answer: (গ) to eagerly engage in it.** To *embrace* something, in the figurative sense, means to accept it warmly and take it up with enthusiasm.
+
+   **Why it is right**
+
+   The basic meaning of *embrace* is "to hug". From this comes a figurative (non-literal) meaning: to welcome an idea, a change or a habit gladly and willingly. So "to embrace a habit" means to adopt the habit happily and actively practise it — exactly "to eagerly engage in it". Example: *She embraced the habit of reading every night.*
+
+   **Why the other options are wrong**
+
+   - **(ক) to reject it** is the opposite of embrace.
+   - **(খ) to eliminate it** means to remove it completely — again the opposite.
+   - **(ঘ) be curious about it** only means to want to know about it; it does not mean accepting or practising it.
+
+   **Remember for the exam**
+
+   - *Embrace* (figurative) = accept gladly, adopt, welcome. Synonyms: *adopt, welcome, take up, espouse*.
+   - Antonyms: *reject, shun, spurn, renounce*.
+   - "Embrace a change / an idea / a religion / an opportunity" all use the same sense.
+   - Do not confuse *embrace* with *embarrass* (make someone feel shy or ashamed).
 
 2. **Which is the correct meaning of the idiom “Out and out”?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) not at all  
@@ -2781,7 +8503,27 @@
    ঘ) brave
 
    answer: গ — thoroughly  
-   explanation: “Out and out” অর্থ সম্পূর্ণভাবে বা পুরোপুরি (completely/thoroughly)।
+   explanation: **Correct answer: (গ) thoroughly.** "Out and out" means complete, total or utter — something done or being so *thoroughly*.
+
+   **Why it is right**
+
+   *Out and out* (often written *out-and-out* before a noun) describes a person or thing that is fully and in every way what you say it is. "He is an out-and-out liar" means he is a liar in every sense, completely. Dictionaries give the synonyms *complete, utter, downright, outright*. The option that carries this idea of "completely / in every way" is "thoroughly".
+
+   **Why the other options are wrong**
+
+   - **(ক) not at all** is the opposite idea (no degree at all).
+   - **(খ) Whole heartedly** means with full feeling or sincere enthusiasm. It is about emotion, not about something being complete in kind, so it is close but not the standard meaning.
+   - **(ঘ) brave** has nothing to do with the phrase.
+
+   **Remember for the exam**
+
+   | Phrase | Meaning |
+   |---|---|
+   | Out and out | Complete, utter, thoroughly |
+   | Out of the question | Impossible |
+   | Out of sorts | Slightly unwell or in a bad mood |
+   | Out of the blue | Suddenly, unexpectedly |
+   | Out and away | By far |
 
 3. **“Through thick and thin” means:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) by chance  
@@ -2789,8 +8531,25 @@
     গ) in all circumstances  
     ঘ) abruptly
 
-    answer: গ — in all circumstances  
-    explanation: “Through thick and thin” বাগধারাটির অর্থ হলো সুখে-দুঃখে বা যেকোনো পরিস্থিতিতে (`in all circumstances`)।
+   answer: গ — in all circumstances  
+   explanation: **Correct answer: (গ) in all circumstances.** "Through thick and thin" means in good times and bad times — under every condition.
+
+   **Why it is right**
+
+   The phrase comes from an old picture of travelling through woodland: "thick" (dense forest) and "thin" (open land). Someone who keeps going through both kinds of ground keeps going whatever the conditions. Today we use it mostly for loyalty: *A true friend stays with you through thick and thin* — when things are easy and when they are hard.
+
+   **Why the other options are wrong**
+
+   - **(ক) by chance** means accidentally; there is no idea of chance in the phrase.
+   - **(খ) very quickly** is about speed, not about conditions.
+   - **(ঘ) abruptly** means suddenly; also unrelated.
+
+   **Remember for the exam**
+
+   - Through thick and thin = in all circumstances, in good times and bad.
+   - Similar: *come rain or shine*, *come what may*, *in weal and woe*.
+   - Fair-weather friend = a friend who stays only in good times (the opposite idea).
+   - Thick as thieves = very close friends.
 
 4. **"A piece of cake" means-** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 815]*  
    (a) A difficult task  
@@ -2799,7 +8558,28 @@
    (d) A small portion
 
    answer: c — An easy task  
-   explanation: “A piece of cake” is an idiom for something very easy to do — it has nothing to do with actual cake.
+   explanation: **Correct answer: (c) An easy task.** "A piece of cake" is an idiom for something that is very easy to do.
+
+   **Why it is right**
+
+   An *idiom* is a group of words whose meaning cannot be guessed from the meanings of the separate words. "A piece of cake" has nothing to do with real cake. It means a job that is simple and needs little effort, because eating a piece of cake is easy and pleasant. Example: *The exam was a piece of cake.*
+
+   **Why the other options are wrong**
+
+   - **(a) A difficult task** is the exact opposite meaning.
+   - **(b) A sweet dessert** is the literal meaning of the words, not the idiom.
+   - **(d) A small portion** is also a literal reading ("a small part of the cake").
+
+   **Remember for the exam**
+
+   | Idiom | Meaning |
+   |---|---|
+   | A piece of cake | Very easy |
+   | Child's play | Very easy |
+   | A cakewalk / a walk in the park | An easy task or win |
+   | Easy as pie | Very easy |
+   | An uphill task | A very difficult task |
+   | Hard nut to crack | A difficult problem or person |
 
 5. **What is the meaning of 'French leave'?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 819]*  
    (a) Leave on holidays  
@@ -2808,7 +8588,24 @@
    (d) Emergency leave
 
    answer: c — Leave without permission  
-   explanation: “French leave” means taking leave without permission — going away without telling anyone.
+   explanation: **Correct answer: (c) Leave without permission.** "Taking French leave" means leaving work or a place without asking permission or telling anyone.
+
+   **Why it is right**
+
+   The phrase goes back to an 18th-century custom of quietly slipping away from a party without saying goodbye to the host. Over time it came to mean any absence without permission — for example, an employee who stays away from the office without applying for leave. In the army it is a polite word for being absent without leave (AWOL).
+
+   **Why the other options are wrong**
+
+   - **(a) Leave on holidays** is an ordinary, approved holiday — the idiom is about *no* permission.
+   - **(b) Spending time in French** is a literal, meaningless reading of the words.
+   - **(d) Emergency leave** is leave given for an urgent reason; it is still allowed leave.
+
+   **Remember for the exam**
+
+   - French leave = absence or departure without permission.
+   - AWOL = Absent Without (Official) Leave (military term).
+   - Casual leave = short approved leave for personal work.
+   - Other "nation" idioms often asked: *Greek to me* (impossible to understand), *Dutch courage* (courage from alcohol), *go Dutch* (each pays their own share).
 
 6. **The phrase ‘Prima facie’ means— [ ‘Prima facie’ বাক্যাংশটির অর্থ কী? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
    (a) Primal face  
@@ -2817,7 +8614,29 @@
    (d) Primitive man
 
    answer: b — At first sight  
-   explanation: "Prima facie" is Latin for "at first appearance" — what seems to be true before closer examination.
+   explanation: **Correct answer: (b) At first sight.** *Prima facie* is a Latin phrase meaning "at first appearance" — how something looks before it is examined closely.
+
+   **Why it is right**
+
+   The phrase is made of Latin *prima* (first) and *facie* (face, appearance). So it literally means "on the first face" or "at first sight". It is used a lot in law: a *prima facie case* is one that has enough evidence, at first look, to be taken seriously unless someone proves otherwise. In everyday English it also means "apparently" or "on the face of it".
+
+   **Why the other options are wrong**
+
+   - **(a) Primal face** is a word-by-word guess that sounds similar but has no meaning.
+   - **(c) Main facilities** has no connection with the Latin words.
+   - **(d) Primitive man** confuses *prima* with "primitive"; wrong.
+
+   **Remember for the exam**
+
+   | Latin phrase | Meaning |
+   |---|---|
+   | Prima facie | At first sight, on the face of it |
+   | Bona fide | Genuine, in good faith |
+   | Ad hoc | For a particular purpose only |
+   | Sine die | Without fixing a day; indefinitely |
+   | Status quo | The existing state of affairs |
+   | Vice versa | The other way round |
+   | Ex officio | By virtue of one's office |
 
 7. **The phrase 'Prima facie' means-** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    (a) Primal face  
@@ -2826,7 +8645,25 @@
    (d) Primitive man
 
    answer: b — At first sight  
-   explanation: "Prima facie" is Latin for "on first appearance" — what seems true at first sight.
+   explanation: **Correct answer: (b) At first sight.** *Prima facie* is Latin for "at first appearance", meaning what seems true when you first look, before deeper checking.
+
+   **Why it is right**
+
+   *Prima* means "first" and *facie* means "face" or "appearance". Together they mean "on the first face of it". A court says there is a *prima facie case* when the evidence looks strong enough at first glance to need an answer. In normal use, *prima facie* evidence = evidence that seems to prove something until it is challenged.
+
+   **Why the other options are wrong**
+
+   - **(a) Primal face** just copies the sound of the words; it is not a meaning.
+   - **(c) Main facilities** has no link to the Latin.
+   - **(d) Primitive man** wrongly links *prima* to "primitive".
+
+   **Remember for the exam**
+
+   - Prima facie = at first sight / on the face of it.
+   - Bona fide = genuine. Mala fide = in bad faith.
+   - Ad hoc = for this purpose only. Ad infinitum = endlessly.
+   - Sine die = without a fixed date (indefinitely).
+   - De facto = in fact (in practice). De jure = by law.
 
 8. **'Cut and dry' means:** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Humorous  
@@ -2835,7 +8672,27 @@
    ঘ. Secret
 
    answer: খ — Fixed  
-   explanation: "Cut and dried" means already settled and unlikely to change.
+   explanation: **Correct answer: (খ) Fixed.** "Cut and dried" (also, less commonly, "cut and dry") means already decided, settled and not open to change.
+
+   **Why it is right**
+
+   The phrase comes from herbs that were cut and dried before being sold, instead of being sold fresh. They were "ready-made" and would not change any more. So a plan or decision that is *cut and dried* is fixed in advance, with no room for discussion. It can also mean simple and clear: *The rules are cut and dried.* Note that the standard spelling is "cut and dried"; the question uses the variant "cut and dry".
+
+   **Why the other options are wrong**
+
+   - **(ক) Humorous** means funny; the phrase is not about humour.
+   - **(গ) Brief** (printed "Breif") means short; a cut-and-dried plan can be long.
+   - **(ঘ) Secret** means hidden; a cut-and-dried decision is usually known to all.
+
+   **Remember for the exam**
+
+   | Phrase | Meaning |
+   |---|---|
+   | Cut and dried | Fixed, settled, clear-cut |
+   | Clear-cut | Easy to understand, definite |
+   | Open-and-shut case | A case that is easily decided |
+   | Set in stone | Fixed and impossible to change |
+   | Up in the air | Not yet decided (opposite idea) |
 
 9. **'Come to light' means?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Lighting  
@@ -2844,15 +8701,54 @@
    ঘ. To publish
 
    answer: ঘ — To publish  
-   explanation: "Come to light" means to become known or be made public.
+   explanation: **Correct answer: (ঘ) To publish.** "Come to light" means to become known or to be revealed to the public — the closest option is "to publish" (to make public).
+
+   **Why it is right**
+
+   When a hidden fact *comes to light*, people learn about it for the first time. Example: *New evidence came to light during the investigation.* The idea is that something that was in the dark is now visible to everyone. Among the options, only "to publish" carries this idea of making something known to the public. Strictly, the idiom means "to become known", not the act of printing, so (ঘ) is the best available answer rather than a perfect synonym.
+
+   **Why the other options are wrong**
+
+   - **(ক) Lighting** is a literal reading about lamps or light.
+   - **(খ) To shine** is also literal; it means giving out light.
+   - **(গ) To flourish** means to grow well or prosper; nothing is being revealed.
+
+   **Remember for the exam**
+
+   | Phrase | Meaning |
+   |---|---|
+   | Come to light | Become known, be revealed |
+   | Bring to light | Reveal, make known |
+   | Come to pass | Happen |
+   | Come to terms with | Accept a difficult fact |
+   | Throw light on | Explain, make clearer |
+   | In the light of | Considering |
 
 10. **Phrase and idioms:** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 376]]*  
    a) Black Sheep  
    b) Ins and Outs  
    c) Fresh Blood
 
-   answer: a) Black sheep — a disgrace to the family; b) Ins and outs — all the details; c) Fresh blood — new members bringing new energy  
-   explanation: A black sheep stands out from the flock as the odd, disreputable one; "ins and outs" covers every twist of a matter; and fresh blood is used of newcomers who revive an organisation.
+   answer: none of the printed options is correct — see the explanation  
+   explanation: **Answer:** (a) *Black sheep* — a person who is a disgrace to the family or group; (b) *Ins and outs* — all the details of something; (c) *Fresh blood* — new members who bring new energy and ideas.
+
+   **Explanation**
+
+   - **Black sheep:** Among white sheep, a black one stands out and was once thought less valuable. So the *black sheep* of a family is the member others see as bad, shameful or very different. Example: *He is the black sheep of the family; he never keeps a job.*
+   - **Ins and outs:** This phrase is always plural. It means every detail, rule and trick of a subject. Example: *After a few months you will know the ins and outs of the system.*
+   - **Fresh blood** (same as *new blood*): newcomers to a team or organisation, especially young people who bring new ideas. Example: *The company needs fresh blood in its IT department.*
+
+   **Remember for the exam**
+
+   | Idiom | Meaning |
+   |---|---|
+   | Black sheep | A disgrace; the odd, bad member of a group |
+   | White elephant | Costly but useless possession |
+   | Ins and outs | Full details |
+   | Fresh / new blood | New members bringing new energy |
+   | Bad blood | Ill feeling, hatred |
+   | In cold blood | Cruelly and deliberately |
+   | Blue blood | Aristocratic birth |
 
 11. **Prima facie ______ means.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) Primal face  
@@ -2861,13 +8757,48 @@
    (d) At first sight
 
    answer: d — At first sight  
-   explanation: Prima facie means on the face of it, judged from first appearance.
+   explanation: **Correct answer: (d) At first sight.** *Prima facie* means "on the face of it" — judged from how things first appear.
+
+   **Why it is right**
+
+   *Prima facie* is a Latin phrase: *prima* = first, *facie* = face or appearance. So it means "at the first appearance". In law, *prima facie evidence* is evidence that is enough to prove a fact unless someone shows otherwise. In ordinary writing it means "apparently" or "at first glance". Example: *Prima facie, the bank seems to have made a mistake.*
+
+   **Why the other options are wrong**
+
+   - **(a) Primal face** only imitates the sound of the Latin words.
+   - **(b) Primitive man** mixes up *prima* with "primitive".
+   - **(c) Main facilities** has no link with the meaning.
+
+   **Remember for the exam**
+
+   - Prima facie = at first sight.
+   - Bona fide = genuine; Mala fide = in bad faith.
+   - Sine die = indefinitely (without a fixed day).
+   - Ad hoc = for one special purpose.
+   - Per capita = for each person.
+   - Alma mater = the school or university one attended.
 
 12. **The blow off some steam means ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
    **Ans:** to make angry or excited
 
-   answer: to release pent-up anger or tension  
-   explanation: "Blow off steam" means to let out strong feelings so they do not build up further.
+   explanation: **Answer:** "Blow off (some) steam" means **to release pent-up anger, stress or energy** so that it does not build up. The "Ans: to make angry or excited" printed under the question is not correct — the idiom is about calming down by letting feelings out, not about becoming angry.
+
+   **Explanation**
+
+   The phrase comes from steam engines. A steam boiler has a *relief valve* that lets out extra steam; without it, pressure would build up and the boiler could explode. In the same way, a person "blows off steam" by doing something that releases built-up feelings — shouting, playing football, going for a run, or talking to a friend. Example: *After the exam, the students went to the field to blow off some steam.*
+
+   So the meaning is the opposite of "to make angry": it describes getting rid of anger or tension, often loudly or energetically, so that one feels better afterwards.
+
+   **Remember for the exam**
+
+   | Phrase | Meaning |
+   |---|---|
+   | Blow off / let off steam | Release pent-up feelings or energy |
+   | Run out of steam | Lose energy or enthusiasm |
+   | Under one's own steam | Without help from others |
+   | Full steam ahead | With maximum speed and effort |
+   | Blow one's top | Suddenly become very angry |
+   | Fly off the handle | Lose one's temper |
 
 13. **Select the correct English translation of: The boy takes after his father.** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
    a) ছেলেটি তার পিতার দেখাশুনা করে  
@@ -2876,7 +8807,28 @@
    d) ছেলেটি দেখতে তার পিতার মত
 
    answer: d — ছেলেটি দেখতে তার পিতার মত  
-   explanation: "Take after" means to resemble an older relative in looks or nature.
+   explanation: **Correct answer: (d) ছেলেটি দেখতে তার পিতার মত.** The phrasal verb *take after* means to resemble a parent or older relative, in looks or in nature.
+
+   **Why it is right**
+
+   A *phrasal verb* is a verb plus a small word (like *after, up, off*) that together give a new meaning. *Take after someone* means to be like an older family member — to look like them or to have a similar character. "The boy takes after his father" therefore means the boy resembles his father, which is "ছেলেটি দেখতে তার পিতার মত". (The question says "English translation", but it really asks for the Bengali meaning of the English sentence.)
+
+   **Why the other options are wrong**
+
+   - **(a) ছেলেটি তার পিতার দেখাশুনা করে** means "looks after his father" — that is *look after*, not *take after*.
+   - **(b) ছেলেটি তার পিতার অনুকরণ করে** means "imitates his father" — that is *imitate / copy*, a deliberate act; *take after* is natural resemblance.
+   - **(c) ছেলেটি তার পিতার পদাঙ্ক অনুসরণ করে** means "follows in his father's footsteps" — that is a different idiom.
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | Take after | Resemble (a parent or relative) |
+   | Look after | Take care of |
+   | Look up to | Respect, admire |
+   | Follow in someone's footsteps | Do what an older relative did |
+   | Take over | Take control |
+   | Take up | Start a hobby or job |
 
 14. **What is the meaning of the phrase ‘sine die’?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) for a certain period  
@@ -2885,7 +8837,28 @@
    (ঘ) none
 
    answer: খ — for an uncertain period  
-   explanation: "Sine die" means adjourned without fixing a day to resume.
+   explanation: **Correct answer: (খ) for an uncertain period.** *Sine die* is Latin for "without a day" — a meeting adjourned *sine die* stops with no date fixed for meeting again.
+
+   **Why it is right**
+
+   *Sine* means "without" and *die* means "day". When the Speaker says *Parliament is adjourned sine die*, it means the session is closed and no next date has been set. So the break lasts for an indefinite, uncertain period. The phrase is common in parliament, courts and official meetings.
+
+   **Why the other options are wrong**
+
+   - **(ক) for a certain period** is the opposite: a fixed, known period.
+   - **(গ) for a short time** gives a length; *sine die* says nothing about length, only that no date is fixed.
+   - **(ঘ) none** is wrong because (খ) is correct.
+
+   **Remember for the exam**
+
+   | Latin phrase | Meaning |
+   |---|---|
+   | Sine die | Indefinitely, without a fixed date |
+   | Sine qua non | An essential condition |
+   | Pro tem (pro tempore) | For the time being |
+   | Ad interim | In the meantime, temporary |
+   | Prima facie | At first sight |
+   | Bona fide | Genuine |
 
 15. **What is the meaning of 'to bell the cat'?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
    (a) Do the difficult  
@@ -2894,20 +8867,71 @@
    (d) Take the initiative  
    **Ans: d**
 
-   answer: d — Take the initiative  
-   explanation: "Bell the cat" means to be the one who takes on a dangerous task for the good of others.
+   answer: c — To take lead in danger  
+   explanation: **Correct answer: (c) To take lead in danger.** To *bell the cat* means to be the brave person who takes on a dangerous task that helps the whole group. The printed key "d — Take the initiative" is incomplete, because it leaves out the danger, which is the heart of the idiom.
+
+   **Why it is right**
+
+   The idiom comes from an old fable. Some mice were afraid of a cat, so they decided to tie a bell round its neck to hear it coming. Everyone liked the plan — but no mouse was willing to go near the cat and tie the bell. So "Who will bell the cat?" means "Who will take the risk?" To *bell the cat* = to volunteer for a risky job for the common good, i.e. to *take the lead in danger*.
+
+   **Why the other options are wrong**
+
+   - **(a) Do the difficult** — the task is difficult, but the key idea is *danger* and *leading* for others.
+   - **(b) Do the unpleasant** — unpleasant is not the same as risky.
+   - **(d) Take the initiative** — taking the initiative only means starting something first; there need be no risk at all. It is a weaker, incomplete meaning.
+
+   **Remember for the exam**
+
+   | Idiom | Meaning |
+   |---|---|
+   | Bell the cat | Face danger for the good of others |
+   | Stick one's neck out | Take a risk |
+   | Bite the bullet | Face something painful bravely |
+   | Take the bull by the horns | Face a difficulty directly |
+   | Beard the lion in his den | Face a powerful person boldly |
+   | Take the initiative | Be the first to act |
 
 16. **‘End in smoke’ means-** *[RPGCL Assistant Engineer 2022 compact it 36 (ET: MIST)]*  
    **Ans:** end in nothing
 
-   answer: end in nothing  
-   explanation: "End in smoke" means to come to nothing after all the effort.
+   explanation: **Answer:** "End in smoke" means **to come to nothing** — after all the effort or promise, there is no result.
+
+   **Explanation**
+
+   When something burns, only smoke is left and it soon disappears. In the same way, a plan or hope that *ends in smoke* fails completely and leaves nothing behind. Example: *All his big plans for the business ended in smoke.* The phrase is close to *go up in smoke*, which also means to be ruined or lost.
+
+   **Remember for the exam**
+
+   | Phrase | Meaning |
+   |---|---|
+   | End in smoke | Come to nothing, fail |
+   | Go up in smoke | Be destroyed; come to nothing |
+   | Fizzle out | Fail gradually after a good start |
+   | Come to naught | Fail, have no result |
+   | Bear fruit | Give good results (opposite idea) |
+   | No smoke without fire | Every rumour has some truth behind it |
 
 17. **To bring of - অর্থ কি?** *[BTRC Assistant Director (Technical) 2022 compact it 65 (ET: MIST)]*  
    উত্তর: Look after a child until it an adult
 
-   answer: Look after a child until it is an adult  
-   explanation: The idiom is "bring up", meaning to raise and rear a child.
+   explanation: **Answer:** The phrase intended is **"bring up"**, which means **to raise and rear a child — to look after a child until it becomes an adult.** The printed "To bring of" is a typing error; there is no English idiom "bring of" with this meaning.
+
+   **Explanation**
+
+   *Bring up* is a phrasal verb (a verb plus a small word that together make a new meaning). Its most common sense is to care for and educate a child as it grows: *She was brought up by her grandparents.* The noun form is *upbringing*: *He had a strict upbringing.*
+
+   *Bring up* also has another common meaning: to mention a topic. Example: *Don't bring up the exam results at dinner.* Read the sentence to decide which sense is meant.
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | Bring up | Raise a child; mention a topic |
+   | Bring about | Cause to happen |
+   | Bring out | Publish; reveal |
+   | Bring in | Introduce (a law); earn |
+   | Bring down | Reduce; defeat |
+   | Grow up | Become an adult (the child does it) |
 
 18. **'A cock and bull story' means —** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) An animal story  
@@ -2916,7 +8940,28 @@
    (ঘ) A false story
 
    answer: ঘ — A false story  
-   explanation: A cock and bull story is an absurd, unbelievable tale.
+   explanation: **Correct answer: (ঘ) A false story.** A *cock-and-bull story* is an absurd, unbelievable story, usually told as an excuse.
+
+   **Why it is right**
+
+   The phrase describes a tale that is so far-fetched that nobody can believe it. Example: *He told the teacher a cock-and-bull story about a tiger eating his homework.* Its origin is not certain. One idea links it to old fables with talking animals; another to two coaching inns, *The Cock* and *The Bull*, where travellers swapped wild stories.
+
+   **Why the other options are wrong**
+
+   - **(ক) An animal story** is the literal reading of "cock" and "bull".
+   - **(খ) A comedy** is a funny play or story; a cock-and-bull story need not be funny, only untrue.
+   - **(গ) A story about birds** is again a literal reading.
+
+   **Remember for the exam**
+
+   | Idiom | Meaning |
+   |---|---|
+   | A cock-and-bull story | An absurd, false story |
+   | A tall tale / tall story | An exaggerated, hard-to-believe story |
+   | A fish story | An exaggerated story (fishermen's boasts) |
+   | A white lie | A harmless small lie |
+   | A red herring | Something that misleads |
+   | Cry wolf | Give false alarms |
 
 19. **The phrase 'an apple of discord' means ______.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) a sour apple  
@@ -2925,7 +8970,28 @@
    (ঘ) an object of quarrel
 
    answer: ঘ — an object of quarrel  
-   explanation: The phrase comes from the golden apple of Greek myth that set off a dispute among goddesses.
+   explanation: **Correct answer: (ঘ) an object of quarrel.** An *apple of discord* is anything that causes arguments or rivalry between people.
+
+   **Why it is right**
+
+   *Discord* means disagreement or conflict. The phrase comes from Greek mythology. Eris, the goddess of strife, threw a golden apple marked "for the fairest" among the goddesses at a wedding feast. Hera, Athena and Aphrodite all claimed it, and the quarrel finally led to the Trojan War. So today an *apple of discord* is the cause of a dispute. Example: *The family land became the apple of discord between the brothers.*
+
+   **Why the other options are wrong**
+
+   - **(ক) a sour apple** is the literal meaning of the words.
+   - **(খ) an important matter** — the thing may be important, but the key idea is that it causes a quarrel.
+   - **(গ) an unexpected gift** — the golden apple was a gift, but the idiom is about the quarrel it caused.
+
+   **Remember for the exam**
+
+   | Idiom | Meaning |
+   |---|---|
+   | Apple of discord | Cause of a quarrel |
+   | Apple of one's eye | A dearly loved person |
+   | Bone of contention | Subject of a dispute (same as apple of discord) |
+   | Achilles' heel | A weak point |
+   | Herculean task | A very hard task |
+   | Trojan horse | A hidden trap or enemy inside |
 
 20. **The visit his mother off and on. Here "off and on" means?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) Regularly  
@@ -2934,7 +9000,28 @@
    (ঘ) Consistently
 
    answer: গ — Occasionally  
-   explanation: "Off and on" means now and then, not regularly.
+   explanation: **Correct answer: (গ) Occasionally.** "Off and on" (or "on and off") means now and then, at irregular times — not continuously.
+
+   **Why it is right**
+
+   Something that happens *off and on* starts, stops and starts again without a fixed pattern. "He visits his mother off and on" means he visits her sometimes, not on a regular schedule. Example: *I slept off and on last night* — I woke up many times.
+
+   **Why the other options are wrong**
+
+   - **(ক) Regularly** means at fixed, even intervals; the idiom stresses irregular intervals.
+   - **(খ) Hourly** means every hour, a fixed schedule.
+   - **(ঘ) Consistently** means always in the same way, without breaks — the opposite of off and on.
+
+   **Remember for the exam**
+
+   | Phrase | Meaning |
+   |---|---|
+   | Off and on / on and off | Occasionally, at irregular intervals |
+   | Now and then / every now and then | Occasionally |
+   | Every so often | Occasionally |
+   | Once in a blue moon | Very rarely |
+   | Day in, day out | Every day, continuously |
+   | By fits and starts | Irregularly, not steadily |
 
 21. **Leaders should not only make speeches they should also be prepared to bell the cat.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) To take lead in danger  
@@ -2943,7 +9030,26 @@
    (ঘ) to make noise
 
    answer: ক — To take lead in danger  
-   explanation: To bell the cat is to take the risky lead that others avoid.
+   explanation: **Correct answer: (ক) To take lead in danger.** To *bell the cat* means to bravely take on a risky task for the good of the group, when everyone else is afraid to.
+
+   **Why it is right**
+
+   The idiom comes from a fable. Mice agreed that tying a bell round the cat's neck would warn them when it came near. The plan was clever, but no mouse dared to tie the bell. So *belling the cat* means facing the danger that others only talk about. The sentence says leaders should not only make speeches but also be ready to *take the lead in danger* — to act, not just talk.
+
+   **Why the other options are wrong**
+
+   - **(খ) To tie bell to a cat's neck** is the literal meaning, not the idiom.
+   - **(গ) To be alert of the enemy** is the purpose of the bell in the story, not the meaning of the idiom.
+   - **(ঘ) to make noise** — a bell makes noise, but this is a literal guess.
+
+   **Remember for the exam**
+
+   - Bell the cat = take a risk / lead in danger for others.
+   - Stick one's neck out = take a risk.
+   - Take the bull by the horns = face a problem directly.
+   - Bite the bullet = do something painful bravely.
+   - Let the cat out of the bag = reveal a secret.
+   - Rain cats and dogs = rain heavily.
 
 22. **Which Idiom means 'try every possible course of action in order to achieve something'?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Leave no stone unturned  
@@ -2952,7 +9058,28 @@
    (ঘ) Give a wide berth
 
    answer: ক — Leave no stone unturned  
-   explanation: The idiom means to try every possible means to achieve something.
+   explanation: **Correct answer: (ক) Leave no stone unturned.** This idiom means to try every possible way to find something or reach a goal.
+
+   **Why it is right**
+
+   Imagine searching for something hidden under stones: if you turn over every stone, you have checked every possible place. So *leave no stone unturned* = make every effort, try all possible courses of action. Example: *The police left no stone unturned in their search for the missing child.*
+
+   **Why the other options are wrong**
+
+   - **(খ) Take one to task** means to scold or criticise someone strongly.
+   - **(গ) Ride the high horse** means to behave in a proud, arrogant way.
+   - **(ঘ) Give a wide berth** means to keep well away from someone or something.
+
+   **Remember for the exam**
+
+   | Idiom | Meaning |
+   |---|---|
+   | Leave no stone unturned | Try every possible means |
+   | Move heaven and earth | Make every possible effort |
+   | Take one to task | Scold, criticise |
+   | Ride (be on) a high horse | Behave arrogantly |
+   | Give a wide berth | Avoid, keep away from |
+   | Go the extra mile | Make more effort than expected |
 
 23. **I am feeling under the water. What does the underlined phrase mean?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. Felling very cold  
@@ -2961,7 +9088,28 @@
    d. Feeling slightly ill
 
    answer: d — Feeling slightly ill  
-   explanation: The idiom is "under the weather", meaning slightly unwell.
+   explanation: **Correct answer: (d) Feeling slightly ill.** The idiom intended is "under the weather" (the question misprints it as "under the water"), which means slightly unwell.
+
+   **Why it is right**
+
+   *Under the weather* comes from sailing. A sailor who felt seasick was sent below deck, away from the side of the ship that faced the bad weather. So being "under the weather" came to mean feeling a little sick, tired or low — for example, with a cold. Example: *I'm feeling a bit under the weather today, so I won't come to the office.* It is used for a mild illness, not a serious one.
+
+   **Why the other options are wrong**
+
+   - **(a) Feeling very cold** is a literal guess from "weather / water".
+   - **(b) Traumatized** means badly shocked by a terrible experience; much stronger than the idiom.
+   - **(c) Showing sign of torture** has no link with the idiom.
+
+   **Remember for the exam**
+
+   | Idiom | Meaning |
+   |---|---|
+   | Under the weather | Slightly ill |
+   | Out of sorts | Slightly unwell or irritable |
+   | As fit as a fiddle | In very good health |
+   | In the pink | In good health |
+   | Under a cloud | Under suspicion |
+   | Under the table | Secretly, illegally (payment) |
 
 24. **What is the meaning of “White Elephant”?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
    a) An elephant of white color  
@@ -2970,7 +9118,28 @@
    d) A very costly or troublesome possession
 
    answer: d — A very costly or troublesome possession  
-   explanation: A white elephant is something expensive to keep but of little use.
+   explanation: **Correct answer: (d) A very costly or troublesome possession.** A *white elephant* is something that costs a lot to keep but gives little or no benefit.
+
+   **Why it is right**
+
+   In old Siam (now Thailand), white elephants were holy and could not be made to work. The owner had to feed and care for the animal at great cost but got no work from it. A king could ruin a courtier he disliked by "gifting" him a white elephant. Today the idiom is used for expensive buildings, projects or items that are hard to maintain and not useful. Example: *The new stadium became a white elephant after the games.*
+
+   **Why the other options are wrong**
+
+   - **(a) An elephant of white color** is the literal meaning, not the idiom.
+   - **(b) A hoarder** is a person who stores up goods; not related.
+   - **(c) A black marketer** is a person who sells goods illegally; not related.
+
+   **Remember for the exam**
+
+   | Idiom | Meaning |
+   |---|---|
+   | White elephant | Costly but useless possession |
+   | White lie | Harmless lie |
+   | White-collar job | Office job |
+   | Black sheep | Disgrace to a family |
+   | Red-letter day | A memorable, happy day |
+   | Red tape | Official delay, too many rules |
 
 25. **Choose the appropriate meaning of the idiom ‘swan song’** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) First Work  
@@ -2979,7 +9148,28 @@
    d) Early Work
 
    answer: b — Last Work  
-   explanation: A swan song is an artist's final performance or work before retirement or death.
+   explanation: **Correct answer: (b) Last Work.** A *swan song* is a person's final work, performance or achievement, especially just before retiring or dying.
+
+   **Why it is right**
+
+   There is an old belief that a swan, which is silent all its life, sings one beautiful song just before it dies. So the last book of a writer, the last match of a cricketer, or the last speech of a leader before leaving office is called their *swan song*. Example: *The final concert was the singer's swan song.*
+
+   **Why the other options are wrong**
+
+   - **(a) First Work** is the opposite — a person's first work is their *debut* or *maiden* work.
+   - **(c) Middle Work** has no special idiom.
+   - **(d) Early Work** refers to work from the start of a career, not the end.
+
+   **Remember for the exam**
+
+   | Phrase | Meaning |
+   |---|---|
+   | Swan song | Last work or performance |
+   | Maiden speech / voyage | First speech / first trip |
+   | Debut | First public appearance |
+   | Last hurrah | A final effort or appearance |
+   | Curtain call / final bow | Last appearance |
+   | Magnum opus | A person's greatest work |
 
 26. **'Every now and then' means-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 921], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
    (a) Rarely  
@@ -2988,7 +9178,28 @@
    (d) Regularly
 
    answer: b — Occasionally  
-   explanation: "Every now and then" means from time to time, not constantly.
+   explanation: **Correct answer: (b) Occasionally.** "Every now and then" means from time to time — sometimes, but not regularly or often.
+
+   **Why it is right**
+
+   The phrase means something happens at irregular, fairly spaced-out times. Example: *Every now and then, I visit my old school.* It does not mean "never" and it does not mean "all the time"; it sits in the middle — *occasionally*. Its shorter form is *now and then*.
+
+   **Why the other options are wrong**
+
+   - **(a) Rarely** means very seldom; *every now and then* happens more often than "rarely".
+   - **(c) Frequently** means very often; too strong.
+   - **(d) Regularly** means at fixed, even intervals; the phrase means irregular intervals.
+
+   **Remember for the exam**
+
+   | Phrase | How often |
+   |---|---|
+   | Once in a blue moon | Very rarely |
+   | Now and then / every now and then | Occasionally |
+   | Every so often / once in a while | Occasionally |
+   | Off and on / on and off | Occasionally, irregularly |
+   | Day in, day out | Every day, constantly |
+   | Round the clock | All day and night |
 
 27. **'Enough is enough' is used to mean;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Continue  
@@ -2997,7 +9208,27 @@
    ঘ. None
 
    answer: খ — Stop  
-   explanation: "Enough is enough" is said to declare that a situation must not continue.
+   explanation: **Correct answer: (খ) Stop.** "Enough is enough" is said when someone's patience has run out and they want a bad situation to stop now.
+
+   **Why it is right**
+
+   When you say *enough is enough*, you mean "I have tolerated this long enough; it must stop." Example: *Enough is enough — I won't accept your late submissions any more.* The phrase is a protest that a limit has been reached, so the action it calls for is to *stop*. (An older sense means "be content with what you have", but the common exam meaning is the call to stop.)
+
+   **Why the other options are wrong**
+
+   - **(ক) Continue** is the opposite of what the speaker wants.
+   - **(গ) Continue until it is enough** misreads the phrase; the speaker says it is *already* enough.
+   - **(ঘ) None** is wrong because (খ) is correct.
+
+   **Remember for the exam**
+
+   | Phrase | Meaning |
+   |---|---|
+   | Enough is enough | It must stop now |
+   | Call it a day | Stop working for now |
+   | The last straw | The final problem that makes one lose patience |
+   | Draw the line | Set a limit one will not cross |
+   | At one's wits' end | Not knowing what to do |
 
 28. **"Once in a blue moon" means:** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Always  
@@ -3006,7 +9237,28 @@
    ঘ. Hourly
 
    answer: গ — Very rarely  
-   explanation: A blue moon is a rare event, so the idiom means hardly ever.
+   explanation: **Correct answer: (গ) Very rarely.** "Once in a blue moon" means extremely seldom — almost never.
+
+   **Why it is right**
+
+   A *blue moon* is an extra full moon. Normally there is one full moon per month, but sometimes a month has two; the second one is called a blue moon. This happens only about once every two to three years, so the phrase stands for something that happens very rarely. Example: *My uncle lives abroad, so we see him once in a blue moon.* Both (খ) and (গ) point in the same direction, but dictionaries stress "extremely seldom", so "very rarely" is the better answer.
+
+   **Why the other options are wrong**
+
+   - **(ক) Always** is the opposite meaning.
+   - **(খ) Rarely** is close, but weaker; the idiom means *very* rarely.
+   - **(ঘ) Hourly** means every hour.
+
+   **Remember for the exam**
+
+   | Phrase | How often |
+   |---|---|
+   | Once in a blue moon | Very rarely |
+   | Now and then | Occasionally |
+   | Off and on | Irregularly, occasionally |
+   | Every so often | Sometimes |
+   | Day in, day out | Every day |
+   | As often as not | Usually, about half the time or more |
 
 29. **The phrase ‘Baker’s dozen’ means ________** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (a) 13  
@@ -3015,7 +9267,29 @@
    (d) 24
 
    answer: a — 13  
-   explanation: A baker's dozen is thirteen — bakers once added an extra loaf to avoid penalties for short weight.
+   explanation: **Correct answer: (a) 13.** A *baker's dozen* means thirteen, one more than a normal dozen (12).
+
+   **Why it is right**
+
+   In old England there were strict laws against selling bread that weighed too little, and a baker could be punished for it. To be safe, bakers added one extra loaf to every dozen they sold. So a "baker's dozen" became 13. The phrase is now used for any group of thirteen. Example: *She bought a baker's dozen of eggs.*
+
+   **Why the other options are wrong**
+
+   - **(b) 12** is an ordinary dozen.
+   - **(c) 11** is less than a dozen.
+   - **(d) 24** is two dozen.
+
+   **Remember for the exam**
+
+   | Term | Number |
+   |---|---|
+   | Dozen | 12 |
+   | Baker's dozen / long dozen / devil's dozen | 13 |
+   | Score | 20 |
+   | Gross | 144 (12 dozen) |
+   | Great gross | 1728 (12 gross) |
+   | Ream (paper) | 500 sheets (traditionally 480) |
+   | Quire (paper) | 24 or 25 sheets |
 
 30. **What is the meaning of the phrase, 'of late'?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (a) long ago  
@@ -3024,7 +9298,35 @@
    (d) recently
 
    answer: d — recently  
-   explanation: "Of late" means in the recent past.
+   explanation: **Correct answer: (d) recently.** The phrase *of late* means "in the recent past" or "lately". It talks about a time just before now.
+
+   **Why it is right**
+
+   *Of late* is a fixed phrase (an idiom). It works like an adverb of time, so it tells us *when* something happened. It is a formal way to say *lately* or *recently*.
+
+   - *I have not seen him **of late**.* = I have not seen him recently.
+   - *Prices have gone up **of late**.* = Prices have gone up lately.
+
+   It is usually used with the present perfect tense (*have/has + verb*), because it links the recent past to now.
+
+   **Why the other options are wrong**
+
+   - (a) *long ago* — this is the opposite; it means a time far in the past.
+   - (b) *occasionally* — this means "sometimes", which is about how often, not when.
+   - (c) *long since* — this means "a long time ago", again the opposite.
+
+   **Remember for the exam**
+
+   | Phrase | Meaning |
+   |---|---|
+   | of late | recently, lately |
+   | as of late | same as *of late* (informal) |
+   | at last | finally, after a long wait |
+   | at length | in detail / after a long time |
+   | at times | sometimes |
+   | by and by | gradually, after some time |
+   | now and then | occasionally |
+   | once and for all | finally, for the last time |
 
 31. **His evidence bears out, the evidence of the first witness. Here bears out means** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) confirms  
@@ -3033,7 +9335,35 @@
    (d) none
 
    answer: a — confirms  
-   explanation: "Bear out" means to support or confirm a statement.
+   explanation: **Correct answer: (a) confirms.** To *bear out* a statement means to show that it is true, i.e. to **confirm** or **support** it.
+
+   **Why it is right**
+
+   *Bear out* is a phrasal verb. A phrasal verb is a verb plus a small word (like *out*, *up*, *off*) that together give a new meaning. *Bear out* means "to prove or support with evidence".
+
+   In the sentence, the second witness says the same thing as the first witness. So his evidence **confirms** (supports) the first witness's evidence.
+
+   - *The test results **bear out** the doctor's opinion.* = The results confirm the opinion.
+   - *The facts did not **bear out** his theory.* = The facts did not support it.
+
+   **Why the other options are wrong**
+
+   - (b) *wcount* — this is not an English word; it looks like a misprint in the source.
+   - (c) *attacks* — this is nearly the opposite; attacking evidence means trying to prove it false.
+   - (d) *none* — wrong, because (a) is the correct meaning.
+
+   **Remember for the exam**
+
+   | Phrasal verb | Meaning |
+   |---|---|
+   | bear out | confirm, support |
+   | bear with | be patient with |
+   | bear upon | be relevant to |
+   | bear down on | move towards in a threatening way |
+   | bear up | stay strong in a hard time |
+   | bring out | publish, make clear |
+   | call off | cancel |
+   | carry out | do, perform |
 
 32. **What is the meaning of the idiom 'in the doldrums'?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
    (a) bright  
@@ -3042,11 +9372,35 @@
    (d) gloomy
 
    answer: d — gloomy  
-   explanation: To be **in the doldrums** means to be in a state of low spirits, sadness or inactivity - i.e. **gloomy**. (The doldrums are calm ocean regions near the equator where sailing ships used to get stuck without wind.)
+   explanation: **Correct answer: (d) gloomy.** To be *in the doldrums* means to be sad, low in spirits, or inactive — in other words, **gloomy**.
 
-   Example: *After losing the match, the team was in the doldrums for weeks.*
+   **Why it is right**
 
-   'Bright' and 'delighted' are opposites of the idiom's meaning.
+   The *doldrums* is a sailing word. It names a calm belt of ocean near the equator where the wind often dies. Old sailing ships got stuck there for days with nothing to do. From that picture, the idiom came to mean:
+
+   - a person who feels dull, bored or depressed, or
+   - a business or activity that is not moving forward (a slump).
+
+   *After failing the exam, he was **in the doldrums** for a week.*
+   *The share market has been **in the doldrums** this year.*
+
+   **Why the other options are wrong**
+
+   - (a) *bright* — means cheerful or hopeful, the opposite of the idiom.
+   - (b) *distinct* — means clear or different; it has nothing to do with mood.
+   - (c) *delighted* — means very happy, again the opposite.
+
+   **Remember for the exam**
+
+   | Idiom | Meaning |
+   |---|---|
+   | in the doldrums | gloomy, inactive |
+   | down in the dumps | sad, depressed |
+   | feel blue | feel sad |
+   | on cloud nine | extremely happy |
+   | over the moon | delighted |
+   | in high spirits | cheerful |
+   | in the pink | in good health |
 
 33. **"Toot one's own horn" means-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) Boast  
@@ -3055,7 +9409,32 @@
    (d) Self-destruction
 
    answer: a — Boast  
-   explanation: To **toot (or blow) one's own horn** means to praise yourself and your own achievements, i.e. to **boast**. It is not about talking a lot in general.
+   explanation: **Correct answer: (a) Boast.** To *toot one's own horn* means to praise yourself and your own achievements — to **boast** or brag.
+
+   **Why it is right**
+
+   Think of a person blowing a horn so that everyone looks at him. When you "toot your own horn", you are making noise about how good you are. It is mostly used about talking proudly of your own success.
+
+   *He never **toots his own horn**, even though he topped the exam.*
+
+   The British form of the same idiom is *blow one's own trumpet*. Another variant is *blow one's own horn*.
+
+   **Why the other options are wrong**
+
+   - (b) *Talk a lot* — that is being talkative in general (e.g. *talk nineteen to the dozen*), not praising yourself.
+   - (c) *Possessive* — means wanting to own or control someone or something; it is not about self-praise.
+   - (d) *Self-destruction* — means harming or ruining yourself, which is unrelated.
+
+   **Remember for the exam**
+
+   | Idiom | Meaning |
+   |---|---|
+   | toot / blow one's own horn | boast about oneself |
+   | blow one's own trumpet | boast (British form) |
+   | pat oneself on the back | praise oneself |
+   | full of oneself | too proud, self-centred |
+   | eat humble pie | admit a mistake humbly |
+   | talk big | boast, make big claims |
 
 ## English Literature (23)
 
@@ -3066,7 +9445,39 @@
    ঘ) A collection of poems
 
    answer: গ — A long narrative poem  
-   explanation: Epic হলো বীরত্বপূর্ণ ঘটনা বা কাহিনিনির্ভর দীর্ঘ আখ্যানকাব্য। উদাহরণ: Iliad, Paradise Lost, মেঘনাদবধ কাব্য।
+   explanation: **Correct answer: (গ) A long narrative poem.** An *epic* is a long poem that tells a story (a *narrative*) about a hero and his great deeds.
+
+   **Why it is right**
+
+   A *narrative* poem is a poem that tells a story with events and characters. An epic is the biggest kind of narrative poem. It usually has:
+
+   - a hero of national or legendary importance,
+   - great deeds such as wars and long journeys,
+   - gods or supernatural forces taking part,
+   - a grand, serious style.
+
+   Famous examples are Homer's *Iliad* and *Odyssey*, the Old English *Beowulf*, and John Milton's *Paradise Lost*. In Bengali, Michael Madhusudan Dutt's *Meghnad Badh Kabya* is an epic.
+
+   **Why the other options are wrong**
+
+   - (ক) *A heroic depiction* — an epic does show heroes, but this option is too vague; it does not say it is a long poem that tells a story.
+   - (খ) *A historical fiction* — that is a prose novel set in the past, not a poem.
+   - (ঘ) *A collection of poems* — that is an anthology; an epic is one single long poem.
+
+   **Remember for the exam**
+
+   | Term | Meaning | Example |
+   |---|---|---|
+   | Epic | long narrative poem about a hero and great deeds | *Beowulf*, *Paradise Lost* (Milton), *Iliad*, *Odyssey* (Homer) |
+   | Mock-epic | uses the grand epic style for a small, silly subject | *The Rape of the Lock* (Pope) |
+   | Ballad | short narrative poem meant to be sung | *Lyrical Ballads* (Wordsworth & Coleridge) |
+   | Ode | serious lyric poem that praises something | *To Autumn* (Keats) |
+   | Sonnet | 14-line poem | Shakespeare's 154 sonnets |
+   | Elegy | poem of mourning for the dead | *Lycidas* (Milton) |
+
+   - *Beowulf* is the oldest English epic (Old English).
+   - *Paradise Lost* (1667) by John Milton is the greatest epic in English.
+   - *The Faerie Queene* is Edmund Spenser's epic.
 
 2. **“The Merchant of Venice” is written by–** *[CAAB Assistant Programmer 03-12-26]*  
    ক) Milton  
@@ -3075,7 +9486,35 @@
    ঘ) Shakespeare
 
    answer: ঘ — Shakespeare  
-   explanation: The Merchant of Venice উইলিয়াম শেক্সপিয়রের একটি comedy। এর পরিচিত চরিত্র Shylock, Portia ও Antonio।
+   explanation: **Correct answer: (ঘ) Shakespeare.** *The Merchant of Venice* is a comedy written by William Shakespeare, around 1596–1598.
+
+   **Why it is right**
+
+   The play is set in Venice and Belmont. Its main characters are:
+
+   - **Antonio** — the merchant of Venice, who borrows money for his friend,
+   - **Bassanio** — Antonio's friend, who wants to marry Portia,
+   - **Shylock** — the Jewish moneylender who demands a "pound of flesh",
+   - **Portia** — a rich lady who disguises herself as a lawyer and saves Antonio in court.
+
+   It is classed as a comedy because it ends happily with marriages. The famous "quality of mercy" speech and the line "All that glisters is not gold" both come from this play.
+
+   **Why the other options are wrong**
+
+   - (ক) *Milton* — John Milton wrote the epic *Paradise Lost*, not plays like this.
+   - (খ) *John Webster* — a Jacobean playwright who wrote tragedies such as *The Duchess of Malfi*.
+   - (গ) *John Kyd* — wrote *The Spanish Tragedy*, an early revenge tragedy.
+
+   **Remember for the exam**
+
+   | Shakespeare type | Examples |
+   |---|---|
+   | Comedy | *The Merchant of Venice*, *As You Like It*, *Twelfth Night*, *A Midsummer Night's Dream* |
+   | Tragedy | *Hamlet*, *Macbeth*, *Othello*, *King Lear*, *Romeo and Juliet* |
+   | History | *Henry IV*, *Henry V*, *Richard III* |
+   | Romance | *The Tempest*, *The Winter's Tale* |
+
+   - Shakespeare: born 1564, died 1616, Stratford-upon-Avon; 37–39 plays and 154 sonnets; called "the Bard of Avon".
 
 3. **“Uneasy lies the head–”** *[CAAB Assistant Programmer 03-12-26]*  
    ক) when wears a crown  
@@ -3084,7 +9523,32 @@
    ঘ) who wears a crown
 
    answer: গ — that wears a crown  
-   explanation: শেক্সপিয়রের Henry IV, Part 2 থেকে পূর্ণ পঙ্‌ক্তি: “Uneasy lies the head that wears a crown.”
+   explanation: **Correct answer: (গ) that wears a crown.** The full line is "Uneasy lies the head that wears a crown." It comes from Shakespeare's *Henry IV, Part 2* (Act III, Scene 1).
+
+   **Why it is right**
+
+   King Henry IV says this line when he cannot sleep. He means that a person with great power and responsibility (a king) is always worried, so he can never rest in peace. Today people use it to say that leaders carry heavy worries.
+
+   Grammar point: *head* is a thing, not a person, so we need the relative pronoun *that* (or *which*). The quotation as Shakespeare wrote it uses **that**, so (গ) is the exact quote.
+
+   **Why the other options are wrong**
+
+   - (ক) *when wears a crown* — *when* is for time; the sentence also loses its subject, so it is ungrammatical.
+   - (খ) *which wears a crown* — grammatically possible, but it is not the actual line of the quotation.
+   - (ঘ) *who wears a crown* — *who* is used for people; *head* is not a person, and the quote does not use it.
+
+   **Remember for the exam**
+
+   | Famous line | Play |
+   |---|---|
+   | Uneasy lies the head that wears a crown | *Henry IV, Part 2* |
+   | To be, or not to be | *Hamlet* |
+   | Frailty, thy name is woman | *Hamlet* |
+   | All that glisters is not gold | *The Merchant of Venice* |
+   | Et tu, Brute? | *Julius Caesar* |
+   | What's in a name? | *Romeo and Juliet* |
+   | All the world's a stage | *As You Like It* |
+   | Fair is foul, and foul is fair | *Macbeth* |
 
 4. **“To Autumn” is written by ________.** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) William Shakespeare  
@@ -3092,8 +9556,31 @@
     গ) John Keats  
     ঘ) Robert Frost
 
-    answer: গ — John Keats  
-    explanation: বিখ্যাত কবিতা “To Autumn” রচনা করেছেন রোমান্টিক যুগের কবি `John Keats`।
+   answer: গ — John Keats  
+   explanation: **Correct answer: (গ) John Keats.** "To Autumn" is an ode by the English Romantic poet John Keats, written on 19 September 1819.
+
+   **Why it is right**
+
+   An *ode* is a serious lyric poem that praises or speaks to something. In "To Autumn", Keats describes the richness of the season — ripe fruit, harvest and the sounds of the evening. It opens with the famous line "Season of mists and mellow fruitfulness". It is the last of his great "1819 odes".
+
+   **Why the other options are wrong**
+
+   - (ক) *William Shakespeare* — an Elizabethan playwright and sonneteer; he did not write this ode.
+   - (খ) *William Wordsworth* — a Romantic poet too, but famous for "Daffodils" and "The Solitary Reaper".
+   - (ঘ) *Robert Frost* — an American poet ("Stopping by Woods on a Snowy Evening", "The Road Not Taken").
+
+   **Remember for the exam**
+
+   - Keats's 1819 odes: *Ode to a Nightingale*, *Ode on a Grecian Urn*, *Ode on Melancholy*, *Ode to Psyche*, *Ode on Indolence*, *To Autumn*.
+   - Famous Keats line: "A thing of beauty is a joy for ever" (*Endymion*).
+   - "Beauty is truth, truth beauty" ends *Ode on a Grecian Urn*.
+   - Keats (1795–1821) died young of tuberculosis; he is called the "poet of beauty".
+
+   | Poet | Famous ode |
+   |---|---|
+   | Keats | *Ode to a Nightingale*, *To Autumn* |
+   | Shelley | *Ode to the West Wind* |
+   | Wordsworth | *Ode: Intimations of Immortality* |
 
 5. **Who is the author of the drama 'You Never Can Tell'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. William Shakespeare  
@@ -3102,7 +9589,30 @@
    ঘ. Christopher Marlowe
 
    answer: খ — George Bernard Shaw  
-   explanation: "You Never Can Tell" is an 1897 comedy by George Bernard Shaw.
+   explanation: **Correct answer: (খ) George Bernard Shaw.** *You Never Can Tell* is a four-act comedy by George Bernard Shaw, written in 1897.
+
+   **Why it is right**
+
+   George Bernard Shaw (G.B. Shaw) was an Irish playwright. He wrote witty comedies that also discuss social problems. *You Never Can Tell* is a light comedy about a family that meets its long-lost father by chance. It was first staged in 1899 and is one of his *Plays Pleasant*.
+
+   **Why the other options are wrong**
+
+   - (ক) *William Shakespeare* — lived about 300 years earlier (1564–1616).
+   - (গ) *Ben Jonson* — an Elizabethan/Jacobean playwright (*Volpone*, *Every Man in His Humour*).
+   - (ঘ) *Christopher Marlowe* — an Elizabethan playwright (*Doctor Faustus*, *Tamburlaine*).
+
+   **Remember for the exam**
+
+   | G.B. Shaw play | Note |
+   |---|---|
+   | *Arms and the Man* (1894) | anti-romantic comedy about war |
+   | *Candida* | Plays Pleasant |
+   | *You Never Can Tell* (1897) | Plays Pleasant |
+   | *Man and Superman* | the "Superman" idea |
+   | *Pygmalion* (1913) | became the musical *My Fair Lady* |
+   | *Saint Joan* | about Joan of Arc |
+
+   - Shaw won the **Nobel Prize in Literature in 1925**.
 
 6. **Shakespeare was born in the year-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. 1616  
@@ -3111,7 +9621,29 @@
    ঘ. 1564
 
    answer: ঘ — 1564  
-   explanation: William Shakespeare was born in Stratford-upon-Avon in 1564 and died in 1616.
+   explanation: **Correct answer: (ঘ) 1564.** William Shakespeare was born in 1564 in Stratford-upon-Avon, England. He was baptised on 26 April 1564.
+
+   **Why it is right**
+
+   The exact birth date is not recorded. By tradition it is kept on **23 April 1564**, because he was baptised three days later. He died on 23 April **1616**, also in Stratford-upon-Avon, at age 52.
+
+   **Why the other options are wrong**
+
+   - (ক) *1616* — this is the year he **died**, a common trap.
+   - (খ) *1664* — 100 years too late; Shakespeare was already dead.
+   - (গ) *1493* — far too early; this is the time of Columbus.
+
+   **Remember for the exam**
+
+   | Fact | Detail |
+   |---|---|
+   | Born | 1564 (traditionally 23 April), Stratford-upon-Avon |
+   | Died | 23 April 1616 |
+   | Works | about 37–39 plays, 154 sonnets, long poems |
+   | Title | "The Bard of Avon" |
+   | Theatre | the Globe Theatre, London |
+   | Same birth year | Christopher Marlowe (1564) |
+   | Age | Elizabethan and Jacobean period |
 
 7. **Romantic period of English literature-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. 1660-1798  
@@ -3120,7 +9652,37 @@
    ঘ. 1649-1660
 
    answer: খ — 1798-1832  
-   explanation: The Romantic Age runs from the Lyrical Ballads (1798) to the Reform Bill and Scott's death (1832).
+   explanation: **Correct answer: (খ) 1798–1832.** The Romantic period of English literature is usually dated from 1798 to 1832.
+
+   **Why it is right**
+
+   - **Start (1798):** Wordsworth and Coleridge published *Lyrical Ballads*. Its use of simple language and focus on nature and feeling is taken as the start of English Romanticism.
+   - **End (1832):** the year of the Reform Act and the death of Sir Walter Scott. After this the Victorian Age begins.
+
+   Romanticism means writing that values emotion, imagination, nature and the common man more than reason and strict rules.
+
+   Some scholars give slightly different dates (for example 1785–1830 or 1789–1830), but 1798–1832 is the standard answer in exams.
+
+   **Why the other options are wrong**
+
+   - (ক) *1660–1798* — the Restoration and Neo-classical (Augustan) age.
+   - (গ) *1832–1901* — the Victorian Age (Queen Victoria's reign ended in 1901).
+   - (ঘ) *1649–1660* — the Puritan / Commonwealth period (Milton's time).
+
+   **Remember for the exam**
+
+   | Age | Dates (approx.) |
+   |---|---|
+   | Elizabethan | 1558–1603 |
+   | Puritan | 1620–1660 |
+   | Restoration | 1660–1700 |
+   | Neo-classical / Augustan | 1700–1798 |
+   | **Romantic** | **1798–1832** |
+   | Victorian | 1832–1901 |
+   | Modern | 1901 onward |
+
+   - First generation: Wordsworth, Coleridge (with Blake as a forerunner).
+   - Second generation: Byron, Shelley, Keats.
 
 8. **'The Sun Also Rises' is written by-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Charles Dickens  
@@ -3129,7 +9691,29 @@
    ঘ. Thomas Hardy
 
    answer: গ — Earnest Hemingway  
-   explanation: "The Sun Also Rises" (1926) is Ernest Hemingway's novel of the Lost Generation.
+   explanation: **Correct answer: (গ) Earnest Hemingway.** *The Sun Also Rises* (1926) is the first novel of the American writer **Ernest Hemingway** (the option misspells his first name).
+
+   **Why it is right**
+
+   The novel follows a group of young American and British people who travel from Paris to Pamplona in Spain for the bullfights. They were hurt by World War I. The book is linked to the "**Lost Generation**", a name Gertrude Stein gave to that post-war generation; Hemingway used it in the epigraph.
+
+   **Why the other options are wrong**
+
+   - (ক) *Charles Dickens* — a Victorian English novelist (*Oliver Twist*, *David Copperfield*).
+   - (খ) *Herman Melville* — an American novelist who wrote *Moby-Dick*.
+   - (ঘ) *Thomas Hardy* — an English novelist (*Tess of the d'Urbervilles*, *Far from the Madding Crowd*).
+
+   **Remember for the exam**
+
+   | Hemingway work | Note |
+   |---|---|
+   | *The Sun Also Rises* (1926) | first novel, Lost Generation |
+   | *A Farewell to Arms* (1929) | World War I love story |
+   | *For Whom the Bell Tolls* (1940) | Spanish Civil War |
+   | *The Old Man and the Sea* (1952) | Pulitzer Prize 1953 |
+
+   - Hemingway won the **Nobel Prize in Literature in 1954**.
+   - His style is short, plain sentences — the "iceberg theory".
 
 9. **What is an Epic?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. A romance  
@@ -3138,7 +9722,32 @@
    ঘ. A long prose
 
    answer: গ — A long poem  
-   explanation: An epic is a long narrative poem about heroic deeds, such as Paradise Lost.
+   explanation: **Correct answer: (গ) A long poem.** An *epic* is a long narrative poem about a hero and his great deeds.
+
+   **Why it is right**
+
+   A *narrative* poem tells a story. An epic is the grandest kind: it is long, it has a heroic central character, it shows great events like wars and journeys, and gods or supernatural powers often take part. Its style is serious and elevated. Of the four options, only "a long poem" fits this definition.
+
+   **Why the other options are wrong**
+
+   - (ক) *A romance* — a story of adventure and love (often prose, like medieval romances); not the definition of an epic.
+   - (খ) *A novel* — a long story in **prose**; an epic is in **verse**.
+   - (ঘ) *A long prose* — prose is ordinary written language without metre; an epic is poetry.
+
+   **Remember for the exam**
+
+   | Term | Meaning | Example |
+   |---|---|---|
+   | Epic | long narrative poem about a hero and great deeds | *Beowulf*, *Paradise Lost* (Milton), *Iliad*, *Odyssey* (Homer) |
+   | Mock-epic | uses the grand epic style for a small, silly subject | *The Rape of the Lock* (Pope) |
+   | Ballad | short narrative poem meant to be sung | *Lyrical Ballads* (Wordsworth & Coleridge) |
+   | Ode | serious lyric poem that praises something | *To Autumn* (Keats) |
+   | Sonnet | 14-line poem | Shakespeare's 154 sonnets |
+   | Elegy | poem of mourning for the dead | *Lycidas* (Milton) |
+
+   - *Beowulf* is the oldest English epic (Old English).
+   - *Paradise Lost* (1667) by John Milton is the greatest epic in English.
+   - *The Faerie Queene* is Edmund Spenser's epic.
 
 10. **Who is 'Poet of Nature'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. John Milton  
@@ -3147,7 +9756,36 @@
    ঘ. William Wordsworth
 
    answer: ঘ — William Wordsworth  
-   explanation: Wordsworth's poetry centres on nature and its moral influence, so he is called the Poet of Nature.
+   explanation: **Correct answer: (ঘ) William Wordsworth.** Wordsworth is called the "Poet of Nature" because nature is the centre of almost all his poetry.
+
+   **Why it is right**
+
+   For Wordsworth, nature was not just beautiful scenery. He believed nature teaches people, calms the mind and makes them morally better. Poems like "Daffodils" and "Lines Composed a Few Miles above Tintern Abbey" show this. He also said poetry should use the simple language of ordinary people.
+
+   **Why the other options are wrong**
+
+   - (ক) *John Milton* — known for the epic *Paradise Lost*; he is not called the Poet of Nature.
+   - (খ) *John Keats* — known as the "Poet of Beauty".
+   - (গ) *S.T. Coleridge* — known for the supernatural, e.g. *The Rime of the Ancient Mariner*.
+
+   **Remember for the exam**
+
+   | Wordsworth fact | Detail |
+   |---|---|
+   | Life | 1770–1850 |
+   | Title | Poet of Nature (also "High Priest of Nature") |
+   | *Lyrical Ballads* | 1798, with S.T. Coleridge — start of the Romantic Age |
+   | Famous poems | "Daffodils" (*I Wandered Lonely as a Cloud*), "The Solitary Reaper", "Tintern Abbey" |
+   | Long poem | *The Prelude* (published 1850) |
+   | Poet Laureate | 1843–1850 |
+   | Group | one of the "Lake Poets" |
+
+   | Nickname | Poet |
+   |---|---|
+   | Poet of Beauty | John Keats |
+   | Father of English Poetry | Geoffrey Chaucer |
+   | Poet's Poet | Edmund Spenser |
+   | Bard of Avon | William Shakespeare |
 
 11. **Who was both a poet & painter?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. John Keats  
@@ -3156,7 +9794,28 @@
    ঘ. Mark Spenser
 
    answer: গ — William Blake  
-   explanation: William Blake was both a poet and an engraver-painter who illustrated his own works.
+   explanation: **Correct answer: (গ) William Blake.** William Blake (1757–1827) was an English poet, painter and printmaker who illustrated his own books.
+
+   **Why it is right**
+
+   Blake invented a method called **illuminated printing** (relief etching) in 1788. He wrote the words and drew the pictures together on copper plates, printed them, and then coloured each page by hand. So his famous book *Songs of Innocence and of Experience* (1794) is both poetry and painting. He is seen as an early figure of the Romantic movement.
+
+   **Why the other options are wrong**
+
+   - (ক) *John Keats* — a Romantic poet only, not a painter.
+   - (খ) *John Donne* — a 17th-century Metaphysical poet and preacher, not a painter.
+   - (ঘ) *"Mark Spenser"* — probably a misprint of Edmund Spenser, author of *The Faerie Queene*; he was a poet, not a painter.
+
+   **Remember for the exam**
+
+   | Blake fact | Detail |
+   |---|---|
+   | Works | *Songs of Innocence* (1789), *Songs of Experience* (1794) |
+   | Famous poems | "The Tyger", "The Lamb", "London" |
+   | Prophetic books | *The Marriage of Heaven and Hell*, *Jerusalem*, *Milton* |
+   | Technique | illuminated printing |
+
+   - Another famous poet-painter: **Dante Gabriel Rossetti** (Pre-Raphaelite).
 
 12. **The very first English Dictionary was complied by-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Izaak Walton  
@@ -3165,7 +9824,32 @@
    ঘ. S. T. Coleridge
 
    answer: খ — Samuel Johnson  
-   explanation: Samuel Johnson's Dictionary of the English Language (1755) was the first authoritative English dictionary.
+   explanation: **Correct answer: (খ) Samuel Johnson.** Samuel Johnson compiled *A Dictionary of the English Language*, published in 1755. Exams treat it as the first great (standard) English dictionary.
+
+   **Why it is right**
+
+   Johnson's dictionary was the first English dictionary planned on a large scale, with careful definitions and quotations from good writers to show how each word is used. It was the most important English dictionary for about 150 years, until the *Oxford English Dictionary* came.
+
+   Strictly speaking, it was not the very first: Robert Cawdrey's small *A Table Alphabeticall* (1604) came earlier. But Cawdrey is not among the options, and the expected answer is Johnson.
+
+   **Why the other options are wrong**
+
+   - (ক) *Izaak Walton* — wrote *The Compleat Angler*, a book on fishing.
+   - (গ) *Samuel Butler* — wrote the satire *Hudibras* (and a later Samuel Butler wrote *Erewhon*).
+   - (ঘ) *S.T. Coleridge* — a Romantic poet (*The Rime of the Ancient Mariner*).
+
+   **Remember for the exam**
+
+   | Dictionary | Compiler | Year |
+   |---|---|---|
+   | *A Table Alphabeticall* (first monolingual English dictionary) | Robert Cawdrey | 1604 |
+   | *A Dictionary of the English Language* | Samuel Johnson | 1755 |
+   | *An American Dictionary of the English Language* | Noah Webster | 1828 |
+   | *Oxford English Dictionary* (first full edition) | James Murray and others | 1884–1928 |
+
+   - Johnson worked for about seven years, mostly alone.
+   - His biography *The Life of Samuel Johnson* was written by **James Boswell** (1791).
+   - Johnson is often called "Dr. Johnson".
 
 13. **The author of the story "The Luncheon" is -** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) William Shakespeare  
@@ -3175,13 +9859,59 @@
    **উত্তর: গ**
 
    answer: গ — W. S. Maugham  
-   explanation: "The Luncheon" is a humorous short story by W. Somerset Maugham.
+   explanation: **Correct answer: (গ) W. S. Maugham.** "The Luncheon" is a humorous short story by **W. Somerset Maugham**.
+
+   **Why it is right**
+
+   In the story, a poor young writer in Paris is flattered by a woman who admires his work. She invites herself to lunch at Foyot's, an expensive restaurant. She keeps saying "I never eat more than one thing" but orders salmon, caviar, asparagus and more, and the writer spends almost all his money. Years later he meets her again and enjoys a small revenge: she has become very fat. The story shows the gap between what people say and what they do.
+
+   **Why the other options are wrong**
+
+   - (ক) *William Shakespeare* — a playwright and poet; he did not write modern short stories.
+   - (খ) *William Wordsworth* — a Romantic poet.
+   - (ঘ) *T. S. Eliot* — a modernist poet (*The Waste Land*).
+
+   **Remember for the exam**
+
+   | Maugham work | Type |
+   |---|---|
+   | *Of Human Bondage* | novel |
+   | *The Moon and Sixpence* | novel (based on Gauguin) |
+   | *The Razor's Edge* | novel |
+   | *Cakes and Ale* | novel |
+   | "The Luncheon", "The Verger", "Rain", "Mr. Know-All" | short stories |
+
+   - Maugham (1874–1965) was a British writer, famous for clear, simple storytelling.
 
 14. **Poet of Nature এর লেখক কে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: William Wordsworth
 
-   answer: William Wordsworth  
-   explanation: Wordsworth is known as the Poet of Nature for his deep treatment of the natural world.
+   explanation: **Correct answer: William Wordsworth.** Wordsworth is known as the "Poet of Nature", because nature is the main subject of his poems.
+
+   The question is written loosely ("who is the writer of Poet of Nature"), but it means: *which poet is called the Poet of Nature?* There is no book named "Poet of Nature"; it is Wordsworth's title.
+
+   **Why it is right**
+
+   Wordsworth believed nature is a teacher and healer. It gives joy, calms the mind and makes a person morally better. His poems "Daffodils", "The Solitary Reaper" and "Tintern Abbey" all show this love of nature, written in the simple language of ordinary people.
+
+   **Remember for the exam**
+
+   | Wordsworth fact | Detail |
+   |---|---|
+   | Life | 1770–1850 |
+   | Title | Poet of Nature (also "High Priest of Nature") |
+   | *Lyrical Ballads* | 1798, with S.T. Coleridge — start of the Romantic Age |
+   | Famous poems | "Daffodils" (*I Wandered Lonely as a Cloud*), "The Solitary Reaper", "Tintern Abbey" |
+   | Long poem | *The Prelude* (published 1850) |
+   | Poet Laureate | 1843–1850 |
+   | Group | one of the "Lake Poets" |
+
+   | Nickname | Poet |
+   |---|---|
+   | Poet of Beauty | John Keats |
+   | Father of English Poetry | Geoffrey Chaucer |
+   | Poet's Poet | Edmund Spenser |
+   | Bard of Avon | William Shakespeare |
 
 15. **Who wrote 'arms and the Man'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) Ben Johnson  
@@ -3190,7 +9920,31 @@
    (ঘ) Joseph Conrad
 
    answer: গ — G.B. Shaw  
-   explanation: "Arms and the Man" (1894) is George Bernard Shaw's anti-romantic comedy about war.
+   explanation: **Correct answer: (গ) G.B. Shaw.** *Arms and the Man* is a comedy by George Bernard Shaw, first staged in 1894.
+
+   **Why it is right**
+
+   The play makes fun of the romantic idea that war is glorious. Its hero, the practical Swiss soldier Bluntschli, carries chocolates instead of bullets, so he is called the "chocolate-cream soldier". Shaw shows that real war is about survival, not heroism.
+
+   **Why the other options are wrong**
+
+   - (ক) *Ben Jonson* — an Elizabethan/Jacobean playwright (*Volpone*, *The Alchemist*).
+   - (খ) *T.S. Eliot* — a modernist poet (*The Waste Land*); his play is *Murder in the Cathedral*.
+   - (ঘ) *Joseph Conrad* — a novelist (*Heart of Darkness*, *Lord Jim*).
+
+   **Remember for the exam**
+
+   | Fact | Detail |
+   |---|---|
+   | Author | George Bernard Shaw (Irish, 1856–1950) |
+   | First staged | 1894, London |
+   | Setting | 1885 Serbo-Bulgarian War |
+   | Title source | first words of Virgil's *Aeneid*: "Arma virumque cano" (Of arms and the man I sing) |
+   | Hero | Captain Bluntschli, the "chocolate-cream soldier" |
+   | Theme | mocks romantic ideas about war and love |
+
+   - Other Shaw plays: *Pygmalion*, *Candida*, *Man and Superman*, *Saint Joan*, *You Never Can Tell*.
+   - Shaw won the **Nobel Prize in Literature in 1925**.
 
 16. **Who wrote "The Solitary Reaper"?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)]*  
    (ক) P.B. Shelley  
@@ -3199,7 +9953,36 @@
    (ঘ) Mathew Arnold
 
    answer: খ — William Wordsworth  
-   explanation: "The Solitary Reaper" is Wordsworth's poem about a Highland girl singing as she works.
+   explanation: **Correct answer: (খ) William Wordsworth.** "The Solitary Reaper" is a poem by William Wordsworth, published in 1807 in *Poems, in Two Volumes*.
+
+   **Why it is right**
+
+   The poem describes a young Highland girl in Scotland who is cutting grain (reaping) alone in a field and singing to herself. The poet cannot understand the words of her song, because she sings in Gaelic, but its sad, sweet music fills the valley. He says he carried the music in his heart long after he had left. The poem was inspired by a tour of Scotland in 1803.
+
+   **Why the other options are wrong**
+
+   - (ক) *P.B. Shelley* — a Romantic poet known for *Ode to the West Wind* and "Ozymandias".
+   - (গ) *Alfred Tennyson* — a Victorian poet (*In Memoriam*, "Ulysses", "Break, Break, Break").
+   - (ঘ) *Matthew Arnold* — a Victorian poet (*Dover Beach*, *The Scholar-Gipsy*).
+
+   **Remember for the exam**
+
+   | Wordsworth fact | Detail |
+   |---|---|
+   | Life | 1770–1850 |
+   | Title | Poet of Nature (also "High Priest of Nature") |
+   | *Lyrical Ballads* | 1798, with S.T. Coleridge — start of the Romantic Age |
+   | Famous poems | "Daffodils" (*I Wandered Lonely as a Cloud*), "The Solitary Reaper", "Tintern Abbey" |
+   | Long poem | *The Prelude* (published 1850) |
+   | Poet Laureate | 1843–1850 |
+   | Group | one of the "Lake Poets" |
+
+   | Nickname | Poet |
+   |---|---|
+   | Poet of Beauty | John Keats |
+   | Father of English Poetry | Geoffrey Chaucer |
+   | Poet's Poet | Edmund Spenser |
+   | Bard of Avon | William Shakespeare |
 
 17. **Who wrote 'Arms and the Man'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (a) Ben Jonson  
@@ -3208,9 +9991,31 @@
    (d) Joseph Conrad
 
    answer: c — G.B. Shaw  
-   explanation: *Arms and the Man* (1894) is a comedy by the Irish playwright **George Bernard Shaw (G.B. Shaw)**. Its title comes from the opening words of Virgil's *Aeneid*.
+   explanation: **Correct answer: (c) G.B. Shaw.** *Arms and the Man* is a comedy by the Irish playwright George Bernard Shaw, first staged in 1894.
 
-   Ben Jonson was an Elizabethan playwright, T.S. Eliot a modernist poet, and Joseph Conrad a novelist (*Heart of Darkness*).
+   **Why it is right**
+
+   The play is set during a war between Serbia and Bulgaria. It mocks the romantic belief that war is noble. The hero, Captain Bluntschli, is a practical Swiss soldier who carries chocolates instead of cartridges, so the heroine calls him the "chocolate-cream soldier".
+
+   **Why the other options are wrong**
+
+   - (a) *Ben Jonson* — an Elizabethan/Jacobean playwright (*Volpone*, *Every Man in His Humour*).
+   - (b) *T.S. Eliot* — a modernist poet (*The Waste Land*).
+   - (d) *Joseph Conrad* — a novelist (*Heart of Darkness*).
+
+   **Remember for the exam**
+
+   | Fact | Detail |
+   |---|---|
+   | Author | George Bernard Shaw (Irish, 1856–1950) |
+   | First staged | 1894, London |
+   | Setting | 1885 Serbo-Bulgarian War |
+   | Title source | first words of Virgil's *Aeneid*: "Arma virumque cano" (Of arms and the man I sing) |
+   | Hero | Captain Bluntschli, the "chocolate-cream soldier" |
+   | Theme | mocks romantic ideas about war and love |
+
+   - Other Shaw plays: *Pygmalion*, *Candida*, *Man and Superman*, *Saint Joan*, *You Never Can Tell*.
+   - Shaw won the **Nobel Prize in Literature in 1925**.
 
 18. **Who did write first English dictionary?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) Boswell  
@@ -3219,7 +10024,32 @@
    d) Milton
 
    answer: c — Samuel Johnson  
-   explanation: Samuel Johnson compiled the first comprehensive English dictionary in 1755.
+   explanation: **Correct answer: c) Samuel Johnson.** Samuel Johnson compiled *A Dictionary of the English Language* (1755), which exams treat as the first great English dictionary.
+
+   **Why it is right**
+
+   Johnson spent about seven years writing it, mostly alone. It gave careful definitions and used quotations from famous writers to show how words are used. It became the standard English dictionary until the *Oxford English Dictionary* appeared.
+
+   Strictly, smaller dictionaries existed before it — the first monolingual one was Robert Cawdrey's *A Table Alphabeticall* (1604) — but Cawdrey is not an option, so Johnson is the expected answer.
+
+   **Why the other options are wrong**
+
+   - a) *Boswell* — James Boswell wrote **Johnson's biography**, *The Life of Samuel Johnson*, not the dictionary. A common trap.
+   - b) *Ben Jonson* — a playwright (*Volpone*); note the similar-looking name.
+   - d) *Milton* — the poet of *Paradise Lost*.
+
+   **Remember for the exam**
+
+   | Dictionary | Compiler | Year |
+   |---|---|---|
+   | *A Table Alphabeticall* (first monolingual English dictionary) | Robert Cawdrey | 1604 |
+   | *A Dictionary of the English Language* | Samuel Johnson | 1755 |
+   | *An American Dictionary of the English Language* | Noah Webster | 1828 |
+   | *Oxford English Dictionary* (first full edition) | James Murray and others | 1884–1928 |
+
+   - Johnson worked for about seven years, mostly alone.
+   - His biography *The Life of Samuel Johnson* was written by **James Boswell** (1791).
+   - Johnson is often called "Dr. Johnson".
 
 19. **The famous quote "It matters not what someone is born but what they grow to be" was written in novel by the author-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
    (a) J.K Rowling  
@@ -3228,7 +10058,29 @@
    (d) W. B. Yeats
 
    answer: a — J.K Rowling  
-   explanation: The line is Dumbledore's in J. K. Rowling's Harry Potter and the Chamber of Secrets.
+   explanation: **Correct answer: (a) J.K Rowling.** The line comes from J. K. Rowling's *Harry Potter and the Goblet of Fire* (2000). Albus Dumbledore says it to Cornelius Fudge, the Minister for Magic.
+
+   **Why it is right**
+
+   In chapter 36, "The Parting of the Ways", Dumbledore tells Fudge: "You fail to recognise that it matters not what someone is born, but what they grow to be!" He means a person should be judged by the choices and character they develop, not by their family or blood. (The old explanation said *Chamber of Secrets*; that book has the similar line "It is our choices, Harry, that show what we truly are, far more than our abilities.")
+
+   **Why the other options are wrong**
+
+   - (b) *J.R.R. Tolkien* — wrote *The Hobbit* and *The Lord of the Rings*.
+   - (c) *Dr. Seuss* — wrote children's picture books like *The Cat in the Hat*.
+   - (d) *W. B. Yeats* — an Irish poet and Nobel winner (1923), not a novelist.
+
+   **Remember for the exam**
+
+   | Harry Potter book | Year |
+   |---|---|
+   | *Philosopher's (Sorcerer's) Stone* | 1997 |
+   | *Chamber of Secrets* | 1998 |
+   | *Prisoner of Azkaban* | 1999 |
+   | *Goblet of Fire* | 2000 |
+   | *Order of the Phoenix* | 2003 |
+   | *Half-Blood Prince* | 2005 |
+   | *Deathly Hallows* | 2007 |
 
 20. **'Playing It My Way' is written by-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 93 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 950]*  
    (a) Sohaib Akhter  
@@ -3237,7 +10089,29 @@
    (d) Tiger Woods
 
    answer: b — Sachin Tendulkar  
-   explanation: "Playing It My Way" is Sachin Tendulkar's autobiography.
+   explanation: **Correct answer: (b) Sachin Tendulkar.** *Playing It My Way* is the autobiography of the Indian cricketer Sachin Tendulkar, written with Boria Majumdar and published in November 2014.
+
+   **Why it is right**
+
+   An *autobiography* is a book a person writes about his own life. Tendulkar wrote this book after he retired from international cricket in 2013. It tells the story of his 24-year career, from his debut at age 16 to his 200th Test match.
+
+   **Why the other options are wrong**
+
+   - (a) *Shoaib Akhtar* — the Pakistani fast bowler; his autobiography is *Controversially Yours*.
+   - (c) *Sir Don Bradman* — the Australian batting great; his books include *Farewell to Cricket*.
+   - (d) *Tiger Woods* — an American golfer; he wrote *How I Play Golf* and *The 1997 Masters: My Story*.
+
+   **Remember for the exam**
+
+   | Book | Author |
+   |---|---|
+   | *Playing It My Way* | Sachin Tendulkar |
+   | *Controversially Yours* | Shoaib Akhtar |
+   | *Wings of Fire* | A.P.J. Abdul Kalam |
+   | *The Story of My Experiments with Truth* | Mahatma Gandhi |
+   | *Long Walk to Freedom* | Nelson Mandela |
+   | *The Unfinished Memoirs* (*Asamapta Atmajiboni*) | Sheikh Mujibur Rahman |
+   | *I Am Malala* | Malala Yousafzai |
 
 21. **"Glimpses of world history " was written by** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
    a) leo Tolstoy  
@@ -3246,7 +10120,26 @@
    d) Rabindranath Tagore
 
    answer: b — Jawaharlal Nehru  
-   explanation: Nehru wrote "Glimpses of World History" as letters to his daughter from prison.
+   explanation: **Correct answer: b) Jawaharlal Nehru.** *Glimpses of World History* (1934) was written by Jawaharlal Nehru, the first Prime Minister of India.
+
+   **Why it is right**
+
+   Nehru wrote the book as 196 letters to his daughter **Indira** (later Indira Gandhi) while he was in British prisons from 1930 to 1933. In simple language, the letters tell the history of the world from ancient times to his own day.
+
+   **Why the other options are wrong**
+
+   - a) *Leo Tolstoy* — the Russian novelist of *War and Peace* and *Anna Karenina*.
+   - c) *A.P.J. Abdul Kalam* — wrote *Wings of Fire* and *Ignited Minds*.
+   - d) *Rabindranath Tagore* — wrote *Gitanjali*, *Gora*, and many other works.
+
+   **Remember for the exam**
+
+   | Nehru book | Note |
+   |---|---|
+   | *Letters from a Father to His Daughter* | 1929, also to Indira |
+   | *Glimpses of World History* | 1934, letters from prison |
+   | *An Autobiography* (*Toward Freedom*) | 1936 |
+   | *The Discovery of India* | written in Ahmednagar Fort prison, 1944–46 |
 
 22. **The quote “All the glitters is not gold” is from which play of Shakespeare?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) The Merchant of Venice  
@@ -3255,7 +10148,29 @@
    (d) None
 
    answer: a — The Merchant of Venice  
-   explanation: "All that glisters is not gold" appears on the golden casket in The Merchant of Venice.
+   explanation: **Correct answer: (a) The Merchant of Venice.** The proverb comes from Shakespeare's *The Merchant of Venice* (Act II, Scene 7), where the original wording is "All that **glisters** is not gold".
+
+   **Why it is right**
+
+   In the play, Portia's father has left three caskets — gold, silver and lead. A suitor who picks the right one may marry her. The Prince of Morocco chooses the **gold** casket because it looks rich. Inside he finds a skull and a scroll that begins "All that glisters is not gold". The lesson: something that looks attractive on the outside may not be valuable inside. *Glister* is an old word for *glitter*. (The question also has a typo: "All **the** glitters" should be "All **that** glitters".)
+
+   **Why the other options are wrong**
+
+   - (b) *Othello* — a tragedy about jealousy ("the green-eyed monster").
+   - (c) *Romeo and Juliet* — a tragedy of young lovers ("What's in a name?").
+   - (d) *None* — wrong, because the line is from *The Merchant of Venice*.
+
+   **Remember for the exam**
+
+   | Merchant of Venice fact | Detail |
+   |---|---|
+   | Written | about 1596–1598 |
+   | Type | comedy |
+   | Caskets | gold (Morocco), silver (Arragon), lead (Bassanio — correct) |
+   | Famous lines | "All that glisters is not gold", "The quality of mercy is not strained" |
+   | Villain | Shylock, who demands a "pound of flesh" |
+
+   - Similar proverbs: *Appearances are deceptive*, *Don't judge a book by its cover*.
 
 23. **Who is the author of the novel "Heart of Darkness"?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) Ralph Ellison  
@@ -3264,9 +10179,28 @@
    (d) Peter Carey
 
    answer: c — Joseph Conrad  
-   explanation: **Heart of Darkness** (1899) is a novella by **Joseph Conrad**, the Polish-British writer. It follows Marlow's journey up the Congo River to find Kurtz.
+   explanation: **Correct answer: (c) Joseph Conrad.** *Heart of Darkness* (1899) is a novella by the Polish-British writer Joseph Conrad.
 
-   Ralph Ellison wrote *Invisible Man*, Ernest Hemingway wrote *The Old Man and the Sea*, and Peter Carey wrote *Oscar and Lucinda*.
+   **Why it is right**
+
+   A *novella* is a story longer than a short story but shorter than a novel. In *Heart of Darkness*, the sailor **Marlow** tells how he took a steamboat up a river in Africa (the Congo) to find **Kurtz**, an ivory trader who has become cruel and powerful. The book shows the evil of colonialism and the darkness inside human beings. It first came out in parts in *Blackwood's Magazine* in 1899 and as a book in 1902.
+
+   **Why the other options are wrong**
+
+   - (a) *Ralph Ellison* — an American writer, author of *Invisible Man* (1952).
+   - (b) *Ernest Hemingway* — wrote *The Old Man and the Sea* and *A Farewell to Arms*.
+   - (d) *Peter Carey* — an Australian novelist (*Oscar and Lucinda*, *True History of the Kelly Gang*).
+
+   **Remember for the exam**
+
+   | Conrad work | Note |
+   |---|---|
+   | *Heart of Darkness* | Marlow, Kurtz, Congo; "The horror! The horror!" |
+   | *Lord Jim* | also narrated by Marlow |
+   | *Nostromo* | set in a South American country |
+   | *The Secret Agent* | London anarchists |
+
+   - Conrad was born in Poland (as Józef Korzeniowski) and learned English as an adult.
 
 ## Spelling (23)
 
@@ -3277,7 +10211,34 @@
    ঘ) maintaince
 
    answer: খ — maintenance  
-   explanation: সঠিক বানান maintenance। শব্দটি maintain থেকে সম্পর্কিত হলেও বানানে “tenance” অংশটি মনে রাখতে হবে।
+   explanation: **Correct answer: (খ) maintenance.** The correct spelling is **m-a-i-n-t-e-n-a-n-c-e**.
+
+   **Why it is right**
+
+   *Maintenance* means the work of keeping a machine, building or system in good condition. It is linked to the verb *maintain*, but the spelling changes: the verb has **-tain-**, while the noun keeps the older form **-ten-** (from Old French *maintenance*). A simple trick: "main" + "ten" + "ance".
+
+   **Why the other options are wrong**
+
+   - (ক) *maintinance* — uses **i** instead of **e** after "maint".
+   - (গ) *maintainnence* — copies "maintain" and adds an extra **n** and a wrong **e**.
+   - (ঘ) *maintaince* — letters are missing; it is not a word.
+
+   **Remember for the exam** — commonly misspelt words
+
+   | Correct | Common mistake |
+   |---|---|
+   | maintenance | maintainance |
+   | miscellaneous | miscellanous |
+   | committee | comittee, commitee |
+   | accommodation | accomodation |
+   | occurrence | occurence |
+   | embarrass | embarass |
+   | separate | seperate |
+   | necessary | neccessary |
+   | millennium | millenium |
+   | questionnaire | questionaire |
+   | privilege | priviledge |
+   | receive | recieve |
 
 2. **What is the correct spelling?** *[CAAB Assistant Programmer 03-12-26]*  
    ক) Masclaneous  
@@ -3286,7 +10247,34 @@
    ঘ) Miscellanous
 
    answer: গ — Miscellaneous  
-   explanation: সঠিক বানান Miscellaneous; অর্থ বিবিধ বা নানা ধরনের।
+   explanation: **Correct answer: (গ) Miscellaneous.** The correct spelling is **M-i-s-c-e-l-l-a-n-e-o-u-s**.
+
+   **Why it is right**
+
+   *Miscellaneous* means "of many different kinds" or "mixed" — for example, *miscellaneous expenses*. It comes from the Latin *miscellus* ("mixed"), from *miscere* ("to mix"). Break it up to remember: **mis-cel-la-ne-ous** — one **s**, then **c**, double **l**, and **-eous** at the end.
+
+   **Why the other options are wrong**
+
+   - (ক) *Masclaneous* — wrong vowel (**a**) and missing letters.
+   - (খ) *Misscellaneous* — has an extra **s**.
+   - (ঘ) *Miscellanous* — missing the **e** in **-eous**.
+
+   **Remember for the exam** — commonly misspelt words
+
+   | Correct | Common mistake |
+   |---|---|
+   | maintenance | maintainance |
+   | miscellaneous | miscellanous |
+   | committee | comittee, commitee |
+   | accommodation | accomodation |
+   | occurrence | occurence |
+   | embarrass | embarass |
+   | separate | seperate |
+   | necessary | neccessary |
+   | millennium | millenium |
+   | questionnaire | questionaire |
+   | privilege | priviledge |
+   | receive | recieve |
 
 3. **Identify the correct spelling:** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 813]*  
    (a) Comittee  
@@ -3295,7 +10283,34 @@
    (d) Comitee
 
    answer: b — Committee  
-   explanation: The correct spelling is “Committee” — double m, double t, double e. The usual mistakes are dropping one of the doubled letters or adding a third e.
+   explanation: **Correct answer: (b) Committee.** The correct spelling is **C-o-m-m-i-t-t-e-e** — double **m**, double **t**, double **e**.
+
+   **Why it is right**
+
+   A *committee* is a group of people chosen to do a particular job, such as making decisions or planning an event. The word comes from the verb *commit*, which already has a double **m**. An easy way to remember: **co-MM-i-TT-EE** — three pairs of double letters.
+
+   **Why the other options are wrong**
+
+   - (a) *Comittee* — only one **m**.
+   - (c) *Committeee* — has three **e**'s at the end.
+   - (d) *Comitee* — one **m** and one **t**.
+
+   **Remember for the exam** — commonly misspelt words
+
+   | Correct | Common mistake |
+   |---|---|
+   | maintenance | maintainance |
+   | miscellaneous | miscellanous |
+   | committee | comittee, commitee |
+   | accommodation | accomodation |
+   | occurrence | occurence |
+   | embarrass | embarass |
+   | separate | seperate |
+   | necessary | neccessary |
+   | millennium | millenium |
+   | questionnaire | questionaire |
+   | privilege | priviledge |
+   | receive | recieve |
 
 4. **Choose the correctly spelled word:** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 814]*  
    (a) Bureaucracy  
@@ -3304,7 +10319,22 @@
    (d) Bureaucracy
 
    answer: b — Bureaucracy  
-   explanation: The correct spelling is “bureaucracy”. NOTE: all four options were printed identically in the book, so the distractors were lost in the source and must be restored from the original paper.
+   explanation: **Correct answer: (b) Bureaucracy.** The word is spelt **b-u-r-e-a-u-c-r-a-c-y**. Note: in this source all four options are printed the same, so the original wrong spellings were lost.
+
+   **Why it is right.** *Bureaucracy* means a system of government or management run by officials who follow fixed rules. It is built from two parts: French *bureau* ("office" or "desk") + *-cracy* ("rule of", as in *democracy*). If you remember these two parts, the spelling is easy: **bureau + cracy**.
+
+   **Why the other options are wrong.**
+   - (a), (c), (d): they print the same word as (b), so they are not real distractors. The usual wrong forms in exams are *beaurocracy*, *burocracy* and *bureaucrasy*.
+
+   **Remember for the exam**
+
+   | Word | Trap spelling | Tip |
+   |---|---|---|
+   | bureaucracy | beaurocracy | bureau + cracy |
+   | bureaucrat | beaurocrat | the person |
+   | bureaucratic | bureaucratick | adjective |
+   | democracy | democrasy | -cracy = rule |
+   | autocracy | autocrasy | -cracy = rule |
 
 5. **Choose the word that is correctly spelt:** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
    a) ridiculous  
@@ -3313,7 +10343,19 @@
    d) ridiculas
 
    answer: a — ridiculous  
-   explanation: The word comes from "ridicule" and keeps the i, ending in -ous.
+   explanation: **Correct answer: a) ridiculous.** It comes from the word *ridicule*, so it keeps **ri-** at the start and ends in **-ous**.
+
+   **Why it is right.** *Ridiculous* means "so silly that people laugh at it". It is built on *ridicule* (to laugh at someone), which comes from Latin *ridere*, "to laugh". So the first vowel is **i**, not **e**: **ri-dic-u-lous**.
+
+   **Why the other options are wrong.**
+   - b) *rediculous* — starts with **re-**; this is the most common misspelling.
+   - c) *ridiculus* — misses the **o** in the ending **-ous**.
+   - d) *ridiculas* — the ending **-as** is wrong; English adjectives like this end in **-ous**.
+
+   **Remember for the exam**
+   - ridicule → ridiculous (same **ri-** start).
+   - Common **-ous** adjectives: *dangerous, jealous, mischievous* (not *mischievious*), *nervous, generous*.
+   - Do not write **-us** for an adjective; **-us** is a noun ending (*virus, campus*).
 
 6. **Identify the word with correct spelling from the following options.** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    (a) Counterfet  
@@ -3322,7 +10364,18 @@
    (d) Counterfeit
 
    answer: d — Counterfeit  
-   explanation: The spelling is counter + feit, with e before i in this word.
+   explanation: **Correct answer: (d) Counterfeit.** It is spelt **counter + feit**, with **e before i**.
+
+   **Why it is right.** *Counterfeit* means fake — something made to look real in order to cheat people, like a fake bank note. It comes from Old French *contrefait*, "made in imitation". The second part keeps the French **-feit** spelling, which breaks the usual "i before e" rule. Another word that does the same is *forfeit*.
+
+   **Why the other options are wrong.**
+   - (a) *Counterfet* — the **i** is missing.
+   - (b) *Counterfit* — written as it sounds; dictionaries list it as a misspelling.
+   - (c) *Counterfiet* — **i** and **e** are in the wrong order.
+
+   **Remember for the exam**
+   - Words with **-eit / -ei-** that break "i before e": *counterfeit, forfeit, surfeit, seize, weird, foreign, height, leisure*.
+   - Words that follow the rule: *believe, achieve, relief*; and after **c**: *receive, deceive, ceiling*.
 
 7. **Which one is correct?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. Messile  
@@ -3331,7 +10384,18 @@
    ঘ. Messilee
 
    answer: গ — Missile  
-   explanation: The correct spelling has double s and ends in -ile.
+   explanation: **Correct answer: গ. Missile.** It is spelt **m-i-s-s-i-l-e**: one **i** at the start, **double s**, and the ending **-ile**.
+
+   **Why it is right.** A *missile* is an object or weapon that is thrown or fired at a target. The word comes from Latin *missile*, "a thing that can be thrown", from *mittere*, "to send". The **-miss-** with double s is the same root you see in *mission* and *transmission*.
+
+   **Why the other options are wrong.**
+   - ক. *Messile* — starts with **me-** instead of **mi-**.
+   - খ. *Misile* — has only one **s**.
+   - ঘ. *Messilee* — wrong first vowel and an extra **e** at the end.
+
+   **Remember for the exam**
+   - The root **miss / mit** = "send": *missile, mission, missionary, transmit, emission, dismiss*.
+   - Other **-ile** words: *fertile, hostile, fragile, juvenile, versatile*.
 
 8. **Which is the correct spelling?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) Extraterrestrial  
@@ -3340,7 +10404,22 @@
    (d) extratarrestrial
 
    answer: a — Extraterrestrial  
-   explanation: The word is extra + terrestrial, with double r in the middle.
+   explanation: **Correct answer: (a) Extraterrestrial.** It is **extra + terrestrial**, with **double r** and **-trial** at the end. Note: option (b) is the same word in small letters, so it is also spelt correctly; (a) is the key because it is printed first with a capital, like the question's style.
+
+   **Why it is right.** *Extraterrestrial* means "from outside the Earth", for example a being from another planet. It joins two parts:
+   - **extra-** = outside, beyond (as in *extraordinary*),
+   - **terrestrial** = of the Earth (Latin *terra*, "earth").
+
+   So you just write the two parts together: **extra + terrestrial**.
+
+   **Why the other options are wrong.**
+   - (b) *extraterrestrial* — same letters as (a); only the capital letter differs.
+   - (c) *Extraterastrial* — misses one **r** and changes **-res-** to **-ras-**.
+   - (d) *extratarrestrial* — changes the **e** after **t** to **a**.
+
+   **Remember for the exam**
+   - **terra** = earth: *terrestrial, territory, terrain, Mediterranean, subterranean*.
+   - **extra-** = outside: *extraordinary, extracurricular, extraterritorial*.
 
 9. **Choose the correct spelling** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
    a) Query  
@@ -3349,7 +10428,19 @@
    d) Queery
 
    answer: a — Query  
-   explanation: Query is spelt q-u-e-r-y.
+   explanation: **Correct answer: a) Query.** It is spelt **q-u-e-r-y**.
+
+   **Why it is right.** A *query* is a question, especially one asked to get information or to check a doubt. (In computing, a *query* is a request for data from a database, as in SQL.) The word comes from Latin *quaere*, "ask!". In English, the letter **q** is almost always followed by **u**, so the word starts **qu-**, then **-ery**.
+
+   **Why the other options are wrong.**
+   - b) *Quelry* — has an extra **l**.
+   - c) *Qeiry* — **q** without **u**, and **ei** instead of **e**.
+   - d) *Queery* — has a double **e**.
+
+   **Remember for the exam**
+   - **q** is followed by **u** in normal English words: *query, quest, quarrel, queue*.
+   - Same Latin root (*quaerere*, "to seek"): *inquiry/enquiry, question, request, conquest*.
+   - Plural: *queries* (y → ies).
 
 10. **Select correct spelling?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
    (a) Psychology  
@@ -3359,7 +10450,19 @@
    **Ans: a**
 
    answer: a — Psychology  
-   explanation: The word begins with the silent p in "psycho-".
+   explanation: **Correct answer: (a) Psychology.** The word starts with a **silent p**: **p-s-y-c-h-o-l-o-g-y**.
+
+   **Why it is right.** *Psychology* is the study of the mind and behaviour. It comes from Greek *psyche*, "soul" or "mind", + *-logy*, "study of". Greek **ps-** at the start of a word keeps its **p** in English spelling, but we do not say it. The **ch** is said like **k**.
+
+   **Why the other options are wrong.**
+   - (b) *Sychology* — the silent **p** is missing.
+   - (c) *Sycholagy* — no **p**, and **-lagy** instead of **-logy**.
+   - (d) *shychology* — **sh** is wrong; the word starts with **ps**.
+
+   **Remember for the exam**
+   - Silent **p** at the start: *psychology, psychiatry, psychic, pseudo, psalm, pneumonia*.
+   - **-logy** = study of: *biology, sociology, theology*.
+   - Related words: *psychologist* (person), *psychological* (adjective).
 
 11. **Which one is correct?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
    (a) Tit for tat  
@@ -3369,7 +10472,23 @@
    **Ans: a**
 
    answer: a — Tit for tat  
-   explanation: The idiom is spelt "tit for tat", meaning a blow returned for a blow.
+   explanation: **Correct answer: (a) Tit for tat.** The idiom is written **tit for tat**. It means paying someone back with the same kind of action they did to you.
+
+   **Why it is right.** An *idiom* is a fixed group of words whose meaning is different from the meaning of each word alone. *Tit for tat* means "an equal return of harm" — if you hit me, I hit you back. Example: *The two countries closed each other's embassies in a tit-for-tat move.* The words are fixed: two short words **tit** and **tat**, both with the vowel **a/i** as shown; you cannot change them.
+
+   **Why the other options are wrong.**
+   - (b) *Tect for tat* — "tect" is not an English word.
+   - (c) *Teat for tet* — both words are changed.
+   - (d) *Tit for teet* — "teet" is not the second word of the idiom.
+
+   **Remember for the exam**
+
+   | Idiom | Meaning |
+   |---|---|
+   | tit for tat | an equal return of harm |
+   | an eye for an eye | punishment equal to the wrong done |
+   | measure for measure | equal return |
+   | to pay in the same coin | to treat someone as they treated you |
 
 12. **Find out the correct spelling.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) adolescence  
@@ -3378,7 +10497,18 @@
    (ঘ) adolescence
 
    answer: ক — adolescence  
-   explanation: The correct spelling is a-d-o-l-e-s-c-e-n-c-e (option ঘ prints the same word).
+   explanation: **Correct answer: (ক) adolescence.** It is spelt **a-d-o-l-e-s-c-e-n-c-e**, with **-sc-** in the middle. Note: option (ঘ) prints the very same word, so it is also correct; (ক) is kept as the key.
+
+   **Why it is right.** *Adolescence* is the period of life between childhood and adulthood — the teenage years. It comes from Latin *adolescere*, "to grow up". The **-sc-** comes from that Latin verb, and the ending is the noun ending **-ence**.
+
+   **Why the other options are wrong.**
+   - (খ) *adolessence* — uses **ss** instead of **sc**.
+   - (গ) *addoleseence* — double **d** and double **e** are both wrong.
+   - (ঘ) prints the same correct spelling as (ক), so it is a printing error in the question, not a different answer.
+
+   **Remember for the exam**
+   - Words with **-scence / -scent**: *adolescence, adolescent, convalescence, fluorescence, luminescence, reminiscence, obsolescence*.
+   - *adolescent* = a teenager (noun) or teenage (adjective).
 
 13. **Which spell is correct word (s)?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Encyclopedia Britannica  
@@ -3387,7 +10517,19 @@
    (ঘ) Enciclopedia Britannica
 
    answer: ক — Encyclopedia Britannica  
-   explanation: The spelling is encyclopedia (or encyclopaedia) with a c, not an s (option খ prints the same).
+   explanation: **Correct answer: (ক) Encyclopedia Britannica.** The first word is spelt **encyclopedia**, starting **ency-** with a **y**, and the second is **Britannica** with **one t, double n**. Note: option (খ) prints the same text, so it is also correct.
+
+   **Why it is right.** An *encyclopedia* is a book or set of books with information on many subjects. It comes from Greek *enkyklios paideia*, "general education". The official name of the famous British work is **Encyclopædia Britannica** (with the joined letters æ); without the special letter it is written *Encyclopedia Britannica* or *Encyclopaedia Britannica*. In all forms the start is **ency-** with a **y**, never **enci-**.
+
+   **Why the other options are wrong.**
+   - (খ) — the same spelling as (ক); a printing error in the question.
+   - (গ) *Enciclopadia* — **i** instead of **y**, and **-padia** instead of **-pedia**.
+   - (ঘ) *Enciclopedia* — **i** instead of **y**.
+
+   **Remember for the exam**
+   - *encyclopedia* (American) = *encyclopaedia* (British); both are correct.
+   - *Britannica*: one **t**, double **n** — like *Britannia*, but *Britain* has one **n**.
+   - Plural: *encyclopedias*.
 
 14. **Which word is spelt correctly?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) concensus  
@@ -3396,7 +10538,24 @@
    d) posession
 
    answer: b — hierarchy  
-   explanation: Hierarchy is correct; the others should be consensus, medieval and possession.
+   explanation: **Correct answer: b) hierarchy.** *Hierarchy* is spelt correctly. The other three should be *consensus*, *medieval* and *possession*.
+
+   **Why it is right.** A *hierarchy* is a system where people or things are arranged in levels, one above another — like ranks in an office. It comes from Greek *hierarkhia*, "rule of a high priest". It is spelt **hier + archy**, and **-archy** means "rule", as in *monarchy*.
+
+   **Why the other options are wrong.**
+   - a) *concensus* — correct is **consensus** (general agreement). It comes from *consent*, so it has **s**, not **c**: *con-sen-sus*.
+   - c) *madieval* — correct is **medieval** (of the Middle Ages), from Latin *medius*, "middle".
+   - d) *posession* — correct is **possession**; it has **double s twice**: *po-ss-e-ss-ion*.
+
+   **Remember for the exam**
+
+   | Correct | Common mistake |
+   |---|---|
+   | consensus | concensus |
+   | medieval | mediaeval (old British form), madieval (wrong) |
+   | possession | posession, possesion |
+   | hierarchy | heirarchy |
+   | monarchy, anarchy | -archy = rule |
 
 15. **Which of the following has the similar sound of the word “won”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. own  
@@ -3405,7 +10564,25 @@
    d. un
 
    answer: b — one  
-   explanation: "Won" and "one" are homophones, both pronounced /wʌn/.
+   explanation: **Correct answer: b. one.** *Won* (past tense of *win*) and *one* (the number 1) are **homophones** — both are said **/wʌn/**, the same as the word "wun".
+
+   **Why it is right.** *Homophones* are words that sound the same but have different spellings and meanings. *Won* and *one* are a classic pair: *She won one prize.* In standard British and American speech both words are pronounced **/wʌn/**.
+
+   **Why the other options are wrong.**
+   - a. *own* — said **/oʊn/** (rhymes with *phone*), not like *won*.
+   - c. *on* — said **/ɒn/** or **/ɑːn/**; the vowel is different and there is no **w** sound.
+   - d. *un* — only a prefix (*undo, unhappy*), not a word with the **w** sound.
+
+   **Remember for the exam**
+
+   | Homophone pair | Meanings |
+   |---|---|
+   | won / one | past of win / number 1 |
+   | son / sun | male child / star |
+   | right / write | correct / put words on paper |
+   | piece / peace | a part / calm |
+   | hole / whole | a gap / complete |
+   | knew / new | past of know / not old |
 
 16. **Choose the correct spelling.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. Onomatopoeia  
@@ -3414,7 +10591,18 @@
    d. Anomatopoeia
 
    answer: a — Onomatopoeia  
-   explanation: The true spelling is "onomatopoeia".
+   explanation: **Correct answer: a. Onomatopoeia.** It is spelt **o-n-o-m-a-t-o-p-o-e-i-a**.
+
+   **Why it is right.** *Onomatopoeia* is a figure of speech: a word that copies the sound it names, such as *buzz*, *hiss*, *bang* or *cuckoo*. The word comes from Greek *onoma*, "name", + *poiein*, "to make" — so it literally means "name-making". Break it into parts to spell it: **ono + mato + poeia**. The ending **-poeia** is the same Greek root you see in *poem* and *poet*.
+
+   **Why the other options are wrong.**
+   - b. *Onamatopoeia* — **a** instead of the second **o**.
+   - c. *Onamotopoeia* — the vowels **a** and **o** are swapped.
+   - d. *Anomatopoeia* — starts with **A** instead of **O**.
+
+   **Remember for the exam**
+   - Examples of onomatopoeia: *buzz, hiss, splash, tick-tock, sizzle, moo, crackle*.
+   - Other figures of speech often asked: *simile* (uses "like/as"), *metaphor* (direct comparison), *personification* (human qualities to things), *alliteration* (same first sound repeated), *hyperbole* (exaggeration).
 
 17. **Choose the correct spelling-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) Ascertain  
@@ -3423,7 +10611,17 @@
    d) Asartain
 
    answer: a — Ascertain  
-   explanation: Ascertain is spelt a-s-c-e-r-t-a-i-n (options b and c print the same word).
+   explanation: **Correct answer: a) Ascertain.** It is spelt **a-s-c-e-r-t-a-i-n**: **as + certain**. Note: options b and c print the same word, so they are also correct; only d is wrong.
+
+   **Why it is right.** To *ascertain* means to find out something for sure — to make it *certain*. The easiest way to remember it is that the word **contains "certain"**: **as + certain**. Example: *The police tried to ascertain the cause of the fire.* It is said "as-er-TAIN", so the **c** is easy to forget.
+
+   **Why the other options are wrong.**
+   - b) and c) — the same spelling as a); a printing error in the question.
+   - d) *Asartain* — the **c** is missing and **-cer-** has become **-ar-**.
+
+   **Remember for the exam**
+   - *ascertain* = find out for certain; synonyms: *determine, verify, establish*.
+   - Other words built on **certain**: *certainty, uncertain, certify, certificate*.
 
 18. **The correct spelling is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 921], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
    (a) Innagurate  
@@ -3432,7 +10630,19 @@
    (d) Inagurate
 
    answer: b — Inaugurate  
-   explanation: The word is spelt i-n-a-u-g-u-r-a-t-e, with "au" after the single n.
+   explanation: **Correct answer: (b) Inaugurate.** It is spelt **i-n-a-u-g-u-r-a-t-e**: one **n**, then **au**, then **gu**.
+
+   **Why it is right.** To *inaugurate* means to formally open or start something, or to bring a leader into office with a ceremony. Example: *The minister inaugurated the new bridge.* The word comes from Latin *inaugurare*, "to take omens from birds" before starting something important. Its root is **augur** (a priest who read signs), so the word is **in + augur + ate**.
+
+   **Why the other options are wrong.**
+   - (a) *Innagurate* — double **n**, and the **u** after **a** is missing.
+   - (c) *Inagorate* — no **u** after **a**, and **o** instead of **u**.
+   - (d) *Inagurate* — the **u** after **a** is missing.
+
+   **Remember for the exam**
+   - *inaugurate* (verb) → *inauguration* (noun) → *inaugural* (adjective, e.g. *inaugural speech*).
+   - Root **augur**: *augury* (an omen), *augur well* (be a good sign).
+   - Related word: *August* (from *augustus*, "majestic").
 
 19. **Find the correctly spelt word.** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Abeyence  
@@ -3441,7 +10651,19 @@
    D. Abeyance
 
    answer: D — Abeyance  
-   explanation: Abeyance, meaning temporary suspension, is spelt a-b-e-y-a-n-c-e.
+   explanation: **Correct answer: D. Abeyance.** It is spelt **a-b-e-y-a-n-c-e**, with the ending **-ance**.
+
+   **Why it is right.** *Abeyance* means a state of temporary stop or suspension. Something "in abeyance" is put aside for now and may be used again later. Example: *The plan was held in abeyance until the funds arrived.* The word comes from old French *abeiance*, "waiting with open mouth, expectation". The noun ending is **-ance**, not **-ence**.
+
+   **Why the other options are wrong.**
+   - A. *Abeyence* — ending **-ence** is wrong.
+   - B. *Abayance* — **a** instead of **e** after **b**.
+   - C. *Abeyence* — the same mistake as A (ending **-ence**).
+
+   **Remember for the exam**
+   - *in abeyance* = suspended for a time; synonyms: *suspension, dormancy, pause*.
+   - Other **-ance** words that are often misspelt: *maintenance, appearance, relevance, grievance, nuisance*.
+   - Other **-ence** words: *existence, independence, persistence, occurrence*.
 
 20. **Which of the following is correct spelt?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (a) Maintenance  
@@ -3450,7 +10672,24 @@
    (d) maintaince
 
    answer: a — Maintenance  
-   explanation: The noun of "maintain" drops the i and is spelt maintenance.
+   explanation: **Correct answer: (a) Maintenance.** It is spelt **m-a-i-n-t-e-n-a-n-c-e**: **main + ten + ance**.
+
+   **Why it is right.** *Maintenance* means keeping something in good condition, or money paid to support someone. It is the noun of the verb *maintain*, but the spelling changes: the **ai** of *-tain* becomes **e**, giving **-ten-**. Then comes the ending **-ance**. A simple way to remember: **main-TEN-ance**.
+
+   **Why the other options are wrong.**
+   - (b) *maintainence* — keeps *maintain* whole and adds **-ence**; dictionaries list this as a misspelling.
+   - (c) *maintinance* — **i** instead of **e** in **-ten-**.
+   - (d) *maintaince* — the middle part **-en-** is missing.
+
+   **Remember for the exam**
+
+   | Verb | Noun |
+   |---|---|
+   | maintain | maintenance |
+   | sustain | sustenance |
+   | retain | retention |
+   | abstain | abstinence / abstention |
+   | pronounce | pronunciation |
 
 21. **Which one is the correct spelling?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (a) desiase  
@@ -3459,7 +10698,19 @@
    (d) disese
 
    answer: b — disease  
-   explanation: Disease is dis + ease.
+   explanation: **Correct answer: (b) disease.** It is spelt **d-i-s-e-a-s-e**: **dis + ease**.
+
+   **Why it is right.** A *disease* is an illness of the body or mind. The word was formed from **dis-** ("not, lack of") + **ease** (comfort). So a disease is literally a "lack of ease". If you remember **dis + ease**, the spelling is easy.
+
+   **Why the other options are wrong.**
+   - (a) *desiase* — **de-** instead of **di-**, and **ia** instead of **ea**.
+   - (c) *desease* — **de-** instead of **dis-**; dictionaries mark it as an obsolete form or a misspelling.
+   - (d) *disese* — the **a** in **ease** is missing.
+
+   **Remember for the exam**
+   - Prefix **dis-** = not / opposite: *disease, disagree, dislike, disappear, dishonest*.
+   - *disappear* = **dis + appear** (one s, double p); *dissatisfy* = **dis + satisfy** (double s).
+   - *misspell* = **mis + spell** (double s).
 
 22. **Find the correctly spelt word-** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
    (a) Sacrlegeous  
@@ -3468,7 +10719,19 @@
    (d) Sacreligious
 
    answer: c — Sacrilegious  
-   explanation: The correct spelling is **Sacrilegious** (disrespectful towards something sacred). It comes from *sacrilege* (sacri + lege), so it is spelt *sacri-legious* - not *sacre-ligious*, even though people often mix it up with the word "religious".
+   explanation: **Correct answer: (c) Sacrilegious.** It is spelt **s-a-c-r-i-l-e-g-i-o-u-s**: **sacri + legious**.
+
+   **Why it is right.** *Sacrilegious* means treating something holy or sacred with great disrespect. It is the adjective of **sacrilege** (the act of disrespecting something sacred). It comes from Latin *sacer*, "sacred", + *legere*, "to steal" — first meaning "stealing sacred things". So it has **no link to the word "religious"**, even though it sounds like it. Keep the order of *sacrilege*: **i** after **sacr**, then **le**.
+
+   **Why the other options are wrong.**
+   - (a) *Sacrlegeous* — the **i** after **sacr** is missing, and **-geous** is wrong.
+   - (b) *Sacriligious* — **i** instead of **e** in **-leg-**.
+   - (d) *Sacreligious* — mixes it with "religious"; dictionaries list it as a misspelling.
+
+   **Remember for the exam**
+   - *sacrilege* (noun) → *sacrilegious* (adjective).
+   - Root **sacr / sanct** = holy: *sacred, sacrament, sacrifice, sanctuary, sanctity*.
+   - Opposite idea: *pious, reverent, devout*.
 
 23. **Identify the correct spelling.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) Voluptous  
@@ -3477,4 +10740,15 @@
    (d) Voluptuous
 
    answer: d — Voluptuous  
-   explanation: The correct spelling is **voluptuous** (vo-lup-tu-ous), meaning full and attractive in shape or giving sensual pleasure. Note the "u" before "-ous".
+   explanation: **Correct answer: (d) Voluptuous.** It is spelt **v-o-l-u-p-t-u-o-u-s**: **vo-lup-tu-ous**, with a **u** before **-ous**.
+
+   **Why it is right.** *Voluptuous* describes something that gives rich pleasure to the senses, or a woman with a full, curvy figure. It comes from Latin *voluptas*, "pleasure". Say it in four parts — **vo-lup-tu-ous** — and write each part; the **tu** in the third part is the one people drop.
+
+   **Why the other options are wrong.**
+   - (a) *Voluptous* — the **u** before **-ous** is missing.
+   - (b) *Volaptuos* — **a** instead of **u**, and **-uos** instead of **-uous**.
+   - (c) *Voleptious* — **e** instead of **u**, and **-ious** instead of **-uous**.
+
+   **Remember for the exam**
+   - Other **-uous** words: *continuous, strenuous, sumptuous, virtuous, tempestuous, conspicuous, ambiguous*.
+   - *sumptuous* (very rich, costly) is often confused with *voluptuous* — both end **-tuous**.
