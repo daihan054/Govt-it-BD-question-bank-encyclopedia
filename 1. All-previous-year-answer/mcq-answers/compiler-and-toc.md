@@ -17,7 +17,11 @@
     ঘ) C++
 
    answer: গ — SQL  
-   explanation: **Correct answer: (গ) SQL.** Standard SQL is a *declarative query language*: you describe **what** data you want, and the database decides **how** to get it. Classic SQL is not *Turing-complete*, so it is the "non-Turing machine type" language here.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) SQL.** Standard SQL is a *declarative query language*: you describe **what** data you want, and the database decides **how** to get it. Classic SQL is not *Turing-complete*, so it is the "non-Turing machine type" language here.
 
    A language is **Turing-complete** when it can compute anything a Turing machine can compute. In practice this needs three things: storing data in variables, making decisions (`if`), and looping without a fixed limit (`while` or recursion). Python, Java and C++ have all three, so they are Turing-complete *general-purpose* languages.
 
@@ -43,6 +47,8 @@
    - Machine power order: Finite Automata < Pushdown Automata < Turing Machine.
    - PL/SQL and T-SQL add loops to SQL, so they are Turing-complete.
 
+   </details>
+
 2. **Which of the following matches <variable> defined below in BNF?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 871]*
    ```
    <number> ::= 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
@@ -57,7 +63,11 @@
    (d) F5_3
 
    answer: d — F5_3  
-   explanation: **Correct answer: (d) F5_3.** By the BNF rules, a `<variable>` must **start with a letter (A–F)**. After that it may contain letters, digits or `_`. Only `F5_3` follows this.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) F5_3.** By the BNF rules, a `<variable>` must **start with a letter (A–F)**. After that it may contain letters, digits or `_`. Only `F5_3` follows this.
 
    **BNF** (Backus–Naur Form) is a way to write grammar rules. `::=` means "is defined as" and `|` means "or". Read the rules one by one:
 
@@ -86,6 +96,8 @@
    - This is the usual rule for identifiers in C/Java too: start with a letter (or `_` in C), then letters, digits or `_`.
    - BNF describes **context-free grammars**, which are used in the syntax analysis phase of a compiler.
 
+   </details>
+
 3. **Number of steps required to get 'aab' from A→ aA|a|b—** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)]*  
    (a) 4  
    (b) 3  
@@ -93,7 +105,11 @@
    (d) 1
 
    answer: b — 3  
-   explanation: **Correct answer: (b) 3.** The derivation is A ⇒ aA ⇒ aaA ⇒ aab, which uses three production rules, so it takes 3 steps.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 3.** The derivation is A ⇒ aA ⇒ aaA ⇒ aab, which uses three production rules, so it takes 3 steps.
 
    A **derivation** starts from the start symbol (here `A`) and replaces a non-terminal using one production rule at a time. Each replacement is **one step**. The grammar `A → aA | a | b` means `A` can be replaced by `aA`, by `a`, or by `b`.
 
@@ -118,6 +134,8 @@
    - A grammar is **ambiguous** if one string has two different parse trees (or two leftmost derivations).
    - `A → aA | a | b` is a **right-linear grammar** (non-terminal at the right end), so its language is **regular**: a*(a + b), i.e. some `a`s ending in `a` or `b`.
 
+   </details>
+
 4. **Which of the operation is eligible in Push Down Automate?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)]*  
    (a) Delete  
    (b) Pushod  
@@ -125,7 +143,11 @@
    (d) None of these
 
    answer: b — Pushod  
-   explanation: **Correct answer: (b) Pushod — a misprint of "Push".** A pushdown automaton stores symbols on a stack, and the only stack operations are **push** and **pop**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Pushod — a misprint of "Push".** A pushdown automaton stores symbols on a stack, and the only stack operations are **push** and **pop**.
 
    A **Pushdown Automaton (PDA)** is a finite automaton plus a **stack**. A stack is a Last-In-First-Out (LIFO) memory: you can only work at its top. So a PDA has just two stack operations:
 
@@ -151,6 +173,8 @@
    - Non-deterministic PDA is **more powerful** than deterministic PDA (unlike DFA = NFA).
    - Classic PDA languages: aⁿbⁿ, balanced parentheses, palindromes (wwᴿ). aⁿbⁿcⁿ needs more than a PDA.
 
+   </details>
+
 5. **Complement of a regular set is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893]*  
    (a) CFG  
    (b) regular  
@@ -158,7 +182,11 @@
    (d) None of these
 
    answer: b — regular  
-   explanation: **Correct answer: (b) regular.** Regular languages are *closed under complement*: if L is regular, then its complement (all strings over the alphabet that are **not** in L) is also regular.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) regular.** Regular languages are *closed under complement*: if L is regular, then its complement (all strings over the alphabet that are **not** in L) is also regular.
 
    A class of languages is **closed** under an operation when applying that operation to its languages always gives a language of the same class.
 
@@ -187,6 +215,8 @@
 
    - Deterministic CFLs **are** closed under complement, but general CFLs are not.
 
+   </details>
+
 6. **How many derivation steps are required to get 'aab' from the grammar A → aA | a | b?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 894]*  
    (a) 4  
    (b) 3  
@@ -194,7 +224,11 @@
    (d) 1
 
    answer: b — 3  
-   explanation: **Correct answer: (b) 3.** The derivation is A ⇒ aA ⇒ aaA ⇒ aab, which uses three production rules, so it takes 3 steps.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 3.** The derivation is A ⇒ aA ⇒ aaA ⇒ aab, which uses three production rules, so it takes 3 steps.
 
    A **derivation** starts from the start symbol (here `A`) and replaces a non-terminal using one production rule at a time. Each replacement is **one step**. The grammar `A → aA | a | b` means `A` can be replaced by `aA`, by `a`, or by `b`.
 
@@ -219,6 +253,8 @@
    - A grammar is **ambiguous** if one string has two different parse trees (or two leftmost derivations).
    - `A → aA | a | b` is a **right-linear grammar** (non-terminal at the right end), so its language is **regular**: a*(a + b), i.e. some `a`s ending in `a` or `b`.
 
+   </details>
+
 7. **Which of the following operations is eligible in a Push Down Automaton?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 908]*  
    (a) Delete  
    (b) Push  
@@ -226,7 +262,11 @@
    (d) None of these
 
    answer: b — Push  
-   explanation: **Correct answer: (b) Push.** A pushdown automaton stores symbols on a stack, and the only stack operations are **push** and **pop**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Push.** A pushdown automaton stores symbols on a stack, and the only stack operations are **push** and **pop**.
 
    A **Pushdown Automaton (PDA)** is a finite automaton plus a **stack**. A stack is a Last-In-First-Out (LIFO) memory: you can only work at its top. So a PDA has just two stack operations:
 
@@ -252,6 +292,8 @@
    - Non-deterministic PDA is **more powerful** than deterministic PDA (unlike DFA = NFA).
    - Classic PDA languages: aⁿbⁿ, balanced parentheses, palindromes (wwᴿ). aⁿbⁿcⁿ needs more than a PDA.
 
+   </details>
+
 8. **Which of the following is the regular expression to represent all the binary strings with odd number of 1's?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 945]*  
    a. 0*(10*1)*11  
    b. 0*(10*1)*10*  
@@ -259,7 +301,11 @@
    d. (0*10*)*1(0*10*)*
 
    answer: c — (0*10*1)*0*10*  
-   explanation: **Correct answer: (c) (0\*10\*1)\*0\*10\*.** Each block `0*10*1` adds exactly **two** 1s, and the final `0*10*` adds exactly **one** more 1. So every string has 2k + 1 ones (an odd number), and zeros can appear anywhere.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) (0\*10\*1)\*0\*10\*.** Each block `0*10*1` adds exactly **two** 1s, and the final `0*10*` adds exactly **one** more 1. So every string has 2k + 1 ones (an odd number), and zeros can appear anywhere.
 
    How to read it:
 
@@ -282,6 +328,8 @@
    - The DFA for "odd 1s" needs only **2 states** (even-so-far, odd-so-far); the accepting state is "odd".
    - Quick test trick: try small strings like `1`, `01`, `10`, `11`, `1101` against each option.
 
+   </details>
+
 9. **Which of the following regular expressions represents the set of all the binary strings with an odd number of 1's?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
    a. 0*+(10*1) *10*  
    b. (0*+(10*1) *)10*n  
@@ -289,7 +337,11 @@
    d. (0*+10) *1*10*
 
    answer: a — 0*+(10*1) *10*  
-   explanation: **Correct answer: (a) 0\*+(10\*1)\*10\* — the intended key.** The options here are badly typeset, and strictly none of them is exactly the language. Option (a) is the one built on the right idea: pairs of 1s, then one extra 1.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 0\*+(10\*1)\*10\* — the intended key.** The options here are badly typeset, and strictly none of them is exactly the language. Option (a) is the one built on the right idea: pairs of 1s, then one extra 1.
 
    The idea behind any correct answer: an odd number of 1s means **some pairs of 1s, then one extra 1**. A correct expression is `(0 + 10*1)* 10*`:
 
@@ -317,6 +369,8 @@
    - `+` in a regular expression means **union (OR)**, not "one or more".
    - The DFA for parity of 1s has just 2 states.
 
+   </details>
+
 10. **Which one of the following regular expressions represents the set of all binary strings with an odd number of 1's?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 185 (ET: N/A)]*  
    a) ((0+1)*1(0+1)*1)*10*  
    b) (0*10*10*)*0*1  
@@ -324,7 +378,11 @@
    d) None
 
    answer: d — None  
-   explanation: **Correct answer: (d) None.** Each of (a), (b) and (c) either misses some strings with an odd number of 1s or accepts strings with an even number, so none of them is the exact language.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) None.** Each of (a), (b) and (c) either misses some strings with an odd number of 1s or accepts strings with an even number, so none of them is the exact language.
 
    This is the same trap that appeared in GATE CSE 2020: there, too, none of the printed regular expressions was exactly correct. A correct answer would be `0*(10*10*)*10*` — some pairs of 1s, then one extra 1, with zeros allowed anywhere.
 
@@ -346,6 +404,8 @@
    - Test trick: try the smallest odd strings `1`, `01`, `10` and a small even one like `11` on every option.
    - A DFA for "odd 1s" has 2 states; for "even 0s **and** odd 1s" it needs 4 states.
 
+   </details>
+
 11. **Which one of the following regular expressions represents the set of all binary strings with an even number of 0's?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 994]*  
    (a) ((0+1)*1(0+1)*1)*10*  
    (b) (0*10*10*)*0*1  
@@ -353,7 +413,11 @@
    (d) None
 
    answer: c — 1*+(1*01*0)*1*  
-   explanation: **Correct answer: (c) 1\*+(1\*01\*0)\*1\*.** Each block `1*01*0` contains exactly **two** 0s, and the trailing `1*` adds only 1s. So every string has an even number of 0s, and every such string can be produced.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 1\*+(1\*01\*0)\*1\*.** Each block `1*01*0` contains exactly **two** 0s, and the trailing `1*` adds only 1s. So every string has an even number of 0s, and every such string can be produced.
 
    How it works: take any string with an even number of 0s and cut it just after every second 0. Each piece looks like `1*01*0` (some 1s, a 0, some 1s, a 0). What is left at the end is only 1s, which `1*` covers. Example: `0110` = one block (`0`, `11`, `0`); `001` = block `00` + `1`. The extra `1* +` part only repeats strings with zero 0s, which `(1*01*0)*1*` already gives, so it changes nothing. A computer check of all strings up to length 10 confirms (c) is exact.
 
@@ -375,6 +439,8 @@
    - `+` in a regular expression means **union (OR)**.
    - A parity language like this has a 2-state DFA: one state for "even so far", one for "odd so far".
 
+   </details>
+
 12. **Pushdown Automata (PDA) is equivalent in power to:** *[49th Special BCS nipu bhai mcq 688], [49th Special BCS (Computer Science) nipu bhai mcq 840]*  
    (a) Regular expressions  
    (b) Context-free grammars  
@@ -382,7 +448,11 @@
    (d) Turing machines
 
    answer: b — Context-free grammars  
-   explanation: **Correct answer: (b) Context-free grammars.** A pushdown automaton (PDA) accepts exactly the **context-free languages**, and these are exactly the languages that context-free grammars (CFGs) generate. So PDA and CFG have the same power.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Context-free grammars.** A pushdown automaton (PDA) accepts exactly the **context-free languages**, and these are exactly the languages that context-free grammars (CFGs) generate. So PDA and CFG have the same power.
 
    A **PDA** is a finite automaton with an extra **stack** (Last-In-First-Out memory). The stack lets it count and match things, such as equal numbers of `a`s and `b`s in aⁿbⁿ, or balanced brackets. A **context-free grammar** has rules of the form `A → string`, with a single non-terminal on the left. Any CFG can be turned into a PDA, and any PDA into a CFG.
 
@@ -409,6 +479,8 @@
    - DFA = NFA in power, but non-deterministic PDA > deterministic PDA.
    - PDA with **two stacks** = Turing machine.
 
+   </details>
+
 13. **Which one is true for a DFA?** *[49th Special BCS (Computer Science) nipu bhai mcq 838]*  
    (a) DFA can have ε-transitions  
    (b) DFA accepts all context-free languages  
@@ -416,7 +488,11 @@
    (d) DFA can have multiple transitions for the same input from a state
 
    answer: c — DFA accepts regular languages  
-   explanation: **Correct answer: (c) DFA accepts regular languages.** A deterministic finite automaton (DFA) recognises exactly the class of **regular languages** — the same class described by regular expressions.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) DFA accepts regular languages.** A deterministic finite automaton (DFA) recognises exactly the class of **regular languages** — the same class described by regular expressions.
 
    A **DFA** is a machine with a finite number of states and no extra memory. It reads the input one symbol at a time. "Deterministic" means that from each state, for each input symbol, there is **exactly one** next state. There are no ε-transitions (moves that read no symbol). If the machine ends in an accepting (final) state, the string is accepted.
 
@@ -441,6 +517,8 @@
    - Every NFA can be converted to an equivalent DFA (subset construction).
    - Minimising a DFA gives the smallest DFA for the language.
 
+   </details>
+
 ## Compiler Design (3)
 
 1. **What output will be generated by the compiler after lexical and syntax analysis, respectively?** *[49th Special BCS (Computer Science) nipu bhai mcq 829]*  
@@ -450,7 +528,11 @@
    (d) Tokens and error messages
 
    answer: a — Tokens and a parse tree  
-   explanation: **Correct answer: (a) Tokens and a parse tree.** Lexical analysis turns the source code into **tokens**, and syntax analysis uses those tokens to build a **parse tree**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Tokens and a parse tree.** Lexical analysis turns the source code into **tokens**, and syntax analysis uses those tokens to build a **parse tree**.
 
    A compiler works in phases, and the output of one phase is the input of the next:
 
@@ -480,6 +562,8 @@
    - The **symbol table** is shared by all phases.
    - Lexical analysis uses finite automata (regular expressions); syntax analysis uses context-free grammars.
 
+   </details>
+
 2. **Which phase in the compiler design performs data type checking?** *[49th Special BCS (Computer Science) nipu bhai mcq 836], [nipu bhai mcq 619], [nipu bhai mcq 630]*  
    (a) Lexical analysis  
    (b) Syntax analysis  
@@ -487,7 +571,11 @@
    (d) Code generation
 
    answer: c — Semantic analysis  
-   explanation: **Correct answer: (c) Semantic analysis.** The semantic analysis phase checks the **meaning** of the program, and its main job is **type checking** — making sure data types are used correctly.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Semantic analysis.** The semantic analysis phase checks the **meaning** of the program, and its main job is **type checking** — making sure data types are used correctly.
 
    After the parser confirms the grammar is right, the program can still be meaningless. For example, `int a = "hello";` has correct grammar, but a string cannot be stored in an `int`. The semantic analyser catches this. It uses the parse tree and the *symbol table* (the compiler's table of names, types and scopes) to check:
 
@@ -513,6 +601,8 @@
    - Static type checking = done by the compiler; dynamic type checking = done at run time.
    - Semantic analysis produces an **annotated syntax tree** (tree + type information).
 
+   </details>
+
 3. **Which optimization technique is not used for eliminating redundant codes?** *[49th Special BCS (Computer Science) nipu bhai mcq 835]*  
    (a) Dead code elimination  
    (b) Partial redundancy elimination  
@@ -520,7 +610,11 @@
    (d) Constant folding
 
    answer: d — Constant folding  
-   explanation: **Correct answer: (d) Constant folding.** Constant folding works out constant expressions at compile time (e.g. `x = 2 * 5` becomes `x = 10`). It saves run-time work, but it does not remove **redundant** (repeated or useless) code.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Constant folding.** Constant folding works out constant expressions at compile time (e.g. `x = 2 * 5` becomes `x = 10`). It saves run-time work, but it does not remove **redundant** (repeated or useless) code.
 
    **Code optimization** is the compiler phase that makes the code faster or smaller without changing what it does. Some techniques target *redundancy* — code that does the same work twice, or work whose result is never used:
 
@@ -546,3 +640,5 @@
    | Strength reduction | Replaces costly ops by cheap ones, e.g. `x * 2` → `x << 1` |
    | Loop-invariant code motion | Moves unchanging calculations out of a loop |
    | Peephole optimization | Improves a small window of target instructions |
+
+   </details>
