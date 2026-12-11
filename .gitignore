@@ -18,3 +18,6 @@ scripts/resume-logs/
 
 # personal study copy of clouditbd.org's own exam content - not ours to republish
 clouditbd-extract/
+
+# EXAM app: study progress is tracked
+!EXAM/tracker/**/*.json
