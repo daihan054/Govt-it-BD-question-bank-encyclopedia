@@ -16,7 +16,11 @@
    D) MSE
 
    answer: C — F1-score  
-   explanation: **Correct answer: C) F1-score.** The F1-score is the harmonic mean of precision and recall, so it gives one number that is high only when both are high.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) F1-score.** The F1-score is the harmonic mean of precision and recall, so it gives one number that is high only when both are high.
 
    **Why it is right**
 
@@ -46,6 +50,8 @@
    | F1-score | harmonic mean of P and R | Imbalanced data |
    | MSE / RMSE / MAE | error averages | Regression |
 
+   </details>
+
 2. **Which model architecture is the foundation of modern large language models?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Decision Tree  
    B) CNN  
@@ -53,7 +59,11 @@
    D) K-means
 
    answer: C — Transformer  
-   explanation: **Correct answer: C) Transformer.** Almost every modern large language model (LLM), such as GPT, BERT, Gemini, Claude and LLaMA, is built on the Transformer architecture.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Transformer.** Almost every modern large language model (LLM), such as GPT, BERT, Gemini, Claude and LLaMA, is built on the Transformer architecture.
 
    **Why it is right**
 
@@ -78,6 +88,8 @@
    - **Positional encoding** tells the Transformer the order of the words, because attention by itself has no sense of order.
    - **Multi-head attention** runs several attention operations in parallel to catch different relationships.
 
+   </details>
+
 3. **Which decoding parameter generally controls the randomness of LLM output?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Epoch  
    B) Batch size  
@@ -85,7 +97,11 @@
    D) Learning rate
 
    answer: C — Temperature  
-   explanation: **Correct answer: C) Temperature.** Temperature is a decoding (sampling) setting that controls how random or predictable an LLM's output is.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Temperature.** Temperature is a decoding (sampling) setting that controls how random or predictable an LLM's output is.
 
    **Why it is right**
 
@@ -112,6 +128,8 @@
    | Max tokens | Limits the length of the output |
    | Greedy decoding | Always pick the single most likely token (like temperature near 0) |
 
+   </details>
+
 4. **What is a major security risk when using LLMs with external tools?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Data normalization  
    B) Model quantization  
@@ -119,7 +137,11 @@
    D) Tokenization
 
    answer: C — Prompt injection  
-   explanation: **Correct answer: C) Prompt injection.** When an LLM can call tools (send email, run code, browse the web), hidden instructions placed in its input can trick it into doing something the user never asked for.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Prompt injection.** When an LLM can call tools (send email, run code, browse the web), hidden instructions placed in its input can trick it into doing something the user never asked for.
 
    **Why it is right**
 
@@ -143,6 +165,8 @@
    - **Data poisoning**: corrupting the training data.
    - **Sensitive information disclosure**: the model leaks private data.
 
+   </details>
+
 5. **Supervised learning means training a model on:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
    (a) Unlabelled data to find clusters  
    (b) Rewards only, with no examples  
@@ -150,7 +174,11 @@
    (d) Data with no target at all
 
    answer: c — Labelled input-output examples  
-   explanation: **Correct answer: (c) Labelled input-output examples.** In supervised learning, every training example comes with the correct answer (the *label*), and the model learns to map inputs to those answers.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Labelled input-output examples.** In supervised learning, every training example comes with the correct answer (the *label*), and the model learns to map inputs to those answers.
 
    **Why it is right**
 
@@ -176,6 +204,8 @@
    | Semi-supervised | Few labels + many unlabelled | Label propagation |
    | Reinforcement | Rewards / penalties | Q-learning, SARSA, Deep Q-Network |
 
+   </details>
+
 6. **In the Model Context Protocol, resources, and prompts to an AI the component that exposes tools, application is the:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
    (a) MCP server  
    (b) Vector database  
@@ -183,7 +213,11 @@
    (d) Reranker
 
    answer: a — MCP server  
-   explanation: **Correct answer: (a) MCP server.** In the Model Context Protocol (MCP), the **server** is the component that exposes tools, resources and prompts to an AI application.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) MCP server.** In the Model Context Protocol (MCP), the **server** is the component that exposes tools, resources and prompts to an AI application.
 
    **Why it is right**
 
@@ -210,6 +244,8 @@
    - Common transports: **stdio** (local server) and **HTTP** (remote server).
    - **RAG** (Retrieval-Augmented Generation) = retrieve relevant documents first, then let the LLM answer using them.
 
+   </details>
+
 7. **The cosine similarity between vectors (1, 2, 2) and (2, 1, 2) is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
    (a) 8/9  
    (b) 2/3  
@@ -217,7 +253,11 @@
    (d) 1
 
    answer: a — 8/9  
-   explanation: **Correct answer: (a) 8/9.** Cosine similarity is the dot product divided by the product of the two vector lengths, and here that gives 8/9.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 8/9.** Cosine similarity is the dot product divided by the product of the two vector lengths, and here that gives 8/9.
 
    **Why it is right**
 
@@ -251,6 +291,8 @@
    - Cosine similarity ignores vector **length** and looks only at **direction**, so it is the usual measure for comparing text embeddings in search and RAG.
    - Cosine distance = 1 − cosine similarity.
 
+   </details>
+
 8. **In an LLM, a token is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
    (a) A password for API access  
    (b) A unit of text the model processes  
@@ -258,7 +300,11 @@
    (d) A GPU instruction
 
    answer: b — A unit of text the model processes  
-   explanation: **Correct answer: (b) A unit of text the model processes.** An LLM does not read whole sentences or even whole words; it reads small pieces of text called *tokens*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) A unit of text the model processes.** An LLM does not read whole sentences or even whole words; it reads small pieces of text called *tokens*.
 
    **Why it is right**
 
@@ -279,6 +325,8 @@
    - **Embedding**: the number vector that represents each token inside the model.
    - Common tokenizers: **BPE** (GPT family), **WordPiece** (BERT), **SentencePiece** (T5, LLaMA).
 
+   </details>
+
 9. **ChatGPT-এর তৈরീകারক প্রতিষ্ঠান কোনটি?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Google  
     খ) Microsoft  
@@ -286,7 +334,11 @@
     ঘ) Meta
 
    answer: গ — Open AI  
-   explanation: **Correct answer: Open AI (the third option).** ChatGPT was developed by OpenAI, an American artificial intelligence research company, and was released on 30 November 2022.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: Open AI (the third option).** ChatGPT was developed by OpenAI, an American artificial intelligence research company, and was released on 30 November 2022.
 
    **Why it is right**
 
@@ -312,6 +364,8 @@
 
    - OpenAI was founded in 2015; Sam Altman is its CEO.
 
+   </details>
+
 10. **If a machine learning model shows 56% and 48% training and test accuracies respectively, it has:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Low bias and low variance  
     খ) High bias and high variance  
@@ -319,7 +373,11 @@
     ঘ) High bias and low variance
 
    answer: ঘ — High bias and low variance  
-   explanation: **Correct answer: High bias and low variance (the fourth option).** Both accuracies are low, so the model is *underfitting*, which is the classic sign of high bias; the small gap between training and test accuracy points to low variance.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: High bias and low variance (the fourth option).** Both accuracies are low, so the model is *underfitting*, which is the classic sign of high bias; the small gap between training and test accuracy points to low variance.
 
    **Why it is right**
 
@@ -345,6 +403,8 @@
    | High | Much lower | High variance (overfitting) | More data, regularization, dropout, simpler model |
    | High | High | Good fit | — |
 
+   </details>
+
 11. **Which one is an example of ensemble machine learning model?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Ada Boost  
     খ) SVM  
@@ -352,7 +412,11 @@
     ঘ) Logistic Regression
 
    answer: ক — Ada Boost  
-   explanation: **Correct answer: Ada Boost (the first option).** AdaBoost is an ensemble model: it combines many weak learners into one strong learner.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: Ada Boost (the first option).** AdaBoost is an ensemble model: it combines many weak learners into one strong learner.
 
    **Why it is right**
 
@@ -378,6 +442,8 @@
 
    - Bagging mainly reduces **variance**; boosting mainly reduces **bias**.
 
+   </details>
+
 12. **Which one is an example of deep-learning model?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) SVM  
     খ) Naive Bayes  
@@ -385,7 +451,11 @@
     ঘ) CNN
 
    answer: ঘ — CNN  
-   explanation: **Correct answer: CNN (the fourth option).** A Convolutional Neural Network is a deep-learning model: it has many layers that learn features from raw data by themselves.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: CNN (the fourth option).** A Convolutional Neural Network is a deep-learning model: it has many layers that learn features from raw data by themselves.
 
    **Why it is right**
 
@@ -416,6 +486,8 @@
 
    - Famous CNNs: LeNet, AlexNet, VGG, ResNet.
 
+   </details>
+
 13. **Which one is a hyperparameter of linear regression?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Learning rate  
     খ) Alpha(\alpha)  
@@ -423,7 +495,11 @@
     ঘ) L1/L2 regularization
 
    answer: ক — Learning rate  
-   explanation: **Correct answer: Learning rate (the first option).** When linear regression is trained with gradient descent, the learning rate is the hyperparameter that sets the size of each weight update.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: Learning rate (the first option).** When linear regression is trained with gradient descent, the learning rate is the hyperparameter that sets the size of each weight update.
 
    **Why it is right**
 
@@ -450,6 +526,8 @@
    | Decision Tree | max depth, min samples per split |
    | Neural network | learning rate, layers, neurons, batch size, epochs |
 
+   </details>
+
 14. **Which one is an unsupervised learning model?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) SVM  
     খ) KNN  
@@ -457,7 +535,11 @@
     ঘ) K-means clustering
 
    answer: ঘ — K-means clustering  
-   explanation: **Correct answer: K-means clustering (the fourth option).** K-means is an unsupervised learning algorithm: it groups unlabelled data into K clusters by similarity.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: K-means clustering (the fourth option).** K-means is an unsupervised learning algorithm: it groups unlabelled data into K clusters by similarity.
 
    **Why it is right**
 
@@ -490,6 +572,8 @@
    - Other unsupervised methods: Hierarchical clustering, DBSCAN, PCA (dimensionality reduction), Apriori (association rules).
    - The **elbow method** is used to choose K in K-means.
 
+   </details>
+
 15. **Which one is a dummy classifier?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Linear Regression  
     খ) KNN  
@@ -497,7 +581,11 @@
     ঘ) Zero-R
 
    answer: ঘ — Zero-R  
-   explanation: **Correct answer: Zero-R (the fourth option).** Zero-R is the simplest "dummy" classifier: it ignores every input feature and always predicts the most common class.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: Zero-R (the fourth option).** Zero-R is the simplest "dummy" classifier: it ignores every input feature and always predicts the most common class.
 
    **Why it is right**
 
@@ -519,6 +607,8 @@
    - **One-R** (One Rule): picks the single best feature and makes one rule from it; slightly smarter baseline.
    - For regression, the matching baseline predicts the **mean** of the target.
 
+   </details>
+
 16. **Which of the following is a type of artificial intelligence agent?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 795], [nipu bhai mcq 692], [nipu bhai mcq 698]*  
    (a) Learning AI Agent  
    (b) Simple Reflex AI Agent  
@@ -526,7 +616,11 @@
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** Simple reflex, goal-based and learning agents are all standard types of AI agent.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** Simple reflex, goal-based and learning agents are all standard types of AI agent.
 
    **Why it is right**
 
@@ -551,6 +645,8 @@
    - **PEAS** describes an agent's task: Performance measure, Environment, Actuators, Sensors.
    - A thermostat is a classic simple reflex agent.
 
+   </details>
+
 17. **What is the form of Fuzzy logic?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 796], [nipu bhai mcq 703]*  
    (a) Two-valued logic  
    (b) Crisp set logic  
@@ -558,7 +654,11 @@
    (d) Binary set logic
 
    answer: c — Many-valued logic  
-   explanation: **Correct answer: (c) Many-valued logic.** Fuzzy logic is a form of many-valued logic in which a statement's truth value can be any real number between 0 and 1.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Many-valued logic.** Fuzzy logic is a form of many-valued logic in which a statement's truth value can be any real number between 0 and 1.
 
    **Why it is right**
 
@@ -583,6 +683,8 @@
    - Steps of a fuzzy system: **Fuzzification → Rule evaluation (inference) → Defuzzification**.
    - Fuzzy truth values are not probabilities: 0.7 "hot" means "partly hot", not "70% chance of being hot".
 
+   </details>
+
 18. **Which algorithm is commonly used for classification?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 786]*  
    (a) K-means  
    (b) Decision tree  
@@ -590,7 +692,11 @@
    (d) Apriori
 
    answer: b — Decision tree  
-   explanation: **Correct answer: (b) Decision tree.** A decision tree is a supervised learning algorithm that is very commonly used to classify data into predefined classes.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Decision tree.** A decision tree is a supervised learning algorithm that is very commonly used to classify data into predefined classes.
 
    **Why it is right**
 
@@ -614,6 +720,8 @@
 
    - Decision tree algorithms: **ID3** (information gain), **C4.5** (gain ratio), **CART** (Gini index).
 
+   </details>
+
 19. **Which authorization framework is most commonly used in the hidden layers of decentralized networks?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 803]*  
    (a) Sigmoid  
    (b) Tech  
@@ -621,7 +729,11 @@
    (d) Softmax
 
    answer: c — ReLU  
-   explanation: **Correct answer: (c) ReLU.** The question is garbled; it means "Which *activation function* is most commonly used in the hidden layers of *neural* networks?" The answer is ReLU (Rectified Linear Unit).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) ReLU.** The question is garbled; it means "Which *activation function* is most commonly used in the hidden layers of *neural* networks?" The answer is ReLU (Rectified Linear Unit).
 
    **Why it is right**
 
@@ -652,6 +764,8 @@
    | Leaky ReLU | (-∞, ∞) | Fixes "dying ReLU" |
    | Softmax | (0, 1), sums to 1 | Multi-class output layer |
 
+   </details>
+
 20. **Which Algorithm used in Artificial neural network?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
    (a) Dijkstra Algorithm  
    (b) Backpropagation Algorithm  
@@ -659,7 +773,11 @@
    (d) Prim's Algorithm
 
    answer: b — Backpropagation Algorithm  
-   explanation: **Correct answer: (b) Backpropagation Algorithm.** Backpropagation is the algorithm used to train artificial neural networks: it sends the output error backwards and adjusts every weight to reduce that error.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Backpropagation Algorithm.** Backpropagation is the algorithm used to train artificial neural networks: it sends the output error backwards and adjusts every weight to reduce that error.
 
    **Why it is right**
 
@@ -692,6 +810,8 @@
    - **Vanishing gradient**: gradients shrink as they go back through many layers (worse with sigmoid/tanh); ReLU helps.
    - For RNNs, the version is called **Backpropagation Through Time (BPTT)**.
 
+   </details>
+
 21. **What is the Purpose of a Neural Network in AI?** *[Senior Officer (IT) 2026 nipu bhai mcq 688], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*  
    (a) To store files permanently in a computer  
    (b) To enable machines to learn patterns and make decisions from data  
@@ -699,7 +819,11 @@
    (d) To create computer networks only
 
    answer: b — To enable machines to learn patterns and make decisions from data  
-   explanation: **Correct answer: (b) To enable machines to learn patterns and make decisions from data.** A neural network is the learning part of many AI systems: it finds patterns in data and uses them to classify, predict or decide.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) To enable machines to learn patterns and make decisions from data.** A neural network is the learning part of many AI systems: it finds patterns in data and uses them to classify, predict or decide.
 
    **Why it is right**
 
@@ -723,6 +847,8 @@
    - A network with many hidden layers is called a **deep neural network** – the basis of **deep learning**.
    - Main types: Feed-forward (ANN/MLP), CNN (images), RNN/LSTM (sequences), Transformer (language).
 
+   </details>
+
 22. **What is AI Development?** *[Senior Officer (IT) 2026 nipu bhai mcq 688], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*  
    (a) The process of creating systems that can perform tasks requiring human intelligence  
    (b) The process of repairing computer hardware  
@@ -730,7 +856,11 @@
    (d) The process of increasing internet speed
 
    answer: a — The process of creating systems that can perform tasks requiring human intelligence  
-   explanation: **Correct answer: (a) The process of creating systems that can perform tasks requiring human intelligence.** AI development means designing, building, training and deploying systems that can do things that normally need a human mind.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) The process of creating systems that can perform tasks requiring human intelligence.** AI development means designing, building, training and deploying systems that can do things that normally need a human mind.
 
    **Why it is right**
 
@@ -758,6 +888,8 @@
    - AI ⊃ Machine Learning ⊃ Deep Learning (each is a subset of the one before).
    - **Narrow AI** does one task (chess, face recognition); **General AI (AGI)** would match human intelligence across tasks.
 
+   </details>
+
 23. **Which neural network architecture is the foundation of most modern LLMs?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 866]*  
    (a) Bayesian Network  
    (b) Convolutional Neural Network (CNN):  
@@ -765,7 +897,11 @@
    (d) Auto encoder
 
    answer: c — Transformer  
-   explanation: **Correct answer: (c) Transformer.** Most modern large language models, including GPT (ChatGPT), BERT, Gemini and LLaMA, are built on the Transformer neural network architecture.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Transformer.** Most modern large language models, including GPT (ChatGPT), BERT, Gemini and LLaMA, are built on the Transformer neural network architecture.
 
    **Why it is right**
 
@@ -792,6 +928,8 @@
    - **Self-attention** uses three vectors per token: **Query, Key and Value**.
    - **Positional encoding** adds word-order information.
 
+   </details>
+
 24. **In machine learning, which of the following best describes supervised learning?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 875]*  
    (a) Finds patterns in unlabeled data  
    (b) Evaluates possible actions to find the best one  
@@ -799,7 +937,11 @@
    (d) Analyzes user behavior to predict future actions
 
    answer: c — Learns from labeled data to predict answers for new inputs  
-   explanation: **Correct answer: (c) Learns from labeled data to predict answers for new inputs.** Supervised learning trains on examples that already have the correct answer, then predicts answers for new, unseen inputs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Learns from labeled data to predict answers for new inputs.** Supervised learning trains on examples that already have the correct answer, then predicts answers for new, unseen inputs.
 
    **Why it is right**
 
@@ -827,6 +969,8 @@
    - **Training set** is used to learn; **test set** is used to check performance on unseen data.
    - Supervised learning needs labelled data, which is often costly to collect.
 
+   </details>
+
 25. **The main challenges of NLP is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
    (a) ambiguity of sentences  
    (b) parts of speech tagging  
@@ -834,7 +978,11 @@
    (d) tokenization
 
    answer: a — ambiguity of sentences  
-   explanation: **Correct answer: (a) ambiguity of sentences.** The central challenge of Natural Language Processing (NLP) is ambiguity: the same word or sentence can have more than one meaning, and the computer must use context to pick the right one.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) ambiguity of sentences.** The central challenge of Natural Language Processing (NLP) is ambiguity: the same word or sentence can have more than one meaning, and the computer must use context to pick the right one.
 
    **Why it is right**
 
@@ -859,6 +1007,8 @@
    - Typical NLP pipeline: Tokenization → Stop-word removal → Stemming/Lemmatization → POS tagging → Parsing → Semantic analysis.
    - **Word Sense Disambiguation (WSD)** is the task of choosing the right meaning of an ambiguous word.
 
+   </details>
+
 26. **In NLP, which one is used to convert words into numerical vectors that capture semantic meaning?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 854]*  
    (a) Tokenization  
    (b) Word embeddings  
@@ -866,7 +1016,11 @@
    (d) POS tagging
 
    answer: b — Word embeddings  
-   explanation: **Correct answer: (b) Word embeddings.** Word embeddings turn each word into a dense vector of numbers, placed so that words with similar meanings end up close together.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Word embeddings.** Word embeddings turn each word into a dense vector of numbers, placed so that words with similar meanings end up close together.
 
    **Why it is right**
 
@@ -895,6 +1049,8 @@
 
    - Similarity between embeddings is usually measured with **cosine similarity**.
 
+   </details>
+
 27. **The main drawback of hill climbing search is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
    (a) high memory requirement  
    (b) Can get stuck in local optima  
@@ -902,7 +1058,11 @@
    (d) Requires heuristic functions
 
    answer: b — Can get stuck in local optima  
-   explanation: **Correct answer: (b) Can get stuck in local optima.** Hill climbing only ever moves to a better neighbouring state, so it stops at the first peak it reaches, which may not be the highest one.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Can get stuck in local optima.** Hill climbing only ever moves to a better neighbouring state, so it stops at the first peak it reaches, which may not be the highest one.
 
    **Why it is right**
 
@@ -932,6 +1092,8 @@
 
    - Hill climbing is also called **greedy local search**; it is neither complete nor optimal.
 
+   </details>
+
 28. **____ algorithm requires policy.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 852]*  
    (a) Supervised learning  
    (b) Fuzzy logic  
@@ -939,7 +1101,11 @@
    (d) Reinforcement learning
 
    answer: d — Reinforcement learning  
-   explanation: **Correct answer: (d) Reinforcement learning.** In reinforcement learning (RL), an agent follows a *policy* – a rule that tells it which action to take in each state – and learns to improve that policy from rewards.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Reinforcement learning.** In reinforcement learning (RL), an agent follows a *policy* – a rule that tells it which action to take in each state – and learns to improve that policy from rewards.
 
    **Why it is right**
 
@@ -972,6 +1138,8 @@
    - RL is formally modelled as a **Markov Decision Process (MDP)**.
    - Famous use: AlphaGo.
 
+   </details>
+
 29. **____ algorithm is best for time-series date.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 853]*  
    (a) CNN  
    (b) RNN  
@@ -979,7 +1147,11 @@
    (d) ANN
 
    answer: b — RNN  
-   explanation: **Correct answer: (b) RNN.** A Recurrent Neural Network has a memory (hidden state) that carries information from one time step to the next, so it suits time-series and other sequence data.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) RNN.** A Recurrent Neural Network has a memory (hidden state) that carries information from one time step to the next, so it suits time-series and other sequence data.
 
    **Why it is right**
 
@@ -1009,6 +1181,8 @@
 
    - RNNs are trained with **Backpropagation Through Time (BPTT)**.
 
+   </details>
+
 30. **Which one below is not an Al technique?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
    (a) Gradient descent  
    (b) Genetic algorithm  
@@ -1016,7 +1190,11 @@
    (d) Reinforcement learning
 
    answer: a — Gradient descent  
-   explanation: **Correct answer: (a) Gradient descent.** The intended answer is gradient descent, because it is a general mathematical optimization method, while the other three are recognised AI techniques.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Gradient descent.** The intended answer is gradient descent, because it is a general mathematical optimization method, while the other three are recognised AI techniques.
 
    **Why it is right**
 
@@ -1043,6 +1221,8 @@
    - Update rule: new weight = old weight − learning rate × gradient.
    - Genetic algorithm operators: **selection, crossover, mutation**; the quality of a solution is measured by a **fitness function**.
 
+   </details>
+
 31. **____ is not used as a performance metric for a regression model.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*  
    (a) R2  
    (b) RMSE  
@@ -1050,7 +1230,11 @@
    (d) MAE
 
    answer: c — Recall  
-   explanation: **Correct answer: (c) Recall.** Recall is a *classification* metric. A regression model predicts a number, so there are no "positive" or "negative" classes for Recall to count.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Recall.** Recall is a *classification* metric. A regression model predicts a number, so there are no "positive" or "negative" classes for Recall to count.
 
    A **regression model** predicts a continuous value, such as a house price or tomorrow's temperature. To judge it, we measure how far the predicted numbers are from the real numbers. A **classification model** predicts a class label, such as "spam" or "not spam". Recall belongs to this second family. It is computed from the confusion matrix: Recall = TP / (TP + FN), where TP is true positives and FN is false negatives. These counts only exist when the output is a class, so Recall makes no sense for regression.
 
@@ -1072,6 +1256,8 @@
    - Lower MAE / MSE / RMSE is better; higher R² is better.
    - Adjusted R² penalises extra useless features; plain R² never goes down when you add features.
 
+   </details>
+
 32. **Which AI application involves teaching a computer to perform a task by example,rather than through explicit programming?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 896]*  
    (a) Unsupervised learning  
    (b) Reinforced learning  
@@ -1079,7 +1265,11 @@
    (d)Machine vision
 
    answer: c — Supervised learning  
-   explanation: **Correct answer: (c) Supervised learning.** In supervised learning we show the computer many *examples* with the right answers, and it learns the rule by itself instead of being told the rule in code.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Supervised learning.** In supervised learning we show the computer many *examples* with the right answers, and it learns the rule by itself instead of being told the rule in code.
 
    In normal programming, a person writes every rule. In **supervised learning**, we give the model **labeled data**: each example has an input and its correct output (the *label*). For example, we give thousands of photos marked "cat" or "dog". The algorithm finds the pattern that links input to label. Later it can label a new photo it has never seen. This is exactly "learning a task by example".
 
@@ -1097,6 +1287,8 @@
    | Reinforcement | Rewards from environment | Games, robotics | Q-learning, SARSA |
    | Semi-supervised | Few labeled + many unlabeled | Label-scarce problems | Self-training |
 
+   </details>
+
 33. **What is the main goal of reinforcement learning?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 897]*  
    (a) To classify data into categories  
    (b) To optimize a system for maximum efficiency  
@@ -1104,7 +1296,11 @@
    (d) To learn optimal actions through trial and error
 
    answer: d — To learn optimal actions through trial and error  
-   explanation: **Correct answer: (d) To learn optimal actions through trial and error.** A reinforcement learning agent tries actions, gets rewards or penalties, and slowly learns which actions give the most total reward.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) To learn optimal actions through trial and error.** A reinforcement learning agent tries actions, gets rewards or penalties, and slowly learns which actions give the most total reward.
 
    **Reinforcement Learning (RL)** has a few key parts:
    - **Agent:** the learner or decision maker (for example, a game-playing program).
@@ -1128,6 +1324,8 @@
    - Famous uses: AlphaGo, game playing, robot walking, self-driving decisions.
    - **RLHF** (Reinforcement Learning from Human Feedback) is used to fine-tune chatbots like ChatGPT.
 
+   </details>
+
 34. **What does cross-validation mean in AI?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 897]*  
    (a) The process of validating the results of a neural network  
    (b) The process of training a model on multiple datasets  
@@ -1135,7 +1333,11 @@
    (d) The technique for evaluating model performance using multiple subsets of data
 
    answer: d — The technique for evaluating model performance using multiple subsets of data  
-   explanation: **Correct answer: (d) The technique for evaluating model performance using multiple subsets of data.** Cross-validation tests the model several times, each time on a different part of the data, and then averages the scores.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) The technique for evaluating model performance using multiple subsets of data.** Cross-validation tests the model several times, each time on a different part of the data, and then averages the scores.
 
    A model can look good on one lucky test split and bad on another. **Cross-validation** fixes this. In the most common form, **k-fold cross-validation**, the data is cut into *k* equal parts called **folds**. In each round, one fold is the test set and the other k−1 folds are the training set. This repeats k times, so every fold is used for testing exactly once. The final score is the average of the k scores. This gives a more reliable estimate of how the model will do on unseen data and helps detect **overfitting** (doing well on training data but badly on new data).
 
@@ -1154,6 +1356,8 @@
    - **Leave-One-Out (LOOCV):** k = number of samples; each test set has one point. Very slow on big data.
    - Cross-validation is also used for **hyperparameter tuning** (e.g. Grid Search with CV).
 
+   </details>
+
 35. **What is the process of reducing the dimensionality of data while maintaining itsessential characteristics-** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 897]*  
    (a) Gradient Boosting oldeara  
    (b) k-means clustering  
@@ -1161,7 +1365,11 @@
    (d) Regression
 
    answer: c — Principal component Analysis  
-   explanation: **Correct answer: (c) Principal Component Analysis.** PCA reduces the number of features (dimensions) while keeping as much of the data's information (variance) as possible.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Principal Component Analysis.** PCA reduces the number of features (dimensions) while keeping as much of the data's information (variance) as possible.
 
    **Dimensionality** means the number of features (columns) in a dataset. Too many features make models slow and can cause overfitting. **Principal Component Analysis (PCA)** solves this. It builds new axes called **principal components**. Each component is a mix (linear combination) of the old features. The first component points in the direction where the data spreads out the most (highest **variance**). The second captures the next most, and it is at a right angle (*orthogonal*) to the first, and so on. We then keep only the first few components. So 100 features may become 10 components that still hold most of the information.
 
@@ -1177,6 +1385,8 @@
    - Other dimensionality-reduction methods: **LDA** (supervised, uses class labels), **t-SNE** and **UMAP** (non-linear, mainly for visualisation), **autoencoders** (neural network based).
    - Feature *selection* keeps some original features; feature *extraction* (like PCA) creates new ones.
 
+   </details>
+
 36. **What does the term 'hyperparameter' refer in AI?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 898]*  
    (a) Parameter learned by the model during training  
    (b) Parameter that define the structure of the model  
@@ -1184,7 +1394,11 @@
    (d) Parameter related to the loss function
 
    answer: b — Parameter that define the structure of the model  
-   explanation: **Correct answer: (b) Parameter that define the structure of the model.** A hyperparameter is a setting chosen by the developer *before* training, such as the number of layers; it is not learned from the data.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Parameter that define the structure of the model.** A hyperparameter is a setting chosen by the developer *before* training, such as the number of layers; it is not learned from the data.
 
    Machine learning models have two kinds of values:
    - **Parameters** are learned by the model during training. Examples: the weights and biases of a neural network, or the coefficients of linear regression.
@@ -1208,6 +1422,8 @@
    - Finding good hyperparameters is called **hyperparameter tuning**: Grid Search, Random Search, Bayesian Optimization, usually with cross-validation.
    - Learning rate too high → training jumps around; too low → training is very slow.
 
+   </details>
+
 37. **GPT stands for-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
    (a) General Pre-trained Transformer.  
    (b) Generative Program Technology.  
@@ -1215,7 +1431,11 @@
    (d) Generative Pre-trained Transformer.
 
    answer: d — Generative Pre-trained Transformer.  
-   explanation: **Correct answer: (d) Generative Pre-trained Transformer.** GPT is a family of large language models made by OpenAI.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Generative Pre-trained Transformer.** GPT is a family of large language models made by OpenAI.
 
    Each word in the name means something:
    - **Generative:** it *creates* new content, such as text or code, one word (token) at a time.
@@ -1241,10 +1461,15 @@
 
    - GPT uses only the **decoder** part of the Transformer; BERT uses only the **encoder**.
 
+   </details>
+
 38. **What s the axon of neural network do?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** The function of the axon to transmit information to different neurons.
 
-   explanation: **Answer: The axon carries (transmits) the neuron's output signal away from the cell body to other neurons.**
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: The axon carries (transmits) the neuron's output signal away from the cell body to other neurons.**
 
    Artificial neural networks are inspired by the brain, so it helps to know the parts of a real (biological) neuron:
    - **Dendrites:** short, branch-like parts that **receive** signals from other neurons.
@@ -1269,9 +1494,14 @@
    - Receives signal → **Dendrite**. Transmits signal → **Axon**. Junction → **Synapse**.
    - The first mathematical neuron model was the **McCulloch–Pitts neuron** (1943).
 
+   </details>
+
 39. **What does the axon of a neural network (neuron) do?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
 
-   explanation: **Answer: The axon carries the signal away from the neuron's cell body and passes it on to other neurons.**
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: The axon carries the signal away from the neuron's cell body and passes it on to other neurons.**
 
    A biological neuron has three main parts that work like a relay:
    - **Dendrites** take in signals from other neurons (the input side).
@@ -1289,10 +1519,15 @@
    - ANN mapping: dendrites → inputs, synapses → weights, soma → weighted sum + activation function, axon → output.
    - The human brain has roughly 86 billion (about $10^{11}$) neurons.
 
+   </details>
+
 40. **What is ChatGPT?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
    Chatboot
 
-   explanation: **Answer: ChatGPT is an AI chatbot made by OpenAI.** It talks with users in natural language and is built on the GPT family of large language models.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: ChatGPT is an AI chatbot made by OpenAI.** It talks with users in natural language and is built on the GPT family of large language models.
 
    A **chatbot** is a program that holds a conversation with a person. ChatGPT is a *generative AI* chatbot: you type a question or instruction (called a **prompt**) and it writes a human-like reply. It can answer questions, explain topics, write and fix code, translate and summarise text.
 
@@ -1317,6 +1552,8 @@
    - ChatGPT is an example of **generative AI** and of **NLP** (Natural Language Processing).
    - An early famous chatbot was **ELIZA** (1966, Joseph Weizenbaum, MIT).
 
+   </details>
+
 41. **Which language uses in AI?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) Prolog  
    (b) Python  
@@ -1324,7 +1561,11 @@
    (d) C
 
    answer: a — Prolog  
-   explanation: **Correct answer: (a) Prolog.** Prolog is the classic language built specially for Artificial Intelligence, so it is the answer the exam keys expect.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Prolog.** Prolog is the classic language built specially for Artificial Intelligence, so it is the answer the exam keys expect.
 
    **Prolog** (short for *Programming in Logic*) was created around 1972 by Alain Colmerauer and Robert Kowalski. It is a **logic programming** language. You do not write step-by-step instructions. Instead you write **facts** (e.g. `parent(tom, bob).`) and **rules** (e.g. "X is a grandparent of Z if X is a parent of Y and Y is a parent of Z"). Then you ask a question, and Prolog searches for the answer itself. This style suits expert systems, natural language processing and theorem proving, which were the core of early AI.
 
@@ -1341,6 +1582,8 @@
    - John McCarthy also coined the term "Artificial Intelligence" (Dartmouth conference, 1956).
    - Modern AI/ML: Python (most popular), R (statistics), Julia.
 
+   </details>
+
 42. **What is Artificial Intelligence?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
     (ক) Making a machine intelligent  
     (খ) Putting your intelligence into computer  
@@ -1348,7 +1591,11 @@
     (ঘ) Putting more memory into computer
 
    answer: ক — Making a machine intelligent  
-   explanation: **Correct answer: (ক) Making a machine intelligent.** Artificial Intelligence is the branch of computer science that tries to make machines behave intelligently, like humans.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Making a machine intelligent.** Artificial Intelligence is the branch of computer science that tries to make machines behave intelligently, like humans.
 
    **Artificial Intelligence (AI)** means building computer systems that can do tasks that normally need human intelligence. These tasks include learning from experience, reasoning, solving problems, understanding language, recognising images and making decisions. The machine itself becomes "smart"; a person does not have to think for it each time. That is why "making a machine intelligent" is the best definition.
 
@@ -1364,6 +1611,8 @@
    - Main branches: Machine Learning, Natural Language Processing, Computer Vision, Robotics, Expert Systems.
    - Classic AI languages: **LISP** and **Prolog**.
 
+   </details>
+
 43. **Which of the following neural networks uses supervised learning?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
     (a) Multilayer perceptron  
     (b) Self organizing feature map  
@@ -1371,7 +1620,11 @@
     (d) a and c
 
    answer: a — Multilayer perceptron  
-   explanation: **Correct answer: (a) Multilayer perceptron.** An MLP is trained with labeled data using backpropagation, so it uses supervised learning. SOM and Hopfield networks learn without labels.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Multilayer perceptron.** An MLP is trained with labeled data using backpropagation, so it uses supervised learning. SOM and Hopfield networks learn without labels.
 
    A **Multilayer Perceptron (MLP)** is a feedforward neural network. It has an input layer, one or more hidden layers and an output layer. Information flows in one direction only. During training we give it inputs together with the correct outputs (labels). The network compares its output with the label, finds the error, and uses **backpropagation** to adjust its weights. Because it needs the correct answers, it is **supervised learning**. This matches the UGC NET (CS) answer key for this same question.
 
@@ -1393,6 +1646,8 @@
 
    - Hebbian rule: "neurons that fire together, wire together".
 
+   </details>
+
 44. **K nearest neighbor algorithm is part of:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
     a) Clustering algorithm  
     b) classification algorithm  
@@ -1400,7 +1655,11 @@
     d) None of these
 
    answer: b — classification algorithm  
-   explanation: **Correct answer: (b) classification algorithm.** KNN is a supervised algorithm that gives a new point the class most common among its *k* closest training points.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) classification algorithm.** KNN is a supervised algorithm that gives a new point the class most common among its *k* closest training points.
 
    **K-Nearest Neighbors (KNN)** works in a very simple way:
    - Step 1: Choose a number *k* (for example 3 or 5).
@@ -1427,6 +1686,8 @@
    - KNN is **non-parametric** and **instance-based**.
    - Small k → sensitive to noise; large k → smoother but may blur class borders. An odd k avoids ties in two-class problems.
 
+   </details>
+
 45. **If the class levels of training data set are unknown in machine learning, then it is called:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
     a) classification  
     b) clustering  
@@ -1434,7 +1695,11 @@
     d) reinforcement learning
 
    answer: b — clustering  
-   explanation: **Correct answer: (b) clustering.** When the class labels of the training data are unknown, the task is unsupervised, and the main unsupervised task of finding groups is clustering.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) clustering.** When the class labels of the training data are unknown, the task is unsupervised, and the main unsupervised task of finding groups is clustering.
 
    In **supervised learning** every training example has a known class label, and the task is **classification**. When the labels are **unknown**, the algorithm has to discover structure on its own. This is **unsupervised learning**. The most common unsupervised task is **clustering**: putting similar data points into the same group (cluster) and different points into different groups. Nobody tells the algorithm what the groups are; it finds them from the similarity of the data. A classic data-mining line is: "classification is supervised learning, clustering is unsupervised learning".
 
@@ -1449,6 +1714,8 @@
    - Association algorithms: **Apriori**, **FP-Growth**; measures are support, confidence, lift.
    - Unknown labels → unsupervised → clustering; known labels → supervised → classification.
 
+   </details>
+
 46. **Hill climbing search এর প্রধান সমস্যা কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)]*  
     A) Local Maxima  
     B) Infinite loop  
@@ -1456,7 +1723,11 @@
     D) Slowness
 
    answer: A — Local Maxima  
-   explanation: **Correct answer: (A) Local Maxima.** Hill climbing can get stuck on a small peak that is higher than its neighbours but lower than the best peak.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (A) Local Maxima.** Hill climbing can get stuck on a small peak that is higher than its neighbours but lower than the best peak.
 
    **Hill climbing** is a local search algorithm. It starts from some state and keeps moving to a neighbouring state that is better (has a higher value of the objective function). When no neighbour is better, it stops. It is **greedy**: it only looks one step ahead and never goes back.
 
@@ -1481,6 +1752,8 @@
    - Variants: simple, steepest-ascent, stochastic hill climbing.
    - Hill climbing is not complete and not optimal; memory use is O(1).
 
+   </details>
+
 47. **Which one is not part of learning phase of machine learning?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 157 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 998]*  
     A) Collect data  
     B) Training data  
@@ -1488,7 +1761,11 @@
     D) Model
 
    answer: D — Model  
-   explanation: **Correct answer: (D) Model.** The model is the *result* that the learning phase produces, not one of the things the learning phase works through.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (D) Model.** The model is the *result* that the learning phase produces, not one of the things the learning phase works through.
 
    In machine learning, work happens in two phases:
    - **Learning (training) phase:** we collect data, prepare the **training data**, choose a learning **algorithm**, and run the algorithm on the data. The algorithm adjusts itself to fit the data.
@@ -1508,6 +1785,8 @@
    - Usual data split: training set (learn), validation set (tune hyperparameters), test set (final check). A common ratio is 70/15/15 or 80/20.
    - Training = learning weights from data; Inference = using the trained model on new data.
 
+   </details>
+
 48. **Market basket analysis is part of:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 157 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 998]*  
     A) Classification  
     B) Regression  
@@ -1515,7 +1794,11 @@
     D) Association
 
    answer: D — Association  
-   explanation: **Correct answer: (D) Association.** Market basket analysis finds which products customers buy together, and it does this with association rule mining.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (D) Association.** Market basket analysis finds which products customers buy together, and it does this with association rule mining.
 
    **Market basket analysis** looks at many shopping transactions (baskets) and finds rules such as *{bread} → {butter}*, meaning "people who buy bread often also buy butter". This is **association rule learning**, an unsupervised data-mining technique. Shops use these rules for product placement, combo offers and "customers who bought this also bought" suggestions.
 
@@ -1535,6 +1818,8 @@
    - Association rule mining is **unsupervised**.
    - Classic example: the "beer and diapers" story.
 
+   </details>
+
 49. **Which programming language is used extensively for Artificial Intelligence (AI)?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
     A) C  
     B) Java  
@@ -1542,7 +1827,11 @@
     D) Prolog
 
    answer: D — Prolog  
-   explanation: **Correct answer: (D) Prolog.** Prolog is a logic programming language designed for AI work such as expert systems and natural language processing.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (D) Prolog.** Prolog is a logic programming language designed for AI work such as expert systems and natural language processing.
 
    **Prolog** stands for *Programming in Logic*. It was created around 1972 in France by Alain Colmerauer, with ideas from Robert Kowalski. Prolog is **declarative**: you describe *what* is true, not *how* to compute it. A program is a set of:
    - **Facts:** e.g. `likes(rahim, mango).`
@@ -1567,6 +1856,8 @@
    - John McCarthy coined "Artificial Intelligence" in 1956.
    - Japan's Fifth Generation Computer project (1980s) used logic programming like Prolog.
 
+   </details>
+
 50. **Hill climbing search is a?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    (a) Local Maxima  
    (b) Infinite loop  
@@ -1574,7 +1865,11 @@
    (d) No Solution
 
    answer: a — Local Maxima  
-   explanation: **Correct answer: (a) Local Maxima.** The question is badly worded; it really asks for the well-known problem of hill climbing, which is getting stuck at a local maximum.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Local Maxima.** The question is badly worded; it really asks for the well-known problem of hill climbing, which is getting stuck at a local maximum.
 
    Strictly speaking, hill climbing *is* a **local search** (greedy, heuristic) algorithm. None of the options says that, so the intended question is "the main problem of hill climbing is ...". The answer is **local maxima**.
 
@@ -1590,6 +1885,8 @@
    - Fixes: **random-restart hill climbing**, **simulated annealing** (sometimes accepts worse moves), **stochastic hill climbing**, **local beam search**.
    - Hill climbing is greedy, uses very little memory, and is neither complete nor optimal.
 
+   </details>
+
 51. **নিচের কোনটি Genetic algorithm এর একটি operator?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)]*  
     A) Mutation  
     B) Population  
@@ -1597,7 +1894,11 @@
     D) Individual
 
    answer: A — Mutation  
-   explanation: **Correct answer: (A) Mutation.** Mutation is one of the genetic algorithm's operators; Population, Gene and Individual are only names for parts of the data the algorithm works on.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (A) Mutation.** Mutation is one of the genetic algorithm's operators; Population, Gene and Individual are only names for parts of the data the algorithm works on.
 
    A **Genetic Algorithm (GA)** is a search and optimisation method inspired by **natural selection** (Darwin's theory of evolution). It keeps a group of candidate solutions and improves them over many **generations**.
 
@@ -1625,6 +1926,8 @@
    - Crossover rate is usually high (e.g. 0.6–0.9); mutation rate is low (e.g. 0.01).
    - GA was developed by **John Holland** (1970s).
 
+   </details>
+
 52. **In machine learning, supervised learning means:** *[49th Special BCS nipu bhai mcq 688], [49th Special BCS (Computer Science) nipu bhai mcq 841]*  
    (a) Training with unlabeled data  
    (b) No training is required  
@@ -1632,7 +1935,11 @@
    (d) Only reinforcement signals are used
 
    answer: c — Training with labeled data  
-   explanation: **Correct answer: (c) Training with labeled data.** In supervised learning, every training example comes with its correct output (label), and the model learns to map inputs to those outputs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Training with labeled data.** In supervised learning, every training example comes with its correct output (label), and the model learns to map inputs to those outputs.
 
    **Labeled data** means each input is paired with the right answer. For example, emails marked "spam" or "not spam", or house details paired with their selling price. The word *supervised* comes from this: the labels act like a teacher who checks the model's answers. During training, the model makes a prediction, compares it with the label, measures the error, and adjusts itself to reduce that error. After training, it can predict labels for new data.
 
@@ -1649,6 +1956,8 @@
    - **Semi-supervised:** a few labeled examples plus many unlabeled ones.
    - **Self-supervised:** the data creates its own labels (e.g. predicting the next word, as in GPT pre-training).
 
+   </details>
+
 53. **Which one is a supervised learning algorithm?** *[49th Special BCS (Computer Science) nipu bhai mcq 839], [49th Special BCS nipu bhai mcq 688]*  
    (a) K-means  
    (b) Decision tree  
@@ -1656,7 +1965,11 @@
    (d) DBSCAN
 
    answer: b — Decision tree  
-   explanation: **Correct answer: (b) Decision tree.** A decision tree learns from labeled examples, so it is a supervised learning algorithm. The other three work on unlabeled data.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Decision tree.** A decision tree learns from labeled examples, so it is a supervised learning algorithm. The other three work on unlabeled data.
 
    A **decision tree** looks like an upside-down tree. Each **internal node** asks a question about a feature (for example, "Is age > 30?"). Each **branch** is an answer. Each **leaf node** gives the final prediction (a class or a number). To build the tree, the algorithm uses training data where the correct output is known, and at each step picks the question that best separates the labels. It is measured with **information gain** (based on entropy) or the **Gini index**. Because it needs these labels, it is supervised. It can do both classification and regression.
 
@@ -1678,6 +1991,8 @@
    - A deep tree may **overfit**; **pruning** cuts it back.
    - **Random Forest** = many decision trees + voting (bagging).
 
+   </details>
+
 54. **______ method is a first order optimization method** *[49th Special BCS (Computer Science) nipu bhai mcq 828]*  
    (a) Newton  
    (b) Quasi-Newton  
@@ -1685,7 +2000,11 @@
    (d) Conjugate gradient
 
    answer: c — Gradient descent  
-   explanation: **Correct answer: (c) Gradient descent.** Gradient descent uses only the first derivative (the gradient) of the function, which is what "first-order" means.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Gradient descent.** Gradient descent uses only the first derivative (the gradient) of the function, which is what "first-order" means.
 
    An **optimization method** searches for the input that makes a function as small (or as large) as possible. In machine learning this function is usually the **loss** (error) of the model. Methods are named by the derivatives they use:
    - **First-order methods** use only the **gradient**, the vector of first derivatives. The gradient points uphill, so we step the other way.
@@ -1706,13 +2025,19 @@
    - Learning rate too large → overshoots or diverges; too small → very slow.
    - Second-order methods converge in fewer steps but each step is costly.
 
+   </details>
+
 55. **Alpha-Beta pruning can:** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
    (a) change the final minimax result  
    (b) Only reduces the number of nodes evaluated  
    (c) increase the depth of the tree
 
    answer: b — Only reduces the number of nodes evaluated  
-   explanation: **Correct answer: (b) Only reduces the number of nodes evaluated.** Alpha-beta pruning gives exactly the same move and value as plain minimax; it just skips branches that cannot change the answer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Only reduces the number of nodes evaluated.** Alpha-beta pruning gives exactly the same move and value as plain minimax; it just skips branches that cannot change the answer.
 
    **Minimax** is used in two-player games like chess. The MAX player tries to get the highest score, and the MIN player tries to get the lowest. Minimax looks at every node of the game tree, which is slow.
 
@@ -1736,6 +2061,8 @@
    - Good **move ordering** (best moves first) gives the most pruning.
    - MAX updates α; MIN updates β.
 
+   </details>
+
 56. **A\\* search algorithm is:** *[49th Special BCS (Computer Science) nipu bhai mcq 841]*  
    (a) only complete but not optimal  
    (b) only optimal but not complete  
@@ -1743,7 +2070,11 @@
    (d) neither optimal nor complete
 
    answer: c — complete and optimal if the heuristic is admissible  
-   explanation: **Correct answer: (c) complete and optimal if the heuristic is admissible.** A* always finds a solution if one exists, and with an admissible heuristic the solution it finds is the cheapest one.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) complete and optimal if the heuristic is admissible.** A* always finds a solution if one exists, and with an admissible heuristic the solution it finds is the cheapest one.
 
    **A\* search** is an informed (heuristic) search. For every node *n* it computes:
 
@@ -1774,3 +2105,5 @@
    - **Consistent (monotonic)** heuristic: h(n) ≤ cost(n, n') + h(n'). Every consistent heuristic is admissible.
    - If h(n) = 0 for all nodes, A* becomes Uniform Cost Search (Dijkstra).
    - A* main drawback: high memory use (keeps all generated nodes).
+
+   </details>
