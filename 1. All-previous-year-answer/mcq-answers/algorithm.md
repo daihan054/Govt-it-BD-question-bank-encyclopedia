@@ -271,31 +271,32 @@
    (c) Selection Sort  
    (d) Quick Sort
 
-   answer: a — Merge Sort  
-   explanation: **Correct answer: (a) Merge Sort.** Merge Sort does the same splitting and merging work for every input, so it takes O(n log n) whether the data is sorted, reversed or random. This is also the answer in the ISRO CS 2018 and 2020 keys.
+   answer: c — Selection Sort  
+   explanation: **Correct answer (as printed): (c) Selection Sort.** Selection Sort does the same number of comparisons, n(n−1)/2, whatever the starting order of the input. So its running time hardly changes between sorted, reversed and random data.
 
-   How much an algorithm's time changes with the starting order is called its sensitivity to the input. Merge Sort always cuts the array exactly in the middle, recursively sorts both halves, and merges them. The cut point does not depend on the values, so the shape of the work is the same for every input: about log₂ n levels with O(n) merging per level. Only the number of comparisons inside a merge varies a little; the growth rate never changes.
+   How much an algorithm's time changes with the starting order is called its *sensitivity to input order*. In every pass, Selection Sort scans the **whole** unsorted part to find the smallest element and swaps it to the front. The scan can never stop early, even when the array is already sorted, because the algorithm has no way to "notice" that. Sedgewick's *Algorithms* (Princeton) gives its cost as about n²/2 compares and n exchanges for an array of length n. Only the number of useful swaps can change, and it is never more than n − 1.
 
-   Note: Selection Sort also does n(n−1)/2 comparisons for every input, so it is order-insensitive too. Exam keys still pick Merge Sort, because it is the standard example of an algorithm whose best, average and worst cases are all the same *and* efficient.
+   **The dispute.** Merge Sort is also order-insensitive in growth rate: it is O(n log n) for every input, and the ISRO CS 2020 answer key gives **Merge Sort** for this same question. Merge Sort's exact number of comparisons still changes a little with the input (a merge stops early when one half runs out), while Selection Sort's comparison count does not change at all. Both answers are defended; this bank keeps the printed key. If you meet the ISRO version of the question, expect Merge Sort as the official answer.
 
    **Why the other options are wrong**
 
-   - (b) Insertion Sort is O(n) on sorted input but O(n²) on reverse-sorted input, so it depends heavily on the order.
-   - (c) Selection Sort is order-insensitive, but the standard keys give Merge Sort (see the note above).
-   - (d) Quick Sort is O(n log n) on random input but O(n²) on sorted input when the first or last element is the pivot.
+   - (a) Merge Sort — order-insensitive in growth rate too (see the dispute above), but its comparison count is not fixed.
+   - (b) Insertion Sort — O(n) on sorted input but O(n²) on reverse-sorted input, so it depends heavily on the order.
+   - (d) Quick Sort — O(n log n) on random input but O(n²) on sorted input when the first or last element is the pivot.
 
    **Remember for the exam**
 
    | Sort | Depends on input order? | Best → Worst |
    |---|---|---|
-   | Merge | No | n log n → n log n |
+   | Selection | No (same compares every time) | n² → n² |
+   | Merge | No (growth rate) | n log n → n log n |
    | Heap | No (practically) | n log n → n log n |
-   | Selection | No | n² → n² |
    | Insertion | Yes | n → n² |
    | Bubble (early exit) | Yes | n → n² |
    | Quick | Yes | n log n → n² |
 
    - "Adaptive" sort = faster on nearly sorted input (Insertion, Bubble).
+   - Selection Sort makes the fewest swaps (at most n − 1), so it suits cases where writing to memory is costly.
 
 10. **Which of the following sorting algorithms is a divide and conquer algorithm?** *[NPCBL Executive Trainee (Software) 2023 compact it 41 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
    a) merge sort  
@@ -1553,25 +1554,29 @@
     C) Weakly connected  
     D) Loosely connected
 
-   answer: A — Tightly connected  
-   explanation: **Correct answer: A) Tightly connected.** This question comes from a well-known data structures MCQ set (Directed Graph section), whose answer key calls a graph with an edge from each vertex to every other vertex "tightly connected". In standard textbooks the same graph is simply called a **complete graph**.
+   answer: B — Strongly connected  
+   explanation: **Correct answer: B) Strongly connected** (the printed key). If every vertex has an edge to every other vertex, you can reach any vertex from any other vertex, so the graph is strongly connected. The precise textbook name for such a graph is a **complete graph**, which is not among the options.
 
-   **Why it is right:** The question describes a graph where every vertex has a **direct edge** to every other vertex. That is the strongest kind of connection possible: you can go from any vertex to any other in one step. Textbooks name it a *complete graph* ($K_n$, with n(n − 1)/2 edges if undirected, n(n − 1) if directed). Since "complete" is not among the options, the option that matches this "every pair directly joined" idea is **tightly connected**.
+   **Why it is right:** A directed graph is *strongly connected* when there is a directed path from every vertex to every other vertex. In the graph described here, every vertex has a **direct edge** to every other vertex. A direct edge is the shortest possible path, so every vertex can reach every other one in a single step. The graph therefore meets the definition of strongly connected. Of the four options, it is the only standard graph-theory term that correctly describes this graph.
+
+   Note on the alternative: this question is copied from a popular online MCQ set (Sanfoundry, "Directed Graph" section). That set's key is A) *Tightly connected*. But "tightly connected" is not a term defined in graph-theory textbooks. Also, "strongly connected" is a wider idea: a strongly connected graph only needs a *path* between vertices, not a direct edge. For example, the cycle 1 → 2 → 3 → 1 is strongly connected, but 1 has no direct edge to 3. So, if your exam copies that online set, expect its key to be A.
 
    **Why the other options are wrong:**
-   - **B) Strongly connected** is a *weaker* property of a directed graph: there must be a **path** (possibly through other vertices) from every vertex to every other, not a direct edge. For example, the directed cycle 1 → 2 → 3 → 1 is strongly connected, but 1 has no direct edge to 3. A complete digraph is strongly connected, but strongly connected does not mean "an edge to every other vertex".
-   - **C) Weakly connected**: a directed graph that becomes connected only after ignoring the arrow directions.
-   - **D) Loosely connected** is not a standard graph-theory term.
+   - **A) Tightly connected**: not a standard graph-theory term; it appears only in that online MCQ set's answer key.
+   - **C) Weakly connected**: a directed graph that is connected only after you ignore the arrow directions. That is far weaker than an edge between every pair.
+   - **D) Loosely connected**: not a standard graph-theory term.
 
    **Remember for the exam:**
 
    | Term | Meaning |
    |---|---|
-   | Complete graph $K_n$ | every pair of vertices has a direct edge |
-   | Connected (undirected) | a path exists between every pair |
-   | Strongly connected (directed) | a directed path exists both ways between every pair |
-   | Weakly connected (directed) | connected after ignoring directions |
-   | Strongly connected component | largest strongly connected sub-part; found by Tarjan or Kosaraju |
+   | Complete graph $K_n$ | every pair of vertices has a direct edge; n(n − 1)/2 edges if undirected, n(n − 1) if directed |
+   | Connected (undirected) | a path exists between every pair of vertices |
+   | Strongly connected (directed) | a directed path exists from every vertex to every other vertex |
+   | Weakly connected (directed) | connected only after ignoring edge directions |
+   | Strongly connected component | largest strongly connected part of a graph; found by Kosaraju's or Tarjan's algorithm |
+
+   - Every complete directed graph is strongly connected, but a strongly connected graph need not be complete.
 
 22. **The degree of any vertex of a graph is:** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
     A) Number of Vertices in a Graph  
@@ -3297,26 +3302,28 @@
    (c) NP  
    (d) NP-Hard
 
-   answer: d — NP-Hard  
-   explanation: **Correct answer: (d) NP-Hard.** The Travelling Salesperson Problem (TSP) – find the shortest route that visits every city exactly once and returns home – is NP-Hard. Only its yes/no (decision) version is NP-Complete.
+   answer: b — NP-Complete  
+   explanation: **Correct answer: (b) NP-Complete.** The Travelling Salesperson Problem (TSP) - find the shortest route that visits every city exactly once and comes back home - is the textbook example of an NP-Complete problem, when it is asked as a yes/no (decision) question.
 
    **Why it is right**
 
-   - **NP** is the class of yes/no problems whose answer can be *checked* in polynomial time.
-   - A problem is **NP-Hard** if every NP problem can be reduced to it in polynomial time, so it is at least as hard as anything in NP. It need not be in NP itself.
+   - **NP** is the class of yes/no problems whose answer can be *checked* in polynomial time, if someone gives you a proposed solution.
+   - A problem is **NP-Hard** if every NP problem can be reduced to it in polynomial time, so it is at least as hard as anything in NP.
    - A problem is **NP-Complete** if it is both in NP and NP-Hard.
 
-   TSP as normally stated asks for the *shortest tour*. That is an optimisation problem, not a yes/no question, so it is not in NP and cannot be NP-Complete. It is **NP-Hard**. The decision version, "is there a tour of cost at most K?", is in NP and is NP-Complete (proved by reducing Hamiltonian cycle to it). Because every NP-Complete problem is also NP-Hard, "NP-Hard" is correct for both versions, which makes it the best choice. Some answer keys pick NP-Complete; that is true only for the decision version.
+   Textbooks such as CLRS state TSP as a decision problem: "Is there a tour of cost at most K?" This version is in NP, because a given tour can be checked quickly (visit every city once, add up the costs, compare with K). It is also NP-Hard, because the Hamiltonian cycle problem can be reduced to it in polynomial time. So it is **NP-Complete**, and that is the answer most keys give.
+
+   **A note on the other key.** If TSP is read as an *optimisation* problem ("find the shortest tour"), it is not a yes/no question, so it is not in NP and is called **NP-Hard**. GeeksforGeeks, for example, proves "TSP is NP-Hard". Both labels appear in exam keys; the same question from this exam is keyed NP-Hard in another source of this bank. Since every NP-Complete problem is also NP-Hard, (d) is not false either, but the standard name for TSP's class is NP-Complete.
 
    **Why the other options are wrong**
 
-   - **(a) Polynomial-time** – no polynomial-time algorithm for TSP is known.
-   - **(b) NP-Complete** – correct only for the decision version, not the problem as stated.
-   - **(c) NP** – the optimisation form is not a decision problem, so it does not belong to NP.
+   - **(a) Polynomial-time** - no polynomial-time algorithm for TSP is known.
+   - **(c) NP** - true for the decision version, but it does not show the full class; NP also contains easy problems (everything in P).
+   - **(d) NP-Hard** - correct for the optimisation version, but not the standard classification asked here.
 
    **Remember for the exam**
 
-   - Brute force TSP checks $(n-1)!/2$ tours; Held–Karp dynamic programming takes $O(n^2 2^n)$.
+   - Brute-force TSP checks $(n-1)!/2$ tours; Held–Karp dynamic programming takes $O(n^2 2^n)$.
    - First NP-Complete problem: **SAT** (Cook–Levin theorem, 1971).
    - Classic NP-Complete problems: 3-SAT, vertex cover, clique, Hamiltonian cycle, subset sum, graph colouring (k ≥ 3), 0/1 knapsack (decision).
    - The **Halting problem** is NP-Hard but not in NP (it is undecidable).
