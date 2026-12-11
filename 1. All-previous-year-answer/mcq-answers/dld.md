@@ -27,7 +27,11 @@
    D) 53
 
    answer: D — 53  
-   explanation: **Correct answer: D) 53.** Add the place values of every bit that is 1: 32 + 16 + 4 + 1 = 53.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) 53.** Add the place values of every bit that is 1: 32 + 16 + 4 + 1 = 53.
 
    In the binary (base-2) system, each position has a *place value* that is a power of 2. The rightmost bit is worth $2^0 = 1$, the next is $2^1 = 2$, then 4, 8, 16, 32 and so on. To convert binary to decimal, multiply each bit by its place value and add.
 
@@ -49,6 +53,8 @@
    - Decimal → binary: divide by 2 again and again and read the remainders from bottom to top.
    - A binary number ending in 1 is odd; ending in 0 is even.
 
+   </details>
+
 2. **The decimal value of binary 10110110 is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 769]*  
    (a) 172  
    (b) 180  
@@ -56,7 +62,11 @@
    (d) 190
 
    answer: c — 182  
-   explanation: **Correct answer: (c) 182.** Add the place values where the bit is 1: 128 + 32 + 16 + 4 + 2 = 182.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 182.** Add the place values where the bit is 1: 128 + 32 + 16 + 4 + 2 = 182.
 
    Binary is a base-2 number system. Each bit position has a *place value* (weight) that is a power of 2. For an 8-bit number the weights are:
 
@@ -82,6 +92,8 @@
    - 8 bits (one byte) hold 0 to 255 when unsigned.
    - Split a byte into two 4-bit groups for hex: 1011 0110 = B6, and $B6_{16} = 11 \times 16 + 6 = 182$ — a fast cross-check.
 
+   </details>
+
 3. **What is the decimal equivalent of the 8-bit two's complement number 11111101?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 767]*  
    (a) -5  
    (b) -3  
@@ -89,7 +101,11 @@
    (d) -2
 
    answer: b — -3  
-   explanation: **Correct answer: (b) -3.** The MSB is 1, so the number is negative; taking its 2's complement gives 00000011 = 3, so the value is -3.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) -3.** The MSB is 1, so the number is negative; taking its 2's complement gives 00000011 = 3, so the value is -3.
 
    In *2's complement* form, the leftmost bit (the MSB, most significant bit) tells the sign: 0 means positive, 1 means negative. To find the size of a negative number, take its 2's complement again: invert every bit (that is the 1's complement) and then add 1.
 
@@ -117,6 +133,8 @@
    - There is only one zero (00000000) in 2's complement.
    - Shortcut to negate: copy bits from the right up to and including the first 1, then invert the rest.
 
+   </details>
+
 4. **What is the binary equivalent for decimal 10?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) 1000  
     খ) 1000  
@@ -124,7 +142,11 @@
     ঘ) 1100
 
    answer: গ — 1010  
-   explanation: **Correct answer: (গ) 1010.** $10 = 8 + 2 = 1\times2^3 + 0\times2^2 + 1\times2^1 + 0\times2^0$, which is $1010_2$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) 1010.** $10 = 8 + 2 = 1\times2^3 + 0\times2^2 + 1\times2^1 + 0\times2^0$, which is $1010_2$.
 
    To turn a decimal number into binary, divide it by 2 again and again and write down each remainder. Then read the remainders from the bottom up.
 
@@ -154,6 +176,8 @@
    - In hexadecimal, decimal 10 is A (1010), 15 is F (1111).
    - In BCD (Binary Coded Decimal), 10 is written digit by digit: 0001 0000.
 
+   </details>
+
 5. **What is the decimal equivalent of the binary number 101101?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 789]*  
    (a) 35  
    (b) 43  
@@ -161,7 +185,11 @@
    (d) 53
 
    answer: c — 45  
-   explanation: **Correct answer: (c) 45.** $101101_2 = 32 + 8 + 4 + 1 = 45$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 45.** $101101_2 = 32 + 8 + 4 + 1 = 45$.
 
    Every bit in a binary number has a place value, a power of 2 that grows from right to left: 1, 2, 4, 8, 16, 32 ... Multiply each bit by its place value and add.
 
@@ -181,6 +209,8 @@
    - Group bits in 4s for hex: 0010 1101 = $2D_{16} = 2\times16 + 13 = 45$.
    - The largest 6-bit unsigned value is $2^6 - 1 = 63$.
 
+   </details>
+
 6. **Convert: (1E.53)$_{16}$ = (?)$_8$** *[Senior Officer (IT) 2026 nipu bhai mcq 194], [Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 817]*  
    (a) (35.246)$_8$  
    (b) (46.246)$_8$  
@@ -188,7 +218,11 @@
    (d) (36.246)$_8$
 
    answer: d — (36.246)$_8$  
-   explanation: **Correct answer: (d) (36.246)$_8$.** Turn each hex digit into 4 bits, then regroup the bits into 3s around the point and read each group as an octal digit.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) (36.246)$_8$.** Turn each hex digit into 4 bits, then regroup the bits into 3s around the point and read each group as an octal digit.
 
    Hexadecimal (base 16) and octal (base 8) are both powers of 2, so the easiest bridge between them is binary.
 
@@ -220,6 +254,8 @@
    - Integer bits are grouped right-to-left from the point; fraction bits left-to-right from the point.
    - Padding zeros go on the far left of the integer part and the far right of the fraction part only.
 
+   </details>
+
 7. **Convert: 15$_{10}$ = (?)$_2$** *[Senior Officer (IT) 2026 nipu bhai mcq 198], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
    (a) 1010  
    (b) 1111  
@@ -227,7 +263,11 @@
    (d) 1001
 
    answer: b — 1111  
-   explanation: **Correct answer: (b) 1111.** $15 = 8 + 4 + 2 + 1$, so every one of the four bits is 1.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 1111.** $15 = 8 + 4 + 2 + 1$, so every one of the four bits is 1.
 
    To change decimal to binary, divide by 2 repeatedly and note each remainder. The remainders, read from the last to the first, form the binary number.
 
@@ -250,6 +290,8 @@
    - 1111 in binary = F in hex = 17 in octal.
    - A group of 4 bits is called a *nibble*; 8 bits make a *byte*.
 
+   </details>
+
 8. **Calculate: 1010$_2$ - 10$_2$ = (?)$_2$** *[Senior Officer (IT) 2026 nipu bhai mcq 198], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
    (a) 1110$_2$  
    (b) 1000$_2$  
@@ -257,7 +299,11 @@
    (d) 1010$_2$
 
    answer: b — 1000$_2$  
-   explanation: **Correct answer: (b) 1000$_2$.** $1010_2 = 10$ and $10_2 = 2$; $10 - 2 = 8 = 1000_2$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 1000$_2$.** $1010_2 = 10$ and $10_2 = 2$; $10 - 2 = 8 = 1000_2$.
 
    Binary subtraction works like decimal subtraction, column by column from the right. The rules are: 0 - 0 = 0, 1 - 0 = 1, 1 - 1 = 0, and 0 - 1 = 1 with a *borrow* of 1 from the next column.
 
@@ -284,6 +330,8 @@
    - Here: 1010 + 1110 (2's complement of 0010) = 1 1000 → drop the carry → 1000.
    - Binary addition rules: 1 + 1 = 10 (sum 0, carry 1), 1 + 1 + 1 = 11 (sum 1, carry 1).
 
+   </details>
+
 9. **What is the decimal value of binary number 111?** *[Officer (IT) 2026 nipu bhai mcq 226], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 865]*  
    (a) 3  
    (b) 5  
@@ -291,7 +339,11 @@
    (d) 9
 
    answer: c — 7  
-   explanation: **Correct answer: (c) 7.** $111_2 = 4 + 2 + 1 = 7$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 7.** $111_2 = 4 + 2 + 1 = 7$.
 
    Each bit has a place value that is a power of 2: from the right, 1, 2, 4. All three bits are 1, so we add all three place values.
 
@@ -307,6 +359,8 @@
    - 3 bits can show $2^3 = 8$ different values (0 to 7) — this is why one octal digit maps to exactly 3 bits.
    - $111_2 = 7_8 = 7_{16} = 7_{10}$.
 
+   </details>
+
 10. **What is the correct binary representation of the IP address 192.168.1.1** *[Officer (IT) 2026 nipu bhai mcq 226], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 864]*  
    (a) 11000000.10101110.00000001.00000001  
    (b) 10100000.10101000.00000001.00000001  
@@ -314,7 +368,11 @@
    (d) 11000000.10101000.00000001.00000001
 
    answer: d — 11000000.10101000.00000001.00000001  
-   explanation: **Correct answer: (d) 11000000.10101000.00000001.00000001.** An IPv4 address has four parts (octets); each is written as its own 8-bit binary number: 192 = 11000000, 168 = 10101000, 1 = 00000001.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 11000000.10101000.00000001.00000001.** An IPv4 address has four parts (octets); each is written as its own 8-bit binary number: 192 = 11000000, 168 = 10101000, 1 = 00000001.
 
    An IPv4 address is 32 bits long. It is split into four 8-bit groups called *octets*, separated by dots. Each octet ranges from 0 to 255. Convert each one separately using the 8-bit place values:
 
@@ -339,6 +397,8 @@
    - 192.168.0.0/16 is a private address block, along with 10.0.0.0/8 and 172.16.0.0/12.
    - Every octet always has exactly 8 bits, so keep leading zeros (1 = 00000001).
 
+   </details>
+
 11. **When the hexadecimal value ABCD in a 32-bit register is logically shifted right by two bits, which of the following is the resulting hexadecimal value?** *[Senior Officer (IT) 2025 nipu bhai mcq 226], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 871]*  
    (a) 2AF3  
    (b) 6AF3  
@@ -346,7 +406,11 @@
    (d) EAF3
 
    answer: a — 2AF3  
-   explanation: **Correct answer: (a) 2AF3.** A logical right shift by 2 moves every bit two places right and fills the empty left bits with 0s. 1010 1011 1100 1101 becomes 0010 1010 1111 0011 = 2AF3.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 2AF3.** A logical right shift by 2 moves every bit two places right and fills the empty left bits with 0s. 1010 1011 1100 1101 becomes 0010 1010 1111 0011 = 2AF3.
 
    A *logical shift* treats the value as a plain row of bits. Shifting right drops the bits that fall off the right end and brings in 0s on the left. (An *arithmetic shift* would copy the sign bit instead.) Here the register is 32 bits, so ABCD really is 0000ABCD — the upper bits are 0, and only 0s come in anyway.
 
@@ -380,6 +444,8 @@
    - Rotate (circular shift) puts the dropped bits back in at the other end.
    - In Java, `>>>` is logical and `>>` is arithmetic right shift.
 
+   </details>
+
 12. **For two 8-bit signed integers A and B in 2's complement format, which of the following will cause an overflow when A and B are added?** *[Senior Officer (IT) 2025 nipu bhai mcq 226], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 874]*  
    (a) 0111 1111 and 1111 1110  
    (b) 0111 1111 and 0111 1110  
@@ -387,7 +453,11 @@
    (d) 1111 1111 and 1111 1111
 
    answer: b — 0111 1111 and 0111 1110  
-   explanation: **Correct answer: (b) 0111 1111 and 0111 1110.** 127 + 126 = 253, which is larger than +127, the biggest 8-bit 2's complement value, so the result overflows.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 0111 1111 and 0111 1110.** 127 + 126 = 253, which is larger than +127, the biggest 8-bit 2's complement value, so the result overflows.
 
    *Overflow* happens when the true result of an addition does not fit in the number of bits available. For 8-bit 2's complement numbers the range is -128 to +127. An MSB (leftmost bit) of 0 means positive; an MSB of 1 means negative.
 
@@ -413,6 +483,8 @@
    - Carry-out matters for unsigned numbers; the overflow flag matters for signed numbers.
    - Adding a positive and a negative number never overflows.
 
+   </details>
+
 13. **Which of the following is the octal equivalent of the hexadecimal number 7B5?** *[Senior Officer (IT) 2025 nipu bhai mcq 227], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 876]*  
    (a) 735  
    (b) 3665  
@@ -420,7 +492,11 @@
    (d) 7561
 
    answer: b — 3665  
-   explanation: **Correct answer: (b) 3665.** Write each hex digit as 4 bits, then regroup the bits into 3s from the right: 011 110 110 101 = 3 6 6 5.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 3665.** Write each hex digit as 4 bits, then regroup the bits into 3s from the right: 011 110 110 101 = 3 6 6 5.
 
    Hexadecimal is base 16 and octal is base 8. Since $16 = 2^4$ and $8 = 2^3$, binary is the bridge: one hex digit = 4 bits, one octal digit = 3 bits.
 
@@ -450,6 +526,8 @@
    - Group from the right for the integer part; pad 0s on the left.
    - B = 11 = 1011, C = 12 = 1100, D = 13 = 1101, E = 14 = 1110, F = 15 = 1111.
 
+   </details>
+
 14. **For a non-negative integer x, which of the following operations gives the remainder after division of x by 8?** *[Senior Officer (IT) 2025 nipu bhai mcq 227], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 877]*  
    (a) Bitwise AND with 7  
    (b) Bitwise AND with 248  
@@ -457,7 +535,11 @@
    (d) Bitwise OR with 15
 
    answer: a — Bitwise AND with 7  
-   explanation: **Correct answer: (a) Bitwise AND with 7.** Because $8 = 2^3$, the remainder of x ÷ 8 is just the last 3 bits of x, and AND with 7 (0000 0111) keeps exactly those 3 bits.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Bitwise AND with 7.** Because $8 = 2^3$, the remainder of x ÷ 8 is just the last 3 bits of x, and AND with 7 (0000 0111) keeps exactly those 3 bits.
 
    A *bitwise AND* compares two numbers bit by bit. The result bit is 1 only if both bits are 1. So a *mask* with 1s keeps bits and a mask with 0s clears them.
 
@@ -482,6 +564,8 @@
    - x × $2^n$ = x << n.
    - x is even when (x AND 1) = 0.
 
+   </details>
+
 15. **What is the decimal representation of the hexadecimal number 123.4?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 882]*  
    (a) 83.25  
    (b) 83.5  
@@ -489,7 +573,11 @@
    (d) 291.5
 
    answer: c — 291.25  
-   explanation: **Correct answer: (c) 291.25.** $(123)_{16} = 256 + 32 + 3 = 291$ and $(0.4)_{16} = 4/16 = 0.25$, so $(123.4)_{16} = 291.25$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 291.25.** $(123)_{16} = 256 + 32 + 3 = 291$ and $(0.4)_{16} = 4/16 = 0.25$, so $(123.4)_{16} = 291.25$.
 
    In hexadecimal (base 16), place values to the left of the point are $16^0 = 1$, $16^1 = 16$, $16^2 = 256$ ... Place values to the right of the point are $16^{-1} = 1/16$, $16^{-2} = 1/256$ ...
 
@@ -513,6 +601,8 @@
    - Binary check: $123.4_{16}$ = 0001 0010 0011 . 0100 = 100100011.01₂ = 256 + 32 + 2 + 1 + 0.25 = 291.25.
    - Octal place values: 1, 8, 64, 512; fraction: 1/8 = 0.125.
 
+   </details>
+
 16. **For an 8-bit binary integer, which operation extracts the most significant 4 bits while making the others zero?** *[Senior Officer (IT) 2025 nipu bhai mcq 228], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 882]*  
    (a) Bitwise AND with 1111 0000  
    (b) Bitwise NAND with 1111 0000  
@@ -520,7 +610,11 @@
    (d) Bitwise XOR with 0000 1111
 
    answer: a — Bitwise AND with 1111 0000  
-   explanation: **Correct answer: (a) Bitwise AND with 1111 0000.** AND keeps a bit where the mask is 1 and makes it 0 where the mask is 0, so the mask 1111 0000 keeps the top 4 bits and clears the bottom 4.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Bitwise AND with 1111 0000.** AND keeps a bit where the mask is 1 and makes it 0 where the mask is 0, so the mask 1111 0000 keeps the top 4 bits and clears the bottom 4.
 
    This trick is called *masking*. A *mask* is a bit pattern you combine with data to pick out, clear, set or flip chosen bits. The upper 4 bits of a byte are called the *high nibble*, and they are the most significant bits.
 
@@ -548,6 +642,8 @@
    - Lower 4 bits: AND with 0000 1111 (0x0F).
    - To move the high nibble down after masking, shift right by 4.
 
+   </details>
+
 17. **In modulo-2 operation, _____ give the same result.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 849]*  
    (a) Addition & division  
    (b) Addition & multiplicationos  
@@ -555,7 +651,11 @@
    (d) Subtraction & addition
 
    answer: d — Subtraction & addition  
-   explanation: **Correct answer: (d) Subtraction & addition.** In modulo-2 arithmetic, both addition and subtraction are the XOR operation, so they always give the same result.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Subtraction & addition.** In modulo-2 arithmetic, both addition and subtraction are the XOR operation, so they always give the same result.
 
    *Modulo-2 arithmetic* means you work only with 0 and 1, and you never carry or borrow. Each bit is handled on its own. Look at the tables:
 
@@ -579,6 +679,8 @@
    - Parity bits are also made with XOR.
    - 1 XOR 1 = 0, 1 XOR 0 = 1, A XOR A = 0, A XOR 0 = A.
 
+   </details>
+
 18. **____ complement method is predominantly used to represent negative numbers in computer systems.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
    (a) 1's  
    (b) 2's  
@@ -586,7 +688,11 @@
    (d) 10'
 
    answer: b — 2's  
-   explanation: **Correct answer: (b) 2's complement.** Almost every modern computer stores negative integers in 2's complement form, because it has only one zero and lets the same adder circuit do both addition and subtraction.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 2's complement.** Almost every modern computer stores negative integers in 2's complement form, because it has only one zero and lets the same adder circuit do both addition and subtraction.
 
    In *2's complement*, a negative number is made by inverting all bits of the positive number (the 1's complement) and adding 1. The leftmost bit then shows the sign: 0 = positive, 1 = negative.
 
@@ -613,6 +719,8 @@
 
    - r's complement = (r−1)'s complement + 1 (e.g. 2's = 1's + 1, 10's = 9's + 1).
 
+   </details>
+
 19. **Which of the following could be the correct interpretation of 10110011?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 850]*  
    (a) 179  
    (b) B3  
@@ -620,7 +728,11 @@
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** The same 8 bits mean different things depending on how you read them: 179 as unsigned binary, B3 as hexadecimal, and −77 as signed 2's complement.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** The same 8 bits mean different things depending on how you read them: 179 as unsigned binary, B3 as hexadecimal, and −77 as signed 2's complement.
 
    A bit pattern has no meaning by itself. The meaning comes from the *interpretation* (number system and signed/unsigned) the program uses.
 
@@ -646,6 +758,8 @@
    - In 1's complement it would be −76.
    - Hex is just a short way to write binary; it does not change the stored bits.
 
+   </details>
+
 20. **Convert $(101.101)_2$ into a decimal number.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 854]*  
    (a) 4.525  
    (b) 4.535  
@@ -653,7 +767,11 @@
    (d) 5.625
 
    answer: d — 5.625  
-   explanation: **Correct answer: (d) 5.625.** Integer part 101 = 5; fraction part .101 = 1/2 + 1/8 = 0.625; total 5.625.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 5.625.** Integer part 101 = 5; fraction part .101 = 1/2 + 1/8 = 0.625; total 5.625.
 
    In a binary number with a point, place values left of the point are 1, 2, 4, 8 ... and place values right of the point are $2^{-1} = 0.5$, $2^{-2} = 0.25$, $2^{-3} = 0.125$ ...
 
@@ -676,6 +794,8 @@
    - Some fractions, like 0.1 decimal, have no exact binary form; they repeat forever.
    - Common values: .1 = 0.5, .01 = 0.25, .11 = 0.75, .001 = 0.125.
 
+   </details>
+
 21. **What is the 2's complement of (65)_{16} number?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 887]*  
    (a) 10011011  
    (b) 10011010  
@@ -683,7 +803,11 @@
    (d) 10011100
 
    answer: a — 10011011  
-   explanation: **Correct answer: (a) 10011011.** $65_{16}$ = 0110 0101. Invert all bits → 1001 1010, then add 1 → 1001 1011.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 10011011.** $65_{16}$ = 0110 0101. Invert all bits → 1001 1010, then add 1 → 1001 1011.
 
    The *2's complement* of a binary number is found in two steps: first invert every bit (this is the *1's complement*), then add 1. It gives the negative of the number, so 10011011 stands for $-65_{16} = -101_{10}$.
 
@@ -721,6 +845,8 @@
    - Shortcut: copy bits from the right up to and including the first 1, then flip all the rest.
    - $65_{16} = 101_{10}$, not 65 decimal — watch the base subscript.
 
+   </details>
+
 22. **What is the result of the binary sum 10101+1011?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 900]*  
    (a) 10000  
    (b) 101010  
@@ -728,7 +854,11 @@
    (d) 111100
 
    answer: c — 100000  
-   explanation: **Correct answer: (c) 100000.** 10101 = 21 and 1011 = 11; 21 + 11 = 32 = 100000 in binary.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 100000.** 10101 = 21 and 1011 = 11; 21 + 11 = 32 = 100000 in binary.
 
    Binary addition goes column by column from the right, with these rules: 0 + 0 = 0, 0 + 1 = 1, 1 + 1 = 0 carry 1, and 1 + 1 + 1 = 1 carry 1.
 
@@ -757,6 +887,8 @@
    - A 1 followed by n zeros in binary is $2^n$ (100000 = 32).
    - A half adder adds 2 bits (Sum = A XOR B, Carry = A AND B); a full adder adds 3 bits (two bits plus a carry-in).
 
+   </details>
+
 23. **The greatest negative number which can be stored in computer that has 8-bits work length and use 2's complement arithmetic is ______.** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
    (a) -256  
    (b) -127  
@@ -764,7 +896,11 @@
    (d) -128
 
    answer: d — -128  
-   explanation: **Correct answer: (d) −128.** An 8-bit 2's complement number ranges from −128 to +127, so the most negative value it can store is −128 (1000 0000).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) −128.** An 8-bit 2's complement number ranges from −128 to +127, so the most negative value it can store is −128 (1000 0000).
 
    In *2's complement*, the leftmost bit (MSB) has a negative weight: $-2^7 = -128$. All other bits have their normal positive weights. So the smallest number is MSB = 1 with all other bits 0:
 
@@ -790,6 +926,8 @@
    - 1000 0000 = −128 has no positive partner; its 2's complement is itself.
    - 1111 1111 = −1.
 
+   </details>
+
 24. **A computer system needs to store 100 different symbols. In this case, how many bits of data is required for each symbol?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
    a) 4  
    b) 5  
@@ -797,7 +935,11 @@
    d) 7
 
    answer: d — 7  
-   explanation: **Correct answer: d) 7.** n bits can make $2^n$ different patterns. $2^6 = 64$ is too few for 100 symbols, but $2^7 = 128$ is enough, so each symbol needs 7 bits.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d) 7.** n bits can make $2^n$ different patterns. $2^6 = 64$ is too few for 100 symbols, but $2^7 = 128$ is enough, so each symbol needs 7 bits.
 
    Every symbol needs its own unique bit pattern (its *code*). With n bits you get $2^n$ patterns. So find the smallest n with $2^n \ge 100$:
 
@@ -821,6 +963,8 @@
    - Unicode uses 8, 16 or 32-bit units (UTF-8, UTF-16, UTF-32).
    - A decoder with n inputs has $2^n$ outputs — the same counting rule.
 
+   </details>
+
 25. **(1111111101)_2 = (?)_{10}** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) 1511  
    (b) 1510  
@@ -828,7 +972,11 @@
    (d) 1537
 
    answer: none of the printed options is correct — see the explanation  
-   explanation: **Correct answer: none of the printed options. $(1111111101)_2 = 1021$.** The number has ten bits; every place value from 512 down to 1 is included except the 2's place.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: none of the printed options. $(1111111101)_2 = 1021$.** The number has ten bits; every place value from 512 down to 1 is included except the 2's place.
 
    The bits and their place values:
 
@@ -849,6 +997,8 @@
    - Quick trick: start from $2^n - 1$ and subtract the place values of the 0 bits.
    - $2^{10} = 1024$ — this is why 1 KB is 1024 bytes.
 
+   </details>
+
 26. **Find out 2's complement value of 11100101.** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) 00011011  
    (b) 00011111  
@@ -856,7 +1006,11 @@
    (d) 00011010
 
    answer: a — 00011011  
-   explanation: **Correct answer: (a) 00011011.** Invert 11100101 to get 00011010, then add 1 to get 00011011.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 00011011.** Invert 11100101 to get 00011010, then add 1 to get 00011011.
 
    The *2's complement* of a number is its 1's complement (all bits flipped) plus 1. It is how a computer finds the negative of a number.
 
@@ -880,6 +1034,8 @@
    - Taking the 2's complement twice gives back the original number.
    - As a signed 8-bit number, 11100101 = −27; its 2's complement 00011011 = +27.
 
+   </details>
+
 27. **(2023)_{10} = (?)_{16}** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    (a) 7E0  
    (b) 7D0  
@@ -887,7 +1043,11 @@
    (d) 7E7
 
    answer: d — 7E7  
-   explanation: **Correct answer: (d) 7E7.** $2023 = 7\times256 + 14\times16 + 7$, and 14 is E in hex, so $2023_{10} = 7E7_{16}$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 7E7.** $2023 = 7\times256 + 14\times16 + 7$, and 14 is E in hex, so $2023_{10} = 7E7_{16}$.
 
    To convert decimal to hexadecimal, divide by 16 again and again and write down each remainder. Remainders 10 to 15 are written as A to F. Read the remainders from bottom to top.
 
@@ -911,6 +1071,8 @@
    - An odd decimal number always ends in an odd hex digit (1, 3, 5, 7, 9, B, D, F) — this alone rules out (a), (b) and (c) here.
    - $7E7_{16}$ = 0111 1110 0111 in binary.
 
+   </details>
+
 28. **A computer has main memory of 960 Kb. What is the exact number of bytes contained in this memory?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) 960x8  
    (খ) 960x1000  
@@ -918,7 +1080,11 @@
    (ঘ) 960x1024x1024
 
    answer: গ — 960x1024  
-   explanation: **Correct answer: (গ) 960 × 1024.** In memory sizes, 1 KB (kilobyte) = $2^{10}$ = 1024 bytes, so 960 KB = 960 × 1024 bytes.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) 960 × 1024.** In memory sizes, 1 KB (kilobyte) = $2^{10}$ = 1024 bytes, so 960 KB = 960 × 1024 bytes.
 
    Computer memory is addressed in powers of 2, so memory units grow by 1024, not 1000:
 
@@ -944,6 +1110,8 @@
    - The strict IEC names for the binary units are KiB, MiB, GiB.
    - Memory with n address lines has $2^n$ locations (10 lines → 1K, 20 lines → 1M).
 
+   </details>
+
 29. **If a processor has 8-bit register, what is the value of (11111111)_2 represented in 2's complement form-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)]*  
    (ক) 255  
    (খ) -1  
@@ -951,7 +1119,11 @@
    (ঘ) 0
 
    answer: খ — -1  
-   explanation: **Correct answer: (খ) −1.** In 8-bit 2's complement, 1111 1111 is −1: its MSB is 1 (negative), and its 2's complement is 0000 0001 = 1.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) −1.** In 8-bit 2's complement, 1111 1111 is −1: its MSB is 1 (negative), and its 2's complement is 0000 0001 = 1.
 
    In *2's complement*, the MSB carries a negative weight ($-2^7 = -128$) and the other bits are positive. So:
 
@@ -977,6 +1149,8 @@
 
    - In 1's complement, 1111 1111 is −0; in sign-magnitude it is −127.
 
+   </details>
+
 30. **নিম্নের কোন লজিক অপারেশনটি সঠিক?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) A+A = 1  
    (খ) AA = 0  
@@ -985,7 +1159,11 @@
    **Ans: গ**
 
    answer: গ — A+1 = 1  
-   explanation: **Correct answer: (গ) A + 1 = 1.** In Boolean algebra, "+" means OR. OR gives 1 if any input is 1, so A OR 1 is always 1, whatever A is.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) A + 1 = 1.** In Boolean algebra, "+" means OR. OR gives 1 if any input is 1, so A OR 1 is always 1, whatever A is.
 
    Boolean algebra works with only two values, 0 and 1. "+" means OR and writing two variables together (AB) means AND. Check A + 1 for both values of A:
 
@@ -1014,6 +1192,8 @@
    - De Morgan: (A + B)' = A'B' and (AB)' = A' + B'.
    - Double negation: (A')' = A.
 
+   </details>
+
 31. **বিসিডি কোডে বিট সংখ্যা কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) 1  
    (খ) 2  
@@ -1022,7 +1202,11 @@
    **Ans: ঘ**
 
    answer: ঘ — 4  
-   explanation: **Correct answer: (ঘ) 4.** BCD (Binary Coded Decimal) writes every decimal digit 0 to 9 with its own 4-bit binary code.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) 4.** BCD (Binary Coded Decimal) writes every decimal digit 0 to 9 with its own 4-bit binary code.
 
    In BCD we do not convert the whole number to binary. Instead, we take each decimal digit separately and replace it with a 4-bit group. Four bits are needed because 3 bits give only 2³ = 8 patterns, which is not enough for ten digits, while 4 bits give 2⁴ = 16 patterns. For example, 59 in BCD is `0101 1001`.
 
@@ -1047,6 +1231,8 @@
    - In BCD addition, if a digit sum is more than 9 (1001), add 6 (0110) to correct it.
    - The older 6-bit *BCD character code* (BCDIC) was a different thing: a 64-character code for letters and digits.
 
+   </details>
+
 32. **বাইনারি পদ্ধতির যোগে 1+1+1 = কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) 10  
    (খ) 11  
@@ -1055,7 +1241,11 @@
    **Ans: খ**
 
    answer: খ — 11  
-   explanation: **Correct answer: (খ) 11.** 1 + 1 + 1 equals 3 in decimal, and 3 is written as `11` in binary.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) 11.** 1 + 1 + 1 equals 3 in decimal, and 3 is written as `11` in binary.
 
    In binary there are only two digits, 0 and 1. When a column adds up to 2 or more, we write the remainder and carry the rest, just like carrying 10 in decimal.
 
@@ -1081,6 +1271,8 @@
    - A **half adder** adds two bits; a **full adder** adds three bits (two inputs and a carry-in), which is exactly the 1 + 1 + 1 case.
    - Full adder: Sum = A ⊕ B ⊕ Cin, Carry = AB + BCin + ACin.
 
+   </details>
+
 33. **bit এর সংখ্যার বিচারে নিচের কোন ক্রমটি সঠিক?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    (ক) \text{byte} > \text{GB} > \text{KB} > \text{TB}  
    (খ) \text{byte} > \text{KB} > \text{GB} > \text{TB}  
@@ -1089,7 +1281,11 @@
    **Ans: খ**
 
    answer: খ — \text{byte} > \text{KB} > \text{GB} > \text{TB}  
-   explanation: **Correct answer: (খ) byte, KB, GB, TB.** This option lists the units in the right order of size, from smallest to largest: byte, kilobyte, gigabyte, terabyte.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) byte, KB, GB, TB.** This option lists the units in the right order of size, from smallest to largest: byte, kilobyte, gigabyte, terabyte.
 
    Note: every option is printed with the ">" sign, which is probably a typing mistake for "<". Read literally, no option is true, because a byte is the *smallest* unit here. But (খ) is the only option that puts the four units in their correct size order, so it is the intended answer.
 
@@ -1124,6 +1320,8 @@
 
    Order to memorise: bit < nibble < byte < KB < MB < GB < TB < PB < EB < ZB < YB.
 
+   </details>
+
 34. **Binary Summation: 1 + 1 + 1 = ?** *[BDCCL 2022 nipu bhai mcq 228]*  
    (a) 10  
    (b) 11  
@@ -1131,7 +1329,11 @@
    (d) 111
 
    answer: b — 11  
-   explanation: **Correct answer: (b) 11.** 1 + 1 + 1 equals 3 in decimal, and 3 is written as `11` in binary.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 11.** 1 + 1 + 1 equals 3 in decimal, and 3 is written as `11` in binary.
 
    In binary there are only two digits, 0 and 1. When a column adds up to 2 or more, we write the remainder and carry the rest, just like carrying 10 in decimal.
 
@@ -1157,6 +1359,8 @@
    - A **half adder** adds two bits; a **full adder** adds three bits (two inputs and a carry-in), which is exactly the 1 + 1 + 1 case.
    - Full adder: Sum = A ⊕ B ⊕ Cin, Carry = AB + BCin + ACin.
 
+   </details>
+
 35. **If a processor has 8-bit register, what is the value of (11111111)$_2$ represented in 2's complement form?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 229], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
    (a) 255  
    (b) – 1  
@@ -1164,7 +1368,11 @@
    (d) 0
 
    answer: b — – 1  
-   explanation: **Correct answer: (b) -1.** In 8-bit 2's complement, `11111111` stands for -1.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) -1.** In 8-bit 2's complement, `11111111` stands for -1.
 
    *2's complement* is the usual way computers store signed (positive and negative) integers. The leftmost bit is the **sign bit**. If it is 0, the number is positive. If it is 1, the number is negative, and its size is found by taking the 2's complement again.
 
@@ -1198,6 +1406,8 @@
    - The leftmost bit (MSB) is the sign bit: 0 = positive, 1 = negative.
    - 2's complement has only **one zero**; 1's complement and sign-magnitude have two (+0 and -0).
 
+   </details>
+
 36. **Which of the following numbers is the next sequence number of 77_8 in Octal number system?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 44 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (ক) 88  
    (খ) 80  
@@ -1205,7 +1415,11 @@
    (ঘ) 99
 
    answer: গ — 100  
-   explanation: **Correct answer: (গ) 100.** Octal uses only the digits 0 to 7, so after 77₈ both digits roll over and the next number is 100₈.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) 100.** Octal uses only the digits 0 to 7, so after 77₈ both digits roll over and the next number is 100₈.
 
    The *octal* number system is base 8. Its digits are 0, 1, 2, 3, 4, 5, 6, 7. When a digit passes 7 it goes back to 0 and carries 1 to the next place, just as decimal 99 is followed by 100.
 
@@ -1232,13 +1446,19 @@
    - 1 octal digit = 3 binary bits; 1 hex digit = 4 binary bits.
    - After 7₈ comes 10₈ (= 8 decimal).
 
+   </details>
+
 37. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)]*  
    a) An exclusive logical sum of N with 0Fh  
    b) A negative logical product of N with 0Fh  
    c) A logical product of N with 0Fh  
 
    answer: c — A logical product of N with 0Fh  
-   explanation: **Correct answer: (c) A logical product of N with 0Fh.** "Logical product" means bitwise AND, and AND with 1 leaves a bit unchanged.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) A logical product of N with 0Fh.** "Logical product" means bitwise AND, and AND with 1 leaves a bit unchanged.
 
    The mask 0Fh in binary is `0000 1111`. Its lower 4 bits are all 1 and its upper 4 bits are all 0. A *mask* is a pattern of bits we combine with a number to keep, set, clear or flip chosen bits. In AND, `x AND 1 = x` and `x AND 0 = 0`. So `N AND 0Fh` copies the lower 4 bits of N exactly and clears the upper 4 bits. The lower 4 bits never change.
 
@@ -1271,6 +1491,8 @@
    - XOR with 1 toggles a bit: use XOR to **flip bits**.
    - 0Fh keeps the low nibble; F0h keeps the high nibble.
 
+   </details>
+
 15.1. **Consider the following relational database–**
     *Order (OrderNumber, OrderDate, Promised Date)*  
     *Orderline (OrderNumber, ProductID, QuantityOrdered)*  
@@ -1291,7 +1513,11 @@
    d. Y = 1%Y
 
    answer: b — Y = 1-Y  
-   explanation: **Correct answer: (b) Y = 1-Y.** When Y is only ever 0 or 1, the expression `1 - Y` swaps the two values, exactly like the if-else.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Y = 1-Y.** When Y is only ever 0 or 1, the expression `1 - Y` swaps the two values, exactly like the if-else.
 
    The given code is a *toggle*: if Y is 0 it becomes 1, otherwise it becomes 0. Check `Y = 1 - Y` for both values:
 
@@ -1320,6 +1546,8 @@
    - XOR with 1 flips a bit; XOR with 0 keeps it.
    - `!` is logical NOT, while `~` is bitwise NOT (`~0` is -1, not 1), so `~Y` is *not* a correct toggle.
 
+   </details>
+
 39. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 89 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 946], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 997]*  
    a. An exclusive logical sum of N with 0Fh  
    b. A logical product of N with 0Fh  
@@ -1327,7 +1555,11 @@
    d. A logical sum of N with 0Fh
 
    answer: b — A logical product of N with 0Fh  
-   explanation: **Correct answer: (b) A logical product of N with 0Fh.** "Logical product" means bitwise AND, and AND with 1 leaves a bit unchanged.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) A logical product of N with 0Fh.** "Logical product" means bitwise AND, and AND with 1 leaves a bit unchanged.
 
    The mask 0Fh in binary is `0000 1111`. Its lower 4 bits are all 1 and its upper 4 bits are all 0. A *mask* is a pattern of bits we combine with a number to keep, set, clear or flip chosen bits. In AND, `x AND 1 = x` and `x AND 0 = 0`. So `N AND 0Fh` copies the lower 4 bits of N exactly and clears the upper 4 bits. The lower 4 bits never change.
 
@@ -1360,6 +1592,8 @@
    - XOR with 1 toggles a bit: use XOR to **flip bits**.
    - 0Fh keeps the low nibble; F0h keeps the high nibble.
 
+   </details>
+
 40. **Which of the following values is the correct value of this hexadecimal code 1F.01B?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 137 (ET: N/A)]*  
    a. 35.0065918  
    b. 32.0065918  
@@ -1367,7 +1601,11 @@
    d. 30.0065918
 
    answer: c — 31.0065918  
-   explanation: **Correct answer: (c) 31.0065918.** 1F₁₆ = 31 and 0.01B₁₆ ≈ 0.0065918, so 1F.01B₁₆ ≈ 31.0065918.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 31.0065918.** 1F₁₆ = 31 and 0.01B₁₆ ≈ 0.0065918, so 1F.01B₁₆ ≈ 31.0065918.
 
    To convert a hexadecimal number to decimal, multiply each digit by a power of 16. Digits left of the point use 16⁰, 16¹, ... Digits right of the point use 16⁻¹, 16⁻², 16⁻³, ... In hex, A = 10, B = 11, ..., F = 15.
 
@@ -1405,6 +1643,8 @@
    - Negative powers: 16⁻¹ = 0.0625, 16⁻² = 0.00390625.
    - Shortcut: FF₁₆ = 255, 100₁₆ = 256.
 
+   </details>
+
 41. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
    a) An exclusive logical sum of N with 0Fh  
    b) A logical sum of N with 0Fh  
@@ -1412,7 +1652,11 @@
    d) A logical product of N with 0Fh
 
    answer: d — A logical product of N with 0Fh  
-   explanation: **Correct answer: (d) A logical product of N with 0Fh.** "Logical product" means bitwise AND, and AND with 1 leaves a bit unchanged.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) A logical product of N with 0Fh.** "Logical product" means bitwise AND, and AND with 1 leaves a bit unchanged.
 
    The mask 0Fh in binary is `0000 1111`. Its lower 4 bits are all 1 and its upper 4 bits are all 0. A *mask* is a pattern of bits we combine with a number to keep, set, clear or flip chosen bits. In AND, `x AND 1 = x` and `x AND 0 = 0`. So `N AND 0Fh` copies the lower 4 bits of N exactly and clears the upper 4 bits. The lower 4 bits never change.
 
@@ -1445,6 +1689,8 @@
    - XOR with 1 toggles a bit: use XOR to **flip bits**.
    - 0Fh keeps the low nibble; F0h keeps the high nibble.
 
+   </details>
+
 42. **Convert the binary number (1011010)_2 into hexadecimal?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
    a) 5B  
    b) 5F  
@@ -1452,7 +1698,11 @@
    d) 5C
 
    answer: c — 5A  
-   explanation: **Correct answer: (c) 5A.** Split 1011010 into groups of 4 bits from the right: `0101 1010`, which is 5 and A.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 5A.** Split 1011010 into groups of 4 bits from the right: `0101 1010`, which is 5 and A.
 
    One hexadecimal digit stands for exactly 4 binary bits (a *nibble*). So to convert binary to hex, group the bits in fours starting from the right side, add leading zeros to the last group if needed, and replace each group by its hex digit.
 
@@ -1476,6 +1726,8 @@
    - Octal ↔ hex: go through binary.
    - 1010 = A, 1011 = B, 1100 = C, 1101 = D, 1110 = E, 1111 = F.
 
+   </details>
+
 43. **‘b’ এর ASCII value কত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)]*  
    A) 66  
    B) 98  
@@ -1483,7 +1735,11 @@
    D) 1
 
    answer: B — 98  
-   explanation: **Correct answer: B) 98.** In ASCII the small letter 'a' has code 97, so 'b' has code 98.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) 98.** In ASCII the small letter 'a' has code 97, so 'b' has code 98.
 
    *ASCII* (American Standard Code for Information Interchange) gives every English letter, digit and common symbol a number from 0 to 127. Letters are stored in alphabetical order, so each next letter is one more than the previous one.
 
@@ -1508,6 +1764,8 @@
    - Standard ASCII is a 7-bit code with 128 characters; codes 0–31 and 127 are control characters.
    - Extended (8-bit) ASCII has 256 characters; Unicode covers all languages.
 
+   </details>
+
 44. **10000000 এর বাইনারী নম্বরটির 2's complement ফরম্যাটের মান কত (৮ বিট)?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    A) 0  
    B) 128  
@@ -1515,7 +1773,11 @@
    D) 256
 
    answer: C — -128  
-   explanation: **Correct answer: C) -128.** In 8-bit 2's complement, `10000000` is the most negative number, -128.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) -128.** In 8-bit 2's complement, `10000000` is the most negative number, -128.
 
    In 2's complement the leftmost bit (MSB) has a *negative* weight. For 8 bits the weights are -128, 64, 32, 16, 8, 4, 2, 1. In `10000000` only the -128 bit is set, so the value is -128.
 
@@ -1548,6 +1810,8 @@
    - The leftmost bit (MSB) is the sign bit: 0 = positive, 1 = negative.
    - 2's complement has only **one zero**; 1's complement and sign-magnitude have two (+0 and -0).
 
+   </details>
+
 45. **Which one is the binary representation of (1234567)_{10}?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
    a) 100101101011010000000  
    b) 1101011011111010001010  
@@ -1555,7 +1819,11 @@
    d) 111111111011010000110
 
    answer: none of the printed options is correct — see the explanation  
-   explanation: **Correct answer: none of the options.** The exact binary form of 1234567 is `100101101011010000111`, and no option matches it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: none of the options.** The exact binary form of 1234567 is `100101101011010000111`, and no option matches it.
 
    To convert decimal to binary, divide by 2 again and again and read the remainders from bottom to top. Doing this for 1234567 gives:
 
@@ -1579,6 +1847,8 @@
    - Binary ↔ hex is easier than binary ↔ decimal: group bits in fours.
    - 2²⁰ = 1,048,576, so any number between about 1 million and 2 million has **21** bits.
 
+   </details>
+
 46. **Among the following which is not a divisor of - (1001011011110000000)_2?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 958], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 989]*  
    a) (2)_{10}  
    b) (64)_{10}  
@@ -1586,7 +1856,11 @@
    d) (256)_{10}
 
    answer: d — (256)_{10}  
-   explanation: **Correct answer: (d) 256.** The number ends in exactly seven 0s, so it is divisible by 2⁷ = 128 but not by 2⁸ = 256.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 256.** The number ends in exactly seven 0s, so it is divisible by 2⁷ = 128 but not by 2⁸ = 256.
 
    In binary, each 0 at the right end means one factor of 2, just as each 0 at the end of a decimal number means one factor of 10. `1001011011110000000` ends in seven zeros, so
 
@@ -1607,6 +1881,8 @@
    - A binary number ending in 1 is odd.
    - Powers of 2: 2⁶ = 64, 2⁷ = 128, 2⁸ = 256, 2¹⁰ = 1024.
 
+   </details>
+
 47. **Number systems used in the computer is known as:** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
    A. Octal System  
    B. Decimal System  
@@ -1614,7 +1890,11 @@
    D. Real System
 
    answer: C — Binary System  
-   explanation: **Correct answer: C. Binary System.** Computers work inside with the binary (base-2) number system, which has only two digits, 0 and 1.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C. Binary System.** Computers work inside with the binary (base-2) number system, which has only two digits, 0 and 1.
 
    A computer is built from electronic switches (transistors). Each switch has two stable states, such as ON/OFF or high voltage/low voltage. These two states map neatly to 1 and 0. That is why all data inside a computer, numbers, text, images, sound, is finally stored as bits (binary digits).
 
@@ -1636,6 +1916,8 @@
    - Bit = binary digit. 8 bits = 1 byte.
    - Hexadecimal is often used to show memory addresses and colours because 1 hex digit = 4 bits.
 
+   </details>
+
 48. **________ are the two symbols present in the binary number system.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
    A. 1 and 2  
    B. 0 and 1  
@@ -1643,7 +1925,11 @@
    D. 5 and 6
 
    answer: B — 0 and 1  
-   explanation: **Correct answer: B. 0 and 1.** Binary is base 2, so it has exactly two symbols, 0 and 1.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B. 0 and 1.** Binary is base 2, so it has exactly two symbols, 0 and 1.
 
    The *base* (or *radix*) of a number system tells how many different digits it uses. A base-b system uses the digits 0 to b−1. For base 2, that is 0 and 1. Each binary digit is called a **bit**.
 
@@ -1660,6 +1946,8 @@
    - In binary, place values are powers of 2: 1, 2, 4, 8, 16, 32, 64, 128.
    - n bits can show 2ⁿ different patterns.
 
+   </details>
+
 49. **How many unique signs could be specified by using ASCII-8?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. 128  
    B. 256  
@@ -1667,7 +1955,11 @@
    D. 65536
 
    answer: B — 256  
-   explanation: **Correct answer: B. 256.** ASCII-8 uses 8 bits for each character, and 8 bits can make 2⁸ = 256 different codes.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B. 256.** ASCII-8 uses 8 bits for each character, and 8 bits can make 2⁸ = 256 different codes.
 
    With n bits you can form 2ⁿ different patterns. Standard ASCII is a 7-bit code, so it has 2⁷ = 128 characters. *ASCII-8* (also called extended or 8-bit ASCII) adds one more bit, which doubles the number to 2⁸ = 256. The first 128 codes are the same as standard ASCII; the extra 128 hold symbols such as accented letters and line-drawing characters.
 
@@ -1689,6 +1981,8 @@
 
    - "Extended ASCII" has no single official standard; examples are ISO 8859-1 and Windows-1252.
 
+   </details>
+
 50. **Which one of the following is equivalent hexadecimal number of (734)_8?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
    A. C1D  
    B. D1C  
@@ -1696,7 +1990,11 @@
    D. 1DC
 
    answer: D — 1DC  
-   explanation: **Correct answer: D. 1DC.** 734₈ = 476 in decimal, and 476 = 1DC₁₆.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D. 1DC.** 734₈ = 476 in decimal, and 476 = 1DC₁₆.
 
    The easiest path from octal to hexadecimal goes through binary. Each octal digit becomes 3 bits, then the bits are regrouped into 4-bit groups for hex.
 
@@ -1717,6 +2015,8 @@
    - Octal ↔ hex: always go through binary.
    - 8² = 64, 8³ = 512; 16² = 256, 16³ = 4096.
 
+   </details>
+
 51. **A nibble is equal to:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
    A) 4-bits  
    B) 6-bits  
@@ -1724,7 +2024,11 @@
    D) 16-bits
 
    answer: A — 4-bits  
-   explanation: **Correct answer: A) 4-bits.** A nibble is a group of 4 bits, which is half of a byte.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) 4-bits.** A nibble is a group of 4 bits, which is half of a byte.
 
    A byte has 8 bits. Splitting it in half gives two nibbles: the *high nibble* (left 4 bits) and the *low nibble* (right 4 bits). The name is a joke on "byte" (bite): a nibble is a small bite.
 
@@ -1747,6 +2051,8 @@
    - One nibble also holds one BCD digit; packed BCD stores two digits per byte.
    - A nibble has 2⁴ = 16 possible values (0 to 15).
 
+   </details>
+
 52. **দশমিক পদ্ধতির সংখ্যা 300_{(10)} কে Hexadecimal এ রূপান্তর করলে কত হবে?** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)]*  
    A) \text{C}3_{(16)}  
    B) 12\text{C}_{(16)}  
@@ -1754,7 +2060,11 @@
    D) \text{A}2\text{C}_{(16)}
 
    answer: B — 12\text{C}_{(16)}  
-   explanation: **Correct answer: B) 12C₍₁₆₎.** 300 = 1×256 + 2×16 + 12, so the hex digits are 1, 2 and C.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) 12C₍₁₆₎.** 300 = 1×256 + 2×16 + 12, so the hex digits are 1, 2 and C.
 
    To convert decimal to hexadecimal, divide by 16 again and again and write down the remainders. Then read them from bottom to top. Remainders 10 to 15 are written as A to F.
 
@@ -1781,6 +2091,8 @@
    - Powers of 16: 16, 256, 4096, 65536.
    - 255 = FF₁₆, 256 = 100₁₆.
 
+   </details>
+
 53. **10101111 ও 00110011 এর Bitwise OR এর ফলাফল কত?** *[BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
    A) 10111111  
    B) 00100011  
@@ -1788,7 +2100,11 @@
    D) 11111111
 
    answer: A — 10111111  
-   explanation: **Correct answer: A) 10111111.** Bitwise OR gives 1 in each position where at least one of the two bits is 1.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) 10111111.** Bitwise OR gives 1 in each position where at least one of the two bits is 1.
 
    *Bitwise OR* compares two numbers bit by bit, in the same position. The result bit is 0 only when both input bits are 0; otherwise it is 1.
 
@@ -1818,6 +2134,8 @@
    - AND is 1 only when both bits are 1; OR is 0 only when both bits are 0; XOR is 1 when the bits differ.
    - In C: `&` AND, `|` OR, `^` XOR, `~` NOT.
 
+   </details>
+
 54. **(\text{B12})_{16} + (\text{5CA})_{16} = ?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
    (a) (10\text{DC})_{16}  
    (b) (\text{AFDC})_{16}  
@@ -1825,7 +2143,11 @@
    (d) (\text{E1DC})_{16}
 
    answer: a — (10\text{DC})_{16}  
-   explanation: **Correct answer: (a) (10DC)₁₆.** Adding column by column in base 16 gives B12 + 5CA = 10DC.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) (10DC)₁₆.** Adding column by column in base 16 gives B12 + 5CA = 10DC.
 
    Hex addition works like decimal addition, but a column carries when its sum reaches 16 (not 10). Use A = 10, B = 11, C = 12, D = 13, E = 14, F = 15.
 
@@ -1847,6 +2169,8 @@
    - F + 1 = 10₁₆; FF + 1 = 100₁₆.
    - For a quick check, convert both numbers to decimal, add, and convert back.
 
+   </details>
+
 55. **What is the largest decimal value that can be represented by 12 bits?** *[BPSC Assistant Maintenance Engineer 2019 compact it 194 (ET: N/A)]*  
    (a) 1024  
    (b) 2048  
@@ -1854,7 +2178,11 @@
    (d) 4095
 
    answer: d — 4095  
-   explanation: **Correct answer: (d) 4095.** With 12 bits the largest unsigned value is 2¹² − 1 = 4096 − 1 = 4095.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 4095.** With 12 bits the largest unsigned value is 2¹² − 1 = 4096 − 1 = 4095.
 
    n bits can make 2ⁿ different patterns. If we count from 0, these patterns stand for 0 up to 2ⁿ − 1. For 12 bits, 2¹² = 4096 patterns, so the values are 0 to 4095. The largest value is the pattern with all bits 1: `1111 1111 1111` = FFF₁₆ = 4095.
 
@@ -1876,6 +2204,8 @@
 
    - Largest unsigned n-bit value: 2ⁿ − 1 (all bits 1).
 
+   </details>
+
 56. **Number of bits in 'BCD' code used in computing are-** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
    A) seven bits  
    B) twelve bits  
@@ -1883,7 +2213,11 @@
    D) six bits
 
    answer: D — six bits  
-   explanation: **Correct answer: D) six bits.** The BCD *character code* (BCDIC) used in early computers was a 6-bit code, so it could hold 2⁶ = 64 characters.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) six bits.** The BCD *character code* (BCDIC) used in early computers was a 6-bit code, so it could hold 2⁶ = 64 characters.
 
    The word BCD is used in two ways, and exams ask both:
 
@@ -1910,6 +2244,8 @@
 
    - EBCDIC = Extended Binary Coded Decimal Interchange Code, used on IBM mainframes.
 
+   </details>
+
 57. **What is the binary of (68)_{10}?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*  
    A) 01000100  
    B) 10000100  
@@ -1917,7 +2253,11 @@
    D) 00010100
 
    answer: A — 01000100  
-   explanation: **Correct answer: A) 01000100.** 68 = 64 + 4, so the bits for 64 and 4 are 1 and all others are 0.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) 01000100.** 68 = 64 + 4, so the bits for 64 and 4 are 1 and all others are 0.
 
    For an 8-bit binary number the place values are 128, 64, 32, 16, 8, 4, 2, 1. Write the decimal number as a sum of these powers of 2 and put a 1 under each one you used.
 
@@ -1941,6 +2281,8 @@
    - Even numbers end in 0 in binary; odd numbers end in 1.
    - Each extra 0 at the right end doubles the value: 17 = `10001`, 34 = `100010`, 68 = `1000100`.
 
+   </details>
+
 58. **1(one) nibble equal to—** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)]*  
    A) 1 but  
    B) 2-bit  
@@ -1948,7 +2290,11 @@
    D) 8-bit
 
    answer: C — 4-bit  
-   explanation: **Correct answer: C) 4-bit.** A nibble is 4 bits, which is half of a byte.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) 4-bit.** A nibble is 4 bits, which is half of a byte.
 
    A byte has 8 bits. Splitting it in half gives two nibbles: the *high nibble* (left 4 bits) and the *low nibble* (right 4 bits).
 
@@ -1971,6 +2317,8 @@
    - One nibble also holds one BCD digit; packed BCD stores two digits per byte.
    - A nibble has 2⁴ = 16 possible values (0 to 15).
 
+   </details>
+
 59. **(2019)_{10} in Binary is ________.** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)]*  
    A) 0000011111100010  
    B) 0000001111110011  
@@ -1978,7 +2326,11 @@
    D) 0000011111100011
 
    answer: D — 0000011111100011  
-   explanation: **Correct answer: D) 0000011111100011.** 2019 = 1024 + 512 + 256 + 128 + 64 + 32 + 2 + 1, which is `11111100011` in binary, padded to 16 bits.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) 0000011111100011.** 2019 = 1024 + 512 + 256 + 128 + 64 + 32 + 2 + 1, which is `11111100011` in binary, padded to 16 bits.
 
    Write 2019 as a sum of powers of 2, starting with the largest one that fits.
 
@@ -2005,6 +2357,8 @@
    - 2¹⁰ = 1024 and 2¹¹ = 2048, so 2019 needs 11 bits.
    - 2047 = `11111111111` (eleven 1s); 2019 = 2047 − 28.
 
+   </details>
+
 60. **(11100010)_2 has a decimal value of ________.** *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)]*  
    A) 252  
    B) 225  
@@ -2012,7 +2366,11 @@
    D) 220
 
    answer: C — 226  
-   explanation: **Correct answer: C) 226.** The 1 bits of 11100010 sit at the places 128, 64, 32 and 2, and 128 + 64 + 32 + 2 = 226.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) 226.** The 1 bits of 11100010 sit at the places 128, 64, 32 and 2, and 128 + 64 + 32 + 2 = 226.
 
    To change binary to decimal, multiply each bit by its place value (a power of 2) and add.
 
@@ -2034,6 +2392,8 @@
    - The number ends in 0, so it is even; that alone removes 225.
    - `11100000` = 224 is a common subnet-mask byte (/27); adding the bit for 2 gives 226.
 
+   </details>
+
 61. **For some base r, the digits which are allowed in its representation are?** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
    A) Digit from 1 to r  
    B) Digit from 0 to r-1  
@@ -2041,7 +2401,11 @@
    D) Digit form 0 to r
 
    answer: B — Digit from 0 to r-1  
-   explanation: **Correct answer: B) Digit from 0 to r-1.** A base-r number system has exactly r different digits, and counting starts at 0, so the largest digit is r-1.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Digit from 0 to r-1.** A base-r number system has exactly r different digits, and counting starts at 0, so the largest digit is r-1.
 
    The **base** (also called the *radix*) of a number system is the number of different symbols it uses. Counting always starts from 0. So with r symbols, the digits are 0, 1, 2, ... up to r-1. When you add 1 to the biggest digit (r-1), you cannot write a new single digit; instead you write `10`, which means "one group of r". That is why the digit r itself never appears.
 
@@ -2061,6 +2425,8 @@
    - In base r, the number written `10` always equals r.
    - A number like `(128)_8` is invalid, because 8 is not a digit in base 8.
 
+   </details>
+
 62. **How many 1's will there be in the binary representation of the following expression (assume a 16-bit number)? 12 + 64 + 128 + 256 + 1024** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1026]*  
    (a) 10  
    (b) 8  
@@ -2068,7 +2434,11 @@
    (d) 9
 
    answer: c — 6  
-   explanation: **Correct answer: (c) 6.** The sum is 1484, and 1484 in binary is `0000 0101 1100 1100`, which has six 1s.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 6.** The sum is 1484, and 1484 in binary is `0000 0101 1100 1100`, which has six 1s.
 
    The trick is that each number in the sum uses different bit positions, so adding them never makes a carry. You can just count the 1s of each term:
 
@@ -2091,6 +2461,8 @@
    - When terms use different bits, the 1s simply add up. If two terms share a bit, a carry happens and the count can drop.
    - Quick powers: $2^8 = 256$, $2^{10} = 1024$, $2^{16} = 65536$.
 
+   </details>
+
 63. **2019 in Binary is---------** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 229], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
    (a) 0000011111100010  
    (b) 0000001111110011  
@@ -2098,7 +2470,11 @@
    (d) 0000011111100011
 
    answer: d — 0000011111100011  
-   explanation: **Correct answer: (d) 0000011111100011.** 2019 in binary is `11111100011`; written as 16 bits it becomes `0000011111100011`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 0000011111100011.** 2019 in binary is `11111100011`; written as 16 bits it becomes `0000011111100011`.
 
    To convert a decimal number to binary, take the largest power of 2 that fits, subtract it, and repeat:
 
@@ -2119,6 +2495,8 @@
    - Grouping the bits in 4s gives hex directly: `0111 1110 0011` = `7E3`.
    - Useful anchor: 2048 = $2^{11}$, so 2019 = 2047 - 28, i.e. eleven 1s minus `11100` (28).
 
+   </details>
+
 64. **11100010 has a decimal value of--------** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 229], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
    (a) 252  
    (b) 225  
@@ -2126,7 +2504,11 @@
    (d) 220
 
    answer: c — 226  
-   explanation: **Correct answer: (c) 226.** Add the place values of the 1 bits: 128 + 64 + 32 + 2 = 226.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 226.** Add the place values of the 1 bits: 128 + 64 + 32 + 2 = 226.
 
    Each bit position in a binary number has a weight that is a power of 2. The rightmost bit is $2^0 = 1$, the next is 2, then 4, 8 and so on.
 
@@ -2145,6 +2527,8 @@
    - Hex shortcut: `1110 0010` = `E2` = 14×16 + 2 = 226.
    - The largest 8-bit value is `11111111` = 255; the range of an unsigned byte is 0 to 255.
 
+   </details>
+
 65. **The Ex-OR of this string 01010101 with 11111111 is ________.** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
    A) 10101010  
    B) 00110100  
@@ -2152,7 +2536,11 @@
    D) 10101001
 
    answer: A — 10101010  
-   explanation: **Correct answer: A) 10101010.** XOR with 1 flips a bit, so XOR with all 1s flips every bit: `01010101` becomes `10101010`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) 10101010.** XOR with 1 flips a bit, so XOR with all 1s flips every bit: `01010101` becomes `10101010`.
 
    **XOR** (exclusive OR) gives 1 when its two input bits are different and 0 when they are the same. So:
 
@@ -2183,6 +2571,8 @@
    | $A \oplus A = 0$ | a value XORed with itself is 0 |
    | $A \oplus \bar{A} = 1$ | a value XORed with its complement is 1 |
 
+   </details>
+
 66. **How many numerical bits of ASCII -8 codes?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)]*  
    A) 2  
    B) 4  
@@ -2190,7 +2580,11 @@
    D) 16
 
    answer: B — 4  
-   explanation: **Correct answer: B) 4.** An ASCII-8 code is 8 bits long, but it is split into **4 zone bits** and **4 numeric (digit) bits**. The question asks only for the numeric bits.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) 4.** An ASCII-8 code is 8 bits long, but it is split into **4 zone bits** and **4 numeric (digit) bits**. The question asks only for the numeric bits.
 
    Older textbooks describe character codes such as BCD, EBCDIC and ASCII as having two parts:
 
@@ -2212,6 +2606,8 @@
    | ASCII-8 | 8 | 4 | 4 | 256 |
    | EBCDIC | 8 | 4 | 4 | 256 |
 
+   </details>
+
 67. **How many bits in Unicode?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
    A) 4  
    B) 8  
@@ -2219,7 +2615,11 @@
    D) 32
 
    answer: C — 16  
-   explanation: **Correct answer: C) 16.** Classic Unicode (version 1.0) was designed as a 16-bit code, and that is the answer exam books expect.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) 16.** Classic Unicode (version 1.0) was designed as a 16-bit code, and that is the answer exam books expect.
 
    **Unicode** is a character set that gives a unique number (a *code point*) to every character of every writing system, including Bangla. The first version, released in 1991, used 16 bits per character, which allows $2^{16} = 65{,}536$ characters. That is why it is often called "16-bit Unicode" in textbooks.
 
@@ -2240,6 +2640,8 @@
 
    - UTF-8 uses 1 to 4 bytes per character; UTF-16 uses 2 or 4 bytes; UTF-32 always uses 4 bytes.
 
+   </details>
+
 68. **On which number system computer does not work?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)]*  
    A) Binary  
    B) Decimal  
@@ -2247,7 +2649,11 @@
    D) Hexadecimal
 
    answer: B — Decimal  
-   explanation: **Correct answer: B) Decimal.** A computer's circuits work only in binary. It never stores or processes numbers in decimal internally; decimal is used only for human input and output.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Decimal.** A computer's circuits work only in binary. It never stores or processes numbers in decimal internally; decimal is used only for human input and output.
 
    A digital circuit has two stable states: ON (high voltage) and OFF (low voltage). These are written as 1 and 0, so the computer's "native" number system is **binary** (base 2). Octal (base 8) and hexadecimal (base 16) are closely tied to binary because 8 = $2^3$ and 16 = $2^4$. One octal digit is exactly 3 bits and one hex digit is exactly 4 bits, so programmers use them as short ways to write binary. Decimal (base 10) has no such link, because 10 is not a power of 2, so the computer must convert decimal numbers to binary before it can use them.
 
@@ -2263,6 +2669,8 @@
    | Hexadecimal | 16 | 4 | direct grouping |
    | Decimal | 10 | — | needs conversion (BCD uses 4 bits per digit) |
 
+   </details>
+
 69. **On which number system does computer work?** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
    (a) Binary  
    (b) Decimal  
@@ -2270,7 +2678,11 @@
    (d) Hexadecimal
 
    answer: a — Binary  
-   explanation: **Correct answer: (a) Binary.** A computer is built from switches that have only two states, ON and OFF, written as 1 and 0. So it works in the **binary** (base 2) number system.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Binary.** A computer is built from switches that have only two states, ON and OFF, written as 1 and 0. So it works in the **binary** (base 2) number system.
 
    Inside a computer, transistors act as tiny switches. A switch is either on (high voltage) or off (low voltage). Two states fit perfectly with binary, which uses only two digits, 0 and 1. Every number, letter, picture and instruction is finally stored as a pattern of these bits. Two-state circuits are also simple and reliable, because it is easy to tell "high" from "low" even with some electrical noise.
 
@@ -2284,6 +2696,8 @@
    - 1 octal digit = 3 bits; 1 hex digit = 4 bits.
    - Binary was made practical for computers through Boolean algebra (George Boole) and Claude Shannon's switching-circuit work.
 
+   </details>
+
 70. **What is the Hexadecimal form of (2016)_{10}?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052], [nipu bhai mcq 228]*  
    A) 5A0  
    B) 7A0  
@@ -2291,7 +2705,11 @@
    D) 7E0
 
    answer: D — 7E0  
-   explanation: **Correct answer: D) 7E0.** 2016 = 7×256 + 14×16 + 0×1, and 14 is written as E in hexadecimal, so $(2016)_{10} = (7E0)_{16}$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) 7E0.** 2016 = 7×256 + 14×16 + 0×1, and 14 is written as E in hexadecimal, so $(2016)_{10} = (7E0)_{16}$.
 
    To convert decimal to hexadecimal, divide by 16 again and again and keep the remainders. Read the remainders from bottom to top.
 
@@ -2317,6 +2735,8 @@
    - Hex place values: 1, 16, 256, 4096.
    - Shortcut via binary: 2016 = `111 1110 0000`, and grouping in 4s gives `7 E 0`.
 
+   </details>
+
 71. **When we subtract 3 from 2, the answer is-** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1053]*  
    A) 0001  
    B) 1101  
@@ -2324,7 +2744,11 @@
    D) 1001
 
    answer: D — 1001  
-   explanation: **Correct answer: D) 1001.** 2 - 3 = -1. In 4-bit **sign-magnitude** form, -1 is a sign bit of 1 followed by the magnitude `001`, which is `1001`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) 1001.** 2 - 3 = -1. In 4-bit **sign-magnitude** form, -1 is a sign bit of 1 followed by the magnitude `001`, which is `1001`.
 
    In **sign-magnitude** representation, the leftmost bit is the sign (0 = positive, 1 = negative) and the other bits hold the size (magnitude) of the number. So:
 
@@ -2350,6 +2774,8 @@
 
    - Computers actually subtract using 2's complement: 2 - 3 = `0010` + `1101` = `1111` = -1.
 
+   </details>
+
 72. **(111111110)$_2$ = ?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 228], [Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
    (a) 256  
    (b) 511  
@@ -2357,7 +2783,11 @@
    (d) 512
 
    answer: c — 510  
-   explanation: **Correct answer: (c) 510.** The bits are eight 1s followed by one 0, so the value is 256 + 128 + 64 + 32 + 16 + 8 + 4 + 2 = 510.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 510.** The bits are eight 1s followed by one 0, so the value is 256 + 128 + 64 + 32 + 16 + 8 + 4 + 2 = 510.
 
    Multiply each bit by its place value (a power of 2) and add:
 
@@ -2377,6 +2807,8 @@
    - Shifting left by one place multiplies by 2; shifting right divides by 2.
    - An even number ends in 0 in binary.
 
+   </details>
+
 73. **What is the hexadecimal value of 1111011011$_2$** *[49th Special BCS nipu bhai mcq 228], [49th Special BCS (Computer Science) nipu bhai mcq 844]*  
    (a) 3BD  
    (b) 3DB  
@@ -2384,7 +2816,11 @@
    (d) 3DA
 
    answer: b — 3DB  
-   explanation: **Correct answer: (b) 3DB.** Group the bits in 4s from the right: `0011 1101 1011` = 3, D (13), B (11).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 3DB.** Group the bits in 4s from the right: `0011 1101 1011` = 3, D (13), B (11).
 
    One hexadecimal digit stands for exactly 4 bits, because $16 = 2^4$. So converting binary to hex is just grouping:
 
@@ -2412,6 +2848,8 @@
    - Binary to octal: group in 3s instead. Here `001 111 011 011` = 1733 in octal.
    - Grouping from the left instead of the right is the most common mistake.
 
+   </details>
+
 ## Logic Gates & Universal Gates (24)
 
 ### Core Logic Gates & Universal Gates (23)
@@ -2423,7 +2861,11 @@
    (d) NOT and NAND
 
    answer: b — NAND and NOR  
-   explanation: **Correct answer: (b) NAND and NOR.** Each of these gates, used alone, can build NOT, AND and OR, and therefore any digital circuit. That is why they are called **universal gates**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) NAND and NOR.** Each of these gates, used alone, can build NOT, AND and OR, and therefore any digital circuit. That is why they are called **universal gates**.
 
    A **universal gate** is a gate that can make every other gate without help from any other gate type. Every Boolean function can be written using AND, OR and NOT. So if one gate type can make those three, it can make anything.
 
@@ -2449,6 +2891,8 @@
    | XOR | 4 | 5 |
    | XNOR | 5 | 4 |
 
+   </details>
+
 2. **What is the result of the logic operation: (1 AND O) OR (1 AND 1)?** *[Officer (IT) 2026 nipu bhai mcq 225], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 863]*  
    (a) 0  
    (b) 1  
@@ -2456,7 +2900,11 @@
    (d) -1
 
    answer: b — 1  
-   explanation: **Correct answer: (b) 1.** (1 AND 0) = 0 and (1 AND 1) = 1, so 0 OR 1 = 1.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 1.** (1 AND 0) = 0 and (1 AND 1) = 1, so 0 OR 1 = 1.
 
    Work from the inside out, just as with brackets in ordinary arithmetic:
 
@@ -2479,6 +2927,8 @@
    - OR: $A + 1 = 1$, $A + 0 = A$.
    - The question writes "O" (letter) for "0" (zero); read it as zero.
 
+   </details>
+
 3. **What is a "Logic Gate" that outputs 1 only if the inputs are diferent (e.g, 1 and 0)** *[Officer (IT) 2026 nipu bhai mcq 226], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 864]*  
    (a) AND  
    (b) OR  
@@ -2486,7 +2936,11 @@
    (d) NAND
 
    answer: c — XOR  
-   explanation: **Correct answer: (c) XOR.** The XOR (exclusive OR) gate outputs 1 only when its two inputs are different, and 0 when they are the same.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) XOR.** The XOR (exclusive OR) gate outputs 1 only when its two inputs are different, and 0 when they are the same.
 
    XOR means "one or the other, but not both". Its Boolean expression is $X = \bar{A}B + A\bar{B}$, written in short as $A \oplus B$. It works like a "difference detector": it says 1 whenever the inputs disagree.
 
@@ -2507,6 +2961,8 @@
    - XOR is used in half adders (sum bit), parity generators and comparators.
    - A half adder: Sum = $A \oplus B$, Carry = $A \cdot B$.
 
+   </details>
+
 4. **____ gate is known as "Anticoincidence".** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 854]*  
    (a) NOR  
    (b) XNOR  
@@ -2514,7 +2970,11 @@
    (d) OR
 
    answer: c — XOR  
-   explanation: **Correct answer: (c) XOR.** The XOR gate is called the **anti-coincidence** gate because its output is 1 only when the inputs do *not* coincide (are not equal).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) XOR.** The XOR gate is called the **anti-coincidence** gate because its output is 1 only when the inputs do *not* coincide (are not equal).
 
    "Coincide" means "match" or "happen together". For a 2-input XOR:
 
@@ -2537,6 +2997,8 @@
    - XNOR = coincidence = equivalence = equality detector = even-parity function.
    - XNOR = NOT of XOR: $\overline{A \oplus B} = AB + \bar{A}\bar{B}$.
 
+   </details>
+
 5. **Which one is a Universal logic gate?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)], [Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)], [Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 884], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1026], [ICB Assistant Programmer 2017 nipu bhai mcq 1034]*  
    (a) NAND  
    (b) AND  
@@ -2544,7 +3006,11 @@
    (d) NOT
 
    answer: a — NAND  
-   explanation: **Correct answer: (a) NAND.** NAND is a **universal gate**: AND, OR and NOT can all be built using NAND gates only, so any digital circuit can be made from NAND alone.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) NAND.** NAND is a **universal gate**: AND, OR and NOT can all be built using NAND gates only, so any digital circuit can be made from NAND alone.
 
    NAND means NOT-AND. Its output is $\overline{A \cdot B}$, which is 0 only when all inputs are 1. Using only NAND gates:
 
@@ -2565,6 +3031,8 @@
    - AND, OR, NOT are the *basic* gates; XOR and XNOR are *derived* (special) gates.
    - De Morgan: $\overline{AB} = \bar{A} + \bar{B}$ and $\overline{A+B} = \bar{A}\bar{B}$ — these laws are why NAND and NOR are universal.
 
+   </details>
+
 6. **What is the lowest number of NAND gates required to make in inverter?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 900]*  
    (a) 1  
    (b) 2  
@@ -2572,7 +3040,11 @@
    (d) 4
 
    answer: a — 1  
-   explanation: **Correct answer: (a) 1.** Join both inputs of a single NAND gate together. The output is $\overline{A \cdot A} = \bar{A}$, which is a NOT gate (inverter).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 1.** Join both inputs of a single NAND gate together. The output is $\overline{A \cdot A} = \bar{A}$, which is a NOT gate (inverter).
 
    An **inverter** (NOT gate) flips its input: 0 becomes 1 and 1 becomes 0. A 2-input NAND gives 0 only when both inputs are 1. If both inputs carry the same signal A:
 
@@ -2599,6 +3071,8 @@
    | XOR | 4 | 5 |
    | XNOR | 5 | 4 |
 
+   </details>
+
 7. **3 ইনপুট বিশিষ্ট NAND গেট এর একটি ইনপুট 0 হলে আউটপুট কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. 0  
    খ. 3  
@@ -2606,7 +3080,11 @@
    ঘ. কোনোটিই নয়
 
    answer: গ — 1  
-   explanation: **Correct answer: (গ) 1.** A NAND gate gives 0 only when **all** of its inputs are 1. If even one input is 0, the output is 1, no matter how many inputs the gate has.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) 1.** A NAND gate gives 0 only when **all** of its inputs are 1. If even one input is 0, the output is 1, no matter how many inputs the gate has.
 
    A 3-input NAND computes $Y = \overline{A \cdot B \cdot C}$. If any input is 0, then $A \cdot B \cdot C = 0$ (AND with 0 is always 0). The NOT of 0 is 1, so $Y = 1$. The value of the other two inputs does not matter.
 
@@ -2632,6 +3110,8 @@
 
    - The input value that fixes the output is called the gate's *controlling value*: 0 for AND/NAND, 1 for OR/NOR.
 
+   </details>
+
 8. **Universal logic gate is:** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) NAND, XOR  
    (b) NOR, XOR  
@@ -2639,7 +3119,11 @@
    (d) NAND, NOR
 
    answer: d — NAND, NOR  
-   explanation: **Correct answer: (d) NAND, NOR.** NAND and NOR are the only two universal gates. Each one alone can build NOT, AND and OR, and so any logic circuit.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) NAND, NOR.** NAND and NOR are the only two universal gates. Each one alone can build NOT, AND and OR, and so any logic circuit.
 
    A **universal gate** is one that can make all other gates without using any other gate type. Both NAND and NOR have an inverting output, which lets them build NOT (by tying inputs together). With NOT available, De Morgan's laws let them build AND and OR too:
 
@@ -2656,6 +3140,8 @@
    - NAND = "negative-OR" ($\overline{AB} = \bar{A}+\bar{B}$); NOR = "negative-AND" ($\overline{A+B} = \bar{A}\bar{B}$).
    - Most TTL ICs are built around NAND (e.g. 7400 is a quad 2-input NAND); 7402 is a quad 2-input NOR.
 
+   </details>
+
 9. **The logic gate that will have a Low output then any one of its inputs is High is ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) NAND gate  
    (খ) AND gate  
@@ -2663,7 +3149,11 @@
    (ঘ) OR gate
 
    answer: গ — NOR gate  
-   explanation: **Correct answer: (গ) NOR gate.** A NOR gate's output is HIGH only when every input is LOW. So if any one input goes HIGH, the output goes LOW.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) NOR gate.** A NOR gate's output is HIGH only when every input is LOW. So if any one input goes HIGH, the output goes LOW.
 
    NOR means NOT-OR: $Y = \overline{A + B}$. An OR gate becomes 1 as soon as any input is 1. NOR inverts that, so as soon as any input is 1 (HIGH), the NOR output is 0 (LOW).
 
@@ -2687,6 +3177,8 @@
    | NAND | any input LOW | all inputs HIGH |
    | NOR | all inputs LOW | any input HIGH |
 
+   </details>
+
 10. **Which one of the following is correct logic operation?** *[BDCCL 2022 nipu bhai mcq 229]*  
    (a) A + A = 1  
    (b) AA = 0  
@@ -2694,7 +3186,11 @@
    (d) A + 1 = 0
 
    answer: c — A + 1 = 1  
-   explanation: **Correct answer: (c) A + 1 = 1.** In Boolean algebra "+" means OR, and OR with 1 is always 1, whatever A is.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) A + 1 = 1.** In Boolean algebra "+" means OR, and OR with 1 is always 1, whatever A is.
 
    Boolean variables can be only 0 or 1. Check A + 1 for both values:
 
@@ -2718,6 +3214,8 @@
    | Absorption | A + AB = A | A(A + B) = A |
    | Involution | $\bar{\bar{A}}$ = A | |
 
+   </details>
+
 11. **In which logic gate output is 1 when all inputs are zero?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. AND  
    খ. NAND  
@@ -2725,7 +3223,11 @@
    ঘ. NOR
 
    answer: ঘ — NOR  
-   explanation: **Correct answer: (ঘ) NOR.** A NOR gate gives 1 when all inputs are 0, and this is the *only* case in which it gives 1. That is the gate the question is pointing at.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) NOR.** A NOR gate gives 1 when all inputs are 0, and this is the *only* case in which it gives 1. That is the gate the question is pointing at.
 
    NOR = NOT-OR, $Y = \overline{A + B}$. With all inputs 0, OR gives 0, and NOT turns it into 1. With any input 1, OR gives 1 and NOR gives 0. So NOR is an "all-zero detector".
 
@@ -2744,6 +3246,8 @@
    | 1 0 | 0 | 1 | 1 | 0 | 1 | 0 |
    | 1 1 | 1 | 1 | 0 | 0 | 0 | 1 |
 
+   </details>
+
 12. **\overline{A}\overline{B}\overline{C}(\overline{A} + \overline{B} + \overline{C}) Which is the simplified form of this?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)]*  
    a) \bar{A} + \bar{B} + \bar{C}  
    b) \bar{A}\bar{B}\bar{C}  
@@ -2751,7 +3255,11 @@
    d) \overline{A B C}
 
    answer: b — \bar{A}\bar{B}\bar{C}  
-   explanation: **Correct answer: b) $\bar{A}\bar{B}\bar{C}$.** Multiply out the bracket: every term contains $\bar{A}\bar{B}\bar{C}$, so the whole expression reduces to $\bar{A}\bar{B}\bar{C}$ (absorption law).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) $\bar{A}\bar{B}\bar{C}$.** Multiply out the bracket: every term contains $\bar{A}\bar{B}\bar{C}$, so the whole expression reduces to $\bar{A}\bar{B}\bar{C}$ (absorption law).
 
    Let $X = \bar{A}\bar{B}\bar{C}$. The expression is $X(\bar{A} + \bar{B} + \bar{C})$.
 
@@ -2775,6 +3283,8 @@
    - De Morgan: $\overline{ABC} = \bar{A}+\bar{B}+\bar{C}$ and $\overline{A+B+C} = \bar{A}\bar{B}\bar{C}$.
    - Do not confuse $\overline{ABC}$ (one long bar = NAND) with $\bar{A}\bar{B}\bar{C}$ (separate bars = NOR).
 
+   </details>
+
 13. **A technician testing a logic circuit sees that the output of a particular INVERTER is stuck LOW while its input is pulsing. Which one of the following is the possible reason for this faulty operation?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
    a) The output of the INVERTER is internally grounded  
    b) The output of the INVERTER is externally grounded  
@@ -2782,7 +3292,11 @@
    d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: d) All of the above.** Any short circuit to ground on the inverter's output line will hold that line LOW, whatever the input does. Each of the three listed faults causes such a short.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d) All of the above.** Any short circuit to ground on the inverter's output line will hold that line LOW, whatever the input does. Each of the three listed faults causes such a short.
 
    An **inverter** (NOT gate) should give a HIGH output when its input is LOW, and a LOW output when its input is HIGH. If the input is pulsing (switching between HIGH and LOW) the output should pulse too. If it stays LOW all the time, something is pulling the output node to 0 V. The output node is connected to three things, and a short in any of them gives the same symptom:
 
@@ -2801,6 +3315,8 @@
    | Floating TTL input | acts as HIGH |
    | Open output | no valid level (floating) |
 
+   </details>
+
 14. **A jet aircraft employs a system for monitoring the rpm, pressure and temperature values of its engines using sensors that operate as described below. A logic circuit controls a cockpit warning light, and a HIGH at the output W activates the warning light. What engine condition will give a warning to the pilot?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 978], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1008]*
    - RPM sensor (R) output = 0 only when speed < 4800 rpm
    - Pressure sensor (P) output = 0 only when pressure < 220 psi
@@ -2812,7 +3328,11 @@
    (d) None of the above
 
    answer: c — Option  
-   explanation: **Correct answer: (c) Option (a) and (b).** The warning logic is $W = T \cdot (P + \bar{R})$: the light comes on when the temperature is high **and** either the pressure is high **or** the speed is low. Both (a) and (b) satisfy this.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Option (a) and (b).** The warning logic is $W = T \cdot (P + \bar{R})$: the light comes on when the temperature is high **and** either the pressure is high **or** the speed is low. Both (a) and (b) satisfy this.
 
    First translate each sensor into a logic level:
 
@@ -2838,6 +3358,8 @@
    - A LOW-active condition (speed too *low*) appears in the expression as a complemented variable, $\bar{R}$.
    - $T(P + \bar{R}) = TP + T\bar{R}$ (distributive law), which is the AND-OR form of the same circuit.
 
+   </details>
+
 15. **Write the name of the Gate:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 217 (ET: N/A)]*  
    A) NOR  
    B) OR  
@@ -2845,7 +3367,11 @@
    D) None
 
    answer: none of the printed options is correct — see the explanation  
-   explanation: **No answer can be given.** The question asks for the name of a gate shown in a figure, but the figure (gate symbol or truth table) is missing from the source, so none of the options can be checked.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **No answer can be given.** The question asks for the name of a gate shown in a figure, but the figure (gate symbol or truth table) is missing from the source, so none of the options can be checked.
 
    To answer this kind of question, look at the shape of the symbol:
 
@@ -2868,6 +3394,8 @@
 
    - In a truth table, NAND is 0 only for all-1 inputs; NOR is 1 only for all-0 inputs.
 
+   </details>
+
 16. **The OR, XOR & AND functions can be performed by ____ of the computer in a CPU.** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
    A) ALU  
    B) CU  
@@ -2875,7 +3403,11 @@
    D) Register
 
    answer: A — ALU  
-   explanation: **Correct answer: A) ALU.** The **Arithmetic Logic Unit (ALU)** is the part of the CPU that does all arithmetic (add, subtract) and all logic operations (AND, OR, XOR, NOT, compare).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) ALU.** The **Arithmetic Logic Unit (ALU)** is the part of the CPU that does all arithmetic (add, subtract) and all logic operations (AND, OR, XOR, NOT, compare).
 
    A CPU (Central Processing Unit) has three main parts:
 
@@ -2900,6 +3432,8 @@
    | IR (Instruction Register) | current instruction |
    | MAR / MDR | memory address / memory data |
 
+   </details>
+
 17. **If A is "10110110", B is "11100000" and C is "10100000", which of the following options is suitable?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
    (a) C = A or B  
    (b) C = ~A  
@@ -2907,7 +3441,11 @@
    (d) C = A and B
 
    answer: d — C = A and B  
-   explanation: **Correct answer: (d) C = A and B.** A bitwise AND of A and B gives `10100000`, which is exactly C.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) C = A and B.** A bitwise AND of A and B gives `10100000`, which is exactly C.
 
    A **bitwise** operation works on each pair of bits in the same position, one column at a time. AND gives 1 only when **both** bits are 1.
 
@@ -2932,6 +3470,8 @@
    | XOR (`^`) | 1 if bits differ | toggle selected bits |
    | NOT (`~`) | flips every bit | 1's complement |
 
+   </details>
+
 18. **When two variables are logically compared, the logic gate that tests the equivalence is–** *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
    A) XNOR  
    B) XOR  
@@ -2939,7 +3479,11 @@
    D) NOR
 
    answer: A — XNOR  
-   explanation: **Correct answer: A) XNOR.** An XNOR gate gives output 1 only when its two inputs are equal, so it "tests equivalence". That is why it is also called the *equivalence gate*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) XNOR.** An XNOR gate gives output 1 only when its two inputs are equal, so it "tests equivalence". That is why it is also called the *equivalence gate*.
 
    XNOR means "exclusive-NOR". It is an XOR gate followed by a NOT. XOR gives 1 when the inputs are **different**, so XNOR gives 1 when the inputs are the **same** (both 0 or both 1). Its expression is $F = AB + \overline{A}\,\overline{B} = \overline{A \oplus B}$, sometimes written $A \odot B$.
 
@@ -2965,6 +3509,8 @@
    - $A \oplus 0 = A$, $A \oplus 1 = \overline{A}$, $A \oplus A = 0$.
    - NAND and NOR are the **universal** gates; XOR and XNOR are not universal.
 
+   </details>
+
 19. **Which of the following options is suitable, if A is “10110110”, B is “11100000” and C is “10100000”?** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)], [nipu bhai mcq 661]*  
    A) C=A or B  
    B) C=\bar{A}  
@@ -2972,7 +3518,11 @@
    D) C=A and B
 
    answer: D — C=A and B  
-   explanation: **Correct answer: D) C = A and B.** A bitwise AND of A = 10110110 and B = 11100000 gives exactly 10100000, which is C.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) C = A and B.** A bitwise AND of A = 10110110 and B = 11100000 gives exactly 10100000, which is C.
 
    In a *bitwise* operation, the two binary numbers are lined up and the gate is applied to each pair of bits in the same position. AND gives 1 only when both bits are 1.
 
@@ -2995,6 +3545,8 @@
    - XOR with a mask **toggles** (flips) bits: bits XORed with 1 are inverted.
    - NOT inverts every bit (1's complement).
 
+   </details>
+
 20. **Which is the universal gate?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1039]*  
    A) NOR  
    B) AND  
@@ -3002,7 +3554,11 @@
    D) OR
 
    answer: A — NOR  
-   explanation: **Correct answer: A) NOR.** NOR is a *universal gate*: any Boolean function, including AND, OR and NOT, can be built using only NOR gates.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) NOR.** NOR is a *universal gate*: any Boolean function, including AND, OR and NOT, can be built using only NOR gates.
 
    A gate is called **universal** (or *functionally complete*) when you can make every other logic circuit from that one gate type alone. Only two basic gates have this property: **NAND** and **NOR**.
 
@@ -3030,6 +3586,8 @@
    - NAND and NOR are the only two universal gates among the standard gates.
    - NAND is preferred in practice (cheaper and faster in CMOS/TTL).
 
+   </details>
+
 21. **Binary circuit elements have** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047], [nipu bhai mcq 718]*  
    A) One stable state  
    B) two stable state  
@@ -3037,7 +3595,11 @@
    D) None of these
 
    answer: B — two stable state  
-   explanation: **Correct answer: B) Two stable states.** A binary circuit element is *bistable*: it can rest in one of exactly two stable states, which stand for 0 and 1.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Two stable states.** A binary circuit element is *bistable*: it can rest in one of exactly two stable states, which stand for 0 and 1.
 
    The binary number system has only two digits, 0 and 1. So the electronic elements that store or process binary data must also have two clearly different conditions, for example a low voltage (0) and a high voltage (1), or a transistor that is OFF or ON. A circuit with two stable states is called a **bistable** circuit. The best-known example is the **flip-flop** (bistable multivibrator), which stays in its state until an input forces it to change. Because each element has two states, it stores exactly **one bit**.
 
@@ -3056,6 +3618,8 @@
 
    - 1 flip-flop stores 1 bit; n flip-flops have $2^n$ states.
 
+   </details>
+
 22. **NAND gates are preferred over other because these ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
    a. Have lower function area  
    b. Can be used to make any gate  
@@ -3063,7 +3627,11 @@
    d. Provide maximum density in a chip
 
    answer: b — Can be used to make any gate  
-   explanation: **Correct answer: (b) Can be used to make any gate.** NAND is a *universal gate*, so a whole digital system can be built from one repeated gate type, which makes design and manufacturing simpler and cheaper.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Can be used to make any gate.** NAND is a *universal gate*, so a whole digital system can be built from one repeated gate type, which makes design and manufacturing simpler and cheaper.
 
    A **universal gate** can produce AND, OR, NOT and every other Boolean function on its own. Because of this, chip makers can fabricate a single kind of gate over and over instead of many different kinds. NAND is also cheap to build: in TTL and CMOS it needs fewer or smaller transistors than NOR and is usually faster, so in practice NAND is the favourite universal gate. For example, NOT is one NAND with inputs tied, AND is two NANDs, and OR is three NANDs.
 
@@ -3079,6 +3647,8 @@
    - NAND gates needed: NOT 1, AND 2, OR 3, XOR 4, XNOR 5.
    - In CMOS, NAND is preferred over NOR because its series transistors are the faster NMOS type.
 
+   </details>
+
 23. **The minimum number of NAND gates required to implement an OR gate is** *[49th Special BCS nipu bhai mcq 227], [49th Special BCS (Computer Science) nipu bhai mcq 844]*  
    (a) 1  
    (b) 2  
@@ -3086,7 +3656,11 @@
    (d) 4
 
    answer: c — 3  
-   explanation: **Correct answer: (c) 3.** Two NAND gates invert A and B, and a third NAND gate combines them: $\overline{\overline{A}\cdot\overline{B}} = A + B$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 3.** Two NAND gates invert A and B, and a third NAND gate combines them: $\overline{\overline{A}\cdot\overline{B}} = A + B$.
 
    The trick is **De Morgan's law**: $\overline{\overline{A}\cdot\overline{B}} = A + B$. A NAND gate computes "NOT of AND". So if we feed it $\overline{A}$ and $\overline{B}$ instead of A and B, it outputs A + B, which is OR.
 
@@ -3116,6 +3690,8 @@
 
    - Tip: NAND is "AND-like", so AND is cheap with NAND (2) and OR is costly (3). NOR is the mirror image.
 
+   </details>
+
 ### Off-topic / Misplaced Content (1)
 
 1. **What is the name of the following symbol?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
@@ -3125,7 +3701,11 @@
    d) SCR
 
    answer: none of the printed options is correct — see the explanation  
-   explanation: **Correct answer: cannot be decided.** The question asks for "the following symbol", but the symbol figure is missing from the source, so none of the options can be confirmed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: cannot be decided.** The question asks for "the following symbol", but the symbol figure is missing from the source, so none of the options can be confirmed.
 
    All four options are semiconductor devices with different circuit symbols. Here is how to tell them apart when the figure is shown:
 
@@ -3147,6 +3727,8 @@
 
    - SCR conducts only after a gate pulse and stays ON until the current falls below the holding current.
 
+   </details>
+
 ## Boolean Algebra & Simplification (13)
 
 1. **The expression A + A' B simplifies to:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 769]*  
@@ -3156,7 +3738,11 @@
    (d) A + B
 
    answer: d — A + B  
-   explanation: **Correct answer: (d) A + B.** Using the distributive law, $A + \overline{A}B = (A + \overline{A})(A + B) = 1 \cdot (A + B) = A + B$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) A + B.** Using the distributive law, $A + \overline{A}B = (A + \overline{A})(A + B) = 1 \cdot (A + B) = A + B$.
 
    This is a standard identity sometimes called the **redundancy law** or the second absorption law. The steps:
 
@@ -3184,6 +3770,8 @@
    - $\overline{A} + AB = \overline{A} + B$.
    - Consensus: $AB + \overline{A}C + BC = AB + \overline{A}C$.
 
+   </details>
+
 2. **In digital logic, what is the simplified output expression Y for a circuit defined by Y = AB + AB’ + A’B?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 793]*  
    (a) A + B  
    (b) AB  
@@ -3191,7 +3779,11 @@
    (d) A xor B
 
    answer: a — A + B  
-   explanation: **Correct answer: (a) A + B.** $Y = AB + A\overline{B} + \overline{A}B$ is 1 for every input except A = 0, B = 0, which is exactly the OR function.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) A + B.** $Y = AB + A\overline{B} + \overline{A}B$ is 1 for every input except A = 0, B = 0, which is exactly the OR function.
 
    **Method 1 — algebra:**
    - Step 1: Group the first two terms: $AB + A\overline{B} = A(B + \overline{B}) = A \cdot 1 = A$.
@@ -3217,6 +3809,8 @@
    - $AB + \overline{A}\,\overline{B} = A \odot B$ (XNOR).
    - For two variables: $\Sigma m(1,2,3)$ = OR, $\Sigma m(3)$ = AND, $\Sigma m(1,2)$ = XOR, $\Sigma m(0,3)$ = XNOR, $\Sigma m(0)$ = NOR, $\Sigma m(0,1,2)$ = NAND.
 
+   </details>
+
 3. **A+AB = A; What type of theorem is this?** *[Senior Officer (IT) 2026 nipu bhai mcq 203], [Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 818]*  
    (a) Associative Theorem  
    (b) Absorption Theorem  
@@ -3224,7 +3818,11 @@
    (d) Complement Theorem
 
    answer: b — Absorption Theorem  
-   explanation: **Correct answer: (b) Absorption Theorem.** In $A + AB = A$, the term AB is "absorbed" by A, because whenever AB is 1, A is already 1.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Absorption Theorem.** In $A + AB = A$, the term AB is "absorbed" by A, because whenever AB is 1, A is already 1.
 
    Proof: $A + AB = A(1 + B) = A \cdot 1 = A$, since $1 + B = 1$. In words: if A = 1, the result is 1 = A; if A = 0, then AB = 0 too, so the result is 0 = A. The extra term never changes the answer, so it disappears. The dual form is $A(A + B) = A$.
 
@@ -3248,9 +3846,14 @@
    | De Morgan | $\overline{A + B} = \overline{A}\,\overline{B}$ | $\overline{AB} = \overline{A} + \overline{B}$ |
    | Involution | $\overline{\overline{A}} = A$ | |
 
+   </details>
+
 4. **What is the simplified form of ((A' + C) · (B + D'))'?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
 
-   explanation: **Correct answer: $AC' + B'D$.** (The question prints no options.) Apply De Morgan's law twice: $((A' + C)(B + D'))' = (A' + C)' + (B + D')' = AC' + B'D$.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: $AC' + B'D$.** (The question prints no options.) Apply De Morgan's law twice: $((A' + C)(B + D'))' = (A' + C)' + (B + D')' = AC' + B'D$.
 
    **De Morgan's laws** tell us how to remove a bar (NOT) that covers a whole expression:
    - $(XY)' = X' + Y'$ — the complement of an AND is the OR of the complements.
@@ -3271,6 +3874,8 @@
    - The **dual** of a function swaps AND ↔ OR and 0 ↔ 1 but does **not** complement the literals.
    - De Morgan's laws are why NAND = "bubbled OR" and NOR = "bubbled AND".
 
+   </details>
+
 5. **The simplified form of the Boolean expression (A+B+AB) (A+C) is–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)]*  
    a) A + B + C  
    b) AB + BC  
@@ -3278,7 +3883,11 @@
    d) ACB
 
    answer: c — A+BC  
-   explanation: **Correct answer: (c) A + BC.** First $A + B + AB$ reduces to $A + B$, and then $(A + B)(A + C) = A + BC$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) A + BC.** First $A + B + AB$ reduces to $A + B$, and then $(A + B)(A + C) = A + BC$.
 
    - Step 1: Absorption: $A + AB = A$, so $A + B + AB = A + B$.
    - Step 2: Now the expression is $(A + B)(A + C)$.
@@ -3298,6 +3907,8 @@
    - $A + AB = A$ and $A(A + B) = A$ — absorption.
    - $A + \overline{A}B = A + B$.
 
+   </details>
+
 6. **Which one of the following has the truth value FALSE for the variables A=TRUE and B=TRUE and C=TRUE?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)]*  
    a. A\bar{B}C + \bar{A}BC  
    b. X = A.\bar{B} + \bar{A}.B  
@@ -3305,7 +3916,11 @@
    d. (A + B) \oplus C \oplus (B + C)
 
    answer: a — A\bar{B}C + \bar{A}BC  
-   explanation: **Correct answer: (a) $A\overline{B}C + \overline{A}BC$.** With A = B = C = 1, every product term in (a) contains a complemented variable, so each term is 0 and the whole expression is FALSE. Note: options (b) and (c) are also FALSE for these inputs, so the question is loosely set; only (d) is TRUE.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) $A\overline{B}C + \overline{A}BC$.** With A = B = C = 1, every product term in (a) contains a complemented variable, so each term is 0 and the whole expression is FALSE. Note: options (b) and (c) are also FALSE for these inputs, so the question is loosely set; only (d) is TRUE.
 
    To evaluate a Boolean expression, put 1 for TRUE and 0 for FALSE. A complemented variable $\overline{X}$ is 0 when X = 1.
 
@@ -3324,6 +3939,8 @@
    - XOR of several bits is 1 when the number of 1s is **odd** (odd-parity rule): $1 \oplus 1 \oplus 1 = 1$, $1 \oplus 1 = 0$.
    - $X \oplus X = 0$, $X \oplus 0 = X$, $X \oplus 1 = \overline{X}$.
 
+   </details>
+
 7. **Which of the logic expressions is equivalent to the digital circuit shown in the figure?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)]*  
    a. X = A.B + \overline{A}.\overline{B}  
    b. X = A.B + \bar{A}.\bar{B}  
@@ -3331,7 +3948,11 @@
    d. X = (\bar{A} + B).(A + \bar{B})
 
    answer: c — X = A.\bar{B} + \bar{A}.B  
-   explanation: **Correct answer: (c) $X = A\overline{B} + \overline{A}B$ (XOR), chosen by elimination.** The circuit figure is missing, but options (a), (b) and (d) are all the same function (XNOR), so they cannot be the single correct answer; only (c) is different.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) $X = A\overline{B} + \overline{A}B$ (XOR), chosen by elimination.** The circuit figure is missing, but options (a), (b) and (d) are all the same function (XNOR), so they cannot be the single correct answer; only (c) is different.
 
    Let us check each option:
    - (a) $AB + \overline{A}\,\overline{B}$ — this is **XNOR** (output 1 when A = B).
@@ -3353,6 +3974,8 @@
    - XNOR SOP form: $AB + \overline{A}\,\overline{B}$; XNOR POS form: $(\overline{A} + B)(A + \overline{B})$.
    - XNOR = $\overline{A \oplus B}$; XNOR is the equality (equivalence) gate.
 
+   </details>
+
 8. **Which of the following logic expressions represents the logic diagram shown?** *[Officer (IT) 2020 nipu bhai mcq 211]*  
    ![Logic diagram of two gate inputs A and B](images/dld-p211-q60-logic-diagram.jpg)
 
@@ -3362,7 +3985,11 @@
    (d) None
 
    answer: c — $X = \overline{A}\,\overline{B} + AB$  
-   explanation: **Correct answer: (c) $X = \overline{A}\,\overline{B} + AB$.** The upper AND gate gets $\overline{A}$ and $\overline{B}$ from the two NOT gates, the lower AND gate gets A and B directly, and the OR gate adds them: $X = \overline{A}\,\overline{B} + AB$, which is the XNOR function.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) $X = \overline{A}\,\overline{B} + AB$.** The upper AND gate gets $\overline{A}$ and $\overline{B}$ from the two NOT gates, the lower AND gate gets A and B directly, and the OR gate adds them: $X = \overline{A}\,\overline{B} + AB$, which is the XNOR function.
 
    How to read a logic diagram: start from the inputs and write the output of each gate, one gate at a time, until you reach the final output.
 
@@ -3384,6 +4011,8 @@
    - $X + \overline{X} = 1$ for any expression X, so $\overline{AB} + AB = 1$.
    - An AND-OR circuit (AND gates feeding an OR) always gives a **sum-of-products (SOP)** expression.
 
+   </details>
+
 9. **What is the simplified form of A'B'C'(A' + B' + C')?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1005]*  
    (a) A' + B' + C'  
    (b) A'B'C'  
@@ -3391,7 +4020,11 @@
    (d) ((ABC)')'
 
    answer: b — A'B'C'  
-   explanation: **Correct answer: (b) $A'B'C'$.** Multiplying $A'B'C'$ into the bracket gives three copies of $A'B'C'$, and $X + X = X$, so the expression equals $A'B'C'$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) $A'B'C'$.** Multiplying $A'B'C'$ into the bracket gives three copies of $A'B'C'$, and $X + X = X$, so the expression equals $A'B'C'$.
 
    - Step 1: Distribute: $A'B'C'(A' + B' + C') = A'B'C'A' + A'B'C'B' + A'B'C'C'$.
    - Step 2: Idempotent law $X\cdot X = X$: each term becomes $A'B'C'$.
@@ -3410,6 +4043,8 @@
    - Absorption: $X(X + Y) = X$ and $X + XY = X$.
    - Idempotent: $X + X = X$, $X\cdot X = X$.
 
+   </details>
+
 10. **According to Boolean algebra the value of (A + AB).(B + AB) is ---** *[Combined Bank Assistant Maintenance Engineer 2019 nipu bhai mcq 203], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
    (a) A  
    (b) B  
@@ -3417,7 +4052,11 @@
    (d) 1
 
    answer: c — AB  
-   explanation: **Correct answer: (c) AB.** By the absorption law, $A + AB = A$ and $B + AB = B$, so $(A + AB)(B + AB) = A \cdot B = AB$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) AB.** By the absorption law, $A + AB = A$ and $B + AB = B$, so $(A + AB)(B + AB) = A \cdot B = AB$.
 
    The **absorption law** says that a term containing a variable is "swallowed" by that variable when they are ORed: $X + XY = X$. Proof: $X + XY = X(1 + Y) = X \cdot 1 = X$, because $1 + Y = 1$.
 
@@ -3443,6 +4082,8 @@
    - $(A + B)(A + C) = A + BC$.
    - $1 + X = 1$, $0 \cdot X = 0$ — null (annulment) laws.
 
+   </details>
+
 11. **According to Boolean algebra the value of: (A + AB) \cdot (B + AB) is-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)]*  
    A) A  
    B) B  
@@ -3450,7 +4091,11 @@
    D) 1
 
    answer: C — AB  
-   explanation: **Correct answer: C) AB.** Absorption reduces $A + AB$ to A and $B + AB$ to B, so the product is $A \cdot B = AB$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) AB.** Absorption reduces $A + AB$ to A and $B + AB$ to B, so the product is $A \cdot B = AB$.
 
    The **absorption law** $X + XY = X$ works because $X + XY = X(1 + Y)$ and $1 + Y = 1$. In words: if X is 1 the result is 1, and if X is 0 the term XY is also 0, so XY never changes the answer.
 
@@ -3475,6 +4120,8 @@
    | Idempotent | $A + A = A$, $AA = A$ |
    | Null | $A + 1 = 1$, $A \cdot 0 = 0$ |
 
+   </details>
+
 12. **Which of the following is the simplified version of Boolean function F = Y(X + XY)** *[49th Special BCS nipu bhai mcq 228]*  
    (a) X.Y  
    (b) X.Y'  
@@ -3482,7 +4129,11 @@
    (d) X'Y
 
    answer: a — X.Y  
-   explanation: **Correct answer: (a) X.Y.** Inside the bracket, $X + XY = X$ by absorption, so $F = Y \cdot X = XY$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) X.Y.** Inside the bracket, $X + XY = X$ by absorption, so $F = Y \cdot X = XY$.
 
    - Step 1: Absorption law: $X + XY = X(1 + Y) = X \cdot 1 = X$.
    - Step 2: So $F = Y(X + XY) = Y \cdot X$.
@@ -3508,6 +4159,8 @@
    - $XY = YX$ and $X + Y = Y + X$ — commutative.
    - $X + X'Y = X + Y$ — redundancy rule.
 
+   </details>
+
 13. **Which of the following is the simplified version of boolean function** *[49th Special BCS (Computer Science) nipu bhai mcq 838]*  
    F = Y (X + XY)? (49th Special BCS-2025 Computer Science (971)) [nipu bhai mcq 838]
 
@@ -3517,7 +4170,11 @@
    (d) X.Y
 
    answer: b — YX  
-   explanation: **Correct answer: (b) YX** (that is, XY). Inside the bracket, $X + XY = X$ by absorption, so $F = Y \cdot X = YX$. Note: options (c) and (d) are both printed as "X.Y", which is the same function as YX, so the option set is faulty; (b) is the key's choice.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) YX** (that is, XY). Inside the bracket, $X + XY = X$ by absorption, so $F = Y \cdot X = YX$. Note: options (c) and (d) are both printed as "X.Y", which is the same function as YX, so the option set is faulty; (b) is the key's choice.
 
    - Step 1: Absorption: $X + XY = X(1 + Y) = X$, since $1 + Y = 1$.
    - Step 2: $F = Y \cdot X = YX$.
@@ -3540,6 +4197,8 @@
    - Identity: $X \cdot 1 = X$, $X + 0 = X$; null: $1 + Y = 1$.
    - When two options are the same expression written differently, both are right; pick the one the key uses.
 
+   </details>
+
 ## Sequential Circuits (Flip-Flops) (13)
 
 1. **In a JK flip-flop, if J = 0, K = 1 and the current state is Q = 1, what will be the next output after one clock pulse?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 795]*  
@@ -3549,7 +4208,11 @@
    (d) The output will be undefined
 
    answer: c — Q will be reset to 0; Q' will be set to 1  
-   explanation: **Correct answer: (c) Q will be reset to 0; Q' will be set to 1.** In a JK flip-flop, J = 0 and K = 1 is the **reset** input, so after the clock pulse Q = 0 and Q' = 1, whatever the old state was.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Q will be reset to 0; Q' will be set to 1.** In a JK flip-flop, J = 0 and K = 1 is the **reset** input, so after the clock pulse Q = 0 and Q' = 1, whatever the old state was.
 
    A **JK flip-flop** is a clocked 1-bit memory with two inputs. J works like "set" and K works like "reset". It changes state only on the active clock edge. Its four input combinations are:
 
@@ -3572,6 +4235,8 @@
    - SR: S = R = 1 is invalid; D: $Q_{next} = D$; T: $Q_{next} = T \oplus Q$.
    - J = K = 1 with a long clock pulse causes the **race-around** problem; a master-slave JK or edge triggering fixes it.
 
+   </details>
+
 2. **Which sequential circuit stores one bit of information?** *[Officer (IT) 2026 nipu bhai mcq 221], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 805]*  
    (a) Encoder  
    (b) Multiplexer  
@@ -3579,7 +4244,11 @@
    (d) Decoder
 
    answer: c — Flip-Flop  
-   explanation: **Correct answer: (c) Flip-Flop.** A flip-flop is a sequential circuit with two stable states, so it can store exactly one bit (0 or 1).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Flip-Flop.** A flip-flop is a sequential circuit with two stable states, so it can store exactly one bit (0 or 1).
 
    A **sequential circuit** is a circuit whose output depends on the present inputs **and** on what was stored before (its *state*). To keep that state it needs a memory element. The simplest memory element is the **flip-flop**: a bistable circuit that stays at 0 or 1 until a clock edge and its inputs tell it to change. One flip-flop = one bit. Registers, counters and static RAM cells are built from flip-flops or latches.
 
@@ -3602,6 +4271,8 @@
 
    - A latch is level-triggered; a flip-flop is edge-triggered.
 
+   </details>
+
 3. **In J-K Flip Flop, when J = 1 K = 1 which mode is used?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
    (a) Set Mode  
    (b) Reset Mode  
@@ -3609,7 +4280,11 @@
    (d) No Change Mode
 
    answer: c — Toggle Mode  
-   explanation: **Correct answer: (c) Toggle Mode.** When J = 1 and K = 1, a JK flip-flop flips its output on every clock pulse: Q becomes $\overline{Q}$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Toggle Mode.** When J = 1 and K = 1, a JK flip-flop flips its output on every clock pulse: Q becomes $\overline{Q}$.
 
    A **JK flip-flop** is an improved SR flip-flop. In the SR flip-flop, S = R = 1 is forbidden because the output becomes unpredictable. The JK design feeds the outputs back to the input gates, so J = K = 1 does something useful instead: it **toggles** (complements) the stored bit. If Q was 0 it becomes 1; if Q was 1 it becomes 0.
 
@@ -3631,6 +4306,8 @@
    - With J = K = 1 and a clock pulse longer than the gate delay, the output may toggle many times: the **race-around condition**. Fix: master-slave JK or edge triggering.
    - JK characteristic equation: $Q_{next} = J\overline{Q} + \overline{K}Q$.
 
+   </details>
+
 4. **The number of states in a 4-bit BCD ripple counter is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 854]*  
    (a) 4  
    (b) 10  
@@ -3638,7 +4315,11 @@
    (d) 5
 
    answer: b — 10  
-   explanation: **Correct answer: (b) 10.** A BCD (decade) counter counts 0000 to 1001 (0 to 9) and then resets to 0000, so it has 10 states, even though its four flip-flops could hold 16.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 10.** A BCD (decade) counter counts 0000 to 1001 (0 to 9) and then resets to 0000, so it has 10 states, even though its four flip-flops could hold 16.
 
    **BCD** means Binary-Coded Decimal: each decimal digit 0–9 is written as a 4-bit binary number. A BCD counter is therefore a **MOD-10** (decade) counter. A plain 4-bit ripple counter would count 0 to 15 ($2^4 = 16$ states). To stop at 9, extra logic watches for the count 1010 (decimal 10). In a ripple counter a NAND gate detects $Q_3 = 1$ and $Q_1 = 1$ and clears all flip-flops, so the count jumps back to 0000. The six codes 1010 to 1111 are unused (invalid) states.
 
@@ -3653,6 +4334,8 @@
    - Decade counter = MOD-10 = BCD counter; it divides the clock frequency by 10.
    - Ring counter with n flip-flops: n states. Johnson (twisted-ring) counter with n flip-flops: 2n states.
 
+   </details>
+
 5. **Basic difference between combinational and sequential circuits lies in:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
    (a) Feedback used  
    (b) Logic gates used  
@@ -3660,7 +4343,11 @@
    (d) None of the above
 
    answer: a — Feedback used  
-   explanation: **Correct answer: (a) Feedback used.** A sequential circuit feeds its stored state (output) back to its input through memory elements, so its output depends on past inputs as well as present ones. A combinational circuit has no feedback and no memory.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Feedback used.** A sequential circuit feeds its stored state (output) back to its input through memory elements, so its output depends on past inputs as well as present ones. A combinational circuit has no feedback and no memory.
 
    A **combinational circuit** (adder, multiplexer, decoder) calculates its output only from the inputs present right now. If you know the inputs, you know the output.
 
@@ -3684,6 +4371,8 @@
    | Clock | Not needed | Usually needed (synchronous) |
    | Examples | Adder, MUX, decoder, encoder | Flip-flop, counter, register, FSM |
 
+   </details>
+
 6. **In which flip flop the present input will be the next output?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893]*  
    (a) S-R  
    (b) J-K  
@@ -3691,7 +4380,11 @@
    (d) T
 
    answer: c — D  
-   explanation: **Correct answer: (c) D.** In a D (data) flip-flop the next output equals the present input: $Q_{next} = D$. On the clock edge, the value on D is simply copied to Q.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) D.** In a D (data) flip-flop the next output equals the present input: $Q_{next} = D$. On the clock edge, the value on D is simply copied to Q.
 
    The **D flip-flop** has just one data input. It is made from an SR or JK flip-flop by putting a NOT gate between the two inputs (S = D, R = D'). This way the inputs can never be equal, so the forbidden SR state and the hold state both disappear. Only two actions remain: D = 0 stores 0, D = 1 stores 1. Because it holds the data for one clock period, it is also called a **delay** flip-flop.
 
@@ -3716,6 +4409,8 @@
 
    - D flip-flops are used to build registers and shift registers.
 
+   </details>
+
 7. **A basic memory storage element in a digital system is:** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
    (a) Flip-flop  
    (b) Counter  
@@ -3723,7 +4418,11 @@
    (d) Encoder
 
    answer: a — Flip-flop  
-   explanation: **Correct answer: (a) Flip-flop.** A flip-flop is a bistable circuit that stores one bit, and it is the basic storage element of sequential logic: registers, counters and memories are built from it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Flip-flop.** A flip-flop is a bistable circuit that stores one bit, and it is the basic storage element of sequential logic: registers, counters and memories are built from it.
 
    A **flip-flop** has two stable states, 0 and 1. It keeps its state until a clock edge together with its inputs tells it to change, so it "remembers" one bit. Group n flip-flops together and you get an n-bit **register**. Connect them so they change in a fixed sequence and you get a **counter**. Static RAM (SRAM) cells use the same latch idea. That is why the flip-flop is called the basic memory element.
 
@@ -3737,6 +4436,8 @@
    - **Latch** = level-triggered (transparent while enable is active); **flip-flop** = edge-triggered (changes only at the clock edge).
    - SRAM cell = 6 transistors forming a latch, no refresh needed; DRAM cell = 1 transistor + 1 capacitor, needs refresh.
    - Types: SR, JK, D, T; master-slave JK removes race-around.
+
+   </details>
 
 8. **Which one is the output of the following digital logic circuit?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 182 (ET: N/A)]*
    ```
@@ -3762,7 +4463,11 @@
    d) BC+C(B+C) + B(B+C)
 
    answer: b — AB+A(B+C) + B(B+C)  
-   explanation: **Correct answer: b) AB + A(B + C) + B(B + C).** The (garbled) diagram shows B and C going into an OR gate to form (B + C), that sum feeding two AND gates, and an OR gate at the end. This is the standard textbook circuit for $AB + A(B + C) + B(B + C)$, which simplifies to $B + AC$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) AB + A(B + C) + B(B + C).** The (garbled) diagram shows B and C going into an OR gate to form (B + C), that sum feeding two AND gates, and an OR gate at the end. This is the standard textbook circuit for $AB + A(B + C) + B(B + C)$, which simplifies to $B + AC$.
 
    How to read such a circuit: name the output of every gate from left to right.
 
@@ -3789,6 +4494,8 @@
    - $X + YZ = (X + Y)(X + Z)$ — distributive.
    - AND gates feeding a final OR gate give a sum-of-products style expression.
 
+   </details>
+
 9. **A binary counter is being pulsed by a 256 kHz clock signal. The output frequency from the last flip flop is 2kHz. Which one of the following is the counting range?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 182 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 993]*  
    a) 0 to 255  
    b) 0 to 128  
@@ -3796,7 +4503,11 @@
    d) None of the above
 
    answer: c — 0 to 127  
-   explanation: **Correct answer: c) 0 to 127.** Each flip-flop divides the frequency by 2. Since $256 \text{ kHz} \div 2 \text{ kHz} = 128 = 2^7$, the counter has 7 flip-flops, and a 7-bit counter counts from 0 to $2^7 - 1 = 127$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) 0 to 127.** Each flip-flop divides the frequency by 2. Since $256 \text{ kHz} \div 2 \text{ kHz} = 128 = 2^7$, the counter has 7 flip-flops, and a 7-bit counter counts from 0 to $2^7 - 1 = 127$.
 
    In a binary (ripple) counter, every flip-flop toggles once for every two pulses it receives, so its output frequency is half of its input frequency. After n flip-flops:
 
@@ -3821,6 +4532,8 @@
    - Ripple counter = asynchronous (each FF clocked by the previous FF); synchronous counter = all FFs share one clock (faster, no ripple delay).
    - Ripple counter maximum clock: $f_{max} = 1 / (n \cdot t_{pd})$.
 
+   </details>
+
 10. **How much data a flip flop can store?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1005]*  
    a) 4-bit data  
    b) 1-bit data  
@@ -3828,7 +4541,11 @@
    d) 3-bit data
 
    answer: b — 1-bit data  
-   explanation: **Correct answer: b) 1-bit data.** A flip-flop has two stable states (0 and 1), so it stores exactly one binary digit (bit).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) 1-bit data.** A flip-flop has two stable states (0 and 1), so it stores exactly one binary digit (bit).
 
    A **flip-flop** is a bistable circuit: it can sit in state 0 or state 1 and stays there until a clock edge and its inputs change it. Two possible states can represent only one bit of information. To store more bits, you use more flip-flops: a 4-bit register needs 4 flip-flops, an 8-bit register needs 8.
 
@@ -3842,6 +4559,8 @@
    - Flip-flops are the basic memory element of sequential circuits.
    - Bit → nibble (4 bits) → byte (8 bits) → word (CPU-dependent, e.g. 32 or 64 bits).
 
+   </details>
+
 11. **যে বর্তনী ১-বিট ডাটা সংরক্ষণ করতে পারে তা হলো-** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)]*  
    A) রেজিস্টার  
    B) এনকোডার  
@@ -3849,7 +4568,11 @@
    D) ফ্লিপ-ফ্লপ
 
    answer: D — ফ্লিপ-ফ্লপ  
-   explanation: **Correct answer: D) ফ্লিপ-ফ্লপ (flip-flop).** A flip-flop is the basic circuit that stores exactly one bit (0 or 1).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) ফ্লিপ-ফ্লপ (flip-flop).** A flip-flop is the basic circuit that stores exactly one bit (0 or 1).
 
    A flip-flop is a *bistable* circuit. Bistable means it has two stable states, and it stays in one of them until an input tells it to change. One state stands for 0 and the other for 1, so one flip-flop remembers one bit. Because it remembers, it is a *sequential* circuit (its output depends on the present input and on what it stored before).
 
@@ -3870,6 +4593,8 @@
    - A latch is level-triggered; a flip-flop is edge-triggered (changes only on a clock edge).
    - Common flip-flop types: SR, JK, D and T.
 
+   </details>
+
 12. **A register circuit is not used in** *[ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
    (a) digital clocks  
    (b) computers  
@@ -3877,7 +4602,11 @@
    (d) none of these
 
    answer: d — none of these  
-   explanation: **Correct answer: (d) none of these.** Registers are used in digital clocks, in computers and in RAM, so there is no option where a register is *not* used.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) none of these.** Registers are used in digital clocks, in computers and in RAM, so there is no option where a register is *not* used.
 
    A *register* is a small group of flip-flops that holds a few bits together, for example 8 flip-flops for one 8-bit byte. A *flip-flop* is a one-bit memory cell. Registers are everywhere in digital systems because almost every system needs to hold a value for a short time.
 
@@ -3892,6 +4621,8 @@
    - Common CPU registers: PC (address of the next instruction), IR (current instruction), MAR (memory address), MDR/MBR (memory data), accumulator.
    - Registers are the fastest storage in the memory hierarchy: registers > cache > main memory (RAM) > secondary storage.
 
+   </details>
+
 13. **The main difference between a latch (L) and a flip flop (FF) is:** *[49th Special BCS (Computer Science) nipu bhai mcq 836]*  
    (a) FF is level-triggered, L is edge-triggered  
    (b) FF is edge-triggered, L is level-triggered  
@@ -3899,7 +4630,11 @@
    (d) L can store more data than a FF
 
    answer: b — FF is edge-triggered, L is level-triggered  
-   explanation: **Correct answer: (b) FF is edge-triggered, L is level-triggered.** A latch reacts for the whole time its enable signal is at the active level, while a flip-flop reacts only at the instant the clock changes.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) FF is edge-triggered, L is level-triggered.** A latch reacts for the whole time its enable signal is at the active level, while a flip-flop reacts only at the instant the clock changes.
 
    Both a latch and a flip-flop store one bit. The difference is *when* they are allowed to change:
    - A **latch** is *level-triggered* (level-sensitive). While the enable input is high (or low, for an active-low latch), the output follows the input. Any change on the input during that time passes straight through. The latch is said to be *transparent*.
@@ -3924,6 +4659,8 @@
 
    - The SR latch has a forbidden state: S = R = 1 for the NOR version.
 
+   </details>
+
 ## Digital Logic & Number Systems (6)
 
 ### Core Digital Logic & Number Systems (4)
@@ -3935,7 +4672,11 @@
    (d) EAF3
 
    answer: a — 2AF3  
-   explanation: **Correct answer: (a) 2AF3.** A logical right shift by 2 moves every bit two places to the right and fills the two empty left bits with 0, which divides the unsigned value by 4.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 2AF3.** A logical right shift by 2 moves every bit two places to the right and fills the two empty left bits with 0, which divides the unsigned value by 4.
 
    *Logical shift* means the new bits that come in are always 0 (unlike an *arithmetic* shift, which copies the sign bit). In a 32-bit register, ABCD is stored as 0000ABCD; the upper zeros stay zero after a right shift, so we only need the low 16 bits.
 
@@ -3964,6 +4705,8 @@
    - Arithmetic right shift keeps the sign bit, so it works for signed (2's complement) numbers.
    - Circular shift (rotate) puts the bits that fall off back on the other end.
 
+   </details>
+
 2. **Which of the following is the Octal equivalent of the hexadecimal number 7B5? [ নিচের হেক্সাডেসিমাল সংখ্যা 7B5-এর সমতুল্য অক্টাল সংখ্যা কী হবে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 216]]*  
    (a) 735  
    (b) 7551  
@@ -3971,7 +4714,11 @@
    (d) 7561
 
    answer: c — 3665  
-   explanation: **Correct answer: (c) 3665.** Convert hex to binary (4 bits per digit), then regroup the bits in threes from the right to get octal.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 3665.** Convert hex to binary (4 bits per digit), then regroup the bits in threes from the right to get octal.
 
    Hexadecimal is base 16 and octal is base 8. Both are powers of 2 (16 = 2⁴, 8 = 2³), so binary is the easy bridge between them.
 
@@ -3998,6 +4745,8 @@
    - Hex letters: A = 10, B = 11, C = 12, D = 13, E = 14, F = 15.
    - Hex to octal and octal to hex always go through binary.
 
+   </details>
+
 3. **What is the result of the binary sum?[ নিচের বাইনারি যোগফলের ফলাফল কত? ] 10101 + 1011** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 505]]*  
    (a) 10000  
    (b) 101010  
@@ -4005,7 +4754,11 @@
    (d) 111100
 
    answer: c — 100000  
-   explanation: **Correct answer: (c) 100000.** 10101 is 21 and 1011 is 11 in decimal; 21 + 11 = 32, and 32 in binary is 100000.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 100000.** 10101 is 21 and 1011 is 11 in decimal; 21 + 11 = 32, and 32 in binary is 100000.
 
    Binary addition follows four simple rules: 0 + 0 = 0, 0 + 1 = 1, 1 + 0 = 1, and 1 + 1 = 10 (write 0, carry 1). Also 1 + 1 + 1 = 11 (write 1, carry 1).
 
@@ -4034,6 +4787,8 @@
    - Binary subtraction is usually done by adding the 2's complement.
    - A half adder adds 2 bits; a full adder adds 2 bits plus a carry-in.
 
+   </details>
+
 4. **Which number system is used internally by a computer? [ কম্পিউটার অভ্যন্তরে কোন সংখ্যা পদ্ধতি ব্যবহার করে? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
    (a) Decimal  
    (b) Octal  
@@ -4041,7 +4796,11 @@
    (d) Hexadecimal
 
    answer: c — Binary  
-   explanation: **Correct answer: (c) Binary.** A computer's circuits have only two stable states (on/off, high/low voltage), so everything inside is stored and processed as 0s and 1s.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Binary.** A computer's circuits have only two stable states (on/off, high/low voltage), so everything inside is stored and processed as 0s and 1s.
 
    The *binary* number system is base 2: it uses only the digits 0 and 1. Each digit is called a *bit*. Electronic switches (transistors) are either on or off, which maps perfectly to 1 and 0. Numbers, text, pictures and instructions are all turned into bit patterns before the computer can work with them.
 
@@ -4061,6 +4820,8 @@
    - 8 bits = 1 byte; 4 bits = 1 nibble.
    - Hex is used for memory addresses and colour codes; octal for Unix file permissions.
 
+   </details>
+
 ### Off-topic / Misplaced Content (2)
 
 1. **Suppose the numbers 7, 5, 1, 8, 3, 6, 0, 9, 4, 2 are inserted in that order into an initially empty binary search tree.The binary search tree uses the usual ordering on natural numbers.What is the in-order traversal sequence of the resultant tree?[ যদি ৭, ৫, ১, ৮, ৩, ৬, ০, ৯, ৪, ২ সংখ্যাগুলো এই ক্রম অনুযায়ী একটি খালি বাইনারি সার্চ ট্রিতে (BST) প্রবেশ করানো হয়, তবে ইন-অর্ডার ট্রাভার্সাল (In-order traversal) সিকোয়েন্স কী হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 506]]*  
@@ -4070,7 +4831,11 @@
    (d) 0 1 2 3 4 5 6 7 8 9
 
    answer: d — 0 1 2 3 4 5 6 7 8 9  
-   explanation: **Correct answer: (d) 0 1 2 3 4 5 6 7 8 9.** In-order traversal of any binary search tree always visits the keys in ascending (sorted) order.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 0 1 2 3 4 5 6 7 8 9.** In-order traversal of any binary search tree always visits the keys in ascending (sorted) order.
 
    A *binary search tree (BST)* keeps every smaller key in the left subtree and every larger key in the right subtree of a node. *In-order traversal* means: visit the left subtree, then the node, then the right subtree. Because left is always smaller and right is always larger, this order prints the keys from smallest to largest. So we do not even need to draw the tree: the answer is the inserted keys sorted.
 
@@ -4106,6 +4871,8 @@
 
    - Pre-order or post-order alone can rebuild a BST, because in-order is just the sorted keys.
 
+   </details>
+
 2. **A binary search tree is constructed by inserting the numbers: 60, 25, 72, 15, 30, 68, 13, 18 in order. The number of nodes in the left sub tree is [ ৬০, ২৫, ৭২, ১৫, ৩০, ৬৮, ১৩, ১৮ এই সংখ্যাগুলো দিয়ে একটি BST তৈরি করলে বাম সাব-ট্রিতে (Left sub tree) কতটি নোড থাকবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 507]]*  
    (a) 4  
    (b) 5  
@@ -4113,7 +4880,11 @@
    (d) 8
 
    answer: b — 5  
-   explanation: **Correct answer: (b) 5.** The root is 60; every key smaller than 60 (25, 15, 30, 13, 18) goes into its left subtree, so the left subtree has 5 nodes.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 5.** The root is 60; every key smaller than 60 (25, 15, 30, 13, 18) goes into its left subtree, so the left subtree has 5 nodes.
 
    In a *binary search tree (BST)*, a new key is compared with the root: if it is smaller it goes left, if larger it goes right, and this repeats until an empty place is found. The first key inserted (60) becomes the root and never moves.
 
@@ -4144,6 +4915,8 @@
    - In-order traversal of a BST gives sorted order: 13 15 18 25 30 60 68 72.
    - Inserting keys already in sorted order makes a skewed BST of height n − 1.
 
+   </details>
+
 ## Combinational Circuits (MUX, Decoder) (6)
 
 1. **An Encoder converts:** *[Officer (IT) 2026 nipu bhai mcq 215], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 806]*  
@@ -4153,7 +4926,11 @@
    (d) Serial to Parallel
 
    answer: b — Multiple input lines into a coded output  
-   explanation: **Correct answer: (b) Multiple input lines into a coded output.** An encoder takes up to 2ⁿ input lines, finds the one that is active (1), and outputs its n-bit binary code.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Multiple input lines into a coded output.** An encoder takes up to 2ⁿ input lines, finds the one that is active (1), and outputs its n-bit binary code.
 
    An *encoder* is a combinational circuit (its output depends only on the present inputs; it has no memory). For example, an 8-to-3 (octal-to-binary) encoder has 8 inputs D0–D7. If only D5 is 1, the output is 101, the binary code for 5. Inside, each output bit is simply an OR of the input lines whose number has a 1 in that bit position.
 
@@ -4177,6 +4954,8 @@
    - A *priority encoder* gives the code of the highest-priority active input when more than one input is 1.
    - Encoder = reverse of decoder; MUX = reverse of DEMUX.
 
+   </details>
+
 2. **A programmable logic array is mainly used for:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 852]*  
    (a) Custom sequential circuits  
    (b) Memory  
@@ -4184,7 +4963,11 @@
    (d) Fixed logic
 
    answer: c — Custom combinational circuits  
-   explanation: **Correct answer: (c) Custom combinational circuits.** A PLA has a programmable AND array followed by a programmable OR array, so it can build any set of sum-of-products (SOP) functions; it has no flip-flops, so it makes combinational logic.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Custom combinational circuits.** A PLA has a programmable AND array followed by a programmable OR array, so it can build any set of sum-of-products (SOP) functions; it has no flip-flops, so it makes combinational logic.
 
    A *Programmable Logic Array (PLA)* is a chip whose connections the user can program. The inputs (and their complements) go into an array of AND gates that make the *product terms* you choose. These product terms then go into an array of OR gates that add them into the output functions. An SOP expression is exactly "OR of ANDs", so a PLA can realise several custom SOP functions at once. Since there is no storage element, the output depends only on the current inputs, which is the definition of a *combinational* circuit.
 
@@ -4207,6 +4990,8 @@
    - PLA is the most flexible but slower and costlier than PAL.
    - CPLD and FPGA are larger programmable devices; FPGAs also contain flip-flops, so they can make sequential circuits.
 
+   </details>
+
 3. **How many select line would be there if the inputs of a MUX are 8?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)]*  
    (a) 2  
    (b) 3  
@@ -4214,7 +4999,11 @@
    (d) 5
 
    answer: b — 3  
-   explanation: **Correct answer: (b) 3.** A multiplexer with 2ⁿ inputs needs n select lines, and 8 = 2³, so it needs 3 select lines.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 3.** A multiplexer with 2ⁿ inputs needs n select lines, and 8 = 2³, so it needs 3 select lines.
 
    A *multiplexer (MUX)* is a combinational circuit that picks one of many input lines and sends it to a single output. The *select lines* carry a binary number that says which input to pick. With n select lines you can write 2ⁿ different numbers, so you can name 2ⁿ inputs. For 8 inputs (I0 to I7) you need the numbers 000 to 111, which is 3 bits.
 
@@ -4240,6 +5029,8 @@
    - A MUX is also called a *data selector*; a DEMUX is a *data distributor* (1 input, 2ⁿ outputs, n select lines).
    - An 8×1 MUX can implement any Boolean function of 3 variables (or of 4 variables using one variable at the data inputs).
 
+   </details>
+
 4. **How many select lines will there be if a MUX has 8 inputs?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 900]*  
    (a) 2  
    (b) 3  
@@ -4247,7 +5038,11 @@
    (d) 5
 
    answer: b — 3  
-   explanation: **Correct answer: (b) 3.** The select lines of a MUX must form a binary number that can name every input, so select lines = log₂(inputs) = log₂ 8 = 3.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 3.** The select lines of a MUX must form a binary number that can name every input, so select lines = log₂(inputs) = log₂ 8 = 3.
 
    A *multiplexer (MUX)* sends one of its many inputs to a single output. Which input goes through is decided by the *select lines*. Each select line is one bit, and n bits can make 2ⁿ different patterns. For 8 inputs we need 8 patterns (000, 001, …, 111), which takes 3 bits, since 2³ = 8. For example, select = 101 passes input I5 to the output.
 
@@ -4262,6 +5057,8 @@
    - Bigger MUXes can be built from smaller ones: an 8×1 MUX needs two 4×1 MUXes plus one 2×1 MUX.
    - MUX, DEMUX, encoder and decoder are all combinational circuits (no memory).
 
+   </details>
+
 5. **A decoder has four input lines. How many output lines will be there?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 900]*  
    (a) 4  
    (b) 8  
@@ -4269,7 +5066,11 @@
    (d) 32
 
    answer: c — 16  
-   explanation: **Correct answer: (c) 16.** A decoder with n inputs has 2ⁿ outputs, so 4 inputs give 2⁴ = 16 output lines.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 16.** A decoder with n inputs has 2ⁿ outputs, so 4 inputs give 2⁴ = 16 output lines.
 
    A *decoder* is a combinational circuit that reads an n-bit binary code and turns on exactly one output line, the one whose number matches the code. Four input bits can form 16 different codes (0000 to 1111), so a full decoder needs 16 outputs, one for each code. For example, input 1010 turns on output 10 only. This is called a 4-to-16 line decoder.
 
@@ -4293,6 +5094,8 @@
    - A decoder with an enable input works as a DEMUX.
    - Each decoder output is one *minterm*, so a decoder plus OR gates can build any Boolean function.
 
+   </details>
+
 6. **Which of the following is a combinational circuit?** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
    (a) Counter  
    (b) Flip flop  
@@ -4300,7 +5103,11 @@
    (d) Register
 
    answer: c — Multiplexor  
-   explanation: **Correct answer: (c) Multiplexor.** A multiplexer's output depends only on its present data and select inputs, and it has no memory, so it is a combinational circuit.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Multiplexor.** A multiplexer's output depends only on its present data and select inputs, and it has no memory, so it is a combinational circuit.
 
    Digital circuits come in two families:
    - A **combinational circuit** has no memory. Its output is fixed by the current inputs only. Examples: adders, subtractors, multiplexers, demultiplexers, encoders, decoders, comparators.
@@ -4324,6 +5131,8 @@
 
    - Sequential circuits are *synchronous* (clocked, all flip-flops change together) or *asynchronous* (no common clock, e.g. ripple counter).
 
+   </details>
+
 ## Adders & Arithmetic Circuits (3)
 
 1. **A Full Adder has:** *[Officer (IT) 2026 nipu bhai mcq 210], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 805]*  
@@ -4333,7 +5142,11 @@
    (d) Four inputs
 
    answer: c — Three inputs and two outputs  
-   explanation: **Correct answer: (c) Three inputs and two outputs.** A full adder adds two bits A and B plus a carry-in (C-IN), and gives a Sum and a Carry-out (C-OUT).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Three inputs and two outputs.** A full adder adds two bits A and B plus a carry-in (C-IN), and gives a Sum and a Carry-out (C-OUT).
 
    A *full adder* is a combinational circuit that adds three single bits. The third input, carry-in, is the carry coming from the previous (lower) bit position. This is what lets full adders be chained to add multi-bit numbers. Its outputs are:
    - Sum = A ⊕ B ⊕ C-IN (⊕ means XOR)
@@ -4361,6 +5174,8 @@
    - An n-bit ripple-carry (parallel) adder uses n full adders.
    - Full adder = 2 half adders + 1 OR gate.
 
+   </details>
+
 2. **If x, y, z are inputs to a Full Adder, the logic expression of carry out is:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
    (a) x'y + x'z + yz  
    (b) x + y + z  
@@ -4368,7 +5183,11 @@
    (d) xy' + xz' + yz
 
    answer: c — xy + xz + yz  
-   explanation: **Correct answer: (c) xy + xz + yz.** The carry-out of a full adder is 1 whenever at least two of its three inputs are 1, and that "majority" condition is written xy + xz + yz.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) xy + xz + yz.** The carry-out of a full adder is 1 whenever at least two of its three inputs are 1, and that "majority" condition is written xy + xz + yz.
 
    A *full adder* adds three bits x, y and z (z is the carry-in). Look at the truth table rows where the carry-out is 1:
 
@@ -4393,6 +5212,8 @@
    - Full subtractor: Difference = x ⊕ y ⊕ z; Borrow = x'y + x'z + yz.
    - In a carry-look-ahead adder: generate G = xy, propagate P = x ⊕ y, and Carry-out = G + P·C-in.
 
+   </details>
+
 3. **A half-adder circuit has:** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
    (a) 1 input, 2 outputs  
    (b) 2 inputs, 2 outputs  
@@ -4400,7 +5221,11 @@
    (d) 3 inputs, 2 outputs
 
    answer: b — 2 inputs, 2 outputs  
-   explanation: **Correct answer: (b) 2 inputs, 2 outputs.** A half adder adds two bits A and B and gives two outputs: Sum and Carry.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 2 inputs, 2 outputs.** A half adder adds two bits A and B and gives two outputs: Sum and Carry.
 
    A *half adder* is the simplest adding circuit. It is combinational (no memory). It is called "half" because it has no carry-in input, so it cannot accept a carry from a previous bit position. Its outputs are:
    - Sum = A ⊕ B (XOR gate)
@@ -4426,6 +5251,8 @@
    - Half adder needs 5 NAND gates or 5 NOR gates; full adder needs 9 NAND or 9 NOR gates.
    - Half subtractor: Difference = A ⊕ B, Borrow = A'B.
 
+   </details>
+
 ## Binary Codes (BCD, Gray, Excess-3) (1)
 
 1. **The number of bit in BCD Code?** *[BDCCL 2022 nipu bhai mcq 229]*  
@@ -4435,7 +5262,11 @@
    (d) 4
 
    answer: d — 4  
-   explanation: **Correct answer: (d) 4.** BCD (Binary Coded Decimal) writes each decimal digit 0–9 with its own 4-bit binary code.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 4.** BCD (Binary Coded Decimal) writes each decimal digit 0–9 with its own 4-bit binary code.
 
    In BCD, we do not convert the whole number to binary. Instead each decimal digit is coded separately. Four bits are needed because three bits can show only 0–7, but we need up to 9 (1001). The usual BCD is the *8421 code*, named after the weights of its four bits.
 
@@ -4452,3 +5283,5 @@
    - Excess-3 code = BCD + 3 (0011); it is self-complementing.
    - Gray code: only one bit changes between two consecutive numbers.
    - BCD is a weighted code; Excess-3 and Gray are unweighted.
+
+   </details>
