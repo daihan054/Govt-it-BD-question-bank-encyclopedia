@@ -37,7 +37,11 @@
    (d) 12
 
    answer: none of the printed options is correct — see the explanation  
-   explanation: **Correct answer: none of the printed options. The final value of x is 3.** The `continue` statement skips the even values of i, so x is increased only for the odd values 1, 3 and 5.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: none of the printed options. The final value of x is 3.** The `continue` statement skips the even values of i, so x is increased only for the odd values 1, 3 and 5.
 
    The `continue` statement tells the loop: "stop this round here and jump to the next round". In a `for` loop, control goes straight to the update part (`i++`) and then to the test (`i <= 5`). Any statement written after `continue` in the body is skipped for that round.
 
@@ -67,6 +71,8 @@
    - In a `while` / `do-while` loop, `continue` jumps to the condition check; in a `for` loop it jumps to the update step first.
    - `i % 2 == 0` tests "i is even"; `i % 2 != 0` tests "i is odd".
 
+   </details>
+
 2. **What is the output for the following C code segment?** *[Combined Bank Senior Officer (IT) 2025 nipu bhai mcq 42], [Combined Bank Senior Officer (IT) 2025 nipu bhai mcq 73], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 821]*  
    ```c
    int i;
@@ -81,7 +87,11 @@
    (d) 05
 
    answer: d — 05  
-   explanation: **Correct answer: (d) 05.** `printf("0")` prints 0 and returns 1, and 1 is true, so `i = 5` runs; then `printf("%d", i)` prints 5 right after the 0.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 05.** `printf("0")` prints 0 and returns 1, and 1 is true, so `i = 5` runs; then `printf("%d", i)` prints 5 right after the 0.
 
    `printf()` is a function, so it gives back a value. That value is the **number of characters it printed**. Here it prints one character, `0`, so it returns 1. In C, any non-zero value counts as true inside an `if`.
 
@@ -111,6 +121,8 @@
    - `printf("%d", printf("Hello"))` prints `Hello5`.
    - `if (printf(""))` is false, because an empty string prints 0 characters.
 
+   </details>
+
 3. **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 884]*
    ```cpp
    int main() {
@@ -129,7 +141,11 @@
    (d) 3 1
 
    answer: b — 3 2  
-   explanation: **Correct answer: (b) 3 2.** x is 3, so the test `x==3` is true, the `if` branch sets `y = 2`, and `cout` prints x, a space, then y.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 3 2.** x is 3, so the test `x==3` is true, the `if` branch sets `y = 2`, and `cout` prints x, a space, then y.
 
    An `if-else` statement checks its condition once. If the condition is true, only the `if` part runs. If it is false, only the `else` part runs. Here `x == 3` compares x with 3 (it does not change x), and the answer is true.
 
@@ -151,6 +167,8 @@
    - `cout <<` (C++) prints values in the order they are chained; `endl` ends the line and flushes the output.
    - Without braces `{ }`, an `if` or `else` controls only the **next one statement**.
 
+   </details>
+
 4. **Find Output:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xviii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 884]*
    ```cpp
    int fun(int *p) {
@@ -169,7 +187,11 @@
    (d) 5
 
    answer: a — 15  
-   explanation: **Correct answer: (a) 15.** `fun` gets the **address** of x, so `*p = *p + 10` changes x itself from 5 to 15, and the function returns that new value.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 15.** `fun` gets the **address** of x, so `*p = *p + 10` changes x itself from 5 to 15, and the function returns that new value.
 
    A pointer is a variable that stores the memory address of another variable. `&x` means "address of x". `*p` means "the value stored at the address in p". When a function receives a pointer, it can read and change the caller's original variable. This is called **pass by pointer** (also called call by address).
 
@@ -197,6 +219,8 @@
 
    - The classic use of pass by pointer is a `swap(&a, &b)` function.
 
+   </details>
+
 5. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 904]*
    ```c
    int main() {
@@ -211,7 +235,11 @@
    (d) 1
 
    answer: c — 0  
-   explanation: **Correct answer: (c) 0.** `>` is left-to-right associative, so `x>y>z` is read as `(x>y)>z` = `(20>10)>5` = `1>5`, which is false, so it prints 0.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 0.** `>` is left-to-right associative, so `x>y>z` is read as `(x>y)>z` = `(20>10)>5` = `1>5`, which is false, so it prints 0.
 
    **Associativity** decides the order in which operators of the **same precedence** are applied. Both `>` operators here have the same precedence, and relational operators group from left to right. A relational operator always gives an `int`: 1 for true and 0 for false.
 
@@ -237,6 +265,8 @@
    - Example: `10 < 20 < 5` becomes `1 < 5`, which is 1 (true) even though 20 < 5 is false.
    - Relational operators have higher precedence than `==` and `!=`, which are higher than `&&` and `||`.
 
+   </details>
+
 6. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 907]*
    ```c
    int main() {
@@ -251,7 +281,11 @@
    (d) 14
 
    answer: a — 11  
-   explanation: **Correct answer: (a) 11.** In binary 11 is `1011` and 3 is `0011`; bitwise OR keeps a 1 wherever either number has a 1, giving `1011`, which is 11.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 11.** In binary 11 is `1011` and 3 is `0011`; bitwise OR keeps a 1 wherever either number has a 1, giving `1011`, which is 11.
 
    The `|` operator is **bitwise OR**. It works on each pair of bits separately. A result bit is 1 if at least one of the two bits is 1, and 0 only when both are 0. Do not confuse it with `||` (logical OR), which only gives 1 or 0.
 
@@ -282,6 +316,8 @@
    - `x | y` is never smaller than the larger of x and y (for non-negative values).
    - `||` would give `11 || 3` = 1.
 
+   </details>
+
 7. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 906]*
    ```c
    int main() {
@@ -297,7 +333,11 @@
    (d) Q, K
 
    answer: b — k, 81  
-   explanation: **Correct answer: (b) k, 81.** `%c` prints the int 107 as the character with ASCII code 107, which is `k`, and `%d` prints the char `'Q'` as its ASCII code, 81. The real output is `k81` (no comma or space), and option (b) is the only one with these two values.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) k, 81.** `%c` prints the int 107 as the character with ASCII code 107, which is `k`, and `%d` prints the char `'Q'` as its ASCII code, 81. The real output is `k81` (no comma or space), and option (b) is the only one with these two values.
 
    A **format specifier** tells `printf` how to show a value. `%c` shows a value as a character. `%d` shows it as a signed decimal integer. In C a `char` is just a small integer, so the same value can be printed either way. **ASCII** is the code table that maps characters to numbers.
 
@@ -324,6 +364,8 @@
 
    (The options are printed with a comma and space, but the program does not print them; the values in (b) are still the correct ones.)
 
+   </details>
+
 8. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 905]*
    ```c
    int main() {
@@ -339,7 +381,11 @@
    (d) muli is printed thrice
 
    answer: d — muli is printed thrice  
-   explanation: **Correct answer: (d) muli is printed thrice.** k takes the values 0.0, 1.0 and 2.0; when k becomes 3.0 the test `k < 3.0` is false and the loop stops.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) muli is printed thrice.** k takes the values 0.0, 1.0 and 2.0; when k becomes 3.0 the test `k < 3.0` is false and the loop stops.
 
    A `for` loop has three parts: initialisation (`k = 0.0`), test (`k < 3.0`) and update (`k++`). The `++` operator works on a `double` too; it simply adds 1.0. Because the loop body is the single `printf` statement, it runs once for each value of k that passes the test.
 
@@ -369,6 +415,8 @@
    - Fractions such as 0.1 are **not** exact. A loop like `for (x = 0.0; x != 1.0; x += 0.1)` may never stop.
    - If the test were `k <= 3.0`, the body would run **four** times (0, 1, 2, 3).
 
+   </details>
+
 9. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 905]*
    ```c
    int main() {
@@ -388,7 +436,11 @@
    (d) 25
 
    answer: c — 10  
-   explanation: **Correct answer: (c) 10.** For each i, the inner loop runs i times, so the total is 0 + 1 + 2 + 3 + 4 = 10.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 10.** For each i, the inner loop runs i times, so the total is 0 + 1 + 2 + 3 + 4 = 10.
 
    In a **nested loop**, the inner loop runs completely for every single round of the outer loop. Here the inner loop's limit depends on the outer variable: `j < i`. So the inner loop runs 0 times when i = 0, once when i = 1, and so on. `count++` adds 1 each time the inner body runs.
 
@@ -419,6 +471,8 @@
    - With n = 5: `j < i` gives 10, `j <= i` gives 15, `j < n` gives 25.
    - This is why such nested loops take $O(n^2)$ time.
 
+   </details>
+
 10. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 906]*
    ```c
    int main() {
@@ -434,7 +488,11 @@
    (d) 11
 
    answer: b — 5  
-   explanation: **Correct answer: (b) 5.** C stores arrays in **row-major order**, so `data[0][2][1]` is at flat position $0 \times 6 + 2 \times 2 + 1 = 5$, and the flat list puts the value 5 there.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 5.** C stores arrays in **row-major order**, so `data[0][2][1]` is at flat position $0 \times 6 + 2 \times 2 + 1 = 5$, and the flat list puts the value 5 there.
 
    A 3D array `data[2][3][2]` is 2 blocks, each block is a 2D array of 3 rows, and each row has 2 elements. **Row-major order** means memory is filled with the last index changing fastest. A flat initialiser such as `{0,1,2,...,11}` fills the cells in exactly that order. Here each value equals its own position, which makes it easy.
 
@@ -465,6 +523,8 @@
    - Only the **first** dimension may be left empty in a declaration: `int a[][3][2] = {...};` is valid.
    - C and C++ use row-major order; Fortran and MATLAB use column-major order.
 
+   </details>
+
 11. **Which of the following Output of this program?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*
    ```c
    #include <stdio.h>
@@ -482,7 +542,11 @@
    (D) 0 0 0 0
 
    answer: A — 4 3 2 1  
-   explanation: **Correct answer: (A) 4 3 2 1.** `i` is `static`, so only one copy exists for all the recursive calls of `main()`; each call decreases it by 1 and prints it, until `--i` makes it 0 and the `if` fails.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (A) 4 3 2 1.** `i` is `static`, so only one copy exists for all the recursive calls of `main()`; each call decreases it by 1 and prints it, until `--i` makes it 0 and the `if` fails.
 
    A **static** local variable is created once, before the program starts using it, and it keeps its value between function calls. Its initialiser `= 5` runs only one time, not on every call. Calling `main()` from inside `main()` is allowed in C; it is ordinary **recursion** (a function calling itself).
 
@@ -513,6 +577,8 @@
    - Static lives till the program ends but is visible only inside its block.
    - `--i` changes first then uses; `i--` uses the old value then changes.
 
+   </details>
+
 12. **Given Output:** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*
    ```c
    #include <stdio.h>
@@ -529,7 +595,11 @@
    (D) Compiler Error
 
    answer: A — 0  
-   explanation: **Correct answer: (A) 0.** y is 0, so `y != 0` is false, and a false comparison in C gives the int value 0, which is stored in x and printed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (A) 0.** y is 0, so `y != 0` is false, and a false comparison in C gives the int value 0, which is stored in x and printed.
 
    `!=` is the **not-equal** operator. Like every relational and equality operator in C, it does not give `true`/`false` words; it gives an `int`: **1** if the relation holds and **0** if it does not. That number can be stored in an int variable directly, as done here.
 
@@ -551,6 +621,8 @@
    - `!x` gives 1 if x is 0, else 0. So `!!x` turns any non-zero value into 1.
    - In conditions, any non-zero value counts as true, including negative numbers.
 
+   </details>
+
 13. **What will be the output of this C program?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 968]*
    ```c
    #include<stdio.h>
@@ -567,7 +639,11 @@
    d) The program has errors and will not run.
 
    answer: b — 57  
-   explanation: **Correct answer: (b) 57.** `5*p+5.0` is computed in floating point as 57.5, and storing it in an `int` drops the fraction, so `a` is 57 and `%d` prints 57.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 57.** `5*p+5.0` is computed in floating point as 57.5, and storing it in an `int` drops the fraction, so `a` is 57 and `%d` prints 57.
 
    When an expression mixes `int` and `float`/`double`, C first converts the int to floating point (**implicit type conversion** or "type promotion"), so the arithmetic is done without losing the .5. But when the result is **assigned** to an `int` variable, C converts it again, this time from floating point to integer. That conversion **truncates**: it simply throws away the fractional part (toward zero). It does not round.
 
@@ -592,6 +668,8 @@
    - Type promotion order in an expression: `char`/`short` -> `int` -> `long` -> `float` -> `double` -> `long double`.
    - A cast like `(int)` is **explicit** conversion; the assignment here is **implicit**.
 
+   </details>
+
 14. **What will be the output of the following C code?** *[Officer (IT) 2024 nipu bhai mcq 71]*  
    ```c
    int main() {
@@ -607,7 +685,11 @@
    (d) 1
 
    answer: c — 0  
-   explanation: **Correct answer: (c) 0.** `x>y>z` is grouped left to right as `(x>y)>z`; `20>10` gives 1, and `1>5` gives 0.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 0.** `x>y>z` is grouped left to right as `(x>y)>z`; `20>10` gives 1, and `1>5` gives 0.
 
    Both `>` operators have the same precedence, so **associativity** decides the order. Relational operators are left-to-right associative. Each comparison returns an `int`, 1 for true and 0 for false, and that 1 or 0 is what gets compared in the next step.
 
@@ -630,6 +712,8 @@
    - Example: `10 < 20 < 5` becomes `1 < 5`, which is 1 (true) even though 20 < 5 is false.
    - Relational operators have higher precedence than `==` and `!=`, which are higher than `&&` and `||`.
 
+   </details>
+
 15. **What will be the output of the following C code?** *[Officer (IT) 2024 nipu bhai mcq 71]*  
    ```c
    int main() {
@@ -646,7 +730,11 @@
    (d) muli is printed thrice
 
    answer: d — muli is printed thrice  
-   explanation: **Correct answer: (d) muli is printed thrice.** The loop runs for k = 0.0, 1.0 and 2.0; at k = 3.0 the test `k < 3.0` fails.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) muli is printed thrice.** The loop runs for k = 0.0, 1.0 and 2.0; at k = 3.0 the test `k < 3.0` fails.
 
    A `double` can be a loop counter. `k++` adds 1.0 to it. The body is just the one `printf`, so it runs once for every value of k that passes the test.
 
@@ -673,6 +761,8 @@
    - Fractions such as 0.1 are **not** exact. A loop like `for (x = 0.0; x != 1.0; x += 0.1)` may never stop.
    - If the test were `k <= 3.0`, the body would run **four** times (0, 1, 2, 3).
 
+   </details>
+
 16. **What will be the output of the following C code?** *[Officer (IT) 2024 nipu bhai mcq 71]*  
    ```c
    int main() {
@@ -694,7 +784,11 @@
    (d) 25
 
    answer: c — 10  
-   explanation: **Correct answer: (c) 10.** The inner loop runs i times for each i from 0 to 4, so `count` = 0 + 1 + 2 + 3 + 4 = 10.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 10.** The inner loop runs i times for each i from 0 to 4, so `count` = 0 + 1 + 2 + 3 + 4 = 10.
 
    In a nested loop the inner loop runs fully for every round of the outer loop. Here the inner limit is `j < i`, so the number of inner runs grows by one each time.
 
@@ -725,6 +819,8 @@
    - With n = 5: `j < i` gives 10, `j <= i` gives 15, `j < n` gives 25.
    - This is why such nested loops take $O(n^2)$ time.
 
+   </details>
+
 17. **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*
    ```c
    void main() {
@@ -738,7 +834,11 @@
    (d) Error
 
    answer: c — garbage values  
-   explanation: **Correct answer: (c) garbage values.** Each variable is used in its own initialiser (`int i = i++`) before it has any value, so it starts as an uninitialised local variable and the program prints unpredictable (garbage) numbers.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) garbage values.** Each variable is used in its own initialiser (`int i = i++`) before it has any value, so it starts as an uninitialised local variable and the program prints unpredictable (garbage) numbers.
 
    In C, a variable's **scope starts right after its own name** in the declaration. So in `int i = i++;` the `i` on the right side is the new `i` itself, which has not been given a value yet. A local (auto) variable that has not been initialised holds a **garbage value**, meaning whatever bits happened to be in that memory. Reading it, and also modifying it with `++` inside its own initialisation, is **undefined behaviour**: the C standard does not say what must happen, so the output can differ between compilers and runs.
 
@@ -756,6 +856,8 @@
    - `i = i++;` and `printf("%d %d", i++, i++);` are also undefined behaviour.
    - Turn on warnings (`gcc -Wall`) to catch uses of uninitialised variables.
    - `void main()` is non-standard; the standard form is `int main(void)`.
+
+   </details>
 
 18. **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*
    ```c
@@ -775,7 +877,11 @@
    (d) None of these
 
    answer: b — Compiler Error  
-   explanation: **Correct answer: (b) Compiler Error.** In C you cannot give a structure member a value inside the structure declaration, so `int x=3;` and `char name[] = "hello";` inside `struct xx` are rejected by the compiler.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Compiler Error.** In C you cannot give a structure member a value inside the structure declaration, so `int x=3;` and `char name[] = "hello";` inside `struct xx` are rejected by the compiler.
 
    A **structure declaration** only describes a new type: what members it has and their types. It does not create any memory, so there is nothing to store the value 3 in yet. Values are given when you create a **variable** of that type, for example `struct xx v = {3, "hello"};`.
 
@@ -804,6 +910,8 @@
    - If a struct variable has an initialiser list, members not listed become 0.
    - `malloc` returns uninitialised memory; `calloc` returns zero-filled memory.
 
+   </details>
+
 19. **Assume that the size of an integer is 4 bytes, predict the output of following program.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)]*
    ```c
    #include <stdio.h>
@@ -820,7 +928,11 @@
    (d) 0 4
 
    answer: a — 12 4  
-   explanation: **Correct answer: (a) 12 4.** `sizeof` is a compile-time operator that only looks at the **type** of its operand and does not run it, so `i++` never happens; i stays 12 and j becomes `sizeof(int)` = 4.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 12 4.** `sizeof` is a compile-time operator that only looks at the **type** of its operand and does not run it, so `i++` never happens; i stays 12 and j becomes `sizeof(int)` = 4.
 
    `sizeof` is an **operator**, not a function. For a normal (non variable-length-array) operand, the compiler works out the size from the type alone and puts that number into the code. The expression inside is never evaluated, so any side effect in it, such as `++`, an assignment or a function call, does not take place.
 
@@ -846,6 +958,8 @@
    - Typical sizes: `char` 1 (always), `int` 4, `float` 4, `double` 8, pointer 8 on 64-bit / 4 on 32-bit systems.
    - For an array `int a[10]`, `sizeof(a)` = 40 and `sizeof(a)/sizeof(a[0])` = 10 elements.
 
+   </details>
+
 20. **How many times will loop iterate?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
    (a) 9  
    (b) 10  
@@ -853,7 +967,11 @@
    (d) infinite
 
    answer: none of the printed options is correct — see the explanation  
-   explanation: **Correct answer: cannot be decided.** The question asks how many times "the loop" runs, but the loop code was not printed with it in the source, so none of 9, 10, 8 or infinite can be checked.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: cannot be decided.** The question asks how many times "the loop" runs, but the loop code was not printed with it in the source, so none of 9, 10, 8 or infinite can be checked.
 
    To count loop iterations you need three things from the code: the starting value of the counter, the test that ends the loop, and how the counter changes each round. Without the code none of these is known.
 
@@ -872,6 +990,8 @@
    - `for (;;)` and `while (1)` are deliberately infinite loops; they end only with `break` or `return`.
    - A `;` right after `for (...)` makes the body empty: the loop runs, but the next statement executes only once.
 
+   </details>
+
 21. **What will be the output of the following “C” code fragment?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*
    ```c
    x=0;
@@ -885,7 +1005,11 @@
    d) 98
 
    answer: b — 100  
-   explanation: **Correct answer: b) 100.** x goes 0, 2, 4, ... 98, 100; when x becomes 100 the test `x < 100` is false, the loop stops, and 100 is printed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) 100.** x goes 0, 2, 4, ... 98, 100; when x becomes 100 the test `x < 100` is false, the loop stops, and 100 is printed.
 
    A `while` loop checks its condition **before** every round. The body here is the single statement `x += 2` (no braces), so only that line repeats. `x += 2` is short for `x = x + 2`.
 
@@ -912,6 +1036,8 @@
 
    (The fragment writes `print(x)`; in real C it would be `printf("%d", x)`. The question clearly means "print x".)
 
+   </details>
+
 22. **Which is the correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*
    ```c
    int i = 4; printf("%d %d", +1,i++); printf("%d", i++);
@@ -922,7 +1048,11 @@
    d) 1 4 5
 
    answer: d — 1 4 5  
-   explanation: **Correct answer: d) 1 4 5.** `+1` is unary plus and is just 1; `i++` gives the old value 4 and then makes i 5; the second `printf` prints that 5. The exact output is `1 45`, and option d is the one with these numbers.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d) 1 4 5.** `+1` is unary plus and is just 1; `i++` gives the old value 4 and then makes i 5; the second `printf` prints that 5. The exact output is `1 45`, and option d is the one with these numbers.
 
    **Unary plus** (`+x`) returns the value unchanged, so `+1` is simply 1. It is not "i + 1". **Post-increment** (`i++`) first hands over the current value of i to the expression, and only then adds 1 to i.
 
@@ -953,6 +1083,8 @@
 
    - Using `i++` twice in the **same** `printf` call (e.g. `printf("%d %d", i++, i++)`) is undefined behaviour. Here each call has only one, so the result is well defined.
 
+   </details>
+
 23. **Which is correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*
    ```c
    int a = 100; int *p = &a +2; *p = 22; printf("%d", a);
@@ -963,7 +1095,11 @@
    d) Garbage value
 
    answer: a — 100  
-   explanation: **Correct answer: a) 100 (in practice).** `&a + 2` points to memory beyond the variable a, so writing 22 there does not change a, and `printf` prints 100. Strictly, this write is **undefined behaviour**, so the C standard guarantees nothing; exam keys take 100.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) 100 (in practice).** `&a + 2` points to memory beyond the variable a, so writing 22 there does not change a, and `printf` prints 100. Strictly, this write is **undefined behaviour**, so the C standard guarantees nothing; exam keys take 100.
 
    `&a` is the address of a. **Pointer arithmetic** moves in steps of the pointed type: `&a + 2` means "2 ints after a", i.e. 8 bytes further if an int is 4 bytes. The C standard only allows a pointer to point inside an object or just one past its end, and it only allows **dereferencing** (`*p`) inside the object. `&a + 2` breaks both rules.
 
@@ -990,6 +1126,8 @@
    - Writing outside an array (`a[10]` for `int a[10]`) is undefined behaviour, not a guaranteed error.
    - Subtracting two pointers into the same array gives the number of elements between them.
 
+   </details>
+
 24. **Find the correct output:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 957], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*
    ```c
    int a = 10,b = 20; a ^= b; b ^= a; a ^= b;
@@ -1001,7 +1139,11 @@
    d) Garbage Value
 
    answer: c — 20 10  
-   explanation: **Correct answer: c) 20 10.** The three statements `a ^= b; b ^= a; a ^= b;` are the classic **XOR swap**, which exchanges two values without a temporary variable.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) 20 10.** The three statements `a ^= b; b ^= a; a ^= b;` are the classic **XOR swap**, which exchanges two values without a temporary variable.
 
    `^` is **bitwise XOR**: a result bit is 1 when the two bits are different, and 0 when they are the same. XOR has two useful properties: `x ^ x = 0` and `x ^ 0 = x`. So if you XOR a value twice with the same number, you get it back.
 
@@ -1032,6 +1174,8 @@
    - Other swaps without a temp: `a = a + b; b = a - b; a = a - b;` (may overflow) and `a = a * b; b = a / b; a = a / b;` (fails if one is 0).
    - XOR swap of a variable with itself (`x ^= x`) makes it 0, so it must not be used when both names refer to the same memory.
 
+   </details>
+
 25. **What is the output for the following C code segment?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)]*
    ```c
    int i;
@@ -1045,7 +1189,11 @@
    d. 05
 
    answer: d — 05  
-   explanation: **Correct answer: d. 05.** `printf("0")` prints 0 and returns 1 (one character printed); 1 is true, so `i = 5`; then `printf("%d", i)` prints 5 next to the 0.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d. 05.** `printf("0")` prints 0 and returns 1 (one character printed); 1 is true, so `i = 5`; then `printf("%d", i)` prints 5 next to the 0.
 
    The key fact is that `printf` returns the **number of characters it printed**. This return value can be used like any other int, for example as an `if` condition. In C, any non-zero value is true.
 
@@ -1075,6 +1223,8 @@
    - `printf("%d", printf("Hello"))` prints `Hello5`.
    - `if (printf(""))` is false, because an empty string prints 0 characters.
 
+   </details>
+
 26. **Consider the function fun (x, y) below. That is the value of fun (4, 3)?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)]*
    ```c
    int fun(int x, int y) {
@@ -1089,7 +1239,11 @@
    d. 10
 
    answer: a — 13  
-   explanation: **Correct answer: a. 13.** Each call adds x to y and lowers x by 1 until x is 0: fun(4,3) -> fun(3,7) -> fun(2,10) -> fun(1,12) -> fun(0,13), which returns 13.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a. 13.** Each call adds x to y and lowers x by 1 until x is 0: fun(4,3) -> fun(3,7) -> fun(2,10) -> fun(1,12) -> fun(0,13), which returns 13.
 
    This is a **recursive** function: it calls itself with smaller input until it reaches a **base case** that returns a value directly. The base case here is `x == 0`, which returns y. Every other call passes `x - 1` and `x + y` onward. It is **tail recursion**, because the recursive call is the last thing the function does.
 
@@ -1115,6 +1269,8 @@
    - Recursion depth here is x + 1 calls.
    - Tail-recursive functions can be turned into loops easily by a compiler.
 
+   </details>
+
 27. **Find Output:** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 90 (ET: N/A)]*
    ```c
    #include<stdio.h>
@@ -1133,7 +1289,11 @@
    d. '0', 'f'
 
    answer: a — 0, f  
-   explanation: **Correct answer: a. 0, f.** The struct holds three chars in a row; casting its address to `char*` and adding 1 and 2 reaches the 2nd and 3rd members, `'0'` and `'c'+3`. Since `'c'` is 99, 99 + 3 = 102 is `'f'`, and `%c` prints the characters without quotes: `0, f`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a. 0, f.** The struct holds three chars in a row; casting its address to `char*` and adding 1 and 2 reaches the 2nd and 3rd members, `'0'` and `'c'+3`. Since `'c'` is 99, 99 + 3 = 102 is `'f'`, and `%c` prints the characters without quotes: `0, f`.
 
    A `struct` stores its members one after another in memory. Members of type `char` are 1 byte each and need no padding between them, so `x`, `y`, `z` sit at byte offsets 0, 1 and 2. Casting `node2` to `char*` lets us step through the struct one byte at a time, because adding 1 to a `char*` moves exactly 1 byte.
 
@@ -1157,6 +1317,8 @@
    - Adding n to a `T*` pointer moves `n * sizeof(T)` bytes; for `char*` that is n bytes.
    - Members of other types (int, double) may have **padding** bytes between them for alignment, so byte offsets are not always the sum of sizes.
 
+   </details>
+
 28. **What is the correct output of the following C program statements?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 186 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 945], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 994]*
    ```c
    int array[]={6, 7, 8, 9, 0, 1, 2, 4, 5, 6}, *p=array+5;
@@ -1168,7 +1330,11 @@
    d. Compile Error
 
    answer: b — 2  
-   explanation: **Correct answer: b. 2.** `p = array + 5` points to `array[5]`, and `p[1]` means `*(p + 1)`, which is `array[6]` = 2.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b. 2.** `p = array + 5` points to `array[5]`, and `p[1]` means `*(p + 1)`, which is `array[6]` = 2.
 
    An array name used in an expression turns into a pointer to its first element. So `array + 5` is the address of `array[5]`. The subscript operator works on any pointer: `p[i]` is defined as `*(p + i)`. So `p[1]` is "one element after where p points".
 
@@ -1195,6 +1361,8 @@
    - `p[-1]` is allowed if it stays inside the array: here `p[-1]` = `array[4]` = 0.
    - `sizeof(array)` gives the whole array size (40 bytes here), but `sizeof(p)` gives only the pointer size.
 
+   </details>
+
 29. **What does the following function do?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*
    ```c
    int fun(int x, int y) {
@@ -1208,7 +1376,11 @@
    d. xy
 
    answer: c — x*y  
-   explanation: **Correct answer: c. x*y.** The function adds x once for every step that y counts down to 0, so it adds x to itself y times, which is multiplication by repeated addition.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c. x*y.** The function adds x once for every step that y counts down to 0, so it adds x to itself y times, which is multiplication by repeated addition.
 
    The function is **recursive**. Its base case is `y == 0`, which returns 0 (anything times 0 is 0). Otherwise it returns `x + fun(x, y-1)`, which is the rule $x \cdot y = x + x \cdot (y-1)$.
 
@@ -1238,6 +1410,8 @@
    - This multiplication function makes y + 1 calls, so it runs in $O(y)$ time and uses $O(y)$ stack space.
    - If y is negative, it never reaches 0 and recurses until stack overflow.
 
+   </details>
+
 30. **What will be the output of the following program?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 940]*
    ```c
    int i;
@@ -1254,7 +1428,11 @@
    (d) 05
 
    answer: d — 05  
-   explanation: **Correct answer: (d) 05.** The `if` condition itself prints 0, and since `printf` returns 1 (the number of characters printed), the condition is true, `i = 5`, and 5 is printed right after the 0.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 05.** The `if` condition itself prints 0, and since `printf` returns 1 (the number of characters printed), the condition is true, `i = 5`, and 5 is printed right after the 0.
 
    `printf()` returns an `int`: the count of characters it wrote to the screen. You can use that return value anywhere an int is allowed, including inside an `if`. In C, any non-zero value is treated as true.
 
@@ -1284,6 +1462,8 @@
    - `printf("%d", printf("Hello"))` prints `Hello5`.
    - `if (printf(""))` is false, because an empty string prints 0 characters.
 
+   </details>
+
 31. **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)]*
    ```c
    #include<stdio.h>
@@ -1300,7 +1480,11 @@
    d) The program has errors and will not run.
 
    answer: b — 57  
-   explanation: **Correct answer: b) 57.** The value of `5*p+5.0` is `57.5`, and storing a floating value in an `int` throws away the fractional part.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) 57.** The value of `5*p+5.0` is `57.5`, and storing a floating value in an `int` throws away the fractional part.
 
    **Step-by-step trace**
 
@@ -1333,6 +1517,8 @@
 
    - `%d` is for `int`, `%f` for `float`/`double` (6 digits after the point by default), `%c` for `char`.
 
+   </details>
+
 32. **If any error occurs due to violation of programming rule is ________.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
    a) Syntax error  
    b) Run-time Errors  
@@ -1340,7 +1526,11 @@
    d) Logical Errors
 
    answer: a — Syntax error  
-   explanation: **Correct answer: a) Syntax error.** An error caused by breaking the grammar rules of the programming language is a *syntax error*, and the compiler reports it before the program can run.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) Syntax error.** An error caused by breaking the grammar rules of the programming language is a *syntax error*, and the compiler reports it before the program can run.
 
    Every programming language has fixed grammar rules, called its *syntax*: where a semicolon goes, how brackets are paired, how a keyword is spelled, and so on. When the code breaks one of these rules, the compiler cannot understand it and stops with a syntax error. Common examples in C are a missing `;`, an unclosed `{`, or an invalid variable name such as `int 2x;`.
 
@@ -1370,6 +1560,8 @@
    | Run-time error | During execution | `x / 0`, invalid pointer access |
    | Logical error | Never reported; output is wrong | `for(i=0;i<3;i++);` stray semicolon |
 
+   </details>
+
 33. **Find output:** *[DPDC Junior Assistant Manager (ICT) 2020 nipu bhai mcq 311]*  
    ```c
    int main ()
@@ -1381,7 +1573,10 @@
    }
    ```
 
-   explanation: **Answer: the program prints `-2 1 0 1`.** `++i` makes `i` equal to `-2`, which is non-zero (true), so `||` skips its right side completely and `j` and `k` are never incremented.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: the program prints `-2 1 0 1`.** `++i` makes `i` equal to `-2`, which is non-zero (true), so `||` skips its right side completely and `j` and `k` are never incremented.
 
    **Step 1: find how the expression is grouped.** `&&` has higher precedence than `||`, so the line is read as:
 
@@ -1406,6 +1601,8 @@
    - `&&`, `||`, `?:` and the comma operator are *sequence points*: the left side is fully finished before the right side starts.
    - The result of `&&`, `||`, `!` and relational operators is always `0` or `1`.
    - Classic variant: `i = -1; m = ++i && ++j;` makes `i = 0`, so `++j` is skipped and `m = 0`.
+
+   </details>
 
 34. **Write down the output of the program:** *[NACTAR AI (ICT) 2020 nipu bhai mcq 312]*  
    ```c
@@ -1432,7 +1629,10 @@
    }
    ```
 
-   explanation: **Answer: the program prints `22`.** The `switch` has no `break` until `default`, so control *falls through* several cases and `i` jumps quickly past 20.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: the program prints `22`.** The `switch` has no `break` until `default`, so control *falls through* several cases and `i` jumps quickly past 20.
 
    *Fall-through* means: once a `case` label matches, C runs that case **and every case below it** until it meets a `break` (or the end of the `switch`).
 
@@ -1457,6 +1657,8 @@
    - `case` labels must be integer constant expressions (`int`, `char`, enum); `float` and strings are not allowed.
    - Duplicate case values are a compile error.
 
+   </details>
+
 35. **Find the output:** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 163 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 984], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 990]*
    ```c
    int a= 10, c, b;
@@ -1469,7 +1671,11 @@
    d) 99, 20
 
    answer: b — 99, 11  
-   explanation: **Correct answer: b) 99, 11.** `(a=99)` is an assignment, not a comparison; its value is 99, which is non-zero (true), so the conditional operator picks `b = 11` and `c` becomes 11.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) 99, 11.** `(a=99)` is an assignment, not a comparison; its value is 99, which is non-zero (true), so the conditional operator picks `b = 11` and `c` becomes 11.
 
    **How the line is read**
 
@@ -1500,6 +1706,8 @@
    - `?:` has lower precedence than `||` but higher than `=`.
    - Only one of the last two operands is evaluated.
 
+   </details>
+
 36. **What will be the output of following code?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 984], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 990]*
    ```c
    int x=5, y=5, z=5;
@@ -1511,7 +1719,11 @@
    d) 19
 
    answer: c — 16  
-   explanation: **Correct answer: c) 16** (the result GCC and Clang print). Note that the expression both changes `z` (`++z`) and reads `z` again without a sequence point, so strictly by the C standard it is *undefined behaviour*; exams expect the usual compiler result, 16.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) 16** (the result GCC and Clang print). Note that the expression both changes `z` (`++z`) and reads `z` again without a sequence point, so strictly by the C standard it is *undefined behaviour*; exams expect the usual compiler result, 16.
 
    **Step-by-step (as compilers actually do it)**
 
@@ -1542,6 +1754,8 @@
    - A *sequence point* is a place where all earlier side effects are finished: end of a statement `;`, `&&`, `||`, `?:`, comma operator.
    - Changing a variable and reading it (or changing it twice) between two sequence points, as in `i = i++` or `++z + z`, is undefined behaviour. Compilers usually warn: "unsequenced modification and access".
 
+   </details>
+
 37. **Which is the correct output?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*
    ```c
    int i = 4;
@@ -1554,7 +1768,11 @@
    d) 4 5 7
 
    answer: c — 6 4 6  
-   explanation: **Correct answer: c) 6 4 6** — the output of GCC, which is what this exam expects. Strictly, `printf("%d%d", ++i, i++)` changes `i` twice without a sequence point, so it is *undefined behaviour* and other compilers can print something else (Clang prints `5 5 6`).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) 6 4 6** — the output of GCC, which is what this exam expects. Strictly, `printf("%d%d", ++i, i++)` changes `i` twice without a sequence point, so it is *undefined behaviour* and other compilers can print something else (Clang prints `5 5 6`).
 
    **How GCC produces 6 4 6**
 
@@ -1581,6 +1799,8 @@
    - In exam MCQs of this type, the expected answer is the GCC (right-to-left) result.
    - Safe way: do the increments in separate statements before printing.
 
+   </details>
+
 38. **What will be the output of the given line?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 955], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 981], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 987]*
    ```c
    printf("%d",sizeof(int));
@@ -1591,7 +1811,11 @@
    d) 8
 
    answer: b — 4  
-   explanation: **Correct answer: b) 4.** On today's normal 32-bit and 64-bit compilers (GCC, Clang, MSVC) an `int` takes 4 bytes, so `sizeof(int)` is 4.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) 4.** On today's normal 32-bit and 64-bit compilers (GCC, Clang, MSVC) an `int` takes 4 bytes, so `sizeof(int)` is 4.
 
    `sizeof` is a compile-time *operator* (not a function) that gives the number of bytes a type or variable uses in memory. Its result type is `size_t`, an unsigned integer type. The C standard only says an `int` must be **at least 16 bits** (2 bytes); the exact size depends on the compiler and machine. Old 16-bit compilers like Turbo C gave 2, but the standard exam answer for a modern system is 4. (Tested on a 64-bit machine: it prints 4.)
 
@@ -1617,6 +1841,8 @@
    - `sizeof(char)` is always 1.
    - The proper format for printing `sizeof` is `%zu`, because it returns `size_t`.
 
+   </details>
+
 39. **Which for loop statement is invalid?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
    a) for(int x=10; k<=5; x/9)  
    b) for(int x=10; x>=2; --x)  
@@ -1624,7 +1850,11 @@
    d) for(int x=10; x>=0; x+=2)
 
    answer: a — for(int x=10; k<=5; x/9)  
-   explanation: **Correct answer: a) `for(int x=10; k<=5; x/9)`.** The condition uses a variable `k` that was never declared, so the compiler stops with an error ("use of undeclared identifier `k`").
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) `for(int x=10; k<=5; x/9)`.** The condition uses a variable `k` that was never declared, so the compiler stops with an error ("use of undeclared identifier `k`").
 
    A `for` loop has three parts separated by semicolons: `for (initialization; condition; update)`. Each part must be a valid expression made of declared variables. In option (a), `k` does not exist, so the line cannot compile. (Its update `x/9` is also useless, because it computes a value and throws it away, but that alone is legal.)
 
@@ -1640,6 +1870,8 @@
    - The two semicolons inside `for( ; ; )` are compulsory.
    - Declaring a variable inside `for(int x = ...)` is allowed from C99 onward; such `x` is visible only inside the loop.
    - "Invalid" in such MCQs means a compile error (undeclared variable, missing semicolon), not a loop that runs zero times or forever.
+
+   </details>
 
 40. **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967]*
    ```c
@@ -1658,7 +1890,11 @@
    d) The program will cause an infinite loop and has to be stopped manually
 
    answer: b — 1-  
-   explanation: **Correct answer: b) `1-`.** A `do-while` loop runs its body once **before** it checks the condition, so `1-` is printed once; then `i <= 0` is false and the loop ends.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) `1-`.** A `do-while` loop runs its body once **before** it checks the condition, so `1-` is printed once; then `i <= 0` is false and the loop ends.
 
    **Trace**
 
@@ -1686,6 +1922,8 @@
 
    - `do { ... } while (cond);` needs a semicolon after the `while( )`.
 
+   </details>
+
 41. **What will happen if this C program is compiled and executed?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*
    ```c
    #include<stdio.h>
@@ -1699,7 +1937,11 @@
    d) There will be a run-time error
 
    answer: c — No output (Output screen will be empty)  
-   explanation: **Correct answer: c) No output (output screen will be empty).** The program is valid C, but `main` only returns 0 and never prints anything.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) No output (output screen will be empty).** The program is valid C, but `main` only returns 0 and never prints anything.
 
    **What happens**
 
@@ -1721,6 +1963,8 @@
    - Standard forms: `int main(void)` and `int main(int argc, char *argv[])`. `void main()` is not standard C.
    - Output only happens through functions like `printf`, `puts`, `putchar`.
 
+   </details>
+
 42. **Which type of following errors is generated when the program is being execute?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963]*  
    A) Syntax error  
    B) Semantic error  
@@ -1728,7 +1972,11 @@
    D) Linker error
 
    answer: C — Run-time error  
-   explanation: **Correct answer: C) Run-time error.** An error that appears only while the program is executing (after it has compiled successfully) is a *run-time error*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Run-time error.** An error that appears only while the program is executing (after it has compiled successfully) is a *run-time error*.
 
    A program goes through two big phases: first it is **compiled and linked** into an executable, then the executable is **run**. Some mistakes cannot be seen by the compiler, because they depend on values that exist only while the program runs. For example:
 
@@ -1755,6 +2003,8 @@
    | Run-time | during execution | divide by zero, segmentation fault |
    | Logical | not detected; wrong output | wrong formula, `=` vs `==` |
 
+   </details>
+
 43. **Find output in C- Program:** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*
    ```c
    #include<stdio.h>
@@ -1769,7 +2019,11 @@
    D) 0
 
    answer: C — d  
-   explanation: **Correct answer: C) d.** The `%c` format prints the character whose ASCII code equals the given number, and ASCII code 100 is the small letter `d`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) d.** The `%c` format prints the character whose ASCII code equals the given number, and ASCII code 100 is the small letter `d`.
 
    In C a character is stored as a small integer, its *ASCII code* (ASCII is the American Standard Code for Information Interchange, a table that gives each character a number from 0 to 127). So `printf("%c", 100)` does not print the digits 1, 0, 0; it looks up code 100 and prints that character.
 
@@ -1799,6 +2053,8 @@
    - `printf("%d", 'A')` prints `65`; `printf("%c", 65)` prints `A`.
    - Standard ASCII is 7-bit (128 characters); extended ASCII is 8-bit (256).
 
+   </details>
+
 44. **What will be a value of x?** *[JU CSE Admission 2016 nipu bhai mcq 311]*  
    ```c
    int number = 4;
@@ -1811,7 +2067,11 @@
    (d) None
 
    answer: a — 1  
-   explanation: **Correct answer: (a) 1.** `number` is 4, which is not less than 0 and not equal to 0, so the nested conditional operator gives `1`, and the program prints `x=1`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 1.** `number` is 4, which is not less than 0 and not equal to 0, so the nested conditional operator gives `1`, and the program prints `x=1`.
 
    The *conditional operator* `?:` (ternary operator) works like a small if-else: `condition ? value_if_true : value_if_false`. It is *right-associative*, so a chain is grouped from the right:
 
@@ -1840,6 +2100,8 @@
    - Precedence: `?:` is lower than relational and logical operators, but higher than assignment `=` and the comma operator.
    - `max = (a > b) ? a : b;` is the usual way to find the bigger of two numbers.
 
+   </details>
+
 45. **What will be output if you compile & and execute following C code?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*
    ```c
    void main() {
@@ -1854,7 +2116,11 @@
    d. Compiler Error
 
    answer: d — Compiler Error  
-   explanation: **Correct answer: d. Compiler Error.** `i` is declared `const`, which makes it read-only, so `i++` (which tries to change it) is rejected by the compiler.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d. Compiler Error.** `i` is declared `const`, which makes it read-only, so `i++` (which tries to change it) is rejected by the compiler.
 
    The *`const` qualifier* tells the compiler that a variable's value must never change after it is initialised. Any statement that tries to modify it, such as `i = 6;`, `i++`, `++i` or `i += 1`, is a compile-time error. GCC reports "increment of read-only variable 'i'"; Clang reports "cannot assign to variable 'i' with const-qualified type 'const int'" (tested). Because the program does not compile, it produces no output at all.
 
@@ -1874,6 +2140,8 @@
    - `const int *const p` → neither can change.
    - `#define PI 3.14` is replaced by the preprocessor and has no type; `const float PI = 3.14;` has a type and obeys scope rules.
 
+   </details>
+
 46. **Find output:** *[Bangladesh Bank Assistant Programmer 2011 nipu bhai mcq 311]*  
    ```c
    void main()
@@ -1891,7 +2159,11 @@
    (d) Compile error
 
    answer: d — Compile error  
-   explanation: **Correct answer: (d) Compile error.** `i` is a `const int`, so the statement `i++` tries to change a read-only variable and the compiler refuses to build the program.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Compile error.** `i` is a `const int`, so the statement `i++` tries to change a read-only variable and the compiler refuses to build the program.
 
    `const` means "this value may not be modified after initialisation". The increment operator `++` both reads and **writes** its operand, so using it on a `const` variable is an error caught at compile time (GCC: "increment of read-only variable 'i'"). Since nothing is compiled, nothing is printed.
 
@@ -1910,6 +2182,8 @@
    - `void main()` is non-standard; the standard form is `int main(void)` returning an `int`.
    - A `void` function may use `return;` but not `return value;`.
 
+   </details>
+
 47. **Find output:** *[Bangladesh Bank Assistant Programmer 2007 nipu bhai mcq 311]*  
    ```c
    int x = 0, y = 5;
@@ -1923,7 +2197,11 @@
    (d) 5, 5
 
    answer: a — 5, 6  
-   explanation: **Correct answer: (a) 5, 6.** `x = y++` uses *post-increment*: `x` receives the old value of `y` (5), and only then is `y` increased to 6. The program prints `5 6`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 5, 6.** `x = y++` uses *post-increment*: `x` receives the old value of `y` (5), and only then is `y` increased to 6. The program prints `5 6`.
 
    **Step-by-step**
 
@@ -1955,6 +2233,8 @@
    - `++` and `--` work only on variables (lvalues): `5++` or `(a+b)++` is a compile error.
    - Using `y++` and `y` again in the same expression (e.g. `y++ + y`) is undefined behaviour.
 
+   </details>
+
 48. **Find the output of the following code snippet:** *[49th Special BCS nipu bhai mcq 70], [49th Special BCS (Computer Science) nipu bhai mcq 847]*  
    ```c
    #include <stdio.h>
@@ -1973,7 +2253,11 @@
    (d) Runtime error
 
    answer: c — 9  
-   explanation: **Correct answer: (c) 9.** A macro is plain text replacement, so `MULTIPLY(y+x, y+x)` becomes `y+x/y+x`, and with normal precedence that is `2 + (5/2) + 5 = 2 + 2 + 5 = 9`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 9.** A macro is plain text replacement, so `MULTIPLY(y+x, y+x)` becomes `y+x/y+x`, and with normal precedence that is `2 + (5/2) + 5 = 2 + 2 + 5 = 9`.
 
    A *macro* made with `#define` is handled by the *preprocessor*, a step that runs before the real compiler. A *function-like macro* such as `MULTIPLY(a,b)` does **not** calculate its arguments first. It simply copies the argument text in place of `a` and `b`.
 
@@ -2003,6 +2287,8 @@
    - Macros have no type checking and are expanded before compilation.
    - `SQUARE(i++)` with a macro increments `i` twice; a function would not.
 
+   </details>
+
 49. **What is the output of the following C code?** *[49th Special BCS nipu bhai mcq 58], [49th Special BCS (Computer Science) nipu bhai mcq 841]*  
    ```c
    int main() {
@@ -2019,7 +2305,11 @@
    (d) Compilation error
 
    answer: a — 2  
-   explanation: **Correct answer: (a) 2.** `p` points to `arr[2]`, and `p[-1]` means `*(p - 1)`, which is `arr[1]`, whose value is 2.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 2.** `p` points to `arr[2]`, and `p[-1]` means `*(p - 1)`, which is `arr[1]`, whose value is 2.
 
    **The rule behind it.** In C, the subscript `p[i]` is defined as `*(p + i)`. It works with pointers too, and the index may be negative, as long as the resulting address is still inside the same array. *Pointer arithmetic* moves by whole elements, not bytes: `p - 1` moves back one `int`.
 
@@ -2046,6 +2336,8 @@
    - `p + 1` adds `sizeof(*p)` bytes (4 for `int`).
    - Subtracting two pointers into the same array gives the number of elements between them.
 
+   </details>
+
 ## Control Statements & Loops (33)
 
 1. **Which loop executes at least once?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
@@ -2055,7 +2347,11 @@
     ঘ) for each
 
    answer: গ — do while  
-   explanation: **Correct answer: গ) do while.** A `do-while` loop checks its condition **after** running the body, so the body always executes at least once, even when the condition is false from the start.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: গ) do while.** A `do-while` loop checks its condition **after** running the body, so the body always executes at least once, even when the condition is false from the start.
 
    Loops in C are of two kinds:
 
@@ -2085,6 +2381,8 @@
 
    - `for(;;)` and `while(1)` are infinite loops; `break` ends them.
 
+   </details>
+
 2. **Which loop is guaranteed to execute at least once?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 42], [Combined Bank Officer (IT) 2026 nipu bhai mcq 73], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 803]*  
    (a) for  
    (b) while  
@@ -2092,7 +2390,11 @@
    (d) None of the above
 
    answer: c — do...while  
-   explanation: **Correct answer: (c) do...while.** In a `do...while` loop the body is written before the condition and runs first; the condition is checked only at the end, so the body is guaranteed to execute at least once.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) do...while.** In a `do...while` loop the body is written before the condition and runs first; the condition is checked only at the end, so the body is guaranteed to execute at least once.
 
    **Why it works this way.** A loop can test its condition at the start (*entry-controlled*, or *pre-tested*) or at the end (*exit-controlled*, or *post-tested*). `do...while` is the only exit-controlled loop in C, C++ and Java:
 
@@ -2117,6 +2419,8 @@
    - `do-while` is a natural choice for menu programs, where the menu must be shown at least once.
    - Example: `int i = 5; do { i++; } while (i < 3);` runs once and leaves `i = 6`.
 
+   </details>
+
 3. **Which statement always executes at least one block?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
    (a) if  
    (b) switch  
@@ -2124,7 +2428,11 @@
    (d) none
 
    answer: c — if-else  
-   explanation: **Correct answer: (c) if-else.** An `if-else` statement always runs exactly one of its two blocks: the `if` block when the condition is true, the `else` block when it is false.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) if-else.** An `if-else` statement always runs exactly one of its two blocks: the `if` block when the condition is true, the `else` block when it is false.
 
    A *selection statement* chooses which code to run based on a condition. The key idea is whether there is a block that runs in the "otherwise" case:
 
@@ -2156,6 +2464,8 @@
    - An `else` pairs with the nearest unmatched `if` (the *dangling else* rule).
    - Loop counterpart: `do-while` is the loop whose body always runs at least once.
 
+   </details>
+
 4. **Which for loop has range of similar indexes of 'i' used in for (i = 0; i < n; i++)?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)]*  
    (a) for (i= n; i>0; i--)  
    (b) for (i=n-1; i>0; i--)  
@@ -2163,7 +2473,11 @@
    (d) for (i=n-1; i>-1; i--)
 
    answer: d — for (i=n-1; i>-1; i--)  
-   explanation: **Correct answer: (d) `for (i=n-1; i>-1; i--)`.** The original loop visits the indexes 0, 1, …, n−1. Option (d) starts at n−1 and keeps going while `i > -1`, that is down to 0, so it visits exactly the same indexes in reverse order.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) `for (i=n-1; i>-1; i--)`.** The original loop visits the indexes 0, 1, …, n−1. Option (d) starts at n−1 and keeps going while `i > -1`, that is down to 0, so it visits exactly the same indexes in reverse order.
 
    **How to check a loop's range.** Look at the first value, the last value that still passes the condition, and the step.
 
@@ -2183,6 +2497,8 @@
    - With an `unsigned` index, `i >= 0` is always true, so a backward loop never ends — use `int`.
    - Writing `i <= n` instead of `i < n` is the classic *off-by-one* error.
 
+   </details>
+
 5. **Which for loop has range of similar indexes of 'i' used in for (i = 0; i < n; i++)?** *[Officer (IT) 2024 nipu bhai mcq 47], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 903]*  
    (a) for (i= n; i>0; i--)  
    (b) for (i= n; i >= 0; i --)  
@@ -2190,7 +2506,11 @@
    (d) for (i=n-1; i>-1; i --)
 
    answer: d — for (i=n-1; i>-1; i --)  
-   explanation: **Correct answer: (d) `for (i=n-1; i>-1; i --)`.** The loop `for (i = 0; i < n; i++)` visits the indexes 0, 1, …, n−1. Option (d) visits n−1, n−2, …, 0 — exactly the same set of indexes, only in reverse order.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) `for (i=n-1; i>-1; i --)`.** The loop `for (i = 0; i < n; i++)` visits the indexes 0, 1, …, n−1. Option (d) visits n−1, n−2, …, 0 — exactly the same set of indexes, only in reverse order.
 
    **How to compare two loops.** Write down the first value, the last value that still satisfies the condition, and the step.
 
@@ -2217,6 +2537,8 @@
    - Count of iterations of `for (i = a; i < b; i++)` is `b − a`; of `for (i = a; i <= b; i++)` is `b − a + 1`.
    - An *off-by-one error* is starting or stopping one step too early or too late.
 
+   </details>
+
 6. **Which of the following statements about the "do while" loop is correct?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
    a) The condition is checked before the loop body is executed for the first time.  
    b) The loop body is guaranteed to execute at least once.  
@@ -2224,7 +2546,11 @@
    d) The "do while" loop and "while" loop have identical behavior in all cases.
 
    answer: b — The loop body is guaranteed to execute at least once.  
-   explanation: **Correct answer: b) The loop body is guaranteed to execute at least once.** A `do while` loop runs its body first and tests the condition afterwards, so the body always executes one time even if the condition is false from the beginning.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) The loop body is guaranteed to execute at least once.** A `do while` loop runs its body first and tests the condition afterwards, so the body always executes one time even if the condition is false from the beginning.
 
    `do-while` is an *exit-controlled* loop (also called *post-tested*): the test sits at the exit, after the body. Compare it with `while`, which is *entry-controlled*: the test sits at the entrance, so a false condition skips the body completely.
 
@@ -2249,10 +2575,15 @@
    - Syntax: `do { statements; } while (condition);`
    - `break` leaves the loop; `continue` in a `do-while` jumps to the condition check.
 
+   </details>
+
 7. **What can be used to terminate for(;;)?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** break statement
 
-   explanation: **Answer: the `break` statement.** `for(;;)` has an empty condition, which C treats as always true, so the loop is infinite; a `break` inside the body is the normal way to leave it.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: the `break` statement.** `for(;;)` has an empty condition, which C treats as always true, so the loop is infinite; a `break` inside the body is the normal way to leave it.
 
    All three parts of a `for` loop are optional. When the middle part (the condition) is left empty, C treats it as true forever. So `for(;;)` is an *infinite loop*, just like `while(1)`. To stop it, the body must contain a jump statement, usually placed inside an `if`:
 
@@ -2288,9 +2619,14 @@
    - Infinite loop forms: `for(;;)`, `while(1)`, `do { } while(1);`.
    - `break` exits only one level of nested loops.
 
+   </details>
+
 8. **What can be used to terminate a for(;;) loop?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
 
-   explanation: **Answer: the `break` statement.** `for(;;)` has no condition, so it never stops on its own; a `break` inside the loop body (normally inside an `if`) is the standard way to terminate it.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: the `break` statement.** `for(;;)` has no condition, so it never stops on its own; a `break` inside the loop body (normally inside an `if`) is the standard way to terminate it.
 
    In a `for` loop, `for (initialization; condition; update)`, every part is optional. If the condition is left empty, C treats it as **always true**. That makes `for(;;)` an *infinite loop* (a loop that would run forever), the same as `while(1)`.
 
@@ -2320,6 +2656,8 @@
    - `for(;;)`, `while(1)` and `do {...} while(1);` are the three common infinite loops.
    - `while()` with an empty condition is a compile error; only `for` allows the condition to be empty.
 
+   </details>
+
 9. **Consider int i = 0; Then which of the following is not an infinite loop?** *[NPCBL 2023 nipu bhai mcq 47]*  
    (a) for(;;) { }  
    (b) while() { }  
@@ -2327,7 +2665,11 @@
    (d) do{++i;} while( --i<= 0) ;
 
    answer: c — while( ++i<=0 ) { --i;}  
-   explanation: **Correct answer: (c) `while( ++i<=0 ) { --i;}`.** With `i = 0`, the first test does `++i`, making `i` equal to 1, and `1 <= 0` is false, so the loop ends immediately. The loop in (d), which was the given answer, actually never stops.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) `while( ++i<=0 ) { --i;}`.** With `i = 0`, the first test does `++i`, making `i` equal to 1, and `1 <= 0` is false, so the loop ends immediately. The loop in (d), which was the given answer, actually never stops.
 
    **Trace each option**
 
@@ -2355,6 +2697,8 @@
    - Only `for` allows an empty condition; `while()` is a syntax error.
    - Infinite loop forms: `for(;;)`, `while(1)`, `do{}while(1);`.
 
+   </details>
+
 10. **What will be the output of the following "C" code fragment?** *[NPCBL 2023 nipu bhai mcq 47], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 74]*  
    ```c
    x = 0;
@@ -2369,7 +2713,11 @@
    (d) 98
 
    answer: b — 100  
-   explanation: **Correct answer: (b) 100.** `x` grows by 2 each time (0, 2, 4, …, 98, 100). When `x` reaches 100 the condition `x < 100` becomes false, the loop stops, and 100 is printed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 100.** `x` grows by 2 each time (0, 2, 4, …, 98, 100). When `x` reaches 100 the condition `x < 100` becomes false, the loop stops, and 100 is printed.
 
    **Trace**
 
@@ -2401,6 +2749,8 @@
    - Without braces, a loop controls only the next single statement.
    - A `;` right after `while (x < 100);` would make an empty body and an infinite loop.
 
+   </details>
+
 11. **Consider int i = 0; Then which of the following is not an infinite loop?** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 73]*  
    (a) for(;;) { }  
    (b) while() { }  
@@ -2408,7 +2758,11 @@
    (d) do{ ++i; while( --i<= 0);
 
    answer: c — while( ++i<= 0 ) { --i;}  
-   explanation: **Correct answer: (c) `while( ++i<= 0 ) { --i;}`.** Starting from `i = 0`, `++i` makes `i` 1 before the comparison, `1 <= 0` is false, and the loop ends at once. Option (d), the given answer, is an infinite loop when written correctly (and as printed here it is missing a `}` and would not even compile).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) `while( ++i<= 0 ) { --i;}`.** Starting from `i = 0`, `++i` makes `i` 1 before the comparison, `1 <= 0` is false, and the loop ends at once. Option (d), the given answer, is an infinite loop when written correctly (and as printed here it is missing a `}` and would not even compile).
 
    **Trace each option**
 
@@ -2436,6 +2790,8 @@
    - An empty condition is legal only in `for`.
    - Watch for increments and decrements that cancel each other: that is a classic hidden infinite loop.
 
+   </details>
+
 12. **Consider int i=0; Then which of the following is not an infinite loop?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
    a) for(;;){}  
    b) while ( ){}  
@@ -2443,7 +2799,11 @@
    d) do {++i; while(--i<=0);
 
    answer: c — while ( ++i<0) { --i;}  
-   explanation: **Correct answer: (c) `while ( ++i<0) { --i;}`.** With `i = 0`, the test `++i < 0` first makes `i` equal to 1, and `1 < 0` is false, so the loop stops at once. It is not infinite.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) `while ( ++i<0) { --i;}`.** With `i = 0`, the test `++i < 0` first makes `i` equal to 1, and `1 < 0` is false, so the loop stops at once. It is not infinite.
 
    An **infinite loop** is a loop whose condition never becomes false, so it never ends by itself. To find it, trace each option with the starting value `i = 0`.
 
@@ -2472,6 +2832,8 @@
    - Pre-increment `++i` changes the value **before** it is used in the test.
    - `break` (or `return`) is the usual way to leave a `while(1)` loop.
 
+   </details>
+
 13. **Which keyword is used to skip the rest of a loop and carry on from the top of the loop again?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL 2023 nipu bhai mcq 42], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 74], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
    a) Break  
    b) resume  
@@ -2479,7 +2841,11 @@
    d) skip
 
    answer: c — continue  
-   explanation: **Correct answer: (c) continue.** `continue` skips the rest of the current pass of the loop and jumps back to the loop's next test (and, in a `for` loop, to the update part first).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) continue.** `continue` skips the rest of the current pass of the loop and jumps back to the loop's next test (and, in a `for` loop, to the update part first).
 
    A loop repeats a block of code. Sometimes you want to ignore one value but keep looping. That is the job of `continue`.
 
@@ -2509,6 +2875,8 @@
    - `continue` works only inside loops (`for`, `while`, `do-while`), not in a plain `switch`.
    - In a `while`/`do-while`, `continue` jumps to the condition check.
 
+   </details>
+
 14. **How many times will the loop iterate?** *[NPCBL 2023 nipu bhai mcq 47], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 74], [nipu bhai mcq clouditorg exam], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
    ```c
    for (i=0; i!= 11; i+=2)
@@ -2521,7 +2889,11 @@
    (d) infinite
 
    answer: d — infinite  
-   explanation: **Correct answer: (d) infinite.** `i` starts at 0 and grows by 2, so it only takes even values. It jumps from 10 to 12 and is **never equal to 11**, so the condition `i != 11` stays true forever.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) infinite.** `i` starts at 0 and grows by 2, so it only takes even values. It jumps from 10 to 12 and is **never equal to 11**, so the condition `i != 11` stays true forever.
 
    A `for` loop runs while its condition is true. Here the condition is `i != 11` ("i is not equal to 11"). Trace the values:
 
@@ -2547,6 +2919,8 @@
    - Count formula for `for(i=a; i<b; i+=s)`: number of passes = ceil((b − a) / s).
    - `for(;;)` and `while(1)` are the standard deliberate infinite loops.
 
+   </details>
+
 15. **The ________ loop is especially useful when you process a menu selection?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*  
    a) while  
    b) do-while  
@@ -2554,7 +2928,11 @@
    d) switch
 
    answer: b — do-while  
-   explanation: **Correct answer: (b) do-while.** A menu must be shown at least once before the user can choose anything, and a `do-while` loop always runs its body once before it checks the condition.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) do-while.** A menu must be shown at least once before the user can choose anything, and a `do-while` loop always runs its body once before it checks the condition.
 
    A **do-while** loop is an *exit-controlled* loop: the body runs first, then the condition is tested at the bottom. That matches a menu exactly: show the menu, read the choice, and repeat only if the user did not pick "Exit".
 
@@ -2579,6 +2957,8 @@
    - `while` and `for` = entry-controlled; may run **zero** times.
    - Menu-driven program = `do-while` loop + `switch` inside it.
 
+   </details>
+
 16. **Which of the following for loop statements is invalid?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 985]*  
    (a) for (int x = 0; x <= 5; x += 2)  
    (b) for (int x = 10; x >= 2; --x)  
@@ -2586,7 +2966,11 @@
    (d) for (int x = 10; x >= 0; x / 9)
 
    answer: d — for (int x = 10; x >= 0; x / 9)  
-   explanation: **Correct answer: (d) `for (int x = 10; x >= 0; x / 9)`.** The update part `x / 9` calculates a value but never stores it, so `x` stays 10 forever and the loop never ends.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) `for (int x = 10; x >= 0; x / 9)`.** The update part `x / 9` calculates a value but never stores it, so `x` stays 10 forever and the loop never ends.
 
    A `for` loop has three parts: `for (initialization; condition; update)`. The **update** part must change the loop variable, otherwise the condition never changes.
 
@@ -2609,6 +2993,8 @@
    - Declaring the variable inside the `for` header (`for (int x = ...)`) needs C99 or later in C; it is always allowed in Java and C++.
    - All three parts of a `for` header are optional; `for(;;)` is legal and infinite.
 
+   </details>
+
 17. **C programming Language এ কোনো loop থেকে তৎক্ষণাৎ বের করার জন্য উল্লেখিত কোনটি ব্যবহৃত হয়?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)]*  
    A) break  
    B) switch  
@@ -2616,7 +3002,11 @@
    D) if
 
    answer: A — break  
-   explanation: **Correct answer: A) break.** The question asks which keyword is used to leave a loop *immediately* in C. `break` stops the nearest loop (or `switch`) at once, and the program continues with the first statement after it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) break.** The question asks which keyword is used to leave a loop *immediately* in C. `break` stops the nearest loop (or `switch`) at once, and the program continues with the first statement after it.
 
    ```c
    for (int i = 0; i < 10; i++) {
@@ -2635,6 +3025,8 @@
    - `break` is also used in `switch` to stop fall-through into the next case.
    - `exit()` ends the whole program, not just the loop.
 
+   </details>
+
 18. **C programming language এ নিচের কোনটিকে “if” দিয়ে Replace করা যায়?** *[BPSC Assistant Programmer 2019 nipu bhai mcq 42]*  
    (a) switch  
    (b) structure  
@@ -2642,7 +3034,11 @@
    (d) for
 
    answer: a — switch  
-   explanation: **Correct answer: (a) switch.** Any `switch` statement can be rewritten as an `if ... else if ... else` chain that compares the same expression with each case value.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) switch.** Any `switch` statement can be rewritten as an `if ... else if ... else` chain that compares the same expression with each case value.
 
    Both `if` and `switch` are **selection (decision-making) statements**: they choose which block of code runs. `switch` is just a neater way to test one expression against many fixed values.
 
@@ -2672,6 +3068,8 @@
    - `switch` works only with integer-type values (int, char, enum).
    - `default` in a `switch` is like the final `else`.
 
+   </details>
+
 19. **C programming Language এ কোনো loop থেকে তৎক্ষণাৎ বের করার জন্য উল্লিখিত কোনটি ব্যবহৃত হয়?** *[BPSC Assistant Network Engineer 2019 nipu bhai mcq 45], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 73]*  
    (a) break  
    (b) switch  
@@ -2679,7 +3077,11 @@
    (d) if
 
    answer: a — break  
-   explanation: **Correct answer: (a) break.** In C, `break` ends the nearest loop at once, and control moves to the statement right after the loop.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) break.** In C, `break` ends the nearest loop at once, and control moves to the statement right after the loop.
 
    A loop normally stops only when its condition becomes false. `break` lets you stop it early, for example when you have found what you were searching for.
 
@@ -2702,6 +3104,8 @@
    - `exit(0)` — ends the whole program.
    - In nested loops, `break` leaves only the inner loop.
 
+   </details>
+
 20. **Which Control statement can be executed at least once?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*  
    A) While  
    B) For  
@@ -2709,7 +3113,11 @@
    D) None of the above
 
    answer: C — do-while  
-   explanation: **Correct answer: C) do-while.** A `do-while` loop runs its body first and tests the condition afterwards, so the body always executes at least once, even if the condition is false from the start.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) do-while.** A `do-while` loop runs its body first and tests the condition afterwards, so the body always executes at least once, even if the condition is false from the start.
 
    ```c
    int x = 10;
@@ -2736,6 +3144,8 @@
    - `do-while` must end with a semicolon: `} while (cond);`
    - It is the natural choice for menus and input validation ("ask again until valid").
 
+   </details>
+
 21. **Which of the following cannot be checked in a switch-case statement?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
    A) Character  
    B) Integer  
@@ -2743,7 +3153,11 @@
    D) None of above
 
    answer: C — Float  
-   explanation: **Correct answer: C) Float.** The expression in a C `switch` and every `case` label must be of an **integer type** (int, char, short, long, enum). A `float` value is not allowed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Float.** The expression in a C `switch` and every `case` label must be of an **integer type** (int, char, short, long, enum). A `float` value is not allowed.
 
    `switch` compares one value against a list of exact constants. Floating-point numbers are stored approximately (for example, 0.1 cannot be stored exactly in binary), so exact matching would be unreliable. The C standard therefore allows only integer constant expressions in `case` labels. A local compile of `switch (f)` with a `float f` gave the error "statement requires expression of integer type".
 
@@ -2764,6 +3178,8 @@
    - `default` is optional and can appear anywhere.
    - Without `break`, control **falls through** into the next case.
 
+   </details>
+
 22. **Which of the following correctly shows the hierarchy of algorithm operation in C?** *[Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)]*  
     A) /*+-  
     B) *-/+  
@@ -2771,7 +3187,11 @@
     D) /*+-  
 
    answer: A — /*+-  
-   explanation: **Correct answer: A) `/ * + -`.** In C, `*` and `/` (and `%`) have the **same, higher** precedence, and `+` and `-` share a **lower** precedence. So the order is "/ and * first, then + and -", which is what A shows.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) `/ * + -`.** In C, `*` and `/` (and `%`) have the **same, higher** precedence, and `+` and `-` share a **lower** precedence. So the order is "/ and * first, then + and -", which is what A shows.
 
    **Operator precedence** decides which operator is applied first when an expression has several operators. **Associativity** decides the order when two operators have the same precedence; for all four arithmetic operators it is **left to right**.
 
@@ -2801,6 +3221,8 @@
    | Conditional | `?:` | Right to left |
    | Assignment | `= += -=` ... | Right to left |
 
+   </details>
+
 23. **What are the final values of a and c in the following C statement? (initialize value a=2, c=1) c=c? c=2:a=0;** *[Combined 3 Bank Assistant Programmer 2018 compact it 233 (ET: N/A)]*  
    A) a=0, c=0  
    B) a=2, c=2  
@@ -2808,7 +3230,11 @@
    D) a=1, c=2
 
    answer: B — a=2, c=2  
-   explanation: **Correct answer: B) a=2, c=2.** `c` is 1, which counts as *true*, so the conditional operator takes its first branch `c = 2`; the second branch `a = 0` is never run, so `a` stays 2.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) a=2, c=2.** `c` is 1, which counts as *true*, so the conditional operator takes its first branch `c = 2`; the second branch `a = 0` is never run, so `a` stays 2.
 
    The **conditional (ternary) operator** has the form `condition ? expr1 : expr2`. If the condition is non-zero (true), only `expr1` is evaluated; otherwise only `expr2` is evaluated. Read the intended statement like this:
 
@@ -2835,6 +3261,8 @@
    - Any non-zero value is true in C; 0 is false.
    - In C, put brackets around an assignment used inside `?:`.
 
+   </details>
+
 24. **What is an example of iteration in C?** *[Combined 3 Bank Assistant Programmer 2018 compact it 231 (ET: N/A)], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 74], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1020]*  
    A) for  
    B) while  
@@ -2842,7 +3270,11 @@
    D) all of the above
 
    answer: D — all of the above  
-   explanation: **Correct answer: D) all of the above.** `for`, `while` and `do-while` are all **iteration statements** (loops) in C: each one repeats a block of code while a condition is true.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) all of the above.** `for`, `while` and `do-while` are all **iteration statements** (loops) in C: each one repeats a block of code while a condition is true.
 
    **Iteration** means repeating the same steps again and again. C gives three loop forms:
 
@@ -2868,6 +3300,8 @@
    - `for` and `while` are entry-controlled; `do-while` is exit-controlled.
    - Recursion can also repeat work, but it is not an iteration statement.
 
+   </details>
+
 25. **Which control statement can be executed at least once?** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 75], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [ICB Assistant Programmer 2017 nipu bhai mcq 1035]*  
    A) While  
    B) for  
@@ -2875,7 +3309,11 @@
    D) All of the above
 
    answer: C — do-while  
-   explanation: **Correct answer: C) do-while.** A `do-while` loop executes its body first and only then checks the condition, so the body always runs at least once.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) do-while.** A `do-while` loop executes its body first and only then checks the condition, so the body always runs at least once.
 
    A loop that checks the condition at the **end** is called an *exit-controlled* loop. Because the check comes after the body, even a condition that is false at the very start cannot stop the first pass.
 
@@ -2897,6 +3335,8 @@
    - Syntax: `do { body } while (condition);` — note the final semicolon.
    - Typical uses of `do-while`: menu programs, "enter again until valid" input checks.
 
+   </details>
+
 26. **Which of the following format is a correct format for declaration of function?** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1021]*  
    A) return-type function-name (argument type);  
    B) return-type function-name (argument type) {}  
@@ -2904,7 +3344,11 @@
    D) return-type {} function-name
 
    answer: A — return-type function-name (argument type);  
-   explanation: **Correct answer: A) `return-type function-name (argument type);`.** A function **declaration** (also called a *prototype*) tells the compiler the return type, the name and the parameter types, and it ends with a semicolon.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) `return-type function-name (argument type);`.** A function **declaration** (also called a *prototype*) tells the compiler the return type, the name and the parameter types, and it ends with a semicolon.
 
    A declaration only announces the function so the compiler can check calls to it. The actual code (the body inside `{ }`) is given in the **definition**.
 
@@ -2935,6 +3379,8 @@
    - If no return type is written, old C assumed `int`; modern C requires it.
    - `void` as return type means the function returns nothing.
 
+   </details>
+
 27. **Which of the following doesn’t require an ‘&’ for the input in scanf ( ) ?** *[Combined 3 Bank Assistant Programmer 2018 compact it 233 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1022]*  
    A) char name [10];  
    B) int name [10];  
@@ -2942,7 +3388,11 @@
    D) double name [10];
 
    answer: A — char name [10];  
-   explanation: **Correct answer: A) `char name [10];`.** When you read a string with `scanf("%s", name)`, the array name `name` already gives the address of its first element, so no `&` is needed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) `char name [10];`.** When you read a string with `scanf("%s", name)`, the array name `name` already gives the address of its first element, so no `&` is needed.
 
    `scanf` needs the **address** of the place where it should store the input. For a normal variable you write `&x`. But in C, when an array name is used in an expression, it automatically turns into a pointer to its first element (this is called *array decay*). So `name` already means `&name[0]`.
 
@@ -2962,6 +3412,8 @@
    - Format codes: `%d` int, `%f` float, `%lf` double (in scanf), `%c` char, `%s` string.
    - Forgetting `&` for an int is a common bug that causes a crash.
 
+   </details>
+
 28. **Which of the following cannot be checked in a switch-case statement?** *[ICB Assistant Programmer 2017 nipu bhai mcq 75], [ICB Assistant Programmer 2017 nipu bhai mcq 1037]*  
    (a) Character  
    (b) Integer  
@@ -2969,7 +3421,11 @@
    (d) None of the above
 
    answer: c — Float  
-   explanation: **Correct answer: (c) Float.** In C, the `switch` expression and each `case` label must be an **integer type**. A `float` is not allowed, so it cannot be checked with `switch`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Float.** In C, the `switch` expression and each `case` label must be an **integer type**. A `float` is not allowed, so it cannot be checked with `switch`.
 
    `switch` jumps to the `case` whose constant exactly equals the value. Floating-point numbers are stored only approximately (2.3 may really be 2.2999999...), so exact matching is unreliable. That is why C allows only integer constant expressions as case labels. Compiling `switch` on a `float` gives an error such as "statement requires expression of integer type".
 
@@ -2990,6 +3446,8 @@
    - Missing `break` → fall-through to the next case.
    - Use an `if-else` ladder when you need float or range checks.
 
+   </details>
+
 29. **Consider the following code**
     ```c
     #include<stdio.h>
@@ -3003,7 +3461,11 @@
     D) -1  
 
    answer: C — Undefined  
-   explanation: **Correct answer: C) Undefined.** `argv` holds one entry for each command-line argument, so its length depends on how many arguments the user types when running the program. The C language sets no fixed maximum, so it is "undefined" at compile time.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Undefined.** `argv` holds one entry for each command-line argument, so its length depends on how many arguments the user types when running the program. The C language sets no fixed maximum, so it is "undefined" at compile time.
 
    `main` can receive **command-line arguments** — words typed after the program name, like `./prog hello 42`.
    - `argc` (*argument count*) = number of arguments, including the program name.
@@ -3027,6 +3489,8 @@
    - All arguments arrive as **strings**; use `atoi()` to turn "42" into a number.
    - `argv` is `char *argv[]`, which is the same as `char **argv`.
 
+   </details>
+
 30. **Which is the value of “d” after this line of code has been executed?**
     `double d = Math.round(2.5+math.random());` *[Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)]*  
     A) 2  
@@ -3035,7 +3499,11 @@
     D) 4
 
    answer: C — 3  
-   explanation: **Correct answer: C) 3.** `Math.random()` gives a number from 0.0 up to (but not including) 1.0, so `2.5 + Math.random()` lies in [2.5, 3.5). `Math.round()` rounds every value in that range to 3, so `d` becomes 3.0.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) 3.** `Math.random()` gives a number from 0.0 up to (but not including) 1.0, so `2.5 + Math.random()` lies in [2.5, 3.5). `Math.round()` rounds every value in that range to 3, so `d` becomes 3.0.
 
    This is **Java** code (the question writes `math.random()`, but Java is case-sensitive; it must be `Math.random()`, otherwise it will not compile).
 
@@ -3064,6 +3532,8 @@
    - `Math.round(double)` returns `long`; `Math.round(float)` returns `int`.
    - Random int from 1 to 6: `(int)(Math.random() * 6) + 1`.
 
+   </details>
+
 31. **Which are the keywords of structured programming?** *[Bangladesh Bank Assistant Programmer 2016 compact it 245 (ET: N/A)]*  
    A) Keywords  
    B) Constant  
@@ -3071,7 +3541,11 @@
    D) Above all
 
    answer: D — Above all  
-   explanation: **Correct answer: D) Above all (as per the exam key).** The question is badly worded, but the idea behind it is that keywords, constants and `volatile` are all parts (tokens/keywords) used when writing a structured C program, so "all of the above" is the intended answer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) Above all (as per the exam key).** The question is badly worded, but the idea behind it is that keywords, constants and `volatile` are all parts (tokens/keywords) used when writing a structured C program, so "all of the above" is the intended answer.
 
    C is a **structured programming language**: programs are built from blocks, functions and control statements (sequence, selection, iteration). The smallest pieces of a C program are called **tokens**. The main kinds of tokens are keywords, identifiers, constants, strings, operators and punctuators.
 
@@ -3090,6 +3564,8 @@
    - Storage classes: `auto`, `register`, `static`, `extern`.
    - Structured programming uses three control structures: sequence, selection, iteration (no `goto` needed).
 
+   </details>
+
 32. **What does the continue statement do inside a loop?** *[49th Special BCS nipu bhai mcq 45], [49th Special BCS nipu bhai mcq 73], [nipu bhai mcq clouditorg exam], [49th Special BCS (Computer Science) nipu bhai mcq 834]*  
    (a) Exits the loop entirely  
    (b) Terminates the program  
@@ -3097,7 +3573,11 @@
    (d) Skip the rest of the current iteration and move to the next
 
    answer: d — Skip the rest of the current iteration and move to the next  
-   explanation: **Correct answer: (d) Skip the rest of the current iteration and move to the next.** When `continue` runs, the remaining statements in that pass of the loop are skipped and the loop goes on with its next iteration.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Skip the rest of the current iteration and move to the next.** When `continue` runs, the remaining statements in that pass of the loop are skipped and the loop goes on with its next iteration.
 
    In a `for` loop, `continue` jumps to the **update** part (`i++`) and then to the condition. In `while` and `do-while`, it jumps straight to the **condition** check.
 
@@ -3126,6 +3606,8 @@
    - In a `while` loop, put the update (`i++`) **before** `continue`, or the loop may become infinite.
    - `continue` cannot be used in a `switch` that is not inside a loop.
 
+   </details>
+
 33. **Which loop is an exit-controlled loop?** *[49th Special BCS (Computer Science) nipu bhai mcq 831]*  
    (a) for loop  
    (b) while loop  
@@ -3133,7 +3615,11 @@
    (d) None of the above
 
    answer: c — do while loop  
-   explanation: **Correct answer: (c) do while loop.** A `do-while` loop checks its condition at the **end** (the exit) of each pass, so it is called an *exit-controlled* loop, and its body always runs at least once.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) do while loop.** A `do-while` loop checks its condition at the **end** (the exit) of each pass, so it is called an *exit-controlled* loop, and its body always runs at least once.
 
    Loops are grouped by where the condition is tested:
    - **Entry-controlled loop** — the condition is tested *before* the body. If it is false at the start, the body never runs. `for` and `while` are entry-controlled.
@@ -3158,6 +3644,8 @@
    - Another name for entry-controlled is *pre-test loop*; for exit-controlled, *post-test loop*.
    - Best uses of `do-while`: menus and repeated input checks.
 
+   </details>
+
 ## Data Types & Variables (24)
 
 1. **Which of the following is a valid C variable name?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
@@ -3167,7 +3655,11 @@
    (d) total-marks
 
    answer: b — total_marks  
-   explanation: **Correct answer: (b) total_marks.** It uses only letters and an underscore, starts with a letter, and is not a keyword, so it follows every C naming rule.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) total_marks.** It uses only letters and an underscore, starts with a letter, and is not a keyword, so it follows every C naming rule.
 
    A **variable name** (an *identifier*) is the name you give to a memory location. C has strict rules for it:
 
@@ -3194,6 +3686,8 @@
    | `int` | No | keyword |
    | `Int` | Yes | C is case-sensitive, so not a keyword |
 
+   </details>
+
 2. **Which datatype stores whole numbers in C?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) float  
     খ) double  
@@ -3201,7 +3695,11 @@
     ঘ) int
 
    answer: ঘ — int  
-   explanation: **Correct answer: (ঘ) int.** In C, the `int` data type stores **whole numbers** (integers) — numbers with no fractional part, such as -5, 0 and 42.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) int.** In C, the `int` data type stores **whole numbers** (integers) — numbers with no fractional part, such as -5, 0 and 42.
 
    A **data type** tells the compiler what kind of value a variable holds and how much memory it needs. C's basic (primary) data types are:
 
@@ -3230,6 +3728,8 @@
    - Modifiers `short`, `long`, `signed`, `unsigned` change the size or range of `int`.
    - `void` means "no value".
 
+   </details>
+
 3. **Which one is a valid variable name in C?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) 2value  
     খ) int  
@@ -3237,7 +3737,11 @@
     ঘ) First-name
 
    answer: none of the printed options is correct — see the explanation  
-   explanation: **Correct answer: none of the printed options is a valid C variable name.** `2value` starts with a digit, `int` is a keyword, and both `total-marks` and `First-name` contain a hyphen, which is not allowed. The intended answer was almost certainly `First_name` (with an underscore), which is valid.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: none of the printed options is a valid C variable name.** `2value` starts with a digit, `int` is a keyword, and both `total-marks` and `First-name` contain a hyphen, which is not allowed. The intended answer was almost certainly `First_name` (with an underscore), which is valid.
 
    A **variable name** (identifier) in C must follow these rules:
 
@@ -3266,6 +3770,8 @@
    | `int`, `float`, `while` | No — keywords |
    | `Int`, `FLOAT` | Yes — case differs from the keyword |
 
+   </details>
+
 4. **A computer system needs to store 100 different symbols. In this case, how many bits of data is required for each symbol?** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 73], [nipu bhai mcq clouditorg exam]*  
    (a) 4  
    (b) 5  
@@ -3273,7 +3779,11 @@
    (d) 7
 
    answer: d — 7  
-   explanation: **Correct answer: (d) 7.** With n bits you can make 2ⁿ different codes. 6 bits give only 64 codes (too few for 100), while 7 bits give 128 codes (enough), so each symbol needs 7 bits.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 7.** With n bits you can make 2ⁿ different codes. 6 bits give only 64 codes (too few for 100), while 7 bits give 128 codes (enough), so each symbol needs 7 bits.
 
    To give every symbol its own unique binary code, you need the smallest n such that 2ⁿ ≥ number of symbols. In formula form: n = ⌈log₂ N⌉ (round up).
 
@@ -3300,6 +3810,8 @@
    - Standard ASCII uses **7 bits** (128 characters); extended ASCII uses 8 bits (256).
    - For 26 letters you need 5 bits; for 10 decimal digits you need 4 bits (as in BCD).
 
+   </details>
+
 5. **C কী ধরনের programming language?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
    A) Low level language  
    B) Mid-level language  
@@ -3307,7 +3819,11 @@
    D) None of these
 
    answer: B — Mid-level language  
-   explanation: **Correct answer: B) Mid-level language.** C is usually called a **middle-level language** because it has the features of a high-level language (functions, loops, readable syntax) and also lets you work close to the hardware (pointers, direct memory access, bit operations).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Mid-level language.** C is usually called a **middle-level language** because it has the features of a high-level language (functions, loops, readable syntax) and also lets you work close to the hardware (pointers, direct memory access, bit operations).
 
    Programming languages are often placed on three levels:
    - **Low-level** — machine code and assembly; very close to the hardware and hard for humans to read.
@@ -3326,6 +3842,8 @@
    - C is a **procedural**, **structured**, **compiled** language.
    - Its predecessor was **B** (by Ken Thompson), which came from BCPL.
 
+   </details>
+
 6. **নিচের কোনটি C ভাষার Keyword নয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Programmer 2019 nipu bhai mcq 33]*  
    A) struct  
    B) int  
@@ -3333,7 +3851,11 @@
    D) float
 
    answer: C — star  
-   explanation: **Correct answer: C) star.** `struct`, `int` and `float` are reserved C keywords, but `star` is just an ordinary word, so it is not a keyword and can even be used as a variable name.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) star.** `struct`, `int` and `float` are reserved C keywords, but `star` is just an ordinary word, so it is not a keyword and can even be used as a variable name.
 
    A **keyword** is a reserved word that already has a fixed meaning for the compiler. You cannot use a keyword as a variable or function name. All C keywords are written in lowercase.
 
@@ -3352,6 +3874,8 @@
    - Others: `struct`, `union`, `enum`, `typedef`, `sizeof`, `const`, `volatile`, `auto`, `register`, `static`, `extern`.
    - Common traps that are **not** C keywords: `string`, `main`, `printf`, `include`, `define`, `boolean`, `star`.
 
+   </details>
+
 7. **C programming language এ নিচের কোনটিকে "if" দিয়ে Replace করা যায়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*  
    A) switch  
    B) structure  
@@ -3359,7 +3883,11 @@
    D) for
 
    answer: A — switch  
-   explanation: **Correct answer: A) switch.** A `switch` statement can always be rewritten with `if ... else if ... else`, testing the same expression against each case value, because both are **selection statements**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) switch.** A `switch` statement can always be rewritten with `if ... else if ... else`, testing the same expression against each case value, because both are **selection statements**.
 
    `switch` compares one integer value with several fixed constants. The same decision can be written as an `if-else` ladder:
 
@@ -3389,6 +3917,8 @@
    - Without `break`, a `switch` case falls through to the next case.
    - The conditional operator `?:` can replace a simple `if-else`.
 
+   </details>
+
 8. **What is the maximum value that can be stored in a 32-bit signed integer of C language?** *[Combined Bank Assistant Programmer 2020 nipu bhai mcq 74]*  
    (a) 10^32  
    (b) 2^32  
@@ -3396,7 +3926,11 @@
    (d) 2^31 - 1
 
    answer: d — 2^31 - 1  
-   explanation: **Correct answer: (d) 2^31 − 1.** A 32-bit signed integer uses one bit for the sign, leaving 31 bits for the size of the number, so the largest value is 2³¹ − 1 = **2,147,483,647**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 2^31 − 1.** A 32-bit signed integer uses one bit for the sign, leaving 31 bits for the size of the number, so the largest value is 2³¹ − 1 = **2,147,483,647**.
 
    Signed integers in C are stored in **two's complement** form. In this form, with n bits:
    - smallest value = −2ⁿ⁻¹
@@ -3423,6 +3957,8 @@
 
    - Adding 1 to `INT_MAX` causes signed overflow, which is undefined behaviour in C.
 
+   </details>
+
 9. **What is the maximum value that can be stored in a 32-bit signed integer of C language?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967]*  
    a) 10^{32}  
    b) 2^{32}  
@@ -3430,7 +3966,11 @@
    d) 2^{31}-1
 
    answer: d — 2^{31}-1  
-   explanation: **Correct answer: (d) 2^31 - 1.** A 32-bit signed integer keeps 1 bit for the sign, so only 31 bits are left for the size of the number. The largest value is $2^{31} - 1 = 2{,}147{,}483{,}647$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 2^31 - 1.** A 32-bit signed integer keeps 1 bit for the sign, so only 31 bits are left for the size of the number. The largest value is $2^{31} - 1 = 2{,}147{,}483{,}647$.
 
    **Why it is right**
 
@@ -3458,6 +3998,8 @@
    - `INT_MAX` and `INT_MIN` live in `<limits.h>`.
    - Adding 1 to `INT_MAX` causes *signed overflow*, which is undefined behaviour in C.
 
+   </details>
+
 10. **What is the minimum value that can be stored accurately in a 32-bit signed integer of C programming language?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
    a) 0  
    b) -2^{31}  
@@ -3465,7 +4007,11 @@
    d) -2^{32}
 
    answer: b — -2^{31}  
-   explanation: **Correct answer: (b) -2^31.** In two's complement, a 32-bit signed integer goes from $-2^{31}$ to $2^{31} - 1$, so the smallest value is $-2^{31} = -2{,}147{,}483{,}648$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) -2^31.** In two's complement, a 32-bit signed integer goes from $-2^{31}$ to $2^{31} - 1$, so the smallest value is $-2^{31} = -2{,}147{,}483{,}648$.
 
    **Why it is right**
 
@@ -3487,6 +4033,8 @@
    - *One's complement* and *sign-magnitude* forms have two zeros (+0 and -0) and range $-(2^{n-1}-1)$ to $2^{n-1}-1$; two's complement has only one zero.
    - Two's complement of a number = invert all bits, then add 1.
 
+   </details>
+
 11. **C programming এ নিচের কোনটি Invalid variable name?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)], [BPSC Assistant Programmer 2019 nipu bhai mcq 33], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    A) Average  
    B) No#of-students  
@@ -3494,7 +4042,11 @@
    D) y23z
 
    answer: B — No#of-students  
-   explanation: **Correct answer: B) No#of-students.** A C variable name may use only letters, digits and the underscore `_`. The name `No#of-students` contains `#` and `-`, so it is invalid.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) No#of-students.** A C variable name may use only letters, digits and the underscore `_`. The name `No#of-students` contains `#` and `-`, so it is invalid.
 
    **Why it is right**
 
@@ -3515,6 +4067,8 @@
    - Names are *case sensitive*: `Sum`, `sum` and `SUM` are three different variables.
    - Valid examples: `_total`, `rate2`, `max_value`. Invalid: `2rate`, `max-value`, `my name`, `float`.
 
+   </details>
+
 12. **Which format specifier is used for typing double data?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)], [nipu bhai mcq 75]*  
    A) %f  
    B) %lf  
@@ -3522,7 +4076,11 @@
    D) %s
 
    answer: B — %lf  
-   explanation: **Correct answer: B) %lf.** To read (take input of) a `double` value with `scanf()`, you must use the format specifier `%lf`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) %lf.** To read (take input of) a `double` value with `scanf()`, you must use the format specifier `%lf`.
 
    **Why it is right**
 
@@ -3558,6 +4116,8 @@
    | `%p` | pointer (address) |
    | `%e` | scientific notation |
 
+   </details>
+
 13. **‘b’ এর ASCII value কত?** *[BPSC Assistant Programmer 2019 nipu bhai mcq 33]*  
    (a) 66  
    (b) 98  
@@ -3565,7 +4125,11 @@
    (d) 1
 
    answer: b — 98  
-   explanation: **Correct answer: (b) 98.** In the ASCII table the small letter `'a'` has code 97, so `'b'`, the next letter, has code 98.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 98.** In the ASCII table the small letter `'a'` has code 97, so `'b'`, the next letter, has code 98.
 
    **Why it is right**
 
@@ -3597,6 +4161,8 @@
    - `'5' - '0'` gives the integer 5; this trick turns a digit character into its number.
    - ASCII uses 7 bits (128 characters); Extended ASCII uses 8 bits (256).
 
+   </details>
+
 14. **Suppose a C program has floating constant 1.414, what's the best way to convert it as a float data type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 203 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 74], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013]*  
     A) (float)1.414  
     B) float (1.414)  
@@ -3604,7 +4170,11 @@
     D) None of these  
 
    answer: C — 1.414f or 1.414F  
-   explanation: **Correct answer: C) 1.414f or 1.414F.** In C, a floating constant like `1.414` is a `double` by default. Adding the suffix `f` or `F` makes the constant a `float` directly, so it is the best way.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) 1.414f or 1.414F.** In C, a floating constant like `1.414` is a `double` by default. Adding the suffix `f` or `F` makes the constant a `float` directly, so it is the best way.
 
    **Why it is right**
 
@@ -3631,6 +4201,8 @@
    - `3.0e2` is scientific notation and means 300.0 (still a double).
    - Typical sizes: float 4 bytes (about 6–7 significant digits), double 8 bytes (about 15–16 digits).
 
+   </details>
+
 15. **Consider the following variable declarations and definitions in C: (i) int var_9=1 (ii) int 9_var=2 (iii) int _=3. Choose the correct statement w.r.t above variables.** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 203 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013]*  
     A) Both (i) and (ii) are valid  
     B) Only (i) is valid  
@@ -3638,7 +4210,11 @@
     D) All of these
 
    answer: C — Both (i) and (iii) are valid  
-   explanation: **Correct answer: C) Both (i) and (iii) are valid.** `var_9` and `_` follow the identifier rules, but `9_var` starts with a digit, which C does not allow.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Both (i) and (iii) are valid.** `var_9` and `_` follow the identifier rules, but `9_var` starts with a digit, which C does not allow.
 
    **Why it is right**
 
@@ -3664,6 +4240,8 @@
    - Identifiers are case sensitive.
    - Names starting with `_` followed by a capital letter, or with `__`, are reserved for the compiler/library, so avoid them in real programs.
 
+   </details>
+
 16. **Which of the declaration is correct?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 74], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015], [ICB Assistant Programmer 2017 nipu bhai mcq 1034]*  
    (a) int length  
    (b) char int  
@@ -3671,7 +4249,11 @@
    (d) float double
 
    answer: a — int length  
-   explanation: **Correct answer: (a) int length.** It gives the data type `int` followed by a valid variable name `length`, which is exactly what a declaration needs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) int length.** It gives the data type `int` followed by a valid variable name `length`, which is exactly what a declaration needs.
 
    **Why it is right**
 
@@ -3698,6 +4280,8 @@
    - Allowed type modifier combinations: `short int`, `long int`, `long long int`, `unsigned int`, `long double`.
    - C has 32 keywords in C89 (e.g. `auto`, `break`, `case`, `char`, `const`, `int`, `long`, `float`, `double`, `return`), and none of them can be used as a variable name.
 
+   </details>
+
 17. **Variable which use same name in whole program and in its all routines thus best classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
    A) middle variable  
    B) default variable  
@@ -3705,7 +4289,11 @@
    D) global variable
 
    answer: D — global variable  
-   explanation: **Correct answer: D) global variable.** A global variable is declared outside every function, so the same name can be used in the whole program and in all its routines (functions).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) global variable.** A global variable is declared outside every function, so the same name can be used in the whole program and in all its routines (functions).
 
    **Why it is right**
 
@@ -3744,6 +4332,8 @@
    - If a local and a global variable have the same name, the local one hides the global one inside that block.
    - `extern` lets another file use a global variable; `static` on a global limits it to its own file.
 
+   </details>
+
 18. **Which one of the following is not a valid identifier?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*  
     A) _compact  
     B) compact  
@@ -3751,7 +4341,11 @@
     D) com_pact  
 
    answer: C — com-pact  
-   explanation: **Correct answer: C) com-pact.** An identifier cannot contain a hyphen `-`. The compiler reads `com-pact` as the expression `com` minus `pact`, not as one name.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) com-pact.** An identifier cannot contain a hyphen `-`. The compiler reads `com-pact` as the expression `com` minus `pact`, not as one name.
 
    **Why it is right**
 
@@ -3771,6 +4365,8 @@
    - Keywords like `int`, `if`, `while` cannot be identifiers.
    - C is case sensitive: `Compact` and `compact` are different names.
    - Common naming styles: `snake_case` (`max_value`), `camelCase` (`maxValue`), `PascalCase` (`MaxValue`).
+
+   </details>
 
 10.1. **Consider the following code**
     ```c
@@ -3805,7 +4401,11 @@
    D) /*+-
 
    answer: A — /*+-  
-   explanation: **Correct answer: A) / * + -.** In C, division `/` and multiplication `*` have higher precedence than addition `+` and subtraction `-`, so the hierarchy is `/ *` first, then `+ -`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) / * + -.** In C, division `/` and multiplication `*` have higher precedence than addition `+` and subtraction `-`, so the hierarchy is `/ *` first, then `+ -`.
 
    **Why it is right**
 
@@ -3843,6 +4443,8 @@
    | Assignment | `=` `+=` `-=` ... | right to left |
    | Comma | `,` | left to right |
 
+   </details>
+
 20. **Which of the following doesn't require an & for the input in scanf()?** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 74]*  
    (a) char name[10];  
    (b) int name[10];  
@@ -3850,7 +4452,11 @@
    (d) double name[10];
 
    answer: a — char name[10];  
-   explanation: **Correct answer: (a) char name[10];.** A `char` array is read as a whole string with `scanf("%s", name);`. The array name already gives the address of its first element, so no `&` is needed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) char name[10];.** A `char` array is read as a whole string with `scanf("%s", name);`. The array name already gives the address of its first element, so no `&` is needed.
 
    **Why it is right**
 
@@ -3880,6 +4486,8 @@
    - `gets()` is unsafe and was removed in C11.
    - `&name[0]` and `name` give the same address.
 
+   </details>
+
 21. **Which one of the following is not a valid identifier?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1031]*  
    (a) _mysum  
    (b) mysun  
@@ -3887,7 +4495,11 @@
    (d) _my_sun
 
    answer: c — my-sun  
-   explanation: **Correct answer: (c) my-sun.** It contains a hyphen `-`. The compiler reads `-` as the minus operator, so `my-sun` means "my minus sun", not one name.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) my-sun.** It contains a hyphen `-`. The compiler reads `-` as the minus operator, so `my-sun` means "my minus sun", not one name.
 
    **Why it is right**
 
@@ -3919,6 +4531,8 @@
    | `int` | no | keyword |
    | `$sum` | no | `$` not standard C |
 
+   </details>
+
 22. **The value 9.87 to 10 when use?** *[Bangladesh Bank Assistant Programmer 2016 compact it 246 (ET: N/A)]*  
    A) floor ()  
    B) ceil ()  
@@ -3926,7 +4540,11 @@
    D) None
 
    answer: B — ceil ()  
-   explanation: **Correct answer: B) ceil().** `ceil()` rounds a number **up** to the smallest whole number that is greater than or equal to it, so `ceil(9.87)` gives `10`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) ceil().** `ceil()` rounds a number **up** to the smallest whole number that is greater than or equal to it, so `ceil(9.87)` gives `10`.
 
    **Why it is right**
 
@@ -3958,6 +4576,8 @@
    - `(int)9.87` also gives 9, because casting to `int` truncates toward zero.
    - `fabs(x)` gives the absolute value of a double; `abs()` is for int.
 
+   </details>
+
 23. **Hungarian notation is used to ________.** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1039]*  
    A) Design system manual  
    B) Design user manual  
@@ -3965,7 +4585,11 @@
    D) All
 
    answer: C — Define name of the variable  
-   explanation: **Correct answer: C) Define name of the variable.** Hungarian notation is a naming convention: you add a short prefix to a variable's name that tells its type or purpose, such as `iCount` (integer) or `szName` (zero-terminated string).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Define name of the variable.** Hungarian notation is a naming convention: you add a short prefix to a variable's name that tells its type or purpose, such as `iCount` (integer) or `szName` (zero-terminated string).
 
    **Why it is right**
 
@@ -3994,6 +4618,8 @@
    - *Apps Hungarian*: the prefix shows the purpose (`usName` = unsafe string, `rwPosition` = row).
    - Other naming styles: *camelCase* (`totalMarks`), *PascalCase* (`TotalMarks`), *snake_case* (`total_marks`), *UPPER_CASE* for constants (`MAX_SIZE`).
 
+   </details>
+
 24. **Which of the following is not derived data type in C?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
    a. Function  
    b. Pointer  
@@ -4001,7 +4627,11 @@
    d. Array
 
    answer: c — Enumeration  
-   explanation: **Correct answer: c. Enumeration.** An enumeration (`enum`) is a **user-defined** data type, while function, pointer and array are **derived** data types.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c. Enumeration.** An enumeration (`enum`) is a **user-defined** data type, while function, pointer and array are **derived** data types.
 
    **Why it is right**
 
@@ -4033,6 +4663,8 @@
    - `typedef` only gives a new name to an existing type; it does not create a new type.
    - Some books list `struct` and `union` under derived types too, but `enum` is always counted as user-defined.
 
+   </details>
+
 ## Arrays & Functions (19)
 
 ### Arrays & Functions (18)
@@ -4044,7 +4676,11 @@
    d) arr{7}
 
    answer: a — arr[6]  
-   explanation: **Correct answer: a) arr[6].** C arrays start at index 0, so the 1st element is `arr[0]` and the 7th element is `arr[6]`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) arr[6].** C arrays start at index 0, so the 1st element is `arr[0]` and the 7th element is `arr[6]`.
 
    **Why it is right**
 
@@ -4073,6 +4709,8 @@
    - Address of `arr[i]` = base address + i × size of one element.
    - Curly braces `{ }` are used only for the initializer list: `int a[3] = {1, 2, 3};`.
 
+   </details>
+
 2. **The number of values a function can return at a time?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 73], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
    a) 1  
    b) 2  
@@ -4080,7 +4718,11 @@
    d) more than 2
 
    answer: a — 1  
-   explanation: **Correct answer: a) 1.** A C function can return only **one** value at a time with the `return` statement.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) 1.** A C function can return only **one** value at a time with the `return` statement.
 
    **Why it is right**
 
@@ -4120,6 +4762,8 @@
    - `return;` with no value is allowed only in a `void` function.
    - A function may have many `return` statements (for example in an if/else), but only one of them runs per call.
 
+   </details>
+
 3. **Which of the following do not return any value?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) Constructor function  
    (খ) Friend function  
@@ -4127,7 +4771,11 @@
    (ঘ) Member Functions
 
    answer: ক — Constructor function  
-   explanation: **Correct answer: (ক) Constructor function.** A constructor has **no return type**, not even `void`, so it never returns a value.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Constructor function.** A constructor has **no return type**, not even `void`, so it never returns a value.
 
    **Why it is right**
 
@@ -4157,6 +4805,8 @@
    - If you write no constructor, the compiler supplies a default one.
    - `return;` (with no value) is allowed inside a constructor to leave early, but returning a value is not.
 
+   </details>
+
 4. **Assuming an int is of 4 bytes, What is the size of “int array[15]”?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) 15  
    (খ) 19  
@@ -4164,7 +4814,11 @@
    (ঘ) 60
 
    answer: ঘ — 60  
-   explanation: **Correct answer: (ঘ) 60.** The array has 15 `int` elements and each `int` takes 4 bytes, so `sizeof(array)` = 15 × 4 = **60 bytes**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) 60.** The array has 15 `int` elements and each `int` takes 4 bytes, so `sizeof(array)` = 15 × 4 = **60 bytes**.
 
    **Why it is right**
 
@@ -4194,6 +4848,8 @@
    - 2-D array: `int a[3][4]` has 12 elements = 48 bytes.
    - `sizeof` is an operator, not a function, and it is evaluated at compile time for normal arrays.
 
+   </details>
+
 5. **In C++, The library function exit() causes an exit from-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) a block of statements  
    (খ) a loop in which it occurs  
@@ -4201,7 +4857,11 @@
    (ঘ) a program in which it occurs
 
    answer: ঘ — a program in which it occurs  
-   explanation: **Correct answer: (ঘ) a program in which it occurs.** `exit()` ends the **whole program** at once, no matter which function or loop it is called from.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) a program in which it occurs.** `exit()` ends the **whole program** at once, no matter which function or loop it is called from.
 
    **Why it is right**
 
@@ -4235,6 +4895,8 @@
 
    - `return 0;` inside `main()` has the same effect as `exit(0);`.
 
+   </details>
+
 6. **Which of the following is correct to initialize arrays in C?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 83 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 940]*  
    a. int array = (1, 2, 3, 4, 5)  
    b. int array = {1, 2, 3, 4, 5}  
@@ -4242,7 +4904,11 @@
    d. int array[5] = {1, 2, 3, 4, 5}
 
    answer: d — int array[5] = {1, 2, 3, 4, 5}  
-   explanation: **Correct answer: d. int array[5] = {1, 2, 3, 4, 5}.** A C array is declared with square brackets `[ ]` for its size and initialised with a list of values inside curly braces `{ }`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d. int array[5] = {1, 2, 3, 4, 5}.** A C array is declared with square brackets `[ ]` for its size and initialised with a list of values inside curly braces `{ }`.
 
    **Why it is right**
 
@@ -4270,6 +4936,8 @@
    - A char array can be set from a string: `char s[] = "hi";` has 3 elements (`'h'`, `'i'`, `'\0'`).
    - An uninitialised local array holds garbage values; a global or `static` one is filled with 0.
 
+   </details>
+
 7. **What is the access methodology in array?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 83 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 940]*  
    a. Sequential  
    b. Random  
@@ -4277,7 +4945,11 @@
    d. Stochastic
 
    answer: b — Random  
-   explanation: **Correct answer: b. Random.** An array supports *random access*: any element can be reached directly in the same, constant time by using its index.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b. Random.** An array supports *random access*: any element can be reached directly in the same, constant time by using its index.
 
    **Why it is right**
 
@@ -4305,6 +4977,8 @@
    - Arrays: fast access, but insert/delete in the middle costs O(n) because elements must shift.
    - RAM is called "random access memory" for the same reason: every location takes equal time to reach.
 
+   </details>
+
 8. **An n*n array v is defined as follows: v[i, j]=i-j for all i, j; 1<=i<=n, 1<=j<=n, the sum of the element of array v is** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 74], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 918], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 943], [nipu bhai mcq 100]*  
    A) 0  
    B) n-1  
@@ -4312,7 +4986,11 @@
    D) n^2(n+1)/2
 
    answer: A — 0  
-   explanation: **Correct answer: A) 0.** For every element $v[i,j] = i - j$ there is a mirror element $v[j,i] = j - i$, and the two cancel. The diagonal elements are $i - i = 0$. So the total sum is 0.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) 0.** For every element $v[i,j] = i - j$ there is a mirror element $v[j,i] = j - i$, and the two cancel. The diagonal elements are $i - i = 0$. So the total sum is 0.
 
    **Why it is right**
 
@@ -4353,6 +5031,8 @@
    - Symmetric matrix: $A^T = A$ (for example $v[i,j] = i + j$).
    - An $n \times n$ matrix has $n^2$ elements, $n$ of them on the main diagonal.
 
+   </details>
+
 9. **When you pass array as an argument to a function, which actually gets passed?** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*  
    (a) Base address of the array  
    (b) The first element of the array  
@@ -4360,7 +5040,11 @@
    (d) Address of the last element of the array
 
    answer: a — Base address of the array  
-   explanation: **Correct answer: (a) Base address of the array.** C never copies a whole array into a function. When you pass an array, only its *base address* (the address where the array starts) is passed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Base address of the array.** C never copies a whole array into a function. When you pass an array, only its *base address* (the address where the array starts) is passed.
 
    **Why it is right**
 
@@ -4392,6 +5076,8 @@
    - For a 2-D array, every size except the first must be given: `void f(int m[][4], int rows);`.
    - To pass an array by value, wrap it inside a `struct`.
 
+   </details>
+
 10. **int number [] = {10,20,30,40,50}; number[3] =?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)], [Sonali & Janata Bank Ltd. Senior Officer (IT/ICT) 2018 nipu bhai mcq 74]*  
    A) 10  
    B) 20  
@@ -4399,7 +5085,11 @@
    D) 40
 
    answer: D — 40  
-   explanation: **Correct answer: D) 40.** Array indexes in C start at 0, so `number[3]` is the **fourth** element, which is 40.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) 40.** Array indexes in C start at 0, so `number[3]` is the **fourth** element, which is 40.
 
    **Why it is right**
 
@@ -4424,6 +5114,8 @@
    - `number[i]` = `*(number + i)` = `i[number]` (all three are legal C).
    - Leaving the size empty is allowed only when an initializer list is given.
 
+   </details>
+
 11. **What is the maximum length of the array argv in the following code?** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*
    ```c
    #include <stdio.h>
@@ -4438,7 +5130,11 @@
    (d) -1
 
    answer: c — Undefined  
-   explanation: **Correct answer: (c) Undefined.** `argv` holds the command-line arguments, and their number is known only when the program runs. The C language sets no fixed maximum, so the maximum length is undefined.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Undefined.** `argv` holds the command-line arguments, and their number is known only when the program runs. The C language sets no fixed maximum, so the maximum length is undefined.
 
    **Why it is right**
 
@@ -4472,6 +5168,8 @@
    - Arguments arrive as strings; use `atoi(argv[1])` or `strtol()` to turn them into numbers.
    - `envp` (a third parameter on many systems) holds the environment variables.
 
+   </details>
+
 12. **An array contains the following letters, Color = {E, L,E,C,T,I,O,N} The value of the variable, E = 3. Color [E] points to which value?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 74], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
    (a) E  
    (b) C  
@@ -4479,7 +5177,11 @@
    (d) 1
 
    answer: b — C  
-   explanation: **Correct answer: (b) C.** Indexes start at 0, so `Color[3]` is the fourth letter. Since `E = 3`, `Color[E]` is `Color[3]`, which is **C**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) C.** Indexes start at 0, so `Color[3]` is the fourth letter. Since `E = 3`, `Color[E]` is `Color[3]`, which is **C**.
 
    **Why it is right**
 
@@ -4509,6 +5211,8 @@
    - For n elements, valid indexes are 0 to n − 1 (here 0 to 7).
    - A `char` array made with `{...}` has no `'\0'` at the end unless you add one; `"ELECTION"` as a string literal would add it (size 9).
 
+   </details>
+
 13. **Two dimensional arrays are also called?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1031]*  
    A) table array  
    B) matrix array  
@@ -4516,7 +5220,11 @@
    D) none of the above
 
    answer: C — both A and B  
-   explanation: **Correct answer: C) both A and B.** A two-dimensional array stores data in rows and columns, like a table or a matrix, so it is called both a **table array** and a **matrix array**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) both A and B.** A two-dimensional array stores data in rows and columns, like a table or a matrix, so it is called both a **table array** and a **matrix array**.
 
    **Why it is right**
 
@@ -4546,6 +5254,8 @@
    - Column-major order (used by Fortran, MATLAB) stores column by column.
    - Initialization: `int a[2][3] = {{1,2,3},{4,5,6}};` — the first size may be left out, the second may not.
 
+   </details>
+
 14. **The smallest element of array index is called it-** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1031], [nipu bhai mcq 126]*  
    A) Lower Bound  
    B) Upper Bound  
@@ -4553,7 +5263,11 @@
    D) Extraction
 
    answer: A — Lower Bound  
-   explanation: **Correct answer: A) Lower Bound.** The smallest index of an array is called its **lower bound (LB)**, and the largest index is its **upper bound (UB)**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) Lower Bound.** The smallest index of an array is called its **lower bound (LB)**, and the largest index is its **upper bound (UB)**.
 
    **Why it is right**
 
@@ -4579,6 +5293,8 @@
    - In C: LB = 0, UB = n − 1 for an array of size n.
    - Accessing an index below LB or above UB is an *out-of-bounds* access; C does not check it, while Java throws `ArrayIndexOutOfBoundsException`.
 
+   </details>
+
 15. **What type of reference should be used in vector arithmetic in C++?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
    A) Dynamic  
    B) const  
@@ -4586,7 +5302,11 @@
    D) none of the mentioned
 
    answer: B — const  
-   explanation: **Correct answer: B) const.** In C++ vector arithmetic, the vectors you add or subtract are passed by *const reference*, so they are not copied and they cannot be changed by mistake.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) const.** In C++ vector arithmetic, the vectors you add or subtract are passed by *const reference*, so they are not copied and they cannot be changed by mistake.
 
    A *reference* (`&`) is another name for an existing object. Passing a big vector by reference avoids making a full copy. Adding `const` promises that the function will only **read** the operands. That is exactly what arithmetic needs: in `c = a + b`, both `a` and `b` must stay as they are.
 
@@ -4615,6 +5335,8 @@
    - `std::vector` also has a member type `const_reference` for read-only access to an element.
    - Use const reference for large read-only inputs; use plain reference when the function must change the caller's object.
 
+   </details>
+
 16. **What is the length of character pointer in below code?** *[ICB Assistant Programmer 2017 nipu bhai mcq 75], [nipu bhai mcq clouditorg exam]*  
    ```c
    char *str = "Hello"; printf("%d",strlen(str));
@@ -4626,7 +5348,11 @@
    (d) undefined
 
    answer: b — 5  
-   explanation: **Correct answer: (b) 5.** `strlen()` counts the characters of a string up to, but not including, the terminating null character `'\0'`. `"Hello"` has 5 characters, so the code prints 5.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 5.** `strlen()` counts the characters of a string up to, but not including, the terminating null character `'\0'`. `"Hello"` has 5 characters, so the code prints 5.
 
    A string literal like `"Hello"` is stored in memory as 6 bytes: `H e l l o \0`. The pointer `str` holds the address of `H`. `strlen(str)` starts there and counts characters until it meets `'\0'`:
 
@@ -4646,6 +5372,8 @@
    - `strlen` is declared in `<string.h>`.
    - The question says "length of character pointer", but the code measures the *string*; the pointer variable itself has the size of an address.
 
+   </details>
+
 17. **In C, if you pass an array as an argument to a function, what actually gets passed?** *[Bangladesh Bank Assistant Programmer 2011 compact it 271 (ET: N/A)], [nipu bhai mcq 723]*  
    a. Value of elements in array  
    b. First element of the array  
@@ -4653,7 +5381,11 @@
    d. Address of the last element of the array
 
    answer: c — Base address of the array  
-   explanation: **Correct answer: c. Base address of the array.** When you pass an array to a function in C, the array name *decays* into a pointer to its first element, so only that address is passed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c. Base address of the array.** When you pass an array to a function in C, the array name *decays* into a pointer to its first element, so only that address is passed.
 
    C never copies a whole array into a function. The name `arr` used as an argument becomes `&arr[0]`, the *base address* (the address where the array starts in memory). The function parameter is really a pointer, even if you write it as `int a[]`:
 
@@ -4675,6 +5407,8 @@
    - `arr` and `&arr[0]` give the same address; `arr[i]` is the same as `*(arr + i)`.
    - To stop the function from changing the array, declare the parameter `const int a[]`.
 
+   </details>
+
 18. **Which one is correct to declare and initialize an array in C?** *[49th Special BCS nipu bhai mcq 52], [49th Special BCS nipu bhai mcq 73], [49th Special BCS (Computer Science) nipu bhai mcq 842]*  
    (a) int arr(5) = {1,2,3,4,5};  
    (b) int arr[5] = {1,2,3,4,5};  
@@ -4682,7 +5416,11 @@
    (d) Array arr(5) = {1,2,3,4,5};
 
    answer: b — int arr[5] = {1,2,3,4,5};  
-   explanation: **Correct answer: (b) `int arr[5] = {1,2,3,4,5};`** A C array is declared with its size in square brackets `[ ]`, and its starting values are given as a comma-separated list inside braces `{ }`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) `int arr[5] = {1,2,3,4,5};`** A C array is declared with its size in square brackets `[ ]`, and its starting values are given as a comma-separated list inside braces `{ }`.
 
    The general form is:
 
@@ -4705,6 +5443,8 @@
    - Indexing starts at 0, so the last element of `a[5]` is `a[4]`.
    - Giving more values than the size (e.g. `int a[2] = {1,2,3};`) is a compile error.
 
+   </details>
+
 ### Off-topic / Misplaced Questions (1)
 
 1. **Which of the following is correct?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 941]*  
@@ -4714,7 +5454,11 @@
    d. “X extends Y” is correct for all combinations of X and Y being classes and/or interfaces
 
    answer: c — “X extends Y” is correct if X and Y are either both classes or both interfaces  
-   explanation: **Correct answer: c.** In Java, `X extends Y` is legal when X and Y are **both classes** or **both interfaces**. A class extends a class, and an interface extends an interface.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c.** In Java, `X extends Y` is legal when X and Y are **both classes** or **both interfaces**. A class extends a class, and an interface extends an interface.
 
    Java uses two different keywords for inheritance:
    - `extends` - used between two things of the **same kind** (class to class, or interface to interface).
@@ -4745,6 +5489,8 @@
    - Java has no multiple inheritance of classes, but a class can implement many interfaces.
    - Every class implicitly extends `Object`.
 
+   </details>
+
 ## Operators & Expressions (19)
 
 1. **Which operator is used for assignment in C/C++ programming language?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026], [nipu bhai mcq clouditorg exam]*  
@@ -4754,7 +5500,11 @@
     ঘ) <=
 
    answer: ক — =  
-   explanation: **Correct answer: ক) `=`.** In C and C++, the single equals sign `=` is the *assignment operator*. It stores the value on its right into the variable on its left.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: ক) `=`.** In C and C++, the single equals sign `=` is the *assignment operator*. It stores the value on its right into the variable on its left.
 
    ```c
    int x;
@@ -4774,6 +5524,8 @@
    - Assignment is right-to-left associative: `a = b = 5` sets both to 5.
    - A common bug is writing `if (x = 5)` instead of `if (x == 5)`.
 
+   </details>
+
 2. **What is the value of 5%2 in C?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) 0  
     খ) 1  
@@ -4781,7 +5533,11 @@
     ঘ) 2.5
 
    answer: খ — 1  
-   explanation: **Correct answer: খ) 1.** `%` is the *modulus* (remainder) operator in C. 5 divided by 2 gives quotient 2 and remainder 1, so `5 % 2` is 1.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: খ) 1.** `%` is the *modulus* (remainder) operator in C. 5 divided by 2 gives quotient 2 and remainder 1, so `5 % 2` is 1.
 
    Check: $5 = 2 \times 2 + 1$. The part left over, 1, is what `%` returns.
 
@@ -4796,6 +5552,8 @@
    - Sign rule (C99 onward): the result takes the sign of the left operand, so `-5 % 2` = -1 and `5 % -2` = 1.
    - `n % 2 == 0` is the usual test for an even number.
 
+   </details>
+
 3. **Which C operator below has a right to left associativity?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 854]*  
    (a) \\*  
    (b) +  
@@ -4803,7 +5561,11 @@
    (d) =
 
    answer: d — =  
-   explanation: **Correct answer: (d) `=`.** The assignment operator groups from **right to left**, so `a = b = c` is read as `a = (b = c)`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) `=`.** The assignment operator groups from **right to left**, so `a = b = c` is read as `a = (b = c)`.
 
    *Associativity* decides the order when two operators of the **same precedence** sit next to each other. Most binary operators in C (like `*`, `+`) are left-to-right. Assignment is right-to-left, which is why chained assignment works: first `b` gets `c`, then `a` gets that result.
 
@@ -4824,6 +5586,8 @@
 
    - Everything else (arithmetic, shift, relational, bitwise, `&&`, `||`, comma) is left-to-right.
 
+   </details>
+
 4. **Which of the declaration is correct?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)]*  
    A) int length;  
    B) char int  
@@ -4831,7 +5595,11 @@
    D) float double;
 
    answer: A — int length;  
-   explanation: **Correct answer: A) `int length;`** A C declaration is a data type followed by a valid identifier (name) and a semicolon. `int` is the type and `length` is a legal name.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) `int length;`** A C declaration is a data type followed by a valid identifier (name) and a semicolon. `int` is the type and `length` is a legal name.
 
    An *identifier* is a name you give to a variable or function. It may contain letters, digits and `_`, must not start with a digit, and must **not be a keyword** (a word reserved by the language, such as `int`, `long`, `char`, `float`, `double`).
 
@@ -4846,6 +5614,8 @@
    - Several variables can be declared together: `int a, b, c;`.
    - `long int x;` and `long x;` are valid because there `long` is a type modifier, followed by a name.
 
+   </details>
+
 5. **What is the precedence of arithmetic operators (from highest to lowest)?** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009]*  
    A) %, +, /, *, -  
    B) +, -, %, *, /  
@@ -4853,7 +5623,11 @@
    D) %, *, /, +, -
 
    answer: D — %, *, /, +, -  
-   explanation: **Correct answer: D) `%, *, /, +, -`.** In C, `*`, `/` and `%` share the **higher** precedence level, and `+` and `-` share the **lower** one. Only option D lists all of the first group before the second.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) `%, *, /, +, -`.** In C, `*`, `/` and `%` share the **higher** precedence level, and `+` and `-` share the **lower** one. Only option D lists all of the first group before the second.
 
    *Precedence* decides which operator is applied first when different operators appear in one expression. Because `%`, `*` and `/` are on the same level, their order inside that group does not matter; when they meet, associativity (left to right) decides. So `10 + 6 % 4 * 2` is `10 + ((6 % 4) * 2)` = `10 + 4` = 14.
 
@@ -4873,6 +5647,8 @@
    - Relational (`<`, `>`), then equality (`==`), then `&&`, `||`, `?:`, and assignment come lower.
    - C has no exponent operator; `^` is bitwise XOR. Use `pow()` for powers.
 
+   </details>
+
 6. **For a given integer, which of the following operators can be used to set and reset a particular bit respectively?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 203 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013]*  
    A) | and &  
    B) && and ||  
@@ -4880,7 +5656,11 @@
    D) || and &&
 
    answer: A — | and &  
-   explanation: **Correct answer: A) `|` and `&`.** Bitwise OR (`|`) is used to **set** a bit (make it 1), and bitwise AND (`&`) with an inverted mask is used to **reset** (clear) a bit (make it 0).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) `|` and `&`.** Bitwise OR (`|`) is used to **set** a bit (make it 1), and bitwise AND (`&`) with an inverted mask is used to **reset** (clear) a bit (make it 0).
 
    A *mask* is a number with a 1 only in the bit position you care about, made with a shift: `1 << n`.
    - **Set bit n:** `x = x | (1 << n);` - OR with 1 always gives 1, and OR with 0 leaves the other bits unchanged.
@@ -4903,6 +5683,8 @@
 
    - `x & (x - 1)` clears the lowest set bit; it is 0 exactly when x is a power of 2.
 
+   </details>
+
 7. **Let x be an integer which can take a value of 0 or 1. The statement if (x==0) x=1; else x=0; is equivalent to which of the following?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 203 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013], [nipu bhai mcq 63]*  
    A) x=1+x  
    B) x=1-x  
@@ -4910,7 +5692,11 @@
    D) x=1%x
 
    answer: B — x=1-x  
-   explanation: **Correct answer: B) `x = 1 - x`.** When x can only be 0 or 1, `1 - x` turns 0 into 1 and 1 into 0. That is exactly what the if-else does.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) `x = 1 - x`.** When x can only be 0 or 1, `1 - x` turns 0 into 1 and 1 into 0. That is exactly what the if-else does.
 
    The statement `if (x == 0) x = 1; else x = 0;` just *flips* (toggles) x. Test each option with both values:
 
@@ -4932,6 +5718,8 @@
    - `x = x ^ 1;` (XOR with 1)
    - `x = (x == 0) ? 1 : 0;` (conditional operator)
 
+   </details>
+
 8. **int C = 10; System.out.println(C--); gives a output of ----** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 74]*  
    (a) 10  
    (b) 11  
@@ -4939,7 +5727,11 @@
    (d) 8
 
    answer: a — 10  
-   explanation: **Correct answer: (a) 10.** `C--` is the **post-decrement** operator. It gives the current value (10) to `println` first, and only then lowers C to 9.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 10.** `C--` is the **post-decrement** operator. It gives the current value (10) to `println` first, and only then lowers C to 9.
 
    The position of `--` matters:
    - **Postfix `C--`:** "use, then change". The expression's value is the old value.
@@ -4968,6 +5760,8 @@
    - The same rule applies in C, C++ and Java.
    - `y = x++ + ++x;` with x = 5 gives `5 + 7` = 12 in Java; in C changing x twice in one expression is undefined behaviour.
 
+   </details>
+
 9. **What is the final values of a and c in the following C statement?** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 75]*  
    ```c
    (initialize value a = 2,c = 1) c = c? a = 0:2;
@@ -4979,7 +5773,11 @@
    (d) a = 1,c = 2
 
    answer: a — a = 0,c = 0  
-   explanation: **Correct answer: (a) a = 0, c = 0.** Since c is 1 (true), the middle part `a = 0` runs, so a becomes 0, and that value 0 is then assigned to c.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) a = 0, c = 0.** Since c is 1 (true), the middle part `a = 0` runs, so a becomes 0, and that value 0 is then assigned to c.
 
    The statement is read as:
 
@@ -5006,6 +5804,8 @@
    - `?:` is right-to-left associative: `a ? b : c ? d : e` means `a ? b : (c ? d : e)`.
    - An assignment expression has a value: the value assigned. That is why `x = y = 0` works.
    - `?:` is the only *ternary* operator (it takes three operands) in C.
+
+   </details>
 
 10. **What are the final values of a and c after the following C statement? (Initial values: a = 2, c = 1)** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1022]*
    ```c
@@ -5019,7 +5819,11 @@
    (d) a = 1, c = 2
 
    answer: a — a = 0, c = 0  
-   explanation: **Correct answer: (a) a = 0, c = 0.** Since c is 1 (true), the middle part `a = 0` runs, so a becomes 0, and that value 0 is then assigned to c.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) a = 0, c = 0.** Since c is 1 (true), the middle part `a = 0` runs, so a becomes 0, and that value 0 is then assigned to c.
 
    The statement is read as:
 
@@ -5047,6 +5851,8 @@
    - An assignment expression has a value: the value assigned. That is why `x = y = 0` works.
    - `?:` is the only *ternary* operator (it takes three operands) in C.
 
+   </details>
+
 11. **Which of the following correctly shows the hierarchy of arithmetic operations in C?** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025], [ICB Assistant Programmer 2017 nipu bhai mcq 1036]*  
    (a) / + * -  
    (b) * - / +  
@@ -5054,7 +5860,11 @@
    (d) / * + -
 
    answer: d — / * + -  
-   explanation: **Correct answer: (d) `/ * + -`.** In C, `*` and `/` have **higher** precedence than `+` and `-`. Option (d) is the only one that lists both multiplicative operators before both additive ones.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) `/ * + -`.** In C, `*` and `/` have **higher** precedence than `+` and `-`. Option (d) is the only one that lists both multiplicative operators before both additive ones.
 
    *Precedence* (also called hierarchy) decides which operation is done first in an expression without brackets. `/` and `*` are on the same level, and `+` and `-` are on the same level. Inside a level, *associativity* (left to right) decides.
 
@@ -5074,6 +5884,8 @@
    - C has no exponent operator; `^` is bitwise XOR. Use `pow(a, b)` from `<math.h>`.
    - Integer division drops the fraction: `7 / 2` = 3.
 
+   </details>
+
 12. **What is not the kind of data type?** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)]*  
    A) Logical  
    B) Text  
@@ -5081,7 +5893,11 @@
    D) Currency
 
    answer: D — Currency  
-   explanation: **Correct answer: D) Currency.** Logical, Text and Number are basic *kinds* of data, while currency is just a number shown in a money format.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) Currency.** Logical, Text and Number are basic *kinds* of data, while currency is just a number shown in a money format.
 
    A *data type* tells the computer what kind of value is stored and what can be done with it. Most systems (for example a spreadsheet like Excel) group values into a few basic kinds:
    - **Number** - values used in calculations (25, 3.14).
@@ -5098,6 +5914,8 @@
    - MS Access is different: it has a field type called **Currency**, and its logical type is named **Yes/No**.
    - In C, the basic types are `int`, `float`, `double`, `char` and `void`; C has no currency type.
 
+   </details>
+
 13. **Which keyword is used in C language?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)]*  
    A) ing  
    B) for  
@@ -5105,7 +5923,11 @@
    D) href
 
    answer: B — for  
-   explanation: **Correct answer: B) `for`.** `for` is one of C's reserved *keywords*; it starts a loop. The other three words are not part of C.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) `for`.** `for` is one of C's reserved *keywords*; it starts a loop. The other three words are not part of C.
 
    A *keyword* is a word that the C language reserves for its own grammar, so you cannot use it as a variable name. ANSI C (C89) has **32** keywords. `for` creates a loop:
 
@@ -5124,6 +5946,8 @@
    - Keywords are written in lowercase; `For` is not a keyword.
    - `printf`, `main`, `scanf` and `include` are **not** keywords (they are function names or a preprocessor directive).
 
+   </details>
+
 14. **Which of the following will not increase the value of variable c by 1?** *[BREB 2016 nipu bhai mcq 75]*  
    (a) C++  
    (b) C = C + 1  
@@ -5131,7 +5955,11 @@
    (d) C += 1
 
    answer: c — C + 1 >= C  
-   explanation: **Correct answer: (c) `C + 1 >= C`.** It only compares two values and throws the result away; no value is assigned to C, so C does not change.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) `C + 1 >= C`.** It only compares two values and throws the result away; no value is assigned to C, so C does not change.
 
    `C + 1 >= C` is only a *comparison*. It calculates `C + 1`, checks whether that is greater than or equal to `C`, and produces 1 (true) or 0 (false). Nothing is stored back into the variable, so its value stays the same.
 
@@ -5153,6 +5981,8 @@
    - Relational operators (`<`, `>`, `<=`, `>=`, `==`, `!=`) return 1 or 0 in C.
    - `c + 1;` alone is a legal statement in C but does nothing useful (the result is thrown away).
 
+   </details>
+
 15. **Which of the following will not increase the value of variable c by 1?** *[BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1039]*  
    A) c++  
    B) c = c + 1  
@@ -5160,7 +5990,11 @@
    D) c += 1
 
    answer: C — c + 1 >= c  
-   explanation: **Correct answer: C) `c + 1 >= c`.** It only compares two values and throws the result away; no value is assigned to c, so c does not change.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) `c + 1 >= c`.** It only compares two values and throws the result away; no value is assigned to c, so c does not change.
 
    `c + 1 >= c` is only a *comparison*. It calculates `C + 1`, checks whether that is greater than or equal to `C`, and produces 1 (true) or 0 (false). Nothing is stored back into the variable, so its value stays the same.
 
@@ -5182,6 +6016,8 @@
    - Relational operators (`<`, `>`, `<=`, `>=`, `==`, `!=`) return 1 or 0 in C.
    - `c + 1;` alone is a legal statement in C but does nothing useful (the result is thrown away).
 
+   </details>
+
 16. **Which is logical operator?** *[BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)], [nipu bhai mcq 75], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
    A) +  
    B) >=  
@@ -5189,7 +6025,11 @@
    D) <<
 
    answer: C — AND  
-   explanation: **Correct answer: C) AND.** AND is a *logical operator*: it combines two true/false conditions and is true only when both are true.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) AND.** AND is a *logical operator*: it combines two true/false conditions and is true only when both are true.
 
    A logical operator works on truth values (true/false). The three basic ones are **AND**, **OR** and **NOT**. In C they are written as symbols: `&&` (AND), `||` (OR) and `!` (NOT). Languages such as SQL, Pascal and Visual Basic write them as the words `AND`, `OR`, `NOT`.
 
@@ -5214,6 +6054,8 @@
 
    - `&&` and `||` use *short-circuit* evaluation: the right side is skipped if the left side already decides the result.
 
+   </details>
+
 17. **The escape sequence “\b” in C programming is -----** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
    A) Backspace  
    B) Next Line  
@@ -5221,7 +6063,11 @@
    D) None of these
 
    answer: A — Backspace  
-   explanation: **Correct answer: A) Backspace.** The escape sequence `\b` moves the cursor one position back, like pressing the Backspace key.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) Backspace.** The escape sequence `\b` moves the cursor one position back, like pressing the Backspace key.
 
    An *escape sequence* is a backslash `\` followed by a character. Together they stand for a special character that you cannot type directly inside a string, such as a new line or a tab.
 
@@ -5248,6 +6094,8 @@
    | `\0` | null character (ends a string) |
    | `\\` `\'` `\"` | backslash, single quote, double quote |
 
+   </details>
+
 18. **Find out the error in following block of code: if (x=100) cout<<"x is 100";** *[Bangladesh Bank Assistant Programmer 2011 compact it 271 (ET: N/A)]*  
    a. 100 should be enclosed in quotations  
    b. There is no semicolon at the end of first line  
@@ -5255,7 +6103,11 @@
    d. Variable x should not be inside quotation
 
    answer: c — Equals to operator mistake  
-   explanation: **Correct answer: c. Equals to operator mistake.** `x=100` uses the *assignment* operator `=`. To compare, the code needs the *equality* operator `==`: `if (x == 100)`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c. Equals to operator mistake.** `x=100` uses the *assignment* operator `=`. To compare, the code needs the *equality* operator `==`: `if (x == 100)`.
 
    What actually happens with `if (x=100)`:
    - `100` is stored into `x`.
@@ -5278,6 +6130,8 @@
    - `if (x = 0)` is always false, because the assigned value 0 means false.
    - Some programmers write `if (100 == x)` ("Yoda condition"), so a missing `=` causes a compile error instead of a hidden bug.
 
+   </details>
+
 19. **Which of the following is not a logical operator?** *[Bangladesh Bank Assistant Programmer 2011 compact it 271 (ET: N/A)]*  
    a. &  
    b. &&  
@@ -5285,7 +6139,11 @@
    d. |
 
    answer: a — &  
-   explanation: **Correct answer: a. `&`.** A single `&` is the *bitwise* AND operator. The logical AND operator is the double `&&`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a. `&`.** A single `&` is the *bitwise* AND operator. The logical AND operator is the double `&&`.
 
    *Logical* operators work on whole true/false conditions and return 1 or 0. *Bitwise* operators work on each bit of an integer separately.
 
@@ -5313,6 +6171,8 @@
    - Logical `&&` and `||` short-circuit; bitwise `&` and `|` always evaluate both sides.
    - In Java, `&` and `|` on `boolean` values act as non-short-circuit logical operators.
 
+   </details>
+
 ## Programming Concepts (16)
 
 1. **Which symbol is used to end a statement in C/C++?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026], [nipu bhai mcq clouditorg exam]*  
@@ -5322,7 +6182,11 @@
     ঘ) ,
 
    answer: খ — ;  
-   explanation: **Correct answer: খ) `;`.** In C and C++, every statement ends with a semicolon `;`. It is called the *statement terminator*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: খ) `;`.** In C and C++, every statement ends with a semicolon `;`. It is called the *statement terminator*.
 
    The compiler does not use line breaks to know where a statement ends; it looks for the semicolon. So several statements may sit on one line, and one statement may span several lines.
 
@@ -5342,6 +6206,8 @@
    - No semicolon after a function's closing `}`, but a `struct` definition must end with `};`.
    - A lone `;` is an *empty statement*. `for (i = 0; i < 5; i++);` with a stray `;` runs an empty loop body.
 
+   </details>
+
 ### Programming & OOP Concepts (11)
 
 1. **Which of the following is used to restrict access to certain details of an object in OOP? [ OOP-এ কোনটি object-এর কিছু বিস্তারিত তথ্য অ্যাক্সেস সীমিত করতে ব্যবহৃত হয়?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 218]]*  
@@ -5351,7 +6217,11 @@
    (d) Encapsulation
 
    answer: d — Encapsulation  
-   explanation: **Correct answer: (d) Encapsulation.** Encapsulation wraps an object's data and its methods into one unit (a class) and **restricts direct access** to the data, usually by making fields `private`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Encapsulation.** Encapsulation wraps an object's data and its methods into one unit (a class) and **restricts direct access** to the data, usually by making fields `private`.
 
    Outside code cannot touch a private field directly. It must go through public methods (getters and setters), which can check the values. This protection is also called *data hiding*.
 
@@ -5379,6 +6249,8 @@
 
    - Access modifiers: `private` < default (package) < `protected` < `public`.
 
+   </details>
+
 2. **Which for loop has range of similar indexes of ‘i’ used in for(i=0; i<n; i++)?[ for(i=0; i<n; i++) লুপের সমান ইনডেক্স রেঞ্জ নিচের কোন লুপটিতে ব্যবহৃত হয়েছে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 508]]*  
    (a) for (i=n; i>0; i--)  
    (b) for (i=n-1; i>0; i--)  
@@ -5386,7 +6258,11 @@
    (d) for (i=n-1; i>=0; i--)
 
    answer: d — for (i=n-1; i>=0; i--)  
-   explanation: **Correct answer: (d) `for (i=n-1; i>=0; i--)`.** The loop `for(i=0; i<n; i++)` visits i = 0, 1, ..., n-1. Option (d) visits n-1, n-2, ..., 0, which is the **same set** of indexes, only in reverse order.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) `for (i=n-1; i>=0; i--)`.** The loop `for(i=0; i<n; i++)` visits i = 0, 1, ..., n-1. Option (d) visits n-1, n-2, ..., 0, which is the **same set** of indexes, only in reverse order.
 
    Trace with n = 4:
 
@@ -5409,6 +6285,8 @@
    - When counting down to 0, use a signed `int`: with `unsigned i`, the test `i >= 0` is always true and the loop never ends.
    - `for(;;)` is an infinite loop.
 
+   </details>
+
 3. **A collection of objects that use common structure and a common behavior is known as—[ একই কাঠামো এবং একই আচরণ ব্যবহার করে এমন অবজেক্টের সংগ্রহকে কী বলা হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 509]]*  
    (a) Object  
    (b) Entity  
@@ -5416,7 +6294,11 @@
    (d) Class
 
    answer: d — Class  
-   explanation: **Correct answer: (d) Class.** A class is the blueprint that defines the common structure (attributes, i.e. data) and the common behaviour (methods) shared by a group of objects.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Class.** A class is the blueprint that defines the common structure (attributes, i.e. data) and the common behaviour (methods) shared by a group of objects.
 
    Think of a class as a design and objects as things built from that design. The class `Dog` says every dog has a name, colour and height, and can respond to `getName()`. Each actual dog (Tommy, Rex) is an *object*, also called an *instance* of the class, with its own values.
 
@@ -5434,6 +6316,8 @@
    - In an ER diagram, the matching words are *entity set* (like a class) and *entity* (like an object).
    - A class's members are its *attributes* (data members) and *methods* (member functions).
 
+   </details>
+
 4. **In a doubly linked list, the number of pointers affected in insertion operation will be— [ ডাবলি লিঙ্কড লিস্টে ইনসারশন অপারেশনে কতটি পয়েন্টার প্রভাবিত হয়? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
    (A) 5  
    (B) 0  
@@ -5441,7 +6325,11 @@
    (D) None of these
 
    answer: D — None of these  
-   explanation: **Correct answer: (D) None of these.** Inserting a node in the middle of a doubly linked list changes **4 pointers**, and 4 is not among the options.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (D) None of these.** Inserting a node in the middle of a doubly linked list changes **4 pointers**, and 4 is not among the options.
 
    In a *doubly linked list*, every node has two pointers: `prev` (to the node before) and `next` (to the node after). To insert a new node `N` between nodes `A` and `B`:
 
@@ -5471,6 +6359,8 @@
    | Extra memory per node | 1 pointer | 2 pointers |
    | Traverse backwards | no | yes |
 
+   </details>
+
 5. **Who is known as the first computer programmer?** *[Combined Bank Assistant Programmer 2020 nipu bhai mcq 74]*  
    (a) Alan Turing  
    (b) Ada Lovelace  
@@ -5478,7 +6368,11 @@
    (d) None of this
 
    answer: b — Ada Lovelace  
-   explanation: **Correct answer: (b) Ada Lovelace.** Ada Lovelace (1815-1852) is widely called the first computer programmer. In 1843 she published notes on Charles Babbage's *Analytical Engine*, and her **Note G** gave a step-by-step method to compute Bernoulli numbers on that machine.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Ada Lovelace.** Ada Lovelace (1815-1852) is widely called the first computer programmer. In 1843 she published notes on Charles Babbage's *Analytical Engine*, and her **Note G** gave a step-by-step method to compute Bernoulli numbers on that machine.
 
    Note G is often called the first published computer program. The Analytical Engine was never fully built, so the program never actually ran. Lovelace also saw that such a machine could work with symbols like music, not only numbers. (Some historians point out that Babbage wrote unpublished programs earlier, but exams follow the standard answer: Ada Lovelace.)
 
@@ -5493,6 +6387,8 @@
    - She was the daughter of the poet Lord Byron.
    - First compiler: Grace Hopper (A-0, 1952). First high-level language widely used: FORTRAN (John Backus, 1957).
 
+   </details>
+
 6. **Which of the following languages does not need any translation?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 24], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
    (a) Machine language  
    (b) 4GL  
@@ -5500,7 +6396,11 @@
    (d) Assembly language
 
    answer: a — Machine language  
-   explanation: **Correct answer: (a) Machine language.** Machine language is written in binary (0s and 1s), and the CPU can run it directly, so no translator is needed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Machine language.** Machine language is written in binary (0s and 1s), and the CPU can run it directly, so no translator is needed.
 
    A *translator* is a program that changes code from one language into machine code. The CPU only understands binary instructions. Machine language is already in that form, so it runs as it is. Every other language must first be turned into machine language.
 
@@ -5522,6 +6422,8 @@
    - Machine language is fastest but *machine dependent* (not portable).
    - Assembly language is also machine dependent.
 
+   </details>
+
 7. **C কি ধরনের programming language?** *[BPSC Assistant Programmer 2019 nipu bhai mcq 32], [BPSC Assistant Programmer 2019 nipu bhai mcq 73], [nipu bhai mcq clouditorg exam]*  
    (a) Low level language  
    (b) Mid-level language  
@@ -5529,7 +6431,11 @@
    (d) None
 
    answer: b — Mid-level language  
-   explanation: **Correct answer: (b) Mid-level language.** C is called a middle-level language because it has the features of both high-level and low-level languages.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Mid-level language.** C is called a middle-level language because it has the features of both high-level and low-level languages.
 
    A *high-level language* is close to human language and easy to read. A *low-level language* (machine or assembly) works close to the hardware. C sits between them. It has high-level features such as functions, loops and structures. It also has low-level features such as pointers, direct memory access and bit-wise operators. Because of this mix, C is used both for application programs and for system programs like operating systems and device drivers.
 
@@ -5545,6 +6451,8 @@
    - C came from the languages BCPL and B.
    - Low-level features of C: pointers, bit-wise operators, `register` variables.
 
+   </details>
+
 8. **Which one is a keyword in the C language?** *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
    (a) img  
    (b) for  
@@ -5552,7 +6460,11 @@
    (d) Href
 
    answer: b — for  
-   explanation: **Correct answer: (b) for.** `for` is a reserved keyword in C, used to write a loop.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) for.** `for` is a reserved keyword in C, used to write a loop.
 
    A *keyword* is a reserved word with a fixed meaning for the compiler. You cannot use a keyword as an *identifier* (the name of a variable, function or structure). For example, `int for = 5;` gives a compile error. ANSI C (C89) has 32 keywords, and later standards added a few more.
 
@@ -5575,6 +6487,8 @@
    - All C keywords are written in lowercase.
    - `main`, `printf` and `include` are **not** keywords.
 
+   </details>
+
 9. **Which of the following are keywords of a structured programming language such as C?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1045]*  
    (a) Keywords  
    (b) const  
@@ -5582,7 +6496,11 @@
    (d) Above all
 
    answer: d — Above all  
-   explanation: **Correct answer: (d) Above all.** Both `const` and `volatile` are reserved keywords in C, so the intended answer is "all of the above".
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Above all.** Both `const` and `volatile` are reserved keywords in C, so the intended answer is "all of the above".
 
    `const` and `volatile` are called *type qualifiers*. A type qualifier adds an extra property to a variable.
    - `const` makes a variable read-only. After you give it a value, you cannot change it. Example: `const int MAX = 10;`
@@ -5600,6 +6518,8 @@
    - A variable can be both: `const volatile int status;` (a hardware register your program must not write but which can change by itself).
    - ANSI C has 32 keywords, all in lowercase.
 
+   </details>
+
 10. **Which function is used to turn the value 9.87 into 10?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1046]*  
    (a) floor()  
    (b) ceil()  
@@ -5607,7 +6527,11 @@
    (d) None
 
    answer: b — ceil()  
-   explanation: **Correct answer: (b) ceil().** `ceil()` rounds a number **up** to the nearest whole number, so `ceil(9.87)` gives `10.0`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) ceil().** `ceil()` rounds a number **up** to the nearest whole number, so `ceil(9.87)` gives `10.0`.
 
    `ceil()` and `floor()` are math functions declared in the header `<math.h>`. Both take a `double` and return a `double`.
    - `ceil(x)` returns the smallest whole number that is **greater than or equal to** x (round up).
@@ -5642,6 +6566,8 @@
    - `round()` (C99) goes to the nearest whole number; it would also give 10 here, but it is not an option.
    - Link with `-lm` on Linux when using `<math.h>` functions.
 
+   </details>
+
 11. **_______is used in C to write a single character to a file.** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
    (a) fputs()  
    (b) fprintf()  
@@ -5649,7 +6575,11 @@
    (d) fwrite()
 
    answer: c — fputc()  
-   explanation: **Correct answer: (c) fputc().** `fputc()` writes exactly one character to a file.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) fputc().** `fputc()` writes exactly one character to a file.
 
    Its syntax is `int fputc(int ch, FILE *fp);`. It writes the character `ch` at the current position of the file `fp`, and then moves the file position forward by one. On success it returns the character it wrote; on error it returns `EOF`. It is declared in `<stdio.h>`.
 
@@ -5677,11 +6607,16 @@
    - `putchar(c)` is the same as `putc(c, stdout)`.
    - `fgetc()` returns `EOF` at the end of a file.
 
+   </details>
+
 ### Off-topic / Misplaced Questions (4)
 
 1. **(a) Write a JavaScript function to validate an email.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 236]]*
 
-   explanation: **Answer:** Write a function that tests the email string against a *regular expression* (a pattern for matching text) with the `test()` method. `test()` returns `true` when the string matches the pattern and `false` when it does not.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer:** Write a function that tests the email string against a *regular expression* (a pattern for matching text) with the `test()` method. `test()` returns `true` when the string matches the pattern and `false` when it does not.
 
    ```javascript
    function validateEmail(email) {
@@ -5707,6 +6642,8 @@
    - HTML5 also gives basic checking with `<input type="email">`.
    - Always validate again on the server, because client-side JavaScript can be turned off.
 
+   </details>
+
 2. **Martin Cooper is known for his invention of— [ Martin Cooper কোন উদ্ভাবনের জন্য পরিচিত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 499]]*  
    (a) Digital Camera  
    (b) X-ray  
@@ -5714,7 +6651,11 @@
    (d) Telephone
 
    answer: c — Mobile Phone  
-   explanation: **Correct answer: (c) Mobile Phone.** Martin Cooper, an engineer at Motorola, made the first public call from a handheld mobile phone on **3 April 1973** in New York.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Mobile Phone.** Martin Cooper, an engineer at Motorola, made the first public call from a handheld mobile phone on **3 April 1973** in New York.
 
    He used a prototype phone called the **Motorola DynaTAC**. It was about the size of a brick and weighed around 1 kg. His first call went to Joel Engel of Bell Labs (AT&T), Motorola's rival in building a mobile phone. For this work Martin Cooper is called the "father of the mobile (cell) phone".
 
@@ -5729,6 +6670,8 @@
    - First SMS was sent in 1992.
    - 1G mobile networks were analog; 2G (GSM) was the first digital generation.
 
+   </details>
+
 3. **What is the main goal of reinforcement learning?[ রিইনফোর্সমেন্ট লার্নিং (Reinforcement learning) এর প্রধান লক্ষ্য কী? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 502]]*  
    (a) To classify data into categories  
    (b) To optimize a system for maximum efficiency  
@@ -5736,7 +6679,11 @@
    (d) To learn optimal actions through trial and error
 
    answer: d — To learn optimal actions through trial and error  
-   explanation: **Correct answer: (d) To learn optimal actions through trial and error.** In reinforcement learning, an agent tries actions, gets rewards or penalties, and slowly learns which actions give the most total reward.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) To learn optimal actions through trial and error.** In reinforcement learning, an agent tries actions, gets rewards or penalties, and slowly learns which actions give the most total reward.
 
    *Reinforcement learning (RL)* is a type of machine learning. It has these parts:
    - **Agent**: the learner that takes decisions (for example, a game-playing program).
@@ -5763,6 +6710,8 @@
    - Popular RL algorithm: **Q-learning**.
    - *Exploration* = trying new actions; *exploitation* = using the best-known action.
 
+   </details>
+
 4. **What is the class and subnet mask if the subnet mask is 255.224.0.0? [ সাবনেট মাস্ক 255.224.0.0 হলে এর ক্লাস এবং মাস্ক বিট কত? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
    (A) Class A, 8  
    (B) Class A, 3  
@@ -5770,7 +6719,11 @@
    (D) Class B, 32
 
    answer: B — Class A, 3  
-   explanation: **Correct answer: (B) Class A, 3.** The mask 255.224.0.0 extends the Class A default mask (255.0.0.0) by 3 more bits, so it is a Class A network with 3 borrowed subnet bits.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (B) Class A, 3.** The mask 255.224.0.0 extends the Class A default mask (255.0.0.0) by 3 more bits, so it is a Class A network with 3 borrowed subnet bits.
 
    A *subnet mask* marks which bits of an IP address are the network part (1s) and which are the host part (0s). Write the mask in binary:
 
@@ -5801,6 +6754,8 @@
    - Mask octet values: 128 (1 bit), 192 (2), 224 (3), 240 (4), 248 (5), 252 (6), 254 (7), 255 (8).
    - Subnets = $2^{\text{borrowed bits}}$; hosts per subnet = $2^{\text{host bits}} - 2$.
 
+   </details>
+
 ## Pointers & Memory Allocation (12)
 
 1. **Which C function releases dynamically allocated memory?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
@@ -5810,7 +6765,11 @@
    (d) free()
 
    answer: d — free()  
-   explanation: **Correct answer: (d) free().** `free()` gives dynamically allocated memory back to the system so it can be used again.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) free().** `free()` gives dynamically allocated memory back to the system so it can be used again.
 
    *Dynamic memory allocation* means asking for memory while the program is running. This memory comes from the *heap* (a memory area for run-time allocation). C gives four functions for this, all declared in `<stdlib.h>`. Memory taken with `malloc()`, `calloc()` or `realloc()` stays reserved until you call `free()` on it. If you forget, the program has a **memory leak** (memory that is reserved but never used again).
 
@@ -5842,6 +6801,8 @@
    - On failure, `malloc`/`calloc`/`realloc` return `NULL`.
    - A pointer that still points to freed memory is a **dangling pointer**.
 
+   </details>
+
 2. **Given,** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 769]*  
    ```c
    int a[ ] = { 10, 20, 30, 40 }
@@ -5857,7 +6818,11 @@
    (d) 15
 
    answer: a — 35  
-   explanation: **Correct answer: (a) 35.** The pointer moves to `a[1]` and adds 5 to it, so `a[1]` becomes 25 and `a[0] + a[1] = 10 + 25 = 35`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 35.** The pointer moves to `a[1]` and adds 5 to it, so `a[1]` becomes 25 and `a[0] + a[1] = 10 + 25 = 35`.
 
    When you increase a pointer by 1, it moves to the **next element**, not the next byte. This is called *pointer arithmetic*. `*p` means "the value at the address stored in p" (this is called *dereferencing*).
 
@@ -5884,6 +6849,8 @@
    - `p++` on an `int *` moves by `sizeof(int)` bytes (usually 4).
    - `*p++` reads the value, then moves the pointer; `(*p)++` increases the value.
 
+   </details>
+
 3. **Which one below declares a function pointer (f) pointing to a function taking an int and a float and returning a double?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 852]*  
    (a) double \\*f (int, float)  
    (b) double (\\*f) (int, float)  
@@ -5891,7 +6858,11 @@
    (d) double f\\* (int, float)
 
    answer: b — double (\\*f) (int, float)  
-   explanation: **Correct answer: (b) `double (*f) (int, float)`.** The brackets around `*f` make `f` a pointer, and the rest says it points to a function that takes `(int, float)` and returns `double`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) `double (*f) (int, float)`.** The brackets around `*f` make `f` a pointer, and the rest says it points to a function that takes `(int, float)` and returns `double`.
 
    A *function pointer* is a variable that stores the address of a function. Its general form is:
 
@@ -5926,6 +6897,8 @@
    - Assign and call: `f = &myFunc;` (or `f = myFunc;`) then `f(2, 3.5f)` or `(*f)(2, 3.5f)`.
    - Function pointers are used for callbacks, e.g. the compare function of `qsort()`.
 
+   </details>
+
 4. **How will you declare an array (Arr) of four pointers to float?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 851]*  
    (a) float Arr[4];  
    (b) (float) Arr[4];  
@@ -5933,7 +6906,11 @@
    (d) Ptr (float) Arr[4];
 
    answer: c — float \\*Arr[4];  
-   explanation: **Correct answer: (c) `float *Arr[4];`.** Because `[]` binds tighter than `*`, `Arr` is first an array of 4, and each element is a `float *` (pointer to float).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) `float *Arr[4];`.** Because `[]` binds tighter than `*`, `Arr` is first an array of 4, and each element is a `float *` (pointer to float).
 
    To read a C declaration, start at the name and apply the operator with higher precedence first. The array brackets `[]` have higher precedence than the pointer star `*`.
    - `Arr[4]` → Arr is an array of 4 elements
@@ -5965,6 +6942,8 @@
    - On a 64-bit system `sizeof(float *Arr[4])` is 4 × 8 = 32 bytes, because every pointer is 8 bytes.
    - An array of `char *` is often used to store many strings: `char *names[3] = {"A", "B", "C"};`
 
+   </details>
+
 5. **Address stored in the pointer variable is of type-----** *[NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 73]*  
    (a) Integer  
    (b) Float  
@@ -5972,7 +6951,11 @@
    (d) Double
 
    answer: a — Integer  
-   explanation: **Correct answer: (a) Integer.** A memory address is a whole number, so the value held in any pointer is an integer address, whatever type it points to.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Integer.** A memory address is a whole number, so the value held in any pointer is an integer address, whatever type it points to.
 
    A *pointer* is a variable that stores the **memory address** of another variable. Memory is a long row of numbered bytes, and an address is simply the number of one byte (for example `0x7ffd1234`). An address is always a whole, non-negative number, never a fraction or a character. That is why textbooks and exam keys say the value stored in a pointer is an **integer** (more exactly, an unsigned integer).
 
@@ -5994,6 +6977,8 @@
    - Print an address with `%p`.
    - The C standard treats pointers as their own type; to keep an address in a real integer variable, use `uintptr_t` from `<stdint.h>`.
    - A pointer that points nowhere should be set to `NULL`.
+
+   </details>
 
 6. **Address stored in the pointer variable is of type ______** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
    a) Integer  
@@ -6002,7 +6987,11 @@
    d) Double
 
    answer: a — Integer  
-   explanation: **Correct answer: a) Integer.** A memory address is a whole number, so the value held in any pointer is an integer address, whatever type it points to.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) Integer.** A memory address is a whole number, so the value held in any pointer is an integer address, whatever type it points to.
 
    A *pointer* is a variable that stores the **memory address** of another variable. Memory is a long row of numbered bytes, and an address is simply the number of one byte (for example `0x7ffd1234`). An address is always a whole, non-negative number, never a fraction or a character. That is why textbooks and exam keys say the value stored in a pointer is an **integer** (more exactly, an unsigned integer).
 
@@ -6024,6 +7013,8 @@
    - Print an address with `%p`.
    - The C standard treats pointers as their own type; to keep an address in a real integer variable, use `uintptr_t` from `<stdint.h>`.
    - A pointer that points nowhere should be set to `NULL`.
+
+   </details>
 
 7. **What is the output of the following program?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 921], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 947], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*
    ```c
@@ -6045,7 +7036,11 @@
    (d) '0', 'f'
 
    answer: a — 0, f  
-   explanation: **Correct answer: (a) 0, f.** Casting the structure pointer to `char *` lets you step through the three `char` members one byte at a time; `+1` reaches `y` (`'0'`) and `+2` reaches `z` (`'f'`).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 0, f.** Casting the structure pointer to `char *` lets you step through the three `char` members one byte at a time; `+1` reaches `y` (`'0'`) and `+2` reaches `z` (`'f'`).
 
    **Step-by-step trace:**
    - The structure has three `char` members `x`, `y`, `z`. A `char` is 1 byte and needs no padding, so they sit in 3 bytes next to each other.
@@ -6070,6 +7065,8 @@
    - Structure members are stored in the order they are declared; mixed types may add *padding* bytes for alignment.
    - `node2->y` is the normal way to reach a member through a structure pointer.
 
+   </details>
+
 8. **Address variable রাখা যায় কোনটিতে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)]*  
    A) Break  
    B) Int  
@@ -6077,7 +7074,11 @@
    D) Float
 
    answer: C — Pointer  
-   explanation: **Correct answer: C) Pointer.** A pointer is a variable made to hold the memory address of another variable.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Pointer.** A pointer is a variable made to hold the memory address of another variable.
 
    Every variable lives at some *address* in memory. You get that address with the `&` operator. To store it, you need a pointer, declared with `*`:
 
@@ -6099,6 +7100,8 @@
    - `NULL` pointer = a pointer that points to nothing.
    - Pointer size depends on the machine (4 bytes on 32-bit, 8 on 64-bit), not on the type it points to.
 
+   </details>
+
 9. **C-programming এ address রাখার জন্য কোনটি সাধারণত ব্যবহৃত হয়?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 58], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 73]*  
    A) break  
    B) pointer  
@@ -6106,7 +7109,11 @@
    D) float
 
    answer: B — pointer  
-   explanation: **Correct answer: B) pointer.** In C, an address is stored in a pointer variable, declared with `*`, such as `int *p;`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) pointer.** In C, an address is stored in a pointer variable, declared with `*`, such as `int *p;`.
 
    A *pointer* is a variable whose value is the memory address of another variable. You take an address with `&` and read the value at that address with `*`:
 
@@ -6128,6 +7135,8 @@
    - A *dangling pointer* points to memory that has already been freed.
    - A *wild pointer* is a pointer that was never initialised.
 
+   </details>
+
 10. **What is the following declaration for? int (*a)[10];** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
    (a) Pointer to an array of 10 integers  
    (b) Array of 10 function Pointers returning integer  
@@ -6135,7 +7144,11 @@
    (d) Array of 10 integers pointers
 
    answer: a — Pointer to an array of 10 integers  
-   explanation: **Correct answer: (a) Pointer to an array of 10 integers.** The brackets put `*` with `a` first, so `a` is a pointer, and what it points to is a whole array of 10 `int`s.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Pointer to an array of 10 integers.** The brackets put `*` with `a` first, so `a` is a pointer, and what it points to is a whole array of 10 `int`s.
 
    Normally the array brackets `[]` have higher precedence than `*`. The extra brackets in `(*a)` change this order:
    - `(*a)` → a is a pointer
@@ -6169,6 +7182,8 @@
 
    - Pointer to an array is used to pass a 2D array to a function: `void f(int (*m)[10])`.
 
+   </details>
+
 11. **What is printed by the code below (the length of the string the character pointer points to)?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1035]*
    ```c
    char *str = "Hello";
@@ -6181,7 +7196,11 @@
    (d) undefined
 
    answer: b — 5  
-   explanation: **Correct answer: (b) 5.** `strlen()` counts the characters before the ending null character `'\0'`, and "Hello" has 5 of them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 5.** `strlen()` counts the characters before the ending null character `'\0'`, and "Hello" has 5 of them.
 
    A C string is an array of characters that ends with a special character `'\0'` (the *null terminator*). The literal `"Hello"` is stored as 6 bytes: `H e l l o \0`. `strlen()` (declared in `<string.h>`) starts at the given address and counts until it finds `'\0'`, but does not count the `'\0'` itself.
 
@@ -6209,6 +7228,8 @@
    - A string literal like `"Hello"` is read-only; changing it through `str` is undefined behaviour.
    - Other `<string.h>` functions: `strcpy`, `strcat`, `strcmp`, `strrev` (non-standard).
 
+   </details>
+
 12. **Which header file should be included to use functions like malloc() and calloc()?** *[Bangladesh Bank Assistant Programmer 2011 compact it 271 (ET: N/A)]*  
    a. memory.h  
    b. stdlib.h  
@@ -6216,7 +7237,11 @@
    d. dos.h
 
    answer: b — stdlib.h  
-   explanation: **Correct answer: b. stdlib.h.** `malloc()`, `calloc()`, `realloc()` and `free()` are all declared in the standard header `<stdlib.h>`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b. stdlib.h.** `malloc()`, `calloc()`, `realloc()` and `free()` are all declared in the standard header `<stdlib.h>`.
 
    A *header file* holds the declarations of library functions. You include it with `#include` so the compiler knows each function's name, parameters and return type. The C standard places the dynamic memory functions in `<stdlib.h>` ("standard library").
 
@@ -6245,6 +7270,8 @@
 
    - Old Turbo C also had `<alloc.h>` / `<malloc.h>`, but `<stdlib.h>` is the standard answer.
 
+   </details>
+
 ## Recursion (7)
 
 1. **How many values does f(3) print?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 770]*  
@@ -6264,7 +7291,11 @@
    (d) 8
 
    answer: c — 7  
-   explanation: **Correct answer: (c) 7.** Each call with n > 0 prints once and makes two calls with n − 1, so the number of prints is $P(n) = 2P(n-1) + 1$ with $P(0) = 0$, giving $P(3) = 7$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 7.** Each call with n > 0 prints once and makes two calls with n − 1, so the number of prints is $P(n) = 2P(n-1) + 1$ with $P(0) = 0$, giving $P(3) = 7$.
 
    The code is written in pseudocode (`print n`), and a closing brace is missing, but the idea is clear. `f(n)` does three things when `n > 0`: call `f(n-1)`, print `n`, call `f(n-1)` again. When `n` is 0 it prints nothing. This is *tree recursion* (one call makes two recursive calls).
 
@@ -6288,10 +7319,15 @@
    - The printed order `1 2 1 3 1 2 1` is the same pattern as the moves in Tower of Hanoi; Hanoi with n disks needs $2^n - 1$ moves.
    - Time complexity of this function is $O(2^n)$.
 
+   </details>
+
 2. **When a function is called more than one time that is called?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** This is known as function reusability or recursion or Idempotence
 
-   explanation: **Answer: Recursion.** When a function calls itself again and again (directly or through another function), the technique is called *recursion*, and the function is a *recursive function*.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: Recursion.** When a function calls itself again and again (directly or through another function), the technique is called *recursion*, and the function is a *recursive function*.
 
    Every recursive function has two parts:
    - **Base case**: the condition that stops the calls (e.g. `if (n == 0) return 1;`).
@@ -6315,9 +7351,14 @@
    - Recursion uses a **stack** data structure.
    - Classic examples: factorial, Fibonacci, Tower of Hanoi, tree traversals.
 
+   </details>
+
 3. **When a function calls itself directly or indirectly, it is called?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
 
-   explanation: **Answer: Recursion.** A function that calls itself, either directly or through another function, is a recursive function, and the technique is called recursion.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: Recursion.** A function that calls itself, either directly or through another function, is a recursive function, and the technique is called recursion.
 
    There are two forms:
    - **Direct recursion**: the function calls itself inside its own body.
@@ -6343,9 +7384,14 @@
    - *Tree recursion*: one call makes two or more recursive calls (e.g. Fibonacci).
    - Any recursive program can be rewritten with a loop (iteration); recursion is usually shorter but uses more memory.
 
+   </details>
+
 4. **What is the name of the technique in which a function uses multiple copies of itself?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
 
-   explanation: **Answer: Recursion.** In recursion a function calls itself, and every active call works like a separate copy of the function with its own parameters and local variables.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: Recursion.** In recursion a function calls itself, and every active call works like a separate copy of the function with its own parameters and local variables.
 
    Each time the function is called, the system creates a new *stack frame* (also called an *activation record*). A stack frame is a block of memory on the call stack that holds that call's parameters, local variables and return address. So while `fact(3)` is running, `fact(2)`, `fact(1)` and `fact(0)` can all be waiting at the same time, each with its own `n`:
 
@@ -6366,6 +7412,8 @@
    - Recursion vs iteration: recursion is shorter and natural for trees and divide-and-conquer; iteration (loops) uses less memory and is usually faster.
    - `static` local variables are **shared** by all copies; normal (`auto`) locals are separate in each copy.
 
+   </details>
+
 5. **Consider the following recursive function fun (x,y) . What is the value of fun (4,3) ?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1014]*
    ```c
    int fun (int x, int y) {
@@ -6380,7 +7428,11 @@
    D) 13
 
    answer: D — 13  
-   explanation: **Correct answer: D) 13.** Each call lowers `x` by 1 and adds `x` to `y`, so the result is $3 + 4 + 3 + 2 + 1 = 13$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) 13.** Each call lowers `x` by 1 and adds `x` to `y`, so the result is $3 + 4 + 3 + 2 + 1 = 13$.
 
    The function stops (base case) when `x == 0` and returns `y`. Otherwise it calls itself with `x - 1` and `x + y`. Note that `x + y` uses the **current** value of `x` before it is reduced.
 
@@ -6404,6 +7456,8 @@
    - This is *tail recursion*: the recursive call is the last thing done, and its result is returned unchanged.
    - Number of calls for `fun(x, y)` = x + 1 (here 5).
 
+   </details>
+
 6. **How many function calls will be performed to execute the following recursive function?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*
    ```c
    void function(int N) {
@@ -6418,7 +7472,11 @@
    d) The answer can vary depending on the initial value of N
 
    answer: d — The answer can vary depending on the initial value of N  
-   explanation: **Correct answer: d) The answer can vary depending on the initial value of N.** The function stops only when N reaches 0, and since every call adds 1 to N, whether it ever reaches 0 depends on where N starts.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d) The answer can vary depending on the initial value of N.** The function stops only when N reaches 0, and since every call adds 1 to N, whether it ever reaches 0 depends on where N starts.
 
    The base case is `N == 0`. Each recursive call uses `N + 1`, so N always moves **up**.
    - **N = 0**: the first call returns at once → **1 call**.
@@ -6437,6 +7495,8 @@
    - Infinite recursion ends in **stack overflow** (in practice, not a truly endless run), because each call uses a stack frame.
    - Infinite loop vs infinite recursion: a loop can run forever; recursion crashes when the stack runs out.
 
+   </details>
+
 7. **An algorithm that calls itself directly or indirectly is known as?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)], [Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1035]*  
    A) Sub Algorithm  
    B) Recursion  
@@ -6444,7 +7504,11 @@
    D) Traversal algorithm
 
    answer: B — Recursion  
-   explanation: **Correct answer: B) Recursion.** An algorithm that calls itself, directly or through another procedure, on a smaller version of the same problem is called recursion.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Recursion.** An algorithm that calls itself, directly or through another procedure, on a smaller version of the same problem is called recursion.
 
    A recursive algorithm breaks a big problem into a smaller problem of the same kind, solves that by calling itself, and stops at a simple *base case*. For example, to find $n!$ it uses $n! = n \times (n-1)!$ and stops at $0! = 1$.
 
@@ -6460,6 +7524,8 @@
    - Classic recursive algorithms: factorial, Fibonacci, Tower of Hanoi, binary search, merge sort, quick sort, tree traversal (inorder, preorder, postorder).
    - Polish notation = prefix; reverse Polish notation = postfix (evaluated with a stack).
 
+   </details>
+
 ## Storage Classes & Scope (4)
 
 1. **Which of the following is not a storage class specifier in C?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*  
@@ -6470,7 +7536,11 @@
    (E) volatile
 
    answer: E — volatile  
-   explanation: **Correct answer: (E) volatile.** `volatile` is a *type qualifier*, not a storage class; C's storage class specifiers are `auto`, `register`, `static` and `extern`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (E) volatile.** `volatile` is a *type qualifier*, not a storage class; C's storage class specifiers are `auto`, `register`, `static` and `extern`.
 
    A *storage class* decides four things about a variable: where it is stored, its default value, its *scope* (where in the code it can be used) and its *lifetime* (how long it lives). `volatile` decides none of these. It only tells the compiler that the variable's value can change at any moment from outside the program (for example, by hardware or another thread), so the compiler must read it from memory every time.
 
@@ -6496,6 +7566,8 @@
    - Type qualifiers: `const`, `volatile`, `restrict`.
    - Grammar note: the C standard also lists `typedef` (and `_Thread_local` in C11) as storage-class specifiers, but the four above are the ones textbooks teach.
 
+   </details>
+
 2. **In C, static storage class cannot be used with:** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*  
    (A) Global variable  
    (B) Function parameter  
@@ -6503,7 +7575,11 @@
    (D) Local variable
 
    answer: B — Function parameter  
-   explanation: **Correct answer: (B) Function parameter.** The C standard says the only storage class you may write in a parameter declaration is `register`. So `static int p` inside a parameter list is an error.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (B) Function parameter.** The C standard says the only storage class you may write in a parameter declaration is `register`. So `static int p` inside a parameter list is an error.
 
    A *storage class* tells the compiler where a variable lives, how long it lives (its *lifetime*), and who can see it (its *scope*). A function parameter is created fresh each time the function is called and destroyed when the call returns. `static` means "create once and keep it for the whole program", which does not fit a parameter. So the compiler rejects it. We tested this with clang, and it gives the error `invalid storage class specifier in function declarator`.
 
@@ -6531,6 +7607,8 @@
    - `auto` is also not allowed on a parameter or on a global variable.
    - `static` and `extern` cannot be used together on the same declaration.
 
+   </details>
+
 3. **Which of the following storage classes have global visibility in C/C++?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*  
    (A) Auto  
    (B) Extern  
@@ -6538,7 +7616,11 @@
    (D) Register
 
    answer: B — Extern  
-   explanation: **Correct answer: (B) Extern.** An `extern` variable is defined once and can be used in every file of the program, so it has global (program-wide) visibility.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (B) Extern.** An `extern` variable is defined once and can be used in every file of the program, so it has global (program-wide) visibility.
 
    *Visibility* (also called *scope*) means which parts of the program can use a name. When you write `extern int count;` you are only *declaring* the variable. You are telling the compiler "this variable exists, but it is defined somewhere else, maybe in another file". The real definition (for example `int count = 5;`) is written once. This gives the name *external linkage*: the linker joins every use of `count` in every file to that one variable. An `extern` variable lives until the program ends, and its default value is 0.
 
@@ -6567,6 +7649,8 @@
    - `extern` declares but does not allocate memory; the definition allocates it.
    - You cannot take the address (`&`) of a `register` variable.
 
+   </details>
+
 4. **In C, to retain the values of variables between function calls, we should use:** *[49th Special BCS (Computer Science) nipu bhai mcq 825]*  
    (a) auto  
    (b) extern  
@@ -6574,7 +7658,11 @@
    (d) register
 
    answer: c — static  
-   explanation: **Correct answer: (c) static.** A `static` local variable is created only once and keeps its last value after the function returns, so the value is still there on the next call.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) static.** A `static` local variable is created only once and keeps its last value after the function returns, so the value is still there on the next call.
 
    A normal local variable (`auto`) is made on the *stack* (a temporary memory area) when the function starts and is thrown away when the function ends. A `static` local variable is different. It is stored in the *data segment*, a memory area that lasts for the whole run of the program. It is initialised only one time, before the program starts. If you do not give it a starting value, C sets it to 0. Its *scope* is still local, so only that function can use it, but its *lifetime* is the whole program.
 
@@ -6607,6 +7695,8 @@
    - `static` and `extern` variables live in the data segment; `auto` lives on the stack.
    - The default storage class of a local variable is `auto`.
 
+   </details>
+
 ## Flowcharts & Algorithms (2)
 
 1. **In flowchart what does below represent?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*
@@ -6623,7 +7713,11 @@
    d. Process
 
    answer: c — Terminal  
-   explanation: **Correct answer: (c) Terminal.** The drawing is a box with rounded (curved) left and right ends. That rounded shape, an oval or "stadium", is the *terminal* symbol, which marks the start or the end of a flowchart.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Terminal.** The drawing is a box with rounded (curved) left and right ends. That rounded shape, an oval or "stadium", is the *terminal* symbol, which marks the start or the end of a flowchart.
 
    A *flowchart* is a picture of an algorithm. Each step is drawn with a standard shape, and arrows show the order of the steps. Every flowchart begins with a terminal symbol labelled "Start" and finishes with one labelled "Stop" or "End". The terminal is the only shape with fully rounded ends, and that is what the brackets `( )` in the question's text drawing are trying to show.
 
@@ -6649,6 +7743,8 @@
    | Wavy-bottom rectangle | Document |
    | Cylinder | Database / stored data |
 
+   </details>
+
 2. **In a flowchart, a diamond generally stands for -----------------------** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
    (a) Start/End  
    (b) Decision  
@@ -6656,7 +7752,11 @@
    (d) Input / output
 
    answer: b — Decision  
-   explanation: **Correct answer: (b) Decision.** A diamond shows a point where a question is asked and the flow splits into two paths, usually "Yes" and "No" (or "True" and "False").
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Decision.** A diamond shows a point where a question is asked and the flow splits into two paths, usually "Yes" and "No" (or "True" and "False").
 
    In a flowchart, each kind of step has its own shape. The diamond holds a condition, for example `x > 0?`. One arrow leaves the diamond for the "Yes" answer and another for the "No" answer. This is how a flowchart shows `if-else` statements and loops: a loop is just a decision whose one path goes back to an earlier step.
 
@@ -6682,3 +7782,5 @@
 
    - A decision diamond has one entry and (normally) two exits.
    - Loops (`for`, `while`) in a flowchart are drawn with a decision diamond and an arrow going back.
+
+   </details>
