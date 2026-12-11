@@ -22,7 +22,11 @@
    (d) =
 
    answer: d — =  
-   explanation: **Correct answer: (d) =.** In Excel, every formula starts with the equal sign (`=`). The `=` tells Excel: "do not store this as plain text, calculate it."
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) =.** In Excel, every formula starts with the equal sign (`=`). The `=` tells Excel: "do not store this as plain text, calculate it."
 
    A *formula* is an instruction that works out a value, for example `=A1+B1` adds the numbers in cells A1 and B1. If you type `A1+B1` without the `=`, Excel just shows those characters as text. After the `=` you can write numbers (constants), cell references (like `B2`), operators (`+ - * / ^`) and functions (like `SUM`). The cell shows the result, and the formula bar shows the formula itself.
 
@@ -37,6 +41,8 @@
    - Relative reference `A1`, absolute `$A$1`, mixed `$A1` or `A$1`; F4 cycles through them.
    - Common errors: `#DIV/0!` (divide by zero), `#NAME?` (unknown name), `#REF!` (bad reference), `#VALUE!` (wrong data type), `#####` (column too narrow).
 
+   </details>
+
 2. **Which is the correct Addition formula in MS Excel?** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) sum(C9:C12)  
    (b) = sum(C9:C12)  
@@ -44,7 +50,11 @@
    (d) sum(C9+C12)
 
    answer: b — = sum(C9:C12)  
-   explanation: **Correct answer: (b) = sum(C9:C12).** It starts with `=`, so Excel treats it as a formula, and `SUM(C9:C12)` adds every cell from C9 to C12.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) = sum(C9:C12).** It starts with `=`, so Excel treats it as a formula, and `SUM(C9:C12)` adds every cell from C9 to C12.
 
    `SUM` is a built-in *function* — a ready-made formula. Its argument here is a *range*. A range is written as `first-cell:last-cell`, and the colon means "everything from here to there". So `C9:C12` means C9, C10, C11 and C12. Function names are not case-sensitive, so `=sum(...)` and `=SUM(...)` both work; Excel changes it to capitals for you.
 
@@ -58,6 +68,8 @@
    - Other common functions: `AVERAGE`, `MAX`, `MIN`, `COUNT` (counts numbers), `COUNTA` (counts non-empty cells), `IF`, `VLOOKUP`.
    - Colon `:` = range operator; comma `,` = union (list of separate cells).
 
+   </details>
+
 3. **Multiple calculation can be made in a single formula using.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*  
    a) Standard Formula  
    b) Array Formula  
@@ -65,7 +77,11 @@
    d) Smart Formula
 
    answer: b — Array Formula  
-   explanation: **Correct answer: b) Array Formula.** An array formula can do several calculations inside one formula and give back one result or many results.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) Array Formula.** An array formula can do several calculations inside one formula and give back one result or many results.
 
    An *array* is simply a group of values, such as a row or a column of cells. A normal formula works on one value at a time. An array formula works on the whole group at once. Example: `=SUM(B2:B6*C2:C6)` first multiplies each quantity by its price (five multiplications) and then adds all five answers — all in a single cell. In older Excel you finish an array formula with **Ctrl + Shift + Enter**, and Excel shows it inside curly braces `{ }`. In Microsoft 365 you just press Enter, and results that need many cells "spill" into the cells next to it.
 
@@ -79,6 +95,8 @@
    - Microsoft 365 *dynamic arrays* spill results; `#SPILL!` error means the spill area is blocked.
    - Dynamic-array functions: `SORT`, `FILTER`, `UNIQUE`, `SEQUENCE`.
 
+   </details>
+
 4. **Which area in an excel window allow entering values and formulas?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
    a) Title bar  
    b) Menu bar  
@@ -86,7 +104,11 @@
    d) Standard tool bar
 
    answer: c — Formula bar  
-   explanation: **Correct answer: c) Formula bar.** The formula bar is the long box just above the column letters. You type or edit a value or formula there, and it goes into the *active cell* (the cell that is selected now).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) Formula bar.** The formula bar is the long box just above the column letters. You type or edit a value or formula there, and it goes into the *active cell* (the cell that is selected now).
 
    When you click a cell, the formula bar shows what is really stored in it. If the cell holds a formula, the cell shows the result but the formula bar shows the formula, for example `=A1*2`. You can click in the formula bar to edit, or double-click the cell, or press F2. To its left is the *Name Box*, which shows the address of the active cell (like `B4`). The small buttons ✓ (Enter) and ✗ (Cancel) and *fx* (Insert Function) sit between them.
 
@@ -100,6 +122,8 @@
    - **F2** = edit the active cell; **Esc** = cancel the edit; **Enter** = confirm.
    - **Ctrl + `** (grave accent) shows formulas instead of results in all cells.
 
+   </details>
+
 5. **In a spreadsheet, ________ can help you make sense of a worksheet contents.** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 163 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
    A) value  
    B) Labels  
@@ -107,7 +131,11 @@
    D) macros
 
    answer: B — Labels  
-   explanation: **Correct answer: B) Labels.** Labels are the text entries — titles, column headings and row headings — that tell the reader what the numbers in a worksheet mean.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Labels.** Labels are the text entries — titles, column headings and row headings — that tell the reader what the numbers in a worksheet mean.
 
    A worksheet cell can hold three main kinds of entries. A *label* is text, such as "Name", "January" or "Total Sales". A *value* is a number or a date that can be used in calculations. A *formula* calculates a new value. Without labels a sheet is only a grid of numbers; with a heading like "Salary" on top of a column, anyone can understand it. Excel does not use labels in calculations, and by default it left-aligns text and right-aligns numbers.
 
@@ -121,6 +149,8 @@
    - To store a number as text, start it with an apostrophe: `'0171...`.
    - A *macro* automates repeated work; Excel macros are written in VBA and saved in `.xlsm` files.
 
+   </details>
+
 6. **পরিসংখ্যানের বিভিন্ন পরিমাপ নির্ণয়ের জন্য নিচের কোনটি ব্যবহৃত হয়?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 198 (ET: IBA)]*  
    A. MS Word  
    B. MS Access  
@@ -128,7 +158,11 @@
    D. MS Power Point
 
    answer: C — MS Excel  
-   explanation: **Correct answer: C. MS Excel.** The question asks which program is used to work out different statistical measures. Excel is a spreadsheet program with many built-in statistical functions.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C. MS Excel.** The question asks which program is used to work out different statistical measures. Excel is a spreadsheet program with many built-in statistical functions.
 
    Statistics needs calculation on a list of numbers — mean, median, mode, standard deviation and so on. Excel is made for exactly this. You put the data in a column and use a *function* (a ready-made formula). For example, `=AVERAGE(A1:A20)` gives the mean and `=STDEV.S(A1:A20)` gives the sample standard deviation. Excel can also draw charts and has an *Analysis ToolPak* add-in for regression, histograms and descriptive statistics.
 
@@ -148,6 +182,8 @@
    | Largest / smallest | `MAX` / `MIN` |
    | Correlation | `CORREL` |
 
+   </details>
+
 7. **কপি ফরমেট করার শর্টকাট কোনটি?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
    A. Clt+C  
    B. Shift+C  
@@ -155,7 +191,11 @@
    D. Alt + Shift +C
 
    answer: C — Clt+Shift+C  
-   explanation: **Correct answer: C. Ctrl+Shift+C** (printed as "Clt+Shift+C"). The question asks for the shortcut to copy formatting. In Microsoft Word and PowerPoint, **Ctrl + Shift + C** copies only the formatting, and **Ctrl + Shift + V** pastes that formatting onto other text.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C. Ctrl+Shift+C** (printed as "Clt+Shift+C"). The question asks for the shortcut to copy formatting. In Microsoft Word and PowerPoint, **Ctrl + Shift + C** copies only the formatting, and **Ctrl + Shift + V** pastes that formatting onto other text.
 
    *Formatting* means how text looks — font, size, colour, bold, italic and so on — not the text itself. Copying the format lets you make new text look exactly like old text without setting each option again. This is the keyboard version of the **Format Painter** button (the paintbrush on the Home tab). Note: the options spell "Ctrl" as "Clt"; that is a typing mistake in the question. In Excel, formatting is usually copied with the Format Painter button.
 
@@ -170,6 +210,8 @@
    - **Ctrl + Space** (Word) = remove character formatting.
    - **Ctrl + Alt + V** = Paste Special.
 
+   </details>
+
 8. **Which of the following is spreadsheet software?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*  
    A) Adobe Acrobat  
    B) MS Excel  
@@ -177,7 +219,11 @@
    D) Power Point
 
    answer: B — MS Excel  
-   explanation: **Correct answer: B) MS Excel.** Microsoft Excel is spreadsheet software — a program that arranges data in rows and columns of cells and calculates with it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) MS Excel.** Microsoft Excel is spreadsheet software — a program that arranges data in rows and columns of cells and calculates with it.
 
    A *spreadsheet* is an electronic grid. Each box is a *cell*, named by its column letter and row number (like `C5`). Cells can hold numbers, text and formulas, and when a number changes, every formula that uses it updates on its own. This makes spreadsheets ideal for budgets, accounts, marks sheets and charts.
 
@@ -196,6 +242,8 @@
 
    - Excel file extensions: `.xlsx` (2007+), `.xls` (old), `.xlsm` (with macros).
 
+   </details>
+
 9. **What is entered by the function = today()?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
    a. The date value for the day according to system clock  
    b. The time value according to system clock  
@@ -203,7 +251,11 @@
    d. All of the above
 
    answer: a — The date value for the day according to system clock  
-   explanation: **Correct answer: a. The date value for the day according to system clock.** `=TODAY()` returns today's date, read from the computer's clock, as a date *serial number* that Excel shows in date format.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a. The date value for the day according to system clock.** `=TODAY()` returns today's date, read from the computer's clock, as a date *serial number* that Excel shows in date format.
 
    Excel stores every date as a number. 1 January 1900 is serial number 1, and each day after adds 1. So a date is really a number, and you can do maths with it — for example `=TODAY()-A2` gives the number of days since the date in A2. `TODAY` takes no arguments (the brackets stay empty). It is *volatile*: it recalculates each time the workbook opens or recalculates, so the date is always current.
 
@@ -217,6 +269,8 @@
    - Date serial 1 = 1-Jan-1900 (Windows Excel).
    - Other date functions: `DAY`, `MONTH`, `YEAR`, `DATEDIF`, `NETWORKDAYS`.
 
+   </details>
+
 10. **What happens when you press Ctrl+X after selecting some cells in Excel?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
    a. The cell content of selected cells disappears from cell and stored in clipboard  
    b. The cells selected are marked for cutting  
@@ -224,7 +278,11 @@
    d. The selected cells are deleted and shifted up
 
    answer: b — The cells selected are marked for cutting  
-   explanation: **Correct answer: b. The cells selected are marked for cutting.** In Excel, Ctrl+X does not remove anything yet. It draws a moving dotted border (called "marching ants") round the cells and marks them to be moved.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b. The cells selected are marked for cutting.** In Excel, Ctrl+X does not remove anything yet. It draws a moving dotted border (called "marching ants") round the cells and marks them to be moved.
 
    The data actually moves only when you paste (Ctrl+V or Enter) at a new place. At that moment the old cells become empty. If you press **Esc** before pasting, the moving border goes away and nothing changes. This is different from Word, where cut text disappears immediately and goes to the clipboard. In Excel, cut data can be pasted only once.
 
@@ -238,6 +296,8 @@
    - **Delete** key clears contents only (cell stays).
    - **Ctrl + Alt + V** = Paste Special (values, formats, transpose ...).
 
+   </details>
+
 11. **What program do you use to create a spreadsheet?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
    a. Word  
    b. Excel  
@@ -245,7 +305,11 @@
    d. PowerPoint
 
    answer: b — Excel  
-   explanation: **Correct answer: b. Excel.** Microsoft Excel is the Office program used to create spreadsheets.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b. Excel.** Microsoft Excel is the Office program used to create spreadsheets.
 
    An Excel file is called a *workbook*. Each workbook has one or more *worksheets* (sheets), and each sheet is a grid of rows (numbered 1, 2, 3 ...) and columns (lettered A, B, C ...). The meeting point of a row and a column is a *cell*. You type numbers, text and formulas into cells, and Excel calculates and makes charts from them.
 
@@ -259,6 +323,8 @@
    - Cell address = column letter + row number, e.g. `B7`.
    - Default file extension: `.xlsx`.
 
+   </details>
+
 ## MS Word (5)
 
 1. **What is the range of Font Size available in Font Size drop down toolbar?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
@@ -268,7 +334,11 @@
    D. From 10 to Large 100
 
    answer: B — From 8 to Large 72  
-   explanation: **Correct answer: B. From 8 to Large 72.** The Font Size drop-down list in MS Word shows ready-made sizes starting at 8 points and ending at 72 points.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B. From 8 to Large 72.** The Font Size drop-down list in MS Word shows ready-made sizes starting at 8 points and ending at 72 points.
 
    Font size is measured in *points*; one point is 1/72 of an inch, so 72 pt is about one inch tall. The list shows common sizes: 8, 9, 10, 11, 12, 14, 16, 18, 20, 22, 24, 26, 28, 36, 48 and 72. The list is only a shortcut. You can click in the box and type any other size (for example 100 or 10.5) and press Enter.
 
@@ -282,6 +352,8 @@
    - **Ctrl + ]** / **Ctrl + [** = increase / decrease by 1 point.
    - **Ctrl + Shift + P** = jump to the font size box.
 
+   </details>
+
 2. **By default, Footers are printed on:** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 137 (ET: N/A)]*  
    A. First Page  
    B. Last Page  
@@ -289,7 +361,11 @@
    D. Even Pages
 
    answer: C — All Pages  
-   explanation: **Correct answer: C. All Pages.** By default, the footer you create in Word is printed at the bottom of every page of the document (more exactly, every page of that section).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C. All Pages.** By default, the footer you create in Word is printed at the bottom of every page of the document (more exactly, every page of that section).
 
    A *footer* is the area in the bottom margin; a *header* is the area in the top margin. Text you put there — page number, file name, date, company name — repeats automatically on each page, so you type it only once. You can change this default with options on the Header & Footer tab: **Different First Page** (no or different footer on page 1) and **Different Odd & Even Pages** (for books). With *section breaks* you can also give different parts of a document different footers.
 
@@ -303,6 +379,8 @@
    - Double-click the top or bottom margin to edit the header/footer.
    - *Footnote* is different: it appears at the bottom of one page and explains a specific word (Ctrl + Alt + F); *endnote* goes at the end of the document.
 
+   </details>
+
 3. **The feature in MS word automatically connects correct spelling, typing, capitalization on grammar errors ---** *[BREB Assistant General Manager (IT) 2016 compact it 256 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1041]*  
    A) Auto fix  
    B) Auto spell  
@@ -310,7 +388,11 @@
    D) Auto correct
 
    answer: D — Auto correct  
-   explanation: **Correct answer: D) Auto correct.** AutoCorrect in MS Word fixes common typing mistakes, misspellings and capitalization errors automatically, while you type.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) Auto correct.** AutoCorrect in MS Word fixes common typing mistakes, misspellings and capitalization errors automatically, while you type.
 
    AutoCorrect keeps two lists: what you typed wrongly and what it should be. When you type a word on the first list and press Space, Word swaps it for the correct one — for example "teh" becomes "the". It also capitalizes the first letter of a sentence, fixes "TWo INitial CApitals", corrects accidental Caps Lock use, and turns `(c)` into ©. You can add your own entries in **File → Options → Proofing → AutoCorrect Options**. (The word "connects" in the question is a typing mistake for "corrects".)
 
@@ -325,6 +407,8 @@
    - **AutoFormat As You Type** = turns `1.` into a numbered list, `--` into a dash, etc.
    - **Shift + F7** = Thesaurus.
 
+   </details>
+
 4. **Where can you find the horizontal split bar on MS Word screen?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
    a. On the left of horizontal scroll bar  
    b. On the right of horizontal scroll bar  
@@ -332,7 +416,11 @@
    d. On the bottom of vertical scroll bar
 
    answer: c — On the top of vertical scroll bar  
-   explanation: **Correct answer: c. On the top of vertical scroll bar.** In MS Word (classic versions), the split bar — a thin box — sits just above the up arrow of the vertical scroll bar.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c. On the top of vertical scroll bar.** In MS Word (classic versions), the split bar — a thin box — sits just above the up arrow of the vertical scroll bar.
 
    When you drag this split bar down, Word divides the document window into two *panes* (parts) placed one above the other. Each pane scrolls on its own, so you can see page 1 and page 30 of the same document at the same time. This is useful when you copy text between far-apart places in a long document. Double-click the split bar or drag it back to the top to remove the split. Newer Word versions also offer the **View → Split** button, which does the same job.
 
@@ -345,6 +433,8 @@
    - Maximum two panes in one Word window.
    - **View → New Window** opens a second window of the same document; **View Side by Side** compares two documents.
 
+   </details>
+
 5. **You cannot close MS Word application by ________.** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
    a. Choosing File Menu and then exit Sub Menu  
    b. From File Menu choose close Sub Menu  
@@ -352,7 +442,11 @@
    d. Press Alt+F4
 
    answer: b — From File Menu choose close Sub Menu  
-   explanation: **Correct answer: b. From File Menu choose close Sub Menu.** File → Close closes only the current document. Word itself stays open, so this does not close the Word application.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b. From File Menu choose close Sub Menu.** File → Close closes only the current document. Word itself stays open, so this does not close the Word application.
 
    There is a difference between closing a *document* and closing the *application*. Close (shortcut **Ctrl + W** or **Ctrl + F4**) shuts the open file but leaves the Word window running so you can open or create another file. Exit, the X button on the title bar and Alt + F4 close the program window. (In newer Word, if only one document is open, clicking X closes both the document and Word.)
 
@@ -366,13 +460,18 @@
    - **Ctrl + N** = new, **Ctrl + O** = open, **Ctrl + S** = save, **F12** = Save As, **Ctrl + P** = print.
    - If the file has unsaved changes, Word asks to save before closing.
 
+   </details>
+
 ## MS Office & Shortcuts (4)
 
 ### General Computer & OS Knowledge (2)
 
 1. **(a) Write the Linux/Unix commands.** *[Dhaka Power Distribution Company Limited Assistant Engineer (ICT) Exam Date: 17.10.2025 Time: 1 Hour, Total Marks: 100 (MCQ: 20, Written: 8×10 = 80) [bitbox it book 235]]*
 
-   explanation: **No option answer.** This item is part of a written exam question ("Write the Linux/Unix commands"), not an MCQ. It has no options, and the actual list of tasks that followed the instruction is missing from the question. So only a general guide can be given.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **No option answer.** This item is part of a written exam question ("Write the Linux/Unix commands"), not an MCQ. It has no options, and the actual list of tasks that followed the instruction is missing from the question. So only a general guide can be given.
 
    A *command* is an instruction you type in the terminal (the shell). Linux and Unix use short commands. Each one does one job, and you add *options* (flags such as `-l`) and *arguments* (file or folder names) after it. The table below lists the basic commands that such written questions usually ask for.
 
@@ -396,6 +495,8 @@
 
    - In `chmod 755`, each digit is read(4) + write(2) + execute(1) for owner, group and others.
 
+   </details>
+
 2. **Which of the following is an example of system software? [ নিচের কোনটি সিস্টেম সফটওয়্যারের উদাহরণ? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
    (a) MS Word  
    (b) Google Chrome  
@@ -403,7 +504,11 @@
    (d) Photoshop
 
    answer: c — Operating System  
-   explanation: **Correct answer: (c) Operating System.** An operating system is system software: it manages the computer's hardware and gives a platform on which all other programs run.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Operating System.** An operating system is system software: it manages the computer's hardware and gives a platform on which all other programs run.
 
    Software has two main groups. *System software* runs and controls the computer itself — it talks to the hardware (CPU, memory, disk, printer) and gives services to other programs. *Application software* is used by people to do a particular task, like writing, browsing or editing photos. Application software cannot run without system software, because it needs the operating system to reach the hardware. Examples of operating systems are Windows, Linux, macOS and Android.
 
@@ -423,6 +528,8 @@
 
    - System software runs in the background; application software is what the user works with directly.
 
+   </details>
+
 ### English Language & Literature (2)
 
 1. **Find the correctly spelt word** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
@@ -432,7 +539,11 @@
    d) aggrandise
 
    answer: a — aggrandize  
-   explanation: **Correct answer: a) aggrandize.** "Aggrandize" (double *g*, single *d*, ending *-ize*) is the standard dictionary spelling. It means to make something greater in power, wealth, rank or importance, or to make it seem greater than it is.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) aggrandize.** "Aggrandize" (double *g*, single *d*, ending *-ize*) is the standard dictionary spelling. It means to make something greater in power, wealth, rank or importance, or to make it seem greater than it is.
 
    The word breaks into *ag-gran-dize*, from the same root as "grand". Note that dictionaries also accept **aggrandise** (option d) as the British spelling, so strictly two options are correct. When an exam gives both, choose the *-ize* form, because it is the main entry in Merriam-Webster and Oxford and is used in American and Oxford spelling.
 
@@ -445,6 +556,8 @@
    - Similar double-letter words often misspelt: **accommodate, embarrass, occurrence, committee, millennium, harass** (one *r*, two *s*).
    - -ize/-ise pairs: organize/organise, realize/realise, recognize/recognise. But some words are **-ise only**: advise, advertise, compromise, exercise, supervise, surprise.
 
+   </details>
+
 2. **The most famous romantic poet of English literature is-** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
    a. John Dryden  
    b. Alexander Pope  
@@ -452,7 +565,11 @@
    d. T.S Eliot
 
    answer: c — William Wordsworth  
-   explanation: **Correct answer: c. William Wordsworth.** Wordsworth is the most famous English Romantic poet. With Samuel Taylor Coleridge he published *Lyrical Ballads* (1798), the book that started the Romantic Movement in English literature.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c. William Wordsworth.** Wordsworth is the most famous English Romantic poet. With Samuel Taylor Coleridge he published *Lyrical Ballads* (1798), the book that started the Romantic Movement in English literature.
 
    The *Romantic period* (about 1798–1832) valued feeling, imagination, nature and the life of common people. Wordsworth defined poetry as "the spontaneous overflow of powerful feelings" and wanted it written in the everyday language of ordinary people. He was made Poet Laureate in 1843. His famous works include *The Prelude*, *Tintern Abbey*, *I Wandered Lonely as a Cloud (Daffodils)* and *The Solitary Reaper*. He is called a "poet of nature".
 
@@ -467,6 +584,8 @@
    - Keats: *Ode to a Nightingale*; Shelley: *Ode to the West Wind*; Byron: *Don Juan*.
    - Father of English poetry: Geoffrey Chaucer.
 
+   </details>
+
 ## MS PowerPoint (3)
 
 1. **Which file format can be added to a PowerPoint show?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*  
@@ -476,7 +595,11 @@
    d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: d) All of the above.** PowerPoint lets you insert `.jpg` and `.gif` pictures and `.wav` sound files into a slide, so all three formats can be added to a show.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d) All of the above.** PowerPoint lets you insert `.jpg` and `.gif` pictures and `.wav` sound files into a slide, so all three formats can be added to a show.
 
    A slide can hold text, pictures, sound, video and charts. Pictures go in with **Insert → Pictures**, and sound with **Insert → Audio**. `.jpg` (JPEG) is a compressed image format that is best for photos. `.gif` is an image format with up to 256 colours that can also be animated. `.wav` is an uncompressed audio format from Microsoft, and PowerPoint lists it among its supported audio types along with `.mp3` and `.aac`.
 
@@ -490,6 +613,8 @@
    - Images: `.jpg`, `.png` (supports transparency), `.gif` (animation), `.bmp`, `.svg`.
    - A presentation can be saved as a video (`.mp4`) or as PDF.
 
+   </details>
+
 2. **Which shortcut key on the keyboard can be used to view slide show?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*  
    a) F1  
    b) F7  
@@ -497,7 +622,11 @@
    d) F12
 
    answer: c — F5  
-   explanation: **Correct answer: c) F5.** In PowerPoint, pressing **F5** starts the slide show from the first slide.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) F5.** In PowerPoint, pressing **F5** starts the slide show from the first slide.
 
    *Slide Show view* fills the whole screen with the current slide, the way the audience sees it. F5 starts from the beginning, while **Shift + F5** starts from the slide you are on now. During the show you move with Enter, Space, N or the right arrow (next) and Backspace, P or the left arrow (previous), and you stop it with **Esc**.
 
@@ -512,6 +641,8 @@
    - Type a slide number then **Enter** = jump to that slide.
    - **Ctrl + M** = new slide; **Ctrl + D** = duplicate slide.
 
+   </details>
+
 3. **What is term used when you press and hold the left mouse key and move the mouse round the slide?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
    a. Highlighting  
    b. Dragging  
@@ -519,7 +650,11 @@
    d. Moving
 
    answer: b — Dragging  
-   explanation: **Correct answer: b. Dragging.** Pressing and holding the left mouse button while moving the mouse is called *dragging*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b. Dragging.** Pressing and holding the left mouse button while moving the mouse is called *dragging*.
 
    Dragging is a basic mouse action. You use it to move an object (drag a picture to a new place on a slide), to draw a shape, to resize something by its handles, and to select an area. When you let go of the button at the target place, it is called *dropping* — so the full action is often named *drag and drop*.
 
@@ -538,6 +673,8 @@
    | Drag and drop | hold, move, release |
    | Hover / point | rest the pointer on an item without clicking |
 
+   </details>
+
 ## MS Access (2)
 
 1. **What kind of data is a name?** *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1039]*  
@@ -547,7 +684,11 @@
    (d) Currency
 
    answer: c — Text  
-   explanation: **Correct answer: (c) Text.** A name such as "Rahim Uddin" is made of letters, so it is stored as **Text** data (called *Short Text* in Access).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Text.** A name such as "Rahim Uddin" is made of letters, so it is stored as **Text** data (called *Short Text* in Access).
 
    A *data type* tells the database what kind of value a field can hold and what you can do with it. Names, addresses, and also phone numbers or postal codes (numbers you never calculate with) are stored as Text. Some books mark option (a) here, but that is wrong: a Logical field can hold only two values.
 
@@ -569,6 +710,8 @@
    | OLE Object / Attachment | pictures and files |
    | Hyperlink | web or file links |
 
+   </details>
+
 2. **Which of the following is not a type of Microsoft Access Database object?** *[Bangladesh Bank Assistant Programmer 2011 compact it 274 (ET: N/A)]*  
    a. Table  
    b. Form  
@@ -576,7 +719,11 @@
    d. Modules
 
    answer: c — Worksheets  
-   explanation: **Correct answer: c. Worksheets.** A worksheet is part of Microsoft Excel, not an Access database object.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c. Worksheets.** A worksheet is part of Microsoft Excel, not an Access database object.
 
    Access organizes a database with six main kinds of *objects* (the building blocks you see in the Navigation Pane). **Tables** store the data in rows (records) and columns (fields). **Queries** pull out, filter or change data. **Forms** let users view and enter data on screen. **Reports** present data in a printable layout. **Macros** automate tasks by choosing from a list of actions. **Modules** hold VBA program code. All of these are saved together in one database file.
 
@@ -589,3 +736,5 @@
    - Table → stores data; Query → asks questions; Form → input screen; Report → printed output.
    - Access file extension: `.accdb` (2007+), `.mdb` (old).
    - Worksheet / workbook belong to **Excel**; slide belongs to **PowerPoint**; document belongs to **Word**.
+
+   </details>
