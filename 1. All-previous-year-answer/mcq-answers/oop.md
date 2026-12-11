@@ -25,7 +25,11 @@
    (d) package
 
    answer: b — import  
-   explanation: **Correct answer: (b) import.** In Java, the `import` keyword brings a class or a whole package from another package into your file, so you can use the short class name.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) import.** In Java, the `import` keyword brings a class or a whole package from another package into your file, so you can use the short class name.
 
    A *package* is a folder-like group of related classes, for example `java.util`. When your class needs a class from another package, you write an `import` statement at the top of the file, after the `package` line and before the class:
 
@@ -47,6 +51,8 @@
    - Order in a file: `package` → `import` → class.
    - `import pkg.*;` does not import sub-packages.
 
+   </details>
+
 2. **Which Java keyword is used to allocate memory and create a new object?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 295], [Combined Bank Officer (IT) 2026 nipu bhai mcq 313], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*  
    (a) class  
    (b) new  
@@ -54,7 +60,11 @@
    (d) malloc
 
    answer: b — new  
-   explanation: **Correct answer: (b) new.** The `new` keyword asks the JVM for memory on the heap, creates the object, runs its constructor and returns a reference to it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) new.** The `new` keyword asks the JVM for memory on the heap, creates the object, runs its constructor and returns a reference to it.
 
    ```java
    Student s = new Student();   // memory allocated + constructor called
@@ -78,6 +88,8 @@
    - Objects live on the heap; local variables and references live on the stack.
    - `System.gc()` only *requests* garbage collection; it does not force it.
 
+   </details>
+
 3. **Which command is used for a single-line comment in Java?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
    (a) / Comment \\\*/  
    (b) // Comment  
@@ -85,7 +97,11 @@
    (d) # Comment
 
    answer: b — // Comment  
-   explanation: **Correct answer: (b) // Comment.** In Java, `//` starts a single-line comment. The compiler ignores everything from `//` to the end of that line.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) // Comment.** In Java, `//` starts a single-line comment. The compiler ignores everything from `//` to the end of that line.
 
    A *comment* is a note for human readers. It is not compiled into the program. Java has three kinds of comment:
 
@@ -114,6 +130,8 @@
 
    - `/** */` comments are used by `javadoc` to build API documentation.
 
+   </details>
+
 4. **The following method, which is intended to find the maximum element of the parameter array, is incorrect.** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 907]*
    ```java
    public int max (int[] a) {
@@ -131,7 +149,11 @@
    (d) It fails whenever the first element of the array a is the largest.
 
    answer: c — It fails whenever the array a contains only negative numbers.  
-   explanation: **Correct answer: (c) It fails whenever the array a contains only negative numbers.** The variable `max` starts at `0`. If every element is negative, no element is bigger than 0, so `max` never changes and the method wrongly returns 0.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) It fails whenever the array a contains only negative numbers.** The variable `max` starts at `0`. If every element is negative, no element is bigger than 0, so `max` never changes and the method wrongly returns 0.
 
    Let us trace it. I compiled and ran the method with four test arrays:
 
@@ -160,6 +182,8 @@
    - To find a minimum, start with `a[0]` or `Integer.MAX_VALUE`.
    - Edge cases to test any loop: all negatives, empty array, one element, duplicates.
 
+   </details>
+
 5. **Read the following statement in a Java program that compiles and executes-** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 909]*  
    **submarine.dive (depth); What can you say for sure?**  
    (a) depth must be an int  
@@ -168,7 +192,11 @@
    (d) submarine must be the name of a class
 
    answer: c — dive must be a method  
-   explanation: **Correct answer: (c) dive must be a method.** In Java, a name followed by parentheses with arguments, like `dive(depth)`, is always a method call. Fields never take arguments.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) dive must be a method.** In Java, a name followed by parentheses with arguments, like `dive(depth)`, is always a method call. Fields never take arguments.
 
    In the statement `submarine.dive(depth);` we only know the shape *something.method(argument)*. Look at what each part could be:
 
@@ -186,6 +214,8 @@
    - Static method: `ClassName.method()`; instance method: `objectRef.method()`.
    - Java naming convention: classes `PascalCase`, methods and variables `camelCase`, constants `UPPER_CASE`.
 
+   </details>
+
 6. **What type of variable should be used to store data that is important throughout an object's lifespan?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 899]*  
    (a) A reference variable  
    (b) A method variable  
@@ -193,7 +223,11 @@
    (d) A parameter variable
 
    answer: c — An instance variable  
-   explanation: **Correct answer: (c) An instance variable.** An instance variable is declared inside the class but outside any method. It is created when the object is created and lives as long as the object lives.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) An instance variable.** An instance variable is declared inside the class but outside any method. It is created when the object is created and lives as long as the object lives.
 
    Every object gets its own copy of each instance variable, and the values stay there between method calls. So data that the object needs for its whole life, such as a bank account's `balance`, should be an instance variable.
 
@@ -220,6 +254,8 @@
    | Instance | in class, no `static` | as long as the object | yes (0, false, null) |
    | Class (static) | in class, with `static` | as long as the class is loaded | yes; one copy shared by all objects |
 
+   </details>
+
 7. **A collection of objects that use common structure and a common behavior is knownas-** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 904]*  
    (a) Object  
    (b) Entity  
@@ -227,7 +263,11 @@
    (d) Class
 
    answer: d — Class  
-   explanation: **Correct answer: (d) Class.** A class is a group of objects that share the same structure (attributes) and the same behaviour (methods). It is the blueprint; each object is one thing built from it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Class.** A class is a group of objects that share the same structure (attributes) and the same behaviour (methods). It is the blueprint; each object is one thing built from it.
 
    This is Grady Booch's classic definition: "A class is a set of objects that share a common structure and a common behavior." For example, the class `Dog` defines that every dog has a `breed` and `age` and can `bark()`. Each real dog, such as `tommy` or `bruno`, is an object of that class with its own values.
 
@@ -245,6 +285,8 @@
    - Creating an object from a class is called *instantiation*.
    - Four pillars of OOP: encapsulation, abstraction, inheritance, polymorphism.
 
+   </details>
+
 8. **Which of the following statements about abstract classes and interfaces in Java is correct?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
    a) An abstract class can implement multiple interfaces.  
    b) An interface can have concrete methods (methods with a body).  
@@ -252,7 +294,11 @@
    d) A class can extend multiple abstract classes.
 
    answer: a — An abstract class can implement multiple interfaces.  
-   explanation: **Correct answer: (a) An abstract class can implement multiple interfaces.** Java lets any class, abstract or not, implement as many interfaces as it likes, while it may extend only one class.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) An abstract class can implement multiple interfaces.** Java lets any class, abstract or not, implement as many interfaces as it likes, while it may extend only one class.
 
    An *abstract class* is a class marked `abstract` that cannot be instantiated; it may contain both abstract methods (no body) and normal methods (with body). An *interface* is a contract listing methods a class promises to provide. Because interfaces carry no instance state, Java allows a class to implement many of them:
 
@@ -278,6 +324,8 @@
    | Methods with body | yes | `default`/`static` since Java 8, `private` since Java 9 |
    | Can be instantiated | no | no |
 
+   </details>
+
 9. **Which of the following correctly describes the meaning of "Class", "&&", and "&" in Java?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
    a) Class is a keyword to define a new class; && is a bitwise AND operator; & is a logical AND operator.  
    b) Class is used to create objects; && is a bitwise OR operator; & is a logical OR operator.  
@@ -285,7 +333,11 @@
    d) Class is a keyword to define a new class; && is a logical AND operator; & is a bitwise AND operator.
 
    answer: d — Class is a keyword to define a new class; && is a logical AND operator; & is a bitwise AND operator.  
-   explanation: **Correct answer: (d)** `class` is the keyword that defines a new class, `&&` is the *logical AND* operator and `&` is the *bitwise AND* operator.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d)** `class` is the keyword that defines a new class, `&&` is the *logical AND* operator and `&` is the *bitwise AND* operator.
 
    - `class` begins a class definition: `class Car { ... }`. Objects are created with `new`, not with `class`.
    - `&&` works on two `boolean` values and gives `true` only if both are true. It is *short-circuit*: if the left side is `false`, the right side is never evaluated.
@@ -309,6 +361,8 @@
    | `~` | bitwise NOT | — |
    | `!` | logical NOT | — |
 
+   </details>
+
 10. **What is Java's machine code?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
    a) Java source code is directly executed by the CPU.  
    b) Java source code is compiled into platform-specific machine code by the Java compiler.  
@@ -316,7 +370,11 @@
    d) Java source code is compiled into bytecode, which is interpreted or compiled to native machine code by the Java Virtual Machine (JVM).
 
    answer: d — Java source code is compiled into bytecode, which is interpreted or compiled to native machine code by the Java Virtual Machine (JVM).  
-   explanation: **Correct answer: (d)** Java source code is compiled into *bytecode*, and the Java Virtual Machine (JVM) then interprets it or compiles it to native machine code. Bytecode is often called Java's "machine code" because it is the instruction set of the JVM.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d)** Java source code is compiled into *bytecode*, and the Java Virtual Machine (JVM) then interprets it or compiles it to native machine code. Bytecode is often called Java's "machine code" because it is the instruction set of the JVM.
 
    Step 1: The `javac` compiler turns `Hello.java` into `Hello.class`. This file holds *bytecode*: compact instructions for the JVM, not for any real CPU.
 
@@ -338,6 +396,8 @@
    - JVM is platform-dependent; bytecode is platform-independent.
    - Bytecode file extension: `.class`.
 
+   </details>
+
 11. **What is the output of this Java program?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 compact it 154 (ET: DU)]*
    ```java
    class Test{
@@ -356,7 +416,11 @@
    d) A garbage value
 
    answer: b — The program will cause an compile error because the object 't' was not initialized  
-   explanation: **Correct answer: (b)** The program causes a **compile error** because the reference `t` was never initialized.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b)** The program causes a **compile error** because the reference `t` was never initialized.
 
    `Test t;` declares a *local variable* inside `main` but never assigns it. Java has a rule called *definite assignment*: a local variable must surely have a value before it is read. The compiler checks this, so the code never runs. When I compiled it, `javac` reported:
 
@@ -378,6 +442,8 @@
    - Fields (instance and static) get default values: `0`, `0.0`, `false`, `'\u0000'`, `null`.
    - `Test t = null; t.i` compiles but throws `NullPointerException` at runtime.
 
+   </details>
+
 12. **Interfaces in Java are meant to be-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
    a) Extended  
    b) Implemented  
@@ -385,7 +451,11 @@
    d) Used by creating object
 
    answer: b — Implemented  
-   explanation: **Correct answer: (b) Implemented.** An interface is a contract, and a class *implements* it using the `implements` keyword, giving a body to each of its abstract methods.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Implemented.** An interface is a contract, and a class *implements* it using the `implements` keyword, giving a body to each of its abstract methods.
 
    ```java
    interface Drawable { void draw(); }
@@ -407,10 +477,15 @@
    - Interface abstract methods are implicitly `public abstract`.
    - An interface with exactly one abstract method is a *functional interface* and can be used with a lambda.
 
+   </details>
+
 13. **What are the inbuit classes?** *[BCC Assistant Programmer 11.11.2023 compact it 35 (ET: N/A)]*  
    **Ans:** Predefined Method
 
-   explanation: **Answer: Inbuilt classes are predefined classes** that already come with Java in its standard library (the Java API), so you can use them without writing them yourself.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: Inbuilt classes are predefined classes** that already come with Java in its standard library (the Java API), so you can use them without writing them yourself.
 
    The Java Development Kit ships thousands of ready-made classes grouped into packages. You only import (or directly use) them. The note under the question says "Predefined Method"; the more exact phrase is *predefined (built-in) classes*, and these classes contain predefined methods such as `Math.sqrt()` or `String.length()`.
 
@@ -429,10 +504,15 @@
    - `java.lang` is the only package imported automatically.
    - `Object` is the root class of every Java class.
 
+   </details>
+
 14. **What is syntax for call static method in class?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** class name, Method name
 
-   explanation: **Answer: `ClassName.methodName(arguments);`** A static method belongs to the class itself, so you call it with the class name and a dot, without creating an object.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: `ClassName.methodName(arguments);`** A static method belongs to the class itself, so you call it with the class name and a dot, without creating an object.
 
    The keyword `static` means the member belongs to the class, not to any single object. So no object is needed:
 
@@ -452,10 +532,15 @@
    - `main` is static so the JVM can call it without creating an object.
    - Static methods are *hidden*, not overridden, in a subclass.
 
+   </details>
+
 15. **What does runFinalize() do?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** The runFinalization() method is a part of the Runtime class, and its purpose is to trigger the execution of the finalization methods of any objects that are awaiting finalization. Its sentence structure is as follows: public void runFinalization()
 
-   explanation: **Answer:** `runFinalization()` asks the JVM to run the `finalize()` methods of all objects that are waiting for finalization. (The question writes `runFinalize()`, but the real method is `runFinalization()`.)
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer:** `runFinalization()` asks the JVM to run the `finalize()` methods of all objects that are waiting for finalization. (The question writes `runFinalize()`, but the real method is `runFinalization()`.)
 
    *Finalization* is an old Java feature. Before the garbage collector removes an object, it may call that object's `finalize()` method so the object can release resources. Objects found to be garbage but whose `finalize()` has not run yet are "pending finalization". Calling
 
@@ -475,6 +560,8 @@
    - `runFinalization()` → request running pending finalizers.
    - None of these force the JVM; they are only requests.
 
+   </details>
+
 16. **What is the result of compiling and running the following code?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*
    ```java
    public class Test{
@@ -490,7 +577,11 @@
    (d) Compilation error, it is length () not length
 
    answer: a — 0  
-   explanation: **Correct answer: (a) 0.** A zero-length array is legal in Java, and `length` is a field of every array, so the program prints `0`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 0.** A zero-length array is legal in Java, and `length` is a field of every array, so the program prints `0`.
 
    `new int[0]` creates a real array object that simply holds no elements. Java allows this; it is useful, for example, to return "no results" instead of `null`. Every array has a built-in `final` field called `length` that stores its size, so `a.length` is `0`. I compiled and ran the code and it printed `0`.
 
@@ -512,6 +603,8 @@
    - Accessing `a[0]` on a zero-length array throws `ArrayIndexOutOfBoundsException`.
    - Array elements get default values: `0` for `int`, `null` for objects.
 
+   </details>
+
 17. **The number of values a function can return at a time?** *[NPCBL (Software) 2023 nipu bhai mcq 297], [nipu bhai mcq clouditorg exam]*  
    (a) 1  
    (b) 2  
@@ -519,7 +612,11 @@
    (d) more than 2
 
    answer: a — 1  
-   explanation: **Correct answer: (a) 1.** A function in C, C++ and Java can return only one value at a time through its `return` statement.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 1.** A function in C, C++ and Java can return only one value at a time through its `return` statement.
 
    When `return` runs, the function ends immediately and sends back a single value of its declared return type. A second `return` after it is never reached.
 
@@ -545,6 +642,8 @@
    - In C, if no return type is written (old C89), the default return type is `int`.
    - A function can have many `return` statements, but only one of them executes per call.
 
+   </details>
+
 18. **Find the correct output: System.out.print('D' + 'E'+ 'F');** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
    a) 137  
    b) DEF  
@@ -552,7 +651,11 @@
    d) DEF
 
    answer: c — 207  
-   explanation: **Correct answer: (c) 207.** In Java, `char` values used with `+` are promoted to `int`, so `'D' + 'E' + 'F'` adds their Unicode codes and prints a number.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 207.** In Java, `char` values used with `+` are promoted to `int`, so `'D' + 'E' + 'F'` adds their Unicode codes and prints a number.
 
    A `char` in single quotes is a 16-bit number (its Unicode/ASCII code). The `+` operator does string joining only if at least one operand is a `String`. Here all three are `char`, so Java does *numeric promotion* to `int`:
 
@@ -573,6 +676,8 @@
    - `'A' + 1` → `66`; `(char)('A' + 1)` → `B`.
    - ASCII codes: `'A'` = 65, `'a'` = 97, `'0'` = 48.
 
+   </details>
+
 19. **Find the output of the following code:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*
    ```java
    int a=15, b=15;
@@ -585,7 +690,11 @@
    d) 3
 
    answer: c — 0  
-   explanation: **Correct answer: (c) 0.** The condition is false, so the `else` branch runs and prints `b - a = 0`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 0.** The condition is false, so the `else` branch runs and prints `b - a = 0`.
 
    Trace it step by step with `a = 15` and `b = 15`:
 
@@ -608,6 +717,8 @@
    - Without braces, `if` and `else` each control only the next single statement.
    - In output questions, always evaluate the condition first, then follow exactly one branch.
 
+   </details>
+
 20. **Java Virtual Machine is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 927]*  
    (a) Acts as a full-fledged hypervisor  
    (b) Converts bytecodes to Operating System dependent code  
@@ -615,7 +726,11 @@
    (d) Manages system memory and provides a portable execution environment for Java-bases applications
 
    answer: d — Manages system memory and provides a portable execution environment for Java-bases applications  
-   explanation: **Correct answer: (d)** The JVM manages system memory and provides a portable execution environment for Java-based applications.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d)** The JVM manages system memory and provides a portable execution environment for Java-based applications.
 
    The *Java Virtual Machine (JVM)* is a program that runs Java bytecode. It has three main parts:
 
@@ -639,6 +754,8 @@
    - JVM is platform-dependent; bytecode is platform-independent.
    - JIT = Just-In-Time compiler, part of the JVM's execution engine.
 
+   </details>
+
 21. **What is the output of this Java program?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)]*
    ```java
    class Test {
@@ -657,7 +774,11 @@
    d. runtime error
 
    answer: c — compiler error  
-   explanation: **Correct answer: (c) compiler error.** The local variable `t` is declared but never assigned, and Java refuses to compile code that reads an unassigned local variable.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) compiler error.** The local variable `t` is declared but never assigned, and Java refuses to compile code that reads an unassigned local variable.
 
    `Test t;` creates only a reference variable inside `main`. No object is created and no value (not even `null`) is assigned. Java's *definite assignment* rule says a local variable must surely have a value before it is used. I compiled this code and `javac` stopped with:
 
@@ -680,6 +801,8 @@
    | `Test t = null; t.i` | runtime `NullPointerException` |
    | `Test t = new Test(); t.i` | prints `0` (default field value) |
 
+   </details>
+
 22. **Which of the following is not a method of the Thread class?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)], [nipu bhai mcq clouditorg exam], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 941]*  
    a. sleep (long msec)  
    b. stop()  
@@ -687,7 +810,11 @@
    d. yield()
 
    answer: c — go()  
-   explanation: **Correct answer: (c) go().** The `Thread` class has no method named `go()`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) go().** The `Thread` class has no method named `go()`.
 
    A *thread* is a small unit of execution inside a program. Java's `java.lang.Thread` class provides methods to control it:
 
@@ -715,6 +842,8 @@
 
    - Two ways to create a thread: extend `Thread` or implement `Runnable`.
 
+   </details>
+
 23. **What will be the output of the following Java program?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 918], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 942], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 958], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 989]*
    ```java
    class Test {
@@ -735,7 +864,11 @@
    (d) The program will cause a compile error because the object 't' was not initialized
 
    answer: a — 0  
-   explanation: **Correct answer: (a) 0.** `i` is an instance variable, and Java gives every field a default value when the object is created. For `int` that value is `0`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 0.** `i` is an instance variable, and Java gives every field a default value when the object is created. For `int` that value is `0`.
 
    `Test t = new Test();` creates a real object, so `t` is initialized. Inside that object, the field `int i` was never given a value by the programmer, so Java fills it with its default value, `0`. I compiled and ran the program and it printed `0`.
 
@@ -757,6 +890,8 @@
    - These defaults apply to instance and static fields and to array elements.
    - Local variables have **no** default; reading one before assignment is a compile error.
 
+   </details>
+
 24. **Converting a primitive type data into its corresponding wrapper class object instance is called-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 86 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 918], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 943]*  
    a. Boxing  
    b. Wrapping  
@@ -764,7 +899,11 @@
    d. Auto boxing
 
    answer: a — Boxing  
-   explanation: **Correct answer: (a) Boxing.** Converting a primitive value (like `int`) into an object of its wrapper class (like `Integer`) is called *boxing*. The reverse is *unboxing*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Boxing.** Converting a primitive value (like `int`) into an object of its wrapper class (like `Integer`) is called *boxing*. The reverse is *unboxing*.
 
    Java has eight primitive types, and each has a *wrapper class* in `java.lang` that stores the value inside an object. Objects are needed, for example, to put numbers into collections such as `ArrayList<Integer>`.
 
@@ -795,6 +934,8 @@
    - Autoboxing and unboxing were added in Java 5 (JDK 1.5).
    - Unboxing a `null` wrapper throws `NullPointerException`.
 
+   </details>
+
 25. **Which of the following statements is correct regarding abstract classes?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 942]*  
    a. An abstract class cannot be extended  
    b. A subclass of a non-abstract superclass cannot be abstract  
@@ -802,7 +943,11 @@
    d. An abstract class cannot be used as a data type
 
    answer: c — A subclass can override a concreate method in a superclass to declare it abstract  
-   explanation: **Correct answer: (c)** A subclass can override a concrete method of its superclass and declare it `abstract`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c)** A subclass can override a concrete method of its superclass and declare it `abstract`.
 
    A *concrete method* has a body; an *abstract method* has none and must be implemented by a lower subclass. Java allows a subclass to "re-abstract" an inherited concrete method. The subclass must then itself be `abstract`, and its own subclasses must supply a body:
 
@@ -824,6 +969,8 @@
    - If a class has even one abstract method, the class must be declared abstract.
    - `abstract` cannot be combined with `final`, `private` or `static` on a method.
 
+   </details>
+
 26. **What is the output of this Java program?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)]*
    ```java
    class Test {
@@ -842,7 +989,11 @@
    d) 0
 
    answer: d — 0  
-   explanation: **Correct answer: (d) 0.** The object is created with `new Test()`, and its instance field `int i` gets the default value `0`, so the program prints `0`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) 0.** The object is created with `new Test()`, and its instance field `int i` gets the default value `0`, so the program prints `0`.
 
    There are two variables to think about:
 
@@ -861,6 +1012,8 @@
    - Local variables: no default → compile error if read before assignment.
    - `Test t;` then `t.i` → compile error; `Test t = null;` then `t.i` → `NullPointerException`.
 
+   </details>
+
 27. **Which of the following statements is/are true about Inheritance in Java?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)]*  
    i) Private methods are final  
    ii) Protected methods are final  
@@ -872,7 +1025,11 @@
    d) ii and iv only
 
    answer: a — i, iii and iv  
-   explanation: **Correct answer: (a) i, iii and iv.** Private methods behave as final and cannot be overridden, and protected members are reachable by subclasses in other packages. Protected methods are not final.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) i, iii and iv.** Private methods behave as final and cannot be overridden, and protected members are reachable by subclasses in other packages. Protected methods are not final.
 
    Check each statement:
 
@@ -899,6 +1056,8 @@
    - `final`, `static` and `private` methods cannot be overridden.
    - An overriding method cannot make access more restrictive (protected → private is illegal).
 
+   </details>
+
 28. **Which of the following statements is not true for Java Language?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
    a) The number 1 can be used instead of the keyword ‘true’  
    b) Trying to store a fraction value in an ‘int’ datatype causes compile error  
@@ -906,7 +1065,11 @@
    d) If not specified otherwise, the initial value of an integer variable is 0
 
    answer: a — The number 1 can be used instead of the keyword ‘true’  
-   explanation: **Correct answer: (a)** "The number 1 can be used instead of the keyword `true`" is **not** true for Java.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a)** "The number 1 can be used instead of the keyword `true`" is **not** true for Java.
 
    Java has a strict `boolean` type with only two values, `true` and `false`. Integers are never converted to booleans. So `if (1)` or `boolean b = 1;` is a compile error. I compiled such code and `javac` reported `incompatible types: int cannot be converted to boolean`. (In C and C++, any non-zero number counts as true, which is why this option looks tempting.)
 
@@ -920,6 +1083,8 @@
    - Widening (int → long → float → double) is automatic; narrowing (double → int) needs an explicit cast.
    - Size of `boolean` is not precisely defined by the Java specification; `char` is 2 bytes (Unicode).
 
+   </details>
+
 29. **Which information is not correct for any constructor of a java class?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 954], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 981], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 987]*  
    a) Constructor is not inherited  
    b) Constructor has no return type  
@@ -927,7 +1092,11 @@
    d) Constructor can be overloaded
 
    answer: c — Constructor can be final  
-   explanation: **Correct answer: (c) Constructor can be final.** This is the incorrect statement. A constructor cannot be declared `final`; the compiler rejects it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Constructor can be final.** This is the incorrect statement. A constructor cannot be declared `final`; the compiler rejects it.
 
    The keyword `final` on a method means "no subclass may override this method". A constructor is never inherited, so it can never be overridden, and `final` has no meaning for it. Java therefore forbids it. When I compiled `final A() {}`, `javac` said:
 
@@ -947,6 +1116,8 @@
    - `this(...)` calls another constructor of the same class; `super(...)` calls the parent's. Either must be the first statement.
    - A `private` constructor prevents object creation from outside (used in the Singleton pattern).
 
+   </details>
+
 30. **Which of the followings can be used in a Java Server Page (JSP) page?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967]*  
    a) HTML  
    b) AJAX  
@@ -954,7 +1125,11 @@
    d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** A JSP page can contain HTML, JSTL tags and AJAX (JavaScript) code together.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** A JSP page can contain HTML, JSTL tags and AJAX (JavaScript) code together.
 
    *JSP (JavaServer Pages)* is a Java server-side technology for building dynamic web pages. A JSP file is mostly a normal HTML page with special Java parts mixed in. The server turns each JSP into a *servlet*, runs it, and sends the resulting HTML to the browser.
 
@@ -985,6 +1160,8 @@
    - A JSP is compiled into a servlet; JSP life cycle: `jspInit()` → `_jspService()` → `jspDestroy()`.
    - EL (Expression Language) syntax: `${...}`.
 
+   </details>
+
 31. **Find the output of following Java code line: System.out.println (math.floor (-7.4)** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)]*  
    A) -7  
    B) -7.4  
@@ -992,7 +1169,11 @@
    D) -7.2
 
    answer: C — -8  
-   explanation: **Correct answer: C) -8.** `Math.floor()` always rounds a number **down**, toward negative infinity, so `Math.floor(-7.4)` gives `-8.0`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) -8.** `Math.floor()` always rounds a number **down**, toward negative infinity, so `Math.floor(-7.4)` gives `-8.0`.
 
    **Why it is right**
 
@@ -1022,6 +1203,8 @@
 
    - For positive numbers floor and the `(int)` cast agree; for negative numbers they do not.
 
+   </details>
+
 32. **In Java, which operator is used to create an object?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)]*  
    A) class  
    B) scanf  
@@ -1029,7 +1212,11 @@
    D) None of these
 
    answer: D — None of these  
-   explanation: **Correct answer: D) None of these.** In Java an object is created with the **`new`** operator, and `new` is not one of the other options.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) None of these.** In Java an object is created with the **`new`** operator, and `new` is not one of the other options.
 
    **Why it is right**
 
@@ -1053,6 +1240,8 @@
    - An object with no references left is removed by the **garbage collector**; Java has no `delete` operator.
    - In C++, `new` also creates objects on the heap, but you must free them with `delete`.
 
+   </details>
+
 33. **Which of the following is a valid declaration to create an object of class Box?** *[Combined Bank Assistant Programmer 2019 nipu bhai mcq 295]*  
    (a) Box obj = new Box();  
    (b) Box obj =new Box;  
@@ -1060,7 +1249,11 @@
    (d) new Box obi;
 
    answer: a — Box obj = new Box();  
-   explanation: **Correct answer: (a) `Box obj = new Box();`** This one line declares a reference variable of type `Box` and creates a new `Box` object with `new` and the constructor call `Box()`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) `Box obj = new Box();`** This one line declares a reference variable of type `Box` and creates a new `Box` object with `new` and the constructor call `Box()`.
 
    **Why it is right**
 
@@ -1080,6 +1273,8 @@
    - Several references can point to the same object: `Box b2 = obj;` makes no copy.
    - In C++ you can write `Box obj;` to make an object directly, but Java always needs `new`.
 
+   </details>
+
 34. **Which of the following format is a correct format for declaration of function?** *[Combined Bank Assistant Programmer 2019 nipu bhai mcq 298], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 316]*  
    (a) return-type function-name(argument type);  
    (b) return-type function-name(argument type){}  
@@ -1087,7 +1282,11 @@
    (d) return-type {} function-name
 
    answer: a — return-type function-name(argument type);  
-   explanation: **Correct answer: (a) `return-type function-name(argument type);`** A function **declaration** (also called a *prototype*) gives the return type, the name and the parameter types, and it ends with a semicolon.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) `return-type function-name(argument type);`** A function **declaration** (also called a *prototype*) gives the return type, the name and the parameter types, and it ends with a semicolon.
 
    **Why it is right**
 
@@ -1116,6 +1315,8 @@
    - In C++, `int f();` and `int f(void);` mean the same thing.
    - Default argument values (C++) are usually written in the declaration.
 
+   </details>
+
 35. **In Java, which operator is used to create an object** *[Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 311], [Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 314]*  
    (a) class  
    (b) scanf  
@@ -1123,7 +1324,11 @@
    (d) None of these
 
    answer: d — None of these  
-   explanation: **Correct answer: (d) None of these.** In Java an object is created with the **`new`** operator, and `new` is not one of the other options.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) None of these.** In Java an object is created with the **`new`** operator, and `new` is not one of the other options.
 
    **Why it is right**
 
@@ -1147,6 +1352,8 @@
    - An object with no references left is removed by the **garbage collector**; Java has no `delete` operator.
    - In C++, `new` also creates objects on the heap, but you must free them with `delete`.
 
+   </details>
+
 36. **Which of the following is not an operator in Java?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
    A) instanceof  
    B) sizeof  
@@ -1154,7 +1361,11 @@
    D) All of this
 
    answer: B — sizeof  
-   explanation: **Correct answer: B) sizeof.** Java has **no** `sizeof` operator. `instanceof` and `new` are real Java operators.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) sizeof.** Java has **no** `sizeof` operator. `instanceof` and `new` are real Java operators.
 
    **Why it is right**
 
@@ -1183,6 +1394,8 @@
    - Java-only operator: `>>>` (unsigned right shift).
    - `goto` and `const` are reserved words in Java but are not used.
 
+   </details>
+
 37. **Find the output of following Java code line:** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
    ```java
    System.out.println(math.floor(-7.4)
@@ -1194,7 +1407,11 @@
    (d) -7.2
 
    answer: c — -8  
-   explanation: **Correct answer: (c) -8.** `Math.floor()` always rounds a number **down**, toward negative infinity, so `Math.floor(-7.4)` gives `-8.0`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) -8.** `Math.floor()` always rounds a number **down**, toward negative infinity, so `Math.floor(-7.4)` gives `-8.0`.
 
    **Why it is right**
 
@@ -1224,6 +1441,8 @@
 
    - For positive numbers floor and the `(int)` cast agree; for negative numbers they do not.
 
+   </details>
+
 38. **Which of the following is an incorrect statement about packages?** *[Combined Bank Senior Officer (IT/ICT) 2019 nipu bhai mcq 297], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 314], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
    (a) Package defines a namespace in which classes are stored  
    (b) A package can contain other packages within  
@@ -1231,7 +1450,11 @@
    (d) A package can be renamed without renaming the directory, in which the classes are stored
 
    answer: d — A package can be renamed without renaming the directory, in which the classes are stored  
-   explanation: **Correct answer: (d)** "A package can be renamed without renaming the directory" is the incorrect statement. Java stores a package in a folder with the same name, so renaming a package means renaming its folder too.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d)** "A package can be renamed without renaming the directory" is the incorrect statement. Java stores a package in a folder with the same name, so renaming a package means renaming its folder too.
 
    **Why it is right**
 
@@ -1252,6 +1475,8 @@
    - Package names are written in lowercase by convention, often the reversed domain name: `com.example.app`.
    - Default (no modifier) access means "visible only inside the same package".
 
+   </details>
+
 39. **Which keyword must be used to inherit class in java?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 236 (ET: N/A)]*  
    A) extends  
    B) super  
@@ -1259,7 +1484,11 @@
    D) extend
 
    answer: A — extends  
-   explanation: **Correct answer: A) extends.** A Java class inherits from another class with the keyword `extends`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) extends.** A Java class inherits from another class with the keyword `extends`.
 
    **Why it is right**
 
@@ -1288,6 +1517,8 @@
    - A `final` class (e.g. `String`) cannot be extended.
    - In C++ inheritance uses a colon: `class Dog : public Animal`.
 
+   </details>
+
 40. **A class that is inherited in java is called a ________.** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 236 (ET: N/A)]*  
    A) sub class  
    B) super class  
@@ -1295,7 +1526,11 @@
    D) implement class
 
    answer: B — super class  
-   explanation: **Correct answer: B) super class.** The class that is inherited *from* (the one that gives its members) is called the **superclass**, also known as the parent or base class.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) super class.** The class that is inherited *from* (the one that gives its members) is called the **superclass**, also known as the parent or base class.
 
    **Why it is right**
 
@@ -1328,6 +1563,8 @@
    - Inheritance shows an **IS-A** relationship (a Dog IS-A Animal); composition shows **HAS-A**.
    - Private members of the superclass are not directly accessible in the subclass, and constructors are not inherited.
 
+   </details>
+
 41. **In java, which operator is used to create an object?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)]*  
    A) class  
    B) scanf  
@@ -1335,7 +1572,11 @@
    D) None of above
 
    answer: D — None of above  
-   explanation: **Correct answer: D) None of above.** In Java an object is created with the **`new`** operator, and `new` is not one of the other options.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) None of above.** In Java an object is created with the **`new`** operator, and `new` is not one of the other options.
 
    **Why it is right**
 
@@ -1359,6 +1600,8 @@
    - An object with no references left is removed by the **garbage collector**; Java has no `delete` operator.
    - In C++, `new` also creates objects on the heap, but you must free them with `delete`.
 
+   </details>
+
 42. **In java, which one will be used for comprising whether the two String object str1 and str2 are same?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
    A) str1=str2  
    B) str1.equalsIgnoreCase(str2)  
@@ -1366,7 +1609,11 @@
    D) All of above
 
    answer: B — str1.equalsIgnoreCase(str2)  
-   explanation: **Correct answer: B) `str1.equalsIgnoreCase(str2)`.** Of the printed options, it is the only one that compares the **contents** of the two strings. The usual best answer, `str1.equals(str2)`, is not listed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) `str1.equalsIgnoreCase(str2)`.** Of the printed options, it is the only one that compares the **contents** of the two strings. The usual best answer, `str1.equals(str2)`, is not listed.
 
    **Why it is right**
 
@@ -1402,6 +1649,8 @@
 
    - String literals with the same text share one object in the **string pool**, so `"abc" == "abc"` is `true`, but do not rely on it.
 
+   </details>
+
 43. **Which of these data types is used by operating system to manage the Recursion in Java?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 314]*  
    A) Array  
    B) Stack  
@@ -1409,7 +1658,11 @@
    D) Tree
 
    answer: B — Stack  
-   explanation: **Correct answer: B) Stack.** Every recursive call is stored as a frame on the **call stack**, a last-in, first-out (LIFO) structure.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Stack.** Every recursive call is stored as a frame on the **call stack**, a last-in, first-out (LIFO) structure.
 
    **Why it is right**
 
@@ -1440,6 +1693,8 @@
    - Stack is also used for: function calls, undo, expression evaluation, infix-to-postfix conversion, DFS, backtracking.
    - Queue is used for: BFS, CPU scheduling, printer spooling.
 
+   </details>
+
 44. **Which of the following is an incorrect statement about packages?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)]*  
    A) Package defines a namespace in which classes are stored  
    B) A package can contain other packages within  
@@ -1447,7 +1702,11 @@
    D) Java uses file system directories to store packages
 
    answer: C — A package can be renamed without renaming the directory, in which the classes are stored  
-   explanation: **Correct answer: C)** "A package can be renamed without renaming the directory" is the incorrect statement. Java stores a package in a folder with the same name, so renaming a package means renaming its folder too.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C)** "A package can be renamed without renaming the directory" is the incorrect statement. Java stores a package in a folder with the same name, so renaming a package means renaming its folder too.
 
    **Why it is right**
 
@@ -1468,6 +1727,8 @@
    - Package names are written in lowercase by convention, often the reversed domain name: `com.example.app`.
    - Default (no modifier) access means "visible only inside the same package".
 
+   </details>
+
 45. **Which component is used to compile, debug and execute in Java program?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)]*  
    A) JVM  
    B) JDK  
@@ -1475,7 +1736,11 @@
    D) JRE
 
    answer: B — JDK  
-   explanation: **Correct answer: B) JDK.** The **Java Development Kit (JDK)** has everything needed to compile, debug and run a Java program: the compiler `javac`, the debugger `jdb`, the launcher `java`, and a full JRE.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) JDK.** The **Java Development Kit (JDK)** has everything needed to compile, debug and run a Java program: the compiler `javac`, the debugger `jdb`, the launcher `java`, and a full JRE.
 
    **Why it is right**
 
@@ -1502,6 +1767,8 @@
    - Bytecode is the same on every system, which is why Java is "write once, run anywhere".
    - The JVM is platform **dependent**; the bytecode is platform **independent**.
 
+   </details>
+
 46. **int C=10; System.out.println(C--); gives a output of-** *[Combined Bank Senior Officer (IT) 2018 compact it 224 (ET: DU)]*  
    A) 10  
    B) 11  
@@ -1509,7 +1776,11 @@
    D) 8
 
    answer: A — 10  
-   explanation: **Correct answer: A) 10.** `C--` is a **post-decrement**: the old value of `C` (10) is used in `println` first, and only after that does `C` become 9.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) 10.** `C--` is a **post-decrement**: the old value of `C` (10) is used in `println` first, and only after that does `C` become 9.
 
    **Why it is right**
 
@@ -1546,6 +1817,8 @@
    - These operators work only on variables, not on constants: `5++` is a compile error.
    - `x = x++;` leaves `x` unchanged in Java (the old value is assigned back).
 
+   </details>
+
 47. **What type of reference should be used in vector arithmetic in C++?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 314]*  
    (a) Dynamic  
    (b) const  
@@ -1553,7 +1826,11 @@
    (d) none of the mentioned
 
    answer: b — const  
-   explanation: **Correct answer: (b) const.** In vector arithmetic the operands should be passed as **`const` references** (`const Vector&`), so the function reads them quickly without copying and cannot change them by mistake.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) const.** In vector arithmetic the operands should be passed as **`const` references** (`const Vector&`), so the function reads them quickly without copying and cannot change them by mistake.
 
    **Why it is right**
 
@@ -1582,6 +1859,8 @@
    - A plain (non-const) reference cannot bind to a temporary; a `const` reference can.
    - Operators that cannot be overloaded in C++: `::`, `.`, `.*`, `?:`, `sizeof`.
 
+   </details>
+
 48. **Multi Threaded programs are ----------------** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 315]*  
    (a) Lesser prone to deadlocks  
    (b) more porn to deadlocks  
@@ -1589,7 +1868,11 @@
    (d) always results in deadlocks
 
    answer: b — more porn to deadlocks  
-   explanation: **Correct answer: (b) more prone to deadlocks.** Many threads share resources and locks, so a multithreaded program has a higher chance of a **deadlock** than a single-threaded one.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) more prone to deadlocks.** Many threads share resources and locks, so a multithreaded program has a higher chance of a **deadlock** than a single-threaded one.
 
    **Why it is right**
 
@@ -1609,6 +1892,8 @@
    - **Starvation**: a thread never gets the resource because others keep taking it.
    - **Race condition**: result depends on the timing of threads; fixed with `synchronized` or locks.
 
+   </details>
+
 49. **Which of the following is a valid declaration titan object of class Box?** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 315]*  
    (a) Box obj = new Box();  
    (b) Box obj =new Box;  
@@ -1616,7 +1901,11 @@
    (d) new Box obi;
 
    answer: a — Box obj = new Box();  
-   explanation: **Correct answer: (a) `Box obj = new Box();`** This one line declares a reference variable of type `Box` and creates a new `Box` object with `new` and the constructor call `Box()`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) `Box obj = new Box();`** This one line declares a reference variable of type `Box` and creates a new `Box` object with `new` and the constructor call `Box()`.
 
    **Why it is right**
 
@@ -1636,6 +1925,8 @@
    - Several references can point to the same object: `Box b2 = obj;` makes no copy.
    - In C++ you can write `Box obj;` to make an object directly, but Java always needs `new`.
 
+   </details>
+
 50. **What is the value of d after this line of code has been executed?** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025], [ICB Assistant Programmer 2017 nipu bhai mcq 1032]*
    ```java
    double d = Math.round(2.5 + Math.random());
@@ -1647,7 +1938,11 @@
    (d) 4
 
    answer: c — 3  
-   explanation: **Correct answer: (c) 3.** `2.5 + Math.random()` is always at least 2.5 and below 3.5, and `Math.round()` turns every value in that range into 3.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 3.** `2.5 + Math.random()` is always at least 2.5 and below 3.5, and `Math.round()` turns every value in that range into 3.
 
    **Why it is right**
 
@@ -1679,6 +1974,8 @@
    - `Math.rint(x)` rounds a tie to the nearest **even** number: `rint(2.5)` = 2.0.
    - Random integer from 1 to 6: `(int)(Math.random() * 6) + 1`.
 
+   </details>
+
 51. **In java, which operator is used to create an object?** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1026], [ICB Assistant Programmer 2017 nipu bhai mcq 1034]*  
    A) class  
    B) scanf  
@@ -1686,7 +1983,11 @@
    D) None
 
    answer: D — None  
-   explanation: **Correct answer: D) None.** In Java an object is created with the **`new`** operator, and `new` is not one of the other options.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) None.** In Java an object is created with the **`new`** operator, and `new` is not one of the other options.
 
    **Why it is right**
 
@@ -1710,6 +2011,8 @@
    - An object with no references left is removed by the **garbage collector**; Java has no `delete` operator.
    - In C++, `new` also creates objects on the heap, but you must free them with `delete`.
 
+   </details>
+
 52. **Which of the following produce an answer that is closest in value to a double, d, while not being greater than d?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 236 (ET: N/A)], [Combined Bank Maintenance Engineer 2018 compact it 229 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1026], [ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
    A) (int.Math.min(d))  
    B) (int.Math.max(d))  
@@ -1717,7 +2020,11 @@
    D) (int).Math.floor(d))
 
    answer: D — (int).Math.floor(d))  
-   explanation: **Correct answer: D) `(int)Math.floor(d)`.** `Math.floor(d)` gives the largest whole number that is **not greater than** `d`, which is the closest value to `d` from below; the `(int)` cast then makes it an `int`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) `(int)Math.floor(d)`.** `Math.floor(d)` gives the largest whole number that is **not greater than** `d`, which is the closest value to `d` from below; the `(int)` cast then makes it an `int`.
 
    **Why it is right**
 
@@ -1743,6 +2050,8 @@
    - `(int)` cast alone drops the fraction toward zero: `(int)-7.4` is `-7`, which is **greater** than -7.4, so a plain cast is not the floor for negatives.
    - `Math.abs(-5)` = 5; `Math.max(3, 8)` = 8; `Math.min(3, 8)` = 3.
 
+   </details>
+
 53. **Which component is used to compile, Debug and execute java program?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 315], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
    (a) JVM  
    (b) JDK  
@@ -1750,7 +2059,11 @@
    (d) JRE
 
    answer: b — JDK  
-   explanation: **Correct answer: (b) JDK.** The **Java Development Kit (JDK)** has everything needed to compile, debug and run a Java program: the compiler `javac`, the debugger `jdb`, the launcher `java`, and a full JRE.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) JDK.** The **Java Development Kit (JDK)** has everything needed to compile, debug and run a Java program: the compiler `javac`, the debugger `jdb`, the launcher `java`, and a full JRE.
 
    **Why it is right**
 
@@ -1774,6 +2087,8 @@
    - Bytecode is the same on every system, which is why Java is "write once, run anywhere".
    - The JVM is platform **dependent**; the bytecode is platform **independent**.
 
+   </details>
+
 54. **What is the output of the following Java code?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*
    ```java
    int C = 10;
@@ -1786,7 +2101,11 @@
    (d) 8
 
    answer: a — 10  
-   explanation: **Correct answer: (a) 10.** `C--` is a **post-decrement**: the old value of `C` (10) is used in `println` first, and only after that does `C` become 9.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 10.** `C--` is a **post-decrement**: the old value of `C` (10) is used in `println` first, and only after that does `C` become 9.
 
    **Why it is right**
 
@@ -1823,6 +2142,8 @@
    - These operators work only on variables, not on constants: `5++` is a compile error.
    - `x = x++;` leaves `x` unchanged in Java (the old value is assigned back).
 
+   </details>
+
 55. **Which one of these interfaces is implemented by thread class?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
    A) Set  
    B) Connections  
@@ -1830,7 +2151,11 @@
    D) None of above
 
    answer: C — Runnable  
-   explanation: **Correct answer: C) Runnable.** The `Thread` class implements the **`Runnable`** interface, which declares a single method, `public void run()`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Runnable.** The `Thread` class implements the **`Runnable`** interface, which declares a single method, `public void run()`.
 
    **Why it is right**
 
@@ -1861,6 +2186,8 @@
    - Thread states: NEW, RUNNABLE, BLOCKED, WAITING, TIMED_WAITING, TERMINATED.
    - Thread priority ranges from 1 (MIN) to 10 (MAX); default is 5 (NORM).
 
+   </details>
+
 56. **Which of the keywords can be used in a subclass to call the constructor of superclass?** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 315], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
    A) Extent  
    B) Extends  
@@ -1868,7 +2195,11 @@
    D) This
 
    answer: C — Super  
-   explanation: **Correct answer: C) Super.** The keyword `super` (written in lowercase in code) calls the superclass constructor: `super(...)` as the first statement of a subclass constructor.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Super.** The keyword `super` (written in lowercase in code) calls the superclass constructor: `super(...)` as the first statement of a subclass constructor.
 
    **Why it is right**
 
@@ -1909,6 +2240,8 @@
    - A constructor cannot contain both `super(...)` and `this(...)`, since each must be first.
    - Constructors run from parent to child (top of the hierarchy first).
 
+   </details>
+
 57. **Multiple inheritances in Java can be implemented using which of the following?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 314], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
    A) Interfaces  
    B) Multithreading  
@@ -1916,7 +2249,11 @@
    D) Private methods
 
    answer: A — Interfaces  
-   explanation: **Correct answer: A) Interfaces.** A Java class can extend only one class, but it can **implement many interfaces**, so multiple inheritance in Java is achieved with interfaces.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) Interfaces.** A Java class can extend only one class, but it can **implement many interfaces**, so multiple inheritance in Java is achieved with interfaces.
 
    **Why it is right**
 
@@ -1947,6 +2284,8 @@
    - C++ supports multiple inheritance with classes and solves the diamond problem with **virtual inheritance**.
    - Interface fields are automatically `public static final`; methods are `public abstract` unless `default`/`static`/`private`.
 
+   </details>
+
 58. **Which of the following is a valid declaration of an object of class Box?** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1021]*  
    A) Box obj = new Box();  
    B) Box obj = new Box;  
@@ -1954,7 +2293,11 @@
    D) new Box obj;
 
    answer: A — Box obj = new Box();  
-   explanation: **Correct answer: A) `Box obj = new Box();`** This one line declares a reference variable of type `Box` and creates a new `Box` object with `new` and the constructor call `Box()`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) `Box obj = new Box();`** This one line declares a reference variable of type `Box` and creates a new `Box` object with `new` and the constructor call `Box()`.
 
    **Why it is right**
 
@@ -1974,6 +2317,8 @@
    - Several references can point to the same object: `Box b2 = obj;` makes no copy.
    - In C++ you can write `Box obj;` to make an object directly, but Java always needs `new`.
 
+   </details>
+
 59. **Source code is a(an) ----------------** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 315], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
    (a) Program  
    (b) List of commands  
@@ -1981,7 +2326,11 @@
    (d) Explanation of the algorithm
 
    answer: a — Program  
-   explanation: **Correct answer: (a) Program.** Source code is the **program** written by a programmer in a human-readable programming language such as C, Java or Python.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Program.** Source code is the **program** written by a programmer in a human-readable programming language such as C, Java or Python.
 
    **Why it is right**
 
@@ -2007,6 +2356,8 @@
    - Interpreter: line by line, stops at the first error (Python, JavaScript).
    - Assembler: turns assembly language into machine code.
 
+   </details>
+
 60. **In Java, which operator is used to create an object ---** *[ICB Assistant Programmer 2017 nipu bhai mcq 295], [ICB Assistant Programmer 2017 nipu bhai mcq 298]*  
    (a) class  
    (b) new  
@@ -2014,7 +2365,11 @@
    (d) None of the above
 
    answer: b — new  
-   explanation: **Correct answer: (b) new.** In Java an object is created with the **`new`** operator, and `new` is not one of the other options.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) new.** In Java an object is created with the **`new`** operator, and `new` is not one of the other options.
 
    **Why it is right**
 
@@ -2039,6 +2394,8 @@
    - An object with no references left is removed by the **garbage collector**; Java has no `delete` operator.
    - In C++, `new` also creates objects on the heap, but you must free them with `delete`.
 
+   </details>
+
 61. **In Java, which one is used to check whether the two String objects str1 and str2 are the same?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1037]*  
    (a) str1 == str2  
    (b) str1.equalsIgnoreCase(str2)  
@@ -2046,7 +2403,11 @@
    (d) All of the above
 
    answer: b — str1.equalsIgnoreCase(str2)  
-   explanation: **Correct answer: (b) str1.equalsIgnoreCase(str2).** It is the only printed option that compares the *text* inside the two strings, which is what "the same strings" normally means. It ignores upper and lower case.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) str1.equalsIgnoreCase(str2).** It is the only printed option that compares the *text* inside the two strings, which is what "the same strings" normally means. It ignores upper and lower case.
 
    **How Java compares strings**
 
@@ -2082,6 +2443,8 @@
 
    - String literals with the same text share one object in the *string pool*, so `"a" == "a"` is `true`. `new String("a")` always makes a new object.
 
+   </details>
+
 62. **A class that is inherited in java is called a ________.** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
    A) Subclass  
    B) Super class  
@@ -2089,7 +2452,11 @@
    D) Implement class
 
    answer: B — Super class  
-   explanation: **Correct answer: B) Super class.** The class whose members are inherited is called the **superclass** (also called *parent class* or *base class*).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Super class.** The class whose members are inherited is called the **superclass** (also called *parent class* or *base class*).
 
    **What inheritance means**
 
@@ -2124,6 +2491,8 @@
    - Every class in Java finally inherits from `java.lang.Object`.
    - A `final` class cannot be inherited.
 
+   </details>
+
 63. **In Java, which operator is used to create an object-** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
    A) Class  
    B) scanf  
@@ -2131,7 +2500,11 @@
    D) none of them
 
    answer: D — none of them  
-   explanation: **Correct answer: D) none of them.** In Java an object is created with the `new` operator, and `new` is not among the printed options.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) none of them.** In Java an object is created with the `new` operator, and `new` is not among the printed options.
 
    **How `new` works**
 
@@ -2159,6 +2532,8 @@
    - Java has no `delete` operator. Unused objects are removed by the *garbage collector*.
    - In C++, `new` creates an object and `delete` frees it.
 
+   </details>
+
 64. **In Java, which operator is used to create an object?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)]*  
    A) class  
    B) scanf  
@@ -2166,7 +2541,11 @@
    D) New
 
    answer: D — New  
-   explanation: **Correct answer: D) New.** The `new` operator creates an object in Java. (In real code it is written in lowercase: `new`.)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) New.** The `new` operator creates an object in Java. (In real code it is written in lowercase: `new`.)
 
    **How `new` works**
 
@@ -2192,6 +2571,8 @@
    - Java has no `delete`; the *garbage collector* frees objects no longer used.
    - C uses `malloc()`/`free()`; C++ uses `new`/`delete`.
 
+   </details>
+
 65. **The value 9.87 to 10 when use?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 316]*  
    (a) floor ()  
    (b) ceil()  
@@ -2199,7 +2580,11 @@
    (d) None
 
    answer: b — ceil()  
-   explanation: **Correct answer: (b) ceil().** `ceil()` rounds a number **up** to the nearest whole number, so `ceil(9.87)` gives `10`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) ceil().** `ceil()` rounds a number **up** to the nearest whole number, so `ceil(9.87)` gives `10`.
 
    **ceil vs floor**
 
@@ -2232,6 +2617,8 @@
    - For negative numbers, ceil moves toward zero and floor moves away from zero.
    - In C, `ceil()` and `floor()` are in `<math.h>`; in Java they are in the `Math` class.
 
+   </details>
+
 66. **Java source code is compiled into ________** *[BREB Assistant General Manager (IT) 2016 compact it 256 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
    A) Source Code  
    B) Byte Code  
@@ -2239,7 +2626,11 @@
    D) .exe
 
    answer: B — Byte Code  
-   explanation: **Correct answer: B) Byte Code.** The Java compiler `javac` turns a `.java` source file into a `.class` file that holds **bytecode**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Byte Code.** The Java compiler `javac` turns a `.java` source file into a `.class` file that holds **bytecode**.
 
    **What bytecode is**
 
@@ -2262,6 +2653,8 @@
    - JDK = JRE + development tools (javac, debugger). JRE = JVM + libraries. JVM runs bytecode.
    - Bytecode is platform independent; the JVM itself is platform dependent.
 
+   </details>
+
 67. **Which one of these lists contains only Java programming language keywords?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
    a. class, if, void, long, int, continue  
    b. goto, instanceof, native, finally, default, throws  
@@ -2269,7 +2662,11 @@
    d. strictfp, constant, super, implements, do
 
    answer: a — class, if, void, long, int, continue  
-   explanation: **Correct answer (as printed): (a) class, if, void, long, int, continue.** Every word in this list is a Java keyword. But note: option (b) is *also* fully made of keywords, so the question is ambiguous as printed.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer (as printed): (a) class, if, void, long, int, continue.** Every word in this list is a Java keyword. But note: option (b) is *also* fully made of keywords, so the question is ambiguous as printed.
 
    **What a Java keyword is**
 
@@ -2293,6 +2690,8 @@
    - Less common Java keywords: `strictfp`, `transient`, `volatile`, `native`, `assert`, `synchronized`, `instanceof`.
    - Newer *contextual* keywords: `var`, `record`, `sealed`, `yield`.
 
+   </details>
+
 68. **Which method must be defined by a class implementing java.lang.Runnable interface?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
    a. void run()  
    b. public void run()  
@@ -2300,7 +2699,11 @@
    d. void run(int priority)
 
    answer: b — public void run()  
-   explanation: **Correct answer: (b) public void run().** The `Runnable` interface has one method, `run()`, and a class that implements it must write that method as `public void run()`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) public void run().** The `Runnable` interface has one method, `run()`, and a class that implements it must write that method as `public void run()`.
 
    **Why `public` is needed**
 
@@ -2334,6 +2737,8 @@
    - `Runnable` is a *functional interface* (one abstract method), so you can use a lambda: `new Thread(() -> System.out.println("hi")).start();`
    - `Callable` is similar but its `call()` returns a value and can throw checked exceptions.
 
+   </details>
+
 ## Polymorphism & Overloading (28)
 
 1. **Defining multiple methods within the same class containing identical names but different parameter structures is a validation of:** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 303], [Combined Bank Officer (IT) 2026 nipu bhai mcq 313], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 806]*  
@@ -2343,7 +2748,11 @@
    (d) Encapsulation Hiding
 
    answer: c — Method Overloading  
-   explanation: **Correct answer: (c) Method Overloading.** Writing several methods with the **same name but different parameters** in the same class is called *method overloading*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Method Overloading.** Writing several methods with the **same name but different parameters** in the same class is called *method overloading*.
 
    **How overloading works**
 
@@ -2380,6 +2789,8 @@
    - Constructors can be overloaded but not overridden.
    - `static`, `final` and `private` methods cannot be overridden, but they can be overloaded.
 
+   </details>
+
 2. **A function having more than one distinct meaning is called --------- function.** *[BPSC Assistant Programmer 2022 nipu bhai mcq 309]*  
    (a) Parameter  
    (b) Prototype  
@@ -2387,7 +2798,11 @@
    (d) Polymorphism
 
    answer: c — Overloaded  
-   explanation: **Correct answer: (c) Overloaded.** When one function name has more than one meaning (more than one version), it is called an **overloaded function**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Overloaded.** When one function name has more than one meaning (more than one version), it is called an **overloaded function**.
 
    **What function overloading means**
 
@@ -2414,6 +2829,8 @@
    - Functions that differ only in return type cannot be overloaded.
    - C does not support function overloading; C++ and Java do.
 
+   </details>
+
 3. **What is the output of following code?** *[DESCO Assistant Engineer (CSE) 2019 nipu bhai mcq 304]*  
    ```java
    Public class Car{
@@ -2436,7 +2853,11 @@
    ```
 
    answer: none of the printed options is correct — see the explanation  
-   explanation: **Correct answer: `Audi is running`.** The reference `b` has type `Car`, but it points to an `Audi` object. Java calls the overridden method of the **actual object**, so `Audi`'s `run()` executes.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: `Audi is running`.** The reference `b` has type `Car`, but it points to an `Audi` object. Java calls the overridden method of the **actual object**, so `Audi`'s `run()` executes.
 
    Note: as printed, the code has typing errors and would not compile (`Public` and `Void` must be lowercase `public` and `void`, the quotes must be straight `"`, and only one class in a file may be `public`). The exam clearly intends the corrected code below, which was compiled and run:
 
@@ -2475,6 +2896,8 @@
    - A `private` or `final` method in `Car` cannot be overridden.
    - If `Audi` did not define `run()`, the output would be `car is running`.
 
+   </details>
+
 4. **Which functions overload the >> operator?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 314], [nipu bhai mcq clouditorg exam]*  
    (a) gt()  
    (b) more()  
@@ -2482,7 +2905,11 @@
    (d) None of this
 
    answer: d — None of this  
-   explanation: **Correct answer: (d) None of this.** In Python the `>>` operator is overloaded by the special method `__rshift__()` (the `operator` module function is `rshift()`), which is not among the options.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) None of this.** In Python the `>>` operator is overloaded by the special method `__rshift__()` (the `operator` module function is `rshift()`), which is not among the options.
 
    **How Python operator overloading works**
 
@@ -2515,6 +2942,8 @@
 
    - In C++, `>>` is overloaded by writing a function named `operator>>`.
 
+   </details>
+
 5. **The operator that cannot be overloaded is ---** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
    (a) ++  
    (b) ()  
@@ -2522,7 +2951,11 @@
    (d) ::
 
    answer: d — ::  
-   explanation: **Correct answer: (d) ::.** The *scope resolution operator* `::` cannot be overloaded in C++.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) ::.** The *scope resolution operator* `::` cannot be overloaded in C++.
 
    **Why `::` cannot be overloaded**
 
@@ -2550,6 +2983,8 @@
    - Must be **member** functions: `=`, `()`, `[]`, `->` and conversion operators.
    - Overloading cannot create new operators or change precedence, associativity or the number of operands.
 
+   </details>
+
 6. **Which of the following operator functions cannot be global i.e must be a member function?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
    (a) Conversion operator  
    (b) new  
@@ -2557,7 +2992,11 @@
    (d) all of these
 
    answer: a — Conversion operator  
-   explanation: **Correct answer: (a) Conversion operator.** A *conversion operator* (like `operator int()`) must be a **non-static member function** of the class; it can never be a global function.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Conversion operator.** A *conversion operator* (like `operator int()`) must be a **non-static member function** of the class; it can never be a global function.
 
    **What a conversion operator is**
 
@@ -2591,6 +3030,8 @@
    - `<<` and `>>` with `cout`/`cin` are written as global (often friend) functions because the left operand is the stream, not your class.
    - Operators that cannot be overloaded: `::` `.` `.*` `?:` `sizeof` `typeid`.
 
+   </details>
+
 7. **Which one is a compile-time polymorphism?** *[49th Special BCS nipu bhai mcq 313], [49th Special BCS (Computer Science) nipu bhai mcq 829]*  
    (a) Virtual function  
    (b) Operator overloading  
@@ -2598,7 +3039,11 @@
    (d) Dynamic binding
 
    answer: b — Operator overloading  
-   explanation: **Correct answer: (b) Operator overloading.** Operator overloading is resolved by the compiler before the program runs, so it is *compile-time polymorphism*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Operator overloading.** Operator overloading is resolved by the compiler before the program runs, so it is *compile-time polymorphism*.
 
    **Two kinds of polymorphism**
 
@@ -2626,6 +3071,8 @@
    | early / static binding | late / dynamic binding |
    | faster | more flexible |
 
+   </details>
+
 ### Polymorphism & Overloading (16)
 
 1. **Which OOP concept allows the same interface or method call to exhibit different behavior depending on the actual object?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 789]*  
@@ -2635,7 +3082,11 @@
    (d) Tokenization
 
    answer: c — Polymorphism  
-   explanation: **Correct answer: (c) Polymorphism.** Polymorphism lets one method call behave differently depending on the real object behind the reference.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Polymorphism.** Polymorphism lets one method call behave differently depending on the real object behind the reference.
 
    **How it works**
 
@@ -2669,6 +3120,8 @@
 
    - Compile-time polymorphism: overloading. Run-time polymorphism: overriding.
 
+   </details>
+
 2. **In Java, which keyword prevents a method from being overridden?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*  
    (a) const  
    (b) final  
@@ -2676,7 +3129,11 @@
    (d) synchronized
 
    answer: b — final  
-   explanation: **Correct answer: (b) final.** A method marked `final` cannot be overridden by any subclass; trying to do so is a compile-time error.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) final.** A method marked `final` cannot be overridden by any subclass; trying to do so is a compile-time error.
 
    **How `final` works on methods**
 
@@ -2709,6 +3166,8 @@
    - Constructors cannot be `final`, and they are never inherited.
    - A `final` reference cannot point to another object, but the object's contents can still change.
 
+   </details>
+
 3. **Which of the following operators should be preferred to overload as a global function rather than a member method?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
    (a) Postfix ++  
    (b) Comparison Operator  
@@ -2716,7 +3175,11 @@
    (d) Prefix++
 
    answer: c — Insertion Operator <<  
-   explanation: **Correct answer: (c) Insertion Operator <<.** For `cout << obj`, the left operand is the stream `cout`, not your object, so `<<` must be written as a global (usually *friend*) function.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Insertion Operator <<.** For `cout << obj`, the left operand is the stream `cout`, not your object, so `<<` must be written as a global (usually *friend*) function.
 
    **Why `<<` cannot be a member of your class**
 
@@ -2749,10 +3212,15 @@
    - Postfix `++` has a dummy `int` parameter to tell it apart from prefix `++`.
    - Cannot be overloaded at all: `::` `.` `.*` `?:` `sizeof` `typeid`.
 
+   </details>
+
 4. **A feature of Object oriented programming languages that allows a specific routine to use variables of different types at different times, is called OOP?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)], [BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
    **Ans:** Polymorphism
 
-   explanation: **Correct answer: Polymorphism.** Polymorphism lets the same routine (function or operator) work with data of different types at different times.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: Polymorphism.** Polymorphism lets the same routine (function or operator) work with data of different types at different times.
 
    **What polymorphism means**
 
@@ -2779,6 +3247,8 @@
    - Generic programming (C++ templates, Java generics) is called *parametric polymorphism*: one routine written once works for many types.
    - Overloading is also called *ad-hoc polymorphism*; overriding through inheritance is *subtype polymorphism*.
 
+   </details>
+
 5. **Which of the following operators cannot be overloaded in C/C++ ?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)]*  
    (a) Bitwise right shift assignment  
    (b) Address of  
@@ -2786,7 +3256,11 @@
    (d) Structure reference
 
    answer: d — Structure reference  
-   explanation: **Correct answer: (d) Structure reference.** The *structure reference* (member access, or dot) operator `.` cannot be overloaded in C++. The other three can.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Structure reference.** The *structure reference* (member access, or dot) operator `.` cannot be overloaded in C++. The other three can.
 
    **Why `.` cannot be overloaded**
 
@@ -2821,6 +3295,8 @@
    - The arrow `->` (structure pointer reference) **can** be overloaded, and must be a member function.
    - C does not support operator overloading at all; the question means C++.
 
+   </details>
+
 6. **A function having more than one distinct meaning is called ______ function** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) Parameter  
    (খ) Prototype  
@@ -2828,7 +3304,11 @@
    (ঘ) Polymorphism
 
    answer: গ — Overloaded  
-   explanation: **Correct answer: (গ) Overloaded.** A function name that has more than one distinct meaning (several versions) is called an **overloaded function**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Overloaded.** A function name that has more than one distinct meaning (several versions) is called an **overloaded function**.
 
    **What function overloading is**
 
@@ -2855,6 +3335,8 @@
    - Return type alone cannot distinguish overloaded functions.
    - Constructors are commonly overloaded (default, parameterized, copy constructor).
 
+   </details>
+
 7. **The feature in object-oriented programming that allows the same operation to be carried out differently, depending on the object, is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)], [nipu bhai mcq clouditorg exam], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 942]*  
    a. Inheritance  
    b. Polymorphism  
@@ -2862,7 +3344,11 @@
    d. Overriding
 
    answer: b — Polymorphism  
-   explanation: **Correct answer: b. Polymorphism.** Polymorphism lets the same operation (method call) be carried out differently depending on which object receives it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b. Polymorphism.** Polymorphism lets the same operation (method call) be carried out differently depending on which object receives it.
 
    **How it works**
 
@@ -2892,6 +3378,8 @@
    - Run-time polymorphism: method overriding, virtual functions, dynamic method dispatch.
    - Four OOP pillars: Encapsulation, Abstraction, Inheritance, Polymorphism.
 
+   </details>
+
 8. **The most common use of ________ in OOP occurs when a parent class reference is used to refer to a child class object.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 174 (ET: N/A)]*  
    a) Polymorphism  
    b) Inheritance  
@@ -2899,7 +3387,11 @@
    d) Method overriding
 
    answer: a — Polymorphism  
-   explanation: **Correct answer: a) Polymorphism.** Using a parent-class reference to refer to a child-class object is the most common use of polymorphism.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) Polymorphism.** Using a parent-class reference to refer to a child-class object is the most common use of polymorphism.
 
    **Why this is polymorphism**
 
@@ -2929,6 +3421,8 @@
    - Through `p` you can only call methods declared in `Parent`.
    - Overridden methods: decided by object type at run time. Fields and static methods: decided by reference type.
 
+   </details>
+
 9. **The operator that cannot be overloaded is ________.** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)]*  
    A) ++  
    B) ()  
@@ -2936,7 +3430,11 @@
    D) ::
 
    answer: D — ::  
-   explanation: **Correct answer: D) ::.** The *scope resolution operator* `::` cannot be overloaded in C++.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) ::.** The *scope resolution operator* `::` cannot be overloaded in C++.
 
    **Why**
 
@@ -2961,6 +3459,8 @@
 
    - Overloading cannot change an operator's precedence, associativity or number of operands, and cannot create new operator symbols.
 
+   </details>
+
 10. **Which of the following operator functions cannot be global i.e. must be a member function?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)]*  
    A) Conversion operator  
    B) new  
@@ -2968,7 +3468,11 @@
    D) all of these
 
    answer: A — Conversion operator  
-   explanation: **Correct answer: A) Conversion operator.** A conversion operator (such as `operator double()`) must be a non-static **member** function; C++ does not allow it to be global.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) Conversion operator.** A conversion operator (such as `operator double()`) must be a non-static **member** function; C++ does not allow it to be global.
 
    **What a conversion operator does**
 
@@ -3000,6 +3504,8 @@
    - Can never be overloaded: `::` `.` `.*` `?:` `sizeof` `typeid`.
    - Mark a conversion operator `explicit` to stop unwanted automatic conversions.
 
+   </details>
+
 11. **What is the process of defining two or more methods within the same class that have same name but different parameters declaration?** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 306], [Combined Bank Assistant Programmer 2019 nipu bhai mcq 309], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 316], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1021]*  
    A) Method overriding  
    B) Method overloading  
@@ -3007,7 +3513,11 @@
    D) Method duplicating
 
    answer: B — Method overloading  
-   explanation: **Correct answer: B) Method overloading.** Defining two or more methods in the same class with the same name but different parameter declarations is **method overloading**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Method overloading.** Defining two or more methods in the same class with the same name but different parameter declarations is **method overloading**.
 
    **How it works**
 
@@ -3040,6 +3550,8 @@
 
    - `main()` can be overloaded; constructors can be overloaded but never overridden.
 
+   </details>
+
 12. **Which functions overloads the ">>" operator?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1017]*  
    A) gt()  
    B) more()  
@@ -3047,7 +3559,11 @@
    D) None of this
 
    answer: D — None of this  
-   explanation: **Correct answer: D) None of this.** In Python, `>>` is overloaded by the magic method `__rshift__()` (operator-module function `rshift()`); `gt()`, `more()` and `ge()` do not handle `>>`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) None of this.** In Python, `>>` is overloaded by the magic method `__rshift__()` (operator-module function `rshift()`); `gt()`, `more()` and `ge()` do not handle `>>`.
 
    **How it works**
 
@@ -3082,6 +3598,8 @@
 
    - In C++ the same operator is overloaded with a function named `operator>>`; for `cin >> obj` it is written as a global (friend) function.
 
+   </details>
+
 13. **Which operator that can be overloaded is?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)]*  
    A) ++  
    B) ::  
@@ -3089,7 +3607,11 @@
    D) 0
 
    answer: A — ++  
-   explanation: **Correct answer: A) ++.** The increment operator `++` can be overloaded in C++, both in prefix and postfix form. `::` and `.` cannot.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) ++.** The increment operator `++` can be overloaded in C++, both in prefix and postfix form. `::` and `.` cannot.
 
    **How `++` is overloaded**
 
@@ -3117,6 +3639,8 @@
    - Prefix `++` usually returns a reference; postfix `++` returns a copy of the old value.
    - Overloading cannot change precedence or the number of operands.
 
+   </details>
+
 14. **If same message is passed to objects of several different classes and all of those can respond in a different way, what is this feature called?** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 315], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
    A) Inheritance  
    B) Overloading  
@@ -3124,7 +3648,11 @@
    D) Overriding
 
    answer: C — Polymorphism  
-   explanation: **Correct answer: C) Polymorphism.** When the same message (method call) is sent to objects of different classes and each responds in its own way, that is polymorphism.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Polymorphism.** When the same message (method call) is sent to objects of different classes and each responds in its own way, that is polymorphism.
 
    **What "sending a message" means**
 
@@ -3155,6 +3683,8 @@
    | Dynamic binding | linking the call to code at run time |
    | Inheritance | "is-a" relationship, code reuse |
 
+   </details>
+
 15. **Which of the following operators can be overloaded?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1034]*  
    (a) ++  
    (b) ::  
@@ -3162,7 +3692,11 @@
    (d) ()
 
    answer: a — ++  
-   explanation: **Correct answer: (a) ++** (as keyed). The increment operator `++` can be overloaded in C++. But note that this question is flawed: `~` and `()` **can also be overloaded**. Only `::` cannot.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) ++** (as keyed). The increment operator `++` can be overloaded in C++. But note that this question is flawed: `~` and `()` **can also be overloaded**. Only `::` cannot.
 
    **Checking each option**
 
@@ -3205,6 +3739,8 @@
 
    - Must be member functions: `=`, `()`, `[]`, `->`, conversion operators.
 
+   </details>
+
 16. **Overloaded functions are ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 271 (ET: N/A)]*  
    a. Very long functions that can hardly run  
    b. One function containing another one or more functions inside it  
@@ -3212,7 +3748,11 @@
    d. None of above
 
    answer: c — Two or more functions with same name but different number of parameter or type  
-   explanation: **Correct answer: c. Two or more functions with same name but different number of parameter or type.** Function overloading lets several functions share one name, as long as their parameter lists are different.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c. Two or more functions with same name but different number of parameter or type.** Function overloading lets several functions share one name, as long as their parameter lists are different.
 
    **Why it is right**
 
@@ -3241,6 +3781,8 @@
    - Function **overriding** (same signature in a child class) = run-time (dynamic) polymorphism.
    - Destructors cannot be overloaded; constructors can.
 
+   </details>
+
 ### Abstract Classes (3)
 
 1. **Which one describes a pure virtual function in C++ ?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 855]*  
@@ -3250,7 +3792,11 @@
    (d) pure virtual f();
 
    answer: a — virtual void f() = 0;  
-   explanation: **Correct answer: (a) `virtual void f() = 0;`** A pure virtual function is a virtual function with no body, written by putting `= 0` at the end of its declaration.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) `virtual void f() = 0;`** A pure virtual function is a virtual function with no body, written by putting `= 0` at the end of its declaration.
 
    **Why it is right**
 
@@ -3281,6 +3827,8 @@
    - A child class that does not override every pure virtual function also stays abstract.
    - In Java the same idea is written with the `abstract` keyword.
 
+   </details>
+
 2. **How many instances of an abstract can be created?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)]*  
    A) 0  
    B) 1  
@@ -3288,7 +3836,11 @@
    D) 13
 
    answer: A — 0  
-   explanation: **Correct answer: A) 0.** You cannot create any object (instance) of an abstract class.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) 0.** You cannot create any object (instance) of an abstract class.
 
    **Why it is right**
 
@@ -3311,6 +3863,8 @@
 
    - A reference of the abstract type can still point to a child object: `Shape s = new Circle();` (Java).
 
+   </details>
+
 3. **How many instances of an abstract class can be created?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1037]*  
    (a) 1  
    (b) 2  
@@ -3318,7 +3872,11 @@
    (d) 3
 
    answer: c — 0  
-   explanation: **Correct answer: (c) 0.** An abstract class cannot be instantiated, so the number of objects you can create from it is zero.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 0.** An abstract class cannot be instantiated, so the number of objects you can create from it is zero.
 
    **Why it is right**
 
@@ -3341,6 +3899,8 @@
 
    - An interface in Java also cannot be instantiated.
 
+   </details>
+
 ### Destructors (2)
 
 1. **Which of the following is the destructor of class Vehicle?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 207 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
@@ -3350,7 +3910,11 @@
    D) *Vehicle (int value)
 
    answer: B — ~Vehicle ()  
-   explanation: **Correct answer: B) `~Vehicle ()`.** A destructor has the same name as the class with a tilde (`~`) in front, and it takes no parameters.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) `~Vehicle ()`.** A destructor has the same name as the class with a tilde (`~`) in front, and it takes no parameters.
 
    **Why it is right**
 
@@ -3376,6 +3940,8 @@
    - A destructor can be `virtual`; a constructor cannot.
    - If you do not write a destructor, the compiler supplies a default one.
 
+   </details>
+
 2. **Which of the following is the destructor for class “vehicle”?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 236 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
    A) *vehicle()  
    B) *vehicle (int value)  
@@ -3383,7 +3949,11 @@
    D) ~vehicle (int value)
 
    answer: C — ~vehicle()  
-   explanation: **Correct answer: C) `~vehicle()`.** The destructor is named `~` + class name and has an empty parameter list.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) `~vehicle()`.** The destructor is named `~` + class name and has an empty parameter list.
 
    **Why it is right**
 
@@ -3408,6 +3978,8 @@
    - A destructor can be `virtual`; a constructor cannot.
    - If you do not write a destructor, the compiler supplies a default one.
 
+   </details>
+
 ## OOP Concepts & Principles (23)
 
 1. **"A class should have only one reason to change" describes:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  
@@ -3417,7 +3989,11 @@
    (d) Interface Segregation Principle
 
    answer: a — Single Responsibility Principle  
-   explanation: **Correct answer: (a) Single Responsibility Principle.** "A class should have only one reason to change" is the exact definition of the Single Responsibility Principle (SRP).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Single Responsibility Principle.** "A class should have only one reason to change" is the exact definition of the Single Responsibility Principle (SRP).
 
    **Why it is right**
 
@@ -3444,6 +4020,8 @@
 
    - SOLID was popularised by Robert C. Martin ("Uncle Bob").
 
+   </details>
+
 2. **Each time a new discount type is added, developers edit an existing if-else chain in Pricing Service. Which principle is mainly violated?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  
    (a) Liskov Substitution  
    (b) Interface Segregation  
@@ -3451,7 +4029,11 @@
    (d) Open/Closed
 
    answer: d — Open/Closed  
-   explanation: **Correct answer: (d) Open/Closed.** Editing an existing if-else chain every time a new discount type appears breaks the Open/Closed Principle (OCP).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Open/Closed.** Editing an existing if-else chain every time a new discount type appears breaks the Open/Closed Principle (OCP).
 
    **Why it is right**
 
@@ -3478,6 +4060,8 @@
 
    - Long if-else / switch on a "type" field is the classic sign of an OCP violation; polymorphism (one class per type) is the usual cure.
 
+   </details>
+
 3. **Which of the following is NOT an object-oriented programming principle?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 775]*  
    (a) Encapsulation  
    (b) Inheritance generally  
@@ -3485,7 +4069,11 @@
    (d) Compilation
 
    answer: d — Compilation  
-   explanation: **Correct answer: (d) Compilation.** Compilation is a step that turns source code into machine code; it is not an OOP principle.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Compilation.** Compilation is a step that turns source code into machine code; it is not an OOP principle.
 
    **Why it is right**
 
@@ -3509,6 +4097,8 @@
 
    - Things often given as "not an OOP feature": compilation, recursion, exception handling, loops, structures, goto.
 
+   </details>
+
 4. **An object is an instance of a:** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 295], [Combined Bank Officer (IT) 2026 nipu bhai mcq 313], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 806]*  
    (a) Method  
    (b) Variable  
@@ -3516,7 +4106,11 @@
    (d) Package
 
    answer: c — Class  
-   explanation: **Correct answer: (c) Class.** An object is an instance of a class: the class is the blueprint and the object is the real thing built from it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Class.** An object is an instance of a class: the class is the blueprint and the object is the real thing built from it.
 
    **Why it is right**
 
@@ -3538,6 +4132,8 @@
    - In Java, `new` creates an object; in C++, an object can be made on the stack (`Dog d;`) or with `new`.
    - Creating an object is called *instantiation*.
 
+   </details>
+
 5. **Object-Oriented Programming (OOP) is based on:** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 295], [Combined Bank Officer (IT) 2026 nipu bhai mcq 313], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 806]*  
    (a) Functions only  
    (b) Objects and Classes  
@@ -3545,7 +4141,11 @@
    (d) Database Tables
 
    answer: b — Objects and Classes  
-   explanation: **Correct answer: (b) Objects and Classes.** OOP organises a program around objects and the classes that describe them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Objects and Classes.** OOP organises a program around objects and the classes that describe them.
 
    **Why it is right**
 
@@ -3567,6 +4167,8 @@
    | Data hiding | Weak | Strong, through access modifiers |
    | Reuse | Functions | Inheritance and composition |
 
+   </details>
+
 6. **OOP stands for** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 861]*  
    (a) Object Oriented Programming  
    (b) Open office Protocol  
@@ -3574,7 +4176,11 @@
    (d) Output Oriented Process
 
    answer: a — Object Oriented Programming  
-   explanation: **Correct answer: (a) Object Oriented Programming.** OOP is short for Object Oriented Programming.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Object Oriented Programming.** OOP is short for Object Oriented Programming.
 
    **Why it is right**
 
@@ -3591,6 +4197,8 @@
    - Popular OOP languages: C++, Java, C#, Python; Smalltalk is the classic *pure* OOP language.
    - Simula 67 is called the first object-oriented language.
 
+   </details>
+
 7. **Which of the following is an appropriate definition of structured programming?** *[Senior Officer (IT) 2025 nipu bhai mcq 292], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 881]*  
    (a) Breaking a program into modules that perform distinct functions.  
    (b) Writing all code as a single sequence without procedures.  
@@ -3598,7 +4206,11 @@
    (d) Using dynamic binding between data and functions.
 
    answer: a — Breaking a program into modules that perform distinct functions.  
-   explanation: **Correct answer: (a) Breaking a program into modules that perform distinct functions.** Structured programming builds a program from well-separated modules and simple, clear control flow.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Breaking a program into modules that perform distinct functions.** Structured programming builds a program from well-separated modules and simple, clear control flow.
 
    **Why it is right**
 
@@ -3618,6 +4230,8 @@
    - Examples: C, Pascal, ALGOL.
    - Benefits: easier to read, test, debug and maintain.
 
+   </details>
+
 8. **The class in C + + contains:** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
    (a) data only  
    (b) function only  
@@ -3625,7 +4239,11 @@
    (d) None of the above
 
    answer: c — data and function both  
-   explanation: **Correct answer: (c) data and function both.** A C++ class holds data members and member functions together in one unit.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) data and function both.** A C++ class holds data members and member functions together in one unit.
 
    **Why it is right**
 
@@ -3653,9 +4271,14 @@
    - Defining a class uses no memory for data; memory is given when an object is created.
    - A class ends with a semicolon: `class A { ... };`
 
+   </details>
+
 9. **What are inbuilt classes?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
 
-   explanation: **Answer: Inbuilt (built-in) classes are predefined classes that the language or its standard library already provides, so a programmer can use them without writing them.**
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: Inbuilt (built-in) classes are predefined classes that the language or its standard library already provides, so a programmer can use them without writing them.**
 
    **Explanation**
 
@@ -3681,9 +4304,14 @@
    | Example (C++) | `std::string`, `std::vector` | your own classes |
    | Needs import? | Sometimes (`java.lang` never) | No, if in the same package |
 
+   </details>
+
 10. **What is the syntax for calling a static method of a class?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
 
-   explanation: **Answer: `ClassName.methodName()`** (in C++: `ClassName::methodName()`).
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: `ClassName.methodName()`** (in C++: `ClassName::methodName()`).
 
    **Explanation**
 
@@ -3713,6 +4341,8 @@
 
    - `main` in Java is `static` so the JVM can call it without creating an object.
 
+   </details>
+
 11. **Which of the following is not property of the Object Oriented Programming Concept?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
    a) Encapsulation  
    b) Inheritance  
@@ -3720,7 +4350,11 @@
    d) Abstraction
 
    answer: c — Exception  
-   explanation: **Correct answer: c) Exception.** Exception handling is a language feature for dealing with errors; it is not one of the OOP pillars.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) Exception.** Exception handling is a language feature for dealing with errors; it is not one of the OOP pillars.
 
    **Why it is right**
 
@@ -3741,6 +4375,8 @@
 
    - Common "not an OOP feature" answers: exception, recursion, compilation, loop, structure, goto, pointer.
 
+   </details>
+
 12. **Which of the following modifiers cannot be applied to a method in C++?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) Protected  
    (খ) Private  
@@ -3748,7 +4384,11 @@
    (ঘ) Abstract
 
    answer: ঘ — Abstract  
-   explanation: **Correct answer: the fourth option, Abstract.** C++ has no `abstract` keyword, so it cannot be written on a method. `public`, `private` and `protected` are the C++ access specifiers.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: the fourth option, Abstract.** C++ has no `abstract` keyword, so it cannot be written on a method. `public`, `private` and `protected` are the C++ access specifiers.
 
    **Why it is right**
 
@@ -3780,6 +4420,8 @@
    - C++ class default = `private`; struct default = `public`.
    - Java has a fourth level, *default* (package-private), and does have the `abstract` keyword.
 
+   </details>
+
 13. **Which is not the feature of JAVA OOP?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)]*  
    a) Multiple Inheritance  
    b) Multi-level inheritance  
@@ -3787,7 +4429,11 @@
    d) Runtime Polymorphism
 
    answer: a — Multiple Inheritance  
-   explanation: **Correct answer: a) Multiple Inheritance.** A Java class cannot extend more than one class, so multiple inheritance of classes is not a Java feature.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) Multiple Inheritance.** A Java class cannot extend more than one class, so multiple inheritance of classes is not a Java feature.
 
    **Why it is right**
 
@@ -3815,6 +4461,8 @@
    - C++ solves the diamond problem with *virtual base classes*.
    - Java also has no operator overloading (except `+` for strings) and no pointers.
 
+   </details>
+
 14. **Object Oriented programming এর বৈশিষ্ট্য কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)], [BPSC Assistant Programmer 2019 nipu bhai mcq 295]*  
    A) Polymorphism  
    B) Friend function  
@@ -3822,7 +4470,11 @@
    D) Loop
 
    answer: A — Polymorphism  
-   explanation: **Correct answer: A) Polymorphism.** Polymorphism is one of the four core features of object-oriented programming.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) Polymorphism.** Polymorphism is one of the four core features of object-oriented programming.
 
    **Why it is right**
 
@@ -3846,6 +4498,8 @@
    | Inheritance | A child class reuses the code of a parent class |
    | Polymorphism | One name, many forms (overloading, overriding) |
 
+   </details>
+
 15. **Encapsulation এর মাধ্যমে object oriented programming এর কোন বৈশিষ্ট্যটি নিশ্চিত হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 189 (ET: N/A)]*  
    A) Inheritance  
    B) Abstraction  
@@ -3853,7 +4507,11 @@
    D) Overloading
 
    answer: B — Abstraction  
-   explanation: **Correct answer: B) Abstraction.** Encapsulation hides an object's internal data behind its methods, and this hiding is what lets the user see only *what* the object does, not *how* — that is abstraction.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Abstraction.** Encapsulation hides an object's internal data behind its methods, and this hiding is what lets the user see only *what* the object does, not *how* — that is abstraction.
 
    **Why it is right**
 
@@ -3874,6 +4532,8 @@
    | Tools | `private` fields, getters/setters, access modifiers | Abstract classes, interfaces |
    | Result | Data hiding, security | Less complexity |
 
+   </details>
+
 16. **Which one is pure object-oriented language?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
    A) C++  
    B) C+  
@@ -3881,7 +4541,11 @@
    D) None
 
    answer: D — None  
-   explanation: **Correct answer: D) None.** Neither C++ nor Java is a *pure* object-oriented language; the classic pure OOP language is Smalltalk, which is not in the options.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) None.** Neither C++ nor Java is a *pure* object-oriented language; the classic pure OOP language is Smalltalk, which is not in the options.
 
    **Why it is right**
 
@@ -3906,6 +4570,8 @@
    - **C++ is not pure**: it allows global functions and variables, and `main()` sits outside any class.
    - Simula 67 = first object-oriented language; Smalltalk = first purely object-oriented language (Alan Kay, Xerox PARC, 1970s).
 
+   </details>
+
 17. **Which one is pure object oriented language?** *[BREB Assistant Junior Engineer 2019 nipu bhai mcq 295], [BREB Assistant Junior Engineer 2019 nipu bhai mcq 311], [BREB Assistant Junior Engineer 2019 nipu bhai mcq 314]*  
    (a) C++  
    (b) C+  
@@ -3913,7 +4579,11 @@
    (d) None
 
    answer: d — None  
-   explanation: **Correct answer: (d) None.** None of the listed languages is purely object-oriented; Smalltalk is the standard example of a pure OOP language.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) None.** None of the listed languages is purely object-oriented; Smalltalk is the standard example of a pure OOP language.
 
    **Why it is right**
 
@@ -3933,6 +4603,8 @@
    - **C++ is not pure**: it allows global functions and variables, and `main()` sits outside any class.
    - Simula 67 = first object-oriented language; Smalltalk = first purely object-oriented language (Alan Kay, Xerox PARC, 1970s).
 
+   </details>
+
 18. **Which of the following provides a programmer with the facility of using object of a class inside other classes?** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 314], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009]*  
    A) Inheritance  
    B) Abstraction  
@@ -3940,7 +4612,11 @@
    D) Composition
 
    answer: D — Composition  
-   explanation: **Correct answer: D) Composition.** Composition means a class holds objects of other classes as its members, so one class can use another class's objects inside it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) Composition.** Composition means a class holds objects of other classes as its members, so one class can use another class's objects inside it.
 
    **Why it is right**
 
@@ -3972,6 +4648,8 @@
    | Composition | Strong has-a | Part dies with the whole | House has Rooms |
    | Inheritance | Is-a | Not applicable | Dog is an Animal |
 
+   </details>
+
 19. **Which is not feature of object-oriented programming?** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023]*  
    A) inheritance  
    B) recursion  
@@ -3979,7 +4657,11 @@
    D) abstraction
 
    answer: B — recursion  
-   explanation: **Correct answer: B) recursion.** Recursion is a general programming technique, not a feature of object-oriented programming.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) recursion.** Recursion is a general programming technique, not a feature of object-oriented programming.
 
    **Why it is right**
 
@@ -4002,6 +4684,8 @@
 
    - Recursion needs a **base case** to stop; without it you get a stack overflow.
 
+   </details>
+
 20. **Which is not a feature of object-oriented programming?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)]*  
    A) Inheritance  
    B) Encapsulation  
@@ -4009,7 +4693,11 @@
    D) Abstraction
 
    answer: C — Recursion  
-   explanation: **Correct answer: C) Recursion.** Inheritance, encapsulation and abstraction are OOP features; recursion is a general technique found in every programming style.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Recursion.** Inheritance, encapsulation and abstraction are OOP features; recursion is a general technique found in every programming style.
 
    **Why it is right**
 
@@ -4032,6 +4720,8 @@
 
    - Other common distractors that are *not* OOP features: exception, compilation, loop, structure, goto.
 
+   </details>
+
 21. **Which is the keywords of structured programming?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 316]*  
    (a) Keywords  
    (b) const  
@@ -4039,7 +4729,11 @@
    (d) Above all
 
    answer: d — Above all  
-   explanation: **Correct answer: (d) Above all** (that is, "all of the above"). The question is garbled, but `const` and `volatile` are both real keywords of C, the classic structured programming language, so the "all" option is the standard pick.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Above all** (that is, "all of the above"). The question is garbled, but `const` and `volatile` are both real keywords of C, the classic structured programming language, so the "all" option is the standard pick.
 
    **Why it is right**
 
@@ -4067,6 +4761,8 @@
    - Storage classes: `auto`, `register`, `static`, `extern`.
    - Keywords are always lowercase in C and cannot be used as identifiers.
 
+   </details>
+
 22. **Which one of the following is the core property of Object-Oriented Programming?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
    A) Encapsulation, inheritance  
    B) Encapsulation, Object  
@@ -4074,7 +4770,11 @@
    D) Encapsulation, polymorphism and inheritance
 
    answer: D — Encapsulation, polymorphism and inheritance  
-   explanation: **Correct answer: D) Encapsulation, polymorphism and inheritance.** These three, together with abstraction, are the core properties of object-oriented programming.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) Encapsulation, polymorphism and inheritance.** These three, together with abstraction, are the core properties of object-oriented programming.
 
    **Why it is right**
 
@@ -4097,6 +4797,8 @@
 
    - Class and object are the **building blocks**; the four pillars are the **principles**.
 
+   </details>
+
 23. **In object Oriented Programming, a property can be accessed from ________** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
    A) Anywhere the project  
    B) Only from its own class  
@@ -4104,7 +4806,11 @@
    D) Child class
 
    answer: B — Only from its own class  
-   explanation: **Correct answer: B) Only from its own class.** In OOP a property (data field) is normally declared `private`, so it can be accessed directly only inside its own class.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Only from its own class.** In OOP a property (data field) is normally declared `private`, so it can be accessed directly only inside its own class.
 
    **Why it is right**
 
@@ -4127,6 +4833,8 @@
 
    - C++ has only `public`, `protected`, `private`; class members are private by default.
 
+   </details>
+
 ## Inheritance (16)
 
 1. **Which OOP concept allows a subclass to provide its own implementation of a method inherited from a superclass?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 776]*  
@@ -4136,7 +4844,11 @@
    (d) Data abstraction
 
    answer: b — Method overriding  
-   explanation: **Correct answer: (b) Method overriding.** Method overriding lets a subclass give its own version of a method it inherited from its superclass.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Method overriding.** Method overriding lets a subclass give its own version of a method it inherited from its superclass.
 
    **Why it is right**
 
@@ -4176,10 +4888,15 @@
    - The overriding method cannot have a **more restrictive** access modifier.
    - `@Override` asks the compiler to check that you really are overriding.
 
+   </details>
+
 2. **Which type of members can't accessed in derived classes of a base class?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** Private members
 
-   explanation: **Correct answer: Private members.** Private members of a base class can be used only inside the base class itself, so a derived class cannot access them directly.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: Private members.** Private members of a base class can be used only inside the base class itself, so a derived class cannot access them directly.
 
    A derived class (child class) is a class made from another class, called the base class (parent class). It gets the members of the base class, but the access specifier of each member decides whether the child can *use* it.
 
@@ -4214,10 +4931,15 @@
    - Java adds a fourth level, *default* (package-private): visible only inside the same package.
    - In Java, a subclass in another package can still use `protected` members.
    - Friend functions/classes in C++ can see private members; derived classes cannot.
+
+   </details>
 
 3. **Which type of members of a base class cannot be accessed in its derived classes?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
 
-   explanation: **Correct answer: Private members.** A derived class inherits the private members of its base class, but it can never access them directly.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: Private members.** A derived class inherits the private members of its base class, but it can never access them directly.
 
    A derived class (child class) is a class made from another class, called the base class (parent class). It gets the members of the base class, but the access specifier of each member decides whether the child can *use* it.
 
@@ -4252,6 +4974,8 @@
    - Java adds a fourth level, *default* (package-private): visible only inside the same package.
    - In Java, a subclass in another package can still use `protected` members.
    - Friend functions/classes in C++ can see private members; derived classes cannot.
+
+   </details>
 
 4. **Which language is not support OOP four Inheritance feature?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    (a) Smaltalk  
@@ -4260,7 +4984,11 @@
    (d) C++
 
    answer: c — C  
-   explanation: **Correct answer: (c) C.** C is a *procedural* language: it has functions and structures but no classes, so it has no inheritance at all.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) C.** C is a *procedural* language: it has functions and structures but no classes, so it has no inheritance at all.
 
    *Inheritance* means one class (the child) gets the data and methods of another class (the parent) and can add its own. To have inheritance, a language first needs classes and objects. C does not have them. A C `struct` can only hold data; one struct cannot "extend" another, and there are no member functions to inherit. You can imitate a few OOP ideas in C by hand (for example, putting one struct inside another), but the language itself gives no inheritance feature.
 
@@ -4283,6 +5011,8 @@
    - The four pillars of OOP are encapsulation, abstraction, inheritance and polymorphism.
    - C++ is not a *pure* OOP language because it allows code outside classes (for example, `main()` and global functions).
 
+   </details>
+
 5. **When a class serves as base class for many derived classes, the situation is called:** *[NPCBL (Software) 2023 nipu bhai mcq 297]*  
    (a) Polymorphism  
    (b) hierarchical inheritance  
@@ -4290,7 +5020,11 @@
    (d) multipath inheritance
 
    answer: b — hierarchical inheritance  
-   explanation: **Correct answer: (b) hierarchical inheritance.** One base class with many derived classes forms a hierarchy (a tree), so it is called hierarchical inheritance.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) hierarchical inheritance.** One base class with many derived classes forms a hierarchy (a tree), so it is called hierarchical inheritance.
 
    *Inheritance* lets a new class (the derived class or child) reuse the members of an existing class (the base class or parent). When **one** base class is the parent of **several** derived classes, the classes form a tree, like a family tree with one parent and many children. This is called *hierarchical inheritance*.
 
@@ -4322,6 +5056,8 @@
    - Java supports single, multilevel and hierarchical inheritance with classes; multiple inheritance only through interfaces.
    - Multipath inheritance causes the *diamond problem*; C++ solves it with `virtual` base classes.
 
+   </details>
+
 6. **When a class serves as base class for many derived classes, the situation is called.** *[NPCBL 2023 nipu bhai mcq 304]*  
    (a) Polymorphism  
    (b) hierarchical inheritance  
@@ -4329,7 +5065,11 @@
    (d) multipath inheritance
 
    answer: b — hierarchical inheritance  
-   explanation: **Correct answer: (b) hierarchical inheritance.** When many derived classes share one base class, the classes form a hierarchy, so this is hierarchical inheritance.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) hierarchical inheritance.** When many derived classes share one base class, the classes form a hierarchy, so this is hierarchical inheritance.
 
    *Inheritance* lets a new class (the derived class or child) reuse the members of an existing class (the base class or parent). When **one** base class is the parent of **several** derived classes, the classes form a tree, like a family tree with one parent and many children. This is called *hierarchical inheritance*.
 
@@ -4362,6 +5102,8 @@
    - Java supports single, multilevel and hierarchical inheritance with classes; multiple inheritance only through interfaces.
    - Multipath inheritance causes the *diamond problem*; C++ solves it with `virtual` base classes.
 
+   </details>
+
 7. **When a class serves as base class for many derived classes, the situation is called-** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
    a) Polymorphism  
    b) hierarchical inheritance  
@@ -4369,7 +5111,11 @@
    d) Multipath inheritance
 
    answer: b — hierarchical inheritance  
-   explanation: **Correct answer: b) hierarchical inheritance.** One base class serving as the parent of many derived classes is called hierarchical inheritance.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) hierarchical inheritance.** One base class serving as the parent of many derived classes is called hierarchical inheritance.
 
    *Inheritance* lets a new class (the derived class or child) reuse the members of an existing class (the base class or parent). When **one** base class is the parent of **several** derived classes, the classes form a tree, like a family tree with one parent and many children. This is called *hierarchical inheritance*.
 
@@ -4398,6 +5144,8 @@
    - Java supports single, multilevel and hierarchical inheritance with classes; multiple inheritance only through interfaces.
    - Multipath inheritance causes the *diamond problem*; C++ solves it with `virtual` base classes.
 
+   </details>
+
 8. **Which of the following is correct?** *[Combined 6 Bank Assistant Programmer 2021 nipu bhai mcq 304]*  
    (a) "X extends Y" is correct if and only if X is a class and Y is an interface.  
    (b) "X extends Y" is correct if and only if X is an interface and Y is a class.  
@@ -4405,7 +5153,11 @@
    (d) "X extends Y" is correct for all combinations of X and Y being classes and/or interfaces
 
    answer: c — "X extends Y" is correct if X and Y are either both classes or both interface.  
-   explanation: **Correct answer: (c) "X extends Y" is correct if X and Y are either both classes or both interfaces.** In Java, `extends` joins two things of the same kind: a class extends a class, and an interface extends an interface.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) "X extends Y" is correct if X and Y are either both classes or both interfaces.** In Java, `extends` joins two things of the same kind: a class extends a class, and an interface extends an interface.
 
    Java uses two keywords for inheritance:
 
@@ -4438,6 +5190,8 @@
    - A Java class can extend only **one** class but implement **many** interfaces.
    - An interface can extend many interfaces: `interface C extends A, B { }`.
 
+   </details>
+
 9. **Which of the following statements is/are true about inheritance in Java?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 968]*
    - (1) Private methods are final.
    - (2) Protected methods are final.
@@ -4450,7 +5204,11 @@
    (d) 2, 4
 
    answer: a — 1, 3, 4  
-   explanation: **Correct answer: (a) 1, 3, 4.** Private methods act as final and cannot be overridden, and protected members are reachable from subclasses in other packages; only statement 2 is false.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 1, 3, 4.** Private methods act as final and cannot be overridden, and protected members are reachable from subclasses in other packages; only statement 2 is false.
 
    Check each statement:
 
@@ -4488,6 +5246,8 @@
    - `final`, `static` and `private` methods cannot be overridden.
    - An overriding method cannot make access weaker (protected → private is an error).
 
+   </details>
+
 10. **Which is not a feature of JAVA OOP?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 304], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*  
    (a) Multiple inheritance  
    (b) Multi-Level inheritance  
@@ -4495,7 +5255,11 @@
    (d) Runtime Polymorphism
 
    answer: a — Multiple inheritance  
-   explanation: **Correct answer: (a) Multiple inheritance.** A Java class can extend only one class, so multiple inheritance of classes is not supported.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Multiple inheritance.** A Java class can extend only one class, so multiple inheritance of classes is not supported.
 
    *Multiple inheritance* means one child class has two or more parent classes. Java does not allow `class C extends A, B`. The main reason is the *diamond problem*: if both `A` and `B` have a method with the same name, the compiler cannot decide which one `C` should get. To keep the language simple and safe, Java allows only one parent class. You get a similar effect by implementing many interfaces, because an interface describes behaviour without carrying object state.
 
@@ -4518,6 +5282,8 @@
    - C++ and Python support multiple inheritance of classes; Java and C# do not.
    - Since Java 8, interfaces can have `default` methods; if two interfaces give the same default method, the class must override it.
 
+   </details>
+
 11. **What is default level of inheritance has to be specified in C++?** *[BPSC Assistant Maintenance Engineer 2019 compact it 193 (ET: N/A)]*  
    (a) Public  
    (b) Private  
@@ -4525,7 +5291,11 @@
    (d) Compile time error
 
    answer: b — Private  
-   explanation: **Correct answer: (b) Private.** In C++, if you derive from a `class` without writing an access specifier, the inheritance is private by default.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Private.** In C++, if you derive from a `class` without writing an access specifier, the inheritance is private by default.
 
    The *mode of inheritance* (public, protected or private) decides how the base class's members appear inside the derived class. When you leave it out, C++ uses a default that depends on the keyword used for the **derived** type:
 
@@ -4558,6 +5328,8 @@
    - Default member access: `class` → private, `struct` → public.
    - Public inheritance models an "is-a" relationship and is the one used most often.
 
+   </details>
+
 12. **A derived class inherits attributes from a __** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 314]*  
    (a) Super Class  
    (b) Sub Class  
@@ -4565,7 +5337,11 @@
    (d) Upper Class
 
    answer: a — Super Class  
-   explanation: **Correct answer: (a) Super Class.** A derived class inherits its attributes from its superclass, which is another name for the base or parent class.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Super Class.** A derived class inherits its attributes from its superclass, which is another name for the base or parent class.
 
    A *derived class* (also called a *subclass* or *child class*) is made from an existing class. The class it is made from is called the *base class*, *superclass* or *parent class*. The derived class receives the attributes (data) and methods of the superclass and can add new ones of its own. For example, in Java `class Car extends Vehicle`, `Vehicle` is the superclass and `Car` is the derived class.
 
@@ -4585,6 +5361,8 @@
 
    - Java uses `extends` to inherit and `super` to call the parent's constructor or methods.
    - In C++ the syntax is `class Derived : public Base { };`.
+
+   </details>
 
 13. **A derived class inherits attributes from a-** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
    A) Super Class  
@@ -4593,7 +5371,11 @@
    D) Upper Class
 
    answer: A — Super Class  
-   explanation: **Correct answer: A) Super Class.** The derived (child) class gets its attributes from the superclass, also called the base or parent class.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) Super Class.** The derived (child) class gets its attributes from the superclass, also called the base or parent class.
 
    A *derived class* (also called a *subclass* or *child class*) is made from an existing class. The class it is made from is called the *base class*, *superclass* or *parent class*. The derived class receives the attributes (data) and methods of the superclass and can add new ones of its own. For example, in Java `class Car extends Vehicle`, `Vehicle` is the superclass and `Car` is the derived class.
 
@@ -4614,6 +5396,8 @@
    - Java uses `extends` to inherit and `super` to call the parent's constructor or methods.
    - In C++ the syntax is `class Derived : public Base { };`.
 
+   </details>
+
 14. **How to access the overridden method of base class from the derived class?** *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 315], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
    A) Using arrow operator  
    B) Using dot operator  
@@ -4621,7 +5405,11 @@
    D) Can't be accessed once overridden
 
    answer: C — Using scope resolution operator  
-   explanation: **Correct answer: C) Using scope resolution operator.** Writing `Base::method()` tells C++ to call the base class version, even when the derived class has overridden it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Using scope resolution operator.** Writing `Base::method()` tells C++ to call the base class version, even when the derived class has overridden it.
 
    *Overriding* means a derived class gives its own body to a function that already exists in the base class. After that, a normal call on a derived object runs the derived version. The base version is still there, though. The *scope resolution operator* `::` lets you name the exact class whose version you want, so `Base::show()` skips the override and runs the base code. This works from inside the derived class and also on an object.
 
@@ -4657,6 +5445,8 @@
    - In Java the same job is done with `super.method()`.
    - `::` cannot be overloaded in C++.
 
+   </details>
+
 15. **Which keyword must be used to inherit a class in Java?** *[ICB Assistant Programmer 2017 nipu bhai mcq 304], [ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
    (a) extends  
    (b) super  
@@ -4664,7 +5454,11 @@
    (d) extent
 
    answer: a — extends  
-   explanation: **Correct answer: (a) extends.** In Java a class inherits another class with the keyword `extends`, for example `class Dog extends Animal { }`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) extends.** In Java a class inherits another class with the keyword `extends`, for example `class Dog extends Animal { }`.
 
    When a class *extends* another class, it receives the parent's fields and methods and can add or override its own. Java allows only one class after `extends`, because a Java class can have only one direct parent class.
 
@@ -4692,6 +5486,8 @@
    - C++ uses a colon instead of a keyword: `class Dog : public Animal { };`.
    - C# also uses a colon; Python puts the parent in brackets: `class Dog(Animal):`.
 
+   </details>
+
 16. **A class that is inherited in java is called a** *[Sonali Bank Ltd. Assistant Programmer 2016 nipu bhai mcq 316]*  
    (a) Subclass  
    (b) Superclass  
@@ -4699,7 +5495,11 @@
    (d) Implement class
 
    answer: b — Superclass  
-   explanation: **Correct answer: (b) Superclass.** The class that is inherited from (the parent) is called the superclass; the class that inherits is the subclass.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Superclass.** The class that is inherited from (the parent) is called the superclass; the class that inherits is the subclass.
 
    In `class Dog extends Animal`, the class `Animal` is the one being inherited, so `Animal` is the **superclass** (also called the base or parent class). `Dog` does the inheriting, so `Dog` is the **subclass** (derived or child class). Every Java class that does not write `extends` silently has `java.lang.Object` as its superclass.
 
@@ -4716,6 +5516,8 @@
    - A `final` class (for example `String`) can never be a superclass.
    - The `super` keyword lets a subclass call its superclass's constructor or methods.
 
+   </details>
+
 ## Encapsulation & Access Modifiers (12)
 
 1. **Wrapping data and its related functionality into a single entity is known as** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 868]*  
@@ -4725,7 +5527,11 @@
    (d) Modularity
 
    answer: b — Encapsulation  
-   explanation: **Correct answer: (b) Encapsulation.** Encapsulation wraps data (variables) and the functions that work on that data into one unit, the class.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Encapsulation.** Encapsulation wraps data (variables) and the functions that work on that data into one unit, the class.
 
    Think of a medicine capsule: the powder is kept inside one shell. In the same way, a class keeps its data and its methods together in one place. Usually the data is made `private`, and outside code can reach it only through public methods (getters and setters). This keeps the data safe and lets the class check every change.
 
@@ -4750,6 +5556,8 @@
    - Encapsulation is achieved with `private` data plus public getter/setter methods.
    - Data hiding is a part of encapsulation; encapsulation also helps to achieve abstraction.
 
+   </details>
+
 2. **Which one corresponds to binding data and code together?** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 851]*  
    (a) Polymorphism  
    (b) Abstraction  
@@ -4757,7 +5565,11 @@
    (d) Inheritance
 
    answer: c — Encapsulation  
-   explanation: **Correct answer: (c) Encapsulation.** Binding data and the code (methods) that use it into a single unit is called encapsulation.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Encapsulation.** Binding data and the code (methods) that use it into a single unit is called encapsulation.
 
    In a class, the variables hold the object's data and the methods are the code that reads or changes that data. Encapsulation keeps the two together and protects the data from outside interference, usually by making the data `private` and allowing access only through public methods.
 
@@ -4788,6 +5600,8 @@
 
    - Keyword hints in questions: "binding / wrapping / bundling data and code" → encapsulation; "hiding complexity, showing essentials" → abstraction; "reusability" → inheritance; "many forms" → polymorphism.
 
+   </details>
+
 3. **Which of the following does NOT achieve encapsulation?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 887]*  
    (a) Using private access specifier  
    (b) Using classes in object-oriented programming  
@@ -4795,7 +5609,11 @@
    (d) Using global variables
 
    answer: d — Using global variables  
-   explanation: **Correct answer: (d) Using global variables.** A global variable can be read and changed from anywhere in the program, so it removes the data hiding that encapsulation needs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Using global variables.** A global variable can be read and changed from anywhere in the program, so it removes the data hiding that encapsulation needs.
 
    *Encapsulation* means putting data and the methods that work on it inside one class, and hiding the data so that outside code can change it only through those methods. This hiding is often called *data hiding*.
 
@@ -4826,10 +5644,15 @@
    - Encapsulation helps to achieve *abstraction* (showing what an object does, hiding how).
    - A class that hides all its data this way is called a *fully encapsulated* class.
 
+   </details>
+
 4. **Which variable violates the principle of encapsulation?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** Global variable
 
-   explanation: **Correct answer: Global variable.** A global variable is open to the whole program, so it breaks the data hiding that encapsulation promises.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: Global variable.** A global variable is open to the whole program, so it breaks the data hiding that encapsulation promises.
 
    *Encapsulation* means putting data and the methods that work on it inside one class, and hiding the data so that outside code can change it only through those methods. This hiding is often called *data hiding*.
 
@@ -4853,10 +5676,15 @@
    - Things that break it: global variables, public data members.
    - Encapsulation helps to achieve *abstraction* (showing what an object does, hiding how).
    - A class that hides all its data this way is called a *fully encapsulated* class.
+
+   </details>
 
 5. **Which variable violates the principle of encapsulation?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
 
-   explanation: **Correct answer: Global variable.** Any function can read or overwrite a global variable, so it violates the principle of encapsulation.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: Global variable.** Any function can read or overwrite a global variable, so it violates the principle of encapsulation.
 
    *Encapsulation* means putting data and the methods that work on it inside one class, and hiding the data so that outside code can change it only through those methods. This hiding is often called *data hiding*.
 
@@ -4880,6 +5708,8 @@
    - Things that break it: global variables, public data members.
    - Encapsulation helps to achieve *abstraction* (showing what an object does, hiding how).
    - A class that hides all its data this way is called a *fully encapsulated* class.
+
+   </details>
 
 6. **Which of the following is a technique for hiding the internal implementation details of an object?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 115 (ET: N/A)]*  
    a) Encapsulation  
@@ -4888,7 +5718,11 @@
    d) All of the above
 
    answer: a — Encapsulation  
-   explanation: **Correct answer: a) Encapsulation.** Encapsulation keeps an object's data and inner workings inside the class and exposes only a small, controlled public interface, so the internal details stay hidden.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) Encapsulation.** Encapsulation keeps an object's data and inner workings inside the class and exposes only a small, controlled public interface, so the internal details stay hidden.
 
    When a class is encapsulated, outside code talks to the object only through its public methods. How the data is stored and how the methods do their work is hidden. Because of this, the class's internal code can be changed later without breaking the code that uses it. (Abstraction is the closely related idea of showing only the essentials; it is not among the options, and encapsulation is the technique that implements this hiding.)
 
@@ -4908,6 +5742,8 @@
    - Encapsulation = "how to hide" (implementation level); abstraction = "what to show" (design level).
    - Advantages of encapsulation: data security, easy maintenance, flexibility to change internals.
 
+   </details>
+
 7. **What is the characteristic of OOP programming that allows binding data and methods to work as a unit?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    a. Inheritance  
    b. Encapsulation  
@@ -4915,7 +5751,11 @@
    d. Projection
 
    answer: b — Encapsulation  
-   explanation: **Correct answer: b. Encapsulation.** The OOP feature that binds data and the methods that work on it into one unit is encapsulation.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b. Encapsulation.** The OOP feature that binds data and the methods that work on it into one unit is encapsulation.
 
    A class is the unit. Its fields store the data, and its methods act on that data. By keeping both together and making the fields `private`, the class controls every read and write, so the object always stays in a valid state.
 
@@ -4936,9 +5776,14 @@
 
    - A class with all fields `private` and public getters/setters is called fully encapsulated (a Java Bean is a typical example).
 
+   </details>
+
 8. **Encapsulation এর মাধ্যমে object oriented programming এর কোন বৈশিষ্ট্যটি নিশ্চিত হয়?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*
 
-   explanation: **Correct answer: Abstraction (data hiding).** By hiding an object's data and inner code, encapsulation lets users work with the object only through its methods, which gives abstraction.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: Abstraction (data hiding).** By hiding an object's data and inner code, encapsulation lets users work with the object only through its methods, which gives abstraction.
 
    *Encapsulation* bundles data and methods into a class and hides the data behind public methods. *Abstraction* means the user sees only **what** an object does, not **how** it does it. These two ideas work together: because encapsulation hides the inner data and code, the user of the class sees only its public methods. In other words, encapsulation is the tool that makes abstraction (and data hiding) possible.
 
@@ -4957,6 +5802,8 @@
    - Encapsulation is about *hiding data*; abstraction is about *hiding complexity*.
    - Encapsulation is achieved with access specifiers (`private`, `protected`, `public`).
 
+   </details>
+
 9. **Encapsulation object oriented programming এর বৈশিষ্ট্য রক্ষা করে?** *[BPSC Assistant Programmer 2020 nipu bhai mcq 123], [BPSC Assistant Programmer 2019 nipu bhai mcq 295]*  
    (a) Inheritance  
    (b) Abstraction  
@@ -4964,7 +5811,11 @@
    (d) Overloading
 
    answer: b — Abstraction  
-   explanation: **Correct answer: (b) Abstraction.** Encapsulation hides an object's data and internal code, and this hiding is what gives (and protects) abstraction in OOP.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Abstraction.** Encapsulation hides an object's data and internal code, and this hiding is what gives (and protects) abstraction in OOP.
 
    *Encapsulation* bundles data and methods into a class and hides the data behind public methods. *Abstraction* means the user sees only **what** an object does, not **how** it does it. These two ideas work together: because encapsulation hides the inner data and code, the user of the class sees only its public methods. In other words, encapsulation is the tool that makes abstraction (and data hiding) possible.
 
@@ -4988,6 +5839,8 @@
    - Standard MCQ: "Which feature can be implemented using encapsulation?" → Abstraction.
    - Encapsulation hides *data*; abstraction hides *complexity*.
 
+   </details>
+
 10. **In C++, the idea to hiding the details of how something is implemented is known as** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)], [Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 311], [Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 314]*  
    A) inheritance  
    B) encapsulation  
@@ -4995,7 +5848,11 @@
    D) polymorphism
 
    answer: B — encapsulation  
-   explanation: **Correct answer: B) encapsulation.** Hiding how a class is implemented and exposing only a public interface is encapsulation.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) encapsulation.** Hiding how a class is implemented and exposing only a public interface is encapsulation.
 
    In C++, a class can keep its data members and helper functions `private` and offer only a few `public` member functions. Code that uses the class calls those public functions but never sees how they are written or how the data is stored. Hiding the implementation behind a public interface in this way is encapsulation. (The textbook name for the idea itself is often *abstraction*, but abstraction is not offered as an option; encapsulation is the mechanism that does the hiding.)
 
@@ -5027,6 +5884,8 @@
    - In a C++ `class`, members are `private` by default; in a `struct`, they are `public` by default.
    - Recursion is a function calling itself; it is a programming technique, not an OOP pillar.
 
+   </details>
+
 11. **In C++, the idea to hiding the details of how something is implemented is known as-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)]*  
    A) inheritance  
    B) polymorphism  
@@ -5034,7 +5893,11 @@
    D) encapsulation
 
    answer: D — encapsulation  
-   explanation: **Correct answer: D) encapsulation.** The idea of hiding how something is implemented, and showing only a public interface, is encapsulation.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) encapsulation.** The idea of hiding how something is implemented, and showing only a public interface, is encapsulation.
 
    In C++, a class can keep its data members and helper functions `private` and offer only a few `public` member functions. Code that uses the class calls those public functions but never sees how they are written or how the data is stored. Hiding the implementation behind a public interface in this way is encapsulation. (The textbook name for the idea itself is often *abstraction*, but abstraction is not offered as an option; encapsulation is the mechanism that does the hiding.)
 
@@ -5066,6 +5929,8 @@
    - In a C++ `class`, members are `private` by default; in a `struct`, they are `public` by default.
    - Recursion is a function calling itself; it is a programming technique, not an OOP pillar.
 
+   </details>
+
 12. **In OOP, -------is used to restrict access to certain details of an object** *[49th Special BCS nipu bhai mcq 306], [49th Special BCS (Computer Science) nipu bhai mcq 839]*  
    (a) inheritance  
    (b) Polymorphism  
@@ -5073,7 +5938,11 @@
    (d) Encapsulation
 
    answer: d — Encapsulation  
-   explanation: **Correct answer: (d) Encapsulation.** Encapsulation restricts direct access to an object's data by using access modifiers such as `private`, so outside code can reach it only through the class's methods.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Encapsulation.** Encapsulation restricts direct access to an object's data by using access modifiers such as `private`, so outside code can reach it only through the class's methods.
 
    Encapsulation puts data and methods into a class and then **limits who can touch the data**. The tools are access modifiers: `private` (only this class), `protected` (this class and subclasses), `public` (everyone). Getter and setter methods then give controlled access. "Restricting access to certain details of an object" is therefore the definition of encapsulation (data hiding).
 
@@ -5096,6 +5965,8 @@
 
    - Encapsulation = data hiding + bundling; abstraction = hiding complexity.
 
+   </details>
+
 ## Constructors & Destructors (10)
 
 1. **Which of the following is true regarding a constructor in Object Oriented Programming?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL (Software) 2023 nipu bhai mcq 297], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
@@ -5105,7 +5976,11 @@
    d) None of the above
 
    answer: b — Does not consist of any return type  
-   explanation: **Correct answer: b) Does not consist of any return type.** A constructor has no return type at all, not even `void`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) Does not consist of any return type.** A constructor has no return type at all, not even `void`.
 
    A *constructor* is a special block of code that runs automatically when an object is created with `new` (Java) or when an object is defined (C++). Its only job is to set up the new object, so it never returns a value. That is why its declaration has just the class name and parameters. If you write a return type, for example `void Test() { }`, it is no longer a constructor; Java treats it as an ordinary method that happens to share the class name.
 
@@ -5125,6 +6000,8 @@
    - C++: cannot be `virtual`, but a destructor can (and should be, in a base class).
    - If you write no constructor, the compiler adds a no-argument *default constructor*.
 
+   </details>
+
 2. **A constructor is a special type of-** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
    (a) Class  
    (b) Field  
@@ -5132,7 +6009,11 @@
    (d) Property
 
    answer: c — Method  
-   explanation: **Correct answer: (c) Method.** A constructor is described as a special kind of method (in C++, a special member function) that has the class's name and runs automatically when an object is created.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Method.** A constructor is described as a special kind of method (in C++, a special member function) that has the class's name and runs automatically when an object is created.
 
    A constructor looks like a method: it has a name, a parameter list and a body. But it is special in three ways: its name must be the same as the class name, it has no return type, and you do not call it yourself; it runs automatically when the object is made. Its job is to give the new object its starting values.
 
@@ -5154,6 +6035,8 @@
    | Inherited (Java) | no | yes |
    | Default supplied by compiler | yes, if none written | no |
 
+   </details>
+
 3. **Public class Test{} what is the prototype of the default constructor?** *[BREB 2019 nipu bhai mcq 297]*  
    (a) Test()  
    (b) Test(Void)  
@@ -5161,7 +6044,11 @@
    (d) Public Test(Void)
 
    answer: c — public Test()  
-   explanation: **Correct answer: (c) public Test().** When a class has no constructor, Java adds a no-argument default constructor that has the same access modifier as the class, so for `public class Test{}` it is `public Test()`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) public Test().** When a class has no constructor, Java adds a no-argument default constructor that has the same access modifier as the class, so for `public class Test{}` it is `public Test()`.
 
    The Java Language Specification (section 8.8.9) says the default constructor gets the same access modifier as its class. If the class has no access modifier, the constructor gets package (default) access. It takes no parameters and its body just calls the parent's no-argument constructor with `super()`.
 
@@ -5195,6 +6082,8 @@
    - Once you write any constructor (even one with parameters), the compiler stops adding the default one.
    - Default values it leaves in fields: `0` for numbers, `false` for boolean, `null` for objects.
 
+   </details>
+
 4. **Which of the following is the destructor of class Vehicle?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 297], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313], [nipu bhai mcq clouditorg exam]*  
    (a) \*Vehicle0  
    (b) \~Vehicle()  
@@ -5202,7 +6091,11 @@
    (d) \*Vehicle(int value)
 
    answer: b — \~Vehicle()  
-   explanation: **Correct answer: (b) ~Vehicle().** In C++, a destructor has the same name as the class with a tilde (`~`) in front, and it takes no parameters.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) ~Vehicle().** In C++, a destructor has the same name as the class with a tilde (`~`) in front, and it takes no parameters.
 
    A *destructor* is a special member function that runs automatically when an object is destroyed — for example when it goes out of scope or when you call `delete` on it. Its job is cleanup: freeing memory, closing files and so on. Because the compiler calls it for you, there is no way to pass it any argument, so its parameter list is always empty. It also has no return type, not even `void`.
 
@@ -5230,6 +6123,8 @@
    - Constructors can be overloaded; destructors cannot.
    - Java has no destructor; garbage collection frees memory.
 
+   </details>
+
 5. **Object being passed to a copy constructor------** *[Combined Bank Senior Officer (IT/ICT) 2019 nipu bhai mcq 298], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 315], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
    (a) Must be passed by reference  
    (b) Must be passed by value  
@@ -5237,7 +6132,11 @@
    (d) Must not be mentioned in parameter list
 
    answer: a — Must be passed by reference  
-   explanation: **Correct answer: (a) Must be passed by reference.** If the object were passed by value, the copy constructor would have to call itself to make that copy, which never ends.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Must be passed by reference.** If the object were passed by value, the copy constructor would have to call itself to make that copy, which never ends.
 
    A *copy constructor* builds a new object as a copy of an existing object of the same class. Its standard form is `ClassName(const ClassName &obj)`.
 
@@ -5257,6 +6156,8 @@
    - The compiler-made (default) copy constructor does a **shallow copy** (member-by-member; pointers share the same memory). Write your own for a **deep copy**.
    - Copy constructor vs assignment operator: the copy constructor makes a **new** object; `operator=` copies into an object that **already exists**.
 
+   </details>
+
 6. **Does constructor overloading include different return types for constructors to be overloaded?** *[Combined Bank Senior Officer (IT/ICT) 2019 nipu bhai mcq 295], [Combined Bank Senior Officer (IT/ICT) 2019 nipu bhai mcq 298], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 315], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
    (a) Yes, if return types are different, signature becomes different  
    (b) Yes, because return types can differentiate two functions  
@@ -5264,7 +6165,11 @@
    (d) No, constructors doesn't have any return type
 
    answer: d — No, constructors doesn't have any return type  
-   explanation: **Correct answer: (d) No, constructors don't have any return type.** Constructors are overloaded only by changing their parameter lists, because a constructor has no return type to change.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) No, constructors don't have any return type.** Constructors are overloaded only by changing their parameter lists, because a constructor has no return type to change.
 
    A *constructor* is a special member function that runs automatically when an object is created. It has the same name as the class and **no return type at all — not even `void`**.
 
@@ -5292,6 +6197,8 @@
    - Types of constructors in C++: default, parameterized, copy, move (C++11).
    - If you write no constructor, the compiler provides a default one.
 
+   </details>
+
 7. **Which part of a class is invoked when an object is initialized in java?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)], [Sonali & Janata Bank Ltd. Senior Officer (IT/ICT) 2018 nipu bhai mcq 316]*  
    A) constructor  
    B) fields  
@@ -5299,7 +6206,11 @@
    D) class
 
    answer: A — constructor  
-   explanation: **Correct answer: A) constructor.** In Java, the constructor is the part of a class that runs automatically when a new object is created and initialised.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) constructor.** In Java, the constructor is the part of a class that runs automatically when a new object is created and initialised.
 
    When you write `Student s = new Student("Rahim");`, the `new` keyword first reserves memory for the object, and then the **constructor** runs to give the object's fields their starting values. A constructor has the same name as the class and no return type, not even `void`.
 
@@ -5324,6 +6235,8 @@
    - `this()` calls another constructor of the same class; `super()` calls the parent's constructor and must be the first statement.
    - A `private` constructor stops outside code from creating objects (used in the Singleton pattern).
 
+   </details>
+
 8. **Object being passed to a copy constructor-** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)]*  
    A) Must be passed by reference  
    B) Must not be mentioned in parameter list  
@@ -5331,7 +6244,11 @@
    D) Must be passed by value
 
    answer: A — Must be passed by reference  
-   explanation: **Correct answer: A) Must be passed by reference.** Passing by value would make the copy constructor call itself again and again (infinite recursion).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) Must be passed by reference.** Passing by value would make the copy constructor call itself again and again (infinite recursion).
 
    A *copy constructor* builds a new object as a copy of an existing object of the same class. Its standard form is `ClassName(const ClassName &obj)`.
 
@@ -5348,6 +6265,8 @@
    - The compiler-made (default) copy constructor does a **shallow copy** (member-by-member; pointers share the same memory). Write your own for a **deep copy**.
    - Copy constructor vs assignment operator: the copy constructor makes a **new** object; `operator=` copies into an object that **already exists**.
 
+   </details>
+
 9. **Does constructor overloading include different return types for constructors to be overloaded?** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)]*  
    A) Yes, if return types are different, signature becomes different  
    B) Yes, because return types can differentiate two functions  
@@ -5355,7 +6274,11 @@
    D) No, constructors don't have any return type
 
    answer: D — No, constructors don't have any return type  
-   explanation: **Correct answer: D) No, constructors don't have any return type.** Constructors can only be overloaded by changing their parameters, because they have no return type.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) No, constructors don't have any return type.** Constructors can only be overloaded by changing their parameters, because they have no return type.
 
    A *constructor* is a special member function that runs automatically when an object is created. It has the same name as the class and **no return type at all — not even `void`**.
 
@@ -5383,6 +6306,8 @@
    - Types of constructors in C++: default, parameterized, copy, move (C++11).
    - If you write no constructor, the compiler provides a default one.
 
+   </details>
+
 10. **Which operator is used to declare the destructor in C++?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 314], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
    A) #  
    B) ~  
@@ -5390,7 +6315,11 @@
    D) $
 
    answer: B — ~  
-   explanation: **Correct answer: B) ~.** A C++ destructor is declared with the tilde symbol `~` followed by the class name, e.g. `~Car()`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) ~.** A C++ destructor is declared with the tilde symbol `~` followed by the class name, e.g. `~Car()`.
 
    The tilde tells the compiler, and the reader, that this function is the *destructor* — the special member function that runs automatically when an object is destroyed, to clean up (free memory, close files). It takes no parameters and has no return type.
 
@@ -5413,12 +6342,17 @@
    - Destructors run in the reverse order of constructors.
    - `::` is the scope resolution operator (used to define `Car::~Car()` outside the class).
 
+   </details>
+
 ## Exception Handling (8)
 
 1. **The statements that allows you to define a block of code to be tested for exceptions while it is being executed.** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)], [BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
    **Ans:** Try-catch
 
-   explanation: **Correct answer: try-catch.** The `try` statement marks a block of code to be tested for exceptions while it runs, and the `catch` statement defines what to do if an exception happens there.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: try-catch.** The `try` statement marks a block of code to be tested for exceptions while it runs, and the `catch` statement defines what to do if an exception happens there.
 
    An *exception* is an unexpected event at run time, such as dividing by zero or opening a missing file. You put the risky code inside `try`. If an exception occurs, the rest of the `try` block is skipped and control jumps to the matching `catch` block. If no exception occurs, the `catch` block is skipped.
 
@@ -5446,6 +6380,8 @@
    - One `try` can have many `catch` blocks; the more specific exception must come first.
    - A `try` must be followed by at least one `catch` or a `finally` (Java).
 
+   </details>
+
 2. **The ________ block used to execute a given set of the statement whether the exception is thrown or not.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
    a) try  
    b) tryif  
@@ -5453,7 +6389,11 @@
    d) thrown
 
    answer: c — finally  
-   explanation: **Correct answer: c) finally.** The `finally` block runs whether an exception is thrown or not, so it is used for cleanup work.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) finally.** The `finally` block runs whether an exception is thrown or not, so it is used for cleanup work.
 
    In Java, a `try` block holds risky code and `catch` handles an exception. The `finally` block comes after them and **always executes** — when no exception happens, when an exception is caught, and even when the exception is not caught. That makes it the right place to close files, database connections or network sockets.
 
@@ -5486,6 +6426,8 @@
    - C++ has **no** `finally`; it uses destructors (the RAII idea) for cleanup.
    - `final` (constant / no override / no inheritance), `finally` (block) and `finalize()` (old GC method) are three different things.
 
+   </details>
+
 3. **Java uses a keyword ________ to preface a block of code that is likely to cause an error condition and ‘throw’ an exception.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
    a) throw  
    b) catch  
@@ -5493,7 +6435,11 @@
    d) try
 
    answer: d — try  
-   explanation: **Correct answer: d) try.** Java puts code that may cause an error condition inside a `try` block.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d) try.** Java puts code that may cause an error condition inside a `try` block.
 
    When code inside `try` hits a problem, an *exception object* is thrown. Java then stops running the rest of the `try` block and looks for a matching `catch` block to handle it. So `try` is the keyword that "prefaces" (comes in front of) the risky code.
 
@@ -5524,6 +6470,8 @@
    - All exceptions come from the class `Throwable`, which has two branches: `Exception` (can be handled) and `Error` (serious, e.g. `OutOfMemoryError`).
    - **Checked** exceptions (e.g. `IOException`) are checked at compile time; **unchecked** ones (e.g. `ArithmeticException`, `NullPointerException`) are not.
 
+   </details>
+
 4. **Which of the following method(s) not included in InputStream class?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
    a) available()  
    b) reset()  
@@ -5531,7 +6479,11 @@
    d) close()
 
    answer: c — flush()  
-   explanation: **Correct answer: c) flush().** `flush()` is not a method of `InputStream`; it belongs to output classes such as `OutputStream`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) flush().** `flush()` is not a method of `InputStream`; it belongs to output classes such as `OutputStream`.
 
    `java.io.InputStream` is the abstract parent class for reading bytes. To *flush* means to push data that is waiting in a buffer out to its destination (a file, the screen, a network). An input stream only **reads** data in, so there is nothing to push out, and it has no `flush()`. `OutputStream` (and `Writer`) implement the `Flushable` interface, which declares `flush()`.
 
@@ -5550,6 +6502,8 @@
    - `InputStream`/`OutputStream` work with **bytes**; `Reader`/`Writer` work with **characters**.
    - `read()` returns `-1` at the end of the stream.
 
+   </details>
+
 5. **Why do you need to handle exceptions?** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)]*  
    A) To prevent abnormal termination of program  
    B) To encourage exception prone program  
@@ -5557,7 +6511,11 @@
    D) To save memory
 
    answer: A — To prevent abnormal termination of program  
-   explanation: **Correct answer: A) To prevent abnormal termination of program.** Handling an exception lets the program deal with a run-time error instead of crashing.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) To prevent abnormal termination of program.** Handling an exception lets the program deal with a run-time error instead of crashing.
 
    An *exception* is an error that happens while the program is running — for example dividing by zero, reading past the end of an array, or opening a file that does not exist. If nobody handles it, the runtime stops the program suddenly and prints an error message. This sudden stop is called *abnormal termination*. With exception handling (`try`/`catch`), the program catches the error, reacts to it (shows a message, uses a default value, retries) and keeps running normally.
 
@@ -5572,6 +6530,8 @@
    - Unhandled exception in Java → the default handler prints a stack trace and ends the thread; in C++ → `terminate()` is called.
    - `Error` (e.g. `StackOverflowError`) is usually not handled; `Exception` is.
 
+   </details>
+
 6. **Which alternative can replace the throw statement in c++?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 314]*  
    (a) for  
    (b) break  
@@ -5579,7 +6539,11 @@
    (d) exit
 
    answer: c — return  
-   explanation: **Correct answer: (c) return.** Instead of throwing an exception, a function can `return` an error value to its caller and let the caller decide what to do.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) return.** Instead of throwing an exception, a function can `return` an error value to its caller and let the caller decide what to do.
 
    In C++, `throw` reports an error by sending an exception object up to a `catch` block. Before exceptions existed — and still in C code — the usual way to report an error was to **return** a special value (an *error code*) from the function, such as `-1`, `false` or `nullptr`. The caller then checks that value with an `if`.
 
@@ -5605,6 +6569,8 @@
    - While searching for a handler, C++ destroys local objects automatically — this is called *stack unwinding*.
    - Any type can be thrown in C++: `int`, string, or a class object (usually derived from `std::exception`).
 
+   </details>
+
 7. **Which alternative can replace the throw statement in C++?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
    A) for  
    B) break  
@@ -5612,7 +6578,11 @@
    D) exit
 
    answer: C — return  
-   explanation: **Correct answer: C) return.** Instead of throwing an exception, a function can `return` an error value to its caller and let the caller decide what to do.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) return.** Instead of throwing an exception, a function can `return` an error value to its caller and let the caller decide what to do.
 
    In C++, `throw` reports an error by sending an exception object up to a `catch` block. Before exceptions existed — and still in C code — the usual way to report an error was to **return** a special value (an *error code*) from the function, such as `-1`, `false` or `nullptr`. The caller then checks that value with an `if`.
 
@@ -5638,6 +6608,8 @@
    - While searching for a handler, C++ destroys local objects automatically — this is called *stack unwinding*.
    - Any type can be thrown in C++: `int`, string, or a class object (usually derived from `std::exception`).
 
+   </details>
+
 8. **Why do we need to handle exceptions?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 315], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
    (a) To prevent abnormal termination of program  
    (b) To encourage exception prone program  
@@ -5645,7 +6617,11 @@
    (d) To save memory
 
    answer: a — To prevent abnormal termination of program  
-   explanation: **Correct answer: (a) To prevent abnormal termination of program.** Handling an exception lets the program deal with a run-time error instead of crashing.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) To prevent abnormal termination of program.** Handling an exception lets the program deal with a run-time error instead of crashing.
 
    An *exception* is an error that happens while the program is running — for example dividing by zero, reading past the end of an array, or opening a file that does not exist. If nobody handles it, the runtime stops the program suddenly and prints an error message. This sudden stop is called *abnormal termination*. With exception handling (`try`/`catch`), the program catches the error, reacts to it (shows a message, uses a default value, retries) and keeps running normally.
 
@@ -5659,3 +6635,5 @@
    - Benefits of exception handling: prevents abnormal termination, keeps error-handling code separate from normal code, and lets errors travel up the call stack to a caller that can handle them.
    - Unhandled exception in Java → the default handler prints a stack trace and ends the thread; in C++ → `terminate()` is called.
    - `Error` (e.g. `StackOverflowError`) is usually not handled; `Exception` is.
+
+   </details>
