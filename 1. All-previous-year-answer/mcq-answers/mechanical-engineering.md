@@ -26,7 +26,11 @@
    ঘ. উপরের সবগুলি
 
    answer: গ — \text{J/Kg-K}  
-   explanation: **Correct answer: (গ) J/kg-K.** Specific heat is heat energy per unit mass per unit rise in temperature, so its unit is joule per kilogram per kelvin.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) J/kg-K.** Specific heat is heat energy per unit mass per unit rise in temperature, so its unit is joule per kilogram per kelvin.
 
    **Specific heat** (or *specific heat capacity*, symbol $c$) is the heat needed to raise the temperature of **1 kg** of a substance by **1 K** (or 1 °C). It comes from the heat equation:
 
@@ -53,6 +57,8 @@
    - Specific heat of water ≈ 4186 J/(kg·K), or 1 cal/(g·°C) — one of the highest of common substances.
    - For gases there are two values: $C_p$ (constant pressure) and $C_v$ (constant volume); $C_p > C_v$ and $\gamma = C_p/C_v$ (about 1.4 for air).
 
+   </details>
+
 2. **একটি হিমায়ন চক্রের হিমায়ক কর্তৃক তাপ শোষিত হয়** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) কন্ডেন্সারে  
    (খ) ইভাপোরেটরে  
@@ -60,7 +66,11 @@
    (ঘ) থ্রোটল ভালবে
 
    answer: খ — ইভাপোরেটরে  
-   explanation: **Correct answer: (খ) Evaporator.** In a refrigeration cycle the refrigerant takes heat from the cold space inside the evaporator, where it boils from liquid to vapour.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Evaporator.** In a refrigeration cycle the refrigerant takes heat from the cold space inside the evaporator, where it boils from liquid to vapour.
 
    A **refrigerant** is the working fluid of a refrigerator (for example R-134a or R-600a). In the common *vapour compression* cycle it flows through four parts in a closed loop:
 
@@ -92,6 +102,8 @@
    - COP of refrigerator = refrigerating effect ÷ compressor work.
    - 1 ton of refrigeration (TR) = 3.5 kW (about 210 kJ/min).
 
+   </details>
+
 3. **এক বায়ুমন্ডলীয় চাপ সমান-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) ১৪.৭ কেজি/সে.মি  
    (খ) ১ কেজি/মি.  
@@ -99,7 +111,11 @@
    (ঘ) ১.০৩৩ কেজি/মি
 
    answer: গ — ১.০৩৩ কেজি/সে.মি  
-   explanation: **Correct answer: (গ) 1.033 kg/cm².** One standard atmosphere is about 1.033 kilogram-force per square centimetre. (The option prints "kg/cm", but the intended unit is kg/cm²; pressure always needs an area unit.)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) 1.033 kg/cm².** One standard atmosphere is about 1.033 kilogram-force per square centimetre. (The option prints "kg/cm", but the intended unit is kg/cm²; pressure always needs an area unit.)
 
    **Pressure** is force per unit area. One **standard atmosphere (atm)** is the average air pressure at sea level. It is defined as exactly **101,325 Pa**. In the older gravitational (MKS) unit, the force is in kilogram-force (kgf), where 1 kgf = 9.80665 N. So:
 
@@ -126,6 +142,8 @@
    - 1 bar = 10⁵ Pa = 100 kPa (slightly less than 1 atm).
    - Absolute pressure = gauge pressure + atmospheric pressure.
 
+   </details>
+
 4. **IC ইঞ্জিনের জ্বালানী দহন ঘটে-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) সিলিন্ডারের বাইরে  
    (খ) সিলিন্ডারের অভ্যন্তরে  
@@ -133,7 +151,11 @@
    (ঘ) উপরের কোনটি নয়।
 
    answer: খ — সিলিন্ডারের অভ্যন্তরে  
-   explanation: **Correct answer: (খ) Inside the cylinder.** In an internal combustion (IC) engine, fuel burns inside the engine cylinder itself, and the hot gases push the piston directly.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Inside the cylinder.** In an internal combustion (IC) engine, fuel burns inside the engine cylinder itself, and the hot gases push the piston directly.
 
    An **engine** turns the heat of burning fuel into mechanical work. The word *internal* tells you where the burning happens. In an IC engine (petrol or diesel), the air–fuel mixture is burned in the **combustion chamber** at the top of the cylinder. The gas pressure rises suddenly and pushes the piston down. The piston turns the crankshaft through the connecting rod. The working fluid (burning gas) and the combustion products are the same.
 
@@ -158,6 +180,8 @@
    - Diesel engine = **CI** (compression ignition), works on the **Diesel** cycle; it has no spark plug.
    - Four-stroke order: suction → compression → power → exhaust.
 
+   </details>
+
 5. **যে কোন মুহূর্তে বয়লারের পানির সঠিক লেভেল জানা যায় যে যন্ত্রের সাহায্যে সেটি হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) ওয়াটার লেভেল ইন্ডিকেটর  
    (খ) ফিড চেক ভালব  
@@ -165,7 +189,11 @@
    (ঘ) স্টপ ভালব
 
    answer: ক — ওয়াটার লেভেল ইন্ডিকেটর  
-   explanation: **Correct answer: (ক) Water level indicator.** The water level indicator (gauge glass) shows the exact water level inside a boiler at any moment.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Water level indicator.** The water level indicator (gauge glass) shows the exact water level inside a boiler at any moment.
 
    A **boiler** is a closed vessel that turns water into steam. The water level must never fall too low; if it does, the heating surfaces become dry, overheat and can burst. So every boiler carries a **water level indicator** — a strong glass tube connected to the steam space at the top and the water space at the bottom. Water stands in the tube at the same level as inside the boiler, so the operator can see it directly. Normally a boiler has **two** water level indicators for safety.
 
@@ -191,6 +219,8 @@
 
    - **Accessories** (efficiency): economiser (heats feed water), air preheater (heats air for combustion), superheater (makes steam superheated), feed pump, injector.
 
+   </details>
+
 6. **ডোমেস্টিক রেফ্রিজারেটরের কো-এফিসিয়েন্ট অফ পারফরমেন্স (COP) হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) ১.০ এর সমান  
    (খ) ১.০ কম  
@@ -198,7 +228,11 @@
    (ঘ) ক, খ, গ এর যে কোন মান
 
    answer: গ — ১.০ এর বেশি  
-   explanation: **Correct answer: (গ) Greater than 1.0.** A domestic refrigerator removes more heat from the food space than the electrical work its compressor uses, so its COP is above 1 (typically about 2 to 4).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Greater than 1.0.** A domestic refrigerator removes more heat from the food space than the electrical work its compressor uses, so its COP is above 1 (typically about 2 to 4).
 
    **Coefficient of performance (COP)** measures how well a refrigerator works:
 
@@ -221,6 +255,8 @@
    - COP falls when the gap between condenser and evaporator temperature grows.
    - 1 TR (ton of refrigeration) = 3.5 kW.
 
+   </details>
+
 7. **কোনটি নন-পজিটিভ ডিসপ্লেসমেন্ট কম্প্রেসর** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
    (ক) রেসিপ্রোকেটিং কম্প্রেসর  
    (খ) সেন্ট্রিফিউগাল কম্প্রেসর  
@@ -228,7 +264,11 @@
    (ঘ) খ ও গ উভয়টি সঠিক
 
    answer: ঘ — খ ও গ উভয়টি সঠিক  
-   explanation: **Correct answer: (ঘ) Both (খ) and (গ).** Centrifugal and axial compressors are both non-positive-displacement (dynamic) compressors.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Both (খ) and (গ).** Centrifugal and axial compressors are both non-positive-displacement (dynamic) compressors.
 
    Compressors raise the pressure of a gas, and they are of two families:
 
@@ -253,6 +293,8 @@
 
    - Surging is a problem of dynamic (centrifugal/axial) compressors at low flow.
 
+   </details>
+
 8. **থার্মোডাইনামিক্স এর প্রথম সূত্রটি কোন সমীকরণ দ্বারা প্রকাশ করা হয়।** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (ক) W = JH  
    (খ) H = JW  
@@ -260,7 +302,11 @@
    (ঘ) H = J + W
 
    answer: ক — W = JH  
-   explanation: **Correct answer: (ক) W = JH.** In its classic (Joule) form, the first law of thermodynamics says that work and heat are equivalent: the work done is proportional to the heat produced, $W = J\,H$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) W = JH.** In its classic (Joule) form, the first law of thermodynamics says that work and heat are equivalent: the work done is proportional to the heat produced, $W = J\,H$.
 
    The **first law of thermodynamics** is the law of **conservation of energy** for heat and work. James Joule showed by experiment (the paddle-wheel experiment) that a fixed amount of mechanical work always produces the same amount of heat. So:
 
@@ -286,6 +332,8 @@
 
    - A machine that creates energy from nothing is a **perpetual motion machine of the first kind (PMM-1)** — the first law says it is impossible.
 
+   </details>
+
 9. **একটি গ্যাসের রুদ্ধতাপীয় প্রসারণ কোন সূত্র দ্বারা প্রকাশ করা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
    (a) \text{PV} = \text{constant}  
    (b) \text{PV}^\gamma = \text{constant}  
@@ -293,7 +341,11 @@
    (d) \text{PV}^\circ = \text{constant}
 
    answer: b — \text{PV}^\gamma = \text{constant}  
-   explanation: **Correct answer: (b) PV^γ = constant.** In an adiabatic process of an ideal gas, pressure and volume are linked by $PV^\gamma = \text{constant}$, where $\gamma = C_p/C_v$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) PV^γ = constant.** In an adiabatic process of an ideal gas, pressure and volume are linked by $PV^\gamma = \text{constant}$, where $\gamma = C_p/C_v$.
 
    An **adiabatic process** is one in which **no heat enters or leaves** the gas ($Q = 0$). This happens when the gas is perfectly insulated or the change is so fast that heat has no time to flow. From the first law, $Q = \Delta U + W$, so with $Q = 0$ the work done by the gas comes entirely from its internal energy. That is why a gas **cools when it expands adiabatically** and heats up when compressed adiabatically (as in a diesel engine).
 
@@ -322,6 +374,8 @@
    - Other adiabatic forms: $TV^{\gamma-1} = C$ and $T^\gamma P^{1-\gamma} = C$.
    - On a P–V graph, the adiabatic curve is **steeper** than the isothermal curve.
 
+   </details>
+
 ### Off-topic / Misplaced (2)
 
 1. **'একুশ মানে মাথা নত না করা' এই প্রতিজ্ঞা কে করেছেন?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
@@ -331,7 +385,11 @@
    ঘ) সিরাজুল ইসলাম চৌধুরী
 
    answer: ক — আবুল ফজল  
-   explanation: **Correct answer: (ক) Abul Fazal.** The famous line "একুশ মানে মাথা নত না করা" ("Ekushe means never bowing the head") is a saying of the writer Abul Fazal about the spirit of the 1952 Language Movement.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Abul Fazal.** The famous line "একুশ মানে মাথা নত না করা" ("Ekushe means never bowing the head") is a saying of the writer Abul Fazal about the spirit of the 1952 Language Movement.
 
    **Abul Fazal** (1903–1983) was a Bangladeshi essayist, novelist and educationist. He was one of the leaders of the *Buddhir Mukti Andolon* ("Freedom of Intellect" movement) of the Muslim Sahitya Samaj in Dhaka, and later served as Vice-Chancellor of Chittagong University and as an adviser (education) to the government. His line about Ekushe is quoted every year on 21 February, because it sums up the idea that the Language Movement taught Bengalis not to surrender to injustice.
 
@@ -351,6 +409,8 @@
    | Novel "আরেক ফাল্গুন" | Zahir Raihan |
    | UNESCO declared 21 February International Mother Language Day | 17 November 1999 |
 
+   </details>
+
 2. **Which one is the first search engine? [ বিশ্বের প্রথম সার্চ ইঞ্জিন কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
    (a) Google  
    (b) Archie  
@@ -358,7 +418,11 @@
    (d) WAIS
 
    answer: b — Archie  
-   explanation: **Correct answer: (b) Archie.** Archie, released in 1990 by Alan Emtage at McGill University (Canada), is regarded as the first internet search engine.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Archie.** Archie, released in 1990 by Alan Emtage at McGill University (Canada), is regarded as the first internet search engine.
 
    A **search engine** is a program that collects and indexes information and lets users find it by typing keywords. Before the World Wide Web became popular, files were shared on **FTP** (File Transfer Protocol) servers. **Archie** (from the word *archive*, without the "v") regularly downloaded the file listings of public FTP sites and built a searchable index of **file names**. It did not index the text inside web pages, because the web was not in common use yet.
 
@@ -382,6 +446,8 @@
 
    - Veronica and Jughead were search tools for Gopher (names taken from the Archie comics).
 
+   </details>
+
 ## Engineering Mechanics & Strength of Materials (10)
 
 1. **Moment of Inertia এর একক হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
@@ -391,7 +457,11 @@
    (ঘ) \text{mm}^5
 
    answer: ক — \text{mm}^4  
-   explanation: **Correct answer: (ক) mm⁴.** Area moment of inertia is area multiplied by distance squared, so its unit is length to the fourth power (mm⁴ or m⁴).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) mm⁴.** Area moment of inertia is area multiplied by distance squared, so its unit is length to the fourth power (mm⁴ or m⁴).
 
    In strength of materials, **moment of inertia** usually means the **second moment of area** ($I$). It tells how the area of a cross-section is spread around an axis, and so how strongly a beam resists bending. It is defined as:
 
@@ -421,6 +491,8 @@
 
    - Rectangle: $I = bd^3/12$; solid circle: $I = \pi D^4/64$.
 
+   </details>
+
 2. **শিয়ার পীড়ন ও শিয়ার বিকৃতি এর অনুপাত হলো–** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) পয়সনের অনুপাত  
    (খ) বাল্ক মডুলাস  
@@ -428,7 +500,11 @@
    (ঘ) মডুলাস অফ ইলাস্টিসিটি
 
    answer: গ — মডুলাস অফ রিজিডিটি  
-   explanation: **Correct answer: (গ) Modulus of rigidity.** Shear stress divided by shear strain, within the elastic limit, is the modulus of rigidity (also called shear modulus, symbol G or C).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Modulus of rigidity.** Shear stress divided by shear strain, within the elastic limit, is the modulus of rigidity (also called shear modulus, symbol G or C).
 
    When forces act **parallel** to a surface, they try to make one layer slide over another. The force per unit area is **shear stress** ($\tau$). The resulting change in the right angle of the element (in radians) is **shear strain** ($\gamma$). Within the elastic limit, Hooke's law says these are proportional:
 
@@ -454,6 +530,8 @@
    - Relations: $E = 2G(1+\mu)$, $E = 3K(1-2\mu)$, $E = \dfrac{9KG}{3K+G}$.
    - Poisson's ratio for most metals is 0.25–0.33; its maximum possible value is 0.5.
 
+   </details>
+
 3. **Degree of freedom কতটি?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) ৯টি  
    (খ) ১২টি  
@@ -461,7 +539,11 @@
    (ঘ) ১৮টি
 
    answer: none of the printed options is correct — see the explanation  
-   explanation: **No answer can be confirmed.** The question asks "how many degrees of freedom?" but does not say *of what* — the figure or system it refers to is missing from the paper. Without it, none of the options (9, 12, 11, 18) can be checked, so the answer is left blank.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **No answer can be confirmed.** The question asks "how many degrees of freedom?" but does not say *of what* — the figure or system it refers to is missing from the paper. Without it, none of the options (9, 12, 11, 18) can be checked, so the answer is left blank.
 
    **Degree of freedom (DOF)** is the number of independent values (coordinates) needed to fix the position of a body or a mechanism completely. The answer always depends on the system:
 
@@ -488,6 +570,8 @@
    - For a spatial mechanism: $F = 6(n-1) - 5j_1 - 4j_2 - 3j_3 - 2j_4 - j_5$.
    - A spherical (ball) joint has 3 DOF; a revolute (hinge) joint and a prismatic (sliding) joint have 1 each.
 
+   </details>
+
 4. **Lami's Theorem কি ধরনের বলের ক্ষেত্রে প্রযোজ্য?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) সমতলীয় বল  
    (খ) সমবিন্দু বল  
@@ -495,7 +579,11 @@
    (ঘ) লম্বিক বল
 
    answer: গ — সমতলীয় সমবিন্দু বল  
-   explanation: **Correct answer: (গ) Coplanar concurrent forces.** Lami's theorem applies to **three** forces that lie in one plane (coplanar), meet at one point (concurrent) and keep that point in equilibrium.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Coplanar concurrent forces.** Lami's theorem applies to **three** forces that lie in one plane (coplanar), meet at one point (concurrent) and keep that point in equilibrium.
 
    **Coplanar** means all forces act in the same plane. **Concurrent** means their lines of action pass through one common point. If exactly three such forces hold a body at rest, **Lami's theorem** says each force is proportional to the **sine of the angle between the other two forces**:
 
@@ -522,6 +610,8 @@
    - Triangle law of forces: three forces in equilibrium can be drawn as the sides of a closed triangle taken in order.
    - Polygon law: more than three forces in equilibrium form a closed polygon.
 
+   </details>
+
 5. **রেডিয়াস অফ জাইরেশন (k) হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) \sqrt{\frac{A}{I}}  
    (খ) \sqrt{\frac{I}{A}}  
@@ -529,7 +619,11 @@
    (ঘ) \sqrt{\frac{I}{AI}}
 
    answer: খ — \sqrt{\frac{I}{A}}  
-   explanation: **Correct answer: (খ) √(I/A).** The radius of gyration is defined by $I = A\,k^2$, so $k = \sqrt{I/A}$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) √(I/A).** The radius of gyration is defined by $I = A\,k^2$, so $k = \sqrt{I/A}$.
 
    The **radius of gyration** ($k$) is the distance from an axis at which the **whole area** of a section could be imagined to be concentrated without changing its moment of inertia. In other words, if you squeezed all of the area $A$ into a thin strip at distance $k$ from the axis, the moment of inertia would still be $I$:
 
@@ -554,6 +648,8 @@
    - Slenderness ratio = effective length ÷ least radius of gyration ($L_e/k_{min}$).
    - For a mass: $I = M k^2$ (mass moment of inertia).
 
+   </details>
+
 6. **D ব্যাস বিশিষ্ট একটি সলিড শ্যাফটের সেকশন মডুলাস হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
    (ক) \frac{\pi D^3}{64}  
    (খ) \frac{\pi D^3}{32}  
@@ -561,7 +657,11 @@
    (ঘ) \frac{\pi D^3}{64}
 
    answer: খ — \frac{\pi D^3}{32}  
-   explanation: **Correct answer: (খ) πD³/32.** The section modulus of a solid circular section is $Z = I/y_{max} = \dfrac{\pi D^4/64}{D/2} = \dfrac{\pi D^3}{32}$.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) πD³/32.** The section modulus of a solid circular section is $Z = I/y_{max} = \dfrac{\pi D^4/64}{D/2} = \dfrac{\pi D^3}{32}$.
 
    **Section modulus** ($Z$) tells how strong a cross-section is in **bending**. It is the moment of inertia about the neutral axis divided by the distance from the neutral axis to the farthest fibre:
 
@@ -592,6 +692,8 @@
    - Polar moment of inertia of solid shaft $J = \pi D^4/32$; torque $T = \dfrac{\pi}{16}\tau D^3$.
    - Bending moment $M = \dfrac{\pi}{32}\sigma D^3$.
 
+   </details>
+
 7. **কিসের ভিত্তিতে শ্যাফট ডিজাইন করা হয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
    (ক) স্ট্রেন্থ  
    (খ) রিজিডিটি  
@@ -599,7 +701,11 @@
    (ঘ) ক, খ, গ এর কোনটি নয়
 
    answer: গ — স্ট্রেন্থ ও রিজিডিটি  
-   explanation: **Correct answer: (গ) Strength and rigidity.** A shaft is designed so that it does not fail under the load (strength) and does not twist or bend too much (rigidity).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Strength and rigidity.** A shaft is designed so that it does not fail under the load (strength) and does not twist or bend too much (rigidity).
 
    A **shaft** is a rotating machine part that carries power from one place to another, for example from a motor to a pump. It is loaded by **torque** (twisting), and often also by **bending** from pulleys and gears.
 
@@ -621,6 +727,8 @@
    - Combined bending and torsion: equivalent torque $T_e = \sqrt{M^2 + T^2}$, equivalent bending moment $M_e = \tfrac{1}{2}(M + \sqrt{M^2 + T^2})$.
    - Common shaft material: mild steel / plain carbon steel.
 
+   </details>
+
 8. **প্রধান তলে শিয়ার স্ট্রেস হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
    (ক) সর্বোচ্চ  
    (খ) সর্বনিম্ন  
@@ -628,7 +736,11 @@
    (ঘ) শূন্য
 
    answer: ঘ — শূন্য  
-   explanation: **Correct answer: (ঘ) Zero.** Principal planes are, by definition, the planes on which shear stress is zero; only normal stress (the principal stress) acts on them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Zero.** Principal planes are, by definition, the planes on which shear stress is zero; only normal stress (the principal stress) acts on them.
 
    At any point in a loaded body, the stress depends on the direction of the plane you look at. As you rotate the plane, the normal stress changes. There are always planes where the normal stress reaches its **maximum** and **minimum** values. These planes are called **principal planes**, and the normal stresses on them are the **principal stresses** ($\sigma_1$, $\sigma_2$). On these planes the **shear stress is exactly zero**.
 
@@ -650,6 +762,8 @@
    - Maximum shear stress $\tau_{max} = \dfrac{\sigma_1 - \sigma_2}{2}$ = radius of Mohr's circle; its plane is at 45° to the principal planes.
    - On planes of maximum shear the normal stress is **not** zero; it equals $(\sigma_1 + \sigma_2)/2$.
 
+   </details>
+
 9. **একটি বস্তুর দূরত্ব পরিবর্তন হারকে বলা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
    (ক) ত্বরণ  
    (খ) বেগ  
@@ -657,7 +771,11 @@
    (ঘ) কোনটি নয়
 
    answer: খ — বেগ  
-   explanation: **Correct answer: (খ) Velocity.** The rate of change of position (displacement) of a body with time is its velocity. (Strictly, the rate of change of *distance* is *speed*, but speed is not among the options, so the question means velocity.)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Velocity.** The rate of change of position (displacement) of a body with time is its velocity. (Strictly, the rate of change of *distance* is *speed*, but speed is not among the options, so the question means velocity.)
 
    Two words are often confused:
 
@@ -689,6 +807,8 @@
    - Equations of motion: $v = u + at$, $s = ut + \tfrac{1}{2}at^2$, $v^2 = u^2 + 2as$.
    - Slope of a displacement–time graph = velocity; slope of a velocity–time graph = acceleration; area under a v–t graph = displacement.
 
+   </details>
+
 10. **একটি সেকশনের যখন শেয়ার ফোর্স শূন্য তখন বেন্ডিং মোমেন্ট।** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (ক) শূন্য  
    (খ) সর্বোচ্চ  
@@ -696,7 +816,11 @@
    (ঘ) সর্বনিম্ন অথবা সর্বোচ্চ
 
    answer: ঘ — সর্বনিম্ন অথবা সর্বোচ্চ  
-   explanation: **Correct answer: (ঘ) Minimum or maximum.** Where the shear force is zero (or changes sign), the bending moment has a maximum or a minimum value.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) Minimum or maximum.** Where the shear force is zero (or changes sign), the bending moment has a maximum or a minimum value.
 
    **Shear force (SF)** at a section of a beam is the total vertical force on one side of the section. **Bending moment (BM)** is the total moment of those forces about the section. The two are related by:
 
@@ -721,6 +845,8 @@
    - Cantilever, end point load W: max BM = $WL$ at the fixed end; with UDL: $wL^2/2$.
    - Under a UDL, SFD is linear and BMD is parabolic; under point loads only, SFD is stepped and BMD is straight lines.
 
+   </details>
+
 ## Engineering Materials & Manufacturing (7)
 
 1. **গিয়ার তৈরিতে সাধারণত ব্যবহৃত হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
@@ -730,7 +856,11 @@
    (ঘ) Wrought Iron
 
    answer: খ — Steel  
-   explanation: **Correct answer: (খ) Steel.** Most power-transmitting gears are made of steel because it is strong, tough, wears well and can be surface-hardened.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Steel.** Most power-transmitting gears are made of steel because it is strong, tough, wears well and can be surface-hardened.
 
    A **gear** transmits power through teeth that press against each other. Each tooth suffers two kinds of stress: **bending stress** at its root, and high **contact stress** on its face, which causes wear and pitting. A gear material therefore needs high strength, good toughness (to take shocks) and a hard surface. **Steel** — plain carbon steel or alloy steel — gives all of these. Its tooth surfaces can be made very hard by case hardening, carburising or induction hardening, while the core stays tough.
 
@@ -752,6 +882,8 @@
    - Lewis equation is used for **bending strength** of gear teeth; Buckingham's equation for **dynamic load** and **wear**.
    - In a gear pair, the **pinion** (smaller gear) is usually made of a harder/stronger material, because its teeth engage more often.
 
+   </details>
+
 2. **ধাতুর যে ধর্মের কারনে পিটিয়ে পাত (sheet) এ পরিণত করা যায় তা হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) Ductility  
    (খ) Brittleness  
@@ -759,7 +891,11 @@
    (ঘ) Toughness
 
    answer: গ — Malleability  
-   explanation: **Correct answer: (গ) Malleability.** Malleability is the property of a metal that lets it be hammered or rolled into thin sheets without cracking.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Malleability.** Malleability is the property of a metal that lets it be hammered or rolled into thin sheets without cracking.
 
    When you beat a metal with a hammer or pass it between rollers, it is squeezed — it is under **compressive** stress. A **malleable** metal spreads out under this squeezing into a thin sheet instead of breaking. Gold is the most malleable metal; it can be beaten into leaf only a few hundred atoms thick. Aluminium foil is another everyday example.
 
@@ -783,6 +919,8 @@
 
    - Lead is very malleable but has poor ductility; malleability and ductility are not the same.
 
+   </details>
+
 3. **Cast Iron তৈরিতে ব্যবহৃত ফার্নেস হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
    (ক) Blast furnace  
    (খ) Cupola furnace  
@@ -790,7 +928,11 @@
    (ঘ) Bessemer Converter
 
    answer: খ — Cupola furnace  
-   explanation: **Correct answer: (খ) Cupola furnace.** The cupola is the furnace used in foundries to melt pig iron and scrap to produce cast iron for castings.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Cupola furnace.** The cupola is the furnace used in foundries to melt pig iron and scrap to produce cast iron for castings.
 
    A **cupola** is a tall, vertical, cylindrical steel shell lined with fire bricks. It is charged from the top through a **charging door** with alternate layers of **coke** (fuel), **pig iron and scrap** (metal) and **limestone** (flux). Air is blown in near the bottom through openings called **tuyeres**. The coke burns, the iron melts and trickles down, and molten cast iron is tapped from the **iron spout** at the bottom. Slag (impurities joined with the limestone flux) floats on top of the iron and leaves through the **slag spout**. Cupolas are cheap to build and run continuously, so they produce a large share of the world's cast iron castings.
 
@@ -816,6 +958,8 @@
 
    - Charge of a cupola: coke + pig iron/scrap + limestone (flux).
 
+   </details>
+
 4. **Investment casting ব্যবহৃত হয় কোন Pattern?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
    (ক) Wax Pattern  
    (খ) Wooden Pattern  
@@ -823,7 +967,11 @@
    (ঘ) Lead Pattern
 
    answer: ক — Wax Pattern  
-   explanation: **Correct answer: (ক) Wax pattern.** Investment casting, also called the *lost-wax process*, uses a pattern made of wax that is melted out before the metal is poured.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Wax pattern.** Investment casting, also called the *lost-wax process*, uses a pattern made of wax that is melted out before the metal is poured.
 
    A **pattern** is a replica of the part, used to make the mould cavity. In **investment casting**:
 
@@ -853,6 +1001,8 @@
 
    - Other pattern materials for expendable patterns: mercury (Mercast process), plaster.
 
+   </details>
+
 5. **Rubber এর অপর নাম-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
    (ক) Plastomer  
    (খ) Elastomer  
@@ -860,7 +1010,11 @@
    (ঘ) Soft Plastic
 
    answer: খ — Elastomer  
-   explanation: **Correct answer: (খ) Elastomer.** Rubber is called an elastomer: a polymer that can be stretched to several times its length and springs back to its original shape when released.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Elastomer.** Rubber is called an elastomer: a polymer that can be stretched to several times its length and springs back to its original shape when released.
 
    A **polymer** is a material made of very long chain molecules. In an **elastomer**, the chains are coiled and lightly **cross-linked** (tied to each other at a few points). When you pull it, the coils straighten; when you let go, the cross-links pull the chains back. That is why rubber can stretch hundreds of percent and still recover. Natural rubber is **vulcanised** — heated with sulphur — to create these cross-links and make it stronger and less sticky. The word *elastomer* comes from *elastic polymer*.
 
@@ -881,6 +1035,8 @@
    - Vulcanisation (Charles Goodyear) = heating rubber with sulphur.
    - Natural rubber is a polymer of **isoprene**; neoprene is a polymer of chloroprene.
 
+   </details>
+
 6. **কোন ধাতুর Ductility সর্বোচ্চ?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (ক) Mild steel  
    (খ) Copper  
@@ -888,7 +1044,11 @@
    (ঘ) Aluminum
 
    answer: খ — Copper  
-   explanation: **Correct answer: (খ) Copper.** Among these four, copper can be stretched the most before breaking, so it has the highest ductility.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Copper.** Among these four, copper can be stretched the most before breaking, so it has the highest ductility.
 
    **Ductility** is the ability of a material to undergo large permanent (plastic) deformation under **tension** before it fractures — for example, being drawn into a thin wire. It is measured in a tensile test by **percentage elongation** or **percentage reduction in area**: the larger the value, the more ductile the metal.
 
@@ -916,6 +1076,8 @@
    - Ductile materials fail with a **cup-and-cone** fracture; brittle materials (cast iron) fail with a flat fracture.
    - A material with less than about 5 % elongation is usually called brittle.
 
+   </details>
+
 7. **কোনটি Mechanical Property?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (ক) Density  
    (খ) Thermal conductivity  
@@ -923,7 +1085,11 @@
    (ঘ) Porosity
 
    answer: গ — Hardness  
-   explanation: **Correct answer: (গ) Hardness.** Hardness is a mechanical property because it describes how a material behaves under an applied force — its resistance to indentation, scratching and wear.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Hardness.** Hardness is a mechanical property because it describes how a material behaves under an applied force — its resistance to indentation, scratching and wear.
 
    **Mechanical properties** show how a material reacts when a **load (force)** is applied: whether it stretches, bends, dents or breaks. They are found by mechanical tests such as the tensile, hardness and impact tests. **Hardness** is tested by pressing a hard indenter into the surface with a known load and measuring the dent: Brinell (steel ball), Vickers (diamond pyramid) and Rockwell tests.
 
@@ -948,6 +1114,8 @@
    - Hardness tests: Brinell (BHN), Vickers (VHN, diamond pyramid), Rockwell (B and C scales), Mohs scale (scratch; diamond = 10).
    - **Fatigue** = failure under repeated (cyclic) loading; **creep** = slow deformation under constant load at high temperature.
 
+   </details>
+
 ## Machining & Workshop Practice (6)
 
 1. **ড্রিলিং মেশিন কর্তৃক কোন অপারেশন সম্পন্ন করা হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
@@ -957,7 +1125,11 @@
    (ঘ) সবকটি
 
    answer: ঘ — সবকটি  
-   explanation: **Correct answer: (ঘ) All of these.** Besides drilling, a drilling machine can do spot facing, reaming, boring and several other hole-making operations by changing the tool.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ঘ) All of these.** Besides drilling, a drilling machine can do spot facing, reaming, boring and several other hole-making operations by changing the tool.
 
    A **drilling machine** (drill press) rotates a cutting tool held in a vertical spindle and feeds it down into the job. Drilling makes a hole, but the same machine finishes and shapes holes too:
 
@@ -987,6 +1159,8 @@
    - A reamer is held loosely in a floating holder so it follows the drilled hole.
    - Radial drilling machine — used for large, heavy jobs; the drill head moves along a radial arm.
 
+   </details>
+
 2. **টুল ম্যাটেরিয়াল হিসেবে ব্যবহৃত হয়-** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) টুল স্টিল  
    (খ) কার্বন স্টিল  
@@ -994,7 +1168,11 @@
    (ঘ) ডায়মন্ড স্টিল
 
    answer: ক — টুল স্টিল  
-   explanation: **Correct answer: (ক) Tool steel.** Tool steel is the steel made specially for cutting tools: it is hard, wear-resistant and keeps its edge under the heat of cutting.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Tool steel.** Tool steel is the steel made specially for cutting tools: it is hard, wear-resistant and keeps its edge under the heat of cutting.
 
    A **cutting tool** must be much **harder** than the work it cuts, **tough** enough not to chip, and must keep its hardness at high temperature (*hot hardness* or *red hardness*). **Tool steels** are high-carbon steels (about 0.6–1.5 % C), often alloyed with tungsten, chromium, vanadium, molybdenum or cobalt, and hardened by heat treatment. The most famous tool steel for cutting is **high-speed steel (HSS)**, for example 18-4-1 HSS (18 % tungsten, 4 % chromium, 1 % vanadium). Drills, taps, reamers and milling cutters are commonly made of HSS.
 
@@ -1016,6 +1194,8 @@
    | Cubic boron nitride (CBN) | very high | For hardened steel |
    | Diamond | hardest | Not for steel (reacts with iron) |
 
+   </details>
+
 3. **Screw thread Gi Major Dia. I Minor dia. এর পার্থক্য-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
    (ক) Depth of thread  
    (খ) Depth of teeth  
@@ -1023,7 +1203,11 @@
    (ঘ) Whole depth
 
    answer: ক — Depth of thread  
-   explanation: **Correct answer: (ক) Depth of thread.** The gap between the major diameter and the minor diameter of a screw thread comes from the *depth of thread*. To be exact, Major dia − Minor dia = 2 × depth of thread, because the thread depth is lost on both sides of the axis.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Depth of thread.** The gap between the major diameter and the minor diameter of a screw thread comes from the *depth of thread*. To be exact, Major dia − Minor dia = 2 × depth of thread, because the thread depth is lost on both sides of the axis.
 
    A screw thread is a helical ridge cut on a cylinder. A few words describe it:
 
@@ -1053,6 +1237,8 @@
    | Pitch | Axial distance between two neighbouring crests |
    | Lead | Axial advance in one full turn = pitch × number of starts |
 
+   </details>
+
 4. **Planer Machine এ কার্যবস্তু-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (ক) স্থির থাকে  
    (খ) চলমান থাকে  
@@ -1060,7 +1246,11 @@
    (ঘ) Tool চলমান থাকে
 
    answer: খ — চলমান থাকে  
-   explanation: **Correct answer: (খ) the workpiece moves.** On a planer machine, the work is clamped on a long table that moves back and forth under a fixed cutting tool.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) the workpiece moves.** On a planer machine, the work is clamped on a long table that moves back and forth under a fixed cutting tool.
 
    A *planer* is a machine tool that makes flat surfaces on large and heavy jobs. The job is bolted to a big table. The table makes a straight *reciprocating* motion, which means it goes forward (cutting stroke) and comes back (return stroke). The single-point tool stays in one place during the stroke. After each stroke the tool is moved a little sideways; this small step is called the *feed*.
 
@@ -1082,6 +1272,8 @@
    | Tools used at once | Usually one | Several can be used |
    | Quick-return mechanism | Crank and slotted link (common) | Reversing drive of the table |
 
+   </details>
+
 5. **নাট ও বোল্ট কর্তৃক গঠিত জোড়া হলো-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (ক) টার্নিং জোড়া  
    (খ) রোলিং জোড়া  
@@ -1089,7 +1281,11 @@
    (ঘ) স্ফেরিক্যাল জোড়া
 
    answer: গ — স্ক্রু জোড়া  
-   explanation: **Correct answer: (গ) screw pair.** When a nut turns on a bolt, it rotates and moves along the axis at the same time, and that combined motion defines a screw pair.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) screw pair.** When a nut turns on a bolt, it rotates and moves along the axis at the same time, and that combined motion defines a screw pair.
 
    A *kinematic pair* is two machine parts (links) joined so that their relative motion is fixed and known. Pairs are named by the kind of motion they allow. In a *screw pair* (also called a helical pair), matching threads are cut on both parts. So the two parts can only turn and slide together, in a fixed ratio. For every full turn, the nut moves one lead along the bolt. That is why a screw pair has only one degree of freedom, even though two motions happen.
 
@@ -1114,6 +1310,8 @@
    - Lower pair = surface contact (sliding, turning, screw, spherical).
    - Higher pair = point or line contact (cam and follower, gear teeth).
 
+   </details>
+
 6. **Dead centre কোন মেশিনে থাকে?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
    (a) Lathe  
    (b) Shaper  
@@ -1121,7 +1319,11 @@
    (d) Drill
 
    answer: a — Lathe  
-   explanation: **Correct answer: (a) Lathe.** A dead centre is a pointed support fitted in the tailstock of a lathe. It holds the free end of a long job and does not turn with it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Lathe.** A dead centre is a pointed support fitted in the tailstock of a lathe. It holds the free end of a long job and does not turn with it.
 
    A *lathe* is a machine that rotates the work and cuts it with a fixed tool. Long work is often held "between centres". The *live centre* sits in the headstock spindle and turns with the work. The *dead centre* sits in the *tailstock*, the movable unit at the right end of the bed, and it stays still. The work spins against its cone point. Both centres have a 60° point.
 
@@ -1147,6 +1349,8 @@
    - Dead centre = does not turn (tailstock side).
    - Setting over the tailstock is one method of taper turning.
 
+   </details>
+
 ## Industrial & Production Engineering (3)
 
 1. **Motion study chart I Therbligs symbol হল-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
@@ -1156,7 +1360,11 @@
    (ঘ) ১৫টি
 
    answer: গ — ১৮টি  
-   explanation: **Correct answer: (গ) 18.** The standard list of therbligs used in motion study has 18 basic hand motions.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) 18.** The standard list of therbligs used in motion study has 18 basic hand motions.
 
    *Motion study* means watching how a worker moves while doing a task, then removing wasteful motions. Frank and Lillian Gilbreth broke every manual task into very small basic motions. They called these motions *therbligs* (their surname spelt nearly backwards). Each therblig has a short name, a symbol and a colour, so an analyst can draw a *SIMO chart* (simultaneous motion chart) for the left and right hands.
 
@@ -1176,6 +1384,8 @@
    - Motion study → Gilbreths. Time study → F. W. Taylor (father of scientific management).
    - SIMO chart and micromotion study use therbligs and film.
 
+   </details>
+
 2. **Product life cycle এর পর্যায় কতটি?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
    (ক) ৫টি  
    (খ) ৪টি  
@@ -1183,7 +1393,11 @@
    (ঘ) ২টি
 
    answer: খ — ৪টি  
-   explanation: **Correct answer: (খ) 4.** The standard product life cycle (PLC) has four stages: introduction, growth, maturity and decline.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) 4.** The standard product life cycle (PLC) has four stages: introduction, growth, maturity and decline.
 
    The *product life cycle* describes how the sales and profit of a product change from the day it enters the market until it is withdrawn.
 
@@ -1211,6 +1425,8 @@
    - The PLC curve is S-shaped, then turns down.
    - Maturity is usually the longest stage.
 
+   </details>
+
 3. **উৎপাদন এর ক্ষেত্রে কোন নির্দিষ্ট সময়ে Output/Input এর অনুপাতকে বলে-** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
    (ক) Productivity  
    (খ) Efficiency  
@@ -1218,7 +1434,11 @@
    (ঘ) Effectiveness
 
    answer: ক — Productivity  
-   explanation: **Correct answer: (ক) Productivity.** Productivity is the ratio of output to input over a given period of time.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Productivity.** Productivity is the ratio of output to input over a given period of time.
 
    $$\text{Productivity} = \frac{\text{Output}}{\text{Input}}$$
 
@@ -1244,6 +1464,8 @@
    - Efficiency = doing things right; effectiveness = doing the right things.
    - Higher productivity means lower cost per unit.
 
+   </details>
+
 ## Engineering Drawing (1)
 
 1. **কোন Technical drawing এর ক্ষেত্রে অঙ্কিত দৈর্ঘ্য ও বস্তুর প্রকৃত দৈর্ঘ্যের অনুপাতকে বলে-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
@@ -1253,7 +1475,11 @@
    (ঘ) Distance fraction
 
    answer: ক — Representative fraction  
-   explanation: **Correct answer: (ক) Representative fraction.** The ratio of a length on the drawing to the real length of the object is called the representative fraction (R.F.).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Representative fraction.** The ratio of a length on the drawing to the real length of the object is called the representative fraction (R.F.).
 
    $$\text{R.F.} = \frac{\text{Length on drawing}}{\text{Actual length of object}}$$
 
@@ -1282,6 +1508,8 @@
    - Length of scale = R.F. × maximum length to be measured.
    - Recommended scales (BIS/ISO): reducing 1:2, 1:5, 1:10 …; enlarging 2:1, 5:1, 10:1.
 
+   </details>
+
 ## Fluid Mechanics (1)
 
 1. **স্থির তরলের ক্ষেত্রে শেয়ার পীড়ন হল:** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
@@ -1291,7 +1519,11 @@
    (ঘ) কোনটি নয়।
 
    answer: খ — শূন্য  
-   explanation: **Correct answer: (খ) zero.** A fluid at rest has no shear stress, because shear stress in a fluid appears only when its layers move relative to each other.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) zero.** A fluid at rest has no shear stress, because shear stress in a fluid appears only when its layers move relative to each other.
 
    *Shear stress* is a force per unit area that acts along a surface, trying to slide one layer over the next. In a fluid, Newton's law of viscosity says
 
@@ -1313,3 +1545,5 @@
    - Newtonian fluid: $\tau$ proportional to $du/dy$ (water, air).
    - Non-Newtonian fluid: $\tau$ not proportional to $du/dy$ (blood, paint, toothpaste).
    - Unit of dynamic viscosity: Pa·s (N·s/m²); 1 poise = 0.1 Pa·s.
+
+   </details>
