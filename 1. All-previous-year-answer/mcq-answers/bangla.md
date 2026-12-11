@@ -1,16 +1,16 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 398 questions
+**Table of Contents** — 9 subtopics · 389 questions
 
-- [বাংলা ব্যাকরণ (199)](#বাংলা-ব্যাকরণ-199)
-  - [শব্দ গঠন, শ্রেণি ও উৎস (Word Formation, Classification & Origin) (47)](#শব্দ-গঠন-শ্রেণি-ও-উৎস-word-formation-classification--origin-47)
+- [বাংলা ব্যাকরণ (193)](#বাংলা-ব্যাকরণ-193)
+  - [শব্দ গঠন, শ্রেণি ও উৎস (Word Formation, Classification & Origin) (46)](#শব্দ-গঠন-শ্রেণি-ও-উৎস-word-formation-classification--origin-46)
   - [শব্দার্থ, সমার্থক ও বিপরীত শব্দ (Word Meaning, Synonyms & Antonyms) (36)](#শব্দার্থ-সমার্থক-ও-বিপরীত-শব্দ-word-meaning-synonyms--antonyms-36)
   - [ধ্বনিতত্ত্ব ও ভাষার মৌলিক উপাদান (Phonetics & Language Fundamentals) (31)](#ধ্বনিতত্ত্ব-ও-ভাষার-মৌলিক-উপাদান-phonetics--language-fundamentals-31)
-  - [বাক্য ও বাক্যতত্ত্ব (Sentence Structure & Syntax) (25)](#বাক্য-ও-বাক্যতত্ত্ব-sentence-structure--syntax-25)
+  - [বাক্য ও বাক্যতত্ত্ব (Sentence Structure & Syntax) (20)](#বাক্য-ও-বাক্যতত্ত্ব-sentence-structure--syntax-20)
   - [বানান ও শুদ্ধিকরণ (17)](#বানান-ও-শুদ্ধিকরণ-17)
   - [সমাস (17)](#সমাস-17)
   - [সন্ধি ও বিচ্ছেদ (14)](#সন্ধি-ও-বিচ্ছেদ-14)
   - [কারক ও বিভক্তি (12)](#কারক-ও-বিভক্তি-12)
-- [বাংলা সাহিত্য (144)](#বাংলা-সাহিত্য-144)
+- [বাংলা সাহিত্য (141)](#বাংলা-সাহিত্য-141)
 - [বাগধারা ও প্রবাদ (22)](#বাগধারা-ও-প্রবাদ-22)
 - [এক কথায় প্রকাশ (12)](#এক-কথায়-প্রকাশ-12)
 - [বাংলা ভাষা বিষয়ক তথ্য (6)](#বাংলা-ভাষা-বিষয়ক-তথ্য-6)
@@ -23,9 +23,9 @@
 
 ---
 
-## বাংলা ব্যাকরণ (199)
+## বাংলা ব্যাকরণ (193)
 
-### শব্দ গঠন, শ্রেণি ও উৎস (Word Formation, Classification & Origin) (47)
+### শব্দ গঠন, শ্রেণি ও উৎস (Word Formation, Classification & Origin) (46)
 
 1. **নিচের কোনটি মূল ভাষার অনুসরণে বহুবচন?** *[BPDB Assistant Engineer CSE 09-10-2026]*  
    ক. সাহেবান  
@@ -155,7 +155,7 @@
 
    </details>
 
-5. **'আবাদ' শব্দটি কোন ধরনের শব্দ?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
+5. **'আবাদ' শব্দটি কোন ধরনের শব্দ?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*  
    (a) দেশী  
    (b) বিদেশী  
    (c) তৎসম  
@@ -182,43 +182,7 @@
 
    </details>
 
-6. **'আবাদ' শব্দটি কোন ধরনের শব্দ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*  
-   (a) দেশী  
-   (b) বিদেশী  
-   (c) তৎসম  
-   (d) তদ্ভব
-
-   answer: b — বিদেশী  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) বিদেশী (foreign word).** The word "আবাদ" (cultivation, settled land) comes from Persian (ফারসি), so it is a foreign word in Bangla.
-
-   Bangla words are grouped by where they came from:
-   - **তৎসম** – taken unchanged from Sanskrit (e.g., "চন্দ্র", "সূর্য").
-   - **তদ্ভব** – came from Sanskrit through Prakrit and changed shape (e.g., "হাত" from "হস্ত").
-   - **দেশী** – words of the original local peoples of Bengal (e.g., "কুলা", "ঢেঁকি").
-   - **বিদেশী** – borrowed from foreign languages such as Persian, Arabic, English or Portuguese.
-
-   Dictionaries trace "আবাদ" to the Persian *ābād*, meaning "populated, cultivated, prosperous". Since Persian is a foreign language, "আবাদ" is a বিদেশী শব্দ. The common word "চাষাবাদ" also contains it.
-
-   **Why the other options are wrong**
-   - **দেশী** – it is not from the local tribal languages.
-   - **তৎসম** – it is not a Sanskrit word.
-   - **তদ্ভব** – it did not come from Sanskrit through Prakrit.
-
-   **Remember for the exam**
-
-   | Origin | Example words |
-   |---|---|
-   | Persian (ফারসি) | আবাদ, খোদা, নামাজ, রোজা, দোকান, কারখানা |
-   | Arabic (আরবি) | আদালত, কলম, কিতাব, হাকিম |
-   | Portuguese (পর্তুগিজ) | আলমারি, চাবি, পাউরুটি, বালতি |
-
-   </details>
-
-7. **অর্থ অনুসারে শব্দ কত প্রকার?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
+6. **অর্থ অনুসারে শব্দ কত প্রকার?** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 447]]*  
    ক) ২  
    খ) ৪  
    গ) ৩  
@@ -248,7 +212,7 @@
 
    </details>
 
-8. **"কিন্ডারগার্টেন" কোন ভাষার শব্দ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+7. **"কিন্ডারগার্টেন" কোন ভাষার শব্দ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
    ক. জার্মান  
    খ. আরবি  
    গ. ফারসি  
@@ -282,7 +246,7 @@
 
    </details>
 
-9. **নিচের কোনটি রূঢ়ি শব্দ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
+8. **নিচের কোনটি রূঢ়ি শব্দ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
    ক. জলদ  
    খ. প্রবীণ  
    গ. সুহৃদ  
@@ -312,7 +276,7 @@
 
    </details>
 
-10. **'কিন্ডারগার্টেন' কোন ভাষার শব্দ?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
+9. **'কিন্ডারগার্টেন' কোন ভাষার শব্দ?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. জাপানি  
    খ. জার্মান  
    গ. পর্তুগিজ  
@@ -341,7 +305,7 @@
 
    </details>
 
-11. **কোনটি রূঢ়ি শব্দ?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+10. **কোনটি রূঢ়ি শব্দ?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. হস্তী  
    খ. জলদ  
    গ. চিকামারা  
@@ -371,7 +335,7 @@
 
    </details>
 
-12. **'আবির্ভাব' শব্দটি গঠিত হয়েছে-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
+11. **'আবির্ভাব' শব্দটি গঠিত হয়েছে-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
    (a) প্রত্যয় দ্বারা  
    (b) উপসর্গ দ্বারা  
    (c) সন্ধি দ্বারা  
@@ -398,7 +362,7 @@
 
    </details>
 
-13. **রেস্তোরা কোন ভাষার শব্দ?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
+12. **রেস্তোরা কোন ভাষার শব্দ?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
    **Ans:** ফরাসি ভাষার শব্দ
 
    <details>
@@ -417,7 +381,7 @@
 
    </details>
 
-14. **কোন শব্দটি ইংরেজি ভাষা হতে আগত-** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+13. **কোন শব্দটি ইংরেজি ভাষা হতে আগত-** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** এজেন্ট
 
    <details>
@@ -434,7 +398,7 @@
 
    </details>
 
-15. **বাংলা ভাষায় কয় প্রকারের উপসর্গ আছে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+14. **বাংলা ভাষায় কয় প্রকারের উপসর্গ আছে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) দুই প্রকার  
    (খ) চার প্রকার  
    (গ) পাঁচ প্রকার  
@@ -467,7 +431,7 @@
 
    </details>
 
-16. **‘কলম’ শব্দটি কোন ভাষা থেকে এসেছে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+15. **‘কলম’ শব্দটি কোন ভাষা থেকে এসেছে?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) আরবি  
    (খ) ফারসি  
    (গ) ফরাসি  
@@ -496,7 +460,7 @@
 
    </details>
 
-17. **‘পহেলা’ কোন ধরণের শব্দ?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+16. **‘পহেলা’ কোন ধরণের শব্দ?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) সংখ্যা বাচক  
    (খ) গণনা বাচক  
    (গ) পূরণ বাচক  
@@ -535,7 +499,7 @@
 
    </details>
 
-18. **চন্দ্র কোন শব্দের উদাহরণ?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+17. **চন্দ্র কোন শব্দের উদাহরণ?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) তৎসম  
    (খ) তদ্ভব  
    (গ) দেশি  
@@ -569,7 +533,7 @@
 
    </details>
 
-19. **ধাতু কয় প্রকার?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+18. **ধাতু কয় প্রকার?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) তিন প্রকার  
    (খ) চার প্রকার  
    (গ) পাঁচ প্রকার  
@@ -596,7 +560,7 @@
 
    </details>
 
-20. **কোনটি তারিখবাচক শব্দ?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
+19. **কোনটি তারিখবাচক শব্দ?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
    (ক) ১  
    (খ) এক  
    (গ) প্রথম  
@@ -626,7 +590,7 @@
 
    </details>
 
-21. **'সুন্দর মাত্রেরই একটি আকর্ষণ শক্তি আছে'। এই বাক্যে 'সুন্দর' শব্দটি কোন পদ?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
+20. **'সুন্দর মাত্রেরই একটি আকর্ষণ শক্তি আছে'। এই বাক্যে 'সুন্দর' শব্দটি কোন পদ?** *[NPCBL Assistant Engineer 07/01/2022 compact it 75 (ET: N/A)]*  
    ক) বিশেষ্য  
    খ) বিশেষণ  
    গ) সর্বনাম  
@@ -654,7 +618,7 @@
 
    </details>
 
-22. **কোনটি যৌগিক শব্দ? **Ans: গায়ক = গৈ + অক (অক) – অর্থ : গান করে যে।**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+21. **কোনটি যৌগিক শব্দ? **Ans: গায়ক = গৈ + অক (অক) – অর্থ : গান করে যে।**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -673,7 +637,7 @@
 
    </details>
 
-23. **‘আনারস’ শব্দটি কোন ভাষা থেকে আগত?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+22. **‘আনারস’ শব্দটি কোন ভাষা থেকে আগত?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) ওলন্দাজ  
    (খ) তুর্কি  
    (গ) পর্তুগিজ  
@@ -700,7 +664,7 @@
 
    </details>
 
-24. **বন্য শব্দের চলিত রূপ কোনটি?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
+23. **বন্য শব্দের চলিত রূপ কোনটি?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
    (ক) বন্যে  
    (খ) বুনো  
    (গ) বনো  
@@ -732,7 +696,7 @@
 
    </details>
 
-25. **নিচের কোনটি মৌলিক শব্দ নয়?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
+24. **নিচের কোনটি মৌলিক শব্দ নয়?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) গোলাপ  
    b) গায়ক  
    c) হাত  
@@ -763,7 +727,7 @@
 
    </details>
 
-26. **‘ঠিক’, তুমি সত্য বলেছ।’–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
+25. **‘ঠিক’, তুমি সত্য বলেছ।’–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) সিদ্ধান্ত আবেগ  
    b) প্রশংসা আবেগ  
    c) অলংকার আবেগ  
@@ -800,7 +764,7 @@
 
    </details>
 
-27. **বিদেশাগত বাংলা শব্দের ভিন্ন জাতীয় শব্দগুচ্ছ কোনটি?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
+26. **বিদেশাগত বাংলা শব্দের ভিন্ন জাতীয় শব্দগুচ্ছ কোনটি?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
    a. পোশাক-পছন্দ-হিসাব  
    b. আড়ং-রং-মোরগ  
    c. আলাদা-লোকসান-জেলা  
@@ -830,7 +794,7 @@
 
    </details>
 
-28. **‘Graphic’ এর বাংলা পরিভাষা কী?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
+27. **‘Graphic’ এর বাংলা পরিভাষা কী?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
    a. নকশা  
    b. রৈখিক  
    c. কসড়া  
@@ -861,7 +825,7 @@
 
    </details>
 
-29. **কোনটি মৌলিক শব্দ?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
+28. **কোনটি মৌলিক শব্দ?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 121 (ET: N/A)]*  
    a. বাঁশি  
    b. মা  
    c. তেল  
@@ -889,7 +853,7 @@
 
    </details>
 
-30. **'সাহচর্য' শব্দের শুদ্ধ গঠন কোনটি?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+29. **'সাহচর্য' শব্দের শুদ্ধ গঠন কোনটি?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) সম+চর+র্য  
    b) সহচর+ৎ ফলা  
    c) সহচর+য  
@@ -915,7 +879,7 @@
 
    </details>
 
-31. **চৌ-হদ্দি শব্দটি কোন কোন ভাষার শব্দ মিলে হয়েছে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+30. **চৌ-হদ্দি শব্দটি কোন কোন ভাষার শব্দ মিলে হয়েছে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) বাংলা + ফারসি  
    b) সংস্কৃত + ফারসি  
    c) ফারসি + আরবি  
@@ -952,7 +916,7 @@
 
    </details>
 
-32. **উপসর্গ কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+31. **উপসর্গ কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) অতি  
    (b) থেকে  
    (c) চেয়ে  
@@ -979,7 +943,7 @@
 
    </details>
 
-33. **‘মেটেকলসী’ – শব্দবন্ধে ‘মেটে’ কোন প্রকার বিশেষণ?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+32. **‘মেটেকলসী’ – শব্দবন্ধে ‘মেটে’ কোন প্রকার বিশেষণ?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
    (a) গুণবাচক  
    (b) অবস্থাবাচক  
    (c) উপাদানবাচক  
@@ -1015,7 +979,7 @@
 
    </details>
 
-34. **Civil Society এর পারিভাষিক শব্দ কোনটি?** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
+33. **Civil Society এর পারিভাষিক শব্দ কোনটি?** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
    a) সভ্য সমাজ  
    b) সুশীল সমাজ  
    c) বেসামরিক সমাজ  
@@ -1049,7 +1013,7 @@
 
    </details>
 
-35. **“লা, খাস, আম " কোন ধরনের উপসর্গ?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
+34. **“লা, খাস, আম " কোন ধরনের উপসর্গ?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
    ক) আরবি  
    খ) ফারসি  
    গ) উর্দু  
@@ -1084,7 +1048,7 @@
 
    </details>
 
-36. **Cinema, Pistol ইংরেজি কিনা?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+35. **Cinema, Pistol ইংরেজি কিনা?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) ইংরেজি  
    b) ফার্সি  
    c) পর্তুগীজ  
@@ -1115,7 +1079,7 @@
 
    </details>
 
-37. **না কোন পদ?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+36. **না কোন পদ?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) অব্যয়  
    b) সর্বনাম  
    c) বিশেষণ  
@@ -1146,7 +1110,7 @@
 
    </details>
 
-38. **'সর্বাঙ্গীণ' এর প্রকৃতি-প্রত্যয়;** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+37. **'সর্বাঙ্গীণ' এর প্রকৃতি-প্রত্যয়;** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. সর্বাঙ্গ+ঈন  
    খ. সর্ব+অঙ্গীন  
    গ. সর্ব+ঙ্গীন  
@@ -1175,7 +1139,7 @@
 
    </details>
 
-39. **বাবা শব্দটি কোন ভাষা থেকে আগত?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+38. **বাবা শব্দটি কোন ভাষা থেকে আগত?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. সংস্কৃত  
    খ. হিন্দি  
    গ. আরবি  
@@ -1205,7 +1169,7 @@
 
    </details>
 
-40. **শব্দের মূলকে কি বলে?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+39. **শব্দের মূলকে কি বলে?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. বিভক্তি  
    খ. প্রত্যয়  
    গ. অব্যয়  
@@ -1235,7 +1199,7 @@
 
    </details>
 
-41. **লিঙ্গান্তর হয় না, এমন শব্দ কোনটি?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+40. **লিঙ্গান্তর হয় না, এমন শব্দ কোনটি?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
    A. সাহেব  
    B. বেয়াই  
    C. সঙ্গী  
@@ -1266,7 +1230,7 @@
 
    </details>
 
-42. **অবাক হয়ে ওর দিকে তাকিয়ে থাকে ওরা। এখানে ‘দিকে ’ শব্দটি-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
+41. **অবাক হয়ে ওর দিকে তাকিয়ে থাকে ওরা। এখানে ‘দিকে ’ শব্দটি-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
    (a) অনুসর্গ  
    (b) বিশেষণ  
    (c) অব্যয়  
@@ -1293,7 +1257,7 @@
 
    </details>
 
-43. **‘চশমা’ শব্দটি কোন ভাষা থেকে এসেছে?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
+42. **‘চশমা’ শব্দটি কোন ভাষা থেকে এসেছে?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
    (a) আরবি  
    (b) ফারসি  
    (c) তুর্কি  
@@ -1324,7 +1288,7 @@
 
    </details>
 
-44. **নিচের কোনটি দেশী শব্দ?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
+43. **নিচের কোনটি দেশী শব্দ?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
    (a) ডাব  
    (b) ধর্ম  
    (c) তোশক  
@@ -1356,7 +1320,7 @@
 
    </details>
 
-45. **'বুদ্ধিমান' এর বিশেষ্য পদ কী?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+44. **'বুদ্ধিমান' এর বিশেষ্য পদ কী?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
    (a) বুদ্ধি  
    (b) বুদ্ধিত্ব  
    (c) বুদ্ধিমত্তা  
@@ -1393,7 +1357,7 @@
 
    </details>
 
-46. **"কুণ্ঠিত" শব্দের প্রকৃতি-প্রত্যয় কোনটি?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
+45. **"কুণ্ঠিত" শব্দের প্রকৃতি-প্রত্যয় কোনটি?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
    (a) কুণ্ঠ + ইত  
    (b) কুণ্ঠ + ঈত  
    (c) কুণ্ঠ + ত  
@@ -1425,7 +1389,7 @@
 
    </details>
 
-47. **কোনটি "অজ" উপসর্গের যথাযথ প্রয়োগ?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+46. **কোনটি "অজ" উপসর্গের যথাযথ প্রয়োগ?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) অজান্তে  
    (b) অজপাড়াগাঁ  
    (c) আজড়  
@@ -3663,9 +3627,9 @@
 
    </details>
 
-### বাক্য ও বাক্যতত্ত্ব (Sentence Structure & Syntax) (25)
+### বাক্য ও বাক্যতত্ত্ব (Sentence Structure & Syntax) (20)
 
-1. **'কথাটা অপূর্ব ঠিক বিশ্বাস করিতে পারিল না'-এটি কোন বাচ্যের উদাহরণ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*  
+1. **কথাটা অপূর্ব ঠিক বিশ্বাস করিতে পারিল না কোন বাচ্যের উদাহরণ?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*  
    (a) ভাববাচ্য  
    (b) কর্তৃবাচ্য  
    (c) কর্মবাচ্য  
@@ -3676,32 +3640,28 @@
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (b) কর্তৃবাচ্য.** In 'কথাটা অপূর্ব ঠিক বিশ্বাস করিতে পারিল না', the doer 'অপূর্ব' is the subject and the verb 'পারিল না' agrees with this doer, so the sentence is in the active voice (কর্তৃবাচ্য).
+   **Correct answer: (b) 'কর্তৃবাচ্য'.** In "কথাটা অপূর্ব ঠিক বিশ্বাস করিতে পারিল না" the doer ('অপূর্ব') is the main person of the sentence and the verb 'পারিল না' agrees with him, so it is in the active voice ('কর্তৃবাচ্য').
 
-   **বাচ্য** (voice) is the form of a sentence that shows whether the doer (কর্তা), the object (কর্ম) or the action itself (ভাব) is the main focus. In **কর্তৃবাচ্য** the doer is in the main position, usually in the nominative case (প্রথমা বিভক্তি, often with no case-ending), and the verb follows the doer. Here:
+   'বাচ্য' (voice) tells us which part of the sentence the verb mainly follows. In 'কর্তৃবাচ্য' the subject (doer) is in the plain form and the verb follows the subject. Here 'অপূর্ব' is the doer, 'কথাটা' is the object, and the finite verb follows the doer. The early position of 'কথাটা' is just a word-order choice for emphasis; it does not change the voice.
 
-   - কর্তা: অপূর্ব (no case-ending, in front)
-   - কর্ম: কথাটা
-   - ক্রিয়া: বিশ্বাস করিতে পারিল না — a finite verb in the past tense, matching the third-person doer
+   Why the other options are wrong:
 
-   **Why the other options are wrong**
-
-   - (a) ভাববাচ্য — the action itself is the focus and the doer takes '-এর', '-কে' or 'দ্বারা'; e.g. 'অপূর্বের বিশ্বাস করা হইল না'.
-   - (c) কর্মবাচ্য — the object is the main part and the doer takes 'দ্বারা/কর্তৃক'; e.g. 'কথাটা অপূর্ব কর্তৃক বিশ্বাস করা সম্ভব হইল না'.
-   - (d) কর্মকর্তৃবাচ্য — the object acts as the doer, with no separate doer at all; e.g. 'বাঁশি বাজে', 'কলমটা লেখে ভালো'.
+   - (a) 'ভাববাচ্য' puts the action itself first and the doer takes '-এর/-কে', e.g. "অপূর্বের কথাটা ঠিক বিশ্বাস করা হইল না".
+   - (c) 'কর্মবাচ্য' makes the object the main part and the doer takes 'দ্বারা/কর্তৃক', e.g. "কথাটা অপূর্ব কর্তৃক বিশ্বাস করা হইল না".
+   - (d) 'কর্মকর্তৃবাচ্য' has the object acting as its own subject with no doer, e.g. "বাঁশি বাজে".
 
    **Remember for the exam**
 
-   | Voice | Main focus | Example |
+   | Voice | Who leads | Example |
    |---|---|---|
-   | কর্তৃবাচ্য | doer | রহিম বই পড়ে। |
-   | কর্মবাচ্য | object (doer + দ্বারা/কর্তৃক) | রহিম কর্তৃক বই পঠিত হয়। |
-   | ভাববাচ্য | the action itself | আমার যাওয়া হবে না। |
-   | কর্মকর্তৃবাচ্য | object acting as doer | বাঁশি বাজে। |
+   | 'কর্তৃবাচ্য' | doer | 'আমি ভাত খাই' |
+   | 'কর্মবাচ্য' | object (+ 'দ্বারা/কর্তৃক') | 'আমা কর্তৃক ভাত খাওয়া হয়' |
+   | 'ভাববাচ্য' | the action | 'আমার ভাত খাওয়া হয়' |
+   | 'কর্মকর্তৃবাচ্য' | object acts as doer | 'বাঁশি বাজে', 'কলমটা লেখে ভালো' |
 
    </details>
 
-2. **নিচের কোনটি শুদ্ধ বাক্য?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
+2. **নিচের কোনটি শুদ্ধ বাক্য?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
    (a) ইহার আবশ্যকতা নাই  
    (b) ইহা প্রমাণ হইয়াছে  
    (c) আমি সন্তোষ হইলাম  
@@ -3712,31 +3672,32 @@
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (a) ইহার আবশ্যকতা নাই.** Here the noun "আবশ্যকতা" (need) is used correctly after "ইহার", so the sentence is correct.
+   **Correct answer: (a) 'ইহার আবশ্যকতা নাই'.** It is the only sentence with no grammatical error; each of the other three uses a wrong word form.
 
-   "আবশ্যক" is an adjective (necessary) and "আবশ্যকতা" is a noun (necessity). After a possessive like "ইহার" (of this), we need a noun. So "ইহার আবশ্যকতা নাই" is correct, while "ইহার আবশ্যক নাই" is a common wrong form. The other three options make the same kind of mistake: they put a noun where an adjective is needed, or they add a wrong suffix.
+   A common rule in sentence correction is to check the **part of speech**. 'আবশ্যক' is an adjective (needed), while 'আবশ্যকতা' is a noun (need). With 'নাই' ("there is no …") we need a noun, so "ইহার আবশ্যকতা নাই" ("there is no need of this") is correct. (Some guidebooks also accept "ইহার আবশ্যক নাই"; either way, (a) is the best option here.)
 
-   **Why the other options are wrong**
+   Why the other options are wrong:
 
-   - (b) "প্রমাণ" is a noun. We need the adjective: "ইহা প্রমাণিত হইয়াছে".
-   - (c) "সন্তোষ" is a noun. We need the adjective: "আমি সন্তুষ্ট হইলাম".
-   - (d) "নির্দোষ" is already an adjective, so adding "-ী" is wrong. Correct: "তুমি নির্দোষ".
+   - (b) 'ইহা প্রমাণ হইয়াছে' — after 'হওয়া' we need the adjective 'প্রমাণিত': "ইহা প্রমাণিত হইয়াছে".
+   - (c) 'আমি সন্তোষ হইলাম' — 'সন্তোষ' is a noun; the adjective is 'সন্তুষ্ট': "আমি সন্তুষ্ট হইলাম".
+   - (d) 'তুমি নির্দোষীন' — no such word exists; correct is "তুমি নির্দোষ".
 
    **Remember for the exam**
 
-   | Wrong | Correct |
+   | Wrong | Right |
    |---|---|
-   | ইহার আবশ্যক নাই | ইহার আবশ্যকতা নাই |
-   | ইহা প্রমাণ হইয়াছে | ইহা প্রমাণিত হইয়াছে |
-   | আমি সন্তোষ হইলাম | আমি সন্তুষ্ট হইলাম |
-   | নির্দোষী / নির্দোষীন | নির্দোষ |
-   | দারিদ্রতা | দারিদ্র্য বা দরিদ্রতা |
+   | 'দারিদ্রতা' | 'দারিদ্র্য' / 'দরিদ্রতা' |
+   | 'সৌজন্যতা' | 'সৌজন্য' |
+   | 'উৎকর্ষতা' | 'উৎকর্ষ' |
+   | 'ঐক্যতা' | 'ঐক্য' |
+   | 'অত্যাধিক' | 'অত্যধিক' |
+   | 'নির্দোষী' | 'নির্দোষ' |
 
-   - Rule of thumb: noun after a possessive word; adjective before "হওয়া" (to be/become).
+   - Adding '-তা' to a word that is already a noun ('সৌজন্য', 'দারিদ্র্য') is a common error.
 
    </details>
 
-3. **"বিবাহ করিতে আসিয়াছি বিবাহ করিয়া যাইব" কোন বাক্যের উদাহরণ?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
+3. **"বিবাহ করিতে আসিয়াছি বিবাহ করিয়া যাইব কোন বাক্যের উদাহরণ?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
    (a) যৌগিক  
    (b) সরল  
    (c) জটিল  
@@ -3747,27 +3708,29 @@
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (a) যৌগিক (compound sentence).** The sentence "বিবাহ করিতে আসিয়াছি বিবাহ করিয়া যাইব" has two independent clauses, each with its own finite verb, so it is a compound sentence.
+   **Correct answer: (a) 'যৌগিক'.** The sentence has two independent clauses — "বিবাহ করিতে আসিয়াছি" and "বিবাহ করিয়া যাইব" — placed side by side, and neither depends on the other. Two or more independent clauses in one sentence make a compound sentence ('যৌগিক বাক্য').
 
-   By structure, a Bangla sentence is one of three types:
-   - **সরল (simple)** – has only one *finite verb* (সমাপিকা ক্রিয়া, a verb that completes the sentence).
-   - **জটিল (complex)** – one main clause plus one or more dependent clauses, joined by linking words like "যে", "যদি", "যখন".
-   - **যৌগিক (compound)** – two or more independent clauses, each able to stand alone, joined by "এবং", "ও", "কিন্তু" or simply placed side by side.
+   To classify a sentence by structure, count the finite verbs ('সমাপিকা ক্রিয়া'), the verbs that finish a thought. Here there are two: 'আসিয়াছি' and 'যাইব'. 'করিতে' and 'করিয়া' are non-finite verbs ('অসমাপিকা ক্রিয়া') and do not count. Two finite verbs mean two clauses. Each clause can stand alone, and no word like 'যে', 'যদি' or 'যখন' makes one depend on the other. So the clauses are joined as equals, which is a compound sentence; the joining word ('এবং') is simply left out.
 
-   Here, "বিবাহ করিতে আসিয়াছি" (I have come to marry) and "বিবাহ করিয়া যাইব" (I will leave after marrying) can each stand alone. The finite verbs are "আসিয়াছি" and "যাইব". A joining word like "এবং" is understood between them. So the sentence is যৌগিক.
+   Why the other options are wrong:
 
-   **Why the other options are wrong**
-   - **সরল** – a simple sentence has only one finite verb; this one has two.
-   - **জটিল** – there is no dependent clause and no word like "যে" or "যদি".
-   - **নির্দেশক** – this is a type by *meaning* (a statement), not by structure, and the question asks for the structural type.
+   - (b) 'সরল' (simple) has only **one** finite verb.
+   - (c) 'জটিল' (complex) has one main clause plus a dependent clause linked by 'যে…সে', 'যদি…তবে', 'যখন…তখন'.
+   - (d) 'নির্দেশক' (statement) is a type by **meaning**, not by structure, and the question asks for the structural type.
 
    **Remember for the exam**
-   - Count the finite verbs: one → সরল; two independent clauses → যৌগিক; a "যে/যদি/যখন" clause → জটিল.
-   - To make it simple, turn one finite verb into a non-finite form, e.g., "বিবাহ করিয়া যাইবার জন্যই আসিয়াছি।"
+
+   | Type | Rule | Example |
+   |---|---|---|
+   | 'সরল' | one finite verb | 'সে বাড়ি গিয়ে ভাত খেল' |
+   | 'জটিল' / 'মিশ্র' | main + dependent clause | 'যে পরিশ্রম করে, সে সফল হয়' |
+   | 'যৌগিক' | two or more independent clauses | 'সে এল এবং বসল' |
+
+   - Joining words of 'যৌগিক': 'এবং', 'ও', 'কিন্তু', 'অথবা', 'তথাপি', 'সুতরাং'.
 
    </details>
 
-4. **একাধিক স্বাধীন বাক্যকে একটি বাক্যে লিখলে সেগুলোর মাঝখানে কোন চিহ্ন বসে?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
+4. **একাধিক স্বাধীন বাক্যকে একটি বাক্যে লিখলে সেগুলোর মাঝখানে কোন চিহ্ন বসে?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
    (a) হাইফেন  
    (b) সেমিকোলন  
    (c) ড্যাশ  
@@ -3778,29 +3741,31 @@
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (b) সেমিকোলন (semicolon, ;).** When several independent sentences are joined into one sentence without a joining word, a semicolon sits between them.
+   **Correct answer: (b) সেমিকোলন (';').** The rule in Bangla punctuation is: when several independent sentences are written as one sentence, a semicolon is placed between them.
 
-   An independent sentence (স্বাধীন বাক্য) can stand alone and make full sense. If two or more such sentences are closely linked in meaning and we write them as one sentence, we separate them with a semicolon. The semicolon asks for a longer pause than a comma but a shorter one than a full stop (দাঁড়ি). Example: "সংসারের সকলেই তাকে ভালোবাসে; সেও সকলকে ভালোবাসে."
+   A semicolon gives a pause that is longer than a comma but shorter than a full stop ('দাঁড়ি'). That middle-sized pause is exactly right for clauses that are complete on their own but closely linked in meaning. Example: "সংসারের মায়াজালে আবদ্ধ আমরা; এ মায়ার বাঁধন কেটে বের হওয়া কঠিন।"
 
-   **Why the other options are wrong**
+   Why the other options are wrong:
 
-   - (a) হাইফেন (-) joins words, e.g. in compound words "মা-বাবা". It does not join sentences.
-   - (c) ড্যাশ (—) adds an explanation or a sudden break inside a sentence.
-   - (d) কমা (,) separates words or short clauses inside one sentence; it gives the shortest pause.
+   - (a) Hyphen ('-') joins the parts of a compound word, e.g. 'মা-বাবা'. It gives no pause.
+   - (c) Dash ('—') introduces an explanation, an example or a list.
+   - (d) Comma (',') separates words, phrases or dependent clauses inside a sentence and gives the shortest pause.
 
    **Remember for the exam**
 
-   | Mark | Pause (traditional) | Main use |
-   |---|---|---|
-   | কমা (,) | time to say "one" | words, short clauses |
-   | সেমিকোলন (;) | twice a comma | independent sentences in one sentence |
-   | দাঁড়ি (।) | one second | end of a sentence |
-   | কোলন (:) | one second | before a list or example |
-   | হাইফেন (-) | no pause | joining words |
+   | Mark | Pause time |
+   |---|---|
+   | Comma (',') | the time to say "এক" |
+   | Semicolon (';') | twice the time to say "এক" |
+   | Full stop ('।') | one second |
+   | Question mark ('?') | one second |
+   | Exclamation ('!') | one second |
+   | Dash ('—') | one second |
+   | Hyphen ('-') | no pause |
 
    </details>
 
-5. **কোনটি অস্তিবাচক বাক্য?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
+5. **কোনটি অস্তিবাচক বাক্য-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
    (a) সে কিছুতেই সন্তুষ্ট নয়  
    (b) দুবারের বেশী ফোন করিনি  
    (c) আমি অন্য কোথাও যাব না  
@@ -3811,25 +3776,22 @@
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (d) আপনি আমায় অবিশ্বাস করেছেন.** It has no negative word like "না", "নি" or "নয়", so its form is affirmative (অস্তিবাচক), even though its meaning is unpleasant.
+   **Correct answer: (d) 'আপনি আমায় অবিশ্বাস করেছেন'.** An affirmative sentence ('অস্তিবাচক বাক্য') states something positively and has no negative word such as 'না', 'নয়', 'নি', 'নেই'. Only option (d) has no such word.
 
-   An অস্তিবাচক বাক্য (affirmative sentence) states that something is or happened. A নেতিবাচক বাক্য (negative sentence) uses a negative word such as "না", "নি", "নয়", "নেই". The test is the grammar form, not the feeling. "অবিশ্বাস" has the negative prefix "অ-" inside the word, but the sentence itself has no negative word, so it is affirmative. Its negative form would be "আপনি আমায় বিশ্বাস করেননি".
+   Look at the **verb**, not at the meaning of single words. 'অবিশ্বাস' carries the negative prefix 'অ-', but the sentence itself makes a positive statement: "you did distrust me". The verb 'করেছেন' is positive, so the sentence is affirmative.
 
-   **Why the other options are wrong**
+   Why the other options are wrong:
 
-   - (a) "সে কিছুতেই সন্তুষ্ট নয়" has "নয়", so it is negative.
-   - (b) "দুবারের বেশী ফোন করিনি" has "নি", so it is negative.
-   - (c) "আমি অন্য কোথাও যাব না" has "না", so it is negative.
+   - (a) 'সে কিছুতেই সন্তুষ্ট নয়' — has 'নয়', so it is negative ('নেতিবাচক').
+   - (b) 'দুবারের বেশী ফোন করিনি' — has 'নি' in 'করিনি', so it is negative.
+   - (c) 'আমি অন্য কোথাও যাব না' — has 'না', so it is negative.
 
    **Remember for the exam**
 
-   | Affirmative | Negative |
-   |---|---|
-   | আপনি আমায় অবিশ্বাস করেছেন | আপনি আমায় বিশ্বাস করেননি |
-   | সে অসুস্থ | সে সুস্থ নয় |
-   | তুমি মিথ্যা বলেছ | তুমি সত্য বলোনি |
-
-   - A word with a negative prefix (অ-, নি-, বি-) does not make the sentence negative.
+   - Negative → affirmative is done by using an opposite word: "সে কিছুতেই সন্তুষ্ট নয়" → "সে সব কিছুতেই অসন্তুষ্ট".
+   - Affirmative → negative: "তুমি সৎ" → "তুমি অসৎ নও".
+   - Sentence types by meaning: statement ('বিবৃতিমূলক': affirmative or negative), question ('প্রশ্নবোধক'), command ('অনুজ্ঞাসূচক'), wish ('ইচ্ছা' / 'প্রার্থনাসূচক'), emotion ('আবেগসূচক').
+   - Sentence types by structure: 'সরল', 'জটিল', 'যৌগিক'.
 
    </details>
 
@@ -3935,173 +3897,7 @@
 
    </details>
 
-9. **কথাটা অপূর্ব ঠিক বিশ্বাস করিতে পারিল না কোন বাচ্যের উদাহরণ?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
-   (a) ভাববাচ্য  
-   (b) কর্তৃবাচ্য  
-   (c) কর্মবাচ্য  
-   (d) কর্মকর্তৃবাচ্য
-
-   answer: b — কর্তৃবাচ্য  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 'কর্তৃবাচ্য'.** In "কথাটা অপূর্ব ঠিক বিশ্বাস করিতে পারিল না" the doer ('অপূর্ব') is the main person of the sentence and the verb 'পারিল না' agrees with him, so it is in the active voice ('কর্তৃবাচ্য').
-
-   'বাচ্য' (voice) tells us which part of the sentence the verb mainly follows. In 'কর্তৃবাচ্য' the subject (doer) is in the plain form and the verb follows the subject. Here 'অপূর্ব' is the doer, 'কথাটা' is the object, and the finite verb follows the doer. The early position of 'কথাটা' is just a word-order choice for emphasis; it does not change the voice.
-
-   Why the other options are wrong:
-
-   - (a) 'ভাববাচ্য' puts the action itself first and the doer takes '-এর/-কে', e.g. "অপূর্বের কথাটা ঠিক বিশ্বাস করা হইল না".
-   - (c) 'কর্মবাচ্য' makes the object the main part and the doer takes 'দ্বারা/কর্তৃক', e.g. "কথাটা অপূর্ব কর্তৃক বিশ্বাস করা হইল না".
-   - (d) 'কর্মকর্তৃবাচ্য' has the object acting as its own subject with no doer, e.g. "বাঁশি বাজে".
-
-   **Remember for the exam**
-
-   | Voice | Who leads | Example |
-   |---|---|---|
-   | 'কর্তৃবাচ্য' | doer | 'আমি ভাত খাই' |
-   | 'কর্মবাচ্য' | object (+ 'দ্বারা/কর্তৃক') | 'আমা কর্তৃক ভাত খাওয়া হয়' |
-   | 'ভাববাচ্য' | the action | 'আমার ভাত খাওয়া হয়' |
-   | 'কর্মকর্তৃবাচ্য' | object acts as doer | 'বাঁশি বাজে', 'কলমটা লেখে ভালো' |
-
-   </details>
-
-10. **"বিবাহ করিতে আসিয়াছি বিবাহ করিয়া যাইব কোন বাক্যের উদাহরণ?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
-   (a) যৌগিক  
-   (b) সরল  
-   (c) জটিল  
-   (d) নির্দেশক
-
-   answer: a — যৌগিক  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 'যৌগিক'.** The sentence has two independent clauses — "বিবাহ করিতে আসিয়াছি" and "বিবাহ করিয়া যাইব" — placed side by side, and neither depends on the other. Two or more independent clauses in one sentence make a compound sentence ('যৌগিক বাক্য').
-
-   To classify a sentence by structure, count the finite verbs ('সমাপিকা ক্রিয়া'), the verbs that finish a thought. Here there are two: 'আসিয়াছি' and 'যাইব'. 'করিতে' and 'করিয়া' are non-finite verbs ('অসমাপিকা ক্রিয়া') and do not count. Two finite verbs mean two clauses. Each clause can stand alone, and no word like 'যে', 'যদি' or 'যখন' makes one depend on the other. So the clauses are joined as equals, which is a compound sentence; the joining word ('এবং') is simply left out.
-
-   Why the other options are wrong:
-
-   - (b) 'সরল' (simple) has only **one** finite verb.
-   - (c) 'জটিল' (complex) has one main clause plus a dependent clause linked by 'যে…সে', 'যদি…তবে', 'যখন…তখন'.
-   - (d) 'নির্দেশক' (statement) is a type by **meaning**, not by structure, and the question asks for the structural type.
-
-   **Remember for the exam**
-
-   | Type | Rule | Example |
-   |---|---|---|
-   | 'সরল' | one finite verb | 'সে বাড়ি গিয়ে ভাত খেল' |
-   | 'জটিল' / 'মিশ্র' | main + dependent clause | 'যে পরিশ্রম করে, সে সফল হয়' |
-   | 'যৌগিক' | two or more independent clauses | 'সে এল এবং বসল' |
-
-   - Joining words of 'যৌগিক': 'এবং', 'ও', 'কিন্তু', 'অথবা', 'তথাপি', 'সুতরাং'.
-
-   </details>
-
-11. **নিচের কোনটি শুদ্ধ বাক্য?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
-   (a) ইহার আবশ্যকতা নাই  
-   (b) ইহা প্রমাণ হইয়াছে  
-   (c) আমি সন্তোষ হইলাম  
-   (d) তুমি নির্দোষীন
-
-   answer: a — ইহার আবশ্যকতা নাই  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 'ইহার আবশ্যকতা নাই'.** It is the only sentence with no grammatical error; each of the other three uses a wrong word form.
-
-   A common rule in sentence correction is to check the **part of speech**. 'আবশ্যক' is an adjective (needed), while 'আবশ্যকতা' is a noun (need). With 'নাই' ("there is no …") we need a noun, so "ইহার আবশ্যকতা নাই" ("there is no need of this") is correct. (Some guidebooks also accept "ইহার আবশ্যক নাই"; either way, (a) is the best option here.)
-
-   Why the other options are wrong:
-
-   - (b) 'ইহা প্রমাণ হইয়াছে' — after 'হওয়া' we need the adjective 'প্রমাণিত': "ইহা প্রমাণিত হইয়াছে".
-   - (c) 'আমি সন্তোষ হইলাম' — 'সন্তোষ' is a noun; the adjective is 'সন্তুষ্ট': "আমি সন্তুষ্ট হইলাম".
-   - (d) 'তুমি নির্দোষীন' — no such word exists; correct is "তুমি নির্দোষ".
-
-   **Remember for the exam**
-
-   | Wrong | Right |
-   |---|---|
-   | 'দারিদ্রতা' | 'দারিদ্র্য' / 'দরিদ্রতা' |
-   | 'সৌজন্যতা' | 'সৌজন্য' |
-   | 'উৎকর্ষতা' | 'উৎকর্ষ' |
-   | 'ঐক্যতা' | 'ঐক্য' |
-   | 'অত্যাধিক' | 'অত্যধিক' |
-   | 'নির্দোষী' | 'নির্দোষ' |
-
-   - Adding '-তা' to a word that is already a noun ('সৌজন্য', 'দারিদ্র্য') is a common error.
-
-   </details>
-
-12. **একাধিক স্বাধীন বাক্যকে একটি বাক্যে লিখলে সেগুলোর মাঝখানে কোন চিহ্ন বসে?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
-   (a) হাইফেন  
-   (b) সেমিকোলন  
-   (c) ড্যাশ  
-   (d) কমা
-
-   answer: b — সেমিকোলন  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) সেমিকোলন (';').** The rule in Bangla punctuation is: when several independent sentences are written as one sentence, a semicolon is placed between them.
-
-   A semicolon gives a pause that is longer than a comma but shorter than a full stop ('দাঁড়ি'). That middle-sized pause is exactly right for clauses that are complete on their own but closely linked in meaning. Example: "সংসারের মায়াজালে আবদ্ধ আমরা; এ মায়ার বাঁধন কেটে বের হওয়া কঠিন।"
-
-   Why the other options are wrong:
-
-   - (a) Hyphen ('-') joins the parts of a compound word, e.g. 'মা-বাবা'. It gives no pause.
-   - (c) Dash ('—') introduces an explanation, an example or a list.
-   - (d) Comma (',') separates words, phrases or dependent clauses inside a sentence and gives the shortest pause.
-
-   **Remember for the exam**
-
-   | Mark | Pause time |
-   |---|---|
-   | Comma (',') | the time to say "এক" |
-   | Semicolon (';') | twice the time to say "এক" |
-   | Full stop ('।') | one second |
-   | Question mark ('?') | one second |
-   | Exclamation ('!') | one second |
-   | Dash ('—') | one second |
-   | Hyphen ('-') | no pause |
-
-   </details>
-
-13. **কোনটি অস্তিবাচক বাক্য-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
-   (a) সে কিছুতেই সন্তুষ্ট নয়  
-   (b) দুবারের বেশী ফোন করিনি  
-   (c) আমি অন্য কোথাও যাব না  
-   (d) আপনি আমায় অবিশ্বাস করেছেন
-
-   answer: d — আপনি আমায় অবিশ্বাস করেছেন  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 'আপনি আমায় অবিশ্বাস করেছেন'.** An affirmative sentence ('অস্তিবাচক বাক্য') states something positively and has no negative word such as 'না', 'নয়', 'নি', 'নেই'. Only option (d) has no such word.
-
-   Look at the **verb**, not at the meaning of single words. 'অবিশ্বাস' carries the negative prefix 'অ-', but the sentence itself makes a positive statement: "you did distrust me". The verb 'করেছেন' is positive, so the sentence is affirmative.
-
-   Why the other options are wrong:
-
-   - (a) 'সে কিছুতেই সন্তুষ্ট নয়' — has 'নয়', so it is negative ('নেতিবাচক').
-   - (b) 'দুবারের বেশী ফোন করিনি' — has 'নি' in 'করিনি', so it is negative.
-   - (c) 'আমি অন্য কোথাও যাব না' — has 'না', so it is negative.
-
-   **Remember for the exam**
-
-   - Negative → affirmative is done by using an opposite word: "সে কিছুতেই সন্তুষ্ট নয়" → "সে সব কিছুতেই অসন্তুষ্ট".
-   - Affirmative → negative: "তুমি সৎ" → "তুমি অসৎ নও".
-   - Sentence types by meaning: statement ('বিবৃতিমূলক': affirmative or negative), question ('প্রশ্নবোধক'), command ('অনুজ্ঞাসূচক'), wish ('ইচ্ছা' / 'প্রার্থনাসূচক'), emotion ('আবেগসূচক').
-   - Sentence types by structure: 'সরল', 'জটিল', 'যৌগিক'.
-
-   </details>
-
-14. **নিচের কোনটি সরল বাক্য?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*
+9. **নিচের কোনটি সরল বাক্য?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -4128,7 +3924,7 @@
 
    </details>
 
-15. **কমার বিরতিকাল কতক্ষণ?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
+10. **কমার বিরতিকাল কতক্ষণ?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
    (a) ১ বলতে যে সময় লাগে  
    (b) ১ বলার দ্বিগুণ সময়  
    (c) ১ সেকেন্ড  
@@ -4164,7 +3960,7 @@
 
    </details>
 
-16. **সাধু ও চলিত রীতির মিশ্রণে বাক্য কোন দোষে দুষ্ট হয়?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
+11. **সাধু ও চলিত রীতির মিশ্রণে বাক্য কোন দোষে দুষ্ট হয়?** *[NPCBL Executive Trainee (Software) 2023 compact it 37 (ET: N/A)]*  
    (a) উৎপ্রেক্ষা দোষে  
    (b) বাহুল্য দোষে  
    (c) গুরুচণ্ডালী দোষে  
@@ -4198,7 +3994,7 @@
 
    </details>
 
-17. **তার বয়স বেড়েছে কিন্তু বুদ্ধি বাড়েনি- এটি কোন ধরনের বাক্য ?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+12. **তার বয়স বেড়েছে কিন্তু বুদ্ধি বাড়েনি- এটি কোন ধরনের বাক্য ?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) সরল বাক্য  
    (খ) মিশ্র বাক্য  
    (গ) যৌগিক বাক্য  
@@ -4238,7 +4034,7 @@
 
    </details>
 
-18. **কোনটিতে সকর্মক ক্রিয়া রয়েছে?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
+13. **কোনটিতে সকর্মক ক্রিয়া রয়েছে?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
    ক) আমি বই পড়ছি  
    খ) সে পড়াশোনা করে  
    গ) সে খাচ্ছে  
@@ -4276,7 +4072,7 @@
 
    </details>
 
-19. **সাধুভাষা থেকে চলিত বাংলায় লিখতে কোন পদযুগলের পরিবর্তন ঘটে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+14. **সাধুভাষা থেকে চলিত বাংলায় লিখতে কোন পদযুগলের পরিবর্তন ঘটে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) বিশেষ্য ও বিশেষণ  
    b) সর্বনাম ও ক্রিয়া  
    c) বিশেষণ ও ক্রিয়া  
@@ -4316,7 +4112,7 @@
 
    </details>
 
-20. **আমি ______ প্রার্থনা করি। শূন্যস্থানে বসবে?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
+15. **আমি ______ প্রার্থনা করি। শূন্যস্থানে বসবে?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
    (ক) কায়মন বাক্যে  
    (খ) কায়মন বাক্যে  
    (গ) কায়মনোবাক্যে  
@@ -4351,7 +4147,7 @@
 
    </details>
 
-21. **“যে পরিশ্রম করে, সে-ই সুখলাভ করে”। কোন ধরনের বাক্য?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+16. **“যে পরিশ্রম করে, সে-ই সুখলাভ করে”। কোন ধরনের বাক্য?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. মিশ্র বাক্য  
    b. সরল বাক্য  
    c. যৌগিক বাক্য  
@@ -4390,7 +4186,7 @@
 
    </details>
 
-22. **তুমি আসবে বলে হে স্বাধীনতা সখিনা বিবির কপাল ভাঙল। এটি কোন বাক্য?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+17. **তুমি আসবে বলে হে স্বাধীনতা সখিনা বিবির কপাল ভাঙল। এটি কোন বাক্য?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) সরল  
    b) মিশ্র বা জটিল  
    c) যৌগিক  
@@ -4430,7 +4226,7 @@
 
    </details>
 
-23. **কোনটি সার্থক বাক্যের গুণাবলীর মধ্যে পড়ে না-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+18. **কোনটি সার্থক বাক্যের গুণাবলীর মধ্যে পড়ে না-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (ক) আকাঙ্খা  
    (খ) আসক্তি  
    (গ) যোগ্যতা  
@@ -4469,7 +4265,7 @@
 
    </details>
 
-24. **‘কাজটি শেষ করার জন্য সে আদা-কাঁচকলা খেয়ে নেমেছে।’ বাক্যটি কী হারিয়েছে?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 170 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
+19. **‘কাজটি শেষ করার জন্য সে আদা-কাঁচকলা খেয়ে নেমেছে।’ বাক্যটি কী হারিয়েছে?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 170 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
    (a) আকাঙ্ক্ষা  
    (b) আসত্তি  
    (c) যোগ্যতা  
@@ -4506,7 +4302,7 @@
 
    </details>
 
-25. **"হায় এ আমার কী হল" বাক্যটিতে পর্যায়ক্রমে কোন বিরামচিহ্ন বসবে?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
+20. **"হায় এ আমার কী হল" বাক্যটিতে পর্যায়ক্রমে কোন বিরামচিহ্ন বসবে?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
    (a) বিস্ময়সূচক, প্রশ্নবোধক  
    (b) কমা, বিস্ময়সূচক  
    (c) বিস্ময়সূচক, দাঁড়ি  
@@ -6472,9 +6268,9 @@
 
    </details>
 
-## বাংলা সাহিত্য (144)
+## বাংলা সাহিত্য (141)
 
-1. **কোন কবিকে 'নির্জনতার কবি' বলা হয়?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*  
+1. **কোন কবিকে 'নির্জনতার কবি' বলা হয়?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 492]]*  
    (a) বুদ্ধদেব বসু  
    (b) বিভূতিভূষণ  
    (c) জীবনানন্দ দাশ  
@@ -6485,25 +6281,20 @@
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (c) জীবনানন্দ দাশ (Jibanananda Das).** His poems are quiet, lonely and full of the nature of rural Bengal, so he is known as the poet of solitude.
+   **Correct answer: (c) জীবনানন্দ দাশ (Jibanananda Das).** Jibanananda Das is called the *poet of solitude* (নির্জনতার কবি) because his poems are full of loneliness, silence and a quiet love of nature.
 
-   Jibanananda Das (1899–1954) was born in Barishal. His poems show a lonely mind watching fields, rivers, birds and the dark night. The poet-critic Buddhadeva Bose called him "নির্জনতম কবি" (the most solitary poet). Exams usually write this as "নির্জনতার কবি". Annadashankar Ray called him "শুদ্ধতম কবি" (the purest poet).
+   Jibanananda's poems often show a lonely speaker walking through dim, misty scenes of rural Bengal. Images like an owl, a grass field or the river Dhansiri create a calm, sad mood. Buddhadeb Basu first called him the poet of solitude. He is also called the poet of *Rupashi Bangla* because of his book of sonnets about the beauty of Bengal.
 
    **Why the other options are wrong**
-
-   - (a) বুদ্ধদেব বসু (Buddhadeva Bose) gave Jibanananda this title. He is not the one known by it.
-   - (b) বিভূতিভূষণ বন্দ্যোপাধ্যায় is a novelist ("পথের পাঁচালী"), not a poet of solitude.
-   - (d) জসীমউদ্‌দীন is called "পল্লীকবি" (the rural poet).
+   - (a) বুদ্ধদেব বসু — a modern poet and editor of the magazine ‘কবিতা’; he gave Jibanananda this title, but did not carry it himself.
+   - (b) বিভূতিভূষণ — a novelist (‘পথের পাঁচালী’), not a poet with this title.
+   - (d) জসিমউদ্দীন — called *পল্লীকবি* (the rural poet).
 
    **Remember for the exam**
-
-   | Title | Poet |
-   |---|---|
-   | নির্জনতার / নির্জনতম কবি, রূপসী বাংলার কবি, শুদ্ধতম কবি | জীবনানন্দ দাশ |
-   | বিদ্রোহী কবি | কাজী নজরুল ইসলাম |
-   | পল্লীকবি | জসীমউদ্‌দীন |
-
-   - Jibanananda's books: "ঝরা পালক" (1927, first book), "ধূসর পাণ্ডুলিপি" (1936), "বনলতা সেন" (1942), "মহাপৃথিবী" (1944), "সাতটি তারার তিমির" (1948), "রূপসী বাংলা" (1957, published after his death).
+   - Jibanananda's titles: নির্জনতার কবি, রূপসী বাংলার কবি, তিমির হননের কবি, ধূসরতার কবি.
+   - His books: ‘ঝরা পালক’ (first), ‘ধূসর পাণ্ডুলিপি’, ‘বনলতা সেন’, ‘রূপসী বাংলা’, ‘মহাপৃথিবী’.
+   - Famous poems: ‘বনলতা সেন’, ‘আবার আসিব ফিরে’.
+   - Titles of other poets: বিদ্রোহী কবি — Nazrul; পল্লীকবি — Jasimuddin; ছন্দের জাদুকর — Satyendranath Dutta.
 
    </details>
 
@@ -6666,7 +6457,7 @@
 
    </details>
 
-7. **কোনটি বাংলা একাডেমি থেকে প্রকাশিত মাসিক পত্রিকা?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
+7. **কোনটি বাংলা একাডেমি থেকে প্রকাশিত মাসিক পত্রিকা?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
    (a) ধান শালিকের দেশ  
    (b) লাঙল  
    (c) বার্তা  
@@ -6677,28 +6468,27 @@
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (d) উত্তরাধিকার.** "উত্তরাধিকার" is the creative-literature magazine of Bangla Academy, published monthly.
+   **Correct answer: (d) উত্তরাধিকার (*Uttaradhikar*).** It is the monthly literary magazine published by Bangla Academy.
 
-   Bangla Academy, set up in 1955 at Burdwan House, Dhaka, publishes several magazines. "উত্তরাধিকার" was first published in 1973 as a monthly. It later became quarterly (1983), and from July 2009 it has again been a **monthly**. So among the options it is the Bangla Academy monthly.
+   Bangla Academy (founded in 1955 at Burdwan House, Dhaka) publishes several periodicals. *Uttaradhikar* is its magazine for creative writing such as poems, stories and essays. It started as a monthly in 1973, became quarterly in 1983, and became monthly again from July 2009.
 
-   **Why the other options are wrong**
-   - **ধান শালিকের দেশ** is Bangla Academy's magazine for young readers, but it is a **quarterly** (every three months), not monthly.
-   - **লাঙল** was a weekly linked to Kazi Nazrul Islam (1925), not a Bangla Academy magazine.
-   - **বার্তা** is not a Bangla Academy monthly.
+   Why the other options are wrong:
+   - **(a) ধান শালিকের দেশ** — this is also a Bangla Academy magazine, but it is a **quarterly** (three-monthly) magazine for children and teenagers, not a monthly.
+   - **(b) লাঙল** — a weekly started in 1925 with Kazi Nazrul Islam as chief editor. Not a Bangla Academy paper.
+   - **(c) বার্তা** — not a Bangla Academy periodical.
 
-   **Remember for the exam**
+   **Remember for the exam** — Bangla Academy periodicals:
 
-   | Bangla Academy magazine | Type |
-   |---|---|
-   | উত্তরাধিকার | Monthly creative literature |
-   | ধান শালিকের দেশ | Quarterly, for young readers |
-
-   - Bangla Academy founded: **1955**, located at **Burdwan House**, Dhaka.
-   - It organises the **Ekushey Book Fair** every February.
+   | Periodical | Frequency | Type |
+   |---|---|---|
+   | Uttaradhikar | Monthly | Creative literature |
+   | Dhan Shaliker Desh | Quarterly | Children / teen literature |
+   | Bangla Academy Patrika | Quarterly | Research |
+   | Bangla Academy Journal | Half-yearly | Research, in English |
 
    </details>
 
-8. **The poem 'Shadhinota Tumi' is written by— [ ‘স্বাধীনতা তুমি’ কবিতাটি কার লেখা? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 343]]*  
+8. **The poem 'Shadhinota Tumi' is written by-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 343]]*  
    (a) Kazi Nazrul Islam  
    (b) Ahmed Sofa  
    (c) Shamsur Rahman  
@@ -6709,24 +6499,20 @@
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (c) Shamsur Rahman (শামসুর রাহমান).** He wrote "স্বাধীনতা তুমি" in 1971, during the Liberation War. It was published in his book **"বন্দী শিবির থেকে"** (1972).
+   **Correct answer: (c) Shamsur Rahman.** The poem 'স্বাধীনতা তুমি' (*Shadhinota Tumi*, "Freedom, you are...") was written by Shamsur Rahman in 1971.
 
-   **Why:** Shamsur Rahman (1929–2006) is often called the leading modern poet of Bangladesh. During the war he lived in occupied Dhaka and wrote poems about freedom. "স্বাধীনতা তুমি" describes freedom through everyday images ("রবিঠাকুরের অজর কবিতা", "কাজী নজরুল ঝাঁকড়া চুলের বাবরি দোলানো মহান পুরুষ"). Its companion poem "তোমাকে পাওয়ার জন্যে, হে স্বাধীনতা" is from the same book.
+   Shamsur Rahman wrote this poem during the Liberation War, while living in occupied Dhaka. In it he compares freedom to many everyday, loved things, such as Rabindranath's songs, Nazrul's hair, and a farmer's smile. The poem was printed in his collection *Bondi Shibir Theke* ("From the Prison Camp"), published in 1972.
 
-   **Why the others are wrong:**
-   - (a) Kazi Nazrul Islam — the National Poet; he is mentioned **inside** the poem, but did not write it.
-   - (b) Ahmed Sofa — essayist and novelist ("বাঙালি মুসলমানের মন", "ওঙ্কার").
-   - (d) Rabindranath Tagore — also mentioned inside the poem; he died in 1941.
+   Why the other options are wrong:
+   - **(a) Kazi Nazrul Islam** — wrote *Bidrohi* and *Agnibina*, long before 1971.
+   - **(b) Ahmed Sofa** — mainly a novelist and essayist (*Ongko*, *Gabhi Bittanto*).
+   - **(d) Rabindranath Tagore** — died in 1941, so he could not write about the 1971 war.
 
-   **Remember for the exam — Shamsur Rahman:**
-
-   | Item | Fact |
-   |---|---|
-   | First poetry book | প্রথম গান, দ্বিতীয় মৃত্যুর আগে (1960) |
-   | Liberation War poems | বন্দী শিবির থেকে (1972) — "স্বাধীনতা তুমি", "তোমাকে পাওয়ার জন্যে, হে স্বাধীনতা" |
-   | Language Movement poem | বর্ণমালা, আমার দুঃখিনী বর্ণমালা |
-   | 1969 uprising poem | আসাদের শার্ট |
-   | Pen name used in 1971 | মজলুম আদিব |
+   **Remember for the exam**
+   - 'Tomake pawar jonno, he Shadhinota' — also Shamsur Rahman, in the same collection *Bondi Shibir Theke*.
+   - 'Asader Shirt' (1969 mass uprising) — Shamsur Rahman.
+   - 'Borno Mala, Amar Dukhini Borno Mala' — Shamsur Rahman (on the Language Movement).
+   - Shamsur Rahman's first book of poems: *Prothom Gan, Dwitiyo Mrittyur Age* (1960).
 
    </details>
 
@@ -7259,35 +7045,7 @@
 
    </details>
 
-27. **কোন কবিকে 'নির্জনতার কবি' বলা হয়?** *[Combined Bank Officer (IT) 04.10.2024 compact it 9 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
-   (a) বুদ্ধদেব বসু  
-   (b) বিভূতিভূষণ  
-   (c) জীবনানন্দ দাশ  
-   (d) জসিমউদ্দীন
-
-   answer: c — জীবনানন্দ দাশ  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) জীবনানন্দ দাশ (Jibanananda Das).** Jibanananda Das is called the *poet of solitude* (নির্জনতার কবি) because his poems are full of loneliness, silence and a quiet love of nature.
-
-   Jibanananda's poems often show a lonely speaker walking through dim, misty scenes of rural Bengal. Images like an owl, a grass field or the river Dhansiri create a calm, sad mood. Buddhadeb Basu first called him the poet of solitude. He is also called the poet of *Rupashi Bangla* because of his book of sonnets about the beauty of Bengal.
-
-   **Why the other options are wrong**
-   - (a) বুদ্ধদেব বসু — a modern poet and editor of the magazine ‘কবিতা’; he gave Jibanananda this title, but did not carry it himself.
-   - (b) বিভূতিভূষণ — a novelist (‘পথের পাঁচালী’), not a poet with this title.
-   - (d) জসিমউদ্দীন — called *পল্লীকবি* (the rural poet).
-
-   **Remember for the exam**
-   - Jibanananda's titles: নির্জনতার কবি, রূপসী বাংলার কবি, তিমির হননের কবি, ধূসরতার কবি.
-   - His books: ‘ঝরা পালক’ (first), ‘ধূসর পাণ্ডুলিপি’, ‘বনলতা সেন’, ‘রূপসী বাংলা’, ‘মহাপৃথিবী’.
-   - Famous poems: ‘বনলতা সেন’, ‘আবার আসিব ফিরে’.
-   - Titles of other poets: বিদ্রোহী কবি — Nazrul; পল্লীকবি — Jasimuddin; ছন্দের জাদুকর — Satyendranath Dutta.
-
-   </details>
-
-28. **কোন পত্রিকাটি কাজী নজরুল ইসলাম কর্তৃক সম্পাদিত?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*, *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
+27. **কোন পত্রিকাটি কাজী নজরুল ইসলাম কর্তৃক সম্পাদিত?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*, *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
    (a) সবুজপত্র  
    (b) বিজলী  
    (c) কল্লোল  
@@ -7320,7 +7078,7 @@
 
    </details>
 
-29. **বঙ্কিমচন্দ্রের জন্ম ও মৃত্যু সাল কত?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
+28. **বঙ্কিমচন্দ্রের জন্ম ও মৃত্যু সাল কত?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
    a) 7 জুন 1738 - 8 এপ্রিল 1894  
    b) 7 জুন 1838 - 8 এপ্রিল 1894  
    c) 15 জুন 1838 - 15 এপ্রিল 1894  
@@ -7349,7 +7107,7 @@
 
    </details>
 
-30. **সকলে কবি নন, কেউ কেউ কবি- উক্তিটি কার?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
+29. **সকলে কবি নন, কেউ কেউ কবি- উক্তিটি কার?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
    a) বুদ্ধদেব বসু  
    b) কাজী নজরুল ইসলাম  
    c) অমিয় চক্রবর্তী  
@@ -7376,7 +7134,7 @@
 
    </details>
 
-31. **মীর মোশাররফ হোসেন এর 'বিষাদ সিন্ধু' একটি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+30. **মীর মোশাররফ হোসেন এর 'বিষাদ সিন্ধু' একটি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
    ক. কাব্যগ্রন্থ  
    খ. ইতিহাসগ্রন্থ  
    গ. উপন্যাস  
@@ -7403,7 +7161,7 @@
 
    </details>
 
-32. **বাংলা সাহিত্যের প্রথম ইতিহাস গ্রন্থ কোনটি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
+31. **বাংলা সাহিত্যের প্রথম ইতিহাস গ্রন্থ কোনটি?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 404]]*  
    ক. বাংলা সাহিত্যের ইতিহাস  
    খ. বঙ্গভাষা ও সাহিত্য  
    গ. বাংলা সাহিত্যের রূপরেখা  
@@ -7431,7 +7189,7 @@
 
    </details>
 
-33. **'ধনধান্য পুষ্প ভরা আমাদের এই বসুন্ধরা' চরনের রচয়িতা -** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+32. **'ধনধান্য পুষ্প ভরা আমাদের এই বসুন্ধরা' চরনের রচয়িতা -** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
    ক. দ্বিজেন্দ্রলাল রায়  
    খ. কামিনী রায়  
    গ. শামসুর রহমান  
@@ -7459,7 +7217,7 @@
 
    </details>
 
-34. **অমিত্রাক্ষর ছন্দের প্রবর্তক -** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
+33. **অমিত্রাক্ষর ছন্দের প্রবর্তক -** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 405]]*  
    ক. মাইকেল মধুসূদন  
    খ. বঙ্কিমচন্দ্র  
    গ. রবীন্দ্রনাথ  
@@ -7487,7 +7245,7 @@
 
    </details>
 
-35. **বাংলা সাহিত্যে 'ভোরের পাখি' বলা হয় কাকে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
+34. **বাংলা সাহিত্যে 'ভোরের পাখি' বলা হয় কাকে?** *[Bankers' Selection Committee Secretariat Post: Senior Office (ICT); Date: 17 May, 2024 Exam Taker: ANZA; Post: 156, MCQ [compact it 406]]*  
    ক. রবীন্দ্রনাথ ঠাকুর  
    খ. রাজশেখর বসু  
    গ. ঈশ্বরচন্দ্র বিদ্যাসাগর  
@@ -7514,7 +7272,7 @@
 
    </details>
 
-36. **মীর মশাররফ হোসেনের “বিষাদ সিন্ধু” একটি-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
+35. **মীর মশাররফ হোসেনের “বিষাদ সিন্ধু” একটি-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. কাব্যগ্রন্থ  
    খ. ইতিহাসগ্রন্থ  
    গ. উপন্যাস  
@@ -7541,7 +7299,7 @@
 
    </details>
 
-37. **বাংলা সাহিত্যের প্রথম ইতিহাস গ্রন্থ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
+36. **বাংলা সাহিত্যের প্রথম ইতিহাস গ্রন্থ কোনটি?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. বাংলা সাহিত্যের ইতিহাস  
    খ. বঙ্গভাষা ও সাহিত্য  
    গ. বাংলা সাহিত্যের রূপরেখা  
@@ -7569,7 +7327,7 @@
 
    </details>
 
-38. **‘ধনধান্য পুষ্প ভরা আমাদের এই বসুন্ধরা’ চরণের রচয়িতা-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
+37. **‘ধনধান্য পুষ্প ভরা আমাদের এই বসুন্ধরা’ চরণের রচয়িতা-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. দ্বিজেন্দ্রলাল রায়  
    খ. কামিনী রায়  
    গ. রবীন্দ্রনাথ বাগচী  
@@ -7597,7 +7355,7 @@
 
    </details>
 
-39. **'সতীময়না ও লোরচন্দ্রানী' কার লেখা?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
+38. **'সতীময়না ও লোরচন্দ্রানী' কার লেখা?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. আলাওল  
    খ. দৌলত কাজী  
    গ. মাগন ঠাকুর  
@@ -7624,7 +7382,7 @@
 
    </details>
 
-40. **‘বাংলা একাডেমি সংক্ষিপ্ত বাংলা অভিধান’ এর সম্পাদক-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
+39. **‘বাংলা একাডেমি সংক্ষিপ্ত বাংলা অভিধান’ এর সম্পাদক-** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. মুহম্মদ আব্দুল হাই  
    খ. মুহম্মদ শহীদুল্লাহ  
    গ. মুহম্মদ এনামুল হক  
@@ -7656,7 +7414,7 @@
 
    </details>
 
-41. **অমিত্রাক্ষর ছন্দের প্রবর্তক কে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
+40. **অমিত্রাক্ষর ছন্দের প্রবর্তক কে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. প্রমথ চৌধুরী  
    খ. মাইকেল মধুসূদন দত্ত  
    গ. বঙ্কিমচন্দ্র চট্টোপাধ্যায়  
@@ -7684,7 +7442,7 @@
 
    </details>
 
-42. **বাংলা সাহিত্যে 'ভোরের পাখি' বলা হয় কাকে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
+41. **বাংলা সাহিত্যে 'ভোরের পাখি' বলা হয় কাকে?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. কাজী নজরুল ইসলাম  
    খ. রাজ শেখর বসু  
    গ. ঈশ্বরচন্দ্র বিদ্যাসাগর  
@@ -7711,7 +7469,7 @@
 
    </details>
 
-43. **‘ কাঁদতে আসিনি, ফাঁসির দাবী নিয়ে এসেছি' - কার লেখা?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
+42. **‘ কাঁদতে আসিনি, ফাঁসির দাবী নিয়ে এসেছি' - কার লেখা?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 3 (ET: BUET)]*  
    ক. হাসান হাফিজুর রহমান  
    খ. মাহবুব-উল আলম চৌধুরী  
    গ. হেলাল হাফিজ  
@@ -7743,7 +7501,7 @@
 
    </details>
 
-44. **‘জীবন আমার বোন’ কোন ধরণের সাহিত্যকর্ম?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
+43. **‘জীবন আমার বোন’ কোন ধরণের সাহিত্যকর্ম?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 341]]*  
    (a) নাটক  
    (b) প্রবন্ধ  
    (c) উপন্যাস  
@@ -7771,38 +7529,7 @@
 
    </details>
 
-45. **কোনটি বাংলা একাডেমি থেকে প্রকাশিত মাসিক পত্রিকা?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
-   (a) ধান শালিকের দেশ  
-   (b) লাঙল  
-   (c) বার্তা  
-   (d) উত্তরাধিকার
-
-   answer: d — উত্তরাধিকার  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) উত্তরাধিকার (*Uttaradhikar*).** It is the monthly literary magazine published by Bangla Academy.
-
-   Bangla Academy (founded in 1955 at Burdwan House, Dhaka) publishes several periodicals. *Uttaradhikar* is its magazine for creative writing such as poems, stories and essays. It started as a monthly in 1973, became quarterly in 1983, and became monthly again from July 2009.
-
-   Why the other options are wrong:
-   - **(a) ধান শালিকের দেশ** — this is also a Bangla Academy magazine, but it is a **quarterly** (three-monthly) magazine for children and teenagers, not a monthly.
-   - **(b) লাঙল** — a weekly started in 1925 with Kazi Nazrul Islam as chief editor. Not a Bangla Academy paper.
-   - **(c) বার্তা** — not a Bangla Academy periodical.
-
-   **Remember for the exam** — Bangla Academy periodicals:
-
-   | Periodical | Frequency | Type |
-   |---|---|---|
-   | Uttaradhikar | Monthly | Creative literature |
-   | Dhan Shaliker Desh | Quarterly | Children / teen literature |
-   | Bangla Academy Patrika | Quarterly | Research |
-   | Bangla Academy Journal | Half-yearly | Research, in English |
-
-   </details>
-
-46. **'জীবন আমার বোন' কোন ধরনের সাহিত্যকর্ম?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
+44. **'জীবন আমার বোন' কোন ধরনের সাহিত্যকর্ম?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
    (a) নাটক  
    (b) প্রবন্ধ  
    (c) উপন্যাস  
@@ -7830,35 +7557,7 @@
 
    </details>
 
-47. **The poem 'Shadhinota Tumi' is written by-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 18 (ET: BIBM)]*  
-   (a) Kazi Nazrul Islam  
-   (b) Ahmed Sofa  
-   (c) Shamsur Rahman  
-   (d) Rabindranath Tagore
-
-   answer: c — Shamsur Rahman  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Shamsur Rahman.** The poem 'স্বাধীনতা তুমি' (*Shadhinota Tumi*, "Freedom, you are...") was written by Shamsur Rahman in 1971.
-
-   Shamsur Rahman wrote this poem during the Liberation War, while living in occupied Dhaka. In it he compares freedom to many everyday, loved things, such as Rabindranath's songs, Nazrul's hair, and a farmer's smile. The poem was printed in his collection *Bondi Shibir Theke* ("From the Prison Camp"), published in 1972.
-
-   Why the other options are wrong:
-   - **(a) Kazi Nazrul Islam** — wrote *Bidrohi* and *Agnibina*, long before 1971.
-   - **(b) Ahmed Sofa** — mainly a novelist and essayist (*Ongko*, *Gabhi Bittanto*).
-   - **(d) Rabindranath Tagore** — died in 1941, so he could not write about the 1971 war.
-
-   **Remember for the exam**
-   - 'Tomake pawar jonno, he Shadhinota' — also Shamsur Rahman, in the same collection *Bondi Shibir Theke*.
-   - 'Asader Shirt' (1969 mass uprising) — Shamsur Rahman.
-   - 'Borno Mala, Amar Dukhini Borno Mala' — Shamsur Rahman (on the Language Movement).
-   - Shamsur Rahman's first book of poems: *Prothom Gan, Dwitiyo Mrittyur Age* (1960).
-
-   </details>
-
-48. **কোনদিন কর্মহীন পূর্ণ অবকাশে বসন্ত বাতাসে অতীতের তীর হতে যে রাত্রে বহিবে দীর্ঘশ্বাস, ঝরা বকুলের কান্না ব্যথিবে আকাশ। উপরিউক্ত চরণের রচয়িতা কে?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+45. **কোনদিন কর্মহীন পূর্ণ অবকাশে বসন্ত বাতাসে অতীতের তীর হতে যে রাত্রে বহিবে দীর্ঘশ্বাস, ঝরা বকুলের কান্না ব্যথিবে আকাশ। উপরিউক্ত চরণের রচয়িতা কে?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) শামসুর রহমান  
    (b) রবীন্দ্রনাথ ঠাকুর  
    (c) কাজী নজরুল ইসলাম  
@@ -7885,7 +7584,7 @@
 
    </details>
 
-49. **মুখরা রমণী বশীকরণ মুনির চৌধুরীর কি ধরনের লেখা?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
+46. **মুখরা রমণী বশীকরণ মুনির চৌধুরীর কি ধরনের লেখা?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
    **Ans:** অনুবাদ নাটক
 
    <details>
@@ -7911,7 +7610,7 @@
 
    </details>
 
-50. **রক্তাক্ত প্রান্তর এর বিষয়বস্তু কি?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
+47. **রক্তাক্ত প্রান্তর এর বিষয়বস্তু কি?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
    **Ans:** পানিপথের তৃতীয় যুদ্ধ
 
    <details>
@@ -7934,7 +7633,7 @@
 
    </details>
 
-51. **ঠাকুরমার ঝুলি কোন ধরনের রচনা?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+48. **ঠাকুরমার ঝুলি কোন ধরনের রচনা?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** রূপকথা
 
    <details>
@@ -7958,7 +7657,7 @@
 
    </details>
 
-52. **আত্মঘাতী বাঙালি কার রচিত গ্রন্থ?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+49. **আত্মঘাতী বাঙালি কার রচিত গ্রন্থ?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** নীরদ চন্দ্র চৌধুরী
 
    <details>
@@ -7977,7 +7676,7 @@
 
    </details>
 
-53. **কাজী নজরুল ইসলাম সম্পাদিত সাহিত্য পত্রিকা কোনটি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+50. **কাজী নজরুল ইসলাম সম্পাদিত সাহিত্য পত্রিকা কোনটি?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** ধূমকেতু
 
    <details>
@@ -7999,7 +7698,7 @@
 
    </details>
 
-54. **বাংলা সাহিত্যের প্রথম মুসলিম কবি কে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+51. **বাংলা সাহিত্যের প্রথম মুসলিম কবি কে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** শাহ মুহম্মদ সগীর
 
    <details>
@@ -8020,7 +7719,7 @@
 
    </details>
 
-55. **চাচা কাহিনীর লেখক কে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+52. **চাচা কাহিনীর লেখক কে?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** সৈয়দ মুজতবা আলী
 
    <details>
@@ -8044,7 +7743,7 @@
 
    </details>
 
-56. **বাংলা সাহিত্যের প্রথম মহিলা ঔপন্যাসিক কে?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
+53. **বাংলা সাহিত্যের প্রথম মহিলা ঔপন্যাসিক কে?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
    ক) বেগম রোকেয়া  
    খ) সুফিয়া কামাল  
    গ) স্বর্ণকুমারী দেবী  
@@ -8075,7 +7774,7 @@
 
    </details>
 
-57. **‘প্রাগৈতিহাসিক’ গল্পের রচয়িতা কে?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+54. **‘প্রাগৈতিহাসিক’ গল্পের রচয়িতা কে?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) মানিক বন্দ্যোপাধ্যায়  
    (খ) বিভূতিভূষণ বন্দ্যোপাধ্যায়  
    (গ) আবু জাফর শামসুদ্দিন  
@@ -8104,7 +7803,7 @@
 
    </details>
 
-58. **ভাষা আন্দোলনের পটভূমিতে রচিত নাটক কোনটি?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+55. **ভাষা আন্দোলনের পটভূমিতে রচিত নাটক কোনটি?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) রক্ত  
    (খ) মাকড়সা  
    (গ) ফেরি আসছে  
@@ -8135,7 +7834,7 @@
 
    </details>
 
-59. **প্রথম বাংলা সাময়িক পত্র কোনটি?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+56. **প্রথম বাংলা সাময়িক পত্র কোনটি?** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
    (ক) বেঙ্গল গেজেট  
    (খ) দিগদর্শন  
    (গ) বঙ্গদূত  
@@ -8168,7 +7867,7 @@
 
    </details>
 
-60. **‘অচলা’ কোন উপন্যাসের চরিত্র?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+57. **‘অচলা’ কোন উপন্যাসের চরিত্র?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) দত্তা  
    (খ) দেনা পাওনা  
    (গ) গৃহদাহ  
@@ -8202,7 +7901,7 @@
 
    </details>
 
-61. **বাংলা সাহিত্যের প্রথম মুসলমান কবি হচ্ছেন–** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+58. **বাংলা সাহিত্যের প্রথম মুসলমান কবি হচ্ছেন–** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) দৌলত উজির বাহরাম খান  
    (খ) আলাউল  
    (গ) শাহ্ মুহাম্মদ সগীর  
@@ -8234,7 +7933,7 @@
 
    </details>
 
-62. **কাজী নজরুল ইসলামের জন্ম তারিখ কোনটি?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+59. **কাজী নজরুল ইসলামের জন্ম তারিখ কোনটি?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) ১১ জ্যৈষ্ঠ  
    (খ) ২২ শ্রাবণ  
    (গ) ১২ ভাদ্র  
@@ -8267,7 +7966,7 @@
 
    </details>
 
-63. **সবুজপত্র পত্রিকা বাংলা সাহিত্যে কোন ভাষারীতির প্রবর্তনে অগ্রণী ভূমিকা রেখেছে?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+60. **সবুজপত্র পত্রিকা বাংলা সাহিত্যে কোন ভাষারীতির প্রবর্তনে অগ্রণী ভূমিকা রেখেছে?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) সাধুভাষা  
    (খ) চলিত ভাষা  
    (গ) উপভাষা  
@@ -8295,7 +7994,7 @@
 
    </details>
 
-64. **কোন উপন্যাসটি মুক্তিযুদ্ধভিত্তিক?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+61. **কোন উপন্যাসটি মুক্তিযুদ্ধভিত্তিক?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) ক্রীতদাসের হাসি  
    (খ) হাঙর নদী গ্রেনেড  
    (গ) আব্দুল্লাহ  
@@ -8328,7 +8027,7 @@
 
    </details>
 
-65. **‘বই পড়া’ প্রবন্ধটি কার লেখা?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+62. **‘বই পড়া’ প্রবন্ধটি কার লেখা?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) রবীন্দ্রনাথ ঠাকুর  
    (খ) প্রমথ চৌধুরী  
    (গ) মোতাহের হোসেন চৌধুরী  
@@ -8357,7 +8056,7 @@
 
    </details>
 
-66. **ভারতচন্দ্র রায়গুণাকর কোন কাব্য রচনা করেছেন?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+63. **ভারতচন্দ্র রায়গুণাকর কোন কাব্য রচনা করেছেন?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) অভয়া মঙ্গল  
    (খ) শিব মঙ্গল  
    (গ) অন্নদা মঙ্গল  
@@ -8392,7 +8091,7 @@
 
    </details>
 
-67. **কোন গ্রন্থটি কাজী নজরুল ইসলামের লেখা নয়?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+64. **কোন গ্রন্থটি কাজী নজরুল ইসলামের লেখা নয়?** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) আরেক ফাল্গুন  
    (খ) ব্যথার দান  
    (গ) রিক্তের বেদন  
@@ -8426,7 +8125,7 @@
 
    </details>
 
-68. **গীতাঞ্জলি কোন সালে প্রকাশিত হয়** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
+65. **গীতাঞ্জলি কোন সালে প্রকাশিত হয়** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
    ক) ১৯১১  
    খ) ১৯১৩  
    গ) ১৯১২  
@@ -8460,7 +8159,7 @@
 
    </details>
 
-69. **‘বঙ্গীয় মুসলমান সাহিত্য সমাজ’ প্রতিষ্ঠিত হয় কত সালে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 51 (ET: N/A)]*  
+66. **‘বঙ্গীয় মুসলমান সাহিত্য সমাজ’ প্রতিষ্ঠিত হয় কত সালে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 51 (ET: N/A)]*  
    (ক) ১৯০৭ সালে  
    (খ) ১৯০৯ সালে  
    (গ) ১৯১১ সালে  
@@ -8495,7 +8194,7 @@
 
    </details>
 
-70. **বাংলা ভাষার ছন্দের যাদুকর কাকে বলা হয়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+67. **বাংলা ভাষার ছন্দের যাদুকর কাকে বলা হয়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) মাইকেল মধুসূদন দত্ত  
    (খ) সত্যেন্দ্রনাথ দত্ত  
    (গ) কাজী নজরুল ইসলাম  
@@ -8528,7 +8227,7 @@
 
    </details>
 
-71. **রবীন্দ্রনাথের কোন ছোট গল্পটি উপন্যাসের পর্যায়ে পড়ে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+68. **রবীন্দ্রনাথের কোন ছোট গল্পটি উপন্যাসের পর্যায়ে পড়ে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) পোস্টমাস্টার  
    (খ) খোকাবাবুর প্রত্যাবর্তন  
    (গ) ছুটি  
@@ -8554,7 +8253,7 @@
 
    </details>
 
-72. **‘কাঁদো নদী কাঁদো’- এর রচয়িতা কে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+69. **‘কাঁদো নদী কাঁদো’- এর রচয়িতা কে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) মুনীর চৌধুরী  
    (খ) মানিক বন্দ্যোপাধ্যায়  
    (গ) শহীদুল্লাহ কায়সার  
@@ -8586,7 +8285,7 @@
 
    </details>
 
-73. **বাংলা সাহিত্যে কখন গদ্যের সূচনা হয়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+70. **বাংলা সাহিত্যে কখন গদ্যের সূচনা হয়?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) ষোড়শ শতকে  
    (খ) নবম শতকে  
    (গ) ত্রয়োদশ শতকে  
@@ -8620,7 +8319,7 @@
 
    </details>
 
-74. **কোন গ্রন্থটি মহাকাব্য?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+71. **কোন গ্রন্থটি মহাকাব্য?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) অবকাশ রঞ্জিকা  
    (খ) বৃত্রসংহার  
    (গ) বিরহ বিলাপ  
@@ -8654,7 +8353,7 @@
 
    </details>
 
-75. **বাঙালি রচিত বাংলা অক্ষরে মুদ্রিত প্রথম গ্রন্থ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+72. **বাঙালি রচিত বাংলা অক্ষরে মুদ্রিত প্রথম গ্রন্থ কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) মহারাজা কৃষ্ণচন্দ্র চরিত্র  
    (খ) বাজাবলি  
    (গ) রাজা প্রতাপাদিত্য চরিত্র  
@@ -8686,7 +8385,7 @@
 
    </details>
 
-76. **'আমার দেখা নয়াচীন' গ্রন্থের লেখক কে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+73. **'আমার দেখা নয়াচীন' গ্রন্থের লেখক কে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) শেখ মুজিবুর রহমান  
    (খ) আনোয়ার পাশা  
    (গ) শেখ হাসিনা  
@@ -8718,7 +8417,7 @@
 
    </details>
 
-77. **মধ্যযুগের বাংলা সাহিত্যের প্রথম মুসলমান কবি কে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+74. **মধ্যযুগের বাংলা সাহিত্যের প্রথম মুসলমান কবি কে?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) আলাওল  
    (খ) শাহ মুহম্মদ সগীর  
    (গ) কায়কোবাদ  
@@ -8750,7 +8449,7 @@
 
    </details>
 
-78. **বাংলা সাহিত্যের প্রাচীনতম শাখা কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+75. **বাংলা সাহিত্যের প্রাচীনতম শাখা কোনটি?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) ছোটগল্প  
    (খ) কাব্য  
    (গ) নাটক  
@@ -8782,7 +8481,7 @@
 
    </details>
 
-79. **ফররুখ আহমেদের 'নৌফেল ও হাতেম' কোন শ্রেণির নাটক?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+76. **ফররুখ আহমেদের 'নৌফেল ও হাতেম' কোন শ্রেণির নাটক?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) সামাজিক নাটক  
    (খ) প্রেমমূলক নাটক  
    (গ) কাব্যধর্মী নাটক  
@@ -8817,7 +8516,7 @@
 
    </details>
 
-80. **কোনটি মুক্তিযুদ্ধভিত্তিক উপন্যাস?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+77. **কোনটি মুক্তিযুদ্ধভিত্তিক উপন্যাস?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) একাত্তর কথা কয়  
    (খ) আগুনের পরশমণি  
    (গ) একাত্তরের দিনগুলি  
@@ -8851,7 +8550,7 @@
 
    </details>
 
-81. **‘সবার উপরে মানুষ সত্য, তাহার উপরে নাই’- কে বলেছেন?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+78. **‘সবার উপরে মানুষ সত্য, তাহার উপরে নাই’- কে বলেছেন?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) চণ্ডীদাস  
    (খ) বিদ্যাপতি  
    (গ) রামকৃষ্ণ পরমহংস  
@@ -8884,7 +8583,7 @@
 
    </details>
 
-82. **কাজী নজরুল ইসলামের অগ্নিবীণা কাব্যের প্রথম কবিতা কোনটি?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+79. **কাজী নজরুল ইসলামের অগ্নিবীণা কাব্যের প্রথম কবিতা কোনটি?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** প্রলয়োল্লাস
 
    <details>
@@ -8911,7 +8610,7 @@
 
    </details>
 
-83. **“রক্তাক্ত প্রান্তর” নাটকটির রচয়িতা কে? **Ans: মুনীর চৌধুরী**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+80. **“রক্তাক্ত প্রান্তর” নাটকটির রচয়িতা কে? **Ans: মুনীর চৌধুরী**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -8935,7 +8634,7 @@
 
    </details>
 
-84. **আমি কিংবদন্তীর কথা বলছি’ কবিতাটির লেখক কে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+81. **আমি কিংবদন্তীর কথা বলছি’ কবিতাটির লেখক কে?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: আবু জাফর ওবায়দুল্লাহ
 
    <details>
@@ -8957,7 +8656,7 @@
 
    </details>
 
-85. **‘তিতাস একটি নদীর নাম’ উপন্যাসটি রচয়িতা কে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
+82. **‘তিতাস একটি নদীর নাম’ উপন্যাসটি রচয়িতা কে?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 60 (ET: BUET)]*  
    a) তারাশংকর বন্দ্যোপাধ্যায়  
    b) বন্দে আলী মিঞা  
    c) জহির রায়হান  
@@ -8989,7 +8688,7 @@
 
    </details>
 
-86. **'পদ্মাবতী' কাব্যের রচয়িতা কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+83. **'পদ্মাবতী' কাব্যের রচয়িতা কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) আলাওল  
    (খ) সৈয়দ সুলতান  
    (গ) দৌলত উজির বাহরাম খান  
@@ -9020,7 +8719,7 @@
 
    </details>
 
-87. **'তত্ত্ববোধিনী' পত্রিকার সম্পাদক কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+84. **'তত্ত্ববোধিনী' পত্রিকার সম্পাদক কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) অক্ষয় কুমার দত্ত  
    (খ) রবীন্দ্রনাথ ঠাকুর  
    (গ) মোজাম্মেল হক  
@@ -9053,7 +8752,7 @@
 
    </details>
 
-88. **‘চর্যাপদ’ আবিষ্কৃত হয় কত সালে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+85. **‘চর্যাপদ’ আবিষ্কৃত হয় কত সালে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) ১৯০৫ সালে  
    (খ) ১৯০৬ সালে  
    (গ) ১৯০৭ সালে  
@@ -9086,7 +8785,7 @@
 
    </details>
 
-89. **রবীন্দ্রনাথ ঠাকুরের ‘শেষের কবিতা’ একটি—** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+86. **রবীন্দ্রনাথ ঠাকুরের ‘শেষের কবিতা’ একটি—** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) উপন্যাস  
    (খ) কাব্যগ্রন্থ  
    (গ) নাটক  
@@ -9119,7 +8818,7 @@
 
    </details>
 
-90. **‘প্রাগৈতিহাসিক’ গল্পটি কার রচনা?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+87. **‘প্রাগৈতিহাসিক’ গল্পটি কার রচনা?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) শাহেদ আলী  
    (খ) রাজশেখর বসু  
    (গ) মানিক বন্দ্যোপাধ্যায়  
@@ -9153,7 +8852,7 @@
 
    </details>
 
-91. **মুক্তিযুদ্ধভিত্তিক উপন্যাস কোনটি?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+88. **মুক্তিযুদ্ধভিত্তিক উপন্যাস কোনটি?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) আগুনের পরশমণি  
    (খ) খোয়াবনামা  
    (গ) আরেক ফাল্গুন  
@@ -9184,7 +8883,7 @@
 
    </details>
 
-92. **‘আমার দেখা নয়াচীন’ গ্রন্থের রচয়িতা কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+89. **‘আমার দেখা নয়াচীন’ গ্রন্থের রচয়িতা কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) জামিল চৌধুরী  
    (খ) ড. মুহম্মদ শহীদুল্লাহ  
    (গ) আহমদ শরীফ  
@@ -9216,7 +8915,7 @@
 
    </details>
 
-93. **“মেঘদূত” কাব্যটি কার লেখা?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+90. **“মেঘদূত” কাব্যটি কার লেখা?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) দ্বিজমাধব  
    (খ) বড়ুচণ্ডীদাস  
    (গ) চণ্ডী দাস  
@@ -9249,7 +8948,7 @@
 
    </details>
 
-94. **‘ভোরের পাখি’ কার ছদ্ম নাম?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+91. **‘ভোরের পাখি’ কার ছদ্ম নাম?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) রবীন্দ্রনাথ ঠাকুর  
    (খ) বিহারীলাল চক্রবর্তী  
    (গ) কায়কোবাদ  
@@ -9283,7 +8982,7 @@
 
    </details>
 
-95. **‘পায়ের আওয়াজ পাওয়া যায়’ নাটকটির লেখক কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+92. **‘পায়ের আওয়াজ পাওয়া যায়’ নাটকটির লেখক কে?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) আব্দুল্লাহ আল মামুন  
    (খ) সেলিম আল দিন  
    (গ) সৈয়দ শামসুল হক  
@@ -9316,7 +9015,7 @@
 
    </details>
 
-96. **কোনটি কাজী নজরুল ইসলামের রচনা?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+93. **কোনটি কাজী নজরুল ইসলামের রচনা?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) গৃহদাহ  
    (খ) মৃত্যুক্ষুধা  
    (গ) কাশাবনের কন্যা  
@@ -9350,7 +9049,7 @@
 
    </details>
 
-97. **ইসলামের ইতিহাস ও ঐতিহ্য কোন কাব্যের উপজীব্য?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+94. **ইসলামের ইতিহাস ও ঐতিহ্য কোন কাব্যের উপজীব্য?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
    **Ans:** সাত সাগরের মাঝি- ফররুখ আহমদ
 
    <details>
@@ -9376,7 +9075,7 @@
 
    </details>
 
-98. **কোনটি জসিম উদ্দিনের নাটক?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
+95. **কোনটি জসিম উদ্দিনের নাটক?** *[BCIC Assistant Programmer 2022 compact it 61 (ET: BUET)]*  
    (ক) রাখালী  
    (খ) মাটির কান্না  
    (গ) বেদের মেয়ে  
@@ -9410,7 +9109,7 @@
 
    </details>
 
-99. **‘রক্তাক্ত প্রান্তর’ নাটকের পটভূমি–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
+96. **‘রক্তাক্ত প্রান্তর’ নাটকের পটভূমি–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) পলাশীর যুদ্ধ  
    b) ভাষা আন্দোলন  
    c) পানিপথের যুদ্ধ  
@@ -9442,7 +9141,7 @@
 
    </details>
 
-100. **বাংলাদেশের নাটকে ‘কথানাট্যের’ পথিকৃৎ–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
+97. **বাংলাদেশের নাটকে ‘কথানাট্যের’ পথিকৃৎ–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) সেলিম আল দীন  
    b) সৈয়দ শামসুল হক  
    c) আব্দুল্লাহ আল মামুন  
@@ -9475,7 +9174,7 @@
 
    </details>
 
-101. **‘তুমি আসবে বলে হে স্বাধীনতা’- কার রচনা?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
+98. **‘তুমি আসবে বলে হে স্বাধীনতা’- কার রচনা?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) আবু জাফর ওবায়দুল্লাহ  
    b) আল মাহমুদ  
    c) শামসুর রাহমান  
@@ -9508,7 +9207,7 @@
 
    </details>
 
-102. **চর্যাপদে কোন পদকর্তার রচনা সর্বাধিক?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
+99. **চর্যাপদে কোন পদকর্তার রচনা সর্বাধিক?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) লুই পা  
    b) ভুসুক পা  
    c) কাহ্ন পা  
@@ -9543,7 +9242,7 @@
 
    </details>
 
-103. **‘শোকার্ত তরবারী’ কাব্যগ্রন্থের রচয়িতা কে?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+100. **‘শোকার্ত তরবারী’ কাব্যগ্রন্থের রচয়িতা কে?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. শামসুর রহমান  
    b. আল মাহমুদ  
    c. হাসান হাফিজুর রহমান  
@@ -9579,7 +9278,7 @@
 
    </details>
 
-104. **মহাকাব্যিক উপন্যাস নয় কোনটি?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+101. **মহাকাব্যিক উপন্যাস নয় কোনটি?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. সংশপ্তক  
    b. গায়ত্রী সন্ধ্যা  
    c. আগুন পাখি  
@@ -9613,7 +9312,7 @@
 
    </details>
 
-105. **‘বিমলা-কুমুদিনী’ কোন দুটি উপন্যাসের কেন্দ্রীয় চরিত্র?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+102. **‘বিমলা-কুমুদিনী’ কোন দুটি উপন্যাসের কেন্দ্রীয় চরিত্র?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. ঘরে-বাইরে, যোগাযোগ  
    b. চতুরঙ্গ, যোগাযোগ  
    c. ঘরে-বাইরে, শেষের কবিতা  
@@ -9648,7 +9347,7 @@
 
    </details>
 
-106. **মোহাম্মদ নাসিরউদ্দিন কোন পত্রিকা সম্পাদনা করেছিলেন?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+103. **মোহাম্মদ নাসিরউদ্দিন কোন পত্রিকা সম্পাদনা করেছিলেন?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. মোসলেম ভারত  
    b. প্রগতি  
    c. সওগাত  
@@ -9676,7 +9375,7 @@
 
    </details>
 
-107. **বৈষ্ণব পদাবলির সঙ্গে কোন তথ্য সম্পর্কিত?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+104. **বৈষ্ণব পদাবলির সঙ্গে কোন তথ্য সম্পর্কিত?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) সন্ধ্যাভাষা  
    b) অভিভাষা  
    c) ব্রজবুলি  
@@ -9706,7 +9405,7 @@
 
    </details>
 
-108. **‘কেন পান্থ ক্ষান্ত হও হেরি দীর্ঘ পথ’- কার লেখা?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+105. **‘কেন পান্থ ক্ষান্ত হও হেরি দীর্ঘ পথ’- কার লেখা?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) কৃষ্ণচন্দ্র মজুমদার  
    b) ঈশ্বরচন্দ্র গুপ্ত  
    c) কামিনী রায়  
@@ -9733,7 +9432,7 @@
 
    </details>
 
-109. **বাংলা গদ্যের জনক কে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+106. **বাংলা গদ্যের জনক কে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) ঈশ্বরচন্দ্র বিদ্যাসাগর  
    b) বঙ্কিমচন্দ্র চট্টোপাধ্যায়  
    c) উইলিয়াম কেরি  
@@ -9760,7 +9459,7 @@
 
    </details>
 
-110. **বাংলা ভাষার আদি নিদর্শন চর্যাপদ আবিষ্কৃত হয় কত সালে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+107. **বাংলা ভাষার আদি নিদর্শন চর্যাপদ আবিষ্কৃত হয় কত সালে?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) ২০০৭  
    খ) ১৯০৭  
    c) ১৯০৯  
@@ -9796,7 +9495,7 @@
 
    </details>
 
-111. **বাংলা কথ্য ভাষার আদি গ্রন্থ কোনটি?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+108. **বাংলা কথ্য ভাষার আদি গ্রন্থ কোনটি?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) প্রভু যিশুর বাণী  
    b) কৃপার শাস্ত্রের অর্থভেদ  
    c) ফুলমণি ও করুণার  
@@ -9823,7 +9522,7 @@
 
    </details>
 
-112. **মুক্তিযুদ্ধের পটভূমিতে রচিত কাব্যগ্রন্থ কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+109. **মুক্তিযুদ্ধের পটভূমিতে রচিত কাব্যগ্রন্থ কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
    (a) নেকড়ে অরণ্য  
    (b) বন্দী শিবির থেকে  
    (c) নিষিদ্ধ লোবান  
@@ -9851,7 +9550,7 @@
 
    </details>
 
-113. **কাজী নজরুল ইসলামের 'অগ্নি-বীণা' কাব্যের প্রথম কবিতা কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+110. **কাজী নজরুল ইসলামের 'অগ্নি-বীণা' কাব্যের প্রথম কবিতা কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
    (a) আগমনী  
    (b) কোরবানী  
    (c) প্রলয়োল্লাস  
@@ -9880,7 +9579,7 @@
 
    </details>
 
-114. **কোনটি রবীন্দ্রনাথ ঠাকুরের কাব্যগ্রন্থ?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+111. **কোনটি রবীন্দ্রনাথ ঠাকুরের কাব্যগ্রন্থ?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
    (a) শেষ লেখা  
    (b) শেষ প্রশ্ন  
    (c) শেষ কথা  
@@ -9915,7 +9614,7 @@
 
    </details>
 
-115. **মুনীর চৌধুরীর 'মুখরা রমণী বশীকরণ' একটি-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+112. **মুনীর চৌধুরীর 'মুখরা রমণী বশীকরণ' একটি-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
    (a) উপন্যাস  
    (b) ছোটগল্প  
    (c) প্রবন্ধ  
@@ -9950,7 +9649,7 @@
 
    </details>
 
-116. **'বিষাদ সিন্ধু' একটি-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+113. **'বিষাদ সিন্ধু' একটি-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) গবেষণা গ্রন্থ  
    (b) ধর্মবিষয়ক প্রবন্ধ  
    (c) ইতিহাস আশ্রয়ী উপন্যাস  
@@ -9978,7 +9677,7 @@
 
    </details>
 
-117. **বাংলা কথ্য ভাষার আদি গ্রন্থ কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+114. **বাংলা কথ্য ভাষার আদি গ্রন্থ কোনটি?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) প্রভু যিশুর বাণী  
    (b) কৃপার শাস্ত্রের অর্থভেদ  
    (c) ফুলমণি ও করুণার বিবরণ  
@@ -10005,7 +9704,7 @@
 
    </details>
 
-118. **'দুহাতে দুই আদিম পাথর'- কার রচিত কাব্য গ্রন্থ?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+115. **'দুহাতে দুই আদিম পাথর'- কার রচিত কাব্য গ্রন্থ?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
    (a) শামসুর রাহমান  
    (b) আহসান হাবীব  
    (c) শহীদ কাদরী  
@@ -10041,7 +9740,7 @@
 
    </details>
 
-119. **কোনটি মুক্তিযুদ্ধ ভিত্তিক উপন্যাস?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+116. **কোনটি মুক্তিযুদ্ধ ভিত্তিক উপন্যাস?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
    (a) নিষিদ্ধ লোবান  
    (b) পায়ের আওয়াজ পাওয়া যায়  
    (c) মৃত্যুক্ষুধা  
@@ -10075,7 +9774,7 @@
 
    </details>
 
-120. **রবীন্দ্রনাথ ঠাকুর ও কাজী নজরুল ইসলামের বয়সের পার্থক্য কত?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
+117. **রবীন্দ্রনাথ ঠাকুর ও কাজী নজরুল ইসলামের বয়সের পার্থক্য কত?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
    ক) ৩২ বছর  
    খ) ৩৮ বছর  
    গ) ৪২ বছর  
@@ -10110,7 +9809,7 @@
 
    </details>
 
-121. **"সুশিক্ষিত লোক মাত্রই স্বশিক্ষিত" এই উক্তি কার?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
+118. **"সুশিক্ষিত লোক মাত্রই স্বশিক্ষিত" এই উক্তি কার?** *[Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021 compact it 137 (ET: BUET)]*  
    ক) রবীন্দ্রনাথ ঠাকুর  
    খ) কাজী আব্দুল ওদুদ  
    গ) লুৎফর রহমান  
@@ -10139,7 +9838,7 @@
 
    </details>
 
-122. **“যে সবে বঙ্গেতে জন্মি হিংসেই বঙ্গবাণী/ সে সব কাহার জন্ম নির্ণয় ন’ জানি।” কবিতাটি কার রচনা?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+119. **“যে সবে বঙ্গেতে জন্মি হিংসেই বঙ্গবাণী/ সে সব কাহার জন্ম নির্ণয় ন’ জানি।” কবিতাটি কার রচনা?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. আলাওল  
    B. আব্দুল হাকিম  
    C. চণ্ডীদাস  
@@ -10166,7 +9865,7 @@
 
    </details>
 
-123. **দ্বার বন্ধ করে ভ্রমটাকে রুধি, সত্য বলে, আমি কোথা দিয়ে ঢুকি” নীতিকবিতাংশটির রচয়িতা কে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+120. **দ্বার বন্ধ করে ভ্রমটাকে রুধি, সত্য বলে, আমি কোথা দিয়ে ঢুকি” নীতিকবিতাংশটির রচয়িতা কে?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. লালন শাহ  
    B. মাইকেল মধুসূদন দত্ত  
    C. রবীন্দ্রনাথ ঠাকুর  
@@ -10193,7 +9892,7 @@
 
    </details>
 
-124. **'শেখ রাসেল' কে লিখেছেন?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
+121. **'শেখ রাসেল' কে লিখেছেন?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 134 (ET: N/A)]*  
    a) শেখ মুজিবুর রহমান  
    b) শেখ হাসিনা  
    c) শেখ রেহেনা  
@@ -10220,7 +9919,7 @@
 
    </details>
 
-125. **ছন্দের জাদুকর কোন কবি?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+122. **ছন্দের জাদুকর কোন কবি?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. সুকুমার রায়  
    খ. সত্যেন্দ্রনাথ দত্ত  
    গ. আল মাহমুদ  
@@ -10256,7 +9955,7 @@
 
    </details>
 
-126. **শেষের কবিতা কোন ধরনের রচনা?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+123. **শেষের কবিতা কোন ধরনের রচনা?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. কবিতা  
    খ. উপন্যাস  
    গ. গল্প  
@@ -10284,7 +9983,7 @@
 
    </details>
 
-127. **কোনটি রবীন্দ্রনাথ ঠাকুরের কাব্য নয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+124. **কোনটি রবীন্দ্রনাথ ঠাকুরের কাব্য নয়?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) মানসী  
    (খ) সোনার তরী  
    (গ) চোখের বালি  
@@ -10321,7 +10020,7 @@
 
    </details>
 
-128. **পল্লী কবি জসিম উদ্দীনের জন্মস্থান-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+125. **পল্লী কবি জসিম উদ্দীনের জন্মস্থান-** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) গোপালগঞ্জ  
    (খ) ফরিদপুর  
    (গ) পিরোজপুর  
@@ -10350,7 +10049,7 @@
 
    </details>
 
-129. **শওকত ওসমান কবে জন্ম গ্রহণ করেন?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
+126. **শওকত ওসমান কবে জন্ম গ্রহণ করেন?** *[BPSC Senior Instructor (MEW) 2021 compact it 143 (ET: N/A)]*  
    (ক) ১৯২২ সালে  
    (খ) ১৯১৭ সালে  
    (গ) ১৯২৫ সালে  
@@ -10384,7 +10083,7 @@
 
    </details>
 
-130. **“নীল ময়ূরের যৌবন” উপন্যাস এর রচয়িতার নাম-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+127. **“নীল ময়ূরের যৌবন” উপন্যাস এর রচয়িতার নাম-** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
    (ক) সুফিয়া কামাল  
    (খ) রাজিয়া বেগম  
    (গ) রাবেয়া খাতুন  
@@ -10417,7 +10116,7 @@
 
    </details>
 
-131. **“কাশবনের কন্যা”-উপন্যাসের রচয়িতার নাম কি?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+128. **“কাশবনের কন্যা”-উপন্যাসের রচয়িতার নাম কি?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
    (ক) সৈয়দ ওয়ালিউল্লাহ  
    (খ) আবু জাফর শামসুদ্দিন  
    (গ) শামসুদ্দিন আবুল কালাম  
@@ -10443,7 +10142,7 @@
 
    </details>
 
-132. **ঢাকা বিশ্ববিদ্যালয়ে কোন তারিখে রবীন্দ্রনাথ ঠাকুর তাঁর প্রথম বক্তৃতা করেন-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+129. **ঢাকা বিশ্ববিদ্যালয়ে কোন তারিখে রবীন্দ্রনাথ ঠাকুর তাঁর প্রথম বক্তৃতা করেন-** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (ক) ১৯২৬ সালের ১০ই ফেব্রুয়ারি  
    (খ) ১৯২৮ সালের ১০ই এপ্রিল  
    (গ) ১৯৩০ সালের ১০ই মে  
@@ -10475,7 +10174,7 @@
 
    </details>
 
-133. **প্রমথ চৌধুরীর ছদ্মনাম কী?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+130. **প্রমথ চৌধুরীর ছদ্মনাম কী?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (ক) হুতোমপেঁচা  
    (খ) অবধূত  
    (গ) বীরবল  
@@ -10512,7 +10211,7 @@
 
    </details>
 
-134. **মুক্তিযুদ্ধের পটভূমিতে লেখা কাব্যগ্রন্থ কোনটি?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+131. **মুক্তিযুদ্ধের পটভূমিতে লেখা কাব্যগ্রন্থ কোনটি?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (ক) নিষিদ্ধ লোবান  
    (খ) নেকড়ে অরণ্য  
    (গ) রাত্রিশেষ  
@@ -10542,7 +10241,7 @@
 
    </details>
 
-135. **বাংলাদেশের রণসংগীতের রচয়িতা কে?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+132. **বাংলাদেশের রণসংগীতের রচয়িতা কে?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (ক) ফররুখ আহমদ  
    (খ) মহাদেব সাহা  
    (গ) আল মাহমুদ  
@@ -10574,7 +10273,7 @@
 
    </details>
 
-136. **বাংলা সাহিত্যে সার্থক মহাকাব্যের রচয়িতা-** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+133. **বাংলা সাহিত্যে সার্থক মহাকাব্যের রচয়িতা-** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (ক) নবীন চন্দ্র  
    (খ) মাইকেল মধুসূদন দত্ত  
    (গ) মীর মশাররফ হোসেন  
@@ -10603,7 +10302,7 @@
 
    </details>
 
-137. **“রচনায় শিল্পগুণ” প্রবন্ধটি কার লেখা?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+134. **“রচনায় শিল্পগুণ” প্রবন্ধটি কার লেখা?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (ক) ঈশ্বর চন্দ্র বিদ্যাসাগর  
    (খ) বঙ্কিম চন্দ্র চট্টোপাধ্যায়  
    (গ) প্যারীচাঁদ মিত্র  
@@ -10633,7 +10332,7 @@
 
    </details>
 
-138. **“দৈনিক আজাদ” পত্রিকার সম্পাদকের নাম কী?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+135. **“দৈনিক আজাদ” পত্রিকার সম্পাদকের নাম কী?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (ক) মোহাম্মদ আকরাম খাঁ  
    (খ) আহমদ ছফা  
    (গ) সিকান্দার আবু জাফর  
@@ -10668,7 +10367,7 @@
 
    </details>
 
-139. **“লালসালু” সৈয়দ ওয়ালিউল্লাহর কোনজাতীয় রচনা?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+136. **“লালসালু” সৈয়দ ওয়ালিউল্লাহর কোনজাতীয় রচনা?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (ক) উপন্যাস  
    (খ) ছোটগল্প  
    (গ) নাটক  
@@ -10701,7 +10400,7 @@
 
    </details>
 
-140. **ভাষা আন্দোলনের পটভূমিতে কবর নাটকটি রচনা করেন-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 170 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
+137. **ভাষা আন্দোলনের পটভূমিতে কবর নাটকটি রচনা করেন-** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 170 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
    (a) কবীর চৌধুরী  
    (b) সৈয়দ শামসুল হক  
    (c) সেলিম আল দীন  
@@ -10734,7 +10433,7 @@
 
    </details>
 
-141. **'একটি ধানের শীষের উপর একটি শিশির বিন্দু'- পঙক্তিটির রচয়িতা কে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+138. **'একটি ধানের শীষের উপর একটি শিশির বিন্দু'- পঙক্তিটির রচয়িতা কে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
    (a) দ্বিজেন্দ্রনাথ ঠাকুর  
    (b) জীবনানন্দ দাস  
    (c) রবীন্দ্রনাথ ঠাকুর  
@@ -10763,7 +10462,7 @@
 
    </details>
 
-142. **'স্বদেশে পূজ্যতে রাজা বিদ্বান সর্বত্র পূজ্যতে'- এ শ্লোকের রচয়িতা কে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+139. **'স্বদেশে পূজ্যতে রাজা বিদ্বান সর্বত্র পূজ্যতে'- এ শ্লোকের রচয়িতা কে?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
    (a) ভর্তৃহরি  
    (b) স্বামী সদানন্দ  
    (c) চাণক্য পণ্ডিত  
@@ -10792,7 +10491,7 @@
 
    </details>
 
-143. **বাংলা কাব্যের "চিত্ররূপময়" কবি-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+140. **বাংলা কাব্যের "চিত্ররূপময়" কবি-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) রবীন্দ্রনাথ ঠাকুর  
    (b) জীবনানন্দ দাশ  
    (c) শামসুর রাহমান  
@@ -10826,7 +10525,7 @@
 
    </details>
 
-144. **মুক্তিযুদ্ধভিত্তিক উপন্যাস কোনটি?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+141. **মুক্তিযুদ্ধভিত্তিক উপন্যাস কোনটি?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) বনী আদম  
    (b) জীবন আমার বোন  
    (c) সময় অসময়ের বৃত্তান্ত  

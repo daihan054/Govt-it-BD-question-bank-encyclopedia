@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 152 questions
+**Table of Contents** — 7 subtopics · 148 questions
 
 - [Process Management & Scheduling (45)](#process-management--scheduling-45)
   - [Process States & Scheduling (41)](#process-states--scheduling-41)
@@ -8,14 +8,14 @@
   - [File System Mounting (1)](#file-system-mounting-1)
   - [OS Kernel Concept (1)](#os-kernel-concept-1)
 - [OS Concepts & Multiprogramming (29)](#os-concepts--multiprogramming-29)
-- [Virtual Memory & Paging (26)](#virtual-memory--paging-26)
+- [Virtual Memory & Paging (25)](#virtual-memory--paging-25)
 - [Linux Commands & Administration (20)](#linux-commands--administration-20)
   - [Linux/UNIX Commands & Administration (17)](#linuxunix-commands--administration-17)
   - [Windows Networking Utilities (2)](#windows-networking-utilities-2)
   - [Database Roles & Privileges (1)](#database-roles--privileges-1)
-- [Deadlock (14)](#deadlock-14)
+- [Deadlock (13)](#deadlock-13)
 - [File Systems & Disk Management (12)](#file-systems--disk-management-12)
-- [Process Synchronization (6)](#process-synchronization-6)
+- [Process Synchronization (4)](#process-synchronization-4)
 
 <!-- TOC END -->
 
@@ -2471,7 +2471,7 @@
 
    </details>
 
-## Virtual Memory & Paging (26)
+## Virtual Memory & Paging (25)
 
 1. **Which memory allocation strategy selects the smallest free block that fits a request?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) First Fit  
@@ -2714,7 +2714,7 @@
 
    </details>
 
-8. **To keep track of how many frames have been allocated, how many are there, and how many are available, operating system maintain a—** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 894]*  
+8. **To keep track of how many frames have been allocated, how many are there, and how many are available, operating system maintain a—** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 894], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 500]]*  
    (a) Memory table  
    (b) Page table  
    (c) mapping table  
@@ -2748,44 +2748,7 @@
 
    </details>
 
-9. **To keep track of how many frames have been allocated, how many are there, and how many are available, the operating system maintains a—[ কতগুলো ফ্রেম বরাদ্দ হয়েছে, কতগুলো আছে এবং কতগুলো খালি—এগুলো ট্র্যাক করার জন্য OS কী রাখে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 500]]*  
-   (a) Memory table  
-   (b) Page table  
-   (c) Mapping table  
-   (d) Frame table
-
-   answer: d — Frame table  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Frame table.** The OS keeps a *frame table* with one entry for each physical frame of memory, showing whether the frame is free or allocated, and if allocated, to which page of which process.
-
-   In **paging**, physical memory (RAM) is divided into fixed-size blocks called **frames**, and each process's logical memory is divided into blocks of the same size called **pages**. When a process needs memory, the OS must quickly know which frames are free. So it keeps one system-wide **frame table**: entry *i* describes frame *i* (free/allocated, owner process, page number). This tells the OS how many frames exist, how many are allocated and how many are available.
-
-   ![Paging: the CPU's logical address (page number p, offset d) is translated through the page table to a frame number f in physical memory](images/operating-system-paging-pages-to-frames.webp)
-   *Figure: Pages of a process mapped to frames of physical memory through a page table. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-
-   - **(a) Memory table** – not the standard name of this OS structure.
-   - **(b) Page table** – one per *process*; it maps that process's pages to frames, but it does not show which frames in the whole system are free.
-   - **(c) Mapping table** – a general term, not the specific paging structure.
-
-   **Remember for the exam**
-
-   | Structure | One per | Entries indexed by | Purpose |
-   |---|---|---|---|
-   | Page table | Process | Page number | Page → frame mapping |
-   | Frame table | System | Frame number | Free/allocated status of each frame |
-   | Inverted page table | System | Frame number | Combines both: which (process, page) is in each frame |
-   | TLB | CPU (hardware cache) | Recent pages | Speeds up page-table lookups |
-
-   - Page size = frame size. Paging removes **external fragmentation** but can cause **internal fragmentation**.
-
-   </details>
-
-10. **Which of the following page replacement algorithms suffers from Belady’s anomaly?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
+9. **Which of the following page replacement algorithms suffers from Belady’s anomaly?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 8 (ET: BIBM)]*  
    a) FIFO  
    b) LRU  
    c) Optimal Page Replacement  
@@ -2820,7 +2783,7 @@
 
    </details>
 
-11. **A CPU generates 32-bit virtual addresses. The page size is 4 KB. The processor has a translation look-aside buffer (TLB) which can hold a total of 128 page table entries and is 4-way set associative. The minimum size of the TLB tag is:** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
+10. **A CPU generates 32-bit virtual addresses. The page size is 4 KB. The processor has a translation look-aside buffer (TLB) which can hold a total of 128 page table entries and is 4-way set associative. The minimum size of the TLB tag is:** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 24 (ET: BIBM)]*  
    (a) 11 bits  
    (b) 13 bits  
    (c) 15 bits  
@@ -2855,7 +2818,7 @@
 
    </details>
 
-12. **Logical Memory is broken into blocks of the same size called-** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
+11. **Logical Memory is broken into blocks of the same size called-** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
    a) Frames  
    b) Pages  
    c) raids  
@@ -2890,7 +2853,7 @@
 
    </details>
 
-13. **What is the relationship between Paging and Virtual memory?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 570], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+12. **What is the relationship between Paging and Virtual memory?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 570], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
    (ক) Virtual memory came before Paging  
    (খ) When pages are created in disks, it is called a virtual memory  
    (গ) Virtual memory can never be implemented without paging  
@@ -2924,7 +2887,7 @@
 
    </details>
 
-14. **Consider a virtual memory system with FIFO page replacement policy. For an arbitrary page access pattern, increasing the number of page frames in main memory will–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
+13. **Consider a virtual memory system with FIFO page replacement policy. For an arbitrary page access pattern, increasing the number of page frames in main memory will–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) Always decrease the number of page faults  
    b) Always increase the number of page faults  
    c) Sometimes increase the number of page faults  
@@ -2954,7 +2917,7 @@
 
    </details>
 
-15. **Applying the LRU page replacement to the reference string 1 2 4 5 2 1 2 4. The main memory can accommodate pages and it already has pages and 2. Pape I came in before page 2 How many page faults will court?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
+14. **Applying the LRU page replacement to the reference string 1 2 4 5 2 1 2 4. The main memory can accommodate pages and it already has pages and 2. Pape I came in before page 2 How many page faults will court?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
    a) 3  
    b) 4  
    c) 5  
@@ -2994,7 +2957,7 @@
 
    </details>
 
-16. **Consider a virtual memory system where three pages are allocated for real memory. If the page replacement algorithm used is FIFO, how many page replacements take place for the access sequence: 1, 3, 2, 1, 4, 5, 2, 3, 4, 5?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 90 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 947]*  
+15. **Consider a virtual memory system where three pages are allocated for real memory. If the page replacement algorithm used is FIFO, how many page replacements take place for the access sequence: 1, 3, 2, 1, 4, 5, 2, 3, 4, 5?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 90 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 947]*  
    a. 2  
    b. 3  
    c. 4  
@@ -3036,7 +2999,7 @@
 
    </details>
 
-17. **Virtual memory located on:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
+16. **Virtual memory located on:** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
    a) RAM  
    b) CPU  
    c) Flash drive  
@@ -3064,7 +3027,7 @@
 
    </details>
 
-18. **Virtually memory হিসেবে RAM এর পাশাপাশি কোনটি ব্যবহার হয়?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 570]*  
+17. **Virtually memory হিসেবে RAM এর পাশাপাশি কোনটি ব্যবহার হয়?** *[BPSC Assistant Network Engineer 2019 compact it 196 (ET: N/A)], [BPSC Assistant Network Engineer 2019 nipu bhai mcq 570]*  
    A) Cache  
    B) CPU Register  
    C) CD-ROM  
@@ -3092,7 +3055,7 @@
 
    </details>
 
-19. **Memory management scheme by which a computer stores and retrieves data from secondary storage for use in main memory is-** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
+18. **Memory management scheme by which a computer stores and retrieves data from secondary storage for use in main memory is-** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
    A) Paging  
    B) Scheduling  
    C) Batch processing  
@@ -3120,7 +3083,7 @@
 
    </details>
 
-20. **Swap space exists in ---** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
+19. **Swap space exists in ---** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
    A) CPU  
    B) random memory  
    C) primary memory  
@@ -3148,7 +3111,7 @@
 
    </details>
 
-21. **A page fault occurs ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
+20. **A page fault occurs ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
    a. When the page is not in the memory  
    b. When the page is in the memory  
    c. When the process inters into the blocked state  
@@ -3180,7 +3143,7 @@
 
    </details>
 
-22. **____ replaces the page that has not been used for the longest time:** *[49th Special BCS nipu bhai mcq 572], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 846]*  
+21. **____ replaces the page that has not been used for the longest time:** *[49th Special BCS nipu bhai mcq 572], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 846]*  
    (a) MRU  
    (b) LRU  
    (c) FIFO  
@@ -3217,7 +3180,7 @@
 
    </details>
 
-23. **________ uses disk space as an extension of RAM.** *[49th Special BCS nipu bhai mcq 569], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 831]*  
+22. **________ uses disk space as an extension of RAM.** *[49th Special BCS nipu bhai mcq 569], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 831]*  
    (a) Caching  
    (b) Virtual memory  
    (c) Spooling  
@@ -3249,7 +3212,7 @@
 
    </details>
 
-24. **A page fault occurs when:** *[49th Special BCS nipu bhai mcq 570], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 837]*  
+23. **A page fault occurs when:** *[49th Special BCS nipu bhai mcq 570], [49th Special BCS nipu bhai mcq 582], [49th Special BCS (Computer Science) nipu bhai mcq 837]*  
    (a) deadlock happens  
    (b) segmentation starts  
    (c) page is found in memory  
@@ -3284,7 +3247,7 @@
 
    </details>
 
-25. **Thrashing in memory management occurs when:** *[49th Special BCS (Computer Science) nipu bhai mcq 826]*  
+24. **Thrashing in memory management occurs when:** *[49th Special BCS (Computer Science) nipu bhai mcq 826]*  
    (a) Page size is too small  
    (b) CPU utilization is very high  
    (c) The system spends more time swapping pages than executing processes  
@@ -3318,7 +3281,7 @@
 
    </details>
 
-26. **In virtual memory, TLB is used to:** *[49th Special BCS (Computer Science) nipu bhai mcq 827]*  
+25. **In virtual memory, TLB is used to:** *[49th Special BCS (Computer Science) nipu bhai mcq 827]*  
    (a) store instructions  
    (b) control data transfers  
    (c) handle cache misses  
@@ -4049,7 +4012,7 @@
 
    </details>
 
-## Deadlock (14)
+## Deadlock (13)
 
 1. **Which condition is necessary for deadlock?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Preemption  
@@ -4258,7 +4221,7 @@
 
    </details>
 
-7. **A system has 6 identical resources and N processes competing for them. Each process can request at most 2 resources. Which one of the following values of N could lead to a deadlock?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 583], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 894]*  
+7. **A system has 6 identical resources and N processes competing for them. Each process can request at most 2 resources. Which one of the following values of N could lead to a deadlock?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 583], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 894], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 500]]*  
    (a) 1  
    (b) 2  
    (c) 3  
@@ -4296,41 +4259,7 @@
 
    </details>
 
-8. **A system has 6 identical resources and N processes competing for them. Each process can request at most 2 resources. Which one of the following values of N could lead to a deadlock?[ ৬টি একই ধরনের Resource এবং প্রতিটি Process সর্বোচ্চ ২টি Resource চাইতে পারে—কোন N-এ Deadlock হতে পারে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 500]]*  
-   (a) 1  
-   (b) 2  
-   (c) 3  
-   (d) 4
-
-   answer: none of the printed options is correct — see the explanation  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: none of the printed options.** With 6 resources and at most 2 per process, deadlock becomes possible only when N ≥ 6, and every printed value (1, 2, 3, 4) is below that.
-
-   *Deadlock* happens when every process holds some resources and waits for more, and no free resource is left to let anyone finish.
-
-   The worst case is when each process holds one less than its maximum need, here 2 − 1 = 1 resource each. Then:
-   - Resources held = N × 1 = N.
-   - Deadlock is impossible if at least one extra resource is free: $6 \ge N(2-1) + 1$, i.e. $N \le 5$.
-   - With N = 6, all 6 resources are held (one each), each process waits for a second one, and none is free → deadlock.
-
-   Checking the options:
-   - **N = 1, 2, 3:** total demand is at most 6, so every process can always get 2. No deadlock.
-   - **N = 4:** in the worst case 4 resources are held and 2 are free. One process gets its second resource, finishes and releases both. No deadlock.
-
-   This question comes from GATE CS 2015 (Set 2), which printed the same four options (1, 2, 3, 4), so the question itself is defective. Answer keys usually mark option (d): GeeksforGeeks gives (d) 4 using the test "2N > 6", but that only shows that total demand is bigger than supply, not that deadlock can occur. Testbook and Examside instead changed option (d) to 6, the value that really can deadlock.
-
-   **Remember for the exam**
-   - Deadlock-free condition: $R \ge \sum_{i}(\text{max}_i - 1) + 1$. With n processes each needing k: $R \ge n(k-1) + 1$.
-   - Minimum resources to avoid deadlock for n processes needing k each: $n(k-1) + 1$.
-   - Maximum processes that are always safe: $\lfloor (R - 1)/(k - 1) \rfloor$; here (6 − 1)/1 = 5.
-   - Four Coffman conditions: mutual exclusion, hold and wait, no preemption, circular wait.
-
-   </details>
-
-9. **Which one of the following is the deadlock avoidance algorithm?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
+8. **Which one of the following is the deadlock avoidance algorithm?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
    a) banker’s algorithm  
    b) round-robin algorithm  
    c) Elevator algorithm  
@@ -4366,7 +4295,7 @@
 
    </details>
 
-10. **Which of the following is not a deadlock handling strategy?** *[NPCBL Executive Trainee (Software) 2023 compact it 41 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
+9. **Which of the following is not a deadlock handling strategy?** *[NPCBL Executive Trainee (Software) 2023 compact it 41 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*  
    a) Deadlock prevention  
    b) Timeout  
    c) Deadlock detection and recovery  
@@ -4404,7 +4333,7 @@
 
    </details>
 
-11. **A system has 12 magnetic tape drives and 3 processes: PO, PI, and P2. Process PO requires 10 tape drives, P1 requires 4 and P2 requires 9 tape drives. The current allocation tape drives of processes P0, PI and P2 is 5, 2, 2, respectively. Which of the following sequence is a safe sequence?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
+10. **A system has 12 magnetic tape drives and 3 processes: PO, PI, and P2. Process PO requires 10 tape drives, P1 requires 4 and P2 requires 9 tape drives. The current allocation tape drives of processes P0, PI and P2 is 5, 2, 2, respectively. Which of the following sequence is a safe sequence?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
    a) P0, PI, P2  
    b) P1, P2, P0  
    c) P2, P0, P1  
@@ -4450,7 +4379,7 @@
 
    </details>
 
-12. **A computer system has 6 type drives and each process may need 3 type drives. What is the maximum number of processes than is guaranteed to be deadlock free?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 954], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 980], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 986]*  
+11. **A computer system has 6 type drives and each process may need 3 type drives. What is the maximum number of processes than is guaranteed to be deadlock free?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 954], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 980], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 986]*  
    a) 4  
    b) 3  
    c) 2  
@@ -4490,7 +4419,7 @@
 
    </details>
 
-13. **The request and release of resources are-** *[BPSC Assistant Maintenance Engineer 2019 compact it 194 (ET: N/A)]*  
+12. **The request and release of resources are-** *[BPSC Assistant Maintenance Engineer 2019 compact it 194 (ET: N/A)]*  
    (a) Command line  
    (b) Interrupts statements  
    (c) System calls  
@@ -4526,7 +4455,7 @@
 
    </details>
 
-14. **Consider 3 processes (P1, P2, P3) and 2 resources (R1, R2). If P1 holds R1 & requests R2, P2 holds R2 & requests R1, what is the minimum number of additional resource units of R1 or R2 needed to avoid deadlock assuming no preemption?** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
+13. **Consider 3 processes (P1, P2, P3) and 2 resources (R1, R2). If P1 holds R1 & requests R2, P2 holds R2 & requests R1, what is the minimum number of additional resource units of R1 or R2 needed to avoid deadlock assuming no preemption?** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
    (a) 0 unit  
    (b) 1 unit of R1 or 1 unit of R2  
    (c) 2 units (1 of R1 & 1 of R2)  
@@ -5005,7 +4934,7 @@
 
    </details>
 
-## Process Synchronization (6)
+## Process Synchronization (4)
 
 1. **If a process is executing in its critical section, then no other processes can be executing in their critical section. What is the condition called?** *[Officer (IT) 2026 nipu bhai mcq 564], [Officer (IT) 2026 nipu bhai mcq 581], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 869]*  
    (a) mutual exclusion  
@@ -5043,7 +4972,40 @@
 
    </details>
 
-2. **A counting semaphore was initialized to 10. Then 6 wait operations and 4 signal operations were completed on this semaphore. The resulting value of the semaphore is___** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 583], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 894]*  
+2. **A critical section is a program segment-** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 583], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
+   (a) which should run in a certain specified amount of time  
+   (b) which avoids deadlocks  
+   (c) where shared resources are accessed  
+   (d) which must be enclosed by a pair of semaphore (wait and signal) operations
+
+   answer: c — where shared resources are accessed  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) where shared resources are accessed.** A critical section is the part of a program that reads or writes shared data or a shared device.
+
+   When two processes share a variable, a file or a printer, the code that touches that shared thing is the *critical section*. Only one process should run its critical section at a time; otherwise their updates can mix up and give a wrong result (a *race condition*). Each process wraps its critical section with an **entry section** (asks permission) and an **exit section** (gives permission back); the rest of the code is the **remainder section**.
+
+   ![Block diagram of a process: entry section, critical section, exit section and remainder section](images/operating-system-critical-section-entry-exit-block-diagram.webp)
+   *Figure: Structure of a process around its critical section. Source: GeeksforGeeks.*
+
+   Why the other options are wrong:
+
+   - (a) A critical section has no fixed time limit; that describes real-time tasks.
+   - (b) A critical section does not avoid deadlock by itself; badly used locks around it can even cause deadlock.
+   - (d) Semaphores are one way to protect a critical section, but not the only way (mutex, monitors, Peterson's solution also work), so they are not part of the definition.
+
+   **Remember for the exam**
+
+   - Three requirements for a solution: mutual exclusion, progress, bounded waiting.
+   - Peterson's solution works for two processes using `flag[]` and `turn`.
+   - Hardware support: test-and-set and compare-and-swap instructions.
+   - This is GATE CSE 1996; answer (c).
+
+   </details>
+
+3. **A counting semaphore was initialized to 10. Then 6 wait operations and 4 signal operations were completed on this semaphore. The resulting value of the semaphore is___** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 583], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 894], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
    (a) 0  
    (b) 10  
    (c) 8  
@@ -5082,119 +5044,7 @@
 
    </details>
 
-3. **A critical section is a program segment-** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 583], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895]*  
-   (a) which should run in a certain specified amount of time  
-   (b) which avoids deadlocks  
-   (c) where shared resources are accessed  
-   (d) which must be enclosed by a pair of semaphore (wait and signal) operations
-
-   answer: c — where shared resources are accessed  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) where shared resources are accessed.** A critical section is the part of a program that reads or writes shared data or a shared device.
-
-   When two processes share a variable, a file or a printer, the code that touches that shared thing is the *critical section*. Only one process should run its critical section at a time; otherwise their updates can mix up and give a wrong result (a *race condition*). Each process wraps its critical section with an **entry section** (asks permission) and an **exit section** (gives permission back); the rest of the code is the **remainder section**.
-
-   ![Block diagram of a process: entry section, critical section, exit section and remainder section](images/operating-system-critical-section-entry-exit-block-diagram.webp)
-   *Figure: Structure of a process around its critical section. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-
-   - (a) A critical section has no fixed time limit; that describes real-time tasks.
-   - (b) A critical section does not avoid deadlock by itself; badly used locks around it can even cause deadlock.
-   - (d) Semaphores are one way to protect a critical section, but not the only way (mutex, monitors, Peterson's solution also work), so they are not part of the definition.
-
-   **Remember for the exam**
-
-   - Three requirements for a solution: mutual exclusion, progress, bounded waiting.
-   - Peterson's solution works for two processes using `flag[]` and `turn`.
-   - Hardware support: test-and-set and compare-and-swap instructions.
-   - This is GATE CSE 1996; answer (c).
-
-   </details>
-
-4. **A critical section is a program segment—[ ক্রিটিক্যাল সেকশন (Critical section) হলো একটি প্রোগ্রাম সেগমেন্ট— ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
-   (a) which should run in a certain specified amount of time  
-   (b) which avoids deadlocks  
-   (c) where shared resources are accessed  
-   (d) where semaphore (wait and signal) operations occur
-
-   answer: c — where shared resources are accessed  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) where shared resources are accessed.** A *critical section* is the part of a program that reads or writes shared data (a shared variable, file, printer and so on), so only one process may run it at a time.
-
-   When two processes change the same data at the same moment, the result can depend on who runs first. This bug is called a *race condition*. To stop it, every process wraps its shared-data code like this:
-
-   ![Process loop with entry section, critical section, exit section and remainder section](images/operating-system-critical-section-entry-exit-block-diagram.webp)
-   *Figure: Structure of a process around its critical section. Source: GeeksforGeeks.*
-
-   The *entry section* asks permission (for example a lock or semaphore wait), the critical section uses the shared resource, and the *exit section* releases permission.
-
-   Why the others are wrong:
-   - **(a)** a time limit describes real-time tasks, not a critical section.
-   - **(b)** a critical section does not avoid deadlock by itself; bad locking around it can even cause deadlock.
-   - **(d)** semaphore `wait` and `signal` run in the entry and exit sections that *protect* the critical section, not in the critical section itself.
-
-   This is GATE CS 1996, and its key is (c).
-
-   **Remember for the exam**
-   - A correct solution to the critical-section problem must give: **mutual exclusion**, **progress** and **bounded waiting**.
-   - Tools: semaphores, mutex locks, monitors, Peterson's algorithm (two processes), test-and-set.
-   - Binary semaphore ≈ mutex (values 0/1); counting semaphore allows several users.
-   - `wait()` = P = down; `signal()` = V = up.
-
-   </details>
-
-5. **A counting semaphore was initialized to 10. Then 6 wait operations and 4 signal operations were completed on the semaphore. The resulting value of the semaphore is—[ Semaphore শুরুতে ১০ ছিল। ৬টি wait এবং ৪টি signal অপারেশন হলে শেষ মান কত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
-   (a) 0  
-   (b) 10  
-   (c) 8  
-   (d) 12
-
-   answer: c — 8  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 8.** Each wait (P) lowers the semaphore by 1 and each signal (V) raises it by 1. So the final value is 10 − 6 + 4 = 8.
-
-   **What a semaphore is:** a *semaphore* is an integer variable used to control access to a shared resource by many processes. It has two operations:
-
-   - **wait()** (also called **P** or down) — decreases the value by 1. If the value is 0, the process waits (blocks).
-   - **signal()** (also called **V** or up) — increases the value by 1 and may wake a waiting process.
-
-   A **counting semaphore** can hold any non-negative value. Its starting value is the number of identical resource copies (here, 10).
-
-   **Working:**
-
-   - Start: 10
-   - After 6 waits: 10 − 6 = 4
-   - After 4 signals: 4 + 4 = **8**
-
-   The value never reached 0, so no process blocked during these operations.
-
-   **Why the other options are wrong:**
-
-   - (a) 0 — would need 10 more waits than signals.
-   - (b) 10 — would need waits and signals to be equal.
-   - (d) 12 — adds the waits and subtracts the signals, the wrong way round.
-
-   **Remember for the exam:**
-
-   - Final value = **initial − (number of P) + (number of V)**.
-   - Same question in GATE CS 1998: initial 10, 6 P, 4 V → answer 8.
-   - Reverse form: initial 7, 20 P, x V, final 5 → 7 − 20 + x = 5 → x = 18.
-   - **Binary semaphore** (mutex-like): value only 0 or 1. **Counting semaphore**: any non-negative value.
-   - P comes from Dutch *proberen* (to test), V from *verhogen* (to increase) — names given by Dijkstra.
-
-   </details>
-
-6. **Which criterion is not mandatory for a solution of a critical section problem?** *[49th Special BCS (Computer Science) nipu bhai mcq 828]*  
+4. **Which criterion is not mandatory for a solution of a critical section problem?** *[49th Special BCS (Computer Science) nipu bhai mcq 828]*  
    (a) Mutual exclusion  
    (b) Bounded waiting  
    (c) Circular waiting  

@@ -1,16 +1,16 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 130 questions
+**Table of Contents** — 8 subtopics · 126 questions
 
 - [Cyber Attacks & Threats (38)](#cyber-attacks--threats-38)
   - [Cyber Attacks & Threats (26)](#cyber-attacks--threats-26)
   - [Security Devices & Firewalls (12)](#security-devices--firewalls-12)
 - [Cryptography (25)](#cryptography-25)
-- [Security Protocols (19)](#security-protocols-19)
-- [Security Principles (CIA Triad) (18)](#security-principles-cia-triad-18)
+- [Security Protocols (18)](#security-protocols-18)
+- [Security Principles (CIA Triad) (17)](#security-principles-cia-triad-17)
 - [Malware & Security Threats (11)](#malware--security-threats-11)
 - [Web Security Vulnerabilities (9)](#web-security-vulnerabilities-9)
-- [Cyber Ethics & Cyber Law (7)](#cyber-ethics--cyber-law-7)
-- [Email Security & Spam (3)](#email-security--spam-3)
+- [Cyber Ethics & Cyber Law (6)](#cyber-ethics--cyber-law-6)
+- [Email Security & Spam (2)](#email-security--spam-2)
 
 <!-- TOC END -->
 
@@ -2071,7 +2071,7 @@
 
    </details>
 
-## Security Protocols (19)
+## Security Protocols (18)
 
 1. **Which VPN protocol uses UDP-based tunneling and modern cryptography with a relatively small codebase?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) PPTP  
@@ -2275,7 +2275,39 @@
 
    </details>
 
-7. **Which of the items listed below is the least strong security protocol?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [nipu bhai mcq clouditorg exam]*  
+7. **Which of the items listed below is the least strong security protocol?** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 482], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 898]*  
+   (a) SFTP  
+   (b) SMTP  
+   (c) SSL  
+   (d) HTTPS
+
+   answer: b — SMTP  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) SMTP.** In its original form, SMTP sends e-mail as plain text with no encryption and no login, so it is the weakest of the four.
+
+   **Why it is right:** SMTP (Simple Mail Transfer Protocol) moves e-mail between mail servers on port 25. The original standard supported only unauthenticated, unencrypted text. Anyone watching the network could read the mail, and any server could relay mail for anyone. Security came later as optional extensions:
+   - **STARTTLS** – upgrades an SMTP connection to an encrypted TLS connection.
+   - **SMTP-AUTH** – asks the client to log in before sending mail.
+
+   Since these are add-ons, plain SMTP itself is not a security protocol. All the other options are built to protect data.
+
+   **Why the other options are wrong:**
+   - **(a) SFTP** – file transfer inside an encrypted SSH session (port 22).
+   - **(c) SSL** – Secure Sockets Layer, an encryption protocol (old version of TLS).
+   - **(d) HTTPS** – HTTP over TLS; encrypted web traffic on port 443.
+
+   **Remember for the exam:**
+   - SMTP = **sending/pushing** mail; POP3 and IMAP = **retrieving** mail.
+   - SMTP ports: **25** (server to server), **587** (client submission, STARTTLS), **465** (implicit TLS, SMTPS).
+   - POP3 110 / POP3S 995; IMAP 143 / IMAPS 993.
+   - E-mail security standards: **PGP** and **S/MIME** encrypt the message itself; **SPF, DKIM, DMARC** fight spoofing.
+
+   </details>
+
+8. **Which of the items listed below is the least strong security protocol?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [nipu bhai mcq clouditorg exam], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
    (a) SFTP  
    (b) SMTP  
    (c) SSL  
@@ -2310,82 +2342,7 @@
 
    </details>
 
-8. **Which of the items listed below is the least strong security protocol?** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 482], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 898]*  
-   (a) SFTP  
-   (b) SMTP  
-   (c) SSL  
-   (d) HTTPS
-
-   answer: b — SMTP  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) SMTP.** In its original form, SMTP sends e-mail as plain text with no encryption and no login, so it is the weakest of the four.
-
-   **Why it is right:** SMTP (Simple Mail Transfer Protocol) moves e-mail between mail servers on port 25. The original standard supported only unauthenticated, unencrypted text. Anyone watching the network could read the mail, and any server could relay mail for anyone. Security came later as optional extensions:
-   - **STARTTLS** – upgrades an SMTP connection to an encrypted TLS connection.
-   - **SMTP-AUTH** – asks the client to log in before sending mail.
-
-   Since these are add-ons, plain SMTP itself is not a security protocol. All the other options are built to protect data.
-
-   **Why the other options are wrong:**
-   - **(a) SFTP** – file transfer inside an encrypted SSH session (port 22).
-   - **(c) SSL** – Secure Sockets Layer, an encryption protocol (old version of TLS).
-   - **(d) HTTPS** – HTTP over TLS; encrypted web traffic on port 443.
-
-   **Remember for the exam:**
-   - SMTP = **sending/pushing** mail; POP3 and IMAP = **retrieving** mail.
-   - SMTP ports: **25** (server to server), **587** (client submission, STARTTLS), **465** (implicit TLS, SMTPS).
-   - POP3 110 / POP3S 995; IMAP 143 / IMAPS 993.
-   - E-mail security standards: **PGP** and **S/MIME** encrypt the message itself; **SPF, DKIM, DMARC** fight spoofing.
-
-   </details>
-
-9. **Which of the items listed below is the least strong security protocol?[ নিচের তালিকায় থাকা সিকিউরিটি প্রোটোকলগুলোর মধ্যে কোনটি সবচেয়ে দুর্বল? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 503]]*  
-   (a) SFTP  
-   (b) SMTP  
-   (c) SSL  
-   (d) HTTP
-
-   answer: d — HTTP  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) HTTP.** Plain HTTP has **no** encryption and **no** authentication, so anyone on the path can read or change the data. Among the options it gives the least protection.
-
-   **What each option is:**
-
-   - **HTTP** (HyperText Transfer Protocol, port 80) — moves web pages in *plain text* (readable as-is). It has no built-in security at all. The secure version is **HTTPS** (HTTP over TLS, port 443).
-   - **SMTP** (Simple Mail Transfer Protocol, port 25) — sends email. Plain SMTP is also clear text, but it is usually upgraded with STARTTLS or used as SMTPS (port 465).
-   - **SSL** (Secure Sockets Layer) — an encryption protocol made only for security. It is old and now replaced by **TLS**, but it still encrypts.
-   - **SFTP** (SSH File Transfer Protocol, port 22) — moves files over an encrypted SSH channel. It is the strongest of the four.
-
-   **Why the other options are wrong:**
-
-   - (a) SFTP — strong: encryption and authentication through SSH.
-   - (b) SMTP — plain SMTP is also unprotected, so it is a near tie with HTTP; but the usual answer key picks HTTP as the classic example of an insecure protocol.
-   - (c) SSL — outdated, but it is a real security protocol that encrypts data.
-
-   Note: strictly, both plain HTTP and plain SMTP send clear text, so the question is a little loose; HTTP is the standard key answer.
-
-   **Remember for the exam:**
-
-   | Insecure (clear text) | Secure replacement | Port |
-   |---|---|---|
-   | HTTP (80) | HTTPS | 443 |
-   | FTP (20/21) | SFTP / FTPS | 22 / 990 |
-   | Telnet (23) | SSH | 22 |
-   | SMTP (25) | SMTPS / STARTTLS | 465 / 587 |
-   | POP3 (110) | POP3S | 995 |
-   | IMAP (143) | IMAPS | 993 |
-
-   - SSL versions are deprecated; TLS 1.2 and TLS 1.3 are used today.
-
-   </details>
-
-10. **In which layer IPsec works?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+9. **In which layer IPsec works?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** Network Layer
 
    <details>
@@ -2414,7 +2371,7 @@
 
    </details>
 
-11. **In which layer does IPsec work?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
+10. **In which layer does IPsec work?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -2439,7 +2396,7 @@
 
    </details>
 
-12. **Which protocol in data encryption of Network level?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
+11. **Which protocol in data encryption of Network level?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
    (a) HTTPs  
    (b) DNS  
    (c) SMTP  
@@ -2474,7 +2431,7 @@
 
    </details>
 
-13. **What does https mean?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
+12. **What does https mean?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
    A) Hypertext Transfer Protocol Secure  
    B) Hypertext Transfer Protocol System  
    C) Hypertext Transfer Protocol Service  
@@ -2504,7 +2461,7 @@
 
    </details>
 
-14. **Which of the following is a secure way to transfer files from one device to another?** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
+13. **Which of the following is a secure way to transfer files from one device to another?** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
    a. SFTP  
    b. SNMPv3  
    c. TFTP  
@@ -2539,7 +2496,7 @@
 
    </details>
 
-15. **Which of the following standards provides port authentication?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+14. **Which of the following standards provides port authentication?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. 802.1x  
    b. 802.11  
    c. 802.19  
@@ -2582,7 +2539,7 @@
 
    </details>
 
-16. **Which of the following protocols has similar functionality to Telnet but operates more securely than Telnet?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
+15. **Which of the following protocols has similar functionality to Telnet but operates more securely than Telnet?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. TFTP  
    b. SSH  
    c. SNAT  
@@ -2616,7 +2573,7 @@
 
    </details>
 
-17. **Which of the following protocols is the MOST secure for transferring network device configurations?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
+16. **Which of the following protocols is the MOST secure for transferring network device configurations?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
    a. TFTP  
    b. FTP  
    c. SCP  
@@ -2644,7 +2601,7 @@
 
    </details>
 
-18. **Which of the following connections methods is considered secure?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
+17. **Which of the following connections methods is considered secure?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
    a. HTTP  
    b. RCP  
    c. HTTPS  
@@ -2679,7 +2636,7 @@
 
    </details>
 
-19. **Which of the following protocols is used together with HTTP in HTTPS?** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
+18. **Which of the following protocols is used together with HTTP in HTTPS?** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
    (a) SHA  
    (b) SSH  
    (c) TLS  
@@ -2712,7 +2669,7 @@
 
    </details>
 
-## Security Principles (CIA Triad) (18)
+## Security Principles (CIA Triad) (17)
 
 1. **Which mechanism determines what an authenticated user is allowed to do?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Authentication  
@@ -3160,7 +3117,7 @@
 
    </details>
 
-14. **Which of the following statements best describes how the principle would be broken if a computer was no longer accessible?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 896]*  
+14. **Which of the following statements best describes how the principle would be broken if a computer was no longer accessible?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 896], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 502]]*  
    (a) Availability  
    (b) Access control  
    (c) Confidentiality  
@@ -3200,42 +3157,7 @@
 
    </details>
 
-15. **Which of the following statements best describes how the principle would be broken if a computer was no longer accessible?[ যদি একটি কম্পিউটার আর অ্যাক্সেস করা না যায়, তবে কোন নীতিটি লঙ্ঘিত হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 502]]*  
-   (a) Availability  
-   (b) Access control  
-   (c) Confidentiality  
-   (d) All of the above
-
-   answer: a — Availability  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Availability.** If a computer can no longer be reached by the people who are allowed to use it, the *availability* principle is broken.
-
-   Information security is built on the *CIA triad*: Confidentiality, Integrity and Availability.
-
-   ![CIA triad showing confidentiality, integrity and availability](images/computer-network-security-cia-triad.webp)
-   *Figure: The CIA triad. Source: GeeksforGeeks.*
-
-   *Availability* means that systems and data are up and reachable for authorised users whenever they need them. A crashed server, a network outage or a Denial-of-Service (DoS) attack all make a computer inaccessible, so they all attack availability.
-
-   Why the others are wrong:
-   - **(b) Access control:** a mechanism (who may use what), not one of the three core principles, and the problem here is not wrong permissions.
-   - **(c) Confidentiality:** broken when secret data is seen by someone who should not see it. An unreachable computer leaks nothing.
-   - **(d) All of the above:** only availability is broken.
-
-   **Remember for the exam**
-
-   | Principle | Means | Attack that breaks it | Protection |
-   |---|---|---|---|
-   | Confidentiality | Only authorised people can read data | Eavesdropping, sniffing, data leak | Encryption, access control |
-   | Integrity | Data is not changed without permission | Tampering, man-in-the-middle | Hashing, digital signatures |
-   | Availability | Data/system usable when needed | DoS / DDoS, hardware failure | Backups, redundancy, load balancing |
-
-   </details>
-
-16. **ACL (Access Control List) এর দুটি প্রধান ধরন হল?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
+15. **ACL (Access Control List) এর দুটি প্রধান ধরন হল?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
    A) Standard and Extended  
    B) Standard and Specialized  
    C) Extended and Specialized  
@@ -3272,7 +3194,7 @@
 
    </details>
 
-17. **Cyber security Triad means-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 151 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
+16. **Cyber security Triad means-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 151 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
    a) Confidentiality, Reliability and Availability  
    b) Confidentiality, Reliability and Accessibility  
    c) Confidentiality, Integrity and Availability  
@@ -3313,7 +3235,7 @@
 
    </details>
 
-18. **Special set of characters that computer associates with specific user identification is classified as ____.** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
+17. **Special set of characters that computer associates with specific user identification is classified as ____.** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
    A) password  
    B) identity code  
    C) inquiry code  
@@ -4063,7 +3985,7 @@
 
    </details>
 
-## Cyber Ethics & Cyber Law (7)
+## Cyber Ethics & Cyber Law (6)
 
 1. **What are computer crimes conducted using the Internet called?** *[nipu bhai mcq clouditorg exam], [Senior Officer (IT) 2026 nipu bhai mcq 526], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
    (a) Cyber Crimes  
@@ -4101,7 +4023,7 @@
 
    </details>
 
-2. **Which of the following describes investigating moral conduct concerning the digital media landscape?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT) 2024 nipu bhai mcq 525], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895]*  
+2. **Which of the following describes investigating moral conduct concerning the digital media landscape?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT) 2024 nipu bhai mcq 525], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
    (a) Cyber law  
    (b) Cyber safety  
    (c) Cyber ethics  
@@ -4136,34 +4058,7 @@
 
    </details>
 
-3. **Which of the following describes investigating moral conduct concerning the digital space?[ ডিজিটাল জগতের নৈতিক আচরণ নিয়ে তদন্ত বা আলোচনা করাকে নিচের কোনটি বর্ণনা করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
-   (a) Cyber law  
-   (b) Cyber safety  
-   (c) Cyber ethics  
-   (d) Cyber security
-
-   answer: c — Cyber ethics  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Cyber ethics.** Cyber ethics is the study of right and wrong behaviour (moral conduct) in the online, digital world.
-
-   *Ethics* means moral principles that tell us what is right or wrong. *Cyber ethics* applies these principles to computers and the internet. It asks questions such as: Is it right to download pirated software? Is it fair to post someone's photo without permission? Is it acceptable to read another person's e-mail? These are moral questions, so "investigating moral conduct in the digital space" is exactly cyber ethics.
-
-   Why the others are wrong:
-   - **(a) Cyber law:** the legal rules for the digital world, made by the state and enforced by courts and police (in Bangladesh, the ICT Act and the Cyber Security / Cyber Protection law). Law is about what is legal, not what is moral.
-   - **(b) Cyber safety:** safe and responsible personal use of the internet, e.g. strong passwords and not sharing personal data with strangers.
-   - **(d) Cyber security:** the technical protection of systems, networks and data from attacks, using firewalls, encryption, antivirus and so on.
-
-   **Remember for the exam**
-   - Common cyber-ethics issues: privacy, intellectual property and piracy, plagiarism, hacking, cyberbullying, digital divide.
-   - The "Ten Commandments of Computer Ethics" were written by the Computer Ethics Institute (1992).
-   - Cyber ethics is also called computer ethics or internet ethics.
-
-   </details>
-
-4. **What are hackers who find bugs and vulnerabilities called?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+3. **What are hackers who find bugs and vulnerabilities called?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** White hat hacker.
 
    <details>
@@ -4191,7 +4086,7 @@
 
    </details>
 
-5. **What are hackers called who find bugs and vulnerabilities (to fix them)?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
+4. **What are hackers called who find bugs and vulnerabilities (to fix them)?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -4218,7 +4113,7 @@
 
    </details>
 
-6. **Which year declared Cybersecurity act in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+5. **Which year declared Cybersecurity act in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
    (a) 2016  
    (b) 2018  
    (c) 2012  
@@ -4255,7 +4150,7 @@
 
    </details>
 
-7. **Which of the following protected by copyright ACT?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
+6. **Which of the following protected by copyright ACT?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
    (a) Intellectual property  
    (b) Original work of authorship  
    (c) Software  
@@ -4290,7 +4185,7 @@
 
    </details>
 
-## Email Security & Spam (3)
+## Email Security & Spam (2)
 
 1. **What kind of encryption is used for securing emails in transit?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 886]*  
    (a) Symmetric Encryption  
@@ -4330,7 +4225,7 @@
 
    </details>
 
-2. **An unsolicited e-mail message sent to many recipients at once is a-** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 909]*  
+2. **An unsolicited e-mail message sent to many recipients at once is a-** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 909], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
    (a) worm  
    (b) virus  
    (c) threat  
@@ -4363,41 +4258,5 @@
    | Hoax | False warning email (e.g. fake virus alert) |
 
    - Tools against spam: spam filters, blacklists, SPF / DKIM / DMARC (check that the sender is real).
-
-   </details>
-
-3. **An unsolicited e-mail message sent to many recipients at once is a—[ একসাথে অনেক প্রাপককে পাঠানো অনাকাঙ্ক্ষিত ইমেইল বার্তাকে কী বলা হয়? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
-   (a) worm  
-   (b) virus  
-   (c) spam  
-   (d) dump
-
-   answer: c — spam  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) spam.** Spam is unwanted e-mail that is sent in bulk to a large number of people at the same time.
-
-   *Unsolicited* means the receiver never asked for it. Spam is usually advertising, but it is also used for scams and phishing (fake messages that try to steal passwords or bank details). Spammers send millions of copies cheaply, often through hijacked computers. E-mail services fight it with spam filters that move such mail to a "Spam" or "Junk" folder.
-
-   **Why the other options are wrong**
-
-   - (a) worm — a program that copies itself across a network on its own, without the user running it.
-   - (b) virus — malicious code that attaches to a file or program and spreads when that host is run.
-   - (d) dump — a copy of memory or data saved for debugging or backup (e.g. a "memory dump"); it is not a type of e-mail.
-
-   **Remember for the exam**
-
-   | Term | Meaning |
-   |---|---|
-   | Spam | unsolicited bulk e-mail |
-   | Phishing | fake e-mail/site that steals login or bank details |
-   | Spoofing | faking the sender's address or identity |
-   | Malware | general name for harmful software |
-   | Trojan horse | harmful program disguised as a useful one |
-   | Spyware | secretly watches and reports user activity |
-   | Adware | shows unwanted advertisements |
-   | Spim | spam sent through instant messaging |
 
    </details>

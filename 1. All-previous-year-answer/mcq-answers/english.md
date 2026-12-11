@@ -1,18 +1,18 @@
 <!-- TOC START -->
-**Table of Contents** — 5 subtopics · 399 questions
+**Table of Contents** — 5 subtopics · 391 questions
 
-- [English Grammar (234)](#english-grammar-234)
-  - [Prepositions (40)](#prepositions-40)
-  - [Sentence Correction, Transformation & Structure (40)](#sentence-correction-transformation--structure-40)
+- [English Grammar (228)](#english-grammar-228)
+  - [Prepositions (39)](#prepositions-39)
+  - [Sentence Correction, Transformation & Structure (39)](#sentence-correction-transformation--structure-39)
   - [Tenses, Verb Forms & Conditionals (36)](#tenses-verb-forms--conditionals-36)
   - [Idioms, Phrasal Verbs & Vocabulary Usage (25)](#idioms-phrasal-verbs--vocabulary-usage-25)
   - [Parts of Speech & Sentence Elements (24)](#parts-of-speech--sentence-elements-24)
   - [Active & Passive Voice (16)](#active--passive-voice-16)
   - [Number, Plural & Gender (15)](#number-plural--gender-15)
-  - [Narration (Direct & Indirect Speech) (15)](#narration-direct--indirect-speech-15)
   - [Articles & Determiners (14)](#articles--determiners-14)
+  - [Narration (Direct & Indirect Speech) (11)](#narration-direct--indirect-speech-11)
   - [Word Formation (Noun, Verb & Adjective Derivatives) (9)](#word-formation-noun-verb--adjective-derivatives-9)
-- [Vocabulary, Synonyms & Antonyms (84)](#vocabulary-synonyms--antonyms-84)
+- [Vocabulary, Synonyms & Antonyms (82)](#vocabulary-synonyms--antonyms-82)
 - [Idioms & Phrases (33)](#idioms--phrases-33)
 - [English Literature (25)](#english-literature-25)
 - [Spelling (23)](#spelling-23)
@@ -21,11 +21,11 @@
 
 ---
 
-## English Grammar (234)
+## English Grammar (228)
 
-### Prepositions (40)
+### Prepositions (39)
 
-1. **Fill in the blank with right option: [ শূন্যস্থানে সঠিক শব্দ বসাও— ] ‘I am looking forward ___ you.’** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
+1. **Fill in the blank with right option: 'I am looking forward ___ you.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
    (a) to seeing  
    (b) seeing  
    (c) to see  
@@ -36,27 +36,27 @@
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (a) to seeing.** "I am looking forward **to seeing** you."
+   **Correct answer: (a) to seeing.** In "look forward to", the word *to* is a **preposition**, not part of an infinitive. A preposition is followed by a noun or a gerund (*-ing* form), so we say "I am looking forward to seeing you."
 
-   **Why:** In the phrase *look forward to*, the word **to** is a **preposition**, not part of an infinitive (*to + base verb*). A preposition must be followed by a noun or a **gerund** (the *-ing* form used as a noun). So we write *look forward to seeing / meeting / hearing*, never *look forward to see*.
+   *Look forward to* means to wait for something with pleasure. Its object can be a noun ("I look forward to the holidays") or a gerund ("I look forward to meeting you"). A quick test: if you can put a noun after *to*, then *to* is a preposition, and a verb after it must take *-ing*.
 
-   **Why the others are wrong:**
-   - (b) seeing — the required preposition *to* is missing.
-   - (c) to see — treats *to* as an infinitive marker; this is the most common mistake.
-   - (d) to have seen — perfect infinitive; wrong for the same reason and also wrong in time (the meeting is in the future).
+   **Why the other options are wrong**
 
-   **Remember for the exam — other phrases where "to" is a preposition (+ -ing):**
+   - **(b) seeing**: the phrase needs its *to*; "looking forward seeing" drops the preposition.
+   - **(c) to see**: treats *to* as an infinitive marker. This is the most common mistake.
+   - **(d) to have seen**: a perfect infinitive about the past, which makes no sense for a future meeting.
 
-   | Phrase | Example |
-   |---|---|
-   | be used to | I am used to **working** late. |
-   | object to | She objected to **being** treated unfairly. |
-   | with a view to | He came with a view to **meeting** me. |
-   | be accustomed to | He is accustomed to **walking** daily. |
-   | be committed / devoted to | She is devoted to **teaching**. |
-   | confess to | He confessed to **stealing** the money. |
+   **Remember for the exam** — phrases where *to* is a preposition, so they take V-ing:
 
-   - Compare: *used to + base verb* means a past habit — "I used to **play** cricket."
+   - look forward to doing
+   - be used to doing / get used to doing ("I am used to waking early")
+   - object to doing
+   - with a view to doing
+   - be accustomed to doing
+   - be committed to doing
+   - confess to doing
+
+   Compare: "I *used to* wake early" (past habit) takes the base verb.
 
    </details>
 
@@ -549,42 +549,7 @@
 
    </details>
 
-16. **Fill in the blank with right option: 'I am looking forward ___ you.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
-   (a) to seeing  
-   (b) seeing  
-   (c) to see  
-   (d) to have seen
-
-   answer: a — to seeing  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) to seeing.** In "look forward to", the word *to* is a **preposition**, not part of an infinitive. A preposition is followed by a noun or a gerund (*-ing* form), so we say "I am looking forward to seeing you."
-
-   *Look forward to* means to wait for something with pleasure. Its object can be a noun ("I look forward to the holidays") or a gerund ("I look forward to meeting you"). A quick test: if you can put a noun after *to*, then *to* is a preposition, and a verb after it must take *-ing*.
-
-   **Why the other options are wrong**
-
-   - **(b) seeing**: the phrase needs its *to*; "looking forward seeing" drops the preposition.
-   - **(c) to see**: treats *to* as an infinitive marker. This is the most common mistake.
-   - **(d) to have seen**: a perfect infinitive about the past, which makes no sense for a future meeting.
-
-   **Remember for the exam** — phrases where *to* is a preposition, so they take V-ing:
-
-   - look forward to doing
-   - be used to doing / get used to doing ("I am used to waking early")
-   - object to doing
-   - with a view to doing
-   - be accustomed to doing
-   - be committed to doing
-   - confess to doing
-
-   Compare: "I *used to* wake early" (past habit) takes the base verb.
-
-   </details>
-
-17. **Pick appropriate preposition and complete: 'The man is absorbed _____ meditation.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
+16. **Pick appropriate preposition and complete: 'The man is absorbed _____ meditation.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
    (a) in  
    (b) by  
    (c) of  
@@ -618,7 +583,7 @@
 
    </details>
 
-18. **They went _____ the rain.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+17. **They went _____ the rain.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Despite  
    খ. in spite  
    গ. under  
@@ -656,7 +621,7 @@
 
    </details>
 
-19. **Credit Tk. 6000 _____ my account.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+18. **Credit Tk. 6000 _____ my account.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. in  
    খ. with  
    গ. to  
@@ -689,7 +654,7 @@
 
    </details>
 
-20. **Put appropriate preposition for the sentence below:- Some writer sink ______ oblivion in course of time.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+19. **Put appropriate preposition for the sentence below:- Some writer sink ______ oblivion in course of time.** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
    (a) on  
    (b) from  
    (c) under  
@@ -719,7 +684,7 @@
 
    </details>
 
-21. **BPDB look ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
+20. **BPDB look ______** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 31 (ET: BUET)]*  
    **Ans:** some young and energetic engineer
 
    <details>
@@ -746,7 +711,7 @@
 
    </details>
 
-22. **Choose the appropriate preposition: Average price of food decreased ______ 13%** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+21. **Choose the appropriate preposition: Average price of food decreased ______ 13%** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) by  
    (খ) at  
    (গ) to  
@@ -786,7 +751,7 @@
 
    </details>
 
-23. **Choose the right preposition: Rice sells ______ 50 TK a kg.** *[BPSC Instructor 31.10.2022 compact it 70 (ET: N/A)]*  
+22. **Choose the right preposition: Rice sells ______ 50 TK a kg.** *[BPSC Instructor 31.10.2022 compact it 70 (ET: N/A)]*  
    (ক) over  
    (খ) in  
    (গ) at  
@@ -820,7 +785,7 @@
 
    </details>
 
-24. **Choose the right option: ‘The engineer insists on ______ good materials.’** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+23. **Choose the right option: ‘The engineer insists on ______ good materials.’** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) use  
    (খ) using  
    (গ) to use  
@@ -852,7 +817,7 @@
 
    </details>
 
-25. **Fill in the blank with appropriate preposition: ‘Don't worry ______ me. i'll be alright.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
+24. **Fill in the blank with appropriate preposition: ‘Don't worry ______ me. i'll be alright.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 55 (ET: N/A)]*  
    (ক) to  
    (খ) with  
    (গ) about  
@@ -888,7 +853,7 @@
 
    </details>
 
-26. **He complied ______ my request.** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+25. **He complied ______ my request.** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: with
 
    <details>
@@ -917,7 +882,7 @@
 
    </details>
 
-27. **I haven't seen you ______ a week.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+26. **I haven't seen you ______ a week.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) Within  
    b) Since  
    c) for  
@@ -956,7 +921,7 @@
 
    </details>
 
-28. **Her proposal ______ the new ICT policy seems more suitable than any of the others.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+27. **Her proposal ______ the new ICT policy seems more suitable than any of the others.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) Irrelevant to  
    b) regarding  
    c) regardless  
@@ -992,7 +957,7 @@
 
    </details>
 
-29. **______ the forthcoming training, we able to find the skilled engineers.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+28. **______ the forthcoming training, we able to find the skilled engineers.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) Through/were  
    b) By cannot be  
    c) Through/will be  
@@ -1025,7 +990,7 @@
 
    </details>
 
-30. **He was guilty ______ contempt of court.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+29. **He was guilty ______ contempt of court.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) off  
    (খ) of  
    (গ) for  
@@ -1059,7 +1024,7 @@
 
    </details>
 
-31. **The police were informed ______ the matter.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+30. **The police were informed ______ the matter.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) of  
    (খ) about  
    (গ) by  
@@ -1093,7 +1058,7 @@
 
    </details>
 
-32. **Swimming is conducive ______ health.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+31. **Swimming is conducive ______ health.** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 49 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
    (ক) for  
    (খ) in  
    (গ) at  
@@ -1128,7 +1093,7 @@
 
    </details>
 
-33. **I differ ____ you ____ this question.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+32. **I differ ____ you ____ this question.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) against, about  
    b) from, on  
    c) to, for  
@@ -1166,7 +1131,7 @@
 
    </details>
 
-34. **________ opportunity comes responsibility.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+33. **________ opportunity comes responsibility.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. From  
    b. Before  
    c. without  
@@ -1195,7 +1160,7 @@
 
    </details>
 
-35. **________ the year 2014 and 2019, I was a student of University of Dhaka.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+34. **________ the year 2014 and 2019, I was a student of University of Dhaka.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. From  
    b. Except  
    c. Between  
@@ -1231,7 +1196,7 @@
 
    </details>
 
-36. **Fill in the blank with correct preposition. He is devoid ______ Commonsense.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
+35. **Fill in the blank with correct preposition. He is devoid ______ Commonsense.** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 118 (ET: N/A)]*  
    a) Of  
    b) From  
    c) Introduction  
@@ -1262,7 +1227,7 @@
 
    </details>
 
-37. **Choose the correct preposition for the sentence: I reminded him ________ his appointment.** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+36. **Choose the correct preposition for the sentence: I reminded him ________ his appointment.** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (a) Of  
    (b) to  
    (c) on  
@@ -1296,7 +1261,7 @@
 
    </details>
 
-38. **Choose the correct preposition: Be aware ________ lies.** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+37. **Choose the correct preposition: Be aware ________ lies.** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (a) at  
    (b) of  
    (c) about  
@@ -1326,7 +1291,7 @@
 
    </details>
 
-39. **Reading is very good ________ children’s intellectual development** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+38. **Reading is very good ________ children’s intellectual development** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) at  
    (b) on  
    (c) for  
@@ -1359,7 +1324,7 @@
 
    </details>
 
-40. **Knowledge can be compared ______ light.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+39. **Knowledge can be compared ______ light.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) with  
    (b) to  
    (c) of  
@@ -1396,7 +1361,7 @@
 
    </details>
 
-### Sentence Correction, Transformation & Structure (40)
+### Sentence Correction, Transformation & Structure (39)
 
 1. **Fill in the blanks: (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*  
    (a) You cannot count ________ him to get the job done.  
@@ -1426,7 +1391,36 @@
 
    </details>
 
-2. **Which underlined part of the following sentence is incorrect? [ নিচের বাক্যটির কোন আন্ডারলাইন করা অংশটি ভুল? ] “I will always remember you standing by me and offering me encouragement.”** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
+2. **Select the correct sentence from the following options.** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
+   (a) The man was tall who stole my bag  
+   (b) The man stole my bag who was tall  
+   (c) The man who stole my bag was tall  
+   (d) The man was tall who is stealing my bag
+
+   answer: c — The man who stole my bag was tall  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) The man who stole my bag was tall.** A relative clause (a clause starting with *who, which, that*) must stand **right after the noun it describes**. Here *who stole my bag* describes *the man*, so it must follow *the man* directly.
+
+   A **relative clause** gives extra information about a noun. If we put it far from that noun, the reader may join it to the wrong word, or the sentence just sounds broken. This mistake is called a **misplaced modifier**. In (c) the clause sits right after *the man*, and the main verb *was tall* follows, so the meaning is clear: the thief was tall.
+
+   Why the other options are wrong:
+
+   - **(a) The man was tall who stole my bag** — the clause is cut off from *the man* by *was tall*.
+   - **(b) The man stole my bag who was tall** — now *who was tall* seems to describe *my bag*.
+   - **(d) The man was tall who is stealing my bag** — misplaced clause, and the tenses *was* / *is stealing* do not match.
+
+   **Remember for the exam**
+
+   - *who* → people; *which* → things/animals; *that* → both (in defining clauses); *whose* → possession; *whom* → object (people).
+   - Keep the modifier next to its noun: *I saw a dog **that was barking** in the park*, not *I saw a dog in the park that was barking* when "park" could be misread.
+   - *Only*, *almost*, *nearly* also go right before the word they modify: *He **only** ate rice* vs. ***Only** he ate rice.*
+
+   </details>
+
+3. **Which underlined part of the following sentence is incorrect? [ নিচের বাক্যটির কোন আন্ডারলাইন করা অংশটি ভুল? ] “I will always remember you standing by me and offering me encouragement.”** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
    (a) I will  
    (b) always  
    (c) remember  
@@ -1465,37 +1459,6 @@
    | remember + -ing | remember a past action (I remember meeting her) |
    | remember + to-infinitive | remember a duty first (Remember to lock the door) |
    | Verbs followed by gerund | avoid, enjoy, mind, finish, deny, consider, practise |
-
-   </details>
-
-3. **Select the correct sentence from the following options. [ নিচের কোন বাক্যটি ব্যাকরণগতভাবে সঠিক? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
-   (a) The man was tall who stole my bag  
-   (b) The man stole my bag who was tall  
-   (c) The man who stole my bag was tall  
-   (d) The man was tall who is stealing my bag
-
-   answer: c — The man who stole my bag was tall  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) The man who stole my bag was tall.** A relative clause ("who stole my bag") must come right after the noun it describes ("the man"); only option (c) does this.
-
-   A **relative clause** is a group of words that starts with *who, which, that, whose* or *whom* and gives more information about a noun. The rule is simple: keep it **next to** the noun it describes. In (c), "who stole my bag" sits right after "The man", so the meaning is clear: the man (the one who stole my bag) was tall. The main sentence is "The man … was tall".
-
-   Why the other options are wrong:
-
-   - **(a) The man was tall who stole my bag** – the clause is separated from "the man" by "was tall"; this split is awkward and not standard.
-   - **(b) The man stole my bag who was tall** – now "who was tall" sits next to "my bag", so it seems the *bag* was tall. This is a misplaced modifier.
-   - **(d) The man was tall who is stealing my bag** – misplaced clause, and the tenses clash: "was" (past) with "is stealing" (present).
-
-   **Remember for the exam**
-
-   - *Who* for people, *which* for things, *that* for both (in defining clauses).
-   - *Whose* shows possession: "the boy whose pen I took".
-   - *Whom* is the object form: "the man whom I met".
-   - A **misplaced modifier** is a describing phrase placed next to the wrong word, e.g. "I saw a dog running in my pyjamas".
-   - Non-defining clauses take commas and never use *that*: "My father, who is a doctor, …".
 
    </details>
 
@@ -1928,36 +1891,7 @@
 
    </details>
 
-17. **Select the correct sentence from the following options.** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
-   (a) The man was tall who stole my bag  
-   (b) The man stole my bag who was tall  
-   (c) The man who stole my bag was tall  
-   (d) The man was tall who is stealing my bag
-
-   answer: c — The man who stole my bag was tall  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) The man who stole my bag was tall.** A relative clause (a clause starting with *who, which, that*) must stand **right after the noun it describes**. Here *who stole my bag* describes *the man*, so it must follow *the man* directly.
-
-   A **relative clause** gives extra information about a noun. If we put it far from that noun, the reader may join it to the wrong word, or the sentence just sounds broken. This mistake is called a **misplaced modifier**. In (c) the clause sits right after *the man*, and the main verb *was tall* follows, so the meaning is clear: the thief was tall.
-
-   Why the other options are wrong:
-
-   - **(a) The man was tall who stole my bag** — the clause is cut off from *the man* by *was tall*.
-   - **(b) The man stole my bag who was tall** — now *who was tall* seems to describe *my bag*.
-   - **(d) The man was tall who is stealing my bag** — misplaced clause, and the tenses *was* / *is stealing* do not match.
-
-   **Remember for the exam**
-
-   - *who* → people; *which* → things/animals; *that* → both (in defining clauses); *whose* → possession; *whom* → object (people).
-   - Keep the modifier next to its noun: *I saw a dog **that was barking** in the park*, not *I saw a dog in the park that was barking* when "park" could be misread.
-   - *Only*, *almost*, *nearly* also go right before the word they modify: *He **only** ate rice* vs. ***Only** he ate rice.*
-
-   </details>
-
-18. **Choose the correct sentence:** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
+17. **Choose the correct sentence:** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 72 (ET: N/A)]*  
    (a) Rahim is as tall as mine  
    (b) Rahim is tall as mine  
    (c) Rahim is as tall as I  
@@ -1988,7 +1922,7 @@
 
    </details>
 
-19. **Fill in the blank. His brother is – he looks.** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+18. **Fill in the blank. His brother is – he looks.** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) Younger than  
    (খ) as young  
    (গ) Younger  
@@ -2024,7 +1958,7 @@
 
    </details>
 
-20. **Fill the blank: No Sooner had I reached the station ______ the train left** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+19. **Fill the blank: No Sooner had I reached the station ______ the train left** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) then  
    (খ) than  
    (গ) before  
@@ -2057,7 +1991,7 @@
 
    </details>
 
-21. **Add correct question tag to it: 'He excelled in sports ______?'** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
+20. **Add correct question tag to it: 'He excelled in sports ______?'** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) won't he  
    (খ) don't he  
    (গ) doesn't he  
@@ -2098,7 +2032,7 @@
 
    </details>
 
-22. **Choose the correct sentence:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
+21. **Choose the correct sentence:** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
    (ক) Tell me what is your name  
    (খ) Tell me what the name you dear  
    (গ) Tell me what your name  
@@ -2133,7 +2067,7 @@
 
    </details>
 
-23. **Alice is one of the tallest girls (make it comparative)** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+22. **Alice is one of the tallest girls (make it comparative)** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) Alice is taller than any other girl  
    (খ) Alice is taller girl  
    (গ) Alice is taller than most other girls  
@@ -2167,7 +2101,7 @@
 
    </details>
 
-24. **The complex form of 'A rolling stone gathers no moss' is** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
+23. **The complex form of 'A rolling stone gathers no moss' is** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) Though a stone roll, it gathers no moss  
    b) A stone what rolls gathers no moss  
    c) Since a stone is rolling it gathers no moss  
@@ -2197,7 +2131,7 @@
 
    </details>
 
-25. **Which statement is correct?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+24. **Which statement is correct?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) Mumbai is the seaport near to Europe  
    b) Mumbai is the seaport next to Europe  
    c) Mumbai is the seaport nearest to Europe  
@@ -2230,7 +2164,7 @@
 
    </details>
 
-26. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+25. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. She disguised herself lest she be recognized  
    b. She was disguised lest she should be recognized  
    c. She disguised lest she be recognized  
@@ -2262,7 +2196,7 @@
 
    </details>
 
-27. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+26. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. No sooner he graduated he got a job  
    b. No sooner had he graduated than he got a job  
    c. No sooner had he graduated then he had got a job  
@@ -2297,7 +2231,7 @@
 
    </details>
 
-28. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+27. **Choose the correct sentence.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. The kid likes to watch cartoons and eating chocolates  
    b. The kid likes watching cartoons and to eat chocolates  
    c. The kid likes watching cartoons and eating chocolates  
@@ -2327,7 +2261,7 @@
 
    </details>
 
-29. **“A rolling stone gathers no moss” The complex form of the sentence is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+28. **“A rolling stone gathers no moss” The complex form of the sentence is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) Since a stone is rolling, it gathers no moss  
    (b) Though a stone roll, it gathers no moss.  
    (c) A stone what rolls gathers no moss.  
@@ -2360,7 +2294,7 @@
 
    </details>
 
-30. **Which is the correct sentence?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+29. **Which is the correct sentence?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) He insisted on seeing her  
    (b) He insisted for seeing her  
    (c) He insisted in seeing her  
@@ -2389,7 +2323,7 @@
 
    </details>
 
-31. **He never thought what might come out of it, ____?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+30. **He never thought what might come out of it, ____?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
    (a) does he  
    (b) hasn't he  
    (c) didn't he  
@@ -2424,7 +2358,7 @@
 
    </details>
 
-32. **Choose the right sentence.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
+31. **Choose the right sentence.** *[PGCB Sub-Assistant Engineer (Computer) 2021 compact it 138 (ET: BUET)]*  
    a) More he gets, more he wants  
    b) The more he gets, more he wants  
    c) More he gets, the more he wants  
@@ -2455,7 +2389,7 @@
 
    </details>
 
-33. **Fill in the blank of, A seventeen years old is not ________ to vote in an electron.** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+32. **Fill in the blank of, A seventeen years old is not ________ to vote in an electron.** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. as old enough  
    খ. enough old  
    গ. old enough  
@@ -2494,7 +2428,7 @@
 
    </details>
 
-34. **Which of the following is a compound sentence?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
+33. **Which of the following is a compound sentence?** *[BPSC Senior Instructor (MEW) 2021 compact it 144 (ET: N/A)]*  
    (a) Look before you leap  
    (b) Do or die  
    (c) All's well that ends well  
@@ -2528,7 +2462,7 @@
 
    </details>
 
-35. **Choose the correct option: You will help me ________ you?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+34. **Choose the correct option: You will help me ________ you?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (a) will  
    (b) not will  
    (c) won't  
@@ -2566,7 +2500,7 @@
 
    </details>
 
-36. **Which one of the following in an incorrect sentence?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
+35. **Which one of the following in an incorrect sentence?** *[BPSC Senior Instructor (MEW) 2021 compact it 145 (ET: N/A)]*  
    (a) I owed it to him be honest  
    (b) I know that he is an honest man  
    (c) They know that he was honest  
@@ -2596,7 +2530,7 @@
 
    </details>
 
-37. **Choose the correct Option: ________ are present at the metting.** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+36. **Choose the correct Option: ________ are present at the metting.** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (a) He, I and you  
    (b) You, he and I  
    (c) I, you and he  
@@ -2626,7 +2560,7 @@
 
    </details>
 
-38. **The person with ________ you should ________ registering your complaint is the manager but he’s unavailable ________ the moment.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+37. **The person with ________ you should ________ registering your complaint is the manager but he’s unavailable ________ the moment.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) which, be, for  
    (b) who, at, for  
    (c) which, who,  
@@ -2658,7 +2592,7 @@
 
    </details>
 
-39. **He really can’t work out, ________ he has to go to get ________ information he needs** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
+38. **He really can’t work out, ________ he has to go to get ________ information he needs** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) what, the  
    (b) which, to  
    (c) what, to  
@@ -2688,7 +2622,7 @@
 
    </details>
 
-40. **Choose the correct sentence-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+39. **Choose the correct sentence-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) This is an unique case  
    (b) This is a very unique case  
    (c) This is a unique case  
@@ -6701,518 +6635,6 @@
 
    </details>
 
-### Narration (Direct & Indirect Speech) (15)
-
-1. **Pick appropriate word and complete the sentence: [ উপযুক্ত শব্দ বেছে নিয়ে বাক্যটি সম্পূর্ণ করো— ] ‘We asked him why he telephoned earlier.’** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
-   (a) did not  
-   (b) has not  
-   (c) had not  
-   (d) would not
-
-   answer: c — had not  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) had not.** "We asked him why he **had not** telephoned earlier."
-
-   **Why:** This is **indirect (reported) speech**. The main verb *asked* is in the past tense. When the reporting verb is past, the tense in the reported part moves one step back (*backshift*):
-   - simple past (*didn't telephone*) → past perfect (*hadn't telephoned*).
-
-   Also, "telephoned" is a past participle here, so it needs the helping verb *had*. "Earlier" shows the not-calling happened **before** the asking, and the past perfect is the tense for "the earlier of two past actions".
-
-   **Why the others are wrong:**
-   - (a) did not — "did not telephoned" is wrong grammar; *did* takes the base verb (*telephone*).
-   - (b) has not — present perfect cannot follow the past reporting verb *asked*.
-   - (d) would not — "would not telephoned" is wrong grammar; *would* takes the base verb.
-
-   **Remember for the exam — tense change in indirect speech (past reporting verb):**
-
-   | Direct speech | Indirect speech |
-   |---|---|
-   | present indefinite (do) | past indefinite (did) |
-   | present continuous (is doing) | past continuous (was doing) |
-   | present perfect (has done) | past perfect (had done) |
-   | past indefinite (did) | past perfect (had done) |
-   | will / can / may | would / could / might |
-
-   - Universal truths do not change: He said that the earth **moves** round the sun.
-
-   </details>
-
-2. **He said, “Can you sing?” And I said, “No.”** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
-   (a) He asked me that could I sing and I refused.  
-   (b) He asked me if I could sing and I said that I couldn't.  
-   (c) I denied, when he asked me if I could sing.  
-   (d) He asked me if I could sing and I said no.
-
-   answer: b — He asked me if I could sing and I said that I couldn't.  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) He asked me if I could sing and I said that I couldn't.** A yes/no question is reported with "if" (or "whether") in statement word order, and the short answer "No" is turned into a full negative statement with the tense shifted back.
-
-   **Why this is right**
-
-   To change direct speech into *indirect (reported) speech*, we follow a few rules:
-
-   - Step 1: "said" becomes "asked" because the speaker asked a question.
-   - Step 2: A yes/no question (one that starts with a helping verb like "Can", "Will", "Do") is joined with **if** or **whether**.
-   - Step 3: The question becomes a statement, so the word order changes: "Can you sing?" → "if I could sing" (subject before verb).
-   - Step 4: The tense moves one step back: "can" → "could".
-   - Step 5: A one-word answer like "No" is expanded into a full clause: "I said that I couldn't" (or more formally, "I replied in the negative").
-
-   **Why the other options are wrong**
-
-   - (a) "asked me that could I sing": "that" is not used to report a question, and the question word order "could I" is kept. Also, "refused" changes the meaning; the speaker did not refuse, he said he could not.
-   - (c) "I denied...": "deny" means to say something is untrue. Saying "No" to "Can you sing?" is not a denial, and the structure is awkward.
-   - (d) "I said no": common in speech, but in formal narration the short answer is reported as a full statement, so (b) is the expected answer.
-
-   **Remember for the exam**
-
-   | Direct | Indirect |
-   |---|---|
-   | said (to a question) | asked / enquired |
-   | Yes/No question | if / whether + statement order |
-   | Wh-question | wh-word + statement order |
-   | "Yes" | replied in the affirmative / said that he could |
-   | "No" | replied in the negative / said that he couldn't |
-   | can → could, will → would, may → might, shall → should | |
-
-   </details>
-
-3. **He said, “Will you listen to such a man?”** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
-   (a) He asked them will you listen to such a man.  
-   (b) He asked them are you listening to such a man.  
-   (c) He asked them whether they would listen to such a man.  
-   (d) He asked them whether they will listen to such a man.
-
-   answer: c — He asked them whether they would listen to such a man.  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) He asked them whether they would listen to such a man.** A yes/no question is reported with "whether" (or "if"), the word order becomes a statement, "you" becomes "they", and "will" moves back to "would".
-
-   **Why this is right**
-
-   The direct speech "Will you listen to such a man?" is a *yes/no question* because it begins with the helping verb "Will". To report it:
-
-   - Step 1: The reporting verb "said" changes to "asked".
-   - Step 2: Join the question with **whether** or **if**.
-   - Step 3: Change the word order to a statement: "will you listen" → "they would listen" (subject first, then verb).
-   - Step 4: Change the pronoun to fit the reporter's view: "you" → "they" (the people he was speaking to, which is why the options use "asked them").
-   - Step 5: Shift the tense back because the reporting verb is in the past: "will" → "would".
-
-   **Why the other options are wrong**
-
-   - (a) "asked them will you listen...": keeps the question form and the pronoun "you". No connector, no tense change.
-   - (b) "asked them are you listening...": changes the tense to present continuous and keeps question form. Wrong on every rule.
-   - (d) "whether they will listen...": the connector and pronoun are right, but "will" is not shifted back to "would". With a past reporting verb, the backshift is required here.
-
-   **Remember for the exam**
-
-   | Direct speech | Indirect speech |
-   |---|---|
-   | will / shall | would / should |
-   | can | could |
-   | may | might |
-   | is / am / are | was / were |
-   | has / have | had |
-   | this / these | that / those |
-   | now | then |
-   | today | that day |
-   | tomorrow | the next day |
-   | here | there |
-
-   </details>
-
-4. **The Manager said, “Well, what can I do for you?”** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
-   (a) The Manager asked what he could do for him.  
-   (b) The Manager wondered what he could do for him.  
-   (c) The Manager wanted to know what he could do for him.  
-   (d) The Manager said that he could do anything for him.
-
-   answer: c — The Manager wanted to know what he could do for him.  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) The Manager wanted to know what he could do for him.** The direct speech is a *wh-question* that starts with the filler word "Well", so in indirect speech it becomes a plain statement introduced by a question verb such as "wanted to know".
-
-   When we change a question into indirect (reported) speech, we follow a few fixed steps:
-
-   - **Reporting verb:** "said" changes to a question verb — *asked*, *enquired* or *wanted to know*.
-   - **Filler words** like "Well", "Oh", "Yes" are dropped. Bangladeshi grammar books treat an opening "Well" before a question as a sign of polite interest, so they prefer *wanted to know*.
-   - **Word order:** the question becomes a statement: "what **can I** do" → "what **he could** do". No question mark.
-   - **Tense / modal:** *can* → *could* (the reporting verb is in the past).
-   - **Person:** *I* → *he* (the Manager), *you* → *him* (the listener).
-
-   **Why the other options are wrong**
-   - **(a) asked** – grammatically acceptable too, but it ignores the "Well"; the exam key prefers (c).
-   - **(b) wondered** – "wonder" means asking oneself, not asking another person.
-   - **(d) said that he could do anything** – changes the meaning; the Manager asked a question, he did not make a promise.
-
-   **Remember for the exam**
-
-   | Direct speech | Indirect speech |
-   |---|---|
-   | can / will / may | could / would / might |
-   | Wh-question | asked / wanted to know + wh-word + statement order |
-   | Yes/no question | asked + if / whether |
-   | "Well", "Oh" (fillers) | dropped |
-
-   </details>
-
-5. **Which is the correct indirect speech? The man said, “No, I refused to confer guilt.”** *[CAAB Assistant Programmer 03-12-26]*  
-   ক) The man emphatically refused to confer guilt.  
-   খ) The man was stubborn enough to confer.  
-   গ) The man refused to confers his guilt.  
-   ঘ) The man told that he did not confers guilt.
-
-   answer: ক — The man emphatically refused to confer guilt.  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) The man emphatically refused to confer guilt.** It is the only option that is grammatical and keeps the meaning of the direct speech.
-
-   In indirect (reported) speech, short words like **Yes** and **No** are not copied. Instead, their meaning is expressed through the reporting verb or an adverb. Here *No* adds strong denial to *I refused*, so it is reported with the adverb **emphatically** (forcefully). The reporting verb *said* plus the speaker's own verb *refused* combine into one clause: *The man emphatically refused to confer guilt.* After *to*, the verb stays in its base form (*to confer*).
-
-   **Why the other options are wrong**
-   - (খ) *was stubborn enough to confer* changes the meaning (it says he did confer) and drops *guilt*.
-   - (গ) *to confers* is wrong: after *to* we use the base form, *to confer*.
-   - (ঘ) *did not confers* is wrong: after *did* we use the base form, *did not confer*. *Told that* also needs an object (*told me that*).
-
-   **Remember for the exam**
-   - *Yes* is reported as *replied in the affirmative* or *agreed*; *No* as *replied in the negative*, *refused* or *denied*.
-   - Infinitive and do-support always take the base verb: *to go*, *did not go* (never *to goes*, *did not goes*).
-   - Adverbs like *emphatically, angrily, politely* can carry the tone of the direct speech.
-
-   </details>
-
-6. **Pick appropriate word and complete the sentence: 'We asked him why he telephoned earlier.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
-   (a) did not  
-   (b) has not  
-   (c) had not  
-   (d) would not
-
-   answer: c — had not  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) had not.** *We asked him why he had not telephoned earlier.* The reporting verb *asked* is in the past, so a past action reported inside it moves back to the **past perfect** (*had* + past participle).
-
-   This rule is called **backshift** (sequence of tenses). When the reporting verb is past (*said, asked, told*), the tense of the reported clause usually moves one step back: present → past, past → past perfect. *Telephoned* is a past participle here, so it needs the auxiliary *had*: *why he had not telephoned*. Notice also that a reported question uses statement word order (*he had not telephoned*, not *had he not telephoned*).
-
-   **Why the other options are wrong**
-   - (a) *did not telephoned* is wrong: after *did*, the verb must be the base form (*did not telephone*).
-   - (b) *has not* is present perfect, which does not match the past reporting verb *asked*.
-   - (d) *would not telephoned* is wrong: after *would* comes the base form (*would not telephone*), and the meaning would change to unwillingness.
-
-   **Remember for the exam**
-
-   | Direct speech | Indirect (past reporting verb) |
-   |---|---|
-   | simple present (do) | simple past (did) |
-   | present continuous (is doing) | past continuous (was doing) |
-   | simple past (did) | past perfect (had done) |
-   | present perfect (has done) | past perfect (had done) |
-   | will / can / may | would / could / might |
-
-   </details>
-
-7. **The Manager said, "Well, what can I do for you?"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
-   (a) The Manager asked what he could do for him.  
-   (b) The Manager wondered what he could do for him.  
-   (c) The Manager wanted to know what he could do for him.  
-   (d) The Manager said that he couldn't do anything for him.
-
-   answer: c — The Manager wanted to know what he could do for him.  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) The Manager wanted to know what he could do for him.** It reports the question with a question-type reporting verb, keeps *what*, uses statement order and changes *can* to *could*.
-
-   To report a **wh-question** (a question starting with *what, why, how* ...):
-   - Use a reporting verb for questions: *asked, enquired, wanted to know, wondered*.
-   - Keep the question word (*what*) and use statement word order (*what he could do*, not *what could he do*).
-   - Backshift the verb: *can → could*.
-   - Change pronouns: *I → he*, *you → him*.
-   - Drop words like *Well*, which only start the sentence.
-
-   Strictly speaking, option (a) *The Manager asked what he could do for him* follows the same rules and is also acceptable; *asked* and *wanted to know* are both standard verbs for reporting questions. The exam key chose (c), so it is kept.
-
-   **Why the other options are wrong**
-   - (a) Grammatically fine and close in meaning; the key prefers *wanted to know*.
-   - (b) *wondered* means asking oneself, but the manager is clearly asking the customer.
-   - (d) It changes the offer of help into a refusal, which changes the meaning.
-
-   **Remember for the exam**
-   - Yes/no question → *asked if/whether*: *He asked if I was ready.*
-   - Wh-question → *asked + wh-word*: *He asked where I lived.*
-   - No question mark and no *do/does/did* in reported questions.
-   - *Can → could, will → would, may → might, shall → should*.
-
-   </details>
-
-8. **He said, "Can you sing?" And I said, "No"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
-   (a) He asked me that could I sing and I refused.  
-   (b) He asked me if I could sing and I said that I could't.  
-   (c) I denied, when he asked me if I could sing.  
-   (d) He asked me if I could sing and I said no.
-
-   answer: b — He asked me if I could sing and I said that I could't.  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) He asked me if I could sing and I said that I couldn't.** A yes/no question is reported with *asked + if*, and the short answer *No* is expanded into a full negative statement.
-
-   The sentence has two parts:
-   - *He said, "Can you sing?"* is a **yes/no question**. It becomes *He asked me if (whether) I could sing*: reporting verb *asked*, connector *if*, statement order, *you → I*, *can → could*.
-   - *I said, "No"* is a one-word answer. Traditional narration rules do not keep *Yes/No* in reported speech; they expand it into a clause that repeats the auxiliary: *I said that I could not* (or *I replied in the negative*). (The option prints *could't*; it should be *couldn't*.)
-
-   **Why the other options are wrong**
-   - (a) *asked me that could I sing* is wrong: a reported question takes *if/whether*, not *that*, and uses statement order. *Refused* also changes the meaning.
-   - (c) *I denied* changes the meaning; denying is saying something is not true, not answering about ability.
-   - (d) *I said no* is common in informal English, but in exam narration the bare *No* is expanded, so (b) is the expected answer.
-
-   **Remember for the exam**
-   - *Yes* → *replied in the affirmative* / *said that I could*.
-   - *No* → *replied in the negative* / *said that I could not*.
-   - Yes/no question → *if / whether*; wh-question → keep the wh-word.
-   - Statement order after *if*: *if I could sing* (not *if could I sing*).
-
-   </details>
-
-9. **He said, "Will you listen to such a man?"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
-   (a) He asked them will you listen to such a man.  
-   (b) He asked them are you listening to such a man.  
-   (c) He asked them whether they would listen to such a man.  
-   (d) He asked them whether they will listen to such a man.
-
-   answer: c — He asked them whether they would listen to such a man.  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) He asked them whether they would listen to such a man.** A yes/no question is reported with *asked + whether/if*, in statement order, with *will* backshifted to *would*.
-
-   Steps to convert:
-   - Reporting verb *said* → *asked* (because it is a question).
-   - The question has no wh-word, so join with **whether** or **if**.
-   - Change word order from question (*will you listen*) to statement (*they would listen*).
-   - Change the pronoun *you → they* (the listeners) and add the object *them* after *asked*.
-   - Backshift the modal: *will → would*, since the reporting verb is past.
-
-   **Why the other options are wrong**
-   - (a) It keeps the question order and the original words (*will you listen*), which belongs only in direct speech.
-   - (b) It keeps question order (*are you listening*) and changes the tense to continuous.
-   - (d) *whether they will listen* fails to backshift *will* to *would* after the past reporting verb.
-
-   **Remember for the exam**
-
-   | Direct | Indirect (past reporting verb) |
-   |---|---|
-   | will | would |
-   | shall (future) | should / would |
-   | can | could |
-   | may | might |
-   | must | had to / must |
-   | would, could, should, might, ought to | no change |
-
-   Interrogative sentences: *said → asked / enquired*; join with *if/whether* (yes/no) or the wh-word itself.
-
-   </details>
-
-10. **He said to me, “Do read the holy Quran daily.”** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
-   (a) He asked to me to read the holy Quran daily.  
-   (b) He asked me to read the holy Quran daily.  
-   (c) He asked me to do read the holy Quran daily.  
-   (d) He requested me to read the holy Quran daily.
-
-   answer: d — He requested me to read the holy Quran daily.  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) He requested me to read the holy Quran daily.** *Do* placed before an imperative verb (*Do read ...*) adds emphasis and earnestness, so the reporting verb becomes **requested** (or *earnestly requested / urged*), and the verb becomes a *to*-infinitive.
-
-   To report an **imperative sentence** (an order, request or advice):
-   - Change *said to* into a verb that shows the tone: *ordered, commanded, told* (order), *requested, begged* (request), *advised* (advice).
-   - Turn the verb into a *to*-infinitive: *read → to read*.
-   - The emphatic *do* is not kept in the reported clause; its feeling goes into the reporting verb.
-
-   Option (b) *He asked me to read ...* is also grammatical, and some books accept it. Exam narration rules, however, treat an emphatic *Do + verb* as an earnest request, so *requested* is the better choice.
-
-   **Why the other options are wrong**
-   - (a) *asked to me* is wrong; *ask* takes a direct object without *to*: *asked me*.
-   - (b) Grammatical, but it loses the earnest tone that *Do* adds.
-   - (c) *to do read* is wrong; the emphatic *do* cannot appear inside the infinitive.
-
-   **Remember for the exam**
-   - *Please / kindly* → *requested*: *"Please help me"* → *He requested me to help him.*
-   - *Let's* → *proposed / suggested that we should*.
-   - *Don't* → *told / forbade ... not to*: *He told me not to go.*
-   - Order in the imperative → *ordered / commanded*.
-
-   </details>
-
-11. **He said to me “What a nice man you are, sir” The correct indirect speech of this sentence is:** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
-   (ক) He asked me what a nice man I was.  
-   (খ) Respectfully he exclaimed with joy that I was a very nice man.  
-   (গ) Addressing me as sir, he respectfully exclaimed with joy that I was very nice man.  
-   (ঘ) He asked me what a nice man I was.  
-   **উত্তর: খ**
-
-   answer: খ — Respectfully he exclaimed with joy that I was a very nice man.  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (খ) Respectfully he exclaimed with joy that I was a very nice man.** An exclamatory sentence is reported with *exclaimed with joy/sorrow/surprise* + *that*, the exclamation becomes a statement, and the vocative *sir* is shown by *respectfully*.
-
-   Rules for reporting an **exclamatory sentence** (one that shows strong feeling, often starting with *What* or *How*):
-   - Change *said to* into *exclaimed with joy* (or sorrow, wonder, etc., to suit the feeling).
-   - Join with *that*.
-   - Turn *What a / How* into *very* (or *great*) and use statement order: *What a nice man you are* → *that I was a very nice man*.
-   - A respectful address like *sir* is not repeated; it becomes *respectfully* (or *addressing me as sir*).
-
-   **Why the other options are wrong**
-   - (ক) and (ঘ) are printed identically. They use *asked* (for a question) and keep the exclamatory *what a* word order, so they are wrong.
-   - (গ) Uses both *addressing me as sir* and *respectfully*, which repeats the same idea, and it drops the article: *very nice man* should be *a very nice man*.
-
-   **Remember for the exam**
-   - *Alas!* → *exclaimed with sorrow*; *Hurrah!* → *exclaimed with joy*; *Bravo!* → *applauded*.
-   - *What a / How* → *very / great* in the reported clause.
-   - *Sir* → *respectfully*; *my dear / friends* → *addressing as dear/friends*.
-   - *Good morning* → *wished good morning*; *Thank you* → *thanked*.
-
-   </details>
-
-12. **Find out the correct indirect speech of the following sentence: He said to me, “Thank you.”** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
-   (ক) He thanked me  
-   (খ) He had thanked me  
-   (গ) He told me that thank you  
-   (ঘ) He wished thank to me.
-
-   answer: ক — He thanked me  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (ক) He thanked me.** A short expression like *Thank you* is not copied into indirect speech. It is replaced by the matching reporting verb, **thanked**.
-
-   Some direct speech is a formula of politeness, a greeting or a wish rather than a statement. In indirect speech we do not write *that thank you*; we use a verb that does the same job. So *He said to me, "Thank you"* becomes *He thanked me*. The tense is simple past because *said* was simple past.
-
-   **Why the other options are wrong**
-   - (খ) *had thanked* is past perfect; it would mean the thanking happened before some other past event, which the sentence does not say.
-   - (গ) *told me that thank you* copies the words after *that*, which is not allowed in reported speech.
-   - (ঘ) *wished thank to me* is not English; *wish* is used for greetings, not for thanks.
-
-   **Remember for the exam**
-
-   | Direct speech | Indirect speech |
-   |---|---|
-   | "Thank you." | He thanked me. |
-   | "Good morning." | He wished me good morning. |
-   | "Good-bye." | He bade me good-bye. |
-   | "Congratulations!" | He congratulated me. |
-   | "Sorry!" | He apologised to me. |
-   | "Welcome!" | He welcomed me. |
-
-   </details>
-
-13. **He told me that he ______ watching the movie.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
-   a) is finished  
-   b) was finished  
-   c) had finished  
-   d) not finished
-
-   answer: c — had finished  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) had finished.** *He told me that he had finished watching the movie.* After the past reporting verb *told*, an action already completed is put in the **past perfect** (*had* + past participle).
-
-   The direct speech was probably *"I have finished watching the movie"* (present perfect). With a past reporting verb, tenses shift back one step: present perfect → past perfect. *Finish* is an active verb here (he finished the movie), so it needs the active auxiliary *had*, not a form of *be*.
-
-   **Why the other options are wrong**
-   - (a) *is finished* is passive and present; it does not match *told* and wrongly suggests he himself was finished.
-   - (b) *was finished* is passive (something was finished by someone) and does not fit *he ... watching the movie*.
-   - (d) *not finished* lacks an auxiliary verb, so it is not a complete verb phrase.
-
-   **Remember for the exam**
-   - Present perfect → past perfect: *"I have eaten"* → *He said that he had eaten.*
-   - Simple past → past perfect: *"I ate"* → *He said that he had eaten.*
-   - Past perfect stays past perfect.
-   - *finish / enjoy / avoid / mind* + verb-ing (gerund): *finished watching*, never *finished to watch*.
-
-   </details>
-
-14. **I said "If I were you, I wouldn't go". The indirect speech should be ____?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
-   (a) I told him not to go  
-   (b) I said him do not go  
-   (c) I advised him not to go  
-   (d) I requested him not to go
-
-   answer: c — I advised him not to go  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) I advised him not to go.** *If I were you, I wouldn't ...* is a common way of giving advice, so it is reported with the verb **advised**, and the negative becomes *not to* + verb.
-
-   In indirect speech we often report the **purpose** of the words, not the exact words. *If I were you, I wouldn't go* does not describe a real condition; it is friendly advice meaning "Don't go". So the best reporting verb is *advised*, followed by the object and a negative infinitive: *advised him not to go*.
-
-   **Why the other options are wrong**
-   - (a) *told him not to go* is grammatical but sounds like an order and loses the advice tone.
-   - (b) *said him do not go* is wrong twice: *said* does not take a personal object (we say *told him*), and the imperative cannot be copied.
-   - (d) *requested* is for polite requests (*Please ...*), not for advice.
-
-   **Remember for the exam**
-   - *If I were you, I would ...* / *You had better ...* / *You should ...* → **advised**.
-   - *Please ...* → **requested**; order → **ordered / commanded**; *Let's ...* → **suggested / proposed**.
-   - Negative imperative → *not to + verb*: *"Don't smoke"* → *He advised me not to smoke.*
-   - Type-2 and type-3 conditionals usually keep their form in reported speech.
-
-   </details>
-
-15. **Father said, "The earth moves round the sun." Make it indirect speech.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
-   (a) Father said that the earth had moved round the sun  
-   (b) Father said that the earth has moved round the sun  
-   (c) Father said that the earth moved round the sun  
-   (d) Father said that the earth moves round the sun
-
-   answer: d — Father said that the earth moves round the sun  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Father said that the earth moves round the sun.** The reported clause states a **universal truth**, and a universal truth keeps its present tense even after a past reporting verb.
-
-   Normally a past reporting verb (*said*) shifts the reported tense back: present → past. The main exception is a statement that is always true: a scientific fact, a law of nature or a well-known proverb. Such facts do not stop being true when we report them, so the simple present stays: *the earth moves round the sun*.
-
-   **Why the other options are wrong**
-   - (a) *had moved* (past perfect) suggests the earth moved once in the past and stopped.
-   - (b) *has moved* (present perfect) suggests a completed action, not a permanent fact.
-   - (c) *moved* applies the normal backshift, which is not used for universal truths in exam narration.
-
-   **Remember for the exam**
-   Tense does **not** change in indirect speech when:
-   - the reported speech is a universal truth or scientific fact: *The teacher said that the sun rises in the east.*
-   - it is a habitual fact or proverb: *He said that honesty is the best policy.*
-   - the reporting verb is in the present or future: *He says that he is ill.*
-   - it describes a past historical event in the simple past (often kept): *He said that Columbus discovered America.*
-   - the verb is already *would, could, should, might, ought to*.
-
-   </details>
-
 ### Articles & Determiners (14)
 
 1. **_____ sugar do you want in your tea?** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1 (ET: BUET)]*  
@@ -7656,6 +7078,356 @@
 
    </details>
 
+### Narration (Direct & Indirect Speech) (11)
+
+1. **Pick appropriate word and complete the sentence: 'We asked him why he telephoned earlier.'** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 494]]*  
+   (a) did not  
+   (b) has not  
+   (c) had not  
+   (d) would not
+
+   answer: c — had not  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) had not.** *We asked him why he had not telephoned earlier.* The reporting verb *asked* is in the past, so a past action reported inside it moves back to the **past perfect** (*had* + past participle).
+
+   This rule is called **backshift** (sequence of tenses). When the reporting verb is past (*said, asked, told*), the tense of the reported clause usually moves one step back: present → past, past → past perfect. *Telephoned* is a past participle here, so it needs the auxiliary *had*: *why he had not telephoned*. Notice also that a reported question uses statement word order (*he had not telephoned*, not *had he not telephoned*).
+
+   **Why the other options are wrong**
+   - (a) *did not telephoned* is wrong: after *did*, the verb must be the base form (*did not telephone*).
+   - (b) *has not* is present perfect, which does not match the past reporting verb *asked*.
+   - (d) *would not telephoned* is wrong: after *would* comes the base form (*would not telephone*), and the meaning would change to unwillingness.
+
+   **Remember for the exam**
+
+   | Direct speech | Indirect (past reporting verb) |
+   |---|---|
+   | simple present (do) | simple past (did) |
+   | present continuous (is doing) | past continuous (was doing) |
+   | simple past (did) | past perfect (had done) |
+   | present perfect (has done) | past perfect (had done) |
+   | will / can / may | would / could / might |
+
+   </details>
+
+2. **He said, "Can you sing?" And I said, "No"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
+   (a) He asked me that could I sing and I refused.  
+   (b) He asked me if I could sing and I said that I could't.  
+   (c) I denied, when he asked me if I could sing.  
+   (d) He asked me if I could sing and I said no.
+
+   answer: b — He asked me if I could sing and I said that I could't.  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) He asked me if I could sing and I said that I couldn't.** A yes/no question is reported with *asked + if*, and the short answer *No* is expanded into a full negative statement.
+
+   The sentence has two parts:
+   - *He said, "Can you sing?"* is a **yes/no question**. It becomes *He asked me if (whether) I could sing*: reporting verb *asked*, connector *if*, statement order, *you → I*, *can → could*.
+   - *I said, "No"* is a one-word answer. Traditional narration rules do not keep *Yes/No* in reported speech; they expand it into a clause that repeats the auxiliary: *I said that I could not* (or *I replied in the negative*). (The option prints *could't*; it should be *couldn't*.)
+
+   **Why the other options are wrong**
+   - (a) *asked me that could I sing* is wrong: a reported question takes *if/whether*, not *that*, and uses statement order. *Refused* also changes the meaning.
+   - (c) *I denied* changes the meaning; denying is saying something is not true, not answering about ability.
+   - (d) *I said no* is common in informal English, but in exam narration the bare *No* is expanded, so (b) is the expected answer.
+
+   **Remember for the exam**
+   - *Yes* → *replied in the affirmative* / *said that I could*.
+   - *No* → *replied in the negative* / *said that I could not*.
+   - Yes/no question → *if / whether*; wh-question → keep the wh-word.
+   - Statement order after *if*: *if I could sing* (not *if could I sing*).
+
+   </details>
+
+3. **He said, "Will you listen to such a man?"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
+   (a) He asked them will you listen to such a man.  
+   (b) He asked them are you listening to such a man.  
+   (c) He asked them whether they would listen to such a man.  
+   (d) He asked them whether they will listen to such a man.
+
+   answer: c — He asked them whether they would listen to such a man.  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) He asked them whether they would listen to such a man.** A yes/no question is reported with *asked + whether/if*, in statement order, with *will* backshifted to *would*.
+
+   Steps to convert:
+   - Reporting verb *said* → *asked* (because it is a question).
+   - The question has no wh-word, so join with **whether** or **if**.
+   - Change word order from question (*will you listen*) to statement (*they would listen*).
+   - Change the pronoun *you → they* (the listeners) and add the object *them* after *asked*.
+   - Backshift the modal: *will → would*, since the reporting verb is past.
+
+   **Why the other options are wrong**
+   - (a) It keeps the question order and the original words (*will you listen*), which belongs only in direct speech.
+   - (b) It keeps question order (*are you listening*) and changes the tense to continuous.
+   - (d) *whether they will listen* fails to backshift *will* to *would* after the past reporting verb.
+
+   **Remember for the exam**
+
+   | Direct | Indirect (past reporting verb) |
+   |---|---|
+   | will | would |
+   | shall (future) | should / would |
+   | can | could |
+   | may | might |
+   | must | had to / must |
+   | would, could, should, might, ought to | no change |
+
+   Interrogative sentences: *said → asked / enquired*; join with *if/whether* (yes/no) or the wh-word itself.
+
+   </details>
+
+4. **The Manager said, "Well, what can I do for you?"** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 344]]*  
+   (a) The Manager asked what he could do for him.  
+   (b) The Manager wondered what he could do for him.  
+   (c) The Manager wanted to know what he could do for him.  
+   (d) The Manager said that he couldn't do anything for him.
+
+   answer: c — The Manager wanted to know what he could do for him.  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) The Manager wanted to know what he could do for him.** It reports the question with a question-type reporting verb, keeps *what*, uses statement order and changes *can* to *could*.
+
+   To report a **wh-question** (a question starting with *what, why, how* ...):
+   - Use a reporting verb for questions: *asked, enquired, wanted to know, wondered*.
+   - Keep the question word (*what*) and use statement word order (*what he could do*, not *what could he do*).
+   - Backshift the verb: *can → could*.
+   - Change pronouns: *I → he*, *you → him*.
+   - Drop words like *Well*, which only start the sentence.
+
+   Strictly speaking, option (a) *The Manager asked what he could do for him* follows the same rules and is also acceptable; *asked* and *wanted to know* are both standard verbs for reporting questions. The exam key chose (c), so it is kept.
+
+   **Why the other options are wrong**
+   - (a) Grammatically fine and close in meaning; the key prefers *wanted to know*.
+   - (b) *wondered* means asking oneself, but the manager is clearly asking the customer.
+   - (d) It changes the offer of help into a refusal, which changes the meaning.
+
+   **Remember for the exam**
+   - Yes/no question → *asked if/whether*: *He asked if I was ready.*
+   - Wh-question → *asked + wh-word*: *He asked where I lived.*
+   - No question mark and no *do/does/did* in reported questions.
+   - *Can → could, will → would, may → might, shall → should*.
+
+   </details>
+
+5. **Which is the correct indirect speech? The man said, “No, I refused to confer guilt.”** *[CAAB Assistant Programmer 03-12-26]*  
+   ক) The man emphatically refused to confer guilt.  
+   খ) The man was stubborn enough to confer.  
+   গ) The man refused to confers his guilt.  
+   ঘ) The man told that he did not confers guilt.
+
+   answer: ক — The man emphatically refused to confer guilt.  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) The man emphatically refused to confer guilt.** It is the only option that is grammatical and keeps the meaning of the direct speech.
+
+   In indirect (reported) speech, short words like **Yes** and **No** are not copied. Instead, their meaning is expressed through the reporting verb or an adverb. Here *No* adds strong denial to *I refused*, so it is reported with the adverb **emphatically** (forcefully). The reporting verb *said* plus the speaker's own verb *refused* combine into one clause: *The man emphatically refused to confer guilt.* After *to*, the verb stays in its base form (*to confer*).
+
+   **Why the other options are wrong**
+   - (খ) *was stubborn enough to confer* changes the meaning (it says he did confer) and drops *guilt*.
+   - (গ) *to confers* is wrong: after *to* we use the base form, *to confer*.
+   - (ঘ) *did not confers* is wrong: after *did* we use the base form, *did not confer*. *Told that* also needs an object (*told me that*).
+
+   **Remember for the exam**
+   - *Yes* is reported as *replied in the affirmative* or *agreed*; *No* as *replied in the negative*, *refused* or *denied*.
+   - Infinitive and do-support always take the base verb: *to go*, *did not go* (never *to goes*, *did not goes*).
+   - Adverbs like *emphatically, angrily, politely* can carry the tone of the direct speech.
+
+   </details>
+
+6. **He said to me, “Do read the holy Quran daily.”** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 30 (ET: BUET)]*  
+   (a) He asked to me to read the holy Quran daily.  
+   (b) He asked me to read the holy Quran daily.  
+   (c) He asked me to do read the holy Quran daily.  
+   (d) He requested me to read the holy Quran daily.
+
+   answer: d — He requested me to read the holy Quran daily.  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) He requested me to read the holy Quran daily.** *Do* placed before an imperative verb (*Do read ...*) adds emphasis and earnestness, so the reporting verb becomes **requested** (or *earnestly requested / urged*), and the verb becomes a *to*-infinitive.
+
+   To report an **imperative sentence** (an order, request or advice):
+   - Change *said to* into a verb that shows the tone: *ordered, commanded, told* (order), *requested, begged* (request), *advised* (advice).
+   - Turn the verb into a *to*-infinitive: *read → to read*.
+   - The emphatic *do* is not kept in the reported clause; its feeling goes into the reporting verb.
+
+   Option (b) *He asked me to read ...* is also grammatical, and some books accept it. Exam narration rules, however, treat an emphatic *Do + verb* as an earnest request, so *requested* is the better choice.
+
+   **Why the other options are wrong**
+   - (a) *asked to me* is wrong; *ask* takes a direct object without *to*: *asked me*.
+   - (b) Grammatical, but it loses the earnest tone that *Do* adds.
+   - (c) *to do read* is wrong; the emphatic *do* cannot appear inside the infinitive.
+
+   **Remember for the exam**
+   - *Please / kindly* → *requested*: *"Please help me"* → *He requested me to help him.*
+   - *Let's* → *proposed / suggested that we should*.
+   - *Don't* → *told / forbade ... not to*: *He told me not to go.*
+   - Order in the imperative → *ordered / commanded*.
+
+   </details>
+
+7. **He said to me “What a nice man you are, sir” The correct indirect speech of this sentence is:** *[BPSC Instructor 31.10.2022 compact it 65 (ET: N/A)]*  
+   (ক) He asked me what a nice man I was.  
+   (খ) Respectfully he exclaimed with joy that I was a very nice man.  
+   (গ) Addressing me as sir, he respectfully exclaimed with joy that I was very nice man.  
+   (ঘ) He asked me what a nice man I was.  
+   **উত্তর: খ**
+
+   answer: খ — Respectfully he exclaimed with joy that I was a very nice man.  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) Respectfully he exclaimed with joy that I was a very nice man.** An exclamatory sentence is reported with *exclaimed with joy/sorrow/surprise* + *that*, the exclamation becomes a statement, and the vocative *sir* is shown by *respectfully*.
+
+   Rules for reporting an **exclamatory sentence** (one that shows strong feeling, often starting with *What* or *How*):
+   - Change *said to* into *exclaimed with joy* (or sorrow, wonder, etc., to suit the feeling).
+   - Join with *that*.
+   - Turn *What a / How* into *very* (or *great*) and use statement order: *What a nice man you are* → *that I was a very nice man*.
+   - A respectful address like *sir* is not repeated; it becomes *respectfully* (or *addressing me as sir*).
+
+   **Why the other options are wrong**
+   - (ক) and (ঘ) are printed identically. They use *asked* (for a question) and keep the exclamatory *what a* word order, so they are wrong.
+   - (গ) Uses both *addressing me as sir* and *respectfully*, which repeats the same idea, and it drops the article: *very nice man* should be *a very nice man*.
+
+   **Remember for the exam**
+   - *Alas!* → *exclaimed with sorrow*; *Hurrah!* → *exclaimed with joy*; *Bravo!* → *applauded*.
+   - *What a / How* → *very / great* in the reported clause.
+   - *Sir* → *respectfully*; *my dear / friends* → *addressing as dear/friends*.
+   - *Good morning* → *wished good morning*; *Thank you* → *thanked*.
+
+   </details>
+
+8. **Find out the correct indirect speech of the following sentence: He said to me, “Thank you.”** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 58 (ET: N/A)]*  
+   (ক) He thanked me  
+   (খ) He had thanked me  
+   (গ) He told me that thank you  
+   (ঘ) He wished thank to me.
+
+   answer: ক — He thanked me  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) He thanked me.** A short expression like *Thank you* is not copied into indirect speech. It is replaced by the matching reporting verb, **thanked**.
+
+   Some direct speech is a formula of politeness, a greeting or a wish rather than a statement. In indirect speech we do not write *that thank you*; we use a verb that does the same job. So *He said to me, "Thank you"* becomes *He thanked me*. The tense is simple past because *said* was simple past.
+
+   **Why the other options are wrong**
+   - (খ) *had thanked* is past perfect; it would mean the thanking happened before some other past event, which the sentence does not say.
+   - (গ) *told me that thank you* copies the words after *that*, which is not allowed in reported speech.
+   - (ঘ) *wished thank to me* is not English; *wish* is used for greetings, not for thanks.
+
+   **Remember for the exam**
+
+   | Direct speech | Indirect speech |
+   |---|---|
+   | "Thank you." | He thanked me. |
+   | "Good morning." | He wished me good morning. |
+   | "Good-bye." | He bade me good-bye. |
+   | "Congratulations!" | He congratulated me. |
+   | "Sorry!" | He apologised to me. |
+   | "Welcome!" | He welcomed me. |
+
+   </details>
+
+9. **He told me that he ______ watching the movie.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+   a) is finished  
+   b) was finished  
+   c) had finished  
+   d) not finished
+
+   answer: c — had finished  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) had finished.** *He told me that he had finished watching the movie.* After the past reporting verb *told*, an action already completed is put in the **past perfect** (*had* + past participle).
+
+   The direct speech was probably *"I have finished watching the movie"* (present perfect). With a past reporting verb, tenses shift back one step: present perfect → past perfect. *Finish* is an active verb here (he finished the movie), so it needs the active auxiliary *had*, not a form of *be*.
+
+   **Why the other options are wrong**
+   - (a) *is finished* is passive and present; it does not match *told* and wrongly suggests he himself was finished.
+   - (b) *was finished* is passive (something was finished by someone) and does not fit *he ... watching the movie*.
+   - (d) *not finished* lacks an auxiliary verb, so it is not a complete verb phrase.
+
+   **Remember for the exam**
+   - Present perfect → past perfect: *"I have eaten"* → *He said that he had eaten.*
+   - Simple past → past perfect: *"I ate"* → *He said that he had eaten.*
+   - Past perfect stays past perfect.
+   - *finish / enjoy / avoid / mind* + verb-ing (gerund): *finished watching*, never *finished to watch*.
+
+   </details>
+
+10. **I said "If I were you, I wouldn't go". The indirect speech should be ____?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
+   (a) I told him not to go  
+   (b) I said him do not go  
+   (c) I advised him not to go  
+   (d) I requested him not to go
+
+   answer: c — I advised him not to go  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) I advised him not to go.** *If I were you, I wouldn't ...* is a common way of giving advice, so it is reported with the verb **advised**, and the negative becomes *not to* + verb.
+
+   In indirect speech we often report the **purpose** of the words, not the exact words. *If I were you, I wouldn't go* does not describe a real condition; it is friendly advice meaning "Don't go". So the best reporting verb is *advised*, followed by the object and a negative infinitive: *advised him not to go*.
+
+   **Why the other options are wrong**
+   - (a) *told him not to go* is grammatical but sounds like an order and loses the advice tone.
+   - (b) *said him do not go* is wrong twice: *said* does not take a personal object (we say *told him*), and the imperative cannot be copied.
+   - (d) *requested* is for polite requests (*Please ...*), not for advice.
+
+   **Remember for the exam**
+   - *If I were you, I would ...* / *You had better ...* / *You should ...* → **advised**.
+   - *Please ...* → **requested**; order → **ordered / commanded**; *Let's ...* → **suggested / proposed**.
+   - Negative imperative → *not to + verb*: *"Don't smoke"* → *He advised me not to smoke.*
+   - Type-2 and type-3 conditionals usually keep their form in reported speech.
+
+   </details>
+
+11. **Father said, "The earth moves round the sun." Make it indirect speech.** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+   (a) Father said that the earth had moved round the sun  
+   (b) Father said that the earth has moved round the sun  
+   (c) Father said that the earth moved round the sun  
+   (d) Father said that the earth moves round the sun
+
+   answer: d — Father said that the earth moves round the sun  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Father said that the earth moves round the sun.** The reported clause states a **universal truth**, and a universal truth keeps its present tense even after a past reporting verb.
+
+   Normally a past reporting verb (*said*) shifts the reported tense back: present → past. The main exception is a statement that is always true: a scientific fact, a law of nature or a well-known proverb. Such facts do not stop being true when we report them, so the simple present stays: *the earth moves round the sun*.
+
+   **Why the other options are wrong**
+   - (a) *had moved* (past perfect) suggests the earth moved once in the past and stopped.
+   - (b) *has moved* (present perfect) suggests a completed action, not a permanent fact.
+   - (c) *moved* applies the normal backshift, which is not used for universal truths in exam narration.
+
+   **Remember for the exam**
+   Tense does **not** change in indirect speech when:
+   - the reported speech is a universal truth or scientific fact: *The teacher said that the sun rises in the east.*
+   - it is a habitual fact or proverb: *He said that honesty is the best policy.*
+   - the reporting verb is in the present or future: *He says that he is ill.*
+   - it describes a past historical event in the simple past (often kept): *He said that Columbus discovered America.*
+   - the verb is already *would, could, should, might, ought to*.
+
+   </details>
+
 ### Word Formation (Noun, Verb & Adjective Derivatives) (9)
 
 1. **Which of the following words has been formed with a prefix?** *[CAAB Assistant Programmer 03-12-26]*  
@@ -7980,7 +7752,7 @@
 
    </details>
 
-## Vocabulary, Synonyms & Antonyms (84)
+## Vocabulary, Synonyms & Antonyms (82)
 
 1. **নিচের বিকল্পগুলোর মধ্যে থেকে প্রদত্ত শব্দটির সমার্থক শব্দ বেছে নিন। 'Autopsy'** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 47]]*
    ক. Diagnosis
@@ -8076,7 +7848,7 @@
 
    </details>
 
-4. **Which of the following is the opposite of the word INGENIOUS? [ INGENIOUS শব্দটির বিপরীত অর্থ কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
+4. **Which of the following is the opposite of the word INGENIOUS?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
    (a) Crafty  
    (b) Inane  
    (c) Incompetent  
@@ -8087,28 +7859,28 @@
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (c) Incompetent.** *Ingenious* means clever, skilful and inventive (উদ্ভাবনী, দক্ষ); *incompetent* means lacking skill or ability (অদক্ষ, অযোগ্য), so it is the opposite.
+   **Correct answer: (c) Incompetent.** *Ingenious* means "clever, skilful and inventive", so *incompetent* (lacking the skill to do something well) is the opposite among the options.
 
-   **Why:** An *ingenious* person finds smart, original solutions — e.g. "an ingenious plan". The quality is skill plus cleverness. Thesauruses list *incompetent*, *inept*, *untalented*, *unimaginative* and *stupid* among its antonyms. Among the printed choices, only *incompetent* means "lacking skill".
+   An ingenious person finds clever new ways to solve problems: *an ingenious engineer*, *an ingenious plan*. The opposite is someone who lacks skill and ability — **incompetent**. Thesauruses list *incompetent, inept, unimaginative, stupid* among the antonyms of *ingenious*.
 
-   **Why the others are wrong:**
-   - (a) Crafty — clever in a tricky way; close to a synonym, not an opposite.
-   - (b) Inane — silly or without meaning (অর্থহীন); it describes a remark or an idea, not a lack of skill, and dictionaries do not give it as the antonym.
-   - (d) Skillful — a synonym of ingenious.
+   **Why the other options are wrong:**
+   - **Crafty** — clever in a tricky way; close to *ingenious*, not opposite.
+   - **Inane** — silly, meaningless (*an inane remark*); it describes foolish talk, and thesauruses do not list it as an antonym of *ingenious*.
+   - **Skillful** — a synonym of *ingenious*.
 
-   **Remember for the exam — easily confused words:**
+   **Remember for the exam — do not confuse these:**
 
-   | Word | Meaning | Antonym |
+   | Word | Meaning | Noun |
    |---|---|---|
-   | Ingenious | clever, inventive | incompetent, unimaginative |
-   | Ingenuous | innocent, simple, frank | artful, crafty |
-   | Competent | able, skilled | incompetent |
-   | Inane | silly, pointless | sensible, meaningful |
-   | Shrewd | sharp in judgement | naive |
+   | ingenious | clever, inventive | ingenuity |
+   | ingenuous | innocent, simple, honest | ingenuousness |
+   | disingenuous | not sincere, pretending | — |
+   | incompetent | lacking skill | incompetence |
+   | inane | silly, pointless | inanity |
 
    </details>
 
-5. **The synonym of ENIGMA is— [ ENIGMA শব্দটির সমার্থক শব্দ কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
+5. **The synonym of ENIGMA is** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 493]]*  
    (a) Obstruction  
    (b) Nonsense  
    (c) Flaw  
@@ -8119,23 +7891,25 @@
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (d) Puzzle.** *Enigma* means something mysterious and hard to understand (রহস্য, ধাঁধা); *puzzle* has the same meaning.
+   **Correct answer: (d) Puzzle.** An *enigma* is a person or thing that is mysterious and hard to understand — a puzzle or riddle.
 
-   **Why:** An enigma is a person, thing or situation that is difficult to explain — e.g. "His sudden disappearance remains an enigma." A puzzle is also something that confuses you and needs to be worked out. So the two words are synonyms. (The famous German cipher machine of World War II was named "Enigma" because its codes were hard to break.)
+   Example: *How the pyramids were built is still an enigma to many people.* The adjective is **enigmatic** — *the Mona Lisa's enigmatic smile* (a smile whose meaning is hard to read).
 
-   **Why the others are wrong:**
-   - (a) Obstruction — something that blocks the way (বাধা).
-   - (b) Nonsense — words or ideas with no meaning (বাজে কথা).
-   - (c) Flaw — a fault or defect (ত্রুটি).
+   **Why the other options are wrong:**
+   - **Obstruction** — something that blocks the way.
+   - **Nonsense** — words or ideas with no meaning; an enigma has a meaning, it is just hard to find.
+   - **Flaw** — a fault or defect.
 
    **Remember for the exam:**
 
-   | Word | Synonyms | Antonym |
-   |---|---|---|
-   | Enigma | puzzle, mystery, riddle, conundrum | clarity, explanation |
-   | Enigmatic (adj.) | mysterious, puzzling, cryptic | clear, plain |
-   | Conundrum | a confusing problem | solution |
-   | Paradox | a statement that seems self-contradictory | — |
+   | Word | Meaning |
+   |---|---|
+   | enigma | mystery, puzzle |
+   | enigmatic | mysterious |
+   | riddle | a puzzling question |
+   | conundrum | a confusing, difficult problem |
+   | paradox | a statement that seems to contradict itself |
+   | conundrum / mystery / riddle | other synonyms of *enigma* |
 
    </details>
 
@@ -8651,72 +8425,7 @@
 
    </details>
 
-21. **Which of the following is the opposite of the word INGENIOUS?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
-   (a) Crafty  
-   (b) Inane  
-   (c) Incompetent  
-   (d) Skillful
-
-   answer: c — Incompetent  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Incompetent.** *Ingenious* means "clever, skilful and inventive", so *incompetent* (lacking the skill to do something well) is the opposite among the options.
-
-   An ingenious person finds clever new ways to solve problems: *an ingenious engineer*, *an ingenious plan*. The opposite is someone who lacks skill and ability — **incompetent**. Thesauruses list *incompetent, inept, unimaginative, stupid* among the antonyms of *ingenious*.
-
-   **Why the other options are wrong:**
-   - **Crafty** — clever in a tricky way; close to *ingenious*, not opposite.
-   - **Inane** — silly, meaningless (*an inane remark*); it describes foolish talk, and thesauruses do not list it as an antonym of *ingenious*.
-   - **Skillful** — a synonym of *ingenious*.
-
-   **Remember for the exam — do not confuse these:**
-
-   | Word | Meaning | Noun |
-   |---|---|---|
-   | ingenious | clever, inventive | ingenuity |
-   | ingenuous | innocent, simple, honest | ingenuousness |
-   | disingenuous | not sincere, pretending | — |
-   | incompetent | lacking skill | incompetence |
-   | inane | silly, pointless | inanity |
-
-   </details>
-
-22. **The synonym of ENIGMA is** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 890]*  
-   (a) Obstruction  
-   (b) Nonsense  
-   (c) Flaw  
-   (d) Puzzle
-
-   answer: d — Puzzle  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Puzzle.** An *enigma* is a person or thing that is mysterious and hard to understand — a puzzle or riddle.
-
-   Example: *How the pyramids were built is still an enigma to many people.* The adjective is **enigmatic** — *the Mona Lisa's enigmatic smile* (a smile whose meaning is hard to read).
-
-   **Why the other options are wrong:**
-   - **Obstruction** — something that blocks the way.
-   - **Nonsense** — words or ideas with no meaning; an enigma has a meaning, it is just hard to find.
-   - **Flaw** — a fault or defect.
-
-   **Remember for the exam:**
-
-   | Word | Meaning |
-   |---|---|
-   | enigma | mystery, puzzle |
-   | enigmatic | mysterious |
-   | riddle | a puzzling question |
-   | conundrum | a confusing, difficult problem |
-   | paradox | a statement that seems to contradict itself |
-   | conundrum / mystery / riddle | other synonyms of *enigma* |
-
-   </details>
-
-23. **What does "Epistemology" mean?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
+21. **What does "Epistemology" mean?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
    a) Epistemology is the branch of philosophy concerned with knowledge  
    b) The study of the nature and scope of knowledge.  
    c) The study of human behavior and cognition.  
@@ -8750,7 +8459,7 @@
 
    </details>
 
-24. **What is the antonym of 'transparent'?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
+22. **What is the antonym of 'transparent'?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
    a) Transform  
    b) Lubricant  
    c) Pure  
@@ -8785,7 +8494,7 @@
 
    </details>
 
-25. **What is the antonym of 'famous '?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+23. **What is the antonym of 'famous '?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Opeque  
    খ. illiterate  
    গ. Obscure  
@@ -8817,7 +8526,7 @@
 
    </details>
 
-26. **What is the synonym of 'bona fide'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
+24. **What is the synonym of 'bona fide'?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 4 (ET: BUET)]*  
    ক. Cheat  
    খ. Authentic  
    গ. Contaminate  
@@ -8854,7 +8563,7 @@
 
    </details>
 
-27. **The word 'precedence' means.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
+25. **The word 'precedence' means.** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 5 (ET: BUET)]*  
    ক. example  
    খ. priority  
    গ. importance  
@@ -8889,7 +8598,7 @@
 
    </details>
 
-28. **Antonym of word ‘Stiff’** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
+26. **Antonym of word ‘Stiff’** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
    (a) rigid  
    (b) hard  
    (c) flexible  
@@ -8921,7 +8630,7 @@
 
    </details>
 
-29. **The abbreviation of a.m is –** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+27. **The abbreviation of a.m is –** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) Anno meridiem  
    (খ) After morning  
    (গ) Ante meridiem  
@@ -8961,7 +8670,7 @@
 
    </details>
 
-30. **I could not read the words because they were too blurry. Here ‘blurry’ means :** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
+28. **I could not read the words because they were too blurry. Here ‘blurry’ means :** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) small  
    (খ) unclear  
    (গ) unknown  
@@ -8994,7 +8703,7 @@
 
    </details>
 
-31. **What is the meaning of the word "lately"?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+29. **What is the meaning of the word "lately"?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) in the past  
    (খ) at this moment  
    (গ) in the recent time  
@@ -9033,7 +8742,7 @@
 
    </details>
 
-32. **Which is the correct synonym of the word INDISPENSABLE?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+30. **Which is the correct synonym of the word INDISPENSABLE?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) Trivial  
    (খ) Essential  
    (গ) Negligible  
@@ -9065,7 +8774,7 @@
 
    </details>
 
-33. **What is the opposite word of facilitate?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
+31. **What is the opposite word of facilitate?** *[BPSC Instructor 31.10.2022 compact it 68 (ET: N/A)]*  
    (ক) encourage  
    (খ) impede  
    (গ) increase  
@@ -9100,7 +8809,7 @@
 
    </details>
 
-34. **IELTS stands for-** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
+32. **IELTS stands for-** *[BPSC Instructor 31.10.2022 compact it 69 (ET: N/A)]*  
    (ক) International English Language Teaching System  
    (খ) International English Language Testing Skill  
    (গ) International English Language Testing System  
@@ -9138,7 +8847,7 @@
 
    </details>
 
-35. **The antonym of the word copious’ is ______** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
+33. **The antonym of the word copious’ is ______** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) plenty  
    (খ) abundant  
    (গ) brave  
@@ -9169,7 +8878,7 @@
 
    </details>
 
-36. **The Synonym of the word 'docile' is-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
+34. **The Synonym of the word 'docile' is-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 53 (ET: N/A)]*  
    (ক) obedient  
    (খ) disobedient  
    (গ) hostile  
@@ -9200,7 +8909,7 @@
 
    </details>
 
-37. **A large building in which aircraft are kept is called –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+35. **A large building in which aircraft are kept is called –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
    (ক) terminal  
    (খ) harbour  
    (গ) hanger  
@@ -9239,7 +8948,7 @@
 
    </details>
 
-38. **A doctor who treats kidney patients is known as a/an ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
+36. **A doctor who treats kidney patients is known as a/an ______.** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) oncologist  
    (খ) pathologist  
    (গ) urologist  
@@ -9278,7 +8987,7 @@
 
    </details>
 
-39. **Write is related to reader in the same way as producer is related to ______** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+37. **Write is related to reader in the same way as producer is related to ______** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** Consumer
 
    <details>
@@ -9310,7 +9019,7 @@
 
    </details>
 
-40. **Nearest meaning of ‘AUGUST’** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+38. **Nearest meaning of ‘AUGUST’** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** Dignified
 
    <details>
@@ -9332,7 +9041,7 @@
 
    </details>
 
-41. **Synonym of ‘EXTRANEOUS’** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+39. **Synonym of ‘EXTRANEOUS’** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** Irrelevant
 
    <details>
@@ -9352,7 +9061,7 @@
 
    </details>
 
-42. **Plagiarism means- **Ans: Theft of Idea**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+40. **Plagiarism means- **Ans: Theft of Idea**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -9379,7 +9088,7 @@
 
    </details>
 
-43. **Cloud: Rain :: Vapour : **Ans: Moisture**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
+41. **Cloud: Rain :: Vapour : **Ans: Moisture**** *[EGCB Assistant Engineer (ICT) 2022 compact it 72 (ET: BUET)]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -9400,7 +9109,7 @@
 
    </details>
 
-44. **Select the pair which has the same relationship. ORTHOPEDIC: BONE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+42. **Select the pair which has the same relationship. ORTHOPEDIC: BONE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) Psychiatry: Mind  
    b) Skin: Allergy  
    c) Antibiotics: Fever  
@@ -9438,7 +9147,7 @@
 
    </details>
 
-45. **Choose the word which is most opposite in meaning to the word EMBRACE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
+43. **Choose the word which is most opposite in meaning to the word EMBRACE** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 58 (ET: BUET)]*  
    a) Disobey  
    b) Contradict  
    c) Reject  
@@ -9469,7 +9178,7 @@
 
    </details>
 
-46. **The suitable synonym of the word honest is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+44. **The suitable synonym of the word honest is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) kind  
    b) ample  
    c) Magnificent  
@@ -9501,7 +9210,7 @@
 
    </details>
 
-47. **The suitable antonym of the word feasible is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
+45. **The suitable antonym of the word feasible is.** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 59 (ET: BUET)]*  
    a) weak  
    b) bad  
    c) Small  
@@ -9532,7 +9241,7 @@
 
    </details>
 
-48. **'Quarterly' শব্দের অর্থ কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
+46. **'Quarterly' শব্দের অর্থ কী?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)]*  
    (ক) সাপ্তাহিক  
    (খ) পাক্ষিক  
    (গ) মাসিক  
@@ -9571,7 +9280,7 @@
 
    </details>
 
-49. **What is the correct antonym of 'Panic'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
+47. **What is the correct antonym of 'Panic'?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 50 (ET: N/A)]*  
    (ক) laugh  
    (খ) relaxed  
    (গ) sit  
@@ -9603,7 +9312,7 @@
 
    </details>
 
-50. **A song expressing grief is called ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
+48. **A song expressing grief is called ______** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 51 (ET: N/A)]*  
    (ক) Balled  
    (খ) Elegy  
    (গ) Hymn  
@@ -9642,7 +9351,7 @@
 
    </details>
 
-51. **The word ‘Imbibe’ means-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+49. **The word ‘Imbibe’ means-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (a) to learn  
    (b) to cry  
    (c) to drink  
@@ -9674,7 +9383,7 @@
 
    </details>
 
-52. **Synonym of "Reverently" is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+50. **Synonym of "Reverently" is ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Adversely  
    (খ) Negatively  
    (গ) Disapprovingly  
@@ -9712,7 +9421,7 @@
 
    </details>
 
-53. **"Proportion" means ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
+51. **"Proportion" means ______ ?** *[BCIC Assistant Programmer 2022 compact it 63 (ET: BUET)]*  
    (ক) Aggregate  
    (খ) ensemble  
    (গ) bulk  
@@ -9744,7 +9453,7 @@
 
    </details>
 
-54. **Which one word is closest in meaning to 'Franchise'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
+52. **Which one word is closest in meaning to 'Franchise'?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) privilege  
    b) superficial  
    c) frankness  
@@ -9784,7 +9493,7 @@
 
    </details>
 
-55. **The people who carry a coffin at a funeral are called ________** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
+53. **The people who carry a coffin at a funeral are called ________** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 132 (ET: N/A)]*  
    a) undertakers  
    b) supporters  
    c) pallbearers  
@@ -9820,7 +9529,7 @@
 
    </details>
 
-56. **Which phrase contains words opposed to each other in meaning?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+54. **Which phrase contains words opposed to each other in meaning?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) heat and dust  
    b) reproduction and death  
    c) hopes and aspirations  
@@ -9852,7 +9561,7 @@
 
    </details>
 
-57. **The ________ of the forest will result in the ________ of many animal species.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+55. **The ________ of the forest will result in the ________ of many animal species.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) destruction / disappear  
    b) destruction / disappearance  
    c) destructing / disappear  
@@ -9893,7 +9602,7 @@
 
    </details>
 
-58. **What is the antonym of “Segregate”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
+56. **What is the antonym of “Segregate”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 122 (ET: N/A)]*  
    a. isolate  
    b. combine  
    c. divide  
@@ -9928,7 +9637,7 @@
 
    </details>
 
-59. **What is the synonym of the word “Erudite”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+57. **What is the synonym of the word “Erudite”?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. knowledgeable  
    b. angry  
    c. illiterate  
@@ -9962,7 +9671,7 @@
 
    </details>
 
-60. **Love for the whole world is called ______ .** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+58. **Love for the whole world is called ______ .** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) Philanthropy  
    b) Misogyny  
    c) Benevolence  
@@ -9998,7 +9707,7 @@
 
    </details>
 
-61. **Misanthropist means-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+59. **Misanthropist means-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) One who flirts with ladies  
    b) A person of narrow views  
    c) A hater of mankind  
@@ -10034,7 +9743,7 @@
 
    </details>
 
-62. **Choose the pair of words that expresses a relationship similar to that of “Harm:Damage”=** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+60. **Choose the pair of words that expresses a relationship similar to that of “Harm:Damage”=** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) Sweet:Sour  
    (b) Injure:Incapacitate  
    (c) Stout:Weak  
@@ -10071,7 +9780,7 @@
 
    </details>
 
-63. **Give the antonym of the word 'transitory'.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
+61. **Give the antonym of the word 'transitory'.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 110 (ET: N/A)]*  
    (a) temporary  
    (b) permanent  
    (c) transparent  
@@ -10107,7 +9816,7 @@
 
    </details>
 
-64. **Synonym of "Bargain" is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
+62. **Synonym of "Bargain" is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 91 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 922], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948]*  
    (a) Dissent  
    (b) Quarrel  
    (c) Stipulation  
@@ -10148,7 +9857,7 @@
 
    </details>
 
-65. **Our Fates Seemed Intertwined. Which one is similar to the underlined word?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+63. **Our Fates Seemed Intertwined. Which one is similar to the underlined word?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Complicated  
    B. Destined  
    C. Linked  
@@ -10183,7 +9892,7 @@
 
    </details>
 
-66. **Find the synonym of the word Morose.** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+64. **Find the synonym of the word Morose.** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Annoyed  
    B. Gloomy  
    C. Moody  
@@ -10217,7 +9926,7 @@
 
    </details>
 
-67. **The antonym of the word Terrible is:** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+65. **The antonym of the word Terrible is:** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Soothing  
    B. Frightening  
    C. Scaring  
@@ -10252,7 +9961,7 @@
 
    </details>
 
-68. **A legal authorization of debtors to postpone payment is known as:** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
+66. **A legal authorization of debtors to postpone payment is known as:** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 147 (ET: IBA)]*  
    A. Moratorium  
    B. Deferment  
    C. Preemption  
@@ -10286,7 +9995,7 @@
 
    </details>
 
-69. **Initiative এর বিপরীত শব্দ কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+67. **Initiative এর বিপরীত শব্দ কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) Non Initiative  
    b) Iminitiative  
    c) Uninitiative  
@@ -10322,7 +10031,7 @@
 
    </details>
 
-70. **Obligate এর adjective form কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+68. **Obligate এর adjective form কোনটি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) Obligatory  
    b) Obligative  
    c) Obligator  
@@ -10357,7 +10066,7 @@
 
    </details>
 
-71. **To do away with meaning.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+69. **To do away with meaning.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) To get rid of something or stop using something  
    b) To do pass away  
    c) To remove it completely or put an end to it  
@@ -10393,7 +10102,7 @@
 
    </details>
 
-72. **Spring এর past form.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+70. **Spring এর past form.** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Sprang  
    b) Springed  
    c) Spring  
@@ -10431,7 +10140,7 @@
 
    </details>
 
-73. **Brochure means;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+71. **Brochure means;** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Opening  
    খ. Bureau  
    গ. Consor  
@@ -10465,7 +10174,7 @@
 
    </details>
 
-74. **What is the synonym of 'Incite'?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
+72. **What is the synonym of 'Incite'?** *[BREB Assistant Enforcement Coordinator 2021 compact it 141 (ET: N/A)]*  
    ক. Urge  
    খ. Permit  
    গ. Instigate  
@@ -10500,7 +10209,7 @@
 
    </details>
 
-75. **What is the antonym of 'noble'?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
+73. **What is the antonym of 'noble'?** *[BPSC Senior Instructor (MEW) 2021 compact it 146 (ET: N/A)]*  
    (a) Grand  
    (b) dignified  
    (c) elevated  
@@ -10538,7 +10247,7 @@
 
    </details>
 
-76. **What is the synonym of 'pardon'?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
+74. **What is the synonym of 'pardon'?** *[BPSC Senior Instructor (MEW) 2021 compact it 147 (ET: N/A)]*  
    (a) Condemne  
    (b) accuse  
    (c) forgive  
@@ -10574,7 +10283,7 @@
 
    </details>
 
-77. **She exhibited remarkable \*\*sangfroid\*\* during the crisis. The word in bold means:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+75. **She exhibited remarkable \*\*sangfroid\*\* during the crisis. The word in bold means:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
    (a) temper  
    (b) imitation  
    (c) composure  
@@ -10609,7 +10318,7 @@
 
    </details>
 
-78. **Although he never learned to read, his exceptional memory and inquiring mind eventually made him a very ______ man.** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+76. **Although he never learned to read, his exceptional memory and inquiring mind eventually made him a very ______ man.** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
    (a) dedicated  
    (b) erudite  
    (c) pragmatic  
@@ -10648,7 +10357,7 @@
 
    </details>
 
-79. **A person habitually silent or talking little is called:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+77. **A person habitually silent or talking little is called:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
    (a) Taciturn  
    (b) Servile  
    (c) Unequivocal  
@@ -10683,7 +10392,7 @@
 
    </details>
 
-80. **Synonym of Exonerate is:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
+78. **Synonym of Exonerate is:** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 960]*  
    (a) Consume  
    (b) Absolve  
    (c) Mitigate  
@@ -10718,7 +10427,7 @@
 
    </details>
 
-81. **Antonym of 'Vilify' is** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+79. **Antonym of 'Vilify' is** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) Commend  
    (b) Absolve  
    (c) Admonish  
@@ -10752,7 +10461,7 @@
 
    </details>
 
-82. **Which one of the following words is odd to the others?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+80. **Which one of the following words is odd to the others?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) Joey  
    (b) Filly  
    (c) Vixen  
@@ -10790,7 +10499,7 @@
 
    </details>
 
-83. **The synonym of "autography" is-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+81. **The synonym of "autography" is-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) Graphical thing  
    (b) Writing about  
    (c) Graph sheet  
@@ -10831,7 +10540,7 @@
 
    </details>
 
-84. **A person with the same name as another (one-word substitution)-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
+82. **A person with the same name as another (one-word substitution)-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 970]*  
    (a) Anonymous  
    (b) Pseudonym  
    (c) Nickname  

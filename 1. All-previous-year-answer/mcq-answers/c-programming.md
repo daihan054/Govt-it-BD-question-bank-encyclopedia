@@ -1,7 +1,7 @@
 <!-- TOC START -->
-**Table of Contents** — 10 subtopics · 196 questions
+**Table of Contents** — 10 subtopics · 185 questions
 
-- [Output Tracing (60)](#output-tracing-60)
+- [Output Tracing (52)](#output-tracing-52)
 - [Control Statements & Loops (34)](#control-statements--loops-34)
 - [Data Types & Variables (24)](#data-types--variables-24)
 - [Arrays & Functions (19)](#arrays--functions-19)
@@ -10,14 +10,14 @@
   - [Programming & OOP Concepts (11)](#programming--oop-concepts-11)
 - [Pointers & Memory Allocation (12)](#pointers--memory-allocation-12)
 - [Recursion (7)](#recursion-7)
-- [Storage Classes & Scope (7)](#storage-classes--scope-7)
+- [Storage Classes & Scope (4)](#storage-classes--scope-4)
 - [Flowcharts & Algorithms (2)](#flowcharts--algorithms-2)
 
 <!-- TOC END -->
 
 ---
 
-## Output Tracing (60)
+## Output Tracing (52)
 
 1. **What is the final value of x?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 769]*  
    ```c
@@ -306,104 +306,7 @@ int main ()\{
 
    </details>
 
-7. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 904]*
-   ```c
-   int main() {
-   int x=20, y=10, z=5;
-   printf("%d", x>y>z);
-   return 0;
-   }
-   ```
-   (a) 20  
-   (b) 10  
-   (c) 0  
-   (d) 1
-
-   answer: c — 0  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 0.** `>` is left-to-right associative, so `x>y>z` is read as `(x>y)>z` = `(20>10)>5` = `1>5`, which is false, so it prints 0.
-
-   **Associativity** decides the order in which operators of the **same precedence** are applied. Both `>` operators here have the same precedence, and relational operators group from left to right. A relational operator always gives an `int`: 1 for true and 0 for false.
-
-   Step 1: `20 > 10` is true, so it becomes **1**.
-
-   Step 2: Now the expression is `1 > 5`, which is false, so it becomes **0**.
-
-   Step 3: `printf("%d", 0)` prints **0**.
-
-   ![Operator associativity example: 100 / 10 * 10 is solved left to right, first 100/10 = 10, then 10*10 = 100](images/c-programming-operator-associativity.png)
-   *Figure: Operators of equal precedence are solved by associativity (here left to right). Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-
-   - (a) 20 and (b) 10 treat `>` like a "max" operator. It never returns an operand; it returns 1 or 0.
-   - (d) 1 is what you get if you read it like maths ("20 > 10 and 10 > 5"). C does not chain comparisons that way.
-
-   **Remember for the exam**
-
-   - Relational operators (`<`, `>`, `<=`, `>=`) and equality operators (`==`, `!=`) are **left-to-right** associative.
-   - They always give an `int`: **1** for true, **0** for false.
-   - `a < b < c` does **not** test "b is between a and c". Write `a < b && b < c` instead.
-   - Example: `10 < 20 < 5` becomes `1 < 5`, which is 1 (true) even though 20 < 5 is false.
-   - Relational operators have higher precedence than `==` and `!=`, which are higher than `&&` and `||`.
-
-   </details>
-
-8. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 907]*
-   ```c
-   int main() {
-   int i= 11, j = 3;
-   printf("%d\n", i|j);
-   return 0;
-   }
-   ```
-   (a) 11  
-   (b) 12  
-   (c) 13  
-   (d) 14
-
-   answer: a — 11  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 11.** In binary 11 is `1011` and 3 is `0011`; bitwise OR keeps a 1 wherever either number has a 1, giving `1011`, which is 11.
-
-   The `|` operator is **bitwise OR**. It works on each pair of bits separately. A result bit is 1 if at least one of the two bits is 1, and 0 only when both are 0. Do not confuse it with `||` (logical OR), which only gives 1 or 0.
-
-   ```text
-     11 = 1 0 1 1
-      3 = 0 0 1 1
-     ------------- OR
-          1 0 1 1  = 8 + 2 + 1 = 11
-   ```
-
-   All the 1 bits of 3 are already 1 in 11, so OR does not add anything new. The program prints **11**.
-
-   **Why the other options are wrong**
-
-   - (b) 12, (c) 13 and (d) 14 would need new 1 bits that neither operand has. For example 14 is the sum 11 + 3, which is addition, not OR.
-
-   **Remember for the exam**
-
-   | Operator | Name | 11 op 3 |
-   |---|---|---|
-   | `&` | bitwise AND | 3 (`0011`) |
-   | `\|` | bitwise OR | 11 (`1011`) |
-   | `^` | bitwise XOR | 8 (`1000`) |
-   | `~` | bitwise NOT | `~11` = -12 (for int) |
-   | `<<` | left shift | `11 << 1` = 22 |
-   | `>>` | right shift | `11 >> 1` = 5 |
-
-   - `x | y` is never smaller than the larger of x and y (for non-negative values).
-   - `||` would give `11 || 3` = 1.
-
-   </details>
-
-9. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 906]*
+7. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 906], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 511]]*
    ```c
    int main() {
    int x = 107;
@@ -451,7 +354,105 @@ int main ()\{
 
    </details>
 
-10. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 905]*
+8. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 906], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 511]]*
+   ```c
+   int main() {
+   int data [2][3][2]={0,1,2,3,4,5,6,7,8,9,10,11};
+   int i=0,j=2, k = 1;
+   printf("%d\n", data [i][j][k]);
+   return 0;
+   }
+   ```
+   (a) 0  
+   (b) 5  
+   (c) 6  
+   (d) 11
+
+   answer: b — 5  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 5.** C stores arrays in **row-major order**, so `data[0][2][1]` is at flat position $0 \times 6 + 2 \times 2 + 1 = 5$, and the flat list puts the value 5 there.
+
+   A 3D array `data[2][3][2]` is 2 blocks, each block is a 2D array of 3 rows, and each row has 2 elements. **Row-major order** means memory is filled with the last index changing fastest. A flat initialiser such as `{0,1,2,...,11}` fills the cells in exactly that order. Here each value equals its own position, which makes it easy.
+
+   For `data[X][Y][Z]` the flat position of `data[i][j][k]` is:
+
+   $$\text{position} = i \times (Y \times Z) + j \times Z + k$$
+
+   Step 1: Y = 3, Z = 2, so one block has 6 elements.
+
+   Step 2: i = 0, j = 2, k = 1, so position = 0 x 6 + 2 x 2 + 1 = **5**.
+
+   Step 3: The element at position 5 is 5. Grouped by braces it is `{ {{0,1},{2,3},{4,5}}, {{6,7},{8,9},{10,11}} }`, and row 2 of block 0 is `{4,5}`; index 1 of that row is **5**.
+
+   ![A 3D array drawn as three 2D arrays stacked one behind another, each cell labelled with its index](images/c-programming-3d-array-breakdown.webp)
+   *Figure: A 3D array is a stack of 2D arrays. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong**
+
+   - (a) 0 is `data[0][0][0]`, the first element.
+   - (c) 6 is `data[1][0][0]`, the first element of the second block.
+   - (d) 11 is `data[1][2][1]`, the last element.
+
+   **Remember for the exam**
+
+   - Total elements = 2 x 3 x 2 = 12.
+   - 2D `a[R][C]`: position of `a[i][j]` = $i \times C + j$.
+   - Address of `a[i][j]` = base + (i x C + j) x size of one element.
+   - Only the **first** dimension may be left empty in a declaration: `int a[][3][2] = {...};` is valid.
+   - C and C++ use row-major order; Fortran and MATLAB use column-major order.
+
+   </details>
+
+9. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 904], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 509]]*
+   ```c
+   int main() {
+   int x=20, y=10, z=5;
+   printf("%d", x>y>z);
+   return 0;
+   }
+   ```
+   (a) 20  
+   (b) 10  
+   (c) 0  
+   (d) 1
+
+   answer: c — 0  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 0.** `>` is left-to-right associative, so `x>y>z` is read as `(x>y)>z` = `(20>10)>5` = `1>5`, which is false, so it prints 0.
+
+   **Associativity** decides the order in which operators of the **same precedence** are applied. Both `>` operators here have the same precedence, and relational operators group from left to right. A relational operator always gives an `int`: 1 for true and 0 for false.
+
+   Step 1: `20 > 10` is true, so it becomes **1**.
+
+   Step 2: Now the expression is `1 > 5`, which is false, so it becomes **0**.
+
+   Step 3: `printf("%d", 0)` prints **0**.
+
+   ![Operator associativity example: 100 / 10 * 10 is solved left to right, first 100/10 = 10, then 10*10 = 100](images/c-programming-operator-associativity.png)
+   *Figure: Operators of equal precedence are solved by associativity (here left to right). Source: GeeksforGeeks.*
+
+   **Why the other options are wrong**
+
+   - (a) 20 and (b) 10 treat `>` like a "max" operator. It never returns an operand; it returns 1 or 0.
+   - (d) 1 is what you get if you read it like maths ("20 > 10 and 10 > 5"). C does not chain comparisons that way.
+
+   **Remember for the exam**
+
+   - Relational operators (`<`, `>`, `<=`, `>=`) and equality operators (`==`, `!=`) are **left-to-right** associative.
+   - They always give an `int`: **1** for true, **0** for false.
+   - `a < b < c` does **not** test "b is between a and c". Write `a < b && b < c` instead.
+   - Example: `10 < 20 < 5` becomes `1 < 5`, which is 1 (true) even though 20 < 5 is false.
+   - Relational operators have higher precedence than `==` and `!=`, which are higher than `&&` and `||`.
+
+   </details>
+
+10. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 905], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 509-510]]*
    ```c
    int main() {
    double k=0;
@@ -502,7 +503,7 @@ int main ()\{
 
    </details>
 
-11. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 905]*
+11. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 905], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 510]]*
    ```c
    int main() {
    int i,j, count;
@@ -558,390 +559,105 @@ int main ()\{
 
    </details>
 
-12. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 906]*
+12. **What will be the output of the following C code?** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 907], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 511]]*
    ```c
    int main() {
-   int data [2][3][2]={0,1,2,3,4,5,6,7,8,9,10,11};
-   int i=0,j=2, k = 1;
-   printf("%d\n", data [i][j][k]);
+   int i= 11, j = 3;
+   printf("%d\n", i|j);
    return 0;
    }
    ```
-   (a) 0  
-   (b) 5  
-   (c) 6  
-   (d) 11
+   (a) 11  
+   (b) 12  
+   (c) 13  
+   (d) 14
 
-   answer: b — 5  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 5.** C stores arrays in **row-major order**, so `data[0][2][1]` is at flat position $0 \times 6 + 2 \times 2 + 1 = 5$, and the flat list puts the value 5 there.
-
-   A 3D array `data[2][3][2]` is 2 blocks, each block is a 2D array of 3 rows, and each row has 2 elements. **Row-major order** means memory is filled with the last index changing fastest. A flat initialiser such as `{0,1,2,...,11}` fills the cells in exactly that order. Here each value equals its own position, which makes it easy.
-
-   For `data[X][Y][Z]` the flat position of `data[i][j][k]` is:
-
-   $$\text{position} = i \times (Y \times Z) + j \times Z + k$$
-
-   Step 1: Y = 3, Z = 2, so one block has 6 elements.
-
-   Step 2: i = 0, j = 2, k = 1, so position = 0 x 6 + 2 x 2 + 1 = **5**.
-
-   Step 3: The element at position 5 is 5. Grouped by braces it is `{ {{0,1},{2,3},{4,5}}, {{6,7},{8,9},{10,11}} }`, and row 2 of block 0 is `{4,5}`; index 1 of that row is **5**.
-
-   ![A 3D array drawn as three 2D arrays stacked one behind another, each cell labelled with its index](images/c-programming-3d-array-breakdown.webp)
-   *Figure: A 3D array is a stack of 2D arrays. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong**
-
-   - (a) 0 is `data[0][0][0]`, the first element.
-   - (c) 6 is `data[1][0][0]`, the first element of the second block.
-   - (d) 11 is `data[1][2][1]`, the last element.
-
-   **Remember for the exam**
-
-   - Total elements = 2 x 3 x 2 = 12.
-   - 2D `a[R][C]`: position of `a[i][j]` = $i \times C + j$.
-   - Address of `a[i][j]` = base + (i x C + j) x size of one element.
-   - Only the **first** dimension may be left empty in a declaration: `int a[][3][2] = {...};` is valid.
-   - C and C++ use row-major order; Fortran and MATLAB use column-major order.
-
-   </details>
-
-13. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int x = 20, y = 10, z = 5;
-
-printf("%d", x > y > z);
-
-return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 509]]*
-   (a) 1
-   (b) 0
-   (c) 10
-   (d) 20
-
-   answer: b — 0  
+   answer: a — 11  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (b) 0.** In C, `>` is evaluated left to right, so `x > y > z` means `(x > y) > z` = `(20 > 10) > 5` = `1 > 5` = 0.
+   **Correct answer: (a) 11.** In binary 11 is `1011` and 3 is `0011`; bitwise OR keeps a 1 wherever either number has a 1, giving `1011`, which is 11.
 
-   In C, a relational operator such as `>` returns an `int`: **1** if the comparison is true and **0** if it is false. C does **not** read `x > y > z` as the maths statement "x is greater than y and y is greater than z". Relational operators have *left-to-right associativity*, so the left pair is done first and its 0/1 result is then compared with the next value.
+   The `|` operator is **bitwise OR**. It works on each pair of bits separately. A result bit is 1 if at least one of the two bits is 1, and 0 only when both are 0. Do not confuse it with `||` (logical OR), which only gives 1 or 0.
 
-   Step 1: `x > y` → `20 > 10` → true → **1**.
-   Step 2: `1 > z` → `1 > 5` → false → **0**.
-   Step 3: `printf("%d", 0)` prints **0**.
-
-   ```c
-   int x = 20, y = 10, z = 5;
-   printf("%d", x > y > z);   /* (20 > 10) > 5  ->  1 > 5  ->  0 */
-   ```
-
-   Why the others are wrong:
-   - **(a) 1:** what you would get if C checked "x > y AND y > z" mathematically, but C does not do that.
-   - **(c) 10** and **(d) 20:** a relational expression can only give 0 or 1, never a value of a variable.
-
-   **Remember for the exam**
-   - To test a range in C write `x > y && y > z`.
-   - Relational (`< <= > >=`) bind tighter than equality (`== !=`); both are left-to-right.
-   - Similar trick: `10 > 5 > 2` → `1 > 2` → 0; `1 < 2 < 3` → `1 < 3` → 1; `3 > 2 > 1` → `1 > 1` → 0.
-   - GCC warns about such chained comparisons with `-Wparentheses`.
-
-   </details>
-
-14. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int main() \{
-
-    int k = 0;
-
-    for(k =** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 509-510]]*
-   0. 0; k <
-   3. 0; k++)
-
-        printf("multi");
-
-    return 0;
-
-\}
-   (a) run time error
-   (b) multi is printed infinitely
-   (c) multi is printed twice
-   (d) multi is printed thrice
-
-   answer: d — multi is printed thrice  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) multi is printed thrice.** `k` is an `int`, so `k = 0.0` stores 0, and the test `k < 3.0` is true for k = 0, 1 and 2, then false at 3.
-
-   The question's code, cleaned up, is:
-
-   ```c
-   int main() {
-       int k = 0;
-       for (k = 0.0; k < 3.0; k++)
-           printf("multi");
-       return 0;
-   }
-   ```
-
-   Using floating-point constants with an `int` variable is legal C. Two automatic conversions happen:
-   - `k = 0.0` → the `double` 0.0 is converted to the `int` 0.
-   - `k < 3.0` → `k` is converted to `double` for the comparison, so it compares 0.0 < 3.0, 1.0 < 3.0, and so on.
-
-   Trace:
-   - k = 0 → 0 < 3.0 true → prints "multi"
-   - k = 1 → 1 < 3.0 true → prints "multi"
-   - k = 2 → 2 < 3.0 true → prints "multi"
-   - k = 3 → 3 < 3.0 false → loop ends
-
-   Output: `multimultimulti`, i.e. three times.
-
-   Why the others are wrong:
-   - **(a) run time error:** mixing int and double is allowed and only causes implicit conversion; nothing fails at run time.
-   - **(b) infinitely:** `k++` increases k each time, so it reaches 3 and the loop stops.
-   - **(c) twice:** the loop body runs for k = 0, 1 and 2, which is three times.
-
-   **Remember for the exam**
-   - Assigning a `double` to an `int` *truncates* (drops the fraction): `int a = 3.9;` gives 3.
-   - In mixed expressions the smaller type is promoted: int → float → double.
-   - A loop `for (i = a; i < b; i++)` runs `b - a` times.
-   - Danger case: a `float` loop counter like `for (float f = 0; f != 1.0; f += 0.1)` may never stop because 0.1 is not exact in binary.
-
-   </details>
-
-15. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int i, j, count;
-
-count = 0;
-
-for(i = 0; i < 5; i++) \{
-
-    for(j = 0; j < i; j++)
-
-        count++;
-
-\}
-
-printf("%d", count);
-
-return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 510]]*
-   (a) 1
-   (b) 5
-   (c) 10
-   (d) 25
-
-   answer: c — 10  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 10.** The inner loop runs i times for each value of i, so `count` = 0 + 1 + 2 + 3 + 4 = 10.
-
-   ```c
-   int i, j, count;
-   count = 0;
-   for (i = 0; i < 5; i++) {
-       for (j = 0; j < i; j++)
-           count++;
-   }
-   printf("%d", count);
-   ```
-
-   The outer loop takes i = 0, 1, 2, 3, 4. For each i, the inner loop starts at j = 0 and runs while `j < i`, which is exactly i times.
-
-   | i | inner loop runs | count after |
-   |---|---|---|
-   | 0 | 0 times | 0 |
-   | 1 | 1 time | 1 |
-   | 2 | 2 times | 3 |
-   | 3 | 3 times | 6 |
-   | 4 | 4 times | 10 |
-
-   Output: **10**.
-
-   Why the others are wrong:
-   - **(a) 1:** counts only the i = 1 pass.
-   - **(b) 5:** the number of outer-loop passes, not inner increments.
-   - **(d) 25:** would be right if the inner loop were `j < 5` (5 × 5), but it is `j < i`.
-
-   **Remember for the exam**
-   - `for (i = 0; i < n; i++) for (j = 0; j < i; j++)` runs $0 + 1 + \dots + (n-1) = n(n-1)/2$ times. For n = 5: 5 × 4 / 2 = 10.
-   - If the inner test is `j <= i`, it runs $n(n+1)/2$ times (15 for n = 5).
-   - If the inner test is `j < n`, it runs $n^2$ times (25 for n = 5).
-   - Such nested loops are O(n²) in time complexity.
-
-   </details>
-
-16. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int main() \{
-
-    int x = 107;
-
-    char y = 'Q';
-
-    printf("%d %d", x, y);
-
-    return 0;
-
-\}** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 511]]*
-   (a) 107, Q
-   (b) k, 81
-   (c) k, Q
-   (d) Q, k
-
-   answer: none of the printed options is correct — see the explanation  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: none of the printed options.** The code prints `107 81`. Both values are printed with `%d`, so the `char` `'Q'` is shown as its ASCII code, 81.
-
-   A `char` in C is really a small integer. It stores the *ASCII code* of the character (ASCII is the table that gives every character a number). `'Q'` is stored as 81. The format specifier in `printf` decides how a value is shown:
-
-   - `%d` prints the value as a decimal integer.
-   - `%c` prints the value as a character.
-
-   When a `char` is passed to `printf`, it is promoted to `int`. So `printf("%d %d", x, y)` prints `107` and then `81`, with one space between them (no comma).
-
-   ```c
-   int x = 107;      /* 107 is also the ASCII code of 'k' */
-   char y = 'Q';     /* stored as 81 */
-   printf("%d %d", x, y);   /* output: 107 81 */
-   ```
-
-   **Why the printed options fail**
-
-   - (a) `107, Q` — `Q` would need `%c`; with `%d` it prints 81. There is also no comma in the format string.
-   - (b) `k, 81` — this is what `printf("%c %d", x, y)` would print (107 as a character is `k`). The question was probably copied with the wrong format, so (b) is the most likely intended key, but it does not match the code as printed.
-   - (c) `k, Q` — needs `%c %c`.
-   - (d) `Q, k` — the order is wrong as well.
-
-   **Remember for the exam**
-
-   | Character | ASCII | Character | ASCII |
-   |---|---|---|---|
-   | `'0'` | 48 | `'a'` | 97 |
-   | `'A'` | 65 | `'k'` | 107 |
-   | `'Q'` | 81 | `'z'` | 122 |
-   | `'Z'` | 90 | space | 32 |
-
-   - Lowercase = uppercase + 32 (`'a' - 'A' == 32`).
-   - `%d` on a char gives its code; `%c` on an int gives the character with that code.
-
-   </details>
-
-17. **What will be the output of the following C code?[ নিচের ৩ডি অ্যারে কোডটির আউটপুট কী হবে? ] int data[2][3][2] = \{0,1,2,3,4,5,6,7,8,9,10,11\};
-
-int i=0, j=2, k=1;
-
-printf("%d\\n", data[i][j][k]);
-
-return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 511]]*
-   (a) 0
-   (b) 5
-   (c) 6
-   (d) 11
-
-   answer: b — 5  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 5.** `data[0][2][1]` is element number 5 in memory, and the initialiser stores the value 5 there.
-
-   C stores a multi-dimensional array in **row-major order**. That means the last index changes fastest, and all elements sit one after another in one flat block of memory. For `int data[2][3][2]`:
-
-   - one "row" (last dimension) has 2 elements,
-   - one "plane" (`data[i]`) has 3 × 2 = 6 elements,
-   - the whole array has 2 × 6 = 12 elements.
-
-   The flat position of `data[i][j][k]` is:
-
-   $$\text{index} = i \times (3 \times 2) + j \times 2 + k$$
-
-   Step 1: `i = 0` gives 0 × 6 = 0.
-   Step 2: `j = 2` gives 2 × 2 = 4.
-   Step 3: `k = 1` adds 1.
-   Step 4: index = 0 + 4 + 1 = 5.
-
-   The list `{0,1,2,...,11}` fills the 12 slots in order, so slot 5 holds the value **5**, and `printf` prints `5`.
-
-   | j \ k | k = 0 | k = 1 |
-   |---|---|---|
-   | `data[0][0]` | 0 | 1 |
-   | `data[0][1]` | 2 | 3 |
-   | `data[0][2]` | 4 | **5** |
-
-   **Why the other options are wrong**
-
-   - (a) 0 — that is `data[0][0][0]`.
-   - (c) 6 — that is `data[1][0][0]`, the first element of the second plane.
-   - (d) 11 — that is the last element, `data[1][2][1]`.
-
-   **Remember for the exam**
-
-   - 2-D `a[R][C]`: index of `a[i][j]` = `i*C + j`.
-   - 3-D `a[X][Y][Z]`: index of `a[i][j][k]` = `i*Y*Z + j*Z + k`.
-   - Byte address = base address + index × `sizeof(element)`.
-   - C and C++ use row-major order; Fortran and MATLAB use column-major order.
-   - Only the first dimension may be left empty in a declaration with an initialiser, e.g. `int a[][3][2] = {...};`.
-
-   </details>
-
-18. **What will be the output of the following C code?[ নিচের C কোডটির আউটপুট কী হবে? ] int main() \{
-
-    int i = 11, j = 3;
-
-    printf("%d\\n", i | j);
-
-    return 0;
-
-\}** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 511]]*
-   (a) 0
-   (b) 5
-   (c) 6
-   (d) 11
-
-   answer: d — 11  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 11.** `11 | 3` is a bitwise OR: `1011 | 0011 = 1011`, which is 11 in decimal.
-
-   The `|` operator is the **bitwise OR**. It compares the two numbers bit by bit. A result bit is 1 if *either* input bit is 1; it is 0 only when both bits are 0.
-
-   ```
+   ```text
      11 = 1 0 1 1
       3 = 0 0 1 1
      ------------- OR
           1 0 1 1  = 8 + 2 + 1 = 11
    ```
 
-   Every 1-bit of 3 (the two lowest bits) is already 1 in 11, so OR adds nothing new and the answer stays 11.
+   All the 1 bits of 3 are already 1 in 11, so OR does not add anything new. The program prints **11**.
 
    **Why the other options are wrong**
 
-   - (a) 0 — OR gives 0 only when both numbers are 0.
-   - (b) 5 — not produced by any common operator here.
-   - (c) 6 — that is `11 + 3 - 8`; no bitwise operator gives it. (For reference, `11 & 3 = 3` and `11 ^ 3 = 8`.)
+   - (b) 12, (c) 13 and (d) 14 would need new 1 bits that neither operand has. For example 14 is the sum 11 + 3, which is addition, not OR.
 
    **Remember for the exam**
 
-   | Operator | Name | Rule per bit | `11 op 3` |
-   |---|---|---|---|
-   | `&` | AND | 1 only if both are 1 | 3 |
-   | `\|` | OR | 1 if any is 1 | 11 |
-   | `^` | XOR | 1 if bits differ | 8 |
-   | `~` | NOT | flips every bit | `~11 = -12` |
-   | `<<` | left shift | `x << n` = x × 2ⁿ | `11 << 1 = 22` |
-   | `>>` | right shift | `x >> n` = x ÷ 2ⁿ | `11 >> 1 = 5` |
+   | Operator | Name | 11 op 3 |
+   |---|---|---|
+   | `&` | bitwise AND | 3 (`0011`) |
+   | `\|` | bitwise OR | 11 (`1011`) |
+   | `^` | bitwise XOR | 8 (`1000`) |
+   | `~` | bitwise NOT | `~11` = -12 (for int) |
+   | `<<` | left shift | `11 << 1` = 22 |
+   | `>>` | right shift | `11 >> 1` = 5 |
 
-   - Do not mix up `|` (bitwise OR, gives a number) with `||` (logical OR, gives 0 or 1). `11 || 3` would print 1.
+   - `x | y` is never smaller than the larger of x and y (for non-negative values).
+   - `||` would give `11 || 3` = 1.
 
    </details>
 
-19. **Which of the following Output of this program?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*
+13. **What will be the output of this C program?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 968]*
+   ```c
+   #include<stdio.h>
+   int main() {
+   float p=10.5;
+   int a=5*p+5.0;
+   printf("%d\n",a);
+   return 0;
+   }
+   ```
+   a) 57.500000  
+   b) 57  
+   c) 57.000000  
+   d) The program has errors and will not run.
+
+   answer: b — 57  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 57.** `5*p+5.0` is computed in floating point as 57.5, and storing it in an `int` drops the fraction, so `a` is 57 and `%d` prints 57.
+
+   When an expression mixes `int` and `float`/`double`, C first converts the int to floating point (**implicit type conversion** or "type promotion"), so the arithmetic is done without losing the .5. But when the result is **assigned** to an `int` variable, C converts it again, this time from floating point to integer. That conversion **truncates**: it simply throws away the fractional part (toward zero). It does not round.
+
+   Step 1: `5 * p` = 5 x 10.5 = 52.5.
+
+   Step 2: `52.5 + 5.0` = 57.5.
+
+   Step 3: `int a = 57.5;` keeps only **57**.
+
+   Step 4: `printf("%d\n", a)` prints `57`.
+
+   **Why the other options are wrong**
+
+   - (a) 57.500000 is how `%f` would print the floating value, but `a` is an int printed with `%d`.
+   - (c) 57.000000 would need `%f` and a float variable.
+   - (d) There is no error; assigning a double to an int is legal (some compilers only warn about possible data loss).
+
+   **Remember for the exam**
+
+   - Float to int conversion truncates toward zero: `(int)7.9` = 7, `(int)-7.9` = -7.
+   - To round, use `(int)(x + 0.5)` for positive x, or the `round()` function from `math.h`.
+   - Type promotion order in an expression: `char`/`short` -> `int` -> `long` -> `float` -> `double` -> `long double`.
+   - A cast like `(int)` is **explicit** conversion; the assignment here is **implicit**.
+
+   </details>
+
+14. **Which of the following Output of this program?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*
    ```c
    #include <stdio.h>
    int main() {
@@ -995,7 +711,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
 
    </details>
 
-20. **Given Output:** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*
+15. **Given Output:** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*
    ```c
    #include <stdio.h>
    int main() {
@@ -1039,54 +755,7 @@ return 0;** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT);
 
    </details>
 
-21. **What will be the output of this C program?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 968]*
-   ```c
-   #include<stdio.h>
-   int main() {
-   float p=10.5;
-   int a=5*p+5.0;
-   printf("%d\n",a);
-   return 0;
-   }
-   ```
-   a) 57.500000  
-   b) 57  
-   c) 57.000000  
-   d) The program has errors and will not run.
-
-   answer: b — 57  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 57.** `5*p+5.0` is computed in floating point as 57.5, and storing it in an `int` drops the fraction, so `a` is 57 and `%d` prints 57.
-
-   When an expression mixes `int` and `float`/`double`, C first converts the int to floating point (**implicit type conversion** or "type promotion"), so the arithmetic is done without losing the .5. But when the result is **assigned** to an `int` variable, C converts it again, this time from floating point to integer. That conversion **truncates**: it simply throws away the fractional part (toward zero). It does not round.
-
-   Step 1: `5 * p` = 5 x 10.5 = 52.5.
-
-   Step 2: `52.5 + 5.0` = 57.5.
-
-   Step 3: `int a = 57.5;` keeps only **57**.
-
-   Step 4: `printf("%d\n", a)` prints `57`.
-
-   **Why the other options are wrong**
-
-   - (a) 57.500000 is how `%f` would print the floating value, but `a` is an int printed with `%d`.
-   - (c) 57.000000 would need `%f` and a float variable.
-   - (d) There is no error; assigning a double to an int is legal (some compilers only warn about possible data loss).
-
-   **Remember for the exam**
-
-   - Float to int conversion truncates toward zero: `(int)7.9` = 7, `(int)-7.9` = -7.
-   - To round, use `(int)(x + 0.5)` for positive x, or the `round()` function from `math.h`.
-   - Type promotion order in an expression: `char`/`short` -> `int` -> `long` -> `float` -> `double` -> `long double`.
-   - A cast like `(int)` is **explicit** conversion; the assignment here is **implicit**.
-
-   </details>
-
-22. **What will be the output of this C program? [ নিচের C প্রোগ্রামটির আউটপুট কী হবে? ] \#include <stdio.h>
+16. **What will be the output of this C program? [ নিচের C প্রোগ্রামটির আউটপুট কী হবে? ] \#include <stdio.h>
 
 int main() \{
 
@@ -1141,125 +810,7 @@ int main() \{
 
    </details>
 
-23. **What is the output of this program? [ নিচের প্রোগ্রামের আউটপুট কী হবে? ] \#include <stdio.h>
-
-int main() \{
-
-    static int i = 5;
-
-    if (--i)
-
-        printf("%d ",** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*
-   i) ;
-
-        main();
-
-\}
-   (A) 4 3 2 1
-   (B) 1 2 3 4
-   (C) 4 4 4 4
-   (D) 0 0 0 0
-
-   answer: A — 4 3 2 1  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (A) 4 3 2 1.** `i` is `static`, so the same copy is shared by every recursive call of `main()`. Each call decreases it by 1 and prints it, until `--i` becomes 0 and the recursion stops.
-
-   This is the standard version of the question, with braces around the `if` body (the braces seem to have been lost when the paper was copied):
-
-   ```c
-   #include <stdio.h>
-   int main() {
-       static int i = 5;
-       if (--i) {
-           printf("%d ", i);
-           main();
-       }
-       return 0;
-   }
-   ```
-
-   A **static local variable** is created and initialised only once, when the program starts. It keeps its value between function calls. So the line `static int i = 5;` does **not** reset `i` on each call.
-
-   Step 1: call 1 — `--i` makes i = 4 (true), prints `4`, calls `main()`.
-   Step 2: call 2 — i = 3, prints `3`, calls `main()`.
-   Step 3: call 3 — i = 2, prints `2`.
-   Step 4: call 4 — i = 1, prints `1`.
-   Step 5: call 5 — `--i` makes i = 0 (false), so nothing is printed and the calls return one by one.
-
-   Output: `4 3 2 1`.
-
-   Note: without braces, `main();` would run on every call even after `i` reaches 0, so it would continue printing -1, -2, … until the stack overflows. That is not among the options, so the intended code is the one with braces.
-
-   **Why the other options are wrong**
-
-   - (B) 1 2 3 4 — the print happens *before* the recursive call, so values come out in decreasing order.
-   - (C) 4 4 4 4 — would happen only if `i` were a normal (auto) local, reset to 5 on every call — and then it would never stop.
-   - (D) 0 0 0 0 — this is the output when `printf` is placed *after* the recursive `main()` call.
-
-   **Remember for the exam**
-
-   - `static` local: initialised once, lives for the whole program, default value 0.
-   - `auto` local: new copy on each call, garbage if not initialised.
-   - Calling `main()` recursively is legal in C (not in C++).
-
-   </details>
-
-24. **Output: [ আউটপুট কী হবে ] \#include <stdio.h>
-
-int main() \{
-
-    int y = 0;
-
-    int x = (y !=** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*
-   0) ;
-
-    printf("%d",
-   x) ;
-
-    return 0;
-
-\}
-   (A) 0
-   (B) 1
-   (C) A bog negative Number
-   (D) Compiler Error
-
-   answer: A — 0  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (A) 0.** `y` is 0, so the condition `y != 0` is false. In C a false comparison gives the integer 0, so `x = 0` and `printf` prints `0`.
-
-   In C, a **relational operator** (`==`, `!=`, `<`, `>`, `<=`, `>=`) does not produce a separate Boolean type. It produces an `int`: **1 for true and 0 for false**. So it can be stored directly in an `int` variable.
-
-   ```c
-   int y = 0;
-   int x = (y != 0);   /* 0 != 0 is false -> 0 */
-   printf("%d", x);    /* prints 0 */
-   ```
-
-   If `y` had been any non-zero value, `x` would be exactly 1 (not the value of `y`).
-
-   **Why the other options are wrong**
-
-   - (B) 1 — that would be the result if `y` were non-zero (or if the operator were `==`).
-   - (C) a big negative number — relational operators only give 0 or 1.
-   - (D) compiler error — the code is valid C; storing a comparison result in an `int` is allowed.
-
-   **Remember for the exam**
-
-   - Relational and logical operators (`&&`, `||`, `!`) always give 0 or 1.
-   - Any non-zero value counts as true in a condition; only 0 is false.
-   - `!5` is 0, `!0` is 1, `!!7` is 1.
-   - `x = (y = 0)` is assignment (gives 0), not comparison — a classic trap.
-
-   </details>
-
-25. **What will be the output of the following C code?** *[Officer (IT) 2024 nipu bhai mcq 71]*  
+17. **What will be the output of the following C code?** *[Officer (IT) 2024 nipu bhai mcq 71]*  
    ```c
    int main() {
        int x=20, y=10, z=5;
@@ -1303,7 +854,7 @@ int main() \{
 
    </details>
 
-26. **What will be the output of the following C code?** *[Officer (IT) 2024 nipu bhai mcq 71]*  
+18. **What will be the output of the following C code?** *[Officer (IT) 2024 nipu bhai mcq 71]*  
    ```c
    int main() {
        double k=0;
@@ -1352,7 +903,7 @@ int main() \{
 
    </details>
 
-27. **What will be the output of the following C code?** *[Officer (IT) 2024 nipu bhai mcq 71]*  
+19. **What will be the output of the following C code?** *[Officer (IT) 2024 nipu bhai mcq 71]*  
    ```c
    int main() {
        int i,j, count;
@@ -1410,7 +961,7 @@ int main() \{
 
    </details>
 
-28. **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*
+20. **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*
    ```c
    void main() {
    int i=i++, j=j++, k=k++;
@@ -1448,7 +999,7 @@ int main() \{
 
    </details>
 
-29. **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*
+21. **Determine Output:** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*
    ```c
    void main() {
    struct xx {
@@ -1501,7 +1052,7 @@ int main() \{
 
    </details>
 
-30. **Assume that the size of an integer is 4 bytes, predict the output of following program.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)]*
+22. **Assume that the size of an integer is 4 bytes, predict the output of following program.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)]*
    ```c
    #include <stdio.h>
    int main() {
@@ -1549,7 +1100,7 @@ int main() \{
 
    </details>
 
-31. **How many times will loop iterate?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
+23. **How many times will loop iterate?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
    (a) 9  
    (b) 10  
    (c) 8  
@@ -1581,7 +1132,7 @@ int main() \{
 
    </details>
 
-32. **What will be the output of the following “C” code fragment?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*
+24. **What will be the output of the following “C” code fragment?** *[NPCBL Executive Trainee (Software) 2023 compact it 40 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 913]*
    ```c
    x=0;
    while (x<100)
@@ -1627,7 +1178,7 @@ int main() \{
 
    </details>
 
-33. **Which is the correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*
+25. **Which is the correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*
    ```c
    int i = 4; printf("%d %d", +1,i++); printf("%d", i++);
    ```
@@ -1674,7 +1225,7 @@ int main() \{
 
    </details>
 
-34. **Which is correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*
+26. **Which is correct output?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*
    ```c
    int a = 100; int *p = &a +2; *p = 22; printf("%d", a);
    ```
@@ -1717,7 +1268,7 @@ int main() \{
 
    </details>
 
-35. **Find the correct output:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 957], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*
+27. **Find the correct output:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 957], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 988]*
    ```c
    int a = 10,b = 20; a ^= b; b ^= a; a ^= b;
    printf("%d %d", a, b);
@@ -1765,7 +1316,7 @@ int main() \{
 
    </details>
 
-36. **What is the output for the following C code segment?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)]*
+28. **What is the output for the following C code segment?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)]*
    ```c
    int i;
    if(printf("0")) i = 5;
@@ -1814,7 +1365,7 @@ int main() \{
 
    </details>
 
-37. **Consider the function fun (x, y) below. That is the value of fun (4, 3)?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)]*
+29. **Consider the function fun (x, y) below. That is the value of fun (4, 3)?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)]*
    ```c
    int fun(int x, int y) {
    if (x == 0)
@@ -1860,7 +1411,7 @@ int main() \{
 
    </details>
 
-38. **Find Output:** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 90 (ET: N/A)]*
+30. **Find Output:** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 90 (ET: N/A)]*
    ```c
    #include<stdio.h>
    struct Testnode { char x, y, z; };
@@ -1908,7 +1459,7 @@ int main() \{
 
    </details>
 
-39. **What is the correct output of the following C program statements?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 186 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 945], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 994]*
+31. **What is the correct output of the following C program statements?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 81 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 186 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 945], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 994]*
    ```c
    int array[]={6, 7, 8, 9, 0, 1, 2, 4, 5, 6}, *p=array+5;
    printf("%d\n",p[1]);
@@ -1952,7 +1503,7 @@ int main() \{
 
    </details>
 
-40. **What does the following function do?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*
+32. **What does the following function do?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*
    ```c
    int fun(int x, int y) {
    if (y == 0) return 0;
@@ -2001,7 +1552,7 @@ int main() \{
 
    </details>
 
-41. **What will be the output of the following program?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 940]*
+33. **What will be the output of the following program?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 940]*
    ```c
    int i;
    if (printf("0"))
@@ -2053,7 +1604,7 @@ int main() \{
 
    </details>
 
-42. **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)]*
+34. **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)]*
    ```c
    #include<stdio.h>
    int main() {
@@ -2108,7 +1659,7 @@ int main() \{
 
    </details>
 
-43. **If any error occurs due to violation of programming rule is ________.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
+35. **If any error occurs due to violation of programming rule is ________.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 173 (ET: N/A)]*  
    a) Syntax error  
    b) Run-time Errors  
    c) Linker Errors  
@@ -2151,7 +1702,7 @@ int main() \{
 
    </details>
 
-44. **Find output:** *[DPDC Junior Assistant Manager (ICT) 2020 nipu bhai mcq 311]*  
+36. **Find output:** *[DPDC Junior Assistant Manager (ICT) 2020 nipu bhai mcq 311]*  
    ```c
    int main ()
    {
@@ -2193,7 +1744,7 @@ int main() \{
 
    </details>
 
-45. **Write down the output of the program:** *[NACTAR AI (ICT) 2020 nipu bhai mcq 312]*  
+37. **Write down the output of the program:** *[NACTAR AI (ICT) 2020 nipu bhai mcq 312]*  
    ```c
    int main ()
    {
@@ -2248,7 +1799,7 @@ int main() \{
 
    </details>
 
-46. **Find the output:** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 163 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 984], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 990]*
+38. **Find the output:** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 163 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 984], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 990]*
    ```c
    int a= 10, c, b;
    c = (a=99)? b = 11:20;
@@ -2297,7 +1848,7 @@ int main() \{
 
    </details>
 
-47. **What will be the output of following code?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 984], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 990]*
+39. **What will be the output of following code?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 984], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 990]*
    ```c
    int x=5, y=5, z=5;
    printf("%d", ++z+y-1-y+z+x++);
@@ -2345,7 +1896,7 @@ int main() \{
 
    </details>
 
-48. **Which is the correct output?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*
+40. **Which is the correct output?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*
    ```c
    int i = 4;
    printf ("%d%d", ++i, i++);
@@ -2390,7 +1941,7 @@ int main() \{
 
    </details>
 
-49. **What will be the output of the given line?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 955], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 981], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 987]*
+41. **What will be the output of the given line?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 165 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 955], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 981], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 987]*
    ```c
    printf("%d",sizeof(int));
    ```
@@ -2432,7 +1983,7 @@ int main() \{
 
    </details>
 
-50. **Which for loop statement is invalid?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
+42. **Which for loop statement is invalid?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 952]*  
    a) for(int x=10; k<=5; x/9)  
    b) for(int x=10; x>=2; --x)  
    c) for(int x=10; x>=200; x=3*x)  
@@ -2462,7 +2013,7 @@ int main() \{
 
    </details>
 
-51. **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967]*
+43. **What will be the output of this C program?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967]*
    ```c
    #include<stdio.h>
    int main() {
@@ -2513,7 +2064,7 @@ int main() \{
 
    </details>
 
-52. **What will happen if this C program is compiled and executed?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*
+44. **What will happen if this C program is compiled and executed?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*
    ```c
    #include<stdio.h>
    int main() {
@@ -2554,7 +2105,7 @@ int main() \{
 
    </details>
 
-53. **Which type of following errors is generated when the program is being execute?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963]*  
+45. **Which type of following errors is generated when the program is being execute?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963]*  
    A) Syntax error  
    B) Semantic error  
    C) Run-time error  
@@ -2594,7 +2145,7 @@ int main() \{
 
    </details>
 
-54. **Find output in C- Program:** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*
+46. **Find output in C- Program:** *[BPSC Assistant Network Engineer 2019 compact it 198 (ET: N/A)]*
    ```c
    #include<stdio.h>
    int main() {
@@ -2644,7 +2195,7 @@ int main() \{
 
    </details>
 
-55. **What will be a value of x?** *[JU CSE Admission 2016 nipu bhai mcq 311]*  
+47. **What will be a value of x?** *[JU CSE Admission 2016 nipu bhai mcq 311]*  
    ```c
    int number = 4;
    printf ("x=%d", (number < 0) ? -1 : (number == 0) ? 0 : 1);
@@ -2691,7 +2242,7 @@ int main() \{
 
    </details>
 
-56. **What will be output if you compile & and execute following C code?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*
+48. **What will be output if you compile & and execute following C code?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*
    ```c
    void main() {
    const int i=5;
@@ -2731,7 +2282,7 @@ int main() \{
 
    </details>
 
-57. **Find output:** *[Bangladesh Bank Assistant Programmer 2011 nipu bhai mcq 311]*  
+49. **Find output:** *[Bangladesh Bank Assistant Programmer 2011 nipu bhai mcq 311]*  
    ```c
    void main()
    {
@@ -2773,7 +2324,7 @@ int main() \{
 
    </details>
 
-58. **Find output:** *[Bangladesh Bank Assistant Programmer 2007 nipu bhai mcq 311]*  
+50. **Find output:** *[Bangladesh Bank Assistant Programmer 2007 nipu bhai mcq 311]*  
    ```c
    int x = 0, y = 5;
    x = y++;
@@ -2824,7 +2375,7 @@ int main() \{
 
    </details>
 
-59. **Find the output of the following code snippet:** *[49th Special BCS nipu bhai mcq 70], [49th Special BCS (Computer Science) nipu bhai mcq 847]*  
+51. **Find the output of the following code snippet:** *[49th Special BCS nipu bhai mcq 70], [49th Special BCS (Computer Science) nipu bhai mcq 847]*  
    ```c
    #include <stdio.h>
    #define MULTIPLY(a,b) a/b
@@ -2878,7 +2429,7 @@ int main() \{
 
    </details>
 
-60. **What is the output of the following C code?** *[49th Special BCS nipu bhai mcq 58], [49th Special BCS (Computer Science) nipu bhai mcq 841]*  
+52. **What is the output of the following C code?** *[49th Special BCS nipu bhai mcq 58], [49th Special BCS (Computer Science) nipu bhai mcq 841]*  
    ```c
    int main() {
        int arr[5] = {1, 2, 3, 4, 5};
@@ -8025,9 +7576,9 @@ int main() \{
 
    </details>
 
-## Storage Classes & Scope (7)
+## Storage Classes & Scope (4)
 
-1. **Which of the following is not a storage class specifier in C?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*  
+1. **Which of the following is not a storage class specifier in C?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
    (A) auto  
    (B) register  
    (C) static  
@@ -8067,7 +7618,7 @@ int main() \{
 
    </details>
 
-2. **In C, static storage class cannot be used with:** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*  
+2. **In C, static storage class cannot be used with:** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
    (A) Global variable  
    (B) Function parameter  
    (C) Function name  
@@ -8108,7 +7659,7 @@ int main() \{
 
    </details>
 
-3. **Which of the following storage classes have global visibility in C/C++?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*  
+3. **Which of the following storage classes have global visibility in C/C++?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
    (A) Auto  
    (B) Extern  
    (C) Static  
@@ -8150,129 +7701,7 @@ int main() \{
 
    </details>
 
-4. **Which of the following is not a storage class specifier in C? [ নিচের কোনটি C ল্যাঙ্গুয়েজে স্টোরেজ ক্লাস নয়? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
-   (A) auto  
-   (B) register  
-   (C) static  
-   (D) extern (E) volatile
-
-   answer: E — volatile  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (E) volatile.** C has four storage class specifiers: `auto`, `register`, `static` and `extern`. `volatile` is a *type qualifier*, not a storage class.
-
-   A **storage class** tells the compiler *where* a variable is stored, its *scope* (where it can be used), its *lifetime* (how long it exists) and its *default value*. A **type qualifier** instead adds a special property to the type. `volatile` tells the compiler that the variable's value may change at any time from outside the program (for example, by hardware or an interrupt routine), so the compiler must read it from memory every time and must not optimise those reads away.
-
-   ```c
-   volatile int status_flag;   /* type qualifier: always re-read from memory */
-   static int counter = 0;     /* storage class: keeps value between calls */
-   ```
-
-   ![Table of C storage classes auto, extern, static and register with their storage location, initial value, scope and lifetime](images/c-programming-storage-classes-overview.webp)
-   *Figure: Storage classes in C. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-
-   - **(A) auto** – default storage class for local variables; stored on the stack.
-   - **(B) register** – asks the compiler to keep the variable in a CPU register for speed; you cannot take its address with `&`.
-   - **(C) static** – keeps its value for the whole program run; a static local is initialised only once.
-   - **(D) extern** – declares a global variable defined in another file.
-
-   **Remember for the exam**
-
-   - Type qualifiers in C: `const`, `volatile`, `restrict` (C99), `_Atomic` (C11).
-   - `typedef` is grouped with storage class specifiers in the C grammar only for syntax convenience; C11 also adds `_Thread_local`.
-   - Default value: auto/register → garbage; static/extern → 0.
-   - Only one storage class specifier is allowed per declaration (except `_Thread_local` with static/extern).
-
-   </details>
-
-5. **In C, static storage class cannot be used with: [ C-তে static কীওয়ার্ডটি নিচের কোনটির সাথে ব্যবহার করা যায় না? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
-   (A) Global variable  
-   (B) Function parameter  
-   (C) Function name  
-   (D) Local variable
-
-   answer: B — Function parameter  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (B) Function parameter.** In C, the only storage class you may write on a function parameter is `register`. Writing `static` on a parameter is not allowed.
-
-   A *storage class* tells the compiler where a variable lives, how long it lives (its *lifetime*) and who can see it (its *scope*). C has four: `auto`, `register`, `static` and `extern`.
-
-   A function parameter is created fresh every time the function is called and is destroyed when the call ends. A `static` variable does the opposite: it is created once and keeps its value for the whole run of the program. These two ideas clash, so the C standard forbids `static` (and `extern`) in a parameter list. Only `register` is accepted there.
-
-   ```c
-   void f(static int x);    /* error: static not allowed on a parameter */
-   void g(register int x);  /* OK */
-   ```
-
-   Why the other options are wrong:
-
-   - **(A) Global variable** — `static int count;` at file level is legal. It hides the variable from other files.
-   - **(C) Function name** — `static void helper(void)` is legal. It makes the function visible only inside its own file.
-   - **(D) Local variable** — `static int calls = 0;` inside a function is legal. It keeps its value between calls.
-
-   **Remember for the exam**
-
-   | Storage class | Default value | Scope | Lifetime |
-   |---|---|---|---|
-   | `auto` | garbage | inside the block | until the block ends |
-   | `register` | garbage | inside the block | until the block ends |
-   | `static` | 0 | inside the block (or file) | whole program |
-   | `extern` | 0 | global, across files | whole program |
-
-   - Default storage class of a local variable: `auto`.
-   - You cannot take the address (`&`) of a `register` variable.
-   - `static` on a global variable or function = *internal linkage* (visible in one file only).
-
-   </details>
-
-6. **Which of the following storage classes have global visibility in C/C++? [ কোন স্টোরেজ ক্লাসের গ্লোবাল ভিজিবিলিটি (দৃশ্যমানতা) আছে? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 349]]*  
-   (A) Auto  
-   (B) Extern  
-   (C) Static  
-   (D) Register
-
-   answer: B — Extern  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (B) Extern.** An `extern` variable is global: it can be seen in every function and even in other source files of the same program.
-
-   The keyword `extern` means "this variable is defined somewhere else; just use it here". The real variable is defined once, outside all functions, in one file. Any other file can then write `extern int total;` and use that same variable. This is called *external linkage* — the name is shared across the whole program. An `extern` variable lives from the start to the end of the program and starts at 0 by default.
-
-   ![Table of the four C storage classes auto, extern, static and register with their storage place, initial value, scope and lifetime](images/c-programming-storage-classes-overview.webp)
-   *Figure: Storage classes in C. Source: GeeksforGeeks.*
-
-   ```c
-   /* file1.c */  int total = 10;
-   /* file2.c */  extern int total;   /* same variable as in file1.c */
-   ```
-
-   Why the other options are wrong:
-
-   - **(A) Auto** — the default for local variables. Visible only inside its block.
-   - **(C) Static** — a static local is visible only in its block; a static global is visible only in its own file. It is never visible across files.
-   - **(D) Register** — a local variable kept (if possible) in a CPU register. Visible only inside its block.
-
-   **Remember for the exam**
-
-   - Global visibility across files → `extern`.
-   - Keeps its value between function calls → `static`.
-   - Fastest access, no `&` allowed → `register`.
-   - Default for local variables → `auto`.
-   - `static` and `extern` variables start at 0; `auto` and `register` start with a garbage value.
-   - `extern int x;` only *declares* (no memory). `int x;` at file level *defines* (memory is given).
-
-   </details>
-
-7. **In C, to retain the values of variables between function calls, we should use:** *[49th Special BCS (Computer Science) nipu bhai mcq 825]*  
+4. **In C, to retain the values of variables between function calls, we should use:** *[49th Special BCS (Computer Science) nipu bhai mcq 825]*  
    (a) auto  
    (b) extern  
    (c) static  

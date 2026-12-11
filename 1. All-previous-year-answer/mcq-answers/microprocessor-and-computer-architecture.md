@@ -1,18 +1,18 @@
 <!-- TOC START -->
-**Table of Contents** — 9 subtopics · 166 questions
+**Table of Contents** — 9 subtopics · 159 questions
 
 - [CPU & Registers (60)](#cpu--registers-60)
   - [CPU Architecture, ALU & Registers (36)](#cpu-architecture-alu--registers-36)
   - [Bus Architecture & Interfaces (14)](#bus-architecture--interfaces-14)
   - [Processor Generations & RISC vs CISC (10)](#processor-generations--risc-vs-cisc-10)
-- [Memory Hierarchy (56)](#memory-hierarchy-56)
-- [RAID & Storage Architecture (16)](#raid--storage-architecture-16)
+- [Memory Hierarchy (52)](#memory-hierarchy-52)
 - [Secondary Storage (HDD & Disk Organization) (15)](#secondary-storage-hdd--disk-organization-15)
+- [RAID & Storage Architecture (14)](#raid--storage-architecture-14)
 - [Assembly Language & Machine Code (6)](#assembly-language--machine-code-6)
 - [Interrupts & I/O (6)](#interrupts--io-6)
 - [Intel 8085 & 8086 Microprocessors (3)](#intel-8085--8086-microprocessors-3)
 - [Addressing Modes & Instruction Formats (2)](#addressing-modes--instruction-formats-2)
-- [Parallel Processing & Pipelining (2)](#parallel-processing--pipelining-2)
+- [Parallel Processing & Pipelining (1)](#parallel-processing--pipelining-1)
 
 <!-- TOC END -->
 
@@ -2094,7 +2094,7 @@
 
    </details>
 
-## Memory Hierarchy (56)
+## Memory Hierarchy (52)
 
 1. **Which memory type is commonly used in servers to detect and correct memory errors?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) SRAM  
@@ -2485,7 +2485,7 @@
 
    </details>
 
-13. **Which of the following is an appropriate CPU operation associated with cache memory?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 265], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 873]*  
+13. **Which of the following is an appropriate CPU operation associated with cache memory?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 265], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 873], [Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 213]]*  
    (a) When a cache hit occurs, the CPU fetches data from ROM.  
    (b) When a cache hit occurs, the CPU fetches data from main memory.  
    (c) When a cache miss occurs, the CPU fetches data from cache memory.  
@@ -2513,7 +2513,7 @@
 
    </details>
 
-14. **Which of the following statements about SRAM and DRAM is correct?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 266], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 876]*  
+14. **Which of the following statements about SRAM and DRAM is correct?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 266], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 876], [Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 214]]*  
    (a) SRAM consumes less power than DRAM while idle  
    (b) SRAM requires fewer transistors per bit than DRAM  
    (c) SRAM does not need refreshing while DRAM does  
@@ -2550,7 +2550,7 @@
 
    </details>
 
-15. **Which of the following statements about flash memory is correct?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 266], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 876]*  
+15. **Which of the following statements about flash memory is correct?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 266], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 876], [Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 215]]*  
    (a) Its content can be erased electrically in blocks.  
    (b) It requires periodic rewriting of data.  
    (c) It can be rewritten at high speed and used as CPU cache.  
@@ -2584,110 +2584,7 @@
 
    </details>
 
-16. **Which of the following is an appropriate CPU operation associated with cache memory? [ Cache memory-এর সাথে সম্পর্কিত CPU-এর কোন অপারেশনটি সঠিক?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 213]]*  
-   (a) When a cache hit occurs, the CPU fetches data from ROM.  
-   (b) When a cache hit occurs, the CPU fetches data from main memory.  
-   (c) When a cache miss occurs, the CPU fetches data from cache memory.  
-   (d) When a cache miss occurs, the CPU fetches data from main memory.
-
-   answer: d — When a cache miss occurs, the CPU fetches data from main memory.  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) When a cache miss occurs, the CPU fetches data from main memory.** The CPU always looks in the cache first; if the data is not there (a miss), it must go to the slower main memory (RAM).
-
-   **Why it is right:** *Cache memory* is a very small, very fast memory placed close to the CPU. It keeps copies of data the CPU used recently.
-   - **Cache hit** — the data the CPU wants is found in the cache. The CPU reads it from the cache, very quickly.
-   - **Cache miss** — the data is not in the cache. The CPU fetches the block from main memory, and a copy is also placed in the cache so the next access can be a hit.
-
-   **Why the other options are wrong:**
-   - (a) On a hit the data comes from the cache, not from ROM. ROM holds fixed start-up code, not working data.
-   - (b) On a hit the CPU does not need main memory at all — that is the whole point of a hit.
-   - (c) On a miss the data is, by definition, *not* in the cache, so it cannot be fetched from there.
-
-   **Remember for the exam:**
-   - Hit ratio = hits ÷ (hits + misses).
-   - Average access time = (hit ratio × cache time) + (miss ratio × main-memory time) (simple model).
-   - Cache is built from SRAM; main memory from DRAM.
-   - Cache works because of *locality of reference*: temporal (same data reused soon) and spatial (nearby data used soon).
-   - Cache levels: L1 (fastest, smallest, inside each core) → L2 → L3 (largest, shared).
-
-   </details>
-
-17. **Which of the following statements about SRAM and DRAM is correct? [ SRAM এবং DRAM সম্পর্কে নিচের কোন বক্তব্যটি সঠিক?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 214]]*  
-   (a) DRAM requires more power than SRAM  
-   (b) SRAM requires fewer transistors per bit than DRAM  
-   (c) SRAM does not need refreshing while DRAM does  
-   (d) SRAM stores data in capacitors while DRAM uses flip-flops
-
-   answer: c — SRAM does not need refreshing while DRAM does  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) SRAM does not need refreshing while DRAM does.** SRAM keeps each bit in a small circuit of transistors that holds its value while power is on. DRAM keeps each bit as charge in a tiny capacitor that slowly leaks, so it must be refreshed (re-written) many times a second.
-
-   ![SRAM versus DRAM: SRAM uses 6 transistors per bit, needs no refresh and is used in cache; DRAM uses 1 transistor and 1 capacitor per bit, needs periodic refresh and is used in main memory](images/microprocessor-and-computer-architecture-sram-vs-dram.webp)
-   *Figure: SRAM vs DRAM. Source: GeeksforGeeks.*
-
-   **Why it is right:** *SRAM* (Static RAM) uses a flip-flop-like cell of about 6 transistors. "Static" means the data stays without refreshing. *DRAM* (Dynamic RAM) uses 1 transistor + 1 capacitor per bit. The capacitor loses charge, so the memory controller must refresh it again and again — that is why it is called "dynamic".
-
-   **Why the other options are wrong:**
-   - (a) DRAM does not need more power than SRAM in the usual textbook comparison; SRAM is the faster, more power-hungry, more expensive one per bit.
-   - (b) It is the opposite: SRAM needs *more* transistors per bit (about 6) than DRAM (1).
-   - (d) It is reversed: SRAM uses flip-flops (transistor latches), DRAM uses capacitors.
-
-   **Remember for the exam:**
-
-   | Point | SRAM | DRAM |
-   |---|---|---|
-   | Cell | ~6 transistors | 1 transistor + 1 capacitor |
-   | Refresh | Not needed | Needed |
-   | Speed | Faster | Slower |
-   | Cost per bit | Higher | Lower |
-   | Density | Lower | Higher |
-   | Used as | Cache | Main memory (RAM) |
-
-   - Both are *volatile*: they lose data when power is switched off.
-
-   </details>
-
-18. **Which of the following statements about flash memory is correct? [ Flash memory সম্পর্কে নিচের কোন বক্তব্যটি সঠিক?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 215]]*  
-   (a) Its content can be erased electrically in blocks  
-   (b) It requires periodin rewriting of data.  
-   (c) It can be rewritten at high speed and used as CPU cache  
-   (d) Its entire content is erased by ultraviolet light
-
-   answer: a — Its content can be erased electrically in blocks  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) Its content can be erased electrically in blocks.** Flash memory is a non-volatile memory that is erased and re-written electrically, one *block* at a time, not one byte at a time.
-
-   **Why it is right:** Flash grew out of EEPROM (Electrically Erasable Programmable ROM). To pack many more bits into a chip, flash removed the extra erase transistor that each EEPROM cell had, and instead erases a whole block of cells together. That is why it is called "flash": a big area is wiped in one quick operation. Flash is *non-volatile*, which means it keeps its data with the power off. It is used in pen drives, SSDs, memory cards and phones.
-
-   **Why the other options are wrong:**
-   - (b) Periodic rewriting (refresh) is needed by DRAM, not by flash. Flash keeps data for years without refresh.
-   - (c) Flash is far too slow to be used as CPU cache, and it wears out after many write cycles. Cache is made of SRAM.
-   - (d) Erasing the whole chip with ultraviolet light is how *EPROM* works, not flash.
-
-   **Remember for the exam:**
-
-   | Memory | How it is erased | Erase unit |
-   |---|---|---|
-   | PROM | Cannot be erased | — (write once) |
-   | EPROM | Ultraviolet (UV) light | Whole chip |
-   | EEPROM | Electrically | Byte by byte |
-   | Flash | Electrically | Block by block |
-
-   - Flash types: NAND (dense, used in SSDs and pen drives) and NOR (faster random reads, used for firmware code).
-   - Flash cells survive only a limited number of program/erase cycles.
-
-   </details>
-
-19. **____ mapping is not a useful cache mapping technique.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
+16. **____ mapping is not a useful cache mapping technique.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 859]*  
    (a) Direct  
    (b) Set associative  
    (c) Fully associative  
@@ -2728,7 +2625,7 @@
 
    </details>
 
-20. **Considering computer memory speed, which one is correct order from highest to lowest?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893]*  
+17. **Considering computer memory speed, which one is correct order from highest to lowest?** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893]*  
    (a) RAM>Cache>Register SSD HDD  
    (b) Cache RAM>SSD>HDD>Register  
    (c) RAM>SSD>Cache>HDD>Register  
@@ -2759,7 +2656,7 @@
 
    </details>
 
-21. **Out of all the following, which one isn't a form of memory?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895]*  
+18. **Out of all the following, which one isn't a form of memory?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895]*  
    (a) translation lookaside buffer  
    (b) instruction opcode  
    (c) instruction register  
@@ -2797,7 +2694,7 @@
 
    </details>
 
-22. **An increase in a computer's RAM leads to a typical improvement in performance because:** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 583], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895]*  
+19. **An increase in a computer's RAM leads to a typical improvement in performance because:** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 2024 nipu bhai mcq 583], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
    (a) Virtual memory increases  
    (b) Fewer segmentation faults occur  
    (c) A larger RAM is faster  
@@ -2828,38 +2725,7 @@
 
    </details>
 
-23. **An increase in a computer’s RAM leads to a typical improvement in performance because—[ RAM বাড়ালে সাধারণত পারফরম্যান্স কেন বাড়ে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 501]]*  
-   (a) Virtual memory increases  
-   (b) Fewer segmentation faults occur  
-   (c) A larger RAM is faster  
-   (d) Fewer page faults occur
-
-   answer: d — Fewer page faults occur  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Fewer page faults occur.** With more RAM, more of each program's pages can stay in memory, so the CPU less often has to fetch a missing page from the slow disk.
-
-   In **virtual memory**, a program's pages are kept partly in RAM and partly on disk (in the swap file). A **page fault** happens when the CPU needs a page that is not in RAM. The OS must then stop the process, read the page from disk and maybe throw another page out. Disk access is thousands of times slower than RAM, so page faults are very costly. Extra RAM gives more frames, so more pages stay resident and page faults (and *thrashing*, constant swapping) go down.
-
-   Why the other options are wrong:
-
-   - **(a) Virtual memory increases** – virtual memory size depends on the address space and swap space, not on how much RAM is installed.
-   - **(b) Fewer segmentation faults occur** – a segmentation fault is an illegal memory access (a program bug); more RAM does not fix bugs.
-   - **(c) A larger RAM is faster** – RAM speed depends on its type and clock (DDR4, DDR5), not on its size.
-
-   **Remember for the exam**
-
-   - **Page hit**: page found in RAM. **Page fault**: page not in RAM, loaded from disk.
-   - **Thrashing**: the system spends more time swapping pages than running programs; cure = more RAM or fewer processes.
-   - **Belady's anomaly**: with FIFO replacement, more frames can sometimes cause *more* page faults.
-   - Effective access time = (1 − p) × memory time + p × page-fault service time, where p = page-fault rate.
-   - Replacement policies: FIFO, LRU, Optimal (lowest faults, used as a benchmark).
-
-   </details>
-
-24. **Considering computer memory speed, which one is correct order from highest to lowest?[ কম্পিউটার মেমোরির গতির দিক থেকে (speed) সর্বোচ্চ থেকে সর্বনিম্ন কোন ক্রমটি সঠিক? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 499]]*  
+20. **Considering computer memory speed, which one is correct order from highest to lowest?[ কম্পিউটার মেমোরির গতির দিক থেকে (speed) সর্বোচ্চ থেকে সর্বনিম্ন কোন ক্রমটি সঠিক? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 499]]*  
    (a) RAM > Cache > SSD > HDD  
    (b) Cache > RAM > SSD > HDD  
    (c) RAM > SSD > Cache > HDD  
@@ -2893,7 +2759,7 @@
 
    </details>
 
-25. **Cache মেমোরি কি? Cache মেমোরি কম্পিউটারের কোন অংশে আছে? Cache মেমোরি ছোটো হলে অসুবিধা কি?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 476]]*
+21. **Cache মেমোরি কি? Cache মেমোরি কম্পিউটারের কোন অংশে আছে? Cache মেমোরি ছোটো হলে অসুবিধা কি?** *[Petro bangla (Bangladesh Oil, Gas & Mineral Corporation) Post: Sub Assistant Enginner; Date: 07 June, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 476]]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -2931,7 +2797,7 @@
 
    </details>
 
-26. **a) নিম্নোক্ত মেমোরিগুলোকে গতির দ্রুততার ভিত্তিতে ক্রমানুসারে সাজিয়ে লিখুন।** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 450]]*
+22. **a) নিম্নোক্ত মেমোরিগুলোকে গতির দ্রুততার ভিত্তিতে ক্রমানুসারে সাজিয়ে লিখুন।** *[Titas Gas Distribution Company Limited Post: Sub Assistant Enginner; Date: 24 May, 2024 Exam Taker: BUET; Total:MCQ:20, Written:40 [compact it 450]]*
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -2968,7 +2834,7 @@
 
    </details>
 
-27. **Which among the following is the fastest memory in a computer that holds information?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 41 (ET: N/A)]*  
+23. **Which among the following is the fastest memory in a computer that holds information?** *[Pubali Bank Limited Hardware Engineer 18.03.2023 compact it 41 (ET: N/A)]*  
    (a) Register  
    (b) Cache  
    (c) Main memory  
@@ -3003,7 +2869,7 @@
 
    </details>
 
-28. **Which mode of memory access is the fastest?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+24. **Which mode of memory access is the fastest?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (ক) Reference  
    (খ) Pointer  
    (গ) Double pointer  
@@ -3037,7 +2903,7 @@
 
    </details>
 
-29. **Which of the following causes the average memory access time to increase in a memory system with cache memory?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
+25. **Which of the following causes the average memory access time to increase in a memory system with cache memory?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) Reduction of access time to cache memory  
    b) Decrease in hit ratio  
    c) Reduction of miss penalty  
@@ -3070,7 +2936,7 @@
 
    </details>
 
-30. **Which of the following is not a nonvolatile storage device?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
+26. **Which of the following is not a nonvolatile storage device?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
    a) Memory Stick  
    b) Hard Disk  
    c) Random Access Memory  
@@ -3097,7 +2963,7 @@
 
    </details>
 
-31. **SSDs are more durable than HDDs in extreme and harsh environments because** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)]*  
+27. **SSDs are more durable than HDDs in extreme and harsh environments because** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)]*  
    (a) They don't have actuator arms  
    (b) They use fast electronics Memory  
    (c) They do not use 0/1 as data storage unit which is prone to crash  
@@ -3128,7 +2994,7 @@
 
    </details>
 
-32. **The term LPDDR means-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 934]*  
+28. **The term LPDDR means-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 934]*  
    (a) Low-Power Discrete Data Rate  
    (b) Low-processing Double Data Rate  
    (c) Low-Programmable Double Data Rate  
@@ -3156,7 +3022,7 @@
 
    </details>
 
-33. **Which one of the following statements is true?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 931]*  
+29. **Which one of the following statements is true?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 931]*  
    (a) Cache memory is a small amount of memory which is a part of the Random-Access memory  
    (b) Cache memory is used to temporarily hold instructions and data that the CPU is likely to reuse  
    (c) Cache Memory is cheaper memory  
@@ -3187,7 +3053,7 @@
 
    </details>
 
-34. **In a two-level memory hierarchy, the access time of the memory is 12 nanoseconds, and the access time of the main memory is 1.5 microseconds. The hit ratio is 0.98. What is the average access time of the two-level memory system?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 937]*  
+30. **In a two-level memory hierarchy, the access time of the memory is 12 nanoseconds, and the access time of the main memory is 1.5 microseconds. The hit ratio is 0.98. What is the average access time of the two-level memory system?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 937]*  
    (a) 13.5 nsec  
    (b) 42 nsec  
    (c) 7.56 nsec  
@@ -3222,7 +3088,7 @@
 
    </details>
 
-35. **Which of the following uses the flip-flop circuit in a memory cell?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
+31. **Which of the following uses the flip-flop circuit in a memory cell?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    a. DRAM  
    b. EEPROM  
    c. SDRAM  
@@ -3254,7 +3120,7 @@
 
    </details>
 
-36. **কোন বৈশিষ্ট্যের কারণে RAM স্থায়ী স্মৃতি-স্টোরেজ হিসেবে ব্যবহার অনুপযোগী?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+32. **কোন বৈশিষ্ট্যের কারণে RAM স্থায়ী স্মৃতি-স্টোরেজ হিসেবে ব্যবহার অনুপযোগী?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. Too Slow  
    B. Unreliable  
    C. Volatility  
@@ -3281,7 +3147,7 @@
 
    </details>
 
-37. **নিচের কোনটি সবচেয়ে দ্রুত Data transfer করতে পারে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
+33. **নিচের কোনটি সবচেয়ে দ্রুত Data transfer করতে পারে?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
    A) RAM  
    B) Hard disk  
    C) CD ROM  
@@ -3308,7 +3174,7 @@
 
    </details>
 
-38. **Arithmetic and Logical operation এর ডাটা কাজের সময় কোথায় রাখা হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)]*  
+34. **Arithmetic and Logical operation এর ডাটা কাজের সময় কোথায় রাখা হয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)]*  
    A) Arithmetic Register  
    B) Accumulator  
    C) Logical Register  
@@ -3337,7 +3203,7 @@
 
    </details>
 
-39. **Main Memory কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 482], [nipu bhai mcq clouditorg exam]*  
+35. **Main Memory কোনটি?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 482], [nipu bhai mcq clouditorg exam]*  
    A) RAM  
    B) ROM  
    C) HDD  
@@ -3364,7 +3230,7 @@
 
    </details>
 
-40. **Which factor is not affecting the processing speed of a computer system?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
+36. **Which factor is not affecting the processing speed of a computer system?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
    A) Cache memory  
    B) Clock speed  
    C) Monitor  
@@ -3395,7 +3261,7 @@
 
    </details>
 
-41. **There is a RAM issue on a PC/laptop. Which of the following symptom(s) might be an indication of RAM issue?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1006]*  
+37. **There is a RAM issue on a PC/laptop. Which of the following symptom(s) might be an indication of RAM issue?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1006]*  
    a) PC frequently freezes, reboots  
    b) Wrong BIOS time  
    c) Function keys are not working properly  
@@ -3423,7 +3289,7 @@
 
    </details>
 
-42. **A solid-state drive (SSD) is a newer, faster type of device that stores data on instantly-accessible ________.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
+38. **A solid-state drive (SSD) is a newer, faster type of device that stores data on instantly-accessible ________.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
    a) Ultra Magnetic Chip  
    b) Integrated Circuit  
    c) Random Access Memory  
@@ -3451,7 +3317,7 @@
 
    </details>
 
-43. **Which of the following memory devices is not reprogrammable?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
+39. **Which of the following memory devices is not reprogrammable?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
    a) Flash memory  
    b) ROM  
    c) EPROM  
@@ -3489,7 +3355,7 @@
 
    </details>
 
-44. **Which one can be used for read only?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
+40. **Which one can be used for read only?** *[BREB Assistant Junior Engineer (IT) 2019 compact it 218 (ET: N/A)]*  
    A) RAM  
    B) ROM  
    C) Both A & B  
@@ -3524,7 +3390,7 @@
 
    </details>
 
-45. **Which one can be used for read?** *[BREB Assistant Junior Engineer 2019 nipu bhai mcq 237]*  
+41. **Which one can be used for read?** *[BREB Assistant Junior Engineer 2019 nipu bhai mcq 237]*  
    (a) RAM  
    (b) ROM  
    (c) Both a & b  
@@ -3560,7 +3426,7 @@
 
    </details>
 
-46. **Which memory is called as primary memory?** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
+42. **Which memory is called as primary memory?** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
    A) Hard Disk  
    B) Pen Drive  
    C) Rom  
@@ -3597,7 +3463,7 @@
 
    </details>
 
-47. **Which unit holds data permanently?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
+43. **Which unit holds data permanently?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
    A) Input unit  
    B) Secondary storage unit  
    C) Output unit  
@@ -3629,7 +3495,7 @@
 
    </details>
 
-48. **Magnetic tape can serve as—** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+44. **Magnetic tape can serve as—** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
    A) Secondary storage media  
    B) Output media  
    C) Input media  
@@ -3668,7 +3534,7 @@
 
    </details>
 
-49. **Which is the faster memory?** *[DESCO Assistant Engineer (CSE) 2016 compact it 257 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
+45. **Which is the faster memory?** *[DESCO Assistant Engineer (CSE) 2016 compact it 257 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 compact it 253 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1038]*  
    a. RAM  
    b. Secondary memory  
    c. DRAM  
@@ -3703,7 +3569,7 @@
 
    </details>
 
-50. **Which of the following terms is the most closely related to main memory?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank (IT) 2016 nipu bhai mcq 237], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047], [nipu bhai mcq 719]*  
+46. **Which of the following terms is the most closely related to main memory?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank (IT) 2016 nipu bhai mcq 237], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047], [nipu bhai mcq 719]*  
    A) Non-volatile  
    B) Permanent  
    C) Control unit  
@@ -3738,7 +3604,7 @@
 
    </details>
 
-51. **Which of the following is internal memory?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+47. **Which of the following is internal memory?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
    A) Disks  
    B) Pen Drives  
    C) RAM  
@@ -3772,7 +3638,7 @@
 
    </details>
 
-52. **Which of the following memories needs refreshing?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
+48. **Which of the following memories needs refreshing?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
    A) SRAM  
    B) DRAM  
    C) ROM  
@@ -3812,7 +3678,7 @@
 
    </details>
 
-53. **Which type of ROM is used in pen drive?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+49. **Which type of ROM is used in pen drive?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
    (a) Mask ROM  
    (b) EPROM  
    (c) CD ROM  
@@ -3849,7 +3715,7 @@
 
    </details>
 
-54. **A RAM chip is labeled as "2M x 16". What is the word size of the RAM?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+50. **A RAM chip is labeled as "2M x 16". What is the word size of the RAM?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
    (a) 2 Bytes  
    (b) 16 Bytes  
    (c) 2x16MB  
@@ -3895,7 +3761,7 @@
 
    </details>
 
-55. **Cache hit rate = 80%; cache access time = 5 ns; memory access time = 50 ns. Effective access time (ns) is:** *[49th Special BCS (Computer Science) nipu bhai mcq 829]*  
+51. **Cache hit rate = 80%; cache access time = 5 ns; memory access time = 50 ns. Effective access time (ns) is:** *[49th Special BCS (Computer Science) nipu bhai mcq 829]*  
    (a) 15  
    (b) 45  
    (c) 50  
@@ -3938,7 +3804,7 @@
 
    </details>
 
-56. **The Principle of Locality in memory systems helps to:** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
+52. **The Principle of Locality in memory systems helps to:** *[49th Special BCS (Computer Science) nipu bhai mcq 845]*  
    (a) reduce CPU clock cycles  
    (b) Improve cache performance  
    (c) increase instruction length  
@@ -3974,566 +3840,6 @@
    | Spatial | Nearby addresses used soon | Arrays, sequential code | Fetch whole blocks; prefetch |
 
    - Locality is also why paging and TLBs work well in virtual memory.
-
-   </details>
-
-## RAID & Storage Architecture (16)
-
-1. **Which RAID level provides fault tolerance through disk mirroring without parity?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) RAID 0  
-   B) RAID 1  
-   C) RAID 5  
-   D) RAID 10
-
-   answer: B — RAID 1  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: B) RAID 1.** RAID 1 writes exactly the same data to two (or more) disks. This copying is called *mirroring*, and it gives fault tolerance without any parity calculation.
-
-   *RAID* (Redundant Array of Independent Disks) joins several disks so they act as one. *Fault tolerance* means the data survives when a disk fails. *Parity* is extra calculated data (usually an XOR) that lets a lost disk be rebuilt. RAID 1 does not need parity: if one disk dies, the other disk already holds a full copy, so the system keeps running.
-
-   ![RAID 1 showing the same blocks written to two disks](images/microprocessor-and-computer-architecture-raid-1-mirroring.png)
-   *Figure: RAID 1 mirroring. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-   - **RAID 0**: only striping (splitting data across disks). No mirroring, no parity, no fault tolerance.
-   - **RAID 5**: uses distributed parity, not mirroring.
-   - **RAID 10**: it does mirror without parity too, but it is a *nested* level (mirroring + striping). The basic level that is defined by mirroring is RAID 1, so RAID 1 is the expected answer.
-
-   **Remember for the exam**
-
-   | RAID level | How it works | Survives | Usable space (N disks) |
-   |---|---|---|---|
-   | RAID 0 | Block striping, no parity | 0 disk failures | 100% |
-   | RAID 1 | Mirroring (exact copy) | 1 disk of each pair | 50% |
-   | RAID 5 | Block striping + distributed parity | 1 disk | (N-1) disks |
-   | RAID 6 | Block striping + double distributed parity | 2 disks | (N-2) disks |
-   | RAID 10 | Mirror first, then stripe (1+0) | 1 disk per mirror pair | 50% |
-
-   </details>
-
-2. **A server has four 2 TB disks configured in RAID 10. What is the approximate usable capacity?** *[Assistant Maintenance Engineer 28-11-2026]*  
-   A) 8 TB  
-   B) 4 TB  
-   C) 6 TB  
-   D) 2 TB
-
-   answer: B — 4 TB  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: B) 4 TB.** RAID 10 keeps two copies of every block, so only half of the raw space is usable: (4 × 2 TB) / 2 = 4 TB.
-
-   *RAID 10* (also written RAID 1+0) first pairs the disks into *mirrors* (RAID 1, each disk in a pair holds the same data) and then *stripes* (RAID 0, splits data in blocks) across those pairs.
-
-   - Step 1: Raw capacity = 4 disks × 2 TB = 8 TB.
-   - Step 2: Every block is stored twice (mirroring), so usable = 8 TB / 2 = **4 TB**.
-   - Step 3: Think of it as 2 mirror pairs; each pair gives 2 TB of usable space; 2 pairs × 2 TB = 4 TB.
-
-   ![RAID 1+0: two RAID 1 mirror pairs with RAID 0 striping across them, four disks](images/microprocessor-and-computer-architecture-raid-10-stripe-of-mirrors.svg)
-   *Figure: RAID 10 = a stripe of mirrors. Source: Wikimedia Commons.*
-
-   Why the other options are wrong:
-   - **8 TB**: that is the raw total; it would be true only for RAID 0 (no redundancy).
-   - **6 TB**: that is (N-1) × 2 TB, the RAID 5 capacity.
-   - **2 TB**: that is only one disk's worth, as if all four disks were mirrors of each other.
-
-   **Remember for the exam** (N disks, each of size B)
-   - RAID 0: N × B
-   - RAID 1 and RAID 10: (N × B) / 2
-   - RAID 5: (N - 1) × B, needs at least 3 disks
-   - RAID 6: (N - 2) × B, needs at least 4 disks
-   - RAID 10 needs at least 4 disks and survives one failed disk in each mirror pair.
-
-   </details>
-
-3. **Which RAID level uses block-level striping with distributed parity and can tolerate one disk failure?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 767]*  
-   (a) RAID 0  
-   (b) RAID 1  
-   (c) RAID 5  
-   (d) RAID 6
-
-   answer: c — RAID 5  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) RAID 5.** RAID 5 splits data into blocks across the disks (block-level striping) and spreads the parity blocks over all disks (distributed parity). It can survive the failure of any one disk.
-
-   *Parity* is a value calculated with XOR from the data blocks of one stripe. If one disk fails, its missing block can be rebuilt by XOR-ing the remaining blocks and the parity. Because the parity blocks are spread over all disks, no single disk becomes a bottleneck for writes (that was the weakness of RAID 4, which kept all parity on one dedicated disk).
-
-   ![RAID 5 with data blocks and parity blocks spread across all disks](images/gk-raid-5-distributed-parity.png)
-   *Figure: RAID 5 block striping with distributed parity. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-   - **RAID 0**: striping only, no parity, no fault tolerance.
-   - **RAID 1**: mirroring, no striping and no parity.
-   - **RAID 6**: also block striping with distributed parity, but it stores *two* parity blocks per stripe and survives *two* disk failures. The question says one failure, which fits RAID 5.
-
-   **Remember for the exam**
-
-   | RAID level | How it works | Survives | Usable space (N disks) |
-   |---|---|---|---|
-   | RAID 0 | Block striping, no parity | 0 disk failures | 100% |
-   | RAID 1 | Mirroring (exact copy) | 1 disk of each pair | 50% |
-   | RAID 5 | Block striping + distributed parity | 1 disk | (N-1) disks |
-   | RAID 6 | Block striping + double distributed parity | 2 disks | (N-2) disks |
-   | RAID 10 | Mirror first, then stripe (1+0) | 1 disk per mirror pair | 50% |
-
-   - RAID 2 = bit-level striping with Hamming code; RAID 3 = byte-level striping with a dedicated parity disk; RAID 4 = block-level striping with a dedicated parity disk.
-
-   </details>
-
-4. **What is RAID 10?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*  
-   (a) A combination of RAID 0 and RAID 1 (Striping + Mirroring)  
-   (b) A combination of RAID I and RAID 5  
-   (c) A single disk storage technology  
-   (d) A backup software system
-
-   answer: a — A combination of RAID 0 and RAID 1 (Striping + Mirroring)  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) A combination of RAID 0 and RAID 1 (Striping + Mirroring).** RAID 10 is a *nested* RAID level: it builds RAID 1 mirror pairs and then stripes data across those pairs with RAID 0.
-
-   *Mirroring* (RAID 1) means two disks hold the same data. *Striping* (RAID 0) means data is cut into blocks and spread over disks so they can work in parallel. RAID 10 gets the speed of striping and the safety of mirroring. The cost is that only half of the total space can be used. It needs at least 4 disks.
-
-   ![RAID 1+0: data striped across two mirrored pairs of disks](images/microprocessor-and-computer-architecture-raid-10-stripe-of-mirrors.svg)
-   *Figure: RAID 10 (RAID 1+0). Source: Wikimedia Commons.*
-
-   Why the other options are wrong:
-   - **(b)** RAID 1 + RAID 5 is not RAID 10. (RAID 5 + RAID 0 is called RAID 50.)
-   - **(c)** RAID always uses several disks; a single disk is not RAID.
-   - **(d)** RAID is a disk-storage arrangement (hardware or software), not a backup program. RAID also does not replace backups.
-
-   **Remember for the exam**
-   - **RAID 10 (1+0)** = stripe of mirrors. Survives one failure in each mirror pair. Fast rebuild.
-   - **RAID 01 (0+1)** = mirror of stripes. One disk failure breaks a whole stripe set, so it is less fault tolerant.
-   - **RAID 50** = RAID 5 sets striped together; **RAID 60** = RAID 6 sets striped together.
-   - Usable space for RAID 10 = 50%; minimum disks = 4.
-
-   </details>
-
-5. **Which of the following in the RAID configuration for achieving the highest-speed disk access at the cost I reliability?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 364], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 872]*  
-   (a) RAID 0  
-   (b) RAID 1  
-   (c) RAID S  
-   (d) RAID 6
-
-   answer: a — RAID 0  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) RAID 0.** RAID 0 stripes data across all disks with no copy and no parity, so all disks read and write at the same time. It gives the highest speed, but if any one disk fails, all data is lost.
-
-   *Striping* means a file is cut into blocks, and block 1 goes to disk 1, block 2 to disk 2, and so on. Because every disk works in parallel, read and write speed grows with the number of disks. But there is no *redundancy* (spare copy), so reliability is actually lower than a single disk: the more disks you add, the higher the chance one of them fails.
-
-   ![RAID 0 showing data blocks striped across disks with no parity](images/microprocessor-and-computer-architecture-raid-0-striping.png)
-   *Figure: RAID 0 striping. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-   - **RAID 1**: mirroring. It is reliable, but writes must go to both disks, and only half the space is usable.
-   - **RAID S** (probably a misprint of RAID 5): striping with parity; slower writes because parity must be calculated.
-   - **RAID 6**: double parity; the most reliable of these, but the slowest at writing.
-
-   **Remember for the exam**
-
-   | RAID level | How it works | Survives | Usable space (N disks) |
-   |---|---|---|---|
-   | RAID 0 | Block striping, no parity | 0 disk failures | 100% |
-   | RAID 1 | Mirroring (exact copy) | 1 disk of each pair | 50% |
-   | RAID 5 | Block striping + distributed parity | 1 disk | (N-1) disks |
-   | RAID 6 | Block striping + double distributed parity | 2 disks | (N-2) disks |
-   | RAID 10 | Mirror first, then stripe (1+0) | 1 disk per mirror pair | 50% |
-
-   - Fastest, no protection: **RAID 0**. Simplest protection: **RAID 1**. Best balance of space and protection: **RAID 5**.
-
-   </details>
-
-6. **Which of the following RAID levels allows data recovery if one disk fails?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 876]*  
-   (a) RAID 0  
-   (b) RAID 1  
-   (c) RAID 5  
-   (d) RAID 6
-
-   answer: b — RAID 1  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) RAID 1.** In RAID 1 every disk has a mirror copy, so when one disk fails the data is still complete on the other disk.
-
-   *Mirroring* means the controller writes every block to two disks at once. If disk 1 fails, disk 2 has exactly the same data, so nothing is lost and the system keeps working. After you put in a new disk, the data is simply copied back to it (this is called a *rebuild*).
-
-   ![RAID 1 showing identical blocks on two disks](images/microprocessor-and-computer-architecture-raid-1-mirroring.png)
-   *Figure: RAID 1 mirroring. Source: GeeksforGeeks.*
-
-   A note on the options: strictly speaking, RAID 5 and RAID 6 can *also* recover from one disk failure by using parity. The question expects RAID 1 because it is the classic level where recovery is a direct copy. Only RAID 0 cannot recover at all.
-
-   Why the other options are less suitable:
-   - **RAID 0**: striping only; one failed disk destroys all the data. This is definitely wrong.
-   - **RAID 5**: can rebuild one lost disk from parity, but the expected answer for "mirror copy recovery" is RAID 1.
-   - **RAID 6**: can rebuild up to two lost disks from double parity; again a parity method, not the intended answer.
-
-   **Remember for the exam**
-
-   | RAID level | How it works | Survives | Usable space (N disks) |
-   |---|---|---|---|
-   | RAID 0 | Block striping, no parity | 0 disk failures | 100% |
-   | RAID 1 | Mirroring (exact copy) | 1 disk of each pair | 50% |
-   | RAID 5 | Block striping + distributed parity | 1 disk | (N-1) disks |
-   | RAID 6 | Block striping + double distributed parity | 2 disks | (N-2) disks |
-   | RAID 10 | Mirror first, then stripe (1+0) | 1 disk per mirror pair | 50% |
-
-   </details>
-
-7. **Which of the following correctly describes RAID 5?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365], [nipu bhai mcq 374], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 878]*  
-   (a) Bit-level striping with a dedicated parity disk  
-   (b) Block-level striping with a dedicated parity disk  
-   (c) Block-level striping with distributed parity disks  
-   (d) Byte-level striping with a dedicated parity disk
-
-   answer: c — Block-level striping with distributed parity disks  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Block-level striping with distributed parity disks.** RAID 5 spreads data blocks across the disks and also spreads the parity blocks across all disks, instead of keeping them on one parity disk.
-
-   *Block-level striping* means data is split into blocks (for example 64 KB each), and the blocks go to different disks. *Parity* is an XOR of the data blocks in one stripe; it lets the array rebuild any one missing block. In RAID 5 the parity block of stripe 1 sits on one disk, the parity of stripe 2 on another disk, and so on. This avoids a "parity disk bottleneck" on writes.
-
-   ![RAID 5 with parity blocks placed on a different disk in each stripe](images/gk-raid-5-distributed-parity.png)
-   *Figure: RAID 5 distributed parity. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-   - **(a) Bit-level striping with a dedicated parity disk**: closest to RAID 2 (bit-level with Hamming code disks).
-   - **(b) Block-level striping with a dedicated parity disk**: this is **RAID 4**.
-   - **(d) Byte-level striping with a dedicated parity disk**: this is **RAID 3**.
-
-   **Remember for the exam**
-
-   | Level | Striping unit | Parity |
-   |---|---|---|
-   | RAID 2 | Bit | Hamming code on dedicated disks |
-   | RAID 3 | Byte | One dedicated parity disk |
-   | RAID 4 | Block | One dedicated parity disk |
-   | RAID 5 | Block | Distributed (single) |
-   | RAID 6 | Block | Distributed (double), survives 2 failures |
-
-   - RAID 5 needs at least 3 disks; usable space = (N - 1) disks.
-
-   </details>
-
-8. **Which of the following in the RAID configuration for achieving the highest-speed disk access at the cost of reliability? [ নিচের কোন RAID configuration সবচেয়ে বেশি disk access speed প্রদান করে, তবে Reliability( নির্ভরযোগ্যতা) কম থাকে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 213]]*  
-   (a) RAID 0  
-   (b) RAID 1  
-   (c) RAID 5  
-   (d) RAID 6
-
-   answer: a — RAID 0  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) RAID 0.** RAID 0 uses *striping*: it splits data into blocks and writes them across all disks at once. This gives the highest speed, but it keeps no copy and no parity, so if any one disk fails, all data is lost.
-
-   **Why it is right:** RAID (Redundant Array of Independent Disks) combines several disks into one logical unit. In RAID 0, block 1 goes to disk 1, block 2 to disk 2, and so on. Because all disks read and write at the same time, speed rises with the number of disks, and all the capacity is usable ($N \times$ disk size). But there is no *redundancy* (extra copy), so reliability is actually lower than a single disk.
-
-   ![RAID 0 striping: data blocks 0, 1, 2, 3 are spread across four disks with no parity or copy](images/microprocessor-and-computer-architecture-raid-0-striping.png)
-   *Figure: RAID 0 stripes blocks across the disks with no redundancy. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong:**
-
-   - **RAID 1:** *mirroring* — every block is written to two disks. Very reliable, but writes are not faster and half the space is used for copies.
-   - **RAID 5:** striping with distributed parity; survives one disk failure, but writing parity slows writes.
-   - **RAID 6:** two parity blocks; survives two disk failures; writes are even slower.
-
-   **Remember for the exam:**
-
-   | RAID | Technique | Min disks | Survives | Usable space |
-   |---|---|---|---|---|
-   | 0 | striping, no redundancy | 2 | 0 failures | $N$ |
-   | 1 | mirroring | 2 | 1 (per mirror pair) | $N/2$ |
-   | 5 | striping + distributed parity | 3 | 1 failure | $N-1$ |
-   | 6 | striping + double parity | 4 | 2 failures | $N-2$ |
-   | 10 (1+0) | mirroring + striping | 4 | 1 per mirror pair | $N/2$ |
-
-   </details>
-
-9. **Which of the following RAID levels allows data recovery if one disk fails? [ নিচের কোন RAID level এ এক ডিস্ক ব্যর্থ হলে ডাটা পুনরুদ্ধার সম্ভব?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 214]]*  
-   (a) RAID 0  
-   (b) RAID 1  
-   (c) RAID 6  
-   (d) RAID 5
-
-   answer: d — RAID 5  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) RAID 5.** RAID 5 stores *parity* information spread over all disks. If one disk fails, its data is rebuilt from the remaining data and parity. This is the classic textbook answer for "recovery after one disk fails".
-
-   **How the recovery works:** *Parity* is an extra block calculated with XOR from the data blocks in the same row (stripe). For example, P = D1 ⊕ D2 ⊕ D3. If D2 is lost, it can be rebuilt as D2 = D1 ⊕ D3 ⊕ P. RAID 5 places the parity block on a different disk in each row, so no single disk becomes a bottleneck. It needs at least 3 disks and gives up one disk's worth of space for parity.
-
-   **About the other options:**
-
-   - **RAID 0:** striping only, no redundancy — one failed disk destroys all data. Clearly wrong.
-   - **RAID 1:** mirroring; it also survives one disk failure, because a full copy exists on the other disk.
-   - **RAID 6:** double parity; it survives one and even two disk failures.
-
-   So strictly, RAID 1, 5 and 6 all allow recovery after one disk failure. The question expects RAID 5 because it is the level known for parity-based single-disk recovery.
-
-   **Remember for the exam:**
-
-   | RAID | Survives | Key idea |
-   |---|---|---|
-   | 0 | 0 failures | striping, fastest, no redundancy |
-   | 1 | 1 (per mirror pair) | mirroring, 50% space |
-   | 5 | 1 failure | distributed parity, min 3 disks |
-   | 6 | 2 failures | double distributed parity, min 4 disks |
-   | 10 | 1 per mirror pair | mirror + stripe, min 4 disks |
-
-   </details>
-
-10. **Which of the following correctly describes RAID 5? [ নিচের কোনটি RAID 5-এর সঠিক বর্ণনা?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 217]]*  
-   (a) Disk striping without parity  
-   (b) Block-level striping with a dedicated parity disk  
-   (c) Block-level striping with distributed parity disks  
-   (d) Mirroring without parity
-
-   answer: c — Block-level striping with distributed parity disks  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) Block-level striping with distributed parity.** RAID 5 splits data into blocks across all disks (striping) and places the parity blocks on a different disk in each stripe, so parity is spread (distributed) over all disks.
-
-   **Why it is right:** *Striping* means writing consecutive blocks to different disks so they can be read in parallel. *Parity* is an XOR of the data blocks in a stripe; with it, any one lost block can be rebuilt. In RAID 4, all parity sits on one dedicated disk, and that disk becomes a bottleneck because every write must update it. RAID 5 solves this by rotating the parity block across the disks, as the figure shows.
-
-   ![RAID 5 layout on five disks: in each row four disks hold data blocks and one holds a parity block, and the parity position moves from Disk 4 to Disk 0 row by row](images/gk-raid-5-distributed-parity.png)
-   *Figure: RAID 5 — block striping with parity P0–P4 distributed over all disks. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong:**
-
-   - **(a) Striping without parity:** that is RAID 0.
-   - **(b) Block-level striping with a dedicated parity disk:** that is RAID 4 (RAID 3 is the byte-level version).
-   - **(d) Mirroring without parity:** that is RAID 1.
-
-   **Remember for the exam:**
-
-   | RAID | Description |
-   |---|---|
-   | 0 | block striping, no parity |
-   | 1 | mirroring |
-   | 2 | bit-level striping with Hamming code |
-   | 3 | byte-level striping, dedicated parity disk |
-   | 4 | block-level striping, dedicated parity disk |
-   | 5 | block-level striping, distributed parity (min 3 disks, survives 1 failure) |
-   | 6 | block-level striping, double distributed parity (min 4 disks, survives 2 failures) |
-
-   - RAID 5 usable capacity = $(N - 1)$ disks.
-
-   </details>
-
-11. **Which RAID level creates a mirror of all disks for storing data?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
-   a) RAID Level 0  
-   b) RAID Level 1  
-   c) RAID Level 2  
-   d) RAID Level 3
-
-   answer: b — RAID Level 1  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: b) RAID Level 1.** RAID 1 is *mirroring*: every disk has an identical copy, so the array holds a mirror of all the data.
-
-   When the system writes a block, the RAID controller writes it to both disks of the mirror. Reads can come from either disk, which can make reads a little faster. If one disk fails, the other disk still has everything. The price is space: two 1 TB disks give only 1 TB of usable storage (50%).
-
-   ![RAID 1 showing two disks holding the same blocks](images/microprocessor-and-computer-architecture-raid-1-mirroring.png)
-   *Figure: RAID 1 mirroring. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-   - **RAID Level 0**: striping only; no copy of the data.
-   - **RAID Level 2**: bit-level striping with Hamming-code error correction disks; not mirroring.
-   - **RAID Level 3**: byte-level striping with one dedicated parity disk; not mirroring.
-
-   **Remember for the exam**
-   - Mirroring → **RAID 1**; striping only → **RAID 0**; distributed parity → **RAID 5**; double parity → **RAID 6**; mirror + stripe → **RAID 10**.
-   - RAID 1 usable capacity = 50%; minimum 2 disks.
-   - *Duplexing* = mirroring where each disk also has its own controller, so even a controller failure is survived.
-
-   </details>
-
-12. **The fastest read/write time and most efficient data storage of any disk array type is:** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
-   a) RAID-0  
-   b) RAID-1  
-   c) RAID-2  
-   d) RAID-3
-
-   answer: a — RAID-0  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: a) RAID-0.** RAID 0 stripes data over all disks and keeps no extra copy or parity, so every disk works in parallel and 100% of the space holds user data.
-
-   *Striping* cuts data into blocks and sends them to different disks at the same time. With 4 disks, roughly four blocks can be read or written at once, so it is the fastest RAID level. Because no space is spent on mirrors or parity, it is also the most *storage-efficient*. The downside: there is no fault tolerance, and one failed disk loses everything.
-
-   ![RAID 0 showing blocks spread across disks without parity](images/microprocessor-and-computer-architecture-raid-0-striping.png)
-   *Figure: RAID 0 striping. Source: GeeksforGeeks.*
-
-   Why the other options are wrong:
-   - **RAID-1**: mirroring wastes half the space, and every write is done twice.
-   - **RAID-2**: bit-level striping, but several disks store Hamming error-correcting codes, so space efficiency is low.
-   - **RAID-3**: byte-level striping with one parity disk; that parity disk takes space and slows small writes.
-
-   **Remember for the exam**
-   - Storage efficiency: RAID 0 = 100%, RAID 1 = 50%, RAID 5 = (N-1)/N, RAID 6 = (N-2)/N, RAID 10 = 50%.
-   - RAID 0 is used where speed matters and data can be re-created, for example video editing scratch disks.
-   - RAID 0 is the only standard level with **no redundancy**, so some say it is "not really RAID".
-
-   </details>
-
-13. **How does RAID provide data protection?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
-   a) Using either data mirroring or parity  
-   b) Using either data mirroring or striping  
-   c) Using high quality disk drives  
-   d) Using dedicated data protection hardware
-
-   answer: a — Using either data mirroring or parity  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: a) Using either data mirroring or parity.** RAID protects data by storing *redundant* (extra) information: either a full copy of the data (mirroring) or a calculated parity value that can rebuild lost data.
-
-   There are two ways RAID adds redundancy:
-   - **Mirroring**: the same data is written to two disks (RAID 1, RAID 10). If one disk fails, the copy is used.
-   - **Parity**: the controller calculates an XOR value from the data blocks and stores it (RAID 3, 4, 5, 6). If one disk fails, its data is rebuilt from the other disks plus the parity. For example, if D1 = 1010 and D2 = 0110, parity P = D1 XOR D2 = 1100. If D1 is lost, D1 = D2 XOR P = 1010.
-
-   Why the other options are wrong:
-   - **b) Mirroring or striping**: striping (RAID 0) only spreads data for speed. It adds no protection at all.
-   - **c) High quality disk drives**: RAID was designed to get reliability from *ordinary, inexpensive* disks, not by buying special ones.
-   - **d) Dedicated data protection hardware**: a RAID controller can be hardware, but software RAID also exists; the protection comes from mirroring or parity, not from the hardware itself.
-
-   **Remember for the exam**
-   - Striping → speed; mirroring → copy; parity → rebuild by XOR.
-   - RAID 5 = single parity (1 failure); RAID 6 = double parity (2 failures).
-   - RAID is **not a backup**: deleting a file or a virus attack affects all copies at once.
-
-   </details>
-
-14. **What is the name of below RAID?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 150 (ET: DU)]*  
-   a) RAID 0+1  
-   b) RAID 1+0  
-   c) RAID 01  
-   d) RAID 10
-
-   answer: b — RAID 1+0  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: b) RAID 1+0.** The figure for this question is missing here, but the same exam question (repeated in this bank with its figure) shows two RAID 1 mirror pairs joined at the top by RAID 0 striping. A stripe of mirrors is RAID 1+0.
-
-   *RAID 1+0* is a "stripe of mirrors": first pairs of disks are mirrored (RAID 1, both disks of a pair hold the same blocks), and then data is striped (RAID 0, split into blocks) across the pairs. *RAID 0+1* is the opposite, a "mirror of stripes": two striped sets are built first, and then one whole set is mirrored onto the other.
-
-   ![RAID 1+0: two RAID 1 mirror pairs with RAID 0 striping on top, Disk 0 to Disk 3](images/microprocessor-and-computer-architecture-raid-10-stripe-of-mirrors.svg)
-   *Figure: RAID 1+0, the layout used in this exam question. Source: Wikimedia Commons.*
-
-   How to read the figure: Disk 0 and Disk 1 both hold A1, A3, A5, A7, so they are a mirror. Disk 2 and Disk 3 both hold A2, A4, A6, A8, another mirror. The blocks alternate between the two pairs, which is striping. Mirror at the bottom, stripe at the top = **1+0**.
-
-   Why the other options are wrong:
-   - **a) RAID 0+1** and **c) RAID 01**: these are the same thing, a mirror of two striped sets. In that figure, RAID 1 would be on top and RAID 0 below.
-   - **d) RAID 10**: this is just another name for RAID 1+0, so it describes the same array. The exam key uses the written form "RAID 1+0", which matches the figure's labels.
-
-   **Remember for the exam**
-   - Read nested RAID names from the **bottom level up**: 1+0 = mirror first, then stripe.
-   - RAID 10 survives one failure in each mirror pair; RAID 01 loses a whole stripe set when one disk fails, so RAID 10 is more fault tolerant and rebuilds faster.
-   - Both need at least 4 disks and give 50% usable space.
-
-   </details>
-
-15. **Why RAID is used in database storage?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 986]*  
-   a) Improve performance  
-   b) Reduce Cost  
-   c) Both a & b  
-   d) None
-
-   answer: c — Both a & b  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: c) Both a & b.** RAID improves performance by spreading reads and writes over many disks, and it was designed to cut cost by using many cheap disks instead of one large, expensive disk.
-
-   The original name of RAID was *Redundant Array of **Inexpensive** Disks* (from the 1988 Berkeley paper by Patterson, Gibson and Katz). The idea was that an array of small, low-cost disks could match or beat one big expensive disk. In a database server:
-   - **Performance**: *striping* lets several disks serve parts of a query at the same time, so throughput (data per second) goes up.
-   - **Cost**: ordinary disks plus a RAID controller are cheaper than one very large, very fast disk.
-   - **Reliability**: mirroring or parity lets the database keep running after a disk fails. (This is the third big reason, though it is not an option here.)
-
-   A small caution: redundancy uses some disk space (for example RAID 1 uses 50% for the mirror), so "lower cost" is true compared with one big disk, not compared with a plain array without protection.
-
-   Why the other options are wrong:
-   - **a)** and **b)** alone are each only half of the reason.
-   - **d) None** is wrong because RAID clearly helps with both.
-
-   **Remember for the exam**
-   - RAID today = *Redundant Array of **Independent** Disks*; originally *Inexpensive*.
-   - Three goals: performance (striping), reliability (mirroring/parity), lower cost (cheap disks).
-   - Databases often use **RAID 10** for busy transaction data (fast writes) and **RAID 5/6** for read-mostly data.
-
-   </details>
-
-16. **What is the name of the RAID shown below?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*
-   ```
-                       RAID 0
-             +----------+----------+
-          RAID 1                RAID 1
-        +----+----+          +----+----+
-      [A1]      [A1]       [A2]      [A2]
-      [A3]      [A3]       [A4]      [A4]
-      [A5]      [A5]       [A6]      [A6]
-      [A7]      [A7]       [A8]      [A8]
-     Disk 0    Disk 1     Disk 2    Disk 3
-   ```
-
-   (a) RAID 0+1  
-   (b) RAID 1+0  
-   (c) RAID 01  
-   (d) RAID 10
-
-   answer: b — RAID 1+0  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) RAID 1+0.** Each pair of disks holds the same blocks (a RAID 1 mirror), and data is striped across the two pairs (RAID 0). Mirror first, then stripe = RAID 1+0.
-
-   *RAID 1+0* is a "stripe of mirrors": first pairs of disks are mirrored (RAID 1, both disks of a pair hold the same blocks), and then data is striped (RAID 0, split into blocks) across the pairs. *RAID 0+1* is the opposite, a "mirror of stripes": two striped sets are built first, and then one whole set is mirrored onto the other.
-
-   Reading the figure step by step:
-   - Disk 0 and Disk 1 both hold A1, A3, A5, A7 → they are a **mirror pair** (RAID 1).
-   - Disk 2 and Disk 3 both hold A2, A4, A6, A8 → a second mirror pair.
-   - Blocks alternate between the pairs (A1 on pair 1, A2 on pair 2, A3 on pair 1 ...) → **striping** (RAID 0) on top.
-
-   ![RAID 1+0 with two mirrored pairs striped together, the same layout as the question](images/microprocessor-and-computer-architecture-raid-10-stripe-of-mirrors.svg)
-   *Figure: RAID 1+0. Source: Wikimedia Commons.*
-
-   Why the other options are wrong:
-   - **(a) RAID 0+1** and **(c) RAID 01**: a mirror of stripes; there RAID 1 would be at the top of the figure and RAID 0 below it.
-   - **(d) RAID 10**: another name for the same array as RAID 1+0. The key chooses (b) because it matches the "RAID 1 below, RAID 0 above" labels of the figure.
-
-   **Remember for the exam**
-   - Name nested RAID from the bottom level to the top: **1+0** = mirrors, then a stripe.
-   - RAID 10 survives one disk failure in each mirror pair; RAID 01 is weaker, because one failed disk takes its whole stripe set offline.
-   - Both need at least 4 disks and give 50% usable capacity.
 
    </details>
 
@@ -5086,6 +4392,490 @@
    - **Wear leveling**: spreads writes evenly because each flash cell survives only a limited number of erase cycles.
    - **Write amplification**: the SSD writes more data internally than the host asked for, because of garbage collection copies.
    - SSD has no moving parts, so there is no seek time or rotational latency.
+
+   </details>
+
+## RAID & Storage Architecture (14)
+
+1. **Which RAID level provides fault tolerance through disk mirroring without parity?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) RAID 0  
+   B) RAID 1  
+   C) RAID 5  
+   D) RAID 10
+
+   answer: B — RAID 1  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) RAID 1.** RAID 1 writes exactly the same data to two (or more) disks. This copying is called *mirroring*, and it gives fault tolerance without any parity calculation.
+
+   *RAID* (Redundant Array of Independent Disks) joins several disks so they act as one. *Fault tolerance* means the data survives when a disk fails. *Parity* is extra calculated data (usually an XOR) that lets a lost disk be rebuilt. RAID 1 does not need parity: if one disk dies, the other disk already holds a full copy, so the system keeps running.
+
+   ![RAID 1 showing the same blocks written to two disks](images/microprocessor-and-computer-architecture-raid-1-mirroring.png)
+   *Figure: RAID 1 mirroring. Source: GeeksforGeeks.*
+
+   Why the other options are wrong:
+   - **RAID 0**: only striping (splitting data across disks). No mirroring, no parity, no fault tolerance.
+   - **RAID 5**: uses distributed parity, not mirroring.
+   - **RAID 10**: it does mirror without parity too, but it is a *nested* level (mirroring + striping). The basic level that is defined by mirroring is RAID 1, so RAID 1 is the expected answer.
+
+   **Remember for the exam**
+
+   | RAID level | How it works | Survives | Usable space (N disks) |
+   |---|---|---|---|
+   | RAID 0 | Block striping, no parity | 0 disk failures | 100% |
+   | RAID 1 | Mirroring (exact copy) | 1 disk of each pair | 50% |
+   | RAID 5 | Block striping + distributed parity | 1 disk | (N-1) disks |
+   | RAID 6 | Block striping + double distributed parity | 2 disks | (N-2) disks |
+   | RAID 10 | Mirror first, then stripe (1+0) | 1 disk per mirror pair | 50% |
+
+   </details>
+
+2. **A server has four 2 TB disks configured in RAID 10. What is the approximate usable capacity?** *[Assistant Maintenance Engineer 28-11-2026]*  
+   A) 8 TB  
+   B) 4 TB  
+   C) 6 TB  
+   D) 2 TB
+
+   answer: B — 4 TB  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) 4 TB.** RAID 10 keeps two copies of every block, so only half of the raw space is usable: (4 × 2 TB) / 2 = 4 TB.
+
+   *RAID 10* (also written RAID 1+0) first pairs the disks into *mirrors* (RAID 1, each disk in a pair holds the same data) and then *stripes* (RAID 0, splits data in blocks) across those pairs.
+
+   - Step 1: Raw capacity = 4 disks × 2 TB = 8 TB.
+   - Step 2: Every block is stored twice (mirroring), so usable = 8 TB / 2 = **4 TB**.
+   - Step 3: Think of it as 2 mirror pairs; each pair gives 2 TB of usable space; 2 pairs × 2 TB = 4 TB.
+
+   ![RAID 1+0: two RAID 1 mirror pairs with RAID 0 striping across them, four disks](images/microprocessor-and-computer-architecture-raid-10-stripe-of-mirrors.svg)
+   *Figure: RAID 10 = a stripe of mirrors. Source: Wikimedia Commons.*
+
+   Why the other options are wrong:
+   - **8 TB**: that is the raw total; it would be true only for RAID 0 (no redundancy).
+   - **6 TB**: that is (N-1) × 2 TB, the RAID 5 capacity.
+   - **2 TB**: that is only one disk's worth, as if all four disks were mirrors of each other.
+
+   **Remember for the exam** (N disks, each of size B)
+   - RAID 0: N × B
+   - RAID 1 and RAID 10: (N × B) / 2
+   - RAID 5: (N - 1) × B, needs at least 3 disks
+   - RAID 6: (N - 2) × B, needs at least 4 disks
+   - RAID 10 needs at least 4 disks and survives one failed disk in each mirror pair.
+
+   </details>
+
+3. **Which RAID level uses block-level striping with distributed parity and can tolerate one disk failure?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 767]*  
+   (a) RAID 0  
+   (b) RAID 1  
+   (c) RAID 5  
+   (d) RAID 6
+
+   answer: c — RAID 5  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) RAID 5.** RAID 5 splits data into blocks across the disks (block-level striping) and spreads the parity blocks over all disks (distributed parity). It can survive the failure of any one disk.
+
+   *Parity* is a value calculated with XOR from the data blocks of one stripe. If one disk fails, its missing block can be rebuilt by XOR-ing the remaining blocks and the parity. Because the parity blocks are spread over all disks, no single disk becomes a bottleneck for writes (that was the weakness of RAID 4, which kept all parity on one dedicated disk).
+
+   ![RAID 5 with data blocks and parity blocks spread across all disks](images/gk-raid-5-distributed-parity.png)
+   *Figure: RAID 5 block striping with distributed parity. Source: GeeksforGeeks.*
+
+   Why the other options are wrong:
+   - **RAID 0**: striping only, no parity, no fault tolerance.
+   - **RAID 1**: mirroring, no striping and no parity.
+   - **RAID 6**: also block striping with distributed parity, but it stores *two* parity blocks per stripe and survives *two* disk failures. The question says one failure, which fits RAID 5.
+
+   **Remember for the exam**
+
+   | RAID level | How it works | Survives | Usable space (N disks) |
+   |---|---|---|---|
+   | RAID 0 | Block striping, no parity | 0 disk failures | 100% |
+   | RAID 1 | Mirroring (exact copy) | 1 disk of each pair | 50% |
+   | RAID 5 | Block striping + distributed parity | 1 disk | (N-1) disks |
+   | RAID 6 | Block striping + double distributed parity | 2 disks | (N-2) disks |
+   | RAID 10 | Mirror first, then stripe (1+0) | 1 disk per mirror pair | 50% |
+
+   - RAID 2 = bit-level striping with Hamming code; RAID 3 = byte-level striping with a dedicated parity disk; RAID 4 = block-level striping with a dedicated parity disk.
+
+   </details>
+
+4. **What is RAID 10?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*  
+   (a) A combination of RAID 0 and RAID 1 (Striping + Mirroring)  
+   (b) A combination of RAID I and RAID 5  
+   (c) A single disk storage technology  
+   (d) A backup software system
+
+   answer: a — A combination of RAID 0 and RAID 1 (Striping + Mirroring)  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) A combination of RAID 0 and RAID 1 (Striping + Mirroring).** RAID 10 is a *nested* RAID level: it builds RAID 1 mirror pairs and then stripes data across those pairs with RAID 0.
+
+   *Mirroring* (RAID 1) means two disks hold the same data. *Striping* (RAID 0) means data is cut into blocks and spread over disks so they can work in parallel. RAID 10 gets the speed of striping and the safety of mirroring. The cost is that only half of the total space can be used. It needs at least 4 disks.
+
+   ![RAID 1+0: data striped across two mirrored pairs of disks](images/microprocessor-and-computer-architecture-raid-10-stripe-of-mirrors.svg)
+   *Figure: RAID 10 (RAID 1+0). Source: Wikimedia Commons.*
+
+   Why the other options are wrong:
+   - **(b)** RAID 1 + RAID 5 is not RAID 10. (RAID 5 + RAID 0 is called RAID 50.)
+   - **(c)** RAID always uses several disks; a single disk is not RAID.
+   - **(d)** RAID is a disk-storage arrangement (hardware or software), not a backup program. RAID also does not replace backups.
+
+   **Remember for the exam**
+   - **RAID 10 (1+0)** = stripe of mirrors. Survives one failure in each mirror pair. Fast rebuild.
+   - **RAID 01 (0+1)** = mirror of stripes. One disk failure breaks a whole stripe set, so it is less fault tolerant.
+   - **RAID 50** = RAID 5 sets striped together; **RAID 60** = RAID 6 sets striped together.
+   - Usable space for RAID 10 = 50%; minimum disks = 4.
+
+   </details>
+
+5. **Which of the following RAID levels allows data recovery if one disk fails?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 876]*  
+   (a) RAID 0  
+   (b) RAID 1  
+   (c) RAID 5  
+   (d) RAID 6
+
+   answer: b — RAID 1  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) RAID 1.** In RAID 1 every disk has a mirror copy, so when one disk fails the data is still complete on the other disk.
+
+   *Mirroring* means the controller writes every block to two disks at once. If disk 1 fails, disk 2 has exactly the same data, so nothing is lost and the system keeps working. After you put in a new disk, the data is simply copied back to it (this is called a *rebuild*).
+
+   ![RAID 1 showing identical blocks on two disks](images/microprocessor-and-computer-architecture-raid-1-mirroring.png)
+   *Figure: RAID 1 mirroring. Source: GeeksforGeeks.*
+
+   A note on the options: strictly speaking, RAID 5 and RAID 6 can *also* recover from one disk failure by using parity. The question expects RAID 1 because it is the classic level where recovery is a direct copy. Only RAID 0 cannot recover at all.
+
+   Why the other options are less suitable:
+   - **RAID 0**: striping only; one failed disk destroys all the data. This is definitely wrong.
+   - **RAID 5**: can rebuild one lost disk from parity, but the expected answer for "mirror copy recovery" is RAID 1.
+   - **RAID 6**: can rebuild up to two lost disks from double parity; again a parity method, not the intended answer.
+
+   **Remember for the exam**
+
+   | RAID level | How it works | Survives | Usable space (N disks) |
+   |---|---|---|---|
+   | RAID 0 | Block striping, no parity | 0 disk failures | 100% |
+   | RAID 1 | Mirroring (exact copy) | 1 disk of each pair | 50% |
+   | RAID 5 | Block striping + distributed parity | 1 disk | (N-1) disks |
+   | RAID 6 | Block striping + double distributed parity | 2 disks | (N-2) disks |
+   | RAID 10 | Mirror first, then stripe (1+0) | 1 disk per mirror pair | 50% |
+
+   </details>
+
+6. **Which of the following in the RAID configuration for achieving the highest-speed disk access at the cost I reliability?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 364], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 872], [Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 213]]*  
+   (a) RAID 0  
+   (b) RAID 1  
+   (c) RAID S  
+   (d) RAID 6
+
+   answer: a — RAID 0  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) RAID 0.** RAID 0 stripes data across all disks with no copy and no parity, so all disks read and write at the same time. It gives the highest speed, but if any one disk fails, all data is lost.
+
+   *Striping* means a file is cut into blocks, and block 1 goes to disk 1, block 2 to disk 2, and so on. Because every disk works in parallel, read and write speed grows with the number of disks. But there is no *redundancy* (spare copy), so reliability is actually lower than a single disk: the more disks you add, the higher the chance one of them fails.
+
+   ![RAID 0 showing data blocks striped across disks with no parity](images/microprocessor-and-computer-architecture-raid-0-striping.png)
+   *Figure: RAID 0 striping. Source: GeeksforGeeks.*
+
+   Why the other options are wrong:
+   - **RAID 1**: mirroring. It is reliable, but writes must go to both disks, and only half the space is usable.
+   - **RAID S** (probably a misprint of RAID 5): striping with parity; slower writes because parity must be calculated.
+   - **RAID 6**: double parity; the most reliable of these, but the slowest at writing.
+
+   **Remember for the exam**
+
+   | RAID level | How it works | Survives | Usable space (N disks) |
+   |---|---|---|---|
+   | RAID 0 | Block striping, no parity | 0 disk failures | 100% |
+   | RAID 1 | Mirroring (exact copy) | 1 disk of each pair | 50% |
+   | RAID 5 | Block striping + distributed parity | 1 disk | (N-1) disks |
+   | RAID 6 | Block striping + double distributed parity | 2 disks | (N-2) disks |
+   | RAID 10 | Mirror first, then stripe (1+0) | 1 disk per mirror pair | 50% |
+
+   - Fastest, no protection: **RAID 0**. Simplest protection: **RAID 1**. Best balance of space and protection: **RAID 5**.
+
+   </details>
+
+7. **Which of the following correctly describes RAID 5?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 365], [nipu bhai mcq 374], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 878], [Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 217]]*  
+   (a) Bit-level striping with a dedicated parity disk  
+   (b) Block-level striping with a dedicated parity disk  
+   (c) Block-level striping with distributed parity disks  
+   (d) Byte-level striping with a dedicated parity disk
+
+   answer: c — Block-level striping with distributed parity disks  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Block-level striping with distributed parity disks.** RAID 5 spreads data blocks across the disks and also spreads the parity blocks across all disks, instead of keeping them on one parity disk.
+
+   *Block-level striping* means data is split into blocks (for example 64 KB each), and the blocks go to different disks. *Parity* is an XOR of the data blocks in one stripe; it lets the array rebuild any one missing block. In RAID 5 the parity block of stripe 1 sits on one disk, the parity of stripe 2 on another disk, and so on. This avoids a "parity disk bottleneck" on writes.
+
+   ![RAID 5 with parity blocks placed on a different disk in each stripe](images/gk-raid-5-distributed-parity.png)
+   *Figure: RAID 5 distributed parity. Source: GeeksforGeeks.*
+
+   Why the other options are wrong:
+   - **(a) Bit-level striping with a dedicated parity disk**: closest to RAID 2 (bit-level with Hamming code disks).
+   - **(b) Block-level striping with a dedicated parity disk**: this is **RAID 4**.
+   - **(d) Byte-level striping with a dedicated parity disk**: this is **RAID 3**.
+
+   **Remember for the exam**
+
+   | Level | Striping unit | Parity |
+   |---|---|---|
+   | RAID 2 | Bit | Hamming code on dedicated disks |
+   | RAID 3 | Byte | One dedicated parity disk |
+   | RAID 4 | Block | One dedicated parity disk |
+   | RAID 5 | Block | Distributed (single) |
+   | RAID 6 | Block | Distributed (double), survives 2 failures |
+
+   - RAID 5 needs at least 3 disks; usable space = (N - 1) disks.
+
+   </details>
+
+8. **Which of the following RAID levels allows data recovery if one disk fails? [ নিচের কোন RAID level এ এক ডিস্ক ব্যর্থ হলে ডাটা পুনরুদ্ধার সম্ভব?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 214]]*  
+   (a) RAID 0  
+   (b) RAID 1  
+   (c) RAID 6  
+   (d) RAID 5
+
+   answer: d — RAID 5  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) RAID 5.** RAID 5 stores *parity* information spread over all disks. If one disk fails, its data is rebuilt from the remaining data and parity. This is the classic textbook answer for "recovery after one disk fails".
+
+   **How the recovery works:** *Parity* is an extra block calculated with XOR from the data blocks in the same row (stripe). For example, P = D1 ⊕ D2 ⊕ D3. If D2 is lost, it can be rebuilt as D2 = D1 ⊕ D3 ⊕ P. RAID 5 places the parity block on a different disk in each row, so no single disk becomes a bottleneck. It needs at least 3 disks and gives up one disk's worth of space for parity.
+
+   **About the other options:**
+
+   - **RAID 0:** striping only, no redundancy — one failed disk destroys all data. Clearly wrong.
+   - **RAID 1:** mirroring; it also survives one disk failure, because a full copy exists on the other disk.
+   - **RAID 6:** double parity; it survives one and even two disk failures.
+
+   So strictly, RAID 1, 5 and 6 all allow recovery after one disk failure. The question expects RAID 5 because it is the level known for parity-based single-disk recovery.
+
+   **Remember for the exam:**
+
+   | RAID | Survives | Key idea |
+   |---|---|---|
+   | 0 | 0 failures | striping, fastest, no redundancy |
+   | 1 | 1 (per mirror pair) | mirroring, 50% space |
+   | 5 | 1 failure | distributed parity, min 3 disks |
+   | 6 | 2 failures | double distributed parity, min 4 disks |
+   | 10 | 1 per mirror pair | mirror + stripe, min 4 disks |
+
+   </details>
+
+9. **Which RAID level creates a mirror of all disks for storing data?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 126 (ET: N/A)]*  
+   a) RAID Level 0  
+   b) RAID Level 1  
+   c) RAID Level 2  
+   d) RAID Level 3
+
+   answer: b — RAID Level 1  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) RAID Level 1.** RAID 1 is *mirroring*: every disk has an identical copy, so the array holds a mirror of all the data.
+
+   When the system writes a block, the RAID controller writes it to both disks of the mirror. Reads can come from either disk, which can make reads a little faster. If one disk fails, the other disk still has everything. The price is space: two 1 TB disks give only 1 TB of usable storage (50%).
+
+   ![RAID 1 showing two disks holding the same blocks](images/microprocessor-and-computer-architecture-raid-1-mirroring.png)
+   *Figure: RAID 1 mirroring. Source: GeeksforGeeks.*
+
+   Why the other options are wrong:
+   - **RAID Level 0**: striping only; no copy of the data.
+   - **RAID Level 2**: bit-level striping with Hamming-code error correction disks; not mirroring.
+   - **RAID Level 3**: byte-level striping with one dedicated parity disk; not mirroring.
+
+   **Remember for the exam**
+   - Mirroring → **RAID 1**; striping only → **RAID 0**; distributed parity → **RAID 5**; double parity → **RAID 6**; mirror + stripe → **RAID 10**.
+   - RAID 1 usable capacity = 50%; minimum 2 disks.
+   - *Duplexing* = mirroring where each disk also has its own controller, so even a controller failure is survived.
+
+   </details>
+
+10. **The fastest read/write time and most efficient data storage of any disk array type is:** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 114 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
+   a) RAID-0  
+   b) RAID-1  
+   c) RAID-2  
+   d) RAID-3
+
+   answer: a — RAID-0  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) RAID-0.** RAID 0 stripes data over all disks and keeps no extra copy or parity, so every disk works in parallel and 100% of the space holds user data.
+
+   *Striping* cuts data into blocks and sends them to different disks at the same time. With 4 disks, roughly four blocks can be read or written at once, so it is the fastest RAID level. Because no space is spent on mirrors or parity, it is also the most *storage-efficient*. The downside: there is no fault tolerance, and one failed disk loses everything.
+
+   ![RAID 0 showing blocks spread across disks without parity](images/microprocessor-and-computer-architecture-raid-0-striping.png)
+   *Figure: RAID 0 striping. Source: GeeksforGeeks.*
+
+   Why the other options are wrong:
+   - **RAID-1**: mirroring wastes half the space, and every write is done twice.
+   - **RAID-2**: bit-level striping, but several disks store Hamming error-correcting codes, so space efficiency is low.
+   - **RAID-3**: byte-level striping with one parity disk; that parity disk takes space and slows small writes.
+
+   **Remember for the exam**
+   - Storage efficiency: RAID 0 = 100%, RAID 1 = 50%, RAID 5 = (N-1)/N, RAID 6 = (N-2)/N, RAID 10 = 50%.
+   - RAID 0 is used where speed matters and data can be re-created, for example video editing scratch disks.
+   - RAID 0 is the only standard level with **no redundancy**, so some say it is "not really RAID".
+
+   </details>
+
+11. **How does RAID provide data protection?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
+   a) Using either data mirroring or parity  
+   b) Using either data mirroring or striping  
+   c) Using high quality disk drives  
+   d) Using dedicated data protection hardware
+
+   answer: a — Using either data mirroring or parity  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) Using either data mirroring or parity.** RAID protects data by storing *redundant* (extra) information: either a full copy of the data (mirroring) or a calculated parity value that can rebuild lost data.
+
+   There are two ways RAID adds redundancy:
+   - **Mirroring**: the same data is written to two disks (RAID 1, RAID 10). If one disk fails, the copy is used.
+   - **Parity**: the controller calculates an XOR value from the data blocks and stores it (RAID 3, 4, 5, 6). If one disk fails, its data is rebuilt from the other disks plus the parity. For example, if D1 = 1010 and D2 = 0110, parity P = D1 XOR D2 = 1100. If D1 is lost, D1 = D2 XOR P = 1010.
+
+   Why the other options are wrong:
+   - **b) Mirroring or striping**: striping (RAID 0) only spreads data for speed. It adds no protection at all.
+   - **c) High quality disk drives**: RAID was designed to get reliability from *ordinary, inexpensive* disks, not by buying special ones.
+   - **d) Dedicated data protection hardware**: a RAID controller can be hardware, but software RAID also exists; the protection comes from mirroring or parity, not from the hardware itself.
+
+   **Remember for the exam**
+   - Striping → speed; mirroring → copy; parity → rebuild by XOR.
+   - RAID 5 = single parity (1 failure); RAID 6 = double parity (2 failures).
+   - RAID is **not a backup**: deleting a file or a virus attack affects all copies at once.
+
+   </details>
+
+12. **What is the name of below RAID?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 150 (ET: DU)]*  
+   a) RAID 0+1  
+   b) RAID 1+0  
+   c) RAID 01  
+   d) RAID 10
+
+   answer: b — RAID 1+0  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) RAID 1+0.** The figure for this question is missing here, but the same exam question (repeated in this bank with its figure) shows two RAID 1 mirror pairs joined at the top by RAID 0 striping. A stripe of mirrors is RAID 1+0.
+
+   *RAID 1+0* is a "stripe of mirrors": first pairs of disks are mirrored (RAID 1, both disks of a pair hold the same blocks), and then data is striped (RAID 0, split into blocks) across the pairs. *RAID 0+1* is the opposite, a "mirror of stripes": two striped sets are built first, and then one whole set is mirrored onto the other.
+
+   ![RAID 1+0: two RAID 1 mirror pairs with RAID 0 striping on top, Disk 0 to Disk 3](images/microprocessor-and-computer-architecture-raid-10-stripe-of-mirrors.svg)
+   *Figure: RAID 1+0, the layout used in this exam question. Source: Wikimedia Commons.*
+
+   How to read the figure: Disk 0 and Disk 1 both hold A1, A3, A5, A7, so they are a mirror. Disk 2 and Disk 3 both hold A2, A4, A6, A8, another mirror. The blocks alternate between the two pairs, which is striping. Mirror at the bottom, stripe at the top = **1+0**.
+
+   Why the other options are wrong:
+   - **a) RAID 0+1** and **c) RAID 01**: these are the same thing, a mirror of two striped sets. In that figure, RAID 1 would be on top and RAID 0 below.
+   - **d) RAID 10**: this is just another name for RAID 1+0, so it describes the same array. The exam key uses the written form "RAID 1+0", which matches the figure's labels.
+
+   **Remember for the exam**
+   - Read nested RAID names from the **bottom level up**: 1+0 = mirror first, then stripe.
+   - RAID 10 survives one failure in each mirror pair; RAID 01 loses a whole stripe set when one disk fails, so RAID 10 is more fault tolerant and rebuilds faster.
+   - Both need at least 4 disks and give 50% usable space.
+
+   </details>
+
+13. **Why RAID is used in database storage?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 986]*  
+   a) Improve performance  
+   b) Reduce Cost  
+   c) Both a & b  
+   d) None
+
+   answer: c — Both a & b  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) Both a & b.** RAID improves performance by spreading reads and writes over many disks, and it was designed to cut cost by using many cheap disks instead of one large, expensive disk.
+
+   The original name of RAID was *Redundant Array of **Inexpensive** Disks* (from the 1988 Berkeley paper by Patterson, Gibson and Katz). The idea was that an array of small, low-cost disks could match or beat one big expensive disk. In a database server:
+   - **Performance**: *striping* lets several disks serve parts of a query at the same time, so throughput (data per second) goes up.
+   - **Cost**: ordinary disks plus a RAID controller are cheaper than one very large, very fast disk.
+   - **Reliability**: mirroring or parity lets the database keep running after a disk fails. (This is the third big reason, though it is not an option here.)
+
+   A small caution: redundancy uses some disk space (for example RAID 1 uses 50% for the mirror), so "lower cost" is true compared with one big disk, not compared with a plain array without protection.
+
+   Why the other options are wrong:
+   - **a)** and **b)** alone are each only half of the reason.
+   - **d) None** is wrong because RAID clearly helps with both.
+
+   **Remember for the exam**
+   - RAID today = *Redundant Array of **Independent** Disks*; originally *Inexpensive*.
+   - Three goals: performance (striping), reliability (mirroring/parity), lower cost (cheap disks).
+   - Databases often use **RAID 10** for busy transaction data (fast writes) and **RAID 5/6** for read-mostly data.
+
+   </details>
+
+14. **What is the name of the RAID shown below?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*
+   ```
+                       RAID 0
+             +----------+----------+
+          RAID 1                RAID 1
+        +----+----+          +----+----+
+      [A1]      [A1]       [A2]      [A2]
+      [A3]      [A3]       [A4]      [A4]
+      [A5]      [A5]       [A6]      [A6]
+      [A7]      [A7]       [A8]      [A8]
+     Disk 0    Disk 1     Disk 2    Disk 3
+   ```
+
+   (a) RAID 0+1  
+   (b) RAID 1+0  
+   (c) RAID 01  
+   (d) RAID 10
+
+   answer: b — RAID 1+0  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) RAID 1+0.** Each pair of disks holds the same blocks (a RAID 1 mirror), and data is striped across the two pairs (RAID 0). Mirror first, then stripe = RAID 1+0.
+
+   *RAID 1+0* is a "stripe of mirrors": first pairs of disks are mirrored (RAID 1, both disks of a pair hold the same blocks), and then data is striped (RAID 0, split into blocks) across the pairs. *RAID 0+1* is the opposite, a "mirror of stripes": two striped sets are built first, and then one whole set is mirrored onto the other.
+
+   Reading the figure step by step:
+   - Disk 0 and Disk 1 both hold A1, A3, A5, A7 → they are a **mirror pair** (RAID 1).
+   - Disk 2 and Disk 3 both hold A2, A4, A6, A8 → a second mirror pair.
+   - Blocks alternate between the pairs (A1 on pair 1, A2 on pair 2, A3 on pair 1 ...) → **striping** (RAID 0) on top.
+
+   ![RAID 1+0 with two mirrored pairs striped together, the same layout as the question](images/microprocessor-and-computer-architecture-raid-10-stripe-of-mirrors.svg)
+   *Figure: RAID 1+0. Source: Wikimedia Commons.*
+
+   Why the other options are wrong:
+   - **(a) RAID 0+1** and **(c) RAID 01**: a mirror of stripes; there RAID 1 would be at the top of the figure and RAID 0 below it.
+   - **(d) RAID 10**: another name for the same array as RAID 1+0. The key chooses (b) because it matches the "RAID 1 below, RAID 0 above" labels of the figure.
+
+   **Remember for the exam**
+   - Name nested RAID from the bottom level to the top: **1+0** = mirrors, then a stripe.
+   - RAID 10 survives one disk failure in each mirror pair; RAID 01 is weaker, because one failed disk takes its whole stripe set offline.
+   - Both need at least 4 disks and give 50% usable capacity.
 
    </details>
 
@@ -5753,9 +5543,9 @@
 
    </details>
 
-## Parallel Processing & Pipelining (2)
+## Parallel Processing & Pipelining (1)
 
-1. **Which of the following is a computer architecture where multiple instruction stages execute in parallel by slightly offsetting the execution of different instructions?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 877]*  
+1. **Which of the following is a computer architecture where multiple instruction stages execute in parallel by slightly offsetting the execution of different instructions?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 877], [Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 215]]*  
    (a) Multicore  
    (b) Pipeline  
    (c) RISC  
@@ -5789,46 +5579,5 @@
    - Hazards that stall a pipeline: structural (resource clash), data (an instruction needs a result not ready yet), control (branches).
    - Fixes: forwarding/bypassing for data hazards, branch prediction for control hazards, inserting stalls ("bubbles").
    - Superscalar = several pipelines, so more than one instruction can be issued per cycle.
-
-   </details>
-
-2. **Which of the following is a computer architecture where multiple instructions execute in parallel by slightly offsetting the execution of different instructions? [ নিচের কোন কম্পিউটার আর্কিটেকচারে একাধিক instruction parallelভাবে execute হয়, কিন্তু execution কিছুটা offset (অল্প সময়ের ব্যবধান) দিয়ে হয়?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 215]]*  
-   (a) RISC  
-   (b) Pipeline  
-   (c) VLIW  
-   (d) Von Neumann Architecture
-
-   answer: b — Pipeline  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Pipeline.** *Pipelining* splits instruction execution into stages and starts a new instruction every clock cycle, so several instructions run at the same time, each one stage behind (offset from) the previous one.
-
-   **How it works:** Think of a laundry: while one load is drying, the next is washing. In a classic 5-stage RISC pipeline, each instruction goes through:
-
-   - IF — Instruction Fetch
-   - ID — Instruction Decode
-   - EX — Execute
-   - MEM — Memory access
-   - WB — Write Back
-
-   While instruction 1 is in EX, instruction 2 is in ID and instruction 3 is in IF. Once the pipeline is full, ideally one instruction finishes every clock cycle.
-
-   ![Five-stage pipeline diagram: five instructions shown in rows, each starting one clock cycle later than the one above, moving through IF, ID, EX, MEM and WB](images/microprocessor-and-computer-architecture-five-stage-pipeline.png)
-   *Figure: Five instructions overlapping in a 5-stage pipeline. Source: Wikimedia Commons.*
-
-   **Why the other options are wrong:**
-
-   - **RISC:** a design style with a small set of simple instructions. RISC CPUs usually use pipelining, but RISC itself is not the overlapping technique.
-   - **VLIW** (Very Long Instruction Word): the compiler packs several operations into one long instruction that run *at the same time*, not offset.
-   - **Von Neumann architecture:** one shared memory for program and data; instructions run one after another.
-
-   **Remember for the exam:**
-
-   - Time for $n$ instructions on a $k$-stage pipeline: $(k + n - 1)$ cycles.
-   - Speedup $= \dfrac{nk}{k + n - 1}$, which approaches $k$ when $n$ is large.
-   - Pipeline hazards: structural, data and control (branch) hazards; they cause stalls (bubbles).
-   - Superscalar = several pipelines working in parallel.
 
    </details>

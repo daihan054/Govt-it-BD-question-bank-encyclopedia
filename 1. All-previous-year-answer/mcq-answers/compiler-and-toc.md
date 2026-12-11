@@ -1,14 +1,14 @@
 <!-- TOC START -->
-**Table of Contents** — 2 subtopics · 19 questions
+**Table of Contents** — 2 subtopics · 16 questions
 
-- [Automata & Formal Languages (16)](#automata--formal-languages-16)
+- [Automata & Formal Languages (13)](#automata--formal-languages-13)
 - [Compiler Design (3)](#compiler-design-3)
 
 <!-- TOC END -->
 
 ---
 
-## Automata & Formal Languages (16)
+## Automata & Formal Languages (13)
 
 1. **Which one is an example of non-turing machine type of language?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Python  
@@ -98,7 +98,7 @@
 
    </details>
 
-3. **Number of steps required to get 'aab' from A→ aA|a|b—** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)]*  
+3. **How many derivation steps are required to get 'aab' from the grammar A → aA | a | b?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 894]*  
    (a) 4  
    (b) 3  
    (c) 2  
@@ -136,18 +136,18 @@
 
    </details>
 
-4. **Which of the operation is eligible in Push Down Automate?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)]*  
+4. **Which of the following operations is eligible in a Push Down Automaton?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 908]*  
    (a) Delete  
-   (b) Pushod  
+   (b) Push  
    (c) Insert  
    (d) None of these
 
-   answer: b — Pushod  
+   answer: b — Push  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (b) Pushod — a misprint of "Push".** A pushdown automaton stores symbols on a stack, and the only stack operations are **push** and **pop**.
+   **Correct answer: (b) Push.** A pushdown automaton stores symbols on a stack, and the only stack operations are **push** and **pop**.
 
    A **Pushdown Automaton (PDA)** is a finite automaton plus a **stack**. A stack is a Last-In-First-Out (LIFO) memory: you can only work at its top. So a PDA has just two stack operations:
 
@@ -175,7 +175,7 @@
 
    </details>
 
-5. **Complement of a regular set is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893]*  
+5. **Complement of a regular set is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 893], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 500]]*  
    (a) CFG  
    (b) regular  
    (c) CSG  
@@ -217,7 +217,7 @@
 
    </details>
 
-6. **How many derivation steps are required to get 'aab' from the grammar A → aA | a | b?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 894]*  
+6. **Number of steps required to get 'aab' from A→ aA|a|b—** *[Combined Bank Officer (IT) 04.10.2024 compact it 12 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 500]]*  
    (a) 4  
    (b) 3  
    (c) 2  
@@ -255,18 +255,18 @@
 
    </details>
 
-7. **Which of the following operations is eligible in a Push Down Automaton?** *[Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 908]*  
+7. **Which of the operation is eligible in Push Down Automate?** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 510]]*  
    (a) Delete  
-   (b) Push  
+   (b) Pushod  
    (c) Insert  
    (d) None of these
 
-   answer: b — Push  
+   answer: b — Pushod  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (b) Push.** A pushdown automaton stores symbols on a stack, and the only stack operations are **push** and **pop**.
+   **Correct answer: (b) Pushod — a misprint of "Push".** A pushdown automaton stores symbols on a stack, and the only stack operations are **push** and **pop**.
 
    A **Pushdown Automaton (PDA)** is a finite automaton plus a **stack**. A stack is a Last-In-First-Out (LIFO) memory: you can only work at its top. So a PDA has just two stack operations:
 
@@ -294,123 +294,7 @@
 
    </details>
 
-8. **Complement of a regular set is—[ একটি Regular Set-এর Complement কী? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 500]]*  
-   (a) CFG  
-   (b) Regular  
-   (c) CSG  
-   (d) None of these
-
-   answer: b — Regular  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Regular.** Regular languages are *closed under complement*: if L is regular, then its complement (all strings over the alphabet that are not in L) is also regular.
-
-   A *regular set* (regular language) is any language that a *DFA* (deterministic finite automaton) can accept. To build a DFA for the complement:
-   - Take the DFA of L and make sure it is complete (every state has a move on every symbol).
-   - Swap the states: every accepting state becomes non-accepting, and every non-accepting state becomes accepting.
-
-   The new machine accepts exactly the strings the old one rejected. It is still a DFA, so the complement is still regular.
-
-   Why the others are wrong:
-   - **(a) CFG:** every regular language is also context-free, but "regular" is the exact and tightest answer; besides, context-free languages themselves are *not* closed under complement.
-   - **(c) CSG:** context-sensitive is an even larger class; again true but not the precise answer.
-   - **(d) None of these:** wrong, because (b) is correct.
-
-   **Remember for the exam**
-
-   | Operation | Regular | Context-free (CFL) |
-   |---|---|---|
-   | Union | Closed | Closed |
-   | Concatenation | Closed | Closed |
-   | Kleene star | Closed | Closed |
-   | Intersection | Closed | Not closed |
-   | Complement | Closed | Not closed |
-   | Intersection with a regular set | Closed | Closed |
-
-   - Recursive languages are closed under complement; recursively enumerable languages are not.
-
-   </details>
-
-9. **Which of the operation is illegible in Push Down Automate?[ পুশ ডাউন অটোমেটা (Push Down Automata) এর ক্ষেত্রে কোন অপারেশনটি বৈধ (Legible)? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 510]]*  
-   (a) Delete  
-   (b) Push  
-   (c) Insert  
-   (d) None of these
-
-   answer: b — Push  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Push.** A pushdown automaton (PDA) can only work on the top of its stack, and its legal stack operations are push and pop; of the options only Push is one of them.
-
-   A *pushdown automaton* is a finite automaton plus a *stack* (last-in, first-out memory). On each move it reads an input symbol (or nothing, ε), looks at the top of the stack, changes state, and then may:
-   - **push** a symbol on top of the stack,
-   - **pop** the top symbol,
-   - do both (replace the top), or do nothing.
-
-   It can never reach below the top, so it cannot insert or delete an element at an arbitrary position.
-
-   Why the others are wrong:
-   - **(a) Delete** and **(c) Insert:** these mean changing an element anywhere in the memory. A PDA has no such operation; it can only remove from the top (pop) and add on the top (push).
-   - **(d) None of these:** wrong, because Push is a valid operation.
-
-   The question text says "illegible" (an exam misprint); the Bengali version and the options show it means "eligible", i.e. which operation is allowed.
-
-   **Remember for the exam**
-   - PDA = finite automaton + one stack; it accepts exactly the **context-free languages**.
-   - Example: $a^n b^n$ needs a PDA (push for every a, pop for every b); a finite automaton cannot do it.
-   - Non-deterministic PDA is more powerful than deterministic PDA (e.g. even-length palindromes $ww^R$ need an NPDA).
-   - PDA with two stacks = Turing machine in power.
-   - A PDA accepts by final state or by empty stack; both give the same class of languages.
-
-   </details>
-
-10. **Number of steps required to reach ‘aab’ from A \\to aA \\mid a \\mid b—[ A \\to aA \\mid a \\mid b থেকে ‘aab’ পেতে কয়টি ধাপ লাগে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 500]]*  
-   (a) 4  
-   (b) 3  
-   (c) 2  
-   (d) 1
-
-   answer: b — 3  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 3.** The derivation is A ⇒ aA ⇒ aaA ⇒ aab, which uses the grammar's rules exactly three times.
-
-   A **grammar** gives rules (called *productions*) for building strings. Here the rules are:
-
-   - A → aA (write an `a` and keep the variable A)
-   - A → a (write a final `a`)
-   - A → b (write a final `b`)
-
-   A **derivation step** means applying one rule once, written with ⇒. We want the string `aab`: two `a`s followed by a `b`.
-
-   - Step 1: A ⇒ aA (use A → aA)
-   - Step 2: aA ⇒ aaA (use A → aA again)
-   - Step 3: aaA ⇒ aab (use A → b)
-
-   There is no way to do it in fewer steps, because each step adds exactly one terminal symbol and `aab` has three symbols.
-
-   Why the other options are wrong:
-
-   - **(a) 4** – one step too many; no extra rule is needed.
-   - **(c) 2** – two steps produce only two symbols (e.g. `ab` or `aa`).
-   - **(d) 1** – one step gives only `aA`, `a` or `b`.
-
-   **Remember for the exam**
-
-   - This grammar is **right-linear (regular)**: every rule is A → xB or A → x. It generates `a*a | a*b`, i.e. strings of a's ending in a or b.
-   - For such grammars, the number of derivation steps = length of the string.
-   - **Terminals** are lowercase symbols that appear in the final string; **variables (non-terminals)** are uppercase and get replaced.
-   - Leftmost derivation replaces the leftmost variable first; here there is only one variable, so leftmost and rightmost are the same.
-
-   </details>
-
-11. **Which of the following is the regular expression to represent all the binary strings with odd number of 1's?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 945]*  
+8. **Which of the following is the regular expression to represent all the binary strings with odd number of 1's?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 88 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 945]*  
    a. 0*(10*1)*11  
    b. 0*(10*1)*10*  
    c. (0*10*1)*0*10*  
@@ -446,7 +330,7 @@
 
    </details>
 
-12. **Which of the following regular expressions represents the set of all the binary strings with an odd number of 1's?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
+9. **Which of the following regular expressions represents the set of all the binary strings with an odd number of 1's?** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 77 (ET: N/A)]*  
    a. 0*+(10*1) *10*  
    b. (0*+(10*1) *)10*n  
    c. 0*+10*1*10*  
@@ -487,7 +371,7 @@
 
    </details>
 
-13. **Which one of the following regular expressions represents the set of all binary strings with an odd number of 1's?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 185 (ET: N/A)]*  
+10. **Which one of the following regular expressions represents the set of all binary strings with an odd number of 1's?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 185 (ET: N/A)]*  
    a) ((0+1)*1(0+1)*1)*10*  
    b) (0*10*10*)*0*1  
    c) 1*+(1*01*0)*1*  
@@ -522,7 +406,7 @@
 
    </details>
 
-14. **Which one of the following regular expressions represents the set of all binary strings with an even number of 0's?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 994]*  
+11. **Which one of the following regular expressions represents the set of all binary strings with an even number of 0's?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 994]*  
    (a) ((0+1)*1(0+1)*1)*10*  
    (b) (0*10*10*)*0*1  
    (c) 1*+(1*01*0)*1*  
@@ -557,7 +441,7 @@
 
    </details>
 
-15. **Pushdown Automata (PDA) is equivalent in power to:** *[49th Special BCS nipu bhai mcq 688], [49th Special BCS (Computer Science) nipu bhai mcq 840]*  
+12. **Pushdown Automata (PDA) is equivalent in power to:** *[49th Special BCS nipu bhai mcq 688], [49th Special BCS (Computer Science) nipu bhai mcq 840]*  
    (a) Regular expressions  
    (b) Context-free grammars  
    (c) Context-sensitive grammars  
@@ -597,7 +481,7 @@
 
    </details>
 
-16. **Which one is true for a DFA?** *[49th Special BCS (Computer Science) nipu bhai mcq 838]*  
+13. **Which one is true for a DFA?** *[49th Special BCS (Computer Science) nipu bhai mcq 838]*  
    (a) DFA can have ε-transitions  
    (b) DFA accepts all context-free languages  
    (c) DFA accepts regular languages  

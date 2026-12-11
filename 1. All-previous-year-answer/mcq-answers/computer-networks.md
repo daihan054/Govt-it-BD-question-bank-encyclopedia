@@ -1,5 +1,5 @@
 <!-- TOC START -->
-**Table of Contents** — 13 subtopics · 469 questions
+**Table of Contents** — 13 subtopics · 466 questions
 
 - [Application Layer Protocols (97)](#application-layer-protocols-97)
 - [Networking Fundamentals & Terminology (80)](#networking-fundamentals--terminology-80)
@@ -8,13 +8,13 @@
 - [Network Devices & Configuration (57)](#network-devices--configuration-57)
 - [Subnetting & IP Addressing (55)](#subnetting--ip-addressing-55)
 - [OSI & TCP-IP Model (31)](#osi--tcp-ip-model-31)
-- [Wireless & Mobile Communication (29)](#wireless--mobile-communication-29)
+- [Wireless & Mobile Communication (28)](#wireless--mobile-communication-28)
 - [Multiplexing & Data Rate (27)](#multiplexing--data-rate-27)
 - [Physical Layer & Transmission Media (25)](#physical-layer--transmission-media-25)
-- [IPv6 Addressing (20)](#ipv6-addressing-20)
+- [IPv6 Addressing (19)](#ipv6-addressing-19)
 - [Data Transmission & Modes (19)](#data-transmission--modes-19)
 - [Routing Protocols (19)](#routing-protocols-19)
-- [Error Detection & Correction (6)](#error-detection--correction-6)
+- [Error Detection & Correction (5)](#error-detection--correction-5)
 - [Switching Techniques (4)](#switching-techniques-4)
 
 <!-- TOC END -->
@@ -10631,7 +10631,7 @@
 
    </details>
 
-## Wireless & Mobile Communication (29)
+## Wireless & Mobile Communication (28)
 
 1. **____ is the modulation technique used in the GSM system.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 856]*  
    (a) MSK  
@@ -10768,7 +10768,7 @@
 
    </details>
 
-5. **Bluetooth is a type of radio wave information transmission system that is good for about-** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 908]*  
+5. **Bluetooth is a type of radio wave information transmission system that is good for about-** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 908], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
    (a) 30 feet  
    (b) 30 yards  
    (c) 30 miles  
@@ -10796,40 +10796,7 @@
 
    </details>
 
-6. **Bluetooth is a type of radio wave information transmission system that is good for about—[ ব্লুটুথ হলো রেডিও ওয়েভ ভিত্তিক তথ্য আদান-প্রদান ব্যবস্থা যা সাধারণত কত দূর পর্যন্ত কাজ করে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
-   (a) 30 feet  
-   (b) 30 yards  
-   (c) 30 miles  
-   (d) 300 miles
-
-   answer: a — 30 feet  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) 30 feet.** Common Bluetooth devices (Class 2) reach about 10 metres, which is roughly 30–33 feet.
-
-   *Bluetooth* is a short-range wireless technology that sends data by radio waves in the 2.4 GHz band. It is used to connect phones, headsets, keyboards and similar devices that are close to each other. Its range depends on the device's *power class*. Most phones and headsets are Class 2, with a power of about 2.5 mW and a typical range of up to 10 m (about 33 ft). That is why textbooks say Bluetooth is "good for about 30 feet".
-
-   Why the other options are wrong:
-
-   - **(b) 30 yards** — about 27 m, which is only reached by stronger Class 1 devices, not the typical case.
-   - **(c) 30 miles** and **(d) 300 miles** — far beyond any personal-area radio; that is the range of cellular or long-distance radio systems.
-
-   **Remember for the exam**
-
-   | Item | Fact |
-   |---|---|
-   | Frequency band | 2.4 GHz ISM band |
-   | Network type | PAN (Personal Area Network); a Bluetooth network is a *piconet* |
-   | Piconet size | 1 master + up to 7 active slaves |
-   | Class 1 / 2 / 3 range | about 100 m / 10 m / 1 m |
-   | Standard | IEEE 802.15.1 |
-   | Wi-Fi standard | IEEE 802.11 (longer range than Bluetooth) |
-
-   </details>
-
-7. **LTE এর পূর্ণ নাম কি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
+6. **LTE এর পূর্ণ নাম কি?** *[BTRC Assistant Director (Technical) 2022 compact it 64 (ET: MIST)]*  
    উত্তর: Long Term Evolution
 
    <details>
@@ -10856,7 +10823,7 @@
 
    </details>
 
-8. **নিচের networking technology গুলোর মধ্যে কোনটি সাধারণত সবচেয়ে কম দূরত্বে (বা সবচেয়ে কাছাকাছি) তথ্য প্রেরণের জন্য ব্যবহৃত হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 61 (ET: BUET)]*  
+7. **নিচের networking technology গুলোর মধ্যে কোনটি সাধারণত সবচেয়ে কম দূরত্বে (বা সবচেয়ে কাছাকাছি) তথ্য প্রেরণের জন্য ব্যবহৃত হয়?** *[BTCL Junior Assistant Manager (JAM) 2022 compact it 61 (ET: BUET)]*  
    a) Wimax  
    b) GSM  
    c) WiFi  
@@ -10891,7 +10858,7 @@
 
    </details>
 
-9. **VSAT বলতে বুঝায়?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+8. **VSAT বলতে বুঝায়?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    (ক) Virtual Small Aperture Satellite  
    (খ) Very Small Aperture Terminal  
    (গ) Very Small Application Terminal  
@@ -10920,7 +10887,7 @@
 
    </details>
 
-10. **An Access point operates in which layer of OSI model?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 938]*  
+9. **An Access point operates in which layer of OSI model?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 938]*  
    (a) Data link Layer  
    (b) Presentation layer  
    (c) Physical layer  
@@ -10954,7 +10921,7 @@
 
    </details>
 
-11. **Which one of the following is false with respect to 4G and 5G cellular network?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 923]*  
+10. **Which one of the following is false with respect to 4G and 5G cellular network?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 923]*  
    (a) 5G supports faster bandwidth compared to 4G.  
    (b) Latency in 4G networks is much higher than 5G network.  
    (c) 4G uses a narrow slice of the available spectrum from 600 MHz to 2.5 GHz  
@@ -10990,7 +10957,7 @@
 
    </details>
 
-12. **What is the maximum data rate in IEEE 802.11n?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 934]*  
+11. **What is the maximum data rate in IEEE 802.11n?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 934]*  
    (a) 300 Mbps  
    (b) 600 Mbps  
    (c) 1 Gbps  
@@ -11023,7 +10990,7 @@
 
    </details>
 
-13. **বিশ্ব টেলিকমিউনিকেশন দিবস কবে পালিত হয়?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+12. **বিশ্ব টেলিকমিউনিকেশন দিবস কবে পালিত হয়?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. 7 May  
    B. 14 May  
    C. 17 May  
@@ -11049,7 +11016,7 @@
 
    </details>
 
-14. **GPRS এর পূর্ণরূপ কি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+13. **GPRS এর পূর্ণরূপ কি?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) General Packet Ratio Server  
    b) General Purpose Reduction Service  
    c) General Packet Radio Service  
@@ -11079,7 +11046,7 @@
 
    </details>
 
-15. **কোনটা ওয়্যারলেস নেটওয়ার্ক হটস্পট?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+14. **কোনটা ওয়্যারলেস নেটওয়ার্ক হটস্পট?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) Wi-Fi Hotspot  
    b) Ethernet Hotspot  
    c) Fiber Hotspot  
@@ -11107,7 +11074,7 @@
 
    </details>
 
-16. **Bluetooth কোন ধরনের device?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+15. **Bluetooth কোন ধরনের device?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) WAN  
    b) PAN  
    c) LAN  
@@ -11141,7 +11108,7 @@
 
    </details>
 
-17. **Wi-fi কোন ধরনের নেটওয়ার্ক?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+16. **Wi-fi কোন ধরনের নেটওয়ার্ক?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) Wifi LAN  
    b) Wireless PAN  
    c) Wifi MAN  
@@ -11175,7 +11142,7 @@
 
    </details>
 
-18. **Wi-Fi for?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+17. **Wi-Fi for?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Wireless MAN  
    b) Wireless PAN  
    c) Wireless LAN  
@@ -11203,7 +11170,7 @@
 
    </details>
 
-19. **Group sms is ________** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+18. **Group sms is ________** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Unicast  
    b) Multicast  
    c) Telecast  
@@ -11243,7 +11210,7 @@
 
    </details>
 
-20. **Which of the following modulation is used in data communication?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+19. **Which of the following modulation is used in data communication?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Pulse Modulation  
    b) Amplitude Modulation  
    c) Phase Modulation  
@@ -11279,7 +11246,7 @@
 
    </details>
 
-21. **When an ongoing call or data session can communicate with two base stations at the same time, the phenomenon is known as-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 149 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
+20. **When an ongoing call or data session can communicate with two base stations at the same time, the phenomenon is known as-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 149 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
    a) Soft Roaming  
    b) Hard Roaming  
    c) Soft Handoff  
@@ -11317,7 +11284,7 @@
 
    </details>
 
-22. **What is the current popular technology for Maintaining smooth Wi-Fi performance and throughput for gaming, video streaming, and smart home devices?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
+21. **What is the current popular technology for Maintaining smooth Wi-Fi performance and throughput for gaming, video streaming, and smart home devices?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
    a) Wi-Fi Star Network Systems  
    b) Wi-Fi Bus Network Systems  
    c) Wi-Fi Mesh Network Systems  
@@ -11344,7 +11311,7 @@
 
    </details>
 
-23. **Which one is TRUE for RFID?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 158 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 998]*  
+22. **Which one is TRUE for RFID?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 158 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 998]*  
    A) Uses electromagnetic signal  
    B) Uses laser beam  
    C) Uses optical signal  
@@ -11375,7 +11342,7 @@
 
    </details>
 
-24. **LTE means -** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
+23. **LTE means -** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
    (a) Long Term Evaluation  
    (b) Long Time Evaluation  
    (c) Long Term Evolution  
@@ -11403,7 +11370,7 @@
 
    </details>
 
-25. **What is hotspot?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
+24. **What is hotspot?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
    A) Special Security System  
    B) Cable connected internet system  
    C) Wireless internet system  
@@ -11431,7 +11398,7 @@
 
    </details>
 
-26. **A frequency range 1\text{ GHz to }30\text{ GHz} is referred to as ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+25. **A frequency range 1\text{ GHz to }30\text{ GHz} is referred to as ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
    a. Medium wave  
    b. Micro wave  
    c. Long wave  
@@ -11463,7 +11430,7 @@
 
    </details>
 
-27. **Which of the following wireless networks is configured without an access point?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
+26. **Which of the following wireless networks is configured without an access point?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
    a. Ad-hoc  
    b. Multiport repeating  
    c. Local  
@@ -11499,7 +11466,7 @@
 
    </details>
 
-28. **A small office home office (SOHO) wireless user reports their new laptop is 802.11h and 802.11g capable but with not wirelessly connect faster than 11mbps. Which of the following is the cause of the problem?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
+27. **A small office home office (SOHO) wireless user reports their new laptop is 802.11h and 802.11g capable but with not wirelessly connect faster than 11mbps. Which of the following is the cause of the problem?** *[Pubali Bank Limited Officer (IT) 2012 compact it 268 (ET: N/A)]*  
    a. The laptop wireless card is running on a different frequency  
    b. The wireless router needs a firmware update  
    c. The wireless router is 802.11b only  
@@ -11533,7 +11500,7 @@
 
    </details>
 
-29. **What medium is used to communicate by mobile phones?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
+28. **What medium is used to communicate by mobile phones?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 271 (ET: N/A)]*  
    a. Optical device  
    b. Laser device  
    c. LED source  
@@ -13522,7 +13489,7 @@
 
    </details>
 
-## IPv6 Addressing (20)
+## IPv6 Addressing (19)
 
 1. **Which IPv6 address type is equivalent to the IPv4 private addresses defined in RFC 1918?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
    (a) Global Unicast (2000::/3)  
@@ -13668,7 +13635,7 @@
 
    </details>
 
-5. **IPv6 does not support which of the following addressing modes?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)]*  
+5. **IPv6 does not support which of the following addressing modes?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 21 (ET: BIBM)], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
    (A) unicast addressing  
    (B) multicast addressing  
    (C) broadcast addressing  
@@ -13706,48 +13673,7 @@
 
    </details>
 
-6. **IPv6 does not support which of the following addressing mode? [ IPv6 নিচের কোন অ্যাড্রেসিং মোড সমর্থন করে না? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
-   (A) unicast addressing  
-   (B) multicast addressing  
-   (C) broadcast addressing  
-   (D) anycast addressing
-
-   answer: C — broadcast addressing  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (C) broadcast addressing.** IPv6 has no broadcast addresses. The job that broadcast did in IPv4 is done in IPv6 by **multicast**, for example to the all-nodes group `ff02::1`.
-
-   **Broadcast** means sending one packet to *every* host on a network. In IPv4 this is used by ARP, DHCP and others, but it disturbs every machine, even those that do not care. IPv6 removed it to cut this needless traffic. Instead, it sends to a **multicast group**, and only the hosts that joined that group process the packet. For example, IPv6 replaces ARP with *Neighbor Discovery*, which uses multicast.
-
-   IPv6 supports three address types:
-
-   - **Unicast** — one to one: a packet goes to a single interface.
-   - **Multicast** — one to many: a packet goes to every member of a group (addresses start with `ff`).
-   - **Anycast** — one to nearest: the same address is given to several interfaces, and the packet goes to the nearest one (by routing distance).
-
-   **Why the other options are wrong**
-
-   - (A) unicast — supported; it is the most common type.
-   - (B) multicast — supported and used heavily (it replaces broadcast).
-   - (D) anycast — supported; it is formally part of IPv6.
-
-   **Remember for the exam**
-
-   | Point | IPv4 | IPv6 |
-   |---|---|---|
-   | Address size | 32 bits | 128 bits |
-   | Written as | dotted decimal | 8 groups of hex, colon-separated |
-   | Broadcast | yes | **no** |
-   | Header | 20–60 bytes, has checksum | fixed 40 bytes, no checksum |
-   | Address resolution | ARP | Neighbor Discovery (ICMPv6) |
-   | Loopback | 127.0.0.1 | `::1` |
-   | Fragmentation | routers and sender | sender only |
-
-   </details>
-
-7. **IPv6 is how many bits?** *[BCC Assistant Programmer 11.11.2023 compact it 35 (ET: N/A)]*  
+6. **IPv6 is how many bits?** *[BCC Assistant Programmer 11.11.2023 compact it 35 (ET: N/A)]*  
    **Ans:** 128 bit
 
    <details>
@@ -13769,7 +13695,7 @@
 
    </details>
 
-8. **IPv6 is how many bits?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
+7. **IPv6 is how many bits?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -13790,7 +13716,7 @@
 
    </details>
 
-9. **The IPv4 is encapsulated to IPv6 which is known as ______.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
+8. **The IPv4 is encapsulated to IPv6 which is known as ______.** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*  
    (a) Tunneling  
    (b) hashing  
    (c) NAT  
@@ -13827,7 +13753,7 @@
 
    </details>
 
-10. **How many bits of IPv6 address?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
+9. **How many bits of IPv6 address?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
    (a) 128  
    (b) 32  
    (c) 12  
@@ -13860,7 +13786,7 @@
 
    </details>
 
-11. **How long is an IPv6 address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)]*  
+10. **How long is an IPv6 address?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)]*  
    (ক) 32 bits  
    (খ) 128 bits  
    (গ) 64 bits  
@@ -13893,7 +13819,7 @@
 
    </details>
 
-12. **How many bits in IPv6?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)]*  
+11. **How many bits in IPv6?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)]*  
    a) 32  
    b) 64  
    c)128  
@@ -13926,7 +13852,7 @@
 
    </details>
 
-13. **An IPv6 basic header is fixed as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
+12. **An IPv6 basic header is fixed as-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 105 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
    (a) 32 bytes long  
    (b) 40 bytes long  
    (c) 64 bits long  
@@ -13962,7 +13888,7 @@
 
    </details>
 
-14. **How many bit addresses of IPv6 version?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)]*  
+13. **How many bit addresses of IPv6 version?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)]*  
    A) 24  
    B) 32  
    C) 64  
@@ -14000,7 +13926,7 @@
 
    </details>
 
-15. **একটি IPv6 address এর দৈর্ঘ্য কত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
+14. **একটি IPv6 address এর দৈর্ঘ্য কত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    A) 32 bits  
    B) 128 bits  
    C) 64 bits  
@@ -14036,7 +13962,7 @@
 
    </details>
 
-16. **How many bits are in an IPv6 address?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
+15. **How many bits are in an IPv6 address?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
    (a) 24  
    (b) 32  
    (c) 64  
@@ -14072,7 +13998,7 @@
 
    </details>
 
-17. **How many bits are there in an IPv6 address?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
+16. **How many bits are there in an IPv6 address?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
    (a) 32  
    (b) 64  
    (c) 128  
@@ -14108,7 +14034,7 @@
 
    </details>
 
-18. **How long is an IPv6 address?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
+17. **How long is an IPv6 address?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
    (a) 32-bits  
    (b) 128-byts  
    (c) 64-bits  
@@ -14144,7 +14070,7 @@
 
    </details>
 
-19. **What is not the advantage of IPv6 over IPv4?** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009]*  
+18. **What is not the advantage of IPv6 over IPv4?** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1009]*  
    A) longer address  
    B) Classification of traffic  
    C) More real IP addresses  
@@ -14176,7 +14102,7 @@
 
    </details>
 
-20. **Which of the following is the number of bits used for IPv6?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
+19. **Which of the following is the number of bits used for IPv6?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
    a. 128  
    b. 32  
    c. 64  
@@ -15536,47 +15462,9 @@
 
    </details>
 
-## Error Detection & Correction (6)
+## Error Detection & Correction (5)
 
-1. **Which of the following is an error-detection method where, on the sender side, the data is sent together with the remainder of the data-bit sequence divided by a specific generator polynomial, while on the receiver side, error detection is performed by checking if the received sequence is divisible by the same polynomial?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 872]*  
-   (a) CRC  
-   (b) Hamming code  
-   (c) Horizontal parity check  
-   (d) Vertical parity check
-
-   answer: a — CRC  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (a) CRC.** CRC (Cyclic Redundancy Check) is the method that divides the data by a fixed *generator polynomial*, sends the remainder with the data, and lets the receiver check whether the received bits divide exactly by the same polynomial.
-
-   A **generator polynomial** is just a fixed bit pattern that both sides agree on, such as $x^3 + 1$ = `1001`. CRC works like this:
-
-   - **Sender:** if the generator has n bits, append n − 1 zeros to the data. Divide using *modulo-2 division* (division where subtraction is replaced by XOR). The n − 1 bit remainder is the **CRC**. Replace the zeros with this remainder and send.
-   - **Receiver:** divide the whole received bit string by the same generator. Remainder 0 means no error was detected. A non-zero remainder means the data was damaged.
-
-   ![CRC example: data 1010000 with generator 1001; the sender divides and gets remainder 011, the receiver divides 1010000011 and gets remainder 0000](images/computer-networks-crc-sender-receiver-division.webp)
-   *Figure: CRC division at the sender and the receiver. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong:**
-   - **(b) Hamming code:** places parity bits at positions 1, 2, 4, 8, ... and can *correct* a single-bit error; it uses no polynomial division.
-   - **(c) Horizontal parity check:** adds one parity bit per row (data unit); no division.
-   - **(d) Vertical parity check:** adds parity bits per column; no division.
-
-   **Remember for the exam:**
-
-   | Method | Idea | Strength |
-   |---|---|---|
-   | Simple parity (VRC) | 1 extra bit makes the count of 1s even/odd | Detects any odd number of bit errors |
-   | 2-D parity (LRC + VRC) | row parity + column parity | Detects most burst errors, can correct 1 bit |
-   | Checksum | 1's complement sum of words | Used in IP, TCP, UDP |
-   | CRC | modulo-2 division by generator | Detects all burst errors shorter than the CRC length; used in Ethernet, HDLC, USB |
-   | Hamming code | parity bits at powers of 2 | Error *correction* (single bit) |
-
-   </details>
-
-2. **ECC is used for error detection and correction in memory. When n + 2 redundant bits are required for a data bus having a width of $2^n$ bits, what is the number of redundant bits required for a data bus having a width of 128 bits?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 874]*  
+1. **ECC is used for error detection and correction in memory. When n + 2 redundant bits are required for a data bus having a width of $2^n$ bits, what is the number of redundant bits required for a data bus having a width of 128 bits?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 874]*  
    (a) 3  
    (b) 8  
    (c) 9  
@@ -15623,7 +15511,7 @@
 
    </details>
 
-3. **Which of the following is a variable-length, letter-and-number error-detection scheme, where on the sender side, the data is appended with the remainder obtained by dividing the data bits by a predetermined polynomial, and on the receiver side, error detection is performed by checking whether the received sequence is divisible by the same polynomial? [ নিচের কোনটি একটি variable-length, অক্ষর ও সংখ্যাভিত্তিক error-detection পদ্ধতি, যেখানে-প্রেরক (sender) পাশে ডাটা বিটকে একটি পূর্বনির্ধারিত polynomial দ্বারা ভাগ করে যে remainder পাওয়া যায় তা ডাটার সাথে যুক্ত করা হয়। গ্রাহক (receiver) পাশে প্রাপ্ত ডাটা একই polynomial দ্বারা ভাগ করে দেখা হয় ডাটা নিঃশেষে বিভাজ্য কি না]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 212]]*  
+2. **Which of the following is an error-detection method where, on the sender side, the data is sent together with the remainder of the data-bit sequence divided by a specific generator polynomial, while on the receiver side, error detection is performed by checking if the received sequence is divisible by the same polynomial?** *[Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 872], [Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 212]]*  
    (a) CRC  
    (b) Hamming code  
    (c) Horizontal parity check  
@@ -15634,36 +15522,34 @@
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (a) CRC.** Cyclic Redundancy Check (CRC) divides the data by a fixed *generator polynomial*, appends the remainder to the data, and the receiver checks whether the received data divides exactly (remainder 0).
+   **Correct answer: (a) CRC.** CRC (Cyclic Redundancy Check) is the method that divides the data by a fixed *generator polynomial*, sends the remainder with the data, and lets the receiver check whether the received bits divide exactly by the same polynomial.
 
-   **How CRC works:** The sender and receiver agree on a *generator* (a binary number that stands for a polynomial, e.g. 1001 = $x^3 + 1$). The division uses *modulo-2 arithmetic*, which means XOR is used instead of subtraction.
+   A **generator polynomial** is just a fixed bit pattern that both sides agree on, such as $x^3 + 1$ = `1001`. CRC works like this:
 
-   - Sender: if the generator has $n$ bits, add $n-1$ zeros to the end of the data. Divide by the generator. The remainder (the *CRC bits*) replaces those zeros, and the result is sent.
-   - Receiver: divide the whole received frame by the same generator. Remainder 0 → no error detected. Non-zero remainder → error, so the frame is rejected.
+   - **Sender:** if the generator has n bits, append n − 1 zeros to the data. Divide using *modulo-2 division* (division where subtraction is replaced by XOR). The n − 1 bit remainder is the **CRC**. Replace the zeros with this remainder and send.
+   - **Receiver:** divide the whole received bit string by the same generator. Remainder 0 means no error was detected. A non-zero remainder means the data was damaged.
 
-   ![CRC example: the sender divides 1010000 plus three zeros by generator 1001 and appends remainder 011; the receiver divides 1010000011 by 1001 and gets remainder 0000](images/computer-networks-crc-sender-receiver-division.webp)
-   *Figure: CRC sender and receiver using modulo-2 division. Source: GeeksforGeeks.*
+   ![CRC example: data 1010000 with generator 1001; the sender divides and gets remainder 011, the receiver divides 1010000011 and gets remainder 0000](images/computer-networks-crc-sender-receiver-division.webp)
+   *Figure: CRC division at the sender and the receiver. Source: GeeksforGeeks.*
 
    **Why the other options are wrong:**
-
-   - **Hamming code:** adds parity bits at positions 1, 2, 4, 8 …; it can detect *and correct* single-bit errors. It does not use polynomial division.
-   - **Horizontal / vertical parity check:** only add one parity bit per row or column, making the count of 1s even or odd. No polynomial division.
+   - **(b) Hamming code:** places parity bits at positions 1, 2, 4, 8, ... and can *correct* a single-bit error; it uses no polynomial division.
+   - **(c) Horizontal parity check:** adds one parity bit per row (data unit); no division.
+   - **(d) Vertical parity check:** adds parity bits per column; no division.
 
    **Remember for the exam:**
 
-   | Method | Detects | Corrects | Idea |
-   |---|---|---|---|
-   | Simple parity | single-bit (odd number of) errors | no | 1 parity bit |
-   | 2-D parity | more errors | single-bit | row + column parity |
-   | Checksum | many errors | no | sum of data words (used in TCP/IP) |
-   | CRC | burst errors, very strong | no | polynomial division |
-   | Hamming code | 2-bit | 1-bit | parity bits at 2ᵏ positions |
-
-   - CRC is used in Ethernet frames, Wi-Fi and storage devices.
+   | Method | Idea | Strength |
+   |---|---|---|
+   | Simple parity (VRC) | 1 extra bit makes the count of 1s even/odd | Detects any odd number of bit errors |
+   | 2-D parity (LRC + VRC) | row parity + column parity | Detects most burst errors, can correct 1 bit |
+   | Checksum | 1's complement sum of words | Used in IP, TCP, UDP |
+   | CRC | modulo-2 division by generator | Detects all burst errors shorter than the CRC length; used in Ethernet, HDLC, USB |
+   | Hamming code | parity bits at powers of 2 | Error *correction* (single bit) |
 
    </details>
 
-4. **Full meaning of CRC is-** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
+3. **Full meaning of CRC is-** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) Cyclic Redundancy Check  
    (b) Cyclic Redundant Check  
    (c) Cyclic Redundancy Cycle  
@@ -15696,7 +15582,7 @@
 
    </details>
 
-5. **Which error detection method involves the use of parity bits?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 931]*  
+4. **Which error detection method involves the use of parity bits?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 104 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 931]*  
    (a) Simple parity check  
    (b) Two-dimensional parity check  
    (c) CRC  
@@ -15729,7 +15615,7 @@
 
    </details>
 
-6. **Type of error which occurs when data is transferred from one device to another is classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
+5. **Type of error which occurs when data is transferred from one device to another is classified as-** *[Probashi Kallyan Bank Programmer: 2019 compact it 212 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1011]*  
    A) transmission error  
    B) interval error  
    C) software error  

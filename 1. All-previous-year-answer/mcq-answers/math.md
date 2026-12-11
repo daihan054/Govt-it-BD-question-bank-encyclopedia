@@ -1,14 +1,14 @@
 <!-- TOC START -->
-**Table of Contents** — 18 subtopics · 329 questions
+**Table of Contents** — 18 subtopics · 324 questions
 
-- [Algebra (75)](#algebra-75)
+- [Algebra (73)](#algebra-73)
 - [Percentage, Profit & Loss (42)](#percentage-profit--loss-42)
 - [Geometry (42)](#geometry-42)
 - [Basic Arithmetic (23)](#basic-arithmetic-23)
-- [Arithmetic & Number Series (22)](#arithmetic--number-series-22)
+- [Arithmetic & Number Series (20)](#arithmetic--number-series-20)
 - [Set Theory (17)](#set-theory-17)
 - [Ratio & Proportion (13)](#ratio--proportion-13)
-- [Average & Age Problems (13)](#average--age-problems-13)
+- [Average & Age Problems (12)](#average--age-problems-12)
 - [Permutation & Combination (12)](#permutation--combination-12)
 - [Analytical Reasoning (11)](#analytical-reasoning-11)
 - [Speed, Time & Distance (11)](#speed-time--distance-11)
@@ -24,7 +24,7 @@
 
 ---
 
-## Algebra (75)
+## Algebra (73)
 
 1. **If x = 2 and y = 3, what is the value of 2x^2 + 3y^2? [ যদি x = 2 এবং y = 3, তাহলে 2x^2 + 3y^2 কত হবে?]** *[Combined Bank Senior Officer (IT) Date: 17.10.2025 [bitbox it book 219]]*  
    (a) 25  
@@ -58,41 +58,44 @@
 
    </details>
 
-2. **If \\frac\{x\}\{y\} = \\frac\{1\}\{3\}, then the value of \\frac\{x^2+y^2\}\{x^2-y^2\} is—?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
-   (a) -10/9  
-   (b) 5/4  
-   (c) -5/4  
-   (d) -5/3
+2. **If \frac{x}{y} = \frac{1}{3}, then the value of (x^2 + y^2)/(x^2 - y^2) is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
+   (a) \frac{-10}{9}  
+   (b) \frac{5}{4}  
+   (c) -\frac{5}{4}  
+   (d) -\frac{5}{3}
 
-   answer: c — -5/4  
+   answer: c — -\frac{5}{4}  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (c) -5/4.** Since $x/y = 1/3$, take $x = 1$ and $y = 3$ (any pair in that ratio gives the same result).
+   **Correct answer: (c) −5/4.** Since x/y = 1/3, take x = 1 and y = 3. Then (x² + y²)/(x² − y²) = (1 + 9)/(1 − 9) = 10/(−8) = −5/4.
 
-   The expression has $x^2$ and $y^2$ in both the top and the bottom, so it depends only on the ratio $x/y$. That is why we can pick simple numbers.
+   **Step-by-step working**
 
-   - Step 1: $x^2 + y^2 = 1 + 9 = 10$.
-   - Step 2: $x^2 - y^2 = 1 - 9 = -8$.
-   - Step 3: $\frac{10}{-8} = -\frac{5}{4}$.
+   - Step 1: x/y = 1/3 means y = 3x. Any pair in this ratio gives the same answer, so choose x = 1, y = 3.
+   - Step 2: x² + y² = 1 + 9 = 10.
+   - Step 3: x² − y² = 1 − 9 = −8.
+   - Step 4: 10/(−8) = **−5/4**.
 
-   Check by dividing top and bottom by $y^2$: $\frac{(x/y)^2 + 1}{(x/y)^2 - 1} = \frac{1/9 + 1}{1/9 - 1} = \frac{10/9}{-8/9} = -\frac{5}{4}$.
+   General method: divide top and bottom by y². You get (x²/y² + 1)/(x²/y² − 1) = (1/9 + 1)/(1/9 − 1) = (10/9)/(−8/9) = −10/8 = −5/4.
 
    **Why the other options are wrong**
 
-   - (a) -10/9 stops halfway: it divides the top (10/9) by 1 instead of by the bottom (-8/9).
-   - (b) 5/4 forgets that $x^2 - y^2$ is negative because $y > x$.
-   - (d) -5/3 comes from a wrong denominator.
+   - (a) −10/9: this is only the top part 10/9 with a wrong sign.
+   - (b) 5/4: the sign is wrong; x² − y² is negative because y > x.
+   - (d) −5/3: an arithmetic slip; the denominator is −8, not −6.
 
    **Remember for the exam**
 
-   - If $x/y = k$, then $\frac{x^2 + y^2}{x^2 - y^2} = \frac{k^2 + 1}{k^2 - 1}$ and $\frac{x + y}{x - y} = \frac{k + 1}{k - 1}$.
-   - For ratio questions, put in the smallest numbers that fit the ratio.
+   - If x/y = k, then (x² + y²)/(x² − y²) = (k² + 1)/(k² − 1).
+   - And (x + y)/(x − y) = (k + 1)/(k − 1). Here (1/3 + 1)/(1/3 − 1) = −2.
+   - *Componendo-dividendo*: if a/b = c/d, then (a + b)/(a − b) = (c + d)/(c − d).
+   - Shortcut: plug in the smallest numbers that fit the ratio.
 
    </details>
 
-3. **The total number obtained by a student in Physics, Chemistry and Mathematics together is 120 more than the marks obtained by him in Chemistry. What is the average mark obtained by him in Physics and Mathematics together? [ একজন ছাত্র পদার্থবিদ্যা (Physics), রসায়ন (Chemistry) এবং গণিত (Mathematics)—এই তিন বিষয়ের মোট প্রাপ্ত নম্বর রসায়নের প্রাপ্ত নম্বরের চেয়ে ১২০ বেশি। তাহলে পদার্থবিদ্যা ও গণিত—এই দুই বিষয়ের গড় নম্বর কত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
+3. **The total number obtained by a student in Physics, Chemistry and Mathematics together is 120 more than the marks obtained by him in Chemistry. What is the average mark obtained by him in Physics and Mathematics together?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
    (a) 40  
    (b) 60  
    (c) 120  
@@ -103,25 +106,29 @@
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (b) 60.** The Chemistry marks cancel out, so Physics + Mathematics = 120 and their average is 60.
+   **Correct answer: (b) 60.** P + C + M = C + 120, so P + M = 120. The average of Physics and Mathematics is 120 ÷ 2 = 60.
 
-   Let P, C and M be the marks in Physics, Chemistry and Mathematics.
+   **Step-by-step working**
 
-   - Step 1: The question says $P + C + M = C + 120$.
-   - Step 2: Subtract C from both sides: $P + M = 120$.
-   - Step 3: Average of two subjects $= \frac{P + M}{2} = \frac{120}{2} = 60$.
+   - Step 1: Let the marks be P (Physics), C (Chemistry) and M (Mathematics).
+   - Step 2: The total of all three is 120 more than Chemistry: P + C + M = C + 120.
+   - Step 3: Subtract C from both sides: P + M = 120.
+   - Step 4: *Average* = sum ÷ number of items. So the average of P and M = 120 ÷ 2 = **60**.
+
+   The Chemistry mark cancels out, so we do not need to know it.
 
    **Why the other options are wrong**
 
-   - (a) 40 divides 120 by 3, but the average is over two subjects, not three.
-   - (c) 120 is the total of Physics and Mathematics, not their average.
-   - (d) "Cannot be determined" is a trap: we do not know P or M separately, but we do know their sum, and that is enough for the average.
+   - (a) 40: this is 120 ÷ 3, dividing by three subjects instead of two.
+   - (c) 120: this is the total P + M, not the average.
+   - (d) Cannot be determined: it can be found, because C cancels.
 
    **Remember for the exam**
 
-   - Average = sum of the values ÷ number of values.
-   - Sum = average × number of values.
-   - In word problems, write an equation first; terms that appear on both sides cancel.
+   - Average = total ÷ count; total = average × count.
+   - "Total is k more than one item" → the sum of the other items is k.
+   - If one item is removed from a group, new total = old total − that item.
+   - Before choosing "cannot be determined", check whether the unknown cancels.
 
    </details>
 
@@ -986,81 +993,7 @@
 
    </details>
 
-27. **If \frac{x}{y} = \frac{1}{3}, then the value of (x^2 + y^2)/(x^2 - y^2) is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
-   (a) \frac{-10}{9}  
-   (b) \frac{5}{4}  
-   (c) -\frac{5}{4}  
-   (d) -\frac{5}{3}
-
-   answer: c — -\frac{5}{4}  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) −5/4.** Since x/y = 1/3, take x = 1 and y = 3. Then (x² + y²)/(x² − y²) = (1 + 9)/(1 − 9) = 10/(−8) = −5/4.
-
-   **Step-by-step working**
-
-   - Step 1: x/y = 1/3 means y = 3x. Any pair in this ratio gives the same answer, so choose x = 1, y = 3.
-   - Step 2: x² + y² = 1 + 9 = 10.
-   - Step 3: x² − y² = 1 − 9 = −8.
-   - Step 4: 10/(−8) = **−5/4**.
-
-   General method: divide top and bottom by y². You get (x²/y² + 1)/(x²/y² − 1) = (1/9 + 1)/(1/9 − 1) = (10/9)/(−8/9) = −10/8 = −5/4.
-
-   **Why the other options are wrong**
-
-   - (a) −10/9: this is only the top part 10/9 with a wrong sign.
-   - (b) 5/4: the sign is wrong; x² − y² is negative because y > x.
-   - (d) −5/3: an arithmetic slip; the denominator is −8, not −6.
-
-   **Remember for the exam**
-
-   - If x/y = k, then (x² + y²)/(x² − y²) = (k² + 1)/(k² − 1).
-   - And (x + y)/(x − y) = (k + 1)/(k − 1). Here (1/3 + 1)/(1/3 − 1) = −2.
-   - *Componendo-dividendo*: if a/b = c/d, then (a + b)/(a − b) = (c + d)/(c − d).
-   - Shortcut: plug in the smallest numbers that fit the ratio.
-
-   </details>
-
-28. **The total number obtained by a student in Physics, Chemistry and Mathematics together is 120 more than the marks obtained by him in Chemistry. What is the average mark obtained by him in Physics and Mathematics together?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
-   (a) 40  
-   (b) 60  
-   (c) 120  
-   (d) Cannot be determined
-
-   answer: b — 60  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 60.** P + C + M = C + 120, so P + M = 120. The average of Physics and Mathematics is 120 ÷ 2 = 60.
-
-   **Step-by-step working**
-
-   - Step 1: Let the marks be P (Physics), C (Chemistry) and M (Mathematics).
-   - Step 2: The total of all three is 120 more than Chemistry: P + C + M = C + 120.
-   - Step 3: Subtract C from both sides: P + M = 120.
-   - Step 4: *Average* = sum ÷ number of items. So the average of P and M = 120 ÷ 2 = **60**.
-
-   The Chemistry mark cancels out, so we do not need to know it.
-
-   **Why the other options are wrong**
-
-   - (a) 40: this is 120 ÷ 3, dividing by three subjects instead of two.
-   - (c) 120: this is the total P + M, not the average.
-   - (d) Cannot be determined: it can be found, because C cancels.
-
-   **Remember for the exam**
-
-   - Average = total ÷ count; total = average × count.
-   - "Total is k more than one item" → the sum of the other items is k.
-   - If one item is removed from a group, new total = old total − that item.
-   - Before choosing "cannot be determined", check whether the unknown cancels.
-
-   </details>
-
-29. **দুটি ধনাত্মক সংখ্যার পার্থক্য ৬। এদের বর্গের পার্থক্য ১০৮। সংখ্যা দুইটির যোগফল কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+27. **দুটি ধনাত্মক সংখ্যার পার্থক্য ৬। এদের বর্গের পার্থক্য ১০৮। সংখ্যা দুইটির যোগফল কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. ৬  
    খ. ১২  
    গ. ১৮  
@@ -1096,7 +1029,7 @@
 
    </details>
 
-30. **The number 3 divides ‘a’ with a result of ‘b’ and a remainder of 2. The number 3 divides ‘b’ with a result of 2 and a remainder of 1. What is the value of ‘a’? [ ৩ দিয়ে ‘a’-কে ভাগ করলে ভাগফল হয় ‘b’ এবং ভাগশেষ ২। ৩ দিয়ে ‘b’-কে ভাগ করলে ভাগফল ২ এবং ভাগশেষ ১। ‘a’ এর মান কত? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 345]]*  
+28. **The number 3 divides ‘a’ with a result of ‘b’ and a remainder of 2. The number 3 divides ‘b’ with a result of 2 and a remainder of 1. What is the value of ‘a’? [ ৩ দিয়ে ‘a’-কে ভাগ করলে ভাগফল হয় ‘b’ এবং ভাগশেষ ২। ৩ দিয়ে ‘b’-কে ভাগ করলে ভাগফল ২ এবং ভাগশেষ ১। ‘a’ এর মান কত? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 345]]*  
    (a) 13  
    (b) 17  
    (c) 23  
@@ -1133,7 +1066,7 @@
 
    </details>
 
-31. **3^{20}+3^{20}+3^{20}=?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
+29. **3^{20}+3^{20}+3^{20}=?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 23 (ET: BIBM)]*  
    (a) 3^{20}  
    (b) 9^{20}  
    (c) 9^{60}  
@@ -1169,7 +1102,7 @@
 
    </details>
 
-32. **x+y = 7, xy = 10, (x-y)^2 এর মান কত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+30. **x+y = 7, xy = 10, (x-y)^2 এর মান কত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** 9
 
    <details>
@@ -1200,7 +1133,7 @@
 
    </details>
 
-33. **32^{x+y} = 16^{x+y}, what is the value x?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
+31. **32^{x+y} = 16^{x+y}, what is the value x?** *[Petrobangla; Assistant Engineer 16/12/2022 compact it 73 (ET: N/A)]*  
    (a) Y  
    (b) -y  
    (c) 2y  
@@ -1239,7 +1172,7 @@
 
    </details>
 
-34. **If \log_4(x)=12 then find \log_2(4/x)** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
+32. **If \log_4(x)=12 then find \log_2(4/x)** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
    (a) 22  
    (b) 23  
    (c) 26  
@@ -1283,7 +1216,7 @@
 
    </details>
 
-35. **2^{30}+2^{30}+2^{30}+2^{30}= কত?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
+33. **2^{30}+2^{30}+2^{30}+2^{30}= কত?** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 74 (ET: N/A)]*  
    ক) 2^{120}  
    খ) 8^{30}  
    গ) 2^{32}  
@@ -1324,7 +1257,7 @@
 
    </details>
 
-36. **Given, x is a real number. What is the minimim value of x^2-4x+5?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
+34. **Given, x is a real number. What is the minimim value of x^2-4x+5?** *[RPGCL Assistant Engineer 2022 compact it 37 (ET: MIST)]*  
    **Ans:** 1
 
    <details>
@@ -1350,7 +1283,7 @@
 
    </details>
 
-37. **\sqrt{-4} \times \sqrt{-4} = কত?** *[BTRC Assistant Director (Technical) 2022 compact it 65 (ET: MIST)]*  
+35. **\sqrt{-4} \times \sqrt{-4} = কত?** *[BTRC Assistant Director (Technical) 2022 compact it 65 (ET: MIST)]*  
    উত্তর: -4
 
    <details>
@@ -1383,7 +1316,7 @@
 
    </details>
 
-38. **The function f(x)=x+\cos x is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+36. **The function f(x)=x+\cos x is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) Always increasing  
    (খ) always decreasing  
    (গ) Increasing for a certain range of x  
@@ -1421,7 +1354,7 @@
 
    </details>
 
-39. **If 6\sin^{-1}(x^2-6x+8.5) = \pi, then the value of x is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+37. **If 6\sin^{-1}(x^2-6x+8.5) = \pi, then the value of x is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 1  
    (খ) 2  
    (গ) 3  
@@ -1457,7 +1390,7 @@
 
    </details>
 
-40. **If \log_4 x = 12, then \log_2 \frac{x}{4} = ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+38. **If \log_4 x = 12, then \log_2 \frac{x}{4} = ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 11  
    (খ) 22  
    (গ) 44  
@@ -1493,7 +1426,7 @@
 
    </details>
 
-41. **Value for k, for which A = \begin{bmatrix} k & 8 \\ 4 & 2k \end{bmatrix} is a singular matrix is---?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+39. **Value for k, for which A = \begin{bmatrix} k & 8 \\ 4 & 2k \end{bmatrix} is a singular matrix is---?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) -4  
    (খ) 4  
    (গ) +4  
@@ -1530,7 +1463,7 @@
 
    </details>
 
-42. **A fraction becomes 1/3 when 1 is subtracted from the numerator and it becomes 1/4 when 8 is added to its denominator. Find the fraction.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+40. **A fraction becomes 1/3 when 1 is subtracted from the numerator and it becomes 1/4 when 8 is added to its denominator. Find the fraction.** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 5/12  
    (খ) 3/32  
    (গ) 12/5  
@@ -1566,7 +1499,7 @@
 
    </details>
 
-43. **The scalar product of 5\hat{i}+\hat{j}-3\hat{k} and 3\hat{i}-4\hat{j}+7\hat{k} is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+41. **The scalar product of 5\hat{i}+\hat{j}-3\hat{k} and 3\hat{i}-4\hat{j}+7\hat{k} is ______ ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) 10  
    (খ) -10  
    (গ) 15  
@@ -1609,7 +1542,7 @@
 
    </details>
 
-44. **If 5x+4y=22, 3x+3y-21, what is the value of x and y?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+42. **If 5x+4y=22, 3x+3y-21, what is the value of x and y?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) x=2, y=3  
    b) x=2, y=-4  
    c) x=3, y=7  
@@ -1647,7 +1580,7 @@
 
    </details>
 
-45. **If 3x+5y =14 and x-y = 6 then what is the average of x and y?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+43. **If 3x+5y =14 and x-y = 6 then what is the average of x and y?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) 1  
    b) 1.25  
    c) 2  
@@ -1681,7 +1614,7 @@
 
    </details>
 
-46. **If a = \sqrt{3} + \sqrt{2} then value of a^3 + \frac{1}{a^3} = ?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+44. **If a = \sqrt{3} + \sqrt{2} then value of a^3 + \frac{1}{a^3} = ?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) 10\sqrt{3}  
    b) 12\sqrt{3}  
    c) 12\sqrt{3}  
@@ -1722,7 +1655,7 @@
 
    </details>
 
-47. **Factorize a^3 - 7a - 6** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+45. **Factorize a^3 - 7a - 6** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) (a + 1) (a - 2) (a - 3)  
    b) (a - 1) (-2) (a - 3)
 
@@ -1758,7 +1691,7 @@
 
    </details>
 
-48. **x+y=5, x+4y=4, what is the value of 4x² + 20xy + 16y²?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+46. **x+y=5, x+4y=4, what is the value of 4x² + 20xy + 16y²?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. 60  
    b. 40  
    c. 20  
@@ -1791,7 +1724,7 @@
 
    </details>
 
-49. **If a² - b² = 20, a+b= 5, What is the value of a-b?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
+47. **If a² - b² = 20, a+b= 5, What is the value of a-b?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 123 (ET: N/A)]*  
    a. 3  
    b. 15  
    c. 5  
@@ -1827,7 +1760,7 @@
 
    </details>
 
-50. **What is the value of a, if 3x² + ax + a + 3 is divisible by x+2?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+48. **What is the value of a, if 3x² + ax + a + 3 is divisible by x+2?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 12  
    b. 13  
    c. 14  
@@ -1865,7 +1798,7 @@
 
    </details>
 
-51. **A vegetable cart sells a potato for $0.24 and a tomato for $0.76. Fred bought 12 vegetables in total. He only bought potatoes and tomatoes. If Fred paid $ 6.52 total, how many potatoes did he buy?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+49. **A vegetable cart sells a potato for $0.24 and a tomato for $0.76. Fred bought 12 vegetables in total. He only bought potatoes and tomatoes. If Fred paid $ 6.52 total, how many potatoes did he buy?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 2  
    b. 7  
    c. 5  
@@ -1902,7 +1835,7 @@
 
    </details>
 
-52. **The factors of 4x⁴ + 1 is-** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+50. **The factors of 4x⁴ + 1 is-** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. (2x² + 2x + 1) (2x² + 3x - 1)  
    b. (2x² + 3x + 1)(2x² + 3x - 1)  
    c. (2x² + 3x + 1) (2x² - 3x + 1)  
@@ -1942,7 +1875,7 @@
 
    </details>
 
-53. **A leading library charges c cents for the first week that a book is loaned and f cents for each day over one week. What is the cost for taking out a book for days, where d is greater than 7?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
+51. **A leading library charges c cents for the first week that a book is loaned and f cents for each day over one week. What is the cost for taking out a book for days, where d is greater than 7?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 119 (ET: N/A)]*  
    a) C+f(d-7)  
    b) C+fd  
    c) cd  
@@ -1980,7 +1913,7 @@
 
    </details>
 
-54. **The product of two positive numbers is p. If each of the numbers is increased by 2, the new product is how much greater than twice the sum of the two original numbers?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+52. **The product of two positive numbers is p. If each of the numbers is increased by 2, the new product is how much greater than twice the sum of the two original numbers?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
    (a) p times  
    (b) 2p times  
    (c) (p+4) times  
@@ -2017,7 +1950,7 @@
 
    </details>
 
-55. **If a, b and c are 3 consecutive integers and a>b>c, which of the following has the maximum value?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+53. **If a, b and c are 3 consecutive integers and a>b>c, which of the following has the maximum value?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
    (a) c + \frac{b}{a}  
    (b) a + \frac{b}{c}  
    (c) b + \frac{c}{a}  
@@ -2058,7 +1991,7 @@
 
    </details>
 
-56. **One dozen eggs and ten pounds of apples are currently of the same price. If the price of a dozen eggs rises by 10% and that of apples rises by 2% how much more will it cost to buy a dozen of eggs and ten pounds of apples?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
+54. **One dozen eggs and ten pounds of apples are currently of the same price. If the price of a dozen eggs rises by 10% and that of apples rises by 2% how much more will it cost to buy a dozen of eggs and ten pounds of apples?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
    (a) 2%  
    (b) 10%  
    (c) 6%  
@@ -2095,7 +2028,7 @@
 
    </details>
 
-57. **There are n students in a school. If r % among the students are 12 years or younger, which of the following expressions represents the number of students who are older than 12?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+55. **There are n students in a school. If r % among the students are 12 years or younger, which of the following expressions represents the number of students who are older than 12?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) n(1-r)  
    (b) 100(1-r)  
    (c) n(1-r)/100  
@@ -2130,7 +2063,7 @@
 
    </details>
 
-58. **If x^3 < x^2 < x then the value of x could be** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
+56. **If x^3 < x^2 < x then the value of x could be** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 109 (ET: N/A)]*  
    (a) 0  
    (b) 1  
    (c) 1/3  
@@ -2168,7 +2101,7 @@
 
    </details>
 
-59. **At any iteration of simplex method, if \Delta_j\ (Z_j - C_j) corresponding to any non-basic variable X_j is obtained as zero, the solution under the test is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
+57. **At any iteration of simplex method, if \Delta_j\ (Z_j - C_j) corresponding to any non-basic variable X_j is obtained as zero, the solution under the test is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 106 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 935]*  
    (a) Degenerate solution  
    (b) Unbounded solution  
    (c) Alternative solution  
@@ -2207,7 +2140,7 @@
 
    </details>
 
-60. **In which of the following choices, p must be greater than q?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+58. **In which of the following choices, p must be greater than q?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
    (a) $0.9^p = 0.9^q$  
    (b) $0.9^p = 0.92^q$  
    (c) $9^p < 9^q$  
@@ -2245,7 +2178,7 @@
 
    </details>
 
-61. **If a, b and c are not equal to 0 or 1 and if $a^x = b$, $b^y = c$ and $c^z = a$, then xyz is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
+59. **If a, b and c are not equal to 0 or 1 and if $a^x = b$, $b^y = c$ and $c^z = a$, then xyz is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 949]*  
    (a) 0  
    (b) 1  
    (c) 2  
@@ -2282,7 +2215,7 @@
 
    </details>
 
-62. **If \log 2 = a and \log 5 = b, then \log 50 =?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+60. **If \log 2 = a and \log 5 = b, then \log 50 =?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) a + b  
    b) a + b^2  
    c) ab^2  
@@ -2319,7 +2252,7 @@
 
    </details>
 
-63. **If, x-y = 5, xy = 6, then x+y=?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+61. **If, x-y = 5, xy = 6, then x+y=?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 7  
    খ. \pm 7  
    গ. 1  
@@ -2359,7 +2292,7 @@
 
    </details>
 
-64. **The solution of equations x-y=2 and x+y=4;** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+62. **The solution of equations x-y=2 and x+y=4;** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 3 and 1  
    খ. 4 and 3  
    গ. 5 and 1  
@@ -2393,7 +2326,7 @@
 
    </details>
 
-65. **0.1 \times 0.01 + 1 = ?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+63. **0.1 \times 0.01 + 1 = ?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 1.01  
    খ. 1.001  
    গ. 2.01  
@@ -2436,7 +2369,7 @@
 
    </details>
 
-66. **If x + 2y = 4 and x/y = 2, then determine the value of x and y.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
+64. **If x + 2y = 4 and x/y = 2, then determine the value of x and y.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
    (a) 1, 2  
    (b) 1, 1  
    (c) 2, 1  
@@ -2476,7 +2409,7 @@
 
    </details>
 
-67. **Which one is a factor of $2x^4-5x^3+6x^2-5x+2$?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
+65. **Which one is a factor of $2x^4-5x^3+6x^2-5x+2$?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
    (a) x+1  
    (b) x-1  
    (c) x+2  
@@ -2512,7 +2445,7 @@
 
    </details>
 
-68. **A number consists of two digits; the sum of the digits is 10. If 72 is subtracted from the number, the digits are interchanged. Find the number.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
+66. **A number consists of two digits; the sum of the digits is 10. If 72 is subtracted from the number, the digits are interchanged. Find the number.** *[Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959]*  
    (a) 73  
    (b) 82  
    (c) 91  
@@ -2551,7 +2484,7 @@
 
    </details>
 
-69. **দুটি সংখ্যার গুণফল ১২০ এবং তাদের বর্গের যোগফল ২৮৯। সংখ্যাদ্বয়ের যোগফল কত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+67. **দুটি সংখ্যার গুণফল ১২০ এবং তাদের বর্গের যোগফল ২৮৯। সংখ্যাদ্বয়ের যোগফল কত?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
 
    <details>
    <summary><b>Explanation</b></summary>
@@ -2586,7 +2519,7 @@
 
    </details>
 
-70. **$\log_5 625$ = ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+68. **$\log_5 625$ = ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) 1  
    (b) 2  
    (c) 3  
@@ -2628,7 +2561,7 @@
 
    </details>
 
-71. **If $\log_x 144 = 4$, then the value of x = ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
+69. **If $\log_x 144 = 4$, then the value of x = ?** *[Combined Bank Officer (IT) 2020 nipu bhai mcq 961]*  
    (a) 16  
    (b) $3\sqrt{2}$  
    (c) $2\sqrt{3}$  
@@ -2668,7 +2601,7 @@
 
    </details>
 
-72. **K iteration by Newton-Raphson of a following square root of a number increases accuracy in number of digits?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
+70. **K iteration by Newton-Raphson of a following square root of a number increases accuracy in number of digits?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 234 (ET: N/A)]*  
    A) k  
    B) 2k  
    C) 3k  
@@ -2715,7 +2648,7 @@
 
    </details>
 
-73. **Domain of a function is-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
+71. **Domain of a function is-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
    A) the maximal set of numbers for which function is defined  
    B) the maximal set of numbers which a function can take value.  
    C) it is the set of natural numbers for which a function is defined  
@@ -2757,7 +2690,7 @@
 
    </details>
 
-74. **If f is a function from R to R given by f(x) = 3x - 5, then $f^{-1}(x)$ is given by** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
+72. **If f is a function from R to R given by f(x) = 3x - 5, then $f^{-1}(x)$ is given by** *[Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
    (a) 1/(3x-5)  
    (b) (x+5)/3  
    (c) does not exist since it is not a bijection  
@@ -2799,7 +2732,7 @@
 
    </details>
 
-75. **If for a square matrix A, A^2 = A then such a matrix known as-** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
+73. **If for a square matrix A, A^2 = A then such a matrix known as-** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
    A) Idempotent matrix  
    B) Orthogonal Matrix  
    C) Null Matrix  
@@ -6895,9 +6828,9 @@
 
    </details>
 
-## Arithmetic & Number Series (22)
+## Arithmetic & Number Series (20)
 
-1. **On a 2 km road, a total of 201 trees are planted on the side of the road at equal distances. How many such trees will be planted on a 50 km road such that the distance between two consecutive trees is the same as that of the consecutive trees on the 2 km road. [ একটি ২ কিমি রাস্তার পাশে সমান দূরত্বে মোট ২০১টি গাছ লাগানো হয়েছে। যদি ৫০ কিমি রাস্তার পাশে একই ধরণের গাছ লাগানো হয়, যেখানে দুটি গাছের মধ্যে দূরত্ব একই থাকে, কতটি গাছ লাগানো হবে? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
+1. **On a2 km road, a total of 201 trees are planted on the side of the road at equal distances. How many such trees will be planted on a 50 km road such that the distance between two consecutive trees is the same as that of the consecutive trees on the 2 km road?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 495]]*  
    (a) 501  
    (b) 1000  
    (c) 5000  
@@ -6908,34 +6841,39 @@
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (d) 5001.** The trees on the 2 km road are 10 m apart, so a 50 km road has 5000 gaps of 10 m, which needs 5001 trees.
+   **Correct answer: (d) 5001.** 201 trees on 2 km leave 200 equal gaps of 10 m each. A 50 km road at 10 m gaps has 5000 gaps, which need 5000 + 1 = **5001** trees.
 
-   When trees are planted in a straight line with one tree at each end, the number of gaps is always one less than the number of trees:
+   **Why it is right:** When trees are planted along a straight road with a tree at **both ends**, the number of trees is always one more than the number of gaps (think of fence posts).
 
-   $$\text{gaps} = \text{trees} - 1$$
+   **Working:**
 
-   Step 1: On the 2 km road, 201 trees make 201 - 1 = 200 gaps.
+   - 2 km = 2000 m.
+   - Trees = 201 → gaps = 201 − 1 = 200.
+   - Distance between two trees = 2000 ÷ 200 = 10 m.
+   - 50 km = 50,000 m → gaps = 50,000 ÷ 10 = 5000.
+   - Trees = 5000 + 1 = **5001**.
 
-   Step 2: 2 km = 2000 m, so each gap = 2000 / 200 = **10 m**.
+   **Why the other options are wrong:**
 
-   Step 3: The 50 km road = 50,000 m. Number of gaps = 50,000 / 10 = **5000**.
+   - (a) 501 → this would be a 5 km road.
+   - (b) 1000 → no meaning here; it ignores the 10 m gap.
+   - (c) 5000 → counts only the gaps and forgets the extra tree at the end.
 
-   Step 4: Trees = gaps + 1 = 5000 + 1 = **5001**.
+   **Remember for the exam:**
 
-   **Why the other options are wrong**
-   - **(a) 501:** this would mean a gap of 100 m, ten times too large.
-   - **(b) 1000:** has no link to the 10 m spacing.
-   - **(c) 5000:** counts the gaps only and forgets the extra tree at the start of the road.
+   | Situation | Number of objects |
+   |---|---|
+   | Straight line, objects at both ends | gaps + 1 |
+   | Straight line, object at one end only | gaps |
+   | Straight line, no object at the ends | gaps − 1 |
+   | Closed loop (circle, boundary of a field) | gaps |
 
-   **Remember for the exam**
-   - Straight line, trees at both ends: trees = length / gap + 1.
-   - Straight line, tree at only one end: trees = length / gap.
-   - Closed loop (round a circular park or a square field): trees = perimeter / gap (no +1).
-   - Both sides of the road: double the one-side answer.
+   - Gap length = total length ÷ (number of objects − 1) for a straight line with both ends planted.
+   - If trees are on **both sides** of the road, double the one-side count.
 
    </details>
 
-2. **The following is not a prime number that is divisible only by itself and 1. Which of the following is a not prime number? [ নিচের কোনটি মৌলিক সংখ্যা (Prime Number)? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 345]]*  
+2. **A prime number is a number that is divisible only by itself and 1. Which of the following is not a prime number?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 345]]*  
    (a) 2  
    (b) 7  
    (c) 99  
@@ -6946,31 +6884,25 @@
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (c) 99.** 99 = 9 × 11, so it has divisors other than 1 and itself. That makes it a *composite* (not prime) number. The other three options are prime.
+   **Correct answer: (c) 99.** 99 = 9 × 11 (= $3^2 \times 11$), so it has divisors other than 1 and itself; it is a *composite* number, not a prime.
 
-   Note: the question is badly worded. The English part asks for the number that is **not** prime, while the bracketed Bengali line asks which number **is** prime. The key follows the English stem, so the answer is the only non-prime number, 99.
+   **Why it is right:** A *prime number* has exactly two divisors: 1 and itself. To test a number, try dividing it by the primes up to its square root.
 
-   **Why this is right**
+   - 99: digit sum 9 + 9 = 18 is divisible by 3 (and 9), so 99 is divisible by 3. Not prime.
 
-   A *prime number* is a whole number greater than 1 that has exactly two divisors: 1 and the number itself. A *composite number* has more than two divisors.
+   **Why the other options are wrong (they are prime):**
 
-   To test a number n for primality, try dividing it by the primes up to √n. If none of them divides n, then n is prime.
+   - (a) 2 — the only even prime number.
+   - (b) 7 — divisible only by 1 and 7.
+   - (d) 181 — $\sqrt{181} \approx 13.4$; it is not divisible by 2, 3, 5, 7, 11 or 13, so it is prime.
 
-   - 99: the digit sum is 9 + 9 = 18, which is divisible by 9, so 99 is divisible by 9. 99 = 9 × 11 = 3² × 11. **Not prime.**
-
-   **Why the other options are prime**
-
-   - (a) 2: its only divisors are 1 and 2. It is the only even prime.
-   - (b) 7: its only divisors are 1 and 7.
-   - (d) 181: √181 is about 13.4. 181 is not divisible by 2, 3, 5, 7, 11 or 13, so it is prime.
-
-   **Remember for the exam**
+   **Remember for the exam:**
 
    - 1 is neither prime nor composite.
    - 2 is the smallest prime and the only even prime.
-   - There are 25 primes between 1 and 100.
-   - Twin primes differ by 2: (3, 5), (5, 7), (11, 13), (17, 19).
-   - Quick divisibility tests: by 3 or 9 → digit sum divisible by 3 or 9; by 11 → difference of alternate digit sums divisible by 11.
+   - There are 25 primes below 100 (4 below 10).
+   - Divisibility tests: by 3 → digit sum divisible by 3; by 9 → digit sum divisible by 9; by 11 → difference of alternate digit sums is 0 or a multiple of 11.
+   - Common "looks prime but is not": 51 (3 × 17), 57 (3 × 19), 91 (7 × 13), 87 (3 × 29).
 
    </details>
 
@@ -7207,50 +7139,7 @@
 
    </details>
 
-9. **On a2 km road, a total of 201 trees are planted on the side of the road at equal distances. How many such trees will be planted on a 50 km road such that the distance between two consecutive trees is the same as that of the consecutive trees on the 2 km road?** *[Combined Bank Officer (IT) 04.10.2024 compact it 10 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 891]*  
-   (a) 501  
-   (b) 1000  
-   (c) 5000  
-   (d) 5001
-
-   answer: d — 5001  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) 5001.** 201 trees on 2 km leave 200 equal gaps of 10 m each. A 50 km road at 10 m gaps has 5000 gaps, which need 5000 + 1 = **5001** trees.
-
-   **Why it is right:** When trees are planted along a straight road with a tree at **both ends**, the number of trees is always one more than the number of gaps (think of fence posts).
-
-   **Working:**
-
-   - 2 km = 2000 m.
-   - Trees = 201 → gaps = 201 − 1 = 200.
-   - Distance between two trees = 2000 ÷ 200 = 10 m.
-   - 50 km = 50,000 m → gaps = 50,000 ÷ 10 = 5000.
-   - Trees = 5000 + 1 = **5001**.
-
-   **Why the other options are wrong:**
-
-   - (a) 501 → this would be a 5 km road.
-   - (b) 1000 → no meaning here; it ignores the 10 m gap.
-   - (c) 5000 → counts only the gaps and forgets the extra tree at the end.
-
-   **Remember for the exam:**
-
-   | Situation | Number of objects |
-   |---|---|
-   | Straight line, objects at both ends | gaps + 1 |
-   | Straight line, object at one end only | gaps |
-   | Straight line, no object at the ends | gaps − 1 |
-   | Closed loop (circle, boundary of a field) | gaps |
-
-   - Gap length = total length ÷ (number of objects − 1) for a straight line with both ends planted.
-   - If trees are on **both sides** of the road, double the one-side count.
-
-   </details>
-
-10. **1^2 + 2^2 + 3^2 + ................ + 7^2 ধারাটির সমষ্টি কত?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
+9. **1^2 + 2^2 + 3^2 + ................ + 7^2 ধারাটির সমষ্টি কত?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 9 (ET: BIBM)]*  
    a) \frac{n(n+1)}{2}  
    b) \left\{\frac{n(n+1)}{2}\right\}  
    c) \frac{n(n+1)(n+2)}{6}  
@@ -7291,7 +7180,7 @@
 
    </details>
 
-11. **১ থেকে ৩০ পর্যন্ত সংখ্যাসমূহের যোগফল কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+10. **১ থেকে ৩০ পর্যন্ত সংখ্যাসমূহের যোগফল কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. ৩৫৫  
    খ. ৪৬৫  
    গ. ৫২৫  
@@ -7333,7 +7222,7 @@
 
    </details>
 
-12. **The number 3 divides 'a' with a result of 'b' and a reminder of 2. The number 3 divides 'b' with a result of 2 and 'a' reminder of 1. What is the value of 'a'?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
+11. **The number 3 divides 'a' with a result of 'b' and a reminder of 2. The number 3 divides 'b' with a result of 2 and 'a' reminder of 1. What is the value of 'a'?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)]*  
    (a) 13  
    (b) 17  
    (c) 23  
@@ -7367,40 +7256,7 @@
 
    </details>
 
-13. **A prime number is a number that is divisible only by itself and 1. Which of the following is not a prime number?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 19 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
-   (a) 2  
-   (b) 7  
-   (c) 99  
-   (d) 181
-
-   answer: c — 99  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) 99.** 99 = 9 × 11 (= $3^2 \times 11$), so it has divisors other than 1 and itself; it is a *composite* number, not a prime.
-
-   **Why it is right:** A *prime number* has exactly two divisors: 1 and itself. To test a number, try dividing it by the primes up to its square root.
-
-   - 99: digit sum 9 + 9 = 18 is divisible by 3 (and 9), so 99 is divisible by 3. Not prime.
-
-   **Why the other options are wrong (they are prime):**
-
-   - (a) 2 — the only even prime number.
-   - (b) 7 — divisible only by 1 and 7.
-   - (d) 181 — $\sqrt{181} \approx 13.4$; it is not divisible by 2, 3, 5, 7, 11 or 13, so it is prime.
-
-   **Remember for the exam:**
-
-   - 1 is neither prime nor composite.
-   - 2 is the smallest prime and the only even prime.
-   - There are 25 primes below 100 (4 below 10).
-   - Divisibility tests: by 3 → digit sum divisible by 3; by 9 → digit sum divisible by 9; by 11 → difference of alternate digit sums is 0 or a multiple of 11.
-   - Common "looks prime but is not": 51 (3 × 17), 57 (3 × 19), 91 (7 × 13), 87 (3 × 29).
-
-   </details>
-
-14. **৬০ থেকে ৮০ এর মধ্যে বৃহত্তর ও ক্ষুদ্রতম মৌলিক সংখ্যার অন্তর কত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+12. **৬০ থেকে ৮০ এর মধ্যে বৃহত্তর ও ক্ষুদ্রতম মৌলিক সংখ্যার অন্তর কত?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** ১৮
 
    <details>
@@ -7431,7 +7287,7 @@
 
    </details>
 
-15. **1\text{ cm}^3 কত \text{m}^3 এর সমান?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
+13. **1\text{ cm}^3 কত \text{m}^3 এর সমান?** *[BPSC Instructor 31.10.2022 compact it 66 (ET: N/A)]*  
    (ক) 10^{-6}\text{ m}^3  
    (খ) 10^{-3}\text{ m}^3  
    (গ) 10^{-2}\text{ m}^3  
@@ -7472,7 +7328,7 @@
 
    </details>
 
-16. **Of the series 5+8+11+14 ________ which term is 383?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
+14. **Of the series 5+8+11+14 ________ which term is 383?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 133 (ET: N/A)]*  
    a) 122ᵗʰ  
    b) 127ᵗʰ  
    c) 136ᵗʰ  
@@ -7515,7 +7371,7 @@
 
    </details>
 
-17. **How many positive integers less than ten thousand are multiples of both eight and eighteen?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+15. **How many positive integers less than ten thousand are multiples of both eight and eighteen?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 70  
    b. 72  
    c. 138  
@@ -7551,7 +7407,7 @@
 
    </details>
 
-18. **The H.S.F and L.C.M of two number are 12 and 288 respectively. If one of the numbers is 96, find the other.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+16. **The H.S.F and L.C.M of two number are 12 and 288 respectively. If one of the numbers is 96, find the other.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 34  
    b. 36  
    c. 38  
@@ -7587,7 +7443,7 @@
 
    </details>
 
-19. **How many prime numbers are there from 1 to 10?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+17. **How many prime numbers are there from 1 to 10?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 10  
    খ. 5  
    গ. 4  
@@ -7630,7 +7486,7 @@
 
    </details>
 
-20. **If each of the six members of a family gives money as per their membership number, then what will be the total amount?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+18. **If each of the six members of a family gives money as per their membership number, then what will be the total amount?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 216  
    খ. 125  
    গ. 100  
@@ -7662,7 +7518,7 @@
 
    </details>
 
-21. **Which one is the smallest?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
+19. **Which one is the smallest?** *[BREB Assistant Enforcement Coordinator 2021 compact it 139 (ET: N/A)]*  
    ক. 0.02  
    খ. 1/100  
    গ. 10  
@@ -7699,7 +7555,7 @@
 
    </details>
 
-22. **In the given AP series find the number of items 5,8,11,14,17,20, .......,50** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
+20. **In the given AP series find the number of items 5,8,11,14,17,20, .......,50** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
    A) 11  
    B) 13  
    C) 15  
@@ -8790,40 +8646,48 @@
 
    </details>
 
-## Average & Age Problems (13)
+## Average & Age Problems (12)
 
-1. **The average temperature for the first 4 days of a week is 40.2°C and that of the last 4 days is 41.3°C. If the average temperature for the whole week is 40.6°C, then temperature on the fourth day is— [ সপ্তাহের প্রথম ৪ দিনের গড় তাপমাত্রা 40.2°C, শেষ ৪ দিনের গড় 41.3°C। পুরো সপ্তাহের গড় = 40.6°C। চতুর্থ দিনের তাপমাত্রা কত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 497]]*  
-   (a)  
-   38. 5°C  
-   (b)  
-   41. 8°C  
-   (c)  
-   41. 3°C  
-   (d)  
-   40. 8°C
+1. **The average temperature for the first 4-days of a week is 40.2° C and that of the last 4-days is 41.3° C. If the average temperature for the whole week is 40.6° C, then temperature on the fourth day is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 497]]*  
+   (a) 38.5°C  
+   (b) 41.8°C  
+   (c) 41.3°C  
+   (d) 40.8°
 
-   answer: b —   
+   answer: b — 41.8°C  
 
    <details>
    <summary><b>Explanation</b></summary>
 
-   **Correct answer: (b) 41.8°C.** The first four days and the last four days of a 7-day week share one day, the 4th day. It is counted twice, so the extra amount is its temperature.
+   **Correct answer: (b) 41.8°C.** The first 4 days and the last 4 days together count 8 days, but a week has 7 — so the 4th day is counted twice: (160.8 + 165.2) − 284.2 = 41.8°C.
 
-   - Step 1: Sum of the first 4 days (days 1–4) $= 4 \times 40.2 = 160.8$.
-   - Step 2: Sum of the last 4 days (days 4–7) $= 4 \times 41.3 = 165.2$.
-   - Step 3: Sum of the whole week (days 1–7) $= 7 \times 40.6 = 284.2$.
-   - Step 4: Adding Step 1 and Step 2 gives $160.8 + 165.2 = 326.0$, which counts day 4 twice.
-   - Step 5: Day 4 $= 326.0 - 284.2 = 41.8$°C.
+   **Working**
+
+   Use **Sum = Average × Count**.
+
+   - First 4 days (day 1–4): 4 × 40.2 = 160.8
+   - Last 4 days (day 4–7): 4 × 41.3 = 165.2
+   - Whole week (7 days): 7 × 40.6 = 284.2
+
+   Day 4 is in both groups, so:
+
+   160.8 + 165.2 = 284.2 + (day 4)
+
+   326.0 = 284.2 + (day 4)
+
+   Day 4 = 326.0 − 284.2 = **41.8°C**
 
    **Why the other options are wrong**
 
-   - (a) 38.5°C, (c) 41.3°C and (d) 40.8°C do not satisfy the sums above. (41.3 is just the second average copied as an answer.)
+   - (a) 38.5°C, (c) 41.3°C, (d) 40.8°C — none of them makes the two 4-day sums add up to the weekly sum plus the common day; only 41.8 does.
+   - (c) 41.3 is the average of the last 4 days, a common trap.
 
    **Remember for the exam**
 
-   - Overlap formula: common item = (sum of first group + sum of second group) − total sum.
-   - Sum = average × count. Turn every average into a sum before adding or subtracting.
-   - The same method works for "first 6 and last 6 innings out of 11", etc.
+   - Common item = (sum of first group + sum of second group) − total.
+   - 7-day week split as "first 4 + last 4" → the **4th day** is common.
+   - "First 6 + last 6" of 11 numbers → the **6th number** is common.
+   - Always turn averages into sums before adding or subtracting.
 
    </details>
 
@@ -9046,50 +8910,7 @@
 
    </details>
 
-7. **The average temperature for the first 4-days of a week is 40.2° C and that of the last 4-days is 41.3° C. If the average temperature for the whole week is 40.6° C, then temperature on the fourth day is-** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
-   (a) 38.5°C  
-   (b) 41.8°C  
-   (c) 41.3°C  
-   (d) 40.8°
-
-   answer: b — 41.8°C  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) 41.8°C.** The first 4 days and the last 4 days together count 8 days, but a week has 7 — so the 4th day is counted twice: (160.8 + 165.2) − 284.2 = 41.8°C.
-
-   **Working**
-
-   Use **Sum = Average × Count**.
-
-   - First 4 days (day 1–4): 4 × 40.2 = 160.8
-   - Last 4 days (day 4–7): 4 × 41.3 = 165.2
-   - Whole week (7 days): 7 × 40.6 = 284.2
-
-   Day 4 is in both groups, so:
-
-   160.8 + 165.2 = 284.2 + (day 4)
-
-   326.0 = 284.2 + (day 4)
-
-   Day 4 = 326.0 − 284.2 = **41.8°C**
-
-   **Why the other options are wrong**
-
-   - (a) 38.5°C, (c) 41.3°C, (d) 40.8°C — none of them makes the two 4-day sums add up to the weekly sum plus the common day; only 41.8 does.
-   - (c) 41.3 is the average of the last 4 days, a common trap.
-
-   **Remember for the exam**
-
-   - Common item = (sum of first group + sum of second group) − total.
-   - 7-day week split as "first 4 + last 4" → the **4th day** is common.
-   - "First 6 + last 6" of 11 numbers → the **6th number** is common.
-   - Always turn averages into sums before adding or subtracting.
-
-   </details>
-
-8. **M is older than N but younger than O. If m, n and o are the ages of M, N and O respectively, then which of the following is true?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
+7. **M is older than N but younger than O. If m, n and o are the ages of M, N and O respectively, then which of the following is true?** *[Combined Bank Officer (IT) 04.10.2024 compact it 11 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 892]*  
    (a) n<m<o  
    (b) m<n<o  
    (c) o<n<m  
@@ -9125,7 +8946,7 @@
 
    </details>
 
-9. **মাতা ও তিন পুত্রের বয়সের গড় অপেক্ষা পিতা ও তিন পুত্রের বয়সের গড় ২.৫ বছর বেশি। পিতার বয়স ৫০ বছর হলে মাতার বয়স কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
+8. **মাতা ও তিন পুত্রের বয়সের গড় অপেক্ষা পিতা ও তিন পুত্রের বয়সের গড় ২.৫ বছর বেশি। পিতার বয়স ৫০ বছর হলে মাতার বয়স কত?** *[PGCB Assistant Engineer (CSE) 05.04.2024 compact it 2 (ET: BUET)]*  
    ক. ৪৫ বছর  
    খ. ৪০ বছর  
    গ. ৩৫ বছর  
@@ -9169,7 +8990,7 @@
 
    </details>
 
-10. **If age is P times then y after 6 years x age is 17 then find the age of y with respect to p.** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
+9. **If age is P times then y after 6 years x age is 17 then find the age of y with respect to p.** *[BDCCL; Assistant Manager (Cloud) 14/10/2022 compact it 73 (ET: N/A)]*  
    (a) 11p  
    (b) 11p+6  
    (c) P+6  
@@ -9210,7 +9031,7 @@
 
    </details>
 
-11. **5 years ago the ration of father's age to son's age was 5:1 and 2 years later father's age will be 3 times his son's age. What is the ration of their present age?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+10. **5 years ago the ration of father's age to son's age was 5:1 and 2 years later father's age will be 3 times his son's age. What is the ration of their present age?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. 5:2  
    b. 7:3  
    c. 10:3  
@@ -9261,7 +9082,7 @@
 
    </details>
 
-12. **A mother said to her daughter, "I was as old as you are at present at the time of your birth." If the mother's age is 38 years now, the daughter's age five years back was-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+11. **A mother said to her daughter, "I was as old as you are at present at the time of your birth." If the mother's age is 38 years now, the daughter's age five years back was-** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) 19  
    (b) 15  
    (c) 14  
@@ -9303,7 +9124,7 @@
 
    </details>
 
-13. **The average of 5 consecutive integers starting with m as the first integer is n. Then n = ?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
+12. **The average of 5 consecutive integers starting with m as the first integer is n. Then n = ?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 971]*  
    (a) 5m  
    (b) m+3  
    (c) m+2  

@@ -1,7 +1,7 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 172 questions
+**Table of Contents** — 7 subtopics · 169 questions
 
-- [Java Programming (72)](#java-programming-72)
+- [Java Programming (69)](#java-programming-69)
 - [Polymorphism & Overloading (28)](#polymorphism--overloading-28)
   - [Polymorphism & Overloading (16)](#polymorphism--overloading-16)
   - [Abstract Classes (3)](#abstract-classes-3)
@@ -16,7 +16,7 @@
 
 ---
 
-## Java Programming (72)
+## Java Programming (69)
 
 1. **Which keyword is used to include classes from another package?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 295], [Combined Bank Officer (IT) 2026 nipu bhai mcq 313], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 806]*  
    (a) include  
@@ -184,7 +184,38 @@
 
    </details>
 
-5. **Read the following statement in a Java program that compiles and executes-** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 909]*  
+5. **A collection of objects that use common structure and a common behavior is knownas-** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 904]*  
+   (a) Object  
+   (b) Entity  
+   (c) Instance  
+   (d) Class
+
+   answer: d — Class  
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Class.** A class is a group of objects that share the same structure (attributes) and the same behaviour (methods). It is the blueprint; each object is one thing built from it.
+
+   This is Grady Booch's classic definition: "A class is a set of objects that share a common structure and a common behavior." For example, the class `Dog` defines that every dog has a `breed` and `age` and can `bark()`. Each real dog, such as `tommy` or `bruno`, is an object of that class with its own values.
+
+   ![A Dog class shown as a blueprint with attributes and behaviours, and several dog objects created from it](images/oop-class-blueprint-object-instance-dog.webp)
+   *Figure: One class (blueprint) and the objects (instances) created from it. Source: GeeksforGeeks.*
+
+   **Why the other options are wrong:**
+   - (a) An object is a single member of the class, not the whole collection.
+   - (b) An entity is a database (ER-model) term for a real-world thing; it is not the OOP name for this group.
+   - (c) An instance is just another word for one object of a class.
+
+   **Remember for the exam:**
+   - Class = logical template, uses no memory for data until objects are made.
+   - Object = instance of a class; has *state* (field values), *behaviour* (methods) and *identity*.
+   - Creating an object from a class is called *instantiation*.
+   - Four pillars of OOP: encapsulation, abstraction, inheritance, polymorphism.
+
+   </details>
+
+6. **Read the following statement in a Java program that compiles and executes-** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 909], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
    **submarine.dive (depth); What can you say for sure?**  
    (a) depth must be an int  
    (b) dive must be the name of an instance field  
@@ -216,7 +247,7 @@
 
    </details>
 
-6. **What type of variable should be used to store data that is important throughout an object's lifespan?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 899]*  
+7. **What type of variable should be used to store data that is important throughout an object's lifespan?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 899], [Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 504]]*  
    (a) A reference variable  
    (b) A method variable  
    (c) An instance variable  
@@ -256,127 +287,7 @@
 
    </details>
 
-7. **A collection of objects that use common structure and a common behavior is knownas-** *[Combined Bank Officer (IT) 04.10.2024 compact it 16 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 904]*  
-   (a) Object  
-   (b) Entity  
-   (c) Instance  
-   (d) Class
-
-   answer: d — Class  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (d) Class.** A class is a group of objects that share the same structure (attributes) and the same behaviour (methods). It is the blueprint; each object is one thing built from it.
-
-   This is Grady Booch's classic definition: "A class is a set of objects that share a common structure and a common behavior." For example, the class `Dog` defines that every dog has a `breed` and `age` and can `bark()`. Each real dog, such as `tommy` or `bruno`, is an object of that class with its own values.
-
-   ![A Dog class shown as a blueprint with attributes and behaviours, and several dog objects created from it](images/oop-class-blueprint-object-instance-dog.webp)
-   *Figure: One class (blueprint) and the objects (instances) created from it. Source: GeeksforGeeks.*
-
-   **Why the other options are wrong:**
-   - (a) An object is a single member of the class, not the whole collection.
-   - (b) An entity is a database (ER-model) term for a real-world thing; it is not the OOP name for this group.
-   - (c) An instance is just another word for one object of a class.
-
-   **Remember for the exam:**
-   - Class = logical template, uses no memory for data until objects are made.
-   - Object = instance of a class; has *state* (field values), *behaviour* (methods) and *identity*.
-   - Creating an object from a class is called *instantiation*.
-   - Four pillars of OOP: encapsulation, abstraction, inheritance, polymorphism.
-
-   </details>
-
-8. **Read the following statement in a Java program that compiles and executes: submarine.dive(depth); What can you say for sure?[ জাভা প্রোগ্রামের submarine.dive(depth); স্টেটমেন্টটি থেকে আপনি নিশ্চিতভাবে কী বলতে পারেন? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 512]]*  
-   (a) depth must be an int  
-   (b) dive must be the name of an instance field  
-   (c) dive must be a method  
-   (d) submarine must be the name of a class
-
-   answer: c — dive must be a method  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) dive must be a method.** In Java, a name followed by parentheses with arguments, like `dive(depth)`, is always a method call.
-
-   A **method** is a block of code inside a class that does a job and can take inputs called *arguments*. The statement `submarine.dive(depth);` has three parts:
-
-   - `submarine` — something on which a method can be called,
-   - `.` — the member-access operator,
-   - `dive(depth)` — a call to the method `dive` with one argument, `depth`.
-
-   Fields (variables inside a class) are never followed by `( )`, so the parentheses prove that `dive` is a method. Nothing else is certain:
-
-   ```java
-   class Submarine {
-       void dive(double depth) { }        // depth could be double
-       static void dive2(int d) { }
-   }
-   Submarine submarine = new Submarine(); // submarine is a variable here
-   submarine.dive(50);                    // an int argument also works
-   ```
-
-   **Why the other options are wrong**
-
-   - (a) depth must be an int — the parameter could be `double`, `long`, `Integer`, a `String`, or any type the method accepts.
-   - (b) dive must be the name of an instance field — a field cannot be called with `( )`.
-   - (d) submarine must be the name of a class — it could be a class (calling a static method) **or** a reference variable holding an object. By Java naming convention a lowercase name is usually a variable.
-
-   **Remember for the exam**
-
-   - `name(...)` → method call; `name` without `( )` → field or variable.
-   - `ClassName.method()` → usually a static method; `object.method()` → instance method.
-   - Naming convention: classes start with an uppercase letter (`Submarine`), methods and variables with lowercase (`dive`, `depth`), constants are ALL_CAPS.
-
-   </details>
-
-9. **What type of variable should be used to store data that is important throughout an object’s life span?[ একটি অবজেক্টের জীবনকাল জুড়ে গুরুত্বপূর্ণ ডেটা সংরক্ষণ করতে কোন ধরনের ভেরিয়েবল ব্যবহার করা উচিত? ]** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 504]]*  
-   (a) A reference variable  
-   (b) A method variable  
-   (c) An instance variable  
-   (d) A parameter variable
-
-   answer: c — An instance variable  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) An instance variable.** An instance variable is created when the object is created and lives as long as the object lives, so it is the right place for data the object needs throughout its life.
-
-   In OOP, a **class** is a blueprint and an **object** is one thing built from it. Variables declared inside a class but outside any method are **instance variables** (also called *fields* or *attributes*). Every object gets its own copy, and the values stay there between method calls. For example, a `BankAccount` object keeps its `balance` for its whole life, so `balance` should be an instance variable.
-
-   ```java
-   class BankAccount {
-       private double balance;          // instance variable: lives with the object
-
-       void deposit(double amount) {    // amount: parameter variable
-           double fee = 0.5;            // fee: local (method) variable
-           balance = balance + amount - fee;
-       }
-   }
-   ```
-
-   `amount` and `fee` disappear when `deposit()` ends, but `balance` keeps its value.
-
-   Why the other options are wrong:
-
-   - **(a) A reference variable** – any variable that holds an object's address; it describes the *type*, not how long the data lives. A local reference dies when its method ends.
-   - **(b) A method variable** – a local variable that exists only while the method runs.
-   - **(d) A parameter variable** – receives a value when the method is called and disappears when the method returns.
-
-   **Remember for the exam**
-
-   | Variable | Declared | Lifetime | Default value (Java) |
-   |---|---|---|---|
-   | Local | Inside a method/block | Until the method/block ends | None (must initialise) |
-   | Parameter | In method header | Until the method returns | Value passed by caller |
-   | Instance | In class, no `static` | As long as the object | 0, false or null |
-   | Class (static) | In class, with `static` | Whole program; shared by all objects | 0, false or null |
-
-   </details>
-
-10. **Which of the following statements about abstract classes and interfaces in Java is correct?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
+8. **Which of the following statements about abstract classes and interfaces in Java is correct?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
    a) An abstract class can implement multiple interfaces.  
    b) An interface can have concrete methods (methods with a body).  
    c) An abstract class cannot have any method implementations.  
@@ -415,7 +326,7 @@
 
    </details>
 
-11. **Which of the following correctly describes the meaning of "Class", "&&", and "&" in Java?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
+9. **Which of the following correctly describes the meaning of "Class", "&&", and "&" in Java?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
    a) Class is a keyword to define a new class; && is a bitwise AND operator; & is a logical AND operator.  
    b) Class is used to create objects; && is a bitwise OR operator; & is a logical OR operator.  
    c) Class is used to create objects; && is a logical OR operator; & is a bitwise OR operator.  
@@ -452,7 +363,7 @@
 
    </details>
 
-12. **What is Java's machine code?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
+10. **What is Java's machine code?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
    a) Java source code is directly executed by the CPU.  
    b) Java source code is compiled into platform-specific machine code by the Java compiler.  
    c) Java source code is compiled into assembly code, which is then executed by the CPU.  
@@ -487,7 +398,7 @@
 
    </details>
 
-13. **What is the output of this Java program?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 compact it 154 (ET: DU)]*
+11. **What is the output of this Java program?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 compact it 154 (ET: DU)]*
    ```java
    class Test{
    int i=1;
@@ -533,7 +444,7 @@
 
    </details>
 
-14. **Interfaces in Java are meant to be-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
+12. **Interfaces in Java are meant to be-** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 346]]*  
    a) Extended  
    b) Implemented  
    c) Overridden  
@@ -568,7 +479,7 @@
 
    </details>
 
-15. **What is the output of this Java program? [ নিচের Java প্রোগ্রামটির আউটপুট কী হবে? ] class Test \{
+13. **What is the output of this Java program? [ নিচের Java প্রোগ্রামটির আউটপুট কী হবে? ] class Test \{
 
     int i = 1;
 
@@ -632,49 +543,7 @@ public class main\{
 
    </details>
 
-16. **Interfaces in Java are meant to be— [ জাভাতে ইন্টারফেস (Interfaces) ব্যবহারের উদ্দেশ্য কী? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 346]]*  
-   (a) Extended  
-   (b) Implemented  
-   (c) Overridden  
-   (d) Used by creating object
-
-   answer: b — Implemented  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Implemented.** In Java an interface is meant to be implemented: a class uses the `implements` keyword and gives bodies to the interface's abstract methods.
-
-   An *interface* is like a contract. It lists method names (mostly abstract, i.e. without bodies) that a class promises to provide. It is used to achieve *abstraction* (showing what to do, hiding how) and *multiple inheritance* of type, because a class can extend only one class but can implement many interfaces.
-
-   ```java
-   interface Shape {
-       double area();
-   }
-
-   class Circle implements Shape {
-       double r = 2;
-       public double area() {
-           return 3.14 * r * r;
-       }
-   }
-   ```
-
-   Here `Circle` implements `Shape` and must write the body of `area()`; otherwise `Circle` must be declared abstract.
-
-   **Why the other options are wrong**
-   - **(a) Extended** – a *class* cannot extend an interface. (Only another interface can extend an interface.)
-   - **(c) Overridden** – methods are overridden, not interfaces themselves.
-   - **(d) Used by creating object** – you cannot create an object of an interface with `new`.
-
-   **Remember for the exam**
-   - Class → interface: `implements`; interface → interface: `extends`; class → class: `extends`.
-   - A class can implement **many** interfaces but extend only **one** class.
-   - Interface variables are `public static final` by default; methods are `public abstract` (Java 8+ also allows `default` and `static` methods).
-
-   </details>
-
-17. **What are the inbuit classes?** *[BCC Assistant Programmer 11.11.2023 compact it 35 (ET: N/A)]*  
+14. **What are the inbuit classes?** *[BCC Assistant Programmer 11.11.2023 compact it 35 (ET: N/A)]*  
    **Ans:** Predefined Method
 
    <details>
@@ -701,7 +570,7 @@ public class main\{
 
    </details>
 
-18. **What is syntax for call static method in class?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+15. **What is syntax for call static method in class?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** class name, Method name
 
    <details>
@@ -729,7 +598,7 @@ public class main\{
 
    </details>
 
-19. **What does runFinalize() do?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
+16. **What does runFinalize() do?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** The runFinalization() method is a part of the Runtime class, and its purpose is to trigger the execution of the finalization methods of any objects that are awaiting finalization. Its sentence structure is as follows: public void runFinalization()
 
    <details>
@@ -757,7 +626,7 @@ public class main\{
 
    </details>
 
-20. **What is the result of compiling and running the following code?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*
+17. **What is the result of compiling and running the following code?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 27 (ET: BIBM)]*
    ```java
    public class Test{
    public static void main(String[] args) {
@@ -800,7 +669,7 @@ public class main\{
 
    </details>
 
-21. **The number of values a function can return at a time?** *[NPCBL (Software) 2023 nipu bhai mcq 297], [nipu bhai mcq clouditorg exam]*  
+18. **The number of values a function can return at a time?** *[NPCBL (Software) 2023 nipu bhai mcq 297], [nipu bhai mcq clouditorg exam]*  
    (a) 1  
    (b) 2  
    (c) 0  
@@ -839,7 +708,7 @@ public class main\{
 
    </details>
 
-22. **Find the correct output: System.out.print('D' + 'E'+ 'F');** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
+19. **Find the correct output: System.out.print('D' + 'E'+ 'F');** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)]*  
    a) 137  
    b) DEF  
    c) 207  
@@ -873,7 +742,7 @@ public class main\{
 
    </details>
 
-23. **Find the output of the following code:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*
+20. **Find the output of the following code:** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*
    ```java
    int a=15, b=15;
    if((a-100) == (b-a)) System.out.print(b+a) ;
@@ -914,7 +783,7 @@ public class main\{
 
    </details>
 
-24. **Java Virtual Machine is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 927]*  
+21. **Java Virtual Machine is-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 927]*  
    (a) Acts as a full-fledged hypervisor  
    (b) Converts bytecodes to Operating System dependent code  
    (c) Is known as the Compiler of Java programming language  
@@ -951,7 +820,7 @@ public class main\{
 
    </details>
 
-25. **What is the output of this Java program?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)]*
+22. **What is the output of this Java program?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)]*
    ```java
    class Test {
    int i;
@@ -998,7 +867,7 @@ public class main\{
 
    </details>
 
-26. **Which of the following is not a method of the Thread class?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)], [nipu bhai mcq clouditorg exam], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 941]*  
+23. **Which of the following is not a method of the Thread class?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)], [nipu bhai mcq clouditorg exam], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 941]*  
    a. sleep (long msec)  
    b. stop()  
    c. go()  
@@ -1039,7 +908,7 @@ public class main\{
 
    </details>
 
-27. **What will be the output of the following Java program?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 918], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 942], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 958], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 989]*
+24. **What will be the output of the following Java program?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 918], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 942], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 958], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 989]*
    ```java
    class Test {
        int i;
@@ -1087,7 +956,7 @@ public class main\{
 
    </details>
 
-28. **Converting a primitive type data into its corresponding wrapper class object instance is called-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 86 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 918], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 943]*  
+25. **Converting a primitive type data into its corresponding wrapper class object instance is called-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 86 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 918], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 943]*  
    a. Boxing  
    b. Wrapping  
    c. Instantiation  
@@ -1131,7 +1000,7 @@ public class main\{
 
    </details>
 
-29. **Which of the following statements is correct regarding abstract classes?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 942]*  
+26. **Which of the following statements is correct regarding abstract classes?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 942]*  
    a. An abstract class cannot be extended  
    b. A subclass of a non-abstract superclass cannot be abstract  
    c. A subclass can override a concreate method in a superclass to declare it abstract  
@@ -1166,7 +1035,7 @@ public class main\{
 
    </details>
 
-30. **What is the output of this Java program?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)]*
+27. **What is the output of this Java program?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)]*
    ```java
    class Test {
    int i;
@@ -1209,7 +1078,7 @@ public class main\{
 
    </details>
 
-31. **Which of the following statements is/are true about Inheritance in Java?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)]*  
+28. **Which of the following statements is/are true about Inheritance in Java?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)]*  
    i) Private methods are final  
    ii) Protected methods are final  
    iii) Private methods cannot be overridden  
@@ -1253,7 +1122,7 @@ public class main\{
 
    </details>
 
-32. **Which of the following statements is not true for Java Language?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
+29. **Which of the following statements is not true for Java Language?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
    a) The number 1 can be used instead of the keyword ‘true’  
    b) Trying to store a fraction value in an ‘int’ datatype causes compile error  
    c) Static members of a class can be accessed without creating objects of that class  
@@ -1280,7 +1149,7 @@ public class main\{
 
    </details>
 
-33. **Which information is not correct for any constructor of a java class?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 954], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 981], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 987]*  
+30. **Which information is not correct for any constructor of a java class?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 164 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 954], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 981], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 987]*  
    a) Constructor is not inherited  
    b) Constructor has no return type  
    c) Constructor can be final  
@@ -1313,7 +1182,7 @@ public class main\{
 
    </details>
 
-34. **Which of the followings can be used in a Java Server Page (JSP) page?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967]*  
+31. **Which of the followings can be used in a Java Server Page (JSP) page?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 155 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967]*  
    a) HTML  
    b) AJAX  
    c) JSTL  
@@ -1357,7 +1226,7 @@ public class main\{
 
    </details>
 
-35. **Find the output of following Java code line: System.out.println (math.floor (-7.4)** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)]*  
+32. **Find the output of following Java code line: System.out.println (math.floor (-7.4)** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)]*  
    A) -7  
    B) -7.4  
    C) -8  
@@ -1400,7 +1269,7 @@ public class main\{
 
    </details>
 
-36. **In Java, which operator is used to create an object?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)]*  
+33. **In Java, which operator is used to create an object?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 216 (ET: AUST)]*  
    A) class  
    B) scanf  
    C) print  
@@ -1437,7 +1306,7 @@ public class main\{
 
    </details>
 
-37. **Which of the following is a valid declaration to create an object of class Box?** *[Combined Bank Assistant Programmer 2019 nipu bhai mcq 295]*  
+34. **Which of the following is a valid declaration to create an object of class Box?** *[Combined Bank Assistant Programmer 2019 nipu bhai mcq 295]*  
    (a) Box obj = new Box();  
    (b) Box obj =new Box;  
    (c) obj = new Box();  
@@ -1470,7 +1339,7 @@ public class main\{
 
    </details>
 
-38. **Which of the following format is a correct format for declaration of function?** *[Combined Bank Assistant Programmer 2019 nipu bhai mcq 298], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 316]*  
+35. **Which of the following format is a correct format for declaration of function?** *[Combined Bank Assistant Programmer 2019 nipu bhai mcq 298], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 316]*  
    (a) return-type function-name(argument type);  
    (b) return-type function-name(argument type){}  
    (c) return-type (argument type) function-name;  
@@ -1512,7 +1381,7 @@ public class main\{
 
    </details>
 
-39. **In Java, which operator is used to create an object** *[Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 311], [Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 314]*  
+36. **In Java, which operator is used to create an object** *[Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 311], [Probashi Kallyan Bank Assistant Programmer 2019 nipu bhai mcq 314]*  
    (a) class  
    (b) scanf  
    (c) print  
@@ -1549,7 +1418,7 @@ public class main\{
 
    </details>
 
-40. **Which of the following is not an operator in Java?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
+37. **Which of the following is not an operator in Java?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
    A) instanceof  
    B) sizeof  
    C) new  
@@ -1591,7 +1460,7 @@ public class main\{
 
    </details>
 
-41. **Find the output of following Java code line:** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
+38. **Find the output of following Java code line:** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 313], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1016]*  
    ```java
    System.out.println(math.floor(-7.4)
    ```
@@ -1638,7 +1507,7 @@ public class main\{
 
    </details>
 
-42. **Which of the following is an incorrect statement about packages?** *[Combined Bank Senior Officer (IT/ICT) 2019 nipu bhai mcq 297], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 314], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
+39. **Which of the following is an incorrect statement about packages?** *[Combined Bank Senior Officer (IT/ICT) 2019 nipu bhai mcq 297], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 314], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
    (a) Package defines a namespace in which classes are stored  
    (b) A package can contain other packages within  
    (c) Java uses file system directories to store packages  
@@ -1672,7 +1541,7 @@ public class main\{
 
    </details>
 
-43. **Which keyword must be used to inherit class in java?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 236 (ET: N/A)]*  
+40. **Which keyword must be used to inherit class in java?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 236 (ET: N/A)]*  
    A) extends  
    B) super  
    C) this  
@@ -1714,7 +1583,7 @@ public class main\{
 
    </details>
 
-44. **A class that is inherited in java is called a ________.** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 236 (ET: N/A)]*  
+41. **A class that is inherited in java is called a ________.** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 236 (ET: N/A)]*  
    A) sub class  
    B) super class  
    C) state class  
@@ -1760,7 +1629,7 @@ public class main\{
 
    </details>
 
-45. **In java, which operator is used to create an object?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)]*  
+42. **In java, which operator is used to create an object?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)]*  
    A) class  
    B) scanf  
    C) print  
@@ -1797,7 +1666,7 @@ public class main\{
 
    </details>
 
-46. **In java, which one will be used for comprising whether the two String object str1 and str2 are same?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
+43. **In java, which one will be used for comprising whether the two String object str1 and str2 are same?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
    A) str1=str2  
    B) str1.equalsIgnoreCase(str2)  
    C) str1==str2  
@@ -1846,7 +1715,7 @@ public class main\{
 
    </details>
 
-47. **Which of these data types is used by operating system to manage the Recursion in Java?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 314]*  
+44. **Which of these data types is used by operating system to manage the Recursion in Java?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 314]*  
    A) Array  
    B) Stack  
    C) Queue  
@@ -1890,7 +1759,7 @@ public class main\{
 
    </details>
 
-48. **Which of the following is an incorrect statement about packages?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)]*  
+45. **Which of the following is an incorrect statement about packages?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)]*  
    A) Package defines a namespace in which classes are stored  
    B) A package can contain other packages within  
    C) A package can be renamed without renaming the directory, in which the classes are stored  
@@ -1924,7 +1793,7 @@ public class main\{
 
    </details>
 
-49. **Which component is used to compile, debug and execute in Java program?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)]*  
+46. **Which component is used to compile, debug and execute in Java program?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)]*  
    A) JVM  
    B) JDK  
    C) JIT  
@@ -1964,7 +1833,7 @@ public class main\{
 
    </details>
 
-50. **int C=10; System.out.println(C--); gives a output of-** *[Combined Bank Senior Officer (IT) 2018 compact it 224 (ET: DU)]*  
+47. **int C=10; System.out.println(C--); gives a output of-** *[Combined Bank Senior Officer (IT) 2018 compact it 224 (ET: DU)]*  
    A) 10  
    B) 11  
    C) 9  
@@ -2014,7 +1883,7 @@ public class main\{
 
    </details>
 
-51. **What type of reference should be used in vector arithmetic in C++?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 314]*  
+48. **What type of reference should be used in vector arithmetic in C++?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 314]*  
    (a) Dynamic  
    (b) const  
    (c) a and b  
@@ -2056,7 +1925,7 @@ public class main\{
 
    </details>
 
-52. **Multi Threaded programs are ----------------** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 315]*  
+49. **Multi Threaded programs are ----------------** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 315]*  
    (a) Lesser prone to deadlocks  
    (b) more porn to deadlocks  
    (c) not at all prone to deadlock  
@@ -2089,7 +1958,7 @@ public class main\{
 
    </details>
 
-53. **Which of the following is a valid declaration titan object of class Box?** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 315]*  
+50. **Which of the following is a valid declaration titan object of class Box?** *[Combined Bank Assistant Programmer 2018 nipu bhai mcq 315]*  
    (a) Box obj = new Box();  
    (b) Box obj =new Box;  
    (c) obj = new Box();  
@@ -2122,7 +1991,7 @@ public class main\{
 
    </details>
 
-54. **What is the value of d after this line of code has been executed?** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025], [ICB Assistant Programmer 2017 nipu bhai mcq 1032]*
+51. **What is the value of d after this line of code has been executed?** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025], [ICB Assistant Programmer 2017 nipu bhai mcq 1032]*
    ```java
    double d = Math.round(2.5 + Math.random());
    ```
@@ -2171,7 +2040,7 @@ public class main\{
 
    </details>
 
-55. **In java, which operator is used to create an object?** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1026], [ICB Assistant Programmer 2017 nipu bhai mcq 1034]*  
+52. **In java, which operator is used to create an object?** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1026], [ICB Assistant Programmer 2017 nipu bhai mcq 1034]*  
    A) class  
    B) scanf  
    C) print  
@@ -2208,7 +2077,7 @@ public class main\{
 
    </details>
 
-56. **Which of the following produce an answer that is closest in value to a double, d, while not being greater than d?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 236 (ET: N/A)], [Combined Bank Maintenance Engineer 2018 compact it 229 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1026], [ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
+53. **Which of the following produce an answer that is closest in value to a double, d, while not being greater than d?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 236 (ET: N/A)], [Combined Bank Maintenance Engineer 2018 compact it 229 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1026], [ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
    A) (int.Math.min(d))  
    B) (int.Math.max(d))  
    C) int.Math.abs(d))  
@@ -2247,7 +2116,7 @@ public class main\{
 
    </details>
 
-57. **Which component is used to compile, Debug and execute java program?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 315], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
+54. **Which component is used to compile, Debug and execute java program?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 315], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
    (a) JVM  
    (b) JDK  
    (c) JIT  
@@ -2284,7 +2153,7 @@ public class main\{
 
    </details>
 
-58. **What is the output of the following Java code?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*
+55. **What is the output of the following Java code?** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*
    ```java
    int C = 10;
    System.out.println(C--);
@@ -2339,7 +2208,7 @@ public class main\{
 
    </details>
 
-59. **Which one of these interfaces is implemented by thread class?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
+56. **Which one of these interfaces is implemented by thread class?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 237 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
    A) Set  
    B) Connections  
    C) Runnable  
@@ -2383,7 +2252,7 @@ public class main\{
 
    </details>
 
-60. **Which of the keywords can be used in a subclass to call the constructor of superclass?** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 315], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
+57. **Which of the keywords can be used in a subclass to call the constructor of superclass?** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 315], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
    A) Extent  
    B) Extends  
    C) Super  
@@ -2437,7 +2306,7 @@ public class main\{
 
    </details>
 
-61. **Multiple inheritances in Java can be implemented using which of the following?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 314], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
+58. **Multiple inheritances in Java can be implemented using which of the following?** *[Combined Bank Senior Officer (IT) 2018 compact it 220 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 314], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1027]*  
    A) Interfaces  
    B) Multithreading  
    C) Protected methods  
@@ -2481,7 +2350,7 @@ public class main\{
 
    </details>
 
-62. **Which of the following is a valid declaration of an object of class Box?** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1021]*  
+59. **Which of the following is a valid declaration of an object of class Box?** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1021]*  
    A) Box obj = new Box();  
    B) Box obj = new Box;  
    C) obj = new Box();  
@@ -2514,7 +2383,7 @@ public class main\{
 
    </details>
 
-63. **Source code is a(an) ----------------** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 315], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
+60. **Source code is a(an) ----------------** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 315], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
    (a) Program  
    (b) List of commands  
    (c) Source of variables  
@@ -2553,7 +2422,7 @@ public class main\{
 
    </details>
 
-64. **In Java, which operator is used to create an object ---** *[ICB Assistant Programmer 2017 nipu bhai mcq 295], [ICB Assistant Programmer 2017 nipu bhai mcq 298]*  
+61. **In Java, which operator is used to create an object ---** *[ICB Assistant Programmer 2017 nipu bhai mcq 295], [ICB Assistant Programmer 2017 nipu bhai mcq 298]*  
    (a) class  
    (b) new  
    (c) print  
@@ -2591,7 +2460,7 @@ public class main\{
 
    </details>
 
-65. **In Java, which one is used to check whether the two String objects str1 and str2 are the same?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1037]*  
+62. **In Java, which one is used to check whether the two String objects str1 and str2 are the same?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1037]*  
    (a) str1 == str2  
    (b) str1.equalsIgnoreCase(str2)  
    (c) str1 == str2  
@@ -2640,7 +2509,7 @@ public class main\{
 
    </details>
 
-66. **A class that is inherited in java is called a ________.** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
+63. **A class that is inherited in java is called a ________.** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)], [ICB Assistant Programmer 2017 nipu bhai mcq 1033]*  
    A) Subclass  
    B) Super class  
    C) Static class  
@@ -2688,7 +2557,7 @@ public class main\{
 
    </details>
 
-67. **In Java, which operator is used to create an object-** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
+64. **In Java, which operator is used to create an object-** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
    A) Class  
    B) scanf  
    C) Print  
@@ -2729,7 +2598,7 @@ public class main\{
 
    </details>
 
-68. **In Java, which operator is used to create an object?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)]*  
+65. **In Java, which operator is used to create an object?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 251 (ET: N/A)]*  
    A) class  
    B) scanf  
    C) print  
@@ -2768,7 +2637,7 @@ public class main\{
 
    </details>
 
-69. **The value 9.87 to 10 when use?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 316]*  
+66. **The value 9.87 to 10 when use?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 316]*  
    (a) floor ()  
    (b) ceil()  
    (c) both  
@@ -2814,7 +2683,7 @@ public class main\{
 
    </details>
 
-70. **Java source code is compiled into ________** *[BREB Assistant General Manager (IT) 2016 compact it 256 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
+67. **Java source code is compiled into ________** *[BREB Assistant General Manager (IT) 2016 compact it 256 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
    A) Source Code  
    B) Byte Code  
    C) Object  
@@ -2850,7 +2719,7 @@ public class main\{
 
    </details>
 
-71. **Which one of these lists contains only Java programming language keywords?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
+68. **Which one of these lists contains only Java programming language keywords?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
    a. class, if, void, long, int, continue  
    b. goto, instanceof, native, finally, default, throws  
    c. try, virtual, throw, final, volatile, transient  
@@ -2887,7 +2756,7 @@ public class main\{
 
    </details>
 
-72. **Which method must be defined by a class implementing java.lang.Runnable interface?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
+69. **Which method must be defined by a class implementing java.lang.Runnable interface?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
    a. void run()  
    b. public void run()  
    c. public void start()  

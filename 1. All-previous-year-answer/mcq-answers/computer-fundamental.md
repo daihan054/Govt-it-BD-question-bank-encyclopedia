@@ -1,14 +1,14 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 216 questions
+**Table of Contents** — 7 subtopics · 213 questions
 
 - [Hardware Components & Peripherals (72)](#hardware-components--peripherals-72)
   - [Hardware Components & Peripherals (71)](#hardware-components--peripherals-71)
   - [Off-topic / Misplaced Questions (1)](#off-topic--misplaced-questions-1)
 - [Software Types & Classification (48)](#software-types--classification-48)
-- [Computer Fundamentals & Generations (35)](#computer-fundamentals--generations-35)
+- [Computer Fundamentals & Generations (33)](#computer-fundamentals--generations-33)
 - [ICT & Emerging Technology (29)](#ict--emerging-technology-29)
 - [Acronyms & Abbreviations (22)](#acronyms--abbreviations-22)
-- [Keyboard Shortcuts (8)](#keyboard-shortcuts-8)
+- [Keyboard Shortcuts (7)](#keyboard-shortcuts-7)
 - [Number Systems & Data Representation (2)](#number-systems--data-representation-2)
 
 <!-- TOC END -->
@@ -4021,7 +4021,7 @@
 
    </details>
 
-## Computer Fundamentals & Generations (35)
+## Computer Fundamentals & Generations (33)
 
 1. **What is the primary function of POST (Power-On Self-Test)?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Load the operating system  
@@ -4145,7 +4145,7 @@
 
    </details>
 
-5. **Which one is the first high level programming language?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
+5. **Which one is the first high level programming language?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
    A) C  
    B) COBOL  
    C) FORTRAN  
@@ -4180,7 +4180,7 @@
 
    </details>
 
-6. **Which one is the first search engine?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
+6. **Which one is the first search engine?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
    A) Google  
    B) Archie  
    C) Alta vista  
@@ -4215,83 +4215,7 @@
 
    </details>
 
-7. **Which one is the first high level programming language? [ প্রথম উচ্চ-স্তরের (High level) প্রোগ্রামিং ভাষা কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
-   (a) C  
-   (b) COBOL  
-   (c) FORTRAN  
-   (d) C++
-
-   answer: c — FORTRAN  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (c) FORTRAN.** FORTRAN, developed by John Backus's team at IBM and released in 1957, is the first high-level programming language that was actually implemented and widely used.
-
-   A **high-level language** lets programmers write in words and math formulas close to human language, instead of machine codes. A program called a **compiler** translates it into machine language. Before FORTRAN, programs were written in machine code or assembly, which was slow and error-prone. FORTRAN (FORmula TRANslation) was made for scientific and engineering calculations, and its compiler produced fast code, which convinced people that high-level languages were practical.
-
-   One fine point: Konrad Zuse designed *Plankalkül* in 1942–45, which is sometimes called the first high-level language *designed*, but it was not implemented until much later. Since it is not an option, FORTRAN is the standard exam answer.
-
-   **Why the other options are wrong**
-
-   - (a) C — created by Dennis Ritchie at Bell Labs in 1972.
-   - (b) COBOL — appeared in 1959–60, after FORTRAN; made for business data processing.
-   - (d) C++ — created by Bjarne Stroustrup in the early 1980s (released 1985).
-
-   **Remember for the exam**
-
-   | Language | Year | Creator / origin | Known for |
-   |---|---|---|---|
-   | FORTRAN | 1957 | John Backus, IBM | first widely used HLL, science |
-   | LISP | 1958 | John McCarthy | AI, list processing |
-   | COBOL | 1959 | CODASYL (Grace Hopper's influence) | business |
-   | BASIC | 1964 | Kemeny & Kurtz | beginners |
-   | Pascal | 1970 | Niklaus Wirth | teaching |
-   | C | 1972 | Dennis Ritchie | systems, UNIX |
-   | C++ | 1985 | Bjarne Stroustrup | C with classes |
-   | Java | 1995 | James Gosling, Sun | write once, run anywhere |
-   | Python | 1991 | Guido van Rossum | readability |
-
-   </details>
-
-8. **Which one is the first search engine? [ বিশ্বের প্রথম সার্চ ইঞ্জিন কোনটি? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 347]]*  
-   (a) Google  
-   (b) Archie  
-   (c) Alta vista  
-   (d) WAIS
-
-   answer: b — Archie  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (b) Archie.** Archie, released in 1990 by Alan Emtage at McGill University (Canada), is regarded as the first internet search engine.
-
-   A **search engine** is a program that collects and indexes information and lets users find it by typing keywords. Before the World Wide Web became popular, files were shared on **FTP** (File Transfer Protocol) servers. **Archie** (from the word *archive*, without the "v") regularly downloaded the file listings of public FTP sites and built a searchable index of **file names**. It did not index the text inside web pages, because the web was not in common use yet.
-
-   Why the other options are wrong:
-
-   - **(a) Google** — launched in 1998 by Larry Page and Sergey Brin; it came much later.
-   - **(c) AltaVista** — launched in 1995 by Digital Equipment Corporation; one of the first full-text **web** search engines, but not the first search engine.
-   - **(d) WAIS** (Wide Area Information Servers) — a 1991 text-searching system, after Archie.
-
-   **Remember for the exam**
-
-   | Year | Search tool | Point |
-   |---|---|---|
-   | 1990 | Archie | First internet search engine (FTP file names) |
-   | 1991 | Gopher / WAIS | Searched Gopher menus and documents |
-   | 1993 | W3Catalog, Aliweb | Early **web** search engines |
-   | 1994 | WebCrawler, Lycos, Yahoo! (directory) | WebCrawler first to index full page text |
-   | 1995 | AltaVista | Fast full-text web search |
-   | 1998 | Google | PageRank algorithm |
-   | 2009 | Bing | Microsoft |
-
-   - Veronica and Jughead were search tools for Gopher (names taken from the Archie comics).
-
-   </details>
-
-9. **Which of the following is the most commonly used encoding standard of Unicode?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+7. **Which of the following is the most commonly used encoding standard of Unicode?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
    (ক) UTF-6  
    (খ) UTF-7  
    (গ) UTF-8  
@@ -4325,7 +4249,7 @@
 
    </details>
 
-10. **নিচের কোনটি সর্বোচ্চ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
+8. **নিচের কোনটি সর্বোচ্চ?** *[BCIC Assistant Programmer 2022 compact it 62 (ET: BUET)]*  
    (ক) ১ গিগাবাইট  
    (খ) ১০০ মেগাবাইট  
    (গ) ১০০০ মেগাবাইট  
@@ -4364,7 +4288,7 @@
 
    </details>
 
-11. **Which was the world's first electronic computer?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
+9. **Which was the world's first electronic computer?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 124 (ET: N/A)]*  
    a. ENIAC  
    b. EDVAC  
    c. UNIVAC  
@@ -4398,7 +4322,7 @@
 
    </details>
 
-12. **EDSAC কম্পিউটার এ ডাটা সংরক্ষণের জন্য কি ধরণের মেমরি ব্যবহার হত?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
+10. **EDSAC কম্পিউটার এ ডাটা সংরক্ষণের জন্য কি ধরণের মেমরি ব্যবহার হত?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 120 (ET: N/A)]*  
    a) RAM  
    b) ROM  
    c) Mercury Delay  
@@ -4431,7 +4355,7 @@
 
    </details>
 
-13. **In which year were chips used inside the computer for the first time?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 928]*  
+11. **In which year were chips used inside the computer for the first time?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 107 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 928]*  
    (a) 1964  
    (b) 1974  
    (c) 1975  
@@ -4466,7 +4390,7 @@
 
    </details>
 
-14. **WWW (World Wide Web) এর জনক কে?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
+12. **WWW (World Wide Web) এর জনক কে?** *[BPSC Senior Instructor (MEW) 2021 compact it 142 (ET: N/A)]*  
    (ক) বিল গেটস  
    (খ) স্টিভ জবস  
    (গ) টিম বার্নস লি.  
@@ -4494,7 +4418,7 @@
 
    </details>
 
-15. **________ was a chess-playing computer developed by IBM?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
+13. **________ was a chess-playing computer developed by IBM?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
    a. Bright Red  
    b. Deep Blue  
    c. Light Green  
@@ -4525,7 +4449,7 @@
 
    </details>
 
-16. **How many bits are there in Unicode?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
+14. **How many bits are there in Unicode?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
    a. 8  
    b. 12  
    c. 16  
@@ -4561,7 +4485,7 @@
 
    </details>
 
-17. **When was first artificial satellite established?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
+15. **When was first artificial satellite established?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
    a. 1940  
    b. 1960  
    c. 1950  
@@ -4590,7 +4514,7 @@
 
    </details>
 
-18. **1 Terabyte ________ gigabyte in the decimal system?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
+16. **1 Terabyte ________ gigabyte in the decimal system?** *[Bangladesh Bank Data Entry Operator (IT) 2020 compact it 189 (ET: N/A)]*  
    a. 1000  
    b. 720  
    c. 1950  
@@ -4623,7 +4547,7 @@
 
    </details>
 
-19. **Who is known as the first computer programmer?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
+17. **Who is known as the first computer programmer?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
    a) Alan Turing  
    b) Ada Lovelace  
    c) Charles Babbage  
@@ -4652,7 +4576,7 @@
 
    </details>
 
-20. **English scientist ________ invented the World Wide Web in 1989.** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 150 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
+18. **English scientist ________ invented the World Wide Web in 1989.** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 150 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
    a) Vint Cerf  
    b) Robert Elliot Kahn  
    c) Alan Turing  
@@ -4679,7 +4603,7 @@
 
    </details>
 
-21. **All decimal values and integers are included in set of** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
+19. **All decimal values and integers are included in set of** *[Probashi Kallyan Bank Programmer: 2019 compact it 214 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
    A) whole numbers  
    B) natural numbers  
    C) real numbers  
@@ -4714,7 +4638,7 @@
 
    </details>
 
-22. **Who invented QWERTY keyboard?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
+20. **Who invented QWERTY keyboard?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
    A) Steve jobs  
    B) Christopher Latham Sholes  
    C) Brain Sams  
@@ -4741,7 +4665,7 @@
 
    </details>
 
-23. **Which of the following is the smallest size in the list?** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
+21. **Which of the following is the smallest size in the list?** *[Combined Bank Senior Officer (IT) 2018 compact it 223 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1030]*  
    A) Zettabyte  
    B) Gigabyte  
    C) Petabyte  
@@ -4777,7 +4701,7 @@
 
    </details>
 
-24. **Microprocessor is used first in which generation computers?** *[DESCO Assistant Engineer (CSE) 2016 compact it 257 (ET: N/A)]*  
+22. **Microprocessor is used first in which generation computers?** *[DESCO Assistant Engineer (CSE) 2016 compact it 257 (ET: N/A)]*  
    a. Second generation  
    b. Third generation  
    c. Fourth generation  
@@ -4814,7 +4738,7 @@
 
    </details>
 
-25. **On which aspect the analog computers are better than digital?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047], [nipu bhai mcq clouditorg exam]*  
+23. **On which aspect the analog computers are better than digital?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047], [nipu bhai mcq clouditorg exam]*  
    A) Speed  
    B) Accuracy  
    C) Reliability  
@@ -4849,7 +4773,7 @@
 
    </details>
 
-26. **How many numbers could ENIAC store in its internal memory?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
+24. **How many numbers could ENIAC store in its internal memory?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 240 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1047]*  
    A) 100  
    B) 20  
    C) 80  
@@ -4878,7 +4802,7 @@
 
    </details>
 
-27. **Which of the following is a class of computers based on model?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+25. **Which of the following is a class of computers based on model?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 241 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
    A) Digital Computers  
    B) Hybrid Computers  
    C) Analog Computers  
@@ -4913,7 +4837,7 @@
 
    </details>
 
-28. **Which of the following is not true?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+26. **Which of the following is not true?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
    A) Transistors are much smaller  
    B) Transistors produce low heat  
    C) Transistors were less reliable  
@@ -4948,7 +4872,7 @@
 
    </details>
 
-29. **Which was the most popular first-generation computer?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
+27. **Which was the most popular first-generation computer?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 242 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1048]*  
    A) IBM 1650  
    B) IBM 360  
    C) IBM 1130  
@@ -4977,7 +4901,7 @@
 
    </details>
 
-30. **Which of the following is not a form of data?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
+28. **Which of the following is not a form of data?** *[Bangladesh Bank Assistant Director (IT) 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Director (IT) 2016 nipu bhai mcq 1049]*  
    A) Numbers and characters  
    B) images  
    C) sound  
@@ -5010,7 +4934,7 @@
 
    </details>
 
-31. **Which is equivalent is 1GB?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)]*  
+29. **Which is equivalent is 1GB?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)]*  
    A) 1e+4B  
    B) 1e+6B  
    C) 1e+8B  
@@ -5043,7 +4967,7 @@
 
    </details>
 
-32. **CPU, ________ are the basic components of a computer system.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 261 (ET: N/A)]*  
+30. **CPU, ________ are the basic components of a computer system.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 261 (ET: N/A)]*  
    a. Keyboard and monitor  
    b. Main memory and I/O devices  
    c. Keyboard and I/O devices  
@@ -5078,7 +5002,7 @@
 
    </details>
 
-33. **Who among the following is associated with the invention of computer?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 269 (ET: N/A)]*  
+31. **Who among the following is associated with the invention of computer?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 269 (ET: N/A)]*  
    a. Edison  
    b. Babbage  
    c. Mac Millen  
@@ -5111,7 +5035,7 @@
 
    </details>
 
-34. **What are the four key functions of a computer system?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 269 (ET: N/A)]*  
+32. **What are the four key functions of a computer system?** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 269 (ET: N/A)]*  
    a. input, processing, output & storage  
    b. keyboard, display, memory & disk drive  
    c. bits, bytes, words & OSI  
@@ -5147,7 +5071,7 @@
 
    </details>
 
-35. **This is the smallest unit of data in a computer ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
+33. **This is the smallest unit of data in a computer ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
    a. Bit  
    b. Byte  
    c. Nibble  
@@ -6759,7 +6683,7 @@
 
    </details>
 
-## Keyboard Shortcuts (8)
+## Keyboard Shortcuts (7)
 
 1. **Which shortcut key is used for creating a new folder in Windows OS?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Ctrl+N  
@@ -6874,7 +6798,7 @@
 
    </details>
 
-4. **Which operation does F1 key perform for all types of application?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
+4. **Which operation does F1 key perform for all types of application?** *[Combined Bank Assistant Programmer 09.02.2024 compact it 20 (ET: BIBM)], [Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999], [Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
    A) Windows shut down  
    B) File open  
    C) Help  
@@ -6912,43 +6836,7 @@
 
    </details>
 
-5. **Which operation does F1 key perform for all types of application? [ সব অ্যাপ্লিকেশনে F1 কী (key) দিয়ে কোন কাজ করা হয়? ]** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 348]]*  
-   (A) Print screen  
-   (B) File open  
-   (C) Help  
-   (D) Save
-
-   answer: C — Help  
-
-   <details>
-   <summary><b>Explanation</b></summary>
-
-   **Correct answer: (C) Help.** In almost every Windows application, pressing F1 opens the Help window or help page.
-
-   *Function keys* are the keys F1 to F12 on the top row of the keyboard. Each program can give them its own job, but F1 is the one key that is reserved for Help across nearly all applications, so a user can always press it to get assistance.
-
-   Why the other options are wrong:
-
-   - **(A) Print screen** — done by the separate PrtSc key.
-   - **(B) File open** — done with Ctrl + O.
-   - **(D) Save** — done with Ctrl + S (F12 opens "Save As" in MS Office).
-
-   **Remember for the exam**
-
-   | Key | Common use |
-   |---|---|
-   | F1 | Help |
-   | F2 | Rename a file/folder (Windows Explorer); edit cell (Excel) |
-   | F3 | Search |
-   | F4 | Alt + F4 closes the window; repeat last action (Office) |
-   | F5 | Refresh (browser); start slideshow (PowerPoint) |
-   | F7 | Spelling and grammar check (Word) |
-   | F11 | Full screen (browser) |
-   | F12 | Save As (Office); developer tools (browser) |
-
-   </details>
-
-6. **কি-বোর্ডের Del বাটন চাপলে কি হয়?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+5. **কি-বোর্ডের Del বাটন চাপলে কি হয়?** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    **Ans:** কার্সরের পরের শব্দ মুছে যায়।
 
    <details>
@@ -6974,7 +6862,7 @@
 
    </details>
 
-7. **In the keyboard of a computer pressing F8 Key for three times selects?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
+6. **In the keyboard of a computer pressing F8 Key for three times selects?** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. A paragraph  
    b. A sentence  
    c. Entire document  
@@ -7015,7 +6903,7 @@
 
    </details>
 
-8. **In most applications F1 stands for?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
+7. **In most applications F1 stands for?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
    (a) Save  
    (b) Saves  
    (c) Help  
