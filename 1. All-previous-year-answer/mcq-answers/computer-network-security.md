@@ -31,7 +31,11 @@
    D) Disable MFA
 
    answer: C — Account lockout policy  
-   explanation: **Correct answer: C) Account lockout policy.** An account lockout policy locks a user account for some time after a set number of wrong password attempts, so an attacker cannot keep guessing.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Account lockout policy.** An account lockout policy locks a user account for some time after a set number of wrong password attempts, so an attacker cannot keep guessing.
 
    **Why it is right:** Password guessing (a *brute-force* or *dictionary* attack) works only if the attacker can try thousands of passwords on one account. A lockout policy has three settings: the **threshold** (how many failed tries are allowed, e.g. 5), the **lockout duration** (how long the account stays locked) and the **reset counter** time. After the threshold is reached, more guesses are useless. Set it carefully: a very low threshold lets an attacker lock out real users on purpose, which is a small denial-of-service.
 
@@ -52,6 +56,8 @@
    - CAPTCHA and login rate-limiting (delays between tries) also slow down guessing.
    - MFA = something you know + something you have + something you are.
 
+   </details>
+
 2. **Which of the below-mentioned tool is used for Wi-Fi hacking?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 787], [nipu bhai mcq 533]*  
    (a) Wireshark  
    (b) Nessus  
@@ -59,7 +65,11 @@
    (d) Snort
 
    answer: c — Aircrack-ng  
-   explanation: **Correct answer: (c) Aircrack-ng.** Aircrack-ng is a suite of tools made for testing (and cracking) the security of Wi-Fi networks.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Aircrack-ng.** Aircrack-ng is a suite of tools made for testing (and cracking) the security of Wi-Fi networks.
 
    **Why it is right:** Aircrack-ng works with a wireless card in *monitor mode*, a mode in which the card captures every nearby Wi-Fi frame, not only the ones meant for it. Its main parts are:
    - **airodump-ng** – captures packets and lists nearby networks.
@@ -86,6 +96,8 @@
    | John the Ripper / Hashcat | Password hash cracking |
    | Burp Suite | Web application testing |
 
+   </details>
+
 3. **Which attack redirects users to a fake website?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 787]*  
    (a) Phishing  
    (b) Pharming  
@@ -93,7 +105,11 @@
    (d) SQL Injection
 
    answer: b — Pharming  
-   explanation: **Correct answer: (b) Pharming.** Pharming silently sends a user to a fake website even when the user types the correct web address.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Pharming.** Pharming silently sends a user to a fake website even when the user types the correct web address.
 
    **Why it is right:** Pharming attacks the address lookup itself. It is done in two main ways:
    - **DNS cache poisoning (DNS spoofing):** the attacker puts a false entry into a DNS server's cache, so the real domain name now points to the attacker's IP address. One poisoned server can mislead many users at once.
@@ -114,6 +130,8 @@
    - Pharming = fake site through DNS/hosts poisoning.
    - Defence against DNS poisoning: **DNSSEC** (digitally signed DNS records) and HTTPS certificate checks.
 
+   </details>
+
 4. **Which attack tries common passwords against many different accounts?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 790]*  
    (a) SQL injection  
    (b) Password spraying  
@@ -121,7 +139,11 @@
    (d) Replay attack
 
    answer: b — Password spraying  
-   explanation: **Correct answer: (b) Password spraying.** Password spraying tries a few very common passwords (like `Welcome123`) against many different user accounts.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Password spraying.** Password spraying tries a few very common passwords (like `Welcome123`) against many different user accounts.
 
    **Why it is right:** Most systems lock an account after a few wrong tries on that same account. Password spraying avoids this. The attacker picks one popular password and tries it once on hundreds of accounts, then waits and tries the next password. Each account sees only one or two failures, so the lockout never triggers. In a big organisation, at least a few users usually have a weak password, so the attack often succeeds.
 
@@ -141,6 +163,8 @@
 
    - Best defences against spraying: MFA, banning common passwords, and watching for many failed logins across many accounts from one source.
 
+   </details>
+
 5. **Which attack creates a fake wireless access point?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 787]*  
    (a) MAC filtering  
    (b) Evil twin  
@@ -148,7 +172,11 @@
    (d) Packet fragmentation
 
    answer: b — Evil twin  
-   explanation: **Correct answer: (b) Evil twin.** An evil twin is a fake Wi-Fi access point that copies the name (SSID) of a real network to trick users into connecting.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Evil twin.** An evil twin is a fake Wi-Fi access point that copies the name (SSID) of a real network to trick users into connecting.
 
    **Why it is right:** An *access point (AP)* is the device that provides a Wi-Fi network. In an evil twin attack, the attacker sets up his own AP with the same SSID as, say, a café's Wi-Fi, often with a stronger signal. Phones and laptops join it automatically. Now all the victim's traffic passes through the attacker, who can read it, show a fake login page (a fake *captive portal*) and steal passwords. It is the wireless form of phishing and leads to a man-in-the-middle position.
 
@@ -164,6 +192,8 @@
    - **Wardriving:** driving around to find Wi-Fi networks.
    - Defences: use WPA2/WPA3-Enterprise, a VPN on public Wi-Fi, and HTTPS sites only.
 
+   </details>
+
 6. **Which attack floods a system with traffic?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 861]*  
    (a) Phishing  
    (b) DOS  
@@ -171,7 +201,11 @@
    (d) Sniffing
 
    answer: b — DOS  
-   explanation: **Correct answer: (b) DOS.** A Denial-of-Service (DoS) attack floods a server or network with so much traffic that real users can no longer use it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) DOS.** A Denial-of-Service (DoS) attack floods a server or network with so much traffic that real users can no longer use it.
 
    **Why it is right:** Every system has limited bandwidth, memory and CPU. A DoS attack sends a huge number of packets or requests so these resources run out. The service becomes slow or stops. DoS attacks the **availability** part of the CIA triad (Confidentiality, Integrity, Availability). When the flood comes from many machines at once, usually a *botnet* (a network of infected computers), it is called **DDoS** (Distributed DoS).
 
@@ -193,6 +227,8 @@
    - DoS = one source; DDoS = many sources (botnet).
    - Defences: rate limiting, firewalls/IPS, SYN cookies, CDN and scrubbing services.
 
+   </details>
+
 7. **Which of the following describes a "Phishing" attack?"** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 863]*  
    (a) Scanning ports to find open services  
    (b) Sending fraudulent emails to trick users into revealing credentials  
@@ -200,7 +236,11 @@
    (d) Intercepting Wi-Fi signals from a parking lot
 
    answer: b — Sending fraudulent emails to trick users into revealing credentials  
-   explanation: **Correct answer: (b) Sending fraudulent emails to trick users into revealing credentials.** Phishing is a social engineering attack where the attacker pretends to be a trusted sender to steal passwords or bank details.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Sending fraudulent emails to trick users into revealing credentials.** Phishing is a social engineering attack where the attacker pretends to be a trusted sender to steal passwords or bank details.
 
    **Why it is right:** *Social engineering* means attacking the person instead of the computer. In phishing, the attacker sends an email that looks like it came from a bank, a boss or a delivery company, for example "Your account will be closed, verify your password here". The link opens a fake login page. When the victim types the password, it goes straight to the attacker. Phishing messages often create urgency and have small spelling mistakes in the sender address or link.
 
@@ -223,6 +263,8 @@
 
    - Best defences: user awareness training, email filtering, checking the URL, and MFA.
 
+   </details>
+
 8. **What describes a "Dictionary Attack"?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 865]*  
    (a) Guessing passwords by trying every word in a pre-defined list  
    (b) Trying every possible combination of characters (Brute Force)  
@@ -230,7 +272,11 @@
    (d) Asking the user for their password
 
    answer: a — Guessing passwords by trying every word in a pre-defined list  
-   explanation: **Correct answer: (a) Guessing passwords by trying every word in a pre-defined list.** A dictionary attack tries passwords from a prepared word list instead of every possible combination.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Guessing passwords by trying every word in a pre-defined list.** A dictionary attack tries passwords from a prepared word list instead of every possible combination.
 
    **Why it is right:** People often choose real words or common passwords such as `password`, `iloveyou` or `123456`. Attackers collect these into a *wordlist* (a "dictionary"), often from leaked password databases, and try each one. This is much faster than trying all combinations, but it fails if the password is not in the list. It is a smarter, smaller kind of brute-force attack.
 
@@ -251,6 +297,8 @@
    - *Salt* = random data added to a password before hashing, so the same password gives different hashes.
    - Defences: long random passwords, account lockout, salted slow hashes (bcrypt), MFA.
 
+   </details>
+
 9. **Which of the following effectively mitigates "Social Engineering" attacks?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 864]*  
    (a) Installing a stronger firewall  
    (b) Regular security awareness training for employees  
@@ -258,7 +306,11 @@
    (d) Upgrading the server RAM
 
    answer: b — Regular security awareness training for employees  
-   explanation: **Correct answer: (b) Regular security awareness training for employees.** Social engineering attacks the human, so the best defence is to train the human.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Regular security awareness training for employees.** Social engineering attacks the human, so the best defence is to train the human.
 
    **Why it is right:** *Social engineering* is the art of tricking people into giving information or doing something unsafe, such as clicking a link, sharing a password or opening a door. The attacker uses trust, fear, urgency or curiosity. No firewall can stop an employee who willingly types a password into a fake page or tells it on the phone. Regular training teaches staff to spot fake emails, verify callers, never share passwords and report anything suspicious. Simulated phishing tests make the training stick.
 
@@ -279,6 +331,8 @@
    | Shoulder surfing | Watching someone type a PIN or password |
    | Dumpster diving | Searching rubbish for papers with information |
 
+   </details>
+
 10. **An attacker sits between the sender and receiver and captures the information and retransmits to the receiver after some time without altering the information. This attack is called as ____** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 83 (ET: N/A)], [nipu bhai mcq clouditorg exam]*  
    a. Denial of service attack  
    b. Masquerade attack  
@@ -286,7 +340,11 @@
    d. Complex attack
 
    answer: b — Masquerade attack  
-   explanation: **Correct answer: b. Masquerade attack** (the attack described is really a *replay attack*, which is not among the options). Capturing a valid message and re-sending it later, unchanged, lets the attacker pose as the original sender, so of the printed options it fits masquerade best.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b. Masquerade attack** (the attack described is really a *replay attack*, which is not among the options). Capturing a valid message and re-sending it later, unchanged, lets the attacker pose as the original sender, so of the printed options it fits masquerade best.
 
    **Why it is right:** Security books (William Stallings) split *active attacks*, those that change data or the system, into four kinds: masquerade, replay, modification of messages, and denial of service. A **replay attack** captures a valid message, such as a login request or "transfer 1000 Taka", and sends the same message again later. The receiver accepts it because it is a genuine message. The attacker does not need to read or change it. Stallings notes that a masquerade usually includes another active attack; for example, a captured authentication sequence is *replayed* so the attacker can pretend to be the real user. Since "Replay attack" is missing here, masquerade is the closest answer.
 
@@ -306,6 +364,8 @@
    - Passive attacks are hard to detect, so we *prevent* them (encryption). Active attacks are hard to prevent, so we *detect* them.
    - Defences against replay: timestamps, nonces (one-time random numbers), sequence numbers, session tokens.
 
+   </details>
+
 11. **How can we prevent SQL Injection Attack?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 181 (ET: N/A)]*  
    a) Show the database error to the users  
    b) Do not remove potential malicious code  
@@ -313,7 +373,11 @@
    d) Use input validation
 
    answer: d — Use input validation  
-   explanation: **Correct answer: d) Use input validation.** SQL injection happens when user input is treated as part of an SQL command, so checking and controlling every input is the way to stop it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d) Use input validation.** SQL injection happens when user input is treated as part of an SQL command, so checking and controlling every input is the way to stop it.
 
    **Why it is right:** In *SQL injection*, an attacker types SQL code into a form field. For example, in a login box he types `' OR '1'='1`. If the program joins the input straight into its query, the query becomes always true and the attacker logs in without a password:
 
@@ -333,6 +397,8 @@
    - Types of SQLi: in-band (error-based, UNION-based), blind (boolean, time-based), out-of-band.
    - SQLi attacks the database layer; XSS attacks the user's browser.
 
+   </details>
+
 12. **Which of the following is not a web server attack type?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 170 (ET: N/A)]*  
    a) DOS attack  
    b) Website Defacement using SQLi  
@@ -340,7 +406,11 @@
    d) Password guessing
 
    answer: d — Password guessing  
-   explanation: **Correct answer: d) Password guessing.** DoS, website defacement through SQL injection and directory traversal are standard *web server* attack types; password guessing is a general attack on user accounts.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d) Password guessing.** DoS, website defacement through SQL injection and directory traversal are standard *web server* attack types; password guessing is a general attack on user accounts.
 
    **Why it is right:** A web server attack exploits the server software, its configuration or the web application running on it:
    - **DoS attack** floods the web server until it cannot answer real users.
@@ -364,6 +434,8 @@
    - Web cache poisoning
    - SSH brute force on the server, MITM, phishing to steal admin details
 
+   </details>
+
 13. **________ is the technique of hiding secret data within an ordinary, non-secret, file or message in order to avoid detection; the secret data is then extracted at its destination.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
    a) Cryptography Proper  
    b) Steganography  
@@ -371,7 +443,11 @@
    d) Coding
 
    answer: b — Steganography  
-   explanation: **Correct answer: b) Steganography.** Steganography hides secret data inside an ordinary-looking file, such as an image or audio clip, so nobody even suspects a message is there.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) Steganography.** Steganography hides secret data inside an ordinary-looking file, such as an image or audio clip, so nobody even suspects a message is there.
 
    **Why it is right:** The word comes from Greek: *steganos* = covered, *graphein* = writing. The normal file is called the *cover* (cover image). The secret text is hidden inside it, for example by changing the **least significant bit (LSB)** of each pixel. This changes the colour so little that the eye cannot see it. The result is a *stego-image*. The receiver runs the reverse process and pulls the secret out.
 
@@ -395,6 +471,8 @@
    - **Digital watermarking** is a related idea used to mark ownership.
    - Both can be combined: encrypt first, then hide.
 
+   </details>
+
 14. **________ a means of regaining access to a compromised system by installing software or configuring existing software to enable remote access under attacker-defined conditions.** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 151 (ET: DU)], [Combined Bank Assistant Programmer 2020 nipu bhai mcq 523], [Combined Bank Assistant Programmer 2020 nipu bhai mcq 525], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967], [nipu bhai mcq clouditorg exam]*  
    a) Spyware  
    b) Ransomware  
@@ -402,7 +480,11 @@
    d) Backdoor
 
    answer: d — Backdoor  
-   explanation: **Correct answer: d) Backdoor.** A backdoor is a hidden way into a system that lets an attacker come back later, skipping the normal login.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d) Backdoor.** A backdoor is a hidden way into a system that lets an attacker come back later, skipping the normal login.
 
    **Why it is right:** After breaking into a system once, an attacker wants to return easily. So he installs a small program, adds a secret user account, or changes the settings of existing software (for example opening a remote-access port) so it accepts his connection under conditions he chooses. This hidden entrance is the *backdoor*. Backdoors are often installed by Trojans and hidden by rootkits. A *RAT* (Remote Access Trojan) is a common backdoor tool.
 
@@ -424,6 +506,8 @@
    | Ransomware | Encrypts data for a ransom |
    | Logic bomb | Runs when a condition (e.g. a date) is met |
 
+   </details>
+
 15. **Which one is the part of software vulnerability?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 159 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 962], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 999]*  
    A) Lack of user knowledge  
    B) Hidden bugs  
@@ -431,7 +515,11 @@
    D) Passing internal information by employees
 
    answer: B — Hidden bugs  
-   explanation: **Correct answer: B) Hidden bugs.** A software vulnerability is a weakness inside the software itself, and hidden bugs (coding mistakes) are exactly that.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Hidden bugs.** A software vulnerability is a weakness inside the software itself, and hidden bugs (coding mistakes) are exactly that.
 
    **Why it is right:** A *vulnerability* is a weakness that an attacker can use (*exploit*) to break security. In software, vulnerabilities come from errors made while designing or writing the program, such as missing input checks, buffer overflows or wrong permission checks. These bugs stay hidden until someone finds them. A bug that the vendor does not yet know about is called a **zero-day** vulnerability. Vendors fix such bugs by releasing *patches*.
 
@@ -445,6 +533,8 @@
    - Common software vulnerabilities: buffer overflow, SQL injection, XSS, race conditions, weak authentication, unpatched software.
    - CVE (Common Vulnerabilities and Exposures) gives each public vulnerability an ID; CVSS scores its severity.
 
+   </details>
+
 16. **In computer systems, what is ‘Trojan Horse’?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963]*  
    A) Virus  
    B) Malware  
@@ -452,7 +542,11 @@
    D) Spyware
 
    answer: B — Malware  
-   explanation: **Correct answer: B) Malware.** A Trojan horse is a type of malware (malicious software) that pretends to be a useful program.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Malware.** A Trojan horse is a type of malware (malicious software) that pretends to be a useful program.
 
    **Why it is right:** The name comes from the Greek story of the wooden horse that hid soldiers inside. In computing, a Trojan looks like a game, a free tool or a crack, so the user installs it willingly. Once running, it does harmful work in the background: opening a backdoor, stealing passwords or logging keystrokes. A Trojan **does not copy itself** to other files or computers. This is the main point that separates it from a virus and a worm, so the general term "malware" is the correct answer.
 
@@ -472,6 +566,8 @@
 
    - **Malware** is the umbrella term: virus, worm, Trojan, spyware, adware, ransomware, rootkit, keylogger, logic bomb.
 
+   </details>
+
 17. **Viruses that take up residence in the computer’s memory and making hard to detect is called:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 162 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 964], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1001]*  
    A) Cluster Virus  
    B) Self-encrypting Virus  
@@ -479,7 +575,11 @@
    D) Macro Virus
 
    answer: C — Stealth Virus  
-   explanation: **Correct answer: C) Stealth Virus.** A stealth virus hides itself from antivirus software, often by staying in memory and showing scanners the clean, original data.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Stealth Virus.** A stealth virus hides itself from antivirus software, often by staying in memory and showing scanners the clean, original data.
 
    **Why it is right:** A stealth virus takes control of the parts of the operating system that read files and disk sectors. When an antivirus program asks to read an infected file, the virus, already sitting in memory, intercepts the request and returns the old, uninfected version. The scanner sees nothing wrong. It may also hide the change in the file's size. This makes the virus very hard to detect. Booting from a clean disk, so the virus is not in memory, helps to find it.
 
@@ -502,6 +602,8 @@
    | Multipartite | Infects both files and boot sector |
    | File infector | Attaches to .exe / .com files |
 
+   </details>
+
 18. **Which of the following is a package of unauthorized programs and tools that has functions to create a back door in a server and hide the trace of entry into the server?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
    a) RFID  
    b) Rootkit  
@@ -509,7 +611,11 @@
    d) web beacon
 
    answer: b — Rootkit  
-   explanation: **Correct answer: b) Rootkit.** A rootkit is a set of hidden tools that gives an attacker administrator ("root") control, keeps a back door open and hides all traces of the break-in.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) Rootkit.** A rootkit is a set of hidden tools that gives an attacker administrator ("root") control, keeps a back door open and hides all traces of the break-in.
 
    **Why it is right:** The name joins *root* (the most powerful account in Unix/Linux) and *kit* (a set of tools). After an attacker gains access, he installs a rootkit. It replaces or changes system files and commands, or even the operating system *kernel* (the core of the OS), so that his files, processes and network connections do not show up in normal tools like `ls`, `ps` or Task Manager. It also leaves a back door so he can return. Because it hides inside the OS, a rootkit is very hard to remove; often the OS must be reinstalled.
 
@@ -530,6 +636,8 @@
 
    - Detection: rootkit scanners, integrity checkers, booting from clean media.
 
+   </details>
+
 19. **Which of the following is an attack that threatens the integrity of information?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
    a) Falsification of web pages  
    b) Illegal copy of data stored in system  
@@ -537,7 +645,11 @@
    d) Wiretapping of communication contents
 
    answer: a — Falsification of web pages  
-   explanation: **Correct answer: a) Falsification of web pages.** Integrity means data must not be changed without permission, and falsifying a web page changes its data.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) Falsification of web pages.** Integrity means data must not be changed without permission, and falsifying a web page changes its data.
 
    **Why it is right:** Information security has three main goals, called the **CIA triad**:
    - **Confidentiality** – only authorised people can read the data.
@@ -564,6 +676,8 @@
 
    - Stallings' terms: **interception** → confidentiality, **modification** and **fabrication** → integrity, **interruption** → availability.
 
+   </details>
+
 20. **Which is not a type of DNS attack?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 177 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 975], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1005]*  
    a) Cache Poisoning Attack  
    b) Denial of Service Attack  
@@ -571,7 +685,11 @@
    d) CSRF attack
 
    answer: d — CSRF attack  
-   explanation: **Correct answer: d) CSRF attack.** Cross-Site Request Forgery (CSRF) is a web application attack on a logged-in user's browser; it has nothing to do with DNS.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d) CSRF attack.** Cross-Site Request Forgery (CSRF) is a web application attack on a logged-in user's browser; it has nothing to do with DNS.
 
    **Why it is right:** *DNS* (Domain Name System) turns names like `example.com` into IP addresses. DNS attacks target this lookup. **CSRF**, in contrast, tricks a user who is already logged in to a site (say, online banking) into sending an unwanted request, for example by hiding a form or image link on another page. The browser automatically adds the user's cookies, so the bank thinks the request is real. It abuses the site's trust in the browser, not DNS. Defences are anti-CSRF tokens and SameSite cookies.
 
@@ -593,6 +711,8 @@
    - Main DNS defence: **DNSSEC** (signed DNS records).
    - Web app attacks (not DNS): CSRF, XSS, SQL injection.
 
+   </details>
+
 21. **The Bangladesh Bank robbery, also known as the Bangladesh bank cyber heist, was a theft that took place in February 2016. The governor of the central bank engaged ________ to lead the security incident response, vulnerability assessment and remediation.** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 178 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 976], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1006]*  
    a) Fortinet Cyber Security  
    b) Zacco Cybersecurity Research Lab  
@@ -600,7 +720,11 @@
    d) World Informatix Cyber Security
 
    answer: d — World Informatix Cyber Security  
-   explanation: **Correct answer: d) World Informatix Cyber Security.** After the February 2016 heist, the Bangladesh Bank governor hired World Informatix Cyber Security, a US-based firm, to lead incident response, vulnerability assessment and remediation.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d) World Informatix Cyber Security.** After the February 2016 heist, the Bangladesh Bank governor hired World Informatix Cyber Security, a US-based firm, to lead incident response, vulnerability assessment and remediation.
 
    **Why it is right:** In the **Bangladesh Bank cyber heist**, attackers broke into the bank's systems and sent fake payment orders through the **SWIFT** network to the bank's account at the **Federal Reserve Bank of New York**. They tried to move about US$951 million. About US$101 million went out: US$81 million to accounts in the **Philippines** (RCBC bank) and US$20 million to **Sri Lanka**, which was later recovered. To investigate and clean up, the governor engaged World Informatix Cyber Security (headed by Rakesh Asthana).
 
@@ -616,6 +740,8 @@
    - A spelling mistake ("fandation" for "foundation") in one order raised suspicion and stopped a larger loss.
    - Governor Atiur Rahman resigned after the incident.
 
+   </details>
+
 22. **________ is an assault on a service from a single source that floods it with so many requests that is becomes overwhelmed and is either stopped completely or operates at a significantly reduced rate.** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 186 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 995]*  
    a) Denial-of service(DoS) attack  
    b) Spoofing attack  
@@ -623,7 +749,11 @@
    d) Buffer overflow attack
 
    answer: a — Denial-of service(DoS) attack  
-   explanation: **Correct answer: a) Denial-of-service (DoS) attack.** A DoS attack floods a service from a single source with so many requests that it slows down badly or stops.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) Denial-of-service (DoS) attack.** A DoS attack floods a service from a single source with so many requests that it slows down badly or stops.
 
    **Why it is right:** Every server can handle only a limited number of requests, connections and bytes per second. In a DoS attack, one attacking machine sends more traffic or requests than the target can handle, using up its bandwidth, memory or CPU. Real users then cannot get service. The key words in the question are **"single source"** and **"floods"**. If the same flood came from many machines at once, it would be a **DDoS** (Distributed Denial of Service) attack, usually run through a *botnet*.
 
@@ -643,6 +773,8 @@
    - DoS attacks the **availability** part of the CIA triad.
    - Examples: SYN flood, ping flood, Ping of Death, Smurf, Teardrop, HTTP flood.
 
+   </details>
+
 23. **Which of the following sends data packets over unprotected system?** *[Combined 3 Bank Assistant Programmer 2018 compact it 232 (ET: N/A)], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 485], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1021]*  
    A) OSL  
    B) NAT  
@@ -650,7 +782,11 @@
    D) UDP
 
    answer: D — UDP  
-   explanation: **Correct answer: D) UDP.** UDP (User Datagram Protocol) just sends packets with no connection set-up, no acknowledgement and no retransmission, so the packets travel unprotected.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) UDP.** UDP (User Datagram Protocol) just sends packets with no connection set-up, no acknowledgement and no retransmission, so the packets travel unprotected.
 
    **Why it is right:** UDP is a *connectionless* transport-layer protocol. It does not do a handshake before sending, does not number or acknowledge packets, and does not resend lost ones. It only adds a small 8-byte header (source port, destination port, length, checksum) and sends the data. So there is no guarantee that packets arrive, arrive in order or arrive only once. This makes UDP fast and light, which suits DNS, video streaming, VoIP and online games, but it gives no reliability or protection.
 
@@ -670,6 +806,8 @@
    | Speed | Slower | Faster |
    | Used by | HTTP, FTP, SMTP, SSH | DNS, DHCP, SNMP, TFTP, VoIP |
 
+   </details>
+
 24. **Which of the following describes an email that is sent to users with web links that direct them to malicious websites?** *[Pubali Bank Limited Officer (IT) 2012 compact it 263 (ET: N/A)]*  
    a. Viruses  
    b. Phishing  
@@ -677,7 +815,11 @@
    d. Man-in-the-middle
 
    answer: b — Phishing  
-   explanation: **Correct answer: b. Phishing.** Phishing is an email that pretends to come from a trusted source and contains links to malicious or fake websites.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b. Phishing.** Phishing is an email that pretends to come from a trusted source and contains links to malicious or fake websites.
 
    **Why it is right:** The attacker sends emails that look like they came from a bank, a courier or the company's IT team. The message usually creates urgency ("verify your account now") and contains a link. The link opens a fake login page that steals the password, or a site that installs malware. The word comes from "fishing": the email is the bait, and the user is the fish.
 
@@ -694,6 +836,8 @@
    - **Spam** is unwanted bulk email; phishing is spam with a fraudulent goal.
    - Defences: awareness training, spam filters, SPF/DKIM/DMARC email checks, hovering over links before clicking, MFA.
 
+   </details>
+
 25. **Which of the following mitigation techniques is MOST effective against a Man in the middle attack?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
    a. Authentication  
    b. Encryption  
@@ -701,7 +845,11 @@
    d. ACL
 
    answer: b — Encryption  
-   explanation: **Correct answer: b. Encryption.** Strong encryption makes captured traffic unreadable and any change detectable, so a man-in-the-middle attacker gains nothing useful.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b. Encryption.** Strong encryption makes captured traffic unreadable and any change detectable, so a man-in-the-middle attacker gains nothing useful.
 
    **Why it is right:** In a *man-in-the-middle (MITM)* attack, the attacker secretly places himself between two parties, for example through ARP spoofing on a LAN or a fake Wi-Fi hotspot. All traffic then passes through him, so he can read or change it. If the traffic is encrypted end to end, for example with **TLS/HTTPS**, **SSH**, **IPsec** or a **VPN**, the attacker sees only random-looking ciphertext and cannot change it without being noticed. Good encryption protocols also check the other side's identity with digital certificates, which stops the attacker from posing as the server. That is why encryption is treated as the most effective single control. (Authentication helps too, and real systems combine both, but authentication alone does not hide the data.)
 
@@ -720,6 +868,8 @@
    | SSL stripping (HTTPS → HTTP) | HSTS |
    | Session hijacking | Encrypted, short-lived session tokens |
 
+   </details>
+
 ### Security Devices & Firewalls (12)
 
 1. **Firewall examines each ______ that are entering or leaving the internal network.** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 792], [nipu bhai mcq 523]*  
@@ -729,7 +879,11 @@
    (d) data packets
 
    answer: d — data packets  
-   explanation: **Correct answer: (d) data packets.** A firewall checks every data packet that enters or leaves the internal network and allows or blocks it according to its rules.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) data packets.** A firewall checks every data packet that enters or leaves the internal network and allows or blocks it according to its rules.
 
    **Why it is right:** Data on a network travels in small units called *packets*. Each packet has a header with the source IP, destination IP, protocol and port numbers. A firewall sits at the border between the trusted internal network and the untrusted internet. For each packet it compares these header fields (and, in advanced firewalls, the connection state or even the content) with a list of rules. Matching packets are allowed; others are dropped. This stops unauthorised access.
 
@@ -751,6 +905,8 @@
    | Application / proxy | Application (7) | Content of the request |
    | Next-generation (NGFW) | 3–7 | All of the above plus IPS, app awareness |
 
+   </details>
+
 2. **Which network security component is designed to passively monitor traffic and alert administrators to suspicious patterns without dropping packets inline?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 792]*  
    (a) Stateful Firewall  
    (b) Intrusion Prevention System (IPS)  
@@ -758,7 +914,11 @@
    (d) Intrusion Detection System (IDS)
 
    answer: d — Intrusion Detection System (IDS)  
-   explanation: **Correct answer: (d) Intrusion Detection System (IDS).** An IDS watches a copy of network traffic, raises an alert when it sees something suspicious, and does not block packets itself.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Intrusion Detection System (IDS).** An IDS watches a copy of network traffic, raises an alert when it sees something suspicious, and does not block packets itself.
 
    **Why it is right:** An IDS is placed *out of band*: it gets a copy of the traffic from a switch's SPAN (mirror) port or a network TAP, so it is not in the actual path of packets. Because of this it is **passive**. It can only detect and alert; an administrator must respond. An **IPS** (Intrusion Prevention System) is placed **inline**, directly in the traffic path, so it can drop or block bad packets automatically.
 
@@ -782,6 +942,8 @@
    - Detection methods: **signature-based** (matches known patterns, misses new attacks) and **anomaly-based** (flags unusual behaviour, more false positives).
    - **NIDS** watches a network; **HIDS** watches one host. Snort and Suricata are popular open-source IDS/IPS.
 
+   </details>
+
 3. **What is Firewall?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Senior Officer (IT) 2026 nipu bhai mcq 526], [Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 817]*  
    (a) A device used for printing documents  
    (b) A network security system that filters network traffic  
@@ -789,7 +951,11 @@
    (d) A device used for storing data
 
    answer: b — A network security system that filters network traffic  
-   explanation: **Correct answer: (b) A network security system that filters network traffic.** A firewall is hardware or software that allows or blocks network traffic based on a set of security rules.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) A network security system that filters network traffic.** A firewall is hardware or software that allows or blocks network traffic based on a set of security rules.
 
    **Why it is right:** The name comes from buildings, where a firewall is a wall that stops fire from spreading. In networking, it is a barrier between a trusted network (your LAN) and an untrusted one (the internet). It examines incoming and outgoing packets and compares them with rules, for example "allow web traffic on port 443, block everything else". It can be a separate hardware device at the network edge, or software on one computer (such as Windows Defender Firewall).
 
@@ -804,6 +970,8 @@
    - **DMZ** (demilitarized zone): a separate zone between two firewalls for public servers such as web and mail servers.
    - A firewall cannot stop attacks that do not pass through it, such as an infected USB drive or an insider.
 
+   </details>
+
 4. **What is the purpose of a Firewall?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 820]*  
    (a) To increase internet speed  
    (b) To protect a network from unauthorized access  
@@ -811,7 +979,11 @@
    (d) To create computer programs
 
    answer: b — To protect a network from unauthorized access  
-   explanation: **Correct answer: (b) To protect a network from unauthorized access.** A firewall's job is to keep unwanted outsiders out of a network while letting allowed traffic through.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) To protect a network from unauthorized access.** A firewall's job is to keep unwanted outsiders out of a network while letting allowed traffic through.
 
    **Why it is right:** A firewall checks all traffic that enters or leaves a network against rules set by the administrator. Rules can be based on IP address, port number, protocol or application. Traffic that breaks the rules is blocked. This stops hackers from reaching internal computers, closes unused ports, and can also stop internal programs (like malware) from calling out. It is an access-control and security device.
 
@@ -826,6 +998,8 @@
    - Common ports a firewall controls: HTTP 80, HTTPS 443, SSH 22, FTP 21, Telnet 23, SMTP 25, DNS 53, RDP 3389.
    - Firewall = blocks by rules; IDS = detects and alerts; IPS = detects and blocks; antivirus = removes malware on a host.
 
+   </details>
+
 5. **Firewall is used to:** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 861]*  
    (a) Store data  
    (b) Monitor network traffic  
@@ -833,7 +1007,11 @@
    (d) Create backups
 
    answer: b — Monitor network traffic  
-   explanation: **Correct answer: (b) Monitor network traffic.** A firewall monitors and controls incoming and outgoing network traffic based on predefined security rules.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Monitor network traffic.** A firewall monitors and controls incoming and outgoing network traffic based on predefined security rules.
 
    **Why it is right:** Every packet that passes the firewall is checked: where it comes from, where it is going, which protocol and port it uses. Based on the rules, the firewall allows it, blocks it, and can log it. Watching and filtering traffic in this way protects the network from unauthorised access and many attacks. Firewall logs also help administrators see what is happening on the network.
 
@@ -855,6 +1033,8 @@
 
    - The first firewalls (late 1980s) were simple packet filters; stateful firewalls came next; NGFWs add deep packet inspection and application awareness.
 
+   </details>
+
 6. **What is the primary purpose of a "Demilitarized Zone" (DMZ)?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 865]*  
    (a) To store the core database  
    (b) To host public-facing services (Web, Email) separate from the Internal LAN  
@@ -862,7 +1042,11 @@
    (d) To test viruses safely
 
    answer: b — To host public-facing services (Web, Email) separate from the Internal LAN  
-   explanation: **Correct answer: (b) To host public-facing services (Web, Email) separate from the Internal LAN.** A DMZ (Demilitarized Zone) is a small, separate network where a company keeps the servers that people on the Internet must reach.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) To host public-facing services (Web, Email) separate from the Internal LAN.** A DMZ (Demilitarized Zone) is a small, separate network where a company keeps the servers that people on the Internet must reach.
 
    A company's web server, mail server and DNS server must answer requests from strangers on the Internet. That makes them the easiest machines to attack. If they sat inside the private LAN (Local Area Network), a hacker who broke into one of them would already be inside, next to the company's private computers and databases. So these public servers are placed in a separate zone between the Internet and the LAN, guarded by firewalls. Outsiders may reach the DMZ, but the firewall blocks them from going further into the LAN. If a DMZ server is hacked, the damage stays in the DMZ.
 
@@ -881,6 +1065,8 @@
    - Dual-firewall DMZ: front (perimeter) firewall + back (internal) firewall — an attacker must break two devices.
    - The name comes from the military buffer zone between two countries.
 
+   </details>
+
 7. **The firewall works at the _____ layer of OSI model.** *[49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 848]*  
    (a) Network  
    (b) Physical  
@@ -888,7 +1074,11 @@
    (d) Presentation
 
    answer: a — Network  
-   explanation: **Correct answer: (a) Network.** A classic (packet-filtering) firewall works mainly at the Network layer (Layer 3), because it decides by looking at IP addresses in each packet.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Network.** A classic (packet-filtering) firewall works mainly at the Network layer (Layer 3), because it decides by looking at IP addresses in each packet.
 
    A *firewall* is a security system, hardware or software, that checks traffic going in and out of a network and allows or blocks it using a set of rules. The basic packet-filter firewall reads the packet header: source IP, destination IP, and protocol. IP addressing belongs to the Network layer, so textbooks and exam keys place the firewall there. Many firewalls also look at TCP/UDP port numbers (Transport layer, Layer 4), and advanced ones such as proxy firewalls and Web Application Firewalls look at the data itself (Application layer, Layer 7). But the standard one-word answer is the Network layer.
 
@@ -907,9 +1097,14 @@
    | Proxy / Application gateway | Application (L7) | actual HTTP, FTP data |
    | Next-generation firewall (NGFW) | L3–L7 | adds IPS, app awareness |
 
+   </details>
+
 8. **What is the function of a firewall?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
 
-   explanation: **Correct answer: A firewall monitors, filters and controls the incoming and outgoing network traffic according to a set of security rules.** It acts as a barrier between a trusted network (your LAN) and an untrusted network (the Internet).
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A firewall monitors, filters and controls the incoming and outgoing network traffic according to a set of security rules.** It acts as a barrier between a trusted network (your LAN) and an untrusted network (the Internet).
 
    Think of a firewall as a security guard at the gate of a building. Every *packet* (a small piece of data travelling on the network) that wants to enter or leave is checked against a rule list written by the administrator. For each packet the firewall does one of three things: *accept* it (let it pass), *reject* it (block it and tell the sender), or *drop* it (block it silently). Blocked or unusual traffic is logged so the admin can see attack attempts. In this way the firewall stops unauthorised access to the private network while letting normal traffic through.
 
@@ -923,6 +1118,8 @@
    - Default policy should be "deny" — whatever is not allowed by a rule is blocked.
    - A firewall does not replace antivirus: it cannot reliably detect viruses hidden inside allowed traffic, and it cannot stop an attack that never passes through it.
 
+   </details>
+
 9. **A proxy firewall filters at ________.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 171 (ET: N/A)]*  
    a) Physical layer  
    b) Data link layer  
@@ -930,7 +1127,11 @@
    d) Application layer
 
    answer: d — Application layer  
-   explanation: **Correct answer: d) Application layer.** A proxy firewall understands application protocols like HTTP and FTP, so it filters traffic at the Application layer (Layer 7).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d) Application layer.** A proxy firewall understands application protocols like HTTP and FTP, so it filters traffic at the Application layer (Layer 7).
 
    A *proxy firewall* (also called an *application-level gateway*) stands in the middle of the conversation. The client connects to the proxy, not directly to the server. The proxy reads the full request — for example, the URL in an HTTP request or the command in an FTP session — checks it against its rules, and only then opens its own, separate connection to the real server. Because it reads and judges the actual application data, it works at the top layer of the OSI model. This gives very fine control (block a website, block file uploads) but makes it slower than a simple packet filter.
 
@@ -946,6 +1147,8 @@
    - A proxy hides internal IP addresses, because the outside world only sees the proxy.
    - Drawbacks of a proxy: slower, more complex to set up, needs a separate proxy for each protocol.
 
+   </details>
+
 10. **In computers, why is Firewall used for?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
    A) Securing the computer  
    B) Data Transmission  
@@ -953,7 +1156,11 @@
    D) Monitoring
 
    answer: A — Securing the computer  
-   explanation: **Correct answer: A) Securing the computer.** A firewall is a security tool: it protects a computer or network by blocking unauthorised traffic.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) Securing the computer.** A firewall is a security tool: it protects a computer or network by blocking unauthorised traffic.
 
    A *firewall* checks every connection that tries to come into or go out of a computer. It compares the connection with a list of rules — for example, "allow web traffic on port 443, block everything else from outside". Traffic that breaks the rules is blocked. This keeps hackers, worms and unwanted programs from reaching the machine over the network. So its purpose is security, not doing the communication work itself.
 
@@ -969,6 +1176,8 @@
    - Firewall blocks; IDS (Intrusion Detection System) only detects and alerts; IPS (Intrusion Prevention System) detects and blocks.
    - Firewall ≠ antivirus: an antivirus scans files on the computer for malware.
 
+   </details>
+
 11. **To prevent we use firewall-** *[BPSC Assistant Maintenance Engineer 2019 compact it 190 (ET: N/A)]*  
    (a) Data-driven attack  
    (b) Virus attack  
@@ -976,7 +1185,11 @@
    (d) All
 
    answer: c — Unauthorized attack  
-   explanation: **Correct answer: (c) Unauthorized attack.** The main job of a firewall is access control: it stops unauthorised users and connections from entering a network.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Unauthorized attack.** The main job of a firewall is access control: it stops unauthorised users and connections from entering a network.
 
    A *firewall* sits at the network boundary and checks each packet against rules (allowed IPs, ports, protocols). Anything not permitted is blocked, so an outsider cannot open an unauthorised connection to the protected machines. However, standard security references (for example NIST's firewall guide) say a firewall cannot reliably stop viruses hidden inside allowed traffic, such as an infected e-mail attachment, because the file can be compressed or encoded in many ways. It also cannot fully stop *data-driven attacks*, where harmful data or commands travel inside normal, allowed traffic and are run by the target program. So "All" overstates what a firewall does.
 
@@ -990,6 +1203,8 @@
    - A firewall **cannot**: stop insider attacks that never cross it, stop viruses in allowed files, stop attacks that bypass it (e.g., a user's own modem), fix weak passwords.
    - So a firewall is used together with antivirus, IDS/IPS and user training (*defence in depth*).
 
+   </details>
+
 12. **Which of the following is the security equipment?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
    A) Router  
    B) IPS  
@@ -997,7 +1212,11 @@
    D) Hub
 
    answer: B — IPS  
-   explanation: **Correct answer: B) IPS.** An IPS (Intrusion Prevention System) is a security device; routers, switches and hubs are connectivity devices.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) IPS.** An IPS (Intrusion Prevention System) is a security device; routers, switches and hubs are connectivity devices.
 
    An *IPS* sits *inline*, which means all traffic must pass through it. It inspects every packet in real time and, when it finds an attack, it acts at once — it drops the bad packets, resets the connection, or blocks the attacker's IP address. It finds attacks by matching known attack patterns (*signatures*) or by spotting unusual behaviour (*anomalies*). Its only purpose is protection, so it is "security equipment".
 
@@ -1019,6 +1238,8 @@
    - IDS = "alarm system"; IPS = "alarm + guard".
    - NIPS protects a network; HIPS runs on one host.
 
+   </details>
+
 ## Cryptography (24)
 
 1. **Which technique protects password hashes against rainbow-table attacks?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -1028,7 +1249,11 @@
    D) Base64 encoding
 
    answer: C — Salted hashing  
-   explanation: **Correct answer: C) Salted hashing.** A *salt* is a random value added to each password before hashing, which makes ready-made rainbow tables useless.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Salted hashing.** A *salt* is a random value added to each password before hashing, which makes ready-made rainbow tables useless.
 
    A *hash function* turns a password into a fixed-length string (the hash) that cannot be turned back into the password. Systems store the hash, not the password. A *rainbow table* is a huge pre-computed list of "password → hash" pairs. If hashes are stored plainly, an attacker who steals them can look each one up in the table and find the passwords quickly. With salting, the system generates a different random salt for each user, joins it to the password, and hashes the result. Now the same password gives a different hash for every user, and a pre-computed table would have to be rebuilt for every single salt — which is not practical. The salt is stored next to the hash; it does not need to be secret.
 
@@ -1044,6 +1269,8 @@
    - Best password-hashing algorithms: Argon2, bcrypt, scrypt, PBKDF2 (deliberately slow).
    - Fast hashes like MD5 or plain SHA-256 are poor choices for passwords.
 
+   </details>
+
 2. **Which technique is commonly used to protect stored passwords against offline guessing attacks?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 785]*  
    (a) Store passwords in plaintext  
    (b) Use reversible encryption alone  
@@ -1051,7 +1278,11 @@
    (d) None
 
    answer: c — Use a unique salt and a password-hashing  
-   explanation: **Correct answer: (c) Use a unique salt and a password-hashing algorithm.** A random salt per user plus a slow password-hashing function makes each guess expensive and stops reuse of pre-computed tables.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Use a unique salt and a password-hashing algorithm.** A random salt per user plus a slow password-hashing function makes each guess expensive and stops reuse of pre-computed tables.
 
    An *offline guessing attack* happens after an attacker steals the password database. They can now try millions of guesses per second on their own computer, with no login limits. Two things slow them down. First, a unique *salt* (random value) is added to each password before hashing, so identical passwords get different hashes and *rainbow tables* (pre-computed hash lists) stop working. Second, a special *password-hashing algorithm* such as Argon2id, bcrypt or scrypt is deliberately slow and can be tuned to take more time or memory. If one guess costs 100 milliseconds instead of a microsecond, cracking becomes far too slow.
 
@@ -1067,6 +1298,8 @@
    - Recommended: Argon2id (first choice), scrypt, bcrypt, PBKDF2.
    - Adding a work factor (cost) makes the hash slower as hardware gets faster.
 
+   </details>
+
 3. **Which algorithm is a cryptographic hash function?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 786]*  
    (a) AES  
    (b) RSA  
@@ -1074,7 +1307,11 @@
    (d) Diffie-Hellman
 
    answer: c — SHA-256  
-   explanation: **Correct answer: (c) SHA-256.** SHA-256 (Secure Hash Algorithm, 256-bit) is a cryptographic hash function; the other three are encryption or key-exchange algorithms.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) SHA-256.** SHA-256 (Secure Hash Algorithm, 256-bit) is a cryptographic hash function; the other three are encryption or key-exchange algorithms.
 
    A *cryptographic hash function* takes input of any size and produces a fixed-size output called a *digest*. It is one-way (you cannot get the input back from the digest), and a tiny change in the input changes the digest completely. SHA-256 always produces a 256-bit (32-byte) digest, usually written as 64 hexadecimal characters. Hashes are used to check *integrity* (was the file changed?), to store passwords, inside digital signatures, and in blockchains such as Bitcoin.
 
@@ -1095,6 +1332,8 @@
 
    - Symmetric: DES, 3DES, AES, Blowfish, RC4. Asymmetric: RSA, ECC, ElGamal, DSA. Key exchange: Diffie-Hellman.
 
+   </details>
+
 4. **What of the following is a useful technique of Password security?** *[nipu bhai mcq clouditorg exam], [Senior Officer (IT) 2026 nipu bhai mcq 526], [Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 817], [Senior Officer (IT) 2026 nipu bhai mcq 518]*  
    (a) Storing passwords in a text file  
    (b) Encryption  
@@ -1102,7 +1341,11 @@
    (d) Plain text storage
 
    answer: c — Salted Hash  
-   explanation: **Correct answer: (c) Salted Hash.** Storing a salted hash of each password, instead of the password itself, is the standard safe technique.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Salted Hash.** Storing a salted hash of each password, instead of the password itself, is the standard safe technique.
 
    A *hash* is a one-way function: it turns the password into a fixed string that cannot be turned back. When the user logs in, the system hashes the typed password and compares the two hashes; the real password is never stored. A *salt* is a random value, different for each user, added to the password before hashing. Because of the salt, two users with the same password get different hashes, and an attacker cannot use a *rainbow table* (a pre-computed list of hashes of common passwords) to crack them in bulk.
 
@@ -1117,6 +1360,8 @@
    - Slow password hashes: bcrypt, scrypt, Argon2, PBKDF2.
    - Other password-security techniques: strong password policy, multi-factor authentication (MFA), account lockout after failed attempts.
 
+   </details>
+
 5. **What is the best method to protect passwords when storing them in a database?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 820]*  
    (a) Store passwords as plain text  
    (b) Store passwords using encryption only  
@@ -1124,7 +1369,11 @@
    (d) Store passwords in a text file
 
    answer: c — Store passwords using salted hashing  
-   explanation: **Correct answer: (c) Store passwords using salted hashing.** A database should keep only a salted, slow hash of each password, never the password itself.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Store passwords using salted hashing.** A database should keep only a salted, slow hash of each password, never the password itself.
 
    *Hashing* converts a password into a fixed-length value that cannot be reversed. At login, the server hashes the entered password with the same salt and compares the result with the stored hash. A *salt* is a random string, unique to each user, added before hashing. It makes every hash unique even when passwords repeat, and it defeats *rainbow tables* (huge pre-computed hash lists). For best protection, use an algorithm built for passwords — Argon2, bcrypt or scrypt — because they are intentionally slow, which makes guessing very costly for an attacker.
 
@@ -1139,6 +1388,8 @@
    - Avoid fast hashes (MD5, SHA-1, plain SHA-256) for passwords; they can be guessed billions of times per second on GPUs.
    - Salting stops pre-computed attacks; a slow hash stops brute force and dictionary attacks.
 
+   </details>
+
 6. **Which cryptographic algorithm is asymmetric?** *[nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [49th Special BCS nipu bhai mcq 526], [49th Special BCS (Information and Communication Technology) 10.10.2025 nipu bhai mcq 857]*  
    (a) DES  
    (b) AES  
@@ -1146,7 +1397,11 @@
    (d) RSA
 
    answer: d — RSA  
-   explanation: **Correct answer: (d) RSA.** RSA uses a pair of different keys — a public key and a private key — so it is an asymmetric algorithm.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) RSA.** RSA uses a pair of different keys — a public key and a private key — so it is an asymmetric algorithm.
 
    In *asymmetric* (public-key) cryptography each person has two mathematically linked keys. The *public key* is shared with everyone; the *private key* is kept secret. Data encrypted with one key can only be decrypted with the other. RSA, named after Rivest, Shamir and Adleman (1977), is the best-known example. Its security rests on the fact that multiplying two large primes is easy, but factoring their product back into those primes is extremely hard. In *symmetric* cryptography, by contrast, one shared secret key is used both to encrypt and to decrypt.
 
@@ -1165,6 +1420,8 @@
 
    - n users need n(n−1)/2 keys in symmetric systems but only 2n keys in asymmetric systems.
 
+   </details>
+
 7. **Digital Signature uses which algorithm?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)]*  
    (a) AES  
    (b) RSA  
@@ -1172,7 +1429,11 @@
    (d) Diffie-Hellman
 
    answer: b — RSA  
-   explanation: **Correct answer: (b) RSA.** A digital signature needs a public/private key pair, and RSA is the most common public-key algorithm used to make one.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) RSA.** A digital signature needs a public/private key pair, and RSA is the most common public-key algorithm used to make one.
 
    A *digital signature* proves who sent a message and that it was not changed. The sender first runs the message through a *hash function* to get a short *digest*. Then the sender encrypts this digest with their own **private key** — the result is the signature. The receiver decrypts the signature with the sender's **public key** to get the digest back, hashes the received message again, and compares the two. If they match, the message is genuine and unchanged. Since only the sender holds the private key, nobody else could have made that signature.
 
@@ -1189,6 +1450,8 @@
    - Sign with the **sender's private key**; verify with the **sender's public key**.
    - Services: integrity, authentication, non-repudiation (not confidentiality).
 
+   </details>
+
 8. **Which algorithm does a digital signature use?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 886]*  
    (a) AES  
    (b) RSA  
@@ -1196,7 +1459,11 @@
    (d) Diffie-Hellman
 
    answer: b — RSA  
-   explanation: **Correct answer: (b) RSA.** Digital signatures are built on public-key (asymmetric) cryptography, and RSA is the classic signature algorithm among these options.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) RSA.** Digital signatures are built on public-key (asymmetric) cryptography, and RSA is the classic signature algorithm among these options.
 
    To sign, the sender hashes the message to get a *digest* (a short fixed-size fingerprint) and then encrypts that digest with their **private key**. That encrypted digest is the signature. To check it, the receiver uses the sender's **public key** to recover the digest and compares it with a fresh hash of the message. A match proves the message came from the private-key owner and was not altered. RSA supports exactly this: anything "locked" with the private key can be "unlocked" only with the matching public key.
 
@@ -1211,6 +1478,8 @@
    - Verification needs the sender's public key, usually taken from a digital certificate issued by a Certificate Authority (CA).
    - Digital signature gives integrity, authentication and non-repudiation.
 
+   </details>
+
 9. **Which algorithm is used in email security?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 888]*  
    (a) AES  
    (b) RSA  
@@ -1218,7 +1487,11 @@
    (d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** Secure e-mail systems such as PGP and S/MIME use a symmetric cipher like AES, a public-key algorithm like RSA, and a hash function like SHA together.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** Secure e-mail systems such as PGP and S/MIME use a symmetric cipher like AES, a public-key algorithm like RSA, and a hash function like SHA together.
 
    E-mail security needs several jobs done at once, and each job uses a different kind of algorithm:
    - **Confidentiality (secrecy):** the message body is encrypted with a fast symmetric cipher using a random one-time *session key* — AES in modern OpenPGP/S/MIME (older PGP used IDEA, CAST-128 or 3DES).
@@ -1236,6 +1509,8 @@
    - S/MIME (Secure/Multipurpose Internet Mail Extensions) uses X.509 certificates from a CA; PGP uses a "web of trust".
    - Mail protocols: SMTP (port 25) sends, POP3 (110) and IMAP (143) receive; their secure versions run over SSL/TLS.
 
+   </details>
+
 10. **Digital signature uses which algorithm for encryption?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xxii (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 889]*  
    (a) Symmetric Key Algorithm  
    (b) Asymmetric Key Algorithm  
@@ -1243,7 +1518,11 @@
    (d) Stream Cipher
 
    answer: b — Asymmetric Key Algorithm  
-   explanation: **Correct answer: (b) Asymmetric Key Algorithm.** A digital signature uses a key pair — the private key signs and the public key verifies — which is asymmetric cryptography.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Asymmetric Key Algorithm.** A digital signature uses a key pair — the private key signs and the public key verifies — which is asymmetric cryptography.
 
    In *asymmetric* cryptography each user has two linked keys. The *private key* stays secret with the owner; the *public key* is given to everyone. To sign, the sender hashes the message and encrypts the hash with their private key. Anyone can then verify it with the sender's public key. Because only the owner has the private key, a valid signature proves who signed and that the message was not changed. A hash function is used inside the process, but the "encryption" step of signing is done with the asymmetric private key.
 
@@ -1258,6 +1537,8 @@
    - Common signature algorithms: RSA, DSA, ECDSA.
    - Services of a digital signature: integrity, authentication, non-repudiation.
 
+   </details>
+
 11. **In cryptography, RSA is-** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 52 (ET: N/A)]*  
    (ক) Symmetric key based  
    (খ) Block-chain based  
@@ -1265,7 +1546,11 @@
    (ঘ) None
 
    answer: গ — Asymmetric key based  
-   explanation: **Correct answer: (গ) Asymmetric key based.** RSA uses two different keys — a public key and a private key — so it is an asymmetric (public-key) algorithm.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) Asymmetric key based.** RSA uses two different keys — a public key and a private key — so it is an asymmetric (public-key) algorithm.
 
    RSA was published in 1977 by Rivest, Shamir and Adleman. Each user creates a key pair. The *public key* (n, e) is shared openly; the *private key* (n, d) is kept secret. Data encrypted with the public key can only be decrypted with the private key. The key pair is built from two large secret prime numbers p and q, with n = p × q. RSA is safe because factoring a very large n back into p and q is practically impossible with current computers. RSA is used for encrypting small data such as session keys and for digital signatures.
 
@@ -1280,6 +1565,8 @@
    - Typical key sizes: 2048 or 3072 bits.
    - Other asymmetric algorithms: ECC, ElGamal, DSA; Diffie-Hellman is asymmetric too but only for key exchange.
 
+   </details>
+
 12. **Which one is an encryption function?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 57 (ET: N/A)]*  
    (ক) c=E(M,K)  
    (খ) N=D(e,K)  
@@ -1287,7 +1574,11 @@
    (ঘ) None
 
    answer: ক — c=E(M,K)  
-   explanation: **Correct answer: (ক) c = E(M, K).** An encryption function takes the plaintext message M and a key K and outputs the ciphertext c.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) c = E(M, K).** An encryption function takes the plaintext message M and a key K and outputs the ciphertext c.
 
    In cryptography we write the steps as functions:
    - *Plaintext* (M or P) — the readable original message.
@@ -1309,6 +1600,8 @@
    - Hash: h = H(M) — no key, one-way.
    - Cryptanalysis = trying to recover M or K without being given the key.
 
+   </details>
+
 13. **“Concurrent two-factor identity verification” is a biometric identification system that would requires ________.** *[National Security Intelligence (NSI) Assistant Programmer 08.10.2021 compact it 125 (ET: N/A)]*  
    a. finger print and national identity  
    b. facial identity and finger print  
@@ -1316,7 +1609,11 @@
    d. facial identity and facial motion
 
    answer: d — facial identity and facial motion  
-   explanation: **Correct answer: d. facial identity and facial motion.** Concurrent Two-Factor Identity Verification (C2FIV), developed at Brigham Young University (BYU), checks a person's face and a personal facial movement at the same time.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d. facial identity and facial motion.** Concurrent Two-Factor Identity Verification (C2FIV), developed at Brigham Young University (BYU), checks a person's face and a personal facial movement at the same time.
 
    Normal face recognition checks one factor: *who* the face belongs to. A printed photo, a video, or a face seen while the person is asleep could sometimes fool it. C2FIV adds a second factor: a secret *facial action* chosen by the user, such as a blink, a smile, raising the eyebrows, or mouthing a word. At sign-up, the user records a 1–2 second video of that action. At login, the user repeats it. A neural network studies the facial features and the motion *concurrently* (together, in the same video), so access is granted only when both the right face and the right movement appear. This makes the verification intentional and hard to spoof.
 
@@ -1331,6 +1628,8 @@
    - *Liveness detection* checks that a real, live person is present, not a photo or mask.
    - Iris and retina scans are among the most accurate biometrics.
 
+   </details>
+
 14. **In an asymmetric key encryption process, the key used to encrypt the data is known as a-** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
    a) Private key  
    b) Encryption key  
@@ -1338,7 +1637,11 @@
    d) Modulation key
 
    answer: c — Public key  
-   explanation: **Correct answer: c) Public key.** In asymmetric encryption the sender encrypts with the receiver's public key, and only the receiver's private key can decrypt it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) Public key.** In asymmetric encryption the sender encrypts with the receiver's public key, and only the receiver's private key can decrypt it.
 
    *Asymmetric* (public-key) cryptography gives every user two linked keys. The **public key** is published freely, like a padlock that anyone can snap shut. The **private key** is kept secret, like the only key that opens that padlock. If Ali wants to send secret data to Bina, he encrypts it with Bina's public key. Now even Ali cannot decrypt it — only Bina's private key can. This solves the biggest problem of symmetric cryptography: two people no longer need to share a secret key beforehand.
 
@@ -1356,6 +1659,8 @@
    - Examples: RSA, ECC, ElGamal.
    - Public keys are bound to identities by digital certificates from a Certificate Authority (CA) — this is PKI.
 
+   </details>
+
 15. **Which one of the following is false with respect to cryptography?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)], [Senior Officer (IT) 2021 nipu bhai mcq 478], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 926]*  
    (a) A symmetric key system uses only the private key  
    (b) An asymmetric key system makes use of the both the public key and the private key  
@@ -1363,7 +1668,11 @@
    (d) None of the above statements is false
 
    answer: d — None of the above statements is false  
-   explanation: **Correct answer: (d) None of the above statements is false.** All three statements (a), (b) and (c) are accepted as true in standard textbook wording.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) None of the above statements is false.** All three statements (a), (b) and (c) are accepted as true in standard textbook wording.
 
    - (a) A *symmetric* key system uses one single secret key that both sender and receiver share. Many books call this shared secret key a "private key" (and symmetric cryptography "private-key cryptography"), so the statement is taken as true.
    - (b) An *asymmetric* system uses a pair: a public key, given to everyone, and a private key, kept by the owner. True.
@@ -1383,6 +1692,8 @@
 
    - PKI parts: CA (issues certificates), RA (verifies identity), certificate (X.509), CRL (revoked certificates list).
 
+   </details>
+
 16. **In the ____ protocol, the symmetric key is K= G^{xy} \pmod N, where G and N are public numbers.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 103 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 930]*  
    (a) Needham-Schroeder  
    (b) Otway-Rees  
@@ -1390,7 +1701,11 @@
    (d) Kerberos
 
    answer: c — Diffie-Hellman  
-   explanation: **Correct answer: (c) Diffie-Hellman.** In Diffie-Hellman key exchange, two parties use public numbers G and N to build the same shared secret key K = G^(xy) mod N without ever sending it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Diffie-Hellman.** In Diffie-Hellman key exchange, two parties use public numbers G and N to build the same shared secret key K = G^(xy) mod N without ever sending it.
 
    *Diffie-Hellman* (1976) solves this problem: how can two people agree on a secret key over a channel that everyone can see? The steps:
    - Both agree publicly on a large prime N and a base G (a primitive root of N).
@@ -1414,6 +1729,8 @@
    - Diffie-Hellman exchanges keys only; it does not encrypt data or sign.
    - Weakness: plain Diffie-Hellman has no authentication, so it is open to a *man-in-the-middle* attack.
 
+   </details>
+
 17. **Which of the following statements is false with respect to SSL?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)], [Senior Officer (IT) 2021 nipu bhai mcq 479], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 927]*  
    (a) Secure Sockets Layer (SSL) is a security protocol that provides privacy, authentication, and integrity to Internet communications  
    (b) SSL evolved into Transport Layer Security (TLS)  
@@ -1421,7 +1738,11 @@
    (d) None of the above statements is false
 
    answer: c — SSL's final version was SSL 4.0  
-   explanation: **Correct answer: (c) SSL's final version was SSL 4.0.** This is false: the last SSL version was SSL 3.0 (1996); after that the protocol was renamed and upgraded as TLS 1.0 (1999).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) SSL's final version was SSL 4.0.** This is false: the last SSL version was SSL 3.0 (1996); after that the protocol was renamed and upgraded as TLS 1.0 (1999).
 
    *SSL* (Secure Sockets Layer) was created by Netscape to protect data travelling between a web browser and a server. It gives *privacy* (encryption), *authentication* (checking the server's certificate), and *integrity* (detecting changes). SSL 1.0 was never released because of serious flaws. SSL 2.0 came out in 1995 and SSL 3.0 in 1996. The IETF then standardised the next version as *TLS* (Transport Layer Security) 1.0. TLS kept improving (1.1, 1.2, 1.3), and today all SSL versions are considered insecure. People still say "SSL certificate", but the protocol in use is TLS. There was never an SSL 4.0.
 
@@ -1444,6 +1765,8 @@
    - HTTPS = HTTP over SSL/TLS, port 443.
    - SSL sub-protocols: Handshake, Record, Change Cipher Spec, Alert.
 
+   </details>
+
 18. **Laili digitally signs a message and sends it to Mojnu. Verification of the signature by Mojnu requires-** *[Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021 compact it 82 (ET: N/A)]*  
    a. Laili's public key  
    b. Mojnu's public key  
@@ -1451,7 +1774,11 @@
    d. Laili's private key
 
    answer: a — Laili's public key  
-   explanation: **Correct answer: a. Laili's public key.** Laili signs with her own private key, so Mojnu verifies the signature with Laili's public key.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a. Laili's public key.** Laili signs with her own private key, so Mojnu verifies the signature with Laili's public key.
 
    A *digital signature* works like this. Laili hashes her message to get a short *digest*, then encrypts that digest with **her private key**; the result is the signature. She sends the message and the signature to Mojnu. Mojnu decrypts the signature with **Laili's public key**, which gives back the digest. He then hashes the received message himself and compares the two digests. If they match, he knows two things: the message was not changed, and it really came from Laili, because only her private key could produce a signature that her public key opens.
 
@@ -1470,6 +1797,8 @@
 
    - Digital signature gives integrity, authentication and non-repudiation.
 
+   </details>
+
 19. **Which of the followings is not a data encryption algorithm?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
    a) MD5  
    b) SHA1  
@@ -1477,7 +1806,11 @@
    d) AES
 
    answer: a — MD5  
-   explanation: **Correct answer: a) MD5.** MD5 is a hash function, not an encryption algorithm: it produces a fixed 128-bit digest and there is no key to decrypt it back.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) MD5.** MD5 is a hash function, not an encryption algorithm: it produces a fixed 128-bit digest and there is no key to decrypt it back.
 
    *Encryption* is two-way: plaintext is turned into ciphertext with a key, and the right key turns it back. A *hash function* is one-way: it squeezes any input into a fixed-size fingerprint (digest) and there is no "decrypt" step. MD5 (Message Digest 5, by Ron Rivest, 1991) is a hash function. It is used for checksums to see whether a file was changed, but it is now broken for security use because *collisions* (two different inputs with the same hash) can be found easily.
 
@@ -1499,6 +1832,8 @@
    | AES | symmetric cipher | 128/192/256-bit key |
    | RSA | asymmetric cipher | 2048+ bit key |
 
+   </details>
+
 20. **In a Vigenere cipher, plaintext is *mypassword* and key is *stream*. What is the cipher text?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 149 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
    a) d q edrdnfgf  
    b) e r g e s e o h i h  
@@ -1506,7 +1841,11 @@
    d) f s h f t f p i j i
 
    answer: b — e r g e s e o h i h  
-   explanation: **Correct answer: b) e r g e s e o h i h.** Adding each plaintext letter to the matching key letter (mod 26) gives the ciphertext *ergeseohih*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) e r g e s e o h i h.** Adding each plaintext letter to the matching key letter (mod 26) gives the ciphertext *ergeseohih*.
 
    The *Vigenère cipher* is a polyalphabetic substitution cipher. Letters are numbered a = 0, b = 1, …, z = 25. The key is repeated until it is as long as the plaintext, and then:
 
@@ -1534,6 +1873,8 @@
    - Vigenère is *polyalphabetic* (the shift changes letter by letter); Caesar is *monoalphabetic*.
    - If the key is random and as long as the message, and used once, it becomes a *one-time pad* (unbreakable).
 
+   </details>
+
 21. **Digital signature is a cryptographic method that ensures-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
    a) Data confidentiality, integrity, availability  
    b) Data integrity, authentication, non-repudiation  
@@ -1541,7 +1882,11 @@
    d) Data privacy, integrity, approachability
 
    answer: b — Data integrity, authentication, non-repudiation  
-   explanation: **Correct answer: b) Data integrity, authentication, non-repudiation.** A digital signature proves the message was not changed, proves who sent it, and stops the sender from denying it later.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) Data integrity, authentication, non-repudiation.** A digital signature proves the message was not changed, proves who sent it, and stops the sender from denying it later.
 
    A *digital signature* is made by hashing the message and encrypting the hash with the sender's private key. The receiver checks it with the sender's public key. This gives three security services:
    - **Integrity** — if even one bit of the message changes, the hash will not match, so tampering is detected.
@@ -1561,6 +1906,8 @@
    - A MAC (Message Authentication Code) gives integrity and authentication but **not** non-repudiation, because both sides share the key.
    - Signature algorithms: RSA, DSA, ECDSA.
 
+   </details>
+
 22. **Which of the following is the role of Certification Authority (CA) in electronic commerce using public key encryption?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1003]*  
    a) To manage a private key shared among the parties to the transaction.  
    b) To manage digital signatures of the parties to the transaction  
@@ -1568,7 +1915,11 @@
    d) To issue a digital certificate for the public key of the parties to the transaction
 
    answer: d — To issue a digital certificate for the public key of the parties to the transaction  
-   explanation: **Correct answer: d) To issue a digital certificate for the public key of the parties to the transaction.** A Certificate Authority (CA) is a trusted third party that confirms who owns a public key and signs a certificate that says so.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d) To issue a digital certificate for the public key of the parties to the transaction.** A Certificate Authority (CA) is a trusted third party that confirms who owns a public key and signs a certificate that says so.
 
    In e-commerce, a buyer's browser receives the shop's public key. But how does the browser know that the key really belongs to that shop and not to an attacker? A *Certificate Authority* solves this. The CA first checks the identity of the shop. Then it issues a *digital certificate* — a document containing the shop's name, its public key, validity dates and a serial number — and signs it with the CA's own private key. Browsers already trust well-known CAs, so they can verify the CA's signature and trust the public key inside the certificate.
 
@@ -1584,6 +1935,8 @@
    - Examples of CAs: DigiCert, Let's Encrypt, GlobalSign. In Bangladesh, the Controller of Certifying Authorities (CCA) licenses CAs.
    - HTTPS websites show their CA-signed certificate to the browser during the TLS handshake.
 
+   </details>
+
 23. **What is/are the main operation of SSL/TLS?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 176 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 974], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
    a) Encrypt packet in Data Link Layer  
    b) Check error in Network Layer  
@@ -1591,7 +1944,11 @@
    d) All of above
 
    answer: c — Ensure data security in Transport Layer  
-   explanation: **Correct answer: c) Ensure data security in Transport Layer.** SSL/TLS runs on top of TCP and secures the data of each connection with encryption, authentication and integrity checks.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) Ensure data security in Transport Layer.** SSL/TLS runs on top of TCP and secures the data of each connection with encryption, authentication and integrity checks.
 
    *SSL* (Secure Sockets Layer) and its successor *TLS* (Transport Layer Security) sit between the application (such as HTTP or SMTP) and TCP. That is why they are usually described as "transport layer security". Before any data is sent, a *handshake* lets the client and server agree on algorithms, check the server's certificate, and create shared session keys. After that, the *record protocol* splits the application data into blocks, adds a MAC (Message Authentication Code) for integrity, and encrypts it. So SSL/TLS gives confidentiality, authentication and integrity to the data of a TCP connection.
 
@@ -1606,6 +1963,8 @@
    - Security protocol by layer: IPsec → Network layer; SSL/TLS → Transport layer; PGP, S/MIME → Application layer (e-mail); WPA2 → Data link layer.
    - Current version: TLS 1.3 (2018).
 
+   </details>
+
 24. **The transformation of a message into an encoded from is known as ________** *[Sonali Bank Limited Assistant Programmer 2016 compact it 252 (ET: N/A)]*  
    A) Memories  
    B) Encoding  
@@ -1613,7 +1972,11 @@
    D) None of them
 
    answer: B — Encoding  
-   explanation: **Correct answer: B) Encoding.** Encoding is the process of changing a message into a coded form (a special format) so that it can be stored or sent easily.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Encoding.** Encoding is the process of changing a message into a coded form (a special format) so that it can be stored or sent easily.
 
    **Why it is right:** A computer cannot send the letter "A" as a letter. It first turns it into a code, for example the ASCII number 65, and then into bits. This step is called *encoding*. The receiver does the reverse step, called *decoding*, to get the original message back. Encoding uses a public, well-known scheme (ASCII, Unicode, Base64, Morse code). It is **not** meant to hide the message; anyone who knows the scheme can decode it.
 
@@ -1634,6 +1997,8 @@
 
    - Encoding is for **usability**, encryption is for **secrecy**, hashing is for **integrity**.
 
+   </details>
+
 ## Security Protocols (18)
 
 1. **Which VPN protocol uses UDP-based tunneling and modern cryptography with a relatively small codebase?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -1643,7 +2008,11 @@
    D) FTP
 
    answer: B — WireGuard  
-   explanation: **Correct answer: B) WireGuard.** WireGuard is a modern VPN protocol that sends its tunnel traffic over UDP, uses modern cryptography and has a very small codebase.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) WireGuard.** WireGuard is a modern VPN protocol that sends its tunnel traffic over UDP, uses modern cryptography and has a very small codebase.
 
    **Why it is right:** A *VPN (Virtual Private Network)* builds an encrypted "tunnel" over the public Internet. WireGuard was designed to be simpler and faster than older VPN protocols such as IPsec and OpenVPN. Key points:
    - It uses **only UDP** (default port **51820**), which avoids the slowdown of running TCP inside TCP.
@@ -1665,6 +2034,8 @@
    | OpenVPN | UDP or TCP (1194) | Uses SSL/TLS |
    | WireGuard | UDP 51820 | Small code, modern crypto |
 
+   </details>
+
 2. **Which protocol is commonly used for secure site-to-site VPN connectivity?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) DHCP  
    B) HTTP  
@@ -1672,7 +2043,11 @@
    D) ARP
 
    answer: C — IPsec  
-   explanation: **Correct answer: C) IPsec.** IPsec (Internet Protocol Security) protects IP packets at the network layer, so it is the standard choice for building a secure tunnel between two office networks (a *site-to-site VPN*).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) IPsec.** IPsec (Internet Protocol Security) protects IP packets at the network layer, so it is the standard choice for building a secure tunnel between two office networks (a *site-to-site VPN*).
 
    **Why it is right:** In a site-to-site VPN, there is a router or firewall (a *gateway*) at each office. The two gateways build an encrypted IPsec tunnel across the Internet. Every packet going from one office to the other is encrypted by the first gateway and decrypted by the second one. The computers inside the offices need no VPN software. IPsec does this in **tunnel mode**, where the whole original packet (header + data) is encrypted and a new outer IP header is added.
 
@@ -1692,6 +2067,8 @@
    - **Tunnel mode** – whole packet protected, used gateway-to-gateway (site-to-site).
    - **Transport mode** – only the payload protected, used host-to-host.
 
+   </details>
+
 3. **Which one is an example of strong authentication process?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) AES  
     খ) RSA  
@@ -1699,7 +2076,11 @@
     ঘ) 2FA
 
    answer: ঘ — 2FA  
-   explanation: **Correct answer: ঘ) 2FA.** 2FA (Two-Factor Authentication) is a strong authentication process because the user must prove identity with two different kinds of proof, not just a password.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: ঘ) 2FA.** 2FA (Two-Factor Authentication) is a strong authentication process because the user must prove identity with two different kinds of proof, not just a password.
 
    **Why it is right:** *Authentication* means checking that a user really is who they claim to be. A password alone is weak: it can be guessed, stolen or phished. 2FA adds a second, different factor. For example, after the password (something you know), the bank sends an OTP to your phone (something you have). An attacker who steals only the password still cannot log in, because they do not have your phone.
 
@@ -1720,6 +2101,8 @@
    - 2FA = exactly two **different** factors. MFA = two or more.
    - Password + PIN is **not** true 2FA, because both are "something you know".
 
+   </details>
+
 4. **Which Wireless LAN (WLAN) security standard introduced Counter Mode CBC-MAC Protocol (CCMP) with AES encryption?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 794]*  
    (a) WEP  
    (b) WPA  
@@ -1727,7 +2110,11 @@
    (d) WPS
 
    answer: c — WPA2  
-   explanation: **Correct answer: (c) WPA2.** WPA2 (Wi-Fi Protected Access 2) made CCMP mandatory, and CCMP uses AES encryption.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) WPA2.** WPA2 (Wi-Fi Protected Access 2) made CCMP mandatory, and CCMP uses AES encryption.
 
    **Why it is right:** WLAN security improved in steps. WEP was broken, WPA was a quick fix, and WPA2 (based on IEEE 802.11i, 2004) brought real strong security. WPA2 uses **CCMP** – *Counter Mode with Cipher Block Chaining Message Authentication Code Protocol*. Inside CCMP:
    - **AES** in *counter mode* encrypts the data (confidentiality).
@@ -1749,6 +2136,8 @@
 
    - Enterprise mode of WPA2/WPA3 uses **802.1X** with a RADIUS server; Personal mode uses a pre-shared password.
 
+   </details>
+
 5. **Which of the following is the most secure method for remote administration of a Linux server?** *[Officer (IT) 2026 nipu bhai mcq 582], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 865]*  
    (a) Telnet using root account  
    (b) SSH using password authentication  
@@ -1756,7 +2145,11 @@
    (d) VNC without encryption
 
    answer: c — SSH using key-based authentication  
-   explanation: **Correct answer: (c) SSH using key-based authentication.** SSH encrypts the whole session, and key-based login removes the password that attackers could guess, steal or phish.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) SSH using key-based authentication.** SSH encrypts the whole session, and key-based login removes the password that attackers could guess, steal or phish.
 
    **Why it is right:** *SSH (Secure Shell)* gives an encrypted remote command line on TCP port 22. It can log users in two main ways:
    - **Password** – the user types a password. It is sent inside the encrypted tunnel, but it can still be guessed by brute force or stolen.
@@ -1774,6 +2167,8 @@
    - Good hardening: disable root login (`PermitRootLogin no`), disable password login (`PasswordAuthentication no`), protect the private key with a passphrase.
    - SFTP and SCP both run on top of SSH.
 
+   </details>
+
 6. **HTTPS is more secure than HTTP because it uses:** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 861]*  
    (a) IP  
    (b) Encryption  
@@ -1781,7 +2176,11 @@
    (d) Proxy
 
    answer: b — Encryption  
-   explanation: **Correct answer: (b) Encryption.** HTTPS sends HTTP data through an encrypted TLS (Transport Layer Security) connection, so nobody in the middle can read or change it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Encryption.** HTTPS sends HTTP data through an encrypted TLS (Transport Layer Security) connection, so nobody in the middle can read or change it.
 
    **Why it is right:** With plain HTTP, the browser and the web server exchange data as *plain text*. Anyone on the path (for example on public Wi-Fi) can read usernames and passwords. HTTPS adds TLS (older name: SSL) under HTTP. TLS gives three things:
    - **Encryption** – data is scrambled, so it is unreadable to eavesdroppers.
@@ -1802,6 +2201,8 @@
    - TLS uses **asymmetric** keys (RSA/ECDHE) in the handshake and **symmetric** keys (AES) for the actual data.
    - The padlock icon in the browser shows a valid TLS connection.
 
+   </details>
+
 7. **Which of the items listed below is the least strong security protocol?** *[Combined Bank Officer (IT) 04.10.2024 compact it 14 (ET: BIBM)], [nipu bhai mcq clouditorg exam]*  
    (a) SFTP  
    (b) SMTP  
@@ -1809,7 +2210,11 @@
    (d) HTTP
 
    answer: d — HTTP  
-   explanation: **Correct answer: (d) HTTP.** HTTP has no security of its own: no encryption, no server authentication and no integrity check, so it is the least secure item in the list.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) HTTP.** HTTP has no security of its own: no encryption, no server authentication and no integrity check, so it is the least secure item in the list.
 
    **Why it is right:** HTTP (HyperText Transfer Protocol) was built only to move web pages. Everything – page content, form data, passwords, cookies – travels as plain text. Anyone who captures the traffic can read or change it. To make it safe, HTTP must be wrapped in TLS, which gives HTTPS.
 
@@ -1831,6 +2236,8 @@
    | POP3 (110) | POP3S | 995 |
    | IMAP (143) | IMAPS | 993 |
 
+   </details>
+
 8. **Which of the items listed below is the least strong security protocol?** *[Combined Bank Officer (IT) 2024 nipu bhai mcq 482], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 898]*  
    (a) SFTP  
    (b) SMTP  
@@ -1838,7 +2245,11 @@
    (d) HTTPS
 
    answer: b — SMTP  
-   explanation: **Correct answer: (b) SMTP.** In its original form, SMTP sends e-mail as plain text with no encryption and no login, so it is the weakest of the four.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) SMTP.** In its original form, SMTP sends e-mail as plain text with no encryption and no login, so it is the weakest of the four.
 
    **Why it is right:** SMTP (Simple Mail Transfer Protocol) moves e-mail between mail servers on port 25. The original standard supported only unauthenticated, unencrypted text. Anyone watching the network could read the mail, and any server could relay mail for anyone. Security came later as optional extensions:
    - **STARTTLS** – upgrades an SMTP connection to an encrypted TLS connection.
@@ -1857,10 +2268,15 @@
    - POP3 110 / POP3S 995; IMAP 143 / IMAPS 993.
    - E-mail security standards: **PGP** and **S/MIME** encrypt the message itself; **SPF, DKIM, DMARC** fight spoofing.
 
+   </details>
+
 9. **In which layer IPsec works?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** Network Layer
 
-   explanation: **Correct answer: Network layer (Layer 3).** IPsec (Internet Protocol Security) secures the IP packets themselves, so it works at the network layer of the OSI model.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: Network layer (Layer 3).** IPsec (Internet Protocol Security) secures the IP packets themselves, so it works at the network layer of the OSI model.
 
    **Why it is right:** The network layer is where IP lives: it adds IP addresses and routes packets. IPsec adds its own security headers right at this IP level. Because it protects the IP packet, everything carried inside it (TCP, UDP, ICMP and all applications) is protected too, and the applications do not need to change. This is why IPsec is the main protocol for VPNs.
 
@@ -1881,9 +2297,14 @@
    - IPsec modes: **tunnel** (whole packet, gateway to gateway) and **transport** (payload only, host to host).
    - Keys are set up by **IKE** on UDP port 500.
 
+   </details>
+
 10. **In which layer does IPsec work?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
 
-   explanation: **Correct answer: Network layer (Layer 3).** IPsec (Internet Protocol Security) protects data at the IP level, which is the network layer of the OSI model.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: Network layer (Layer 3).** IPsec (Internet Protocol Security) protects data at the IP level, which is the network layer of the OSI model.
 
    **Why it is right:** IPsec is a group of protocols that adds security to each IP packet. It works below TCP and UDP, so it can protect any traffic above it without changing the applications. It provides:
    - **Confidentiality** – encryption of the packet data (by ESP).
@@ -1901,6 +2322,8 @@
    - **IKE (Internet Key Exchange)** negotiates keys and *Security Associations (SAs)* on UDP 500 (UDP 4500 with NAT traversal).
    - Compare: **TLS/SSL** sits just above the transport layer, **WPA2/802.1X** work at the data link layer, **IPsec** at the network layer.
 
+   </details>
+
 11. **Which protocol in data encryption of Network level?** *[BREB Assistant Programmer 2023 compact it 31 (ET: N/A)]*  
    (a) HTTPs  
    (b) DNS  
@@ -1908,7 +2331,11 @@
    (d) FTP
 
    answer: a — HTTPs  
-   explanation: **Correct answer: (a) HTTPs.** Of the four options, HTTPS is the only protocol that encrypts data while it moves across the network, so it is the intended answer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) HTTPs.** Of the four options, HTTPS is the only protocol that encrypts data while it moves across the network, so it is the intended answer.
 
    **Why it is right:** HTTPS is HTTP running inside a TLS (Transport Layer Security) connection. TLS encrypts the data, checks the server's certificate and detects any change in transit. The other three options send their data in plain text by default.
 
@@ -1930,6 +2357,8 @@
 
    - HTTPS uses port **443**; HTTP uses **80**.
 
+   </details>
+
 12. **What does https mean?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
    A) Hypertext Transfer Protocol Secure  
    B) Hypertext Transfer Protocol System  
@@ -1937,7 +2366,11 @@
    D) Hypertext Transfer Protocol Sense
 
    answer: A — Hypertext Transfer Protocol Secure  
-   explanation: **Correct answer: A) Hypertext Transfer Protocol Secure.** HTTPS is the secure version of HTTP: the same web protocol, but sent through an encrypted TLS connection.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) Hypertext Transfer Protocol Secure.** HTTPS is the secure version of HTTP: the same web protocol, but sent through an encrypted TLS connection.
 
    **Why it is right:** *HTTP (Hypertext Transfer Protocol)* is the rule set a browser and a web server use to exchange web pages. The **S** stands for **Secure**. In HTTPS, the HTTP messages are carried inside **TLS (Transport Layer Security)**, earlier called **SSL (Secure Sockets Layer)**. TLS:
    - encrypts the data so eavesdroppers cannot read it,
@@ -1954,6 +2387,8 @@
    - Related "S" protocols: **SFTP** (SSH File Transfer Protocol), **FTPS** (FTP over SSL/TLS), **SMTPS** (SMTP over TLS, port 465), **S/MIME** (Secure/Multipurpose Internet Mail Extensions).
    - HTTP was created by Tim Berners-Lee; it is a **stateless** application-layer protocol.
 
+   </details>
+
 13. **Which of the following is a secure way to transfer files from one device to another?** *[Pubali Bank Limited Officer (IT) 2012 compact it 262 (ET: N/A)]*  
    a. SFTP  
    b. SNMPv3  
@@ -1961,7 +2396,11 @@
    d. FTP
 
    answer: a — SFTP  
-   explanation: **Correct answer: a. SFTP.** SFTP (SSH File Transfer Protocol) moves files inside an encrypted SSH session, so both the login details and the file data are protected.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a. SFTP.** SFTP (SSH File Transfer Protocol) moves files inside an encrypted SSH session, so both the login details and the file data are protected.
 
    **Why it is right:** SFTP runs on top of **SSH (Secure Shell)**, normally on TCP port 22. SSH first builds an encrypted channel and authenticates the user (by password or key). Then SFTP sends files and file commands (list, rename, delete) through that channel. Nobody on the network can read or change the files on the way.
 
@@ -1983,6 +2422,8 @@
    - **SFTP is not "FTP over SSH"**; it is a separate protocol built for SSH. FTPS is the one that adds TLS to FTP.
    - SNMP v1/v2c use plain community strings; only **SNMPv3** is secure.
 
+   </details>
+
 14. **Which of the following standards provides port authentication?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. 802.1x  
    b. 802.11  
@@ -1990,7 +2431,11 @@
    d. 802.2
 
    answer: a — 802.1x  
-   explanation: **Correct answer: a. 802.1x.** IEEE 802.1X is the standard for *port-based network access control*: a device must authenticate before the switch port or Wi-Fi access point lets its traffic through.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a. 802.1x.** IEEE 802.1X is the standard for *port-based network access control*: a device must authenticate before the switch port or Wi-Fi access point lets its traffic through.
 
    **Why it is right:** 802.1X has three parties:
    - **Supplicant** – the client device (laptop, phone) that wants to join the network.
@@ -2020,6 +2465,8 @@
    | 802.15 | Wireless PAN (Bluetooth) |
    | 802.16 | WiMAX |
 
+   </details>
+
 15. **Which of the following protocols has similar functionality to Telnet but operates more securely than Telnet?** *[Pubali Bank Limited Officer (IT) 2012 compact it 264 (ET: N/A)]*  
    a. TFTP  
    b. SSH  
@@ -2027,7 +2474,11 @@
    d. RSH
 
    answer: b — SSH  
-   explanation: **Correct answer: b. SSH.** SSH (Secure Shell) gives the same remote command-line login as Telnet, but it encrypts the whole session, including the password.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b. SSH.** SSH (Secure Shell) gives the same remote command-line login as Telnet, but it encrypts the whole session, including the password.
 
    **Why it is right:** Telnet (TCP port 23) lets you log in to a remote computer and type commands, but everything – user name, password and every command – travels in plain text. A packet sniffer can read it all. SSH (TCP port 22) was designed to replace Telnet, rlogin and rsh. It first creates an encrypted channel, then authenticates the user by password or by public key, and keeps all later data encrypted and integrity-checked.
 
@@ -2048,6 +2499,8 @@
    - SSH was created by **Tatu Ylönen** in 1995; SSH-2 is the current version.
    - SSH supports **port forwarding (tunnelling)** and file transfer through SCP/SFTP.
 
+   </details>
+
 16. **Which of the following protocols is the MOST secure for transferring network device configurations?** *[Pubali Bank Limited Officer (IT) 2012 compact it 265 (ET: N/A)]*  
    a. TFTP  
    b. FTP  
@@ -2055,7 +2508,11 @@
    d. RCP
 
    answer: c — SCP  
-   explanation: **Correct answer: c. SCP.** SCP (Secure Copy Protocol) copies files through an encrypted SSH connection, so device configurations (which often contain passwords) are protected in transit.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c. SCP.** SCP (Secure Copy Protocol) copies files through an encrypted SSH connection, so device configurations (which often contain passwords) are protected in transit.
 
    **Why it is right:** Network device configuration files hold sensitive data: passwords, SNMP strings, IP plans. If they are copied in plain text, an attacker on the network can read them. SCP is based on the old RCP command but runs over **SSH (TCP port 22)**. SSH authenticates the user and encrypts the data, so the copy is confidential and cannot be changed without detection. Routers and switches (for example Cisco IOS) support SCP for backing up and restoring configs.
 
@@ -2070,6 +2527,8 @@
    - Newer OpenSSH (9.0+) uses the SFTP protocol inside the `scp` command by default, because the old SCP protocol is outdated.
    - TFTP uses **UDP**; FTP, SFTP and SCP use **TCP**.
 
+   </details>
+
 17. **Which of the following connections methods is considered secure?** *[Pubali Bank Limited Officer (IT) 2012 compact it 266 (ET: N/A)]*  
    a. HTTP  
    b. RCP  
@@ -2077,7 +2536,11 @@
    d. TELNET
 
    answer: c — HTTPS  
-   explanation: **Correct answer: c. HTTPS.** HTTPS encrypts the connection with TLS (Transport Layer Security), so it is the only secure method in the list.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c. HTTPS.** HTTPS encrypts the connection with TLS (Transport Layer Security), so it is the only secure method in the list.
 
    **Why it is right:** HTTPS is HTTP sent through a TLS tunnel. Before any web data is sent, the browser and server do a *TLS handshake*: the server shows its digital certificate, both sides agree on a secret session key, and then all data is encrypted. This gives confidentiality (no one can read it), integrity (no one can change it unnoticed) and server authentication (you know which site you are talking to).
 
@@ -2099,6 +2562,8 @@
 
    - A simple rule: a protocol name ending or starting with **S** (Secure) or built on **SSH/TLS** is usually the secure one.
 
+   </details>
+
 18. **Which of the following protocols is used together with HTTP in HTTPS?** *[49th Special BCS (Computer Science) nipu bhai mcq 844]*  
    (a) SHA  
    (b) SSH  
@@ -2106,7 +2571,11 @@
    (d) VPN
 
    answer: c — TLS  
-   explanation: **Correct answer: (c) TLS.** HTTPS = HTTP + TLS. TLS (Transport Layer Security) is the protocol that wraps HTTP messages and encrypts them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) TLS.** HTTPS = HTTP + TLS. TLS (Transport Layer Security) is the protocol that wraps HTTP messages and encrypts them.
 
    **Why it is right:** When you open an `https://` site, the browser first runs a **TLS handshake** with the server:
    - the server sends its **digital certificate**, signed by a Certificate Authority, to prove its identity;
@@ -2126,6 +2595,8 @@
    - TLS 1.3 handshake needs only **1 round trip** (1-RTT).
    - Other protocols secured by TLS: FTPS, SMTPS, IMAPS, POP3S, LDAPS.
 
+   </details>
+
 ## Security Principles (CIA Triad) (18)
 
 ### Security Principles (CIA Triad) (17)
@@ -2137,7 +2608,11 @@
    D) Auditing
 
    answer: B — Authorization  
-   explanation: **Correct answer: B) Authorization.** Authorization decides what an already authenticated user is allowed to do – which files, pages or actions they can use.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Authorization.** Authorization decides what an already authenticated user is allowed to do – which files, pages or actions they can use.
 
    **Why it is right:** Access control follows a fixed order, often called **AAA**:
    - **Authentication** – "Who are you?" The system checks your identity (password, OTP, fingerprint).
@@ -2157,6 +2632,8 @@
    - AAA protocols: **RADIUS** (UDP, encrypts only the password) and **TACACS+** (TCP 49, encrypts the whole body, separates the three A's).
    - HTTP **401** = not authenticated; **403** = authenticated but not authorized.
 
+   </details>
+
 2. **What does the CIA Triad stand for in cybersecurity?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) Control, Intelligence, Authentication  
    B) Confidentiality, Integrity, Availability  
@@ -2164,7 +2641,11 @@
    D) Compliance, Identity, Auditing
 
    answer: B — Confidentiality, Integrity, Availability  
-   explanation: **Correct answer: B) Confidentiality, Integrity, Availability.** The CIA Triad is the basic model of information security; every security control tries to protect one or more of these three goals.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Confidentiality, Integrity, Availability.** The CIA Triad is the basic model of information security; every security control tries to protect one or more of these three goals.
 
    **Why it is right:**
    - **Confidentiality** – only authorized people can see the data. Threat: data leaks, eavesdropping. Controls: encryption (AES, RSA), access control, VPN.
@@ -2189,6 +2670,8 @@
    - The opposite model is **DAD**: Disclosure, Alteration, Destruction.
    - Extra goals often added: **Authentication** and **Non-repudiation** (sender cannot deny sending – given by digital signatures).
 
+   </details>
+
 3. **A logged-in user with a "viewer" role receives HTTP 403 on an admin page. Which concept denied access?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  
    (a) Authentication  
    (b) Encryption  
@@ -2196,7 +2679,11 @@
    (d) Authorization
 
    answer: d — Authorization  
-   explanation: **Correct answer: (d) Authorization.** The user is already logged in (authenticated), but the "viewer" role has no permission for the admin page, so authorization blocks the request and the server returns **403 Forbidden**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Authorization.** The user is already logged in (authenticated), but the "viewer" role has no permission for the admin page, so authorization blocks the request and the server returns **403 Forbidden**.
 
    **Why it is right:** Authentication and authorization are two different checks:
    - **Authentication** answers "Who are you?" It already succeeded here – the user is logged in.
@@ -2217,6 +2704,8 @@
    - Role-based access control (**RBAC**) gives permissions to roles (admin, editor, viewer), and users get roles.
    - Authentication always comes **before** authorization.
 
+   </details>
+
 4. **What is the principle of least privilege?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 788]*  
    (a) Every user receives administrator access  
    (b) All services must run as root  
@@ -2224,7 +2713,11 @@
    (d) Passwords should never expire
 
    answer: c — Users and processes receive only the permissions necessary for their tasks  
-   explanation: **Correct answer: (c) Users and processes receive only the permissions necessary for their tasks.** The principle of least privilege (PoLP) says every user, program or process should get the minimum access it needs to do its job – nothing more.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Users and processes receive only the permissions necessary for their tasks.** The principle of least privilege (PoLP) says every user, program or process should get the minimum access it needs to do its job – nothing more.
 
    **Why it is right:** Extra permissions are a risk. If an account with admin rights is hacked, or a program running as root has a bug, the attacker gets full control. With least privilege, the damage stays small because the stolen account or the buggy program can only touch what it really needs. Examples:
    - A cashier's account can post transactions but cannot change system settings.
@@ -2244,6 +2737,8 @@
    - **Defense in depth** – several layers of security controls.
    - **Zero Trust** – "never trust, always verify", built on least privilege.
 
+   </details>
+
 5. **Which of the following is the most secure practice for protecting a computer system?** *[nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 804], [Officer (IT) 2026 nipu bhai mcq 526]*  
    (a) Share passwords with colleagues.  
    (b) Disable antivirus software.  
@@ -2251,7 +2746,11 @@
    (d) Use the same password for every account.
 
    answer: c — Regularly update the operating system.  
-   explanation: **Correct answer: (c) Regularly update the operating system.** Updates (patches) fix known security holes, so attackers cannot use those holes to break in.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Regularly update the operating system.** Updates (patches) fix known security holes, so attackers cannot use those holes to break in.
 
    **Why it is right:** Software has bugs. Some bugs are *vulnerabilities* – weaknesses an attacker can exploit. When a vendor finds one, it releases a *patch* (update). Once a vulnerability is public, attackers quickly write malware for it. A computer that is not updated stays open to these known attacks. Many big outbreaks, such as the WannaCry ransomware in 2017, spread mainly through systems that had not installed an available patch.
 
@@ -2266,6 +2765,8 @@
    - **Zero-day** = a vulnerability with no patch yet available.
    - A strong password is long, mixes upper/lower case, digits and symbols, and is not reused.
 
+   </details>
+
 6. **Which of the following is the best practice before installing new software on a bank computer?** *[nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 805], [Officer (IT) 2026 nipu bhai mcq 526]*  
    (a) Disable the firewall permanently.  
    (b) Verify that the software is from a trusted source.  
@@ -2273,7 +2774,11 @@
    (d) Remove all existing software.
 
    answer: b — Verify that the software is from a trusted source.  
-   explanation: **Correct answer: (b) Verify that the software is from a trusted source.** Installing only software from an official or trusted source is the basic way to avoid installing malware on a bank computer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Verify that the software is from a trusted source.** Installing only software from an official or trusted source is the basic way to avoid installing malware on a bank computer.
 
    **Why it is right:** Software downloaded from unknown websites, cracked copies or random USB drives can hide *malware* – viruses, trojans, spyware or ransomware. A *trojan* looks like a normal, useful program but secretly harms the system. Before installing, you should:
    - download only from the vendor's official site or the organisation's approved software list;
@@ -2292,6 +2797,8 @@
    - **Application whitelisting (allow-listing)** – only approved programs may run.
    - **Code signing** uses a digital signature to show the software's publisher and integrity.
 
+   </details>
+
 7. **Which of the following best describes the CIA Triad in information security?** *[Officer (IT) 2026 nipu bhai mcq 526], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 809]*  
    (a) Confidentiality, Integrity, Availability  
    (b) Confidentiality, Internet, Authentication  
@@ -2299,7 +2806,11 @@
    (d) Cryptography, Identification, Authorization
 
    answer: a — Confidentiality, Integrity, Availability  
-   explanation: **Correct answer: (a) Confidentiality, Integrity, Availability.** The CIA Triad names the three main goals of information security.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Confidentiality, Integrity, Availability.** The CIA Triad names the three main goals of information security.
 
    **Why it is right:**
    - **Confidentiality** – keep data secret from people who should not see it. Tools: encryption, passwords, access control.
@@ -2325,6 +2836,8 @@
    - A in CIA is **Availability**, not Authentication or Authorization.
    - **Non-repudiation** (proof of who sent a message) is given by digital signatures.
 
+   </details>
+
 8. **Which of the following is an example of "something you are" in authentication?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 809]*  
    (a) Password  
    (b) Smart Card  
@@ -2332,7 +2845,11 @@
    (d) PIN
 
    answer: c — Fingerprint  
-   explanation: **Correct answer: (c) Fingerprint.** "Something you are" means a *biometric* – a physical or behavioural trait of your own body – and a fingerprint is the classic example.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Fingerprint.** "Something you are" means a *biometric* – a physical or behavioural trait of your own body – and a fingerprint is the classic example.
 
    **Why it is right:** Authentication factors are grouped by the kind of proof they use. "Something you are" is called the **inherence factor**. It is hard to share or forget, because it is part of you. Biometric examples are fingerprint, face recognition, iris or retina scan, palm vein pattern and voice. Behaviour such as typing rhythm or signature style also counts.
 
@@ -2354,6 +2871,8 @@
    - **2FA** must use two **different** factors: card + PIN at an ATM is 2FA; password + PIN is not.
    - Biometric errors: **FAR** (False Acceptance Rate – wrong person accepted) and **FRR** (False Rejection Rate – right person rejected); where they are equal is the **CER/EER**.
 
+   </details>
+
 9. **What are the physical security measures in a data center to prevent data hacking?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 818]*  
    (a) Encryption and Firewall  
    (b) Data backup and RAID configuration  
@@ -2361,7 +2880,11 @@
    (d) Fingerprint-based access control and CCTV surveillance
 
    answer: d — Fingerprint-based access control and CCTV surveillance  
-   explanation: **Correct answer: (d) Fingerprint-based access control and CCTV surveillance.** These are *physical* security measures: they stop unauthorized people from physically entering the data center and record anyone who tries.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Fingerprint-based access control and CCTV surveillance.** These are *physical* security measures: they stop unauthorized people from physically entering the data center and record anyone who tries.
 
    **Why it is right:** Security controls are often grouped into three kinds:
    - **Physical controls** – protect the building, rooms and hardware: locks, biometric door access, security guards, CCTV cameras, fences, alarms.
@@ -2380,6 +2903,8 @@
    - Control types by purpose: **preventive** (lock), **detective** (CCTV, IDS), **corrective** (backup restore), **deterrent** (warning sign).
    - **Tailgating/piggybacking** – an attacker follows an authorised person through a secured door; mantraps and guards stop it.
 
+   </details>
+
 10. **What is Two-Factor Authentication?** *[nipu bhai mcq clouditorg exam], [Senior Officer (IT) 2026 nipu bhai mcq 517], [Senior Officer (IT) 2026 nipu bhai mcq 526], [Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 822]*  
    (a) A security process that requires two different methods of verification  
    (b) A method of creating two user accounts  
@@ -2387,7 +2912,11 @@
    (d) A process of using two passwords only
 
    answer: a — A security process that requires two different methods of verification  
-   explanation: **Correct answer: (a) A security process that requires two different methods of verification.** Two-Factor Authentication (2FA) asks the user to prove identity with two factors of **different types**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) A security process that requires two different methods of verification.** Two-Factor Authentication (2FA) asks the user to prove identity with two factors of **different types**.
 
    **Why it is right:** A password alone can be guessed, phished or leaked. 2FA adds a second, different proof, so a stolen password is not enough. Common examples:
    - Password (something you know) + OTP sent to your phone (something you have).
@@ -2407,6 +2936,8 @@
    - **OTP** types: **TOTP** (time-based, e.g. Google Authenticator, changes every 30 s) and **HOTP** (counter-based).
    - SMS OTP is the weakest 2FA (SIM-swap risk); hardware keys (FIDO2) are the strongest.
 
+   </details>
+
 11. **In the CIA Triad, what does "A" stand for?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 823]*  
    (a) Authentication  
    (b) Availability  
@@ -2414,7 +2945,11 @@
    (d) Access Control
 
    answer: b — Availability  
-   explanation: **Correct answer: (b) Availability.** In the CIA Triad, **A** stands for **Availability**: systems and data must be accessible to authorized users whenever they need them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Availability.** In the CIA Triad, **A** stands for **Availability**: systems and data must be accessible to authorized users whenever they need them.
 
    **Why it is right:** The CIA Triad has three goals: **C**onfidentiality (keep data secret), **I**ntegrity (keep data correct) and **A**vailability (keep data and services usable). Data that is perfectly secret and correct but cannot be reached when needed is useless – for example, a bank's ATM network that is down. Availability is protected by:
    - backups and disaster recovery plans,
@@ -2433,6 +2968,8 @@
    - The "A"s that people mix up: **AAA** = Authentication, Authorization, Accounting – a different model from CIA.
    - Availability is often measured as uptime, e.g. "five nines" = 99.999%.
 
+   </details>
+
 12. **Which of the following is an Administrative Control?** *[nipu bhai mcq clouditorg exam], [Officer (IT) 2026 nipu bhai mcq 526], [Officer (IT) 2026 Preliminary Exam nipu bhai mcq 864]*  
    (a) Security Guards  
    (b) User Training Program  
@@ -2440,7 +2977,11 @@
    (d) Encryption
 
    answer: b — User Training Program  
-   explanation: **Correct answer: (b) User Training Program.** A training program is a rule made by management to shape how people behave, so it is an *administrative* control.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) User Training Program.** A training program is a rule made by management to shape how people behave, so it is an *administrative* control.
 
    Security controls are the safeguards an organisation uses to protect its information. They are usually grouped into three types by *how* they work:
 
@@ -2467,6 +3008,8 @@
    - By *function*, controls are also called preventive, detective, corrective, deterrent and compensating.
    - A firewall is preventive; CCTV and IDS are detective; restoring from backup is corrective.
 
+   </details>
+
 13. **Which concept ensures that a sender cannot deny having sent a message?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 863]*  
    (a) Confidentiality  
    (b) Integrity  
@@ -2474,7 +3017,11 @@
    (d) Availability
 
    answer: c — Non-repudiation  
-   explanation: **Correct answer: (c) Non-repudiation.** Non-repudiation gives proof of who sent a message, so the sender cannot later deny sending it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Non-repudiation.** Non-repudiation gives proof of who sent a message, so the sender cannot later deny sending it.
 
    *Repudiate* means "to deny". Non-repudiation is a security service that produces evidence of the origin of a message, so the sender cannot say "I never sent that". It is usually achieved with a **digital signature**. The sender signs the message with their own **private key** (a secret key only they hold). Anyone can check the signature with the sender's **public key**. Since only the sender has the private key, only the sender could have made that signature.
 
@@ -2498,6 +3045,8 @@
 
    - The opposite attack is called **repudiation**: a sender or receiver falsely denies an action.
 
+   </details>
+
 14. **Which of the following statements best describes how the principle would be broken if a computer was no longer accessible?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 896]*  
    (a) Availability  
    (b) Access control  
@@ -2505,7 +3054,11 @@
    (d) All of the above
 
    answer: a — Availability  
-   explanation: **Correct answer: (a) Availability.** Availability means authorised users can use a system and its data whenever they need it, so a computer that can no longer be reached breaks this principle.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Availability.** Availability means authorised users can use a system and its data whenever they need it, so a computer that can no longer be reached breaks this principle.
 
    The core model of information security is the **CIA triad**: Confidentiality, Integrity and Availability. Each part protects a different thing.
 
@@ -2532,6 +3085,8 @@
 
    - Ways to protect availability: backups, redundant servers, RAID, UPS, load balancing and DDoS protection.
 
+   </details>
+
 15. **ACL (Access Control List) এর দুটি প্রধান ধরন হল?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
    A) Standard and Extended  
    B) Standard and Specialized  
@@ -2539,7 +3094,11 @@
    D) Standard and IEEE
 
    answer: A — Standard and Extended  
-   explanation: **Correct answer: A) Standard and Extended.** The two main kinds of ACL on routers are *standard* ACLs and *extended* ACLs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) Standard and Extended.** The two main kinds of ACL on routers are *standard* ACLs and *extended* ACLs.
 
    An **ACL (Access Control List)** is a list of rules on a router or firewall. Each rule says *permit* or *deny* for certain packets. The router checks the rules from top to bottom and acts on the first match. At the end of every ACL there is a hidden "deny all" rule.
 
@@ -2563,6 +3122,8 @@
    - Both can also be **named** instead of numbered.
    - Other ACL variants: dynamic (lock-and-key), reflexive and time-based ACLs.
 
+   </details>
+
 16. **Cyber security Triad means-** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 151 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
    a) Confidentiality, Reliability and Availability  
    b) Confidentiality, Reliability and Accessibility  
@@ -2570,7 +3131,11 @@
    d) Privacy, Integrity and Approachability
 
    answer: c — Confidentiality, Integrity and Availability  
-   explanation: **Correct answer: (c) Confidentiality, Integrity and Availability.** The security triad is the **CIA triad**, the basic model every security policy is built on.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Confidentiality, Integrity and Availability.** The security triad is the **CIA triad**, the basic model every security policy is built on.
 
    ![CIA triad drawn as a triangle with Confidentiality, Integrity and Availability on its three sides](images/computer-network-security-cia-triad.webp)
    *Figure: The CIA triad. Source: GeeksforGeeks.*
@@ -2598,6 +3163,8 @@
    - The opposite of CIA is **DAD**: Disclosure, Alteration, Destruction (or Denial).
    - Extra goals often added: Authentication, Non-repudiation and Accountability.
 
+   </details>
+
 17. **Special set of characters that computer associates with specific user identification is classified as ____.** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
    A) password  
    B) identity code  
@@ -2605,7 +3172,11 @@
    D) dump code
 
    answer: A — password  
-   explanation: **Correct answer: A) password.** A password is a secret string of characters that the computer links to one user ID, and the user types it to prove who they are.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) password.** A password is a secret string of characters that the computer links to one user ID, and the user types it to prove who they are.
 
    Logging in has two steps. First the user says who they are with a **user ID** (username). Then the system asks for the **password**, a secret set of characters known only to that user. The system compares it with the value stored for that user ID (usually stored as a hash). If they match, the user is **authenticated**, which means their identity is confirmed.
 
@@ -2623,6 +3194,8 @@
    - A **PIN** is a short numeric password, used with ATM cards.
    - Systems store a salted **hash** of the password, not the password itself.
 
+   </details>
+
 ### Off-topic / Misplaced (1)
 
 1. **Issuance of cash through terminal outside bank is an example of-** *[Probashi Kallyan Bank Programmer: 2019 compact it 213 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 484], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1012]*  
@@ -2632,7 +3205,11 @@
    D) telecommunication
 
    answer: A — terminals  
-   explanation: **Correct answer (as per the exam key): A) terminals.** Giving out cash through a machine placed outside the bank, such as an ATM, is an example of a *remote terminal* connected to the bank's computer.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer (as per the exam key): A) terminals.** Giving out cash through a machine placed outside the bank, such as an ATM, is an example of a *remote terminal* connected to the bank's computer.
 
    A **terminal** is a device used to enter data into a central computer and get results back. In banking, an **ATM (Automated Teller Machine)** is a self-service terminal. A customer inserts a card and types a **PIN** (Personal Identification Number). The ATM sends the request over a network link to the bank's central system, which checks the balance and tells the ATM to pay out cash. So the bank can issue cash at a shopping mall or a petrol pump without a human teller.
 
@@ -2651,6 +3228,8 @@
    - An ATM owned by a non-bank company is called a *white-label ATM*.
    - Online banking where every branch shares one central database is called **core banking**.
 
+   </details>
+
 ## Malware & Security Threats (11)
 
 1. **Which malware encrypts files and demands payment?** *[Assistant Maintenance Engineer 28-11-2026]*  
@@ -2660,7 +3239,11 @@
    D) Rootkit
 
    answer: C — Ransomware  
-   explanation: **Correct answer: C) Ransomware.** Ransomware locks a victim's files, usually by encrypting them, and demands a payment (a *ransom*) for the key that unlocks them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Ransomware.** Ransomware locks a victim's files, usually by encrypting them, and demands a payment (a *ransom*) for the key that unlocks them.
 
    **Malware** means malicious software. Ransomware is one type of malware. After it gets onto a computer (often through a phishing email or an unpatched system), it **encrypts** the files. Encryption turns the data into unreadable form, and only a secret key can turn it back. The attacker then shows a message asking for money, usually in cryptocurrency, in exchange for the key. Modern ransomware gangs often also steal the data and threaten to leak it.
 
@@ -2686,6 +3269,8 @@
 
    - Best defence against ransomware: regular **offline backups**, patching and not opening unknown attachments.
 
+   </details>
+
 2. **Which phase of Incident Response removes malware from infected systems?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 809]*  
    (a) Preparation  
    (b) Containment  
@@ -2693,7 +3278,11 @@
    (d) Recovery
 
    answer: c — Eradication  
-   explanation: **Correct answer: (c) Eradication.** In incident response, the *eradication* phase removes the root cause of the incident, such as malware, from the infected systems.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Eradication.** In incident response, the *eradication* phase removes the root cause of the incident, such as malware, from the infected systems.
 
    An **incident** is a security event that harms or threatens a system, for example a malware infection. **Incident response** is the planned set of steps an organisation follows to handle it. The popular SANS model has six phases:
 
@@ -2721,10 +3310,15 @@
 
    - A memory aid for SANS: **PICERL**.
 
+   </details>
+
 3. **Software downloaded from internet and installed that is malicious is called-** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** Malware
 
-   explanation: **Correct answer: Malware.** Software downloaded from the internet and installed that is designed to cause harm is called *malware*, short for **mal**icious soft**ware**.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: Malware.** Software downloaded from the internet and installed that is designed to cause harm is called *malware*, short for **mal**icious soft**ware**.
 
    Malware is any program written on purpose to damage a computer, steal data, spy on the user or take control of the system. Very often it comes in disguise. A user downloads what looks like a free game, a cracked program or a "video player", and the harmful code installs together with it. Because the user installs it, the operating system lets it run.
 
@@ -2743,9 +3337,14 @@
    - Software that looks useful but secretly does harm when installed is specifically a **Trojan horse**.
    - Defences: download only from trusted sources, keep the OS patched, and use antivirus software.
 
+   </details>
+
 4. **Malicious software that is downloaded from the internet and installed is called –** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
 
-   explanation: **Correct answer: Malware (malicious software).** Any harmful program that a user downloads from the internet and installs is called *malware*.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: Malware (malicious software).** Any harmful program that a user downloads from the internet and installs is called *malware*.
 
    The word is made from **mal**icious + soft**ware**. Malware is written on purpose to harm a computer or its user: it may destroy files, steal passwords, show unwanted ads, spy on the user or lock files for ransom. It usually hides inside something that looks harmless, such as a free tool, a pirated program or an email attachment, so the user installs it without knowing.
 
@@ -2764,6 +3363,8 @@
    - A **bug** is an honest programming mistake, so it is not malware.
    - **Antivirus** software is the tool that finds and removes malware.
 
+   </details>
+
 5. **এন্টি ভাইরাস কি?** *[BPSC Instructor 31.10.2022 compact it 67 (ET: N/A)]*  
    (ক) সফটওয়্যার  
    (খ) ম্যালওয়্যার  
@@ -2772,7 +3373,11 @@
    **উত্তর: ক**
 
    answer: ক — সফটওয়্যার  
-   explanation: **Correct answer: (ক) সফটওয়্যার (software).** An antivirus is a program, so it is software.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) সফটওয়্যার (software).** An antivirus is a program, so it is software.
 
    **Antivirus software** is a utility program that protects a computer from malware. It scans files, memory and downloads, finds harmful code and then deletes it or moves it to *quarantine* (a safe, locked area). It finds malware in two main ways:
 
@@ -2793,6 +3398,8 @@
    - Other utility software: disk cleanup, defragmenter, file compressor (WinZip), backup tool.
    - An antivirus needs regular **definition (signature) updates** to catch new viruses.
 
+   </details>
+
 6. **নিচের কোনটি Antivirus নয়?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 187 (ET: N/A)]*  
    A) Norton  
    B) MCAfee  
@@ -2800,7 +3407,11 @@
    D) Security Point
 
    answer: D — Security Point  
-   explanation: **Correct answer: D) Security Point.** Norton, McAfee and Dr. Solomon's Toolkit are all real antivirus products, but "Security Point" is not an antivirus.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) Security Point.** Norton, McAfee and Dr. Solomon's Toolkit are all real antivirus products, but "Security Point" is not an antivirus.
 
    - **Norton** (Norton AntiVirus) is the antivirus from Symantec, now sold by Gen Digital.
    - **McAfee** is one of the oldest antivirus companies, started by John McAfee.
@@ -2823,6 +3434,8 @@
    - **Not** antivirus: Mozilla Firefox (browser), WinZip / WinRAR (compression), Adobe Reader (PDF reader).
    - The first computer worm-like program was *Creeper*; the program written to remove it was *Reaper*, often called the first antivirus.
 
+   </details>
+
 7. **Which of the following is not antivirus software?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 510], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 525]*  
    A) Win-pro  
    B) AVG  
@@ -2830,7 +3443,11 @@
    D) Symantec
 
    answer: A — Win-pro  
-   explanation: **Correct answer: A) Win-pro.** AVG, McAfee and Symantec are well-known antivirus names, while "Win-pro" is not an antivirus product.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) Win-pro.** AVG, McAfee and Symantec are well-known antivirus names, while "Win-pro" is not an antivirus product.
 
    - **AVG** (AVG AntiVirus) is a popular free antivirus from the Czech Republic, now owned by Avast / Gen Digital.
    - **McAfee** sells McAfee Total Protection and other security suites.
@@ -2850,6 +3467,8 @@
    - An antivirus finds malware mainly by **signature matching** (known patterns) and **heuristics** (suspicious behaviour).
    - Keep the antivirus database updated, because new malware appears every day.
 
+   </details>
+
 8. **Which of the following is not a malware?** *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 509], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 525], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
    A) Virus  
    B) Worm  
@@ -2857,7 +3476,11 @@
    D) Trojan horse
 
    answer: C — Bug  
-   explanation: **Correct answer: C) Bug.** A bug is an accidental error in a program, while a virus, a worm and a Trojan horse are written on purpose to do harm, so they are malware.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Bug.** A bug is an accidental error in a program, while a virus, a worm and a Trojan horse are written on purpose to do harm, so they are malware.
 
    **Malware** (malicious software) is software made *deliberately* to damage, spy on or control a computer. The key word is *intent*. A **bug** is a mistake made by a programmer — for example a wrong condition or a missing check — that makes the program behave wrongly. No one designed it to hurt you. Removing bugs is called **debugging**. A bug can sometimes create a security hole (a *vulnerability*) that malware later uses, but the bug itself is not malware.
 
@@ -2879,6 +3502,8 @@
 
    - The word "bug" became popular after a moth was found stuck in the Harvard Mark II computer in 1947.
 
+   </details>
+
 9. **Trojan can be introduced through-** *[Combined Bank Maintenance Engineer 2018 compact it 226 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024]*  
    A) Internet browsing  
    B) Database accessing  
@@ -2886,7 +3511,11 @@
    D) Troubleshooting
 
    answer: C — Emails  
-   explanation: **Correct answer: C) Emails.** Trojans are most often delivered through email: an attachment or link that looks harmless installs the hidden harmful program when the user opens it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Emails.** Trojans are most often delivered through email: an attachment or link that looks harmless installs the hidden harmful program when the user opens it.
 
    A **Trojan horse** (Trojan) is malware that pretends to be something useful or safe, such as an invoice, a CV, a game or a software update. Unlike a virus or a worm, a Trojan **does not copy itself**. It needs the user to open or install it. That is why attackers use **social engineering** — tricking people — and email is the classic way to do that. A phishing email with an attachment like `invoice.pdf.exe` is a typical Trojan delivery.
 
@@ -2905,6 +3534,8 @@
    - Virus = needs a host file; Worm = spreads by itself over the network.
    - Never open unexpected attachments, especially files ending in `.exe`, `.scr` or `.js`.
 
+   </details>
+
 10. **Elaboration of VIRUS is ------------** *[nipu bhai mcq clouditorg exam], [Sonali Bank Ltd. Senior Officer (IT/ICT) 2013 nipu bhai mcq 510], [Sonali Bank Ltd. Senior Officer (IT/ICT) 2013 nipu bhai mcq 525], [Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1055]*  
    (a) Versatile Information Research Under Seize  
    (b) Vital Information Resources Under Seize.  
@@ -2912,7 +3543,11 @@
    (d) Video Information Resource Under Seize
 
    answer: b — Vital Information Resources Under Seize.  
-   explanation: **Correct answer: (b) Vital Information Resources Under Seize.** This is the full form of VIRUS that exam books and quiz sites use.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Vital Information Resources Under Seize.** This is the full form of VIRUS that exam books and quiz sites use.
 
    A **computer virus** is a program that attaches itself to another file or program and spreads when that file is run. It can delete or corrupt data, which "seizes" the user's vital information — hence the expansion.
 
@@ -2937,6 +3572,8 @@
 
    - Fred Cohen first used the term "computer virus" formally in 1983–84.
 
+   </details>
+
 11. **Computer virus is a ________** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 270 (ET: N/A)]*  
    a. Animal  
    b. Hardware  
@@ -2944,7 +3581,11 @@
    d. Machine
 
    answer: c — Program  
-   explanation: **Correct answer: (c) Program.** A computer virus is a program — a piece of code — that attaches itself to other files and copies itself when those files run.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Program.** A computer virus is a program — a piece of code — that attaches itself to other files and copies itself when those files run.
 
    A **computer virus** is a type of malware. It is written by a person, just like any other software, but its purpose is harmful. It inserts its code into a *host*, such as an executable file, a document macro or the boot sector of a disk. When the user runs the host, the virus code runs too. It then copies itself into other files and may carry out its *payload*, for example deleting files or showing messages.
 
@@ -2964,6 +3605,8 @@
    - Antivirus software (Norton, McAfee, Kaspersky, Avast) detects and removes viruses.
    - Common virus types: boot sector, file infector, macro, polymorphic, stealth, resident.
 
+   </details>
+
 ## Cyber Ethics & Cyber Law (8)
 
 ### Cyber Ethics & Cyber Law (6)
@@ -2975,7 +3618,11 @@
    (d) Network Maintenance
 
    answer: a — Cyber Crimes  
-   explanation: **Correct answer: (a) Cyber Crimes.** Crimes committed using computers and the Internet are called *cyber crimes*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Cyber Crimes.** Crimes committed using computers and the Internet are called *cyber crimes*.
 
    **Cyber crime** is any illegal act in which a computer, a network or the Internet is the tool, the target, or both. The word "cyber" refers to computers and networks. Examples include hacking into a system, stealing bank or card details, phishing, spreading malware, online fraud, identity theft, cyberbullying and publishing illegal content.
 
@@ -2998,6 +3645,8 @@
 
    - In Bangladesh, cyber crimes are handled under the ICT Act 2006, the Digital Security Act 2018 and now the **Cyber Security Act 2023**.
 
+   </details>
+
 2. **Which of the following describes investigating moral conduct concerning the digital media landscape?** *[Combined Bank Officer (IT) 04.10.2024 compact it 13 (ET: BIBM)], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT) 2024 nipu bhai mcq 525], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 895]*  
    (a) Cyber law  
    (b) Cyber safety  
@@ -3005,7 +3654,11 @@
    (d) Cyber security
 
    answer: c — Cyber ethics  
-   explanation: **Correct answer: (c) Cyber ethics.** Cyber ethics is the study of right and wrong (moral) behaviour when people use computers, the Internet and digital media.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Cyber ethics.** Cyber ethics is the study of right and wrong (moral) behaviour when people use computers, the Internet and digital media.
 
    *Ethics* means moral principles that guide how a person should act. **Cyber ethics** applies those principles to the online world. It asks questions such as: Is it fair to copy someone's work from a website? Should I share a friend's photo without asking? Is it right to use another person's Wi-Fi without permission? It covers privacy, respect for others, honesty, intellectual property and responsible sharing. Ethics is about what is *right*, even when no law forces you.
 
@@ -3027,10 +3680,15 @@
    - Common cyber ethics issues: plagiarism, piracy, privacy, cyberbullying, hacking.
    - The "Ten Commandments of Computer Ethics" were published by the Computer Ethics Institute (1992).
 
+   </details>
+
 3. **What are hackers who find bugs and vulnerabilities called?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** White hat hacker.
 
-   explanation: **Correct answer: White hat hackers.** Hackers who look for bugs and vulnerabilities so that they can be fixed are called *white hat* or *ethical* hackers.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: White hat hackers.** Hackers who look for bugs and vulnerabilities so that they can be fixed are called *white hat* or *ethical* hackers.
 
    A **vulnerability** is a weakness in a system that an attacker could use. **White hat hackers** search for these weaknesses **with the owner's permission**. They then report what they found so the owner can patch it before criminals use it. Companies hire them for **penetration testing** (a planned, authorised attack to test defences). Many also earn money from **bug bounty** programs, where companies like Google and Microsoft pay people who report bugs responsibly.
 
@@ -3050,9 +3708,14 @@
 
    - Popular certification for ethical hackers: **CEH** (Certified Ethical Hacker).
 
+   </details>
+
 4. **What are hackers called who find bugs and vulnerabilities (to fix them)?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 911]*  
 
-   explanation: **Correct answer: White hat hackers (ethical hackers).** They find bugs and security holes with permission and report them so the owner can fix them.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: White hat hackers (ethical hackers).** They find bugs and security holes with permission and report them so the owner can fix them.
 
    The "hat" names come from old Western films, where the hero wore a white hat and the villain a black one. A **white hat hacker** uses hacking skills for good. They work with the system owner's permission, test the system the way a real attacker would (this is called **penetration testing**), and then hand over a report of every weakness found. Many earn rewards through **bug bounty programs**, in which companies pay for responsibly reported bugs.
 
@@ -3072,6 +3735,8 @@
    - **Responsible disclosure**: tell the vendor privately first and give them time to fix the bug before making it public.
    - Ethical hacking certification: **CEH** (Certified Ethical Hacker).
 
+   </details>
+
 5. **Which year declared Cybersecurity act in Bangladesh?** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 29 (ET: BUET)]*  
    (a) 2016  
    (b) 2018  
@@ -3079,7 +3744,11 @@
    (d) 2008
 
    answer: b — 2018  
-   explanation: **Correct answer: (b) 2018.** Bangladesh passed its **Digital Security Act** in 2018 (enacted on 8 October 2018). Among the options, 2018 is the year of the country's main cyber security law.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 2018.** Bangladesh passed its **Digital Security Act** in 2018 (enacted on 8 October 2018). Among the options, 2018 is the year of the country's main cyber security law.
 
    The Digital Security Act, 2018 dealt with crimes done using digital devices, such as hacking, spreading harmful content and cyber terrorism. It took over many of the controversial provisions of **Section 57 of the ICT Act, 2006**. After strong criticism of how it was used against journalists and critics, it was repealed and replaced by the **Cyber Security Act, 2023**.
 
@@ -3103,6 +3772,8 @@
    - The **Digital Security Agency** was created under the 2018 Act.
    - The Pornography Control Act was passed in 2012.
 
+   </details>
+
 6. **Which of the following protected by copyright ACT?** *[Bangladesh Bank Assistant Maintenance Engineer 04.02.2023 compact it 22 (ET: BIBM)]*  
    (a) Intellectual property  
    (b) Original work of authorship  
@@ -3110,7 +3781,11 @@
    (d) All
 
    answer: d — All  
-   explanation: **Correct answer: (d) All.** Copyright law protects original works of authorship, which include software, and copyright itself is a form of intellectual property protection.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All.** Copyright law protects original works of authorship, which include software, and copyright itself is a form of intellectual property protection.
 
    **Copyright** is a legal right that gives the creator of an original work the sole right to copy, publish, sell and adapt it for a fixed time. To be protected, a work must be **original** (made by the author, with a little creativity) and **fixed** in some form, such as written on paper or saved in a file.
 
@@ -3132,6 +3807,8 @@
    - Copyright protects the **expression**, not the **idea** itself.
    - Facts, short phrases and titles are not protected by copyright.
 
+   </details>
+
 ### Off-topic / Misplaced (2)
 
 1. **A student breaks the door of a professor's office to obtain a copy of the next day's examination. Define the type of security attack in this case.** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 128 (ET: N/A)]*  
@@ -3141,7 +3818,11 @@
    d) Replaying
 
    answer: a — Snooping  
-   explanation: **Correct answer: a) Snooping.** The student gets hold of secret information (the exam paper) without permission. Unauthorised access to data is *snooping*, an attack on confidentiality.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) Snooping.** The student gets hold of secret information (the exam paper) without permission. Unauthorised access to data is *snooping*, an attack on confidentiality.
 
    This is a classic example from Forouzan's *Cryptography and Network Security*. Forouzan sorts attacks by the security goal they threaten:
 
@@ -3164,6 +3845,8 @@
    - Forouzan's companion cases: a student changes a $10 cheque into $100 → **modification**; a student sends hundreds of emails using a fake return address → **masquerading** plus **denial of service**.
    - Passive attacks are hard to detect, so we *prevent* them (with encryption); active attacks are easier to detect.
 
+   </details>
+
 2. **Which one of the following is the reason for “Cyberchondria”?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 238 (ET: N/A)]*  
    A) excessive typing  
    B) watching for long hour  
@@ -3171,7 +3854,11 @@
    D) radiation
 
    answer: C — excessive anxiety due to online search  
-   explanation: **Correct answer: C) excessive anxiety due to online search.** Cyberchondria is health anxiety that grows when a person keeps searching symptoms online and reads about serious diseases.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) excessive anxiety due to online search.** Cyberchondria is health anxiety that grows when a person keeps searching symptoms online and reads about serious diseases.
 
    The word joins *cyber* (Internet) and *hypochondria* (constant fear of being ill). A person feels a small symptom, such as a headache, and searches it online. Search results often show rare but scary diseases next to common, harmless causes. The person starts to believe the worst, becomes more worried, and searches again — a loop that keeps increasing the anxiety. This is cyberchondria.
 
@@ -3192,6 +3879,8 @@
    | Carpal tunnel syndrome / RSI | Wrist and hand pain from long typing or mouse use |
    | Internet addiction disorder | Compulsive, excessive Internet use |
 
+   </details>
+
 ## Web Security Vulnerabilities (8)
 
 1. **The most effective primary defense against SQL injection is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 772]*  
@@ -3201,7 +3890,11 @@
    (d) Disabling cookies
 
    answer: a — Parameterized queries  
-   explanation: **Correct answer: (a) Parameterized queries.** Parameterized queries (also called *prepared statements*) are the primary defence against SQL injection, because they keep user input as data and never let it run as SQL code.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Parameterized queries.** Parameterized queries (also called *prepared statements*) are the primary defence against SQL injection, because they keep user input as data and never let it run as SQL code.
 
    **SQL injection** is an attack where the attacker types SQL code into an input box. If the program glues the input directly into a query string, the database runs the attacker's code. In a parameterized query, the SQL statement is written first with placeholders (`?`), and the user's input is sent separately as a value:
 
@@ -3226,6 +3919,8 @@
    - Extra layers: least privilege for the database account, hide detailed database errors from users, and use a **WAF** (Web Application Firewall).
    - Classic test input: `' OR '1'='1' --`.
 
+   </details>
+
 2. **Which attack tricks a browser into sending an authenticated request?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 786]*  
    (a) XSS  
    (b) CSRF  
@@ -3233,7 +3928,11 @@
    (d) Brute force
 
    answer: b — CSRF  
-   explanation: **Correct answer: (b) CSRF.** Cross-Site Request Forgery tricks a logged-in user's browser into sending an unwanted request, with the user's own login cookie attached, to a site that trusts that browser.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) CSRF.** Cross-Site Request Forgery tricks a logged-in user's browser into sending an unwanted request, with the user's own login cookie attached, to a site that trusts that browser.
 
    When you log in to a website, it stores a **session cookie** in your browser. The browser then attaches that cookie automatically to every request sent to that site — even if another website started the request. CSRF abuses this. While you are still logged in to your bank, you open an attacker's page. That page contains a hidden form or image link that sends a request such as "transfer money" to your bank. Your browser adds your cookie, so the bank thinks *you* sent it.
 
@@ -3252,6 +3951,8 @@
    - Defences: **anti-CSRF tokens** (a secret random value in each form), **SameSite cookies**, re-entering the password for sensitive actions, and checking the Origin header.
    - CSRF changes data (state); the attacker usually cannot read the response.
 
+   </details>
+
 3. **If data is stored in a SQL database, which attack is possible to hack the data?** *[nipu bhai mcq clouditorg exam], [Senior Officer (IT) 2026 nipu bhai mcq 526], [Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 816]*  
    (a) Phishing Attack  
    (b) SQL Injection Attack  
@@ -3259,7 +3960,11 @@
    (d) Man-in-the-Middle Attack
 
    answer: b — SQL Injection Attack  
-   explanation: **Correct answer: (b) SQL Injection Attack.** SQL injection targets applications that store data in a SQL database: the attacker inserts SQL code through an input field so the database runs it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) SQL Injection Attack.** SQL injection targets applications that store data in a SQL database: the attacker inserts SQL code through an input field so the database runs it.
 
    **SQL (Structured Query Language)** is the language used to read and change data in relational databases. Many web pages build a SQL query from what the user types, for example a login form or a search box. If the program adds the input straight into the query, an attacker can type SQL code instead of normal text. The database cannot tell the difference and runs it. This lets the attacker read hidden tables, log in without a password, change data or even delete tables.
 
@@ -3279,6 +3984,8 @@
    - Prevention: **parameterized queries / prepared statements**, input validation, least-privilege database accounts, hiding error messages.
    - SQL injection is listed under *Injection* in the **OWASP Top 10**.
 
+   </details>
+
 4. **How can we prevent SQL Injection Attack?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 992]*  
    a) Show the database error to the users  
    b) Use input validation  
@@ -3286,7 +3993,11 @@
    d) Do not remove potential malicious code
 
    answer: b — Use input validation  
-   explanation: **Correct answer: b) Use input validation.** Checking every input against what is allowed, together with parameterized queries, stops attacker text from being run as SQL.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) Use input validation.** Checking every input against what is allowed, together with parameterized queries, stops attacker text from being run as SQL.
 
    SQL injection happens when user input is pasted straight into a SQL command. **Input validation** means checking the input before using it: is it the right type, length and format? An *allow-list* approach accepts only known-good values (for example, an ID must be digits only) and rejects everything else. This blocks most injected code before it reaches the database.
 
@@ -3309,6 +4020,8 @@
    | Least privilege DB account | Limits damage if an attack works |
    | Generic error messages | Hides database structure |
 
+   </details>
+
 5. **A database can be hacked by-** *[Sonali and Janata Bank Assistant Database Administrator 25.09.2021 compact it 110 (ET: N/A)]*  
    a) Exploiting weak passwords  
    b) SQL Injection  
@@ -3316,7 +4029,11 @@
    d) All of the above
 
    answer: d — All of the above  
-   explanation: **Correct answer: (d) All of the above.** Weak passwords, SQL injection and a Trojan are three different doors an attacker can use to get into a database.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above.** Weak passwords, SQL injection and a Trojan are three different doors an attacker can use to get into a database.
 
    A database is attacked in two ways. One way is through the **front door**: the attacker logs in as a real user. The other way is to **trick or take over** the program that talks to the database. All three options are real attacks:
 
@@ -3341,6 +4058,8 @@
    - SQLi types: error-based, union-based, blind (boolean or time-based).
    - A Trojan does **not** copy itself; a virus needs a host file; a worm spreads by itself over the network.
 
+   </details>
+
 6. **Which tool could be used for detecting vulnerability through SQL injection?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 206 (ET: AUST)], [nipu bhai mcq clouditorg exam]*  
    A) nmap  
    B) metasploit  
@@ -3348,7 +4067,11 @@
    D) UML
 
    answer: B — metasploit  
-   explanation: **Correct answer: B) metasploit.** Metasploit is a penetration-testing framework, and among the four choices it is the security tool that can test a web application for SQL injection.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) metasploit.** Metasploit is a penetration-testing framework, and among the four choices it is the security tool that can test a web application for SQL injection.
 
    **Penetration testing** means attacking your own system, with permission, to find weak points before a real hacker does. **Metasploit Framework** (owned by Rapid7) is the most popular tool for this. It holds thousands of *exploits* (code that uses a flaw), *payloads* (code that runs after the attack works) and *auxiliary modules* (scanners and fuzzers). Some of these modules probe web apps for SQL injection, a bug where user input is run as SQL by the database.
 
@@ -3375,6 +4098,8 @@
    - *Payload* = the code that runs on the target after an exploit works (e.g. Meterpreter in Metasploit).
    - Best defence against SQL injection: **prepared statements (parameterized queries)**.
 
+   </details>
+
 7. **Which tool could be used for detecting vulnerability through SQL injection?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015], [nipu bhai mcq 510]*  
    (a) Nmap  
    (b) Metasploit  
@@ -3382,7 +4107,11 @@
    (d) UML
 
    answer: b — Metasploit  
-   explanation: **Correct answer: (b) Metasploit.** Metasploit is a penetration-testing framework with modules that can find and exploit weaknesses such as SQL injection.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Metasploit.** Metasploit is a penetration-testing framework with modules that can find and exploit weaknesses such as SQL injection.
 
    **SQL injection (SQLi)** happens when a web application puts user input directly into an SQL query. An attacker can then type SQL code (for example `' OR '1'='1`) and make the database return or change data it should protect. To *detect* such a flaw, security testers use **penetration-testing tools**, which attack the application in a safe, allowed way.
 
@@ -3415,6 +4144,8 @@
    - *Payload* = the code that runs on the target after an exploit works (e.g. Meterpreter in Metasploit).
    - Best defence against SQL injection: **prepared statements (parameterized queries)**.
 
+   </details>
+
 8. **Which tool could be used for detecting vulnerability through SQL Injection?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)]*  
    A) Nmap  
    B) Metasploit  
@@ -3422,7 +4153,11 @@
    D) UML
 
    answer: B — Metasploit  
-   explanation: **Correct answer: B) Metasploit.** Metasploit is a penetration-testing framework used to find and exploit security holes, including SQL injection in web applications.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Metasploit.** Metasploit is a penetration-testing framework used to find and exploit security holes, including SQL injection in web applications.
 
    **SQL injection** is a web bug where text typed by a user is joined straight into an SQL query, so the database runs the attacker's code. Testers look for it with **penetration-testing tools**. Metasploit has exploits, payloads and auxiliary (scanner) modules for this kind of testing, so it is the right pick from this list.
 
@@ -3439,6 +4174,8 @@
    - Password cracking: **John the Ripper**, **Hydra**.
    - Best defence against SQLi: **prepared statements (parameterized queries)** and input validation.
 
+   </details>
+
 ## Email Security & Spam (2)
 
 1. **What kind of encryption is used for securing emails in transit?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 886]*  
@@ -3448,7 +4185,11 @@
    (d) Hashing
 
    answer: c — TLS (Transport Layer Security)  
-   explanation: **Correct answer: (c) TLS (Transport Layer Security).** Mail servers and mail apps use TLS to encrypt an email while it travels across the network.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) TLS (Transport Layer Security).** Mail servers and mail apps use TLS to encrypt an email while it travels across the network.
 
    **"In transit"** means while the data is moving from one computer to another (from your mail app to your mail server, and from one mail server to the next). **TLS** is a security protocol that sits on top of TCP and makes a secure, encrypted channel between two machines. It replaced the older **SSL**.
 
@@ -3473,6 +4214,8 @@
    | PGP, S/MIME | End-to-end email encryption and digital signatures |
    | TLS handshake | Asymmetric for key exchange, symmetric for data, hash/MAC for integrity |
 
+   </details>
+
 2. **An unsolicited e-mail message sent to many recipients at once is a-** *[Combined Bank Officer (IT) 04.10.2024 compact it 17 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 909]*  
    (a) worm  
    (b) virus  
@@ -3480,7 +4223,11 @@
    (d) spam
 
    answer: d — spam  
-   explanation: **Correct answer: (d) spam.** Spam is unwanted (unsolicited) email sent in bulk to a large number of people at once.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) spam.** Spam is unwanted (unsolicited) email sent in bulk to a large number of people at once.
 
    **Unsolicited** means the receiver never asked for it. Spam is also called *junk mail*. It is usually sent for advertising, and sometimes to spread scams, phishing links or malware. The name comes from a Monty Python comedy sketch in which the word "Spam" (a canned meat) is repeated again and again, just like these messages keep coming.
 
@@ -3502,3 +4249,5 @@
    | Hoax | False warning email (e.g. fake virus alert) |
 
    - Tools against spam: spam filters, blacklists, SPF / DKIM / DMARC (check that the sender is real).
+
+   </details>
