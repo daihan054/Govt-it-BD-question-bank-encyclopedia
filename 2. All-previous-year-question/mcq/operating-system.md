@@ -239,7 +239,7 @@
    C) It selects which process to remove from memory by swapping  
    D) It selects which process needs to be killed next
 
-36. **Multi-Threaded programs are-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
+36. **Multi-Threaded programs are-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019], [Combined Bank Assistant Programmer 2018 nipu bhai mcq 315]*  
    A) Lesser prone to deadlocks  
    B) more prone to deadlocks  
    C) not at all prone to deadlock  

@@ -1,21 +1,20 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 110 questions
+**Table of Contents** — 6 subtopics · 103 questions
 
-- [Sorting Algorithms (28)](#sorting-algorithms-28)
-- [Graph Algorithms (26)](#graph-algorithms-26)
+- [Sorting Algorithms (27)](#sorting-algorithms-27)
+- [Graph Algorithms (23)](#graph-algorithms-23)
 - [Searching Algorithms (22)](#searching-algorithms-22)
-- [Dynamic Programming & Greedy (15)](#dynamic-programming--greedy-15)
-- [Algorithm Design Paradigms (9)](#algorithm-design-paradigms-9)
-  - [Algorithm Design Paradigms (5)](#algorithm-design-paradigms-5)
-  - [Algorithm Fundamentals & Definition (4)](#algorithm-fundamentals--definition-4)
+- [Dynamic Programming & Greedy (14)](#dynamic-programming--greedy-14)
 - [Complexity & Analysis (9)](#complexity--analysis-9)
-- [NP-Completeness & Computability (1)](#np-completeness--computability-1)
+- [Algorithm Design Paradigms (8)](#algorithm-design-paradigms-8)
+  - [Algorithm Design Paradigms (5)](#algorithm-design-paradigms-5)
+  - [Algorithm Fundamentals & Definition (3)](#algorithm-fundamentals--definition-3)
 
 <!-- TOC END -->
 
 ---
 
-## Sorting Algorithms (28)
+## Sorting Algorithms (27)
 
 1. **When sorting an array using randomized quicksort (pivot chosen randomly), what are its average-case and worst-case time complexities?** *[Senior Officer (IT) 2025 (2022 based) nipu bhai mcq 154], [nipu bhai mcq clouditorg exam], [Combined Bank Senior Officer (IT) 23.10.2025 nipu bhai mcq 877]*  
    (a) O(n log n), O(n)  
@@ -125,29 +124,29 @@
    (c) Merge sort  
    (d) Radix sort
 
-19. **The complexity of Bubble sort algorithm is-** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Probashi Kallyan Bank Assistant Programmer: 2019 compact it 217 (ET: AUST)]*  
-    A) O(n)  
-    B) O(log n)  
-    C) O(n²)  
-    D) O(n log n)
-
-20. **Which of the following is not a stable sorting algorithm in its typical implementation?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013]*  
+19. **Which of the following is not a stable sorting algorithm in its typical implementation?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013]*  
    A) Selection Sort  
    B) Quick Sort  
    C) Marge sort  
    D) Insertion Sort
 
-21. **You have to sort 1GB of data with only 100MB of available main memory. Which sorting technique will be more appropriate?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013]*  
+20. **You have to sort 1GB of data with only 100MB of available main memory. Which sorting technique will be more appropriate?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1013]*  
    A) Heap sort  
    B) Insertion sort  
    C) Quick sort  
    D) Marge sort
 
-22. **Randomized quicksort is an extension of quicksort where the pivot is chosen randomly. What is the worst-case complexity of sorting n numbers using randomized quicksort?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1014]*  
+21. **Randomized quicksort is an extension of quicksort where the pivot is chosen randomly. What is the worst-case complexity of sorting n numbers using randomized quicksort?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 204 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1014]*  
    A) \text{O(n)}  
    B) \text{O(n}^2)  
    C) \text{O (n log n)}  
    D) \text{O(n!)}
+
+22. **The complexity of Bubble sort algorithm is-** *[Combined Bank Maintenance Engineer 2018 compact it 225 (ET: N/A)], [Probashi Kallyan Bank Assistant Programmer: 2019 compact it 217 (ET: AUST)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028], [ICB Assistant Programmer 2017 nipu bhai mcq 1031], [nipu bhai mcq 727]*  
+    A) O(n)  
+    B) O(log n)  
+    C) O(n²)  
+    D) O(n log n)
 
 23. **Bubble sort algorithm sorts n data items using?** *[Probashi Kallyan Bank Assistant Programmer 2018 compact it 235 (ET: N/A)]*  
    A) O(n^2) Comparisons  
@@ -161,31 +160,25 @@
    C) Greedy algorithm  
    D) Dynamic programming
 
-25. **The complexity of the bubble sort algorithm is:** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028], [ICB Assistant Programmer 2017 nipu bhai mcq 1031], [nipu bhai mcq 727]*  
-   (a) O(n)  
-   (b) O(log n)  
-   (c) O(n²)  
-   (d) O(n log n)
-
-26. **The complexity of Bubble sort algorithm is-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
+25. **The complexity of Bubble sort algorithm is-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 248 (ET: N/A)]*  
    A) O(n)  
    B) O(\text{long } n)  
    C) O(n^2)  
    D) O(n \log n)
 
-27. **Which is the slowest algorithm?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1045]*  
+26. **Which is the slowest algorithm?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1045]*  
    A) Bubble Sort  
    B) Quick sort  
    C) Heap sort  
    D) None
 
-28. **__________sort uses a divide and conquer approach.** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
+27. **__________sort uses a divide and conquer approach.** *[49th Special BCS (Computer Science) nipu bhai mcq 842]*  
    (a) Insertion  
    (b) Quick  
    (c) Bubble  
    (d) Selection
 
-## Graph Algorithms (26)
+## Graph Algorithms (23)
 
 1. **Which algorithm explores a graph level by level?** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) DFS  
@@ -245,43 +238,31 @@
    (c) n(n-1)  
    (d) n(n+1)
 
-12. **In which of the following graphs can we apply topological sort?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)]*  
+12. **In which of the following graphs can we apply topological sort?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 173], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
    (ক) Undirected Cyclic graph  
    (খ) Directed Cyclic graph  
    (গ) Undirected Acyclic graph  
    (ঘ) Directed Acyclic graph
 
-13. **In which of the following graphs can we apply topological sort?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 173], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
-   (a) Undirected Cyclic graph  
-   (b) Directed Cyclic graph  
-   (c) Undirected Acyclic graph  
-   (d) Directed Aylic graph
-
-14. **Suppose you have a complete undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991]*  
+13. **Suppose you have a complete undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 129 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 180 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 991], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 163], [nipu bhai mcq clouditorg exam]*  
    a) 4  
    b) 8  
    c) 16  
    d) 1
 
-15. **Which of the following data structures is more suitable for graph representation in Floyd Warshall Algorithm?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 941]*  
+14. **Which of the following data structures is more suitable for graph representation in Floyd Warshall Algorithm?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 84 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 917], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 941]*  
    a. Adjacency Matrix  
    b. Adjacency List  
    c. Incidence Matrix  
    d. Incidence List
 
-16. **In the following graph, determine the cost of the shortest path between node 1 to node 4.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 918], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 942], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 958], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 989]*  
+15. **In the following graph, determine the cost of the shortest path between node 1 to node 4.** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 918], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 942], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 958], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 989]*  
    a. 0  
    b. 4  
    c. -5  
    d. \infty
 
-17. **To implement Dijkstra's shortest path algorithm on unweighted graphs so that it runs in linear time, the data structure to be used is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 86 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*  
-   a. Queue  
-   b. Stack  
-   c. Heap  
-   d. B-Tree
-
-18. **Which of the following statements is/are TRUE for an undirected graph?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*  
+16. **Which of the following statements is/are TRUE for an undirected graph?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 87 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944]*  
    P: Number of odd degree vertices is even  
    Q: Sum of degrees of all vertices is even  
    a. P Only  
@@ -289,13 +270,13 @@
    c. Both P and Q  
    d. Neither P nor Q
 
-19. **To implement Dijkstra's shortest path algorithm on unweighted graph is so that it runs in linear time, the data structure to be used is-** *[Combined 6 Bank Assistant Programmer 2021 nipu bhai mcq 163], [nipu bhai mcq clouditorg exam]*  
-   (a) Queue  
-   (b) Stack  
-   (c) Heap  
-   (d) B-Tree
+17. **To implement Dijkstra's shortest path algorithm on unweighted graphs so that it runs in linear time, the data structure to be used is-** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 86 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 919], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 944], [Combined 6 Bank Assistant Programmer 2021 nipu bhai mcq 163], [nipu bhai mcq clouditorg exam]*  
+   a. Queue  
+   b. Stack  
+   c. Heap  
+   d. B-Tree
 
-20. **In the following graph, determine the cost of the shortest path between node 1 to node 4** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)]*
+18. **In the following graph, determine the cost of the shortest path between node 1 to node 4** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)]*
    ```
    (1)
    2/   \3
@@ -310,37 +291,31 @@
    c) -5  
    d) -\infty
 
-21. **Suppose you have compiled undirected graph with 4 nodes. What is the maximum number of Minimum Spanning Tree (MST) you can form?** *[Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 163], [nipu bhai mcq clouditorg exam]*  
-   (a) 4  
-   (b) 8  
-   (c) 16  
-   (d) 1
-
-22. **Which algorithm will be the most efficient to find out the shortest path between two given nodes in an undirected weighted graph?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
+19. **Which algorithm will be the most efficient to find out the shortest path between two given nodes in an undirected weighted graph?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
    a) Breadth First Search  
    b) Depth First Search  
    c) Dijkstra’s algorithm  
    d) Floyd-Warshall algorithm
 
-23. **Which of the following techniques/algorithms cannot be used to detect cycles in an undirected and unweighted graph?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
+20. **Which of the following techniques/algorithms cannot be used to detect cycles in an undirected and unweighted graph?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 179 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 977], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1007]*  
    a) Disjoint Set Data Structure  
    b) Breadth First Search  
    c) Depth First Search  
    d) Floyd-Warshall algorithm
 
-24. **A graph having an edge from each vertex to every other vertex is called:** *[Combined 3 Bank Assistant Programmer 2018 compact it 233 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1022]*  
+21. **A graph having an edge from each vertex to every other vertex is called:** *[Combined 3 Bank Assistant Programmer 2018 compact it 233 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1022]*  
    A) Tightly connected  
    B) Strongly connected  
    C) Weakly connected  
    D) Loosely connected
 
-25. **The degree of any vertex of a graph is:** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
+22. **The degree of any vertex of a graph is:** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052]*  
    A) Number of Vertices in a Graph  
    B) Number of vertices incident with the Vertex  
    C) Number of Vertices Adjacent to The Vertex  
    D) Number of edges incident to the vertex of the graph
 
-26. **The algorithm is used to find the shortest path in a positive weighted graph.** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
+23. **The algorithm is used to find the shortest path in a positive weighted graph.** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
    (a) Prim’s  
    (b) Kruskal’s  
    (c) Dijkstra’s  
@@ -480,7 +455,7 @@
    c. Quick search  
    d. Selection search
 
-## Dynamic Programming & Greedy (15)
+## Dynamic Programming & Greedy (14)
 
 1. **For coin denominations (1, 3, 4) and a target of 6, which statement is correct?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 770]*  
    (a) The greedy method and the optimal solution both use 2 coins  
@@ -518,118 +493,52 @@
    (c) Static Programming  
    (d) Xtreme Programming
 
-7. **Which of the following is an example of dynamic programming approach?** *[NPCBL 2023 nipu bhai mcq 143]*  
-   (a) Fibonacci series  
-   (b) Tower of Hanoi  
-   (c) Dijkstra sortest path  
-   (d) None of this
-
-8. **Which of the following is an example of dynamic programming approach?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912]*  
+7. **Which of the following is an example of dynamic programming approach?** *[NPCBL Executive Trainee (Software) 2023 compact it 39 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 912], [NPCBL 2023 nipu bhai mcq 143]*  
    a) Fibonacci Series  
    b) Tower of Hanoi  
    c) Dijkstra Shortest Path  
    d) None of the above
 
-9. **Which of the following technique uses memoization?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
+8. **Which of the following technique uses memoization?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 127 (ET: N/A)]*  
    a) Greedy algorithms  
    b) Dynamic Programming  
    c) Divide and Conquer approach  
    d) None of them
 
-10. **Which of the following techniques is popular for Data Compression?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
+9. **Which of the following techniques is popular for Data Compression?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 965]*  
    a) Alpha-Beta pruning  
    b) Checksum  
    c) Huffman Coding  
    d) Red Black Tree
 
-11. **An algorithm which is use previous step for calculation-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
+10. **An algorithm which is use previous step for calculation-** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
    A) Brute force  
    B) divide and conquer  
    C) Dynamic programming  
    D) All the above
 
-12. **Dynamic programming approach is used to solve-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
+11. **Dynamic programming approach is used to solve-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
    a. Dijkstra Algorithm  
    b. Kruskal’s Algorithm  
    c. Prim’s Algorithm  
    d. None of these
 
-13. **In Huffman coding, the algorithm repeatedly picks two nodes and merges those. These two nodes are:** *[49th Special BCS (Computer Science) nipu bhai mcq 832]*  
+12. **In Huffman coding, the algorithm repeatedly picks two nodes and merges those. These two nodes are:** *[49th Special BCS (Computer Science) nipu bhai mcq 832]*  
    (a) with the highest frequency  
    (b) with the lowest frequency  
    (c) one highest and one lowest frequency  
    (d) picked arbitrarily
 
-14. **Which of the following is not a characteristic of problems suited for Dynamic Programming (SP means sub problems)?** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
+13. **Which of the following is not a characteristic of problems suited for Dynamic Programming (SP means sub problems)?** *[49th Special BCS (Computer Science) nipu bhai mcq 843]*  
    (a) Overlapping SP  
    (b) Optimal substructure  
    (c) Independent SP  
    (d) Repeated computation of SP
 
-15. **Greedy methods guarantee an optimal solution when:** *[49th Special BCS (Computer Science) nipu bhai mcq 846]*  
+14. **Greedy methods guarantee an optimal solution when:** *[49th Special BCS (Computer Science) nipu bhai mcq 846]*  
    (a) Overlapping sub problems exist  
    (b) problems have optimal substructure and greedy choice property  
    (c) divide and conquer can be applied
-
-## Algorithm Design Paradigms (9)
-
-### Algorithm Design Paradigms (5)
-
-1. **Which of the following belongs to the algorithm paradigm?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
-   (a) Minimum & Maximum problem  
-   (b) Knapsack problem  
-   (c) Selection problem  
-   (d) Merge sort
-
-2. **Quick sort algorithm is an example of –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
-   (ক) Greedy approach  
-   (খ) Improved binary search  
-   (গ) Dynamic programming  
-   (ঘ) Divide and conquer
-
-3. **Travelling Salesperson Problem is an example of-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)]*  
-   (ক) Polynomial time  
-   (খ) NP Complete  
-   (গ) NP  
-   (ঘ) NP-Hard
-
-4. **Which of the following algorithms can not be designed without recursion?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
-   (ক) Fibonacci series  
-   (খ) Tower of Hanoi  
-   (গ) None of (ক) and (খ)  
-   (ঘ) Both (ক) and (খ)
-
-5. **Divide and Conquer method is used in-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
-   a. Merge sort  
-   b. Bubble sort  
-   c. Quick sort  
-   d. Both a & c
-
-### Algorithm Fundamentals & Definition (4)
-
-1. **The step-by-step instruction that solve a problem is called:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 217 (ET: N/A)]*  
-   A) an algorithm  
-   B) a list  
-   C) a plan  
-   D) a sequential structure
-
-2. **The step by step instruction that solved a problem are called ________.** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)]*  
-   A) An algorithm  
-   B) A list  
-   C) A plan  
-   D) None of the above
-
-3. **The step by step instructions that solve a problem are called?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
-   A) An algorithm  
-   B) A list  
-   C) A plan  
-   D) None of them
-
-4. **What is the name given to the sequence of steps which a computer follows?** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
-   a. Instructions  
-   b. Algorithms  
-   c. Flowcharts  
-   d. Debugging
 
 ## Complexity & Analysis (9)
 
@@ -692,10 +601,56 @@
    (c) O(n²)  
    (d) O(n log n)
 
-## NP-Completeness & Computability (1)
+## Algorithm Design Paradigms (8)
 
-1. **Travelling Salesperson Problem is an example of-** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 173], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
-   (a) Polynomial-time  
-   (b) NP-Complete  
-   (c) NP  
-   (d) NP-Hard
+### Algorithm Design Paradigms (5)
+
+1. **Which of the following belongs to the algorithm paradigm?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 26 (ET: BIBM)]*  
+   (a) Minimum & Maximum problem  
+   (b) Knapsack problem  
+   (c) Selection problem  
+   (d) Merge sort
+
+2. **Quick sort algorithm is an example of –** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 54 (ET: N/A)]*  
+   (ক) Greedy approach  
+   (খ) Improved binary search  
+   (গ) Dynamic programming  
+   (ঘ) Divide and conquer
+
+3. **Which of the following algorithms can not be designed without recursion?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 46 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+   (ক) Fibonacci series  
+   (খ) Tower of Hanoi  
+   (গ) None of (ক) and (খ)  
+   (ঘ) Both (ক) and (খ)
+
+4. **Travelling Salesperson Problem is an example of-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 45 (ET: N/A)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 173], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
+   (ক) Polynomial time  
+   (খ) NP Complete  
+   (গ) NP  
+   (ঘ) NP-Hard
+
+5. **Divide and Conquer method is used in-** *[DESCO Assistant Engineer (CSE) 2016 compact it 256 (ET: N/A)]*  
+   a. Merge sort  
+   b. Bubble sort  
+   c. Quick sort  
+   d. Both a & c
+
+### Algorithm Fundamentals & Definition (3)
+
+1. **The step-by-step instruction that solve a problem is called:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 217 (ET: N/A)]*  
+   A) an algorithm  
+   B) a list  
+   C) a plan  
+   D) a sequential structure
+
+2. **The step by step instruction that solved a problem are called ________.** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 247 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1024], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1043]*  
+   A) An algorithm  
+   B) A list  
+   C) A plan  
+   D) None of the above
+
+3. **What is the name given to the sequence of steps which a computer follows?** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+   a. Instructions  
+   b. Algorithms  
+   c. Flowcharts  
+   d. Debugging

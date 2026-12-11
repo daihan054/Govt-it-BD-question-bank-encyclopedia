@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 4 subtopics · 140 questions
+**Table of Contents** — 4 subtopics · 136 questions
 
-- [Circuits & Components (102)](#circuits--components-102)
-  - [Power Systems, Transformers, Machines & Protection (26)](#power-systems-transformers-machines--protection-26)
+- [Circuits & Components (98)](#circuits--components-98)
+  - [Power Systems, Transformers, Machines & Protection (25)](#power-systems-transformers-machines--protection-25)
   - [Circuit Analysis & Network Theorems (25)](#circuit-analysis--network-theorems-25)
-  - [Transistors, Op-Amps & Amplifier Circuits (23)](#transistors-op-amps--amplifier-circuits-23)
+  - [Transistors, Op-Amps & Amplifier Circuits (22)](#transistors-op-amps--amplifier-circuits-22)
   - [Semiconductor Devices & Diodes (15)](#semiconductor-devices--diodes-15)
-  - [Passive Components & Materials (13)](#passive-components--materials-13)
+  - [Passive Components & Materials (11)](#passive-components--materials-11)
 - [Signals & Systems (17)](#signals--systems-17)
 - [Power Systems & Generation (16)](#power-systems--generation-16)
 - [Diodes & Rectifiers (5)](#diodes--rectifiers-5)
@@ -15,9 +15,9 @@
 
 ---
 
-## Circuits & Components (102)
+## Circuits & Components (98)
 
-### Power Systems, Transformers, Machines & Protection (26)
+### Power Systems, Transformers, Machines & Protection (25)
 
 1. **In 3-phase system, phase difference between two consecutive phases is:** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) 60^{\circ}  
@@ -79,87 +79,85 @@
    (গ) become half  
    (ঘ) remain the same
 
-11. **ট্রান্সফরমারের কোন উইন্ডিং এ বেশি প্যাঁচ থাকে? সেকন্ডারি উইন্ডিং** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
-
-12. **ট্রান্সফরমারের কোন উইন্ডিং এ বেশি প্যাঁচ থাকে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
-   **Ans:** সেকেন্ডারি উইন্ডিং
-
-13. **নিম্নের কোনটি কমানোর জন্য ট্রান্সফরমারের কোর লেমিনেটিং করা হয়?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+11. **নিম্নের কোনটি কমানোর জন্য ট্রান্সফরমারের কোর লেমিনেটিং করা হয়?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
    **Ans:** এডি কারেন্ট লস
 
-14. **In a step down transformer, there is a change of 15A in the load current. This results in changing of supply current of -** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
+12. **In a step down transformer, there is a change of 15A in the load current. This results in changing of supply current of -** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
    (ক) Less than 15 A  
    (খ) Greater than 21 A  
    (গ) More than 15 A  
    (ঘ) None of the above
 
-15. **Impedance and capacitance of a transmission line depend upon-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
+13. **Impedance and capacitance of a transmission line depend upon-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
    (ক) current in the line alone  
    (খ) voltage in the line alone  
    (গ) Both (ক) and (খ)  
    (ঘ) Physical configuration of conductors in space
 
-16. **The use of a high speed circuit breaker-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+14. **The use of a high speed circuit breaker-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 43 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (ক) reduces the short circuit current  
    (খ) increases the short circuit current  
    (গ) improves system stability  
    (ঘ) decrease system stability
 
-17. **For successful operation of two single phase transformers connected in parallel, the most essential condition is that them** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+15. **For successful operation of two single phase transformers connected in parallel, the most essential condition is that them** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (ক) Percentage independence are equal  
    (খ) Polaritles me properly connected  
    (গ) Turns ration are exactly equal  
    (ঘ) KVA rating are equal
 
-18. **_______ helps prevent power surges.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 925]*  
+16. **ট্রান্সফরমারের কোন উইন্ডিং এ বেশি প্যাঁচ থাকে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+   **Ans:** সেকেন্ডারি উইন্ডিং
+
+17. **_______ helps prevent power surges.** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 925]*  
    (a) Surge suppressor  
    (b) Surge protector  
    (c) UPS system  
    (d) High-grade multi-meter
 
-19. **Y-Y Connection এ neutral করা হয় কেন?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
+18. **Y-Y Connection এ neutral করা হয় কেন?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 135 (ET: N/A)]*  
    a) শূন্য বিদ্যুৎ প্রবাহিত করার জন্য  
    b) সম্পূর্ণ বিদ্যুৎ প্রবাহিত করার জন্য  
    c) বিদ্যুৎ প্রবাহের হার সমান রাখার জন্য  
    d) কোনটি নয়
 
-20. **Efficiency এবং power factor বাড়ালে induction motor Gi speed কি হবে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+19. **Efficiency এবং power factor বাড়ালে induction motor Gi speed কি হবে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Neutral  
    b) Decrease  
    c) Increase  
    d) a&b
 
-21. **Stator winding single phase motor 97 PETIT RT?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+20. **Stator winding single phase motor 97 PETIT RT?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Stator এর ভিতর  
    b) Rotor এর ভিতর  
    c) Stator এর বাহিরে  
    d) Rotor এর বাহিরে
 
-22. **Synchronous motor run in What type of power factor at under excitation** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+21. **Synchronous motor run in What type of power factor at under excitation** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Unity  
    b) Lagging  
    c) Leading  
    d) None of these
 
-23. **What will be speed if pole no is increased in alternator?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+22. **What will be speed if pole no is increased in alternator?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Increase  
    b) Decrease  
    c) Synchronous  
    d) None of these
 
-24. **Which device converts mechanical energy into electrical energy?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 175 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 973], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
+23. **Which device converts mechanical energy into electrical energy?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 175 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 973], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1004]*  
    a) Solar cell  
    b) Motor  
    c) Generator  
    c) Chemical cell
 
-25. **The fact that the conductor carries more current on the surface of core is known as-** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*  
+24. **The fact that the conductor carries more current on the surface of core is known as-** *[BPSC Assistant Maintenance Engineer 2019 compact it 191 (ET: N/A)]*  
    (a) Permeability  
    (b) Surface tension  
    (c) Corona  
    (d) skin effect
 
-26. **A transformer transforms ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+25. **A transformer transforms ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
    a. Frequency  
    b. Voltage  
    c. Current  
@@ -320,7 +318,7 @@
    c. 5517 w  
    d. 11831 w
 
-### Transistors, Op-Amps & Amplifier Circuits (23)
+### Transistors, Op-Amps & Amplifier Circuits (22)
 
 1. **What are the correct names of the three terminal connections over a Bipolar Junction Transistor?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 804]*  
    (a) Anode, Cathode, Gate  
@@ -365,84 +363,82 @@
    (ঘ) ৪  
    **Ans: গ**
 
-8. **জাংশন ফিল্ড ইফেক্ট ট্রানজিস্টর- কারেন্ট নিয়ন্ত্রিত** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*
-
-9. **বাইপোলার জংশন ট্রানজিস্টরের-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+8. **বাইপোলার জংশন ট্রানজিস্টরের-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    (ক) মাঝের লেয়ারটি সর্বদা N টাইপ  
    (খ) ইমিটার লেয়ার সবচেয়ে বেশি প্রশস্ত  
    (গ) বেস লেয়ারের ডোপিং ঘনত্ব সবচেয়ে বেশি  
    (ঘ) কালেক্টর লেয়ার সবচেয়ে বেশি প্রশস্ত
 
-10. **জংশন ফিল্ড ইফেক্ট ট্রানজিস্টর-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
-   **Ans:** কারেন্ট নিয়ন্ত্রিত
-
-11. **ইমিটার ফলোয়ার ব্যবহারের প্রধান উদ্দেশ্য কি?-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+9. **ইমিটার ফলোয়ার ব্যবহারের প্রধান উদ্দেশ্য কি?-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
    **Ans:** কারেন্ট গেইন
 
-12. **ট্রানজিস্টরের সার্কিট সঠিকভাবে বায়াসিং করা না হলে-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+10. **ট্রানজিস্টরের সার্কিট সঠিকভাবে বায়াসিং করা না হলে-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
    **Ans:** আউটপুট সিগন্যাল বিকৃত হতে পারে
 
-13. **Which of the following amplifier is used in a digital to analog coverter circuit?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
+11. **Which of the following amplifier is used in a digital to analog coverter circuit?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 48 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 914]*  
    (ক) Non-inverting amplifier  
    (খ) Summer circuit  
    (গ) Voltage follower circuit  
    (ঘ) Difference amplifier circuit
 
-14. **When a step signal input is applying to an-amp integrator, the output will be-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+12. **When a step signal input is applying to an-amp integrator, the output will be-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (ক) A ramp  
    (খ) A sinusoidal wave  
    (গ) A Rectangular Wave  
    (ঘ) A triangular wave with bc bias
 
-15. **Generally, the gain of a transistor amplifier falls at high frequency due to the** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+13. **Generally, the gain of a transistor amplifier falls at high frequency due to the** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (ক) Internal capacitance of the device  
    (খ) coupling capacitor at the input  
    (গ) Skin effect  
    (ঘ) coupling capacitor at the output
 
-16. **n-p-n ট্রানজিস্টরে 'P' অংশটি কী?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
+14. **জংশন ফিল্ড ইফেক্ট ট্রানজিস্টর-** *[BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
+   **Ans:** কারেন্ট নিয়ন্ত্রিত
+
+15. **n-p-n ট্রানজিস্টরে 'P' অংশটি কী?** *[BTRC Sub-Assistant Director (Tech.) 2021 compact it 148 (ET: IBA)]*  
    A. নিঃসরক  
    B. সংগ্রাহক  
    C. ভিত্তি  
    D. বিাবর্ধক
 
-17. **Active region এ BJT এর base-emitter and base collector কোন bias এ থাকে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+16. **Active region এ BJT এর base-emitter and base collector কোন bias এ থাকে?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Forward - Reverse  
    b) Reverse - Forward  
    c) Forward -Forward  
    d) Reverse -Reverse
 
-18. **For an n-channel enhancement type MOSFET, if the source is connected at a higher potential than that of the bulk (i.e. V_{SB} > 0), the threshold voltage V_T of the MOSFET will-** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+17. **For an n-channel enhancement type MOSFET, if the source is connected at a higher potential than that of the bulk (i.e. V_{SB} > 0), the threshold voltage V_T of the MOSFET will-** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Remain unchanged  
    b) decrease  
    c) Change polarity  
    d) increase
 
-19. **Op-amp এর ক্ষেত্রে কোনটি সত্য?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+18. **Op-amp এর ক্ষেত্রে কোনটি সত্য?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Large input impedance  
    b) Large output impedance  
    c) Small input impedance  
    d) All of these
 
-20. **With zero volts on both inputs, what is the ideal output of an Operational Amplifier?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
+19. **With zero volts on both inputs, what is the ideal output of an Operational Amplifier?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 174 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 972], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1002]*  
    a) Equal to Zero  
    b) Same as positive input voltage  
    c) None of the above  
    d) Same as negative input voltage
 
-21. **In common base circuit of a transistor, current amplification factor is 0.95. Calculate the emitter current if base current is 0.2mA.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
+20. **In common base circuit of a transistor, current amplification factor is 0.95. Calculate the emitter current if base current is 0.2mA.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
    A. 2mA  
    B. 4mA  
    C. 6mA  
    D. 8mA
 
-22. **The common collector amplifier is also known as ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+21. **The common collector amplifier is also known as ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
    a. Collector follower  
    b. Base follower  
    c. Emitter follower  
    d. Integrator
 
-23. **Negative feedback in an amplifier ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
+22. **Negative feedback in an amplifier ________.** *[Bangladesh Bank Assistant Maintenance Engineer 2013 compact it 262 (ET: N/A)]*  
    a. Reduces the gain  
    b. Increases the gain  
    c. Is harmful  
@@ -546,7 +542,7 @@
    C) Parity unit  
    D) Semiconductor
 
-### Passive Components & Materials (13)
+### Passive Components & Materials (11)
 
 1. **Which element stores electrical energy in an electric field?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
    ক) inductor  
@@ -592,35 +588,22 @@
    (ঘ) ক্রিস্টালের সাথে ভেজাল মিশ্রণ  
    **Ans: গ**
 
-8. **ইন্ডাক্টরের ইন্ডাক্টেন্স নিম্নের কোনটির উপর নির্ভর করেনা?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)]*  
+8. **দুইটি সমান্তরাল পরিবাহী কে কোন অপরিবাহী দ্বারা পৃথক করা হলে তাকে কি বলে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*
+
+9. **ইন্ডাক্টরের ইন্ডাক্টেন্স নিম্নের কোনটির উপর নির্ভর করেনা?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) ব্যবহৃত কোরের প্রস্থচ্ছেদের ক্ষেত্রফল  
    (খ) ব্যবহৃত তারের প্যাচ সংখ্যা  
    (গ) ব্যবহৃত তারের পুরুত্ব  
    (ঘ) ব্যবহৃত কোরের দৈর্ঘ্য  
    **Ans: গ**
 
-9. **নিচের কোন সেলটি শুষ্ক কিন্তু পুনরায় চার্জযোগ্য?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
-   (ক) নিকেল-ক্যাডমিয়াম  
-   (খ) মারকারি  
-   (গ) লেড এসিড  
-   (ঘ) সোলার  
-   **Ans: ক**
-
-10. **দুইটি সমান্তরাল পরিবাহী কে কোন অপরিবাহী দ্বারা পৃথক করা হলে তাকে কি বলে?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*
-
-11. **ইন্ডাক্টরের ইন্ডাক্টেন্স নিম্নের কোনটির উপর নির্ভর করে না?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
-   (ক) ব্যবহৃত কোরের প্রস্থচ্ছেদের ক্ষেত্রফল  
-   (খ) ব্যবহৃত তারের প্যাচ সংখ্যা  
-   (গ) ব্যবহৃত তারের পুরুত্ব  
-   (ঘ) ব্যবহৃত কোরের দৈর্ঘ্য
-
-12. **নিচের কোন সেলটি শুষ্ক কিন্তু পুনরায় চার্জযোগ্য?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+10. **নিচের কোন সেলটি শুষ্ক কিন্তু পুনরায় চার্জযোগ্য?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)], [BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)]*  
    (ক) নিকেল-ক্যাডমিয়াম  
    (খ) মার্কারি  
    (গ) লোড এসিড  
    (ঘ) সোলার
 
-13. **কোন ধরনের ম্যাটেরিয়ালের Permeability স্পেস এর তুলনায় কম?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
+11. **কোন ধরনের ম্যাটেরিয়ালের Permeability স্পেস এর তুলনায় কম?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 136 (ET: N/A)]*  
    a) Ferromagnetic  
    b) Paramagnetic  
    c) Diamagnetic  

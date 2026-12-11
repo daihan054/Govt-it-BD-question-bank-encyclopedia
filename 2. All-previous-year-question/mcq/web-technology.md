@@ -1,7 +1,7 @@
 <!-- TOC START -->
-**Table of Contents** — 7 subtopics · 80 questions
+**Table of Contents** — 7 subtopics · 79 questions
 
-- [HTML, XML & Web Fundamentals (29)](#html-xml--web-fundamentals-29)
+- [HTML, XML & Web Fundamentals (28)](#html-xml--web-fundamentals-28)
 - [PHP & Server-Side (11)](#php--server-side-11)
 - [Scripting & JavaScript (11)](#scripting--javascript-11)
 - [Web Services & APIs (10)](#web-services--apis-10)
@@ -17,7 +17,7 @@
 
 ---
 
-## HTML, XML & Web Fundamentals (29)
+## HTML, XML & Web Fundamentals (28)
 
 1. **Which HTML tag is used to create a hyperlink?** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 768]*  
    (a) \<link>  
@@ -102,13 +102,7 @@
    c. A single HTTP request is sufficient without using any TCP connection from C to S.  
    d. A single HTTP request is sufficient using a single TCP connection from C to S.
 
-16. **Which one is the first search engine?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)]*  
-   A) Google  
-   B) Archie  
-   C) Alta vista  
-   D) WAIS
-
-17. **When a web browser interacts with a web server, the following actions take place?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
+16. **When a web browser interacts with a web server, the following actions take place?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
    A1: The web browser requests a webpage using HTTP.  
    A2: The web browser establishes a TCP connection with the web server.  
    A3: The web server sends the requested webpage using HTTP.  
@@ -119,73 +113,73 @@
    c) A4, A1, A2, A3  
    d) A2, A4, A1, A3
 
-18. **Which of the followings is not a built-in HTML tag?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 157 (ET: DU)]*  
+17. **Which of the followings is not a built-in HTML tag?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 157 (ET: DU)]*  
    a) <script>  
    b) <form>  
    c) <html>  
    d) All of these are valid built-in HTML tags
 
-19. **The newest version of HTML is:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
+18. **The newest version of HTML is:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
    A) WML  
    B) HTML5  
    C) XSL  
    D) HTML3
 
-20. **Which HTML attribute is used to hide characters of an input password?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
+19. **Which HTML attribute is used to hide characters of an input password?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
    a) href  
    b) type  
    c) tyle  
    d) src
 
-21. **Which of the following is not a built-in HTML tag?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
+20. **Which of the following is not a built-in HTML tag?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
    (a) div  
    (b) marquee  
    (c) h1  
    (d) All of these are valid built-in HTML tags
 
-22. **Which of the following converts the documents written by HTML?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+21. **Which of the following converts the documents written by HTML?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. Browser  
    B. FTP  
    C. HTPP  
    D. Web
 
-23. **A nonstandard HTML extension that causes scrolling text to appear as pan of a Web page is-** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
+22. **A nonstandard HTML extension that causes scrolling text to appear as pan of a Web page is-** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
    A) DHCP  
    B) mask off  
    C) Dhrystone  
    D) marquee
 
-24. **Which of the following tags is used to create a paragraph in HTML?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
+23. **Which of the following tags is used to create a paragraph in HTML?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
    A) <para>content</para>  
    B) <cont>para</cont>  
    C) <p> content</p>  
    D) <body>content</body>
 
-25. **A program that is automatically loaded and operates as a part of the browser is called a:** *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1041]*  
+24. **A program that is automatically loaded and operates as a part of the browser is called a:** *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1041]*  
    (a) Plug-in  
    (b) Add-on  
    (c) Widget  
    (d) Utility
 
-26. **Which is correct to open a link in a new window/tab of the browser?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
+25. **Which is correct to open a link in a new window/tab of the browser?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
    (a) <a href="http://www.example.com" target="_blank">new window/tab</a>  
    (b) <a href="http://www.example.com" target="blank">new window/tab</a>  
    (c) <a href="http://www.example.com" target="new window">new window</a>  
    (d) None
 
-27. **Which is correct?** *[Bangladesh Bank Assistant Programmer 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
+26. **Which is correct?** *[Bangladesh Bank Assistant Programmer 2016 compact it 243 (ET: N/A)], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
    A) <body color= 'yello'>  
    B) <body bgcolor= 'yello'>  
    C) <body background> yellow<body>  
    D) <body background= 'yellow'>
 
-28. **Every web page has a unique address called--------** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+27. **Every web page has a unique address called--------** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
    (a) http  
    (b) Uniform Resource Locator  
    (c) Hypertext  
    (d) Hyperlink
 
-29. **One advantage of XML compared to HTML is ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
+28. **One advantage of XML compared to HTML is ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
    a. XML works on more platforms  
    b. XML is suited to using webpage as frontend to database  
    c. XML was designed for portable phone  

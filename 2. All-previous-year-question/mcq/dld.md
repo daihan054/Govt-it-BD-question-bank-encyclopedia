@@ -1,12 +1,12 @@
 <!-- TOC START -->
-**Table of Contents** — 8 subtopics · 143 questions
+**Table of Contents** — 8 subtopics · 138 questions
 
-- [Number Systems & Binary Arithmetic (74)](#number-systems--binary-arithmetic-74)
+- [Number Systems & Binary Arithmetic (71)](#number-systems--binary-arithmetic-71)
 - [Logic Gates & Universal Gates (24)](#logic-gates--universal-gates-24)
-- [Boolean Algebra & Simplification (16)](#boolean-algebra--simplification-16)
+- [Boolean Algebra & Simplification (15)](#boolean-algebra--simplification-15)
 - [Sequential Circuits (Flip-Flops) (13)](#sequential-circuits-flip-flops-13)
 - [Combinational Circuits (MUX, Decoder) (7)](#combinational-circuits-mux-decoder-7)
-- [Digital Logic & Number Systems (4)](#digital-logic--number-systems-4)
+- [Digital Logic & Number Systems (3)](#digital-logic--number-systems-3)
 - [Adders & Arithmetic Circuits (3)](#adders--arithmetic-circuits-3)
 - [Binary Codes (BCD, Gray, Excess-3) (2)](#binary-codes-bcd-gray-excess-3-2)
 
@@ -14,7 +14,7 @@
 
 ---
 
-## Number Systems & Binary Arithmetic (74)
+## Number Systems & Binary Arithmetic (71)
 
 1. **Convert binary 110101 to decimal.** *[Assistant Maintenance Engineer 28-11-2026]*  
    A) 43  
@@ -148,7 +148,7 @@
    (c) 00011011  
    (d) 10011100
 
-23. **What is the result of the binary sum 10101+1011?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 900]*  
+23. **What is the result of the binary sum 10101+1011?** *[Combined Bank Officer (IT) 04.10.2024 compact it 15 (ET: BIBM)], [Combined Bank Officer (IT) 04.10.2024 nipu bhai mcq 900], [Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 505 (ET: ANZA)]*  
    (a) 10000  
    (b) 101010  
    (c) 100000  
@@ -160,29 +160,29 @@
    (c) -255  
    (d) -128
 
-25. **A computer system needs to store 100 different symbols. In this case, how many bits of data is required for each symbol?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)]*  
-   a) 4  
-   b) 5  
-   c) 6  
-   d) 7
-
-26. **(1111111101)_2 = (?)_{10}** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
+25. **(1111111101)_2 = (?)_{10}** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) 1511  
    (b) 1510  
    (c) 1500  
    (d) 1537
 
-27. **Find out 2's complement value of 11100101.** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
+26. **Find out 2's complement value of 11100101.** *[BREB Assistant Programmer 2023 compact it 32 (ET: N/A)]*  
    (a) 00011011  
    (b) 00011111  
    (c) 0011001  
    (d) 00011010
 
-28. **(2023)_{10} = (?)_{16}** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
+27. **(2023)_{10} = (?)_{16}** *[BREB Assistant Programmer 2023 compact it 33 (ET: N/A)]*  
    (a) 7E0  
    (b) 7D0  
    (c) 8E0  
    (d) 7E7
+
+28. **A computer system needs to store 100 different symbols. In this case, how many bits of data is required for each symbol?** *[NPCBL Executive Trainee (Software) 2023 compact it 38 (ET: N/A)], [NPCBL Executive Trainee (Software) 2023 nipu bhai mcq 73], [nipu bhai mcq clouditorg exam]*  
+   a) 4  
+   b) 5  
+   c) 6  
+   d) 7
 
 29. **A computer has main memory of 960 Kb. What is the exact number of bytes contained in this memory?** *[BPSC (Ministry) Assistant Programmer 21.09.2022 compact it 56 (ET: N/A)]*  
    (ক) 960x8  
@@ -190,59 +190,53 @@
    (গ) 960x1024  
    (ঘ) 960x1024x1024
 
-30. **If a processor has 8-bit register, what is the value of (11111111)_2 represented in 2's complement form-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)]*  
-   (ক) 255  
-   (খ) -1  
-   (গ) 256  
-   (ঘ) 0
-
-31. **নিম্নের কোন লজিক অপারেশনটি সঠিক?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+30. **নিম্নের কোন লজিক অপারেশনটি সঠিক?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) A+A = 1  
    (খ) AA = 0  
    (গ) A+1 = 1  
    (ঘ) A+1 = 0  
    **Ans: গ**
 
-32. **বিসিডি কোডে বিট সংখ্যা কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+31. **বিসিডি কোডে বিট সংখ্যা কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) 1  
    (খ) 2  
    (গ) 8  
    (ঘ) 4  
    **Ans: ঘ**
 
-33. **বাইনারি পদ্ধতির যোগে 1+1+1 = কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
+32. **বাইনারি পদ্ধতির যোগে 1+1+1 = কত?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 70 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 34 (ET: BUET)]*  
    (ক) 10  
    (খ) 11  
    (গ) 101  
    (ঘ) 111  
    **Ans: খ**
 
-34. **bit এর সংখ্যার বিচারে নিচের কোন ক্রমটি সঠিক?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
+33. **bit এর সংখ্যার বিচারে নিচের কোন ক্রমটি সঠিক?** *[BDCCL Assistant Manager (Transmission) 2022 compact it 71 (ET: N/A)], [BDCCL Assistant Manager (Transmission) 2022 compact it 35 (ET: BUET)]*  
    (ক) \text{byte} > \text{GB} > \text{KB} > \text{TB}  
    (খ) \text{byte} > \text{KB} > \text{GB} > \text{TB}  
    (গ) \text{byte} > \text{KB} > \text{TB} > \text{GB}  
    (ঘ) \text{byte} > \text{TB} > \text{GB} > \text{KB}  
    **Ans: খ**
 
-35. **Binary Summation: 1 + 1 + 1 = ?** *[BDCCL 2022 nipu bhai mcq 228]*  
+34. **Binary Summation: 1 + 1 + 1 = ?** *[BDCCL 2022 nipu bhai mcq 228]*  
    (a) 10  
    (b) 11  
    (c) 101  
    (d) 111
 
-36. **If a processor has 8-bit register, what is the value of (11111111)$_2$ represented in 2's complement form?** *[BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 229], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
-   (a) 255  
-   (b) – 1  
-   (c) 256  
-   (d) 0
-
-37. **Which of the following numbers is the next sequence number of 77_8 in Octal number system?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 44 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
+35. **Which of the following numbers is the next sequence number of 77_8 in Octal number system?** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 44 (ET: N/A)], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 916]*  
    (ক) 88  
    (খ) 80  
    (গ) 100  
    (ঘ) 99
 
-38. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)]*  
+36. **If a processor has 8-bit register, what is the value of (11111111)_2 represented in 2's complement form-** *[BPSC (Ministry) Assistant Maintenance Engineer 2022 compact it 47 (ET: N/A)], [BPSC Assistant Maintenance Engineer 2022 nipu bhai mcq 229], [BPSC (Ministry) Assistant Maintenance Engineer 2022 nipu bhai mcq 915]*  
+   (ক) 255  
+   (খ) -1  
+   (গ) 256  
+   (ঘ) 0
+
+37. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 131 (ET: N/A)]*  
    a) An exclusive logical sum of N with 0Fh  
    b) A negative logical product of N with 0Fh  
    c) A logical product of N with 0Fh  
@@ -257,217 +251,205 @@
    c) Many to Many  
    d) Many to One
 
-39. **Suppose, Y is an integer variable whose value is either 0 or 1. Which of the following is the equivalent of the statement. if(Y==0) Y=1; else Y=0;?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 90 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 921], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 984], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 990]*  
+38. **Suppose, Y is an integer variable whose value is either 0 or 1. Which of the following is the equivalent of the statement. if(Y==0) Y=1; else Y=0;?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 90 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 921], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 948], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 984], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 990]*  
    a. Y = 1+Y  
    b. Y = 1-Y  
    c. Y = Y-1  
    d. Y = 1%Y
 
-40. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 89 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 946], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 997]*  
+39. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 89 (ET: N/A)], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 920], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 946], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 997]*  
    a. An exclusive logical sum of N with 0Fh  
    b. A logical product of N with 0Fn  
    c. A negative logical product of N with 0Fn  
    d. A logical sum of N with 0Fh
 
-41. **Which of the following values is the correct value of this hexadecimal code 1F.01B?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 137 (ET: N/A)]*  
+40. **Which of the following values is the correct value of this hexadecimal code 1F.01B?** *[BREB Assistant General Manager (O&M/E&C) 2021 compact it 137 (ET: N/A)]*  
    a. 35.0065918  
    b. 32.0065918  
    c. 31.0065918  
    d. 30.0065918
 
-42. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
+41. **Suppose you have an 8-bit binary number N. Which of the following operations does not change its lower 4 bits?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
    a) An exclusive logical sum of N with 0Fh  
    b) A logical sum of N with 0Fh  
    c) A negative logical product of N with 0Fh  
    d) A logical product of N with 0Fh
 
-43. **Convert the binary number (1011010)_2 into hexadecimal?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
+42. **Convert the binary number (1011010)_2 into hexadecimal?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
    a) 5B  
    b) 5F  
    c) 5A  
    d) 5C
 
-44. **‘b’ এর ASCII value কত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)]*  
+43. **‘b’ এর ASCII value কত?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 186 (ET: N/A)]*  
    A) 66  
    B) 98  
    C) 3000  
    D) 1
 
-45. **10000000 এর বাইনারী নম্বরটির 2's complement ফরম্যাটের মান কত (৮ বিট)?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
+44. **10000000 এর বাইনারী নম্বরটির 2's complement ফরম্যাটের মান কত (৮ বিট)?** *[BPSC Assistant Programmer (Dept. of ICT) 2020 compact it 188 (ET: N/A)], [BPSC Assistant Programmer 2020 nipu bhai mcq 483]*  
    A) 0  
    B) 128  
    C) -128  
    D) 256
 
-46. **Which one is the binary representation of (1234567)_{10}?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
+45. **Which one is the binary representation of (1234567)_{10}?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 152 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
    a) 100101101011010000000  
    b) 1101011011111010001010  
    c) 1001011010110100000111  
    d) 111111111011010000110
 
-47. **Among the following which is not a divisor of - (1001011011110000000)_2?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 958], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 989]*  
+46. **Among the following which is not a divisor of - (1001011011110000000)_2?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 166 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 958], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 983], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 989]*  
    a) (2)_{10}  
    b) (64)_{10}  
    c) (128)_{10}  
    d) (256)_{10}
 
-48. **Number systems used in the computer is known as:** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
+47. **Number systems used in the computer is known as:** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 199 (ET: IBA)]*  
    A. Octal System  
    B. Decimal System  
    C. Binary System  
    D. Real System
 
-49. **________ are the two symbols present in the binary number system.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
+48. **________ are the two symbols present in the binary number system.** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 200 (ET: IBA)]*  
    A. 1 and 2  
    B. 0 and 1  
    C. 8 and 9  
    D. 5 and 6
 
-50. **How many unique signs could be specified by using ASCII-8?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
+49. **How many unique signs could be specified by using ASCII-8?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. 128  
    B. 256  
    C. 512  
    D. 65536
 
-51. **Which one of the following is equivalent hexadecimal number of (734)_8?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
+50. **Which one of the following is equivalent hexadecimal number of (734)_8?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 202 (ET: IBA)]*  
    A. C1D  
    B. D1C  
    C. 1CD  
    D. 1DC
 
-52. **A nibble is equal to:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
+51. **A nibble is equal to:** *[BREB Assistant Junior Engineer (IT) 2019 compact it 219 (ET: N/A)]*  
    A) 4-bits  
    B) 6-bits  
    C) 8-bits  
    D) 16-bits
 
-53. **দশমিক পদ্ধতির সংখ্যা 300_{(10)} কে Hexadecimal এ রূপান্তর করলে কত হবে?** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)]*  
+52. **দশমিক পদ্ধতির সংখ্যা 300_{(10)} কে Hexadecimal এ রূপান্তর করলে কত হবে?** *[BPSC Assistant Network Engineer 2019 compact it 195 (ET: N/A)]*  
    A) \text{C}3_{(16)}  
    B) 12\text{C}_{(16)}  
    C) \text{C}2_{(16)}  
    D) \text{A}2\text{C}_{(16)}
 
-54. **10101111 ও 00110011 এর Bitwise OR এর ফলাফল কত?** *[BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
+53. **10101111 ও 00110011 এর Bitwise OR এর ফলাফল কত?** *[BPSC Assistant Network Engineer 2019 compact it 197 (ET: N/A)]*  
    A) 10111111  
    B) 00100011  
    C) 01010101  
    D) 11111111
 
-55. **(\text{B12})_{16} + (\text{5CA})_{16} = ?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
+54. **(\text{B12})_{16} + (\text{5CA})_{16} = ?** *[BPSC Assistant Maintenance Engineer 2019 compact it 192 (ET: N/A)]*  
    (a) (10\text{DC})_{16}  
    (b) (\text{AFDC})_{16}  
    (c) (1\text{FDC})_{16}  
    (d) (\text{E1DC})_{16}
 
-56. **What is the largest decimal value that can be represented by 12 bits?** *[BPSC Assistant Maintenance Engineer 2019 compact it 194 (ET: N/A)]*  
+55. **What is the largest decimal value that can be represented by 12 bits?** *[BPSC Assistant Maintenance Engineer 2019 compact it 194 (ET: N/A)]*  
    (a) 1024  
    (b) 2048  
    (c) 2095  
    (d) 4095
 
-57. **Number of bits in 'BCD' code used in computing are-** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
+56. **Number of bits in 'BCD' code used in computing are-** *[Probashi Kallyan Bank Programmer: 2019 compact it 209 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
    A) seven bits  
    B) twelve bits  
    C) eighteen bits  
    D) six bits
 
-58. **What is the binary of (68)_{10}?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*  
+57. **What is the binary of (68)_{10}?** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 239 (ET: N/A)]*  
    A) 01000100  
    B) 10000100  
    C) 00100100  
    D) 00010100
 
-59. **1(one) nibble equal to—** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)]*  
+58. **1(one) nibble equal to—** *[Sonali & Janata Bank Assistant Programmer 2018 compact it 240 (ET: N/A)]*  
    A) 1 but  
    B) 2-bit  
    C) 4-bit  
    D) 8-bit
 
-60. **(2019)_{10} in Binary is ________.** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)]*  
-   A) 0000011111100010  
-   B) 0000001111110011  
-   C) 0000001111110010  
-   D) 0000011111100011
-
-61. **(11100010)_2 has a decimal value of ________.** *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)]*  
-   A) 252  
-   B) 225  
-   C) 226  
-   D) 220
-
-62. **For some base r, the digits which are allowed in its representation are?** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
+59. **For some base r, the digits which are allowed in its representation are?** *[Combined 3 Bank Assistant Programmer 2018 compact it 229 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1018]*  
    A) Digit from 1 to r  
    B) Digit from 0 to r-1  
    C) Digit from 1 to r-1  
    D) Digit form 0 to r
 
-63. **How many 1's will there be in the binary representation of the following expression (assume a 16-bit number)? 12 + 64 + 128 + 256 + 1024** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1026]*  
+60. **How many 1's will there be in the binary representation of the following expression (assume a 16-bit number)? 12 + 64 + 128 + 256 + 1024** *[Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1026]*  
    (a) 10  
    (b) 8  
    (c) 6  
    (d) 9
 
-64. **2019 in Binary is---------** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 229], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
-   (a) 0000011111100010  
-   (b) 0000001111110011  
-   (c) 0000001111110010  
-   (d) 0000011111100011
-
-65. **11100010 has a decimal value of--------** *[Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 229], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
-   (a) 252  
-   (b) 225  
-   (c) 226  
-   (d) 220
-
-66. **The Ex-OR of this string 01010101 with 11111111 is ________.** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
+61. **The Ex-OR of this string 01010101 with 11111111 is ________.** *[Combined 3 Bank Assistant Programmer 2018 compact it 230 (ET: N/A)], [Combined 3 Bank Assistant Programmer 2018 nipu bhai mcq 1019]*  
    A) 10101010  
    B) 00110100  
    C) 01010101  
    D) 10101001
 
-67. **How many numerical bits of ASCII -8 codes?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)]*  
+62. **(2019)_{10} in Binary is ________.** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 229], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
+   A) 0000011111100010  
+   B) 0000001111110011  
+   C) 0000001111110010  
+   D) 0000011111100011
+
+63. **(11100010)_2 has a decimal value of ________.** *[Combined Bank Senior Officer (IT) 2018 compact it 222 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 229], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1029]*  
+   A) 252  
+   B) 225  
+   C) 226  
+   D) 220
+
+64. **How many numerical bits of ASCII -8 codes?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)]*  
    A) 2  
    B) 4  
    C) 8  
    D) 16
 
-68. **How many bits in Unicode?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
+65. **How many bits in Unicode?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
    A) 4  
    B) 8  
    C) 16  
    D) 32
 
-69. **On which number system computer does not work?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)]*  
+66. **On which number system computer does not work?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 259 (ET: N/A)]*  
    A) Binary  
    B) Decimal  
    C) Octal  
    D) Hexadecimal
 
-70. **On which number system does computer work?** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
+67. **On which number system does computer work?** *[Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1051]*  
    (a) Binary  
    (b) Decimal  
    (c) Octal  
    (d) Hexadecimal
 
-71. **What is the Hexadecimal form of (2016)_{10}?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052], [nipu bhai mcq 228]*  
+68. **What is the Hexadecimal form of (2016)_{10}?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 260 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1052], [nipu bhai mcq 228]*  
    A) 5A0  
    B) 7A0  
    C) 5E0  
    D) 7E0
 
-72. **When we subtract 3 from 2, the answer is-** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1053]*  
+69. **When we subtract 3 from 2, the answer is-** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 261 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1053]*  
    A) 0001  
    B) 1101  
    C) 0101  
    D) 1001
 
-73. **(111111110)$_2$ = ?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 228], [Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
+70. **(111111110)$_2$ = ?** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 228], [Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
    (a) 256  
    (b) 511  
    (c) 510  
    (d) 512
 
-74. **What is the hexadecimal value of 1111011011$_2$** *[49th Special BCS nipu bhai mcq 228], [49th Special BCS (Computer Science) nipu bhai mcq 844]*  
+71. **What is the hexadecimal value of 1111011011$_2$** *[49th Special BCS nipu bhai mcq 228], [49th Special BCS (Computer Science) nipu bhai mcq 844]*  
    (a) 3BD  
    (b) 3DB  
    (c) 3CB  
@@ -623,7 +605,7 @@
    (c) 3  
    (d) 4
 
-## Boolean Algebra & Simplification (16)
+## Boolean Algebra & Simplification (15)
 
 1. **The expression A + A' B simplifies to:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 769]*  
    (a) A  
@@ -691,25 +673,19 @@
    (c) (ABC)'  
    (d) ((ABC)')'
 
-13. **According to Boolean algebra the value of (A + AB).(B + AB) is ---** *[Combined Bank Assistant Maintenance Engineer 2019 nipu bhai mcq 203], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
-   (a) A  
-   (b) B  
-   (c) AB  
-   (d) 1
-
-14. **According to Boolean algebra the value of: (A + AB) \cdot (B + AB) is-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)]*  
+13. **According to Boolean algebra the value of: (A + AB) \cdot (B + AB) is-** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 249 (ET: N/A)], [Combined Bank Maintenance Engineer 2018 compact it 227 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2019 nipu bhai mcq 203], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
    A) A  
    B) B  
    C) AB  
    D) 1
 
-15. **Which of the following is the simplified version of Boolean function F = Y(X + XY)** *[49th Special BCS nipu bhai mcq 228]*  
+14. **Which of the following is the simplified version of Boolean function F = Y(X + XY)** *[49th Special BCS nipu bhai mcq 228]*  
    (a) X.Y  
    (b) X.Y'  
    (c) X'Y'  
    (d) X'Y
 
-16. **Which of the following is the simplified version of boolean function** *[49th Special BCS (Computer Science) nipu bhai mcq 838]*  
+15. **Which of the following is the simplified version of boolean function** *[49th Special BCS (Computer Science) nipu bhai mcq 838]*  
    F = Y (X + XY)? (49th Special BCS-2025 Computer Science (971)) [nipu bhai mcq 838]
 
    (a) X  
@@ -854,7 +830,7 @@
    (c) Multiplexor  
    (d) Register
 
-## Digital Logic & Number Systems (4)
+## Digital Logic & Number Systems (3)
 
 1. **When the hexadecimal value ABCD in a 32-bit register is logically shifted right by two bits, which of the following is the resulting value in hexadecimal? [ একটি 32-bit register-এ থাকা hexadecimal মান ABCD কে logically right shift করা হলো 2 bit। তাহলে resulting hexadecimal মান কোনটি হবে?]** *[Combined Bank Senior Officer (IT) 17.10.2025 bitbox it book 212]*  
    (a) 2AF3  
@@ -868,13 +844,7 @@
    (c) 3665  
    (d) 7561
 
-3. **What is the result of the binary sum?[ নিচের বাইনারি যোগফলের ফলাফল কত? ] 10101 + 1011** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 505 (ET: ANZA)]*  
-   (a) 10000  
-   (b) 101010  
-   (c) 100000  
-   (d) 111100
-
-4. **Which number system is used internally by a computer? [ কম্পিউটার অভ্যন্তরে কোন সংখ্যা পদ্ধতি ব্যবহার করে? ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 349 (ET: ANZA)]*  
+3. **Which number system is used internally by a computer? [ কম্পিউটার অভ্যন্তরে কোন সংখ্যা পদ্ধতি ব্যবহার করে? ]** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 349 (ET: ANZA)]*  
    (a) Decimal  
    (b) Octal  
    (c) Binary  
