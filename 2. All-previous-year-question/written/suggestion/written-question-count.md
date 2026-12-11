@@ -1,20 +1,20 @@
 # Written Question Count (Last 16 Years)
 
 Category and subcategory wise count of **previous-year questions only** from the [`written/`](../) folder. Practice questions are excluded.
-Sorted by count, highest first. Total **3540** previous-year questions.
+Sorted by count, highest first. Total **3552** previous-year questions.
 
-> Counted per CLAUDE.md RULE 1c: a question is previous-year unless every part of its `*[source]*` tag starts with `nipu bhai mcq` or `Coaching Exam`. All **3540** question lines in the folder are previous-year questions — this folder holds no practice questions.
+> Counted per CLAUDE.md RULE 1c: a question is previous-year unless every part of its `*[source]*` tag starts with `nipu bhai mcq` or `Coaching Exam`. All **3552** question lines in the folder are previous-year questions — this folder holds no practice questions.
 >
 > **101** questions carry no source tag yet and are counted as previous-year, because nothing marks them as practice. Tag them when you touch them.
 
 ## IT questions
 
-Total: **2953** questions.
+Total: **2965** questions.
 
 | Category | Subcategory | Questions |
 |---|---|---|
-| **Computer Networks** | **— all subcategories —** | **568** |
-| | Subnetting & IP Addressing | 125 |
+| **Computer Networks** | **— all subcategories —** | **570** |
+| | Subnetting & IP Addressing | 126 |
 | | OSI & TCP/IP Reference Model | 59 |
 | | Networking Fundamentals & Terminology | 32 |
 | | Application Layer Protocols & Troubleshooting (DNS, DHCP, HTTPS) | 26 |
@@ -31,7 +31,7 @@ Total: **2953** questions.
 | | Network Topologies | 15 |
 | | IPv6 Addressing | 15 |
 | | Flow Control & Data Link Layer (Stop-and-Wait) | 15 |
-| | Physical Layer & Optical Fiber (Attenuation & Power Budget) | 13 |
+| | Physical Layer & Optical Fiber (Attenuation & Power Budget) | 14 |
 | | Network Services (DHCP, NAT) | 11 |
 | | Digital Modulation & Signal Processing (BPSK, QPSK) | 11 |
 | | Email Architecture & Protocols (SMTP, POP3, IMAP) | 10 |
@@ -47,8 +47,8 @@ Total: **2953** questions.
 | | Address Resolution (ARP & RARP) | 2 |
 | | VLANs & Subnetting Comparison | 2 |
 | | High Availability & Redundancy Protocols (VRRP, HSRP) | 1 |
-| **Database** | **— all subcategories —** | **315** |
-| | SQL Queries | 99 |
+| **Database** | **— all subcategories —** | **319** |
+| | SQL Queries | 103 |
 | | Keys in DBMS | 34 |
 | | DBMS Architecture & Features | 26 |
 | | ER Diagram & Database Design | 26 |
@@ -68,8 +68,8 @@ Total: **2953** questions.
 | | Relational Keys (Candidate, Super, Primary, Foreign Key) | 1 |
 | | Indexing in DBMS | 1 |
 | | Keys, Constraints & Database Objects | 1 |
-| **C Programming** | **— all subcategories —** | **303** |
-| | Basic Programs & Control Statements | 135 |
+| **C Programming** | **— all subcategories —** | **304** |
+| | Basic Programs & Control Statements | 136 |
 | | Output Tracing & Control Flow | 57 |
 | | Recursion & Functions | 39 |
 | | Operators, Data Types & Language Concepts | 26 |
@@ -165,13 +165,13 @@ Total: **2953** questions.
 | | Heap & Priority Queue | 2 |
 | | Huffman Coding & Data Compression | 1 |
 | | NP-Completeness & Complexity Reduction | 1 |
-| **Microprocessor & Computer Architecture** | **— all subcategories —** | **143** |
+| **Microprocessor & Computer Architecture** | **— all subcategories —** | **144** |
 | | Microprocessor Architecture & Functions | 38 |
 | | Memory Hierarchy & Storage | 27 |
 | | RAID Architecture & Storage | 16 |
 | | Cache Memory | 15 |
 | | Secondary Storage (HDD vs SSD) | 10 |
-| | Instruction Pipelining & Hazards | 9 |
+| | Instruction Pipelining & Hazards | 10 |
 | | Assembly Language & Addressing Modes | 8 |
 | | CPU Performance & Instruction Cycle | 8 |
 | | Multi-Core & Multi-Threading | 5 |
@@ -220,6 +220,16 @@ Total: **2953** questions.
 | | Search Algorithms (Informed vs Uninformed Search) | 2 |
 | | Association Rule Learning (Market Basket Analysis) | 1 |
 | | Clustering & Unsupervised Learning (K-Means, Hierarchical) | 1 |
+| **Electrical & Electronics** | **— all subcategories —** | **45** |
+| | Electrical Circuits & Protection Devices | 16 |
+| | Transistors (BJT & FET) | 9 |
+| | Semiconductor Devices & Diodes | 6 |
+| | Digital-to-Analog & Analog-to-Digital Converters (DAC/ADC) | 4 |
+| | AC Circuits & Power Analysis | 3 |
+| | Operational Amplifiers (Op-Amp) | 2 |
+| | Sensor Circuits & Automated Control Systems | 2 |
+| | Circuit Theorems (Thevenin, Norton, Superposition) | 2 |
+| | Electrical Machines (Motors & Alternators) | 1 |
 | **Cloud Computing** | **— all subcategories —** | **42** |
 | | Cloud Service Models | 14 |
 | | Virtualization & Containers (VM vs Container) | 9 |
@@ -230,16 +240,6 @@ Total: **2953** questions.
 | | Virtualization & Resource Allocation | 1 |
 | | High Availability & System Redundancy | 1 |
 | | Cloud Security & Compliance | 1 |
-| **Electrical & Electronics** | **— all subcategories —** | **41** |
-| | Electrical Circuits & Protection Devices | 14 |
-| | Transistors (BJT & FET) | 9 |
-| | Semiconductor Devices & Diodes | 5 |
-| | Digital-to-Analog & Analog-to-Digital Converters (DAC/ADC) | 4 |
-| | AC Circuits & Power Analysis | 2 |
-| | Operational Amplifiers (Op-Amp) | 2 |
-| | Sensor Circuits & Automated Control Systems | 2 |
-| | Circuit Theorems (Thevenin, Norton, Superposition) | 2 |
-| | Electrical Machines (Motors & Alternators) | 1 |
 | **Compiler & Theory of Computation** | **— all subcategories —** | **27** |
 | | Compiler vs Interpreter | 8 |
 | | Regular Expressions & Finite Automata | 7 |

@@ -1,8 +1,8 @@
 <!-- TOC START -->
-**Table of Contents** — 20 subtopics · 315 questions
+**Table of Contents** — 20 subtopics · 319 questions
 
-- [SQL Queries (99)](#sql-queries-99)
-  - [SQL Query Writing Practice (85)](#sql-query-writing-practice-85)
+- [SQL Queries (103)](#sql-queries-103)
+  - [SQL Query Writing Practice (89)](#sql-query-writing-practice-89)
   - [SQL Output Analysis & Query Tracing (8)](#sql-output-analysis--query-tracing-8)
   - [Views, DDL & Relational Algebra Concepts (6)](#views-ddl--relational-algebra-concepts-6)
 - [Keys in DBMS (34)](#keys-in-dbms-34)
@@ -35,11 +35,11 @@
 
 ---
 
-## SQL Queries (99)
+# SQL Queries (103)
 
-### SQL Query Writing Practice (85)
+## SQL Query Writing Practice (89)
 
-1. **Write an SQL query to retrieve employees whose salary is greater than the average salary of their respective department from an employees table (Columns: employee_id, name, salary, department).** *[Combined Bank Assistant Network Engineer 16-10-2026]*
+### 1. Write an SQL query to retrieve employees whose salary is greater than the average salary of their respective department from an employees table (Columns: employee_id, name, salary, department). *[Combined Bank Assistant Network Engineer 16-10-2026]*
 
    Answer: The tricky part is that the comparison value — the department average — is **different for every row**. So a plain `WHERE salary > AVG(salary)` cannot work; the average must be computed **per department**.
 
@@ -105,7 +105,7 @@
    - A common wrong answer is `WHERE salary > AVG(salary)`. That fails for two reasons: an aggregate cannot appear in `WHERE` at all, and it would compare against the **company-wide** average rather than each department's.
    - Of the three, Method 3 is usually the clearest and Method 2 the fastest on a large table; Method 1 is the most portable to older databases.
 
-2. **Consider a database table named Student with the following attributes: student_name (name of the student), gender (gender, M or F), class_code (class identifier) and test_score (marks obtained in the test).** *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
+### 2. Consider a database table named Student with the following attributes: student_name (name of the student), gender (gender, M or F), class_code (class identifier) and test_score (marks obtained in the test). *[BPDB Assistant Engineer (CSE) 09.10.2026 (ET: N/A)]*
 (i) Retrieve all details of male students who were absent from the test. (ii) Retrieve the names and marks of all students who passed the examination, considering that a student passes if test_score > 40. (iii) Display the minimum, average and maximum test scores for each class.
 
     ```
@@ -140,7 +140,7 @@
     - In query (iii) every column of the SELECT list is either in the GROUP BY clause or inside an aggregate function, which is the rule for a valid grouped query.
     - MIN, AVG and MAX skip NULL values, so absent students do not pull the class average down.
 
-3. **Consider the following relation: **Employee(EmpID, Name, Department, Salary)**. Write an SQL query to retrieve the **Department**, the **total number of employees**, and the **average salary** for each department. The output should display one record for each department.** [SO IT 25-07-2026]
+### 3. Consider the following relation: Employee(EmpID, Name, Department, Salary)**. Write an SQL query to retrieve the **Department**, the **total number of employees**, and the **average salary** for each department. The output should display one record for each department.** [SO IT 25-07-2026]
 
 Answer: The requirement is one row per department, so `GROUP BY Department` with the aggregate functions `COUNT` and `AVG`.
 
@@ -201,7 +201,7 @@ Answer: The requirement is one row per department, so `GROUP BY Department` with
    - Note the distinction: `WHERE` filters individual rows `before` grouping; `HAVING` filters groups `after` aggregation.
    - `COUNT(*)` counts every row, while `COUNT(Salary)` would ignore rows where Salary is NULL. AVG also ignores NULLs, so a department where every salary is NULL would return NULL rather than 0.
 
-4. **Given the Student and Course tables:** *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
+### 4. Given the Student and Course tables: *[ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it (ET: N/A)]*
 a. Find student information. b. Find the courses and the number of students where enrollment is less than or equal to 30.
 
    Answer: The exact column names were not printed, so the standard shape is assumed:
@@ -277,7 +277,7 @@ a. Find student information. b. Find the courses and the number of students wher
    - `GROUP BY c.course_id, c.course_name` includes the id because two courses could share a name — grouping on the name alone would merge them wrongly.
    - In reality a student takes many courses, so a junction table `Enrollment(student_id, course_id)` would sit between the two, and the join would go through it.
 
-5. **Consider a STUDENTS table with the following attributes: StudentID, Name, Department, Marks (10 Marks)**
+### 5. Consider a STUDENTS table with the following attributes: StudentID, Name, Department, Marks (10 Marks)
    * **I.** Write an SQL query to display only StudentID, Name, and Marks for students scoring more than 80 marks.
    * **II.** Write an SQL query to count how many students scored more than 80 marks in each Department. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
@@ -343,7 +343,7 @@ a. Find student information. b. Find the courses and the number of students wher
    ```
    - Order of execution in SQL: `FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY`. Remembering this order settles almost every WHERE-versus-HAVING question.
 
-6. **SUM, Avg, Max these function are subnet of __________ function.** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1452 (ET: N/A)]*
+### 6. SUM, Avg, Max these function are subnet of __________ function. *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1452 (ET: N/A)]*
 
 Answer: SUM, AVG and MAX are a subset of `AGGREGATE` functions.
 
@@ -385,7 +385,7 @@ Answer: SUM, AVG and MAX are a subset of `AGGREGATE` functions.
     - `AVG` ignoring NULLs is a frequent source of error: with values 10, 20 and NULL, `AVG` returns 15, not 10. Use `AVG(COALESCE(col, 0))` if NULLs should count as zero.
     - Other functions in the family: `STDDEV`, `VARIANCE`, `GROUP_CONCAT` (MySQL) or `STRING_AGG` (PostgreSQL, SQL Server).
 
-7. **Write SQL code to get duplicate names from employee table.** *[BCC Assistant Programmer 18.10.2025 compact it 1442 (ET: BCC)]*
+### 7. Write SQL code to get duplicate names from employee table. *[BCC Assistant Programmer 18.10.2025 compact it 1442 (ET: BCC)]*
 
 Answer: A name is a duplicate when it appears more than once, so the rows are grouped by name and the groups with a count above one are kept.
 
@@ -463,7 +463,7 @@ Answer: A name is a duplicate when it appears more than once, so the rows are gr
     WHERE cnt > 1;
     ```
 
-8. **Write an SQL query to get duplicate names from the employee table.** *[BCC Assistant Programmer/Technical Writer 18.10.2025 bitbox it book 242]*
+### 8. Write an SQL query to get duplicate names from the employee table. *[BCC Assistant Programmer/Technical Writer 18.10.2025 bitbox it book 242]*
 
    Answer: Duplicates are found by **grouping** on the column that should be unique, then keeping only the groups that occur more than once.
 
@@ -521,7 +521,7 @@ Answer: A name is a duplicate when it appears more than once, so the rows are gr
    - This `GROUP BY ... HAVING COUNT(*) > 1` pattern is the standard way to find duplicates on **any** column in **any** table. It is worth memorising as a shape, not as one query.
    - If the column should genuinely never repeat, declare it `UNIQUE` so the duplicate can never be stored at all.
 
-9. **Database Query related problem.** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
+### 9. Database Query related problem. *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
 
 Answer: The specific problem was not printed, so the standard database-query patterns that appear in these examinations are worked through, with the schema used throughout being:
    ```
@@ -617,7 +617,7 @@ Answer: The specific problem was not printed, so the standard database-query pat
    ```
    - Order of evaluation to remember: `FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY`. Almost every SQL question is settled by knowing this sequence. <!-- verify -->
 
-10. **Consider the following relation:**
+### 10. Consider the following relation:
 
 **Write an SQL query to display the region, average sale amount, and total number of sales for each region where: The average sale amount exceeds BDT 50,000 and the total number of sales in that region is at least 5.** *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1425 (ET: E-Zone)]*
 
@@ -680,7 +680,7 @@ Answer: The specific problem was not printed, so the standard database-query pat
    ```
    - This shows the division of labour clearly: `WHERE` narrows the rows that enter the grouping, `HAVING` discards whole groups afterwards.
 
-11. **Write an SQL query to find duplicate names in the employee table.** *[BBA Assistant Programmer 12.07.2025 compact it 1433 (ET: BUET)]*
+### 11. Write an SQL query to find duplicate names in the employee table. *[BBA Assistant Programmer 12.07.2025 compact it 1433 (ET: BUET)]*
 
 Answer: A duplicate name is one that appears in more than one row, so the table is grouped by name and only groups with a count above one are kept.
 
@@ -755,7 +755,7 @@ Answer: A duplicate name is one that appears in more than one row, so the table 
     ```
     - This form returns only the `extra` copies, keeping the first of each name — which is exactly what is wanted before deleting duplicates.
 
-12. **SQL to find duplicate names from employee Table.** *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 91 (ET: IBA)]*
+### 12. SQL to find duplicate names from employee Table. *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 91 (ET: IBA)]*
 
    Answer: Duplicates are found by **grouping** on the column that should be unique, then keeping only the groups that appear more than once.
 
@@ -816,7 +816,7 @@ Answer: A duplicate name is one that appears in more than one row, so the table 
    Points to note
    - The best cure is prevention: if `name` should never repeat, declare it `UNIQUE` so the duplicate can never be inserted in the first place.
 
-13. **From an Employee table. Write SQL statement according to the following question:**
+### 13. From an Employee table. Write SQL statement according to the following question:
    **(a) Find out the employees who join the same date:** *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 compact it 1438 (ET: BUET)]*
    **(b) Find those employees whose salary greater than 8,000 and Less than 25,000** *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 compact it 1439 (ET: BUET)]*
 
@@ -883,7 +883,7 @@ Answer: A duplicate name is one that appears in more than one row, so the table 
    +--------+----------+--------+
    ```
 
-14. **Consider the following database schema, find out the employees whose manager's region is same as the employee working under him.** *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1363 (ET: BUET)]*
+### 14. Consider the following database schema, find out the employees whose manager's region is same as the employee working under him. *[DPDC Assistant Manager (ICT) 27.06.2025 compact it 1363 (ET: BUET)]*
 ```sql
 REGIONS (REGION_ID, REGION_NAME)
 COUNTRIES (COUNTRY_ID, COUNTRY_NAME, REGION_ID)
@@ -952,7 +952,7 @@ JOBS (JOB_ID, JOB_TITLE, MIN_SALARY, MAX_SALARY)
    - Employees with a `NULL MANAGER_ID` (the top of the hierarchy) are excluded by the inner join; a LEFT JOIN would keep them.
    - The concatenation operator `||` is Oracle and PostgreSQL syntax; MySQL uses `CONCAT(first, ' ', last)` and SQL Server uses `+`.
 
-15. **Given two tables:**
+### 15. Given two tables:
 
 **a) Write an SQL query to retrieve all student names, their courses, and grades.**
 **b) Write an SQL query to retrieve names of students who obtained grade 'A'.** *[BUET Assistant Programmer 21.06.2025 compact it 1434 (ET: BUET)]*
@@ -1038,7 +1038,7 @@ JOBS (JOB_ID, JOB_TITLE, MIN_SALARY, MAX_SALARY)
    HAVING MIN(e.Grade) = 'A' AND MAX(e.Grade) = 'A';
    ```
 
-16. **Write down the Query for the following table?** *[DESCO Sub-Assistant Engineer 20.06.2025 compact it 1361 (ET: BUET)]*
+### 16. Write down the Query for the following table? *[DESCO Sub-Assistant Engineer 20.06.2025 compact it 1361 (ET: BUET)]*
 
 | StudentID | StudentName | Age | Department |
 |---|---|---|---|
@@ -1134,7 +1134,7 @@ JOBS (JOB_ID, JOB_TITLE, MIN_SALARY, MAX_SALARY)
    HAVING COUNT(*) > 1;
    ```
 
-17. **(b) Consider the following database schema** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 74 (ET: BPSC)]*
+### 17. (b) Consider the following database schema *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 74 (ET: BPSC)]*
 employee (employee_name, street, city) works (employee_name, company_name, salary) company (employee_name, city) Write the SQL commands to perform the following operations: (i) Find the names of all employees who live in the city 'Dhaka'. (ii) Find the names of all employees whose salary in greater than BDT 1,00,000. (iii) Find the names of all employees who live in 'Dhaka' and whose salary in less than 1,00,000.
 
    Answer: All three parts query the same two tables, so the first step is to notice which table holds which column.
@@ -1200,7 +1200,7 @@ employee (employee_name, street, city) works (employee_name, company_name, salar
    - Use table aliases (`e`, `w`) once two tables are involved. They shorten the query and become **required** when the same column name exists in both tables, as `employee_name` does here.
    - Write the number as `100000`, not `1,00,000` — SQL does not accept commas inside a numeric literal.
 
-18. **Consider the following database schema-** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1350 (ET: N/A)]*
+### 18. Consider the following database schema- *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1350 (ET: N/A)]*
 ```sql
 employee (employee_name, street, city)
 works (employee_name, company_name, salary)
@@ -1278,7 +1278,7 @@ company (employee_name, city)
                                  WHERE company_name = 'First Bank');
     ```
 
-19. **Given a Patient table in a hospital database below.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1340 (ET: N/A)]*
+### 19. Given a Patient table in a hospital database below. *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1340 (ET: N/A)]*
 
 | Patient_ID | Disease_Name |
 |---|---|
@@ -1351,7 +1351,7 @@ Write down an SQL query to display the total number of patients under each disea
     ```
     - `COUNT(*)` counts every row including those with NULLs elsewhere; `COUNT(Disease_Name)` would skip rows where the disease is NULL. Here the two give the same result, but the distinction matters when NULLs are present.
 
-20. **SQL Query: Find department name and Average salary form 2 table Department and Employee.......** *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 compact it 1334 (ET: BUET)]*
+### 20. SQL Query: Find department name and Average salary form 2 table Department and Employee....... *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 compact it 1334 (ET: BUET)]*
    Department table
    Department (dept_id, dept_name)
    Employee table
@@ -1422,7 +1422,7 @@ Write down an SQL query to display the total number of patients under each disea
    ORDER  BY average_salary DESC;
    ```
 
-21. **SQL Query.....** *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 compact it 592 (ET: BUET)], [RAKUB Assistant Network System Engineer 03.11.2023 compact it 553 (ET: BIBM)], [BREB Assistant Programmer (AP) 21.02.2025 compact it 1335 (ET: N/A)], [Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 compact it 763 (ET: N/A)]*
+### 21. SQL Query..... *[Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023 compact it 592 (ET: BUET)], [RAKUB Assistant Network System Engineer 03.11.2023 compact it 553 (ET: BIBM)], [BREB Assistant Programmer (AP) 21.02.2025 compact it 1335 (ET: N/A)], [Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 compact it 763 (ET: N/A)]*
 
 Answer: The specific query was not printed, so the SQL query patterns that these examinations set repeatedly are given, with a common schema:
     ```
@@ -1518,7 +1518,7 @@ Answer: The specific query was not printed, so the SQL query patterns that these
     ```
     - The one rule that resolves most exam questions: SQL evaluates `FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY`. `WHERE` filters rows, `HAVING` filters groups. <!-- verify -->
 
-22. **SQL OUTPUT Problem: Find Employee salary from a table where salary more than 5000.** *[BCIC Assistant Programmer 14.02.2025 compact it 1328 (ET: BUET)]*
+### 22. SQL OUTPUT Problem: Find Employee salary from a table where salary more than 5000. *[BCIC Assistant Programmer 14.02.2025 compact it 1328 (ET: BUET)]*
 
 Answer:
 
@@ -1577,7 +1577,7 @@ Answer:
     ```
     - A point worth remembering: a row where `salary` is `NULL` is `not` returned by `salary > 5000`, because any comparison with NULL yields UNKNOWN rather than TRUE. To include such rows the condition must be written `salary > 5000 OR salary IS NULL`.
 
-23. **EMPLOYEES (Emp_ID, Emp_Name, Manager_ID, Dept_ID);**
+### 23. EMPLOYEES (Emp_ID, Emp_Name, Manager_ID, Dept_ID);
    **DEPARTMENTS (Dept ID, Salary, Dept Name, Emp_ID);**
    * **(a) Find out the names of the manager for each employee:**
    * **(b) Sort the employees total salary of each department based on salary in descending order.** *[Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024 compact it 431 (ET: BUET)]*
@@ -1664,7 +1664,7 @@ Answer:
     ```
     - Note a design flaw worth mentioning: the schema places `Salary` in DEPARTMENTS and `Emp_ID` in DEPARTMENTS as well, which duplicates the relationship already expressed by `EMPLOYEES.Dept_ID`. A normalised design would keep salary with the employee and keep only `Manager_Emp_ID` in the department table.
 
-24. **Consider that you are given a database of a 'Pet Society' with the following relations.**
+### 24. Consider that you are given a database of a 'Pet Society' with the following relations.
    * **Animals(*ID*: integer, *Name*: string, *PrevOwner*: string, *DateAdmitted*: date, *Type*: string)**
    * **Adopter(*PSIN*: integer, *Name*: string, *Address*: string, *OtherAnimals*: integer)**
    * **Adoption(*AnimalID*: integer, *PSIN*: integer, *AdoptDate*: date, *chipNo*: integer)**
@@ -1735,7 +1735,7 @@ Answer:
     WHERE ad.AnimalID IS NULL;
     ```
 
-25. **Given Four table:**
+### 25. Given Four table:
    * **Employee (empno(PK), empname, monthlysalary, deptno, mqrnd(FK))**
    * **Department(deptno, deptname, deptlocation)**
    * **Course(erscode(pk) erd dese, ers category, ers duration)**
@@ -1817,85 +1817,85 @@ Answer:
     ```
     - `COUNT(o.crscode)` rather than `COUNT(*)` is essential here: it counts non-null values and therefore correctly reports 0 for a course with no offerings, whereas `COUNT(*)` would report 1.
 
-26. **Find sname who supplies pname=“wheel” with minimum price:** *[Titas Gas Assistant Engineer (CSE) 24.05.2024 compact it 418 (ET: BUET)]*
-    * **Catalog** (sid, pid, price)
-    * **Supplier** (sid, sname, address)
-    * **Product** (pid, pname, etc)
+### 26. Find sname who supplies pname=“wheel” with minimum price: *[Titas Gas Assistant Engineer (CSE) 24.05.2024 compact it 418 (ET: BUET)]*
+* **Catalog** (sid, pid, price)
+* **Supplier** (sid, sname, address)
+* **Product** (pid, pname, etc)
 
-    Answer:
+Answer:
 
-    Schema
-    ```
-    Catalog  (sid, pid, price)
-    Supplier (sid, sname, address)
-    Product  (pid, pname, ...)
-    ```
+Schema
+```
+Catalog  (sid, pid, price)
+Supplier (sid, sname, address)
+Product  (pid, pname, ...)
+```
 
-    Query
-    ```sql
-    SELECT  s.sname
-    FROM    Supplier s
-    JOIN    Catalog  c ON s.sid = c.sid
-    JOIN    Product  p ON c.pid = p.pid
-    WHERE   p.pname = 'wheel'
-      AND   c.price = (
-                SELECT MIN(c2.price)
-                FROM   Catalog c2
-                JOIN   Product p2 ON c2.pid = p2.pid
-                WHERE  p2.pname = 'wheel'
-            );
-    ```
+Query
+```sql
+SELECT  s.sname
+FROM    Supplier s
+JOIN    Catalog  c ON s.sid = c.sid
+JOIN    Product  p ON c.pid = p.pid
+WHERE   p.pname = 'wheel'
+  AND   c.price = (
+            SELECT MIN(c2.price)
+            FROM   Catalog c2
+            JOIN   Product p2 ON c2.pid = p2.pid
+            WHERE  p2.pname = 'wheel'
+        );
+```
 
-    How it works
-    - The three tables are joined so that a supplier can be connected to a product name through the catalogue.
-    - `WHERE p.pname = 'wheel'` restricts attention to wheels.
-    - The subquery computes the `minimum price at which any supplier offers a wheel`, and the outer query keeps only the supplier or suppliers charging exactly that price.
-    - Using `= MIN(...)` rather than `ORDER BY price LIMIT 1` correctly returns `all` suppliers if several tie at the lowest price.
+How it works
+- The three tables are joined so that a supplier can be connected to a product name through the catalogue.
+- `WHERE p.pname = 'wheel'` restricts attention to wheels.
+- The subquery computes the `minimum price at which any supplier offers a wheel`, and the outer query keeps only the supplier or suppliers charging exactly that price.
+- Using `= MIN(...)` rather than `ORDER BY price LIMIT 1` correctly returns `all` suppliers if several tie at the lowest price.
 
-    Sample data and result
-    ```
-    Catalog                     Supplier                 Product
-    +-----+-----+-------+       +-----+---------+        +-----+-------+
-    | sid | pid | price |       | sid | sname   |        | pid | pname |
-    +-----+-----+-------+       +-----+---------+        +-----+-------+
-    |  1  | 10  |  500  |       |  1  | Alpha   |        | 10  | wheel |
-    |  2  | 10  |  350  |       |  2  | Beta    |        | 11  | tyre  |
-    |  3  | 10  |  350  |       |  3  | Gamma   |        +-----+-------+
-    |  1  | 11  |  200  |       |  4  | Delta   |
-    +-----+-----+-------+       +-----+---------+
+Sample data and result
+```
+Catalog                     Supplier                 Product
++-----+-----+-------+       +-----+---------+        +-----+-------+
+| sid | pid | price |       | sid | sname   |        | pid | pname |
++-----+-----+-------+       +-----+---------+        +-----+-------+
+|  1  | 10  |  500  |       |  1  | Alpha   |        | 10  | wheel |
+|  2  | 10  |  350  |       |  2  | Beta    |        | 11  | tyre  |
+|  3  | 10  |  350  |       |  3  | Gamma   |        +-----+-------+
+|  1  | 11  |  200  |       |  4  | Delta   |
++-----+-----+-------+       +-----+---------+
 
-    Minimum wheel price = 350
+Minimum wheel price = 350
 
-    Result
-    +-------+
-    | sname |
-    +-------+
-    | Beta  |
-    | Gamma |
-    +-------+
-    ```
+Result
++-------+
+| sname |
++-------+
+| Beta  |
+| Gamma |
++-------+
+```
 
-    Alternative using ORDER BY and LIMIT
-    ```sql
-    SELECT s.sname, c.price
-    FROM   Supplier s
-    JOIN   Catalog  c ON s.sid = c.sid
-    JOIN   Product  p ON c.pid = p.pid
-    WHERE  p.pname = 'wheel'
-    ORDER  BY c.price ASC
-    LIMIT  1;
-    ```
-    - Simpler, but it returns only `one` supplier even when several share the lowest price. The subquery version is the correct answer to the question as asked.
+Alternative using ORDER BY and LIMIT
+```sql
+SELECT s.sname, c.price
+FROM   Supplier s
+JOIN   Catalog  c ON s.sid = c.sid
+JOIN   Product  p ON c.pid = p.pid
+WHERE  p.pname = 'wheel'
+ORDER  BY c.price ASC
+LIMIT  1;
+```
+- Simpler, but it returns only `one` supplier even when several share the lowest price. The subquery version is the correct answer to the question as asked.
 
-    If `pid` for the wheel is known directly
-    ```sql
-    SELECT s.sname
-    FROM   Supplier s JOIN Catalog c ON s.sid = c.sid
-    WHERE  c.pid = 10
-      AND  c.price = (SELECT MIN(price) FROM Catalog WHERE pid = 10);
-    ```
+If `pid` for the wheel is known directly
+```sql
+SELECT s.sname
+FROM   Supplier s JOIN Catalog c ON s.sid = c.sid
+WHERE  c.pid = 10
+  AND  c.price = (SELECT MIN(price) FROM Catalog WHERE pid = 10);
+```
 
-27. **Let a database has two tables, Customers and Orders. The following figure shows the partial data of these two tables. Based on this partial data, explain Inner, Left, Right and Full join. Show the result set of each join operation.**
+### 27. Let a database has two tables, Customers and Orders. The following figure shows the partial data of these two tables. Based on this partial data, explain Inner, Left, Right and Full join. Show the result set of each join operation.
 
 **Table: Customers**
 | ID | First name |
@@ -2027,7 +2027,7 @@ Answer:
     SELECT ... FROM Customers c RIGHT JOIN Orders o ON c.ID = o.Customer_id;
     ```
 
-28. **There are Given 4 tables, Customer, Products, Order, Order Details of Ecommerce company. From the relation find out the following queries.** *[BR-Powergen Assistant Engineer 29.03.2024 bitbox it book 387 (ET: BUET)]*
+### 28. There are Given 4 tables, Customer, Products, Order, Order Details of Ecommerce company. From the relation find out the following queries. *[BR-Powergen Assistant Engineer 29.03.2024 bitbox it book 387 (ET: BUET)]*
 i) Find first name of all customer whose order type is as ‘B’ on March 15, 2024. ii) Find total sum of monetary money of order between March 01, 2024 and march 15, 2024.
 
    Answer: Both parts need a join, because the filter and the answer live in different tables.
@@ -2096,7 +2096,7 @@ i) Find first name of all customer whose order type is as ‘B’ on March 15, 2
    - `Order` is a **reserved word** in SQL (from `ORDER BY`), so it must be quoted — backticks in MySQL, double quotes in PostgreSQL — or the table should be named `Orders`.
    - `unit_price` is deliberately stored in `Order_Details` as well as in `Products`, because the product's price may change later and an old invoice must keep the price actually charged that day.
 
-29. **Query's: Employee & department table given-**
+### 29. Query's: Employee & department table given-
    * **(i) Write the employee name who got same salary named Rahim but not same job of Rahim.**
    * **(ii) Write the employee's name who's average salary is more than company's average salary** *[BGDCL Assistant Manager (CSE) 15.03.2024 compact it 380 (ET: BUET)]*
 
@@ -2174,7 +2174,7 @@ i) Find first name of all customer whose order type is as ‘B’ on March 15, 2
     HAVING   AVG(e.salary) > (SELECT AVG(salary) FROM Employee);
     ```
 
-30. **Answer the following Questions** *[NSDA Programmer 10.03.2024 bitbox it book 376 (ET: NSDA)]*
+### 30. Answer the following Questions *[NSDA Programmer 10.03.2024 bitbox it book 376 (ET: NSDA)]*
 a) Write a SQL Query to find the duplicate phone number of employee table. b) Write a SQL query to find the Second largest salary from Employee table.
 
    Answer: **a) Find the duplicate phone numbers in the employee table**
@@ -2244,7 +2244,7 @@ a) Write a SQL Query to find the duplicate phone number of employee table. b) Wr
    - Use `DENSE_RANK`, not `ROW_NUMBER`, when two employees sharing a salary should share the same rank.
    - If every employee earns the same salary, all three methods correctly return `NULL` or no row, because no second-highest value exists.
 
-31. **Consider the following schema:** *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 bitbox it book 371-372 (ET: BUET)]*
+### 31. Consider the following schema: *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 bitbox it book 371-372 (ET: BUET)]*
 Product(pid, name, price, category, maker_cid) Purchase(buyer-ssn, seller-ssn, store, pid) Company(cid, name, stock_price, country) Person(ssn, name, phone_number, city) In purchase: buyer-ssn, seller-ssn are foreign keys in person, pid is foreign key in Product; In Product maker-cid is a foreign key in Company. Write the following queries in SQL: (a) Find names of people who bought American Products. (b) Find total numbers and sum of products that are sold in the city where they are manufactured.
 
 Answer:
@@ -2270,7 +2270,7 @@ Answer:
     WHERE seller.city = c.city;
     ```
 
-32. **Database query:**
+### 32. Database query:
    * **(i) Group by**
    * **(ii) Average Salary** *[Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)]*
 
@@ -2341,7 +2341,7 @@ Answer:
     - `AVG(salary)` ignores rows where salary is NULL, so the divisor is the count of `non-null` salaries, not the row count. With values 10, 20 and NULL, AVG returns 15, not 10.
     - To treat NULL as zero: `AVG(COALESCE(salary, 0))`.
 
-33. **6.4 Consider the following relation: Employee(EmpID, Name, Department, Salary). Write an SQL query to retrieve the Department, the total number of employees, and the average salary for each department. The output should display one record for each department.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
+### 33. 6.4 Consider the following relation: Employee(EmpID, Name, Department, Salary). Write an SQL query to retrieve the Department, the total number of employees, and the average salary for each department. The output should display one record for each department. *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
 
 Answer: One row per department is required, which means `GROUP BY Department` together with the aggregates `COUNT` and `AVG`.
 
@@ -2401,7 +2401,7 @@ Answer: One row per department is required, which means `GROUP BY Department` to
     HAVING COUNT(*) > 2 AND AVG(Salary) > 45000
     ```
 
-34. **Suppose we have a relational database with five tables. table key Attributes S(sid, A) Sid T(tid, B) Tid U(uid, C) Uid R(sid, tid, D) sid, tid Q(tid, uid, E) tid, uid Here R implements a many-to-many relationship between the entities implemented with tables S and T, and Q implements a many-to-many relationship between the entities implemented with tables T and U.**
+### 34. Suppose we have a relational database with five tables. table key Attributes S(sid, A) Sid T(tid, B) Tid U(uid, C) Uid R(sid, tid, D) sid, tid Q(tid, uid, E) tid, uid Here R implements a many-to-many relationship between the entities implemented with tables S and T, and Q implements a many-to-many relationship between the entities implemented with tables T and U.
    **(A) Write an SQL query that returns all records of the form sid, uid where sid is the key of an S- record and uid is the key of a U-record and these two records are related through the relations R and Q. Use SELECT and not SELECT DISTINCT in your query.**
    **(B) Write an SQL query that returns records of the form A, C where the A-value is from an S- record and the C-value is from a U-record and these two records are related through the relations R and Q. Use SELECT and not SELECT DISTINCT in your query.** *[Combined Bank Assistant Programmer 09.06.2023 compact it 496 (ET: N/A)]*
 
@@ -2467,7 +2467,7 @@ Answer: One row per department is required, which means `GROUP BY Department` to
     ```
     - With `SELECT` the pair appears twice; with `SELECT DISTINCT` it would appear once. The question deliberately asks for the former, so the multiplicity is preserved.
 
-35. **Employee Salary sql query a. Sum b. Avg. C. Employee_Name all 2nd letter 'a'......** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 508 (ET: N/A)]*
+### 35. Employee Salary sql query a. Sum b. Avg. C. Employee_Name all 2nd letter 'a'...... *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 508 (ET: N/A)]*
 
 Answer: Assuming the table `Employee(emp_id, Employee_Name, Salary, dept_id)`.
 
@@ -2541,7 +2541,7 @@ Answer: Assuming the table `Employee(emp_id, Employee_Name, Salary, dept_id)`.
     WHERE  SUBSTRING(Employee_Name, 2, 1) = 'a';
     ```
 
-36. **Write following EMPLOYEE database table write an SQL query to find employee who work is a department where the average salary is lower then the average salary all the department......** *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 452 (ET: BUET)]*
+### 36. Write following EMPLOYEE database table write an SQL query to find employee who work is a department where the average salary is lower then the average salary all the department...... *[BPDB Assistant Engineer (CSE) 24.02.2023 compact it 452 (ET: BUET)]*
 
 Answer: The requirement is to find employees working in a department whose `average salary is lower than the overall average of all departments`. Two subqueries are needed, one nested inside the other.
 
@@ -2626,7 +2626,7 @@ Answer: The requirement is to find employees working in a department whose `aver
     HAVING   AVG(salary) < (SELECT AVG(salary) FROM Employee);
     ```
 
-37. **Consider the two schema employees (id, first_name, last_name, designation, oining_date, salary, dept_id) and department (dept_id, dept_name). Where detp_id is forgeign key. Find the first_name and department name whose salary is maximum.** *[BIWTA Assistant Engineer (CSE) 24.02.2023 compact it 459 (ET: BUET)]*
+### 37. Consider the two schema employees (id, first_name, last_name, designation, oining_date, salary, dept_id) and department (dept_id, dept_name). Where detp_id is forgeign key. Find the first_name and department name whose salary is maximum. *[BIWTA Assistant Engineer (CSE) 24.02.2023 compact it 459 (ET: BUET)]*
 
 Answer:
 
@@ -2702,7 +2702,7 @@ Answer:
     WHERE rnk = 1;
     ```
 
-38. **Suppose that we have a relational database with the following table. Underlined one represent primary key**
+### 38. Suppose that we have a relational database with the following table. Underlined one represent primary key
    **Movies (\underline{\text{mid}}, title, year)**
    **People (\underline{\text{pid}}, name)**
    **Genres (\underline{\text{gid}}, genre)**
@@ -2783,7 +2783,7 @@ Answer:
     HAVING   COUNT(DISTINCT g.genre) = 2;
     ```
 
-39. **SQL query for employee table. (Approximate)** *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 compact it 476 (ET: N/A)]*
+### 39. SQL query for employee table. (Approximate) *[Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023 compact it 476 (ET: N/A)]*
 
 Answer: The exact query was not printed, so the employee-table queries that appear repeatedly in these examinations are worked through, using
     ```
@@ -2869,7 +2869,7 @@ Answer: The exact query was not printed, so the employee-table queries that appe
     ```
     - The single rule that resolves most of these: SQL evaluates `FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY`, so `WHERE` filters rows and `HAVING` filters groups. <!-- verify -->
 
-40. **অথবা, নিম্নোক্ত টেবিলগুলো হতে (ক), (খ) এবং (গ) এর উত্তর দিন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 627 (ET: N/A)]*
+### 40. অথবা, নিম্নোক্ত টেবিলগুলো হতে (ক), (খ) এবং (গ) এর উত্তর দিন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 627 (ET: N/A)]*
    Restaurant (rid, rname, rcity, phone, seat-capacity)
    Dishes (did, dname, dtype)
    Customer (cid, cname, ccity)
@@ -2950,7 +2950,7 @@ Answer: The exact query was not printed, so the employee-table queries that appe
     - A dish qualifies when the number of distinct Dhaka restaurants serving it equals the total number of Dhaka restaurants.
     - `COUNT(DISTINCT r.rid)` rather than `COUNT(*)` is important, in case Serves contains duplicate rows.
 
-41. **Write a SQL query to find same salary but job not same?** *[BIWTA; Assistant Programmer 25.11.2022 compact it 763 (ET: N/A)]*
+### 41. Write a SQL query to find same salary but job not same? *[BIWTA; Assistant Programmer 25.11.2022 compact it 763 (ET: N/A)]*
 
 Answer: The requirement is pairs of employees who earn the `same salary` but hold `different jobs`. A self join is the natural tool.
 
@@ -3015,7 +3015,7 @@ Answer: The requirement is pairs of employees who earn the `same salary` but hol
     ```
     - A neat alternative: it finds the salary levels at which more than one distinct job exists, without listing the individual pairs.
 
-42. **Employee Table টেবিল হতে যে সকল কর্মচারীদের বেতন 30000 টাকার বেশি তাদের নাম পদবী আলাদা করার SQLCommand লিখুন।** *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 compact it 699 (ET: DPI)]*
+### 42. Employee Table টেবিল হতে যে সকল কর্মচারীদের বেতন 30000 টাকার বেশি তাদের নাম পদবী আলাদা করার SQLCommand লিখুন। *[DESCO Sub-Assistant Engineer (CSE) 16.09.2022 compact it 699 (ET: DPI)]*
 
 Answer: (Answered in English, as required for IT topics.) The requirement is the name and designation of employees earning more than 30,000, with the two columns shown separately.
 
@@ -3075,7 +3075,7 @@ Answer: (Answered in English, as required for IT topics.) The requirement is the
     ```
     - A point worth remembering: if `salary` can be NULL, those rows are `not` returned, because any comparison with NULL evaluates to UNKNOWN rather than TRUE.
 
-43. **SQL query from a given table.** *[BICIC Assistant Programmer 2022 compact it 634 (ET: BUET)]*
+### 43. SQL query from a given table. *[BICIC Assistant Programmer 2022 compact it 634 (ET: BUET)]*
 
 Answer: The table was not printed, so the query forms these examinations set on a single table are worked through, using
     ```
@@ -3144,7 +3144,7 @@ Answer: The table was not printed, so the query forms these examinations set on 
     ```
     - The rule that answers most of these: SQL evaluates `FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY`. That is why `WHERE` cannot contain an aggregate and `HAVING` can. <!-- verify -->
 
-44. **Employee table হতে Employee_id, Employee কে খোঁজে বের করার SQL Command লিখ যাদের গড় salary 2000 উপরে।** *[BTCL Junior Assistant Manager 2022 compact it 641 (ET: BUET)]*
+### 44. Employee table হতে Employee_id, Employee কে খোঁজে বের করার SQL Command লিখ যাদের গড় salary 2000 উপরে। *[BTCL Junior Assistant Manager 2022 compact it 641 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.) The requirement is employees whose average salary is above 2000. Since an individual has one salary, "average salary above 2000" is read at the `department` level — the standard interpretation of this question.
 
@@ -3202,7 +3202,7 @@ Answer: (Answered in English, as required for IT topics.) The requirement is emp
     - `WHERE` filters `rows` before grouping; `HAVING` filters `groups` after aggregation. Any condition containing SUM, AVG, COUNT, MAX or MIN belongs in HAVING.
     - SQL's order of evaluation, `FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY`, is the reason.
 
-45. **There are two tables like Employees (Employee_ID, First_name, Last_name, Email, Phone_number, Hire_date, Job_Id) and Departments (Department_Id, Department_name, Manager_Id, Location_Id). Now, write a query to find the name (first_name, last_name), Department Id and name of all the employees.** *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 compact it 718 (ET: N/A)]*
+### 45. There are two tables like Employees (Employee_ID, First_name, Last_name, Email, Phone_number, Hire_date, Job_Id) and Departments (Department_Id, Department_name, Manager_Id, Location_Id). Now, write a query to find the name (first_name, last_name), Department Id and name of all the employees. *[Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022 compact it 718 (ET: N/A)]*
 
 Answer:
 
@@ -3273,7 +3273,7 @@ Answer:
     WHERE  e.Employee_ID IS NULL;
     ```
 
-46. **For employee table: (a) Write a SQL query to find those employees who earn more than the average salary. Return employee ID, first name, last name. (b) Write a SQL query to find those employees who earn the highest salary in a department. Return department ID, employee name, and salary.** *[CAAB Programmer 2022 compact it 722 (ET: N/A)]*
+### 46. For employee table: (a) Write a SQL query to find those employees who earn more than the average salary. Return employee ID, first name, last name. (b) Write a SQL query to find those employees who earn the highest salary in a department. Return department ID, employee name, and salary. *[CAAB Programmer 2022 compact it 722 (ET: N/A)]*
 
 Answer:
 
@@ -3347,7 +3347,7 @@ Answer:
     +---------------+------------+-----------+--------+
     ```
 
-47. **Write down the SQL command into the following two: (a) Find out the all information of employees from emp_info table. Where employee's salary is more than 20,000 and city is Dhaka. (b) Update employee name ‘Mr.X’ in emp_info, whose epm_id is 2.** *[NWPGCL Junior Assistant Manager (IT) 2022 compact it 730 (ET: N/A)]*
+### 47. Write down the SQL command into the following two: (a) Find out the all information of employees from emp_info table. Where employee's salary is more than 20,000 and city is Dhaka. (b) Update employee name ‘Mr.X’ in emp_info, whose epm_id is 2. *[NWPGCL Junior Assistant Manager (IT) 2022 compact it 730 (ET: N/A)]*
 
 Answer:
 
@@ -3414,7 +3414,7 @@ Answer:
     ```
     - All assignments go in one `SET` clause separated by commas; repeating the keyword SET is a syntax error.
 
-48. **Write down the equivalent SQL from following relational algebra. [full question not collected]** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 compact it 760 (ET: N/A)]*
+### 48. Write down the equivalent SQL from following relational algebra. [full question not collected] *[Pubali Bank Limited; Assistant Engineer (SD) 2022 compact it 760 (ET: N/A)]*
 
 Answer: The relational algebra expression was not printed, so the systematic translation from relational algebra to SQL is given, with a worked example for each operator.
 
@@ -3518,7 +3518,7 @@ Answer: The relational algebra expression was not printed, so the systematic tra
     ```
     - General method: read the expression from the innermost operator outwards. Selections become WHERE conditions, projections become the SELECT list, joins become JOIN clauses, and aggregation becomes GROUP BY. <!-- verify -->
 
-49. **Given Table: Project (Project_id, Project_name, Manager_name) Location (location_id, Location_name, project_id) Employee (Employee_id, Employee_Name, Location_id, Joning date, Salary) Write a query to show project_name, Location_name, Total_salary of each projects employee who joined before ‘January 2021’.** *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 compact it 868 (ET: BUET)]*
+### 49. Given Table: Project (Project_id, Project_name, Manager_name) Location (location_id, Location_name, project_id) Employee (Employee_id, Employee_Name, Location_id, Joning date, Salary) Write a query to show project_name, Location_name, Total_salary of each projects employee who joined before ‘January 2021’. *[APSCL Assistant Engineer (ICT/MIS) 12.11.2021 compact it 868 (ET: BUET)]*
 
 Answer:
 
@@ -3581,7 +3581,7 @@ Answer:
     ```
     - Note that the date condition moves into the `ON` clause. Leaving it in `WHERE` would eliminate the NULL rows produced by the outer join and turn it back into an inner join — the single most common mistake with outer joins.
 
-50. **DB schema: book (book_id, book_title, book_type, publication_name) author (book_name, author_name) publicher (publication_name, publication_address, est_year) copies (book_id, branch_name, no_of-copies) [database query লিখতে আসছিল]** *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 857 (ET: N/A)]*
+### 50. DB schema: book (book_id, book_title, book_type, publication_name) author (book_name, author_name) publicher (publication_name, publication_address, est_year) copies (book_id, branch_name, no_of-copies) [database query লিখতে আসছিল] *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 857 (ET: N/A)]*
 
 Answer: The specific query was not printed, so the standard queries on this library schema are given.
 
@@ -3674,7 +3674,7 @@ Answer: The specific query was not printed, so the standard queries on this libr
     ```
     - Design note: storing `publication_name` as the foreign key in `book` works but is fragile — a surrogate `publisher_id` would be better, since a publisher's name can change. <!-- verify -->
 
-51. **(c) In a SQL query, while performing string matching when do we use operator and when we use LIKE operator? Give examples.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 803 (ET: N/A)]*
+### 51. (c) In a SQL query, while performing string matching when do we use operator and when we use LIKE operator? Give examples. *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 803 (ET: N/A)]*
 
 Answer:
 
@@ -3739,7 +3739,7 @@ Answer:
     - To search for a literal `%` or `_`, escape it: `WHERE code LIKE '50\%%' ESCAPE '\'`.
     - Case sensitivity depends on the column's collation, not on the operator. MySQL's default collation is case-insensitive for both `=` and `LIKE`; PostgreSQL is case-sensitive and offers `ILIKE` for a case-insensitive match.
 
-52. **Write SQL command from the following tables. Employee (ename, street, city) Works (ename, cname, salary, joindate) Company (cname, city) Manages (ename, mname) (a) Find name, street, city who work for First Corporation Bank and earn more than 30000 (b) Find name of all employees, who live in the same city and company for which they work. (c) Give all employees of First Century Bank 10 percent salary raise (d) Find the company with payroll less than 100000.** *[6 Banks & Financial Institutions Assistant Programmer 2021 compact it 835-836 (ET: N/A)]*
+### 52. Write SQL command from the following tables. Employee (ename, street, city) Works (ename, cname, salary, joindate) Company (cname, city) Manages (ename, mname) (a) Find name, street, city who work for First Corporation Bank and earn more than 30000 (b) Find name of all employees, who live in the same city and company for which they work. (c) Give all employees of First Century Bank 10 percent salary raise (d) Find the company with payroll less than 100000. *[6 Banks & Financial Institutions Assistant Programmer 2021 compact it 835-836 (ET: N/A)]*
 
 Answer:
 
@@ -3816,7 +3816,7 @@ Answer:
     WHERE  w1.salary > w2.salary;
     ```
 
-53. **(i) SQL Query for finding Dept names for departments Find out the employees whose salaries are greater than the salaries of their managers.** *[NESCO Assistant Manager (ICT) 2021 compact it 907 (ET: BUET)]*
+### 53. (i) SQL Query for finding Dept names for departments Find out the employees whose salaries are greater than the salaries of their managers. *[NESCO Assistant Manager (ICT) 2021 compact it 907 (ET: BUET)]*
 
 Answer: Employees and their managers are both rows of the same table, linked by `manager_id`, so a `self join` is required.
 
@@ -3893,7 +3893,7 @@ Answer: Employees and their managers are both rows of the same table, linked by 
     WHERE  e.emp_id NOT IN (SELECT manager_id FROM Employee WHERE manager_id IS NOT NULL);
     ```
 
-54. **Two SQL query from given table (date and join related).** *[Sonali Bank Ltd. Officer IT 2021 compact it 910 (ET: N/A)]*
+### 54. Two SQL query from given table (date and join related). *[Sonali Bank Ltd. Officer IT 2021 compact it 910 (ET: N/A)]*
 
 Answer: The tables were not printed, so the two categories the question names — `date-related` and `join-related` queries — are covered with worked examples, using
     ```
@@ -3976,7 +3976,7 @@ Answer: The tables were not printed, so the two categories the question names �
     | Difference | `DATEDIFF(a,b)` | `a - b` | `DATEDIFF(day,b,a)` | `a - b` |
     | Add an interval | `DATE_ADD(d, INTERVAL 1 YEAR)` | `ADD_MONTHS(d,12)` | `DATEADD(year,1,d)` | `d + INTERVAL '1 year'` | <!-- verify -->
 
-55. **emp [e_id, e_name, dept_id, salary, DOB], dept [dept_id, city, dept_name]; প্রত্যেকটি Department এর নাম এবং ঐ Department এর employee দের গড় Salary দেখার SQL Query লিখ।** *[NESCO Junior Assistant Manager (ICT) 2021 compact it 911 (ET: BUET)]*
+### 55. emp [e_id, e_name, dept_id, salary, DOB], dept [dept_id, city, dept_name]; প্রত্যেকটি Department এর নাম এবং ঐ Department এর employee দের গড় Salary দেখার SQL Query লিখ। *[NESCO Junior Assistant Manager (ICT) 2021 compact it 911 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -4053,7 +4053,7 @@ Answer: (Answered in English, as required for IT topics.)
     HAVING   AVG(e.salary) > 45000;
     ```
 
-56. **Below tables are given, Employee (employee_id, name, salary, department) Leave (employee_id, date, reason, no_leaves) Holiday (Date, description) (i) Write mapping cardinality between 'Employee' and 'Holiday' table. (ii) Write query to show all employee's leave count. (iii) Write query to show employees who are in 'HR' department and have taken at least 5 leaves.** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 compact it 928 (ET: CTI)]*
+### 56. Below tables are given, Employee (employee_id, name, salary, department) Leave (employee_id, date, reason, no_leaves) Holiday (Date, description) (i) Write mapping cardinality between 'Employee' and 'Holiday' table. (ii) Write query to show all employee's leave count. (iii) Write query to show employees who are in 'HR' department and have taken at least 5 leaves. *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 compact it 928 (ET: CTI)]*
 
 Answer:
 
@@ -4120,7 +4120,7 @@ Answer:
     +-------------+-------+--------------+
     ```
 
-57. **Find the Query for the Instructor table a. Find the average salary of instructors in each department. b. Find the names and average salaries of all departments whose average salary is greater than 42000. c. Find names of instructors with salary greater than that of some (at least one) instructor in the CSE department.** *[NRCC Assistant Programmer 2021 compact it 930 (ET: N/A)]*
+### 57. Find the Query for the Instructor table a. Find the average salary of instructors in each department. b. Find the names and average salaries of all departments whose average salary is greater than 42000. c. Find names of instructors with salary greater than that of some (at least one) instructor in the CSE department. *[NRCC Assistant Programmer 2021 compact it 930 (ET: N/A)]*
 
 Answer:
 
@@ -4198,7 +4198,7 @@ Answer:
     | `= ANY` | Equal to at least one | `IN (...)` |
     | `<> ALL` | Not equal to any | `NOT IN (...)` |
 
-58. **Consider the following relational database schema consisting of the four relation schemas: passenger (pid, ppname, pgender, pcity) agency (aid, aname, acity) flight (fid, fdate, time, src, dest) booking (pid, aid, fid, fdate) a) Get the complete details of all flights to New Delhi b) Get the details about all flights from Chennai to New Delhi.** *[SGFL Assistant General Engineer 2021 compact it 936 (ET: BUET)]*
+### 58. Consider the following relational database schema consisting of the four relation schemas: passenger (pid, ppname, pgender, pcity) agency (aid, aname, acity) flight (fid, fdate, time, src, dest) booking (pid, aid, fid, fdate) a) Get the complete details of all flights to New Delhi b) Get the details about all flights from Chennai to New Delhi. *[SGFL Assistant General Engineer 2021 compact it 936 (ET: BUET)]*
 
 Answer:
 
@@ -4281,7 +4281,7 @@ Answer:
     ORDER BY flights DESC LIMIT 1;
     ```
 
-59. **৫. সম্পূর্ণ টেবিলের ডেটা প্রদর্শন এর জন্য কোনটি ব্যবহার করা হয়?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 941 (ET: N/A)]*
+### 59. ৫. সম্পূর্ণ টেবিলের ডেটা প্রদর্শন এর জন্য কোনটি ব্যবহার করা হয়? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 941 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) To display all the data of a complete table, the statement used is:
 
@@ -4333,7 +4333,7 @@ Answer: (Answered in English, as required for IT topics.) To display all the dat
     A practical caution
     - `SELECT *` is convenient in an exam but is discouraged in production code. It returns columns the application may not need, breaks if the table's column order changes, and prevents the database from using a covering index. Naming the required columns explicitly is the better habit.
 
-60. **Write a SQL query to find those employees who report that manager whose first name is ‘abc’. Return first name, last name, employee ID and salary.** *[PGCL Sub Assistant Engineer (CSE) 2021 compact it 947 (ET: BUET)]*
+### 60. Write a SQL query to find those employees who report that manager whose first name is ‘abc’. Return first name, last name, employee ID and salary. *[PGCL Sub Assistant Engineer (CSE) 2021 compact it 947 (ET: BUET)]*
 
 Answer: The employee and the manager are both rows of the same table, so a `self join` is required.
 
@@ -4400,7 +4400,7 @@ Answer: The employee and the manager are both rows of the same table, so a `self
     ```
     - A `recursive CTE` walks down the hierarchy level by level, so Sumi would also appear. This is the standard technique for organisation charts and bill-of-materials queries.
 
-61. **Given a database schema and worker table with fully code: Now writes SQL Query from the following questions.** *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 975 (ET: BUET)]*
+### 61. Given a database schema and worker table with fully code: Now writes SQL Query from the following questions. *[DPDC ( Technical part) Junior Assistant Manager (ICT) 2020 compact it 975 (ET: BUET)]*
 
 Answer: The specific schema was not printed, so a `Worker` table in the standard form used by this question is assumed, together with the queries usually set on it.
 
@@ -4507,7 +4507,7 @@ Answer: The specific schema was not printed, so a `Worker` table in the standard
     ```
     - The rule that answers most of these: SQL evaluates `FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY -> LIMIT`. <!-- verify -->
 
-62. **(b) SQL Query: commission greater than 10%** *[National University Assistant Programmer 2020 compact it 976 (ET: DU)]*
+### 62. (b) SQL Query: commission greater than 10% *[National University Assistant Programmer 2020 compact it 976 (ET: DU)]*
 
 Answer: "Commission greater than 10 percent" depends on how the commission is stored, and both forms appear in real schemas.
 
@@ -4582,7 +4582,7 @@ Answer: "Commission greater than 10 percent" depends on how the commission is st
     GROUP BY department_id;
     ```
 
-63. **(c) Remove duplicate data from table** *[National University Assistant Programmer 2020 compact it 976 (ET: DU)]*
+### 63. (c) Remove duplicate data from table *[National University Assistant Programmer 2020 compact it 976 (ET: DU)]*
 
 Answer: Duplicates are removed by keeping one row of each group — usually the one with the lowest primary key — and deleting the rest.
 
@@ -4656,7 +4656,7 @@ Answer: Duplicates are removed by keeping one row of each group — usually the 
     - A `UNIQUE` constraint makes duplicates impossible, which is far better than cleaning them up repeatedly. Deletion is a cure; the constraint is the prevention.
     - Run any of the deletes inside a transaction, so it can be rolled back if the result is not what was expected.
 
-64. **What is the full meaning of SQL? List of the aggregate function. Write SQL Query of a table and its output.** *[Combined 4 Banks Assistant Programmer 2020 compact it 1002-1003 (ET: DU)]*
+### 64. What is the full meaning of SQL? List of the aggregate function. Write SQL Query of a table and its output. *[Combined 4 Banks Assistant Programmer 2020 compact it 1002-1003 (ET: DU)]*
 
 Answer:
 
@@ -4729,7 +4729,7 @@ Answer:
     ```
     - Without `GROUP BY`, the whole table is treated as a single group and exactly one row is returned.
 
-65. **Query to find out even number from given table.** *[RAKUB Assistant Database Administrator 2020 compact it 1014 (ET: E-Zone)]*
+### 65. Query to find out even number from given table. *[RAKUB Assistant Database Administrator 2020 compact it 1014 (ET: E-Zone)]*
 
 Answer: A number is even when it leaves no remainder on division by 2, so the `modulo` operator is used.
 
@@ -4815,7 +4815,7 @@ Answer: A number is even when it leaves no remainder on division by 2, so the `m
     ```
     - Performance note: `WHERE num % 2 = 0` applies a function to the column, so an index on `num` cannot be used and the whole table is scanned. For a large table where this query is frequent, a computed column or a filtered index would be the remedy.
 
-66. **How to copy from Parent table to Child Table with 1 column dividing into 3 different columns?** *[RAKUB Assistant Database Administrator 2020 compact it 1014-1015 (ET: E-Zone)]*
+### 66. How to copy from Parent table to Child Table with 1 column dividing into 3 different columns? *[RAKUB Assistant Database Administrator 2020 compact it 1014-1015 (ET: E-Zone)]*
 
 Answer: The requirement is to copy rows from a parent table into a child table while `splitting one column into three`. The tool for this is `INSERT ... SELECT` with string functions.
 
@@ -4902,7 +4902,7 @@ Answer: The requirement is to copy rows from a parent table into a child table w
     ```
     - Design note: storing three separate values in one column violates `first normal form`. Splitting them, as this question does, is exactly the normalisation step that fixes it.
 
-67. **Design and Queries from HR schema. (i) Display details of jobs where the minimum salary is greater than 10000. (ii) Display the first name and join date of the employees who joined between 2002 and 2005. (iii) Display first name and join date of the employees who is either IT Programmer or Sales Man. (iv) Display first name, salary, commission pct, and hire date for employees with salary less than 10000. (v) Display job Title, the difference between minimum and maximum salaries for jobs with max salary in the range 10000 to 20000. (vi) Display first name, salary, and round the salary to thousands. (vii) Display employees where the first name or last name starts with S. (viii) Display details of the employees where commission percentage is null and salary in the range 5000 to 10000 and department is 30. (ix) Display first name and date of first salary of the employees. (x) Display first name and last name after converting the first letter of each name to upper case and the rest to lower case.** *[RAKUB Assistant Database Administrator 2020 compact it 1016-1017 (ET: E-Zone)]*
+### 67. Design and Queries from HR schema. (i) Display details of jobs where the minimum salary is greater than 10000. (ii) Display the first name and join date of the employees who joined between 2002 and 2005. (iii) Display first name and join date of the employees who is either IT Programmer or Sales Man. (iv) Display first name, salary, commission pct, and hire date for employees with salary less than 10000. (v) Display job Title, the difference between minimum and maximum salaries for jobs with max salary in the range 10000 to 20000. (vi) Display first name, salary, and round the salary to thousands. (vii) Display employees where the first name or last name starts with S. (viii) Display details of the employees where commission percentage is null and salary in the range 5000 to 10000 and department is 30. (ix) Display first name and date of first salary of the employees. (x) Display first name and last name after converting the first letter of each name to upper case and the rest to lower case. *[RAKUB Assistant Database Administrator 2020 compact it 1016-1017 (ET: E-Zone)]*
 
 Answer: The Oracle `HR` schema is assumed: `employees(employee_id, first_name, last_name, salary, commission_pct, hire_date, job_id, department_id)` and `jobs(job_id, job_title, min_salary, max_salary)`.
 
@@ -4986,7 +4986,7 @@ Answer: The Oracle `HR` schema is assumed: `employees(employee_id, first_name, l
     FROM   employees;
     ```
 
-68. **Query for retrieving UNCOMMON Name from Name column of two given tables.** *[RAKUB Assistant Database Administrator 2020 compact it 1017 (ET: E-Zone)]*
+### 68. Query for retrieving UNCOMMON Name from Name column of two given tables. *[RAKUB Assistant Database Administrator 2020 compact it 1017 (ET: E-Zone)]*
 
 Answer: "Uncommon" names are those appearing in one table but not the other — the `symmetric difference` of the two sets.
 
@@ -5083,7 +5083,7 @@ Answer: "Uncommon" names are those appearing in one table but not the other — 
     SELECT a.Name FROM TableA a JOIN TableB b ON a.Name = b.Name;
     ```
 
-69. **Employee টেবিল থেকে যেসকল Employee এর Salary 25000 থেকে 50000 এর মধ্যে এবং Designation হচ্ছে officer এবং City হচ্ছে Dhaka তাদের দেখার জন্য SQL টেবিল দেখান।** *[NWPGCL Assistant Manager(ICT) 2020 compact it 1042 (ET: DPI)]*
+### 69. Employee টেবিল থেকে যেসকল Employee এর Salary 25000 থেকে 50000 এর মধ্যে এবং Designation হচ্ছে officer এবং City হচ্ছে Dhaka তাদের দেখার জন্য SQL টেবিল দেখান। *[NWPGCL Assistant Manager(ICT) 2020 compact it 1042 (ET: DPI)]*
 
 Answer: (Answered in English, as required for IT topics.) Three conditions must all hold, so they are combined with `AND`.
 
@@ -5147,7 +5147,7 @@ Answer: (Answered in English, as required for IT topics.) Three conditions must 
       AND  City = 'Dhaka';
     ```
 
-70. **Design a database of student with the gpa of a university. Find the top 10% gpa holder from the different department of the university.** *[Combined 5 Banks Assistant Maintenance Engineer 2019 compact it 1055 (ET: AUST)]*
+### 70. Design a database of student with the gpa of a university. Find the top 10% gpa holder from the different department of the university. *[Combined 5 Banks Assistant Maintenance Engineer 2019 compact it 1055 (ET: AUST)]*
 
 Answer:
 
@@ -5223,7 +5223,7 @@ Answer:
     - `LIMIT 10` is `not` the same as "top 10 percent" — the number of students differs from department to department, so a percentage must be computed per department.
     - Ties matter: `PERCENT_RANK()` gives tied GPAs the same value, so a tie at the boundary correctly includes all of them. `ROW_NUMBER()` would arbitrarily cut between equal students.
 
-71. **(খ) SQL ব্যবহার করে Student নামে একটি টেবিল তৈরি করুন। টেবিলে Std-id, Std-name, Std-address এবং GPA নামে চারটি field থাকবে। Student টেবিল হতে যে সকল ছাত্রের ফলাফল GPA-5 তাদের সকল রেকর্ড দেখানোর জন্য SQL Query লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1097 (ET: N/A)]*
+### 71. (খ) SQL ব্যবহার করে Student নামে একটি টেবিল তৈরি করুন। টেবিলে Std-id, Std-name, Std-address এবং GPA নামে চারটি field থাকবে। Student টেবিল হতে যে সকল ছাত্রের ফলাফল GPA-5 তাদের সকল রেকর্ড দেখানোর জন্য SQL Query লিখুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1097 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -5291,7 +5291,7 @@ Answer: (Answered in English, as required for IT topics.)
     A note on comparing decimals
     - `WHERE GPA = 5.00` is safe here because the column is `DECIMAL`, which stores the value exactly. Had the column been `FLOAT`, an exact equality test could fail because 5.00 might be stored as 4.999999. This is the practical reason for choosing DECIMAL for grades and money.
 
-72. **There is a student table: Student (s_id, name, gender, age, phone, department, cgpa) find a query to get each department maximum CGPA of student. Which student gets highest cgpa in maximum of each department?** *[DESCO Assistant Engineer (CSE) 2019 compact it 1118 (ET: BUET)]*
+### 72. There is a student table: Student (s_id, name, gender, age, phone, department, cgpa) find a query to get each department maximum CGPA of student. Which student gets highest cgpa in maximum of each department? *[DESCO Assistant Engineer (CSE) 2019 compact it 1118 (ET: BUET)]*
 
 Answer:
 
@@ -5370,7 +5370,7 @@ Answer:
     ```
     - Strict SQL rejects this. MySQL in its default mode may accept it and return an `arbitrary` name that need not belong to the top student — which is worse than an error, because the answer looks plausible but is wrong.
 
-73. **Given two tables are employee (id, name, salary, dept_id) and department (dept_id, dept_name), write SQL to find MAX salary and average salay of specific department.** *[DESCO Sub-Assistant Engineer (CSE) 2019 compact it 1121 (ET: BUET)]*
+### 73. Given two tables are employee (id, name, salary, dept_id) and department (dept_id, dept_name), write SQL to find MAX salary and average salay of specific department. *[DESCO Sub-Assistant Engineer (CSE) 2019 compact it 1121 (ET: BUET)]*
 
 Answer:
 
@@ -5453,7 +5453,7 @@ Answer:
     ```
     - Note that `AVG` ignores NULL salaries, so the divisor is the count of non-null values rather than the number of employees.
 
-74. **একটি Branch Employee Table; Employee (ID, name, salary); এখন নতুন sub branch তৈরি করার যুক্তিক command লিখুন যার branch name একই হবে এবং Employee এর min ও avg salary বের করুন।** *[NPCBL Junior Technical Engineer 2019 compact it 1148 (ET: BUET)]*
+### 74. একটি Branch Employee Table; Employee (ID, name, salary); এখন নতুন sub branch তৈরি করার যুক্তিক command লিখুন যার branch name একই হবে এবং Employee এর min ও avg salary বের করুন। *[NPCBL Junior Technical Engineer 2019 compact it 1148 (ET: BUET)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -5539,7 +5539,7 @@ Answer: (Answered in English, as required for IT topics.)
     SELECT * FROM Employee WHERE salary = (SELECT MIN(salary) FROM Employee);
     ```
 
-75. **Write an SQL Query for 2nd highest score for the table T.** *[WZPDCL Assistant Engineer (CSE) 2019 compact it 1152 (ET: KUET)]*
+### 75. Write an SQL Query for 2nd highest score for the table T. *[WZPDCL Assistant Engineer (CSE) 2019 compact it 1152 (ET: KUET)]*
 
 Answer: The second highest value is the maximum of everything below the maximum.
 
@@ -5606,7 +5606,7 @@ Answer: The second highest value is the maximum of everything below the maximum.
     | DENSE_RANK | Yes | Modern systems only | `Best` — change one number |
     | Correlated COUNT | Yes | Everywhere | Change the count |
 
-76. **Write the SQL from employee table where average salary of all employee is greater than the salary of each department. Employee (emp_Id, emp_name, salary, city, dept_name).** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 compact it 1161 (ET: BUET)]*
+### 76. Write the SQL from employee table where average salary of all employee is greater than the salary of each department. Employee (emp_Id, emp_name, salary, city, dept_name). *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 compact it 1161 (ET: BUET)]*
 
 Answer: The wording is ambiguous, so both readings are given. The natural database reading is: find the departments whose average salary is `below` the overall average of all employees.
 
@@ -5683,7 +5683,7 @@ Answer: The wording is ambiguous, so both readings are given. The natural databa
     The technical point being tested
     - A condition on an aggregate must go in `HAVING`, never in `WHERE`, because SQL evaluates `FROM -> WHERE -> GROUP BY -> HAVING -> SELECT`. At the time WHERE runs, the groups and their averages do not yet exist.
 
-77. **Write a query to select top 10% row from grade table.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1162 (ET: N/A)]*
+### 77. Write a query to select top 10% row from grade table. *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1162 (ET: N/A)]*
 
 Answer: "Top 10 percent" means a fraction of the row count, which varies with the size of the table, so the number cannot simply be hard-coded.
 
@@ -5758,7 +5758,7 @@ Answer: "Top 10 percent" means a fraction of the row count, which varies with th
     - Ties at the cut-off must be decided deliberately. `PERCENT_RANK` and `RANK` keep all tied rows; `ROW_NUMBER` cuts arbitrarily between equal scores.
     - Rounding matters: `CEIL` includes the partial row, `FLOOR` excludes it. `CEIL` is the usual choice so that a small table still returns at least one row.
 
-78. **Three table are given: Customer (cust_id, Name, Address, Sales_id), Order (Order_id, cust_id, Date, sales_id), Salesman (Sales_id, commission)** *[Palli Sanchay Bank Assistant Database Administrator 2018 compact it 1170 (ET: N/A)]*
+### 78. Three table are given: Customer (cust_id, Name, Address, Sales_id), Order (Order_id, cust_id, Date, sales_id), Salesman (Sales_id, commission) *[Palli Sanchay Bank Assistant Database Administrator 2018 compact it 1170 (ET: N/A)]*
    (i) Find the customer details for those salesman get commission greater than 12% commission.
    (ii) Count the salesman by their order_id and date.
 
@@ -5847,7 +5847,7 @@ Answer: "Top 10 percent" means a fraction of the row count, which varies with th
     ```
     - Design note: `sales_id` appears in both `Customer` and `Order`, which duplicates the relationship and risks the two disagreeing. A normalised design would keep it in only one place.
 
-79. **Suppose you've two table (Employee, Department) in a Database and Employee table three cell (emp_name, dept_id, salary) also Department table two cell (dept_id, dept_name), now update the salary 10% increase value from Department table. Give the appropriate example.** *[Pubali Bank Ltd. Senior Officer (SD) 2018 compact it 1175 (ET: N/A)]*
+### 79. Suppose you've two table (Employee, Department) in a Database and Employee table three cell (emp_name, dept_id, salary) also Department table two cell (dept_id, dept_name), now update the salary 10% increase value from Department table. Give the appropriate example. *[Pubali Bank Ltd. Senior Officer (SD) 2018 compact it 1175 (ET: N/A)]*
 
 Answer: The salary lives in `Employee`, but the department must be identified through `Department`, so a join is needed inside the UPDATE.
 
@@ -5940,7 +5940,7 @@ Answer: The salary lives in `Employee`, but the department must be identified th
     - The `WHERE` clause is the critical part. Omitting it would give every employee in the company the raise, and without a transaction there would be no way back.
     - `salary * 1.10` is preferred to `salary + salary * 0.10` — shorter and less error-prone, though both are correct.
 
-80. **What is the SQL query for showing only the duplicate lists in student (id, name, gpa) table?** *[Agrani Bank Ltd. Officer (ICT) 2017 compact it 1223 (ET: N/A)]*
+### 80. What is the SQL query for showing only the duplicate lists in student (id, name, gpa) table? *[Agrani Bank Ltd. Officer (ICT) 2017 compact it 1223 (ET: N/A)]*
 
 Answer: Duplicate rows are found by grouping on the columns that define a duplicate and keeping only the groups with a count above one.
 
@@ -6030,7 +6030,7 @@ Answer: Duplicate rows are found by grouping on the columns that define a duplic
     ALTER TABLE student ADD CONSTRAINT uq_student UNIQUE (name, gpa);
     ```
 
-81. **Given a database table with some column** *[BTCL Assistant Manager (Technical) 2017 compact it 1256 (ET: N/A)]*
+### 81. Given a database table with some column *[BTCL Assistant Manager (Technical) 2017 compact it 1256 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
    a. find out the min salary from table
    b. find out a matched string
 
@@ -6093,7 +6093,7 @@ Answer: Duplicate rows are found by grouping on the columns that define a duplic
     - Case sensitivity depends on the column's collation, not on the operator. MySQL's default collation is case-insensitive; PostgreSQL is case-sensitive and provides `ILIKE`.
     - To search for a literal `%` or `_`, escape it: `WHERE code LIKE '50\%%' ESCAPE '\'`.
 
-82. **Probably a SQL query** *[BTCL Assistant Manager (Technical) 2017 compact it 1256 (ET: N/A)]*
+### 82. Probably a SQL query *[BTCL Assistant Manager (Technical) 2017 compact it 1256 (ET: N/A)], [BTCL Assistant Engineer (CSE) 10.01.2017]*
    (a) Show the branch name with the minimum balance
    (b) Select all dept_name, roll from Student
 
@@ -6172,7 +6172,304 @@ Answer: Duplicate rows are found by grouping on the columns that define a duplic
     ```
     - Note that `DISTINCT` applies to the whole selected row, not to a single column: `SELECT DISTINCT dept_name, roll` removes duplicate `pairs`, which for a unique roll number removes nothing at all.
 
-83. **Write a SQL query to get second highest salary from Employee table.** *[BCC Assistant Programmer 2017 compact it 1257 (ET: N/A)]*
+### 83. Salesperson (ID, Name, Age, Salary), Customer (ID, Name, City, Industry, Type), Orders (Number, order_date, cust_id, salesperson_id, Amount). Given table above find the following: *[BTCL Assistant Engineer (CSE) 10.01.2017]*
+   a) The names of all salespeople that have an order with Samsonic.
+   b) The names of all salespeople that do not have any order with Samsonic.
+   c) The name of all salespeople that have 2 or more orders.
+
+    Answer: All three parts work on the same three tables. `Orders` is the bridge: it holds `cust_id` (which customer) and `salesperson_id` (which salesperson), so every question becomes "join through Orders, then filter".
+
+    The three tables
+    ```
+    Salesperson (ID, Name, Age, Salary)
+    Customer    (ID, Name, City, Industry, Type)
+    Orders      (Number, order_date, cust_id, salesperson_id, Amount)
+
+              Salesperson.ID  <---  Orders.salesperson_id
+              Customer.ID     <---  Orders.cust_id
+    ```
+
+    (a) Salespeople who HAVE an order with Samsonic
+    ```sql
+    SELECT DISTINCT s.Name
+    FROM   Salesperson s
+           JOIN Orders   o ON o.salesperson_id = s.ID
+           JOIN Customer c ON c.ID = o.cust_id
+    WHERE  c.Name = 'Samsonic';
+    ```
+    - Line by line: start from `Salesperson`, attach each of that person's orders, attach the customer each order belongs to, then keep only the rows whose customer is Samsonic.
+    - `DISTINCT` is needed because a salesperson who sold to Samsonic three times would otherwise appear three times.
+
+    Same thing written with a subquery
+    ```sql
+    SELECT Name
+    FROM   Salesperson
+    WHERE  ID IN (SELECT o.salesperson_id
+                  FROM   Orders o
+                         JOIN Customer c ON c.ID = o.cust_id
+                  WHERE  c.Name = 'Samsonic');
+    ```
+
+    (b) Salespeople who have NO order with Samsonic
+    ```sql
+    SELECT Name
+    FROM   Salesperson
+    WHERE  ID NOT IN (SELECT o.salesperson_id
+                      FROM   Orders o
+                             JOIN Customer c ON c.ID = o.cust_id
+                      WHERE  c.Name = 'Samsonic'
+                        AND  o.salesperson_id IS NOT NULL);
+    ```
+    - This is simply the complement of (a): build the list of IDs that **did** sell to Samsonic, then keep everyone who is not in that list.
+    - The `IS NOT NULL` guard matters. If the subquery returns even one `NULL`, `NOT IN` returns unknown for every row and the whole query comes back **empty**. This is the single most common mistake in this question.
+
+    Safer version using NOT EXISTS
+    ```sql
+    SELECT s.Name
+    FROM   Salesperson s
+    WHERE  NOT EXISTS (SELECT 1
+                       FROM   Orders o
+                              JOIN Customer c ON c.ID = o.cust_id
+                       WHERE  o.salesperson_id = s.ID
+                         AND  c.Name = 'Samsonic');
+    ```
+    - `NOT EXISTS` handles `NULL` correctly on its own, so it needs no extra guard. It also includes salespeople who have no orders at all, which `(b)` wants.
+
+    (c) Salespeople with 2 or more orders
+    ```sql
+    SELECT   s.Name, COUNT(*) AS order_count
+    FROM     Salesperson s
+             JOIN Orders o ON o.salesperson_id = s.ID
+    GROUP BY s.ID, s.Name
+    HAVING   COUNT(*) >= 2;
+    ```
+    - `GROUP BY` collects all the rows belonging to one salesperson into a single group; `COUNT(*)` counts the orders in that group; `HAVING` then throws away the groups with fewer than two.
+    - Group by `s.ID` as well as `s.Name`, so two different salespeople who happen to share a name are not merged.
+
+    Worked example
+    ```
+    Salesperson                      Customer
+    +----+--------+                  +----+-----------+
+    | ID | Name   |                  | ID | Name      |
+    +----+--------+                  +----+-----------+
+    |  1 | Abe    |                  | 4  | Samsonic  |
+    |  2 | Bob    |                  | 6  | Panasung  |
+    |  5 | Chris  |                  | 7  | Samantha  |
+    |  7 | Dan    |                  +----+-----------+
+    +----+--------+
+
+    Orders
+    +--------+---------+----------------+
+    | Number | cust_id | salesperson_id |
+    +--------+---------+----------------+
+    |  10    |    4    |       2        |   Bob   -> Samsonic
+    |  20    |    4    |       5        |   Chris -> Samsonic
+    |  30    |    7    |       1        |   Abe   -> Samantha
+    |  40    |    6    |       5        |   Chris -> Panasung
+    +--------+---------+----------------+
+
+    (a) -> Bob, Chris
+    (b) -> Abe, Dan          (Dan has no orders at all, so he still qualifies)
+    (c) -> Chris             (2 orders; everyone else has 1 or 0)
+    ```
+
+    Points to note
+    - `WHERE` filters individual rows; `HAVING` filters whole groups. Writing `WHERE COUNT(*) >= 2` is a syntax error.
+    - In (b), a `LEFT JOIN ... WHERE o.Number IS NULL` pattern finds salespeople with **no orders at all** — that is a different question. Use `NOT EXISTS` when you mean "no order with this particular customer".
+    - Customer names are not unique in general. If two customers were both called Samsonic, all of their orders would be included, which is usually what the question intends.
+
+### 84. What is query to display even rows from the employees table? *[BTCL Assistant Engineer (CSE) 10.01.2017]*
+
+Answer: A table has no built-in idea of "row 1, row 2, row 3", so you must first give every row a number yourself, then keep the rows whose number divides exactly by 2. The modern way is the `ROW_NUMBER()` window function.
+
+Standard answer (works in MySQL 8.0+, SQL Server, Oracle, PostgreSQL)
+```sql
+SELECT *
+FROM ( SELECT e.*,
+              ROW_NUMBER() OVER (ORDER BY emp_id) AS rn
+       FROM   employees e ) t
+WHERE MOD(t.rn, 2) = 0;
+```
+- `ROW_NUMBER() OVER (ORDER BY emp_id)` hands out 1, 2, 3, 4 ... in order of `emp_id`.
+- The inner query must be wrapped in a subquery, because a window function cannot be used inside `WHERE` directly.
+- `MOD(rn, 2) = 0` keeps 2, 4, 6 ... which are the even rows. In SQL Server write `t.rn % 2 = 0` instead, because SQL Server has no `MOD` function.
+- For odd rows just change it to `= 1`.
+
+If the table already has a numeric ID column
+```sql
+SELECT *
+FROM   employees
+WHERE  MOD(emp_id, 2) = 0;
+```
+- This is much simpler, but it means "rows whose **ID** is even", not "rows in even **positions**". They are only the same thing when the IDs are 1, 2, 3 ... with no gaps.
+
+Oracle, older style
+```sql
+SELECT *
+FROM ( SELECT ROWNUM AS rn, e.* FROM employees e ) t
+WHERE MOD(t.rn, 2) = 0;
+```
+- `ROWNUM` is assigned while rows are being fetched, so `WHERE MOD(ROWNUM,2)=0` written directly is always empty — it must be wrapped in a subquery first.
+
+MySQL 5.x, using a user variable
+```sql
+SELECT *
+FROM ( SELECT @rn := @rn + 1 AS rn, e.*
+       FROM   employees e, (SELECT @rn := 0) init
+       ORDER  BY e.emp_id ) t
+WHERE MOD(t.rn, 2) = 0;
+```
+
+Worked example
+```
+employees                 after ROW_NUMBER()        even rows kept
++--------+--------+       +----+--------+--------+  +--------+--------+
+| emp_id | name   |       | rn | emp_id | name   |  | emp_id | name   |
++--------+--------+       +----+--------+--------+  +--------+--------+
+|  101   | Rahim  |       |  1 |  101   | Rahim  |  |  102   | Karim  |
+|  102   | Karim  |  -->  |  2 |  102   | Karim  |->|  107   | Nadia  |
+|  105   | Jamal  |       |  3 |  105   | Jamal  |  +--------+--------+
+|  107   | Nadia  |       |  4 |  107   | Nadia  |
++--------+--------+       +----+--------+--------+
+```
+
+Points to note
+- Always put an `ORDER BY` inside `ROW_NUMBER()`. Without it the database may return rows in any order, so "even rows" would change from run to run.
+- Note the difference the example shows: row 4 is `emp_id = 107`, which is an **odd** ID sitting in an **even** position. Read the question carefully to see which one is wanted.
+- Window functions need MySQL 8.0 or later. On an older MySQL use the user-variable version above.
+
+### 85. How to get distinct records from the employees table without using distinct keyword. *[BTCL Assistant Engineer (CSE) 10.01.2017]*
+
+Answer: `GROUP BY` on every selected column is the simplest replacement for `DISTINCT`. `UNION`, `ROW_NUMBER()` and a correlated subquery do the same job in other ways.
+
+Method 1 — GROUP BY (the expected answer)
+```sql
+SELECT   emp_name, dept_id, salary
+FROM     employees
+GROUP BY emp_name, dept_id, salary;
+```
+- `GROUP BY` collapses all rows that share the same values into one group, and the query returns one row per group. That is exactly what `DISTINCT` does.
+- Every column in the `SELECT` list must also appear in the `GROUP BY` list, otherwise the result is wrong (or rejected, depending on the database).
+
+Method 2 — UNION with itself
+```sql
+SELECT emp_name, dept_id, salary FROM employees
+UNION
+SELECT emp_name, dept_id, salary FROM employees;
+```
+- `UNION` (unlike `UNION ALL`) removes duplicates automatically while combining the two result sets, so running the same query twice through `UNION` returns the unique rows.
+
+Method 3 — ROW_NUMBER(), keep only the first copy of each group
+```sql
+SELECT emp_name, dept_id, salary
+FROM ( SELECT e.*,
+              ROW_NUMBER() OVER (PARTITION BY emp_name, dept_id, salary
+                                 ORDER BY emp_id) AS rn
+       FROM   employees e ) t
+WHERE t.rn = 1;
+```
+- `PARTITION BY` restarts the numbering for every group of identical rows, so the first copy always gets `rn = 1` and the extra copies get 2, 3 ...
+- Keeping `rn = 1` throws the duplicates away. This version is useful because the same numbering can also be used to **delete** the duplicates, not just hide them.
+
+Method 4 — a correlated subquery with MIN
+```sql
+SELECT emp_name, dept_id, salary
+FROM   employees e1
+WHERE  e1.emp_id = (SELECT MIN(e2.emp_id)
+                    FROM   employees e2
+                    WHERE  e2.emp_name = e1.emp_name
+                      AND  e2.dept_id  = e1.dept_id
+                      AND  e2.salary   = e1.salary);
+```
+- For each group of identical rows this keeps only the one with the smallest `emp_id`.
+
+Worked example
+```
+employees                                     result (any method)
++--------+----------+---------+--------+      +----------+---------+--------+
+| emp_id | emp_name | dept_id | salary |      | emp_name | dept_id | salary |
++--------+----------+---------+--------+      +----------+---------+--------+
+|   1    | Rahim    |   10    | 30000  |  --> | Rahim    |   10    | 30000  |
+|   2    | Karim    |   20    | 40000  |      | Karim    |   20    | 40000  |
+|   3    | Rahim    |   10    | 30000  |      +----------+---------+--------+
++--------+----------+---------+--------+
+  (rows 1 and 3 are identical in name, dept and salary)
+```
+
+Points to note
+- `GROUP BY` and `DISTINCT` usually produce the same execution plan, so there is normally no speed difference — the question is testing understanding, not performance.
+- `DISTINCT` applies to the **whole row** of selected columns, never to one column. `SELECT DISTINCT a, b` does not mean "distinct a"; writing it as `GROUP BY a, b` makes that obvious.
+- `NULL` values are treated as equal to each other by both `DISTINCT` and `GROUP BY`, so duplicate `NULL`s also collapse into one row.
+
+### 86. Write an SQL query to print the name of employees having the highest salary in each department. *[BTCL Assistant Engineer (CSE) 10.01.2017]*
+
+Answer: Find the maximum salary of every department first, then keep the employees whose department **and** salary both match that maximum.
+
+Method 1 — correlated subquery (the classic answer)
+```sql
+SELECT e.dept_id, e.emp_name, e.salary
+FROM   employees e
+WHERE  e.salary = (SELECT MAX(e2.salary)
+                   FROM   employees e2
+                   WHERE  e2.dept_id = e.dept_id);
+```
+- For every row the inner query asks "what is the top salary in **this person's** department?", and the outer query keeps the row only if the person earns exactly that.
+- Because it uses `=` and not `LIMIT 1`, it correctly returns **all** employees when two people tie at the top of a department.
+
+Method 2 — join against a grouped subquery
+```sql
+SELECT e.dept_id, e.emp_name, e.salary
+FROM   employees e
+       JOIN ( SELECT   dept_id, MAX(salary) AS max_sal
+              FROM     employees
+              GROUP BY dept_id ) m
+         ON m.dept_id = e.dept_id
+        AND m.max_sal = e.salary;
+```
+- The subquery produces one row per department holding its top salary; the join then pulls back the names belonging to those salaries.
+- This is usually the fastest of the three on a large table, because the maximums are computed once instead of once per row.
+
+Method 3 — window function (MySQL 8.0+, SQL Server, Oracle, PostgreSQL)
+```sql
+SELECT dept_id, emp_name, salary
+FROM ( SELECT e.*,
+              RANK() OVER (PARTITION BY dept_id ORDER BY salary DESC) AS rnk
+       FROM   employees e ) t
+WHERE t.rnk = 1;
+```
+- `PARTITION BY dept_id` ranks people separately inside each department, and `ORDER BY salary DESC` puts the highest earner at rank 1.
+- Use `RANK()` or `DENSE_RANK()`, **not** `ROW_NUMBER()`. `ROW_NUMBER()` would pick only one person when two tie for the top.
+
+With the department name instead of the ID
+```sql
+SELECT d.dept_name, e.emp_name, e.salary
+FROM   employees e
+       JOIN departments d ON d.dept_id = e.dept_id
+WHERE  e.salary = (SELECT MAX(e2.salary)
+                   FROM   employees e2
+                   WHERE  e2.dept_id = e.dept_id);
+```
+
+Worked example
+```
+employees                                    result
++--------+----------+---------+--------+     +---------+----------+--------+
+| emp_id | emp_name | dept_id | salary |     | dept_id | emp_name | salary |
++--------+----------+---------+--------+     +---------+----------+--------+
+|   1    | Rahim    |   10    | 30000  |     |   10    | Jamal    | 55000  |
+|   2    | Karim    |   10    | 45000  | --> |   20    | Nadia    | 60000  |
+|   3    | Jamal    |   10    | 55000  |     |   20    | Sumi     | 60000  |
+|   4    | Nadia    |   20    | 60000  |     +---------+----------+--------+
+|   5    | Sumi     |   20    | 60000  |
++--------+----------+---------+--------+     (Nadia and Sumi tie, so BOTH appear)
+```
+
+Points to note
+- A very common wrong answer is `SELECT emp_name, dept_id, MAX(salary) FROM employees GROUP BY dept_id;`. MySQL in loose mode will run it, but the name it prints is picked at random and need not belong to the top earner at all. Never mix a bare column with an aggregate like that.
+- Decide before you write whether ties should all be shown. `=` and `RANK()` show them all; `ROW_NUMBER()` and `LIMIT 1` show only one.
+- A department with no employees never appears in any of these queries. If it must appear, start from the `departments` table and use a `LEFT JOIN`.
+
+### 87. Write a SQL query to get second highest salary from Employee table. *[BCC Assistant Programmer 2017 compact it 1257 (ET: N/A)]*
 
 Answer: The second highest salary is the maximum of everything strictly below the maximum.
 
@@ -6239,7 +6536,7 @@ Answer: The second highest salary is the maximum of everything strictly below th
     | `DENSE_RANK` | Yes | Modern systems | `Best` |
     | Correlated COUNT | Yes | Everywhere | Change the count |
 
-84. **Which modifier should be used to remove duplicate rows in SQL query?** *[DESCO Assistant Engineer (CSE) 2016 compact it 1266 (ET: N/A)]*
+### 88. Which modifier should be used to remove duplicate rows in SQL query? *[DESCO Assistant Engineer (CSE) 2016 compact it 1266 (ET: N/A)]*
 
 Answer: The modifier used to remove duplicate rows is `DISTINCT`.
 
@@ -6299,7 +6596,7 @@ Answer: The modifier used to remove duplicate rows is `DISTINCT`.
     - It has a performance cost, because the database must sort or hash the result to detect duplicates. If duplicates arise from a badly written join, fixing the join is better than masking the problem with DISTINCT.
     - `GROUP BY department` produces the same rows as `SELECT DISTINCT department`, but GROUP BY is intended for aggregation and DISTINCT for de-duplication.
 
-85. **Given a table Sales (sales_id, salesman, region, sales_amount, sales_date), Write an SQL query to: Display sales_id, region, and MAX(sales_amount), Where the average sales_amount > 50000 and each region has at least 5 sales.** *[Senior Officer (IT) 17.10.2015 bitbox it book 226]*
+### 89. Given a table Sales (sales_id, salesman, region, sales_amount, sales_date), Write an SQL query to: Display sales_id, region, and MAX(sales_amount), Where the average sales_amount > 50000 and each region has at least 5 sales. *[Senior Officer (IT) 17.10.2015 bitbox it book 226]*
 
    Answer: The question asks for two different conditions, and they go in **different clauses** — one before grouping and one after.
 
@@ -6360,9 +6657,9 @@ Answer: The modifier used to remove duplicate rows is `DISTINCT`.
    Points to note
    - Put a condition in `WHERE` whenever it is about a **single row**, and in `HAVING` only when it is about an **aggregate of the group**. Filtering early in `WHERE` is faster, because fewer rows reach the grouping stage.
 
-### SQL Output Analysis & Query Tracing (8)
+## SQL Output Analysis & Query Tracing (8)
 
-1. **Given the following two tables (Students and Marks) in a database, write down the output of the given SQL queries and write down the SQL queries for the outputs:** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1344 (ET: N/A)]*
+### 1. Given the following two tables (Students and Marks) in a database, write down the output of the given SQL queries and write down the SQL queries for the outputs: *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1344 (ET: N/A)]*
 
 | Students |  |
 |---|---|
@@ -6505,7 +6802,7 @@ Answer: The modifier used to remove duplicate rows is `DISTINCT`.
     ```
     - `DISTINCT` is necessary, since each subject appears three times in the Marks table.
 
-2. **How many row will return when we do i) Inner Join ii) Left Outer Join iii) Right Outer join and v) Full Outer join.** *[BPDB Assistant Engineer (CSE) 10.05.2024 compact it 392 (ET: BUET)]*
+### 2. How many row will return when we do i) Inner Join ii) Left Outer Join iii) Right Outer join and v) Full Outer join. *[BPDB Assistant Engineer (CSE) 10.05.2024 compact it 392 (ET: BUET)]*
 
 Answer: The number of rows each join returns depends entirely on how many rows match. Using the two tables from the accompanying question:
 
@@ -6563,7 +6860,7 @@ Answer: The number of rows each join returns depends entirely on how many rows m
     ```
     - Note for MySQL: `FULL OUTER JOIN` is not supported; the standard workaround is `LEFT JOIN ... UNION ... RIGHT JOIN`.
 
-3. **Analyze the output of the following SQL :** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 543 (ET: MIST)]*
+### 3. Analyze the output of the following SQL : *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 543 (ET: MIST)]*
 ```sql
 SELECT department_name, AVG(salary) AS average_salary
 FROM employees e
@@ -6657,7 +6954,7 @@ ORDER BY average_salary DESC;
     ORDER  BY average_salary DESC;
     ```
 
-4. **Analize the following code:**
+### 4. Analize the following code:
 ```sql
 SELECT department_name, AVG(salary) as average_salary
 FROM employees
@@ -6727,7 +7024,7 @@ ORDER BY average_salary desc
     ```
     - Summary: the query has one fatal syntax error (the missing alias) and one conceptual trap (WHERE filtering rows before the average is computed).
 
-5. **This returns the names of the staff where timestampdiff is greater than 25 so it returns total 3 rows.** *[Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 compact it 763 (ET: N/A)]*
+### 5. This returns the names of the staff where timestampdiff is greater than 25 so it returns total 3 rows. *[Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022 compact it 763 (ET: N/A)]*
 
 Answer: The statement describes the `result` of a query rather than asking for one, so the query it refers to is reconstructed and explained.
 
@@ -6792,7 +7089,7 @@ Answer: The statement describes the `result` of a query rather than asking for o
     A subtlety with TIMESTAMPDIFF(YEAR, ...)
     - It counts `complete` years. Someone who joined on 1 January 2000 reaches 25 years only on 1 January 2025, not at any point during 2024. `DATEDIFF(YEAR, ...)` in SQL Server behaves differently — it counts year boundaries crossed — so the two are not interchangeable.
 
-6. **What will be the output after running all the following queries?** *[BCC Assistant Programmer 12.02.2021 compact it 813 (ET: BUET)]*
+### 6. What will be the output after running all the following queries? *[BCC Assistant Programmer 12.02.2021 compact it 813 (ET: BUET)]*
 ```sql
 CREATE Table t(
 val INT
@@ -6871,7 +7168,7 @@ From t;
     SELECT AVG(val)            FROM t;   -- 3.0 (21 / 7, not 21 / 9)
     ```
 
-7. **Database table by name Loan Records is given below: What is the output of the following SQL query?** *[BAUST Assistant Programmer 2021 compact it 919-920 (ET: N/A)]*
+### 7. Database table by name Loan Records is given below: What is the output of the following SQL query? *[BAUST Assistant Programmer 2021 compact it 919-920 (ET: N/A)]*
 ```sql
 SELECT count (*) FROM (
 (SELECT Borrower, Bank_Manager, FROM Loan_Records) AS S NATURAL JOIN
@@ -6953,7 +7250,7 @@ SELECT count (*) FROM (
     - A decomposition is `lossless` only when the common attribute of the two fragments is a `superkey` of at least one of them. Here it is not, so the decomposition is `lossy` — rejoining produces extra, incorrect rows.
     - Note also the syntax error in the printed query: `SELECT Borrower, Bank_Manager, FROM` has a stray comma before FROM. Removing it gives the working statement.
 
-8. **What dose following query do?** *[DESCO Assistant Engineer (CSE) 2016 compact it 1267 (ET: N/A)]*
+### 8. What dose following query do? *[DESCO Assistant Engineer (CSE) 2016 compact it 1267 (ET: N/A)]*
 ```sql
 SELECT *FROM students ORDER BY ID, NAME DESC
 ```
@@ -7014,9 +7311,9 @@ SELECT *FROM students ORDER BY ID, NAME DESC
     - Sorting by column position is also legal but discouraged: `ORDER BY 1, 2 DESC` means the first and second selected columns.
     - NULL ordering differs by system: MySQL and PostgreSQL place NULLs first in ascending order by default, Oracle places them last. `NULLS FIRST` or `NULLS LAST` makes it explicit where supported.
 
-### Views, DDL & Relational Algebra Concepts (6)
+## Views, DDL & Relational Algebra Concepts (6)
 
-1. **$\Pi_{\text{s.name, s.id}}(\sigma_{\text{d.name='ECE'}}(\text{Student } s \bowtie_{\text{s.dept\_id=d.dept\_id}} \text{Department } d))$ Write the equivalent SQL query for the given relational algebra expression.** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
+### 1. $\Pi_{\text{s.name, s.id}}(\sigma_{\text{d.name='ECE'}}(\text{Student } s \bowtie_{\text{s.dept\_id=d.dept\_id}} \text{Department } d))$ Write the equivalent SQL query for the given relational algebra expression. *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
 
    Answer: Read a relational algebra expression **from the inside outwards** — the innermost operation runs first.
 
@@ -7095,7 +7392,7 @@ SELECT *FROM students ORDER BY ID, NAME DESC
    Points to note
    - The general translation rule: `σ` becomes `WHERE`, `Π` becomes the `SELECT` list, `⋈` becomes `JOIN`, and an aggregate `G` becomes `GROUP BY` — with any condition on the aggregate going into `HAVING`.
 
-2. **Write SQL Query For create, insert of a table Emp (id, name, designation, Dept_name, Salary). Write SQL Query that show department wise salary of Employee.** *[BKSP Assistant Programmer 13.07.2024 compact it 1459 (ET: N/A)]*
+### 2. Write SQL Query For create, insert of a table Emp (id, name, designation, Dept_name, Salary). Write SQL Query that show department wise salary of Employee. *[BKSP Assistant Programmer 13.07.2024 compact it 1459 (ET: N/A)]*
 
 Answer:
 
@@ -7167,7 +7464,7 @@ Answer:
     ```
     - Design note: storing `Dept_name` as text in the Emp table repeats the department name in every row, which is a normalisation problem. A properly designed schema would hold `dept_id` here and a separate `Department(dept_id, dept_name)` table.
 
-3. **What do you understand by database view? Write a simple example to create, update and drop a view.** *[Financial Reporting Council Bangladesh Assistant Programmer 10.05.2024 compact it 401 (ET: FRCB)]*
+### 3. What do you understand by database view? Write a simple example to create, update and drop a view. *[Financial Reporting Council Bangladesh Assistant Programmer 10.05.2024 compact it 401 (ET: FRCB)]*
 
    Answer: A `view` is a **virtual table created from the result of a `SELECT` query**. It does not store data itself — it displays data from the underlying base tables, and the rows are produced freshly every time the view is queried.
 
@@ -7259,7 +7556,7 @@ Answer:
    - Deleting a row through a view removes it from the **base table**, and the change then shows in the view. A view is a window onto the data, not a copy of it.
    - A `materialized view` is the exception: it physically stores its result and must be refreshed. Oracle and PostgreSQL support it; MySQL does not.
 
-4. **Consider the employee tables: Create a SQL view that shows the details of Employee information who have the salary equivalent to the maximum, minimum and average salary of employee.** *[Milk Vita Assistant Manager (CSE/MIS) 2023 compact it 473 (ET: N/A)]*
+### 4. Consider the employee tables: Create a SQL view that shows the details of Employee information who have the salary equivalent to the maximum, minimum and average salary of employee. *[Milk Vita Assistant Manager (CSE/MIS) 2023 compact it 473 (ET: N/A)]*
 
 Answer:
 
@@ -7339,7 +7636,7 @@ Answer:
     - A `view` is a stored query that behaves like a virtual table. It holds no data of its own; the underlying SELECT runs each time the view is queried.
     - Benefits: it hides complexity behind a simple name, restricts which columns and rows a user can see (a security mechanism), presents the data in a consistent form, and lets the underlying tables change without breaking applications.
 
-5. **(গ) ডাটাবেস সিস্টেমে view কী? এটি কী কী কাজে লাগে?** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 627 (ET: N/A)]*
+### 5. (গ) ডাটাবেস সিস্টেমে view কী? এটি কী কী কাজে লাগে? *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 627 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -7394,7 +7691,7 @@ Answer: (Answered in English, as required for IT topics.)
     - Performance can suffer, since the underlying query runs every time. A `materialised view` (Oracle, PostgreSQL) actually stores the result and is refreshed periodically, trading freshness for speed.
     - Views cannot be indexed directly in most systems, though SQL Server's indexed views and Oracle's materialised views are exceptions.
 
-6. **Consider the Electrical Powr company database which has the following tables: Powerplant(Powerplant_ID, location, type, capacity.unit_price) Customer(Customer_ID, name, address, DoB, monthly_demand) Customer_usage_profile(ID, month_name, Customer_ID, Powrplant_ID) The powerplant relation has attributes powerplan_ID, loation, Type{Thrmal power, hydro power, nuclear power, nuclear power, capacity, and unit_price of power generated by the powerplant. The customer relation has attributes Customer_ID, name, address, date of birth(DoB) and monthly_demand of electrical power. The customer_usesge_profile relation stores the user profile of a customer. A customer more usage hydropower during the rainy season and thermal or nuclear power during the dry season. Write the relational algebra expressions for the following queries: (i) List the customers with a yearly bill of more than taka 5,000. (ii) List the customers who uses nuclear power during December and has a monthly bill less then 500 in December.** *[BPDB Assistant Engineer (CSE) 2021 compact it 818 (ET: BUET)]*
+### 6. Consider the Electrical Powr company database which has the following tables: Powerplant(Powerplant_ID, location, type, capacity.unit_price) Customer(Customer_ID, name, address, DoB, monthly_demand) Customer_usage_profile(ID, month_name, Customer_ID, Powrplant_ID) The powerplant relation has attributes powerplan_ID, loation, Type{Thrmal power, hydro power, nuclear power, nuclear power, capacity, and unit_price of power generated by the powerplant. The customer relation has attributes Customer_ID, name, address, date of birth(DoB) and monthly_demand of electrical power. The customer_usesge_profile relation stores the user profile of a customer. A customer more usage hydropower during the rainy season and thermal or nuclear power during the dry season. Write the relational algebra expressions for the following queries: (i) List the customers with a yearly bill of more than taka 5,000. (ii) List the customers who uses nuclear power during December and has a monthly bill less then 500 in December. *[BPDB Assistant Engineer (CSE) 2021 compact it 818 (ET: BUET)]*
 
 Answer:
 
@@ -7470,9 +7767,9 @@ Answer:
 
     - The general translation rule: `σ` becomes `WHERE`, `π` becomes the `SELECT` list, `⋈` becomes `JOIN`, and `G` becomes `GROUP BY` with an aggregate. Aggregate conditions become `HAVING`, as in part (i). <!-- verify -->
 
-## Keys in DBMS (34)
+# Keys in DBMS (34)
 
-1. **Difference Between Primary Key, Foreign Key, Candidate Key.** *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
+## 1. Difference Between Primary Key, Foreign Key, Candidate Key. *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
    Answer: All three are keys, but they do different jobs. A `candidate key` is any column set that **could** identify a row, the `primary key` is the one actually **chosen** to do it, and a `foreign key` does not identify rows at all — it **links** one table to another.
 
@@ -7519,7 +7816,7 @@ Answer:
    - Every primary key is a candidate key, but not every candidate key becomes the primary key — the unchosen ones are `alternate keys`.
    - The foreign key is the only one of the three allowed to repeat. Many students take the same course, so `COURSE_NO` repeats freely.
 
-2. **(a) Define RDBMS. Explain the different key and primary key, candidate key, super key, and foreign key DBMS.** *[Cadet College (Combined) Lecturer ICT 11.05.2025 compact it 1445 (ET: N/A)]*
+## 2. (a) Define RDBMS. Explain the different key and primary key, candidate key, super key, and foreign key DBMS. *[Cadet College (Combined) Lecturer ICT 11.05.2025 compact it 1445 (ET: N/A)]*
 
    Answer: An `RDBMS` (Relational Database Management System) stores data in **tables** of rows and columns, and uses common key values to relate one table to another. Oracle, MySQL, PostgreSQL, SQL Server and SQLite are all RDBMSs. The idea comes from E. F. Codd's relational model (1970): data is kept as simple tables, and relationships are expressed by **matching values** rather than by physical pointers.
 
@@ -7557,7 +7854,7 @@ Answer:
    - The nesting is always `Super key ⊇ Candidate key ⊇ Primary key`. Draw it as three circles and the whole topic becomes easy to remember.
    - A `secondary key` is a column used for searching that is **not** unique, such as `STUD_NAME` — names repeat, so it cannot be a key on its own.
 
-3. **Difference between primary key, foreign key? What is trigger?** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 compact it 502 (ET: N/A)]*
+## 3. Difference between primary key, foreign key? What is trigger? *[WZPGCL Assistant Engineer (CSE) 27.05.2023 compact it 502 (ET: N/A)]*
 
    Answer: **Primary key vs foreign key**
 
@@ -7600,7 +7897,7 @@ Answer:
    - `OLD.col` is the value before the change, `NEW.col` the value after.
    - Uses: audit logging, enforcing complex business rules, and keeping related tables in step automatically.
 
-4. **Define primary key, super key, and Candidate key.** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 507 (ET: N/A)]*
+## 4. Define primary key, super key, and Candidate key. *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 507 (ET: N/A)]*
 
    Answer: These three keys form a hierarchy — each one is a narrower version of the one before it.
 
@@ -7644,7 +7941,7 @@ Answer:
    Points to note
    - A good primary key is short, never changes, and is never `NULL`. That is why `STUD_NO` is preferred over `PHONE` — a student may change their phone number, but their roll number stays fixed.
 
-5. **What is primary key and foreign key with example?** *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 compact it 499 (ET: N/A)]*
+## 5. What is primary key and foreign key with example? *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 compact it 499 (ET: N/A)]*
 
    Answer:
    - `Primary key` — a column (or set of columns) that uniquely identifies each row. It combines `UNIQUE` and `NOT NULL`, so it can never repeat and never be empty. Example: `emp_id` in `Employee(emp_id, name, dept_id)`.
@@ -7690,7 +7987,7 @@ Answer:
    - The primary key can never be `NULL`; a foreign key may be, meaning "not linked to any department yet".
    - A table has **exactly one** primary key but may have **several** foreign keys.
 
-6. **Explain Primary key, Candidate key, and Foreign key.** *[Teletalk Assistant Manager (IT) 2023 compact it 468 (ET: N/A)]*
+## 6. Explain Primary key, Candidate key, and Foreign key. *[Teletalk Assistant Manager (IT) 2023 compact it 468 (ET: N/A)]*
 
    Answer:
    - `Candidate key` — a **minimal** super key with no redundant attribute. A table may have several, and each one must be unique.
@@ -7735,7 +8032,7 @@ Answer:
    Points to note
    - Notice `Student_Course` needs a **composite** primary key `(STUD_NO, COURSE_NO)` — neither column alone is unique, because one student takes many courses and one course has many students.
 
-7. **(খ) Primary key এবং Super key এর মধ্যে পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 625 (ET: N/A)]*
+## 7. (খ) Primary key এবং Super key এর মধ্যে পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 625 (ET: N/A)]*
 
    Answer: মূল পার্থক্য হলো `minimality` — super key-তে অপ্রয়োজনীয় বাড়তি attribute থাকতে পারে, কিন্তু primary key সবসময় minimal এবং একটিই হয়।
 
@@ -7766,86 +8063,86 @@ Answer:
    - সম্পর্কটি মনে রাখুন: `Super key ⊇ Candidate key ⊇ Primary key`.
    - একটি table-এ super key অনেক থাকতে পারে, candidate key একাধিক থাকতে পারে, কিন্তু primary key **একটিই**।
 
-8. **Explain the primary key and composite key with respect to database.** *[BDCCL Assistant Manager (Cloud) 14.10.2022 compact it 745 (ET: N/A)]*
+## 8. Explain the primary key and composite key with respect to database. *[BDCCL Assistant Manager (Cloud) 14.10.2022 compact it 745 (ET: N/A)]*
 
-    Answer:
-    - `Primary key` — the column (or set of columns) chosen to uniquely identify every row. It combines `UNIQUE` and `NOT NULL`.
-    - `Composite key` — a key made of **two or more attributes together**. It is used when no single column is unique on its own, and it can serve as the primary key when the table has no single-column candidate.
+Answer:
+- `Primary key` — the column (or set of columns) chosen to uniquely identify every row. It combines `UNIQUE` and `NOT NULL`.
+- `Composite key` — a key made of **two or more attributes together**. It is used when no single column is unique on its own, and it can serve as the primary key when the table has no single-column candidate.
 
-    Why a composite key is needed
-    ```
-       STUDENT_COURSE(STUD_NO, COURSE_NO, COURSE_NAME)
+Why a composite key is needed
+```
+   STUDENT_COURSE(STUD_NO, COURSE_NO, COURSE_NAME)
 
-       STUD_NO | COURSE_NO | COURSE_NAME
-       --------+-----------+------------
-          1    |  CSE101   | DBMS
-          1    |  CSE102   | OS           <- STUD_NO repeats
-          2    |  CSE101   | DBMS         <- COURSE_NO repeats
-          2    |  CSE102   | OS
+   STUD_NO | COURSE_NO | COURSE_NAME
+   --------+-----------+------------
+      1    |  CSE101   | DBMS
+      1    |  CSE102   | OS           <- STUD_NO repeats
+      2    |  CSE101   | DBMS         <- COURSE_NO repeats
+      2    |  CSE102   | OS
 
-       STUD_NO   alone -> repeats, not unique
-       COURSE_NO alone -> repeats, not unique
-       (STUD_NO, COURSE_NO) together -> unique!   <- COMPOSITE KEY
-    ```
-    One student enrols in many courses, and one course holds many students. Only the **pair** identifies a single row.
+   STUD_NO   alone -> repeats, not unique
+   COURSE_NO alone -> repeats, not unique
+   (STUD_NO, COURSE_NO) together -> unique!   <- COMPOSITE KEY
+```
+One student enrols in many courses, and one course holds many students. Only the **pair** identifies a single row.
 
-    ```sql
-    CREATE TABLE Student_Course (
-        STUD_NO     INT,
-        COURSE_NO   VARCHAR(10),
-        COURSE_NAME VARCHAR(50),
-        PRIMARY KEY (STUD_NO, COURSE_NO)     -- composite primary key
-    );
-    ```
+```sql
+CREATE TABLE Student_Course (
+    STUD_NO     INT,
+    COURSE_NO   VARCHAR(10),
+    COURSE_NAME VARCHAR(50),
+    PRIMARY KEY (STUD_NO, COURSE_NO)     -- composite primary key
+);
+```
 
-    | Point | Simple primary key | Composite key |
-    |---|---|---|
-    | Columns used | One | Two or more |
-    | When used | A naturally unique column exists | No single column is unique |
-    | Typical case | `emp_id` in Employee | `(STUD_NO, COURSE_NO)` in Student_Course |
-    | Referenced by a foreign key | Easy, one column | Harder — all columns must be referenced |
+| Point | Simple primary key | Composite key |
+|---|---|---|
+| Columns used | One | Two or more |
+| When used | A naturally unique column exists | No single column is unique |
+| Typical case | `emp_id` in Employee | `(STUD_NO, COURSE_NO)` in Student_Course |
+| Referenced by a foreign key | Easy, one column | Harder — all columns must be referenced |
 
-    Points to note
-    - A composite key is still **one** primary key; it just happens to be built from several columns. A table never has two primary keys.
-    - Composite keys appear naturally in the junction table of a many-to-many relationship, which is exactly what `Student_Course` is.
-    - When a composite key becomes awkward to reference, a `surrogate key` (an auto-increment id with no business meaning) is often added instead.
+Points to note
+- A composite key is still **one** primary key; it just happens to be built from several columns. A table never has two primary keys.
+- Composite keys appear naturally in the junction table of a many-to-many relationship, which is exactly what `Student_Course` is.
+- When a composite key becomes awkward to reference, a `surrogate key` (an auto-increment id with no business meaning) is often added instead.
 
-9. **(a) Differentiate among foreign key, candidate key, and primary key.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 694 (ET: N/A)]*
+## 9. (a) Differentiate among foreign key, candidate key, and primary key. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 694 (ET: N/A)]*
 
-    Answer: The simplest way to separate these three: a `candidate key` is a **possible** identifier, the `primary key` is the **chosen** identifier, and a `foreign key` is not an identifier at all — it is a **link** to another table.
+Answer: The simplest way to separate these three: a `candidate key` is a **possible** identifier, the `primary key` is the **chosen** identifier, and a `foreign key` is not an identifier at all — it is a **link** to another table.
 
-    | Point | Candidate key | Primary key | Foreign key |
-    |---|---|---|---|
-    | Where it works | Inside its own table | Inside its own table | Across two tables |
-    | Count per table | Several possible | Exactly one | Several possible |
-    | NULL allowed | Usually not | **Never** | Yes |
-    | Duplicates | Never | Never | **Allowed** |
-    | Purpose | A potential unique identifier | The official identifier | Enforces a relationship between tables |
-    | Integrity enforced | — | Entity integrity | Referential integrity |
+| Point | Candidate key | Primary key | Foreign key |
+|---|---|---|---|
+| Where it works | Inside its own table | Inside its own table | Across two tables |
+| Count per table | Several possible | Exactly one | Several possible |
+| NULL allowed | Usually not | **Never** | Yes |
+| Duplicates | Never | Never | **Allowed** |
+| Purpose | A potential unique identifier | The official identifier | Enforces a relationship between tables |
+| Integrity enforced | — | Entity integrity | Referential integrity |
 
-    One example showing all three
-    ```
-       STUDENT(STUD_NO, SNAME, PHONE)
-          STUD_NO, PHONE both unique -> both CANDIDATE keys
-          STUD_NO chosen             -> PRIMARY key
-          PHONE left over            -> alternate key
+One example showing all three
+```
+   STUDENT(STUD_NO, SNAME, PHONE)
+      STUD_NO, PHONE both unique -> both CANDIDATE keys
+      STUD_NO chosen             -> PRIMARY key
+      PHONE left over            -> alternate key
 
-       STUDENT_COURSE(STUD_NO, COURSE_NO)
-          STUD_NO -> FOREIGN key referencing STUDENT(STUD_NO)
+   STUDENT_COURSE(STUD_NO, COURSE_NO)
+      STUD_NO -> FOREIGN key referencing STUDENT(STUD_NO)
 
-       STUDENT                       STUDENT_COURSE
-       STUD_NO | SNAME | PHONE       STUD_NO | COURSE_NO
-       --------+-------+-------      --------+----------
-          1    | Karim | 017..          1    |  CSE101
-          2    | Rahim | 018..          1    |  CSE102   <- repeats here
-                                        2    |  CSE101
-    ```
-    The same column `STUD_NO` is a primary key in `STUDENT` (never repeats) and a foreign key in `STUDENT_COURSE` (repeats freely). **The role depends on which table it sits in.**
+   STUDENT                       STUDENT_COURSE
+   STUD_NO | SNAME | PHONE       STUD_NO | COURSE_NO
+   --------+-------+-------      --------+----------
+      1    | Karim | 017..          1    |  CSE101
+      2    | Rahim | 018..          1    |  CSE102   <- repeats here
+                                    2    |  CSE101
+```
+The same column `STUD_NO` is a primary key in `STUDENT` (never repeats) and a foreign key in `STUDENT_COURSE` (repeats freely). **The role depends on which table it sits in.**
 
-    Points to note
-    - Entity integrity = the primary key is unique and not `NULL`. Referential integrity = a foreign key value must either be `NULL` or match an existing primary key value in the parent table.
+Points to note
+- Entity integrity = the primary key is unique and not `NULL`. Referential integrity = a foreign key value must either be `NULL` or match an existing primary key value in the parent table.
 
-10. **Super key and Candidate key finding from table.** *[MGMCL Assistant Manager (ICT) 20.05.2022 compact it 648 (ET: BUET)]*
+## 10. Super key and Candidate key finding from table. *[MGMCL Assistant Manager (ICT) 20.05.2022 compact it 648 (ET: BUET)]*
 
    Answer: The exact table was not printed with the question, so the general method is shown below with a worked example.
 
@@ -7891,7 +8188,7 @@ Answer:
    - Uniqueness must hold for **all possible data**, not only the rows you can see. `SNAME` might look unique in a small sample, but two students can share a name, so it is never a key.
    - Every candidate key is a super key; the reverse is true only when the super key cannot be reduced further.
 
-11. **From Functional Dependency for determine candidate key.** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 compact it 661 (ET: N/A)]*
+## 11. From Functional Dependency for determine candidate key. *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 compact it 661 (ET: N/A)]*
 
    Answer: A candidate key is found from a set of `functional dependencies` (FDs) by finding the **smallest attribute set that determines every attribute of the relation**.
 
@@ -7942,1089 +8239,1089 @@ Answer:
    Points to note
    - A relation can have more than one candidate key, as the R(A..F) example shows. The designer then picks one of them as the primary key, and the rest become alternate keys.
 
-12. **Relation to find primary key, candidate key, super key.** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 compact it 663 (ET: N/A)]*
-
-    Answer: The exact relation was not printed with the question, so the general procedure is given, followed by a worked example.
-
-    The procedure
-    - **Candidate key(s)**: find the minimal attribute set(s) whose closure (using the functional dependencies) covers every attribute of the relation.
-    - **Primary key**: choose one candidate key — usually the shortest, simplest and most stable one.
-    - **Super keys**: every set that **contains** a candidate key, plus any extra attributes.
-
-    Worked example
-    ```
-       STUDENT(STUD_NO, SNAME, ADDRESS, PHONE)
-       STUD_NO is unique, PHONE is unique
-
-       Step 1 - CANDIDATE KEYS
-          {STUD_NO}+ = all attributes, cannot be reduced  -> candidate key
-          {PHONE}+   = all attributes, cannot be reduced  -> candidate key
-          {SNAME}    is not unique  -> not a key
-
-       Step 2 - PRIMARY KEY
-          choose {STUD_NO}   (short, numeric, never changes)
-          {PHONE} becomes an ALTERNATE key
-
-       Step 3 - SUPER KEYS
-          every set containing STUD_NO or PHONE:
-          {STUD_NO}, {PHONE}, {STUD_NO, SNAME}, {STUD_NO, ADDRESS},
-          {PHONE, SNAME}, {STUD_NO, PHONE}, {STUD_NO, SNAME, ADDRESS} ...
-    ```
-
-    How to choose which candidate key becomes the primary key
-    - **Short and simple** — a single numeric column beats a long text column, because it is copied into every table that references it.
-    - **Stable** — it must never change. A phone number or email can change; a roll number cannot.
-    - **Never NULL** — a primary key column must always have a value.
-    - **Meaningless is safer** — a `surrogate key` such as an auto-increment id carries no business meaning, so a change in business rules cannot break it.
-
-    Points to note
-    - The relationship is always `Super key ⊇ Candidate key ⊇ Primary key`. A table can have many super keys, several candidate keys, and exactly one primary key.
-
-13. **(b) Explain the different type of database keys with examples.** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 887 (ET: N/A)]*
-
-    Answer: A `key` is an attribute, or set of attributes, used to identify rows or to link tables. The relational model defines several kinds, each with its own job.
-
-    ![Three nested ellipses showing the relationship between key types: the outermost is Super Key, inside it is Candidate Key, and innermost is Primary Key](images/dbms-keys-relation.jpg)
-
-    *The containment relationship between the three main key types. (Diagram: GeeksforGeeks, "Types of Keys in Relational Model".)*
-
-    | Key type | Meaning | Example |
-    |---|---|---|
-    | Super key | Any attribute set that uniquely identifies a row; may hold extra attributes | `{STUD_NO, SNAME}` in STUDENT |
-    | Candidate key | A **minimal** super key — no redundant attribute | `{STUD_NO}` |
-    | Primary key | The chosen candidate key; `UNIQUE` + `NOT NULL` | `STUD_NO` |
-    | Alternate key | A candidate key **not** chosen as primary | `PHONE` |
-    | Composite key | A key made of two or more attributes | `{STUD_NO, COURSE_NO}` |
-    | Foreign key | References another table's primary key; may repeat, may be NULL | `STUD_NO` in STUDENT_COURSE |
-    | Secondary key | A non-unique column used for searching | `STUD_NAME` — names repeat |
-    | Surrogate key | A system-generated artificial id, usually auto-increment, with no real-world meaning | `STUDENT_ID` |
-
-    Worked example on one schema
-    ```
-       STUDENT(STUD_NO, SNAME, ADDRESS, PHONE)
-          STUD_NO unique, PHONE unique
-
-          Super keys     : {STUD_NO}, {PHONE}, {STUD_NO,SNAME},
-                           {PHONE,ADDRESS}, {STUD_NO,SNAME,ADDRESS,PHONE} ...
-          Candidate keys : {STUD_NO}, {PHONE}         <- minimal only
-          Primary key    : STUD_NO
-          Alternate key  : PHONE
-          Secondary key  : SNAME  (useful for searching, but repeats)
-
-       STUDENT_COURSE(STUD_NO, COURSE_NO, COURSE_NAME)
-          Composite candidate key : (STUD_NO, COURSE_NO)
-          Foreign key             : STUD_NO -> STUDENT(STUD_NO)
-    ```
-
-    ```sql
-    CREATE TABLE Student (
-        STUD_NO INT PRIMARY KEY,                -- primary (and candidate) key
-        SNAME   VARCHAR(50),
-        ADDRESS VARCHAR(80),
-        PHONE   VARCHAR(15) UNIQUE              -- alternate / unique key
-    );
-
-    CREATE TABLE Student_Course (
-        STUD_NO   INT,
-        COURSE_NO VARCHAR(10),
-        PRIMARY KEY (STUD_NO, COURSE_NO),       -- composite key
-        FOREIGN KEY (STUD_NO) REFERENCES Student(STUD_NO)
-    );
-    ```
-
-    Points to note
-    - A `surrogate key` is preferred in practice when no natural column is both short and permanently stable — an auto-increment id can never be broken by a change in business rules.
-    - The hierarchy `Super ⊇ Candidate ⊇ Primary` is the single most-asked point from this topic.
-
-14. **What is Primary key, Unique key and Forgein key.** *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 874 (ET: N/A)]*
-
-    Answer: All three enforce rules on columns, but they differ in uniqueness, `NULL` handling and purpose.
-
-    - `Primary key` — uniquely identifies each row. **Exactly one** per table. It combines `UNIQUE` and `NOT NULL`, so it can never be empty.
-    - `Unique key` — also prevents duplicate values in a column, but a table can have **several** unique keys, and in most databases a unique column may contain one `NULL`.
-    - `Foreign key` — a column referencing another table's primary key, which links the two tables. Its values **may repeat and may be NULL**.
-
-    | Point | Primary key | Unique key | Foreign key |
-    |---|---|---|---|
-    | Purpose | Identify each row | Prevent duplicate values | Link two tables |
-    | Count per table | Exactly one | Many allowed | Many allowed |
-    | NULL allowed | **Never** | Usually one NULL | Yes |
-    | Duplicate values | Never | Never | **Yes, freely** |
-    | Index created | Clustered (usually) | Non-clustered | None automatically |
-    | Integrity type | Entity integrity | Uniqueness | Referential integrity |
-
-    Example using all three
-    ```sql
-    CREATE TABLE Employee (
-        emp_id  INT PRIMARY KEY,                 -- primary key
-        email   VARCHAR(80) UNIQUE,              -- unique key
-        nid     VARCHAR(20) UNIQUE,              -- another unique key
-        dept_id INT,
-        FOREIGN KEY (dept_id) REFERENCES Department(dept_id)   -- foreign key
-    );
-    ```
-    ```
-       emp_id | email      | nid    | dept_id
-       -------+------------+--------+--------
-        101   | a@x.com    | 123456 |   10
-        102   | b@x.com    | 789012 |   10     <- dept_id repeats: fine
-        103   | NULL       | 345678 |   20     <- NULL email: allowed
-        104   | a@x.com    | 901234 |   20     <- REJECTED, email repeats
-    ```
-
-    Points to note
-    - The one-line exam answer: *a primary key is a unique key that additionally cannot be NULL, and there can only be one of it.*
-    - A table may have no unique key and no foreign key, but a well-designed table always has a primary key.
-
-15. **(খ) Relational Database Design এ Primary Key ও Foreign Key বলতে কি বুঝায়? উদাহরণসহ লিখুন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 769 (ET: N/A)]*
-
-    Answer:
-    - `Primary key` — যে column প্রতিটি row-কে স্বতন্ত্রভাবে চিহ্নিত করে। এটি `UNIQUE` ও `NOT NULL` দুটোই, তাই কখনো পুনরাবৃত্তি হয় না এবং কখনো ফাঁকা থাকে না। উদাহরণ: `student_id` in `Student(student_id, name)`.
-    - `Foreign key` — যে column অন্য table-এর primary key-কে reference করে, ফলে দুটি table যুক্ত হয়। এটি **পুনরাবৃত্তি হতে পারে এবং `NULL`-ও হতে পারে**। উদাহরণ: `student_id` in `Enrollment(student_id, course_id)` references `Student(student_id)`.
-
-    উদাহরণসহ ব্যাখ্যা
-    ```
-       Student (parent)                 Enrollment (child)
-       student_id | name                student_id | course_id
-       -----------+-------              -----------+----------
-           101    | Karim                   101    |  CSE101
-           102    | Rahim                   101    |  CSE102
-           103    | Jolil                   102    |  CSE101
-              ^                                ^
-         PRIMARY KEY                      FOREIGN KEY
-         (কখনো পুনরাবৃত্তি হয় না)          (বারবার আসতে পারে)
-    ```
-
-    ```sql
-    CREATE TABLE Student (
-        student_id INT PRIMARY KEY,
-        name       VARCHAR(50)
-    );
-
-    CREATE TABLE Enrollment (
-        student_id INT,
-        course_id  VARCHAR(10),
-        PRIMARY KEY (student_id, course_id),
-        FOREIGN KEY (student_id) REFERENCES Student(student_id)
-    );
-    ```
-
-    Relational Database Design-এ এদের ভূমিকা
-    - Primary key `entity integrity` নিশ্চিত করে — প্রতিটি row আলাদাভাবে চিহ্নিত করা যায়, কোনো duplicate বা `NULL` থাকে না।
-    - Foreign key `referential integrity` নিশ্চিত করে — যে student নেই, তার নামে enrollment ঢোকানো যাবে না।
-    - দুটি মিলে আলাদা table-এর সম্পর্কিত data সঠিকভাবে `JOIN` করা সম্ভব হয়:
-    ```sql
-    SELECT s.name, e.course_id
-    FROM Student s JOIN Enrollment e ON s.student_id = e.student_id;
-    ```
-
-    Points to note
-    - একটি table-এ primary key **একটিই** হয়, কিন্তু foreign key **একাধিক** থাকতে পারে।
-    - Foreign key `NULL` হতে পারে, যার অর্থ "এখনো কোনো parent row-এর সাথে যুক্ত নয়"।
-
-16. **(b) What are purpose of using foreign key in a database? Give suitable example.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 802 (ET: N/A)]*
-
-    Answer: A foreign key's purpose is to **link data between two tables** and to enforce `referential integrity` — making sure a value in one table always points to a row that genuinely exists in the referenced table.
-
-    The purposes, one by one
-    - **Links two tables** — it is the mechanism that makes a database *relational*. The foreign key points to a field that is the primary key of another table.
-    - **Enforces referential integrity** — the database itself refuses any value that does not exist in the parent table, so the rule holds even if an application forgets to check.
-    - **Expresses the real relationship** in the schema, so the design documents itself. Reading it tells you that an order belongs to a customer.
-    - **Prevents orphan records** — rows referencing a parent that no longer exists.
-    - **Controls deletion and update** through `ON DELETE` / `ON UPDATE` rules (`RESTRICT`, `CASCADE`, `SET NULL`).
-    - **Avoids duplicating data** — the customer's name and address are stored once in `Customer`, not repeated in every order row.
-    - **Makes correct JOINs possible**, because the linking column is explicit and guaranteed valid.
-
-    Example
-    ```sql
-    CREATE TABLE Customer (
-        customer_id INT PRIMARY KEY,
-        name        VARCHAR(50)
-    );
-
-    CREATE TABLE Orders (
-        order_id    INT PRIMARY KEY,
-        customer_id INT,
-        amount      DECIMAL(10,2),
-        FOREIGN KEY (customer_id) REFERENCES Customer(customer_id)
-    );
-    ```
-    ```
-       Customer                   Orders
-       customer_id | name         order_id | customer_id | amount
-       ------------+------        ---------+-------------+-------
-           1       | Karim           5001  |      1      | 2500
-           2       | Rahim           5002  |      1      | 1800   <- repeats
-                                     5003  |      2      | 3200
-
-       INSERT INTO Orders VALUES (5004, 9, 500);
-          -> REJECTED. Customer 9 does not exist.
-             An order can never exist without a real customer.
-    ```
-
-    Points to note
-    - A foreign key must reference a `PRIMARY KEY` or a `UNIQUE` column of the parent table — it cannot point at an ordinary column.
-    - A foreign key value may be `NULL`, which means "not linked to any parent yet".
-    - The cost is a small performance overhead on every insert, update and delete, because the database checks the parent table each time. The safety is almost always worth it.
-
-17. **What is primary key?** *[BCC CA Monitoring System Project 2021 compact it 829 (ET: N/A)]*
-
-    Answer: A `primary key` is a column (or set of columns) used to ensure that the data in that column is **unique**. It uniquely identifies every row of a table, and it can never hold a `NULL` value.
-
-    The three rules a primary key must obey
-    - **Unique** — no two rows may share the same value.
-    - **Not NULL** — every row must have a value. A missing identifier would make the row impossible to identify.
-    - **Only one per table** — a table has exactly one primary key, though that key may be built from several columns (a composite key).
-
-    It can be an existing column, or one the database generates automatically from a defined sequence (a `surrogate key`).
-
-    Example
-    ```sql
-    CREATE TABLE Student (
-        STUD_NO INT PRIMARY KEY,       -- unique + not null, automatically
-        SNAME   VARCHAR(50),
-        ADDRESS VARCHAR(80)
-    );
-    ```
-    ```
-       STUD_NO | SNAME | ADDRESS
-       --------+-------+--------
-          1    | Karim | Dhaka
-          2    | Rahim | Khulna
-          3    | Jolil | Sylhet
-
-       INSERT INTO Student VALUES (1, 'Nadia', 'Rajshahi');
-           -> REJECTED: STUD_NO 1 already exists
-
-       INSERT INTO Student VALUES (NULL, 'Nadia', 'Rajshahi');
-           -> REJECTED: primary key cannot be NULL
-    ```
-
-    What makes a **good** primary key
-    - **Short and simple** — preferably one numeric column, because its value is copied into every table that references it.
-    - **Stable** — it must never change. Use a roll number, not an email or phone number, which people do change.
-    - **Meaningless** — a surrogate auto-increment `id` carries no business meaning, so a change in business rules cannot break it.
-
-    Points to note
-    - The DBMS automatically creates an `index` on the primary key, which is why lookups by primary key are very fast.
-    - A primary key enforces `entity integrity`, one of the integrity rules of the relational model.
-    - A value in a primary key column cannot be deleted while another table's foreign key still references it.
-
-18. **Database Management System (DBMS) বলতে কী বোঝেন? Relational database -এ Primary key এবং Foreign key -এর ভূমিকা উদাহরণসহ সংক্ষেপে বর্ণনা করুন?** *[41th BCS 2021 compact it 882 (ET: N/A)]*
-
-    Answer: A `DBMS` (Database Management System) হলো এমন software যা ব্যবহারকারীকে ডাটাবেজ তৈরি, সংরক্ষণ, query ও পরিচালনা করতে দেয় — দক্ষতার সাথে এবং নিরাপদে। এটি ব্যবহারকারী/application এবং প্রকৃত data file-এর মাঝখানে একটি স্তর হিসেবে কাজ করে, যাতে data কীভাবে disk-এ রাখা আছে তা জানতে না হয়। উদাহরণ: MySQL, Oracle, PostgreSQL, SQL Server, MongoDB.
-
-    DBMS-এর প্রধান কাজ
-    - Data সংরক্ষণ, পরিবর্তন ও অনুসন্ধান (`INSERT`, `UPDATE`, `DELETE`, `SELECT`)
-    - Data redundancy কমানো এবং consistency রক্ষা করা
-    - Security ও access control — কে কোন data দেখতে পাবে তা নিয়ন্ত্রণ
-    - Backup ও recovery, এবং একসাথে অনেক ব্যবহারকারীর জন্য concurrency control
-    - Integrity constraint প্রয়োগ করা
-
-    Primary key ও Foreign key-এর ভূমিকা
-    - `Primary key` নিজের table-এর প্রতিটি row-কে স্বতন্ত্রভাবে চিহ্নিত করে, যেমন `dept_id` in `Department`। এটি `UNIQUE` ও `NOT NULL` — অর্থাৎ `entity integrity` নিশ্চিত করে।
-    - `Foreign key` এক table-এর row-কে অন্য table-এর primary key reference করে যুক্ত করে, যেমন `dept_id` in `Employee` referencing `Department(dept_id)`। এটি `referential integrity` নিশ্চিত করে। Foreign key পুনরাবৃত্তি হতে পারে এবং `NULL`-ও হতে পারে।
-
-    উদাহরণ
-    ```
-       Department                      Employee
-       dept_id | dept_name             emp_id | name  | dept_id
-       --------+----------             -------+-------+--------
-          10   | IT                     101   | Karim |   10
-          20   | HR                     102   | Rahim |   10   <- পুনরাবৃত্তি
-                                        103   | Jolil |   20
-           ^                                              ^
-       PRIMARY KEY  <-------------------------------  FOREIGN KEY
-    ```
-    ```sql
-    -- এই দুটি key থাকার কারণেই table দুটি সঠিকভাবে যুক্ত করা যায়
-    SELECT e.name, d.dept_name
-    FROM Employee e JOIN Department d ON e.dept_id = d.dept_id;
-    ```
-    - `dept_id = 99` দিয়ে কোনো employee ঢোকানো যাবে না, কারণ সেই department-ই নেই। এভাবেই relational table গুলো connected এবং consistent থাকে।
-
-    Points to note
-    - `Database` আর `DBMS` এক নয়। Database হলো সংরক্ষিত তথ্যের সংগ্রহ; DBMS হলো সেই তথ্য পরিচালনার software — পরীক্ষায় এই পার্থক্যটি প্রায়ই জানতে চাওয়া হয়।
-
-19. **What is the Primary key, Candidate key and Super key?** *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 921 (ET: N/A)]*
-
-    Answer: These three form a hierarchy, each narrower than the one before.
-
-    - `Super key` — any set of one or more attributes that uniquely identifies a row. It **may include extra attributes** beyond what is needed.
-    - `Candidate key` — a **minimal** super key: remove any attribute and it loses its uniqueness.
-    - `Primary key` — the **one** candidate key chosen to identify rows. It is `UNIQUE` and `NOT NULL`.
-
-    ```
-       +---------------------------------------+
-       |              SUPER KEY                |   many per table
-       |   +-------------------------------+   |
-       |   |       CANDIDATE KEY           |   |   minimal ones only
-       |   |   +-----------------------+   |   |
-       |   |   |     PRIMARY KEY       |   |   |   exactly ONE
-       |   |   +-----------------------+   |   |
-       |   +-------------------------------+   |
-       +---------------------------------------+
-    ```
-
-    Worked example
-    ```
-       STUDENT(STUD_NO, SNAME, PHONE)
-       STUD_NO unique, PHONE unique, SNAME not unique
-
-       SUPER KEYS     : {STUD_NO}, {PHONE}, {STUD_NO,SNAME},
-                        {PHONE,SNAME}, {STUD_NO,PHONE}, {STUD_NO,PHONE,SNAME}
-
-       CANDIDATE KEYS : {STUD_NO}, {PHONE}
-           Why not {STUD_NO, SNAME}?  Because SNAME can be dropped and
-           {STUD_NO} alone is still unique -> it is not minimal.
-
-       PRIMARY KEY    : STUD_NO      (chosen by the designer)
-       ALTERNATE KEY  : PHONE
-    ```
-
-    | Point | Super key | Candidate key | Primary key |
-    |---|---|---|---|
-    | Minimal | Not necessarily | Always | Always |
-    | Count per table | Many | One or more | Exactly one |
-    | NULL allowed | Depends | Usually not | Never |
-    | Chosen by designer | No | No | Yes |
-    | Enforced by DBMS | No | Only if declared `UNIQUE` | Yes |
-
-    Points to note
-    - Test for a candidate key in two steps: first check it is unique, then check that no attribute can be removed while it stays unique.
-
-20. **Difference between Primary key and Unique Key, Drop and Purge, Delete and Truncate.** *[RAKUB Assistant Database Administrator 2020 compact it 1013-1014 (ET: E-Zone)]*
-
-    Answer: Three separate comparisons are asked. Each is below.
-
-    **(a) Primary key vs Unique key**
-
-    | Point | Primary key | Unique key |
-    |---|---|---|
-    | Count per table | Exactly one | Can be several |
-    | NULL allowed | **Never** | Usually one NULL allowed |
-    | Purpose | Identifies the row | Only prevents duplicate values |
-    | Index type | Clustered index (usually) | Non-clustered index |
-    - In one line: a primary key is a unique key that **additionally cannot be NULL**, and there can only be one.
-
-    **(b) DROP vs PURGE**
-
-    | Point | DROP | PURGE |
-    |---|---|---|
-    | Effect | Removes the table; in Oracle it goes to the recycle bin | Permanently removes it, bypassing the recycle bin |
-    | Recoverable | Yes, via `FLASHBACK` (Oracle) | No |
-    | Space released | Not immediately | Immediately |
-    ```sql
-    DROP TABLE Employee;             -- goes to recycle bin, recoverable
-    DROP TABLE Employee PURGE;       -- gone forever, no recovery
-    PURGE RECYCLEBIN;                -- empties the whole recycle bin
-    ```
-
-    **(c) DELETE vs TRUNCATE**
-
-    | Aspect | DELETE | TRUNCATE |
-    |---|---|---|
-    | What it removes | Chosen rows | All rows |
-    | Command type | **DML** | **DDL** |
-    | `WHERE` clause | Supported | Not supported |
-    | Table structure | Kept | Kept |
-    | Speed | Slower for large deletions | Faster for clearing all rows |
-    | Rollback | Possible before commit | Usually not |
-    ```sql
-    DELETE FROM employee WHERE employee_id = 5;   -- removes one row
-    DELETE FROM employee;                         -- removes all rows, slowly
-    TRUNCATE TABLE employee;                      -- empties the table, fast
-    ```
-
-    The whole family in one picture
-    ```
-       DELETE FROM  -> removes chosen rows   (table stays, undoable, filterable)
-       TRUNCATE     -> empties the table     (table stays, fast, not undoable)
-       DROP TABLE   -> removes the table     (structure gone too)
-       PURGE        -> makes the removal permanent, no recycle bin
-    ```
-
-    Points to note
-    - `TRUNCATE` is a DDL command even though it removes rows, because it deallocates whole data pages instead of deleting rows one by one. That is exactly why it is faster and cannot normally be rolled back.
-
-21. **Example Foreign key in RDBMS.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1035 (ET: BUET)]*
-
-    Answer: A `foreign key` is a column in one table that references the primary key of another table, so every value in it must already exist in the parent table. It links data between two tables.
-
-    ```sql
-    CREATE TABLE Department (
-        dept_id   INT PRIMARY KEY,
-        dept_name VARCHAR(50)
-    );
-
-    CREATE TABLE Employee (
-        emp_id  INT PRIMARY KEY,
-        name    VARCHAR(50),
-        dept_id INT,
-        FOREIGN KEY (dept_id) REFERENCES Department(dept_id)
-    );
-    ```
-    Here `dept_id` in `Employee` is a foreign key referencing `Department`'s primary key, so every employee must belong to a department that actually exists.
-
-    What it enforces
-    ```
-       Department (parent)             Employee (child)
-       dept_id | dept_name             emp_id | name  | dept_id
-       --------+----------             -------+-------+--------
-          10   | IT                     101   | Karim |   10
-          20   | HR                     102   | Rahim |   10   <- repeats, allowed
-                                        103   | Jolil |   20
-
-       INSERT INTO Employee VALUES (104, 'Nadia', 99);
-           -> ERROR: foreign key constraint fails
-              (department 99 does not exist)
-
-       DELETE FROM Department WHERE dept_id = 10;
-           -> ERROR: employees 101 and 102 still reference it
-    ```
-
-    Adding a foreign key to an existing table
-    ```sql
-    ALTER TABLE Employee
-    ADD CONSTRAINT fk_emp_dept
+## 12. Relation to find primary key, candidate key, super key. *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 compact it 663 (ET: N/A)]*
+
+Answer: The exact relation was not printed with the question, so the general procedure is given, followed by a worked example.
+
+The procedure
+- **Candidate key(s)**: find the minimal attribute set(s) whose closure (using the functional dependencies) covers every attribute of the relation.
+- **Primary key**: choose one candidate key — usually the shortest, simplest and most stable one.
+- **Super keys**: every set that **contains** a candidate key, plus any extra attributes.
+
+Worked example
+```
+   STUDENT(STUD_NO, SNAME, ADDRESS, PHONE)
+   STUD_NO is unique, PHONE is unique
+
+   Step 1 - CANDIDATE KEYS
+      {STUD_NO}+ = all attributes, cannot be reduced  -> candidate key
+      {PHONE}+   = all attributes, cannot be reduced  -> candidate key
+      {SNAME}    is not unique  -> not a key
+
+   Step 2 - PRIMARY KEY
+      choose {STUD_NO}   (short, numeric, never changes)
+      {PHONE} becomes an ALTERNATE key
+
+   Step 3 - SUPER KEYS
+      every set containing STUD_NO or PHONE:
+      {STUD_NO}, {PHONE}, {STUD_NO, SNAME}, {STUD_NO, ADDRESS},
+      {PHONE, SNAME}, {STUD_NO, PHONE}, {STUD_NO, SNAME, ADDRESS} ...
+```
+
+How to choose which candidate key becomes the primary key
+- **Short and simple** — a single numeric column beats a long text column, because it is copied into every table that references it.
+- **Stable** — it must never change. A phone number or email can change; a roll number cannot.
+- **Never NULL** — a primary key column must always have a value.
+- **Meaningless is safer** — a `surrogate key` such as an auto-increment id carries no business meaning, so a change in business rules cannot break it.
+
+Points to note
+- The relationship is always `Super key ⊇ Candidate key ⊇ Primary key`. A table can have many super keys, several candidate keys, and exactly one primary key.
+
+## 13. (b) Explain the different type of database keys with examples. *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 887 (ET: N/A)]*
+
+Answer: A `key` is an attribute, or set of attributes, used to identify rows or to link tables. The relational model defines several kinds, each with its own job.
+
+![Three nested ellipses showing the relationship between key types: the outermost is Super Key, inside it is Candidate Key, and innermost is Primary Key](images/dbms-keys-relation.jpg)
+
+*The containment relationship between the three main key types. (Diagram: GeeksforGeeks, "Types of Keys in Relational Model".)*
+
+| Key type | Meaning | Example |
+|---|---|---|
+| Super key | Any attribute set that uniquely identifies a row; may hold extra attributes | `{STUD_NO, SNAME}` in STUDENT |
+| Candidate key | A **minimal** super key — no redundant attribute | `{STUD_NO}` |
+| Primary key | The chosen candidate key; `UNIQUE` + `NOT NULL` | `STUD_NO` |
+| Alternate key | A candidate key **not** chosen as primary | `PHONE` |
+| Composite key | A key made of two or more attributes | `{STUD_NO, COURSE_NO}` |
+| Foreign key | References another table's primary key; may repeat, may be NULL | `STUD_NO` in STUDENT_COURSE |
+| Secondary key | A non-unique column used for searching | `STUD_NAME` — names repeat |
+| Surrogate key | A system-generated artificial id, usually auto-increment, with no real-world meaning | `STUDENT_ID` |
+
+Worked example on one schema
+```
+   STUDENT(STUD_NO, SNAME, ADDRESS, PHONE)
+      STUD_NO unique, PHONE unique
+
+      Super keys     : {STUD_NO}, {PHONE}, {STUD_NO,SNAME},
+                       {PHONE,ADDRESS}, {STUD_NO,SNAME,ADDRESS,PHONE} ...
+      Candidate keys : {STUD_NO}, {PHONE}         <- minimal only
+      Primary key    : STUD_NO
+      Alternate key  : PHONE
+      Secondary key  : SNAME  (useful for searching, but repeats)
+
+   STUDENT_COURSE(STUD_NO, COURSE_NO, COURSE_NAME)
+      Composite candidate key : (STUD_NO, COURSE_NO)
+      Foreign key             : STUD_NO -> STUDENT(STUD_NO)
+```
+
+```sql
+CREATE TABLE Student (
+    STUD_NO INT PRIMARY KEY,                -- primary (and candidate) key
+    SNAME   VARCHAR(50),
+    ADDRESS VARCHAR(80),
+    PHONE   VARCHAR(15) UNIQUE              -- alternate / unique key
+);
+
+CREATE TABLE Student_Course (
+    STUD_NO   INT,
+    COURSE_NO VARCHAR(10),
+    PRIMARY KEY (STUD_NO, COURSE_NO),       -- composite key
+    FOREIGN KEY (STUD_NO) REFERENCES Student(STUD_NO)
+);
+```
+
+Points to note
+- A `surrogate key` is preferred in practice when no natural column is both short and permanently stable — an auto-increment id can never be broken by a change in business rules.
+- The hierarchy `Super ⊇ Candidate ⊇ Primary` is the single most-asked point from this topic.
+
+## 14. What is Primary key, Unique key and Forgein key. *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 874 (ET: N/A)]*
+
+Answer: All three enforce rules on columns, but they differ in uniqueness, `NULL` handling and purpose.
+
+- `Primary key` — uniquely identifies each row. **Exactly one** per table. It combines `UNIQUE` and `NOT NULL`, so it can never be empty.
+- `Unique key` — also prevents duplicate values in a column, but a table can have **several** unique keys, and in most databases a unique column may contain one `NULL`.
+- `Foreign key` — a column referencing another table's primary key, which links the two tables. Its values **may repeat and may be NULL**.
+
+| Point | Primary key | Unique key | Foreign key |
+|---|---|---|---|
+| Purpose | Identify each row | Prevent duplicate values | Link two tables |
+| Count per table | Exactly one | Many allowed | Many allowed |
+| NULL allowed | **Never** | Usually one NULL | Yes |
+| Duplicate values | Never | Never | **Yes, freely** |
+| Index created | Clustered (usually) | Non-clustered | None automatically |
+| Integrity type | Entity integrity | Uniqueness | Referential integrity |
+
+Example using all three
+```sql
+CREATE TABLE Employee (
+    emp_id  INT PRIMARY KEY,                 -- primary key
+    email   VARCHAR(80) UNIQUE,              -- unique key
+    nid     VARCHAR(20) UNIQUE,              -- another unique key
+    dept_id INT,
+    FOREIGN KEY (dept_id) REFERENCES Department(dept_id)   -- foreign key
+);
+```
+```
+   emp_id | email      | nid    | dept_id
+   -------+------------+--------+--------
+    101   | a@x.com    | 123456 |   10
+    102   | b@x.com    | 789012 |   10     <- dept_id repeats: fine
+    103   | NULL       | 345678 |   20     <- NULL email: allowed
+    104   | a@x.com    | 901234 |   20     <- REJECTED, email repeats
+```
+
+Points to note
+- The one-line exam answer: *a primary key is a unique key that additionally cannot be NULL, and there can only be one of it.*
+- A table may have no unique key and no foreign key, but a well-designed table always has a primary key.
+
+## 15. (খ) Relational Database Design এ Primary Key ও Foreign Key বলতে কি বুঝায়? উদাহরণসহ লিখুন। *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 769 (ET: N/A)]*
+
+Answer:
+- `Primary key` — যে column প্রতিটি row-কে স্বতন্ত্রভাবে চিহ্নিত করে। এটি `UNIQUE` ও `NOT NULL` দুটোই, তাই কখনো পুনরাবৃত্তি হয় না এবং কখনো ফাঁকা থাকে না। উদাহরণ: `student_id` in `Student(student_id, name)`.
+- `Foreign key` — যে column অন্য table-এর primary key-কে reference করে, ফলে দুটি table যুক্ত হয়। এটি **পুনরাবৃত্তি হতে পারে এবং `NULL`-ও হতে পারে**। উদাহরণ: `student_id` in `Enrollment(student_id, course_id)` references `Student(student_id)`.
+
+উদাহরণসহ ব্যাখ্যা
+```
+   Student (parent)                 Enrollment (child)
+   student_id | name                student_id | course_id
+   -----------+-------              -----------+----------
+       101    | Karim                   101    |  CSE101
+       102    | Rahim                   101    |  CSE102
+       103    | Jolil                   102    |  CSE101
+          ^                                ^
+     PRIMARY KEY                      FOREIGN KEY
+     (কখনো পুনরাবৃত্তি হয় না)          (বারবার আসতে পারে)
+```
+
+```sql
+CREATE TABLE Student (
+    student_id INT PRIMARY KEY,
+    name       VARCHAR(50)
+);
+
+CREATE TABLE Enrollment (
+    student_id INT,
+    course_id  VARCHAR(10),
+    PRIMARY KEY (student_id, course_id),
+    FOREIGN KEY (student_id) REFERENCES Student(student_id)
+);
+```
+
+Relational Database Design-এ এদের ভূমিকা
+- Primary key `entity integrity` নিশ্চিত করে — প্রতিটি row আলাদাভাবে চিহ্নিত করা যায়, কোনো duplicate বা `NULL` থাকে না।
+- Foreign key `referential integrity` নিশ্চিত করে — যে student নেই, তার নামে enrollment ঢোকানো যাবে না।
+- দুটি মিলে আলাদা table-এর সম্পর্কিত data সঠিকভাবে `JOIN` করা সম্ভব হয়:
+```sql
+SELECT s.name, e.course_id
+FROM Student s JOIN Enrollment e ON s.student_id = e.student_id;
+```
+
+Points to note
+- একটি table-এ primary key **একটিই** হয়, কিন্তু foreign key **একাধিক** থাকতে পারে।
+- Foreign key `NULL` হতে পারে, যার অর্থ "এখনো কোনো parent row-এর সাথে যুক্ত নয়"।
+
+## 16. (b) What are purpose of using foreign key in a database? Give suitable example. *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 802 (ET: N/A)]*
+
+Answer: A foreign key's purpose is to **link data between two tables** and to enforce `referential integrity` — making sure a value in one table always points to a row that genuinely exists in the referenced table.
+
+The purposes, one by one
+- **Links two tables** — it is the mechanism that makes a database *relational*. The foreign key points to a field that is the primary key of another table.
+- **Enforces referential integrity** — the database itself refuses any value that does not exist in the parent table, so the rule holds even if an application forgets to check.
+- **Expresses the real relationship** in the schema, so the design documents itself. Reading it tells you that an order belongs to a customer.
+- **Prevents orphan records** — rows referencing a parent that no longer exists.
+- **Controls deletion and update** through `ON DELETE` / `ON UPDATE` rules (`RESTRICT`, `CASCADE`, `SET NULL`).
+- **Avoids duplicating data** — the customer's name and address are stored once in `Customer`, not repeated in every order row.
+- **Makes correct JOINs possible**, because the linking column is explicit and guaranteed valid.
+
+Example
+```sql
+CREATE TABLE Customer (
+    customer_id INT PRIMARY KEY,
+    name        VARCHAR(50)
+);
+
+CREATE TABLE Orders (
+    order_id    INT PRIMARY KEY,
+    customer_id INT,
+    amount      DECIMAL(10,2),
+    FOREIGN KEY (customer_id) REFERENCES Customer(customer_id)
+);
+```
+```
+   Customer                   Orders
+   customer_id | name         order_id | customer_id | amount
+   ------------+------        ---------+-------------+-------
+       1       | Karim           5001  |      1      | 2500
+       2       | Rahim           5002  |      1      | 1800   <- repeats
+                                 5003  |      2      | 3200
+
+   INSERT INTO Orders VALUES (5004, 9, 500);
+      -> REJECTED. Customer 9 does not exist.
+         An order can never exist without a real customer.
+```
+
+Points to note
+- A foreign key must reference a `PRIMARY KEY` or a `UNIQUE` column of the parent table — it cannot point at an ordinary column.
+- A foreign key value may be `NULL`, which means "not linked to any parent yet".
+- The cost is a small performance overhead on every insert, update and delete, because the database checks the parent table each time. The safety is almost always worth it.
+
+## 17. What is primary key? *[BCC CA Monitoring System Project 2021 compact it 829 (ET: N/A)]*
+
+Answer: A `primary key` is a column (or set of columns) used to ensure that the data in that column is **unique**. It uniquely identifies every row of a table, and it can never hold a `NULL` value.
+
+The three rules a primary key must obey
+- **Unique** — no two rows may share the same value.
+- **Not NULL** — every row must have a value. A missing identifier would make the row impossible to identify.
+- **Only one per table** — a table has exactly one primary key, though that key may be built from several columns (a composite key).
+
+It can be an existing column, or one the database generates automatically from a defined sequence (a `surrogate key`).
+
+Example
+```sql
+CREATE TABLE Student (
+    STUD_NO INT PRIMARY KEY,       -- unique + not null, automatically
+    SNAME   VARCHAR(50),
+    ADDRESS VARCHAR(80)
+);
+```
+```
+   STUD_NO | SNAME | ADDRESS
+   --------+-------+--------
+      1    | Karim | Dhaka
+      2    | Rahim | Khulna
+      3    | Jolil | Sylhet
+
+   INSERT INTO Student VALUES (1, 'Nadia', 'Rajshahi');
+       -> REJECTED: STUD_NO 1 already exists
+
+   INSERT INTO Student VALUES (NULL, 'Nadia', 'Rajshahi');
+       -> REJECTED: primary key cannot be NULL
+```
+
+What makes a **good** primary key
+- **Short and simple** — preferably one numeric column, because its value is copied into every table that references it.
+- **Stable** — it must never change. Use a roll number, not an email or phone number, which people do change.
+- **Meaningless** — a surrogate auto-increment `id` carries no business meaning, so a change in business rules cannot break it.
+
+Points to note
+- The DBMS automatically creates an `index` on the primary key, which is why lookups by primary key are very fast.
+- A primary key enforces `entity integrity`, one of the integrity rules of the relational model.
+- A value in a primary key column cannot be deleted while another table's foreign key still references it.
+
+## 18. Database Management System (DBMS) বলতে কী বোঝেন? Relational database -এ Primary key এবং Foreign key -এর ভূমিকা উদাহরণসহ সংক্ষেপে বর্ণনা করুন? *[41th BCS 2021 compact it 882 (ET: N/A)]*
+
+Answer: A `DBMS` (Database Management System) হলো এমন software যা ব্যবহারকারীকে ডাটাবেজ তৈরি, সংরক্ষণ, query ও পরিচালনা করতে দেয় — দক্ষতার সাথে এবং নিরাপদে। এটি ব্যবহারকারী/application এবং প্রকৃত data file-এর মাঝখানে একটি স্তর হিসেবে কাজ করে, যাতে data কীভাবে disk-এ রাখা আছে তা জানতে না হয়। উদাহরণ: MySQL, Oracle, PostgreSQL, SQL Server, MongoDB.
+
+DBMS-এর প্রধান কাজ
+- Data সংরক্ষণ, পরিবর্তন ও অনুসন্ধান (`INSERT`, `UPDATE`, `DELETE`, `SELECT`)
+- Data redundancy কমানো এবং consistency রক্ষা করা
+- Security ও access control — কে কোন data দেখতে পাবে তা নিয়ন্ত্রণ
+- Backup ও recovery, এবং একসাথে অনেক ব্যবহারকারীর জন্য concurrency control
+- Integrity constraint প্রয়োগ করা
+
+Primary key ও Foreign key-এর ভূমিকা
+- `Primary key` নিজের table-এর প্রতিটি row-কে স্বতন্ত্রভাবে চিহ্নিত করে, যেমন `dept_id` in `Department`। এটি `UNIQUE` ও `NOT NULL` — অর্থাৎ `entity integrity` নিশ্চিত করে।
+- `Foreign key` এক table-এর row-কে অন্য table-এর primary key reference করে যুক্ত করে, যেমন `dept_id` in `Employee` referencing `Department(dept_id)`। এটি `referential integrity` নিশ্চিত করে। Foreign key পুনরাবৃত্তি হতে পারে এবং `NULL`-ও হতে পারে।
+
+উদাহরণ
+```
+   Department                      Employee
+   dept_id | dept_name             emp_id | name  | dept_id
+   --------+----------             -------+-------+--------
+      10   | IT                     101   | Karim |   10
+      20   | HR                     102   | Rahim |   10   <- পুনরাবৃত্তি
+                                    103   | Jolil |   20
+       ^                                              ^
+   PRIMARY KEY  <-------------------------------  FOREIGN KEY
+```
+```sql
+-- এই দুটি key থাকার কারণেই table দুটি সঠিকভাবে যুক্ত করা যায়
+SELECT e.name, d.dept_name
+FROM Employee e JOIN Department d ON e.dept_id = d.dept_id;
+```
+- `dept_id = 99` দিয়ে কোনো employee ঢোকানো যাবে না, কারণ সেই department-ই নেই। এভাবেই relational table গুলো connected এবং consistent থাকে।
+
+Points to note
+- `Database` আর `DBMS` এক নয়। Database হলো সংরক্ষিত তথ্যের সংগ্রহ; DBMS হলো সেই তথ্য পরিচালনার software — পরীক্ষায় এই পার্থক্যটি প্রায়ই জানতে চাওয়া হয়।
+
+## 19. What is the Primary key, Candidate key and Super key? *[BOF Assistant Engineer (EEE/ME/CSE) 2021 compact it 921 (ET: N/A)]*
+
+Answer: These three form a hierarchy, each narrower than the one before.
+
+- `Super key` — any set of one or more attributes that uniquely identifies a row. It **may include extra attributes** beyond what is needed.
+- `Candidate key` — a **minimal** super key: remove any attribute and it loses its uniqueness.
+- `Primary key` — the **one** candidate key chosen to identify rows. It is `UNIQUE` and `NOT NULL`.
+
+```
+   +---------------------------------------+
+   |              SUPER KEY                |   many per table
+   |   +-------------------------------+   |
+   |   |       CANDIDATE KEY           |   |   minimal ones only
+   |   |   +-----------------------+   |   |
+   |   |   |     PRIMARY KEY       |   |   |   exactly ONE
+   |   |   +-----------------------+   |   |
+   |   +-------------------------------+   |
+   +---------------------------------------+
+```
+
+Worked example
+```
+   STUDENT(STUD_NO, SNAME, PHONE)
+   STUD_NO unique, PHONE unique, SNAME not unique
+
+   SUPER KEYS     : {STUD_NO}, {PHONE}, {STUD_NO,SNAME},
+                    {PHONE,SNAME}, {STUD_NO,PHONE}, {STUD_NO,PHONE,SNAME}
+
+   CANDIDATE KEYS : {STUD_NO}, {PHONE}
+       Why not {STUD_NO, SNAME}?  Because SNAME can be dropped and
+       {STUD_NO} alone is still unique -> it is not minimal.
+
+   PRIMARY KEY    : STUD_NO      (chosen by the designer)
+   ALTERNATE KEY  : PHONE
+```
+
+| Point | Super key | Candidate key | Primary key |
+|---|---|---|---|
+| Minimal | Not necessarily | Always | Always |
+| Count per table | Many | One or more | Exactly one |
+| NULL allowed | Depends | Usually not | Never |
+| Chosen by designer | No | No | Yes |
+| Enforced by DBMS | No | Only if declared `UNIQUE` | Yes |
+
+Points to note
+- Test for a candidate key in two steps: first check it is unique, then check that no attribute can be removed while it stays unique.
+
+## 20. Difference between Primary key and Unique Key, Drop and Purge, Delete and Truncate. *[RAKUB Assistant Database Administrator 2020 compact it 1013-1014 (ET: E-Zone)]*
+
+Answer: Three separate comparisons are asked. Each is below.
+
+**(a) Primary key vs Unique key**
+
+| Point | Primary key | Unique key |
+|---|---|---|
+| Count per table | Exactly one | Can be several |
+| NULL allowed | **Never** | Usually one NULL allowed |
+| Purpose | Identifies the row | Only prevents duplicate values |
+| Index type | Clustered index (usually) | Non-clustered index |
+- In one line: a primary key is a unique key that **additionally cannot be NULL**, and there can only be one.
+
+**(b) DROP vs PURGE**
+
+| Point | DROP | PURGE |
+|---|---|---|
+| Effect | Removes the table; in Oracle it goes to the recycle bin | Permanently removes it, bypassing the recycle bin |
+| Recoverable | Yes, via `FLASHBACK` (Oracle) | No |
+| Space released | Not immediately | Immediately |
+```sql
+DROP TABLE Employee;             -- goes to recycle bin, recoverable
+DROP TABLE Employee PURGE;       -- gone forever, no recovery
+PURGE RECYCLEBIN;                -- empties the whole recycle bin
+```
+
+**(c) DELETE vs TRUNCATE**
+
+| Aspect | DELETE | TRUNCATE |
+|---|---|---|
+| What it removes | Chosen rows | All rows |
+| Command type | **DML** | **DDL** |
+| `WHERE` clause | Supported | Not supported |
+| Table structure | Kept | Kept |
+| Speed | Slower for large deletions | Faster for clearing all rows |
+| Rollback | Possible before commit | Usually not |
+```sql
+DELETE FROM employee WHERE employee_id = 5;   -- removes one row
+DELETE FROM employee;                         -- removes all rows, slowly
+TRUNCATE TABLE employee;                      -- empties the table, fast
+```
+
+The whole family in one picture
+```
+   DELETE FROM  -> removes chosen rows   (table stays, undoable, filterable)
+   TRUNCATE     -> empties the table     (table stays, fast, not undoable)
+   DROP TABLE   -> removes the table     (structure gone too)
+   PURGE        -> makes the removal permanent, no recycle bin
+```
+
+Points to note
+- `TRUNCATE` is a DDL command even though it removes rows, because it deallocates whole data pages instead of deleting rows one by one. That is exactly why it is faster and cannot normally be rolled back.
+
+## 21. Example Foreign key in RDBMS. *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1035 (ET: BUET)]*
+
+Answer: A `foreign key` is a column in one table that references the primary key of another table, so every value in it must already exist in the parent table. It links data between two tables.
+
+```sql
+CREATE TABLE Department (
+    dept_id   INT PRIMARY KEY,
+    dept_name VARCHAR(50)
+);
+
+CREATE TABLE Employee (
+    emp_id  INT PRIMARY KEY,
+    name    VARCHAR(50),
+    dept_id INT,
     FOREIGN KEY (dept_id) REFERENCES Department(dept_id)
-    ON DELETE SET NULL
-    ON UPDATE CASCADE;
-    ```
-
-    A second common example — the many-to-many case
-    ```sql
-    CREATE TABLE Student_Course (
-        STUD_NO   INT,
-        COURSE_NO VARCHAR(10),
-        PRIMARY KEY (STUD_NO, COURSE_NO),
-        FOREIGN KEY (STUD_NO)   REFERENCES Student(STUD_NO),
-        FOREIGN KEY (COURSE_NO) REFERENCES Course(COURSE_NO)
-    );
-    ```
-    This table has **two** foreign keys — a table may have many, unlike a primary key.
-
-    Points to note
-    - Give the constraint a name (`fk_emp_dept`) so it can be dropped or reported on clearly later.
-    - `ON DELETE SET NULL` requires the foreign key column to be nullable. If it is declared `NOT NULL` the action fails, because the database cannot write the NULL.
-
-22. **What is the difference between primary key and candidate key? Explain the foreign key with an example.** *[Bangladesh Competition Commission Programmer 2019 compact it 1061-1062 (ET: DU)]*
-
-    Answer: **Primary key vs candidate key**
-
-    A `candidate key` is any minimal unique identifier a table has; a `primary key` is the one candidate key actually **chosen** to be the official identifier. So a primary key is always a candidate key, but a table may have other candidate keys — the `alternate keys` — that were not chosen.
-
-    | Point | Candidate key | Primary key |
-    |---|---|---|
-    | Count per table | Several possible | Exactly one |
-    | Chosen by designer | No — it is a property of the data | Yes — a deliberate decision |
-    | NULL | Usually not allowed | **Never** allowed |
-    | Enforced by DBMS | Only if declared `UNIQUE` | Always, automatically |
-
-    ```
-       STUDENT(STUD_NO, SNAME, PHONE)
-          STUD_NO unique -> candidate key
-          PHONE   unique -> candidate key
-          choose STUD_NO -> PRIMARY KEY
-          PHONE          -> alternate key
-    ```
-
-    **Foreign key, with an example**
-
-    A foreign key is a column that references another table's primary key, guaranteeing the referenced row exists. It may repeat and may be `NULL`.
-    ```sql
-    CREATE TABLE Customer (
-        customer_id INT PRIMARY KEY,
-        name        VARCHAR(50)
-    );
-
-    CREATE TABLE Loan (
-        loan_id     INT PRIMARY KEY,
-        customer_id INT,
-        amount      DECIMAL(12,2),
-        FOREIGN KEY (customer_id) REFERENCES Customer(customer_id)
-    );
-    ```
-    ```
-       Customer                    Loan
-       customer_id | name          loan_id | customer_id | amount
-       ------------+------         --------+-------------+--------
-           1       | Karim           9001  |      1      | 500000
-           2       | Rahim           9002  |      1      | 200000  <- repeats
-                                     9003  |      2      | 750000
-
-       A loan for customer_id = 7 would be REJECTED,
-       because no such customer exists.
-    ```
-    This guarantees every loan belongs to a customer who genuinely exists — the bank can never hold a loan with nobody responsible for it.
-
-23. **(খ) Candidate key and Composite key কাকে বলে?** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1069 (ET: N/A)]*
-
-    Answer:
-    - `Candidate key` — একটি **minimal super key**, অর্থাৎ এমন সবচেয়ে ছোট attribute set যা প্রতিটি row-কে স্বতন্ত্রভাবে চিহ্নিত করতে পারে। এর কোনো attribute বাদ দিলেই uniqueness নষ্ট হয়ে যায়। একটি table-এ একাধিক candidate key থাকতে পারে।
-    - `Composite key` — **দুই বা ততোধিক attribute** মিলে তৈরি একটি key। যখন কোনো একক column একা unique হয় না, তখন এটি দরকার হয়, এবং এটি primary key হিসেবেও কাজ করতে পারে।
-
-    Candidate key উদাহরণ
-    ```
-       STUDENT(STUD_NO, SNAME, PHONE)
-          STUD_NO সবসময় আলাদা -> candidate key
-          PHONE   সবসময় আলাদা -> candidate key
-          SNAME   পুনরাবৃত্তি হতে পারে -> key নয়
-
-       {STUD_NO, SNAME} unique হলেও candidate key নয়,
-       কারণ SNAME বাদ দিলেও {STUD_NO} একাই যথেষ্ট — এটি minimal নয়।
-    ```
-
-    Composite key উদাহরণ
-    ```
-       STUDENT_COURSE(STUD_NO, COURSE_NO, COURSE_NAME)
-
-       STUD_NO | COURSE_NO | COURSE_NAME
-       --------+-----------+------------
-          1    |  CSE101   | DBMS
-          1    |  CSE102   | OS          <- STUD_NO পুনরাবৃত্তি
-          2    |  CSE101   | DBMS        <- COURSE_NO পুনরাবৃত্তি
-
-       STUD_NO   একা unique নয়
-       COURSE_NO একা unique নয়
-       (STUD_NO, COURSE_NO) একসাথে unique  -> COMPOSITE KEY
-    ```
-    ```sql
-    CREATE TABLE Student_Course (
-        STUD_NO     INT,
-        COURSE_NO   VARCHAR(10),
-        COURSE_NAME VARCHAR(50),
-        PRIMARY KEY (STUD_NO, COURSE_NO)   -- composite primary key
-    );
-    ```
-
-    Points to note
-    - Composite key মূলত many-to-many সম্পর্কের junction table-এ স্বাভাবিকভাবে আসে — এক ছাত্র অনেক কোর্সে, এক কোর্সে অনেক ছাত্র।
-    - Composite key থাকলেও primary key **একটিই** — এটি শুধু একাধিক column নিয়ে গঠিত।
-
-24. **(b) What happens when someone tries to delete an entry of a table that has referential integrity constraint? Explain with example.** *[BPSC Assistant Programmer (CSE) 2019 compact it 1136-1138 (ET: N/A)]*
-
-    Answer: If the row is referenced by a foreign key in another table, deleting it would create a `referential integrity` violation — a child row pointing at a parent that no longer exists. What actually happens depends on the `ON DELETE` rule defined for that foreign key.
-
-    The three possible actions
-
-    | Rule | What happens when the parent row is deleted |
-    |---|---|
-    | `RESTRICT` / `NO ACTION` (default) | The delete is **rejected** with a foreign key constraint error |
-    | `ON DELETE CASCADE` | The parent row **and all dependent child rows** are deleted together |
-    | `ON DELETE SET NULL` (or SET DEFAULT) | The parent row is deleted; the children's foreign key becomes `NULL` (or a default value) |
-
-    Worked example
-    ```
-       Department (parent)             Employee (child)
-       dept_id | dept_name             emp_id | name  | dept_id
-       --------+----------             -------+-------+--------
-          10   | IT                     101   | Karim |   10
-          20   | HR                     102   | Rahim |   10
-                                        103   | Jolil |   20
-
-       Command:  DELETE FROM Department WHERE dept_id = 10;
-    ```
-    ```
-       Case 1 - RESTRICT (the default)
-          ERROR 1451: Cannot delete or update a parent row:
-                      a foreign key constraint fails
-          Nothing changes. Employees 101 and 102 still reference dept 10.
-
-       Case 2 - ON DELETE CASCADE
-          Department 10 is deleted,
-          AND employees 101 and 102 are deleted automatically.
-          Remaining Employee: 103 Jolil, dept 20.
-
-       Case 3 - ON DELETE SET NULL
-          Department 10 is deleted.
-          Employees 101 and 102 remain, but their dept_id becomes NULL.
-          emp_id | name  | dept_id
-          -------+-------+--------
-           101   | Karim |  NULL
-           102   | Rahim |  NULL
-    ```
-
-    How the rule is declared
-    ```sql
-    CREATE TABLE Employee (
-        emp_id  INT PRIMARY KEY,
-        name    VARCHAR(50),
-        dept_id INT,
-        FOREIGN KEY (dept_id) REFERENCES Department(dept_id)
-            ON DELETE CASCADE          -- or SET NULL, or RESTRICT
-    );
-    ```
-
-    Points to note
-    - The whole purpose of this behaviour is `referential integrity` — the database refuses to leave `orphan` rows behind.
-    - `CASCADE` is powerful but dangerous: deleting one department can silently wipe out hundreds of employee records. Many organisations prefer `RESTRICT` plus a deliberate two-step delete, or a `soft delete` (an `is_active` flag) instead.
-    - `ON DELETE SET NULL` fails if the foreign key column is also declared `NOT NULL`, because the database then cannot write the NULL.
-
-25. **What is foreign key? When foreign key used?** *[WZPDCL Assistant Engineer (CSE) 2019 compact it 1152 (ET: KUET)]*
-
-    Answer: A `foreign key` is a column (or group of columns) that **links data between two tables** by referencing a column — usually the primary key — of another table. The table holding the foreign key is the `child`; the table being referenced is the `parent`.
-
-    When a foreign key is used
-    - Whenever two tables need to be **related** — connecting each `Order` to the `Customer` who placed it, or each `Employee` to their `Department`.
-    - To model a **one-to-many** relationship: the foreign key goes in the "many" table. One department has many employees, so `dept_id` sits in `Employee`.
-    - To model a **many-to-many** relationship through a junction table holding **two** foreign keys, such as `Student_Course(STUD_NO, COURSE_NO)`.
-    - To **avoid duplicating data** — the department name is stored once in `Department`, not repeated in every employee row.
-    - To **protect referential integrity**, so a row can never reference a parent record that does not exist.
-
-    Example
-    ```sql
-    CREATE TABLE Employee (
-        emp_id  INT PRIMARY KEY,
-        name    VARCHAR(50),
-        dept_id INT,
-        FOREIGN KEY (dept_id) REFERENCES Department(dept_id)
-    );
-    ```
-    ```
-       Department (parent)             Employee (child)
-       dept_id | dept_name             emp_id | name  | dept_id
-       --------+----------             -------+-------+--------
-          10   | IT                     101   | Karim |   10
-          20   | HR                     102   | Rahim |   10
-                                        103   | Jolil |   20
-
-       One department  ->  many employees   (one-to-many)
-       The foreign key always sits on the MANY side.
-    ```
-
-    Points to note
-    - A foreign key **may be NULL**, which means "not linked to any parent yet" — an employee not yet assigned to a department. This is a key difference from a primary key, which can never be NULL.
-    - A foreign key **may repeat**, and a table may hold **several** foreign keys.
-    - A foreign key may reference the **same** table, called a `self-referencing` foreign key. The classic case is `Employee(emp_id, manager_id)` where `manager_id` references `Employee(emp_id)`.
-
-26. **Difference between primary key, foreign key and candidate key.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1162 (ET: N/A)]*
-
-    Answer: The three keys differ in **where they work** and **how many a table may have**.
-
-    | Point | Primary key | Foreign key | Candidate key |
-    |---|---|---|---|
-    | Role | Uniquely identifies rows in its own table | Links to another table's primary key | Any minimal unique identifier, one of which becomes primary |
-    | Count per table | Exactly one | Can be several | Can be several |
-    | Duplicates | Never | **Allowed** | Never |
-    | NULL | Never | **Allowed** | Usually not |
-    | Scope | Within its own table | Across two tables | Within its own table |
-    | Enforced by DBMS | Always | Always, once declared | Only if declared `UNIQUE` |
-    | Integrity type | Entity integrity | Referential integrity | — |
-
-    One example covering all three
-    ```
-       STUDENT(STUD_NO, SNAME, PHONE)
-          STUD_NO, PHONE both unique -> both CANDIDATE keys
-          STUD_NO chosen             -> PRIMARY key
-          PHONE left over            -> alternate key
-
-       STUDENT_COURSE(STUD_NO, COURSE_NO)
-          STUD_NO -> FOREIGN key referencing STUDENT(STUD_NO)
-
-       STUDENT                       STUDENT_COURSE
-       STUD_NO | SNAME | PHONE       STUD_NO | COURSE_NO
-       --------+-------+-------      --------+----------
-          1    | Karim | 017..          1    |  CSE101
-          2    | Rahim | 018..          1    |  CSE102   <- repeats here
-                                        2    |  CSE101
-    ```
-    The same column `STUD_NO` is a primary key in `STUDENT` (never repeats) and a foreign key in `STUDENT_COURSE` (repeats freely). **The role depends on the table it sits in.**
-
-    Points to note
-    - Order of reasoning: candidate keys exist because of the **data**; the primary key exists because of a **designer's choice**; the foreign key exists because of a **relationship between tables**.
-
-27. **Define weak Entity? What are the difference between primary key and super key?** *[Palli Sanchay Bank Programmer 2018 compact it 1171 (ET: N/A)]*
-
-    Answer: **Weak entity**
-
-    A `weak entity` is an entity that **cannot exist on its own** — it depends on a `strong entity` for its existence. It has no primary key of its own; instead it has a `partial key` (also called a **discriminator**), which must be combined with the strong entity's primary key to identify a row.
-
-    How it is drawn in an ER diagram
-    - A **strong entity** is a single rectangle; a **weak entity** is a `double rectangle`.
-    - A relationship between two strong entities is a single diamond; the `identifying relationship` joining a weak entity to its owner is a `double diamond`.
-    - The partial key attribute is shown with a **dotted underline**.
-    - The weak entity's participation is **total**, drawn as a double line.
-
-    ```
-       +------------+      //            \\      +==============+
-       |    LOAN    |-----<<  LOAN PAYMENT  >>===||   PAYMENT    ||
-       +------------+      \\            //      +==============+
-        ( )loan_no          identifying            (payment_no)
-         underlined         relationship            dotted = partial key
-         = primary key      (double diamond)       ( )payment_date
-                                                   ( )amount
-    ```
-    - `PAYMENT` cannot exist without a `LOAN`. `payment_no` alone is not unique — every loan has its own payment 1, 2, 3. The full key is **(loan_no, payment_no)**.
-    - Other examples: a `Dependent` of an employee, a `Room` in a hotel, an order line inside an order.
-
-    | Point | Strong entity | Weak entity |
-    |---|---|---|
-    | Primary key | Has its own | Has none — only a partial key |
-    | Existence | Independent | Depends on the owner entity |
-    | Symbol | Single rectangle | Double rectangle |
-    | Relationship symbol | Single diamond | Double diamond (identifying) |
-    | Participation | May be partial | Always total |
-
-    **Primary key vs super key**
-
-    | Point | Primary key | Super key |
-    |---|---|---|
-    | Minimality | Minimal — nothing can be removed | May hold extra, unnecessary attributes |
-    | Count per table | Exactly one | Can be many |
-    | NULL | Never | Depends on its attributes |
-    | Chosen | Yes, by the designer | No — just a property of the data |
-
-    - A super key is any attribute set that uniquely identifies a row, possibly with extra unneeded attributes.
-    - A primary key is the minimal super key (a candidate key) chosen as the official identifier. Every primary key is a super key, but not every super key is minimal enough to be one. For `STUDENT(STUD_NO, SNAME, PHONE)`, `{STUD_NO, SNAME}` is a super key but not a primary key, because `SNAME` is unnecessary.
-
-28. **Difference between Super Key and UNIQUE key?** *[Pubali Bank Ltd. Senior Officer (SD) 2018 compact it 1174 (ET: N/A)]*
-
-    Answer: The key difference is that a `super key` is a **theoretical idea** about the data, while a `unique key` is a **real constraint** the DBMS enforces.
-
-    | Point | Super key | Unique key |
-    |---|---|---|
-    | Concept | A logical notion — any attribute set that uniquely identifies rows | An actual database constraint |
-    | Minimality | May contain unnecessary extra attributes | Declared explicitly on specific column(s) |
-    | NULL | Not directly relevant | Usually allows one NULL value |
-    | Enforcement | Not enforced; it is just a property | Enforced automatically on every insert and update |
-    | Exists in | ER/relational theory, during design | The physical database, after `CREATE TABLE` |
-    | Count | Many per relation | As many as the designer declares |
-
-    Example showing the difference
-    ```
-       STUDENT(STUD_NO, SNAME, PHONE)
-
-       SUPER KEYS (theory) : {STUD_NO}, {PHONE}, {STUD_NO,SNAME},
-                             {PHONE,SNAME}, {STUD_NO,PHONE,SNAME} ...
-                             Nobody declares these. They simply ARE
-                             super keys because the data is unique.
-
-       UNIQUE KEYS (reality) : only what you actually write:
-    ```
-    ```sql
-    CREATE TABLE Student (
-        STUD_NO INT PRIMARY KEY,
-        SNAME   VARCHAR(50),
-        PHONE   VARCHAR(15) UNIQUE     -- THIS is a unique key
-    );
-    ```
-    Here `{STUD_NO, SNAME}` is still a super key in theory, but the database enforces nothing on that pair. Only `STUD_NO` and `PHONE` are actually protected.
-
-    Points to note
-    - Super keys are **discovered** during design, from the functional dependencies. Unique keys are **declared** during implementation, in DDL.
-    - A unique key is always a super key, because enforcing uniqueness on a column makes that column identify rows uniquely. The reverse is not true — most super keys are never declared.
-
-29. **Define Super key and Primary key.** *[Jiban Bima Corporation Assistant Programmer 2018 compact it 1211 (ET: N/A)]*
-
-    Answer:
-    - `Super key` — any set of one or more attributes that, taken together, uniquely identify a row in a relation. It **may contain extra attributes** that are not actually needed for identification.
-    - `Primary key` — the candidate (minimal) super key selected to be the table's main, permanent identifier. It is `UNIQUE` and can never be `NULL`.
-
-    Worked example
-    ```
-       STUDENT(STUD_NO, SNAME, ADDRESS, PHONE)
-       STUD_NO unique, PHONE unique
-
-       SUPER KEYS      : {STUD_NO}
-                         {PHONE}
-                         {STUD_NO, SNAME}          <- SNAME unnecessary
-                         {STUD_NO, ADDRESS}
-                         {PHONE, SNAME}
-                         {STUD_NO, SNAME, ADDRESS, PHONE}
-                         ... any set containing STUD_NO or PHONE
-
-       MINIMAL ones    : {STUD_NO}, {PHONE}        <- candidate keys
-
-       PRIMARY KEY     : STUD_NO                   <- one is chosen
-    ```
-
-    | Point | Super key | Primary key |
-    |---|---|---|
-    | Minimal | Not necessarily | Always |
-    | Count per table | Many | Exactly one |
-    | NULL allowed | Depends | Never |
-    | Declared in SQL | No | Yes, with `PRIMARY KEY` |
-    | Enforced by DBMS | No | Yes |
-
-    Points to note
-    - The route from one to the other: take all super keys → keep only the minimal ones (candidate keys) → choose one of those (primary key).
-    - A good primary key is short, stable and never `NULL` — which is why `STUD_NO` is chosen over `PHONE`, since a phone number can change.
-
-30. **What are the difference among Candidate key, Primary key and Foreign key?** *[Investment Corporation Bangladesh Assistant Programmer 2017 compact it 1216 (ET: N/A)]*
-
-    Answer: The three differ in whether they identify a row at all, and whether they work inside one table or across two.
-
-    | Point | Candidate key | Primary key | Foreign key |
-    |---|---|---|---|
-    | Definition | A minimal unique identifier | The chosen candidate key | References another table's primary key |
-    | Count per table | Several possible | Exactly one | Several possible |
-    | Purpose | A potential row identifier | The actual row identifier | Establishes an inter-table relationship |
-    | Duplicates allowed | No | No | **Yes** |
-    | NULL allowed | Usually no | **Never** | **Yes** |
-    | Scope | Its own table | Its own table | Two tables |
-    | Integrity enforced | — | Entity integrity | Referential integrity |
-
-    One schema showing all three
-    ```
-       STUDENT(STUD_NO, SNAME, PHONE)
-          STUD_NO unique  -> CANDIDATE key
-          PHONE   unique  -> CANDIDATE key
-          STUD_NO chosen  -> PRIMARY key
-          PHONE           -> alternate key
-
-       STUDENT_COURSE(STUD_NO, COURSE_NO, MARKS)
-          STUD_NO -> FOREIGN key referencing STUDENT(STUD_NO)
-    ```
-    ```sql
-    CREATE TABLE Student (
-        STUD_NO INT PRIMARY KEY,
-        SNAME   VARCHAR(50),
-        PHONE   VARCHAR(15) UNIQUE
-    );
-
-    CREATE TABLE Student_Course (
-        STUD_NO   INT,
-        COURSE_NO VARCHAR(10),
-        MARKS     INT,
-        PRIMARY KEY (STUD_NO, COURSE_NO),
-        FOREIGN KEY (STUD_NO) REFERENCES Student(STUD_NO)
-    );
-    ```
-
-    Points to note
-    - Candidate keys come from the **data** (which columns happen to be unique); the primary key comes from a **decision**; the foreign key comes from a **relationship**.
-    - Every primary key is a candidate key. A foreign key is neither — it does not identify rows at all.
-
-31. **Explain with examples: Candidate key, foreign key and horizontal scaling.** *[Agrani Bank Ltd. Senior Officer (IT) 2017 compact it 1223 (ET: N/A)]*
-
-    Answer: Three unrelated terms are asked; each is explained with an example below.
-
-    **(a) Candidate key**
-
-    A **minimal** super key — the smallest attribute set that can uniquely identify each row. A table may have several.
-    ```
-       STUDENT(STUD_NO, SNAME, PHONE)
-          STUD_NO unique -> candidate key
-          PHONE   unique -> candidate key
-          SNAME   repeats -> not a key
-
-       {STUD_NO, SNAME} is unique too, but NOT a candidate key,
-       because dropping SNAME still leaves {STUD_NO} unique
-       -> it is not minimal.
-    ```
-    One candidate key becomes the `primary key`; the rest become `alternate keys`.
-
-    **(b) Foreign key**
-
-    A column referencing another table's primary key, which guarantees the referenced row exists. It may repeat and may be `NULL`.
-    ```sql
-    CREATE TABLE Employee (
-        emp_id  INT PRIMARY KEY,
-        name    VARCHAR(50),
-        dept_id INT,
-        FOREIGN KEY (dept_id) REFERENCES Department(dept_id)
-    );
-    ```
-    ```
-       Department              Employee
-       dept_id | name          emp_id | name  | dept_id
-       --------+------         -------+-------+--------
-          10   | IT             101   | Karim |   10
-          20   | HR             102   | Rahim |   20
-
-       dept_id = 99 would be rejected - no such department exists.
-    ```
-
-    **(c) Horizontal scaling**
-
-    `Horizontal scaling` (scale **out**) means adding **new servers** to the existing pool of machines. It is used when adding more resources to a single machine can no longer meet the demand. The opposite, `vertical scaling` (scale **up**), adds more power — CPU or RAM — to the existing machine.
-    ```
-       Vertical scaling (scale UP)      Horizontal scaling (scale OUT)
-
-          +-----------+                   +----+  +----+  +----+
-          |  1 server |                   | S1 |  | S2 |  | S3 |
-          |  4 -> 32  |                   +----+  +----+  +----+
-          |  CPU core |                   add more machines
-          +-----------+
-    ```
-
-    | Aspect | Vertical scaling | Horizontal scaling |
-    |---|---|---|
-    | Direction of growth | Expands the existing machine | Expands the number of machines |
-    | Upgrade ease | Harder, may cause downtime | Easier |
-    | Implementation | Easy | Difficult |
-    | Cost | Cheaper | Costlier — whole server racks are added |
-    | Time required | Less | More |
-    | Resilience | Single point of failure | High resilience and fault tolerance |
-    | Example databases | MySQL, Amazon RDS | Cassandra, MongoDB, Google Cloud Spanner |
-
-    - In short: vertical scaling is simpler and cheaper but has a hardware ceiling and one point of failure; horizontal scaling is complex and costly but far more resilient.
-
-32. **Write down the differences between super key and candidate key with example.** *[Agrani Bank Ltd. Officer (ICT) 2017 compact it 1225 (ET: N/A)]*
-
-    Answer: The only real difference is `minimality` — a super key may carry extra attributes that are not needed, while a candidate key carries none.
-
-    | Aspect | Super key | Candidate key |
-    |---|---|---|
-    | Minimality | May contain redundant attributes | Contains only the attributes needed |
-    | Relation to the other | Every candidate key **is** a super key | Not every super key is a candidate key |
-    | Count per relation | More | Fewer; one of them is chosen as primary key |
-    | Reducible | Yes, often | No — removing anything breaks uniqueness |
-
-    Worked example
-    ```
-       STUDENT(STUD_NO, SNAME, ADDRESS, PHONE)
-       STUD_NO unique, PHONE unique
-
-       SUPER KEYS :
-          {STUD_NO}                     <- also minimal
-          {PHONE}                       <- also minimal
-          {STUD_NO, SNAME}              <- SNAME unnecessary
-          {STUD_NO, ADDRESS}            <- ADDRESS unnecessary
-          {PHONE, SNAME}                <- SNAME unnecessary
-          {STUD_NO, SNAME, ADDRESS, PHONE}
-
-       CANDIDATE KEYS (the minimal ones only):
-          {STUD_NO}
-          {PHONE}
-    ```
-
-    The test for minimality
-    ```
-       Take  {STUD_NO, SNAME}
-          remove SNAME -> {STUD_NO}  still unique?  YES
-          -> so it was NOT minimal -> not a candidate key
-
-       Take  {STUD_NO}
-          remove STUD_NO -> {}       still unique?  NO
-          -> nothing can be removed -> IS a candidate key
-    ```
-
-    How to find them from functional dependencies
-    ```
-       1. For an attribute set, work out which attributes it determines
-       2. If it determines ALL attributes -> it is a SUPER KEY
-       3. If no proper subset of it is also a super key
-          -> it is a CANDIDATE KEY
-    ```
-
-    Points to note
-    - Counting shortcut: if a relation has `n` attributes and `{A}` is a candidate key, then `2^(n-1)` super keys contain `A`, because any subset of the remaining attributes can be added to it.
-
-33. **What do you mean by primary key and foreign key?** *[Multiple Ministry Assistant Programmer 2017 compact it 1230 (ET: N/A)]*
-
-    Answer:
-    - `Primary key` — the column (or columns) chosen to uniquely identify every row of a table. It combines `UNIQUE` and `NOT NULL`, so it can never repeat and never be empty.
-    - `Foreign key` — a column in one table that references the primary key of another table, creating a link between the two and enforcing that the referenced value must actually exist. It **may repeat and may be NULL**.
-
-    Example
-    ```sql
-    CREATE TABLE Department (
-        dept_id   INT PRIMARY KEY,
-        dept_name VARCHAR(50)
-    );
-
-    CREATE TABLE Employee (
-        emp_id  INT PRIMARY KEY,
-        name    VARCHAR(50),
-        dept_id INT,
-        FOREIGN KEY (dept_id) REFERENCES Department(dept_id)
-    );
-    ```
-    ```
-       Department                      Employee
-       dept_id | dept_name             emp_id | name  | dept_id
-       --------+----------             -------+-------+--------
-          10   | IT                     101   | Karim |   10
-          20   | HR                     102   | Rahim |   10   <- repeats
-                                        103   | Jolil |   20
-    ```
-
-    | Point | Primary key | Foreign key |
-    |---|---|---|
-    | Identifies | A row in its own table | Nothing — it links to another table |
-    | Unique | Must be | Need not be |
-    | NULL | Never | Allowed |
-    | Count per table | Exactly one | Can be several |
-    | Integrity | Entity integrity | Referential integrity |
-
-    What each one blocks
-    ```
-       INSERT INTO Employee VALUES (101, 'Nadia', 20);
-           -> REJECTED: emp_id 101 already exists
-
-       INSERT INTO Employee VALUES (104, 'Nadia', 99);
-           -> REJECTED: department 99 does not exist
-    ```
-
-    Points to note
-    - The two together are what make a database **relational**: the primary key gives each row an identity, and the foreign key uses that identity to connect tables, so data is stored once and joined when needed.
-
-34. **Define ‘integrity rules’ of database systems. Write a SQL query to get the second highest salary from Employee table.** *[Bangladesh Bank Assistant Programmer 2016 compact it 1265 (ET: N/A)]*
-
-    Answer: **Integrity rules of database systems**
-
-    `Integrity rules` are constraints that keep the data correct, consistent and meaningful at all times. The relational model defines three main ones.
-
-    - `Entity integrity` — the primary key of a table must be **unique** and can never be `NULL`. Without it a row could not be identified at all.
-    - `Referential integrity` — a foreign key value must either be `NULL` or match an existing primary key value in the referenced table. This prevents `orphan` rows. When a delete would break it, the options are `restrict`, `cascade`, or `set NULL / set default`.
-    - `Domain integrity` — every column's value must come from its declared data type and allowed range. For example, `age` must be a positive integer.
-
-    Two more that are often added
-    - `Key integrity` — every table should have a primary key, and `UNIQUE` constraints must hold.
-    - `User-defined (business) integrity` — rules specific to the organisation, such as "salary cannot exceed 500000", enforced with `CHECK` constraints or triggers.
-
-    ```sql
-    CREATE TABLE Employee (
-        emp_id  INT PRIMARY KEY,                         -- entity integrity
-        name    VARCHAR(50) NOT NULL,
-        age     INT CHECK (age >= 18),                   -- domain integrity
-        salary  DECIMAL(10,2) CHECK (salary > 0),        -- business rule
-        dept_id INT,
-        FOREIGN KEY (dept_id) REFERENCES Department(dept_id)  -- referential
-    );
-    ```
-
-    **SQL query — second highest salary**
-    ```sql
-    SELECT MAX(salary) AS second_highest
+);
+```
+Here `dept_id` in `Employee` is a foreign key referencing `Department`'s primary key, so every employee must belong to a department that actually exists.
+
+What it enforces
+```
+   Department (parent)             Employee (child)
+   dept_id | dept_name             emp_id | name  | dept_id
+   --------+----------             -------+-------+--------
+      10   | IT                     101   | Karim |   10
+      20   | HR                     102   | Rahim |   10   <- repeats, allowed
+                                    103   | Jolil |   20
+
+   INSERT INTO Employee VALUES (104, 'Nadia', 99);
+       -> ERROR: foreign key constraint fails
+          (department 99 does not exist)
+
+   DELETE FROM Department WHERE dept_id = 10;
+       -> ERROR: employees 101 and 102 still reference it
+```
+
+Adding a foreign key to an existing table
+```sql
+ALTER TABLE Employee
+ADD CONSTRAINT fk_emp_dept
+FOREIGN KEY (dept_id) REFERENCES Department(dept_id)
+ON DELETE SET NULL
+ON UPDATE CASCADE;
+```
+
+A second common example — the many-to-many case
+```sql
+CREATE TABLE Student_Course (
+    STUD_NO   INT,
+    COURSE_NO VARCHAR(10),
+    PRIMARY KEY (STUD_NO, COURSE_NO),
+    FOREIGN KEY (STUD_NO)   REFERENCES Student(STUD_NO),
+    FOREIGN KEY (COURSE_NO) REFERENCES Course(COURSE_NO)
+);
+```
+This table has **two** foreign keys — a table may have many, unlike a primary key.
+
+Points to note
+- Give the constraint a name (`fk_emp_dept`) so it can be dropped or reported on clearly later.
+- `ON DELETE SET NULL` requires the foreign key column to be nullable. If it is declared `NOT NULL` the action fails, because the database cannot write the NULL.
+
+## 22. What is the difference between primary key and candidate key? Explain the foreign key with an example. *[Bangladesh Competition Commission Programmer 2019 compact it 1061-1062 (ET: DU)]*
+
+Answer: **Primary key vs candidate key**
+
+A `candidate key` is any minimal unique identifier a table has; a `primary key` is the one candidate key actually **chosen** to be the official identifier. So a primary key is always a candidate key, but a table may have other candidate keys — the `alternate keys` — that were not chosen.
+
+| Point | Candidate key | Primary key |
+|---|---|---|
+| Count per table | Several possible | Exactly one |
+| Chosen by designer | No — it is a property of the data | Yes — a deliberate decision |
+| NULL | Usually not allowed | **Never** allowed |
+| Enforced by DBMS | Only if declared `UNIQUE` | Always, automatically |
+
+```
+   STUDENT(STUD_NO, SNAME, PHONE)
+      STUD_NO unique -> candidate key
+      PHONE   unique -> candidate key
+      choose STUD_NO -> PRIMARY KEY
+      PHONE          -> alternate key
+```
+
+**Foreign key, with an example**
+
+A foreign key is a column that references another table's primary key, guaranteeing the referenced row exists. It may repeat and may be `NULL`.
+```sql
+CREATE TABLE Customer (
+    customer_id INT PRIMARY KEY,
+    name        VARCHAR(50)
+);
+
+CREATE TABLE Loan (
+    loan_id     INT PRIMARY KEY,
+    customer_id INT,
+    amount      DECIMAL(12,2),
+    FOREIGN KEY (customer_id) REFERENCES Customer(customer_id)
+);
+```
+```
+   Customer                    Loan
+   customer_id | name          loan_id | customer_id | amount
+   ------------+------         --------+-------------+--------
+       1       | Karim           9001  |      1      | 500000
+       2       | Rahim           9002  |      1      | 200000  <- repeats
+                                 9003  |      2      | 750000
+
+   A loan for customer_id = 7 would be REJECTED,
+   because no such customer exists.
+```
+This guarantees every loan belongs to a customer who genuinely exists — the bank can never hold a loan with nobody responsible for it.
+
+## 23. (খ) Candidate key and Composite key কাকে বলে? *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1069 (ET: N/A)]*
+
+Answer:
+- `Candidate key` — একটি **minimal super key**, অর্থাৎ এমন সবচেয়ে ছোট attribute set যা প্রতিটি row-কে স্বতন্ত্রভাবে চিহ্নিত করতে পারে। এর কোনো attribute বাদ দিলেই uniqueness নষ্ট হয়ে যায়। একটি table-এ একাধিক candidate key থাকতে পারে।
+- `Composite key` — **দুই বা ততোধিক attribute** মিলে তৈরি একটি key। যখন কোনো একক column একা unique হয় না, তখন এটি দরকার হয়, এবং এটি primary key হিসেবেও কাজ করতে পারে।
+
+Candidate key উদাহরণ
+```
+   STUDENT(STUD_NO, SNAME, PHONE)
+      STUD_NO সবসময় আলাদা -> candidate key
+      PHONE   সবসময় আলাদা -> candidate key
+      SNAME   পুনরাবৃত্তি হতে পারে -> key নয়
+
+   {STUD_NO, SNAME} unique হলেও candidate key নয়,
+   কারণ SNAME বাদ দিলেও {STUD_NO} একাই যথেষ্ট — এটি minimal নয়।
+```
+
+Composite key উদাহরণ
+```
+   STUDENT_COURSE(STUD_NO, COURSE_NO, COURSE_NAME)
+
+   STUD_NO | COURSE_NO | COURSE_NAME
+   --------+-----------+------------
+      1    |  CSE101   | DBMS
+      1    |  CSE102   | OS          <- STUD_NO পুনরাবৃত্তি
+      2    |  CSE101   | DBMS        <- COURSE_NO পুনরাবৃত্তি
+
+   STUD_NO   একা unique নয়
+   COURSE_NO একা unique নয়
+   (STUD_NO, COURSE_NO) একসাথে unique  -> COMPOSITE KEY
+```
+```sql
+CREATE TABLE Student_Course (
+    STUD_NO     INT,
+    COURSE_NO   VARCHAR(10),
+    COURSE_NAME VARCHAR(50),
+    PRIMARY KEY (STUD_NO, COURSE_NO)   -- composite primary key
+);
+```
+
+Points to note
+- Composite key মূলত many-to-many সম্পর্কের junction table-এ স্বাভাবিকভাবে আসে — এক ছাত্র অনেক কোর্সে, এক কোর্সে অনেক ছাত্র।
+- Composite key থাকলেও primary key **একটিই** — এটি শুধু একাধিক column নিয়ে গঠিত।
+
+## 24. (b) What happens when someone tries to delete an entry of a table that has referential integrity constraint? Explain with example. *[BPSC Assistant Programmer (CSE) 2019 compact it 1136-1138 (ET: N/A)]*
+
+Answer: If the row is referenced by a foreign key in another table, deleting it would create a `referential integrity` violation — a child row pointing at a parent that no longer exists. What actually happens depends on the `ON DELETE` rule defined for that foreign key.
+
+The three possible actions
+
+| Rule | What happens when the parent row is deleted |
+|---|---|
+| `RESTRICT` / `NO ACTION` (default) | The delete is **rejected** with a foreign key constraint error |
+| `ON DELETE CASCADE` | The parent row **and all dependent child rows** are deleted together |
+| `ON DELETE SET NULL` (or SET DEFAULT) | The parent row is deleted; the children's foreign key becomes `NULL` (or a default value) |
+
+Worked example
+```
+   Department (parent)             Employee (child)
+   dept_id | dept_name             emp_id | name  | dept_id
+   --------+----------             -------+-------+--------
+      10   | IT                     101   | Karim |   10
+      20   | HR                     102   | Rahim |   10
+                                    103   | Jolil |   20
+
+   Command:  DELETE FROM Department WHERE dept_id = 10;
+```
+```
+   Case 1 - RESTRICT (the default)
+      ERROR 1451: Cannot delete or update a parent row:
+                  a foreign key constraint fails
+      Nothing changes. Employees 101 and 102 still reference dept 10.
+
+   Case 2 - ON DELETE CASCADE
+      Department 10 is deleted,
+      AND employees 101 and 102 are deleted automatically.
+      Remaining Employee: 103 Jolil, dept 20.
+
+   Case 3 - ON DELETE SET NULL
+      Department 10 is deleted.
+      Employees 101 and 102 remain, but their dept_id becomes NULL.
+      emp_id | name  | dept_id
+      -------+-------+--------
+       101   | Karim |  NULL
+       102   | Rahim |  NULL
+```
+
+How the rule is declared
+```sql
+CREATE TABLE Employee (
+    emp_id  INT PRIMARY KEY,
+    name    VARCHAR(50),
+    dept_id INT,
+    FOREIGN KEY (dept_id) REFERENCES Department(dept_id)
+        ON DELETE CASCADE          -- or SET NULL, or RESTRICT
+);
+```
+
+Points to note
+- The whole purpose of this behaviour is `referential integrity` — the database refuses to leave `orphan` rows behind.
+- `CASCADE` is powerful but dangerous: deleting one department can silently wipe out hundreds of employee records. Many organisations prefer `RESTRICT` plus a deliberate two-step delete, or a `soft delete` (an `is_active` flag) instead.
+- `ON DELETE SET NULL` fails if the foreign key column is also declared `NOT NULL`, because the database then cannot write the NULL.
+
+## 25. What is foreign key? When foreign key used? *[WZPDCL Assistant Engineer (CSE) 2019 compact it 1152 (ET: KUET)]*
+
+Answer: A `foreign key` is a column (or group of columns) that **links data between two tables** by referencing a column — usually the primary key — of another table. The table holding the foreign key is the `child`; the table being referenced is the `parent`.
+
+When a foreign key is used
+- Whenever two tables need to be **related** — connecting each `Order` to the `Customer` who placed it, or each `Employee` to their `Department`.
+- To model a **one-to-many** relationship: the foreign key goes in the "many" table. One department has many employees, so `dept_id` sits in `Employee`.
+- To model a **many-to-many** relationship through a junction table holding **two** foreign keys, such as `Student_Course(STUD_NO, COURSE_NO)`.
+- To **avoid duplicating data** — the department name is stored once in `Department`, not repeated in every employee row.
+- To **protect referential integrity**, so a row can never reference a parent record that does not exist.
+
+Example
+```sql
+CREATE TABLE Employee (
+    emp_id  INT PRIMARY KEY,
+    name    VARCHAR(50),
+    dept_id INT,
+    FOREIGN KEY (dept_id) REFERENCES Department(dept_id)
+);
+```
+```
+   Department (parent)             Employee (child)
+   dept_id | dept_name             emp_id | name  | dept_id
+   --------+----------             -------+-------+--------
+      10   | IT                     101   | Karim |   10
+      20   | HR                     102   | Rahim |   10
+                                    103   | Jolil |   20
+
+   One department  ->  many employees   (one-to-many)
+   The foreign key always sits on the MANY side.
+```
+
+Points to note
+- A foreign key **may be NULL**, which means "not linked to any parent yet" — an employee not yet assigned to a department. This is a key difference from a primary key, which can never be NULL.
+- A foreign key **may repeat**, and a table may hold **several** foreign keys.
+- A foreign key may reference the **same** table, called a `self-referencing` foreign key. The classic case is `Employee(emp_id, manager_id)` where `manager_id` references `Employee(emp_id)`.
+
+## 26. Difference between primary key, foreign key and candidate key. *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1162 (ET: N/A)]*
+
+Answer: The three keys differ in **where they work** and **how many a table may have**.
+
+| Point | Primary key | Foreign key | Candidate key |
+|---|---|---|---|
+| Role | Uniquely identifies rows in its own table | Links to another table's primary key | Any minimal unique identifier, one of which becomes primary |
+| Count per table | Exactly one | Can be several | Can be several |
+| Duplicates | Never | **Allowed** | Never |
+| NULL | Never | **Allowed** | Usually not |
+| Scope | Within its own table | Across two tables | Within its own table |
+| Enforced by DBMS | Always | Always, once declared | Only if declared `UNIQUE` |
+| Integrity type | Entity integrity | Referential integrity | — |
+
+One example covering all three
+```
+   STUDENT(STUD_NO, SNAME, PHONE)
+      STUD_NO, PHONE both unique -> both CANDIDATE keys
+      STUD_NO chosen             -> PRIMARY key
+      PHONE left over            -> alternate key
+
+   STUDENT_COURSE(STUD_NO, COURSE_NO)
+      STUD_NO -> FOREIGN key referencing STUDENT(STUD_NO)
+
+   STUDENT                       STUDENT_COURSE
+   STUD_NO | SNAME | PHONE       STUD_NO | COURSE_NO
+   --------+-------+-------      --------+----------
+      1    | Karim | 017..          1    |  CSE101
+      2    | Rahim | 018..          1    |  CSE102   <- repeats here
+                                    2    |  CSE101
+```
+The same column `STUD_NO` is a primary key in `STUDENT` (never repeats) and a foreign key in `STUDENT_COURSE` (repeats freely). **The role depends on the table it sits in.**
+
+Points to note
+- Order of reasoning: candidate keys exist because of the **data**; the primary key exists because of a **designer's choice**; the foreign key exists because of a **relationship between tables**.
+
+## 27. Define weak Entity? What are the difference between primary key and super key? *[Palli Sanchay Bank Programmer 2018 compact it 1171 (ET: N/A)]*
+
+Answer: **Weak entity**
+
+A `weak entity` is an entity that **cannot exist on its own** — it depends on a `strong entity` for its existence. It has no primary key of its own; instead it has a `partial key` (also called a **discriminator**), which must be combined with the strong entity's primary key to identify a row.
+
+How it is drawn in an ER diagram
+- A **strong entity** is a single rectangle; a **weak entity** is a `double rectangle`.
+- A relationship between two strong entities is a single diamond; the `identifying relationship` joining a weak entity to its owner is a `double diamond`.
+- The partial key attribute is shown with a **dotted underline**.
+- The weak entity's participation is **total**, drawn as a double line.
+
+```
+   +------------+      //            \\      +==============+
+   |    LOAN    |-----<<  LOAN PAYMENT  >>===||   PAYMENT    ||
+   +------------+      \\            //      +==============+
+    ( )loan_no          identifying            (payment_no)
+     underlined         relationship            dotted = partial key
+     = primary key      (double diamond)       ( )payment_date
+                                               ( )amount
+```
+- `PAYMENT` cannot exist without a `LOAN`. `payment_no` alone is not unique — every loan has its own payment 1, 2, 3. The full key is **(loan_no, payment_no)**.
+- Other examples: a `Dependent` of an employee, a `Room` in a hotel, an order line inside an order.
+
+| Point | Strong entity | Weak entity |
+|---|---|---|
+| Primary key | Has its own | Has none — only a partial key |
+| Existence | Independent | Depends on the owner entity |
+| Symbol | Single rectangle | Double rectangle |
+| Relationship symbol | Single diamond | Double diamond (identifying) |
+| Participation | May be partial | Always total |
+
+**Primary key vs super key**
+
+| Point | Primary key | Super key |
+|---|---|---|
+| Minimality | Minimal — nothing can be removed | May hold extra, unnecessary attributes |
+| Count per table | Exactly one | Can be many |
+| NULL | Never | Depends on its attributes |
+| Chosen | Yes, by the designer | No — just a property of the data |
+
+- A super key is any attribute set that uniquely identifies a row, possibly with extra unneeded attributes.
+- A primary key is the minimal super key (a candidate key) chosen as the official identifier. Every primary key is a super key, but not every super key is minimal enough to be one. For `STUDENT(STUD_NO, SNAME, PHONE)`, `{STUD_NO, SNAME}` is a super key but not a primary key, because `SNAME` is unnecessary.
+
+## 28. Difference between Super Key and UNIQUE key? *[Pubali Bank Ltd. Senior Officer (SD) 2018 compact it 1174 (ET: N/A)]*
+
+Answer: The key difference is that a `super key` is a **theoretical idea** about the data, while a `unique key` is a **real constraint** the DBMS enforces.
+
+| Point | Super key | Unique key |
+|---|---|---|
+| Concept | A logical notion — any attribute set that uniquely identifies rows | An actual database constraint |
+| Minimality | May contain unnecessary extra attributes | Declared explicitly on specific column(s) |
+| NULL | Not directly relevant | Usually allows one NULL value |
+| Enforcement | Not enforced; it is just a property | Enforced automatically on every insert and update |
+| Exists in | ER/relational theory, during design | The physical database, after `CREATE TABLE` |
+| Count | Many per relation | As many as the designer declares |
+
+Example showing the difference
+```
+   STUDENT(STUD_NO, SNAME, PHONE)
+
+   SUPER KEYS (theory) : {STUD_NO}, {PHONE}, {STUD_NO,SNAME},
+                         {PHONE,SNAME}, {STUD_NO,PHONE,SNAME} ...
+                         Nobody declares these. They simply ARE
+                         super keys because the data is unique.
+
+   UNIQUE KEYS (reality) : only what you actually write:
+```
+```sql
+CREATE TABLE Student (
+    STUD_NO INT PRIMARY KEY,
+    SNAME   VARCHAR(50),
+    PHONE   VARCHAR(15) UNIQUE     -- THIS is a unique key
+);
+```
+Here `{STUD_NO, SNAME}` is still a super key in theory, but the database enforces nothing on that pair. Only `STUD_NO` and `PHONE` are actually protected.
+
+Points to note
+- Super keys are **discovered** during design, from the functional dependencies. Unique keys are **declared** during implementation, in DDL.
+- A unique key is always a super key, because enforcing uniqueness on a column makes that column identify rows uniquely. The reverse is not true — most super keys are never declared.
+
+## 29. Define Super key and Primary key. *[Jiban Bima Corporation Assistant Programmer 2018 compact it 1211 (ET: N/A)]*
+
+Answer:
+- `Super key` — any set of one or more attributes that, taken together, uniquely identify a row in a relation. It **may contain extra attributes** that are not actually needed for identification.
+- `Primary key` — the candidate (minimal) super key selected to be the table's main, permanent identifier. It is `UNIQUE` and can never be `NULL`.
+
+Worked example
+```
+   STUDENT(STUD_NO, SNAME, ADDRESS, PHONE)
+   STUD_NO unique, PHONE unique
+
+   SUPER KEYS      : {STUD_NO}
+                     {PHONE}
+                     {STUD_NO, SNAME}          <- SNAME unnecessary
+                     {STUD_NO, ADDRESS}
+                     {PHONE, SNAME}
+                     {STUD_NO, SNAME, ADDRESS, PHONE}
+                     ... any set containing STUD_NO or PHONE
+
+   MINIMAL ones    : {STUD_NO}, {PHONE}        <- candidate keys
+
+   PRIMARY KEY     : STUD_NO                   <- one is chosen
+```
+
+| Point | Super key | Primary key |
+|---|---|---|
+| Minimal | Not necessarily | Always |
+| Count per table | Many | Exactly one |
+| NULL allowed | Depends | Never |
+| Declared in SQL | No | Yes, with `PRIMARY KEY` |
+| Enforced by DBMS | No | Yes |
+
+Points to note
+- The route from one to the other: take all super keys → keep only the minimal ones (candidate keys) → choose one of those (primary key).
+- A good primary key is short, stable and never `NULL` — which is why `STUD_NO` is chosen over `PHONE`, since a phone number can change.
+
+## 30. What are the difference among Candidate key, Primary key and Foreign key? *[Investment Corporation Bangladesh Assistant Programmer 2017 compact it 1216 (ET: N/A)]*
+
+Answer: The three differ in whether they identify a row at all, and whether they work inside one table or across two.
+
+| Point | Candidate key | Primary key | Foreign key |
+|---|---|---|---|
+| Definition | A minimal unique identifier | The chosen candidate key | References another table's primary key |
+| Count per table | Several possible | Exactly one | Several possible |
+| Purpose | A potential row identifier | The actual row identifier | Establishes an inter-table relationship |
+| Duplicates allowed | No | No | **Yes** |
+| NULL allowed | Usually no | **Never** | **Yes** |
+| Scope | Its own table | Its own table | Two tables |
+| Integrity enforced | — | Entity integrity | Referential integrity |
+
+One schema showing all three
+```
+   STUDENT(STUD_NO, SNAME, PHONE)
+      STUD_NO unique  -> CANDIDATE key
+      PHONE   unique  -> CANDIDATE key
+      STUD_NO chosen  -> PRIMARY key
+      PHONE           -> alternate key
+
+   STUDENT_COURSE(STUD_NO, COURSE_NO, MARKS)
+      STUD_NO -> FOREIGN key referencing STUDENT(STUD_NO)
+```
+```sql
+CREATE TABLE Student (
+    STUD_NO INT PRIMARY KEY,
+    SNAME   VARCHAR(50),
+    PHONE   VARCHAR(15) UNIQUE
+);
+
+CREATE TABLE Student_Course (
+    STUD_NO   INT,
+    COURSE_NO VARCHAR(10),
+    MARKS     INT,
+    PRIMARY KEY (STUD_NO, COURSE_NO),
+    FOREIGN KEY (STUD_NO) REFERENCES Student(STUD_NO)
+);
+```
+
+Points to note
+- Candidate keys come from the **data** (which columns happen to be unique); the primary key comes from a **decision**; the foreign key comes from a **relationship**.
+- Every primary key is a candidate key. A foreign key is neither — it does not identify rows at all.
+
+## 31. Explain with examples: Candidate key, foreign key and horizontal scaling. *[Agrani Bank Ltd. Senior Officer (IT) 2017 compact it 1223 (ET: N/A)]*
+
+Answer: Three unrelated terms are asked; each is explained with an example below.
+
+**(a) Candidate key**
+
+A **minimal** super key — the smallest attribute set that can uniquely identify each row. A table may have several.
+```
+   STUDENT(STUD_NO, SNAME, PHONE)
+      STUD_NO unique -> candidate key
+      PHONE   unique -> candidate key
+      SNAME   repeats -> not a key
+
+   {STUD_NO, SNAME} is unique too, but NOT a candidate key,
+   because dropping SNAME still leaves {STUD_NO} unique
+   -> it is not minimal.
+```
+One candidate key becomes the `primary key`; the rest become `alternate keys`.
+
+**(b) Foreign key**
+
+A column referencing another table's primary key, which guarantees the referenced row exists. It may repeat and may be `NULL`.
+```sql
+CREATE TABLE Employee (
+    emp_id  INT PRIMARY KEY,
+    name    VARCHAR(50),
+    dept_id INT,
+    FOREIGN KEY (dept_id) REFERENCES Department(dept_id)
+);
+```
+```
+   Department              Employee
+   dept_id | name          emp_id | name  | dept_id
+   --------+------         -------+-------+--------
+      10   | IT             101   | Karim |   10
+      20   | HR             102   | Rahim |   20
+
+   dept_id = 99 would be rejected - no such department exists.
+```
+
+**(c) Horizontal scaling**
+
+`Horizontal scaling` (scale **out**) means adding **new servers** to the existing pool of machines. It is used when adding more resources to a single machine can no longer meet the demand. The opposite, `vertical scaling` (scale **up**), adds more power — CPU or RAM — to the existing machine.
+```
+   Vertical scaling (scale UP)      Horizontal scaling (scale OUT)
+
+      +-----------+                   +----+  +----+  +----+
+      |  1 server |                   | S1 |  | S2 |  | S3 |
+      |  4 -> 32  |                   +----+  +----+  +----+
+      |  CPU core |                   add more machines
+      +-----------+
+```
+
+| Aspect | Vertical scaling | Horizontal scaling |
+|---|---|---|
+| Direction of growth | Expands the existing machine | Expands the number of machines |
+| Upgrade ease | Harder, may cause downtime | Easier |
+| Implementation | Easy | Difficult |
+| Cost | Cheaper | Costlier — whole server racks are added |
+| Time required | Less | More |
+| Resilience | Single point of failure | High resilience and fault tolerance |
+| Example databases | MySQL, Amazon RDS | Cassandra, MongoDB, Google Cloud Spanner |
+
+- In short: vertical scaling is simpler and cheaper but has a hardware ceiling and one point of failure; horizontal scaling is complex and costly but far more resilient.
+
+## 32. Write down the differences between super key and candidate key with example. *[Agrani Bank Ltd. Officer (ICT) 2017 compact it 1225 (ET: N/A)]*
+
+Answer: The only real difference is `minimality` — a super key may carry extra attributes that are not needed, while a candidate key carries none.
+
+| Aspect | Super key | Candidate key |
+|---|---|---|
+| Minimality | May contain redundant attributes | Contains only the attributes needed |
+| Relation to the other | Every candidate key **is** a super key | Not every super key is a candidate key |
+| Count per relation | More | Fewer; one of them is chosen as primary key |
+| Reducible | Yes, often | No — removing anything breaks uniqueness |
+
+Worked example
+```
+   STUDENT(STUD_NO, SNAME, ADDRESS, PHONE)
+   STUD_NO unique, PHONE unique
+
+   SUPER KEYS :
+      {STUD_NO}                     <- also minimal
+      {PHONE}                       <- also minimal
+      {STUD_NO, SNAME}              <- SNAME unnecessary
+      {STUD_NO, ADDRESS}            <- ADDRESS unnecessary
+      {PHONE, SNAME}                <- SNAME unnecessary
+      {STUD_NO, SNAME, ADDRESS, PHONE}
+
+   CANDIDATE KEYS (the minimal ones only):
+      {STUD_NO}
+      {PHONE}
+```
+
+The test for minimality
+```
+   Take  {STUD_NO, SNAME}
+      remove SNAME -> {STUD_NO}  still unique?  YES
+      -> so it was NOT minimal -> not a candidate key
+
+   Take  {STUD_NO}
+      remove STUD_NO -> {}       still unique?  NO
+      -> nothing can be removed -> IS a candidate key
+```
+
+How to find them from functional dependencies
+```
+   1. For an attribute set, work out which attributes it determines
+   2. If it determines ALL attributes -> it is a SUPER KEY
+   3. If no proper subset of it is also a super key
+      -> it is a CANDIDATE KEY
+```
+
+Points to note
+- Counting shortcut: if a relation has `n` attributes and `{A}` is a candidate key, then `2^(n-1)` super keys contain `A`, because any subset of the remaining attributes can be added to it.
+
+## 33. What do you mean by primary key and foreign key? *[Multiple Ministry Assistant Programmer 2017 compact it 1230 (ET: N/A)]*
+
+Answer:
+- `Primary key` — the column (or columns) chosen to uniquely identify every row of a table. It combines `UNIQUE` and `NOT NULL`, so it can never repeat and never be empty.
+- `Foreign key` — a column in one table that references the primary key of another table, creating a link between the two and enforcing that the referenced value must actually exist. It **may repeat and may be NULL**.
+
+Example
+```sql
+CREATE TABLE Department (
+    dept_id   INT PRIMARY KEY,
+    dept_name VARCHAR(50)
+);
+
+CREATE TABLE Employee (
+    emp_id  INT PRIMARY KEY,
+    name    VARCHAR(50),
+    dept_id INT,
+    FOREIGN KEY (dept_id) REFERENCES Department(dept_id)
+);
+```
+```
+   Department                      Employee
+   dept_id | dept_name             emp_id | name  | dept_id
+   --------+----------             -------+-------+--------
+      10   | IT                     101   | Karim |   10
+      20   | HR                     102   | Rahim |   10   <- repeats
+                                    103   | Jolil |   20
+```
+
+| Point | Primary key | Foreign key |
+|---|---|---|
+| Identifies | A row in its own table | Nothing — it links to another table |
+| Unique | Must be | Need not be |
+| NULL | Never | Allowed |
+| Count per table | Exactly one | Can be several |
+| Integrity | Entity integrity | Referential integrity |
+
+What each one blocks
+```
+   INSERT INTO Employee VALUES (101, 'Nadia', 20);
+       -> REJECTED: emp_id 101 already exists
+
+   INSERT INTO Employee VALUES (104, 'Nadia', 99);
+       -> REJECTED: department 99 does not exist
+```
+
+Points to note
+- The two together are what make a database **relational**: the primary key gives each row an identity, and the foreign key uses that identity to connect tables, so data is stored once and joined when needed.
+
+## 34. Define ‘integrity rules’ of database systems. Write a SQL query to get the second highest salary from Employee table. *[Bangladesh Bank Assistant Programmer 2016 compact it 1265 (ET: N/A)]*
+
+Answer: **Integrity rules of database systems**
+
+`Integrity rules` are constraints that keep the data correct, consistent and meaningful at all times. The relational model defines three main ones.
+
+- `Entity integrity` — the primary key of a table must be **unique** and can never be `NULL`. Without it a row could not be identified at all.
+- `Referential integrity` — a foreign key value must either be `NULL` or match an existing primary key value in the referenced table. This prevents `orphan` rows. When a delete would break it, the options are `restrict`, `cascade`, or `set NULL / set default`.
+- `Domain integrity` — every column's value must come from its declared data type and allowed range. For example, `age` must be a positive integer.
+
+Two more that are often added
+- `Key integrity` — every table should have a primary key, and `UNIQUE` constraints must hold.
+- `User-defined (business) integrity` — rules specific to the organisation, such as "salary cannot exceed 500000", enforced with `CHECK` constraints or triggers.
+
+```sql
+CREATE TABLE Employee (
+    emp_id  INT PRIMARY KEY,                         -- entity integrity
+    name    VARCHAR(50) NOT NULL,
+    age     INT CHECK (age >= 18),                   -- domain integrity
+    salary  DECIMAL(10,2) CHECK (salary > 0),        -- business rule
+    dept_id INT,
+    FOREIGN KEY (dept_id) REFERENCES Department(dept_id)  -- referential
+);
+```
+
+**SQL query — second highest salary**
+```sql
+SELECT MAX(salary) AS second_highest
+FROM Employee
+WHERE salary < (SELECT MAX(salary) FROM Employee);
+```
+The inner query finds the overall highest salary; the outer query then finds the highest salary that is still **less than** that — which is the second highest overall.
+
+Dry run
+```
+   salary : 90000, 85000, 85000, 70000, 50000
+
+   inner query  : MAX(salary)                = 90000
+   outer query  : MAX(salary) WHERE < 90000  = 85000
+
+   Result : 85000
+```
+Note it handles duplicates correctly: two employees earning 85000 still give one answer, 85000.
+
+Other ways to write it
+```sql
+-- using LIMIT / OFFSET (MySQL, PostgreSQL)
+SELECT DISTINCT salary FROM Employee
+ORDER BY salary DESC LIMIT 1 OFFSET 1;
+
+-- using a window function (works in all modern databases)
+SELECT salary FROM (
+    SELECT salary, DENSE_RANK() OVER (ORDER BY salary DESC) AS rnk
     FROM Employee
-    WHERE salary < (SELECT MAX(salary) FROM Employee);
-    ```
-    The inner query finds the overall highest salary; the outer query then finds the highest salary that is still **less than** that — which is the second highest overall.
+) t WHERE rnk = 2;
+```
+- Use `DENSE_RANK`, not `ROW_NUMBER`, when duplicate salaries should share the same rank.
+- If every employee earns the same salary, all three queries correctly return `NULL` or no row, because no second-highest value exists.
 
-    Dry run
-    ```
-       salary : 90000, 85000, 85000, 70000, 50000
+# DBMS Architecture & Features (26)
 
-       inner query  : MAX(salary)                = 90000
-       outer query  : MAX(salary) WHERE < 90000  = 85000
+## DBMS Fundamentals & Advantages (13)
 
-       Result : 85000
-    ```
-    Note it handles duplicates correctly: two employees earning 85000 still give one answer, 85000.
-
-    Other ways to write it
-    ```sql
-    -- using LIMIT / OFFSET (MySQL, PostgreSQL)
-    SELECT DISTINCT salary FROM Employee
-    ORDER BY salary DESC LIMIT 1 OFFSET 1;
-
-    -- using a window function (works in all modern databases)
-    SELECT salary FROM (
-        SELECT salary, DENSE_RANK() OVER (ORDER BY salary DESC) AS rnk
-        FROM Employee
-    ) t WHERE rnk = 2;
-    ```
-    - Use `DENSE_RANK`, not `ROW_NUMBER`, when duplicate salaries should share the same rank.
-    - If every employee earns the same salary, all three queries correctly return `NULL` or no row, because no second-highest value exists.
-
-## DBMS Architecture & Features (26)
-
-### DBMS Fundamentals & Advantages (13)
-
-1. **(a) DBMS এর মূল বৈশিষ্ট্য লিখুন। (b) HTTP ও HTTPS প্রোটোকলের মধ্যে সুরক্ষার দিক থেকে পার্থক্য ব্যাখ্যা করুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
+### 1. (a) DBMS এর মূল বৈশিষ্ট্য লিখুন। (b) HTTP ও HTTPS প্রোটোকলের মধ্যে সুরক্ষার দিক থেকে পার্থক্য ব্যাখ্যা করুন। *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
    Answer:
 
@@ -9074,7 +9371,7 @@ Answer:
    Points to note
    - A password typed on an HTTP page can be read by anyone on the same public Wi-Fi. HTTPS is therefore compulsory for any page handling login or payment, and browsers now mark plain HTTP as "Not secure".
 
-2. **ODBC এর পূর্ণ রূপ কি?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
+### 2. ODBC এর পূর্ণ রূপ কি? *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
    Answer: `ODBC` stands for **Open Database Connectivity**.
 
@@ -9101,7 +9398,7 @@ Answer:
    - A `DSN` (Data Source Name) is the saved configuration holding the driver name, server address, database name and credentials for an ODBC connection.
    - Letting clients connect straight to the database through ODBC is convenient but is also a known security weakness of 2-tier designs, which is one reason 3-tier architecture puts an application server in between.
 
-3. **Data about data is Called __________.** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
+### 3. Data about data is Called __________. *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
    Answer: **Metadata.**
 
@@ -9142,7 +9439,7 @@ Answer:
    - Metadata is what lets the DBMS check your query before running it — it already knows which columns exist and what their types are.
    - Everyday examples outside databases: a photo's date, camera model and GPS tag; a book's title, author and ISBN.
 
-4. **Difference between MSAccess and MS FoxPro in SQL.** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 317 (ET: N/A)]*
+### 4. Difference between MSAccess and MS FoxPro in SQL. *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 317 (ET: N/A)]*
 
    Answer: Both are older Microsoft desktop database products, but MS Access is a GUI-driven relational database while FoxPro grew out of the xBase programming tradition.
 
@@ -9172,7 +9469,7 @@ Answer:
    Points to note
    - Neither is suitable for a modern multi-user or web application. Access struggles beyond a handful of concurrent users, and FoxPro is no longer supported at all. For that work a server-based RDBMS such as MySQL, PostgreSQL, Oracle or SQL Server is used.
 
-5. **(খ) DBMS কী? দুটি সুবিধা লিখুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
+### 5. (খ) DBMS কী? দুটি সুবিধা লিখুন। *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
    Answer: `DBMS` (Database Management System) হলো এমন software যা ডাটাবেজের data পরিচালনা করে। এটি ডাটাবেজ এবং তার ব্যবহারকারী বা application-এর **মাঝখানে** একটি স্তর হিসেবে কাজ করে, যাতে data সুসংগঠিত, সহজলভ্য ও নিরাপদ থাকে। এটি দিয়ে data তৈরি, পরিবর্তন ও উদ্ধার করা যায়। উদাহরণ: MySQL, Oracle, PostgreSQL, Microsoft SQL Server, MongoDB.
 
@@ -9191,7 +9488,7 @@ Answer:
    - `Database` আর `DBMS` এক নয়। **Database** হলো সংরক্ষিত সম্পর্কিত তথ্যের সংগ্রহ; **DBMS** হলো সেই তথ্য পরিচালনার software. পরীক্ষায় এই পার্থক্যটি প্রায়ই জানতে চাওয়া হয়।
    - DBMS-এর অসুবিধাও আছে — software ব্যয়বহুল, বেশি hardware লাগে, এবং জটিলতা বেশি।
 
-6. **What is data about data?** *[BCC Assistant Programmer 11.11.2023 compact it 547 (ET: N/A)]*
+### 6. What is data about data? *[BCC Assistant Programmer 11.11.2023 compact it 547 (ET: N/A)]*
 
    Answer: **Metadata** — data that describes other data.
 
@@ -9225,7 +9522,7 @@ Answer:
    - Metadata is what allows the DBMS to validate a query before running it — it already knows which columns exist and what type each one is.
    - Everyday examples: a photo's date, camera and GPS tag; a book's title, author and ISBN; a file's size and creation date.
 
-7. **What is Database?** *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 compact it 563 (ET: BUET)]*
+### 7. What is Database? *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 compact it 563 (ET: BUET)]*
 
    Answer: A `database` is an organised collection of related data, stored so that it can be efficiently accessed, managed and updated — normally through a `DBMS`.
 
@@ -9262,7 +9559,7 @@ Answer:
    Points to note
    - A database is the **data**; a `DBMS` is the **software** that manages it. The two words are often used loosely, but an exam may ask for the distinction.
 
-8. **(ক) সাধারণ ফাইলভিত্তিক সিস্টেমের চেয়ে DBMS এর সুবিধা কী কী?** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 627 (ET: N/A)]*
+### 8. (ক) সাধারণ ফাইলভিত্তিক সিস্টেমের চেয়ে DBMS এর সুবিধা কী কী? *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 627 (ET: N/A)]*
 
     Answer: ফাইলভিত্তিক সিস্টেমে প্রতিটি application-এর নিজস্ব আলাদা ফাইল থাকে, তাই একই তথ্য বারবার লেখা হয় এবং কোনো কেন্দ্রীয় নিয়ন্ত্রণ থাকে না। DBMS এই সমস্যাগুলোর সমাধান দেয়।
 
@@ -9302,94 +9599,94 @@ Answer:
 
    *A file system gives you bytes; a DBMS gives you **data independence**. Its advantages over flat files: controlled **redundancy**, enforced **integrity constraints**, **concurrent access** by many users, **security** and access control, **backup and recovery**, and a query language instead of hand-written file code. (Diagram: GeeksforGeeks, "DBMS Three Level Architecture".)*
 
-9. **Describe the advantages and disadvantages of DBMS-provided and application provided security.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 684 (ET: N/A)]*
+### 9. Describe the advantages and disadvantages of DBMS-provided and application provided security. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 684 (ET: N/A)]*
 
-    Answer: Security can be enforced **inside the database** (by the DBMS) or **inside the program** (by the application). Both are used in practice, usually together.
+Answer: Security can be enforced **inside the database** (by the DBMS) or **inside the program** (by the application). Both are used in practice, usually together.
 
-    DBMS-provided security
-    - Enforced by the database itself through user accounts, roles, and `GRANT`/`REVOKE` privileges on tables, columns and views.
-    - **Advantages:** applied consistently for every application and every user who reaches the database; managed centrally in one place; **cannot be bypassed** by a careless or buggy application; still works when someone connects with a SQL client instead of the app.
-    - **Disadvantages:** less flexible for complex business-specific rules. A DBMS can say "this user may read the Loan table" but struggles with "a manager may approve a loan only up to their branch limit during office hours". It can also be harder to customise per application.
+DBMS-provided security
+- Enforced by the database itself through user accounts, roles, and `GRANT`/`REVOKE` privileges on tables, columns and views.
+- **Advantages:** applied consistently for every application and every user who reaches the database; managed centrally in one place; **cannot be bypassed** by a careless or buggy application; still works when someone connects with a SQL client instead of the app.
+- **Disadvantages:** less flexible for complex business-specific rules. A DBMS can say "this user may read the Loan table" but struggles with "a manager may approve a loan only up to their branch limit during office hours". It can also be harder to customise per application.
 
-    Application-provided security
-    - Enforced by the program's own code before any query reaches the database.
-    - **Advantages:** can express rich business logic (*"only the branch manager may approve a loan above Tk 10 lakh"*); gives a tailored user experience by hiding options a user may not use; easier to change without touching database permissions.
-    - **Disadvantages:** effective only if **every** application implements it correctly; a user connecting directly with a SQL client bypasses it completely; the logic is duplicated across applications and drifts out of step.
+Application-provided security
+- Enforced by the program's own code before any query reaches the database.
+- **Advantages:** can express rich business logic (*"only the branch manager may approve a loan above Tk 10 lakh"*); gives a tailored user experience by hiding options a user may not use; easier to change without touching database permissions.
+- **Disadvantages:** effective only if **every** application implements it correctly; a user connecting directly with a SQL client bypasses it completely; the logic is duplicated across applications and drifts out of step.
 
-    | Point | DBMS-provided | Application-provided |
-    |---|---|---|
-    | Where enforced | Inside the database engine | Inside the program code |
-    | Can be bypassed | **No** | **Yes**, by connecting directly |
-    | Rule complexity | Simple — who may read/write what | Any business rule |
-    | Consistency across apps | Guaranteed | Only if every app implements it |
-    | Maintenance | One central place | Repeated in each application |
+| Point | DBMS-provided | Application-provided |
+|---|---|---|
+| Where enforced | Inside the database engine | Inside the program code |
+| Can be bypassed | **No** | **Yes**, by connecting directly |
+| Rule complexity | Simple — who may read/write what | Any business rule |
+| Consistency across apps | Guaranteed | Only if every app implements it |
+| Maintenance | One central place | Repeated in each application |
 
-    Points to note
-    - The practical answer is `defence in depth`: use DBMS security as the **hard floor** nobody can go below, and application security for the **detailed business rules** on top. Relying on application security alone is the common and dangerous mistake.
+Points to note
+- The practical answer is `defence in depth`: use DBMS security as the **hard floor** nobody can go below, and application security for the **detailed business rules** on top. Relying on application security alone is the common and dangerous mistake.
 
-10. **Database এর সর্বনিম্ন Unit কোনটি?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
+### 10. Database এর সর্বনিম্ন Unit কোনটি? *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 944 (ET: N/A)]*
 
-    Answer: উত্তরটি নির্ভর করে "unit" বলতে কী বোঝানো হচ্ছে তার উপর, তাই পূর্ণ hierarchy-টি জানা থাকলে প্রশ্ন যেভাবেই আসুক উত্তর দেওয়া যাবে।
+Answer: উত্তরটি নির্ভর করে "unit" বলতে কী বোঝানো হচ্ছে তার উপর, তাই পূর্ণ hierarchy-টি জানা থাকলে প্রশ্ন যেভাবেই আসুক উত্তর দেওয়া যাবে।
 
-    Data hierarchy (ছোট থেকে বড়)
-    ```
-       Bit        ->  0 বা 1 — সংরক্ষণের ক্ষুদ্রতম একক
-       Character  ->  ৮ bit = ১ byte = একটি অক্ষর, যেমন 'K'
-       Field      ->  একটি অর্থবহ তথ্য, যেমন name = "Karim"
-       Record     ->  একটি সম্পূর্ণ সারি, যেমন (101, Karim, CSE)
-       File/Table ->  একই ধরনের অনেক record
-       Database   ->  সম্পর্কিত অনেক table
-    ```
+Data hierarchy (ছোট থেকে বড়)
+```
+   Bit        ->  0 বা 1 — সংরক্ষণের ক্ষুদ্রতম একক
+   Character  ->  ৮ bit = ১ byte = একটি অক্ষর, যেমন 'K'
+   Field      ->  একটি অর্থবহ তথ্য, যেমন name = "Karim"
+   Record     ->  একটি সম্পূর্ণ সারি, যেমন (101, Karim, CSE)
+   File/Table ->  একই ধরনের অনেক record
+   Database   ->  সম্পর্কিত অনেক table
+```
 
-    তাই উত্তর
-    - **সংরক্ষণের (storage) দিক থেকে ক্ষুদ্রতম একক — `Bit`** (0 বা 1)।
-    - **Database-এর যৌক্তিক (logical) গঠনে ক্ষুদ্রতম অর্থবহ একক — `Field` বা `Attribute`**, অর্থাৎ একটি row-এর একটি column-এর মান।
-    - MCQ-তে অপশনে bit, byte, field, record থাকলে: প্রশ্নে "data storage" বলা থাকলে `bit`; "database structure" বলা থাকলে `field`।
+তাই উত্তর
+- **সংরক্ষণের (storage) দিক থেকে ক্ষুদ্রতম একক — `Bit`** (0 বা 1)।
+- **Database-এর যৌক্তিক (logical) গঠনে ক্ষুদ্রতম অর্থবহ একক — `Field` বা `Attribute`**, অর্থাৎ একটি row-এর একটি column-এর মান।
+- MCQ-তে অপশনে bit, byte, field, record থাকলে: প্রশ্নে "data storage" বলা থাকলে `bit`; "database structure" বলা থাকলে `field`।
 
-    উদাহরণ
-    ```
-       Student table
-       roll | name  | dept
-       -----+-------+------
-        101 | Karim | CSE     <- পুরো সারিটি একটি RECORD
+উদাহরণ
+```
+   Student table
+   roll | name  | dept
+   -----+-------+------
+    101 | Karim | CSE     <- পুরো সারিটি একটি RECORD
 
-       "Karim"    -> একটি FIELD (ক্ষুদ্রতম অর্থবহ একক)
-       'K'        -> একটি CHARACTER
-       01001011   -> সেই 'K' এর BIT গুলো
-    ```
+   "Karim"    -> একটি FIELD (ক্ষুদ্রতম অর্থবহ একক)
+   'K'        -> একটি CHARACTER
+   01001011   -> সেই 'K' এর BIT গুলো
+```
 
-    Points to note
-    - `Field`-কে আর ছোট করে ভাঙলে অর্থ থাকে না — "Kar" দিয়ে কিছু বোঝা যায় না। এজন্যই একে database-এর ক্ষুদ্রতম **অর্থবহ** একক বলা হয়।
+Points to note
+- `Field`-কে আর ছোট করে ভাঙলে অর্থ থাকে না — "Kar" দিয়ে কিছু বোঝা যায় না। এজন্যই একে database-এর ক্ষুদ্রতম **অর্থবহ** একক বলা হয়।
 
-11. **DBMS বলতে কী বোঝানো হয়? DBMS শ্রেণিভিন্যাস বর্ণনা করুন।** *[40th BCS 2020 compact it 971-972 (ET: BPSC)]*
+### 11. DBMS বলতে কী বোঝানো হয়? DBMS শ্রেণিভিন্যাস বর্ণনা করুন। *[40th BCS 2020 compact it 971-972 (ET: BPSC)]*
 
-    Answer: `DBMS` (Database Management System) হলো এমন software যা ডাটাবেজের data পরিচালনা করে। এটি ডাটাবেজ এবং তার ব্যবহারকারী বা application-এর মাঝখানে বসে, যাতে data সুসংগঠিত, সহজলভ্য ও নিরাপদ থাকে — ব্যবহারকারীকে data কীভাবে disk-এ রাখা আছে তা জানতে হয় না।
+Answer: `DBMS` (Database Management System) হলো এমন software যা ডাটাবেজের data পরিচালনা করে। এটি ডাটাবেজ এবং তার ব্যবহারকারী বা application-এর মাঝখানে বসে, যাতে data সুসংগঠিত, সহজলভ্য ও নিরাপদ থাকে — ব্যবহারকারীকে data কীভাবে disk-এ রাখা আছে তা জানতে হয় না।
 
-    DBMS-এর শ্রেণিবিন্যাস
+DBMS-এর শ্রেণিবিন্যাস
 
-    **(ক) Data model অনুসারে**
-    - `Hierarchical DBMS` — data গাছের (tree) মতো parent-child কাঠামোয় থাকে। এক parent-এর অনেক child, কিন্তু এক child-এর এক parent. উদাহরণ: IBM IMS.
-    - `Network DBMS` — hierarchical-এর উন্নত রূপ; এক child-এর একাধিক parent থাকতে পারে, গঠনটি graph-এর মতো। উদাহরণ: IDMS.
-    - `Relational DBMS (RDBMS)` — data সরল **table** (row ও column) আকারে থাকে, সম্পর্ক প্রকাশ পায় key-এর মাধ্যমে। আজকের সবচেয়ে প্রচলিত ধরন। উদাহরণ: MySQL, Oracle, Microsoft SQL Server, PostgreSQL, Snowflake.
-    - `Object-oriented DBMS` — data object আকারে সংরক্ষিত হয়, তাই OOP ভাষার সাথে সরাসরি মেলে। উদাহরণ: db4o, ObjectDB.
-    - `NoSQL DBMS` — নির্দিষ্ট schema ছাড়াই বিপুল ও অসংগঠিত data রাখে; সাধারণত **key-value pair** আকারে। উপধরন: document (MongoDB), key-value (Redis, DynamoDB), column (Cassandra), graph (Neo4j).
+**(ক) Data model অনুসারে**
+- `Hierarchical DBMS` — data গাছের (tree) মতো parent-child কাঠামোয় থাকে। এক parent-এর অনেক child, কিন্তু এক child-এর এক parent. উদাহরণ: IBM IMS.
+- `Network DBMS` — hierarchical-এর উন্নত রূপ; এক child-এর একাধিক parent থাকতে পারে, গঠনটি graph-এর মতো। উদাহরণ: IDMS.
+- `Relational DBMS (RDBMS)` — data সরল **table** (row ও column) আকারে থাকে, সম্পর্ক প্রকাশ পায় key-এর মাধ্যমে। আজকের সবচেয়ে প্রচলিত ধরন। উদাহরণ: MySQL, Oracle, Microsoft SQL Server, PostgreSQL, Snowflake.
+- `Object-oriented DBMS` — data object আকারে সংরক্ষিত হয়, তাই OOP ভাষার সাথে সরাসরি মেলে। উদাহরণ: db4o, ObjectDB.
+- `NoSQL DBMS` — নির্দিষ্ট schema ছাড়াই বিপুল ও অসংগঠিত data রাখে; সাধারণত **key-value pair** আকারে। উপধরন: document (MongoDB), key-value (Redis, DynamoDB), column (Cassandra), graph (Neo4j).
 
-    **(খ) ব্যবহারকারীর সংখ্যা অনুসারে**
-    - `Single-user` — একসাথে একজনই ব্যবহার করতে পারে।
-    - `Multi-user` — একসাথে বহু ব্যবহারকারী (Oracle, MySQL)।
+**(খ) ব্যবহারকারীর সংখ্যা অনুসারে**
+- `Single-user` — একসাথে একজনই ব্যবহার করতে পারে।
+- `Multi-user` — একসাথে বহু ব্যবহারকারী (Oracle, MySQL)।
 
-    **(গ) অবস্থান অনুসারে**
-    - `Centralized` — পুরো ডাটাবেজ একটি কম্পিউটারে।
-    - `Distributed` — একাধিক সাইটে ছড়ানো, কিন্তু ব্যবহারকারীর কাছে একটিই মনে হয়। উপধরন `homogeneous` (সব সাইটে একই DBMS) ও `heterogeneous` (ভিন্ন DBMS)।
+**(গ) অবস্থান অনুসারে**
+- `Centralized` — পুরো ডাটাবেজ একটি কম্পিউটারে।
+- `Distributed` — একাধিক সাইটে ছড়ানো, কিন্তু ব্যবহারকারীর কাছে একটিই মনে হয়। উপধরন `homogeneous` (সব সাইটে একই DBMS) ও `heterogeneous` (ভিন্ন DBMS)।
 
-    **(ঘ) উদ্দেশ্য অনুসারে**
-    - `General-purpose` — যেকোনো কাজে (MySQL, Oracle)।
-    - `Special-purpose` — একটিমাত্র নির্দিষ্ট কাজের জন্য, যেমন এয়ারলাইন রিজার্ভেশন সিস্টেম।
+**(ঘ) উদ্দেশ্য অনুসারে**
+- `General-purpose` — যেকোনো কাজে (MySQL, Oracle)।
+- `Special-purpose` — একটিমাত্র নির্দিষ্ট কাজের জন্য, যেমন এয়ারলাইন রিজার্ভেশন সিস্টেম।
 
-    Points to note
-    - আধুনিক প্রায় সব ব্যবসায়িক সিস্টেম `RDBMS` ব্যবহার করে; আর খুব বড় ও দ্রুত বর্ধনশীল data-র জন্য `NoSQL` বেছে নেওয়া হয়।
+Points to note
+- আধুনিক প্রায় সব ব্যবসায়িক সিস্টেম `RDBMS` ব্যবহার করে; আর খুব বড় ও দ্রুত বর্ধনশীল data-র জন্য `NoSQL` বেছে নেওয়া হয়।
 
-12. **What is RDBMS? Why data are stored in database system instead of file?** *[ICT Ministry Assistant Programmer 2017 compact it 1236 (ET: N/A)]*
+### 12. What is RDBMS? Why data are stored in database system instead of file? *[ICT Ministry Assistant Programmer 2017 compact it 1236 (ET: N/A)]*
 
     Answer: **RDBMS**
 
@@ -9432,7 +9729,7 @@ Answer:
 
    *An **RDBMS** stores data in related tables governed by the relational model, with keys and constraints enforcing the relationships. The three-level architecture is what lets the physical storage change without rewriting a single application — the property flat files can never offer. (Diagram: GeeksforGeeks, "DBMS Three Level Architecture".)*
 
-13. **a) What is a database? Discuss the importance of database.** *[Ministry of Finance Programmer 2013 compact it 1272 (ET: N/A)]*
+### 13. a) What is a database? Discuss the importance of database. *[Ministry of Finance Programmer 2013 compact it 1272 (ET: N/A)]*
 
     Answer: A `database` is an organised collection of related data, stored so that it can be efficiently accessed, managed and updated — normally through a `DBMS`.
 
@@ -9470,9 +9767,9 @@ Answer:
 
    *A database is an organised, shared collection of related data. Its importance lies in what the DBMS adds around it: no uncontrolled duplication, enforced integrity, safe concurrent access, recovery after failure, and independence between how data is stored and how programs use it. (Diagram: GeeksforGeeks, "DBMS Three Level Architecture".)*
 
-### Database Administrator Roles & Responsibilities (6)
+## Database Administrator Roles & Responsibilities (6)
 
-1. **(ক) একজন ডাটাবেস এডমিন এর কাজ কী? কিছু ডাটাবেস সিস্টেম অ্যাপ্লিকেশনের নাম লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 625 (ET: N/A)]*
+### 1. (ক) একজন ডাটাবেস এডমিন এর কাজ কী? কিছু ডাটাবেস সিস্টেম অ্যাপ্লিকেশনের নাম লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 625 (ET: N/A)]*
 
    Answer:
 
@@ -9510,164 +9807,164 @@ Answer:
    Points to note
    - ছোট প্রতিষ্ঠানে একজন DBA সব কাজ করেন; বড় প্রতিষ্ঠানে ভাগ হয়ে যায় — `System DBA` (software ও server), `Application DBA` (schema ও query), `Database Architect` (নকশা), `Performance Analyst` (tuning) এবং `Data Warehouse Administrator`।
 
-2. **Explain difference between Data Administrator and Database Administrator.** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 681 (ET: N/A)]*
+### 2. Explain difference between Data Administrator and Database Administrator. *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 681 (ET: N/A)]*
 
-    Answer: The names sound similar, but a `Data Administrator` works on **policy** and a `Database Administrator` works on **technology**.
+Answer: The names sound similar, but a `Data Administrator` works on **policy** and a `Database Administrator` works on **technology**.
 
-    | Point | Data Administrator (DA) | Database Administrator (DBA) |
-    |---|---|---|
-    | Focus | Managing data as an organisational asset — policy, standards, data quality | Controlling, maintaining and operating the database system itself |
-    | Level | Strategic / managerial | Technical / operational |
-    | Tasks | Defines naming standards, data ownership, governance policy | Installs the DBMS, designs the schema, tunes performance, manages backups, security and users |
-    | Tools | Data dictionaries, governance frameworks | SQL, DBMS admin consoles, monitoring tools |
-    | Skills needed | Business understanding, policy, communication | Deep technical DBMS knowledge |
-    | Concerned with | *What* data the organisation keeps and *why* | *How* the data is stored and served |
-    | Reports to | The business / management side | IT operations |
+| Point | Data Administrator (DA) | Database Administrator (DBA) |
+|---|---|---|
+| Focus | Managing data as an organisational asset — policy, standards, data quality | Controlling, maintaining and operating the database system itself |
+| Level | Strategic / managerial | Technical / operational |
+| Tasks | Defines naming standards, data ownership, governance policy | Installs the DBMS, designs the schema, tunes performance, manages backups, security and users |
+| Tools | Data dictionaries, governance frameworks | SQL, DBMS admin consoles, monitoring tools |
+| Skills needed | Business understanding, policy, communication | Deep technical DBMS knowledge |
+| Concerned with | *What* data the organisation keeps and *why* | *How* the data is stored and served |
+| Reports to | The business / management side | IT operations |
 
-    A concrete example
-    ```
-       Question: "should we store the customer's National ID number?"
+A concrete example
+```
+   Question: "should we store the customer's National ID number?"
 
-       DATA ADMINISTRATOR decides:
-          - yes, but only for account holders
-          - it is classified as sensitive personal data
-          - it must be kept for 7 years, then destroyed
-          - the standard field name is customer_nid
+   DATA ADMINISTRATOR decides:
+      - yes, but only for account holders
+      - it is classified as sensitive personal data
+      - it must be kept for 7 years, then destroyed
+      - the standard field name is customer_nid
 
-       DATABASE ADMINISTRATOR then implements:
-          - adds the column customer_nid VARCHAR(17)
-          - encrypts it at rest
-          - grants SELECT on it to the compliance role only
-          - includes it in the nightly backup
-    ```
-    The DA sets the rule; the DBA makes the database obey it.
+   DATABASE ADMINISTRATOR then implements:
+      - adds the column customer_nid VARCHAR(17)
+      - encrypts it at rest
+      - grants SELECT on it to the compliance role only
+      - includes it in the nightly backup
+```
+The DA sets the rule; the DBA makes the database obey it.
 
-    Points to note
-    - In a small organisation one person does both jobs. The separation matters in large banks and government bodies, where data governance is a legal requirement.
-    - A simple exam line: *the DA is concerned with data policy and standards; the DBA is concerned with the database software, its performance and its safety.*
+Points to note
+- In a small organisation one person does both jobs. The separation matters in large banks and government bodies, where data governance is a legal requirement.
+- A simple exam line: *the DA is concerned with data policy and standards; the DBA is concerned with the database software, its performance and its safety.*
 
-3. **What is Database administrator role?** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 compact it 662 (ET: N/A)]*
+### 3. What is Database administrator role? *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 compact it 662 (ET: N/A)]*
 
-    Answer: The `Database Administrator (DBA)` is the person responsible for **controlling, maintaining, coordinating and operating** a database management system. In short, the DBA makes sure the database is always up, always fast, always safe, and never loses data.
+Answer: The `Database Administrator (DBA)` is the person responsible for **controlling, maintaining, coordinating and operating** a database management system. In short, the DBA makes sure the database is always up, always fast, always safe, and never loses data.
 
-    Main responsibilities
-    - **Designing the overall database schema** — which tables exist, what fields they hold, and how they relate.
-    - **Selecting and installing the database software and hardware**, and keeping both patched and upgraded.
-    - **Deciding on access methods and data storage** — how the data is physically kept and how quickly it can be read.
-    - **Taking regular backups.** The DBA is the one who reduces the risk of data loss, by backing up at regular intervals and actually testing that a restore works.
-    - **Monitoring database performance regularly** — finding slow queries, adding or removing indexes, watching CPU, memory and disk use.
-    - **Ensuring database availability and troubleshooting performance issues** when they arise.
-    - **Managing security** — creating users and roles, and applying least privilege through `GRANT` and `REVOKE`.
-    - **Capacity planning** — forecasting future storage and hardware needs.
+Main responsibilities
+- **Designing the overall database schema** — which tables exist, what fields they hold, and how they relate.
+- **Selecting and installing the database software and hardware**, and keeping both patched and upgraded.
+- **Deciding on access methods and data storage** — how the data is physically kept and how quickly it can be read.
+- **Taking regular backups.** The DBA is the one who reduces the risk of data loss, by backing up at regular intervals and actually testing that a restore works.
+- **Monitoring database performance regularly** — finding slow queries, adding or removing indexes, watching CPU, memory and disk use.
+- **Ensuring database availability and troubleshooting performance issues** when they arise.
+- **Managing security** — creating users and roles, and applying least privilege through `GRANT` and `REVOKE`.
+- **Capacity planning** — forecasting future storage and hardware needs.
 
-    The three core areas
-    ```
-       1. Designing and maintaining the database
-       2. Monitoring database performance regularly
-       3. Ensuring availability and troubleshooting problems
-    ```
+The three core areas
+```
+   1. Designing and maintaining the database
+   2. Monitoring database performance regularly
+   3. Ensuring availability and troubleshooting problems
+```
 
-    A DBA's typical day
-    ```
-       morning  : check overnight backup logs, check alerts
-       daytime  : review the slow-query report, add an index,
-                  create an account for a new employee
-       evening  : apply a security patch in the maintenance window
-       always   : respond to incidents - a blocked transaction,
-                  a disk filling up, a failed replica
-    ```
+A DBA's typical day
+```
+   morning  : check overnight backup logs, check alerts
+   daytime  : review the slow-query report, add an index,
+              create an account for a new employee
+   evening  : apply a security patch in the maintenance window
+   always   : respond to incidents - a blocked transaction,
+              a disk filling up, a failed replica
+```
 
-    Points to note
-    - Large organisations split the role: `System DBA` (installation, servers, upgrades), `Application DBA` (schema design and query tuning), `Database Architect`, `Performance Analyst`, and `Data Warehouse Administrator`.
-    - Among all these duties, **backup and recovery is the most critical**. A slow database costs time; a lost database can end the business.
+Points to note
+- Large organisations split the role: `System DBA` (installation, servers, upgrades), `Application DBA` (schema design and query tuning), `Database Architect`, `Performance Analyst`, and `Data Warehouse Administrator`.
+- Among all these duties, **backup and recovery is the most critical**. A slow database costs time; a lost database can end the business.
 
-4. **What are the roles of Database Engineer?** *[RAKUB Assistant Database Administrator 2020 compact it 1014 (ET: E-Zone)]*
+### 4. What are the roles of Database Engineer? *[RAKUB Assistant Database Administrator 2020 compact it 1014 (ET: E-Zone)]*
 
-    Answer: A `Database Engineer` designs, builds and optimises the systems that store and move data. The focus is more on **architecture and data pipelines** than on day-to-day administration.
+Answer: A `Database Engineer` designs, builds and optimises the systems that store and move data. The focus is more on **architecture and data pipelines** than on day-to-day administration.
 
-    Main roles
-    - **Designs the database schema and data models** for new applications — choosing the right tables, keys, data types and level of normalisation.
-    - **Builds and optimises ETL pipelines** (Extract, Transform, Load) that move and transform data between systems, for example from the live transaction database into a reporting warehouse.
-    - **Tunes queries and indexing strategy**, reading execution plans and rewriting slow SQL.
-    - **Works with DevOps on scaling, replication and high availability** — read replicas, sharding, failover, and automated deployment of schema changes.
-    - **Chooses the right storage technology** for each job: a relational database for transactions, a document store for flexible records, a cache for hot data, a warehouse for analytics.
-    - **Collaborates with application developers** so the database design actually fits how the application will query it.
-    - **Automates** schema migrations, monitoring and data-quality checks.
+Main roles
+- **Designs the database schema and data models** for new applications — choosing the right tables, keys, data types and level of normalisation.
+- **Builds and optimises ETL pipelines** (Extract, Transform, Load) that move and transform data between systems, for example from the live transaction database into a reporting warehouse.
+- **Tunes queries and indexing strategy**, reading execution plans and rewriting slow SQL.
+- **Works with DevOps on scaling, replication and high availability** — read replicas, sharding, failover, and automated deployment of schema changes.
+- **Chooses the right storage technology** for each job: a relational database for transactions, a document store for flexible records, a cache for hot data, a warehouse for analytics.
+- **Collaborates with application developers** so the database design actually fits how the application will query it.
+- **Automates** schema migrations, monitoring and data-quality checks.
 
-    How it differs from a DBA
-    ```
-       DATABASE ENGINEER  -> BUILDS the system
-                             schema design, pipelines, scaling architecture,
-                             choosing technology, writing migration code
+How it differs from a DBA
+```
+   DATABASE ENGINEER  -> BUILDS the system
+                         schema design, pipelines, scaling architecture,
+                         choosing technology, writing migration code
 
-       DBA                -> RUNS the system
-                             backups, user accounts, patching, monitoring,
-                             incident response, day-to-day tuning
-    ```
-    The two overlap heavily, and in smaller organisations one person does both.
+   DBA                -> RUNS the system
+                         backups, user accounts, patching, monitoring,
+                         incident response, day-to-day tuning
+```
+The two overlap heavily, and in smaller organisations one person does both.
 
-    Points to note
-    - A Database Engineer is closer to a software engineer: the work is mostly writing code (SQL, Python, pipeline definitions) and designing systems, not operating admin consoles.
-    - The related title `Data Engineer` leans further towards pipelines and big-data tools (Spark, Kafka, Airflow) rather than transactional databases.
+Points to note
+- A Database Engineer is closer to a software engineer: the work is mostly writing code (SQL, Python, pipeline definitions) and designing systems, not operating admin consoles.
+- The related title `Data Engineer` leans further towards pipelines and big-data tools (Spark, Kafka, Airflow) rather than transactional databases.
 
-5. **A company needs key person for DBMS. What is his/her duty as key person?** *[Bangladesh Bank Assistant Programmer 2019 compact it 1155 (ET: DU)]*
+### 5. A company needs key person for DBMS. What is his/her duty as key person? *[Bangladesh Bank Assistant Programmer 2019 compact it 1155 (ET: DU)]*
 
-    Answer: That key person is the `Database Administrator (DBA)` — the one responsible for **controlling, maintaining, coordinating and operating** the company's database system.
+Answer: That key person is the `Database Administrator (DBA)` — the one responsible for **controlling, maintaining, coordinating and operating** the company's database system.
 
-    Duties of the DBA
-    - **Designing the overall database schema** — the tables, their fields, relationships and constraints.
-    - **Selecting and installing the database software and hardware**, then keeping both patched and upgraded.
-    - **Deciding access methods and data storage**, so data is both safe and fast to reach.
-    - **Taking regular backups and handling recovery.** The DBA is the person who reduces the risk of data loss, by backing up at regular intervals and testing that a restore actually works.
-    - **Monitoring and tuning performance** — finding slow queries, adding indexes, watching CPU, memory and disk before they become a problem.
-    - **Ensuring availability and troubleshooting** whatever goes wrong.
-    - **Managing security** — creating users and roles, and giving each person only the access their job needs through `GRANT` and `REVOKE`.
-    - **Capacity planning** — forecasting how much storage and hardware will be needed.
+Duties of the DBA
+- **Designing the overall database schema** — the tables, their fields, relationships and constraints.
+- **Selecting and installing the database software and hardware**, then keeping both patched and upgraded.
+- **Deciding access methods and data storage**, so data is both safe and fast to reach.
+- **Taking regular backups and handling recovery.** The DBA is the person who reduces the risk of data loss, by backing up at regular intervals and testing that a restore actually works.
+- **Monitoring and tuning performance** — finding slow queries, adding indexes, watching CPU, memory and disk before they become a problem.
+- **Ensuring availability and troubleshooting** whatever goes wrong.
+- **Managing security** — creating users and roles, and giving each person only the access their job needs through `GRANT` and `REVOKE`.
+- **Capacity planning** — forecasting how much storage and hardware will be needed.
 
-    Why the company needs this one key person
-    ```
-       Without a DBA:
-          - nobody owns the backups    -> a crash loses months of data
-          - nobody manages permissions -> every developer has full access
-          - nobody tunes performance   -> the system slows as data grows
-          - nobody plans capacity      -> the disk fills up without warning
-    ```
-    The data is usually the single most valuable asset a company holds, and it is the only asset that cannot be re-purchased if it is lost.
+Why the company needs this one key person
+```
+   Without a DBA:
+      - nobody owns the backups    -> a crash loses months of data
+      - nobody manages permissions -> every developer has full access
+      - nobody tunes performance   -> the system slows as data grows
+      - nobody plans capacity      -> the disk fills up without warning
+```
+The data is usually the single most valuable asset a company holds, and it is the only asset that cannot be re-purchased if it is lost.
 
-    Points to note
-    - Among all these duties, **backup and recovery is the most critical**.
-    - In a large company the role splits into `System DBA`, `Application DBA`, `Database Architect` and `Performance Analyst`.
+Points to note
+- Among all these duties, **backup and recovery is the most critical**.
+- In a large company the role splits into `System DBA`, `Application DBA`, `Database Architect` and `Performance Analyst`.
 
-6. **b) Specify the functions of the database administration.** *[Ministry of Finance Programmer 2013 compact it 1272 (ET: N/A)]*
+### 6. b) Specify the functions of the database administration. *[Ministry of Finance Programmer 2013 compact it 1272 (ET: N/A)]*
 
-    Answer: `Database administration` is the function of controlling, maintaining, coordinating and operating the database so that it stays correct, secure, fast and available. Its main functions are below.
+Answer: `Database administration` is the function of controlling, maintaining, coordinating and operating the database so that it stays correct, secure, fast and available. Its main functions are below.
 
-    - **Schema design and maintenance** — defining the tables and their fields, keys and constraints, and altering them safely as requirements change.
-    - **Software and hardware selection and installation** — choosing the DBMS, installing it, and keeping it patched and upgraded.
-    - **Deciding access methods and data storage** — how data is physically organised and how quickly it can be retrieved.
-    - **Backup scheduling and recovery** — deciding backup type and frequency, storing copies offsite, and testing restores so recovery works when it is actually needed.
-    - **Performance monitoring and tuning** — finding slow queries, creating and removing indexes, reading execution plans, watching resource usage.
-    - **Ensuring availability and troubleshooting** — keeping the service up and fixing whatever stops it.
-    - **Security administration** — user accounts, roles, permissions, encryption and auditing.
-    - **Capacity planning and storage management** — forecasting growth and allocating space before it runs out.
-    - **Concurrency and transaction management** — configuring isolation levels and resolving locking or deadlock problems.
-    - **Documentation** — keeping the data dictionary, schema diagrams and recovery procedures up to date.
+- **Schema design and maintenance** — defining the tables and their fields, keys and constraints, and altering them safely as requirements change.
+- **Software and hardware selection and installation** — choosing the DBMS, installing it, and keeping it patched and upgraded.
+- **Deciding access methods and data storage** — how data is physically organised and how quickly it can be retrieved.
+- **Backup scheduling and recovery** — deciding backup type and frequency, storing copies offsite, and testing restores so recovery works when it is actually needed.
+- **Performance monitoring and tuning** — finding slow queries, creating and removing indexes, reading execution plans, watching resource usage.
+- **Ensuring availability and troubleshooting** — keeping the service up and fixing whatever stops it.
+- **Security administration** — user accounts, roles, permissions, encryption and auditing.
+- **Capacity planning and storage management** — forecasting growth and allocating space before it runs out.
+- **Concurrency and transaction management** — configuring isolation levels and resolving locking or deadlock problems.
+- **Documentation** — keeping the data dictionary, schema diagrams and recovery procedures up to date.
 
-    Grouping the functions
-    ```
-       DESIGN       : schema, data model, constraints
-       SECURITY     : users, roles, permissions, encryption, auditing
-       PERFORMANCE  : indexing, query tuning, resource monitoring
-       AVAILABILITY : backup, recovery, replication, failover
-       MAINTENANCE  : patching, upgrades, capacity planning, documentation
-    ```
+Grouping the functions
+```
+   DESIGN       : schema, data model, constraints
+   SECURITY     : users, roles, permissions, encryption, auditing
+   PERFORMANCE  : indexing, query tuning, resource monitoring
+   AVAILABILITY : backup, recovery, replication, failover
+   MAINTENANCE  : patching, upgrades, capacity planning, documentation
+```
 
-    Points to note
-    - These functions are carried out by the `Database Administrator (DBA)`. In large organisations the role splits into System DBA, Application DBA, Database Architect and Performance Analyst.
+Points to note
+- These functions are carried out by the `Database Administrator (DBA)`. In large organisations the role splits into System DBA, Application DBA, Database Architect and Performance Analyst.
 
-### DBMS Architecture (3-Tier, Client-Server, Data Independence, Schema) (4)
+## DBMS Architecture (3-Tier, Client-Server, Data Independence, Schema) (4)
 
-1. **(খ) Centralized System ও Client Server System সম্পর্কে সচিত্র বর্ণনা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 612 (ET: N/A)]*
+### 1. (খ) Centralized System ও Client Server System সম্পর্কে সচিত্র বর্ণনা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 612 (ET: N/A)]*
 
    Answer: দুটি ব্যবস্থার মূল পার্থক্য হলো **processing কোথায় হয়**।
 
@@ -9724,395 +10021,395 @@ Answer:
    Points to note
    - Client-server-এর পরের ধাপ হলো `3-tier architecture` — client ও database-এর মাঝে একটি `application server` বসে। Client কখনো সরাসরি database-এ যায় না, ফলে নিরাপত্তা ও scalability দুটোই বাড়ে। আধুনিক ওয়েব অ্যাপ্লিকেশন এভাবেই তৈরি হয়।
 
-2. **(খ) ডাটাবেস ব্যবস্থাপনা সিস্টেমের তিন স্তরবিশিষ্ট আর্কিটেকচার ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 626 (ET: N/A)]*
-
-    Answer: DBMS-এর architecture কত স্তরে ভাগ করা আছে তার উপর ভিত্তি করে `1-tier`, `2-tier` ও `3-tier` — তিন ধরনের হয়। প্রশ্নে তিন স্তরের কথা বলা হয়েছে, তাই `3-tier architecture` বিস্তারিত দেওয়া হলো, সাথে তুলনার জন্য বাকি দুটিও।
-
-    ![Three-tier client server architecture: a laptop labelled Presentation (web server) reached over the Internet, connected to an Application tier, connected to a Data tier](images/three-tier-gfg.webp)
-
-    *তিন স্তর — client, application server এবং database. (Diagram: GeeksforGeeks, "DBMS Architecture 2-level, 3-level".)*
-
-    **3-Tier Architecture**
-
-    Client ও database-এর মাঝখানে একটি `application layer` বসে। **Client কখনো সরাসরি database-এর সাথে কথা বলে না** — সে application server-এর সাথে কথা বলে, আর application server database-এর সাথে যোগাযোগ করে এবং query processing ও transaction management করে।
-    ```
-       +------------------+      +---------------------+      +----------------+
-       |   CLIENT LAYER   | <--> | APPLICATION SERVER  | <--> | DATABASE LAYER |
-       |  (user interface)|      |   (middle layer)    |      |   (storage)    |
-       +------------------+      +---------------------+      +----------------+
-             browser /             business logic,              tables, indexes
-             mobile app            validation, security
-    ```
-    - মাঝের স্তরটি অন্য দুই স্তরের মধ্যে আংশিকভাবে প্রক্রিয়াজাত data আদান-প্রদান করে।
-    - **উদাহরণ — একটি অনলাইন দোকান:** application layer স্টক আছে কিনা দেখে, মোট দাম হিসাব করে ও ছাড় প্রয়োগ করে; database layer পণ্য, কার্ট ও অর্ডারের ইতিহাস রাখে।
-    - **সুবিধা:** application server আলাদা করে বাড়ানো যায় বলে `scalability` ভালো; মাঝের স্তর ভুল data আটকাতে পারে বলে `data integrity` ভালো; client সরাসরি database-এ পৌঁছাতে পারে না বলে `security` ভালো।
-    - **অসুবিধা:** বেশি জটিল, যোগাযোগের একটি বাড়তি ধাপ থাকায় উত্তর কিছুটা ধীর হতে পারে, এবং বাড়তি hardware, software ও দক্ষ লোকবল লাগে বলে খরচ বেশি।
-    - **কোথায় ব্যবহার হয়:** বড় ওয়েব অ্যাপ্লিকেশন।
-
-    বাকি দুটি, তুলনার জন্য
-
-    | Aspect | 1-Tier | 2-Tier | 3-Tier |
-    |---|---|---|---|
-    | গঠন | client, server, database — সব একই মেশিনে | client সরাসরি database server-এ যুক্ত | মাঝে application server |
-    | যোগাযোগ | নেই | ODBC / JDBC দিয়ে সরাসরি | client → app server → database |
-    | উদাহরণ | MS Access | ছোট লাইব্রেরি সিস্টেম | অনলাইন দোকান |
-    | সুবিধা | একটিমাত্র মেশিন, সহজ | দ্রুত, কম খরচ, সরল | scalable, নিরাপদ, integrity ভালো |
-    | অসুবিধা | একজন ব্যবহারকারী, দুর্বল নিরাপত্তা, backup কঠিন | ব্যবহারকারী বাড়লে server-এ চাপ; নিরাপত্তা ঝুঁকি; client ও database শক্তভাবে যুক্ত | জটিল, কিছুটা ধীর, ব্যয়বহুল |
-    | ব্যবহার | ব্যক্তিগত অ্যাপ্লিকেশন | ছোট সরল সিস্টেম | বড় ওয়েব অ্যাপ্লিকেশন |
-
-    Points to note
-    - `2-tier`-এ client সরাসরি database-এ যুক্ত হয় বলে নিরাপত্তা ঝুঁকি থাকে, আর database-এর গঠন বদলালে প্রতিটি client update করতে হয়। `3-tier` ঠিক এই দুটি সমস্যারই সমাধান।
-
-3. **(a) What is database schema? What are dangling tuple and descriptive attribute?** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 693 (ET: N/A)]*
-
-    Answer:
-
-    **Database schema**
-
-    The `schema` is the overall **logical structure or design** of the database — the tables, their columns, data types and constraints — independent of the actual data stored in it at any moment.
-    - The schema is the **design**; the data present at a given moment is the `instance` (or database state).
-    - The schema rarely changes; the instance changes with every `INSERT`, `UPDATE` and `DELETE`.
-    ```
-       SCHEMA (the design, stable)
-          Student(roll INT PK, name VARCHAR(50), dept VARCHAR(20))
-
-       INSTANCE (the data right now, always changing)
-          roll | name  | dept
-          -----+-------+------
-           101 | Karim | CSE
-           102 | Rahim | EEE
-    ```
-    A useful comparison: the schema is the empty form printed with labelled boxes; the instance is one filled-in copy of that form.
-
-    **Dangling tuple**
-
-    A `dangling tuple` is a row that references a value — usually through a foreign key — which **does not exist** in the related table, breaking `referential integrity`.
-    ```
-       Department                 Employee
-       dept_id | name             emp_id | name  | dept_id
-       --------+------            -------+-------+--------
-          20   | HR                101   | Karim |   10   <- DANGLING
-                                   102   | Rahim |   20       dept 10 was
-                                                              deleted
-    ```
-    - It also arises in an `outer join`, where a row from one table has no match in the other and is padded with `NULL`s. Those padded rows are called dangling tuples too.
-    - A properly declared foreign key constraint prevents the first kind from ever occurring.
-
-    **Descriptive attribute**
-
-    A `descriptive attribute` is an attribute attached to a **relationship**, not to an entity. It describes a property of that relationship itself.
-    ```
-       Student -----< ENROLLS IN >----- Course
-                           |
-                      enroll_date
-                      grade
-                           ^
-                 descriptive attributes - they belong to the
-                 enrolment, not to the student and not to the course
-    ```
-    - `grade` cannot sit on `Student` (one student has different grades in different courses) and cannot sit on `Course` (one course gives different grades to different students). It belongs to the **pairing** of the two.
-    - When the ER diagram becomes tables, descriptive attributes turn into ordinary columns of the junction table: `Enrollment(roll, course_id, enroll_date, grade)`.
-
-4. **What is data Independence? How many types of data independence?** *[BDCCL Assistant Engineer (Network) 2022 compact it 742 (ET: N/A)]*
-
-    Answer: `Data independence` is the ability to change the database's schema at one level **without** having to change the schema or the programs at the level above it. It is the main benefit of the three-level schema architecture.
-
-    ![Data independence in DBMS: the External level sits above the Conceptual level, separated by logical data independence, and the Conceptual level sits above the Internal level, separated by physical data independence](images/three-schema-gfg.webp)
-
-    *The three levels and the two kinds of data independence between them. (Diagram: GeeksforGeeks, "Introduction of 3-Tier Architecture in DBMS".)*
-
-    The three levels
-    ```
-       +--------------------------------------------------+
-       |  VIEW / EXTERNAL LEVEL                            |
-       |  individual user views - a cashier, a manager     |
-       +--------------------------------------------------+
-                  ^  LOGICAL data independence
-       +--------------------------------------------------+
-       |  LOGICAL / CONCEPTUAL LEVEL                       |
-       |  all tables, columns, relationships, constraints  |
-       +--------------------------------------------------+
-                  ^  PHYSICAL data independence
-       +--------------------------------------------------+
-       |  PHYSICAL / INTERNAL LEVEL                        |
-       |  files, pages, indexes, compression on disk       |
-       +--------------------------------------------------+
-    ```
-    (GeeksforGeeks names these **physical, logical and view**; textbooks call the same three **internal, conceptual and external**.)
-
-    **There are two types.**
-
-    `Physical data independence`
-    - The ability to change the **lowest (physical) level** without affecting the schemas above it. It is achieved by modifying the physical-to-logical mapping.
-    - Examples: adding an index, changing the file organisation, enabling compression, moving the data to a faster disk.
-    ```
-       An index is created on Employee(salary), and the table is moved
-       from a hard disk to an SSD.
-       Every SQL query and every application works exactly as before -
-       only faster.
-    ```
-
-    `Logical data independence`
-    - The ability to change the **middle (logical) level** without affecting the highest-level schema or the application programs.
-    - Examples: adding a new table, adding a new column, splitting one table into two.
-    ```
-       A new column 'email' is added to Employee.
-       The payroll program, which only reads emp_id, name and salary,
-       keeps working without a single line changed.
-    ```
-
-    | Point | Logical data independence | Physical data independence |
-    |---|---|---|
-    | Between which levels | View and Logical | Logical and Physical |
-    | What can change | Tables, columns, constraints | Indexes, file organisation, storage device |
-    | Who is shielded | Application programs and user views | The logical schema and all SQL |
-    | Difficulty | **Harder** to achieve | **Easier** to achieve |
-
-    Points to note
-    - **Physical data independence is easier to achieve**, because a storage change is invisible to SQL. A logical change is more likely to affect what applications expect to see — dropping a column *will* break any program that reads it.
-    - Without data independence, adding one index would mean rewriting every program that touches the table. That was exactly the problem file-based systems had, and the reason the DBMS was invented.
-
-### Table vs View & Materialized View (3)
-
-1. **(ii) Database এর Table and View এর মধ্যে পার্থক্য লিখুন। E-R diagram এর প্রয়োজনীয়তা লিখুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 785 (ET: N/A)]*
-
-    Answer:
-
-    **Table vs View**
-
-    একটি `table` প্রকৃত data **ভৌতভাবে সংরক্ষণ** করে। একটি `view` হলো একটি `SELECT` query-র ফলাফল থেকে তৈরি **virtual table** — এটি নিজে কোনো data রাখে না, শুধু underlying table-এর data দেখায়।
-
-    | Aspect | Table | View |
-    |---|---|---|
-    | Data storage | data ভৌতভাবে সংরক্ষণ করে | কোনো data রাখে না; query-র ফল দেখায় |
-    | Data | নিজস্ব স্বাধীন data | underlying table থেকে live আসে |
-    | Changes | সরাসরি বদলানো যায় | view-তে পরিবর্তন করলে তা **base table**-এ গিয়ে লাগে |
-    | Disk space | জায়গা নেয় | নেয় না |
-    | Existence | স্বাধীন | base table মুছে গেলে ভেঙে যায় |
-    | Purpose | মূল data সংরক্ষণ | জটিল query সহজ করা, নির্দিষ্ট column/row-তে access সীমিত করা |
-
-    ```sql
-    -- একটি প্রকৃত table
-    CREATE TABLE StudentDetails (
-        S_ID    INT PRIMARY KEY,
-        NAME    VARCHAR(50),
-        ADDRESS VARCHAR(80),
-        MARKS   INT
-    );
-
-    -- একটি view : নিজের কোনো data নেই, শুধু সংরক্ষিত query
-    CREATE VIEW DetailsView AS
-    SELECT NAME, ADDRESS
-    FROM StudentDetails
-    WHERE S_ID < 5;
-
-    SELECT * FROM DetailsView;     -- query করলে table-এর মতোই আচরণ করে
-    ```
-    লক্ষ করুন view-তে `MARKS` নেই — তাই যাকে শুধু এই view-এর অনুমতি দেওয়া হবে, সে কখনো নম্বর দেখতে পাবে না। এভাবেই view নিরাপত্তার কাজেও ব্যবহৃত হয়।
-
-    View ব্যবহারের কারণ
-    - **Simplicity** — জটিল query একটি নামের নিচে সংরক্ষণ করা যায়।
-    - **Security** — শুধু নির্বাচিত column ও row দেখানো যায়, বাকিটা লুকানো থাকে।
-    - **Presentation** — data-কে প্রয়োজনমতো সাজিয়ে দেখানো যায়।
-
-    **E-R diagram-এর প্রয়োজনীয়তা**
-
-    - **বাস্তবায়নের আগে পরিকল্পনা** — entity, attribute ও সম্পর্ক ছবির মাধ্যমে আগেই ঠিক করা যায়।
-    - **ভুল আগেভাগে ধরা পড়ে** — কাগজে একটি রেখা বদলানো সহজ, কিন্তু চালু ডাটাবেজে টেবিল বদলানো ব্যয়বহুল ও ঝুঁকিপূর্ণ।
-    - **যোগাযোগের মাধ্যম** — অ-কারিগরি stakeholder-ও ছবিটি বোঝেন, তাই প্রয়োজন যাচাই সহজ হয়।
-    - **Relational schema-তে রূপান্তর** — নির্দিষ্ট নিয়ম মেনে সরাসরি table, primary key ও foreign key তৈরি করা যায়।
-    - **Normalization-এর ভিত্তি** — সঠিক ER ডিজাইন থাকলে redundancy এমনিতেই অনেক কমে।
-    - **Documentation** — ভবিষ্যতে নতুন ডেভেলপার দ্রুত পুরো গঠন বুঝতে পারেন।
-
-2. **(a) Distinguish between table and view in database management system.** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 802 (ET: N/A)]*
-
-    Answer: A `table` is a real structure that stores data physically on disk. A `view` is a **virtual table created from the result of a `SELECT` query** — it does not store data itself, it displays data from the underlying tables.
-
-    | Aspect | Table | View |
-    |---|---|---|
-    | Nature | A real, physical structure holding data | A virtual table defined by a stored `SELECT` |
-    | Data storage | Stores data physically | Stores no data; shows the result of a query |
-    | Disk space | Occupies its own space | Occupies none |
-    | Changes | Changed directly | Changes through a view act on the **base table** |
-    | Independence | Exists on its own | Depends on the base table(s); breaks if they are dropped |
-    | Data freshness | Is the data | Always reflects the current base-table data |
-    | Indexes | Can have its own | Cannot (a materialized view can) |
-    | Use case | Storing raw data | Simplifying a complex query, hiding sensitive columns |
-
-    Example
-    ```sql
-    CREATE TABLE StudentDetails (
-        S_ID    INT PRIMARY KEY,
-        NAME    VARCHAR(50),
-        ADDRESS VARCHAR(80),
-        MARKS   INT
-    );
-
-    CREATE VIEW DetailsView AS
-    SELECT NAME, ADDRESS
-    FROM StudentDetails
-    WHERE S_ID < 5;
-    ```
-    ```
-       StudentDetails (table)              DetailsView (view)
-       S_ID|NAME |ADDRESS|MARKS            NAME |ADDRESS
-       ----+-----+-------+-----            -----+-------
-        1  |Karim|Dhaka  | 85              Karim|Dhaka
-        2  |Rahim|Khulna | 78              Rahim|Khulna
-        7  |Jolil|Sylhet | 90
-
-       The view stores NO rows. Querying it runs the saved SELECT
-       against StudentDetails at that moment. S_ID 7 is excluded by
-       the WHERE, and MARKS is hidden entirely.
-    ```
-
-    Why views are used
-    - **Simplicity** — save a complex query under one short name.
-    - **Security** — expose only selected columns or rows and hide the rest.
-    - **Presentation** — show data in a customised format.
-    - **Stability** — if a base table is restructured, the view can be rewritten so existing reports keep working.
-
-    When a view can be updated
-    A view is updatable only if **all** of these hold:
-    ```
-       1. The SELECT has no GROUP BY or ORDER BY
-       2. It does not use DISTINCT
-       3. It has no NULLs in the required columns
-       4. It is not built from nested or complex queries
-       5. It is built from a SINGLE table
-    ```
-    Break any one and the view is non-updatable, because the database cannot work out which base row to change.
-
-    Points to note
-    - `WITH CHECK OPTION` forces `INSERT` and `UPDATE` through the view to obey the view's own `WHERE` condition; rows that violate it are rejected with an error.
-    - Useful commands: `DROP VIEW view_name;` removes it, and `CREATE OR REPLACE VIEW` redefines it without touching the underlying data.
-
-3. **Define View, Materialized View. Difference between View and Materialized View and Usage of two.** *[RAKUB Assistant Database Administrator 2020 compact it 1012-1013 (ET: E-Zone)]*
-
-    Answer:
-    - `View` — a **virtual table** created from the result of a `SELECT` query. It stores no data of its own and is **re-computed from the base tables every time** it is queried.
-    - `Materialized View` — a view whose result is actually computed once and **physically stored**, then refreshed on a schedule or on demand, instead of being recomputed on every query.
-
-    ```
-       VIEW                            MATERIALIZED VIEW
-       +-------------------+           +-------------------+
-       | just a saved      |           | saved SELECT  +   |
-       | SELECT statement  |           | a stored COPY of  |
-       | (no data)         |           | the result rows   |
-       +-------------------+           +-------------------+
-              |                                 |
-       query -> runs the SELECT          query -> reads the stored
-                on the base tables                rows directly
-                every single time                 (no base-table work)
-              |                                 |
-       always current                    may be STALE until refreshed
-       slow for heavy queries            very fast
-    ```
-
-    | Point | View | Materialized View |
-    |---|---|---|
-    | Storage | None — just the query | Stores the actual result data |
-    | Freshness | Always live and up to date | Can be stale until refreshed |
-    | Query speed | Same cost as the underlying query, every time | Fast — reads pre-computed data |
-    | Disk space | None | Consumes space like a table |
-    | Indexes | Cannot have its own | Can be indexed |
-    | Maintenance | None needed | Must be refreshed |
-    | Usage | Simplifying queries, restricting access to columns | Speeding up expensive aggregate reports and dashboards |
-
-    ```sql
-    -- VIEW : recomputed on every query
-    CREATE VIEW branch_totals AS
-    SELECT branch_id, SUM(amount) AS total
-    FROM Transactions GROUP BY branch_id;
-
-    -- MATERIALIZED VIEW : result stored once, refreshed when asked
-    CREATE MATERIALIZED VIEW branch_totals_mv AS
-    SELECT branch_id, SUM(amount) AS total
-    FROM Transactions GROUP BY branch_id;
-
-    REFRESH MATERIALIZED VIEW branch_totals_mv;   -- bring it up to date
-    ```
-
-    When to use which
-    - Use a **view** when the data must always be current, the underlying query is cheap, or the aim is security (hiding columns) and simplicity.
-    - Use a **materialized view** when the query is expensive — large joins or aggregations over millions of rows — it is run often, and slightly out-of-date numbers are acceptable. A nightly sales dashboard is the classic case.
-
-    Points to note
-    - The trade-off is always the same: a view gives **freshness** at the cost of speed; a materialized view gives **speed** at the cost of freshness, plus disk space and a refresh job.
-    - Oracle and PostgreSQL support materialized views directly. MySQL does not, so the usual workaround is a real summary table refreshed by a scheduled job or a trigger.
-    - Note that a plain view containing `GROUP BY`, as `branch_totals` does, is **non-updatable** — you cannot `INSERT` or `UPDATE` through it.
-
-## ER Diagram & Database Design (26)
-
-1. **Given the entities: Course (c_id, c_name, total_credit) and Program (prog_no, prog_name). Assuming a relationship where a Course can be part of multiple Programs, but a Program contains only one Course:** *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
-    (a) Draw an ER Diagram (ERD).
-    (b) Write the relational Database Schema including primary and foreign keys.
-
-    Answer: **(a) ER Diagram**
-
-    The question states that a Course can be part of **multiple** Programs, but a Program contains **only one** Course. So the cardinality is one-to-many (`1 : N`) from Course to Program.
-    ```
-       +----------------------------+                 +----------------------------+
-       |          COURSE            |                 |          PROGRAM           |
-       +----------------------------+ 1             N +----------------------------+
-       | c_id                  (PK) |o===============<| prog_no               (PK) |
-       | c_name                     |    part of      | prog_name                  |
-       | total_credit               |                 | c_id                  (FK) |
-       +----------------------------+                 +----------------------------+
-         one course ...                                 ... appears in many programs
-         partial participation                          total participation
-                                                        (every program has a course)
-    ```
-
-    In Chen notation
-    ```
-       ( )c_id  ( )c_name  ( )total_credit      ( )prog_no  ( )prog_name
-        underlined = key                         underlined = key
-             \      |      /                          \        /
-          +----------+       /        \         +-----------+
-          |  COURSE  |------<  PART OF  >=======|  PROGRAM  |
-          +----------+   1   \        /     N   +-----------+
-    ```
-
-    **(b) Relational Database Schema**
-
-    The mapping rule for `1 : N` is that the **"many" side keeps the key** — add the primary key of the "one" side (Course) to the "many" side table (Program) as a foreign key. The relationship merges into the Program table, so only **2 tables** are needed. No junction table, because this is not many-to-many.
-    - `Course(c_id PK, c_name, total_credit)`
-    - `Program(prog_no PK, prog_name, c_id FK references Course(c_id))`
-
-    ```sql
-       CREATE TABLE Course (
-           c_id         INT PRIMARY KEY,
-           c_name       VARCHAR(50),
-           total_credit INT
-       );
-       CREATE TABLE Program (
-           prog_no   INT PRIMARY KEY,
-           prog_name VARCHAR(50),
-           c_id      INT NOT NULL,
-           FOREIGN KEY (c_id) REFERENCES Course(c_id)
-       );
-    ```
-    `c_id` is `NOT NULL` because every program must contain a course — that is the total participation shown by the double line.
-
-    Sample data showing the cardinality
-    ```
-       Course                                  Program
-       c_id | c_name          | total_credit   prog_no | prog_name | c_id
-       -----+-----------------+-------------   --------+-----------+-----
-        10  | Data Structures |      3           P-1   | BSc CSE   |  10
-        20  | Networking      |      3           P-2   | BSc SWE   |  10   <- same
-                                                 P-3   | MSc CSE   |  20      course
-                                                                              reused
-       Course 10 is part of two programs.
-       Each program lists exactly one course.
-    ```
-
-    Points to note
-    - Putting `prog_no` inside `Course` would be wrong: one course belongs to several programs, so that column would need many values in one cell, breaking 1NF.
-    - In reality a program contains *many* courses, which would make this `M : N` and require a junction table `Program_Course(prog_no, c_id)`. Here we follow the constraint the question states.
-
-2. **BSCPL regularly publishes multiple job vacancies, where each Job is identified by a unique Job ID and contains information such as Job Title, Starting Salary, Job Description, and other relevant attributes. An Applicant is identified by a unique Applicant ID and has attributes such as Name, Date of Birth, Starting/Joining Date, Contact Information, and other details. An applicant can apply for only one job, while a particular job can receive applications from many applicants. Design the ER diagram for this system, showing the entities, attributes, primary keys, relationship, cardinalities, and participation constraints.** *[BSCCPL Assistant Maintenance Engineer 21-08-2026 (BUET)]*
+### 2. (খ) ডাটাবেস ব্যবস্থাপনা সিস্টেমের তিন স্তরবিশিষ্ট আর্কিটেকচার ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 626 (ET: N/A)]*
+
+Answer: DBMS-এর architecture কত স্তরে ভাগ করা আছে তার উপর ভিত্তি করে `1-tier`, `2-tier` ও `3-tier` — তিন ধরনের হয়। প্রশ্নে তিন স্তরের কথা বলা হয়েছে, তাই `3-tier architecture` বিস্তারিত দেওয়া হলো, সাথে তুলনার জন্য বাকি দুটিও।
+
+![Three-tier client server architecture: a laptop labelled Presentation (web server) reached over the Internet, connected to an Application tier, connected to a Data tier](images/three-tier-gfg.webp)
+
+*তিন স্তর — client, application server এবং database. (Diagram: GeeksforGeeks, "DBMS Architecture 2-level, 3-level".)*
+
+**3-Tier Architecture**
+
+Client ও database-এর মাঝখানে একটি `application layer` বসে। **Client কখনো সরাসরি database-এর সাথে কথা বলে না** — সে application server-এর সাথে কথা বলে, আর application server database-এর সাথে যোগাযোগ করে এবং query processing ও transaction management করে।
+```
+   +------------------+      +---------------------+      +----------------+
+   |   CLIENT LAYER   | <--> | APPLICATION SERVER  | <--> | DATABASE LAYER |
+   |  (user interface)|      |   (middle layer)    |      |   (storage)    |
+   +------------------+      +---------------------+      +----------------+
+         browser /             business logic,              tables, indexes
+         mobile app            validation, security
+```
+- মাঝের স্তরটি অন্য দুই স্তরের মধ্যে আংশিকভাবে প্রক্রিয়াজাত data আদান-প্রদান করে।
+- **উদাহরণ — একটি অনলাইন দোকান:** application layer স্টক আছে কিনা দেখে, মোট দাম হিসাব করে ও ছাড় প্রয়োগ করে; database layer পণ্য, কার্ট ও অর্ডারের ইতিহাস রাখে।
+- **সুবিধা:** application server আলাদা করে বাড়ানো যায় বলে `scalability` ভালো; মাঝের স্তর ভুল data আটকাতে পারে বলে `data integrity` ভালো; client সরাসরি database-এ পৌঁছাতে পারে না বলে `security` ভালো।
+- **অসুবিধা:** বেশি জটিল, যোগাযোগের একটি বাড়তি ধাপ থাকায় উত্তর কিছুটা ধীর হতে পারে, এবং বাড়তি hardware, software ও দক্ষ লোকবল লাগে বলে খরচ বেশি।
+- **কোথায় ব্যবহার হয়:** বড় ওয়েব অ্যাপ্লিকেশন।
+
+বাকি দুটি, তুলনার জন্য
+
+| Aspect | 1-Tier | 2-Tier | 3-Tier |
+|---|---|---|---|
+| গঠন | client, server, database — সব একই মেশিনে | client সরাসরি database server-এ যুক্ত | মাঝে application server |
+| যোগাযোগ | নেই | ODBC / JDBC দিয়ে সরাসরি | client → app server → database |
+| উদাহরণ | MS Access | ছোট লাইব্রেরি সিস্টেম | অনলাইন দোকান |
+| সুবিধা | একটিমাত্র মেশিন, সহজ | দ্রুত, কম খরচ, সরল | scalable, নিরাপদ, integrity ভালো |
+| অসুবিধা | একজন ব্যবহারকারী, দুর্বল নিরাপত্তা, backup কঠিন | ব্যবহারকারী বাড়লে server-এ চাপ; নিরাপত্তা ঝুঁকি; client ও database শক্তভাবে যুক্ত | জটিল, কিছুটা ধীর, ব্যয়বহুল |
+| ব্যবহার | ব্যক্তিগত অ্যাপ্লিকেশন | ছোট সরল সিস্টেম | বড় ওয়েব অ্যাপ্লিকেশন |
+
+Points to note
+- `2-tier`-এ client সরাসরি database-এ যুক্ত হয় বলে নিরাপত্তা ঝুঁকি থাকে, আর database-এর গঠন বদলালে প্রতিটি client update করতে হয়। `3-tier` ঠিক এই দুটি সমস্যারই সমাধান।
+
+### 3. (a) What is database schema? What are dangling tuple and descriptive attribute? *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 693 (ET: N/A)]*
+
+Answer:
+
+**Database schema**
+
+The `schema` is the overall **logical structure or design** of the database — the tables, their columns, data types and constraints — independent of the actual data stored in it at any moment.
+- The schema is the **design**; the data present at a given moment is the `instance` (or database state).
+- The schema rarely changes; the instance changes with every `INSERT`, `UPDATE` and `DELETE`.
+```
+   SCHEMA (the design, stable)
+      Student(roll INT PK, name VARCHAR(50), dept VARCHAR(20))
+
+   INSTANCE (the data right now, always changing)
+      roll | name  | dept
+      -----+-------+------
+       101 | Karim | CSE
+       102 | Rahim | EEE
+```
+A useful comparison: the schema is the empty form printed with labelled boxes; the instance is one filled-in copy of that form.
+
+**Dangling tuple**
+
+A `dangling tuple` is a row that references a value — usually through a foreign key — which **does not exist** in the related table, breaking `referential integrity`.
+```
+   Department                 Employee
+   dept_id | name             emp_id | name  | dept_id
+   --------+------            -------+-------+--------
+      20   | HR                101   | Karim |   10   <- DANGLING
+                               102   | Rahim |   20       dept 10 was
+                                                          deleted
+```
+- It also arises in an `outer join`, where a row from one table has no match in the other and is padded with `NULL`s. Those padded rows are called dangling tuples too.
+- A properly declared foreign key constraint prevents the first kind from ever occurring.
+
+**Descriptive attribute**
+
+A `descriptive attribute` is an attribute attached to a **relationship**, not to an entity. It describes a property of that relationship itself.
+```
+   Student -----< ENROLLS IN >----- Course
+                       |
+                  enroll_date
+                  grade
+                       ^
+             descriptive attributes - they belong to the
+             enrolment, not to the student and not to the course
+```
+- `grade` cannot sit on `Student` (one student has different grades in different courses) and cannot sit on `Course` (one course gives different grades to different students). It belongs to the **pairing** of the two.
+- When the ER diagram becomes tables, descriptive attributes turn into ordinary columns of the junction table: `Enrollment(roll, course_id, enroll_date, grade)`.
+
+### 4. What is data Independence? How many types of data independence? *[BDCCL Assistant Engineer (Network) 2022 compact it 742 (ET: N/A)]*
+
+Answer: `Data independence` is the ability to change the database's schema at one level **without** having to change the schema or the programs at the level above it. It is the main benefit of the three-level schema architecture.
+
+![Data independence in DBMS: the External level sits above the Conceptual level, separated by logical data independence, and the Conceptual level sits above the Internal level, separated by physical data independence](images/three-schema-gfg.webp)
+
+*The three levels and the two kinds of data independence between them. (Diagram: GeeksforGeeks, "Introduction of 3-Tier Architecture in DBMS".)*
+
+The three levels
+```
+   +--------------------------------------------------+
+   |  VIEW / EXTERNAL LEVEL                            |
+   |  individual user views - a cashier, a manager     |
+   +--------------------------------------------------+
+              ^  LOGICAL data independence
+   +--------------------------------------------------+
+   |  LOGICAL / CONCEPTUAL LEVEL                       |
+   |  all tables, columns, relationships, constraints  |
+   +--------------------------------------------------+
+              ^  PHYSICAL data independence
+   +--------------------------------------------------+
+   |  PHYSICAL / INTERNAL LEVEL                        |
+   |  files, pages, indexes, compression on disk       |
+   +--------------------------------------------------+
+```
+(GeeksforGeeks names these **physical, logical and view**; textbooks call the same three **internal, conceptual and external**.)
+
+**There are two types.**
+
+`Physical data independence`
+- The ability to change the **lowest (physical) level** without affecting the schemas above it. It is achieved by modifying the physical-to-logical mapping.
+- Examples: adding an index, changing the file organisation, enabling compression, moving the data to a faster disk.
+```
+   An index is created on Employee(salary), and the table is moved
+   from a hard disk to an SSD.
+   Every SQL query and every application works exactly as before -
+   only faster.
+```
+
+`Logical data independence`
+- The ability to change the **middle (logical) level** without affecting the highest-level schema or the application programs.
+- Examples: adding a new table, adding a new column, splitting one table into two.
+```
+   A new column 'email' is added to Employee.
+   The payroll program, which only reads emp_id, name and salary,
+   keeps working without a single line changed.
+```
+
+| Point | Logical data independence | Physical data independence |
+|---|---|---|
+| Between which levels | View and Logical | Logical and Physical |
+| What can change | Tables, columns, constraints | Indexes, file organisation, storage device |
+| Who is shielded | Application programs and user views | The logical schema and all SQL |
+| Difficulty | **Harder** to achieve | **Easier** to achieve |
+
+Points to note
+- **Physical data independence is easier to achieve**, because a storage change is invisible to SQL. A logical change is more likely to affect what applications expect to see — dropping a column *will* break any program that reads it.
+- Without data independence, adding one index would mean rewriting every program that touches the table. That was exactly the problem file-based systems had, and the reason the DBMS was invented.
+
+## Table vs View & Materialized View (3)
+
+### 1. (ii) Database এর Table and View এর মধ্যে পার্থক্য লিখুন। E-R diagram এর প্রয়োজনীয়তা লিখুন। *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 785 (ET: N/A)]*
+
+Answer:
+
+**Table vs View**
+
+একটি `table` প্রকৃত data **ভৌতভাবে সংরক্ষণ** করে। একটি `view` হলো একটি `SELECT` query-র ফলাফল থেকে তৈরি **virtual table** — এটি নিজে কোনো data রাখে না, শুধু underlying table-এর data দেখায়।
+
+| Aspect | Table | View |
+|---|---|---|
+| Data storage | data ভৌতভাবে সংরক্ষণ করে | কোনো data রাখে না; query-র ফল দেখায় |
+| Data | নিজস্ব স্বাধীন data | underlying table থেকে live আসে |
+| Changes | সরাসরি বদলানো যায় | view-তে পরিবর্তন করলে তা **base table**-এ গিয়ে লাগে |
+| Disk space | জায়গা নেয় | নেয় না |
+| Existence | স্বাধীন | base table মুছে গেলে ভেঙে যায় |
+| Purpose | মূল data সংরক্ষণ | জটিল query সহজ করা, নির্দিষ্ট column/row-তে access সীমিত করা |
+
+```sql
+-- একটি প্রকৃত table
+CREATE TABLE StudentDetails (
+    S_ID    INT PRIMARY KEY,
+    NAME    VARCHAR(50),
+    ADDRESS VARCHAR(80),
+    MARKS   INT
+);
+
+-- একটি view : নিজের কোনো data নেই, শুধু সংরক্ষিত query
+CREATE VIEW DetailsView AS
+SELECT NAME, ADDRESS
+FROM StudentDetails
+WHERE S_ID < 5;
+
+SELECT * FROM DetailsView;     -- query করলে table-এর মতোই আচরণ করে
+```
+লক্ষ করুন view-তে `MARKS` নেই — তাই যাকে শুধু এই view-এর অনুমতি দেওয়া হবে, সে কখনো নম্বর দেখতে পাবে না। এভাবেই view নিরাপত্তার কাজেও ব্যবহৃত হয়।
+
+View ব্যবহারের কারণ
+- **Simplicity** — জটিল query একটি নামের নিচে সংরক্ষণ করা যায়।
+- **Security** — শুধু নির্বাচিত column ও row দেখানো যায়, বাকিটা লুকানো থাকে।
+- **Presentation** — data-কে প্রয়োজনমতো সাজিয়ে দেখানো যায়।
+
+**E-R diagram-এর প্রয়োজনীয়তা**
+
+- **বাস্তবায়নের আগে পরিকল্পনা** — entity, attribute ও সম্পর্ক ছবির মাধ্যমে আগেই ঠিক করা যায়।
+- **ভুল আগেভাগে ধরা পড়ে** — কাগজে একটি রেখা বদলানো সহজ, কিন্তু চালু ডাটাবেজে টেবিল বদলানো ব্যয়বহুল ও ঝুঁকিপূর্ণ।
+- **যোগাযোগের মাধ্যম** — অ-কারিগরি stakeholder-ও ছবিটি বোঝেন, তাই প্রয়োজন যাচাই সহজ হয়।
+- **Relational schema-তে রূপান্তর** — নির্দিষ্ট নিয়ম মেনে সরাসরি table, primary key ও foreign key তৈরি করা যায়।
+- **Normalization-এর ভিত্তি** — সঠিক ER ডিজাইন থাকলে redundancy এমনিতেই অনেক কমে।
+- **Documentation** — ভবিষ্যতে নতুন ডেভেলপার দ্রুত পুরো গঠন বুঝতে পারেন।
+
+### 2. (a) Distinguish between table and view in database management system. *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 802 (ET: N/A)]*
+
+Answer: A `table` is a real structure that stores data physically on disk. A `view` is a **virtual table created from the result of a `SELECT` query** — it does not store data itself, it displays data from the underlying tables.
+
+| Aspect | Table | View |
+|---|---|---|
+| Nature | A real, physical structure holding data | A virtual table defined by a stored `SELECT` |
+| Data storage | Stores data physically | Stores no data; shows the result of a query |
+| Disk space | Occupies its own space | Occupies none |
+| Changes | Changed directly | Changes through a view act on the **base table** |
+| Independence | Exists on its own | Depends on the base table(s); breaks if they are dropped |
+| Data freshness | Is the data | Always reflects the current base-table data |
+| Indexes | Can have its own | Cannot (a materialized view can) |
+| Use case | Storing raw data | Simplifying a complex query, hiding sensitive columns |
+
+Example
+```sql
+CREATE TABLE StudentDetails (
+    S_ID    INT PRIMARY KEY,
+    NAME    VARCHAR(50),
+    ADDRESS VARCHAR(80),
+    MARKS   INT
+);
+
+CREATE VIEW DetailsView AS
+SELECT NAME, ADDRESS
+FROM StudentDetails
+WHERE S_ID < 5;
+```
+```
+   StudentDetails (table)              DetailsView (view)
+   S_ID|NAME |ADDRESS|MARKS            NAME |ADDRESS
+   ----+-----+-------+-----            -----+-------
+    1  |Karim|Dhaka  | 85              Karim|Dhaka
+    2  |Rahim|Khulna | 78              Rahim|Khulna
+    7  |Jolil|Sylhet | 90
+
+   The view stores NO rows. Querying it runs the saved SELECT
+   against StudentDetails at that moment. S_ID 7 is excluded by
+   the WHERE, and MARKS is hidden entirely.
+```
+
+Why views are used
+- **Simplicity** — save a complex query under one short name.
+- **Security** — expose only selected columns or rows and hide the rest.
+- **Presentation** — show data in a customised format.
+- **Stability** — if a base table is restructured, the view can be rewritten so existing reports keep working.
+
+When a view can be updated
+A view is updatable only if **all** of these hold:
+```
+   1. The SELECT has no GROUP BY or ORDER BY
+   2. It does not use DISTINCT
+   3. It has no NULLs in the required columns
+   4. It is not built from nested or complex queries
+   5. It is built from a SINGLE table
+```
+Break any one and the view is non-updatable, because the database cannot work out which base row to change.
+
+Points to note
+- `WITH CHECK OPTION` forces `INSERT` and `UPDATE` through the view to obey the view's own `WHERE` condition; rows that violate it are rejected with an error.
+- Useful commands: `DROP VIEW view_name;` removes it, and `CREATE OR REPLACE VIEW` redefines it without touching the underlying data.
+
+### 3. Define View, Materialized View. Difference between View and Materialized View and Usage of two. *[RAKUB Assistant Database Administrator 2020 compact it 1012-1013 (ET: E-Zone)]*
+
+Answer:
+- `View` — a **virtual table** created from the result of a `SELECT` query. It stores no data of its own and is **re-computed from the base tables every time** it is queried.
+- `Materialized View` — a view whose result is actually computed once and **physically stored**, then refreshed on a schedule or on demand, instead of being recomputed on every query.
+
+```
+   VIEW                            MATERIALIZED VIEW
+   +-------------------+           +-------------------+
+   | just a saved      |           | saved SELECT  +   |
+   | SELECT statement  |           | a stored COPY of  |
+   | (no data)         |           | the result rows   |
+   +-------------------+           +-------------------+
+          |                                 |
+   query -> runs the SELECT          query -> reads the stored
+            on the base tables                rows directly
+            every single time                 (no base-table work)
+          |                                 |
+   always current                    may be STALE until refreshed
+   slow for heavy queries            very fast
+```
+
+| Point | View | Materialized View |
+|---|---|---|
+| Storage | None — just the query | Stores the actual result data |
+| Freshness | Always live and up to date | Can be stale until refreshed |
+| Query speed | Same cost as the underlying query, every time | Fast — reads pre-computed data |
+| Disk space | None | Consumes space like a table |
+| Indexes | Cannot have its own | Can be indexed |
+| Maintenance | None needed | Must be refreshed |
+| Usage | Simplifying queries, restricting access to columns | Speeding up expensive aggregate reports and dashboards |
+
+```sql
+-- VIEW : recomputed on every query
+CREATE VIEW branch_totals AS
+SELECT branch_id, SUM(amount) AS total
+FROM Transactions GROUP BY branch_id;
+
+-- MATERIALIZED VIEW : result stored once, refreshed when asked
+CREATE MATERIALIZED VIEW branch_totals_mv AS
+SELECT branch_id, SUM(amount) AS total
+FROM Transactions GROUP BY branch_id;
+
+REFRESH MATERIALIZED VIEW branch_totals_mv;   -- bring it up to date
+```
+
+When to use which
+- Use a **view** when the data must always be current, the underlying query is cheap, or the aim is security (hiding columns) and simplicity.
+- Use a **materialized view** when the query is expensive — large joins or aggregations over millions of rows — it is run often, and slightly out-of-date numbers are acceptable. A nightly sales dashboard is the classic case.
+
+Points to note
+- The trade-off is always the same: a view gives **freshness** at the cost of speed; a materialized view gives **speed** at the cost of freshness, plus disk space and a refresh job.
+- Oracle and PostgreSQL support materialized views directly. MySQL does not, so the usual workaround is a real summary table refreshed by a scheduled job or a trigger.
+- Note that a plain view containing `GROUP BY`, as `branch_totals` does, is **non-updatable** — you cannot `INSERT` or `UPDATE` through it.
+
+# ER Diagram & Database Design (26)
+
+## 1. Given the entities: Course (c_id, c_name, total_credit) and Program (prog_no, prog_name). Assuming a relationship where a Course can be part of multiple Programs, but a Program contains only one Course: *[BUET Msc 03.10.2026 compact it 1465 (ET: BUET)]*
+(a) Draw an ER Diagram (ERD).
+(b) Write the relational Database Schema including primary and foreign keys.
+
+Answer: **(a) ER Diagram**
+
+The question states that a Course can be part of **multiple** Programs, but a Program contains **only one** Course. So the cardinality is one-to-many (`1 : N`) from Course to Program.
+```
+   +----------------------------+                 +----------------------------+
+   |          COURSE            |                 |          PROGRAM           |
+   +----------------------------+ 1             N +----------------------------+
+   | c_id                  (PK) |o===============<| prog_no               (PK) |
+   | c_name                     |    part of      | prog_name                  |
+   | total_credit               |                 | c_id                  (FK) |
+   +----------------------------+                 +----------------------------+
+     one course ...                                 ... appears in many programs
+     partial participation                          total participation
+                                                    (every program has a course)
+```
+
+In Chen notation
+```
+   ( )c_id  ( )c_name  ( )total_credit      ( )prog_no  ( )prog_name
+    underlined = key                         underlined = key
+         \      |      /                          \        /
+      +----------+       /        \         +-----------+
+      |  COURSE  |------<  PART OF  >=======|  PROGRAM  |
+      +----------+   1   \        /     N   +-----------+
+```
+
+**(b) Relational Database Schema**
+
+The mapping rule for `1 : N` is that the **"many" side keeps the key** — add the primary key of the "one" side (Course) to the "many" side table (Program) as a foreign key. The relationship merges into the Program table, so only **2 tables** are needed. No junction table, because this is not many-to-many.
+- `Course(c_id PK, c_name, total_credit)`
+- `Program(prog_no PK, prog_name, c_id FK references Course(c_id))`
+
+```sql
+   CREATE TABLE Course (
+       c_id         INT PRIMARY KEY,
+       c_name       VARCHAR(50),
+       total_credit INT
+   );
+   CREATE TABLE Program (
+       prog_no   INT PRIMARY KEY,
+       prog_name VARCHAR(50),
+       c_id      INT NOT NULL,
+       FOREIGN KEY (c_id) REFERENCES Course(c_id)
+   );
+```
+`c_id` is `NOT NULL` because every program must contain a course — that is the total participation shown by the double line.
+
+Sample data showing the cardinality
+```
+   Course                                  Program
+   c_id | c_name          | total_credit   prog_no | prog_name | c_id
+   -----+-----------------+-------------   --------+-----------+-----
+    10  | Data Structures |      3           P-1   | BSc CSE   |  10
+    20  | Networking      |      3           P-2   | BSc SWE   |  10   <- same
+                                             P-3   | MSc CSE   |  20      course
+                                                                          reused
+   Course 10 is part of two programs.
+   Each program lists exactly one course.
+```
+
+Points to note
+- Putting `prog_no` inside `Course` would be wrong: one course belongs to several programs, so that column would need many values in one cell, breaking 1NF.
+- In reality a program contains *many* courses, which would make this `M : N` and require a junction table `Program_Course(prog_no, c_id)`. Here we follow the constraint the question states.
+
+## 2. BSCPL regularly publishes multiple job vacancies, where each Job is identified by a unique Job ID and contains information such as Job Title, Starting Salary, Job Description, and other relevant attributes. An Applicant is identified by a unique Applicant ID and has attributes such as Name, Date of Birth, Starting/Joining Date, Contact Information, and other details. An applicant can apply for only one job, while a particular job can receive applications from many applicants. Design the ER diagram for this system, showing the entities, attributes, primary keys, relationship, cardinalities, and participation constraints. *[BSCCPL Assistant Maintenance Engineer 21-08-2026 (BUET)]*
 
    Answer: There are two entity sets — `JOB` and `APPLICANT` — joined by one relationship, *applies for*. The question says an applicant applies for **only one** job while a job receives applications from **many** applicants, so the cardinality is `1 : N` from JOB to APPLICANT.
 
@@ -10180,7 +10477,7 @@ Answer:
    - The mapping rule for `1 : N` is fixed: **the "many" side keeps the key**, so the foreign key goes there. Putting `Applicant_ID` inside `Job` would be wrong, since one job would then need many applicant values in one column.
    - If the rule changed so an applicant could apply for several jobs, this becomes `M : N` and needs a third table, `Application(Job_ID, Applicant_ID, apply_date)`.
 
-3. **(a) Design an ER diagram for a library management systems where- (i) A library has multiple books. (ii) Each book can have multiple copies.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1349 (ET: N/A)]*
+## 3. (a) Design an ER diagram for a library management systems where- (i) A library has multiple books. (ii) Each book can have multiple copies. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1349 (ET: N/A)]*
 
    Answer: Three entity sets form a chain — a `LIBRARY` holds many `BOOK` titles, and each `BOOK` title has many physical `COPY` rows. Both relationships are `1 : N`.
 
@@ -10245,7 +10542,7 @@ Answer:
    Points to note
    - A full library system adds `MEMBER` and `LOAN`, where `LOAN` references a **`Copy_ID`**, never a `Book_ID` — you borrow a particular physical copy, not the title.
 
-4. **(খ) নিচের ডেটাবেস অনুযায়ী ER ডায়াগ্রাম তৈরি করুন: Worker(Worker ID, Worker Name, Hour Rate, Skill Type), Assignment(Worker ID, Building ID, Start Date, Num Days), Building(Building ID, Address, Building Type)** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 415 (ET: N/A)]*
+## 4. (খ) নিচের ডেটাবেস অনুযায়ী ER ডায়াগ্রাম তৈরি করুন: Worker(Worker ID, Worker Name, Hour Rate, Skill Type), Assignment(Worker ID, Building ID, Start Date, Num Days), Building(Building ID, Address, Building Type) *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 415 (ET: N/A)]*
 
    Answer: `ASSIGNMENT` is not an ordinary entity — it is the junction table that resolves a **many-to-many** relationship between `WORKER` and `BUILDING`. One worker can be assigned to many buildings, and one building can have many workers.
 
@@ -10310,7 +10607,7 @@ Answer:
    Points to note
    - If one worker could be assigned to the **same** building more than once on different dates, `(Worker_ID, Building_ID)` would no longer be unique and `Start_Date` would have to join the primary key.
 
-5. **Consider the Schema employee(id, name, salary), equipment(id, name, price), hire(employee_id, equipment_id). (i) Draw the ERD digram for the relation (ii) Write the SQL query to show the name of employee who borrow the maximum equipment?** *[BAPEX Assistant General Manager (ICT) 20.01.2023 compact it 462 (ET: BUET)]*
+## 5. Consider the Schema employee(id, name, salary), equipment(id, name, price), hire(employee_id, equipment_id). (i) Draw the ERD digram for the relation (ii) Write the SQL query to show the name of employee who borrow the maximum equipment? *[BAPEX Assistant General Manager (ICT) 20.01.2023 compact it 462 (ET: BUET)]*
 
    Answer: **(i) ER diagram**
 
@@ -10386,7 +10683,7 @@ Answer:
    Points to note
    - `GROUP BY e.id, e.name` includes `e.id` because two employees might share a name — grouping on the name alone would merge them wrongly.
 
-6. **Develop an entity relationship diagram that describes data objects, relationships and attributes of the following system: A web based order processing system for a computer store.** *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 639 (ET: N/A)]*
+## 6. Develop an entity relationship diagram that describes data objects, relationships and attributes of the following system: A web based order processing system for a computer store. *[BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022 compact it 639 (ET: N/A)]*
 
    Answer: A web-based order processing system for a computer store needs four entity sets. The key design point is that `ORDER` and `PRODUCT` are many-to-many, so a junction entity `ORDER_ITEM` is required.
 
@@ -10448,7 +10745,7 @@ Answer:
    - `unit_price` is stored **inside** `ORDER_ITEM`, not read from `PRODUCT`, because the product's price may change later. An old invoice must keep the price actually charged that day.
    - A fuller system adds `PAYMENT` and `SHIPMENT`, each linked `1:1` or `1:N` to `ORDER`.
 
-7. **How can you define the ER model in DBMS?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 676 (ET: N/A)]*
+## 7. How can you define the ER model in DBMS? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 676 (ET: N/A)]*
 
    Answer: The `Entity-Relationship (ER) model` is a **conceptual model for database design**. It describes the logical structure of a database in terms of `entities`, their `attributes`, and the `relationships` between them. Its graphical form is the `ER diagram (ERD)`. It is drawn after gathering requirements and **before** physical design such as indexing.
 
@@ -10496,7 +10793,7 @@ Answer:
    Purpose
    - It lets designers plan the structure in an easy-to-understand way **before writing any SQL**, so mistakes are corrected on paper instead of in a live system. The finished diagram is then converted to a relational schema by a fixed set of mapping rules.
 
-8. **Draw a ER diagram for BPL.** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 compact it 662 (ET: N/A)]*
+## 8. Draw a ER diagram for BPL. *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 compact it 662 (ET: N/A)]*
 
    Answer: The exact requirements for "BPL" were not printed with the question, so a Bangladesh Premier League-style cricket database is used to show the method.
 
@@ -10548,7 +10845,7 @@ Answer:
    Points to note
    - A match is played by exactly **two** teams. The cleanest way to model that is a junction table `Match_Team(match_id, team_id, is_home)` rather than two columns `team1_id` and `team2_id`, because the two-column form makes "find all matches of team X" awkward (`WHERE team1_id = X OR team2_id = X`).
 
-9. **Draw an entity diagram Student database management system from following statement: Student (data); Course (data); Report (data); Registration; Staff (data)** *[Pubali Bank Limited; Assistant Engineer (SD) 2022 compact it 759 (ET: N/A)]*
+## 9. Draw an entity diagram Student database management system from following statement: Student (data); Course (data); Report (data); Registration; Staff (data) *[Pubali Bank Limited; Assistant Engineer (SD) 2022 compact it 759 (ET: N/A)]*
 
    Answer: Five entity sets are given. The central idea is that `REGISTRATION` resolves the many-to-many link between `STUDENT` and `COURSE`, while `REPORT` links a student to the staff member who prepared it.
 
@@ -10616,85 +10913,85 @@ Answer:
    - `REGISTRATION` needs a composite key because neither column alone is unique in it — one student registers for many courses, one course has many students. This follows the `M : N` mapping rule: a separate table keyed by both participating keys.
    - `reg_date` is a descriptive attribute of the registration relationship, so it belongs in the junction table, not in `STUDENT` or `COURSE`.
 
-10. **Draw the ER diagram where their relation named TEAM, PLAYER, MATCH** *[NWPGCL Assistant Engineer (IT) 03.12.2021 compact it 880 (ET: BUET)]*
+## 10. Draw the ER diagram where their relation named TEAM, PLAYER, MATCH *[NWPGCL Assistant Engineer (IT) 03.12.2021 compact it 880 (ET: BUET)]*
 
-    Answer: Three entity sets are given. `TEAM` to `PLAYER` is a straightforward `1 : N`, but `TEAM` to `MATCH` needs care — a match is played by **two** teams, not one.
+Answer: Three entity sets are given. `TEAM` to `PLAYER` is a straightforward `1 : N`, but `TEAM` to `MATCH` needs care — a match is played by **two** teams, not one.
 
-    ER diagram
-    ```
-       +-----------------------+
-       |         TEAM          |
-       +-----------------------+
-       | team_id          (PK) |
-       | team_name             |
-       | coach                 |
-       | city                  |
-       +-----------------------+
-            | 1                    | 1
-            | has                  | plays in
-            | N                    | N
-       +-----------------------+   |   +-------------------------+
-       |        PLAYER         |   |   |         MATCH           |
-       +-----------------------+   |   +-------------------------+
-       | player_id        (PK) |   |   | match_id           (PK) |
-       | team_id          (FK) |   |   | match_date              |
-       | player_name           |   |   | venue                   |
-       | player_position       |   |   | result                  |
-       +-----------------------+   |   +-------------------------+
-                                   |                | 1
-                                   |                |
-                                   |   +-------------------------+
-                                   +--<|       MATCH_TEAM        |
-                                    N  +-------------------------+
-                                       | match_id      (PK, FK)  |
-                                       | team_id       (PK, FK)  |
-                                       | is_home                 |
-                                       | score                   |
-                                       +-------------------------+
-    ```
+ER diagram
+```
+   +-----------------------+
+   |         TEAM          |
+   +-----------------------+
+   | team_id          (PK) |
+   | team_name             |
+   | coach                 |
+   | city                  |
+   +-----------------------+
+        | 1                    | 1
+        | has                  | plays in
+        | N                    | N
+   +-----------------------+   |   +-------------------------+
+   |        PLAYER         |   |   |         MATCH           |
+   +-----------------------+   |   +-------------------------+
+   | player_id        (PK) |   |   | match_id           (PK) |
+   | team_id          (FK) |   |   | match_date              |
+   | player_name           |   |   | venue                   |
+   | player_position       |   |   | result                  |
+   +-----------------------+   |   +-------------------------+
+                               |                | 1
+                               |                |
+                               |   +-------------------------+
+                               +--<|       MATCH_TEAM        |
+                                N  +-------------------------+
+                                   | match_id      (PK, FK)  |
+                                   | team_id       (PK, FK)  |
+                                   | is_home                 |
+                                   | score                   |
+                                   +-------------------------+
+```
 
-    Why `MATCH_TEAM` is the better design
-    ```
-       Simple approach : MATCH(match_id, team1_id FK, team2_id FK, date)
-          - works, but "find all matches of team X" becomes awkward:
-            WHERE team1_id = X OR team2_id = X
-          - and it cannot store each team's own score cleanly
+Why `MATCH_TEAM` is the better design
+```
+   Simple approach : MATCH(match_id, team1_id FK, team2_id FK, date)
+      - works, but "find all matches of team X" becomes awkward:
+        WHERE team1_id = X OR team2_id = X
+      - and it cannot store each team's own score cleanly
 
-       Junction approach : MATCH_TEAM(match_id, team_id, is_home, score)
-          - "find all matches of team X" is a simple WHERE team_id = X
-          - each team's score sits on its own row
-          - follows the standard M:N mapping rule
-    ```
+   Junction approach : MATCH_TEAM(match_id, team_id, is_home, score)
+      - "find all matches of team X" is a simple WHERE team_id = X
+      - each team's score sits on its own row
+      - follows the standard M:N mapping rule
+```
 
-    | Relationship | Cardinality | Implementation |
-    |---|---|---|
-    | TEAM has PLAYER | 1 : N | `team_id` FK in PLAYER (many side keeps the key) |
-    | TEAM plays MATCH | M : N | separate junction table `MATCH_TEAM` |
+| Relationship | Cardinality | Implementation |
+|---|---|---|
+| TEAM has PLAYER | 1 : N | `team_id` FK in PLAYER (many side keeps the key) |
+| TEAM plays MATCH | M : N | separate junction table `MATCH_TEAM` |
 
-    ```sql
-    CREATE TABLE Player (
-        player_id       VARCHAR(10) PRIMARY KEY,
-        team_id         VARCHAR(10),
-        player_name     VARCHAR(60),
-        player_position VARCHAR(30),
-        FOREIGN KEY (team_id) REFERENCES Team(team_id)
-    );
+```sql
+CREATE TABLE Player (
+    player_id       VARCHAR(10) PRIMARY KEY,
+    team_id         VARCHAR(10),
+    player_name     VARCHAR(60),
+    player_position VARCHAR(30),
+    FOREIGN KEY (team_id) REFERENCES Team(team_id)
+);
 
-    CREATE TABLE Match_Team (
-        match_id VARCHAR(10),
-        team_id  VARCHAR(10),
-        is_home  BOOLEAN,
-        score    INT,
-        PRIMARY KEY (match_id, team_id),
-        FOREIGN KEY (match_id) REFERENCES `Match`(match_id),
-        FOREIGN KEY (team_id)  REFERENCES Team(team_id)
-    );
-    ```
+CREATE TABLE Match_Team (
+    match_id VARCHAR(10),
+    team_id  VARCHAR(10),
+    is_home  BOOLEAN,
+    score    INT,
+    PRIMARY KEY (match_id, team_id),
+    FOREIGN KEY (match_id) REFERENCES `Match`(match_id),
+    FOREIGN KEY (team_id)  REFERENCES Team(team_id)
+);
+```
 
-    Points to note
-    - If the exam expects the simpler form, `MATCH(match_id, team1_id, team2_id, date, result)` is acceptable — but mention the junction alternative and why it is cleaner. That is usually what earns the extra mark.
+Points to note
+- If the exam expects the simpler form, `MATCH(match_id, team1_id, team2_id, date, result)` is acceptable — but mention the junction alternative and why it is cleaner. That is usually what earns the extra mark.
 
-11. **Draw ER diagram for details of gas company data described. Bakharbad gas distribution Company has two types of customers i.e General and Industrial. General customer has customer ID, name, DOB, age (calculated from DOB). Industrial customer has all attributes of general customer with TAX number additionally. Meter has model and producer name. Every customer has one meter.** *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 877 (ET: BUET)]*
+## 11. Draw ER diagram for details of gas company data described. Bakharbad gas distribution Company has two types of customers i.e General and Industrial. General customer has customer ID, name, DOB, age (calculated from DOB). Industrial customer has all attributes of general customer with TAX number additionally. Meter has model and producer name. Every customer has one meter. *[BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 877 (ET: BUET)]*
 
     Answer: This is a classic case for `EER` (Enhanced ER) **specialisation / generalisation**, since `Industrial Customer` is a specialised sub-type of `Customer` carrying one extra attribute.
 
@@ -10768,143 +11065,143 @@ Answer:
     - To compute age when it is needed: `SELECT TIMESTAMPDIFF(YEAR, dob, CURDATE()) AS age FROM Customer;`
     - The constraint is `disjoint` (a customer is general **or** industrial, never both) and `total` (every customer is one of the two).
 
-12. **Draw E-R diagram of hospital management system. Hospital name "SKY Hospital Ltd.".** *[RAKUB Programmer (PO) 12.10.2021 compact it 853 (ET: N/A)]*
+## 12. Draw E-R diagram of hospital management system. Hospital name "SKY Hospital Ltd.". *[RAKUB Programmer (PO) 12.10.2021 compact it 853 (ET: N/A)]*
 
-    Answer: A hospital management system for *SKY Hospital Ltd.* centres on the `APPOINTMENT` entity, which links a patient to a doctor on a particular date.
+Answer: A hospital management system for *SKY Hospital Ltd.* centres on the `APPOINTMENT` entity, which links a patient to a doctor on a particular date.
 
-    ER diagram
-    ```
-       +------------------------+                 +------------------------+
-       |        PATIENT         |                 |         DOCTOR         |
-       +------------------------+                 +------------------------+
-       | patient_id        (PK) |                 | doctor_id         (PK) |
-       | name                   |                 | name                   |
-       | dob                    |                 | specialty              |
-       | gender                 |                 | phone                  |
-       | phone                  |                 | department             |
-       +------------------------+                 +------------------------+
-                  | 1                                         | 1
-                  | books                                     | attends
-                  | N                                         | N
-                  |     +-----------------------------+       |
-                  +----<|         APPOINTMENT         |>------+
-                        +-----------------------------+
-                        | appt_id                (PK) |
-                        | patient_id             (FK) |
-                        | doctor_id              (FK) |
-                        | appt_date                   |
-                        | appt_time                   |
-                        | status                      |
-                        +-----------------------------+
-                                     | 1
-                                     | results in
-                                     | 0..1
-                        +-----------------------------+
-                        |        PRESCRIPTION         |
-                        +-----------------------------+
-                        | prescription_id        (PK) |
-                        | appt_id                (FK) |
-                        | medicine                    |
-                        | dosage                      |
-                        | advice                      |
-                        +-----------------------------+
-    ```
+ER diagram
+```
+   +------------------------+                 +------------------------+
+   |        PATIENT         |                 |         DOCTOR         |
+   +------------------------+                 +------------------------+
+   | patient_id        (PK) |                 | doctor_id         (PK) |
+   | name                   |                 | name                   |
+   | dob                    |                 | specialty              |
+   | gender                 |                 | phone                  |
+   | phone                  |                 | department             |
+   +------------------------+                 +------------------------+
+              | 1                                         | 1
+              | books                                     | attends
+              | N                                         | N
+              |     +-----------------------------+       |
+              +----<|         APPOINTMENT         |>------+
+                    +-----------------------------+
+                    | appt_id                (PK) |
+                    | patient_id             (FK) |
+                    | doctor_id              (FK) |
+                    | appt_date                   |
+                    | appt_time                   |
+                    | status                      |
+                    +-----------------------------+
+                                 | 1
+                                 | results in
+                                 | 0..1
+                    +-----------------------------+
+                    |        PRESCRIPTION         |
+                    +-----------------------------+
+                    | prescription_id        (PK) |
+                    | appt_id                (FK) |
+                    | medicine                    |
+                    | dosage                      |
+                    | advice                      |
+                    +-----------------------------+
+```
 
-    Reading the design
+Reading the design
 
-    | Relationship | Cardinality | Why |
-    |---|---|---|
-    | PATIENT books APPOINTMENT | 1 : N | one patient books many appointments over time |
-    | DOCTOR attends APPOINTMENT | 1 : N | one doctor attends many appointments |
-    | APPOINTMENT results in PRESCRIPTION | 1 : 0..1 | each visit produces at most one prescription |
+| Relationship | Cardinality | Why |
+|---|---|---|
+| PATIENT books APPOINTMENT | 1 : N | one patient books many appointments over time |
+| DOCTOR attends APPOINTMENT | 1 : N | one doctor attends many appointments |
+| APPOINTMENT results in PRESCRIPTION | 1 : 0..1 | each visit produces at most one prescription |
 
-    - `APPOINTMENT` is effectively the junction entity between `PATIENT` and `DOCTOR`, who are otherwise many-to-many. Giving it its own key `appt_id` instead of the composite `(patient_id, doctor_id)` is deliberate: the same patient can see the same doctor again on another date.
-    - `PRESCRIPTION`'s participation is **partial** — a consultation may end without any medicine being prescribed.
+- `APPOINTMENT` is effectively the junction entity between `PATIENT` and `DOCTOR`, who are otherwise many-to-many. Giving it its own key `appt_id` instead of the composite `(patient_id, doctor_id)` is deliberate: the same patient can see the same doctor again on another date.
+- `PRESCRIPTION`'s participation is **partial** — a consultation may end without any medicine being prescribed.
 
-    Entities a fuller system would add
-    ```
-       WARD(ward_id PK, ward_name, capacity)
-       ADMISSION(admission_id PK, patient_id FK, ward_id FK, admit_date, discharge_date)
-       BILL(bill_id PK, patient_id FK, amount, paid_status)
-       STAFF(staff_id PK, name, role)
-       TEST(test_id PK, appt_id FK, test_name, result)
-    ```
+Entities a fuller system would add
+```
+   WARD(ward_id PK, ward_name, capacity)
+   ADMISSION(admission_id PK, patient_id FK, ward_id FK, admit_date, discharge_date)
+   BILL(bill_id PK, patient_id FK, amount, paid_status)
+   STAFF(staff_id PK, name, role)
+   TEST(test_id PK, appt_id FK, test_name, result)
+```
 
-    Points to note
-    - `age` must **not** be stored as a column. It is a `derived attribute`, calculated from `dob` and drawn with a dashed oval in ER notation. Storing it would make the record wrong on the patient's next birthday.
+Points to note
+- `age` must **not** be stored as a column. It is a `derived attribute`, calculated from `dob` and drawn with a dashed oval in ER notation. Storing it would make the record wrong on the patient's next birthday.
 
-13. **Draw E-R diagram of Banking Management system. Bank name "SKY Bank Ltd.".** *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 857 (ET: N/A)]*
+## 13. Draw E-R diagram of Banking Management system. Bank name "SKY Bank Ltd.". *[RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 857 (ET: N/A)]*
 
-    Answer: A banking system for *SKY Bank Ltd.* centres on `ACCOUNT`, which belongs to one customer and is managed by one branch.
+Answer: A banking system for *SKY Bank Ltd.* centres on `ACCOUNT`, which belongs to one customer and is managed by one branch.
 
-    ER diagram
-    ```
-       +------------------------+                 +------------------------+
-       |        CUSTOMER        |                 |         BRANCH         |
-       +------------------------+                 +------------------------+
-       | customer_id       (PK) |                 | branch_id         (PK) |
-       | name                   |                 | branch_name            |
-       | nid                    |                 | address                |
-       | address                |                 | city                   |
-       | phone                  |                 +------------------------+
-       +------------------------+                            | 1
-                  | 1                                        | manages
-                  | holds                                    | N
-                  | N                                        |
-       +------------------------+<---------------------------+
-       |        ACCOUNT         |
-       +------------------------+
-       | account_no        (PK) |
-       | customer_id       (FK) |
-       | branch_id         (FK) |
-       | account_type           |
-       | balance                |
-       | open_date              |
-       +------------------------+
-                  | 1
-                  | has
-                  | N
-       +------------------------+                 +------------------------+
-       |      TRANSACTION       |                 |          LOAN          |
-       +------------------------+                 +------------------------+
-       | txn_id            (PK) |                 | loan_id           (PK) |
-       | account_no        (FK) |                 | customer_id       (FK) |
-       | txn_date               |                 | branch_id         (FK) |
-       | txn_type               |                 | amount                 |
-       | amount                 |                 | interest_rate          |
-       +------------------------+                 +------------------------+
-    ```
+ER diagram
+```
+   +------------------------+                 +------------------------+
+   |        CUSTOMER        |                 |         BRANCH         |
+   +------------------------+                 +------------------------+
+   | customer_id       (PK) |                 | branch_id         (PK) |
+   | name                   |                 | branch_name            |
+   | nid                    |                 | address                |
+   | address                |                 | city                   |
+   | phone                  |                 +------------------------+
+   +------------------------+                            | 1
+              | 1                                        | manages
+              | holds                                    | N
+              | N                                        |
+   +------------------------+<---------------------------+
+   |        ACCOUNT         |
+   +------------------------+
+   | account_no        (PK) |
+   | customer_id       (FK) |
+   | branch_id         (FK) |
+   | account_type           |
+   | balance                |
+   | open_date              |
+   +------------------------+
+              | 1
+              | has
+              | N
+   +------------------------+                 +------------------------+
+   |      TRANSACTION       |                 |          LOAN          |
+   +------------------------+                 +------------------------+
+   | txn_id            (PK) |                 | loan_id           (PK) |
+   | account_no        (FK) |                 | customer_id       (FK) |
+   | txn_date               |                 | branch_id         (FK) |
+   | txn_type               |                 | amount                 |
+   | amount                 |                 | interest_rate          |
+   +------------------------+                 +------------------------+
+```
 
-    Reading the design
+Reading the design
 
-    | Relationship | Cardinality | Implementation |
-    |---|---|---|
-    | CUSTOMER holds ACCOUNT | 1 : N | `customer_id` FK in ACCOUNT |
-    | BRANCH manages ACCOUNT | 1 : N | `branch_id` FK in ACCOUNT |
-    | ACCOUNT has TRANSACTION | 1 : N | `account_no` FK in TRANSACTION |
-    | CUSTOMER takes LOAN | 1 : N | `customer_id` FK in LOAN |
+| Relationship | Cardinality | Implementation |
+|---|---|---|
+| CUSTOMER holds ACCOUNT | 1 : N | `customer_id` FK in ACCOUNT |
+| BRANCH manages ACCOUNT | 1 : N | `branch_id` FK in ACCOUNT |
+| ACCOUNT has TRANSACTION | 1 : N | `account_no` FK in TRANSACTION |
+| CUSTOMER takes LOAN | 1 : N | `customer_id` FK in LOAN |
 
-    - `ACCOUNT` carries **two** foreign keys because it sits on the "many" side of two different `1 : N` relationships. This follows the standard rule: for `1 : N`, the many side keeps the key.
-    - `TRANSACTION`'s participation is **total** — a transaction cannot exist without an account, so `account_no` is `NOT NULL`.
+- `ACCOUNT` carries **two** foreign keys because it sits on the "many" side of two different `1 : N` relationships. This follows the standard rule: for `1 : N`, the many side keeps the key.
+- `TRANSACTION`'s participation is **total** — a transaction cannot exist without an account, so `account_no` is `NOT NULL`.
 
-    Converting to tables
-    ```sql
-    CREATE TABLE Account (
-        account_no   VARCHAR(20) PRIMARY KEY,
-        customer_id  VARCHAR(15) NOT NULL,
-        branch_id    VARCHAR(10) NOT NULL,
-        account_type VARCHAR(20),
-        balance      DECIMAL(15,2) DEFAULT 0 CHECK (balance >= 0),
-        FOREIGN KEY (customer_id) REFERENCES Customer(customer_id),
-        FOREIGN KEY (branch_id)   REFERENCES Branch(branch_id)
-    );
-    ```
+Converting to tables
+```sql
+CREATE TABLE Account (
+    account_no   VARCHAR(20) PRIMARY KEY,
+    customer_id  VARCHAR(15) NOT NULL,
+    branch_id    VARCHAR(10) NOT NULL,
+    account_type VARCHAR(20),
+    balance      DECIMAL(15,2) DEFAULT 0 CHECK (balance >= 0),
+    FOREIGN KEY (customer_id) REFERENCES Customer(customer_id),
+    FOREIGN KEY (branch_id)   REFERENCES Branch(branch_id)
+);
+```
 
-    Points to note
-    - If the bank allows `joint accounts`, the CUSTOMER–ACCOUNT relationship becomes `M : N` and needs a junction table `Account_Holder(customer_id, account_no)`.
-    - `balance` is strictly a derived value (the sum of all transactions), but every real bank stores it for speed and keeps it correct inside the transaction logic.
+Points to note
+- If the bank allows `joint accounts`, the CUSTOMER–ACCOUNT relationship becomes `M : N` and needs a junction table `Account_Holder(customer_id, account_no)`.
+- `balance` is strictly a derived value (the sum of all transactions), but every real bank stores it for speed and keeps it correct inside the transaction logic.
 
-14. **(ক) Entity-Relationship (ER) Diagram কেন ব্যবহার করা হয়? একটি উদাহরণের মাধ্যমে ব্যাখ্যা করুন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 768 (ET: N/A)]*
+## 14. (ক) Entity-Relationship (ER) Diagram কেন ব্যবহার করা হয়? একটি উদাহরণের মাধ্যমে ব্যাখ্যা করুন। *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 768 (ET: N/A)]*
 
    Answer: একটি `ER diagram` ব্যবহার করা হয় ডাটাবেজের গঠন — entity, attribute ও সম্পর্ক — **টেবিল তৈরি করার আগেই** ছবির মাধ্যমে পরিকল্পনা করার জন্য। এটি আঁকা হয় requirement সংগ্রহের পরে এবং indexing-এর মতো physical design-এর আগে।
 
@@ -10946,805 +11243,805 @@ Answer:
    Points to note
    - ER diagram না আঁকলে অনেক সময় `M : N` সম্পর্ক ভুলভাবে foreign key দিয়ে বানানোর চেষ্টা করা হয়, যা কখনোই কাজ করে না — ছবিটি এই ভুলটি শুরুতেই আটকে দেয়।
 
-15. **(a) While converting E-R diagram into Tables, how is a Many-to-many relationship set between entities A and B is converted into database tables?** *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 804 (ET: N/A)]*
-
-    Answer: A many-to-many relationship **cannot** be stored as a foreign key on either side. The mapping rule is fixed:
-
-    > **Create a separate table for the relationship.** Its primary key is the **combination of both participating keys**, and it cannot be merged into either entity's table.
-
-    Why a foreign key does not work
-    ```
-       Suppose a Student takes many Courses, and a Course has many Students.
-
-       Attempt 1 : put course_id inside Student
-          roll | name  | course_id
-          -----+-------+----------
-           101 | Karim |  CSE101, CSE102   <- two values in one cell
-                                              breaks 1NF. NOT ALLOWED.
-
-       Attempt 2 : put roll inside Course
-          course_id | title | roll
-          ----------+-------+------
-           CSE101   | DBMS  | 101, 102, 103  <- same problem
-
-       Neither side can hold many values in one column,
-       so a THIRD table is required.
-    ```
-
-    The conversion, step by step
-    - Create a new table for the relationship, for example `A_B`.
-    - Give it two foreign key columns, one referencing `A`'s primary key and one referencing `B`'s.
-    - Make its primary key the **combination** of both, `(A_id, B_id)`.
-    - Put any `descriptive attributes` of the relationship — a date, a grade, a quantity — in this junction table, not in A or B.
-
-    ```
-       +-----------+         +--------------------+         +----------+
-       |     A     | 1     N |        A_B         | N     1 |    B     |
-       +-----------+o-------<|  A_id  (PK, FK)    |>-------o+----------+
-       | A_id (PK) |         |  B_id  (PK, FK)    |         | B_id (PK)|
-       +-----------+         |  descriptive attrs |         +----------+
-                             +--------------------+
-
-       one M:N relationship  ->  becomes TWO 1:N relationships
-    ```
-
-    ```sql
-    CREATE TABLE Enrollment (
-        student_id  INT,
-        course_id   INT,
-        enroll_date DATE,
-        PRIMARY KEY (student_id, course_id),
-        FOREIGN KEY (student_id) REFERENCES Student(student_id),
-        FOREIGN KEY (course_id)  REFERENCES Course(course_id)
-    );
-    ```
-    ```
-       Result:
-       student_id | course_id | enroll_date
-       -----------+-----------+------------
-          101     |  CSE101   | 2024-01-10
-          101     |  CSE102   | 2024-01-10     <- one student, many courses
-          102     |  CSE101   | 2024-01-11     <- one course, many students
-    ```
-
-    Compare with the other cases
-    ```
-       1 : N  -> the "many" side keeps the key; the relationship table
-                 MERGES into the many-side table as a foreign key
-       M : N  -> a separate table is REQUIRED; it cannot merge
-    ```
-
-    Points to note
-    - The composite key `(student_id, course_id)` also enforces a useful rule for free: the same student cannot be enrolled in the same course twice.
-    - If that pair *can* legitimately repeat — a student retaking a course in a later semester — add `semester` to the key, or use a surrogate `enrollment_id`.
-
-16. **Draw ER diagram for Titas Gas Transmission and Distribution Company limited. Relation between customer and meter. (full question টা পাওয়া যায়নি।)** *[Titas Gas Assistant Engineer (CSE) 2021 compact it 824 (ET: BUET)]*
-
-    Answer: The full question text was not printed, so the customer–meter relationship is modelled as a gas utility normally holds it.
-
-    ER diagram
-    ```
-       +--------------------------+                 +--------------------------+
-       |        CUSTOMER          |                 |          METER           |
-       +--------------------------+ 1             1 +--------------------------+
-       | customer_id         (PK) |o===============o| meter_id            (PK) |
-       | name                     |      owns       | customer_id         (FK) |
-       | address                  |                 | meter_type               |
-       | connection_date          |                 | installation_date        |
-       | customer_type            |                 | last_reading             |
-       +--------------------------+                 +--------------------------+
-          partial participation                      total participation
-          (a new customer may not                    (a meter always belongs
-           yet have a meter)                          to some customer)
-    ```
-
-    In Chen notation
-    ```
-       +----------+        /       \        +--------+
-       | CUSTOMER |-------<   OWNS   >======| METER  |
-       +----------+   1    \       /    1   +--------+
-
-       ( )customer_id  ( )name            ( )meter_id  ( )model
-        underlined = key                   underlined = key
-    ```
-
-    Why it is `1 : 1`, and where the foreign key goes
-    - A residential gas customer typically has **exactly one** meter, and one meter serves exactly one connection.
-    - The mapping rule for a `1 : 1` relationship where **one side has total participation**: use a single foreign key, placed **on the totally participating side**, because that column is then never `NULL`.
-    - Here `METER`'s participation is total, so `customer_id` sits in `METER` and is `NOT NULL`. Putting `meter_id` in `CUSTOMER` would leave it `NULL` for every customer awaiting installation.
-    - If **both** sides were partial, the standard mapping keeps two separate tables rather than merging them.
-
-    ```sql
-    CREATE TABLE Meter (
-        meter_id      VARCHAR(15) PRIMARY KEY,
-        customer_id   VARCHAR(15) UNIQUE NOT NULL,   -- UNIQUE enforces 1:1
-        meter_type    VARCHAR(20),
-        last_reading  DECIMAL(10,2),
-        FOREIGN KEY (customer_id) REFERENCES Customer(customer_id)
-    );
-    ```
-
-    If the rule were different
-    ```
-       Industrial customer with several connections:
-          CUSTOMER ||-----< METER         1 : N
-          -> customer_id stays as FK in METER, but drops the UNIQUE
-
-       Reading history also needed:
-          METER ||-----< READING          1 : N
-          READING(reading_id PK, meter_id FK, reading_date, units)
-    ```
-
-    Points to note
-    - The `UNIQUE` on the foreign key is what actually turns a `1 : N` design into a `1 : 1` design. Without it the database would happily allow two meters for one customer.
-
-17. **Draw ER diagram from a story.** *[6 Banks & Financial Institutions Assistant Programmer 2021 compact it 837 (ET: N/A)]*
-
-    Answer: The specific story was not printed with the question, so a generic bank customer-account story is used. The **method** matters more than the particular story.
-
-    How to turn a story into an ER diagram
-    ```
-       Step 1 : underline every NOUN           -> candidate ENTITIES
-       Step 2 : underline every VERB           -> candidate RELATIONSHIPS
-       Step 3 : the describing words           -> ATTRIBUTES
-       Step 4 : look for "one / many / each"   -> CARDINALITY
-       Step 5 : look for "must / always / every"-> TOTAL PARTICIPATION
-       Step 6 : resolve every M:N with a junction entity
-    ```
-
-    The story
-    > *"Each customer of the bank may open one or more accounts. Every account belongs to exactly one customer. Each account has many transactions over time."*
-    ```
-       nouns : customer, account, transaction      -> entities
-       verbs : opens, has                          -> relationships
-       "one or more"  -> 1 : N
-       "exactly one"  -> total participation on the account side
-    ```
-
-    ER diagram
-    ```
-       +------------------------+
-       |       CUSTOMER         |
-       +------------------------+
-       | customer_id       (PK) |
-       | name                   |
-       | nid                    |
-       | address                |
-       +------------------------+
-                  | 1
-                  | owns
-                  | N
-       +------------------------+
-       |        ACCOUNT         |
-       +------------------------+
-       | account_no        (PK) |
-       | customer_id       (FK) |
-       | account_type           |
-       | balance                |
-       | open_date              |
-       +------------------------+
-                  | 1
-                  | has
-                  | N
-       +------------------------+
-       |      TRANSACTION       |
-       +------------------------+
-       | txn_id            (PK) |
-       | account_no        (FK) |
-       | txn_date               |
-       | txn_type               |
-       | amount                 |
-       +------------------------+
-    ```
-
-    | Relationship | Cardinality | Implementation |
-    |---|---|---|
-    | CUSTOMER owns ACCOUNT | 1 : N | `customer_id` FK in ACCOUNT |
-    | ACCOUNT has TRANSACTION | 1 : N | `account_no` FK in TRANSACTION |
-
-    Points to note
-    - If the story said *"an account may be jointly held by several customers"*, the first relationship becomes `M : N` and needs a junction table `Account_Holder(customer_id, account_no)`.
-    - `balance` is arguably a `derived attribute` — it can be computed by summing the transactions, and a derived attribute is drawn with a dashed oval and normally not stored. Banks still store it for speed, keeping it correct inside the transaction logic.
-
-18. **Railway Service system ER diagram.** *[Sonali Bank Ltd. Officer IT 2021 compact it 910 (ET: N/A)]*
-
-    Answer: A railway reservation system has four entity sets. The key points are that `TICKET` links a passenger to a train, and `SCHEDULE` is a junction entity between `TRAIN` and `STATION`.
-
-    ER diagram
-    ```
-       +------------------------+                  +------------------------+
-       |       PASSENGER        |                  |         TRAIN          |
-       +------------------------+                  +------------------------+
-       | passenger_id      (PK) |                  | train_id          (PK) |
-       | name                   |                  | train_name             |
-       | nid                    |                  | train_type             |
-       | phone                  |                  | total_seats            |
-       +------------------------+                  +------------------------+
-                  | 1                                  | 1            | 1
-                  | books                              | is booked    | has
-                  | N                                  | N            | N
-       +------------------------+                      |              |
-       |        TICKET          |<---------------------+              |
-       +------------------------+                                     |
-       | ticket_id         (PK) |                                     |
-       | passenger_id      (FK) |                                     |
-       | train_id          (FK) |                                     |
-       | travel_date            |          +--------------------------+
-       | seat_no                |          |
-       | fare                   |   +------------------------------+
-       +------------------------+   |          SCHEDULE            |
-                                    +------------------------------+
-       +------------------------+   | train_id          (PK, FK)   |
-       |        STATION         |   | station_id        (PK, FK)   |
-       +------------------------+ 1 | arrival_time                 |
-       | station_id        (PK) |o-<| departure_time               |
-       | station_name           | N | stop_number                  |
-       | location               |   +------------------------------+
-       +------------------------+       stops at
-    ```
-
-    Reading the design
-
-    | Relationship | Cardinality | Implementation |
-    |---|---|---|
-    | PASSENGER books TICKET | 1 : N | `passenger_id` FK in TICKET |
-    | TRAIN is booked for TICKET | 1 : N | `train_id` FK in TICKET |
-    | TRAIN stops at STATION | M : N | junction table `SCHEDULE` |
-
-    - `SCHEDULE` is `M : N` because one train stops at many stations and one station is served by many trains. Its descriptive attributes — `arrival_time`, `departure_time`, `stop_number` — describe *this train at this station*, so they can live nowhere else.
-    - `stop_number` records the order of stops along the route, which is what lets the system decide whether a journey from station A to station B is valid on that train.
-
-    ```sql
-    CREATE TABLE Schedule (
-        train_id       VARCHAR(10),
-        station_id     VARCHAR(10),
-        arrival_time   TIME,
-        departure_time TIME,
-        stop_number    INT,
-        PRIMARY KEY (train_id, station_id),
-        FOREIGN KEY (train_id)   REFERENCES Train(train_id),
-        FOREIGN KEY (station_id) REFERENCES Station(station_id)
-    );
-    ```
-
-    Points to note
-    - A fuller system adds `COACH`, `SEAT`, `PAYMENT` and a `ROUTE` entity, and stores `from_station` and `to_station` on `TICKET` so a passenger can book part of a route.
-
-19. **(i) Draw ER diagram: Given a scenario about football Game (Game_no, game_time, game_name), Team (team-id, coach_id, team-name), Referee (Referee-id, Referee-name) Player (player-id, palyername, player-position), Stadium information (stadium-id, stadium-name, stadium-loc) Match (match_id, match_date, match_result). (ii) Convert the ER diagram to relations (Table)** *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 compact it 928-929 (ET: CTI)], [Janata Bank Assistant System Administrator 2021 compact it 939 (ET: N/A)]*
-
-    Answer: **(i) ER diagram**
-
-    Six entity sets are given. `MATCH` is the centre of the design: it is played between two teams, officiated by a referee and hosted in a stadium.
-    ```
-       +----------------------+          +----------------------+
-       |        TEAM          |          |       REFEREE        |
-       +----------------------+          +----------------------+
-       | team_id         (PK) |          | referee_id      (PK) |
-       | coach_id             |          | referee_name         |
-       | team_name            |          +----------------------+
-       +----------------------+                     | 1
-             | 1        | 1                         | officiates
-             | has      | plays                     | N
-             | N        | N                         |
-       +----------------------+          +-------------------------------+
-       |       PLAYER         |          |            MATCH              |
-       +----------------------+          +-------------------------------+
-       | player_id       (PK) |          | match_id                 (PK) |
-       | team_id         (FK) |          | team1_id                 (FK) |
-       | player_name          |          | team2_id                 (FK) |
-       | player_position      |          | referee_id               (FK) |
-       +----------------------+          | stadium_id               (FK) |
-                                         | match_date                    |
-       +----------------------+          | match_result                  |
-       |       STADIUM        | 1        +-------------------------------+
-       +----------------------+o------------------^  N
-       | stadium_id      (PK) |      hosts
-       | stadium_name         |
-       | stadium_loc          |          +----------------------+
-       +----------------------+          |        GAME          |
-                                         +----------------------+
-                                         | game_no         (PK) |
-                                         | game_time            |
-                                         | game_name            |
-                                         +----------------------+
-    ```
-
-    **(ii) Converting the ER diagram to relations (tables)**
-
-    The mapping rules are fixed and mechanical:
-    ```
-       Rule 1 : every strong ENTITY -> its own table, keyed by its primary key
-       Rule 2 : every 1:N relation  -> the MANY side keeps the key; the
-                                       relationship merges in as a foreign key
-       Rule 3 : every M:N relation  -> a SEPARATE table, keyed by both keys
-       Rule 4 : a weak entity       -> table keyed by owner's key + partial key
-       Rule 5 : derived attribute   -> not stored at all
-    ```
-
-    Applying them:
-    - `Game(game_no PK, game_time, game_name)`
-    - `Team(team_id PK, coach_id, team_name)`
-    - `Player(player_id PK, team_id FK, player_name, player_position)`
-    - `Referee(referee_id PK, referee_name)`
-    - `Stadium(stadium_id PK, stadium_name, stadium_loc)`
-    - `Match(match_id PK, team1_id FK, team2_id FK, referee_id FK, stadium_id FK, match_date, match_result)`
-
-    ```sql
-    CREATE TABLE `Match` (
-        match_id     VARCHAR(10) PRIMARY KEY,
-        team1_id     VARCHAR(10) NOT NULL,
-        team2_id     VARCHAR(10) NOT NULL,
-        referee_id   VARCHAR(10),
-        stadium_id   VARCHAR(10),
-        match_date   DATE,
-        match_result VARCHAR(40),
-        FOREIGN KEY (team1_id)   REFERENCES Team(team_id),
-        FOREIGN KEY (team2_id)   REFERENCES Team(team_id),
-        FOREIGN KEY (referee_id) REFERENCES Referee(referee_id),
-        FOREIGN KEY (stadium_id) REFERENCES Stadium(stadium_id),
-        CHECK (team1_id <> team2_id)
-    );
-    ```
-    Every entity became its own table with its primary key, and every `1 : N` relationship became a foreign key on the "many" side — exactly as the rules require.
-
-    Points to note
-    - `team1_id` and `team2_id` are two foreign keys pointing at the **same** table. That is allowed and common, but each needs its own constraint, and a `CHECK` should stop a team playing itself.
-    - A cleaner alternative is the junction table `Match_Team(match_id, team_id, is_home, score)`, which makes "all matches of team X" a simple query instead of `WHERE team1_id = X OR team2_id = X`.
-
-20. **Draw ER diagram (Self test)** *[Combined 4 Banks Assistant Programmer 2020 compact it 1009 (ET: DU)]*
-
-    Answer: The specific scenario was not printed with the question, so a generic library ER diagram is shown as the standard self-test example, together with the method for drawing any ER diagram from a description.
-
-    The method
-    ```
-       Step 1 : list the NOUNS           -> entity sets
-       Step 2 : list the VERBS           -> relationships
-       Step 3 : describing words         -> attributes
-       Step 4 : "one / many / each"      -> cardinality
-       Step 5 : "must / always / every"  -> total participation
-       Step 6 : resolve every M:N        -> a junction entity
-    ```
-
-    ER diagram — a library loan system
-    ```
-       +------------------------+                 +------------------------+
-       |        MEMBER          |                 |          BOOK          |
-       +------------------------+                 +------------------------+
-       | member_id         (PK) |                 | book_id           (PK) |
-       | name                   |                 | title                  |
-       | address                |                 | author                 |
-       | join_date              |                 | isbn                   |
-       +------------------------+                 +------------------------+
-                  | 1                                         | 1
-                  | makes                                     | is borrowed in
-                  | N                                         | N
-                  |      +-----------------------------+      |
-                  +-----<|           LOAN              |>-----+
-                         +-----------------------------+
-                         | loan_id                (PK) |
-                         | member_id              (FK) |
-                         | book_id                (FK) |
-                         | issue_date                  |
-                         | due_date                    |
-                         | return_date                 |
-                         +-----------------------------+
-    ```
-
-    Reading the design
-    - `MEMBER` and `BOOK` are many-to-many (a member borrows many books over time, a book is borrowed by many members), and `LOAN` is the junction entity resolving it.
-    - `LOAN` is given its own key `loan_id` rather than the composite `(member_id, book_id)`, because the **same** member can borrow the **same** book again later. A composite key would block the second loan.
-    - `issue_date`, `due_date` and `return_date` are descriptive attributes of the loan relationship, so they belong here and nowhere else.
-    - `return_date` stays `NULL` while the book is still out — which makes finding overdue books easy:
-    ```sql
-    SELECT m.name, b.title, l.due_date
-    FROM Loan l
-    JOIN Member m ON l.member_id = m.member_id
-    JOIN Book   b ON l.book_id   = b.book_id
-    WHERE l.return_date IS NULL AND l.due_date < CURDATE();
-    ```
-
-    Points to note
-    - A real library adds a `COPY` entity between `BOOK` and `LOAN`, because the library owns several physical copies of one title and must know *which* copy went out.
-
-21. **E-R Diagram কী? উদাহরণসহ লিখুন?** *[BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1019-1020 (ET: N/A)]*
-
-    Answer: একটি `E-R (Entity-Relationship) diagram` হলো ER model-এর চিত্ররূপ — এটি ডাটাবেজের **যৌক্তিক গঠন** দেখায়: কোন entity আছে, তাদের কী কী attribute আছে, এবং তারা একে অপরের সাথে কীভাবে সম্পর্কিত। Requirement সংগ্রহের পর এবং physical design-এর আগে এটি আঁকা হয়।
-
-    ![Table of ER diagram symbols: Rectangle represents entities, Ellipse represents attributes, Diamond represents relationships among entities, Line connects attributes to entities and entities to relationships](images/er-symbols.webp)
-
-    *ER diagram-এর আদর্শ প্রতীকসমূহ। (Diagram: GeeksforGeeks, "Introduction of ER Model".)*
-
-    প্রতীকসমূহ
-
-    | প্রতীক | অর্থ |
-    |---|---|
-    | আয়তক্ষেত্র | Entity (strong entity) |
-    | দ্বৈত আয়তক্ষেত্র | Weak entity |
-    | উপবৃত্ত | Attribute |
-    | নিচে দাগ দেওয়া উপবৃত্ত | Key attribute |
-    | উপবৃত্তের ভেতরে উপবৃত্ত | Composite attribute |
-    | দ্বৈত উপবৃত্ত | Multivalued attribute |
-    | ডটেড উপবৃত্ত | Derived attribute |
-    | হীরক (Diamond) | Relationship |
-    | দ্বৈত হীরক | Identifying relationship (weak entity-র সাথে) |
-    | রেখা | entity, attribute ও relationship যুক্ত করে |
-    | দ্বৈত রেখা | Total participation |
-
-    উদাহরণ — `STUDENT` ও `COURSE`
-    ```
-       ( )student_id   ( )name              ( )course_id   ( )course_name
-        underlined = key                     underlined = key
-            \           /                        \          /
-         +-----------+       /         \      +-----------+
-         |  STUDENT  |------<  ENROLS   >-----|  COURSE   |
-         +-----------+   M   \         /   N  +-----------+
-                                \     /
-                                  \ /
-                                   |
-                             ( )enroll_date
-    ```
-
-    একই জিনিস junction entity সহ, crow's-foot notation-এ
-    ```
-       +--------------------+                        +--------------------+
-       |      STUDENT       |                        |       COURSE       |
-       +--------------------+                        +--------------------+
-       | student_id    (PK) |                        | course_id     (PK) |
-       | name               |                        | course_name        |
-       +--------------------+                        +--------------------+
-                 | 1                                           1 |
-                 |        +--------------------------+           |
-                 +-------<|       ENROLLMENT         |>----------+
-                      N   +--------------------------+   N
-                          | student_id     (PK, FK)  |
-                          | course_id      (PK, FK)  |
-                          | enroll_date              |
-                          +--------------------------+
-    ```
-    - ছবিটি এক নজরেই দেখায় এটি `M : N` সম্পর্ক, যা `ENROLLMENT` junction entity দিয়ে সমাধান করা হয়েছে।
-
-    Points to note
-    - ER diagram থেকে টেবিলে রূপান্তরের নিয়ম: প্রতিটি entity → একটি টেবিল; `1:N` সম্পর্ক → "many" পাশে foreign key; `M:N` সম্পর্ক → নতুন junction টেবিল, যার key দুটি key মিলে।
-
-22. **Draw an ER diagram of a Library Management System.** *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1036-1037 (ET: BUET)]*
-
-    Answer: A library management system needs four entity sets. The important design decision is separating `BOOK` (the title) from `COPY` (the physical object on the shelf).
-
-    ER diagram
-    ```
-       +------------------------+                 +------------------------+
-       |        MEMBER          |                 |          BOOK          |
-       +------------------------+                 +------------------------+
-       | member_id         (PK) |                 | book_id           (PK) |
-       | name                   |                 | title                  |
-       | address                |                 | author                 |
-       | phone                  |                 | isbn                   |
-       | join_date              |                 | publisher              |
-       +------------------------+                 +------------------------+
-                  | 1                                         | 1
-                  | makes                                     | has
-                  | N                                         | N
-                  |                                +------------------------+
-                  |                                |         COPY           |
-                  |                                +------------------------+
-                  |                                | copy_id           (PK) |
-                  |                                | book_id           (FK) |
-                  |                                | status                 |
-                  |                                | shelf_no               |
-                  |                                +------------------------+
-                  |                                           | 1
-                  |     +-----------------------------+       |
-                  +----<|            LOAN             |>------+
-                     N  +-----------------------------+   N
-                        | loan_id                (PK) |
-                        | member_id              (FK) |
-                        | copy_id                (FK) |
-                        | issue_date                  |
-                        | due_date                    |
-                        | return_date                 |
-                        | fine                        |
-                        +-----------------------------+
-    ```
-
-    Why `LOAN` references `COPY`, not `BOOK`
-    ```
-       BOOK  B-01  "Data Structures"
-          COPY C-101  available
-          COPY C-102  issued to member 55
-          COPY C-103  available
-
-       A member borrows a PARTICULAR physical copy. If LOAN pointed at
-       BOOK, the library could not tell which copy is out, could not
-       count how many remain, and could not trace a damaged copy.
-    ```
-
-    | Relationship | Cardinality | Implementation |
-    |---|---|---|
-    | BOOK has COPY | 1 : N | `book_id` FK in COPY |
-    | MEMBER makes LOAN | 1 : N | `member_id` FK in LOAN |
-    | COPY is borrowed in LOAN | 1 : N | `copy_id` FK in LOAN |
-
-    A useful query the design supports
-    ```sql
-    -- how many copies of each title are on the shelf right now
-    SELECT b.title, COUNT(*) AS available
-    FROM Copy c JOIN Book b ON c.book_id = b.book_id
-    WHERE c.status = 'available'
-    GROUP BY b.book_id, b.title;
-    ```
-
-    Points to note
-    - `COPY`'s participation is **total** — a copy cannot exist without a book title.
-    - `return_date` stays `NULL` while a book is out, which makes overdue detection simple: `WHERE return_date IS NULL AND due_date < CURDATE()`.
-    - A fuller system adds `RESERVATION`, `FINE`, `STAFF` and a `CATEGORY` entity.
-
-23. **(ক) Database এর ক্ষেত্রে E-R Diagram বলতে কী বোঝায়? একটি উদাহরণের মাধ্যমে ব্যাখ্যা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1094 (ET: N/A)]*
-
-    Answer: ডাটাবেজ ডিজাইনে একটি `E-R Diagram` হলো সেই ধারণাগত নকশা যা দেখায় — কোন কোন entity থাকবে, প্রতিটি entity কী কী attribute ধারণ করবে, এবং entity গুলো একে অপরের সাথে কীভাবে সম্পর্কিত — এবং এসবই প্রকৃত টেবিল তৈরি করার **আগে**।
-
-    ![Table of ER diagram symbols: Rectangle represents entities, Ellipse represents attributes, Diamond represents relationships among entities, Line connects attributes to entities and entities to relationships](images/er-symbols.webp)
-
-    *ER diagram-এর প্রতীকসমূহ। (Diagram: GeeksforGeeks, "Introduction of ER Model".)*
-
-    তিনটি মূল উপাদান
-    - `Entity` — বাস্তব কোনো বস্তু বা ধারণা যার তথ্য রাখা হবে (DOCTOR, PATIENT)। আয়তক্ষেত্র দিয়ে আঁকা হয়, এবং relational database-এ এটি একটি **table** হয়ে যায়।
-    - `Attribute` — entity-র বৈশিষ্ট্য (Doctor_ID, Name, Specialty)। উপবৃত্ত দিয়ে আঁকা; key attribute-এর নিচে দাগ দেওয়া হয়, derived attribute ডটেড উপবৃত্তে।
-    - `Relationship` — entity গুলোর মধ্যকার সংযোগ (একজন DOCTOR একজন PATIENT-কে "treats")। হীরক দিয়ে আঁকা হয়।
-
-    উদাহরণ — `DOCTOR` "treats" `PATIENT`
-    ```
-       ( )Doctor_ID  ( )Name                 ( )Patient_ID  ( )Name
-        underlined = key                      underlined = key
-            \          /                          \          /
-         +----------+       /        \       +-----------+
-         |  DOCTOR  |------<  TREATS   >-----|  PATIENT  |
-         +----------+   1   \        /   N   +-----------+
-                               \    /
-                                 \/
-                                  |
-                           ( )treatment_date
-    ```
-
-    একই জিনিস crow's-foot notation-এ
-    ```
-       +------------------------+                 +------------------------+
-       |        DOCTOR          |                 |        PATIENT         |
-       +------------------------+ 1             N +------------------------+
-       | Doctor_ID         (PK) |o---------------<| Patient_ID        (PK) |
-       | Name                   |      treats     | Name                   |
-       | Specialty              |                 | Doctor_ID         (FK) |
-       +------------------------+                 | DOB                    |
-                                                  +------------------------+
-    ```
-    - Cardinality `1 : N` — একজন ডাক্তার অনেক রোগী দেখেন, কিন্তু এখানে প্রতিটি রোগীর একজন নির্ধারিত ডাক্তার আছে।
-    - মানচিত্রায়নের নিয়ম অনুযায়ী `1:N`-এ **"many" পাশ key রাখে**, তাই `Doctor_ID` foreign key হিসেবে `PATIENT` টেবিলে বসে।
-
-    ```sql
-    CREATE TABLE Patient (
-        Patient_ID VARCHAR(10) PRIMARY KEY,
-        Name       VARCHAR(60),
-        DOB        DATE,
-        Doctor_ID  VARCHAR(10),
-        FOREIGN KEY (Doctor_ID) REFERENCES Doctor(Doctor_ID)
-    );
-    ```
-
-    Points to note
-    - বাস্তবে একজন রোগী অনেক ডাক্তার দেখান, তাই সম্পর্কটি `M : N` হয়ে যায় এবং তখন `APPOINTMENT(doctor_id, patient_id, date)` নামে একটি junction table লাগে।
-
-24. **Explain E-R diagram with example?** *[BINA Assistant Programmer 2019 compact it 1155 (ET: IBA)]*
-
-    Answer: An `E-R diagram` is the graphical form of the ER model. It shows a database's **entities, attributes and relationships**, so the logical structure can be understood and checked **before** any table is created. It is the bridge between the client's description in words and the actual `CREATE TABLE` statements.
-
-    The three building blocks
-    - `Entity` — a real-world object or concept that data is stored about, drawn as a **rectangle**. Entities become tables.
-    - `Attribute` — a property of that entity, drawn as an **oval**. A key attribute is **underlined**, a derived one is **dashed**, a multivalued one is a **double oval**.
-    - `Relationship` — an association between entities, drawn as a **diamond**.
-
-    Example — a simple order system
-    ```
-       +------------------------+                 +------------------------+
-       |       CUSTOMER         |                 |         ORDER          |
-       +------------------------+ 1             N +------------------------+
-       | customer_id       (PK) |o---------------<| order_id          (PK) |
-       | name                   |      places     | customer_id       (FK) |
-       | address                |                 | order_date             |
-       | phone                  |                 | total_amount           |
-       +------------------------+                 +------------------------+
-          exactly one                               zero or many
-    ```
-
-    Reading the crow's-foot notation
-    ```
-       ||   exactly one        o|   zero or one
-       }|   one or many        o{   zero or many
-
-       ||--o{  means  "exactly one" on the left,
-                      "zero or many" on the right
-    ```
-    So one `CUSTOMER` can place many `ORDER`s, and every order belongs to exactly one customer.
-
-    Converting it to tables
-    ```sql
-    CREATE TABLE Customer (
-        customer_id VARCHAR(10) PRIMARY KEY,
-        name        VARCHAR(60),
-        address     VARCHAR(100)
-    );
-
-    CREATE TABLE `Order` (
-        order_id     VARCHAR(10) PRIMARY KEY,
-        customer_id  VARCHAR(10) NOT NULL,
-        order_date   DATE,
-        total_amount DECIMAL(10,2),
-        FOREIGN KEY (customer_id) REFERENCES Customer(customer_id)
-    );
-    ```
-    `customer_id` becomes a foreign key **inside ORDER**, following the `1 : N` rule that the many side keeps the key.
-
-    Points to note
-    - The three mapping rules worth memorising: every entity becomes a table; every `1 : N` relationship becomes a foreign key on the many side; every `M : N` relationship becomes a new junction table keyed by both keys.
-
-25. **Daraz is proud of having up-to-date information on the processing and current location of each shipped item. Daraz relies on a company-wide information system. Shipped items are the heart of the Daraz product tracking information system. Shipped items can be characterized by item number, weight, dimensions, insurance amount, destination and final delivery date. Shipped items are received into the Daraz system at a single retail center. Retail center are characterized by their type, ID and address. Shipped items make their way to their destination via one or more standard Daraz transportation events (flights, truck deliveries). These transportation events are characterized by a schedule number, a type (e.g. flight, truck), and a delivery route. Please create an entity relationship diagram that captures this information about the Daraz system. Be certain to indicate identifiers and cardinality constraints.** *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 compact it 1166 (ET: N/A)]*
-
-    Answer: Reading the description, three entity sets appear: `RETAIL_CENTER`, `SHIPPED_ITEM` and `TRANSPORT_EVENT`.
-
-    ER diagram
-    ```
-       +-------------------------------+
-       |        RETAIL_CENTER          |
-       +-------------------------------+
-       | center_id                (PK) |
-       | type                          |
-       | address                       |
-       +-------------------------------+
-                     | 1
-                     | receives
-                     | N
-       +-------------------------------+
-       |         SHIPPED_ITEM          |
-       +-------------------------------+
-       | item_number              (PK) |
-       | center_id                (FK) |
-       | weight                        |
-       | dimensions                    |
-       | insurance_amount              |
-       | destination                   |
-       | final_delivery_date           |
-       +-------------------------------+
-                     | 1
-                     |            +---------------------------------+
-                     +-----------<|         ITEM_TRANSPORT          |
-                              N   +---------------------------------+
-                                  | item_number         (PK, FK)    |
-                                  | schedule_number     (PK, FK)    |
-                                  | sequence_no                     |
-                                  | loaded_time                     |
-                                  +---------------------------------+
-                                                 | N
-                                                 |
-                                                 | 1
-       +---------------------------------------------------+
-       |                TRANSPORT_EVENT                    |
-       +---------------------------------------------------+
-       | schedule_number                              (PK) |
-       | type           (flight / truck)                   |
-       | delivery_route                                    |
-       +---------------------------------------------------+
-    ```
-
-    Identifiers (primary keys)
-
-    | Entity | Identifier |
-    |---|---|
-    | RETAIL_CENTER | `center_id` |
-    | SHIPPED_ITEM | `item_number` |
-    | TRANSPORT_EVENT | `schedule_number` |
-    | ITEM_TRANSPORT (junction) | `(item_number, schedule_number)` |
-
-    Cardinality and participation constraints
-    - `RETAIL_CENTER` to `SHIPPED_ITEM` is **1 : N** — the text says items "are received into the system at a **single** retail center", so each item has exactly one center, while a center receives many items. `SHIPPED_ITEM`'s participation is **total**; `RETAIL_CENTER`'s is partial (a new center may hold no items yet).
-    - `SHIPPED_ITEM` to `TRANSPORT_EVENT` is **M : N** — an item travels "via **one or more**" transport events, and one flight or truck carries many items. `SHIPPED_ITEM`'s participation is **total** (one or more, never zero); `TRANSPORT_EVENT`'s is partial (a scheduled flight may be carrying nothing yet).
-    - Because it is `M : N`, the mapping rule requires a **separate table** keyed by both participating keys — `ITEM_TRANSPORT`.
-
-    ```sql
-    CREATE TABLE Item_Transport (
-        item_number     VARCHAR(20),
-        schedule_number VARCHAR(20),
-        sequence_no     INT,                 -- which leg of the journey
-        PRIMARY KEY (item_number, schedule_number),
-        FOREIGN KEY (item_number)     REFERENCES Shipped_Item(item_number),
-        FOREIGN KEY (schedule_number) REFERENCES Transport_Event(schedule_number)
-    );
-    ```
-
-    Points to note
-    - `sequence_no` is what makes the tracking feature work — it records the **order** of the legs, so the system can report "item is on leg 2 of 3, currently on flight BG-147".
-    - The phrase "one or more" in a requirement always signals **total participation**; "a single" or "exactly one" signals the `1` side of a `1 : N`.
-
-26. **Design ER diagram for Online MCQ examination portal. Your design must contain separate entities for student, examination, question, solution and submission. Ensure that normalization is ful-fill in your design and identify the primary and foreign key.** *[Combined 3 Banks Assistant Programmer 2018 compact it 1196-1197 (ET: N/A)]*
-
-    Answer: Five entity sets are required, as the question specifies. The design keeps each fact in exactly one place so that 2NF and 3NF hold.
-
-    ER diagram
-    ```
-       +------------------------+                 +------------------------+
-       |       STUDENT          |                 |      EXAMINATION       |
-       +------------------------+                 +------------------------+
-       | student_id        (PK) |                 | exam_id           (PK) |
-       | name                   |                 | exam_name              |
-       | email                  |                 | exam_date              |
-       +------------------------+                 | duration               |
-                  | 1                             +------------------------+
-                  | makes                            | 1            | 1
-                  | N                                | has          | contains
-                  |                                  | N            | N
-       +-----------------------------+               |     +------------------------+
-       |         SUBMISSION          |<--------------+     |       QUESTION         |
-       +-----------------------------+                     +------------------------+
-       | submission_id          (PK) |                     | question_id       (PK) |
-       | student_id             (FK) |                     | exam_id           (FK) |
-       | exam_id                (FK) |                     | question_text          |
-       | question_id            (FK) |                     | marks                  |
-       | selected_option             |                     +------------------------+
-       | submit_time                 |                                | 1
-       +-----------------------------+                                | has
-                                                                      | 1
-                                                        +------------------------+
-                                                        |        SOLUTION        |
-                                                        +------------------------+
-                                                        | question_id    (PK,FK) |
-                                                        | correct_option         |
-                                                        | explanation            |
-                                                        +------------------------+
-    ```
-
-    Primary and foreign keys
-
-    | Entity | Primary key | Foreign keys |
-    |---|---|---|
-    | STUDENT | `student_id` | — |
-    | EXAMINATION | `exam_id` | — |
-    | QUESTION | `question_id` | `exam_id` → EXAMINATION |
-    | SOLUTION | `question_id` | `question_id` → QUESTION |
-    | SUBMISSION | `submission_id` | `student_id`, `exam_id`, `question_id` |
-
-    How normalization is satisfied
-    - **1NF** — every column holds a single atomic value; no repeating groups such as `option1, option2, option3` crammed into one cell.
-    - **2NF** — no partial dependency. `SUBMISSION` uses a single-column key `submission_id`, so every non-key attribute depends on the whole key.
-    - **3NF** — no transitive dependency. `correct_option` depends on `question_id` alone, so it lives in `SOLUTION` and is **never repeated inside every SUBMISSION row**. Likewise `exam_name` lives only in `EXAMINATION`.
-
-    Why `SOLUTION` is a separate entity
-    ```
-       If correct_option were stored inside SUBMISSION:
-          - it would repeat on every student's row for that question
-          - correcting a wrong answer key would mean updating thousands
-            of rows, and missing one creates inconsistency
-          - the answer key would be readable by anyone who can read a
-            student's own submission
-
-       Keeping it in SOLUTION (1:1 with QUESTION) stores it ONCE.
-    ```
-    Note that `SOLUTION`'s participation is total, and it uses `question_id` as both primary and foreign key — the standard mapping for a `1 : 1` relationship where one side is totally participating.
-
-    Scoring query the design supports
-    ```sql
-    SELECT s.student_id, COUNT(*) AS correct_answers
-    FROM Submission s
-    JOIN Solution sol ON s.question_id = sol.question_id
-    WHERE s.selected_option = sol.correct_option
-      AND s.exam_id = 'EX-01'
-    GROUP BY s.student_id;
-    ```
-
-    Points to note
-    - A fuller design adds an `OPTION(option_id, question_id, option_text)` table rather than four columns on `QUESTION`, so a question can carry any number of choices. Four fixed columns would be a repeating group and would break 1NF in spirit.
-
-## Normalization & Database Design (23)
-
-### Normalization Concepts (1NF/2NF/3NF/BCNF, Functional Dependency) (22)
-
-1. **What is Normalization? How do 1NF and 2NF work in a database? Give examples.** *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
+## 15. (a) While converting E-R diagram into Tables, how is a Many-to-many relationship set between entities A and B is converted into database tables? *[BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021 compact it 804 (ET: N/A)]*
+
+Answer: A many-to-many relationship **cannot** be stored as a foreign key on either side. The mapping rule is fixed:
+
+> **Create a separate table for the relationship.** Its primary key is the **combination of both participating keys**, and it cannot be merged into either entity's table.
+
+Why a foreign key does not work
+```
+   Suppose a Student takes many Courses, and a Course has many Students.
+
+   Attempt 1 : put course_id inside Student
+      roll | name  | course_id
+      -----+-------+----------
+       101 | Karim |  CSE101, CSE102   <- two values in one cell
+                                          breaks 1NF. NOT ALLOWED.
+
+   Attempt 2 : put roll inside Course
+      course_id | title | roll
+      ----------+-------+------
+       CSE101   | DBMS  | 101, 102, 103  <- same problem
+
+   Neither side can hold many values in one column,
+   so a THIRD table is required.
+```
+
+The conversion, step by step
+- Create a new table for the relationship, for example `A_B`.
+- Give it two foreign key columns, one referencing `A`'s primary key and one referencing `B`'s.
+- Make its primary key the **combination** of both, `(A_id, B_id)`.
+- Put any `descriptive attributes` of the relationship — a date, a grade, a quantity — in this junction table, not in A or B.
+
+```
+   +-----------+         +--------------------+         +----------+
+   |     A     | 1     N |        A_B         | N     1 |    B     |
+   +-----------+o-------<|  A_id  (PK, FK)    |>-------o+----------+
+   | A_id (PK) |         |  B_id  (PK, FK)    |         | B_id (PK)|
+   +-----------+         |  descriptive attrs |         +----------+
+                         +--------------------+
+
+   one M:N relationship  ->  becomes TWO 1:N relationships
+```
+
+```sql
+CREATE TABLE Enrollment (
+    student_id  INT,
+    course_id   INT,
+    enroll_date DATE,
+    PRIMARY KEY (student_id, course_id),
+    FOREIGN KEY (student_id) REFERENCES Student(student_id),
+    FOREIGN KEY (course_id)  REFERENCES Course(course_id)
+);
+```
+```
+   Result:
+   student_id | course_id | enroll_date
+   -----------+-----------+------------
+      101     |  CSE101   | 2024-01-10
+      101     |  CSE102   | 2024-01-10     <- one student, many courses
+      102     |  CSE101   | 2024-01-11     <- one course, many students
+```
+
+Compare with the other cases
+```
+   1 : N  -> the "many" side keeps the key; the relationship table
+             MERGES into the many-side table as a foreign key
+   M : N  -> a separate table is REQUIRED; it cannot merge
+```
+
+Points to note
+- The composite key `(student_id, course_id)` also enforces a useful rule for free: the same student cannot be enrolled in the same course twice.
+- If that pair *can* legitimately repeat — a student retaking a course in a later semester — add `semester` to the key, or use a surrogate `enrollment_id`.
+
+## 16. Draw ER diagram for Titas Gas Transmission and Distribution Company limited. Relation between customer and meter. (full question টা পাওয়া যায়নি।) *[Titas Gas Assistant Engineer (CSE) 2021 compact it 824 (ET: BUET)]*
+
+Answer: The full question text was not printed, so the customer–meter relationship is modelled as a gas utility normally holds it.
+
+ER diagram
+```
+   +--------------------------+                 +--------------------------+
+   |        CUSTOMER          |                 |          METER           |
+   +--------------------------+ 1             1 +--------------------------+
+   | customer_id         (PK) |o===============o| meter_id            (PK) |
+   | name                     |      owns       | customer_id         (FK) |
+   | address                  |                 | meter_type               |
+   | connection_date          |                 | installation_date        |
+   | customer_type            |                 | last_reading             |
+   +--------------------------+                 +--------------------------+
+      partial participation                      total participation
+      (a new customer may not                    (a meter always belongs
+       yet have a meter)                          to some customer)
+```
+
+In Chen notation
+```
+   +----------+        /       \        +--------+
+   | CUSTOMER |-------<   OWNS   >======| METER  |
+   +----------+   1    \       /    1   +--------+
+
+   ( )customer_id  ( )name            ( )meter_id  ( )model
+    underlined = key                   underlined = key
+```
+
+Why it is `1 : 1`, and where the foreign key goes
+- A residential gas customer typically has **exactly one** meter, and one meter serves exactly one connection.
+- The mapping rule for a `1 : 1` relationship where **one side has total participation**: use a single foreign key, placed **on the totally participating side**, because that column is then never `NULL`.
+- Here `METER`'s participation is total, so `customer_id` sits in `METER` and is `NOT NULL`. Putting `meter_id` in `CUSTOMER` would leave it `NULL` for every customer awaiting installation.
+- If **both** sides were partial, the standard mapping keeps two separate tables rather than merging them.
+
+```sql
+CREATE TABLE Meter (
+    meter_id      VARCHAR(15) PRIMARY KEY,
+    customer_id   VARCHAR(15) UNIQUE NOT NULL,   -- UNIQUE enforces 1:1
+    meter_type    VARCHAR(20),
+    last_reading  DECIMAL(10,2),
+    FOREIGN KEY (customer_id) REFERENCES Customer(customer_id)
+);
+```
+
+If the rule were different
+```
+   Industrial customer with several connections:
+      CUSTOMER ||-----< METER         1 : N
+      -> customer_id stays as FK in METER, but drops the UNIQUE
+
+   Reading history also needed:
+      METER ||-----< READING          1 : N
+      READING(reading_id PK, meter_id FK, reading_date, units)
+```
+
+Points to note
+- The `UNIQUE` on the foreign key is what actually turns a `1 : N` design into a `1 : 1` design. Without it the database would happily allow two meters for one customer.
+
+## 17. Draw ER diagram from a story. *[6 Banks & Financial Institutions Assistant Programmer 2021 compact it 837 (ET: N/A)]*
+
+Answer: The specific story was not printed with the question, so a generic bank customer-account story is used. The **method** matters more than the particular story.
+
+How to turn a story into an ER diagram
+```
+   Step 1 : underline every NOUN           -> candidate ENTITIES
+   Step 2 : underline every VERB           -> candidate RELATIONSHIPS
+   Step 3 : the describing words           -> ATTRIBUTES
+   Step 4 : look for "one / many / each"   -> CARDINALITY
+   Step 5 : look for "must / always / every"-> TOTAL PARTICIPATION
+   Step 6 : resolve every M:N with a junction entity
+```
+
+The story
+> *"Each customer of the bank may open one or more accounts. Every account belongs to exactly one customer. Each account has many transactions over time."*
+```
+   nouns : customer, account, transaction      -> entities
+   verbs : opens, has                          -> relationships
+   "one or more"  -> 1 : N
+   "exactly one"  -> total participation on the account side
+```
+
+ER diagram
+```
+   +------------------------+
+   |       CUSTOMER         |
+   +------------------------+
+   | customer_id       (PK) |
+   | name                   |
+   | nid                    |
+   | address                |
+   +------------------------+
+              | 1
+              | owns
+              | N
+   +------------------------+
+   |        ACCOUNT         |
+   +------------------------+
+   | account_no        (PK) |
+   | customer_id       (FK) |
+   | account_type           |
+   | balance                |
+   | open_date              |
+   +------------------------+
+              | 1
+              | has
+              | N
+   +------------------------+
+   |      TRANSACTION       |
+   +------------------------+
+   | txn_id            (PK) |
+   | account_no        (FK) |
+   | txn_date               |
+   | txn_type               |
+   | amount                 |
+   +------------------------+
+```
+
+| Relationship | Cardinality | Implementation |
+|---|---|---|
+| CUSTOMER owns ACCOUNT | 1 : N | `customer_id` FK in ACCOUNT |
+| ACCOUNT has TRANSACTION | 1 : N | `account_no` FK in TRANSACTION |
+
+Points to note
+- If the story said *"an account may be jointly held by several customers"*, the first relationship becomes `M : N` and needs a junction table `Account_Holder(customer_id, account_no)`.
+- `balance` is arguably a `derived attribute` — it can be computed by summing the transactions, and a derived attribute is drawn with a dashed oval and normally not stored. Banks still store it for speed, keeping it correct inside the transaction logic.
+
+## 18. Railway Service system ER diagram. *[Sonali Bank Ltd. Officer IT 2021 compact it 910 (ET: N/A)]*
+
+Answer: A railway reservation system has four entity sets. The key points are that `TICKET` links a passenger to a train, and `SCHEDULE` is a junction entity between `TRAIN` and `STATION`.
+
+ER diagram
+```
+   +------------------------+                  +------------------------+
+   |       PASSENGER        |                  |         TRAIN          |
+   +------------------------+                  +------------------------+
+   | passenger_id      (PK) |                  | train_id          (PK) |
+   | name                   |                  | train_name             |
+   | nid                    |                  | train_type             |
+   | phone                  |                  | total_seats            |
+   +------------------------+                  +------------------------+
+              | 1                                  | 1            | 1
+              | books                              | is booked    | has
+              | N                                  | N            | N
+   +------------------------+                      |              |
+   |        TICKET          |<---------------------+              |
+   +------------------------+                                     |
+   | ticket_id         (PK) |                                     |
+   | passenger_id      (FK) |                                     |
+   | train_id          (FK) |                                     |
+   | travel_date            |          +--------------------------+
+   | seat_no                |          |
+   | fare                   |   +------------------------------+
+   +------------------------+   |          SCHEDULE            |
+                                +------------------------------+
+   +------------------------+   | train_id          (PK, FK)   |
+   |        STATION         |   | station_id        (PK, FK)   |
+   +------------------------+ 1 | arrival_time                 |
+   | station_id        (PK) |o-<| departure_time               |
+   | station_name           | N | stop_number                  |
+   | location               |   +------------------------------+
+   +------------------------+       stops at
+```
+
+Reading the design
+
+| Relationship | Cardinality | Implementation |
+|---|---|---|
+| PASSENGER books TICKET | 1 : N | `passenger_id` FK in TICKET |
+| TRAIN is booked for TICKET | 1 : N | `train_id` FK in TICKET |
+| TRAIN stops at STATION | M : N | junction table `SCHEDULE` |
+
+- `SCHEDULE` is `M : N` because one train stops at many stations and one station is served by many trains. Its descriptive attributes — `arrival_time`, `departure_time`, `stop_number` — describe *this train at this station*, so they can live nowhere else.
+- `stop_number` records the order of stops along the route, which is what lets the system decide whether a journey from station A to station B is valid on that train.
+
+```sql
+CREATE TABLE Schedule (
+    train_id       VARCHAR(10),
+    station_id     VARCHAR(10),
+    arrival_time   TIME,
+    departure_time TIME,
+    stop_number    INT,
+    PRIMARY KEY (train_id, station_id),
+    FOREIGN KEY (train_id)   REFERENCES Train(train_id),
+    FOREIGN KEY (station_id) REFERENCES Station(station_id)
+);
+```
+
+Points to note
+- A fuller system adds `COACH`, `SEAT`, `PAYMENT` and a `ROUTE` entity, and stores `from_station` and `to_station` on `TICKET` so a passenger can book part of a route.
+
+## 19. (i) Draw ER diagram: Given a scenario about football Game (Game_no, game_time, game_name), Team (team-id, coach_id, team-name), Referee (Referee-id, Referee-name) Player (player-id, palyername, player-position), Stadium information (stadium-id, stadium-name, stadium-loc) Match (match_id, match_date, match_result). (ii) Convert the ER diagram to relations (Table) *[Rupali Bank Limited Assistant Network Engineer (ANE) 2021 compact it 928-929 (ET: CTI)], [Janata Bank Assistant System Administrator 2021 compact it 939 (ET: N/A)]*
+
+Answer: **(i) ER diagram**
+
+Six entity sets are given. `MATCH` is the centre of the design: it is played between two teams, officiated by a referee and hosted in a stadium.
+```
+   +----------------------+          +----------------------+
+   |        TEAM          |          |       REFEREE        |
+   +----------------------+          +----------------------+
+   | team_id         (PK) |          | referee_id      (PK) |
+   | coach_id             |          | referee_name         |
+   | team_name            |          +----------------------+
+   +----------------------+                     | 1
+         | 1        | 1                         | officiates
+         | has      | plays                     | N
+         | N        | N                         |
+   +----------------------+          +-------------------------------+
+   |       PLAYER         |          |            MATCH              |
+   +----------------------+          +-------------------------------+
+   | player_id       (PK) |          | match_id                 (PK) |
+   | team_id         (FK) |          | team1_id                 (FK) |
+   | player_name          |          | team2_id                 (FK) |
+   | player_position      |          | referee_id               (FK) |
+   +----------------------+          | stadium_id               (FK) |
+                                     | match_date                    |
+   +----------------------+          | match_result                  |
+   |       STADIUM        | 1        +-------------------------------+
+   +----------------------+o------------------^  N
+   | stadium_id      (PK) |      hosts
+   | stadium_name         |
+   | stadium_loc          |          +----------------------+
+   +----------------------+          |        GAME          |
+                                     +----------------------+
+                                     | game_no         (PK) |
+                                     | game_time            |
+                                     | game_name            |
+                                     +----------------------+
+```
+
+**(ii) Converting the ER diagram to relations (tables)**
+
+The mapping rules are fixed and mechanical:
+```
+   Rule 1 : every strong ENTITY -> its own table, keyed by its primary key
+   Rule 2 : every 1:N relation  -> the MANY side keeps the key; the
+                                   relationship merges in as a foreign key
+   Rule 3 : every M:N relation  -> a SEPARATE table, keyed by both keys
+   Rule 4 : a weak entity       -> table keyed by owner's key + partial key
+   Rule 5 : derived attribute   -> not stored at all
+```
+
+Applying them:
+- `Game(game_no PK, game_time, game_name)`
+- `Team(team_id PK, coach_id, team_name)`
+- `Player(player_id PK, team_id FK, player_name, player_position)`
+- `Referee(referee_id PK, referee_name)`
+- `Stadium(stadium_id PK, stadium_name, stadium_loc)`
+- `Match(match_id PK, team1_id FK, team2_id FK, referee_id FK, stadium_id FK, match_date, match_result)`
+
+```sql
+CREATE TABLE `Match` (
+    match_id     VARCHAR(10) PRIMARY KEY,
+    team1_id     VARCHAR(10) NOT NULL,
+    team2_id     VARCHAR(10) NOT NULL,
+    referee_id   VARCHAR(10),
+    stadium_id   VARCHAR(10),
+    match_date   DATE,
+    match_result VARCHAR(40),
+    FOREIGN KEY (team1_id)   REFERENCES Team(team_id),
+    FOREIGN KEY (team2_id)   REFERENCES Team(team_id),
+    FOREIGN KEY (referee_id) REFERENCES Referee(referee_id),
+    FOREIGN KEY (stadium_id) REFERENCES Stadium(stadium_id),
+    CHECK (team1_id <> team2_id)
+);
+```
+Every entity became its own table with its primary key, and every `1 : N` relationship became a foreign key on the "many" side — exactly as the rules require.
+
+Points to note
+- `team1_id` and `team2_id` are two foreign keys pointing at the **same** table. That is allowed and common, but each needs its own constraint, and a `CHECK` should stop a team playing itself.
+- A cleaner alternative is the junction table `Match_Team(match_id, team_id, is_home, score)`, which makes "all matches of team X" a simple query instead of `WHERE team1_id = X OR team2_id = X`.
+
+## 20. Draw ER diagram (Self test) *[Combined 4 Banks Assistant Programmer 2020 compact it 1009 (ET: DU)]*
+
+Answer: The specific scenario was not printed with the question, so a generic library ER diagram is shown as the standard self-test example, together with the method for drawing any ER diagram from a description.
+
+The method
+```
+   Step 1 : list the NOUNS           -> entity sets
+   Step 2 : list the VERBS           -> relationships
+   Step 3 : describing words         -> attributes
+   Step 4 : "one / many / each"      -> cardinality
+   Step 5 : "must / always / every"  -> total participation
+   Step 6 : resolve every M:N        -> a junction entity
+```
+
+ER diagram — a library loan system
+```
+   +------------------------+                 +------------------------+
+   |        MEMBER          |                 |          BOOK          |
+   +------------------------+                 +------------------------+
+   | member_id         (PK) |                 | book_id           (PK) |
+   | name                   |                 | title                  |
+   | address                |                 | author                 |
+   | join_date              |                 | isbn                   |
+   +------------------------+                 +------------------------+
+              | 1                                         | 1
+              | makes                                     | is borrowed in
+              | N                                         | N
+              |      +-----------------------------+      |
+              +-----<|           LOAN              |>-----+
+                     +-----------------------------+
+                     | loan_id                (PK) |
+                     | member_id              (FK) |
+                     | book_id                (FK) |
+                     | issue_date                  |
+                     | due_date                    |
+                     | return_date                 |
+                     +-----------------------------+
+```
+
+Reading the design
+- `MEMBER` and `BOOK` are many-to-many (a member borrows many books over time, a book is borrowed by many members), and `LOAN` is the junction entity resolving it.
+- `LOAN` is given its own key `loan_id` rather than the composite `(member_id, book_id)`, because the **same** member can borrow the **same** book again later. A composite key would block the second loan.
+- `issue_date`, `due_date` and `return_date` are descriptive attributes of the loan relationship, so they belong here and nowhere else.
+- `return_date` stays `NULL` while the book is still out — which makes finding overdue books easy:
+```sql
+SELECT m.name, b.title, l.due_date
+FROM Loan l
+JOIN Member m ON l.member_id = m.member_id
+JOIN Book   b ON l.book_id   = b.book_id
+WHERE l.return_date IS NULL AND l.due_date < CURDATE();
+```
+
+Points to note
+- A real library adds a `COPY` entity between `BOOK` and `LOAN`, because the library owns several physical copies of one title and must know *which* copy went out.
+
+## 21. E-R Diagram কী? উদাহরণসহ লিখুন? *[BPSC Assistant Maintenance Engineer (CSE) 2020 compact it 1019-1020 (ET: N/A)]*
+
+Answer: একটি `E-R (Entity-Relationship) diagram` হলো ER model-এর চিত্ররূপ — এটি ডাটাবেজের **যৌক্তিক গঠন** দেখায়: কোন entity আছে, তাদের কী কী attribute আছে, এবং তারা একে অপরের সাথে কীভাবে সম্পর্কিত। Requirement সংগ্রহের পর এবং physical design-এর আগে এটি আঁকা হয়।
+
+![Table of ER diagram symbols: Rectangle represents entities, Ellipse represents attributes, Diamond represents relationships among entities, Line connects attributes to entities and entities to relationships](images/er-symbols.webp)
+
+*ER diagram-এর আদর্শ প্রতীকসমূহ। (Diagram: GeeksforGeeks, "Introduction of ER Model".)*
+
+প্রতীকসমূহ
+
+| প্রতীক | অর্থ |
+|---|---|
+| আয়তক্ষেত্র | Entity (strong entity) |
+| দ্বৈত আয়তক্ষেত্র | Weak entity |
+| উপবৃত্ত | Attribute |
+| নিচে দাগ দেওয়া উপবৃত্ত | Key attribute |
+| উপবৃত্তের ভেতরে উপবৃত্ত | Composite attribute |
+| দ্বৈত উপবৃত্ত | Multivalued attribute |
+| ডটেড উপবৃত্ত | Derived attribute |
+| হীরক (Diamond) | Relationship |
+| দ্বৈত হীরক | Identifying relationship (weak entity-র সাথে) |
+| রেখা | entity, attribute ও relationship যুক্ত করে |
+| দ্বৈত রেখা | Total participation |
+
+উদাহরণ — `STUDENT` ও `COURSE`
+```
+   ( )student_id   ( )name              ( )course_id   ( )course_name
+    underlined = key                     underlined = key
+        \           /                        \          /
+     +-----------+       /         \      +-----------+
+     |  STUDENT  |------<  ENROLS   >-----|  COURSE   |
+     +-----------+   M   \         /   N  +-----------+
+                            \     /
+                              \ /
+                               |
+                         ( )enroll_date
+```
+
+একই জিনিস junction entity সহ, crow's-foot notation-এ
+```
+   +--------------------+                        +--------------------+
+   |      STUDENT       |                        |       COURSE       |
+   +--------------------+                        +--------------------+
+   | student_id    (PK) |                        | course_id     (PK) |
+   | name               |                        | course_name        |
+   +--------------------+                        +--------------------+
+             | 1                                           1 |
+             |        +--------------------------+           |
+             +-------<|       ENROLLMENT         |>----------+
+                  N   +--------------------------+   N
+                      | student_id     (PK, FK)  |
+                      | course_id      (PK, FK)  |
+                      | enroll_date              |
+                      +--------------------------+
+```
+- ছবিটি এক নজরেই দেখায় এটি `M : N` সম্পর্ক, যা `ENROLLMENT` junction entity দিয়ে সমাধান করা হয়েছে।
+
+Points to note
+- ER diagram থেকে টেবিলে রূপান্তরের নিয়ম: প্রতিটি entity → একটি টেবিল; `1:N` সম্পর্ক → "many" পাশে foreign key; `M:N` সম্পর্ক → নতুন junction টেবিল, যার key দুটি key মিলে।
+
+## 22. Draw an ER diagram of a Library Management System. *[Microcredit Regulatory Authority Assistant Maintenance Engineer 2020 compact it 1036-1037 (ET: BUET)]*
+
+Answer: A library management system needs four entity sets. The important design decision is separating `BOOK` (the title) from `COPY` (the physical object on the shelf).
+
+ER diagram
+```
+   +------------------------+                 +------------------------+
+   |        MEMBER          |                 |          BOOK          |
+   +------------------------+                 +------------------------+
+   | member_id         (PK) |                 | book_id           (PK) |
+   | name                   |                 | title                  |
+   | address                |                 | author                 |
+   | phone                  |                 | isbn                   |
+   | join_date              |                 | publisher              |
+   +------------------------+                 +------------------------+
+              | 1                                         | 1
+              | makes                                     | has
+              | N                                         | N
+              |                                +------------------------+
+              |                                |         COPY           |
+              |                                +------------------------+
+              |                                | copy_id           (PK) |
+              |                                | book_id           (FK) |
+              |                                | status                 |
+              |                                | shelf_no               |
+              |                                +------------------------+
+              |                                           | 1
+              |     +-----------------------------+       |
+              +----<|            LOAN             |>------+
+                 N  +-----------------------------+   N
+                    | loan_id                (PK) |
+                    | member_id              (FK) |
+                    | copy_id                (FK) |
+                    | issue_date                  |
+                    | due_date                    |
+                    | return_date                 |
+                    | fine                        |
+                    +-----------------------------+
+```
+
+Why `LOAN` references `COPY`, not `BOOK`
+```
+   BOOK  B-01  "Data Structures"
+      COPY C-101  available
+      COPY C-102  issued to member 55
+      COPY C-103  available
+
+   A member borrows a PARTICULAR physical copy. If LOAN pointed at
+   BOOK, the library could not tell which copy is out, could not
+   count how many remain, and could not trace a damaged copy.
+```
+
+| Relationship | Cardinality | Implementation |
+|---|---|---|
+| BOOK has COPY | 1 : N | `book_id` FK in COPY |
+| MEMBER makes LOAN | 1 : N | `member_id` FK in LOAN |
+| COPY is borrowed in LOAN | 1 : N | `copy_id` FK in LOAN |
+
+A useful query the design supports
+```sql
+-- how many copies of each title are on the shelf right now
+SELECT b.title, COUNT(*) AS available
+FROM Copy c JOIN Book b ON c.book_id = b.book_id
+WHERE c.status = 'available'
+GROUP BY b.book_id, b.title;
+```
+
+Points to note
+- `COPY`'s participation is **total** — a copy cannot exist without a book title.
+- `return_date` stays `NULL` while a book is out, which makes overdue detection simple: `WHERE return_date IS NULL AND due_date < CURDATE()`.
+- A fuller system adds `RESERVATION`, `FINE`, `STAFF` and a `CATEGORY` entity.
+
+## 23. (ক) Database এর ক্ষেত্রে E-R Diagram বলতে কী বোঝায়? একটি উদাহরণের মাধ্যমে ব্যাখ্যা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1094 (ET: N/A)]*
+
+Answer: ডাটাবেজ ডিজাইনে একটি `E-R Diagram` হলো সেই ধারণাগত নকশা যা দেখায় — কোন কোন entity থাকবে, প্রতিটি entity কী কী attribute ধারণ করবে, এবং entity গুলো একে অপরের সাথে কীভাবে সম্পর্কিত — এবং এসবই প্রকৃত টেবিল তৈরি করার **আগে**।
+
+![Table of ER diagram symbols: Rectangle represents entities, Ellipse represents attributes, Diamond represents relationships among entities, Line connects attributes to entities and entities to relationships](images/er-symbols.webp)
+
+*ER diagram-এর প্রতীকসমূহ। (Diagram: GeeksforGeeks, "Introduction of ER Model".)*
+
+তিনটি মূল উপাদান
+- `Entity` — বাস্তব কোনো বস্তু বা ধারণা যার তথ্য রাখা হবে (DOCTOR, PATIENT)। আয়তক্ষেত্র দিয়ে আঁকা হয়, এবং relational database-এ এটি একটি **table** হয়ে যায়।
+- `Attribute` — entity-র বৈশিষ্ট্য (Doctor_ID, Name, Specialty)। উপবৃত্ত দিয়ে আঁকা; key attribute-এর নিচে দাগ দেওয়া হয়, derived attribute ডটেড উপবৃত্তে।
+- `Relationship` — entity গুলোর মধ্যকার সংযোগ (একজন DOCTOR একজন PATIENT-কে "treats")। হীরক দিয়ে আঁকা হয়।
+
+উদাহরণ — `DOCTOR` "treats" `PATIENT`
+```
+   ( )Doctor_ID  ( )Name                 ( )Patient_ID  ( )Name
+    underlined = key                      underlined = key
+        \          /                          \          /
+     +----------+       /        \       +-----------+
+     |  DOCTOR  |------<  TREATS   >-----|  PATIENT  |
+     +----------+   1   \        /   N   +-----------+
+                           \    /
+                             \/
+                              |
+                       ( )treatment_date
+```
+
+একই জিনিস crow's-foot notation-এ
+```
+   +------------------------+                 +------------------------+
+   |        DOCTOR          |                 |        PATIENT         |
+   +------------------------+ 1             N +------------------------+
+   | Doctor_ID         (PK) |o---------------<| Patient_ID        (PK) |
+   | Name                   |      treats     | Name                   |
+   | Specialty              |                 | Doctor_ID         (FK) |
+   +------------------------+                 | DOB                    |
+                                              +------------------------+
+```
+- Cardinality `1 : N` — একজন ডাক্তার অনেক রোগী দেখেন, কিন্তু এখানে প্রতিটি রোগীর একজন নির্ধারিত ডাক্তার আছে।
+- মানচিত্রায়নের নিয়ম অনুযায়ী `1:N`-এ **"many" পাশ key রাখে**, তাই `Doctor_ID` foreign key হিসেবে `PATIENT` টেবিলে বসে।
+
+```sql
+CREATE TABLE Patient (
+    Patient_ID VARCHAR(10) PRIMARY KEY,
+    Name       VARCHAR(60),
+    DOB        DATE,
+    Doctor_ID  VARCHAR(10),
+    FOREIGN KEY (Doctor_ID) REFERENCES Doctor(Doctor_ID)
+);
+```
+
+Points to note
+- বাস্তবে একজন রোগী অনেক ডাক্তার দেখান, তাই সম্পর্কটি `M : N` হয়ে যায় এবং তখন `APPOINTMENT(doctor_id, patient_id, date)` নামে একটি junction table লাগে।
+
+## 24. Explain E-R diagram with example? *[BINA Assistant Programmer 2019 compact it 1155 (ET: IBA)]*
+
+Answer: An `E-R diagram` is the graphical form of the ER model. It shows a database's **entities, attributes and relationships**, so the logical structure can be understood and checked **before** any table is created. It is the bridge between the client's description in words and the actual `CREATE TABLE` statements.
+
+The three building blocks
+- `Entity` — a real-world object or concept that data is stored about, drawn as a **rectangle**. Entities become tables.
+- `Attribute` — a property of that entity, drawn as an **oval**. A key attribute is **underlined**, a derived one is **dashed**, a multivalued one is a **double oval**.
+- `Relationship` — an association between entities, drawn as a **diamond**.
+
+Example — a simple order system
+```
+   +------------------------+                 +------------------------+
+   |       CUSTOMER         |                 |         ORDER          |
+   +------------------------+ 1             N +------------------------+
+   | customer_id       (PK) |o---------------<| order_id          (PK) |
+   | name                   |      places     | customer_id       (FK) |
+   | address                |                 | order_date             |
+   | phone                  |                 | total_amount           |
+   +------------------------+                 +------------------------+
+      exactly one                               zero or many
+```
+
+Reading the crow's-foot notation
+```
+   ||   exactly one        o|   zero or one
+   }|   one or many        o{   zero or many
+
+   ||--o{  means  "exactly one" on the left,
+                  "zero or many" on the right
+```
+So one `CUSTOMER` can place many `ORDER`s, and every order belongs to exactly one customer.
+
+Converting it to tables
+```sql
+CREATE TABLE Customer (
+    customer_id VARCHAR(10) PRIMARY KEY,
+    name        VARCHAR(60),
+    address     VARCHAR(100)
+);
+
+CREATE TABLE `Order` (
+    order_id     VARCHAR(10) PRIMARY KEY,
+    customer_id  VARCHAR(10) NOT NULL,
+    order_date   DATE,
+    total_amount DECIMAL(10,2),
+    FOREIGN KEY (customer_id) REFERENCES Customer(customer_id)
+);
+```
+`customer_id` becomes a foreign key **inside ORDER**, following the `1 : N` rule that the many side keeps the key.
+
+Points to note
+- The three mapping rules worth memorising: every entity becomes a table; every `1 : N` relationship becomes a foreign key on the many side; every `M : N` relationship becomes a new junction table keyed by both keys.
+
+## 25. Daraz is proud of having up-to-date information on the processing and current location of each shipped item. Daraz relies on a company-wide information system. Shipped items are the heart of the Daraz product tracking information system. Shipped items can be characterized by item number, weight, dimensions, insurance amount, destination and final delivery date. Shipped items are received into the Daraz system at a single retail center. Retail center are characterized by their type, ID and address. Shipped items make their way to their destination via one or more standard Daraz transportation events (flights, truck deliveries). These transportation events are characterized by a schedule number, a type (e.g. flight, truck), and a delivery route. Please create an entity relationship diagram that captures this information about the Daraz system. Be certain to indicate identifiers and cardinality constraints. *[Sonali & Janata Bank Senior Officer (IT/ICT) 2018 compact it 1166 (ET: N/A)]*
+
+Answer: Reading the description, three entity sets appear: `RETAIL_CENTER`, `SHIPPED_ITEM` and `TRANSPORT_EVENT`.
+
+ER diagram
+```
+   +-------------------------------+
+   |        RETAIL_CENTER          |
+   +-------------------------------+
+   | center_id                (PK) |
+   | type                          |
+   | address                       |
+   +-------------------------------+
+                 | 1
+                 | receives
+                 | N
+   +-------------------------------+
+   |         SHIPPED_ITEM          |
+   +-------------------------------+
+   | item_number              (PK) |
+   | center_id                (FK) |
+   | weight                        |
+   | dimensions                    |
+   | insurance_amount              |
+   | destination                   |
+   | final_delivery_date           |
+   +-------------------------------+
+                 | 1
+                 |            +---------------------------------+
+                 +-----------<|         ITEM_TRANSPORT          |
+                          N   +---------------------------------+
+                              | item_number         (PK, FK)    |
+                              | schedule_number     (PK, FK)    |
+                              | sequence_no                     |
+                              | loaded_time                     |
+                              +---------------------------------+
+                                             | N
+                                             |
+                                             | 1
+   +---------------------------------------------------+
+   |                TRANSPORT_EVENT                    |
+   +---------------------------------------------------+
+   | schedule_number                              (PK) |
+   | type           (flight / truck)                   |
+   | delivery_route                                    |
+   +---------------------------------------------------+
+```
+
+Identifiers (primary keys)
+
+| Entity | Identifier |
+|---|---|
+| RETAIL_CENTER | `center_id` |
+| SHIPPED_ITEM | `item_number` |
+| TRANSPORT_EVENT | `schedule_number` |
+| ITEM_TRANSPORT (junction) | `(item_number, schedule_number)` |
+
+Cardinality and participation constraints
+- `RETAIL_CENTER` to `SHIPPED_ITEM` is **1 : N** — the text says items "are received into the system at a **single** retail center", so each item has exactly one center, while a center receives many items. `SHIPPED_ITEM`'s participation is **total**; `RETAIL_CENTER`'s is partial (a new center may hold no items yet).
+- `SHIPPED_ITEM` to `TRANSPORT_EVENT` is **M : N** — an item travels "via **one or more**" transport events, and one flight or truck carries many items. `SHIPPED_ITEM`'s participation is **total** (one or more, never zero); `TRANSPORT_EVENT`'s is partial (a scheduled flight may be carrying nothing yet).
+- Because it is `M : N`, the mapping rule requires a **separate table** keyed by both participating keys — `ITEM_TRANSPORT`.
+
+```sql
+CREATE TABLE Item_Transport (
+    item_number     VARCHAR(20),
+    schedule_number VARCHAR(20),
+    sequence_no     INT,                 -- which leg of the journey
+    PRIMARY KEY (item_number, schedule_number),
+    FOREIGN KEY (item_number)     REFERENCES Shipped_Item(item_number),
+    FOREIGN KEY (schedule_number) REFERENCES Transport_Event(schedule_number)
+);
+```
+
+Points to note
+- `sequence_no` is what makes the tracking feature work — it records the **order** of the legs, so the system can report "item is on leg 2 of 3, currently on flight BG-147".
+- The phrase "one or more" in a requirement always signals **total participation**; "a single" or "exactly one" signals the `1` side of a `1 : N`.
+
+## 26. Design ER diagram for Online MCQ examination portal. Your design must contain separate entities for student, examination, question, solution and submission. Ensure that normalization is ful-fill in your design and identify the primary and foreign key. *[Combined 3 Banks Assistant Programmer 2018 compact it 1196-1197 (ET: N/A)]*
+
+Answer: Five entity sets are required, as the question specifies. The design keeps each fact in exactly one place so that 2NF and 3NF hold.
+
+ER diagram
+```
+   +------------------------+                 +------------------------+
+   |       STUDENT          |                 |      EXAMINATION       |
+   +------------------------+                 +------------------------+
+   | student_id        (PK) |                 | exam_id           (PK) |
+   | name                   |                 | exam_name              |
+   | email                  |                 | exam_date              |
+   +------------------------+                 | duration               |
+              | 1                             +------------------------+
+              | makes                            | 1            | 1
+              | N                                | has          | contains
+              |                                  | N            | N
+   +-----------------------------+               |     +------------------------+
+   |         SUBMISSION          |<--------------+     |       QUESTION         |
+   +-----------------------------+                     +------------------------+
+   | submission_id          (PK) |                     | question_id       (PK) |
+   | student_id             (FK) |                     | exam_id           (FK) |
+   | exam_id                (FK) |                     | question_text          |
+   | question_id            (FK) |                     | marks                  |
+   | selected_option             |                     +------------------------+
+   | submit_time                 |                                | 1
+   +-----------------------------+                                | has
+                                                                  | 1
+                                                    +------------------------+
+                                                    |        SOLUTION        |
+                                                    +------------------------+
+                                                    | question_id    (PK,FK) |
+                                                    | correct_option         |
+                                                    | explanation            |
+                                                    +------------------------+
+```
+
+Primary and foreign keys
+
+| Entity | Primary key | Foreign keys |
+|---|---|---|
+| STUDENT | `student_id` | — |
+| EXAMINATION | `exam_id` | — |
+| QUESTION | `question_id` | `exam_id` → EXAMINATION |
+| SOLUTION | `question_id` | `question_id` → QUESTION |
+| SUBMISSION | `submission_id` | `student_id`, `exam_id`, `question_id` |
+
+How normalization is satisfied
+- **1NF** — every column holds a single atomic value; no repeating groups such as `option1, option2, option3` crammed into one cell.
+- **2NF** — no partial dependency. `SUBMISSION` uses a single-column key `submission_id`, so every non-key attribute depends on the whole key.
+- **3NF** — no transitive dependency. `correct_option` depends on `question_id` alone, so it lives in `SOLUTION` and is **never repeated inside every SUBMISSION row**. Likewise `exam_name` lives only in `EXAMINATION`.
+
+Why `SOLUTION` is a separate entity
+```
+   If correct_option were stored inside SUBMISSION:
+      - it would repeat on every student's row for that question
+      - correcting a wrong answer key would mean updating thousands
+        of rows, and missing one creates inconsistency
+      - the answer key would be readable by anyone who can read a
+        student's own submission
+
+   Keeping it in SOLUTION (1:1 with QUESTION) stores it ONCE.
+```
+Note that `SOLUTION`'s participation is total, and it uses `question_id` as both primary and foreign key — the standard mapping for a `1 : 1` relationship where one side is totally participating.
+
+Scoring query the design supports
+```sql
+SELECT s.student_id, COUNT(*) AS correct_answers
+FROM Submission s
+JOIN Solution sol ON s.question_id = sol.question_id
+WHERE s.selected_option = sol.correct_option
+  AND s.exam_id = 'EX-01'
+GROUP BY s.student_id;
+```
+
+Points to note
+- A fuller design adds an `OPTION(option_id, question_id, option_text)` table rather than four columns on `QUESTION`, so a question can carry any number of choices. Four fixed columns would be a repeating group and would break 1NF in spirit.
+
+# Normalization & Database Design (23)
+
+## Normalization Concepts (1NF/2NF/3NF/BCNF, Functional Dependency) (22)
+
+### 1. What is Normalization? How do 1NF and 2NF work in a database? Give examples. *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
 
 Answer:
 
@@ -11826,7 +12123,7 @@ Answer:
 
    *Normalisation splits large tables to remove redundancy and the three **anomalies** — insertion, update and deletion. **1NF** removes repeating groups and multi-valued cells. **2NF** removes **partial** dependency: a non-key column must depend on the *whole* composite key, not half of it. (Diagram: GeeksforGeeks, "Normal Forms in DBMS".)*
 
-2. **What is Logical design database is called?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
+### 2. What is Logical design database is called? *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
 Answer: The logical design of a database is called the `schema` — more precisely, the `logical schema` or `conceptual schema`.
 
@@ -11865,7 +12162,7 @@ Answer: The logical design of a database is called the `schema` — more precise
    Instance: (101, 'Karim', 50000, 10), (102, 'Rahim', ...)  -- today's rows
    ```
 
-3. **(c) Why normalization is required in Database? Write shortly about 3NF.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 75 (ET: BPSC)]*
+### 3. (c) Why normalization is required in Database? Write shortly about 3NF. *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 75 (ET: BPSC)]*
 
 Answer:
     Why Normalization is Required:
@@ -11890,7 +12187,7 @@ Answer:
 
    *3NF in one sentence: the table is in 2NF and **no non-key attribute depends on another non-key attribute**. Informally — every non-key column must depend on "the key, the whole key, and nothing but the key". (Diagram: GeeksforGeeks, "Normal Forms in DBMS".)*
 
-4. **Why normalization is required in Database? Write shortly about 3NF?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1350 (ET: N/A)]*
+### 4. Why normalization is required in Database? Write shortly about 3NF? *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1350 (ET: N/A)]*
 
 Answer:
 
@@ -11959,7 +12256,7 @@ Answer:
    The trade-off worth stating
    - Normalisation reduces redundancy but increases the number of `joins`. In a read-heavy reporting system or a data warehouse, deliberate `denormalisation` is sometimes chosen to avoid those joins — accepting controlled redundancy in exchange for speed. That is a considered decision, not an excuse for a badly designed transactional schema.
 
-5. **Explain the differences between Second Normal Form (2NF) and Third Normal Form (3NF) with examples.** *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1340 (ET: N/A)]*
+### 5. Explain the differences between Second Normal Form (2NF) and Third Normal Form (3NF) with examples. *[BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025 compact it 1340 (ET: N/A)]*
 
 | 2NF(Second Normal Form) | 3NF(Third Normal Form) |
 |---|---|
@@ -12048,7 +12345,7 @@ Answer:
 
    ***2NF** attacks **partial** dependency — a non-key attribute depending on only part of a composite key. **3NF** attacks **transitive** dependency — a non-key attribute depending on another non-key attribute (A → B → C). A table with a single-column primary key is automatically in 2NF, but may still violate 3NF. (Diagram: GeeksforGeeks, "Normal Forms in DBMS".)*
 
-6. **A Bank schema is given below:** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it 1322 (ET: DU)]*
+### 6. A Bank schema is given below: *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it 1322 (ET: DU)]*
    $$\text{Bank}(\text{Br\_Name}, \text{Br\_City}, \text{Assets}, \text{Acc\_name}, \text{Acc\_Num}, \text{Balance})$$
    * (a) Provided and Normalize and point out Primary and Foreign Key?
    * (b) Show that is the schema and state that why your schema is in good form.
@@ -12156,7 +12453,7 @@ Answer:
    ```
    - The information is not lost by normalisation; it is simply reassembled by a join when it is wanted. <!-- verify -->
 
-7. **(ক) Normalization কী? কত প্রকার ও কী কী? ব্যাখ্যা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 415 (ET: N/A)]*
+### 7. (ক) Normalization কী? কত প্রকার ও কী কী? ব্যাখ্যা করুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 415 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -12225,7 +12522,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    *ধাপগুলো একটির ওপর আরেকটি দাঁড়ানো। **1NF** — প্রতিটি ঘরে একটিমাত্র মান (atomic), পুনরাবৃত্ত গ্রুপ নেই। **2NF** — 1NF, এবং প্রতিটি non-key অ্যাট্রিবিউট সম্পূর্ণ primary key-র উপর নির্ভরশীল (partial dependency নেই)। **3NF** — 2NF, এবং কোনো transitive dependency নেই। **BCNF** — 3NF-এর কড়া রূপ: প্রতিটি নির্ধারক (determinant) অবশ্যই একটি candidate key হতে হবে। (Diagram: GeeksforGeeks, "Normal Forms in DBMS".)*
 
-8. **What is Normalize a database? Used containers if needed, draw an ER Diagram.** **[See WZPGCL, Assistant Engineer (CSE), Exam: 27.05.2023]** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 315 (ET: N/A)]*
+### 8. What is Normalize a database? Used containers if needed, draw an ER Diagram. **[See WZPGCL, Assistant Engineer (CSE), Exam: 27.05.2023]** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 315 (ET: N/A)]*
 
 Answer:
 
@@ -12349,7 +12646,7 @@ Answer:
    - Deleting a shipment does not destroy the customer or the container record.
    - `Shipment_Container` resolves the M:N relationship — one shipment carries many containers, and a container is reused on many shipments over time.
 
-9. **Which normalization is related to functional dependency?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
+### 9. Which normalization is related to functional dependency? *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
 
 Answer: The normal forms `directly based on functional dependency` are `2NF`, `3NF` and `BCNF`.
 
@@ -12391,7 +12688,7 @@ Answer: The normal forms `directly based on functional dependency` are `2NF`, `3
    The answer in one line
    - If the question expects a single normal form, the usual intended answer is `3NF`, since it is the form most often described as "based on functional dependency". Strictly, `2NF, 3NF and BCNF` are all defined by functional dependencies, while `1NF` is not, and `4NF` and `5NF` rest on the generalisations of the idea.
 
-10. **Functional dependency use in which normalizations?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
+### 10. Functional dependency use in which normalizations? *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
 
 Answer: Functional dependency is used in `2NF`, `3NF` and `BCNF`.
 
@@ -12447,7 +12744,7 @@ Answer: Functional dependency is used in `2NF`, `3NF` and `BCNF`.
     - They are how `candidate keys` are found: X is a candidate key when its closure `X⁺` contains every attribute and no proper subset of X does.
     - They are how a designer decides `where to split` a table. Every normalisation step is really the statement "this dependency does not belong here", followed by moving it to a table where its determinant `is` the key.
 
-11. **What is database Normalization? Write down the types of database Normalization.** *[WZPGCL Assistant Engineer (CSE) 27.05.2023 compact it 504 (ET: N/A)]*
+### 11. What is database Normalization? Write down the types of database Normalization. *[WZPGCL Assistant Engineer (CSE) 27.05.2023 compact it 504 (ET: N/A)]*
 
 Answer:
 
@@ -12508,7 +12805,7 @@ Answer:
 
    *The practical list is **1NF → 2NF → 3NF → BCNF**, with 4NF (multi-valued dependency) and 5NF (join dependency) rarely needed in practice. Most production schemas stop at 3NF or BCNF. (Diagram: GeeksforGeeks, "Normal Forms in DBMS".)*
 
-12. **What in First and Second Normal form is DBMS?** *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 compact it 498 (ET: N/A)]*
+### 12. What in First and Second Normal form is DBMS? *[Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023 compact it 498 (ET: N/A)]*
 
 Answer:
 
@@ -12588,7 +12885,7 @@ Answer:
 
     - The next step, `3NF`, removes `transitive dependency` — a non-key attribute depending on another non-key attribute.
 
-13. **অথবা, (ক) “BCNF is stricter than 3NF” এই উক্তিটি উদাহরণসহ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 626 (ET: N/A)]*
+### 13. অথবা, (ক) “BCNF is stricter than 3NF” এই উক্তিটি উদাহরণসহ ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 626 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) The statement is correct: `every relation in BCNF is in 3NF, but not every relation in 3NF is in BCNF`.
 
@@ -12675,7 +12972,7 @@ Answer: (Answered in English, as required for IT topics.) The statement is corre
 
    *3NF একটি ছাড় দেয় — যদি নির্ভরশীল অ্যাট্রিবিউটটি নিজেই কোনো candidate key-র অংশ হয়, তবে transitive dependency মেনে নেওয়া হয়। **BCNF** সেই ছাড়টুকুও দেয় না: **প্রতিটি নির্ধারককেই candidate key হতে হবে**। তাই প্রতিটি BCNF টেবিল 3NF, কিন্তু প্রতিটি 3NF টেবিল BCNF নয়। (Diagram: GeeksforGeeks, "Normal Forms in DBMS".)*
 
-14. **Why do you need database Normalization?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 676 (ET: N/A)]*
+### 14. Why do you need database Normalization? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 676 (ET: N/A)]*
 
 Answer: Normalisation is needed because an unnormalised table stores the same fact many times, and that redundancy causes three specific failures.
 
@@ -12738,7 +13035,7 @@ Answer: Normalisation is needed because an unnormalised table stores the same fa
     The cost, stated honestly
     - Normalisation increases the number of `joins` needed to reassemble the data, which costs query time. For read-heavy reporting and data warehouses, designers deliberately `denormalise` to avoid those joins. The usual rule is: normalise to 3NF or BCNF for a transactional system, then denormalise selectively where measurement proves it is needed.
 
-15. **Why Normalization is used in database? Explain 1^{\text{st}} Normal form using an example.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 665 (ET: N/A)]*
+### 15. Why Normalization is used in database? Explain 1^{\text{st}} Normal form using an example. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 665 (ET: N/A)]*
 
 Answer:
 
@@ -12814,7 +13111,7 @@ Answer:
 
     - The next step is `2NF`, which removes partial dependency on a composite key.
 
-16. **(b) What is normalization? Why is it needed?** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 compact it 895 (ET: N/A)]*
+### 16. (b) What is normalization? Why is it needed? *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 compact it 895 (ET: N/A)]*
 
 Answer:
 
@@ -12886,7 +13183,7 @@ Answer:
 
    *Three problems normalisation removes: **insertion anomaly** (cannot add a department until a student joins it), **update anomaly** (the same fact stored in many rows must be changed in all of them), **deletion anomaly** (deleting the last student erases the department). (Diagram: GeeksforGeeks, "Normal Forms in DBMS".)*
 
-17. **What is DBMS? Write down the purpose of normalization in DBMS.** *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 874 (ET: N/A)]*
+### 17. What is DBMS? Write down the purpose of normalization in DBMS. *[SPCBL Assistant Maintenance Engineer 20.11.2021 compact it 874 (ET: N/A)]*
 
 Answer:
 
@@ -12943,7 +13240,7 @@ Answer:
     - Normalisation increases the number of `joins` required to reassemble the data. For a transactional system the correctness is worth it; for a read-heavy reporting system or data warehouse, deliberate `denormalisation` is often chosen instead, accepting controlled redundancy for speed.
     - The usual rule: normalise to `3NF or BCNF`, then denormalise selectively where measurement shows a real need.
 
-18. **Let a relational function is R(A, B, C, D, E), Write Yes or No based on those are the follow n functional dependency.** *[BITAC Assistant Maintenance Engineer (ICT) 2021 compact it 822 (ET: BUET)]*
+### 18. Let a relational function is R(A, B, C, D, E), Write Yes or No based on those are the follow n functional dependency. *[BITAC Assistant Maintenance Engineer (ICT) 2021 compact it 822 (ET: BUET)]*
    AB \to C
    B \to B
    DE \to A
@@ -13048,7 +13345,7 @@ Answer:
     - Derived: union, decomposition, pseudo-transitivity.
     - Attributes appearing only on the `right` of every FD can never be part of a candidate key; attributes appearing on `neither` side must be in `every` candidate key. <!-- verify -->
 
-19. **(i) DBMS কী? একটি Database কে normalize করার পদ্ধতিগুলো বর্ণনা করুন।** *[BPSC Assistant Network Engineer 2020 compact it 953-954 (ET: N/A)]*
+### 19. (i) DBMS কী? একটি Database কে normalize করার পদ্ধতিগুলো বর্ণনা করুন। *[BPSC Assistant Network Engineer 2020 compact it 953-954 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -13150,7 +13447,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    *পদ্ধতি ধাপে ধাপে — প্রথমে টেবিলকে 1NF-এ আনুন, তারপর partial dependency সরিয়ে 2NF, তারপর transitive dependency সরিয়ে 3NF, প্রয়োজনে BCNF। প্রতিটি ধাপে টেবিল ভাগ হয় এবং **foreign key** দিয়ে সম্পর্ক রক্ষা করা হয়। (Diagram: GeeksforGeeks, "Normal Forms in DBMS".)*
 
-20. **What is normalization? Explain composite key with example.** *[Bangladesh Television Assistant Programmer 2019 compact it 1063 (ET: N/A)]*
+### 20. What is normalization? Explain composite key with example. *[Bangladesh Television Assistant Programmer 2019 compact it 1063 (ET: N/A)]*
 
 Answer:
 
@@ -13221,7 +13518,7 @@ Answer:
     ```
     - Both designs are correct; the surrogate version simply makes referencing this table from elsewhere simpler.
 
-21. **(a) What do you mean by Normalization in RDBMS? Explain with an example.** *[BPSC Assistant Programmer (ICT) 2019 compact it 1143 (ET: N/A)]*
+### 21. (a) What do you mean by Normalization in RDBMS? Explain with an example. *[BPSC Assistant Programmer (ICT) 2019 compact it 1143 (ET: N/A)]*
 
 Answer:
 
@@ -13319,7 +13616,7 @@ Answer:
     ```
     - Nothing is lost by normalising; the combined picture is simply reassembled by a join. The cost is that join, which is why reporting systems sometimes `denormalise` deliberately.
 
-22. **What do you mean by Database properties using Normalization?** *[Pubali Bank Ltd. Senior Officer (SD) 2018 compact it 1174 (ET: N/A)]*
+### 22. What do you mean by Database properties using Normalization? *[Pubali Bank Ltd. Senior Officer (SD) 2018 compact it 1174 (ET: N/A)]*
 
 Answer: The properties a database gains from normalisation are the guarantees that its decomposition is correct and its data consistent.
 
@@ -13369,9 +13666,9 @@ Answer: The properties a database gains from normalisation are the guarantees th
 
     - The practical conclusion: aim for a decomposition that is `lossless` above all, `dependency-preserving` where possible, and normalised to `3NF or BCNF`.
 
-### Off-topic / Misplaced (duplicate ER-diagram question) (1)
+## Off-topic / Misplaced (duplicate ER-diagram question) (1)
 
-1. **(a) Draw an E-R diagram of a Library Management System. Where** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 74 (ET: BPSC)]*
+### 1. (a) Draw an E-R diagram of a Library Management System. Where *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 74 (ET: BPSC)]*
 (i) A library has multiple books. (ii) Each book can have multiple copies.
 
 Answer:
@@ -13425,9 +13722,9 @@ Answer:
     - `BOOK` to `BOOK_COPY`: One-to-Many (1:N) relationship (each book ISBN possesses multiple physical copies).
     - `BOOK_COPY` to `MEMBER` via `LOAN`: Many-to-Many resolved through loan issue records.
 
-## SQL Commands (DDL, DML, DCL, TCL) (19)
+# SQL Commands (DDL, DML, DCL, TCL) (19)
 
-1. **Example Query of DDL, DML, DCL.** *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
+## 1. Example Query of DDL, DML, DCL. *[BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
    Answer: SQL commands are grouped by **what they act on** — `DDL` changes the structure, `DML` changes the data, and `DCL` changes the permissions.
 
@@ -13489,59 +13786,59 @@ Answer:
    Points to note
    - DDL commands **auto-commit** in most databases — once `DROP TABLE` runs it cannot be rolled back. DML can be rolled back before a `COMMIT`, which is exactly why TCL exists.
 
-2. **Explain the distinct filtering behaviors of a WHERE clause versus a HAVING clause within a SQL statement containing an aggregate execution layout.** *[RAKUB Assistant Network Engineer 05-06-2026]*
+## 2. Explain the distinct filtering behaviors of a WHERE clause versus a HAVING clause within a SQL statement containing an aggregate execution layout. *[RAKUB Assistant Network Engineer 05-06-2026]*
 
-    Answer: `WHERE` filters individual **rows before** any grouping or aggregation takes place, whereas `HAVING` filters summary **groups after** aggregation and the `GROUP BY` clause have been evaluated.
+Answer: `WHERE` filters individual **rows before** any grouping or aggregation takes place, whereas `HAVING` filters summary **groups after** aggregation and the `GROUP BY` clause have been evaluated.
 
-    | Feature | WHERE Clause | HAVING Clause |
-    |---|---|---|
-    | Execution order | Evaluated **before** `GROUP BY` and aggregate functions | Evaluated **after** `GROUP BY` and aggregate functions |
-    | Filtering target | Filters individual table rows (records) | Filters aggregated groups of rows |
-    | Aggregate functions | **Cannot** contain them (`SUM`, `AVG`, `COUNT` are invalid here) | **Can** and typically does (`HAVING COUNT(*) > 5`) |
-    | Usage with GROUP BY | Can be used with or without it | Usually used only together with it |
-    | Index usage | Can use indexes to speed up row retrieval | Cannot use row indexes; works on already computed aggregates |
+| Feature | WHERE Clause | HAVING Clause |
+|---|---|---|
+| Execution order | Evaluated **before** `GROUP BY` and aggregate functions | Evaluated **after** `GROUP BY` and aggregate functions |
+| Filtering target | Filters individual table rows (records) | Filters aggregated groups of rows |
+| Aggregate functions | **Cannot** contain them (`SUM`, `AVG`, `COUNT` are invalid here) | **Can** and typically does (`HAVING COUNT(*) > 5`) |
+| Usage with GROUP BY | Can be used with or without it | Usually used only together with it |
+| Index usage | Can use indexes to speed up row retrieval | Cannot use row indexes; works on already computed aggregates |
 
-    The order SQL actually executes its clauses
-    ```
-       1. FROM      - pick the tables
-       2. WHERE     - throw away rows            <- individual rows
-       3. GROUP BY  - bundle the survivors into groups
-       4. HAVING    - throw away whole groups    <- groups
-       5. SELECT    - choose the columns
-       6. ORDER BY  - sort the result
-       7. LIMIT     - cut the result short
-    ```
-    This order explains everything: `WHERE` runs at step 2, when groups do not yet exist, which is exactly why `COUNT(*)` cannot appear in it.
+The order SQL actually executes its clauses
+```
+   1. FROM      - pick the tables
+   2. WHERE     - throw away rows            <- individual rows
+   3. GROUP BY  - bundle the survivors into groups
+   4. HAVING    - throw away whole groups    <- groups
+   5. SELECT    - choose the columns
+   6. ORDER BY  - sort the result
+   7. LIMIT     - cut the result short
+```
+This order explains everything: `WHERE` runs at step 2, when groups do not yet exist, which is exactly why `COUNT(*)` cannot appear in it.
 
-    Example
-    ```sql
-    SELECT department, COUNT(*) AS emp_count
-    FROM employees
-    WHERE salary > 30000          -- filters individual rows BEFORE grouping
-    GROUP BY department
-    HAVING COUNT(*) > 5;          -- filters groups AFTER aggregation
-    ```
+Example
+```sql
+SELECT department, COUNT(*) AS emp_count
+FROM employees
+WHERE salary > 30000          -- filters individual rows BEFORE grouping
+GROUP BY department
+HAVING COUNT(*) > 5;          -- filters groups AFTER aggregation
+```
 
-    Dry run
-    ```
-       employees
-       name  | department | salary
-       ------+------------+-------
-       Karim |  IT        | 45000
-       Rahim |  IT        | 25000   <- removed by WHERE (salary too low)
-       Jolil |  IT        | 50000
-       Salma |  HR        | 60000
+Dry run
+```
+   employees
+   name  | department | salary
+   ------+------------+-------
+   Karim |  IT        | 45000
+   Rahim |  IT        | 25000   <- removed by WHERE (salary too low)
+   Jolil |  IT        | 50000
+   Salma |  HR        | 60000
 
-       After WHERE    : Karim(IT), Jolil(IT), Salma(HR)
-       After GROUP BY : IT -> 2 rows ,  HR -> 1 row
-       After HAVING   : both groups removed, neither has more than 5
-    ```
+   After WHERE    : Karim(IT), Jolil(IT), Salma(HR)
+   After GROUP BY : IT -> 2 rows ,  HR -> 1 row
+   After HAVING   : both groups removed, neither has more than 5
+```
 
-    Points to note
-    - Put a condition in `WHERE` whenever you can. It removes rows early, so fewer rows reach the grouping stage and the query runs faster. Only a condition on an **aggregate value** belongs in `HAVING`.
-    - `WHERE salary > 30000` and `HAVING AVG(salary) > 30000` answer completely different questions: the first is about each employee, the second about each department's average.
+Points to note
+- Put a condition in `WHERE` whenever you can. It removes rows early, so fewer rows reach the grouping stage and the query runs faster. Only a condition on an **aggregate value** belongs in `HAVING`.
+- `WHERE salary > 30000` and `HAVING AVG(salary) > 30000` answer completely different questions: the first is about each employee, the second about each department's average.
 
-3. **ডাটাবেজ এ টেবিলের শুধু গঠন ডিলিট করার SQL কমান্ড কি?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
+## 3. ডাটাবেজ এ টেবিলের শুধু গঠন ডিলিট করার SQL কমান্ড কি? *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
    Answer: `DROP TABLE table_name;`
 
@@ -13584,7 +13881,7 @@ Answer:
    - শুধু একটি column বাদ দিতে চাইলে: `ALTER TABLE student_info DROP COLUMN phone_number;`
    - অন্য টেবিল foreign key দিয়ে এই টেবিলকে reference করলে আগে সেই constraint বাদ দিতে হবে, নয়তো `DROP` ব্যর্থ হবে।
 
-4. **What is SQL?** *[BBA Assistant Programmer 12.07.2025 compact it 1433 (ET: BUET)]*
+## 4. What is SQL? *[BBA Assistant Programmer 12.07.2025 compact it 1433 (ET: BUET)]*
 
    Answer: `SQL` (Structured Query Language) is the standard language used to create, query, update and manage data in a relational database. It was developed at IBM in the 1970s and is now an ISO/ANSI standard, so the same basic commands work in MySQL, Oracle, PostgreSQL and SQL Server.
 
@@ -13616,7 +13913,7 @@ Answer:
    - SQL is pronounced "ess-cue-el" or "sequel" — it was originally called SEQUEL (Structured English Query Language).
    - A good one-line exam answer: *SQL is a non-procedural, declarative language for defining, querying and controlling data in a relational database.*
 
-5. **(খ) SQL এ DDL এবং DML এর মধ্যে পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 627 (ET: N/A)], [17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 611 (ET: N/A)]*
+## 5. (খ) SQL এ DDL এবং DML এর মধ্যে পার্থক্য লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 627 (ET: N/A)], [17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 611 (ET: N/A)]*
 
    Answer: মূল পার্থক্য হলো — `DDL` ডাটাবেজের **গঠন** নিয়ে কাজ করে, আর `DML` টেবিলের ভেতরের **data** নিয়ে কাজ করে।
 
@@ -13657,7 +13954,7 @@ Answer:
    - `TRUNCATE` row মুছলেও এটি **DDL**, কারণ এটি row একটি একটি করে না মুছে পুরো data page ছেড়ে দেয়। এজন্যই এটি দ্রুত।
    - `SELECT` কে অনেক বই DML-এর অংশ ধরে, আবার অনেকে আলাদা করে `DQL` (Data Query Language) বলে।
 
-6. **SQL query to insert data into table. (A table was given with 3 row)** *[NSDA Assistant Programmer 04.03.2022 compact it 657 (ET: N/A)]*
+## 6. SQL query to insert data into table. (A table was given with 3 row) *[NSDA Assistant Programmer 04.03.2022 compact it 657 (ET: N/A)]*
 
    Answer: The exact table rows were not printed with the question, so a representative 3-row insert is shown.
 
@@ -13701,7 +13998,7 @@ Answer:
    - If a column has a `DEFAULT` value or is `AUTO_INCREMENT`, leave it out of the column list and the database fills it in.
    - `INSERT` is a **DML** command, so it can be rolled back before a `COMMIT`.
 
-7. **How can you Revoke permissions from a database table? Give SQL command for it.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 666 (ET: N/A)]*
+## 7. How can you Revoke permissions from a database table? Give SQL command for it. *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 666 (ET: N/A)]*
 
    Answer: Permissions are withdrawn with `REVOKE`, which belongs to `DCL` (Data Control Language) — the family that manages user privileges and access to database objects.
 
@@ -13746,7 +14043,7 @@ Answer:
    - `REVOKE` only removes permission. To delete the account itself, use `DROP USER 'username';`.
    - This supports the `principle of least privilege`: each user should hold only the permissions their job needs.
 
-8. **What is DDL and DML?** *[CAAB Assistant Programmer (AP) 2022 compact it 726 (ET: N/A)]*
+## 8. What is DDL and DML? *[CAAB Assistant Programmer (AP) 2022 compact it 726 (ET: N/A)]*
 
    Answer:
    - `DDL` (Data Definition Language) — defines and changes the **structure** of database objects such as tables, indexes and schemas. Commands: `CREATE`, `DROP`, `ALTER`, `TRUNCATE`, `RENAME`, `COMMENT`.
@@ -13784,7 +14081,7 @@ Answer:
    - Because DDL auto-commits, a mistaken `DROP TABLE` cannot be undone with `ROLLBACK` — only restored from a backup.
    - `SELECT` reads data without changing it. Some books count it as DML; GeeksforGeeks puts it in its own family, `DQL`.
 
-9. **(i) নিচের Table টি তৈরি করার SQL কমান্ড লিখুন। student_info (std_id, name, department, phone_number) (a) Table তে ২টি record (insert) প্রবেশ করার SQL কমান্ড লিখুন। (b) Table টি থেকে CSE বিভাগের ছাত্র/ছাত্রীদের নামের তালিকা বের করার SQL command লিখুন।** *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 785 (ET: N/A)]*
+## 9. (i) নিচের Table টি তৈরি করার SQL কমান্ড লিখুন। student_info (std_id, name, department, phone_number) (a) Table তে ২টি record (insert) প্রবেশ করার SQL কমান্ড লিখুন। (b) Table টি থেকে CSE বিভাগের ছাত্র/ছাত্রীদের নামের তালিকা বের করার SQL command লিখুন। *[BPSC Assistant Programmer (Ministry of Commerce) 2021 compact it 785 (ET: N/A)]*
 
    Answer: তিনটি অংশই নিচে ধারাবাহিকভাবে দেওয়া হলো।
 
@@ -13836,7 +14133,7 @@ Answer:
    - `WHERE department = 'CSE'` — text value সবসময় single quote-এর ভেতরে দিতে হয়।
    - লক্ষ করুন তিনটি অংশে তিনটি ভিন্ন SQL family ব্যবহৃত হয়েছে: `DDL` (CREATE), `DML` (INSERT), `DQL` (SELECT)।
 
-10. **Write the create table command for the ‘Employee’ table with the following column: Emp_ID, Emp_Name, Date_of_Birth.** *[BCC CA Monitoring System Project 2021 compact it 829 (ET: N/A)]*
+## 10. Write the create table command for the ‘Employee’ table with the following column: Emp_ID, Emp_Name, Date_of_Birth. *[BCC CA Monitoring System Project 2021 compact it 829 (ET: N/A)]*
 
    Answer:
    ```sql
@@ -13879,327 +14176,327 @@ Answer:
    - Always pick the narrowest data type that fits. Using `VARCHAR(255)` for a name, or `VARCHAR` for a date, wastes space and throws away type safety.
    - `CREATE TABLE` is a **DDL** command, so it auto-commits.
 
-11. **৪. ডাটাবেইজে টেবিল ডিলেট করার কমান্ড লিখ?** *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 941 (ET: N/A)]*
+## 11. ৪. ডাটাবেইজে টেবিল ডিলেট করার কমান্ড লিখ? *[BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021 compact it 941 (ET: N/A)]*
 
-    Answer: `DROP TABLE table_name;`
+Answer: `DROP TABLE table_name;`
 
-    উদাহরণ:
-    ```sql
-    DROP TABLE Student;
-    ```
+উদাহরণ:
+```sql
+DROP TABLE Student;
+```
 
-    এটি একটি **DDL** কমান্ড, যা টেবিলের **গঠন ও ভেতরের সব data — দুটোই** মুছে ফেলে। কমান্ডটি চালানোর পর ডাটাবেজে ওই টেবিলটি আর থাকে না।
+এটি একটি **DDL** কমান্ড, যা টেবিলের **গঠন ও ভেতরের সব data — দুটোই** মুছে ফেলে। কমান্ডটি চালানোর পর ডাটাবেজে ওই টেবিলটি আর থাকে না।
 
-    সম্পর্কিত কমান্ডগুলোর পার্থক্য
+সম্পর্কিত কমান্ডগুলোর পার্থক্য
 
-    | Aspect | DELETE | TRUNCATE | DROP |
-    |---|---|---|---|
-    | কী মুছে যায় | নির্দিষ্ট row | সব row | পুরো টেবিল |
-    | Command type | DML | DDL | DDL |
-    | `WHERE` clause | ব্যবহার করা যায় | যায় না | প্রয়োজন নেই |
-    | টেবিল থাকে? | হ্যাঁ | হ্যাঁ, ফাঁকা | **না** |
-    | গতি | ধীর | দ্রুত | — |
-    | ফেরানো যায়? | হ্যাঁ, commit-এর আগে | সাধারণত না | না |
+| Aspect | DELETE | TRUNCATE | DROP |
+|---|---|---|---|
+| কী মুছে যায় | নির্দিষ্ট row | সব row | পুরো টেবিল |
+| Command type | DML | DDL | DDL |
+| `WHERE` clause | ব্যবহার করা যায় | যায় না | প্রয়োজন নেই |
+| টেবিল থাকে? | হ্যাঁ | হ্যাঁ, ফাঁকা | **না** |
+| গতি | ধীর | দ্রুত | — |
+| ফেরানো যায়? | হ্যাঁ, commit-এর আগে | সাধারণত না | না |
 
-    ```sql
-    DELETE FROM Student WHERE roll = 101;  -- একটি row গেল
-    DELETE FROM Student;                   -- সব row গেল, undo সম্ভব
-    TRUNCATE TABLE Student;                -- সব row গেল, দ্রুত
-    DROP TABLE Student;                    -- টেবিলই মুছে গেল
-    ```
+```sql
+DELETE FROM Student WHERE roll = 101;  -- একটি row গেল
+DELETE FROM Student;                   -- সব row গেল, undo সম্ভব
+TRUNCATE TABLE Student;                -- সব row গেল, দ্রুত
+DROP TABLE Student;                    -- টেবিলই মুছে গেল
+```
 
-    নিরাপদ ব্যবহার
-    ```sql
-    DROP TABLE IF EXISTS Student;   -- টেবিল না থাকলেও error দেবে না
-    ```
+নিরাপদ ব্যবহার
+```sql
+DROP TABLE IF EXISTS Student;   -- টেবিল না থাকলেও error দেবে না
+```
 
-    Points to note
-    - শুধু data মুছে গঠন রাখতে চাইলে `TRUNCATE TABLE table_name;` ব্যবহার করুন।
-    - `DROP` auto-commit হয়, তাই `ROLLBACK` কাজ করবে না — আগে backup নিশ্চিত করুন।
-    - অন্য টেবিল foreign key দিয়ে এটিকে reference করলে আগে সেই constraint বাদ দিতে হবে।
+Points to note
+- শুধু data মুছে গঠন রাখতে চাইলে `TRUNCATE TABLE table_name;` ব্যবহার করুন।
+- `DROP` auto-commit হয়, তাই `ROLLBACK` কাজ করবে না — আগে backup নিশ্চিত করুন।
+- অন্য টেবিল foreign key দিয়ে এটিকে reference করলে আগে সেই constraint বাদ দিতে হবে।
 
-12. **ডাটাবেইজ ম্যানেজমেন্ট সিস্টেমের মধ্যে CRUD এর কাজ কি?** *[PGCL Sub Assistant Engineer (CSE) 2021 compact it 947 (ET: BUET)]*
+## 12. ডাটাবেইজ ম্যানেজমেন্ট সিস্টেমের মধ্যে CRUD এর কাজ কি? *[PGCL Sub Assistant Engineer (CSE) 2021 compact it 947 (ET: BUET)]*
 
-    Answer: `CRUD` মানে **C**reate, **R**ead, **U**pdate, **D**elete — যেকোনো application যে চারটি মৌলিক কাজ সংরক্ষিত data-র উপর করে। প্রায় প্রতিটি ডাটাবেজ-নির্ভর সফটওয়্যার মূলত এই চারটি কাজের উপরেই দাঁড়িয়ে আছে।
+Answer: `CRUD` মানে **C**reate, **R**ead, **U**pdate, **D**elete — যেকোনো application যে চারটি মৌলিক কাজ সংরক্ষিত data-র উপর করে। প্রায় প্রতিটি ডাটাবেজ-নির্ভর সফটওয়্যার মূলত এই চারটি কাজের উপরেই দাঁড়িয়ে আছে।
 
-    | CRUD operation | SQL command | SQL family | কাজ |
-    |---|---|---|---|
-    | Create | `INSERT` | DML | নতুন record যোগ করা |
-    | Read | `SELECT` | DQL | record খুঁজে বের করা / দেখা |
-    | Update | `UPDATE` | DML | বিদ্যমান record পরিবর্তন করা |
-    | Delete | `DELETE` | DML | record মুছে ফেলা |
+| CRUD operation | SQL command | SQL family | কাজ |
+|---|---|---|---|
+| Create | `INSERT` | DML | নতুন record যোগ করা |
+| Read | `SELECT` | DQL | record খুঁজে বের করা / দেখা |
+| Update | `UPDATE` | DML | বিদ্যমান record পরিবর্তন করা |
+| Delete | `DELETE` | DML | record মুছে ফেলা |
 
-    একটি Student টেবিলে চারটি কাজ
-    ```sql
-    -- CREATE : নতুন ছাত্র যোগ
-    INSERT INTO Student (roll, name, dept) VALUES (101, 'Karim', 'CSE');
+একটি Student টেবিলে চারটি কাজ
+```sql
+-- CREATE : নতুন ছাত্র যোগ
+INSERT INTO Student (roll, name, dept) VALUES (101, 'Karim', 'CSE');
 
-    -- READ   : তথ্য দেখা
-    SELECT * FROM Student WHERE dept = 'CSE';
+-- READ   : তথ্য দেখা
+SELECT * FROM Student WHERE dept = 'CSE';
 
-    -- UPDATE : বিভাগ পরিবর্তন
-    UPDATE Student SET dept = 'EEE' WHERE roll = 101;
+-- UPDATE : বিভাগ পরিবর্তন
+UPDATE Student SET dept = 'EEE' WHERE roll = 101;
 
-    -- DELETE : ছাত্র বাদ দেওয়া
-    DELETE FROM Student WHERE roll = 101;
-    ```
+-- DELETE : ছাত্র বাদ দেওয়া
+DELETE FROM Student WHERE roll = 101;
+```
 
-    বাস্তব উদাহরণ — একটি ব্যাংকিং অ্যাপ
-    ```
-       Create : নতুন অ্যাকাউন্ট খোলা
-       Read   : ব্যালেন্স দেখা, স্টেটমেন্ট বের করা
-       Update : ঠিকানা বা মোবাইল নম্বর পরিবর্তন
-       Delete : অ্যাকাউন্ট বন্ধ করা
-    ```
+বাস্তব উদাহরণ — একটি ব্যাংকিং অ্যাপ
+```
+   Create : নতুন অ্যাকাউন্ট খোলা
+   Read   : ব্যালেন্স দেখা, স্টেটমেন্ট বের করা
+   Update : ঠিকানা বা মোবাইল নম্বর পরিবর্তন
+   Delete : অ্যাকাউন্ট বন্ধ করা
+```
 
-    Points to note
-    - ওয়েব API-তে CRUD সাধারণত HTTP method-এর সাথে মেলে: `POST` = Create, `GET` = Read, `PUT`/`PATCH` = Update, `DELETE` = Delete.
-    - বাস্তব সিস্টেমে প্রকৃত `DELETE` প্রায়ই এড়িয়ে চলা হয়; বদলে `is_active = 0` সেট করা হয় — একে `soft delete` বলে, যাতে পুরোনো রেকর্ড নিরীক্ষার জন্য থেকে যায়।
-    - `UPDATE` ও `DELETE`-এ `WHERE` দিতে ভুলে গেলে **পুরো টেবিলের সব row** বদলে বা মুছে যায় — এটি সবচেয়ে সাধারণ ও ভয়ংকর ভুল।
+Points to note
+- ওয়েব API-তে CRUD সাধারণত HTTP method-এর সাথে মেলে: `POST` = Create, `GET` = Read, `PUT`/`PATCH` = Update, `DELETE` = Delete.
+- বাস্তব সিস্টেমে প্রকৃত `DELETE` প্রায়ই এড়িয়ে চলা হয়; বদলে `is_active = 0` সেট করা হয় — একে `soft delete` বলে, যাতে পুরোনো রেকর্ড নিরীক্ষার জন্য থেকে যায়।
+- `UPDATE` ও `DELETE`-এ `WHERE` দিতে ভুলে গেলে **পুরো টেবিলের সব row** বদলে বা মুছে যায় — এটি সবচেয়ে সাধারণ ও ভয়ংকর ভুল।
 
-13. **Main components of SQL are DDL (Data definition Language), DML (Data Manipulation Language) and DCL (Data Control Language). Give some examples of DDL, DML and DCL commands.** *[Sonali & Janata Bank Officer (IT) 2020 compact it 988-989 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+## 13. Main components of SQL are DDL (Data definition Language), DML (Data Manipulation Language) and DCL (Data Control Language). Give some examples of DDL, DML and DCL commands. *[Sonali & Janata Bank Officer (IT) 2020 compact it 988-989 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
-    Answer: SQL-এর কমান্ডগুলো কাজের ধরন অনুযায়ী কয়েকটি পরিবারে ভাগ করা হয়।
+Answer: SQL-এর কমান্ডগুলো কাজের ধরন অনুযায়ী কয়েকটি পরিবারে ভাগ করা হয়।
 
-    ![SQL commands classification diagram showing the categories DDL, DML, DCL, TCL and DQL with the statements that belong to each](images/sql-command-types.webp)
+![SQL commands classification diagram showing the categories DDL, DML, DCL, TCL and DQL with the statements that belong to each](images/sql-command-types.webp)
 
-    *SQL command families and the statements in each. (Diagram: GeeksforGeeks, "SQL Commands".)*
+*SQL command families and the statements in each. (Diagram: GeeksforGeeks, "SQL Commands".)*
 
-    | Category | Full form | Purpose | Example commands |
-    |---|---|---|---|
-    | DDL | Data Definition Language | Defines and changes structures | `CREATE`, `ALTER`, `DROP`, `TRUNCATE`, `RENAME` |
-    | DML | Data Manipulation Language | Changes the data inside tables | `INSERT`, `UPDATE`, `DELETE` |
-    | DQL | Data Query Language | Retrieves data | `SELECT` |
-    | DCL | Data Control Language | Manages user privileges | `GRANT`, `REVOKE` |
-    | TCL | Transaction Control Language | Manages transactions | `COMMIT`, `ROLLBACK`, `SAVEPOINT` |
+| Category | Full form | Purpose | Example commands |
+|---|---|---|---|
+| DDL | Data Definition Language | Defines and changes structures | `CREATE`, `ALTER`, `DROP`, `TRUNCATE`, `RENAME` |
+| DML | Data Manipulation Language | Changes the data inside tables | `INSERT`, `UPDATE`, `DELETE` |
+| DQL | Data Query Language | Retrieves data | `SELECT` |
+| DCL | Data Control Language | Manages user privileges | `GRANT`, `REVOKE` |
+| TCL | Transaction Control Language | Manages transactions | `COMMIT`, `ROLLBACK`, `SAVEPOINT` |
 
-    Examples of each
-    ```sql
-    -- DDL : structure
-    CREATE TABLE employees (
-        employee_id INT PRIMARY KEY,
-        first_name  VARCHAR(50),
-        hire_date   DATE
-    );
-    ALTER TABLE employees ADD department VARCHAR(30);
-    DROP TABLE employees;
+Examples of each
+```sql
+-- DDL : structure
+CREATE TABLE employees (
+    employee_id INT PRIMARY KEY,
+    first_name  VARCHAR(50),
+    hire_date   DATE
+);
+ALTER TABLE employees ADD department VARCHAR(30);
+DROP TABLE employees;
 
-    -- DML : data
-    INSERT INTO employees (first_name, department) VALUES ('Jane', 'HR');
-    UPDATE employees SET department = 'IT' WHERE employee_id = 1;
-    DELETE FROM employees WHERE employee_id = 1;
+-- DML : data
+INSERT INTO employees (first_name, department) VALUES ('Jane', 'HR');
+UPDATE employees SET department = 'IT' WHERE employee_id = 1;
+DELETE FROM employees WHERE employee_id = 1;
 
-    -- DQL : reading
-    SELECT first_name, hire_date FROM employees
-    WHERE department = 'Sales' ORDER BY hire_date DESC;
+-- DQL : reading
+SELECT first_name, hire_date FROM employees
+WHERE department = 'Sales' ORDER BY hire_date DESC;
 
-    -- DCL : permissions
-    GRANT SELECT, UPDATE ON employees TO user_name;
-    REVOKE UPDATE ON employees FROM user_name;
-    ```
+-- DCL : permissions
+GRANT SELECT, UPDATE ON employees TO user_name;
+REVOKE UPDATE ON employees FROM user_name;
+```
 
-    TCL — why it exists
-    ```sql
-    BEGIN TRANSACTION;
-        UPDATE employees SET department = 'Marketing' WHERE department = 'Sales';
-        SAVEPOINT before_update;
-        UPDATE employees SET department = 'IT' WHERE department = 'HR';
-        ROLLBACK TO SAVEPOINT before_update;   -- undo only the second update
-    COMMIT;
-    ```
-    A transaction groups several tasks into one unit: it begins with a task and ends only when every task in the group has completed successfully.
+TCL — why it exists
+```sql
+BEGIN TRANSACTION;
+    UPDATE employees SET department = 'Marketing' WHERE department = 'Sales';
+    SAVEPOINT before_update;
+    UPDATE employees SET department = 'IT' WHERE department = 'HR';
+    ROLLBACK TO SAVEPOINT before_update;   -- undo only the second update
+COMMIT;
+```
+A transaction groups several tasks into one unit: it begins with a task and ends only when every task in the group has completed successfully.
 
-    Points to note
-    - DDL and DCL **auto-commit**; DML does not — which is exactly why TCL exists. A money transfer must either complete both updates or neither.
-    - `SAVEPOINT` lets you undo part of a transaction without throwing away all of it.
+Points to note
+- DDL and DCL **auto-commit**; DML does not — which is exactly why TCL exists. A money transfer must either complete both updates or neither.
+- `SAVEPOINT` lets you undo part of a transaction without throwing away all of it.
 
-14. **How to find duplicate data in database? Explain DDL and DML.** *[RAKUB Assistant Database Administrator 2020 compact it 1017-1018 (ET: E-Zone)]*
+## 14. How to find duplicate data in database? Explain DDL and DML. *[RAKUB Assistant Database Administrator 2020 compact it 1017-1018 (ET: E-Zone)]*
 
-    Answer: **Finding duplicate data**
+Answer: **Finding duplicate data**
 
-    Duplicates are found by grouping rows on the column that should be unique, then keeping only the groups that appear more than once.
-    ```sql
-    SELECT name, COUNT(*) AS cnt
-    FROM Employee
+Duplicates are found by grouping rows on the column that should be unique, then keeping only the groups that appear more than once.
+```sql
+SELECT name, COUNT(*) AS cnt
+FROM Employee
+GROUP BY name
+HAVING COUNT(*) > 1;
+```
+- `GROUP BY` collects rows with the same value into one group, and `HAVING COUNT(*) > 1` keeps only the groups appearing more than once — the duplicates.
+- `HAVING` is used rather than `WHERE`, because `WHERE` filters individual rows **before** grouping, and `COUNT(*)` does not exist at that stage.
+
+Dry run
+```
+   Employee                    Result
+   emp_id | name               name  | cnt
+   -------+-------             ------+----
+     1    | Karim              Karim |  2
+     2    | Rahim
+     3    | Karim      <- duplicate
+     4    | Jolil
+```
+
+Duplicates across several columns
+```sql
+SELECT name, dept_id, COUNT(*)
+FROM Employee
+GROUP BY name, dept_id
+HAVING COUNT(*) > 1;
+```
+
+Deleting duplicates, keeping the lowest id
+```sql
+DELETE FROM Employee
+WHERE emp_id NOT IN (
+    SELECT MIN(emp_id) FROM (SELECT * FROM Employee) AS t
     GROUP BY name
-    HAVING COUNT(*) > 1;
-    ```
-    - `GROUP BY` collects rows with the same value into one group, and `HAVING COUNT(*) > 1` keeps only the groups appearing more than once — the duplicates.
-    - `HAVING` is used rather than `WHERE`, because `WHERE` filters individual rows **before** grouping, and `COUNT(*)` does not exist at that stage.
+);
+```
 
-    Dry run
-    ```
-       Employee                    Result
-       emp_id | name               name  | cnt
-       -------+-------             ------+----
-         1    | Karim              Karim |  2
-         2    | Rahim
-         3    | Karim      <- duplicate
-         4    | Jolil
-    ```
+**DDL and DML**
 
-    Duplicates across several columns
-    ```sql
-    SELECT name, dept_id, COUNT(*)
-    FROM Employee
-    GROUP BY name, dept_id
-    HAVING COUNT(*) > 1;
-    ```
+| Point | DDL | DML |
+|---|---|---|
+| Full form | Data Definition Language | Data Manipulation Language |
+| Acts on | The structure of database objects | The data rows inside tables |
+| Commands | `CREATE`, `ALTER`, `DROP`, `TRUNCATE` | `INSERT`, `UPDATE`, `DELETE` |
+| Auto-commit | Yes, immediately | No — can be rolled back |
+| `WHERE` clause | Not used | Commonly used |
 
-    Deleting duplicates, keeping the lowest id
-    ```sql
-    DELETE FROM Employee
-    WHERE emp_id NOT IN (
-        SELECT MIN(emp_id) FROM (SELECT * FROM Employee) AS t
-        GROUP BY name
-    );
-    ```
+```sql
+CREATE TABLE Employee (emp_id INT PRIMARY KEY, name VARCHAR(50));  -- DDL
+INSERT INTO Employee VALUES (1, 'Karim');                          -- DML
+```
 
-    **DDL and DML**
+## 15. (a) How can you revoke permissions from a database table? Give SQL command for it. *[BPSC Assistant Programmer (CSE) 2019 compact it 1136-1138 (ET: N/A)]*
 
-    | Point | DDL | DML |
-    |---|---|---|
-    | Full form | Data Definition Language | Data Manipulation Language |
-    | Acts on | The structure of database objects | The data rows inside tables |
-    | Commands | `CREATE`, `ALTER`, `DROP`, `TRUNCATE` | `INSERT`, `UPDATE`, `DELETE` |
-    | Auto-commit | Yes, immediately | No — can be rolled back |
-    | `WHERE` clause | Not used | Commonly used |
+Answer: Permissions are withdrawn with `REVOKE`, the `DCL` (Data Control Language) command that is the opposite of `GRANT`. DCL is the SQL family that manages user privileges and access to database objects.
 
-    ```sql
-    CREATE TABLE Employee (emp_id INT PRIMARY KEY, name VARCHAR(50));  -- DDL
-    INSERT INTO Employee VALUES (1, 'Karim');                          -- DML
-    ```
+```sql
+REVOKE UPDATE, DELETE ON Employee FROM 'username';
+```
+`REVOKE` withdraws a specific privilege that was earlier granted, without deleting the user account itself.
 
-15. **(a) How can you revoke permissions from a database table? Give SQL command for it.** *[BPSC Assistant Programmer (CSE) 2019 compact it 1136-1138 (ET: N/A)]*
+General syntax
+```sql
+REVOKE <privilege_list> ON <object> FROM <user_or_role>;
+```
 
-    Answer: Permissions are withdrawn with `REVOKE`, the `DCL` (Data Control Language) command that is the opposite of `GRANT`. DCL is the SQL family that manages user privileges and access to database objects.
+Worked sequence
+```sql
+-- 1. the privilege is given
+GRANT SELECT, INSERT, UPDATE, DELETE ON Employee TO 'clerk_user';
 
-    ```sql
-    REVOKE UPDATE, DELETE ON Employee FROM 'username';
-    ```
-    `REVOKE` withdraws a specific privilege that was earlier granted, without deleting the user account itself.
+-- 2. later, write access is taken back; read access stays
+REVOKE INSERT, UPDATE, DELETE ON Employee FROM 'clerk_user';
 
-    General syntax
-    ```sql
-    REVOKE <privilege_list> ON <object> FROM <user_or_role>;
-    ```
+-- 'clerk_user' can now only run SELECT on Employee.
 
-    Worked sequence
-    ```sql
-    -- 1. the privilege is given
-    GRANT SELECT, INSERT, UPDATE, DELETE ON Employee TO 'clerk_user';
+-- 3. remove everything on that table
+REVOKE ALL PRIVILEGES ON Employee FROM 'clerk_user';
+```
 
-    -- 2. later, write access is taken back; read access stays
-    REVOKE INSERT, UPDATE, DELETE ON Employee FROM 'clerk_user';
+Privileges that can be granted or revoked
+```
+   SELECT       - read rows
+   INSERT       - add rows
+   UPDATE       - change rows
+   DELETE       - remove rows
+   ALL          - every privilege on that object
+   GRANT OPTION - the right to pass the privilege on to others
+```
 
-    -- 'clerk_user' can now only run SELECT on Employee.
+Points to note
+- `REVOKE` only removes permission. To delete the account entirely use `DROP USER 'username';`.
+- If the user held `WITH GRANT OPTION` and passed the privilege to others, revoking it may also revoke it from them — a `cascading revoke`.
+- This supports the `principle of least privilege`: every user should hold only the permissions their job actually requires, and nothing more.
 
-    -- 3. remove everything on that table
-    REVOKE ALL PRIVILEGES ON Employee FROM 'clerk_user';
-    ```
+## 16. (c) Differentiate between “delete from” and “drop table” SQL statement. *[BPSC Assistant Programmer (CSE) 2019 compact it 1136-1138 (ET: N/A)]*
 
-    Privileges that can be granted or revoked
-    ```
-       SELECT       - read rows
-       INSERT       - add rows
-       UPDATE       - change rows
-       DELETE       - remove rows
-       ALL          - every privilege on that object
-       GRANT OPTION - the right to pass the privilege on to others
-    ```
+Answer: The difference is scale — `DELETE FROM` removes **rows**, while `DROP TABLE` removes the **whole table** including its structure.
 
-    Points to note
-    - `REVOKE` only removes permission. To delete the account entirely use `DROP USER 'username';`.
-    - If the user held `WITH GRANT OPTION` and passed the privilege to others, revoking it may also revoke it from them — a `cascading revoke`.
-    - This supports the `principle of least privilege`: every user should hold only the permissions their job actually requires, and nothing more.
+| Aspect | DELETE FROM | DROP TABLE |
+|---|---|---|
+| What it removes | Chosen rows | The whole table, data and structure |
+| Command type | **DML** | **DDL** |
+| `WHERE` clause | Supported | Not needed |
+| Table structure | **Kept** | **Removed** |
+| Rollback | Possible before commit | Auto-commits; cannot be rolled back |
+| Speed | Generally slower for large deletions | — |
+| Indexes & constraints | Kept | Removed with the table |
 
-16. **(c) Differentiate between “delete from” and “drop table” SQL statement.** *[BPSC Assistant Programmer (CSE) 2019 compact it 1136-1138 (ET: N/A)]*
+Side by side
+```sql
+DELETE FROM employee WHERE employee_id = 5;
+    -- only employee 5 is removed
+    -- the employee table still exists with its other rows
 
-    Answer: The difference is scale — `DELETE FROM` removes **rows**, while `DROP TABLE` removes the **whole table** including its structure.
+DELETE FROM employee;
+    -- every row removed, table still exists but is empty
+    -- can be undone with ROLLBACK before COMMIT
 
-    | Aspect | DELETE FROM | DROP TABLE |
-    |---|---|---|
-    | What it removes | Chosen rows | The whole table, data and structure |
-    | Command type | **DML** | **DDL** |
-    | `WHERE` clause | Supported | Not needed |
-    | Table structure | **Kept** | **Removed** |
-    | Rollback | Possible before commit | Auto-commits; cannot be rolled back |
-    | Speed | Generally slower for large deletions | — |
-    | Indexes & constraints | Kept | Removed with the table |
+DROP TABLE employee;
+    -- the employee table itself is gone
+    -- SELECT * FROM employee;  -> ERROR: table does not exist
+```
 
-    Side by side
-    ```sql
-    DELETE FROM employee WHERE employee_id = 5;
-        -- only employee 5 is removed
-        -- the employee table still exists with its other rows
+Where `TRUNCATE` fits in
+```
+   DELETE FROM  -> removes chosen rows  (table stays, undoable, filterable)
+   TRUNCATE     -> empties the table    (table stays, fast, not undoable)
+   DROP TABLE   -> removes the table    (structure gone too)
+```
 
-    DELETE FROM employee;
-        -- every row removed, table still exists but is empty
-        -- can be undone with ROLLBACK before COMMIT
+Points to note
+- A `DROP TABLE` fails if another table references it through a foreign key, unless that constraint is removed first.
+- Use `DROP TABLE IF EXISTS employee;` in scripts, so the command does not raise an error when the table is already absent.
 
-    DROP TABLE employee;
-        -- the employee table itself is gone
-        -- SELECT * FROM employee;  -> ERROR: table does not exist
-    ```
+## 17. Write an SQL query to insert a tuple in the table: Employee (ID, Name, Designation, and Salary). *[NESCO Assistant Manager (MIS & ICT) 2018 compact it 1177 (ET: N/A)]*
 
-    Where `TRUNCATE` fits in
-    ```
-       DELETE FROM  -> removes chosen rows  (table stays, undoable, filterable)
-       TRUNCATE     -> empties the table    (table stays, fast, not undoable)
-       DROP TABLE   -> removes the table    (structure gone too)
-    ```
+Answer: A `tuple` is the relational-model word for a row, so this asks for an `INSERT` statement — a `DML` command.
 
-    Points to note
-    - A `DROP TABLE` fails if another table references it through a foreign key, unless that constraint is removed first.
-    - Use `DROP TABLE IF EXISTS employee;` in scripts, so the command does not raise an error when the table is already absent.
+```sql
+INSERT INTO Employee (ID, Name, Designation, Salary)
+VALUES (101, 'Karim', 'Officer', 45000);
+```
 
-17. **Write an SQL query to insert a tuple in the table: Employee (ID, Name, Designation, and Salary).** *[NESCO Assistant Manager (MIS & ICT) 2018 compact it 1177 (ET: N/A)]*
+How the statement is built
+```
+   INSERT INTO  Employee                          <- which table
+                (ID, Name, Designation, Salary)   <- which columns
+   VALUES       (101, 'Karim', 'Officer', 45000); <- matching values
+                 ^      ^                  ^
+               number  text in quotes    number, no quotes
+```
+The column list and the value list must line up one-to-one, in the same order.
 
-    Answer: A `tuple` is the relational-model word for a row, so this asks for an `INSERT` statement — a `DML` command.
+Result
+```
+   ID  | Name  | Designation | Salary
+   ----+-------+-------------+-------
+   101 | Karim | Officer     | 45000
+```
 
-    ```sql
-    INSERT INTO Employee (ID, Name, Designation, Salary)
-    VALUES (101, 'Karim', 'Officer', 45000);
-    ```
+Other valid forms
+```sql
+-- without the column list: a value for EVERY column, in table order
+INSERT INTO Employee VALUES (101, 'Karim', 'Officer', 45000);
 
-    How the statement is built
-    ```
-       INSERT INTO  Employee                          <- which table
-                    (ID, Name, Designation, Salary)   <- which columns
-       VALUES       (101, 'Karim', 'Officer', 45000); <- matching values
-                     ^      ^                  ^
-                   number  text in quotes    number, no quotes
-    ```
-    The column list and the value list must line up one-to-one, in the same order.
+-- several tuples in one statement
+INSERT INTO Employee (ID, Name, Designation, Salary) VALUES
+(101, 'Karim', 'Officer', 45000),
+(102, 'Rahim', 'Senior Officer', 60000),
+(103, 'Salma', 'Manager', 85000);
 
-    Result
-    ```
-       ID  | Name  | Designation | Salary
-       ----+-------+-------------+-------
-       101 | Karim | Officer     | 45000
-    ```
+-- copy tuples from another table
+INSERT INTO Employee_Backup SELECT * FROM Employee;
+```
 
-    Other valid forms
-    ```sql
-    -- without the column list: a value for EVERY column, in table order
-    INSERT INTO Employee VALUES (101, 'Karim', 'Officer', 45000);
+Points to note
+- Naming the columns explicitly is the safer habit: the statement keeps working even if someone later adds a new column.
+- Text and date values need **single quotes**; numeric values do not.
+- The insert fails if `ID = 101` already exists, because the primary key must stay unique.
 
-    -- several tuples in one statement
-    INSERT INTO Employee (ID, Name, Designation, Salary) VALUES
-    (101, 'Karim', 'Officer', 45000),
-    (102, 'Rahim', 'Senior Officer', 60000),
-    (103, 'Salma', 'Manager', 85000);
-
-    -- copy tuples from another table
-    INSERT INTO Employee_Backup SELECT * FROM Employee;
-    ```
-
-    Points to note
-    - Naming the columns explicitly is the safer habit: the statement keeps working even if someone later adds a new column.
-    - Text and date values need **single quotes**; numeric values do not.
-    - The insert fails if `ID = 101` already exists, because the primary key must stay unique.
-
-18. **Construct a database table “Customer”, Where CustomerID is primary key of the table.** *[Jiban Bima Corporation Assistant Programmer 2018 compact it 1211 (ET: N/A)]*
+## 18. Construct a database table “Customer”, Where CustomerID is primary key of the table. *[Jiban Bima Corporation Assistant Programmer 2018 compact it 1211 (ET: N/A)]*
    | CustomerID | CustomerName | Address | PostCode |
    |---|---|---|---|
    | 1 | Sakib | Khulna | 1212 |
@@ -14250,53 +14547,53 @@ Answer:
     Points to note
     - All three rows can be inserted in a single `INSERT ... VALUES (...),(...),(...)` statement, which is faster than three separate ones.
 
-19. **What are the difference among DDL, DML and DCL?** *[NWPGCL Assistant Engineer (CSE) 2018 compact it 1213 (ET: N/A)]*
+## 19. What are the difference among DDL, DML and DCL? *[NWPGCL Assistant Engineer (CSE) 2018 compact it 1213 (ET: N/A)]*
 
-    Answer: The three differ in **what they act on**: DDL acts on the structure, DML on the data, and DCL on the users.
+Answer: The three differ in **what they act on**: DDL acts on the structure, DML on the data, and DCL on the users.
 
-    ![SQL commands classification diagram showing the categories DDL, DML, DCL, TCL and DQL with the statements that belong to each](images/sql-command-types.webp)
+![SQL commands classification diagram showing the categories DDL, DML, DCL, TCL and DQL with the statements that belong to each](images/sql-command-types.webp)
 
-    *The SQL command families. (Diagram: GeeksforGeeks, "SQL Commands".)*
+*The SQL command families. (Diagram: GeeksforGeeks, "SQL Commands".)*
 
-    | Point | DDL | DML | DCL |
-    |---|---|---|---|
-    | Full form | Data Definition Language | Data Manipulation Language | Data Control Language |
-    | Purpose | Defines and changes structures | Changes the data inside tables | Manages user privileges and access |
-    | Commands | `CREATE`, `ALTER`, `DROP`, `TRUNCATE`, `RENAME` | `INSERT`, `UPDATE`, `DELETE` | `GRANT`, `REVOKE` |
-    | Acts on | Tables, views, indexes | Rows inside tables | Users and roles |
-    | Auto-commit | Yes, immediately | No — can be rolled back | Yes |
-    | `WHERE` clause | Not used | Commonly used | Not used |
-    | Used by | Database designer / DBA | Application and end users | DBA |
+| Point | DDL | DML | DCL |
+|---|---|---|---|
+| Full form | Data Definition Language | Data Manipulation Language | Data Control Language |
+| Purpose | Defines and changes structures | Changes the data inside tables | Manages user privileges and access |
+| Commands | `CREATE`, `ALTER`, `DROP`, `TRUNCATE`, `RENAME` | `INSERT`, `UPDATE`, `DELETE` | `GRANT`, `REVOKE` |
+| Acts on | Tables, views, indexes | Rows inside tables | Users and roles |
+| Auto-commit | Yes, immediately | No — can be rolled back | Yes |
+| `WHERE` clause | Not used | Commonly used | Not used |
+| Used by | Database designer / DBA | Application and end users | DBA |
 
-    Examples side by side
-    ```sql
-    -- DDL : build the structure
-    CREATE TABLE employees (
-        employee_id INT PRIMARY KEY,
-        first_name  VARCHAR(50),
-        hire_date   DATE
-    );
-    ALTER TABLE employees ADD department VARCHAR(30);
-    DROP TABLE employees;
+Examples side by side
+```sql
+-- DDL : build the structure
+CREATE TABLE employees (
+    employee_id INT PRIMARY KEY,
+    first_name  VARCHAR(50),
+    hire_date   DATE
+);
+ALTER TABLE employees ADD department VARCHAR(30);
+DROP TABLE employees;
 
-    -- DML : work with the data
-    INSERT INTO employees (first_name, department) VALUES ('Jane', 'HR');
-    UPDATE employees SET department = 'IT' WHERE employee_id = 1;
-    DELETE FROM employees WHERE employee_id = 1;
+-- DML : work with the data
+INSERT INTO employees (first_name, department) VALUES ('Jane', 'HR');
+UPDATE employees SET department = 'IT' WHERE employee_id = 1;
+DELETE FROM employees WHERE employee_id = 1;
 
-    -- DCL : control who may do the above
-    GRANT SELECT, UPDATE ON employees TO user_name;
-    REVOKE UPDATE ON employees FROM user_name;
-    ```
+-- DCL : control who may do the above
+GRANT SELECT, UPDATE ON employees TO user_name;
+REVOKE UPDATE ON employees FROM user_name;
+```
 
-    Points to note
-    - Two more families complete the picture: `DQL` (`SELECT`, for reading data) and `TCL` (`COMMIT`, `ROLLBACK`, `SAVEPOINT`, for transactions).
-    - TCL exists precisely because DML is **not** auto-committed — a bank transfer must either finish both updates or neither.
-    - Easy way to remember: DDL = the **container**, DML = the **contents**, DCL = the **keys to the door**.
+Points to note
+- Two more families complete the picture: `DQL` (`SELECT`, for reading data) and `TCL` (`COMMIT`, `ROLLBACK`, `SAVEPOINT`, for transactions).
+- TCL exists precisely because DML is **not** auto-committed — a bank transfer must either finish both updates or neither.
+- Easy way to remember: DDL = the **container**, DML = the **contents**, DCL = the **keys to the door**.
 
-## Transaction Management & ACID Properties (17)
+# Transaction Management & ACID Properties (17)
 
-1. **A banking transaction debits money from one account but fails to credit it to the recipient's account. Which ACID property is violated, and how can the database system handle this situation to ensure transaction consistency?** *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
+## 1. A banking transaction debits money from one account but fails to credit it to the recipient's account. Which ACID property is violated, and how can the database system handle this situation to ensure transaction consistency? *[Combined Bank Assistant Engineer (IT) 28.11.2026 (ET: CTI)]*
 
    Answer: The **Atomicity** property is violated (which in turn breaks **Consistency** if left unfixed). A database handles this by wrapping both steps in one transaction and running a **ROLLBACK** as soon as the credit step fails.
 
@@ -14313,7 +14610,7 @@ Answer:
    - **2. Automatic Rollback Using Undo Logs:** Before changing Account A's balance, the DBMS writes the old value to an `undo log` (`Write-Ahead Logging`). When the credit step fails (due to an error, constraint check, or power loss), the DBMS runs `ROLLBACK` and restores Account A's original balance.
    - **3. Crash Recovery:** If the server crashes mid-transaction before `COMMIT`, the DBMS recovery manager reads the transaction log on restart and rolls back the incomplete debit automatically.
 
-2. **Explain the ACID properties of database transactions.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
+## 2. Explain the ACID properties of database transactions. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
    Answer: `ACID` stands for **Atomicity, Consistency, Isolation, and Durability**. These four properties guarantee that database transactions stay reliable and accurate even when errors, concurrent access, or power failures occur.
 
@@ -14334,7 +14631,7 @@ Answer:
    | Isolation | Concurrent transactions do not clash | Locks / Timestamps |
    | Durability | Committed data survives crashes | Transaction logs (WAL) |
 
-3. **ACID এর প্রোপার্টি কি?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1450 (ET: N/A)]*
+## 3. ACID এর প্রোপার্টি কি? *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1450 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) `ACID` stands for `Atomicity, Consistency, Isolation, Durability` — the four properties that every database transaction must guarantee.
 
@@ -14380,7 +14677,7 @@ Answer: (Answered in English, as required for IT topics.) `ACID` stands for `Ato
 
    ***Atomicity** — সব হবে, নয়তো কিছুই হবে না। **Consistency** — লেনদেনের আগে ও পরে ডাটাবেস বৈধ অবস্থায় থাকবে। **Isolation** — একসঙ্গে চলা লেনদেনগুলো একে অপরের অসম্পূর্ণ কাজ দেখবে না। **Durability** — কমিট হয়ে গেলে বিদ্যুৎ চলে গেলেও তথ্য থাকবে। (Diagram: GeeksforGeeks, "ACID Properties in DBMS".)*
 
-4. **Explain the concept of ACID properties in a database transaction. Describe how each property—Atomicity, Consistency, Isolation, and Durability—ensures the reliability and integrity of a database system.** *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1425 (ET: E-Zone)]*
+## 4. Explain the concept of ACID properties in a database transaction. Describe how each property—Atomicity, Consistency, Isolation, and Durability—ensures the reliability and integrity of a database system. *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1425 (ET: E-Zone)]*
 
 Answer: A `transaction` is a single logical unit of work made up of one or more SQL statements, which must either complete entirely or have no effect at all. The `ACID` properties are the four guarantees a DBMS gives about every transaction.
 
@@ -14438,7 +14735,7 @@ Answer: A `transaction` is a single logical unit of work made up of one or more 
 
    ***A — Atomicity:** all of the transaction happens or none of it does. **C — Consistency:** the database moves from one valid state to another, with every constraint still satisfied. **I — Isolation:** concurrent transactions do not see each other's half-finished work. **D — Durability:** once committed, the change survives a crash. The classic bank transfer needs all four: debit and credit must happen together, the total must not change, a second transfer must not read the gap between them, and the result must survive a power cut. (Diagram: GeeksforGeeks, "ACID Properties in DBMS".)*
 
-5. **How many process of Transaction complete?** *[BREB Assistant Programmer (AP) 21.02.2025 compact it 1336 (ET: N/A)]*
+## 5. How many process of Transaction complete? *[BREB Assistant Programmer (AP) 21.02.2025 compact it 1336 (ET: N/A)]*
 
 Answer: A transaction passes through `five` states, from the moment it begins to the moment it ends.
 
@@ -14497,7 +14794,7 @@ Answer: A transaction passes through `five` states, from the moment it begins to
    - The distinction between `Partially Committed` and `Committed` is where the whole recovery mechanism lives. Until the log record reaches stable storage, the transaction can still be lost; after it does, the DBMS is obliged to reproduce it even after a crash. That transition is what `write-ahead logging` exists to make safe.
    - Note that a transaction can `only` reach Committed from Partially Committed, and once Committed it can never move again — which is precisely what durability means.
 
-6. **(খ) Transaction কী? Transaction Management এর ACID properties সমূহ বর্ণনা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 415 (ET: N/A)]*
+## 6. (খ) Transaction কী? Transaction Management এর ACID properties সমূহ বর্ণনা করুন। *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 415 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -14556,7 +14853,7 @@ Answer: (Answered in English, as required for IT topics.)
 
    *Transaction হলো একগুচ্ছ কাজের এমন একটি একক, যা ডাটাবেসের দৃষ্টিতে **অবিভাজ্য**। ACID সেই এককের চারটি প্রতিশ্রুতি। (Diagram: GeeksforGeeks, "ACID Properties in DBMS".)*
 
-7. **Case Study type Database-related problem (Solve: ACID)** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 321 (ET: N/A)]*
+## 7. Case Study type Database-related problem (Solve: ACID) *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 321 (ET: N/A)]*
 
 Answer: The case study was not printed, so the standard ACID case study — a bank transfer — is worked through in full, which is what these questions invariably present.
 
@@ -14630,7 +14927,7 @@ Answer: The case study was not printed, so the standard ACID case study — a ba
 
    - The lesson the case study is designed to teach: all four are needed `simultaneously`. Removing any one of them makes the system unusable for money.
 
-8. **(a) What is ACID mean in database system?** *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 492 (ET: N/A)]*
+## 8. (a) What is ACID mean in database system? *[BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023 compact it 492 (ET: N/A)]*
 
 Answer: `ACID` is the set of four properties that a database transaction must satisfy: `Atomicity, Consistency, Isolation and Durability`.
 
@@ -14680,7 +14977,7 @@ Answer: `ACID` is the set of four properties that a database transaction must sa
    - The term was coined by Theo Härder and Andreas Reuter in 1983, building on Jim Gray's earlier work on transactions.
    - The contrast worth knowing: many NoSQL systems adopt `BASE` — Basically Available, Soft state, Eventual consistency — trading strict ACID guarantees for availability and horizontal scale. That trade is acceptable for a social media feed and unacceptable for a bank ledger.
 
-9. **What are the ACID properties of transaction to ensure data reliability and integrity?** *[Milk Vita Assistant Manager (CSE/MIS) 2023 compact it 472 (ET: N/A)]*
+## 9. What are the ACID properties of transaction to ensure data reliability and integrity? *[Milk Vita Assistant Manager (CSE/MIS) 2023 compact it 472 (ET: N/A)]*
 
 Answer: The `ACID` properties are the four guarantees a DBMS gives about every transaction, and together they are what make a database trustworthy for data such as money and medical records.
 
@@ -14738,7 +15035,7 @@ Answer: The `ACID` properties are the four guarantees a DBMS gives about every t
 
    *Atomicity is enforced by the **log and rollback**, consistency by **constraints and triggers**, isolation by **locking or MVCC**, and durability by **write-ahead logging and flushing to disk at commit**. Each letter has a concrete mechanism behind it. (Diagram: GeeksforGeeks, "ACID Properties in DBMS".)*
 
-10. **(গ) ডাটাবেস ট্রানজেকশনের ACID Properties সম্পর্কে লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 626 (ET: N/A)]*
+## 10. (গ) ডাটাবেস ট্রানজেকশনের ACID Properties সম্পর্কে লিখুন। *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 626 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A `transaction` is a single logical unit of work that must complete entirely or have no effect at all. The `ACID` properties are the four guarantees the DBMS makes about it.
 
@@ -14789,7 +15086,7 @@ Answer: (Answered in English, as required for IT topics.) A `transaction` is a s
 
    - All four are required together. Removing any one makes the database unusable for financial data, which is why relational systems retain ACID while many NoSQL systems relax it to `BASE` for scale.
 
-11. **What do you mean by Rollback and Roll forward?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 682 (ET: N/A)]*
+## 11. What do you mean by Rollback and Roll forward? *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 682 (ET: N/A)]*
 
 Answer: `Rollback` and `roll forward` are the two recovery operations a DBMS performs after a failure, using the `transaction log`.
 
@@ -14856,7 +15153,7 @@ Answer: `Rollback` and `roll forward` are the two recovery operations a DBMS per
    ```
    - In short: `roll forward makes committed work permanent, rollback makes uncommitted work disappear`. Together they restore the database to a state that satisfies both atomicity and durability.
 
-12. **Describe ACID properties of DBMS.** *[JGTDSL Assistant Engineer (CSE) 08.10.2021 compact it 860 (ET: N/A)]*
+## 12. Describe ACID properties of DBMS. *[JGTDSL Assistant Engineer (CSE) 08.10.2021 compact it 860 (ET: N/A)]*
 
 Answer: The `ACID` properties are the four guarantees a DBMS makes about every transaction — a transaction being a single logical unit of work that must complete entirely or not at all.
 
@@ -14915,7 +15212,7 @@ Answer: The `ACID` properties are the four guarantees a DBMS makes about every t
 
    *Remember them by the bank-transfer story — it demonstrates all four in one example. (Diagram: GeeksforGeeks, "ACID Properties in DBMS".)*
 
-13. **A transaction consists of a sequence of query and/or update statements. SQL statement must be required to end the transaction. List the SQL statements, required to end the transaction and also write their functions.** *[Sonali & Janata Bank Officer (IT) 2020 compact it 984-985 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
+## 13. A transaction consists of a sequence of query and/or update statements. SQL statement must be required to end the transaction. List the SQL statements, required to end the transaction and also write their functions. *[Sonali & Janata Bank Officer (IT) 2020 compact it 984-985 (ET: DU)]* *[Bangladesh Bank Recruitment Test 2020 (ET: N/A)]*
 
 Answer: The SQL statements that end a transaction are `COMMIT` and `ROLLBACK`. `SAVEPOINT` and `SET TRANSACTION` are used within one.
 
@@ -14984,7 +15281,7 @@ Answer: The SQL statements that end a transaction are `COMMIT` and `ROLLBACK`. `
     - Many client tools run in `autocommit` mode, where every statement is its own transaction. Explicit `BEGIN` turns that off for the duration.
     - After `COMMIT` there is no way back, which is why an important change should be verified with a `SELECT` while the transaction is still open.
 
-14. **Describe Database ACID properties.** *[RAKUB Assistant Database Administrator 2020 compact it 1012 (ET: E-Zone)]*
+## 14. Describe Database ACID properties. *[RAKUB Assistant Database Administrator 2020 compact it 1012 (ET: E-Zone)]*
 
 Answer: A `transaction` is one logical unit of work — a group of SQL statements that must succeed or fail together. `ACID` is the set of four properties the DBMS guarantees for every transaction.
 
@@ -15039,7 +15336,7 @@ Answer: A `transaction` is one logical unit of work — a group of SQL statement
 
    *Without **A** you get half-finished transfers; without **C** you get negative balances; without **I** you get lost updates and dirty reads; without **D** a crash erases committed work. (Diagram: GeeksforGeeks, "ACID Properties in DBMS".)*
 
-15. **Describe the ACID properties in a database. When does a deadlock occur and how do you prevent it, in a database?** *[Combined Bank Senior Officer (IT/ICT) 2019 compact it 1116 (ET: DU)]*
+## 15. Describe the ACID properties in a database. When does a deadlock occur and how do you prevent it, in a database? *[Combined Bank Senior Officer (IT/ICT) 2019 compact it 1116 (ET: DU)]*
 
 Answer: Part 1 — the ACID properties
 
@@ -15093,7 +15390,7 @@ Answer: Part 1 — the ACID properties
 
    *A **deadlock** occurs when transaction T1 holds a lock on A and wants B, while T2 holds B and wants A — a cycle in the **wait-for graph**, and neither can proceed. Handling it: **prevention** (wait-die / wound-wait ordering), **avoidance** (timestamps), or **detection and recovery** — build the wait-for graph, find the cycle, and abort the cheapest victim. (Diagram: GeeksforGeeks, "Deadlock in DBMS".)*
 
-16. **Describe the ACID properties of database.** *[Bangladesh Development Bank Senior Officer (IT) 2017 compact it 1219 (ET: N/A)]*
+## 16. Describe the ACID properties of database. *[Bangladesh Development Bank Senior Officer (IT) 2017 compact it 1219 (ET: N/A)]*
 
 Answer: A `transaction` is one logical unit of work whose statements must all succeed or all fail. `ACID` is the four guarantees a DBMS gives every transaction, proposed by Härder and Reuter in 1983.
 
@@ -15137,7 +15434,7 @@ Answer: A `transaction` is one logical unit of work whose statements must all su
 
     - ACID is what makes a relational database trustworthy for banking, ticketing and accounting. Systems that need extreme scale often relax it to `BASE` — Basically Available, Soft state, Eventual consistency.
 
-17. **Explain ACID properties in the context of database transactions.** *[Senior Officer (IT) 17.10.2015 bitbox it book 221-222]*
+## 17. Explain ACID properties in the context of database transactions. *[Senior Officer (IT) 17.10.2015 bitbox it book 221-222]*
 
 Answer:
     A Transaction is a logical unit of database processing that includes one or more database access operations. To guarantee database integrity and reliability, every DBMS enforces the ACID properties:
@@ -15163,9 +15460,9 @@ Answer:
 
    *ACID is what distinguishes a database from a file. A file system will happily leave you with half a write; a transactional database will not. (Diagram: GeeksforGeeks, "ACID Properties in DBMS".)*
 
-## Relational Data Model & ER Relationships (14)
+# Relational Data Model & ER Relationships (14)
 
-1. **What are the different types of relationships in a relational database? Explain each with examples.** *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
+## 1. What are the different types of relationships in a relational database? Explain each with examples. *[Combined Bank Officer (IT) 09.05.2026 debug it (ET: N/A)]*
 
    Answer: In a relational database a `relationship` is an association between two tables, created with a `foreign key`. There are three kinds, decided by the `cardinality` — the maximum number of times an entity can take part.
 
@@ -15224,7 +15521,7 @@ Answer:
    - A fourth case is the `self-referencing` relationship, where a table points at itself — `Employee(emp_id, manager_id)` with `manager_id` referencing `Employee(emp_id)`.
    - `Participation` is a separate idea from cardinality: **total** participation means every row must take part (drawn as a double line, implemented as `NOT NULL`), **partial** means it may or may not.
 
-2. **Discuss about different types of relations in DBMS.** *[Combined Bank Assistant Programmer 09.02.2024 compact it 297 (ET: BIBM)]*
+## 2. Discuss about different types of relations in DBMS. *[Combined Bank Assistant Programmer 09.02.2024 compact it 297 (ET: BIBM)]*
 
    Answer: The word "relation" has two different meanings in DBMS, and the question can be read either way, so both are covered.
 
@@ -15262,7 +15559,7 @@ Answer:
    - Keep the two meanings apart. **Degree of a relation** = number of columns. **Degree of a relationship** = number of entity sets taking part (unary, binary, ternary). Examiners deliberately mix these up.
    - A `NULL` is a value that is not known or not available, as `PHONE` shows for ROLL_NO 4.
 
-3. **What is the degree of relation in dbms?** *[BCC Assistant Programmer 11.11.2023 compact it 547 (ET: N/A)]*
+## 3. What is the degree of relation in dbms? *[BCC Assistant Programmer 11.11.2023 compact it 547 (ET: N/A)]*
 
    Answer: The `degree of a relation` is the **number of attributes (columns)** in that relation.
 
@@ -15299,7 +15596,7 @@ Answer:
    - Read the question wording carefully. "Degree of **relation**" → count the columns. "Degree of **relationship**" → count the entity sets joined by the diamond.
    - A relation of degree 1 is called `unary`, degree 2 `binary`, degree 3 `ternary` — the same words, which is exactly why the two ideas get mixed up.
 
-4. **(খ) One-to-one এবং One-to-many রিলেশন উদাহরণসহ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 614 (ET: N/A)]*
+## 4. (খ) One-to-one এবং One-to-many রিলেশন উদাহরণসহ ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 614 (ET: N/A)]*
 
    Answer: এই দুটি হলো টেবিলের মধ্যকার `cardinality` — অর্থাৎ একটি সারি অন্য টেবিলের কতগুলো সারির সাথে যুক্ত হতে পারে।
 
@@ -15362,7 +15659,7 @@ Answer:
    Points to note
    - তৃতীয় ধরন `Many-to-Many (M:N)` — যেমন ছাত্র ও কোর্স। এটি foreign key দিয়ে করা যায় না; তৃতীয় একটি junction table লাগে।
 
-5. **(b) Give example of week and strong entity sets.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 694 (ET: N/A)]*
+## 5. (b) Give example of week and strong entity sets. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 694 (ET: N/A)]*
 
    Answer:
    - A `strong entity set` has its own **key attribute** that uniquely identifies each member, and exists independently.
@@ -15416,7 +15713,7 @@ Answer:
    - The quick test: **ask whether the entity has a key of its own.** If it needs another entity's key to be identified, it is weak.
    - When mapped to tables, a weak entity's primary key is always `(owner's key, partial key)` composite, and the foreign key usually carries `ON DELETE CASCADE`.
 
-6. **Weak Entity and strong entity difference with relation.** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 compact it 660 (ET: N/A)]*
+## 6. Weak Entity and strong entity difference with relation. *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 compact it 660 (ET: N/A)]*
 
    Answer: The difference is whether the entity can be **identified by its own attributes**.
 
@@ -15469,7 +15766,7 @@ Answer:
    - `ON DELETE CASCADE` fits a weak entity naturally: if the employee record goes, the dependents have no meaning and should go too.
    - Other common weak entities: a `Payment` of a `Loan` (identified by loan_no + payment_no), a `Room` in a `Hotel`, an order line inside an order.
 
-7. **(c) What is a weak entity set? How the primary key is generated for weak entity set?** *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 compact it 896 (ET: N/A)]*
+## 7. (c) What is a weak entity set? How the primary key is generated for weak entity set? *[BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021 compact it 896 (ET: N/A)]*
 
    Answer: A `weak entity set` is a set of entities that **have no primary key of their own**. Each member is identified only by combining the owner (strong) entity's primary key with the weak entity's `partial key`.
 
@@ -15525,7 +15822,7 @@ Answer:
    - The mapping rule stated formally: *a weak entity becomes a table whose key combines the owner's key with its partial key, and the identifying relationship merges into that table* — no separate table is needed for the relationship.
    - `ON DELETE CASCADE` fits naturally: once the loan is gone, its payments have no meaning.
 
-8. **What is a weak entity for data modeling using the entity relationship model find out any weak entity and its identify relationship for the school database? Which of the following table? Student(student_id, student_name, admission_year) Teacher(teacher_id, teacher_name, teacher_joindate) Course(course_id, subject_name, credit)** *[BCC Assistant Programmer 12.02.2021 compact it 814 (ET: BUET)]*
+## 8. What is a weak entity for data modeling using the entity relationship model find out any weak entity and its identify relationship for the school database? Which of the following table? Student(student_id, student_name, admission_year) Teacher(teacher_id, teacher_name, teacher_joindate) Course(course_id, subject_name, credit) *[BCC Assistant Programmer 12.02.2021 compact it 814 (ET: BUET)]*
 
    Answer: A `weak entity` is an entity that **cannot be identified by its own attributes**. It depends on an identifying strong entity, and is identified by that owner's primary key combined with its own `partial key` (also called a discriminator).
 
@@ -15588,7 +15885,7 @@ Answer:
    Points to note
    - A weak entity always has **total participation** and an **identifying relationship**, and `ON DELETE CASCADE` suits it naturally — the child has no meaning once the owner is gone.
 
-9. **(a) What is referential integrity? How do you impose in your database design?** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 795 (ET: N/A)]*
+## 9. (a) What is referential integrity? How do you impose in your database design? *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 795 (ET: N/A)]*
 
    Answer: `Referential integrity` is the rule that a `foreign key` value must either be `NULL` or **match an existing primary key value** in the referenced table. It stops a row from pointing at a parent that does not exist — an `orphan` row.
 
@@ -15648,273 +15945,273 @@ Answer:
    - `CASCADE` is powerful but dangerous — deleting one department can silently remove hundreds of employee rows. Many organisations prefer `RESTRICT` plus a deliberate two-step delete, or a `soft delete` using an `is_active` flag.
    - Referential integrity is one of the three integrity rules of the relational model, alongside `entity integrity` (primary key unique and not NULL) and `domain integrity` (values come from the declared domain).
 
-10. **(a) Write down Integrity rules in database.** *[National University Assistant Programmer 2020 compact it 976 (ET: DU)]*
+## 10. (a) Write down Integrity rules in database. *[National University Assistant Programmer 2020 compact it 976 (ET: DU)]*
 
-    Answer: `Integrity rules` (integrity constraints) are the rules a database enforces so that the data stays **correct, consistent and meaningful** at all times. The relational model defines three main ones.
+Answer: `Integrity rules` (integrity constraints) are the rules a database enforces so that the data stays **correct, consistent and meaningful** at all times. The relational model defines three main ones.
 
-    **1 — Domain integrity**
-    Every value of an attribute must be **atomic** and must come from that attribute's declared `domain` — its data type and allowed range.
-    ```sql
-    age INT CHECK (age BETWEEN 18 AND 65)       -- cannot be 200 or -5
-    gender CHAR(1) CHECK (gender IN ('M','F'))
-    ```
+**1 — Domain integrity**
+Every value of an attribute must be **atomic** and must come from that attribute's declared `domain` — its data type and allowed range.
+```sql
+age INT CHECK (age BETWEEN 18 AND 65)       -- cannot be 200 or -5
+gender CHAR(1) CHECK (gender IN ('M','F'))
+```
 
-    **2 — Entity integrity (key integrity)**
-    Every relation must have at least one set of attributes that identifies a tuple uniquely. The **primary key must be unique and can never be `NULL`**, because a row with no identifier could not be referred to at all.
-    ```sql
-    emp_id INT PRIMARY KEY        -- automatically UNIQUE + NOT NULL
-    ```
+**2 — Entity integrity (key integrity)**
+Every relation must have at least one set of attributes that identifies a tuple uniquely. The **primary key must be unique and can never be `NULL`**, because a row with no identifier could not be referred to at all.
+```sql
+emp_id INT PRIMARY KEY        -- automatically UNIQUE + NOT NULL
+```
 
-    **3 — Referential integrity**
-    An attribute in the **referencing** relation may only take values that already exist in the **referenced** relation. A foreign key must either be `NULL` or match an existing primary key value.
-    - Violations show up as an `insertion anomaly` in the referencing relation, and as `deletion` or `update anomalies` in the referenced relation.
-    ```sql
-    FOREIGN KEY (dept_id) REFERENCES Department(dept_id)
-        ON DELETE SET NULL
-    ```
+**3 — Referential integrity**
+An attribute in the **referencing** relation may only take values that already exist in the **referenced** relation. A foreign key must either be `NULL` or match an existing primary key value.
+- Violations show up as an `insertion anomaly` in the referencing relation, and as `deletion` or `update anomalies` in the referenced relation.
+```sql
+FOREIGN KEY (dept_id) REFERENCES Department(dept_id)
+    ON DELETE SET NULL
+```
 
-    **Two more that are usually added**
-    - `Null integrity` — a `NOT NULL` column must always hold a value.
-    - `User-defined (business) integrity` — rules specific to the organisation, such as "salary cannot exceed 500000" or "an account balance cannot go below zero", enforced by `CHECK` constraints or triggers.
+**Two more that are usually added**
+- `Null integrity` — a `NOT NULL` column must always hold a value.
+- `User-defined (business) integrity` — rules specific to the organisation, such as "salary cannot exceed 500000" or "an account balance cannot go below zero", enforced by `CHECK` constraints or triggers.
 
-    All of them in one table
-    ```sql
-    CREATE TABLE Employee (
-        emp_id  INT PRIMARY KEY,                          -- entity integrity
-        name    VARCHAR(50) NOT NULL,                     -- null integrity
-        age     INT CHECK (age BETWEEN 18 AND 65),        -- domain integrity
-        salary  DECIMAL(10,2) CHECK (salary > 0),         -- business rule
-        dept_id INT,
-        FOREIGN KEY (dept_id) REFERENCES Department(dept_id)  -- referential
-    );
-    ```
-    ```
-       INSERT INTO Employee VALUES (NULL,'Karim',30,45000,10);
-           -> rejected: entity integrity (primary key cannot be NULL)
+All of them in one table
+```sql
+CREATE TABLE Employee (
+    emp_id  INT PRIMARY KEY,                          -- entity integrity
+    name    VARCHAR(50) NOT NULL,                     -- null integrity
+    age     INT CHECK (age BETWEEN 18 AND 65),        -- domain integrity
+    salary  DECIMAL(10,2) CHECK (salary > 0),         -- business rule
+    dept_id INT,
+    FOREIGN KEY (dept_id) REFERENCES Department(dept_id)  -- referential
+);
+```
+```
+   INSERT INTO Employee VALUES (NULL,'Karim',30,45000,10);
+       -> rejected: entity integrity (primary key cannot be NULL)
 
-       INSERT INTO Employee VALUES (101,'Karim',200,45000,10);
-           -> rejected: domain integrity (age out of range)
+   INSERT INTO Employee VALUES (101,'Karim',200,45000,10);
+       -> rejected: domain integrity (age out of range)
 
-       INSERT INTO Employee VALUES (102,'Rahim',30,45000,99);
-           -> rejected: referential integrity (no department 99)
-    ```
+   INSERT INTO Employee VALUES (102,'Rahim',30,45000,99);
+       -> rejected: referential integrity (no department 99)
+```
 
-    Points to note
-    - Integrity rules live **inside the database**, so they apply to every application, script and manual query. An application-level check can be bypassed by connecting with a SQL client; a constraint cannot.
+Points to note
+- Integrity rules live **inside the database**, so they apply to every application, script and manual query. An application-level check can be bypassed by connecting with a SQL client; a constraint cannot.
 
-11. **What is constraints? Why use constraint? Difference between table level Cosntraint and column level Cosntraint.** *[RAKUB Assistant Database Administrator 2020 compact it 1015 (ET: E-Zone)]*
+## 11. What is constraints? Why use constraint? Difference between table level Cosntraint and column level Cosntraint. *[RAKUB Assistant Database Administrator 2020 compact it 1015 (ET: E-Zone)]*
 
-    Answer: **What is a constraint?**
+Answer: **What is a constraint?**
 
-    A `constraint` is a rule applied to a column or a table that the DBMS enforces on every insert and update. Any row breaking the rule is rejected.
+A `constraint` is a rule applied to a column or a table that the DBMS enforces on every insert and update. Any row breaking the rule is rejected.
 
-    The six standard SQL constraints
+The six standard SQL constraints
 
-    | Constraint | What it enforces | Example |
-    |---|---|---|
-    | `NOT NULL` | The column cannot be empty | every employee must have a name |
-    | `UNIQUE` | No two rows share a value | each employee's email |
-    | `PRIMARY KEY` | Uniquely identifies the row; `UNIQUE` + `NOT NULL` | `employee_id` |
-    | `FOREIGN KEY` | The value must exist in another table | `employee.department_id` → `department.department_id` |
-    | `CHECK` | The value must satisfy a condition | `age >= 18` |
-    | `DEFAULT` | Supplies a value when none is given | `department` defaults to 'HR' |
+| Constraint | What it enforces | Example |
+|---|---|---|
+| `NOT NULL` | The column cannot be empty | every employee must have a name |
+| `UNIQUE` | No two rows share a value | each employee's email |
+| `PRIMARY KEY` | Uniquely identifies the row; `UNIQUE` + `NOT NULL` | `employee_id` |
+| `FOREIGN KEY` | The value must exist in another table | `employee.department_id` → `department.department_id` |
+| `CHECK` | The value must satisfy a condition | `age >= 18` |
+| `DEFAULT` | Supplies a value when none is given | `department` defaults to 'HR' |
 
-    **Why constraints are used**
-    - **Data integrity** — impossible data (a negative salary, an order for a non-existent customer) can never be stored.
-    - **Enforced for everyone** — the rule lives in the database, so it applies to every application, script and manual query. An application-level check can be bypassed by connecting with a SQL client; a constraint cannot.
-    - **Self-documenting** — reading the schema tells you the business rules.
-    - **Consistency** — related tables stay in step.
-    - **Error caught early**, at insert time, rather than being discovered months later in a report.
+**Why constraints are used**
+- **Data integrity** — impossible data (a negative salary, an order for a non-existent customer) can never be stored.
+- **Enforced for everyone** — the rule lives in the database, so it applies to every application, script and manual query. An application-level check can be bypassed by connecting with a SQL client; a constraint cannot.
+- **Self-documenting** — reading the schema tells you the business rules.
+- **Consistency** — related tables stay in step.
+- **Error caught early**, at insert time, rather than being discovered months later in a report.
 
-    **Column-level vs table-level constraints**
+**Column-level vs table-level constraints**
 
-    | Point | Column-level | Table-level |
-    |---|---|---|
-    | Where written | Right after the column definition | After all columns, as a separate line |
-    | Columns covered | **One** column only | **One or more** columns |
-    | Composite keys | Cannot express them | **Required** for them |
-    | Naming | Usually auto-named by the DBMS | Can be given a clear name with `CONSTRAINT` |
+| Point | Column-level | Table-level |
+|---|---|---|
+| Where written | Right after the column definition | After all columns, as a separate line |
+| Columns covered | **One** column only | **One or more** columns |
+| Composite keys | Cannot express them | **Required** for them |
+| Naming | Usually auto-named by the DBMS | Can be given a clear name with `CONSTRAINT` |
 
-    ```sql
-    -- COLUMN-LEVEL : written with the column
-    CREATE TABLE Employee (
-        emp_id  INT PRIMARY KEY,
-        email   VARCHAR(80) UNIQUE,
-        age     INT CHECK (age >= 18),
-        dept_id INT REFERENCES Department(dept_id)
-    );
+```sql
+-- COLUMN-LEVEL : written with the column
+CREATE TABLE Employee (
+    emp_id  INT PRIMARY KEY,
+    email   VARCHAR(80) UNIQUE,
+    age     INT CHECK (age >= 18),
+    dept_id INT REFERENCES Department(dept_id)
+);
 
-    -- TABLE-LEVEL : written separately, and NAMED
-    CREATE TABLE Enrollment (
-        student_id INT,
-        course_id  VARCHAR(10),
-        marks      INT,
-        CONSTRAINT pk_enrollment PRIMARY KEY (student_id, course_id),
-        CONSTRAINT fk_enr_student FOREIGN KEY (student_id)
-                   REFERENCES Student(student_id),
-        CONSTRAINT chk_marks CHECK (marks BETWEEN 0 AND 100)
-    );
-    ```
+-- TABLE-LEVEL : written separately, and NAMED
+CREATE TABLE Enrollment (
+    student_id INT,
+    course_id  VARCHAR(10),
+    marks      INT,
+    CONSTRAINT pk_enrollment PRIMARY KEY (student_id, course_id),
+    CONSTRAINT fk_enr_student FOREIGN KEY (student_id)
+               REFERENCES Student(student_id),
+    CONSTRAINT chk_marks CHECK (marks BETWEEN 0 AND 100)
+);
+```
 
-    Points to note
-    - A **composite** key spanning two columns **must** be written table-level — there is no way to express it beside a single column.
-    - `NOT NULL` is the one constraint that can only be written column-level.
-    - Naming constraints (`CONSTRAINT fk_enr_student ...`) makes error messages readable and lets you drop one later by name.
+Points to note
+- A **composite** key spanning two columns **must** be written table-level — there is no way to express it beside a single column.
+- `NOT NULL` is the one constraint that can only be written column-level.
+- Naming constraints (`CONSTRAINT fk_enr_student ...`) makes error messages readable and lets you drop one later by name.
 
-12. **(ক) Relationship degree কাকে বলে? উহা কত প্রকার ও কি কি? সংক্ষেপে লিখুন।** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1068 (ET: N/A)]*
+## 12. (ক) Relationship degree কাকে বলে? উহা কত প্রকার ও কি কি? সংক্ষেপে লিখুন। *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1068 (ET: N/A)]*
 
-    Answer: `Relationship degree` (সম্পর্কের মাত্রা) হলো একটি relationship-এ **কতগুলো entity set অংশগ্রহণ করছে** তার সংখ্যা।
+Answer: `Relationship degree` (সম্পর্কের মাত্রা) হলো একটি relationship-এ **কতগুলো entity set অংশগ্রহণ করছে** তার সংখ্যা।
 
-    প্রকারভেদ — মোট চার প্রকার
+প্রকারভেদ — মোট চার প্রকার
 
-    **১। Unary (Degree 1) — recursive relationship**
-    একটিমাত্র entity set অংশ নেয়; অর্থাৎ entity টি নিজের সাথেই সম্পর্কিত।
-    ```
-       +----------+
-       | EMPLOYEE |------+
-       +----------+      |
-            |            | manages
-            +------------+
+**১। Unary (Degree 1) — recursive relationship**
+একটিমাত্র entity set অংশ নেয়; অর্থাৎ entity টি নিজের সাথেই সম্পর্কিত।
+```
+   +----------+
+   | EMPLOYEE |------+
+   +----------+      |
+        |            | manages
+        +------------+
 
-       একজন কর্মচারী আরেকজন কর্মচারীকে তত্ত্বাবধান করেন।
-       বাস্তবায়ন : Employee(emp_id PK, name, manager_id FK -> Employee)
-    ```
-    অন্য উদাহরণ: একজন ব্যক্তি আরেকজন ব্যক্তিকে বিয়ে করেন।
+   একজন কর্মচারী আরেকজন কর্মচারীকে তত্ত্বাবধান করেন।
+   বাস্তবায়ন : Employee(emp_id PK, name, manager_id FK -> Employee)
+```
+অন্য উদাহরণ: একজন ব্যক্তি আরেকজন ব্যক্তিকে বিয়ে করেন।
 
-    **২। Binary (Degree 2) — সবচেয়ে সাধারণ**
-    দুটি entity set অংশ নেয়।
-    ```
-       +-----------+       /        \       +----------+
-       |  STUDENT  |------<  ENROLS   >-----|  COURSE  |
-       +-----------+       \        /       +----------+
-    ```
+**২। Binary (Degree 2) — সবচেয়ে সাধারণ**
+দুটি entity set অংশ নেয়।
+```
+   +-----------+       /        \       +----------+
+   |  STUDENT  |------<  ENROLS   >-----|  COURSE  |
+   +-----------+       \        /       +----------+
+```
 
-    **৩। Ternary (Degree 3)**
-    তিনটি entity set একসাথে অংশ নেয়।
-    ```
-       +----------+      /         \      +-----------+
-       |  DOCTOR  |-----<  PRESCRIBES >---|  PATIENT  |
-       +----------+     \         /       +-----------+
-                            |
-                        +---------+
-                        | MEDICINE|
-                        +---------+
+**৩। Ternary (Degree 3)**
+তিনটি entity set একসাথে অংশ নেয়।
+```
+   +----------+      /         \      +-----------+
+   |  DOCTOR  |-----<  PRESCRIBES >---|  PATIENT  |
+   +----------+     \         /       +-----------+
+                        |
+                    +---------+
+                    | MEDICINE|
+                    +---------+
 
-       কোন ডাক্তার, কোন রোগীকে, কোন ওষুধ দিয়েছেন — তিনটি একসাথে না থাকলে
-       তথ্যটি অসম্পূর্ণ।
-    ```
+   কোন ডাক্তার, কোন রোগীকে, কোন ওষুধ দিয়েছেন — তিনটি একসাথে না থাকলে
+   তথ্যটি অসম্পূর্ণ।
+```
 
-    **৪। N-ary (Degree n)**
-    `n` সংখ্যক entity set অংশ নেয়। বাস্তবে খুব কমই দেখা যায়।
+**৪। N-ary (Degree n)**
+`n` সংখ্যক entity set অংশ নেয়। বাস্তবে খুব কমই দেখা যায়।
 
-    একটি সতর্কতা — দুটি আলাদা "degree"
+একটি সতর্কতা — দুটি আলাদা "degree"
 
-    | শব্দ | অর্থ | কী গোনা হয় |
-    |---|---|---|
-    | Degree of a **relation** | attribute সংখ্যা | Column |
-    | Degree of a **relationship** | অংশগ্রহণকারী entity set সংখ্যা | Entity |
+| শব্দ | অর্থ | কী গোনা হয় |
+|---|---|---|
+| Degree of a **relation** | attribute সংখ্যা | Column |
+| Degree of a **relationship** | অংশগ্রহণকারী entity set সংখ্যা | Entity |
 
-    Points to note
-    - `Degree` আর `Cardinality` এক নয়। **Degree** বলে কতগুলো entity যুক্ত; **cardinality** বলে প্রতিটি entity সর্বোচ্চ কতবার অংশ নিতে পারে (1:1, 1:N, M:N)।
-    - পরীক্ষায় প্রশ্নের শব্দ ভালো করে পড়ুন — "relation" না "relationship", সেটিই উত্তর বদলে দেয়।
+Points to note
+- `Degree` আর `Cardinality` এক নয়। **Degree** বলে কতগুলো entity যুক্ত; **cardinality** বলে প্রতিটি entity সর্বোচ্চ কতবার অংশ নিতে পারে (1:1, 1:N, M:N)।
+- পরীক্ষায় প্রশ্নের শব্দ ভালো করে পড়ুন — "relation" না "relationship", সেটিই উত্তর বদলে দেয়।
 
-13. **(খ) Relational Database Model কী? অন্যান্য মডেলের তুলনায় এর সুবিধা ও অসুবিধা গুলো লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1094-1095 (ET: N/A)]*
+## 13. (খ) Relational Database Model কী? অন্যান্য মডেলের তুলনায় এর সুবিধা ও অসুবিধা গুলো লিখুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1094-1095 (ET: N/A)]*
 
-    Answer: `Relational Database Model` হলো E. F. Codd (১৯৭০) প্রবর্তিত সেই মডেল যেখানে data **table (relation)** আকারে সাজানো থাকে — সারি (row) ও কলাম (column) দিয়ে। টেবিলগুলোর মধ্যে সম্পর্ক প্রকাশ পায় **অভিন্ন key-এর মান** দিয়ে, কোনো physical pointer দিয়ে নয়।
+Answer: `Relational Database Model` হলো E. F. Codd (১৯৭০) প্রবর্তিত সেই মডেল যেখানে data **table (relation)** আকারে সাজানো থাকে — সারি (row) ও কলাম (column) দিয়ে। টেবিলগুলোর মধ্যে সম্পর্ক প্রকাশ পায় **অভিন্ন key-এর মান** দিয়ে, কোনো physical pointer দিয়ে নয়।
 
-    ![Relational model illustration showing a STUDENT relation laid out as a table with the attributes ROLL_NO, NAME, ADDRESS, PHONE and AGE as columns and student records as rows](images/relational-model.webp)
+![Relational model illustration showing a STUDENT relation laid out as a table with the attributes ROLL_NO, NAME, ADDRESS, PHONE and AGE as columns and student records as rows](images/relational-model.webp)
 
-    *Relational model-এ data মানেই সারি ও কলামের টেবিল। (Diagram: GeeksforGeeks, "Relational Model in DBMS".)*
+*Relational model-এ data মানেই সারি ও কলামের টেবিল। (Diagram: GeeksforGeeks, "Relational Model in DBMS".)*
 
-    মূল পরিভাষা
-    - `Relation` — একটি টেবিল। `Tuple` — একটি সারি। `Attribute` — একটি কলাম।
-    - `Degree` — attribute সংখ্যা। `Cardinality` — tuple সংখ্যা।
-    - `Domain` — একটি attribute যে মানগুলো নিতে পারে তার সেট।
-    - `NULL` — যে মান জানা নেই বা পাওয়া যায়নি।
+মূল পরিভাষা
+- `Relation` — একটি টেবিল। `Tuple` — একটি সারি। `Attribute` — একটি কলাম।
+- `Degree` — attribute সংখ্যা। `Cardinality` — tuple সংখ্যা।
+- `Domain` — একটি attribute যে মানগুলো নিতে পারে তার সেট।
+- `NULL` — যে মান জানা নেই বা পাওয়া যায়নি।
 
-    সুবিধাসমূহ
-    - **সরলতা** — টেবিল সবাই বোঝে; গঠন শেখা সহজ।
-    - **Data independence** — storage বদলালেও application বদলাতে হয় না।
-    - **শক্তিশালী query ভাষা** — `SQL` দিয়ে এক লাইনে জটিল প্রশ্নের উত্তর মেলে; hierarchical/network মডেলে প্রতিটি নতুন প্রশ্নের জন্য নতুন program লিখতে হতো।
-    - **Integrity constraint** — entity, referential ও domain integrity ডাটাবেজ নিজেই প্রয়োগ করে।
-    - **নমনীয়তা** — নতুন table বা column যোগ করা সহজ, পুরোনো কিছু ভাঙে না।
-    - **Redundancy কম** — normalization দিয়ে পুনরাবৃত্তি কমানো যায়।
-    - **ACID transaction** — নির্ভরযোগ্যতা নিশ্চিত হয়।
+সুবিধাসমূহ
+- **সরলতা** — টেবিল সবাই বোঝে; গঠন শেখা সহজ।
+- **Data independence** — storage বদলালেও application বদলাতে হয় না।
+- **শক্তিশালী query ভাষা** — `SQL` দিয়ে এক লাইনে জটিল প্রশ্নের উত্তর মেলে; hierarchical/network মডেলে প্রতিটি নতুন প্রশ্নের জন্য নতুন program লিখতে হতো।
+- **Integrity constraint** — entity, referential ও domain integrity ডাটাবেজ নিজেই প্রয়োগ করে।
+- **নমনীয়তা** — নতুন table বা column যোগ করা সহজ, পুরোনো কিছু ভাঙে না।
+- **Redundancy কম** — normalization দিয়ে পুনরাবৃত্তি কমানো যায়।
+- **ACID transaction** — নির্ভরযোগ্যতা নিশ্চিত হয়।
 
-    অন্যান্য মডেলের তুলনায়
+অন্যান্য মডেলের তুলনায়
 
-    | Point | Hierarchical | Network | **Relational** |
-    |---|---|---|---|
-    | গঠন | গাছ (tree) | graph | **table** |
-    | এক child-এর parent | একটি | একাধিক | key দিয়ে যেকোনো সম্পর্ক |
-    | Query | program লিখতে হয় | program লিখতে হয় | **SQL** |
-    | নমনীয়তা | কম | মাঝারি | **বেশি** |
-    | শেখা | কঠিন | কঠিন | **সহজ** |
+| Point | Hierarchical | Network | **Relational** |
+|---|---|---|---|
+| গঠন | গাছ (tree) | graph | **table** |
+| এক child-এর parent | একটি | একাধিক | key দিয়ে যেকোনো সম্পর্ক |
+| Query | program লিখতে হয় | program লিখতে হয় | **SQL** |
+| নমনীয়তা | কম | মাঝারি | **বেশি** |
+| শেখা | কঠিন | কঠিন | **সহজ** |
 
-    অসুবিধাসমূহ
-    - **Performance** — খুব বড় data ও জটিল join-এ ধীর হতে পারে; hierarchical মডেল নির্দিষ্ট কাজে দ্রুততর ছিল।
-    - **Hardware খরচ** — বেশি memory ও processing শক্তি লাগে।
-    - **Horizontal scaling কঠিন** — অনেক server-এ ছড়িয়ে দেওয়া সহজ নয়, যা `NoSQL`-এর জন্ম দিয়েছে।
-    - **অসংগঠিত data-র জন্য অনুপযুক্ত** — ছবি, ভিডিও, নমনীয় document-এর জন্য ভালো নয়।
-    - **জটিল ডিজাইন** — বড় সিস্টেমে অনেক টেবিল ও join সামলাতে হয়।
+অসুবিধাসমূহ
+- **Performance** — খুব বড় data ও জটিল join-এ ধীর হতে পারে; hierarchical মডেল নির্দিষ্ট কাজে দ্রুততর ছিল।
+- **Hardware খরচ** — বেশি memory ও processing শক্তি লাগে।
+- **Horizontal scaling কঠিন** — অনেক server-এ ছড়িয়ে দেওয়া সহজ নয়, যা `NoSQL`-এর জন্ম দিয়েছে।
+- **অসংগঠিত data-র জন্য অনুপযুক্ত** — ছবি, ভিডিও, নমনীয় document-এর জন্য ভালো নয়।
+- **জটিল ডিজাইন** — বড় সিস্টেমে অনেক টেবিল ও join সামলাতে হয়।
 
-    Points to note
-    - এসব সীমাবদ্ধতার কারণেই `NoSQL` (MongoDB, Cassandra, Redis) এসেছে — বিপুল, অসংগঠিত ও দ্রুত বর্ধনশীল data-র জন্য। তবু আজও অধিকাংশ ব্যবসায়িক ও ব্যাংকিং সিস্টেম relational model-ই ব্যবহার করে, কারণ ACID নিশ্চয়তা সেখানে অপরিহার্য।
+Points to note
+- এসব সীমাবদ্ধতার কারণেই `NoSQL` (MongoDB, Cassandra, Redis) এসেছে — বিপুল, অসংগঠিত ও দ্রুত বর্ধনশীল data-র জন্য। তবু আজও অধিকাংশ ব্যবসায়িক ও ব্যাংকিং সিস্টেম relational model-ই ব্যবহার করে, কারণ ACID নিশ্চয়তা সেখানে অপরিহার্য।
 
-14. **What is cardinality and modality?** *[Bangladesh Bank Assistant Programmer 2016 compact it 1265-1266 (ET: N/A)]*
+## 14. What is cardinality and modality? *[Bangladesh Bank Assistant Programmer 2016 compact it 1265-1266 (ET: N/A)]*
 
-    Answer: Both describe how two entities connect, but they answer different questions: **cardinality asks "how many?"**, **modality asks "is it compulsory?"**
+Answer: Both describe how two entities connect, but they answer different questions: **cardinality asks "how many?"**, **modality asks "is it compulsory?"**
 
-    **Cardinality**
+**Cardinality**
 
-    `Cardinality` is the **maximum** number of times an entity can take part in a relationship.
+`Cardinality` is the **maximum** number of times an entity can take part in a relationship.
 
-    | Type | Meaning | Example |
-    |---|---|---|
-    | One-to-one (1:1) | Each entity takes part at most once on both sides | one person holds one passport |
-    | One-to-many (1:M) | One entity on the left relates to many on the right | one department has many doctors |
-    | Many-to-one (M:1) | Many relate to one | many surgeries performed by one surgeon |
-    | Many-to-many (M:N) | Both sides can take part many times | employees work on many projects |
+| Type | Meaning | Example |
+|---|---|---|
+| One-to-one (1:1) | Each entity takes part at most once on both sides | one person holds one passport |
+| One-to-many (1:M) | One entity on the left relates to many on the right | one department has many doctors |
+| Many-to-one (M:1) | Many relate to one | many surgeries performed by one surgeon |
+| Many-to-many (M:N) | Both sides can take part many times | employees work on many projects |
 
-    *(Note: in the relational model the same word also means the **number of tuples (rows)** in a relation. Read the question wording to see which is meant.)*
+*(Note: in the relational model the same word also means the **number of tuples (rows)** in a relation. Read the question wording to see which is meant.)*
 
-    **Modality** (also called `participation` or `optionality`)
+**Modality** (also called `participation` or `optionality`)
 
-    `Modality` is the **minimum** number of times an entity must take part — in practice, whether participation is compulsory or optional.
+`Modality` is the **minimum** number of times an entity must take part — in practice, whether participation is compulsory or optional.
 
-    | Modality | Also called | Meaning | Shown as | Implemented as |
-    |---|---|---|---|---|
-    | 1 | **Total** participation | Every entity **must** take part | double line | `NOT NULL` foreign key |
-    | 0 | **Partial** participation | An entity **may or may not** take part | single line | nullable foreign key |
+| Modality | Also called | Meaning | Shown as | Implemented as |
+|---|---|---|---|---|
+| 1 | **Total** participation | Every entity **must** take part | double line | `NOT NULL` foreign key |
+| 0 | **Partial** participation | An entity **may or may not** take part | single line | nullable foreign key |
 
-    The two together
-    ```
-       EMPLOYEE  ------  works in  ------  DEPARTMENT
+The two together
+```
+   EMPLOYEE  ------  works in  ------  DEPARTMENT
 
-       modality 1 on the employee side  -> every employee MUST have
-                                           a department  -> dept_id NOT NULL
-       modality 0 on the department side-> a department MAY have
-                                           no employee yet
-       cardinality                      -> 1 department : N employees
-    ```
-    ```
-       Crow's-foot notation combines both in one symbol:
+   modality 1 on the employee side  -> every employee MUST have
+                                       a department  -> dept_id NOT NULL
+   modality 0 on the department side-> a department MAY have
+                                       no employee yet
+   cardinality                      -> 1 department : N employees
+```
+```
+   Crow's-foot notation combines both in one symbol:
 
-          ||   exactly one        (modality 1, cardinality 1)
-          o|   zero or one        (modality 0, cardinality 1)
-          }|   one or many        (modality 1, cardinality many)
-          o{   zero or many       (modality 0, cardinality many)
+      ||   exactly one        (modality 1, cardinality 1)
+      o|   zero or one        (modality 0, cardinality 1)
+      }|   one or many        (modality 1, cardinality many)
+      o{   zero or many       (modality 0, cardinality many)
 
-       The INNER symbol shows cardinality, the OUTER symbol shows modality.
-    ```
+   The INNER symbol shows cardinality, the OUTER symbol shows modality.
+```
 
-    Points to note
-    - A simple way to remember: **cardinality is the maximum, modality is the minimum.**
-    - Modality decides whether the foreign key column is `NOT NULL`. That single decision is where modality actually shows up in the finished database.
+Points to note
+- A simple way to remember: **cardinality is the maximum, modality is the minimum.**
+- Modality decides whether the foreign key column is `NOT NULL`. That single decision is where modality actually shows up in the finished database.
 
-## Indexing & Query Optimization (B-Tree, B+ Tree) (10)
+# Indexing & Query Optimization (B-Tree, B+ Tree) (10)
 
-1. **How indexing improve query performance?** *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 compact it 1431 (ET: BUET)]*
+## 1. How indexing improve query performance? *[Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025 compact it 1431 (ET: BUET)]*
 
    Answer: An `index` is a data structure that speeds up data retrieval by **reducing the number of disk accesses** needed to find a record. Without one the database must scan the whole table.
 
@@ -15958,7 +16255,7 @@ Answer:
 
    *Without an index the engine performs a **full table scan** — every row read from disk. With a B+ tree index the keys are sorted and the tree is shallow and wide, so even a million-row table is reached in three or four node reads. The cost is extra storage and slower **writes**, because every insert, update and delete must maintain the index too. (Diagram: GeeksforGeeks, "Introduction of B-Tree".)*
 
-2. **Briefly describe primary key, foreign key and indexing in relational database and their relationship. Do you think database indexing always makes applications faster? Explain your answer.**
+## 2. Briefly describe primary key, foreign key and indexing in relational database and their relationship. Do you think database indexing always makes applications faster? Explain your answer.
 
    Answer: These three work together but do different jobs: keys are about **correctness**, indexing is about **speed**.
 
@@ -15999,7 +16296,7 @@ Answer:
    Points to note
    - Rule of thumb: **index every foreign key unless you have a measured reason not to.** It is one of the most common and most costly omissions in database design.
 
-3. **অথবা, (ক) Indexing এবং Hashing এর পদ্ধতিগুলো বর্ণনা করুন** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 612 (ET: N/A)]*
+## 3. অথবা, (ক) Indexing এবং Hashing এর পদ্ধতিগুলো বর্ণনা করুন *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 612 (ET: N/A)]*
 
    Answer: দুটিই দ্রুত data খুঁজে বের করার পদ্ধতি, কিন্তু কাজ করে ভিন্নভাবে — `Indexing` মান **সাজিয়ে** রাখে, আর `Hashing` মান থেকে **ঠিকানা হিসাব** করে।
 
@@ -16057,7 +16354,7 @@ Answer:
 
    ***Hashing** — হ্যাশ ফাংশন সরাসরি ঠিকানা দেয়, তাই সমান (`=`) খোঁজায় গড়ে **O(1)**; কিন্তু সাজানো নয় বলে পরিসর অনুসন্ধানে একেবারেই কাজে লাগে না। তাই primary key lookup-এ hashing, আর range query-তে B+ tree। (Diagram: GeeksforGeeks, "Query Processing in DBMS".)*
 
-4. **How does index tuning help in improving query performance?** *[BDCCL Assistant Manager (Cloud) 14.10.2022 compact it 747 (ET: N/A)]*
+## 4. How does index tuning help in improving query performance? *[BDCCL Assistant Manager (Cloud) 14.10.2022 compact it 747 (ET: N/A)]*
 
    Answer: `Index tuning` means reviewing which indexes a database actually has, and adjusting them so the real workload runs faster. An index is not free — it speeds up reads but slows down writes — so tuning is about finding the right balance for the queries that actually run.
 
@@ -16100,7 +16397,7 @@ Answer:
 
    *The optimiser is what chooses between an index scan and a full scan — tuning works by giving it better options and better statistics. (Diagram: GeeksforGeeks, "Query Processing in DBMS".)*
 
-5. **Construct a B+ tree index structure on emp_id for the given relation employee as shown below with n=4.** *[Titas Gas Assistant Engineer (CSE) 2021 compact it 824 (ET: BUET)]*
+## 5. Construct a B+ tree index structure on emp_id for the given relation employee as shown below with n=4. *[Titas Gas Assistant Engineer (CSE) 2021 compact it 824 (ET: BUET)]*
 
    Answer: The relation was not printed with the question, so the method is shown with a worked example for `n = 4`.
 
@@ -16155,7 +16452,7 @@ Answer:
    Points to note
    - The key difference from a B-tree: in a **B-tree** the middle key is **moved** up and records can live in internal nodes; in a **B+ tree** it is **copied** up and all records stay in the leaves.
 
-6. **What is Indexing? Write down the usages of Indexing.** *[RAKUB Assistant Database Administrator 2020 compact it 1015 (ET: E-Zone)]*
+## 6. What is Indexing? Write down the usages of Indexing. *[RAKUB Assistant Database Administrator 2020 compact it 1015 (ET: E-Zone)]*
 
    Answer: `Indexing` is a technique that speeds up data retrieval by **reducing the number of disk accesses** needed to find a record, so the database does not have to scan the whole table.
 
@@ -16200,7 +16497,7 @@ Answer:
 
    *An index is a separate, ordered structure mapping key values to row locations — the book's index rather than the book. Use it on columns that appear in **WHERE**, **JOIN** and **ORDER BY**; avoid it on columns with very few distinct values, and on tables that are written far more often than read. (Diagram: GeeksforGeeks, "Introduction of B-Tree".)*
 
-7. **(খ) Database এর ক্ষেত্রে Indexing এর কার্যকারিতা বর্ণনা করুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1096 (ET: N/A)]*
+## 7. (খ) Database এর ক্ষেত্রে Indexing এর কার্যকারিতা বর্ণনা করুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1096 (ET: N/A)]*
 
    Answer: `Indexing` হলো এমন একটি কৌশল যা **disk access-এর সংখ্যা কমিয়ে** data খুঁজে বের করা দ্রুততর করে, যাতে পুরো টেবিল scan করতে না হয়।
 
@@ -16245,7 +16542,7 @@ Answer:
    Points to note
    - Index তখনই কাজে লাগে যখন query আসলেই ওই column-টি `WHERE`, `JOIN` বা `ORDER BY`-তে ব্যবহার করে। `WHERE UPPER(name) = 'KARIM'` লিখলে `name`-এর index সাধারণত ব্যবহৃতই হয় না।
 
-8. **(ক) Sorting and Indexing-এর মধ্যে পার্থক্য লিখুন।** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1096 (ET: N/A)]*
+## 8. (ক) Sorting and Indexing-এর মধ্যে পার্থক্য লিখুন। *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1096 (ET: N/A)]*
 
    Answer: দুটিই data-কে ক্রমে সাজানোর সাথে জড়িত, কিন্তু উদ্দেশ্য ও ফলাফল সম্পূর্ণ আলাদা — `Sorting` প্রকৃত data সরিয়ে সাজায়, `Indexing` আলাদা একটি কাঠামো বানায়।
 
@@ -16290,7 +16587,7 @@ Answer:
    Points to note
    - মনে রাখার সহজ উপায়: **sorting মানে বইয়ের পাতাগুলো নতুন করে সাজানো; indexing মানে বইয়ের পেছনে একটি সূচিপত্র বানানো।** সূচিপত্র বানালে বইয়ের পাতা সরাতে হয় না, আর একই বইয়ে বিষয়ভিত্তিক ও লেখকভিত্তিক — একাধিক সূচিপত্র রাখা যায়।
 
-9. **What is the purpose of index in database?** *[DESCO Assistant Engineer (CSE) 2016 compact it 1267 (ET: N/A)]*
+## 9. What is the purpose of index in database? *[DESCO Assistant Engineer (CSE) 2016 compact it 1267 (ET: N/A)]*
 
    Answer: The purpose of an `index` in a database is to **speed up data retrieval by reducing the number of disk accesses** needed to find a record, so the database does not have to scan the entire table.
 
@@ -16336,69 +16633,69 @@ Answer:
 
    *In a **B+ tree** — the form databases actually use — all the data pointers live in the **leaves**, and the leaves are chained together. That is what makes range queries (`BETWEEN`, `>`, `ORDER BY`) efficient: find the start, then walk the leaf chain. (Diagram: GeeksforGeeks, "Introduction of B-Tree".)*
 
-10. **How hashtable is used in database?** *[DESCO Assistant Engineer (CSE) 2016 compact it 1267 (ET: N/A)]*
+## 10. How hashtable is used in database? *[DESCO Assistant Engineer (CSE) 2016 compact it 1267 (ET: N/A)]*
 
-    Answer: A `hash table` is used in a database as a **hashing-based file organisation and index**. A `hash function` maps a search key directly to a `bucket` — a storage address — so the record can be reached by **calculation** instead of searching.
+Answer: A `hash table` is used in a database as a **hashing-based file organisation and index**. A `hash function` maps a search key directly to a `bucket` — a storage address — so the record can be reached by **calculation** instead of searching.
 
-    How it works
-    ```
-       h(key) = key mod 10          (a simple hash function)
+How it works
+```
+   h(key) = key mod 10          (a simple hash function)
 
-       emp_id 758423  ->  758423 mod 10 = 3   ->  go straight to bucket 3
-       emp_id 100205  ->  100205 mod 10 = 5   ->  go straight to bucket 5
+   emp_id 758423  ->  758423 mod 10 = 3   ->  go straight to bucket 3
+   emp_id 100205  ->  100205 mod 10 = 5   ->  go straight to bucket 5
 
-       Average cost: O(1) - about ONE disk access.
-       No searching, no tree to walk down.
-    ```
-    ```
-       Buckets on disk
-       +----------+----------+----------+----------+
-       | bucket 0 | bucket 1 | bucket 2 | bucket 3 |  ...
-       +----------+----------+----------+----------+
-                                             |
-                                     emp_id 758423 lives here
-    ```
+   Average cost: O(1) - about ONE disk access.
+   No searching, no tree to walk down.
+```
+```
+   Buckets on disk
+   +----------+----------+----------+----------+
+   | bucket 0 | bucket 1 | bucket 2 | bucket 3 |  ...
+   +----------+----------+----------+----------+
+                                         |
+                                 emp_id 758423 lives here
+```
 
-    Where it is used in a database
-    - **Hash index** — for pure equality lookups, `WHERE emp_id = 758423`.
-    - **Hash file organisation** — records themselves are placed in buckets by their key.
-    - **Hash joins** — the database builds an in-memory hash table on the smaller table's join column, then scans the larger table and probes the hash table. This is often the fastest way to join two large tables.
-    - **Grouping and duplicate removal** — `GROUP BY` and `DISTINCT` are frequently implemented with a hash table.
-    - **Partitioning** — hash partitioning spreads rows evenly across partitions or servers.
+Where it is used in a database
+- **Hash index** — for pure equality lookups, `WHERE emp_id = 758423`.
+- **Hash file organisation** — records themselves are placed in buckets by their key.
+- **Hash joins** — the database builds an in-memory hash table on the smaller table's join column, then scans the larger table and probes the hash table. This is often the fastest way to join two large tables.
+- **Grouping and duplicate removal** — `GROUP BY` and `DISTINCT` are frequently implemented with a hash table.
+- **Partitioning** — hash partitioning spreads rows evenly across partitions or servers.
 
-    **The major limitation**
-    ```
-       Hashing is UNSUITABLE for range queries.
+**The major limitation**
+```
+   Hashing is UNSUITABLE for range queries.
 
-       WHERE salary BETWEEN 40000 AND 60000
-          -> hash values are deliberately scattered, so consecutive
-             salaries land in unrelated buckets. There is no order
-             to walk along, so the whole file must be read.
+   WHERE salary BETWEEN 40000 AND 60000
+      -> hash values are deliberately scattered, so consecutive
+         salaries land in unrelated buckets. There is no order
+         to walk along, so the whole file must be read.
 
-       A B+ tree handles this easily, because its leaves are LINKED.
-    ```
+   A B+ tree handles this easily, because its leaves are LINKED.
+```
 
-    `Collision` — two different keys hashing to the same bucket
-    - Handled by `chaining` (a linked list of overflow records in that bucket) or `open addressing` (placing the record in the next free bucket).
-    - Too many collisions destroy the O(1) advantage, so the hash function and the number of buckets must be chosen carefully.
-    - `Dynamic hashing` (extendible or linear hashing) grows the bucket count as data grows, avoiding the need to rehash everything at once.
+`Collision` — two different keys hashing to the same bucket
+- Handled by `chaining` (a linked list of overflow records in that bucket) or `open addressing` (placing the record in the next free bucket).
+- Too many collisions destroy the O(1) advantage, so the hash function and the number of buckets must be chosen carefully.
+- `Dynamic hashing` (extendible or linear hashing) grows the bucket count as data grows, avoiding the need to rehash everything at once.
 
-    Hashing vs ordered indexing
+Hashing vs ordered indexing
 
-    | Point | Hashing | B+ tree indexing |
-    |---|---|---|
-    | Exact match | **O(1)** — fastest | O(log n) |
-    | Range query | **Unsuitable** | Efficient — linked leaves |
-    | Order preserved | No | Yes |
-    | `ORDER BY` support | No | Yes |
-    | Best for | Equality lookups only | General-purpose |
+| Point | Hashing | B+ tree indexing |
+|---|---|---|
+| Exact match | **O(1)** — fastest | O(log n) |
+| Range query | **Unsuitable** | Efficient — linked leaves |
+| Order preserved | No | Yes |
+| `ORDER BY` support | No | Yes |
+| Best for | Equality lookups only | General-purpose |
 
-    Points to note
-    - This is why most database indexes default to a **B+ tree**, not a hash: a B+ tree is almost as fast for equality and far better for everything else. Hash indexes are used only where the workload is known to be pure equality lookup.
+Points to note
+- This is why most database indexes default to a **B+ tree**, not a hash: a B+ tree is almost as fast for equality and far better for everything else. Hash indexes are used only where the workload is known to be pure equality lookup.
 
-## Data Warehousing, Data Mining & Business Intelligence (9)
+# Data Warehousing, Data Mining & Business Intelligence (9)
 
-1. **Differentiate among Database, Data Warehouse and Data Mining with real world example.** *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 517 (ET: MIST)]*
+## 1. Differentiate among Database, Data Warehouse and Data Mining with real world example. *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 517 (ET: MIST)]*
 
    Answer: The three belong to different stages of the same journey — a `database` **runs** the business, a `data warehouse` **stores its history**, and `data mining` **finds patterns** in that history.
 
@@ -16443,7 +16740,7 @@ Answer:
    - The key distinction in one line: a database and a warehouse are **places where data sits**; data mining is **something you do to data**.
    - The warehouse exists because running heavy analytical queries on the live transaction database would slow down real customers. Separating them is the whole point.
 
-2. **Discuss different tools and techniques to develop a Business Intelligence Dashboard for a bank. How can data be captured and aggregated from various sources within the bank to monitor the business performance?** *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 519 (ET: MIST)]*
+## 2. Discuss different tools and techniques to develop a Business Intelligence Dashboard for a bank. How can data be captured and aggregated from various sources within the bank to monitor the business performance? *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 519 (ET: MIST)]*
 
    Answer:
 
@@ -16459,7 +16756,7 @@ Answer:
    - Fact tables (transactions, loans disbursed) are linked to dimension tables (branch, customer, time, product) so the dashboard can aggregate metrics like total deposits by branch by month.
    - The dashboard refreshes on a schedule (daily/hourly) and presents KPIs such as NPL ratio, deposit growth and branch profitability to management in near real time.
 
-3. **Software scenario question- Business Intelligence Model** *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 521 (ET: MIST)]*
+## 3. Software scenario question- Business Intelligence Model *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 521 (ET: MIST)]*
 
    Answer: A `Business Intelligence (BI) model` is the design that turns raw operational data into information managers can act on. The scenario in such a question is always the same shape: data sits in several unconnected systems, and management needs one reliable picture.
 
@@ -16505,7 +16802,7 @@ Answer:
    - The hardest part of any BI model is **not the dashboard, it is the ETL**. If two systems define "active customer" differently, the dashboard will be confidently wrong.
    - Separating the warehouse from the operational database is essential: heavy analytical queries on the live system would slow down real customers at the counter.
 
-4. **(খ) Big data বলতে কি বুঝায়? Big data এর বৈশিষ্ট্যগুলো লিখুন।** *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 766 (ET: N/A)]*
+## 4. (খ) Big data বলতে কি বুঝায়? Big data এর বৈশিষ্ট্যগুলো লিখুন। *[BPSC Assistant Programmer (ICT Ministry) 2021 compact it 766 (ET: N/A)]*
 
    Answer: `Big Data` বলতে এমন বিশাল ও জটিল dataset বোঝায় যা প্রচলিত tool দিয়ে দক্ষভাবে প্রক্রিয়া করা যায় না। এই data আসে ডিজিটাল ডিভাইস, সেন্সর, অ্যাপ্লিকেশন ও অনলাইন প্ল্যাটফর্ম থেকে।
 
@@ -16539,7 +16836,7 @@ Answer:
    Points to note
    - প্রচলিত relational database এই data সামলাতে পারে না মূলত দুটি কারণে — আকার একটি মেশিনে আঁটে না, আর unstructured data টেবিলে বসানো যায় না। এজন্যই `NoSQL` ও `Hadoop`-এর মতো horizontally scalable প্রযুক্তি দরকার হয়।
 
-5. **Write down different stage of data mining?** *[Combined 5 Banks Assistant Maintenance Engineer 2019 compact it 1055 (ET: AUST)]*
+## 5. Write down different stage of data mining? *[Combined 5 Banks Assistant Maintenance Engineer 2019 compact it 1055 (ET: AUST)]*
    a) Data Purification
    b) Data Integration
    c) Data Selection
@@ -16558,7 +16855,7 @@ Answer:
    - f) Pattern Evaluation — identifies the genuinely interesting, useful patterns among everything the mining step produced.
    - g) Knowledge Representation — presents the discovered knowledge to the user through visualisation, reports or dashboards.
 
-6. **Database tuning and database mining বলতে কী বোঝেন?** *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1077 (ET: N/A)]*
+## 6. Database tuning and database mining বলতে কী বোঝেন? *[16th NTRCA Lecturer (ICT) (CSE): 2019 compact it 1077 (ET: N/A)]*
 
    Answer: দুটি সম্পূর্ণ আলাদা কাজ — `Database tuning` ডাটাবেজকে **দ্রুত** করে, আর `Data mining` ডাটাবেজ থেকে **জ্ঞান** বের করে।
 
@@ -16603,7 +16900,7 @@ Answer:
    Points to note
    - নাম দুটিতে "database" থাকলেও সম্পর্ক নেই। মনে রাখার সহজ উপায়: **tuning ইঞ্জিন ঠিক করে, mining সোনা খোঁজে।**
 
-7. **(ক) Data Mining and Data Warehousing বলতে কী বোঝায়? এদের মধ্যে সম্পর্ক কী? এদের উপকারিতা কী?** *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1095-1096 (ET: N/A)]*
+## 7. (ক) Data Mining and Data Warehousing বলতে কী বোঝায়? এদের মধ্যে সম্পর্ক কী? এদের উপকারিতা কী? *[16th NTRCA Lecturer (ICT) (ICT): 2019 compact it 1095-1096 (ET: N/A)]*
 
    Answer: **Data Warehousing কী**
 
@@ -16648,7 +16945,7 @@ Answer:
    Points to note
    - Warehouse-এর অসুবিধাও আছে — খরচ বেশি, দক্ষ লোকবল লাগে, তৈরি হতে সময় লাগে এবং বিভিন্ন উৎস যুক্ত করা কঠিন।
 
-8. **What is Data warehouse? Why We Need Data Warehouse? Advantages of Data warehousing.** *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1162 (ET: N/A)]*
+## 8. What is Data warehouse? Why We Need Data Warehouse? Advantages of Data warehousing. *[Combined Bank (HBFC and BKB) Assistant Programmer 2018 compact it 1162 (ET: N/A)]*
 
    Answer: A `data warehouse` is a **central repository that collects and integrates data from multiple sources**. It lets an organisation store and analyse large volumes of current **and historical** data for querying and reporting. Its main goal is to support decision-making with clean, consistent and timely data.
 
@@ -16698,7 +16995,7 @@ Answer:
    Points to note
    - A one-line distinction worth remembering: a **database** holds what is happening *now* and is optimised for writing; a **data warehouse** holds what has happened *over years* and is optimised for reading.
 
-9. **Explain data warehouse with figure. Describe fact table and dimension table with example.** *[ICT Ministry Assistant Programmer 2017 compact it 1243-1244 (ET: N/A)]*
+## 9. Explain data warehouse with figure. Describe fact table and dimension table with example. *[ICT Ministry Assistant Programmer 2017 compact it 1243-1244 (ET: N/A)]*
 
    Answer:
 
@@ -16728,9 +17025,9 @@ Answer:
 
    - Together they form a star schema: one central fact table surrounded by its dimension tables, which is the standard layout for a data warehouse.
 
-## Database Backup & Disaster Recovery (9)
+# Database Backup & Disaster Recovery (9)
 
-1. **Differentiate between full, incremental, and differential backups, and recommend a backup strategy for a bank that needs to minimize data loss and recovery time.** *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
+## 1. Differentiate between full, incremental, and differential backups, and recommend a backup strategy for a bank that needs to minimize data loss and recovery time. *[Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026]*
 
    Answer: A `backup` is a copy of database or system files kept safe so data can be restored after a crash, hardware failure, or cyberattack. **Full**, **Incremental**, and **Differential** backups differ in how much data they copy, how fast they run, and how quickly they restore.
 
@@ -16751,117 +17048,117 @@ Answer:
    - **Continuous Transaction Log Backups:** Back up database transaction logs every few minutes (or use synchronous replication to a standby site). This allows `Point-in-Time Recovery (PITR)` so almost zero transactions are lost if a crash happens mid-day.
    - **3-2-1 Rule:** Keep 3 copies of data, on 2 different media types, with at least 1 copy off-site (or in an immutable cloud vault) to protect against fire or ransomware.
 
-2. **What do you understand about the IT disaster recovery plan? Describe your approach to disaster recovery and business continuity planning for the data centre of your office.** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 333 (ET: BIBM)]*
+## 2. What do you understand about the IT disaster recovery plan? Describe your approach to disaster recovery and business continuity planning for the data centre of your office. *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 333 (ET: BIBM)]*
 
-    Answer: An `IT disaster recovery (DR) plan` is a documented, tested set of procedures for restoring IT systems and data after a serious disruption — a fire, a flood, a cyber-attack, a hardware failure or a major human error.
+Answer: An `IT disaster recovery (DR) plan` is a documented, tested set of procedures for restoring IT systems and data after a serious disruption — a fire, a flood, a cyber-attack, a hardware failure or a major human error.
 
-    The two numbers the whole plan is built around
-    ```
-       RPO - Recovery Point Objective
-             How much data can we afford to LOSE?
-             RPO = 15 minutes  ->  backups/log shipping every 15 minutes
+The two numbers the whole plan is built around
+```
+   RPO - Recovery Point Objective
+         How much data can we afford to LOSE?
+         RPO = 15 minutes  ->  backups/log shipping every 15 minutes
 
-       RTO - Recovery Time Objective
-             How long can we afford to be DOWN?
-             RTO = 1 hour      ->  a warm standby is needed; restoring
-                                   from tape would take far too long
-    ```
-    Every other decision — backup frequency, replication type, standby site — follows from these two.
+   RTO - Recovery Time Objective
+         How long can we afford to be DOWN?
+         RTO = 1 hour      ->  a warm standby is needed; restoring
+                               from tape would take far too long
+```
+Every other decision — backup frequency, replication type, standby site — follows from these two.
 
-    My approach, step by step
+My approach, step by step
 
-    **1 — Business impact analysis**
-    List every system, decide how critical each is, and agree the RPO and RTO **with the business**, not with IT alone. Core banking may need RPO ≈ 0; an internal notice board may tolerate a day.
+**1 — Business impact analysis**
+List every system, decide how critical each is, and agree the RPO and RTO **with the business**, not with IT alone. Core banking may need RPO ≈ 0; an internal notice board may tolerate a day.
 
-    **2 — Backup strategy**
-    - `Full` backup — a complete copy. Slower to take, but recovery is consistent and fast.
-    - `Differential` — everything changed since the last **full** backup. Restore needs only the full plus the **latest** differential.
-    - `Incremental` — everything changed since the last backup **of any type**. Saves the most space, but restore needs the full plus **every** incremental since.
-    - `Hot (online)` backup is taken while the database is running — the least disruptive. `Cold (offline)` backup is taken with the database shut down, so the files are certainly consistent.
-    - Keep copies **offsite** and **immutable**, so ransomware cannot reach them.
+**2 — Backup strategy**
+- `Full` backup — a complete copy. Slower to take, but recovery is consistent and fast.
+- `Differential` — everything changed since the last **full** backup. Restore needs only the full plus the **latest** differential.
+- `Incremental` — everything changed since the last backup **of any type**. Saves the most space, but restore needs the full plus **every** incremental since.
+- `Hot (online)` backup is taken while the database is running — the least disruptive. `Cold (offline)` backup is taken with the database shut down, so the files are certainly consistent.
+- Keep copies **offsite** and **immutable**, so ransomware cannot reach them.
 
-    **3 — Redundancy**
-    `RAID` for disk failure, **replication** to a standby server, and clustering with automatic failover for the most critical systems.
+**3 — Redundancy**
+`RAID` for disk failure, **replication** to a standby server, and clustering with automatic failover for the most critical systems.
 
-    **4 — A documented recovery procedure**
-    Written steps, in order, with named owners and phone numbers. It must be usable by whoever is on duty at 3 a.m., not only by the person who wrote it.
+**4 — A documented recovery procedure**
+Written steps, in order, with named owners and phone numbers. It must be usable by whoever is on duty at 3 a.m., not only by the person who wrote it.
 
-    **5 — Regular testing**
-    Restore drills on a schedule. This is the step most organisations skip, and it is the one that decides whether the plan actually works.
+**5 — Regular testing**
+Restore drills on a schedule. This is the step most organisations skip, and it is the one that decides whether the plan actually works.
 
-    **6 — Review after every incident and every major change.**
+**6 — Review after every incident and every major change.**
 
-    A simple recovery sequence
-    ```
-       Detect  ->  Declare the disaster  ->  Switch to standby site
-               ->  Restore from backup + apply transaction logs
-               ->  Verify data with business users
-               ->  Resume service  ->  Write the incident report
-    ```
+A simple recovery sequence
+```
+   Detect  ->  Declare the disaster  ->  Switch to standby site
+           ->  Restore from backup + apply transaction logs
+           ->  Verify data with business users
+           ->  Resume service  ->  Write the incident report
+```
 
-    Points to note
-    - `Disaster recovery` is the technical restoration of systems; `business continuity` is the wider plan for keeping the organisation running meanwhile (alternate premises, manual procedures, customer communication). An exam often asks for this distinction.
-    - **An untested DR plan is a document, not a plan.** The only proof is a completed restore drill.
+Points to note
+- `Disaster recovery` is the technical restoration of systems; `business continuity` is the wider plan for keeping the organisation running meanwhile (alternate premises, manual procedures, customer communication). An exam often asks for this distinction.
+- **An untested DR plan is a document, not a plan.** The only proof is a completed restore drill.
 
-3. **একটি MySQL database এর ডাটা ব্যাক আপ ও ব্যাক আপ করা ডাটা রিস্টোর করার কমান্ড লিখ।** *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 compact it 382 (ET: BUET)]*
+## 3. একটি MySQL database এর ডাটা ব্যাক আপ ও ব্যাক আপ করা ডাটা রিস্টোর করার কমান্ড লিখ। *[BTCL - Junior Assistant Manager ( Technical) 05.04.2024 compact it 382 (ET: BUET)]*
 
-    Answer: MySQL-এ backup ও restore করা হয় `mysqldump` ও `mysql` কমান্ড দিয়ে। দুটিই terminal থেকে চালাতে হয়, MySQL prompt-এর ভেতরে নয়।
+Answer: MySQL-এ backup ও restore করা হয় `mysqldump` ও `mysql` কমান্ড দিয়ে। দুটিই terminal থেকে চালাতে হয়, MySQL prompt-এর ভেতরে নয়।
 
-    **ব্যাক আপ নেওয়া — `mysqldump`**
-    ```bash
-    # একটি ডাটাবেজের ব্যাক আপ
-    mysqldump -u root -p mydb > mydb_backup.sql
+**ব্যাক আপ নেওয়া — `mysqldump`**
+```bash
+# একটি ডাটাবেজের ব্যাক আপ
+mysqldump -u root -p mydb > mydb_backup.sql
 
-    # একটি নির্দিষ্ট টেবিলের ব্যাক আপ
-    mysqldump -u root -p mydb employee > employee_backup.sql
+# একটি নির্দিষ্ট টেবিলের ব্যাক আপ
+mysqldump -u root -p mydb employee > employee_backup.sql
 
-    # একাধিক ডাটাবেজ
-    mysqldump -u root -p --databases db1 db2 > multi_backup.sql
+# একাধিক ডাটাবেজ
+mysqldump -u root -p --databases db1 db2 > multi_backup.sql
 
-    # সার্ভারের সব ডাটাবেজ
-    mysqldump -u root -p --all-databases > all_backup.sql
-    ```
-    - `-u root` — ব্যবহারকারীর নাম। `-p` — পাসওয়ার্ড চাইবে (নিরাপত্তার জন্য কমান্ডে লেখা হয় না)।
-    - `>` চিহ্নটি আউটপুটকে `.sql` ফাইলে পাঠায়। ফাইলটিতে থাকে `CREATE TABLE` ও `INSERT` স্টেটমেন্ট — অর্থাৎ এটি একটি `logical backup`।
+# সার্ভারের সব ডাটাবেজ
+mysqldump -u root -p --all-databases > all_backup.sql
+```
+- `-u root` — ব্যবহারকারীর নাম। `-p` — পাসওয়ার্ড চাইবে (নিরাপত্তার জন্য কমান্ডে লেখা হয় না)।
+- `>` চিহ্নটি আউটপুটকে `.sql` ফাইলে পাঠায়। ফাইলটিতে থাকে `CREATE TABLE` ও `INSERT` স্টেটমেন্ট — অর্থাৎ এটি একটি `logical backup`।
 
-    **রিস্টোর করা — `mysql`**
-    ```bash
-    # আগে ডাটাবেজটি তৈরি করে নিতে হয় (না থাকলে)
-    mysql -u root -p -e "CREATE DATABASE mydb;"
+**রিস্টোর করা — `mysql`**
+```bash
+# আগে ডাটাবেজটি তৈরি করে নিতে হয় (না থাকলে)
+mysql -u root -p -e "CREATE DATABASE mydb;"
 
-    # তারপর ব্যাক আপ ফাইল থেকে রিস্টোর
-    mysql -u root -p mydb < mydb_backup.sql
-    ```
-    - এবার `<` চিহ্ন — ফাইল থেকে কমান্ডগুলো পড়ে MySQL-এ চালানো হয়।
+# তারপর ব্যাক আপ ফাইল থেকে রিস্টোর
+mysql -u root -p mydb < mydb_backup.sql
+```
+- এবার `<` চিহ্ন — ফাইল থেকে কমান্ডগুলো পড়ে MySQL-এ চালানো হয়।
 
-    MySQL prompt-এর ভেতর থেকেও রিস্টোর করা যায়:
-    ```sql
-    CREATE DATABASE mydb;
-    USE mydb;
-    SOURCE /home/user/mydb_backup.sql;
-    ```
+MySQL prompt-এর ভেতর থেকেও রিস্টোর করা যায়:
+```sql
+CREATE DATABASE mydb;
+USE mydb;
+SOURCE /home/user/mydb_backup.sql;
+```
 
-    কাজের কিছু বাড়তি option
-    ```bash
-    # ব্যাক আপ নিয়ে সাথে সাথে compress করা
-    mysqldump -u root -p mydb | gzip > mydb_backup.sql.gz
+কাজের কিছু বাড়তি option
+```bash
+# ব্যাক আপ নিয়ে সাথে সাথে compress করা
+mysqldump -u root -p mydb | gzip > mydb_backup.sql.gz
 
-    # compressed ফাইল থেকে রিস্টোর
-    gunzip < mydb_backup.sql.gz | mysql -u root -p mydb
+# compressed ফাইল থেকে রিস্টোর
+gunzip < mydb_backup.sql.gz | mysql -u root -p mydb
 
-    # শুধু গঠন, কোনো data ছাড়া
-    mysqldump -u root -p --no-data mydb > schema_only.sql
+# শুধু গঠন, কোনো data ছাড়া
+mysqldump -u root -p --no-data mydb > schema_only.sql
 
-    # ব্যাক আপ চলাকালে টেবিল lock না করা (InnoDB-র জন্য)
-    mysqldump -u root -p --single-transaction mydb > mydb_backup.sql
-    ```
+# ব্যাক আপ চলাকালে টেবিল lock না করা (InnoDB-র জন্য)
+mysqldump -u root -p --single-transaction mydb > mydb_backup.sql
+```
 
-    Points to note
-    - `--single-transaction` ব্যবহার করলে ব্যাক আপ নেওয়ার সময় ডাটাবেজ চালু থাকতে পারে — একে `hot backup` বলে। এটি ছাড়া বড় ডাটাবেজে টেবিল lock হয়ে ব্যবহারকারীরা আটকে যেতে পারেন।
-    - ব্যাক আপ ফাইলটি **অন্য একটি মেশিনে** রাখুন। একই ডিস্কে রাখলে ডিস্ক নষ্ট হলে ব্যাক আপও যাবে।
-    - **যে ব্যাক আপ কখনো restore করে দেখা হয়নি, সেটি ব্যাক আপ নয়।** নিয়মিত restore পরীক্ষা করুন।
+Points to note
+- `--single-transaction` ব্যবহার করলে ব্যাক আপ নেওয়ার সময় ডাটাবেজ চালু থাকতে পারে — একে `hot backup` বলে। এটি ছাড়া বড় ডাটাবেজে টেবিল lock হয়ে ব্যবহারকারীরা আটকে যেতে পারেন।
+- ব্যাক আপ ফাইলটি **অন্য একটি মেশিনে** রাখুন। একই ডিস্কে রাখলে ডিস্ক নষ্ট হলে ব্যাক আপও যাবে।
+- **যে ব্যাক আপ কখনো restore করে দেখা হয়নি, সেটি ব্যাক আপ নয়।** নিয়মিত restore পরীক্ষা করুন।
 
-4. **Difference between incremental backup and differential backup. Which is more suitable for the banking system?** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 319 (ET: N/A)]*
+## 4. Difference between incremental backup and differential backup. Which is more suitable for the banking system? *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 319 (ET: N/A)]*
 
    Answer:
 
@@ -16876,248 +17173,248 @@ Answer:
    Which is more suitable for banking
    - A differential backup is generally preferred for core banking systems, because restore speed matters most when recovering from a failure — banking cannot tolerate a long, error-prone chain of many incremental restores. Many banks combine both: frequent incrementals through the day plus a differential/full backup at day end. <!-- verify -->
 
-5. **Database Data Loss based case study type question......**
+## 5. Database Data Loss based case study type question......
 
-    Answer: A data-loss case study always has the same shape: something destroyed or corrupted the data, and the question is **what should have been in place beforehand**, and **what to do now**.
+Answer: A data-loss case study always has the same shape: something destroyed or corrupted the data, and the question is **what should have been in place beforehand**, and **what to do now**.
 
-    The common causes of data loss
-    - **Hardware failure** — a disk crash, a controller fault, a power surge.
-    - **Human error** — a `DELETE` or `UPDATE` run without a `WHERE` clause, or a `DROP TABLE` on the wrong server. This is the most frequent cause in practice.
-    - **Software failure** — a DBMS bug or a crash that leaves the files inconsistent.
-    - **Malicious action** — ransomware encrypting the database, or a disgruntled insider.
-    - **Natural disaster or site loss** — fire, flood, building damage.
+The common causes of data loss
+- **Hardware failure** — a disk crash, a controller fault, a power surge.
+- **Human error** — a `DELETE` or `UPDATE` run without a `WHERE` clause, or a `DROP TABLE` on the wrong server. This is the most frequent cause in practice.
+- **Software failure** — a DBMS bug or a crash that leaves the files inconsistent.
+- **Malicious action** — ransomware encrypting the database, or a disgruntled insider.
+- **Natural disaster or site loss** — fire, flood, building damage.
 
-    What should have been in place — the prevention side
+What should have been in place — the prevention side
 
-    | Control | What it protects against |
-    |---|---|
-    | Regular **backups**, stored **offsite** | Disk failure, site loss, ransomware |
-    | **Tested restores** | A backup that silently never worked |
-    | **Transaction logs** kept separately | Recovering to a point in time, not just to last night |
-    | `RAID` on the data disks | A single disk failing |
-    | **Replication** to a standby server | The whole primary server failing |
-    | `GRANT`/`REVOKE` least privilege | A junior staff member dropping a table |
-    | A **soft delete** flag instead of real deletes | Accidental deletion of business records |
+| Control | What it protects against |
+|---|---|
+| Regular **backups**, stored **offsite** | Disk failure, site loss, ransomware |
+| **Tested restores** | A backup that silently never worked |
+| **Transaction logs** kept separately | Recovering to a point in time, not just to last night |
+| `RAID` on the data disks | A single disk failing |
+| **Replication** to a standby server | The whole primary server failing |
+| `GRANT`/`REVOKE` least privilege | A junior staff member dropping a table |
+| A **soft delete** flag instead of real deletes | Accidental deletion of business records |
 
-    What to do now — the recovery steps
-    ```
-       1. STOP further writes to the affected database at once.
-          Every new write makes recovery harder.
-       2. Identify WHAT was lost and WHEN - check the logs to find
-          the exact statement and timestamp.
-       3. Restore the most recent FULL backup to a SEPARATE server.
-          Never restore straight over the live database.
-       4. Apply the transaction logs forward, stopping just BEFORE
-          the damaging statement. This is point-in-time recovery.
-       5. Verify the recovered data with the business users.
-       6. Switch over, then write an incident report and fix the
-          gap that allowed it.
-    ```
+What to do now — the recovery steps
+```
+   1. STOP further writes to the affected database at once.
+      Every new write makes recovery harder.
+   2. Identify WHAT was lost and WHEN - check the logs to find
+      the exact statement and timestamp.
+   3. Restore the most recent FULL backup to a SEPARATE server.
+      Never restore straight over the live database.
+   4. Apply the transaction logs forward, stopping just BEFORE
+      the damaging statement. This is point-in-time recovery.
+   5. Verify the recovered data with the business users.
+   6. Switch over, then write an incident report and fix the
+      gap that allowed it.
+```
 
-    Two numbers every plan must state
-    - `RPO` (Recovery Point Objective) — **how much data you can afford to lose**, measured in time. An RPO of 15 minutes means backups or log shipping must run at least every 15 minutes.
-    - `RTO` (Recovery Time Objective) — **how long you can afford to be down** before service returns.
+Two numbers every plan must state
+- `RPO` (Recovery Point Objective) — **how much data you can afford to lose**, measured in time. An RPO of 15 minutes means backups or log shipping must run at least every 15 minutes.
+- `RTO` (Recovery Time Objective) — **how long you can afford to be down** before service returns.
 
-    Points to note
-    - **A backup that has never been restored is not a backup.** The most common and most costly discovery during a real incident is that the nightly job had been failing silently for months.
-    - Backups must be stored **offline or immutable**. Ransomware deliberately encrypts the backup drive if it can reach it.
+Points to note
+- **A backup that has never been restored is not a backup.** The most common and most costly discovery during a real incident is that the nightly job had been failing silently for months.
+- Backups must be stored **offline or immutable**. Ransomware deliberately encrypts the backup drive if it can reach it.
 
-6. **In the context of data management, what are the primary differences between data recovery and data backup? Provide real-world examples of when each is employed effectively.** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 539 (ET: MIST)]*
+## 6. In the context of data management, what are the primary differences between data recovery and data backup? Provide real-world examples of when each is employed effectively. *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 539 (ET: MIST)]*
 
-    Answer: The two are opposite halves of the same safety system: **backup is what you do before**, **recovery is what you do after**.
+Answer: The two are opposite halves of the same safety system: **backup is what you do before**, **recovery is what you do after**.
 
-    | Point | Data Backup | Data Recovery |
-    |---|---|---|
-    | What it is | Making and keeping extra copies of data | Bringing data back after loss or corruption |
-    | When it happens | **Before** anything goes wrong — routinely | **After** something has gone wrong |
-    | Nature | Preventive | Corrective |
-    | Frequency | Scheduled — daily, hourly, continuous | Only when an incident occurs |
-    | Output | A backup file or replica | A working, consistent database |
-    | Depends on | Nothing | **The backup existing and being valid** |
-    | Who does it | Usually automated | A DBA, under pressure |
-    | Measured by | How often it runs (RPO) | How long it takes (RTO) |
+| Point | Data Backup | Data Recovery |
+|---|---|---|
+| What it is | Making and keeping extra copies of data | Bringing data back after loss or corruption |
+| When it happens | **Before** anything goes wrong — routinely | **After** something has gone wrong |
+| Nature | Preventive | Corrective |
+| Frequency | Scheduled — daily, hourly, continuous | Only when an incident occurs |
+| Output | A backup file or replica | A working, consistent database |
+| Depends on | Nothing | **The backup existing and being valid** |
+| Who does it | Usually automated | A DBA, under pressure |
+| Measured by | How often it runs (RPO) | How long it takes (RTO) |
 
-    How they fit together
-    ```
-       Normal operation
-          ---> take backups on schedule, keep them offsite
-               verify them by test-restoring
+How they fit together
+```
+   Normal operation
+      ---> take backups on schedule, keep them offsite
+           verify them by test-restoring
 
-       Incident (disk crash / wrong DELETE / ransomware)
-          ---> RECOVERY begins
-               restore the latest full backup
-               apply transaction logs forward
-               stop just before the damaging statement
-               verify, then resume service
-    ```
-    Recovery can never be better than the backup it is built from. That is why the two are always discussed together.
+   Incident (disk crash / wrong DELETE / ransomware)
+      ---> RECOVERY begins
+           restore the latest full backup
+           apply transaction logs forward
+           stop just before the damaging statement
+           verify, then resume service
+```
+Recovery can never be better than the backup it is built from. That is why the two are always discussed together.
 
-    Types of backup worth naming
-    - `Full` — a complete copy. Slower to take, but recovery is consistent and fast.
-    - `Differential` — changes since the last **full** backup. Restore needs the full plus the **latest** differential only.
-    - `Incremental` — changes since the last backup **of any type**. Smallest and fastest to take, but restore needs the full plus **every** incremental since.
-    - `Hot (online)` — taken while the database runs; the least disruptive. `Cold (offline)` — taken with the database shut down, so the files are certainly consistent.
+Types of backup worth naming
+- `Full` — a complete copy. Slower to take, but recovery is consistent and fast.
+- `Differential` — changes since the last **full** backup. Restore needs the full plus the **latest** differential only.
+- `Incremental` — changes since the last backup **of any type**. Smallest and fastest to take, but restore needs the full plus **every** incremental since.
+- `Hot (online)` — taken while the database runs; the least disruptive. `Cold (offline)` — taken with the database shut down, so the files are certainly consistent.
 
-    Recovery techniques worth naming
-    - `Restore from backup` — the basic case.
-    - `Point-in-time recovery` — restore a full backup, then replay the transaction log up to a chosen moment. This is what undoes an accidental `DELETE` without losing the rest of the day's work.
-    - `Rollback / rollforward` using the DBMS log, which is how the database recovers itself after a crash.
-    - `Failover` to a replica, when the whole server is gone.
+Recovery techniques worth naming
+- `Restore from backup` — the basic case.
+- `Point-in-time recovery` — restore a full backup, then replay the transaction log up to a chosen moment. This is what undoes an accidental `DELETE` without losing the rest of the day's work.
+- `Rollback / rollforward` using the DBMS log, which is how the database recovers itself after a crash.
+- `Failover` to a replica, when the whole server is gone.
 
-    Points to note
-    - Two numbers connect them: `RPO` (how much data you can afford to lose) drives the **backup** schedule; `RTO` (how long you can afford to be down) drives the **recovery** method.
-    - **A backup that has never been restored is not a backup.** The only proof is a completed test restore.
+Points to note
+- Two numbers connect them: `RPO` (how much data you can afford to lose) drives the **backup** schedule; `RTO` (how long you can afford to be down) drives the **recovery** method.
+- **A backup that has never been restored is not a backup.** The only proof is a completed test restore.
 
-7. **To achieve a '0-bit data loss' for its 24 x 7 x 365 banking operation, what steps or technology should an online bank employ to safeguard its data against any potential threats of data loss?** *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 518 (ET: MIST)]*
+## 7. To achieve a '0-bit data loss' for its 24 x 7 x 365 banking operation, what steps or technology should an online bank employ to safeguard its data against any potential threats of data loss? *[Combined Bank Senior Officer (IT) 13.10.2023 compact it 518 (ET: MIST)]*
 
-    Answer: "Zero data loss" means an `RPO` (Recovery Point Objective) of **zero** — not a single committed transaction may be lost, even if the primary site is destroyed. For 24×7×365 banking this is achievable, but only by combining several technologies.
+Answer: "Zero data loss" means an `RPO` (Recovery Point Objective) of **zero** — not a single committed transaction may be lost, even if the primary site is destroyed. For 24×7×365 banking this is achievable, but only by combining several technologies.
 
-    **1 — Synchronous replication (the core requirement)**
-    ```
-       ASYNCHRONOUS                      SYNCHRONOUS
-       commit on primary                 commit on primary
-            |                                 |
-            v  (sends later)                  v  waits for standby to
-       standby lags by seconds           confirm the write, THEN
-            |                            confirms to the application
-       PRIMARY DIES -> those                  |
-       seconds are LOST                  PRIMARY DIES -> standby already
-                                         has every committed transaction
-                                         -> ZERO data loss
-    ```
-    - The cost is latency: every commit waits for the standby to acknowledge. The two sites must therefore be close enough on the network for this to be acceptable.
+**1 — Synchronous replication (the core requirement)**
+```
+   ASYNCHRONOUS                      SYNCHRONOUS
+   commit on primary                 commit on primary
+        |                                 |
+        v  (sends later)                  v  waits for standby to
+   standby lags by seconds           confirm the write, THEN
+        |                            confirms to the application
+   PRIMARY DIES -> those                  |
+   seconds are LOST                  PRIMARY DIES -> standby already
+                                     has every committed transaction
+                                     -> ZERO data loss
+```
+- The cost is latency: every commit waits for the standby to acknowledge. The two sites must therefore be close enough on the network for this to be acceptable.
 
-    **2 — Database clustering with automatic failover**
-    Oracle Data Guard in maximum-protection mode, SQL Server Always On availability groups, or MySQL InnoDB Cluster. If the primary fails, the standby is promoted automatically within seconds, so the `RTO` stays small too.
+**2 — Database clustering with automatic failover**
+Oracle Data Guard in maximum-protection mode, SQL Server Always On availability groups, or MySQL InnoDB Cluster. If the primary fails, the standby is promoted automatically within seconds, so the `RTO` stays small too.
 
-    **3 — Disk-level redundancy**
-    `RAID 1` or `RAID 10` on every data volume, redundant controllers and dual power supplies, so a single disk or component failure never even reaches the database layer.
+**3 — Disk-level redundancy**
+`RAID 1` or `RAID 10` on every data volume, redundant controllers and dual power supplies, so a single disk or component failure never even reaches the database layer.
 
-    **4 — Continuous transaction-log shipping (archive logging)**
-    Every change is written to the log **before** it is applied, and the logs are shipped continuously. This is what makes `point-in-time recovery` possible — essential for the *other* kind of data loss, a wrong `DELETE`, which replication would faithfully copy to the standby.
+**4 — Continuous transaction-log shipping (archive logging)**
+Every change is written to the log **before** it is applied, and the logs are shipped continuously. This is what makes `point-in-time recovery` possible — essential for the *other* kind of data loss, a wrong `DELETE`, which replication would faithfully copy to the standby.
 
-    **5 — A geographically separate DR site**
-    A second data centre far enough away that one flood or fire cannot take both. Usually synchronous to a nearby site plus asynchronous to a distant one.
+**5 — A geographically separate DR site**
+A second data centre far enough away that one flood or fire cannot take both. Usually synchronous to a nearby site plus asynchronous to a distant one.
 
-    **6 — Regular, tested backups kept offline and immutable**
-    Replication protects against hardware failure but **not** against ransomware or human error, because both are replicated instantly. Only an immutable offline backup protects against those.
+**6 — Regular, tested backups kept offline and immutable**
+Replication protects against hardware failure but **not** against ransomware or human error, because both are replicated instantly. Only an immutable offline backup protects against those.
 
-    **7 — Operational controls**
-    Least-privilege access, change control on production, and restore drills on a schedule.
+**7 — Operational controls**
+Least-privilege access, change control on production, and restore drills on a schedule.
 
-    Putting it together
-    ```
-       Hardware failure   -> RAID + clustering, failover in seconds
-       Server failure     -> synchronous standby, zero data loss
-       Site failure       -> remote DR site
-       Human error        -> transaction logs, point-in-time recovery
-       Ransomware         -> immutable offline backups
-    ```
+Putting it together
+```
+   Hardware failure   -> RAID + clustering, failover in seconds
+   Server failure     -> synchronous standby, zero data loss
+   Site failure       -> remote DR site
+   Human error        -> transaction logs, point-in-time recovery
+   Ransomware         -> immutable offline backups
+```
 
-    Points to note
-    - Zero data loss is about **committed** transactions. A transaction still in flight when the server dies was never committed, so losing it is correct behaviour — that is `atomicity` doing its job.
-    - Replication alone is **not** a backup. It copies mistakes as faithfully as it copies good data.
+Points to note
+- Zero data loss is about **committed** transactions. A transaction still in flight when the server dies was never committed, so losing it is correct behaviour — that is `atomicity` doing its job.
+- Replication alone is **not** a backup. It copies mistakes as faithfully as it copies good data.
 
-8. **MySQL database এর ক্ষেত্রে Backup and Restore করার কমান্ড লিখ?** *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 compact it 865 (ET: BUET)]*
+## 8. MySQL database এর ক্ষেত্রে Backup and Restore করার কমান্ড লিখ? *[PGCB Sub-Assistant Engineer (CSE) 30.09.2021 compact it 865 (ET: BUET)]*
 
-    Answer: MySQL-এ backup ও restore-এর জন্য দুটি কমান্ড ব্যবহার হয় — `mysqldump` (ব্যাক আপ নিতে) এবং `mysql` (ফিরিয়ে আনতে)। দুটিই terminal থেকে চালাতে হয়।
+Answer: MySQL-এ backup ও restore-এর জন্য দুটি কমান্ড ব্যবহার হয় — `mysqldump` (ব্যাক আপ নিতে) এবং `mysql` (ফিরিয়ে আনতে)। দুটিই terminal থেকে চালাতে হয়।
 
-    **Backup**
-    ```bash
-    mysqldump -u root -p database_name > backup_file.sql
-    ```
-    উদাহরণ:
-    ```bash
-    mysqldump -u root -p bankdb > bankdb_backup.sql
-    ```
-    - `-u root` ব্যবহারকারীর নাম, `-p` দিলে পাসওয়ার্ড চাইবে।
-    - `>` চিহ্ন আউটপুটকে ফাইলে পাঠায়। ফাইলটিতে `CREATE TABLE` ও `INSERT` স্টেটমেন্ট থাকে।
+**Backup**
+```bash
+mysqldump -u root -p database_name > backup_file.sql
+```
+উদাহরণ:
+```bash
+mysqldump -u root -p bankdb > bankdb_backup.sql
+```
+- `-u root` ব্যবহারকারীর নাম, `-p` দিলে পাসওয়ার্ড চাইবে।
+- `>` চিহ্ন আউটপুটকে ফাইলে পাঠায়। ফাইলটিতে `CREATE TABLE` ও `INSERT` স্টেটমেন্ট থাকে।
 
-    **Restore**
-    ```bash
-    mysql -u root -p database_name < backup_file.sql
-    ```
-    উদাহরণ:
-    ```bash
-    mysql -u root -p -e "CREATE DATABASE bankdb;"     # আগে ডাটাবেজ বানান
-    mysql -u root -p bankdb < bankdb_backup.sql       # তারপর restore
-    ```
-    - এবার `<` চিহ্ন — ফাইল থেকে কমান্ড পড়ে চালানো হয়।
+**Restore**
+```bash
+mysql -u root -p database_name < backup_file.sql
+```
+উদাহরণ:
+```bash
+mysql -u root -p -e "CREATE DATABASE bankdb;"     # আগে ডাটাবেজ বানান
+mysql -u root -p bankdb < bankdb_backup.sql       # তারপর restore
+```
+- এবার `<` চিহ্ন — ফাইল থেকে কমান্ড পড়ে চালানো হয়।
 
-    MySQL prompt-এর ভেতর থেকে restore
-    ```sql
-    CREATE DATABASE bankdb;
-    USE bankdb;
-    SOURCE /home/user/bankdb_backup.sql;
-    ```
+MySQL prompt-এর ভেতর থেকে restore
+```sql
+CREATE DATABASE bankdb;
+USE bankdb;
+SOURCE /home/user/bankdb_backup.sql;
+```
 
-    কাজের বাড়তি কিছু option
-    ```bash
-    mysqldump -u root -p --all-databases > all.sql        # সব ডাটাবেজ
-    mysqldump -u root -p bankdb employee > emp.sql        # একটি টেবিল
-    mysqldump -u root -p --no-data bankdb > schema.sql    # শুধু গঠন
-    mysqldump -u root -p bankdb | gzip > bankdb.sql.gz    # compress করে
-    mysqldump -u root -p --single-transaction bankdb > bankdb.sql  # hot backup
-    ```
+কাজের বাড়তি কিছু option
+```bash
+mysqldump -u root -p --all-databases > all.sql        # সব ডাটাবেজ
+mysqldump -u root -p bankdb employee > emp.sql        # একটি টেবিল
+mysqldump -u root -p --no-data bankdb > schema.sql    # শুধু গঠন
+mysqldump -u root -p bankdb | gzip > bankdb.sql.gz    # compress করে
+mysqldump -u root -p --single-transaction bankdb > bankdb.sql  # hot backup
+```
 
-    Points to note
-    - `--single-transaction` দিলে ব্যাক আপ চলাকালে ডাটাবেজ চালু রাখা যায় (`hot backup`), টেবিল lock হয় না। চালু ব্যাংকিং সিস্টেমে এটি জরুরি।
-    - ব্যাক আপ ফাইল **অন্য মেশিনে বা offsite** রাখুন — একই ডিস্কে রাখলে ডিস্ক নষ্ট হলে ব্যাক আপও হারাবে।
-    - নিয়মিত **restore করে পরীক্ষা করুন**। যে ব্যাক আপ কখনো restore করা হয়নি, সেটি ব্যাক আপ নয়।
+Points to note
+- `--single-transaction` দিলে ব্যাক আপ চলাকালে ডাটাবেজ চালু রাখা যায় (`hot backup`), টেবিল lock হয় না। চালু ব্যাংকিং সিস্টেমে এটি জরুরি।
+- ব্যাক আপ ফাইল **অন্য মেশিনে বা offsite** রাখুন — একই ডিস্কে রাখলে ডিস্ক নষ্ট হলে ব্যাক আপও হারাবে।
+- নিয়মিত **restore করে পরীক্ষা করুন**। যে ব্যাক আপ কখনো restore করা হয়নি, সেটি ব্যাক আপ নয়।
 
-9. **Describe what are the ways for no data loss?** *[RAKUB Assistant Database Administrator 2020 compact it 1015-1016 (ET: E-Zone)]*
+## 9. Describe what are the ways for no data loss? *[RAKUB Assistant Database Administrator 2020 compact it 1015-1016 (ET: E-Zone)]*
 
-    Answer: "No data loss" means an `RPO` (Recovery Point Objective) of zero — not one committed transaction is lost. No single technique achieves it; it takes several layers, because the different causes of loss need different defences.
+Answer: "No data loss" means an `RPO` (Recovery Point Objective) of zero — not one committed transaction is lost. No single technique achieves it; it takes several layers, because the different causes of loss need different defences.
 
-    **1 — Synchronous replication to a standby server**
-    The primary waits for the standby to confirm each write **before** telling the application the commit succeeded. If the primary dies, the standby already holds every committed transaction.
-    ```
-       Asynchronous : standby lags by seconds -> those seconds are LOST
-       Synchronous  : standby confirmed first -> ZERO loss
-    ```
-    The price is latency on every commit, so the two sites must be close on the network.
+**1 — Synchronous replication to a standby server**
+The primary waits for the standby to confirm each write **before** telling the application the commit succeeded. If the primary dies, the standby already holds every committed transaction.
+```
+   Asynchronous : standby lags by seconds -> those seconds are LOST
+   Synchronous  : standby confirmed first -> ZERO loss
+```
+The price is latency on every commit, so the two sites must be close on the network.
 
-    **2 — Clustering with automatic failover**
-    Oracle Data Guard, SQL Server Always On, or MySQL InnoDB Cluster. The standby is promoted within seconds, so downtime (`RTO`) stays small as well.
+**2 — Clustering with automatic failover**
+Oracle Data Guard, SQL Server Always On, or MySQL InnoDB Cluster. The standby is promoted within seconds, so downtime (`RTO`) stays small as well.
 
-    **3 — Disk redundancy — RAID 1 or RAID 10**
-    Plus redundant controllers and power supplies, so a single disk failure never reaches the database at all.
+**3 — Disk redundancy — RAID 1 or RAID 10**
+Plus redundant controllers and power supplies, so a single disk failure never reaches the database at all.
 
-    **4 — Continuous transaction logging and log shipping**
-    Every change is written to the log **before** being applied, and logs are shipped continuously. This is what enables `point-in-time recovery` — restore the last full backup, then replay the log up to the moment just before the damage.
+**4 — Continuous transaction logging and log shipping**
+Every change is written to the log **before** being applied, and logs are shipped continuously. This is what enables `point-in-time recovery` — restore the last full backup, then replay the log up to the moment just before the damage.
 
-    **5 — Regular backups, offsite and immutable**
-    - `Full` backup — a complete copy; consistent and fast to restore.
-    - `Differential` — changes since the last full backup; restore needs full + latest differential.
-    - `Incremental` — changes since the last backup of any type; smallest, but restore needs full + every incremental.
-    - Keep copies **offline or immutable**, because ransomware deliberately attacks reachable backup drives.
+**5 — Regular backups, offsite and immutable**
+- `Full` backup — a complete copy; consistent and fast to restore.
+- `Differential` — changes since the last full backup; restore needs full + latest differential.
+- `Incremental` — changes since the last backup of any type; smallest, but restore needs full + every incremental.
+- Keep copies **offline or immutable**, because ransomware deliberately attacks reachable backup drives.
 
-    **6 — Operational controls**
-    Least-privilege access so a junior user cannot `DROP` a table, change control on production, and `soft delete` (an `is_active` flag) instead of real deletes for business records.
+**6 — Operational controls**
+Least-privilege access so a junior user cannot `DROP` a table, change control on production, and `soft delete` (an `is_active` flag) instead of real deletes for business records.
 
-    **7 — Tested restore drills**
-    The only proof that any of the above works.
+**7 — Tested restore drills**
+The only proof that any of the above works.
 
-    Why one technique is never enough
-    ```
-       Disk fails        -> RAID handles it
-       Server fails      -> synchronous standby handles it
-       Site burns down   -> remote DR site handles it
-       Someone runs a wrong DELETE
-                         -> replication COPIES the mistake instantly.
-                            Only transaction logs + point-in-time
-                            recovery can undo it.
-       Ransomware        -> replication copies the encryption too.
-                            Only an immutable offline backup survives.
-    ```
+Why one technique is never enough
+```
+   Disk fails        -> RAID handles it
+   Server fails      -> synchronous standby handles it
+   Site burns down   -> remote DR site handles it
+   Someone runs a wrong DELETE
+                     -> replication COPIES the mistake instantly.
+                        Only transaction logs + point-in-time
+                        recovery can undo it.
+   Ransomware        -> replication copies the encryption too.
+                        Only an immutable offline backup survives.
+```
 
-    Points to note
-    - **Replication is not a backup.** It protects against hardware and site failure, but it faithfully copies human error and malware. Both layers are required.
-    - A transaction still in flight when the server dies was never committed, so losing it is correct — that is `atomicity` working as designed. Zero data loss refers only to **committed** transactions.
+Points to note
+- **Replication is not a backup.** It protects against hardware and site failure, but it faithfully copies human error and malware. Both layers are required.
+- A transaction still in flight when the server dies was never committed, so losing it is correct — that is `atomicity` working as designed. Zero data loss refers only to **committed** transactions.
 
-## PL/SQL & Database Triggers (7)
+# PL/SQL & Database Triggers (7)
 
-1. **Explain Database Trigger with example.** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
+## 1. Explain Database Trigger with example. *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
 
    Answer: A `trigger` is a stored procedure that runs **automatically** when an `INSERT`, `UPDATE` or `DELETE` occurs on a table. It is used to automate actions and to help keep data consistent. Nobody calls it — the database fires it by itself, and that is the difference from an ordinary stored procedure, which must be called.
 
@@ -17188,7 +17485,7 @@ Answer:
    - **Never let a trigger update the same table it fires on.** An `AFTER INSERT ON Student` that runs `UPDATE Student` causes recursion, and MySQL rejects it outright. Use a `BEFORE` trigger with `SET NEW.col` instead.
    - Triggers are invisible to anyone reading only the application code, so document every one. List them with `SHOW TRIGGERS;` (MySQL) or by querying `sys.triggers` (SQL Server).
 
-2. **Database program with base and high- level language (SQL) to find out the interest rate from the given database table.** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 321 (ET: N/A)]*
+## 2. Database program with base and high- level language (SQL) to find out the interest rate from the given database table. *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 321 (ET: N/A)]*
 
    Answer: The question asks for the same job done two ways — directly in `SQL` (the high-level, declarative language) and inside a `PL/SQL` block (the procedural language built on top of it).
 
@@ -17265,7 +17562,7 @@ Answer:
    Points to note
    - `SELECT ... INTO` is the PL/SQL way of putting a query result into a variable. It raises `NO_DATA_FOUND` if nothing matches and `TOO_MANY_ROWS` if more than one row matches — which is exactly why the `EXCEPTION` block matters.
 
-3. **(c) Define dynamic SQL and trigger with examples.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 693 (ET: N/A)]*
+## 3. (c) Define dynamic SQL and trigger with examples. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 693 (ET: N/A)]*
 
    Answer: **Dynamic SQL**
 
@@ -17322,7 +17619,7 @@ Answer:
    | Who runs it | The program, explicitly | The DBMS, automatically |
    | Purpose | Flexibility when the query is unknown in advance | Enforce rules, audit, synchronise tables |
 
-4. **(a) What is the purpose of database trigger? Explain with an example.** *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 887 (ET: N/A)]*
+## 4. (a) What is the purpose of database trigger? Explain with an example. *[BPSC (Security Services Division) Assistant Programmer 13.12.2021 compact it 887 (ET: N/A)]*
 
    Answer: The `purpose` of a database trigger is to make the database **react automatically** to a data change, so that a rule is enforced no matter which application, script or user caused it. Triggers are used to automate actions and to help keep data consistent.
 
@@ -17381,7 +17678,7 @@ Answer:
    - The key word in the purpose is **automatic**. A stored procedure does the same work but must be called; if a developer forgets to call it, the rule silently does not apply. A trigger cannot be forgotten.
    - The trade-off is that triggers are hidden from anyone reading only the application code, which makes bugs hard to trace. Document every trigger.
 
-5. **Suppose, ‘Employee’ table (emp_id, emp_name, dept_id, salary) and ‘Department’ table (dept_id, dept_name, increment_dept). Create a tigger to increment the salary of the employee by 10% whose salary is above 30000.** *[PGCB Assistant Engineer (CSE) 30.09.2021 compact it 862 (ET: BUET)]*
+## 5. Suppose, ‘Employee’ table (emp_id, emp_name, dept_id, salary) and ‘Department’ table (dept_id, dept_name, increment_dept). Create a tigger to increment the salary of the employee by 10% whose salary is above 30000. *[PGCB Assistant Engineer (CSE) 30.09.2021 compact it 862 (ET: BUET)]*
 
    Answer: The rule is "increase salary by 10% for employees already earning above 30,000". The cleanest way is a `BEFORE UPDATE` row-level trigger, so the increased value is written directly instead of firing a second update on the same table.
 
@@ -17449,7 +17746,7 @@ Answer:
    - Writing this as `AFTER UPDATE` with `UPDATE Employee SET ...` inside would be **wrong**: a trigger that updates the table it fires on causes recursion, and MySQL rejects it with "Can't update table ... in stored function/trigger".
    - The `Department.increment_dept` column suggests a variant where each department has its own rate. The trigger would then read it first: `SELECT increment_dept INTO v_rate FROM Department WHERE dept_id = NEW.dept_id;` and multiply by that.
 
-6. **(b) Describe the application of trigger in database.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 795 (ET: N/A)]*
+## 6. (b) Describe the application of trigger in database. *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 795 (ET: N/A)]*
 
    Answer: A `trigger` runs automatically on `INSERT`, `UPDATE` or `DELETE`, which makes it the right tool whenever a rule must hold **no matter which application touches the data**.
 
@@ -17510,7 +17807,7 @@ Answer:
    - The big advantage: the rule lives **in the database**, so it applies to every application, every script and every manual query. An application-level check can be bypassed by connecting with a SQL client; a trigger cannot.
    - The costs: triggers are invisible to anyone reading only the application code, they slow down every DML statement on that table, and a chain where trigger A fires trigger B which fires A again causes infinite recursion. Document them and keep them short.
 
-7. **Write a program in pl/SQL to find the heighest paid employees from employee table and store the data in HighestPaidEmp table.** *[Dutch Bangla Bank Ltd. Probationary Officer (Software) 2018 compact it 1199 (ET: N/A)]*
+## 7. Write a program in pl/SQL to find the heighest paid employees from employee table and store the data in HighestPaidEmp table. *[Dutch Bangla Bank Ltd. Probationary Officer (Software) 2018 compact it 1199 (ET: N/A)]*
 
    Answer: `PL/SQL` (Procedural Language extensions to SQL) adds variables, `IF`, loops and exception handling to SQL, so the whole job can be done in one block inside the database.
 
@@ -17611,9 +17908,9 @@ Answer:
    - `Employee.salary%TYPE` makes the variable take the column's exact data type. If the column is later widened, the code still compiles — a habit worth keeping.
    - For a large table, Method 1 is far faster: one SQL statement instead of a row-by-row loop. The PL/SQL version is shown because the question asks for a *program*, and because it demonstrates cursors and exception handling.
 
-## SQL Joins & Operations (7)
+# SQL Joins & Operations (7)
 
-1. **Which join is used for including not matching all records with output?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
+## 1. Which join is used for including not matching all records with output? *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
 
    Answer: An `OUTER JOIN` — and if **all** non-matching records from **both** tables must appear, specifically a `FULL JOIN` (FULL OUTER JOIN).
 
@@ -17669,7 +17966,7 @@ Answer:
    - If the question says "include all non-matching records" without naming a side, the answer is **FULL OUTER JOIN**. If it says "all records from the left table", it is **LEFT OUTER JOIN**.
    - PostgreSQL, Oracle and SQL Server support `FULL JOIN` directly; **MySQL does not**, so the `UNION` form above is the standard workaround.
 
-2. **What are the different types of join in SQL?** *[DESCO Assistant Engineer 20.05.2023 compact it 580 (ET: DESCO)]*
+## 2. What are the different types of join in SQL? *[DESCO Assistant Engineer 20.05.2023 compact it 580 (ET: DESCO)]*
 
    Answer: A `JOIN` combines data from two or more tables based on a **related column** between them. Because normalization splits data across tables to avoid redundancy, a join is what puts the pieces back together for a query.
 
@@ -17765,7 +18062,7 @@ Answer:
    Points to note
    - `INNER JOIN` loses unmatched rows on **both** sides. When a question says "include records that do not match", an **outer** join is required.
 
-3. **Left joning and inner joining of a table.** *[BTCL Assistant Manager (Technical) 2023 compact it 594 (ET: BUET)]*
+## 3. Left joning and inner joining of a table. *[BTCL Assistant Manager (Technical) 2023 compact it 594 (ET: BUET)]*
 
    Answer: The two differ in one thing: whether rows **without a match** are kept or thrown away.
 
@@ -17844,7 +18141,7 @@ Answer:
    - `LEFT JOIN` and `LEFT OUTER JOIN` mean exactly the same thing; `OUTER` is optional.
    - Putting a condition on the right table in `WHERE` instead of `ON` silently turns a LEFT JOIN back into an INNER JOIN, because `NULL` fails the test. Keep right-table conditions in the `ON` clause.
 
-4. **What is inner join? Explain with syntax and example.** *[Bangladesh Television Assistant Programmer 2019 compact it 1065 (ET: N/A)]*
+## 4. What is inner join? Explain with syntax and example. *[Bangladesh Television Assistant Programmer 2019 compact it 1065 (ET: N/A)]*
 
    Answer: An `INNER JOIN` returns only the rows that have **matching values in both tables**. Rows with no match on either side are dropped completely. The keyword `JOIN` on its own means exactly the same thing.
 
@@ -17907,7 +18204,7 @@ Answer:
    - Forgetting the `ON` clause produces a `CROSS JOIN` — every row paired with every row. With 1,000 and 1,000 rows that is a million rows, which is the classic cause of a query that never finishes.
    - Use table aliases (`s`, `sc`). They shorten the query and become **required** when a column name exists in both tables.
 
-5. **(b) Explain JOIN and INNER-JOIN procedure.** *[BPSC Assistant Programmer (ICT) 2019 compact it 1143 (ET: N/A)]*
+## 5. (b) Explain JOIN and INNER-JOIN procedure. *[BPSC Assistant Programmer (ICT) 2019 compact it 1143 (ET: N/A)]*
 
    Answer: **JOIN**
 
@@ -17977,7 +18274,7 @@ Answer:
    - Joining three tables simply chains the operation: `FROM A JOIN B ON ... JOIN C ON ...`.
    - For speed, the columns used in the `ON` condition should be indexed. A join on an unindexed column forces the database to scan the whole table for every row.
 
-6. **Define: (i) Left outer join (ii) Right outer join (iii) Full outer join (iv) One to many and (v) Many to many** *[Dutch Bangla Bank Ltd. Probationary Officer (Software) 2018 compact it 1199 (ET: N/A)]*
+## 6. Define: (i) Left outer join (ii) Right outer join (iii) Full outer join (iv) One to many and (v) Many to many *[Dutch Bangla Bank Ltd. Probationary Officer (Software) 2018 compact it 1199 (ET: N/A)]*
 
    Answer: The first three are join types; the last two are relationship cardinalities.
 
@@ -18050,7 +18347,7 @@ Answer:
    Points to note
    - The link between the two halves of this question: a `1 : N` relationship is queried with a **single** join on the foreign key, while an `M : N` relationship needs **two** joins — one into the junction table and one out of it.
 
-7. **What join should use when there is no match between two tables?** *[DESCO Assistant Engineer (CSE) 2016 compact it 1266 (ET: N/A)]*
+## 7. What join should use when there is no match between two tables? *[DESCO Assistant Engineer (CSE) 2016 compact it 1266 (ET: N/A)]*
 
    Answer: An `OUTER JOIN`. Which one depends on **whose** non-matching rows must be kept:
 
@@ -18109,9 +18406,9 @@ Answer:
    - MySQL has no `FULL OUTER JOIN`. Simulate it with `LEFT JOIN ... UNION ... RIGHT JOIN`.
    - The `OUTER` keyword is optional everywhere: `LEFT JOIN` = `LEFT OUTER JOIN`.
 
-## Distributed & Parallel Databases (5)
+# Distributed & Parallel Databases (5)
 
-1. **(খ) Speedup এবং Scaleup চিত্রসহ ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 613 (ET: N/A)]*
+## 1. (খ) Speedup এবং Scaleup চিত্রসহ ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 613 (ET: N/A)]*
 
    Answer: Speedup and scaleup are the two standard measures used to judge how well a parallel or distributed database performs as resources are added.
 
@@ -18139,7 +18436,7 @@ Answer:
    ```
    - A flat line means perfect (linear) scaleup: the system handles N times the data in the same time using N times the processors.
 
-2. **(ক) Data Fragmentation কী? ব্যাখ্যা করুন।** *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 613 (ET: N/A)]*
+## 2. (ক) Data Fragmentation কী? ব্যাখ্যা করুন। *[17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 613 (ET: N/A)]*
 
     Answer: `Data fragmentation` হলো একটি relation-কে ছোট ছোট অংশে ভাগ করা, যাতে প্রতিটি অংশ সেই site-এ রাখা যায় যেখানে সেটির দরকার বেশি। Distributed database-এ এটি একটি মূল কৌশল।
 
@@ -18205,7 +18502,7 @@ Answer:
 
    *Three kinds: **horizontal** fragmentation splits by **rows** (all Dhaka customers at the Dhaka site); **vertical** splits by **columns** (payroll columns in one place, contact columns in another); **mixed** combines both. The rule is that the original relation must be reconstructable — by UNION for horizontal, by JOIN on the key for vertical. (Diagram: GeeksforGeeks, "Distributed Database System".)*
 
-3. **What is distributed database?** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 compact it 660 (ET: N/A)]*
+## 3. What is distributed database? *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 compact it 660 (ET: N/A)]*
 
     Answer: A `distributed database system (DDBS)` is a collection of databases spread across **different physical locations** and connected by a network. The data is stored at multiple sites but **appears to users as a single database**.
 
@@ -18252,7 +18549,7 @@ Answer:
 
    *A distributed database stores data on **several machines**, often in different locations, while presenting a **single logical database** to the user. Benefits: data sits near the users who need it, a failed site does not take the system down, and capacity grows by adding sites. Costs: much harder concurrency control, distributed commit, and keeping replicas consistent. (Diagram: GeeksforGeeks, "Distributed Database System".)*
 
-4. **Which of the following distributed database system over centralized database system? (a) Software cost (b) Software complexity (c) Slow response (d) Modular growth** *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
+## 4. Which of the following distributed database system over centralized database system? (a) Software cost (b) Software complexity (c) Slow response (d) Modular growth *[BCC Assistant Programmer 12.02.2021 compact it 812 (ET: BUET)]*
 
     Answer: **(d) Modular growth.**
 
@@ -18293,7 +18590,7 @@ Answer:
     Points to note
     - A reliable way to answer this kind of MCQ: distributed systems trade **more complexity and cost** for **better availability, local speed and easy growth**. Any option naming complexity or cost is a disadvantage; any option naming growth, availability or local speed is an advantage.
 
-5. **Explain the concept distributed DBMS. What are the features of DBMS?** *[Bangladesh Bank Assistant Maintenance Engineer 2019 compact it 1054 (ET: BUET)]*
+## 5. Explain the concept distributed DBMS. What are the features of DBMS? *[Bangladesh Bank Assistant Maintenance Engineer 2019 compact it 1054 (ET: BUET)]*
 
    Answer: A Distributed DBMS (DDBMS) manages a database that is spread across multiple sites while giving users a single, unified view of the data, handling the fragmentation, replication and network communication transparently.
 
@@ -18314,199 +18611,199 @@ Answer:
 
    *Transparency is the goal: the user should not need to know **where** data lives (location transparency), **how** it is split (fragmentation transparency) or **how many copies** exist (replication transparency). (Diagram: GeeksforGeeks, "Distributed Database System".)*
 
-## Database Design & Data Types (3)
+# Database Design & Data Types (3)
 
-1. **An institute wants to create a database table named STUDENT to store student information. The table should include the columns Roll Number, Name, Department, Email, and Admission Date. Specify the most appropriate SQL data type for each column and identify which column should be defined as the Primary Key, giving a brief justification for your choice.** *[Officer (IT) 31 Jul 2026 bscs 03 (ET: N/A)]*
+## 1. An institute wants to create a database table named STUDENT to store student information. The table should include the columns Roll Number, Name, Department, Email, and Admission Date. Specify the most appropriate SQL data type for each column and identify which column should be defined as the Primary Key, giving a brief justification for your choice. *[Officer (IT) 31 Jul 2026 bscs 03 (ET: N/A)]*
 
-    Answer: Choosing the right data type matters: it saves storage, blocks impossible values, and keeps sorting and arithmetic correct.
+Answer: Choosing the right data type matters: it saves storage, blocks impossible values, and keeps sorting and arithmetic correct.
 
-    ```sql
-    CREATE TABLE STUDENT (
-        Roll_Number    INT PRIMARY KEY,
-        Name           VARCHAR(100) NOT NULL,
-        Department     VARCHAR(50),
-        Email          VARCHAR(100) UNIQUE,
-        Admission_Date DATE
-    );
-    ```
+```sql
+CREATE TABLE STUDENT (
+    Roll_Number    INT PRIMARY KEY,
+    Name           VARCHAR(100) NOT NULL,
+    Department     VARCHAR(50),
+    Email          VARCHAR(100) UNIQUE,
+    Admission_Date DATE
+);
+```
 
-    Why each type was chosen
+Why each type was chosen
 
-    | Column | Data type | Reason |
-    |---|---|---|
-    | `Roll_Number` | `INT` | A whole number, used as the identifier. `INT` is small, fast and indexes well. Made the `PRIMARY KEY`, so it is automatically `UNIQUE` and `NOT NULL`. |
-    | `Name` | `VARCHAR(100)` | Names vary in length. `VARCHAR` stores only the characters actually used, unlike `CHAR` which is stored at its full defined length. |
-    | `Department` | `VARCHAR(50)` | Also variable length — "CSE" and "Electrical and Electronic Engineering" both fit. |
-    | `Email` | `VARCHAR(100)` | Variable length; marked `UNIQUE` so no two students share an address. |
-    | `Admission_Date` | `DATE` | A real date type in `YYYY-MM-DD` form. Storing it as text would break sorting and date arithmetic. |
+| Column | Data type | Reason |
+|---|---|---|
+| `Roll_Number` | `INT` | A whole number, used as the identifier. `INT` is small, fast and indexes well. Made the `PRIMARY KEY`, so it is automatically `UNIQUE` and `NOT NULL`. |
+| `Name` | `VARCHAR(100)` | Names vary in length. `VARCHAR` stores only the characters actually used, unlike `CHAR` which is stored at its full defined length. |
+| `Department` | `VARCHAR(50)` | Also variable length — "CSE" and "Electrical and Electronic Engineering" both fit. |
+| `Email` | `VARCHAR(100)` | Variable length; marked `UNIQUE` so no two students share an address. |
+| `Admission_Date` | `DATE` | A real date type in `YYYY-MM-DD` form. Storing it as text would break sorting and date arithmetic. |
 
-    Inserting and checking
-    ```sql
-    INSERT INTO STUDENT VALUES
-    (101, 'Karim Uddin', 'CSE', 'karim@univ.edu', '2024-01-15'),
-    (102, 'Rahim Mia',   'EEE', 'rahim@univ.edu', '2024-01-16');
+Inserting and checking
+```sql
+INSERT INTO STUDENT VALUES
+(101, 'Karim Uddin', 'CSE', 'karim@univ.edu', '2024-01-15'),
+(102, 'Rahim Mia',   'EEE', 'rahim@univ.edu', '2024-01-16');
 
-    SELECT * FROM STUDENT;
-    ```
-    ```
-       Roll_Number | Name        | Department | Email          | Admission_Date
-       ------------+-------------+------------+----------------+---------------
-          101      | Karim Uddin | CSE        | karim@univ.edu | 2024-01-15
-          102      | Rahim Mia   | EEE        | rahim@univ.edu | 2024-01-16
-    ```
+SELECT * FROM STUDENT;
+```
+```
+   Roll_Number | Name        | Department | Email          | Admission_Date
+   ------------+-------------+------------+----------------+---------------
+      101      | Karim Uddin | CSE        | karim@univ.edu | 2024-01-15
+      102      | Rahim Mia   | EEE        | rahim@univ.edu | 2024-01-16
+```
 
-    What the right types give you
-    ```sql
-    -- DATE makes this possible; text would not sort correctly
-    SELECT * FROM STUDENT WHERE Admission_Date >= '2024-01-01'
-    ORDER BY Admission_Date;
+What the right types give you
+```sql
+-- DATE makes this possible; text would not sort correctly
+SELECT * FROM STUDENT WHERE Admission_Date >= '2024-01-01'
+ORDER BY Admission_Date;
 
-    -- INT makes arithmetic and range checks natural
-    SELECT * FROM STUDENT WHERE Roll_Number BETWEEN 100 AND 200;
-    ```
+-- INT makes arithmetic and range checks natural
+SELECT * FROM STUDENT WHERE Roll_Number BETWEEN 100 AND 200;
+```
 
-    A fuller version with more safeguards
-    ```sql
-    CREATE TABLE STUDENT (
-        Roll_Number    INT PRIMARY KEY,
-        Name           VARCHAR(100) NOT NULL,
-        Department     VARCHAR(50)  NOT NULL,
-        Email          VARCHAR(100) UNIQUE,
-        Admission_Date DATE DEFAULT (CURRENT_DATE),
-        CHECK (Email LIKE '%@%')
-    );
-    ```
+A fuller version with more safeguards
+```sql
+CREATE TABLE STUDENT (
+    Roll_Number    INT PRIMARY KEY,
+    Name           VARCHAR(100) NOT NULL,
+    Department     VARCHAR(50)  NOT NULL,
+    Email          VARCHAR(100) UNIQUE,
+    Admission_Date DATE DEFAULT (CURRENT_DATE),
+    CHECK (Email LIKE '%@%')
+);
+```
 
-    Points to note
-    - A **phone number** would be `VARCHAR`, not `INT`, because it can begin with `0` and `INT` would strip that leading zero. The same reasoning applies to post codes and national ID numbers.
-    - Always pick the **narrowest type that fits**. `VARCHAR(255)` for a department name wastes space and throws away the type safety you were trying to gain.
+Points to note
+- A **phone number** would be `VARCHAR`, not `INT`, because it can begin with `0` and `INT` would strip that leading zero. The same reasoning applies to post codes and national ID numbers.
+- Always pick the **narrowest type that fits**. `VARCHAR(255)` for a department name wastes space and throws away the type safety you were trying to gain.
 
-2. **(c) Describe the difference between CHAR and VARCHAR data type.** *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 795 (ET: N/A)]*
+## 2. (c) Describe the difference between CHAR and VARCHAR data type. *[BPSC Workshop Maintenance Engineer (CSE) 2021 compact it 795 (ET: N/A)]*
 
-    Answer: Both store text, but one is **fixed length** and the other is **variable length**.
+Answer: Both store text, but one is **fixed length** and the other is **variable length**.
 
-    - `CHAR(n)` stores character strings of **fixed length**. Values are stored at the length you defined when creating the column.
-    - `VARCHAR(n)` stores strings of **variable length**, where `n` is only a **maximum**. Each value is stored at its actual length.
+- `CHAR(n)` stores character strings of **fixed length**. Values are stored at the length you defined when creating the column.
+- `VARCHAR(n)` stores strings of **variable length**, where `n` is only a **maximum**. Each value is stored at its actual length.
 
-    | Aspect | CHAR | VARCHAR |
-    |---|---|---|
-    | Length behaviour | Fixed at the defined length | Up to the defined maximum |
-    | Storage basis | The **defined** length and the character set | The **actual** value length, plus some length information |
-    | Best fit | Data of consistent length | Data whose length varies |
-    | Storage efficiency | Good when lengths are consistent | Often more efficient when lengths vary |
+| Aspect | CHAR | VARCHAR |
+|---|---|---|
+| Length behaviour | Fixed at the defined length | Up to the defined maximum |
+| Storage basis | The **defined** length and the character set | The **actual** value length, plus some length information |
+| Best fit | Data of consistent length | Data whose length varies |
+| Storage efficiency | Good when lengths are consistent | Often more efficient when lengths vary |
 
-    How the storage differs
-    ```
-       CHAR(10) storing "CSE"
-          +---+---+---+---+---+---+---+---+---+---+
-          | C | S | E |   |   |   |   |   |   |   |   <- padded to 10
-          +---+---+---+---+---+---+---+---+---+---+
-          always takes the full defined length
+How the storage differs
+```
+   CHAR(10) storing "CSE"
+      +---+---+---+---+---+---+---+---+---+---+
+      | C | S | E |   |   |   |   |   |   |   |   <- padded to 10
+      +---+---+---+---+---+---+---+---+---+---+
+      always takes the full defined length
 
-       VARCHAR(10) storing "CSE"
-          +---+---+---+---+
-          | 3 | C | S | E |    <- 3 characters + a small length marker
-          +---+---+---+---+
-          takes only what the value needs
-    ```
+   VARCHAR(10) storing "CSE"
+      +---+---+---+---+
+      | 3 | C | S | E |    <- 3 characters + a small length marker
+      +---+---+---+---+
+      takes only what the value needs
+```
 
-    When to use which
-    ```sql
-    CREATE TABLE Student (
-        roll       INT PRIMARY KEY,
-        name       VARCHAR(100),   -- names vary a lot -> VARCHAR
-        gender     CHAR(1),        -- always exactly 'M' or 'F' -> CHAR
-        country    CHAR(2),        -- ISO code: 'BD', 'IN' -> CHAR
-        nid        CHAR(17),       -- always 17 digits -> CHAR
-        address    VARCHAR(200)    -- varies wildly -> VARCHAR
-    );
-    ```
-    - Use `CHAR` when **every value really is the same length** — a one-letter code, a two-letter country code, a fixed-format id.
-    - Use `VARCHAR` for anything that varies — names, addresses, emails, descriptions.
+When to use which
+```sql
+CREATE TABLE Student (
+    roll       INT PRIMARY KEY,
+    name       VARCHAR(100),   -- names vary a lot -> VARCHAR
+    gender     CHAR(1),        -- always exactly 'M' or 'F' -> CHAR
+    country    CHAR(2),        -- ISO code: 'BD', 'IN' -> CHAR
+    nid        CHAR(17),       -- always 17 digits -> CHAR
+    address    VARCHAR(200)    -- varies wildly -> VARCHAR
+);
+```
+- Use `CHAR` when **every value really is the same length** — a one-letter code, a two-letter country code, a fixed-format id.
+- Use `VARCHAR` for anything that varies — names, addresses, emails, descriptions.
 
-    Points to note
-    - Using `CHAR(100)` for a name would reserve 100 characters for every row even when the name is 8 characters long. Over a million rows that is a very large waste.
-    - Using `VARCHAR(1)` for a gender flag adds a length marker to every single value for no benefit. That is where `CHAR` wins.
-    - A common mistake is choosing `CHAR` "because it is faster". The real deciding question is simply: **is the length of this data always the same?**
+Points to note
+- Using `CHAR(100)` for a name would reserve 100 characters for every row even when the name is 8 characters long. Over a million rows that is a very large waste.
+- Using `VARCHAR(1)` for a gender flag adds a length marker to every single value for no benefit. That is where `CHAR` wins.
+- A common mistake is choosing `CHAR` "because it is faster". The real deciding question is simply: **is the length of this data always the same?**
 
-3. **What is the domain in a relational database? Explain with an example. Show how you would use Alter table SQL command to add a domain on a database table.** *[BPSC Assistant Programmer (Ministry of Health) 2021 compact it 916 (ET: N/A)]*
+## 3. What is the domain in a relational database? Explain with an example. Show how you would use Alter table SQL command to add a domain on a database table. *[BPSC Assistant Programmer (Ministry of Health) 2021 compact it 916 (ET: N/A)]*
 
-    Answer: A `domain` in a relational database is the **set of valid values that an attribute is allowed to take**. Domains are defined by the data type associated with the attribute — together with any extra restriction placed on it.
+Answer: A `domain` in a relational database is the **set of valid values that an attribute is allowed to take**. Domains are defined by the data type associated with the attribute — together with any extra restriction placed on it.
 
-    `Domain integrity` is the rule that every value in a tuple must be **atomic** and must come from that attribute's domain.
+`Domain integrity` is the rule that every value in a tuple must be **atomic** and must come from that attribute's domain.
 
-    Example
-    ```
-       STUDENT(ROLL_NO, NAME, AGE, GENDER, EMAIL)
+Example
+```
+   STUDENT(ROLL_NO, NAME, AGE, GENDER, EMAIL)
 
-       Attribute | Domain
-       ----------+--------------------------------------------
-       ROLL_NO   | positive integers
-       NAME      | character strings up to 50 characters
-       AGE       | integers between 18 and 60
-       GENDER    | exactly one of { 'M', 'F' }
-       EMAIL     | strings containing '@'
+   Attribute | Domain
+   ----------+--------------------------------------------
+   ROLL_NO   | positive integers
+   NAME      | character strings up to 50 characters
+   AGE       | integers between 18 and 60
+   GENDER    | exactly one of { 'M', 'F' }
+   EMAIL     | strings containing '@'
 
-       AGE = 200      -> OUTSIDE the domain -> rejected
-       GENDER = 'X'   -> OUTSIDE the domain -> rejected
-       AGE = 25       -> inside the domain  -> accepted
-    ```
-    The common data types that define domains are numeric, character, boolean, and date/time/money types.
+   AGE = 200      -> OUTSIDE the domain -> rejected
+   GENDER = 'X'   -> OUTSIDE the domain -> rejected
+   AGE = 25       -> inside the domain  -> accepted
+```
+The common data types that define domains are numeric, character, boolean, and date/time/money types.
 
-    How a domain is enforced in SQL
-    The data type gives the broad domain; a `CHECK` constraint narrows it to the exact allowed set.
-    ```sql
-    CREATE TABLE Student (
-        roll_no INT PRIMARY KEY,
-        name    VARCHAR(50) NOT NULL,
-        age     INT CHECK (age BETWEEN 18 AND 60),
-        gender  CHAR(1) CHECK (gender IN ('M','F')),
-        email   VARCHAR(100) CHECK (email LIKE '%@%')
-    );
-    ```
+How a domain is enforced in SQL
+The data type gives the broad domain; a `CHECK` constraint narrows it to the exact allowed set.
+```sql
+CREATE TABLE Student (
+    roll_no INT PRIMARY KEY,
+    name    VARCHAR(50) NOT NULL,
+    age     INT CHECK (age BETWEEN 18 AND 60),
+    gender  CHAR(1) CHECK (gender IN ('M','F')),
+    email   VARCHAR(100) CHECK (email LIKE '%@%')
+);
+```
 
-    **Adding a domain to an existing table with `ALTER TABLE`**
-    ```sql
-    -- add a CHECK constraint to restrict the domain of an existing column
-    ALTER TABLE Student
-    ADD CONSTRAINT chk_age CHECK (age BETWEEN 18 AND 60);
+**Adding a domain to an existing table with `ALTER TABLE`**
+```sql
+-- add a CHECK constraint to restrict the domain of an existing column
+ALTER TABLE Student
+ADD CONSTRAINT chk_age CHECK (age BETWEEN 18 AND 60);
 
-    -- restrict gender to two values
-    ALTER TABLE Student
-    ADD CONSTRAINT chk_gender CHECK (gender IN ('M','F'));
+-- restrict gender to two values
+ALTER TABLE Student
+ADD CONSTRAINT chk_gender CHECK (gender IN ('M','F'));
 
-    -- add a new column together with its domain
-    ALTER TABLE Student
-    ADD COLUMN cgpa DECIMAL(3,2) CHECK (cgpa BETWEEN 0.00 AND 4.00);
+-- add a new column together with its domain
+ALTER TABLE Student
+ADD COLUMN cgpa DECIMAL(3,2) CHECK (cgpa BETWEEN 0.00 AND 4.00);
 
-    -- remove a domain restriction later
-    ALTER TABLE Student DROP CONSTRAINT chk_age;
-    ```
+-- remove a domain restriction later
+ALTER TABLE Student DROP CONSTRAINT chk_age;
+```
 
-    Testing it
-    ```
-       INSERT INTO Student VALUES (101,'Karim',25,'M','karim@univ.edu');
-           -> ACCEPTED, every value is inside its domain
+Testing it
+```
+   INSERT INTO Student VALUES (101,'Karim',25,'M','karim@univ.edu');
+       -> ACCEPTED, every value is inside its domain
 
-       INSERT INTO Student VALUES (102,'Rahim',200,'M','rahim@univ.edu');
-           -> REJECTED: CHECK constraint 'chk_age' violated
+   INSERT INTO Student VALUES (102,'Rahim',200,'M','rahim@univ.edu');
+       -> REJECTED: CHECK constraint 'chk_age' violated
 
-       INSERT INTO Student VALUES (103,'Jolil',22,'X','jolil@univ.edu');
-           -> REJECTED: CHECK constraint 'chk_gender' violated
-    ```
+   INSERT INTO Student VALUES (103,'Jolil',22,'X','jolil@univ.edu');
+       -> REJECTED: CHECK constraint 'chk_gender' violated
+```
 
-    Points to note
-    - Some databases (PostgreSQL, standard SQL) support a true `CREATE DOMAIN` statement, which defines a named reusable domain:
-    ```sql
-    CREATE DOMAIN age_domain AS INT CHECK (VALUE BETWEEN 18 AND 60);
-    ALTER TABLE Student ALTER COLUMN age TYPE age_domain;
-    ```
-    MySQL does not support `CREATE DOMAIN`, so a `CHECK` constraint on the column is the usual way there.
-    - Name your constraints (`chk_age`). It makes the error message readable and lets you drop the constraint by name later.
+Points to note
+- Some databases (PostgreSQL, standard SQL) support a true `CREATE DOMAIN` statement, which defines a named reusable domain:
+```sql
+CREATE DOMAIN age_domain AS INT CHECK (VALUE BETWEEN 18 AND 60);
+ALTER TABLE Student ALTER COLUMN age TYPE age_domain;
+```
+MySQL does not support `CREATE DOMAIN`, so a `CHECK` constraint on the column is the usual way there.
+- Name your constraints (`chk_age`). It makes the error message readable and lets you drop the constraint by name later.
 
-## NoSQL, NewSQL & Modern Databases (2)
+# NoSQL, NewSQL & Modern Databases (2)
 
-1. **What are the limitations of DBMS and how to related newsql with SQL and No-SQL.** *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 compact it 1332 (ET: BUET)]*
+## 1. What are the limitations of DBMS and how to related newsql with SQL and No-SQL. *[Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025 compact it 1332 (ET: BUET)]*
 
    Answer: **Limitations of a traditional DBMS (relational)**
 
@@ -18556,7 +18853,7 @@ Answer:
 
    *Relational databases scale **vertically** and struggle with very large distributed workloads; NoSQL scales out but gives up joins and strong consistency. **NewSQL** aims at both — the horizontal scalability of NoSQL with the ACID guarantees and SQL interface of a relational system (Google Spanner, CockroachDB, VoltDB). (Diagram: GeeksforGeeks, "CAP Theorem".)*
 
-2. **Write difference between relational database and NoSQL database.** *[Sonali Bank Ltd. Officer IT 2021 compact it 909 (ET: N/A)]*
+## 2. Write difference between relational database and NoSQL database. *[Sonali Bank Ltd. Officer IT 2021 compact it 909 (ET: N/A)]*
 
     Answer: The two families are built on different assumptions. `SQL` (relational) databases put **consistency and structure** first; `NoSQL` databases put **scale and flexibility** first.
 
@@ -18603,9 +18900,9 @@ Answer:
 
    *The **CAP theorem** is why the two families differ. A relational database chooses **consistency** and gives ACID, fixed schemas, SQL and joins — ideal for banking. A NoSQL store usually chooses **availability** and gives BASE semantics, flexible or schema-less documents, horizontal scaling and no joins — ideal for huge, fast-changing, loosely structured data. Neither is better; they sit on different corners of the triangle. (Diagram: GeeksforGeeks, "CAP Theorem".)*
 
-## Database Connectivity (JDBC) (2)
+# Database Connectivity (JDBC) (2)
 
-1. **What is JDBC? Explain the steps required to connect a Java application to a MySQL database.** *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
+## 1. What is JDBC? Explain the steps required to connect a Java application to a MySQL database. *[Officer (IT) 31 Jul 2026 bscs 02 (ET: N/A)]*
 
    Answer: `JDBC` stands for **Java Database Connectivity**. It is a standard Java API for connecting Java applications to relational databases. It lets a program run SQL queries and read results, and supports inserts, updates and deletes. It works with MySQL, Oracle, PostgreSQL, SQL Server and others.
 
@@ -18686,101 +18983,101 @@ Answer:
    - `try-with-resources` closes the `Connection`, `Statement` and `ResultSet` automatically. Leaking connections is the most common JDBC bug in real applications.
    - JDBC supports two models: `two-tier` (the client talks straight to the database) and `three-tier` (the client talks to an application server, which talks to the database).
 
-2. **(b) Explain embedded SQL with an appropriate example.** *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 693 (ET: N/A)]*
+## 2. (b) Explain embedded SQL with an appropriate example. *[BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022 compact it 693 (ET: N/A)]*
 
-    Answer: `Embedded SQL` means writing SQL statements **directly inside the source code of a host programming language** such as C, C++, COBOL or Java. It lets a program combine SQL's data power with the host language's loops, conditions and calculations.
+Answer: `Embedded SQL` means writing SQL statements **directly inside the source code of a host programming language** such as C, C++, COBOL or Java. It lets a program combine SQL's data power with the host language's loops, conditions and calculations.
 
-    Why it is used
-    - Plain SQL cannot loop, branch or do complex calculation; a host language cannot talk to a database on its own. Embedding joins the two.
-    - The SQL is **checked at compile time**, so errors are caught before the program runs.
+Why it is used
+- Plain SQL cannot loop, branch or do complex calculation; a host language cannot talk to a database on its own. Embedding joins the two.
+- The SQL is **checked at compile time**, so errors are caught before the program runs.
 
-    How it is written
-    - Every SQL statement is marked with the prefix `EXEC SQL` and ends with a terminator, so the preprocessor can find it among the ordinary code.
-    - `Host variables` are normal program variables used inside SQL. They are declared between `EXEC SQL BEGIN DECLARE SECTION;` and `EXEC SQL END DECLARE SECTION;`.
-    - Inside an SQL statement a host variable is written with a **colon prefix** — `:emp_id`. The colon tells the preprocessor this is a program variable, **not** a table or column name.
+How it is written
+- Every SQL statement is marked with the prefix `EXEC SQL` and ends with a terminator, so the preprocessor can find it among the ordinary code.
+- `Host variables` are normal program variables used inside SQL. They are declared between `EXEC SQL BEGIN DECLARE SECTION;` and `EXEC SQL END DECLARE SECTION;`.
+- Inside an SQL statement a host variable is written with a **colon prefix** — `:emp_id`. The colon tells the preprocessor this is a program variable, **not** a table or column name.
 
-    The preprocessor step
-    ```
-       source.pc  (C + embedded SQL)
-            |
-            v   PRECOMPILER  - finds every EXEC SQL block and
-            |                  replaces it with ordinary function
-            |                  calls to the database library
-       source.c   (pure C)
-            |
-            v   normal C compiler + link with the DB library
-       executable
-    ```
-    This extra step before compilation is what distinguishes embedded SQL from a call-level API such as JDBC or ODBC, where no precompiler is involved.
+The preprocessor step
+```
+   source.pc  (C + embedded SQL)
+        |
+        v   PRECOMPILER  - finds every EXEC SQL block and
+        |                  replaces it with ordinary function
+        |                  calls to the database library
+   source.c   (pure C)
+        |
+        v   normal C compiler + link with the DB library
+   executable
+```
+This extra step before compilation is what distinguishes embedded SQL from a call-level API such as JDBC or ODBC, where no precompiler is involved.
 
-    Worked example — C with embedded SQL
-    ```c
-    #include <stdio.h>
+Worked example — C with embedded SQL
+```c
+#include <stdio.h>
 
-    EXEC SQL BEGIN DECLARE SECTION;
-        int   emp_id;
-        char  emp_name[50];
-        float salary;
-    EXEC SQL END DECLARE SECTION;
+EXEC SQL BEGIN DECLARE SECTION;
+    int   emp_id;
+    char  emp_name[50];
+    float salary;
+EXEC SQL END DECLARE SECTION;
 
-    EXEC SQL INCLUDE SQLCA;          /* status / error area */
+EXEC SQL INCLUDE SQLCA;          /* status / error area */
 
-    int main(void) {
-        EXEC SQL CONNECT TO company USER 'root' USING 'password';
+int main(void) {
+    EXEC SQL CONNECT TO company USER 'root' USING 'password';
 
-        printf("Enter employee id: ");
-        scanf("%d", &emp_id);
+    printf("Enter employee id: ");
+    scanf("%d", &emp_id);
 
-        /* single-row query: SELECT ... INTO host variables */
-        EXEC SQL SELECT name, salary
-                 INTO  :emp_name, :salary
-                 FROM  Employee
-                 WHERE emp_id = :emp_id;
+    /* single-row query: SELECT ... INTO host variables */
+    EXEC SQL SELECT name, salary
+             INTO  :emp_name, :salary
+             FROM  Employee
+             WHERE emp_id = :emp_id;
 
-        if (sqlca.sqlcode == 0)
-            printf("Name: %s   Salary: %.2f\n", emp_name, salary);
-        else
-            printf("No employee found with id %d\n", emp_id);
+    if (sqlca.sqlcode == 0)
+        printf("Name: %s   Salary: %.2f\n", emp_name, salary);
+    else
+        printf("No employee found with id %d\n", emp_id);
 
-        EXEC SQL COMMIT;
-        EXEC SQL DISCONNECT;
-        return 0;
-    }
-    ```
-    - `SELECT ... INTO :host_variable` copies the result straight into the C variables.
-    - `sqlca.sqlcode` reports the outcome: `0` means success, `100` means no row found, a negative value means an error.
+    EXEC SQL COMMIT;
+    EXEC SQL DISCONNECT;
+    return 0;
+}
+```
+- `SELECT ... INTO :host_variable` copies the result straight into the C variables.
+- `sqlca.sqlcode` reports the outcome: `0` means success, `100` means no row found, a negative value means an error.
 
-    Handling many rows — a cursor
-    `SELECT ... INTO` works only when the query returns **one** row. For many rows a `cursor` is needed:
-    ```c
-    EXEC SQL DECLARE emp_cur CURSOR FOR
-             SELECT emp_id, name FROM Employee WHERE dept_id = :dept;
+Handling many rows — a cursor
+`SELECT ... INTO` works only when the query returns **one** row. For many rows a `cursor` is needed:
+```c
+EXEC SQL DECLARE emp_cur CURSOR FOR
+         SELECT emp_id, name FROM Employee WHERE dept_id = :dept;
 
-    EXEC SQL OPEN emp_cur;
-    while (1) {
-        EXEC SQL FETCH emp_cur INTO :emp_id, :emp_name;
-        if (sqlca.sqlcode != 0) break;        /* no more rows */
-        printf("%d  %s\n", emp_id, emp_name);
-    }
-    EXEC SQL CLOSE emp_cur;
-    ```
+EXEC SQL OPEN emp_cur;
+while (1) {
+    EXEC SQL FETCH emp_cur INTO :emp_id, :emp_name;
+    if (sqlca.sqlcode != 0) break;        /* no more rows */
+    printf("%d  %s\n", emp_id, emp_name);
+}
+EXEC SQL CLOSE emp_cur;
+```
 
-    Static vs dynamic embedded SQL
+Static vs dynamic embedded SQL
 
-    | Point | Static embedded SQL | Dynamic embedded SQL |
-    |---|---|---|
-    | Statement known at | Compile time | Run time |
-    | Speed | Faster — parsed and planned once | Slower — parsed each execution |
-    | Flexibility | Low | High |
-    | Example | The `SELECT` above | `EXEC SQL EXECUTE IMMEDIATE :sql_string;` |
+| Point | Static embedded SQL | Dynamic embedded SQL |
+|---|---|---|
+| Statement known at | Compile time | Run time |
+| Speed | Faster — parsed and planned once | Slower — parsed each execution |
+| Flexibility | Low | High |
+| Example | The `SELECT` above | `EXEC SQL EXECUTE IMMEDIATE :sql_string;` |
 
-    Points to note
-    - Embedded SQL is largely historical now — modern applications use call-level APIs such as `JDBC` and `ODBC`, which need no precompiler and work with any database through a driver. Oracle's `Pro*C` and PostgreSQL's `ECPG` are the surviving examples.
-    - In dynamic embedded SQL, never build the statement by joining strings with user input — that is exactly how `SQL injection` happens.
+Points to note
+- Embedded SQL is largely historical now — modern applications use call-level APIs such as `JDBC` and `ODBC`, which need no precompiler and work with any database through a driver. Oracle's `Pro*C` and PostgreSQL's `ECPG` are the surviving examples.
+- In dynamic embedded SQL, never build the statement by joining strings with user input — that is exactly how `SQL injection` happens.
 
-## Relational Keys (Candidate, Super, Primary, Foreign Key) (1)
+# Relational Keys (Candidate, Super, Primary, Foreign Key) (1)
 
-1. **Employee table( NID, Company_ID, Name, Mobile Number). Assume every record has a unique Mobile number. Find the number of super key, candidate key. And give example of two candidate key.** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 399 (ET: BUET)]*
+## 1. Employee table( NID, Company_ID, Name, Mobile Number). Assume every record has a unique Mobile number. Find the number of super key, candidate key. And give example of two candidate key. *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 399 (ET: BUET)]*
 
    Answer: NID (National ID) and Mobile Number are each guaranteed unique per person, so both qualify as minimal unique identifiers.
 
@@ -18798,9 +19095,9 @@ Answer:
 
    - Out of these 12, only the 2 minimal ones (`{NID}` and `{Mobile Number}`) are candidate keys; the rest are super keys but not candidate keys because they carry extra, unnecessary attributes.
 
-## Indexing in DBMS (1)
+# Indexing in DBMS (1)
 
-1. **সূচকের ধরন কি? এখানে প্রশ্নের উত্তর বিষয়ভিত্তিক প্রকার লেখ।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
+## 1. সূচকের ধরন কি? এখানে প্রশ্নের উত্তর বিষয়ভিত্তিক প্রকার লেখ। *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1464 (ET: N/A)]*
 
    Answer: An index is a data structure that speeds up row lookup on a table, at the cost of extra storage and slower writes.
 
@@ -18812,74 +19109,74 @@ Answer:
    - Sparse index - carries an entry for only some search-key values, usually one per data block, and relies on sequential access to reach the rest.
    - Multilevel index - an index built on top of another index, used when the first-level index itself grows too large for memory; a B+ tree is the standard multilevel structure used in real databases.
 
-## Keys, Constraints & Database Objects (1)
+# Keys, Constraints & Database Objects (1)
 
-1. **(d) What are the purpose of Primary Key and Foreign Key in context with ‘Relational Database’? Write in short with examples. [5 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 334-335 (ET: BPSC)]*
+## 1. (d) What are the purpose of Primary Key and Foreign Key in context with ‘Relational Database’? Write in short with examples. [5 marks] *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 334-335 (ET: BPSC)]*
 
-    Answer: Both are keys, but they do opposite jobs: a `primary key` identifies a row **inside its own table**, while a `foreign key` **links** that table to another one.
+Answer: Both are keys, but they do opposite jobs: a `primary key` identifies a row **inside its own table**, while a `foreign key` **links** that table to another one.
 
-    **Primary key — purpose**
-    - Uniquely identifies every row of a table.
-    - Combines `UNIQUE` and `NOT NULL`, so no duplicate and no missing identifier is possible.
-    - Enforces `entity integrity` — every row can always be referred to.
-    - A table has **exactly one** primary key, and the DBMS automatically indexes it, which is why lookups by primary key are fast.
+**Primary key — purpose**
+- Uniquely identifies every row of a table.
+- Combines `UNIQUE` and `NOT NULL`, so no duplicate and no missing identifier is possible.
+- Enforces `entity integrity` — every row can always be referred to.
+- A table has **exactly one** primary key, and the DBMS automatically indexes it, which is why lookups by primary key are fast.
 
-    **Foreign key — purpose**
-    - Links data between two tables by referencing the primary key of another table.
-    - Enforces `referential integrity` — a value must either be `NULL` or match an existing parent row, so no `orphan` rows can exist.
-    - Expresses the real relationship in the schema, so the design documents itself.
-    - Avoids duplicating data — the department name is stored once, not repeated in every employee row.
-    - It **may repeat and may be NULL**, and a table may have **several** foreign keys.
+**Foreign key — purpose**
+- Links data between two tables by referencing the primary key of another table.
+- Enforces `referential integrity` — a value must either be `NULL` or match an existing parent row, so no `orphan` rows can exist.
+- Expresses the real relationship in the schema, so the design documents itself.
+- Avoids duplicating data — the department name is stored once, not repeated in every employee row.
+- It **may repeat and may be NULL**, and a table may have **several** foreign keys.
 
-    Example
-    ```sql
-    CREATE TABLE Department (
-        dept_id   INT PRIMARY KEY,
-        dept_name VARCHAR(50)
-    );
+Example
+```sql
+CREATE TABLE Department (
+    dept_id   INT PRIMARY KEY,
+    dept_name VARCHAR(50)
+);
 
-    CREATE TABLE Employee (
-        emp_id  INT PRIMARY KEY,                -- primary key
-        name    VARCHAR(50),
-        dept_id INT,
-        FOREIGN KEY (dept_id) REFERENCES Department(dept_id)   -- foreign key
-    );
-    ```
-    ```
-       Department (parent)             Employee (child)
-       dept_id | dept_name             emp_id | name  | dept_id
-       --------+----------             -------+-------+--------
-          10   | IT                     101   | Karim |   10
-          20   | HR                     102   | Rahim |   10   <- repeats
-                                        103   | Jolil |   20
-           ^                                              ^
-       PRIMARY KEY  <-------------------------------  FOREIGN KEY
-    ```
+CREATE TABLE Employee (
+    emp_id  INT PRIMARY KEY,                -- primary key
+    name    VARCHAR(50),
+    dept_id INT,
+    FOREIGN KEY (dept_id) REFERENCES Department(dept_id)   -- foreign key
+);
+```
+```
+   Department (parent)             Employee (child)
+   dept_id | dept_name             emp_id | name  | dept_id
+   --------+----------             -------+-------+--------
+      10   | IT                     101   | Karim |   10
+      20   | HR                     102   | Rahim |   10   <- repeats
+                                    103   | Jolil |   20
+       ^                                              ^
+   PRIMARY KEY  <-------------------------------  FOREIGN KEY
+```
 
-    What each one blocks
-    ```
-       INSERT INTO Employee VALUES (101, 'Nadia', 20);
-           -> REJECTED: emp_id 101 already exists (primary key must be unique)
+What each one blocks
+```
+   INSERT INTO Employee VALUES (101, 'Nadia', 20);
+       -> REJECTED: emp_id 101 already exists (primary key must be unique)
 
-       INSERT INTO Employee VALUES (NULL, 'Nadia', 20);
-           -> REJECTED: primary key cannot be NULL
+   INSERT INTO Employee VALUES (NULL, 'Nadia', 20);
+       -> REJECTED: primary key cannot be NULL
 
-       INSERT INTO Employee VALUES (104, 'Nadia', 99);
-           -> REJECTED: department 99 does not exist (referential integrity)
+   INSERT INTO Employee VALUES (104, 'Nadia', 99);
+       -> REJECTED: department 99 does not exist (referential integrity)
 
-       DELETE FROM Department WHERE dept_id = 10;
-           -> REJECTED: employees 101 and 102 still reference it
-    ```
+   DELETE FROM Department WHERE dept_id = 10;
+       -> REJECTED: employees 101 and 102 still reference it
+```
 
-    Comparison
+Comparison
 
-    | Point | Primary key | Foreign key |
-    |---|---|---|
-    | Identifies | A row in its own table | Nothing — it links to another table |
-    | Unique | Must be | Need not be |
-    | NULL | Never | Allowed |
-    | Count per table | Exactly one | Can be several |
-    | Integrity enforced | Entity integrity | Referential integrity |
+| Point | Primary key | Foreign key |
+|---|---|---|
+| Identifies | A row in its own table | Nothing — it links to another table |
+| Unique | Must be | Need not be |
+| NULL | Never | Allowed |
+| Count per table | Exactly one | Can be several |
+| Integrity enforced | Entity integrity | Referential integrity |
 
-    Points to note
-    - Together these two are what make a database **relational**: the primary key gives each row an identity, and the foreign key uses that identity to connect tables — so data is stored once and joined when needed.
+Points to note
+- Together these two are what make a database **relational**: the primary key gives each row an identity, and the foreign key uses that identity to connect tables — so data is stored once and joined when needed.
