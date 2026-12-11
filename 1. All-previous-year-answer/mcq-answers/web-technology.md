@@ -26,7 +26,11 @@
    (d) \<url>
 
    answer: b — \<a>  
-   explanation: **Correct answer: (b) \<a>.** The `<a>` tag, called the *anchor* tag, creates a hyperlink. Its `href` attribute holds the address the link goes to.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) \<a>.** The `<a>` tag, called the *anchor* tag, creates a hyperlink. Its `href` attribute holds the address the link goes to.
 
    A *hyperlink* is clickable text or an image that takes the user to another page, another part of the same page, a file or an email address. In HTML you write it like this:
 
@@ -53,6 +57,8 @@
    | `mailto:` | URL scheme in `href` | opens an email client |
    | `#id` in `href` | fragment | jumps to a part of the same page |
 
+   </details>
+
 2. **Which one of the following is the full form of URL?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) Uniform Resource Locator  
     খ) Uniform Resource Link  
@@ -60,7 +66,11 @@
     ঘ) Uniform Record Locator
 
    answer: ক — Uniform Resource Locator  
-   explanation: **Correct answer: (ক) Uniform Resource Locator.** URL is short for *Uniform Resource Locator*, the address of a resource on the web.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (ক) Uniform Resource Locator.** URL is short for *Uniform Resource Locator*, the address of a resource on the web.
 
    A *resource* is anything the web can serve: a web page, an image, a video or a file. The URL tells the browser two things: **how** to fetch it (the protocol) and **where** it is (the server and the path). For example, in `https://www.example.com/docs/index.html`:
 
@@ -82,6 +92,8 @@
    - Every URL is a URI, but not every URI is a URL.
    - Full URL parts: `scheme://host:port/path?query#fragment`.
 
+   </details>
+
 3. **What does DOM stand for?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 790]*  
    (a) Data Object Model  
    (b) Document Object Model  
@@ -89,7 +101,11 @@
    (d) Document Operation Model
 
    answer: b — Document Object Model  
-   explanation: **Correct answer: (b) Document Object Model.** The DOM is how the browser represents a loaded web page in memory: as a tree of objects that programs (usually JavaScript) can read and change.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Document Object Model.** The DOM is how the browser represents a loaded web page in memory: as a tree of objects that programs (usually JavaScript) can read and change.
 
    When the browser reads an HTML file, it builds a tree. The `document` sits at the top, `<html>` is its root element, and `<head>` and `<body>` are its children, and so on down to every paragraph and piece of text. Each piece of this tree is called a *node*. Because each node is an object, JavaScript can find it and change it, for example:
 
@@ -111,6 +127,8 @@
    - **BOM** (Browser Object Model) = objects for the browser window itself (`window`, `location`, `history`), not for the page content.
    - **Virtual DOM** = a lightweight copy of the DOM kept by libraries such as React to make updates faster.
 
+   </details>
+
 4. **What does a WebSocket connection support?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 791]*  
    (a) One-way file storage  
    (b) Persistent two-way communication  
@@ -118,7 +136,11 @@
    (d) IP address allocation
 
    answer: b — Persistent two-way communication  
-   explanation: **Correct answer: (b) Persistent two-way communication.** A WebSocket is one long-lived connection over which the client and the server can both send messages at any time.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Persistent two-way communication.** A WebSocket is one long-lived connection over which the client and the server can both send messages at any time.
 
    Normal HTTP works like asking questions: the client sends a request, the server sends one response, and that exchange is over. The server cannot start talking on its own. A *WebSocket* fixes this. The client starts with a normal HTTP request that asks to *upgrade* the connection. When the server agrees, the same TCP connection stays open, and from then on both sides can push messages whenever they want. This is called *full-duplex* communication (both directions at the same time). It is ideal for chat apps, live scores, online games and stock tickers.
 
@@ -144,6 +166,8 @@
    - Default ports are the same as HTTP: 80 for `ws`, 443 for `wss`.
    - Starts with the HTTP `Upgrade: websocket` header; the server replies `101 Switching Protocols`.
 
+   </details>
+
 5. **Which markup language is primarily used to create the structure of a web page?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*  
    (a) CSS  
    (b) JavaScript  
@@ -151,7 +175,11 @@
    (d) PHP
 
    answer: c — HTML  
-   explanation: **Correct answer: (c) HTML.** HTML (HyperText Markup Language) is the markup language that builds the *structure* of a web page: headings, paragraphs, lists, links, images, tables and forms.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) HTML.** HTML (HyperText Markup Language) is the markup language that builds the *structure* of a web page: headings, paragraphs, lists, links, images, tables and forms.
 
    A *markup language* uses tags to label parts of a document, such as `<h1>` for a heading or `<p>` for a paragraph. It does not do calculations or make decisions. The browser reads these tags and knows what each part of the page is. Think of a web page like a house: HTML is the frame and walls, CSS is the paint and decoration, and JavaScript is the electricity that makes things move.
 
@@ -173,6 +201,8 @@
 
    - HTML was created by **Tim Berners-Lee** (1991); the current standard is the WHATWG *HTML Living Standard*, usually called HTML5.
 
+   </details>
+
 6. **Which HTML tag is used to create a hyperlink (link) to another web page?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 807]*  
    (a) \<img>  
    (b) \<a>  
@@ -180,7 +210,11 @@
    (d) \<href>
 
    answer: b — \<a>  
-   explanation: **Correct answer: (b) \<a>.** The anchor tag `<a>`, with its `href` attribute, makes a hyperlink to another web page.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) \<a>.** The anchor tag `<a>`, with its `href` attribute, makes a hyperlink to another web page.
 
    ```html
    <a href="https://www.example.com/about.html">About us</a>
@@ -202,6 +236,8 @@
    - `<img src="photo.jpg" alt="...">` = image; `src` gives the file, `alt` gives text if the image cannot load.
    - A clickable image: `<a href="page.html"><img src="pic.png" alt="pic"></a>`.
 
+   </details>
+
 7. **Which of the following tags is used to define an image in HTML?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 867]*  
    (a) \<img>  
    (b) \<image>  
@@ -209,7 +245,11 @@
    (d) \<src>
 
    answer: a — \<img>  
-   explanation: **Correct answer: (a) \<img>.** The `<img>` tag puts an image on a web page. Its `src` attribute gives the location of the image file.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) \<img>.** The `<img>` tag puts an image on a web page. Its `src` attribute gives the location of the image file.
 
    ```html
    <img src="image.jpg" alt="A red rose" width="300">
@@ -237,6 +277,8 @@
 
    - Common image formats on the web: JPEG, PNG, GIF, WebP, SVG.
 
+   </details>
+
 8. **Which is not a programming language?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 870]*  
    (a) Python  
    (b) Java  
@@ -244,7 +286,11 @@
    (d) C + +
 
    answer: c — HTML  
-   explanation: **Correct answer: (c) HTML.** HTML is a *markup language*, not a programming language. It describes the structure of a page, but it cannot compute or make decisions.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) HTML.** HTML is a *markup language*, not a programming language. It describes the structure of a page, but it cannot compute or make decisions.
 
    A *programming language* lets you write instructions that the computer carries out: store values in variables, repeat work with loops, and choose between paths with `if`–`else`. Python, Java and C++ all have these features. HTML has none of them. It only labels content with tags, such as `<h1>` for a heading and `<p>` for a paragraph, and the browser displays it.
 
@@ -267,6 +313,8 @@
    - **HTML** = HyperText Markup Language; **XML** = eXtensible Markup Language.
    - JavaScript, PHP and Python *are* programming (scripting) languages.
 
+   </details>
+
 9. **Which of the following is the root tag of the HTML document?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
    a) <body>  
    b) <head>  
@@ -274,7 +322,11 @@
    d) <html>
 
    answer: d — <html>  
-   explanation: **Correct answer: d) \<html>.** The `<html>` element is the *root* of every HTML document. All other elements sit inside it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d) \<html>.** The `<html>` element is the *root* of every HTML document. All other elements sit inside it.
 
    An HTML page is a tree. At the top is `<html>`. It has exactly two children: `<head>` and `<body>`. The `<head>` holds information *about* the page (title, character set, links to CSS). The `<body>` holds everything the user sees. Because every other tag is nested inside `<html>`, it is called the root element.
 
@@ -294,6 +346,8 @@
    - `<html lang="en">` sets the page language.
    - In the DOM, `document.documentElement` returns the `<html>` element.
 
+   </details>
+
 10. **How to create an unordered list (a list with the list items in bullets) in HTML?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
    a) <ul>  
    b) <ol>  
@@ -301,7 +355,11 @@
    d) <i>
 
    answer: a — <ul>  
-   explanation: **Correct answer: a) \<ul>.** `<ul>` makes an *unordered* list, which the browser shows with bullet points. Each item goes inside an `<li>` tag.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) \<ul>.** `<ul>` makes an *unordered* list, which the browser shows with bullet points. Each item goes inside an `<li>` tag.
 
    ```html
    <ul>
@@ -332,10 +390,15 @@
    - `<ol type="A">` gives A, B, C; `type="i"` gives i, ii, iii; `start="5"` starts counting at 5.
    - Change bullet style with CSS: `list-style-type: square;` (or `circle`, `none`).
 
+   </details>
+
 11. **What is the popular way to linking many documents?** *[BCC Assistant Programmer 11.11.2023 compact it 36 (ET: N/A)]*  
    **Ans:** hyperlink
 
-   explanation: **Answer: Hyperlink.** Many documents on the web are joined together with hyperlinks. Clicking a hyperlink in one document opens another document.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: Hyperlink.** Many documents on the web are joined together with hyperlinks. Clicking a hyperlink in one document opens another document.
 
    A *hyperlink* is a clickable piece of text or an image that points to another resource. In HTML it is made with the anchor tag:
 
@@ -353,9 +416,14 @@
    - The World Wide Web (1989–1991) was invented by **Tim Berners-Lee** at CERN, built on HTML, HTTP and URLs.
    - A link to a part of the same page uses a fragment: `<a href="#section2">`.
 
+   </details>
+
 12. **What is the popular way of linking many documents?** *[BCC Assistant Programmer 11.11.2023 nipu bhai mcq 910]*  
 
-   explanation: **Answer: Hyperlinks.** Documents on the web are linked to one another with hyperlinks, and each hyperlink points to the target document's URL.
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Answer: Hyperlinks.** Documents on the web are linked to one another with hyperlinks, and each hyperlink points to the target document's URL.
 
    A *hyperlink* is clickable text or an image. When the user clicks it, the browser opens the document whose address is stored in the link. In HTML the link is written with the anchor tag, and the address goes in the `href` attribute:
 
@@ -373,6 +441,8 @@
    - `target="_blank"` makes a link open in a new tab.
    - A link inside the same page: `<a href="#id">`; an email link: `<a href="mailto:...">`.
 
+   </details>
+
 13. **URL stands for–** *[Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021 compact it 130 (ET: N/A)]*  
    a) Universal Resource Locator  
    b) Uniform Resource Locator  
@@ -380,7 +450,11 @@
    d) None
 
    answer: b — Uniform Resource Locator  
-   explanation: **Correct answer: b) Uniform Resource Locator.** URL stands for *Uniform Resource Locator*: the standard address that says where a resource is on the internet and how to get it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) Uniform Resource Locator.** URL stands for *Uniform Resource Locator*: the standard address that says where a resource is on the internet and how to get it.
 
    "Uniform" means every URL follows the same fixed format, so any browser can read it. "Resource" is anything on the web: a page, an image, a file. "Locator" means it tells you the location. The general format is:
 
@@ -406,6 +480,8 @@
    - Every URL is a URI; a URN is also a URI.
    - URL was defined by Tim Berners-Lee (RFC 1738, 1994).
 
+   </details>
+
 14. **XSLT processors evaluate each statement in the context of the match that has been made. That is, XSLT processors are:** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 113 (ET: N/A)]*  
    a) Context oriented  
    b) Procedural oriented  
@@ -413,7 +489,11 @@
    d) Relational oriented
 
    answer: a — Context oriented  
-   explanation: **Correct answer: a) Context oriented.** An XSLT processor runs each instruction relative to the node it has just matched (the *context node*), so the same instruction can give different results in different places. That is why XSLT processing is called *context oriented*.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) Context oriented.** An XSLT processor runs each instruction relative to the node it has just matched (the *context node*), so the same instruction can give different results in different places. That is why XSLT processing is called *context oriented*.
 
    *XSLT* (eXtensible Stylesheet Language Transformations) is a language for turning one XML document into another document, for example into HTML. An XSLT stylesheet is made of *templates*. Each template has a `match` pattern, such as `<xsl:template match="book">`. When the processor finds a node that fits the pattern, that node becomes the *current* or *context* node. Every statement inside the template, such as `<xsl:value-of select="title"/>`, is then worked out from that node. So `select="title"` means "the title of *this* book", and it gives a different answer for each book matched.
 
@@ -430,6 +510,8 @@
    - Key elements: `<xsl:template>`, `<xsl:apply-templates>`, `<xsl:value-of>`, `<xsl:for-each>`, `<xsl:if>`, `<xsl:choose>`.
    - XSLT is a **declarative** language; the result is called the *result tree*.
 
+   </details>
+
 15. **Suppose you are using an HTML browser at a client machine C to access a static HTML webpage hosted in a HTTP server S. The page contains exactly one static embedded image which also resides at S. Assuming no web caching which of the following is correct when you load the webpage along with the embedded image?** *[6 Banks & Financial Institutions Assistant Programmer 18.03.2021 compact it 85 (ET: N/A)], [Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)], [Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020 nipu bhai mcq 996], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 918], [6 Banks & Financial Institutions Assistant Programmer 18.03.2021 nipu bhai mcq 943]*  
    a. C need to send at least 2 HTTP requests to S using two different TCP connection.  
    b. C need to send at least 2 HTTP requests to S but a single TCP connection is sufficient.  
@@ -437,7 +519,11 @@
    d. A single HTTP request is sufficient using a single TCP connection from C to S.
 
    answer: b — C need to send at least 2 HTTP requests to S but a single TCP connection is sufficient.  
-   explanation: **Correct answer: b. C needs at least 2 HTTP requests to S, but a single TCP connection is enough.** The page and the image are two separate objects, so the browser must ask for each one. With a *persistent* HTTP connection, both requests can travel over the same TCP connection.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b. C needs at least 2 HTTP requests to S, but a single TCP connection is enough.** The page and the image are two separate objects, so the browser must ask for each one. With a *persistent* HTTP connection, both requests can travel over the same TCP connection.
 
    This is a GATE CS 2014 (Set 2) question; GeeksforGeeks and the GATE key give option b. Here is what happens step by step:
 
@@ -468,6 +554,8 @@
 
    - RTT = Round Trip Time; non-persistent response time ≈ 2 RTT + file transmission time per object.
 
+   </details>
+
 16. **Which one is the first search engine?** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 160 (ET: N/A)]*  
    A) Google  
    B) Archie  
@@ -475,7 +563,11 @@
    D) WAIS
 
    answer: B — Archie  
-   explanation: **Correct answer: B) Archie.** Archie, released in 1990 by Alan Emtage, a student at McGill University in Canada, is widely called the first internet search engine.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) Archie.** Archie, released in 1990 by Alan Emtage, a student at McGill University in Canada, is widely called the first internet search engine.
 
    Before the World Wide Web became popular, files were shared on *FTP servers* (FTP = File Transfer Protocol). Finding a file meant knowing which server had it. Archie solved this. It regularly collected the file lists of public FTP servers and built a searchable index of file names. A user typed a file name, and Archie told them which server held it. It searched only names, not the text inside files. The name comes from the word "archive" without the "v".
 
@@ -497,6 +589,8 @@
    | AltaVista | 1995 | full-text web search |
    | Google | 1998 | PageRank-based web search |
 
+   </details>
+
 17. **When a web browser interacts with a web server, the following actions take place?** *[Janata Bank Ltd. Assistant Network Engineer (SO) 2020 compact it 183 (ET: N/A)]*  
    A1: The web browser requests a webpage using HTTP.  
    A2: The web browser establishes a TCP connection with the web server.  
@@ -509,7 +603,11 @@
    d) A2, A4, A1, A3
 
    answer: a — A4, A2, A1, A3  
-   explanation: **Correct answer: a) A4, A2, A1, A3.** The browser must first find the server's IP address (DNS), then connect to it (TCP), then ask for the page (HTTP request), and finally receive the page (HTTP response).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) A4, A2, A1, A3.** The browser must first find the server's IP address (DNS), then connect to it (TCP), then ask for the page (HTTP request), and finally receive the page (HTTP response).
 
    This is GATE CS 2014 (Set 1), and GeeksforGeeks gives the same key. Each step depends on the one before it:
 
@@ -530,6 +628,8 @@
    - DNS mainly uses **UDP port 53**; HTTP uses **TCP port 80**; HTTPS uses **TCP port 443**.
    - HTTP and DNS are application-layer protocols; TCP is a transport-layer protocol.
 
+   </details>
+
 18. **Which of the followings is not a built-in HTML tag?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 157 (ET: DU)]*  
    a) <script>  
    b) <form>  
@@ -537,7 +637,11 @@
    d) All of these are valid built-in HTML tags
 
    answer: d — All of these are valid built-in HTML tags  
-   explanation: **Correct answer: d) All of these are valid built-in HTML tags.** `<script>`, `<form>` and `<html>` are all standard elements defined in the HTML specification.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d) All of these are valid built-in HTML tags.** `<script>`, `<form>` and `<html>` are all standard elements defined in the HTML specification.
 
    A *built-in* (standard) HTML tag is one that the HTML standard defines and every browser understands without any extra code. Each of the three listed tags has a clear job:
 
@@ -561,6 +665,8 @@
    - Tags that are **not** HTML: `<href>`, `<url>`, `<src>`, `<para>`, `<image>` (outside SVG).
    - *Custom elements* (e.g. `<my-card>`) are allowed only through JavaScript and must contain a hyphen; they are not built-in.
 
+   </details>
+
 19. **The newest version of HTML is:** *[Sonali & Janata Bank Ltd. Officer (IT) 2020 compact it 161 (ET: N/A)], [Combined Bank Officer (IT) 2020 nipu bhai mcq 963], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1000]*  
    A) WML  
    B) HTML5  
@@ -568,7 +674,11 @@
    D) HTML3
 
    answer: B — HTML5  
-   explanation: **Correct answer: B) HTML5.** Among the options, HTML5 is the newest version of HTML. HTML3 is older, and WML and XSL are not versions of HTML at all.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) HTML5.** Among the options, HTML5 is the newest version of HTML. HTML3 is older, and WML and XSL are not versions of HTML at all.
 
    HTML has gone through several versions: HTML 2.0 (1995), HTML 3.2 (1997), HTML 4.01 (1999), and HTML5 (W3C Recommendation in 2014). Since 2019, HTML is kept by WHATWG as a single *Living Standard* that is updated all the time, but people still call it "HTML5". HTML5 added many new features: `<video>` and `<audio>` for media without plug-ins, `<canvas>` for drawing, semantic tags like `<header>`, `<nav>`, `<article>` and `<footer>`, new input types, and local storage.
 
@@ -591,6 +701,8 @@
 
    - HTML5 doctype is just `<!DOCTYPE html>`.
 
+   </details>
+
 20. **Which HTML attribute is used to hide characters of an input password?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
    a) href  
    b) type  
@@ -598,7 +710,11 @@
    d) src
 
    answer: b — type  
-   explanation: **Correct answer: b) type.** Writing `type="password"` on an `<input>` makes the browser hide what the user types, showing dots or asterisks instead of the real characters.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) type.** Writing `type="password"` on an `<input>` makes the browser hide what the user types, showing dots or asterisks instead of the real characters.
 
    The `<input>` element can be many kinds of field. The `type` attribute decides which kind. For a password box you write:
 
@@ -628,6 +744,8 @@
 
    - Useful attributes: `required`, `placeholder`, `maxlength`, `autocomplete`.
 
+   </details>
+
 21. **Which of the following is not a built-in HTML tag?** *[Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 969]*  
    (a) div  
    (b) marquee  
@@ -635,7 +753,11 @@
    (d) All of these are valid built-in HTML tags
 
    answer: d — All of these are valid built-in HTML tags  
-   explanation: **Correct answer: (d) All of these are valid built-in HTML tags.** `<div>` and `<h1>` are ordinary standard tags, and `<marquee>` is also defined and supported by browsers, even though it is deprecated.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of these are valid built-in HTML tags.** `<div>` and `<h1>` are ordinary standard tags, and `<marquee>` is also defined and supported by browsers, even though it is deprecated.
 
    - **(a) div** — a generic *block-level* container. It has no meaning of its own; it groups other elements so CSS or JavaScript can work on them.
    - **(c) h1** — the top-level heading. HTML has six levels, `<h1>` (biggest, most important) to `<h6>`.
@@ -656,6 +778,8 @@
 
    - `<div>` is block-level; `<span>` is its inline twin.
 
+   </details>
+
 22. **Which of the following converts the documents written by HTML?** *[BTRC Sub-Assistant Director (Technical) 2019 compact it 201 (ET: IBA)]*  
    A. Browser  
    B. FTP  
@@ -663,7 +787,11 @@
    D. Web
 
    answer: A — Browser  
-   explanation: **Correct answer: A. Browser.** A web browser reads (parses) the HTML code of a document and converts it into the formatted page you see on screen.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A. Browser.** A web browser reads (parses) the HTML code of a document and converts it into the formatted page you see on screen.
 
    An HTML file is plain text full of tags, such as `<h1>Welcome</h1>`. A person cannot read it as a page. The *browser* (Chrome, Firefox, Edge, Safari) takes this text, builds a DOM tree from the tags, applies CSS, runs JavaScript, and then *renders* (draws) the final page. The part of the browser that does this is called the *rendering engine* or *layout engine*.
 
@@ -685,6 +813,8 @@
    - **Mosaic** (1993) was the first popular graphical browser; **Netscape Navigator** followed in 1994.
    - A *web server* (Apache, Nginx, IIS) stores and sends pages; the *browser* is the client that shows them.
 
+   </details>
+
 23. **A nonstandard HTML extension that causes scrolling text to appear as pan of a Web page is-** *[Combined Bank Senior Officer (IT) 2018 compact it 221 (ET: DU)], [Combined Bank Senior Officer (IT/ICT) 2018 nipu bhai mcq 1028]*  
    A) DHCP  
    B) mask off  
@@ -692,7 +822,11 @@
    D) marquee
 
    answer: D — marquee  
-   explanation: **Correct answer: D) marquee.** `<marquee>` was a non-standard HTML extension, first added by Internet Explorer, that makes text scroll across part of a web page.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) marquee.** `<marquee>` was a non-standard HTML extension, first added by Internet Explorer, that makes text scroll across part of a web page.
 
    ```html
    <marquee behavior="scroll" direction="left">Breaking news...</marquee>
@@ -713,6 +847,8 @@
    - Other obsolete presentational tags: `<font>`, `<center>`, `<big>`, `<strike>`, `<frame>`.
    - Replacement: CSS `@keyframes` with `animation` and `transform: translateX(...)`.
 
+   </details>
+
 24. **Which of the following tags is used to create a paragraph in HTML?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 250 (ET: N/A)]*  
    A) <para>content</para>  
    B) <cont>para</cont>  
@@ -720,7 +856,11 @@
    D) <body>content</body>
 
    answer: C — <p> content</p>  
-   explanation: **Correct answer: C) \<p> content\</p>.** The `<p>` tag defines a paragraph. Text written between `<p>` and `</p>` forms one paragraph.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) \<p> content\</p>.** The `<p>` tag defines a paragraph. Text written between `<p>` and `</p>` forms one paragraph.
 
    ```html
    <p>This is the first paragraph.</p>
@@ -748,6 +888,8 @@
 
    - Void (empty) elements with no closing tag: `<br>`, `<hr>`, `<img>`, `<input>`, `<meta>`, `<link>`.
 
+   </details>
+
 25. **A program that is automatically loaded and operates as a part of the browser is called a:** *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1041]*  
    (a) Plug-in  
    (b) Add-on  
@@ -755,7 +897,11 @@
    (d) Utility
 
    answer: a — Plug-in  
-   explanation: **Correct answer: (a) Plug-in.** A *plug-in* is a separate program module that the browser loads automatically and that then works as a part of the browser, usually to show a special type of content.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Plug-in.** A *plug-in* is a separate program module that the browser loads automatically and that then works as a part of the browser, usually to show a special type of content.
 
    When a page contained content the browser itself could not handle, such as a Flash animation, a Java applet or a PDF file, the browser looked in its plug-in folder, loaded the matching plug-in, and let it display that content inside the page. The user did not have to start it by hand. Examples were Adobe Flash Player, Java Plug-in, QuickTime and Silverlight. Most of these used the NPAPI or ActiveX interfaces. Modern browsers have dropped these old plug-ins for security reasons; HTML5 features now do the same jobs.
 
@@ -775,6 +921,8 @@
    | Helper application | external program the browser opens for a file |
    | Cookie | small data file a website stores in the browser |
 
+   </details>
+
 26. **Which is correct to open a link in a new window/tab of the browser?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
    (a) <a href="http://www.example.com" target="_blank">new window/tab</a>  
    (b) <a href="http://www.example.com" target="blank">new window/tab</a>  
@@ -782,7 +930,11 @@
    (d) None
 
    answer: a — <a href="http://www.example.com" target="_blank">new window/tab</a>  
-   explanation: **Correct answer: (a) `<a href="http://www.example.com" target="_blank">`.** The special keyword `_blank` (with the underscore) in the `target` attribute tells the browser to open the link in a new window or tab.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) `<a href="http://www.example.com" target="_blank">`.** The special keyword `_blank` (with the underscore) in the `target` attribute tells the browser to open the link in a new window or tab.
 
    The `target` attribute says *where* the linked page should open. Values that start with an underscore are reserved keywords with fixed meanings:
 
@@ -808,6 +960,8 @@
 
    - Add `rel="noopener noreferrer"` with `_blank` for security (stops the new page from controlling the old one through `window.opener`). Modern browsers now apply `noopener` to `_blank` by default.
 
+   </details>
+
 27. **Every web page has a unique address called--------** *[Sonali Bank Ltd. Senior Officer (IT) 2013 nipu bhai mcq 1054]*  
    (a) http  
    (b) Uniform Resource Locator  
@@ -815,7 +969,11 @@
    (d) Hyperlink
 
    answer: b — Uniform Resource Locator  
-   explanation: **Correct answer: (b) Uniform Resource Locator.** Each web page has its own unique address called a URL (Uniform Resource Locator), such as `https://www.example.com/index.html`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Uniform Resource Locator.** Each web page has its own unique address called a URL (Uniform Resource Locator), such as `https://www.example.com/index.html`.
 
    You type a URL into the browser's address bar, and the browser uses it to find and load the page. A URL has parts:
 
@@ -840,6 +998,8 @@
    - Common schemes: `http`, `https`, `ftp`, `mailto`, `file`.
    - URI is the umbrella term; URL and URN are both kinds of URI.
 
+   </details>
+
 28. **One advantage of XML compared to HTML is ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
    a. XML works on more platforms  
    b. XML is suited to using webpage as frontend to database  
@@ -847,7 +1007,11 @@
    d. XML is simpler to learn than html
 
    answer: b — XML is suited to using webpage as frontend to database  
-   explanation: **Correct answer: b. XML is suited to using web pages as front ends to databases.** XML describes *what the data means* rather than how it looks, so data from a database can be put into XML, sent through a web page, and read back by programs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b. XML is suited to using web pages as front ends to databases.** XML describes *what the data means* rather than how it looks, so data from a database can be put into XML, sent through a web page, and read back by programs.
 
    *XML* (eXtensible Markup Language) lets you make your own tags, such as `<customer>`, `<name>` and `<balance>`. These tags carry meaning, just like column names in a database table. A row from a database can be written as an XML document, and XML received from a web form can be loaded back into the database. HTML cannot do this well, because its tags (`<p>`, `<b>`, `<td>`) only describe *display*, not meaning. This is the standard textbook point (Kroenke, *Database Processing*): XML separates structure, content and presentation, which makes it a good bridge between web pages and databases.
 
@@ -869,6 +1033,8 @@
 
    - XML is checked against a **DTD** or **XML Schema (XSD)**; it is transformed with **XSLT** and queried with **XPath / XQuery**.
 
+   </details>
+
 ## PHP & Server-Side (11)
 
 1. **Which is not a valid variable name in PHP?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 6 (ET: BIBM)]*  
@@ -878,7 +1044,11 @@
    d) 1age
 
    answer: d — 1age  
-   explanation: **Correct answer: d) 1age.** In PHP, a variable name (the part after `$`) must begin with a letter or an underscore. It can never begin with a digit, so `$1age` is invalid.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d) 1age.** In PHP, a variable name (the part after `$`) must begin with a letter or an underscore. It can never begin with a digit, so `$1age` is invalid.
 
    The official PHP manual gives this rule as a pattern: the first character is a letter, an underscore, or a byte 128–255; the rest can be letters, digits, underscores or bytes 128–255.
 
@@ -905,6 +1075,8 @@
    - PHP is **loosely typed**: no type is declared; the type comes from the value.
    - Variable variables: `$$name` uses the value of `$name` as a variable name.
 
+   </details>
+
 2. **Which of the followings is a Web Framework built with PHP?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 153 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 967]*  
    a) Laravel  
    b) Django  
@@ -912,7 +1084,11 @@
    d) Spring
 
    answer: a — Laravel  
-   explanation: **Correct answer: a) Laravel.** Laravel is a free, open-source web framework written in PHP. It follows the MVC (Model-View-Controller) pattern.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a) Laravel.** Laravel is a free, open-source web framework written in PHP. It follows the MVC (Model-View-Controller) pattern.
 
    A *web framework* is a ready-made set of tools and structure for building web applications, so you do not have to write routing, database access, login and so on from scratch. Laravel, created by Taylor Otwell in 2011, gives PHP developers routing, the Eloquent ORM for databases, the Blade template engine, and the Artisan command-line tool.
 
@@ -936,6 +1112,8 @@
    - MVC parts: **Model** = data and business rules, **View** = what the user sees, **Controller** = takes input and connects Model and View.
    - Composer is PHP's package manager (like npm for JavaScript).
 
+   </details>
+
 3. **What will be the output of the following PHP code? <?php "Hello World" ?>** *[Probashi Kallyan Bank Programmer: 2019 compact it 211 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
     A) Error  
     B) Hello World  
@@ -943,7 +1121,11 @@
     D) None of this  
 
    answer: C — Nothing  
-   explanation: **Correct answer: C) Nothing.** The code only writes a string value. It never asks PHP to print it, so the page shows nothing.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Nothing.** The code only writes a string value. It never asks PHP to print it, so the page shows nothing.
 
    PHP sends text to the browser only when you tell it to, for example with `echo` or `print`. Inside `<?php ... ?>` a bare value like `"Hello World"` is an *expression statement*: PHP evaluates it and then throws the result away. It is also not an error. The PHP manual says the closing tag `?>` automatically acts as a semicolon, so the last statement before `?>` does not need its own `;`.
 
@@ -965,6 +1147,8 @@
    - The closing tag `?>` implies a semicolon; it may be left out at the very end of a file.
    - Text outside `<?php ... ?>` is sent to the browser as plain HTML.
 
+   </details>
+
 3.1. **What is the output of the code shown? `%(qty)d more %(food)s'%{'qty':1,'food':'spam'}`** *[Probashi Kallyan Bank Programmer: 2019 compact it 211 (ET: AUST)]*  
     A) Error  
     B) 1 more spam  
@@ -981,7 +1165,11 @@
    D) $add. = +1;
 
    answer: D — $add. = +1;  
-   explanation: **Correct answer: D) `$add. = +1;`** It is the only option that uses PHP's concatenation operator. The intended code is `$add .= 1;`, which uses the *concatenating assignment* operator `.=`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) `$add. = +1;`** It is the only option that uses PHP's concatenation operator. The intended code is `$add .= 1;`, which uses the *concatenating assignment* operator `.=`.
 
    In PHP, *concatenation* means joining two strings end to end. PHP has two string operators. The dot `.` joins its left and right values and returns a new string. The `.=` operator appends the right value to the variable on the left and stores the result back in it. So if `$add` holds `"5"`, then `$add .= 1;` makes it `"51"`, not `6`.
 
@@ -1010,6 +1198,8 @@
    | `+` | arithmetic addition | `2 + 3` gives `5` |
    | `+=` | addition assignment | `$n += 1` |
 
+   </details>
+
 5. **Which is used for adding two or more string in PHP?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)]*  
    A) +  
    B) *  
@@ -1017,7 +1207,11 @@
    D) |
 
    answer: C — . (dot)  
-   explanation: **Correct answer: C) . (dot).** In PHP, the dot operator joins (concatenates) two or more strings.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) . (dot).** In PHP, the dot operator joins (concatenates) two or more strings.
 
    *Concatenation* means joining strings end to end to make one longer string. Many languages, such as JavaScript and Java, use `+` for this. PHP is different: it keeps `+` only for arithmetic and uses a separate operator, the dot `.`, for strings. You can chain it to join many pieces at once.
 
@@ -1042,6 +1236,8 @@
    - Other languages: JavaScript, Java and Python use `+` for strings; SQL uses `||` (standard) or `CONCAT()`.
    - `strlen()` gives the length of a string; `str_repeat()` repeats it.
 
+   </details>
+
 6. **Which is correct for calculating a sum in PHP?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
    (a) $add = $add + 1  
    (b) $add = $add + $add + 1  
@@ -1049,7 +1245,11 @@
    (d) $add .= +1
 
    answer: a — $add = $add + 1  
-   explanation: **Correct answer: (a) `$add = $add + 1`.** It uses the arithmetic `+` operator to add 1 to `$add` and stores the result back. That is the normal way to update a running sum.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) `$add = $add + 1`.** It uses the arithmetic `+` operator to add 1 to `$add` and stores the result back. That is the normal way to update a running sum.
 
    In PHP, `+` does arithmetic addition. A statement like `$add = $add + 1;` reads the current value, adds 1, and writes the new value back into the same variable. PHP also has short forms that do the same job: `$add += 1;` and `$add++;`.
 
@@ -1078,6 +1278,8 @@
    | `$add++` | `6` |
    | `$add .= 1` | `"51"` |
 
+   </details>
+
 7. **Which operator is used for joining (concatenating) two or more strings in PHP?** *[Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
    (a) +  
    (b) *  
@@ -1085,7 +1287,11 @@
    (d) |
 
    answer: c — .  
-   explanation: **Correct answer: (c) `.`** PHP joins (concatenates) strings with the dot operator.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) `.`** PHP joins (concatenates) strings with the dot operator.
 
    To *concatenate* means to join strings one after another. PHP keeps `+` for arithmetic only, so it needs a separate operator for strings, and that operator is the dot. You can use it many times in one expression, and you can mix variables and literal text.
 
@@ -1112,6 +1318,8 @@
    - Double quotes expand variables: `"Hi $name"`; single quotes do not: `'Hi $name'`.
    - Useful string functions: `strlen()` (length), `strtoupper()`, `strtolower()`, `str_replace()`, `substr()`, `strpos()`.
 
+   </details>
+
 8. **Which of the following function returns the number of characters in a string variable?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
    a. count($variable)  
    b. len($variable)  
@@ -1119,7 +1327,11 @@
    d. strcount($variable)
 
    answer: c — strlen($variable)  
-   explanation: **Correct answer: c. `strlen($variable)`.** `strlen()` is PHP's built-in function that returns the length of a string.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c. `strlen($variable)`.** `strlen()` is PHP's built-in function that returns the length of a string.
 
    `strlen` stands for "string length". You pass it a string, and it returns an integer. For example, `strlen("abcdef")` returns `6`. Spaces count too: `strlen(" ab cd ")` returns `7`.
 
@@ -1149,6 +1361,8 @@
    | JavaScript / Java | `s.length` / `s.length()` |
    | SQL (MySQL) | `LENGTH(s)` / `CHAR_LENGTH(s)` |
 
+   </details>
+
 9. **PHP is widely used ________ scripting language that is especially suited for web development and can be embedded into html.** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
    a. Open source general purpose  
    b. Proprietary general purpose  
@@ -1156,7 +1370,11 @@
    c. Proprietary special purpose
 
    answer: a — Open source general purpose  
-   explanation: **Correct answer: a. Open source general purpose.** The official PHP manual describes PHP as "a widely-used open source general-purpose scripting language that is especially suited for web development and can be embedded into HTML."
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a. Open source general purpose.** The official PHP manual describes PHP as "a widely-used open source general-purpose scripting language that is especially suited for web development and can be embedded into HTML."
 
    Let us break the definition down:
 
@@ -1178,6 +1396,8 @@
    - Runs on the **server side**; file extension `.php`.
    - Variables start with `$`; statements end with `;`.
 
+   </details>
+
 10. **Which of the following is not true?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
    a. PHP can be used develop applications  
    b. PHP makes a website dynamic  
@@ -1185,7 +1405,11 @@
    d. PHP cannot be embedded into html
 
    answer: d — PHP cannot be embedded into html  
-   explanation: **Correct answer: d. PHP cannot be embedded into html.** This statement is false, because embedding into HTML is one of PHP's core features.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d. PHP cannot be embedded into html.** This statement is false, because embedding into HTML is one of PHP's core features.
 
    The PHP manual itself says PHP "can be embedded into HTML". You write normal HTML and drop PHP code inside special tags `<?php ... ?>`. When a browser asks for the page, the web server runs the PHP part and sends only the resulting HTML back.
 
@@ -1211,6 +1435,8 @@
    - A `.php` file can mix HTML, CSS, JavaScript and PHP.
    - Static site = fixed HTML files; dynamic site = pages generated on the server.
 
+   </details>
+
 11. **How do you write a conditional statement for executing some statements only if "1" is not equal to 5?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
    a. if(1<>5)  
    b. if(1!=5)  
@@ -1218,7 +1444,11 @@
    d. if<>5
 
    answer: b — if(1!=5)  
-   explanation: **Correct answer: b. `if(1!=5)`.** `!=` is the standard "not equal" operator, so the condition is true and the statements inside run.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b. `if(1!=5)`.** `!=` is the standard "not equal" operator, so the condition is true and the statements inside run.
 
    A *comparison operator* compares two values and gives `true` or `false`. The "not equal" operator returns `true` when the two values are different. Since 1 is not equal to 5, `1 != 5` is `true`.
 
@@ -1248,6 +1478,8 @@
    | `!==` | not identical |
    | `<=>` | spaceship: returns -1, 0 or 1 |
 
+   </details>
+
 ## Web Services & APIs (10)
 
 ### REST APIs & Message Formats (9)
@@ -1259,7 +1491,11 @@
    D) BSON
 
    answer: C — JSON  
-   explanation: **Correct answer: C) JSON.** Most REST APIs send and receive data as JSON (JavaScript Object Notation) because it is light, easy to read and easy to parse.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) JSON.** Most REST APIs send and receive data as JSON (JavaScript Object Notation) because it is light, easy to read and easy to parse.
 
    A *REST API* is a way for programs to talk to each other over HTTP. The client sends a request to a URL (for example `GET /users/5`), and the server replies with a *representation* of the resource. REST does not force one format; GeeksforGeeks notes that representations are usually JSON or XML. In practice JSON is by far the most common, because every language can read it and JavaScript understands it natively.
 
@@ -1282,6 +1518,8 @@
    - JSON MIME type: `application/json`; XML: `application/xml`.
    - JSON data types: string, number, boolean, null, object `{}`, array `[]`.
 
+   </details>
+
 2. **Which REST constraint requires each request to contain the information needed to process it?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 791]*  
    (a) Layered system  
    (b) Statelessness  
@@ -1289,7 +1527,11 @@
    (d) Uniform interface
 
    answer: b — Statelessness  
-   explanation: **Correct answer: (b) Statelessness.** The stateless constraint says every request must carry all the information the server needs to handle it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Statelessness.** The stateless constraint says every request must carry all the information the server needs to handle it.
 
    In REST, *state* means what the server remembers about a client between requests, such as a login session. Under statelessness, the server stores no such session context. So each request must bring everything with it, for example the auth token in the `Authorization` header and all the needed parameters. Any server in a cluster can then handle any request, which makes REST easy to scale and recover.
 
@@ -1310,6 +1552,8 @@
    | Layered system | proxies and gateways can sit in between |
    | Code on demand | optional; server sends runnable code |
 
+   </details>
+
 3. **Which technology supports remote procedure calls with strongly service contracts?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 791]*  
    (a) CSS  
    (b) gRPC  
@@ -1317,7 +1561,11 @@
    (d) FTP
 
    answer: b — gRPC  
-   explanation: **Correct answer: (b) gRPC.** gRPC is a Remote Procedure Call framework in which every service is described by a strongly typed contract written in Protocol Buffers.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) gRPC.** gRPC is a Remote Procedure Call framework in which every service is described by a strongly typed contract written in Protocol Buffers.
 
    A *Remote Procedure Call (RPC)* lets a program call a function that actually runs on another computer, as if it were a local function. In gRPC you first write a `.proto` file. This file is the *service contract*: it lists each remote method and the exact type of its request and response. Protocol Buffers (Protobuf) is the language used to write this contract (it is the IDL, *Interface Definition Language*) and also the compact binary format used on the wire. The `protoc` compiler then generates client and server code from it.
 
@@ -1341,6 +1589,8 @@
    - REST usually sends **JSON text**; gRPC sends **binary Protobuf**, so it is faster and smaller.
    - Other RPC/contract styles: SOAP (XML + WSDL contract), JSON-RPC, XML-RPC.
 
+   </details>
+
 4. **Which one of the following statements with respect to REST API is false?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 102 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 927]*  
    (a) A REST API would use a GET request to retrieve a record  
    (b) A REST API would use a DELETE request to delete a record  
@@ -1348,7 +1598,11 @@
    (d) None of the above statements is false
 
    answer: d — None of the above statements is false  
-   explanation: **Correct answer: (d) None of the above statements is false.** Statements (a), (b) and (c) are all true for a REST API.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) None of the above statements is false.** Statements (a), (b) and (c) are all true for a REST API.
 
    A *REST API* exposes data as *resources*, each with its own URL, and uses the normal HTTP methods to act on them. Because REST is built on plain HTTP, any program that can send an HTTP request can use it.
 
@@ -1375,6 +1629,8 @@
 
    *Idempotent* means sending the same request many times has the same effect as sending it once.
 
+   </details>
+
 5. **Which is the lightweight message format?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 168 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 953], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 979], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 985]*  
    a) XML  
    b) JSON  
@@ -1382,7 +1638,11 @@
    d) HTML
 
    answer: b — JSON  
-   explanation: **Correct answer: b) JSON.** JSON (JavaScript Object Notation) is a lightweight, text-based format for sending data between a client and a server.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b) JSON.** JSON (JavaScript Object Notation) is a lightweight, text-based format for sending data between a client and a server.
 
    "Lightweight" means the message carries very little extra text besides the data itself. JSON writes data as simple `"key": value` pairs inside curly braces, and lists inside square brackets. XML, by contrast, wraps every value in an opening and a closing tag, so the same data takes more bytes and more work to parse.
 
@@ -1410,6 +1670,8 @@
    | Namespaces | no | yes |
    | Parsing | fast and easy | slower |
 
+   </details>
+
 6. **Which one is modern light weight message exchange format?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*  
    A) JSON  
    B) XML  
@@ -1417,7 +1679,11 @@
    D) HTML
 
    answer: A — JSON  
-   explanation: **Correct answer: A) JSON.** JSON (JavaScript Object Notation) is the modern lightweight format used to exchange data, especially by web APIs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) JSON.** JSON (JavaScript Object Notation) is the modern lightweight format used to exchange data, especially by web APIs.
 
    JSON stores data as plain text in two simple structures: an *object* (`{ }`, a set of `"key": value` pairs) and an *array* (`[ ]`, an ordered list). It is easy for people to read, and almost every programming language has a built-in way to read and write it. In JavaScript, `JSON.parse()` turns JSON text into an object and `JSON.stringify()` turns an object back into JSON text.
 
@@ -1434,6 +1700,8 @@
    - Value types: string, number, `true`/`false`, `null`, object, array.
    - Keys must be in **double quotes**; no comments and no trailing commas.
 
+   </details>
+
 7. **Which one is modern lightweight message exchange format?** *[Combined Bank Maintenance Engineer 2018 compact it 224 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1023], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042]*  
    A) JSON  
    B) MX  
@@ -1441,7 +1709,11 @@
    D) XML
 
    answer: A — JSON  
-   explanation: **Correct answer: A) JSON.** JSON is the modern, lightweight, text-based format that web applications use to exchange data.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) JSON.** JSON is the modern, lightweight, text-based format that web applications use to exchange data.
 
    JSON stands for *JavaScript Object Notation*. Although it came from JavaScript, it is language-independent. A JSON message is just text made of `"key": value` pairs, so it is small to send and quick to parse. That is why REST APIs, mobile apps and many configuration files use it.
 
@@ -1462,6 +1734,8 @@
    - JSON supports arrays natively; XML supports comments and namespaces, JSON does not.
    - SOAP web services use XML; most REST APIs use JSON.
 
+   </details>
+
 8. **Which one is a modern lightweight message exchange format?** *[ICB Assistant Programmer 2017 nipu bhai mcq 1032]*  
    (a) XML  
    (b) M  
@@ -1469,7 +1743,11 @@
    (d) HTML
 
    answer: c — JSON  
-   explanation: **Correct answer: (c) JSON.** JSON (JavaScript Object Notation) is a lightweight, text-based format for exchanging data, and most modern web APIs use it.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) JSON.** JSON (JavaScript Object Notation) is a lightweight, text-based format for exchanging data, and most modern web APIs use it.
 
    A *data exchange format* is an agreed way of writing data as text so that two different programs can understand each other. JSON is called lightweight because it adds very little extra syntax around the data: just braces, brackets, colons, commas and quotes.
 
@@ -1496,6 +1774,8 @@
    | YAML | human-friendly config files |
    | CSV | simple tabular data |
 
+   </details>
+
 9. **Which one is modern lightweight message exchange format?** *[Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)]*  
    A) XM  
    B) MX  
@@ -1503,7 +1783,11 @@
    D) JSON (JavaScript Object Notation)
 
    answer: D — JSON (JavaScript Object Notation)  
-   explanation: **Correct answer: D) JSON (JavaScript Object Notation).** JSON is the modern lightweight format for exchanging data between programs.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) JSON (JavaScript Object Notation).** JSON is the modern lightweight format for exchanging data between programs.
 
    JSON writes data as plain text using objects (`{ }`) and arrays (`[ ]`). It needs no closing tags, so messages are short and fast to parse. JavaScript reads it directly with `JSON.parse()`, and nearly every other language has a JSON library, so it became the default format for web APIs and AJAX calls.
 
@@ -1520,6 +1804,8 @@
    - AJAX (Asynchronous JavaScript and XML) today usually carries JSON, despite the "X" in its name.
    - JSON vs XML: JSON is smaller and faster; XML supports comments, attributes and namespaces.
 
+   </details>
+
 ### Web Application Security (1)
 
 1. **Between a client and a web server, which of the following used for inspecting the data that is sent from the client to the web server and blocking attacks such as SQL injection?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 100 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 923]*  
@@ -1529,7 +1815,11 @@
    (d) WAF
 
    answer: d — WAF  
-   explanation: **Correct answer: (d) WAF.** A Web Application Firewall sits between the client and the web server, inspects the HTTP data the client sends, and blocks attacks such as SQL injection.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) WAF.** A Web Application Firewall sits between the client and the web server, inspects the HTTP data the client sends, and blocks attacks such as SQL injection.
 
    A normal network firewall looks mainly at IP addresses and port numbers (layers 3 and 4). It does not look inside the request body, so it cannot see a harmful SQL query hidden in a form field. A *WAF* works at the **application layer (layer 7)**. It reads each HTTP request, compares it with rules or known attack patterns (for example a `'` followed by `OR 1=1` or `--`), and blocks or logs anything that looks like an attack before it reaches the web application.
 
@@ -1549,6 +1839,8 @@
    - Blocklist (negative) model blocks known bad patterns; allowlist (positive) model allows only known good traffic.
    - A WAF is an extra layer; the real fix for SQL injection is prepared statements (parameterised queries).
 
+   </details>
+
 ## Scripting & JavaScript (9)
 
 1. **What is the use of Client-side scripting?** *[Combined Bank Senior Officer (IT) 25.07.2026 nipu bhai mcq 818]*  
@@ -1558,7 +1850,11 @@
    (d) ASP.NET
 
    answer: c — JavaScript  
-   explanation: **Correct answer: (c) JavaScript.** JavaScript is the standard client-side scripting language: its code runs inside the user's web browser.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) JavaScript.** JavaScript is the standard client-side scripting language: its code runs inside the user's web browser.
 
    *Client-side scripting* means the script is downloaded with the page and runs on the user's own computer (the client), inside the browser. It is used to make pages interactive without asking the server again: checking a form before it is sent, showing or hiding menus, animations, and updating parts of a page with AJAX. *Server-side scripting* is the opposite: the code runs on the web server, and only its output (HTML) is sent to the browser.
 
@@ -1579,6 +1875,8 @@
    | User can see the code | User sees only the output |
    | Cannot access the server's database directly | Can access databases and files |
 
+   </details>
+
 2. **Where can JavaScript code be placed in an html page?** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
    A) <head>  
    B) <body>  
@@ -1586,7 +1884,11 @@
    D) none
 
    answer: C — both A and B  
-   explanation: **Correct answer: C) both A and B.** JavaScript can be placed inside a `<script>` element in the `<head>`, in the `<body>`, or in an external `.js` file.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) both A and B.** JavaScript can be placed inside a `<script>` element in the `<head>`, in the `<body>`, or in an external `.js` file.
 
    The `<script>` tag can appear in either section of an HTML page:
 
@@ -1616,6 +1918,8 @@
    - `defer` runs the script after the HTML is parsed, in order; `async` runs it as soon as it downloads.
    - Placing scripts at the end of `<body>` speeds up the first display of the page.
 
+   </details>
+
 3. **What is the value of variable x after the following statement is executed in JavaScript var x2= "3" + "4" ?** *[Combined Bank Maintenance Engineer 2018 compact it 228 (ET: N/A)], [Combined Bank Assistant Maintenance Engineer 2018 nipu bhai mcq 1025]*  
    A) 34  
    B) 7  
@@ -1623,7 +1927,11 @@
    D) undefine
 
    answer: A — 34  
-   explanation: **Correct answer: A) 34.** When both operands of `+` are strings, JavaScript joins them, so `"3" + "4"` gives the string `"34"`, not the number 7.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) 34.** When both operands of `+` are strings, JavaScript joins them, so `"3" + "4"` gives the string `"34"`, not the number 7.
 
    In JavaScript the `+` operator has two jobs. With two numbers it adds them. But if either side is a string, MDN explains that the other side is converted to a string and the two are *concatenated* (joined). Here both `"3"` and `"4"` are strings (they are in quotes), so the result is the two-character string `"34"`. Running it in Node.js confirms this:
 
@@ -1652,6 +1960,8 @@
    | `"5" * "2"` | `10` |
    | `Number("3") + Number("4")` | `7` |
 
+   </details>
+
 4. **Which is correct to open new window/tab of browser?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)]*  
    A) <a href=[http://www.example.com](http://www.example.com) target= "_blank"> new window/tab</a>  
    B) <a href=[http://www.example.com](http://www.example.com) target= "blank"> new window/tab</a>  
@@ -1659,7 +1969,11 @@
    D) None
 
    answer: A — <a href=[http://www.example.com](http://www.example.com) target= "_blank"> new window/tab</a>  
-   explanation: **Correct answer: A) `<a href="http://www.example.com" target="_blank">`.** The value `_blank`, with the underscore, tells the browser to open the link in a new tab or window.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) `<a href="http://www.example.com" target="_blank">`.** The value `_blank`, with the underscore, tells the browser to open the link in a new tab or window.
 
    The `target` attribute of the `<a>` (anchor) tag says *where* to open the linked page. HTML reserves a few special keyword values that start with an underscore. `_blank` means "a new, unnamed browsing context", which browsers show as a new tab (or a new window, depending on user settings).
 
@@ -1684,6 +1998,8 @@
 
    - Modern browsers give `target="_blank"` the safety of `rel="noopener"`, so the new page cannot control the old one through `window.opener`.
 
+   </details>
+
 5. **Which is the correct variable declaration in JavaScript?** *[Bangladesh Bank Assistant Programmer 2016 compact it 244 (ET: N/A)], [nipu bhai mcq clouditorg exam], [Bangladesh Bank Assistant Programmer 2016 nipu bhai mcq 1044]*  
    A) var a= {'a', 'b', 'c'};  
    B) var a= {'a' 'b' 'c'}  
@@ -1691,7 +2007,11 @@
    D) None
 
    answer: D — None  
-   explanation: **Correct answer: D) None.** All three declarations are syntax errors, because curly braces `{ }` create an *object*, and an object needs `key: value` pairs, not a bare list of values.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) None.** All three declarations are syntax errors, because curly braces `{ }` create an *object*, and an object needs `key: value` pairs, not a bare list of values.
 
    In JavaScript:
 
@@ -1719,6 +2039,8 @@
    - Object: `{name: "Ali", age: 20}`; access with `obj.name` or `obj["name"]`.
    - `typeof []` and `typeof {}` both give `"object"`; use `Array.isArray()` to test for an array.
 
+   </details>
+
 6. **Which one does run on client side?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
    A) PHP  
    B) JavaScript  
@@ -1726,7 +2048,11 @@
    D) None of these
 
    answer: B — JavaScript  
-   explanation: **Correct answer: B) JavaScript.** JavaScript code is sent to the browser and runs on the client (the user's computer).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) JavaScript.** JavaScript code is sent to the browser and runs on the client (the user's computer).
 
    The *client* is the user's device and browser; the *server* is the computer that hosts the website. A client-side language runs inside the browser after the page is downloaded. It can react instantly to clicks and typing, check form fields, and change the page without reloading it. A server-side language runs on the web server, builds the page (often using a database), and sends only the finished HTML to the browser.
 
@@ -1743,6 +2069,8 @@
    - **Node.js** lets JavaScript run on the server too, so JavaScript can be both.
    - Client-side code is visible to the user (View Source); server-side code is hidden.
 
+   </details>
+
 7. **A script is a ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
    a. Program of sequence of instructions that is interpreted or carried out by processes directly  
    b. Program or sequence of instructions that is interpreted or carried out by another program  
@@ -1750,7 +2078,11 @@
    d. None of these
 
    answer: b — Program or sequence of instructions that is interpreted or carried out by another program  
-   explanation: **Correct answer: b.** A script is a program or sequence of instructions that is interpreted or carried out by another program, not run directly by the computer's processor.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b.** A script is a program or sequence of instructions that is interpreted or carried out by another program, not run directly by the computer's processor.
 
    TechTarget defines a script in exactly this way. The key idea is the "other program". A compiled program (for example a C program) is turned into machine code that the processor runs directly. A script stays as text, and a separate program reads it and carries out each instruction at run time. That separate program is an *interpreter* or a *host*: the browser runs JavaScript, the PHP engine runs PHP, and the shell runs a Bash script.
 
@@ -1770,6 +2102,8 @@
    | Usually faster | Usually slower, easier to change |
    | Examples: C, C++ | Examples: JavaScript, PHP, Python, Perl, Bash |
 
+   </details>
+
 8. **What is the correct JavaScript syntax to view "Hello World"?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
    a. respone.write("Hellow World");  
    b. document.write("Hello World")  
@@ -1777,7 +2111,11 @@
    d. echo("Hello World")
 
    answer: b — document.write("Hello World")  
-   explanation: **Correct answer: b. `document.write("Hello World")`.** In JavaScript, `document.write()` writes text or HTML straight into the web page.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b. `document.write("Hello World")`.** In JavaScript, `document.write()` writes text or HTML straight into the web page.
 
    `document` is the JavaScript object that represents the current web page. Its `write()` method takes a string, reads it as HTML, and inserts it into the page while the page is loading. A semicolon at the end is optional in JavaScript, so the missing `;` is not a problem.
 
@@ -1804,6 +2142,8 @@
    | `window.alert()` | a pop-up box |
    | `console.log()` | the browser console (for debugging) |
 
+   </details>
+
 9. **Inside which HTML element do we put the JavaScript?** *[Bangladesh Bank Assistant Programmer 2011 compact it 273 (ET: N/A)]*  
    a. <scripting>  
    b. <javascript>  
@@ -1811,7 +2151,11 @@
    d. <js>
 
    answer: c — <script>  
-   explanation: **Correct answer: c. `<script>`.** JavaScript code is placed inside the HTML `<script>` element.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c. `<script>`.** JavaScript code is placed inside the HTML `<script>` element.
 
    The `<script>` element tells the browser that its content is code to run, not text to show. You can write the code between `<script>` and `</script>`, or load it from a separate file with the `src` attribute. The element can go in the `<head>` or the `<body>`.
 
@@ -1836,6 +2180,8 @@
    - `<noscript>` shows content when JavaScript is turned off.
    - Attributes `async` and `defer` control when an external script runs.
 
+   </details>
+
 ## HTTP & Status Codes (9)
 
 1. **A REST API successfully creates a new resource in response to a POST request. The most appropriate status code is:** *[Combined Bank Assistant Programmer 31.10.2026 nipu bhai mcq 774]*  
@@ -1845,7 +2191,11 @@
    (d) 401
 
    answer: b — 201  
-   explanation: **Correct answer: (b) 201.** HTTP status `201 Created` means the request succeeded and a new resource was created, which is exactly what a successful POST that creates something should return.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 201.** HTTP status `201 Created` means the request succeeded and a new resource was created, which is exactly what a successful POST that creates something should return.
 
    An *HTTP status code* is a three-digit number the server sends back to say how a request went. MDN explains that 201 is most often sent in reply to a POST. The server usually adds a `Location` header with the URL of the new resource, and may also return the new item in the body.
 
@@ -1870,6 +2220,8 @@
    | 4xx | Client error | 400 Bad Request, 401 Unauthorized, 403 Forbidden, 404 Not Found |
    | 5xx | Server error | 500 Internal Server Error, 502 Bad Gateway, 503 Service Unavailable |
 
+   </details>
+
 2. **Which status code indicates that a request has been accept processing?** *[Combined Bank Senior Officer (ANE/ANSE) 16.10.2026 nipu bhai mcq 791]*  
    (a) 200  
    (b) 201  
@@ -1877,7 +2229,11 @@
    (d) 409
 
    answer: c — 202  
-   explanation: **Correct answer: (c) 202.** `202 Accepted` means the server has accepted the request for processing, but the processing is not finished yet.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 202.** `202 Accepted` means the server has accepted the request for processing, but the processing is not finished yet.
 
    MDN describes 202 as *non-committal*: the server only promises that it received and queued the request. The real work may happen later in another process or in a batch, and it might still fail. There is no standard way for the server to send the final result later, so the server usually returns a status URL that the client can check (poll) afterwards. This fits long-running jobs, such as generating a big report or sending bulk emails.
 
@@ -1903,6 +2259,8 @@
    | 202 Accepted | No (queued / async) | background jobs |
    | 204 No Content | Yes | DELETE or update with no body |
 
+   </details>
+
 3. **What does the acronym "HTTP" stand for in computing and networking?** *[Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 798]*  
    (a) Hyper Text Transfer Protocol  
    (b) High Transfer Text Protocol  
@@ -1910,7 +2268,11 @@
    (d) Hyper Text Transmission Process
 
    answer: a — Hyper Text Transfer Protocol  
-   explanation: **Correct answer: (a) Hyper Text Transfer Protocol.** HTTP is the set of rules a web browser and a web server use to send web pages and other files to each other.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Hyper Text Transfer Protocol.** HTTP is the set of rules a web browser and a web server use to send web pages and other files to each other.
 
    **Why it is right:** A *protocol* is an agreed set of rules for talking over a network. In HTTP, the browser (the *client*) sends a **request**, such as `GET /index.html`, and the server sends back a **response** with a status code and the page. "Hypertext" means text that contains links to other text, which is exactly what web pages are. HTTP works at the **application layer** and is **stateless**: the server does not remember earlier requests, so websites use cookies or sessions to remember a user.
 
@@ -1933,6 +2295,8 @@
    - HTTP is **stateless** and works on the **client-server** model.
    - Common methods: GET, POST, PUT, DELETE, HEAD.
 
+   </details>
+
 4. **What is a 404 Error?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 824]*  
    (a) Server is not found  
    (b) Requested web page or resource is not found on the server  
@@ -1940,7 +2304,11 @@
    (d) A security attack on a website
 
    answer: b — Requested web page or resource is not found on the server  
-   explanation: **Correct answer: (b) Requested web page or resource is not found on the server.** A 404 means the server was reached and replied, but it has nothing at the URL that was asked for.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Requested web page or resource is not found on the server.** A 404 means the server was reached and replied, but it has nothing at the URL that was asked for.
 
    **Why it is right:** Every HTTP response carries a three-digit *status code* that tells the browser how the request went. Codes starting with **4** are *client errors*: the problem is in the request itself. **404 Not Found** is sent when the URL does not point to any page or file on the server. Common causes are a mistyped link or a page that was deleted or moved without a redirect. A 404 does not say whether the page is gone forever; for a permanent removal the server should send **410 Gone**.
 
@@ -1965,6 +2333,8 @@
 
    - Classes: 1xx informational, 2xx success, 3xx redirection, 4xx client error, 5xx server error.
 
+   </details>
+
 5. **What does HTTP Status Code 500 indicate?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xx (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 886]*  
    (a) Bad Request  
    (b) Unauthorized Access  
@@ -1972,7 +2342,11 @@
    (d) Not Found
 
    answer: c — Internal Server Error  
-   explanation: **Correct answer: (c) Internal Server Error.** Status code 500 means the server hit an unexpected problem and could not finish the request.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Internal Server Error.** Status code 500 means the server hit an unexpected problem and could not finish the request.
 
    **Why it is right:** Status codes that start with **5** are *server errors*: the request was fine, but the server failed. **500 Internal Server Error** is the general "catch-all" code. The server sends it when something went wrong and no more specific 5xx code fits. Typical causes are a bug or unhandled exception in the server-side code, a wrong server configuration, running out of memory, or bad file permissions. The visitor cannot fix it; the site's owner has to look at the server logs.
 
@@ -1994,6 +2368,8 @@
 
    - 4xx = the client made a mistake; 5xx = the server made a mistake.
 
+   </details>
+
 6. **When we browse internet, browser store some data in the computer. We are talking about-** *[DESCO Assistant Engineer (CSE) 2016 compact it 257 (ET: N/A)]*  
    a. Session  
    b. File  
@@ -2001,7 +2377,11 @@
    d. Cookie
 
    answer: d — Cookie  
-   explanation: **Correct answer: d. Cookie.** A cookie is a small piece of data that a website asks the browser to save on the user's computer, so the site can recognise the user later.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: d. Cookie.** A cookie is a small piece of data that a website asks the browser to save on the user's computer, so the site can recognise the user later.
 
    **Why it is right:** HTTP is *stateless*: the server forgets you after each request. To remember you, the server sends a `Set-Cookie` header with a small name-value pair, such as `user_id=a3fWa`. The browser saves it on your computer. On every later request to the same site, the browser sends it back in a `Cookie` header. This is how a site keeps you logged in, keeps items in a shopping cart, and remembers settings like language or theme. Cookies are also used for tracking.
 
@@ -2024,6 +2404,8 @@
    | `Secure` | sent only over HTTPS |
    | Third-party cookie | set by a domain other than the site you visit; used for tracking ads |
 
+   </details>
+
 7. **Programs that is automatically loaded and operates as a part of browser ----** *[BREB Assistant General Manager (IT) 2016 compact it 256 (ET: N/A)]*  
    A) Plug in  
    B) Add ones  
@@ -2031,7 +2413,11 @@
    D) Utilities
 
    answer: A — Plug in  
-   explanation: **Correct answer: A) Plug in.** A plug-in is a small program that the browser loads automatically and runs as part of itself, to handle content the browser cannot handle alone.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) Plug in.** A plug-in is a small program that the browser loads automatically and runs as part of itself, to handle content the browser cannot handle alone.
 
    **Why it is right:** A *plug-in* is a software component that adds a feature to an existing program (the *host*). It cannot run on its own; it lives inside the host. In older browsers, plug-ins such as **Adobe Flash Player**, the **Java plug-in** (for Java applets), **Microsoft Silverlight** and PDF readers were loaded automatically whenever a page needed them, and they ran inside the browser window. Modern browsers have removed these old plug-ins because they were a security risk, and now use HTML5 and *extensions* instead. Note: the words plug-in, add-on and extension are often used loosely for one another; this question uses the classic textbook term.
 
@@ -2047,6 +2433,8 @@
    - Browser extension = adds features to the browser's own interface (ad blocker, password manager).
    - Flash reached end of life on 31 December 2020.
 
+   </details>
+
 8. **While browsing, internet browser stores some data in the computer. Which is called by?** *[BREB Assistant General Manager (IT) 2016 compact it 255 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1040]*  
    A) Session  
    B) File  
@@ -2054,7 +2442,11 @@
    D) Cookie
 
    answer: D — Cookie  
-   explanation: **Correct answer: D) Cookie.** The data a browser saves on your computer for a website is called a cookie.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) Cookie.** The data a browser saves on your computer for a website is called a cookie.
 
    **Why it is right:** A *cookie* is a tiny piece of text data (a name and a value, about 4 KB at most). The server sends it in the `Set-Cookie` header. The browser saves it on the user's machine and sends it back with every later request to that site. Because HTTP itself forgets each request, cookies are what let a site remember who you are, keep your cart, and keep your preferences.
 
@@ -2079,6 +2471,8 @@
 
    - Three main uses of cookies: session management (login, cart), personalisation (language, theme), tracking.
 
+   </details>
+
 9. **Which of the following statements is true regarding Cookies?** *[Janata Bank Limited Assistant Engineer (IT) 2015 compact it 258 (ET: N/A)], [Janata Bank Ltd. AEO (IT) 2015 nipu bhai mcq 1050]*  
    A) It is stored in web-client  
    B) It is stored in server  
@@ -2086,7 +2480,11 @@
    D) It is client-side program
 
    answer: A — It is stored in web-client  
-   explanation: **Correct answer: A) It is stored in web-client.** A cookie is kept by the browser (the *web client*) on the user's own computer, not on the server.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) It is stored in web-client.** A cookie is kept by the browser (the *web client*) on the user's own computer, not on the server.
 
    **Why it is right:** The *web client* is the browser. The server creates a cookie and sends it in the `Set-Cookie` response header, but the **browser stores it** on the user's machine. On later requests to the same site, the browser attaches the cookie in the `Cookie` request header. The server reads it to recognise the user. So a cookie is data that lives on the client side and travels to the server with each request.
 
@@ -2106,6 +2504,8 @@
 
    - Browser storage that is **not** sent with every request: `localStorage` (no expiry) and `sessionStorage` (cleared when the tab closes).
 
+   </details>
+
 ## Full Stack & Web Servers (6)
 
 ### Web Servers & CMS (4)
@@ -2117,7 +2517,11 @@
    (d) Redis
 
    answer: b — Nginx  
-   explanation: **Correct answer: (b) Nginx.** Nginx is a fast web server that serves web pages and is also very widely used as a reverse proxy in front of other servers.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Nginx.** Nginx is a fast web server that serves web pages and is also very widely used as a reverse proxy in front of other servers.
 
    **Why it is right:** A *web server* is software that receives HTTP requests and sends back web pages. A *reverse proxy* is a server that sits in front of one or more back-end servers. The client talks only to the proxy; the proxy forwards the request to the right back-end server and returns the answer. This hides the back-end, spreads the load, and can cache pages and handle HTTPS. Nginx (said "engine-x") was written by Igor Sysoev, started in 2002 and released in 2004. It can work as a web server, reverse proxy, load balancer, HTTP cache and mail proxy.
 
@@ -2135,6 +2539,8 @@
    - Forward proxy = acts for the **client** (hides the client); reverse proxy = acts for the **server** (hides the server).
    - Load balancer = spreads requests across many servers.
 
+   </details>
+
 2. **Which of the following is not a web server?** *[Bangladesh Bank Assistant Director (ICT) 07.02.2025 compact it xix (ET: DU)], [Bangladesh Bank Assistant Director (ICT) 07.02.2025 nipu bhai mcq 885]*  
    (a) Apache tomcat  
    (b) PHP  
@@ -2142,7 +2548,11 @@
    (d) Tornado
 
    answer: b — PHP  
-   explanation: **Correct answer: (b) PHP.** PHP is a server-side scripting language, not a web server. Tomcat, Jetty and Tornado are all web servers.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) PHP.** PHP is a server-side scripting language, not a web server. Tomcat, Jetty and Tornado are all web servers.
 
    **Why it is right:** A *web server* is a program that listens for HTTP requests and sends back responses. A *scripting language* is a language used to write the code that builds a page. **PHP** (PHP: Hypertext Preprocessor) code runs *inside* a web server such as Apache or Nginx (through a module or PHP-FPM). The web server receives the request, passes the `.php` file to the PHP engine, and sends the resulting HTML to the browser. So PHP needs a web server; it is not one.
 
@@ -2164,6 +2574,8 @@
 
    - Note: PHP has a small built-in development server (`php -S`), but PHP itself is a language, not a production web server.
 
+   </details>
+
 3. **What is invoked via HTTP on the Web server computer when it responds to requests from a user's Web browser?** *[Sonali and Janata Bank Assistant Database Administrator 25-09-2021 compact it 116 (ET: N/A)]*  
    a) A Java application  
    b) A Java applet  
@@ -2171,7 +2583,11 @@
    d) None of the above is correct
 
    answer: c — A Java servlet  
-   explanation: **Correct answer: c) A Java servlet.** A servlet is a Java program that runs on the web server and is called through HTTP to build the response to a browser's request.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) A Java servlet.** A servlet is a Java program that runs on the web server and is called through HTTP to build the response to a browser's request.
 
    **Why it is right:** A *servlet* is a Java class that lives inside a *servlet container* (also called a servlet engine), such as Apache Tomcat. The steps are:
 
@@ -2194,6 +2610,8 @@
    - JSP (JavaServer Pages) is turned into a servlet by the container.
    - Applet = client side; servlet = server side.
 
+   </details>
+
 4. **Word Press can be called as ________** *[BREB Assistant General Manager (IT) 2016 compact it 256 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1041]*  
    A) Static website  
    B) Dynamic website  
@@ -2201,7 +2619,11 @@
    D) E-Commerce website
 
    answer: C — Content Managed website  
-   explanation: **Correct answer: C) Content Managed website.** WordPress is a *content management system* (CMS), so a site built with it is a content-managed website.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Content Managed website.** WordPress is a *content management system* (CMS), so a site built with it is a content-managed website.
 
    **Why it is right:** A *content management system* is software that lets people create, edit and publish web pages through an admin panel, without writing HTML by hand. **WordPress** is the most popular CMS in the world. It was first released on 27 May 2003 by Matt Mullenweg and Mike Little. It is written in **PHP** and stores its content in a **MySQL or MariaDB** database. It started as a blogging tool but now runs all kinds of sites with the help of *themes* (for design) and *plugins* (for extra features).
 
@@ -2222,6 +2644,8 @@
 
    - WordPress.org = free open-source software you host yourself; WordPress.com = a hosted service by Automattic.
 
+   </details>
+
 ### Cisco Telephony/Server Platforms (2)
 
 1. **What type of system is Cisco mail platform?** *[Pubali Bank Limited Officer (IT) 2012 compact it 267 (ET: N/A)]*  
@@ -2231,7 +2655,11 @@
    d. Atari
 
    answer: a — Linux  
-   explanation: **Correct answer: a. Linux.** Cisco's unified messaging platform, Cisco Unity Connection, runs on Cisco's own Linux-based appliance operating system.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a. Linux.** Cisco's unified messaging platform, Cisco Unity Connection, runs on Cisco's own Linux-based appliance operating system.
 
    **Why it is right:** Cisco Unity Connection is Cisco's voice-mail and messaging platform. Cisco says it runs on the **Cisco Unified Communications Operating System**, which is **Linux-based**. This is the same operating system that Cisco Unified Communications Manager (CUCM, the IP phone call-control server) uses. An *appliance OS* is an operating system that comes locked down and pre-installed with one product, so the customer manages the product, not the OS. Cisco also hardens it with SELinux security policies.
 
@@ -2248,6 +2676,8 @@
    - Old hardware: Cisco MCS (Media Convergence Server); newer: virtual machines on Cisco UCS (Unified Computing System).
    - Cisco IOS = operating system of Cisco routers and switches.
 
+   </details>
+
 2. **Where the application server is installed for the web server?** *[Pubali Bank Limited Officer (IT) 2012 compact it 269 (ET: N/A)]*  
    a. Cisco MCS with cisco-based Windows operating system  
    b. Cisco MCS with cisco-based Unix operating system  
@@ -2255,7 +2685,11 @@
    d. Cisco MCS with cisco-based MAC operating system
 
    answer: c — Cisco MCS with cisco-based Linux operating system  
-   explanation: **Correct answer: c. Cisco MCS with cisco-based Linux operating system.** Cisco installs its unified communications application servers on Cisco MCS hardware running Cisco's own Linux-based operating system.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c. Cisco MCS with cisco-based Linux operating system.** Cisco installs its unified communications application servers on Cisco MCS hardware running Cisco's own Linux-based operating system.
 
    **Why it is right:** **MCS** stands for **Media Convergence Server**. It was Cisco's line of server hardware for its voice and messaging software, such as Cisco Unified Communications Manager (CUCM, formerly CallManager) and Cisco Unity Connection. These applications come as an *appliance*: the server is shipped with the operating system and the application already installed together. Cisco's documents say this OS, the **Cisco Unified Communications Operating System**, is **Linux-based**. Customers who used other approved hardware had to buy this Cisco-built OS separately.
 
@@ -2273,6 +2707,8 @@
    - Unity Connection = Cisco voicemail and unified messaging.
    - All of them share the Linux-based Cisco Unified Communications OS.
 
+   </details>
+
 ## CSS & Styling (2)
 
 1. **What does CSS stand for?** *[Officer (IT) 2026 Preliminary Exam nipu bhai mcq 867]*  
@@ -2282,7 +2718,11 @@
    (d) Colorful Style Sheets
 
    answer: c — Cascading Style Sheets  
-   explanation: **Correct answer: (c) Cascading Style Sheets.** CSS is the language used to describe how HTML elements look: colours, fonts, spacing and page layout.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) Cascading Style Sheets.** CSS is the language used to describe how HTML elements look: colours, fonts, spacing and page layout.
 
    **Why it is right:** HTML gives a page its structure (headings, paragraphs, images). **CSS** controls the presentation. A CSS rule has a *selector* (which elements to style) and one or more *declarations* (property: value pairs):
 
@@ -2307,6 +2747,8 @@
    - Specificity order: inline style > ID selector (`#id`) > class (`.class`) > element (`p`).
    - Comments in CSS: `/* ... */`.
 
+   </details>
+
 2. **Which CSS property is used to set the thickness or boldness of the text?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
    a) font-size  
    b) font-style  
@@ -2314,7 +2756,11 @@
    d) font-family
 
    answer: c — font-weight  
-   explanation: **Correct answer: c) font-weight.** The `font-weight` property sets how thick (bold) or thin the characters of the text are.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c) font-weight.** The `font-weight` property sets how thick (bold) or thin the characters of the text are.
 
    **Why it is right:** `font-weight` accepts keywords or numbers. `normal` equals `400` and `bold` equals `700`. Numbers run from 1 to 1000; higher means bolder. `bolder` and `lighter` make the text one step heavier or lighter than its parent element. The weights you can really see depend on which weights the chosen font has.
 
@@ -2342,3 +2788,5 @@
    | `text-transform` | letter case | uppercase, lowercase, capitalize |
 
    - In HTML, the `<b>` and `<strong>` tags also make text bold.
+
+   </details>
