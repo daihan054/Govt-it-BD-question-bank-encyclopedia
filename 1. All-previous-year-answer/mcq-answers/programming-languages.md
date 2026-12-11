@@ -19,7 +19,11 @@
     ঘ) func
 
    answer: গ — def  
-   explanation: **Correct answer: (গ) def.** Python uses the keyword `def` to define (create) a function.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (গ) def.** Python uses the keyword `def` to define (create) a function.
 
    In Python, every function definition starts with the keyword `def` (short for *define*). A **keyword** is a reserved word that has a fixed meaning in the language, so you cannot use it as a variable name. After `def` you write the function name, the parameters in brackets, and a colon. The body of the function is the indented block below it.
 
@@ -50,6 +54,8 @@
    - `return` sends a value back; a function with no `return` gives `None`.
    - `pass` is used for an empty function body.
 
+   </details>
+
 2. **Which function is used by the for loop in Python?** *[BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026]*  
     ক) couple  
     খ) range  
@@ -57,7 +63,11 @@
     ঘ) control
 
    answer: খ — range  
-   explanation: **Correct answer: (খ) range.** A Python `for` loop very often uses the built-in `range()` function to produce a sequence of numbers to loop over.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (খ) range.** A Python `for` loop very often uses the built-in `range()` function to produce a sequence of numbers to loop over.
 
    A Python `for` loop walks over the items of any *iterable* (something that can give its items one by one, such as a list or a string). When you just want to repeat something a fixed number of times, you need a sequence of numbers. `range()` gives exactly that. It does not build the whole list in memory; it produces the numbers one at a time.
 
@@ -80,6 +90,8 @@
    - `enumerate(list)` gives index and value together in a `for` loop.
    - In Python 2, `range()` returned a list and `xrange()` returned a lazy object; Python 3's `range()` is lazy.
 
+   </details>
+
 3. **Which keyword is used to define a function in Python?** *[Combined Bank Officer (IT) 2026 nipu bhai mcq 52], [Combined Bank Officer (IT) 2026 nipu bhai mcq 73], [nipu bhai mcq clouditorg exam], [Coaching Exam: Bangladesh Bank Assistant Director (ICT) Final Exam One], [Combined Bank Officer (IT) 27.07.2026 nipu bhai mcq 809]*  
    (a) function  
    (b) define  
@@ -87,7 +99,11 @@
    (d) func
 
    answer: c — def  
-   explanation: **Correct answer: (c) def.** Python uses the keyword `def` to define (create) a function.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) def.** Python uses the keyword `def` to define (create) a function.
 
    In Python, every function definition starts with the keyword `def` (short for *define*). A **keyword** is a reserved word that has a fixed meaning in the language, so you cannot use it as a variable name. After `def` you write the function name, the parameters in brackets, and a colon. The body of the function is the indented block below it.
 
@@ -118,6 +134,8 @@
    - `return` sends a value back; a function with no `return` gives `None`.
    - `pass` is used for an empty function body.
 
+   </details>
+
 4. **To start Python from the command prompt, use the command _____** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 7 (ET: BIBM)]*  
    a) execute python  
    b) go python  
@@ -125,7 +143,11 @@
    d) run python
 
    answer: c — python  
-   explanation: **Correct answer: (c) python.** You start the Python interpreter by typing the command `python` at the command prompt (on many systems `python3`, and on Windows also `py`).
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) python.** You start the Python interpreter by typing the command `python` at the command prompt (on many systems `python3`, and on Windows also `py`).
 
    The **interpreter** is the program that reads Python code and runs it line by line. When you type `python` in a terminal or the Windows Command Prompt and press Enter, the interpreter starts in **interactive mode**. It shows the prompt `>>>`, where you can type a statement and see its result at once.
 
@@ -150,6 +172,8 @@
    - Python source files use the `.py` extension; compiled bytecode files use `.pyc`.
    - IDLE is the simple IDE that comes with Python.
 
+   </details>
+
 5. **What is the output of the following code?** *[Bangladesh Bank Assistant Programmer 03.02.2023 compact it 28 (ET: BIBM)], [nipu bhai mcq clouditorg exam]*
    ```python
    print 9//2
@@ -160,7 +184,11 @@
    (d) Error
 
    answer: c — 4  
-   explanation: **Correct answer: (c) 4.** `//` is floor division, so `9 // 2` gives the whole number 4.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 4.** `//` is floor division, so `9 // 2` gives the whole number 4.
 
    `//` is the **floor division** operator. It divides and then rounds the result *down* to the nearest whole number. When both operands are integers, the result is also an integer, so `9 // 2` = 4.5 rounded down = **4**.
 
@@ -190,6 +218,8 @@
 
    - `//` rounds toward minus infinity, so `-9 // 2` is `-5`, not `-4`.
 
+   </details>
+
 6. **If List= [1,2,3,4,5] and write List[3] = List[1] then what will be List[3]?** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
    a) 1  
    b) 3  
@@ -197,7 +227,11 @@
    d) 4
 
    answer: c — 2  
-   explanation: **Correct answer: (c) 2.** `List[1]` is 2, and the statement copies that value into position 3, so `List[3]` becomes 2.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (c) 2.** `List[1]` is 2, and the statement copies that value into position 3, so `List[3]` becomes 2.
 
    Python list **indexing** starts at 0. The first item is at index 0, the second at index 1, and so on. So for `List = [1, 2, 3, 4, 5]`:
 
@@ -227,6 +261,8 @@
    - An index past the end, like `List[5]`, raises `IndexError`.
    - Lists are mutable; tuples and strings are immutable, so `t[0] = 9` on a tuple raises `TypeError`.
 
+   </details>
+
 7. **In programming language DRY principle makes the code.** *[Combined 2 Banks Senior Officer (IT) 2020 compact it 172 (ET: N/A)]*  
    a) reusable  
    b) loop forever  
@@ -234,7 +270,11 @@
    d) complex
 
    answer: a — reusable  
-   explanation: **Correct answer: (a) reusable.** DRY means *Don't Repeat Yourself*. Following it, you write a piece of logic once and reuse it, so the code becomes reusable and easy to maintain.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) reusable.** DRY means *Don't Repeat Yourself*. Following it, you write a piece of logic once and reuse it, so the code becomes reusable and easy to maintain.
 
    The DRY principle was named by Andy Hunt and Dave Thomas in the book *The Pragmatic Programmer*. Its idea is that every piece of knowledge or logic should live in **one** place in a program. If the same calculation is copied in five places, a bug fix must be made five times, and one copy is easily forgotten. Instead, you put that logic into a function, class, module or constant and call it wherever it is needed.
 
@@ -259,6 +299,8 @@
    - Related principles: **KISS** (Keep It Simple, Stupid), **YAGNI** (You Aren't Gonna Need It), and the **SOLID** principles of object-oriented design.
    - Benefits of DRY: less code, fewer bugs, easier maintenance, one place to change.
 
+   </details>
+
 8. **Which following code syntax shows a valid use of curly braces ‘{}’ in python?** *[Combined 4 Bank Assistant Programmer (AP) 2020 compact it 156 (ET: DU)], [Combined 4 Bank Assistant Programmer (AP) 2020 nipu bhai mcq 966]*  
    a) A={'one':1, 'two':2}  
    b) if(A>5) {print("Hello")}  
@@ -266,7 +308,11 @@
    d) B={A=5}
 
    answer: a — A={'one':1, 'two':2}  
-   explanation: **Correct answer: (a) `A={'one':1, 'two':2}`.** In Python, curly braces create a **dictionary** (key:value pairs) or a **set**; this line builds a valid dictionary.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) `A={'one':1, 'two':2}`.** In Python, curly braces create a **dictionary** (key:value pairs) or a **set**; this line builds a valid dictionary.
 
    A **dictionary** stores data as `key: value` pairs inside `{}`, with commas between pairs. Here the key `'one'` maps to 1 and `'two'` maps to 2, so `A['two']` gives 2. Python does **not** use braces to mark a block of code like C or Java does. It uses indentation (spaces at the start of a line) for that.
 
@@ -296,6 +342,8 @@
    - Dictionary keys must be immutable (string, number, tuple) and unique.
    - Braces also appear in f-strings: `f"{name}"`.
 
+   </details>
+
 9. **Which of the following languages causes ‘Indentation Errors’ for not using tabs properly?** *[Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 compact it 180 (ET: N/A)], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 978], [Sonali & Janata Bank Ltd. Officer (IT) 2020 nipu bhai mcq 1008]*  
    a) JavaScript  
    b) Python  
@@ -303,7 +351,11 @@
    d) Ruby
 
    answer: b — Python  
-   explanation: **Correct answer: (b) Python.** Python uses indentation to mark code blocks, so wrong or mixed tabs and spaces cause an `IndentationError`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Python.** Python uses indentation to mark code blocks, so wrong or mixed tabs and spaces cause an `IndentationError`.
 
    **Indentation** means the spaces or tabs at the start of a line. Most languages use braces `{}` or keywords like `end` to show where a block (the body of an `if`, a loop or a function) starts and stops; their indentation is only for human readability. Python is different: the indentation **is** the block. All lines in the same block must be indented by the same amount. If one line is indented wrongly, or tabs and spaces are mixed, Python cannot tell which block the line belongs to and stops with an error.
 
@@ -327,6 +379,8 @@
    - Common errors: `IndentationError: expected an indented block`, `IndentationError: unexpected indent`, `TabError`.
    - Other languages where indentation matters: Haskell, F#, YAML, and Makefiles (recipe lines must start with a tab).
 
+   </details>
+
 10. **What is the output of following code? print 9//2** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)]*  
    A) 4  
    B) 4.0  
@@ -334,7 +388,11 @@
    D) Error
 
    answer: A — 4  
-   explanation: **Correct answer: A) 4.** `//` is floor division, so `9 // 2` gives the whole number 4.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) 4.** `//` is floor division, so `9 // 2` gives the whole number 4.
 
    `//` is the **floor division** operator. It divides and then rounds the result *down* to the nearest whole number. When both operands are integers, the result is also an integer, so `9 // 2` = 4.5 rounded down = **4**.
 
@@ -364,6 +422,8 @@
 
    - `//` rounds toward minus infinity, so `-9 // 2` is `-5`, not `-4`.
 
+   </details>
+
 11. **What are the values of the following expressions? 2** (3**2), (2**3) **2, 2**3**2** *[Probashi Kallyan Bank Programmer: 2019 compact it 210 (ET: AUST)], [Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*  
    A) 64, 512, 64  
    B) 64, 64, 64  
@@ -371,7 +431,11 @@
    D) 512, 64, 512
 
    answer: D — 512, 64, 512  
-   explanation: **Correct answer: D) 512, 64, 512.** The power operator `**` groups from **right to left**, so `2**3**2` means `2**(3**2)`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) 512, 64, 512.** The power operator `**` groups from **right to left**, so `2**3**2` means `2**(3**2)`.
 
    `**` raises a number to a power: `2**3` is 2 x 2 x 2 = 8. Most operators, like `-` and `/`, are **left-associative**: when two of them appear in a row, the left one is done first. `**` is the exception. It is **right-associative**, which matches the math rule that $2^{3^2} = 2^{(3^2)}$.
 
@@ -398,6 +462,8 @@
    - `pow(2, 3)` is the same as `2 ** 3`; `pow(2, 3, 5)` gives `(2**3) % 5` = 3.
    - Precedence order (high to low): `()`, `**`, unary `+ - ~`, `* / // %`, `+ -`, comparisons, `not`, `and`, `or`.
 
+   </details>
+
 12. **What is the output of the code shown?** *[Probashi Kallyan Bank Programmer 2019 nipu bhai mcq 1010]*
    ```python
    '%(qty)d more %(food)s' % {'qty': 1, 'food': 'spam'}
@@ -409,7 +475,11 @@
    (d) 1 more foods
 
    answer: b — 1 more spam  
-   explanation: **Correct answer: (b) 1 more spam.** The `%` operator with a dictionary fills each `%(key)` placeholder with the value stored under that key.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) 1 more spam.** The `%` operator with a dictionary fills each `%(key)` placeholder with the value stored under that key.
 
    This is Python's old **printf-style** string formatting. Normally `%` takes a tuple of values in order, as in `'%d apples' % (3,)`. But if the right side is a **dictionary** (a set of `key: value` pairs), each placeholder can name its key inside brackets: `%(key)` followed by a type letter.
 
@@ -441,6 +511,8 @@
 
    - Newer ways to do the same: `'{} more {}'.format(1, 'spam')` and the f-string `f"{qty} more {food}"`.
 
+   </details>
+
 13. **What is the output of the following Python code?** *[Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1017]*
    ```python
    print(9 // 2)
@@ -452,7 +524,11 @@
    (d) Error
 
    answer: a — 4  
-   explanation: **Correct answer: (a) 4.** `//` is floor division; with two integers it returns the integer 4.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) 4.** `//` is floor division; with two integers it returns the integer 4.
 
    `//` divides and then rounds the result *down* to the nearest whole number. When both operands are integers, the result is an `int`, so `9 // 2` = 4.5 rounded down = **4**. Some books mark 4.0, but that is wrong: a float result appears only when at least one operand is a float.
 
@@ -482,6 +558,8 @@
    - In Python 3, `/` always gives a float, even `4 / 2` = `2.0`.
    - In Python 2, `/` between two integers already did floor division (`9 / 2` = 4).
 
+   </details>
+
 14. **Which of these is not a core data type?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 314], [nipu bhai mcq clouditorg exam], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1017]*  
    A) Lists  
    B) Dictionary  
@@ -489,7 +567,11 @@
    D) Tuples+95
 
    answer: C — Class  
-   explanation: **Correct answer: C) Class.** Lists, dictionaries and tuples are built-in (core) data types of Python; a class is a user-defined blueprint, not a core data type.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Class.** Lists, dictionaries and tuples are built-in (core) data types of Python; a class is a user-defined blueprint, not a core data type.
 
    A **core data type** (built-in type) is one that the Python language gives you ready-made, with its own literal syntax. You can write a list as `[1, 2]`, a tuple as `(1, 2)` and a dictionary as `{'a': 1}` without defining anything. A **class**, on the other hand, is something *you* write with the `class` keyword to create your **own** new type. So a class is a tool for making types, not one of the core types.
 
@@ -521,6 +603,8 @@
 
    - Mutable: list, dict, set. Immutable: int, float, str, tuple, frozenset.
 
+   </details>
+
 15. **Which of the following function converts a string into float in Python?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 208 (ET: AUST)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1017], [nipu bhai mcq clouditorg exam]*  
    A) int (x [, base])  
    B) float(x)  
@@ -528,7 +612,11 @@
    D) str(x)
 
    answer: B — float(x)  
-   explanation: **Correct answer: B) float(x).** The built-in `float()` function converts a string (or a number) into a floating-point number.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: B) float(x).** The built-in `float()` function converts a string (or a number) into a floating-point number.
 
    A **floating-point number** (float) is a number with a decimal part, such as 3.14. Data read from `input()` or from a file is always a **string**, so you must convert it before doing arithmetic. This conversion is called **type casting**. `float("3.14")` returns the number `3.14`. If the string is not a valid number, Python raises a `ValueError`.
 
@@ -557,6 +645,8 @@
    | `chr(n)` / `ord(c)` | character from code / code from character |
    | `hex(n)`, `oct(n)`, `bin(n)` | hex, octal, binary string |
 
+   </details>
+
 ## Mobile & Android Development (8)
 
 1. **আইওএস (IOS) মোবাইল অপারেটিং সিস্টেমটি কোন প্রতিষ্ঠান বাজারজাত করে?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 108 (ET: N/A)]*  
@@ -566,7 +656,11 @@
    (d) আইবিএম
 
    answer: a — অ্যাপেল  
-   explanation: **Correct answer: (a) Apple.** iOS is the mobile operating system made and sold by Apple for its iPhone.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Apple.** iOS is the mobile operating system made and sold by Apple for its iPhone.
 
    An **operating system** (OS) is the main software that runs a device and lets apps use its hardware. Apple first released this OS in 2007 with the first iPhone, under the name *iPhone OS*. It was renamed **iOS** in 2010. iOS is closed source and runs only on Apple's own hardware. It is based on Darwin, the same Unix-like core used by macOS.
 
@@ -591,6 +685,8 @@
    - iOS apps are written in **Swift** or **Objective-C**, built in **Xcode**, sold on the **App Store**, and packed as `.ipa` files.
    - Since 2019 iPads run **iPadOS**, a branch of iOS.
 
+   </details>
+
 2. **What is the API level of Android version 11?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 926]*  
    (a) 24  
    (b) 25  
@@ -598,7 +694,11 @@
    (d) None of the above
 
    answer: d — None of the above  
-   explanation: **Correct answer: (d) None of the above.** Android 11 has API level **30**, which is not among the printed numbers.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) None of the above.** Android 11 has API level **30**, which is not among the printed numbers.
 
    An **API level** is a whole number that identifies the set of programming interfaces (the framework API) a given Android version offers to apps. Developers use it in settings like `minSdkVersion` and `targetSdkVersion` to say which Android versions their app supports. Every new Android release raises the API level by one or more.
 
@@ -624,6 +724,8 @@
    - Android 10 was the first version released without a public dessert name.
    - API level 1 was Android 1.0 (2008).
 
+   </details>
+
 3. **What is the Internal Codename of Android version 8.0?** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 926]*  
    (a) Red Velvet Cake  
    (b) Oatmeal Cookie  
@@ -631,7 +733,11 @@
    (d) Jelly Bean
 
    answer: b — Oatmeal Cookie  
-   explanation: **Correct answer: (b) Oatmeal Cookie.** Android 8.0 was sold as **Oreo**, but Google's internal codename for it was **Oatmeal Cookie**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (b) Oatmeal Cookie.** Android 8.0 was sold as **Oreo**, but Google's internal codename for it was **Oatmeal Cookie**.
 
    Google gives every Android version an **internal codename** used by its engineers while the version is built. Up to Android 9 the public name was a dessert too, but it was often different from the internal one. For Android 8.0 the public name was *Oreo* and the internal codename was *Oatmeal Cookie* (Android 8.1 shared the same codename).
 
@@ -656,6 +762,8 @@
 
    - Older public names in order: Cupcake (1.5), Donut, Eclair, Froyo, Gingerbread, Honeycomb, Ice Cream Sandwich, Jelly Bean, KitKat, Lollipop, Marshmallow.
 
+   </details>
+
 4. **Which language was used to build Android Operating System?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 167 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 959], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 984], [Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020 nipu bhai mcq 989]*  
    a) Java  
    b) Python  
@@ -663,7 +771,11 @@
    d) Android is not an operating system
 
    answer: a — Java  
-   explanation: **Correct answer: (a) Java.** The upper layers of Android (the application framework and system apps) are written mainly in Java, so Java is the standard answer. The lower layers are in C and C++.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Java.** The upper layers of Android (the application framework and system apps) are written mainly in Java, so Java is the standard answer. The lower layers are in C and C++.
 
    Android is an **operating system** built as a stack of layers. Each layer uses the services of the layer below it:
 
@@ -690,6 +802,8 @@
    - Apps are packaged as `.apk` (or `.aab` for Play Store upload).
    - Official IDE: **Android Studio**. Old runtime: **Dalvik VM**; since Android 5.0: **ART**.
 
+   </details>
+
 5. **Which of the following program helps you to learn Android programming?** *[Probashi Kallyan Bank Assistant Programmer: 2019 compact it 215 (ET: AUST)]*  
    A) C  
    B) SQL  
@@ -697,7 +811,11 @@
    D) HTML
 
    answer: C — Java  
-   explanation: **Correct answer: C) Java.** Java is the classic language for writing Android apps.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Java.** Java is the classic language for writing Android apps.
 
    Android **apps** were traditionally written in **Java**. Google's official tools (Android Studio and the Android SDK, the *Software Development Kit*) are built around Java, and the Android framework itself is written in Java. So learning Java is the classic first step for Android programming. Since 2019 Google prefers **Kotlin**, a modern language that runs on the same platform and works together with Java code.
 
@@ -725,6 +843,8 @@
    - Android's local database is **SQLite**.
    - Apps are packaged as **.apk** files; iOS apps use **Swift** / Objective-C and **.ipa** files.
 
+   </details>
+
 6. **Which of the following programming language helps you to learn Android programming?** *[Sonali & Janata Bank Officer (IT/ICT)- 2019 compact it 205 (ET: AUST)], [Sonali Bank Limited Assistant Engineer (IT) 2016 compact it 246 (ET: N/A)], [Combined Bank Officer (IT/ICT) 2019 nipu bhai mcq 1015], [Sonali Bank Limited Assistant Engineer (IT) 2016 nipu bhai mcq 1042]*  
    A) C  
    B) SQL  
@@ -732,7 +852,11 @@
    D) Python
 
    answer: C — Java  
-   explanation: **Correct answer: C) Java.** Java is the classic language for writing Android apps.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: C) Java.** Java is the classic language for writing Android apps.
 
    Android **apps** were traditionally written in **Java**. Google's official tools (Android Studio and the Android SDK, the *Software Development Kit*) are built around Java, and the Android framework itself is written in Java. So learning Java is the classic first step for Android programming. Since 2019 Google prefers **Kotlin**, a modern language that runs on the same platform and works together with Java code.
 
@@ -760,6 +884,8 @@
    - Android's local database is **SQLite**.
    - Apps are packaged as **.apk** files; iOS apps use **Swift** / Objective-C and **.ipa** files.
 
+   </details>
+
 7. **What smart phones are compatible of .apk file?** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)]*  
    A) Microsoft  
    B) IOS  
@@ -767,7 +893,11 @@
    D) Android
 
    answer: D — Android  
-   explanation: **Correct answer: D) Android.** `.apk` files are Android app packages, so only Android phones can install them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: D) Android.** `.apk` files are Android app packages, so only Android phones can install them.
 
    **APK** stands for **Android Package** (Android application package). It is the file format Android uses to distribute and install apps. An `.apk` file is really a ZIP archive. It holds the app's compiled code (`.dex` files that run on the Android Runtime), resources such as images and layouts, and the `AndroidManifest.xml` file that describes the app. Only Android can open and install it.
 
@@ -790,6 +920,8 @@
 
    - Installing an APK from outside the Play Store is called **sideloading**.
 
+   </details>
+
 8. **Which smartphone operating system is compatible with .apk files?** *[BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1039]*  
    (a) Microsoft  
    (b) Symbian  
@@ -797,7 +929,11 @@
    (d) Android
 
    answer: d — Android  
-   explanation: **Correct answer: (d) Android.** `.apk` files are Android app packages, so only Android can install them.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) Android.** `.apk` files are Android app packages, so only Android can install them.
 
    **APK** stands for **Android Package** (Android application package). It is the file format Android uses to distribute and install apps. An `.apk` file is really a ZIP archive. It holds the app's compiled code (`.dex` files that run on the Android Runtime), resources such as images and layouts, and the `AndroidManifest.xml` file that describes the app. Only Android can open and install it.
 
@@ -820,6 +956,8 @@
 
    - Installing an APK from outside the Play Store is called **sideloading**.
 
+   </details>
+
 ## Visual Basic & .NET (7)
 
 1. **.NET can be used in the following-** *[Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 compact it 101 (ET: N/A)], [Sonali Bank and BDBL Senior Officer (IT) 25.09.2021 nipu bhai mcq 925]*  
@@ -829,7 +967,11 @@
    (d) All of the above statements are true
 
    answer: d — All of the above statements are true  
-   explanation: **Correct answer: (d) All of the above statements are true.** .NET is a general-purpose development platform, so it is used for desktop apps, microservices and containers, and cloud apps alike.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (d) All of the above statements are true.** .NET is a general-purpose development platform, so it is used for desktop apps, microservices and containers, and cloud apps alike.
 
    **.NET** is Microsoft's software development platform. It gives you a runtime (the **CLR**, *Common Language Runtime*, which runs and manages your program), a very large class library, and languages such as C#, F# and VB.NET. Because one platform covers many kinds of apps, the same C# skills work everywhere:
 
@@ -849,6 +991,8 @@
    - Source code compiles to **MSIL/CIL** (intermediate language); the **JIT** compiler turns it into machine code at run time.
    - Compiled units are called **assemblies** (`.dll` or `.exe`); shared ones live in the **GAC** (Global Assembly Cache).
 
+   </details>
+
 2. **Microsoft .NET is ________** *[BREB Assistant General Manager (IT) 2016 compact it 254 (ET: N/A)], [BREB Assistant General Manager (IT) 2016 nipu bhai mcq 1039]*  
    A) Open Source  
    B) Closed Source  
@@ -856,7 +1000,11 @@
    D) None of these
 
    answer: A — Open Source  
-   explanation: **Correct answer: A) Open Source.** Modern Microsoft .NET is open source: Microsoft released .NET Core under the MIT license in 2014, and it is developed in public on GitHub.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: A) Open Source.** Modern Microsoft .NET is open source: Microsoft released .NET Core under the MIT license in 2014, and it is developed in public on GitHub.
 
    **Open source** software has source code that anyone can read, change and share under a free license. **Closed source** (proprietary) software keeps its code private. The original **.NET Framework** (2002) for Windows was proprietary. In November 2014 Microsoft announced **.NET Core**, a cross-platform, open-source rewrite under the MIT license, and gave it to the **.NET Foundation**. Today's .NET (version 5 and later) continues that open project, so the standard answer is open source.
 
@@ -877,6 +1025,8 @@
 
    - The **.NET Foundation** (2014) is the independent body that hosts the open-source .NET projects.
 
+   </details>
+
 3. **The reference library of Visual Basic books is called ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
    a. MSDN library  
    b. Help library  
@@ -884,7 +1034,11 @@
    d. Topic pane
 
    answer: a — MSDN library  
-   explanation: **Correct answer: a. MSDN library.** The Visual Basic reference books and documentation are provided inside the **MSDN Library**.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a. MSDN library.** The Visual Basic reference books and documentation are provided inside the **MSDN Library**.
 
    **MSDN** stands for **Microsoft Developer Network**. The MSDN Library is Microsoft's big collection of technical documentation for developers. In Visual Basic 6 and Visual Studio, the complete VB documentation set (the Programmer's Guide, the Language Reference, the controls reference and the "Books" section with full Visual Basic books) was installed as part of the MSDN Library and opened through its Help viewer. Today the same documentation lives online at **Microsoft Learn** (learn.microsoft.com), which replaced MSDN.
 
@@ -900,6 +1054,8 @@
    - The Help window has the **Contents**, **Index** and **Search** tabs, plus the **topic pane**.
    - Pressing **F1** in the Visual Basic IDE opens context-sensitive help for the selected item.
 
+   </details>
+
 4. **A variable declared inside a method is called ________.** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
    a. Static variable  
    b. Local variable  
@@ -907,7 +1063,11 @@
    d. Serial variable
 
    answer: b — Local variable  
-   explanation: **Correct answer: b. Local variable.** A variable declared inside a method (function) is called a local variable, because it can be used only locally, inside that method.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: b. Local variable.** A variable declared inside a method (function) is called a local variable, because it can be used only locally, inside that method.
 
    The **scope** of a variable is the part of the program where its name can be used. A **local variable** is created when the method starts running and is destroyed when the method ends, so it cannot be seen from outside.
 
@@ -937,6 +1097,8 @@
    - Method **parameters** are also local to that method.
    - In VB, `Dim` inside a procedure makes a local variable.
 
+   </details>
+
 5. **Which of the method is used to display the form as model in VB.NET platform?** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
    a. showdialog()  
    b. activate()  
@@ -944,7 +1106,11 @@
    d. show()
 
    answer: a — showdialog()  
-   explanation: **Correct answer: a. ShowDialog().** `ShowDialog()` shows a form as a **modal** dialog box. (The question's "model" means *modal*.)
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a. ShowDialog().** `ShowDialog()` shows a form as a **modal** dialog box. (The question's "model" means *modal*.)
 
    A **modal** form is one that blocks the rest of the application until the user closes it. The code after `ShowDialog()` does not run until the form is closed. A typical example is an "Open File" or "Are you sure?" box. `ShowDialog()` also returns a **DialogResult** value (such as `OK` or `Cancel`) that tells you which button the user pressed.
 
@@ -976,6 +1142,8 @@
    - `MessageBox.Show()` is always modal.
    - In VB6 the same thing was written `Form1.Show vbModal`.
 
+   </details>
+
 6. **The tool provided with .NET framework register assemblies for use by COM is ________** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
    a. Regasm  
    b. Regsvr32  
@@ -983,7 +1151,11 @@
    d. Regedit
 
    answer: a — Regasm  
-   explanation: **Correct answer: a. Regasm.** `Regasm.exe` (the Assembly Registration Tool) registers a .NET assembly so that COM clients can use its classes.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: a. Regasm.** `Regasm.exe` (the Assembly Registration Tool) registers a .NET assembly so that COM clients can use its classes.
 
    **COM** (Component Object Model) is Microsoft's older technology that lets software parts written in different languages talk to each other, for example a VB6 program or a VBScript using a component. COM finds components through entries in the Windows **registry** (the central settings database of Windows). A .NET **assembly** (a compiled `.dll` or `.exe`) has no such entries by default. `Regasm.exe` reads the assembly's metadata and writes the needed registry entries, so any COM client can create the .NET class as if it were a normal COM class.
 
@@ -1011,6 +1183,8 @@
    | `ildasm.exe` / `ilasm.exe` | disassemble / assemble MSIL |
    | `ngen.exe` | precompile to native code |
 
+   </details>
+
 7. **Find any errors in the following BankAccount constructor in C#.NET public int BankAccount(){ balance=0; }** *[Bangladesh Bank Assistant Programmer 2011 compact it 272 (ET: N/A)]*  
    a. Name  
    b. Formal parameters  
@@ -1018,7 +1192,11 @@
    d. None
 
    answer: c — Return type  
-   explanation: **Correct answer: c. Return type.** A C# constructor must have **no return type**, not even `void`, so `public int BankAccount()` is wrong because of the `int`.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: c. Return type.** A C# constructor must have **no return type**, not even `void`, so `public int BankAccount()` is wrong because of the `int`.
 
    A **constructor** is a special method that runs automatically when an object is created with `new`. Its job is to set the starting values of the object's fields. C# recognises a constructor by two rules: its name is **the same as the class name**, and it has **no return type**. Here the name `BankAccount` is fine and the empty parameter list is fine. But because `int` is written before the name, the compiler treats it as an ordinary method named `BankAccount` that must return an `int`. A method may not have the same name as its enclosing class, so the compiler reports an error, and the method also never returns a value.
 
@@ -1050,6 +1228,8 @@
    - `this(...)` calls another constructor of the same class; `base(...)` calls the parent class constructor.
    - C# also has a finalizer (destructor) written `~BankAccount()`.
 
+   </details>
+
 ## Language Classification & Translators (1)
 
 1. **What is the full form of IDE in programming?** *[Combined Bank Senior Officer (IT) 22.05.2026 nipu bhai mcq 821]*  
@@ -1059,7 +1239,11 @@
    (d) Integrated Data Execution
 
    answer: a — Integrated Development Environment  
-   explanation: **Correct answer: (a) Integrated Development Environment.** An IDE is one program that puts all the main tools a programmer needs into a single window.
+
+   <details>
+   <summary><b>Explanation</b></summary>
+
+   **Correct answer: (a) Integrated Development Environment.** An IDE is one program that puts all the main tools a programmer needs into a single window.
 
    **Why it is right:** Without an IDE, a programmer writes code in a text editor, then runs a separate compiler, then a separate debugger. An IDE *integrates* (joins) these tools into one *development environment* (workspace). A typical IDE has:
 
@@ -1088,3 +1272,5 @@
    - Visual Studio Code is a code *editor* that acts like a light IDE through extensions.
    - Online IDEs (for example, the GeeksforGeeks IDE, Replit) run in a web browser.
    - Other expansions often asked: **SDK** = Software Development Kit, **API** = Application Programming Interface, **JDK** = Java Development Kit.
+
+   </details>
