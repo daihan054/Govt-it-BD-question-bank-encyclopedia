@@ -230,8 +230,8 @@ Current counts, re-derived with the RULE 1c prefix test:
 
 | Folder | Question lines | Previous-year | Practice | Untagged |
 |---|---|---|---|---|
-| `2. All-previous-year-question/mcq/` | 4,367 | **4,367** | 0 | 5 |
-| `1. All-previous-year-answer/mcq-answers/` | 4,367 | **4,367** | 0 | 5 |
+| `2. All-previous-year-question/mcq/` | 4,207 | **4,207** | 0 | 4 |
+| `1. All-previous-year-answer/mcq-answers/` | 4,207 | **4,207** | 0 | 4 |
 | `2. All-previous-year-question/written/` | 3,540 | **3,540** | 0 | 101 |
 | `1. All-previous-year-answer/written-answers/` | 3,540 | **3,540** | 0 | 88 |
 | `3. Practice-mcq-answer-only/` and `4. Practice-mcq-question-only/` (per file) | 3,374 | 0 | 3,374 | 0 |
@@ -295,18 +295,18 @@ The tag sits on the question line as `*[source]*`. A merged duplicate carries bo
 
 A question is previous-year if **any** of its parts is.
 
-So this is a **prefix test, not a substring test**. `"nipu bhai mcq" in part` is wrong — it also catches the 1,087 real past-paper questions the book supplied. Use `part.strip().lower().startswith(("nipu bhai mcq", "coaching exam"))` to exclude the non-exam questions only.
+So this is a **prefix test, not a substring test**. `"nipu bhai mcq" in part` is wrong — it also catches the 976 real past-paper questions the book supplied. Use `part.strip().lower().startswith(("nipu bhai mcq", "coaching exam"))` to exclude the non-exam questions only.
 
 **Match the tag with a non-greedy regex**: `\*\[(.+?)\]\*`. `\*\[([^\]]+)\]\*` silently misses every merged tag, because in `*[A], [B]*` the first `]` is followed by `,` and not `*` — that one mistake misclassified 616 questions.
 
-Current split of the 7,741 MCQ questions, now that the two kinds live in different folders:
+Current split of the 7,581 MCQ questions, now that the two kinds live in different folders:
 
 | Class | Questions | Lives in |
 |---|---|---|
-| previous-year, original bank | 3,275 | `2. All-previous-year-question/mcq/` |
-| previous-year, from the book | 1,087 | `2. All-previous-year-question/mcq/` |
-| no tag yet — tag it when you touch it, counted as previous-year | 5 | `2. All-previous-year-question/mcq/` |
-| **previous-year total** | **4,367** | **`2. All-previous-year-question/mcq/`** |
+| previous-year, original bank | 3,227 | `2. All-previous-year-question/mcq/` |
+| previous-year, from the book | 976 | `2. All-previous-year-question/mcq/` |
+| no tag yet — tag it when you touch it, counted as previous-year | 4 | `2. All-previous-year-question/mcq/` |
+| **previous-year total** | **4,207** | **`2. All-previous-year-question/mcq/`** |
 | book practice only | 3,214 | `3. Practice-mcq-answer-only/` and `4. Practice-mcq-question-only/` |
 | coaching centre model test only | 106 | `3. Practice-mcq-answer-only/` and `4. Practice-mcq-question-only/` |
 | both a book tag and a coaching-centre tag | 54 | `3. Practice-mcq-answer-only/` and `4. Practice-mcq-question-only/` |
