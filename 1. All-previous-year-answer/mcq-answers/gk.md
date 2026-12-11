@@ -15630,23 +15630,8 @@ int main() \{
    গ. ২৫ জুন
    ঘ. ২০ জুন
 
-   answer: c — Portuguese  
-   explanation: **Correct answer: (c) Portuguese.** Portuguese is not one of the six official languages of the United Nations.
-
-   An *official language* of the UN is a language in which all official UN documents are published. The UN has exactly six: **Arabic, Chinese, English, French, Russian and Spanish**. The first five were set in 1946. Arabic was added later, in 1973. English and French are the *working languages* of the UN Secretariat, which means they are used for daily office work.
-
-   Portuguese is spoken by many people (Brazil, Portugal and others), but it is not a UN official language.
-
-   **Why the other options are wrong**
-   - **Arabic** is an official language (added in 1973).
-   - **Chinese** is an official language (one of the original five).
-   - **Spanish** is an official language (one of the original five).
-
-   **Remember for the exam**
-   - Six UN official languages: Arabic, Chinese, English, French, Russian, Spanish.
-   - Last added: **Arabic** (1973).
-   - Working languages of the Secretariat: **English and French**.
-   - **Not** official: Portuguese, Hindi, Bengali, German, Japanese.
+   answer: ঘ — ২০ জুন
+   explanation: ২০ জুন বিশ্ব শরণার্থী দিবস পালন করা হয়।
 
 **আন্তর্জাতিক ধান গবেষণা ইনিস্টিউট অবস্থিত-** *[Rural Power Company Limited (RPCL) Sub Assistant Engineer; Date: 25 April, 2025 Exam Taker: BUET; Total: MCQ:50 [bitbox it book 45]]*
    ক. টোকিও
@@ -15748,7 +15733,22 @@ int main() \{
    explanation: বর্তমানে বাংলাদেশে সর্বোচ্চ ভোল্টেজ লেভেল সঞ্চালন লাইন হলো ৪০০ কেভি (400 kV)।
 
    answer: c — Portuguese  
-   explanation: The six official UN languages are Arabic, Chinese, English, French, Russian and Spanish.
+   explanation: **Correct answer: (c) Portuguese.** Portuguese is not one of the six official languages of the United Nations.
+
+   An *official language* of the UN is a language in which all official UN documents are published. The UN has exactly six: **Arabic, Chinese, English, French, Russian and Spanish**. The first five were set in 1946. Arabic was added later, in 1973. English and French are the *working languages* of the UN Secretariat, which means they are used for daily office work.
+
+   Portuguese is spoken by many people (Brazil, Portugal and others), but it is not a UN official language.
+
+   **Why the other options are wrong**
+   - **Arabic** is an official language (added in 1973).
+   - **Chinese** is an official language (one of the original five).
+   - **Spanish** is an official language (one of the original five).
+
+   **Remember for the exam**
+   - Six UN official languages: Arabic, Chinese, English, French, Russian, Spanish.
+   - Last added: **Arabic** (1973).
+   - Working languages of the Secretariat: **English and French**.
+   - **Not** official: Portuguese, Hindi, Bengali, German, Japanese.
 
 146. **How many countries are members of Commonwealth?** *[Sonali Bank Ltd. Assistant Database Administrator 2020 compact it 169 (ET: N/A)], [Sonali Bank Ltd. Assistant Database Administrator 2020 nipu bhai mcq 951]*  
    (a) 47  
