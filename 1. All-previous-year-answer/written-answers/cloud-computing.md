@@ -784,7 +784,7 @@ Answer: A hypervisor, or Virtual Machine Monitor, is the software that creates a
    Points to note
    - In binary storage units ($1\text{ GiB} = 1024^2\text{ KB}$), $216,000,000\text{ KB} \div 1,048,576 \approx 205.99\text{ GiB}$ ($pprox 206\text{ GiB}$). Writing `216 GB` with the decimal conversion shown is standard in system design exams.
 
-2. **Explain cloud computing and evaluate its advantages and disadvantages.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
+2. **Explain cloud computing and evaluate its advantages and disadvantages.** *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
 
 Answer: Cloud computing means using computing resources — servers, storage, databases, networking and software — over the internet, provided on demand and paid for by usage, rather than owning the physical infrastructure.
 
@@ -813,7 +813,7 @@ Answer: Cloud computing means using computing resources — servers, storage, da
 
    *Advantages: no capital cost, elastic capacity, access from anywhere, managed backup and disaster recovery, automatic updates. Disadvantages: needs constant connectivity, raises data-sovereignty and privacy questions, creates vendor lock-in, and gives you less control over the underlying hardware. (Diagram: GeeksforGeeks, "Architecture of Cloud Computing".)*
 
-3. **What is Cloud Computing? What are its characteristics? Briefly describe the types of cloud computing.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
+3. **What is Cloud Computing? What are its characteristics? Briefly describe the types of cloud computing.** *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
 
 Answer: Cloud computing delivers computing resources — compute, storage, networking, databases and software — as an on-demand service over the internet, billed by usage.
 
@@ -952,7 +952,7 @@ Answer: Cloud computing is the delivery of IT resources — computing power, sto
 
 ## Cluster, Grid & Distributed Computing (4)
 
-1. **(ক) উদাহরণসহ distributed এবং centralized computing -এর সংজ্ঞা লিখুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+1. **(ক) উদাহরণসহ distributed এবং centralized computing -এর সংজ্ঞা লিখুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer:
 
@@ -1238,7 +1238,7 @@ Answer: An edge server is a computing node placed close to where the data is pro
 
    - Typical use in the oil and gas sector: sensors on a rig feed an edge server, which detects an abnormal pressure reading and shuts a valve within milliseconds, while sending only aggregated trend data to head office.
 
-2. **(গ) Edge Computing এর ধারণা সংক্ষেপে উপস্থাপন করুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+2. **(গ) Edge Computing এর ধারণা সংক্ষেপে উপস্থাপন করুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer: Edge computing is a distributed model in which data is processed near the place it is generated — at the "edge" of the network — instead of being sent to a centralised cloud data centre.
 

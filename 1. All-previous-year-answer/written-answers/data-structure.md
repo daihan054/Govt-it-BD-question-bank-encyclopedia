@@ -5512,7 +5512,7 @@ Answer: A heap with 11 nodes has 4 levels: levels 0, 1 and 2 are full (1 + 2 + 4
 
 ## Hashing & Hash Tables (7)
 
-1. **(b) What is hash table? What are the advantages of using hash table.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 65-66]]*
+1. **(b) What is hash table? What are the advantages of using hash table.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 65-66 (ET: BPSC)]*
 
 Answer:
 
@@ -6506,7 +6506,7 @@ Answer: The suitable data structure is a `hash table` (also called a hash map or
 
 ## Tree Data Structures (BST, AVL, B-Tree, Heaps) (2)
 
-1. **Compare an Interface and an Abstract Class in OOP. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 314]]*
+1. **Compare an Interface and an Abstract Class in OOP. (05)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 314]*
 
 Answer: (This is an object-oriented programming question that appears inside the data-structures file.) Both achieve **abstraction** in Java, but they answer different design questions.
 
@@ -6552,7 +6552,7 @@ Answer: (This is an object-oriented programming question that appears inside the
     - Since **Java 8**, `default` methods let interfaces carry implementation, which narrows the gap — but the two hard differences remain: **an interface still has no constructor and no instance state.**
     - A practical rule: **start with an interface.** Move to an abstract class only when you find real code the implementations genuinely share.
 
-2. **Explain Abstraction with a simple code example.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 228-229]]*
+2. **Explain Abstraction with a simple code example.** *[Senior Officer (IT) 17.10.2015 bitbox it book 228-229]*
 
 Answer: (This is an object-oriented programming question that appears inside the data-structures file.)
 
@@ -6635,7 +6635,7 @@ Answer: (This is an object-oriented programming question that appears inside the
 
 ## Linear Data Structures (Arrays, Stacks, Queues, Linked Lists) (2)
 
-1. **Different data structures are used based on how data needs to be accessed and processed. Compare Stack and Queue in terms of how they handle data. Then, provide two real-life scenarios — one where a Stack is the most appropriate solution, and one where a Queue would be more effective.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 355]]*
+1. **Different data structures are used based on how data needs to be accessed and processed. Compare Stack and Queue in terms of how they handle data. Then, provide two real-life scenarios — one where a Stack is the most appropriate solution, and one where a Queue would be more effective.** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 355 (ET: ANZA)]*
 
 Answer:
     How They Handle Data:
@@ -6653,7 +6653,7 @@ Answer:
 
    *Pick by the operation you do most: random access by index → **array**; frequent insertion and deletion → **linked list**; last-in-first-out → **stack**; first-in-first-out → **queue**; ordered search → **BST**; key lookup → **hash table**. (Diagram: GeeksforGeeks, "Introduction to Data Structures".)*
 
-2. **(a) Compare Stack and Queue in context with data structure. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 333-334]]*
+2. **(a) Compare Stack and Queue in context with data structure. [5 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 333-334 (ET: BPSC)]*
 
 Answer: Both are **linear** structures and both are **abstract data types**. The whole difference is **which end an element leaves from**.
 

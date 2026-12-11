@@ -216,7 +216,7 @@ Answer: The question as printed is `incomplete and garbled`. Read as it stands, 
 
    - Answer to give in the exam: state plainly that `RAIN, FRAME, NAME and HEART are not standard computing acronyms`, explain `FRAME`, `NAME` and `heartbeat` as technical terms, note that `RAID` is almost certainly what `RAIN` was meant to be, and then give the genuine mnemonics above. That covers every likely intention of the question.
 
-3. **Draw State Diagram for an Online Shopping Website. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 313]]*
+3. **Draw State Diagram for an Online Shopping Website. (05)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 313]*
 
    Answer:
 
@@ -378,7 +378,7 @@ Answer: The question as printed is `incomplete and garbled`. Read as it stands, 
    - If the exam gives options, `1024 GB` or `2⁴⁰ bytes` is the expected answer. Write the binary value unless the question says "as marketed by the manufacturer".
    - To avoid the ambiguity, the formal names `KiB`, `MiB`, `GiB`, `TiB` were created for the 1024-based units.
 
-7. **Web 3.0 কোন প্রযুক্তির সঙ্গে সম্পর্কিত?** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 239]]*
+7. **Web 3.0 কোন প্রযুক্তির সঙ্গে সম্পর্কিত?** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 239]*
 
    Answer: Web 3.0 মূলত **ব্লকচেইন (Blockchain)** ও **বিকেন্দ্রীকরণ (Decentralization)** প্রযুক্তির সঙ্গে সম্পর্কিত — সেই সঙ্গে **কৃত্রিম বুদ্ধিমত্তা (AI)** ও **সিমান্টিক ওয়েব (Semantic Web)**।
 
@@ -409,7 +409,7 @@ Answer: The question as printed is `incomplete and garbled`. Read as it stands, 
    - MCQ-তে শুধু একটি শব্দ চাইলে উত্তর **ব্লকচেইন**।
    - সহজে মনে রাখার সূত্র: **Web 1.0 = read, Web 2.0 = read + write, Web 3.0 = read + write + own.**
 
-8. **Draw a flowchart to print odd numbers from 1 to n.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 240]]*
+8. **Draw a flowchart to print odd numbers from 1 to n.** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 240]*
 
    Answer:
 
@@ -511,7 +511,7 @@ Answer: The question as printed is `incomplete and garbled`. Read as it stands, 
    Points to note
    - `ICMP` works at the **network layer** alongside IP, not at the application layer like the other three. It also has no port number, because it is not a transport-layer protocol.
 
-10. **(c) Compare TTL and CMOS logic family in terms of (i) Speed (ii) Noise and (iii) Power consumption.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 69]]*
+10. **(c) Compare TTL and CMOS logic family in terms of (i) Speed (ii) Noise and (iii) Power consumption.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 69 (ET: BPSC)]*
 
    Answer: Both are families of digital logic gates, but they are built from different transistors, so their strengths are opposite.
 
@@ -585,7 +585,7 @@ Answer: A register is a very small, very fast storage location inside the CPU. I
    Points to note
    - A very common exam trap: SMTP is for **sending**, POP3 and IMAP are for **receiving**. Many candidates write "SMTP receives email", which is wrong.
 
-13. **Differentiate among TDM, FDM, and WDM. How does synchronous TDM work?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 514]]*
+13. **Differentiate among TDM, FDM, and WDM. How does synchronous TDM work?** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 514 (ET: ANZA)]*
 
     Answer:
 
@@ -620,7 +620,7 @@ Answer: A computer generation means a stage of development in computer technolog
     - Fourth — the whole CPU fitted on one microprocessor chip. Personal computers, GUI, mouse and networking became normal.
     - Fifth — focus shifted from raw speed to intelligence: AI, natural language, parallel processing and quantum research.
 
-15. **Question: Matching with Definition** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 437]]*
+15. **Question: Matching with Definition** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 437 (ET: JOCL)]*
 
    Answer: *(The printed options could not be fully recovered; the four terms the question matches are answered below.)*
 
@@ -659,7 +659,7 @@ Answer: A computer generation means a stage of development in computer technolog
    - `SRAM` is fast but needs six transistors per bit, so it is expensive — which is why it is used only for cache. `DRAM` is cheap, needs one transistor and a capacitor, but must be **refreshed** thousands of times a second, which is where the "dynamic" in its name comes from.
    - "Random access" means **any location can be reached in the same time**, no matter where it is. It is the opposite of sequential access (a tape), not a statement about randomness.
 
-16. **Find roots of Quadratic equality equation ax^2+bx+c=0 in C or Any other language.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 437]]*
+16. **Find roots of Quadratic equality equation ax^2+bx+c=0 in C or Any other language.** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 437 (ET: JOCL)]*
 
    Answer:
 
@@ -740,7 +740,7 @@ Answer: A computer generation means a stage of development in computer technolog
    - Comparing a `double` with `== 0` is risky in general because of floating-point rounding. A more careful version writes `if (fabs(d) < 1e-9)` for the "equal roots" case.
    - Always **handle all three cases**. An answer that prints only the `D > 0` formula loses marks, because it would crash or print `nan` for a negative discriminant.
 
-17. **What are the data units of the Physical layer, Data Link layer, Network layer, and Transport layer?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 438]]*
+17. **What are the data units of the Physical layer, Data Link layer, Network layer, and Transport layer?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 438 (ET: JOCL)]*
 
    Answer: The data unit of a layer is called its `PDU` (**Protocol Data Unit**) — the layer's own control information (its header) wrapped around the data handed down from the layer above.
 
@@ -785,7 +785,7 @@ Answer: A computer generation means a stage of development in computer technolog
    - Memory hook, from the bottom up: **Bits → Frames → Packets → Segments**. The top three layers all just call it **Data**.
    - Say "**segment** for TCP, **datagram** for UDP". Writing "packet" for the transport layer is the usual lost mark.
 
-18. **Draw diagrams of Bus, Star, and Mesh network topologies.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 438]]*
+18. **Draw diagrams of Bus, Star, and Mesh network topologies.** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 438 (ET: JOCL)]*
 
    Answer: A `topology` is the shape in which the computers of a network are wired together.
 
@@ -847,7 +847,7 @@ Answer: A computer generation means a stage of development in computer technolog
    - `N(N−1)/2` is the formula to memorise — it comes from each of N devices having N−1 links, then halving because each cable is counted from both ends.
    - A **partial mesh** connects only the important nodes to each other. It gets most of the reliability for far less cable, which is how the internet backbone is actually built.
 
-19. **Write the names of three linear and three non-linear data structures. Also, mention which type of data structure a Binary Search Tree (BST) is.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 439]]*
+19. **Write the names of three linear and three non-linear data structures. Also, mention which type of data structure a Binary Search Tree (BST) is.** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 439 (ET: JOCL)]*
 
    Answer:
 
@@ -943,7 +943,7 @@ Answer: A computer generation means a stage of development in computer technolog
    - Some textbooks describe the fifth generation's hardware as `ULSI` (Ultra Large Scale Integration) and its purpose as AI. Both answers are accepted — the safest written answer names **Artificial Intelligence** and mentions ULSI alongside it.
    - `VLSI` (Very Large Scale Integration) belongs to the **fourth** generation, not the fifth. That swap is a frequent exam trap.
 
-22. **Given a table for person income:** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 371]]*
+22. **Given a table for person income:** *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 bitbox it book 371 (ET: BUET)]*
 Write a Python program to calculate the tax based on the given income slabs.
 
    Answer:
@@ -1011,7 +1011,7 @@ Write a Python program to calculate the tax based on the given income slabs.
    - The classic mistake is `tax = income * rate_of_the_slab_it_falls_in`. That would charge 10,00,000 × 15% = 1,50,000 — more than double the correct amount. Always tax **band by band**.
    - The slab figures change almost every budget year, so a real program would read them from a configuration file or a database rather than hard-coding them.
 
-23. **What are the various types of relationships in Database? Define them.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 355]]*
+23. **What are the various types of relationships in Database? Define them.** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 355 (ET: ANZA)]*
 
     Answer: In Relational Database Management Systems (RDBMS), table relationships define how data in one table is logically connected to data in another.
 
@@ -1026,7 +1026,7 @@ Write a Python program to calculate the tax based on the given income slabs.
       - Multiple records in Table A are linked to multiple records in Table B. Implemented via a junction/bridge table.
       - Example: `Student` and `Course` (A student can enroll in multiple courses, and a course can have many students).
 
-24. **(a) Write a short comparative note on “Static web page” and “Dynamic web page”. [4 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 332]]*
+24. **(a) Write a short comparative note on “Static web page” and “Dynamic web page”. [4 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 332 (ET: BPSC)]*
 
    Answer: A **static** web page is stored ready-made on the server and sent to everyone exactly as it is. A **dynamic** web page is built fresh for each request, usually from a database, so different visitors can see different content.
 
@@ -1064,7 +1064,7 @@ Write a Python program to calculate the tax based on the given income slabs.
    - The output that reaches the browser is **HTML in both cases**. The difference is *when and how that HTML was made* — written by a person beforehand, or generated by the server at request time.
    - Modern sites mix both: product images and stylesheets are served statically from a `CDN` for speed, while prices and stock levels are generated dynamically.
 
-25. **(b) What is malware? State in short with some examples? [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 332]]*
+25. **(b) What is malware? State in short with some examples? [5 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 332 (ET: BPSC)]*
 
    Answer: **Malware** (short for **mal**icious soft**ware**) is any program written deliberately to damage a computer, steal data from it, or get into it without the owner's permission.
 
@@ -1099,7 +1099,7 @@ Write a Python program to calculate the tax based on the given income slabs.
    Points to note
    - "Virus" is often used loosely to mean all malware. In an exam, be precise: **a virus is one type of malware**, defined by needing a host file.
 
-26. **(c) You have been given the responsibility of identifying software requirements from a customer. Which methods would you follow to gather those requirements? [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 333]]*
+26. **(c) You have been given the responsibility of identifying software requirements from a customer. Which methods would you follow to gather those requirements? [5 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 333 (ET: BPSC)]*
 
    Answer: The activity is called **requirements elicitation** (or requirements gathering) — finding out from the customer, users and other stakeholders what the software must actually do.
 
@@ -2491,7 +2491,7 @@ Answer:
     - Types: DSL/ADSL over telephone lines, cable over TV coaxial, fibre optic (FTTH), wireless broadband (Wi-Fi, WiMAX) and mobile broadband (4G LTE, 5G) and satellite.
     - Key advantage over dial-up: always connected, far higher speed, and the telephone line stays usable.
 
-73. **A CPU has 512 pages of each size 2 KB, and total frames = 128. Determine the length of logical address and physical address.** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 92]]*
+73. **A CPU has 512 pages of each size 2 KB, and total frames = 128. Determine the length of logical address and physical address.** *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 92 (ET: IBA)]*
 
    Answer: **Logical address = 20 bits, Physical address = 18 bits.**
 
@@ -2554,7 +2554,7 @@ Answer:
    - The page table for this process has **512 entries**, one per page, and each entry stores a **7-bit frame number**.
    - Shortcut to remember: **offset = log₂(page size); the other part = log₂(how many pages or frames); add them.**
 
-74. **Solve a memory address calculation problem given the number of pages, frames, and page size. [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 229]]*
+74. **Solve a memory address calculation problem given the number of pages, frames, and page size. [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[Senior Officer (IT) 17.10.2015 bitbox it book 229]*
 
    Answer: *(The full question text could not be collected. The standard method for every version of this question is given below, with a worked example.)*
 
@@ -2705,7 +2705,7 @@ Answer:
    - **CPU = ALU + Control Unit + Registers.** The memory unit is *not* part of the CPU in this classic block diagram, although modern processors do hold cache on the chip.
    - A frequent exam trap: the **control unit controls but does not calculate**; the **ALU calculates but does not control**.
 
-77. **168.0.1** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 372]]*
+77. **168.0.1** *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 bitbox it book 372 (ET: BUET)]*
 
    Answer: *(The question line appears to be incomplete in the paper — the first octet is missing. Reading it as the standard private address **192.168.0.1**, which is what this question almost certainly asked:)*
 
@@ -2740,7 +2740,7 @@ Answer:
    - **127.x.x.x is missing from the class table on purpose** — the whole block is reserved for `loopback`, so class A stops at 126.
    - Reading just the first octet is enough to name the class. 192 → Class C, default mask `/24`.
 
-78. **0.0.5** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 372]]*
+78. **0.0.5** *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 bitbox it book 372 (ET: BUET)]*
 
    Answer: *(The question line appears to be incomplete in the paper — the first octet is missing. Reading it as the standard private address **10.0.0.5**, which is what this question almost certainly asked:)*
 
@@ -2763,7 +2763,7 @@ Answer:
    - If the address is instead read literally as `0.0.0.5`, it falls in the reserved `0.0.0.0/8` block, which RFC 1122 keeps for "this network" and which cannot be assigned to a host. `0.0.0.0` itself means "any address" — a server binds to it to listen on every interface.
    - Both readings are worth one line in the exam; state which one you are answering.
 
-79. **0.0.1** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 372]]*
+79. **0.0.1** *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 bitbox it book 372 (ET: BUET)]*
 
    Answer: *(The question line appears to be incomplete in the paper — the first octet is missing. Reading it as **127.0.0.1**, which is what this question almost certainly asked:)*
 
@@ -2797,7 +2797,7 @@ Answer:
    - The IPv6 equivalent is `::1`.
    - Read literally as `0.0.0.1`, the address belongs to the reserved `0.0.0.0/8` block and cannot be assigned to a host.
 
-80. **16.0.10** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 372]]*
+80. **16.0.10** *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 bitbox it book 372 (ET: BUET)]*
 
    Answer: *(The question line appears to be incomplete in the paper — the first octet is missing. Reading it as the standard private address **172.16.0.10**, which is what this question almost certainly asked:)*
 
@@ -2832,7 +2832,7 @@ Answer:
 
 ### English Language (Grammar & Usage) (11)
 
-1. **Correct the spelling: neumonia** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+1. **Correct the spelling: neumonia** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
 
    Answer:
    - Incorrect: `neumonia`
@@ -2872,7 +2872,7 @@ Answer:
    - Pneumonia is a **lung infection** in which the air sacs fill with fluid, causing cough, fever and breathing difficulty.
    - A useful rule for two of the commonest errors: **"receive"** follows *i before e except after c*, and **"separate"** contains the word **"a rat"** — sep-**a-ra**-te.
 
-2. **Make it passive: Do not close the door.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+2. **Make it passive: Do not close the door.** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
 
    Answer:
    - Active: **Do not close the door.**
@@ -2913,7 +2913,7 @@ Answer:
    - The general passive rule is **object → subject, verb → be + past participle, subject → by + object**. Imperatives are the **exception**, and that exception is exactly why examiners choose them.
    - Do not write "The door is not closed by you." That is a statement, not a command — it changes the sentence type, so it is wrong.
 
-3. **Identify the sentence type: "Though he is poor, he is honest."** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+3. **Identify the sentence type: "Though he is poor, he is honest."** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
 
    Answer: **"Though he is poor, he is honest."** is a **complex sentence**.
 
@@ -2957,7 +2957,7 @@ Answer:
    - Do not confuse **structure** (simple / compound / complex) with **meaning** (assertive / interrogative / imperative / exclamatory / optative). An exam question asking "sentence type" may mean either — read whether it offers "complex" or "assertive" among the options.
    - `though` and `although` mean the same thing. `Though` can also come at the end informally; `although` cannot.
 
-4. **Make negative: "Everybody hates a liar."** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+4. **Make negative: "Everybody hates a liar."** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
 
    Answer:
    - Affirmative: **Everybody hates a liar.**
@@ -3009,7 +3009,7 @@ Answer:
    - The whole trick in these questions is the **double negative**: two negatives make a positive, which is how the original meaning survives.
    - Note the spelling and tense pattern of **"No sooner had … than"** — not *"then"*. That single letter is a very common lost mark.
 
-5. **Make negative without changing the meaning: "Man is mortal."** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+5. **Make negative without changing the meaning: "Man is mortal."** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
 
    Answer:
    - Affirmative: **Man is mortal.**
@@ -3050,7 +3050,7 @@ Answer:
    - The golden rule for every "make negative without changing the meaning" question: **use a negative word together with the opposite of the original word**. One negative alone always flips the meaning; two keep it.
    - Watch the negative prefixes — `im-` (mortal → immortal, possible → impossible), `in-` (active → inactive), `dis-` (honest → dishonest), `un-` (happy → unhappy). Choosing the wrong prefix is the usual mistake.
 
-6. **ইংরেজি -১৫** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 92]]*
+6. **ইংরেজি -১৫** *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 92 (ET: IBA)]*
 
    Answer: *(This is a section heading from the paper — "English, 15 marks" — rather than a single question. The English section of these exams always draws from the same small set of topics, which are set out below with worked examples.)*
 
@@ -3092,7 +3092,7 @@ Answer:
    Points to note
    - Learn **40–50 common idioms** with one example sentence each. The same ones repeat across BCC, BPSC, Bangladesh Bank and bank recruitment papers year after year — this is the cheapest 5 marks in the whole exam.
 
-7. **Verb correction -5** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 92]]*
+7. **Verb correction -5** *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 92 (ET: IBA)]*
 
    Answer:
 
@@ -3143,7 +3143,7 @@ Answer:
    - **Find the time word first, then choose the tense.** Nearly every verb-correction question can be solved this way without thinking about meaning at all.
    - Write out the **whole sentence** in your answer. Writing only "went" risks losing the mark.
 
-8. **Phrase -5** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 92]]*
+8. **Phrase -5** *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 92 (ET: IBA)]*
 
    Answer:
 
@@ -3179,7 +3179,7 @@ Answer:
    - Always give **both** the meaning **and** a sentence. Most papers award half the marks for each, so a meaning alone gets only half.
    - Keep your example sentence short and simple. A long sentence only creates more chances to make a grammar mistake.
 
-9. **Fill in the blank using correct subjunctive mood: I wish I ___ a king.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 439]]*
+9. **Fill in the blank using correct subjunctive mood: I wish I ___ a king.** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 439 (ET: JOCL)]*
 
    Answer: **I wish I were a king.**
 
@@ -3214,7 +3214,7 @@ Answer:
    - "I wish I **was** a king" is heard in everyday speech and is accepted informally — but in an exam the expected answer is always **`were`**.
    - A sentence beginning "If I were you…" is the single most common subjunctive in English, and a safe one to quote as an example.
 
-10. **Complete the sentence correctly: Where are you ___ ?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 440]]*
+10. **Complete the sentence correctly: Where are you ___ ?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 440 (ET: JOCL)]*
 
    Answer: **Where are you going?**
 
@@ -3253,7 +3253,7 @@ Answer:
    - The auxiliary must come **before** the subject in a question. "Where you are going?" is wrong — a very common mistake for Bangla speakers, because Bangla keeps the normal word order in questions.
    - Do not use two auxiliaries. "Where **are** you **do** going?" is wrong; one `be` verb is enough.
 
-11. **What is the adjective form of the noun "misery"?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 440]]*
+11. **What is the adjective form of the noun "misery"?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 440 (ET: JOCL)]*
 
    Answer: The adjective form of the noun **"misery"** is **"miserable"**.
 
@@ -3292,7 +3292,7 @@ Answer:
 
 ### Bangla Language (Grammar & Vocabulary) (8)
 
-1. **এক কথায় প্রকাশ করো: (০২)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 314]]*
+1. **এক কথায় প্রকাশ করো: (০২)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 314]*
 (ক) যা পূর্বে দেখা যায়নি- (খ) অক্ষির সমীপে-
 
    Answer:
@@ -3336,7 +3336,7 @@ Answer:
    - **কৃতজ্ঞ** আর **কৃতঘ্ন** — একটি অক্ষরের তফাতে অর্থ সম্পূর্ণ উল্টো। পরীক্ষায় সবচেয়ে বেশি ভুল এখানেই হয়।
    - "এক কথায় প্রকাশ" মানে **একটিমাত্র শব্দ**। একাধিক শব্দ লিখলে উত্তর ভুল ধরা হয়।
 
-2. **উপসর্গ কী? কত প্রকার ও কী কী?-** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 237]]*
+2. **উপসর্গ কী? কত প্রকার ও কী কী?-** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 237]*
 
    Answer: **উপসর্গ** হলো এমন কিছু অর্থহীন অব্যয়সূচক শব্দাংশ, যা মূল শব্দ বা ধাতুর **পূর্বে** বসে নতুন অর্থবোধক শব্দ তৈরি করে — অর্থের পরিবর্তন, পরিবর্ধন বা সংকোচন ঘটায়।
 
@@ -3378,7 +3378,7 @@ Answer:
    - কিছু উপসর্গ **দুই তালিকাতেই** আছে — অ, আ, নি, বি, সু। এগুলোকে বলে **উভয় শ্রেণির উপসর্গ**, এবং পরীক্ষায় এটি একটি প্রিয় প্রশ্ন।
    - **উপসর্গ বনাম প্রত্যয়**: উপসর্গ শব্দের আগে বসে, প্রত্যয় পরে বসে। "প্র + হার" উপসর্গ; "চল + অন্ত = চলন্ত" প্রত্যয়।
 
-3. **বাক্য শুদ্ধ করো (৫টি)** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 237]]*
+3. **বাক্য শুদ্ধ করো (৫টি)** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 237]*
 
    Answer:
 
@@ -3416,7 +3416,7 @@ Answer:
    - পাঁচটির মধ্যে **চারটিই একই ধরনের ভুল — বাহুল্য (অপ্রয়োজনীয় পুনরাবৃত্তি)**। বাক্য শুদ্ধ করার প্রশ্নে সবার আগে এটিই খুঁজুন: একই অর্থ কি দুবার বলা হয়েছে?
    - উত্তরে শুধু শুদ্ধ বাক্য না লিখে **কোন নিয়মে ভুল** সেটিও এক লাইনে লিখলে নম্বর বেশি পাওয়া যায়।
 
-4. **শুদ্ধ বানান লিখ: স্বায়ত্বশাসন, ব্যাকুল, নীশিথিনী, কুসংস্কার,** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 91]]*
+4. **শুদ্ধ বানান লিখ: স্বায়ত্বশাসন, ব্যাকুল, নীশিথিনী, কুসংস্কার,** *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 91 (ET: IBA)]*
 
    Answer:
 
@@ -3454,7 +3454,7 @@ Answer:
    - বাংলা বানানের দুটি নিয়ম এখানেই কাজে লাগে — **তৎসম (সংস্কৃত) শব্দে মূল বানান অপরিবর্তিত থাকে**, আর অতৎসম শব্দে সাধারণত হ্রস্ব ই-কার (ি) ব্যবহৃত হয়।
    - প্রশ্নে দেওয়া সব শব্দ অশুদ্ধ নাও হতে পারে। **যেগুলো শুদ্ধ সেগুলোকে "সঠিক" লিখে দেওয়াই নিরাপদ** — না লিখলে পরীক্ষক ভাবতে পারেন আপনি ধরতে পারেননি।
 
-5. **বাগধারা: বিড়াল তপস্বী,** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 91]]*
+5. **বাগধারা: বিড়াল তপস্বী,** *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 91 (ET: IBA)]*
 
    Answer: **বিড়াল তপস্বী** — অর্থ **ভণ্ড সাধু, কপট ব্যক্তি**।
 
@@ -3479,7 +3479,7 @@ Answer:
    - **"ভিজে বিড়াল"**-এর অর্থ সামান্য আলাদা — কপট বা ভালোমানুষ সাজা ব্যক্তি। এক নয়, তাই গুলিয়ে ফেলবেন না।
    - বাগধারার প্রশ্নে সব সময় **অর্থ + একটি বাক্য** — দুটোই লিখুন, তাহলে পূর্ণ নম্বর নিশ্চিত।
 
-6. **"ভূষণ্ডির কাক" বাগধারাটির অর্থ কী?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 439]]*
+6. **"ভূষণ্ডির কাক" বাগধারাটির অর্থ কী?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 439 (ET: JOCL)]*
 
    Answer: **ভূষণ্ডির কাক** — অর্থ **দীর্ঘজীবী ব্যক্তি** (অত্যন্ত প্রবীণ ও অভিজ্ঞ ব্যক্তি)।
 
@@ -3502,7 +3502,7 @@ Answer:
    - **"ভূষণ্ডির কাক" আর "বিড়াল তপস্বী" সম্পূর্ণ আলাদা।** প্রথমটি দীর্ঘজীবী, দ্বিতীয়টি ভণ্ড। MCQ-তে এ দুটি প্রায়ই পাশাপাশি অপশনে দেওয়া হয়।
    - বানানে খেয়াল রাখুন — **ভূষণ্ডি** (ভূ, দীর্ঘ ঊ-কার; ণ্ড যুক্তাক্ষর)। "ভূষন্ডি" লেখা ভুল।
 
-7. **বাক্যটি কোন বাচ্যের উদাহরণ: "কোথায় যাওয়া হচ্ছে"?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 439]]*
+7. **বাক্যটি কোন বাচ্যের উদাহরণ: "কোথায় যাওয়া হচ্ছে"?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 439 (ET: JOCL)]*
 
    Answer: **"কোথায় যাওয়া হচ্ছে?"** বাক্যটি **ভাববাচ্যের** (Impersonal Voice) উদাহরণ।
 
@@ -3573,7 +3573,7 @@ Answer:
 
 ### General Knowledge (Bangladesh & World) (8)
 
-1. **BCC establishment year.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+1. **BCC establishment year.** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
 
    Answer: **Bangladesh Computer Council (BCC)** প্রতিষ্ঠিত হয় **১৯৯০** সালে।
 
@@ -3606,7 +3606,7 @@ Answer:
    Points to note
    - সংশ্লিষ্ট কয়েকটি সাল একসাথে মনে রাখুন — **BCC: ১৯৯০**, **ICT Division: ২০১১**, **Digital Bangladesh ঘোষণা: ২০০৮–০৯**, **BTRC: ২০০২ (কার্যক্রম শুরু)**।
 
-2. **দীর্ঘতম নদী?** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+2. **দীর্ঘতম নদী?** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
 
    Answer: প্রশ্নে কোন নদীর কথা বলা হচ্ছে তার উপর উত্তর নির্ভর করে — তাই **দুটোই** লিখুন।
 
@@ -3635,7 +3635,7 @@ Answer:
    - প্রশ্নে "বিশ্বের" নাকি "বাংলাদেশের" তা স্পষ্ট না থাকলে **দুটোই এক লাইনে লিখে দিন** — তাহলে যেটিই চাওয়া হোক, নম্বর নিশ্চিত।
    - **দীর্ঘতম** (সবচেয়ে লম্বা) আর **বৃহত্তম/প্রশস্ততম** (সবচেয়ে চওড়া বা বেশি পানি) — এই দুটি আলাদা প্রশ্ন, গুলিয়ে ফেলবেন না।
 
-3. **ICT কার্যালয় কবে শুরু?** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+3. **ICT কার্যালয় কবে শুরু?** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
 
    Answer: **তথ্য ও যোগাযোগ প্রযুক্তি (ICT) বিভাগ** যাত্রা শুরু করে **২০১১** সালে।
 
@@ -3669,7 +3669,7 @@ Answer:
    - *(কিছু উৎসে ২০১১ সালের নির্দিষ্ট তারিখ হিসেবে ৪ ডিসেম্বর উল্লেখ করা হয়; তবে সাল হিসেবে **২০১১** সর্বত্র স্বীকৃত। নিশ্চিত না হলে শুধু সালটিই লিখুন।)*
    - **BCC (১৯৯০)** আর **ICT বিভাগ (২০১১)** — দুটি আলাদা প্রতিষ্ঠান। BCC পুরোনো, এবং ২০১১ সাল থেকে এটি ICT বিভাগের অধীনে কাজ করে।
 
-4. **কয়টি পঞ্চবার্ষিক পরিকল্পনা গ্রহণ করা হয়েছে?** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+4. **কয়টি পঞ্চবার্ষিক পরিকল্পনা গ্রহণ করা হয়েছে?** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
 
    Answer: বাংলাদেশে এ পর্যন্ত **৮টি পঞ্চবার্ষিক পরিকল্পনা** গ্রহণ করা হয়েছে, সেই সঙ্গে **১টি দ্বিবার্ষিক পরিকল্পনা**।
 
@@ -3698,7 +3698,7 @@ Answer:
    - *(নবম পঞ্চবার্ষিক পরিকল্পনা প্রণয়নের কাজ শুরু হয়েছিল; তবে পরবর্তীতে এর পরিবর্তে একটি পাঁচ বছর মেয়াদি কৌশলগত কাঠামো গ্রহণের কথাও এসেছে। অবস্থা পরিবর্তনশীল, তাই পরীক্ষায় **"এ পর্যন্ত ৮টি"** লেখাই নিরাপদ, এবং সর্বশেষটির সময়কাল উল্লেখ করুন।)*
    - প্রশ্নে "কয়টি" জানতে চাইলে **৮টি**; "পঞ্চবার্ষিকসহ মোট কয়টি পরিকল্পনা" জানতে চাইলে **৯টি** (৮টি পঞ্চবার্ষিক + ১টি দ্বিবার্ষিক)।
 
-5. **সার্ক দেশ কয়টি?** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+5. **সার্ক দেশ কয়টি?** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
 
    Answer: **সার্ক (SAARC)**-এর সদস্য দেশ **৮টি**।
 
@@ -3733,7 +3733,7 @@ Answer:
    - **আফগানিস্তান অষ্টম ও সর্বশেষ সদস্য (২০০৭)** — ৭ থেকে ৮ হওয়ার কারণ এটিই।
    - ২০১৬ সালের পর থেকে ভারত-পাকিস্তান উত্তেজনার কারণে সার্কের শীর্ষ সম্মেলন কার্যত স্থগিত রয়েছে, তবে সদস্যসংখ্যা **৮-ই** আছে।
 
-6. **জাতীয় গ্রিডে সংযুক্ত প্রথম সৌর বিদ্যুৎ প্রকল্প কোথায় স্থাপিত হয়?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 439]]*
+6. **জাতীয় গ্রিডে সংযুক্ত প্রথম সৌর বিদ্যুৎ প্রকল্প কোথায় স্থাপিত হয়?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 439 (ET: JOCL)]*
 
    Answer: জাতীয় গ্রিডে সংযুক্ত বাংলাদেশের প্রথম (ইউটিলিটি-স্কেল) সৌর বিদ্যুৎ কেন্দ্রটি স্থাপিত হয় **কক্সবাজারের টেকনাফে**।
 
@@ -3765,7 +3765,7 @@ Answer:
    - প্রশ্নের শব্দ খেয়াল করুন: **"প্রথম গ্রিড-সংযুক্ত সৌর কেন্দ্র"** → টেকনাফ (২০১৮); **"প্রথম সরকারি সৌর কেন্দ্র"** → কাপ্তাই (২০১৯); **"প্রথম ভাসমান"** → চাঁপাইনবাবগঞ্জ।
    - ক্ষমতা নিয়েও সতর্ক থাকুন — **২৮ মেগাওয়াট** হলো DC (প্যানেলের) ক্ষমতা, আর **২০ মেগাওয়াট** হলো গ্রিডে দেওয়া AC ক্ষমতা। দুটি সংখ্যাই বিভিন্ন উৎসে পাওয়া যায়, তাই উত্তরে দুটোই লিখে দেওয়া নিরাপদ।
 
-7. **E-7 কী? এর সদস্য দেশ কয়টি?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 331]]*
+7. **E-7 কী? এর সদস্য দেশ কয়টি?** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 331 (ET: BPSC)]*
 
    Answer: **E-7 (Emerging 7)** হলো বিশ্বের **সাতটি** বৃহত্তম উদীয়মান অর্থনীতির দেশ নিয়ে গঠিত একটি গোষ্ঠী।
 
@@ -3808,7 +3808,7 @@ Answer:
    - **E-7 কোনো আনুষ্ঠানিক জোট নয়** — এটি PwC-র একটি বিশ্লেষণমূলক শ্রেণিবিন্যাস মাত্র। G-7 বা BRICS-এর মতো এর কোনো সম্মেলন বা সচিবালয় নেই। এই পার্থক্যটি উত্তরে উল্লেখ করলে নম্বর বাড়ে।
    - **BRICS**-এর সাথে গুলিয়ে ফেলবেন না। BRICS = ব্রাজিল, রাশিয়া, ভারত, চীন, দক্ষিণ আফ্রিকা — এটি একটি **প্রকৃত জোট**, যার নিয়মিত শীর্ষ সম্মেলন হয়।
 
-8. **GK: Write short notes on the Rohingya issue — causes and current situation.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 229]]*
+8. **GK: Write short notes on the Rohingya issue — causes and current situation.** *[Senior Officer (IT) 17.10.2015 bitbox it book 229]*
 
    Answer:
 
@@ -3853,7 +3853,7 @@ Answer:
 
 ### Mathematics & Aptitude (7)
 
-1. **রহিমের মাসিক বেতন ১৬ শতাংশ বৃদ্ধি পেলে তিনি প্রতি মাসে ৮১২ টাকা অতিরিক্ত পেতে পারেন। যদি তার মাসিক বেতন ২০ শতাংশ বৃদ্ধি পায় তবে তিনি প্রতি মাসে মোট কত টাকা পাবেন? (০৪)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 314]]*
+1. **রহিমের মাসিক বেতন ১৬ শতাংশ বৃদ্ধি পেলে তিনি প্রতি মাসে ৮১২ টাকা অতিরিক্ত পেতে পারেন। যদি তার মাসিক বেতন ২০ শতাংশ বৃদ্ধি পায় তবে তিনি প্রতি মাসে মোট কত টাকা পাবেন? (০৪)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 314]*
 
    Answer: **৬,০৯০ টাকা।**
 
@@ -3899,7 +3899,7 @@ Answer:
    - সবচেয়ে বড় ফাঁদ: প্রশ্নে **"অতিরিক্ত"** না **"মোট"** চাওয়া হয়েছে সেটি খেয়াল করা। এখানে ৮১২ অতিরিক্ত, কিন্তু উত্তরে মোট চাওয়া হয়েছে। ভুল করে ১,০১৫ লিখলে পুরো নম্বর যাবে।
    - শতাংশের অঙ্কে সব সময় **প্রথমে ১% বের করুন**, তারপর যত শতাংশ দরকার গুণ করুন। এতে হিসাব সহজ ও নির্ভুল হয়।
 
-2. **(a+b)^2 = 36 এবং (a-b)^2 = 16 হলে ab এবং (a^2+b^2)-এর মান নির্ণয় কর। (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*
+2. **(a+b)^2 = 36 এবং (a-b)^2 = 16 হলে ab এবং (a^2+b^2)-এর মান নির্ণয় কর। (05)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 316]*
 
    Answer: **ab = 5 এবং a² + b² = 26**
 
@@ -3958,7 +3958,7 @@ Answer:
    - **যোগ করলে a² + b² পাওয়া যায়, বিয়োগ করলে ab পাওয়া যায়** — এই একটি লাইন মনে রাখলেই এই ধরনের সব অঙ্ক সেকেন্ডে হয়ে যায়।
    - এখানে a ও b-এর আলাদা মান বের করার দরকার নেই, এবং সেটি সম্ভবও নয় (a+b = ±6, a−b = ±4 — একাধিক সমাধান)। প্রশ্নে যা চাওয়া হয়েছে কেবল সেটিই বের করুন।
 
-3. **পরীক্ষায় 120 টি MCQ প্রশ্নের প্রত্যেকটি সঠিক উত্তরের জন্য 1 নম্বর প্রদান করা হয় এবং প্রত্যেকটি ভুল উত্তরের জন্য 0.25 নম্বর কাটা হয়। একজন পরীক্ষার্থী সবকটি প্রশ্নের উত্তর দিয়ে 75 নম্বর পেল। সে কতটি প্রশ্নের সঠিক উত্তর দিয়েছে?** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 239]]*
+3. **পরীক্ষায় 120 টি MCQ প্রশ্নের প্রত্যেকটি সঠিক উত্তরের জন্য 1 নম্বর প্রদান করা হয় এবং প্রত্যেকটি ভুল উত্তরের জন্য 0.25 নম্বর কাটা হয়। একজন পরীক্ষার্থী সবকটি প্রশ্নের উত্তর দিয়ে 75 নম্বর পেল। সে কতটি প্রশ্নের সঠিক উত্তর দিয়েছে?** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 239]*
 
    Answer: **৮৪টি প্রশ্নের সঠিক উত্তর দিয়েছে।**
 
@@ -4009,7 +4009,7 @@ Answer:
    - **নেগেটিভ মার্কিং-এর সব অঙ্কেই দুটি সমীকরণ**: সংখ্যার যোগফল (সঠিক + ভুল = মোট) আর নম্বরের সমীকরণ।
    - প্রশ্নে যদি লেখা থাকে "কিছু প্রশ্নের উত্তর দেয়নি", তাহলে **তিনটি** রাশি হবে — সঠিক, ভুল ও অনুত্তরিত। এখানে "সবকটির উত্তর দিয়েছে" বলা আছে বলেই দুটি রাশিতেই কাজ হলো।
 
-4. **Algebra Question: If 2x + 3y = 12 and x - y = 2, find the values of x and y.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 239]]*
+4. **Algebra Question: If 2x + 3y = 12 and x - y = 2, find the values of x and y.** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 239]*
 
    Answer: **x = 18/5 = 3.6 এবং y = 8/5 = 1.6**
 
@@ -4062,7 +4062,7 @@ Answer:
    - Use **substitution** when one variable already has a coefficient of 1 (here `x − y = 2` gives `x = y + 2` instantly). Use **elimination** when neither variable is isolated.
    - **Always substitute the answer back into both equations.** It takes ten seconds and catches almost every arithmetic slip.
 
-5. **If a + b + c = 15 and ab + bc + ca = 83 then what is the value of a^2 + b^2 + c^2?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 440]]*
+5. **If a + b + c = 15 and ab + bc + ca = 83 then what is the value of a^2 + b^2 + c^2?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 440 (ET: JOCL)]*
 
    Answer: **a² + b² + c² = 59**
 
@@ -4115,7 +4115,7 @@ Answer:
    - The commonest mistake is forgetting the **2** in front of `(ab + bc + ca)`. Writing `225 − 83 = 142` is wrong; each cross term appears twice in the expansion, hence the 2.
    - You are never asked for a, b and c individually in this type of question, and usually they are not even real numbers. Work only with the symmetric expressions given.
 
-6. **A product is sold at a loss of 8%. If the product is sold at a price of 800 Taka more than it will be profit of 12%. Find the cost of the product.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 440]]*
+6. **A product is sold at a loss of 8%. If the product is sold at a price of 800 Taka more than it will be profit of 12%. Find the cost of the product.** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 440 (ET: JOCL)]*
 
    Answer: **The cost price of the product is 4,000 Taka.**
 
@@ -4178,7 +4178,7 @@ Answer:
    - Profit and loss percentages are **always calculated on the cost price**, never on the selling price. Using SP as the base is the single most common error in this topic.
    - Always verify the final answer by recomputing both selling prices, as shown above.
 
-7. **An instrument store gives a 10% discount to all students off the original cost of an instrument. During a back to school sale an additional 15% is taken off the discounted price. Julie, a student at the local high school, purchases a flute for $306. How much did it originally cost?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 356]]*
+7. **An instrument store gives a 10% discount to all students off the original cost of an instrument. During a back to school sale an additional 15% is taken off the discounted price. Julie, a student at the local high school, purchases a flute for $306. How much did it originally cost?** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 356 (ET: ANZA)]*
 
    Answer: **The flute originally cost $400.**
 

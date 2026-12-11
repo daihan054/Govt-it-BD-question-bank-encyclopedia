@@ -217,7 +217,7 @@ Answer: **Merge sort** is a **divide-and-conquer** algorithm. It splits the arra
    - Quick sort falls to `O(n²)` only when the pivot produces the most unbalanced split possible.
    - Merge sort is the only one here that is not in place; it needs `O(n)` extra memory.
 
-6. **Analyze the following C function and determine its Big O Time Complexity and Space Complexity. Explain your reasoning.** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 83-84]]*
+6. **Analyze the following C function and determine its Big O Time Complexity and Space Complexity. Explain your reasoning.** *[DPDC Junior Assistant Manager 27.06.2025 bitbox it book 83-84 (ET: BUET)]*
 ```c
 #include <stdio.h>
 
@@ -289,7 +289,7 @@ void findDuplicates(int arr[], int n) {
     - A nested loop where the inner one starts at `i+1` is `n(n−1)/2`, **not** `n²` — but both are `O(n²)`, because Big-O ignores the constant factor.
     - The given code also prints a duplicate **more than once** if a value appears three or more times, which is a correctness point worth mentioning.
 
-7. **(b) What is heap sort? Build a heap tree from the following list of numbers: [44, 30, 50, 22, 60, 55, 70, 55].** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 67]]*
+7. **(b) What is heap sort? Build a heap tree from the following list of numbers: [44, 30, 50, 22, 60, 55, 70, 55].** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 67 (ET: BPSC)]*
 
     Answer: Heap Sort is a comparison-based sorting algorithm that uses a Binary Heap data structure. It first transforms the unsorted array into a Max-Heap, then repeatedly removes the maximum element (root), places it at the end of the array, and heapifies the remaining elements until sorted.
     - Time Complexity: $O(n \log n)$ in all cases (Best, Average, Worst).
@@ -505,7 +505,7 @@ Answer: Quick sort reaches `O(n²)` in the worst case because the partition step
     - A descending sorted array is equally bad — the first element is then always the largest.
     - This is exactly why no production library uses a plain first-element pivot.
 
-13. **Apply the Merge Sort algorithm using the divide and conquer approach to sort the following list of numbers: 5, 1, 6, 3, 7, 2, 8, and 4.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 438]]*
+13. **Apply the Merge Sort algorithm using the divide and conquer approach to sort the following list of numbers: 5, 1, 6, 3, 7, 2, 8, and 4.** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 438 (ET: JOCL)]*
 
     Answer: Merge Sort divides the array into halves until single elements remain, then merges sorted subarrays.
 
@@ -524,7 +524,7 @@ Answer: Quick sort reaches `O(n²)` in the worst case because the partition step
 
     Final Sorted List: `1, 2, 3, 4, 5, 6, 7, 8`. Total time complexity $O(n \log n)$.
 
-14. **(খ) Bubble sort algorithm ব্যবহার করে নিচের সংখ্যাগুলো sort করুন। প্রতিটি ধাপ প্রদর্শন করতে হবে।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+14. **(খ) Bubble sort algorithm ব্যবহার করে নিচের সংখ্যাগুলো sort করুন। প্রতিটি ধাপ প্রদর্শন করতে হবে।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 13, 14, 23, 4, 6
 
     Answer: Bubble sort compares each adjacent pair and swaps them when they are out of order. After every pass the largest remaining element settles at the end.
@@ -1632,7 +1632,7 @@ Answer: Radix sort sorts one digit at a time, starting from the least significan
     - Merge sort is **stable**; the merge takes from the left half on a tie.
     - Note that the two halves are merged by **comparing only the two front elements** — never by re-sorting. That is why the merge is `O(n)` and not `O(n log n)`.
 
-40. **Explain the Quick Sort algorithm with a suitable example. What is the worst-case time complexity, and in which scenario does it occur?** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 220]]*
+40. **Explain the Quick Sort algorithm with a suitable example. What is the worst-case time complexity, and in which scenario does it occur?** *[Senior Officer (IT) 17.10.2015 bitbox it book 220]*
 
     Answer: Quick Sort is a Divide-and-Conquer sorting algorithm. It selects an element as a `pivot`, partitions the array so that elements smaller than the pivot move to the left and larger elements move to the right, and then recursively sorts the left and right subarrays.
 
@@ -2891,7 +2891,7 @@ Answer: Complexity of an algorithm is a measure of the resources it needs — ho
 
    *The order that matters: **O(1) < O(log n) < O(n) < O(n log n) < O(n²) < O(2ⁿ) < O(n!)**. The gap is not academic — at n = 10⁶, an O(n log n) algorithm finishes while an O(n²) one is still running days later. (Diagram: GeeksforGeeks, "Big O Notation Tutorial".)*
 
-4. **(ক) Algorithm-এর Computational Complexity এর সংজ্ঞা লিখুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+4. **(ক) Algorithm-এর Computational Complexity এর সংজ্ঞা লিখুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -4378,7 +4378,7 @@ Answer: The two statements were not printed with the question, so two commonly a
    - Maximum value = `12 + 14 + 18 + 12 = 56`
    - Time complexity `O(n log n)`, dominated by the sort.
 
-2. **(খ) নিচের সারণীটি বিবেচনা করুন:** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+2. **(খ) নিচের সারণীটি বিবেচনা করুন:** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 | Item | 1 | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|---|
@@ -4576,7 +4576,7 @@ Answer: Duration is given instead of finish time, so first compute `finish[i] = 
 
 ### Number Theory Programs (Prime Numbers) (2)
 
-1. **Write a C/C++/ Java Program to Print the prime number from 1 to n^{th}** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 351]]*, *[National Skills Development Authority – NSDA Post: Assistant Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:100 GK:60, T:40 [bitbox it book 378-379]]*
+1. **Write a C/C++/ Java Program to Print the prime number from 1 to n^{th}** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 351 (ET: ANZA)]*, *[NSDA Assistant Programmer 10.03.2024 bitbox it book 378-379 (ET: NSDA)]*
 
    Answer: The straightforward way is to test each number from 2 to `n` for primality.
 
@@ -4665,7 +4665,7 @@ Answer: Duration is given instead of finish time, so first compute `finish[i] = 
    - The outer loop stops at **`p × p <= n`** — beyond that, every composite has already been marked.
    - In the trial-division version, the **`break`** matters: without it the loop keeps dividing after the answer is already known.
 
-2. **Write a program that check a number is prime number.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 320-321]]*
+2. **Write a program that check a number is prime number.** *[ICB Asset Management Company Ltd. Assistant Programmer 01.01.2024 bitbox it book 320-321 (ET: FBS, DU)]*
 
    Answer: A **prime number** is an integer greater than 1 whose only divisors are 1 and itself.
 
@@ -4735,7 +4735,7 @@ Answer: Duration is given instead of finish time, so first compute `finish[i] = 
 
 ### Graph Algorithms (MST) (1)
 
-1. **(a) Apply the Krushkal's algorithm for the following graph to find out the cost of the Minimum Spanning Tree (MST).** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 67]]*
+1. **(a) Apply the Krushkal's algorithm for the following graph to find out the cost of the Minimum Spanning Tree (MST).** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 67 (ET: BPSC)]*
 
    Answer: (**The graph figure was not captured with this question**, so the standard worked example below is used to show the method. Substitute your paper's edge weights into the same table and the procedure is identical.)
 
@@ -4800,7 +4800,7 @@ Answer: Duration is given instead of finish time, so first compute `finish[i] = 
 
 ### Searching Algorithms (1)
 
-1. **You are given a sorted array of integers. Write an algorithm using Binary Search to search for a given key element in the array. If the element is found, return its index; otherwise, return -1.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 319]]*
+1. **You are given a sorted array of integers. Write an algorithm using Binary Search to search for a given key element in the array. If the element is found, return its index; otherwise, return -1.** *[ICB Asset Management Company Ltd. Assistant Programmer 01.01.2024 bitbox it book 319 (ET: FBS, DU)]*
 
    Answer:
 
@@ -4865,7 +4865,7 @@ Answer: Duration is given instead of finish time, so first compute `finish[i] = 
 
 ### General Knowledge (1)
 
-1. **BIMSTEC কী? এর সদস্য রাষ্ট্রসমূহের নাম লিখ।** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 331]]*
+1. **BIMSTEC কী? এর সদস্য রাষ্ট্রসমূহের নাম লিখ।** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 331 (ET: BPSC)]*
 
    Answer: (এটি সাধারণ জ্ঞানের প্রশ্ন, অ্যালগরিদমের ফাইলে ভুল করে এসেছে।)
 
@@ -4903,7 +4903,7 @@ Answer: Duration is given instead of finish time, so first compute `finish[i] = 
 
 ### Binary Search Tree Construction (1)
 
-1. **Construct a Binary Search tree using the following set of data: 45, 9, 5, 19, 23, 19, 46, 2, 12, 10.** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5\*8=40 [bitbox it book 384]]*
+1. **Construct a Binary Search tree using the following set of data: 45, 9, 5, 19, 23, 19, 46, 2, 12, 10.** *[BR-Powergen Assistant Engineer 29.03.2024 bitbox it book 384 (ET: BUET)]*
 
    Answer: In a Binary Search Tree (BST), for every node, all values in its left subtree are smaller, and all values in its right subtree are greater.
 

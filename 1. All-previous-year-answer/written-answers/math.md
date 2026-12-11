@@ -74,7 +74,7 @@
      $$s = 3(18) + 6 = 54 + 6 = \mathbf{60\text{ students}}$$
    - Check with Condition 1: $4(18 - 3) = 4 \times 15 = 60$.
 
-3. **একজন ৪% ও ৬% সুদে দুটি ঋণ নিয়েছে। মোট ঋণ এবং মোট সুদের মান দেওয়া আছে। ৪% ও ৬% হারে নেওয়া ঋণের পরিমাণ কত ছিল? [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 239]]*
+3. **একজন ৪% ও ৬% সুদে দুটি ঋণ নিয়েছে। মোট ঋণ এবং মোট সুদের মান দেওয়া আছে। ৪% ও ৬% হারে নেওয়া ঋণের পরিমাণ কত ছিল? [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 239]*
 
 Answer: *প্রশ্নটির সংখ্যাগুলো (মোট ঋণ ও মোট সুদ) মূল প্রশ্নপত্রে দেওয়া থাকলেও এখানে সংগ্রহ করা যায়নি। তাই নিচে এই ধরনের প্রশ্নের **সাধারণ সমাধান পদ্ধতি** এবং একটি **প্রতিনিধিত্বমূলক উদাহরণ** দেওয়া হলো — পরীক্ষার হলে যে সংখ্যাই আসুক, ধাপগুলো হুবহু একই থাকবে।*
 
@@ -3335,7 +3335,7 @@ Classify  (p -> q) ^ (p ^ ~q)
 - **A single row decides a lot:** finding one **F** rules out a tautology; finding one **T** rules out a contradiction. If you find both, it is a contingency and you can stop.
 - **Mirror rule:** $X$ is a contradiction exactly when $\neg X$ is a tautology.
 
-2. **(খ) দেখান যে, p ↔ q এবং (p ∧ q) ∨ (¬p ∧ ¬q) logically equivalent.** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+2. **(খ) দেখান যে, p ↔ q এবং (p ∧ q) ∨ (¬p ∧ ¬q) logically equivalent.** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer: সত্যক সারণির দুটি কলাম প্রতিটি সারিতে একই মান দেওয়ায় $p \leftrightarrow q \equiv (p \land q) \lor (\neg p \land \neg q)$ — অর্থাৎ এরা **লজিক্যালি ইকুইভ্যালেন্ট**।
 

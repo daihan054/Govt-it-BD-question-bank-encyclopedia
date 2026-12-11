@@ -25,7 +25,7 @@
 
 2. **Write a C program to check the number in EVEN or ODD.** *[BCC CA Monitoring System Project 2021 compact it 830 (ET: N/A)], [BEPRC Assistant Programmer 08.08.2026 (ET: N/A)]*
 
-3. **When the statement numbered 4,5,6,7 are replaced by** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 311-312]]*
+3. **When the statement numbered 4,5,6,7 are replaced by** *[BREB Assistant Programmer 21.12.2025 bitbox it book 311-312]*
 \{for(S=1,P=-x, I=1; I<a; I++)
 
 P = P\*X\*X-1;
@@ -78,7 +78,7 @@ What will be the approximation of f(x)?
 
 4. **Find biggest elements in an array of 10 components.** *[BCC Assistant Programmer 18.10.2025 compact it 1442 (ET: BCC)]*
 
-5. **Write a program/code to find the largest number in an array of 10 elements.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer Mark: 4\*10=40; Date: 18 Oct 2025 [bitbox it book 241]]*
+5. **Write a program/code to find the largest number in an array of 10 elements.** *[BCC Assistant Programmer/Technical Writer 18.10.2025 bitbox it book 241]*
 
 6. **Write a structured program (in C or Python) that takes an integer input n and prints the sum of all even numbers from 1 to n.** *[Combined Bank Senior Officer (IT) 17.10.2025 compact it 1423 (ET: E-Zone)]*
 
@@ -86,11 +86,11 @@ What will be the approximation of f(x)?
 
 8. **Write a C program that accepts 10 elements in an array and finds the maximum elements from the array.** *[BBA Assistant Programmer 12.07.2025 compact it 1433 (ET: BUET)]*
 
-9. **Write a C program to get max element of an array.** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3\*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 91]]*
+9. **Write a C program to get max element of an array.** *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 91 (ET: IBA)]*
 
 10. **Write a C/Java program to determine if a given year is a leap year nor not.** *[DPDC Junior Assistant Manager (JAM) 27.06.2025 compact it 1440 (ET: BUET)]*
 
-11. **(a) Write down a program is any high level language to read an integer and display a pattern like below. For example, if the given integer number is 1234, then the following pattern will be printed.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 68]]*
+11. **(a) Write down a program is any high level language to read an integer and display a pattern like below. For example, if the given integer number is 1234, then the following pattern will be printed.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 68 (ET: BPSC)]*
 1234
 
  234
@@ -144,7 +144,7 @@ else print F;
 ```
 *[Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024 compact it 1454 (ET: BUET)]*
 
-23. **Write a program that takes a single alphanumeric string as input. The string may contain both letters (a-z, A-Z) and digits (0-9). Your task is to calculate and print the sum of all numeric digit characters in the string.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 438]]*
+23. **Write a program that takes a single alphanumeric string as input. The string may contain both letters (a-z, A-Z) and digits (0-9). Your task is to calculate and print the sum of all numeric digit characters in the string.** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 438 (ET: JOCL)]*
 
 24. **Write a C program to find sum of: $X - \frac{X^3}{3!} + \frac{X^5}{5!} - \frac{X^7}{7!} \dots N$** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 397 (ET: BUET)]*
 
@@ -173,19 +173,19 @@ else print F;
 
 28. **Write a C program: ax^2+bx+c=0** *[BPDB Assistant Engineer (CSE) 10.05.2024 compact it 390 (ET: BUET)]*
 
-29. **Write a program for login using database in PHP. Use various parameters (username, hostname, database name and database user)** *[Financial Reporting Council Bangladesh Post: Junior IT Manager; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [compact it 403]]*
+29. **Write a program for login using database in PHP. Use various parameters (username, hostname, database name and database user)** *[Financial Reporting Council Bangladesh Junior IT Manager 10.05.2024 compact it 403 (ET: FRCB)]*
 
-30. **Write a program that takes two inputs, n and k, where n>k. The program should prompt the user to enter n numbers of data and then return the k^\\text\{th\} smallest data.** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5\*8=40 [bitbox it book 384-385]]*
+30. **Write a program that takes two inputs, n and k, where n>k. The program should prompt the user to enter n numbers of data and then return the k^\\text\{th\} smallest data.** *[BR-Powergen Assistant Engineer 29.03.2024 bitbox it book 384-385 (ET: BUET)]*
 
 31. **Find the output from the following: take input and looks the output:**
    **Suppose Input: 6789; Output: 9876** *[BGDCL Assistant Manager (CSE) 15.03.2024 compact it 379 (ET: BUET)]*
 
-32. **Answer the following Questions** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 375]]*
+32. **Answer the following Questions** *[NSDA Programmer 10.03.2024 bitbox it book 375 (ET: NSDA)]*
 a) What is call by reference? b) Write a program that indicate the example of reference.
 
 33. **Write a program from the following series: $e^x = 1 + \frac{x}{1} + \frac{x^2}{2!} + \frac{x^3}{3!} + \dots$** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 316 (ET: N/A)]*
 
-34. **Write a code to print the following pattern. You can use C/Java as programming language.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 353]]*
+34. **Write a code to print the following pattern. You can use C/Java as programming language.** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 353 (ET: ANZA)]*
 1
 
 01
@@ -206,9 +206,9 @@ a) What is call by reference? b) Write a program that indicate the example of re
 
 37. **Write a C Program Find sum of the series: 1+2+4+7+11+..........+N** *[Combined Bank Assistant Programmer 09.02.2024 compact it 295 (ET: BIBM)]*
 
-38. **(b) What are the rules for calculating the n-th Fibonacci number, and what is the recurrence relation that defines this sequence?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 339]]*
+38. **(b) What are the rules for calculating the n-th Fibonacci number, and what is the recurrence relation that defines this sequence?** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 339 (ET: BPSC)]*
 
-39. **Write a program that read n number string and print these strings in ascending order.** *[Bangladesh Planning Commission Assistant Programmer; Date: 03 February 2024 Exam taker: BPSC; Sort Question and Broad Question:20+60 [bitbox it book 326]]*
+39. **Write a program that read n number string and print these strings in ascending order.** *[Bangladesh Planning Commission Assistant Programmer 03.02.2024 bitbox it book 326 (ET: BPSC)]*
 
 40. **Salary Range and Tax Calculation are given:**
 
@@ -361,7 +361,7 @@ int main() {
 
 65. **Write a C program: x - \frac{x^3}{3} + \frac{x^5}{5} - \dots** *[MGMCL Assistant Manager (ICT) 20.05.2022 compact it 650 (ET: BUET)]*
 
-66. **C program to find sum of odd numbers from 1 to n.** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 656 (ET: N/A)]*
+66. **C program to find sum of odd numbers from 1 to n.** *[NSDA Assistant Programmer 04.03.2022 compact it 656 (ET: N/A)]*
 
 67. **Determine whwther a given number is prime or not?** *[BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022 compact it 682 (ET: N/A)]*
 
@@ -512,11 +512,11 @@ for(a=1; a<=100; a++)
 
 128. **Write a program in any language to find out maximum among three numbers.** *[DESCO Assistant Engineer (CSE) 2016 compact it 1267 (ET: N/A)]*
 
-**Write a program to find the summation and average of an integer and float number.** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 25 April, 2025 Exam Taker: BPSC; Lab [bitbox it book 43]]*
+**Write a program to find the summation and average of an integer and float number.** *[BPSC Assistant Maintenance Engineer 25.04.2025 bitbox it book 43 (ET: BPSC)]*
 
-**Write a code to reverse a string.** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 25 April, 2025 Exam Taker: BPSC; Lab [bitbox it book 43-44]]*
+**Write a code to reverse a string.** *[BPSC Assistant Maintenance Engineer 25.04.2025 bitbox it book 43-44 (ET: BPSC)]*
 
-**Write a code to print the following pattern.** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 25 April, 2025 Exam Taker: BPSC; Lab [bitbox it book 44]]*
+**Write a code to print the following pattern.** *[BPSC Assistant Maintenance Engineer 25.04.2025 bitbox it book 44 (ET: BPSC)]*
 1
 
 1 2
@@ -527,7 +527,7 @@ for(a=1; a<=100; a++)
 
 1 2 3 4 5
 
-129. **Write a program (in C or any language) to find the sum of even numbers from 1 to n.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 221]]*
+129. **Write a program (in C or any language) to find the sum of even numbers from 1 to n.** *[Senior Officer (IT) 17.10.2015 bitbox it book 221]*
 
 130. **Write a C program that performs this matrices problem. Calculate and display the sum of the elements on the main diagonal and the sum of the elements on the anti-diagonal of the product matrix.** *[compact it 520]*
 
@@ -682,7 +682,7 @@ int main() {
 }
 ```
 
-14. **Output Tracing:** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 657 (ET: N/A)]*
+14. **Output Tracing:** *[NSDA Assistant Programmer 04.03.2022 compact it 657 (ET: N/A)]*
 A)
 ```c
 char str[20] = "Development";
@@ -1267,7 +1267,7 @@ int main() {
 }
 ```
 
-6. **a) Using recursion, develop a computer program to find the n-th Fibonacci number using this rule. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 340]]*
+6. **a) Using recursion, develop a computer program to find the n-th Fibonacci number using this rule. [5 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 340 (ET: BPSC)]*
 
 7. **When a function is called more than one time that is called?** *[BCC Assistant Programmer 11.11.2023 compact it 548 (ET: N/A)]*
 
@@ -1424,7 +1424,7 @@ int main() {
 
 ## Flowcharts & Algorithms (16)
 
-1. **Draw and clearly describe a step-by-step flowchart for a User Login system. Your login must include: Taking a Username and Password as input. Checking the database. If correct: Granting access. If wrong: Adding 1 to a failed attempt counter. Access denied and block the account if the counter reaches 3.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
+1. **Draw and clearly describe a step-by-step flowchart for a User Login system. Your login must include: Taking a Username and Password as input. Checking the database. If correct: Granting access. If wrong: Adding 1 to a failed attempt counter. Access denied and block the account if the counter reaches 3.** *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
 
 2. **Draw a Flow chart for print odd number for 1 to N.** *[BCC Assistant Programmer 18.10.2025 compact it 1442 (ET: BCC)]*
 
@@ -1434,7 +1434,7 @@ int main() {
 
 5. **Write Algorithm and flowchart to find odd numbers between 1 to n where n is a positive integer.** *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 596 (ET: N/A)]*
 
-6. **Write an Algorithm to check a number is Prime or not Prime.** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 656 (ET: N/A)]*
+6. **Write an Algorithm to check a number is Prime or not Prime.** *[NSDA Assistant Programmer 04.03.2022 compact it 656 (ET: N/A)]*
 
 7. **Write Algorithm and flowchart for printing 1+3+5+ \dots + N.** *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 643 (ET: BUET)]*
 

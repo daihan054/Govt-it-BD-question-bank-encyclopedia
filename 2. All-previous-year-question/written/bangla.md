@@ -52,7 +52,7 @@
 
 9. **বাংলা ব্যাকরণ সংক্রান্ত প্রশ্নাবলি।** *[BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 405 (ET: N/A)]*
 
-10. **নিচের প্রশ্নগুলোর উত্তর লিখুন:** *[বাংলা, বিষয় কোড: ১০১, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+10. **নিচের প্রশ্নগুলোর উত্তর লিখুন:** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 (ক) উদাহরণসহ ধাতুর সংজ্ঞা লিখুন।
 (খ) বাংলা শব্দগঠনের যে কোন দুটি প্রক্রিয়ার সংজ্ঞা লিখুন।
 (গ) শুদ্ধ বানান লিখুন: আলস্যতা, সাম্যতাপ্রাপণ
@@ -81,11 +81,11 @@
 
 21. **অর্থসহ বাক্যরচনা করুন: কচুবনের কালাচাঁদ, কাকনিদ্রা, গোবর গণেশ, কাঠালের আমসত্ত্ব, উনপঞ্চাশ বায়ু।** *[BARC Data Entry Officer 10.09.2022 compact it 703 (ET: N/A)]*
 
-22. **সন্ধি বিচ্ছেদ: সদৈব, পরমৌষধ, বহ্বর্থ তন্বী, লবণ।** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 658 (ET: N/A)]*
+22. **সন্ধি বিচ্ছেদ: সদৈব, পরমৌষধ, বহ্বর্থ তন্বী, লবণ।** *[NSDA Assistant Programmer 04.03.2022 compact it 658 (ET: N/A)]*
 
-23. **সমাস: কদর্থ, আলুসিদ্ধ, সাহিত্যসভা, তুষারশুভ্র, মনমাঝি।** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 658 (ET: N/A)]*
+23. **সমাস: কদর্থ, আলুসিদ্ধ, সাহিত্যসভা, তুষারশুভ্র, মনমাঝি।** *[NSDA Assistant Programmer 04.03.2022 compact it 658 (ET: N/A)]*
 
-24. **বাগধারা দিয়ে বাক্য রচনা: অগস্ত্য যাত্রা, আটকপালে, ইতর বিশেষ, কাঁচা পয়সা, কান পাতলা।** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 659 (ET: N/A)]*
+24. **বাগধারা দিয়ে বাক্য রচনা: অগস্ত্য যাত্রা, আটকপালে, ইতর বিশেষ, কাঁচা পয়সা, কান পাতলা।** *[NSDA Assistant Maintenance Engineer 04.03.2022 compact it 659 (ET: N/A)]*
 
 25. **৫. যে-কোন দুইটি প্রশ্নের উত্তর দিন: ক. সাধু ও চলিত ভাষারীতির পাঁচটি পার্থক্য উল্লেখ করুন। খ. ণ-ত্ব বিধানের পাঁচটি নিয়ম লিখুন। গ. ‘পাকা’ শব্দের মাধ্যমে ভিন্নার্থকভাবে পাঁচটি বাক্য রচনা করুন।** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 668 (ET: N/A)]*
 
@@ -163,7 +163,7 @@
 
 12. **৭. চক্রবাক কাব্যগ্রন্থ কার লেখা?** *[BPSC Ministry of Women and Children Affairs Computer Trainer 2021 compact it 945 (ET: N/A)]*
 
-**৫ টা ম্যাথ, বাংলা ব্যাকরণ, অনুবাদ ইত্যাদি।** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 42]]*
+**৫ টা ম্যাথ, বাংলা ব্যাকরণ, অনুবাদ ইত্যাদি।** *[BRiCM Assistant Maintenance Engineer 24.02.2025 bitbox it book 42 (ET: BRiCM)]*
 
 ## Focus Writing (42)
 
@@ -173,13 +173,13 @@
 
 2. Focus Writing in Bangla: "বাংলাদেশের অর্থনীতিতে মোবাইল ব্যাংকিং: সম্ভাবনা, বাধা ও উত্তরণের উপায়" *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
 
-3. **‘প্রযুক্তি নির্ভর বর্তমান প্রজন্ম’ বিষয়ক একটি প্রবন্ধ রচনা করুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [বাংলা, বিষয় কোড: ১০১, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+3. **‘প্রযুক্তি নির্ভর বর্তমান প্রজন্ম’ বিষয়ক একটি প্রবন্ধ রচনা করুন।** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
-4. **রচনা লিখুনঃ “সমাজে নৈতিকতার ভূমিকা” (০৭)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 315]]*
+4. **রচনা লিখুনঃ “সমাজে নৈতিকতার ভূমিকা” (০৭)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 315]*
 
-5. **“রোহিঙ্গাদের মায়ানমারে প্রত্যাবর্তন, বাংলাদেশের স্থিতিশীলতা ও নিরাপত্তার জন্য জরুরী” – এ বিষয়ে আপনার মতামত দিন। (03)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*
+5. **“রোহিঙ্গাদের মায়ানমারে প্রত্যাবর্তন, বাংলাদেশের স্থিতিশীলতা ও নিরাপত্তার জন্য জরুরী” – এ বিষয়ে আপনার মতামত দিন। (03)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 316]*
 
-6. **"৩৬ জুলাই" বিষয়ে একটি অনুচ্ছেদ লিখ। (৩ নম্বর)** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+6. **"৩৬ জুলাই" বিষয়ে একটি অনুচ্ছেদ লিখ। (৩ নম্বর)** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
 
 7. **প্রবন্ধ রচনা করুন : “অপার সম্ভাবনার বাংলাদেশ” ।** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1356 (ET: N/A)]*
 
@@ -191,7 +191,7 @@
 
 11. **‘তীব্র তাপদাহ হ্রাসে পরিবেশ সুরক্ষার গুরুত্ব’-এর উপর একটি রচনা লিখুন ১৫০ (+/-১০%) শব্দের মধ্যে।** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 322 (ET: BIBM)]*
 
-12. **Bangla: রচনা “আন্তর্জাতিক প্রযুক্তিতে বৈদেশিক আয়”** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 376]]*
+12. **Bangla: রচনা “আন্তর্জাতিক প্রযুক্তিতে বৈদেশিক আয়”** *[NSDA Programmer 10.03.2024 bitbox it book 376 (ET: NSDA)]*
 
 13. **প্রকাশনার মান উন্নয়নে সু-সম্পাদিত পান্ডুলিপির ভূমিকা লিখুন।** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 312 (ET: N/A)]*
 
@@ -205,7 +205,7 @@
 
 18. **১. প্রবন্ধ রচনা করুন : মুক্তিযুদ্ধের চেতনা ও আমাদের সংস্কৃতি** *[Software Assistant Programmer 13.10.2022 compact it 711 (ET: N/A)]*
 
-19. **দশটি বাক্যে একটি অনুচ্ছেদ লিখুন: ‘শুধু শিক্ষা নয় দক্ষতাও জরুরি’** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 659 (ET: N/A)]*
+19. **দশটি বাক্যে একটি অনুচ্ছেদ লিখুন: ‘শুধু শিক্ষা নয় দক্ষতাও জরুরি’** *[NSDA Assistant Maintenance Engineer 04.03.2022 compact it 659 (ET: N/A)]*
 
 20. **Focus: Bangla (Technology disadvantage).** *[Sonali & Janata Bank Ltd. Assistant Database Administrator 2022 compact it 663 (ET: N/A)]*
 
@@ -231,33 +231,33 @@
 
 ### General Knowledge (Bangladesh Facts) (8)
 
-1. **বাংলাদেশের দীর্ঘতম নদী কোনটি?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 441]]*
+1. **বাংলাদেশের দীর্ঘতম নদী কোনটি?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 441 (ET: JOCL)]*
 
-2. **বাংলাদেশের রপ্তানিযোগ্য পণ্যের নাম লেখ।** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 330]]*
+2. **বাংলাদেশের রপ্তানিযোগ্য পণ্যের নাম লেখ।** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 330 (ET: BPSC)]*
 
-3. **বাংলাদেশের কয়টি বিভাগ ও কয়টি জেলা রয়েছে?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 330]]*
+3. **বাংলাদেশের কয়টি বিভাগ ও কয়টি জেলা রয়েছে?** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 330 (ET: BPSC)]*
 
-4. **কোন তিনজন ব্যক্তি বাংলাদেশের জাতীয় সংগীত ও জাতীয় পতাকা নির্মাণে ভূমিকা রেখেছেন?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 330]]*
+4. **কোন তিনজন ব্যক্তি বাংলাদেশের জাতীয় সংগীত ও জাতীয় পতাকা নির্মাণে ভূমিকা রেখেছেন?** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 330 (ET: BPSC)]*
 
-5. **বাংলাদেশ কবে এবং কোথায় বিশ্বকাপ ক্রিকেটে প্রথমবার অংশগ্রহণ করে এবং সেই খেলায় প্রতিপক্ষ কোন দেশ ছিল?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 330]]*
+5. **বাংলাদেশ কবে এবং কোথায় বিশ্বকাপ ক্রিকেটে প্রথমবার অংশগ্রহণ করে এবং সেই খেলায় প্রতিপক্ষ কোন দেশ ছিল?** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 330 (ET: BPSC)]*
 
-6. **মুক্তিযুদ্ধকালীন বাংলাদেশের কোন দুটি যুদ্ধ গুরুত্বপূর্ণ এবং ঐতিহাসিক?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 330]]*
+6. **মুক্তিযুদ্ধকালীন বাংলাদেশের কোন দুটি যুদ্ধ গুরুত্বপূর্ণ এবং ঐতিহাসিক?** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 330 (ET: BPSC)]*
 
-7. **বাংলাদেশের জাতীয় সংসদে কয়টি আসন রয়েছে এবং সংরক্ষিত মহিলা আসনের সংখ্যা কত?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 330]]*
+7. **বাংলাদেশের জাতীয় সংসদে কয়টি আসন রয়েছে এবং সংরক্ষিত মহিলা আসনের সংখ্যা কত?** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 330 (ET: BPSC)]*
 
-8. **বাংলাদেশে বর্তমানে জাতীয় সংসদের বিরোধীদল কারা? তারা সংসদে কতটি আসন পেয়েছে?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 330]]*
+8. **বাংলাদেশে বর্তমানে জাতীয় সংসদের বিরোধীদল কারা? তারা সংসদে কতটি আসন পেয়েছে?** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 330 (ET: BPSC)]*
 
 ### Reading Comprehension (Bangla Passage) (2)
 
-1. **অনুধাবনমূলক প্রশ্নের উত্তরের ভিত্তিতে নিচের প্রশ্নগুলোর উত্তর দাও:** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 328]]*
+1. **অনুধাবনমূলক প্রশ্নের উত্তরের ভিত্তিতে নিচের প্রশ্নগুলোর উত্তর দাও:** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 328 (ET: BPSC)]*
 সহনশীলতা একটি মহৎ গুণ। ধৈর্য না থাকলে কোনো উন্নতি সম্ভব নয়। কাজ করতে গিয়ে যদি একবার ব্যর্থ হও তবে ত্যাগ করো না। বারবার চেষ্টা করতে থাকো। একদিন সফলতা আসবেই। জীবনের প্রতিটি ক্ষেত্রে ধৈর্যের প্রয়োজন। উপরের অনুচ্ছেদটি পড়ে নিচের প্রশ্নগুলোর উত্তর দাও: (ক) সহনশীলতা কী? (খ) কাজ করতে গিয়ে একবার ব্যর্থ হলে কী করব? (গ) জীবনের কোন ক্ষেত্রে ধৈর্যের প্রয়োজন? (ঘ) অনুচ্ছেদটির সারাংশ লেখ।
 
-2. **নিচের কবিতাংশটি পড়ে প্রশ্নগুলোর উত্তর দাও:** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 328-329]]*
+2. **নিচের কবিতাংশটি পড়ে প্রশ্নগুলোর উত্তর দাও:** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 328-329 (ET: BPSC)]*
 মানুষেরই মতো মানুষ যদি না হয় তবে সে পশুর চেয়েও নিচে নেমে যায়। এই জগতে কিছু মানুষ আছে দুঃখীদের দুঃখে দুঃখ পায় না। আছে কিছু মানুষ, মানুষকে ঠকিয়ে সুখের স্বপ্নে বিভোর হয়ে যায়। (খ) কী রকম মানুষ পশুর চেয়েও অধম? (গ) কিছু মানুষ দুঃখীদের দুঃখে কেন দুঃখ পায় না? (ঘ) অনুচ্ছেদটির সারাংশ লেখ।
 
 ### Translation (2)
 
-1. **Translate ৩টি বাক্য বাংলা থেকে ইংরেজিতে।** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+1. **Translate ৩টি বাক্য বাংলা থেকে ইংরেজিতে।** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
 
 2. **Translation [Bangla to English]** *[compact it 523]*
 মুক্তিযুদ্ধের ফল সরূপ নীতিগত ভিত্তিতে ব্যাংক খাতের প্রতিষ্ঠানসমূহ জাতীয়করণ করা হয় ১৯৭২ সালে। এ সময়ে ব্যাংক খাতের প্রতিষ্ঠান ও বেসরকারি শেয়ার কেটে নিয়ে সাঙ্গভাবে অর্থনীতির রপ্তানির প্রয়োজনে শিক্ষিতদের নিয়ে একটি প্রস্তাবনার উপর ভিত্তি করে বাংলাদেশ অর্থনৈতিক পুনর্গঠনের মধ্য দিয়ে মৌলিক চাহিদাগুলো মেটাতে একটি সরকার গঠন করে। বাস্তবতায়, জাতীয়করণ কার্যক্রমের আগে ও পরে ব্যাংক ও শিল্পখাতের মধ্যে যথার্থভাবে তত্ব না দেয়ার অবস্থান ছিল। এ অবস্থায় সময়ের বড় একটি ফ্যাক্টর সরকারপ্রধান অর্থে মুক্তিযুদ্ধ ছিল।
@@ -267,10 +267,10 @@
 1. Translate the following passage into Bangla:
 "The boy found a lost wallet on his way to school. Instead of keeping it, he looked for the owner and returned it. The owner, impressed by his honesty, offered him a reward. The boy politely refused, saying that honesty is its own reward." *[Officer (IT) 31 Jul 2026 bscs 01 (ET: N/A)]*
 
-2. **বাংলায় অনুবাদ করুন:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [বাংলা, বিষয় কোড: ১০১, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+2. **বাংলায় অনুবাদ করুন:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [Passport Office Assistant Programmer 2024 (ET: N/A)]*
 Words have a lot of power. They can help or hint, bless or curse. Unkind words do a lot of harm, Kind words do a lot of good. We can spoil a friends happiness by an unkind word, but cheer up a sad heart with a kind word, which costs nothing. A kind word is often more welcome than a costly present.
 
-3. **(a) বাংলায় অনুবাদ করো: "Cybersecurity protects information systems from unauthorized access."** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
+3. **(a) বাংলায় অনুবাদ করো: "Cybersecurity protects information systems from unauthorized access."** *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
 
 4. **বাংলায় অনুবাদ করুন:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1357 (ET: N/A)]*
 > The most common causes of deforestation are cutting and burning the forestland. Though the forestlands are cut and burnt for the sake of agriculture and habitant, it has a negative effect on environment. The removal of trees causes the birds and other animals living on them to leave the place. It also causes serious damage to the soil, as trees give protection to soil as well. In the end, the soil gets sediment in the river bed and causes frequent flood.
@@ -322,7 +322,7 @@ Honoring three medical scientists with the Nobel Medicine Prize 2020 for their h
 
 3. **দুর্নীতিমুক্ত সমাজ গঠনে পারিবারিক শিক্ষার ভূমিকা কতটুকু, এ নিয়ে পত্রিকায় প্রকাশের উপযোগী একটি পত্র লিখুন।** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1348 (ET: N/A)]*
 
-4. **আত্মনির্ভরশীল নারী হিসেবে জীবন গড়ার গুরুত্ব বর্ণনা করে ছোট বোনকে একটি পত্র লিখুন।** *[বাংলা, বিষয় কোড: ১০১, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+4. **আত্মনির্ভরশীল নারী হিসেবে জীবন গড়ার গুরুত্ব বর্ণনা করে ছোট বোনকে একটি পত্র লিখুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 5. **২. তোমার এলাকায় একটি পাঠাগার স্থাপনের জন্য জেলা প্রশাসকের নিকট একটি আবেদন পত্র লিখুন।** *[Software Assistant Programmer 13.10.2022 compact it 711 (ET: N/A)]*
 
@@ -363,7 +363,7 @@ Honoring three medical scientists with the Nobel Medicine Prize 2020 for their h
 > ক্ষুধার রাজ্যে পৃথিবী গদ্যময়
 > পূর্ণিমা-চাঁদ যেন ঝলসানো রুটি।
 
-4. **সারমর্ম লিখুন:** *[বাংলা, বিষয় কোড: ১০১, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+4. **সারমর্ম লিখুন:** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 > বহু মিশ্র প্রাণের সংসারে
 > সেই বাংলাদেশে ছিল সহস্রের একটি কাহিনী
 > কোরানে-পুরাণে-শিল্পে, পালা-পার্বনের ঢাকে ঢোলে

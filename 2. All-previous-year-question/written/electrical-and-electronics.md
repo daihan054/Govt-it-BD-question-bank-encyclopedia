@@ -70,9 +70,9 @@
 
 1. **What is the difference between battery and capacitor?** *[Bangladesh Bank Assistant Maintenance Engineer 2017 compact it 1226 (ET: N/A)]*
 
-**Which types of transformer is used in computer?** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 41]]*
+**Which types of transformer is used in computer?** *[BRiCM Assistant Maintenance Engineer 24.02.2025 bitbox it book 41 (ET: BRiCM)]*
 
-**What is the name of components which convert AC current to DC current?** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 41]]*
+**What is the name of components which convert AC current to DC current?** *[BRiCM Assistant Maintenance Engineer 24.02.2025 bitbox it book 41 (ET: BRiCM)]*
 
 ## Transistors (BJT & FET) (9)
 

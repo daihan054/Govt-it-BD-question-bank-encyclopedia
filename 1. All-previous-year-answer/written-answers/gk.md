@@ -196,7 +196,7 @@ Answer: **১৯৭৪ সালে** — নির্দিষ্টভাব�
 - বাংলাদেশ জাতিসংঘের সদস্যপদ লাভ করে **১৭ সেপ্টেম্বর ১৯৭৪** তারিখে — **১৩৬তম সদস্য** হিসেবে। সদস্যপদ পাওয়ার মাত্র আট দিন পরেই এই ভাষণ দেওয়া হয়।
 - এর ফলে **বাংলা ভাষা** বিশ্ব মঞ্চে আনুষ্ঠানিক স্বীকৃতি পায়। পরবর্তীতে ২০১৪ সালে প্রধানমন্ত্রী শেখ হাসিনাও বাংলায় ভাষণ দেন।
 
-20. **বঙ্গবন্ধুর ঐতিহাসিক ৭ই মার্চের ভাষণ ইউনেস্কো কত তারিখে মেমোরি অব দ্য ওয়ার্ল্ড ইন্টারন্যাশনাল রেজিস্টারে অন্তর্ভুক্ত করে?** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 658 (ET: N/A)]*
+20. **বঙ্গবন্ধুর ঐতিহাসিক ৭ই মার্চের ভাষণ ইউনেস্কো কত তারিখে মেমোরি অব দ্য ওয়ার্ল্ড ইন্টারন্যাশনাল রেজিস্টারে অন্তর্ভুক্ত করে?** *[NSDA Assistant Programmer 04.03.2022 compact it 658 (ET: N/A)]*
 
 Answer: **৩০ অক্টোবর ২০১৭** তারিখে।
 
@@ -463,7 +463,7 @@ Answer: **হালদা নদী**; এটি **চট্টগ্রাম �
 - গুরুত্ব: এখান থেকে সংগৃহীত **নিষিক্ত ডিম (রেণু)** দেশের অভ্যন্তরীণ মাছ চাষের বিরাট অংশের চাহিদা মেটায়, এবং এই ডিম **জিনগতভাবে বিশুদ্ধ** বলে হ্যাচারির পোনার চেয়ে উন্নত।
 - ২০২০ সালে হালদাকে **‘বঙ্গবন্ধু মৎস্য হেরিটেজ’** ঘোষণা করা হয়।
 
-9. **বাংলাদেশের উপর দিয়ে কোন গুরুত্বপূর্ণ ভৌগোলিক রেখা অতিক্রম করেছে? বাংলাদেশের জলবায়ুতে এর গুরুত্ব কী?** *[সাধারণ জ্ঞান: বাংলাদেশ বিষয়াবলি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+9. **বাংলাদেশের উপর দিয়ে কোন গুরুত্বপূর্ণ ভৌগোলিক রেখা অতিক্রম করেছে? বাংলাদেশের জলবায়ুতে এর গুরুত্ব কী?** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer:
 
@@ -475,7 +475,7 @@ Answer:
   - এই অবস্থানের কারণেই দেশে **ষড়ঋতুর** স্পষ্ট পরিবর্তন ঘটে এবং বছরে গড়ে **২,৫০০ মিলিমিটারের** মতো বৃষ্টিপাত হয় — যা তিন ফসলি কৃষির ভিত্তি।
   - একইসঙ্গে এটি দেশকে **ঘূর্ণিঝড় ও বন্যাপ্রবণ** করে তুলেছে, কারণ উষ্ণ বঙ্গোপসাগর ঘূর্ণিঝড় সৃষ্টির উপযুক্ত।
 
-10. **ভূরাজনৈতিক দৃষ্টিকোণ থেকে সেন্ট মার্টিন দ্বীপের গুরুত্ব ব্যাখ্যা করুন।** *[সাধারণ জ্ঞান: বাংলাদেশ বিষয়াবলি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+10. **ভূরাজনৈতিক দৃষ্টিকোণ থেকে সেন্ট মার্টিন দ্বীপের গুরুত্ব ব্যাখ্যা করুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer: সেন্ট মার্টিন (নারিকেল জিঞ্জিরা) বাংলাদেশের **একমাত্র প্রবাল দ্বীপ**, আয়তন প্রায় **৮ বর্গ কিলোমিটার**, অবস্থান **কক্সবাজারের টেকনাফ থেকে প্রায় ৯ কিলোমিটার দক্ষিণে**, মিয়ানমার সীমান্তের কাছাকাছি।
 
@@ -650,7 +650,7 @@ Answer: **৮ আগস্ট ২০২৪** তারিখে।
 - সরকারের প্রধান কাজ ছিল **রাষ্ট্রীয় সংস্কার** (সংবিধান, নির্বাচন ব্যবস্থা, বিচার বিভাগ, পুলিশ ও প্রশাসন) এবং একটি **গ্রহণযোগ্য জাতীয় নির্বাচন** আয়োজন।
 - এই প্রক্রিয়ার অংশ হিসেবেই **১৭ অক্টোবর ২০২৫** তারিখে **‘জুলাই জাতীয় সনদ ২০২৫’** স্বাক্ষরিত হয়, এবং **২০২৬ সালের ফেব্রুয়ারিতে** জাতীয় নির্বাচনের মধ্য দিয়ে নির্বাচিত সরকারের কাছে ক্ষমতা হস্তান্তর হয়। *(তথ্য হালনাগাদ: ২০২৬।)*
 
-8. **বাংলাদেশের সংবিধানে বর্ণিত রাষ্ট্র পরিচালনার মূলনীতিগুলো কী কী? সংক্ষিপ্ত আলোচনা করুন।** *[সাধারণ জ্ঞান: বাংলাদেশ বিষয়াবলি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+8. **বাংলাদেশের সংবিধানে বর্ণিত রাষ্ট্র পরিচালনার মূলনীতিগুলো কী কী? সংক্ষিপ্ত আলোচনা করুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer: সংবিধানের **অনুচ্ছেদ ৮(১)** অনুসারে রাষ্ট্র পরিচালনার মূলনীতি **৪টি** —
 
@@ -683,7 +683,7 @@ Answer: **১৫৩টি অনুচ্ছেদ।**
 - সংবিধানের মূল বাংলা অনুলিপি **হাতে লিখেছিলেন শিল্পী আবদুর রউফ**, এবং অলংকরণ করেন **শিল্পী হাশেম খান**।
 - খসড়া প্রণয়ন কমিটির সভাপতি ছিলেন **ড. কামাল হোসেন**; কমিটিতে ছিলেন **৩৪ জন** সদস্য, যার মধ্যে একমাত্র নারী সদস্য ছিলেন **রাজিয়া বানু**।
 
-10. **রূপকল্প ২০৪১ বলতে কি বুঝ?** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 658 (ET: N/A)]*
+10. **রূপকল্প ২০৪১ বলতে কি বুঝ?** *[NSDA Assistant Programmer 04.03.2022 compact it 658 (ET: N/A)]*
 
 Answer: **রূপকল্প ২০৪১ (Vision 2041)** হলো বাংলাদেশকে **২০৪১ সালের মধ্যে একটি উন্নত, শিল্পোন্নত ও উচ্চ আয়ের দেশে** রূপান্তরের দীর্ঘমেয়াদি জাতীয় কৌশলগত পরিকল্পনা।
 
@@ -852,7 +852,7 @@ Answer: **ECNEC — Executive Committee of the National Economic Council** (জ�
   - Approves projects financed by **foreign aid**, and gives policy direction on public investment priorities.
 - **The hierarchy worth knowing:** **NEC** (National Economic Council, the full body) sets economic policy; **ECNEC** is its executive committee and approves projects; **IMED** monitors and evaluates implementation afterwards.
 
-10. **প্রতিষ্ঠানগুলোর পূর্ণরূপ লিখুন- BADC, BARI, BARC, BLRI, FRI, BRRI** *[সাধারণ জ্ঞান: বাংলাদেশ বিষয়াবলি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+10. **প্রতিষ্ঠানগুলোর পূর্ণরূপ লিখুন- BADC, BARI, BARC, BLRI, FRI, BRRI** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer:
 
@@ -867,7 +867,7 @@ Answer:
 
 - সঙ্গে মনে রাখার মতো আরও কয়েকটি: **BJRI** — পাট গবেষণা; **BSRI** — আখ ও চিনি গবেষণা; **BINA** — পারমাণবিক কৃষি গবেষণা (ময়মনসিংহ); **BTRI** — চা গবেষণা (শ্রীমঙ্গল); **DAE** — কৃষি সম্প্রসারণ অধিদপ্তর।
 
-11. **সুনীল অর্থনীতি অথবা সমুদ্র অর্থনীতি কী? এই সমুদ্র অর্থনীতির ভিত্তি কী?** *[সাধারণ জ্ঞান: বাংলাদেশ বিষয়াবলি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+11. **সুনীল অর্থনীতি অথবা সমুদ্র অর্থনীতি কী? এই সমুদ্র অর্থনীতির ভিত্তি কী?** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer:
 
@@ -1435,7 +1435,7 @@ Answer: **BIMSTEC — Bay of Bengal Initiative for Multi-Sectoral Technical and 
 - **Objectives:** economic growth, trade and investment, **multimodal connectivity**, energy, tourism, fisheries, agriculture, counter-terrorism, climate and disaster management, and technology cooperation.
 - **Why it matters:** with **SAARC effectively stalled**, BIMSTEC has become the more active regional platform. Note the difference: SAARC has eight members **including Pakistan**; BIMSTEC excludes Pakistan but includes **Myanmar and Thailand**.
 
-9. **জাতিসংঘের নিরাপত্তা পরিষদের দায়িত্ব বর্ণনা করুন।** *[সাধারণ জ্ঞান: আন্তর্জাতিক বিষয়াবলি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+9. **জাতিসংঘের নিরাপত্তা পরিষদের দায়িত্ব বর্ণনা করুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer: জাতিসংঘের **নিরাপত্তা পরিষদ (Security Council)** হলো সংস্থাটির **সবচেয়ে ক্ষমতাধর অঙ্গ**, কারণ এটিই একমাত্র অঙ্গ যার সিদ্ধান্ত সদস্য রাষ্ট্রগুলোর জন্য **আইনত বাধ্যতামূলক**।
 
@@ -1674,7 +1674,7 @@ Answer: Both aim at **sustainable development**, but they differ in **where** th
 - **Why it matters for Bangladesh:** after winning maritime boundary cases against **Myanmar (2012)** and **India (2014)**, Bangladesh gained about **118,813 sq km** of sea area. The blue economy is therefore a national priority — fisheries, port services, ship-breaking, offshore gas and coastal tourism.
 - The two are **not rivals**; they overlap. Offshore wind power, for example, belongs to both.
 
-6. **অর্থনৈতিক কূটনীতি (Economic Diplomacy) কী? বাংলাদেশের অর্থনৈতিক কূটনীতি (Economic Diplomacy) এর চ্যালেঞ্জসমূহ কী কী?** *[সাধারণ জ্ঞান: আন্তর্জাতিক বিষয়াবলি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+6. **অর্থনৈতিক কূটনীতি (Economic Diplomacy) কী? বাংলাদেশের অর্থনৈতিক কূটনীতি (Economic Diplomacy) এর চ্যালেঞ্জসমূহ কী কী?** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer:
 
@@ -1692,7 +1692,7 @@ Answer:
 
 *(তথ্য হালনাগাদ: ২০২৬।)*
 
-7. **জলবায়ু পরিবর্তন সমস্যা মোকাবেলায় G-7 এর ভূমিকা কী?** *[সাধারণ জ্ঞান: আন্তর্জাতিক বিষয়াবলি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+7. **জলবায়ু পরিবর্তন সমস্যা মোকাবেলায় G-7 এর ভূমিকা কী?** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer: **G-7** (যুক্তরাষ্ট্র, যুক্তরাজ্য, কানাডা, ফ্রান্স, জার্মানি, ইতালি ও জাপান — সঙ্গে ইউরোপীয় ইউনিয়ন) বিশ্বের ধনী শিল্পোন্নত দেশগুলোর জোট। এরা মোট বৈশ্বিক নির্গমনের বড় অংশের জন্য দায়ী, তাই জলবায়ু প্রশ্নে এদের ভূমিকা গুরুত্বপূর্ণ।
 
@@ -1703,7 +1703,7 @@ Answer: **G-7** (যুক্তরাষ্ট্র, যুক্তরাজ�
 - **PGII:** চীনের বেল্ট অ্যান্ড রোডের বিকল্প হিসেবে উন্নয়নশীল দেশে পরিচ্ছন্ন অবকাঠামোয় বিনিয়োগ উদ্যোগ।
 - **সমালোচনা:** প্রতিশ্রুতি ও বাস্তব অর্থছাড়ের মধ্যে বড় ফারাক, জীবাশ্ম জ্বালানিতে ভর্তুকি অব্যাহত থাকা, এবং অর্থ অনুদানের বদলে **ঋণ** আকারে আসা — এ তিন কারণে এলডিসি ও উন্নয়নশীল দেশগুলো G-7-এর ভূমিকাকে **‘যথেষ্ট নয়’** বলে মনে করে।
 
-8. **FTA এবং PTA এর পূর্ণরূপ লিখুন এবং এদের মধ্যে পার্থক্য কী?** *[সাধারণ জ্ঞান: আন্তর্জাতিক বিষয়াবলি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+8. **FTA এবং PTA এর পূর্ণরূপ লিখুন এবং এদের মধ্যে পার্থক্য কী?** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer:
 
@@ -1748,7 +1748,7 @@ Answer: The **Green Climate Fund (GCF)** is the world's largest dedicated climat
 - **How it works:** countries do not get cash directly. Projects are submitted through **Accredited Entities** (national banks, UN agencies, development banks) and each country has a **National Designated Authority (NDA)** that approves proposals. In Bangladesh the NDA is the **Economic Relations Division (ERD)**.
 - **Do not confuse it with** the **Global Environment Facility (GEF)**, the **Adaptation Fund**, or the new **Loss and Damage Fund** — all are separate climate finance channels.
 
-11. **Greenpeace বলতে কি বুঝ?** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 658 (ET: N/A)]*
+11. **Greenpeace বলতে কি বুঝ?** *[NSDA Assistant Programmer 04.03.2022 compact it 658 (ET: N/A)]*
 
 Answer: **গ্রিনপিস (Greenpeace)** হলো বিশ্বের অন্যতম পরিচিত **আন্তর্জাতিক পরিবেশবাদী বেসরকারি সংস্থা (NGO)**, যা **অহিংস প্রত্যক্ষ কর্মসূচির (non-violent direct action)** মাধ্যমে পরিবেশ ধ্বংসের বিরুদ্ধে প্রচার চালায়।
 
@@ -1831,7 +1831,7 @@ Answer:
   - এর পরের বড় দ্বীপগুলো: **নিউ গিনি**, **বোর্নিও**, **মাদাগাস্কার**, **বাফিন দ্বীপ**।
   - আর্কটিকের বরফ গলায় নতুন নৌপথ ও খনিজ সম্পদের সম্ভাবনা তৈরি হওয়ায় গ্রিনল্যান্ড সাম্প্রতিক বছরগুলোতে **ভূরাজনৈতিকভাবে** গুরুত্বপূর্ণ হয়ে উঠেছে।
 
-4. **বিশ্ব অর্থনীতিতে হরমুজ প্রণালির গুরুত্ব কী?** *[সাধারণ জ্ঞান: আন্তর্জাতিক বিষয়াবলি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+4. **বিশ্ব অর্থনীতিতে হরমুজ প্রণালির গুরুত্ব কী?** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer: **হরমুজ প্রণালি (Strait of Hormuz)** বিশ্বের **সবচেয়ে গুরুত্বপূর্ণ জ্বালানি চোকপয়েন্ট** — একে বলা হয় **‘বিশ্বের তেলের ধমনি’**।
 
@@ -2530,7 +2530,7 @@ Answer: The statement is true. The **transistor**, invented in **1947** at **Bel
 
    *A transistor is a tiny three-terminal device in which a small current (or voltage) at one terminal controls a much larger current between the other two — so it can act either as an **amplifier** or as a **switch**. That second use is the one that changed the world: a switch with no moving parts, no heat of a vacuum tube, and a size that keeps shrinking. Every logic gate, every memory cell and every processor is built from them — which is why a modern chip holds billions, and why computers went from room-sized to pocket-sized in one lifetime. (Diagram: GeeksforGeeks, "Transistor".)*
 
-13. **আলোক বর্ষ কী? আলোক বর্ষের দূরত্ব কিলোমিটারে প্রকাশ করুন।** *[সাধারণ জ্ঞান: বিজ্ঞান ও প্রযুক্তি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+13. **আলোক বর্ষ কী? আলোক বর্ষের দূরত্ব কিলোমিটারে প্রকাশ করুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer:
 
@@ -2556,7 +2556,7 @@ Answer:
 - **কিছু উদাহরণ:** সূর্য থেকে পৃথিবীতে আলো আসতে **৮ মিনিট ২০ সেকেন্ড** (≈ ১ জ্যোতির্বৈজ্ঞানিক একক); চাঁদ থেকে **১.৩ সেকেন্ড**; সবচেয়ে কাছের নক্ষত্র **প্রক্সিমা সেন্টোরি ৪.২৪ আলোকবর্ষ** দূরে; আমাদের আকাশগঙ্গা ছায়াপথের ব্যাস প্রায় **১,০০,০০০ আলোকবর্ষ**।
 - **অন্যান্য একক:** **জ্যোতির্বৈজ্ঞানিক একক (AU)** = সূর্য ও পৃথিবীর গড় দূরত্ব ≈ ১৫ কোটি কিমি; **পারসেক (Parsec)** ≈ ৩.২৬ আলোকবর্ষ।
 
-14. **“জেনেটিক ইঞ্জিনিয়ারিং” কী?** *[সাধারণ জ্ঞান: বিজ্ঞান ও প্রযুক্তি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+14. **“জেনেটিক ইঞ্জিনিয়ারিং” কী?** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer: **জেনেটিক ইঞ্জিনিয়ারিং** হলো এমন একটি জৈবপ্রযুক্তি, যেখানে কোনো জীবের **DNA বা জিন কৃত্রিমভাবে কেটে, বদলে, যোগ বা বাদ দিয়ে** তার বৈশিষ্ট্য ইচ্ছেমতো পরিবর্তন করা হয়। এটিকে **জিন কৌশল (Gene Technology)** বা **রিকম্বিন্যান্ট DNA প্রযুক্তি**ও বলা হয়।
 
@@ -2581,7 +2581,7 @@ Answer: **জেনেটিক ইঞ্জিনিয়ারিং** হল
 - **নৈতিক বিতর্ক:** মানবভ্রূণে জিন পরিবর্তন, ‘ডিজাইনার বেবি’, জীববৈচিত্র্যের ঝুঁকি ও GMO খাদ্যের দীর্ঘমেয়াদি নিরাপত্তা নিয়ে বিশ্বজুড়ে বিতর্ক চলছে।
 - **বাংলাদেশ:** **Bt বেগুন** চাষের অনুমোদন দেওয়া দক্ষিণ এশিয়ার প্রথম দেশ (২০১৩) এবং বাংলাদেশি বিজ্ঞানীরা **পাটের জিনোম** উন্মোচন করেছেন।
 
-15. **CFC কী? কী কাজে ব্যবহৃত হয়?** *[সাধারণ জ্ঞান: বিজ্ঞান ও প্রযুক্তি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+15. **CFC কী? কী কাজে ব্যবহৃত হয়?** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer:
 
@@ -2669,7 +2669,7 @@ Answer: **Jupiter** — it is the largest, the biggest in volume and the heavies
 - Jupiter acts as the Solar System's **"vacuum cleaner"**: its huge gravity pulls in or deflects many comets and asteroids that might otherwise hit the inner planets.
 - **Do not confuse:** **largest/heaviest planet = Jupiter**, but the **largest object in the Solar System is the Sun**; the **smallest planet is Mercury**; the **hottest is Venus**; and **Saturn** is the second largest, famous for its rings.
 
-19. **সুষম খাদ্যের উপাদান কয়টি?** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 658 (ET: N/A)]*
+19. **সুষম খাদ্যের উপাদান কয়টি?** *[NSDA Assistant Programmer 04.03.2022 compact it 658 (ET: N/A)]*
 
 Answer: সুষম খাদ্যের উপাদান **৬টি**।
 
@@ -2792,7 +2792,7 @@ Answer: **NPSB = National Payment Switch Bangladesh.**
 | **RTGS** | Real Time Gross Settlement | High-value, instant, one-by-one settlement |
 | **BACH** | Bangladesh Automated Clearing House | The umbrella covering BACPS and BEFTN |
 
-2. **(b) Write the full forms of OTP and VPN.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
+2. **(b) Write the full forms of OTP and VPN.** *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
 
 Answer:
 

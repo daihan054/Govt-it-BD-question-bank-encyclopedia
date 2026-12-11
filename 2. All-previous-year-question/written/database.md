@@ -61,7 +61,7 @@ a. Find student information. b. Find the courses and the number of students wher
 
 7. **Write SQL code to get duplicate names from employee table.** *[BCC Assistant Programmer 18.10.2025 compact it 1442 (ET: BCC)]*
 
-8. **Write an SQL query to get duplicate names from the employee table.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer Mark: 4\*10=40; Date: 18 Oct 2025 [bitbox it book 242]]*
+8. **Write an SQL query to get duplicate names from the employee table.** *[BCC Assistant Programmer/Technical Writer 18.10.2025 bitbox it book 242]*
 
 9. **Database Query related problem.** *[DPDC Assistant Engineer (CSE) 17.10.2025 compact it 1453 (ET: N/A)]*
 
@@ -71,7 +71,7 @@ a. Find student information. b. Find the courses and the number of students wher
 
 11. **Write an SQL query to find duplicate names in the employee table.** *[BBA Assistant Programmer 12.07.2025 compact it 1433 (ET: BUET)]*
 
-12. **SQL to find duplicate names from employee Table.** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3\*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 91]]*
+12. **SQL to find duplicate names from employee Table.** *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 91 (ET: IBA)]*
 
 13. **From an Employee table. Write SQL statement according to the following question:**
    **(a) Find out the employees who join the same date:** *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 compact it 1438 (ET: BUET)]*
@@ -106,7 +106,7 @@ JOBS (JOB_ID, JOB_TITLE, MIN_SALARY, MAX_SALARY)
 * **(ii) Shows all students sorted by age (highest first).**
 * **(iii) Shows how many students are in each department.**
 
-17. **(b) Consider the following database schema** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 74]]*
+17. **(b) Consider the following database schema** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 74 (ET: BPSC)]*
 employee (employee_name, street, city) works (employee_name, company_name, salary) company (employee_name, city) Write the SQL commands to perform the following operations: (i) Find the names of all employees who live in the city 'Dhaka'. (ii) Find the names of all employees whose salary in greater than BDT 1,00,000. (iii) Find the names of all employees who live in 'Dhaka' and whose salary in less than 1,00,000.
 
 18. **Consider the following database schema-** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1350 (ET: N/A)]*
@@ -187,7 +187,7 @@ Write down an SQL query to display the total number of patients under each disea
 
 *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 335 (ET: BIBM)]*
 
-28. **There are Given 4 tables, Customer, Products, Order, Order Details of Ecommerce company. From the relation find out the following queries.** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5\*8=40 [bitbox it book 387]]*
+28. **There are Given 4 tables, Customer, Products, Order, Order Details of Ecommerce company. From the relation find out the following queries.** *[BR-Powergen Assistant Engineer 29.03.2024 bitbox it book 387 (ET: BUET)]*
 __Customer Table:__
 
 __Column Name__
@@ -278,10 +278,10 @@ i) Find first name of all customer whose order type is as ‘B’ on March 15, 2
    * **(i) Write the employee name who got same salary named Rahim but not same job of Rahim.**
    * **(ii) Write the employee's name who's average salary is more than company's average salary** *[BGDCL Assistant Manager (CSE) 15.03.2024 compact it 380 (ET: BUET)]*
 
-30. **Answer the following Questions** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 376]]*
+30. **Answer the following Questions** *[NSDA Programmer 10.03.2024 bitbox it book 376 (ET: NSDA)]*
 a) Write a SQL Query to find the duplicate phone number of employee table. b) Write a SQL query to find the Second largest salary from Employee table.
 
-31. **Consider the following schema:** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 371-372]]*
+31. **Consider the following schema:** *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 bitbox it book 371-372 (ET: BUET)]*
 Product(pid, name, price, category, maker_cid) Purchase(buyer-ssn, seller-ssn, store, pid) Company(cid, name, stock_price, country) Person(ssn, name, phone_number, city) In purchase: buyer-ssn, seller-ssn are foreign keys in person, pid is foreign key in Product; In Product maker-cid is a foreign key in Company. Write the following queries in SQL: (a) Find names of people who bought American Products. (b) Find total numbers and sum of products that are sold in the city where they are manufactured.
 
 32. **Database query:**
@@ -412,7 +412,7 @@ Product(pid, name, price, category, maker_cid) Purchase(buyer-ssn, seller-ssn, s
 
 84. **Which modifier should be used to remove duplicate rows in SQL query?** *[DESCO Assistant Engineer (CSE) 2016 compact it 1266 (ET: N/A)]*
 
-85. **Given a table Sales (sales_id, salesman, region, sales_amount, sales_date), Write an SQL query to: Display sales_id, region, and MAX(sales_amount), Where the average sales_amount > 50000 and each region has at least 5 sales.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 226]]*
+85. **Given a table Sales (sales_id, salesman, region, sales_amount, sales_date), Write an SQL query to: Display sales_id, region, and MAX(sales_amount), Where the average sales_amount > 50000 and each region has at least 5 sales.** *[Senior Officer (IT) 17.10.2015 bitbox it book 226]*
 
 ### SQL Output Analysis & Query Tracing (8)
 
@@ -504,7 +504,7 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 2. **Write SQL Query For create, insert of a table Emp (id, name, designation, Dept_name, Salary). Write SQL Query that show department wise salary of Employee.** *[BKSP Assistant Programmer 13.07.2024 compact it 1459 (ET: N/A)]*
 
-3. **What do you understand by database view? Write a simple example to create, update and drop a view.** *[Financial Reporting Council Bangladesh Assistant Programmer; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [compact it 401]]*
+3. **What do you understand by database view? Write a simple example to create, update and drop a view.** *[Financial Reporting Council Bangladesh Assistant Programmer 10.05.2024 compact it 401 (ET: FRCB)]*
 
 4. **Consider the employee tables: Create a SQL view that shows the details of Employee information who have the salary equivalent to the maximum, minimum and average salary of employee.** *[Milk Vita Assistant Manager (CSE/MIS) 2023 compact it 473 (ET: N/A)]*
 
@@ -615,7 +615,7 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 4. **Difference between MSAccess and MS FoxPro in SQL.** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 317 (ET: N/A)]*
 
-5. **(খ) DBMS কী? দুটি সুবিধা লিখুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+5. **(খ) DBMS কী? দুটি সুবিধা লিখুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 6. **What is data about data?** *[BCC Assistant Programmer 11.11.2023 compact it 547 (ET: N/A)]*
 
@@ -733,11 +733,11 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ### Normalization Concepts (1NF/2NF/3NF/BCNF, Functional Dependency) (22)
 
-1. **What is Normalization? How do 1NF and 2NF work in a database? Give examples.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
+1. **What is Normalization? How do 1NF and 2NF work in a database? Give examples.** *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
 
 2. **What is Logical design database is called?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
-3. **(c) Why normalization is required in Database? Write shortly about 3NF.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 75]]*
+3. **(c) Why normalization is required in Database? Write shortly about 3NF.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 75 (ET: BPSC)]*
 
 4. **Why normalization is required in Database? Write shortly about 3NF?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1350 (ET: N/A)]*
 
@@ -794,7 +794,7 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ### Off-topic / Misplaced (duplicate ER-diagram question) (1)
 
-1. **(a) Draw an E-R diagram of a Library Management System. Where** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 74]]*
+1. **(a) Draw an E-R diagram of a Library Management System. Where** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 74 (ET: BPSC)]*
 (i) A library has multiple books. (ii) Each book can have multiple copies.
 
 ## SQL Commands (DDL, DML, DCL, TCL) (19)
@@ -809,7 +809,7 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 5. **(খ) SQL এ DDL এবং DML এর মধ্যে পার্থক্য লিখুন।** *[17th NTRCA Lecturer (ICT) (ICT): 2023 compact it 627 (ET: N/A)], [17th NTRCA Lecturer (ICT) (CSE): 2023 compact it 611 (ET: N/A)]*
 
-6. **SQL query to insert data into table. (A table was given with 3 row)** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 657 (ET: N/A)]*
+6. **SQL query to insert data into table. (A table was given with 3 row)** *[NSDA Assistant Programmer 04.03.2022 compact it 657 (ET: N/A)]*
 
 7. **How can you Revoke permissions from a database table? Give SQL command for it.** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 666 (ET: N/A)]*
 
@@ -877,7 +877,7 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 16. **Describe the ACID properties of database.** *[Bangladesh Development Bank Senior Officer (IT) 2017 compact it 1219 (ET: N/A)]*
 
-17. **Explain ACID properties in the context of database transactions.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 221-222]]*
+17. **Explain ACID properties in the context of database transactions.** *[Senior Officer (IT) 17.10.2015 bitbox it book 221-222]*
 
 ## Relational Data Model & ER Relationships (14)
 
@@ -1072,4 +1072,4 @@ SELECT *FROM students ORDER BY ID, NAME DESC
 
 ## Keys, Constraints & Database Objects (1)
 
-1. **(d) What are the purpose of Primary Key and Foreign Key in context with ‘Relational Database’? Write in short with examples. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 334-335]]*
+1. **(d) What are the purpose of Primary Key and Foreign Key in context with ‘Relational Database’? Write in short with examples. [5 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 334-335 (ET: BPSC)]*

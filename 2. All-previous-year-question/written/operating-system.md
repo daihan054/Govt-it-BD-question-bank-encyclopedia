@@ -223,9 +223,9 @@ All process arrived at time 0. Lower number has higher priority.
 
 13. **(a) FCFS and SJF Scheduling. (b) Find AWT and ATAT.** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 316 (ET: N/A)]*
 
-14. **Write various types of CPU scheduling. Describes a CPU scheduling method which has best performance.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 320]]*
+14. **Write various types of CPU scheduling. Describes a CPU scheduling method which has best performance.** *[ICB Asset Management Company Ltd. Assistant Programmer 01.01.2024 bitbox it book 320 (ET: FBS, DU)]*
 
-15. **(গ) নিচের সারণীটি দেখুন:** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+15. **(গ) নিচের সারণীটি দেখুন:** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 | Process | Burst Time (milli second) | Priority |
 |---|---|---|
@@ -398,7 +398,7 @@ The content of the matrix. Need is defined to be Max – Allocation.
    **(i) How many pages are in logical address space?**
    **(ii) How many bits are used for the page number and offset?** *[Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025 compact it 1437 (ET: BUET)]*
 
-4. **(a) Consider a computer system with the following specifications: 2+2=4** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 72]]*
+4. **(a) Consider a computer system with the following specifications: 2+2=4** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 72 (ET: BPSC)]*
 Physical memory (RAM): 4 GB, Page size: 4 KB, Virtual address space: 32 bits, Page table entry size: 8 bytes, Answer the following: (i) How many pages are there in the virtual address space? Explain your answer. (ii) What is the size of the page table? Explain your answer.
 
 5. **(a) Consider a computer system with the following specifications:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1351 (ET: N/A)]*
@@ -434,7 +434,7 @@ Physical memory (RAM): 4 GB, Page size: 4 KB, Virtual address space: 32 bits, Pa
 
 17. **Why page are sizes always powers of 2?** *[BCC-4TDC Assistant Programmer 2019 compact it 1161 (ET: BCC)]*
 
-18. **What is Thrashing? How does it impact CPU performance and system efficiency?** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 228]]*
+18. **What is Thrashing? How does it impact CPU performance and system efficiency?** *[Senior Officer (IT) 17.10.2015 bitbox it book 228]*
 
 ## Virtual Memory & Page Replacement (Thrashing) (16)
 
@@ -562,23 +562,23 @@ int main(int argc, char *argv[]){
 
 ### Process States & Multithreading (3)
 
-1. **(b) What is process? Describe different states of a process.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 72-73]]*
+1. **(b) What is process? Describe different states of a process.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 72-73 (ET: BPSC)]*
 
-2. **What are the five states of a process in an operating system?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 439]]*
+2. **What are the five states of a process in an operating system?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 439 (ET: JOCL)]*
 
-3. **Why is multithreading used in programming? Explain the advantages of using multithreads in software development.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 354]]*
+3. **Why is multithreading used in programming? Explain the advantages of using multithreads in software development.** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 354 (ET: ANZA)]*
 
 ### Hardware & Microprocessor Comparisons (3)
 
-1. **Write advantages of Microcontroller over Microprocessor. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 313]]*
+1. **Write advantages of Microcontroller over Microprocessor. (05)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 313]*
 
-2. **Differentiate between 32-bit and 64-bit microprocessors. Difference between core i3, i5, i7. Please write down the configuration of the latest laptop.** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 513-514]]*
+2. **Differentiate between 32-bit and 64-bit microprocessors. Difference between core i3, i5, i7. Please write down the configuration of the latest laptop.** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 513-514 (ET: ANZA)]*
 
-3. **Computer A has a 2 GHz processor and takes 250 picoseconds to execute a single instruction, while Computer B has a 2.5 GHz processor and takes 500 picoseconds per instruction. Which computer is faster?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 437]]*
+3. **Computer A has a 2 GHz processor and takes 250 picoseconds to execute a single instruction, while Computer B has a 2.5 GHz processor and takes 500 picoseconds per instruction. Which computer is faster?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 437 (ET: JOCL)]*
 
 ### Software Engineering Challenges (1)
 
-1. **What are the major challenges faced by software engineers during software development? Explain with examples how these challenges affect the development process and how they can be mitigated.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 356]]*
+1. **What are the major challenges faced by software engineers during software development? Explain with examples how these challenges affect the development process and how they can be mitigated.** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 356 (ET: ANZA)]*
 
 ## CPU Scheduling (6)
 
@@ -662,10 +662,10 @@ Using the First-Come, First-Served (FCFS) CPU scheduling algorithm calculate the
 
 ## Deadlock & Concurrency Control (2)
 
-1. **Describe three basic techniques that exist to control deadlocks in databases. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 312-313]]*
+1. **Describe three basic techniques that exist to control deadlocks in databases. (05)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 312-313]*
 
-2. **What are the four necessary conditions for a deadlock to occur?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 439]]*
+2. **What are the four necessary conditions for a deadlock to occur?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 439 (ET: JOCL)]*
 
 ## Linux, Shell & System Commands (1)
 
-1. **Answer the following Linux Command.** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5\*8=40 [bitbox it book 386]]*
+1. **Answer the following Linux Command.** *[BR-Powergen Assistant Engineer 29.03.2024 bitbox it book 386 (ET: BUET)]*

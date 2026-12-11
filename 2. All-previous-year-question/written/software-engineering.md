@@ -45,15 +45,15 @@
 
 9. **(খ) Spiral Model চিত্রসহ ব্যাখ্যা করুন।** *[18th NTRCA - College Lecturer (ICT) 13.07.2024 compact it 408 (ET: N/A)]*
 
-10. **Which software development model is more suitable when a company has only a few months to complete a project: Agile or Waterfall? Justify your answer.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 437]]*
+10. **Which software development model is more suitable when a company has only a few months to complete a project: Agile or Waterfall? Justify your answer.** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 437 (ET: JOCL)]*
 
 11. **You are asked to lead a team of software engineers to develop an application software system for your company and deploy it as fast as possible. You need to gather user requirements, design, develop, test and then deploy the system. Between Waterfall Approach and Incremental Approach, which software development approach will you take for your software project? Explain your answer.** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 338 (ET: BIBM)]*
 
 12. **Write down the step of SDLC?** *[EGCB Sub-Divisional Engineer (ICT) 28.01.2023 compact it 563 (ET: BUET)], [BRiCM Assistant Maintenance Engineer 24.02.2024 compact it 404 (ET: N/A)]*
 
-13. **(d) Compare Agile model and Waterfall model of software development. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 337]]*
+13. **(d) Compare Agile model and Waterfall model of software development. [5 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 337 (ET: BPSC)]*
 
-14. **What is SDLC? Write down the Phases of SDLC?** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 317-318]]*
+14. **What is SDLC? Write down the Phases of SDLC?** *[ICB Asset Management Company Ltd. Assistant Programmer 01.01.2024 bitbox it book 317-318 (ET: FBS, DU)]*
 
 15. **Which SDLC do you prefer between Agile and waterfall model explain with example.** *[Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 522 (ET: MIST)]*
 
@@ -123,7 +123,7 @@
 
 48. **Define software engineering according to IEEE. What is SDLC? Describe any two SDLC.** *[ICT Ministry Assistant Programmer 2017 compact it 1242 (ET: N/A)]*
 
-**What methodology would you use for software engineering?** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 41]]*
+**What methodology would you use for software engineering?** *[BRiCM Assistant Maintenance Engineer 24.02.2025 bitbox it book 41 (ET: BRiCM)]*
 
 ## Software Testing & Evaluation (42)
 
@@ -163,7 +163,7 @@
 | (vi) Security Testing | (f) identifying and addressing security vulnerabilities in a software application. |
 | (vii) Usability Testing | (g) a method of testing the functionality of a website, app, or other digital product by observing real users as they attempt to complete tasks on it. |
 
-10. **(a) What is penetration testing for a network service? [2 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 332]]*
+10. **(a) What is penetration testing for a network service? [2 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 332 (ET: BPSC)]*
 
 11. **6.5 Explain the difference between Unit Testing and Integration Testing.** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
 
@@ -426,4 +426,4 @@
 
 ## Software Design, Architecture & Patterns (1)
 
-1. **(b) What is design pattern? List the basic design patterns with example codes. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 336]]*
+1. **(b) What is design pattern? List the basic design patterns with example codes. [5 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 336 (ET: BPSC)]*

@@ -31,7 +31,7 @@
 
 ### Cybersecurity & Information Security (6)
 
-1. **Explain Different types of Cyber-attack.** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 84-85]]*
+1. **Explain Different types of Cyber-attack.** *[DPDC Junior Assistant Manager 27.06.2025 bitbox it book 84-85 (ET: BUET)]*
 
    Answer: A `cyber attack` is a deliberate attempt to break into, damage or take control of a computer, a network or the data inside it. The attacker uses different techniques to compromise computer systems, networks, applications and digital assets.
 
@@ -81,7 +81,7 @@
    - Many attacks are combined. A phishing email delivers the malware, and that malware turns the machine into part of a botnet used for a DDoS attack.
    - The fastest protections are the simple ones: do not click unknown links, keep software updated so zero-day fixes reach you, and turn on multi-factor authentication so a stolen password alone is not enough.
 
-2. **(b) An organization is planning to deploy a wireless network. Explain the security considerations for setting up a secure Wi-Fi network including the authentication methods, encryption protocols and best practices to prevent unauthorized access. [4 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 331-332]]*
+2. **(b) An organization is planning to deploy a wireless network. Explain the security considerations for setting up a secure Wi-Fi network including the authentication methods, encryption protocols and best practices to prevent unauthorized access. [4 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 331-332 (ET: BPSC)]*
 
     Answer: A wireless network sends data through the air, so anyone standing nearby can pick up the signal. A cable network does not have that problem. This is why Wi-Fi needs extra care in three areas: **who is allowed in, how the data is hidden, and how the network is set up.**
 
@@ -114,7 +114,7 @@
     Points to note
     - Hiding the network name (SSID) is often listed as a best practice, but it gives almost no real protection — the name still appears in the traffic of any connected device. Treat it as tidiness, not security.
 
-3. **(b) What are the main security vulnerabilities commonly found in web applications? How would you address them? [3 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 332]]*
+3. **(b) What are the main security vulnerabilities commonly found in web applications? How would you address them? [3 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 332 (ET: BPSC)]*
 
     Answer: Web applications are open to everyone on the internet, so they are attacked constantly. The standard list of the most serious weaknesses is the `OWASP Top 10`. The current list, with how to fix each one, is below.
 
@@ -167,7 +167,7 @@
     Points to note
     - One idea runs through all ten: **never trust anything that came from the client, and always re-check on the server.** Validation done only in JavaScript protects nobody, because an attacker can simply skip the browser.
 
-4. **(a) Explain the concept of social engineering. What are the common social engineering techniques? How can you define them? [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 333]]*
+4. **(a) Explain the concept of social engineering. What are the common social engineering techniques? How can you define them? [5 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 333 (ET: BPSC)]*
 
     Answer: `Social engineering` is a cyber attack that tricks **people** into giving away sensitive information or doing something that breaks security. It attacks human behaviour instead of a technical weakness. Rather than breaking the encryption, the attacker simply persuades someone to hand over the password.
 
@@ -213,7 +213,7 @@
     Points to note
     - Social engineering attacks the `human layer`, which is why it is called the weakest link in security. Technical controls reduce the damage, but only training and good process reduce the chance of the trick working at all.
 
-5. **Write various types of information security against cyber threats.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 321]]*
+5. **Write various types of information security against cyber threats.** *[ICB Asset Management Company Ltd. Assistant Programmer 01.01.2024 bitbox it book 321 (ET: FBS, DU)]*
 
     Answer: `Information security` is the practice of protecting information by reducing information risks. It covers the systems that process, store and send information, and guards against unauthorised access, use, disclosure, disruption, modification or destruction. The information can be digital or physical — personal, financial or confidential data. Good security always needs three things together: **people, processes and technology**.
 
@@ -250,7 +250,7 @@
     Points to note
     - Security is only as strong as its weakest layer. The best firewall is useless if one employee gives a password away on the phone — which is why staff training counts as a real security control, not an extra.
 
-6. **What is the CIA Triad? Explain its three components with examples.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 222]]*
+6. **What is the CIA Triad? Explain its three components with examples.** *[Senior Officer (IT) 17.10.2015 bitbox it book 222]*
 
    Answer: The `CIA Triad` is the basic framework of information security. It guides the rules that keep data **private**, **accurate**, and **reachable by the people who need it**. The three letters stand for Confidentiality, Integrity and Availability.
 
@@ -298,7 +298,7 @@
 
 ### Machine Learning Concepts (4)
 
-1. **What is the difference between Supervised and Unsupervised learning?** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 82]]*
+1. **What is the difference between Supervised and Unsupervised learning?** *[DPDC Junior Assistant Manager 27.06.2025 bitbox it book 82 (ET: BUET)]*
 
    Answer: The difference comes down to one question: **does the training data come with the correct answers attached?** In supervised learning it does; in unsupervised learning it does not.
 
@@ -335,7 +335,7 @@
    - A common exam trap: classification and clustering both put items into groups. The difference is that classification uses groups **fixed in advance by the labels**, while clustering **discovers** the groups from the data itself.
    - Labelling is the real-world bottleneck, which is why `semi-supervised learning` exists — a small labelled set plus a large unlabelled one.
 
-2. **(a) Describe the following terms: 3** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 69]]*
+2. **(a) Describe the following terms: 3** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 69 (ET: BPSC)]*
 (i) Supervised learning (ii) Unsupervised learning (iii) Reinforcement learning
 
    Answer: These are the three main types of machine learning. They differ in one thing above all — **what kind of data the model is given to learn from.**
@@ -381,7 +381,7 @@
    Points to note
    - Two more types are worth naming if the examiner asks for more. `Semi-supervised learning` trains on a small labelled set plus a large unlabelled one, which helps when labelling is costly. `Self-supervised learning` makes its own labels from raw data by predicting one part of the data from another — this is how BERT and GPT are trained.
 
-3. **(c) What is activation function in Deep Neural Network? What is the usability of this?** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 70]]*
+3. **(c) What is activation function in Deep Neural Network? What is the usability of this?** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 70 (ET: BPSC)]*
 
    Answer: An `activation function` is applied to a neuron's weighted sum of inputs to produce its output. Its job is to put `non-linearity` into the network, which is what lets the network learn complex patterns.
 
@@ -432,7 +432,7 @@
       deep networks      -> prefer the ReLU family over sigmoid and tanh
    ```
 
-4. **AI related Question [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 229]]*
+4. **AI related Question [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[Senior Officer (IT) 17.10.2015 bitbox it book 229]*
 
    Answer: *The full question was not recoverable from the question paper — only that it was an AI-related question in this section. A complete answer to the question most commonly asked in this form is given below: the relationship between Artificial Intelligence, Machine Learning and Deep Learning.*
 
@@ -481,7 +481,7 @@
 
 ### Mathematics & Aptitude (3)
 
-1. **A box contains 10 red and 10 black marbles. If you close your eyes and pick 3 marbles, what is the probability that all 3 marbles will be black?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 441]]*
+1. **A box contains 10 red and 10 black marbles. If you close your eyes and pick 3 marbles, what is the probability that all 3 marbles will be black?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 441 (ET: JOCL)]*
 
     Answer: We are drawing 3 marbles together from a box of 20. The order they come out in does not matter, so this is a `combination` problem.
 
@@ -545,7 +545,7 @@
     - By symmetry, P(all 3 red) is also 2/19, since there are equally many red marbles.
     - Use a **combination** when order does not matter, a **permutation** when it does. Each group of r items can be arranged in `r!` ways, which is why `nCr = nPr / r!`.
 
-2. **Three friends A, B, and C invest money in a business in the ratio 3:4:5. After 1 year, the profit is Tk36,000. How much profit gain by B?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 356]]*
+2. **Three friends A, B, and C invest money in a business in the ratio 3:4:5. After 1 year, the profit is Tk36,000. How much profit gain by B?** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 356 (ET: ANZA)]*
 
     Answer: This is a `simple partnership` — all three partners invested for the same length of time (one year). In a partnership, profit is directly proportional to both the capital and the time it stays invested:
 
@@ -605,7 +605,7 @@
     - Always read the question for the time period before dividing. "After 1 year" applied to everyone is your signal that it is a simple partnership.
     - Verify by adding the individual shares back to the total — it catches an arithmetic slip immediately.
 
-3. **Determine which pair of graphs are isomorphic. Justify your answer with reasoning or proof. [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 229]]*
+3. **Determine which pair of graphs are isomorphic. Justify your answer with reasoning or proof. [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[Senior Officer (IT) 17.10.2015 bitbox it book 229]*
 
    Answer: Two graphs are `isomorphic` when there is a **one-to-one correspondence (bijection) between their vertex sets** that preserves adjacency. In plain words: if you can rename the vertices of one graph and get exactly the other graph, the two are isomorphic. The picture may look completely different — vertices in other places, edges drawn curved instead of straight — but the pattern of connections is the same.
 
@@ -678,7 +678,7 @@
 
 ### Writing & Composition (3)
 
-1. **Letter your younger brother about the importance of vocational training.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 357]]*
+1. **Letter your younger brother about the importance of vocational training.** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 357 (ET: ANZA)]*
 
     Answer:
     Dhaka, Bangladesh
@@ -705,7 +705,7 @@
     With love and best wishes,
     Your elder brother
 
-2. **Children's addiction to smart mobile phones has become a concern in recent years. So write a letter to the editor of an English daily expressing your views on the responsible use of smart phones. (5 \times 1 = 5)** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 329]]*
+2. **Children's addiction to smart mobile phones has become a concern in recent years. So write a letter to the editor of an English daily expressing your views on the responsible use of smart phones. (5 \times 1 = 5)** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 329 (ET: BPSC)]*
 
     Answer:
     To
@@ -730,7 +730,7 @@
     A Concerned Citizen
     Dhaka.
 
-3. **Focus Witting: কৃত্রিম বুদ্ধিমত্তা (AI) দক্ষতা ও নৈতিকতা (বাংলা)** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 229]]*
+3. **Focus Witting: কৃত্রিম বুদ্ধিমত্তা (AI) দক্ষতা ও নৈতিকতা (বাংলা)** *[Senior Officer (IT) 17.10.2015 bitbox it book 229]*
 
    Answer:
    **কৃত্রিম বুদ্ধিমত্তা (AI): দক্ষতা ও নৈতিকতা**
@@ -778,7 +778,7 @@
 
 ### Software Engineering & Programming Concepts (2)
 
-1. **(c) What are the main components of flowchart? [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 334]]*
+1. **(c) What are the main components of flowchart? [5 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 334 (ET: BPSC)]*
 
     Answer: A `flowchart` is a visual representation of an algorithm or process. It uses shapes and arrows to show the sequence of steps. Because the shapes are standard, anyone can read the logic without knowing the programming language. Flowcharts are used in software development, business process modelling and engineering.
 
@@ -832,7 +832,7 @@
     - A common exam mistake is putting a condition inside a rectangle. A condition always goes in a `diamond`, because only the diamond has more than one way out.
     - Flowcharts work well for small algorithms. For a large program they become too big to read, which is why `pseudocode` and `UML` diagrams are preferred at that scale.
 
-2. **A banking application requires a 4-digit PIN fo. login. If a wrong PIN is entered, an error message should be displayed. Design a test case for this scenario and explain with examples. [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 229]]*
+2. **A banking application requires a 4-digit PIN fo. login. If a wrong PIN is entered, an error message should be displayed. Design a test case for this scenario and explain with examples. [সম্পূর্ণ প্রশ্ন সংগ্রহ করা সম্ভব হয়নি]** *[Senior Officer (IT) 17.10.2015 bitbox it book 229]*
 
    Answer: A `test case` is a documented set of steps, inputs and expected outcomes used to check that software behaves as required. Good test cases catch defects early, when they are still cheap to fix, and they stay useful afterwards as documentation for future testing and maintenance.
 
@@ -884,7 +884,7 @@
 
 ### Algorithms & Problem Solving (2)
 
-1. **You have 1Gb data, but your computer can handle 64 kb data at a time. No how can you sort them. Explain your answer and write the pseudocode of the sorting code.** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 376]]*
+1. **You have 1Gb data, but your computer can handle 64 kb data at a time. No how can you sort them. Explain your answer and write the pseudocode of the sorting code.** *[NSDA Programmer 10.03.2024 bitbox it book 376 (ET: NSDA)]*
 
     Answer: The data (1 GB) is far bigger than the memory available (64 KB), so no ordinary sorting algorithm will work — we cannot even load the array. The standard solution is `External Merge Sort`, used whenever data does not fit into the main memory of the computer and must stay on slower external storage such as a hard disk.
 
@@ -976,7 +976,7 @@
     - Always read and write in large blocks through buffers. Reading one record at a time would make it unusably slow.
     - This is exactly how a database sorts a table bigger than memory, for example to run `ORDER BY` on a huge table.
 
-2. **The cost of a stock on each day is given in an array, find the max profit that you can make by buying and selling in those days For example, if the given array is \{100, 180, 260, 310, 40, 535, 695\}, the maximum profit can be earned by buying on day 0, and selling on day 3. Again buy on day 4 and sell on day 6. If the given array of prices is sorted in decreasing order, then profit cannot be earned at all.** *[ICB - Standard Aptitude Test (SAT) Post: Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Time: 1.00 Hours [bitbox it book 323]]*
+2. **The cost of a stock on each day is given in an array, find the max profit that you can make by buying and selling in those days For example, if the given array is \{100, 180, 260, 310, 40, 535, 695\}, the maximum profit can be earned by buying on day 0, and selling on day 3. Again buy on day 4 and sell on day 6. If the given array of prices is sorted in decreasing order, then profit cannot be earned at all.** *[ICB Standard Aptitude Test (SAT) Assistant Programmer 01.01.2024 bitbox it book 323 (ET: FBS, DU)]*
 
     Answer: The important words in the question are **"buying and selling in those days"** — any number of transactions is allowed, as long as you sell what you bought before buying again. You cannot hold two stocks at the same time. So we do not need to find one big rise; we can collect **every** rise.
 
@@ -1048,7 +1048,7 @@
 
 ### Database Concepts (1)
 
-1. **What is trigger, explain with example. Why trigger needed?** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 322]]*
+1. **What is trigger, explain with example. Why trigger needed?** *[ICB Asset Management Company Ltd. Assistant Programmer 01.01.2024 bitbox it book 322 (ET: FBS, DU)]*
 
     Answer: A `trigger` is a stored procedure that runs **automatically** when an `INSERT`, `UPDATE` or `DELETE` happens on a table. Nobody calls it — the database fires it by itself. It is used to automate actions and to help keep data consistent. That is the difference from an ordinary stored procedure, which must be called.
 
@@ -1128,7 +1128,7 @@
 
 ### General Knowledge & Trivia (1)
 
-1. **ক) Deep Blue কী?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 331]]*
+1. **ক) Deep Blue কী?** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 331 (ET: BPSC)]*
 খ) Android কী? __(Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written) [bitbox it book 331]__
 
 গ) Vitamin D এর ঘাটতি মানবদেহে কী ধরনের প্রভাব ফেলে? __(Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written) [bitbox it book 331]__
@@ -1158,7 +1158,7 @@
 
 ### Digital Communication & Modulation (1)
 
-1. **Draw bit error rate curve and comparison between BER and SNR and QPSK with explained.** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 373-374]]*
+1. **Draw bit error rate curve and comparison between BER and SNR and QPSK with explained.** *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 bitbox it book 373-374 (ET: BUET)]*
 
     Answer: `Bit Error Rate (BER)` is the simplest way to measure how good a digital link is. It is the fraction of bits that arrive wrong:
     ```

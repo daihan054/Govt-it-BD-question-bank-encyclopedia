@@ -86,7 +86,7 @@
 
    ★ Green finance today, a sustainable Bangladesh tomorrow.
 
-4. **Write an essay on “Digital Citizenship on Social Media” using the following hints:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [ENGLISH, Subject Code: 102, Marks: 40 - Passport Office Assistant Programmer 2024 (ET: N/A)]*
+4. **Write an essay on “Digital Citizenship on Social Media” using the following hints:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [Passport Office Assistant Programmer 2024 (ET: N/A)]*
 *[Introduction- Concept of Digital citizenship- Benefits of social media- Challenges and risks- Online ethics and responsible behavior- Combating fake news and misinformation- Role of digital literacy and awareness- Conclusion]*
 
    Answer: Digital Citizenship on Social Media
@@ -121,7 +121,7 @@
    Conclusion  
    Good digital citizens make social media safe and useful for everyone. Responsible behaviour online builds a peaceful and informed society.
 
-5. **(e) Write a short paragraph arguing for or against the statement "AI will eventually replace human workers in most professions."** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
+5. **(e) Write a short paragraph arguing for or against the statement "AI will eventually replace human workers in most professions."** *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
 
    Answer: **AI will not replace human workers entirely — but it will replace many tasks, and that is a serious enough change to prepare for.**
 
@@ -1662,7 +1662,7 @@ visible immediately.
    - **i)** `extremely careful`
    - **j)** `Despite the heavy rain, they continued the match.` *(Or "Despite raining heavily, they continued the match.")*
 
-2. **Answer the following questions.** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [ENGLISH, Subject Code: 102, Marks: 40 - Passport Office Assistant Programmer 2024 (ET: N/A)]*
+2. **Answer the following questions.** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [Passport Office Assistant Programmer 2024 (ET: N/A)]*
 (a) Rangu Mia saw Alta Begum and Bedena Begum (discuss) _____ a funny thing. [Use the right form of verb in bracket]
 (b) It was long gap since they (meet) _____ each other. [Use the right form of verb in bracket]
 (c) He uttered something in his speech and it was disappointing. (Make it complex)
@@ -1720,7 +1720,7 @@ positive    : Why do you not like train journey as much as bus journey?
 - Other common **intransitive verbs with no passive:** sleep, die, arrive, happen, come, go, rise, laugh.
 - In a transformation question, **change only what the instruction asks for.** Keep the tense, the meaning and the rest of the wording intact.
 
-3. **(d) Correct the sentence:** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
+3. **(d) Correct the sentence:** *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
 i. "He doesn't know anything about computers."
 ii. The data were collected and it were analyzed carefully.
 
@@ -2247,7 +2247,7 @@ with an earlier past action ->  past perfect
 - **Points to note:** three of these five errors are **tense-and-time-word mismatches**. Always check that the adverb of time (*yesterday, recently, soon, last Sunday, since, already*) agrees with the tense.
 - The others are a **wrong preposition** and a **misplaced adjective** — the two other error types these papers test most.
 
-14. **English Transformation of Sentence (Voice change, Simple to complex, Superlative to comparative etc)** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 658 (ET: N/A)]*
+14. **English Transformation of Sentence (Voice change, Simple to complex, Superlative to comparative etc)** *[NSDA Assistant Programmer 04.03.2022 compact it 658 (ET: N/A)]*
 
    Answer: One worked example of each transformation.
 
@@ -2304,7 +2304,7 @@ Positive    : No other city in Bangladesh is as big as Dhaka.
 - **Points to note:** the commonest error in degree transformation is forgetting **"other"**. *Iron is more useful than any metal* would wrongly include iron itself in the comparison.
 - In every transformation the **meaning must stay exactly the same**; only the structure changes.
 
-15. **Right forms of verb.** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 659 (ET: N/A)]*
+15. **Right forms of verb.** *[NSDA Assistant Maintenance Engineer 04.03.2022 compact it 659 (ET: N/A)]*
 
    Answer:
 
@@ -3059,7 +3059,7 @@ wrong    : He need not to go.     /   He does not need go.
 
 - **মনে রাখার মতো বিষয়:** এ ধরনের অনুচ্ছেদে **নাম, তারিখ ও সংখ্যা** হুবহু ঠিক রাখতে হয়; বাকিটুকু ভাবানুবাদ। শহীদদের নাম ইংরেজিতে লেখার সময় প্রচলিত বানানই ব্যবহার করুন — Salam, Barkat, Rafiq, Jabbar, Shafiur।
 
-3. **Translate into English: "আমি কাজটি অবশ্যই করায় নিব।"** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+3. **Translate into English: "আমি কাজটি অবশ্যই করায় নিব।"** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
 
 Answer: **"I will definitely get the work done."** *(বিকল্প: "I will certainly have the work done." / "I must get the work done.")*
 
@@ -3272,7 +3272,7 @@ Answer: ধরিত্রী দিবস অংশগ্রহণমূলক 
 - **সংযোজক শব্দ ব্যবহার করুন:** *Consequently, Therefore, As a result, Moreover* — এগুলো অনুচ্ছেদকে এক সুতোয় বাঁধে এবং পরীক্ষায় নম্বর বাড়ায়।
 - **মনে রাখার মতো বিষয়:** অনুবাদে **বাগধারা ও মুখের কথার** আক্ষরিক অনুবাদ সবচেয়ে বড় ফাঁদ। বাংলা বাক্যটির **অর্থ** কী, সেটি ভেবে তারপর ইংরেজিতে স্বাভাবিক বাক্য লিখুন।
 
-9. **Translation Bangla to English** *[Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)], [NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 660 (ET: N/A)], [Bangladesh Bank Assistant Programmer 03.02.2023 compact it 439 (ET: BIBM)], [Sonali Bank Ltd. Officer IT 2021 compact it 910 (ET: N/A)], [Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 529 (ET: MIST)], [RAKUB Network System Engineer (PO) 10.10.2021 compact it 844 (ET: N/A)], [RAKUB Programmer (PO) 12.10.2021 compact it 854 (ET: N/A)], [RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 858 (ET: N/A)], [BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 875 (ET: BUET)], [BREB Assistant General Manager (IT) 2021 compact it 935 (ET: N/A)], [Janata Bank Assistant System Administrator 2021 compact it 940 (ET: N/A)]*
+9. **Translation Bangla to English** *[Combined Bank Assistant Programmer 09.02.2024 compact it 299 (ET: BIBM)], [NSDA Assistant Maintenance Engineer 04.03.2022 compact it 660 (ET: N/A)], [Bangladesh Bank Assistant Programmer 03.02.2023 compact it 439 (ET: BIBM)], [Sonali Bank Ltd. Officer IT 2021 compact it 910 (ET: N/A)], [Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 529 (ET: MIST)], [RAKUB Network System Engineer (PO) 10.10.2021 compact it 844 (ET: N/A)], [RAKUB Programmer (PO) 12.10.2021 compact it 854 (ET: N/A)], [RAKUB Maintenance Engineer (PO) 05.10.2021 compact it 858 (ET: N/A)], [BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021 compact it 875 (ET: BUET)], [BREB Assistant General Manager (IT) 2021 compact it 935 (ET: N/A)], [Janata Bank Assistant System Administrator 2021 compact it 940 (ET: N/A)]*
 
    Answer: *এই কোডে একাধিক পরীক্ষার প্রশ্ন একত্র করা হয়েছে এবং মূল অনুচ্ছেদগুলো সংগ্রহ করা যায়নি। তাই নিচে একটি প্রতিনিধিত্বমূলক অনুবাদ এবং বাংলা-থেকে-ইংরেজি অনুবাদের **পূর্ণ পদ্ধতি** দেওয়া হলো, যা যেকোনো অনুচ্ছেদেই কাজে লাগবে।*
 
@@ -3529,7 +3529,7 @@ He WILL HAVE REACHED Dhaka by now.
 
 - **মনে রাখার মতো বিষয়:** এ ধরনের মিশ্র প্রশ্নে প্রথমেই বুঝে নিন কোনটি **প্রবাদ** (সমতুল্য প্রবাদ লিখুন) আর কোনটি **সাধারণ বাক্য** (কাল ঠিক করে অনুবাদ করুন)।
 
-15. **বাংলা থেকে ইংরেজিতে অনুবাদ।** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 658 (ET: N/A)]*
+15. **বাংলা থেকে ইংরেজিতে অনুবাদ।** *[NSDA Assistant Programmer 04.03.2022 compact it 658 (ET: N/A)]*
 
 Answer:
 
@@ -4374,7 +4374,7 @@ remember      : it is -geneous, NOT -genious (that is "genius")
 
 ## Letter & Application Writing (6)
 
-1. **Write a letter to the editor of a Newspaper drawing public attention against the ‘Wide spread of corruption’ in every sphere of life.** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [ENGLISH, Subject Code: 102, Marks: 40 - Passport Office Assistant Programmer 2024 (ET: N/A)]*
+1. **Write a letter to the editor of a Newspaper drawing public attention against the ‘Wide spread of corruption’ in every sphere of life.** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer:
 
@@ -4627,7 +4627,7 @@ Answer:
 
 ## Reading Comprehension (5)
 
-1. **Read the passage and answer the questions that follow:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [ENGLISH, Subject Code: 102, Marks: 40 - Passport Office Assistant Programmer 2024 (ET: N/A)]*
+1. **Read the passage and answer the questions that follow:** *[Assistant Programmer - Department of Immigration & Passports 15.07.2026 compact it 1463 (ET: N/A)], [Passport Office Assistant Programmer 2024 (ET: N/A)]*
 Various kinds of nuclear weapons have been produced in the past few years by many countries. There is a new and terrible development in the history of man. Very few events can be more frightful than nuclear war. In a nuclear war, most of the world’s population will be exterminated. The few living creatures that survive will be exposed to radiation or to electrical rays harmful to life. It has been said by scientists that many new diseases will be caused by radiation. There will also be an acute shortage of food. Most of the areas on which nuclear bombs have been dropped have been ruined. Therefore, the survivors of a nuclear war will be sick, hungry and homeless. It might be better, perhaps, to be killed in a nuclear war than to survive it. It would be better still for men to learn to live in peace with one another. If this can be achieved, there will be no nuclear wars.
 (a) What is the result of a nuclear war?
 (b) How will the survivors of nuclear war survive?

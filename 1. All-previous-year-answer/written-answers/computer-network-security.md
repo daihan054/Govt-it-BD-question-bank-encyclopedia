@@ -74,7 +74,7 @@
       - If the binding does not match (or is missing), DAI immediately drops the packet and logs an alert.
     - Rate Limiting: DAI also enforces rate-limiting on ARP packets to prevent CPU denial-of-service exhaustion on the switch.
 
-3. **(b) What is an ARP poisoning attack, and how does it work?** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
+3. **(b) What is an ARP poisoning attack, and how does it work?** *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
 
 Answer: ARP poisoning (also called ARP spoofing) is a LAN attack in which the attacker sends forged ARP reply messages to associate their own MAC address with the IP address of another device — usually the default gateway — so that traffic meant for that device is delivered to the attacker instead.
 
@@ -118,7 +118,7 @@ Answer: ARP poisoning (also called ARP spoofing) is a LAN attack in which the at
    - Network segmentation with VLANs, so the attack surface is smaller.
    - Encryption (HTTPS, SSH, VPN) — even if traffic is intercepted, it cannot be read.
 
-4. **What is a Man-in-the-Middle (MITM) attack? Describe two countermeasures to prevent it.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
+4. **What is a Man-in-the-Middle (MITM) attack? Describe two countermeasures to prevent it.** *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
 
 Answer: A Man-in-the-Middle attack is one in which the attacker secretly positions themselves between two communicating parties, relaying and possibly altering the messages, while both parties believe they are talking directly to each other.
 
@@ -146,7 +146,7 @@ Answer: A Man-in-the-Middle attack is one in which the attacker secretly positio
 
    - Additional controls: multi-factor authentication (a stolen password is not enough), DNSSEC against DNS spoofing, and user training to never click through certificate warnings.
 
-5. **What is a DoS attack? Explain the mechanism of a DDoS attack and how it differs from a simple DoS attack.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
+5. **What is a DoS attack? Explain the mechanism of a DDoS attack and how it differs from a simple DoS attack.** *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
 
 Answer: A DoS (Denial of Service) attack aims to make a service unavailable to its legitimate users by exhausting its resources — bandwidth, CPU, memory or connection table.
 
@@ -421,7 +421,7 @@ Answer: MAC flooding is an attack that overflows a switch's CAM (MAC address) ta
     - Traffic monitoring to alert on abnormal CAM table growth.
     - Encryption so sniffed traffic remains unreadable even if the attack succeeds.
 
-12. **What is Denial of Service (DoS) is and NAT?** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 659 (ET: N/A)]*
+12. **What is Denial of Service (DoS) is and NAT?** *[NSDA Assistant Maintenance Engineer 04.03.2022 compact it 659 (ET: N/A)]*
 
 Answer:
 
@@ -1259,7 +1259,7 @@ Answer:
 
 ## Cryptography (31)
 
-1. **Write the differences among encryption, hashing, and digital signatures. Mention their uses in cybersecurity.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
+1. **Write the differences among encryption, hashing, and digital signatures. Mention their uses in cybersecurity.** *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
 
 Answer:
 
@@ -1299,7 +1299,7 @@ Answer:
 
    *Note the order in a signature: **hash first, then encrypt the hash** — signing the whole message with a slow asymmetric algorithm would be impractical. (Diagram: GeeksforGeeks, "Digital Signatures".)*
 
-2. **What is Encryption? What are the types? Explain the role of Encryption in security.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
+2. **What is Encryption? What are the types? Explain the role of Encryption in security.** *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
 
 Answer:
 
@@ -2383,7 +2383,7 @@ Answer: A digital signature is a cryptographic value attached to a digital docum
 
    *IDS types to name: **NIDS** (network-based, on a segment) and **HIDS** (host-based, on one machine); detection is by **signature** (known patterns) or by **anomaly** (deviation from a learned baseline). (Diagram: GeeksforGeeks, "Intrusion Detection System (IDS)".)*
 
-3. **As a cybersecurity analyst at a nuclear power plant, what IDS strategies and steps are required to prevent cyberattacks?** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
+3. **As a cybersecurity analyst at a nuclear power plant, what IDS strategies and steps are required to prevent cyberattacks?** *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
 
 Answer: A nuclear plant is Critical Information Infrastructure with an OT network controlling physical processes — a failure here is a physical hazard, not just data loss, so the IDS strategy is built around that.
 
@@ -5127,7 +5127,7 @@ Answer: The method used to protect passwords is hashing with a salt — commonly
 
 ### GK / English Essay Questions (Off-topic) (6)
 
-1. **Write a paragraph on "Tourism Development in Bangladesh". (07)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 316]]*
+1. **Write a paragraph on "Tourism Development in Bangladesh". (07)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 316]*
 
 Answer: (This is an English paragraph question that appears inside the network-security paper.)
 
@@ -5139,7 +5139,7 @@ Answer: (This is an English paragraph question that appears inside the network-s
 
     Equally important is **sustainability**. Uncontrolled construction at Cox's Bazar and pressure on the Sundarbans show how quickly tourism can destroy the very asset it sells. **Community-based eco-tourism**, in which local people own and run the services and keep the income, protects both the environment and the livelihood. With **trained guides**, professional hospitality education and an active international marketing campaign, tourism can become a significant source of foreign exchange and, above all, of employment for young people in regions that have few other industries.
 
-2. **English: “50 years of bangladesh achievement and progress”** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 376]]*
+2. **English: “50 years of bangladesh achievement and progress”** *[NSDA Programmer 10.03.2024 bitbox it book 376 (ET: NSDA)]*
 
 Answer: (This is an English essay question that appears inside the network-security paper.)
 
@@ -5163,7 +5163,7 @@ Answer: (This is an English essay question that appears inside the network-secur
 
     *(Written with reference to the position as of 2026.)*
 
-3. **“Smart Bangladesh” সংক্ষেপে আলোচনা করুন।** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 377]]*
+3. **“Smart Bangladesh” সংক্ষেপে আলোচনা করুন।** *[NSDA Programmer 10.03.2024 bitbox it book 377 (ET: NSDA)]*
 
 Answer: (এটি সাধারণ জ্ঞানের প্রশ্ন, নেটওয়ার্ক-নিরাপত্তার ফাইলে ভুল করে এসেছে।)
 
@@ -5198,7 +5198,7 @@ Answer: (এটি সাধারণ জ্ঞানের প্রশ্ন, 
     - সংক্ষিপ্ত উত্তর: **স্মার্ট বাংলাদেশ = ২০৪১ সালের মধ্যে স্মার্ট সিটিজেন, স্মার্ট গভর্নমেন্ট, স্মার্ট ইকোনমি ও স্মার্ট সোসাইটি — এই চার স্তম্ভের ওপর ভিত্তি করে একটি প্রযুক্তিনির্ভর উন্নত রাষ্ট্র।**
     - উল্লেখযোগ্য যে এটি তৎকালীন সরকারের ঘোষিত ভিশন; **২০২৪ সালের রাজনৈতিক পটপরিবর্তনের পর** এর বাস্তবায়ন ও নামকরণ নিয়ে পরিবর্তন এসেছে। পরীক্ষায় প্রশ্নটি এলে উপরের **চার স্তম্ভ ও লক্ষ্যই** প্রত্যাশিত উত্তর। *(তথ্য হালনাগাদ: ২০২৬।)*
 
-4. **Role of computer on education system in Bangladesh.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 357]]*
+4. **Role of computer on education system in Bangladesh.** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 357 (ET: ANZA)]*
 
 Answer: (This is an English essay question that appears inside the network-security paper.)
 
@@ -5234,7 +5234,7 @@ Answer: (This is an English essay question that appears inside the network-secur
 
     **Conclusion.** Computers have made education in Bangladesh wider in reach, faster in administration and richer in content. The remaining task is not to buy more machines but to close the access gap, train the teachers, and make sure the technology serves learning rather than replacing it.
 
-5. **Focus Witting: Banking Security (English) [Discuss the key security measures used in modern banking applications to protect customer data and prevent fraud.]** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 229]]*
+5. **Focus Witting: Banking Security (English) [Discuss the key security measures used in modern banking applications to protect customer data and prevent fraud.]** *[Senior Officer (IT) 17.10.2015 bitbox it book 229]*
 
 Answer: (This is an English focus-writing question that appears inside the network-security paper.)
 
@@ -5299,7 +5299,7 @@ Answer: (This is an English focus-writing question that appears inside the netwo
 
 ### Cryptography & Network Security Core (5)
 
-1. **What is IPSec? Describe components of IPSec. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 313]]*
+1. **What is IPSec? Describe components of IPSec. (05)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 313]*
 
 Answer: **IPsec (Internet Protocol Security)** is a framework of open standards from the IETF that secures communication **at the network layer (Layer 3)**, by adding authentication, integrity, anti-replay protection and encryption to IP packets.
 
@@ -5362,7 +5362,7 @@ Answer: **IPsec (Internet Protocol Security)** is a framework of open standards 
 
    *In tunnel mode even the original IP header is hidden, so the internal addressing of both sites stays private. (Diagram: GeeksforGeeks, "IP Security (IPSec)".)*
 
-2. **(a) What is 2-factor authentication? Describe it with an example.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 65]]*
+2. **(a) What is 2-factor authentication? Describe it with an example.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 65 (ET: BPSC)]*
 
    Answer: Two-Factor Authentication (2FA) is a security process that requires a user to provide two independent proofs of identity from two different categories before access is granted. Even if an attacker steals the password, the account remains safe because the second factor is missing.
 
@@ -5385,7 +5385,7 @@ Answer: **IPsec (Internet Protocol Security)** is a framework of open standards 
    - Hardware key (YubiKey) — plug into USB; phishing-resistant.
    - Biometric — fingerprint or Face ID on the device.
 
-3. **Write the difference between WPA firewall and Network Firewall.** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5*8=40 [bitbox it book 385]]*
+3. **Write the difference between WPA firewall and Network Firewall.** *[BR-Powergen Assistant Engineer 29.03.2024 bitbox it book 385 (ET: BUET)]*
 
     Answer: (Note on the question: **"WPA firewall" is read here as Web Application Firewall (WAF)**, since WPA itself — Wi-Fi Protected Access — is a wireless encryption standard, not a firewall. The comparison asked for is therefore **WAF versus a traditional network firewall**.)
 
@@ -5417,7 +5417,7 @@ Answer: **IPsec (Internet Protocol Security)** is a framework of open standards 
     - A third type, the **Next-Generation Firewall (NGFW)**, blends the two: it is a network firewall that also does deep packet inspection, application awareness and intrusion prevention. It does not fully replace a dedicated WAF for a serious web application.
     - If the question really did mean **WPA**: WPA/WPA2/WPA3 are **Wi-Fi encryption and authentication** standards for the wireless link — they encrypt the radio traffic between a device and the access point, and they filter nothing. Saying this explicitly is safer than guessing silently.
 
-4. **(a) What is authentication? With example write a short note on “Two factor authentication”. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 335]]*
+4. **(a) What is authentication? With example write a short note on “Two factor authentication”. [5 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 335 (ET: BPSC)]*
 
     Answer:
 
@@ -5470,7 +5470,7 @@ Answer: **IPsec (Internet Protocol Security)** is a framework of open standards 
     - **MFA** (multi-factor) means two **or more** factors; 2FA is the special case of exactly two.
     - Always provide **backup codes**, or a user who loses their phone is permanently locked out.
 
-5. **What is a spoofed packet, and how can it be used in network attacks?** *[Bangladesh Planning Commission Assistant Programmer; Date: 03 February 2024 Exam taker: BPSC; Sort Question and Broad Question:20+60 [bitbox it book 325]]*
+5. **What is a spoofed packet, and how can it be used in network attacks?** *[Bangladesh Planning Commission Assistant Programmer 03.02.2024 bitbox it book 325 (ET: BPSC)]*
 
 Answer: A **spoofed packet** is an IP packet in which the sender has **deliberately written a false source IP address** into the header, to hide their real identity or to impersonate a trusted machine.
 
@@ -5508,7 +5508,7 @@ Answer: A **spoofed packet** is an IP packet in which the sender has **deliberat
 
 ### Operating System Questions (Misplaced) (2)
 
-1. **What is Operating System? Describe functions of Operating System and its services. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 315]]*
+1. **What is Operating System? Describe functions of Operating System and its services. (05)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 315]*
 
     Answer: (This is an operating-systems question that appears inside the network-security paper.)
 
@@ -5559,7 +5559,7 @@ Answer: A **spoofed packet** is an IP packet in which the sender has **deliberat
     - A good one-line definition: *an operating system is the resource manager and the interface between hardware and applications.*
     - **Kernel mode vs user mode** is the hardware feature that makes protection possible: privileged instructions run only in kernel mode, and a user program must make a **system call** to cross the line.
 
-2. **List and briefly describe five principal functions of an operating system.** *[Bangladesh Planning Commission Assistant Programmer; Date: 03 February 2024 Exam taker: BPSC; Sort Question and Broad Question:20+60 [bitbox it book 325]]*
+2. **List and briefly describe five principal functions of an operating system.** *[Bangladesh Planning Commission Assistant Programmer 03.02.2024 bitbox it book 325 (ET: BPSC)]*
 
     Answer: (This is an operating-systems question that appears inside the network-security paper.)
 
@@ -5609,7 +5609,7 @@ Answer: A **spoofed packet** is an IP packet in which the sender has **deliberat
 
 ### Software Release Security Practices (1)
 
-1. **As a programmer when you release a software What security should you check before release your software.** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 376-377]]*
+1. **As a programmer when you release a software What security should you check before release your software.** *[NSDA Programmer 10.03.2024 bitbox it book 376-377 (ET: NSDA)]*
 
 Answer: Before deploying software to production, a programmer must execute the following security verifications:
 
@@ -5743,7 +5743,7 @@ Answer: Securing the client-to-database channel requires controls at several lay
 
    *The practical answer is layered: **TLS** on the database connection with server certificate verification (and client certificates where possible); a dedicated, least-privilege database account; the database on a private subnet reachable only from the application tier; strong authentication with rotated credentials held in a secret store rather than in the code; and encryption at rest plus audit logging behind that. (Diagram: GeeksforGeeks, "SSL/TLS Handshake".)*
 
-5. **(গ) HTTP ও HTTPS প্রোটোকলের মধ্যে সুরক্ষার দিক থেকে কোনটি কার্যকর?** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+5. **(গ) HTTP ও HTTPS প্রোটোকলের মধ্যে সুরক্ষার দিক থেকে কোনটি কার্যকর?** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer: HTTPS is effective from a security standpoint; HTTP provides no security at all.
 
@@ -6035,7 +6035,7 @@ Answer: Cybercrime is any criminal activity that targets or uses a computer, net
    Prevention
    - Strong technical controls, public awareness campaigns, capacity building for law enforcement, up-to-date legislation, international cooperation, and mandatory breach reporting.
 
-2. **Why is cyber security important? What are the common types of cyber threats? Explain cyber security measures.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
+2. **Why is cyber security important? What are the common types of cyber threats? Explain cyber security measures.** *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
 
 Answer:
 
@@ -6365,7 +6365,7 @@ Answer: Broadly yes — but with a qualification: employees are the largest risk
    - Use privileged access management for admin accounts: check-out, time limit and session recording.
    - Revoke access on transfer or exit, and run periodic access reviews.
 
-2. **(a) What is the CIA triad of information system? Briefly describe its each component.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
+2. **(a) What is the CIA triad of information system? Briefly describe its each component.** *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
 
 Answer: The CIA triad is the foundational model of information security, defining the three properties every security control ultimately serves.
 
@@ -6947,7 +6947,7 @@ Answer: **The abbreviation "CTC" as printed is ambiguous** — it has several es
    Points to note
    - Related Bangladeshi bodies worth naming alongside CTTC: the **Cyber Crime Investigation Division of CID**, the **BGD e-GOV CIRT** (the national computer incident response team), and the **Digital Security Agency** created under the cyber-security legislation.
 
-3. **(c) Briefly write about the cybersecurity laws of Bangladesh.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
+3. **(c) Briefly write about the cybersecurity laws of Bangladesh.** *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
 
 Answer: Bangladesh's cyber law has been rewritten repeatedly, so the **sequence** is what the question is really testing.
 

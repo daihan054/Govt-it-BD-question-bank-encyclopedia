@@ -226,7 +226,7 @@ Answer: What a URL is
    ```
    - `border`, `cellpadding` and `cellspacing` are deprecated presentational attributes; the correct place for them is `CSS`. `<thead>` and `<tbody>` are also worth adding, because they let the header repeat when a long table is printed.
 
-4. **একটি ওয়েবসাইটের (Website) কয়টি অংশ থাকে এবং কী কী?** *[সাধারণ জ্ঞান: বিজ্ঞান ও প্রযুক্তি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+4. **একটি ওয়েবসাইটের (Website) কয়টি অংশ থাকে এবং কী কী?** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A website has `four` main parts, in the sense of the sections that appear on a page.
    ```
@@ -298,7 +298,7 @@ Answer: (Answered in English, as required for IT topics.) A website has `four` m
    ```
    - Which reading is intended can be told from the marks: a `4-mark` question wants the `page sections` — header, navigation, body, footer — with a labelled diagram. That is the answer given above.
 
-5. **(ক) ওয়েব ডিজাইন কী? স্ট্যাটিক ও ডায়নামিক ওয়েবসাইটের পার্থক্য ব্যাখ্যা করুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+5. **(ক) ওয়েব ডিজাইন কী? স্ট্যাটিক ও ডায়নামিক ওয়েবসাইটের পার্থক্য ব্যাখ্যা করুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) What web design is
    - `Web design` is the process of planning and creating the `look, layout and usability` of a website — what the visitor sees and how they interact with it. It covers the visual design and the front-end implementation.
@@ -2804,7 +2804,7 @@ Answer: The minimum HTML tags used in a web page
 
 ### Web Services (SOAP vs REST) (1)
 
-1. **What are SOAP and RESTful APIs? Discuss the differences between them in terms of architecture, format, and usage.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 223]]*
+1. **What are SOAP and RESTful APIs? Discuss the differences between them in terms of architecture, format, and usage.** *[Senior Officer (IT) 17.10.2015 bitbox it book 223]*
 
 Answer:
     - SOAP (Simple Object Access Protocol): A standardized, contract-based XML communication protocol that strictly relies on WSDL (Web Services Description Language) definitions and WS-Security specifications.

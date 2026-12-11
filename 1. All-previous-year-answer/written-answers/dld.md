@@ -1394,7 +1394,7 @@ Answer: (Answered in English, as required for IT topics.) A `universal gate` is 
 
 22. **What do you understand by universality of logic gate? Prove universality of NOR logic gate.** *[Bangladesh Bank Assistant Maintenance Engineer 2011 compact it 1280 (ET: N/A)]*
 
-**Design Basic gate using NOR gate or Show that NOR is gate Universal gate.** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 40]]*
+**Design Basic gate using NOR gate or Show that NOR is gate Universal gate.** *[BRiCM Assistant Maintenance Engineer 24.02.2025 bitbox it book 40 (ET: BRiCM)]*
 
 Answer: Universality of a logic gate
     - `Universality` means that a single type of gate is enough, on its own, to build every other logic gate and therefore any Boolean function at all.
@@ -1491,7 +1491,7 @@ Answer: (Answered in English, as required for IT topics.) For a two-input NOR ga
    - The output is 1 only for the single input combination `a = 0, b = 0`. That is why NOR is sometimes called the "all-zero detector".
    - NOR is a `universal gate`: NOT = (a + a)', OR = ((a+b)')', and AND = (a' + b')'.
 
-2. **(a) Consider the following logic circuit.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 75-76]]*
+2. **(a) Consider the following logic circuit.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 75-76 (ET: BPSC)]*
 (i) Derive the Boolean expression algebraically for T1 through T4. Derive F1 and F2 as function of the three inputs A, B and C. (ii) Use K-map to simplify these expressions F_1 and F_2, and show that they are equivalent to the ones obtained in (i).
 
 * **(i) Derive the Boolean expression algebraically for T1 through T4. Derive F1 and F2 as function of the three inputs A, B and C.**
@@ -3777,7 +3777,7 @@ Answer: f(A,B,C) = A'B'C' + A'B'C + A'BC + A'BC' + ABC' + ABC
    - Six product terms of three literals each have reduced to two literals and one OR gate. That saving is exactly what a K-map is for.
    - Note that `C` disappears completely: the output does not depend on it at all.
 
-5. **Simplify using K-Map/SOP F = \Sigma(1,3,5,9,11,12,13,14)** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 398]]*
+5. **Simplify using K-Map/SOP F = \Sigma(1,3,5,9,11,12,13,14)** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 398 (ET: JOCL)]*
 
     Answer: $F(A,B,C,D) = \Sigma m(1, 3, 5, 9, 11, 12, 13, 14)$
 
@@ -3891,7 +3891,7 @@ Answer: F(A,B,C,D) = Sigma(2, 8, 9, 11, 13, 15)
 
    - Point to note: `m2 could not be grouped` with anything, because none of its neighbours (m0, m3, m6, m10) is a 1. A single isolated cell always costs all n literals, which is why an isolated 1 makes an expression expensive.
 
-7. **Using a Karnaugh map, simplify the function (A,B,C,D) = \Sigma 0,1,2,5,7,8,9,10,13,15 into Sum of Products form.** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5*8=40 [bitbox it book 385]]*
+7. **Using a Karnaugh map, simplify the function (A,B,C,D) = \Sigma 0,1,2,5,7,8,9,10,13,15 into Sum of Products form.** *[BR-Powergen Assistant Engineer 29.03.2024 bitbox it book 385 (ET: BUET)]*
 
     Answer: $F(A,B,C,D) = \Sigma m(0, 1, 2, 5, 7, 8, 9, 10, 13, 15)$
 
@@ -5005,7 +5005,7 @@ Answer: F(A, B, C, D) = ACD + AB + D' + AC'D
 
 ### Miscellaneous Off-Topic Content (3)
 
-1. **Sentence correction -5** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 92]]*
+1. **Sentence correction -5** *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 92 (ET: IBA)]*
 ক) (a+b)^4 - (a-b)^4 = 8ab(a^2+b^2) __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks: 40) [bitbox it book 161]__
 
 খ) একজন দোকানদার ৭ ১/২% ক্ষতিতে একটি দ্রব্য বিক্রয় করল যদি দ্রব্যটির ক্রয়মূল্য ১০% কম হতো এবংবিক্রয়মূল্য ৩১ টাকা বেশি হতো তাহলে ২০% লাভ হতো। দ্রব্যটির ক্রয়মূল্য কত? __(BARC Post: Programmer Exam Taker: BARC Time: 1 Hour; Date: 4 Oct, 2025 Full Marks: 40) [bitbox it book 161]__
@@ -5035,7 +5035,7 @@ Answer:
     - বিক্রয়মূল্য $31$ টাকা বেশি হলে ক্রয়মূল্য $= \frac{100 \times 31}{15.5} = \frac{100 \times 310}{155} = 200$ টাকা।
     - উত্তর: দ্রব্যটির ক্রয়মূল্য ২০০ টাকা।
 
-2. **Traversing the tree and calculate Pre-order and post-order from below Tree.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 397]]*
+2. **Traversing the tree and calculate Pre-order and post-order from below Tree.** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 397 (ET: JOCL)]*
 
     Answer: (This is a data-structures question that appears inside the digital-logic file. **The tree figure was not captured with the question**, so the standard tree below is used to show the method — substitute your paper's tree and the procedure is identical.)
 
@@ -5104,7 +5104,7 @@ Answer:
     - A fourth traversal, **level order**, is breadth-first and uses a **queue**: here it would be `A, B, C, D, E, F, G`.
     - Given any **two** of pre-order, in-order and post-order you can rebuild the tree uniquely — but pre-order and post-order **alone** are not enough.
 
-3. **If you are CEO of a software company. You need a software from following three options:** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 372]]*
+3. **If you are CEO of a software company. You need a software from following three options:** *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 bitbox it book 372 (ET: BUET)]*
 (a) Buy: Buy a software with cost 50 Lakh. (b) Building: Developed by developer cost 30 lakhs, possibility is 30% to develop complete software. (c) Modification: Buy and small modifications cost 30 lakh, for large modifications cost 80% increase.
 
     Answer: (This is a software-engineering decision question that appears inside the digital-logic file.)
@@ -9342,7 +9342,7 @@ Answer: The number of bit positions in which two numbers differ is called their 
 
 ## Number Systems & Codes (3)
 
-1. **X = 00110, Y = 11100 are represented in 5-bit signed 2's complement system. Then their sum X + Y in 6-bit signed 2's complemented representation is? (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 310]]*
+1. **X = 00110, Y = 11100 are represented in 5-bit signed 2's complement system. Then their sum X + Y in 6-bit signed 2's complemented representation is? (05)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 310]*
 
     Answer: **The answer is `000010`.**
 
@@ -9398,7 +9398,7 @@ Answer: The number of bit positions in which two numbers differ is called their 
     - The carry out of the sign bit is **discarded**, and on its own it does **not** mean overflow. Real overflow is detected when the carry **into** the sign bit differs from the carry **out** of it — which does not happen here.
     - Range check: an `n`-bit 2's complement number spans `−2ⁿ⁻¹ … +2ⁿ⁻¹ − 1`. For 6 bits that is **−32 to +31**, and +2 fits comfortably.
 
-2. **(b) Represent - 25 in 8 bit binary using 2's complement.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 76]]*
+2. **(b) Represent - 25 in 8 bit binary using 2's complement.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 76 (ET: BPSC)]*
 
 Answer: 2's complement is the standard way computers store negative numbers. The method is: write the positive value, invert every bit, then add 1.
 
@@ -9458,7 +9458,7 @@ Answer: 2's complement is the standard way computers store negative numbers. The
    - An 8-bit 2's complement register holds the range `-128 to +127`.
    - 2's complement is used because subtraction becomes addition — the same adder circuit handles both — and because it has only one representation of zero, unlike 1's complement and sign-magnitude.
 
-3. **Convert the following octal number into decimal and hexadecimal: (651.124)_8.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 397]]*
+3. **Convert the following octal number into decimal and hexadecimal: (651.124)_8.** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 397 (ET: JOCL)]*
 
     Answer: Convert **(651.124)₈** to decimal and to hexadecimal.
 

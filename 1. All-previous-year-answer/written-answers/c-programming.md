@@ -116,7 +116,7 @@
    - Write `if (n % 2 == 0)`, **not** `if (n % 2 == 1)`. The first works for negatives; the second does not.
    - Time complexity **O(1)** — one division, no loop.
 
-3. **When the statement numbered 4,5,6,7 are replaced by** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 311-312]]*
+3. **When the statement numbered 4,5,6,7 are replaced by** *[BREB Assistant Programmer 21.12.2025 bitbox it book 311-312]*
 {for(S=1,P=-x, I=1; I<a; I++)
 P = P*X*X-1;
 S = S+P/f(I);
@@ -230,7 +230,7 @@ What will be the approximation of f(x)?
    - For the **second largest**, keep two variables and update carefully: if an element beats `max`, the old `max` becomes `second`; otherwise, if it beats `second` and differs from `max`, it becomes `second`.
    - Sorting the array first would also work, but that costs **O(n log n)** to answer a question that needs only **O(n)**.
 
-5. **Write a program/code to find the largest number in an array of 10 elements.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer Mark: 4*10=40; Date: 18 Oct 2025 [bitbox it book 241]]*
+5. **Write a program/code to find the largest number in an array of 10 elements.** *[BCC Assistant Programmer/Technical Writer 18.10.2025 bitbox it book 241]*
 
    Answer:
 
@@ -509,7 +509,7 @@ What will be the approximation of f(x)?
    - Initialise `max` to **`a[0]`, never to 0**. With an all-negative array, starting at 0 returns 0 — a value not even present in the array.
    - The function assumes `n ≥ 1`. A defensive version would check that first, since `a[0]` on an empty array is undefined behaviour.
 
-9. **Write a C program to get max element of an array.** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 91]]*
+9. **Write a C program to get max element of an array.** *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 91 (ET: IBA)]*
 
    Answer:
 
@@ -648,7 +648,7 @@ What will be the approximation of f(x)?
    - **1900 and 2100 are not leap years; 2000 and 2400 are.** Examiners choose these exact years to test whether you remembered the 100/400 part.
    - Time complexity **O(1)**.
 
-11. **(a) Write down a program is any high level language to read an integer and display a pattern like below. For example, if the given integer number is 1234, then the following pattern will be printed.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 68]]*
+11. **(a) Write down a program is any high level language to read an integer and display a pattern like below. For example, if the given integer number is 1234, then the following pattern will be printed.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 68 (ET: BPSC)]*
 1234
  234
   34
@@ -1394,7 +1394,7 @@ else print F;
    ```
    - With `a = 85` this prints only `B`, which is what a grading program actually needs.
 
-23. **Write a program that takes a single alphanumeric string as input. The string may contain both letters (a-z, A-Z) and digits (0-9). Your task is to calculate and print the sum of all numeric digit characters in the string.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 438]]*
+23. **Write a program that takes a single alphanumeric string as input. The string may contain both letters (a-z, A-Z) and digits (0-9). Your task is to calculate and print the sum of all numeric digit characters in the string.** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 438 (ET: JOCL)]*
 
    Answer: Walk through the string character by character; whenever a character is a digit, convert it to its numeric value and add it to the total.
 
@@ -1769,7 +1769,7 @@ Answer: The roots come from the quadratic formula `x = (−b ± √(b² − 4ac)
     - Example: `a=1, b=-5, c=6` gives `D = 25 − 24 = 1 > 0`, so the roots are 3 and 2.
     - The `a == 0` guard prevents division by zero, since the equation is then linear, not quadratic.
 
-29. **Write a program for login using database in PHP. Use various parameters (username, hostname, database name and database user)** *[Financial Reporting Council Bangladesh Post: Junior IT Manager; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [compact it 403]]*
+29. **Write a program for login using database in PHP. Use various parameters (username, hostname, database name and database user)** *[Financial Reporting Council Bangladesh Junior IT Manager 10.05.2024 compact it 403 (ET: FRCB)]*
 
    Answer:
 
@@ -1872,7 +1872,7 @@ Answer: The roots come from the quadratic formula `x = (−b ± √(b² − 4ac)
    - `htmlspecialchars()` on anything echoed back prevents **XSS**, the other classic web vulnerability.
    - Always serve a login page over **HTTPS**; otherwise the password travels in plain text.
 
-30. **Write a program that takes two inputs, n and k, where n>k. The program should prompt the user to enter n numbers of data and then return the k^\text{th} smallest data.** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5*8=40 [bitbox it book 384-385]]*
+30. **Write a program that takes two inputs, n and k, where n>k. The program should prompt the user to enter n numbers of data and then return the k^\text{th} smallest data.** *[BR-Powergen Assistant Engineer 29.03.2024 bitbox it book 384-385 (ET: BUET)]*
 
    Answer: Sort the numbers in ascending order, then the k-th smallest is simply the element at index `k − 1`.
 
@@ -1988,7 +1988,7 @@ Answer: The roots come from the quadratic formula `x = (−b ± √(b² − 4ac)
 
    - Output: `9876`. Time complexity `O(d)`.
 
-32. **Answer the following Questions** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 375]]*
+32. **Answer the following Questions** *[NSDA Programmer 10.03.2024 bitbox it book 375 (ET: NSDA)]*
 a) What is call by reference? b) Write a program that indicate the example of reference.
 
    Answer:
@@ -2138,7 +2138,7 @@ a) What is call by reference? b) Write a program that indicate the example of re
    - Complexity: **O(n)** time, **O(1)** space — one pass, two variables.
    - The same recurrence idea solves every factorial series in these papers: `sin x`, `cos x`, `e^x`. Work out `term(i)/term(i−1)` once and the program writes itself.
 
-34. **Write a code to print the following pattern. You can use C/Java as programming language.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 353]]*
+34. **Write a code to print the following pattern. You can use C/Java as programming language.** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 353 (ET: ANZA)]*
 1
 01
 101
@@ -2440,7 +2440,7 @@ a) What is call by reference? b) Write a program that indicate the example of re
    - For any series question, **write the differences underneath first**. If the differences are constant it is arithmetic; if they grow by 1 each time (as here) the term is quadratic; if they multiply it is geometric.
    - Complexity: **O(n)** time, **O(1)** space.
 
-38. **(b) What are the rules for calculating the n-th Fibonacci number, and what is the recurrence relation that defines this sequence?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 339]]*
+38. **(b) What are the rules for calculating the n-th Fibonacci number, and what is the recurrence relation that defines this sequence?** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 339 (ET: BPSC)]*
 
    Answer:
 
@@ -2502,7 +2502,7 @@ a) What is call by reference? b) Write a program that indicate the example of re
    - Fibonacci numbers grow exponentially: **F(47) overflows a 32-bit `int`**, so use `long long`.
    - The ratio `F(n)/F(n−1)` approaches the **golden ratio φ ≈ 1.618**, and Binet's formula gives F(n) directly from φ.
 
-39. **Write a program that read n number string and print these strings in ascending order.** *[Bangladesh Planning Commission Assistant Programmer; Date: 03 February 2024 Exam taker: BPSC; Sort Question and Broad Question:20+60 [bitbox it book 326]]*
+39. **Write a program that read n number string and print these strings in ascending order.** *[Bangladesh Planning Commission Assistant Programmer 03.02.2024 bitbox it book 326 (ET: BPSC)]*
 
    Answer: C strings cannot be compared with `<` or copied with `=`. They need **`strcmp()`** to compare and **`strcpy()`** to swap.
 
@@ -4386,7 +4386,7 @@ Answer: The array should hold 1 to 10 once each, but some entries were replaced 
    - The series only converges for **|x| ≤ 1**. For larger x it diverges and the program returns nonsense.
    - Compile with **`-lm`** when using `math.h`.
 
-66. **C program to find sum of odd numbers from 1 to n.** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 656 (ET: N/A)]*
+66. **C program to find sum of odd numbers from 1 to n.** *[NSDA Assistant Programmer 04.03.2022 compact it 656 (ET: N/A)]*
 
    Answer:
 
@@ -8668,11 +8668,11 @@ Answer: Each group is a triangular number `i(i+1)/2`, so the whole series is the
 
 128. **Write a program in any language to find out maximum among three numbers.** *[DESCO Assistant Engineer (CSE) 2016 compact it 1267 (ET: N/A)]*
 
-**Write a program to find the summation and average of an integer and float number.** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 25 April, 2025 Exam Taker: BPSC; Lab [bitbox it book 43]]*
+**Write a program to find the summation and average of an integer and float number.** *[BPSC Assistant Maintenance Engineer 25.04.2025 bitbox it book 43 (ET: BPSC)]*
 
-**Write a code to reverse a string.** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 25 April, 2025 Exam Taker: BPSC; Lab [bitbox it book 43-44]]*
+**Write a code to reverse a string.** *[BPSC Assistant Maintenance Engineer 25.04.2025 bitbox it book 43-44 (ET: BPSC)]*
 
-**Write a code to print the following pattern.** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 25 April, 2025 Exam Taker: BPSC; Lab [bitbox it book 44]]*
+**Write a code to print the following pattern.** *[BPSC Assistant Maintenance Engineer 25.04.2025 bitbox it book 44 (ET: BPSC)]*
 1
 
 1 2
@@ -8707,7 +8707,7 @@ Answer:
      - The running-maximum form is preferred because it extends unchanged to any number of values.
      - Only 2 comparisons are needed, which is the minimum for three values. Time complexity `O(1)`.
 
-129. **Write a program (in C or any language) to find the sum of even numbers from 1 to n.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 221]]*
+129. **Write a program (in C or any language) to find the sum of even numbers from 1 to n.** *[Senior Officer (IT) 17.10.2015 bitbox it book 221]*
 
    Answer:
 
@@ -10051,7 +10051,7 @@ int main() {
    - The increment is applied **to the variable**, never to the expression's result. `c` always receives the sum computed with whichever value the operator decided to supply.
    - `printf("%d %d %d", a, b, c)` prints them in **that order** — `a` first. A common slip is to report them in the order they were assigned.
 
-14. **Output Tracing:** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 657 (ET: N/A)]*
+14. **Output Tracing:** *[NSDA Assistant Programmer 04.03.2022 compact it 657 (ET: N/A)]*
 A)
 ```c
 char str[20] = "Development";
@@ -12787,7 +12787,7 @@ int main() {
 
    - The two key points: `printf("%d", x--)` prints the value BEFORE decrementing, and each recursive call has its own separate copy of `x`.
 
-6. **a) Using recursion, develop a computer program to find the n-th Fibonacci number using this rule. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 340]]*
+6. **a) Using recursion, develop a computer program to find the n-th Fibonacci number using this rule. [5 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 340 (ET: BPSC)]*
 
    Answer: A recursive function computes the n-th Fibonacci number directly from the mathematical recurrence.
    ```
@@ -15683,7 +15683,7 @@ Answer: A loop repeats a block of statements while a condition holds. C provides
 
 ## Flowcharts & Algorithms (16)
 
-1. **Draw and clearly describe a step-by-step flowchart for a User Login system. Your login must include: Taking a Username and Password as input. Checking the database. If correct: Granting access. If wrong: Adding 1 to a failed attempt counter. Access denied and block the account if the counter reaches 3.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
+1. **Draw and clearly describe a step-by-step flowchart for a User Login system. Your login must include: Taking a Username and Password as input. Checking the database. If correct: Granting access. If wrong: Adding 1 to a failed attempt counter. Access denied and block the account if the counter reaches 3.** *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
 
 Answer:
 
@@ -15956,7 +15956,7 @@ Answer:
    - For `n = 9` the output is `1 3 5 7 9`.
    - Time complexity `O(n/2)`, which simplifies to `O(n)`.
 
-6. **Write an Algorithm to check a number is Prime or not Prime.** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 656 (ET: N/A)]*
+6. **Write an Algorithm to check a number is Prime or not Prime.** *[NSDA Assistant Programmer 04.03.2022 compact it 656 (ET: N/A)]*
 
 Answer:
 

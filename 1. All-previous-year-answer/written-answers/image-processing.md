@@ -13,7 +13,7 @@
 
 ## Computer Graphics (Vector & Raster) (3)
 
-1. **(ক) Vector এবং Raster graphics- এর সংজ্ঞাসহ পার্থক্য লিখুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+1. **(ক) Vector এবং Raster graphics- এর সংজ্ঞাসহ পার্থক্য লিখুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) `Vector graphics` describes an image with `mathematical objects` — points, lines, curves and polygons — each with its own coordinates, colour and thickness. The file stores instructions to draw the picture, not the picture itself, so it is redrawn from equations at any size with `no loss of quality`. Formats: `SVG, AI, EPS, PDF, CDR`.
 
@@ -135,7 +135,7 @@ Answer: (Answered in English, as required for IT topics.) A `raster image` is an
 
 ## Color Models (1)
 
-1. **(ক) বিভিন্ন Color model-এর নাম লিখুন। CMY color model-এর ব্যবহার কী?** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+1. **(ক) বিভিন্ন Color model-এর নাম লিখুন। CMY color model-এর ব্যবহার কী?** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A `colour model` is a mathematical way of describing a colour as a set of numbers, so a computer can store, transmit and reproduce it.
 

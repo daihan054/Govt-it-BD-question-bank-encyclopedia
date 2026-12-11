@@ -404,7 +404,7 @@ Answer: (Answered in English, as required for IT topics.) What the Spiral model 
 
     - Distinguishing feature: Spiral is `risk-driven` (Waterfall is document-driven, Agile is customer-driven) — it decides what to do next by asking `which risk is largest`. Used for large, high-cost systems — defence, aerospace, core banking.
 
-10. **Which software development model is more suitable when a company has only a few months to complete a project: Agile or Waterfall? Justify your answer.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 437]]*
+10. **Which software development model is more suitable when a company has only a few months to complete a project: Agile or Waterfall? Justify your answer.** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 437 (ET: JOCL)]*
 
     Answer: With only a few months to deliver, **Agile (Scrum) is the more suitable model**.
 
@@ -513,7 +513,7 @@ Answer: The steps of `SDLC` — the Software Development Life Cycle.
 
     - Two facts worth adding. The `number of phases` quoted varies between books — 5, 6 or 7 — because planning and feasibility are sometimes merged, and deployment is sometimes folded into maintenance. And the same phases are arranged differently by different `models`: Waterfall runs them once in strict order, Incremental repeats them per release, Spiral adds risk analysis each loop, and Agile compresses the whole cycle into a 1–4 week sprint.
 
-13. **(d) Compare Agile model and Waterfall model of software development. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 337]]*
+13. **(d) Compare Agile model and Waterfall model of software development. [5 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 337 (ET: BPSC)]*
 
     Answer: Both are SDLC models, but they take opposite positions on one question: **can the requirements be fixed before work starts?** Waterfall assumes yes; Agile assumes no.
 
@@ -552,7 +552,7 @@ Answer: The steps of `SDLC` — the Software Development Life Cycle.
 
    *Compare them on five axes: **flexibility**, **delivery** (continuous vs one-time), **customer involvement**, **documentation**, and **when testing happens**. Those five cover almost every mark this question carries. (Diagram: GeeksforGeeks, "Agile Development Models".)*
 
-14. **What is SDLC? Write down the Phases of SDLC?** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 317-318]]*
+14. **What is SDLC? Write down the Phases of SDLC?** *[ICB Asset Management Company Ltd. Assistant Programmer 01.01.2024 bitbox it book 317-318 (ET: FBS, DU)]*
 
     Answer:
 
@@ -1887,7 +1887,7 @@ Answer: What Extreme Programming is
 
 48. **Define software engineering according to IEEE. What is SDLC? Describe any two SDLC.** *[ICT Ministry Assistant Programmer 2017 compact it 1242 (ET: N/A)]*
 
-**What methodology would you use for software engineering?** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 41]]*
+**What methodology would you use for software engineering?** *[BRiCM Assistant Maintenance Engineer 24.02.2025 bitbox it book 41 (ET: BRiCM)]*
 
 Answer: Software engineering according to IEEE
     ```
@@ -2391,7 +2391,7 @@ Answer: What SQA is
    ```
    - If the actual table is available, the method is the same in every case: read each item on the left, identify its `defining property`, and find the description on the right that names that property. Items that look similar — `smoke` against `sanity`, `load` against `stress`, `verification` against `validation` — are where matching questions place their traps, so those pairs are worth learning as pairs.
 
-10. **(a) What is penetration testing for a network service? [2 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 332]]*
+10. **(a) What is penetration testing for a network service? [2 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 332 (ET: BPSC)]*
 
     Answer:
 
@@ -8343,7 +8343,7 @@ Answer:
 
 ## Software Design, Architecture & Patterns (1)
 
-1. **(b) What is design pattern? List the basic design patterns with example codes. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 336]]*
+1. **(b) What is design pattern? List the basic design patterns with example codes. [5 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 336 (ET: BPSC)]*
 
     Answer:
 

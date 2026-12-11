@@ -67,7 +67,7 @@
 
 19. **৬. (ক) বঙ্গবন্ধু কত সালে জাতিসংঘে বাংলায় ভাষণ দিয়েছেন?** *[Software Assistant Programmer 13.10.2022 compact it 712 (ET: N/A)]*
 
-20. **বঙ্গবন্ধুর ঐতিহাসিক ৭ই মার্চের ভাষণ ইউনেস্কো কত তারিখে মেমোরি অব দ্য ওয়ার্ল্ড ইন্টারন্যাশনাল রেজিস্টারে অন্তর্ভুক্ত করে?** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 658 (ET: N/A)]*
+20. **বঙ্গবন্ধুর ঐতিহাসিক ৭ই মার্চের ভাষণ ইউনেস্কো কত তারিখে মেমোরি অব দ্য ওয়ার্ল্ড ইন্টারন্যাশনাল রেজিস্টারে অন্তর্ভুক্ত করে?** *[NSDA Assistant Programmer 04.03.2022 compact it 658 (ET: N/A)]*
 
 21. **১. আগরতলা ষড়যন্ত্র মামলার আসামী সংখ্যা কত ছিল?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 669 (ET: N/A)]*
 
@@ -125,9 +125,9 @@
 
 8. **এশিয়ার সর্ববৃহৎ প্রাকৃতিক মৎস্য প্রজনন কেন্দ্র কোনটি এবং এটি কোন বিভাগে অবস্থিত?** *[PGCB Assistant Engineer (CSE) 17.05.2024 compact it 402 (ET: BUET)]*
 
-9. **বাংলাদেশের উপর দিয়ে কোন গুরুত্বপূর্ণ ভৌগোলিক রেখা অতিক্রম করেছে? বাংলাদেশের জলবায়ুতে এর গুরুত্ব কী?** *[সাধারণ জ্ঞান: বাংলাদেশ বিষয়াবলি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+9. **বাংলাদেশের উপর দিয়ে কোন গুরুত্বপূর্ণ ভৌগোলিক রেখা অতিক্রম করেছে? বাংলাদেশের জলবায়ুতে এর গুরুত্ব কী?** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
-10. **ভূরাজনৈতিক দৃষ্টিকোণ থেকে সেন্ট মার্টিন দ্বীপের গুরুত্ব ব্যাখ্যা করুন।** *[সাধারণ জ্ঞান: বাংলাদেশ বিষয়াবলি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+10. **ভূরাজনৈতিক দৃষ্টিকোণ থেকে সেন্ট মার্টিন দ্বীপের গুরুত্ব ব্যাখ্যা করুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 11. **২. বাংলাদেশে কয়টি কঠিন শিলা খনি আছে? খনির নাম এবং কোন জেলায় অবস্থিত, লিখুন।** *[Software Assistant Programmer 13.10.2022 compact it 712 (ET: N/A)]*
 
@@ -157,11 +157,11 @@
 
 7. **বাংলাদেশের বর্তমান অন্তবর্তী সরকার কত তারিখে গঠিত হয়?** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1349 (ET: N/A)]*
 
-8. **বাংলাদেশের সংবিধানে বর্ণিত রাষ্ট্র পরিচালনার মূলনীতিগুলো কী কী? সংক্ষিপ্ত আলোচনা করুন।** *[সাধারণ জ্ঞান: বাংলাদেশ বিষয়াবলি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+8. **বাংলাদেশের সংবিধানে বর্ণিত রাষ্ট্র পরিচালনার মূলনীতিগুলো কী কী? সংক্ষিপ্ত আলোচনা করুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 9. **বাংলাদেশের সংবিধানে কয়টি অনুচ্ছেদ রয়েছে?** *[Ministry of Land Assistant Maintenance Engineer 2023 compact it 597 (ET: N/A)]*
 
-10. **রূপকল্প ২০৪১ বলতে কি বুঝ?** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 658 (ET: N/A)]*
+10. **রূপকল্প ২০৪১ বলতে কি বুঝ?** *[NSDA Assistant Programmer 04.03.2022 compact it 658 (ET: N/A)]*
 
 11. **৫. গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধানে কয়টি অনুচ্ছেদ রয়েছে? মৌলিক অধিকারের বিষয়টি সংবিধানের কোন অনুচ্ছেদে আছে?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 669 (ET: N/A)]*
 
@@ -189,9 +189,9 @@
 
 9. **Brief the work functionality of ECNEC.** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 313 (ET: N/A)]*
 
-10. **প্রতিষ্ঠানগুলোর পূর্ণরূপ লিখুন- BADC, BARI, BARC, BLRI, FRI, BRRI** *[সাধারণ জ্ঞান: বাংলাদেশ বিষয়াবলি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+10. **প্রতিষ্ঠানগুলোর পূর্ণরূপ লিখুন- BADC, BARI, BARC, BLRI, FRI, BRRI** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
-11. **সুনীল অর্থনীতি অথবা সমুদ্র অর্থনীতি কী? এই সমুদ্র অর্থনীতির ভিত্তি কী?** *[সাধারণ জ্ঞান: বাংলাদেশ বিষয়াবলি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+11. **সুনীল অর্থনীতি অথবা সমুদ্র অর্থনীতি কী? এই সমুদ্র অর্থনীতির ভিত্তি কী?** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 12. **৪. বাংলাদেশের চলমান ৪টি মেগা প্রকল্পের নাম লিখুন। দেশীয় অর্থে বাস্তবায়নাধীন ১টি মেগা প্রকল্পের নাম লিখুন।** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 669 (ET: N/A)]*
 
@@ -299,7 +299,7 @@
 
 8. **What is BIMSTEC?** *[Combined Bank Senior Officer (IT) 17.05.2024 compact it 322 (ET: BIBM)]*
 
-9. **জাতিসংঘের নিরাপত্তা পরিষদের দায়িত্ব বর্ণনা করুন।** *[সাধারণ জ্ঞান: আন্তর্জাতিক বিষয়াবলি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+9. **জাতিসংঘের নিরাপত্তা পরিষদের দায়িত্ব বর্ণনা করুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 10. **5.3 What is the name of the central bank of the United Kingdom?** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
 
@@ -335,17 +335,17 @@
 
 5. **What is the difference between a Green Economy and a Blue Economy?** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 313 (ET: N/A)]*
 
-6. **অর্থনৈতিক কূটনীতি (Economic Diplomacy) কী? বাংলাদেশের অর্থনৈতিক কূটনীতি (Economic Diplomacy) এর চ্যালেঞ্জসমূহ কী কী?** *[সাধারণ জ্ঞান: আন্তর্জাতিক বিষয়াবলি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+6. **অর্থনৈতিক কূটনীতি (Economic Diplomacy) কী? বাংলাদেশের অর্থনৈতিক কূটনীতি (Economic Diplomacy) এর চ্যালেঞ্জসমূহ কী কী?** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
-7. **জলবায়ু পরিবর্তন সমস্যা মোকাবেলায় G-7 এর ভূমিকা কী?** *[সাধারণ জ্ঞান: আন্তর্জাতিক বিষয়াবলি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+7. **জলবায়ু পরিবর্তন সমস্যা মোকাবেলায় G-7 এর ভূমিকা কী?** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
-8. **FTA এবং PTA এর পূর্ণরূপ লিখুন এবং এদের মধ্যে পার্থক্য কী?** *[সাধারণ জ্ঞান: আন্তর্জাতিক বিষয়াবলি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+8. **FTA এবং PTA এর পূর্ণরূপ লিখুন এবং এদের মধ্যে পার্থক্য কী?** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 9. **How many goals of SDG?** *[Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 529 (ET: MIST)]*
 
 10. **What is the function of Global Climate Fund?** *[Sonali & Janata Bank Officer (IT) 14.10.2023 compact it 529 (ET: MIST)]*
 
-11. **Greenpeace বলতে কি বুঝ?** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 658 (ET: N/A)]*
+11. **Greenpeace বলতে কি বুঝ?** *[NSDA Assistant Programmer 04.03.2022 compact it 658 (ET: N/A)]*
 
 12. **Breifly explain SDG.** *[NPCBL Junior Assistant Manager (ICT) 2022 compact it 644 (ET: BUET)]*
 
@@ -359,7 +359,7 @@
 
 3. **পৃথিবীর সর্ববৃহৎ দ্বীপটির নাম কী? এটি কোথায় অবস্থিত এবং কোন দেশের নিয়ন্ত্রণাধীন?** *[BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025 compact it 1349 (ET: N/A)]*
 
-4. **বিশ্ব অর্থনীতিতে হরমুজ প্রণালির গুরুত্ব কী?** *[সাধারণ জ্ঞান: আন্তর্জাতিক বিষয়াবলি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+4. **বিশ্ব অর্থনীতিতে হরমুজ প্রণালির গুরুত্ব কী?** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 5. **কোন প্রণালী এশিয়া আফ্রিকাকে পৃথক করেছে?** *[Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023 compact it 508 (ET: N/A)]*
 
@@ -465,11 +465,11 @@
 
 12. **Justify "Invention of Transistor changed the world."** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024 compact it 313 (ET: N/A)]*
 
-13. **আলোক বর্ষ কী? আলোক বর্ষের দূরত্ব কিলোমিটারে প্রকাশ করুন।** *[সাধারণ জ্ঞান: বিজ্ঞান ও প্রযুক্তি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+13. **আলোক বর্ষ কী? আলোক বর্ষের দূরত্ব কিলোমিটারে প্রকাশ করুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
-14. **“জেনেটিক ইঞ্জিনিয়ারিং” কী?** *[সাধারণ জ্ঞান: বিজ্ঞান ও প্রযুক্তি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+14. **“জেনেটিক ইঞ্জিনিয়ারিং” কী?** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
-15. **CFC কী? কী কাজে ব্যবহৃত হয়?** *[সাধারণ জ্ঞান: বিজ্ঞান ও প্রযুক্তি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+15. **CFC কী? কী কাজে ব্যবহৃত হয়?** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 16. **What is the name of a technique that will be used to make multiple copies of target DNA in vitro?** *[BCC Assistant Programmer 11.11.2023 compact it 549 (ET: N/A)]*
 
@@ -477,7 +477,7 @@
 
 18. **Mention the name of the largest, biggest and heaviest planet.** *[Rupali Bank Ltd. Assistant Network Engineer 04.11.2023 compact it 530 (ET: MIST)]*
 
-19. **সুষম খাদ্যের উপাদান কয়টি?** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 658 (ET: N/A)]*
+19. **সুষম খাদ্যের উপাদান কয়টি?** *[NSDA Assistant Programmer 04.03.2022 compact it 658 (ET: N/A)]*
 
 20. **১৭. হর্টিকালচার ও সেরিকালচার বলতে কি বুঝায়?** *[BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022 compact it 670 (ET: N/A)]*
 
@@ -491,7 +491,7 @@
 
 1. What is the full form of NPSB in the banking sector of Bangladesh? [SO IT 25-07-2026]
 
-2. **(b) Write the full forms of OTP and VPN.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
+2. **(b) Write the full forms of OTP and VPN.** *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
 
 3. **NATA এর পূর্ণ রূপ কি?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1450 (ET: N/A)]*
 

@@ -363,7 +363,7 @@ Answer: This is a VLSM (Variable Length Subnet Mask) problem. VLSM means the sub
    - Each subnet must begin at a multiple of its own block size. /25 blocks start at 0 and 128; /26 blocks start at 0, 64, 128, 192. 14.24.74.128 is a legal /26 start, so step 2 works.
    - Common mistake: giving B a /25 as well. That would use the whole /24 and leave nothing free, which fails the "maximize remaining space" condition.
 
-8. **What is subnetting? For the network 192.168.1.0/22, how many usable host addresses does it have?** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
+8. **What is subnetting? For the network 192.168.1.0/22, how many usable host addresses does it have?** *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
 
 Answer:
 
@@ -422,7 +422,7 @@ Answer:
 
     - Addresses used = 256 + 256 + 128 + 128 + 64 = 832, leaving 192 addresses (192.168.3.64/26 and 192.168.3.128/25) spare for future growth.
 
-10. **A bank has the network block 192.168.10.0/24. The IT manager wants to divide this into 4 equal subnets.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
+10. **A bank has the network block 192.168.10.0/24. The IT manager wants to divide this into 4 equal subnets.** *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
 (a) How many bits do you need to borrow to make 4 subnets?
 (b) What is the new Subnet Mask in dotted-decimal format?
 (c) Write down the Network Address, the First Usable IP, and the Broadcast Address for the second subnet created. Show your calculation.
@@ -725,7 +725,7 @@ Answer: Given 192.168.10.0/24 (Class C), default mask 255.255.255.0, and we need
    - The **network and broadcast addresses can never be assigned to a device**, which is why the usable count is `2ʰ − 2` and not `2ʰ`.
    - The fastest route is **block size = 256 − 240 = 16**. Once you have that one number, every other answer follows: the block starts, the broadcast is start + 15, and the usable range is everything between.
 
-16. **Calculate the Network address, Broadcast address, Minimum host address, and Maximum host address of the following IP: 192.168.111.165/28** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 239]]*
+16. **Calculate the Network address, Broadcast address, Minimum host address, and Maximum host address of the following IP: 192.168.111.165/28** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 239]*
 
    Answer:
 
@@ -971,7 +971,7 @@ Step 2 – allocate sequentially
    - **Count the subnets from 1, but start the addresses at 0.** The third subnet begins at `64`, not `96` — a very common off-by-one error. Write the list out rather than trying to jump straight to the answer.
    - Borrowing bits always trades **more subnets for fewer hosts each**: here one /16 with 65,534 hosts becomes eight /19s with 8,190 hosts each.
 
-21. **Given IP address 10.10.0.0/16, you have divided the network into eight equal subnets. Find the subnet mask in dotted decimal and CIDR notation. Also find the first and last usable IP address of the third subnet.** *[Dhaka Power Distribution Company (DPDC) Post: Junior Assistant Manager Exam Taker: BUET Date: 27.06.2025 [bitbox it book 83]]*
+21. **Given IP address 10.10.0.0/16, you have divided the network into eight equal subnets. Find the subnet mask in dotted decimal and CIDR notation. Also find the first and last usable IP address of the third subnet.** *[DPDC Junior Assistant Manager 27.06.2025 bitbox it book 83 (ET: BUET)]*
 
 Answer:
 
@@ -1066,7 +1066,7 @@ Answer:
    - **Two addresses in every subnet can never be given to a device** — the all-zeros network ID and the all-ones broadcast. That is where the `− 2` in `2ʰ − 2` comes from.
    - The quickest route: **block size = 256 − (interesting mask octet)**. Here `256 − 240 = 16`, and that single number gives the boundaries, the broadcast, and the host count all at once.
 
-23. **(a) A network has been assigned to the IP address 200.1.2.0/24 It has 3 subnets. Determine the following for each subnet:** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 71]]*
+23. **(a) A network has been assigned to the IP address 200.1.2.0/24 It has 3 subnets. Determine the following for each subnet:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 71 (ET: BPSC)]*
 (i) Total number of IP addresses (ii) Range of usable IP addresses (iii) Network address (iv) Direct broadcast address (v) Limited broadcast address.
 
 Answer:
@@ -1508,7 +1508,7 @@ The four subnets of 192.168.1.0/24
    - **The host address itself is never part of the answer.** Any address from .48 to .63 gives the same network, broadcast and range — the question is really asking "which block does this fall in?"
    - `255.255.255.240` (`/28`, 14 hosts) is one of the most common masks in exam papers, along with `/27` (30 hosts) and `/26` (62 hosts). Learning the block sizes 16, 32 and 64 covers most questions.
 
-33. **Given an IP address: 212.15.180.0/24 and wants to divide into 16 subnet.** *[Financial Reporting Council Bangladesh Assistant Programmer; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [compact it 401]]*
+33. **Given an IP address: 212.15.180.0/24 and wants to divide into 16 subnet.** *[Financial Reporting Council Bangladesh Assistant Programmer 10.05.2024 compact it 401 (ET: FRCB)]*
 a) What will be the subnet mask and how many hosts belongs to every subnet. b) What is the first and last address of first and last subnet address?
 
    Answer:
@@ -1573,7 +1573,7 @@ a) What will be the subnet mask and how many hosts belongs to every subnet. b) W
    - Count the subnets from **1** but start the addresses at **0**. The first subnet is `.0`, not `.16` — the commonest off-by-one error in this question.
    - Borrowing bits always trades **more subnets for fewer hosts each**: one network of 254 becomes 16 networks of 14.
 
-34. **Given the IP address 192.2.1.0/24** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5*8=40 [bitbox it book 386-387]]*
+34. **Given the IP address 192.2.1.0/24** *[BR-Powergen Assistant Engineer 29.03.2024 bitbox it book 386-387 (ET: BUET)]*
 (i) Design subnets for each of the 5 floors in a building. Determine the IP address and IP address range for each subnet. Provide a brief explanation for your subnetting choices. (ii) What is the usable host of the IP address 20.20.20.20/20?
 
 Answer:
@@ -1652,7 +1652,7 @@ Answer:
    - **192.168.x.x is a private range** (RFC 1918), so this block is for internal use only and is never routed on the public internet.
    - The `.0` and `.255` addresses are **reserved in every subnet**, not only in a /24. People sometimes think `.255` is "always the broadcast"; in a /26 the broadcasts are `.63`, `.127`, `.191` and `.255`.
 
-36. **Given a Sub net mask 255.255.255.240 and IP address 192.168.1.50. Then find the network address, usable host range and broadcast address.** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 372]]*
+36. **Given a Sub net mask 255.255.255.240 and IP address 192.168.1.50. Then find the network address, usable host range and broadcast address.** *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 bitbox it book 372 (ET: BUET)]*
 
    Answer:
 
@@ -1711,7 +1711,7 @@ Answer:
    - **The host address is never part of the answer** beyond telling you which block it falls in. Any address from .48 to .63 gives identical results.
    - `255.255.255.240` (/28, 14 hosts) is one of the three masks that appear most often in exam papers, alongside /27 (30 hosts) and /26 (62 hosts).
 
-37. **A device in a network has an IP Address 172.16.128.120/25. Based on this information answer the following: [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 335]]*
+37. **A device in a network has an IP Address 172.16.128.120/25. Based on this information answer the following: [5 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 335 (ET: BPSC)]*
 (i) What is the network address for this network? (ii) What is the maximum number of devices can be connected with this network?
 
    Answer:
@@ -2216,7 +2216,7 @@ Answer:
    - A mask octet is always one of **0, 128, 192, 224, 240, 248, 252, 254, 255** — a run of ones followed by a run of zeros. Any other value (such as 255.255.100.0) is **invalid**.
    - `/22 = 255.255.252.0` and `/24 = 255.255.255.0` differ by 2 bits, which multiplies the host count by 4.
 
-47. **Given IP Address: 192.168.5.154/26, Calculate network address and subnet mask.** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 657 (ET: N/A)]*
+47. **Given IP Address: 192.168.5.154/26, Calculate network address and subnet mask.** *[NSDA Assistant Programmer 04.03.2022 compact it 657 (ET: N/A)]*
 
    Answer:
 
@@ -2274,7 +2274,7 @@ Answer:
    - Compare with the same address under a **/27**: the block size halves to 32, so `.154` would fall in `128–159` instead, with 30 usable hosts. **One bit of prefix halves the block.**
    - `/26` with **62 usable hosts** is the standard mask for a department LAN of up to about 60 machines.
 
-48. **Which subnet mask would be appropriate for address range to submit for up to LANs, with each LAN contains 5 to 26 hosts?** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 659 (ET: N/A)]*
+48. **Which subnet mask would be appropriate for address range to submit for up to LANs, with each LAN contains 5 to 26 hosts?** *[NSDA Assistant Maintenance Engineer 04.03.2022 compact it 659 (ET: N/A)]*
 
    Answer: The appropriate mask is **`255.255.255.224`** (**/27**).
 
@@ -2338,7 +2338,7 @@ Answer:
    - **Always add 2 before rounding up.** A LAN of exactly 30 hosts needs 32 addresses and therefore a /27; a LAN of 31 hosts needs 64 and a /26. Forgetting the +2 is the classic error.
    - If the LANs differ widely in size, **VLSM** is better than one fixed mask — give each LAN only the block it needs instead of /27 for all.
 
-49. **Given IP Address: 192.168.19.24/29, find out the following IP Class & type, Number of Host, Network address, Broadcast address, Wildcard, and Subnet mask.** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 659 (ET: N/A)]*
+49. **Given IP Address: 192.168.19.24/29, find out the following IP Class & type, Number of Host, Network address, Broadcast address, Wildcard, and Subnet mask.** *[NSDA Assistant Maintenance Engineer 04.03.2022 compact it 659 (ET: N/A)]*
 
    Answer:
 
@@ -4307,9 +4307,9 @@ Answer: The address 172.16.2.1/22 is a **host** address. The first job is to fin
 
 85. **Given an IP address 10.2.3.20/22, Find out the number of host and subnet mask.** *[BTCL Assistant Manager (Technical) 2017 compact it 1254 (ET: N/A)]*
 
-**Briefly explain what is meant by NAT. how can NAT help in IP address depletion?** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 42]]*
+**Briefly explain what is meant by NAT. how can NAT help in IP address depletion?** *[BRiCM Assistant Maintenance Engineer 24.02.2025 bitbox it book 42 (ET: BRiCM)]*
 
-**Find Network Address, Broadcast Address, Net mask, valid host of the IP: 192.16.13.0/30.** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 42]]*
+**Find Network Address, Broadcast Address, Net mask, valid host of the IP: 192.16.13.0/30.** *[BRiCM Assistant Maintenance Engineer 24.02.2025 bitbox it book 42 (ET: BRiCM)]*
 
    Answer: *(Three separate questions have been merged into one entry in the paper. All three are answered below.)*
 
@@ -4576,7 +4576,7 @@ Answer: The address 172.16.2.1/22 is a **host** address. The first job is to fin
    - A quick way to recall the three: **one /8, sixteen /16s, and one /16** — 10, 172.16–31, and 192.168.
    - Seeing a `169.254.x.x` address on a PC is a diagnostic in itself: it means **DHCP failed**, and the machine gave itself an APIPA address.
 
-5. **Write down the Private IP address ranges of Class A, Class B, and Class C.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 240]]*
+5. **Write down the Private IP address ranges of Class A, Class B, and Class C.** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 240]*
 
    Answer: Defined under **RFC 1918**, these ranges are reserved for internal networks and are **never routed on the public internet**.
 
@@ -4854,7 +4854,7 @@ Answer:
    - 16.7 million addresses in one block — **nearly four times the size of the other two private ranges combined**.
    - It is still a **private** range: these addresses never appear on the public internet, and NAT must translate them on the way out.
 
-11. **Mention the public and private address ranges of IPv4 for class A, class B and class C.** *[National Skills Development Authority – NSDA Post: Assistant Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:100 GK:60, T:40 [bitbox it book 378]]*
+11. **Mention the public and private address ranges of IPv4 for class A, class B and class C.** *[NSDA Assistant Programmer 10.03.2024 bitbox it book 378 (ET: NSDA)]*
 
    Answer:
 
@@ -4925,7 +4925,7 @@ Answer: The primary motivation was the rapid `exhaustion of IPv4 address space c
    - Route aggregation (supernetting) merges many small blocks into one advertisement, shrinking global routing tables.
    - Standardised in RFC 1519 (1993), together with NAT and later IPv6 as the long-term fix.
 
-13. **(খ) Classful এবং Classless IP address এর পার্থক্য কী? নিচের IP গুলোর Class নির্ণয় করুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+13. **(খ) Classful এবং Classless IP address এর পার্থক্য কী? নিচের IP গুলোর Class নির্ণয় করুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 i) 00000001 00001011 00001011 11101111
 ii) 211.10.15.4
 
@@ -5193,7 +5193,7 @@ Answer:
    - Classes **D and E have no default mask**, because they are not used for host addressing — D is multicast, E is reserved.
    - A valid mask is always a **run of 1s followed by a run of 0s**, so each octet can only be 0, 128, 192, 224, 240, 248, 252, 254 or 255. Anything else is not a mask.
 
-21. **In IPv4 show the network address and host address range of class A, B and C.** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 656 (ET: N/A)]*
+21. **In IPv4 show the network address and host address range of class A, B and C.** *[NSDA Assistant Programmer 04.03.2022 compact it 656 (ET: N/A)]*
 
 Answer:
 
@@ -5209,7 +5209,7 @@ Answer:
    - Class D (224–239) is multicast and Class E (240–255) is reserved, so neither has a host range.
    - In every class the all-zeros host part is the network address and the all-ones host part is the broadcast address, which is why 2 is subtracted.
 
-22. **Mention the maximum number of networks and hosts used in Class A, B and C networks.** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 659 (ET: N/A)]*
+22. **Mention the maximum number of networks and hosts used in Class A, B and C networks.** *[NSDA Assistant Maintenance Engineer 04.03.2022 compact it 659 (ET: N/A)]*
 
    Answer:
 
@@ -5865,7 +5865,7 @@ Answer: The loopback address of a computer is **`127.0.0.1`**.
    - If `ping 127.0.0.1` succeeds but the internet does not work, the stack is fine and the fault lies further out — in the cable, the gateway or DNS.
    - 127.0.0.1 is not a private address in the RFC 1918 sense; it is a reserved special-purpose address.
 
-12. **Define the states of the DNS (Domain Name System). How does DNS resolve a domain name into an IP address?** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 224-225]]*
+12. **Define the states of the DNS (Domain Name System). How does DNS resolve a domain name into an IP address?** *[Senior Officer (IT) 17.10.2015 bitbox it book 224-225]*
 
 Answer: The Domain Name System (DNS) is a hierarchical, decentralized naming system that resolves human-readable domain names (e.g., `www.example.com`) into machine-routable IP addresses.
 
@@ -5974,7 +5974,7 @@ The OSI model has 7 layers. Their work and their overall role are as follows.
    - Teaching and design – it is the common vocabulary engineers use to describe networks.
    - Encapsulation – as data goes down the stack each layer adds its own header; on the receiving side each layer removes its own header. Every layer talks logically to its peer layer on the other machine.
 
-4. **(b) Name the OSI layers and give one example of a cyber threat at any tree of those layers.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
+4. **(b) Name the OSI layers and give one example of a cyber threat at any tree of those layers.** *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
 
 Answer:
 
@@ -6001,7 +6001,7 @@ Cyber threats at three of those layers:
    - The question asks for threats at **three** layers only — three clear examples with a defence each is a full answer.
    - A single attack can appear at more than one layer. A DDoS, for example, can be a SYN flood at Layer 4 or an HTTP GET flood at Layer 7.
 
-5. **What is the OSI model? Explain the functions of each layer with examples.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
+5. **What is the OSI model? Explain the functions of each layer with examples.** *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
 
 Answer:
 
@@ -7559,7 +7559,7 @@ Answer: The OSI model has `7 layers` and the TCP/IP model has `4 layers`.
 
 7. **Explain: ISO, OSI and TCP/IP model with figure.** *[ICT Ministry Assistant Programmer 2017 compact it 1241-1242 (ET: N/A)]*
 
-**Explain Functionality of OSI reference model.** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 40]]*
+**Explain Functionality of OSI reference model.** *[BRiCM Assistant Maintenance Engineer 24.02.2025 bitbox it book 40 (ET: BRiCM)]*
 
 Answer:
 
@@ -7626,7 +7626,7 @@ Mapping and comparison
 
 ### Off-topic / Misplaced Content (5)
 
-1. **Add suitable prepositions (২টি বাক্য দেওয়া হয়).** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 238]]*
+1. **Add suitable prepositions (২টি বাক্য দেওয়া হয়).** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 238]*
 
 Answer: (This is an English grammar question that appears inside the networks paper.)
 
@@ -7657,7 +7657,7 @@ Answer: (This is an English grammar question that appears inside the networks pa
    - "Comparative-looking" Latin words — senior, junior, superior, inferior, prior, posterior — take **to**, never *than*.
    - For time: `at` for a clock time, `on` for a day or date, `in` for a month, year or long period.
 
-2. **(b) Given following values:** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 70]]*
+2. **(b) Given following values:** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 70 (ET: BPSC)]*
 True Positive (TP) = 560 True Negative (TN) = 330 False Positive (FP) = 60 False Negative (FN) = 50 Calculate the following: (i) Accuracy (ii) Precision (iii) Recall (iv) F1 Score
 
 Answer: (This is a machine-learning evaluation question that appears inside the networks paper.)
@@ -7702,7 +7702,7 @@ Answer: (This is a machine-learning evaluation question that appears inside the 
    - The F1 shortcut `2TP / (2TP + FP + FN)` avoids rounding errors — use it instead of plugging in rounded precision and recall.
    - Accuracy alone can lie when one class dominates. If 99 out of 100 samples were negative, always answering "negative" would score 99% accuracy and be useless. That is why precision, recall and F1 are reported together.
 
-3. **Preposition:** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 376]]*
+3. **Preposition:** *[NSDA Programmer 10.03.2024 bitbox it book 376 (ET: NSDA)]*
 
 Answer: (This is an English grammar question that appears inside the networks paper.)
 
@@ -7743,7 +7743,7 @@ Answer: (This is an English grammar question that appears inside the networks pa
    - The "comparative" Latin adjectives — senior, junior, superior, inferior, prior — take **to**, never *than*.
    - A preposition is always followed by a noun, pronoun or gerund (-ing form), never a plain verb: *prevent him from going*, not *from go*.
 
-4. **Given a positive integer N, return the \text{N}^\text{th} row of Pascal's triangle. (Pascal's triangle is a triangular array of the binomial coefficients formed by summing up the elements or previous row.** *[ICB - Standard Aptitude Test (SAT) Post: Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Time: 1.00 Hours [bitbox it book 324]]*
+4. **Given a positive integer N, return the \text{N}^\text{th} row of Pascal's triangle. (Pascal's triangle is a triangular array of the binomial coefficients formed by summing up the elements or previous row.** *[ICB Standard Aptitude Test (SAT) Assistant Programmer 01.01.2024 bitbox it book 324 (ET: FBS, DU)]*
 
 Answer: (This is a programming question that appears inside the networks paper.)
 
@@ -7796,7 +7796,7 @@ Answer: (This is a programming question that appears inside the networks paper.)
    - Multiply **before** dividing. `row[-1] * (n-k) // k` is always exact because the product is divisible by k; doing the division first would lose precision.
    - Watch the indexing. With this 1-indexed version, N = 5 gives `[1, 4, 6, 4, 1]` — the row of C(4, k). If the question uses 0-indexing, row 5 would be `[1, 5, 10, 10, 5, 1]`. Say which convention you used.
 
-5. **Write a Java class named BankAccount having the following: Private fields: account_name, account_number, balance (encapsulation), Methods: deposit(), withdraw(), display(). Show code with access control and method implementation.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 226-228]]*
+5. **Write a Java class named BankAccount having the following: Private fields: account_name, account_number, balance (encapsulation), Methods: deposit(), withdraw(), display(). Show code with access control and method implementation.** *[Senior Officer (IT) 17.10.2015 bitbox it book 226-228]*
 
 Answer: (This is a Java / OOP question that appears inside the networks paper.) The class below shows **encapsulation**: the data is `private`, so nothing outside the class can touch the balance directly; it can only be changed through the `public` methods, which check the amount first.
 
@@ -8027,7 +8027,7 @@ Answer: PDU stands for `Protocol Data Unit` — the name given to a unit of data
 
 ## Networking Fundamentals & Terminology (32)
 
-1. **Define Computer Network. Describe different types of Computer Networks.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
+1. **Define Computer Network. Describe different types of Computer Networks.** *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
 
 Answer: A computer network is a collection of two or more autonomous computing devices connected by a transmission medium and following common protocols, so that they can exchange data and share resources.
 
@@ -8054,7 +8054,7 @@ Types by geographical area
 
    *The classification is simply one of distance: PAN around one person, LAN inside one building, MAN across a city, WAN across countries. The internet is the largest WAN of all. (Diagram: GeeksforGeeks, "Types of Computer Networks".)*
 
-2. **(ক) IP address এবং MAC Address- এর মাঝে তুলনা করুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+2. **(ক) IP address এবং MAC Address- এর মাঝে তুলনা করুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Both are addresses, but they answer different questions: the **MAC address** says *which physical card*, and the **IP address** says *which network and which host on it*.
 
@@ -8089,7 +8089,7 @@ Answer: (Answered in English, as required for IT topics.) Both are addresses, bu
    - An IP address alone cannot be delivered on Ethernet: the NIC only reads MAC addresses, which is why **ARP** exists.
    - "MAC addresses can never change" is only half true — the burned-in address is permanent, but software can override it (MAC spoofing).
 
-3. **(ক) সংজ্ঞা লিখুন: (i) Propagation delay, (ii) Transmission delay.** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+3. **(ক) সংজ্ঞা লিখুন: (i) Propagation delay, (ii) Transmission delay.** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -9124,7 +9124,7 @@ Answer:
    ```
    - Note the pattern: the client makes one recursive query; the resolver does the iterative work of walking down the hierarchy.
 
-10. **a. What is SQL, b. What is API c. What is recursion d. DNS port number?** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 91-92]]*
+10. **a. What is SQL, b. What is API c. What is recursion d. DNS port number?** *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 91-92 (ET: IBA)]*
 
 Answer:
 
@@ -9213,7 +9213,7 @@ Answer: DHCP works through a four-step exchange known as `DORA` — Discover, Of
    - DHCP has no authentication. A rogue server can hand out a false gateway and become a man in the middle; DHCP snooping on the switch blocks offers from untrusted ports.
    - DHCP starvation exhausts the pool with forged MAC addresses; port security limits the number of MACs per port.
 
-12. **What is DNS? What is forward and reverse lookup DNS?** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 658 (ET: N/A)]*
+12. **What is DNS? What is forward and reverse lookup DNS?** *[NSDA Assistant Maintenance Engineer 04.03.2022 compact it 658 (ET: N/A)]*
 
 Answer:
 
@@ -9244,7 +9244,7 @@ Answer:
 
    *Forward lookup asks "what is the IP for this name"; reverse lookup asks "what name owns this IP" and uses the special `in-addr.arpa` zone. (Diagram: GeeksforGeeks, "Domain Name System (DNS)".)*
 
-13. **What is ICMP, SMTP, POP server, Boot loader and Clustering?** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 659 (ET: N/A)]*
+13. **What is ICMP, SMTP, POP server, Boot loader and Clustering?** *[NSDA Assistant Maintenance Engineer 04.03.2022 compact it 659 (ET: N/A)]*
 
 Answer:
 
@@ -9590,7 +9590,7 @@ Difference between a DNS server and a cache
 
 26. **Write short notes on DHCP and SMTP.** *[Bangladesh Bank Assistant Maintenance Engineer 2017 compact it 1227 (ET: N/A)]*
 
-**What is the DHCP in computer networking? What is the purpose of DHCP in network.** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 41]]*
+**What is the DHCP in computer networking? What is the purpose of DHCP in network.** *[BRiCM Assistant Maintenance Engineer 24.02.2025 bitbox it book 41 (ET: BRiCM)]*
 
 Answer:
 
@@ -10100,7 +10100,7 @@ Answer:
 
 19. **Describe about Hub, Switch and Router.** *[BPDB Assistant Engineer (CSE) 2018 compact it 1214 (ET: N/A)]*
 
-**Two math from data communication (forget it)** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 42]]*
+**Two math from data communication (forget it)** *[BRiCM Assistant Maintenance Engineer 24.02.2025 bitbox it book 42 (ET: BRiCM)]*
 
 Answer:
 
@@ -10137,7 +10137,7 @@ Answer:
 
 ### Off-topic / Misplaced (4)
 
-1. **(ক) একটি বিদ্যালয়ে প্রত্যেকে ১০পয়সা করে চাঁদা দিলে ৯০ টাকা হয়।কতজন শিক্ষার্থী ছিলো?** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 92]]*
+1. **(ক) একটি বিদ্যালয়ে প্রত্যেকে ১০পয়সা করে চাঁদা দিলে ৯০ টাকা হয়।কতজন শিক্ষার্থী ছিলো?** *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 92 (ET: IBA)]*
 (খ) a+b=7, ab=10 হলে (1/a^2 + 1/b^2) এর মান কত? __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
 
 Answer: (এটি গণিতের প্রশ্ন, নেটওয়ার্কিং-এর ফাইলে ভুল করে এসেছে।)
@@ -10180,7 +10180,7 @@ Answer: (এটি গণিতের প্রশ্ন, নেটওয়া�
    - একইভাবে $\frac{1}{a} + \frac{1}{b} = \frac{a+b}{ab} = \frac{7}{10}$ এবং $a - b = \sqrt{(a+b)^2 - 4ab} = \sqrt{49-40} = 3$।
    - এখানে $a, b$ হলো $x^2 - 7x + 10 = 0$ সমীকরণের মূল, অর্থাৎ $a = 5, b = 2$। যাচাই: $\frac{1}{25} + \frac{1}{4} = \frac{4+25}{100} = \frac{29}{100}$ ✓
 
-2. **(ক) চীন, যুক্তরাষ্ট্র, জাপান ও কানাডা এদের মধ্যে কে G-7 এর সদস্য নয়।** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 92]]*
+2. **(ক) চীন, যুক্তরাষ্ট্র, জাপান ও কানাডা এদের মধ্যে কে G-7 এর সদস্য নয়।** *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 92 (ET: IBA)]*
 (খ) chat gpt এর প্রতিষ্ঠাতা কে? __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
 
 (গ) Nam, Asian, oic এর মধ্যে বাংলাদেশ কোনটির সদস্য নয়। __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
@@ -10208,7 +10208,7 @@ Answer:
    - (জ) বাংলাদেশ সংবিধানের ১১৮ নং অনুচ্ছেদ অনুযায়ী প্রধান নির্বাচন কমিশনার ও অন্যান্য নির্বাচন কমিশনারদের রাষ্ট্রপতি নিয়োগ প্রদান করেন।
    - (ঝ) বাংলাদেশ জাতীয় নারী ফুটবল দল সাফ নারী চ্যাম্পিয়নশিপ (SAFF Women's Championship) এবং এএফসি উইমেন্স এশিয়ান কাপ বাছাইপর্বের জন্য নির্বাচিত হয়েছে।
 
-3. **(ক) থ্রি জিরো তত্ত্বের উদ্ভাবক কে? সংক্ষেপে লিখ।** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 92]]*
+3. **(ক) থ্রি জিরো তত্ত্বের উদ্ভাবক কে? সংক্ষেপে লিখ।** *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 92 (ET: IBA)]*
 (খ) STP কত সালে প্রনয়ন করা হয়? এর সাথে মেট্রোরেলের সম্পর্ক কি? __(Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15) [bitbox it book 92]__
 
 Answer: (এটি সাধারণ জ্ঞানের প্রশ্ন, নেটওয়ার্কিং-এর ফাইলে ভুল করে এসেছে।)
@@ -10245,7 +10245,7 @@ Answer: (এটি সাধারণ জ্ঞানের প্রশ্ন, 
    - সংক্ষিপ্ত উত্তর: **STP প্রণীত হয় ২০০৫ সালে; মেট্রোরেল (MRT) নির্মাণের সুপারিশ ও মহাপরিকল্পনা এসেছে এই STP ও এর সংশোধিত রূপ RSTP (২০১৫) থেকে।**
    - STP-এর বাস্তবায়নকারী ও সমন্বয়কারী সংস্থা **DTCA**, আর মেট্রোরেল নির্মাণ ও পরিচালনার দায়িত্বে **DMTCL (ঢাকা ম্যাস ট্রানজিট কোম্পানি লিমিটেড)**।
 
-4. **(c) Define context switch with proper example.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 73]]*
+4. **(c) Define context switch with proper example.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 73 (ET: BPSC)]*
 
 Answer: (This is an operating-systems question that appears inside the networks paper.)
 
@@ -10298,7 +10298,7 @@ Answer: (This is an operating-systems question that appears inside the networks 
 
 ### Network Topology (1)
 
-1. **What is the topology in data communication? What are the differences between Bus, Ring, Tree & star topology?** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 515]]*
+1. **What is the topology in data communication? What are the differences between Bus, Ring, Tree & star topology?** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 515 (ET: ANZA)]*
 
 Answer:
    Network Topology refers to the schematic layout and geometric arrangement of connected nodes (computers, printers) and communication links in a data communication network.
@@ -10414,7 +10414,7 @@ Answer:
    - Core idea: TCP guarantees delivery and pays for it in speed and overhead; UDP gives up the guarantee to gain speed and simplicity.
    - Choose TCP when every byte matters (file transfer, web pages, email). Choose UDP when timeliness matters more than completeness (live voice, video, DNS queries, gaming).
 
-4. **Write the difference between TCP and UDP.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer (TW), Assistant Network Engineer Marks: 80; Date: 18 Oct 2025 [bitbox it book 241]]*
+4. **Write the difference between TCP and UDP.** *[BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025 bitbox it book 241]*
 
 Answer:
 
@@ -10428,7 +10428,7 @@ Answer:
 | Flow & Congestion Control | Implements windowing, flow control, and adaptive congestion avoidance | No flow or congestion control mechanisms |
 | Protocols / Applications | HTTP/HTTPS, FTP, SMTP, SSH | DNS, DHCP, VoIP, Video Streaming, Online Gaming |
 
-5. **(b) Draw the diagram of TCP/IP protocol suite and mention the name of protocols used in different layers of TCP/IP.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 71]]*
+5. **(b) Draw the diagram of TCP/IP protocol suite and mention the name of protocols used in different layers of TCP/IP.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 71 (ET: BPSC)]*
 
 Answer:
 
@@ -10547,7 +10547,7 @@ Services that use UDP
    - DNS — UDP 53 for normal queries, TCP 53 for zone transfers and responses over 512 bytes.
    - HTTP/3 — runs over QUIC, which is built on UDP but adds its own reliability.
 
-8. **a) Explain Three-Way Handshaking in TCP Protocol.** *[National Skills Development Authority – NSDA Post: Assistant Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:100 GK:60, T:40 [bitbox it book 379]]*
+8. **a) Explain Three-Way Handshaking in TCP Protocol.** *[NSDA Assistant Programmer 10.03.2024 bitbox it book 379 (ET: NSDA)]*
 
 Answer:
    The TCP Three-Way Handshake is the connection establishment mechanism used by TCP to synchronize sequence numbers and establish a reliable, full-duplex communication channel between client and server before data transmission begins.
@@ -10584,7 +10584,7 @@ Answer:
 
    *A half-open connection — SYN received but the final ACK never sent — is exactly what a SYN-flood attack exploits. (Diagram: GeeksforGeeks, "TCP 3-Way Handshake Process".)*
 
-9. **b) Draw the TCP/IP and OSI reference Model diagram.** *[National Skills Development Authority – NSDA Post: Assistant Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:100 GK:60, T:40 [bitbox it book 379]]*
+9. **b) Draw the TCP/IP and OSI reference Model diagram.** *[NSDA Assistant Programmer 10.03.2024 bitbox it book 379 (ET: NSDA)]*
 
 Answer: The two models side by side, showing which OSI layers map onto which TCP/IP layer.
 
@@ -10638,7 +10638,7 @@ Answer: The two models side by side, showing which OSI layers map onto which TCP
    - The TCP/IP Application layer alone does the work of three OSI layers, which is why "layer 7" in practice often means "anything above TCP".
    - Some books draw TCP/IP with 5 layers by splitting Network Access back into Data Link and Physical. Either version is accepted if the mapping is consistent.
 
-10. **Write the full form of the protocols: NAT, DHCP, MAC, TCP-IP, HTTPS** *[National Skills Development Authority – NSDA Post: Assistant Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:100 GK:60, T:40 [bitbox it book 379]]*
+10. **Write the full form of the protocols: NAT, DHCP, MAC, TCP-IP, HTTPS** *[NSDA Assistant Programmer 10.03.2024 bitbox it book 379 (ET: NSDA)]*
 
    Answer:
 
@@ -10808,7 +10808,7 @@ Answer:
 
    - Uses: DNS, DHCP, TFTP, SNMP, NTP, RTP for voice and video, online games, and QUIC.
 
-14. **Differecne between TCP and UDP.** *[NSDA Assistant Maintenance Engineer Date: 04-03-2022 compact it 658 (ET: N/A)]*
+14. **Differecne between TCP and UDP.** *[NSDA Assistant Maintenance Engineer 04.03.2022 compact it 658 (ET: N/A)]*
 
 Answer:
 
@@ -11084,9 +11084,9 @@ Answer:
 
 22. **Write down difference between TCP and UDP with write down some TCP and UDP protocols.** *[Dutch Bangla Bank Assistant Network/Hardware Engineer 2019 compact it 1160 (ET: BUET)]*
 
-**Explain Three-Way Handshaking in TCP Protocol.** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 39]]*
+**Explain Three-Way Handshaking in TCP Protocol.** *[BRiCM Assistant Maintenance Engineer 24.02.2025 bitbox it book 39 (ET: BRiCM)]*
 
-**Using the TCP/IP model, match each device and protocol to its appropriate layer and explain how they work together to enable communication between two computers on the internet.** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 39]]*
+**Using the TCP/IP model, match each device and protocol to its appropriate layer and explain how they work together to enable communication between two computers on the internet.** *[BRiCM Assistant Maintenance Engineer 24.02.2025 bitbox it book 39 (ET: BRiCM)]*
 Devices: Router, Switch, Network Interface Card (NIC), Web Server. Protocols: HTTP, TCP, IP, Ethernet
 
 Answer:
@@ -11900,7 +11900,7 @@ Answer:
 
 ### Off-topic Math Problem (1)
 
-1. **The trip from Dhata to Rajshahi takes 4\frac{1}{2} hours when travelling at a constant speed of 70 miles per hour. How long, in hours, does the trip take when travelling at a constant speed of 60 miles per hour.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 357]]*
+1. **The trip from Dhata to Rajshahi takes 4\frac{1}{2} hours when travelling at a constant speed of 70 miles per hour. How long, in hours, does the trip take when travelling at a constant speed of 60 miles per hour.** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 357 (ET: ANZA)]*
 
 Answer: (This is an arithmetic question that appears inside the networks paper.)
 
@@ -12424,7 +12424,7 @@ Comparison
 
 ### Off-topic / Misplaced (6)
 
-1. **Consider the following C Program. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 310]]*
+1. **Consider the following C Program. (05)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 310]*
 ```c
 #include <stdio.h>
 
@@ -12473,7 +12473,7 @@ Answer: (This is a C programming question that appears inside the networks paper
    - `n -= n1` means `n = n - n1`.
    - Never write something like `m = m++ + ++m;` in real code — using and changing the same variable twice in one expression is **undefined behaviour** in C, and different compilers give different answers.
 
-2. **(c) Explain the rule of BIOS (Basic Input Output System) in the boot process of a PC. Describe the steps involved in booting a computer from power on to loading the operating system.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 66]]*
+2. **(c) Explain the rule of BIOS (Basic Input Output System) in the boot process of a PC. Describe the steps involved in booting a computer from power on to loading the operating system.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 66 (ET: BPSC)]*
 
 Answer:
    The BIOS (Basic Input/Output System) is firmware stored in non-volatile ROM/Flash memory on the motherboard that initializes, tests system hardware, and loads the operating system bootloader during computer startup.
@@ -12486,7 +12486,7 @@ Answer:
    - 5. Loading the Bootloader: BIOS reads the first sector (Master Boot Record - MBR / sector 0) of the selected boot drive into RAM at memory address `0x7C00` and executes it.
    - 6. OS Kernel Initialization: The bootloader (e.g., GRUB or Windows Boot Manager) loads the OS kernel and essential device drivers into RAM, transferring execution control to the Operating System.
 
-3. **Write a program for sum of digits of a number. Without using library function other than basic input output.** *[Financial Reporting Council Bangladesh Post: Junior IT Manager; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [compact it 402]]*
+3. **Write a program for sum of digits of a number. Without using library function other than basic input output.** *[Financial Reporting Council Bangladesh Junior IT Manager 10.05.2024 compact it 402 (ET: FRCB)]*
 
 Answer: (This is a C programming question that appears inside the networks paper.)
 
@@ -12552,7 +12552,7 @@ Answer: (This is a C programming question that appears inside the networks paper
    - The `temp == 0` case must be handled, otherwise the `while` loop never runs and the answer for input 0 is still correct here only because `sum` was initialised to 0.
    - A recursive version is also accepted: `int ds(long long n){ return n == 0 ? 0 : n % 10 + ds(n / 10); }`.
 
-4. **Solve the following problem:** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5*8=40 [bitbox it book 387]]*
+4. **Solve the following problem:** *[BR-Powergen Assistant Engineer 29.03.2024 bitbox it book 387 (ET: BUET)]*
 What is the output of V_o, and I_D
 
 Answer: (This is an electronics question that appears inside the networks paper. **The circuit diagram is missing from the question text**, so the standard single-diode series circuit is solved below, with the method stated so it can be applied to whatever circuit was printed on the paper.)
@@ -12592,7 +12592,7 @@ Answer: (This is an electronics question that appears inside the networks paper.
    - For a **reverse-biased** diode, treat it as an open circuit: $I_D \approx 0$ (only a tiny leakage current) and $V_o = 0$ across the resistor.
    - This "constant voltage drop" model (0.7 V for silicon) is the one expected in exams. The ideal-diode model uses 0 V, and the full Shockley equation is only needed for precise analysis.
 
-5. **What is the output of the following program? Also explain the output.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 352-353]]*
+5. **What is the output of the following program? Also explain the output.** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 352-353 (ET: ANZA)]*
 ```cpp
 #include <iostream>
 using namespace std;
@@ -12624,7 +12624,7 @@ Answer:
    - Phase 2 (Unwinding / Return phase): As the call stack unwinds in Last-In-First-Out (LIFO) order, the second print statement `cout << n << " ";` executes for $n = 1, 2, 3, 4, 5$, printing `1 2 3 4 5 `.
    - Combined complete output is `5 4 3 2 1 1 2 3 4 5 `.
 
-6. **b) After compiling and executing the following code what will be the output?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 340]]*
+6. **b) After compiling and executing the following code what will be the output?** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 340 (ET: BPSC)]*
 Output: The recursive function is: F(n) = F(n-1)+F(n-2); with F(0)=0, F(1)=1
 
 Answer: (This is a recursion question that appears inside the networks paper.)
@@ -12676,7 +12676,7 @@ Answer: (This is a recursion question that appears inside the networks paper.)
 
 ## Wireless Networks & IoT (mmWave) (19)
 
-1. **Describe Wi-Fi, Bluetooth, and WiMAX.** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
+1. **Describe Wi-Fi, Bluetooth, and WiMAX.** *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
 
 Answer:
 
@@ -13267,7 +13267,7 @@ Answer:
    - This **n − 1** rule applies to **FDM** only. In **TDM** the channels share the whole bandwidth and take turns in time, so no guard *bands* are needed — though guard *times* serve the same purpose.
    - The general formula: **`Total BW = n × channel BW + (n − 1) × guard band`**.
 
-2. **ব্যান্ডউইথ (Bandwidth) বলতে কী বুঝায়?** *[সাধারণ জ্ঞান: বিজ্ঞান ও প্রযুক্তি, বিষয় কোড: ১০৪, মান: ৪০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+2. **ব্যান্ডউইথ (Bandwidth) বলতে কী বুঝায়?** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.)
 
@@ -13847,7 +13847,7 @@ Answer:
 
 18. **Figure shows synchronous TOM with a data stream for each input and one data stream for the output. The unit of data is 1bit. Find (a) the input bit duration (b) the output bit duration (c) the output bit rate and (d) the output frame rate.** *[Janata Bank Ltd Senior Officer ( Assistant Network Engineer) 2020 compact it 1009 (ET: N/A)]*
 
-**A file of 10 MB needs to be sent over a network link with a bandwidth of 5 Mbps. Calculate: How long will it take to transmit the file? And What is the transmission delay if the propagation delay is 20 ms?** *[BRiCM Assistant Maintenance Engineer; Date: 24 Feburary, 2025 Exam Taker: BRiCM; Exam Type: Written [bitbox it book 42]]*
+**A file of 10 MB needs to be sent over a network link with a bandwidth of 5 Mbps. Calculate: How long will it take to transmit the file? And What is the transmission delay if the propagation delay is 20 ms?** *[BRiCM Assistant Maintenance Engineer 24.02.2025 bitbox it book 42 (ET: BRiCM)]*
 
 Answer: The figure was not printed with the question. The standard version of this problem uses three input sources of 1 kbps each with a 1-bit interleaving unit, and the general formulas are given so any figure can be solved.
 
@@ -13895,7 +13895,7 @@ Answer: The figure was not printed with the question. The standard version of th
 
 ### Off-topic Math Problem (1)
 
-1. **What are the propagation time and the transmission time for a 2.5-Kbyte message and if the bandwidth of the network is 1Gbps? Assume that the distance between the sender and the receiver is 12,000 km and that light travels at 2.4*10^8 m/s.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 317]]*
+1. **What are the propagation time and the transmission time for a 2.5-Kbyte message and if the bandwidth of the network is 1Gbps? Assume that the distance between the sender and the receiver is 12,000 km and that light travels at 2.4*10^8 m/s.** *[ICB Asset Management Company Ltd. Assistant Programmer 01.01.2024 bitbox it book 317 (ET: FBS, DU)]*
 
 Answer:
 
@@ -14487,7 +14487,7 @@ Translation table structure
 
 ### Off-topic (English/GK/math) (4)
 
-1. **Prove that n^2 < 2^n, for all natural number n \ge 5.** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 398]]*
+1. **Prove that n^2 < 2^n, for all natural number n \ge 5.** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 398 (ET: JOCL)]*
 
 Answer:
    We prove the inequality $n^2 < 2^n$ for all natural numbers $n \ge 5$ by Mathematical Induction.
@@ -14515,7 +14515,7 @@ Answer:
    Conclusion:
    - By the Principle of Mathematical Induction, $n^2 < 2^n$ is true for all natural numbers $n \ge 5$.
 
-2. **Read the following passage and answer the questions that follow:** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 329-330]]*
+2. **Read the following passage and answer the questions that follow:** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 329-330 (ET: BPSC)]*
 “The acquisition of knowledge is one of the most essential things of life. Man is not only a being, he is a being with mind, conscience and intelligence. These faculties of his mind can be made to grow and develop only with patience and knowledge. Where the universe is concerned, knowledge means knowing man, nature and the universe and their relationship. Man is born ignorant of the knowledge of the world. But he can attain it through learning and education. If man is capable of it in the future, he must attain the truth from man himself. Will he use his power cleverly? Philosophy should make it known that the truth can be revealed only when the tyranny of prejudice and blind traditions is broken away. And if philosophy can help us feel the value of true things, then it can bring light into a world of darkness.” Questions: (2 \times 5 = 10) (a) Why is the acquisition of knowledge essential? (b) How can knowledge grow? (c) Who is the being with mind, conscience and intelligence? (d) Where does the future danger to man come from? (e) How can philosophy bring light into a world of darkness?
 
 Answer:
@@ -14525,7 +14525,7 @@ Answer:
    - (d) The future danger comes from whether man will use his acquired power and knowledge cleverly or fall victim to blind traditions and misuse of power.
    - (e) Philosophy brings light into a world of darkness by breaking away the tyranny of prejudices and blind traditions, revealing truth, and illuminating the value of true things.
 
-3. **জাতীয় ক্রীড়া পরিষদ (National Sports Council) কী? এর দায়িত্ব কী?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 330]]*
+3. **জাতীয় ক্রীড়া পরিষদ (National Sports Council) কী? এর দায়িত্ব কী?** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 330 (ET: BPSC)]*
 
 Answer: (এটি সাধারণ জ্ঞানের প্রশ্ন, নেটওয়ার্কিং-এর ফাইলে ভুল করে এসেছে।)
 
@@ -14550,7 +14550,7 @@ Answer: (এটি সাধারণ জ্ঞানের প্রশ্ন, 
    - জাতীয় ক্রীড়া পরিষদ (NSC) আর **বাংলাদেশ অলিম্পিক অ্যাসোসিয়েশন (BOA)** এক নয় — NSC সরকারি সংস্থা, BOA আন্তর্জাতিক অলিম্পিক কমিটির অধীন বেসরকারি সংগঠন।
    - সদর দপ্তর ঢাকায়, বঙ্গবন্ধু জাতীয় স্টেডিয়াম চত্বরে।
 
-4. **NATO কী? এর সদস্য রাষ্ট্রসমূহের মধ্যে বর্তমান বিশ্ব প্রেক্ষাপটে কী ধরনের বিভক্তি লক্ষ্য করা যায়?** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 330]]*
+4. **NATO কী? এর সদস্য রাষ্ট্রসমূহের মধ্যে বর্তমান বিশ্ব প্রেক্ষাপটে কী ধরনের বিভক্তি লক্ষ্য করা যায়?** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 330 (ET: BPSC)]*
 
 Answer: (এটি আন্তর্জাতিক বিষয়াবলির প্রশ্ন, নেটওয়ার্কিং-এর ফাইলে ভুল করে এসেছে।)
 
@@ -16534,7 +16534,7 @@ Answer:
    - Identify first **which quantity is being asked for**, then write the matching formula before substituting anything. Most lost marks come from unit conversion — MB to bits, kHz to Hz, ms to seconds — not from the formula.
    - **Convert any dB value to a plain ratio before using Shannon's formula.**
 
-9. **(গ) Data communication-এর সাপেক্ষে bandwidth এবং troughput এর সংজ্ঞা লিখুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+9. **(গ) Data communication-এর সাপেক্ষে bandwidth এবং troughput এর সংজ্ঞা লিখুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer:
 
@@ -17464,7 +17464,7 @@ Answer:
    - Step 6 — Duplicate Address Detection on the new global address, for the same reason as step 2.
    - Step 7 — The address becomes valid and the host installs the router's link-local address as its default gateway. If the O flag was set, the host also asks a DHCPv6 server for the DNS server address, since basic SLAAC does not supply DNS information.
 
-4. **(a) What are the differences between IPv4 and IPv6, and why is IPv6 considered more secure?** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
+4. **(a) What are the differences between IPv4 and IPv6, and why is IPv6 considered more secure?** *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
 
 Answer:
 
@@ -20434,7 +20434,7 @@ Answer:
 
 ## Switching Techniques (Circuit vs Packet Switching) (5)
 
-1. **Why is packet switching more suitable for internet communication?** *[NPCBL Sub Assistant Engineer: Cyber Security Analyst Date: 11 July 2026 (ET: N/A)]*
+1. **Why is packet switching more suitable for internet communication?** *[NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026 (ET: N/A)]*
 
 Answer:
 
@@ -20477,7 +20477,7 @@ Answer:
 
    *The whole path is booked in advance and held even while nobody is speaking. Packet switching reserves nothing: each packet is forwarded independently and the line is shared, which is why the internet is packet-switched. (Diagram: GeeksforGeeks, "Circuit Switching in Computer Network".)*
 
-3. **(c) Compare circuit switching and packet switching.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1353 (ET: N/A)]*, *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 72]]*
+3. **(c) Compare circuit switching and packet switching.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025 compact it 1353 (ET: N/A)]*, *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 72 (ET: BPSC)]*
 
 Answer:
 

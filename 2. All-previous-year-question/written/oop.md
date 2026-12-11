@@ -30,7 +30,7 @@
 
 3. **Difference between Compile time polymorphism & Run time polymorphism.** *[RAKUB Assistant Network Engineer 05-06-2026]*
 
-4. **What is Object-Oriented Programming (OOP)? What are the main principles of OOP? What is the difference between Method Overloading and Method Overriding?** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
+4. **What is Object-Oriented Programming (OOP)? What are the main principles of OOP? What is the difference between Method Overloading and Method Overriding?** *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
 
 5. **What is polymorphism?** *[BARI Assistant Maintenance Engineer 15.11.2025 compact it 1451 (ET: N/A)]*
 
@@ -270,7 +270,7 @@ Public class class B extends class A {
 
 ### OOP Concepts (Polymorphism, Inheritance, Friend Function) (5)
 
-1. **(b) What is friend function? Given the following class, show how to add a friend function, named isneg() that takes one parameter of type myclass and return true if num is negative and false otherwise.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 68-69]]*
+1. **(b) What is friend function? Given the following class, show how to add a friend function, named isneg() that takes one parameter of type myclass and return true if num is negative and false otherwise.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 68-69 (ET: BPSC)]*
 class myclass \{
 
     int num;
@@ -281,37 +281,37 @@ public:
 
 \};
 
-2. **What is polymorphism in the context of OOP? Explain with example.** *[Financial Reporting Council Bangladesh Assistant Programmer; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [compact it 400]]*
+2. **What is polymorphism in the context of OOP? Explain with example.** *[Financial Reporting Council Bangladesh Assistant Programmer 10.05.2024 compact it 400 (ET: FRCB)]*
 
-3. **Write down the concept about inheritance with example.** *[Financial Reporting Council Bangladesh Post: Junior IT Manager; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [compact it 403]]*
+3. **Write down the concept about inheritance with example.** *[Financial Reporting Council Bangladesh Junior IT Manager 10.05.2024 compact it 403 (ET: FRCB)]*
 
-4. **What is polymorphism? Differences in types of polymorphism. Define.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 353-354]]*
+4. **What is polymorphism? Differences in types of polymorphism. Define.** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 353-354 (ET: ANZA)]*
 
-5. **(a) What are the basic features of object-oriented concepts? Give example code for each of them. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 337]]*
+5. **(a) What are the basic features of object-oriented concepts? Give example code for each of them. [5 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 337 (ET: BPSC)]*
 
 ### Basic Programming (Loops & Series) (3)
 
-1. **Answer the following Questions** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 375]]*
+1. **Answer the following Questions** *[NSDA Programmer 10.03.2024 bitbox it book 375 (ET: NSDA)]*
 a) What is Series? b) Write a program using C/C++ to find n^\{th\} Fibonacci.
 
-2. **Write a C/C++/ Java program to find sum of the series 1+2+4+7+11+16+.....+n** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 351-352]]*
+2. **Write a C/C++/ Java program to find sum of the series 1+2+4+7+11+16+.....+n** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 351-352 (ET: ANZA)]*
 
-3. **Difference between while and do while loop.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 318]]*
+3. **Difference between while and do while loop.** *[ICB Asset Management Company Ltd. Assistant Programmer 01.01.2024 bitbox it book 318 (ET: FBS, DU)]*
 
 ### Math & Aptitude Problems (2)
 
-1. **In a class of 100 students, 80 passed in Bengali, 88 passed in English, and 70 passed in both subjects. How many students failed in both subjects?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 441]]*
+1. **In a class of 100 students, 80 passed in Bengali, 88 passed in English, and 70 passed in both subjects. How many students failed in both subjects?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 441 (ET: JOCL)]*
 
-2. **The ratio of boys to girls in a classroom is 2:3. After 3 more boys enter the classroom, the ratio is 3:4. How many people were there in the room at the start?** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 356]]*
+2. **The ratio of boys to girls in a classroom is 2:3. After 3 more boys enter the classroom, the ratio is 3:4. How many people were there in the room at the start?** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 356 (ET: ANZA)]*
 
 ### General English Essay (1)
 
-1. **Write an essay on the following topic using the hints given below: Objectives of Education (15 \\times 1 = 15)** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 329]]*
+1. **Write an essay on the following topic using the hints given below: Objectives of Education (15 \\times 1 = 15)** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 329 (ET: BPSC)]*
 Hints: Introduction — kinds of education — importance of vocational education — competency-based education and its importance — importance of morals and values in education — material progress and moral progress must have equal emphasis — objectives of education — conclusion.
 
 ## Output Tracing & Recursion (10)
 
-1. **(খ) কোন object-oriented programming language ব্যবহার করে একটি program লিখুন, যা recursive function ব্যবহার করে Fibonacci series প্রদান করবে।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+1. **(খ) কোন object-oriented programming language ব্যবহার করে একটি program লিখুন, যা recursive function ব্যবহার করে Fibonacci series প্রদান করবে।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 2. **6.13 Consider the following Java program and determine the integer value printed by the execution of the main() method:** *[Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024 (ET: N/A)]*
 ```java

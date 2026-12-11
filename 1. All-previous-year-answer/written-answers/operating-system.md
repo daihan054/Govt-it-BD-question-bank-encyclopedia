@@ -4997,7 +4997,7 @@ Answer: (a) FCFS and SJF scheduling
     - SJF wins because it runs the 6-unit P4 before the 8-unit P3, so P4's shorter burst is added to fewer waits. The improvement here is modest because only one swap was possible; with a wider spread of burst times the gap is far larger.
     - Note that the `total elapsed time is 22 units under both`. Scheduling never reduces the total work — it only decides who waits for whom.
 
-14. **Write various types of CPU scheduling. Describes a CPU scheduling method which has best performance.** *[ICB Asset Management Company Ltd Assistant Programmer; Date: 01 January 2024 Exam taker: FBS, DU; Marks: Non:50 Tech:50 [bitbox it book 320]]*
+14. **Write various types of CPU scheduling. Describes a CPU scheduling method which has best performance.** *[ICB Asset Management Company Ltd. Assistant Programmer 01.01.2024 bitbox it book 320 (ET: FBS, DU)]*
 
 Answer:
     Types of CPU Scheduling Algorithms:
@@ -5021,7 +5021,7 @@ Answer:
 
    *Three schedulers operate on those queues: the **long-term** scheduler admits jobs, the **short-term** scheduler picks the next process for the CPU, and the **medium-term** scheduler swaps processes out when memory is tight. (Diagram: GeeksforGeeks, "Process Schedulers in Operating System".)*
 
-15. **(গ) নিচের সারণীটি দেখুন:** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+15. **(গ) নিচের সারণীটি দেখুন:** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 | Process | Burst Time (milli second) | Priority |
 |---|---|---|
@@ -8594,7 +8594,7 @@ Answer: The blank is filled by the `medium-term scheduler` (also called the `swa
    ```
    - Note that the page table for this process needs `64 entries`, one per page, and that the `physical` address size does not affect either answer — the offset is shared by both, while the frame number replaces the page number.
 
-4. **(a) Consider a computer system with the following specifications: 2+2=4** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 72]]*
+4. **(a) Consider a computer system with the following specifications: 2+2=4** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 72 (ET: BPSC)]*
 Physical memory (RAM): 4 GB, Page size: 4 KB, Virtual address space: 32 bits, Page table entry size: 8 bytes, Answer the following: (i) How many pages are there in the virtual address space? Explain your answer. (ii) What is the size of the page table? Explain your answer.
 
 Answer:
@@ -9473,7 +9473,7 @@ Answer: Page sizes are always a power of 2 so that the hardware can split a virt
 
     - The same argument explains why `cache block sizes`, `frame sizes`, `disk sector sizes` and `TLB entry counts` are also powers of 2. Common page sizes are `4 KB (2^12)`, `2 MB (2^21)` and `1 GB (2^30)` for huge pages — every one a power of two.
 
-18. **What is Thrashing? How does it impact CPU performance and system efficiency?** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 228]]*
+18. **What is Thrashing? How does it impact CPU performance and system efficiency?** *[Senior Officer (IT) 17.10.2015 bitbox it book 228]*
 
 Answer:
     Thrashing is a severe operating system degradation state where the system spends substantially more time swapping virtual memory pages between RAM and secondary storage (paging activity) than executing actual user processes.
@@ -11877,7 +11877,7 @@ Answer:
 
 ### Process States & Multithreading (3)
 
-1. **(b) What is process? Describe different states of a process.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 72-73]]*
+1. **(b) What is process? Describe different states of a process.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 72-73 (ET: BPSC)]*
 
 Answer: What a process is
    - A `process` is a program in `execution`. A program is a passive file on disk; a process is the active thing the OS is running, with its own memory, registers and program counter.
@@ -11948,7 +11948,7 @@ Answer: What a process is
    ```
    - Key distinction: `Running -> Ready` is involuntary (process could still run); `Running -> Waiting` is voluntary (cannot run until the event completes). There is `no Waiting -> Running` edge. Systems that swap also have `Suspended-Ready`/`Suspended-Blocked` states, entered when the `medium-term scheduler` swaps a process to disk.
 
-2. **What are the five states of a process in an operating system?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 439]]*
+2. **What are the five states of a process in an operating system?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 439 (ET: JOCL)]*
 
    Answer: The five states of a process are **New, Ready, Running, Waiting (Blocked) and Terminated**.
 
@@ -11994,7 +11994,7 @@ Answer: What a process is
    - **Ready means "give me the CPU and I will run"; Waiting means "the CPU is useless to me right now".** Giving the CPU to a waiting process would waste it entirely.
    - Two extra states appear when memory is short — **Suspended Ready** and **Suspended Wait** — where the process is swapped out to disk by the **medium-term scheduler**.
 
-3. **Why is multithreading used in programming? Explain the advantages of using multithreads in software development.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 354]]*
+3. **Why is multithreading used in programming? Explain the advantages of using multithreads in software development.** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 354 (ET: ANZA)]*
 
    Answer: `Multithreading` is running several **threads inside one process**, all sharing the same memory and resources, so that one application can do several things at the same time.
 
@@ -12048,7 +12048,7 @@ Answer: What a process is
 
 ### Hardware & Microprocessor Comparisons (3)
 
-1. **Write advantages of Microcontroller over Microprocessor. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 313]]*
+1. **Write advantages of Microcontroller over Microprocessor. (05)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 313]*
 
    Answer: A **microcontroller** puts the CPU, RAM, ROM, timers and I/O ports **all on one chip**. A **microprocessor** contains only the CPU core and needs external chips for everything else.
 
@@ -12094,7 +12094,7 @@ Answer: What a process is
    - A microcontroller is sometimes called a **"computer on a chip"** or a **single-chip computer** — that phrase alone captures the whole advantage.
    - The trade-off runs the other way too: a microcontroller cannot run a browser or a database. **Choose a microcontroller for a dedicated control task; choose a microprocessor for general computing.**
 
-2. **Differentiate between 32-bit and 64-bit microprocessors. Difference between core i3, i5, i7. Please write down the configuration of the latest laptop.** *[Bankers' Selection Committee Secretariat Post: Senior Office (IT); Date: 04 October, 2024 Exam Taker: ANZA; Post: 222 [bitbox it book 513-514]]*
+2. **Differentiate between 32-bit and 64-bit microprocessors. Difference between core i3, i5, i7. Please write down the configuration of the latest laptop.** *[Combined Bank Senior Officer (IT) 04.10.2024 bitbox it book 513-514 (ET: ANZA)]*
 
 Answer:
 
@@ -12122,7 +12122,7 @@ Answer:
     - Connectivity: Wi-Fi 6E / Wi-Fi 7, Bluetooth 5.3, Thunderbolt 4 / USB-C 4.0
     - Battery & OS: 4-Cell 80Wh Li-ion battery, Windows 11 Pro (64-bit).
 
-3. **Computer A has a 2 GHz processor and takes 250 picoseconds to execute a single instruction, while Computer B has a 2.5 GHz processor and takes 500 picoseconds per instruction. Which computer is faster?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 437]]*
+3. **Computer A has a 2 GHz processor and takes 250 picoseconds to execute a single instruction, while Computer B has a 2.5 GHz processor and takes 500 picoseconds per instruction. Which computer is faster?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 437 (ET: JOCL)]*
 
    Answer: **Computer A is faster**, by a factor of 2.
 
@@ -12191,7 +12191,7 @@ Answer:
 
 ### Software Engineering Challenges (1)
 
-1. **What are the major challenges faced by software engineers during software development? Explain with examples how these challenges affect the development process and how they can be mitigated.** *[Bankers' Selection Committee Secretariat Post: Assistant Programmer; Date: 15 Feb, 2024 Exam Taker: ANZA; Post: 35 [bitbox it book 356]]*
+1. **What are the major challenges faced by software engineers during software development? Explain with examples how these challenges affect the development process and how they can be mitigated.** *[Combined Bank Assistant Programmer 15.02.2024 bitbox it book 356 (ET: ANZA)]*
 
    Answer: Software engineering is difficult less because of code than because of **people, changing requirements and time pressure**. The major challenges are below, each with its effect and how it is reduced.
 
@@ -12979,7 +12979,7 @@ Answer:
 
 ## Deadlock & Concurrency Control (2)
 
-1. **Describe three basic techniques that exist to control deadlocks in databases. (05)** *[বাংলাদেশ পল্লী বিদ্যুতায়ন বোর্ড (BREB) তারিখ: ২১/১২/২০২৫ পূর্ণমান: ১০০ সময়: ২.০০ ঘণ্টা পদের নাম: সহকারী প্রোগ্রামার [bitbox it book 312-313]]*
+1. **Describe three basic techniques that exist to control deadlocks in databases. (05)** *[BREB Assistant Programmer 21.12.2025 bitbox it book 312-313]*
 
 Answer:
     A Deadlock is a situation where two or more concurrent transactions are in a simultaneous circular wait, each holding a lock on a data item that the other requires.
@@ -12995,7 +12995,7 @@ Answer:
     - 3. Deadlock Recovery:
       - Once a cycle is detected, the DBMS initiates recovery by selecting a victim transaction (based on lowest rollback cost/work done), rolling it back to a previous checkpoint, and releasing its held locks to let others proceed.
 
-2. **What are the four necessary conditions for a deadlock to occur?** *[Jamuna Oil Company Ltd Post: Junior Officer (MIS & IT); Date: 23 May, 2024 Exam Taker: JOCL [compact it 439]]*
+2. **What are the four necessary conditions for a deadlock to occur?** *[Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024 compact it 439 (ET: JOCL)]*
 
    Answer: According to **Coffman (1971)**, a deadlock can occur **if and only if all four** of the following conditions hold **simultaneously**.
 
@@ -13041,7 +13041,7 @@ Answer:
 
 ## Linux, Shell & System Commands (1)
 
-1. **Answer the following Linux Command.** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5\*8=40 [bitbox it book 386]]*
+1. **Answer the following Linux Command.** *[BR-Powergen Assistant Engineer 29.03.2024 bitbox it book 386 (ET: BUET)]*
 
    Answer: The exact command list was not printed with the question, so the most commonly asked basic Linux commands are covered.
 

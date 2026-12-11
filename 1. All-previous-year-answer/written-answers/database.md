@@ -463,7 +463,7 @@ Answer: A name is a duplicate when it appears more than once, so the rows are gr
     WHERE cnt > 1;
     ```
 
-8. **Write an SQL query to get duplicate names from the employee table.** *[Bangladesh Computer Council (BCC) Post: Assistant Programmer/Technical Writer Mark: 4*10=40; Date: 18 Oct 2025 [bitbox it book 242]]*
+8. **Write an SQL query to get duplicate names from the employee table.** *[BCC Assistant Programmer/Technical Writer 18.10.2025 bitbox it book 242]*
 
    Answer: Duplicates are found by **grouping** on the column that should be unique, then keeping only the groups that occur more than once.
 
@@ -755,7 +755,7 @@ Answer: A duplicate name is one that appears in more than one row, so the table 
     ```
     - This form returns only the `extra` copies, keeping the first of each name — which is exactly what is wanted before deleting duplicates.
 
-12. **SQL to find duplicate names from employee Table.** *[Bangladesh Bridge Authority Post: Assistant Programmer; Date: 12 July, 2025 Exam Taker: IBA; Written: 80 Marks Tech: 3*10=30, Non-Tech: Bangla 10, Math 10, English 15, GK 15 [bitbox it book 91]]*
+12. **SQL to find duplicate names from employee Table.** *[Bangladesh Bridge Authority Assistant Programmer 12.07.2025 bitbox it book 91 (ET: IBA)]*
 
    Answer: Duplicates are found by **grouping** on the column that should be unique, then keeping only the groups that appear more than once.
 
@@ -1134,7 +1134,7 @@ JOBS (JOB_ID, JOB_TITLE, MIN_SALARY, MAX_SALARY)
    HAVING COUNT(*) > 1;
    ```
 
-17. **(b) Consider the following database schema** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 74]]*
+17. **(b) Consider the following database schema** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 74 (ET: BPSC)]*
 employee (employee_name, street, city) works (employee_name, company_name, salary) company (employee_name, city) Write the SQL commands to perform the following operations: (i) Find the names of all employees who live in the city 'Dhaka'. (ii) Find the names of all employees whose salary in greater than BDT 1,00,000. (iii) Find the names of all employees who live in 'Dhaka' and whose salary in less than 1,00,000.
 
    Answer: All three parts query the same two tables, so the first step is to notice which table holds which column.
@@ -2027,7 +2027,7 @@ Answer:
     SELECT ... FROM Customers c RIGHT JOIN Orders o ON c.ID = o.Customer_id;
     ```
 
-28. **There are Given 4 tables, Customer, Products, Order, Order Details of Ecommerce company. From the relation find out the following queries.** *[BR-Powergen Post: Assistant Engineer Date: 29 March, 2024 Exam Taker: BUET Marks: GK:60; Written: 5*8=40 [bitbox it book 387]]*
+28. **There are Given 4 tables, Customer, Products, Order, Order Details of Ecommerce company. From the relation find out the following queries.** *[BR-Powergen Assistant Engineer 29.03.2024 bitbox it book 387 (ET: BUET)]*
 i) Find first name of all customer whose order type is as ‘B’ on March 15, 2024. ii) Find total sum of monetary money of order between March 01, 2024 and march 15, 2024.
 
    Answer: Both parts need a join, because the filter and the answer live in different tables.
@@ -2174,7 +2174,7 @@ i) Find first name of all customer whose order type is as ‘B’ on March 15, 2
     HAVING   AVG(e.salary) > (SELECT AVG(salary) FROM Employee);
     ```
 
-30. **Answer the following Questions** *[National Skills Development Authority – NSDA Post: Programmer; Date: 10 March, 2024 Exam Taker: NSDA; Total:90 GK:60, T:30 [bitbox it book 376]]*
+30. **Answer the following Questions** *[NSDA Programmer 10.03.2024 bitbox it book 376 (ET: NSDA)]*
 a) Write a SQL Query to find the duplicate phone number of employee table. b) Write a SQL query to find the Second largest salary from Employee table.
 
    Answer: **a) Find the duplicate phone numbers in the employee table**
@@ -2244,7 +2244,7 @@ a) Write a SQL Query to find the duplicate phone number of employee table. b) Wr
    - Use `DENSE_RANK`, not `ROW_NUMBER`, when two employees sharing a salary should share the same rank.
    - If every employee earns the same salary, all three methods correctly return `NULL` or no row, because no second-highest value exists.
 
-31. **Consider the following schema:** *[North-West Power Generation Company Limited Assistant Manager (ICT); Date: 24 Feburary, 2024 Exam taker: BUET; GK:60, Written:40 [bitbox it book 371-372]]*
+31. **Consider the following schema:** *[North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024 bitbox it book 371-372 (ET: BUET)]*
 Product(pid, name, price, category, maker_cid) Purchase(buyer-ssn, seller-ssn, store, pid) Company(cid, name, stock_price, country) Person(ssn, name, phone_number, city) In purchase: buyer-ssn, seller-ssn are foreign keys in person, pid is foreign key in Product; In Product maker-cid is a foreign key in Company. Write the following queries in SQL: (a) Find names of people who bought American Products. (b) Find total numbers and sum of products that are sold in the city where they are manufactured.
 
 Answer:
@@ -6299,7 +6299,7 @@ Answer: The modifier used to remove duplicate rows is `DISTINCT`.
     - It has a performance cost, because the database must sort or hash the result to detect duplicates. If duplicates arise from a badly written join, fixing the join is better than masking the problem with DISTINCT.
     - `GROUP BY department` produces the same rows as `SELECT DISTINCT department`, but GROUP BY is intended for aggregation and DISTINCT for de-duplication.
 
-85. **Given a table Sales (sales_id, salesman, region, sales_amount, sales_date), Write an SQL query to: Display sales_id, region, and MAX(sales_amount), Where the average sales_amount > 50000 and each region has at least 5 sales.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 226]]*
+85. **Given a table Sales (sales_id, salesman, region, sales_amount, sales_date), Write an SQL query to: Display sales_id, region, and MAX(sales_amount), Where the average sales_amount > 50000 and each region has at least 5 sales.** *[Senior Officer (IT) 17.10.2015 bitbox it book 226]*
 
    Answer: The question asks for two different conditions, and they go in **different clauses** — one before grouping and one after.
 
@@ -7167,7 +7167,7 @@ Answer:
     ```
     - Design note: storing `Dept_name` as text in the Emp table repeats the department name in every row, which is a normalisation problem. A properly designed schema would hold `dept_id` here and a separate `Department(dept_id, dept_name)` table.
 
-3. **What do you understand by database view? Write a simple example to create, update and drop a view.** *[Financial Reporting Council Bangladesh Assistant Programmer; Date: 10 May, 2024 Exam taker: FRCB; Marks: Non:60 Tech:40 [compact it 401]]*
+3. **What do you understand by database view? Write a simple example to create, update and drop a view.** *[Financial Reporting Council Bangladesh Assistant Programmer 10.05.2024 compact it 401 (ET: FRCB)]*
 
    Answer: A `view` is a **virtual table created from the result of a `SELECT` query**. It does not store data itself — it displays data from the underlying base tables, and the rows are produced freshly every time the view is queried.
 
@@ -9172,7 +9172,7 @@ Answer:
    Points to note
    - Neither is suitable for a modern multi-user or web application. Access struggles beyond a handful of concurrent users, and FoxPro is no longer supported at all. For that work a server-based RDBMS such as MySQL, PostgreSQL, Oracle or SQL Server is used.
 
-5. **(খ) DBMS কী? দুটি সুবিধা লিখুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+5. **(খ) DBMS কী? দুটি সুবিধা লিখুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
    Answer: `DBMS` (Database Management System) হলো এমন software যা ডাটাবেজের data পরিচালনা করে। এটি ডাটাবেজ এবং তার ব্যবহারকারী বা application-এর **মাঝখানে** একটি স্তর হিসেবে কাজ করে, যাতে data সুসংগঠিত, সহজলভ্য ও নিরাপদ থাকে। এটি দিয়ে data তৈরি, পরিবর্তন ও উদ্ধার করা যায়। উদাহরণ: MySQL, Oracle, PostgreSQL, Microsoft SQL Server, MongoDB.
 
@@ -11744,7 +11744,7 @@ Answer:
 
 ### Normalization Concepts (1NF/2NF/3NF/BCNF, Functional Dependency) (22)
 
-1. **What is Normalization? How do 1NF and 2NF work in a database? Give examples.** *[Senior Officer IT (Job ID: 10225) Date: 22-05-2026 (ET: N/A)]*
+1. **What is Normalization? How do 1NF and 2NF work in a database? Give examples.** *[Senior Officer (IT) (Job ID: 10225) 22.05.2026 (ET: N/A)]*
 
 Answer:
 
@@ -11865,7 +11865,7 @@ Answer: The logical design of a database is called the `schema` — more precise
    Instance: (101, 'Karim', 50000, 10), (102, 'Rahim', ...)  -- today's rows
    ```
 
-3. **(c) Why normalization is required in Database? Write shortly about 3NF.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 75]]*
+3. **(c) Why normalization is required in Database? Write shortly about 3NF.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 75 (ET: BPSC)]*
 
 Answer:
     Why Normalization is Required:
@@ -13371,7 +13371,7 @@ Answer: The properties a database gains from normalisation are the guarantees th
 
 ### Off-topic / Misplaced (duplicate ER-diagram question) (1)
 
-1. **(a) Draw an E-R diagram of a Library Management System. Where** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 74]]*
+1. **(a) Draw an E-R diagram of a Library Management System. Where** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 74 (ET: BPSC)]*
 (i) A library has multiple books. (ii) Each book can have multiple copies.
 
 Answer:
@@ -13657,7 +13657,7 @@ Answer:
    - `TRUNCATE` row মুছলেও এটি **DDL**, কারণ এটি row একটি একটি করে না মুছে পুরো data page ছেড়ে দেয়। এজন্যই এটি দ্রুত।
    - `SELECT` কে অনেক বই DML-এর অংশ ধরে, আবার অনেকে আলাদা করে `DQL` (Data Query Language) বলে।
 
-6. **SQL query to insert data into table. (A table was given with 3 row)** *[NSDA Assistant Programmer Date: 04-03-2022 compact it 657 (ET: N/A)]*
+6. **SQL query to insert data into table. (A table was given with 3 row)** *[NSDA Assistant Programmer 04.03.2022 compact it 657 (ET: N/A)]*
 
    Answer: The exact table rows were not printed with the question, so a representative 3-row insert is shown.
 
@@ -15137,7 +15137,7 @@ Answer: A `transaction` is one logical unit of work whose statements must all su
 
     - ACID is what makes a relational database trustworthy for banking, ticketing and accounting. Systems that need extreme scale often relax it to `BASE` — Basically Available, Soft state, Eventual consistency.
 
-17. **Explain ACID properties in the context of database transactions.** *[Senior Officer (IT) Date: 17 October 2015 Full Marks: 200 Time: 2 hours [bitbox it book 221-222]]*
+17. **Explain ACID properties in the context of database transactions.** *[Senior Officer (IT) 17.10.2015 bitbox it book 221-222]*
 
 Answer:
     A Transaction is a logical unit of database processing that includes one or more database access operations. To guarantee database integrity and reliability, every DBMS enforces the ACID properties:
@@ -18814,7 +18814,7 @@ Answer:
 
 ## Keys, Constraints & Database Objects (1)
 
-1. **(d) What are the purpose of Primary Key and Foreign Key in context with ‘Relational Database’? Write in short with examples. [5 marks]** *[Bangladesh Public Service Commission Assistant Maintenance Engineer; Date: 09 February, 2024 Exam Taker: BPSC; Written [bitbox it book 334-335]]*
+1. **(d) What are the purpose of Primary Key and Foreign Key in context with ‘Relational Database’? Write in short with examples. [5 marks]** *[BPSC Assistant Maintenance Engineer 09.02.2024 bitbox it book 334-335 (ET: BPSC)]*
 
     Answer: Both are keys, but they do opposite jobs: a `primary key` identifies a row **inside its own table**, while a `foreign key` **links** that table to another one.
 

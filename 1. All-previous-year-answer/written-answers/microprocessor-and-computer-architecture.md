@@ -127,7 +127,7 @@ Answer: What a microcontroller is
 
    *A **microprocessor** is only the CPU: memory, timers and I/O are separate chips on a board around it, which makes the system powerful and expandable. A **microcontroller** puts CPU, RAM, ROM, timers, I/O ports and ADC on **one** chip — less powerful, but cheap, small and low-power, which is why it runs washing machines and not desktops. (Diagram: GeeksforGeeks, "Basic Computer Components".)*
 
-3. **(ক) Microprocessor এবং Microcontroller এর মাঝে দুইটি পার্থক্য লিখুন।** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+3. **(ক) Microprocessor এবং Microcontroller এর মাঝে দুইটি পার্থক্য লিখুন।** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) A `microprocessor` contains only the CPU — the ALU, control unit and registers. A `microcontroller` contains the CPU `plus` memory, I/O ports and timers, all on one chip.
 
@@ -2291,7 +2291,7 @@ Answer: Differences between the 8086 and 8088
 
 ### Cache Memory (1)
 
-1. **(d) What is cache memory? Explain the concepts of cache memory.** *[Bangladesh Public Service Commission Ministry of Power, Energy and Mineral Resources Assistant Maintenance Engineer; Date: 30 May, 2025 Exam Taker: BPSC; Written [bitbox it book 73-74]]*
+1. **(d) What is cache memory? Explain the concepts of cache memory.** *[BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025 bitbox it book 73-74 (ET: BPSC)]*
 (i) Cache hit and (ii) Cache miss.
 
 Answer:
@@ -6692,7 +6692,7 @@ Answer: An `addressing mode` is the way an instruction specifies where its opera
       String            : MOVSB , LODSB           uses SI and DI automatically
    ```
 
-3. **(খ) নিচের instruction দুটির মাঝে পার্থক্য লিখুন:** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+3. **(খ) নিচের instruction দুটির মাঝে পার্থক্য লিখুন:** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 MOV AX, A534H এবং MOV AX, [A534H]
 
    Answer: (Answered in English, as required for IT topics.) The two instructions differ only by the `square brackets`, and that changes the addressing mode completely.
@@ -7381,7 +7381,7 @@ Answer: The question is `incomplete` — only "There was a CPU cycle math" was r
 
    - The three terms of the performance equation are influenced by different things, and a good answer says so: `instruction count` depends on the compiler and the instruction set, `CPI` on the microarchitecture and the memory system, and `clock cycle time` on the circuit technology. Improving any one improves performance, and a real design must attend to all three.
 
-4. **(খ) Clock cycle কী? একটি মাইক্রো-প্রসেসরের speed 3.5 GHz বলতে কী বোঝায়?** *[প্রাসঙ্গিক টেকনিক্যাল, বিষয় কোড: ১০৫, মান: ৮০ - পাসপোর্ট অফিস সহকারী প্রোগ্রামার এক্সাম: ২০২৪]*
+4. **(খ) Clock cycle কী? একটি মাইক্রো-প্রসেসরের speed 3.5 GHz বলতে কী বোঝায়?** *[Passport Office Assistant Programmer 2024 (ET: N/A)]*
 
 Answer: (Answered in English, as required for IT topics.) Clock cycle
    - A `clock cycle` is one complete oscillation of the processor's clock signal — one tick of the square wave that synchronises everything inside the CPU.
